@@ -149,7 +149,7 @@ reason = "R005: four fractional weights have no mass partner in any SM-neutral v
 
 [[result]]
 id = "R014"
-title = "Rigid Z6-II A8³ model: with no shift and with every central shift of order 2 or 3 the massless spectrum is vector-like (no net chiral family)"
+title = "Rigid Z6-II A8³ model: with no shift and with every level-matched central shift of order 2 (15) or 3 (26) the massless spectrum is vector-like (no net chiral family)"
 owner = "opus-5.5-high"
 status = "numerical"
 state = "active"
@@ -160,10 +160,10 @@ assumptions = ["the identity frame action on A8³ with the Z6-II right twist (no
 evidence = [
   "tests/test_rigid_non_chiral.py::test_inverting_symmetry_exists_for_both_right_twists",
   "tests/test_rigid_non_chiral.py::test_rigid_a8_lattice_models_are_non_chiral",
-  "tests/test_rigid_non_chiral.py::test_every_central_shift_of_order_2_or_3_is_non_chiral",
+  "tests/test_rigid_non_chiral.py::test_every_level_matched_central_shift_of_order_2_or_3_is_non_chiral",
   "notes/d4-rigidity.md",
 ]
-slow_evidence = ["tests/test_rigid_non_chiral.py::test_every_central_shift_of_order_2_or_3_is_non_chiral"]
+slow_evidence = ["tests/test_rigid_non_chiral.py::test_every_level_matched_central_shift_of_order_2_or_3_is_non_chiral"]
 
 [[result]]
 id = "R015"
@@ -193,5 +193,6 @@ claim_issue = 92
 assumptions = ["identity frame action on A8³ with the Z6-II right twist; rigidity means no untwisted J∂̄X modulus (R011); the chiral classes also have no gauge-neutral twisted field"]
 evidence = [
   "tests/test_rigid_non_chiral.py::test_an_order_6_central_shift_gives_a_chiral_anomaly_free_rigid_model",
+  "tests/test_rigid_non_chiral.py::test_a_central_shift_that_fails_level_matching_gives_an_anomalous_spectrum",
   "notes/d4-rigidity.md",
 ]

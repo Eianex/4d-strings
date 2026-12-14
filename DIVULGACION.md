@@ -28,6 +28,12 @@ tiene que dar exactamente cero. Ejemplo con la fuerza SU(6) «b»: cada grupo ap
 6 + 6 − 7 − 7 + 1 + 1 = 0. Y no solo esa: todas las sumas de cubos de todas las cargas dan cero a la vez. Un error de
 cálculo casi nunca produce una cancelación tan perfecta.
 
+**Un control que da confianza.** No todo empujón está permitido. La cuerda debe vibrar de forma coherente al dar la
+vuelta completa al reloj de 6 horas: a esa condición se la llama *level matching*. Los empujones que no la cumplen
+también dan números, pero salen teorías rotas: una de ellas tiene 104 partículas sin pareja y unas anomalías enormes.
+Las dos pruebas, la de la vibración coherente y la de las anomalías, separan exactamente los mismos modelos buenos de
+los malos. *Comprobado por código.*
+
 **Qué falta.** Este modelo aún no es nuestro mundo: sus fuerzas son más grandes que SU(3) × SU(2) × U(1). También he
 mirado si hay tamaños libres más sutiles, los de las cuerdas «retorcidas», y no aparece ninguno sin carga. Así que el
 camino «congelar las dimensiones ⇒ cuatro dimensiones, y además con familias» vuelve a estar abierto, con un ejemplo
@@ -50,6 +56,7 @@ Y 32 × 27 = 864. Es la misma pareja de primos que da la regla D = 2 + 24/σ(6),
 **Lo que he encontrado.** En la sesión anterior probé los 26 empujones de tipo «cada 3 vueltas»: ninguno da familias
 quirales. Ahora he probado los 31 de tipo «cada 2 vueltas»:
 - Ninguno da familias quirales: cada partícula zurda sigue viniendo con su espejo. *Comprobado por código.*
+- Solo 15 de esos 31 son modelos válidos; los otros 16 no cumplen la condición de vibración coherente que explico arriba.
 - Salen 109, 327 o 517 partículas sin masa según el empujón, siempre emparejadas.
 
 **Por qué era de esperar, y una corrección.** Hay una simetría muy sencilla, darle la vuelta a todas las cargas, que

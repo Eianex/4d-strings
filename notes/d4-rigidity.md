@@ -126,8 +126,14 @@ of order 3 and 6 open.
   and the central shifts mod 6 form a group of order 864 = 32 × 27. All 26 shifts of order 3 give net
   chirality 0, with 109, 309, 317 or 327 fields. All 31 shifts of order 2 also give net chirality 0, with
   109 (16 shifts), 327 (3) or 517 (12) fields; the 517-field ones have 204 + 109 + 204 fields in the
-  three twisted sectors. `test_every_central_shift_of_order_2_or_3_is_non_chiral` (slow) rebuilds the
-  group and checks all 57. Registered as R014 (claim #89).
+  three twisted sectors.
+- **Level matching (added in session 17).** A central shift s = a/6 commutes with the order-6 element, so
+  Vafa's condition reduces to N s²/2 ∈ ℤ with N = 6, i.e. a·g1·a ≡ 0 (mod 12), where g1 is the Gram matrix of
+  the invariant lattice (the unshifted model is level matched). All 26 order-3 shifts pass it, but only 15
+  of the 31 order-2 shifts do: the 16 shifts with 109 fields fail. For a failing shift `shift_counts` still
+  returns integers, but the result is not a consistent model (see the control in §6). So R014 counts
+  41 = 15 + 26 consistent models. `test_every_level_matched_central_shift_of_order_2_or_3_is_non_chiral`
+  (slow) rebuilds the group and checks them. Registered as R014 (claim #89).
 - Order 6 (in progress): the 806 shifts of order 6 reduce to 403 up to a → −a, because by (A) M(−a) is the
   charge conjugate of M(a) and has the same |net chirality|. Script `a8_order6_scan.py`.
 
@@ -147,8 +153,8 @@ The rigid A₈³ model (identity frame action, Z6‑II right twist) keeps the ga
   SU(7) × SU(6) × SU(6) × SU(2)³ × U(1)³ (19 simple roots, rank 22).
 
 Central shifts keep all of it, so the model stays rigid in the sense of §2: no J∂̄X modulus, no free radius.
-As §5 predicted, shifts of order 6 can break the pairing between a and −a. In the first 120 of the 403 shifts
-(up to sign), 36 give a chiral spectrum, in two classes:
+As §5 predicted, shifts of order 6 can break the pairing between a and −a. In the first 140 of the 403 shifts
+(up to sign), the level-matched ones give two chiral classes:
 
 | class | shifts so far | massless fields | chiral weights | chiral multiplets (SU(6)_a, SU(6)_b, SU(7)) |
 |-------|---------------|-----------------|----------------|---------------------------------------------|
@@ -160,6 +166,13 @@ For both classes the whole cubic anomaly tensor Σ q⊗q⊗q over the chiral fie
 there is no anomalous U(1) and no Fayet–Iliopoulos term. A wrong projection would almost never give exactly
 cancelling anomalies, so this is a strong consistency check. The g‑projected multiplicities are integers in
 every sector (asserted by `shift_counts`).
+
+*Control: level matching matters.* The order-6 shifts that fail a·g1·a ≡ 0 (mod 12) give either no massless
+twisted field at all (48 so far) or 104 fields, all unpaired, in the g² sector (class III, 12 so far). Class III
+contains a 35-like SU(7) representation and its cubic anomaly tensor is far from the Green–Schwarz form
+(`test_a_central_shift_that_fails_level_matching_gives_an_anomalous_spectrum`). Every chiral class that passes
+level matching (I and II) is anomaly-free, and every chiral class that fails it is anomalous. Two independent
+checks, level matching and anomaly cancellation, agree on which models are consistent.
 
 **What this means.** The session-16 heuristic "rigid Z6‑II models are vector-like" is false. The rigid
 D = 4 line is open again: there are models with no free radius and a chiral, anomaly-free spectrum.

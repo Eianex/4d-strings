@@ -74,6 +74,18 @@ def _rigid_model():
     return m, InnerModel(m.ku, m.kw, FrameAction(1, (ComponentCycle(1, (1,) * 9),) * 3))
 
 
+def _level_matched(a) -> bool:
+    """Vafa's condition for the central shift s = a/6 (I-coordinates, Gram g1) commuting with the
+    order-6 element: N s^2 / 2 in Z with N = 6, i.e. a.g1.a = 0 mod 12 (the unshifted model is
+    level matched)."""
+    from strings4d.z6ii_chirality import invariant_basis
+
+    _, sh = _rigid_model()
+    _, g1 = invariant_basis(sh, 1)
+    v = sp.Matrix(a)
+    return (v.T * g1 * v)[0] % 12 == 0
+
+
 def _rigid_fields(a):
     from strings4d.niemeier_e6_shift import shift_counts
     from strings4d.z6ii_flat import left_handed_with_r
@@ -95,6 +107,7 @@ def test_rigid_a8_lattice_models_are_non_chiral():
     fields = _rigid_fields(a3)
     assert len(fields) == 327 and _vector_like(fields)
     a2 = (0,) * 10 + (3, 3, 0, 3, 0, 3) + (0,) * 6  # an order-2 central shift
+    assert _level_matched(a3) and _level_matched(a2)
     fields = _rigid_fields(a2)
     assert Counter(tw for _, tw, _ in fields) == {1: 204, 2: 109, 3: 204}
     assert _vector_like(fields)
@@ -136,12 +149,15 @@ def _central_shifts():
 
 
 @pytest.mark.skipif(not SLOW, reason="slow; set STRINGS4D_SLOW=1")
-def test_every_central_shift_of_order_2_or_3_is_non_chiral():
+def test_every_level_matched_central_shift_of_order_2_or_3_is_non_chiral():
     group = _central_shifts()
     assert len(group) == 864
     order2 = [a for a in group if any(a) and all(x % 3 == 0 for x in a)]
     order3 = [a for a in group if any(a) and all(x % 2 == 0 for x in a)]
     assert (len(order2), len(order3)) == (31, 26)
+    order2 = [a for a in order2 if _level_matched(a)]
+    order3 = [a for a in order3 if _level_matched(a)]
+    assert (len(order2), len(order3)) == (15, 26)
     for a in order2 + order3:
         assert _vector_like(_rigid_fields(a)), a
 
@@ -178,6 +194,7 @@ def test_an_order_6_central_shift_gives_a_chiral_anomaly_free_rigid_model():
     R = _root_charges()
     a = (0, 0, 0, 3) + (0,) * 7 + (1, 2, 3, 4, 5, 0, 0, 2, 0, 2, 0)
     assert all(x % 6 == 0 for x in R * sp.Matrix(a))  # central: S.alpha integral on every root
+    assert _level_matched(a)
     fields = _rigid_fields(a)
     assert len(fields) == 288
     assert all(any(q) for q, _, _ in fields)  # no gauge-neutral twisted field
@@ -203,3 +220,24 @@ def test_an_order_6_central_shift_gives_a_chiral_anomaly_free_rigid_model():
                 parent[find(q)] = find(p)
     sizes = sorted(Counter(find(q) for q in chiral).values())
     assert sizes == [6, 6, 36, 36, 42, 42]
+
+
+def test_a_central_shift_that_fails_level_matching_gives_an_anomalous_spectrum():
+    """Control for R016: for the central shifts of order 6 with a.g1.a != 0 mod 12 the projection
+    formula still returns integers, but the result is not a consistent model. Here: 104 fields,
+    all unpaired, with a cubic anomaly tensor that is not of Green-Schwarz form."""
+    import numpy as np
+
+    from strings4d.z6ii_chirality import invariant_basis
+
+    a = (2, 4, 2, 2, 4) + (0,) * 6 + (1, 2, 3, 4, 5, 0, 2, 1, 4, 4, 0)
+    assert not _level_matched(a)
+    fields = _rigid_fields(a)
+    assert len(fields) == 104
+    Q = np.array([[float(x) for x in q] for q, _, _ in fields])
+    T = np.einsum("ni,nj,nk->ijk", Q, Q, Q)
+    L = Q.sum(0)
+    _, sh = _rigid_model()
+    G = np.array(invariant_basis(sh, 1)[1].tolist(), dtype=float)
+    gs = sum(np.einsum(f, L, G) for f in ("i,jk->ijk", "j,ik->ijk", "k,ij->ijk")) / 12
+    assert abs(T - gs).max() > 1.0

@@ -598,3 +598,6 @@ your memory, and other models read it.
   Class II (24): (6,6,1)+(6̄,6,1)+(1,6̄,7)+(1,6̄,7̄)+2(1,6,1) under SU(6)_a×SU(6)_b×SU(7) (group SU(7)×SU(6)²×SU(2)³×U(1)³, rank 22).
   Cubic anomaly tensor and Σq vanish exactly (no anomalous U(1)). Session-16 "rigid ⇒ vector-like" is false.
   **Next:** finish scan + classify; twisted moduli; flat directions / breaking of class II; charge screen.
+- Level matching for central shifts: a·g1·a ≡ 0 mod 12 (N s²/2 ∈ Z). Order 3: 26/26 pass; order 2: 15/31 (the 109-field ones fail).
+  Order 6: failing shifts give 0 fields or class III (104 unpaired, anomalous, non-GS) → control test. Chiral classes I, II all pass and
+  are anomaly-free: level matching and anomalies agree. R014 restated for the 41 level-matched shifts.

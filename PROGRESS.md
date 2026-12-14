@@ -13,6 +13,9 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
   - **Clase I (12 desplazamientos):** 2 × (1, 6, 1) + 2 × (1, 6̄, 1). Solo es quiral a través de las cargas U(1).
   - **Clase II (24 desplazamientos):** (6, 6, 1) + (6̄, 6, 1) + (1, 6̄, 7) + (1, 6̄, 7̄) + 2 × (1, 6, 1). Es quiral bajo los
     grupos no abelianos.
+- Las dos clases cumplen la condición de *level matching*.
+- Control: los desplazamientos de orden 6 que no la cumplen dan o bien 0 campos, o bien 104 campos todos sin pareja (clase III)
+  con anomalías enormes. Las dos pruebas independientes coinciden: nivel y anomalías separan igual los modelos buenos de los malos.
 - En las dos clases el tensor cúbico de anomalías y la traza lineal se anulan exactamente. Por tanto no hay U(1) anómalo ni
   término de Fayet–Iliopoulos.
 - El test `test_an_order_6_central_shift_gives_a_chiral_anomaly_free_rigid_model` lo comprueba para un desplazamiento de la clase II.
@@ -30,7 +33,8 @@ desplazamientos forman un grupo de 864 elementos módulo 6, que se descompone co
 En la sesión anterior se habían probado los 26 de orden 3. Ahora se han probado los 31 de orden 2.
 
 **Resultado** (*comprobado por código*):
-- Los 31 dan quiralidad neta 0.
+- Los 31 dan quiralidad neta 0. Pero solo 15 son modelos válidos. La condición de *level matching* de Vafa, que aquí se reduce a
+  a·g1·a ≡ 0 (mod 12), elimina los 16 de 109 campos.
 - Salen 109 campos sin masa en 16 casos, 327 en 3 casos y 517 en 12 casos (estos últimos con 204 + 109 + 204 por sector torcido).
 - Un test lento reconstruye el grupo completo y verifica los 57 desplazamientos de orden 2 y 3
   (`tests/test_rigid_non_chiral.py::test_every_central_shift_of_order_2_or_3_is_non_chiral`). Un test rápido comprueba uno de

@@ -28,10 +28,9 @@ An open, collaborative investigation on GitHub instead of in a lab, by people an
 
 ## Where it started: the vacuum energy
 
-It began with a PBS Space Time video, [*1 + 2 + 3 + … = −1/12?*](https://www.youtube.com/watch?v=w6229Ivy_Lo),
-which follows the −1/12 from the Casimir effect to the 26 dimensions of string theory. Asking "why exactly
-those numbers?" about its equations led, one step at a time, to the question of this repository. The full
-original conversation is kept unedited in [docs/origin/](docs/origin/conversacion-original.md).
+String theory gets its number of dimensions from the energy of empty space. Asking "why exactly those
+numbers?" led, one step at a time, to the question of this repository. The full original conversation is
+kept unedited in [docs/origin/](docs/origin/conversacion-original.md).
 
 ### 1. Empty space has energy, and 1 + 2 + 3 + … "equals" −1/12
 

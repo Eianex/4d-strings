@@ -171,7 +171,8 @@ def test_an_order_6_central_shift_gives_a_chiral_anomaly_free_rigid_model():
     """R016. The rigid model keeps SU(7) x SU(6)^2 x SU(2)^3 x U(1)^3 (19 simple roots, rank 22).
     With this central shift of order 6 its massless spectrum is chiral under the non-abelian
     factors: 168 chiral weights in six multiplets (6, 6, 36, 36, 42, 42 weights), with vanishing
-    cubic and mixed-gravitational anomaly tensors (no anomalous U(1))."""
+    cubic and mixed-gravitational anomaly tensors (no anomalous U(1)) and no gauge-neutral
+    twisted field (no twisted modulus)."""
     import numpy as np
 
     R = _root_charges()
@@ -179,6 +180,7 @@ def test_an_order_6_central_shift_gives_a_chiral_anomaly_free_rigid_model():
     assert all(x % 6 == 0 for x in R * sp.Matrix(a))  # central: S.alpha integral on every root
     fields = _rigid_fields(a)
     assert len(fields) == 288
+    assert all(any(q) for q, _, _ in fields)  # no gauge-neutral twisted field
     Q = np.array([[float(x) for x in q] for q, _, _ in fields])
     assert abs(np.einsum("ni,nj,nk->ijk", Q, Q, Q)).max() < 1e-6
     assert abs(Q.sum(0)).max() < 1e-6

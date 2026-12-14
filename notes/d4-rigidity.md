@@ -165,7 +165,10 @@ every sector (asserted by `shift_counts`).
 D = 4 line is open again: there are models with no free radius and a chiral, anomaly-free spectrum.
 
 **What it does not say yet.**
-- R011 is about untwisted moduli. Twisted-sector moduli (blow-up modes) are not counted here.
+- Twisted moduli: both chiral classes have **no gauge-neutral massless field** in any twisted sector. The
+  controls do have them: 3 for the unshifted model and 1 for a 517-field order-2 shift. So, apart from the
+  dilaton, every possible flat direction is charged and constrained by D-terms. This is stronger than R011,
+  which only counts untwisted moduli.
 - The gauge group SU(7) × SU(6)² × ... is far from SU(3) × SU(2) × U(1). Whether a breaking (twisted flat
   directions or a further Wilson line) leads towards Standard-Model families is open.
 - The scan is still running; other classes may appear.

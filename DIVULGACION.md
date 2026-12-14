@@ -28,9 +28,10 @@ tiene que dar exactamente cero. Ejemplo con la fuerza SU(6) «b»: cada grupo ap
 6 + 6 − 7 − 7 + 1 + 1 = 0. Y no solo esa: todas las sumas de cubos de todas las cargas dan cero a la vez. Un error de
 cálculo casi nunca produce una cancelación tan perfecta.
 
-**Qué falta.** Este modelo aún no es nuestro mundo: sus fuerzas son más grandes que SU(3) × SU(2) × U(1) y quedan
-por contar otros posibles tamaños libres más sutiles, los de los sectores «retorcidos». Pero el camino «congelar las
-dimensiones ⇒ cuatro dimensiones, y además con familias» vuelve a estar abierto, con un ejemplo concreto en la mano.
+**Qué falta.** Este modelo aún no es nuestro mundo: sus fuerzas son más grandes que SU(3) × SU(2) × U(1). También he
+mirado si hay tamaños libres más sutiles, los de las cuerdas «retorcidas», y no aparece ninguno sin carga. Así que el
+camino «congelar las dimensiones ⇒ cuatro dimensiones, y además con familias» vuelve a estar abierto, con un ejemplo
+concreto en la mano.
 
 ## 14 de diciembre (séptima sesión, antes): el segundo tipo de «empujón» tampoco crea familias
 

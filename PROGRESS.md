@@ -19,7 +19,8 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 **Qué significa.** La conclusión de la sexta sesión ("rigidez y quiralidad parecen excluirse") era falsa. La línea "rigidez ⇒ D = 4"
 vuelve a estar abierta, con un modelo concreto. Lo que queda abierto:
-- Los módulos de los sectores torcidos no están contados.
+- Las dos clases quirales no tienen ningún campo sin masa neutro en los sectores torcidos. Los controles sí los tienen (3 y 1). Así que
+  tampoco hay módulos torcidos neutros: toda dirección plana posible está cargada y la frenan los términos D.
 - El grupo gauge todavía está lejos de SU(3) × SU(2) × U(1).
 - El escaneo sigue; puede haber más clases.
 

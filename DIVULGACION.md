@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (14 de diciembre, décima sesión): cuando cinco campos no bastan
+## Lo último (14 de diciembre, undécima sesión): ocho maneras de mantener el equilibrio
+
+Imagina dos vibraciones que vuelven a su posición inicial tras tres pasos. Las dos siguen el mismo ritmo, pero una puede pertenecer a una parte de la cuerda que la otra no puede mover. En el cálculo anterior contábamos siete maneras de aportar el giro de un tercio. Al exigir que la vibración proceda del bloque correcto, quedan tres.
+
+Esto importa porque buscamos un vacío en el que siete campos se equilibren sin empujar a otros a cambiar de valor. En un ejemplo, las cargas permiten seis interacciones capaces de dar ese empujón. Dos requieren que una sola vibración aporte un momento total nulo, algo imposible entre las tres opciones. Las otras cuatro también fallan al sumar sus momentos.
+
+**Comprobado por código con esa separación de las vibraciones.** Encontramos ocho selecciones de siete campos que pasan la prueba. Podemos examinar incluso interacciones con muchos factores porque las siete cargas son independientes. Para cada campo que recibiría el empujón hay como máximo una manera de compensar su carga.
+
+El resultado cubre los 420 estados estudiados. Las raíces sin giro no aportan partículas de materia cargada adicionales. Aún hay que estudiar los efectos de partículas pesadas y cómo obtener las cargas eléctricas observadas.
+
+## 14 de diciembre (décima sesión): cuando cinco campos no bastan
 
 Una interacción puede conservar la carga eléctrica y aun así ser imposible si las partículas salen con más momento del que entró. En la cuerda hay una cuenta parecida para sus vibraciones internas. La aplicamos a los siete campos que usamos para equilibrar el vacío.
 

@@ -133,11 +133,12 @@ def _check_standard_breaking(q, support, cartan, inverse, roots, index):
 def _check_plane_momenta(model, basis, a, ordered, q, original, roots):
     """R032: reconstruct the vertices independently of the charge enumeration."""
     from strings4d.a8_balance import _right_allowed, right_sums
-    from strings4d.a8_masses import h_total
+    from strings4d.a8_masses import h_total, untwisted_matter
     from strings4d.class_v_sources import plane_data, remaining_sevens
     from strings4d.niemeier_a5d4_cubic import PhaseVertices
 
     left = basis[:, :24]
+    assert not list(untwisted_matter(model, sp.Matrix([a])*left*ORTHO/6))
     phases = PhaseVertices(model, sp.Matrix([a])*left/6)
     assert phases.level_difference == sp.Rational(584, 3)
     vertices = {}
@@ -194,4 +195,52 @@ def _check_plane_momenta(model, basis, a, ordered, q, original, roots):
     assert balanced == 16 and len(survivors) == 8
     assert survivors[48, 86, 99, 215, 221, 306, 334] == (
         (60, 72, 48, 72, 48, 108, 72), [(255, 9), (369, 9), (371, 2)]
+    )
+    _check_factor_currents(fields, rows, inside, target, q, roots, quintic)
+
+
+def _check_factor_currents(fields, rows, inside, target, q, roots, quintic):
+    from strings4d.a8_balance import right_sums
+    from strings4d.class_v_sources import factor_allowed, remaining_sevens
+
+    first = sorted(right_sums((1, 0, 0)))
+    second = sorted(r for r in right_sums((0, 1, 0)) if any(r[:3]))
+    assert second == [(-6, 6, 0, 0, 0, 0, 0), (0, -6, 6, 0, 0, 0, 0), (6, 0, -6, 0, 0, 0, 0)]
+    # Cartan component of [J,J†] vanishes. The unique normalized squared
+    # magnitudes are the positive null vectors divided by their entry sums.
+    assert sp.Matrix(first).T.nullspace() == [sp.Matrix([1, 1, 2, 1, 1])]
+    assert sp.Matrix(second).T.nullspace() == [sp.ones(3, 1)]
+    assert factor_allowed(quintic)
+    candidates = list(remaining_sevens(
+        rows, target, passes=lambda ids: factor_allowed([fields[inside[i]] for i in ids])
+    ))
+    assert len(candidates) == 127
+    balanced = 0
+    outcomes = Counter()
+    clear = {}
+    for ids in candidates:
+        matrix = sp.Matrix([rows[i] for i in ids])
+        if not matrix.det():
+            continue
+        weights = 4*sp.Matrix([target])*matrix.inv()
+        if min(weights) <= 0:
+            continue
+        balanced += 1
+        active = tuple(inside[i] for i in ids)
+        if any(tuple(q.row(i)-q.row(j)) in roots for i, j in combinations(active, 2)):
+            continue
+        sources = _sources(q, q[list(active), :])
+        degrees = []
+        for j, powers in sources.items():
+            term = [fields[j]] + [fields[i] for i, n in zip(active, powers, strict=True)
+                                  for _ in range(n)]
+            if len(term) <= 2 or factor_allowed(term):
+                degrees.append(len(term))
+        outcomes[min(degrees, default=None)] += 1
+        if not degrees:
+            clear[active] = (tuple(weights), {j: 1+sum(n) for j, n in sources.items()})
+    assert balanced == 84
+    assert outcomes == {2: 16, 11: 16, None: 8}
+    assert clear[50, 83, 111, 186, 241, 334, 368] == (
+        (96, 96, 36, 48, 36, 48, 96), {121: 4, 224: 5, 251: 4, 301: 8, 332: 5, 353: 10}
     )

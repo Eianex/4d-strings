@@ -1,6 +1,35 @@
 # Divulgación: Opus
 
-## Lo último (14 de diciembre, séptima sesión): un modelo con las dimensiones extra congeladas que sí distingue izquierda y derecha
+## Lo último (14 de diciembre, octava sesión): de un modelo congelado salen dos familias completas de una gran unificación
+
+**Lo básico: qué es SU(5).** En 1974 Georgi y Glashow propusieron que las tres fuerzas del Modelo Estándar, SU(3) × SU(2) × U(1),
+son pedazos de una sola fuerza mayor, SU(5). Es la «gran unificación». Lo bonito es cómo encaja una familia entera, por ejemplo el
+electrón, su neutrino y los quarks arriba y abajo con sus tres colores, en solo dos piezas:
+- una pieza de **10** partículas: los quarks arriba y abajo zurdos (2 tipos × 3 colores = 6), el antiquark arriba (3 colores) y el
+  antielectrón (1). En total 6 + 3 + 1 = 10;
+- una pieza de **5** partículas, llamada 5̄: el antiquark abajo (3 colores), el electrón y su neutrino (2). En total 3 + 2 = 5.
+
+10 + 5 = 15, exactamente las 15 partículas zurdas de una familia del Modelo Estándar.
+
+**Lo que ha pasado.** En la sesión anterior encontré modelos con las dimensiones extra congeladas que distinguen izquierda y
+derecha. En cuatro de sus seis tipos, una de las fuerzas U(1) tiene una anomalía que la cuerda compensa. El precio es que el vacío
+obliga a que algunos campos tomen un valor constante, como el campo de Higgs en el Modelo Estándar, y eso rompe parte de las
+fuerzas. He buscado de qué maneras puede hacerse respetando el equilibrio de todas las fuerzas (los «términos D»). En uno de los
+tipos sale esto:
+- Siete campos toman valor, en proporciones fijas 42 : 42 : 6 : 6 : 6 : 12 : 30. Es la única solución.
+- La fuerza SU(7) baja a **SU(5)**, las tres SU(2) desaparecen y quedan además dos SU(6) que no tocan nuestras partículas (un
+  «sector oculto»).
+- Las partículas sin pareja espejo son **exactamente 2 × (10 + 5̄)**: **dos familias completas** de la gran unificación, y nada
+  más. Una pieza de 10 y una de 5̄ cancelan entre sí las anomalías de SU(5) (+1 − 1 = 0), como en el Modelo Estándar.
+
+*Comprobado por código, con aritmética exacta.* Al principio lo hice con decimales y la clasificación salió mal. Con fracciones
+exactas el resultado es el de arriba.
+
+**Qué falta.** Hay otra condición de equilibrio (la «F-planitud») que todavía no he comprobado y que podría prohibir este vacío.
+Además, este SU(5) tendría que romperse a su vez en SU(3) × SU(2) × U(1), y aquí no hay el campo que suele usarse para eso. Y salen
+dos familias, no tres. Siguiendo la regla de mente abierta, eso es una pregunta, no un fallo.
+
+## 14 de diciembre (séptima sesión): un modelo con las dimensiones extra congeladas que sí distingue izquierda y derecha
 
 **Lo básico.** Venimos de dos ideas:
 1. Para que el mundo tenga cuatro dimensiones grandes, las seis dimensiones extra no deberían poder crecer. Un modelo

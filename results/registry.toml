@@ -197,3 +197,18 @@ evidence = [
   "tests/test_rigid_non_chiral.py::test_a_green_schwarz_class_is_consistent",
   "notes/d4-rigidity.md",
 ]
+
+[[result]]
+id = "R025"
+title = "Rigid A8³ class V: a D-flat vacuum cancelling the Fayet-Iliopoulos term leaves SU(5)×SU(6)²×U(1) with net chiral content 2×(10+5̄) of SU(5): two Georgi-Glashow families"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R016"]
+claim_issue = 106
+assumptions = ["D-flatness only: F-flatness and the superpotential are not checked", "the light chiral content is read from the index under the unbroken group"]
+evidence = [
+  "tests/test_rigid_non_chiral.py::test_a_fayet_iliopoulos_vacuum_leaves_two_su5_families",
+  "notes/d4-rigidity.md",
+]

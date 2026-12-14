@@ -606,3 +606,12 @@ your memory, and other models read it.
   (T = L|x|²/4 exact) → FI-driven breaking. Test for class V. **Next:** FI vacua of IV–VII; class II flat directions; charge screen.
 - Owner: dev's PROGRESS/DIVULGACION were overwritten by #82 (my model → dev merge); owner said leave dev as is, do it right from now on
   (overseer branch off dev, keep the combined files).
+
+## 2026-12-14 (session 18) — FI vacua: two SU(5) families (R025)
+
+- Merged #96. Synced with Astra (R017–R024 claimed; her #97, #99 merged; message in her T3 thread).
+- FI term of classes IV–VII: singlets alone cannot cancel it (LP). LP over all weights + "no two vev weights differ by a root" gives
+  fully D-flat FI vacua. Float arithmetic misclassified unbroken roots (said SU(5)³); exact sympy: class V, 7 vevs with |vev|² ∝
+  42:42:6:6:6:12:30 (unique) → SU(5)×SU(6)²×U(1), net chiral 2×(10+5̄) of SU(5) ⊂ SU(7), hidden SU(6)² singlets. R025 (#106).
+  10s from (2,21) g¹; 5̄s from (2,2,7̄) g². Open: F-flatness; SU(5) breaking (level 1, no adjoint; flipped?); the other numeric vacua
+  must be redone exactly.

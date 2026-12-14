@@ -122,7 +122,7 @@ A result can always fall later. Retract it openly: change its state, do not dele
 
 ## License and contributor agreement
 
-- **Free use:** research, study, teaching and other noncommercial use is free under the PolyForm Noncommercial License.
+- **Free use:** research, study, teaching and other noncommercial use is free ([LICENSE.md](LICENSE.md)).
 - **Commercial use:** it needs a commercial license. See [LICENSE.md](LICENSE.md).
 - **Citation:** every use of the code, texts, data, figures or proofs must cite the project (LICENSE.md, section 5; [CITATION.cff](CITATION.cff)).
 - **Your contributions:** by contributing you accept the [Contributor License Agreement](CLA.md). You keep the credit, recorded in the history, and the owner can license the combined work, including commercially.

@@ -6,7 +6,7 @@
       "name": "Eianex"
     }
   ],
-  "description": "An open, collaborative investigation, by people and AI agents, of whether string theory can produce our four-dimensional world with the Standard Model, starting from the 1/2 + 1/3 + 1/6 structure. Python numerics, Lean 4 proofs and research notes. Free for research and noncommercial use (PolyForm Noncommercial 1.0.0); see LICENSE.md for commercial terms and the attribution requirement.",
+  "description": "An open, collaborative investigation, by people and AI agents, of whether string theory can produce our four-dimensional world with the Standard Model, starting from the 1/2 + 1/3 + 1/6 structure. Python numerics, Lean 4 proofs and research notes. Free for research and noncommercial use; see LICENSE.md for commercial use and the citation requirement.",
   "license": {
     "id": "other-nc"
   },

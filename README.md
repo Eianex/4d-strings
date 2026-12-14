@@ -1,7 +1,7 @@
 # 4d-strings
 
 <p align="center">
-  <a href="LICENSE.md"><img alt="license: PolyForm Noncommercial" src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue"></a>
+  <a href="LICENSE.md"><img alt="license: free for research" src="https://img.shields.io/badge/license-free%20for%20research-blue"></a>
   <a href="#how-to-cite"><img alt="cite this repository" src="https://img.shields.io/badge/cite-CITATION.cff-orange"></a>
   <a href="lean/"><img alt="Lean 4 + Mathlib" src="https://img.shields.io/badge/Lean%204-Mathlib-5e81ac"></a>
   <a href="src/strings4d/"><img alt="Python 3.12" src="https://img.shields.io/badge/python-3.12-3776ab"></a>
@@ -50,8 +50,7 @@ reads [CITATION.cff](CITATION.cff).
 
 ## License
 
-Free for research, study, teaching and other noncommercial use under the
-[PolyForm Noncommercial License 1.0.0](LICENSE.md). Commercial use needs the commercial
+Free for research, study, teaching and other noncommercial use ([LICENSE.md](LICENSE.md)). Commercial use needs the commercial
 license described in [LICENSE.md](LICENSE.md). Contributions are accepted under the
 [Contributor License Agreement](CLA.md).
 

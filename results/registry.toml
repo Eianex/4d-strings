@@ -258,3 +258,18 @@ evidence = [
   "notes/d4-rigidity.md",
 ]
 
+[[result]]
+id = "R038"
+title = "The R036 vacuum extended by two 15-type vevs is D-flat and F-safe with SU(4)×SU(2)_L×SU(2)_R×SU(2)′×SU(6)×U(1)³ and two Pati-Salam families; no light vev can break further to the Standard Model (the (4̄,1,2) Higgs is missing)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R036"]
+claim_issue = 129
+assumptions = ["F-flatness by the charge test only; five twist-3 bilinears treated as harmless", "light content read from the index", "the obstruction assumes breaking by vevs of light fields only"]
+evidence = [
+  "tests/test_rigid_non_chiral.py::test_pati_salam_reaches_su4_x_su2_x_su2_but_not_the_standard_model",
+  "notes/d4-rigidity.md",
+]
+

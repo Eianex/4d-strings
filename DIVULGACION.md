@@ -40,6 +40,12 @@ corre hasta el 0,23 que se mide. *Comprobado por código*.
 Además hay campos ligeros con la forma de los Higgs que usa Pati–Salam para romperse en el Modelo Estándar. Si pueden tomar valor
 sin romper los equilibrios es *una idea por comprobar*, y es lo siguiente.
 
+**La segunda ruptura, a medias** (*comprobado por código*, R038). Al dar valor a dos campos más, el vacío baja hasta exactamente
+el grupo de Pati y Salam, SU(4) × SU(2)_L × SU(2)_R, con las dos familias intactas y sin perder los equilibrios. Para el último
+paso, hasta SU(3) × SU(2) × U(1), Pati–Salam necesita un Higgs con dos mitades, (4,1,2) y su conjugado (4̄,1,2). En este vacío solo
+existe la primera mitad, y el equilibrio D de SU(2)_R impide usarla sola. Es como tener una llave sin cerradura: el último paso no se
+puede dar con las partículas ligeras de este vacío. Toca buscar otros vacíos que tengan las dos mitades.
+
 **Por qué importa.** El SU(5) de antes chocaba con un obstáculo (las dos familias tenían cargas distintas). Aquí las dos familias
 son idénticas y el obstáculo desaparece. Es la primera vez en el proyecto que un modelo rígido da el contenido quiral exacto del
 Modelo Estándar, con la hipercarga correcta. Salen dos familias, no tres: una pregunta abierta.

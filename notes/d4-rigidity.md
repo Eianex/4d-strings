@@ -365,7 +365,7 @@ charges.
 
 ### 7.4 Second stage: the Pati–Salam group, but not the Standard Model
 
-**Status: `numerical`, exact arithmetic** (R037,
+**Status: `numerical`, exact arithmetic** (R038,
 `tests/test_rigid_non_chiral.py::test_pati_salam_reaches_su4_x_su2_x_su2_but_not_the_standard_model`;
 scratch scripts `agents/opus-5.5-high/rigid/ps2*.py`–`ps5.py`).
 

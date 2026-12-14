@@ -616,7 +616,7 @@ _PS_FIFTEENS = [  # weak-weak (Y = 0) components of a 15bar and a 15 of the SU(6
 
 
 def test_pati_salam_reaches_su4_x_su2_x_su2_but_not_the_standard_model():
-    """R037. Second stage of the R036 vacuum (class V), Pati-Salam -> Standard Model.
+    """R038. Second stage of the R036 vacuum (class V), Pati-Salam -> Standard Model.
     - Obstruction (both choices of SU(2)_R): every light SU(3) x SU(2)_L singlet with Y = 0 has
       T3_R in {0, 1/2}; exactly two (the nu^c-like lepton components of the chiral (6, 2, 2)) have
       T3_R = 1/2, and nothing has -1/2. T3_R is a Cartan generator of an unbroken non-abelian

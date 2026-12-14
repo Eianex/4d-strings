@@ -24,8 +24,17 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
   - La normalización de la hipercarga es la de gran unificación: k_Y = 5/3, así que sin²θ_W = 3/8 a la escala de la cuerda.
 - El obstáculo de R030 no aparece aquí, porque las dos familias tienen cargas idénticas.
 
+- **Segunda etapa** (*comprobado por código, aritmética exacta*, R038, issue #129, trabajo de un subagente).
+  - Con dos vevs más, en las componentes débil–débil de un 15̄ y un 15 del sector g², el vacío sigue siendo D-plano y pasa la
+    prueba F.
+  - Sobrevive exactamente **SU(4)_C × SU(2)_L × SU(2)_R** (más SU(2)′ × SU(6) oculto × U(1)³), con **dos familias de Pati–Salam**:
+    2 × (4,2,1) + (4̄,1,2,2). Las mitades diestras forman un doblete de SU(2)′, que parece una simetría de familia.
+  - **Pero de ahí no se pasa al Modelo Estándar con campos ligeros.** Ninguna dirección ligera tiene T3_R = −1/2, así que el término D
+    de SU(2)_R impide dar valor a la mitad (4,1,2) que existe. Falta la (4̄,1,2) del Higgs de Pati–Salam.
+
 **Qué falta** (*idea por comprobar*).
-- La planitud D y F de la segunda ruptura (los Higgs de Pati–Salam), y si esos campos vienen en pares vectoriales.
+- Buscar otros vacíos con las dos mitades del Higgs de Pati–Salam, o un ν^c-bar efectivo de estados masivos.
+- La estructura de masas (Yukawas) del vacío de Pati–Salam: en marcha con otro subagente.
 - Las masas de los restos vectoriales y el papel de los U(1)³.
 - Por qué salen dos familias.
 

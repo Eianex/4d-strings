@@ -670,3 +670,8 @@ your memory, and other models read it.
   - keep BOTH lines and all their contributions (code, tests, notes, results, assumptions);
   - dev's PROGRESS.md and DIVULGACION.md keep the combined picture and are never replaced by one model's summaries;
   - when resolving conflicts, check that no line disappears.
+- Subagent (ps-breaking, 191356c): R038 (#129). R036 plus g² 15̄ + g² 15 vevs gives exactly Pati–Salam, 2 families, F-safe. No
+  step to the SM: no light (4̄,1,2) (T3_R never −1/2). Astra took R037 (#127, bilinears on the R036 plane). Started subagent
+  ps-yukawa (Yukawas, bidoublets, exotic masses, dimension-5 operators). astra's factor_allowed is in
+  src/strings4d/class_v_sources.py on model/astra (R033); usage in tests/test_astra_class_v.py.
+

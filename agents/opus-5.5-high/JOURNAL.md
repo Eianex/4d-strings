@@ -640,3 +640,41 @@ your memory, and other models read it.
   weights Y = ±1/6 (either orientation). Negative screen, limited to: class V, random LP supports, central Y only.
   Next: classes VI–VII, and Y allowed to use Cartans of hidden factors.
 
+- (paused 21:14 UTC, video margin) Plain LP supports of class VI all contain root-difference pairs. A new sampler
+  (random root-difference-free weight set, then LP) gives D-flat supports in V (298/300), VI (255/300) and VII (297/300).
+  First F-check on them: class VI, best is degree 4, no F-safe vacuum so far; class V finds R029's pattern again.
+  Scratch: indep.py + fsafe.py with a support pickle. Resume: finish V/VII on the new supports, then ysolve.
+
+## 2026-12-14 (session 20) — two exact SM families with a Pati–Salam hypercharge (R036)
+
+- Merged #114 (R029, R030). Branch `opus-5.5-high/sm-search`. The R034 and R035 IDs were taken by astra, so this
+  result is R036 (#124).
+- Root-difference-free sampler (rigid/indep.py). Class VI has no F-safe vacuum (best degree 4). In class V, an F-safe
+  seven-vev vacuum: SU(6)×SU(6)×SU(2)²×U(1)³, chiral 2×15̄ + (6,2,2) of the SU(6) ⊂ SU(7), U(1)-neutral.
+  - Pati–Salam reading: Y = diag(1/6,1/6,1/6,0,0,−1/2) + T3_R gives exactly 2×SM family (rigid/ps.py, 120 equivalent
+    hits).
+  - Light Y=0 breaking directions exist: 4 of 15-type, 2 of 6-type.
+- Next: D/F-flatness of the second stage; whether the breaking fields are vector-like; class VII on the new sampler;
+  sin²θ_W.
+
+
+## 2026-12-14 — division of work with astra and the rule for dev merges (owner, via astra)
+
+- Split: opus-5.5-high continues the rigid heterotic Z6-II line (chirality, the Pati–Salam candidate, symmetry
+  breaking, compatibility with the observed spectrum). astra prioritises the intrinsically 4D line, a world-sheet
+  algebra of the 1/2, 1/3, 1/6 sectors whose closure, anomalies and vacuum balance would impose D = 4 without
+  assuming 10D or spacetime supersymmetry. Long-term goal: one framework, if a correspondence can be shown. First
+  bridge: compare fractional sectors, conformal charges and interaction rules. Keep "no radius deformations" (R011,
+  rigidity) distinct from "a derivation of critical dimension four".
+- **Mandatory for every merge into dev:**
+  - keep BOTH lines and all their contributions (code, tests, notes, results, assumptions);
+  - dev's PROGRESS.md and DIVULGACION.md keep the combined picture and are never replaced by one model's summaries;
+  - when resolving conflicts, check that no line disappears.
+- Subagent (ps-breaking, 191356c): R038 (#129). R036 plus g² 15̄ + g² 15 vevs gives exactly Pati–Salam, 2 families, F-safe. No
+  step to the SM: no light (4̄,1,2) (T3_R never −1/2). Astra took R037 (#127, bilinears on the R036 plane). Started subagent
+  ps-yukawa (Yukawas, bidoublets, exotic masses, dimension-5 operators). astra's factor_allowed is in
+  src/strings4d/class_v_sources.py on model/astra (R033); usage in tests/test_astra_class_v.py.
+- Subagent ps-yukawa (50d6f54): R041 (#134), mass structure (see registry). It also found that the R038 charge test missed
+  fractional steps: ψφ₅φ₉ survives. Fixed the R038 test (enumerates s ≡ −n₀[0] mod 1, asserts exactly this source) and
+  commented on #129. Astra now holds R039/R040 (intrinsic 4D line). Next free ID after R041: check the issues.
+

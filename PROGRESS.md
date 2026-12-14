@@ -4,6 +4,46 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 14 de diciembre de 2026 (décima sesión) · Dos familias exactas del Modelo Estándar con hipercarga de Pati–Salam
+
+**Qué se buscaba.** El SU(5) de R029 no llega al Modelo Estándar (R030). ¿Hay otros vacíos que sí?
+
+**Resultados.**
+- **Mejor muestreo** (*comprobado por código*). Los vértices del programa lineal casi siempre traían dos pesos que difieren en una raíz
+  (en la clase VI, todos). Ahora se elige primero un conjunto aleatorio sin esas parejas y luego se resuelve el programa lineal. Salen
+  vacíos D-planos en las clases V (298/300), VI (255/300) y VII (297/300). En la clase VI ninguno pasa la prueba F: el mejor tiene un
+  candidato de grado 4.
+- **Clase V, siete vevs** (*comprobado por código, aritmética exacta*, R036, issue #124,
+  `test_an_f_safe_vacuum_carries_exactly_two_standard_model_families`).
+  - |vev|² ∝ 1 : 1 : 2 : 1 : 3 : 1 : 1. Cancelan el término FI y los términos D. No hay ninguna fuente de grado ≥ 3.
+  - Grupo que sobrevive: SU(6) × SU(6) × SU(2)² × U(1)³.
+  - Contenido quiral neto: 2 × 15̄ + (6, 2, 2) del SU(6) que sale de SU(7), sin carga bajo los U(1).
+  - Lectura de Pati–Salam: SU(6) ⊃ SU(4)_C × SU(2)_L, con una SU(2) extra como SU(2)_R. Con Y = (B − L)/2 + T3_R, el contenido quiral
+    es **exactamente 2 × (Q + u^c + d^c + L + e^c)**. Funcionan las 120 asignaciones equivalentes.
+  - Hay direcciones ligeras con la forma de los Higgs de Pati–Salam (singletes de SU(3) × SU(2)_L con Y = 0).
+  - La normalización de la hipercarga es la de gran unificación: k_Y = 5/3, así que sin²θ_W = 3/8 a la escala de la cuerda.
+- El obstáculo de R030 no aparece aquí, porque las dos familias tienen cargas idénticas.
+
+- **Segunda etapa** (*comprobado por código, aritmética exacta*, R038, issue #129, trabajo de un subagente).
+  - Con dos vevs más, en las componentes débil–débil de un 15̄ y un 15 del sector g², el vacío sigue siendo D-plano y pasa la
+    prueba F.
+  - Sobrevive exactamente **SU(4)_C × SU(2)_L × SU(2)_R** (más SU(2)′ × SU(6) oculto × U(1)³), con **dos familias de Pati–Salam**:
+    2 × (4,2,1) + (4̄,1,2,2). Las mitades diestras forman un doblete de SU(2)′, que parece una simetría de familia.
+  - *Corrección:* la prueba F tenía un hueco (solo probaba pasos enteros). Con un paso fraccionario aparece **un término cúbico
+    permitido**, ψ·φ₅·φ₉. Este vacío es F-plano solo si su coeficiente es cero (*idea por comprobar*).
+  - **Masas** (*comprobado por código*, R041, issue #134). Hay un único Higgs bidoblete. Las matrices de Yukawa tienen rango ≤ 1 a
+    todos los órdenes: una familia tiene masa (grado 6, suprimida por tres vevs) y la otra es exactamente sin masa en el
+    superpotencial. Hay jerarquía, pero sin mezcla CKM, y valen m_e = m_d y m_ν = m_u. No hay operadores de dimensión 5 de
+    desintegración del protón. Algunos exóticos vectoriales no reciben masa a ningún orden.
+  - **Pero de ahí no se pasa al Modelo Estándar con campos ligeros.** Ninguna dirección ligera tiene T3_R = −1/2, así que el término D
+    de SU(2)_R impide dar valor a la mitad (4,1,2) que existe. Falta la (4̄,1,2) del Higgs de Pati–Salam.
+
+**Qué falta** (*idea por comprobar*).
+- Buscar otros vacíos con las dos mitades del Higgs de Pati–Salam, o un ν^c-bar efectivo de estados masivos.
+- La estructura de masas (Yukawas) del vacío de Pati–Salam: en marcha con otro subagente.
+- Las masas de los restos vectoriales y el papel de los U(1)³.
+- Por qué salen dos familias.
+
 ## 14 de diciembre de 2026 (novena sesión) · Un vacío que pasa también la prueba de F-planitud: siguen dos familias de SU(5)
 
 **Qué se buscaba.** Comprobar la F-planitud del vacío de la octava sesión: que ningún término del superpotencial tenga exactamente un

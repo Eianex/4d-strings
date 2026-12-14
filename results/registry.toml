@@ -243,3 +243,48 @@ evidence = [
   "notes/d4-rigidity.md",
 ]
 
+[[result]]
+id = "R036"
+title = "Rigid A8³ class V: an F-safe seven-vev vacuum (SU(6)×SU(6)×SU(2)²×U(1)³) whose whole net chiral content, 2×15̄+(6,2,2), is exactly two Standard-Model families under the Pati-Salam hypercharge Y=(B−L)/2+T3_R"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R016", "R029"]
+claim_issue = 124
+assumptions = ["F-flatness by the charge test only (independent rows, all orders)", "the light chiral content is read from the index under the unbroken group", "hypercharge built from Cartans of the unbroken SU(6) and one SU(2) (Pati-Salam embedding); the second-stage breaking vevs are not checked for D/F-flatness"]
+evidence = [
+  "tests/test_rigid_non_chiral.py::test_an_f_safe_vacuum_carries_exactly_two_standard_model_families",
+  "notes/d4-rigidity.md",
+]
+
+[[result]]
+id = "R038"
+title = "The R036 vacuum extended by two 15-type vevs is D-flat (one cubic F-term candidate) with SU(4)×SU(2)_L×SU(2)_R×SU(2)′×SU(6)×U(1)³ and two Pati-Salam families; no light vev can break further to the Standard Model (the (4̄,1,2) Higgs is missing)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R036"]
+claim_issue = 129
+assumptions = ["F-flatness by the charge test is NOT satisfied: besides five twist-3 bilinears one cubic source psi*phi5*phi9 survives (fractional step s = 1/2); the vacuum is F-flat only if its coefficient vanishes", "light content read from the index", "the obstruction assumes breaking by vevs of light fields only"]
+evidence = [
+  "tests/test_rigid_non_chiral.py::test_pati_salam_reaches_su4_x_su2_x_su2_but_not_the_standard_model",
+  "notes/d4-rigidity.md",
+]
+
+[[result]]
+id = "R041"
+title = "Mass structure of the rigid Pati-Salam vacuum (R038): one bidoublet (1,2,2,2); Yukawa matrices of rank ≤ 1 at all orders with one family allowed at degree 6 and the other with a holomorphic zero; no dimension-5 proton decay; some vector-like exotics stay massless"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R038"]
+claim_issue = 134
+assumptions = ["the R038 vacuum is F-flat (the coefficient of psi*phi5*phi9 vanishes or a nearby vacuum exists)", "couplings allowed by gauge, twist mod 6 and cubic H-momentum only (necessary rules); generic coefficients"]
+evidence = [
+  "tests/test_rigid_ps_yukawa.py",
+  "notes/d4-rigidity.md",
+]
+

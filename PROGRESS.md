@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 14 de diciembre de 2026 · Cuatro sustituciones dobles conservan el equilibrio
+
+**Comprobado por código, R023.** Retiré los dos campos comunes a las nueve fuentes candidatas. Entre 1711 pares de sustitutos neutros, solo cuatro permiten mantener activos los 17 campos restantes y compensar el término FI. Los cuatro permiten emparejar la materia cargada. Todos introducen fuentes candidatas antes de grado nueve. En tres casos aparecen a grado tres y en el otro a grado ocho.
+
+**Dos ejemplos, R024.** Al añadir tres campos en lugar de dos encontré dos conjuntos de veinte que conservan el equilibrio y el emparejamiento sin fuentes candidatas hasta grado ocho. Hay trece a grado nueve en cada uno. Falta comparar sus masas y determinar qué amplitudes se anulan. [Certificados y alcance](notes/a8-double-swap.md).
+
 ## 14 de diciembre de 2026 · La pareja aislada supera el filtro por primera vez a grado 27
 
 **Comprobado por código, R021.** Para la pareja aislada de carga de un tercio en el fondo de 19 campos, la conservación del momento izquierdo exige al menos veinte inserciones. La única combinación mínima falla al comprobar el momento derecho. No hay términos de grados 23 a 26. A grado 27 encontramos una suma permitida de raíces. Siguen siendo seis inserciones débiles y las otras diecinueve son neutras bajo ambos grupos débiles. Queda calcular la amplitud y comprobar la estabilidad del fondo. [Certificado exacto](notes/a8-isolated.md).

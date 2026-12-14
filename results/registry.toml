@@ -218,3 +218,27 @@ depends_on = ["R019"]
 claim_issue = 101
 assumptions = ["FIRST, reduced support, other eighteen fields fixed, replacements neutral under both weak factors and visible charges, strictly positive homogeneous Cartan increments"]
 evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-isolated.md"]
+
+[[result]]
+id = "R023"
+title = "A8³ simultaneous removal of both common factors gives four balanced double replacements, all with earlier source candidates"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R019", "R022"]
+claim_issue = 103
+assumptions = ["FIRST, seventeen retained fields active, two distinct unused visible and second-weak neutral fields, canonical Cartan balance for the original FI direction, elementary sphere filter only"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-double-swap.md"]
+
+[[result]]
+id = "R024"
+title = "A8³ two 20-field extensions of the retained seventeen restore the elementary source gap through degree eight"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R022", "R023"]
+claim_issue = 104
+assumptions = ["FIRST, two explicit triples only, canonical Cartan balance, elementary insertions and sphere filter"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-double-swap.md"]

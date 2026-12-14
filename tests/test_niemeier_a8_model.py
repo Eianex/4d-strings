@@ -1002,6 +1002,38 @@ def _check_double_swaps(p, fields, selected, charged, colour_pair):
         u = p[active, :]
         assert u.rank() == 15 and min(balance) > 0 and not any(sp.Matrix([balance])*u)
         assert pairing_deficit(p[charged, :], u) == (0, 0)
-        counts = source_counts(p, fields, active, colour_pair)
+        witnesses = []
+        counts = source_counts(p, fields, active, colour_pair, witnesses=witnesses)
+        _check_triple_costs(p, fixed, active, witnesses, triple)
         assert [counts[d, "right"] for d in range(3, 10)] == [0, 0, 0, 0, 0, 0, 13]
         assert counts[9, "pair_H"] == 1 and counts[9, "pair_right"] == 0
+
+
+def _check_triple_costs(p, fixed, active, witnesses, triple):
+    import networkx as nx
+
+    from strings4d.a8_family import family_currents
+    from strings4d.a8_light import triple_third_costs
+
+    ranks, total, internal = {
+        (6, 54, 28): ([17, 19, 25, 27], 22, 8),
+        (20, 42, 28): ([18, 20, 24, 26, 27], 20, 9),
+    }[triple]
+    assert len({target for _, target in witnesses}) == 13
+    assert not set.intersection(*(set(ins) for ins, _ in witnesses))
+    terms = Counter(tuple(sorted((*ins, target))) for ins, target in witnesses)
+    assert sorted(terms.values()) == [1]*(13-internal)+[internal]
+    term, = [term for term in terms if set(term) <= set(active)]
+    assert len(set(term)) == terms[term] == internal
+
+    # Move the three new neutral fields before the four weak fields.
+    order = fixed[:13]+active[-3:]+fixed[13:]
+    labels = (p*family_currents(0).T).tolist()
+    edges = triple_third_costs(p, labels, p[order, :])
+    graph = nx.Graph()
+    for limit, rank in enumerate(ranks):
+        graph.add_weighted_edges_from((i, j, w) for (i, j), w in edges.items() if w == limit)
+        assert len(nx.max_weight_matching(graph, maxcardinality=True)) == rank
+    graph.add_weighted_edges_from((i, j, w) for (i, j), w in edges.items())
+    pairs = nx.min_weight_matching(graph)
+    assert len(pairs) == 27 and sum(graph[i][j]["weight"] for i, j in pairs) == total

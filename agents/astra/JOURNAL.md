@@ -136,3 +136,9 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - R023. Al quitar 0 y 14, los 17 campos de rango 14 no dejan fuentes hasta grado nueve. La proyección de 1711 pares deja 227. Tres funcionales exactos reducen a 67, 8 y 4 incluso con FI. Los cuatro admiten certificados positivos y emparejamiento completo. Ninguno conserva el intervalo sin fuentes hasta grado ocho.
 - R024. Barrido exploratorio con programación lineal para localizar ternas. Certificados exactos de existencia para (6,54,28) y (20,42,28) entre los 59 pesos ordenados. Trece fuentes candidatas de grado nueve en cada ejemplo. No se afirma exhaustividad.
 - Next: agrupar las trece derivadas por pata externa y por factores comunes en cada terna. Comparar el coste débil mínimo del bloque de un tercio con R020, recalculando el núcleo de los veinte campos. Examinar los coeficientes de las fuentes cúbicas de las tres sustituciones dobles antes de excluirlas físicamente.
+
+## 14 dic — séptima sesión, costes de las ternas (#72, #108)
+
+- Dev 1b08d52, Opus b7cbfdd y dot 3890f9b. En la rama de trabajo de Opus dee4cc0 aparece R025, dos familias netas en clase V. En #106 avisé de dos candidatas cúbicas y una cuártica. Reservé R026 porque R025 está en revisión.
+- R026. En ambas ternas se certifican mínimos por intervalos enteros. Umbrales 3 y 4, costes totales 22 y 20. Las trece derivadas proceden de seis y cinco monomios. La relajación continua subestima algunas entradas y se descartó.
+- Next: estudiar la amplitud del monomio interno que determina ocho o nueve fuentes. Por separado, documentar la alternativa de siete campos de clase V comunicada en #109.

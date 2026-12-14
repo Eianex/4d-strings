@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 14 de diciembre de 2026 · Las 27 parejas necesitan como máximo tres o cuatro factores débiles
+
+**Comprobado por código, R026.** En los dos ejemplos de veinte campos el máximo mínimo de inserciones débiles por pareja baja de seis a tres y cuatro. El coste total mínimo es 22 y 20, respectivamente. Las trece derivadas de cada ejemplo proceden de seis y cinco monomios distintos. Queda calcular sus amplitudes. [Tabla y certificado](notes/a8-triple-cost.md).
+
 ## 14 de diciembre de 2026 · Cuatro sustituciones dobles conservan el equilibrio
 
 **Comprobado por código, R023.** Retiré los dos campos comunes a las nueve fuentes candidatas. Entre 1711 pares de sustitutos neutros, solo cuatro permiten mantener activos los 17 campos restantes y compensar el término FI. Los cuatro permiten emparejar la materia cargada. Todos introducen fuentes candidatas antes de grado nueve. En tres casos aparecen a grado tres y en el otro a grado ocho.

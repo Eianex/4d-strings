@@ -242,3 +242,15 @@ depends_on = ["R022", "R023"]
 claim_issue = 104
 assumptions = ["FIRST, two explicit triples only, canonical Cartan balance, elementary insertions and sphere filter"]
 evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-double-swap.md"]
+
+[[result]]
+id = "R026"
+title = "A8³ twenty-field examples lower the third-charge weak matching threshold to three and four; thirteen derivatives reduce to six and five monomials"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R020", "R024"]
+claim_issue = 108
+assumptions = ["FIRST, two specific R024 supports, elementary nonnegative powers, charge matching and necessary sphere filters only"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-triple-cost.md"]

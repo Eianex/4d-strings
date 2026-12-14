@@ -453,7 +453,7 @@ the five bilinears of §7.4 and **one cubic source**, ψ·φ₅·φ₉:
 - φ₉ is the 15 component;
 - the twists add up to 1 + 3 + 2 = 6, and the H-momenta add up to (1, 1, 1).
 
-In the R037 parametrisation n₀ = (−½, −½, 1, −1, 0, −½, −½, −1, 0), and the step s = ½ that gives
+In the R038 parametrisation n₀ = (−½, −½, 1, −1, 0, −½, −½, −1, 0), and the step s = ½ that gives
 n = (0,0,0,0,1,0,0,0,1) was skipped. So F_ψ = λ⟨φ₅⟩⟨φ₉⟩, and the nine-vev vacuum is F-flat only if λ = 0. Neither
 the rules of `z6ii_flat.r_rule_allows` (rule A needs no g³ field, rule B needs only g⁰ and g³ fields) nor the
 selection rules used here forbid it. The family-number and group-theory results of §7.4 are untouched, but the

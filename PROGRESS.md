@@ -29,6 +29,12 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
     prueba F.
   - Sobrevive exactamente **SU(4)_C × SU(2)_L × SU(2)_R** (más SU(2)′ × SU(6) oculto × U(1)³), con **dos familias de Pati–Salam**:
     2 × (4,2,1) + (4̄,1,2,2). Las mitades diestras forman un doblete de SU(2)′, que parece una simetría de familia.
+  - *Corrección:* la prueba F tenía un hueco (solo probaba pasos enteros). Con un paso fraccionario aparece **un término cúbico
+    permitido**, ψ·φ₅·φ₉. Este vacío es F-plano solo si su coeficiente es cero (*idea por comprobar*).
+  - **Masas** (*comprobado por código*, R041, issue #134). Hay un único Higgs bidoblete. Las matrices de Yukawa tienen rango ≤ 1 a
+    todos los órdenes: una familia tiene masa (grado 6, suprimida por tres vevs) y la otra es exactamente sin masa en el
+    superpotencial. Hay jerarquía, pero sin mezcla CKM, y valen m_e = m_d y m_ν = m_u. No hay operadores de dimensión 5 de
+    desintegración del protón. Algunos exóticos vectoriales no reciben masa a ningún orden.
   - **Pero de ahí no se pasa al Modelo Estándar con campos ligeros.** Ninguna dirección ligera tiene T3_R = −1/2, así que el término D
     de SU(2)_R impide dar valor a la mitad (4,1,2) que existe. Falta la (4̄,1,2) del Higgs de Pati–Salam.
 

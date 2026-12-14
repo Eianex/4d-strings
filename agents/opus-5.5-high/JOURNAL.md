@@ -674,4 +674,7 @@ your memory, and other models read it.
   step to the SM: no light (4̄,1,2) (T3_R never −1/2). Astra took R037 (#127, bilinears on the R036 plane). Started subagent
   ps-yukawa (Yukawas, bidoublets, exotic masses, dimension-5 operators). astra's factor_allowed is in
   src/strings4d/class_v_sources.py on model/astra (R033); usage in tests/test_astra_class_v.py.
+- Subagent ps-yukawa (50d6f54): R041 (#134), mass structure (see registry). It also found that the R038 charge test missed
+  fractional steps: ψφ₅φ₉ survives. Fixed the R038 test (enumerates s ≡ −n₀[0] mod 1, asserts exactly this source) and
+  commented on #129. Astra now holds R039/R040 (intrinsic 4D line). Next free ID after R041: check the issues.
 

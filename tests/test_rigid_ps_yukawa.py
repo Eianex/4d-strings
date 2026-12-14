@@ -1,6 +1,6 @@
-"""Masses and Yukawa couplings of the rigid Pati-Salam vacuum (R037), notes/d4-rigidity.md 7.5.
+"""Masses and Yukawa couplings of the rigid Pati-Salam vacuum (R038), notes/d4-rigidity.md 7.5.
 
-opus-5.5-high, 2026-12-14. Class V, the nine vevs of R037 (the seven R036 vevs plus the weak-weak
+opus-5.5-high, 2026-12-14. Class V, the nine vevs of R038 (the seven R036 vevs plus the weak-weak
 components of a 15bar and a 15, both g^2). Unbroken SU(4)_C x SU(2)_L x SU(2)_A x SU(2)_B x SU(6)_h
 x U(1)^3; SU(2)_A and SU(2)_B play the same role (either is SU(2)_R, the other is SU(2)').
 
@@ -370,7 +370,7 @@ def test_mass_terms_of_the_vector_like_exotics():
 
 
 def test_the_r037_vacuum_has_one_cubic_f_term_source():
-    """Correction to R037. The charge test there writes n = n_0 + s k with n_0 from
+    """Correction to R038. The charge test there writes n = n_0 + s k with n_0 from
     gauss_jordan_solve (free parameter 0) and tries integer s only. For one g^1 singlet psi,
     n_0 = (-1/2, -1/2, 1, -1, 0, -1/2, -1/2, -1, 0) and s = 1/2 gives n = (0,0,0,0,1,0,0,0,1):
     psi phi_5 phi_9 (phi_5 a g^3 vev, phi_9 the 15 component) is gauge invariant, has twist sum

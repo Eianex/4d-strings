@@ -626,7 +626,9 @@ def test_pati_salam_reaches_su4_x_su2_x_su2_but_not_the_standard_model():
       those with B - L = +1 have T3_R = 0, so no Y' = Y + (U(1)s) helps either: D_{B-L} < 0.
     - What does work: a 15bar + 15 pair (weak-weak components, both from g^2) added to the seven
       vevs. One relation k = (1,1,-2,2,2,1,1,2,2) with mixed signs: no monomial of vevs alone; the
-      D-terms vanish with |vev|^2 ratios 3:3:2:4:8:3:3:2:2; the charge test leaves only bilinears.
+      D-terms vanish with |vev|^2 ratios 3:3:2:4:8:3:3:2:2. The charge test leaves bilinears and ONE
+      cubic source psi * phi_5 * phi_9 (fractional step s = 1/2): F-flat only if its coefficient
+      vanishes (correction found by the ps-yukawa subagent, notes 7.5).
       Unbroken SU(4)_C x SU(2)_L x SU(2)_R x SU(2)' x SU(6)_h x U(1)^3, rank 14, and the net chiral
       content is exactly two Pati-Salam families, 2 x (4, 2, 1) + (4bar, 1, 2, 2) with SU(2)' acting
       as a family symmetry on the right-handed part; the U(1)s do not act on it. The other two
@@ -742,6 +744,7 @@ def test_pati_salam_reaches_su4_x_su2_x_su2_but_not_the_standard_model():
     w = [sp.Rational(3), 3, 2, 4, 8, 3, 3, 2, 2]  # |vev|^2 ratios
     assert sp.Matrix([w]) * M == -L / 6 and all(x > 0 for x in w)
     tw = [info[q][0] for q in V]
+    sources = []
     for q, _, _ in fields:  # charge test with one relation: n = n0 + s k
         if q in V:
             continue
@@ -752,10 +755,15 @@ def test_pati_salam_reaches_su4_x_su2_x_su2_but_not_the_standard_model():
         n0 = n0.subs({f: 0 for f in free})
         lo = max(-a / b for a, b in zip(n0, k, strict=True) if b > 0)
         hi = min(-a / b for a, b in zip(n0, k, strict=True) if b < 0)
-        for s in range(int(sp.ceiling(lo)), int(sp.floor(hi)) + 1):
-            n = n0 + s * k
-            if all(x.is_integer for x in n):
-                assert sum(n) == 1  # bilinears only
+        s0 = -n0[0]  # k[0] = 1, so an integer n needs s = -n0[0] mod 1 (s may be fractional)
+        for j in range(int(sp.ceiling(lo - s0)), int(sp.floor(hi - s0)) + 1):
+            n = n0 + (s0 + j) * k
+            if all(x.is_integer and x >= 0 for x in n) and sum(n) >= 2:
+                sources.append((1 + sum(n), info[q][0], tuple(n)))
+    # beyond bilinears exactly one source survives: psi * phi_5 * phi_9 (g^1 singlet, s = 1/2),
+    # allowed by Z6 (1 + 3 + 2) and H-momentum: F-flatness needs its coefficient to vanish
+    assert [(d, t) for d, t, _ in sources] == [(3, 1)]
+    assert sources[0][2] == (0, 0, 0, 0, 1, 0, 0, 0, 1)
     for other in [
         "0 0 7/6 1 -1/2 0 0 0 1 0 0 0 0 0 0 2/3 1/2 2 -8/3 0 7 0",
         "0 0 1/6 -1 1/2 0 0 0 1 0 0 0 0 0 0 2/3 1/2 6 -20/3 0 8 0",

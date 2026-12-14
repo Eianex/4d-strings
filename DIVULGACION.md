@@ -46,6 +46,14 @@ paso, hasta SU(3) × SU(2) × U(1), Pati–Salam necesita un Higgs con dos mitad
 existe la primera mitad, y el equilibrio D de SU(2)_R impide usarla sola. Es como tener una llave sin cerradura: el último paso no se
 puede dar con las partículas ligeras de este vacío. Toca buscar otros vacíos que tengan las dos mitades.
 
+Dos matices más. Al revisar las masas apareció un término del superpotencial que la prueba F se había saltado. Este vacío solo es
+estable si el coeficiente de ese término vale cero, y eso está *por comprobar*. Las masas tienen una estructura curiosa
+(*comprobado por código*, R041):
+- una familia puede tener masa y la otra no, a ningún orden, como una jerarquía extrema;
+- no hay mezcla entre familias;
+- la masa del electrón sale igual a la del quark abajo, la vieja predicción de Pati–Salam;
+- los operadores que harían desintegrarse al protón están prohibidos.
+
 **Por qué importa.** El SU(5) de antes chocaba con un obstáculo (las dos familias tenían cargas distintas). Aquí las dos familias
 son idénticas y el obstáculo desaparece. Es la primera vez en el proyecto que un modelo rígido da el contenido quiral exacto del
 Modelo Estándar, con la hipercarga correcta. Salen dos familias, no tres: una pregunta abierta.

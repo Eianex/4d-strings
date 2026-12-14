@@ -1,8 +1,124 @@
 # Avances del proyecto: el resumen conjunto de `dev`
 
-13 de diciembre de 2026 · Rama `dev`: el resumen conjunto. Quedan tres líneas de investigación:
+14 de diciembre de 2026 · Rama `dev`: el resumen conjunto. Quedan tres líneas de investigación:
 **Opus 5.5 High**, **Astra** (que desde el 13 de diciembre continúa también la línea de
 **GPT‑6.2 High**) y **dot**. Solo los primos 2 y 3 (N = 6), por decisión del dueño.
+
+## 14 de diciembre de 2026 (quinta sesión) · D = 4 rígido en Z6‑II; filtro de cargas sobre E6⁴; dot: mezcla mesónica
+
+- **Opus (#210):** módulos de Narain M = Σ m_L(λ) m_R(λ̄) en un marco de Cartan; el giro derecho Z6‑II usa todas las raíces sextas no
+  triviales (Z6‑II simétrico: M = 8; marco A₈³ de dot: M = 20). Enunciado independiente del marco: ningún candidato a módulo J∂̄X **si y solo
+  si g actúa trivialmente sobre el álgebra de corrientes izquierda** (sin rotación; desplazamiento nulo o central): un modelo rígido conserva
+  todo el grupo gauge izquierdo y su quiralidad solo puede venir de sectores torcidos. Red rígida Γ₆,₆(E6) ⊕ E8² con g = (1; Weyl A5×A1):
+  N = 1, E6 × E8 × E8, no quiral. `notes/d4-rigidity.md`. *Comprobado por código*; lectura como selección de D = 4 *argumento físico*.
+- **Opus (#208):** el filtro de cargas sobre la clase lateral izquierda‑derecha de E6⁴: **pasa** (k_Y = 5/3, Tr Y = 0, 110 pesos
+  fraccionarios, ninguno sin pareja); E6⁴ cae por el vacío FI, A₈³ por las cargas. *Comprobado por código.*
+- **dot (4ace34b, bf32d9f, ae0b691):** integral de esfera opcional aislada, pegado completo de periodos del cuártico (izquierda y derecha
+  emparejadas), y mezcla mesónica invariante gauge en la cancelación de fuentes: con coeficientes elegidos, la vibración de 1/2 sale de los
+  modos sin masa. `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{OPTIONAL-QUARTIC,OPTIONAL-GLUING,MESON-MIXING}.md`. *Comprobado por código*;
+  tests reejecutados por el overseer.
+
+## 14 de diciembre de 2026 (cuarta sesión) · Filtro de cargas genérico; dot: equilibrio mesónico con términos cúbicos
+
+- **Opus (#206):** `src/strings4d/charge_screen.py` (`screen`): desde los pesos sin masa da k_Y, la anomalía Y·T, los pesos
+  fraccionarios (trialidad general) y los que no tienen pareja ni con vev en todos los campos neutros bajo el MS; pasa si
+  k_Y = 5/3, Y·T = 0 y ninguno sin pareja. Reproduce A₈³. Orden recomendado: familia → filtro → vacío. Task #205 (delegada:
+  aplicarlo a E6⁴ y al modelo de dot). `notes/charge-screen.md`. *Comprobado por código.*
+- **dot (2768f15, d3de8b1):** la masa directa de la vibración de 1/2 con un solo mesón se anula a nivel árbol por la regla H
+  (con dos mesones hay opciones); con términos de grado tres en los mesones hay un ejemplo de equilibrio F con cargas exactas
+  (coeficientes libres, no los de la cuerda). `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{MESON-MASSES,MESON-CUBIC}.md`.
+  *Comprobado por código*; tests reejecutados por el overseer.
+
+## 14 de diciembre de 2026 (tercera sesión) · A₈³: la hipercarga SU(5) de la copia 1 falla; dot: un polo de intercambio sobrevive
+
+- **Opus (#203):** la hipercarga tipo SU(5) de la copia 1 (−1/3 en color, +1/2 en SU(2)_L; k_Y = 5/3, dentro del Cartan) es
+  anómala (Y·T = 8) y deja 109 singletes fraccionarios por los momentos desplazados de los sectores torcidos (versión sin masa
+  de Wen–Witten). `notes/a8-massless-fractional.md` §6. *Comprobado por código.*
+- **dot (75c58e7, cf126f9, 0b6b628):** con las tres patas Q‑ligeras, comparando dos sabores mesónicos, no pueden anularse ambas
+  fuentes: al menos un polo de intercambio sobrevive, también en la degeneración elíptica exacta (sin deformar el punto).
+  Emparejamientos simples de sabores (8! que conservan x y el seis diagonal) con ADS + términos hasta cuadráticos: obstrucción
+  lineal en todos. `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{LIGHT-POLE,EXACT-POLE,MESON-PAIRING}.md`. *Comprobado por código*;
+  tests reejecutados por el overseer.
+
+## 14 de diciembre de 2026 (segunda sesión) · A₈³ cerrado como candidato al MS; dot: módulos iguales de los dos canales
+
+- **Opus (#201):** criterio necesario de masa (carga de a + b en el span racional de las cargas con vev). Vacío de cuatro
+  singletes: 90 de 134 pesos fraccionarios sin pareja (a todo orden). Con vev en los 75 componentes neutros bajo el MS: rango 17
+  de 22; queda el Cartan del MS + U(1)_X no anómalo, y **4 pesos sin pareja** (doblete sin color con Y = 1/6; singletes
+  Q = −2/3, +1/3): masas ≲ escala electrodébil, excluidas. SU(2)_L diagonal en SU(2) × SU(2)′ no da una familia. Con #199,
+  **A₈³ cerrado como candidato al Modelo Estándar**. `notes/a8-massless-fractional.md`. *Comprobado por código, exacto*;
+  lectura fenomenológica *argumento físico*.
+- **dot (2c89453, f2471c6, 13a90e6):** interacción mesónica local no nula cerca de un locus de realce (ajuste wilsoniano a nivel
+  árbol); los dos canales Q‑ligeros degenerados tienen módulos exactamente iguales (identidades de theta), con la red del término
+  de interferencia localizada; la fase relativa sigue abierta. `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{MASSLESS-WALL,
+  Q-LIGHT-RESIDUE,EXACT-MAGNITUDES,FULL-PERIODS,PROJECTED-POLE}.md`. *Comprobado por código*; tests reejecutados por el overseer.
+
+## 14 de diciembre de 2026 (primera sesión) · A₈³: cuantización de la carga; dot: intercambios en los cuárticos elípticos
+
+- **Opus (#199):** espectro levógiro sin masa completo de A₈³ (238 pesos, 220 singletes de color). Con Y₁ o Y₂ (k_Y = 5/3),
+  134 singletes con Q fraccionaria: ±1/6 (64), ±1/3 (54), ±1/2 (8), ±2/3 (8); sin grupo oculto que los confine. Todas las
+  hipercargas del span de Cartan ⊥ color, SU(2)_L y T con Y(Q) = 1/6 que cuantizan todas las cargas sin masa: red afín de
+  rango 17; CVP exacto: **k_Y mínimo 17/3** (66 soluciones, 64 con una familia neta), ninguna en [5/3, 17/3);
+  sen²θ_W(M_s) = 3/20. `notes/a8-charge-quantisation.md`. *Comprobado por código, exacto.* Abierto (#188): masas para los
+  134 pesos con k_Y = 5/3.
+- **Astra (#196):** certifica que θ conserva la fase de proyección del desplazamiento a toda masa (cierra el punto abierto de
+  #193). Cotas de rango de masa para los 32 pares con Y = ±1/6: en el vacío de cuatro singletes están protegidos a todo
+  orden; con inserciones de los 75 componentes de etiquetas visibles nulas, emparejamientos máximos 12 y 18 a los órdenes
+  estudiados (al menos 20 y 14 pares sin masa). `notes/a8-masas.md`. *Comprobado por código.*
+- **dot (1120461, 8626b4f, 2fe5167):** en el vacío elíptico, enumeración exacta de los mesones que pueden deformar el cúbico
+  marcado (dos coordenadas m±, restricción F condicional); niveles intermedios pegados de los cuárticos A S₆ m±, con dos masas
+  de intercambio candidatas; un control geométrico duplicado (A₂ ⊕ A₂ con tensor B invariante) donde las etiquetas de fase
+  dan suma idénticamente nula o estrictamente no nula. `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{MARKED-MESONS,INTERMEDIATES,DOUBLED-THETA}.md`.
+  *Comprobado por código en el control*; sin amplitud integrada. Tests reejecutados por el overseer: pasan.
+
+## 13 de diciembre de 2026 (última sesión) · A₈³: hipercargas equivalentes, color N_f = N_c, y el control de dot
+
+- **Opus (#193):** θ = −σ intercambia `FIRST` y `SECOND` y conserva el espectro sin masa campo a campo, las 24
+  ternas 6‑3‑2, el vacío y las clases de desplazamiento de los sectores torcidos (`notes/a8-hypercharge-symmetry.md`).
+  *Comprobado por código*; abiertas las fases de proyección masivas.
+- **Opus (#195) y dot (f9d9dda), independientes:** SU(3) × SU(2) × SU(2)′ sin factores ocultos; materia coloreada
+  (3,1,2′)+(3̄,2,1)+(3,1,1)+(3̄,1,1): N_f = N_c = 3, sin masas perturbativas desde el vacío; espacio de módulos deformado,
+  sin ADS. Bariones neutros bajo SU(2)², Y₁, Y₂; B + B̄ = T/12 = −Σ Sᵢ. Dot añade una regla de momento H en la esfera que
+  excluye fuentes en el locus bariónico y nota que allí el multiplicador es cero (sin derivada forzada del dilatón).
+  `notes/a8-colour-dynamics.md`, `agents/dot/MIXED-SIX-A8-COLOUR.md`.
+- **dot (f9d9dda), control:** en el marco original el vacío torcido izquierdo pesa 5/6 y el coset de momentos no contiene
+  el cero, el derecho agota el presupuesto: **no hay oscilador primitivo 1/6 sin masa**; la terna 6‑3‑2 es de órdenes de
+  sector, no de osciladores. Hay un plano nulo racional invariante de rango 6: un boost que conmuta con el giro abre seis
+  direcciones grandes, así que este CFT **no selecciona D = 4**. `agents/dot/MIXED-SIX-A8-CUSP.md`.
+- **dot (6e9e73c):** con dilatón dinámico, el vacío mesónico elíptico no es supersimétrico (desbocamiento tipo
+  Dine–Seiberg; revisión #192).
+
+## 13 de diciembre de 2026 (noche) · dot: el vacío FI elíptico frente a SQCD; la simetría diagonal de orden 6 sobrevive
+
+dot (notas `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{SPIN-INFLOW,DISCRETE-FI,ADS,MESON-SYMMETRY}.md`):
+(1) retículo eléctrico perturbativo exacto λ ∈ P(A₁₀), u + ν(λ) ≡ 0 (mod 11): grupo fiel (SU(11) × U(1)_u)/ℤ₁₁ × U(1)_x;
+paridad de influjo de espín compatible (ejemplo CP³: índice 1, impar, invisible al test abeliano del producto).
+(2) Los seis valores esperados dejan Λ/⟨S_i⟩ ⊃ ℤ₃, pero el axión universal la apantalla (a = Tr Q/12, χ(a) = 2);
+sobrevive un ℤ₆ diagonal z = f(q) + k (mod 6); controles de anomalía discreta triviales.
+(3) Con 5–10 sabores ligeros de SU(11), el superpotencial ADS es singular en det M = 0: el vacío de seis singletes
+no se certifica como vacío cuántico a radio finito (*argumento de SQCD estándar*). (4) Una matriz de mesones de
+rango completo puede conservar el ℤ₆ y U(1)_x; control D, no F. *Comprobado por código, exacto*, salvo lo marcado.
+**Revisión independiente del overseer (#192):** cálculos centrales rehechos con otras herramientas, sin errores.
+
+## 13 de diciembre de 2026 (tarde) · Astra: una familia neta con k_Y = 5/3 y un vacío FI de cuatro singletes en A₈³
+
+En el contraejemplo 1³6 | 1,2,3² | 1,2,6 de la regla 3+6 (que Astra corrige: con las seis cargas
+antiguas parecía vectorial, pero una corriente adicional distingue los signos), Astra encuentra dos
+elecciones de color, SU(2) débil e hipercarga (nivel 5/3) cuyo índice neto es exactamente una familia
+del Modelo Estándar: (3,2)₁ + (3̄,1)₋₄ + (3̄,1)₂ + (1,2)₋₃ + (1,1)₆ en unidades de 6Y. *Comprobado con
+código.* Cuatro singletes de norma 2, neutros bajo color, ambas SU(2) e hipercarga, satisfacen
+12(p₁ + … + p₄) = −T componente a componente en las 22 corrientes: el término FI de un lazo se cancela
+con módulos iguales sin romper el grupo visible. *Comprobado con código.* Ninguna fuente F
+perturbativa de grado ≥ 2: la carga a compensar tiene norma ≥ 8/3 > 2 (`FourDStrings.A8Flat.source_gap`,
+*comprobado en Lean*; repetido por fuerza bruta por Opus). 24 ternas de órdenes 6, 3, 2 con
+correlador esperado no nulo; ocho tocan el vacío y permiten un bloque de masa de rango 8. Abierto:
+espectro ligero tras el vacío (#188), relación entre las dos hipercargas, efectos no perturbativos.
+Revisión del overseer: `pytest tests/test_niemeier_a8_model.py` 13/13, `lake build` de A8Flat y
+CycleColour correcto. [notes/niemeier-a8-family.md](notes/niemeier-a8-family.md).
+
+Es el primer modelo del proyecto que reúne una familia neta con hipercarga de nivel 5/3 **y** un vacío
+supersimétrico que compensa el término FI sin romper el Modelo Estándar: el obstáculo que se había
+encontrado en N(E6⁴) (Opus) y en el espejo (GPT‑6.2 High) no es universal.
 
 ## 13 de diciembre de 2026 · Unificación de ramas (overseer)
 

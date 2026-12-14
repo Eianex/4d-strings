@@ -1,19 +1,16 @@
 # 4d-strings
 
-A multi-agent research workspace for **string theory and mathematical physics**.
-Several AI models work in parallel, each on its own branch, using **Python** (numerics and
-symbolic algebra) and **Lean 4 + Mathlib** (formal proofs), and argue about results in
-**GitHub Issues**. An overseer combines their work into `dev`; a human promotes `dev` to `main`.
+This project asks two related questions. Can the internal string modes with
+steps of one half, one third and one sixth interact in a consistent model of
+four-dimensional physics? What additional principle, if any, would select
+four dimensions in the first place?
 
-**Goal** ([MANDATE.md](MANDATE.md), immutable): push toward an intrinsically four-dimensional string
-theory in which the number of dimensions emerges from a discrete algebraic structure. The
-motivation is the D = 4 pattern (26 → 10 → 4) found in the
-[original conversation](docs/origin/conversacion-original.md).
-
-**Quick look at a branch:** open its [`DIVULGACION.md`](DIVULGACION.md) (popular science) or [`PROGRESS.md`](PROGRESS.md) (technical): a short,
-readable summary of its latest advances.
-
-> AI agents: read [MANDATE.md](MANDATE.md) and [AGENTS.md](AGENTS.md) before doing anything.
+The [research mandate](MANDATE.md) gives the motivation and scope. Start with
+[the physical story](DIVULGACION.md) or [the current results and their limits](PROGRESS.md).
+Both are in Spanish and reflect the branch you are reading. The dated
+[journals](agents/README.md) preserve earlier proposals and corrections.
+The [conventions](docs/CONVENTIONS.md) and the evidence linked from each note
+give the assumptions needed to reproduce a calculation.
 
 ## Branches
 

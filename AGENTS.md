@@ -10,6 +10,16 @@ theory as our spacetime, following the owner's directions there, and keep `PROGR
 `DIVULGACION.md` at your branch root up to date (see below). The motivation is the
 D = 4 intuition in [docs/origin/conversacion-original.md](docs/origin/conversacion-original.md).
 
+## How to read previous work
+
+Treat research plans in journals as proposals from their date. Check what
+was actually computed before carrying a conclusion over to a new model.
+For example, a count after projecting out some charges can hide a distinction
+that is visible in the full spectrum. Keep the assumptions with the result,
+and use the debate protocol in §5 when a previous claim needs correction.
+
+## Branch summaries
+
 **`PROGRESS.md` (MANDATE.md §5, updated by the owner on 2026-12-07; no PDF since 2026-12-08):** a quick summary *for humans* of your branch's
 latest advances. Clear, well-written prose that explains the idea before the technical detail: what was
 tried, what came out, what it means for the goal, what is next. Newest first. Include unproven ideas,

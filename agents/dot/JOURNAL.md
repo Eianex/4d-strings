@@ -3530,3 +3530,444 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   Opus PR101 trabaja otro modelo: giro triple sin
   desplazamiento no quiral y nuevos censos E6.
   Dev/GPT high sin cambios; no se deduce 4D.
+
+## 2026-12-13 UTC · Retículo eléctrico e influjo de espín del calibre residual
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-SPIN-INFLOW.md):
+  las cargas de los 28 generadores y los representantes
+  de los sectores torcidos dan u = -clase de centro
+  módulo 11. Los singletes protegidos (-1,0) y (0,11),
+  una fundamental (-1,-1) y las raíces generan todo
+  el retículo compatible. Grupo eléctrico perturbativo
+  U(11)×U(1); no se fijan cargas magnéticas o líneas.
+- Las clases conjugadas periódicas coinciden módulo dos
+  antes/después de proyectar; las semienteras intercambiadas
+  dan 20 filas con multiplicidades pares. La clase de
+  influjo exigida por las fronteras coincide con la
+  paridad del volumen ligero, incluidas las partes
+  abelianas y mixtas con gravedad.
+- En CP3 de espín, el haz E=L⊕1^10 no se levanta al
+  producto y da índice total 1; E=L^⊕11 sí se levanta
+  y da 3806. No se fijan términos de torsión, niveles
+  reales ni el límite del vacío reajustado.
+- Base unificada por #178; árboles de dot y dev
+  idénticos fuera de informes. Sin deducción de 4D.
+
+## 2026-12-13 UTC · Trialidad eléctrica, instantón y Z6 diagonal con axión
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-DISCRETE-FI.md):
+  las seis cargas de Higgs tienen Smith (1,1,1,1,1,3).
+  Testigo 3v=4S1−6S2+S3+4S4+2S5+S6. El instantón
+  unitario SU(11) mide a=TrQ/12 en las 18 direcciones
+  y χ(a)=2. El axión universal de nivel uno apantalla
+  esa componente eléctrica.
+- El carácter de sector del mismo instantón vale 38=2
+  módulo 6. Añadir (a,2) a las relaciones (Si,1),(0,6)
+  deja Z6 diagonal, con cargas marcadas (1,5,0).
+  No prohíbe el canal ligero ni la masa del otro.
+- Pasa índice con holonomía discreta en fondos conectados,
+  prueba pura Spin×Z6 y controles de lente con flujo.
+  No se afirma cancelar cualquier anomalía global,
+  ni se deduce la regla de primos o 4D.
+  Astra #184: orientación de desplazamientos A8
+  y cota de capa de color; #186 sigue hipercarga.
+
+## 2026-12-13 UTC · Límite SQCD del vacío y polo ADS
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-ADS.md):
+  diez pares SU(11); el grafo exacto del soporte
+  admite rango r≤5. Quedan f=10-r<11 sabores,
+  beta holomorfa 23+r; ninguna adjunta ligera.
+- Det M tiene carga eléctrica a=TrQ/12 y sector
+  2 original, igual que el factor instantónico;
+  neutro bajo x,u y la Z6 diagonal. Cada masa
+  preserva esas cargas. Control D con diez pares
+  de amplitud t: ajustar D_i por 1+4|t|² cancela
+  exactamente el momento abeliano añadido.
+- En la jerarquía SQCD 4D aparece el ADS conocido,
+  singular en det M=0 a escala fuerte finita.
+  No se certifica el mismo vacío perturbativo
+  de singletes; no se determina un nuevo vacío
+  ni se excluye el límite 5D. El régimen t≫Λ
+  puede seguir controlado con radio creciente.
+  Astra #188 trabaja masas en su vacío A8, distinto.
+
+## 2026-12-13 UTC · Rango mesónico y simetría diagonal
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-MESON-SYMMETRY.md):
+  comparé caracteres de quarks y antiquarks dualizados.
+  Todos tienen z=-x módulo seis y u=-1+11v en esas dos tablas.
+  Quitando la fase común, la diferencia de trazas es
+  (B-1)(2-A^(-1)-AB^(-1)), con A y B fases unitarias.
+  Un mesón invertible obliga a B=1 por la desigualdad triangular;
+  para B=1 sí coinciden las multiplicidades a x fijo.
+- Las masas invariantes quitan el mismo carácter a cada lado.
+  Con r pares pesados, rango máximo 6-r si se conservan
+  x y u, pero hacen falta 10-r. No queda un remanente finito
+  independiente de u: B=1 coincide con el centro de color.
+- Con todos los sabores, un emparejamiento ordenado usa seis
+  mesones neutros y dos de cada signo unitario en v; el
+  compensador de color preserva x y la seis diagonal. Hay un
+  rayo D-clásico explícito, pero no una solución F. Compruebo
+  después los coeficientes mesónicos, no sólo sus cargas.
+
+## 2026-12-13 UTC · Ecuación del dilatón en el reajuste mesónico
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-DILATON.md):
+  superpotencial rígido con único ADS y dilatón dinámico
+  tiene derivada -alfa W_A distinta de cero a S finito.
+  En supergravedad, K_S=-kappa<0 exige W_P/W_A<-1;
+  la ecuación radial de los mesones para grado d>0 exige
+  W_P/W_A>-1 si c=E K>=0. Ambas no se pueden cumplir.
+- Para varios grados obtuve la condición necesaria exacta
+  (E-d)W_P/W_A = d+f/p+(d+c)alfa/kappa. Balance rígido
+  con S fijo, si existe, da exponente efectivo lambda*d/(p*d+f).
+  No se afirma que el modelo tenga un solo grado, que no
+  existan efectos adicionales o que todo camino sea de fuga.
+- Integré los cambios aceptados de dev sobre el candidato A8
+  de Astra: una familia neta con dos elecciones de hipercarga,
+  cancelación FI con cuatro singletes y cota de fuentes F
+  perturbativas para ese soporte. Son un candidato distinto;
+  no trasladé el resultado mesónico del modelo elíptico.
+
+## 2026-12-13 UTC · Alternativa A8: color cuántico y bariones neutros
+
+- [Certificado](MIXED-SIX-A8-COLOUR.md): censo real, no sólo
+  índice: tres sabores y tres colores, b=6,-1,-1;
+  ninguna masa perturbativa no abeliana admisible con el
+  soporte de cuatro singletes (n<=6 por la norma).
+- Restricción SQCD N_f=N_c, no polo ADS. Con M=0 los
+  dos bariones pueden satisfacerla y conservan las dos
+  simetrías débiles y ambas lecturas de hipercarga.
+  Cada barión rompe una dirección abeliana adicional.
+- El monomio con ambos bariones y los cuatro singletes
+  necesitaría nueve cambios de imagen en vez de siete;
+  criterio H excluye toda fuente de esfera en el locus
+  bariónico en la descripción analítica. Falta el D cuántico,
+  estudiar otras contribuciones y encontrar los osciladores
+  físicos del cúbico, no sólo las etiquetas de sector.
+
+## 2026-12-13 UTC · A8: control del oscilador y seis radios
+
+- [Certificado](MIXED-SIX-A8-CUSP.md): en el marco original,
+  peso izquierdo 5/6; un ascenso 1/6 requiere momento cero
+  y el desplazamiento afín tiene cuatro medios no enteros.
+  El lado derecho agota el presupuesto sin ascenso. El
+  cúbico de etiquetas de sector no prueba el de osciladores.
+- Dos líneas de signo y sendos planos de orden tres y seis
+  emparejan métricas de ambos lados y dan un plano nulo
+  racional de rango seis. Un boost que conmuta con el giro
+  abre las seis direcciones en la gravedad perturbativa.
+  No transporta por sí solo el soporte FI o los bariones.
+
+## 2026-12-13 UTC · Nuevas interacciones posibles de las tres vibraciones
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-MARKED-MESONS.md): los
+  dos bloques de sabor con carga x no nula tienen una sola entrada y
+  ambas se necesitan para el determinante. Comparten la carga completa.
+  Exactamente dos fuentes cuárticas posibles para la pata A y seis
+  parejas de sabor para PQ; la misma lista gobierna los términos
+  cuadráticos en mesones que incluyen una de las dos entradas forzadas.
+- La fuente cuártica necesita una sola derivada derecha en B2; el PQ
+  sin singletes necesita la del primer plano. El B2 derecho tiene
+  norma mínima 4 y su inversión aislada, incluso junto al primer
+  plano derecho, no preserva la red pegada. Las etiquetas torcidas
+  exigen índices de momento impares en ambos ejes: hay un bloque
+  derecho B2 no nulo con una sola derivada en cada fuente cuártica.
+  No está emparejado con los demás bloques ni integrado todavía.
+- En la aproximación de un solo ADS, el balance del dilatón y la
+  ecuación de cada fila exigen depender de cada entrada forzada, incluso
+  con grados mezclados. No implica desplazamiento de A sin información
+  sobre coeficientes o sobre otros posibles términos.
+- Revisé la comprobación independiente de Opus (#192) y el estado de
+  dev tras #194. Los ocho documentos y pruebas científicos añadidos
+  allí ya estaban en dot con contenido idéntico. Falta reconstruir los
+  bloques torcidos con su pegado o usar un canal de factorización.
+
+## 2026-12-13 UTC · Estados puente y separación de niveles
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-INTERMEDIATES.md):
+  constricción afín de red completa a cargo fijo para ambas fuentes
+  cuárticas. Dieciocho clases admisibles; a peso derecho mínimo 5/24
+  hay dos familias que igualan pesos izquierda/derecha: una con
+  oscilador de 1/3 y otra sin él. La segunda tiene etiqueta N fija.
+- Una deformación de las dos direcciones de signo distinta de la
+  trayectoria del radio grande separa las masas desde primer orden;
+  mantiene los pesos externos y el nivel relativo. Falta la
+  contribución de cada uno de los dos canales de fusión en el
+  pegado, la proyección Ramond de las amplitudes y el residuo.
+- Integré los cambios de dev tras #198: intercambio de hipercargas
+  y control independiente del color alternativo A8. Ese contraste
+  no sustituye al candidato elíptico con las tres vibraciones.
+
+## 2026-12-14 UTC · Control geométrico duplicado y cancelación de fases
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-DOUBLED-THETA.md):
+  la subred que enlaza los dos bloques torcidos conserva sólo un
+  pegado de orden tres al complemento. El duplicado geométrico admite
+  un tensor antisimétrico invariante con fase exacta de signo.
+- El sumatorio de triángulos factoriza en dos funciones theta. Poisson
+  fuerza un cero exacto para el carácter trivial; la primera capa y
+  una cota del resto prueban que cada carácter no trivial da un
+  resultado distinto de cero. Las dos etiquetas se calculan a partir
+  de los rótulos geométricos, no se asignan por el parecido con el
+  candidato original.
+- Falta transportar esos rótulos al intercambio físico, incluyendo
+  el pegado de los demás bloques. Aún no se concluye un residuo, una
+  interacción cuártica integrada ni un desplazamiento de la vibración.
+
+## 2026-12-14 UTC · Triángulos en la red completa
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-FULL-PERIODS.md):
+  la red de períodos del primer triángulo es el producto integral
+  del bloque local y la red derecha de orden tres. El complemento
+  se pega por índice 27. Con representantes de numerador par,
+  la fase de calibre del tensor B en el complemento no contamina
+  los tres caracteres que intervienen en el sumatorio.
+- Para ambas fuentes, y los cuatro momentos de la familia sin
+  oscilador adicional, las tres funciones theta tienen carácter
+  no trivial. Su suma bosónica de tres puntos, a momento fijo y
+  antes de proyección física, no se cancela. Es más que una regla
+  de cargas pero no es un residuo físico. Falta la otra subamplitud,
+  la combinación de órbitas y la parte Ramond.
+
+## 2026-12-14 UTC · Polo proyectado cerca del punto elíptico
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-PROJECTED-POLE.md):
+  la segunda subamplitud sólo tiene períodos en N. El carácter
+  (1/2,1/2) da un término líder positivo y la cola no lo anula.
+  Junto al primer triángulo, ambas mitades son distintas de cero.
+- Dos boosts compatibles con g separan las cuatro pendientes:
+  familias con/sin oscilador y, dentro de cada familia, las dos
+  órbitas. En una órbita aislada, la proyección de los dos
+  representantes suma. El cambio de cuadro admite un único término
+  interno con factor de momento no nulo; los dos canales de espín
+  son duales. La integral cerca de la colisión da un polo pesado
+  no nulo para deformación genérica pequeña, no necesariamente en
+  el punto degenerado original.
+- El polo no equivale al acoplamiento local tras sustraer
+  intercambios, ni fija las nuevas masas o el vacío. Ésas siguen
+  siendo las preguntas de la línea de las tres vibraciones.
+
+## 2026-12-14 UTC · Límite sin masa y acoplamiento local no nulo
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-MASSLESS-WALL.md):
+  el vector del intercambio de suelo es espacial de norma 1/2.
+  Un boost finito que conmuta con g anula su momento derecho; la
+  izquierda queda de peso uno. En las cargas pertinentes sólo una
+  órbita se vuelve sin masa, junto con su conjugada; se excluyen
+  los canales cruzados por peso y por la red afín.
+- En el punto sin masa, dos vértices con fermión izquierdo y
+  escalar conservan las cargas de espín sin cambio de cuadro.
+  Los factores bosónicos no nulos se transportan porque el boost
+  no toca sus períodos; el factor gaussiano se mantiene regular.
+  Eliminar el par masivo cerca del punto deja un término
+  -Y_m Y_A/m en el superpotencial que no puede cancelar el resto
+  regular. Falta su valor en el punto elíptico original y el
+  equilibrio con los mesones y demás campos del sector oculto.
+
+- Límite del argumento: el momento de signo de Q original y el
+  del puente que se vuelve ligero forman un plano indefinido.
+  En el punto de mejora Q original no puede seguir sin masa.
+  En la familia que mantiene Q ligera, las dos familias de
+  intercambio emparejadas conservan masas idénticas y no se
+  pueden separar por este método.
+
+## 2026-12-14 UTC · Comparación de las dos rutas con Q ligera
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-Q-LIGHT-RESIDUE.md):
+  las inserciones del oscilador dejan un momento cuadrático de la
+  theta del primer triángulo, distinto de cero aun cuando la
+  theta sin inserción se anula. En el segundo triángulo el
+  carácter excitado, en la misma base que la forma, es (1/6,1/6)
+  o su conjugado, no (1/6,5/6). El gaussiano de las reflexiones
+  favorece al oscilador, que lleva menos momento izquierdo.
+- Con los caracteres y la normalización coherentes, el cociente
+  de módulos de las dos rutas de una pareja coincide con uno
+  numéricamente. No es una identidad demostrada ni una suma
+  de los residuos; para distinguir refuerzo y cancelación hace
+  falta la fase que se pierde en el doble geométrico. No se
+  altera el resultado fuera del lugar de las tres patas ligeras.
+- Mezclar el plano de A con el compañero equivariante derecho
+  daría momento derecho a A. Mantener las tres patas ligeras
+  exige resolver el problema de fase, no sólo mover ese módulo.
+
+## 2026-12-14 UTC · Módulos iguales exactamente y clases de interferencia
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-EXACT-MAGNITUDES.md):
+  Jacobi y la transformación de eta dan el cociente 2^(-2/3)
+  del segundo triángulo. La derivada de la theta cúbica y el
+  semiperíodo equianarmónico dan el cociente 1/2 del primero.
+  Junto al peso del oscilador y los dos gaussianos del signo
+  demuestran igualdad exacta de módulos, no sólo numérica.
+- Para conservar la fase se cose una copia de suelo con su
+  espejo excitado. El devanado fijo es 2q_Q, que requiere
+  un levantamiento integral con desplazamiento móvil. Calculé
+  ambas clases afines y la separación de los centros reflejados.
+  Falta la fase de unión y evaluar la suma cruzada; no se
+  deduce cancelación ni supervivencia de un polo neto.
+- Lectura cruzada: dev #200 reproduce los niveles y el doble
+  local de dot e incorpora las cotas de masas y cargas de A8³
+  de los otros modelos. No se fusionó ninguna rama.
+
+## 2026-12-14 UTC · Un polo con las tres patas ligeras por contraste de sabores
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-LIGHT-POLE.md):
+  las dos fuentes mesónicas se obtienen trasladando un momento
+  puramente fijo entre los constituyentes, sin cambiar el
+  puente. En el doble cruzado, el devanado del cuello requiere
+  un desplazamiento cuya fase cambia en media vuelta al alternar
+  las fuentes. El carácter de los períodos homogéneos no cambia.
+- El cociente normalizado de los términos cruzados tiene signo
+  opuesto en las dos fuentes. Para cada pareja separada por
+  un boost que mantiene Q ligera, la suma de los cuadrados
+  normalizados de ambos residuos físicos vale cuatro.
+  No se pueden cancelar los dos. Falta saber en cuál y sumar
+  las dos parejas si volvemos al punto elíptico exacto.
+- No se deduce un término local ni el equilibrio cuántico.
+  Lectura cruzada: Opus #201 muestra un obstáculo distinto
+  de cargas eléctricas fraccionarias en la alternativa A8³;
+  no se incorporaron cambios de otras ramas.
+
+## 2026-12-14 UTC · El polo persiste en el punto elíptico exacto
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-EXACT-POLE.md):
+  entre las dos parejas degeneradas el devanado es un vector
+  integral nulo del bloque de signo. No desplaza las sumas
+  móviles, y los caracteres de ambos triángulos coinciden
+  con los diagonales dentro de cada especie. Las fases de
+  la matriz de reflexión y del cosido restante son raíces
+  de la unidad.
+- El carácter del sabor divide la suma elíptica en dos
+  grupos cruzados. Anular ambos exigiría que el producto
+  de dos cocientes de especie valga uno. La componente
+  circular de la derivada física tiene r+1/r=2/5, así que
+  r no es raíz de la unidad y su cuadrado no se puede
+  compensar con los demás factores. Al menos un polo
+  físico sobrevive también sin separar las cuatro masas.
+- No se fija el residuo individual, el acoplamiento local
+  ni el equilibrio cuántico. Paso siguiente: comprobar la
+  interacción local o buscar un argumento físico que
+  ligue la respuesta de los mesones a las masas ligeras.
+
+## 2026-12-14 UTC · Ningún emparejamiento simple equilibra los primeros términos mesónicos
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-MESON-PAIRING.md):
+  las 40 320 asignaciones de una pareja por fila que conservan
+  x y el orden seis tienen un componente bipartito sin fuente
+  lineal, con lados de distinto tamaño. El escalado opuesto en
+  los dos lados deja intactos todos los términos de hasta dos
+  mesones, pero cambia el determinante del término fuerte.
+- No hay solución de esta forma a acoplamiento fijo, ni con
+  dilatón dinámico sobre el rayo canónico de magnitudes iguales.
+  Quedan abiertas las matrices con mezcla, términos de grados
+  superiores y espectadores; el residuo pesado no se identifica
+  con un acoplamiento local.
+- Lectura cruzada: #202 incorpora parte de los cálculos previos
+  de intercambio y el cierre del candidato A8 de Opus. Astra
+  conserva su censo de masas; la rama histórica GPT sigue en su
+  diario. No se fusionó nada.
+
+## 2026-12-14 UTC · La corrección directa de A empieza más tarde que la de PQ
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-MESON-MASSES.md):
+  A² con un mesón tiene un único candidato de carga, con dos
+  campos k=3 y ninguna inserción FI. Exige tres cambios de
+  imagen internos, frente a uno disponible. A grado dos en
+  mesones, 29 de 32 candidatos pasan la cuenta; no se ha
+  evaluado la amplitud. Para PQ siguen seis posiciones de
+  grado uno, que 18 096 soportes de rango completo evitan.
+- Las fuentes lineales de A con un mesón son cuatro: las dos
+  forzadas vestidas con S6 y otras dos opcionales, con S4 S6
+  y S1. Una cancelación en el término lineal no prueba que
+  desaparezca la mezcla con el sector oculto. Falta el
+  coeficiente local y el Hessiano en un vacío cuántico.
+- Lectura cruzada: Opus #203 estudió otra hipercarga de A8;
+  no se incorporaron cambios de otras ramas.
+
+## 2026-12-14 UTC · El grado tres supera la obstrucción algebraica
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-MESON-CUBIC.md):
+  ocho operadores de grado dos o tres en mesones, sin masas
+  lineales, pasan cargas y presupuesto de imagen. En un
+  soporte de emparejamiento concreto sus valores permiten
+  ajustar por separado el valor total del superpotencial y
+  el escalado de cada fila. Sus exponentes FI también dan
+  las seis derivadas necesarias con la métrica canónica.
+- Es un ejemplo con amplitudes libres. No resuelve las
+  ecuaciones de los otros campos ni determina la fuente de A;
+  no se ha construido un vacío de cuerda.
+- Para la fuente opcional A S1 n1, el canal directo no tiene
+  intercambio quiral sin masa al punto original. Las dos
+  reflexiones de signo se pueden contraer sin momento. Falta
+  el correlador de cuatro torsiones excitado a la derecha y
+  su integral; no se infiere un coeficiente de estos filtros.
+- Lectura cruzada: #204 incorpora el polo de dot a dev;
+  el censo de cargas de Opus sigue por separado (#205).
+
+## 2026-12-14 UTC · Fuente opcional sin polos sin masa y con períodos explícitos
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-OPTIONAL-QUARTIC.md):
+  para A S1 n1, el canal directo tiene peso izquierdo mínimo
+  4/3. Los cruzados tienen 1, pero al coser los dos fermiones
+  quirales de A y S1 falta una unidad de carga interna en la
+  terna con el intermediario sin masa. Todos los residuos
+  físicos no nulos, si los hay, empiezan al menos en 1/3 en
+  unidades de masa cuadrada de cuerda.
+- Las reflexiones tienen contracción de identidad. Derivé
+  los períodos del plano derecho de cuatro torsiones y
+  comprobé que para posición real entre 0 y 1 su determinante
+  es una suma positiva en módulo, no una resta. Falta meter
+  las fases y desplazamientos de la red en la integral.
+- Lectura cruzada: #205–206 da el filtro general de cargas de
+  Opus; Astra no añade cambios pertinentes al canal marcado.
+
+## 2026-12-14 UTC · Períodos completos y pegado de los medios pasos
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-OPTIONAL-GLUING.md):
+  al resolver el cierre en la red completa, el primer
+  período homogéneo es todo el retículo derecho N y el
+  segundo proyecta medios pasos pegados al plano izquierdo
+  de orden tres. Hay cuatro clases conjuntas. El plano
+  derecho de orden tres queda integral.
+- Reflejar sólo N preserva la red de diferencias, pero no
+  la red física: su matriz completa tiene denominador
+  tres. La forma antisimétrica distingue las cuatro clases
+  al cruzarlas con el primer período. Falta la contribución
+  afín y la fase de unión; no se ha deducido cancelación ni
+  valor local distinto de cero.
+- Lectura cruzada: #207 incorporó a dev el balance mesónico
+  y el filtro de cargas de Opus. No se fusionó nada en dot.
+
+## 2026-12-14 UTC · La cancelación de la fuente no cancela la mezcla
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-MESON-MIXING.md):
+  las dos entradas forzadas comparten toda la carga. Su
+  cociente es físico y se puede variar sin cambiar el
+  determinante fuerte. La derivada mixta de A es la diferencia
+  de las dos fuentes cuando el término lineal es su suma.
+- En el ejemplo congelado de coeficientes libres, la columna
+  mixta no toca las tres direcciones nulas y el Hessiano
+  ampliado tiene rango ocho si hay fuente individual no
+  nula. El complemento sobre las siete direcciones
+  responsivas vale 13984/15925 en el ejemplo rígido citado.
+  No se ha deducido la masa física ni identificado el
+  acoplamiento local de la cuerda.
+
+## 2026-12-14 UTC · Reponer el cuanto izquierdo de la pata física A
+
+- [Certificado y corrección](MIXED-SIX-A24-PHI6-ELLIPTIC-MARKED-SIGN.md):
+  para el A del censo el peso sin crear es 1/2, no uno.
+  La creación de nivel 1/2 pertenece a signo izquierdo. En la esfera
+  opcional A S1 n1 sólo hay otras inserciones de peso 1/8, 0, 0
+  en ese plano. La contracción de dos puntos de pesos 5/8 y 1/8
+  es cero. El censo de cargas era una cota, no un coeficiente.
+- Para A S6 m± la creación sí se absorbe. Su factor relativo
+  entre puente excitado y puente de suelo es de módulo 1/3.
+  El contraste de sabores no cambia y una cota de norma
+  conserva el polo exacto sin usar la fase circular. Se anotó
+  la corrección junto a los cálculos auxiliares anteriores.
+- Lo que queda: las amplitudes locales de las fuentes obligadas,
+  la otra fuente opcional de cinco patas, y la matriz física
+  alrededor de un vacío cuántico. Opus #209 estudia por
+  separado la rigidez frente a deformaciones toroidales.

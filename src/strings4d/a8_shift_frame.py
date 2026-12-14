@@ -86,6 +86,45 @@ class ShiftFrame:
         self.gd = self.bd * self.bd.T
         self._n2 = self._n4 = None
 
+    def cycle_shift(self) -> sp.Matrix:
+        """Diagonalise each determinant-one cycle separately, keeping h oriented.
+
+        Only for the inner, positive permutation classes. Within a cycle of size c
+        the eigenangles are (2j+1-c)/(2c), with sum zero, including for even c.
+        """
+        act = self.m.act
+        if act.sign != 1 or any(c.length != 1 for c in act.cycles):
+            raise ValueError("expected an inner permutation on each A8")
+        angles = [sp.Rational(2*j + 1 - c, 2*c)
+                  for component in act.cycles for c in component.returns for j in range(c)]
+        if self.h * self.rd.a != self.h:
+            raise ValueError("repair must be invariant")
+        return left27(self.m, self.h) + sp.Matrix([angles])
+
+    def current_blocks(self, v: sp.Matrix) -> list[tuple[int, ...]]:
+        """Equal-phase coordinates inside each plane block, including singletons."""
+        result = []
+        for block in self.blocks:
+            by_phase = defaultdict(list)
+            for i in block:
+                by_phase[v[i] % 1].append(i)
+            result.extend(tuple(sorted(group)) for group in by_phase.values())
+        return sorted(result)
+
+    def abelian_basis(self, v: sp.Matrix) -> sp.Matrix:
+        """Saturated basis in L orthogonal to the unbroken roots (rows in R^27).
+
+        This fixes an integral convention in the parent lattice, without assuming
+        a global form for the orbifold gauge group.
+        """
+        columns = [self.lb[:, i] - self.lb[:, group[0]]
+                   for group in self.current_blocks(v) for i in group[1:]]
+        if not columns:
+            return self.lb.copy()
+        pairs = sp.Matrix.hstack(*columns)
+        assert all(t.is_integer for t in pairs)
+        return integer_kernel(pairs) * self.lb
+
     def candidate(self, z: tuple[int, int, int], x) -> sp.Matrix:
         v = self.v0.copy()
         for k in range(3):

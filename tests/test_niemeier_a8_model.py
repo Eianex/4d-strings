@@ -245,3 +245,371 @@ def test_two_offset_phase_checks_predict_massless_count():
         unit = sp.eye(3).row(i)
         expected[tuple(unit)] = expected[tuple(-unit)] = 4
     assert weights == expected
+
+
+@pytest.mark.parametrize("index,offset,h12,colour", [
+    (1, 0, [int(12 * sp.Rational(t)) for t in SF_H], (9, 11, 12)),
+    (3, 8, [-24, 0, 6, 5, 4, 3, 2, 1, -32, 10, -10, 6, -4, -2, 0, -2,
+            2, -15, -12, -9, -6, 3, -28, 18, -5, 0, 27, 27], (0, 1, 6)),
+])
+def test_cycle_colour_gap(index, offset, h12, colour):
+    """No character fit. Check the glued sixth power, oriented charges and first colour shell."""
+    from strings4d.a8_shift_frame import ShiftFrame, left27
+    from strings4d.niemeier_a8 import frame_actions
+    from strings4d.niemeier_a8_model import ORTHO
+    from strings4d.repaired_lift import RepairData
+    from strings4d.z6ii_chirality import shifted_vectors
+
+    act = [a for a in frame_actions() if len(a.cycles) == 3][index]
+    u, w = sp.zeros(1, 24), sp.zeros(1, 24)
+    u[:, offset:offset+5] = sp.Matrix([[-1, -2, -2, -2, -1]])
+    start = 0 if index == 1 else 10
+    w[:, start:start+3] = sp.Matrix([[1, 2, 1]])
+    m = GluedModelA8(u, w, act)
+    rd = RepairData(m)
+    h = sp.Matrix([h12]) / 12
+    sf = ShiftFrame(m, act.coordinate_permutation(), rd, h)
+    v = sf.cycle_shift()
+    assert sf.phase_checks(v) == (True, True)
+    right = sp.diag(sp.eye(24), m.theta)
+    a = m.coords * right * m.form * m.coords.T * m.gram.inv()
+    assert all(t.is_integer for t in a)
+    lift = StandardLift(a, m.gram)
+    for i in range(28):
+        e = sp.eye(28).row(i)
+        sign = lift.power_sign(list(e), 6)
+        assert (6 * (v * left27(m, e).T)[0] + sp.Rational(sign, 2)).is_integer
+    assert any(set(colour) <= set(block) for block in sf.blocks)
+    assert len({v[i] % 1 for i in colour}) == 1
+    # Finite differences of 3 ||V + n B||² for integral n, with B a basis of L*.
+    assert (3 * v.dot(v)).is_integer
+    assert all(t.is_integer for t in 6 * sf.gd)
+    assert all(t.is_integer for t in 3 * sf.gd.diagonal().T + 6 * sf.bd * v.T)
+    fixed = rd.k1 * m.coords[:, :24] * ORTHO
+    charges = Counter()
+    shells = Counter()
+    center = v * sf.bd.T * sf.gd.inv()
+    for c, norm in shifted_vectors(sf.gd, center, sp.Rational(7, 3)):
+        p = c * sf.bd
+        shells[norm, len({p[i] for i in colour}) > 1] += 1
+        if norm == 2:
+            charges[tuple(p * fixed.T)] += 1
+    expected = Counter(rd.g_sector(h))
+    assert charges == {q: n * (3 if index == 1 else 6) for q, n in expected.items()}
+    assert charges != Counter({tuple(-x for x in q): n for q, n in charges.items()})
+    assert shells[2, False] == 72 and shells[2, True] == 0
+    assert shells[sp.Rational(7, 3), True] == 108
+
+
+def test_hidden_abelian_chirality_without_three_plus_six():
+    """No 3+6 return. The six old charges pair but an extra current separates all 64."""
+    from strings4d.a8_shift_frame import ShiftFrame
+    from strings4d.niemeier_a8 import frame_actions
+    from strings4d.repaired_lift import RepairData, is_vector_like
+
+    act = next(a for a in frame_actions() if len(a.cycles) == 3
+               and a.cycles[1].returns == (1, 2, 3, 3))
+    assert all(c.returns != (3, 6) for c in act.cycles)
+    x = [2, -5, -12, -10, -8, -6, -4, -2]
+    y = [8, 7, 6, 5, 4, 3, 2, 1]
+    model = GluedModelA8(sp.Matrix([x+x+y])/9, -sp.Matrix([y+x+x])/9, act)
+    rd = RepairData(model)
+    h = sp.Matrix([[12, -12, 54, 10, -16, -12, -8, -4, 4, 1, 14, 10, -4, -18,
+                    -12, -6, 9, 0, 0, 0, 0, 0, -2, -30, 16, 0, 3, -3]]) / 12
+    assert all(t.is_integer for t in 6*h*model.gram + sp.Matrix([rd.c6])/2)
+    for k, (dual, extra) in rd.sectors.items():
+        gram = (6//k)*dual*model.gram*dual.T
+        s = k*h + extra
+        assert all(t.is_integer for t in gram)
+        assert all(t.is_integer for t in gram.diagonal().T/2 + (6//k)*dual*model.gram*s.T)
+        assert ((6//k)*(s*model.gram*s.T)[0]/2).is_integer
+    original = rd.g_sector(h)
+    assert len(original) == 32 and is_vector_like(original)
+    sf = ShiftFrame(model, act.coordinate_permutation(), rd, h)
+    v = sf.cycle_shift()
+    blocks = sf.current_blocks(v)
+    assert (3,) in blocks and (4,) in blocks and (9, 12, 16) in blocks
+    basis = sf.abelian_basis(v)
+    assert basis.rank() == 18
+    witness = sp.eye(27).row(4) - sp.eye(27).row(3)
+    assert basis.col_join(witness).rank() == 18
+    states = sf.g_sector(v)
+    assert len(states) == 64
+    assert all((p[4] - p[3]) % 1 == sp.Rational(1, 6) for p in states)
+    assert all(p[9] == p[12] == p[16] for p in states)
+    assert not is_vector_like([tuple(p * basis.T) for p in states])
+    _check_full_cartan_anomaly(sf, v, witness, states)
+
+
+def _check_full_cartan_anomaly(sf, v, witness, states):
+    """Use all modular images needed for the helicity index, then check every tensor entry."""
+    from strings4d.niemeier_e6_shift import _CappedFactor
+    from strings4d.z6ii_anomaly import r_states_untwisted, twisted_net
+    from strings4d.z6ii_chirality import TWIST_V, _reduced
+
+    transform, gram = _reduced(sf.gl)
+    b = transform * sf.lb
+    shift = v * b.T * gram.inv()
+    assert all(t.is_integer for t in 6*shift)
+    assert shift * b == v
+
+    def left_factor(model, a):
+        return _CappedFactor(gram, {(0,)*22: 1}, list(shift), {1: 22}, charge_matrix=gram)
+
+    nets = twisted_net(sf.m, None, left=left_factor)
+    # g^-1 has opposite helicity and charges compared with the direct g count.
+    assert {q: n for q, n in nets[1].items() if n} == {
+        q: -n for q, n in Counter(tuple(-p*b.T) for p in states).items()}
+    # In the untwisted sector sum both orientations of every root. The helicity
+    # itself is half the signed count, accounting for the self-conjugate sector.
+    untwisted = Counter()
+    for i, j in roots_orthogonal(sf.m.ku, sf.m.kw):
+        for sign in (-1, 1):
+            for r in r_states_untwisted():
+                rv = sum(x*y for x, y in zip(r, TWIST_V, strict=True))
+                if (sign*(v[i]-v[j])-rv) % 1 == 0:
+                    untwisted[tuple(sign*(b[:, i]-b[:, j]))] += r[0]
+    nets[0] = untwisted
+    direction = witness * b.T * gram.inv()
+    total = Counter()
+    projected = Counter()
+    for net in nets.values():
+        for q, n in net.items():
+            assert abs(2*n-round(2*n)) < 1e-7
+            total[q] += round(2*n)
+            projected[direction.dot(sp.Matrix(q))] += round(2*n)
+    for charge, excess in [(sp.Rational(1, 6), 54), (-sp.Rational(5, 6), 10)]:
+        assert projected[charge] - projected[-charge] == 2*excess
+
+    # Scale charges by six and indices by two, then polarise T(x)=L(x) G(x,x)/4.
+    # The coefficient for each of the three placements of L is 6²/(4*3) = 3.
+    assert all((6*x).is_integer for q in total for x in q)
+    z = np.array([[int(6*x) for x in q] for q in total], dtype=np.int64)
+    weights = np.array(list(total.values()), dtype=np.int64)
+    bound = int(abs(weights).sum()) * int(abs(z).max())
+    assert bound * max(int(abs(z).max())**2, 9*max(map(abs, gram))) < 2**62
+    linear = weights @ z
+    assert direction.dot(sp.Matrix(linear)) == 12*4
+    cubic = np.einsum("a,ai,aj,ak->ijk", weights, z, z, z)
+    product = np.einsum("i,jk->ijk", linear, np.array(gram.tolist(), dtype=np.int64))
+    assert np.array_equal(cubic, 3*(product + product.transpose(1, 0, 2)
+                                    + product.transpose(1, 2, 0)))
+
+    # Resolve conjugates before forgetting abelian charges. Positive excesses
+    # are counted once, at fixed full Cartan weight, including both weak factors.
+    colour = (sp.eye(27)[[9, 12], :] - sp.eye(27)[[12, 16], :]) * b.T * gram.inv()
+    weak = (sp.eye(27)[[13, 14], :] - sp.eye(27)[[17, 15], :]) * b.T * gram.inv()
+    excess = Counter()
+    for q in set(total) | {tuple(-x for x in q) for q in total}:
+        diff = total[q] - total[tuple(-x for x in q)]
+        assert diff % 2 == 0
+        labels = tuple(colour * sp.Matrix(q))
+        if diff > 0 and any(labels):
+            excess[labels, tuple(weak * sp.Matrix(q))] += diff // 2
+    triplet = {(1, 0), (-1, 1), (0, -1)}
+    antitriplet = {(-a, -b) for a, b in triplet}
+    expected = Counter((c, (0, t)) for c in triplet for t in (-1, 0, 1))
+    expected.update((c, (t, 0)) for c in antitriplet for t in (-1, 0, 1))
+    assert excess == expected
+    _check_twisted_channels(sf.m, v)
+    net = {}
+    for q in set(total) | {tuple(-x for x in q) for q in total}:
+        diff = total[q] - total[tuple(-x for x in q)]
+        if diff > 0:
+            net[q] = diff // 2
+    for choice in (0, 1):
+        _check_family(b, gram, net, sp.Matrix(linear)/12, choice)
+
+
+def _check_family(b, gram, net, trace, choice):
+    from strings4d.a8_family import family_currents, projected_index, singlet_momenta
+
+    currents = family_currents(choice)
+    y = currents.row(3)/6
+    coeff = y*b.T*gram.inv()
+    assert coeff*b == y and all(t.is_integer for t in 6*coeff)
+    assert 2*y.dot(y) == sp.Rational(5, 3)
+    assert coeff.dot(trace) == 0
+    assert currents[:3, :] * y.T == sp.zeros(3, 1)
+    triplet = [(1, 0), (-1, 1), (0, -1)]
+    family = [(a, c, t, 1) for a, c in triplet for t in (-1, 1)]
+    family += [(-a, -c, 0, h) for a, c in triplet for h in (-4, 2)]
+    family += [(0, 0, 1, -3), (0, 0, -1, -3), (0, 0, 0, 6)]
+    expected = Counter(family)
+    for weight in family:
+        expected[tuple(-x for x in weight)] -= 1
+    assert projected_index(b, net, choice) == dict(expected)
+
+    p = singlet_momenta()
+    q = p*b.T
+    assert q*gram.inv()*b == p
+    assert all(net[tuple(row)] == 1 for row in q.tolist())
+    assert p*y.T == sp.zeros(4, 1)
+    assert p[:, 9] == p[:, 12] == p[:, 16]
+    assert p[:, 13] == p[:, 17] and p[:, 14] == p[:, 15]
+    assert 12*q.T*sp.ones(4, 1) == -trace
+    assert 3*p*p.T == sp.Matrix([[6, -2, 0, -2], [-2, 6, -2, 0],
+                                 [0, -2, 6, -2], [-2, 0, -2, 6]])
+
+
+def _check_twisted_channels(model, v):
+    """Reconstruct actual projected multiplicities, including conjugate pairs."""
+    from strings4d.a8_family import family_currents, singlet_momenta
+    from strings4d.niemeier_a5d4_cubic import PhaseVertices, yukawas_from_momenta
+    from strings4d.niemeier_a8 import ComponentCycle, FrameAction
+    from strings4d.niemeier_a8_model import ORTHO
+    from strings4d.niemeier_e6_shift import shift_counts
+    from strings4d.z6ii_chirality import invariant_basis
+    from strings4d.z6ii_flat import left_handed_with_r
+
+    class InnerModel(GluedModelA8):
+        @property
+        def element(self):
+            return self.action()[:24, :24]
+
+    identity = FrameAction(1, (ComponentCycle(1, (1,)*9),)*3)
+    shifted = InnerModel(model.ku, model.kw, identity)
+    b1, gram = invariant_basis(shifted, 1)
+    basis = b1[:, :24]*ORTHO
+    a = 6*v*basis.T*gram.inv()
+    assert a*basis == 6*v and all(t.is_integer for t in a)
+    sectors = {k: shift_counts(shifted, tuple(map(int, a)), k) for k in (1, 2, 3)}
+    fields = left_handed_with_r(sectors)
+    assert all(n == 1 for n in fields.values())
+    assert Counter(t for _, t, _ in fields) == {1: 64, 2: 14, 3: 80, 4: 22}
+    triples = []
+    for q, t, r in fields:
+        if t != 1:
+            continue
+        for p, u, s in fields:
+            if u != 2:
+                continue
+            third = tuple(-x-y for x, y in zip(q, p, strict=True))
+            h = tuple(1-x-y for x, y in zip(r, s, strict=True))
+            if (third, 3, h) in fields:
+                triples.append((q, p, third))
+    assert len(triples) == 24
+    assert [len({row[i] for row in triples}) for i in range(3)] == [16, 6, 24]
+    for i in (0, 2):
+        vev = tuple(singlet_momenta().row(i) * basis.T)
+        assert sum(p == vev for _, p, _ in triples) == 4
+    for choice in (0, 1):
+        labels = family_currents(choice)*basis.T*gram.inv()
+        assert all(not any(labels[:3, :]*sp.Matrix(q)) for row in triples for q in row)
+
+    # Independent right Cartan realisation. Reuse only the lattice-independent
+    # shell and projection routines, never the A5-specific oscillator map.
+    phases = PhaseVertices(shifted, a*b1[:, :24]/6)
+    assert phases.level_difference == sp.Rational(28, 3)
+    vertices = {k: phases.matter_vertices(k) for k in range(1, 6)}
+
+    def charge(vertex):
+        return tuple(sp.Matrix([vertex.left]) * shifted.form[:24, :24] * b1[:, :24].T)
+
+    assert Counter((charge(f), k, f.scalar_h)
+                   for k, states in vertices.items() for f in states) == fields
+    terms = yukawas_from_momenta(vertices[1], vertices[2], vertices[3])
+    assert Counter(tuple(map(charge, row)) for row in terms) == Counter(triples)
+    active = {tuple(singlet_momenta().row(i) * basis.T) for i in (0, 2)}
+    pairs = [(first, third) for first, second, third in terms if charge(second) in active]
+    assert len(pairs) == len({x for x, _ in pairs}) == len({y for _, y in pairs}) == 8
+    _check_shift_exchange(shifted, v)
+    from strings4d.a8_masses import untwisted_matter
+
+    matter = [a for sector in vertices.values() for a in sector]
+    matter.extend(untwisted_matter(shifted, v))
+    _check_mass_support(matter, terms)
+
+
+def _check_shift_exchange(model, v):
+    from strings4d.a8_family import FIRST, SECOND
+    from strings4d.a8_masses import exchange
+    from strings4d.niemeier_a5d4_cubic import RIGHT_CARTESIAN, RIGHT_PHASE_SIXTHS
+    from strings4d.niemeier_a8_model import ORTHO
+
+    t = exchange()
+    assert t*t == sp.eye(34)
+    assert tuple(sp.Matrix([FIRST])*t[:27, :27]) == SECOND
+    lat = model.coords * sp.diag(ORTHO, RIGHT_CARTESIAN)
+    metric = sp.diag(sp.eye(27), -sp.eye(7))
+    assert t*metric*t.T == metric
+    assert lat*metric*lat.T == model.gram
+    shift = v.row_join(sp.Matrix([RIGHT_PHASE_SIXTHS])/6)
+    delta = shift*t-shift
+    # Check actual membership, including the glue and the ambient constraints.
+    image = (lat*t).col_join(delta)
+    coords = image*metric*lat.T*model.gram.inv()
+    assert coords*lat == image and all(x.is_integer for x in coords)
+    assert all(x.is_integer for x in lat*metric*delta.T)
+    assert (delta*metric*shift.T)[0] == -10
+
+
+def _check_mass_support(fields, terms):
+    import networkx as nx
+
+    from strings4d.a8_family import family_currents, singlet_momenta
+    from strings4d.a8_masses import exchange, h_total, vacuum_pairs
+    from strings4d.niemeier_a5d4_cubic import yukawas_from_momenta
+    from strings4d.niemeier_a8_model import ORTHO
+
+    p = sp.Matrix([a.left for a in fields])*ORTHO
+    assert len(set(fields)) == len(fields) == 238
+    assert all(p.row(i).dot(p.row(i)) == 2 for i in range(len(fields)))
+    momenta = list(map(tuple, p.tolist()))
+    vevs = [fields[momenta.index(tuple(row))] for row in singlet_momenta().tolist()]
+    assert all(momenta.count(tuple(row)) == 1 for row in singlet_momenta().tolist())
+    data = p.row_join(sp.Matrix([a.right for a in fields])/6)
+    spins = sp.Matrix([a.scalar_h for a in fields])
+    assert Counter(map(tuple, (data*exchange()).row_join(spins).tolist())) == Counter(
+        map(tuple, data.row_join(spins).tolist()))
+    candidates = list(vacuum_pairs(momenta))
+    assert Counter(sum(n) for _, _, n in candidates) == {1: 16, 2: 6}
+    cubic = set()
+    for i, j, n in candidates:
+        insertions = [a for a, count in zip(vevs, n, strict=True) for _ in range(count)]
+        if sum(n) == 2:
+            assert h_total(fields[i], fields[j], *insertions) == (2, 2, 0)
+        else:
+            assert yukawas_from_momenta(insertions, [fields[i]], [fields[j]])
+            cubic.add((i, j))
+    graph = nx.Graph(list(cubic))
+    assert graph.number_of_edges() == 16 and nx.is_forest(graph)
+    assert Counter(map(len, nx.connected_components(graph))) == {2: 8, 3: 4}
+    untouched = set(fields)-set(vevs)-{fields[i] for i in graph}
+    assert sum(set(row) <= untouched for row in terms) == 8
+    for choice in (0, 1):
+        labels = list(map(tuple, (p*family_currents(choice).T).tolist()))
+        assert all(labels[i][:3] == (0, 0, 0) for i in graph)
+        _check_fractional(fields, momenta, labels, untouched)
+
+
+def _check_fractional(fields, momenta, labels, untouched):
+    import networkx as nx
+
+    from strings4d.a8_masses import h_total, pair_index
+    from strings4d.niemeier_a5d4_cubic import yukawas_from_momenta
+
+    plus, minus, neutral = [[i for i, q in enumerate(labels) if q == (0, 0, 0, y)]
+                            for y in (1, -1, 0)]
+    assert (len(plus), len(minus), len(neutral)) == (32, 32, 75)
+    assert all(fields[i] in untouched for i in plus+minus)
+    triples = yukawas_from_momenta(*[[fields[i] for i in ids] for ids in (plus, minus, neutral)])
+    graph = nx.Graph()
+    graph.add_nodes_from(plus+minus)
+    graph.add_edges_from((fields.index(x), fields.index(y)) for x, y, _ in triples)
+
+    def verify_bound(edges, rank):
+        matching = nx.bipartite.maximum_matching(graph, top_nodes=plus)
+        cover = nx.bipartite.to_vertex_cover(graph, matching, top_nodes=plus)
+        assert graph.number_of_edges() == edges and len(matching) == 2*rank
+        assert len(cover) == rank and all(i in cover or j in cover for i, j in graph.edges)
+
+    verify_bound(36, 12)
+    pairs = pair_index(momenta, neutral)
+    for i in plus:
+        for j in minus:
+            target = tuple(-x-y for x, y in zip(momenta[i], momenta[j], strict=True))
+            for k, m in pairs.get(target, ()):
+                if sorted(h_total(fields[i], fields[j], fields[k], fields[m])) == [1, 1, 2]:
+                    graph.add_edge(i, j)
+    verify_bound(68, 18)

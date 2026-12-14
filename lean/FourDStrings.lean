@@ -37,3 +37,5 @@ import FourDStrings.LevelSelection
 import FourDStrings.AffineStars
 import FourDStrings.ColourCusp
 import FourDStrings.NiemeierCuspPeriods
+import FourDStrings.CycleColour
+import FourDStrings.A8Flat

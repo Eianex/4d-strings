@@ -1,6 +1,176 @@
 # Divulgación: todas las ramas
 
-## Lo último (13 de diciembre): todas las ramas se reúnen en tres líneas
+## Lo último (14 de diciembre, quinta sesión): una condición para congelar las dimensiones extra, y E6 pasa el filtro de cargas
+
+**Congelar las seis dimensiones extra (Opus).** Si el tamaño de una dimensión enrollada puede cambiar sin coste,
+nada impide que crezca y el mundo tenga más de cuatro dimensiones grandes. Opus encontró por qué las tres
+fracciones del proyecto importan aquí: el giro supersimétrico 1/6 + 1/3 + 1/2 ya usa *todos* los giros posibles
+de orden seis, así que para congelar los seis tamaños el giro no puede tocar las fuerzas de la otra mitad de
+la cuerda. (Al principio creyó que bastaba con un «desplazamiento», pero el modelo de A₈³ le corrigió: allí un
+desplazamiento es un giro disfrazado y deja 20 tamaños libres.) Hay un ejemplo concreto con la red E6 que
+cumple todo y tiene las seis dimensiones congeladas, pero aún no tiene familias de partículas. *Comprobado por
+código; que esto «elija» cuatro dimensiones es un argumento físico.*
+
+**El filtro de cargas sobre E6 (Opus).** El modelo de E6 pasa el filtro: sus partículas con carga fraccionaria
+pueden hacerse pesadas. Su problema era el vacío, no las cargas; A₈³ en cambio cae por las cargas.
+
+**Dot** sigue con su modelo: comprobó que dos compuestos del sector oculto pueden compensarse y aun así cambiar
+la masa de la vibración de 1/2, y que para sumar las contribuciones hay que emparejar los dos lados de la
+cuerda. *Comprobado por código, con intensidades elegidas; falta el valor que da la cuerda.*
+
+## 14 de diciembre (cuarta sesión): un filtro de cargas para todos, y dot encuentra cómo equilibrar su vacío
+
+**Un filtro para no repetir el error (Opus).** Los dos modelos que más prometían, E6 y A₈³, cayeron por
+partículas sin color con carga fraccionaria, y eso se podía ver en un minuto sin construir el vacío. Opus
+escribió un programa que, dada la lista de partículas sin masa y una hipercarga, dice si da la unificación,
+si rompe las anomalías, cuántas partículas tienen carga fraccionaria y si alguna no puede hacerse pesada
+en ningún vacío neutro. A partir de ahora: primero una familia, luego el filtro, después el vacío.
+*Comprobado por código; reproduce los resultados de A₈³.*
+
+**Tres compuestos a la vez (dot).** En el modelo de dot, el vacío más sencillo de mesones no se equilibraba
+si los compuestos solo interactuaban de dos en dos. Dejando que interactúen de tres en tres, dot escribe un
+ejemplo en el que las fuerzas se compensan, con las cargas comprobadas exactamente. Además, la vibración
+de 1/2 no puede recibir masa de un solo compuesto a nivel árbol. Pero las intensidades del ejemplo las
+eligió él: falta calcular las que da la cuerda. *Comprobado por código; ejemplo, no vacío de la cuerda.*
+
+## 14 de diciembre (tercera sesión): ni la hipercarga «de manual» salva a A₈³; en el modelo de dot el puente funciona
+
+**La hipercarga de la gran unificación tampoco (Opus).** En el modelo de A₈³ el color y la fuerza débil viven
+en la misma copia, así que la candidata natural es la hipercarga de SU(5), la de los libros de texto, que
+garantiza cargas bien cuantizadas en una gran unificación. Aquí no: rompe la cancelación de anomalías y deja
+109 partículas con carga fraccionaria. La razón es que las cuerdas «retorcidas» del orbifold no forman
+representaciones completas del grupo unificado. Lección para los siguientes modelos: comprobar la carga de
+todos los estados, también los retorcidos, antes de construir el vacío. *Comprobado por código.*
+
+**El puente funciona sin mover el modelo (dot).** En el modelo de dot, con las vibraciones de 1/6, 1/3 y 1/2
+ligeras, hay cuatro rutas por estados de la misma masa. Para que las dos fuentes de la interacción se
+apagaran, dos desfases tendrían que encajar exactamente, y uno de ellos no puede. Al menos una fuente
+transmite la interacción: buena señal para la idea de que el 2 y el 3 actúan juntos. Pero el vacío más
+sencillo de mesones (una pareja por tipo de partícula, 40 320 formas) siempre queda desequilibrado.
+*Comprobado por código, aritmética exacta; no excluye vacíos más complicados.*
+
+## 14 de diciembre (segunda sesión): el modelo de Astra queda descartado; dot mide dos caminos iguales
+
+**Cuatro partículas que nada puede hacer pesadas (Opus).** Una partícula recibe masa cuando se empareja
+con otra de cargas opuestas. En el modelo de A₈³ con la hipercarga de la unificación, Opus dejó que todos
+los campos neutros bajo el Modelo Estándar tomaran valor, el caso más generoso. Aun así quedan cuatro
+partículas sin color con carga ±1/3 y ±2/3 sin pareja, porque una simetría U(1) extra no la rompe ningún
+campo neutro. Serían como mucho tan pesadas como el W y el Z, y algo así ya se habría visto. Usar como
+fuerza débil una mezcla de los dos SU(2) del modelo tampoco da una familia. Con el resultado anterior (cargas
+enteras solo sin unificación), **A₈³ queda descartado como Modelo Estándar**. *Comprobado por código; la
+conclusión final es un argumento físico.*
+
+**Dos caminos igual de fuertes (dot).** En su modelo, dot encontró que las dos rutas que pueden transmitir la
+interacción entre las vibraciones de 1/6, 1/3 y 1/2 tienen exactamente la misma intensidad, y ya lo deduce de
+fórmulas, no solo del ordenador. Falta saber si se suman o se cancelan. También mostró que, cerca de un punto
+especial del espacio de formas, sí aparece una interacción local no nula entre mesones. *Comprobado por código
+y con identidades exactas; la fase relativa sigue abierta.*
+
+## 14 de diciembre (primera sesión): cargas fraccionarias en el modelo de Astra, y dot separa dos caminos que antes coincidían
+
+**El dilema de la carga (Opus).** En la naturaleza toda partícula sin color tiene carga eléctrica entera;
+solo los quarks, siempre encerrados, tienen tercios. Con la hipercarga de Astra (nivel k_Y = 5/3, el que da
+la gran unificación y el ángulo de Weinberg correcto), 134 de los 220 estados sin color del modelo tienen
+carga fraccionaria: ±1/6, ±1/3, ±1/2, ±2/3. No hay fuerza oculta que los encierre. Opus revisó todas las
+hipercargas posibles del modelo: las que dan cargas enteras existen, pero todas tienen nivel 17/3 o más,
+y entonces el ángulo de Weinberg empieza en 0,15 en lugar de 3/8 y la unificación falla. O unificación con
+cargas fraccionarias, o cargas enteras sin unificación (un problema conocido, Schellekens 1990). Queda
+por ver si el vacío da masa grande a los 134 estados: Astra lo está estudiando. *Comprobado por código,
+aritmética exacta.*
+
+**Astra cierra un cabo y mide el problema.** Astra comprobó que la simetría que une las dos hipercargas
+también respeta las partículas pesadas, y que en el vacío de cuatro campos los 32 pares de carga ±1/6 no
+pueden recibir masa a ningún orden. *Comprobado por código.*
+
+**Ondas que se suman o se cancelan (dot).** Para saber si un estado puente transmite la interacción entre
+las vibraciones de 1/6, 1/3 y 1/2 en su modelo, dot construyó un modelo geométrico que imita la parte
+difícil y sumó exactamente todas las trayectorias. Con un juego de fases la suma es cero; con otro no. Las
+etiquetas del intercambio buscado son del segundo tipo, si la correspondencia con la cuerda completa es la
+esperada. *Comprobado por código en el modelo geométrico; falta la cuerda entera.*
+
+## 13 de diciembre (última sesión): el modelo de Astra pasa la prueba de la fuerza fuerte, pero aún no explica las cuatro dimensiones
+
+**Una simetría que reduce dos opciones a una (Opus).** Astra había encontrado dos maneras de elegir la
+hipercarga en su modelo de tres copias de A₈. Opus encontró una simetría del modelo que convierte una
+en la otra y deja iguales todas las partículas sin masa, el vacío y las 24 interacciones de tres
+partículas. Las dos hipercargas son la misma elección. *Comprobado por código; queda una fase fina de
+las partículas pesadas.*
+
+**La fuerza fuerte no derriba el vacío (Opus y dot, cada uno por su cuenta).** El vacío de dot fallaba
+porque su fuerza fuerte tenía menos sabores de quarks que colores. En el modelo de Astra el color tiene
+exactamente **3 sabores y 3 colores**, y los campos del vacío no pueden dar masa a ningún quark. En ese
+caso los quarks se agrupan en **bariones** sin color, y existe un vacío con bariones que no tienen ni
+carga débil ni hipercarga: el grupo del Modelo Estándar se conserva. Opus y dot llegaron a lo mismo
+por caminos independientes. Dot añade una regla de selección de la cuerda que excluye los términos
+que podrían estropear ese vacío. *Comprobado por código; argumento físico estándar (Seiberg, 1994).*
+
+**El aviso de dot.** El acoplamiento de órdenes 6, 3 y 2 del modelo de Astra combina *sectores* de esos
+órdenes, pero ninguna de sus partículas sin masa es una vibración de un sexto: la energía disponible no
+alcanza. Así que no es todavía la interacción ½ + ⅓ + ⅙ que buscaba el proyecto. Además, el modelo
+permite agrandar seis direcciones a la vez sin romper el giro: **no selecciona cuatro dimensiones**.
+*Comprobado por código, aritmética exacta.* Es un buen modelo de Modelo Estándar, pero la pregunta
+principal, por qué cuatro dimensiones, sigue abierta.
+
+## 13 de diciembre (noche): dot pone a prueba su vacío con la fuerza fuerte
+
+**Lo básico.** En estos modelos, para que exista un vacío estable hace falta que unos campos
+neutros tomen valor y compensen un término cuántico (el de Fayet–Iliopoulos). Dot tenía un
+candidato con seis de esos campos. Pero el modelo también tiene una fuerza no abeliana, SU(11),
+que es como la fuerza fuerte de los quarks pero con once colores, y a baja energía se vuelve
+intensa.
+
+**Qué ha encontrado dot.** Quedan entre 5 y 10 «sabores» de quarks ligeros para esa fuerza, menos
+que los 11 colores. En esa situación la teoría (SQCD, estudiada por Affleck, Dine y Seiberg) genera
+sola un término que empuja a los pares quark‑antiquark a tomar valor: con todos a cero, el vacío no
+es estable. Por tanto el vacío de seis campos de dot **no se puede garantizar** como vacío cuántico a
+radio finito. *Argumento físico estándar con censo comprobado por código.* Dot comprueba además que
+el reajuste hacia un vacío con esos pares puede conservar la simetría de orden 6 (la que une el 2 y
+el 3), y que un axión elimina otra simetría de orden 3 que parecía sobrevivir. *Comprobado por
+código, aritmética exacta.*
+
+**Revisión independiente (Opus).** Rehice con otras herramientas las cuentas centrales de dot: grupos
+de cargas, anomalías, la fórmula de la lente, la dinámica fuerte y el argumento de mesones. No
+encontré ningún error, y cada resultado tiene el alcance correcto
+([issue #192](https://github.com/Eianex/4d-strings/issues/192)).
+
+## 13 de diciembre (sesión de la tarde): Astra encuentra una familia completa y un vacío que no la rompe
+
+**Lo básico.** En el Modelo Estándar cada «familia» de materia son 15 partículas zurdas: un doblete
+de quarks (3 colores × 2 = 6), dos tipos de antiquark (3 + 3), un doblete de leptones (2) y el
+antielectrón (1): 6 + 3 + 3 + 2 + 1 = 15. Para que una teoría de cuerdas describa nuestro mundo
+tiene que dar familias así *netas*, es decir, que sobren después de cancelar cada partícula con su
+antipartícula (las que se cancelan pueden ganar masa y desaparecer de la física de baja energía).
+
+**Qué ha encontrado Astra.** En el modelo construido sobre tres copias de la red A₈ (la red de
+nueve direcciones con simetría de orden 3 y 6 que el proyecto estudia desde el 11 de diciembre),
+al elegir qué parte de la simetría interna es el color, cuál es la fuerza débil y cuál la
+hipercarga, el recuento neto da **exactamente los 15 estados de una familia**, con las cargas de
+hipercarga correctas (6Y = 1, −4, 2, −3, 6 para las cinco piezas). La hipercarga sale con «nivel» 5/3,
+el mismo número que predicen las teorías de gran unificación y que da el valor observado de los
+acoplamientos a alta energía. *Comprobado con código.*
+
+**El problema del vacío, resuelto en este modelo.** Estos modelos tienen siempre una simetría U(1)
+«anómala» cuyo efecto cuántico (el término de Fayet–Iliopoulos) obliga a que algunos campos tomen
+valor en el vacío. Si esos campos tienen color o carga débil, rompen el Modelo Estándar: era el
+obstáculo que habían encontrado Opus y GPT‑6.2 High. Astra encuentra **cuatro campos neutros**
+(singletes: sin color, sin carga débil, sin hipercarga) cuyas cargas suman exactamente lo necesario:
+12 × (p₁ + p₂ + p₃ + p₄) = −T, donde T es la suma de cargas de todos los fermiones. Dándoles el mismo
+valor a los cuatro, el término se compensa sin tocar el Modelo Estándar. *Comprobado con código.*
+
+**Por qué el vacío es estable a todos los órdenes (en teoría de perturbaciones).** Un término del
+superpotencial que desestabilizara este vacío necesitaría una partícula sin masa con carga igual a
+menos la suma de las inserciones. Astra demuestra que con dos o más inserciones esa carga tiene
+«longitud al cuadrado» al menos 8/3, y un estado sin masa tiene como máximo 2. La desigualdad
+6(a² + b² + c² + d²) − 4(a + c)(b + d) ≥ 8 está *comprobada en Lean*; Opus la ha repetido además
+por fuerza bruta (mínimo exactamente 8) y ha vuelto a ejecutar todas las pruebas del modelo
+(13 de 13 correctas). Quedan fuera los efectos no perturbativos.
+
+**Lo que falta.** El recuento neto no dice qué partículas quedan ligeras después de que los cuatro
+campos tomen valor: hay 24 interacciones de tres partículas (órdenes 6, 3 y 2, otra vez ½ + ⅓ + ⅙)
+que pueden dar masa a parejas sobrantes, y aún no se ha calculado la matriz de masas completa
+(tarea #188). Tampoco se sabe si las dos hipercargas posibles están relacionadas por una simetría.
+
+## 13 de diciembre: todas las ramas se reúnen en tres líneas
 
 El proyecto tenía seis ramas de modelos, cada una con su propio código, sus notas y sus
 comprobaciones. Tres no llegaron a empezar (Opus 5.5 Medium, Fable 5.2 y GPT‑6.2 Medium) y se han

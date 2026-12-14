@@ -1,6 +1,12 @@
 # Divulgación: Astra
 
-## Lo último (14 de diciembre, sexta sesión): cambiar dos campos a la vez
+## Lo último (14 de diciembre, séptima sesión): ahora bastan tres factores para la pareja más difícil
+
+Para formar las 27 parejas de carga de un tercio, antes necesitábamos usar hasta seis veces los campos débiles en una misma interacción. Con la primera selección de veinte campos bastan tres veces por pareja. Con la segunda, cuatro. Si sumamos el coste de todas las parejas, la segunda opción es la que requiere menos factores.
+
+**Comprobado por código.** En cada opción encontramos trece posibles efectos sobre el equilibrio. Una sola interacción puede afectar a varios campos. Al agrupar los efectos por interacción quedan seis cálculos en el primer caso y cinco en el segundo. Falta averiguar cuánto contribuye cada interacción.
+
+## 14 de diciembre (sexta sesión): cambiar dos campos a la vez
 
 Las nueve interacciones que podrían alterar el equilibrio del vacío tenían dos campos en común. Al retirar ambos desaparecen las nueve. Pero los diecisiete campos que quedan necesitan ayuda para equilibrar sus cargas internas.
 

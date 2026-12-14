@@ -217,3 +217,71 @@ def double_swaps(p, fixed, unused, fi):
         pairs = [(i, j) for i, j in pairs if q[i] < 0 or q[j] < 0]
         counts.append(len(pairs))
     return counts, pairs
+
+
+def triple_third_costs(p, labels, support):
+    """Exact |Q|=1/3 costs for R024, with sixteen neutral rows before four weak ones."""
+    pivots = (*range(12), 13, 16, 17)
+    if support.T.rref()[1] != pivots or support.rows != 20:
+        raise ValueError("unexpected basis for the twenty fields")
+    basis = support[list(pivots), :]
+    coords = -p*basis.T*(basis*basis.T).inv()
+    residual = p+coords*basis
+    kernel = sp.Matrix.hstack(*support.T.nullspace())
+    if not all(x.is_integer for x in kernel):
+        raise ValueError("free integer coordinates must give integral solutions")
+    if kernel[16:, :] != sp.Matrix([[0, 0, 0, 1, -1]]*2+[[0, 0, 0, 1, 0], [0, 0, 0, 0, 1]]):
+        raise ValueError("unexpected weak kernel")
+    # These three identities bound a, then b, then c by nonnegativity.
+    neutral = kernel[:, :3]
+    if (neutral.row(3)+neutral.row(4) != sp.Matrix([[-1, 0, 0]])
+            or neutral.row(1)+2*neutral.row(3) != sp.Matrix([[1, -2, 0]])
+            or neutral[1, 2] != -2):
+        raise ValueError("unexpected neutral kernel")
+    rows = [tuple(map(int, row)) for row in kernel.tolist()]
+
+    def feasible(z, d, e):
+        y = [v+r[3]*d+r[4]*e for v, r in zip(z, rows, strict=True)]
+        if min(y[16:]) < 0:
+            return False
+        for a in range(y[3]+y[4]+1):
+            for b in range((y[1]+2*y[3]+a)//2+1):
+                # Intersect the integer half-lines for c from all sixteen rows.
+                lo, hi = 0, (y[1]+rows[1][0]*a+rows[1][1]*b)//2
+                for v, (x, w, k, _, _) in zip(y[:16], rows[:16], strict=True):
+                    value = v+x*a+w*b
+                    if k > 0:
+                        lo = max(lo, -(value//k))
+                    elif k < 0:
+                        hi = min(hi, value//(-k))
+                    elif value < 0:
+                        hi = -1
+                    if lo > hi:
+                        break
+                else:
+                    return True
+        return False
+
+    def minimum(z):
+        # d and e are themselves weak multiplicities. Every cheaper solution
+        # than a witness of cost <= 6 is included in this finite triangle.
+        candidates = ((z[16]+z[17]+3*d-e, d, e) for d in range(7) for e in range(7-d))
+        for cost, d, e in sorted(candidates):
+            if d+e <= cost <= 6 and feasible(z, d, e):
+                return cost
+        raise ValueError("an integral edge has no witness through cost six")
+
+    sides = [[i for i, (a, b, w, y) in enumerate(labels) if not a and not b and 3*w+y == q]
+             for q in (2, -2)]
+    edges = {}
+    for i in sides[0]:
+        for j in sides[1]:
+            if any(residual.row(i)+residual.row(j)):
+                continue
+            target = coords.row(i)+coords.row(j)
+            if all(x.is_integer for x in target):
+                z = [0]*20
+                for k, x in zip(pivots, target, strict=True):
+                    z[k] = int(x)
+                edges[i, j] = minimum(z)
+    return edges

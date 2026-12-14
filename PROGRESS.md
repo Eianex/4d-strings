@@ -1,5 +1,15 @@
 # Avances de Astra
 
+## 14 de diciembre de 2026 · La pareja de carga un tercio sigue pasando en grado 27
+
+**Comprobado por código, R035.** Para la pareja aislada de R021 encontramos un mismo conjunto de 24 raíces que permite repartir los cambios de imagen en cualquiera de las 2925 selecciones de posiciones. Incluso con la separación de bloques de R034, el primer grado compatible sigue siendo 27. Queda calcular la amplitud antes de atribuir una masa a la pareja. [Certificado de emparejamiento](notes/a8-exchange-current.md#la-pareja-aislada-de-carga-un-tercio).
+
+## 14 de diciembre de 2026 · Dos términos internos explicaban diecisiete derivadas
+
+**Comprobado por código, R034.** El intercambio de las dos hipercargas conserva por separado los conjuntos de raíces de los tres planos. Con la supercorriente que mantiene separados los bloques, los dos términos internos de R026 quedan excluidos. Cada uno necesitaba una raíz de momento cero en el plano del tercio. El primero generaba ocho de las trece derivadas candidatas y el segundo nueve de trece. Quedan cinco y cuatro, respectivamente.
+
+El mismo filtro deja ocho candidatas de nueve en R022 y las tres del soporte original de veinte campos. Cada término restante admite las 84 elecciones de posiciones para los seis cambios de imagen. Todavía pueden intervenir cancelaciones entre contribuciones. Falta calcular las fases y la integral, y comprobar si la simetría conserva los coeficientes. [Prueba y supuestos](notes/a8-exchange-current.md).
+
 ## 14 de diciembre de 2026 · Ocho bases sin fuentes elementales en los sectores torcidos
 
 **Comprobado por código bajo los supuestos de R033.** El giro de un tercio procede del bloque A₂. Si la supercorriente conserva los bloques, solo tres de las siete raíces que admitía R032 pueden contribuir en ese plano. En ocho bases del espacio de R027 desaparecen todas las fuentes elementales entre las 420 componentes, sin límite de grado. La independencia de las siete cargas permite agotar las combinaciones.

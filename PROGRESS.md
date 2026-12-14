@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 14 de diciembre de 2026 · Ocho bases sin fuentes elementales en los sectores torcidos
+
+**Comprobado por código bajo los supuestos de R033.** El giro de un tercio procede del bloque A₂. Si la supercorriente conserva los bloques, solo tres de las siete raíces que admitía R032 pueden contribuir en ese plano. En ocho bases del espacio de R027 desaparecen todas las fuentes elementales entre las 420 componentes, sin límite de grado. La independencia de las siete cargas permite agotar las combinaciones.
+
+**Argumento físico.** En la realización toroidal canónica, las dos raíces de la quíntica original sí están presentes. Sus coeficientes normalizados tienen módulos cuadrados de un sexto y un tercio. El resultado nuevo se obtiene cambiando la selección de campos. Las raíces sin giro no añaden materia cargada. Falta examinar el efecto de integrar estados masivos. El problema de hipercarga de R031 permanece. [Cálculo](notes/class-v-current.md).
+
 ## 14 de diciembre de 2026 · El momento interno cambia qué interacciones son candidatas
 
 **Comprobado por código, R032.** En el espacio de siete campos de R027, ocho bases con balance positivo, sin diferencias de raíz y con un único bilineal por cargas dejan pasar sus primeras fuentes de grado superior en grado nueve. Cada una tiene dos candidatas. La componente 255 aparece en todas. Sin bilineales siempre queda alguna candidata hasta grado cinco bajo las mismas condiciones.

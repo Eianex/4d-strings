@@ -302,3 +302,15 @@ depends_on = ["R027", "R028"]
 claim_issue = 118
 assumptions = ["420 twisted components, positive FI balance on independent weights, no gauge-root differences, phase-frame overestimate of picture changes, bilinears counted by charge only"]
 evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/class-v-momenta.md"]
+
+[[result]]
+id = "R033"
+title = "Eight class V seven-plane bases exclude every elementary twisted source under factor-preserving sphere momentum tests"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R027", "R032"]
+claim_issue = 120
+assumptions = ["independent positive FI bases in R027 with no gauge-root differences, 420 twisted components only", "canonical factor-preserving D4, A2, D4 picture changes on the sphere, bilinears tested by charge"]
+evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/class-v-current.md"]

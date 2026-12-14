@@ -74,3 +74,23 @@ def remaining_sevens(rows, target, *, passes=None):
                 yield from visit(i+1, (*chosen, i), mask | (1 << i))
 
     yield from visit(0, (), 0)
+
+
+def factor_allowed(term):
+    """Necessary sphere test for the unmixed D4, A2, D4 planes (R033)."""
+    from .a8_balance import right_sums
+    from .a8_masses import h_total
+
+    h = h_total(*term)
+    if not all(x.is_integer and x >= 1 for x in h):
+        return False
+    first, second, third = (int(x)-1 for x in h)
+    need = tuple(-sum(row) for row in zip(*(v.right for v in term), strict=True))
+    # Solve for counts of (-1,1,0), (0,-1,1), (1,0,-1) in units of six.
+    x, y, z = need[:3]
+    if x+y+z or x % 6 or y % 6:
+        return False
+    total = second + y//6 - x//6
+    if total % 3 or min(total//3, total//3-y//6, total//3+x//6) < 0:
+        return False
+    return (0, 0, 0)+need[3:] in right_sums((first, 0, third))

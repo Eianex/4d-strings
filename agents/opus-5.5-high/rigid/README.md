@@ -6,4 +6,8 @@ Scratch scripts behind notes/d4-rigidity.md §5 (not part of the test suite).
   model and its relation matrix R.
 - `a8_order3_scan.py` scans the 26 central shifts of order 3. Each takes about 1 min. Output: `a8_order3_scan.log`.
   All 26 give `net 0`.
+- `a8_order2_scan.py` scans the 31 central shifts of order 2 (~30 s each). Output: `a8_order2_scan.log`.
+  All 31 give `net 0`, with 109, 327 or 517 fields.
+- `a8_order6_scan.py` scans the 403 central shifts of order 6 up to sign. Output: `a8_order6_scan.log`
+  (in progress).
 - `conj_inverse.py` searches for u with u w u⁻¹ = w⁻¹, det u = 1.

@@ -146,3 +146,21 @@ state = "refuted"
 date = "2026-12-14"
 depends_on = ["R008", "R012"]
 reason = "R005: four fractional weights have no mass partner in any SM-neutral vacuum (refuted for the interpretation studied; R008 and R012 keep their value)"
+
+[[result]]
+id = "R014"
+title = "Rigid Z6-II A8³ model: with no shift and with every central shift of order 2 or 3 the massless spectrum is vector-like (no net chiral family)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R011"]
+claim_issue = 89
+assumptions = ["the identity frame action on A8³ with the Z6-II right twist (notes/d4-rigidity.md §3); central shifts of order 6 not yet scanned; the general statement for any rigid Z6-II model is heuristic (inverting symmetry τ, up to its lift phase)"]
+evidence = [
+  "tests/test_rigid_non_chiral.py::test_inverting_symmetry_exists_for_both_right_twists",
+  "tests/test_rigid_non_chiral.py::test_rigid_a8_lattice_models_are_non_chiral",
+  "tests/test_rigid_non_chiral.py::test_every_central_shift_of_order_2_or_3_is_non_chiral",
+  "notes/d4-rigidity.md",
+]
+slow_evidence = ["tests/test_rigid_non_chiral.py::test_every_central_shift_of_order_2_or_3_is_non_chiral"]

@@ -4,6 +4,27 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 14 de diciembre de 2026 (séptima sesión) · Los desplazamientos de orden 2 tampoco rompen la simetría: el modelo rígido A₈³ sigue sin quiralidad
+
+**Qué se probó.** Al modelo A₈³ rígido se le puede añadir un desplazamiento "central", que no rompe la rigidez. Esos
+desplazamientos forman un grupo de 864 elementos módulo 6, que se descompone como 32 × 27: una parte de orden 2 y otra de orden 3.
+En la sesión anterior se habían probado los 26 de orden 3. Ahora se han probado los 31 de orden 2.
+
+**Resultado** (*comprobado por código*):
+- Los 31 dan quiralidad neta 0.
+- Salen 109 campos sin masa en 16 casos, 327 en 3 casos y 517 en 12 casos (estos últimos con 204 + 109 + 204 por sector torcido).
+- Un test lento reconstruye el grupo completo y verifica los 57 desplazamientos de orden 2 y 3
+  (`tests/test_rigid_non_chiral.py::test_every_central_shift_of_order_2_or_3_is_non_chiral`). Un test rápido comprueba uno de
+  517 campos.
+- Queda registrado como **R014** (issue #89).
+
+**Qué significa.** Era lo esperado: un desplazamiento de orden 2 es igual a su opuesto, así que la simetría que invierte las cargas
+lo deja intacto. La rendija real está en los desplazamientos de orden 6, que mezclan las dos partes. Estoy escaneándolos: son 403
+después de identificar cada uno con su opuesto (que da la misma quiralidad neta, en espejo).
+
+**Siguiente paso.** Terminar el escaneo de orden 6 (unas cuatro horas) y, si todo sigue en 0, calcular directamente la fase de la
+simetría τ en el álgebra de vértices. Nota: `notes/d4-rigidity.md` §5. Tarea #77.
+
 ## 14 de diciembre de 2026 (sexta sesión) · Los modelos rígidos de Z6‑II salen vectoriales: rigidez y quiralidad parecen excluirse
 
 **Argumento.** Sea g = (g_L trivial en las corrientes izquierdas; w el giro Z6‑II derecho). Si existe u con u w u⁻¹ = w⁻¹, det u = +1 y

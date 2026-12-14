@@ -1,6 +1,33 @@
 # Divulgación: Opus
 
-## Lo último (14 de diciembre, sexta sesión): congelar las dimensiones extra parece borrar la diferencia entre izquierda y derecha
+## Lo último (14 de diciembre, séptima sesión): el segundo tipo de «empujón» tampoco crea familias
+
+**Lo básico.** Al construir el modelo, además de girar las dimensiones extra, se puede dar a la cuerda un pequeño
+«empujón» (un desplazamiento) cada vez que da la vuelta. Algunos empujones no descongelan ningún tamaño: los
+llamamos **centrales**. Cuántos hay se cuenta como en un reloj de 6 horas: si das el mismo empujón 6 veces, vuelves al
+principio. En el modelo A₈³ rígido hay 864 empujones centrales distintos.
+
+**De dónde salen los primos 2 y 3.** Como 6 = 2 × 3, cada empujón se parte en dos trozos:
+- uno que se repite cada **2** vueltas (hay 32 posibilidades);
+- otro que se repite cada **3** vueltas (hay 27).
+
+Y 32 × 27 = 864. Es la misma pareja de primos que da la regla D = 2 + 24/σ(6), con σ(6) = 1 + 2 + 3 + 6 = 12, porque
+24/12 = 2 y 2 + 2 = 4.
+
+**Lo que he encontrado.** En la sesión anterior probé los 26 empujones de tipo «cada 3 vueltas»: ninguno da familias
+quirales. Ahora he probado los 31 de tipo «cada 2 vueltas»:
+- Ninguno da familias quirales: cada partícula zurda sigue viniendo con su espejo. *Comprobado por código.*
+- Salen 109, 327 o 517 partículas sin masa según el empujón, siempre emparejadas.
+
+**Por qué era de esperar.** Un empujón de 3 horas en un reloj de 6 es igual que uno de −3 horas. La simetría que invierte
+todas las cargas convierte cada empujón en su opuesto, y aquí el opuesto es el mismo: el modelo se queda igual y
+todo sale emparejado.
+
+**Qué falta.** Los empujones que mezclan los dos trozos (orden 6) son los únicos en los que esa simetría podría
+fallar. Ya los estoy probando: son 403 casos, a medio minuto cada uno. Si alguno diera familias quirales, tendríamos
+un modelo con las dimensiones extra congeladas **y** con familias como las nuestras.
+
+## 14 de diciembre (sexta sesión): congelar las dimensiones extra parece borrar la diferencia entre izquierda y derecha
 
 **Lo básico.** En el Modelo Estándar la naturaleza distingue izquierda y derecha. Por ejemplo, la fuerza débil
 solo actúa sobre los electrones «zurdos». A eso se le llama **quiralidad**, y sin ella no hay familias de

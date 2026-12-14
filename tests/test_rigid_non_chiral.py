@@ -5,19 +5,25 @@ current algebra, Z6-II on the right) has the automorphism tau = (-1 on the left,
 with u w u^-1 = w^-1, det u = +1, u trivial on the discriminant: tau maps g to g^-1, keeps 4D
 chirality and flips every gauge charge, so the massless spectrum is vector-like (up to the lift
 of tau to the vertex algebra). Checked here: u exists for both right twists used in the repo, and
-the rigid A8^3 lattice model with no shift and with an order-3 central shift is non-chiral (the
-exhaustive scan of all 26 order-3 central shifts, ~1 min each, lives in agents/opus-5.5-high/).
+the rigid A8^3 lattice model with no shift, with an order-3 and with an order-2 central shift is
+non-chiral. The slow test (STRINGS4D_SLOW=1, ~40 min) rebuilds the group of central shifts mod 6
+(order 864 = 32 x 27) and checks every shift of order 2 or 3; the order-6 scan lives in
+agents/opus-5.5-high/rigid/.
 """
 
+import os
 import sys
 from collections import Counter
 from pathlib import Path
 
+import pytest
 import sympy as sp
 
 from strings4d.leech import short_vectors
 from strings4d.leech_plane import right_lattice
 from strings4d.niemeier_e6 import E6_CARTAN, simple_reflection, weyl_class
+
+SLOW = os.environ.get("STRINGS4D_SLOW") == "1"
 
 
 def _find_u(w, gens, gram, depth):
@@ -51,13 +57,11 @@ def test_inverting_symmetry_exists_for_both_right_twists():
     assert _find_u(th, gens, gn, 8) is not None
 
 
-def _rigid_fields(a):
+def _rigid_model():
     sys.path.insert(0, str(Path(__file__).parent))
     import test_a8_colour_dynamics as cd
     from strings4d.niemeier_a8 import ComponentCycle, FrameAction
     from strings4d.niemeier_a8_model import GluedModelA8
-    from strings4d.niemeier_e6_shift import shift_counts
-    from strings4d.z6ii_flat import left_handed_with_r
 
     sf, _ = cd._model()
 
@@ -67,7 +71,14 @@ def _rigid_fields(a):
             return self.action()[:24, :24]
 
     m = sf.m
-    sh = InnerModel(m.ku, m.kw, FrameAction(1, (ComponentCycle(1, (1,) * 9),) * 3))
+    return m, InnerModel(m.ku, m.kw, FrameAction(1, (ComponentCycle(1, (1,) * 9),) * 3))
+
+
+def _rigid_fields(a):
+    from strings4d.niemeier_e6_shift import shift_counts
+    from strings4d.z6ii_flat import left_handed_with_r
+
+    _, sh = _rigid_model()
     return left_handed_with_r({k: shift_counts(sh, a, k) for k in (1, 2, 3)})
 
 
@@ -83,3 +94,46 @@ def test_rigid_a8_lattice_models_are_non_chiral():
     a3 = (0,) * 17 + (2, 0, 0, 4, 0)  # an order-3 central shift (S.alpha integral on all roots)
     fields = _rigid_fields(a3)
     assert len(fields) == 327 and _vector_like(fields)
+    a2 = (0,) * 10 + (3, 3, 0, 3, 0, 3) + (0,) * 6  # an order-2 central shift
+    fields = _rigid_fields(a2)
+    assert Counter(tw for _, tw, _ in fields) == {1: 204, 2: 109, 3: 204}
+    assert _vector_like(fields)
+
+
+def _central_shifts():
+    """The group of central shifts mod 6 (S.alpha integral on every root of the rigid model)."""
+    from strings4d.lattice_lift import integer_kernel
+    from strings4d.niemeier_a8_model import ORTHO, roots_orthogonal
+    from strings4d.z6ii_chirality import invariant_basis
+
+    m, sh = _rigid_model()
+    b1, _ = invariant_basis(sh, 1)
+    B = b1[:, :24] * ORTHO
+    E = sp.eye(27)
+    R = sp.Matrix.hstack(*[B * (E.row(i) - E.row(j)).T for i, j in roots_orthogonal(m.ku, m.kw)]).T
+    ker = integer_kernel(sp.Matrix.vstack(R.T, 6 * sp.eye(R.rows)))
+    gens = [tuple(int(x) % 6 for x in r[: R.cols]) for r in ker.tolist()]
+    group, frontier = {(0,) * R.cols}, [(0,) * R.cols]
+    while frontier:
+        nxt = []
+        for x in frontier:
+            for g in gens:
+                y = tuple((a + b) % 6 for a, b in zip(x, g, strict=True))
+                if y not in group:
+                    group.add(y)
+                    nxt.append(y)
+        frontier = nxt
+    for a in group:
+        assert all(x % 1 == 0 for x in R * sp.Matrix(a) / 6)
+    return group
+
+
+@pytest.mark.skipif(not SLOW, reason="slow; set STRINGS4D_SLOW=1")
+def test_every_central_shift_of_order_2_or_3_is_non_chiral():
+    group = _central_shifts()
+    assert len(group) == 864
+    order2 = [a for a in group if any(a) and all(x % 3 == 0 for x in a)]
+    order3 = [a for a in group if any(a) and all(x % 2 == 0 for x in a)]
+    assert (len(order2), len(order3)) == (31, 26)
+    for a in order2 + order3:
+        assert _vector_like(_rigid_fields(a)), a

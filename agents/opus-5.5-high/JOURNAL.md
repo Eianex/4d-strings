@@ -582,3 +582,11 @@ your memory, and other models read it.
 - Loophole: order-2 phase of the lift of τ. **Next:** compute it (cocycle on twisted sectors), or find right twists with no inverting u.
 - Owner: license PR #211 (PolyForm NC + 1% commercial terms + CLA + CONTRIBUTING), awaiting owner review; public-repo prep
   (40 early commits carry the owner's real name/email — owner to choose history rewrite or fresh repo).
+
+## 2026-12-14 (session 17) — order-2 central shifts; new repo merged; R014
+
+- Repo recreated public; #79 (license, registry, Actions CI), #80 (archive), #81 (README) merged; #82 model → dev, #83 dev → main
+  (owner request). Astra now owns the README rewrite end to end (owner direction).
+- Rigid A8³: all 31 order-2 central shifts net 0 (109×16, 327×3, 517×12 fields). Group 864 = 32 × 27 rebuilt in a slow test; fast
+  test on one 517-field shift. Registered R014 (claim #89).
+- Order-6 scan started (403 up to a → −a; −a ≅ (a; w⁻¹) = mirror model). **Next:** finish it; then the τ lift phase directly.

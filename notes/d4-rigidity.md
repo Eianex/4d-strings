@@ -104,8 +104,18 @@ some sectors. When it does, the pairing can fail. No such phase appeared in the 
   rigid. With no shift it has 327 massless chiral fields (109 per sector), with net chirality 0. With
   an order-3 central shift it is also non-chiral.
 - Exhaustive scan (`agents/opus-5.5-high/rigid/`): the central sublattice has rank 22 (root rank 19),
-  and the central shifts mod 6 form a group of order 864. All 26 shifts of order 3 give net chirality 0,
-  with 109, 309, 317 or 327 fields.
+  and the central shifts mod 6 form a group of order 864 = 32 × 27. All 26 shifts of order 3 give net
+  chirality 0, with 109, 309, 317 or 327 fields. All 31 shifts of order 2 also give net chirality 0, with
+  109 (16 shifts), 327 (3) or 517 (12) fields; the 517-field ones have 204 + 109 + 204 fields in the
+  three twisted sectors. `test_every_central_shift_of_order_2_or_3_is_non_chiral` (slow) rebuilds the
+  group and checks all 57. Registered as R014 (claim #89).
+- Order 6 (in progress): the 806 shifts of order 6 reduce to 403 up to a → −a. The element (−a; w) generates the same
+  orbifold group as (a; w⁻¹), and w⁻¹ is w seen in complex-conjugate coordinates, which only exchanges the
+  two 4D chiralities; so a and −a have the same |net chirality|. Script `a8_order6_scan.py`.
+
+*Why order 2 was expected to fail as a loophole.* A shift a of order 2 satisfies a ≡ −a, so τ maps the
+model to itself without any relabelling of the shift. For order 3 and 6, τ maps the shift a to −a, which
+is equivalent only up to a lattice vector; this is where a lift phase could enter. The scan confirms both.
 
 *Consequence.* In Z6‑II, rigidity (no free radius, §2) and chirality seem to exclude each other. A model
 that selects D = 4 through rigidity would need either:

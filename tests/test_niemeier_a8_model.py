@@ -522,12 +522,17 @@ def _check_twisted_channels(model, v):
 
 
 def _check_shift_exchange(model, v):
+    from strings4d.a8_balance import current_roots
     from strings4d.a8_family import FIRST, SECOND
     from strings4d.a8_masses import exchange
     from strings4d.niemeier_a5d4_cubic import RIGHT_CARTESIAN, RIGHT_PHASE_SIXTHS
     from strings4d.niemeier_a8_model import ORTHO
 
     t = exchange()
+    for plane, count in enumerate((5, 3, 6)):
+        roots = current_roots(plane)
+        assert len(roots) == count
+        assert set(map(tuple, (sp.Matrix(roots)*t[27:, 27:]).tolist())) == set(roots)
     assert t*t == sp.eye(34)
     assert tuple(sp.Matrix([FIRST])*t[:27, :27]) == SECOND
     lat = model.coords * sp.diag(ORTHO, RIGHT_CARTESIAN)
@@ -636,7 +641,9 @@ def _check_extended_support(p, fields):
             colour_pair = [i for i, (a, b, w, _) in enumerate(labels)
                            if abs(a) == 1 and b == w == 0 and not p.row(i).dot(hidden)]
             assert len(colour_pair) == 2
-            counts = source_counts(p, fields, selected, colour_pair)
+            witnesses = []
+            counts = source_counts(p, fields, selected, colour_pair, witnesses=witnesses)
+            assert _picture_profile(fields, witnesses) == (3, 0)
             assert {k: v for k, v in counts.items() if k[1] in ("pair", "pair_H", "zero")} == {
                 (4, "pair"): 1
             }
@@ -772,6 +779,7 @@ def _check_reduced(p, fields, enlarged, charged, colour_pair):
     witnesses = []
     counts = source_counts(p, fields, selected, colour_pair, witnesses=witnesses)
     assert [counts[d, "right"] for d in range(3, 10)] == [0, 0, 0, 0, 0, 0, 9]
+    assert _picture_profile(fields, witnesses) == (8, 1)
     assert len({target for _, target in witnesses}) == 9
     assert set.intersection(*(set(ins) for ins, _ in witnesses)) == {selected[0], selected[14]}
     _check_neutral_swap(p, selected, u)
@@ -928,6 +936,34 @@ def _check_isolated_pair(p, support, fields, selected, pair):
         assert len(plane) == len(counts) and min(counts) >= 0
         total += sp.Matrix([counts])*sp.Matrix(sorted(plane))
     assert tuple(total) == need
+    term = [fields[i] for i in pair]
+    term.extend(fields[i] for i, n in zip(selected, second, strict=True) for _ in range(n))
+    _check_picture_surplus(term, need)
+
+
+def _check_picture_surplus(term, need):
+    """R035: one root multiset works after removing any three positions."""
+    from strings4d.a8_balance import current_roots
+
+    counts = ((5, 1, 4, 0, 0), (3, 3, 1), (0, 0, 2, 0, 2, 3))
+    assert len(term) == 27 and tuple(map(sum, counts)) == (10, 7, 7)
+    total = sp.zeros(1, 7)
+    subsets = [(0, 0)]
+    for plane, row in enumerate(counts):
+        roots = current_roots(plane)
+        total += sp.Matrix([row])*sp.Matrix(roots)
+        for root, copies in zip(roots, row, strict=True):
+            if not copies:
+                continue
+            available = sum(
+                1 << j for j, v in enumerate(term)
+                if sum(x*y for x, y in zip(root, v.right, strict=True)) == 36*(v.scalar_h[plane]-1)
+            )
+            # Identical copies share all neighbours, so taking all is worst.
+            subsets += [(mask | available, n+copies) for mask, n in subsets]
+    assert tuple(total) == need
+    assert len(subsets) == 2**9
+    assert min(mask.bit_count()-n for mask, n in subsets if n) == 3
 
 
 def _check_neutral_swap(p, selected, support):
@@ -1004,12 +1040,12 @@ def _check_double_swaps(p, fields, selected, charged, colour_pair):
         assert pairing_deficit(p[charged, :], u) == (0, 0)
         witnesses = []
         counts = source_counts(p, fields, active, colour_pair, witnesses=witnesses)
-        _check_triple_costs(p, fixed, active, witnesses, triple)
+        _check_triple_costs(p, fixed, active, witnesses, triple, fields)
         assert [counts[d, "right"] for d in range(3, 10)] == [0, 0, 0, 0, 0, 0, 13]
         assert counts[9, "pair_H"] == 1 and counts[9, "pair_right"] == 0
 
 
-def _check_triple_costs(p, fixed, active, witnesses, triple):
+def _check_triple_costs(p, fixed, active, witnesses, triple, fields):
     import networkx as nx
 
     from strings4d.a8_family import family_currents
@@ -1025,6 +1061,8 @@ def _check_triple_costs(p, fixed, active, witnesses, triple):
     assert sorted(terms.values()) == [1]*(13-internal)+[internal]
     term, = [term for term in terms if set(term) <= set(active)]
     assert len(set(term)) == terms[term] == internal
+    assert _picture_profile(fields, witnesses) == (13-internal, 1)
+    assert not _passes_pictures([fields[i] for i in term])
 
     # Move the three new neutral fields before the four weak fields.
     order = fixed[:13]+active[-3:]+fixed[13:]
@@ -1037,3 +1075,28 @@ def _check_triple_costs(p, fixed, active, witnesses, triple):
     graph.add_weighted_edges_from((i, j, w) for (i, j), w in edges.items())
     pairs = nx.min_weight_matching(graph)
     assert len(pairs) == 27 and sum(graph[i][j]["weight"] for i, j in pairs) == total
+
+
+def _picture_profile(fields, witnesses):
+    """Count distinct surviving and rejected monomials, not derivatives."""
+    terms = {tuple(sorted((*ins, target))) for ins, target in witnesses}
+    passed = sum(_passes_pictures([fields[i] for i in term]) for term in terms)
+    return passed, len(terms)-passed
+
+
+def _passes_pictures(term):
+    from itertools import combinations
+
+    from strings4d.a8_balance import picture_masks
+    from strings4d.a8_masses import h_total
+    from strings4d.class_v_sources import factor_allowed
+
+    assert len(term) == 9
+    masks = picture_masks(term)
+    if factor_allowed(term):
+        assert masks == {sum(1 << i for i in subset) for subset in combinations(range(9), 6)}
+        return True
+    assert not masks
+    assert h_total(*term) == (5, 2, 2)
+    assert not any(sum(v.right[i] for v in term) for i in range(3))
+    return False

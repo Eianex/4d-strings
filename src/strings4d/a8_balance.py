@@ -107,3 +107,48 @@ def source_counts(momenta, fields, selected, colour_pair, max_degree=9, *, witne
                 if witnesses is not None:
                     witnesses.append((ins, target))
     return counts
+
+
+@cache
+def current_roots(plane):
+    """Factor-preserving root options in Cartesian sixths, with planes numbered from zero."""
+    if plane not in range(3):
+        raise ValueError("expected an internal plane")
+    roots = right_sums(tuple(int(i == plane) for i in range(3)))
+    return tuple(sorted(r for r in roots if plane != 1 or any(r[:3])))
+
+
+def picture_masks(term):
+    """Subsets admitting one simple-pole current per selected scalar (R034).
+
+    Each bit labels a vertex position, even for identical momenta. This checks
+    exponential powers and total momenta only, not coefficients or cocycles.
+    """
+    h = h_total(*term)
+    if not all(x.is_integer and x >= 1 for x in h):
+        return frozenset()
+    changes = tuple(int(x)-1 for x in h)
+    required = tuple(-sum(row) for row in zip(*(v.right for v in term), strict=True))
+    options = [
+        [(i, root) for i in range(3) for root in current_roots(i)
+         if sum(x*y for x, y in zip(root, v.right, strict=True)) == 36*(v.scalar_h[i]-1)]
+        for v in term
+    ]
+
+    @cache
+    def visit(j, remaining, need):
+        if not any(remaining):
+            return frozenset() if any(need) else frozenset({0})
+        if len(term)-j < sum(remaining):
+            return frozenset()
+        masks = set(visit(j+1, remaining, need))
+        for plane, root in options[j]:
+            if remaining[plane]:
+                rest = tuple(n-int(i == plane) for i, n in enumerate(remaining))
+                delta = tuple(x-y for x, y in zip(need, root, strict=True))
+                masks.update(mask | (1 << j) for mask in visit(j+1, rest, delta))
+        return frozenset(masks)
+
+    result = visit(0, changes, required)
+    visit.cache_clear()
+    return result

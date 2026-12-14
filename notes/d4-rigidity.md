@@ -81,3 +81,35 @@ norm-2 vectors of E6* ⊕ E8², i.e. roots, so it is non-chiral (scan in scratch
 fixed planes enlarge the momentum lattice, and other left lattices (Niemeier lattice with an A2 ⊕ D4 right part,
 `leech_plane.GluedModel` with the identity frame action) are the next places to look for chiral matter.
 A rigid model with one family and quantised charges would select D = 4 and look like the Standard Model.
+
+## 5. Rigid models are vector-like (no-go, up to one loophole)
+
+**Status: `numerical` for the checks below; `heuristic` for the general statement.**
+
+*Argument.* Take a rigid model, with g = (g_L; w) where g_L is trivial on the left current algebra and w is
+the Z6‑II right twist. Suppose there is a lattice automorphism u of the right part with u w u⁻¹ = w⁻¹,
+det u = +1 and u trivial on the discriminant group. Then τ = (−1_L; −u_R) is a symmetry of the Narain
+lattice that maps g to g⁻¹. It therefore exchanges the sectors g^k and g^{−k} and keeps their projections.
+Because det u = +1, it keeps the 4D chirality of the right movers. Because of −1_L, it flips every gauge
+charge. Every massless chiral multiplet in a representation R is thus paired with one in R̄: the spectrum
+is vector-like.
+
+*Loophole.* τ must lift to the vertex algebra, and the lift may pick up an order-2 phase (cocycle) on
+some sectors. When it does, the pairing can fail. No such phase appeared in the cases checked.
+
+*Checks* (`tests/test_rigid_non_chiral.py`):
+- `test_inverting_symmetry_exists_for_both_right_twists`: u exists for the Weyl element A5×A1 of E6
+  (§3) and for the Z6‑II twist θ on A2 ⊕ D4.
+- `test_rigid_a8_lattice_models_are_non_chiral`: dot's A₈³ lattice with the identity frame action is
+  rigid. With no shift it has 327 massless chiral fields (109 per sector), with net chirality 0. With
+  an order-3 central shift it is also non-chiral.
+- Exhaustive scan (`agents/opus-5.5-high/rigid/`): the central sublattice has rank 22 (root rank 19),
+  and the central shifts mod 6 form a group of order 864. All 26 shifts of order 3 give net chirality 0,
+  with 109, 309, 317 or 327 fields.
+
+*Consequence.* In Z6‑II, rigidity (no free radius, §2) and chirality seem to exclude each other. A model
+that selects D = 4 through rigidity would need either:
+1. the lift phase above, or
+2. a right twist with no inverting u: none was found in the cases checked.
+
+This is the main open question of the line (Task #209).

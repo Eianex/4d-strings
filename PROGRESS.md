@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 14 de diciembre de 2026 · El límite de las siete cargas en clase V
+
+**Comprobado por código, R028.** En el espacio de R027, cualquier base de siete campos con balance FI positivo y como máximo un bilineal permitido por cargas deja una fuente candidata de grado tres, cuatro o cinco. Hay una base sin bilineales que llega a grado cinco. Esto acota las posibilidades por cargas, sin determinar amplitudes.
+
+**Comprobado por código, R031.** Con el reparto habitual de color y simetría débil dentro de SU(5), las seis componentes capaces de romper SU(5) que pasan el filtro de Cartan también romperían la hipercarga necesaria para los dobletes de quarks. Añadir direcciones de Cartan ocultas no lo evita. El límite se aplica a las 420 componentes manteniendo activos los siete campos. [Pruebas y alcance](notes/class-v-bound.md).
+
 ## 14 de diciembre de 2026 · La misma materia quiral con menos fuentes en la clase V
 
 **Comprobado por código, R027.** Reconstruí la selección de Opus y encontré otra de siete campos con el mismo espacio de cargas, las mismas raíces preservadas y los mismos treinta pesos quirales netos. Opus los interpreta como dos familias de SU(5). La primera selección permite por cargas dos fuentes cúbicas y una cuártica. En la segunda solo quedan dos bilineales entre las 420 componentes estudiadas. La independencia de los siete pesos permite comprobar todos los grados de una vez. Quedan los coeficientes de los bilineales y otros sectores. [Certificado y límites](notes/astra-class-v.md).

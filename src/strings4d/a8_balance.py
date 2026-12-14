@@ -60,6 +60,11 @@ def right_sums(changes):
                      for a in allowed for b in right_sums(tuple(rest)))
 
 
+def _right_allowed(term, changes):
+    need = tuple(-sum(row) for row in zip(*(f.right for f in term), strict=True))
+    return need in right_sums(tuple(int(h)-1 for h in changes))
+
+
 def source_counts(momenta, fields, selected, colour_pair, max_degree=9):
     """Count (unordered insertions, differentiated field) after successive filters."""
     # Encode exact integer rows in a radix larger than any possible digit
@@ -83,8 +88,11 @@ def source_counts(momenta, fields, selected, colour_pair, max_degree=9):
             if key == pair_key and degree < max_degree:
                 counts[degree+1, "pair"] += 1
                 term = [fields[i] for i in (*ins, *colour_pair)]
-                if all(h >= 1 and h.is_integer for h in h_total(*term)):
+                changes = h_total(*term)
+                if all(h >= 1 and h.is_integer for h in changes):
                     counts[degree+1, "pair_H"] += 1
+                    if _right_allowed(term, changes):
+                        counts[degree+1, "pair_right"] += 1
             target = targets.get(key)
             if target is None:
                 continue
@@ -94,7 +102,6 @@ def source_counts(momenta, fields, selected, colour_pair, max_degree=9):
             if any(h < 1 or not h.is_integer for h in changes):
                 continue
             counts[degree, "H"] += 1
-            need = tuple(-sum(row) for row in zip(*(f.right for f in term), strict=True))
-            if need in right_sums(tuple(int(h)-1 for h in changes)):
+            if _right_allowed(term, changes):
                 counts[degree, "right"] += 1
     return counts

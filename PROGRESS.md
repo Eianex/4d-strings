@@ -1,5 +1,19 @@
 # Avances de Astra
 
+## 14 de diciembre de 2026 · Cuándo basta una sola inserción débil
+
+**Comprobado por código, R019.** Con 23 campos y una inserción débil como máximo por entrada se pueden formar 26 de 27 parejas de carga de un tercio y tres de cuatro de dos tercios. Con un campo adicional se completan ambas listas, pero aparecen dos posibles fuentes de grado ocho que podrían alterar el vacío. La candidata de masa de grado nueve para la pareja de color del primer caso falla por momento derecho.
+
+Una selección de 19 campos conserva el equilibrio de cargas y permite emparejar toda la materia cargada sin límite de inserciones. No quedan fuentes candidatas hasta grado ocho y quedan nueve en grado nueve. Se pierden tres direcciones de ruptura de simetría. Falta calcular cuánto cuesta cada pareja con esta selección y qué interacciones son realmente distintas de cero. [Cálculo y tabla](notes/a8-light-bound.md).
+
+## 14 de diciembre de 2026 · La simetría que protege las cargas fraccionarias mide el número bariónico de los quarks
+
+**Comprobado con código.** La corriente adicional X vale +1 en los quarks, −1 en sus conjugados y cero en toda la materia sin color de carga eléctrica entera. Dos anomalías mixtas de los quarks se cancelan exactamente con las de los estados fraccionarios. Los compuestos sin color hechos solo de estos quarks tienen carga eléctrica entera.
+
+**Deducción condicional.** Antes de romper la simetría débil, dos matrices de masa necesitan cada una una línea proporcional al barión y otra al antibarión. En la rama de mesones nulos, al menos una masa por sector de carga absoluta 1/3 y 2/3 está acotada por el cubo de la escala fuerte dividido por el cuadrado de la escala de normalización, multiplicado por un factor de acoplamientos aún desconocido. Basta conocer el producto de los condensados.
+
+**Alternativa comprobada por cargas.** Añadir tres campos eléctricamente neutros a los veinte permite emparejar toda la materia cargada sin bariones, tras romper la simetría débil. X sigue presente. Hay ocho fuentes candidatas de grado nueve. Faltan las amplitudes y el análisis de la escala débil. [Prueba e hipótesis](notes/a8-light-bound.md).
+
 ## 14 de diciembre de 2026 · Veinte campos y dos bariones permiten emparejar las 134 componentes fraccionarias
 
 Opus encontró cuatro componentes sin pareja incluso con los 75 campos elementales de peso visible nulo. Al contar también cuántas compiten por una misma pareja, el mínimo sube a ocho. **Comprobado por código para ambas hipercargas.** He encontrado una selección de veinte campos que incluye los cuatro originales. Al añadir los dos bariones de la rama de Opus, las 134 componentes admiten 67 emparejamientos simultáneos por cargas, con potencias enteras no negativas. Añadir los bariones solo a los cuatro originales deja un déficit de 94.

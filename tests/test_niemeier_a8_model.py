@@ -672,3 +672,129 @@ def _check_extended_support(p, fields):
         assert pairing_deficit(weights, p[neutral, :]) == (4, 8)
         assert pairing_deficit(weights, support) == (4, 8)
         assert pairing_deficit(weights, support.col_join(pair)) == (0, 0)
+        _check_light_blocks(p, choice, labels, pair, support)
+        if choice == 0:
+            _check_electroweak(p, fields, labels, selected, colour_pair)
+
+
+def _check_light_blocks(p, choice, labels, pair, support):
+    from strings4d.a8_family import family_currents
+    from strings4d.a8_light import baryon_current, charged_blocks, mixed_traces
+
+    x = baryon_current(p, choice)
+    charges = p*x.T
+    assert all(t.is_integer for t in charges)
+    assert not any(support*x.T)
+    assert tuple(pair*x.T) == (-3, 3)
+    assert not any(family_currents(choice)[:3, :]*x.T)
+    assert not family_currents(1-choice).row(2).dot(x)
+    colour, frac, ordinary = [], [], []
+    for i, (a, b, w, y) in enumerate(labels):
+        q = 3*w+y
+        assert (charges[i]-q) % 3 == 0
+        if a or b:
+            assert (q-4*(a+2*b)) % 6 == 0
+            colour.append(i)
+        elif q % 6:
+            frac.append(i)
+        else:
+            assert charges[i] == 0
+            ordinary.append(i)
+    assert (len(colour), len(frac), len(ordinary)) == (18, 134, 86)
+    for group, sign in ((colour, 1), (frac, -1), (ordinary, 0)):
+        assert mixed_traces(labels, charges, group) == {
+            "weak": 3*sign, "hypercharge": -54*sign, "colour": 0,
+            "linear": 0, "cubic": 0, "squared": 0,
+        }
+
+    # After transposing where necessary one entire exceptional row
+    # requires X compensation. All other lines have zero X sum.
+    for (q, weak), block in charged_blocks(labels, charges).items():
+        size = 25 if (q, weak) == (2, 0) else 2
+        assert block.shape == (size, size)
+        if (q, weak) in ((2, 1), (4, 0)):
+            block = block.T
+        expected = 3 if weak == 0 else -3
+        assert Counter(map(tuple, block.tolist())) == {
+            (0,)*size: size-1, (expected,)*size: 1,
+        }
+
+
+def _check_electroweak(p, fields, labels, selected, colour_pair):
+    from strings4d.a8_balance import pairing_deficit, source_counts
+    from strings4d.a8_family import family_currents
+    from strings4d.a8_light import EW_BALANCE, baryon_current
+
+    c = family_currents(0)
+    hidden = p*family_currents(1).row(2).T
+    neutral = [i for i, (a, b, w, y) in enumerate(labels) if a == b == 3*w+y == 0]
+    assert len(neutral) == 80 and p[neutral, :].rank() == 18
+    extra = []
+    for w, h in ((1, 0), (0, 1), (-1, -1)):
+        i, = [j for j in neutral if labels[j][2] == w and hidden[j] == h
+              and fields[j].scalar_h[0] != 0]
+        extra.append(i)
+    extended = selected+extra
+    u = p[extended, :]
+    assert min(EW_BALANCE) > 0 and not any(sp.Matrix([EW_BALANCE])*u)
+    assert u.rank() == 18
+    residual = sp.Matrix.vstack(c[:2, :], 3*c.row(2)+c.row(3), baryon_current(p, 0))
+    assert residual.rank() == 4 and not any(p[neutral, :]*residual.T)
+    charged = [i for i, (_, _, w, y) in enumerate(labels) if 3*w+y]
+    assert pairing_deficit(p[charged, :], u) == (0, 0)
+    counts = source_counts(p, fields, extended, colour_pair)
+    assert [counts[d, "right"] for d in range(3, 10)] == [0, 0, 0, 0, 0, 0, 8]
+    assert [counts[d, "pair_H"] for d in range(3, 10)] == [0, 0, 0, 0, 0, 0, 1]
+    assert not any(counts[d, "pair_right"] for d in range(3, 10))
+    fourth, = [j for j in neutral if labels[j][2] == hidden[j] == 1
+               and fields[j].scalar_h[0] != 0]
+    _check_weak_costs(p, labels, hidden, selected, extra, fourth)
+    enlarged = source_counts(p, fields, [*extended, fourth], colour_pair, max_degree=8)
+    assert [enlarged[d, "right"] for d in range(3, 9)] == [0, 0, 0, 0, 0, 2]
+    _check_reduced(p, fields, [*extended, fourth], charged, colour_pair)
+
+
+def _check_reduced(p, fields, enlarged, charged, colour_pair):
+    from strings4d.a8_balance import pairing_deficit, source_counts
+    from strings4d.a8_family import singlet_momenta
+    from strings4d.a8_light import OMIT, REDUCED_BALANCE
+
+    partial = [i for k, i in enumerate(enlarged) if k not in (4, 5)]
+    kernel = p[partial, :].T.nullspace()
+    forced = [i for k, i in enumerate(partial) if all(v[k] == 0 for v in kernel)]
+    assert forced == [enlarged[k] for k in (2, 3, 17)]
+    selected = [i for k, i in enumerate(enlarged) if k not in OMIT]
+    u = p[selected, :]
+    assert u.rank() == 15 and all(row in u.tolist() for row in singlet_momenta().tolist())
+    assert min(REDUCED_BALANCE) > 0 and not any(sp.Matrix([REDUCED_BALANCE])*u)
+    assert pairing_deficit(p[charged, :], u) == (0, 0)
+    counts = source_counts(p, fields, selected, colour_pair)
+    assert [counts[d, "right"] for d in range(3, 10)] == [0, 0, 0, 0, 0, 0, 9]
+    assert not any(counts[d, "pair_right"] for d in range(3, 10))
+
+
+def _check_weak_costs(p, labels, hidden, selected, extra, fourth):
+    import networkx as nx
+
+    from strings4d.a8_light import EW_FOUR, weak_costs
+
+    assert min(EW_FOUR) > 0
+    sizes = {1: 32, 2: 27, 3: 4, 4: 4, 6: 3}
+    for additional in (None, fourth):
+        blocks = weak_costs(p, labels, hidden, selected, extra, additional)
+        assert blocks.keys() == sizes.keys()
+        for q, edges in blocks.items():
+            ranks = []
+            for limit in range(3):
+                graph = nx.Graph(edge for edge, cost in edges.items() if cost <= limit)
+                ranks.append(len(nx.max_weight_matching(graph, maxcardinality=True)))
+            n = sizes[q]
+            first = {2: 2, 4: 2, 6: 1}.get(q, 0)
+            second = int(additional is None and q in (2, 4))
+            assert ranks == [n-first, n-second, n]
+            graph = nx.Graph()
+            graph.add_weighted_edges_from((i, j, cost) for (i, j), cost in edges.items())
+            pairs = nx.min_weight_matching(graph)
+            assert len(pairs) == n
+            assert sum(graph[i][j]["weight"] for i, j in pairs) == first+second+int(
+                q == 6 and additional is None)

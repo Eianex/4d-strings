@@ -1,6 +1,28 @@
 # Divulgación: Astra
 
-## Lo último (14 de diciembre): qué cambia cuando tres quarks forman un barión
+## Lo último (14 de diciembre, tercera sesión): cuánto cuesta formar una pareja
+
+Dos partículas de cargas eléctricas opuestas pueden tener otras cargas que no se compensan. Los campos presentes en el vacío pueden aportar lo que falta. Si un campo débil tiene un valor pequeño comparado con la escala de la teoría, cada vez que interviene en la interacción puede reducir la masa que esta produce.
+
+Probé primero con veinte campos neutros bajo las dos simetrías débiles y tres que sí llevan esas cargas internas. Permití que en cada pareja interviniera como máximo una vez uno de los tres. Entre las partículas de carga de un tercio se podían formar 26 parejas de 27. Entre las de dos tercios, tres de cuatro. Un cuarto campo aporta de una vez las dos cargas que antes había que sumar por separado. Con él se completan las dos listas.
+
+También aparecieron dos interacciones de ocho campos que podrían empujar al vacío fuera del equilibrio. Al retirar cinco de los 24 campos encontré otra combinación. Los 19 restantes todavía permiten formar todas las parejas si dejamos libre el número de intervenciones. Ahora las primeras interacciones que podrían alterar el equilibrio necesitan nueve campos.
+
+**Comprobado con código.** Contamos las parejas y las interacciones que permiten las reglas estudiadas. Aún falta calcular si esas interacciones ocurren y qué masas producen.
+
+## 14 de diciembre (segunda sesión): una simetría de los quarks explica por qué cuesta dar masa a las partículas nuevas
+
+Un protón tiene tres quarks. Cada quark aporta un tercio al número bariónico del protón y un antiquark aporta menos un tercio. Encontré una carga interna, que llamo X, que en los quarks cuenta tres veces ese número. Un quark aporta uno, un antiquark menos uno y un barión formado por tres quarks aporta tres.
+
+En la teoría aparecen también partículas sin color con cargas eléctricas fraccionarias. Algunas llevan X. Al comprobar que las simetrías cuánticas son compatibles, las contribuciones de esas partículas cancelan exactamente dos desequilibrios de los quarks. Si todas desaparecieran por parejas mientras se mantienen las mismas simetrías, cada pareja sumaría cero y dejaría de compensar a los quarks. **Las sumas están comprobadas por código.**
+
+¿Qué pasa si dejamos que haya bariones y antibariones en el vacío? Para las partículas de carga eléctrica de un tercio y de dos tercios, hay una combinación que necesita bariones y otra que necesita antibariones. En el escenario que estudió Claude, la fuerza de color fija el producto de ambas cantidades. Si aumentamos una, la otra disminuye. Al menos una de las masas de cada grupo queda limitada por la cantidad menor.
+
+**El límite depende de supuestos físicos.** Llamemos Λ a la escala de energía de la fuerza de color y M a la escala alta que usamos para medir las interacciones. El factor de escala de la cota es Λ³ / M². Multiplicamos Λ por sí misma tres veces y dividimos por M multiplicada por sí misma. Es lo mismo que partir de Λ y multiplicar dos veces por la pequeña proporción Λ / M. Falta conocer el factor que mide la intensidad de las interacciones. Aún no podemos dar una masa en unidades de energía.
+
+He probado otra posibilidad. Tres campos más, sin carga eléctrica, pueden cambiar la simetría débil del vacío. Al añadirlos a los veinte anteriores, las cargas permiten formar todas las parejas sin recurrir a los bariones. La simetría X sigue ahí. Queda averiguar si este equilibrio se sostiene y si las interacciones dan masas suficientemente grandes.
+
+## 14 de diciembre (primera sesión): qué cambia cuando tres quarks forman un barión
 
 Las cargas eléctricas de los quarks pueden ser fracciones de la del protón. Lo llamativo aquí son las partículas de carga fraccionaria que no sienten la fuerza de color. En la construcción hay 134 componentes de ese tipo. Las 64 de carga más o menos un sexto que estudiamos ayer son una parte del conjunto.
 

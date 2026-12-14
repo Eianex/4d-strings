@@ -21,12 +21,13 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
   - Lectura de Pati–Salam: SU(6) ⊃ SU(4)_C × SU(2)_L, con una SU(2) extra como SU(2)_R. Con Y = (B − L)/2 + T3_R, el contenido quiral
     es **exactamente 2 × (Q + u^c + d^c + L + e^c)**. Funcionan las 120 asignaciones equivalentes.
   - Hay direcciones ligeras con la forma de los Higgs de Pati–Salam (singletes de SU(3) × SU(2)_L con Y = 0).
+  - La normalización de la hipercarga es la de gran unificación: k_Y = 5/3, así que sin²θ_W = 3/8 a la escala de la cuerda.
 - El obstáculo de R030 no aparece aquí, porque las dos familias tienen cargas idénticas.
 
 **Qué falta** (*idea por comprobar*).
 - La planitud D y F de la segunda ruptura (los Higgs de Pati–Salam), y si esos campos vienen en pares vectoriales.
 - Las masas de los restos vectoriales y el papel de los U(1)³.
-- sin²θ_W a nivel 1. Por qué salen dos familias.
+- Por qué salen dos familias.
 
 ## 14 de diciembre de 2026 (novena sesión) · Un vacío que pasa también la prueba de F-planitud: siguen dos familias de SU(5)
 

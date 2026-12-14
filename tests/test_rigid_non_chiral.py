@@ -509,7 +509,8 @@ def test_an_f_safe_vacuum_carries_exactly_two_standard_model_families():
     under the three U(1)s. With SU(6) > SU(4) x SU(2)_L (Pati-Salam colour SU(4) = indices 1,2,3,6)
     and one extra SU(2) as SU(2)_R, the hypercharge Y = (B - L)/2 + T3_R, i.e.
     diag(1/6, 1/6, 1/6, 0, 0, -1/2) + T3_R, turns it into exactly two Standard-Model families:
-    2 x (Q + u^c + d^c + L + e^c), nothing else chiral."""
+    2 x (Q + u^c + d^c + L + e^c), nothing else chiral. The hypercharge has the GUT normalization
+    k_Y = 5/3, so sin^2 theta_W = 1/(1 + k_Y) = 3/8 at the string scale."""
     from strings4d.z6ii_chirality import invariant_basis
 
     a = (2, 4, 2, 5, 4) + (0,) * 6 + (1, 2, 3, 4, 5, 0, 0, 1, 4, 0, 0)
@@ -599,5 +600,8 @@ def test_an_f_safe_vacuum_carries_exactly_two_standard_model_families():
             net[((3 - key[0]) % 3, key[1], -key[2])] -= n
         net = {k: n for k, n in net.items() if n > 0}
         conj = {((3 - t) % 3, d, -Y): 2 * n for (t, d, Y), n in family.items()}
-        found |= net == conj or net == {k: 2 * n for k, n in family.items()}
+        ok = net == conj or net == {k: 2 * n for k, n in family.items()}
+        if ok:  # level-1 normalization: k_Y = |Y|^2 / |T3_L|^2 = 5/3, so sin^2 theta_W = 3/8
+            assert (yv.T * gi * yv)[0] / (ip(w, w) / 4) == sp.Rational(5, 3)
+        found |= ok
     assert found

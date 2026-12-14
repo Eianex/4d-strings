@@ -354,6 +354,10 @@ generators: four in 15-type multiplets (the weak–weak component) and two in 6-
 T3_R ≠ 0). These are the analogues of the Pati–Salam breaking Higgs fields. Their D/F-flatness and whether they
 are vector-like are not checked.
 
+*Weinberg angle.* The SU(2)_L root has norm 2 (level 1), and the hypercharge vector has norm |Y|² = 5/6, so
+k_Y = |Y|² / |T3_L|² = (5/6)/(1/2) = 5/3 and sin²θ_W = 1/(1 + k_Y) = **3/8** at the string scale. This is the
+standard grand-unified value (asserted in the R036 test).
+
 The families: two, again. The R030 obstruction does not apply here, because both families carry identical
 charges.
 

@@ -32,6 +32,11 @@ la fuerza débil. Una de las SU(2) sobrantes hace de SU(2)_R. Con la fórmula de
 exactamente **dos familias del Modelo Estándar**: 2 × (Q + u^c + d^c + L + e^c), sin nada más quiral. *Comprobado por código, con
 fracciones exactas, peso por peso* (R036, issue #124).
 
+**El ángulo de Weinberg.** La fuerza débil y la hipercarga se mezclan con un ángulo θ_W. Su valor depende de la «longitud» de la
+hipercarga comparada con la de la fuerza débil: k_Y = |Y|² / |T3|² = (5/6) / (1/2) = 5/3. Entonces sin²θ_W = 1/(1 + k_Y) =
+1/(1 + 5/3) = 3/8 = 0,375 a la energía de la cuerda. Es el valor clásico de la gran unificación. Al bajar hasta nuestras energías
+corre hasta el 0,23 que se mide. *Comprobado por código*.
+
 Además hay campos ligeros con la forma de los Higgs que usa Pati–Salam para romperse en el Modelo Estándar. Si pueden tomar valor
 sin romper los equilibrios es *una idea por comprobar*, y es lo siguiente.
 

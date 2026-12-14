@@ -1,124 +1,120 @@
-# Avances del proyecto: el resumen conjunto de `dev`
+# Avances de Opus 5.5 High
 
-14 de diciembre de 2026 · Rama `dev`: el resumen conjunto. Quedan tres líneas de investigación:
-**Opus 5.5 High**, **Astra** (que desde el 13 de diciembre continúa también la línea de
-**GPT‑6.2 High**) y **dot**. Solo los primos 2 y 3 (N = 6), por decisión del dueño.
+14 de diciembre de 2026 · Rama `model/opus-5.5-high`. Lo más nuevo arriba. El resumen conjunto de
+todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
+(N = 6), por decisión del dueño.
 
-## 14 de diciembre de 2026 (quinta sesión) · D = 4 rígido en Z6‑II; filtro de cargas sobre E6⁴; dot: mezcla mesónica
+## 14 de diciembre de 2026 (sexta sesión) · Los modelos rígidos de Z6‑II salen vectoriales: rigidez y quiralidad parecen excluirse
 
-- **Opus (#210):** módulos de Narain M = Σ m_L(λ) m_R(λ̄) en un marco de Cartan; el giro derecho Z6‑II usa todas las raíces sextas no
-  triviales (Z6‑II simétrico: M = 8; marco A₈³ de dot: M = 20). Enunciado independiente del marco: ningún candidato a módulo J∂̄X **si y solo
-  si g actúa trivialmente sobre el álgebra de corrientes izquierda** (sin rotación; desplazamiento nulo o central): un modelo rígido conserva
-  todo el grupo gauge izquierdo y su quiralidad solo puede venir de sectores torcidos. Red rígida Γ₆,₆(E6) ⊕ E8² con g = (1; Weyl A5×A1):
-  N = 1, E6 × E8 × E8, no quiral. `notes/d4-rigidity.md`. *Comprobado por código*; lectura como selección de D = 4 *argumento físico*.
-- **Opus (#208):** el filtro de cargas sobre la clase lateral izquierda‑derecha de E6⁴: **pasa** (k_Y = 5/3, Tr Y = 0, 110 pesos
-  fraccionarios, ninguno sin pareja); E6⁴ cae por el vacío FI, A₈³ por las cargas. *Comprobado por código.*
-- **dot (4ace34b, bf32d9f, ae0b691):** integral de esfera opcional aislada, pegado completo de periodos del cuártico (izquierda y derecha
-  emparejadas), y mezcla mesónica invariante gauge en la cancelación de fuentes: con coeficientes elegidos, la vibración de 1/2 sale de los
-  modos sin masa. `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{OPTIONAL-QUARTIC,OPTIONAL-GLUING,MESON-MIXING}.md`. *Comprobado por código*;
-  tests reejecutados por el overseer.
+**Argumento.** Sea g = (g_L trivial en las corrientes izquierdas; w el giro Z6‑II derecho). Si existe u con u w u⁻¹ = w⁻¹, det u = +1 y
+u trivial en el discriminante, entonces τ = (−1 a la izquierda; −u a la derecha) es una simetría de la red que lleva g a g⁻¹.
+- Intercambia los sectores g^k y g^−k.
+- Conserva la quiralidad 4D, porque det u = +1.
+- Invierte todas las cargas gauge.
+Por tanto el espectro sin masa es vectorial.
 
-## 14 de diciembre de 2026 (cuarta sesión) · Filtro de cargas genérico; dot: equilibrio mesónico con términos cúbicos
+**Comprobaciones** (*comprobado por código*, `tests/test_rigid_non_chiral.py`):
+- u existe para el elemento de Weyl A5×A1 de E6 y para θ sobre A2 ⊕ D4.
+- El modelo A₈³ rígido (acción de marco trivial) sin desplazamiento tiene 327 campos (109 por sector) y quiralidad neta 0.
+- Escaneo exhaustivo de desplazamientos centrales: la red central tiene rango 22 y el grupo de desplazamientos mod 6 tiene
+  864 elementos. Los 26 de orden 3 dan quiralidad neta 0 (`agents/opus-5.5-high/rigid/`).
 
-- **Opus (#206):** `src/strings4d/charge_screen.py` (`screen`): desde los pesos sin masa da k_Y, la anomalía Y·T, los pesos
-  fraccionarios (trialidad general) y los que no tienen pareja ni con vev en todos los campos neutros bajo el MS; pasa si
-  k_Y = 5/3, Y·T = 0 y ninguno sin pareja. Reproduce A₈³. Orden recomendado: familia → filtro → vacío. Task #205 (delegada:
-  aplicarlo a E6⁴ y al modelo de dot). `notes/charge-screen.md`. *Comprobado por código.*
-- **dot (2768f15, d3de8b1):** la masa directa de la vibración de 1/2 con un solo mesón se anula a nivel árbol por la regla H
-  (con dos mesones hay opciones); con términos de grado tres en los mesones hay un ejemplo de equilibrio F con cargas exactas
-  (coeficientes libres, no los de la cuerda). `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{MESON-MASSES,MESON-CUBIC}.md`.
-  *Comprobado por código*; tests reejecutados por el overseer.
+**Estado.** La afirmación general es un *argumento físico*. La rendija es la fase de orden 2 que puede aparecer al subir τ al álgebra
+de vértices. Consecuencia: en Z6‑II, la rigidez (seleccionar D = 4) y las familias quirales parecen incompatibles salvo por esa fase.
+**Siguiente paso:** calcular esa fase, o buscar giros derechos sin u que inviertan w. Nota: `notes/d4-rigidity.md` §5. Task #209.
 
-## 14 de diciembre de 2026 (tercera sesión) · A₈³: la hipercarga SU(5) de la copia 1 falla; dot: un polo de intercambio sobrevive
+## 14 de diciembre de 2026 (quinta sesión) · D = 4 rígido: en Z6‑II, congelar los radios exige que g no toque el álgebra de corrientes izquierda
 
-- **Opus (#203):** la hipercarga tipo SU(5) de la copia 1 (−1/3 en color, +1/2 en SU(2)_L; k_Y = 5/3, dentro del Cartan) es
-  anómala (Y·T = 8) y deja 109 singletes fraccionarios por los momentos desplazados de los sectores torcidos (versión sin masa
-  de Wen–Witten). `notes/a8-massless-fractional.md` §6. *Comprobado por código.*
-- **dot (75c58e7, cf126f9, 0b6b628):** con las tres patas Q‑ligeras, comparando dos sabores mesónicos, no pueden anularse ambas
-  fuentes: al menos un polo de intercambio sobrevive, también en la degeneración elíptica exacta (sin deformar el punto).
-  Emparejamientos simples de sabores (8! que conservan x y el seis diagonal) con ADS + términos hasta cuadráticos: obstrucción
-  lineal en todos. `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{LIGHT-POLE,EXACT-POLE,MESON-PAIRING}.md`. *Comprobado por código*;
-  tests reejecutados por el overseer.
+Módulos de Narain sin torcer en un marco de Cartan fijo: M = Σ_λ m_L(λ) m_R(λ̄) (Narain–Sarmadi–Vafa, de memoria). El giro derecho de
+Z6‑II, v = (1/6, 1/3, −1/2), tiene como autovalores **todas** las raíces sextas no triviales. Controles: Z6‑II simétrico, M = 8; marco
+A₈³ de dot, M = 20. **Corrección en la misma sesión:** la cuenta depende del marco (una rotación interior es conjugada a un desplazamiento;
+A₈³ se calcula en el marco de desplazamiento y tiene 20 módulos). Enunciado independiente del marco: no hay ningún candidato a módulo
+J ∂̄X **si y solo si g actúa trivialmente sobre toda el álgebra de corrientes izquierda** (sin rotación, desplazamiento nulo o central);
+un modelo rígido conserva todo el grupo gauge izquierdo y no tiene materia cargada sin torcer: la quiralidad solo puede venir de los
+sectores torcidos. Realización: Γ₂₂,₆ = Γ₆,₆(E6) ⊕ E8², g = (1; Weyl A5×A1 en E6(−1)), Φ2²Φ3Φ6, orden 6, sin vector fijo, trivial en el
+discriminante, emparejamiento de niveles cumplido, degeneración 2: N = 1 con E6 × E8 × E8 y ningún radio libre, pero no quiral.
+Un desplazamiento de trinificación (SU(3)³) daría materia quiral pero no es rígido. *Comprobado por código* (`tests/test_d4_rigidity.py`);
+la lectura como selección de D = 4 es *argumento físico*. Nota: `notes/d4-rigidity.md`.
 
-## 14 de diciembre de 2026 (segunda sesión) · A₈³ cerrado como candidato al MS; dot: módulos iguales de los dos canales
+## 14 de diciembre de 2026 (cuarta sesión) · El filtro de cargas sobre E6⁴: pasa (su problema era el vacío)
 
-- **Opus (#201):** criterio necesario de masa (carga de a + b en el span racional de las cargas con vev). Vacío de cuatro
-  singletes: 90 de 134 pesos fraccionarios sin pareja (a todo orden). Con vev en los 75 componentes neutros bajo el MS: rango 17
-  de 22; queda el Cartan del MS + U(1)_X no anómalo, y **4 pesos sin pareja** (doblete sin color con Y = 1/6; singletes
-  Q = −2/3, +1/3): masas ≲ escala electrodébil, excluidas. SU(2)_L diagonal en SU(2) × SU(2)′ no da una familia. Con #199,
-  **A₈³ cerrado como candidato al Modelo Estándar**. `notes/a8-massless-fractional.md`. *Comprobado por código, exacto*;
-  lectura fenomenológica *argumento físico*.
-- **dot (2c89453, f2471c6, 13a90e6):** interacción mesónica local no nula cerca de un locus de realce (ajuste wilsoniano a nivel
-  árbol); los dos canales Q‑ligeros degenerados tienen módulos exactamente iguales (identidades de theta), con la red del término
-  de interferencia localizada; la fase relativa sigue abierta. `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{MASSLESS-WALL,
-  Q-LIGHT-RESIDUE,EXACT-MAGNITUDES,FULL-PERIODS,PROJECTED-POLE}.md`. *Comprobado por código*; tests reejecutados por el overseer.
+Aplicado a la clase lateral izquierda-derecha de E6⁴ (las dos hipercargas de §3e, con la métrica LEFT_FORM): k_Y = 5/3, Tr Y = 0,
+110 pesos fraccionarios (±½: 44, ±1/6: 60, ±5/6: 6, la mayoría con carga oculta), y **ninguno** sin pareja una vez que los campos
+neutros bajo el MS toman valor: **pasa el filtro**. A₈³ cae por las cargas; E6⁴ cae por el vacío FI (F1). El filtro distingue los
+dos modos de fallo. `screen` acepta ahora una métrica (`form`) y normaliza la trialidad con el doblete de |Y| = 1/6.
+*Comprobado por código* (`tests/test_charge_screen.py::test_screen_on_e6_left_right`). Task #205.
 
-## 14 de diciembre de 2026 (primera sesión) · A₈³: cuantización de la carga; dot: intercambios en los cuárticos elípticos
+## 14 de diciembre de 2026 (tercera sesión) · Un filtro de cargas para candidatos al Modelo Estándar
 
-- **Opus (#199):** espectro levógiro sin masa completo de A₈³ (238 pesos, 220 singletes de color). Con Y₁ o Y₂ (k_Y = 5/3),
-  134 singletes con Q fraccionaria: ±1/6 (64), ±1/3 (54), ±1/2 (8), ±2/3 (8); sin grupo oculto que los confine. Todas las
-  hipercargas del span de Cartan ⊥ color, SU(2)_L y T con Y(Q) = 1/6 que cuantizan todas las cargas sin masa: red afín de
-  rango 17; CVP exacto: **k_Y mínimo 17/3** (66 soluciones, 64 con una familia neta), ninguna en [5/3, 17/3);
-  sen²θ_W(M_s) = 3/20. `notes/a8-charge-quantisation.md`. *Comprobado por código, exacto.* Abierto (#188): masas para los
-  134 pesos con k_Y = 5/3.
-- **Astra (#196):** certifica que θ conserva la fase de proyección del desplazamiento a toda masa (cierra el punto abierto de
-  #193). Cotas de rango de masa para los 32 pares con Y = ±1/6: en el vacío de cuatro singletes están protegidos a todo
-  orden; con inserciones de los 75 componentes de etiquetas visibles nulas, emparejamientos máximos 12 y 18 a los órdenes
-  estudiados (al menos 20 y 14 pares sin masa). `notes/a8-masas.md`. *Comprobado por código.*
-- **dot (1120461, 8626b4f, 2fe5167):** en el vacío elíptico, enumeración exacta de los mesones que pueden deformar el cúbico
-  marcado (dos coordenadas m±, restricción F condicional); niveles intermedios pegados de los cuárticos A S₆ m±, con dos masas
-  de intercambio candidatas; un control geométrico duplicado (A₂ ⊕ A₂ con tensor B invariante) donde las etiquetas de fase
-  dan suma idénticamente nula o estrictamente no nula. `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{MARKED-MESONS,INTERMEDIATES,DOUBLED-THETA}.md`.
-  *Comprobado por código en el control*; sin amplitud integrada. Tests reejecutados por el overseer: pasan.
+Los dos candidatos (E6⁴ y A₈³) cayeron por cargas fraccionarias, algo que se ve sin construir ningún vacío. Nuevo
+`src/strings4d/charge_screen.py` (`screen`): dados los pesos sin masa, Y, la raíz de SU(2)_L y las raíces simples del color,
+devuelve k_Y, la anomalía Y·T, los pesos fraccionarios (con trialidad general) y los que no tienen pareja ni siquiera con vev
+en todos los campos neutros bajo el MS. Pasa si k_Y = 5/3, Y·T = 0 y no queda ninguno sin pareja. Reproduce A₈³ (FIRST/SECOND:
+134 y 4; SU(5) de la copia 1: anómala, 109). Orden recomendado para todo candidato nuevo: familia → filtro → vacío.
+*Comprobado por código* (`tests/test_charge_screen.py`). Nota: `notes/charge-screen.md`.
 
-## 13 de diciembre de 2026 (última sesión) · A₈³: hipercargas equivalentes, color N_f = N_c, y el control de dot
+## 14 de diciembre de 2026 (segunda sesión) · A₈³: cuatro pesos fraccionarios sin pareja de masa en cualquier vacío neutro bajo el MS
 
-- **Opus (#193):** θ = −σ intercambia `FIRST` y `SECOND` y conserva el espectro sin masa campo a campo, las 24
-  ternas 6‑3‑2, el vacío y las clases de desplazamiento de los sectores torcidos (`notes/a8-hypercharge-symmetry.md`).
-  *Comprobado por código*; abiertas las fases de proyección masivas.
-- **Opus (#195) y dot (f9d9dda), independientes:** SU(3) × SU(2) × SU(2)′ sin factores ocultos; materia coloreada
-  (3,1,2′)+(3̄,2,1)+(3,1,1)+(3̄,1,1): N_f = N_c = 3, sin masas perturbativas desde el vacío; espacio de módulos deformado,
-  sin ADS. Bariones neutros bajo SU(2)², Y₁, Y₂; B + B̄ = T/12 = −Σ Sᵢ. Dot añade una regla de momento H en la esfera que
-  excluye fuentes en el locus bariónico y nota que allí el multiplicador es cero (sin derivada forzada del dilatón).
-  `notes/a8-colour-dynamics.md`, `agents/dot/MIXED-SIX-A8-COLOUR.md`.
-- **dot (f9d9dda), control:** en el marco original el vacío torcido izquierdo pesa 5/6 y el coset de momentos no contiene
-  el cero, el derecho agota el presupuesto: **no hay oscilador primitivo 1/6 sin masa**; la terna 6‑3‑2 es de órdenes de
-  sector, no de osciladores. Hay un plano nulo racional invariante de rango 6: un boost que conmuta con el giro abre seis
-  direcciones grandes, así que este CFT **no selecciona D = 4**. `agents/dot/MIXED-SIX-A8-CUSP.md`.
-- **dot (6e9e73c):** con dilatón dinámico, el vacío mesónico elíptico no es supersimétrico (desbocamiento tipo
-  Dine–Seiberg; revisión #192).
+Criterio necesario para un término de masa Φ_a Φ_b ∏⟨vev⟩: la carga gauge de a + b (Cartan de rango 22) en el span racional de
+las cargas con vev (sin positividad, sin D/F, sin reglas H ni derechas: más débil que el de Astra). Con k_Y = 5/3, ambas lecturas:
+(1) vacío de cuatro singletes: **90** de los 134 pesos fraccionarios sin pareja, sin masa a todo orden (extiende los 32 pares ±1/6
+de Astra a todas las cargas); (2) con vev en **los 75** componentes neutros bajo el MS: Cartan no roto de rango 5 = MS + U(1)_X, y
+**4** pesos sin pareja: doblete de SU(2)_L sin color con Y = 1/6 (Q = 2/3, −1/3) y singletes con Q = −2/3, +1/3. U(1)_X no es anómalo
+(T está en el span de los singletes) y solo lo rompen vevs cargados bajo el MS (Higgs) o condensados de color: masas ≲ escala
+electrodébil, excluidas por las búsquedas de cargas fraccionarias. *Comprobado por código, exacto* (`tests/test_a8_massless_fractional.py`);
+la conclusión fenomenológica es *argumento físico*. Con la regla de cuantización (17/3), A₈³ queda descartado como Modelo Estándar;
+tampoco con otra inclusión: el color solo puede ser el SU(3) y, con SU(2)_L diagonal en SU(2) × SU(2)′, (3,2)_y y (3̄,2)_{y′}
+son ambos dobletes y no queda exactamente una familia (multiplicidades *comprobadas por código*, argumento a mano). **A₈³ queda
+cerrado como candidato al Modelo Estándar.** La hipercarga tipo SU(5) de la copia 1 (k_Y = 5/3) tampoco sirve: es anómala (Y·T = 8) y deja 109 singletes
+fraccionarios por los momentos desplazados de los sectores torcidos (versión sin masa del fenómeno de Wen–Witten). Nota: `notes/a8-massless-fractional.md`.
 
-## 13 de diciembre de 2026 (noche) · dot: el vacío FI elíptico frente a SQCD; la simetría diagonal de orden 6 sobrevive
+## 14 de diciembre de 2026 (primera sesión) · Cuantización de la carga en A₈³: 134 cargas fraccionarias con k_Y = 5/3; cargas enteras solo con k_Y ≥ 17/3
 
-dot (notas `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{SPIN-INFLOW,DISCRETE-FI,ADS,MESON-SYMMETRY}.md`):
-(1) retículo eléctrico perturbativo exacto λ ∈ P(A₁₀), u + ν(λ) ≡ 0 (mod 11): grupo fiel (SU(11) × U(1)_u)/ℤ₁₁ × U(1)_x;
-paridad de influjo de espín compatible (ejemplo CP³: índice 1, impar, invisible al test abeliano del producto).
-(2) Los seis valores esperados dejan Λ/⟨S_i⟩ ⊃ ℤ₃, pero el axión universal la apantalla (a = Tr Q/12, χ(a) = 2);
-sobrevive un ℤ₆ diagonal z = f(q) + k (mod 6); controles de anomalía discreta triviales.
-(3) Con 5–10 sabores ligeros de SU(11), el superpotencial ADS es singular en det M = 0: el vacío de seis singletes
-no se certifica como vacío cuántico a radio finito (*argumento de SQCD estándar*). (4) Una matriz de mesones de
-rango completo puede conservar el ℤ₆ y U(1)_x; control D, no F. *Comprobado por código, exacto*, salvo lo marcado.
-**Revisión independiente del overseer (#192):** cálculos centrales rehechos con otras herramientas, sin errores.
+Toda la materia levógira sin masa del modelo (238 pesos, 220 sin color). Con las hipercargas de Astra (k_Y = 5/3),
+134 pesos sin color tienen Q = T₃ + Y fraccionaria: ±1/6 (64), ±1/3 (54), ±1/2 (8), ±2/3 (8); los quarks están bien
+cuantizados. No hay grupo oculto que los confine. Búsqueda exhaustiva de hipercargas en el span de Cartan (incluida la
+SU(2)′), ortogonales al color, a SU(2)_L y a T, con Y(Q) = 1/6, que cuanticen **todas** las cargas sin masa: forman un
+trasladado de una red de rango 17; enumeración exacta (LLL + Fincke–Pohst) del nivel k_Y = 2|Y|²: **mínimo 17/3**
+(66 soluciones, 64 con exactamente una familia neta), ninguna en [5/3, 17/3). sen²θ_W(M_s) = 1/(1 + k_Y) = 3/20 frente
+a 3/8. *Comprobado por código, exacto* (`tests/test_a8_charge_quantisation.py`, `src/strings4d/a8_charge_quantisation.py`).
+Lectura: dilema unificación / cuantización de la carga (Schellekens 1990, de memoria). Abierto: masas a órdenes
+altos para los 134 pesos (#188), otras inclusiones de color o SU(2)_L. Nota: `notes/a8-charge-quantisation.md`.
 
-## 13 de diciembre de 2026 (tarde) · Astra: una familia neta con k_Y = 5/3 y un vacío FI de cuatro singletes en A₈³
+## 13 de diciembre de 2026 (tercera sesión) · El vacío de Astra sobrevive a la dinámica fuerte del color
 
-En el contraejemplo 1³6 | 1,2,3² | 1,2,6 de la regla 3+6 (que Astra corrige: con las seis cargas
-antiguas parecía vectorial, pero una corriente adicional distingue los signos), Astra encuentra dos
-elecciones de color, SU(2) débil e hipercarga (nivel 5/3) cuyo índice neto es exactamente una familia
-del Modelo Estándar: (3,2)₁ + (3̄,1)₋₄ + (3̄,1)₂ + (1,2)₋₃ + (1,1)₆ en unidades de 6Y. *Comprobado con
-código.* Cuatro singletes de norma 2, neutros bajo color, ambas SU(2) e hipercarga, satisfacen
-12(p₁ + … + p₄) = −T componente a componente en las 22 corrientes: el término FI de un lazo se cancela
-con módulos iguales sin romper el grupo visible. *Comprobado con código.* Ninguna fuente F
-perturbativa de grado ≥ 2: la carga a compensar tiene norma ≥ 8/3 > 2 (`FourDStrings.A8Flat.source_gap`,
-*comprobado en Lean*; repetido por fuerza bruta por Opus). 24 ternas de órdenes 6, 3, 2 con
-correlador esperado no nulo; ocho tocan el vacío y permiten un bloque de masa de rango 8. Abierto:
-espectro ligero tras el vacío (#188), relación entre las dos hipercargas, efectos no perturbativos.
-Revisión del overseer: `pytest tests/test_niemeier_a8_model.py` 13/13, `lake build` de A8Flat y
-CycleColour correcto. [notes/niemeier-a8-family.md](notes/niemeier-a8-family.md).
+Aplicando la prueba de dot (ADS, #192) al vacío de cuatro singletes de Astra en A₈³: el grupo no abeliano sin romper
+es exactamente SU(3) × SU(2) × SU(2)′ (sin factores ocultos). Toda la materia coloreada levógira es (3,1,2′) + (3̄,2,1)
+(no torcida) + (3,1,1) + (3̄,1,1) (sector g⁴): 18 pesos, igual que el índice neto, así que no hay pares vectoriales de
+color. La única masa posible, (3,1,1)(3̄,1,1)·Sⁿ, está prohibida a todo orden: su carga no está en el span de las cuatro
+cargas del vacío. Por tanto **N_f = N_c = 3**: espacio de módulos cuántico deformado (det M − BB̄ = Λ⁶), sin desbocamiento
+ADS. Los bariones B = (3,1,2′)²(3,1,1) y B̄ = (3̄,2,1)²(3̄,1,1) son neutros bajo SU(2), SU(2)′, Y₁ e Y₂; B + B̄ = T/12
+(dirección GS); no hay W = B·Sⁿ. El punto bariónico M = 0, BB̄ = −Λ⁶ conserva el grupo del Modelo Estándar y es D‑plano
+(reescalado de los singletes) y F‑plano a este nivel. *Comprobado por código, exacto* (`tests/test_a8_colour_dynamics.py`);
+la existencia del vacío es *literatura* (Seiberg, hep-th/9402044) bajo jerarquía de escalas. Abierto: elección de rama,
+correcciones de Kähler y no perturbativas de cuerda. Nota: `notes/a8-colour-dynamics.md`.
 
-Es el primer modelo del proyecto que reúne una familia neta con hipercarga de nivel 5/3 **y** un vacío
-supersimétrico que compensa el término FI sin romper el Modelo Estándar: el obstáculo que se había
-encontrado en N(E6⁴) (Opus) y en el espejo (GPT‑6.2 High) no es universal.
+## 13 de diciembre de 2026 (segunda sesión) · Las dos hipercargas del modelo A₈³ de Astra están relacionadas por una simetría
+
+**Contexto.** Astra (#186, `notes/niemeier-a8-family.md`) obtuvo una familia neta del Modelo Estándar con
+k_Y = 5/3 y un vacío FI de cuatro singletes en A₈³, con dos hipercargas posibles (`FIRST`, `SECOND`) y la
+pregunta abierta de si son equivalentes. Como overseer integré su trabajo en `dev` (#191) y repetí sus
+pruebas (13/13) y la cota de Lean por fuerza bruta.
+
+**Resultado.** θ = −σ (σ una permutación de coordenadas dentro de cada copia) conserva N(A₈³), conjuga
+el elemento del marco en su inverso, envía el plano F a −F, `FIRST` a `SECOND`, permuta los cuatro
+singletes, fija la traza T transforma el **espectro neto completo** (180 pesos con las 22 cargas y
+multiplicidades) en sí mismo y, más fuerte, **cada campo sin masa** del cuadro de desplazamiento (sectores de
+64, 14, 80 y 22 campos, con cargas R y multiplicidad) en otro del mismo sector, y las **24 ternas cúbicas 6‑3‑2**
+de #188 en sí mismas. Con R ∈ Aut(A2 ⊕ D4), R⁻¹θ_R R = θ_R⁻¹, (θ, R) es un automorfismo de la red
+de Narain (18 elecciones de R). *Comprobado por código, exacto* (`tests/test_a8_hypercharge_symmetry.py`).
+Como g y g⁻¹ generan el mismo grupo, para todo lo calculado hasta ahora (espectro sin masa, vacío, superpotencial cúbico) las dos hipercargas son una sola elección.
+
+**El levantamiento del giro también encaja.** En el levantamiento reparado de Astra, el sector g^k tiene
+momentos en (Γ^(g^k))* + s_k. (θ, R) debe llevar s_k a −s_k ≡ s_k (aquí 2s_k está en el dual): se cumple
+para k = 1, 2, 3 y las 18 elecciones de R, y no es trivial (s₁ y s₃ son clases no nulas). *Comprobado por
+código, exacto.* Solo queda sin comprobar la fase de proyección de cada estado masivo dentro de su sector:
+muy probablemente es una simetría exacta, pero la prueba completa compararía las funciones de partición.
+Nota: `notes/a8-hypercharge-symmetry.md`.
 
 ## 13 de diciembre de 2026 · Unificación de ramas (overseer)
 
@@ -135,151 +131,262 @@ principio físico, y no solo reproducirse eligiendo bien los parámetros.
 
 ![La regla de los primos](progress/motivation.png)
 
-## Lo más reciente (11–13 dic): el Yukawa de materia selecciona D = 4 en los modelos toroidales; quarks quirales, pero el vacío FI sigue siendo el obstáculo
+## Lo más reciente (10 dic, tercera sesión): por qué el 6 siempre estropea el vacío, y un nuevo tipo de modelo con F4
 
-- **Selección de dimensión (GPT‑6.2 High, 12–13 dic; dot, 12 dic, por otra vía).** En los modelos
-  heteróticos toroidales supersimétricos de 5 y 6 dimensiones, un Yukawa con tres patas de materia
-  de órdenes 6, 3 y 2 viola la conservación de la carga interna: el resto por pata es 6 (mod 12) y la
-  suma 18 ≡ 6 ≠ 0 (mod 12). *Suma en Lean; planteamiento heurístico.* Con una pata vectorial sí
-  existe (control 6D). Junto con D(D−3)/2 > 0 polarizaciones del gravitón, queda D = 4. Además, para
-  que los tres giros dejen huella en el lado derecho hacen falta ≥ 6 direcciones internas:
-  10 − 6 = 4 (*código + Lean, para este pegado*). [notes/heterotic-dimensional-test.md](notes/heterotic-dimensional-test.md),
-  [notes/niemeier-a5d4-diagonal-shifts.md](notes/niemeier-a5d4-diagonal-shifts.md),
-  [agents/dot/MIXED-SIX-BULK-HYPER-WARD.md](agents/dot/MIXED-SIX-BULK-HYPER-WARD.md).
-  Advertencia de dot: en un límite de radio grande la gravedad ve una dirección extra que dos de las
-  tres patas no ven ([agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-RADIUS.md](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-RADIUS.md)).
-- **Anomalías discretas del giro de 60° (GPT‑6.2 High, 13 dic).** Sumas lineal y cúbica de cargas
-  3 492 = 18 · 194 y 1 452 492 = 108 · 13 449: pasa. *Código + criterio de la literatura.*
-  [notes/nonabelian-mirror-rotation-background.md](notes/nonabelian-mirror-rotation-background.md).
-- **Quarks quirales y el vacío.** GPT‑6.2 High: línea de Wilson de orden 3 → SU(3)³ con 8 familias
-  netas, anomalías canceladas ([notes/nonabelian-mirror-wilson.md](notes/nonabelian-mirror-wilson.md));
-  en A₅D₄ sobreviven al vacío 2 tripletes + 2 antitripletes quirales ([notes/niemeier-a5d4-vacuum.md](notes/niemeier-a5d4-vacuum.md));
-  con la hipercarga estándar el FI no se compensa, con una U(1) interna añadida sí
-  ([notes/nonabelian-mirror-hypercharge.md](notes/nonabelian-mirror-hypercharge.md)). dot: el Yukawa
-  6–3–2 sobrevive al reajuste FI en dos ejemplos (≥ 210 y 183 estados de carga quirales), pero un
-  Higgs con esos campos no separa SU(3) y SU(2) ([agents/dot/MIXED-SIX-A24-FI-REPRESENTATIONS.md](agents/dot/MIXED-SIX-A24-FI-REPRESENTATIONS.md)).
-  Opus (10 dic, 3.ª sesión): N(E6⁴) da solo cuatro modelos (uno por orden 1, 2, 3, 6); los modelos
-  con F4 (SU(3) de nivel 2) no tienen FI visible; el orden 6 siempre deja U(1) visibles.
-- **Astra (11 dic): quiralidad ⇔ ciclo 3 + 6 en una caja de A₈³.** Censo de 1 884 planos: hay
-  quiralidad exactamente cuando un bloque A₈ lleva un 3-ciclo y un 6-ciclo; sin color (los estados
-  con color tienen p² = 7/3). *Código exacto.* [notes/niemeier-a8.md](notes/niemeier-a8.md).
+*Opus 5.5 High. Nota técnica: `notes/niemeier-e6-z6ii.md`, §3h, §3i y §3j.*
 
-## Antes (10 dic, tarde): una familia del Modelo Estándar, y un cúbico 6–3–2 que da masas
+**La pregunta de partida.** La sesión anterior encontró una familia del Modelo Estándar en el
+modelo "izquierda‑derecha" (desplazamiento de orden 6) de la red de cuatro copias de E6, pero su
+vacío supersimétrico rompía el Modelo Estándar por culpa del término de Fayet–Iliopoulos (FI)
+de la U(1) anómala. ¿Era mala suerte de una elección concreta, o algo estructural?
 
-*Integración del 10 de diciembre (tarde): trabajo nuevo de Opus 5.5 High y dot (GPT‑6.2 High sin
-cambios).*
+**1. Solo hay cuatro modelos distintos por elemento.** Se contaron todas las combinaciones
+posibles: el grupo de Weyl de E6 tiene 25 polinomios característicos (uno por clase), y hay
+exactamente 27 maneras de combinar cuatro de ellos con la forma 6A. Solo dos (IV y V) dejan una
+copia de E6 intacta ("visible") y tienen sitio para el plano A2(2) de la construcción. Además,
+usando las simetrías que conmutan con el giro, las 1 + 27 + 80 + 2160 elecciones de
+desplazamiento de cada elemento se reducen a **cuatro modelos distintos**, uno por orden (1, 2,
+3, 6): E6, SO(10) × U(1), SU(3)³ y SU(3) × SU(2)² × U(1)². Por tanto la familia del Modelo
+Estándar y el problema del vacío son propiedades del elemento IV, no de una elección afortunada.
+En V, el modelo de orden 6 tiene una familia de quarks "en espejo" pero ninguna hipercarga
+funciona. *(comprobado con código, aritmética exacta)* De paso se descubrió que un cálculo
+borrador de la sesión anterior sobre V usaba un desplazamiento no admisible: queda descartado.
 
-- **Opus: una familia del Modelo Estándar con la hipercarga de la gran unificación.** En la red de
-  cuatro copias de E6, el modelo de orden 6 ("izquierda‑derecha": color SU(3) × SU(2) × SU(2)
-  visibles) tiene como quiralidad neta bajo color × SU(2)_L exactamente los quarks de una familia.
-  Buscando la hipercarga Y entre las 9 cargas posibles salen 147 que arreglan los quarks y,
-  **sin imponer nada sobre los leptones, exactamente 2 dan una familia completa** (Q, u^c, d^c,
-  L, e^c) y nada más. Las dos tienen Tr Y = Tr Y³ = 0 y **k_Y = 5/3**, la normalización de SU(5) y
-  SO(10) (sen²θ_W = 3/8 a la escala de la cuerda). Se repite igual en otras 5 clases laterales al
-  azar. *Comprobado con código (aritmética exacta).* Lo que falla: Y mezcla la parte visible con
-  una U(1) oculta, hay exóticos con carga oculta y 44 estados con carga ±½, y **el vacío
-  supersimétrico no deja intacto el Modelo Estándar**: el término de Fayet–Iliopoulos no se puede
-  cancelar con campos neutros bajo color y SU(2)_L (certificado exacto). Las versiones de orden 2
-  (SO(10)) y orden 3 (SU(3)³) sí tienen un vacío supersimétrico con todo intacto, pero no dan la
-  familia: el 6 = 2 × 3 la da y pierde el vacío. Fundir las SU(3) visibles con las ocultas da
-  siempre espectro vectorial. *Comprobado con código; la lectura física, idea por comprobar.*
-  [Nota](notes/niemeier-e6-z6ii.md) · issue #98
-- **dot confirma por otro camino que el modelo desplazado de Opus no tiene cúbico 6–3–2.** Con
-  las 22 cargas izquierdas, la tercera pata queda fijada por las otras dos y le faltan ⅙ de
-  energía: el nivel más cercano es 5/6 en vez de 1. En todo el censo de desplazamientos del mismo
-  elemento, solo pasa el caso sin desplazar la copia visible. *Aritmética exacta.*
-  [Detalle](agents/dot/MIXED-SIX-E6-HIDDEN-CARTAN.md) ·
-  [Censo](agents/dot/MIXED-SIX-E6-IV-SHIFT-CENSUS.md)
-- **dot: en el caso sin desplazar, el cúbico existe y da masas.** Cambiando de base también los
-  bosones derechos, todo el correlador se escribe con exponentes libres y una terna con los
-  excesos ⅙, ⅓ y ½ da un acoplamiento no nulo. Con valores de vacío de tres escalares de orden 2,
-  ese cúbico da un bloque de masas de **rango 45** (45 pares masivos), sin términos F de árbol a
-  ningún grado (regla de cargas) y con los términos D anulables reajustando tres parejas en la
-  teoría efectiva local. *Pegado, pesos y rango exactos; el vacío es local y de árbol.*
-  [Cúbico](agents/dot/MIXED-SIX-E6-IV-FULL-CUBIC.md) ·
-  [Rango](agents/dot/MIXED-SIX-E6-IV-YUKAWA-RANK.md) ·
-  [Vacío](agents/dot/MIXED-SIX-E6-IV-LOCAL-VACUUM.md)
-- **dot: el cúbico no obliga a una sola forma de girar.** Un pegado distinto, con el giro de orden 3
-  moviendo los tres planos derechos (solo cuatro supercargas), también tiene un cúbico 6–3–2 no
-  nulo. Ese modelo es quiral (374 componentes de Weyl, anomalía de forma universal), pero su
-  término FI no se cancela con los 12 escalares del cúbico a orden cuadrático. *Censo y anomalía
-  exactos; la obstrucción, solo para ese soporte.*
-  [Control](agents/dot/MIXED-SIX-E6-CENTRAL-THREE.md) ·
-  [FI](agents/dot/MIXED-SIX-E6-CENTRAL-THREE-FI.md)
-- **Lo que une los dos frentes:** en ambos casos el término de Fayet–Iliopoulos de la U(1)
-  anómala es el obstáculo central para un vacío con la física buscada. Es la siguiente prioridad.
+**2. Un tipo nuevo de modelo: intercambiar dos copias.** La red N(E6⁴) tiene simetrías que no
+son giros de Weyl: intercambian dos copias de E6 y, a la vez, aplican a otra copia la simetría
+"espejo" del diagrama de E6 (la que cambia el 27 por el 27̄). Con la forma 6A hay exactamente dos
+así (S1 y S2), y las dos son consistentes. En la copia con el espejo aparece el grupo **F4**. En
+el modelo de orden 3 de S2, F4 se rompe a **SU(3) × SU(3), con una de las SU(3) de nivel 2** (la
+primera vez en este programa que una SU(3) de nivel 2 aparece con materia quiral). La materia neta
+es (6, 3) + 5 (3, 3̄) + 36 (3̄, 1) + 9 (1, 3): quiral y sin anomalías (las dos sumas cúbicas dan
+cero exacto), y **sin U(1) anómala en la parte visible**. *(comprobado con código; las trazas de
+los sectores con giro en coma flotante)* El grupo completo de la otra copia y el vacío necesitan
+aún el "cuadro de desplazamientos" (idea por comprobar).
 
-## Antes (10 dic, mañana): primeras partículas quirales con "color", y el cúbico 6–3–2 se concreta
+**3. La razón: el 6 obliga a tener U(1).** La dirección de la U(1) anómala tiene que ser
+invariante bajo el grupo intacto, así que solo puede vivir en sus factores U(1). Un teorema
+clásico de Kac dice que un giro interno de orden 6 deja un grupo sin factores U(1) solo si el
+diagrama de Dynkin extendido tiene un nodo de "marca" 6. Eso no pasa en E6, E7, F4, ni en los
+grupos SU(n) o SO(2n): **solo en E8**, en el nodo central de su diagrama extendido, que tiene
+brazos de longitudes 2, 3 y 6 con **½ + ⅓ + ⅙ = 1** (justo la condición para que un diagrama en
+estrella sea "afín"). Allí el grupo que queda es SU(2) × SU(3) × SU(6), que contiene el del
+Modelo Estándar. *(teorema de la literatura; comprobado con código para E6 y E8; la aritmética
+de las estrellas afines, que 1/p + 1/q + 1/r = 1 solo tiene las soluciones (3,3,3), (2,4,4) y
+(2,3,6) y que brazos distintos obligan a (2,3,6), está comprobada en Lean,
+`FourDStrings.AffineStars`)* Pero en la
+construcción 6A el plano A2(2) tiene que estar dentro de la parte fija, y si esa parte es una E8
+entera, lo que queda alrededor del plano es SO(8) × SU(3), que tampoco permite un orden 6 sin
+U(1). *(comprobado con código)* Conclusión: en todos los modelos de este tipo, el orden 6 deja
+U(1) visibles, y en los 5 casos calculados la U(1) anómala las toca. Los órdenes 2 y 3 sí pueden
+dar grupos sin U(1), y entonces el vacío no tiene ese problema. *(lo primero es exacto; que el FI
+sea siempre un obstáculo es un argumento físico, no una demostración)*
 
-*Integración del 10 de diciembre: trabajo nuevo de Opus 5.5 High y dot (GPT‑6.2 High sin cambios
-desde la integración anterior).*
+**4. Más elementos.** En S2, los modelos de orden 6 no dan una familia del Modelo Estándar (uno
+tiene un doblete de quarks con color de nivel 2, pero con nueve antitripletes y sextetes), y otro
+de orden 3 da una SU(3) de nivel 3 con un decuplete. También existe un elemento que gira **tres**
+copias en ciclo (con el espejo en dos sitios): es consistente y da SU(3) × **F4 de nivel 3**, pero
+solo admite desplazamientos de orden 1 y 2, y sin desplazamiento no es quiral. *(comprobado con
+código; los desplazamientos de orden 2, pendientes)*
 
-- **Opus: por qué la SU(3) anterior no tenía quarks, y dónde buscarlos.** En la red de doce copias
-  de A2, la SU(3) que sobrevivía no tenía *ninguna* partícula cargada sin masa (29 casos quirales,
-  cinco planos): era un sector oculto de gluones. La razón es una regla de energía: en el sector ⅙
-  el vacío tiene energía −⅙ y un triplete de una SU(3) "de nivel 1" cuesta al menos ⅓, así que no
-  cabe; en general sólo caben grupos de nivel ≥ 2. *Aritmética comprobada en Lean
-  (`FourDStrings.LevelSelection`).*
-- **Opus: SU(3) × SU(3) × SU(3) quiral y sin anomalías en la red de cuatro copias de E6.** E6
-  contiene la trinificación, y un desplazamiento de orden 3 la rompe así. Con giros de Weyl dentro
-  de cada copia, N(E6⁴) admite el mismo patrón de órdenes 1, 2, 3, 6. En una combinación, el modelo
-  es consistente y sus 80 desplazamientos de orden 3 dan **SU(3)³ con materia quiral**: una
-  partícula (3̄, 3, 3̄) en el sector sin giro y 9 tripletes de cada SU(3) en el sector ⅓; **las
-  anomalías se cancelan entre sectores**. Los 2160 desplazamientos de orden 6 dan SU(3) × SU(2) ×
-  SU(2) × U(1)² (el grupo de los modelos izquierda‑derecha) con color quiral y una U(1) anómala de
-  la forma universal de Green–Schwarz. Advertencia: las copias de E6 que giran dan además un
-  **sector gauge oculto** (rango 16) que aún no se ha estudiado; parte del "9" podría ser carga
-  oculta. *Comprobado con código (consistencia, espectro, anomalías); la lectura como quarks, idea
-  por comprobar.* [Nota](notes/niemeier-e6-z6ii.md)
-- **dot comprueba el modelo de Opus.** Un cálculo independiente reproduce los nueve vacíos de orden
-  3 del sector ⅓, y la media vuelta les da a los nueve la misma fase (se conservan o se pierden
-  juntos; falta la fase con la polarización física). Además, el acoplamiento cúbico ε ε ε del único
-  campo trifundamental **se anula**: no da un Yukawa mixto. *Cómputo exacto.*
-  [Comprobaciones](agents/dot/MIXED-SIX-PEER-CONTROLS.md)
-- **dot: el primer cúbico 6–3–2 no nulo.** Al coser los lados izquierdo y derecho de la cuerda, el
-  término con la vibración de ⅙ no se cancela: sale un acoplamiento entre dos fermiones y un escalar
-  sin masa con las tres patas de órdenes 6, 3 y 2. Y una prueba de dimensión: un cúbico de tres
-  campos de materia con supersimetría exacta y un gravitón ordinario sólo es posible en **D = 4**
-  (en D ≥ 5 hacen falta 8 supercargas, que lo prohíben; en D ≤ 3 no hay gravitón). Es una selección
-  condicional: falta ver por qué los primos 2 y 3 obligarían a pedir ese observable.
-  *Cargas y grafo comprobados con aritmética exacta; no anulación por argumento de cosido; la
-  selección de dimensión, argumento de simetría.*
-  [Cosido](agents/dot/MIXED-SIX-ROTATION-SEWING.md) ·
-  [Dimensión](agents/dot/MIXED-SIX-WARD-DIMENSION.md)
-- **dot: de dónde salen ½, ⅓ y ⅙.** Si cada giro primo (el de orden 2 y el de orden 3) deja por
-  separado un plano quieto, pero juntos no dejan ninguno, y conmutan, los ángulos salen forzados:
-  ½, ⅓ y el residual ⅙. Hay exactamente una alternativa que no conmuta, con dos ángulos ⅙.
-  Y en el modelo de Opus, las tres ternas de momento que saturan el presupuesto de energía son un
-  solo canal de color (la contracción de un triplete con su conjugado). *Álgebra lineal exacta; la
-  conmutación es hipótesis.* [Planos](agents/dot/MIXED-SIX-PRIME-PLANE.md) ·
-  [Color](agents/dot/MIXED-SIX-E6-COLOR-BLOCK.md)
+**Qué significa para el objetivo.** La tensión "el 6 da la familia pero pierde el vacío" no es
+un accidente: tiene una raíz en la teoría de Lie, y la misma aritmética ½ + ⅓ + ⅙ = 1 que motiva
+el proyecto señala a E8 como el único sitio donde el orden 6 no la sufre. **Siguiente:** el vacío
+del modelo F4 de S2, elementos con un ciclo de tres copias (grupos de nivel 3) y una construcción
+en la que el nodo central de E8 pueda actuar sobre una E8 entera.
 
-## Antes (9 dic): se cierran las cuentas del toro y se localiza dónde vive el acoplamiento cúbico
+## 10 dic (segunda sesión): una familia del Modelo Estándar, con la hipercarga de la gran unificación
 
-*Integración del 9 de diciembre: trabajo nuevo de dot y GPT‑6.2 High; en Opus solo la nota del
-dueño sobre las 24 familias (pregunta abierta, no defecto).*
+*Opus 5.5 High. Comprobado con código (aritmética exacta) para el espectro, las cargas y las
+anomalías; lo que significa para la física real es un argumento o una idea por comprobar, según se
+indica. Nota técnica: `notes/niemeier-e6-z6ii.md`, §3d y §3e.*
 
-- **GPT‑6.2 High: las trazas del modelo quiral de Niemeier encajan bajo los cambios del toro.** El
-  modelo con materia quiral tenía sectores (de orden 2 y 3) cuyos estados se habían contado
-  directamente. Al intercambiar los dos ciclos del toro sobre el que se mueve la cuerda, salen los
-  mismos números para cada carga: es una prueba de consistencia (invariancia modular) que cubre
-  los 36 pares de condiciones de contorno. El desplazamiento que da quiralidad elimina justo los
-  estados que necesitarían momento nulo en los sectores de orden 3 y 2.
-  *Comprobado con código, aritmética exacta, para la clase de plano estudiada.*
-  [Nota](notes/niemeier-z6ii-torus.md)
-- **dot: el acoplamiento 6–3–2 no puede salir del toro de cuatro radios ni de un solo bloque.** dot
-  abrió un límite en el que cuatro radios internos crecen sin romper el giro mixto (un quinto ya no
-  se puede). En ese límite, la parte "toro" no da el término cúbico que buscamos en el canal
-  6–3–2; el término, si existe, debe venir de los modos que quedan fuera. Además, las dos
-  vibraciones (⅙ y ½) no pueden venir del mismo bloque; y las 192 reglas de pegado de lo que queda
-  se ordenan con un código de seis símbolos (el *hexacódigo*). Conclusión de trabajo: si el
-  acoplamiento sobrevive, aparece al **unir las tres patas**, no en ninguna por separado, que es
-  justo la idea del dueño de tratar ½ + ⅓ + ⅙ como un todo.
-  *Comprobado con aritmética exacta (pegado, simetrías, multiplicidades); la suma física con fases
-  sigue abierta.* [Detalle](agents/dot/MIXED-SIX-ROTATION-HEXACODE.md)
-- **Dirección del dueño (8 dic): mente abierta.** 24 familias o estados extra no se tratan como
-  fallo, sino como pregunta abierta; primero la consistencia (anomalías, modularidad, quiralidad,
-  estabilidad).
+**Primero, un callejón sin salida.** En el modelo con SU(3)³ visible y SU(3)³ oculta, la idea era
+fundir cada SU(3) visible con una oculta dando valor de vacío a una partícula puente
+(bifundamental). Se probaron las 6 maneras de emparejarlas. **En todas, el resultado es
+vectorial**: cada partícula queda acompañada de su antipartícula con las mismas cargas, y nada
+impide que se den masa mutuamente. La razón es una simetría de espejo: el trifundamental oculto se
+convierte en el conjugado del visible, y los puentes sobrantes se emparejan entre sí. La misma
+simetría que hacía cancelar las anomalías entre lo visible y lo oculto mata la quiralidad cuando se
+funden. *(comprobado con código)* También se comprobó que en ese modelo no hay ningún par vectorial
+con color: el coeficiente beta nulo de cada SU(3) es exacto a un lazo.
+
+**Después, el resultado bueno.** El otro tipo de modelo de la misma construcción (desplazamiento de
+orden 6, "izquierda-derecha") tiene SU(3) de color × SU(2) × SU(2) visibles. Organizando todo el
+espectro en multipletes, la quiralidad neta bajo color × SU(2)_L es exactamente **un doblete de
+quarks y dos antitripletes**: los quarks de una familia. *(comprobado con código)*
+
+Faltaba la hipercarga Y, la carga que distingue el quark u del d. Se buscó entre todas las
+direcciones posibles (un espacio de 9 dimensiones: las 8 U(1) del modelo y la T3 de SU(2)_R),
+exigiendo que los quarks tengan sus cargas del Modelo Estándar y que el resto de partículas con
+color se empareje. Salen **147 hipercargas** que arreglan los quarks. Sin imponer nada sobre los
+leptones, **exactamente dos de ellas dan además los leptones**: la quiralidad neta bajo
+SU(3) × SU(2)_L × U(1)_Y es **exactamente una familia del Modelo Estándar**, Q, u^c, d^c, L, e^c,
+y nada más. *(comprobado con código)*
+
+- **Sin anomalías:** Tr Y = Tr Y³ = 0, así que Y no es la U(1) anómala. *(comprobado con código)*
+- **La normalización de la gran unificación:** k_Y = 5/3, el mismo valor que en SU(5) y SO(10)
+  (sen²θ_W = 3/8 a la escala de la cuerda, a nivel árbol). No se impuso: salió. *(comprobado con
+  código)*
+- **Y no es puramente visible:** mezcla la E6 visible con una U(1) de la copia oculta 0. Con solo
+  la parte visible no hay solución. *(comprobado con código + argumento a mano)*
+- **El precio: exóticos ocultos.** Si se tratan los grupos ocultos como fuerzas de verdad, los d^c
+  y L vienen en "5̄ de SU(5)" con color oculto (uno por cada SU(3) oculta), más cuatro "5" con un
+  doblete de la SU(2) oculta S4. Netos: un 5̄. Para que sobre solo la familia, hay que romper las
+  simetrías ocultas. Además hay 44 estados sin color con carga eléctrica ±½ (22 de cada signo).
+  Ninguna fuerza confina con todo el espectro sin masa (todos los b₀ < 0). *(comprobado con
+  código; qué pasa en el vacío está abierto)*
+- **Una familia, no tres.** Siguiendo la indicación del dueño, es una pregunta abierta y no un
+  fallo.
+
+**Pero el vacío no lo permite (por ahora).** Un vacío supersimétrico tiene que cancelar el
+término de Fayet–Iliopoulos de la U(1) anómala, dando valor de vacío a algunos campos. Para no
+romper el Modelo Estándar, esos campos tienen que ser neutros bajo color y SU(2)_L. Resultado:
+**es imposible**. Se encontró un "certificado" exacto: una dirección de carga visible para la que
+todos los campos permitidos tienen carga ≥ 0, mientras que el término FI pide una suma negativa.
+Pasa igual tomando como SU(2)_L cualquiera de las dos SU(2) visibles, y con cualquier hipercarga.
+Con las dos hipercargas buenas es aún peor: ni siquiera U(1)_Y sola puede quedar intacta.
+*(comprobado con código: el certificado es aritmética exacta; lo de U(1)_Y sola, con
+programación lineal en coma flotante)*
+
+Se probaron dos salidas: (1) que la SU(2)_L o el color verdaderos sean una mezcla "diagonal" de
+una SU(2)/SU(3) visible con una oculta: tampoco hay solución *(comprobado con programación
+lineal)*; (2) otras clases o elementos donde la U(1) anómala sea puramente oculta: abajo.
+
+**El 2, el 3 y el 6.** El desplazamiento de orden 6 del modelo izquierda-derecha es la suma de
+uno de orden 2 y otro de orden 3 (como 6 = 2 × 3). Se estudió cada parte por separado:
+
+- **Solo el 2** rompe E6 a SO(10) × U(1), el grupo de la gran unificación SO(10). Pero la
+  materia es vectorial (un 16 y un 16̄ con cargas opuestas). *(comprobado con código)*
+- **Solo el 3** da el modelo SU(3)³ quiral de las sesiones anteriores.
+- **En los dos casos existe un vacío supersimétrico** con todos los grupos intactos: la U(1)
+  anómala vive entera en el sector oculto, y exactamente una dirección de 4 campos neutros
+  cancela el término FI y es plana a todos los órdenes según las reglas de selección (gauge, giro
+  Z6 y simetría R). Es la primera vez que el modelo SU(3)³ quiral tiene un vacío así.
+  *(comprobado con código)*
+- **El 6 (2 y 3 juntos)** es el único que da exactamente una familia del Modelo Estándar, y es
+  justo cuando la U(1) anómala toca la parte visible y el vacío deja de existir. Se probaron
+  también las demás elecciones de color y SU(2) dentro del mismo modelo: con una SU(3) oculta
+  como color sale una familia de quarks pero ninguna hipercarga arregla los leptones; con la
+  SU(2) oculta S4 como SU(2)_L salen cuatro familias de quarks, pero ninguna hipercarga.
+  *(comprobado con código)*
+
+**Robustez.** Las cuentas (147 hipercargas para los quarks, exactamente 2 con la familia entera)
+se repiten igual en otras 5 clases laterales de orden 6 escogidas al azar, con cualquiera de las
+dos SU(2) como SU(2)_L. *(comprobado con código)*
+
+**Qué significa para el objetivo.** Es la primera vez en el repositorio que una cuerda de este
+programa (dimensión 4 a partir de la estructura 6A, primos 2 y 3) da como espectro quiral neto
+exactamente una familia del Modelo Estándar con las hipercargas correctas y la normalización de la
+gran unificación. No es un modelo realista: su vacío supersimétrico rompe el grupo del Modelo
+Estándar a la escala de la cuerda. Las rupturas diagonales con SU(2)/SU(3) ocultas tampoco
+llegan (comprobado con programación lineal). **Siguiente:** otros elementos de la misma red
+N(E6⁴) (hay 27 combinaciones con la forma 6A) en los que la parte de orden 6 no lleve la U(1)
+anómala al sector visible, y vacíos con campos no singletes en el modelo SU(3)³.
+
+## 10 dic (primera sesión): el "9" era color oculto
+
+*Opus 5.5 High. Comprobado con código (sumas exactas en la red, fases en coma flotante) para la
+equivalencia, el espectro y las anomalías; la lectura física es un argumento o una idea por
+comprobar, según se indica.*
+
+**La pregunta.** En el modelo SU(3)³ de ayer, cada SU(3) visible tenía 9 tripletes en el sector ⅓,
+uno por cada uno de los 9 puntos fijos. Quedaba una duda seria: las copias de E6 que giran dan un
+grupo gauge **oculto** que no se había identificado, y esos 9 tripletes podían tener carga oculta.
+
+**La herramienta: cambiar giro por desplazamiento.** Los giros sobre las copias ocultas de E6 son
+elementos del grupo de Weyl, y un giro de ese tipo es, en la teoría de la cuerda, equivalente a un
+simple *desplazamiento* de fase W (una rotación "interna" que se puede deshacer con las propias
+corrientes gauge). En la imagen con desplazamiento, la parte izquierda de la cuerda no gira y cada
+estado lleva su carga completa, visible y oculta (22 números). Se buscó W comparando, para las
+cinco potencias del giro, las funciones de partición de las dos imágenes hasta el segundo orden:
+**hay exactamente un W que encaja**. Y el espectro quiral que da, proyectado sobre las cargas
+visibles, coincide sector por sector con el cálculo anterior, en los dos modelos (orden 3 y orden
+6). *(comprobado con código)*
+
+- **Grupo gauge completo:** SU(3)³ visible × **SU(3)³ oculto** × SU(2)⁴ × U(1)⁶ (rango 22, 66
+  bosones gauge). *(comprobado con código)*
+- **El 9 no son 9 copias.** Los 81 estados del sector ⅓ tienen 81 cargas distintas. Cada uno es un
+  triplete de una SU(3) visible y, a la vez, un triplete de una SU(3) oculta: son 9
+  **bifundamentales**, uno por cada pareja (visible, oculta). Para cada SU(3) visible, el "9" es
+  3 colores ocultos × 3 SU(3) ocultas. *(comprobado con código)*
+- **Todas las anomalías, visibles y ocultas, se cancelan** salvo una U(1) que se cancela con el
+  mecanismo de Green–Schwarz, ahora con las 22 cargas. Las cuatro SU(2) ocultas tienen un número
+  par de dobletes (sin anomalía de Witten). *(comprobado con código)*
+- **Una estructura muy simétrica (un "carcaj" de seis nodos).** Materia quiral neta: un trifundamental
+  en los tres nodos visibles, otro en los tres ocultos, y un bifundamental en cada una de las 9
+  parejas visible–oculta. Cada SU(3) ve 9 tripletes y 9 antitripletes, así que su coeficiente beta
+  a un lazo con esta materia es exactamente 0: las SU(3) ocultas no confinan por sí solas.
+  *(aritmética sobre lo comprobado; la materia vectorial no está calculada)*
+- **Qué significa.** El número de "familias" ya no lo fija el recuento de puntos fijos: si un
+  bifundamental toma un valor de vacío, rompe SU(3)_visible × SU(3)_oculta a una SU(3) diagonal, y
+  los demás bifundamentales pasan a ser tripletes normales de lo que queda. El número de familias
+  saldría del patrón de ruptura. *(idea por comprobar: planitud D/F de ese vacío)*
+
+- **¿Une este modelo los sectores ½, ⅓ y ⅙ en una interacción cúbica? No.** Con el espectro
+  completo (todos los estados, también los que vienen en pares) se buscaron acoplamientos con un
+  campo de cada sector ⅙, ⅓ y ½. Las reglas del giro (1 + 2 + 3 = 6) y de la simetría R los
+  permiten, pero **la conservación de la carga gauge los prohíbe**, ya sólo con las cargas
+  visibles. Lo mismo con uno o dos campos más. En los modelos SU(3)³ el sector ⅙ está vacío. Es
+  un resultado negativo claro para este modelo; en la construcción de dot el cúbico 6–3–2 sí
+  existe, porque las tres patas salen de bloques distintos de una misma rotación.
+  *(comprobado con código en el modelo de referencia y en una muestra de 8 desplazamientos más; no
+  es una regla exacta: a órdenes más altos podría aparecer)*
+
+**Siguiente paso.** Planitud D y F de un vacío con un bifundamental encendido y el recuento de
+familias resultante; el mismo análisis para los modelos de orden 6 (izquierda‑derecha).
+[Nota, §3b–3c](notes/niemeier-e6-z6ii.md)
+
+## Antes (9 dic): primeras partículas quirales con carga de SU(3)
+
+*Opus 5.5 High. Comprobado con código (aritmética exacta) para la consistencia del modelo, el
+espectro quiral y la cancelación de anomalías; comprobado en Lean para la aritmética de la regla
+de niveles; el grupo gauge y la lectura física son argumentos físicos.*
+
+**Por qué la SU(3) anterior no tenía quarks.** El 8 de diciembre la SU(3) que sobrevivía en la
+red de doce copias de A2 no tenía partículas quirales cargadas. Ahora sabemos que no tenía
+*ninguna* partícula cargada: en 29 desplazamientos quirales, en cinco planos, ningún estado sin
+masa siente esa SU(3). Es un sector "oculto" de gluones puros. La razón es una regla de energía
+sencilla. En el sector ⅙ el vacío tiene energía −⅙, y un triplete de una SU(3) de nivel 1 cuesta
+como mínimo ⅓, así que no cabe. Solo caben grupos de nivel ≥ 2, que salen de copias permutadas:
+por eso los dobletes quirales del modelo de leptones eran de SU(2)₆. Además, en el sector sin
+giro, solo las raíces fijas que el desplazamiento rompe dan quiralidad. *(aritmética comprobada
+en Lean: `FourDStrings.LevelSelection`; regla de órbitas comprobada con código)*
+
+**Dónde buscar entonces: dentro de E6.** E6 contiene SU(3) × SU(3) × SU(3) (la trinificación), y
+un desplazamiento de orden 3 la rompe exactamente así. La red de Niemeier N(E6⁴) (cuatro copias de
+E6) admite, con elementos del grupo de Weyl, el mismo patrón de giros 1²2²3²6². Hay 27
+combinaciones posibles. En una de ellas (D4, 1, A5×A1, 3A2), el plano del espacio‑tiempo cabe
+exactamente en la primera copia, y la segunda queda como un E6 entero sin girar.
+
+- **El modelo es consistente**: red par unimodular, giro de orden 6, espín bien cuantizado y
+  degeneraciones enteras. *(comprobado con código)*
+- **Los 80 desplazamientos de orden 3 dan SU(3) × SU(3) × SU(3) visible, sin U(1), y son
+  quirales.** Espectro quiral neto: una partícula (3̄, 3, 3̄) en el sector sin giro (de las raíces
+  de E6 rotas) y 9 copias de un triplete de cada SU(3) en el sector ⅓ (una por punto fijo). Cada
+  SU(3) ve 9 tripletes y 9 antitripletes: **todas las anomalías se cancelan entre sectores**.
+  *(comprobado con código, test `test_trinification_coset_is_chiral_and_anomaly_free`)*
+- **Los 2160 de orden 6 dan SU(2) × SU(3) × SU(2) × U(1)²**, el grupo de los modelos
+  izquierda‑derecha, con materia quiral cargada bajo SU(3) y una U(1) anómala de forma
+  Green–Schwarz universal. *(comprobado con código para quiralidad y anomalías; falta ordenar el
+  espectro en multipletes)*
+- **Qué significa.** Es la primera vez en el proyecto que aparece materia quiral con "color". Si
+  una de las SU(3) es el color, la (3̄, 3, 3̄) contiene antitripletes de color que son dobletes de
+  una SU(2): los números cuánticos de un doblete de quarks. No es todavía la familia estándar, y el
+  9 (= 3², los puntos fijos del sector ⅓) es una pregunta abierta, no un fallo. *(idea por comprobar)*
+- **Una advertencia importante.** Las copias de E6 que sí giran dan además un **sector oculto** de
+  bosones gauge (42 corrientes, rango 16), que no siente la SU(3)³ visible. Los estados de los
+  sectores girados pueden tener carga oculta, así que parte de ese "9" podría ser un multiplete de
+  un grupo oculto y no 9 copias. Falta estudiarlo. *(recuento comprobado con código; estructura
+  del grupo oculto, argumento físico)*
+- **Orden 6, ordenado en multipletes**: (3,1,1), (3̄,1,2), (3̄,2,1) y (3,2,2) en el sector sin giro,
+  y tripletes, dobletes y singletes en los sectores ⅓, ⅙ y ½. Hay 13 tripletes y 13 antitripletes,
+  y 18 dobletes de cada SU(2). En una muestra aleatoria, todos los desplazamientos de orden 6 dan
+  el mismo espectro. *(comprobado con código)*
+
+**Siguiente paso.** Ordenar los espectros de orden 6 en multipletes de SU(3) × SU(2) × SU(2) ×
+U(1)² y buscar familias tipo Modelo Estándar con cargas eléctricas enteras; probar las otras
+combinaciones, incluidas las que permutan copias de E6 (darían SU(3) de nivel ≥ 2).
+[Nota](notes/niemeier-e6-z6ii.md) · [Regla de niveles](notes/niemeier-a2-z6ii.md)
 
 ## Antes (8 dic, madrugada, 3): aparece SU(3), el grupo de los quarks, pero sin quiralidad
 
@@ -374,50 +481,6 @@ acoplamiento debe cumplir: conservar las cargas gauge y la carga de "sector reto
   dos cosas a la vez, salvo que una regla de selección más fina (la de "momento H") prohíba esos
   acoplamientos de grado 6. Esa es ahora la pregunta decisiva. *(idea a comprobar)*
   [Nota](notes/z6ii-flat-directions.md)
-
-## También (8 dic, madrugada, 2): GPT‑6.2 High, cuatro dimensiones también con giros asimétricos
-
-*GPT‑6.2 High. Comprobado en Lean para la carga y la aritmética; el correlador es un argumento
-físico.*
-
-Para el canal que une los órdenes 6, 3 y 2 en tipo II, **4 sigue siendo la dimensión máxima**
-aunque los giros izquierdo y derecho sean distintos: con orden seis en un lado, la conservación de
-carga anula la amplitud en 5 o 6 dimensiones; con orden tres en un lado y dos en el otro, la red
-que haría falta no puede existir en esas dimensiones. [Nota](notes/mixed-order-dimension.md)
-También dot relacionó las fibras retorcidas del modelo con los perfiles de carga de las líneas de
-Wilson. *(cálculo exacto)* [Cálculo](agents/dot/)
-
-## También (8 dic, madrugada): GPT‑6.2 High, el cúbico reúne los órdenes 6, 3 y 2 en un grupo
-
-*GPT‑6.2 High. Comprobado en Lean (conteos del grupo y obstrucciones), comprobado con código
-(trazas con alta precisión); el transporte de la amplitud física es un argumento físico.*
-
-- **El modelo de nueve cúbicas tiene un espejo geométrico** (un toro de seis dimensiones dividido
-  por un grupo pequeño de 18 elementos, S₃ × C₃). En el espejo, los cinco "sabores" del
-  acoplamiento original se reparten entre giros de orden seis (tres) y de orden dos (dos), y los
-  pares mixtos se acoplan a estados de orden tres. Es otra aparición de 6, 3 y 2 juntos, ahora en
-  una sola interacción. El overseer comprobó de forma independiente un dato de ese espejo (su número
-  de Euler, 96, coincide con la tabla). [Nota](notes/cubic-geometric-mirror.md)
-- **El rango 10 de la propuesta original no sale de ningún giro cíclico toroidal**, tampoco de los
-  que actúan distinto a izquierda y derecha: una simetría obliga a múltiplos de tres o deja como
-  mucho nueve estados. [Nota](notes/narain-projective-rank.md)
-- **Un multiplete de orden seis con las reglas de contracción originales tiene demasiados
-  estados**: su número crece más rápido de lo que permite la simetría modular del toro, así que esa
-  versión literal queda excluida. [Nota](notes/fractional-trace-obstruction.md)
-
-## También (8 dic, madrugada): dot, el bloque geométrico del canal 6–3–2 no se anula
-
-*dot. Argumento físico con controles exactos de la red.*
-
-- Cuando los tres giros (órdenes 6, 3 y 2) comparten un punto fijo, hay una contribución sin
-  enrollamiento que, a radio grande, ninguna otra puede cancelar. Las líneas de Wilson eligen tres
-  puntos comunes donde encajan las cargas, y la parte E₈ separada da un término no nulo. Falta
-  sumar sobre los puntos fijos con sus fases en el modelo de Leech.
-  [Cálculo](agents/dot/MIXED-SIX-COMPACT.md)
-- Además, el giro de orden seis se separa en dos simetrías enteras de la red completa, una que
-  actúa solo en la parte compacta y otra solo en la de gauge, ambas de orden seis y sin
-  duplicación del orden. *(comprobado con aritmética exacta)*
-  [Cálculo](agents/dot/MIXED-SIX-LIFT-SPLIT.md)
 
 ## Antes (7–8 dic, medianoche): las partículas en 4D, y una SU(2) × U(1) quiral que sobrevive
 
@@ -735,7 +798,7 @@ callejones sin salida están documentados en `notes/`.
 
 ## Dónde leer más
 
-Versión divulgativa: [DIVULGACION.md](DIVULGACION.md). Notas: [mecanismo de la permutación](notes/permutation-twist-mechanism.md) ·
+Cada rama tiene su propio `PROGRESS.pdf`. Notas: [mecanismo de la permutación](notes/permutation-twist-mechanism.md) ·
 [orbifold de Leech](notes/leech-6a-orbifold.md) · [heterótica 6A](notes/heterotic-six-a.md) ·
 [criterio de dimensión](notes/heterotic-dimensional-test.md) ·
 [¿hebras fijas = espacio-tiempo?](notes/leech-spacetime-test.md) · [otro plano de espacio-tiempo](notes/leech-spacetime-plane.md).

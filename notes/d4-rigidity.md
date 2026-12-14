@@ -205,8 +205,14 @@ vev would make it vector-like, so class I is the weaker of the two.
 *Idea to check (`conjecture`).* A vev of the (6̄, 6, 1) along the identity would break SU(6)_a × SU(6)_b to the
 diagonal SU(6)_D. The (6, 6) then splits into 21 + 15 and the (6̄, 6) into 35 + 1, so the chiral content becomes
 21 + 15 + 2 × 6 + (6̄, 7) + (6̄, 7̄). Anomaly check: A(21) + A(15) + 2 − 7 − 7 = 10 + 2 + 2 − 14 = 0. Under
-SU(5) ⊂ SU(6) the 15 contains one 10, the first piece of a Standard-Model family. D- and F-flatness of that
-direction and its U(1) charges are not checked.
+SU(5) ⊂ SU(6) the 15 contains one 10, the first piece of a Standard-Model family.
+
+*Check of the idea (session 17, `heuristic`): this direction is not D-flat on its own.* A vacuum that keeps
+SU(6)_D can only give vevs to SU(6)_D singlets. In the table the only field containing one is the (6̄, 6, 1),
+since 6 ⊗ 6 = 21 + 15 and the other fields are charged under SU(2)_a, SU(7) or a single SU(6). That field has
+U(1) charge −Q₁ ≠ 0, and there is no Fayet–Iliopoulos term to cancel it (Σq = 0). So the U(1) D-term cannot
+vanish. A breaking towards the diagonal needs either further vevs that also break SU(6)_D, or
+non-perturbative effects (for instance the condensing hidden SU(2)_b × SU(2)_c). Open.
 
 **What this means.** The session-16 heuristic "rigid Z6‑II models are vector-like" is false. The rigid
 D = 4 line is open again: there are models with no free radius and a chiral, anomaly-free spectrum.

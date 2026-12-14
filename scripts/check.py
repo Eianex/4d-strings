@@ -4,24 +4,30 @@
 Run from the repository root, with the environment loaded (`source scripts/env.sh`), on the
 clean commit you are about to push or merge:
 
-    python scripts/check.py            # all four checks
+    python scripts/check.py            # all five checks
     python scripts/check.py --fast     # skip the slow Lean build (not enough before a merge)
 
 All checks must pass. Paste the printed summary (commit ID + pytest result) into the PR.
 """
 import subprocess
 import sys
+from pathlib import Path
 
+JUNIT = Path("local/ci/pytest-junit.xml")
 CHECKS = [
     ("immutable files", ["sha256sum", "-c", "--quiet", ".github/immutable.sha256"], None),
     ("ruff", [sys.executable, "-m", "ruff", "check", "."], None),
-    ("pytest", [sys.executable, "-m", "pytest", "-q"], None),
+    ("pytest", [sys.executable, "-m", "pytest", "-q", f"--junitxml={JUNIT}"], None),
     ("lean", ["lake", "build"], "lean"),
+    # Result registry (docs/RESULTS.md): static checks plus "every cited test passed in this run".
+    ("results", [sys.executable, "scripts/results.py", "check", "--junit", str(JUNIT)], None),
 ]
 
 
 def main() -> int:
     fast = "--fast" in sys.argv
+    JUNIT.parent.mkdir(parents=True, exist_ok=True)
+    JUNIT.unlink(missing_ok=True)
     commit = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()  # noqa: E501
     dirty = subprocess.run(["git", "status", "--porcelain", "--untracked-files=no"],
                            capture_output=True, text=True).stdout.strip()

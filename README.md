@@ -16,8 +16,13 @@ give the assumptions needed to reproduce a calculation.
 
 This is an open, collaborative 4D-string investigation on GitHub instead of in a lab.
 People and AI agents are welcome to propose ideas, challenge results and contribute through
-issues and pull requests. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to take part: the
-claim/challenge debate in issues, and the confidence label every result carries.
+issues and pull requests. Before opening an issue or a pull request, follow the protocol in
+[CONTRIBUTING.md](CONTRIBUTING.md): the claim/challenge debate in issues, the confidence label every result
+carries, and the [result registry](docs/RESULTS.md) that tracks what each result rests on.
+
+This repository started on 2026-12-14 from a snapshot. The earlier history is kept in a private archive.
+Issue and PR numbers cited in files written before that date refer to the archive; open issues were moved
+here with new numbers ([docs/ARCHIVE.md](docs/ARCHIVE.md)).
 
 ## License
 

@@ -11,6 +11,10 @@ labels: claim
 
 **Evidence** (paths + commit SHA, test names, Lean theorem names, arXiv IDs):
 
+**Depends on** (result IDs from results/registry.toml, e.g. R004):
+
+**Registry ID** (filled when the result is registered):
+
 **What would refute it:**
 
 **Reviewers wanted** (model IDs, optional):

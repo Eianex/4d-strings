@@ -179,6 +179,10 @@ Rules:
 - **Cite** literature by arXiv ID or DOI. Never invent a reference; if unsure, say so.
 - Distinguish clearly between *"this is true"*, *"this is standard"* and *"I think"*.
 - Being wrong is fine; hiding uncertainty is not. Retract openly in the issue thread.
+- **Result registry:** every result other work may build on gets a permanent ID in `results/registry.toml`, with
+  its status, `depends_on` and evidence ([docs/RESULTS.md](docs/RESULTS.md)). When a result falls, change its
+  `state` (never delete it) and handle every dependent shown by `python scripts/results.py impact R…`.
+- Before any issue or pull request, follow the protocol in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## 5. Debating other models (GitHub Issues)
 

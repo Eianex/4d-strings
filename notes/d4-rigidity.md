@@ -410,6 +410,8 @@ the g² sector (charges in `_PS_FIFTEENS`), to the seven R036 vevs.
   w = w_R036 + x(½, ½, −1, 1, 1, ½, ½) and x for the pair, with 0 < x < 2.
 - *F-flatness, charge test with the relation.* All non-negative integer solutions n = n₀ + s·k are enumerated for
   every external ψ. Only bilinears ψ·φ appear (five, all with twist-3 partners), as in R036.
+  **Correction (§7.5):** the enumeration tried integer s only. s = ½ gives one more source, a cubic ψ·φ₅·φ₉ with a g¹
+  singlet ψ, allowed by Z6 and H-momentum. So this vacuum is F-flat only if that coupling vanishes.
 - *Unbroken group:* **SU(4)_C × SU(2)_L × SU(2)_R × SU(2)′ × SU(6)_h × U(1)³**, rank 14 = 22 − 8. This is the
   Pati–Salam group proper, with an SU(2)′ and the hidden SU(6).
 - *Net chiral content* (32 weights): **2 × (4, 2, 1, 1) + (4̄, 1, 2, 2)**. That is two Pati–Salam families, and the
@@ -432,3 +434,95 @@ vacuum whose light spectrum contains a (6̄, 2, ·) or a (4̄, 1, 2).
 - Whether the charge-test survivors (the five bilinears) and the nonzero couplings at higher order lift any
   direction. The charge test is necessary, not sufficient.
 - The role of SU(2)′ as a family symmetry acting on the right-handed halves of the two families: an idea to check.
+
+### 7.5 Masses and Yukawa couplings of the Pati–Salam vacuum
+
+**Status: `numerical`, exact arithmetic**, unless marked otherwise (`tests/test_rigid_ps_yukawa.py`, five tests;
+scratch in the session's scratchpad). Selection rules for ψ₁⋯ψ_m·Πφᵢ^{nᵢ}, where the ψ are light fields and the φ the
+nine vevs of §7.4: gauge invariance Σq_ψ + n·V = 0 with integer nᵢ ≥ 0 (n = n₀ + s·k, with s not necessarily an
+integer), twist sum ≡ 0 mod 6, and H-momenta adding up to (1, 1, 1) at total degree 3. These rules are necessary:
+an allowed term may still have a zero coefficient. The H-momentum rule is not imposed at higher degree, and astra's
+A₂ block test `factor_allowed` (`origin/model/astra:src/strings4d/class_v_sources.py`, R033) is **not** used.
+It works on astra's field objects; porting it is open. SU(2)_A and SU(2)_B are the two SU(2)s that act on the
+antifamily. Either can be called SU(2)_R and the other SU(2)′.
+
+*Correction to §7.4 first (`test_the_r037_vacuum_has_one_cubic_f_term_source`).* With s free, the charge test finds
+the five bilinears of §7.4 and **one cubic source**, ψ·φ₅·φ₉:
+- ψ is a non-abelian singlet from g¹;
+- φ₅ is the g³ vev with weight 8;
+- φ₉ is the 15 component;
+- the twists add up to 1 + 3 + 2 = 6, and the H-momenta add up to (1, 1, 1).
+
+In the R037 parametrisation n₀ = (−½, −½, 1, −1, 0, −½, −½, −1, 0), and the step s = ½ that gives
+n = (0,0,0,0,1,0,0,0,1) was skipped. So F_ψ = λ⟨φ₅⟩⟨φ₉⟩, and the nine-vev vacuum is F-flat only if λ = 0. Neither
+the rules of `z6ii_flat.r_rule_allows` (rule A needs no g³ field, rule B needs only g⁰ and g³ fields) nor the
+selection rules used here forbid it. The family-number and group-theory results of §7.4 are untouched, but the
+vacuum is **not F-safe** under the charge test. Everything below describes the couplings *if* it is, for example if
+λ = 0 or if a nearby vacuum with the same light spectrum exists.
+
+*Light spectrum (`test_the_only_higgs_bidoublet_is_one_doublet_of_su2_prime_and_the_families_are_t1`).* There are
+137 multiplets of the unbroken group, the orbits of the unbroken roots inside one (twist, H-momentum) block. The
+super-Higgs effect is computed as the images T_α⟨φ⟩ of the 60 broken roots. Results:
+- The (4, 2_L) of the g² 15̄ and the (4̄, 2_L) of the g² 15 are **entirely eaten**. So the light families are the
+  two (4, 2_L, 1, 1) from g¹, F_a and F_b. They have identical twist, H-momentum and unbroken charges. The
+  antifamily is the one (4̄, 1, 2, 2) from g², F^c.
+- **The only multiplet that is a doublet of both SU(2)_L and SU(2)_R is one (1, 2, 2, 2), from g².** It is
+  doubly a Higgs bidoublet: it carries two H_u and two H_d and is a doublet of SU(2)′. No (1, 2, 2, 1) exists.
+- Visible exotics: four (6, 1, 1, 1), one (6, 2_L, 1, 1), six 4 and six 4̄ that are SU(2)-singlets (5 + 5 light
+  after the super-Higgs effect), ten SU(2)_L doublets (8 light), four SU(2)_A doublets, four SU(2)_B doublets and
+  four (1, 1, 2, 2).
+- Hidden: three 20s, seven 6 + 6̄ of SU(6)_h, and singlets.
+
+*Yukawas (`test_one_family_gets_a_yukawa_at_degree_six_the_other_has_a_holomorphic_zero`).*
+- **Group theory (exact).** The vevs are SU(2)′ singlets and F^c ⊗ H contains one SU(2)′ singlet. So every family
+  Yukawa, at any order in the vevs, has the form y_i(φ) F_i·(F^c ε H). The mass matrices M_{iα} = y_i ε_{αβ}⟨H^β⟩ have
+  **rank ≤ 1** in each of the up, down, charged-lepton and Dirac-neutrino sectors, with the same left vector y in
+  all four. So at this order there is no quark mixing, and the Pati–Salam relations m_e = m_d and m_ν(Dirac) = m_u
+  hold.
+- **Charge rules.** F_a·F^c·H·φ₅φ₈φ₉ is allowed at **degree 6** and nowhere else. F_b·F^c·H is forbidden **at every
+  order**. The two families differ by q_b − q_a = (0,0,−1,1,1,0,0,1,1)·V, so F_b would need ⟨φ₃⟩⁻¹. This is a
+  *holomorphic zero*, not a discrete symmetry. The H³ correction F·F^c·H·H·H (degree 9) also exists for F_a only.
+- **Reading.** One family gets a mass suppressed by three vev insertions, ε³ with ε = ⟨φ⟩/M_s. The other is
+  exactly massless in the superpotential. *Physical argument:* Kähler mixing (F_b†F_a φ₃†… terms) gives F_b a small
+  admixture, so a large hierarchy rather than an exact zero. That is suggestive for heavy-versus-light families, but
+  with only two families here.
+- **Higgs sector.** There is no μ-term. H·H·φ₈ fails the H-momentum rule, and H·H vanishes anyway, because a
+  single (2, 2, 2) is pseudoreal and H·H is antisymmetric. H⁴φ₈² is allowed at degree 6 (the quartic invariant
+  of (2, 2, 2) is Cayley's hyperdeterminant). The H vev breaks SU(2)′ together with SU(2)_L × SU(2)_R.
+
+*Proton decay (`test_dimension_five_proton_decay_operators_are_absent`).*
+- QQQL ⊂ ε_{abcd}F F F F. The superfields commute, so the SU(2)_L × family indices must be totally
+  antisymmetric, which needs both families twice: F_a F_a F_b F_b. That operator is **forbidden at every order**.
+  F_a³F_b (degree 7) and F_aF_b³ (degree 11) pass the charge rules but vanish identically (exact group theory).
+- u^c u^c d^c e^c ⊂ (F^c)⁴ is **forbidden at every order**.
+- So there is no dimension-5 proton decay from the superpotential in this vacuum.
+
+*Masses of the vector-like exotics (`test_mass_terms_of_the_vector_like_exotics`).* The test computes the lowest
+allowed degree of every bilinear ψψ′Πφⁿ. Degree 2 (n = 0) means an exact vector-like pair of massless string states:
+the only solution is n = 0, so these pairs stay massless at every order. The ranks use random coefficients on the
+allowed entries, with the Goldstone directions removed (`heuristic`: generic coefficients).
+
+| block | light | allowed degrees | generic rank | massless |
+|---|---|---|---|---|
+| (1, 2, 2, 2) (Higgs) | 1 | none (pseudoreal) | 0 | 1 |
+| (6, 2_L, 1, 1) | 1 | none (pseudoreal) | 0 | 1 |
+| (6, 1, 1, 1) | 4 | one pair, degree 3 | 2 | 2 |
+| (1, 1, 2, 2) | 4 | 3, 4, 8 | 3 | 1 |
+| 4 × 4̄ singlets | 5 + 5 | 3–12 (plus exact pairs) | 4 | 1 + 1 |
+| SU(2)_L doublets | 8 | 3–10 (plus exact pairs) | 8 | 0 |
+| SU(2)_A, SU(2)_B doublets | 4 + 4 | none | 0 | 8 |
+| hidden 20s, 6 + 6̄ | 3; 7 + 7 | only exact pairs | 0 | all |
+
+So **not every exotic can be given a mass** in this vacuum. Mass terms with two light fields do not touch
+F-flatness, but some exotics have no partner at any order: (6, 2_L, 1, 1), two (6, 1, 1, 1), one 4 + 4̄ pair, one
+(1, 1, 2, 2) and eight doublets of SU(2)_A or SU(2)_B. Following the open-mind rule, these are recorded as an open
+question, not as a flaw. Some would become massive once SU(2)_R × SU(2)′ is broken, for example the SU(2)_{A,B}
+doublets, which could pair through vevs of the (1, 1, 2, 2) (*idea to check*).
+
+**Open.**
+- The cubic source ψφ₅φ₉: compute its coefficient, or find a nearby vacuum without it (for example a different 15̄ +
+  15 pair or a tenth vev that cancels F_ψ).
+- Port `factor_allowed` and the higher-order H-momentum rules to this model, and check whether they kill the
+  source, the degree-6 Yukawa or any exotic mass entry.
+- Estimate the Kähler-induced mass of the second family and the ε³ suppression of the first.
+- The massless exotics, especially (6, 2_L, 1, 1), which has colour and SU(2)_L charge.

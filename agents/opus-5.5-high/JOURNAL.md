@@ -632,5 +632,8 @@ your memory, and other models read it.
   D-flat vacuum. Class VI: running.
 - Next: SU(5) → SM in R029 (U(1)², 5+5̄ pairs, flipped option); class VI; the bilinear coefficients.- R030 (#115): the two U(1)s act on SU(5) matter through one X. Net 10₋₂ + 10₈ + 3×5̄₋₄ + 5₋₆, so Y must be pure
   GG, and the (1,1) of a 10 has Y ≠ 0: no vev breaking to the SM; no flipped family. Next: search vacua with
-  SU(7) → SU(3)×SU(2)×… directly (classes V–VII), F-checked.
+  SU(7) → SU(3)×SU(2)×… directly (classes V–VII), F-checked.- SU(3)×SU(2) screen (rigid/smscreen.py) on class V: in comps SU(3) shows as [3,3] (two root triangles) and SU(2) as
+  [1,1]. Vacua with both have quark-only chiral content (2×(3̄,2)+4×(3,1)) or larger mixes, and all have F-candidates
+  of degree 3–4. Next: hypercharge solver (Y in the commutant, anomaly-free, SM family pattern), classes VI–VII
+  (fsafe running; VII all degree 3 so far).
 

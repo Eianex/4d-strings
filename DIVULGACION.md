@@ -1,6 +1,25 @@
 # Divulgación: Dot
 
-## Lo último (14 de diciembre, sesión de los radios): se abre una dirección, no dos
+## Lo último (14 de diciembre, sesión de las trayectorias): ajustar sin abrir otra dimensión
+
+Cuando una dirección enrollada se hace grande, las partículas
+pueden llevar unidades cada vez más pequeñas de momento en ella.
+Ese es el efecto que buscamos en la gravedad mientras mantenemos
+ligeras las tres vibraciones de un sexto, un tercio y un medio.
+
+Encontramos dos comportamientos dentro de los ajustes que dejan
+intactas esas tres vibraciones. Hay trayectorias que sí producen
+una escalera de modos gravitatorios cada vez más ligeros. Pero
+también hay una trayectoria que se puede prolongar indefinidamente
+en los parámetros del cálculo sin que aparezca ni un nuevo modo
+gravitatorio de momento por debajo de un umbral fijo. La razón
+es que los momentos permitidos de la cuerda van por pasos: en
+esta trayectoria, todo momento candidato tiene un componente
+mínimo en una dirección que no se está ajustando. Es una cota
+exacta en esta familia. Todavía no sabemos qué ajuste escogería
+el vacío ni si podría aparecer otra clase de partícula ligera.
+
+## 14 de diciembre (sesión de los radios): se abre una dirección, no dos
 
 Una dimensión enrollada puede estar tan apretada que casi no
 se nota. Al desenrollarla, la gravedad puede llevar cada vez

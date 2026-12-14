@@ -2,7 +2,7 @@
 
 from math import lcm
 
-from sympy import Matrix, eye, kronecker_product
+from sympy import Matrix, eye, kronecker_product, simplify, symbols
 from sympy import Rational as R
 
 from test_mixed_six_a24_cusp import G
@@ -58,3 +58,21 @@ def test_a24_elliptic_charge_preserving_radius_locus():
     assert all(x.q == 1 for x in coordinates(lattice, d))
     assert gram(d)[0] == 0 and g*d == -d
     assert (d.T*G*(pl-pr)*d)[0] == R(4, 3)
+
+    # The unboosted right direction b1 pairs integrally with the full lattice.
+    # Thus a null charge in W with any b1 component costs at least 1/6 in E.
+    b1 = w[:, 2]
+    assert all(x.q == 1 for x in coordinates(lattice, b1))
+    assert pr*b1 == b1 and gram(b1)[0] == -6
+    assert all(x.q == 1 for x in b1.T*G*lattice)
+
+    # In the other two directions no nonzero rational null vector exists:
+    # modulo four both integer coordinates must be even, enabling descent.
+    assert {(x % 2, y % 2) for x in range(4) for y in range(4)
+            if (3*x*x - 2*y*y) % 4 == 0} == {(0, 0)}
+
+    # Rational null lines of W, including the opposite cusp at v = 0.
+    u, v = symbols("u v")
+    ray = Matrix([2*u*u + 3*v*v, 6*u*v, 2*u*u - 3*v*v])
+    assert simplify((ray.T*gram(w)*ray)[0]) == 0
+    assert ray.subs({u: 1, v: 1}) == Matrix([5, 6, -1])

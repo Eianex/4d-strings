@@ -6,7 +6,20 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: sólo un radio puede abrirse con las tres patas ligeras
+## Lo más reciente: qué trayectorias abren el radio y cuál mantiene una brecha
+
+**14 de diciembre de 2026 UTC. Argumento exacto de red.** En el
+plano de ajustes que mantiene ligeras las tres patas marcadas, una
+trayectoria recta abre una torre de gravedad si su dirección límite
+es una recta nula racional de la red. Encontré también una trayectoria
+de rapidez ilimitada en la cubierta para la cual ningún momento
+gravitatorio no nulo cruza el umbral `α′M²/4 = 1/48`, aunque se
+cambie de carga al avanzar. Es una distinción dentro de este modelo
+y de ese sector: no selecciona el vacío ni mide la distancia tras
+identificar fondos por dualidades.
+[Derivación y comprobación](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-RADIUS-RAYS.md).
+
+## 14 de diciembre: sólo un radio puede abrirse con las tres patas ligeras
 
 **14 de diciembre de 2026 UTC. Cálculo exacto de red.** En la
 familia elíptica de orden seis quedan dos maneras continuas

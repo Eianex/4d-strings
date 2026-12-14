@@ -3987,3 +3987,18 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   pertinentes desde #196; no se fusionó ninguna otra rama.
 - Sin cambios en el cálculo local de las dos fuentes ni en el
   problema del vacío. El argumento de radios es perturbativo.
+
+## 2026-12-14 UTC · Trayectorias con torre y con brecha en el mismo locus
+
+- [Argumento y test exacto](MIXED-SIX-A24-PHI6-ELLIPTIC-RADIUS-RAYS.md):
+  las rectas nulas racionales de la cubierta dan una torre proyectada
+  con paso a lo sumo tres veces el generador primitivo. Para el boost
+  en \(\langle a_0,b_0\rangle\), el descenso módulo cuatro obliga a
+  toda carga nula no cero en \(W\) a tener componente en \(b_1\).
+  Su emparejamiento entero da \(E\ge 1/6\) dentro de \(W\);
+  fuera de \(W\) la proyección congelada da \(E\ge 1/12\).
+  Esta última cota es uniforme, incluso para cargas variables.
+- No se fija el vacío, la distancia tras dualidades ni las masas
+  de otros sectores. Siguiente frente: probar primero las reglas
+  de oscilador para la fuente opcional de cinco patas \(A S_4 S_6 n_4\),
+  que no se reduce al argumento de dos puntos del caso \(A S_1 n_1\).

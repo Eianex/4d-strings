@@ -4,6 +4,10 @@ from itertools import combinations, combinations_with_replacement, product
 
 
 def plane_coordinates(charges, basis):
+    return plane_data(charges, basis)[1]
+
+
+def plane_data(charges, basis):
     """Keep weights in the span and use four times their basis coordinates."""
     coeff = charges*basis.T*(basis*basis.T).inv()
     residual = charges-coeff*basis
@@ -11,7 +15,7 @@ def plane_coordinates(charges, basis):
     scaled = 4*coeff[inside, :]
     if not all(x.is_integer for x in scaled):
         raise ValueError("the class V coordinates must be integral in quarters")
-    return [tuple(map(int, row)) for row in scaled.tolist()]
+    return inside, [tuple(map(int, row)) for row in scaled.tolist()]
 
 
 def _positive_cuts(rows, target):
@@ -26,9 +30,11 @@ def _positive_cuts(rows, target):
     return cuts
 
 
-def _forbidden(rows):
+def _forbidden(rows, passes):
     """At each last index record the earlier bits that would complete a violation."""
-    opposite = {tuple(-x for x in row) for row in rows}
+    opposite = {tuple(-x for x in row): i for i, row in enumerate(rows)}
+    if len(opposite) != len(rows):
+        raise ValueError("the external weight must be unique")
     forbidden = [set() for _ in rows]
     paired = [i for i, row in enumerate(rows) if row in opposite]
     for i, j in combinations(paired, 2):
@@ -37,17 +43,18 @@ def _forbidden(rows):
         for indices in combinations_with_replacement(range(len(rows)), size):
             # Powers matter in the sum, but only membership matters for the support.
             total = tuple(map(sum, zip(*(rows[i] for i in indices), strict=True)))
-            if total in opposite:
+            if total in opposite and (passes is None or passes((*indices, opposite[total]))):
                 last = indices[-1]
                 forbidden[last].add(sum(1 << i for i in set(indices) if i != last))
     return forbidden
 
 
-def remaining_sevens(rows, target):
+def remaining_sevens(rows, target, *, passes=None):
     """Enumerate all seven-subsets surviving necessary tests, before checking rank."""
     if len(target) != 7 or any(len(row) != 7 for row in rows):
         raise ValueError("expected a seven-dimensional plane")
-    forbidden = _forbidden(rows)
+    # Only degree three and above use the optional sphere test.
+    forbidden = _forbidden(rows, passes)
     cuts = _positive_cuts(rows, target)
     # Once we pass the last member of a cut, no later choice can satisfy it.
     deadlines = [[] for _ in range(len(rows)+1)]

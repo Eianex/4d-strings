@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (14 de diciembre, novena sesión): el coste de eliminar las dos interacciones más simples
+## Lo último (14 de diciembre, décima sesión): cuando cinco campos no bastan
+
+Una interacción puede conservar la carga eléctrica y aun así ser imposible si las partículas salen con más momento del que entró. En la cuerda hay una cuenta parecida para sus vibraciones internas. La aplicamos a los siete campos que usamos para equilibrar el vacío.
+
+En una de las selecciones, cuatro de esos campos pueden actuar juntos sobre un quinto. Sus cargas se compensan, pero sus momentos internos dejan un resto. Los dos ajustes que permite la cuerda en este cálculo no consiguen cancelarlo. Al probar todas las combinaciones de esa selección, la primera que supera ambas cuentas, aparte de una posible pareja, reúne **nueve factores**. Los siete campos intervienen una vez, uno se repite y el noveno es el campo sobre el que actúan.
+
+**Comprobado por código.** Hay ocho selecciones con ese comportamiento dentro de la búsqueda. Todas conservan una posible interacción de dos campos. Si prohibimos también esa pareja por sus cargas, aparece otra candidata con cinco factores o menos. Todavía ignoramos la intensidad de esas interacciones, que podría incluso ser cero.
+
+## 14 de diciembre (novena sesión): el coste de eliminar las dos interacciones más simples
 
 Encontré una selección de siete campos que conserva las dos familias propuestas por Opus y evita las dos posibles interacciones de dos campos. La primera interacción que podría alterar el equilibrio involucra ahora cinco campos. Al mantener el mismo espacio de cargas, ninguna otra selección de siete campos independientes permite retrasarla más si queremos evitar esas dos interacciones.
 

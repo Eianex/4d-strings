@@ -1,6 +1,7 @@
 """R027: compare two Cartan supports in the rigid class V spectrum (#106)."""
 
 from collections import Counter
+from itertools import combinations
 
 import sympy as sp
 
@@ -70,6 +71,8 @@ def test_same_plane_without_higher_elementary_sources():
     _check_bilinear_bound(q, original)
     _check_standard_breaking(q, original, cartan, inverse, root_set, index)
 
+    _check_plane_momenta(model, basis, a, ordered, q, original, root_set)
+
     # The degree-five bound is sharp even with no bilinear candidates.
     third = q[[50, 76, 83, 202, 215, 305, 368], :]
     assert third.rank() == third.col_join(original).rank() == 7
@@ -125,3 +128,70 @@ def _check_standard_breaking(q, support, cartan, inverse, roots, index):
         length = (label*metric*label.T)[0]
         content[length, simple.col_join(weight).rank()] += multiplicity
     assert content == {(sp.Rational(6, 5), 4): 20, (sp.Rational(4, 5), 5): 10}
+
+
+def _check_plane_momenta(model, basis, a, ordered, q, original, roots):
+    """R032: reconstruct the vertices independently of the charge enumeration."""
+    from strings4d.a8_balance import _right_allowed, right_sums
+    from strings4d.a8_masses import h_total
+    from strings4d.class_v_sources import plane_data, remaining_sevens
+    from strings4d.niemeier_a5d4_cubic import PhaseVertices
+
+    left = basis[:, :24]
+    phases = PhaseVertices(model, sp.Matrix([a])*left/6)
+    assert phases.level_difference == sp.Rational(584, 3)
+    vertices = {}
+    for k in range(1, 6):
+        for v in phases.matter_vertices(k):
+            charge = tuple(sp.Matrix([v.left])*model.form[:24, :24]*left.T)
+            key = (charge, k, v.scalar_h)
+            assert key not in vertices
+            vertices[key] = v
+    assert sorted(vertices) == ordered
+    fields = [vertices[key] for key in ordered]
+    quintic = [fields[i] for i in (251, 50, 76, 305, 368)]
+    assert h_total(*quintic) == (2, 2, 1)
+    need = tuple(-sum(row) for row in zip(*(v.right for v in quintic), strict=True))
+    assert {(r, t) for r in right_sums((1, 0, 0)) for t in right_sums((0, 1, 0))
+            if tuple(x+y for x, y in zip(r, t, strict=True)) == need} == {
+        ((0, 0, 0, -6, 0, 0, 6), (6, 0, -6, 0, 0, 0, 0))
+    }
+
+    def allowed(term):
+        h = h_total(*term)
+        return all(x.is_integer and x >= 1 for x in h) and _right_allowed(term, h)
+
+    inside, rows = plane_data(q, original)
+    target = (42, 42, 6, 6, 6, 12, 30)
+    candidates = list(remaining_sevens(
+        rows, target, passes=lambda ids: allowed([fields[inside[i]] for i in ids])
+    ))
+    assert len(candidates) == 34
+    balanced = 0
+    survivors = {}
+    for ids in candidates:
+        matrix = sp.Matrix([rows[i] for i in ids])
+        if not matrix.det():
+            continue
+        weights = 4*sp.Matrix([target])*matrix.inv()
+        if min(weights) <= 0:
+            continue
+        balanced += 1
+        active = tuple(inside[i] for i in ids)
+        if any(tuple(q.row(i)-q.row(j)) in roots for i, j in combinations(active, 2)):
+            continue
+        sources = []
+        for j, powers in _sources(q, q[list(active), :]).items():
+            degree = 1+sum(powers)
+            if degree == 2 or (3 <= degree <= 9 and allowed(
+                [fields[j]] + [fields[i] for i, n in zip(active, powers, strict=True)
+                               for _ in range(n)]
+            )):
+                sources.append((j, degree))
+        assert sorted(d for _, d in sources) == [2, 9, 9]
+        assert (255, 9) in sources
+        survivors[active] = (tuple(weights), sources)
+    assert balanced == 16 and len(survivors) == 8
+    assert survivors[48, 86, 99, 215, 221, 306, 334] == (
+        (60, 72, 48, 72, 48, 108, 72), [(255, 9), (369, 9), (371, 2)]
+    )

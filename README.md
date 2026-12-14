@@ -16,146 +16,99 @@ Open string-theory research by people and AI agents
 
 </div>
 
-Stretch a guitar string from left to right. Pluck it upwards. Now pluck it towards you.
+---
 
-Those are the two independent ways the string can vibrate sideways. Pluck it diagonally
-and you get a mixture of the two. A third independent way would need another dimension of space.
+## Where it started: the vacuum energy
 
-**What if we could run that argument backwards?** Could the vibrations of a fundamental
-string tell us how many dimensions there are?
+In string theory, the energy of the vacuum helps determine the number of spacetime dimensions.
+Why do the numbers 26 and 10 appear so naturally? Could the same pattern lead to four?
 
-## The quietest note
+### 1. Empty space has energy, and 1 + 2 + 3 + … "equals" −1/12
 
-Even when a quantum oscillator has lost its last excitation, it still carries half a unit
-of energy. For a vibration of angular frequency $\omega$, that energy is $\tfrac12\hbar\omega$,
-where $\hbar$ is the reduced Planck constant.
+A quantum vibration can never be completely still. A mode of angular frequency ω keeps a zero-point
+energy ½ħω, where ħ is the reduced Planck constant. An ideal string has infinitely many modes with
+frequencies proportional to 1, 2, 3, … Adding up their zero-point energies gives an infinite sum.
+The Riemann zeta function gives us a way to extract its finite part.
 
-An ideal string has a whole ladder of frequencies. The second is twice the first, the
-third is three times the first, and so on. In units of the lowest excitation energy,
-the vacuum contributes
+$$1 + 2 + 3 + 4 + \dots \;\longrightarrow\; \zeta(-1) = -\frac{1}{12}$$
 
-$$
-\frac12\bigl(1+2+3+\cdots\bigr).
-$$
+The sum itself diverges. The value −1/12 comes from extending the zeta function beyond the range
+where its series converges. What we can measure is a change in vacuum energy.
 
-The sum diverges. But change the distance between two fixed ends and you can measure
-a *difference* in vacuum energy. For a massless field fixed at both ends, the energy falls as the ends come closer.
-They attract. This is a simple example of
-the [Casimir effect](https://arxiv.org/pdf/0805.0019#page=7).
+Between two metal plates a distance $d$ apart, only certain waves fit across the gap.
+In a one-dimensional model with wave speed $c$, the finite part of the zero-point energy is
 
-One way to extract the finite part uses the zeta function $\zeta$. It starts by adding
-inverse powers of the positive integers. Extending the function beyond the range where
-that sum converges gives $\zeta(-1)=-1/12$. The ordinary sum still diverges. For each
-independent vibration, the finite vacuum term is
+$$E_{\text{Casimir}} = \frac{\pi \hbar c}{d} \cdot \frac12 \cdot \left(-\frac{1}{12}\right),$$
 
-$$
-\frac12\,\zeta(-1)=\frac12\left(-\frac1{12}\right)=-\frac1{24}.
-$$
+and the energy drops as the plates come closer. They attract. This is the
+**Casimir effect**. In three dimensions the sum involves the cubes of the mode numbers $n$, $\zeta(-3) = +1/120$, and the plates
+feel a pressure $P = -\pi^2 \hbar c / (240\, d^4)$. The effect was predicted in 1948 and [measured with a torsion pendulum in 1997](https://doi.org/10.1103/PhysRevLett.78.5).
 
-## How many vibrations make a massless particle?
+### 2. Bosonic strings: one term, 26 dimensions
 
-Let $D$ count spacetime dimensions. In a simple picture, set aside time and the direction along the string.
-That leaves $D-2$ independent sideways vibrations. In string theory, each way of
-exciting the string can appear as a different particle.
+A string vibrating in $D$ dimensions can only wiggle in the $D - 2$ directions transverse to itself.
+Each of them carries modes $n = 1, 2, 3, \dots$, and each contributes a vacuum energy
 
-**The bosonic string.** The first excitation of an open string costs one unit.
-For the resulting particle to be massless, the vacuum terms must cancel that unit.
+$$\tfrac12 \left(1 + 2 + 3 + \dots\right) \;\to\; \tfrac12 \cdot \left(-\tfrac{1}{12}\right) = -\tfrac{1}{24}.$$
 
-$$
-1-\frac{D-2}{24}=0
-\quad\Longrightarrow\quad D-2=24
-\quad\Longrightarrow\quad D=26.
-$$
+The first excited state of an open string sits one unit above the vacuum. For this state to be massless,
+the excitation energy and the vacuum energy must add up to zero. Call their sum $E$.
 
-**The superstring.** The Dirac equation describes particles with spin $1/2$.
-To include such particles, the superstring introduces fermionic vibrations on the
-surface traced out by the moving string.
+$$E = 1 - \frac{D-2}{24} = 0 \quad\Longrightarrow\quad D - 2 = 24 \quad\Longrightarrow\quad D = 26.$$
 
-Imagine following a wave to one end of the string and back. In one sector, the
-fermionic wave changes sign on this round trip.
-It takes two trips to get back to the starting sign. The allowed frequencies fall
-halfway between the integers, at $1/2,\ 3/2,\ 5/2,\ldots$
+### 3. Add Dirac's spin-½ fermions: a second term, 10 dimensions
 
-The first excitation now costs half a unit. The [fermionic vacuum term](notes/prime-intercept-rule.md)
-is $-1/48$ per direction. Together the two terms give $-1/24-1/48=-1/16$.
+The Dirac equation describes spin-½ particles. In one sector of the superstring, the fermionic
+mode numbers start at half a unit, $r = \tfrac12, \tfrac32, \tfrac52, \dots$. Each transverse direction gains a vacuum
+term of $-\tfrac{1}{48}$, half the size of the first.
 
-$$
-\frac12-\frac{D-2}{16}=0
-\quad\Longrightarrow\quad D-2=8
-\quad\Longrightarrow\quad D=10.
-$$
+$$E = \frac12 - \frac{D-2}{24} - \frac{D-2}{48} = \frac12 - \frac{D-2}{16} = 0 \quad\Longrightarrow\quad D = 10.$$
 
-These short calculations recover two familiar critical dimensions. The next step
-is the conjecture we are testing.
+Notice what the prime 2 did. It **halved** the leading term (1 → ½) and **added a term with the denominator doubled** (24 → 48).
 
-## What if 3 acts the way 2 did?
+### 4. Let the prime 3 do the same: four terms, 4 dimensions
 
-Look at what changed. The 2 halved the excitation energy and gave the vacuum term
-a partner with twice the denominator. Now divide the excitation energy by 3 and
-give **both** existing terms a partner with three times the denominator.
+Here is the conjecture. Let the prime 3 act independently of 2. Divide the leading term by 3
+(½ → ⅙) and keep each term alongside a copy with three times its denominator. The denominators become 24, 48, 72 and 144,
+which are 24 times the divisors 1, 2, 3 and 6 of the number 6.
 
-| Step | First excitation | Vacuum energy per direction |
-|---|:---:|:---:|
-| Start | $1$ | $-1/24$ |
-| Apply 2 | $1/2$ | $-1/24-1/48$ |
-| Apply 3 | $1/6$ | $-1/24-1/48-1/72-1/144$ |
+$$E = \frac16 - (D-2)\left(\frac{1}{24} + \frac{1}{48} + \frac{1}{72} + \frac{1}{144}\right)
+     = \frac16 - \frac{D-2}{12} = 0 \quad\Longrightarrow\quad D = 4.$$
 
-Put the four fractions over a common denominator. Their magnitudes add up to
+(Check: $\tfrac{1}{24} + \tfrac{1}{48} + \tfrac{1}{72} + \tfrac{1}{144} = \tfrac{6 + 3 + 2 + 1}{144} = \tfrac{12}{144} = \tfrac{1}{12}$.)
 
-$$
-\frac{6+3+2+1}{144}=\frac{12}{144}=\frac1{12}.
-$$
+Each term matches a [vacuum energy per real degree of freedom](notes/prime-intercept-rule.md).
+Integer bosonic modes give −1/24 and half-shifted fermionic modes give −1/48.
+A fermionic shift of a third gives −1/72 and a bosonic shift of a sixth gives −1/144.
 
-How many twelfths cancel one sixth? **Two.** Picture the string again, moving
-upwards and towards you. Two sideways directions, one along the string and one
-of time give four spacetime dimensions.
+### 5. One formula for all three
 
-$$
-\frac16-\frac{D-2}{12}=0\quad\Longrightarrow\quad D=4.
-$$
+Let $N$ be the product of the primes used so far, starting at 1. Write $\sigma(N)$ for the sum of
+its positive divisors. The leading term is $1/N$ and every divisor $d$ of $N$ contributes a vacuum term.
 
-### The divisors hiding in the sum
+$$E = \frac1N - (D-2)\sum_{d \mid N} \frac{1}{24\,d} = 0 \quad\Longleftrightarrow\quad
+\boxed{\,D = 2 + \frac{24}{\sigma(N)}\,}$$
 
-The numbers $6,3,2,1$ are all the divisors of six, in reverse order.
-Let $N$ be the product of the primes used so far, starting at $1$.
-Write $\sigma(N)$ for the sum of the positive integers that divide $N$ exactly.
+| Primes used | $N$ | Leading term | Vacuum terms (per direction) | $\sigma(N)$ | $D = 2 + 24/\sigma(N)$ |
+|---|:-:|:-:|---|:-:|:-:|
+| none | 1 | 1 | −1/24 | 1 | **26** (bosonic string) |
+| 2 | 2 | ½ | −1/24, −1/48 | 3 | **10** (superstring) |
+| 2 and 3 | 6 | ⅙ | −1/24, −1/48, −1/72, −1/144 | 12 | **4** (our world?) |
 
-Each divisor $d$ contributes $-1/(24d)$ per direction. To balance the excitation
-$1/N$, multiply both sides by $24N$. The excitation becomes $24$ and each
-vacuum term has magnitude $N/d$. The divisors simply trade places.
+For $N=6$, the divisors add up to $\sigma(6)=1+2+3+6=12$. Divide 24 by 12 to get 2
+transverse directions, then add back the other two. That gives $2+2=4$.
 
-$$
-24=(D-2)\,\sigma(N)
-\qquad\Longrightarrow\qquad
-\boxed{D=2+\frac{24}{\sigma(N)}}.
-$$
+The same fractions turn up again. In units of $1/24$, the three extra vacuum terms have
+magnitudes $1/2$, $1/3$ and $1/6$. The last two together weigh exactly as much as the first.
 
-| $N$ | Add the divisors | Divide 24 | Add back two directions |
-|:---:|:---:|:---:|:---:|
-| $1$ | $\sigma(1)=1$ | $24/1=24$ | $2+24=26$ |
-| $2$ | $\sigma(2)=1+2=3$ | $24/3=8$ | $2+8=10$ |
-| $6$ | $\sigma(6)=1+2+3+6=12$ | $24/12=2$ | **$2+2=4$** |
+$$\frac13+\frac16=\frac12 \qquad\qquad \frac12+\frac13+\frac16=1.$$
 
-**Checked in Lean · R001.** The [proof](lean/FourDStrings/DivisorRule.lean)
-starts from the proposed balance equation. Whether a consistent string theory
-requires that equation is open.
+Three internal rotations by these fractions of a turn bring the string back to its starting point.
+That suggests looking for three states that can interact. Their charges must also cancel,
+and the interaction itself has to be calculated.
 
-### A third of a turn and a sixth
-
-Measure the three extra vacuum terms in units of $1/24$. Their magnitudes are
-$1/2$, $1/3$ and $1/6$. Now imagine a hand moving around a clock.
-
-$$
-\frac13+\frac16=\frac12
-\qquad\qquad
-\frac12+\frac13+\frac16=1.
-$$
-
-Four hours and two hours take the hand halfway round. Another six bring it home.
-An internal motion of a string can also come back to its starting point when
-three turns combine. That suggests looking for **three states that can interact**.
-The fractions describe internal motion. The particles we observe can still have
-ordinary integer or half-integer spin.
+The [divisor rule](lean/FourDStrings/DivisorRule.lean) follows from the proposed balance equation
+**(R001, checked in Lean)**. Whether a consistent string theory requires that equation is open.
 
 ## What have we found?
 

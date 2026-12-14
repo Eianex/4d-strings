@@ -338,3 +338,15 @@ depends_on = ["R021", "R034"]
 claim_issue = 123
 assumptions = ["fixed R021 degree-27 insertions, factor-preserving root sets, exponential simple poles only, positions distinguished"]
 evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-exchange-current.md"]
+
+[[result]]
+id = "R037"
+title = "On the seven-plane proposed in #124, sixteen bases minimize charge bilinears at four while excluding all higher elementary sources by the separated sphere filter"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R033"]
+claim_issue = 127
+assumptions = ["fixed seven-plane reconstructed independently in R027 order, positive independent bases without gauge-root differences", "420 twisted components only, R033 factor-preserving necessary sphere tests, bilinears counted by charges"]
+evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/ps-plane.md"]

@@ -197,6 +197,7 @@ def _check_plane_momenta(model, basis, a, ordered, q, original, roots):
         (60, 72, 48, 72, 48, 108, 72), [(255, 9), (369, 9), (371, 2)]
     )
     _check_factor_currents(fields, rows, inside, target, q, roots, quintic)
+    _check_ps_plane(q, fields, roots, original)
 
 
 def _check_factor_currents(fields, rows, inside, target, q, roots, quintic):
@@ -243,4 +244,80 @@ def _check_factor_currents(fields, rows, inside, target, q, roots, quintic):
     assert outcomes == {2: 16, 11: 16, None: 8}
     assert clear[50, 83, 111, 186, 241, 334, 368] == (
         (96, 96, 36, 48, 36, 48, 96), {121: 4, 224: 5, 251: 4, 301: 8, 332: 5, 353: 10}
+    )
+
+
+def _check_ps_plane(q, fields, roots, original):
+    """R037. Reconstruct the plane of #124 in the independent R027 ordering."""
+    from strings4d.class_v_sources import _positive_cuts, factor_allowed, plane_data
+
+    base = [2, 33, 109, 222, 289, 373, 406]
+    b = q[base, :]
+    target = (1, 1, 2, 1, 3, 1, 1)
+    assert 12*sp.Matrix([target])*b == -sp.ones(1, q.rows)*q
+    assert b.rank() == 7 and original.col_join(b).rank() == 11
+    inside, rows = plane_data(q, b)
+    assert len(inside) == len(set(rows)) == 32
+    # Only 109 has a nonzero third coordinate. Fix it and choose six of 31.
+    assert [i for i, row in zip(inside, rows, strict=True) if row[2]] == [109]
+    fixed = inside.index(109)
+    others = [i for i in range(len(rows)) if i != fixed]
+    bits = [1 << i for i in range(len(rows))]
+    forbidden = [sum(bits[j] for j in range(i)
+                     if tuple(q.row(inside[i])-q.row(inside[j])) in roots)
+                 for i in range(len(rows))]
+    cuts = sorted(_positive_cuts(rows, target), key=int.bit_count)
+    candidates = 0
+    profiles = Counter()
+    cubics = Counter()
+    clear = {}
+    for six in combinations(others, 6):
+        ids = (*six, fixed)
+        mask = sum(bits[i] for i in ids)
+        if any(forbidden[i] & mask for i in ids) or not all(cut & mask for cut in cuts):
+            continue
+        candidates += 1
+        matrix = sp.Matrix([rows[i] for i in ids])
+        if not matrix.det():
+            continue
+        inverse = matrix.inv()
+        weights = 4*sp.Matrix([target])*inverse
+        if min(weights) <= 0:
+            continue
+        active = tuple(inside[i] for i in ids)
+        # No external charge outside the span can be cancelled by these seven.
+        pairs, higher, passed = [], [], []
+        for j, powers in zip(inside, (-sp.Matrix(rows)*inverse).tolist(), strict=True):
+            if not all(n.is_integer and n >= 0 for n in powers):
+                continue
+            assert sum(powers) >= 1
+            if sum(powers) == 1:
+                pairs.append(j)
+                continue
+            term = [fields[j]] + [fields[i] for i, n in zip(active, powers, strict=True)
+                                  for _ in range(n)]
+            higher.append(len(term))
+            if factor_allowed(term):
+                passed.append((j, len(term)))
+                if len(term) == 3:
+                    pair = tuple(sorted(i for i, n in zip(active, powers, strict=True)
+                                        for _ in range(n)))
+                    cubics[pair] += 1
+        profiles[len(pairs), tuple(passed)] += 1
+        if not passed:
+            clear[tuple(sorted(active))] = (
+                tuple(w for _, w in sorted(zip(active, weights, strict=True))),
+                pairs, sorted(higher)
+            )
+    assert candidates == 224
+    assert cubics == {(84, 289): 62, (144, 222): 62}
+    assert profiles == {
+        (5, ()): 4, (4, ()): 16, (5, ((255, 7),)): 16,
+        (2, ((255, 3),)): 16, (3, ((255, 3),)): 24,
+        (4, ((255, 3),)): 64, (5, ((255, 3),)): 20,
+    }
+    assert Counter((len(p), len(h)) for _, p, h in clear.values()) == {(5, 0): 4, (4, 4): 16}
+    assert clear[tuple(base)] == (target, [13, 46, 157, 386, 417], [])
+    assert clear[2, 33, 109, 222, 289, 373, 414] == (
+        (2, 2, 2, 2, 4, 2, 2), [46, 157, 386, 417], [6, 6, 6, 8]
     )

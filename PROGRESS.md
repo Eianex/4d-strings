@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 14 de diciembre de 2026 · El momento interno cambia qué interacciones son candidatas
+
+**Comprobado por código, R032.** En el espacio de siete campos de R027, ocho bases con balance positivo, sin diferencias de raíz y con un único bilineal por cargas dejan pasar sus primeras fuentes de grado superior en grado nueve. Cada una tiene dos candidatas. La componente 255 aparece en todas. Sin bilineales siempre queda alguna candidata hasta grado cinco bajo las mismas condiciones.
+
+El límite de R028 contaba solo cargas. Su ejemplo de grado cinco admite una única pareja de raíces que compensa el momento derecho. Queda calcular si la amplitud se anula y estudiar el bilineal por separado. Sigue vigente el obstáculo de hipercarga de R031. [Cálculo y límites](notes/class-v-momenta.md).
+
 ## 14 de diciembre de 2026 · El límite de las siete cargas en clase V
 
 **Comprobado por código, R028.** En el espacio de R027, cualquier base de siete campos con balance FI positivo y como máximo un bilineal permitido por cargas deja una fuente candidata de grado tres, cuatro o cinco. Hay una base sin bilineales que llega a grado cinco. Esto acota las posibilidades por cargas, sin determinar amplitudes.

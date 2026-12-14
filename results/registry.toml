@@ -290,3 +290,15 @@ depends_on = ["R027"]
 claim_issue = 116
 assumptions = ["fixed R027 plane, standard 3+2 embedding, surviving hypercharge has a nonzero SU(5) projection, further vevs only among the 420 components"]
 evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/class-v-bound.md"]
+
+[[result]]
+id = "R032"
+title = "Class V seven-plane with at most one charge bilinear: eight bases clear the degree 3–8 sphere momentum tests, each with two degree-nine candidates"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R027", "R028"]
+claim_issue = 118
+assumptions = ["420 twisted components, positive FI balance on independent weights, no gauge-root differences, phase-frame overestimate of picture changes, bilinears counted by charge only"]
+evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/class-v-momenta.md"]

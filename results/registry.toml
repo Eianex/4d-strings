@@ -189,6 +189,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-14"
 depends_on = ["R011", "R015"]
+claim_issue = 92
 assumptions = ["identity frame action on A8³ with the Z6-II right twist; rigidity means no untwisted J∂̄X modulus (R011); twisted moduli not counted"]
 evidence = [
   "tests/test_rigid_non_chiral.py::test_an_order_6_central_shift_gives_a_chiral_anomaly_free_rigid_model",

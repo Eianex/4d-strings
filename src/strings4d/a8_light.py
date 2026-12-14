@@ -182,3 +182,38 @@ def reduced_costs(p, labels, support):
                 edges[i, j] = x+y+2*e+abs(e)
         blocks[q] = edges
     return blocks
+
+
+def double_swaps(p, fixed, unused, fi):
+    """Filter pairs by opposite rays and three exact separating currents (FIRST).
+
+    The target is a nonnegative multiple of fi. The returned pairs still
+    require positive certificates. Indices refer to the sorted unused list.
+    """
+    from itertools import combinations
+
+    rows = p[fixed, :]
+    basis = rows[list(rows.T.rref()[1]), :]
+    dual = basis.T*(basis*basis.T).inv()
+    if fi*dual*basis != fi:
+        raise ValueError("the FI target must lie in the retained span")
+    candidates = p[unused, :]
+    residual = candidates-candidates*dual*basis
+    rays = []
+    for row in residual.tolist():
+        scale = next((abs(x) for x in row if x), 1)
+        rays.append(tuple(x/scale for x in row))
+    pairs = [(i, j) for i, j in combinations(range(len(unused)), 2)
+             if rays[i] == tuple(-x for x in rays[j])]
+    counts = [len(pairs)]
+    e = sp.eye(p.cols)
+    a = e.row(5)+e.row(7)-e.row(4)-e.row(8)
+    b = e.row(6)-e.row(3)
+    for current in (a, b, a+2*b):
+        charges = rows*current.T
+        if fi.dot(current) or min(charges) < 0 or max(charges) <= 0:
+            raise ValueError("invalid separating current")
+        q = candidates*current.T
+        pairs = [(i, j) for i, j in pairs if q[i] < 0 or q[j] < 0]
+        counts.append(len(pairs))
+    return counts, pairs

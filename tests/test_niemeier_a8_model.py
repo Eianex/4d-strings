@@ -775,6 +775,7 @@ def _check_reduced(p, fields, enlarged, charged, colour_pair):
     assert len({target for _, target in witnesses}) == 9
     assert set.intersection(*(set(ins) for ins, _ in witnesses)) == {selected[0], selected[14]}
     _check_neutral_swap(p, selected, u)
+    _check_double_swaps(p, fields, selected, charged, colour_pair)
     assert not any(counts[d, "pair_right"] for d in range(3, 10))
 
 
@@ -952,3 +953,55 @@ def _check_neutral_swap(p, selected, support):
         swapped[slot, :] = p.row(replacement)
         kernel = sp.Matrix.hstack(*swapped.T.nullspace())
         assert not any(kernel.row(1)+kernel.row(3)+kernel.row(4))
+
+
+def _check_double_swaps(p, fields, selected, charged, colour_pair):
+    from strings4d.a8_balance import pairing_deficit, source_counts
+    from strings4d.a8_family import family_currents, singlet_momenta
+    from strings4d.a8_light import double_swaps
+
+    currents = family_currents(0).col_join(family_currents(1).row(2))
+    unused = sorted((i for i, row in enumerate((p*currents.T).tolist())
+                     if not any(row) and i not in selected), key=lambda i: tuple(p.row(i)))
+    fixed = [i for k, i in enumerate(selected) if k not in (0, 14)]
+    assert len(unused) == 59 and p[fixed, :].rank() == 14
+    four = singlet_momenta()
+    assert all(row in p[fixed, :].tolist() for row in four.tolist())
+    baseline = source_counts(p, fields, fixed, colour_pair)
+    assert not any(baseline[d, "right"] for d in range(3, 10))
+    counts, pairs = double_swaps(p, fixed, unused, sp.ones(1, 4)*four)
+    assert counts == [227, 67, 8, 4]
+    # The last two coefficients apply to the variable field and slot 37.
+    certificates = {
+        26: (1, 1, 4, 1, 2, 1, 4, 1, 3, 8, 4, 1, 1, 1, 1, 2, 1, 6, 3),
+        28: (1, 1, 4, 1, 8, 1, 10, 1, 9, 8, 4, 1, 1, 1, 1, 8, 7, 6, 3),
+        34: (1, 1, 4, 1, 8, 1, 4, 1, 3, 8, 4, 1, 1, 1, 1, 2, 1, 6, 3),
+        35: (1, 1, 4, 1, 8, 1, 4, 1, 3, 2, 4, 1, 1, 1, 1, 2, 1, 6, 3),
+    }
+    assert pairs == [(i, 37) for i in certificates]
+    for i, j in pairs:
+        active = fixed+[unused[i], unused[j]]
+        u = p[active, :]
+        balance = certificates[i]
+        assert u.rank() == 14 and min(balance) > 0 and not any(sp.Matrix([balance])*u)
+        assert pairing_deficit(p[charged, :], u) == (0, 0)
+        witnesses = []
+        degree = 8 if i == 28 else 3
+        source_counts(p, fields, active, colour_pair, max_degree=degree, witnesses=witnesses)
+        assert len(witnesses) == (3 if i == 28 else 2)
+        assert len({target for _, target in witnesses}) == len(witnesses)
+        assert all(len(ins)+1 == degree and unused[i] in ins for ins, _ in witnesses)
+
+    # R024: existence only, without classifying all three-field additions.
+    examples = {
+        (6, 54, 28): (1, 1, 1, 1, 5, 1, 10, 1, 6, 5, 1, 1, 1, 1, 1, 8, 7, 3, 3, 6),
+        (20, 42, 28): (1, 1, 1, 1, 5, 1, 10, 1, 9, 5, 1, 1, 1, 1, 1, 8, 7, 3, 3, 3),
+    }
+    for triple, balance in examples.items():
+        active = fixed+[unused[i] for i in triple]
+        u = p[active, :]
+        assert u.rank() == 15 and min(balance) > 0 and not any(sp.Matrix([balance])*u)
+        assert pairing_deficit(p[charged, :], u) == (0, 0)
+        counts = source_counts(p, fields, active, colour_pair)
+        assert [counts[d, "right"] for d in range(3, 10)] == [0, 0, 0, 0, 0, 0, 13]
+        assert counts[9, "pair_H"] == 1 and counts[9, "pair_right"] == 0

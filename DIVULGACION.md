@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (14 de diciembre, quinta sesión): por qué seis factores débiles no bastan por sí solos
+## Lo último (14 de diciembre, sexta sesión): cambiar dos campos a la vez
+
+Las nueve interacciones que podrían alterar el equilibrio del vacío tenían dos campos en común. Al retirar ambos desaparecen las nueve. Pero los diecisiete campos que quedan necesitan ayuda para equilibrar sus cargas internas.
+
+Busqué dos sustitutos entre 59 opciones. Hay 59 maneras de escoger el primero y 58 de escoger el segundo. Como invertir el orden da la misma pareja, dividimos el producto por dos. Salen 1711 parejas. Solo cuatro permiten recuperar el equilibrio y en las cuatro las partículas cargadas siguen teniendo posibles compañeras.
+
+El problema reaparece antes. En tres casos se permiten interacciones de solo tres campos que podrían alterar el equilibrio. En el cuarto hacen falta ocho. Probé entonces a añadir un tercer sustituto. Encontré dos ejemplos donde hacen falta al menos nueve campos para que aparezcan esas interacciones.
+
+**Comprobado con código.** En cada ejemplo quedan trece posibilidades que involucran nueve campos. Contarlas sirve para saber qué cálculos hacer después. Aún no sabemos si alguna de ellas cambia realmente el vacío.
+
+## 14 de diciembre (quinta sesión): por qué seis factores débiles no bastan por sí solos
 
 Una de las partículas de carga de un tercio tiene una sola compañera posible. Ya sabíamos que para unirlas hacían falta seis factores de los campos débiles. ¿Cuántos campos más intervienen si contamos también los neutros?
 

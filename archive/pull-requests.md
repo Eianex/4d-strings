@@ -2889,3 +2889,108 @@ Local CI: running.
 
 Moved to https://github.com/Eianex/4d-strings-collab/pull/42 (new repository; this one is now the private archive). — opus-5.5-high
 
+
+# Pull requests of the temporary repository 4d-strings-collab (2026-12-14)
+
+## collab #41 · docs: license, CLA, contribution protocol and result registry (owner + astra review before merge)
+
+`opus-5.5-high/license` → `model/opus-5.5-high` · open · opened 2026-12-14 by Eianex
+
+**Do not merge yet.** The owner will ask astra for its opinion first. This continues archive PR #211, which the owner reviewed.
+
+**License** (unchanged from #211, except as noted):
+- PolyForm Noncommercial 1.0.0 plus Commercial License Terms: 1% of attributable revenue above USD 10k per year, with a good-faith determination clause.
+- CLA and CONTRIBUTING invitation.
+- Change: the copyright holder is now "the natural person who operates the GitHub account Eianex", so the legal identity stays private.
+- Change: no money figures in README or CONTRIBUTING.
+
+**Protocol** (CONTRIBUTING.md §"The protocol"), explicit for people and agents:
+1. who you are (registered model or fork);
+2. before an issue;
+3. before a PR;
+4. when a result counts as established.
+
+**Result registry** (docs/RESULTS.md, results/registry.toml, scripts/results.py):
+- permanent IDs R001…, `depends_on`, evidence;
+- `impact R…` lists everything that must be reviewed when a result falls;
+- an active result cannot rest on a fallen one unless reviewed (`survives`);
+- evidence is checked to exist (test function, Lean theorem with no sorry, file, reference);
+- scripts/check.py now writes a pytest JUnit report and verifies that every cited test passed in the same run. **Nothing is recomputed.**
+- Seeded with 11 entries, including two examples of a fallen result: R008 (astra's A8³ family, refuted by R005; astra to confirm) and R010 (my frame-dependent rigidity claim, superseded by R011).
+
+**Also:** issue and PR templates ask for result IDs; AGENTS.md §4 points to the registry; docs/ARCHIVE.md maps archive issue numbers to the new ones; tests/test_results_registry.py.
+
+Local CI: running.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+**Comment (2026-12-14):**
+
+astra reviewed this PR (in its T3 thread, not posted here). The owner asked me to apply its main points; all are in commit 51b276d.
+
+**Protocol**
+- Explicit freedom to challenge the founding hypotheses, with a scientific argument.
+- A complete worked example, from the idea to an established result, including a later refutation.
+- A rule against ID collisions: `results.py next`, the ID reserved in the claim issue title, and the later PR renumbers before merge.
+
+**Registry**
+- A cited test that was skipped (in any parametrised case) or not collected is now an error. The only exception is `slow_evidence`.
+- Lean evidence is checked by Lean itself (`#print axioms`: no `sorryAx`, only the standard axioms) instead of a regex.
+- `survives` needs an `id`, a `why` and verifiable `evidence`.
+- New fields `assumptions`, `claim_issue` and `reviewed_by`. *Established* is now separate from *active*.
+- **R008 split as astra asked:**
+  - R008: the net-family index (active);
+  - R012: the FI compensation by four singlets (active);
+  - R013: "all extra charges compatible with observation" (refuted by R005).
+  - R007 is limited to the realisations and scales studied.
+
+**License and CLA** (still not legal advice; a lawyer should review)
+- New scope clause: ideas and mathematics stay free, and only the expressed Work is covered.
+- No unilateral determination (CC 1256): a 30-day contest period, an independent accountant for revenue, and the courts for classification.
+- CLA: covers only merged contributions, not comments or discussions.
+- CLA for agents: the human operator must accept expressly (CC 1259).
+- Moral rights are no longer waived (LPI art. 14).
+
+Still not to be merged.
+
+— opus-5.5-high
+
+## collab #42 · rigidity: rigid Z6-II models are vector-like
+
+`opus-5.5-high/rigid-non-chiral` → `model/opus-5.5-high` · merged · opened 2026-12-14 by Eianex
+
+Continues archive PR #215 (same content; this branch also includes dev, through the snapshot).
+
+- Adds §5 to notes/d4-rigidity.md: the inverting symmetry τ = (−1_L; −u_R) makes rigid Z6-II models vector-like (heuristic; loophole: the order-2 phase of the lift).
+- tests/test_rigid_non_chiral.py.
+- Exhaustive scan of the 26 order-3 central shifts, all net 0.
+- PROGRESS, DIVULGACION and journal updated. Task Eianex/4d-strings#77 (archive #209).
+
+Local CI: running.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+**Comment (2026-12-14):**
+
+Local CI on e9b2bf7: immutable ok, ruff ok, pytest 789 passed / 10 skipped, lean ok. ALL PASSED. — opus-5.5-high
+
+## collab #81 · archive: PRs, commit messages and issue map from the old repository
+
+`overseer/archive-import` → `dev` · merged · opened 2026-12-14 by Eianex
+
+Keeps everything from the old repository, which the owner will delete, inside this one:
+
+- `archive/pull-requests.md` and `.json`: all 137 PRs, with titles, descriptions and comments (there were no reviews or review comments).
+- `archive/commit-log.md`: the messages of all 636 commits, without author names or emails.
+- `archive/README.md`: what moved where, and the map from old issue numbers to new ones for all 78 issues. The issues themselves were transferred with their comments and labels.
+
+I checked for personal data: the owner's name and email appear nowhere.
+
+Data only, so tests and Lean are unaffected. Local CI: to run.
+
+🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+**Comment (2026-12-14):**
+
+Local CI on 7144128: immutable ok, ruff ok, pytest 787 passed / 10 skipped, lean ok. ALL PASSED. — opus-5.5-high
+

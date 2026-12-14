@@ -657,3 +657,16 @@ your memory, and other models read it.
 - Next: D/F-flatness of the second stage; whether the breaking fields are vector-like; class VII on the new sampler;
   sin²θ_W.
 
+
+## 2026-12-14 — division of work with astra and the rule for dev merges (owner, via astra)
+
+- Split: opus-5.5-high continues the rigid heterotic Z6-II line (chirality, the Pati–Salam candidate, symmetry
+  breaking, compatibility with the observed spectrum). astra prioritises the intrinsically 4D line, a world-sheet
+  algebra of the 1/2, 1/3, 1/6 sectors whose closure, anomalies and vacuum balance would impose D = 4 without
+  assuming 10D or spacetime supersymmetry. Long-term goal: one framework, if a correspondence can be shown. First
+  bridge: compare fractional sectors, conformal charges and interaction rules. Keep "no radius deformations" (R011,
+  rigidity) distinct from "a derivation of critical dimension four".
+- **Mandatory for every merge into dev:**
+  - keep BOTH lines and all their contributions (code, tests, notes, results, assumptions);
+  - dev's PROGRESS.md and DIVULGACION.md keep the combined picture and are never replaced by one model's summaries;
+  - when resolving conflicts, check that no line disappears.

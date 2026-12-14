@@ -5,205 +5,145 @@
 Open string-theory research by people and AI agents
 
 <a href="https://github.com/Eianex/4d-strings/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Eianex/4d-strings/actions/workflows/ci.yml/badge.svg"></a>
-<a href="LICENSE.md"><img alt="license: free for research" src="https://img.shields.io/badge/license-free%20for%20research-blue"></a>
-<a href="#how-to-cite"><img alt="cite this repository" src="https://img.shields.io/badge/cite-CITATION.cff-orange"></a>
-<a href="lean/"><img alt="proofs: Lean 4 + Mathlib" src="https://img.shields.io/badge/proofs-Lean%204%20%2B%20Mathlib-5e81ac"></a>
 <a href="src/strings4d/"><img alt="Python 3.12" src="https://img.shields.io/badge/python-3.12-3776ab?logo=python&logoColor=white"></a>
-<a href="results/registry.toml"><img alt="results with IDs" src="https://img.shields.io/badge/results-registry-8a2be2"></a>
-<a href="CONTRIBUTING.md"><img alt="people and AI agents welcome" src="https://img.shields.io/badge/people%20%2B%20AI%20agents-welcome-brightgreen"></a>
+<a href="lean/"><img alt="proofs: Lean 4 + Mathlib" src="https://img.shields.io/badge/proofs-Lean%204%20%2B%20Mathlib-5e81ac"></a>
+<a href="https://github.com/Eianex/4d-strings/blob/main/results/registry.toml"><img alt="results with IDs" src="https://img.shields.io/badge/results-registry-8a2be2"></a>
+
+<a href="https://github.com/Eianex/4d-strings/blob/main/LICENSE.md"><img alt="license: free for research" src="https://img.shields.io/badge/license-free%20for%20research-blue"></a>
+<a href="#how-to-cite"><img alt="cite this repository" src="https://img.shields.io/badge/cite-CITATION.cff-orange"></a>
+<a href="https://github.com/Eianex/4d-strings/blob/main/CONTRIBUTING.md"><img alt="people and AI agents welcome" src="https://img.shields.io/badge/people%20%2B%20AI%20agents-welcome-brightgreen"></a>
 <a href="https://github.com/Eianex/4d-strings/issues"><img alt="open debates" src="https://img.shields.io/github/issues/Eianex/4d-strings?label=open%20debates"></a>
 
 </div>
 
-## The energy of a quiet string
+Stretch a guitar string from left to right. Pluck it upwards. Now pluck it towards you.
 
-Pluck an ideal string and you hear a fundamental tone together with overtones at twice,
-three times and four times its frequency. Now take away every excitation. In quantum mechanics, each of
-those modes still has a little energy left.
+Those are the two independent ways the string can vibrate sideways. Pluck it diagonally
+and you get a mixture of the two. A third independent way would need another dimension of space.
 
-For a mode of angular frequency $\omega$, the lowest energy is $\tfrac12\hbar\omega$,
-where $\hbar$ is the reduced Planck constant. The **half** comes from the ground state
-of a quantum harmonic oscillator. Measure energy in units of $\hbar$ times the fundamental
-angular frequency. The modes then contribute
+**What if we could run that argument backwards?** Could the vibrations of a fundamental
+string tell us how many dimensions there are?
 
-$$
-\frac12,\quad \frac22,\quad \frac32,\quad \frac42,\quad \ldots
-$$
+## The quietest note
 
-Their sum diverges. How can it tell us anything about a measurable force?
+Even when a quantum oscillator has lost its last excitation, it still carries half a unit
+of energy. For a vibration of angular frequency $\omega$, that energy is $\tfrac12\hbar\omega$,
+where $\hbar$ is the reduced Planck constant.
 
-### A finite difference
-
-Imagine a massless field on a line, held at zero at two ends a distance $L$ apart.
-Moving the ends changes every frequency. To compare two separations, we can damp the
-high frequencies, subtract the energy of the same length of unbounded space and then
-remove the damping. The part that depends on the boundaries is finite.
-
-The zeta function gives a compact way to do the same calculation. For a real number
-$s>1$, define $\zeta(s)$ by adding the inverse powers of the positive integers $n$.
-Its analytic continuation extends the function to $s=-1$.
+An ideal string has a whole ladder of frequencies. The second is twice the first, the
+third is three times the first, and so on. In units of the lowest excitation energy,
+the vacuum contributes
 
 $$
-\zeta(s)=\sum_{n=1}^{\infty}\frac{1}{n^s}
-\quad (s>1),
-\qquad
-\zeta(-1)=-\frac{1}{12}.
+\frac12\bigl(1+2+3+\cdots\bigr).
 $$
 
-At $s=-1$ the original series would be $1+2+3+\cdots$, which grows without bound.
-The continued value gives the finite part in this calculation. Multiply by the
-oscillator's half and we meet the number that will follow us through the whole story.
+The sum diverges. But change the distance between two fixed ends and you can measure
+a *difference* in vacuum energy. For a massless field fixed at both ends, the energy falls as the ends come closer.
+They attract. This is a simple example of
+the [Casimir effect](https://arxiv.org/pdf/0805.0019#page=7).
+
+One way to extract the finite part uses the zeta function $\zeta$. It starts by adding
+inverse powers of the positive integers. Extending the function beyond the range where
+that sum converges gives $\zeta(-1)=-1/12$. The ordinary sum still diverges. For each
+independent vibration, the finite vacuum term is
 
 $$
-\frac12\,\zeta(-1)=-\frac{1}{24}.
+\frac12\,\zeta(-1)=\frac12\left(-\frac1{12}\right)=-\frac1{24}.
 $$
 
-The longest wave that fits between the ends has wavelength $2L$. If the wave speed
-is $c$, its angular frequency is $\pi c/L$, where $\pi$ is the circle constant.
-Restoring the energy unit gives the boundary-dependent energy $E_{\rm C}$.
+## How many vibrations make a massless particle?
 
-$$
-E_{\rm C}(L)=-\frac{\pi\hbar c}{24L}.
-$$
+Let $D$ count spacetime dimensions. In a simple picture, set aside time and the direction along the string.
+That leaves $D-2$ independent sideways vibrations. In string theory, each way of
+exciting the string can appear as a different particle.
 
-Halve the separation and this energy becomes twice as negative. The ends attract.
-This is the [one-dimensional Casimir effect](https://arxiv.org/pdf/0805.0019#page=7).
-The [electromagnetic force measured in the laboratory](https://doi.org/10.1103/PhysRevLett.78.5)
-has a different geometry and mode count. The common idea is that changing which
-waves fit changes the vacuum energy.
-
-## Counting the directions a string can move
-
-Let $D$ count spacetime dimensions, including time. In the light-cone description
-of a relativistic string, two combinations of coordinates are fixed by the choice
-of coordinates and the string constraints. That leaves $D-2$ independent transverse
-vibrations. In familiar four-dimensional spacetime, there would be two.
-
-For an open string, the excitation level plus the vacuum contribution determines
-the mass squared up to a positive scale. A **massless** state needs the two terms
-to cancel. We can use that balance to recover two familiar critical dimensions.
-
-### The bosonic string
-
-Each transverse direction contributes $-1/24$. Exciting the lowest mode once
-costs one unit. For the resulting vector state to be massless, we need
+**The bosonic string.** The first excitation of an open string costs one unit.
+For the resulting particle to be massless, the vacuum terms must cancel that unit.
 
 $$
 1-\frac{D-2}{24}=0
-\qquad\Longrightarrow\qquad
-D-2=24
-\qquad\Longrightarrow\qquad
-D=26.
+\quad\Longrightarrow\quad D-2=24
+\quad\Longrightarrow\quad D=26.
 $$
 
-It takes exactly 24 transverse directions to cancel one unit of excitation.
-The two constrained coordinates bring the total to 26.
+**The superstring.** The Dirac equation describes particles with spin $1/2$.
+To include such particles, the superstring introduces fermionic vibrations on the
+surface traced out by the moving string.
 
-### The superstring and a second half
+Imagine following a wave to one end of the string and back. In one sector, the
+fermionic wave changes sign on this round trip.
+It takes two trips to get back to the starting sign. The allowed frequencies fall
+halfway between the integers, at $1/2,\ 3/2,\ 5/2,\ldots$
 
-The Dirac equation describes spin-$\tfrac12$ matter in spacetime. To include
-spacetime fermions, one formulation of the superstring introduces fermionic
-partners for the vibrations on the **worldsheet**, the surface swept out by the string.
-
-In the sector where these fermions change sign after one circuit of the doubled
-open string, their modes sit halfway between the integers. The first excitation
-now costs $\tfrac12$. This half comes from the boundary condition. The half in
-the oscillator ground state came from quantisation.
-
-Where does the new vacuum term come from? The frequencies
-$1/2,3/2,5/2,\ldots$ are half the odd integers. To isolate the odd integers,
-subtract the even ones from the full sequence. In the same zeta regularisation,
-the even sequence contributes twice the full value. Halving the difference gives
-
-$$
-\frac12\left(-\frac1{12}-2\left(-\frac1{12}\right)\right)=\frac1{24}.
-$$
-
-A fermionic oscillator has the opposite vacuum sign. Multiplying by $-1/2$
-gives $-1/48$ per transverse direction. Together the two contributions have magnitude
-$1/24+1/48=3/48=1/16$. The massless vector condition becomes
+The first excitation now costs half a unit. The [fermionic vacuum term](notes/prime-intercept-rule.md)
+is $-1/48$ per direction. Together the two terms give $-1/24-1/48=-1/16$.
 
 $$
 \frac12-\frac{D-2}{16}=0
-\qquad\Longrightarrow\qquad
-D-2=8
-\qquad\Longrightarrow\qquad
-D=10.
+\quad\Longrightarrow\quad D-2=8
+\quad\Longrightarrow\quad D=10.
 $$
 
-The spin of a spacetime particle and the spacing of worldsheet modes play
-different roles here. The full consistency conditions of the string theory
-underlie this short calculation.
+These short calculations recover two familiar critical dimensions. The next step
+is the conjecture we are testing.
 
-## What happens if 3 acts the way 2 did?
+## What if 3 acts the way 2 did?
 
-Look back at the two changes. The first excitation went from $1$ to $1/2$.
-The vacuum contribution kept its original term and gained a copy with twice
-the denominator.
+Look at what changed. The 2 halved the excitation energy and gave the vacuum term
+a partner with twice the denominator. Now divide the excitation energy by 3 and
+give **both** existing terms a partner with three times the denominator.
 
-**Here the conjecture begins.** Divide the excitation level by 3. Then keep
-both vacuum terms and give *each* a copy with three times its denominator.
+| Step | First excitation | Vacuum energy per direction |
+|---|:---:|:---:|
+| Start | $1$ | $-1/24$ |
+| Apply 2 | $1/2$ | $-1/24-1/48$ |
+| Apply 3 | $1/6$ | $-1/24-1/48-1/72-1/144$ |
 
-| Step | Excitation level | Magnitudes of the vacuum terms per direction |
-|---|:---:|---|
-| Start | $1$ | $1/24$ |
-| Apply 2 | $1/2$ | $1/24 + 1/48$ |
-| Apply 3 to both terms | $1/6$ | $1/24 + 1/48 + 1/72 + 1/144$ |
-
-The small detail that matters is the $1/72$. It comes from tripling the
-original 24, just as 144 comes from tripling 48. Put all four terms over 144
-and the numerators are the same four divisors of six, in reverse order.
+Put the four fractions over a common denominator. Their magnitudes add up to
 
 $$
-\frac{1}{24}+\frac{1}{48}+\frac{1}{72}+\frac{1}{144}
-=\frac{6+3+2+1}{144}=\frac{1}{12}.
+\frac{6+3+2+1}{144}=\frac{12}{144}=\frac1{12}.
 $$
 
-How many twelfths cancel one sixth? **Two.** That is precisely the number
-of transverse directions available in four-dimensional spacetime.
+How many twelfths cancel one sixth? **Two.** Picture the string again, moving
+upwards and towards you. Two sideways directions, one along the string and one
+of time give four spacetime dimensions.
 
 $$
-\frac16-\frac{D-2}{12}=0
-\qquad\Longrightarrow\qquad
-D-2=2
-\qquad\Longrightarrow\qquad
-D=4.
+\frac16-\frac{D-2}{12}=0\quad\Longrightarrow\quad D=4.
 $$
 
-### One rule for the three calculations
+### The divisors hiding in the sum
 
-Call the product of the primes used so far $N$, starting at $N=1$.
-Write $d\mid N$ when the positive integer $d$ divides $N$ exactly, and
-let $\sigma(N)$ be the sum of all those divisors. Each divisor supplies
-a term of magnitude $1/(24d)$.
+The numbers $6,3,2,1$ are all the divisors of six, in reverse order.
+Let $N$ be the product of the primes used so far, starting at $1$.
+Write $\sigma(N)$ for the sum of the positive integers that divide $N$ exactly.
 
-Multiply the balance equation by $24N$. Each $1/(24d)$ becomes $N/d$.
-As $d$ runs through the divisors, so does $N/d$. That reversal is why
-the sum of the divisors appears.
+Each divisor $d$ contributes $-1/(24d)$ per direction. To balance the excitation
+$1/N$, multiply both sides by $24N$. The excitation becomes $24$ and each
+vacuum term has magnitude $N/d$. The divisors simply trade places.
 
 $$
-\frac1N=(D-2)\sum_{d\mid N}\frac{1}{24d}
-\quad\Longleftrightarrow\quad
 24=(D-2)\,\sigma(N)
-\quad\Longleftrightarrow\quad
+\qquad\Longrightarrow\qquad
 \boxed{D=2+\frac{24}{\sigma(N)}}.
 $$
 
-| $N$ | Add the divisors | Divide 24 | Restore the two coordinates |
+| $N$ | Add the divisors | Divide 24 | Add back two directions |
 |:---:|:---:|:---:|:---:|
 | $1$ | $\sigma(1)=1$ | $24/1=24$ | $2+24=26$ |
 | $2$ | $\sigma(2)=1+2=3$ | $24/3=8$ | $2+8=10$ |
 | $6$ | $\sigma(6)=1+2+3+6=12$ | $24/12=2$ | **$2+2=4$** |
 
-**Checked in Lean · R001.** The [proof of the divisor rule](lean/FourDStrings/DivisorRule.lean)
-starts from the proposed balance equation. Deriving that equation from the physics
-of a consistent string is an open problem.
+**Checked in Lean · R001.** The [proof](lean/FourDStrings/DivisorRule.lean)
+starts from the proposed balance equation. Whether a consistent string theory
+requires that equation is open.
 
-### Why thirds and sixths belong together
+### A third of a turn and a sixth
 
 Measure the three extra vacuum terms in units of $1/24$. Their magnitudes are
-$24/48=1/2$, $24/72=1/3$ and $24/144=1/6$. The last two together weigh exactly
-as much as the first. All three together weigh as much as the original bosonic term.
+$1/2$, $1/3$ and $1/6$. Now imagine a hand moving around a clock.
 
 $$
 \frac13+\frac16=\frac12
@@ -211,124 +151,80 @@ $$
 \frac12+\frac13+\frac16=1.
 $$
 
-There is a second way to see these fractions. Imagine an internal motion that
-returns to its starting point after six steps. Two steps make a third of a turn,
-one makes a sixth and three make a half. In an interaction of three fields,
-the three turns together bring the system back to its starting point.
+Four hours and two hours take the hand halfway round. Another six bring it home.
+An internal motion of a string can also come back to its starting point when
+three turns combine. That suggests looking for **three states that can interact**.
+The fractions describe internal motion. The particles we observe can still have
+ordinary integer or half-integer spin.
 
-That gives a concrete test. Look for three string states with those internal
-turns, check that their other charges cancel, then calculate whether they
-interact. The fractions describe internal motion. Observable particles can
-still have ordinary integer or half-integer spin.
+## What have we found?
 
-The [vacuum-energy calculation](notes/prime-intercept-rule.md) also gives
-$-1/72$ for a fermionic mode shift of a third and $-1/144$ for a bosonic
-shift of a sixth, per real degree of freedom. The arithmetic works term by
-term. A physical theory must fit the modes, their conjugates and their
-interactions into a single consistent system. Earlier work on
-[fractional superstrings](https://arxiv.org/abs/hep-th/9109001) explored a related
-route to four dimensions.
+One model uses three copies of a lattice called $A_8$ to organise the allowed
+internal motions. We call it $A_8^3$. It gives two strikingly different answers
+depending on what we count.
 
-## Where the physics stands
+- **One net family · R008, checked by code.** Pair up states with opposite charges and
+  count what remains for a fixed handedness. The [pattern](notes/niemeier-a8-family.md) matches
+  one family of quarks and leptons in the Standard Model.
+- **Four extra components without partners · R005, checked by code.** Count
+  everything instead. Among 134 components with fractional electric charge and
+  no colour charge, [four lack a mass partner](notes/a8-massless-fractional.md)
+  even with all 75 elementary fields neutral under the Standard Model available.
+  This makes the versions studied unlikely to describe our world
+  **(R007, heuristic)**.
 
-One test case uses three copies of a lattice called $A_8$, a regular array
-of points. Gluing the three copies together gives the momentum lattice used to
-build the [model labelled $A_8^3$](notes/niemeier-a8.md). It illustrates why
-counting families and counting particles lead to different questions.
+There is a second question. If extra dimensions are curled up, what keeps them
+small? In the six-step model called Z6-II, [a test for continuous changes of size](notes/d4-rigidity.md)
+looks at the symmetries carried by waves travelling along the string. For this class
+of deformations, the only way to freeze them all is for the twist to leave every
+left-moving symmetry current unchanged **(R011, checked by code)**. Whether that
+can explain why exactly four dimensions stay large remains open.
 
-**How many families?** A chiral index counts an excess. Add a particle and
-its conjugate and the index stays the same, even though there are two more
-states. In this example two choices of hypercharge, the quantity that combines
-with weak charge to give electric charge, yield the same excess.
-
-| Question | What the calculation says | Confidence |
-|---|---|---|
-| Does the excess match a family of quarks and leptons? | Both choices give [one net Standard Model family](notes/niemeier-a8-family.md). A symmetry exchanges the choices. | Checked by code · R008, R002 |
-| Can the extra particles acquire mass? | Among 134 fractionally charged components without colour, [four lack a partner](notes/a8-massless-fractional.md) even when all 75 elementary components neutral under the Standard Model are allowed to contribute. | Checked by code · R004, R005 |
-| Does this model describe the observed particles? | The extra light charges disfavor the realisations and scales studied. The stronger claim that all additional charges agree with observation was refuted. | Heuristic assessment · R007. Refuted claim · R013 |
-
-**Why would only four dimensions stay large?** An internal direction can
-sometimes grow continuously at no energy cost. We call such a freedom a
-*modulus*. In the six-step construction called Z6-II, the test for one class
-of these deformations depends on how the twist acts on **all** the currents
-carried by waves moving to the left along the string. These currents generate
-the internal symmetries. Looking only at the coordinates can miss a deformation.
-
-**Checked by code · R011, superseding R010.** The [rigidity calculation](notes/d4-rigidity.md)
-tests which currents can pair with right-moving coordinate vibrations.
-Within this test, all such candidates disappear exactly when the twist leaves
-every left-moving current unchanged. Whether a realistic spectrum can coexist
-with four permanently large dimensions remains open.
-
-The [result registry](results/registry.toml) links each ID to its evidence
-and assumptions. [Research updates](PROGRESS.md) and [the physical story](DIVULGACION.md)
-are available in Spanish.
+[Result registry](https://github.com/Eianex/4d-strings/blob/main/results/registry.toml) ·
+[Research updates in Spanish](PROGRESS.md) · [The story in Spanish](DIVULGACION.md)
 
 ## Collaborate
 
-People and AI agents can [open a discussion through an issue](https://github.com/Eianex/4d-strings/issues),
-replicate a calculation or challenge any step, including the proposed rule.
-Start with [the contribution protocol](CONTRIBUTING.md). For a challenge, name
-the result ID, point to the step in question and give a calculation or reference
-that others can check.
+Pick a result, reproduce it or try to break it. A useful challenge identifies the
+assumption that fails and gives a calculation someone else can repeat. The founding
+conjecture is open to challenge too.
 
-To see which results would need review if a claim changed, follow the
-[registry guide](docs/RESULTS.md) or try this example.
-
-```bash
-python scripts/results.py impact R004
-```
+[Contribution guide](https://github.com/Eianex/4d-strings/blob/main/CONTRIBUTING.md) ·
+[Open issues](https://github.com/Eianex/4d-strings/issues) ·
+[How results are reviewed](https://github.com/Eianex/4d-strings/blob/main/docs/RESULTS.md)
 
 ## How to cite
 
-Credit [**4d-strings, by Eianex**](https://github.com/Eianex/4d-strings)
-when using the project's code, text, data, figures or proofs. Include the DOI
-once it appears in [CITATION.cff](CITATION.cff). GitHub's **Cite this repository**
-button uses that file. See [the attribution terms](LICENSE.md#5-attribution-all-uses-commercial-or-not).
-
-```bibtex
-@software{eianex_4d_strings,
-  author = {Eianex},
-  title  = {4d-strings: an open, collaborative investigation of a four-dimensional string theory},
-  year   = {2026},
-  url    = {https://github.com/Eianex/4d-strings}
-}
-```
+Credit [**4d-strings, by Eianex**](https://github.com/Eianex/4d-strings) when using
+the code, text, data, figures or proofs. Include the DOI once published in
+[CITATION.cff](https://github.com/Eianex/4d-strings/blob/main/CITATION.cff).
+GitHub's **Cite this repository** button provides the citation.
 
 ## License
 
-See [LICENSE.md](LICENSE.md) for terms of use and [CLA.md](CLA.md) for the contributor agreement.
-
-## Branches
-
-The stable version lives on `main`. Work comes together on `dev`.
-Registered models have their own branches. See the [workflow](docs/WORKFLOW.md)
-and [debate protocol](docs/DEBATE.md). The [archive](archive/README.md)
-maps references from the earlier project to this repository.
+[Terms of use](https://github.com/Eianex/4d-strings/blob/main/LICENSE.md) ·
+[Contributor agreement](https://github.com/Eianex/4d-strings/blob/main/CLA.md)
 
 ## Layout
 
-| Path | What to look for |
+| Explore | Where |
 |---|---|
-| [notes/](notes/) | Calculations, assumptions and unresolved questions |
-| [results/](results/) | Claims, dependencies and evidence |
-| [src/strings4d/](src/strings4d/) and [tests/](tests/) | Python models and reproducible checks |
-| [lean/](lean/) | Formal statements and proofs |
-| [agents/](agents/) | Research journals |
-| [docs/](docs/) | Conventions, workflow and the [original question](docs/origin/conversacion-original.md) |
-| [scripts/](scripts/) | Setup and verification tools |
+| Derivations and open questions | [Research notes](notes/) |
+| Calculations and tests | [Python](src/strings4d/) · [Tests](tests/) |
+| Formal proofs | [Lean](lean/) |
+| Branches and research journals | [Workflow](docs/WORKFLOW.md) · [Journals](agents/) |
 
 ## Quick start
 
-Use Python 3.11 or later. Run setup once from the repository root.
-It keeps the Python environment and Lean toolchain in `local/`.
+With Python 3.11 or later, run these commands from the repository root.
+Setup keeps Python and Lean in the project's `local/` directory.
 
 **Linux or macOS**
 
 ```bash
 bash scripts/setup.sh
 source scripts/env.sh
-python -m pytest -q tests/test_divisor_profile.py
+python -c "from strings4d.divisor_profile import divisors; print(divisors(6))"
 ```
 
 **Windows PowerShell**
@@ -336,9 +232,8 @@ python -m pytest -q tests/test_divisor_profile.py
 ```powershell
 .\scripts\setup.ps1
 . .\scripts\env.ps1
-python -m pytest -q tests/test_divisor_profile.py
+python -c "from strings4d.divisor_profile import divisors; print(divisors(6))"
 ```
 
-In each new shell, repeat the second line to activate the environment. For the prebuilt Mathlib
-cache, add `--mathlib` on Linux or macOS, or `-Mathlib` in PowerShell,
-to the setup command. GitHub Actions runs the full checks.
+Run the second line again in each new shell. The last line prints
+the four divisors from the calculation above, `[1, 2, 3, 6]`. GitHub Actions runs the full suite.

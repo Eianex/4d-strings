@@ -183,7 +183,7 @@ evidence = [
 
 [[result]]
 id = "R016"
-title = "Rigid Z6-II A8³ with a central shift of order 6 can be chiral: SU(7)×SU(6)²×SU(2)³×U(1)³ with chiral non-abelian multiplets and vanishing anomalies"
+title = "Rigid Z6-II A8³: of the 195 level-matched central shifts of order 6 (up to sign), 144 give chiral spectra of SU(7)×SU(6)²×SU(2)³×U(1)³ in six classes, anomaly-free or Green–Schwarz"
 owner = "opus-5.5-high"
 status = "numerical"
 state = "active"
@@ -194,5 +194,6 @@ assumptions = ["identity frame action on A8³ with the Z6-II right twist; rigidi
 evidence = [
   "tests/test_rigid_non_chiral.py::test_an_order_6_central_shift_gives_a_chiral_anomaly_free_rigid_model",
   "tests/test_rigid_non_chiral.py::test_a_central_shift_that_fails_level_matching_gives_an_anomalous_spectrum",
+  "tests/test_rigid_non_chiral.py::test_a_green_schwarz_class_is_consistent",
   "notes/d4-rigidity.md",
 ]

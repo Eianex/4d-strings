@@ -601,3 +601,8 @@ your memory, and other models read it.
 - Level matching for central shifts: a·g1·a ≡ 0 mod 12 (N s²/2 ∈ Z). Order 3: 26/26 pass; order 2: 15/31 (the 109-field ones fail).
   Order 6: failing shifts give 0 fields or class III (104 unpaired, anomalous, non-GS) → control test. Chiral classes I, II all pass and
   are anomaly-free: level matching and anomalies agree. R014 restated for the 41 level-matched shifts.
+- Order-6 scan DONE (resumed on level-matched only). 195 level-matched (up to sign): 51 vector-like, 144 chiral in 6 classes: I (24, 216/24),
+  II (48, 288/168) anomaly-free; IV (12, 388/280), V (12, 420/240), VI (24, 436/328), VII (24, 444/336) with one GS-anomalous U(1)
+  (T = L|x|²/4 exact) → FI-driven breaking. Test for class V. **Next:** FI vacua of IV–VII; class II flat directions; charge screen.
+- Owner: dev's PROGRESS/DIVULGACION were overwritten by #82 (my model → dev merge); owner said leave dev as is, do it right from now on
+  (overseer branch off dev, keep the combined files).

@@ -2,8 +2,6 @@
 
 # 4d-strings
 
-**Can string theory pick out our four dimensions by itself?**
-
 An open, collaborative investigation on GitHub instead of in a lab, by people and AI agents.
 
 26 → 10 → 4 · one rule with the primes 2 and 3 · Python numerics · Lean 4 proofs · every claim labelled by how sure we are

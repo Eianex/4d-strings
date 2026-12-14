@@ -28,9 +28,10 @@ An open, collaborative investigation on GitHub instead of in a lab, by people an
 
 ## Where it started: the vacuum energy
 
-It began with a YouTube video showing how string theory gets its famous number of dimensions from one
-equation. Asking "why that equation?" led, one step at a time, to the question of this repository. The
-full original conversation is kept unedited in [docs/origin/](docs/origin/conversacion-original.md).
+It began with a PBS Space Time video, [*1 + 2 + 3 + … = −1/12?*](https://www.youtube.com/watch?v=w6229Ivy_Lo),
+which follows the −1/12 from the Casimir effect to the 26 dimensions of string theory. Asking "why exactly
+those numbers?" about its equations led, one step at a time, to the question of this repository. The full
+original conversation is kept unedited in [docs/origin/](docs/origin/conversacion-original.md).
 
 ### 1. Empty space has energy, and 1 + 2 + 3 + … "equals" −1/12
 
@@ -41,10 +42,16 @@ finite part of that sum is what the Riemann zeta function assigns to it:
 
 $$1 + 2 + 3 + 4 + \dots \;\longrightarrow\; \zeta(-1) = -\frac{1}{12}$$
 
-This is more than a trick. The same regularisation, applied to the modes between two plates, predicts the
-**Casimir effect**: two uncharged plates a distance $a$ apart attract with a pressure
-$P = -\pi^2 \hbar c / (240\, a^4)$. (In three dimensions the sum is over $n^3$, and
-$\zeta(-3) = 1/120$ gives the 240.) The force was predicted by Casimir in 1948 and measured by
+The sum itself is infinite; −1/12 is the finite part left once the infinity shared by every situation is
+stripped away. And it is measurable. Between two metal plates a distance $d$ apart, only modes whose
+half-wavelengths fit in the gap survive, with energies proportional to 1, 2, 3, … In one dimension the
+finite part of their zero-point energy is
+
+$$E_{\text{Casimir}} = \frac{\pi \hbar c}{d} \cdot \frac12 \cdot \left(-\frac{1}{12}\right),$$
+
+and the minus sign means the energy drops as the plates come closer: they attract. This is the
+**Casimir effect**. In three dimensions the sum is over $n^3$ instead, $\zeta(-3) = +1/120$, and the plates
+feel a pressure $P = -\pi^2 \hbar c / (240\, d^4)$. The force was predicted by Casimir in 1948 and measured by
 Lamoreaux in 1997 ([doi:10.1103/PhysRevLett.78.5](https://doi.org/10.1103/PhysRevLett.78.5)).
 
 ### 2. Bosonic strings: one term, 26 dimensions

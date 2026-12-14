@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: >-
+  If you use this work (its code, texts, data, figures or proofs), you must cite it (LICENSE.md, Attribution).
+  If its ideas, methods or results inform your work, please cite it too, as scientific practice requires.
+title: "4d-strings: an open, collaborative investigation of a four-dimensional string theory"
+type: software
+authors:
+  - alias: Eianex
+    website: "https://github.com/Eianex"
+repository-code: "https://github.com/Eianex/4d-strings"
+url: "https://github.com/Eianex/4d-strings"
+license-url: "https://github.com/Eianex/4d-strings/blob/main/LICENSE.md"
+keywords:
+  - string theory
+  - heterotic strings
+  - orbifolds
+  - four dimensions
+  - lattices
+  - Lean
+date-released: "2026-12-14"

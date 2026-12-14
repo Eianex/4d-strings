@@ -2,6 +2,15 @@
 
 **Estado.** Enumeración finita exacta, comprobada con código (`numerical`). El criterio de levantamiento estándar es un resultado de la literatura. La interpretación física está condicionada a la construcción heterótica de la rama. Convenciones de [la red pegada](leech-spacetime-plane.md).
 
+## Cómo leer el censo
+
+El primer cálculo seguía seis cargas. En las tablas históricas, «vectorial»
+y «quiral» se refieren a esas seis cargas del sector generador. La
+[corrección](#corrección-de-110-las-seis-cargas-fijas-no-detectan-toda-la-quiralidad)
+explica por qué ese diagnóstico cambia al resolver las cargas abelianas.
+La [familia neta y el vacío](niemeier-a8-family.md) usan todos los sectores.
+La clase que intercambia dos copias sigue un cálculo distinto.
+
 ## Qué se cuenta
 
 Escribimos A₈ como los vectores enteros de nueve entradas de suma cero con el producto escalar usual. Sus raíces son las diferencias de dos vectores coordenados. Tres copias tienen dimensión 24. La red de Niemeier N se obtiene añadiendo al retículo de raíces las clases generadas módulo 9 por (1,1,4), (1,4,1) y (4,1,1). Son 27 clases. La norma mínima en la clase de etiqueta a de una copia es a(9−a)/9. El código comprueba que las 26 clases no triviales tienen norma mínima par y al menos cuatro. El determinante de la extensión es 9³/27² = 1. Por tanto las únicas raíces son las de las tres copias. Datos del pegado: Conway y Sloane, *Sphere Packings, Lattices and Groups*, cap. 16, tabla 16.1.
@@ -76,7 +85,7 @@ El resto son U(1). El rango (14) supera al de la red fija ortogonal a F (6): los
 
 **Grupo gauge de los cosets quirales.** En el plano (18,18,18) de la primera clase, los 24 cosets quirales dan U(1)²² (12 cosets) o SU(2)₁³ × U(1)¹⁹ (12 cosets); los tres vectoriales conservan SU(3)₁² × SU(2)₁ × U(1)ⁿ. En todos los casos el rango es 22: con la fase reparada la acción izquierda es interna y no se pierde rango. En el primer caso quiral con SU(2)₁³, el SU(2) visible (raíz fija) deja los 12 estados quirales como singletes.
 
-## Marco de desplazamiento: los estados quirales no llevan color
+## Marco de desplazamiento del sector generador en dos ejemplos
 
 **Idea.** Si g lleva cada bloque de coordenadas en que F es constante a sí mismo, su acción sobre L es un elemento del grupo de Weyl de las raíces de L. Entonces σ_h ĝ es conjugado, dentro del grupo de las corrientes izquierdas, a una fase pura σ_V (V ∈ L ⊗ ℝ) por el giro derecho. En ese marco las 22 corrientes de Cartan son visibles: los estados del sector g tienen momentos p ∈ L* + V con p²/2 + N = 1, y las raíces no rotas son las de V·α entero. V se fija bloque a bloque por los autovalores de la matriz monomial de retorno, salvo un desplazamiento a lo largo de los indicadores de bloque y una clase central de Z₉ por componente; se eligen exigiendo que el carácter con g insertado coincida con el del marco original hasta q²: θ_L(V)/η²² = θ_I(h)/(η(2τ)η(3τ)η(6τ))². Código: [a8_shift_frame.py](../src/strings4d/a8_shift_frame.py).
 
@@ -90,7 +99,7 @@ El resto son U(1). El rango (14) supera al de la red fija ortogonal a F (6): los
 
 **Varios desplazamientos libres (clase 1⁵2² | 3,6 | 3,6).** `ShiftFrame` admite ahora varios desplazamientos a lo largo de los indicadores de bloque y `find_shift_vectors` agrupa los vectores de la red para barrer la rejilla. En el primer grupo de planos de esta clase hay dos desplazamientos libres y **la igualdad de caracteres hasta q² ya no basta**: de los 8 primeros candidatos de cada coset quiral, a lo sumo uno reproduce el recuento 72 = 24 × 3 y los demás dan 0 estados sin masa ([`a8_shift_charges.py`](../agents/astra/scripts/a8_shift_charges.py)). Donde un candidato reproduce el recuento y la dimensión gauge (30 = SU(2)₁⁴ × U(1)¹⁸), los 72 estados quirales forman 4 dobletes bajo cada uno de tres SU(2) y son singletes del cuarto (`numerical`, con la salvedad de que el candidato se selecciona por el recuento). Para el coset de tipo SU(2)₁³ ninguno de los 8 primeros candidatos sirve. Hace falta comparar el carácter hasta q³ o fijar V por otra vía.
 
-**Hueco de color.** En el primer coset quiral de cada uno de los dos grupos, los momentos del sector g en L* + V con peso SU(3) no nulo aparecen por primera vez en p² = 7/3 (108 vectores), por encima del valor sin masa p² = 2: el estado coloreado más ligero del sector g tiene L₀ = 1/6 por encima del nivel sin masa ([`a8_colour_gap.py`](../agents/astra/scripts/a8_colour_gap.py), `numerical`). Cualquier mecanismo que dé quarks quirales tiene que bajar ese escalón de 1/3 en p².
+**Hueco de color.** En el primer coset quiral de cada uno de los dos grupos, los momentos del sector g en L* + V con peso SU(3) no nulo aparecen por primera vez en p² = 7/3 (108 vectores), por encima del valor sin masa p² = 2: el primer momento coloreado hallado cuesta 1/6 de nivel izquierdo adicional ([`a8_colour_gap.py`](../agents/astra/scripts/a8_colour_gap.py), `numerical`). Cualquier mecanismo que dé quarks quirales tiene que bajar ese escalón de 1/3 en p².
 
 **Anomalías del caso con SU(3).** Para el coset quiral de la clase 1⁴2,3 | 1,2,6 | 3,6 (h con pares (1/6, 2/3, 1/2, 0, 2/3, 5/6) mod 1 sobre la base de I) la suma de todos los sectores por transformaciones modulares da multiplicidades enteras y el polinomio de anomalía U(1)⁶ cumple de nuevo exactamente la forma universal de Green–Schwarz con L ≠ 0 (`numerical`).
 
@@ -109,3 +118,202 @@ En ese primer coset, los 12 supervivientes de la muestra representan seis caract
 Para comparar dos vectores a y b, buscamos una permutación por bloques de b cuya diferencia con a sea de emparejamiento entero con L. En cada bloque las diferencias entre coordenadas son raíces, por lo que todas las coordenadas de esa diferencia deben tener el mismo residuo módulo uno. Probamos los residuos que puede tener la primera coordenada y emparejamos el multiconjunto completo de residuos del bloque. Dos emparejamientos para un mismo residuo difieren por enteros de suma cero en el bloque, es decir, por una suma de raíces que ya pertenece a L*. Basta por tanto un emparejamiento por residuo. Para cada combinación de bloques, la prueba final usa la base de L entera e incluye las condiciones de pegado internas a L. **Comprobado con código** con aritmética racional. El barrido histórico y la comprobación de sus 40 primeros candidatos se reproducen con `a8_sf2.py 0 0 0 0`; los controles con color usan los argumentos `1 4 0 0` y `3 4 0 0`.
 
 En los tres primeros cosets, los ocho primeros candidatos seleccionados por las fases y el carácter dan 72 momentos cada uno. Se amplió el recuento al primer candidato seleccionado de cada uno de los ocho cosets quirales del plano representante (comando `a8_shift_charges.py 0 0 8 1`). En los ocho se calcularon los pesos conjuntos bajo todos sus factores SU(2). Sumando sobre cargas abelianas hay 48 singletes y cuatro dobletes de cada uno de tres factores. Cada doblete sólo está cargado bajo uno de ellos. El recuento da 48 + 3 × 4 × 2 = 72. En los cuatro cosets con un cuarto SU(2), este actúa trivialmente sobre estos estados. **Comprobado con código** mediante diferencias de multiplicidades de pesos, con una prueba de regresión de los pesos conjuntos del primer coset. Sigue abierta la identificación física de los factores y de las cargas abelianas.
+
+## Del ciclo a la fase y al umbral de color (#111, 13 de diciembre)
+
+**Argumento físico (heuristic).** Para las permutaciones internas positivas, se puede
+evitar el ajuste del carácter. Sea c la longitud de un ciclo. En sus c coordenadas,
+el representante de la permutación con un signo (−1) elevado a c−1 en el cierre tiene
+determinante uno. Sus autovalores son las raíces de orden c de ese signo. Sus ángulos
+en vueltas, de suma cero, son
+
+$$a_j=(2j+1-c)/(2c),\qquad j=0,\ldots,c-1.$$
+
+Por ejemplo, una transposición da −1/4 y 1/4. Las diferencias de coordenadas del
+ciclo son raíces ortogonales al plano. Usamos sus corrientes de modo cero para
+realizar el grupo especial unitario del ciclo y diagonalizar el representante.
+El desplazamiento h es constante en cada ciclo y conmuta con ese cambio de base.
+Así se obtiene V sumando los ángulos a h en coordenadas ortonormales.
+
+¿Por qué el levantamiento estándar? Separar primero el giro derecho, con identidad
+a la izquierda y levantamiento estándar. Es integral porque la permutación izquierda
+es producto de reflexiones en raíces izquierdas. Podemos tomar el levantamiento
+derecho trivial sobre las raíces izquierdas, por lo que conmuta con las corrientes.
+En un momento fijo por la acción conjunta, las coordenadas del ciclo son iguales.
+Todas esas raíces tienen producto cero con el momento y sus modos cero aniquilan
+el estado base. Por ello el producto de los representantes y el giro derecho
+tiene fase uno sobre la red fija. Dos levantamientos con esta propiedad difieren
+por un carácter trivial en el núcleo de 1−g, donde g es la acción conjunta.
+Ese carácter factoriza por la imagen de 1−g y se extiende a la red completa
+(en una base de Smith basta extraer raíces de fases). Conjugar por la extensión
+elimina la diferencia. Esto identifica una clase de conjugación, sin fijar una
+base de cociclos para los vértices. Se presupone la realización por corrientes.
+
+**Cota analítica.** En el sector generador, sea p un momento en V más la red dual
+izquierda. Dentro de cada ciclo sus c entradas tienen residuos distintos espaciados
+en pasos de 1/c, porque el dual empareja integralmente con las diferencias de
+coordenadas. Ordenadas, las entradas con índices i y j están separadas al menos
+por |i−j|/c. La suma de cuadrados respecto a la media es la suma de las diferencias
+al cuadrado sobre pares no ordenados dividida por c. Por tanto la suma de cuadrados
+sin centrar es al menos la del caso equiespaciado centrado, o sea la suma de los
+cuadrados de los ángulos anteriores. Para c igual a 2, 3 y 6 da 1/8, 2/9 y 35/72.
+
+Supongamos que entre las tres coordenadas de color hay una de un ciclo unitario
+y otra de longitud uno o dos. Como las raíces de color tienen fase entera,
+intercambiar cualquiera de las tres coordenadas cambia p por un múltiplo entero
+de una raíz, preservando la clase y la norma. Si hay peso no nulo, podemos colocar
+dos entradas distintas x e y en los dos ciclos cortos. Su diferencia entera
+tiene módulo al menos uno. Como el cuadrado de su suma es no negativo,
+sus cuadrados suman al menos 1/2. Quedan intactos dos ciclos de seis, dos de
+tres y al menos uno de dos. Incluso descartando las demás coordenadas,
+
+$$p^2\ge 1/2+2(35/72)+2(2/9)+1/8=49/24>2.$$
+
+**Formal, alcance parcial.** En [CycleColour](../lean/FourDStrings/CycleColour.lean),
+`FourDStrings.CycleColour.gap` formaliza la última desigualdad dadas la separación
+y la cota del resto, y `next_shell` el redondeo a 7/3 si tres veces la norma es
+entera. El lema auxiliar `extend` permite actualizar la varianza al añadir una
+entrada. El argumento de residuos y la identificación física son externos a Lean.
+
+**Numerical, aritmética racional.** [test_cycle_colour_gap](../tests/test_niemeier_a8_model.py)
+fija un ejemplo de cada clase, con ciclos de color (1,2,6) y (1,1,6).
+Comprueba la sexta potencia con el signo del giro derecho en los 28 generadores
+pegados y las seis cargas orientadas de los 72 momentos de norma dos, contando
+multiplicidades. El signo opuesto invierte ese multiconjunto y falla.
+Para una base B por filas del dual y matriz de Gram G, la función
+3 veces la norma cuadrada de V + nB, con n una fila entera, es entera porque
+lo son su constante, sus primeras diferencias en cero y las segundas diferencias
+6G. El enumerador de vectores cortos usa cotas flotantes y verifica las normas
+exactamente. Encuentra 108 momentos con peso de color no nulo en 7/3 por ejemplo.
+Basta un testigo para saturar la cota. Se trata de momentos izquierdos, sin
+afirmar la existencia de partículas masivas proyectadas. No se aplica la cota
+a un color repartido únicamente entre ciclos largos.
+
+## Corrección de #110. Las seis cargas fijas no detectan toda la quiralidad
+
+**Alcance.** En el censo anterior, «vectorial» significaba simetría de los pesos
+bajo inversión de las seis cargas fijas originales. Retiramos la extrapolación
+de ese criterio al grupo completo. Consideramos solo el sector generador, con
+la identificación por corrientes de la sección anterior. El índice de todos los
+sectores, la forma global del grupo y sus anomalías completas siguen abiertos.
+
+**Argumento físico y aritmético.** Sea L la red izquierda y V el desplazamiento
+orientado. Las raíces sin romper son diferencias de coordenadas del mismo bloque
+del plano con igual entrada de V módulo uno. Agrupamos esos índices en clases.
+Las direcciones abelianas son precisamente los vectores del espacio de L constantes
+en cada clase. Para darles una normalización común tomamos el núcleo entero
+saturado de los emparejamientos de una base de L con esas diferencias.
+[abelian_basis](../src/strings4d/a8_shift_frame.py) devuelve una base por filas
+en las mismas 27 coordenadas para todos los modelos. Las bases pueden cambiar
+al cambiar el grupo. La carga de p en una fila es su producto escalar con ella.
+
+En cada ciclo de seis hay seis fases distintas. Quedan solo tres coordenadas
+más en esa copia de nueve y cada una puede repetir a lo sumo una fase. Al menos
+tres posiciones del ciclo quedan aisladas. Entre ellas hay dos cuya distancia d
+en pasos del ciclo no es múltiplo de tres. En efecto, las posiciones con el mismo
+resto al dividir por tres son a lo sumo dos. La diferencia de los vectores unidad
+de esas posiciones pertenece a L, pues el plano es constante sobre el ciclo.
+Es ortogonal a todas las raíces sin romper. Su corriente de Cartan es abeliana
+aunque la corriente de raíz correspondiente esté rota.
+
+Para cualquier momento p en V más el dual de L, la carga Q bajo esa corriente
+satisface 6Q = 6m + d para algún entero m. Dos cargas opuestas exigirían que
+dos veces d fuese divisible por seis. Esto contradice la elección. Así, **cada
+sector generador no vacío de estas clases internas carece de pares opuestos**
+al resolver las cargas abelianas. La clase de intercambio queda fuera.
+**Formal** solo para los dos pasos enteros, `FourDStrings.CycleColour.isolated_pair`
+y `FourDStrings.CycleColour.unpaired` en [Lean](../lean/FourDStrings/CycleColour.lean).
+
+**Numerical.** [test_hidden_abelian_chirality_without_three_plus_six](../tests/test_niemeier_a8_model.py)
+verifica el periodo, las congruencias de nivel y el contraejemplo sin retorno 3+6.
+Sus 32 pesos originales forman pares. Tras incluir la multiplicidad dos, los 64
+momentos tienen todos la diferencia de coordenadas 4 menos 3 (índices desde cero)
+igual a 1/6 módulo uno. Hay 18 corrientes abelianas. Las tres coordenadas de
+color 9, 12 y 16 son iguales en cada momento.
+
+**Censo y controles.** Preparar los planos con
+`python agents/astra/scripts/a8_planegroups.py` en el entorno del proyecto
+(con `local/scratch` creado). Después ejecutar los dos programas siguientes.
+La entrada es la caché recién generada. Se toma el primer plano de cada grupo
+y un desplazamiento por clase módulo el dual fijo. Normas y cargas racionales,
+con búsqueda de vectores cortos mediante cotas flotantes.
+
+- [a8_oriented_census.py](../agents/astra/scripts/a8_oriented_census.py).
+  Las seis cargas originales con sus multiplicidades se reproducen en los
+  313 casos. En 240 hay asimetría visible y 72 momentos. En los otros 73
+  hay 30 casos con 48 momentos y 43 con 64. La corriente aislada explica por
+  qué se predice asimetría abeliana en los 313. En la ejecución ampliada los 313 casos pierden la simetría por inversión
+  tanto en las cargas abelianas como en las 22 componentes independientes.
+- [a8_cycle_powers.py](../agents/astra/scripts/a8_cycle_powers.py).
+  En la potencia k de un ciclo de longitud c, sea d el máximo común divisor
+  de c y k. Hay d subciclos de longitud c/d. Su determinante tiene exponente
+  de signo c/d − 1 + (c−1)k/d por la permutación y los k/d pasos por el cierre.
+  Cuando es impar, d es par. En un momento fijo por la potencia, las entradas
+  de cada subciclo coinciden. El factor de determinante uno de cada subciclo
+  actúa trivialmente por los modos cero. Emparejando los signos negativos
+  quedan fases de media vuelta opuestas, una por subciclo del par. Por eso
+  basta restar una entrada de referencia a cada representante y sumar las
+  diferencias enteras módulo dos. Al incluir el signo del giro derecho se
+  reproduce el cociclo de la acción conjunta en 2800 generadores fijos de
+  las seis potencias. El signo izquierdo es negativo 115 veces en la segunda
+  y 130 en la sexta, cifras dependientes de la base. La reparación h añade
+  la misma fase en ambos cálculos.
+
+**Color.** De los 313 casos, 57 tienen al menos un factor simple de tres colores.
+Los perfiles de sus coordenadas satisfacen la cota anterior salvo (1,3,3).
+En esta excepción situamos una diferencia entera no nula en el ciclo unitario
+y una terna. Las dos entradas elegidas cuestan al menos 1/2 y las otras dos
+de esa terna, separadas al menos 1/3, cuestan al menos 1/18. Quedan dos ciclos
+de seis, dos pares y otra terna. El mínimo suma exactamente
+1/2 + 1/18 + 2(35/72) + 2(1/8) + 2/9 = 2. La igualdad exigiría que las entradas
+elegidas fueran opuestas de módulo 1/2 y la segunda terna fuera la centrada
+(−1/3, 0, 1/3). Ninguna de sus entradas coincide módulo uno con 1/2, condición
+necesaria para la tercera coordenada de color. También aquí se excluye el
+peso no nulo al nivel sin masa. Argumento analítico bajo las mismas hipótesis.
+
+### Índice de todos los sectores en el contraejemplo
+
+**Numerical.** La misma prueba usa las transformaciones modulares de
+[z6ii_anomaly](../src/strings4d/z6ii_anomaly.py) y el factor izquierdo de rango
+22 de [niemeier_e6_shift](../src/strings4d/niemeier_e6_shift.py), aquí con la red
+L del ejemplo y la fase V. Se verifica que seis veces V pertenece a L.
+El sector inverso del generador reproduce, con signos de helicidad y cargas
+invertidos, cada momento del recuento directo. Para el sector sin giro contamos
+ambos signos de todas las raíces compatibles con el plano y las polarizaciones
+de Ramond cuya fase compensa la de la raíz. Los estados de carga cero no afectan
+a estas trazas. Usamos el convenio de [la nota de anomalías](z6ii-full-anomaly.md)
+para contar una sola vez cada pareja CPT.
+
+Se proyecta el índice de helicidad sobre la corriente que resta la entrada 3
+de la 4. Al restar el número de estados de helicidad positiva con carga opuesta,
+el exceso a carga 1/6 es 54 y a carga −5/6 es 10. Las clases fraccionarias de las
+demás potencias no alteran esos dos excesos. Son diferencias de multiplicidades,
+no un recuento de familias.
+
+Para una dirección de Cartan x definimos L(x) y T(x) como las trazas de carga
+y de carga al cubo, respectivamente, y G como la matriz de productos escalares
+de la base reducida. En la dirección testigo la traza lineal es 4. Se comprueba
+en las 22 direcciones y todas sus mezclas que
+
+$$4T(x)=L(x)\,x^t G x.$$
+
+Los coeficientes modulares se calculan en doble precisión y exigimos un error
+absoluto inferior a 10⁻⁷ al redondear el doble del índice a enteros. Tras
+multiplicar las cargas por seis, la comparación de tensores es entera con cota
+de desbordamiento. La identidad es la forma universal de Green–Schwarz. Queda
+abierta la cancelación del término de Fayet–Iliopoulos en un vacío concreto.
+
+**Materia coloreada en el índice total (numerical, misma prueba).** Para cada
+peso completo se resta el índice de su opuesto antes de ocultar las 18 cargas
+abelianas. Se conserva solo la parte positiva. Orientamos las raíces de color
+por las diferencias 9−12 y 12−16 y los dos factores de dos componentes por
+13−17 y 14−15, en ese orden. Las etiquetas indican las dimensiones de color
+y de ambos factores, con barra para el color conjugado. El resultado coloreado es
+
+$$(3,1,2)+(3,1,1)+(\bar 3,2,1)+(\bar 3,1,1).$$
+
+En efecto, cada uno de los tres pesos de color tiene etiquetas débiles
+(0,−1), (0,0), (0,1), y los conjugados tienen (−1,0), (0,0), (1,0).
+Son 18 pesos con exceso positivo. No aparecen en el sector generador.
+El conjunto admite una lectura de tipo izquierda-derecha como hipótesis.
+La carga que distinguió los 64 momentos no ha sido identificada con hipercarga.

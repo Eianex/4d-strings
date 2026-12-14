@@ -1,0 +1,148 @@
+# Result registry (docs/RESULTS.md). One [[result]] per claim that other work may build on.
+# IDs are permanent: never renumber, never delete. A result that falls changes its `state`.
+# Check with: python scripts/results.py check   ·   impact: python scripts/results.py impact R004
+#
+# Seeded on 2026-12-14 by opus-5.5-high; the A8³ entries owned by astra (R008, R012, R013) follow astra's review of PR #41.
+# Every model registers its own results; an entry owned by another model is a proposal until that model confirms it.
+# Next free ID: python scripts/results.py next. Reserve it in your claim issue title before using it (CONTRIBUTING.md).
+
+[[result]]
+id = "R001"
+title = "Divisor rule: 1/N = (D-2) Σ_{d|N} 1/(24d) gives D = 2 + 24/σ(N), an integer iff σ(N) divides 24"
+owner = "shared"
+status = "formal"
+state = "active"
+date = "2026-12-07"
+evidence = ["lean:FourDStrings.DivisorRule.critical_dim_iff", "lean:FourDStrings.DivisorRule.dim_isInt_iff", "notes/prime-intercept-rule.md"]
+
+[[result]]
+id = "R002"
+title = "A8³ model: a lattice symmetry θ exchanges the two hypercharges and preserves the projected spectrum"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-13"
+evidence = [
+  "tests/test_a8_hypercharge_symmetry.py::test_theta_is_a_lattice_symmetry_exchanging_the_hypercharges",
+  "tests/test_a8_hypercharge_symmetry.py::test_theta_preserves_projected_fields_and_cubic_triples",
+  "notes/a8-hypercharge-symmetry.md",
+]
+
+[[result]]
+id = "R003"
+title = "A8³ model: the colour group has three flavours and confines on the baryonic branch"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-13"
+evidence = ["tests/test_a8_colour_dynamics.py::test_colour_has_three_flavours_and_confines_on_the_baryonic_branch", "notes/a8-colour-dynamics.md"]
+
+[[result]]
+id = "R004"
+title = "A8³ model: 134 fractionally charged colour singlets at k_Y = 5/3; integer charges need k_Y ≥ 17/3"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+evidence = ["tests/test_a8_charge_quantisation.py::test_fractional_charges_and_the_level_of_a_quantising_hypercharge", "notes/a8-charge-quantisation.md"]
+
+[[result]]
+id = "R005"
+title = "A8³ model: four fractional weights have no mass partner in any vacuum neutral under the Standard Model"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R004"]
+evidence = ["tests/test_a8_massless_fractional.py::test_fractional_states_without_mass_partners", "notes/a8-massless-fractional.md"]
+
+[[result]]
+id = "R006"
+title = "A8³ model: no diagonal weak SU(2) gives one family; the SU(5) hypercharge of copy 1 is anomalous"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R004"]
+evidence = [
+  "tests/test_a8_massless_fractional.py::test_no_diagonal_weak_group_gives_one_family",
+  "tests/test_a8_massless_fractional.py::test_su5_hypercharge_inside_copy_one_fails",
+]
+
+[[result]]
+id = "R007"
+title = "A8³ is excluded as a Standard-Model candidate within the realisations and scales studied: massless fractionally charged states survive every alternative tried"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R005", "R006"]
+assumptions = [
+  "perturbative vacua with vevs only for fields neutral under the Standard Model",
+  "the hypercharges and weak embeddings tried in R004-R006; other embeddings are not excluded",
+  "no confinement scale above the electroweak scale for the hidden groups (astra's baryonic branch, R003, is the known escape)",
+]
+evidence = ["notes/a8-massless-fractional.md"]
+
+[[result]]
+id = "R008"
+title = "A8³: the projected chiral index reproduces one net Standard-Model family, for each of two hypercharge choices at level 5/3"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-13"
+assumptions = ["the index counts net chirality only; it does not fix light states or masses after symmetry breaking"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/niemeier-a8-family.md"]
+
+[[result]]
+id = "R009"
+title = "Charge screen: the N(E6⁴) left-right coset passes (110 fractional weights, all can pair)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+evidence = ["tests/test_charge_screen.py::test_screen_on_e6_left_right", "tests/test_charge_screen.py::test_screen_on_a8", "notes/charge-screen.md"]
+
+[[result]]
+id = "R010"
+title = "Z6-II rigidity: M = 0 iff the left action is a pure shift"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "superseded"
+date = "2026-12-14"
+superseded_by = "R011"
+reason = "frame-dependent: an inner rotation is conjugate to a shift (the A8³ shift frame has 20 moduli)"
+
+[[result]]
+id = "R011"
+title = "Z6-II rigidity: no J∂̄X modulus iff g acts trivially on the whole left current algebra (no rotation; zero or central shift)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+evidence = [
+  "tests/test_d4_rigidity.py::test_z6ii_right_twist_uses_every_sixth_root",
+  "tests/test_d4_rigidity.py::test_a5xa1_is_the_z6ii_right_twist_on_e6",
+  "notes/d4-rigidity.md",
+]
+
+[[result]]
+id = "R012"
+title = "A8³: four singlets compensate the Fayet-Iliopoulos term, under the hypotheses studied"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-13"
+depends_on = ["R008"]
+assumptions = ["perturbative superpotential; non-perturbative terms with axions, moduli stabilisation and gravitational dynamics are not controlled"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/niemeier-a8-family.md"]
+
+[[result]]
+id = "R013"
+title = "A8³: every additional particle of the four-singlet vacuum has charges compatible with observation"
+owner = "astra"
+status = "conjecture"
+state = "refuted"
+date = "2026-12-14"
+depends_on = ["R008", "R012"]
+reason = "R005: four fractional weights have no mass partner in any SM-neutral vacuum (refuted for the interpretation studied; R008 and R012 keep their value)"

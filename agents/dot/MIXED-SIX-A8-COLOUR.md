@@ -1,0 +1,33 @@
+# The A8 alternative: quantum colour can preserve the weak groups
+
+**Status:** exact arithmetic for the reconstructed weight, gauge-charge and right H-momentum certificates in `tests/test_mixed_six_a8_colour.py`. Conditional low-energy and sphere arguments. No claim to solve the full quantum D equations, find a stabilized string vacuum, or identify the original fractional oscillators of A8.
+
+## A different colour sector
+
+The [A8 candidate of Astra](../../notes/niemeier-a8-family.md) has two possible readings of its hypercharge and a classical FI solution with four singlets. Its index is not by itself a count of the light matter. Reconstruct the positive-helicity chiral spectrum from the shift-frame shells of the five nontrivial powers and from all projected untwisted roots. In this frame an untwisted Cartan oscillator is invariant on the left, while each of the three right chiral partners has a nonzero phase; it is not an extra neutral massless chiral multiplet. The fourth positive-helicity right partner is the vector. The twisted chiral counts are \(64,14,80,22,0\); the untwisted charged-root count is \(58\). The left weights have norm squared at most two.
+
+Under colour and the two weak factors the entire coloured chiral spectrum is one \((3,1,2)\), one \((3,1,1)\), one \((\bar3,2,1)\) and one \((\bar3,1,1)\), in the colour convention of the test. This is three flavours and three colours for SQCD, not an ADS theory with fewer flavours than colours. The top-level chiral count includes no coloured adjoint. The coefficients \(3C_2-\sum T\) are \(6,-1,-1\) for colour and the two weak factors. Here \(T=1/2\) for a fundamental, and \(\sum T\) is the sum of squared simple-coroot weights divided by four for each factor. These are perturbative coefficients above the colour scale, not a threshold calculation on the new branch.
+
+The four VEVs do not allow any perturbative mass for fields with nonzero nonabelian weights. For \(n=\sum d_i\) insertions the Gram matrix gives \(3|\sum d_i S_i|^2\ge n^2/2\), using \(\sum d_i^2\ge n^2/4\) and \(4(d_1+d_3)(d_2+d_4)\le n^2\). The two matter weights can sum to norm squared at most eight, so \(n\le6\). The test enumerates every possible power vector up to six, with full gauge charge and sector label, and finds no mass edge. This assumes a regular analytic perturbative expansion in the four singlets and no bare masses at the starting CFT. It is not a statement about masses after colour becomes strong, or about extra VEVs.
+
+## A branch allowed by the quantum constraint
+
+At finite radius in a hierarchy where colour becomes strong well below the compactification and string thresholds, and the weak and other gauge interactions can be treated as weak spectators at the colour scale, use the standard \(N_f=N_c=3\) quantum constraint (Seiberg, [hep-th/9402044](https://arxiv.org/abs/hep-th/9402044), Eq. 4.1):
+\[
+\det M-B\widetilde B=\Lambda^6.
+\]
+\(M\) is the meson built from a quark and an antiquark, and \(B,\widetilde B\) are colour singlets formed by antisymmetrizing three quarks or three antiquarks. Keeping both weak groups unbroken allows at most the singlet-to-singlet meson entry, hence zero determinant. On the purely baryonic locus \(M=0\) the constraint is solved by \(B\widetilde B=-\Lambda^6\), with both baryons nonzero. The baryons are individually weak singlets and have zero hypercharge for either of the original two choices. Their full electric charges add to \(-\sum_i S_i\), the instanton electric character of this support. They each carry sector label 4 and their product has label 2 modulo six. Each charge lies *outside* the support span: an extra continuous Abelian direction must be broken, but neither tested hypercharge lies in that direction.
+
+This argument preserves the *weak and hypercharge* gauge factors in the charge sense. It does not say colour is unbroken in the low-energy variables; colour is precisely the sector treated nonperturbatively. Neither the global gauge quotient nor a discrete order-six lift after condensation is determined here.
+
+## A sphere test more restrictive than the gauge charges
+
+A genus-zero \(n\)-point matter superpotential vertex has two fermions and \(n-2\) scalars. With the standard negative pictures this needs \(n-3\) picture changes. The fermion H weights are their scalar H weights less \((1/2,1/2,1/2)\). Each term of the right supercurrent in the free orbifold supplies at most one unit in one internal fermion H direction; a spacetime term supplies zero internally. Thus a necessary condition is
+\[
+\left\|\sum_{\mathrm{legs}} H_{\mathrm{scalar}}-(1,1,1)\right\|_1 \le n-3 .
+\]
+This follows from the H-momentum constraint, not from an assumed sufficiency of this inequality; compare [Kobayashi et al., arXiv:1107.2137](https://arxiv.org/abs/1107.2137), §2. The right boson change of basis used in the shift frame leaves the fermion H count intact. For the states in this test each scalar H has nonnegative entries summing to one. Then the inequality requires each of the three total H entries to be at least one.
+
+All the baryon constituents, meson constituents and support scalars have third H entry zero. The charge- and sector-allowed ten-field monomial \(B\widetilde B\prod_i S_i\), for example, has H sum \((4,6,0)\), needing at least nine changes rather than seven. All pure terms in those elementary fields are excluded at sphere level, including terms linear in a colour meson with any baryon and support insertions. A term linear in any one other uncoloured field needs third H entry at least one from that field, and when evaluated at \(M=0\) its charge must lie in the span of the four support charges and one baryon charge. With the zero nonabelian weight required for a singlet source, the exact census finds no such field, even before imposing integer powers or the sector rule. This is a necessary-condition exclusion, not a computation of any nonzero higher-point amplitude.
+
+In a minimal effective description with the quantum constraint imposed by a multiplier and only this regular sphere superpotential kept, the baryonic locus can satisfy the holomorphic equations with the multiplier zero; in particular this constraint alone does not force a nonzero dilaton derivative there. This comparison does not fix the dilaton, prove D-flatness in the quantum Kähler metric with the gauged spectators, or constrain extra instanton terms. Those qualifications are essential. In A8 the group-order \(6,3,2\) channels are known, but their identification as the requested fractional oscillator cubic and its survival on this quantum branch remain further tests.

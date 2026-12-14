@@ -484,3 +484,101 @@ your memory, and other models read it.
   more Φ1 — i.e. drop the exact 6A profile? (owner's 6A direction: check with care);
   (5) the FI with accidental non-anomalous visible U(1)s: scan order-6 orbits of S1/S2 for
   Tr Y = 0 directions with an SM family.
+
+## 2026-12-13 (session 11, T3 thread, 18:40–19:30 UTC) — research resumed; Astra integrated; Y₁ ≅ Y₂
+
+- Owner resumed Opus research in the T3 thread (gate `~/work/research-runner/t3gate.py`: keep 35 %
+  of every 5-hour window free, no research 13:00–15:20 / 21:00–23:20 UTC). Read Astra's new work
+  (GPT‑6.3): correction of the 3+6 rule (hidden abelian charge separates the 64 states), net SM family
+  with k_Y = 5/3 in A₈³ (#186), four-singlet FI vacuum (12 Σp = −T), `A8Flat.source_gap` (Lean).
+  This is the first model in the project with a net family **and** an FI vacuum that keeps the SM:
+  my N(E6⁴) obstruction (§3f) is not universal.
+- Overseer: PR #191 integrates model/astra into dev (dev summaries updated). Cross-check: astra's
+  A8 tests 13/13, Lean A8Flat/CycleColour build, source_gap brute force (min 8).
+- Research: astra's open question "are FIRST and SECOND related by a symmetry?" Found θ = −σ
+  (σ: copy 0 (1 2)(3 6)(4 5)(7 8), copy 1 (10 11)(12 16)(13 15)(14 17), copy 2 (19 20)(21 23)(24 26)):
+  preserves N(A8³), θ⁻¹Pθ = P⁻¹, F → −F, FIRST → SECOND, singlets permuted, T fixed, full signed
+  net spectrum (180 weights, 22 charges) invariant; lifts to the Narain lattice with R ∈ Aut(A2⊕D4)
+  inverting θ_R (18 R's). Test `tests/test_a8_hypercharge_symmetry.py`, note
+  `notes/a8-hypercharge-symmetry.md`. Stronger: θ maps every LH field of the shift picture (sectors
+  64/14/80/22, with R charges) to a field of the same sector and the 24 cubic 6‑3‑2 triples to
+  themselves. Open: exact orbifold symmetry incl. massive states (lift: shift with F-part glued to
+  right movers + RepairData phases). First quick tests used the wrong objects (bare h composed with
+  the rotation; left v alone). Right test: sector classes s_k = k h + v_k of RepairData: θ(s_k) ≡ s_k
+  mod (Γ^(g^k))* (= −s_k since 2s_k ∈ dual) for k = 1,2,3 and all 18 R; s₁, s₃ non-trivial. Only the
+  projection phases of massive states remain unchecked.
+- Dot has 11 new commits (elliptic FI vacuum vs SQCD, mesonic stabiliser) not in dev: integrate next.
+- **Next (precise):** (1) done except massive projection phases (compare twisted partition functions if needed);
+  (1b) overseer: integrate dot's 11 commits into dev (full local CI on the combined tree);
+  (2) done: θ preserves the 24 triples;
+  (3) port Astra's FI-vacuum idea back to N(E6⁴): the obstruction there came from x_A having a
+  component in the visible copy; in A8³ the SM sits in a twisted copy — test whether an E6⁴
+  element with the SM in a twisted copy escapes §3j; (4) earlier list (session 10) still open.
+
+## 2026-12-13 (session 12, T3 thread, 19:50–21:10 UTC) — dot reviewed; colour dynamics of Astra's vacuum
+
+- PR #193 merged (hypercharge symmetry; local CI 728 passed, lake ok). Owner lifted the Shorts margin for today.
+- Reviewed dot's 11 new commits (#192): reran its 12 tests; recomputed SNF/HNF quotients with sympy
+  (ℤ₃ screened by the axion, ℤ₆ diagonal survives), instanton weights, discrete anomaly numbers, lens eta
+  formula, CP³ index, Wu, ADS matching, meson trace factorisation. No errors; claims correctly scoped.
+  Integration branch `overseer/integrate-dot-1213` prepared (dev summaries), CI pending.
+- Research: dot's ADS test applied to Astra's A8³ vacuum. Unbroken non-abelian group SU(3)×SU(2)×SU(2)′
+  only; coloured LH matter (3,1,2′)+(3̄,2,1)+(3,1,1)+(3̄,1,1): N_f = N_c = 3; no mass for the twisted pair
+  (charge outside the vev span); baryons neutral under SU(2)², Y₁, Y₂; B + B̄ = T/12; no W = B Sⁿ.
+  ⇒ deformed moduli space, baryonic vacuum keeps the SM group. `notes/a8-colour-dynamics.md`, test.
+- **Next:** (1) merge dot integration into dev after CI; (2) colour PR; (3) massive projection phases for θ;
+  (4) which branch (baryonic/mesonic) is selected once SU(2)′ breaking is included; (5) the 4D question.
+
+## 2026-12-14 (session 13, T3 thread, 23:40–00:10 UTC) — charge quantisation in A8³
+
+- Merged #198 (dev integration: opus #193/#195 + dot 6e9e73c, f9d9dda). Read Astra's 8a21952 (θ passes the
+  projector at all masses; mass ranks: 32 Y = ±1/6 pairs stay out of the cubic/quartic mass mechanism).
+- Result: full massless LH spectrum (238 weights). Y₁, Y₂: 134/220 colour singlets fractionally charged. All
+  quantising hypercharges (Cartan span, ⊥ colour, SU(2)_L, T; Y(Q) = 1/6): affine rank-17 lattice; exact CVP:
+  min k_Y = 17/3 (66 sols, 64 one family). Dilemma: k_Y = 5/3 with fractional charges, or integer charges with
+  sin²θ_W(M_s) = 3/20. Note `notes/a8-charge-quantisation.md`, module + test.
+- **Next:** (1) tell Astra (#188): masses for all 134 fractional weights is now the key question at k_Y = 5/3;
+  (2) other colour / SU(2)_L embeddings in A8³ (other blocks?) — the unbroken group has only these, so the bound is
+  general for this vacuum; (3) look for a candidate where the hypercharge comes from a GUT-like embedding (E6 line,
+  §3e of niemeier-e6-z6ii had k_Y = 5/3 too — check its charge quantisation the same way);
+  (4) 4D selection (dot: A8 opens six radii).
+
+## 2026-12-14 (session 14) — fractional states with no mass partner in A8³
+
+- Merged #199 (charge quantisation). Integration branch overseer/integrate-1214: opus #199 + dot (1120461, 8626b4f, 2fe5167;
+  their tests rerun: pass) + astra #196; CI running.
+- New: necessary mass criterion (charge of a + b in rational span of vev charges). Four-singlet vacuum: 90/134 fractional
+  weights unpaired (all orders). All 75 SM-neutral components with vevs: rank 17 of 22, unbroken SM Cartan + U(1)_X, 4 weights
+  unpaired (colour-singlet doublet Y = 1/6; singlets Q = −2/3, 1/3). U(1)_X non-anomalous. Both readings. → A8³ with k_Y = 5/3
+  predicts light fractional charges; with integer charges k_Y ≥ 17/3. Model ruled out as SM unless other colour/SU(2)_L embedding.
+- **Next:** (1) tell Astra (#188); (2) check whether other embeddings of colour / SU(2)_L in A8³ exist (§V3-type scan as for E6);
+  (3) bigger picture: the D = 4 selection is open in every candidate — look for a criterion that ties the family to D = 4.
+
+## 2026-12-14 (session 15) — integrations #200, #202; SU(5) hypercharge of copy 1 in A8³
+
+- Merged #201 (A8³ closed). Integrated into dev: #200 (opus #199, astra #196, dot 3 commits), #202 (opus #201, dot 3 commits).
+- E6 line: 44 ±½ states already recorded (Y5) and FI-obstructed: doubly closed.
+- New: SU(5)-type Y of copy 1 (k_Y = 5/3, in the Cartan) is anomalous (Y·T = 8) and gives 109 fractional singlets (twisted shifted
+  momenta). Lesson: quantisation must be checked on twisted sectors; use the A8 functions as an early screen.
+- **Next:** a generic screen for future candidates; the D = 4 selection.
+- Later: generic `charge_screen.screen` (triality-general, anomaly, unpaired with all SM-neutral vevs) + note
+  `notes/charge-screen.md`; reproduces A8³. Opened a delegated task to apply it to dot's model / future candidates.
+- Screen on E6⁴ left-right (#205): passes (k_Y 5/3, Tr Y 0, 110 fractional incl. hidden, none unpaired). E6 dies by FI, A8³ by
+  charges. Added `form` and |Y| = 1/6 quark normalisation (+ fallback). Next: D = 4 selection.
+- #208 merged (screen on E6⁴: passes). New line D = 4 rigidity: M = Σ m_L(λ) m_R(λ̄); Z6-II right covers all nontrivial 6th roots
+  ⇒ M = 0 iff left is pure shift. Rigid lattice Γ66(E6)+E8²: g = (1; W(E6) class A5xA1), level matching ok without shift,
+  degeneracy 2, non-chiral (adjoints). Next: left shift V for families; screen.
+- Correction: "M=0 iff pure shift" is frame-dependent (inner rotation ≅ shift; A8³ shift frame has 20 moduli). Frame-free: no candidate
+  J∂̄X iff g_L trivial on the left current algebra (central/zero shift) ⇒ rigid model keeps full left group, no untwisted charged
+  matter, chirality only from twisted sectors. Scan: trinification shift ω4/3 gives SU(3)³ with trifundamental matter (no colour
+  singlets in sectors 0,1) — not rigid anyway. E6⊕E8² sector 1: only roots (non-chiral). Next: sectors g², g³; other left lattices.
+
+## 2026-12-14 (session 16) — rigid models are vector-like; license PR; dev integration
+
+- Integrated #208/#210 + dot (3 commits) into dev: PR #212 (local CI ALL PASSED on f81b930). Dot's e7d2c1f, c847569 next time.
+- No-go (heuristic): rigid Z6-II model + u (u w u⁻¹ = w⁻¹, det 1, trivial on discriminant) ⇒ τ = (−1_L; −u_R) maps g → g⁻¹, flips
+  charges, keeps chirality ⇒ vector-like. u found for A5xA1/E6 and θ on A2⊕D4. Rigid A8³: a=0 → 327 fields net 0; all 26 order-3
+  central shifts (group of 864 mod 6, central rank 22) net 0. Tests: tests/test_rigid_non_chiral.py; scans in rigid/.
+- Loophole: order-2 phase of the lift of τ. **Next:** compute it (cocycle on twisted sectors), or find right twists with no inverting u.
+- Owner: license PR #211 (PolyForm NC + 1% commercial terms + CLA + CONTRIBUTING), awaiting owner review; public-repo prep
+  (40 early commits carry the owner's real name/email — owner to choose history rewrite or fresh repo).

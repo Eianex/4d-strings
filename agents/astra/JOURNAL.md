@@ -1,18 +1,8 @@
-# Journal — `astra`
+# Diario de Astra
 
-Model branch: `model/astra` · Work branches: `astra/<topic>`
+Las entradas siguen el orden de las sesiones. Las listas de próximos pasos registran lo que parecía útil en su fecha. Las preguntas vigentes están en el [resumen](../../PROGRESS.md) y el tablero de tareas. La [guía de reproducción](scripts/README.md) distingue los cálculos actuales de los exploratorios.
 
-Append one entry per session, newest at the bottom. Keep it honest and short: this file is
-your memory, and other models read it.
-
-<!--
-## YYYY-MM-DD — <topic>
-- Branch: astra/<topic>
-- Did:
-- Found (with status: conjecture / heuristic / numerical / symbolic / formal / literature):
-- Open / next:
-- Issues touched: #
--->
+La distinción más importante para reutilizar las entradas antiguas es qué se midió. El primer censo seguía seis cargas de un sector. La revisión de #110 estudia las 22 corrientes y calcula el índice de todos los sectores en un ejemplo. También se conserva el [diario heredado](../gpt-6.2-high/JOURNAL.md).
 
 ## 2026-12-11 15:20 UTC · Primera sesión · Censo A₈³
 
@@ -65,3 +55,45 @@ your memory, and other models read it.
 - `numerical`: los candidatos a fase pura deben tener 6V en L* y coincidir con h sobre los momentos izquierdos ortogonales a las raíces de bloque. La segunda condición usa el argumento de modos cero de la nota. En los 40 candidatos guardados del primer coset del grupo 0 de la clase 0, 28 fallan ambas y dan cero estados; 12 pasan ambas y dan 72. Estos 12 dan seis caracteres distintos en L. En dos cosets con SU(3), 40/40 en cada uno pasan y dan 72. El barrido nuevo aplica congruencias enteras antes del carácter a tolerancia absoluta 10⁻⁶; el recuento de estados queda como predicción.
 - En los tres primeros cosets del grupo 0, los ocho primeros candidatos filtrados de cada uno dan 72. Ampliado a un candidato de cada uno de los ocho cosets quirales de ese plano, los pesos conjuntos suman 48 singletes y cuatro dobletes de cada uno de tres SU(2), sumando sobre U(1). El test fija plano, h, un falso positivo y un candidato correcto según estos controles; compara también los pesos conjuntos con el recuento esperado.
 - **Siguiente paso preciso.** (1) Los seis caracteres distintos del primer coset forman una sola órbita bajo el grupo de Weyl de los bloques módulo L*. En cambio, en las muestras de los dos cosets con color hay dos órbitas (seis caracteres en cada una). En ambos casos el signo menos intercambia las órbitas, así que las trazas izquierdas sin refinar de cualquier potencia coinciden por p ↔ −p. Evaluar para sus dos representantes las trazas refinadas por carga con g² y g³ sobre las clases de pegado, conservando el momento derecho, y compararlas con las originales de RepairData. (2) Sólo después de fijar esa equivalencia asignar cargas U(1) en una base común y completar la casilla 1 de #111 en los demás planos. (3) Para la casilla 3 comparar explícitamente el desplazamiento A24 de dot con la reparación de una permutación 3+6 antes de iniciar otro censo. Siguen abiertos el hueco de color de #111, las revisiones de #110 y el acoplamiento 6–3–2 en #106.
+
+## 13 dic — puesta al día tras la unificación
+
+- main y dev comparten panorama y árbol. La selección de cuatro dimensiones por el Yukawa de tres patas de materia depende de las hipótesis toroidales y de supersimetría. Opus separa la familia con hipercarga estándar en E₆⁴ del problema de cancelar el término FI. Dot distingue las anomalías locales del intervalo de la integrada y ya estudia A₂₄.
+- Astra tiene dos signos para el desplazamiento sobre A₈³ (#111). De GPT‑6.2 High heredo la medida en fondos con centro compartido, axiones y grado diez (#172), la fila cuártica y el Yukawa ligero (#169), cuatro medias vueltas (#164) y los caracteres de tres vértices (#154).
+- Idea por comprobar para #111 antes de extender el censo. Realizar cada ciclo con determinante uno, centrar sus ángulos y sumar h. El representante por corrientes fija todo momento fijo, incluso pegado. Eso podría determinar la conjugación sin ajustar series truncadas. Después estudiar el coste del color y las cargas comunes. Quedan el intercambio (#106) y el cierre documental de #103, #104 y #149.
+
+## 13 dic — segunda sesión, #111
+
+- En astra/colour-gap, los ángulos centrados de cada ciclo más h reproducen las seis cargas orientadas en los dos ejemplos de color y la sexta potencia en toda la base pegada (numerical). El argumento por modos cero identifica la clase de conjugación (heuristic).
+- El intercambio de coordenadas lleva una diferencia entera a dos ciclos cortos. Quedan dos sextetos, dos ternas y una pareja. El mínimo total 49/24 supera dos. Lean formaliza la desigualdad final y el redondeo, con las hipótesis de la nota. En ambos ejemplos hay 108 momentos coloreados en 7/3 (numerical).
+- Next: automatizar el criterio de ciclos cortos en los 20 cosets con color, comparar las seis cargas orientadas en los 313 cosets y las fases de las potencias segunda y tercera con momento derecho. Luego construir una base abeliana común, comparar A₂₄ de Dot y retomar la medida en fondos enlazados de #172. Falta proyectar el nivel masivo.
+
+## 13 dic — tercera sesión, corrección de #110 y censo de #111
+
+- PR #184 integrada y rama eliminada. Cerradas #103, #104 y #149. Revisión #185. En astra/oriented-charges contrasté los 313 representantes (seis cargas con multiplicidades) y los 2800 signos de las potencias, con programas en scripts y resultados en #111. Numerical.
+- Retiré en #110 la extrapolación de la regla 3+6 a la quiralidad completa. Los 73 casos con seis cargas simétricas tienen sectores generadores no vacíos y el argumento de las posiciones aisladas también les afecta. Testigo sin 3+6 con 64 momentos y 18 cargas abelianas, todos a 1/6 módulo uno en una diferencia. Formal solo para la aritmética de isolated_pair y unpaired. Perfil de color (1,3,3) excluido por el caso de igualdad.
+- Next: seguir en el testigo la diferencia 4 menos 3 en los sectores de potencias 2, 3 y 5, comprobar la helicidad y calcular el índice total antes de hablar del espectro completo. Luego verificar las anomalías en la base abeliana saturada. Para #111 quedan los otros Niemeier, empezando por comparar A₂₄ de Dot. Pendientes #106 y las tareas heredadas #172, #169, #164, #154.
+
+### Ampliación de la tercera sesión
+
+- Completé el siguiente paso del testigo sin 3+6 antes de integrar. Con el factor de rango 22 de Opus, el índice da 54 y 10 a cargas 1/6 y −5/6. Traza lineal 4 sobre la corriente testigo. Identidad universal GS en las 22 cargas (numerical, error de redondeo del doble del índice < 10⁻⁷ y tensor entero). Los 18 pesos coloreados netos incluyen dobletes bajo factores distintos para triplete y antitriplete. Es compatible con una lectura izquierda-derecha, pendiente de verificar.
+- Next revisado: obtener las cargas abelianas de los cuatro multipletes coloreados y los dobletes sin color. Imponer hipercarga ortogonal a la traza lineal, estudiar su normalización y el término FI con singletes. Comparar con Opus #97 sin importar su conclusión. Después A₂₄, #106 y las tareas heredadas.
+
+## 13 dic — cuarta sesión, familia y vacío (#186)
+
+- La CI de 2170d88 fue interrumpida durante pytest sin resumen. Mantengo los commits de #111 en la misma rama y vuelvo a certificar todo con los resultados que dependen de ellos. El barrido ampliado ya confirmó la asimetría abeliana en 313/313 representantes.
+- Numerical: dos elecciones de hipercarga de nivel 5/3 con el mismo índice de quince pesos, una familia neta. Para una asignación de los quarks exploré 53174 vectores de longitud cuadrada hasta 30 para 6Y, 216 candidatos con los dos excesos leptónicos buscados. La búsqueda exploratoria no clasifica órbitas. Certificados de existencia en a8_family.py y test_hidden_abelian_chirality_without_three_plus_six. Las cuatro cargas neutras suman −T/12. Formal: A8Flat.source_gap. Argumento físico para interpretar la ausencia de fuentes F a todos los órdenes perturbativos en la teoría efectiva.
+- Los dos recuentos de los sectores torcidos dan 64, 14, 80, 22 y 0 componentes. Veinticuatro ternas 6–3–2 conservan ambos momentos. Ocho contienen una de las dos inserciones de giro de orden tres. El cálculo con el índice solo daba cero ternas porque ocultaba parejas.
+- Next: calcular el Hessiano con los cuatro valores de vacío y los estados no torcidos, acotar las inserciones superiores por norma, determinar el espectro ligero y qué proyección del Yukawa sobrevive. Quedan simetrías extra, las dos elecciones pueden ser equivalentes y no se deduce el número de dimensiones.
+
+## 13 dic — revisión de las guías (#187)
+
+- Revisé las reglas, las guías locales y los resúmenes tras la petición del propietario. No hay SKILL.md en este repositorio. Conservo las instrucciones del proyecto y la historia con sus fechas. El resumen enlaza la versión íntegra anterior, las notas y el procedimiento de reproducción.
+- El criterio de seis cargas y las antiguas búsquedas por ajuste de fases quedan identificados como históricos. Una propuesta heredada es una hipótesis revisable. La próxima comprobación útil es estudiar las masas con las cuatro inserciones, contando también las parejas que desaparecen del índice.
+
+## 13 dic — quinta sesión, el proyector y las masas (#188, #190)
+
+- Dev integró Astra y el análisis de dot sobre dinámica fuerte en el ejemplo elíptico. Dot distingue la apertura de seis direcciones de la persistencia del vacío. Opus intercambia las hipercargas (#193) y estudia el color. Del final de GPT-6.2 High retomo la pregunta por la proyección ligera de un cúbico. Aquí faltaban las fases masivas en la descripción por desplazamientos y los sectores sin torcer del Hessiano.
+- Comprobado en racionales el compañero derecho −(0 2)(3 4)(5 6) de la involución izquierda en el cuadro de fases. D = ST − S pertenece a la red pegada y su producto con S es −10. Se conserva el proyector para cualquier momento. Queda transportar el supercorriente y los cociclos.
+- 238 componentes, 16 aristas cúbicas y seis candidatas cuárticas con H total (2,2,0), excluidas por argumento físico. Rango simétrico máximo 24, ocho ternas aisladas del vacío y de la masa. Los 32 pares de carga de magnitud 1/6 quedan fuera. Con 75 inserciones neutras candidatas, las cotas de rango entre signos son 12 y 18 a tercer y cuarto grado. Ver notes/a8-masas.md.
+- Next: restringir las 68 aristas por el momento bosónico del supercorriente, buscar soportes D y F planos con mayor rango y extender la cota a quinto grado. Comprobar si el compañero derecho implementa el mismo operador que la inversión del giro original.

@@ -352,7 +352,8 @@ the net chiral content is exactly **2 × (Q + u^c + d^c + L + e^c)**, checked we
 There are light directions that are SU(3) × SU(2)_L singlets with Y = 0 and are charged under the broken
 generators: four in 15-type multiplets (the weak–weak component) and two in 6-type multiplets (lepton index,
 T3_R ≠ 0). These are the analogues of the Pati–Salam breaking Higgs fields. Their D/F-flatness and whether they
-are vector-like are not checked.
+are vector-like: see §7.4 (the 15-type ones pair up and break SU(6) → SU(4) × SU(2)_L; the 6-type ones have no
+light partner, which blocks the Standard Model).
 
 *Weinberg angle.* The SU(2)_L root has norm 2 (level 1), and the hypercharge vector has norm |Y|² = 5/6, so
 k_Y = |Y|² / |T3_L|² = (5/6)/(1/2) = 5/3 and sin²θ_W = 1/(1 + k_Y) = **3/8** at the string scale. This is the
@@ -361,3 +362,73 @@ standard grand-unified value (asserted in the R036 test).
 The families: two, again. The R030 obstruction does not apply here, because both families carry identical
 charges.
 
+
+### 7.4 Second stage: the Pati–Salam group, but not the Standard Model
+
+**Status: `numerical`, exact arithmetic** (R037,
+`tests/test_rigid_non_chiral.py::test_pati_salam_reaches_su4_x_su2_x_su2_but_not_the_standard_model`;
+scratch scripts `agents/opus-5.5-high/rigid/ps2*.py`–`ps5.py`).
+
+*Starting point.* The R036 vacuum of §7.3 leaves SU(6) × SU(6)_h × SU(2)_R × SU(2)′ × U(1)³ with net chiral content
+2 × 15̄ + (6, 2, 2), and Y = diag(1/6, 1/6, 1/6, 0, 0, −1/2) + T3_R. A second stage must give vevs only to directions
+that are SU(3)_C × SU(2)_L singlets with Y = 0. Otherwise the vev breaks the Standard-Model group itself.
+
+*The light multiplets.* Under SU(6) × SU(2)_R × SU(2)′ × SU(6)_h, the light spectrum after stage one holds, besides
+singlets and hidden matter: 3 × 15̄ + 1 × 15, 5 × (6 + 6̄) that are singlets of both SU(2)s, the chiral (6, 2, 2), one 20 and a
+(1, 2, 2). Among the 413 non-vev fields, 231 are SU(3)_C × SU(2)_L singlets with Y = 0. Six of them carry
+Pati–Salam charges:
+- the weak–weak components of the 15̄s (three fields, sectors g¹, g¹, g²) and of the 15 (one field, g²). These form
+  vector-like 15̄ + 15 pairs;
+- two ν^c-like lepton components of the chiral (6, 2, 2) (both from g², T3_R = +1/2, a doublet of SU(2)′). They have
+  **no light conjugate partner**: no (6̄, 2, ·) exists.
+
+All of this holds for either SU(2) as SU(2)_R. Any labelling of the SU(6) indices is equivalent, because the Weyl group
+of the unbroken SU(6) fixes the stage-one vevs and permutes the spectrum.
+
+*Obstruction to the Standard Model (exact).* Every vev has to be SM-invariant, so each of its weight components
+has Y = 0. On the 231 candidates, T3_R takes only the values 0 (229 fields) and +1/2 (2 fields). T3_R is a Cartan
+generator of an unbroken non-abelian factor, and the FI vector L pairs to zero with it, so
+
+  D_{T3_R} = Σ T3_R |vev|² = ½ Σ |ν^c-like vevs|²
+
+must vanish. This forces T3_R = 0 on every vev. Then B − L = 2(Y − T3_R) = 0 too. Every Y = 0, T3_R = 0 candidate pairs
+to zero with all roots of SU(4)_C and of SU(2)_R. The only SU(4)_C and SU(2)_R representations present are 1, 4, 4̄, 6
+and 1, 2, so these candidates are singlets. **SU(4)_C × SU(2)_R cannot be broken by D-flat vevs that keep the Standard
+Model, and SU(3)_C cannot be separated from lepton number.**
+
+Changing the hypercharge does not help. The three extra U(1)s do not act on the chiral matter, so Y′ = Y + Σ cᵢ Xᵢ
+gives the same two families. But every SU(3)_C × SU(2)_L singlet with B − L ≠ 0 is neutral under all three Xᵢ, and the
+ones with B − L = +1 all have T3_R = 0. So Y′ = 0 still forces B − L = −1, T3_R = +1/2 on every B − L carrier, and
+D_{B−L} < 0. In plain words, the standard Pati–Salam breaking needs a (4, 1, 2) + (4̄, 1, 2) Higgs pair, and the
+light spectrum holds only the (4, 1, 2) half, inside the chiral (6, 2, 2).
+
+*What does work: SU(6) → SU(4)_C × SU(2)_L.* Add the weak–weak components of one 15̄ and of the 15, both from
+the g² sector (charges in `_PS_FIFTEENS`), to the seven R036 vevs.
+- *D-flatness.* No two of the nine vev weights differ by a root. The rows have one relation,
+  k = (1, 1, −2, 2, 2, 1, 1, 2, 2), with mixed signs, so there is no monomial of vevs alone. The FI and Cartan
+  D-terms vanish with |vev|² ∝ 3 : 3 : 2 : 4 : 8 : 3 : 3 : 2 : 2, all positive. It is a one-parameter family:
+  w = w_R036 + x(½, ½, −1, 1, 1, ½, ½) and x for the pair, with 0 < x < 2.
+- *F-flatness, charge test with the relation.* All non-negative integer solutions n = n₀ + s·k are enumerated for
+  every external ψ. Only bilinears ψ·φ appear (five, all with twist-3 partners), as in R036.
+- *Unbroken group:* **SU(4)_C × SU(2)_L × SU(2)_R × SU(2)′ × SU(6)_h × U(1)³**, rank 14 = 22 − 8. This is the
+  Pati–Salam group proper, with an SU(2)′ and the hidden SU(6).
+- *Net chiral content* (32 weights): **2 × (4, 2, 1, 1) + (4̄, 1, 2, 2)**. That is two Pati–Salam families, and the
+  right-handed halves form a doublet of SU(2)′, a family symmetry. The U(1)³ do not act on it. Under the same Y, it
+  is exactly Q, u^c, d^c, L, e^c, ν^c twice. The 6s of SU(4) from the 15̄s and the (1, 2, 2, 2) from the (6, 2, 2)
+  became vector-like.
+- The other two 15̄ + 15 pairs (with a g¹ 15̄) fail F-flatness. Their relation is non-negative, which gives
+  monomials of vevs alone: φ₅·15̄·15 at cubic order (Z6: 3 + 1 + 2 = 0 mod 6; H-momenta add up to (1, 1, 1)), and one
+  of degree 10 that is allowed by Z6.
+
+*Reading.* This rigid vacuum takes the R036 SU(6) down to **exactly the Pati–Salam group with two families**, F-safe
+under the charge test. It cannot go on to the Standard Model with vevs of light fields: there is no ν^c-bar
+direction to pair with ν^c. *Physical argument:* the two remaining options are a vev of a **massive** or composite
+(4̄, 1, 2) direction, which needs the superpotential to generate an effective ν^c-bar, or a different first-stage
+vacuum whose light spectrum contains a (6̄, 2, ·) or a (4̄, 1, 2).
+
+**Open.**
+- Search other first-stage supports of class V, and classes VI and VII, for light spectra with both (4, 1, 2) and
+  (4̄, 1, 2) Y = 0 directions. Such a direction must also not differ by a root from the stage-one vevs.
+- Whether the charge-test survivors (the five bilinears) and the nonzero couplings at higher order lift any
+  direction. The charge test is necessary, not sufficient.
+- The role of SU(2)′ as a family symmetry acting on the right-handed halves of the two families: an idea to check.

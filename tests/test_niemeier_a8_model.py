@@ -577,6 +577,7 @@ def _check_mass_support(fields, terms):
     assert Counter(map(len, nx.connected_components(graph))) == {2: 8, 3: 4}
     untouched = set(fields)-set(vevs)-{fields[i] for i in graph}
     assert sum(set(row) <= untouched for row in terms) == 8
+    _check_extended_support(p, fields)
     for choice in (0, 1):
         labels = list(map(tuple, (p*family_currents(choice).T).tolist()))
         assert all(labels[i][:3] == (0, 0, 0) for i in graph)
@@ -613,3 +614,61 @@ def _check_fractional(fields, momenta, labels, untouched):
                 if sorted(h_total(fields[i], fields[j], fields[k], fields[m])) == [1, 1, 2]:
                     graph.add_edge(i, j)
     verify_bound(68, 18)
+
+
+def _check_extended_support(p, fields):
+    from strings4d.a8_balance import BALANCE, SUPPORT, pairing_deficit, source_counts
+    from strings4d.a8_family import family_currents, singlet_momenta
+    from strings4d.a8_masses import exchange
+
+    four = singlet_momenta()
+    for choice in (0, 1):
+        c = family_currents(choice)
+        labels = (p*c.T).tolist()
+        hidden = family_currents(1-choice).row(2)
+        neutral = [i for i, q in enumerate(labels) if not any(q)]
+        both = sorted((i for i in neutral if not p.row(i).dot(hidden)),
+                      key=lambda i: tuple(p.row(i)))
+        assert (len(neutral), len(both)) == (75, 74)
+        if choice == 0:
+            selected = [both[i] for i in SUPPORT]
+            support = p[selected, :]
+            colour_pair = [i for i, (a, b, w, _) in enumerate(labels)
+                           if abs(a) == 1 and b == w == 0 and not p.row(i).dot(hidden)]
+            assert len(colour_pair) == 2
+            counts = source_counts(p, fields, selected, colour_pair)
+            assert {k: v for k, v in counts.items() if k[1] in ("pair", "pair_H", "zero")} == {
+                (4, "pair"): 1
+            }
+            assert [(counts[d, "left"], counts[d, "H"], counts[d, "right"])
+                    for d in range(3, 10)] == [
+                (0, 0, 0), (3, 0, 0), (1, 1, 0), (0, 0, 0),
+                (0, 0, 0), (1, 1, 0), (4, 4, 3)]
+        else:
+            support = support*exchange()[:27, :27]
+        assert all(row in p[both, :].tolist() for row in support.tolist())
+        assert all(row in support.tolist() for row in four.tolist())
+        assert support.rank() == 16 and min(BALANCE) > 0
+        assert not any(sp.Matrix([BALANCE])*support)
+
+        # Three flavours with the same colour weight. Subtract three times
+        # that weight to get the determinant's total Cartan charge.
+        baryons = []
+        for sign in (-1, 1):
+            reps = [i for i, q in enumerate(labels) if q[:2] == [sign, 0]]
+            assert len(reps) == 3
+            b = sp.ones(1, 3)*p[reps, :]-sign*(2*c.row(0)+c.row(1))
+            assert not any(b*c.T) and not b.dot(hidden)
+            baryons.append(b)
+        pair = sp.Matrix.vstack(*baryons)
+        assert not any(sp.ones(1, 2)*pair+sp.ones(1, 4)*four)
+        assert support.col_join(pair).rank() == 17
+        frac = [i for i, (a, b, w, y) in enumerate(labels)
+                if a == b == 0 and (3*w+y) % 6]
+        assert len(frac) == 134
+        weights = p[frac, :]
+        assert pairing_deficit(weights, four) == (90, 94)
+        assert pairing_deficit(weights, four.col_join(pair)) == (90, 94)
+        assert pairing_deficit(weights, p[neutral, :]) == (4, 8)
+        assert pairing_deficit(weights, support) == (4, 8)
+        assert pairing_deficit(weights, support.col_join(pair)) == (0, 0)

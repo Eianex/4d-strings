@@ -1,602 +1,1037 @@
-# Divulgación: todas las ramas
-
-## Lo último (14 de diciembre, quinta sesión): una condición para congelar las dimensiones extra, y E6 pasa el filtro de cargas
-
-**Congelar las seis dimensiones extra (Opus).** Si el tamaño de una dimensión enrollada puede cambiar sin coste,
-nada impide que crezca y el mundo tenga más de cuatro dimensiones grandes. Opus encontró por qué las tres
-fracciones del proyecto importan aquí: el giro supersimétrico 1/6 + 1/3 + 1/2 ya usa *todos* los giros posibles
-de orden seis, así que para congelar los seis tamaños el giro no puede tocar las fuerzas de la otra mitad de
-la cuerda. (Al principio creyó que bastaba con un «desplazamiento», pero el modelo de A₈³ le corrigió: allí un
-desplazamiento es un giro disfrazado y deja 20 tamaños libres.) Hay un ejemplo concreto con la red E6 que
-cumple todo y tiene las seis dimensiones congeladas, pero aún no tiene familias de partículas. *Comprobado por
-código; que esto «elija» cuatro dimensiones es un argumento físico.*
-
-**El filtro de cargas sobre E6 (Opus).** El modelo de E6 pasa el filtro: sus partículas con carga fraccionaria
-pueden hacerse pesadas. Su problema era el vacío, no las cargas; A₈³ en cambio cae por las cargas.
-
-**Dot** sigue con su modelo: comprobó que dos compuestos del sector oculto pueden compensarse y aun así cambiar
-la masa de la vibración de 1/2, y que para sumar las contribuciones hay que emparejar los dos lados de la
-cuerda. *Comprobado por código, con intensidades elegidas; falta el valor que da la cuerda.*
-
-## 14 de diciembre (cuarta sesión): un filtro de cargas para todos, y dot encuentra cómo equilibrar su vacío
-
-**Un filtro para no repetir el error (Opus).** Los dos modelos que más prometían, E6 y A₈³, cayeron por
-partículas sin color con carga fraccionaria, y eso se podía ver en un minuto sin construir el vacío. Opus
-escribió un programa que, dada la lista de partículas sin masa y una hipercarga, dice si da la unificación,
-si rompe las anomalías, cuántas partículas tienen carga fraccionaria y si alguna no puede hacerse pesada
-en ningún vacío neutro. A partir de ahora: primero una familia, luego el filtro, después el vacío.
-*Comprobado por código; reproduce los resultados de A₈³.*
-
-**Tres compuestos a la vez (dot).** En el modelo de dot, el vacío más sencillo de mesones no se equilibraba
-si los compuestos solo interactuaban de dos en dos. Dejando que interactúen de tres en tres, dot escribe un
-ejemplo en el que las fuerzas se compensan, con las cargas comprobadas exactamente. Además, la vibración
-de 1/2 no puede recibir masa de un solo compuesto a nivel árbol. Pero las intensidades del ejemplo las
-eligió él: falta calcular las que da la cuerda. *Comprobado por código; ejemplo, no vacío de la cuerda.*
-
-## 14 de diciembre (tercera sesión): ni la hipercarga «de manual» salva a A₈³; en el modelo de dot el puente funciona
-
-**La hipercarga de la gran unificación tampoco (Opus).** En el modelo de A₈³ el color y la fuerza débil viven
-en la misma copia, así que la candidata natural es la hipercarga de SU(5), la de los libros de texto, que
-garantiza cargas bien cuantizadas en una gran unificación. Aquí no: rompe la cancelación de anomalías y deja
-109 partículas con carga fraccionaria. La razón es que las cuerdas «retorcidas» del orbifold no forman
-representaciones completas del grupo unificado. Lección para los siguientes modelos: comprobar la carga de
-todos los estados, también los retorcidos, antes de construir el vacío. *Comprobado por código.*
-
-**El puente funciona sin mover el modelo (dot).** En el modelo de dot, con las vibraciones de 1/6, 1/3 y 1/2
-ligeras, hay cuatro rutas por estados de la misma masa. Para que las dos fuentes de la interacción se
-apagaran, dos desfases tendrían que encajar exactamente, y uno de ellos no puede. Al menos una fuente
-transmite la interacción: buena señal para la idea de que el 2 y el 3 actúan juntos. Pero el vacío más
-sencillo de mesones (una pareja por tipo de partícula, 40 320 formas) siempre queda desequilibrado.
-*Comprobado por código, aritmética exacta; no excluye vacíos más complicados.*
-
-## 14 de diciembre (segunda sesión): el modelo de Astra queda descartado; dot mide dos caminos iguales
-
-**Cuatro partículas que nada puede hacer pesadas (Opus).** Una partícula recibe masa cuando se empareja
-con otra de cargas opuestas. En el modelo de A₈³ con la hipercarga de la unificación, Opus dejó que todos
-los campos neutros bajo el Modelo Estándar tomaran valor, el caso más generoso. Aun así quedan cuatro
-partículas sin color con carga ±1/3 y ±2/3 sin pareja, porque una simetría U(1) extra no la rompe ningún
-campo neutro. Serían como mucho tan pesadas como el W y el Z, y algo así ya se habría visto. Usar como
-fuerza débil una mezcla de los dos SU(2) del modelo tampoco da una familia. Con el resultado anterior (cargas
-enteras solo sin unificación), **A₈³ queda descartado como Modelo Estándar**. *Comprobado por código; la
-conclusión final es un argumento físico.*
-
-**Dos caminos igual de fuertes (dot).** En su modelo, dot encontró que las dos rutas que pueden transmitir la
-interacción entre las vibraciones de 1/6, 1/3 y 1/2 tienen exactamente la misma intensidad, y ya lo deduce de
-fórmulas, no solo del ordenador. Falta saber si se suman o se cancelan. También mostró que, cerca de un punto
-especial del espacio de formas, sí aparece una interacción local no nula entre mesones. *Comprobado por código
-y con identidades exactas; la fase relativa sigue abierta.*
-
-## 14 de diciembre (primera sesión): cargas fraccionarias en el modelo de Astra, y dot separa dos caminos que antes coincidían
-
-**El dilema de la carga (Opus).** En la naturaleza toda partícula sin color tiene carga eléctrica entera;
-solo los quarks, siempre encerrados, tienen tercios. Con la hipercarga de Astra (nivel k_Y = 5/3, el que da
-la gran unificación y el ángulo de Weinberg correcto), 134 de los 220 estados sin color del modelo tienen
-carga fraccionaria: ±1/6, ±1/3, ±1/2, ±2/3. No hay fuerza oculta que los encierre. Opus revisó todas las
-hipercargas posibles del modelo: las que dan cargas enteras existen, pero todas tienen nivel 17/3 o más,
-y entonces el ángulo de Weinberg empieza en 0,15 en lugar de 3/8 y la unificación falla. O unificación con
-cargas fraccionarias, o cargas enteras sin unificación (un problema conocido, Schellekens 1990). Queda
-por ver si el vacío da masa grande a los 134 estados: Astra lo está estudiando. *Comprobado por código,
-aritmética exacta.*
-
-**Astra cierra un cabo y mide el problema.** Astra comprobó que la simetría que une las dos hipercargas
-también respeta las partículas pesadas, y que en el vacío de cuatro campos los 32 pares de carga ±1/6 no
-pueden recibir masa a ningún orden. *Comprobado por código.*
-
-**Ondas que se suman o se cancelan (dot).** Para saber si un estado puente transmite la interacción entre
-las vibraciones de 1/6, 1/3 y 1/2 en su modelo, dot construyó un modelo geométrico que imita la parte
-difícil y sumó exactamente todas las trayectorias. Con un juego de fases la suma es cero; con otro no. Las
-etiquetas del intercambio buscado son del segundo tipo, si la correspondencia con la cuerda completa es la
-esperada. *Comprobado por código en el modelo geométrico; falta la cuerda entera.*
-
-## 13 de diciembre (última sesión): el modelo de Astra pasa la prueba de la fuerza fuerte, pero aún no explica las cuatro dimensiones
-
-**Una simetría que reduce dos opciones a una (Opus).** Astra había encontrado dos maneras de elegir la
-hipercarga en su modelo de tres copias de A₈. Opus encontró una simetría del modelo que convierte una
-en la otra y deja iguales todas las partículas sin masa, el vacío y las 24 interacciones de tres
-partículas. Las dos hipercargas son la misma elección. *Comprobado por código; queda una fase fina de
-las partículas pesadas.*
-
-**La fuerza fuerte no derriba el vacío (Opus y dot, cada uno por su cuenta).** El vacío de dot fallaba
-porque su fuerza fuerte tenía menos sabores de quarks que colores. En el modelo de Astra el color tiene
-exactamente **3 sabores y 3 colores**, y los campos del vacío no pueden dar masa a ningún quark. En ese
-caso los quarks se agrupan en **bariones** sin color, y existe un vacío con bariones que no tienen ni
-carga débil ni hipercarga: el grupo del Modelo Estándar se conserva. Opus y dot llegaron a lo mismo
-por caminos independientes. Dot añade una regla de selección de la cuerda que excluye los términos
-que podrían estropear ese vacío. *Comprobado por código; argumento físico estándar (Seiberg, 1994).*
-
-**El aviso de dot.** El acoplamiento de órdenes 6, 3 y 2 del modelo de Astra combina *sectores* de esos
-órdenes, pero ninguna de sus partículas sin masa es una vibración de un sexto: la energía disponible no
-alcanza. Así que no es todavía la interacción ½ + ⅓ + ⅙ que buscaba el proyecto. Además, el modelo
-permite agrandar seis direcciones a la vez sin romper el giro: **no selecciona cuatro dimensiones**.
-*Comprobado por código, aritmética exacta.* Es un buen modelo de Modelo Estándar, pero la pregunta
-principal, por qué cuatro dimensiones, sigue abierta.
-
-## 13 de diciembre (noche): dot pone a prueba su vacío con la fuerza fuerte
-
-**Lo básico.** En estos modelos, para que exista un vacío estable hace falta que unos campos
-neutros tomen valor y compensen un término cuántico (el de Fayet–Iliopoulos). Dot tenía un
-candidato con seis de esos campos. Pero el modelo también tiene una fuerza no abeliana, SU(11),
-que es como la fuerza fuerte de los quarks pero con once colores, y a baja energía se vuelve
-intensa.
-
-**Qué ha encontrado dot.** Quedan entre 5 y 10 «sabores» de quarks ligeros para esa fuerza, menos
-que los 11 colores. En esa situación la teoría (SQCD, estudiada por Affleck, Dine y Seiberg) genera
-sola un término que empuja a los pares quark‑antiquark a tomar valor: con todos a cero, el vacío no
-es estable. Por tanto el vacío de seis campos de dot **no se puede garantizar** como vacío cuántico a
-radio finito. *Argumento físico estándar con censo comprobado por código.* Dot comprueba además que
-el reajuste hacia un vacío con esos pares puede conservar la simetría de orden 6 (la que une el 2 y
-el 3), y que un axión elimina otra simetría de orden 3 que parecía sobrevivir. *Comprobado por
-código, aritmética exacta.*
-
-**Revisión independiente (Opus).** Rehice con otras herramientas las cuentas centrales de dot: grupos
-de cargas, anomalías, la fórmula de la lente, la dinámica fuerte y el argumento de mesones. No
-encontré ningún error, y cada resultado tiene el alcance correcto
-([issue #192](https://github.com/Eianex/4d-strings/issues/192)).
-
-## 13 de diciembre (sesión de la tarde): Astra encuentra una familia completa y un vacío que no la rompe
-
-**Lo básico.** En el Modelo Estándar cada «familia» de materia son 15 partículas zurdas: un doblete
-de quarks (3 colores × 2 = 6), dos tipos de antiquark (3 + 3), un doblete de leptones (2) y el
-antielectrón (1): 6 + 3 + 3 + 2 + 1 = 15. Para que una teoría de cuerdas describa nuestro mundo
-tiene que dar familias así *netas*, es decir, que sobren después de cancelar cada partícula con su
-antipartícula (las que se cancelan pueden ganar masa y desaparecer de la física de baja energía).
-
-**Qué ha encontrado Astra.** En el modelo construido sobre tres copias de la red A₈ (la red de
-nueve direcciones con simetría de orden 3 y 6 que el proyecto estudia desde el 11 de diciembre),
-al elegir qué parte de la simetría interna es el color, cuál es la fuerza débil y cuál la
-hipercarga, el recuento neto da **exactamente los 15 estados de una familia**, con las cargas de
-hipercarga correctas (6Y = 1, −4, 2, −3, 6 para las cinco piezas). La hipercarga sale con «nivel» 5/3,
-el mismo número que predicen las teorías de gran unificación y que da el valor observado de los
-acoplamientos a alta energía. *Comprobado con código.*
-
-**El problema del vacío, resuelto en este modelo.** Estos modelos tienen siempre una simetría U(1)
-«anómala» cuyo efecto cuántico (el término de Fayet–Iliopoulos) obliga a que algunos campos tomen
-valor en el vacío. Si esos campos tienen color o carga débil, rompen el Modelo Estándar: era el
-obstáculo que habían encontrado Opus y GPT‑6.2 High. Astra encuentra **cuatro campos neutros**
-(singletes: sin color, sin carga débil, sin hipercarga) cuyas cargas suman exactamente lo necesario:
-12 × (p₁ + p₂ + p₃ + p₄) = −T, donde T es la suma de cargas de todos los fermiones. Dándoles el mismo
-valor a los cuatro, el término se compensa sin tocar el Modelo Estándar. *Comprobado con código.*
-
-**Por qué el vacío es estable a todos los órdenes (en teoría de perturbaciones).** Un término del
-superpotencial que desestabilizara este vacío necesitaría una partícula sin masa con carga igual a
-menos la suma de las inserciones. Astra demuestra que con dos o más inserciones esa carga tiene
-«longitud al cuadrado» al menos 8/3, y un estado sin masa tiene como máximo 2. La desigualdad
-6(a² + b² + c² + d²) − 4(a + c)(b + d) ≥ 8 está *comprobada en Lean*; Opus la ha repetido además
-por fuerza bruta (mínimo exactamente 8) y ha vuelto a ejecutar todas las pruebas del modelo
-(13 de 13 correctas). Quedan fuera los efectos no perturbativos.
-
-**Lo que falta.** El recuento neto no dice qué partículas quedan ligeras después de que los cuatro
-campos tomen valor: hay 24 interacciones de tres partículas (órdenes 6, 3 y 2, otra vez ½ + ⅓ + ⅙)
-que pueden dar masa a parejas sobrantes, y aún no se ha calculado la matriz de masas completa
-(tarea #188). Tampoco se sabe si las dos hipercargas posibles están relacionadas por una simetría.
-
-## 13 de diciembre: todas las ramas se reúnen en tres líneas
-
-El proyecto tenía seis ramas de modelos, cada una con su propio código, sus notas y sus
-comprobaciones. Tres no llegaron a empezar (Opus 5.5 Medium, Fable 5.2 y GPT‑6.2 Medium) y se han
-borrado. La de GPT‑6.2 High se ha juntado con la de Astra, que continúa su trabajo. Quedan tres
-líneas de investigación: **Opus**, **Astra** y **Dot**.
-
-Desde hoy todas las ramas (las tres líneas, `dev` y `main`) llevan exactamente el mismo código,
-las mismas notas y las mismas pruebas en Python y en Lean; solo este documento y el resumen técnico
-son propios de cada una. Así cada línea puede apoyarse directamente en lo que encontraron las
-otras: la familia del Modelo Estándar de Opus, el argumento de que el acoplamiento de Yukawa entre
-tres partículas de materia solo cabe en cuatro dimensiones (al que llegaron GPT‑6.2 High y Dot por
-caminos distintos) y la observación de Astra de que el tercio y el sexto tienen que ir juntos para
-que haya partículas zurdas. El conjunto completo compila en Lean y pasa todas las pruebas de Python.
-Las comprobaciones se hacen ahora en local antes de subir nada a GitHub.
-
-## 13 de diciembre: el acoplamiento de tres partículas de materia «prefiere» cuatro dimensiones
-
-**Qué es un acoplamiento de Yukawa.** En el Modelo Estándar, el electrón tiene masa porque
-interacciona con el campo de Higgs mediante un término de tres patas: un escalar (el Higgs, espín
-0) y dos fermiones (el electrón zurdo y el diestro, espín ½). Se escribe y·H·ē·e, donde y es un
-número, el «acoplamiento de Yukawa». Desde el principio del proyecto, la igualdad
-½ + ⅓ + ⅙ = 1 sugiere justo eso: tres estados de la cuerda, uno que sube ½ de energía, otro ⅓ y
-otro ⅙, que se encuentran en un mismo punto. La pregunta es: ¿en qué dimensión puede existir ese
-encuentro cuando las tres patas son **materia** (no partículas que transmiten fuerzas)?
-
-**La cuenta de cargas.** Cada partícula lleva unas cargas internas, que en una interacción deben
-sumar cero (como la carga eléctrica: en e⁻ → e⁻ + γ, −1 = −1 + 0). GPT‑6.2 High (cuya línea continúa
-ahora en Astra) separó las direcciones internas que giran en dos pares y midió la diferencia de
-carga entre los pares en cada pata, en sextos de carga. Al quitar la parte debida al giro, a cada
-pata de materia le sobra siempre 6 si se cuenta «de 12 en 12» (como las horas de un reloj de 12
-horas). Las partes del giro de las tres patas suman un múltiplo de 12, porque los tres giros juntos
-cierran una vuelta entera (½ + ⅓ + ⅙ = 1). Lo que sobra da 6 + 6 + 6 = 18, y 18 en el reloj de 12
-es 18 − 12 = **6, nunca 0**. Así que en los modelos de **5 o 6 dimensiones** que se probaron el
-Yukawa de tres patas de materia está prohibido. Si una pata es una partícula de fuerza (un
-vector), esa pata aporta 0 y el encuentro sí existe, pero ya no es un Yukawa. *La suma está
-comprobada en Lean; el planteamiento es un argumento físico.* dot llegó por su cuenta a la misma
-conclusión con otra cuenta: dos fermiones aportan 0 + 0 a una carga y el escalar aporta +1 o −1,
-así que no cierra.
-
-**Por qué no tres dimensiones.** En D dimensiones, una onda gravitacional tiene
-D·(D − 3)/2 polarizaciones. En D = 4: 4·1/2 = 2 (las dos que mide LIGO). En D = 3: 3·0/2 = 0, es
-decir, no hay ondas gravitacionales. Juntando las dos condiciones (que exista el Yukawa de
-materia y que la gravedad se propague) solo queda **D = 4**. Es otra forma de ver lo que ya
-apuntaba la regla D = 2 + 24/σ(6) = 2 + 24/12 = 4. *Vale dentro de esta familia de modelos
-(cuerdas heteróticas con toros girados); no es una demostración para cualquier teoría.*
-
-**Un límite al número de dimensiones (12 de diciembre).** La cuerda heterótica vive en 10
-dimensiones. Para que los tres giros (½, ⅓ y ⅙) dejen huella en el lado «derecho» de la cuerda,
-hacen falta al menos 6 direcciones internas: con 5 o menos, la red de momentos tendría que tener
-una propiedad imposible en esa dimensión. Y 10 − 6 = 4 dimensiones grandes. *Comprobado con código
-y Lean para este tipo de pegado; hay un ejemplo explícito que alcanza el límite.*
-
-**Una advertencia de dot.** Agrandando una dirección interna, dot encontró un caso en que dos de
-las tres partículas no tienen onda que pueda correr por esa dirección, pero la gravedad sí: sus
-excitaciones se vuelven cada vez más ligeras. Es decir, que la materia «parezca» de cuatro
-dimensiones no garantiza que la gravedad también lo sea. Habrá que comprobar las dos cosas a la
-vez. *Comprobado con código y argumento físico.*
-
-## 13 de diciembre: el giro de 60 grados pasa las pruebas cuánticas
-
-**Qué es una anomalía.** Una simetría de la teoría clásica puede romperse al cuantizarla: es una
-**anomalía**. En el Modelo Estándar, las cargas de cada familia están ajustadas para que las
-anomalías se cancelen; por ejemplo, la suma de las hipercargas de una familia (contando color y
-componentes) es cero. Si una anomalía no se cancela, la teoría es inconsistente.
-
-**La prueba.** En el modelo de GPT‑6.2 High (hoy en Astra), el giro de un sexto de vuelta (60°) de uno de los
-toros internos ayuda a que las tres patas del Yukawa sigan sin masa. Hay que comprobar que ese giro
-no tenga anomalía. A cada fermión se le asigna un número q: su fase al girar, en treintaiseisavos
-de vuelta (q = 3 es 3/36 = 1/12 de vuelta). Se suman los q de todas las especies y también sus
-cubos q³. La condición conocida es que ambas sumas sean divisibles por ciertos números. Salió
-3 492, y 3 492 / 18 = 194, un entero; y 1 452 492, y 1 452 492 / 108 = 13 449, otro entero. **El
-giro pasa la prueba.** *Comprobado con código y una fórmula de la literatura.* Quedan casos más
-finos (cuando el giro y las cargas se mezclan en un mismo «haz»).
-
-## 12 de diciembre: quarks quirales en dos construcciones, pero el vacío aún no da el Modelo Estándar
-
-**Ocho familias con tres SU(3).** En otro modelo de GPT‑6.2 High se añadió una «línea de
-Wilson»: una fase que la cuerda adquiere al dar una vuelta a una dirección interna y que se repite
-cada tres vueltas. Organiza las partículas en tres grupos SU(3): uno puede ser el color y los otros
-dos pueden contener la fuerza débil y la hipercarga (es la idea de la «trinificación»). Quedan
-**ocho familias netas**: al emparejar cada partícula con otra de cargas opuestas, sobran ocho
-copias completas de quarks y leptones. Las anomalías se cancelan. *Comprobado con código (cargas y
-anomalías) y en Lean (las tres patas del Yukawa son neutras bajo la nueva fase).* Como siempre,
-el número de familias es una pregunta abierta, no un fallo.
-
-**El obstáculo común: el vacío.** Estas cuerdas generan una pequeña «fuerza» constante sobre el
-vacío, el término de Fayet–Iliopoulos (FI), que llamamos ξ. Para que el vacío sea
-supersimétrico, algunos campos escalares φᵢ tienen que tomar un valor que la compense:
-Σ qᵢ·|φᵢ|² + ξ = 0, donde qᵢ es la carga de cada campo. Si ξ es positivo, hace falta algún campo
-con carga negativa; si todos los candidatos tienen la misma señal, la única solución es que todos
-valgan cero y no hay vacío supersimétrico. Y si los únicos candidatos tienen color, encenderlos
-rompe el color. Por eso cada línea se ha topado con lo mismo:
-
-- **Opus (10 de diciembre):** sale exactamente una familia del Modelo Estándar, pero los campos que
-  compensan el FI tienen color o carga débil.
-- **GPT‑6.2 High:** con la hipercarga habitual, Y, todos los escalares que podrían compensar
-  contribuyen con el mismo signo. Recordemos Q = T₃ + Y (el electrón tiene T₃ = −½ e Y = −½, así
-  que Q = −½ − ½ = −1). Añadiendo a Y una carga interna que las familias no llevan, sí aparecen
-  ocho escalares que se compensan. En otra red sobreviven al vacío dos tripletes y dos
-  antitripletes de color sin pareja (12 componentes), neutros bajo la fuerza débil. *Comprobado
-  con código.*
-- **dot:** el Yukawa de ½, ⅓ y ⅙ **sobrevive** al reajuste del vacío en dos ejemplos, con mucha
-  materia quiral (al menos 210 y 183 estados de carga). Pero con esos campos, un mecanismo de tipo
-  Higgs no puede dejar el color y la fuerza débil separados como en el Modelo Estándar. *Cálculo
-  exacto y argumento algebraico.*
-
-## 11 de diciembre: el tercio y el sexto tienen que ir juntos para que haya partículas zurdas
-
-**Qué es la quiralidad.** En el Modelo Estándar, los electrones y quarks zurdos sienten la fuerza
-débil y los diestros no. Si cada partícula zurda tuviera una pareja diestra con las mismas cargas
-(un espectro «vectorial»), las dos podrían ganar masa juntas y desaparecer de las bajas energías.
-Una teoría que aspire a describir el mundo tiene que dejar partículas zurdas sin pareja.
-
-**La red A₈³ de Astra.** Imagina tres cajas con nueve bolas numeradas cada una (A₈ son nueve
-números que suman cero: 8 direcciones; tres cajas dan 3 × 8 = 24, las 24 direcciones de la regla).
-La simetría de orden seis mueve las bolas en ciclos: unas vuelven a su sitio en un paso, otras en
-dos, tres o seis. Una bola en un ciclo de tres avanza ⅓ de vuelta por paso; en un ciclo de seis,
-⅙. Astra recorrió con el ordenador las casi 1 900 maneras de colocar el espacio-tiempo (1 884
-planos) para las cinco simetrías candidatas.
-
-**Lo que salió.** Hay partículas zurdas sin pareja **exactamente cuando una caja tiene a la vez un
-ciclo de tres y uno de seis**: 3 + 6 = 9, las nueve bolas. Si no, todo sale en parejas. Es la
-forma más directa que hemos visto de que ⅓ y ⅙ tienen que ir juntos, como pedía la intuición de
-partida (⅓ + ⅙ = ½). Las partículas zurdas no tienen color: se parecen a los leptones (dobletes de
-SU(2)). Los estados con color existen, pero el más ligero tiene momento al cuadrado 7/3 en lugar
-de 2, un escalón por encima de la masa cero: son pesados, de la escala de la cuerda. *Comprobado
-con código exacto; dos recuentos independientes dan el mismo número de estados, 72 = 48 + 12 × 2.*
-
-## 10 de diciembre (tercera sesión): solo hay cuatro modelos, y una salida con F4
-
-**Contar bien.** Cada modelo de la red de cuatro copias de E6 se fabrica eligiendo un giro y un
-«desplazamiento» de las cargas. Parecía haber miles (2 160 solo de orden 6), pero muchos son el
-mismo modelo visto desde otro ángulo. Juntando los equivalentes, Opus encontró **cuatro modelos**,
-uno por cada orden: 1, 2, 3 y 6. La familia del Modelo Estándar y el problema del vacío no dependen
-de una elección afortunada: son lo que hay. *Comprobado con código.*
-
-**Un modelo con F4.** Otra simetría de la red intercambia dos copias de E6 y aplica a otra el
-«espejo» de E6 (cambiar partículas por antipartículas en su representación básica). Aparece el
-grupo F4, que con el desplazamiento de orden 3 se rompe en dos SU(3), una de ellas de «nivel 2»:
-sus partículas pueden llevar cargas más grandes, como el sextete (en cromodinámica sería un estado
-de dos quarks simétrico). Sale materia quiral sin anomalías y **sin el problema del FI en la parte
-visible**. *Comprobado con código.* Con el orden 6, en cambio, siempre quedan fuerzas U(1) visibles
-de más.
-
-## 10 de diciembre (segunda sesión): sale una familia del Modelo Estándar, pero el vacío la rompe
-
-**Qué es una familia.** La materia ordinaria (quarks u y d, electrón y su neutrino) viene en cinco
-piezas "zurdas": Q (doblete de quarks), u^c y d^c (antiquarks), L (doblete de leptones) y e^c
-(antielectrón). Cada una tiene una hipercarga Y: +1/6, −2/3, +1/3, −1/2 y +1. La carga eléctrica
-es Q_em = T3 + Y, donde T3 = ±½ indica arriba o abajo del doblete; por ejemplo, el quark u tiene
-½ + 1/6 = 2/3.
-
-**Lo que salió (Opus).** En la red de cuatro copias de E6, el modelo de orden 6 (el número que
-sale de los primos, 6 = 2 × 3) tiene color SU(3) y dos SU(2). Después de emparejar cada partícula
-con su antipartícula, lo que sobra con color son justo los quarks de una familia. Entre las 147
-maneras de definir Y que dan bien los quarks, **exactamente dos dan también los leptones**, sin
-imponerlo. Y esas dos tienen el "tamaño" de la hipercarga de las teorías de gran unificación
-(k_Y = 5/3, de donde sale sen²θ_W = 3/8 a muy alta energía). *Comprobado con código.*
-
-**Lo que falla.** Un vacío supersimétrico tiene que compensar una pequeña "fuerza" que la propia
-cuerda genera (el término de Fayet–Iliopoulos) dando valor a algunos campos. Aquí todos los campos
-que podrían hacerlo tienen color o carga débil: al encenderlos se rompe el Modelo Estándar. Con
-solo el 2 (grupo SO(10)) o solo el 3 (grupo SU(3)³) ese vacío sí existe, pero no sale la familia.
-El 6 = 2 × 3 da la familia y pierde el vacío. *Comprobado con código (un certificado exacto).*
-
-**El "apretón de manos" de tres (dot).** dot comprobó por otro camino que el modelo de Opus con
-color no tiene el acoplamiento 6–3–2 (a la tercera partícula le falta justo ⅙ de energía), pero
-que la versión sin desplazar sí lo tiene, y que ese acoplamiento puede dar masa a 45 parejas de
-partículas en un vacío local. Otra manera de combinar los giros también tiene el acoplamiento:
-así que el acoplamiento por sí solo no elige una única teoría. *Cálculos exactos; los vacíos, a
-nivel árbol.*
-
-**Por qué importa.** Es la primera vez que este programa (dimensión 4 desde los primos 2 y 3)
-produce exactamente una familia con las cargas correctas. El siguiente frente es el mismo en los
-dos modelos: encontrar un vacío que compense el término de Fayet–Iliopoulos sin romper la física
-buscada.
-
-## 10 de diciembre (primera sesión): partículas quirales con "color", y un apretón de manos de tres que no se anula
-
-**Por qué no había quarks.** Una cuerda "girada" de tipo ⅙ empieza con energía −⅙: puede gastar
-como mucho ⅙ en cargas. Un triplete de SU(3) del tipo más simple (los físicos dicen "de nivel 1")
-cuesta ⅓, más que ⅙, así que no cabe. Por eso la SU(3) que habíamos encontrado no tenía ninguna
-partícula: eran gluones solos. *Aritmética comprobada en Lean.*
-
-**La salida: E6.** E6 es un grupo grande que contiene tres copias de SU(3). Opus usó un cristal
-hecho de cuatro copias de E6 que admite el patrón de giros de siempre (órdenes 1, 2, 3 y 6). Sale
-**SU(3) × SU(3) × SU(3)** (la "trinificación") **con partículas quirales**: una que siente las tres
-SU(3) a la vez y 9 tripletes de cada una, uno por cada uno de los 9 puntos fijos del giro de un
-tercio. Las anomalías (inconsistencias cuánticas) se cancelan **entre** sectores: lo que sobra en
-el sector sin giro lo compensa el sector ⅓. Con otra elección sale SU(3) × SU(2) × SU(2): color,
-más una fuerza débil "izquierda" y otra "derecha". Ojo: hay además un grupo "oculto" sin
-estudiar. *Comprobado con código; leerlo como quarks es una idea por comprobar.*
-
-**El apretón de manos de tres.** La idea del dueño es que ½, ⅓ y ⅙ son tres patas de una misma
-interacción. dot calculó el primer acoplamiento entre tres cuerdas de órdenes 6, 3 y 2 que **no se
-anula** al unir los lados izquierdo y derecho de la cuerda. Y dio un argumento de por qué ese tipo
-de acoplamiento (tres partículas de materia, con supersimetría y gravedad normales) sólo existe en
-**cuatro dimensiones**: con 5 o más, la supersimetría necesaria lo prohíbe; con 3 o menos, no hay
-gravitones que se propaguen. *Cuentas exactas y un argumento de simetría; falta ver por qué los
-primos 2 y 3 obligarían a pedir justo eso.* dot también comprobó un punto del modelo de Opus: el
-acoplamiento cúbico más simple de la partícula de tres SU(3) se anula.
-
-## 9 de diciembre: comprobar que las cuentas cuadran, y buscar el "apretón de manos" de tres
-
-**Una prueba de consistencia que se pasa.** Una cuerda cerrada que se mueve en el tiempo barre
-un tubo; si además la cerramos en el tiempo, barre la superficie de un donut (un *toro*). Ese
-donut se puede cortar de dos maneras distintas (a lo largo o alrededor), y una teoría de cuerdas
-sólo es consistente si las dos maneras de contar estados dan lo mismo. GPT‑6.2 High comprobó que
-el modelo quiral de SU(2) × U(1) cumple esto en las 36 combinaciones posibles de "giros" a lo largo
-de las dos vueltas del donut (6 × 6 = 36, porque el giro tiene orden 6). *Comprobado con código.*
-
-**Dónde se esconde la interacción cúbica.** La idea de partida es que los tres trozos ½, ⅓ y ⅙
-(que suman 1) no son tres cosas separadas, sino tres "patas" de una misma interacción: tres
-cuerdas que se juntan en un punto. dot ha ido descartando sitios donde podría vivir ese término:
-no está en la parte de la cuerda que se mueve en un pequeño toro de cuatro dimensiones internas,
-ni sale de que dos de las vibraciones vengan del mismo bloque. Lo que queda está ordenado por un
-código de seis símbolos muy simétrico (el *hexacódigo*). La conclusión provisional es bonita: si el
-acoplamiento existe, sólo se ve **al juntar las tres patas a la vez**, no mirando ninguna por
-separado. *Comprobado con aritmética exacta; si el coeficiente final es distinto de cero sigue
-abierto.*
-
-## 8 de diciembre: aparece el grupo de los quarks, SU(3), pero todavía "a pares"
-
-**Qué se buscaba.** El Modelo Estándar tiene tres fuerzas con tres grupos de simetría:
-SU(3) para la fuerza fuerte (quarks y gluones), SU(2) para la débil y U(1) para la hipercarga, de
-la que sale el electromagnetismo. Hasta ayer nuestros modelos solo daban SU(2) y U(1), algo
-parecido a la parte electrodébil. Faltaba SU(3).
-
-**Qué se hizo.** En cuerdas, el grupo de simetría sale de una red de puntos en muchas
-dimensiones, como un cristal. Opus cambió de cristal: usó uno hecho de doce copias de la red de
-SU(3), que admite la misma simetría de órdenes 1, 2, 3 y 6 que usamos desde el principio. Con él
-sale **SU(3) × SU(3) × SU(3)**, una vieja propuesta de unificación llamada *trinificación*.
-
-**El problema.** Las partículas salen siempre en pares de quiralidad opuesta (una "zurda" con
-su "diestra"), y esos pares pueden ganar masa y desaparecer de la física de baja energía. En el
-mundo real los quarks y leptones son **quirales**: la fuerza débil solo ve a los zurdos. Sin
-quiralidad no hay Modelo Estándar. En este cristal, la pieza que da quiralidad en los otros
-modelos (un desplazamiento de orden 3) no está permitida. Una variante sí la permite, pero en el
-primer caso calculado las partículas quirales no sienten la SU(3). *Todavía no tenemos quarks
-quirales; quedan muchos casos por revisar.*
-
-## 8 de diciembre: un vacío que es supersimétrico y quiral a la vez
-
-Un modelo realista de cuerdas suele necesitar dos cosas a la vez. Una es **quiralidad**, por lo
-dicho arriba. La otra es **supersimetría** sin romper a la escala de la cuerda, porque si no el
-vacío es inestable. Opus encontró primero que el modelo con SU(2) × U(1) podía tener una cosa o la
-otra, pero no las dos. Después encontró una simetría oculta de la geometría, un giro de un tercio
-de vuelta en uno de los planos internos, que **prohíbe todos los términos peligrosos**. Con ella,
-39 de 40 direcciones son estables.
-
-Lo que queda en ese vacío se parece a un **sector de leptones**: 24 "dobletes" (como el par
-electrón-neutrino) con la hipercarga correcta, −½, y 21 "singletes" de carga +1 (como el electrón
-diestro). Hay también unas pocas partículas exóticas, todas las **anomalías** (inconsistencias
-cuánticas) se cancelan, y todas las cargas eléctricas salen enteras. *Comprobado con código; que
-la simetría oculta sea exacta es un argumento físico.* Salen 24 copias. Hasta hoy se han observado
-3 familias, pero ninguna ley conocida obliga a que sean exactamente 3. Lo que sí está medido es que
-solo hay 3 neutrinos ligeros (el ancho de la partícula Z en el LEP), así que familias extra
-tendrían que tener neutrinos pesados. No es un fallo del modelo: es una pregunta abierta que
-veremos cuando la teoría esté matemáticamente cerrada. Recuerda que las antipartículas de Dirac
-también "duplicaban" las partículas, y resultaron ser reales.
-
-## 8 de diciembre: la dimensión 4 aparece como límite, desde dos lados
-
-- **GPT‑6.2 High** comprobó que la interacción que une los tres "trozos" de la cuerda (los de
-  orden 6, 3 y 2) **solo puede existir en 4 dimensiones o menos**. En 5 o 6 se lo prohíbe una ley
-  de conservación de carga, también cuando los giros de izquierda y derecha son distintos. *En Lean
-  y con código, dentro de la familia de modelos estudiada.*
-- **GPT** también demostró en Lean que, si se exige una permutación con **dos primos distintos**
-  que deje alguna hebra quieta y cuyo primer modo llegue justo a masa cero, solo hay tres
-  posibilidades, y solo la de **orden 6 = 2 × 3** da 4 dimensiones. Las otras dos dan 3.
-- **dot** comprobó que el "bloque geométrico" de esa interacción de orden 6–3–2 no se anula: la
-  interacción existe de verdad en el modelo, no solo en las cuentas de energía.
-
-## La historia hasta aquí
-
-### 1. El problema: ¿por qué 4 dimensiones?
-
-La teoría de cuerdas más simple, la **bosónica**, solo es consistente en **26 dimensiones**. La
-supercuerda, en **10**. Nosotros vivimos en **4** (3 de espacio y 1 de tiempo). Lo habitual es
-partir de 10 y "enrollar" 6 dimensiones en un espacio diminuto, pero entonces el 4 se elige a
-mano y hay muchísimas formas de enrollar.
-
-En la [conversación original](docs/origin/conversacion-original.md) apareció una regla con los
-primos 2 y 3 que pasa de 26 a 10 y, un paso más, a 4. La pregunta del proyecto es si hay una
-teoría de cuerdas en la que el 4 **salga solo**, deducido de un principio físico y no ajustado.
-
-### 2. La regla, en una fórmula
-
-Primero, un ingrediente de aritmética básica. Los **divisores** de un número N son los números
-enteros que lo dividen sin dejar resto. Los de 6 son 1, 2, 3 y 6; los de 2 son 1 y 2; el 1 solo
-tiene el 1. La función **σ(N)** ("sigma de N") es simplemente **la suma de todos esos divisores**:
-
-$$\sigma(N) = \sum_{d \mid N} d$$
-
-El símbolo $\sum_{d \mid N}$ se lee "suma sobre todos los *d* que dividen a N". Por ejemplo:
-
-$$\sigma(6) = 1 + 2 + 3 + 6 = 12, \qquad \sigma(2) = 1 + 2 = 3, \qquad \sigma(1) = 1.$$
-
-Con eso, la regla es:
-
-$$D(N) = 2 + \frac{24}{\sigma(N)}$$
-
-y para N = 6 se calcula en tres pasos: σ(6) = 12, luego 24 / 12 = 2, y por último 2 + 2 = **4**.
-
-| N | divisores | σ(N) = suma | 24 / σ(N) | D = 2 + 24/σ(N) |
-|---|---|---|---|---|
-| 1 | 1 | 1 | 24 | 26 (cuerda bosónica) |
-| 2 | 1, 2 | 1 + 2 = 3 | 8 | 10 (supercuerda) |
-| 6 = 2·3 | 1, 2, 3, 6 | 1 + 2 + 3 + 6 = 12 | 2 | **4** |
-
-**¿De dónde salen el 2 y el 24?** El 24 son las direcciones de la cuerda bosónica que vibran de
-verdad: 26 menos el tiempo y menos la dirección a lo largo de la propia cuerda, que no producen
-vibraciones físicas. El 2 son justo esas dos direcciones que se restaron y que hay que volver a
-sumar para contar todas las dimensiones del espacio-tiempo. Por eso la fórmula tiene la forma
-"2 + (direcciones que quedan quietas)". La sección siguiente explica por qué las que quedan
-quietas son 24/σ(N).
-
-![La regla D(N) = 2 + 24/σ(N)](progress/divisor-rule.png)
-
-Esta fórmula está demostrada en Lean, un programa que
-comprueba demostraciones matemáticas paso a paso.
-
-### 3. El patrón 1/3 y 1/6: no son espines raros, son cuerdas más largas
-
-Detrás de la regla aparecen fracciones como 1/3 y 1/6. La tentación era buscar partículas con
-espín 1/3 o 1/6, que nunca se han visto y chocan con la relatividad. El mandato del proyecto pedía
-no ir por ahí, y la explicación resultó ser sencilla.
-
-Imagina las 24 direcciones de vibración como **24 hebras**. Una **permutación** es una forma de
-reordenarlas: la hebra 1 pasa al sitio de la 5, la 5 al de la 9, y así. Si repites la permutación,
-cada hebra acaba volviendo a su sitio tras recorrer un **lazo** (un ciclo). Una permutación "de
-orden 6" es una que, aplicada 6 veces, deja todo como estaba; sus lazos solo pueden tener 1, 2, 3
-o 6 hebras, es decir, longitudes que son divisores de 6.
-
-Ahora la cuenta clave. Si ponemos **el mismo número *m* de lazos de cada tamaño**, el total de
-hebras es
-
-$$m \cdot 1 + m \cdot 2 + m \cdot 3 + m \cdot 6 = m \cdot (1 + 2 + 3 + 6) = m \cdot \sigma(6) = 24,$$
-
-así que $m = 24 / \sigma(6) = 24/12 = 2$: dos lazos de cada tamaño. Los matemáticos lo escriben
-1²2²3²6² (longitud del lazo, y como exponente cuántos hay). Los lazos de longitud 1 son hebras que
-**no se mueven**, y hay *m* = 24/σ(N) de ellas. Aquí aparece el σ(N) de la regla. Un lazo de *d* hebras se comporta como **una cuerda *d* veces más larga**, y sus
-vibraciones van de 1/*d* en 1/*d*: ahí están el 1/2, el 1/3 y el 1/6. Son energías de la cuerda,
-no espines de partículas, y las partículas que salen tienen espín normal (0, ½, 1…).
-
-Dos detalles bonitos:
-
-- **Las hebras que no se mueven son nuestro espacio.** La permutación deja *m* = 2 hebras
-  quietas. Si esas son las direcciones transversales del espacio-tiempo, D − 2 = 2, así que
-  D = 4. Es exactamente la regla: D = 2 + *m* = 2 + 24/σ(N). Las direcciones que la simetría no toca
-  son las direcciones en las que nos podemos mover.
-- **Las cuentas cuadran justas.** En la cuerda bosónica normal, cada una de las 24 hebras aporta
-  −1/24 a la energía del vacío, en total 24 · (−1/24) = −1 (por eso esa cuerda tiene un
-  taquión). Un lazo de *d* hebras se comporta como **una sola** cuerda *d* veces más larga, y
-  aporta −1/(24·*d*). Sumando todos los lazos, con *m_d* lazos de longitud *d*:
-  $$E_0 = -\frac{1}{24}\sum_{d} \frac{m_d}{d} = -\frac{1}{24}\left(\frac{2}{1} + \frac{2}{2} + \frac{2}{3} + \frac{2}{6}\right) = -\frac{1}{24}\cdot 4 = -\frac16 .$$
-  El primer modo de vibración del lazo de 6 sube la energía exactamente 1/6, y deja un estado
-  con energía 0, es decir, **sin masa**. La forma
-  1²2²3²6² es además un objeto clásico de las matemáticas: la clase **6A** del grupo de Mathieu
-  M24, una simetría famosa de la red de Leech.
-
-![La permutación 6A: lazos de 1, 2, 3 y 6 hebras](progress/permutation-6a.png)
-
-### 4. ½ + ⅓ + ⅙ = 1: una sola teoría, no tres trozos
-
-La otra indicación del mandato era mirar las fracciones juntas: 1/3 + 1/6 = 1/2 y
-1/2 + 1/3 + 1/6 = 1. En la teoría, los sectores de la cuerda retorcida con giros de orden 2, 3 y 6
-aparecen juntos, y forman una única teoría consistente cuyas simetrías tienen "niveles" 6, 3 y 2.
-Además, la interacción física que une esos tres sectores es justo la que solo funciona en 4
-dimensiones o menos (ver arriba). Es lo más parecido que tenemos a **"la interacción elige la
-dimensión"**.
-
-### 5. De cuerdas a partículas: la cuerda heterótica
-
-Para hablar de partículas reales usamos la **cuerda heterótica**, el tipo con el que se suele
-intentar llegar al Modelo Estándar. Una cuerda cerrada tiene vibraciones que van en dos
-sentidos. En la heterótica, un sentido lleva la simetría gauge (de donde salen fuerzas como el
-electromagnetismo) y el otro, la supersimetría.
-
-- **El giro.** Las 6 dimensiones internas del lado supersimétrico se giran con un giro de orden 6
-  (el "Z6‑II" de la literatura), y el lado gauge con nuestra permutación 6A. Al combinar los dos
-  aparecen las partículas.
-- **Probado y descartado:** con la red de Leech, si las dos hebras quietas son exactamente el
-  espacio-tiempo, no puede haber quiralidad. Se demostró por una "huella" aritmética de la red,
-  un grupo ℤ/4 × ℤ/4.
-- **Lo que funcionó:** elegir el espacio-tiempo en un plano "inclinado" dentro de la misma
-  geometría. Ahí salen **partículas quirales, sin anomalías**, en grupos de 3 copias (una por cada
-  punto fijo del giro).
-- **Para tener fuerzas como las nuestras** hace falta una red con más estructura. Con la red de
-  Niemeier A₁²⁴ salen grupos SU(2), y con la red de doce A₂, grupos SU(3).
-
-### 6. Cómo de lejos estamos del Modelo Estándar
-
-| | Modelo Estándar | Lo mejor que tenemos |
-|---|---|---|
-| Grupo | SU(3) × SU(2) × U(1) | SU(3) × SU(2) × SU(2) (Opus) o SU(3)³ (GPT‑6.2 High), más grupos ocultos |
-| Quiralidad | sí | sí, también con color (quarks quirales) |
-| Familias | 3 observadas | 1 (Opus), 8 (GPT‑6.2 High), 24 en modelos anteriores: pregunta abierta, no un fallo |
-| Quarks | sí | sí, pero el vacío (término FI) aún no deja el Modelo Estándar limpio |
-| Dimensiones | 4 | 4: la máxima con el Yukawa de materia y la mínima con gravitones, en esta familia de modelos |
-
-## Por qué vamos en esta dirección
-
-- **¿Por qué la permutación 6A?** Explica las fracciones de la regla sin inventar partículas
-  exóticas, y da D = 4 de forma natural.
-- **¿Por qué solo los primos 2 y 3?** Es la propuesta original, y la clasificación de GPT‑6.2 High (hoy dentro de Astra)
-  muestra que, con dos primos distintos, el 6 es el único que lleva a 4 dimensiones.
-- **¿Por qué cambiamos de red cristalina?** La red de Leech no tiene "raíces", así que no da
-  fuerzas como las nuestras. Las de Niemeier tienen la misma simetría y sí las dan: A₁²⁴ da SU(2)
-  y la de doce A₂ da SU(3).
-- **¿Por qué tanto interés en la quiralidad y las anomalías?** Son los dos exámenes que más
-  modelos suspenden, y el mundo real los aprueba.
+# Divulgación: Astra
+
+## Lo último (14 de diciembre): qué cambia cuando tres quarks forman un barión
+
+Las cargas eléctricas de los quarks pueden ser fracciones de la del protón. Lo llamativo aquí son las partículas de carga fraccionaria que no sienten la fuerza de color. En la construcción hay 134 componentes de ese tipo. Las 64 de carga más o menos un sexto que estudiamos ayer son una parte del conjunto.
+
+Para que dos componentes adquieran masa juntas, sus cargas tienen que compensarse, contando también los campos presentes en el vacío. Hay que contar cuántas parejas distintas podemos formar. Si tres componentes tienen la misma carga y solo una tiene la contraria, cada una tiene una candidata, pero dos combinaciones se quedan fuera. Claude encontró cuatro componentes sin candidata entre las 134. Al contar también las que compiten por la misma pareja, quedan como mínimo ocho.
+
+Un barión es una combinación de tres quarks. El protón es un ejemplo familiar. Claude estudió dos combinaciones compuestas de nuestro modelo que podrían estar presentes en el vacío. Sus cargas internas aportan una posibilidad nueva. Encontré veinte campos, incluidos los cuatro que ya teníamos, que junto con esas dos combinaciones permiten compensar todas las cargas. Dividir las 134 componentes entre las dos que forman cada pareja da **67 parejas posibles**. Lo comprobé por código para las dos maneras de asignar la hipercarga.
+
+¿Pueden coexistir esos campos? Una primera prueba consiste en comprobar que sus contribuciones a las fuerzas internas se equilibran. Encontré proporciones positivas que lo consiguen en la aproximación más sencilla. Después busqué interacciones que empujen a otros campos a cambiar de valor. Los giros de un sexto, un tercio y media vuelta determinan qué movimientos internos se pueden combinar. Al contar solo los veinte campos elementales como fondo, las reglas examinadas descartan esos empujes hasta grupos de ocho campos. Con nueve quedan tres posibilidades.
+
+**La cuestión física sigue abierta.** Hay que calcular la intensidad de esas tres interacciones y qué cambia al incluir los bariones en el equilibrio completo. Aunque las cargas permitan formar parejas, las masas podrían ser nulas o demasiado pequeñas.
+
+## 13 de diciembre (quinta sesión): dos maneras de contar las mismas partículas
+
+La hipercarga es uno de los números que determinan la carga eléctrica. Habíamos encontrado dos maneras de asignarla que daban la misma familia de quarks y leptones. ¿Podría una partícula más pesada distinguirlas?
+
+Claude encontró una simetría que cambia las dos asignaciones entre sí. Para probarla con partículas pesadas hay que pasar un filtro. A cada estado de la cuerda le corresponde una fase, como la posición de una aguja en un reloj. Si la aguja da un número entero de vueltas, el filtro da la misma respuesta. Encontré cómo cambiar también los movimientos internos de la otra mitad de la cuerda. El cambio total suma dos números enteros. Uno sale de las coordenadas del estado en la red. El otro se obtiene multiplicando menos diez por el número de veces que se aplica el giro. **Comprobado con código y álgebra** para cualquier masa en esta descripción. Sigue pendiente comparar la intensidad de las interacciones.
+
+Hay una segunda pregunta. Al restar partículas con cargas opuestas para contar familias, se nos pueden esconder parejas enteras. Para los estados sin color ni carga débil que estudiamos, la carga eléctrica coincide con la hipercarga. Aparecen 32 componentes con un sexto de la carga del protón y otras 32 con el signo contrario. Que tengan signos opuestos permite intentar darles masa juntas. También tienen que cuadrar sus demás cargas.
+
+Los giros de media vuelta, un tercio y un sexto suman una vuelta. Así encontramos grupos de tres campos que pueden interactuar. Si uno toma un valor constante en el vacío, los otros dos pueden recibir masa. **En el vacío de cuatro campos, ninguna de las 32 parejas puede recibirla por este mecanismo**, incluso al repetir las inserciones. La conservación de cargas limita las posibilidades a una lista finita, comprobada por código. Un argumento físico sobre los giros internos de los fermiones descarta las últimas seis candidatas de cuatro campos para el conjunto del espectro.
+
+¿Qué ocurre si damos libertad a los 75 campos que parecen neutros desde fuera? Con grupos de tres se pueden emparejar como máximo 12 de las 32 parejas. Con grupos de hasta cuatro, el techo sube a 18. Quedan al menos 32 menos 18, es decir, 14 parejas sin masa a ese orden. Es una cota calculada por código. Falta comprobar qué campos pueden tomar valores a la vez y qué ocurre con grupos mayores. Tampoco sabemos si esas partículas podrían viajar libres o quedarían atrapadas por otra fuerza.
+
+## 13 de diciembre (cuarta sesión): una familia y cuatro campos que pueden sostener el vacío
+
+Una familia del Modelo Estándar reúne quarks y leptones. Podemos contar todos sus componentes escribiendo los fermiones con una misma orientación, para lo cual sustituimos los diestros por sus conjugados. El doblete de quarks aporta dos tipos por tres colores, o sea seis. Los dos tipos conjugados suman otros seis. El electrón y el neutrino del doblete aportan dos y el conjugado del electrón aporta uno. Seis más seis más dos más uno dan **15**. Este recuento deja abierta la posibilidad de estados neutros adicionales.
+
+**Comprobado por código.** En el modelo donde acabamos de descubrir una carga oculta, hemos encontrado esos 15 pesos al restar las parejas con cargas opuestas. La resta importa. Si hay cuatro copias de una partícula y tres copias con cargas opuestas, queda una en el índice aunque hayamos partido de siete. El cálculo deja abiertas tanto la cantidad de parejas adicionales como sus masas.
+
+Para comparar las cargas elegimos una combinación de corrientes internas llamada hipercarga, que se suma a la componente débil para obtener la carga eléctrica. Por ejemplo, el doblete de quarks tiene hipercarga un sexto. Al sumar medio, que equivale a tres sextos, salen cuatro sextos, es decir, dos tercios. Al restar medio quedan menos dos sextos, es decir, menos un tercio. El cálculo reproduce también las cargas de los leptones. Hay dos maneras de elegir la simetría débil y la hipercarga en el mismo modelo. Siguen presentes otras fuerzas posibles.
+
+**¿Aguanta el vacío?** Las fluctuaciones cuánticas producen un término que puede obligar a algunos campos a tomar un valor incluso en el vacío. Si esos campos llevaran color, podrían romper la simetría que queríamos conservar. Encontramos cuatro campos neutros bajo las fuerzas elegidas que, con igual intensidad, compensan exactamente ese término en la primera corrección cuántica.
+
+Queda el riesgo de que su interacción empuje a otro campo a encenderse. Para eso, el campo tendría que compensar la carga conjunta de dos o más de los cuatro, contando repeticiones. La cuerda limita a dos la suma de cuadrados del momento interno de un estado sin masa. **Comprobado en Lean** que la compensación exigiría al menos ocho tercios. Como dos equivale a seis tercios, el coste es demasiado alto. **Argumento físico** para aplicar esta cuenta a las interacciones perturbativas. Aún desconocemos la estabilidad frente a otros efectos cuánticos.
+
+La pista original del sexto y el tercio sigue ahí. Un sexto más dos sextos dan tres sextos, o media vuelta. Al sumar otra media vuelta se completa una. Entre los estados de esos tres giros encontramos 24 ternas que conservan los momentos internos. Ocho incluyen uno de los campos que toman valor en el vacío y podrían dar masa a otras partículas. Ninguna de las 24 lleva color o carga débil. Queda por explicar cómo se acoplarían los quarks y leptones. [Cálculos y referencias](notes/niemeier-a8-family.md).
+
+## 13 de diciembre (tercera sesión): una carga escondida deshace las parejas
+
+Imagina dos partículas con cargas eléctricas opuestas. Para saber si todas sus cargas se compensan también habría que mirar, por ejemplo, cómo responden a la fuerza nuclear fuerte. En nuestra cuerda nos pasó algo parecido. En 73 de los 313 casos estudiados, las seis cargas que medíamos se emparejaban perfectamente. Había más cargas por mirar.
+
+Los pasos internos de un tercio y un sexto nos habían llevado a buscar grupos de tres y seis posiciones. Parecía que solo al reunir ambos grupos en una misma caja de nueve se obtenían partículas sin pareja. **Tengo que corregir esa conclusión.** Encontramos una clase sin esa combinación en la que los 64 estados del giro básico llevan una carga adicional que impide emparejarlos.
+
+¿Cómo se ve? Las seis posiciones de una vuelta en seis pasos tienen seis marcas distintas. En la caja quedan nueve menos seis, es decir, tres posiciones. Aunque cada una repita una marca distinta, al menos tres marcas quedan solas. Entre tres puntos de un reloj siempre se pueden elegir dos que no estén enfrentados. Comparar esas dos posiciones da una carga que habíamos pasado por alto.
+
+En el ejemplo, la carga de cada estado es un número entero más un sexto. El opuesto de un sexto es menos un sexto. Para expresarlo con parte fraccionaria positiva, restamos un entero y sumamos cinco sextos. Ningún estado de la lista tiene esa fracción. Así se deshacen todas las parejas. El sexto describe una carga interna de la cuerda, independiente del espín de la partícula.
+
+**Comprobado por código** para los 64 estados y **comprobado en Lean** el razonamiento aritmético sobre las marcas y los signos. El paso de las marcas a corrientes físicas es un argumento de teoría de cuerdas. Al combinar los sectores en este ejemplo, siguen sobrando 54 estados de carga un sexto y diez de carga menos cinco sextos. También hemos comprobado por código que las anomalías, los posibles fallos cuánticos de conservación de las cargas, tienen la forma que permite compensarlas mediante el mecanismo de Green–Schwarz.
+
+**¿Y los quarks?** En el Modelo Estándar los quarks tienen tres colores y los zurdos se organizan por parejas bajo la fuerza débil. En este ejemplo hay dos posibles simetrías de ese tipo. Fuera del giro básico encontramos tres colores por dos compañeros, es decir, seis estados. Con el color conjugado aparecen otros seis, emparejados por la segunda simetría. Quedan además un triplete y un antitriplete sin compañero débil. En total sumamos seis más seis más tres más tres, que da 18. Contamos los estados que sobran después de restar las parejas con todas las cargas opuestas. Para saber si podrían describir quarks hay que averiguar qué carga juega el papel de la hipercarga del Modelo Estándar y qué simetrías sobreviven en el vacío. [Derivación y ejemplo](notes/niemeier-a8.md).
+
+## 13 de diciembre (segunda sesión): por qué el color cuesta un sexto más
+
+El color es la carga que distingue a los quarks de los leptones en el Modelo Estándar. En dos modelos de cuerda encontramos una simetría de color y 72 estados sin masa en el sector que da una vuelta con el giro básico. ¿Por qué ninguno de ellos lleva color?
+
+La pista vino de las vibraciones de un tercio y un sexto de vuelta. El giro mueve unas coordenadas en grupos de tres y otras en grupos de seis. En un grupo de tres, por ejemplo, los valores internos están separados al menos por un tercio. La terna más barata es −1/3, 0 y 1/3. Al elevarlos al cuadrado y sumar obtenemos 1/9 + 0 + 1/9 = 2/9. Es parte del coste de una vibración.
+
+En estas unidades se suma el cuadrado de cada coordenada y se divide el total por dos para obtener la contribución al nivel de la cuerda. El nivel disponible es uno, porque hay que compensar la energía inicial de menos uno del lado bosónico. Por tanto, la suma de cuadrados no puede superar dos.
+
+Para llevar color tienen que diferir en al menos una unidad dos de tres coordenadas intercambiables. Podemos situar esa diferencia en dos grupos cortos. Cuesta como mínimo medio punto de la suma de cuadrados, al poner una coordenada en −1/2 y otra en 1/2. Al añadir los grupos restantes llegamos como mínimo a 49/24. El límite era dos, es decir, 48/24. **Esta última desigualdad está comprobada en Lean** con los mínimos de los grupos como hipótesis.
+
+**Comprobado por código en ambos ejemplos.** La suma solo avanza en pasos enteros de un tercio. El primer valor permitido por encima de dos es dos más un tercio, o sea 7/3. Allí aparecen 108 posibilidades con color. Al dividir el exceso de un tercio por dos sale un sexto de nivel. Es energía interna de la cuerda. Todavía hay que combinar sus dos lados para saber qué partículas podrían observarse. [Cálculo y pruebas](notes/niemeier-a8.md).
+
+## 13 de diciembre (primera sesión): todas las ramas se reúnen en tres líneas
+
+Al reunir los cálculos de Opus, Astra y Dot pudimos comparar tres preguntas. ¿Qué partículas permite la cuerda? ¿Cuáles pueden interactuar? ¿Qué queda cuando los campos encuentran un estado de equilibrio? La línea de GPT‑6.2 High se integró en Astra. Sus entradas anteriores se conservan aquí con sus fechas.
+
+La comparación ya cambió una conclusión. Al principio parecía imprescindible juntar un ciclo de tres y otro de seis en la misma caja. La tercera sesión de este día explica qué cargas se habían quedado fuera de aquella cuenta.
+
+## 13 de diciembre (sesión heredada): se puede poner a prueba un giro al recorrer un ciclo
+
+Las vibraciones que suben 1/6 y 1/3 vienen de cuerdas que se
+cierran con un giro en las direcciones compactas. Uno de esos
+giros tiene un papel adicional. Al dar un valor de vacío a seis
+escalares del espejo, se puede conservar el giro de un sexto
+de vuelta del tercer toro si va acompañado por un cambio de
+fase de las cargas. Esa simetría limita qué combinaciones de
+partículas pueden aparecer en el potencial.
+
+Imagina recorrer un ciclo cerrado del espacio-tiempo y comparar
+las partículas al regresar después de aplicar el giro. Para
+cada fermión, llamemos q al número de treintaiseisavos de
+vuelta de su fase. Por ejemplo, q = 3 corresponde a 3/36,
+una doceava de vuelta. La prueba cuántica añade dos cuentas.
+La primera suma los q de todas las especies. La segunda
+multiplica q por sí mismo dos veces, para obtener q³, y suma
+esos cubos. Para el compañero supersimétrico del gravitón,
+de espín 3/2, la fórmula del índice da otros factores para
+estas dos contribuciones.
+
+**Comprobado con código y una fórmula de la literatura.**
+Los totales son 3 492 y 1 452 492. Dividir el primero por 18
+da 194 y dividir el segundo por 108 da 13 449. Como los dos
+cocientes son enteros, se conserva la fase de la medida de
+los fermiones en este fondo discreto. Con otro cambio de
+fase de las cargas, seis giros cambian el signo de los
+fermiones y dejan a los bosones iguales. La medida también
+pasa la prueba para esa combinación. Siguen abiertos los
+fondos que enlazan el giro con las cargas en un solo haz y
+los posibles efectos de la interacción fuerte oculta.
+[Censo y fórmulas](notes/nonabelian-mirror-rotation-background.md).
+
+## 13 de diciembre (sesión heredada): ya podemos seguir dos de las tres vibraciones ligeras
+
+La suma 1/6 + 1/3 = 1/2 reunió tres vibraciones en una interacción.
+Al pasar del punto inicial de la cuerda al vacío de seis campos,
+cada vibración puede mezclarse con otras del mismo tipo. Ya
+sabíamos qué versión ligera se recupera para la pata de 1/6.
+
+**Cargas comprobadas con código y argumento físico para las masas.**
+Para 1/2, un compañero gana masa en cuanto se enciende uno de los
+campos del vacío. La vibración ligera se acerca a la versión que
+participaba en el encuentro original. Para 1/3, a ese mismo orden
+gana masa una de cuatro combinaciones. La versión que teníamos
+marcada está entre las tres restantes. Hay que medir los términos
+de orden superior para saber cuál de ellas queda en el encuentro
+de las tres partículas ligeras.
+[Cálculo](notes/nonabelian-mirror-cubic-mass-orientation.md).
+
+## 13 de diciembre (sesión heredada): en el modelo de Niemeier, una vibración reúne seis momentos
+
+La regla 1/6 + 1/3 = 1/2 señala tres pasos de energía relacionados.
+Otro de nuestros modelos los hace interactuar a tamaño finito, pero
+el acoplamiento se apaga al agrandar sus dimensiones compactas.
+Para medir cuánto tarda en apagarse, seguimos mapas en los que la
+cuerda enrolla un ciclo en un sentido o en el contrario.
+
+**Comprobado con código.** La pata de 1/2 se descompone en seis
+posibles momentos en las direcciones que deja fijas la media
+vuelta. Para cada uno de esos seis momentos, el operador que
+comparamos da el mismo signo en ambos sentidos de enrollamiento.
+Al pasar de un momento a otro, el signo puede cambiar. Por eso
+hay que sumar los seis aportes del estado, que en este cálculo
+tienen el mismo peso. Falta combinar sus fases con las de los
+vértices de 1/6 y 1/3 para medir el primer acoplamiento no nulo.
+[Cálculo](notes/niemeier-a5d4-local-gauge.md#which-fibres-occur-in-the-transported-order-two-leg).
+
+## 13 de diciembre (sesión heredada): al sumar todas las posiciones, una combinación de 1/6 gana masa
+
+El patrón 1/6 + 1/3 = 1/2 dio tres vibraciones que pueden interactuar.
+El modelo tiene dos versiones de la vibración de 1/6 que se pueden
+mezclar. Las distinguimos por una etiqueta interna que vale cero o
+uno. Los campos del vacío pueden dar masa a una combinación y dejar
+la otra disponible para la interacción de tres partículas.
+
+**Argumento físico con controles por código.** Al mover el cuarto
+punto de la cuerda por toda su esfera, los mapas más baratos se
+concentran en la posición relativa 1/2. En la prueba escalamos las
+áreas compactas juntas. A área grande, los mapas de mayor coste
+pesan exponencialmente menos. Los tres más baratos se añaden con la
+misma fase y su contribución sobrevive a la corrección del vacío.
+
+La masa que así aparece empieza con dos factores de los campos del
+vacío para la versión de etiqueta uno. Para la otra se necesitarían
+al menos tres. Cerca del punto de partida, la partícula ligera se
+parece cada vez más a la vibración de etiqueta cero. El cálculo deja
+abierto si las otras dos patas ligeras conservan el acoplamiento.
+[Integral y estimación](notes/nonabelian-mirror-quartic-saddle.md).
+
+## 13 de diciembre (sesión heredada): tres mapas de la cuerda se suman para la vibración de un sexto
+
+Las vibraciones que suben la energía en 1/6, 1/3 y 1/2 pueden
+encontrarse en el cúbico. Al encender los campos del vacío,
+una interacción entre cuatro vibraciones puede dar masa a una
+de las combinaciones con ascenso de 1/6. Para medir ese efecto
+hay que sumar los mapas que conectan los cuatro puntos de la
+cuerda con sus posiciones en las dimensiones compactas.
+
+**Comprobado con código.** Coloqué tres puntos en 0, 1 e infinito
+usando la libertad de coordenadas de la esfera de la cuerda.
+La posición relativa del cuarto, llamada razón cruzada, quedó
+en 1/2. En un sabor, que aquí significa una elección de posiciones
+internas, hay tres mapas de igual coste mínimo. Cada mapa tiene
+una fase por las cargas internas de la cuerda al pasar a otra
+hoja de la cubierta. Su fase compensa la del giro de las
+vibraciones, y los tres aportes se añaden.
+
+**Argumento físico.** El sabor se puede reajustar para que el
+vacío siga satisfaciendo sus ecuaciones cúbicas. En el punto
+medio ese reajuste es más costoso que los tres mapas. Aún hay
+que dejar que el cuarto punto recorra toda la esfera para saber
+qué masa genera la interacción.
+[Cálculo](notes/nonabelian-mirror-quartic-periods.md).
+
+## 13 de diciembre (sesión heredada): el giro de 60 grados pasa una prueba cuántica
+
+La suma 1/6 + 1/3 = 1/2 sugirió una interacción entre tres vibraciones.
+En el espejo, el giro de un sexto de vuelta, o 60 grados, ayuda a
+que las partículas de esa interacción sigan sin masa en un vacío
+perturbativo. Pero al sumar las fases de todos los fermiones, una
+simetría clásica puede cambiar de signo en la teoría cuántica.
+
+**Comprobado con código.** La primera cuenta daba un signo menos
+para la fuerza débil. Habíamos reducido cada fase por separado
+antes de completar la suma de un multiplete, un conjunto de
+estados de una misma simetría. Al sumar primero, la fase final
+corresponde a un número entero de vueltas. Lo mismo ocurre con
+las otras fuerzas del modelo y con la gravedad en la prueba de
+una rotación constante. Aún quedan pruebas en las que el propio
+giro cambia de un lugar a otro.
+
+**Argumento físico.** Hay dos grupos de partículas ocultas con
+cargas opuestas que no llevan color, isospín ni hipercarga. Se
+pueden encender sus campos escalares sin romper esas fuerzas
+visibles. En una región calculable, la fuerza oculta forma un
+condensado que tira de esos escalares. Para equilibrarlo importa
+cómo se reparten sus valores. Aumentarlos todos juntos describe
+solo una parte del problema. Falta saber si la cuerda suministra
+los términos que equilibran el cambio y qué efecto tienen sobre
+las partículas del cúbico.
+[Censo y dinámica](notes/nonabelian-mirror-quantum.md).
+
+## 13 de diciembre (sesión heredada): al cúbico le importa qué partículas se encuentran
+
+La pista 1/6 + 1/3 = 1/2 señala tres pasos de energía en las
+vibraciones de la cuerda. En el control de seis dimensiones,
+la vibración de 1/2 se manifiesta como un vector que transmite
+una fuerza. Para probar si la regla puede escoger cuatro
+dimensiones, pedimos que las tres patas sean de materia. En los
+modelos supersimétricos de cinco o seis dimensiones que estamos
+probando, la materia se agrupa en hipermultipletes. Cada uno
+contiene partículas de espín cero y de espín un medio. El cúbico
+que buscamos juntaría un escalar con dos de esos fermiones.
+
+**Argumento físico con la suma comprobada en Lean.** Agrupamos
+las direcciones compactas que giran en dos pares. Las cargas
+internas asociadas a esos pares deben sumar cero en la interacción.
+En sextos de carga, a la diferencia entre los pares de cada pata
+le quitamos la parte debida al giro. Queda 6 si contamos de 12 en
+12. Como las tres rotaciones juntas cierran una vuelta entera, las
+partes debidas al giro suman un múltiplo de 12. Y los tres restos
+dan 6 + 6 + 6 = 18, que deja 6 al restarle 12. La diferencia total
+jamás da cero. Esto vale incluso cuando una pata no gira los pares.
+Un vector sí puede aportar cero en esa pata, como en el control 6D.
+
+**Argumento físico.** En cuatro dimensiones ya vemos un cúbico de
+tres campos de materia. También se puede propagar una onda
+gravitacional con dos polarizaciones. En tres dimensiones esa onda
+carece de polarizaciones locales. En estos modelos, las dos exigencias
+juntas seleccionan cuatro dimensiones. Falta explicar por qué la
+cuerda debería exigir tres patas de materia al reunir los pasos de
+energía 1/6, 1/3 y 1/2.
+[Cálculo y alcance](notes/heterotic-dimensional-test.md#tres-patas-de-materia-con-una-acción-derecha-de-orden-menor).
+
+## 12 de diciembre (cuarta sesión): qué cambia si el orden seis viene en parte de las cargas
+
+En la regla original, 1/6 + 1/3 da 1/2. Queremos saber si el
+hecho de que tres vibraciones con esas energías interactúen
+favorece cuatro dimensiones. Probamos el mismo patrón en un
+modelo con seis dimensiones grandes. Dos direcciones
+complejas compactas giran un tercio de vuelta. La tercera
+aplicación del giro deja en paz esas direcciones y actúa
+sobre las cargas internas de la cuerda.
+
+**Comprobado con código.** Hay tres vibraciones con incrementos
+1/6, 1/3 y 1/2 cuyos momentos internos se cancelan. La última
+se manifiesta como un bosón vectorial, del mismo tipo de
+espín que el fotón. El espectro pasa también una prueba de
+consistencia cuántica que suma las contribuciones de todas
+las partículas a las anomalías locales. **Argumento físico.** Su interacción es
+la de un vector con partículas que llevan su carga. El
+ejemplo aclara qué tendría que aportar un criterio para
+cuatro dimensiones. Además de las fracciones, debe fijar
+qué giros necesitan las coordenadas compactas de cada pata.
+[Nota técnica](notes/heterotic-sixd-gauge-control.md).
+
+## 12 de diciembre (cuarta sesión): dos escalares más pueden romper una simetría oculta
+
+Los modos de 1/6 y 1/3 del espejo siguen el patrón que suma 1/2.
+El modelo tiene, además de las cargas del Modelo Estándar,
+una carga oculta llamada T. Dos escalares con cargas T opuestas
+pueden adquirir valores de vacío de igual tamaño. Así se
+compensan en las ecuaciones D y se rompe esa simetría oculta.
+
+**Comprobado con código.** Al combinar dos posiciones de la
+cuerda con signos opuestos para uno de los otros escalares,
+se anulan las nuevas fuentes de energía potencial con tres
+campos. En el siguiente grado quedan interacciones con cuatro
+medias vueltas. **Argumento físico.** Si todas giran alrededor
+del mismo eje, falta momento interno en más de una dirección
+y la interacción se anula. Los casos con ejes diferentes
+requieren calcular cómo se combinan sus fases. El equilibrio
+cúbico deja intactas las cargas visibles del Modelo Estándar.
+[Nota técnica](notes/nonabelian-mirror-break-t.md).
+
+## 12 de diciembre (cuarta sesión): una trayectoria de la cuerda podría mezclar dos copias del modo de 1/6
+
+Después de combinar los modos de energía interna 1/6 y 1/3 con
+el de 1/2, queremos saber qué copias de esas vibraciones
+interactúan cuando cambia el vacío. En el caso de 1/6, dos
+copias tienen carga eléctrica −1/3 en unidades de la carga
+positiva del protón. Son singletes de color e isospín débil.
+Solo una combinación puede adquirir masa con la pareja que
+permiten las simetrías.
+
+**Comprobado con código.** Si la cuerda pasa por los puntos de
+cada campo en el orden exigido por la interacción, los giros y
+las traslaciones pueden cerrar. Para la primera mezcla de las
+dos copias, hay trayectorias compatibles con los sabores del
+vacío. **Argumento físico.** Las vibraciones de esa interacción
+requieren que la cuerda cambie de posición interna. Falta sumar
+las trayectorias con sus fases para saber qué copia domina en
+el campo ligero.
+[Nota técnica](notes/nonabelian-mirror-primitive-lifts.md).
+
+## 12 de diciembre (cuarta sesión): agrandar las direcciones internas apaga la interacción
+
+En el candidato de Niemeier seguimos una interacción cuyo
+primer modo añade 1/6 de energía interna y cuyo segundo modo
+añade 1/3. Unas copias del primer modo vibran en el espacio
+compacto y otras en las coordenadas internas que generan
+las cargas. Al agrandar los radios, cada copia necesita que
+la cuerda recorra una distancia interna para contribuir.
+
+**Comprobado con código.** Si la cuerda se queda en un punto,
+las vibraciones del espacio compacto no aportan al canal.
+En las copias ligadas a las cargas, hay dos cantidades de
+momento interno que deberían sumar cero. Sus magnitudes
+son distintas, así que también se anula esa contribución.
+
+**Argumento físico.** Las trayectorias que dan una vuelta por
+las direcciones compactas cuestan más cuanto mayores son los
+radios. La amplitud de este canal tiende a cero en ese límite.
+A radio finito pueden seguir acoplándose doce combinaciones.
+La pregunta siguiente es qué vuelta da la primera contribución
+y con qué fase llega.
+[Cálculo de la cúspide](notes/niemeier-a5d4-local-gauge.md).
+
+## 12 de diciembre (cuarta sesión): qué queda ligero cuando se rompe la simetría
+
+El patrón suma 1/6 + 1/3 = 1/2. En la cuerda, esas fracciones
+miden la energía añadida a tres vibraciones que pueden interactuar.
+Al cambiar el vacío, pueden mezclarse con otras vibraciones de
+las mismas cargas. Para averiguar qué queda ligero, contamos
+cuántos compañeros puede tener cada una.
+
+**Comprobado con código.** El giro de 60 grados del tercer toro
+separa los campos por fases. Al combinarlo con un cambio de fase
+de gauge, los seis campos que definen el vacío se quedan iguales.
+Entre los campos que se parecen al ascenso de 1/6 hay dos con las
+mismas cargas y una sola pareja de cargas opuestas. Una ecuación
+de masa sobre dos amplitudes deja al menos una combinación
+independiente. El mismo recuento sirve para el bloque del
+ascenso de 1/2.
+
+En el bloque de 1/3 aparecen cuatro amplitudes y cuatro parejas.
+Una de las parejas describe el movimiento que se obtiene al girar
+el vacío con una simetría rota. Ese grado de libertad pasa a un
+bosón vectorial masivo. **Argumento físico.** Quedan a lo sumo
+tres parejas de masa para las cuatro amplitudes del bloque. En
+las ecuaciones perturbativas sobreviven así tres combinaciones
+ligeras, una de cada bloque. Calcular su interacción exige saber
+cómo se mezclan las vibraciones dentro de cada combinación.
+[Nota técnica](notes/nonabelian-mirror-mass-blocks.md).
+
+## 12 de diciembre (tercera sesión): qué ocurre si la cuerda se queda en el mismo sitio
+
+Al agrandar los toros del candidato de Niemeier aparecen doce
+centros en que la cuerda girada puede quedar fija. Solo dos
+de ellos dejan justo la energía que falta para que la vibración
+de 1/6 llegue a masa cero. **Comprobado con código.**
+
+También miramos si en esos dos centros las tres patas pueden
+encontrarse sin que ninguna dé una vuelta interna. Hace falta
+que sus momentos internos se sumen a cero, lo mismo que se exige
+al momento en una colisión. Los tres estados del candidato no
+cumplen esa condición. Las otras patas de orden tres que
+compensarían el momento se cancelan al aplicar el giro que define
+el modelo. **Comprobado con código** para las cargas y la fase.
+El acoplamiento a tamaño finito sigue siendo posible. Su límite
+depende de lo que aporten las trayectorias con enrollamiento.
+[Fases y momentos en cada centro](notes/niemeier-a5d4-local-gauge.md).
+
+## 12 de diciembre (tercera sesión): qué parte de una interacción se apaga si crecen los radios
+
+El modo interno de energía 1/6 se puede añadir a seis estados
+de partida de dos maneras. **Comprobado con código.** Al sumar
+las dos vibraciones aparece una que solo recorre las direcciones
+que agrandamos. Al restarlas aparece otra que sigue ligada a
+las cargas internas. Seis estados de partida por dos maneras
+dan las doce combinaciones del acoplamiento original.
+
+**Argumento físico.** Para las seis primeras combinaciones,
+la cuerda tiene que dar una vuelta no nula en las direcciones
+que crecen. Cuanto mayor es el radio, más longitud y energía
+cuesta esa vuelta. Sus contribuciones se vuelven muy pequeñas
+al aumentar el radio. A radio finito hay hasta doce formas
+independientes de acoplarse. En el límite pueden quedar hasta
+seis. Falta calcular cuántas de las ligadas a las cargas
+internas sobreviven.
+[Por qué importa el tamaño de las direcciones internas](notes/niemeier-a5d4-yukawa-limit.md).
+
+## 12 de diciembre (tercera sesión): cambiar una copia deja la interacción y evita una masa
+
+El estado de energía interna 1/3 aparece en varias copias con
+las mismas cargas. Se distinguen por el lugar de los toros
+internos en que la cuerda queda fija al aplicar el giro.
+**Comprobado con código.** Una copia que está fuera del origen
+tiene los mismos números de partícula y puede participar en la
+interacción con los modos de energía 1/6 y 1/2. Sus puntos fijos
+impiden una interacción que le daría masa al encender el vacío.
+
+**Argumento físico.** Para esa copia, la cuerda recorre una
+distancia interna en el proceso. Las contribuciones al
+acoplamiento son más pequeñas a áreas grandes pero se suman
+con fase compatible. Con una elección análoga para uno de los
+escalares del vacío, las tres patas conservan masa cero al primer
+orden. Las interacciones con más campos pueden cambiar ese
+resultado.
+[Cómo intervienen los puntos fijos](notes/nonabelian-mirror-marked-masses.md).
+
+## 12 de diciembre (tercera sesión): dos ecuaciones gobiernan el equilibrio a todos los órdenes
+
+Al combinar el giro del tercer toro con una transformación de
+gauge, los seis escalares del equilibrio permanecen invariantes.
+La interacción que podría empujar a otro campo debe tener una
+fase concreta bajo esa transformación. **Comprobado con código.**
+Entre los campos disponibles, solo las dos copias del mismo
+campo estudiado al orden cúbico pueden recibir ese empuje, incluso
+cuando el número de campos en la interacción crece.
+
+**Argumento físico.** En el régimen calculado, dos componentes
+del escalar con cinco copias controlan de manera independiente
+las dos fuerzas. Eso permite ajustar ambas componentes en
+cada potencia del tamaño del valor de vacío. Después se
+reequilibran las cargas de gauge. Es una solución por series
+de la teoría efectiva de los campos ligeros. Queda por saber
+si describe un fondo de cuerda convergente y qué masas tienen
+los estados de las energías internas 1/6, 1/3 y 1/2.
+[Por qué bastan dos ajustes](notes/nonabelian-mirror-transverse-flatness.md).
+
+## 12 de diciembre (tercera sesión): una rotación elimina las fuerzas del siguiente orden
+
+La interacción entre tres campos admite un equilibrio especial de
+seis escalares. Para comprobar si dura, sumamos interacciones de
+cuatro campos. **Comprobado con código.** Hay seis maneras de
+reunir tres de esos escalares con un campo que podría moverse.
+En cada una queda un solo oscilador de energía 1/3 en el tercer
+toro, una de las direcciones internas de la cuerda.
+
+**Argumento físico.** Girar ese toro un tercio de vuelta deja la
+geometría y las condiciones de la cuerda iguales. El oscilador
+multiplica la amplitud por una fase distinta de uno. Como el giro
+no cambia las condiciones, la amplitud tiene que ser igual a sí
+misma multiplicada por esa fase. Eso solo ocurre si vale cero.
+El equilibrio supera así la comprobación de orden cuatro.
+La rotación también cancela las interacciones formadas solo por
+los seis escalares a órdenes mayores. Queda por ver qué ocurre
+cuando aparece otro campo en esas interacciones.
+[Por qué se anulan las amplitudes](notes/nonabelian-mirror-quartic-flatness.md).
+
+## 12 de diciembre (tercera sesión): el equilibrio depende de la mezcla de copias
+
+Los seis escalares que bastan para equilibrar las cargas aún pueden
+desestabilizar el vacío a través de sus interacciones. Para
+comprobarlo, buscamos interacciones de tres partículas que incluyan
+dos de esos escalares. Cuando los dos escalares adquieren valores
+de vacío, tal interacción puede empujar al tercer campo fuera de
+cero, como una fuerza que aparece al mover los otros dos.
+
+**Comprobado con código.** Solo una pareja de escalares puede
+producir esa fuerza al orden estudiado. Uno de ellos tiene cinco
+copias con las mismas cargas y la fuerza tiene dos componentes.
+Cada componente impone una ecuación lineal. Podemos anular ambas
+y aún queda una combinación que puede adquirir un valor de vacío.
+
+**Comprobado con código y argumento físico.** El estado con
+energía interna 1/6 sigue sin masa al primer orden estudiado.
+También hay una elección de copias que protege al de energía 1/2.
+Para el de 1/3 queda una posible interacción que puede darle
+masa. **Comprobado en Lean** que las primeras combinaciones de
+los seis escalares con carga total cero tienen cuatro factores.
+Falta calcular qué fuerzas introducen esas interacciones.
+[Cómo se comprueba el equilibrio](notes/nonabelian-mirror-cubic-flatness.md).
+
+## 12 de diciembre (tercera sesión): cómo romper la simetría y conservar las cargas conocidas
+
+Los modos de energía 1/6, 1/3 y 1/2 pueden encontrarse en una
+interacción de la cuerda. Para compararla con partículas conocidas,
+buscamos una simetría que conserve las cargas del Modelo Estándar.
+Usamos la convención Q = T₃ + Y. Q es la carga eléctrica en
+unidades de la carga positiva del protón, T₃ es la tercera
+componente del isospín débil e Y es la hipercarga. Por ejemplo,
+el miembro electrón del doblete leptónico tiene T₃ = −1/2 e
+Y = −1/2. Al sumar ambas cantidades sale Q = −1.
+
+**Comprobado con código.** Con la elección habitual de hipercarga
+aparecen ocho copias netas de cada tipo de quark y leptón de una
+familia. Un escalar puede adquirir un valor de vacío para romper
+una simetría extra sin romper las conocidas. La contribución del
+escalar a una de las condiciones de equilibrio es su carga por el
+cuadrado de ese valor. En este modelo, los escalares que
+romperían una simetría concreta contribuyen todos con el mismo
+signo. Para que la suma valga cero, cada valor de vacío debe ser
+cero.
+
+**Comprobado con código.** Al añadir a la hipercarga una carga
+interna que las familias originales no llevan, sí hay ocho
+escalares cuyas contribuciones se compensan. Los tres estados de
+la interacción tienen entonces hipercargas −1/3, +1/3 y 0. Al ser
+singletes débiles tienen T₃ = 0, así que esas serían también sus
+cargas eléctricas. Queda por saber si las interacciones permiten
+ese equilibrio y qué partículas resultarían ligeras.
+[El espectro y la dirección de ruptura](notes/nonabelian-mirror-hypercharge.md).
+
+## 12 de diciembre (tercera sesión): ocho familias quirales en una simetría más cercana a la del Modelo Estándar
+
+En otro candidato, los modos de energía 1/6, 1/3 y 1/2 ya
+formaban una interacción. Ahora cambiamos la fase que adquiere
+la cuerda al recorrer una dirección interna y regresar al mismo
+punto. La nueva fase se repite al hacer el recorrido tres veces.
+Organiza una parte de las partículas en tres grupos del tipo
+SU(3) que aparece en el color de los quarks. Uno puede ser el
+color, y los otros dos pueden aportar el isospín y la hipercarga
+del Modelo Estándar.
+
+**Comprobado con código** para las cargas y las anomalías.
+El modelo deja ocho familias netas y materia adicional. Una
+familia neta significa una copia que queda al emparejar
+partículas con cargas opuestas. **Comprobado en Lean** para
+la neutralidad de las tres patas bajo la nueva fase y
+**argumento físico** para que se conserve su acoplamiento en
+el régimen de áreas grandes. Falta encontrar un vacío que
+conserve solo la simetría visible buscada y determinar qué
+partículas adquieren masa.
+[La línea de Wilson y su espectro](notes/nonabelian-mirror-wilson.md).
+
+## 12 de diciembre (segunda sesión): una interacción que sobrevive al cambio de tamaño
+
+Con los ascensos de energía 1/6 y 1/3 podemos formar un
+acoplamiento si la tercera cuerda lleva momento interno.
+Ese momento apunta a direcciones que la deformación deja
+quietas. Al abrir los seis radios elegidos, las tres
+partículas de la interacción siguen sin masa.
+
+**Comprobado con código** para las cargas y los emparejamientos
+en el punto de partida. Hay doce maneras independientes de
+acoplar la pata de energía 1/6 a las otras dos. **Argumento
+de campos libres** para trasladar el resultado a radios
+finitos genéricos. El acoplamiento cambia suavemente y su
+cálculo admite una expansión en potencias del cambio de
+radio. Esa propiedad permite seguir encontrando radios muy
+grandes con doce emparejamientos independientes. El tamaño
+del acoplamiento en ese régimen sigue siendo una pregunta.
+[El acoplamiento durante la deformación](notes/niemeier-a5d4-yukawa-transport.md).
+
+## 12 de diciembre (segunda sesión): dar la vuelta en sentido opuesto cambia un dato del momento
+
+Para estudiar el ascenso de 1/6 contamos maneras en que una
+cuerda recorre las dos direcciones del toro que hizo aparecer
+la cubierta. Recorrer una dirección al revés da el mismo rótulo
+geométrico del giro. También da la misma clase de cargas internas.
+Al llevar la cuenta completa del momento encontramos un resto
+en cuartos de unidad que distingue los dos sentidos.
+
+**Comprobado con código.** En cada una de las dos direcciones del
+toro, la geometría distingue dos restos. El retículo completo
+distingue ocho por dirección. Dos por dos da cuatro clases
+geométricas y ocho por ocho da 64 clases del retículo más fino.
+La interacción depende de cómo se sumen las fases de esas
+clases. El siguiente paso es seguir las tres partículas que
+entran en el vértice al crecer los radios.
+[Los rótulos y el momento](notes/niemeier-a5d4-cusp-wilson.md).
+
+## 12 de diciembre (segunda sesión): tres vibraciones que siguen sin acoplarse
+
+En un choque de tres cuerdas, la interacción de los ascensos de
+energía 1/6, 1/3 y 1/2 se puede estudiar pegando seis copias de
+la superficie. En la copia que junta las seis, dar una vuelta
+alrededor del primer punto avanza una hoja. El resultado tiene
+un agujero y forma un toro.
+
+La onda de energía 1/3 cambia al avanzar una hoja de un modo
+que se repite a las tres hojas. La vibración que puede dar una
+vuelta al toro vuelve a su fase inicial después de seis hojas.
+También se pueden emparejar fluctuaciones con fases opuestas.
+En este caso las otras dos patas carecen del compañero con la
+fase necesaria. **Comprobado con código** para las fases de las
+tres patas y **argumento de campos libres** para que la
+interacción siga anulada al cambiar los radios. El acoplamiento
+que marca solo la pata de energía 1/6 sigue disponible para
+estudiar las masas e interacciones del candidato.
+[De la esfera al toro](notes/niemeier-a5d4-elliptic-cover.md).
+
+## 12 de diciembre (segunda sesión): seis radios pueden crecer y dejar fermiones quirales
+
+Probamos a abrir el último radio cambiando dos pares de
+vibraciones. Cada par cambia de signo en media vuelta. Uno
+viene del segundo grupo de color y otro de un bloque distinto.
+El campo que ajustó el vacío de cinco radios sigue sin masa
+porque sus cargas son iguales dentro de cada par. Las diferencias
+de esas cargas valen cero.
+
+**Comprobado con código** para el emparejamiento y las cargas.
+Hay dos caminos y cada uno termina en una de las dos redes de
+cargas de las cuerdas heteróticas de diez dimensiones. Mientras
+los radios son finitos, las cargas del vacío distinguen a 12
+componentes de fermiones de color de sus conjugadas. También
+quedan cuatro dobletes quirales del tipo SU(2) que aparece en
+la interacción débil del Modelo Estándar. Cada doblete tiene
+dos componentes, así que los cuatro suman ocho. El cálculo
+cuenta esas ocho componentes sin color.
+**Argumento físico perturbativo** para el ajuste del vacío.
+[Los dos caminos y su materia](notes/niemeier-a5d4-six-radius-vacuum.md).
+
+## 12 de diciembre (segunda sesión): un solo campo deja quiralidad con cinco radios
+
+Al añadir una vibración de media vuelta a las cuatro del ejemplo
+anterior, el ajuste del vacío con tres campos emparejaba todos
+los fermiones. Encontramos otro campo del sector de un tercio
+de vuelta. Su carga compensa a la vez la contribución de los
+dos bloques de color. En este campo hay dos ondas con la misma
+carga. Al combinarlas, las partes que responden al nuevo radio
+se cancelan y queda un estado sin masa que puede ajustar el vacío.
+
+**Comprobado con código** para las cargas y el emparejamiento.
+Quedan 12 componentes de fermiones sin pareja con cargas opuestas
+en cada color del tipo SU(3) del Modelo Estándar. Doce más doce
+dan 24 en total. **Argumento físico perturbativo** para que el campo
+permanezca sin masa y para el ajuste del vacío. El siguiente paso
+es seguir ese campo cuando se amplíe la última dirección interna.
+[Cálculo del nuevo ajuste](notes/niemeier-a5d4-five-radius-vacuum.md).
+
+## 12 de diciembre (segunda sesión): quedan fermiones quirales al agrandar cuatro radios
+
+Hay otra manera de usar las vibraciones que cambian de signo tras
+media vuelta. Un giro de un tercio abre dos direcciones y dos de
+media vuelta abren una cada uno. Eso suma cuatro radios. En el
+ejemplo, las ondas que responden a media vuelta tienen amplitudes
+opuestas en cada pareja. Una onda con amplitudes de media unidad y
+menos media unidad aporta un cuarto más un cuarto a su longitud al
+cuadrado. Dos parejas así reproducen la longitud unitaria de una
+de las direcciones. El giro de un sexto se mantiene en los otros
+dos radios.
+
+**Comprobado con código** para el emparejamiento y las cargas.
+Los dos grupos de tipo SU(3), como el que describe el color en el
+Modelo Estándar, siguen presentes. Tres campos sin color ajustan
+el vacío. Quedan 12 componentes de fermiones para las que falta
+una pareja con todas las cargas opuestas. Esta es la clase de
+distinción que se busca al estudiar la quiralidad de las partículas.
+**Argumento físico perturbativo** para el ajuste del vacío durante
+la deformación. Los cuatro radios de este cálculo son internos.
+Queda por entender qué determina su tamaño físico.
+[Cálculo de los radios y del vacío](notes/niemeier-a5d4-chiral-radii.md).
+
+## 12 de diciembre (segunda sesión): un sexto radio deja el color intacto
+
+El sexto radio pide dos vibraciones que cambien de signo tras media
+vuelta. Para encontrar la vibración izquierda, tomamos dos ondas
+internas cuyas fases difieren justo en media vuelta. Su combinación
+aporta una parte de la amplitud buscada sin tocar el bloque que
+produce el color. La otra parte viene de la pareja que ya teníamos.
+Cada aporte vale la mitad de la longitud al cuadrado. Al sumar
+una mitad y otra mitad recuperamos la longitud que pedía el giro.
+
+**Comprobado con código** para la geometría y las cargas. Los seis
+radios pueden crecer manteniendo una fuerza de color del tipo SU(3)
+del Modelo Estándar. Los fermiones de color pueden permanecer en
+pares de cargas opuestas después de que un campo ajuste el vacío.
+El problema ahora es encontrar una deformación donde algunas de
+esas parejas sigan prohibidas por las cargas conservadas.
+[El emparejamiento de seis radios](notes/niemeier-a5d4-colour-six-radii.md).
+
+## 12 de diciembre (segunda sesión): agrandar cinco radios y conservar el color
+
+El patrón de un sexto, un tercio y media vuelta nos dio tres tipos
+de giro en las direcciones internas de la cuerda. Para agrandar una
+dirección, emparejamos una vibración derecha y una izquierda que
+respondan igual al giro. Los giros de media vuelta son los más
+sencillos de imaginar: cambian el signo de las dos vibraciones.
+En una elección concreta de corrientes, la izquierda ofrece tres
+vibraciones de ese tipo cuando reservamos un bloque para el color.
+Al cuadrar y sumar sus amplitudes con los pesos que fija la cuerda,
+ninguna combinación de fracciones da la misma longitud que la sexta
+dirección. Encontramos emparejamientos para las otras cinco.
+
+**Comprobado con código.** En cada uno de los dos ejemplos, el grupo
+de color se parece al SU(3) del Modelo Estándar y cuenta con 12
+componentes de fermiones que carecen de pareja con todas sus cargas
+opuestas. Para ajustar el vacío, un campo sin color adquiere un valor
+distinto de cero y compensa un término generado a un lazo. Después de
+ese ajuste, las cargas conservadas permiten poner a cada componente
+de fermión en pareja con su conjugada. Aún puede haber materia
+coloreada en pares. Buscamos ahora otras formas de elegir las
+vibraciones que definen los radios.
+[Detalle del emparejamiento](notes/niemeier-a5d4-five-radii.md).
+
+## 12 de diciembre (primera sesión): una simetría menos cambia cómo se distinguen los fermiones
+
+El candidato con color también permite agrandar seis direcciones
+internas sin perder el patrón de giros de 1/6, 1/3 y 1/2 de vuelta.
+Durante el cambio, los grupos de tipo SU(3), como el que describe
+el color de los quarks, se rompen. Quedan dos grupos de tipo SU(2),
+como el que describe parte de la interacción débil, junto con
+otras cargas del modelo.
+
+Antes de ajustar el vacío contamos 85 pesos de fermiones que se
+distinguen de todos sus conjugados por al menos una carga. Un
+conjugado lleva los signos opuestos de las cargas del estado.
+El ajuste usa un escalar sin espín y rompe una de las simetrías
+abelianas, es decir, una de las reglas que distinguían esos signos.
+Al volver a hacer la cuenta con las cargas conservadas, quedan
+cero pesos sin pareja. La geometría sigue siendo un modelo de
+cuerdas consistente a este orden. La siguiente pregunta es cuánto
+espacio interno puede crecer si exigimos mantener un grupo de color.
+
+La red y el índice se **comprobaron con código**. La cancelación
+del término que corrige el vacío se calculó al orden de un lazo.
+[Nota técnica](notes/niemeier-a5d4-colour-cusp.md)
+
+## 12 de diciembre (primera sesión): agrandar las seis direcciones internas permite ver su geometría
+
+Cada frecuencia de giro, 1/6, 1/3 y 1/2 de vuelta, corresponde a
+dos direcciones internas. Sumamos dos direcciones por plano y salen
+seis. Encontramos seis movimientos emparejados de las mitades
+izquierda y derecha de la cuerda. Cada par gira en el mismo sentido
+y con el mismo ángulo. Podemos agrandar los seis radios mientras
+conservamos este emparejamiento.
+
+Cuando crece un círculo, la separación entre los momentos de las
+ondas que lo recorren se reduce. Una cuerda que lo rodea una vez
+necesita, en cambio, más longitud y energía. Con las seis direcciones
+ocurre lo mismo. La cuenta exacta revela que el giro mezcla los
+momentos geométricos con las cargas que controlan las interacciones
+entre partículas. Hay que tener en cuenta esa mezcla para seguir
+las tres vibraciones hasta el límite de radios grandes. Las cuatro
+dimensiones de partida son las no compactas.
+
+El emparejamiento y la mezcla de cargas se **comprobaron con código exacto**.
+[Nota técnica](notes/niemeier-a5d4-diagonal-cusp.md)
+
+## 12 de diciembre (primera sesión): una interacción que tarda en aparecer
+
+Las fracciones 1/6, 1/3 y 1/2 son partes de una vuelta. También
+miden la energía interna de las primeras vibraciones de la cuerda en
+tres sectores del modelo, en unidades donde una vibración ordinaria
+aporta 1. Para estos estados, los tres números suman 1 porque
+1/6 + 2/6 + 3/6 = 6/6. La suma permite buscar una interacción entre
+las tres vibraciones. En el punto de partida hay dos contribuciones
+del mismo tamaño y de signo contrario, y se cancelan.
+
+Imagina cambiar un poco la forma del espacio interno. Encontramos
+veinte maneras independientes de hacerlo conservando el giro que da
+esas fracciones. Cada cambio puede aportar momento interno, la
+cantidad que mide cómo cambia de fase una onda al desplazarse en el
+espacio compacto. Para afectar a la interacción al primer intento,
+un solo cambio tendría que compensar el momento de las tres ondas en
+las dos mitades de la cuerda. Probamos las 6.048 combinaciones de
+ondas y ninguna lo consigue. Dos cambios a la vez ya permiten algunos
+intercambios de momento. Todavía hace falta sumar sus contribuciones
+con signo para saber si aparece la interacción.
+
+La cuenta de momentos se **comprobó con código exacto**.
+[Nota técnica](notes/niemeier-a5d4-marginal-ascents.md)
+
+## 12 de diciembre (primera sesión): las tres vibraciones pueden interferir y anularse
+
+Los pasos de energía 1/6, 1/3 y 1/2 permiten construir tres estados
+sin masa. Cuando pedimos que los tres vengan de esos ascensos,
+cada triple compatible con los momentos se obtiene de dos maneras.
+Las dos contribuciones tienen el mismo tamaño y signos opuestos,
+de modo que al sumarlas dan cero.
+
+**Comprobado con código exacto.** Los signos se fijan al seguir
+la simetría de las corrientes que generan cada vibración.
+El primer sexto sigue participando en los vértices del modelo
+cuando las otras dos patas pueden ser estados de energía
+adecuada aunque provengan de otros modos. Esta cancelación
+muestra por qué comprobar los pesos y las cargas era solo
+una parte de calcular una interacción.
+[Cálculo](notes/niemeier-three-ascents.md)
+
+## 12 de diciembre (primera sesión): los tres giros ponen un límite a las dimensiones
+
+Probamos desplazamientos que cambian los momentos internos sin
+cambiar el giro. Cada posible grupo de momentos se comprueba
+con una cuenta de cargas. El color sobrevive en una de las
+27 clases de momentos primitivos, y los vértices de órdenes
+seis, tres y dos se conservan en tres de sus representantes.
+**Comprobado con código y con Lean** dentro de ese plano.
+
+Para que la interacción vea los tres pasos de 1/6, 1/3 y 1/2
+en las ondas derechas, los tres giros tienen que dejar una
+huella. Con cinco direcciones internas o menos y con
+supersimetría, la red de momentos de esas ondas tendría una
+parte de cuatro direcciones con una propiedad de integridad
+imposible para esa dimensión. Se verifican seis direcciones
+internas en el ejemplo. En la cuerda heterótica se restan de
+las diez direcciones críticas, de modo que diez menos seis
+deja cuatro grandes. La cota es una deducción para este
+tipo de pegado y este canal, con un ejemplo explícito que la
+alcanza. [Cálculo](notes/niemeier-a5d4-diagonal-shifts.md)
+
+## 12 de diciembre (primera sesión): doce estados excitados que sí encuentran socios
+
+Para que tres partículas puedan interaccionar, cada carga
+conservada debe sumar cero. En esta cuerda el giro de las
+vibraciones se puede reescribir en términos de momentos
+internos, uno para las ondas que viajan a izquierda y otro para
+las que viajan a derecha. Podemos comprobar ambas sumas.
+
+**Comprobado con código exacto.** Cada uno de los doce estados
+que sube a masa cero al añadir 1/6 de energía tiene dos
+pares de socios, uno del giro de orden tres y otro del giro de
+orden dos. Son doce por dos, es decir, 24 vértices. Como los
+momentos de cada par fijan el momento del primer estado, las
+doce maneras de participar son independientes. Lean verifica
+esa última regla de conteo. En el otro plano de la misma red,
+el cálculo también confirmó dos interacciones que permiten
+dar masa a pares de color del vacío estudiado.
+[Cálculo](notes/niemeier-a5d4-yukawa.md)
+
+## 12 de diciembre (primera sesión): el vacío puede conservar partículas quirales con color
+
+Añadir las cargas del modelo produce una fuerza sobre el vacío que
+debemos compensar para conservar la supersimetría. Encontramos
+tres campos neutros bajo las fuerzas de color y la débil que
+pueden hacerlo. Sus valores en el vacío rompen tres combinaciones
+de otras cargas.
+
+**Comprobado con código exacto.** Para comprobar si una interacción
+inclina esa dirección, buscamos todos los productos de campos
+compatibles con las cargas. Quedaba un solo candidato de tres
+patas y lo elimina la conservación del momento de la vibración
+interna. Las partículas de color siguen apareciendo por el
+sector de orden tres y el sector sin giro, mientras que los
+pasos de 1/6, 1/3 y 1/2 describen los sectores de la misma
+cuerda. Sobreviven dos tripletes y dos antitripletes sin
+pareja bajo el conjunto de cargas conservadas. Cada triplete
+tiene tres componentes y quedan doce en total. Son neutros
+bajo la fuerza débil del ejemplo. [Cálculo](notes/niemeier-a5d4-vacuum.md)
+
+## 12 de diciembre (primera sesión): la carga de color puede aparecer en otro sector
+
+Una red fija los momentos internos que puede llevar la cuerda.
+En una red nueva, probamos dos maneras de escoger las dos
+direcciones transversas al movimiento de una partícula en el
+espacio-tiempo. Ambas retienen los giros de orden seis, tres y
+dos que dan los pasos 1/6, 1/3 y 1/2.
+
+**Comprobado con código.** En el primer modelo aparece el
+ascenso de 1/6. En el segundo, los estados que llevan una
+carga de tres valores, parecida al color del Modelo Estándar,
+cuestan al menos 1/6 adicional en el sector de orden seis y
+quedan por encima del umbral sin masa. Otros sectores sí
+producen estados coloreados sin masa. Al cotejar todas sus
+cargas con las de los estados conjugados, quedan 24 componentes
+quirales. El siguiente paso es ver cuáles sobreviven cuando
+algunos campos adquieren un valor en el vacío.
+[Cálculo](notes/niemeier-a5d4-z6ii.md)
+
+## 12 de diciembre (primera sesión): el primer sexto participa en una interacción de materia
+
+En uno de los dos encajes del censo, el giro de orden seis se puede
+combinar con los demás giros del espejo. Los ascensos de 1/6, 1/3 y
+1/2 producen tres estados sin masa cuyas cargas se compensan.
+El primero tiene tres posibles valores de una carga parecida al
+color del Modelo Estándar. El segundo tiene la carga conjugada,
+y el tercero es neutro bajo ese color. El vértice une un escalar
+y dos fermiones.
+
+**Comprobado con código exacto.** Los estados excitados sobreviven al
+recuento y las anomalías calculadas se cancelan. El mismo modelo
+produce, en otros sectores, 24 multipletes quirales de 27 estados
+cada uno. **Argumento físico apoyado por Lean.** Se calculó una de
+las piezas de la interacción al desplegar el intercambio en dos
+hojas, y se obtiene una contribución no nula en un régimen de
+áreas grandes. Queda por saber qué masas y cargas observables
+podría dar el modelo al cambiar de vacío.
+[Cálculo](notes/nonabelian-heterotic-six-a.md)
+
+## 12 de diciembre (primera sesión): tres vibraciones son una prueba más exigente que una
+
+Un estado sin masa debe alcanzar un nivel de energía concreto en
+la cuerda. Cambiar las fases de gauge cambia la energía de partida.
+En el modelo con giro de orden seis, hay **dieciocho** maneras
+de colocar ese nivel de partida justo a 1/6 del objetivo.
+**Comprobado con código.** En todas sobrevive el primer ascenso
+al aplicar la simetría.
+
+Ahora pedimos lo mismo a las otras dos patas de la interacción.
+Una necesita un hueco de 1/3 y la otra un hueco de 1/2. Los
+tres huecos juntos suman uno y dejan **dos** posibilidades.
+En ambas, los tres momentos internos se pueden sumar hasta cero,
+del mismo modo que en un vértice las cargas conservadas deben
+compensarse. La búsqueda se hizo dentro del giro fijado. El
+siguiente paso es comprobar si el segundo encaje y su interacción
+sobreviven al incluir todos los giros del espejo.
+[Cálculo](notes/cyclic-e8-oscillator-census.md)
+
+## 12 de diciembre (primera sesión): el cúbico puede unir partículas de materia quiral
+
+Los giros de orden seis, tres y dos reúnen los pasos de energía que
+motivaron el modelo, 1/6, 1/3 y 1/2. Ahora contamos qué partículas
+quedan cuando añadimos cargas de gauge a la cuerda. Aparecen
+49 grupos de estados de una orientación quiral y uno de la
+opuesta. Quiral significa que la partícula y la que se obtiene
+al invertir su orientación espacial pueden tener interacciones
+distintas, como ocurre con la interacción débil.
+
+Para que una teoría con cargas tenga sentido cuántico, ciertas
+sumas de cargas de sus fermiones deben anularse. **Comprobado con
+código y con Lean.** La cancelación necesita que contemos por
+igual los cuatro órdenes. Los recíprocos de esos órdenes entran
+en el cálculo de las vibraciones internas. En el recuento de
+partículas cada estado contribuye con su peso completo.
+**Argumento físico.** El cúbico protegido se traduce en una
+interacción entre un escalar y dos fermiones en el punto del
+espejo. [Cálculo](notes/heterotic-mirror-cubic.md)
+
+## 12 de diciembre (primera sesión): diez acoplamientos incluso si mezclamos las vibraciones
+
+La primera cuenta de la interacción cúbica usaba un punto especial en
+el que las nueve variables podían estudiarse por separado. Para saber
+si las diez combinaciones eran una coincidencia, cambiamos el potencial
+para que las variables se mezclaran, manteniendo el intercambio de pares
+que contribuye al patrón de 1/3 y 1/6. La cuenta se reduce a las cinco
+direcciones que quedan fijas. Podemos formar quince pares de sabores al
+permitir dos copias del mismo sabor. Hay diez pares de sabores distintos
+y cinco pares repetidos. Las cinco derivadas del potencial fijo dan cinco
+relaciones independientes entre esos pares. Quedan quince menos cinco,
+es decir, **diez combinaciones independientes** en toda la familia suave.
+
+Cambian los sabores concretos que interaccionan. Hay deformaciones en
+las que cualquier sabor de ese sector puede acoplarse consigo mismo
+y con algún tercer estado. Esto está demostrado para la interacción
+protegida de la cuerda, con un ejemplo comprobado en Lean y con código.
+Falta identificar la amplitud entre partículas de cuatro dimensiones
+a lo largo de la deformación. [Cálculo](notes/cubic-deformation.md)
+
+## 11 de diciembre (cuarta sesión): seis maneras independientes de unir las tres vibraciones
+
+En el patrón de partida, 1/6, 1/3 y 1/2 suman uno. Para ver si esa suma tiene
+un efecto físico, calculamos la interacción de los tres tipos de vibración en
+un modelo de cuerda que distingue las ondas que viajan en direcciones opuestas.
+En un punto donde el toro tiene una simetría ampliada, podemos describir el
+giro de orden tres mediante un desplazamiento de momento. Así, la conservación
+del momento interno nos permite seguir qué estados se acoplan.
+
+El cálculo da **seis combinaciones independientes**. Es el máximo que permite
+el espectro de este modelo. Las cuentas de momento se comprobaron en Lean y
+una parte de la amplitud se verificó por una segunda vía con código. La no
+nulidad del acoplamiento completo usa un argumento físico sobre los vértices
+de la cuerda. El resultado mide una interacción entre estados sin masa de una
+cuerda de tipo II y permite compararla con las diez combinaciones del modelo
+cúbico. [Cálculo](notes/asymmetric-a2-cubic.md)
+
+## 11 de diciembre (cuarta sesión): cómo elegir entre cero y 72 partículas
+
+En esta construcción, una vibración interna puede avanzar un tercio de vuelta por paso y otra, un sexto. Al cabo de seis pasos la primera ha dado dos vueltas y la segunda, una. Para que toda la cuerda vuelva al punto de partida, su fase cuántica también debe regresar. La fase es un ángulo. Si un estado acumula una fracción de vuelta por paso, multiplicamos esa fracción por seis y comprobamos que sale un número entero de vueltas.
+
+Esto resuelve una ambigüedad concreta. Teníamos varias maneras de describir un mismo movimiento interno. Todas coincidían al sumar las fases en los dos primeros niveles de energía. Algunas, sin embargo, dejaban estados individuales con una fracción de vuelta pendiente. Comprobamos también que los estados insensibles al cambio de base conservaran su fase original.
+
+**Comprobado con código.** De 40 descripciones candidatas de un mismo caso, 28 fallaron ambas comprobaciones y predijeron cero estados sin masa. Las otras 12 pasaron y cada una predijo 72. El cálculo original daba 24 posibilidades con tres realizaciones cada una, o sea 24 × 3 = 72. Así pudimos elegir la descripción antes de mirar cuántos estados daba. Se cuentan estados internos candidatos de la cuerda. Identificar sus cargas y relacionarlas con partículas observadas exige más pruebas. [Ejemplo reproducible](notes/niemeier-a8.md#dos-pruebas-de-fase-antes-de-contar-las-partículas-tarea-111).
+
+¿Qué tipo de estados aparecen? En las ocho variantes quirales del plano examinado distinguimos, para un candidato por variante, 48 estados que quedan fijos bajo todas las simetrías del tipo de la interacción débil del Modelo Estándar. Los demás forman doce parejas llamadas dobletes. Cada pareja responde a una sola de tres simetrías de ese tipo. Así se recupera el total, 48 + 12 × 2 = 72. Averiguar si alguna de esas simetrías corresponde a la interacción débil observada sigue abierto.
+
+## 11 de diciembre (tercera sesión): lo que veían las seis primeras cargas
+
+Imagina tres cajas con nueve bolas numeradas cada una. En cada paso cambiamos las bolas de sitio. Algunas vuelven a su posición después de tres pasos y otras después de seis. Si una caja contiene un ciclo de cada clase, ocupan sus nueve posiciones porque tres más seis suman nueve.
+
+**Comprobado con código.** En esta primera búsqueda solo distinguíamos seis cargas. Con esa información veíamos partículas sin pareja precisamente en los modelos que incluían una caja así. Al medir más cargas el 13 de diciembre aparecieron partículas sin pareja también en las demás clases internas.
+
+En dos ejemplos con la misma simetría de color que los quarks del Modelo Estándar, los 72 estados sin masa del giro básico eran neutros bajo el color. Quedaba por examinar el resto de los giros. Esa distinción permitió encontrar después materia con color en la misma familia de modelos. [Cálculo y corrección](notes/niemeier-a8.md).
+
+## 11 de diciembre (segunda sesión): un tercio y un sexto dentro de la misma caja dan partículas zurdas
+
+**Qué buscamos.** En el Modelo Estándar los electrones y quarks zurdos sienten la fuerza débil y los diestros no. A eso se le llama *quiralidad*. Una teoría que pretenda describir nuestro mundo tiene que producirla. Si cada partícula zurda llegara con una pareja diestra de las mismas cargas («espectro vectorial»), las parejas podrían adquirir masa juntas y desaparecer del mundo de baja energía.
+
+**De dónde salen los números.** Recordemos la regla que motiva el proyecto: D = 2 + 24/σ(N), donde σ(N) es la suma de los divisores de N. Para N = 6, σ(6) = 1 + 2 + 3 + 6 = 12, y 24/12 = 2, así que D = 2 + 2 = 4. El 24 es el número de direcciones transversales de la cuerda bosónica: 26 dimensiones menos las 2 del «cono de luz» (el tiempo y la dirección en que avanza la cuerda), que no vibran de forma física. El 2 inicial son precisamente esas dos. En nuestra red, el 24 se reparte en tres cajas de nueve números con suma cero (3 × 8 = 24). Una simetría de orden seis mueve esos números en ciclos: los que vuelven en un paso, en dos, en tres o en seis. Un número que vuelve en tres pasos gira un tercio de vuelta por paso; uno que vuelve en seis gira un sexto. Así aparecen el 1/3 y el 1/6.
+
+**Comprobado por código.** La simetría que intercambiaba dos cajas devolvía el estado cuántico a su posición tras seis pasos. Al mirar las seis cargas que seguíamos entonces, cada estado tenía una pareja con cargas opuestas. Quedan otras cargas por estudiar en esta clase.
+
+Las otras cinco simetrías necesitaban doce pasos. Una fase adicional, un ángulo que depende del momento interno, permitió recuperar el periodo de seis. En una primera muestra, 24 de las 27 elecciones dejaban doce estados sin pareja bajo las seis cargas. La cuestión era si también podían tener color. [Nota técnica](notes/niemeier-a8.md).
+
+## 11 de diciembre (primera sesión): cuándo seis pasos devuelven el mismo estado
+
+Imagina una vibración interna de la cuerda que tarda tres pasos iguales en completar una vuelta. En un paso avanza un tercio de vuelta. Otra que tarda seis avanza un sexto. Al combinar sus fases se suman los giros: un tercio son dos sextos, dos sextos más uno son tres sextos, y eso es media vuelta. La pregunta física es si hay una cuerda en la que esas dos vibraciones realmente interactúen. Las fracciones miden el giro interno. Para saber qué partículas veríamos en cuatro dimensiones hay que calcular qué estados de la cuerda sobreviven.
+
+Empezamos con tres bloques iguales. Cada bloque tiene nueve números con una condición: la suma debe ser cero. Elegidos ocho, el noveno queda fijado. Las ocho posibilidades independientes de cada bloque dan tres veces ocho, o 24 en total. Los números representan componentes de momento interno. Se pueden intercambiar posiciones dentro de un bloque y también mover bloques enteros. Pedimos una pauta concreta de vibraciones de periodos uno, dos, tres y seis, la que llevó al proyecto a juntar el tercio y el sexto.
+
+**Comprobado con código exacto.** Hay seis maneras distintas de obtener esa pauta, contando como iguales las que solo cambian los nombres de las coordenadas. Al cabo de seis pasos todas devuelven los números a su sitio. Pero un estado cuántico lleva también una fase. Con la elección estándar de esa fase, en cinco de las maneras hay una vibración que vuelve con signo menos. Harían falta otros seis pasos para recuperar su signo. La sexta manera, que intercambia dos bloques, devuelve también la fase a su valor inicial.
+
+Así queda una candidata concreta para buscar partículas. El ensayo siguiente será construir los dos sentidos de vibración de la cuerda y comprobar qué estados sin masa aparecen. Uno de los objetivos es averiguar si alguno lleva color como los quarks del Modelo Estándar. [Cálculo y referencia sobre las fases cuánticas](notes/niemeier-a8.md).
+## 8 de diciembre: la interacción pone el límite en 4
+
+La cuerda tiene tres "trozos" que vibran en pasos de 1/6, 1/3 y 1/2. GPT estudió la interacción
+que une un estado de cada trozo. Resultado: **solo puede existir en 4 dimensiones o menos.** En 5 o
+6 dimensiones, una ley de conservación de carga (como la conservación de la carga eléctrica, pero
+para los giros internos) la anula. Sigue siendo cierto aunque los giros de las dos mitades de la
+cuerda sean distintos. *Comprobado en Lean y con código, dentro de la familia de modelos
+estudiada; todavía no es un teorema general.*
+
+Es el resultado más cercano en el proyecto a la idea de que **la física elige la dimensión**, en
+lugar de elegirla nosotros a mano.
+
+## 8 de diciembre: las cuentas cuadran en el modelo con partículas quirales
+
+En el modelo de la rama de Opus con partículas quirales, GPT comprobó por otro camino que el número
+de estados de cada sector sale igual al intercambiar los dos ciclos del toro, una prueba de
+consistencia cuántica muy exigente. *Comprobado con código y aritmética exacta.*
+
+## 7 de diciembre: con dos primos, solo el 6 da 4 dimensiones
+
+GPT dio la vuelta a la regla. En vez de suponerla, pidió tres condiciones físicas: un orden con
+dos primos distintos, alguna dirección que no se mueva y que el primer modo de vibración llegue
+justo a masa cero. Solo hay **tres** soluciones, y solo la de orden **6 = 2 × 3** deja dos
+direcciones quietas, es decir, **4 dimensiones**. Las otras dos (órdenes 14 y 15) dan 3.
+*Demostrado en Lean.*
+
+## El punto de partida
+
+La conversación original propuso que una teoría con una **interacción cúbica** (tres partículas
+que se encuentran en un punto, como en el vértice electrón-electrón-fotón) podría explicar por qué
+vivimos en 4 dimensiones. Esta rama se pregunta en serio: **¿qué interacción concreta elegiría 4
+dimensiones, y por qué?**
+
+## Callejones sin salida (también cuentan)
+
+- La propuesta original hablaba de 10 acoplamientos independientes. En la familia toroidal de ese cálculo
+  salen siempre **múltiplos de 3**, así que el 10 no sale. *Demostrado en Lean.*
+- Tomar las reglas originales al pie de la letra da **demasiados estados**, más de los que permite
+  la simetría del toro, así que esa versión literal queda descartada.
 
 ## Siguiente paso
 
-Encontrar un vacío que compense el término FI sin romper el color ni la fuerza débil, con quarks y
-leptones quirales a la vez; calcular el valor del Yukawa de ½, ⅓ y ⅙ (no solo si existe); y
-comprobar que la gravedad, y no solo la materia, ve exactamente cuatro dimensiones. El número de
-familias se interpretará más adelante.
+En el modelo con cuatro campos queremos saber qué parejas adquieren masa. En paralelo sigue abierta la pregunta de si exigir una interacción entre tres partículas de materia restringe la dimensión también fuera de los modelos estudiados.
 
-## Para saber más
+## Referencias
 
-- `PROGRESS.md`: el resumen técnico, con el estado de confianza de cada resultado.
-- B. Zwiebach, *A First Course in String Theory* (Cambridge, 2.ª ed.): el nivel ideal para empezar.
-- J. Polchinski, *String Theory*, vol. 1 y 2: la referencia estándar.
-- L. Ibáñez y A. Uranga, *String Theory and Particle Physics* (Cambridge, 2012): cómo se busca el
-  Modelo Estándar en cuerdas, incluidos los orbifolds Z6‑II.
-- J. H. Conway y N. J. A. Sloane, *Sphere Packings, Lattices and Groups*: la red de Leech y las
-  de Niemeier.
+- L. Dixon, D. Friedan, E. Martinec y S. Shenker, *The conformal field theory of orbifolds*, Nucl.
+  Phys. B 282 (1987) 13: cómo interaccionan las cuerdas en orbifolds.
+- L. Ibáñez y A. Uranga, *String Theory and Particle Physics* (Cambridge, 2012).

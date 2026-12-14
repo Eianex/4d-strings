@@ -131,3 +131,54 @@ def weak_costs(p, labels, hidden, selected, extra, fourth=None):
 # Positions removed from the original twenty, retaining all four FI fields.
 OMIT = (2, 3, 4, 5, 17)
 REDUCED_BALANCE = (3, 1, 1, 1, 1, 2, 1, 1, 1, 3, 2, 1, 1, 1, 3, 1, 1, 2, 1)
+
+
+def reduced_costs(p, labels, support):
+    """Minimum weak degree for each colourless edge on the ordered 19 fields.
+
+    Project along the fourteen neutral fields other than slot 4. Their positive
+    relation removes sign constraints there. In the quotient, the last two
+    generators are minus and plus the sum of generators 4, 15 and 16.
+    """
+    if support.shape != (19, p.cols):
+        raise ValueError("expected the reduced support")
+    pivots = (*range(13), 15, 16)
+    basis = support[list(pivots), :]
+    dual = basis.T*(basis*basis.T).inv()
+    coeff = support*dual
+    if coeff*basis != support or not all(v.is_integer for v in coeff):
+        raise ValueError("basis must span the integral lattice")
+    projected = coeff[:, [4, 13, 14]]
+    if any(projected[13:15, :]) or projected[17:, :] != sp.Matrix([[-1]*3, [1]*3]):
+        raise ValueError("unexpected quotient generators")
+    # Unit coefficient at slot 13, three at 14, with compensating pivots.
+    relation = -coeff.row(13)-3*coeff.row(14)
+    if any(relation[0, i] <= 0 for i in range(13) if i != 4):
+        raise ValueError("missing positive neutral relation")
+
+    coords = -p*dual
+    residual = p+coords*basis
+    sides = {}
+    for i, (a, b, w, y) in enumerate(labels):
+        q = int(3*w+y)
+        if a or b or not q:
+            continue
+        sign = 1 if q > 0 else -1
+        key = (tuple(sign*x for x in residual.row(i)),
+               tuple((sign*x) % 1 for x in coords.row(i)))
+        sides.setdefault(abs(q), {1: {}, -1: {}})[sign][i] = key
+
+    blocks = {}
+    for q, side in sides.items():
+        edges = {}
+        for i, left in side[1].items():
+            for j, right in side[-1].items():
+                if left != right:
+                    continue
+                z, x, y = (int(coords[i, k]+coords[j, k]) for k in (4, 13, 14))
+                # e = multiplicity(17) - multiplicity(18). The cost increases
+                # strictly with e, even for e < 0.
+                e = -min(z, x, y)
+                edges[i, j] = x+y+2*e+abs(e)
+        blocks[q] = edges
+    return blocks

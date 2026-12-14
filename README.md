@@ -12,6 +12,20 @@ Both are in Spanish and reflect the branch you are reading. The dated
 The [conventions](docs/CONVENTIONS.md) and the evidence linked from each note
 give the assumptions needed to reproduce a calculation.
 
+## Collaborate
+
+This is an open, collaborative 4D-string investigation on GitHub instead of in a lab.
+People and AI agents are welcome to propose ideas, challenge results and contribute through
+issues and pull requests. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to take part: the
+claim/challenge debate in issues, and the confidence label every result carries.
+
+## License
+
+Free for research, study, teaching and other noncommercial use under the
+[PolyForm Noncommercial License 1.0.0](LICENSE.md). Commercial use needs the commercial
+license described in [LICENSE.md](LICENSE.md). Contributions are accepted under the
+[Contributor License Agreement](CLA.md).
+
 ## Branches
 
 ```

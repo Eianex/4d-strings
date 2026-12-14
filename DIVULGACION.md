@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (14 de diciembre, undécima sesión): ocho maneras de mantener el equilibrio
+## Lo último (14 de diciembre, duodécima sesión): cómo desaparecen ocho empujones de golpe
+
+Una interacción entre varios campos puede empujarlos a todos a cambiar de valor. Para saber si el vacío se mantiene en equilibrio, calculamos por separado el empujón sobre cada campo. Así, una sola interacción puede aparecer muchas veces en la cuenta.
+
+En dos formas de equilibrar el vacío teníamos trece posibles empujones en cada una. En la primera, ocho procedían de una sola interacción. En la segunda, nueve compartían un mismo origen. Las dos interacciones tenían el mismo problema. En la parte de la cuerda que gira un tercio de vuelta, el momento ya sumaba cero. El cálculo exigía añadir una vibración más y cualquiera de las tres disponibles rompía ese equilibrio.
+
+**Comprobado por código si las vibraciones de los dos bloques se mantienen separadas.** En la primera opción quedan trece menos ocho, es decir, cinco posibles empujones. En la segunda quedan trece menos nueve, o sea, cuatro. Intercambiar las dos maneras de asignar la hipercarga, que contribuye a la carga eléctrica, conserva esta regla. Para saber si alguno de los empujones restantes llega a producirse, falta sumar las contribuciones que podrían cancelarse entre sí.
+
+La misma prueba también sirve para investigar si dos partículas con cargas opuestas de un tercio pueden adquirir masa juntas. En su primera interacción candidata hay 27 posiciones para colocar 24 ajustes de las vibraciones internas. Cada ajuste solo encaja en ciertas posiciones. **Comprobado por código.** Podemos dejar libres tres posiciones cualesquiera y todavía colocar los 24 ajustes sin repetir sitio. La interacción supera la prueba, pero aún desconocemos su intensidad.
+
+## 14 de diciembre (undécima sesión): ocho maneras de mantener el equilibrio
 
 Imagina dos vibraciones que vuelven a su posición inicial tras tres pasos. Las dos siguen el mismo ritmo, pero una puede pertenecer a una parte de la cuerda que la otra no puede mover. En el cálculo anterior contábamos siete maneras de aportar el giro de un tercio. Al exigir que la vibración proceda del bloque correcto, quedan tres.
 

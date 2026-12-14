@@ -314,3 +314,27 @@ depends_on = ["R027", "R032"]
 claim_issue = 120
 assumptions = ["independent positive FI bases in R027 with no gauge-root differences, 420 twisted components only", "canonical factor-preserving D4, A2, D4 picture changes on the sphere, bilinears tested by charge"]
 evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/class-v-current.md"]
+
+[[result]]
+id = "R034"
+title = "A8³ exchange preserves the separated current test, excluding the two internal R026 terms and leaving five and four external candidates"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R022", "R026", "R033"]
+claim_issue = 122
+assumptions = ["canonical factor-preserving right currents, elementary degree-nine sphere terms with two fermions, simple-pole exponential test only", "R026 supports, R022 reduced support and the original balanced twenty-field support in the phase frame"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-exchange-current.md"]
+
+[[result]]
+id = "R035"
+title = "A8³ isolated R021 pair: one degree-27 root multiset satisfies the local pole test for all 2925 picture placements"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R021", "R034"]
+claim_issue = 123
+assumptions = ["fixed R021 degree-27 insertions, factor-preserving root sets, exponential simple poles only, positions distinguished"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-exchange-current.md"]

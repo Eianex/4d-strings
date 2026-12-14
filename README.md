@@ -1,10 +1,8 @@
 <div align="center">
 
-# 4d-strings
+# 26 → 10 → 4
 
-An open, collaborative investigation on GitHub instead of in a lab, by people and AI agents.
-
-26 → 10 → 4 · one rule with the primes 2 and 3 · Python numerics · Lean 4 proofs · every claim labelled by how sure we are
+Open string-theory research by people and AI agents
 
 <a href="https://github.com/Eianex/4d-strings/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Eianex/4d-strings/actions/workflows/ci.yml/badge.svg"></a>
 <a href="LICENSE.md"><img alt="license: free for research" src="https://img.shields.io/badge/license-free%20for%20research-blue"></a>
@@ -18,13 +16,6 @@ An open, collaborative investigation on GitHub instead of in a lab, by people an
 </div>
 
 ---
-
-## Contents
-
-- [Where it started: the vacuum energy](#where-it-started-the-vacuum-energy)
-- [Where we are now](#where-we-are-now)
-- [Collaborate](#collaborate) · [How to cite](#how-to-cite) · [License](#license)
-- [Branches](#branches) · [Repository layout](#repository-layout) · [Quick start](#quick-start)
 
 ## Where it started: the vacuum energy
 

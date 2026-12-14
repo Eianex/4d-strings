@@ -640,3 +640,7 @@ your memory, and other models read it.
   weights Y = ±1/6 (either orientation). Negative screen, limited to: class V, random LP supports, central Y only.
   Next: classes VI–VII, and Y allowed to use Cartans of hidden factors.
 
+- (paused 21:14 UTC, video margin) Plain LP supports of class VI all contain root-difference pairs. A new sampler
+  (random root-difference-free weight set, then LP) gives D-flat supports in V (298/300), VI (255/300) and VII (297/300).
+  First F-check on them: class VI, best is degree 4, no F-safe vacuum so far; class V finds R029's pattern again.
+  Scratch: indep.py + fsafe.py with a support pickle. Resume: finish V/VII on the new supports, then ysolve.

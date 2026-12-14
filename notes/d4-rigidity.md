@@ -243,7 +243,7 @@ spectrum of class II after possible flat directions, and the charge screen (`not
 ## 7. The Fayet–Iliopoulos vacua: two SU(5) families in a rigid model
 
 **Status: `numerical`, exact arithmetic** (R025, `tests/test_rigid_non_chiral.py::test_a_fayet_iliopoulos_vacuum_leaves_two_su5_families`).
-**F-flatness is not checked.**
+**F-flatness: this support fails the charge test** (two cubic candidates, see below); §7.1 gives an F-safe vacuum.
 
 Classes IV–VII have one anomalous U(1). Its Fayet–Iliopoulos term ξ ∝ L = Σ q must be cancelled by vevs:
 Σ_i |φ_i|² q_i = −ξ, which needs fields with charges along −L.
@@ -267,7 +267,41 @@ These are **two Georgi–Glashow families**, with a hidden SU(6)² sector, in a 
 neutral twisted modulus.
 
 **Open.**
-- F-flatness: the superpotential of the twisted fields may lift this direction.
+- F-flatness of this support: it fails the charge test. astra (#106) found two cubic candidates ψ·φ₁·φ₇ and
+  ψ·φ₁·φ₂ with a twist-3 ψ, allowed by gauge, Z6 and H-momentum (Σ r = (1,1,1)). Their coefficients are not
+  computed. astra's R027/R028 (#109, #112) give other seven-weight supports of the same plane without cubic
+  candidates. §7.1 gives a vacuum of another plane.
 - Level-1 SU(5) has no adjoint, so SU(5) → SU(3) × SU(2) × U(1) needs another mechanism (a Wilson line on
   a non-rigid direction would cost rigidity; flipped SU(5) with the extra U(1) is a possibility).
 - The family number: two here. Other vacua and classes may give other numbers, and the open-mind rule applies.
+
+### 7.1 A four-vev vacuum with no superpotential source of degree ≥ 3
+
+**Status: `numerical`, exact arithmetic** (R029, issue #113,
+`tests/test_rigid_non_chiral.py::test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more`).
+
+*Charge test of F-flatness.* With vevs ⟨φ_i⟩ and all other fields ψ at zero, F = 0 needs no superpotential
+monomial with exactly one non-vev field (ψ·Π φ_iⁿⁱ) and none made of vevs alone. Gauge invariance asks
+Σ n_i q_i = −q_ψ with integer n_i ≥ 0. If the vev rows are linearly independent, the solution is unique
+and no monomial of vevs alone exists, so the test is exact **to all orders**. Then a candidate survives only
+if its twists add up to 0 mod 6. At cubic order its H-momenta must also add up to (1,1,1). These are
+necessary rules: a surviving candidate may still have a zero coefficient.
+
+*The vacuum.* In class V, four vevs from the sectors g³, g¹, g³, g² with |vev|² ∝ 2 : 1 : 1 : 2 (unique on
+this support) cancel the FI term and all D-terms. The charge test leaves only two bilinears ψφ (twist-3
+partners) and **no candidate of degree ≥ 3**. Bilinears between massless string states are mass terms and
+vanish at tree level. By the non-renormalization of the superpotential they stay zero in perturbation theory
+(*heuristic*).
+
+*Result.*
+- Unbroken group SU(5) × SU(6)² × SU(2)² × U(1)², rank 18. Both U(1)s are free of cubic and gravitational
+  anomalies.
+- Net chiral content, 135 weights. Under SU(5) it is 2 × 10 + 2 × 5 + (5̄, 2, 2). The SU(5) net index is
+  again **2 × (10 + 5̄)**, plus two 5 + 5̄ pairs that are chiral only under SU(2)², which is how the Higgs
+  multiplets of Georgi–Glashow look.
+- Hidden sector: 6s, 6̄s and 20s of SU(6)², eight SU(2) doublets, one (2, 2) and one singlet.
+- Among 395 LP supports, 30 distinct supports give this pattern with no candidate of degree ≥ 3. The only
+  other such pattern has rank 15 and SU(6) content 2 × 15̄ + (6, 2, 2).
+
+*Class VII* (444 fields), preliminary search: every chiral D-flat support found has a cubic candidate. *Class IV*: no chiral
+D-flat support found. Class VI is being searched.

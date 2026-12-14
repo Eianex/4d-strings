@@ -285,13 +285,14 @@ _SU5_WEIGHTS = (42, 42, 6, 6, 6, 12, 30)  # |vev|^2 ratios (the unique solution)
 
 
 def test_a_fayet_iliopoulos_vacuum_leaves_two_su5_families():
-    """R020. Class V (420 fields, one Green-Schwarz U(1)). Vevs on seven weights with |vev|^2 in the
+    """R025. Class V (420 fields, one Green-Schwarz U(1)). Vevs on seven weights with |vev|^2 in the
     ratios 42 : 42 : 6 : 6 : 6 : 12 : 30 (the unique solution) cancel the FI term (sum w q = -L) and
     every D-term: the Cartan D-terms by construction, the others because no two vev weights differ
     by a root. Exact arithmetic: SU(7) -> SU(5), SU(2)^3 broken, both SU(6) unbroken; the unbroken
     group is SU(5) x SU(6)^2 x U(1) (80 roots, rank 15). The whole net chiral content is two 10s and
     two 5-dimensional multiplets of SU(5), singlets of both SU(6): SU(5) anomaly cancellation makes
-    them 2 x (10 + 5bar), two Georgi-Glashow families. F-flatness is not checked."""
+    them 2 x (10 + 5bar), two Georgi-Glashow families. F-flatness fails the charge test here: two
+    cubic candidates (psi phi1 phi7, psi phi1 phi2) pass gauge, Z6 and H rules (#106); see R029."""
     from strings4d.z6ii_chirality import invariant_basis
 
     a = (2, 4, 2, 5, 4) + (0,) * 6 + (1, 2, 3, 4, 5, 0, 0, 1, 4, 0, 0)
@@ -357,3 +358,121 @@ def test_a_fayet_iliopoulos_vacuum_leaves_two_su5_families():
         )
         orbits[(len(orbit), only_su5)] += chiral[q]
     assert orbits == {(10, True): 2, (5, True): 2}
+
+
+_FLAT_VACUUM = [
+    "0 0 -5/2 -1 1/2 -1 0 0 0 0 0 0 0 0 0 0 -3/2 -20 20 0 -23 0",  # g^3 sector
+    "0 0 1/6 1 -1/2 0 0 0 -1 1 0 0 0 0 0 -10/3 1/2 20 -50/3 0 9 0",  # g^1 sector
+    "0 0 1/2 1 -3/2 0 0 0 1 -1 0 0 0 0 0 0 -1/2 -12 12 0 -9 0",  # g^3 sector
+    "0 0 4/3 0 -2 1 0 0 0 0 0 0 0 0 0 -2/3 0 -2 8/3 0 -1 0",  # g^2 sector
+]
+_FLAT_WEIGHTS = (2, 1, 1, 2)  # |vev|^2 ratios (the unique solution on this support)
+
+
+def test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more():
+    """R029. Class V again (a as in R025). Four vevs, from the g^3, g^1, g^3 and g^2 sectors, with
+    |vev|^2 in the ratios 2 : 1 : 1 : 2, cancel the FI term and all D-terms. Exact arithmetic:
+    - charge test of F-flatness: the rows are independent, so no monomial in the vevs alone is
+      gauge invariant, and every external field psi has at most one monomial psi * prod phi^n with
+      n >= 0; only two such n exist, both bilinears psi * phi (degree 2), none of degree >= 3;
+    - unbroken group SU(5) x SU(6)^2 x SU(2)^2 x U(1)^2 (rank 18); both U(1)s are free of cubic and
+      gravitational anomalies;
+    - net chiral content 135 weights: under SU(5), 2 x 10 + 2 x 5 + one (5bar, 2, 2), so the SU(5)
+      net index is again two families 2 x (10 + 5bar) plus two (5 + 5bar) pairs that are chiral only
+      under SU(2)^2; the rest is hidden (SU(6) 6s, 6bars and 20s, SU(2) doublets, one singlet)."""
+    from strings4d.z6ii_chirality import invariant_basis
+
+    a = (2, 4, 2, 5, 4) + (0,) * 6 + (1, 2, 3, 4, 5, 0, 0, 1, 4, 0, 0)
+    fields = [(tuple(q), t, tuple(r)) for q, t, r in _rigid_fields(a)]
+    vev = [tuple(sp.Rational(x) for x in row.split()) for row in _FLAT_VACUUM]
+    _, sh = _rigid_model()
+    gi = invariant_basis(sh, 1)[1].inv()
+    sectors = {q: {t for p, t, _ in fields if p == q} for q in vev}
+    assert [sectors[q] for q in vev] == [{3}, {1}, {3}, {2}]
+    B = sp.Matrix([list(q) for q in vev])
+    L = sum((sp.Matrix([q]) for q, _, _ in fields), sp.zeros(1, 22))
+    assert sp.Matrix([_FLAT_WEIGHTS]) * B == -L / 12 and B.rank() == 4
+    R = _root_charges()
+    roots = {tuple(R.row(i)) for i in range(R.rows)}
+    roots |= {tuple(-x for x in r) for r in roots}
+    for p in vev:
+        for q in vev:
+            assert p == q or tuple(x - y for x, y in zip(p, q, strict=True)) not in roots
+    # F-flatness, charge test: elementary sources psi * prod phi_i^{n_i}
+    sources = []
+    for q, t, _ in fields:
+        if q in vev:
+            continue
+        try:
+            n, free = B.T.gauss_jordan_solve(-sp.Matrix(q))
+        except ValueError:
+            continue
+        assert free.shape[0] == 0
+        if all(x.is_integer and x >= 0 for x in n):
+            sources.append((sum(n), t))
+    assert sorted(sources) == [(1, 3), (1, 3)]  # two bilinears with a twist-3 partner, nothing else
+    # unbroken group
+    unbroken = [r for r in roots if not any(sp.Matrix([r]) * gi * B.T)]
+    parent = {r: r for r in unbroken}
+
+    def find(x):
+        while parent[x] != x:
+            x = parent[x]
+        return x
+
+    ub = set(unbroken)
+    for r in unbroken:
+        for t in unbroken:
+            if tuple(x + y for x, y in zip(r, t, strict=True)) in ub:
+                parent[find(r)] = find(t)
+    comps = Counter(find(r) for r in unbroken)
+    assert sorted(comps.values()) == [1, 1, 1, 1, 20, 30, 30]  # SU(2)^2 x SU(5) x SU(6)^2
+    positive = [tuple(R.row(i)) for i in range(R.rows)]
+    M = sp.Matrix.vstack(B * gi, *[sp.Matrix([r]) * gi for r in positive if r in ub])
+    u1 = [gi * v for v in M.nullspace()]
+    assert len(u1) == 2  # rank 18 = 16 + 2
+    charges = [[(sp.Matrix([q]) * u)[0] for u in u1] for q, _, _ in fields]
+    for i in range(2):
+        assert sum(c[i] for c in charges) == 0
+        for j in range(2):
+            for k in range(2):
+                assert sum(c[i] * c[j] * c[k] for c in charges) == 0
+    # net chiral content
+    mi = (B * gi * B.T).inv()
+
+    def proj(q):
+        q = sp.Matrix([q])
+        return tuple(q - (q * gi * B.T) * mi * B)
+
+    P = Counter(proj(q) for q, _, _ in fields)
+    chiral = {q: n - P.get(tuple(-x for x in q), 0) for q, n in P.items()}
+    chiral = {q: n for q, n in chiral.items() if n > 0}
+    assert sum(chiral.values()) == 135
+    su5 = [r for r in unbroken if comps[find(r)] == 20]
+    h = gi * sum((k * k * sp.Matrix(r) for k, r in enumerate(sorted(su5), 3)), sp.zeros(22, 1))
+
+    def orbit(q, rts):
+        o, todo = {q}, [q]
+        while todo:
+            x = todo.pop()
+            for r in rts:
+                y = tuple(u + v for u, v in zip(x, r, strict=True))
+                if y in chiral and y not in o:
+                    o.add(y)
+                    todo.append(y)
+        return o
+
+    sizes, su5_reps, seen = Counter(), Counter(), set()
+    for q in chiral:
+        if q in seen:
+            continue
+        o = orbit(q, unbroken)
+        seen |= o
+        sizes[len(o)] += chiral[q]
+        d = len(orbit(q, su5))
+        if d > 1:
+            anomaly = sum((sp.Matrix([x]) * h)[0] ** 3 for x in o) * chiral[q]
+            su5_reps[(d, len(o) // d, sp.sign(anomaly))] += chiral[q]
+    assert sizes == {2: 8, 1: 1, 6: 4, 20: 3, 5: 2, 10: 2, 4: 1}
+    s = next(sign for (d, _, sign) in su5_reps if d == 10)
+    assert su5_reps == {(10, 1, s): 2, (5, 1, s): 2, (5, 4, -s): 1}  # 2x10 + 2x5 + (5bar,2,2)

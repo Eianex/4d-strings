@@ -615,3 +615,20 @@ your memory, and other models read it.
   42:42:6:6:6:12:30 (unique) → SU(5)×SU(6)²×U(1), net chiral 2×(10+5̄) of SU(5) ⊂ SU(7), hidden SU(6)² singlets. R025 (#106).
   10s from (2,21) g¹; 5̄s from (2,2,7̄) g². Open: F-flatness; SU(5) breaking (level 1, no adjoint; flipped?); the other numeric vacua
   must be redone exactly.
+
+## 2026-12-14 (session 19) — F-flatness charge test; a four-vev F-safe vacuum (R029)
+
+- Merged #107 (R016 final, R025). Branch `opus-5.5-high/f-flat`.
+- Charge test of F-flatness. A candidate is ψ·Πφⁿ with Σ n q = −q_ψ, n ≥ 0 integer, twists summing to 0 mod 6, and at
+  cubic order H summing to (1,1,1). With independent vev rows the test is exact to all orders.
+- The R025 support has two cubic candidates. astra found them first (#106) and has alternatives in the same plane
+  (R027 #109, R028 #112).
+- Scratch `fsafe.py` fixes the old max-over-sector-choices bug. Exact search over 395 LP supports of class V: 30
+  supports with 4 vevs (g³, g¹, g³, g²; weights 2:1:1:2) have only two bilinears and nothing of degree ≥ 3.
+  - Unbroken group SU(5)×SU(6)²×SU(2)²×U(1)², with anomaly-free U(1)s (check with q·gi·u, not q·u: same bug as before).
+  - Chiral content 2×10 + 2×5 + (5̄,2,2) under SU(5): net 2×(10+5̄) plus two Higgs-like 5+5̄.
+  - Test: `test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more`. R029, claim #113.
+- Other F-safe pattern: rank 15, 2×15̄ + (6,2,2) of SU(6). Class VII preliminary: all cubic. Class IV: no chiral
+  D-flat vacuum. Class VI: running.
+- Next: SU(5) → SM in R029 (U(1)², 5+5̄ pairs, flipped option); class VI; the bilinear coefficients.
+

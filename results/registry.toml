@@ -207,8 +207,23 @@ state = "active"
 date = "2026-12-14"
 depends_on = ["R016"]
 claim_issue = 106
-assumptions = ["D-flatness only: F-flatness and the superpotential are not checked", "the light chiral content is read from the index under the unbroken group"]
+assumptions = ["D-flatness only: this support fails the charge test of F-flatness (two cubic candidates allowed by gauge, Z6 and H rules, found by astra in #106); astra R027/R028 give supports of the same plane without them, and R029 an F-safe vacuum of another plane", "the light chiral content is read from the index under the unbroken group"]
 evidence = [
   "tests/test_rigid_non_chiral.py::test_a_fayet_iliopoulos_vacuum_leaves_two_su5_families",
+  "notes/d4-rigidity.md",
+]
+
+[[result]]
+id = "R029"
+title = "Rigid A8³ class V: a four-vev D-flat vacuum with no superpotential source of degree ≥ 3 leaves SU(5)×SU(6)²×SU(2)²×U(1)², anomaly-free U(1)s, and net SU(5) content 2×(10+5̄) plus two (5+5̄) pairs chiral under SU(2)²"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R016", "R025"]
+claim_issue = 113
+assumptions = ["F-flatness by the charge test only: gauge invariance with the vevs, exact to all orders because the vev rows are independent; the two surviving bilinears psi*phi are assumed absent (no tree-level mass terms between massless string states, superpotential non-renormalization)", "the light chiral content is read from the index under the unbroken group", "vevs of order the FI scale"]
+evidence = [
+  "tests/test_rigid_non_chiral.py::test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more",
   "notes/d4-rigidity.md",
 ]

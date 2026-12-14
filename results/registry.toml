@@ -173,6 +173,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-14"
 depends_on = ["R011"]
+claim_issue = 91
 assumptions = ["the standard lift of −1 on the left lattice sends the shift a to −a; u is a lattice automorphism of the right part, trivial on the discriminant, with u w u⁻¹ = w⁻¹ and det u = +1"]
 evidence = [
   "tests/test_rigid_non_chiral.py::test_inverting_symmetry_lifts_with_a_minus_sign_on_spinors",

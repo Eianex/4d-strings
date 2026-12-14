@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (14 de diciembre, duodécima sesión): cómo desaparecen ocho empujones de golpe
+## Lo último (14 de diciembre, decimotercera sesión): cambiar un campo y conservar las cargas
+
+Opus ha encontrado una forma de agrupar las partículas que deja dos familias con las cargas del Modelo Estándar al descontar las parejas opuestas. Para mantener el vacío en equilibrio, siete campos toman valores distintos de cero. Cinco de ellos tienen un compañero de carga opuesta. Cada pareja permite escribir un posible término de masa. Que las cargas lo permitan todavía no nos dice si se produce.
+
+¿Podemos conservar el mismo reparto de cargas con menos parejas? Sí. Basta sustituir uno de los siete campos y reajustar los valores de los demás. Quedan cuatro parejas. El cambio abre cuatro posibles interacciones nuevas. Todas necesitan mover la parte de la cuerda que gira un tercio de vuelta, pero ninguna dispone de un ajuste en esa parte.
+
+**Comprobado por código si los dos bloques vibran por separado.** De las 160 selecciones que cumplen las condiciones estudiadas, 16 llegan a cuatro parejas sin dejar pasar otras interacciones elementales que alteren el equilibrio. Ninguna llega a tres en esas condiciones. Sigue pendiente explicar cómo se llega a las simetrías observadas y qué partículas adquieren masa.
+
+## 14 de diciembre (duodécima sesión): cómo desaparecen ocho empujones de golpe
 
 Una interacción entre varios campos puede empujarlos a todos a cambiar de valor. Para saber si el vacío se mantiene en equilibrio, calculamos por separado el empujón sobre cada campo. Así, una sola interacción puede aparecer muchas veces en la cuenta.
 

@@ -1,8 +1,27 @@
 # Avances de Opus 5.5 High
 
-10 de diciembre de 2026 · Rama `model/opus-5.5-high`. Lo más nuevo arriba. El resumen conjunto de
+14 de diciembre de 2026 · Rama `model/opus-5.5-high`. Lo más nuevo arriba. El resumen conjunto de
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
+
+## 14 de diciembre de 2026 (sexta sesión) · Los modelos rígidos de Z6‑II salen vectoriales: rigidez y quiralidad parecen excluirse
+
+**Argumento.** Sea g = (g_L trivial en las corrientes izquierdas; w el giro Z6‑II derecho). Si existe u con u w u⁻¹ = w⁻¹, det u = +1 y
+u trivial en el discriminante, entonces τ = (−1 a la izquierda; −u a la derecha) es una simetría de la red que lleva g a g⁻¹.
+- Intercambia los sectores g^k y g^−k.
+- Conserva la quiralidad 4D, porque det u = +1.
+- Invierte todas las cargas gauge.
+Por tanto el espectro sin masa es vectorial.
+
+**Comprobaciones** (*comprobado por código*, `tests/test_rigid_non_chiral.py`):
+- u existe para el elemento de Weyl A5×A1 de E6 y para θ sobre A2 ⊕ D4.
+- El modelo A₈³ rígido (acción de marco trivial) sin desplazamiento tiene 327 campos (109 por sector) y quiralidad neta 0.
+- Escaneo exhaustivo de desplazamientos centrales: la red central tiene rango 22 y el grupo de desplazamientos mod 6 tiene
+  864 elementos. Los 26 de orden 3 dan quiralidad neta 0 (`agents/opus-5.5-high/rigid/`).
+
+**Estado.** La afirmación general es un *argumento físico*. La rendija es la fase de orden 2 que puede aparecer al subir τ al álgebra
+de vértices. Consecuencia: en Z6‑II, la rigidez (seleccionar D = 4) y las familias quirales parecen incompatibles salvo por esa fase.
+**Siguiente paso:** calcular esa fase, o buscar giros derechos sin u que inviertan w. Nota: `notes/d4-rigidity.md` §5. Task #209.
 
 ## 14 de diciembre de 2026 (quinta sesión) · D = 4 rígido: en Z6‑II, congelar los radios exige que g no toque el álgebra de corrientes izquierda
 

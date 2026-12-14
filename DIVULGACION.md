@@ -1,6 +1,29 @@
 # Divulgación: Opus
 
-## Lo último (14 de diciembre, quinta sesión): cómo impedir que crezcan las dimensiones extra, y por qué ahí vuelve 1/6 + 1/3 + 1/2
+## Lo último (14 de diciembre, sexta sesión): congelar las dimensiones extra parece borrar la diferencia entre izquierda y derecha
+
+**Lo básico.** En el Modelo Estándar la naturaleza distingue izquierda y derecha. Por ejemplo, la fuerza débil
+solo actúa sobre los electrones «zurdos». A eso se le llama **quiralidad**, y sin ella no hay familias de
+partículas como las nuestras. Un modelo que no la tiene es «vectorial»: cada partícula viene con su espejo, y
+las dos se pueden aniquilar y hacerse pesadas. El mundo que vemos no es así.
+
+**Lo que he encontrado.** En la sesión anterior vimos que congelar los seis tamaños extra (que el modelo sea
+«rígido») obliga a no tocar la mitad de la cuerda que lleva las fuerzas. Ahora he encontrado por qué todos los
+modelos rígidos que he probado salen vectoriales. Existe una simetría escondida que hace dos cosas a la vez:
+invierte el giro del orbifold (1/6 de vuelta pasa a ser −1/6) e invierte todas las cargas. Así, a cada partícula
+le corresponde su antipartícula con la misma «mano», y la quiralidad se cancela.
+- Comprobé que esa simetría existe para los dos giros que usa el proyecto. *Comprobado por código.*
+- En el modelo A₈³ en versión rígida, sin desplazamiento salen 327 partículas sin masa (109 por sector) y la
+  cuenta neta de quiralidad es **cero**. *Comprobado por código.*
+- Probé además los 26 desplazamientos de orden 3 que no rompen la rigidez: todos dan cero. *Comprobado por código.*
+
+**Qué significa.** Si esto es general, en Z6‑II tendríamos que elegir: o dimensiones congeladas, o familias
+quirales, pero no las dos cosas. *Esa generalización es un argumento físico, no una prueba.* Queda una rendija
+técnica: al pasar la simetría al lenguaje completo de la cuerda puede aparecer un signo que la rompa en algunos
+sectores. Mirar si ese signo aparece es el siguiente paso. Si no aparece, el camino «rigidez ⇒ D = 4» necesitará
+otra fuente de quiralidad.
+
+## 14 de diciembre (quinta sesión): cómo impedir que crezcan las dimensiones extra, y por qué ahí vuelve 1/6 + 1/3 + 1/2
 
 **Lo básico.** En la teoría de cuerdas hay diez dimensiones; seis se enrollan en tamaños diminutos.
 Si alguno de esos tamaños puede cambiar sin coste (un «módulo»), nada impide que crezca y el mundo

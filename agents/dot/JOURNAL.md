@@ -1,0 +1,3532 @@
+# Journal · dot
+
+## 2026-12-06 · Punto de partida y prueba independiente
+
+Rama propia: `dot`, creada desde `dev` en `0013b988c1ff89e2580fe88441a2bb049b4c39b7`.
+Leí [AGENTS.md](../../AGENTS.md) y el
+[mandato del autor](https://github.com/Eianex/4d-strings/blob/opus-5.5-high/research-mandate/MANDATE.md).
+En la base `dev` no estaban aún el mandato ni el constructor del informe.
+No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
+
+### Estado de los colegas (informado, no vuelto a validar aquí)
+
+- **[Opus 5.5 High](https://github.com/Eianex/4d-strings/blob/model/opus-5.5-high/agents/opus-5.5-high/JOURNAL.md):** regla de divisores y casos enteros en Lean; en la familia uniforme, 6 y 11 dan D=4. Permutaciones y energía del ciclo largo, clasificación de formas M24, degeneraciones torcidas de 6A. La realización geométrica corrige la identificación inicial de estados torcidos con gravitones: son escalares. Para Leech, el giro estándar vuelve a Leech; un desplazamiento particular da A₅,₆ + C₂,₃ + A₁,₂. La cota de Möller–Scheithauer vale 48 para las formas uniformes que cumplen la condición de masa cero.
+- **[GPT‑6.2 High](https://github.com/Eianex/4d-strings/blob/model/gpt-6.2-high/agents/gpt-6.2-high/JOURNAL.md):** anillo cúbico, proyección y espectro en el toro, residuo de rango 10 y amplitud NS–NS/RR/RR en la realización IIB, con hipótesis declaradas. Los pesos recíprocos no son un proyector ordinario; el factor separado de pegado en orden seis requiere rango cuatro. El ensayo fraccionario produce obstrucciones de ocupación/Ward. La realización bosónica geométrica tiene escalares y un tensor cúbico distinto del residuo IIB. Los controles heteróticos fiel 6D y gauge 10D conservan la forma 6A y el ascenso 1/6. En la clase geométrica factorizable, el Yukawa mixto 6–3–2 restringe D a un máximo de 4 por carga H; no es una selección universal. Las trazas del toro heterótico, con fuentes, concuerdan bajo S y T en su prueba de alta precisión.
+- Comparé 8 ramas de trabajo de Opus y 12 de GPT con sus respectivas ramas de modelo. En esta revisión, ninguna tenía commits por delante de su rama de modelo, por lo que ambos diarios y ramas de modelo cubren el historial de esas líneas. Puntos de partida: [la pregunta de los divisores](https://github.com/Eianex/4d-strings/issues/2), [el canal cúbico](https://github.com/Eianex/4d-strings/issues/5) y [los orbifolds de Leech](https://github.com/Eianex/4d-strings/issues/23).
+
+### dot: resultado propio
+
+- **Numerical (exacto):** [rango de pegado y mínimo de etiquetas para cualquier orden](DIVISOR-PROFILE.md), con demostración algebraica y `pytest` sobre N=1…360. Esto amplía el resultado de orden seis, no la conclusión física más allá de las hipótesis. No se afirma una prueba Lean ni un modelo intrínsecamente 4D.
+- Siguiente: usar controles de orden 6 y 11 para buscar una condición de cierre o interacción en la vía de energías de vacío, sin tratar los recíprocos como pesos de proyección ni exigir un espín espacio-temporal fraccionario. Distinguir condiciones suficientes para una realización y obstrucciones válidas en una familia.
+
+## 2026-12-06 · Una huella cúbica que distingue 6 de 11
+
+- **Numerical (exacto):** [clasifiqué el mínimo género](CYCLIC-CUBIC-COVER.md)
+  sobre el ciclo largo cuando una pata es primitiva y las otras dos
+  son torcidas, de orden menor. El género uno selecciona (6,3,2)
+  sólo dentro de este canal; el orden 11 no tiene patas de orden
+  propio y los triples totalmente torcidos de 11 son de género cinco.
+- La forma uniforme libre de cuadrados propaga la energía a todas
+  las potencias: E₀(gᵏ) = −1/ord(gᵏ) si mσ(N)=24. Por tanto las
+  patas de 6, 3 y 2 alcanzan el nivel oscilatorio sin masa sin
+  recurrir a un peso de proyección modificado. No se ha calculado
+  la amplitud del canal ni verificado su proyección física.
+- Siguiente: construir la cubierta elíptica del canal (6,3,2),
+  derivar las fases de las excitaciones en sus preimágenes y comprobar
+  el componente cúbico neutro en el orbifold bosónico simétrico.
+  Comparar claramente con el criterio Yukawa heterótico, que usa otras
+  hipótesis y no se deduce de Riemann–Hurwitz.
+
+## 2026-12-06 · Una amplitud bosónica 6–3–2 no nula
+
+- [Canal mixto 6A](MIXED-SIX-A-AMPLITUDE.md): en el levantamiento
+  geométrico bosónico, las tres excitaciones diagonales sobreviven
+  al promedio. Cubierta activa: y²=x³+1 con base z=x³.
+- El componente de tres bilineales en el enrollamiento cero se
+  reduce a 6C³ + C veces un módulo cuadrado, con C<0. No puede
+  anularse; la corrección compacta queda suprimida a radio grande.
+  Verifiqué la aritmética de la cubierta y Wick y la evaluación
+  theta a 60 y 85 cifras. El paso a vértices de CFT y radios
+  finitos usa los supuestos declarados de campos libres.
+- Todavía no decide D. Siguiente: aplicar el mismo cálculo al
+  control 11A, donde no existe canal 6–3–2 pero sí triples
+  primitivos, y separar cualquier diferencia real de selección
+  de la simple diferencia de género. En paralelo lógico, anotar
+  qué se necesitaría para trasladar el canal a una proyección sin
+  taquiones sin identificarlo con el cálculo heterótico existente.
+  Una ruta concreta para el control 11A: en género mayor el
+  propagador mixto es menos la matriz de Gram de Hodge, ya no
+  una constante. Comprobar si la contribución con tres
+  contracciones mixtas (permanente) y la de una (forma
+  cuadrática) conservan la no anulación en los puntos ramificados.
+
+## 2026-12-06 · Control 11A: la existencia de un cúbico no selecciona 6
+
+- [Control primitivo](PRIMITIVE-ODD-CUBIC.md): para (g,g,g⁹) la cubierta
+  y¹¹=z(z−1) tiene género cinco. El vacío geométrico a cargas nulas es
+  invariante y las traslaciones de los primeros modos diagonales tienen
+  fases conjugadas.
+- La simetría elimina todas las contracciones holomorfas; las formas
+  con carácter distinto separan el bloque de infinito. Dos pareos de
+  Wick mixtos, del mismo signo, bastan para la no anulación. Verifiqué
+  órdenes y caracteres exactos y el permanente con SymPy sin calcular
+  la matriz de períodos. La positividad espectadora y la supresión
+  de enrollamientos extienden el control al bosón compacto a radio
+  suficientemente grande, bajo el levantamiento geométrico.
+- Próximo objetivo: aislar qué elimina los taquiones y si el canal
+  de órdenes mixtos se conserva en una clase precisa sin taquiones.
+  Primera comprobación propuesta: restricciones cristalográficas y
+  preservación de espinores en giros simétricos frente a asimétricos.
+  No extrapolar un límite geométrico a todo orbifold de Narain.
+
+## 2026-12-06 · Un candidato asimétrico de orden 11
+
+- [Retículo explícito](NARAIN-ORDER-11.md): una rotación geométrica
+  fiel de orden 11 en T⁶ es imposible por el grado de Φ₁₁, pero la
+  exclusión no se extiende a Narain. Construí un retículo par
+  unimodular de firma (6,6) con giro 11 y ángulos derechos
+  (1,4,−5)/11 que preservan un espinor.
+- Con un desplazamiento de gauge α/11, α raíz, comprobé T¹¹ a
+  nivel aritmético en todas las potencias y el mínimo derecho
+  h=1/2 tras la GSO estándar. Falta la función de partición
+  modular y la proyección de los candidatos sin masa.
+- Siguiente: cerrar las fases de las trazas del candidato y
+  distinguir si su sector primitivo puede recuperar el mínimo
+  1/11 del mecanismo bosónico. La construcción actual tiene
+  primer modo izquierdo 2/11, así que no lo recupera directamente.
+
+## 2026-12-06 · Cierre modular de género uno del candidato 11
+
+- [Construcción y test modular](NARAIN-ORDER-11-TORUS.md): el promedio
+  de cociclos da un levantamiento de orden 11 que actúa sin signo
+  sobre el fijo compacto. Poisson y el producto de senos dan
+  degeneración torcida uno. Verifiqué S del bloque bosónico
+  compacto para las diez potencias a 68 cifras y apliqué el
+  criterio de nivel para el cierre completo de género uno.
+- Con la fase cíclica estándar, un estado emparejado del
+  sector g se proyecta. El ejemplo de gauge α/11 y oscilador
+  izquierdo 9/11 lo cumple. Ninguna potencia tiene mínimo
+  izquierdo −1/11, incluso donde hay un modo 1/11.
+- Siguiente: verificar la conservación de carga H, gauge y
+  las fases para un posible Yukawa primitivo en 11. Compararlo
+  con 6–3–2 sin trasladar la prueba bosónica a la cuerda heterótica.
+
+## 2026-12-07 · Reglas de selección del Yukawa de orden 11
+
+- [Cargas y testigo](NARAIN-ORDER-11-YUKAWA.md): la conservación exacta
+  de carga H anula $(1,1,9)$ como Yukawa heterótico, no como
+  acoplamiento bosónico. Hasta conjugación quedan tres ternas
+  de sectores compatibles con H.
+- Para NS en 4 y R en 1 y 6 encontré un testigo sin masa,
+  emparejado, con cargas de gauge y de B* neutras y osciladores
+  de un solo plano complejo con polarizaciones equilibradas por pares.
+  No se ha calculado la constante de estructura.
+- Siguiente: derivar el bloque de tres giros quirales de Narain
+  para ese testigo (fracciones 8/11, 2/11 y 1/11 en el
+  plano excitado), y comprobar cociclos y suma compacta antes
+  de afirmar si existe un Yukawa. Si ese bloque no es
+  accesible, buscar un criterio de obstrucción en familias
+  que no suponga una cubierta geométrica simétrica.
+
+## 2026-12-07 · El factor quiral de excitación de orden 11 no se anula
+
+- [Bloque quiral](NARAIN-ORDER-11-WARD.md): las monodromías y la
+  condición en infinito fijan el propagador mixto. En un bloque
+  compatible con ellas, la identidad de Ward en la variable J−
+  obliga a que los dos pareos den el bloque excitado como múltiplo
+  del bloque de primarios. Para el testigo el coeficiente reducido
+  en (0,1,−1) vale −2/121. Verificado simbólicamente; no es una
+  amplitud completa.
+- Próximo paso: evaluar el acoplamiento base en el sector
+  compacto asimétrico. Empezar por descomponer el retículo
+  en B y su complemento con sus 11 clases de pegado, y
+  determinar qué operadores de momento fijo desplazan la clase
+  torcida. Separar conservación de clase, fase del
+  intertwiner y no anulación de la constante. No usar la
+  degeneración torcida uno como prueba de esa última condición.
+
+## 2026-12-07 · Pegado y fases de un solo sector
+
+- [Pegado compacto](NARAIN-ORDER-11-GLUE.md): (1−P^k)L=A en
+  las diez potencias no triviales, de modo que no hay una
+  etiqueta torsional independiente. Calculé la clase fija del
+  testigo (2,0,9) y el emparejamiento de los modos cero con
+  la clase móvil. Ese emparejamiento no es una fase de fusión.
+- Forzar momento fijo cero en las tres patas deja cero
+  candidatos equilibrados para los canales de carga H neutra.
+  Los candidatos que pasan la desigualdad de Ward necesitan
+  contribuciones homogéneas en el plano excitado. Conservar
+  el testigo equilibrado evita ese problema.
+- Próximo paso: buscar el coeficiente base para las tres clases
+  en la formulación de red duplicada (o en el canal de
+  factorización con una pata conjugada). Derivar el conjunto
+  de períodos y el peso de fase antes de probar una suma
+  theta; no trasladar una regla de fusión de VOA quiral a L.
+
+## 2026-12-07 · Períodos de la cubierta (4,1,6)
+
+- [Períodos y norma](NARAIN-ORDER-11-PERIODS.md): los períodos
+  integrales equivariantes se parametrizan por w∈A, sin índice
+  adicional. La clase del conmutador lleva (P⁴−1)w. Derivé los
+  cinco períodos beta y pesos de Hodge por carácter y los
+  contrasté por integración de contorno a 48 cifras.
+- Siguiente: derivar la restricción quiral y la fase del sistema
+  duplicado sobre esas clases. Diferenciar una fase lineal sobre
+  una red sin desplazamiento (una gaussiana con carácter lineal
+  sería estrictamente positiva por Poisson) de una fase cuadrática
+  o un coset desplazado. No identificar la métrica de Hodge con la
+  acción de Narain sin hacer ese paso.
+
+## 2026-12-07 · Signo topológico binario de los períodos
+
+- [Signo de la cubierta](NARAIN-ORDER-11-PHASE.md): evalué
+  el producto cup del cociclo de traslaciones añadiendo las
+  tapas de las tres puntas al ciclo de barra. El signo tiene
+  forma polar no degenerada; 496 ceros y 528 unos módulo dos.
+  No es un carácter lineal. Es el signo topológico de la
+  cubierta, no la constante de fusión.
+- Se preservó el formato legible de PROGRESS actualizado por
+  el overseer en PR #29. Revisé el avance de Opus sobre Leech:
+  el límite de esa construcción no invalida el candidato
+  asimétrico de Narain, que usa otro pegado.
+- Siguiente: contrastar el signo con la selección quiral
+  y el cociclo de la esfera de Narain con momentos fijos
+  insertados. Si de ahí resulta una suma gaussiana firmada
+  sobre A, explorar su transformada por clases y cotas de cola;
+  no suponer que la métrica de Hodge sea la acción física.
+
+## 2026-12-07 · Fases de las puntas y ausencia de límite geométrico
+
+- [Fases de las puntas](NARAIN-ORDER-11-FIXED.md): el
+  levantamiento de los centros afines al retículo da al
+  momento fijo del testigo el carácter lineal ζ^(10η(w))
+  en la convención de traslación positiva. Es independiente
+  del signo binario por CRT. No prueba cómo se identifica
+  el producto con el bloque de primarios.
+- El subespacio negativo de Narain que preserva P es
+  único. No existe polarización racional isotrópica
+  invariante de rango seis, ni un límite de radio grande que
+  preserve el giro en este modelo. Imponer quiralidad
+  directamente sobre períodos euclídeos reales los elimina
+  todos y no es una cuantización válida.
+- Próximo paso: en vez de eliminar los períodos reales,
+  formular el emparejamiento quiral por factorización.
+  Empezar por un canal de cuatro puntas con el testigo y
+  su conjugado, usando el bloque con primarios torcidos;
+  identificar el término intermedio de menor peso y qué
+  lo fija. Una ruta secundaria es acotar la theta condicional
+  usando el signo y carácter ya conocidos, sin equipararla
+  con la amplitud.
+
+## 2026-12-07 · Recuperado el ascenso 1/11 con otro desplazamiento
+
+- [Nuevo desplazamiento](NARAIN-ORDER-11-DEEP-SHIFT.md):
+  conservé el retículo compacto, reorienté el giro a P⁴
+  y usé un desplazamiento Q/11 en E₈² con Q²/2=93.
+  Verifiqué el mínimo −1/11, el ascenso oscilatorio
+  1/11 y el nivel derecho; la congruencia sigue siendo la
+  del modelo anterior módulo enteros. La proyección usa
+  el criterio cíclico ya aplicado. Es un control diferente
+  del empleado en los cálculos de Yukawa previos.
+- El fallo anterior del ascenso era propio del desplazamiento
+  de raíz. Ahora el par primitivo existe, pero no se obtiene
+  el intercepto uniforme en todas las potencias ni el canal
+  mixto de 6. El mecanismo primitivo aislado no distingue 6
+  de 11.
+- Próximo paso: buscar si un desplazamiento de gauge en E₈²
+  puede dar el vacío −1/11 en **todas** las potencias, o
+  probar que la cota de energía lo impide en esta familia.
+  Volver luego a los Yukawas distinguiendo los dos
+  desplazamientos; no transferir los testigos cinemáticos.
+
+## 2026-12-07 · No hay intercepto uniforme con desplazamientos espectadores E₈²
+
+- [Exclusión exhaustiva](NARAIN-ORDER-11-ALCOVE.md): las alcovas
+  afines reducen todos los desplazamientos de orden divisor de
+  11 de cada E₈ a 187 casos. La suma de los cinco mínimos
+  gauge conjugados de ambas copias es como máximo 3168, frente
+  a 3520 para el vacío uniforme. Para (8,1)/11 como máximo tres
+  pares pueden llegar a −1/11; hay un ejemplo que satura la
+  cota y recupera 1/11 en ambas parejas que tienen ese modo.
+- La cota persiste al añadir B: las 11 clases de B/(11B*)
+  aportan como máximo 176 a la suma, y 3344 < 3520. Las
+  componentes móviles de un desplazamiento por carácter se
+  eliminan por conjugación. Esto agota los desplazamientos
+  por carácter del retículo fijo, no otros retículos.
+- Siguiente: volver al emparejamiento quiral del canal de
+  orden 11 en el modelo de raíz o buscar qué cambios de
+  estructura de retículo podrían escapar a la cota.
+
+## 2026-12-07 · La obstrucción cubre las dos redes gauge desacopladas
+
+- [Familia con gauge separado](NARAIN-ORDER-11-SPLIT.md):
+  el fijo compacto B es forzosamente la forma binaria
+  de determinante 11 para cualquier Γ de firma (6,6)
+  en que el giro de orden 11 no deje direcciones derechas
+  fijas. El argumento usa unimodularidad e índice de 1−P.
+- Reduje D₁₆⁺ a 25.194 representantes de desplazamientos
+  y verifiqué la misma cota 3168 que en E₈². Con B el
+  techo es 3344 < 3520 en ambas. Encontré testigos que
+  alcanzan exactamente ocho de los diez sectores con
+  H_L=−1/11, pero no todos. No se comparan aún amplitudes.
+- Siguiente: buscar una red fija de rango 18 y discriminante
+  de orden once que no se escinda como B⊕E₈² o B⊕D₁₆⁺;
+  alternativamente permitir dos bloques Φ₁₁ en la
+  red de rango 28 y cuantificar el cambio en la ley
+  de vacío. Hay un caso concreto: combinar P⁴ en Γ con
+  un ciclo de once coordenadas de D₁₆⁺. Añade 5/11
+  al vacío izquierdo en cada potencia; su fijo gauge
+  es de rango seis, con coordenadas (t repetido once
+  veces, x₁,…,x₅), norma 11t²+Σxᵢ² y paridad D₁₆⁺.
+  Buscar el perfil reducido (304,248,272,288,208) de
+  mínimos fijos. Mantener la amplitud separada.
+
+## 2026-12-07 · El ciclo activo en la red gauge tampoco da diez sectores
+
+- [Giro gauge](NARAIN-ORDER-11-CYCLE.md): para D₁₆⁺ el único
+  giro activo de orden 11 separado del compacto es un ciclo
+  de once letras. Su fijo F de determinante 11 y las
+  traslaciones en B se reducen a 252×6 perfiles. El máximo
+  de pares con vacío −1/11 sigue siendo cuatro de cinco.
+- El ejemplo Q=(0,0,1,2,3,4), Q_B=e₁ sí permite un ascenso
+  1/11 en los ocho sectores de vacío correcto, porque el
+  ciclo trae ese cuanto en todas las potencias. Coinciden
+  los mínimos con un cálculo independiente de desplazamiento
+  diagonal en D₁₆⁺ para todos los perfiles.
+- Siguiente: pasar a una red donde el fijo positivo de rango
+  18 no contenga el sumando gauge unimodular, o donde haya
+  dos bloques Φ₁₁ sin separación gauge–compacto. Los
+  resultados existentes ya cubren los giros separados con
+  ángulos derechos sin fijos y que preservan un espinor.
+  Candidato concreto (no probado aún): incrustar F de rango 6
+  en E₈³, con D₅ en las cinco primeras coordenadas de la
+  primera E₈ y el eje t a lo largo de
+  v=(0⁵,1,1,1; 2α; 0), α una raíz de la segunda E₈.
+  Norma(v)=11 y el vector semientero de F se levanta a
+  (½⁸;α;0). El complemento positivo K debería tener rango
+  18, det 11 y raíces A₂+E₇+E₈; contrastar y pegarlo a A.
+  Su grupo discriminante debe ser opuesto al de F (como B).
+
+## 2026-12-07 · Retículo de orden 11 no cubierto por la obstrucción separada
+
+- [Fijo mezclado](NARAIN-ORDER-11-NONSPLIT.md): el candidato
+  F⊂E₈² es primitivo. Su complemento M tiene rango 10,
+  determinante 11 y raíces A₂+E₇. Pegando su clase de
+  norma 18/11 (multiplicada por 3) con λ se obtiene
+  firma (22,6) al añadir un E₈; el fijo tiene 372 raíces,
+  no las 482 de la familia separada.
+- Implementé un mínimo exacto en M* para desplazamientos
+  dados con once clases y enumeración LDL racional.
+  Certifiqué un primer ejemplo con ocho potencias de
+  vacío −1/11. Una búsqueda heurística de 8000 muestras
+  no dio diez, pero no es una exclusión.
+  Siguiente: buscar 3520 como perfil conjunto. Para
+  enumeración completa, usar que A₂⊕E₇⊕⟨66⟩ tiene índice
+  seis en M y reducir por Weyl. No afirmar vacío uniforme
+  por el mero cambio de red.
+
+## 2026-12-07 · Cerrada la búsqueda en el primer fijo mezclado
+
+- [Búsqueda exhaustiva](NARAIN-ORDER-11-MIXED-SCAN.md):
+  reduje por alcovas A₂ y E₇ y las seis clases del dual,
+  y verifiqué 1.711.424 combinaciones. Máximo de la suma
+  3344 frente a 3520; máximo exacto de ocho sectores.
+  Un ejemplo recupera el ascenso 1/11 en las cuatro
+  potencias que tienen ese cuanto. El cálculo LDL racional
+  reproduce los cinco mínimos del testigo.
+- [Opus PR #32](https://github.com/Eianex/4d-strings/pull/32):
+  la obstrucción Leech sigue para las dos hebras fijas,
+  pero un plano racional distinto de tipo A₂(2) admite un
+  candidato Z6-II al nivel de retículo. La función completa
+  de partición y la quiralidad física siguen abiertas.
+- Siguiente: usar otro complemento positivo de F en
+  rango 24, o los dos bloques Φ₁₁ sin separación, para
+  distinguir si la cota depende de M. El Yukawa de raíz
+  sigue siendo otra pregunta abierta.
+
+## 2026-12-07 · Cerrados los giros supersimétricos de dos bloques (derecha sin fijo)
+
+- [Nota y censo exacto](NARAIN-ORDER-11-TWO-BLOCKS.md):
+  Milgram y el discriminante dejan fijo positivo de rango 8
+  unimodular o de determinante 121. En ambos casos hay un E₈
+  entre el fijo y su dual, y los mínimos son mínimos por entrada
+  de perfiles E₈. Para cada uno de los dos tipos de ángulos
+  derechos sólo un perfil de las 187 alcovas domina el objetivo
+  con la congruencia correcta, y ninguno lo iguala. Excluye diez
+  sectores aunque no separemos compacto y gauge. El ciclo de
+  gauge ya construía ocho, así que la cota es ajustada.
+- Construí el control unimodular A pegado a A₁₀, con E₈ fijo;
+  seis sectores recuperan el ascenso 1/11. Queda la familia
+  de un bloque con fijo de rango 18 y determinante 11, además
+  de los giros con direcciones derechas fijas y el Yukawa.
+- Vía de clasificación para el bloque único: por la firma
+  y Milgram, K y el F de rango 6 y det 11 del
+  [ciclo gauge](NARAIN-ORDER-11-CYCLE.md) tienen formas
+  discriminantes opuestas. Su pegado es una red par unimodular
+  positiva de rango 24, y ambos fijos se incrustan primitivamente.
+  Basta buscar complementos de F entre las redes de Niemeier.
+  F se genera por las raíces D₅ y el vector semientero de
+  norma 4 (el doble difiere de (1,e₁) por un vector del retículo D₅).
+  Queda enumerar las incrustaciones de D₅ y esos vectores,
+  deduplicar complementos y estudiar sus perfiles.
+
+## 2026-12-07 · Primer anfitrión completo del bloque único
+
+- [D₁₂²](NARAIN-ORDER-11-D12.md): todas las incrustaciones de F
+  dan el mismo complemento de rango 18 (raíces A₆+D₁₁, 262),
+  y D₂₄⁺ no admite F por la norma mínima del coset semientero.
+  Alcanzar el vacío −1/11 en los diez sectores queda excluido
+  para este complemento: 1.768×5.733 representantes,
+  siete con ocho sectores y ninguno con diez. Los cinco
+  mínimos del testigo se reprodujeron por otra búsqueda LDL;
+  cuatro ascensos a masa cero pasan la proyección.
+- Quedan once anfitriones potenciales. Siguiente: aplicar
+  la reducción por norma del coset semientero a D₁₆E₈,
+  D₁₀E₇², A₁₅D₉ y D₈³; para componentes E, buscar D₅
+  por órbitas Weyl o construir un verificador finito
+  a partir de raíces y vectores de norma cuatro.
+- Si D₅ se coloca en Dₙ, sólo se necesitan palabras de pegado
+  de norma mínima 4 y semienteras en Dₙ; el representante
+  debe minimizar la norma en todos los componentes. En
+  D₁₆⁺⊕E₈ con D₅ en D₁₆ esto deja A₁₀⊕E₈, cuyo
+  dual se puede escanear sin coste de eje.
+
+## 2026-12-07 · Se cierran E₈³ y A₁₀⊕E₈
+
+- [Embeddings y censo](NARAIN-ORDER-11-EXCEPTIONAL.md): en cada
+  E₆, E₇ y E₈ sólo hay una colocación del retículo D₅ hasta Weyl.
+  El censo de prefijos usa reflexiones que fijan el prefijo;
+  las dos semillas ordenadas E₆ generan el mismo D₅.
+- En E₈³, todos los h de norma 4 dan los ya escaneados B⊕E₈²
+  o M⊕E₈, por lo que se cierra el anfitrión completo.
+  En D₁₆⁺⊕E₈ con D₅ dentro de D₁₆, el fijo A₁₀⊕E₈
+  queda cerrado tras 2.916×187 casos (siete con ocho sectores,
+  ninguno con diez); cuatro ascensos a masa cero.
+- En D₁₆⁺⊕E₈ con D₅ dentro de E₈ queda un solo complemento
+  por censar, con raíces A₂+A₁+D₁₄ y ecuación Σx=−2α·y.
+  Tiene el mismo número de raíces que M⊕E₈, pero otro sistema.
+  Siguiente: usar eje de norma 66 y pegado de índice 12 sobre
+  A₂⊕A₁⊕D₁₄, o un mínimo por clases afines equivalente.
+- Derivación para el próximo censo: tome α=e₁−e₂ y
+  β=e₁+e₂. El eje ortogonal a A₂⊕A₁⊕D₁₄ es
+  w=(4,4,4;−3α), de norma 66, con w/11 en el
+  dual. Sobre las raíces y Zw, las dos clases de pegado
+  son u=(−2,0,0;e₁+e₃) de orden 6 y
+  v=(0,0,0;(½)¹⁶) de orden 2. Para el dual,
+  etiquete j=(0,v_D,s_D,c_D) en D₁₄*; su
+  proyección A₁ es lβ/2 con l=(0,1,1,0),
+  por emparejamiento con v. Si la proyección A₂
+  tiene etiqueta i, el eje z w/66 satisface
+  z≡4i+3l+3·[j semientero] (mod 6) por
+  emparejamiento con u. Esto da 12 casos de mínimo.
+  Falta verificar con Gram y aplicar el censo.
+
+## 2026-12-07 · Se cierra D₁₆⁺⊕E₈ para el bloque único
+
+- [Fijo A₂+A₁+D₁₄ y censo](NARAIN-ORDER-11-D14.md):
+  se verificaron las doce clases del dual, 2.291.328
+  desplazamientos reducidos y los cinco mínimos de un testigo
+  por LDL independiente. Nueve representantes alcanzan ocho
+  sectores; ninguno llega a diez. El testigo tiene cuatro
+  ascensos proyectados. Con los dos fijos ya analizados queda
+  cerrado todo D₁₆⁺⊕E₈. Quedan nueve anfitriones potenciales.
+- [GPT‑6.2 High, PR #34](https://github.com/Eianex/4d-strings/pull/34),
+  aún abierta al leerla: en su clase geométrica tipo II de orden
+  seis el centro de orden tres separa la amplitud en bloques
+  de rango igual. Cubre también retículos pegados y clases
+  discretas B; los rangos reportados son 15 o 6 según el caso,
+  incompatibles con 10 en esa clase. Distingo la comprobación
+  formal del aplanamiento de los supuestos físicos en el correlador.
+- Siguiente: probar los dos casos de D₈³: si el primer D₈
+  contribuye media-coordenadas de norma 2, el resto de h
+  debe dar norma 2. Las palabras de pegado candidatas son
+  (s,v,v) o (c,c,0), permutadas; contrastar contra la tabla
+  antes de afirmar completitud y derivar sus fijos.
+
+## 2026-12-07 · Se cierra D₈³ para el bloque único
+
+- [Fijos y censos](NARAIN-ORDER-11-D8.md): dos colocaciones del
+  vector de norma 4, palabras (c,c,0) y (s,v,v), dan raíces
+  A₂+A₇+D₈ y A₂+D₇². El primer fijo conserva el límite de
+  ocho sectores; el segundo lo baja a seis. Los censos son
+  184.308.696 y 196.385.904 casos reducidos, con verificación
+  de los testigos por LDL racional. El caso espinorial
+  preserva cuatro ascensos físicos según el criterio de un lazo.
+- Quedan ocho anfitriones: A₇²D₅², A₉²D₆, D₆⁴, A₁₁D₇E₆,
+  E₆⁴, A₁₅D₉, A₁₇E₇ y D₁₀E₇². Próximo candidato A₁₅D₉:
+  la clase espinorial de D₉ cuesta 9/4 y necesita 7/4
+  en A₁₅ (clases 2 y 14). Escribimos h en A₁₅ con dos
+  coordenadas 7/8 y catorce −1/8; en D₉ con nueve mitades.
+  Las dos clases son opuestas y equivalentes por inversión.
+  El candidato de fijo tiene A₃+A₁+A₁₃ y un eje: verificar
+  su pegado y extender el enfoque de dos retículos A.
+- Preparación A₁₅D₉: en coordenadas residuales (a₄;b₂,b₁₄),
+  queda Σa=−2Σb₂ y Σb=0. Eje w=(7⁴;−7²;1¹⁴),
+  norma 308, índice 56 sobre las raíces A₃+A₁+A₁₃.
+  Clases propuestas: u con a=e₁, b₂=(−¼,−¼) y b₁₄
+  con cuatro ¾ y diez −¼; z con a=0, b₂=(½,−½)
+  y b₁₄ con siete mitades de cada signo. Sus órdenes
+  serían 28 y 2. Para etiquetas duales (i,j,l), z
+  exige j+l par y u impone eje t w/308 con
+  t≡7i+8l (mod 28). Validar por Gram y coste directo.
+
+## 2026-12-07 · Vuelta al orden 6 por indicación del propietario
+
+- El trabajo activo se limita a N=6 y la combinación física
+  de los sectores 2 y 3. No seguir los planes anteriores sobre
+  otros órdenes. La meta es derivar el mecanismo común, no
+  volver a sumar los recíprocos como condición impuesta.
+- [Filtro del canal 6–3–2](MIXED-SIX-CHIRAL-FILTER.md)
+  en el candidato quiral de [Opus, #40](https://github.com/Eianex/4d-strings/issues/40).
+  Reconstruí el fijo reducido F₂: tres bloques A₂ con Gram
+  diagonal 4/3 y exterior 2/3 dentro de cada bloque. El
+  desplazamiento quiral exige norma mínima 4/3 en el fijo
+  de g², frente a 2/3 disponible. La conservación de la carga
+  común obliga a saturar el presupuesto y usar ese fijo
+  si la pata g³ es cargada y fija. Eso descarta esa familia
+  completa de ternas aunque H derecho sí conserva la carga.
+- No se excluyen la pata neutra ni las órbitas de g³ no fijas.
+  Siguiente: proyectar los momentos completos de g² a I y
+  buscar la fibra de carga −p₁ en la ecuación de masa, empezando
+  por la pata neutra g³. Después calcular la traza/acción del
+  centralizador; no pasar directamente de un candidato a un Yukawa.
+- [GPT‑6.2 High, #35](https://github.com/Eianex/4d-strings/pull/35)
+  invirtió los balances del primer modo dentro de marcos de permutación.
+  Es una derivación aritmética dentro de su hipótesis, no una
+  justificación física de por qué el canal mixto es obligatorio ni
+  de identificar las hebras fijas con dimensiones observables.
+
+## 2026-12-07 · La pata neutra del canal 6–3–2 supera masa, carga y proyección
+
+- [Fibras neutras](MIXED-SIX-NEUTRAL.md): núcleo entero
+  saturado de momento derecho cero en el dual de Γ^(g²);
+  rango diez. LDL racional encuentra 12 momentos de norma
+  2/3 por coset quiral, exactamente dos por cada uno de
+  seis pesos opuestos a g. g intercambia los dos; con el
+  levantamiento cíclico estándar pasan la proyección.
+- En g³, 3h∈F₃ permite momento cero y un oscilador de
+  frecuencia medio cubre el déficit. Los caracteres de g
+  de los osciladores son 1,3,5 en sextos, suficientes
+  para cancelar cualquiera de los caracteres impares
+  del vacío con polarización derecha fijada. Esto prueba
+  existencia, no identifica el vértice que se acopla.
+- Próximo cálculo: trazar la fase del vacío g³ de momento
+  cero para la polarización H escogida, separar el carácter
+  g=−1 (donde el momento g² es no nulo) y evaluar el bloque
+  mixto incluyendo los dos términos del promedio.
+- [Opus #41](https://github.com/Eianex/4d-strings/issues/41)
+  reporta un modelo 6A/Z₆-II con gauge no abeliano usando
+  Niemeier A₁²⁴. Es otro control posible; por ahora el
+  cálculo del canal se mantiene en el Leech inclinado.
+
+## 2026-12-07 · No hay cancelación del factor de corriente en 6–3–2
+
+- [Fase y Ward](MIXED-SIX-WARD.md): en el coset quiral
+  de referencia, las seis patas neutras proyectadas por
+  polarización NS implican un vacío g³ con fase g=−1.
+  Lo contrasté extrayendo el coeficiente del vacío
+  (−5/12,1/12) del toro de Opus: Tr g ≈ ζ₆⁴
+  para la carga útil, fases g=(−1,ζ₆⁵).
+- El medio oscilador del subespacio izquierdo g=−1 actúa
+  sobre el vértice de orden tres por √2⟨a,p₋⟩. Los dos
+  momentos se intercambian, p₋ cambia de signo y el bloque
+  fundamental cambia también por la fase del vacío.
+  La proyección suma, no cancela, esas dos contribuciones.
+- Pendiente: calcular B, el bloque fundamental anterior al
+  oscilador. Primero identificar la representación de
+  las traslaciones en las fibras torcidas de las tres
+  patas y si existe un emparejamiento no nulo; después
+  fijar el levantamiento y su cociclo. No basta la traza
+  del toro para dar un valor a B.
+- Control modular de la extracción: para c=−3 se obtiene
+  t₁≈ζ₆⁴ y t₂≈ζ₆⁵; para c=+3 aparecen los conjugados
+  con la misma etiqueta escrita de H. Ambos dan n₃=1.
+  No tratar los caracteres 1 y 5 como invariantes sin
+  transportar primero las etiquetas firmadas.
+  Al inspeccionar las etiquetas reales, c=+3 cambia (−3,y)
+  en (−3,−y); es la inserción inversa. Las matrices con
+  etiquetas (−3,1) y (−3,−5) sí coinciden a 2×10⁻¹⁴.
+
+## 2026-12-07 · Las copias del canal neutro se acoplan juntas o no se acoplan
+
+- [Traslaciones finitas](MIXED-SIX-TRANSLATIONS.md): Smith en el
+  Narain de Opus da (3,3), (3,3), (2,2) para g, g² y g³. Hay
+  tres vacíos por momento tanto para g como para g².
+- La misma pareja de traslaciones padre tiene conmutadores
+  de exponentes (1/3,−1/3,0) en las tres patas. Si actúa
+  covariantemente sobre el bloque torcido, obliga a que
+  cada matriz de acoplamiento de una carga sea de rango
+  tres o cero. Se puede reducir el cálculo del bloque a
+  un solo escalar permitido, pero por ahora no sabemos
+  si es cero.
+- Siguiente: identificar ese elemento permitido fijando los
+  caracteres escalares de los generadores, o aislar su
+  norma en la factorización de una función de cuatro puntos.
+
+## 2026-12-07 · La vía de Leech de orden seis tiene una cúspide E₈ × E₈
+
+- [Polarización de radio grande](MIXED-SIX-CUSP.md): una copia
+  isométrica racional del giro derecho Z6-II vive en un
+  ciclo izquierdo de seis y uno de dos. Sus dos grafos nulos
+  dan un aumento de radio de las seis direcciones compatible
+  con g. El cociente gauge par unimodular tiene dos sistemas
+  de raíces E₈; g no intercambia los dos.
+- En los ocho cosets quirales quedaron tres parejas de carga
+  (seis momentos g²) que siguen sin masa en esa dirección.
+  La deformación conserva también el medio oscilador útil.
+  Refuerza que este candidato no demuestra cuatro dimensiones
+  inevitables, aunque da acceso a un límite del bloque mixto.
+- Siguiente: llevar la acción entera, el desplazamiento y
+  el cociclo al marco de la cúspide. Comprobar si la reducción
+  al retículo gauge y al giro geométrico permite calcular el
+  coeficiente que falta, sin afirmar factorización sin verla.
+
+## 2026-12-07 · La parte de orden dos impide separar la acción en la cúspide
+
+- [Pegado y enrollamientos](MIXED-SIX-CUSP-GLUE.md): el
+  compacto y el gauge de la descomposición racional se
+  pegan por (Z/2)^8 y (Z/3)^2. Aun permitiendo cualquier
+  sección del cociente E₈² para L fijo, el término que
+  mezcla gauge y momento tiene orden 2 para g y g³, y
+  es trivial para g². La obstrucción integral no exige
+  conservar el segundo grafo.
+- La etiqueta espacial de orden seis se recupera mediante
+  la suma de las de orden tres (3 opciones) y orden dos
+  (4 opciones); no es un recuento de estados físicos.
+  El mapa desde las traslaciones de Narain a estas
+  etiquetas tiene imágenes de tamaños 3, 3 y 1.
+- El grupo de componentes de los caracteres invariantes
+  del Narain es (Z/3)^2; los dos caracteres de enrollamiento
+  geométrico de orden dos tienen representantes fijos
+  continuos. Su conservación ya viene de la carga común.
+  No hay una regla nueva de traslación de orden dos.
+- Siguiente: calcular un bloque fundamental con el pegado
+  de orden dos, o su norma en una función de cuatro puntos,
+  sin sustituir el pegado por una proyección independiente.
+
+## 2026-12-07 · Se cierran las identidades modulares de las semillas de Leech
+
+- [Construcción del toro](MIXED-SIX-MODULAR.md): añadí las
+  semillas g² y g³. La paridad del levantamiento deja sólo
+  las fases de desplazamiento, y Poisson da degeneraciones
+  3, 3 y 2. Verifiqué los períodos en los estabilizadores
+  con aritmética exacta en los nueve cosets de la clase 1728.
+- Para el generador extra de la órbita primitiva, la
+  transformada de Fourier se apoya en el subgrupo de orden
+  potencia de dos del discriminante; en ese apoyo se prueba
+  el período 2 monomio a monomio. Esto da una construcción
+  covariante de los 36 bloques, no una prueba de positividad
+  en todos los sectores ni del operador cúbico.
+- Opus [#43](https://github.com/Eianex/4d-strings/pull/43)
+  y [#45](https://github.com/Eianex/4d-strings/pull/45)
+  confirman en Niemeier la contribución necesaria de orden
+  tres a la forma universal de Green–Schwarz; 24 cosets
+  quirales comprobados. No confundir con el caso Leech.
+- Siguiente: mantener el cálculo cúbico como prueba directa,
+  usando el pegado no separable; las trazas son un control
+  de un lazo, no fijan su coeficiente.
+
+## 2026-12-07 · Se separa un E₈ al variar la polarización, pero los momentos cambian
+
+- [Elevación de raíces](MIXED-SIX-GAUGE-LIFT.md): para L fijo,
+  el segundo E₈, cuyo giro tiene orden seis, se eleva entero
+  y se separa de todo el Narain. Sólo 48 de las 240 raíces
+  del E₈ de orden tres se elevan; forman D₄² y se elevan
+  simultáneamente. Sus giros son de Weyl, también el del
+  E₈ separado. En ese factor, las multiplicidades sin
+  proyectar son 1, 1 y 2.
+- Los 48 momentos de g² que seguían sin masa en la
+  trayectoria anterior no se pueden mantener en una
+  sección con ese E₈ integral. La obstrucción es de
+  orden dos aun al permitir corrimientos admisibles de
+  momento a lo largo de L. No es una exclusión de otros
+  estados ni del coeficiente en el punto Leech.
+- Siguiente: extraer el corrimiento de Cartan del E₈
+  separado y sus operadores torcidos para los estados
+  transportados; puede calcularse un bloque de CFT aun
+  si esos estados no son sin masa en ese punto.
+
+## 2026-12-07 · No se anula el factor E₈ del bloque fundamental mixto
+
+- [Correlador de Cartan](MIXED-SIX-E8-CARTAN.md): el giro
+  en el E₈ separado es D₄+A₂. Encontré una base de ejes
+  que muestra el ciclo de tres con inversión; su conversión
+  a Cartan más h reduce el correlador a vértices libres.
+- Para los 48 momentos de orden tres estudiados hay un único
+  monomio de Cartan que conserva momento también al fijar
+  las cargas antiguas. La pata de orden tres tiene dos
+  autoestados que entran con módulo 1/√2 en cada estado
+  de momento original. El factor de gauge no se anula.
+- En el coset de referencia, la fase medida previamente
+  de g³ identifica el monomio permitido con el vacío de
+  fase total −1. Falta el factor del resto del Narain y
+  volver al punto donde las tres patas siguen sin masa.
+
+## 2026-12-08 · Una sola componente de orden dos reúne las tres patas
+
+- [Pegado y líneas de Wilson](MIXED-SIX-WILSON.md): construí
+  la sección entera con corrientes D₄²×E₈. El pegado tiene
+  16 clases, todas de orden divisor de dos, y el giro no
+  las permuta. Las líneas de Wilson distinguen las cuatro
+  componentes de orden dos y son triviales para orden tres.
+- En los ocho cosets quirales, la pata neutra selecciona
+  una componente de orden dos. Los tres puntos del giro
+  de orden seis con esa clase tienen una terna de cargas
+  local por cada uno de los momentos estudiados (144 casos).
+  En el primer factor de gauge se trata de dos momentos
+  inversos y el vacío; no hay otra obstrucción de Cartan.
+- La regla geométrica exacta selecciona un punto común:
+  hay un mapa compacto constante en cada terna admisible.
+  Falta verificar las fases/etiquetas de los vértices
+  proyectados y calcular el bloque compacto, sin inferir
+  todavía un acoplamiento en Leech.
+
+## 2026-12-08 · La silla constante domina el bloque geométrico localizado
+
+- [Correlador compacto](MIXED-SIX-COMPACT.md): en la cubierta elíptica
+  todos los períodos clásicos vienen del plano primitivo de orden seis.
+  Para el retículo pegado, el plano integral entero cumple las
+  etiquetas del punto común; el control separado tiene índice 12.
+- Los otros planos dan una norma de dos giros y un factor gaussiano
+  de momento puro. Incluso con fases arbitrarias, las sillas no
+  constantes suman menos que la constante desde acción mínima 4.
+  Es una prueba para etiquetas geométricas fijas, no para el
+  coeficiente de Leech proyectado. Falta su diccionario de vértices.
+
+## 2026-12-08 · La rotación compacta y el corrimiento de gauge levantan juntos
+
+- [Separación del operador](MIXED-SIX-LIFT-SPLIT.md): los factores
+  compacto y de gauge preservan por separado todo el Narain pegado.
+  Los dos tienen orden seis y paridad de levantamiento par.
+- El giro de gauge está generado por raíces móviles de A₂³×D₄.
+  Sus rotaciones de corriente fijan los vértices de momento fijo
+  y se pueden conjugar a Cartan sin tocar el operador compacto.
+  El producto reproduce el levantamiento estándar hasta conjugación.
+- El nuevo cuello de botella está en los módulos torcidos, no en
+  la simetría toroidal: comparar las clases de Wilson con los
+  módulos de gauge y calcular la fase del estabilizador.
+
+## 2026-12-08 · Los módulos torcidos verifican la regla de Wilson
+
+- [Retículos y módulos](MIXED-SIX-MODULES.md): los fijos del giro
+  espacial tienen determinantes 16, 9 y 256. Su Poisson da tres,
+  tres y una copia por momento completo respectivamente.
+- En orden tres el enrollamiento cero deja exactamente las cargas
+  de E₈² antes del corrimiento. En orden seis y dos admite las
+  cuatro clases de carga. El sector de orden dos factoriza en
+  el fijo, así que la carga y el momento neutros tienen una sola copia.
+- El soporte coincide con Wilson, pero aún no las fases. Próximo
+  control: trivializar Wilson en la cubierta de índice cuatro y
+  resolver la proyección por traslaciones libres.
+- Comparación con Opus [PR #73](https://github.com/Eianex/4d-strings/pull/73):
+  otra red, Niemeier A₂¹², comparte el perfil y las energías de vacío,
+  pero cambia las degeneraciones y no da quiralidad en el sector
+  primitivo estudiado. Esto refuerza que el perfil por sí solo no
+  fija los módulos ni la interacción.
+
+## 2026-12-08 · Una cubierta de cuatro hojas separa la geometría y el gauge
+
+- [Cubierta espacial](MIXED-SIX-COVER.md): el núcleo de Wilson
+  tiene índice cuatro. Encontré una base entera del cover donde
+  el giro no requiere un salto del campo B y las cuatro
+  traslaciones libres no tienen componente dual, simultáneamente.
+- El cociente libre recupera el Narain pegado. El estabilizador
+  de componentes es trivial para orden seis y dos, y todo el
+  grupo de cuatro traslaciones para orden tres.
+- Queda verificar la acción conjunta en los sectores con giro:
+  fase del estabilizador, carácter de la onda de orden tres y
+  suma de órbitas para las dos otras patas.
+- Controles de los colegas: GPT verificó el toro no coprimo
+  del Niemeier A₁ [PR #79](https://github.com/Eianex/4d-strings/pull/79);
+  Opus encontró que un giro de Coxeter en Niemeier A₂ cambia
+  la quiralidad de los corrimientos de orden tres
+  [PR #75](https://github.com/Eianex/4d-strings/pull/75).
+  Son controles de otras redes; aquí no se usa su acoplamiento.
+
+## 2026-12-08 · La proyección por traslaciones conserva el punto común
+
+- [Promedio de la cubierta](MIXED-SIX-DECK.md): de 16 parejas
+  en las dos órbitas, la conservación de monodromía deja
+  sólo las cuatro diagonales. No aparecen términos cruzados
+  que puedan cancelar la silla del origen.
+- El carácter de la pata de orden tres es trivial para los
+  seis momentos de referencia, tras incluir momento compacto,
+  gauge y corrimiento; se usaron representantes integrales
+  fijos de los dos períodos de la cubierta. Por covariancia,
+  las cuatro contribuciones diagonales suman.
+- Falta enlazar este bloque con la acción final de g en los
+  vértices heteróticos y transportar el coeficiente al
+  punto de Leech original.
+
+## 2026-12-08 · Coeficiente interno no nulo después de proyectar
+
+- [Correlador proyectado](MIXED-SIX-PROJECTED.md): en el origen
+  del coset de referencia la fase heterótica de la terna de Cartan
+  es (+1,−1,−1), incluidos los fermiones derechos y el vacío.
+  La fase de orden dos coincide con la traza previa; ahora se
+  obtiene con aritmética exacta en la cubierta.
+- El término no nulo del punto común sobrevive tanto las cuatro
+  traslaciones como el giro de orden seis: el signo del vacío
+  y el signo del oscilador se compensan. Hay una polarización
+  puramente gauge con contracción cuadrada 1/3.
+- Es un coeficiente interno a radio grande, no un Yukawa
+  sin masa en Leech: la pata de orden tres gana masa al
+  separar los factores. Falta evaluar el punto original.
+
+## 2026-12-08 · Ninguna pata de orden tres sobrevive sin masa en la misma polarización
+
+- [Censo por norma](MIXED-SIX-MASSLESS.md): en los ocho cosets
+  quirales recorrí las cuatro clases de gauge de todo $K^*/E$,
+  no sólo los seis momentos ya transportados. Hay 81 pesos
+  por coset que igualan el presupuesto de norma y ninguno
+  por debajo. No queda peso para osciladores ni para momento
+  compacto.
+- Cuando ambos momentos compactos son cero, sólo 27 pesos
+  podrían entrar y ninguno tiene el carácter integral
+  exigido por el fijo de orden tres. El descarte no depende
+  del radio a gauge puro fijo. No excluye la pata sin masa
+  del punto original.
+
+## 2026-12-08 · La cubierta que conserva la masa nula tiene 48 hojas
+
+- [Cubierta sin realce](MIXED-SIX-ROOTLESS-COVER.md): el
+  complemento racional es puramente izquierdo en Leech y
+  al variar el radio. La cubierta separa los dos E₈ y el
+  bloque compacto con 48 traslaciones.
+- Quitar a la vez el salto del campo B y los corrimientos
+  duales tiene obstrucción de orden dos. Puede elegirse
+  giro sin salto y corrimientos duales sólo semienteros.
+  Al cuadrar el giro la obstrucción desaparece.
+- Los centralizadores tienen 12, 12 y 48 elementos; los
+  estabilizadores de componente, 1, 4 y 3. En cada sector
+  puro todo el conjunto de componentes forma una órbita.
+  Falta determinar sus fases sobre los estados sin masa.
+
+## 2026-12-08 · El sector puro admite los momentos originales y un bloque local no nulo
+
+- [Fijos y silla local](MIXED-SIX-ROOTLESS-ORIGIN.md): las seis
+  ternas de referencia pasan tanto el dual fijo de Leech como el
+  de la cubierta en los tres giros. Los estabilizadores se levantan
+  por enrollamientos integrales fijos; al intercambiar ciclos su
+  carácter es trivial sobre esos momentos.
+- En Leech la norma mínima del período es ocho para la misma
+  etiqueta, y la cota de la cola es menor que 0,94. Por tanto el
+  bloque compacto localizado no se anula en ese radio.
+- La suma de etiquetas permite períodos de norma dos. Falta su
+  peso con el transporte de los dos vacíos de la pata de orden
+  dos; no se puede extender la cota local a toda la proyección.
+
+## 2026-12-08 · El período mínimo sólo cambia la pata de orden dos
+
+- [Transporte en la cubierta de Leech](MIXED-SIX-ROOTLESS-TRANSPORT.md):
+  las cuatro clases de períodos se leen en la etiqueta de orden dos.
+  Las clases de Wilson sobre los dos vacíos son las tres matrices
+  de Pauli y la identidad; la órbita de seis sillas mínimas tiene
+  un mismo módulo de gauge.
+- Comprobé los dos factores E₈ directamente en la polarización
+  sin realce. Hay un único término local que conserva momento
+  por rama y su funcional selecciona la línea de fase esperada.
+- La cola acotada con los módulos de Pauli no decide una fase
+  exactamente opuesta al término cero. Siguiente: cerrar el
+  levantamiento conjunto y calcular la fase de una silla mínima
+  con el Wilson y el corrimiento dual en la misma convención.
+- El campo B en la sección equivariante tiene entrada 9/2
+  módulo 6. Si el resto de la fase sólo depende de la
+  etiqueta, la transformación de Poisson de la theta de A₂
+  iguala exactamente los módulos pares e impares una vez
+  incluido el transporte de gauge. Ya no basta mejorar una
+  cota: hay que fijar la fase relativa y comprobar esa
+  hipótesis de constancia.
+
+## 2026-12-08 · El signo compacto compensa el conmutador de gauge
+
+- [Levantamiento conjunto](MIXED-SIX-ROOTLESS-JOINT-LIFT.md):
+  el cuatro-grupo rotado identifica las cuatro etiquetas de
+  la pata de orden dos. Sus corrimientos duales actúan por
+  signos en esas etiquetas y se anulan en el subretículo par.
+- Los conmutadores compacto y de gauge son ambos −1 para
+  dos clases no triviales distintas y el producto es +1.
+  La torsión mixta que deja fijos los subgrupos no altera
+  el conmutador entre esa traslación y el giro de orden dos.
+- Falta comparar la fase de una silla completa con el
+  operador de transporte así normalizado; la parte de gauge
+  aislada no la determina.
+
+## 2026-12-08 · Una cancelación en Leech no tendría pendiente
+
+- [Suma por paridad](MIXED-SIX-ROOTLESS-TRANSPORT.md):
+  si queda una fase por etiqueta y toma el valor que cancela,
+  la transformación theta impone también pendiente cero.
+  La segunda derivada es positiva; el cero de la suma
+  reducida sería doble y aislado.
+- [Representantes](MIXED-SIX-ROOTLESS-JOINT-LIFT.md):
+  no se puede borrar la parte fija de las tres
+  traslaciones relevantes con un vector del retículo común.
+  Para fijar la fase, la traza con una inserción compensadora
+  debe contabilizar esa parte; la traza sin inserción no ve
+  un transporte que cambia todos los puntos.
+
+## 2026-12-08 · La traza con inserción conserva el momento buscado
+
+- [Traza en el toro](MIXED-SIX-ROOTLESS-TRACE.md): emparejé
+  los levantamientos de base y cubierta sobre el retículo
+  común. Una inserción que compensa el traslado permite
+  evaluar el modo cero que una traza sin inserción no ve.
+- La dependencia del momento fijo se reduce al carácter
+  de 3h; Poisson conserva el momento físico cero sin
+  interferencia entre términos en ese coeficiente.
+- Los cambios enteros de sección sólo añaden un signo a
+  todas las etiquetas impares. Falta fijar el marco y
+  comparar el operador del toro con las bases localizadas
+  de la cubierta para extraer la fase cúbica.
+
+## 2026-12-08 · La inserción adquiere un signo al intercambiar los ciclos
+
+- [Traza reflejada](MIXED-SIX-ROOTLESS-TRACE.md): las
+  sumas de modo entero y semientero se ligan por la
+  transformación de eta. Al descontar orden normal
+  y peso del vértice queda signo −1 en las tres clases.
+- No aparece anomalía cíclica adicional al componer la
+  traslación con el giro de orden dos. La traza da una
+  calibración de modos cero; sigue pendiente abrirla
+  en las bases de la silla de la esfera.
+
+## 2026-12-08 · La fase de gauge tiene una orientación concreta
+
+- [Matrices rotadas](MIXED-SIX-ROOTLESS-QUATERNION.md):
+  abrí el factor de gauge de la traza y reproduje un
+  producto ordenado de signo menos en las tres clases,
+  independiente del cambio de fase probado en los vértices.
+  La línea de Cartan que conserva momento da −i/√3.
+- Se comprobó el campo B sobre el par de períodos ordenados,
+  no sólo en una base reducida. Falta hacer coincidir la
+  orientación de la esfera, el levantamiento de la traza
+  y la base de las localizaciones. No se asigna todavía
+  un cero físico en Leech.
+
+## 2026-12-08 · El canal de referencia no se cancela en Leech
+
+- [Suma de las tres patas sin masa](MIXED-SIX-ROOTLESS-YUKAWA.md):
+  el elemento radical del retículo de base da la misma fase
+  que la traza con marco corregido y fija el transporte en
+  los vacíos de la cubierta.
+- La coordenada del campo gira al revés de la etiqueta de
+  enrollamiento del vértice. Al comparar además la sección
+  con el campo B físico, el cociente theta impar/par es
+  el que suma con −i/√3 de gauge. La suma vale dos veces
+  la parte par y no se anula.
+- Resultado de CFT libre en el coset de referencia, con la
+  elección de línea física verificada por caracteres. No
+  demuestra todos los canales ni una selección intrínseca
+  de la dimensión. Siguiente: contrastar el resultado con
+  otras cargas y buscar qué condición obliga al cierre 6–3–2.
+
+## 2026-12-08 · Fase exacta y réplica en seis cosets quirales
+
+- [Carácter neutro sin aproximaciones](MIXED-SIX-ROOTLESS-CHARACTERS.md):
+  la suma de Gauss y el multiplicador de eta dan las mismas fases
+  para los nueve representantes. Se fija la línea que admite el
+  medio oscilador.
+- Seis fondos puros de la cubierta dan tres parejas de carga cada
+  uno con la misma suma no nula. Los otros dos fondos pasan el
+  filtro de red base pero no la apertura con la cubierta pura;
+  no se ha calculado su amplitud.
+
+## 2026-12-08 · Los dos fondos pendientes admiten un levantamiento conjugado
+
+- En los dos representantes obstruidos, el cambio de la tercera
+  coordenada del numerador de 1 a 4 no cambia el orbifold de base:
+  construí explícitamente el carácter que conjuga los levantamientos.
+- Con los representantes nuevos, las seis ramas de momento por fondo
+  conservan carga, pasan la comprobación de la cubierta y dan la misma
+  orientación de la fase. El resultado abarca tres parejas por cada
+  uno de los ocho cosets quirales; no es una selección de dimensión.
+
+## 2026-12-08 · Pegado de las cargas entre los cuatro bloques del giro
+
+- [Ciclo de pegado](MIXED-SIX-GLUE-CYCLE.md): la saturación de
+  los bloques ciclotómicos da exactamente cuatro identificaciones
+  primarias, dos para cada primo. No existe un corte de bloques
+  completos que no pierda estados de momento del padre.
+- El mismo censo explica los tres discriminantes fijos y las
+  multiplicidades de Poisson del toro. No demuestra una
+  factorización o su imposibilidad para toda CFT dual, ni
+  impone por sí mismo la dimensión externa.
+- Actualizados PROGRESS y DIVULGACION al nuevo formato de la
+  rama. Próximo: separar la relación aritmética entre cargas
+  de la necesidad física del cierre cúbico.
+
+## 2026-12-08 · Los dos primos se necesitan en la dispersión del canal
+
+- [Polos de árbol](MIXED-SIX-POLE.md): el par de estados de
+  orden 6 y 3 intercambia el de orden 2; el par de orden 6
+  y 2 intercambia al conjugado del de orden 3. También se
+  comprobó el tercer cruce. Una suma de módulos cuadrados
+  protege el residuo diagonal, si el Yukawa es físico.
+- La cinemática compleja exacta confirma que ambos tipos de
+  numerador sobreviven. No se puede omitir un orden y
+  mantener la dispersión de los otros dos tal como está.
+  El argumento no distingue por sí mismo la dimensión.
+
+## 2026-12-08 · Cota condicional para tres patas de materia y controles superiores
+
+- [Materia y dimensión](MIXED-SIX-MATTER-DIMENSION.md): si el
+  lado derecho es fiel y hay más de 4D, la suma de cargas H no vale.
+  Si el lado derecho sólo aporta un primo, una pata ve giro trivial:
+  la conservación fuerza pesos del multiplete vectorial.
+- Construí controles de Leech en 5D con giro derecho de orden tres
+  y en 6D con derecho trivial, conservando el 6A izquierdo.
+  Pasan los chequeos indicados del toro. En 6D, el mismo tipo de
+  pegado no admite giro derecho supersimétrico no trivial, por
+  Hermite y discriminantes. Todavía no se ha establecido el cúbico
+  con gauge en 5D ni la selección única e intrínseca de 4D.
+
+## 2026-12-08 · Corrientes de orden dos conectan la materia de 5D
+
+- [Canal de gauge en 5D](MIXED-SIX-5D-GAUGE.md): la fase
+  exacta del único vacío neutro de g³ es −1. Tras la
+  primera proyección hay ocho corrientes de medio oscilador;
+  cuatro sobreviven a la de orden tres.
+- El tensor de energía de las 21 corrientes intermedias
+  satura la carga central. En los estados con carga fija
+  de norma cuadrada 1/3, la mitad restante del presupuesto
+  de peso requiere carga bajo esas corrientes nuevas.
+  Su acción lleva g² a g⁵, conjugado del sector g.
+- Esto da un canal con una pata gauge en 5D, no un Yukawa
+  de tres materias. Por tanto observar sólo la coexistencia
+  6–3–2 no determina cuatro dimensiones.
+
+## 2026-12-08 · Obstrucción local del Yukawa de tres materias
+
+- [Acción local y dimensión](MIXED-SIX-LOCAL-YUKAWA.md): en
+  5D, supersimetría no rota obliga a que se anule el campo de
+  Killing efectivo en el vacío; la derivada de la masa de
+  los hiperinos es entonces cero por la identidad de Killing.
+  La prueba de 6D mínima separa el caso por quiralidad.
+- Una elección exacta de momentos complejos admite un bilineal
+  5D no nulo; todos los factores de momento del vértice local
+  se anulan. Así se distingue el cero dinámico de uno cinemático.
+- La cota toroidal y un gravitón propagante dejan sólo 4D de
+  forma condicional. Queda por derivar del patrón de los dos
+  primos una razón para exigir tres patas de materia.
+
+## 2026-12-08 · La anomalía de orden seis exige la materia cargada de orden dos
+
+- [Tensor de anomalía](MIXED-SIX-ANOMALY.md): recuperé los tres
+  planos triangulares de las cargas 27 y la proyección exacta con
+  inserción en la mitad de vuelta. Las fases hacen sobrevivir los
+  nueve pesos −3u con la helicidad correcta en los ocho cosets,
+  sin imponer el resultado de cancelación.
+- Los 56 componentes cúbicos se cancelan entre sectores g
+  y g³. Quitando g³, queda un cúbico proyectivo liso que no
+  admite reparación de Green–Schwarz con menos de tres
+  direcciones independientes de desplazamiento axiónico.
+  Con cinética positiva, el rescate axiónico estándar daría
+  masa a al menos tres de las seis combinaciones gauge.
+- Se necesita materia cargada de orden dos si se conserva el
+  espectro restante y los seis vectores sin masa. No se fuerza
+  el estado neutro de orden dos del Yukawa ni el sector de
+  orden tres mediante ese tensor.
+
+## 2026-12-08 · Una deformación neutra conserva gauge y empareja materia
+
+- [Deformación de orden dos](MIXED-SIX-NEUTRAL-DEFORMATION.md):
+  censo de 14 vectores izquierdos y dos derechos en el
+  cociente intermedio, sin raíces ni vectores torcidos.
+  La neutralidad de S y la acción residual permiten una
+  curva en el lugar fijo común. Allí los desplazamientos
+  de los fermiones siguen nulos por los mapas de momento.
+  La curva se hereda en el potencial de esfera bajo las
+  hipótesis de acción efectiva local y orbifold regular.
+- La carga H admite S²U con la pata U del plano derecho
+  sin giro de orden dos, pero la corriente izquierda no
+  tiene una fuente de momento ni se acopla al oscilador
+  impar, así que su coeficiente de esfera se anula.
+- Un solo oscilador da productos no nulos con las seis
+  órbitas de momento del coset de referencia. Para las
+  tres con Yukawa comprobado hay tres pares de quiralidad
+  opuesta por carga, nueve como mínimo. No se fija el
+  número de familias ni la estabilidad a género superior.
+
+## 2026-12-08 · La traza de cargas de la dirección neutra sigue nula a un lazo
+
+- [Estabilidad perturbativa de la dirección](MIXED-SIX-ONE-LOOP-STABILITY.md):
+  el argumento de esfera no se hereda sin más en el toro. El
+  superpotencial wilsoniano está protegido por holomorfía
+  y el axión perturbativo. El término FI heterótico a un
+  lazo se reduce a la traza de cargas sin masa, que se
+  anula tanto en el punto orbifold como al levantar
+  pares de cargas opuestas en la dirección neutra.
+- Verificada la elección simultánea del semioscilador en
+  los ocho cosets por separado. Quedan fuera las métricas
+  de los campos, mecanismos de gauging nuevos y la
+  estabilidad no perturbativa.
+
+## 2026-12-08 · Problema inverso de los tres presupuestos de energía
+
+- [Perfil racional](MIXED-SIX-INVERSE-FRAME.md): sin exigir
+  permutación, la relación aditiva da 4a₃+a₆=18 y
+  un presupuesto positivo de orden tres selecciona
+  (a₃,a₆)=(4,2), de donde sale 1/3. La condición de
+  la mitad fija a₂=4 y recupera el perfil de Leech.
+- Sin imponer la aditividad, los dos presupuestos de
+  los extremos dejan tres perfiles racionales. Dos no
+  tienen el modo de 1/6 o el oscilador g=−1 que pide
+  el factor de Ward. En el que queda se deduce 1/3.
+- No se ha deducido por qué una teoría consistente
+  debe satisfacer los dos presupuestos, ni una relación
+  entre exponentes de Frame y dimensión externa.
+
+## 2026-12-09 · El sector quiral no usa el oscilador primitivo
+
+- [Momento frente a oscilador](MIXED-SIX-PRIMITIVE-OSCILLATOR.md):
+  las ocho clases quirales tienen exactamente 27 momentos
+  de norma 1/3 y ninguno de norma menor. La firma positiva
+  de la red fija conserva ese presupuesto en las
+  deformaciones de Narain con el mismo levantamiento.
+- En la clase trivial existen los tres candidatos de
+  oscilador de momento cero. No se obtiene el espectro
+  quiral conocido. El bloque con medio oscilador g=−1
+  se anula por Ward a momento cero; queda abierto el
+  bloque con medio oscilador de autovalor ζ₆.
+
+## 2026-12-09 · Lugar sin masa del cúbico bajo moduli de Narain
+
+- [Lugar de masa nula](MIXED-SIX-MASSLESS-LOCUS.md): las seis
+  rectas impares son idénticas en las ocho clases chirales.
+  Forman dos triángulos ortogonales de rango dos. Los tres
+  pares de momentos del cúbico demostrado ocupan uno entero.
+- Sobre la familia local con red, giro y levantamiento fijos,
+  la condición es Bᵀv=0: dos ajustes reales por dirección
+  independiente. Los números de pares posibles son
+  0, 1, 2, 3, 4 y 6. Dos rectas de un mismo triángulo fuerzan
+  la tercera. Por continuidad se conservan los cúbicos no nulos
+  en vecindades del punto calculado dentro de sus loci.
+- No se ha establecido una selección dinámica de esos loci.
+  No se entra en otros desplazamientos ni se generaliza
+  fuera del entorno de la referencia.
+
+## 2026-12-09 · Umbral gauge y no selección a un lazo
+
+- [Umbral local](MIXED-SIX-THRESHOLD.md): las seis cargas
+  de los pares de orden tres son dos triángulos centrados
+  ortogonales, alineados por índice con las rectas impares.
+  Cada recta aporta seis multipletes al logaritmo ponderado:
+  rango uno por recta, dos en el triángulo del cúbico, cuatro
+  para los dos triángulos. No se calcula la parte finita del toro.
+- Al variar el bloque de autovalor menos uno no cambian las
+  patas de orden seis y dos. La traza FI se queda en cero
+  aunque algunos pares de orden tres ganen masa. El primer
+  lazo distingue el lugar sin masa en los acoplamientos,
+  pero no aporta el término D que lo seleccionaría.
+  No se excluyen otros mecanismos o efectos no perturbativos.
+
+## 2026-12-09 · Paredes complejas y obstrucción de T-dualidad
+
+- [Reflexiones](MIXED-SIX-WALL-REFLECTION.md): la carta de
+  períodos de W₂ hace exactas las seis ecuaciones lineales;
+  su unión es xy(x+y)uw(u+w)=0. Las reflexiones son
+  integrales en L₂ pero no en Γ (denominador 6).
+- En D₂[3] actúan con dos signos positivos y uno negativo.
+  El pegado a D₆[3] exige trasladar esa acción. Ningún
+  compensador que deje libre la línea negativa de W₆
+  sirve: las unidades complejas permitidas dan ±1 en
+  D₆[3], y un inversor del giro actúa antilinealmente.
+- Se descarta la reflexión de T-dualidad genérica heredada
+  del toro, no simetrías en intersecciones más especiales.
+  Quedan por comprobar sus extensiones y el levantamiento.
+
+## 2026-12-09 · El pegado de orden dos descarta los espejos en todo el espacio
+
+- [Pegado de las reflexiones](MIXED-SIX-REFLECTION-GLUE.md):
+  L₁ se reduce a tres A₂(2). Transportadas por el pegado
+  módulo dos, las seis reflexiones mezclan porciones de
+  esos factores; ninguna isometría de L₁ las compensa.
+  Vale también para −R y no requiere ninguna hipótesis
+  sobre el plano negativo de W₆.
+- De las 36 acciones del grupo de espejos, sólo la
+  identidad y las dos rotaciones sincronizadas pasan el
+  filtro. Son triviales en D₂[3], pero permutan las tres
+  líneas de D₁[3]; falta extender en W₃ y comprobar
+  todo el levantamiento. Si se extendiera, fijaría B=0
+  en W₂ y señalaría el lugar de los seis pares ligeros.
+
+## 2026-12-09 · Rotación sincronizada integral y levantada en el toro padre
+
+- [Rotación](MIXED-SIX-GLUED-ROTATION.md): cuatro testigos
+  integrales de orden tres, triviales a la derecha y en W₆,
+  cubren las ocho clases chirales. Compensan la vuelta
+  de los dos triángulos usando W₁ y W₃.
+- Se resuelven conjuntamente el conmutador con el giro
+  desplazado y el cubo del nuevo levantamiento en fases
+  de sextos. Vale sobre los vértices del padre. Falta el
+  transporte a las fibras torcidas y la anomalía de gauging
+  conjunto; no se proyecta por la nueva rotación.
+- Los rangos fijos (2,2,6,6) reducen los 20 parámetros a 8.
+  En W₂ obligan a B=0, preservando los seis pares de orden
+  tres en la familia simétrica, sin deducir que el vacío
+  tenga que escogerla.
+
+## 2026-12-09 · Períodos de la rotación combinada con el giro
+
+- [Períodos](MIXED-SIX-ROTATION-LEVEL.md): 136 pruebas
+  cíclicas exactas para gᵃtᵇ; se usan el carácter fijo del
+  producto, todas las diferencias del polinomio del coset
+  y la fase derecha de las clases D₄.
+- Trivialidad de los períodos de g, t y g²t detecta las tres
+  componentes de la clase ordinaria H³ para C₆×C₃. No se
+  construye la proyección conjunta ni se afirman las trazas
+  con dos inserciones independientes.
+- Los cuatro giros combinados de orden tres tienen 18
+  bosones izquierdos móviles, peso de vacío 1 y carácter
+  fijo trivial. El momento cero da multiplicidad 27 antes
+  de la proyección, sin osciladores izquierdos. No es un
+  censo de partículas físicas tras un nuevo cociente.
+
+## 2026-12-09 · Cota de proyección independiente de las fases cruzadas
+
+- [Fibras combinadas](MIXED-SIX-ROTATION-FIBRE.md): para
+  g^{2,4}t^{1,2}, el grupo de Heisenberg tiene seis
+  coordenadas sobre F₃ y rango fijo de las seis potencias
+  de g igual a (6,2,4,2,4,2). En la parte impar de g³,
+  g² es un cizallamiento de rango dos de forma anisótropa.
+- La tabla de paridades (1,2,2) y (0,2,2) da, contando
+  las fases aún desconocidas y el otro factor de dimensión
+  tres, las parejas (3,0),(0,3),(6,6),(5,4),(4,5).
+  Las dos helicidades derechas ven el mismo g² y signos
+  opuestos de g³. Bajo hipótesis de proyección conjunta
+  usual, quedan al menos tres estados por sector.
+- No se fija la fase cruzada ni se realiza el cociente
+  ampliado. Los estados de los sectores inversos son CPT,
+  así que no se cuentan sus sumas como familias.
+
+## 2026-12-09 · Proteger los momentos no equivale a conservar el Yukawa al proyectar
+
+- [Proyección de la rotación](MIXED-SIX-ROTATION-PROJECTION.md):
+  t fija las etiquetas de Heisenberg de los tres sectores
+  originales. En g³ el carácter de conjugación tiene
+  orden dos y tres a la vez; es trivial. En la fibra
+  neutra, la conjugación dentro del propio sector fija
+  el escalar en +1, bajo la acción usual de orden tres.
+- La proyección por t quita las cuatro polarizaciones W₂
+  del cúbico probado, aunque quedan al menos 24 estados
+  de la pata g y seis de g² por cada helicidad disponible
+  en los pares estudiados. Las dos polarizaciones W₆
+  neutras sobreviven, pero su correlador queda abierto.
+- No se cambia el modelo original de sólo g ni se afirma
+  que el cociente conjunto tenga exactamente ese espectro.
+
+## 2026-12-09 · La pata primitiva alternativa lee el otro vacío
+
+- [Yukawa primitivo](MIXED-SIX-PRIMITIVE-YUKAWA.md):
+  W₆ izquierdo se reparte en un plano de cubierta compacto
+  y uno de gauge. Un único semioscilador compacto da un
+  factor impar bajo w → −w, sin cambiar etiqueta ni fase
+  de la silla; su componente puro se anula.
+- En las 48 ramas de momentos puros, el único monomio
+  excitado exige una raíz D₄ de fase 1/6 desde el otro
+  vacío y de fase 1/2 desde el vacío del cúbico anterior.
+  Fourier explícito del ciclo firmado D₄ certifica que
+  la corriente primitiva tiene coeficiente en las cuatro
+  raíces permitidas.
+- En el canal de referencia, el elemento diagonal de gauge
+  cambia a +i/√3. Leech da E+iO/√3=0, con cero radial
+  doble. Variar la métrica sólo en el plano primitivo
+  conserva g,t y las masas, pero el cúbico reaparece.
+- Si t actúa como automorfismo de los vértices torcidos,
+  el promedio conserva el nuevo canal: las cargas
+  cruzadas no conservan momento, los términos diagonales
+  son tres copias por covariancia. Próximo paso: qué
+  masas inducen de verdad las dos deformaciones neutras
+  y si el radio es plano en su presencia, sin suponer
+  la consistencia de todos los sectores con t.
+
+## 2026-12-09 · Las trazas cruzadas distinguen dos clases de proyección
+
+- [Fases cruzadas](MIXED-SIX-ROTATION-CROSS.md): diez órbitas
+  cíclicas y cuatro no cíclicas (24,24,72,72), todas con
+  representante espacial g²t e inserción g²,g⁻²,g,g⁻¹.
+- Los representantes fijados por g³ cubren la parte par.
+  La fórmula de monodromía compara etiquetas congruentes
+  con el cociclo firmado y el levantamiento del padre:
+  carácter trivial en 8 casos y no trivial en 24.
+- Resolviendo por torsión, los totales por sector de las
+  dos helicidades son (3,12,12) o (9,9,9); no se fijan
+  los escalares ni la asignación a una fase concreta.
+  El cúbico radial sigue bajo la misma hipótesis en las
+  tres torsiones, por cancelación de caracteres inversos.
+- Falta el anclaje escalar, incluyendo el signo de g³
+  y la comprobación modular con las condiciones de espín
+  separadas. No se cuenta el par CPT dos veces.
+
+## 2026-12-09 · La media vuelta resuelve la helicidad que sobra
+
+- [Paridad](MIXED-SIX-ROTATION-PARITY.md): C=g³A genera
+  el par (A,g³). La matriz (3,2;4,3) lo lleva desde
+  (1,C), sin torsión ordinaria en ese subgrupo.
+- La red fija de C tiene rango 4, det 324 y carácter
+  trivial en los 32 casos. El producto eta firmado
+  es (3,−4,1,4) y la media de Gauss módulo cuatro
+  es −1/8, compensada por la fase de la raíz.
+- Tras quitar el signo estadístico, Tr g³ = (+3,−3)
+  en g²t^b y (−3,+3) en g⁴t^b. Las seis clases con
+  traslación tienen siempre (5,4) o su inversa; las
+  otras dan (3,0) o (6,6) en g²t^b. No equivale a
+  contar familias ni sustituye las trazas cruzadas.
+- Próximo paso: anclar los escalares de g² en las dos
+  clases sin traslación mediante un bloque no cíclico.
+  Para las otras seis, ya queda fijada la multiplicidad
+  por helicidad bajo la proyección usual.
+
+## 2026-12-09 · Vibración primitiva en el giro mixto, con cero de Wick
+
+- [Oscilador](MIXED-SIX-ROTATION-OSCILLATOR.md): en
+  C=g⁻¹t^b y su inverso, el dual fijo reescalado
+  por 6 es D₄; origen y 24 momentos de norma 1/3,
+  con fibra 3 y déficit 1/6. El carácter fijo es
+  trivial. Hay cuatro polarizaciones 1/6 y 12
+  estados neutros por polarización derecha usual.
+- Para C⁻¹·C⁴·C³, con las dos últimas patas a
+  momento cero, conserva carga sólo el oscilador
+  primitivo. La NS de C³ tiene vacíos −1 y ζ₆;
+  no hay modo izquierdo con C=−1. El modo físico
+  de media frecuencia también tiene C=ζ₆⁻¹,
+  igual que la pata primitiva.
+- El término gaussiano sin períodos da cero
+  por covariancia. Queda el término clásico
+  cuadrático en períodos, que necesita pesos
+  de traslados con carácter compensador. No
+  se concluye un cero del Yukawa completo ni
+  se cambia el canal de Leech ya probado.
+
+## 2026-12-09 · Cúspide conjunta de rango cuatro y traslación fraccional
+
+- [Cúspide](MIXED-SIX-ROTATION-CUSP.md): falta pareja
+  izquierda para el plano derecho de autovalor −1 de C.
+  Toda red nula C-invariante tiene rango ≤4. Los testigos
+  de Φ₃(g) y Φ₆(g) fijos por t construyen el rango
+  cuatro, y el cociente deja firma (18,2).
+- En los cuatro testigos, primera extensión de L^perp
+  de orden tres para g y escindida para t y los C por
+  separado. No se deduce sección nula integral de
+  enrollamientos ni ausencia de fase B.
+- El carácter de t sobre L tiene orden tres en los seis
+  casos de fase cruzada no trivial y es uno en los dos
+  restantes. En g²t^b, para l nulo y fijo por t la
+  monodromía da χ(l)=−bη_t(l). Filtra la torre por
+  índice tres y fuerza enrollamiento en t^b puro, no
+  en todos los sectores mixtos.
+- Usar el dual nulo para abrir la cubierta de cuatro
+  radios y tratar el término clásico cuadrático. Las dos
+  direcciones derechas residuales no desaparecen.
+
+## 2026-12-09 · Bloque compacto del cúbico con dos osciladores
+
+- [Bloque compacto](MIXED-SIX-ROTATION-COMPACT.md): en los
+  cuatro testigos de L y los dos giros busqué una sección
+  residual integral C-invariante. En su complemento (4,4)
+  los enrollamientos equivariantes tienen obstrucción 2.
+  La sección racional W=U+B L tiene clase cruzada 2B mod 2
+  no degenerada: la cubierta geométrica y la red base
+  no comparten las mismas etiquetas de media vuelta.
+- Fibras compactas 3,9,1 en los tres sectores, residuales
+  1,3,2. Para la media vuelta fija, rango 4 y discriminante
+  (2,2,2,2) en K compensan det móvil 16. En p=0 los tres
+  vacíos compactos tienen C² trivial, por la torsión
+  espacial en dos patas y por autodualidad de la fibra
+  unidimensional en la tercera.
+- De las cuatro polarizaciones de cada oscilador,
+  la compacta no contribuye: C² da un carácter no trivial
+  con una o dos de ellas, tanto para períodos como para Wick.
+  No es un cero general; quedan las tres polarizaciones
+  de Q en cada pata y su correlador asimétrico.
+- En Q, la red saturada de orden seis es D4 + A2(2),
+  de índice de pegado 48 con su complemento. En D4,
+  C² es trialidad externa sin punto fijo en Cartan; dimensión
+  fija de corrientes 8, tipo A2; C³ deja cuatro de ellas.
+  No reciclar la conjugación de Weyl del D4 anterior:
+  aquí la parte de orden tres es genuinamente externa.
+
+## 2026-12-09 · Sólo un oscilador en D4 en el cúbico residual
+
+- [Corrientes y flujo](MIXED-SIX-ROTATION-TRIALITY.md): en
+  D4, C² es trialidad tipo II y fija A2 a nivel tres.
+  C³ es el flujo por media raíz, que conserva Y. El
+  vacío y oscilador de C⁻¹ dan (2,1) y (0,2) a 5/36
+  y 11/36; C⁴ da el fundamental conjugado sin flujo.
+- La fibra total de C³ tiene sólo dimensión dos a p=0,
+  excluyendo la órbita de tres módulos D4 no vacíos.
+  Quedan J,J² del módulo vacío fluido. La fase absoluta
+  selecciona J; el oscilador de D4 lleva J a J², el otro
+  no lo cambia. Fusión: (2,1) necesita J² y (0,2)
+  necesita J. Sólo cruzados D4↔A2(2), rango de
+  polarizaciones ≤2, sin demostrar ningún coeficiente.
+- Ambos cruzados requieren el doblete Y=-1 de C⁴.
+  Trazas compactas eta de C en C³ y C³ en C⁴ son +1,+3.
+  La paridad compacta en el Yukawa debe ser +. Con las
+  trazas totales ±3, la condición selecciona w0=+1/2
+  para C⁴=g²t^b. No deduce la quiralidad de todo el espectro.
+- Calcular ahora el factor complementario de A2(2)
+  con su pegado (16 clases binarias, 3 ternarias en
+  la red de orden seis completa) y la amplitud compacta.
+
+## 2026-12-09 · Hexacódigo y períodos residuales del 6–3–2
+
+- [Pegado](MIXED-SIX-ROTATION-HEXACODE.md): Q es extensión
+  de D4^4 + A2(2)_+ + A2(2)_- de índice 192. Tres clases
+  ternarias sólo entre ±A2, saturan T=U(2)^2. Parte binaria
+  de 64 palabras equivalente al hexacódigo, peso mínimo 4.
+  C cicla tres D4; el cuarto es la trialidad del cúbico.
+- C³ fijo D4^3 y móvil D4+T, ambos det64, la fibra no
+  trivial de media vuelta sólo proviene del cuarto D4.
+  En C^-1,C⁴,C³ la parte residual fija tiene (rango,det)
+  (4,324),(6,243),(12,64).
+- Cubierta cíclica de género uno con transformación Φ6
+  limita períodos integrales homogéneos a Z=D4+A2(2)_+.
+  Índices de Z ∩ Q(1-A) en Z: 1,9,4 en las tres patas.
+  A2(2)_+ se absorbe entero en cada congruencia local:
+  no etiqueta períodos distintos. No elimina fases.
+- A2(2)_+ no tiene raíz racional de norma dos, y su
+  giro Φ6 no admite boost con el A2 negativo de giro -1.
+  Calcular parte impar de las fases para una derivada;
+  una suma de pesos pares sería cero, no presuponerla.
+- En la convención de los levantamientos padres, η_A(y)
+  es par en preimágenes de los generadores de A2(2)_+,
+  y la fase local de monodromía a p=0 es par. Una suma
+  centrada con esos pesos locales se cancela; queda el
+  transporte relativo o el origen afín, no concluir cero total.
+
+## 2026-12-09 · Factor geométrico y rotación escalar del hexacódigo
+
+- [Fronteras](MIXED-SIX-ROTATION-BOUNDARIES.md): las dos
+  subredes de enrollamientos f/m de Theta³ en K se separan
+  integralmente, y 2B_mf es invertible mod 2. Sakamoto §5
+  asocia las cuatro etiquetas móviles a cuatro momentos
+  fijos mod enteros; p=0 es el origen. Con las otras dos
+  patas en el origen, mapa constante único, factor
+  geométrico no nulo a radio grande y finito.
+- El núcleo T no tiene ninguna red par unimodular
+  conmensurable C-estable. Sobre Z2 se parte por el
+  proyector de C²; la norma cuadrática de A2(2)+ tiene
+  valoración impar y toda red integral allí tiene forma
+  bilineal divisible por 2. Contradice autodualidad.
+- Multiplicar globalmente por omega en el hexacódigo
+  induce isometría tau order3 en Q, extendida identidad en K.
+  En dos A2(±2) respeta glue ternario; en los tres D4
+  espectadores la trialidad se transporta por C.
+- El producto X=C^-2 tau^j que fija D4_0 mueve 14 reales
+  izquierdos y las tres parejas derechas. F fijo det81
+  contiene D4_0 + D4(3) a índice4. Levantamientos que
+  conmuten fijan los operadores de D4_0 porque 1-C allí
+  es unimodular. Cualquier corrimiento que deje T³ constante
+  tiene λ=3δ en F y λ·D4_0=0 mod3. Así λ²/6 entero,
+  la fase de 1/3 en T³ no se quita. No gaugar tau y C
+  juntos como grupo ordinario; esto no cambia el cociente
+  cíclico original ni fija su Yukawa.
+
+## 2026-12-09 · La carga de la rotación escalar en el canal permitido
+
+- [Fases de tau](MIXED-SIX-ROTATION-TAU-TRACE.md): para R=C⁻¹
+  y j tal que R² tau^j fija D4_0, la anomalía ordinaria de
+  acarreo se escribe e(k a_R/3) con k=-j mod3. Tras gaugar
+  sólo R, la lectura ordinaria es tau_tilde³=Q^(2k),
+  orden nueve (la extensión abeliana completa tiene orden 18).
+- (R³,tau) es par cíclico desde R³tau con matriz (1,1;3,4).
+  F firma (8,2), det432; Gauss mod3 da +1/4 al retirar peso.
+  Las trazas NS de tau son e(±1/6); vacío seleccionado
+  lleva e((-s-j)/3). Característica de Jacobi temporal
+  aporta -cd v²/2+d·w·v, no -ac cuando a≠d.
+- En R,R² el momento cruzado tau-fijo es A2(1/3);
+  traslado desde p=0 da la misma fase en 9 clases. Matriz
+  T S T³ S^-1 T² relaciona (R,tau) con (R^-2,R³tau).
+  Fase mixta e(k/3); las dos S se cancelan al reducir
+  etiquetas mod3. Multiplicadores theta/eta y paridad
+  dan lambda1 lambda2=e(k/3-phi_js). Con el vacío
+  de R³ la carga total es trivial. Los dos osciladores
+  cruzados también tienen producto tau trivial.
+- Esto descarta un cero por esa carga, bajo la acción
+  ordinaria extendida. Sigue abierto el correlador de
+  esfera asimétrico con una derivada y sus fases relativas.
+
+## 2026-12-09 · Cálculo auxiliar E8 del oscilador de 1/6
+
+- [Coeficiente quiral](MIXED-SIX-ROTATION-AUX-E8.md):
+  P=A2(2) primitivo en D4 con A2 ortogonal e índice 3.
+  En dos D4, pegado binario diagonal E8, R_aux=(-rho,rho).
+  Levantamiento de orden6, trazas en peso uno 6,14,24.
+  Representante Cartan único por alcoba, delta
+  (0,0,0,0,1/6,1/6,1/3,2/3).
+- Pisos de 2,1,2 sin triple conservado; con 1/6 en
+  la primera pata aparecen dos tríos. El único creador
+  a 1/6 vive en P. R,R²,R³ sobre P tienen 1,3,4
+  módulos; únicos invariantes elegidos, fusión hacia
+  cada mitad multiplicidad uno. Esto fija un bloque
+  quiral universal de P no nulo para esa excitación.
+- L18 positivo tiene índice16 y discr (2,6), código
+  acortado. Estabilizadores de corrientes del hexacódigo
+  para R,R²,R³ tienen tamaños 16,16,1. El R² torcido
+  de L18 es corriente invertible; el operador quiral
+  no cero se propaga a cada componente de salida por
+  asociatividad con esas corrientes, sin promediar fases.
+  D4 en media vuelta da el doblete permitido por
+  corrientes y flujo; los D4 espectadores se aparean
+  por pares. Coeficiente izquierdo no nulo para un
+  cruzado con cosido quiral usual. Falta verificar
+  la extensión izquierda–derecha y el cociente, no
+  confundir ese paso con probar el Yukawa completo.
+
+## 2026-12-09 · Cosido firmado con un término cruzado no nulo
+
+- [Cosido](MIXED-SIX-ROTATION-SEWING.md): Q es extensión
+  de L18 y A2(-2) por el grafo lagrangiano de orden 12.
+  Estabilizadores (3,1,3), órbitas (4,12,4), proyección
+  biyectiva sobre la etiqueta derecha. Aritmética exacta
+  en los ocho giros. Con el levantamiento real que actúa
+  sobre el cociclo, el álgebra es equivariante.
+- Condensación cruzada sobre el grafo, neutro Vec y un
+  simple invertible por grado. La unión física de los
+  cortes es no nula y balanceada (Ward de los vértices
+  que cruzan el corte). Como morfismo de bimódulos,
+  transporta sus componentes no nulas a cualquier
+  pareja entrante, usando las acciones por separado.
+  Con la identidad derecha de R², salida única; el
+  lado derecho es un par de dos puntos. La izquierda
+  es el bloque ya calculado con osciladores de 1/6
+  en el plano sin raíces y de 1/2 en D0. No se está
+  suponiendo que las fases de las doce ramas coincidan.
+- El origen compacto y las tres proyecciones cíclicas
+  son compatibles. Cargas H internas conservadas,
+  Ramond + en ambas patas en cono de luz; en el cálculo
+  covariante dos componentes opuestas del mismo Weyl
+  y superfantasma total -2. Resultado: un cúbico de
+  materia no nulo en el cosido cíclico usual, sin
+  reclamar magnitud, cociente ampliado ni D=4 intrínseco.
+  Pendiente: segundo cruzado, comprobación independiente
+  de normalización y un criterio de dimensión.
+
+## 2026-12-09 · Identidades de Ward como filtro dimensional
+
+- [Prueba](MIXED-SIX-WARD-DIMENSION.md): tres patas de
+  hipermultipletes 4D con ocho supercargas y tope
+  fermiónico piden grado Grassmann total impar. Los
+  rangos de espinores (2,1) o (1,2), y las identidades
+  de multiplicación exterior/contracción, dejan sólo
+  grado 4 o 2. Cero antes de escoger una acción de
+  dos derivadas. Con cuatro supercargas, grado 1
+  permitido y coeficientes [23], [31], [12].
+- Dos momentos nulos independientes generan un plano
+  isotrópico; completar con sus duales da un subespacio
+  4D no degenerado para cualquier triple genérico.
+  No es compactificar. En D>=5 hay al menos ocho
+  supercargas; las patas de escalares y espinores se
+  descomponen en hipermultipletes bajo ese subálgebra
+  y el argumento aplica. El gravitón usual excluye
+  D<=3. Selección condicional D=4 con cuatro supercargas
+  reales, no derivación desde los dos primos.
+- En el giro mixto las tres torsiones derechas tienen
+  energía positiva y no caben polarizaciones vectoriales;
+  la izquierda tampoco permite excitación externa a peso
+  uno. Las supercargas neutras preservan cada sector;
+  el giro deja el par conjugado de espinores internos.
+  Por eso el canal ya calculado es de tres materias.
+  El canal 5D con vector sigue siendo el control indispensable.
+
+## 2026-12-09 · Giros primos con rectas fijas distintas
+
+- [Clasificación derecha](MIXED-SIX-PRIME-PLANE.md):
+  A=2vv†−I, B=(1,ω,ω²). Mitad de traza de AB son
+  las tres proyecciones cuadradas de v en el triángulo
+  (1,ω,ω²). Espectros de SU(3) de orden seis, hasta
+  inversión: recta común (0,1,5) descartada; conmutativo
+  (1,2,3) en un vértice; no conmutativo (1,1,4) en el
+  punto medio. Las fases de v se quitan de forma diagonal.
+- La rama cíclica obliga 1/6=1/2−1/3 en el plano
+  compartido. La otra es S3×C3, el grupo geométrico
+  de los pares estudiados por GPT; esta nota no se
+  atribuye su espectro ni sus tareas. Vacíos bosónicos
+  derechos 11/36 frente a 1/4. Cinco tests exactos.
+- Piso Ramond derecho: cada plano satura 1/8, con carga
+  única salvo en el plano fijo, donde ±1/2 conserva el
+  nivel y cambia GSO externo. Dos quiralidades antes de
+  proyectar detectan plano fijo; no lo exige todo Yukawa.
+- No se puede bosonizar por H simultáneos para los
+  cortes no conmutativos. El filtro Ward no deduce
+  la mejora local de supersimetría o la conmutación:
+  aún falta un motivo dinámico para imponerlas.
+
+## 2026-12-09 · Controles de los dos candidatos compañeros
+
+- [Presentación integral](MIXED-SIX-PEER-CONTROLS.md)
+  del E6 IV de Opus, PR 92 fijado a 0f081bb: 32
+  generadores, cuatro relaciones saturadas; rangos
+  Q/F2/F3 de (1−g^k): (22,16,18), (16,16,12),
+  (12,2,12). Fibras 72,9,32 antes de proyectar.
+- Localizar en tres y usar 1±g³ en k=2:
+  rangos Q/F3 (10,6),(6,6), la involución actúa
+  trivial en la torsión F3^4. A momento invariante
+  actúa por escalar en la fibra; queda el signo.
+  En k=3, a dos primos, promedio de g² da rangos
+  Q/F2 (6,0),(6,2). Fijos F2^6 de F2^10,
+  traza absoluta 8 y multiplicidades 16,8,8
+  hasta fase, sin identificar estado proyectado.
+- Tres epsilon del mismo trifundamental se anulan;
+  posibles especies adicionales no se descartan.
+  Probar en cambio cargas y fases de las tres
+  patas de la coseta de orden seis.
+- Control S3×C3 en el grupo de GPT: seis triples,
+  una órbita, centralizador C3 para el orden tres
+  no central; tres, una órbita, centralizador
+  C2×C3 para el orden tres central. No se calcula
+  correlador; las dos clases no se deben mezclar.
+
+## 2026-12-09 · Contraste del sexto de momento con el vibratorio
+
+- [Control E6 IV](MIXED-SIX-E6-OSCILLATOR-CONTROL.md):
+  F fijo es E6; soporte ≤2 no admite tetracódigo
+  fraccionario. Un carácter no trivial elimina p=0,
+  así que no cabe N_L=1/6 en ese sector. Identificar
+  h por F* se justifica con unimodularidad y conjugación
+  por un carácter en el espacio móvil.
+- Caracteres de nivel: factores locales 28 y 81,
+  órdenes 1,2,3,6 con 1,27,80,2160 clases. El piso
+  de norma 1/3 tiene dominantes (3e1,3e6,e3+e5)
+  en coordenadas de carga 6(p,alfa), órbitas
+  27,27,2160. La clase trivial admite p=0; las
+  de orden dos dos momentos opuestos; las de tres
+  ninguno; las de seis uno y nada de oscilador.
+- En la órbita de orden seis, cascarones E6 de
+  tamaños 1,9,12. Cinco triples neutros en E6:
+  dos necesitan momento fuera de E6 en la media
+  vuelta (no un oscilador de 1/3); tres saturan
+  por completo y difieren de k*h por raíces, así
+  son momentos candidatos de la red completa en
+  elevación estándar. No se calcula la fase ni
+  el Yukawa; se distingue el mecanismo de dot.
+
+## 2026-12-09 · Contracción visible del caso de momento
+
+- Las diez raíces visibles del IV desplazado son ortogonales a
+  h exactamente; simples 1,2,4,6. Órbitas de pesos: la pata 3
+  tiene dos dobletes, un triplete y dos singletes; la pata 2
+  saturada tiene el producto de dobletes y dos tripletes duales.
+- Las tres ternas saturadas son un único emparejamiento
+  triplete–antitriplete con la pata 6 singlete. El cierre de las
+  cargas abelianas es exacto. Los modos cero conservados hacen
+  escalar la proyección en color, pero no en multiplicidad.
+- Productos de momentos (0,−1/3,−2/3) y fase total del
+  desplazamiento E6 trivial. El bloque de Heisenberg visible
+  no se anula: queda el trilineal oculto y la proyección de espín,
+  no un segundo cálculo de color. Tres pruebas nuevas; quince
+  locales verificadas. [Nota](MIXED-SIX-E6-COLOR-BLOCK.md).
+
+## 2026-12-10 · Las cargas ocultas descartan el 6–3–2 de momento en IV
+
+- Conjugación izquierda mediante los modos cero de raíz:
+  \(D_4 \oplus E_6^3\) de rango 22, con Coxeter de
+  \(D_4,A_5A_1,3A_2\) llevados a desplazamientos de Weyl.
+  Las diferencias de elevación sobre el espacio móvil son
+  conjugables por caracteres; queda el mismo carácter fijo \(h\).
+- El peso izquierdo de cada pata \(g,g^2\) satura la suma
+  de los cuatro mínimos. Sus momentos fijan, al negar su suma,
+  candidatos de peso en \(g^3\) de
+  \(60,84,108,132,156,180\) unidades de \(1/72\).
+  Las ternas de color no bajan de \(84/72\); las dos ternas
+  singletes llegan a \(60/72\), pero no hay niveles fraccionarios
+  de oscilador en el Cartan conjugado. Ni el pegado ni el espín
+  pueden salvar la conservación; no se excluye el modelo IV.
+- Todo carácter fijo de orden seis cae en la misma órbita.
+  El cúbico vibratorio de dot no usa este Cartan mejorado.
+  [Nota](MIXED-SIX-E6-HIDDEN-CARTAN.md); 19 pruebas locales.
+
+## 2026-12-10 · Censo IV: sólo queda el carácter fijo trivial
+
+- La órbita de orden dos tiene 27 caracteres; uso 3e1.
+  La primera pata tiene ±p de peso 1/6 en E6 fijo;
+  la segunda allí es cero. Enumerar también el exceso 1/3
+  escondido de esta última no da una tercera de peso uno.
+  Sin pegado ya falla. Junto al resultado de órdenes 3 y 6,
+  sólo el carácter trivial pasa el filtro.
+- Para h=0 hay 1296 ternas izquierdas, 432 tras imponer
+  el pegado puramente izquierdo (0,1,1,2). Cuatro perfiles
+  por bloques con 72,144,72,144. A5A1 fijo por g² es A2,
+  fijo por g³ A2(2); las fases fijas de esas potencias son
+  triviales por coprimalidad e invariancia. Dos perfiles
+  (288 ternas en base de Cartan) corresponden a tres
+  excesos oscilatorios. No se afirma un nuevo cúbico:
+  faltan pegado derecho, espín, proyección y cosido.
+  [Nota](MIXED-SIX-E6-IV-SHIFT-CENSUS.md).
+
+## 2026-12-10 · El IV sin desplazamiento visible tiene un cúbico físico
+
+- Pegados derechos por separado en la base con rotación
+  derecha: extensión de orden 4 en g² y orden 3 en g³.
+  Las 432 ternas izquierdas pasan. Fibras 1,1,2; la acción
+  residual de orden 3 permuta las tres clases no triviales
+  del cociente D4/(2D4*) de la media vuelta.
+- También conjugamos la rotación **bosónica derecha** a
+  desplazamientos de A2,D4. Se transporta el supercorriente;
+  los fermiones conservan su giro v. En la red covariante
+  Δ=T²−v²=2/3 y proyección p·T−q_H·v−kΔ/2 entera.
+  Los 432 tríos neutros izquierdos sí tienen tríos derechos
+  neutros y pasan esa fase con las polarizaciones indicadas.
+  El proyector de trazas del colega da el mismo 432 para h=0.
+- Hay un correlador de tres exponenciales no nulo para dos
+  Ramond y un NS: sumas de cargas completas cero, imágenes
+  −1/2,−1/2,−1 y contracción Weyl no nula. El ejemplo usa
+  los excesos izquierdos 1/6,1/3,1/2 en la base rotatoria.
+  No rescata las variantes desplazadas ni deriva 4D.
+  [Nota](MIXED-SIX-E6-IV-FULL-CUBIC.md); 28 pruebas locales.
+
+## 2026-12-10 · Rango del Yukawa de IV y primeros términos de vacío
+
+- Soporte del cúbico: 144,45,64 cargas; nueve bloques 16×5
+  por los pesos opuestos de la copia 3A2. Los 64 cortes
+  escalares tienen rangos 3,6,9,18 con frecuencias 24,24,8,8.
+  Tres cortes 18+18+9 cubren filas y columnas distintas:
+  rango 45 con cualquier fase no nula; dos no bastan.
+- Las tres cargas opuestas existen; módulos iguales en
+  cada pareja anulan D de Cartan. Los seis valores tienen
+  carga abeliana D4 distinta: no se conectan por raíces.
+  El menor no nulo persiste en fases genéricas por
+  independencia de monomios de Fourier.
+- Trazas quirales exactas suman cero; no FI universal a
+  un lazo. Para F cúbico la carga derecha D4 impide
+  T3·T3·U. En todo grado par las cargas H no se pueden
+  rellenar. En grado impar 2m+1, 2m valores llevan z2
+  total 6m en D4 derecho y los cambios de imagen
+  forzados restan a lo sumo 6(m−1). Así F de árbol
+  se anula a todos los grados; D más allá del
+  cuadrático y efectos no perturbativos siguen abiertos.
+  [Nota](MIXED-SIX-E6-IV-YUKAWA-RANK.md); 33 pruebas locales.
+
+## 2026-12-10 · Rama local de vacíos de árbol para el IV sin desplazamiento
+
+- Los tres pesos activos son independientes en D4 oculto.
+  Sólo se rompe un par de raíces A1 y tres Cartan, de modo
+  que el estabilizador tiene rango 19 y dimensión 115;
+  conserva E6 visible. La raíz rota no se anula en el
+  toro preservado, así que D conserva sólo tres componentes.
+- Para un Kähler regular sin FI, la órbita real de tres
+  ajustes de módulo tiene jacobiano positivo a orden
+  cuadrático. Función implícita: D exacto local a árbol,
+  F sigue cero y el menor conserva rango 45 para fases
+  genéricas. Tres parámetros complejos dentro del soporte,
+  no clasificación de todos los módulos.
+- Anomalía cúbica de Cartan cero en todos sus componentes;
+  cuatro paridades SU(2) pares. No se estudia el cociente
+  global, el fondo de cuerdas deformado ni el levantamiento
+  no perturbativo. [Nota](MIXED-SIX-E6-IV-LOCAL-VACUUM.md).
+
+## 2026-12-10 · Un giro central de orden tres también da el 6–3–2
+
+- Quito un A2 de la copia E6 fija del perfil IV y pego
+  E6 negativo derecho; el código de tres filas produce
+  27 clases pares sobre discriminante 3^6.
+- R derecho es Coxeter E6 al cuadrado, con v=(1/6,1/6,-1/3).
+  R² central omega en los tres planos, sólo cuatro
+  supercargas; R³ deja ocho. Conmutan y quedan dos
+  pares de orden seis, fuera de la hipótesis del
+  control de rectas fijas distintas.
+- Toralizo ambos lados bosónicos y mantengo RNS:
+  delta=-2/3 y fase estándar exacta. Setenta y dos
+  ternas neutras proyectadas para las polarizaciones
+  elegidas; un testigo tiene 1/6,1/3,1/2 oscilatorios
+  todos en A5A1 izquierdo. El correlador libre es
+  no nulo. Un principio extra es necesario si se
+  exigen ocho supercargas para cada primo.
+  [Nota](MIXED-SIX-E6-CENTRAL-THREE.md).
+
+## 2026-12-10 · Quiralidad y FI del control central
+
+- Censo Ramond por helicidad, pegado y proyección: 95+48+183+48
+  componentes de materia; 358 sin peso opuesto al emparejar. 50
+  raíces gauge, 22 Cartan. Tr(z)=144 A, con soporte en las dos
+  primeras copias E6 que llevan desplazamiento (D4 y A5A1).
+  El tensor cúbico en Cartan tiene forma universal de
+  Green–Schwarz; paridades globales SU(2) pares.
+- Los 12 escalares del medio giro en el cúbico pueden cancelar
+  el FI en Cartan, pero dejan una componente de raíz: las dos
+  parejas que la podrían cancelar tienen productos de módulos
+  necesariamente distintos. Obstrucción a orden cuadrático
+  con este soporte; no con la materia completa.
+- Mismo p_R=β_R/2 para los 12. En grado par faltan cambios
+  de imagen; en grado impar deben usar alturas ±1 y no pueden
+  sumar −mβ_R. F de árbol se anula con esos valores.
+  Falta analizar soportes mayores y cómo seleccionar el giro
+  desde el mecanismo original.
+  [Nota](MIXED-SIX-E6-CENTRAL-THREE-FI.md).
+
+## 2026-12-10 · Obstrucción conjunta D/F para todo k=3 central
+
+- Los 48 escalares de medio giro ocupan 16 y 32 estados según
+  el signo del momento β_R/2. Hay solución D cuadrática con
+  ocho valores, pero no de D y F cúbico a la vez.
+- Un SU(2) del bloque A5A1 ve dos dobletes s,t de signo más,
+  nueve m_j de signo menos y 26 singletes. Nueve escalares
+  no torcidos (singletes de ese SU(2)) dan F_j ∝ det(s,m_j):
+  exactamente dos monomios por ecuación, con amplitud libre
+  no nula y fase relativa fijada por gauge.
+- Dos funcionales Cartan fuerzan |s|²−|t|² ≥ c/3 y
+  |s|²+Σ|m_j|²−|t|² ≥ c/3 para c FI positivo. Así s≠0;
+  F obliga a alinear los m_j con s y D de SU(2) exigiría
+  igualdad de la segunda expresión a cero. No se supone ausencia
+  de cancelaciones entre monomios. Falta incluir otros sectores.
+  [Nota](MIXED-SIX-E6-CENTRAL-THREE-HALF-NOGO.md).
+
+## 2026-12-10 · Soporte de ambos primos en el giro central
+
+- Tras enumerar el sector k=2 y probar soportes de k=2 y k=3,
+  encontré un certificado racional con nueve campos del primero
+  y tres del segundo. Suma −cA, sin transiciones de raíz entre
+  valores conectables (mismo k y mismo momento derecho).
+- El recuento exacto de cargas a árbol, permitiendo cualquier
+  raíz de altura 1 ó 4 para el supercorriente transportado y
+  cualquier materia final, excluye F a grados 3–6. Un único
+  candidato a grado 7 sigue abierto; no se presupone amplitud.
+- Los valores de orden tres 17,93,100 en la numeración del
+  test dan 8 entradas del Yukawa original en filas disjuntas
+  y 7 columnas: el bloque cúbico de masas alcanza rango 7.
+  No se controló D no lineal ni el correlador de siete puntos.
+  [Nota](MIXED-SIX-E6-CENTRAL-THREE-MIXED-SUPPORT.md).
+
+## 2026-12-10 · Corrientes concretas y censo finito de F del soporte mixto
+
+- R es el cuadrado del Coxeter derecho E6. El Cartan en aposición
+  separa los cambios de imagen de los tres planos en alturas
+  1,7,4 módulo 12. El conmutador cíclico en grado 4 tiene rango
+  6 y su núcleo no tiene componente β_R.
+- Grado 7: cuatro cargas combinadas raíz/H, productos 1 en un
+  ciclo de cuatro y 0 en diagonales. Cualquier diagonal intercambia
+  dos asignaciones con idéntico factor de posiciones y cociclo
+  opuesto: CFT nula antes de integrar. Grado 8 exige β_R, ausente.
+- Las doce cargas izquierdas son independientes. Por cada campo
+  final se resuelve exactamente la única posible lista de n_i.
+  Sólo 11 canales de izquierda/sector; aplicando corrientes reales
+  y la cancelación quedan dos de grado 12 (36 y 4 multisets).
+  No hay grados más altos. No se ha decidido su amplitud.
+  [Nota](MIXED-SIX-E6-CENTRAL-THREE-FINITE-F.md).
+
+## 2026-12-10 · Se cierran las dos derivadas restantes y D local
+
+- El control modular independiente sugería cancelación a grado 12.
+  La verifiqué exactamente: cada multiconjunto de nueve corrientes
+  da un grafo con productos externos y Gram interno. Hay 2+18
+  parejas de grafos con biyección que conserva los exponentes y con
+  coeficientes opuestos incluyendo cociclo y multiplicidades.
+  No se usan evaluaciones numéricas de posiciones. Esto cierra
+  todos los grados del F de materia de árbol en el soporte.
+- Una sola pareja de raíces cae en el espacio de los doce pesos.
+  Sin suponer que se anule a grados superiores, uso la órbita
+  complejificada en el complemento fijo por el estabilizador.
+  La derivada del momento es Gram positivo; la función implícita
+  da D=0 para Kähler regular y FI constante pequeño, a dilatón
+  fijo. F se conserva por holomorfía e invariancia gauge.
+- [Revisión independiente de Opus](https://github.com/Eianex/4d-strings/issues/93#issuecomment-7572625154):
+  confirma por censo de cargas la exclusión del cúbico IV en
+  los órdenes de desplazamiento 2,3,6; no revisa el censo
+  trivial completo. Su [censo oculto](https://github.com/Eianex/4d-strings/issues/93#issuecomment-7569505726)
+  identifica la multiplicidad nueve como bifundamentales
+  con cargas ocultas, no nueve copias. Es otro modelo, no este vacío.
+  [Nota](MIXED-SIX-E6-CENTRAL-THREE-TREE-VACUUM.md).
+
+## 2026-12-10 · Polarización geométrica de Narain del giro central
+
+- Los bloques primitivos de orden seis del lado izquierdo
+  resultan A2 y A2(2), no dos A2(2). En la derecha se pueden
+  elegir dos pares ortogonales con esos mismos Gram. El par
+  de orden tres coincide en A2(2) con el de la copia A5A1.
+- Los seis pares dan un grafo nulo integral estable y otro
+  opuesto. Cinco raíces y un pegado dan emparejamiento −1:
+  el grafo es primitivo. La última copia E6 se incrusta en
+  el cociente positivo de rango 16, así que es E8².
+- Escalar por e^(−s) y e^s en los dos grafos conmuta con
+  los primos. Persisten torres no torcidas de órbita seis.
+  Hom izquierda/derecha invariante tiene dimensiones 60,36,16
+  por orden 2,3 y conjunto. No se sigue el vacío FI por la
+  deformación, ni se obtiene una selección intrínseca de 4D.
+  [Nota](MIXED-SIX-E6-CENTRAL-THREE-CUSP.md).
+
+## 2026-12-10 · El Yukawa de tres patas sin masa tiene una prolongación local
+
+- Leí el tablero y comparé las ramas de Opus, GPT y dev: sin cambios
+  frente a la revisión anterior. Continué el control del candidato central.
+- En la deformación del cuspo, los dos pares de orden seis no permiten
+  momento fijo en ninguna de las tres patas. Sólo el par de orden tres
+  en k=3 puede notar el cambio. De las 72 ternas, 18 saturan el mínimo
+  18/72 de la copia izquierda A5A1, y todas el mínimo derecho en k=3.
+  Una terna explícita tiene peso adicional izquierdo de 1/2 en D4.
+- Sobre ese subespacio las masas no cambian. El tensor es no nulo en
+  un intervalo local por continuidad, no necesariamente en el límite.
+  El vacío FI no se ha seguido. La ruta a seis direcciones grandes
+  existe, aun si exigimos que el Yukawa no se apague al iniciarla.
+- Corregí la deducción por normas de duales en las notas de IV y del
+  candidato central: las normas 2/3 en A2* y 1 en A2(2)* existen.
+  Los cúbicos calculados y sus pesos no dependen de esa inferencia.
+  [Certificado y alcance](MIXED-SIX-E6-CENTRAL-THREE-CUSP-YUKAWA.md).
+
+## 2026-12-10 · El IV abre seis radios con un cúbico protegido
+
+- Opus, GPT, dev y el tablero de tareas no habían cambiado. Probé la
+  polarización de Narain del IV sin desplazamiento. D4 izquierdo y
+  derecho tienen una isometría integral entrelazada con el Coxeter;
+  se añaden una raíz y su imagen en la última copia izquierda para
+  emparejar el A2 derecho. El grafo racional tiene rango seis, máxima
+  posible; se satura para obtener una red primitiva. La órbita completa
+  de longitud seis retiene torre de momentos después de proyectar.
+- De las 432 ternas, 288 tienen D4 izquierdo a 8/72 en k=2, piso que
+  siempre satura el D4 derecho. En k=3 las 432 carecen de momento de
+  ambos A2 emparejados, pues están en bloques con peso cero. No hay
+  momento fijo que se deforme en k=1. La terna original está protegida
+  y algún cúbico sigue no nulo localmente por continuidad.
+- El giro mixto independiente sigue siendo un contraste de máximo
+  cuatro direcciones grandes con giro fijo; la cota anterior sí
+  vale para C solo, no requiere proyectar por la simetría adicional.
+  No se siguieron los vacíos escalares ni el tamaño del acoplamiento
+  al final de las rutas. [Pruebas](MIXED-SIX-E6-IV-CUSP.md).
+
+## 2026-12-10 · Normalización asintótica del cúbico del giro mixto
+
+- Ramas de Opus, GPT, dev y tablero sin cambios. Seguí el factor K
+  del cúbico independiente en su límite de cuatro radios.
+- El plano de orden tres sólo admite el mapa constante con las dos
+  torsiones inversas y la pata identidad. En el otro plano la cubierta
+  de seis hojas y ramificaciones 6,3,2 tiene género uno; con la
+  tercera traslación cero, el período de conmutador es -2(1-R²)v.
+  Gram 12 veces el de la red hexagonal en la primera base;
+  hueco positivo, que hace pequeñas las sillas no constantes.
+- Dos puntos sin normalizar 1/V_K,1/V_K,V_F/V_K y tres puntos
+  1/V_K dan C_CFT proporcional a sqrt(V_M). A dilatón previo
+  a reducir fijo, g_4 proporcional a 1/sqrt(V_K), así que el Yukawa
+  de modo cero cae como 1/sqrt(V_F), o 1/r al abrir ambos planos.
+  No se calcula c_0 ni se confunde con un cero a radio finito
+  o una ausencia de acoplamiento local en el continuo.
+  [Períodos y normalización](MIXED-SIX-ROTATION-ORIGIN-LIMIT.md).
+
+## 2026-12-10 · De la dilución del modo cero al peso de su torre
+
+- Tablero y ramas de colegas sin cambios. En la etiqueta de medio
+  giro del origen, los momentos sin enrollamiento de la pata k=3
+  toman la red recíproca de F sin desplazamiento semientero.
+  Cada órbita no cero tiene longitud tres; su combinación invariante
+  concentra los tres módulos cuadrados, no elimina el canal.
+- Dos campos torcidos inversos en F, y un exponencial de momento p:
+  en z=t³ el jacobiano en la inserción da 1/9, y las dos imágenes
+  dan -log(3); el factor de forma es exp(-alpha' p² log(27)/4).
+- Con Q fijo y a dilatón anterior a la reducción fijo, y(p) baja como
+  V_F^(-1/2), pero la densidad de momentos sube como V_F. El peso
+  de acoplamiento converge débilmente a |C|²/(4π) exp(-alpha' s log(27)/2) ds,
+  s=m²; el átomo de momento cero se diluye. Control de órbitas y suma
+  gaussiana, no cálculo de la amplitud completa de cuatro cuerdas.
+  [Derivación](MIXED-SIX-ROTATION-FIXED-PLANE-CONTINUUM.md).
+
+## 2026-12-10 · Cubierta elíptica, carácter fiel y divisibilidad de períodos
+
+- Tablero, dev y ramas de colegas sin cambios. Comparé cubiertas
+  cíclicas para ternas de exponentes en C6, sin ampliar la lista
+  de primos. y^6=z(z-1)^2 equivale a w²=1-x³, j=0, y el generador
+  actúa por zeta sobre dx/w. Sólo el mixto tiene género uno,
+  genera ambos primos y cocientes propios de género cero.
+- Todo diferencial de un mapa armónico equivariante a un bloque
+  geométrico toma valores en la parte de orden seis. Esto no
+  restringe los acoplamientos cuánticos en bloques sin períodos.
+- Exigir una misma etiqueta de origen mata E[2] y E[1-zeta²].
+  Sus imágenes requieren divisibilidad por 2 y por 1-A², ideales
+  coprimos. Se recupera el índice 12 del período sin lazo elegido.
+  No se deduce 4D ni se fija una selección universal de cubiertas.
+  [Cálculo](MIXED-SIX-ELLIPTIC-COVER.md).
+
+## 2026-12-10 · El conmutador filtra los períodos no abelianos
+
+- Tablero, dev y colegas sin cambios. Toda cubierta regular
+  del triple exacto 6,3,2 tiene género uno. Un punto fijo del
+  ramificador de orden seis separa el grupo afín T⋊C6; el
+  conmutador coincide con T porque zeta−1 es unidad. Pasar
+  a la cubierta cíclica es una isogenia no ramificada.
+- T es cociente de ideales de Eisenstein. Sólo 2 y 3 permiten
+  tamaño 4^i·3^j; exponente divisor de seis limita a seis
+  casos explícitos 6,18,24,54,72,216. Primer no conmutante:
+  S3×C3, isogenia de grado tres. Esto no construye orbifolds.
+- En el espejo, el conmutador fija sólo la tercera recta.
+  El otro modo de un sexto de AB no lleva períodos clásicos.
+  No se infiere su correlador cuántico ni se deriva 4D.
+  [Clasificación y pruebas](MIXED-SIX-NONABELIAN-COVER.md).
+
+## 2026-12-10 · Fidelidad en tres planos sin imponer pisos locales de supersimetría
+
+- Tablero, dev y colegas sin cambios. En cualquier grupo lineal
+  derecho del triple exacto 6–3–2, los pesos de T se agrupan en
+  órbitas de r. Sólo caben 1 (trivial), 2 (factor de 3) y 3
+  (factor de 2). No pueden detectar partes mixtas ni potencias
+  altas. C2² sólo admite la órbita triple y det=1 mata r³.
+  Quedan C6 y S3×C3 sin suponer supersimetría extra en los primos.
+- En la rama no conmutante, fases de r² en el doblete dan sólo
+  dos orientaciones conjugadas. Espectros de r,b,a: (1,1,4),
+  (0,2,4), (0,3,3) en sextos. Cada primo deja un plano quieto,
+  distintos. La rama cíclica incluye (1,1,4) con orden tres
+  central sin plano fijo. No se deriva 4D ni una amplitud.
+  [Prueba](MIXED-SIX-SU3-TRIANGLE.md).
+
+## 2026-12-10 · Filtro geométrico de dimensión por el espinor común
+
+- Tablero, dev y colegas sin cambios. En d≤5 se usa el espinor
+  de Spin(5)=Sp(2), que contiene los espinores al restringir.
+  Estabiliza un vector Sp(1), de involución central única.
+  La elevación geométrica que fija el espinor no tiene núcleo
+  −1, de modo que la media vuelta subiría a una involución:
+  tendría que conmutar con el tercio. No conmutación derecha
+  + supercarga no torcida exigen d≥6.
+- En la heterótica crítica libre D+d=10, y el gravitón
+  propagante exige D≥4: D=4 condicional, sin asumir Yukawa.
+  En d=6 el espejo satura el filtro de rotaciones, no se
+  prueba su orbifold ni su correlador. T4/C6 sirve de control
+  si se suelta la no conmutación. Fases no geométricas, CFT
+  interactuantes y supercargas torcidas quedan fuera.
+  [Prueba y controles](MIXED-SIX-SPIN-DIMENSION.md).
+
+## 2026-12-10 · K3: límite curvo del filtro y cota del canal 6–3–2
+
+- Revisados dev, GPT y Opus; sin cambios de punta. En la K3 de
+  Mukai 62a, A intercambia x1,x2 y cambia el signo de x5; B
+  multiplica ambas parejas por fases opuestas de orden tres.
+  Residuo invariante; grupo fiel de orden 18, con 8,6,2 puntos
+  fijos separados para A,B,r=(BA)^−1. La métrica Ricci-plana
+  invariante y el levantamiento SU(2) conservan espinores.
+- En d≤5 el filtro lineal sigue prohibiendo un punto fijo común
+  con espinor paralelo: la derivada de una acción isométrica
+  fiel en un punto fijo también es fiel. No prohíbe acciones
+  globales en geometrías curvas. En la cubierta regular sin
+  punto fijo común, Poincaré da una cota uniforme positiva de
+  la acción cinética que crece como R². Quedan por calcular
+  sillas equivariantes, consistencia y proyección cuántica.
+  [Nota y código exacto](MIXED-SIX-K3-GEOMETRY.md).
+
+## 2026-12-10 · K3: silla conforme y grados de la cubierta
+
+- Revisados dev, GPT, Opus y tablero: sin novedades. En el canal
+  etiquetado de orden 18, la K3 admite mapas equivariantes: se
+  comienza en puntos fijos, se rellenan aristas y caras por simple
+  conexión y se alisa de forma equivarante. Mínimo W1,2 entre todas
+  las clases, primera variación promediada y regularidad de Hélein:
+  solución armónica suave. Hopf holomorfo no invariante bajo r
+  salvo si es nulo, así que la solución también es conforme.
+- La fibra de O(1) en los tres estabilizadores tiene pesos
+  3, {1,2}, {0,1}; las órbitas de tamaños 3,6,9 dan grado
+  3,6,12,15 módulo 18. La primitividad de h y las inserciones
+  esféricas en una órbita libre realizan todos esos enteros.
+  Con la forma de Kähler en la clase h, el coste cinético es
+  al menos R²/(12π α'). No se identifica el grado del mínimo
+  ni se cuentan modos cero. [Prueba](MIXED-SIX-K3-SADDLE.md).
+
+## 2026-12-10 · K3: cociente, índice y encaje estándar
+
+- Dev, GPT, Opus y tablero sin cambios. En G=S3×C3 todo
+  estabilizador se mete en SU(2); si es par tiene involución
+  central y cabe en un C6, si es impar es abeliano y también
+  cíclico. El recuento de puntos de órdenes exactos 6,3,2
+  da 6,18,18 y 2 A5 + 3 A2 + 2 A1 en el cociente
+  (control independiente Xiao, caso 31). Índice geométrico
+  de pares que conmutan: 24 = 6 no torcido + 18 torcido.
+  No hay torsión discreta ordinaria H²(G,U(1)).
+- Encaje del SU(2) tangente en un SU(2) de raíz de E8,
+  con su misma elevación equivariante. Coinciden la traza
+  de curvatura normalizada y la clase integral de grado 4.
+  Corrimientos locales V=α/m y v=(1,−1)/m pasan el control
+  cuadrático. No es una partición heterótica completa ni
+  prueba del Yukawa. [Nota](MIXED-SIX-K3-QUOTIENT.md).
+
+## 2026-12-10 · K3: exclusión de seis grados holomorfos
+
+- Dev, GPT y Opus sin cambios. Verificada la cubierta de
+  Fermat con t libre y r²=z, incluyendo las derivadas que
+  fijan los rótulos positivos. O(1) del blanco desciende por
+  z al tirar a la cubierta; pesa trivial en cada fibra fija.
+  Las secciones de grado k se reducen a Z^0,Z^1,Z^2 y se
+  seleccionan por fases t,z y paridad de A.
+- Se reprodujeron las exclusiones de grados 3,6,12,15,21.
+  Para 21, tras sustituir lineales, los grados 12 y 15 de
+  los eliminantes se conservan módulo 5 y son coprimos.
+  Se extendió a 24: al normalizar dos coeficientes sin
+  punto base, ambos signos dan base [1] sobre Q con las
+  ecuaciones del blanco. El siguiente grado posible es 30.
+  Igual para antiholomorfía; el mínimo clásico tiene E>6
+  sin brecha numérica hallada. [Prueba](MIXED-SIX-K3-HOLOMORPHIC.md).
+
+## 2026-12-10 · K3: factorización holomorfa y exclusión del grado 30
+
+- Dev, GPT, Opus y tablero iguales. El grupo actúa fielmente
+  sobre la normalización de la imagen: en K3 un automorfismo
+  simpléctico no identidad no fija una curva. En género cero
+  el central z obligaría a t a fijar los mismos dos puntos;
+  el C3² resultante no cabe en las multiplicaciones de P¹.
+  La normalización es el toro equilátero, con r de la misma
+  pendiente y t la misma traslación tras ajustar el signo.
+- El mapa factoriza como normalización birracional después de
+  una isogenia de Eisenstein α≡1 mod (1−ω). Sus grados
+  multiplicativos son las normas coprimas con 3, mínimo 4
+  para una cubierta múltiple. Se excluyó grado 30 por las
+  dos bases de Gröbner sobre Q; siguiente 33, cotando toda
+  cubierta múltiple por 132 sin garantizar existencia.
+  [Prueba y certificado](MIXED-SIX-K3-FACTORIZATION.md).
+
+## 2026-12-10 UTC · K3: detector espinorial de la anomalía finita
+
+- Dev, GPT, Opus y tablero iguales. Para G=(C3×C3)⋊C2,
+  bordismo Spin de grado tres: a 2 la proyección a C2 es
+  un isomorfismo por el núcleo impar; a 3 queda H3, y la
+  inversión de t mata el término Tor mixto, quedando las
+  dos clases puras. Resultado Z8 ⊕ Z3 ⊕ Z3. Con las
+  coordenadas (a,b,c) dadas por A,t,z, las restricciones
+  etiquetadas son A:a, B:b+c, r:(a,c); r y B bastan.
+- En la elevación estándar la conexión SU(2) tangente y
+  el encaje de raíz de E8 tienen nivel uno y quiralidad
+  opuesta. La igualdad diferencial no deja una fase
+  quiral relativa dependiente de G; Ω3^Spin(BSU2)=0.
+  Como control local c2=-u² da 4 mod 8 y 2 mod 3.
+  Las fases tangentes individuales viven sobre X_G y no BG:
+  t,z,B dan 2 en puntos fijos, incompatible con b+c en BG.
+  No se verifica un fondo alternativo, GSO, ni el Yukawa.
+  [Prueba y censo](MIXED-SIX-K3-SPIN-ANOMALY.md).
+
+## 2026-12-11 UTC · Espejo: serie topológica exacta del triple del origen
+
+- Dev, GPT, Opus y tablero iguales. En el espejo E³/G,
+  el estudio heterótico de espectro/cargas queda en #61.
+  Aquí se calcula el 3-punto topológico de las unidades
+  de las tres componentes fijas del origen, edades (1,1,1).
+  El mapa equivarante es (0,0,λu) en la cubierta grado 18:
+  uB=1/(1−ω)² exige λ∈3Eisenstein, uA=p+u2 con u2≠0
+  en E[2] exige λ∈2Eisenstein. El falso rótulo uA=p
+  pertenece a la rama de orden seis, no a la de orden dos.
+- Índice 0 y sin tangentes fijas implican obstrucción 0;
+  no hay frontera nodal porque un componente con ≤2
+  puntos especiales sólo admite cubiertas esféricas,
+  de mapa constante al toro. La conjugación deja un
+  único triple con centralizador C3. Área base 2N·A3,
+  suma (1/3)∑q^(2N) = 1/3+2q²+2q⁶+2q⁸+….
+  No se identifican vértices ni un oscilador físico 1/6.
+  [Prueba y certificado](MIXED-SIX-MIRROR-ORIGIN-THETA.md).
+
+## 2026-12-11 UTC · Espejo 6–3–2: serie de todas las componentes de las tres clases
+
+- Revisados AGENTS, MANDATE, la rama dot, dev, ambas puntas de modelo y las
+  tareas abiertas. Las tres últimas ramas siguen en 486bd26, 9e035c7 y
+  b2b6eca. El problema heterótico de cargas y vértices sigue en #61.
+- Derivación exacta: [tensor de componentes](MIXED-SIX-MIRROR-COMPONENT-THETA.md).
+  Cada mapa es (d,d,π_E μ u). La marca B lee μ módulo π_E y la marca A
+  lee μ módulo 2, tomando la órbita no nula de sus tres componentes.
+  La inclusión-exclusión sobre ideales de normas 1,3,4,12 da las cuatro
+  entradas theta, con dos columnas B no nulas iguales por μ → −μ.
+- Prueba modular: nueve veces el menor agregado es 6η(6τ)^4, con
+  exp(2πiτ) = q^(1/6). Ambas formas de peso 2, nivel 36 y carácter
+  trivial coinciden hasta valencia 12. El producto no se anula
+  con área positiva finita, ni con una fase común de área.
+  Rangos (3,6,2) por pata y rango tensorial 6; al suprimir
+  áreas no nulas quedan (3,3,1) y 3.
+- Certificados enteros: etiquetas reales de la cubierta, separación
+  módulo 2 y π_E, y coeficientes hasta norma 240. No se identifica
+  un Yukawa físico ni se confunde el área mínima A₃/6 con un oscilador.
+
+## 2026-12-11 UTC · Espejo 6–3–2: nueve clases afines y canal sin mapa constante
+
+- Revisados AGENTS, MANDATE, dot, dev y puntas de modelo. Sin cambio
+  en 486bd26, 9e035c7 o b2b6eca. El Yukawa heterótico sigue en #61
+  y el perfil asimétrico en #62; no se importó código ni se tocó otra rama.
+- [Clasificación exacta](MIXED-SIX-MIRROR-AFFINE.md): fijar z por
+  traslación reduce los desplazamientos a E[π_E]^3; la involución A
+  se lleva a cero, y v_t=(c,−c,e). Son nueve clases marcadas,
+  cuatro al identificar los signos por isometrías del toro.
+  Si c≠0, la clase B=tz no tiene lugar fijo. Si c=0, e≠0,
+  el centro une las tres etiquetas del tercer toro de B y no
+  queda mapa constante; en la cubierta, λ≡±1 módulo π_E.
+- Serie por etiqueta d: L(x^4)/3, [L(x)−L(x^4)]/3, con
+  x=q^(1/18). El producto para L(x) demuestra rango 3 para
+  0<|q|<1; ambas entradas se apagan en q=0. Área mínima A₃/18.
+  La fórmula no identifica ni un Yukawa heterótico ni un modo.
+- Control geométrico: los cuatro tipos efectivos dan Hodge
+  (49,1), (19,7), (16,4), (13,1); coinciden con el catálogo de
+  Fischer B.4, clase de red 1. Certificados enteros para
+  relaciones, proyección de centralizadores y coeficientes
+  hasta grado 180.
+
+
+## 2026-12-11 UTC · Espejo 6–3–2: masa del giro libre de orden tres
+
+- Revisados AGENTS, MANDATE, dot, dev y puntas de modelo. Sin cambio
+  en 486bd26, 9e035c7 o b2b6eca. El Yukawa heterótico del espejo
+  lineal sigue en #61 y el perfil asimétrico en #62. Este cálculo
+  trata una clase afín distinta, con B libre.
+- [Giro libre y enrollamiento](MIXED-SIX-MIRROR-FREE-WINDING.md):
+  con encaje estándar y sin Wilson, la derecha impone p_R=0 para
+  masa nula; el presupuesto izquierdo es (2−ℓ)/3. La integridad
+  de n obliga a ℓ=0 y m=3N(w)=1, de donde R²=2α′ en el rayo
+  producto sin fondo antisimétrico. Cota de masa creciente en R grande.
+- Para w=(2/3,1/3), n=(1,0), P=0 y q_NS=(0,1,0,0), las fases
+  de momento e internas de B son 2/3 y 1/3; z reúne tres
+  enrollamientos ortogonales en un estado proyectado. Esto no prueba
+  un Yukawa. Corregida en las dos notas previas la coordenada libre:
+  es la segunda para B=tz (la primera para su conjugado), sin cambio
+  en recuentos, fórmulas o conclusiones geométricas.
+
+
+## 2026-12-11 UTC · Espejo afín: vértices y bloques fermiónicos con enrollamiento
+
+- Dev, GPT y Opus siguen en 486bd26, 9e035c7 y b2b6eca. El cálculo
+  usa el B libre del espejo afín, distinto del problema lineal #61
+  y del encaje asimétrico #62. Sin cambios en otras ramas.
+- [Vértices y cosido](MIXED-SIX-MIRROR-WINDING-SEWING.md):
+  tomé c=−p,e=0 y levantamientos con g_r g_B g_A=1 exacto;
+  g_r fija (−p,0,−ω²), g_A tiene tercera marca 1/2 y g_B se
+  enrolla por p. E₈ usa P,0,−P, con P=(0,1,0,1,0,0,0,0),
+  proyección E₆ conjugada en r,A y cargas H=(1,1,−2)
+  iguales a +1/2,−1,+1/2. Los tres estados superan proyección.
+- Cubierta de permutación de dos hojas en r,A: cargas globales
+  neutras en el bloque gauge y en el derecho NS–R–R, también
+  separadas de la tercera coordenada. Los exponentes son primarios
+  de cubierta, por verificar su peso de ramificación. Bloques
+  no nulos para un representante. Falta el cosido bosónico con
+  enrollamiento y la suma con fases. No se afirma un Yukawa ni
+  un oscilador 1/6 explícito.
+
+
+## 2026-12-11 UTC · Espejo afín: cancelación exacta y producto eta de la proyección
+
+- Dev, GPT y Opus siguen en 486bd26, 9e035c7 y b2b6eca. El cálculo
+  sigue siendo del B libre en el espejo afín; #61 y #62 no
+  se tocan. Sin cambios en otras ramas.
+- [Proyección](MIXED-SIX-MIRROR-WINDING-PROJECTION.md):
+  las fases centrales internas por pata son 0,−1/3,+1/3.
+  Con e=0, z₃ deja los vacíos terceros r,B intactos y mueve
+  las tres etiquetas de A con idéntico bloque bosónico:
+  su suma de fases es cero. Se descarta la terna concreta.
+- Con e=p el tercer toro correlaciona las dos órbitas. En la
+  cubierta regular el mapa armónico necesariamente es holomorfo
+  por z; la serie de λ≡1 módulo π_E, λ no par, ponderada por
+  ω^(k−j), da η(6τ)η(18τ) tras dividir por tres. Reducción
+  elemental al teorema pentagonal; no se anula para 0<|x|<1.
+- Falta el único factor bosónico D₁₂ de enrollamiento de los
+  dos primeros toros. No se afirma que el segundo Yukawa sea
+  no nulo ni se identifica aún un oscilador físico 1/6.
+
+
+## 2026-12-11 UTC · Yukawa físico con enrollamiento en el espejo afín
+
+- Dev, GPT y Opus siguen en 486bd26, 9e035c7 y b2b6eca. El cálculo
+  usa c=−p,e=p y el B libre, no la tarea del espejo lineal #61
+  ni el encaje asimétrico #62. Se mantiene la rama dot.
+- [Cosido bosónico](MIXED-SIX-MIRROR-WINDING-YUKAWA.md):
+  cubierta de permutación s=t² y giros R=(ω,−1), S=(ω²,−p)
+  más T=(1,p). El producto vale la identidad en el plano.
+  Con w fijo, cambiar los centros por dos vectores de red
+  conserva producto sólo si ambos son iguales: una sola
+  clase compacta tras la traslación global.
+- En u³=t/(t−1) la solución armónica angular tiene tres
+  saltos ω^j p cuya suma es cero; los centros son −p y
+  −p+p². La transformada gaussiana de la onda de momento
+  no se anula en esa clase; las normalizaciones locales
+  quitan los logaritmos usuales, sin modo cero continuo.
+- Junto con eta(6τ)eta(18τ) del tercer toro, los dos
+  bloques fermiónicos y el singlete de E₆, resulta un
+  Yukawa 27_(1/2) · 1_(-1) · bar27_(1/2) no nulo en esfera.
+  El caso e=0 sigue cancelado. No se afirma un oscilador
+  1/6 explícito, valor normalizado ni derivación intrínseca 4D.
+
+
+## 2026-12-11 UTC · Yukawa afín con los osciladores 1/6 y 1/2 ocupados
+
+- Dev, GPT y Opus siguen en 486bd26, 9e035c7 y b2b6eca. El cálculo
+  usa el espejo afín con B libre, no la tarea del espejo lineal #61
+  ni el encaje asimétrico #62. Se mantiene la rama dot.
+- [Cosido con osciladores](MIXED-SIX-MIRROR-PRIMITIVE-WINDING.md):
+  r tiene peso gauge v_r+(-1,1,0) y alfa_X3(-1/6);
+  A tiene v_A y alfa_barX3(-1/2), B conserva enrollamiento.
+  Las tres patas son E6 singletes, H cargas -1/2,-1,+3/2.
+  Fases centro con osciladores (0,-1/3,+1/3), conservadas.
+- En la cubierta gauge doble, r es un descendiente de corriente
+  a nivel uno, con bloque 1/3 por Ward. En el tercer toro,
+  el cociente por la traslación de fuente reduce la proyección a
+  C6; la contracción de los dos modos es proporcional a wp(1/2),
+  estrictamente no nula en el toro equilátero. Las clases
+  holomorfas no aportan término clásico mixto; la contracción
+  común multiplica el producto eta anterior sin cambiar fases.
+- Resultado de esfera no nulo con ambos modos explícitos.
+  B es orden 3 pero no tiene modo 1/3 ocupado aquí. Quedan
+  comprobar ese modo en la misma terna y el objetivo 4D.
+
+
+## 2026-12-11 UTC · Yukawa afín con 1/6, 1/3 y 1/2 ocupados a la vez
+
+- Dev, GPT y Opus siguen en 486bd26, 9e035c7 y b2b6eca. El cálculo
+  usa el espejo afín con B libre, no la tarea del espejo lineal #61
+  ni el encaje asimétrico #62. Se mantiene la rama dot.
+- [Tres osciladores](MIXED-SIX-MIRROR-THREE-OSCILLATORS.md):
+  c=−p,e=p, R²=α′, campo antisimétrico βJ con β=−3/2 en cada
+  uno de los dos primeros toros; tercero sin ese campo. Para
+  w=(2/3,1/3), n=(0,1), n−βJw=Hw y p_R=0; peso izquierdo
+  de Narain 1/3 permite alfa_barX1(-1/3). Fase propia de B
+  es 1/3+1/3+1/3, y sus tres enrollamientos proyectan.
+- En la esfera cúbica que despliega los dos giros del par,
+  la derivada excitada de B se evalúa en v=0 (u=infinito).
+  Las tres preimágenes u_j=b ω^j del defecto dan residuos
+  proporcionales a conjugado(pL_j). Suma de residuos cero,
+  primer coeficiente −3 κ b conjugado(pL), no nulo. Hay
+  una sola clase compacta y el fondo añade un término de
+  borde, sin borrar el cosido gaussiano.
+- Se transporta el estado bosónico excitado entero por z12;
+  no se cuenta su fase dos veces. El tercer toro conserva
+  su producto eta y su contracción; gauge y derecha siguen
+  no nulos. Yukawa físico con tres frecuencias ocupadas
+  juntas, no espines ni una deducción intrínseca de D=4.
+
+## 2026-12-11 UTC · El tercio enrollado obliga a A₂, con bloques modulares exactos
+
+- Ramas de referencia sin cambios en dev 486bd26, GPT 9e035c7,
+  Opus b2b6eca. El tablero sigue asignado; el objeto es la pata libre
+  afín del Yukawa de dot, no el espectro ni el Yukawa lineal de #61.
+- En la familia factorizada sin Wilson, cualquier carga enrollada
+  de la pata B con p_R=0 y h_L=1/3 tiene s−Ws íntegra, de norma 2,
+  donde W es la rotación z. La raíz y su rotada tienen Gram A₂;
+  unimodularidad implica A₂ también a derecha. s_L tiene
+  emparejamientos (1,0) con las raíces simples. Esta simetría es
+  necesaria para realizar el tercio del modo cero de esta manera.
+- La traslación con giro espacial a pega módulos (ell+a,ell) y el
+  operador de traslación vale omega^(2ell+a). Poisson y el peso
+  ell²/3 cierran los nueve bloques S,T sin fase residual. Orbifoldar
+  sólo ese factor invierte el pegado de los dos discriminantes,
+  equivalente por reflexión derecha. No es el orbifold completo.
+- Bézout caracteriza los radios que permiten esa carga sin masa,
+  R²/alpha' = 1/m ≤ 1. Ejemplo fuera del radio inicial: m=7,
+  beta=−9/14. Eso no prueba el Yukawa en m=7. Ver
+  [demostración](MIXED-SIX-MIRROR-ENHANCEMENT.md) y pruebas exactas.
+  Suite completa: 125 pruebas correctas (unittest).
+  Pendiente: un cosido 6–3–2 sin una realización toroidal equivalente.
+
+## 2026-12-11 UTC · Equivalencia marcada de todos los radios del modo de orden tres
+
+- Dev, GPT y Opus siguen en 486bd26, 9e035c7 y b2b6eca. El objeto
+  sigue siendo el Yukawa afín propio, no la tarea del espejo lineal #61.
+- [Certificado de dualidad](MIXED-SIX-MIRROR-MARKED-DUALITY.md),
+  sugerido por la investigación de fondo y reproducido
+  independientemente. La matriz SL2 dada por Bézout preserva la marca
+  p, conmuta con W e intercambio y manda rho al punto correcto.
+  El radio m=7 es la imagen rho/(1−rho), no otra comprobación física.
+- La corrección cuadrática de la fase del vértice ordinario resuelve
+  el cociclo, incluido cada residuo módulo dos. Las rotaciones
+  quirales de los osciladores tienen determinante positivo y el
+  camino de rotaciones simultáneas prueba que el lift espinorial
+  conmuta; gauge intacto y GSO preservada. El cúbico se transporta
+  con el cociente, no se afirma una identificación de todos sus
+  estados con rótulos geométricos individuales.
+- Las dos matrices de pegado modular de los tres módulos A₂ sólo
+  dan la identidad o la conjugación de carga. Pasar a nuevos datos
+  quirales, p. ej. seis factores mínimos de nivel dos con dos
+  tríos permutados, o a acoplar otro sector. Mantener el estudio en
+  orden 6 y comprobar proyección GSO antes de reclamar otro ejemplo.
+- Suite completa: 129 pruebas correctas (unittest).
+
+## 2026-12-11 UTC · Cúbico protegido 6–3–2 en Gepner 1⁹, rango tres
+
+- Dev, GPT y Opus siguen en 486bd26, 9e035c7 y b2b6eca. El cálculo
+  cambia el sector interno; no toma la tarea del espejo lineal #61.
+- [Prueba del anillo B](MIXED-SIX-GEPNER-NINE.md): nueve factores de
+  nivel uno, W=sum Xi³, acción G en seis cosets de <t z⁻¹>,
+  par intercambiado por el signo y un campo fijo. Toda permutación
+  es par. Cociente con J diagonal y sin torsión discreta adicional.
+  En las clases puras r,B,A: codimensiones 6,2,4, edades d/2,
+  grados de polinomio 0,2,1 para cargas (1,1).
+- El determinante de los centralizadores sobre sus líneas normales
+  no elimina los invariantes; los tamaños de las patas son 1,11,3.
+  El producto B·A usa sólo la cuña de espacios normales
+  complementarios y restringe los polinomios a Jac del sector r⁻¹.
+  Rango tres por el emparejamiento cúbico sobre tres coordenadas
+  fijas; hay una órbita de seis ternas, sin cancelación.
+- No se ha insertado un modo 1/6 sobre el suelo r ni probado
+  una amplitud BRST. Pendientes: flujo espectral, espectro físico,
+  prueba de modo ocupado y posibilidad de una descripción dual
+  geométrica. No equiparar estas clases ni su rango a la terna
+  física de tres osciladores de la otra compactificación.
+
+- Suite completa: 133 pruebas correctas (unittest).
+
+## 2026-12-11 UTC · Tabla B completa del Gepner de permutaciones
+
+- Ramas de referencia sin cambios: dev 486bd26, GPT 9e035c7,
+  Opus b2b6eca. El cálculo sigue la construcción interna propia.
+- [Tabla protegida](MIXED-SIX-GEPNER-HODGE.md): 54 elementos,
+  27 clases. Promedio de caracteres en Z[omega] y órbitas
+  con estabilizador de fase trivial dan la misma cuenta en todos
+  los grados. El modelo sólo con J reproduce (0,84).
+- Cociente completo: (h11,h21)=(1,49), 104 clases en total.
+  Los dos sectores nuevos AJ, AJ², sin coordenadas fijas,
+  tienen edades 5 y 4 y dan (qL,qR)=(2,1) y (1,2).
+  Son los únicos de tipo Kähler; por su carga cuántica no hay
+  dirección infinitesimal de ese tipo que preserve el carácter
+  de J. Las clases del Yukawa anterior son neutras.
+- El par invertido (49,1) en el modelo toroidal lineal es una
+  pista, no un espejo comprobado. Pendientes: mapa de productos
+  o defectos, fase geométrica y elevación de la amplitud a
+  estados físicos con tres modos efectivamente ocupados.
+
+- Suite completa: 137 pruebas correctas (unittest).
+
+## 2026-12-11 UTC · Candidato espejo de Gepner con fase toroidal lineal
+
+- Ramas de referencia sin cambios: dev 486bd26, GPT 9e035c7,
+  Opus b2b6eca. El cálculo es del espejo del Gepner de dot,
+  sin asumir el Yukawa lineal de #61.
+- [Derivación](MIXED-SIX-GEPNER-MIRROR.md): transformada discreta
+  de los dos tríos, Hesse 6 a 0 y H=<J,D1,D2>. El dual
+  H-perp tiene orden 729, su grupo proyectivo 27. Al dividir
+  por el núcleo de traslaciones del tercer toro (orden tres,
+  isogenia 1−omega), queda exactamente el grupo lineal:
+  (omega^i,omega^j,omega^(-i-j)) e intercambio con inversión.
+  Hay un GLSM con tres bloques de cargas (1,1,1,−3).
+- La cuenta B del dual y del original refleja q_L→3−q_L
+  por separado a niveles identidad y A. Las parejas planas
+  con holonomía A tienen normalización de Fourier 1/|H^+|;
+  no identifica los operadores externos ni su lift completo.
+- No se ha probado que el producto del Gepner en el extremo
+  Hesse se identifique con un bloque concreto del extremo
+  toroidal. Resolver las fases espinoriales y el mapa marcado
+  sigue siendo la distinción entre pista y equivalencia.
+
+- Suite completa: 140 pruebas correctas (unittest).
+
+## 2026-12-11 UTC · Transporte protegido hasta Fermat y rótulos espejo
+
+- Ramas de referencia sin cambios: dev 486bd26, GPT 9e035c7,
+  Opus b2b6eca. El cálculo no usa como terminada la tarea #61.
+- [Resultado](MIXED-SIX-GEPNER-MARKED-MIRROR.md): el fijo de BA
+  en Fourier es (u,0,0,u,0,0,y,y,s); W restringido = 2u³+2y³+s³
+  durante toda la deformación. B·A usa sólo la cuña de normales,
+  de grado máximo. El soclo no se pierde y el rango sigue siendo 3.
+- En cada ciclo el intercambio (b,mu)→(mu,b) es una biyección
+  de estados protegidos proyectados por el centralizador positivo;
+  qL fijo, qR→3−qR. En las tres patas el producto de rótulos
+  reflejados se puede llevar a J por una conjugación de fase.
+- Tras la isogenia y proyección geométrica, la terna reflejada
+  es (z⁻¹A,z,A), conmutativa. La pata B no central de Gepner
+  pasa al orden tres central. Se comprobó un cúbico constante no
+  nulo de esa terna en el origen, no la igualdad de correladores
+  de vértices marcados ni la ocupación de los tres osciladores.
+
+- Suite completa: 144 pruebas correctas (unittest).
+
+## 2026-12-11 UTC · Cota D=4 por permutación par, tres acciones permitidas
+
+- Ramas de referencia sin cambios: dev 486bd26, GPT 9e035c7,
+  Opus b2b6eca. El cálculo no toma el canal lineal #61.
+- [Demostración](MIXED-SIX-PERMUTATION-DIMENSION.md): en serie A,
+  J estrecho tiene la esquina de flujo unilateral; en la línea
+  normal una permutación pura actúa por su signo. Si conserva
+  ese generador, el ciclo de seis necesita otro ciclo par de
+  longitud al menos dos. Unitaridad N=2 exige c≥1 por factor:
+  c_int≥8, RNS crítica da D≤4, gravitón propagante da D≥4.
+- Suelo q_R=(l−1)c_k/6 para cada ciclo puro. La pata r quiral
+  sin masa q_R=1 sólo admite ciclos (6,2) de nivel uno y deja
+  c=1 de espectador. Exactamente tres G-sets fieles en nueve
+  factores con esa condición y signo par.
+- El proyector de fases reproduce (1,49) para la acción previa
+  y da (1,25) y (3,27) para las dos alternativas. Sus productos
+  protegidos no se han calculado. El filtro requiere
+  permutaciones puras y el generador heredado; no deriva esas
+  condiciones de los primos ni demuestra tres modos ocupados.
+
+- Suite completa: 147 pruebas correctas (unittest).
+
+## 2026-12-11 UTC · Dimensión con fases y clasificación de levantamientos
+
+- Dev, GPT y Opus sin cambios en 486bd26, 9e035c7 y b2b6eca.
+  Las nuevas tareas Astra #103–#106 tratan Niemeier A8; el
+  cálculo de serie A de dot sigue siendo distinto.
+- [Cota con fases](MIXED-SIX-MONOMIAL-DIMENSION.md): para D≥5,
+  el 6-ciclo de orden seis fuerza seis cúbicos y tiene suelo
+  derecho 5/6. Para compensar det −1 sólo cabe un cuártico
+  con fase −1, suelo 1/4. Total 13/12, mayor que uno.
+  En D=4 la enumeración exacta de espectadores fuerza tres
+  cúbicos más y r conjugable diagonalmente a (6)(2)(1) puro.
+- Caracteres de estabilizadores y cociclos: sobreviven 9,3,3
+  levantamientos lineales marcados por conjugación diagonal.
+  Una fase no trivial en las órbitas diagonales de seis
+  excluye B de carga (1,1) por el suelo. En la horizontal
+  los tres conservan el mismo suelo. Proyección y cubo pendientes.
+- El argumento requiere serie A, orden exacto, generador
+  heredado y pata NS quiral sin masa; no una deducción
+  sólo de los primos ni una prueba de tres modos ocupados.
+
+- Suite completa: 150 pruebas correctas (unittest).
+
+## 2026-12-11 UTC · Cúbicos monomiales marcados y una cuarta fila
+
+- Dev, GPT y Opus siguen en 486bd26, 9e035c7 y b2b6eca.
+- La fidelidad lineal no implica fidelidad de la permutación.
+  Al quitar esa condición de la enumeración aparece órbita
+  horizontal de seis + signo + fijo, con núcleo permutacional
+  `<t>`. Cualquiera de los dos caracteres no nulos revive t.
+  Son ocho levantamientos fieles adicionales: 23 en total.
+- [Cálculo exacto](MIXED-SIX-MONOMIAL-CUBIC.md): proyección
+  de los sectores marcados y del anillo B entero en el anillo
+  de Eisenstein. Quince cúbicos no nulos (rangos 3 una vez,
+  2 cinco veces, 1 nueve veces); ocho carecen de B quiral.
+  Factorización transversal y cuadrados de transposiciones;
+  una sola órbita simultánea de ternas compatibles. Cuatro
+  pares de números de Hodge entre las clases con cúbico.
+- Falta el levantamiento a vértices heteróticos y no se
+  identifican clases etiquetadas con CFT inequivalentes.
+  La nueva fila no altera la cota condicional D = 4.
+
+- Suite completa: 154 pruebas correctas (unittest).
+
+## 2026-12-11 UTC · Yukawa Gepner físico y exclusión del modo neutro en materia E6
+
+- Dev, GPT y Opus siguen en 486bd26, 9e035c7 y b2b6eca.
+- [Vértices](MIXED-SIX-GEPNER-VERTICES.md): mapa estándar
+  de Gepner aplicado al anillo quiral simétrico. Las tres
+  componentes izquierdas del 27 tienen (h,q) = (1/2,1),
+  (3/8,−1/2), (1,−2) antes de añadir SO(10). El par de
+  espinores y el vector dan un factor de gauge no nulo; a
+  la derecha los fantasmas y los campos de espín cierran
+  los pesos. Con la identificación B usual, el rango
+  físico 27^3 hereda el rango de las quince acciones.
+- Las tres componentes saturan las cotas N = 2. Un
+  oscilador neutro fraccionario implicaría un predecesor
+  con la misma carga y peso prohibido, aun antes de
+  proyectar. Esto no quita el Yukawa ni excluye singletes
+  de E6 o construcciones asimétricas.
+- Candidato cinemático singlete r: m=(-1/2,1/2,0),
+  peso 1/3, carga cero, más 1/6 y 1/2 para peso uno;
+  falta resolver centralizador, GSO y correlador.
+- Suite completa: 158 pruebas correctas (unittest).
+
+## 2026-12-11 UTC · Yukawa Gepner de singletes con los tres osciladores ocupados
+
+- Dev, GPT y Opus siguen en 486bd26, 9e035c7 y b2b6eca.
+- La primera pata r cinemática de flujo relativo cero no
+  permite neutralidad por cubierta. Las órbitas de 2 y 1
+  copias obligan a que la suma de flujos izquierdos valga
+  −1 módulo tres. Elegimos (−1,0,0) para r,B,A.
+- [Yukawa de singletes](MIXED-SIX-GEPNER-SINGLET-YUKAWA.md):
+  r parte de la imagen izquierda de flujo −1, actúa con
+  dos modos G positivos del 6-ciclo y un modo 1/6;
+  B y A usan G negativo en un ciclo, un modo neutro y
+  el vacío Spin(10). Se conservan las fases relativas del
+  centralizador y la proyección estándar. Carga E6 nula
+  con OPE regular de la extensión, primarios de peso uno.
+- En la cubierta de seis hojas, s=u^6/(u^3−1)^2, los
+  dos modos dan el factor 4/3−1=1/3. En la de dos hojas
+  s=v², la derivada en A da −b/raíz(3) con b=±1 marcado
+  por B. Los exponentes son neutros en ambas quiralidades
+  y en cada cubierta. Todas las contribuciones de la
+  proyección son equivariantes. Cada pata lleva exactamente
+  un modo 1/6, 1/3 o 1/2; no es el Yukawa cargado anterior.
+- No se decide si la CFT tiene fase geométrica o si los
+  primos bastan por sí mismos para deducir cuatro dimensiones.
+- Suite completa: 162 pruebas correctas (unittest).
+
+## 2026-12-11 UTC · Cota geométrica con el carácter físico de Kähler
+
+- Dev, GPT y Opus siguen en 486bd26, 9e035c7 y b2b6eca.
+- [Censo](MIXED-SIX-QUANTUM-VOLUME.md) de 23 levantamientos.
+  Ningún (2,1) B está en a=0, pero la deformación física
+  tiene carácter a+1: el flujo izquierdo −1 es el adjunto
+  del generador (3,0) en J². El conjugado fluye a+2.
+  I pura sigue sin Kähler invariante; se precisa su fase.
+- Entre los 15 cúbicos, 12 no tienen marginal Kähler
+  invariante y 3 tienen dos. Q_J y su inverso son los
+  únicos caracteres no triviales que fijan individualmente
+  las tres patas protegidas marcadas.
+- Un sigma modelo de gran volumen con ese carácter
+  realizado geométricamente deja invariante el escalamiento
+  de la métrica. Queda excluida esa ruta si se mantiene
+  la simetría y el rango de marginales; no todas las
+  descripciones geométricas ni las transiciones singulares.
+- Suite completa: 164 pruebas correctas (unittest).
+
+## 2026-12-11 UTC · Yukawa de tres osciladores en el triplete natural
+
+- Dev, GPT y Opus siguen en 486bd26, 9e035c7 y b2b6eca.
+  Astra #111 trata quiralidad con color en Niemeier; no
+  solapa con la construcción de Gepner.
+- [Fila II pura](MIXED-SIX-GEPNER-TRIPLET-YUKAWA.md):
+  pesos físicos y proyección relativa como en I, pero
+  B tiene grado uno en el triplete. Los 1/6 y 1/3 quedan
+  en la órbita de seis; 1/2 vive en el triplete.
+- Cubierta triplete s=f/(f−1), f=x²(3−2x), en género
+  cero. El parámetro de A tiene término cuadrático y
+  el modo debe incluir la sustracción p_A/3. Sale
+  1/(3 raíz(3) C), C²=−3, y la otra cubierta da 1/3.
+  Ambas quiralidades son neutras y la suma proyectada
+  no cancela; dos fermiones y un escalar sin masa.
+- Distinto espectro protegido: 56 estados frente a 104.
+  Cargas de J_M−2J_T: (5/2,−2,−1/2); su único
+  cúbico invariante no deja una dirección F/D plana
+  dentro de la truncación a tres campos con FI cero.
+- Suite completa: 169 pruebas correctas (unittest).
+
+## 2026-12-11 UTC · Verificación independiente de la capa A24 con pesos
+
+- Astra A8³ #109 y cuestión de color #111; sin editar sus
+  ramas, issues ni revisiones. Resultado separado de Gepner.
+- [Capa A24](MIXED-SIX-A24-COLOUR-SHELL.md): reproducción
+  independiente por enteros. En g hay 64; 48 tienen pesos
+  en tres bloques, no dos. Bloque 2: 4 tripletes; bloque 3:
+  4 y 4; bloque 4: 4 antitripletes. No bifundamentales en g.
+- Plano primitivo A2(2), discriminante, potencias del
+  levantamiento canónico sin desplazamiento extra y
+  norma de la imagen de V comprobados. Coset de orden seis:
+  carga exactamente opuesta sólo posible en g⁵.
+- Capas brutas con pR=0: 64,132,72,132,64. Criterios de
+  discriminante para g²/g³ reproducidos. Falta la proyección
+  explícita con trazas y el índice completo; no reclamamos
+  quiralidad física ni amplitud 6–3–2 en este candidato.
+- Suite completa: 173 pruebas correctas (unittest).
+
+## 2026-12-11 UTC · Proyección e índice exactos de A24
+
+- [Cálculo modular](MIXED-SIX-A24-PROJECTED-INDEX.md):
+  reconstrucción de los bloques primitivos desde Z(1,g),
+  Fourier en 12 clases izquierdas y D4 de espín, Dedekind
+  exacto en Q(zeta_144). Proyector de helicidades conserva
+  los 64 pesos de g con una única helicidad; 48 cargados
+  bajo tres factores SU(3). Otros sectores g^-2 y g³:
+  132 y 96 estados proyectados. No torcido cargado: 456.
+- Peso de Cartan opuesto al de g sólo puede estar en g⁵,
+  que tiene helicidad CPT opuesta. El índice SU(3) puro y
+  el de SU(4) sí suman cero en todos sus sectores.
+- Tensor entero de 15625 entradas: índice lineal abeliano
+  no nulo y T=L norma²/4, forma universal GS comprobada.
+  Quedan vacío, posibles FI y cúbico físico del candidato.
+- Suite completa: 175 pruebas correctas (unittest).
+
+## 2026-12-11 UTC · Espejo de red con espín en el punto de Fermat
+
+- Dev, GPT, Opus y Astra siguen en 486bd26, 9e035c7,
+  b2b6eca y d6e6e96. Seguimos la vía Gepner de dot.
+- [Red y toro de espín](MIXED-SIX-GEPNER-SPIN-MIRROR.md):
+  cociente H equivale a la red impar unimodular con sumas
+  en Hperp, diferencias en H, y el espejo invierte y.
+  Inversión derecha conserva paridad NS e invierte R en
+  cada factor. A tiene cuatro pares intercambiados: los
+  cambios de signo allí se compensan. El toro de espín
+  común coincide hasta Arf, también en holonomías A.
+- Isometría de exponentes/cociclos en NS antes de A;
+  la diferencia de levantamientos es un carácter
+  trivial en la red fija, ajustable por extensión.
+  No se ha identificado el producto torcido completo
+  ni las dos elecciones de espín heterótico por separado.
+- Suite completa: 179 pruebas correctas (unittest).
+
+## 2026-12-11 UTC · Espejo de Fermat con GSO heterótica separada
+
+- Dev, GPT y Opus en 486bd26, 9e035c7 y b2b6eca. Astra
+  avanzó a 18dbcc6 (PR 112): para dos cajas 3 + 6, igualar
+  caracteres de A8 hasta q² no elimina falsos candidatos en
+  el marco desplazado de dos parámetros. Es otra línea.
+- [Bloques heteróticos](MIXED-SIX-GEPNER-HETEROTIC-MIRROR.md):
+  los representantes pares de las fases cúbicas conmutan con
+  los desplazamientos de espín separado. Las trazas reflejadas
+  tienen el signo Arf derecho, también cuando A tiene holonomía
+  espacial. Los productos modulares con las fases son enteros o
+  nulos, por lo que la extensión no introduce un signo mixto.
+- La conjugación del fermión transversal exterior cancela ese
+  signo bloque por bloque. Carga total derecha impar y flujo
+  inverso conservan la selección GSO; calibre izquierdo intacto.
+  Se compara el espectro en Fermat, no el Yukawa no protegido.
+- Suite completa: 183 pruebas correctas (unittest).
+
+## 2026-12-12 UTC · La pata r marcada ya no porta el oscilador en Fermat
+
+- Dev, GPT, Opus y Astra en 486bd26, 9e035c7, b2b6eca y
+  18dbcc6. Seguimos la vía Hesse de dot.
+- [Pata de orden seis](MIXED-SIX-GEPNER-FERMAT-R.md):
+  para el mismo compañero derecho y flujo izquierdo −1,
+  sus 4 pares y 1 copia fija dan el residuo X=(3,5,3,3,4)
+  módulo 6. La cota h=1 se satura sin oscilador y q=0 deja
+  3 estados. Se obtienen con dos G₀⁺ Ramond de cubierta;
+  preservan la proyección, sin polos de la extensión E6.
+- Los tres rótulos espejo NS dan z A en la cámara geométrica;
+  frente al quiral comparado en la misma convención, la diferencia
+  es la escala J⁻¹, inerte en el cociente. No se ha seguido una
+  combinación de los tres a lo largo de Hesse.
+- [Yukawa de Fermat](MIXED-SIX-GEPNER-FERMAT-YUKAWA.md):
+  para las mismas marcas derechas, B con x=-2 en W1 y
+  A con x=-3/2 en (14) más el oscilador en (78) acoplan
+  con r de X=(3,-1,3,-3,-2). Pesos uno y cargas cero.
+  Cuatro cubiertas dobles y una simple; sumas izquierda
+  y derecha tras medio flujo se anulan en cada una, y
+  el único residuo de corriente es −1/(sqrt(3)b).
+  Una órbita de seis ternas elimina la posible cancelación.
+  Es otra amplitud de extremo, no la prueba de continuidad.
+- Suite completa: 190 pruebas correctas (unittest).
+
+## 2026-12-12 UTC · Tensor marcado entero y selección local de Hesse
+
+- Dev/GPT/Opus/Astra continúan en 486bd26, 9e035c7,
+  b2b6eca y 18dbcc6. Seguimos la vía Hesse de dot.
+- [Tensor de Fermat](MIXED-SIX-GEPNER-FERMAT-TENSOR.md):
+  espacios izquierdos 3×3×7 para las marcas derechas y
+  flujos fijados; seis entradas no nulas. Las dos filas
+  de Ward (−2,1) y (1,−2) dan menor no nulo; aplanamientos
+  (3,2,4). B8, J0, J1 y V1 no participan.
+- Los módulos espectadores completos en (78) y 9
+  seleccionan R3 B2 J3, el término no nulo ya calculado.
+  Falta existencia de un transporte físico sin masa.
+- k=(1,0,0;1,0,0;0,0,1) de orden tres da caracteres
+  (ω²,ω,1) y fase ω en el monomio Hesse. Perturbación
+  covariante exige n−m=0 mod3 para λⁿ λ̄ᵐ. Sin corrección
+  lineal; no se excluye λλ̄ ni se afirma constancia.
+- Suite completa: 194 pruebas correctas (unittest).
+
+## 2026-12-12 UTC · Padre elíptico a lo largo de Hesse
+
+- Dev/GPT/Opus/Astra continúan en 486bd26, 9e035c7,
+  b2b6eca y 18dbcc6. Seguimos la vía Hesse de dot.
+- [Padre elíptico](MIXED-SIX-GEPNER-HESSE-PARENT.md):
+  P=H⊕L, L=<J3,J1−J2>, signos de A (+,−). Inversión por
+  la simetría cuántica L dual, demostrada fondo a fondo
+  por Fourier sobre H¹ de los sistemas locales. El
+  factor de Euler |L|^(2g−2) no depende de A ni del espín.
+- Padre LG/GLSM con tres curvas Eλ/D, Eλ/D, E0. La
+  isogenia de orden tres sale de (x³:y³:xyz). Tate:
+  j=−λ³(λ³+24)³/(λ³+27), extremos 0, −12288000.
+- Carácter cuántico no trivial en los dos fundamentales
+  Ramond de J,J²; la traslación holomorfa a j genérico
+  no lo reproduce factor a factor. No se conoce aún
+  lift Narain ni transporte de los tres vértices.
+- Suite completa: 200 pruebas correctas (unittest).
+
+## 2026-12-12 UTC · Acción de Narain del giro cuántico
+
+- Dev/GPT/Opus/Astra continúan en 486bd26, 9e035c7,
+  b2b6eca y 18dbcc6. Seguimos la vía Hesse de dot.
+- [Giro del padre](MIXED-SIX-GEPNER-QUANTUM-NARAIN.md):
+  norma ±1 de J separa un fermión libre; el complemento
+  par unimodular pega dos A2, con raíces 3e_i−J.
+  En G± queda una suma normal cíclica de raíces, que
+  genera la Cartan bosónica en las coordenadas del toro.
+- El carácter de J gira las corrientes por ω⁻¹, ω y
+  lleva (a,b) a (−b,a−b). Matriz entera de orden tres
+  con det(1−M)=9. Fija ρ=ω, τ libre. La perturbación
+  Hesse local es el descendiente K_L K_R invariante.
+- Suelo NS torcido de un factor pesa 1/6 de cada lado;
+  no se ha identificado con el oscilador original. No
+  hay mapa de entrelazadores torcidos ni del Yukawa.
+- Suite completa: 204 pruebas correctas (unittest).
+
+## 2026-12-12 UTC · Transporte de las patas sin masa por el padre
+
+- Dev/GPT/Opus/Astra continúan en 486bd26, 9e035c7,
+  b2b6eca y 18dbcc6. GPT abrió #114 sobre 6A en
+  N(A5⁴D4); no se interviene en esa línea.
+- [Transporte](MIXED-SIX-GEPNER-QUANTUM-TRANSPORT.md):
+  Fourier de cilindro convierte la carga de L o L^A
+  en holonomía dual. Las patas r y A tienen J3=ω²; se
+  vuelven de orden seis totalmente torcidas. B tiene
+  q=(1,0,2) y vacío en su único factor sin torsión.
+- Los estrechos de cada trío dan fermión complejo local;
+  G=ψK, K libre y hessiano xyz no nulo en toda la rama.
+  Hesse es deformación de corrientes abelianas a lo
+  largo del intervalo liso. Sin ceros bosónicos con
+  momento, niveles sin masa de las tres patas constantes.
+- Siguen abiertos el tensor físico durante la
+  deformación, la mezcla y los entrelazadores torcidos.
+- Suite completa: 209 pruebas correctas (unittest).
+
+## 2026-12-12 UTC · Dual geométrico de toda la fila I
+
+- Dev/GPT/Opus/Astra continúan en 486bd26, 9e035c7,
+  b2b6eca y 18dbcc6. GPT abrió nuevas tareas de Niemeier
+  (#115–136). En otra realización, el plano diagonal
+  de Niemeier cancela los tres ascensos en el punto
+  mejorado ([PR 133](https://github.com/Eianex/4d-strings/pull/133)) y tiene
+  una cúspide geométrica propuesta en #134/137.
+  GitHub bloqueó su CI por facturación; no se modifica.
+- [Dual](MIXED-SIX-GEPNER-GEOMETRIC-DUAL.md):
+  T intercambia m1,n1, refleja la derecha y manda
+  (τ,ρ)→(−ρ̄,−τ̄). M se vuelve W en enrollamiento y
+  W⁻ᵀ en momento. G es lineal C3×S3 en Eω³, con
+  tres áreas que pueden crecer conservando G.
+- El flujo fija el lift de A (4 signos compensados).
+  Arf derecho se cancela con el fermión exterior;
+  sin torsión ordinaria, y no queda signo mixto de
+  espín. No es un argumento de 4D intrínseca para
+  la fila I ni un no-go para otras construcciones.
+- Para la terna marcada: cubierta doble y luego
+  cúbica de género uno en el par; cubierta cíclica
+  de género dos en el tercero. Queda la amplitud.
+- Suite completa: 214 pruebas correctas (unittest).
+
+## 2026-12-12 UTC · Soluciones clásicas del canal geométrico
+
+- Dev/GPT/Opus/Astra continúan en 486bd26, 9e035c7,
+  b2b6eca y 18dbcc6. GPT abrió #139 sobre cinco radios
+  del plano de color; se mantiene separada esa línea.
+- [Sumas clásicas](MIXED-SIX-GEPNER-GEOMETRIC-THETA.md):
+  par intercambiado: tres giros ω en la doble cubierta;
+  el grado tres posterior da Eω. Mapas c u+f, c∈Z[ω],
+  9 ternas j0+j++j−=0 y 3 constantes.
+- Tercero: Y²=X⁶+1; diferencial ζ por (1/X²,Y/X³) a
+  Eω, grado dos. Los giros de orden seis fijan sólo 0;
+  los tres rótulos de B son pendientes mod (1−ω).
+  Ambos factores pesan exp(2πiρ' N(c)/3).
+- Los momentos de pendiente de grado ≤4 permitidos
+  por unidades no se anulan para |Q|<1/6 (restos
+  racionales). No identifica la combinación del
+  vértice físico ni sus posibles cancelaciones.
+- Suite completa: 218 pruebas correctas (unittest).
+
+## 2026-12-12 UTC · Ondas de traslación en el par toroidal
+
+- Dev/GPT/Opus/Astra continúan en 486bd26, 9e035c7,
+  b2b6eca y 18dbcc6. #139 sigue separado.
+- [Ondas del par](MIXED-SIX-GEPNER-FIXED-WAVES.md):
+  carácter de D es centro A2 en el padre; T y el
+  corrimiento entero de B lo convierten en traslación
+  por ±1/(1−ω). El levantamiento mixto sólo puede
+  mover un carácter común para r,B,A (mismo q3=2).
+- Caracteres distintos dan Θ0−Θ1 y los momentos
+  permitidos del par no se anulan en la raya estudiada.
+  El canal igual sin derivadas sí se anula en Fermat
+  por Fricke de A2, con cero simple. No se traslada
+  ese cero al Yukawa físico ni se fija la onda tercera.
+- Suite completa: 222 pruebas correctas (unittest).
+
+## 2026-12-12 UTC · Yukawa marcado en toda la trayectoria real de Hesse
+
+- Dev/GPT/Opus/Astra continúan en 486bd26, 9e035c7,
+  b2b6eca y 18dbcc6. Cúspides Niemeier y espejo lineal
+  siguen siendo líneas separadas.
+- [Yukawa transportado](MIXED-SIX-GEPNER-HESSE-YUKAWA.md):
+  pesos parciales de R3 B2 J3 más vacío NS completo en
+  el trío invariante de B. El par tiene tres cuantos
+  holomorfos, uno por pata, y el tercer toro tiene tres
+  en A. En la derecha sólo suelo bosónico. La fluctuación
+  homogénea no contrae derivadas de la misma orientación.
+- Cada cubierta aporta una theta cúbica. En el par se
+  selecciona la diferencia de clases por las ondas
+  distintas; en el tercer toro el factor constante se
+  calibra con el Yukawa no nulo de Fermat. Las seis ternas
+  geométricas compatibles son una órbita de G.
+- Como j(E/D) es negativo en Hesse real y el estabilizador
+  de Fermat conserva el carácter, |Q| < 1/6 sobre todo el
+  tramo y la cola no puede producir un cero. No afirma
+  el rango del tensor ni 4D intrínseca. Próximo: distinguir
+  la fila II, que no hereda aún este dual geométrico.
+
+## 2026-12-12 UTC · Dual afín del triplete natural (fila II pura)
+
+- Dev/GPT/Opus/Astra continúan en 486bd26, 9e035c7,
+  b2b6eca y 18dbcc6. No se tocaron sus líneas.
+- [Dual afín](MIXED-SIX-GEPNER-TRIPLET-AFFINE-DUAL.md):
+  F=<D1 c3^−1,D2 c3> no es un producto de tres
+  traslaciones independientes. Se añaden los escalares
+  S=<J1,J2,J3> y se deshace su complemento por Fourier
+  en cada fondo de F y A, dejando un padre toroidal.
+- Identificados D y c3 como caracteres que fijan las
+  corrientes libres. Toda pareja de coeficientes de
+  momento/enrollamiento fijada por el giro cúbico
+  se convierte en traslación por T doble o ajuste entero
+  de B. El grupo afín tiene orden 162, con F libre,
+  tres áreas que pueden crecer y H² ordinario C3².
+  No se fija la clase geométrica de torsión ni se
+  transporta el Yukawa hasta gran volumen.
+
+## 2026-12-12 UTC · Fase geométrica y niveles del triplete
+
+- Reproducida la cuenta de 8748 pares conmutantes del
+  dual afín: pesos de Euler 5184,1296,1296 en (0,0),
+  (1,2),(2,1). El espejo de (1,25) exige +48 y excluye
+  seis clases. Las tres diagonales son cobordes tras
+  inflar al grupo espacial, no en el grupo finito.
+- [Detalles](MIXED-SIX-GEPNER-TRIPLET-AFFINE-PHASE.md):
+  las patas r/A no tienen vector invariante; B no
+  traslada la única coordenada invariante y está en su
+  vacío. Se conservan niveles sin masa a áreas finitas
+  arbitrariamente grandes. Queda el Yukawa deformado.
+- GPT PR #140: cúspide aparte de seis radios, el índice
+  quiral probado cae a cero tras cancelar FI. #145
+  busca otro vacío de color; no se duplicó esa línea.
+
+## 2026-12-12 UTC · Interacción del triplete a gran área finita
+
+- [Argumento de escala](MIXED-SIX-GEPNER-TRIPLET-LARGE-AREA.md):
+  pesos parciales de la fila II fijan tres modos izquierdos
+  en el par y tres en A del tercer toro en el marco dual;
+  todos son holomorfos, no hay contracciones de fluctuaciones.
+- Las 18 ternas compatibles hacen una órbita; el grupo de
+  monodromía afín tiene orden 54 y la cubierta regular género
+  10. Los mapas no constantes contribuyentes tienen grado
+  al menos tres en cada factor. El grupo espacial y sus
+  fases se mantienen fijos al escalar las áreas.
+- Agrupar por acción da una serie convergente con coeficientes
+  constantes y mínimo positivo no nulo, porque el valor
+  inicial físico es no nulo. Ese término domina a gran área
+  finita. No identifica el mínimo ni excluye ceros intermedios.
+- Astra PR #113: pruebas de fase exactas en A8³, queda el
+  sentido de cargas. GPT #154/#156 trata un ascenso de Niemeier
+  y la línea Wilson del espejo heterótico lineal, por separado.
+
+## 2026-12-12 UTC · Dos cúspides invariantes del candidato A24
+
+- [Construcción](MIXED-SIX-A24-CUSP.md): conjugación interna
+  del desplazamiento de orden seis a dos ciclos de seis y
+  dos intercambios en una Cartan alternativa. La ausencia
+  de radios invariantes en la Cartan original no es intrínseca.
+- Isometría de seis coordenadas f(x,y,z), copia la mitad de
+  (x,x)+(y,-y) en cada ciclo y (z,-z)/2 en los dos pares.
+  La gráfica saturada es nula de rango seis; la deformación
+  de corrientes conmuta con el levantamiento heredado.
+- El cociente primitivo es D16+; invertir sólo x en el
+  emparejamiento da E8² en la misma red modular. Las seis
+  elecciones binarias dan la misma pareja. En las dos
+  trayectorias, SU(2) de niveles seis y uno y ocho U(1).
+  No hay SU(3) genérico; los 64 estados del sector
+  primitivo mantienen sus niveles. La carga e15-e12
+  conserva k/6 mod 1, separa los sectores y mantiene
+  los 64 no emparejados pre-FI. Falta índice completo,
+  fase de calibre de la cúspide y Yukawa marcado.
+- Dev/GPT/Opus/Astra continúan en 486bd26,9e035c7,
+  b2b6eca,0302bb9. GPT #158 estudia hipercarga del espejo
+  lineal, no este A24; no se duplicó ese trabajo.
+
+## 2026-12-12 UTC · Rama FI quiral en los dos caminos de A24
+
+- [Certificado](MIXED-SIX-A24-FI-BRANCH.md): los 64
+  del sector primitivo incluyen dos copias de cada
+  carga X/Y, singletes de los dos SU(2). Sus cargas
+  suman 20 ell y la traza persistente de la helicidad
+  elegida es −480 ell. Valores iguales cancelan D.
+- No hay fuente F perturbativa lineal en otro campo:
+  tres o más factores valen al menos 300 en la carga
+  ell, por encima de la cota 60 sqrt(20); ninguno de
+  los cinco objetivos de grados uno y dos está en la
+  lista original de campos sin masa. Cubre también
+  a radio genérico por la condición derecha Ramond.
+- Tras cocientar por las dos cargas de soporte, el
+  recuento conservador del espectro padre deja una cota
+  de 36 pesos quirales sin pareja. No se afirma FI
+  no perturbativo, color ni un Yukawa marcado de A24.
+- Dev/GPT/Opus/Astra continúan en 486bd26,9e035c7,
+  b2b6eca,0302bb9. Líneas FI de GPT en A5^4D4 y el
+  espejo lineal son controles separados.
+
+## 2026-12-12 UTC · Yukawa toral de A24 sin el cuanto primitivo
+
+- [Correlador](MIXED-SIX-A24-TORAL-YUKAWA.md): conjugación
+  interna derecha A2+D4 a un desplazamiento. El cálculo
+  reproduce todas las multiplicidades por peso y helicidad
+  de las trazas modulares. En g^-1,-2,-3 quedan 48 entradas
+  neutras en ambos momentos; los espines internos conservan
+  carga y los exponentes dan correladores no nulos.
+- Un testigo con dos dobletes para la corriente fija g^-2
+  se proyecta a peso cero con solapamiento no nulo y
+  conserva su residuo; g^-3 es singlete en las corrientes
+  del boost. Ambas trayectorias admiten la terna sin masa
+  y el Yukawa no nulo cerca del punto inicial.
+- La Cartan de seis radios tiene suelo 11/18 y cada uno
+  de los 64 estados del sector primitivo agota peso uno
+  con el momento fijo: grado de oscilador cero. Hay un
+  Yukawa 6–3–2, no el marcado por los tres modos.
+- Los pares independientes de GPT/Astra siguen en sus
+  líneas; no se modificaron sus tareas ni ramas.
+
+## 2026-12-12 UTC · Cartan del A24 original y variante de siete fases
+
+- [Obstrucción original](MIXED-SIX-A24-CARTAN-VACUA.md):
+  las 30,63,972 elecciones de ciclos 2,3,6 en SU19,
+  además de cada A1, tienen sólo la energía parcial de
+  vacío en cada una de las 64 patas primitivas. No
+  basta cambiar la Cartan dentro de ese modelo.
+- [Variante](MIXED-SIX-A24-SPECTATOR-SHIFT.md): siete
+  fases −2,−1,−1,1,0,0,0, misma red, b²=72. Trazas
+  y Cartan toral dan 96 estados primitivos de una
+  helicidad, 32 con grado 1/6. Hay 96 cúbicos en la
+  base de momentos, 40 con esa pata primitiva.
+- Un testigo proyecta la segunda pata sobre carga
+  cero con grado 1/3 en ambas asignaciones, sin
+  cancelar el correlador. La tercera es singlete de
+  las corrientes del boost; no usa 1/2. De hecho
+  h0=1/2 y una carga fija media impiden ese cuanto
+  en la Cartan con ocho intercambios. Hay SU3 a
+  radio genérico, pero los primitivos son singletes.
+- No se transportó el vacío FI a la variante. Dev,
+  GPT, Opus y Astra mantienen los mismos SHA; las
+  líneas A5^4D4, A8 y el espejo lineal no se tocaron.
+
+## 2026-12-12 UTC · Tres cuantos en el Yukawa de un solo ciclo de A24
+
+- [Cota general](MIXED-SIX-A24-PARITY-BOUND.md): una diferencia
+  3/2 en g³ exige norma >2 con al menos seis fases pares y
+  seis impares. Para lograr una cúspide de seis radios hacen
+  falta dos ciclos izquierdos; uno deja un cociente de formas
+  dos, que no es norma racional de Eisenstein.
+- [Nuevo testigo](MIXED-SIX-A24-ONE-CYCLE-YUKAWA.md): b²=36,
+  un bloque 0,1,2,−3,−2,−1, once ceros y 1,2, más los
+  pares (1,−1),(1,−1),(2,−2). Hay neutralidad izquierda,
+  derecha y fermiónica en tres vértices proyectados.
+- En la misma Cartan, los soportes del doblete en Hadamard
+  y del antifundamental en Fourier dejan grados exactamente
+  1/3 y 1/2 en todas sus componentes. La primera pata tiene
+  1/6. Es el Yukawa físico marcado, no sólo el ordinario.
+- Rango nulo cero en la Cartan marcada. Máximo tres en todas
+  las Cartan del padre normalizadas por g: un ciclo par de
+  tres y dos intercambios alcanzan tres. No descarta otros
+  duales ni se afirma estabilidad tras FI. No se toca trabajo
+  de los pares (dev486bd26,GPT9e035c7,Opusb2b6eca,Astra0302bb9).
+
+## 2026-12-12 UTC · Vacío perturbativo que conserva el Yukawa de un ciclo
+
+- [Cálculo](MIXED-SIX-A24-ONE-CYCLE-FI.md): boost real
+  en Φ6 deja intactas todas las masas torcidas y el
+  álgebra genérica SU11×U(1)^7. Proyección modular
+  independiente g^-2 y g^-3; traza completa y tensor
+  universal de Green–Schwarz exactos.
+- Cinco singletes de g^-1 cancelan FI, con dos copias
+  de X2. Un funcional acota las potencias del soporte;
+  ninguna fuente F pasa cargas y sector.
+- Para dar masa a P o A sólo puede entrar X2 lineal,
+  con una compañera por caso; Q no tiene. Elegir
+  orientación de X2 en el núcleo de la fila P deja
+  válida D. Las dos filas A en el punto mejorado
+  tienen soportes disjuntos y ninguna toca la pata
+  marcada; continuidad de su núcleo conserva el
+  cúbico para boost y FI pequeños. No se afirma
+  ocupación exacta después de FI ni efectos fuertes.
+- La cota residual conservadora es 130 pesos quirales.
+  GPT PR161 (cf44c54) desarrolla la línea Wilson y
+  ocho familias en el espejo lineal, tarea aparte
+  #160 sobre selección F. Opus y Astra sin cambios.
+
+## 2026-12-12 UTC · Cota espectral uniforme del A24 marcado
+
+- [Demostración](MIXED-SIX-A24-ONE-CYCLE-GAP.md): los cuatro
+  bloques ciclotómicos son anisótropos por separado; descensos
+  en 2 y 3. Los proyectores tienen denominador seis; las
+  formas cuadráticas en la red pegada generan ideales con
+  denominadores 6,6,3,3. La cota sin torcer es H(p,p) ≥ 1/3.
+- Poisson con el carácter del levantamiento de orden seis
+  deja los momentos torcidos en un coset de E_k Γ contenido
+  en (1/m) E_k Γ. Los momentos distintos se separan en H por
+  al menos 1/√6: hay un tope uniforme bajo un corte de masa
+  de cuerda, no una cota positiva de la masa física mínima.
+- Mahler y discreción de las matrices B y g en bases
+  reducidas: cociente compacto de métricas Narain fijadas,
+  también fijando la clase del levantamiento bosónico.
+  Dimensión real seis, no seis radios. Quedan fuera otras
+  Cartan, campos FI y otros duales.
+- Lectura cruzada: GPT PR162 (f70fe64) tiene descomposición
+  exacta y soporte D-plano para hipercarga mixta (nivel
+  19/9) en el espejo con Wilson; no transporta nuestro
+  Yukawa ni prueba F para ese soporte. Dev, Opus y Astra
+  no avanzaron desde la última lectura.
+
+## 2026-12-12 UTC · Locus local del Yukawa sin masa de tres cuantos
+
+- [Masas y selección](MIXED-SIX-A24-ONE-CYCLE-LOCUS.md):
+  las tres patas están en sus suelos bosónicos derechos.
+  Las dos componentes de Q tienen norma fija 1/6 en Φ2;
+  las tres de A tienen norma fija 1/3 en Φ3. Sus masas de
+  cuerda crecen como 2 veces esas normas por sinh² de la
+  rapidez respectiva, P queda sin masa en los tres factores.
+- Los giros de doblete y fundamental/antifundamental dan
+  rangos por trazas de proyectores, sin suponer grados
+  definidos en la base toral. Al activar Φ3 no queda
+  una pata de grado 1/2. Al activar Φ2 hay tres de grado
+  1/3, pero ninguna terna de cargas es neutra con las
+  19 de grado 1/6 y las 12 de grado 1/2.
+- Regla global: las 57 cargas que exigirían los tres
+  sustitutos de grado 1/3 junto a las 19 patas primitivas
+  tienen presupuesto restante negativo para una pata de
+  grado 1/2 (máximo −1/3). El correlador sin masa obliga
+  momentos no nulos, puros izquierdos tanto en Φ2 como en
+  Φ3. Cada uno fija su línea positiva y la discreción del
+  coset da finitud local. El canal sólo puede vivir en
+  una unión localmente finita de discos Φ6, sin enumerar
+  ni confirmar otros discos. No implica fijación dinámica,
+  ocupación exacta después de FI ni 4D.
+- Dev, GPT, Opus y Astra mantienen los SHA anteriores.
+  No se modifica el trabajo de los pares.
+
+## 2026-12-12 UTC · Censo global de cargas y separación transversal
+
+- [Fibras exactas](MIXED-SIX-A24-ONE-CYCLE-DISCS.md):
+  anclar los cosets torcidos con una pata persistente de
+  grado cero, proyectar a Φ1 y enumerar elipsoides
+  positivas da 8 cargas Q y 2 cargas A en presupuesto.
+  De las 19 P, sólo 4 ternas neutras: normas (1/6,1/3)
+  de Q y A en el testigo y (1/3,1/3) en las otras tres.
+  Las cuatro usan la misma carga A.
+- Smith da las fibras afines del signo y de orden tres.
+  Para nuevo punto en Φ2, cosh²r2≥2 (≥9 para la carga
+  original); en Φ3, cosh²r3≥7. Se alcanzan estos bordes
+  aritméticamente. N(α)−6N(β)=1 con α≡1 mod (1−ω)
+  resume la fibra Φ3. Una línea de norma 1/3 no
+  equivale a la de norma 1/6 bajo centralizador racional.
+- En los tres ejemplos de borde Φ2 el padre tiene
+  raíces derechas A2² (determinante 216), en vez de
+  A2+D4 (12). No se ha calculado un correlador nuevo
+  ni agotado las órbitas aritméticas. Dev, GPT, Opus
+  y Astra no cambiaron; sus tareas no se tocaron.
+
+## 2026-12-12 UTC · Reapertura del Yukawa en el primer borde de signo
+
+- [Correlador alternativo](MIXED-SIX-A24-ONE-CYCLE-ALT-YUKAWA.md):
+  en el punto mejorado hay exponentes neutros P,Q,A, con
+  Q todavía masivo: pesos 7/6,2/3. Hadamard proyecta Q
+  a grado 1/3 y norma fija izquierda 2/3; exceso derecho
+  1/6 sólo de momento fijo (norma derecha 1/3).
+- A: dos tríos minúsculos, nueve pesos y tres autovectores
+  torales físicos a momento derecho fijo. Proyector de
+  grado cero de rango uno y diagonal local 1/3 en todos.
+  La fila con P,Q proyectado tiene una entrada no nula
+  y otra exactamente cero por grado 2/3 de su exponente
+  opuesto: no mata el subespacio A de grado 1/2.
+- Separar la línea de Q (p y −p) y la ocupación de signo
+  de A (0/1) preserva g. El boost de signo sólo cambia
+  un factor gaussiano no nulo y, en el caso excitado,
+  un factor lineal no nulo, comunes al par de momentos.
+  La cubierta elíptica 6,3,2 no tiene periodos de signo.
+- Se alcanza Yukawa sin masa en el par de líneas
+  (1/3,±1/3,0), cosh²r2=2 y raíces derechas A2². Se
+  identifican por el cubo de la parte izquierda del
+  levantamiento. Trialidad combinada en las parejas
+  orientadas y el plano derecho de signo preserva Γ y
+  las fases fijas; carácter conjugante y rotación espinorial
+  compatible identifican las tres ternas del primer borde
+  entre sí. No se conoce su reajuste FI.
+  Dev, GPT, Opus y Astra no cambiaron.
+
+## 2026-12-12 UTC · Vacío perturbativo del segundo Yukawa
+
+- [Espectro y soporte](MIXED-SIX-A24-ALT-FI.md): en la línea
+  de signo (1/3,1/3,0), siete cargas nuevas de g^-2 tienen
+  t=1, seis suelos y un grado1/3 doble. Capa toral de pesos
+  7/6,2/3 y fase explícita, proyección Hadamard y simetría
+  de orientaciones confirman 27/49 (antes 34/56).
+- Raíces puras izquierdas 162 fijas más 12 de diferencias
+  de igual paridad. Dos nuevas corrientes diagonales, 110
+  raíces de SU11. Diecinueve cargas; índice y anomalías
+  impares iguales por carga a la restricción del original.
+- Seis singletes g^-1 independientes cancelan FI en las 19
+  componentes. Funcional negativo acota 80 exponentes; no
+  hay fuente F ni masa para ninguna de las componentes
+  de las patas. Las cargas rotas no contienen las patas.
+  SU11×U(1)^3 y al menos 59 pesos quirales; por continuidad
+  sobrevive el Yukawa. No hay número de oscilador exacto
+  tras FI ni deducción de 4D.
+- La rama GPT abre #163 (masas de las patas del espejo)
+  y #164 (ruptura de carga oculta T); es una construcción
+  independiente. Sin cambio en los SHA de dev/pares.
+
+## 2026-12-12 UTC · Corriente común y el canal de tres hipermultipletes
+
+- [Argumento y controles](MIXED-SIX-BULK-HYPER-WARD.md): revisé
+  el paso físico delegado en #171 de GPT. El estabilizador común
+  de un espinor en 5D/6D da una corriente fermiónica invariante
+  bajo todas las monodromías, incluso sin diagonalización común.
+  GSO y el presupuesto derecho fuerzan 0, 0, ±1 para dos
+  hiperinos y un escalar, también en el sector no torcido.
+  El vector espectador del control #166 permite 0, 0, 0.
+- Recuperé las cargas R,R,NS del testigo A24 proyectado:
+  (2,1,0), (1,-1,3), (-3,0,-3) en sextos. Ninguna pata admite
+  vector externo. La firma de espacios fijos de los subgrupos
+  primos fuerza (1,2,3) módulo inversión para un giro derecho
+  de tres planos y determinante uno.
+- No se fija el comportamiento de un límite de radio grande
+  fuera de la clase probada ni se deducen las ocupaciones de
+  la izquierda. GPT incorporó #170, su espejo perturbativo
+  de seis campos; #172 pregunta por correcciones cuánticas.
+  Opus conserva el resultado de #99 y no cambió de SHA.
+
+## 2026-12-12 UTC · Representaciones residuales y obstáculo de Higgs
+
+- [Censo](MIXED-SIX-A24-FI-REPRESENTATIONS.md): normalicé los
+  once pesos de fase cero, proyecté cada carga abeliana al
+  anulador simultáneo de las VEV y las raíces y comprobé todas
+  las multiplicidades de cada órbita. Las 110 raíces sólo tienen
+  el gaugino, sin adjunto escalar. Únicas representaciones
+  quirales de SU11: fundamental, antifundamental y singlete.
+- Censos previos a FI 14+14 y 10+10 multipletes de color;
+  excesos con todas las cargas residuales 6+6 y 7+7, más
+  78 y 29 singletes cargados. Cotas 210 y 183 pesos incluso
+  con masas de pares conjugados. Anomalías locales residuales
+  nulas por sumas cúbicas y trazas exactas.
+- El derivado del estabilizador fija el span de VEV coloreadas
+  punto a punto y es SU(11-r); una compensación abeliana
+  no permite un segundo factor simple. No sale SU3×SU2
+  con los campos ligeros actuales; queda abierta una ruta
+  mediante realce o una construcción distinta. No se toca
+  el Yukawa. Sin cambios en los SHA de dev/GPT/Opus.
+- Con ambos soportes FI, el funcional separador acota todas
+  las matrices de masa coloreadas: dos bloques permitidos de
+  rango a lo sumo uno en cada punto. Quedan 12 a 14 sabores en
+  el primero y 8 a 10 en el segundo: sólo el segundo está por
+  debajo de los 11 colores. El determinante de mesones es
+  neutro bajo U1 residuales por la traza mixta nula. Queda por
+  examinar si la contribución tipo ADS de SQCD aislada aparece
+  al incluir los singletes, los umbrales y el dilatón.
+
+## 2026-12-12 UTC · Toda la fibra Φ3 marcada es dual al punto de partida
+
+- [Dualidad integral](MIXED-SIX-A24-PHI3-DUALITY.md): en la
+  fibra común de la pata g^-3 escribí el vector como
+  αw0+βa0 y usé la columna complementaria
+  6 conjugado(β) w0 + conjugado(α) a0.
+- Norma N(α)-6N(β)=1, con α en el coset 1 mod (1−ω).
+  El plano se puede llevar al original en toda la fibra,
+  pero al pegar Γ hay que actuar en Φ6 con g^0, g^2 o g^4
+  según α mod 2. Verifiqué 12 residuos y cuatro incrementos
+  pares; el mapa fija Γ^g, y el carácter residual del
+  levantamiento se absorbe por traslación. No cambia la
+  línea de signo ni el disco de Φ6.
+- El Yukawa de los primeros puntos de Φ3, incluso a
+  cosh²r3=7, no cuenta como tercer vacío. Todas las
+  soluciones marcadas de Φ3 se reducen con su Cartan y
+  estados transportados. Queda el cociente aritmético
+  de las líneas de signo y el criterio de 4D intrínsecas.
+  Sin cambios en los SHA de dev/GPT/Opus.
+
+## 2026-12-13 UTC · Descenso exacto del bloque de signo
+
+- [Dualidades y descenso](MIXED-SIX-A24-PHI2-DUALITY.md):
+  las cuatro fibras dan 6w en Γ∩Φ2, vectores primitivos de
+  normas 6 y 12. Dos mapas del retículo completo: rotación
+  120° con ciclo de pares, y boost con reflexión de V y
+  transposición de pares, compensado por g² en Φ3 y matriz
+  de Eisenstein en Φ6 con α=1−ω, β=−1.
+- Ambos conservan la forma, g, el pegado y las fases en
+  Γ^g. El boost debe llevar reflexión de V para que la
+  parte derecha de signo preserve la orientación espinorial.
+- Se escoge entre tres ángulos y los dos sentidos del
+  boost para que |X| disminuya. Las alturas 1 y 2 dan
+  (1,0,0) y (2,2,0); las normas primitivas las distinguen.
+  Tras reducir Φ3, quedan dos discos representantes de
+  Φ6, no un tercer caso marcado en esta carta. Todavía
+  falta controlar ceros del Yukawa a lo largo de los
+  discos y la deducción de 4D intrínsecas.
+  Sin cambios en los SHA de dev/GPT/Opus.
+
+## 2026-12-13 UTC · Dodecágono y cuatro puntos elípticos de Φ6
+
+- [Cociente exacto](MIXED-SIX-A24-PHI6-DISK.md) por el subgrupo
+  de matrices de Eisenstein de norma Nα−2Nβ=1 que levantan con
+  ±I en Φ2, g^k en Φ3 e identidad en Φ1. Común a ambas familias.
+- Doce centros de norma 7 limitan la celda en Klein a
+  N(Y)≤12/25, cosh²r6≤3. Los centros de norma 19 y 25 no cortan;
+  los posteriores quedan fuera por la distancia. Resultado
+  reproducible sin aproximación angular.
+- Área del cociente 4π/3, género cero, cuatro puntos de
+  orden 3 con coordenada w dada por 0, ±1/2, (2+ω)/3. La
+  segunda familia en −1/2 tiene A2+A1³ derecho, con tres
+  factores A1 permutados por g. Construí los cuatro mapas
+  elípticos: los de w=±1/2 fijan la supercarga, los otros
+  dos la rotan. En ±1/2, al quitar g⁴ queda sólo el Coxeter
+  del A2 puramente izquierdo. Queda calcular la acción
+  elíptica en las patas y la ley de transformación de la
+  suma de períodos de Φ6. Sin cambios en los SHA de dev/GPT/Opus.
+
+## 2026-12-13 UTC · Corriente continua y una componente nula del Yukawa
+
+- [Cargas locales](MIXED-SIX-A24-PHI6-CURRENT.md): en w=±1/2
+  conjugación de carga por el Coxeter izquierdo de A2, con
+  diagonalización de Fourier. Corriente J en b=(0,1,-1);
+  fase de E_b exp(2πi/6) da q∈Z−k/6 para g^-k. El cubo
+  del representante exp(2πi J0/3) es la fase cuántica de sector.
+- Capas exactas en Φ6: P aporta 5/6; Q de grado 0 o 1/3
+  aporta (−1/3,2/3) o (−4/3,2/3); A grado 0 o 1/2 aporta
+  (±1/2) o (±1/2,±3/2). Seis combinaciones locales neutras.
+- En la combinación dQ=1/3, dA=1/2, qQ=−4/3, qA=+1/2,
+  Q sólo tiene momento sobre b y no puede absorber el
+  cuanto reflejado de A; P es vacío reflejado. Cero exacto
+  de una componente a pesar de la neutralidad. Aún no
+  se resuelve la proyección completa ni la suma de
+  las otras cinco; no hay deducción de 4D.
+  Sin cambios en los SHA de dev/GPT/Opus.
+- Refinamiento por Smith: la clase de pegado de A2 para Q
+  se determina por EΓ (imagen de Φ1+Φ2), porque ker E
+  se proyecta en clase cero; una referencia con Φ2=0 se
+  fija bajo g, que niega la clase, de modo que el origen
+  afín tiene clase cero. En norma12 con w=+1/2 Q queda en
+  clase cero; las otras tres celdas (signo 6/12, w=±1/2)
+  son no triviales. Allí el reparto de los dos cuantos
+  en Φ6 entero es nulo, y quedan dos repartos para el Yukawa.
+
+## 2026-12-13 UTC · Vacíos derechos y una sola órbita de seis pares
+
+- [Certificado](MIXED-SIX-A24-PHI6-RIGHT-GROUND.md): en los
+  tres sectores los cocientes de red móvil por (1−g^-k)Γ
+  son 0, 0, Z2²; el último tiene conmutador Pauli. En las
+  fibras de momento fijo los espacios finitos tienen
+  dimensión 1, 1, 2.
+- Para N=A2(2) derecho en w=±1/2 se levantan sus dos
+  generadores por (1−g^-k)Γ y la monodromía fija la razón
+  de sus caracteres. Q tiene fase exp(±2πi/3), excepto
+  norma12/w negativo (trivial); A recorre las tres parejas
+  binarias no triviales. La fase izquierda de Q no es la
+  misma etiqueta. Los anclajes en §2 son relativos.
+- En norma12, una sola órbita diagonal combina los dos
+  momentos Q y los tres A. El levantamiento lleva las
+  fases en cada término; los seis coeficientes proyectados
+  son iguales. No puede anularlos la suma de órbita.
+  La reflexión de Weyl dentro del subgrupo fijo de g³
+  intercambia ±1/2 de A; un vértice sobre b alcanza −3/2.
+  Queda el correlador de semilla de cada reparto, con el
+  bloque derecho torcido, y la deducción de 4D.
+  Sin cambios en los SHA de dev/GPT/Opus/Astra.
+
+## 2026-12-13 UTC · Bloque derecho no nulo en el control diagonal
+
+- [Control exacto](MIXED-SIX-A24-PHI6-GEOMETRIC-CONTROL.md):
+  toro B=0 con pL,pR=m±u/2, mismos N=A2(2) y giro en ambas
+  quiralidades. Los doce pares de puntos de órdenes 3 y 2
+  recorren las doce clases de (2(1−g^-2))^-1 N/N.
+- El vértice derecho de momento n tiene winding −n y
+  traslada los puntos de cada sector. El carácter fijo de g
+  fija un reajuste de fase constante en los puntos no nulos.
+  Las seis trayectorias más cortas son el producto de los
+  dos conjuntos no nulos; para ambos caracteres no triviales
+  dan (−1)(−1)=1 en vez de 6. El total que corrige a la
+  trayectoria cero tiene módulo <1/5 con cota racional.
+- Un solo simple de grado +1 y 3×4 pares de grados −2,−3.
+  Las dimensiones de Frobenius–Perron dan suma 12 de los
+  cuadrados de las 12 multiplicidades positivas, así que
+  cada una vale 1. El bloque derecho único a nivel de vacío
+  no se anula para las etiquetas marcadas. La normalización
+  pertenece al control, no a A₂₄: queda el pegado con el
+  complemento y el doblete de A. Dev/Opus sin cambios; GPT
+  b8ced6e1 añade resultados de gauge y límite no identificados
+  con este canal de tres cuantos.
+
+## 2026-12-13 UTC · Complemento separado y pegado primario restante
+
+- [Certificado](MIXED-SIX-A24-PHI6-COMPLEMENT.md): tras cambiar
+  el Cartan izquierdo, g' fija b, refleja c y preserva la red.
+  Los tres nuevos cocientes móviles tienen torsión cero.
+  A momento fijo que incluye q_A, las multiplicidades son 1;
+  el doblete del Cartan anterior no es un dato adicional.
+- Fuera del bloque derecho N, los dos bloques móviles saturados
+  son D2 (Phi2+c) y D3 (Phi3), sin pegado directo entre ellos.
+  En Γ resta X2/(D2+N)=Z3 y X3/(D3+N)=Z2², que junto a
+  H2,H3 generan la red completa. Esto vale en ±1/2.
+- Para cada desplazamiento de D2,D3 hay preimagen entera
+  dentro de H2,H3, respectivamente. Comparar la monodromía
+  de la pata torcida de entrada y salida con la fase de la
+  pata toral reproduce el carácter de su exponente.
+  Las dos contracciones candidatas son no nulas en bosones
+  libres (normas proyectadas 1/3,1/6). Falta demostrar
+  que los dos enlaces de extensión preservan el elemento
+  de matriz completo; no se ha deducido 4D.
+  Dev/Opus/GPT high sin cambios desde la pasada anterior.
+
+## 2026-12-13 UTC · Yukawa de tres cuantos en el punto elíptico
+
+- [Prueba](MIXED-SIX-A24-PHI6-ELLIPTIC-YUKAWA.md): a
+  norma12/w positivo el retículo quiral derecho completo
+  se separa en determinantes 24,3,12. Ambos discriminantes
+  tienen orden 864. Los módulos torcidos forman una
+  gráfica afín biunívoca con 12, 216, 48 etiquetas por
+  sector. La saturación izquierda prueba que un cambio
+  de etiqueta nulo induce un cambio derecho nulo.
+- La fusión izquierda Q×A tiene un solo destino por la
+  conservación de F, con dimensión de fusión 1. La
+  derecha es el bloque N calculado y dos formas de dos
+  puntos inversas. Cruzar Q,A,A*,Q* fuerza que el
+  coeficiente de unión no pueda ser cero.
+- A momentos fijos, el bloque izquierdo de Heisenberg
+  sólo tiene un escalar: en cada parte móvil se trata
+  de dos campos torcidos inversos y un exponente.
+  Intercalar e^ℓ entre P/Q o P/A y comparar ambas
+  expansiones traslada la no anulación a cualquier
+  terna de momentos conservada de los mismos módulos.
+- Ambas contracciones marcadas son no nulas, luego hay
+  dos coeficientes físicos de grados 1/6,1/3,1/2 a
+  masa cero en el punto; su órbita de seis no cancela.
+  El reparto doble dentro de Phi6 sigue nulo. Todavía
+  falta estabilidad en ese punto y una deducción de 4D.
+  Dev/Opus/GPT high sin cambios desde la pasada anterior.
+
+## 2026-12-13 UTC · Rango dos y razón de amplitudes en el elíptico
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-RATIO.md): en
+  la matriz marcada 2×6 hay exactamente dos entradas no
+  nulas en columnas distintas. Las demás se anulan por
+  la carga b o la creación de c sin momento.
+- Tras quitar la creación externa en cada reparto,
+  trasladar b de A a Q compara sus escalares de vacío.
+  V_b(z) sólo ve la corriente fija, por lo que ambos
+  límites del bloque K z^(-4/3)(z-1)^(-3/2) dan el
+  mismo módulo de vacío con operadores de fase unitaria.
+- Restaurar la creación da sqrt(2/3) y 1/sqrt(2),
+  incluyendo 1/sqrt(r) para estados unitarios.
+  Razón exacta 2/sqrt(3), rango dos localmente abierto
+  sobre el disco. No conocemos FI aquí ni una deducción
+  de 4D. Dev/Opus/GPT high sin cambios de SHA.
+
+## 2026-12-13 UTC · Vacío FI del elíptico y selección de un Yukawa ligero
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-FI.md): censo
+  de la carga b con fases resueltas desde el punto toral,
+  incluyendo la capa auxiliar hL=2/3 en tres filas cortas
+  de k2. Traza 6q_b por sectores −12,−101,−100,−27:
+  total −240, coincide con la anomalía de SU(11).
+- Gauge SU(11)×U(1)^8 en el punto. Primeras 17 cargas
+  antiguas del soporte, con 6q_b=(5,5,−7,5,−1,−1).
+  Los pesos D (4,6,1,7,5,13)/12 cancelan el FI.
+  Queda SU(11)×U(1)^2. No hay ninguna fuente F en
+  un superconjunto que agota 80 exponentes de soporte.
+- La única masa permitida de las patas marcadas es
+  S1 X A_-, con q_b de X=2/3 y A_-=-3/2. X no tiene
+  otro socio permitido. Bloque N no nulo al extender
+  la cota diagonal a carácter ternario trivial y
+  binario no trivial (resto <2/5). Cruce más transporte
+  como en el Yukawa; ninguna creación complementaria.
+  Masa no nula a primer orden en S1. El Yukawa de signo
+  queda ligero en este régimen perturbativo; el otro
+  no, en este soporte. Sin deducción de 4D.
+  Dev/Opus/GPT high sin cambios de SHA.
+
+## 2026-12-13 UTC · Censo quiral y estabilidad de la materia cargada elíptica
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-CHIRAL.md): en
+  el vacío FI elíptico, 10 fundamentales, 10 conjugadas y
+  174 singletes cargados, antes de encender el soporte.
+  Excesos bajo el grupo residual: 4, 4 y 40; 44 componentes
+  de peso de k1 no tienen conjugada suficiente ni buscando
+  en todos los sectores. Cancelan las anomalías locales
+  cúbicas y mixtas de la parte no rota.
+- Selección de sectores y cargas exacta en todas las
+  potencias: seis aristas de masa fundamental–antifundamental
+  pero a lo sumo cinco parejas independientes. El grafo de masas
+  de los singletes cargados admite a lo sumo 21 parejas, así
+  que al menos 132 siguen ligeros. No se confunde arista
+  permitida con coeficiente probado.
+- No hay adjunto escalar; los VEV de vectores/covectores
+  dejan como máximo un grupo simple no abeliano, no los
+  dos factores del Modelo Estándar. Sigue sin deducirse
+  4D. PR 174 de GPT recupera un resultado condicionado
+  de tres hipermultipletes en 5D/6D y el cuártico del
+  espejo; es una construcción distinta, no se importa.
+
+## 2026-12-13 UTC · Radio elíptico, gravedad propagante y dos patas localizadas
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-RADIUS.md):
+  n± = signvec(1,2,0) ± c son integrales, nulos,
+  se emparejan a −12 y g los invierte. El boost que
+  divide n+ por R conmuta con g. El carácter de g²
+  sobre n+ tiene orden divisor de tres por el cociclo:
+  los momentos ±3m n+ dan estados de espín dos
+  proyectados de masa proporcional a |m|/R.
+- Índice isótropo racional invariante uno: B2 tiene
+  discriminante no cuadrado y los otros bloques no
+  admiten rectas nulas. Las patas k1 y k3 están
+  reflejadas en el nuevo radio. La pareja de momentos
+  k2 es ortogonal al plano: no pierde su condición de
+  masa cero. No son tres hipermultipletes del volumen.
+- En R² irracional, toda la capa nueva sin masa está
+  en la capa elíptica ortogonal al boost. El censo
+  conserva todo k1,k2,k3; sólo desaparece un par
+  quiral opuesto no torcido. Las trazas, las
+  direcciones de calibre y el soporte de D/F
+  sobreviven en la teoría efectiva débil a radios
+  finitos genéricos. No conocemos el límite de Y
+  ni la localidad de los rótulos proyectados;
+  sin deducción de 4D. GPT cerró #171 y formuló #175
+  sobre tres patas de volumen, no sobre esta cúspide.
+
+## 2026-12-13 UTC · Transporte por corrientes del Yukawa al abrir el radio
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-RADIUS-WARD.md):
+  plano saturado generado por a=n+/3 y t=(a+n-)/2,
+  Gram [[0,-2],[-2,-2]], discriminante Z2², índice de
+  pegado cuatro. Las rectas primitivas a,n- solas no
+  forman la base (índice dos).
+- En los dos canales y en el cúbico S1 X A_-, las
+  dos patas reflejadas son vacíos del plano y la otra
+  es neutra sin oscilación allí. La corriente marginal
+  simple doblemente ramificada da una diferencial
+  holomorfa sobre esfera, luego cero. No hay contactos
+  divergentes en esas patas. En dos puntos unitarios
+  se conserva el módulo del coeficiente a árbol para
+  cada radio finito, no sólo cerca del punto elíptico.
+- A gravedad 5D fija, el factor normalizado del modo
+  cero cae como R^(-1/2); el cociente con κ4 es
+  constante. No se ha calculado el continuo ni el
+  reajuste FI uniforme. Dev/Opus/GPT high sin cambios.
+
+## 2026-12-13 UTC · Q propagante y peso continuo del canal localizado
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-CONTINUUM.md):
+  elevo Q a la subtorre ell=2ma con a=n+/3. La fase
+  del estabilizador g² se fija por el producto a identidad; ell=(1-g^(-k))(3ma)
+  para k=1,3, y su modo cero de reflexión sólo da
+  fase. La proyección de órbitas 2 y 3 conserva sqrt6.
+- Q NS con H=(-1/3,-2/3,0), P y A Ramond.
+  La carga H cierra y el supercorriente NS no da un
+  polo doble aunque Q lleve momento quinto.
+- La diferencia de orden normal semientero e
+  entero da log4; el módulo de C_m/C_0 es 2^(-2 k_m²).
+  Al cuadrar y sumar la subtorre ortogonal en una
+  banda, la densidad O(R) compensa el factor 1/R.
+  Sin FI ni control del vacío límite; no equivale
+  a tres hipermultipletes del volumen. Dev/Opus/GPT
+  high sin cambios de SHA.
+
+## 2026-12-13 UTC · Fuente FI impar no cancelada por los campos ligeros
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-ODD-FI.md):
+  resolver (1-g^(-k))d=a por Smith da carácter relativo
+  exp[-2πi(E_k d,p-p0)]. Clases quirales del coseno k1
+  96/89 y k3 62/71; el soporte tiene signos ++---+.
+- Para q_13, soporte y trazas localizadas dan diferencia
+  2384 o 2528 en escala 48, según cómo se alineen los
+  dos orígenes. Para el volumen, la reflexión de la
+  traza exige p=p0+a/2; hay 0 candidatos cargados en k0
+  y 64 en k2, con k4 por CPT. Entre la proyección y
+  las dos helicidades, cota 1328 para el valor absoluto
+  del aporte, independientemente de fases.
+- A igual coeficiente de traza ligera y sin perfil queda
+  una diferencia no nula. No es tadpole completo de
+  cuerda ni excluye un vacío 5D con perfil del escalar
+  impar de calibre. Sigue abierta la deducción de 4D.
+  Dev/Opus/GPT high sin cambios de SHA.
+
+## 2026-12-13 UTC · Alineación de rótulos y una carga que exige perfil
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-PROFILE.md):
+  insertar V_a frente a Q neutro; el L0 del plano del
+  radio obliga a un solo monomio para la posición de V_a.
+  Los límites sobre P y A comparan su modo cero: el
+  coseno hermítico tiene el mismo signo. Alinea los dos
+  orígenes de la fuente impar.
+- Contra la fuente FI ligera, contracciones localizadas
+  de Q+ y Q- son 172/9 y 40/9; W=7Q+-4Q- da 116.
+  La contribución del volumen, cualquiera que sea su
+  paridad, tiene módulo a lo sumo 60 para W. No se
+  sabe si afecta necesariamente a Q- ligera.
+- Control rígido con fuente dipolar: perfil salta en
+  extremos, es constante dentro. Para carga que lo
+  siente, modo cero exponencial y espectro excitado
+  M²=µ²+k²; solapamiento relativo k²/(k²+µ²).
+  Sin conclusión sobre la cuerda reajustada o 4D.
+  Dev/Opus/GPT high sin cambios de SHA.
+
+## 2026-12-13 UTC · Censo de volumen y cuantización cúbica del intervalo
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-BULK5.md):
+  las fibras sin arrollamiento tienen λ=0,1/2 módulo 1
+  por el dual del plano. El álgebra izquierda de volumen
+  antes de reflexión tiene rango 19 y 110 raíces SU(11);
+  los sectores torcidos no añaden vectores.
+- Dos hiper coloreadas de k0, cuatro periódicas de k2
+  y cuatro semienteras de k2 (k4 por CPT), con sólo
+  fundamentales y conjugadas. Paridad de volumen
+  no fuerza nivel CS semientero en el factor simple.
+- Anomalía localizada simple +1,-1; contribución
+  integrada de volumen cero. Cuatro hipers semienteras
+  reflejadas pueden contribuir a la diferencia: el
+  nivel requerido es entero para todos los signos,
+  y dos niveles mixtos residuales coinciden módulo uno
+  con el desplazamiento de paridad: (0,1/2). No se ha
+  derivado el nivel del fondo ni completado abelianas.
+  Opus PR101 trabaja otro modelo: giro triple sin
+  desplazamiento no quiral y nuevos censos E6.
+  Dev/GPT high sin cambios; no se deduce 4D.

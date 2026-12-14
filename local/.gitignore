@@ -1,0 +1,3 @@
+# Everything in local/ stays on this machine: venv, Lean toolchain, downloads, scratch.
+*
+!.gitignore

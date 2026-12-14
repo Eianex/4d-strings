@@ -1,0 +1,16 @@
+name = "FourDStrings"
+version = "0.1.0"
+defaultTargets = ["FourDStrings"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+# Keep in lock-step with ./lean-toolchain. Bump both together (see lean/README.md).
+rev = "v4.37.0-rc2"
+
+[[lean_lib]]
+name = "FourDStrings"

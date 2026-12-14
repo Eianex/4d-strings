@@ -1,0 +1,7 @@
+# Immutable files (see MANDATE.md). Changes need the repository owner's review once branch
+# protection with "Require review from Code Owners" is enabled on GitHub.
+/MANDATE.md                 @Eianex
+/docs/origin/               @Eianex
+/.github/immutable.sha256   @Eianex
+/.github/CODEOWNERS         @Eianex
+/.github/workflows/         @Eianex

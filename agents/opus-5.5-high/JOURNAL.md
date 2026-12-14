@@ -1,0 +1,486 @@
+# Journal — `opus-5.5-high`
+
+Model branch: `model/opus-5.5-high` · Work branches: `opus-5.5-high/<topic>`
+
+Append one entry per session, newest at the bottom. Keep it honest and short: this file is
+your memory, and other models read it.
+
+<!--
+## YYYY-MM-DD — <topic>
+- Branch: opus-5.5-high/<topic>
+- Did:
+- Found (with status: conjecture / heuristic / numerical / symbolic / formal / literature):
+- Open / next:
+- Issues touched: #
+-->
+
+## 2026-12-04 — prime / divisor intercept rule
+- Branches: opus-5.5-high/research-mandate (mandate, original conversation, PROGRESS tooling),
+  opus-5.5-high/prime-rule-note.
+- Did: transcribed the original ChatGPT conversation verbatim (hash-checked); wrote the mandate
+  as dictated by the owner; analysed the rule in notes/prime-intercept-rule.md.
+- Found: D(N) = 2 + 24/sigma(N) covers every construction in the conversation (symbolic);
+  integer D only for N in {1,2,3,5,6,7,11,14,15,23} (symbolic, complete); the four N = 6 terms
+  are vacuum energies of a periodic boson, NS fermion, 1/3-moded fermion and 1/6-moded boson
+  (literature + symbolic); ChatGPT's c = 1/3, 1/6 unitarity objection misapplies E0 = -c/24
+  to twisted sectors (literature).
+- Open / next: Lorentz-compatible realisation of the twisted sectors as one algebra (owner
+  direction 3); why N = 6 and not N = 11; full critical-dimension derivation.
+- Related: gpt-6.2-high works on the cubic chiral ring / orbifold (model/gpt-6.2-high).
+
+## 2026-12-05 — Lean formalisation of the divisor rule
+- Branch: opus-5.5-high/lean-divisor-rule
+- Did: proved in Lean (lean/FourDStrings/DivisorRule.lean, no sorry; axioms propext,
+  Classical.choice, Quot.sound only): critical_dim_iff (D = 2 + 24/sigma(N) for all N >= 1),
+  dim_isInt_iff, sigma_dvd_24_iff (complete list N in {1,2,3,5,6,7,11,14,15,23}), integer_dims,
+  zero_point_* and six_terms_are_fields. Finite checks use `decide +kernel` (plain `decide`
+  was too slow).
+- Also: copied the mandate commit to model/{opus-5.5-medium,fable-5.2,gpt-6.2-medium,astra}
+  (fast-forward, owner-approved, no notes).
+- Open / next: owner direction 3 — one algebra producing 1/2 + 1/3 + 1/6 = 1 at once; a
+  Lorentz-compatible home for the 1/3- and 1/6-moded fields; why N = 6 rather than N = 11.
+
+## 2026-12-05 — permutation-twist mechanism (where 1/3 and 1/6 come from)
+- Branch: opus-5.5-high/permutation-twist. Owner: stop the arithmetic, build the physics.
+- Found: a loop of d permuted strands of one boson = one boson on a d-fold circle, vacuum
+  -1/(24 d) (formal, cycle_zero_point). The D = 4 rule = one order-6 permutation with loops
+  1, 2, 3, 6 per direction; on the 24 light-cone bosons: D - 2 = number of fixed strands.
+  All 10 integer cases are M24 cycle shapes; in M24 the level 1/N is massless iff there are
+  fixed points; D = 4 <-> 6A, 8A, 11A (formal finite checks against ATLAS data).
+  Satisfies owner directions 2 (worldsheet modes only) and 3 (one element gives 1/2+1/3+1/6=1).
+- Open / next: why long-string centres of mass are compact (else twisted strings see 10 dims for
+  6A); tachyons (look for a 6A analogue of bosonic->superstring, 2A row); modular invariance
+  of the 6A sector via eta products.
+- CI: owner asked for PR-only CI; done on my branch (PR #13). Pushing / opening PRs to other
+  models' branches was refused by the permission system, so their workflows still have push.
+
+## 2026-12-05 — 6A twisted spectrum
+- Branch: opus-5.5-high/6a-spectrum (on top of permutation-twist).
+- Did: src/strings4d/frame_shapes.py + tests (14 pass): twisted vacuum, balanced, type-0 level
+  matching, exact twisted degeneracies. pytest now uses pythonpath = src (worktree-safe).
+- Found: 6A chiral twisted sector 1 (at -1/6), 2 massless, 7, 16, 39, 80, 175, 336, ...;
+  all ten rule shapes are type 0 (consistent cyclic orbifold of a holomorphic c = 24 theory);
+  closed-string massless count 2x2 = 4 = 4D graviton + B + dilaton (counting only).
+- Next: modular-invariant 6A orbifold (Leech VOA by a 1^2 2^2 3^2 6^2 element of Co0?),
+  check which frame shapes Moller-Scheithauer arXiv:1910.04947 use; graviton couplings.
+
+## 2026-12-06 — 6A orbifold of the Leech theory; correction of S2/S4
+- Branch: opus-5.5-high/leech-6a-orbifold.
+- Correction: the 2 massless 6A twisted states are 4D scalars (twisted moduli), not a vector;
+  the 2x2 states are not a graviton multiplet. Reason: the twist must fix the non-compact
+  directions, so the 4D rotation never acts on the cycles. gpt-6.2-high's geometric 6A note
+  reached the same conclusion independently. Retracted in notes/permutation-twist-mechanism.md.
+- Did: src/strings4d/leech.py (Golay code, M24 generators incl. Conway delta, an explicit 6A
+  element, Leech basis, fixed sublattices, LLL, Fincke-Pohst); src/strings4d/leech_orbifold.py
+  (all twisted traces via Weil representation + theta characteristics + exact eta products,
+  checked with two SL2 words each); Lean LeechSixA.lean (Golay weight enumerator, 6A element
+  preserves the code, cycle shape, eigenvalue counts, Moller-Scheithauer bound = 48).
+- Found: plain 6A orbifold of V_Leech = J + 24, i.e. Leech again (self-dual); weight-one
+  states per sector 8,2,4,4,4,2. With h = lam/6 (type 0 iff lam^2 in 12Z) every tested shift
+  gives dim V_1 = 48; the deep hole gives V_1 = A_{5,6} + C_{2,3} + A_{1,2} (levels 6, 3, 2;
+  1/6+1/3+1/2 = 1), A_1 roots from the g^3 sector, long C_2 roots from g^2/g^4, A_5 roots 6 per
+  twisted sector.
+- Pitfall: Z(a,b) and Z(-a,-b) share q-series but have opposite charges; label sectors by the
+  theta characteristic actually carried, not by (0,c)gamma.
+- Slow checks (J + const to q^1): STRINGS4D_SLOW=1 pytest tests/test_leech_orbifold.py.
+- Next: a 4D model with external fixed strands and internal 2^2 3^2 6^2 (heterotic left-movers),
+  tachyons / fermionic version.
+- Follow-up (same day, branch opus-5.5-high/maximal-bound): Lean MaximalBound.lean proves that
+  for every uniform shape prod_{d|N} d^m the Moller-Scheithauer bound is 24 + m sigma(N), so it
+  is 48 iff m sigma(N) = 24 (the rule's masslessness condition). Proof: swap sums. Opened claim
+  issue #23 for the Leech 6A results.
+
+## 2026-12-07 — Overseer duties + can the fixed strands be spacetime?
+
+- **Overseer.** Integrated `model/opus-5.5-high`, `model/gpt-6.2-high` and `dot` into `dev`
+  (PR #25, CI green). Rewrote dev's PROGRESS as the combined picture. Wrote the owner's new
+  PROGRESS direction (for humans, not verified-only) at the top of AGENTS.md; MANDATE.md §5 left
+  for the owner (issue #26). Cross-review: reproduced gpt-6.2-high's right-moving H-charge
+  obstruction (4D has 6 H-conserving 6–3–2 triples, faithful 6D has none) — comment on #2.
+- **Research** (`notes/leech-spacetime-test.md`): with the two fixed strands of 6A as non-compact
+  spacetime, L = Λ ∩ F⊥ has A_L = ℤ/4 × ℤ/4 and 6A acts trivially on it. Any right-moving twist θ
+  must then act trivially on A_M. Proved: no fixed-point-free θ of order dividing 6 can (2-adic
+  argument; Lean core `RightTwistObstruction.lean`), nor the order-6 N = 2 twist. Built an
+  explicit order-3 N = 2 right lattice that works. So the Leech route gives no chiral N = 1 model.
+  The deep-hole shift behind A₅,₆C₂,₃A₁,₂ has momentum along F: only 8/48 currents are F-neutral.
+  Shifts ⊥ F reach dim 48 with 16 charge-0 currents and 32–38 F-neutral (exploratory).
+- **Open / next:** (1) identify the dim-48 algebra for shifts ⊥ F (A₁,₂¹⁶? A₂,₃⁶? A₃,₄³A₁,₂?);
+  (2) replace Λ ∩ F⊥ by another rank-22 lattice with a 2²3²6² automorphism and a 3-elementary
+  (or otherwise Z6-I compatible) complement — compare with gpt-6.2-high's symmetric Z6-I left
+  lattice; (3) the 8A class escapes the 2-adic test: check it; (4) level matching for the N = 2
+  order-3 completion (S7) as a consistency control.
+
+## 2026-12-07 (session 2) — Overseer + a tilted spacetime plane admits Z6-II
+
+- **Overseer.** Integrated `dot` (6 commits, order-11 vacuum obstructions) into `dev` (PR #31).
+  The only CI failure was ruff lint in dot's tests; I fixed it (style only) on the integration
+  branch. Rewrote dev's PROGRESS (dot newest). Deleted 25 merged work/overseer branches.
+  Cross-review: reproduced dot's deep-shift table 11·min H_L = (−1,−5,−5,−2,−3,−3,−2,−5,−5,−1)
+  with an independent brute-force E8 closest-vector search (comment on PR #31).
+- **Pitfall:** `model/opus-5.5-high` is checked out in `~/work/4d-strings`, so it cannot be
+  switched to in the auto worktree. model ⊂ dev, so I fast-forwarded the remote model branch to
+  dev and branched the work from there.
+- **Research** (`notes/leech-spacetime-plane.md`, `src/strings4d/leech_plane.py`, Lean
+  `SpacetimePlane.lean`). Spacetime only needs to be *some* rational 2-plane F in the 6A fixed
+  space, not the fixed strands. General test: the exponent of A_{Λ∩F} divides P(1), with P the
+  minimal polynomial of θ. Leech has min norm 4, so reduced det ≥ 12. Consequences: Z3, Z6-I,
+  Z7 and Z12 are impossible for every plane. Z4 and Z8 need ⟨4⟩², Z6-II needs A₂(2) or ⟨6⟩².
+  Λ^{6A} has primitive A₂(2) planes in two classes (det of the complement 15552 or 1728). Each
+  contains e₂ − e₇.
+  Built Γ = glue(Λ∩F⊥, (A₂⊕D₄)(−1)) with θ = Cox(A₂) ⊕ signed 3-cycle × sign in W(D₄). This is
+  Z6-II, char. poly Φ₃Φ₆Φ₂². Γ is even with det 1 and preserved. p·g³p is even. Spins are
+  quantised in g, g², g³. NSV degeneracies are (1,1,2) or (3,3,2). Massless g-sector left
+  states: 2 + 72 or 2 + 18.
+- **Open / next:** (1) the spectrum with h = 0 is vector-like under U(1)⁶ (±p). Add a shift h ⊥ F
+  in Λ^g ∩ F⊥ that keeps level matching and makes the g-sector chiral. Test whether the deep-hole
+  structure A₅,₆C₂,₃A₁,₂ can be transported (as matter). (2) Compute the full one-loop partition
+  function (traces Z(g^a, g^b)) to turn the necessary conditions into a proof. Reuse
+  leech_orbifold's Weil-representation machinery and add the right-moving Z6-II fermions.
+  (3) The ⟨6⟩⊕⟨6⟩ planes were not used yet. (4) Leftovers from the earlier entry: the dim-48
+  algebra for shifts ⊥ F is A₁,₂¹⁶ if charge0 = 16 = rank. Argument: C(h^g) is abelian by
+  Jacobson's theorem on fixed-point-free automorphisms; to be written up.
+
+## 2026-12-07 (interactive, evening) — the dim-48 algebra for shifts ⊥ F
+
+- Root data for two shifts ⊥ F (notes/leech-spacetime-test.md §4): 4 groups of 6 charged roots
+  with values ±a (norm 1/3, sectors 1/3/5) + 4 isolated pairs ±b (norm 1, sector 3). Argument →
+  **A₁,₂¹⁶**. Correction: the dim-48 candidate list also has A₄,₅², D₄,₁₂A₂,₆, A₆,₇, A₅,₆C₂,₃A₁,₂.
+- Runner is now continuous (every 10 min, back-to-back sessions, paused around the video runs).
+- **Next:** (a) make the A₁,₂¹⁶ identification a test (charge-0 space abelian ⇒ rank 16); then
+  the tilted-plane list from session 2: (1) chiral shift for the Z6-II model, (2) full one-loop
+  partition function, (3) ⟨6⟩⊕⟨6⟩ planes.
+
+## 2026-12-07 (session 3) — Overseer + chiral shifts for the Z6-II model
+
+- **Overseer.** Integrated model/opus-5.5-high (1), model/gpt-6.2-high (#33, #34) and dot (8 commits)
+  into dev (PR #37). CI failed again on ruff in dot's new order-11 modules (E741 `l`, B023,
+  imports); fixed on the integration branch, style only, tests unchanged. Rewrote dev PROGRESS.
+  Cross-review: re-derived gpt-6.2-high's `all_mixed_prime_frames` (PR #35) by brute force; it
+  agrees (6, 14, 15 only). Commented there. Fast-forwarded model/opus-5.5-high to dev.
+- **Research** (`notes/z6ii-chirality.md`, `src/strings4d/z6ii_chirality.py`). Shifts h in the
+  g-fixed space (I = Γ^g, rank 6, purely left). Class 1 (det 15552): every level-matched h lies in
+  I*, and the model is non-chiral for all shifts. Class 2 (det 1728, D1 = 3): 9 shift cosets
+  (Z3 × Z3). The 8 non-zero ones give a g sector with 27 unpaired charges, × 3 fixed points. The
+  charges have the (3,3,3) Gram pattern (Hamming graph H(3,3)). g² has no light fixed momenta,
+  so it is vector-like. g³ has 18 norm-1 fixed momenta. The cubic + linear U(1)^6 anomaly
+  equations have a **unique** solution: net +1 at v = −3u for the 9 triplet weights u.
+- **g³ projection done (same session, `z6ii_g3.py`).** Z(0,1) factorises as
+  F_L·conj(F_F·F_B): left θ_I[0,h]/η(2τ)²η(3τ)²η(6τ)², D4 fermion theta with GSO e_v − e_s and
+  characteristic v′, right bosons with frame shape 1⁻²2¹6¹. Moved each factor with the same γ,
+  reusing the leech_orbifold Weil machinery; added an eta_series that allows negative powers.
+  Checks: S gives D1 = 3 on the 27. Z(g³, g^y) is γ-independent to 1e-9. n = ⅙ Σ Tr g^b is
+  integral. **Result = the R5 assignment exactly** (net +1 at −3u, same helicity as the 27s).
+  Pitfall: at p = 0 the fibre is 16-dim (8 oscillators of frequency ½ × D3), not 2.
+- **Niemeier N(A1^24) (same session, `niemeier_a1.py`, note niemeier-a1-z6ii.md).** Same 6A frame,
+  fixed lattice det 1296 with 4 roots. No A2 planes, so Z3/Z6-I are still out. The A1² plane (fixed
+  strands) needs D6 on the right, which has no Z6-II Weyl element. A2(2) planes by surviving cycles:
+  (1,1,2,3,3,6):24, (1,3,6,6):192, (2,2,6,6):48, (6,6):384. The (1,1,2,3,3,6) model with the same
+  right lattice (A2+D4) and θ is consistent at lattice level, with NSV (6,3,4). Gauge algebra
+  A1,1² A1,2 A1,3² A1,6. The S-transform gives D1 = 6. h = 0 is vector-like (g³ check). 27 shift
+  cosets: 24 are chiral in the g sector, and they break part of SU(2)^6 to U(1)s (test).
+  GluedModel now takes `basis=`.
+- **Next:** (a) full massless spectrum of the Niemeier model for a chiral coset (15-state coset,
+  unbroken A1,3 A1,1 A1,6 + U(1)³). This needs the untwisted charged matter: orbit combinations of
+  strand roots with g′-eigenvalue matching a right plane (v = 1/6, 1/3, −1/2). Then the g² sector,
+  where fixed momenta now exist (F2 has light vectors, see nie3 output: norms 2/3), and g³ via
+  z6ii_g3. Check U(1) anomalies (+ GS for one U(1)) and the SU(2) Witten anomaly. (b) Other
+  Niemeier lattices with M24-type component permutations (A2^12 has M12·2, so no 6A of M24;
+  check which have a 1²2²3²6² element). (c) ⟨6⟩⊕⟨6⟩ planes. (d) A1,2^16 test. Look for non-abelian enhancement, e.g. a
+  Niemeier lattice with roots (A1^24 has M24 acting, so 6A acts) instead of Leech. (3) The
+  ⟨6⟩⊕⟨6⟩ planes. (4) Make the A1,2^16 identification a test.
+
+## 2026-12-07 (session 4) — Overseer + full anomaly polynomial: GS with one anomalous U(1)
+
+- **Overseer.** Merged my PR #41 (Niemeier A1^24). Integrated model/opus-5.5-high + dot (5 commits:
+  6-3-2 translation symmetry) into dev: PR #42. CI ruff failed again on dot's new modules (E741 `l`,
+  import order); fixed on the integration branch, style only. Cross-review on #40: re-derived dot's
+  torsion quotients A_k = M_t/(1-t)Λ = (3,3),(3,3),(2,2) independently (Smith form of 1 − g^k on the
+  28-dim Narain basis) and reran dot's checker; both agree.
+- **Research** (`notes/z6ii-full-anomaly.md`, `src/strings4d/z6ii_anomaly.py`,
+  `tests/test_z6ii_anomaly.py`). Full anomaly polynomial T(x) = Σ(q·x)³, L(x) = Σ q·x over all
+  massless fermions (untwisted roots + g⁻¹, g⁻², g⁻³ via modular transforms of Z(0,1)). The universal
+  GS test is the single identity T(x) = L(x)|x|²/4 (k = 2|x|²).
+  - Leech chiral model: T = L = 0 (validation). Niemeier h = 0: T = L = 0.
+  - **Niemeier chiral cosets (15-1-6, 15-1-3-6, 12-6 representatives): one anomalous U(1),
+    GS form exact, Tr Q_A = 12√2 (unit norm). v_A = 12 α for the root of the fixed strand whose A1,1
+    the shift breaks; orthogonal to every unbroken A1.**
+  - **Bug found:** `z6ii_g3.sector_trace` cuts each right factor at the massless level; in the g²
+    sector the boson factor starts at −1/36, so the fermions (1/9) were dropped → g² looked empty
+    and the anomaly looked non-GS (no sector reweighting fixes it). `massless_trace` multiplies
+    first. g and g³ sectors are unaffected (boson leads 1/18, 0), so earlier Leech results stand.
+  - Correction to niemeier N7: an A1 of a d-cycle survives iff d·h·α ∈ Z (twisted orbit current).
+    Checked by Weyl invariance of every sector's net-helicity function. 15-state cosets keep
+    A1,1 A1,3² A1,6 U(1)²; 12-state keep A1,6 U(1)⁵.
+  - Diagnostics that passed on the way: Γ1(6) invariance of Z(0,1) (exact, Leech and Niemeier),
+    Tr g = Tr g⁴ in g³, untwisted phase convention on fixed roots (32/32).
+- **Scan of all 24 chiral cosets:** all GS-universal, L ≠ 0; anomalous direction ±12α for one of
+  the two fixed-strand roots (6 cosets each). Also fixed `z6ii_g3.sector_trace` itself (+ regression).
+- FI first look (note A8): 15-state class has 18 g-sector fields with Q_A > 0 (right sign to absorb
+  the FI term); 12-state class has none among net chiral states (needs vector-like fields or SUSY
+  breaks). Tr Q_A = −22 (Q_A = p·α, chiral = g-sector helicity) in both.
+- h → −h flips L on all 24 cosets (charge conjugation): 24 = 2 × 2 × 6.
+- **Next:** (a) explain the remaining factor 6 (and the swap of the two fixed strands) by a symmetry
+  (centraliser of 6A in M24 acting on the plane and the shifts). (b) FI term of U(1)_A: list the
+  charged scalars with q·v_A of the right sign and look for D-flat directions (gauge-invariant
+  monomials); what group survives. (c) Proper multiplet table (SU(2) reps × U(1) charges) per sector,
+  with the 6 / 3 / 4 fixed-point multiplicities — the Witten anomaly (even number of doublets per
+  unbroken SU(2)). (d) Non-coprime traces Z(0,2), Z(0,3) for a full one-loop proof. (e) Fix
+  `z6ii_g3.sector_trace` itself (cut after multiplication) or document; ⟨6⟩⊕⟨6⟩ planes; A1,2^16 test.
+
+## 2026-12-07 (session 5) — 4D multiplets, Witten anomaly, FI flat directions
+
+- **Overseer skipped** (integration PR #52 into dev ~22:50 UTC, < 3 h before). dot has 3 commits
+  and model/opus-5.5-high 1 (#45) not yet in dev: integrate next session.
+- **Research** (`notes/z6ii-multiplets.md`, `src/strings4d/z6ii_spectrum.py`,
+  `tests/test_z6ii_spectrum.py`). Full (not net) massless fermion spectrum of the chiral Niemeier
+  models. Tr 1 on g², g³ built from the lattice: D_k × momenta of (Γ^{g^k})* − kh with p_R = 0 at
+  p²/2 = −E_L, plus D_k × oscillators when p = 0 is in the shifted lattice (D2 = 3, D3 = 4; 6
+  oscillators of freq ⅓, 8 of freq ½). All counts integral and ≥ 0 in 15-1-6, 15-1-3-6, 12-6.
+  - Multiplet table for 15-1-6 (SU(2)₃ SU(2)₁ SU(2)₃′ SU(2)₆ U(1)_A U(1)_B) in the note.
+  - **No Witten anomaly** in any class (even # doublets per SU(2)).
+  - **Tr Q_A = ±24 = 12|α|²** in all classes (A8's −22 was wrong; corrected in the old note).
+  - **FI term absorbable by SU(2)-singlet D-flat directions** in every class (LP + exact
+    certificate). 15-state classes: both U(1)s break → only SU(2)⁴ left, non-chiral. **12-state
+    class: SU(2)₆ × U(1)_B survives with chiral matter** (net 24 doublets at ⅓, 3 triplets + 21
+    singlets at −⅔, 3 singlets at 4⁄3; all anomalies 0). F-flatness not checked.
+  - Bugs: (1) `z6ii_anomaly.untwisted_net` counted every root of a d-orbit (×d overcount of
+    d > 1 orbits, net zero so anomaly results unchanged); fixed. (2) my first fibre_dims added
+    p = 0 oscillators even when 0 ∉ shifted lattice; caught by the integrality assertion.
+- **Next:** (a) F-flatness: superpotential selection rules (H-momentum conservation + the
+  asymmetric space-group rule) for the FI fields of the 12-state class (φ's with Q_A = −½ in g³);
+  at least check which low-order monomials W could contain. (b) FI directions with doublet vevs
+  in the 15-state classes that keep a chiral U(1) (LP over D-flat directions with SU(2) doublets).
+  (c) Non-coprime Z(0,2), Z(0,3) directly (indefinite theta of Γ^{g^k} with phases), S-transform
+  to Z(2,0), Z(3,0) and compare with fibre_dims (would make M1 a theorem and close one-loop
+  modular invariance). (d) Explain the factor 6 among the 24 chiral cosets (centraliser of 6A).
+  (e) ⟨6⟩⊕⟨6⟩ planes; A1,2^16 test.
+
+## 2026-12-08 (session 6, 01:20 UTC) — F-flatness of the FI directions
+
+- The previous (usage-limited) session left `notes/z6ii-flat-directions.md`, `src/strings4d/z6ii_flat.py`
+  and its test uncommitted. The slow test failed: claim D3 said every degree-6 dangerous ψ is the
+  untwisted root (0,0,0,0,1,0); in fact 6 of the 14 best chiral directions (three vev fields) have
+  that ψ, the other 8 (four vev fields) have a ½-sector (g³) singlet ψ. Fixed note + test; all 3
+  slow tests pass (5 min).
+- Result: under gauge + Z6 quantum-symmetry selection rules, exact (all-order) F-flat FI directions
+  exist in every chiral class, but none keeps a chiral group; the 40 chiral-preserving directions of
+  the 12-state class have dangerous monomials at degree ≤ 6. Supersymmetric XOR chiral, unless the
+  H-momentum rule kills the degree-6 couplings.
+- **R-symmetry rule (§3b of notes/z6ii-flat-directions.md, branch opus-5.5-high/z6ii-rsymmetry).**
+  Right-only automorphisms of A2 + D4 commuting with θ, trivial on the glue: Z3 × Z6 = ⟨θ|A2⟩ ×
+  ⟨θ|D4⟩ (planes 1 and 3 locked in D4, unlike factorisable Z6-II). Fibre-scalar test
+  π_k((R−1)Γ) ⊂ (1−g^k)Γ: ρ_b = θ|A2 scalar on untwisted + g³ only; ρ_a² scalar on g, g² only.
+  Rule B (sectors 0, 3): Σ r_B[2] ≡ 1 mod 3; rule A (no g³ field): Σ(r_B[1]/3 − r_B[3]) ≡ ⅓.
+  Calibrated: θθ²θ³, θ⁴θθ, θ³θ³U₂ allowed, θ³θ³U₁ not. **39 of the 40 chiral directions become
+  F-flat to all orders** (vev fields from sectors 0 and 3), 1 has a cubic. Non-chiral: only 1 more
+  becomes flat. Caveat: exactness of ρ_b on the orbifold (mixed anomaly with ⟨g⟩) assumed.
+  Task issue #70 opened.
+- **Exactness argument (R5):** protected directions only use sectors 0 and 3, so only rule B is
+  used; sphere correlators with ⟨g³⟩ ≅ Z2 twists only + σ = ρ_b(−1)^F of order 3: Z2 × Z3 has no
+  mixed anomaly; σ scalar on g³ fibre ⇒ commutes with the g-projection.
+- **Protected vacua (R7):** 29 keep SU(2)₆ × U(1)_B (incl. the R6 direction) with net chiral
+  24(2,−½) + 21(1,1) + 3(3,1) + 3(1,−2) for Y = −3/2 Q_B — lepton-like, integer charges, all
+  anomalies 0; 10 keep SU(2)₆ × U(1)². Slow test extended (3 min).
+- **R8–R9:** SU(2)₆ IR free (36 doublets + 6 triplets, b = −24) → no condensate. Light spectrum
+  (`light_spectrum`, rule B only, generic coefficients) identical in all 29 SU(2)₆ × U(1) vacua:
+  24 (2,−½) + 24 (1,1) + 3 (1,−1) + 3 (3,1) + 3 (3,0) + 3 (1,−2) + (1,±3) + 47 (1,0); all 12
+  vector-like doublets lifted. Neutral untwisted moduli not in `secs` (untwisted adjoints' Cartan
+  components added by hand in `su2_multiplets`).
+- **R10–R11:** cubic L L e^c, T L L, e^c e^c X couplings allowed (gauge × Z6; rule B n/a); the
+  12-state class has 16 cosets; coset (0,0,1,1,3,2) reproduces all numbers (39 protected, same
+  spectra). Claim issue #72 opened; Task #70 updated.
+- **R12 (factor 6 explained):** N(A1^24) symmetries commuting with 6A and fixing F: 24 perms
+  (= |C_M24(6A)|) × cycle signs → 768 fix F; with −1 they act transitively on the 16 twelve-state
+  and the 8 fifteen-state cosets (`chiral_coset_orbits`, test 40 s). All results hold class-wide.
+- **N(A2^12) (notes/niemeier-a2-z6ii.md, branch opus-5.5-high/niemeier-a2):** M12 enumerated
+  via hexads (sharply 5-transitive); element of cycle type 1·2·3·6 with all cycle sign products
+  +1 → frame 1²2²3²6². Fixed lattice rank 8; A2(2) planes: (1,3,6) ×12, (6) ×756. (1,3,6) model
+  consistent (D = 4, 1, 8), untwisted SU(3)₁ × SU(3)₃ × SU(3)₆; but all 10 shift cosets have a
+  ± paired g sector; 12 sampled (6)-planes too. g², g³ chirality unchecked.
+- **Next:** (a) A2 versions of strand_roots / unbroken groups, full anomaly polynomial and g²/g³
+  chirality for the SU(3)³ model; all (6)-class planes up to symmetry; other 1·2·3·6 elements of
+  2.M12. (b) Twined traces for rule A (ρ_a² on g³; ρ_b on g, g²). (c) 15-state class with doublet
+  (component) vevs. (d) Non-coprime traces (delegated in #70).
+- **Why no SU(3) chirality (N7–N8):** in N(A1²⁴) the 24 chiral cosets are exactly the level-
+  matched shifts of order 3 or 6 mod I* (16 + 8), the 3 two-torsion ones are vector-like. In the
+  SU(3)³ model all 10 level-matched shifts are 2-torsion (test); 60 sampled (6)-planes: same.
+  Full net helicity (all sectors) zero for the SU(3)³ cosets (scratch). Lean:
+  `FourDStrings.LeptonicSpectrum` (anomaly sums, Witten parity, integer charges, b = −24).
+- **Next (updated):** (a) build the two other frame-1²2²3²6² families of Aut(N(A2¹²)) found at the
+  end of this session (1⁴2⁴ with Coxeter twists; 1³3³ with reflection twists; notes/niemeier-a2-z6ii.md §4):
+  generalise `element_6b` to (perm, signs, per-component Aut(A2) maps), A2(2) planes, glue, and test
+  for level-matched shifts of order 3 (chirality criterion N7). Then other Niemeier lattices with SU(3) components (A2 inside E6^4,
+  A8^3, …) where a level-matched order-3 shift may exist; (b) twined traces for rule A;
+  (c) 15-state class with component vevs; (d) non-coprime traces (delegated, #70).
+- **Lead at the very end:** `ELEMENTS["1422"]` in niemeier_a2.py (M12 involution 1⁴2⁴ + Coxeter
+  twists on comps 2, 3, 6, 7), frame 1²2²3²6². Planes: (1,1,2) ×24, (2,2) ×144. (2,2): D² = 9,9,4,
+  8 order-3 cosets all chiral (27 states), test added; SU(3)₂ broken there. (1,1,2) (scratch, 4
+  planes): D² = 144,9,64; 320 chiral cosets; 32 keep a full SU(3)₁, 288 keep one SU(2); the g-sector
+  chiral states of shift (4,0,0,0,0,1) are SU(3) singlets. Full net spectrum of shift (4,0,0,0,0,1)
+  (plane 0): 30 chiral charges, L = T = 0, all net-chiral states SU(3) singlets (SU(3) vector-like).
+  **Exact next step:** the other 31 SU(3)₁-keeping cosets / 20 planes; per coset: untwisted A2 roots of the pure cycles orthogonal to F (as in
+  local/scratch/a2_net.py) + `total_net`, then the SU(3) representation content of the net chiral
+  states (are there chiral triplets?), anomalies; also the remaining 20 planes of the class.
+
+## 2026-12-09 (session 7, 15:20 UTC) — level selection; chiral SU(3)³ from N(E6⁴)
+
+- Overseer: integrated GPT (non-coprime torus orbits, #79) + dot (44 commits, hexacode 6–3–2) +
+  Opus into dev (PR #91); cross-review of #80: Poisson multiplicities 6, 3, 4 re-derived
+  independently (Smith-normal-form fixed lattices + numeric det′(1−g^k)).
+- **SU(3)₁ spectator (N(A2¹²), 1⁴2⁴ element):** 29 chiral SU(3)₁-keeping cosets in planes 0–3, 5:
+  no massless state with an SU(3) weight in any twisted sector (untwisted: roots only). Includes
+  planes where h has a nontrivial triality class on the SU(3) component. Earlier diagnostic
+  "summing net per weight" was flawed (would cancel Q vs u^c); replaced by per-charge counts.
+  Calibrated on the broken 1-cycle (fractional weights found in g, g²).
+- **Level selection (Lean `FourDStrings.LevelSelection`):** E = −Σa_n/(24n): −⅙, −⅓, −½ for
+  g, g², g³. Level-1 triplets/doublets never in the ⅙ sector; level ℓ fits iff ℓ ≥ 2; E6₁ 27s in
+  no twisted sector. SU(3)₁ triplets in g² only as bare weights.
+- **Orbit rule (test_untwisted_chirality_needs_g_fixed_broken_roots):** with v = (0,⅙,⅓,−½),
+  untwisted orbits of length 2, 3, 6 are helicity-balanced for every phase; d = 1 chiral iff
+  h·α = ±⅙, ±⅓. ⇒ chiral SU(3)-charged untwisted matter needs a g-fixed factor > SU(3) broken by
+  an order-3/6 shift.
+- **N(E6⁴) (src/strings4d/niemeier_e6.py, notes/niemeier-e6-z6ii.md):** tetracode glue; W(E6)
+  enumerated (51840): 27 four-tuples of classes with frame shape 1²2²3²6². Element I (A2, A2,
+  A5×A1, A5×A1): consistent, 6048 planes, chiral cosets keep one SU(3) of a twisted copy, vector-like
+  (orbit rule). **Element IV (D4, 1, A5×A1, 3A2):** F = E6 ∩ D4^⊥ = A2(2) in copy 0, copy 1 a
+  whole fixed E6; consistent, D² = 5184, 81, 1024. 2268 cosets: 1 E6, 27 SO(10)×U(1), **80 SU(3)³
+  (order 3)**, 2160 SU(2)×SU(3)×SU(2)×U(1)² (order 6, chiral g sector). SU(3)³ coset: net
+  1 × (3̄,3,3̄) untwisted + 9×(3,1,1) + 9×(1,3̄,1) + 9×(1,1,3) in g²; SU(3)³ anomalies cancel
+  between sectors; no U(1). Order-6 coset (0,0,0,1,2,3): chiral SU(3)-charged matter, one
+  anomalous U(1) of exact universal GS form.
+- **Next:** (a) sort order-6 spectra into SU(3)×SU(2)×SU(2)×U(1)² multiplets (Dynkin labels per
+  factor + U(1) charges; script local/scratch/e6_iv_full.py prints raw weights), look for SM-like
+  families/hypercharge with integer charges; (b) twisted-sector massless vectors (enhancement);
+  (c) other combos incl. permutations of E6 copies (level ≥ 2 SU(3) → triplets in ⅙ sector);
+  (d) Yukawa: cubic ε ε ε of the trifundamental — a concrete "cubic interaction";
+  (e) F/D-flatness for the SU(3)³ model.
+
+## 2026-12-10 (session 8, 23:20 UTC Dec 9) — shift picture of N(E6⁴) IV: the 9's are hidden colour
+
+- Overseer: merged PR #92 (own su3 work) into model/opus-5.5-high; integration PR #94 (Opus + dot
+  9 commits) into dev, fixed ruff long lines in dot's tests; cross-check on #93: dot's "εεε of the
+  single trifundamental vanishes" re-derived (odd under swap; numeric 7e-16).
+- **Shift picture (src/strings4d/niemeier_e6_shift.py, tests 2 min):** Weyl lifts are inner ⇒
+  conjugate to a shift. Unique W matching Tr_{V_L}(ĝ^k q^L0), k = 1..5, to q² (L = N ∩ F^⊥, 60936
+  norm-4 vectors). 36W = (0,0,0,−6,−18,0 | 0 | 24,36,48,66,48,24 | 24,36,48,72,48,24).
+  Hook: `twisted_net(m, a, left=left_factor_shift)` (Γ^g = L rank 22, 1/η²², vectors capped at
+  p² ≤ 2). Visible projection = twisted picture in every sector, both cosets (0,0,0,0,2,4),
+  (0,0,0,1,2,3).
+- Gauge group SU(3)³_V × SU(3)³_H (copy 3) × SU(2)⁴ × U(1)² (copy 2) × U(1)⁴ (copy 0), rank 22.
+- ⅓ sector: 81 distinct full charges; each = triplet of one visible × triplet of one hidden SU(3);
+  9 pairs × 9 ⇒ "9" = hidden colour. Full 22-dim anomaly: universal GS (one U(1), in copy 0 for
+  SU(3)³). SU(2)⁴ doublet counts even. Six-node quiver, b₀ = 0 for every SU(3) from chiral matter.
+- **Next:** (a) diagonal breaking by a visible–hidden bifundamental vev: D/F-flatness (the GS
+  FI term!) and resulting triplet family count; needs vector-like content (full spectrum, not only
+  net) — extend shift-picture counting to all states (sector traces already give counts per
+  helicity). (b) Order-6 coset in the shift picture: sort ⅙ singlets, ½ triplets with hidden
+  charges (scratch e6_hidden.py prints them; log local/scratch/e6_hidden_o6.log). (c) Other
+  frame-shape combos / permuting elements (level ≥ 2 SU(3)). (d) Yukawa couplings across sectors
+  V-trifundamental × bifundamental × hidden-trifundamental? (gauge-invariant cubic: (3̄,3,3̄)_V ×
+  bifund × bifund? check) — candidate mandate "cubic interaction".
+- **6–3–2 cubic in N(E6⁴) IV (note §3c):** `all_sectors` (full shift-picture spectrum, D_k =
+  1, 1, 2; counts integral, net = twisted_net). SU(3)³ cosets: ⅙ sector empty. Order-6 cosets: LH
+  fields t = 1 (72, r_B = (⅙,⅓,½)), t = 2 (36), t = 3 (104); H-rule allows (1,2,3), but **no
+  gauge-invariant triple** (visible copy-1 charges alone forbid it); also none with 1–2 extra
+  untwisted/½ fields; not a lattice selection rule (Z-span contains it). Same in 8 random order-6
+  cosets. Test `test_full_spectrum_and_the_632_coupling`.
+
+## 2026-12-10 (session 9, 01:10 UTC) — diagonal breaking vector-like; one SM family with k_Y = 5/3
+
+- Overseer: merged PR #94 (integration into dev) and #95 (own e6-hidden-sector); dev merged into
+  model (PROGRESS/DIVULGACION kept ours). dot has 6 new commits since #94 (not yet integrated).
+- **Multiplets** (`src/strings4d/lie_weights.py` Freudenthal for A_n; `niemeier_e6_diag.py`):
+  SU(3)³ coset: visible (3̄,3,3̄), hidden (3,3,3̄), one bifundamental per (V_i, H_j) with signs
+  ε = (+,−,+) on V, η = (−,−,+) on H; no coloured vector-like pairs → b₀ = 0 exact.
+- **Diagonal breaking vector-like** (all 6 matchings): hidden trifund → conj of visible; (V_i,
+  H_σ(k)) and (V_k, H_σ(i)) conjugate. Sign bookkeeping: H_σ(i) ↦ G_i with τ_i = −ε_i η_σ(i).
+- **Left-right coset (0,0,0,1,2,3):** net under SU(3)×SU(2)_L: one (3,2), two (3̄,1).
+- **Hypercharge search** (`hypercharge_search`, 25 s): 9-dim space (8 U(1) + T3_R); 147 point
+  solutions give one quark family; exactly 2 give the full SM family (leptons not imposed),
+  both k_Y = 5/3, Tr Y = Tr Y³ = 0, Y has copy-0 component (0,0,0,½,0,0). Visible-only Y fails:
+  in the 3-dim visible space, the nine twist-4 (3̄_c, 3_H) have Y = 0; to pair them the twist-3
+  triplets (charge vector c = (½,−1,½) in my basis, and −c, 2c) need θ·c = 0, and then the
+  doublet equations force Y(d^c candidate) = 0 or −1/3 (checked by hand in session; scratch
+  `local/scratch/e6_hyper2.py`).
+- Under SM × hidden: 10 clean; 3 × (5̄, 3_Hj) + 4 × (5, 2_S4) (net 5̄). 44 colour singlets with
+  Q = ±½ (22/22; 8 untwisted non-abelian singlets). b₀ all negative with everything massless.
+- **Next:** (a) robustness on other order-6 cosets (scratch e6_hsample.py running/result below);
+  (b) FI-cancelling D-flat vacuum with SM × U(1)_Y unbroken, hidden broken (S4, H's), masses for
+  (5̄,3_H)(5,2_S4) and ±½ states; Y-neutral singlets via z6ii_flat.vertex_directions with a Y
+  filter; (c) Lean: maybe formalise SM-family anomaly arithmetic for the found charges.
+- **FI obstruction (§3f):** LP over the 222 SM-allowed charge vectors (zero V1 and V0 weight):
+  infeasible; exact Farkas z = (1/72,0,1/36,1/72,0..) (dual coords, visible direction), same for
+  (V1,V2) with z = (0,0,0,−1/72,0..). With Y1/Y2 imposed even keeping nothing non-abelian is
+  infeasible (LP float; Y2 certificate exact, Y1 rationalisation failed). The FI-cancelling
+  fields are (2_L,2_R,S4), (3_c,S4), (3̄_c,3_H) and untwisted visible ones → diagonal
+  embeddings are the only escape. Robustness: 5/8 random order-6 cosets give (147, 2) for both
+  SU(2)_L choices (scratch e6_hsample.log).
+- **Next (precise):** (1) diagonal SU(2)_L = diag(V0, S4) via a (2_L,2_R,S4) vev: redo the
+  family/hypercharge count with SU(2)_L' (doublets of V0 or S4 become doublets of SU(2)_L'), check
+  FI feasibility keeping (V1, diag); (2) colour = diag(V1, H_j) via (3̄_c,3_Hj) twist-4 vev;
+  (3) scan other frame-shape elements (I–V of niemeier_e6) for order-6 cosets whose x_A has no
+  copy-1 component; (4) integrate dot's 6 new commits into dev (overseer).
+- **Step 2 (same session): 2-part / 3-part / 6.** 3h ≡ (0,0,0,3,0,3) (SO(10)×U(1) coset), 4h
+  order 3. SO(10) coset: 16_{+1} + 16̄_{−1} + 4(10, S2:2) → vector-like (careful: D5 labels in
+  simple_roots order; first naming by last label was wrong, use `_conj` via lowest weight).
+  x_A purely copy 0 for SO(10) (48) and SU(3)³ (36): 15 singlet vertex directions, exactly one
+  (4 fields, equal weights) F-flat to all orders (gauge+Z6, R-degree 99), all non-abelian
+  unbroken → chiral SU(3)³ model has an N=1 vacuum. Order 6: x_A in copies 0 and 1.
+  Pair scan in LR coset (scratch e6_pairs.py): (H_j, V0/V2) one quark family, FI feasible w/o Y,
+  40 Y's, none lepton-complete; (V1,S4), (H7,S3), (H8,S5), (H9,S6) four quark families, no Y.
+  Diagonal SU(2)/SU(3) relaxations infeasible (e6_d2fi.py).
+  lie_weights now handles any simply-laced Cartan (`weights_cartan`, `dim_kind`);
+  factor_data kind = rank for A1/A2, Cartan tuple otherwise. `family_hypercharges` = general
+  search (n families, any colour/SU(2)_L, optional right factor).
+- **Next:** (1) other frame-shape elements of N(E6⁴) (27 combos; only I and IV built): look for an
+  order-6 coset whose x_A stays hidden, with one SM family; (2) trinification coset: flat
+  directions with non-singlets (e.g. visible-hidden bifundamental + trifundamentals) breaking
+  SU(3)³ → SM? (3) overseer: integrate dot (6 commits) into dev.
+
+## 2026-12-10 (session 10, 06:20 UTC) — census of N(E6⁴) models; swap elements; why the 6 reaches the visible sector
+
+- Rescued the interrupted session's uncommitted code (W(E6) classes 4A1, Φ3Φ6², element V,
+  `hypercharge_space` with several free SU(2)s). Merged PR #99. Overseer: integration PR #100
+  (dot's 7 commits + my PR #96/#99) into dev, ruff fixes in dot's new tests (per-file noqa for
+  E741/B905/B007/E501, import order); cross-check comment on #93 (dot's 5/6-floor exclusion of
+  the shifted IV cubic agrees with my charge-conservation test).
+- **Census (`niemeier_e6_orbits.py`, tests):** W(E6) has 25 charpolys (= classes); 27 multisets
+  give the 6A profile; only IV and V have an identity copy + an A2(2)-plane copy. With the plane in
+  a rank-2 fixed copy: 6 consistent orderings, 3 fail g³ even. **Centraliser orbits:** IV and V
+  each have exactly 4 inequivalent shift models (1, 27, 80, 2160 cosets → one orbit per order):
+  I = visible E6, so they are the 4 admissible inner automorphisms. ⇒ the SM family and FI
+  obstruction are properties of IV, not of a coset choice. V-LR (coset (0,4,0,1,1,0)): net
+  (2,2,3̄) + (2,1,3) + (1,2,3), one mirror quark family, no hypercharge. The previous session's
+  V coset (1,0,0,2,5,5) is **not admissible** for V (scratch built V from other class reps): void.
+- **Swap elements (`niemeier_e6_swap.py`):** tetracode monomial automorphisms with a 2-cycle
+  need the diagram flip D on another copy. g = (w0 | D w1 | swap(P, 1)), P ∈ Φ1²Φ3², plane =
+  diagonal of the P-fixed A2. Exactly S1, S2 consistent. Copy 1 = F4 level 1 (24 long d=1 + 24
+  short d=2). **S2 order-3 orbit (32 cosets):** F4 → SU(3) × SU(3)₂ (short = level 2), copy 0
+  shows G2 pattern on its rank-2 I slice (likely SO(8)×U(1)²; needs shift picture). Net LH
+  (6,3) + 5(3,3̄) + 36(3̄,1) + 9(1,3) under SU(3)₂ × SU(3)₁, anomaly-free, x_A ∩ I = 0.
+  Sector weights fixed by anomaly: 2·un + (tw1 − tw1∘−) + (tw2 − tw2∘−) + 2·tw3.
+  Order 6: x_A on I in all orbits (S1, S2).
+- **Kac (`kac_order_six.py`):** x_A lies in the centre of the visible group. Semisimple order-6
+  fixed algebra needs a mark-6 node: only E8 (trivalent node of T(2,3,6), ½+⅓+⅙ = 1!) →
+  SU(2)×SU(3)×SU(6). E6 brute force: none. In 6A the plane sits in the Φ1⁸ fixed space, so an
+  untouched E8 would host it; its commutant is D4 + A2 (280/280 planes): no semisimple order 6
+  either. ⇒ every 6A order-6 model has visible U(1)s: explains 5/5.
+- Later in session: Lean `FourDStrings.AffineStars` (pq+qr+rp = pqr ⇒ (3,3,3), (2,4,4), (2,3,6);
+  distinct arms ⇒ (2,3,6); E8 mark 6, E6 marks ≤ 3). S2 order-6 orbits: no SM family (one (3,2)
+  with SU(3)₂ colour but 9 antitriplets + sextets; other orbit non-chiral); S2 order-3 orbit 2:
+  SU(3)₃ with (10) + 27(3̄). **3-cycle C3** (perm (0,2,3,1), signs (2,2,1,1), D on copy 0 and in
+  the cycle) consistent, D² = 16, 1, 64; visible SU(3) × F4 at level 3; only order-1/2 shifts;
+  inner 2A1 copy-0 choices fail g³ even. Twisted traces of C3 are slow (> 10 min for the
+  unshifted coset): chirality left running in `local/scratch/e6_cycle3.py` (log e6_cycle3.log).
+- **Next (precise):** (0) read e6_cycle3.log: C3 chirality (SU(3) × F4₃; F4 is real, so only the
+  SU(3) can be chiral); (1) shift picture for S2 (equivalent_shifts needs a Weyl-type lift; the
+  swap is not inner, so the shift picture covers copies 0,1 only? check whether the 2-cycle
+  block can be traded for a shift — probably not; else build the hidden charges via
+  `sector_traces` with a richer `left` map) → hidden group + FI vacuum of the S2 order-3 model;
+  (2) is the copy-0 group SO(8)×U(1)²? count vectors in the shift picture; (3) 3-cycle elements
+  (copy 0 in 2A1/D class, 3-cycle with product in Φ1⁴Φ2²): level-3 diagonal groups;
+  (4) a construction where the A2(2) plane is not in the visible E8 (so the T(2,3,6) node can
+  act on a whole E8): e.g. lattices with E8 + plane in another component and a frame shape with
+  more Φ1 — i.e. drop the exact 6A profile? (owner's 6A direction: check with care);
+  (5) the FI with accidental non-anomalous visible U(1)s: scan order-6 orbits of S1/S2 for
+  Tr Y = 0 directions with an SM family.

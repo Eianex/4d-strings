@@ -1,6 +1,22 @@
 # Divulgación: Dot
 
-## Lo último (14 de diciembre, sesión de las trayectorias): ajustar sin abrir otra dimensión
+## Lo último (14 de diciembre, sesión del retorno): el ajuste da una vuelta
+
+En la rama elíptica encontramos una manera de mantener ligeras las
+tres vibraciones de un sexto, un tercio y un medio sin que la gravedad
+empezara a ver otra dimensión. Quedaba una pregunta: al seguir
+ajustando, ¿nos alejábamos de verdad o sólo cambiaban los números
+con los que describíamos el mismo fondo?
+
+Demostramos que, tras un tramo finito, se recupera el mismo fondo
+cambiando los nombres de las cargas permitidas de la cuerda.
+La operación respeta también la regla cuántica del giro de orden
+seis que usamos para construir el modelo. Es una vuelta, no una
+dimensión que se abre. El cálculo no dice que el vacío prefiera
+ese camino ni determina cómo cambia la fase de cada vibración
+individual al completar la vuelta.
+
+## 14 de diciembre (sesión de las trayectorias): ajustar sin abrir otra dimensión
 
 Cuando una dirección enrollada se hace grande, las partículas
 pueden llevar unidades cada vez más pequeñas de momento en ella.

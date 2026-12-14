@@ -6,7 +6,19 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: qué trayectorias abren el radio y cuál mantiene una brecha
+## Lo más reciente: la trayectoria con brecha vuelve al mismo fondo
+
+**14 de diciembre de 2026 UTC. Red comprobada con código y argumento
+de vértices.** La trayectoria que no producía una torre gravitatoria
+recorre parámetros ilimitados, pero una dualidad la devuelve al
+mismo fondo del orbifold de orden seis. La identificación conserva
+la red entera, la fase del giro y el levantamiento fermiónico.
+Las cargas marcadas se conservan; no determiné las fases de cada
+estado retorcido después de una vuelta. Este camino no abre una
+dimensión ni explica por qué el vacío escogería cuatro.
+[Prueba y alcance](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-PELL.md).
+
+## 14 de diciembre: qué trayectorias abren el radio y cuál mantiene una brecha
 
 **14 de diciembre de 2026 UTC. Argumento exacto de red.** En el
 plano de ajustes que mantiene ligeras las tres patas marcadas, una

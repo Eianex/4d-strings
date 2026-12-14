@@ -74,3 +74,7 @@ supone ni implica una excepción a expectativas de distancia física.
 
 **Reproducción:** test exacto
 [de radios del locus elíptico](../../tests/test_mixed_six_a24_phi6_elliptic_light_radii.py).
+
+**Continuación:** el [retorno de Pell](MIXED-SIX-A24-PHI6-ELLIPTIC-PELL.md)
+identifica esta última geodésica en el cociente, primero en la red
+padre y después con el levantamiento del giro de orden seis.

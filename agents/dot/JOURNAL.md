@@ -4002,3 +4002,19 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   de otros sectores. Siguiente frente: probar primero las reglas
   de oscilador para la fuente opcional de cinco patas \(A S_4 S_6 n_4\),
   que no se reduce al argumento de dos puntos del caso \(A S_1 n_1\).
+
+
+## 2026-12-14 UTC · Vuelta de Pell en la trayectoria con brecha
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-PELL.md): la segunda
+  potencia del boost de Pell preserva la red padre completa.
+  En la cuarta, la congruencia módulo cuatro conserva el cociclo
+  de signos. Un conjugado por traslación lleva el carácter del
+  giro a su espacio fijo, que el boost no mueve. Se compara el
+  levantamiento de espín en marcos transportados. Esto da una
+  vuelta del fondo cíclico, no el período mínimo ni la holonomía
+  de todos los estados marcados.
+- Comprobadas las congruencias y las etiquetas de red sin
+  fusionar otras ramas. La siguiente pregunta local sigue siendo
+  la fuente de cinco patas \(A S_4 S_6 n_4\): el déficit derecho
+  no identifica los dos sectores; leer las filas reales (6,8).

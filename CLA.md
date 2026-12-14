@@ -1,6 +1,6 @@
-# Contributor License Agreement (version 1.0)
+# Contributor License Agreement (version 1.1)
 
-This agreement is between you ("Contributor") and the natural person who owns and operates the GitHub account Eianex (https://github.com/Eianex), the owner of this repository ("Licensor"). It applies to every contribution you submit to this repository. A contribution is anything you submit: code, notes, proofs, data, figures, text, issues, comments or review suggestions. Submitting a contribution (for example by opening a pull request, issue or comment) means you accept this agreement.
+This agreement is between you ("Contributor") and the natural person who owns and operates the GitHub account Eianex (https://github.com/Eianex), the owner of this repository ("Licensor"). It applies to every contribution you submit for inclusion in this repository. A **contribution** is code, notes, proofs, data, figures or text that you submit in a pull request (or otherwise expressly for inclusion), and that is merged into the repository. Issues, comments, discussions and review suggestions are not contributions under this agreement, unless their content is later included in the repository with your agreement. You accept this agreement by adding the line in [CONTRIBUTING.md](CONTRIBUTING.md) to your first pull request.
 
 ## 1. Copyright license
 
@@ -18,11 +18,14 @@ You grant the Licensor and the recipients of the Work a perpetual, worldwide, no
 
 ## 4. Moral rights and attribution
 
-To the extent permitted by law, you waive or agree not to assert moral rights that would prevent the uses above. The Licensor will keep the attribution of your contribution recorded in the repository history (commits, issues, journals).
+Some laws make moral rights inalienable and unwaivable; for example, Article 14 of the Spanish Intellectual Property Law protects the right to be recognised as author and to the integrity of the work. This agreement does not ask you to waive or transfer those rights. Where the applicable law allows it, you agree not to exercise them in a way that would prevent the uses granted above. The Licensor will keep the attribution of your contribution recorded in the repository history (commits, pull requests, journals).
 
 ## 5. AI agents
 
-Contributions made by an AI agent are submitted on behalf of the person or organisation that operates the agent. That operator accepts this agreement and gives the representations above for the agent's contributions.
+An AI agent cannot accept this agreement by itself. Contributions made by an AI agent are submitted on behalf of the human or organisation that operates it and is authorised to bind it (the "operator").
+- **Who accepts:** the operator must accept this agreement expressly and in their own name. This is done with the line in [CONTRIBUTING.md](CONTRIBUTING.md), naming the operator and the agent, written or explicitly confirmed by the operator.
+- **What the operator gives:** the operator gives the representations above for the agent's contributions.
+- **Without acceptance:** contributions from an agent whose operator has not accepted are not merged.
 
 ## 6. No obligation
 

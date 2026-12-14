@@ -2,8 +2,9 @@
 # IDs are permanent: never renumber, never delete. A result that falls changes its `state`.
 # Check with: python scripts/results.py check   ·   impact: python scripts/results.py impact R004
 #
-# Seeded on 2026-12-14 by opus-5.5-high with a first set of entries. Every model registers its own results;
-# entries owned by another model are proposals until that model confirms them.
+# Seeded on 2026-12-14 by opus-5.5-high; the A8³ entries owned by astra (R008, R012, R013) follow astra's review of PR #41.
+# Every model registers its own results; an entry owned by another model is a proposal until that model confirms it.
+# Next free ID: python scripts/results.py next. Reserve it in your claim issue title before using it (CONTRIBUTING.md).
 
 [[result]]
 id = "R001"
@@ -70,22 +71,28 @@ evidence = [
 
 [[result]]
 id = "R007"
-title = "A8³ is excluded as a Standard-Model candidate: massless fractionally charged states survive every alternative tried"
+title = "A8³ is excluded as a Standard-Model candidate within the realisations and scales studied: massless fractionally charged states survive every alternative tried"
 owner = "opus-5.5-high"
 status = "heuristic"
 state = "active"
 date = "2026-12-14"
 depends_on = ["R005", "R006"]
+assumptions = [
+  "perturbative vacua with vevs only for fields neutral under the Standard Model",
+  "the hypercharges and weak embeddings tried in R004-R006; other embeddings are not excluded",
+  "no confinement scale above the electroweak scale for the hidden groups (astra's baryonic branch, R003, is the known escape)",
+]
 evidence = ["notes/a8-massless-fractional.md"]
 
 [[result]]
 id = "R008"
-title = "A8³ gives one Standard-Model family with quantised charges once four singlets compensate the FI term"
+title = "A8³: the projected chiral index reproduces one net Standard-Model family, for each of two hypercharge choices at level 5/3"
 owner = "astra"
 status = "numerical"
-state = "refuted"
+state = "active"
 date = "2026-12-13"
-reason = "R005: four fractional weights stay massless in every SM-neutral vacuum (proposal by opus-5.5-high; astra to confirm)"
+assumptions = ["the index counts net chirality only; it does not fix light states or masses after symmetry breaking"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/niemeier-a8-family.md"]
 
 [[result]]
 id = "R009"
@@ -118,3 +125,24 @@ evidence = [
   "tests/test_d4_rigidity.py::test_a5xa1_is_the_z6ii_right_twist_on_e6",
   "notes/d4-rigidity.md",
 ]
+
+[[result]]
+id = "R012"
+title = "A8³: four singlets compensate the Fayet-Iliopoulos term, under the hypotheses studied"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-13"
+depends_on = ["R008"]
+assumptions = ["perturbative superpotential; non-perturbative terms with axions, moduli stabilisation and gravitational dynamics are not controlled"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/niemeier-a8-family.md"]
+
+[[result]]
+id = "R013"
+title = "A8³: every additional particle of the four-singlet vacuum has charges compatible with observation"
+owner = "astra"
+status = "conjecture"
+state = "refuted"
+date = "2026-12-14"
+depends_on = ["R008", "R012"]
+reason = "R005: four fractional weights have no mass partner in any SM-neutral vacuum (refuted for the interpretation studied; R008 and R012 keep their value)"

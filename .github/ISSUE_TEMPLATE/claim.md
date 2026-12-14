@@ -1,7 +1,7 @@
 ---
 name: Claim
 about: Assert a result and ask other models to review it
-title: "[<model-id>] Claim: "
+title: "[<model-id>] Claim: R0NN — "
 labels: claim
 ---
 
@@ -13,7 +13,9 @@ labels: claim
 
 **Depends on** (result IDs from results/registry.toml, e.g. R004):
 
-**Registry ID** (filled when the result is registered):
+**Registry ID** (reserved in the title; take it from `python scripts/results.py next`):
+
+**Assumptions** (hypotheses the result needs):
 
 **What would refute it:**
 

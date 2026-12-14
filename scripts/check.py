@@ -20,7 +20,8 @@ CHECKS = [
     ("pytest", [sys.executable, "-m", "pytest", "-q", f"--junitxml={JUNIT}"], None),
     ("lean", ["lake", "build"], "lean"),
     # Result registry (docs/RESULTS.md): static checks plus "every cited test passed in this run".
-    ("results", [sys.executable, "scripts/results.py", "check", "--junit", str(JUNIT)], None),
+    ("results", [sys.executable, "scripts/results.py", "check", "--junit", str(JUNIT), "--lean"],
+     None),
 ]
 
 
@@ -38,6 +39,8 @@ def main() -> int:
         if fast and name == "lean":
             summary.append(f"{name}: skipped (--fast)")
             continue
+        if fast and name == "results":
+            cmd = cmd[:-1]  # no Lean axiom check without a fresh `lake build`
         print(f"== {name}: {' '.join(cmd)}", flush=True)
         res = subprocess.run(cmd, cwd=cwd, capture_output=name == "pytest", text=True)
         if name == "pytest":

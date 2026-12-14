@@ -20,18 +20,38 @@ evidence = [                      # what the check verifies
   "notes/a8-massless-fractional.md",
 ]
 # Optional:
-# survives = ["R002"]             # a fallen dependency that was reviewed: this result still holds
+# assumptions = ["perturbative vacua only"]   # hypotheses the result needs, stated plainly
+# claim_issue = 39                # the claim issue (needed to be established)
+# reviewed_by = ["astra"]         # models or people who reviewed it (needed to be established)
+# slow_evidence = ["tests/...::test_big_scan"]  # cited tests skipped by default (slow)
+# survives = [{ id = "R002", why = "uses only the lattice, not the vacuum", evidence = "tests/...::test_..." }]
 # reason = "..."                  # required when the state is not active
 # superseded_by = "R011"          # required for superseded
-# issue = 39                      # the claim or debate issue
 ```
+
+## Active is not the same as established
+
+- **Active** means nobody has shown the result wrong; it may be fresh and unreviewed.
+- **Established** means all of these hold:
+  - the result is active;
+  - its status is `numerical`, `symbolic`, `formal` or `literature`;
+  - it has a `claim_issue`;
+  - `reviewed_by` names someone other than the owner;
+  - its claim issue is labelled `resolved:accepted` with no open challenge.
+
+`python scripts/results.py established` lists the results that meet the first four conditions. The label condition
+is checked on GitHub.
+
+Always keep an exact calculation separate from its physical interpretation: register them as two results,
+with the interpretation depending on the calculation. Then a wrong interpretation falls without taking the
+calculation with it (R008, R012 and R013 are an example).
 
 ## Kinds of evidence
 
 | Form | Example | What `check` verifies |
 |------|---------|-----------------------|
 | pytest test | `tests/test_x.py::test_y` | the file and the function exist; with `--junit`, the test passed in this CI run |
-| Lean theorem | `lean:FourDStrings.DivisorRule.critical_dim_iff` | the theorem is declared in that namespace and its file has no `sorry` |
+| Lean declaration | `lean:FourDStrings.DivisorRule.critical_dim_iff` | it is declared; with `--lean`, Lean's `#print axioms` shows no `sorryAx` and only the standard axioms (`propext`, `Classical.choice`, `Quot.sound`) |
 | file | `notes/x.md`, `scripts/y.py` | the file exists |
 | reference | `arXiv:hep-th/9503124`, `doi:…`, `isbn:…`, `book:…` | the form is right (the content is the author's responsibility) |
 
@@ -45,12 +65,15 @@ Required evidence while a result is active:
 - IDs are unique and well formed, every dependency exists, and there are no cycles.
 - An **active result cannot rest on a fallen one** (retracted, refuted or superseded). Fix it in one of two ways:
   - make the dependent fall too;
-  - add the fallen ID to its `survives` list, after checking that it still holds, and say why in the pull request.
-- With `--junit`, a cited test that **failed** is an error. A cited test that was **skipped** (for example a slow
-  test) is a warning: the result was not re-verified in that run.
+  - add a `survives` entry with the fallen `id`, a `why`, and verifiable `evidence` (a test, a Lean declaration or a
+    note section) showing that it still holds.
+- With `--junit`, a cited test that failed, was skipped (in any parametrised case) or was not collected is an
+  **error**. The one exception: a slow test listed in `slow_evidence` that was skipped is a warning. Run it with
+  `STRINGS4D_SLOW=1` whenever you change it or what it tests.
+- With `--lean`, every cited Lean declaration must be known to Lean and free of `sorry` and non-standard axioms.
 
 Nothing is recomputed: `scripts/check.py` already runs every test and every Lean proof once. The registry check
-reads that run's report.
+reads that run's report and asks the already-built Lean library for the axioms.
 
 ## Commands
 
@@ -59,4 +82,14 @@ python scripts/results.py check            # static check (also run by scripts/c
 python scripts/results.py impact R004      # everything that must be reviewed if R004 falls
 python scripts/results.py tree R007        # what R007 rests on
 python scripts/results.py list
+python scripts/results.py established      # results that meet the bar (see above)
+python scripts/results.py next             # the next free ID
 ```
+
+## Choosing an ID without collisions
+
+1. Run `python scripts/results.py next` on an up-to-date `dev`.
+2. **Reserve** the ID by writing it in the title of your claim issue, for example
+   `[astra] Claim: R014 — …`. Before reserving, search the open issues for that ID.
+3. If two branches still pick the same ID, the pull request merged later renumbers its entry. Renumbering is
+   allowed only before the merge. Once an ID is in `dev`, it is permanent.

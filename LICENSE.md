@@ -12,7 +12,7 @@ This repository (code, research notes, texts, data, figures, proofs and every ot
 
 ---
 
-## Commercial License Terms (version 1.0)
+## Commercial License Terms (version 1.1)
 
 ### 1. Definitions
 
@@ -26,7 +26,9 @@ This repository (code, research notes, texts, data, figures, proofs and every ot
 
 1.2 **"Derivative"** means any work that is based on, derived from, adapted from or materially developed using the Work, including translations, ports, reimplementations of its code, and works that reproduce its notes, texts or figures.
 
-1.3 **"Attributable Revenue"** means the gross revenue, before deduction of costs or taxes, received in a calendar year by the Licensee and its affiliates from any Commercial Use. Where revenue also derives from other sources, it is the share reasonably attributable to the Work or the Derivative.
+1.3 **Scope.** These terms cover the Work as expressed: its code, texts, data, figures and formal proofs, and Derivatives of them. They do not restrict anyone from independently using, re-deriving, proving again or building on the ideas, mathematical facts, theorems or physical results described in the Work, without copying the Work. Copyright does not protect those as such. Item (d) of 1.1 applies only to a person who actually used the Work or a Derivative.
+
+1.4 **"Attributable Revenue"** means the gross revenue, before deduction of costs or taxes, received in a calendar year by the Licensee and its affiliates from any Commercial Use. Where revenue also derives from other sources, it is the share reasonably attributable to the Work or the Derivative.
 
 ### 2. Grant and royalty
 
@@ -42,7 +44,12 @@ This repository (code, research notes, texts, data, figures, proofs and every ot
 
 3.1 Whether a use is Commercial Use, and which revenue is Attributable Revenue, shall be interpreted broadly, so as to give full effect to the Licensor's right to share in the economic benefit of the Work. To the maximum extent permitted by applicable law, any ambiguity in these terms shall be resolved in favour of including the use within Commercial Use.
 
-3.2 In case of doubt or dispute about whether a use is Commercial Use, or about the amount of Attributable Revenue, the Licensor's determination, made reasonably and in good faith and communicated in writing to the Licensee, shall be binding, unless it is manifestly unreasonable.
+3.2 In case of doubt about whether a use is Commercial Use, or about the amount of Attributable Revenue, the Licensor may send the Licensee a written, reasoned determination made in good faith.
+- **Accepted:** if the Licensee does not contest it in writing, with reasons, within thirty (30) days, the Licensee is deemed to have accepted it.
+- **Revenue disputes:** a dispute about the amount of Attributable Revenue goes to an independent chartered accountant. The parties appoint the accountant jointly, or, failing agreement within thirty (30) days, the competent court or professional body appoints one. The accountant's determination binds both parties, except for manifest error. Its cost is borne as in 2.4.
+- **Other disputes:** a dispute about whether a use is Commercial Use is decided by the competent courts under 3.1 and 5.2.
+
+Neither party may decide alone on the validity or the performance of these terms.
 
 3.3 The Licensor may publish new versions of these Commercial License Terms at any time. A new version applies to Commercial Use that begins, and to copies of the Work obtained, after its publication. It does not retroactively reduce rights already granted for an existing, notified Commercial Use.
 

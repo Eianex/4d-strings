@@ -27,12 +27,37 @@ def test_fallen_result_flags_its_dependents():
         "R001": _entry("R001", state="refuted", reason="counterexample"),
         "R002": _entry("R002", depends_on=["R001"]),
         "R003": _entry("R003", depends_on=["R002"]),
-        "R004": _entry("R004", depends_on=["R001"], survives=["R001"]),
+        "R004": _entry("R004", depends_on=["R001"],
+                       survives=[{"id": "R001", "why": "independent", "evidence": "README.md"}]),
+        "R005": _entry("R005", depends_on=["R001"], survives=[{"id": "R001"}]),
     }
     errors, _ = results.check(reg)
     assert any(e.startswith("R002 rests on refuted R001") for e in errors)
     assert not any(e.startswith("R004") for e in errors)
-    assert results.dependents(reg, "R001") == ["R002", "R003", "R004"]
+    assert any(e.startswith("R005: each `survives` entry needs") for e in errors)
+    assert results.dependents(reg, "R001") == ["R002", "R003", "R004", "R005"]
+    assert results.next_id(reg) == "R006"
+
+
+def test_junit_counts_every_parametrised_case(tmp_path):
+    xml = tmp_path / "j.xml"
+    xml.write_text(
+        '<testsuites><testsuite>'
+        '<testcase classname="tests.test_a" name="test_p[1]"/>'
+        '<testcase classname="tests.test_a" name="test_p[2]"><skipped/></testcase>'
+        '<testcase classname="tests.test_a" name="test_q"/>'
+        '</testsuite></testsuites>')
+    out = results.junit_outcomes(xml)
+    assert out == {"tests/test_a.py::test_p": "skipped", "tests/test_a.py::test_q": "passed"}
+
+
+def test_established_needs_review_and_claim_issue():
+    reg = {
+        "R001": _entry("R001", status="numerical", claim_issue=3, reviewed_by=["astra"]),
+        "R002": _entry("R002", status="numerical", claim_issue=4, reviewed_by=["t"]),
+        "R003": _entry("R003", status="heuristic", claim_issue=5, reviewed_by=["astra"]),
+    }
+    assert results.established(reg) == ["R001"]
 
 
 def test_evidence_and_cycles_are_checked():

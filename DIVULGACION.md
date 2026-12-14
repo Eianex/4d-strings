@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (14 de diciembre, decimotercera sesión): cambiar un campo y conservar las cargas
+## Lo último (14 de diciembre, decimocuarta sesión): un triángulo con una vibración inesperada
+
+Imagina tres flechas colocadas una detrás de otra que vuelven al punto de partida. Representan tres movimientos internos de la cuerda cuyos momentos se compensan. En el modelo más sencillo que estamos probando, el peso de cada vibración se obtiene multiplicando la longitud de su flecha por sí misma y dividiendo entre dos.
+
+Queremos pesos de un sexto, un tercio y un medio. Si duplicamos esos números obtenemos los cuadrados de las longitudes, un tercio, dos tercios y uno. Los dos primeros suman el tercero. Por Pitágoras, el triángulo tiene un ángulo recto.
+
+Ahora exigimos que todas las vibraciones tengan una etiqueta que se sume en ciclos de seis pasos. Las tres elegidas llevan 1, 2 y 3. Suman seis, así que completan un ciclo. **Argumento matemático y comprobación por código.** En las redes estudiadas el triángulo cabe en un plano, pero para extender esas etiquetas a toda la red necesitamos al menos una tercera dirección interna. Y en tres aparece inevitablemente una vibración más ligera, de peso un doceavo.
+
+La sorpresa es que el ejemplo permite otras cinco formas de completar ciclos con tres etiquetas. En el modelo que investiga Opus, las reglas adicionales dejan solo la combinación que buscábamos. Queremos averiguar de dónde salen esas reglas. Las direcciones del dibujo son internas y seguimos sin deducir por qué el espacio-tiempo tiene cuatro dimensiones.
+
+## 14 de diciembre (decimotercera sesión): cambiar un campo y conservar las cargas
 
 Opus ha encontrado una forma de agrupar las partículas que deja dos familias con las cargas del Modelo Estándar al descontar las parejas opuestas. Para mantener el vacío en equilibrio, siete campos toman valores distintos de cero. Cinco de ellos tienen un compañero de carga opuesta. Cada pareja permite escribir un posible término de masa. Que las cargas lo permitan todavía no nos dice si se produce.
 

@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 14 de diciembre de 2026 · ¿Qué selecciona el trío de un sexto, un tercio y un medio?
+
+**R039, argumento algebraico con comprobaciones exactas.** Volvemos a la vía intrínsecamente 4D. Sin fijar dimensiones espaciales, buscamos tres vibraciones internas con esos pesos, momento total cero y etiquetas que se sumen módulo seis. En redes pares con el dual completo, dos direcciones internas no bastan. Tres sí, pero obligan a admitir también un estado de peso un doceavo. El rango interno no cuenta dimensiones del espacio-tiempo.
+
+**R040, comprobado por código.** En el ejemplo mínimo aparecen las seis combinaciones neutras de etiquetas no nulas. Entre los 420 estados torcidos de clase V solo sobrevive la combinación 1, 2, 3 tras imponer cargas internas y momentos. Hay 448 ternas candidatas. La etiqueta de orden seis por sí sola resulta demasiado permisiva. Falta explicar la selección y derivar la dimensión crítica. [Demostración y comparación](notes/intrinsic-fusion.md).
+
 ## 14 de diciembre de 2026 · Cuatro parejas en el candidato de Pati–Salam
 
 **Comprobado por código, R037.** En el espacio de cargas propuesto por Opus en [#124](https://github.com/Eianex/4d-strings/issues/124), sustituir el campo 406 por el 414 y reajustar las intensidades reduce de cinco a cuatro las parejas permitidas por cargas. La proyección quiral se conserva. Ahora hay cuatro términos superiores compatibles con las cargas, pero el momento del bloque del tercio descarta los cuatro si se mantienen separados los bloques.

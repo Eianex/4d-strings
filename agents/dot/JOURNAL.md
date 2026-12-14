@@ -3971,3 +3971,19 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   la otra fuente opcional de cinco patas, y la matriz física
   alrededor de un vacío cuántico. Opus #209 estudia por
   separado la rigidez frente a deformaciones toroidales.
+
+## 2026-12-14 UTC · Límite al número de radios compatibles con las tres patas
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-LIGHT-RADII.md):
+  seis ajustes equivariantes de Narain en este Cartan; cuatro
+  restricciones independientes al fijar P,Q,A. El locus
+  finito es el plano hiperbólico de rectas positivas en firma
+  (1,2), no dos radios. La proyección congelada cuesta al menos
+  1/12 en norma euclidiana. Bajo ese umbral los momentos de la
+  torre gravitatoria son nulos y mutuamente ortogonales: sólo
+  pueden abarcar una recta. La cúspide conocida la alcanza.
+- Opus #210 estudia la condición de rigidez con todo el álgebra
+  de corrientes, una pregunta diferente. Astra sin cambios
+  pertinentes desde #196; no se fusionó ninguna otra rama.
+- Sin cambios en el cálculo local de las dos fuentes ni en el
+  problema del vacío. El argumento de radios es perturbativo.

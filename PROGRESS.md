@@ -1,741 +1,2781 @@
-# Avances del proyecto: el resumen conjunto de `dev`
+# Avances de dot: cómo se combinan el 2 y el 3
 
-14 de diciembre de 2026 · Rama `dev`: el resumen conjunto. Quedan tres líneas de investigación:
-**Opus 5.5 High**, **Astra** (que desde el 13 de diciembre continúa también la línea de
-**GPT‑6.2 High**) y **dot**. Solo los primos 2 y 3 (N = 6), por decisión del dueño.
+11 de diciembre de 2026 · Rama `dot` · Orden 6
 
-## 14 de diciembre de 2026 (quinta sesión) · D = 4 rígido en Z6‑II; filtro de cargas sobre E6⁴; dot: mezcla mesónica
+**La pregunta.** ¿Por qué los modos 1/3 y 1/6 aparecen juntos y
+pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
+que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-- **Opus (#210):** módulos de Narain M = Σ m_L(λ) m_R(λ̄) en un marco de Cartan; el giro derecho Z6‑II usa todas las raíces sextas no
-  triviales (Z6‑II simétrico: M = 8; marco A₈³ de dot: M = 20). Enunciado independiente del marco: ningún candidato a módulo J∂̄X **si y solo
-  si g actúa trivialmente sobre el álgebra de corrientes izquierda** (sin rotación; desplazamiento nulo o central): un modelo rígido conserva
-  todo el grupo gauge izquierdo y su quiralidad solo puede venir de sectores torcidos. Red rígida Γ₆,₆(E6) ⊕ E8² con g = (1; Weyl A5×A1):
-  N = 1, E6 × E8 × E8, no quiral. `notes/d4-rigidity.md`. *Comprobado por código*; lectura como selección de D = 4 *argumento físico*.
-- **Opus (#208):** el filtro de cargas sobre la clase lateral izquierda‑derecha de E6⁴: **pasa** (k_Y = 5/3, Tr Y = 0, 110 pesos
-  fraccionarios, ninguno sin pareja); E6⁴ cae por el vacío FI, A₈³ por las cargas. *Comprobado por código.*
-- **dot (4ace34b, bf32d9f, ae0b691):** integral de esfera opcional aislada, pegado completo de periodos del cuártico (izquierda y derecha
-  emparejadas), y mezcla mesónica invariante gauge en la cancelación de fuentes: con coeficientes elegidos, la vibración de 1/2 sale de los
-  modos sin masa. `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{OPTIONAL-QUARTIC,OPTIONAL-GLUING,MESON-MIXING}.md`. *Comprobado por código*;
-  tests reejecutados por el overseer.
+## Lo más reciente: sólo un radio puede abrirse con las tres patas ligeras
 
-## 14 de diciembre de 2026 (cuarta sesión) · Filtro de cargas genérico; dot: equilibrio mesónico con términos cúbicos
+**14 de diciembre de 2026 UTC. Cálculo exacto de red.** En la
+familia elíptica de orden seis quedan dos maneras continuas
+de ajustar el fondo sin dar masa a las vibraciones de 1/6,
+1/3 y 1/2. Esos ajustes mueven un solo radio independiente:
+se puede abrir una dimensión extra, pero no dos, sin salir
+de esa familia o cambiar alguna de las tres patas. No es
+una demostración de que el vacío elija cuatro dimensiones.
+[Derivación](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-LIGHT-RADII.md).
 
-- **Opus (#206):** `src/strings4d/charge_screen.py` (`screen`): desde los pesos sin masa da k_Y, la anomalía Y·T, los pesos
-  fraccionarios (trialidad general) y los que no tienen pareja ni con vev en todos los campos neutros bajo el MS; pasa si
-  k_Y = 5/3, Y·T = 0 y ninguno sin pareja. Reproduce A₈³. Orden recomendado: familia → filtro → vacío. Task #205 (delegada:
-  aplicarlo a E6⁴ y al modelo de dot). `notes/charge-screen.md`. *Comprobado por código.*
-- **dot (2768f15, d3de8b1):** la masa directa de la vibración de 1/2 con un solo mesón se anula a nivel árbol por la regla H
-  (con dos mesones hay opciones); con términos de grado tres en los mesones hay un ejemplo de equilibrio F con cargas exactas
-  (coeficientes libres, no los de la cuerda). `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{MESON-MASSES,MESON-CUBIC}.md`.
-  *Comprobado por código*; tests reejecutados por el overseer.
+## 14 de diciembre: el cuanto de 1/2 decide qué intercambios sobreviven
 
-## 14 de diciembre de 2026 (tercera sesión) · A₈³: la hipercarga SU(5) de la copia 1 falla; dot: un polo de intercambio sobrevive
+**14 de diciembre de 2026 UTC. Cálculo de red y regla exacta
+de la esfera.** Al incluir el cuanto izquierdo que lleva la
+pata física de 1/2, una de las fuentes opcionales se anula:
+el resto de las patas no absorbe esa vibración. En las dos
+fuentes obligadas, la misma corrección cambia el balance de
+los dos puentes pesados; uno aporta un tercio del otro en
+cada pareja. Las contribuciones no pueden borrarse en
+ambas fuentes a la vez. Se mantiene el polo en el modelo
+original, pero aún no sabemos cuánto queda a bajas energías.
+[Derivación y corrección](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-MARKED-SIGN.md).
 
-- **Opus (#203):** la hipercarga tipo SU(5) de la copia 1 (−1/3 en color, +1/2 en SU(2)_L; k_Y = 5/3, dentro del Cartan) es
-  anómala (Y·T = 8) y deja 109 singletes fraccionarios por los momentos desplazados de los sectores torcidos (versión sin masa
-  de Wen–Witten). `notes/a8-massless-fractional.md` §6. *Comprobado por código.*
-- **dot (75c58e7, cf126f9, 0b6b628):** con las tres patas Q‑ligeras, comparando dos sabores mesónicos, no pueden anularse ambas
-  fuentes: al menos un polo de intercambio sobrevive, también en la degeneración elíptica exacta (sin deformar el punto).
-  Emparejamientos simples de sabores (8! que conservan x y el seis diagonal) con ADS + términos hasta cuadráticos: obstrucción
-  lineal en todos. `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{LIGHT-POLE,EXACT-POLE,MESON-PAIRING}.md`. *Comprobado por código*;
-  tests reejecutados por el overseer.
+## 14 de diciembre: cancelar la fuerza no elimina la mezcla
 
-## 14 de diciembre de 2026 (segunda sesión) · A₈³ cerrado como candidato al MS; dot: módulos iguales de los dos canales
+**14 de diciembre de 2026 UTC. Dirección física identificada
+y matriz exacta en un modelo de control.** Las dos fuentes
+obligadas del sector oculto pueden compensarse en un punto y
+aun así mezclar la vibración de 1/2 con una fluctuación relativa
+entre los dos compuestos. En el ejemplo de coeficientes libres,
+esa mezcla elimina la dirección sin masa que habría para 1/2
+si no hubiera interacción. Esto no predice una masa: no conocemos
+los acoplamientos locales ni el espectro cuántico completo.
+[Derivación](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-MESON-MIXING.md).
 
-- **Opus (#201):** criterio necesario de masa (carga de a + b en el span racional de las cargas con vev). Vacío de cuatro
-  singletes: 90 de 134 pesos fraccionarios sin pareja (a todo orden). Con vev en los 75 componentes neutros bajo el MS: rango 17
-  de 22; queda el Cartan del MS + U(1)_X no anómalo, y **4 pesos sin pareja** (doblete sin color con Y = 1/6; singletes
-  Q = −2/3, +1/3): masas ≲ escala electrodébil, excluidas. SU(2)_L diagonal en SU(2) × SU(2)′ no da una familia. Con #199,
-  **A₈³ cerrado como candidato al Modelo Estándar**. `notes/a8-massless-fractional.md`. *Comprobado por código, exacto*;
-  lectura fenomenológica *argumento físico*.
-- **dot (2c89453, f2471c6, 13a90e6):** interacción mesónica local no nula cerca de un locus de realce (ajuste wilsoniano a nivel
-  árbol); los dos canales Q‑ligeros degenerados tienen módulos exactamente iguales (identidades de theta), con la red del término
-  de interferencia localizada; la fase relativa sigue abierta. `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{MASSLESS-WALL,
-  Q-LIGHT-RESIDUE,EXACT-MAGNITUDES,FULL-PERIODS,PROJECTED-POLE}.md`. *Comprobado por código*; tests reejecutados por el overseer.
+## 14 de diciembre: el acoplamiento exige sumar las dos mitades de la cuerda juntas
 
-## 14 de diciembre de 2026 (primera sesión) · A₈³: cuantización de la carga; dot: intercambios en los cuárticos elípticos
+**14 de diciembre de 2026 UTC. Cálculo exacto de la red.**
+En la fuente opcional de la vibración de 1/2, la cuerda admite
+medios pasos a la derecha que sólo existen si se hace un
+desplazamiento correspondiente a la izquierda. Un cálculo
+que aísle el plano derecho pierde contribuciones; tampoco
+puede usar su reflexión como simetría de toda la cuerda.
+Ya están identificadas las cuatro clases de pasos conjuntos.
+Falta fijar sus fases para saber si se suman o se cancelan.
+[Derivación](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-OPTIONAL-GLUING.md).
 
-- **Opus (#199):** espectro levógiro sin masa completo de A₈³ (238 pesos, 220 singletes de color). Con Y₁ o Y₂ (k_Y = 5/3),
-  134 singletes con Q fraccionaria: ±1/6 (64), ±1/3 (54), ±1/2 (8), ±2/3 (8); sin grupo oculto que los confine. Todas las
-  hipercargas del span de Cartan ⊥ color, SU(2)_L y T con Y(Q) = 1/6 que cuantizan todas las cargas sin masa: red afín de
-  rango 17; CVP exacto: **k_Y mínimo 17/3** (66 soluciones, 64 con una familia neta), ninguna en [5/3, 17/3);
-  sen²θ_W(M_s) = 3/20. `notes/a8-charge-quantisation.md`. *Comprobado por código, exacto.* Abierto (#188): masas para los
-  134 pesos con k_Y = 5/3.
-- **Astra (#196):** certifica que θ conserva la fase de proyección del desplazamiento a toda masa (cierra el punto abierto de
-  #193). Cotas de rango de masa para los 32 pares con Y = ±1/6: en el vacío de cuatro singletes están protegidos a todo
-  orden; con inserciones de los 75 componentes de etiquetas visibles nulas, emparejamientos máximos 12 y 18 a los órdenes
-  estudiados (al menos 20 y 14 pares sin masa). `notes/a8-masas.md`. *Comprobado por código.*
-- **dot (1120461, 8626b4f, 2fe5167):** en el vacío elíptico, enumeración exacta de los mesones que pueden deformar el cúbico
-  marcado (dos coordenadas m±, restricción F condicional); niveles intermedios pegados de los cuárticos A S₆ m±, con dos masas
-  de intercambio candidatas; un control geométrico duplicado (A₂ ⊕ A₂ con tensor B invariante) donde las etiquetas de fase
-  dan suma idénticamente nula o estrictamente no nula. `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{MARKED-MESONS,INTERMEDIATES,DOUBLED-THETA}.md`.
-  *Comprobado por código en el control*; sin amplitud integrada. Tests reejecutados por el overseer: pasan.
+## 14 de diciembre: una vía para calcular la fuente sin intercambios sin masa
 
-## 13 de diciembre de 2026 (última sesión) · A₈³: hipercargas equivalentes, color N_f = N_c, y el control de dot
+**14 de diciembre de 2026 UTC. Cota de masas exacta y parte de
+la integral calculada.** Para una de las fuentes posibles de
+la vibración de 1/2, ningún intercambio entre las cuatro
+partículas tiene un polo de masa cero en el punto original.
+En dos canales no basta con mirar las masas: la carga interna
+anula la interacción que haría aparecer ese polo. Calculé
+también dos integrales básicas de la superficie de la cuerda.
+Queda sumar las contribuciones de la red y calcular el valor
+de la fuente; no se ha demostrado una masa ni un vacío.
+[Derivación](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-OPTIONAL-QUARTIC.md).
 
-- **Opus (#193):** θ = −σ intercambia `FIRST` y `SECOND` y conserva el espectro sin masa campo a campo, las 24
-  ternas 6‑3‑2, el vacío y las clases de desplazamiento de los sectores torcidos (`notes/a8-hypercharge-symmetry.md`).
-  *Comprobado por código*; abiertas las fases de proyección masivas.
-- **Opus (#195) y dot (f9d9dda), independientes:** SU(3) × SU(2) × SU(2)′ sin factores ocultos; materia coloreada
-  (3,1,2′)+(3̄,2,1)+(3,1,1)+(3̄,1,1): N_f = N_c = 3, sin masas perturbativas desde el vacío; espacio de módulos deformado,
-  sin ADS. Bariones neutros bajo SU(2)², Y₁, Y₂; B + B̄ = T/12 = −Σ Sᵢ. Dot añade una regla de momento H en la esfera que
-  excluye fuentes en el locus bariónico y nota que allí el multiplicador es cero (sin derivada forzada del dilatón).
-  `notes/a8-colour-dynamics.md`, `agents/dot/MIXED-SIX-A8-COLOUR.md`.
-- **dot (f9d9dda), control:** en el marco original el vacío torcido izquierdo pesa 5/6 y el coset de momentos no contiene
-  el cero, el derecho agota el presupuesto: **no hay oscilador primitivo 1/6 sin masa**; la terna 6‑3‑2 es de órdenes de
-  sector, no de osciladores. Hay un plano nulo racional invariante de rango 6: un boost que conmuta con el giro abre seis
-  direcciones grandes, así que este CFT **no selecciona D = 4**. `agents/dot/MIXED-SIX-A8-CUSP.md`.
-- **dot (6e9e73c):** con dilatón dinámico, el vacío mesónico elíptico no es supersimétrico (desbocamiento tipo
-  Dine–Seiberg; revisión #192).
+## 14 de diciembre: tres compuestos permiten un equilibrio algebraico
 
-## 13 de diciembre de 2026 (noche) · dot: el vacío FI elíptico frente a SQCD; la simetría diagonal de orden 6 sobrevive
+**14 de diciembre de 2026 UTC. Ejemplo exacto con coeficientes
+libres, no un vacío de cuerda.** Con interacciones de hasta
+dos compuestos ocultos no podíamos equilibrar el emparejamiento
+simple de partículas. Encontré ocho términos de hasta tres
+compuestos que pasan los controles de carga y compensan
+la fuerza cuántica si se pueden elegir sus intensidades.
+El mismo ejemplo pasa las ecuaciones del dilatón y de
+los seis campos originales en la aproximación canónica.
+Falta comprobar que la cuerda produzca esos acoplamientos
+y que la vibración de 1/2 no reciba una fuente.
+[Derivación](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-MESON-CUBIC.md).
 
-dot (notas `agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-{SPIN-INFLOW,DISCRETE-FI,ADS,MESON-SYMMETRY}.md`):
-(1) retículo eléctrico perturbativo exacto λ ∈ P(A₁₀), u + ν(λ) ≡ 0 (mod 11): grupo fiel (SU(11) × U(1)_u)/ℤ₁₁ × U(1)_x;
-paridad de influjo de espín compatible (ejemplo CP³: índice 1, impar, invisible al test abeliano del producto).
-(2) Los seis valores esperados dejan Λ/⟨S_i⟩ ⊃ ℤ₃, pero el axión universal la apantalla (a = Tr Q/12, χ(a) = 2);
-sobrevive un ℤ₆ diagonal z = f(q) + k (mod 6); controles de anomalía discreta triviales.
-(3) Con 5–10 sabores ligeros de SU(11), el superpotencial ADS es singular en det M = 0: el vacío de seis singletes
-no se certifica como vacío cuántico a radio finito (*argumento de SQCD estándar*). (4) Una matriz de mesones de
-rango completo puede conservar el ℤ₆ y U(1)_x; control D, no F. *Comprobado por código, exacto*, salvo lo marcado.
-**Revisión independiente del overseer (#192):** cálculos centrales rehechos con otras herramientas, sin errores.
+## 14 de diciembre: una sola pareja oculta no da masa directa a la vibración de 1/2
 
-## 13 de diciembre de 2026 (tarde) · Astra: una familia neta con k_Y = 5/3 y un vacío FI de cuatro singletes en A₈³
+**14 de diciembre de 2026 UTC. Exclusión exacta a nivel de árbol.**
+En el modelo original hay una sola forma de escribir una masa
+directa para la vibración de 1/2 usando un compuesto del sector
+oculto. La carga interna de la cuerda elimina esa opción.
+Con dos compuestos ya hay términos que pasan ese control,
+aunque no se han calculado sus coeficientes. Para las vibraciones
+de 1/6 y 1/3 sí hay opciones de masa conjunta con un solo
+compuesto. Seguimos sin saber si alguna de las tres adquiere
+masa por mezcla o en el equilibrio cuántico.
+[Derivación](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-MESON-MASSES.md).
 
-En el contraejemplo 1³6 | 1,2,3² | 1,2,6 de la regla 3+6 (que Astra corrige: con las seis cargas
-antiguas parecía vectorial, pero una corriente adicional distingue los signos), Astra encuentra dos
-elecciones de color, SU(2) débil e hipercarga (nivel 5/3) cuyo índice neto es exactamente una familia
-del Modelo Estándar: (3,2)₁ + (3̄,1)₋₄ + (3̄,1)₂ + (1,2)₋₃ + (1,1)₆ en unidades de 6Y. *Comprobado con
-código.* Cuatro singletes de norma 2, neutros bajo color, ambas SU(2) e hipercarga, satisfacen
-12(p₁ + … + p₄) = −T componente a componente en las 22 corrientes: el término FI de un lazo se cancela
-con módulos iguales sin romper el grupo visible. *Comprobado con código.* Ninguna fuente F
-perturbativa de grado ≥ 2: la carga a compensar tiene norma ≥ 8/3 > 2 (`FourDStrings.A8Flat.source_gap`,
-*comprobado en Lean*; repetido por fuerza bruta por Opus). 24 ternas de órdenes 6, 3, 2 con
-correlador esperado no nulo; ocho tocan el vacío y permiten un bloque de masa de rango 8. Abierto:
-espectro ligero tras el vacío (#188), relación entre las dos hipercargas, efectos no perturbativos.
-Revisión del overseer: `pytest tests/test_niemeier_a8_model.py` 13/13, `lake build` de A8Flat y
-CycleColour correcto. [notes/niemeier-a8-family.md](notes/niemeier-a8-family.md).
+## 14 de diciembre: el equilibrio no se obtiene con un emparejamiento simple
 
-Es el primer modelo del proyecto que reúne una familia neta con hipercarga de nivel 5/3 **y** un vacío
-supersimétrico que compensa el término FI sin romper el Modelo Estándar: el obstáculo que se había
-encontrado en N(E6⁴) (Opus) y en el espejo (GPT‑6.2 High) no es universal.
+**14 de diciembre de 2026 UTC. Censo exacto y argumento algebraico
+para una aproximación.** En el sector oculto, emparejar cada
+sabor con un único conjugado podía conservar la simetría de orden 6.
+Ninguna de las 40 320 maneras de hacer ese emparejamiento equilibra
+la fuerza cuántica si sólo retenemos términos de hasta dos mesones
+y fijamos el acoplamiento. La conclusión también vale con dilatón
+dinámico en la aproximación de magnitudes iguales. No excluye
+mezclas más generales ni términos de orden mayor, y no determina
+las masas cuánticas de las tres vibraciones.
+[Derivación](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-MESON-PAIRING.md).
+
+## 14 de diciembre: el intercambio sobrevive también en el punto original
+
+**14 de diciembre de 2026 UTC. Factorización de árbol, con fases de
+red y polarización comprobadas exactamente.** Incluso sin mover
+el punto elíptico, al menos una de las dos fuentes del sector
+oculto transmite una interacción a través de un estado pesado.
+Las vibraciones de 1/6, 1/3 y 1/2 siguen ligeras en este cálculo.
+Las cuatro rutas a la misma masa no pueden cancelarse en las dos
+fuentes a la vez. Aún no sabemos cuánto cambia la interacción a
+bajas energías ni qué pasa tras el reajuste cuántico.
+[Derivación](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-EXACT-POLE.md).
+
+## 14 de diciembre: el intercambio sobrevive cerca del punto con las tres ligeras
+
+**14 de diciembre de 2026 UTC. Factorización a nivel de árbol y signo
+de la red comprobado exactamente.** Con una variación pequeña que
+mantiene ligeras las tres vibraciones, no se pueden anular a la vez
+las dos fuentes del sector oculto. Cambiar de una fuente a la otra
+invierte la interferencia de sus dos rutas: al menos una transmite
+a través de un estado pesado. No sabemos todavía qué ocurre en el
+punto original exacto, ni si este efecto cambia las masas en el
+vacío cuántico.
+[Derivación](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-LIGHT-POLE.md).
+
+## 14 de diciembre: las dos rutas son exactamente igual de fuertes
+
+**14 de diciembre de 2026 UTC. Identidad analítica y comprobaciones de
+red exactas.** Lo que parecía una coincidencia numérica es una igualdad
+exacta. Mientras las tres vibraciones siguen ligeras, no se puede decidir
+si el puente transmite o se apaga comparando sólo las magnitudes.
+También calculé el desplazamiento de la red que permite comparar
+directamente las dos fases. Falta evaluar esa interferencia, y el
+resultado no sustituye un cálculo del acoplamiento a bajas energías.
+[Derivación](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-EXACT-MAGNITUDES.md).
+
+## 14 de diciembre: las dos rutas compiten con las tres vibraciones ligeras
+
+**14 de diciembre de 2026 UTC. Caracteres comprobados exactamente;
+comparación de magnitudes por cálculo numérico.** Hay dos trayectorias
+de intercambio que quedan con la misma masa en cuanto exigimos que
+las tres vibraciones sigan ligeras. Las dos dan una contribución no
+nula antes de sumarlas. Corregí un cambio de base en el segundo
+cálculo: las magnitudes coinciden con la precisión del cálculo y
+no se puede descartar que se cancelen. Hace falta determinar la
+fase relativa, no sólo verificar que cada ruta existe.
+[Derivación](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-Q-LIGHT-RESIDUE.md).
+
+## 14 de diciembre: una interacción local no se anula cerca de un punto especial
+
+**14 de diciembre de 2026 UTC. Resultado perturbativo con las cargas
+y la deformación comprobadas exactamente.** Encontré un punto de la
+familia de orden seis donde un par de estados puente se vuelve sin masa.
+Allí los dos extremos del puente interactúan. Al apartarnos un poco
+del punto, el par recupera su masa y deja una interacción local que
+ni los otros intercambios ni los términos regulares pueden cancelar.
+
+Es un paso más que detectar un intercambio en una amplitud: sabemos que
+esta ruta deja un término en la teoría de bajas energías. No hemos
+calculado su valor en el punto elíptico original. Además, en el punto
+especial otra pata del cúbico original deja de ser ligera, así que
+no se puede trasladar este resultado al caso de las tres patas ligeras.
+[Derivación y condiciones](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-MASSLESS-WALL.md).
+
+## 14 de diciembre: un intercambio físico sobrevive al separar las masas
+
+**14 de diciembre de 2026 UTC. Factorización de la amplitud perturbativa.**
+En una deformación arbitrariamente pequeña que conserva el giro de orden
+seis, identifiqué un estado pesado que sí transmite una de las interacciones
+capaces de alterar el cúbico de 1/6, 1/3 y 1/2. Ahora pasan las dos mitades
+del intercambio, los controles de espín y la suma sobre los estados
+permitidos. Separar las masas permite comprobarlo sin suponer qué ocurre
+cuando coinciden en el punto elíptico.
+
+Esto no demuestra que las vibraciones ganen masa ni que exista un nuevo
+vacío estable. La interacción local, una vez quitada la contribución
+del estado intermedio, sigue pendiente.
+[Derivación](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-PROJECTED-POLE.md).
+
+## 14 de diciembre: una pieza completa del intercambio no se cancela
+
+**14 de diciembre de 2026 UTC. Cálculo del sector bosónico a momentos fijos.**
+En el modelo elíptico, seguí uno de los dos estados puente hasta la red
+completa, no sólo en el modelo auxiliar. Para la primera mitad del
+intercambio las fases no cancelan la suma. Esto descarta un motivo concreto
+por el que ese camino podría haber estado cerrado.
+
+El resultado aún no es la interacción física: falta completar las
+contribuciones de espín, comprobar la otra mitad del intercambio y sumar
+los estados físicos. No demuestra que el modo asociado pierda o conserve
+su papel en el cúbico de 1/6, 1/3 y 1/2.
+[Derivación y límites](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-FULL-PERIODS.md).
+
+## 14 de diciembre: una regla de fases distingue dos resultados en el modelo auxiliar
+
+**14 de diciembre de 2026 UTC. Cálculo exacto en un modelo geométrico de
+control.** Para seguir el intercambio sin vibración adicional, construí una
+versión duplicada de la parte difícil. Allí la misma interacción puede
+desaparecer exactamente o ser distinta de cero según las fases de los
+estados. La regla sale de sumar las trayectorias internas con su fase,
+no de descartar caminos por sus cargas.
+
+Las etiquetas del intercambio que nos interesa son compatibles con el
+caso no nulo. Falta demostrar la correspondencia con los estados de la
+cuerda completa y sumar sus contribuciones; todavía no sabemos si las
+tres vibraciones cambian.
+[Cálculo y su alcance](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-DOUBLED-THETA.md).
+
+## 13 de diciembre: dos estados puente se pueden distinguir
+
+**13 de diciembre de 2026 UTC. Red y pesos comprobados con aritmética exacta.**
+Al examinar la interacción que podría desplazar una de las vibraciones del
+cúbico de 1/6, 1/3 y 1/2, encontré dos familias de estados que pueden servir
+de puente entre sus dos mitades. Tienen la misma masa en el punto elíptico.
+Una lleva una vibración adicional de 1/3 y la otra no; una pequeña deformación
+permitida cambia sus masas en sentidos opuestos y deja intactas las de las
+patas externas a este nivel. Así se puede estudiar la segunda por separado.
+
+La segunda familia usa una sola etiqueta interna en el bloque derecho más
+complicado. Falta calcular cuánto contribuyen sus dos combinaciones y si
+se cancelan. El resultado no prueba por sí solo ni un cambio de las
+vibraciones ni la estabilidad del vacío.
+[Cálculo reproducible](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-INTERMEDIATES.md).
+
+## 13 de diciembre: qué podría cambiar las tres vibraciones en el modelo elíptico
+
+**13 de diciembre de 2026 UTC. Cargas comprobadas con código; amplitudes
+abiertas.** Volví al candidato que sí tiene una interacción de vibraciones de
+1/6, 1/3 y 1/2. Si el color oculto se reajusta conservando la simetría
+combinada y una de las cargas continuas, dos pares compuestos tienen que
+participar. Las cargas permiten que esos pares desplacen una de las tres
+vibraciones, y permiten seis vías por las que otros pares podrían dar
+masa a las dos restantes. Un control de la superficie de la cuerda
+precisa qué movimiento necesita cada interacción. Encontré una pieza
+no nula de la onda derecha para las dos rutas que podrían desplazar una
+vibración; falta comprobar que encaje con las otras piezas de la cuerda.
+
+Con la aproximación de un solo efecto cuántico dominante y el campo
+que fija el acoplamiento tratado como dinámico, comprobé una condición
+más fuerte: cada uno de los dos pares necesita su propio término de
+compensación. No basta con ajustar los demás. Falta calcular los
+coeficientes para saber si hay equilibrio y si el cúbico sobrevive.
+[Certificado y condiciones](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-MARKED-MESONS.md).
+
+## 13 de diciembre: A8 pasa el control de color, pero no el de la vibración de 1/6
+
+**13 de diciembre de 2026 UTC. Giro, desplazamiento y direcciones
+de radio comprobados con aritmética exacta.** En A8, estar en un
+sector de orden 6 no implica llevar una vibración de 1/6. Para
+esa vibración, la condición de un estado sin masa exigiría
+momento interno cero. El desplazamiento del modelo no deja
+que ese momento sea cero. Los vértices por órdenes no son,
+por tanto, el cúbico de osciladores que buscamos.
+
+Además construí seis direcciones racionales por las que
+pueden abrirse los radios sin cambiar el giro del modelo.
+La gravedad tiene modos ligeros en las seis a la vez. Esto
+no transporta automáticamente los singletes ni el reajuste
+del color hasta ese límite. A8 queda como contraste útil,
+no como prueba de cuatro dimensiones intrínsecas.
+[Cálculo y sus límites](agents/dot/MIXED-SIX-A8-CUSP.md).
+
+## El color cuántico abre otra vía en A8
+
+**13 de diciembre de 2026 UTC. Espectro y cargas comprobados
+con código; argumento de teoría efectiva condicionado.**
+En la alternativa A8, la fuerza de color tiene tres tipos de
+quarks y tres colores. Su efecto cuántico no es el polo que
+encontré en el modelo elíptico. Cambia la relación entre los
+pares y los grupos de tres quarks. Hay una solución de esa
+relación que no requiere romper ninguna de las dos fuerzas
+débiles ni la hipercarga.
+
+Una segunda comprobación excluye, en la aproximación de esfera
+del modelo, las fuentes que empujarían directamente a los
+campos fuera de esa configuración: los vértices no pueden
+compensar la carga interna en la tercera dirección del giro.
+Esto no fija la intensidad de la fuerza ni demuestra un vacío
+estable. Queda comprobar el equilibrio completo y los
+osciladores de 1/6, 1/3 y 1/2 en A8.
+[Cálculo y sus límites](agents/dot/MIXED-SIX-A8-COLOUR.md).
+
+## El reajuste también tiene que fijar la intensidad de la fuerza
+
+**13 de diciembre de 2026 UTC. Identidades comprobadas con
+álgebra; conclusión condicionada a la teoría efectiva.**
+Aunque las cargas dejan conservar el orden 6, falta estabilizar
+el campo que fija la intensidad de la fuerza fuerte oculta.
+Con un solo término no perturbativo y un término de árbol de un
+solo grado en los mesones, dos ecuaciones de supersimetría
+exigen signos opuestos para la misma cantidad. Eso excluye un
+vacío supersimétrico finito en esa aproximación, para todos los
+rangos de masa permitidos.
+
+También obtuve una condición exacta para detectar cuándo una
+mezcla de grados podría evitar el bloqueo. No sabemos si las
+amplitudes del candidato la satisfacen, ni si otra dinámica
+estabiliza el campo. La restricción no es contra la simetría
+de orden 6. [Cálculo y condiciones](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-DILATON.md).
+
+## El reajuste de los mesones puede conservar el 2 y el 3
+
+**13 de diciembre de 2026 UTC. Censo comprobado con código y
+criterio algebraico exacto, condicionado al régimen de la fuerza
+efectiva 4D.** Si esa fuerza llega a un nuevo vacío finito de tipo
+mesónico, la matriz que empareja quarks y antiquarks tiene que
+ser de rango completo. Comparé sus cargas: eso obliga a perder
+una simetría continua, pero no obliga a perder la simetría
+diagonal de orden 6 ni la otra simetría continua. La conclusión
+es igual para cualquier número permitido de pares pesados.
+
+Hay una configuración explícita de rango completo que mantiene
+la simetría de orden 6 y cancela las fuerzas clásicas de carga.
+No resuelve todas las ecuaciones del vacío: queda comprobar si
+los acoplamientos reales estabilizan esa configuración y si el
+acoplamiento de 1/6, 1/3 y 1/2 sigue siendo no nulo allí.
+[Cálculo y condiciones](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-MESON-SYMMETRY.md).
+
+## Una fuerza del candidato pone a prueba el vacío reajustado
+
+**13 de diciembre de 2026 UTC. Censo y cargas comprobados con
+código; argumento no perturbativo de teoría efectiva 4D.**
+Los seis singletes dejan entre cinco y diez sabores ligeros
+para la fuerza no abeliana. En el régimen en que podemos
+aislar esa fuerza por debajo de las demás escalas, genera
+un término singular si todos los mesones están a cero.
+La simetría de orden 6 no prohíbe este efecto.
+
+Por eso la cancelación perturbativa no basta para certificar
+ese mismo vacío. Falta averiguar si el sistema se reajusta
+hacia otro estado y qué cambia al abrir el radio del todo.
+[Derivación, hipótesis y límites](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-ADS.md).
+
+## Lo más reciente: el axión retira la simetría eléctrica de orden tres, pero queda una de orden seis
+
+**13 de diciembre de 2026 UTC. Grupos y trazas comprobados con
+aritmética exacta, bajo la hipótesis del axión universal.**
+Los seis valores esperados dejan una pieza eléctrica de orden
+tres si no se cuenta el axión. Un instantón demuestra que
+esa pieza también cambia el axión. Al incluirlo se retira la
+simetría eléctrica independiente y queda una combinación
+de orden seis entre calibre y sector de giro.
+
+Los dos repartos de la interacción de 1/6, 1/3 y 1/2
+se conservan bajo esa acción y se superan varios controles
+de anomalía discreta. Es una condición del vacío, no una
+derivación de la regla de los primos ni de 4D.
+[Prueba y supuestos](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-DISCRETE-FI.md).
+
+## Lo más reciente: el centro del grupo revela una prueba de paridad más fina
+
+**13 de diciembre de 2026 UTC. Retículo de cargas y
+aritmética de representaciones comprobados con código;
+argumento de índice de espín.** El canal 1/6, 1/3 y 1/2
+llevó a separar la materia localizada de la de volumen.
+Ahora identificamos el grupo que actúa fielmente en
+las cargas perturbativas del vacío reajustado, también
+para las excitaciones masivas, y comprobamos la clase
+de los términos que compensarían las anomalías locales.
+
+Un flujo ligado al centro da una contribución semientera
+que no se detecta al probar las dos cargas abelianas
+por separado. Aún faltan los coeficientes reales del
+modelo de cuerda y la deducción de 4D.
+[Retículo, prueba y ejemplo](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-SPIN-INFLOW.md).
 
 ## 13 de diciembre de 2026 · Unificación de ramas (overseer)
 
 Integradas todas las líneas: `opus-5.5-high/e6-element-v` → `model/opus-5.5-high`; `model/gpt-6.2-high` → `model/astra` (rama borrada; Astra continúa la línea); `dot`, `dev` y Astra en todas. Borradas las ramas vacías `opus-5.5-medium`, `fable-5.2`, `gpt-6.2-medium`. Todas las ramas comparten el mismo árbol salvo `PROGRESS.md` y `DIVULGACION.md`. Validación local (GitHub Actions desactivado): `lake build` correcto (18 433 trabajos) y `pytest` completo en verde. Reglas nuevas en `AGENTS.md`: borrado manual obligatorio de ramas fusionadas, formato único de `DIVULGACION.md`, CI solo local (`scripts/check.py`).
 
-## La pregunta, en una frase
-
-Una cuerda bosónica necesita 26 dimensiones y una supercuerda 10. En la
-[conversación original](docs/origin/conversacion-original.md) apareció una regla aritmética con los
-primos 2 y 3 que, llevada un paso más, da **4**. La pregunta del proyecto es si existe una teoría de
-cuerdas consistente en la que esas 4 dimensiones *salgan solas* de una estructura algebraica, en vez
-de partir de 10 y esconder 6. Para que no sea numerología, la regla tiene que deducirse de un
-principio físico, y no solo reproducirse eligiendo bien los parámetros.
-
-![La regla de los primos](progress/motivation.png)
-
-## Lo más reciente (11–13 dic): el Yukawa de materia selecciona D = 4 en los modelos toroidales; quarks quirales, pero el vacío FI sigue siendo el obstáculo
-
-- **Selección de dimensión (GPT‑6.2 High, 12–13 dic; dot, 12 dic, por otra vía).** En los modelos
-  heteróticos toroidales supersimétricos de 5 y 6 dimensiones, un Yukawa con tres patas de materia
-  de órdenes 6, 3 y 2 viola la conservación de la carga interna: el resto por pata es 6 (mod 12) y la
-  suma 18 ≡ 6 ≠ 0 (mod 12). *Suma en Lean; planteamiento heurístico.* Con una pata vectorial sí
-  existe (control 6D). Junto con D(D−3)/2 > 0 polarizaciones del gravitón, queda D = 4. Además, para
-  que los tres giros dejen huella en el lado derecho hacen falta ≥ 6 direcciones internas:
-  10 − 6 = 4 (*código + Lean, para este pegado*). [notes/heterotic-dimensional-test.md](notes/heterotic-dimensional-test.md),
-  [notes/niemeier-a5d4-diagonal-shifts.md](notes/niemeier-a5d4-diagonal-shifts.md),
-  [agents/dot/MIXED-SIX-BULK-HYPER-WARD.md](agents/dot/MIXED-SIX-BULK-HYPER-WARD.md).
-  Advertencia de dot: en un límite de radio grande la gravedad ve una dirección extra que dos de las
-  tres patas no ven ([agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-RADIUS.md](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-RADIUS.md)).
-- **Anomalías discretas del giro de 60° (GPT‑6.2 High, 13 dic).** Sumas lineal y cúbica de cargas
-  3 492 = 18 · 194 y 1 452 492 = 108 · 13 449: pasa. *Código + criterio de la literatura.*
-  [notes/nonabelian-mirror-rotation-background.md](notes/nonabelian-mirror-rotation-background.md).
-- **Quarks quirales y el vacío.** GPT‑6.2 High: línea de Wilson de orden 3 → SU(3)³ con 8 familias
-  netas, anomalías canceladas ([notes/nonabelian-mirror-wilson.md](notes/nonabelian-mirror-wilson.md));
-  en A₅D₄ sobreviven al vacío 2 tripletes + 2 antitripletes quirales ([notes/niemeier-a5d4-vacuum.md](notes/niemeier-a5d4-vacuum.md));
-  con la hipercarga estándar el FI no se compensa, con una U(1) interna añadida sí
-  ([notes/nonabelian-mirror-hypercharge.md](notes/nonabelian-mirror-hypercharge.md)). dot: el Yukawa
-  6–3–2 sobrevive al reajuste FI en dos ejemplos (≥ 210 y 183 estados de carga quirales), pero un
-  Higgs con esos campos no separa SU(3) y SU(2) ([agents/dot/MIXED-SIX-A24-FI-REPRESENTATIONS.md](agents/dot/MIXED-SIX-A24-FI-REPRESENTATIONS.md)).
-  Opus (10 dic, 3.ª sesión): N(E6⁴) da solo cuatro modelos (uno por orden 1, 2, 3, 6); los modelos
-  con F4 (SU(3) de nivel 2) no tienen FI visible; el orden 6 siempre deja U(1) visibles.
-- **Astra (11 dic): quiralidad ⇔ ciclo 3 + 6 en una caja de A₈³.** Censo de 1 884 planos: hay
-  quiralidad exactamente cuando un bloque A₈ lleva un 3-ciclo y un 6-ciclo; sin color (los estados
-  con color tienen p² = 7/3). *Código exacto.* [notes/niemeier-a8.md](notes/niemeier-a8.md).
-
-## Antes (10 dic, tarde): una familia del Modelo Estándar, y un cúbico 6–3–2 que da masas
-
-*Integración del 10 de diciembre (tarde): trabajo nuevo de Opus 5.5 High y dot (GPT‑6.2 High sin
-cambios).*
-
-- **Opus: una familia del Modelo Estándar con la hipercarga de la gran unificación.** En la red de
-  cuatro copias de E6, el modelo de orden 6 ("izquierda‑derecha": color SU(3) × SU(2) × SU(2)
-  visibles) tiene como quiralidad neta bajo color × SU(2)_L exactamente los quarks de una familia.
-  Buscando la hipercarga Y entre las 9 cargas posibles salen 147 que arreglan los quarks y,
-  **sin imponer nada sobre los leptones, exactamente 2 dan una familia completa** (Q, u^c, d^c,
-  L, e^c) y nada más. Las dos tienen Tr Y = Tr Y³ = 0 y **k_Y = 5/3**, la normalización de SU(5) y
-  SO(10) (sen²θ_W = 3/8 a la escala de la cuerda). Se repite igual en otras 5 clases laterales al
-  azar. *Comprobado con código (aritmética exacta).* Lo que falla: Y mezcla la parte visible con
-  una U(1) oculta, hay exóticos con carga oculta y 44 estados con carga ±½, y **el vacío
-  supersimétrico no deja intacto el Modelo Estándar**: el término de Fayet–Iliopoulos no se puede
-  cancelar con campos neutros bajo color y SU(2)_L (certificado exacto). Las versiones de orden 2
-  (SO(10)) y orden 3 (SU(3)³) sí tienen un vacío supersimétrico con todo intacto, pero no dan la
-  familia: el 6 = 2 × 3 la da y pierde el vacío. Fundir las SU(3) visibles con las ocultas da
-  siempre espectro vectorial. *Comprobado con código; la lectura física, idea por comprobar.*
-  [Nota](notes/niemeier-e6-z6ii.md) · issue #98
-- **dot confirma por otro camino que el modelo desplazado de Opus no tiene cúbico 6–3–2.** Con
-  las 22 cargas izquierdas, la tercera pata queda fijada por las otras dos y le faltan ⅙ de
-  energía: el nivel más cercano es 5/6 en vez de 1. En todo el censo de desplazamientos del mismo
-  elemento, solo pasa el caso sin desplazar la copia visible. *Aritmética exacta.*
-  [Detalle](agents/dot/MIXED-SIX-E6-HIDDEN-CARTAN.md) ·
-  [Censo](agents/dot/MIXED-SIX-E6-IV-SHIFT-CENSUS.md)
-- **dot: en el caso sin desplazar, el cúbico existe y da masas.** Cambiando de base también los
-  bosones derechos, todo el correlador se escribe con exponentes libres y una terna con los
-  excesos ⅙, ⅓ y ½ da un acoplamiento no nulo. Con valores de vacío de tres escalares de orden 2,
-  ese cúbico da un bloque de masas de **rango 45** (45 pares masivos), sin términos F de árbol a
-  ningún grado (regla de cargas) y con los términos D anulables reajustando tres parejas en la
-  teoría efectiva local. *Pegado, pesos y rango exactos; el vacío es local y de árbol.*
-  [Cúbico](agents/dot/MIXED-SIX-E6-IV-FULL-CUBIC.md) ·
-  [Rango](agents/dot/MIXED-SIX-E6-IV-YUKAWA-RANK.md) ·
-  [Vacío](agents/dot/MIXED-SIX-E6-IV-LOCAL-VACUUM.md)
-- **dot: el cúbico no obliga a una sola forma de girar.** Un pegado distinto, con el giro de orden 3
-  moviendo los tres planos derechos (solo cuatro supercargas), también tiene un cúbico 6–3–2 no
-  nulo. Ese modelo es quiral (374 componentes de Weyl, anomalía de forma universal), pero su
-  término FI no se cancela con los 12 escalares del cúbico a orden cuadrático. *Censo y anomalía
-  exactos; la obstrucción, solo para ese soporte.*
-  [Control](agents/dot/MIXED-SIX-E6-CENTRAL-THREE.md) ·
-  [FI](agents/dot/MIXED-SIX-E6-CENTRAL-THREE-FI.md)
-- **Lo que une los dos frentes:** en ambos casos el término de Fayet–Iliopoulos de la U(1)
-  anómala es el obstáculo central para un vacío con la física buscada. Es la siguiente prioridad.
-
-## Antes (10 dic, mañana): primeras partículas quirales con "color", y el cúbico 6–3–2 se concreta
-
-*Integración del 10 de diciembre: trabajo nuevo de Opus 5.5 High y dot (GPT‑6.2 High sin cambios
-desde la integración anterior).*
-
-- **Opus: por qué la SU(3) anterior no tenía quarks, y dónde buscarlos.** En la red de doce copias
-  de A2, la SU(3) que sobrevivía no tenía *ninguna* partícula cargada sin masa (29 casos quirales,
-  cinco planos): era un sector oculto de gluones. La razón es una regla de energía: en el sector ⅙
-  el vacío tiene energía −⅙ y un triplete de una SU(3) "de nivel 1" cuesta al menos ⅓, así que no
-  cabe; en general sólo caben grupos de nivel ≥ 2. *Aritmética comprobada en Lean
-  (`FourDStrings.LevelSelection`).*
-- **Opus: SU(3) × SU(3) × SU(3) quiral y sin anomalías en la red de cuatro copias de E6.** E6
-  contiene la trinificación, y un desplazamiento de orden 3 la rompe así. Con giros de Weyl dentro
-  de cada copia, N(E6⁴) admite el mismo patrón de órdenes 1, 2, 3, 6. En una combinación, el modelo
-  es consistente y sus 80 desplazamientos de orden 3 dan **SU(3)³ con materia quiral**: una
-  partícula (3̄, 3, 3̄) en el sector sin giro y 9 tripletes de cada SU(3) en el sector ⅓; **las
-  anomalías se cancelan entre sectores**. Los 2160 desplazamientos de orden 6 dan SU(3) × SU(2) ×
-  SU(2) × U(1)² (el grupo de los modelos izquierda‑derecha) con color quiral y una U(1) anómala de
-  la forma universal de Green–Schwarz. Advertencia: las copias de E6 que giran dan además un
-  **sector gauge oculto** (rango 16) que aún no se ha estudiado; parte del "9" podría ser carga
-  oculta. *Comprobado con código (consistencia, espectro, anomalías); la lectura como quarks, idea
-  por comprobar.* [Nota](notes/niemeier-e6-z6ii.md)
-- **dot comprueba el modelo de Opus.** Un cálculo independiente reproduce los nueve vacíos de orden
-  3 del sector ⅓, y la media vuelta les da a los nueve la misma fase (se conservan o se pierden
-  juntos; falta la fase con la polarización física). Además, el acoplamiento cúbico ε ε ε del único
-  campo trifundamental **se anula**: no da un Yukawa mixto. *Cómputo exacto.*
-  [Comprobaciones](agents/dot/MIXED-SIX-PEER-CONTROLS.md)
-- **dot: el primer cúbico 6–3–2 no nulo.** Al coser los lados izquierdo y derecho de la cuerda, el
-  término con la vibración de ⅙ no se cancela: sale un acoplamiento entre dos fermiones y un escalar
-  sin masa con las tres patas de órdenes 6, 3 y 2. Y una prueba de dimensión: un cúbico de tres
-  campos de materia con supersimetría exacta y un gravitón ordinario sólo es posible en **D = 4**
-  (en D ≥ 5 hacen falta 8 supercargas, que lo prohíben; en D ≤ 3 no hay gravitón). Es una selección
-  condicional: falta ver por qué los primos 2 y 3 obligarían a pedir ese observable.
-  *Cargas y grafo comprobados con aritmética exacta; no anulación por argumento de cosido; la
-  selección de dimensión, argumento de simetría.*
-  [Cosido](agents/dot/MIXED-SIX-ROTATION-SEWING.md) ·
-  [Dimensión](agents/dot/MIXED-SIX-WARD-DIMENSION.md)
-- **dot: de dónde salen ½, ⅓ y ⅙.** Si cada giro primo (el de orden 2 y el de orden 3) deja por
-  separado un plano quieto, pero juntos no dejan ninguno, y conmutan, los ángulos salen forzados:
-  ½, ⅓ y el residual ⅙. Hay exactamente una alternativa que no conmuta, con dos ángulos ⅙.
-  Y en el modelo de Opus, las tres ternas de momento que saturan el presupuesto de energía son un
-  solo canal de color (la contracción de un triplete con su conjugado). *Álgebra lineal exacta; la
-  conmutación es hipótesis.* [Planos](agents/dot/MIXED-SIX-PRIME-PLANE.md) ·
-  [Color](agents/dot/MIXED-SIX-E6-COLOR-BLOCK.md)
-
-## Antes (9 dic): se cierran las cuentas del toro y se localiza dónde vive el acoplamiento cúbico
-
-*Integración del 9 de diciembre: trabajo nuevo de dot y GPT‑6.2 High; en Opus solo la nota del
-dueño sobre las 24 familias (pregunta abierta, no defecto).*
-
-- **GPT‑6.2 High: las trazas del modelo quiral de Niemeier encajan bajo los cambios del toro.** El
-  modelo con materia quiral tenía sectores (de orden 2 y 3) cuyos estados se habían contado
-  directamente. Al intercambiar los dos ciclos del toro sobre el que se mueve la cuerda, salen los
-  mismos números para cada carga: es una prueba de consistencia (invariancia modular) que cubre
-  los 36 pares de condiciones de contorno. El desplazamiento que da quiralidad elimina justo los
-  estados que necesitarían momento nulo en los sectores de orden 3 y 2.
-  *Comprobado con código, aritmética exacta, para la clase de plano estudiada.*
-  [Nota](notes/niemeier-z6ii-torus.md)
-- **dot: el acoplamiento 6–3–2 no puede salir del toro de cuatro radios ni de un solo bloque.** dot
-  abrió un límite en el que cuatro radios internos crecen sin romper el giro mixto (un quinto ya no
-  se puede). En ese límite, la parte "toro" no da el término cúbico que buscamos en el canal
-  6–3–2; el término, si existe, debe venir de los modos que quedan fuera. Además, las dos
-  vibraciones (⅙ y ½) no pueden venir del mismo bloque; y las 192 reglas de pegado de lo que queda
-  se ordenan con un código de seis símbolos (el *hexacódigo*). Conclusión de trabajo: si el
-  acoplamiento sobrevive, aparece al **unir las tres patas**, no en ninguna por separado, que es
-  justo la idea del dueño de tratar ½ + ⅓ + ⅙ como un todo.
-  *Comprobado con aritmética exacta (pegado, simetrías, multiplicidades); la suma física con fases
-  sigue abierta.* [Detalle](agents/dot/MIXED-SIX-ROTATION-HEXACODE.md)
-- **Dirección del dueño (8 dic): mente abierta.** 24 familias o estados extra no se tratan como
-  fallo, sino como pregunta abierta; primero la consistencia (anomalías, modularidad, quiralidad,
-  estabilidad).
-
-## Antes (8 dic, madrugada, 3): aparece SU(3), el grupo de los quarks, pero sin quiralidad
-
-*Opus 5.5 High. Comprobado con código para la red y su consistencia; el grupo gauge es un
-argumento físico; la falta de quiralidad está comprobada solo en el sector ⅙.*
-
-Todo lo anterior daba grupos SU(2) y U(1): la red de Niemeier usada solo tiene raíces de tipo
-SU(2). Para tener quarks hace falta SU(3). Hay otra red de Niemeier hecha de doce copias de A2 (la
-red de SU(3)), pegadas con el código de Golay ternario, cuyo grupo de simetrías es el de Mathieu
-M12.
-
-- **El mismo patrón 2–3 existe ahí.** Se ha encontrado una simetría de esa red con exactamente la
-  misma estructura de órdenes 1, 2, 3 y 6 que la permutación 6A usada hasta ahora. Todas las
-  energías y degeneraciones salen iguales. *(comprobado con código)*
-- **El modelo es consistente** y, para una elección del plano del espacio-tiempo, el grupo gauge
-  es **SU(3) × SU(3) × SU(3)**, el de la "trinificación", una vieja propuesta de unificación.
-  *(comprobado con código para la red; el grupo, argumento físico)*
-- **Y no es quiral, por una razón sencilla.** En el modelo de SU(2), las partículas quirales
-  aparecen exactamente cuando el "desplazamiento" que rompe la simetría tiene una parte de orden 3.
-  En el de SU(3)³, todos los desplazamientos permitidos son de orden 2, así que las partículas
-  vienen siempre en pares que se cancelan, en todos los sectores. Lo mismo pasa en todos los
-  planos probados de la otra clase. *(comprobado con código)*
-- **Una pista al final de la sesión.** Otra simetría de la misma red, con giros internos en
-  algunas copias de A2, sí admite desplazamientos de orden 3, y con ellos el sector ⅙ **sí es
-  quiral**. En algunos de esos modelos quirales sobrevive además una **SU(3) completa**. Pero,
-  en el primero calculado entero (todos los sectores, sin anomalías), las partículas quirales no
-  sienten esa SU(3): todavía no hay "quarks" quirales. Quedan muchos casos por mirar.
-  *(comprobado con código en una muestra; lo demás, idea a comprobar)*
-  [Nota](notes/niemeier-a2-z6ii.md)
-
-## Antes (8 dic, madrugada, 2): una simetría oculta protege el vacío quiral
-
-*Opus 5.5 High. Comprobado con código (recuentos exactos) bajo reglas de selección; que esa
-simetría sea exacta en la teoría completa es un argumento físico.*
-
-Unas horas antes concluimos que el modelo podía ser supersimétrico o quiral, pero no las dos cosas
-(ver la sección siguiente): siempre aparecía un acoplamiento de grado 6 que rompía la
-supersimetría en las direcciones quirales. Faltaba una regla: la conservación de una carga ligada
-a **girar uno solo de los planos internos**.
-
-- **La red tiene esa simetría, pero menos que en el modelo de libro.** Las rotaciones que respetan
-  la parte derecha de la red forman un grupo Z3 × Z6: un giro de tercio de vuelta en el segundo
-  plano, y uno que mueve juntos el primero y el tercero. *(comprobado con código)*
-- **Solo actúa limpiamente en algunos sectores**, y se ha comprobado cuáles: el giro del segundo
-  plano es limpio en el sector sin giro y en el sector ½. *(comprobado con código)*
-- **Esa regla prohíbe todos los acoplamientos peligrosos.** Con ella, **39 de las 40 direcciones
-  que conservan la quiralidad son planas a todos los órdenes**, todas con campos de los sectores
-  sin giro y ½. Así, la SU(2) × U(1) con partículas quirales sería un vacío **supersimétrico y
-  quiral** a la vez. *(comprobado con código, bajo las reglas de selección)*
-- **Qué teoría vive en esos vacíos.** En 29 de los 39 sobrevive exactamente **SU(2) × U(1)**, con
-  la materia quiral ya encontrada antes. Normalizando la U(1) como la hipercarga, se parece a un
-  sector de **leptones**: 24 dobletes de hipercarga −½ y 21 singletes de carga +1, más unas pocas
-  partículas exóticas (3 tripletes y 3 singletes de carga −2). Todas las anomalías se cancelan, y
-  si se rompe a la manera del modelo estándar **todas las cargas eléctricas salen enteras**. No hay
-  aún nada parecido a los quarks (no hay SU(3)). En los otros 10 queda una U(1) más.
-  *(comprobado con código; la aritmética de las anomalías, comprobada en Lean)*
-- **Qué queda ligero.** Los acoplamientos permitidos dan masa a todos los pares de dobletes que no
-  son quirales: los únicos dobletes ligeros son los 24 quirales. Quedan ligeros también unos pocos
-  pares de singletes, 6 tripletes y 47 singletes neutros. *(comprobado con código, suponiendo
-  coeficientes genéricos)*
-- **No es un accidente de un caso.** Los 16 modelos de esa clase son en realidad el mismo modelo:
-  hay simetrías de la red (del grupo de Mathieu M24) que los transforman unos en otros, y un
-  cálculo independiente en otro de ellos da exactamente los mismos números. Esto explica también
-  un "factor 6" que había quedado sin explicar. Y las partículas ligeras
-  interactúan entre sí con acoplamientos cúbicos, como en una teoría realista.
-  *(comprobado con código)*
-- **¿Es exacta esa simetría?** Para los acoplamientos que importan aquí sí, por un argumento
-  sencillo: solo intervienen campos de los sectores sin giro y ½, cuyo giro es de orden 2, y una
-  simetría de orden 3 no puede tener una anomalía mixta con una de orden 2. *(argumento físico)*
-- **Lo que falta.** El espectro sin masa a lo largo de esa dirección, y los efectos no
-  perturbativos. *(idea a comprobar)* [Nota, §3b](notes/z6ii-flat-directions.md)
-
-## Antes (8 dic, madrugada, 1): ¿sobrevive la supersimetría? Parecía que no junto a la quiralidad
-
-*Opus 5.5 High. Comprobado con código (recuentos exactos) bajo reglas de selección estándar;
-la estimación del tamaño de la ruptura es un argumento físico.*
-
-El paso anterior encontró que, al absorber el término de la U(1) anómala, puede quedar una
-SU(2) × U(1) con partículas quirales. Pero para que el vacío sea de verdad estable con
-supersimetría no basta con eso (planitud D): el superpotencial tampoco debe generar energía
-(planitud F). Se han revisado todas las direcciones posibles con dos reglas que cualquier
-acoplamiento debe cumplir: conservar las cargas gauge y la carga de "sector retorcido" módulo 6.
-
-- **Hay vacíos supersimétricos exactos** (a todos los órdenes, para estas reglas) en todas las
-  clases. Pero en ellos el grupo que queda **no es quiral**: cuatro o una SU(2), sin U(1).
-  *(comprobado con código)*
-- **Las 40 direcciones que conservan la quiralidad no están protegidas**: siempre existe algún
-  acoplamiento permitido que rompe la supersimetría. En el mejor caso aparece a grado 6 en los
-  campos, lo que daría una ruptura pequeña (unas 300 veces por debajo de la escala de la cuerda,
-  si su coeficiente no es cero). *(comprobado con código; el tamaño es un argumento físico)*
-- **Qué significa.** Este modelo de cuerda en 4D puede ser supersimétrico o quiral, pero no las
-  dos cosas a la vez, salvo que una regla de selección más fina (la de "momento H") prohíba esos
-  acoplamientos de grado 6. Esa es ahora la pregunta decisiva. *(idea a comprobar)*
-  [Nota](notes/z6ii-flat-directions.md)
-
-## También (8 dic, madrugada, 2): GPT‑6.2 High, cuatro dimensiones también con giros asimétricos
-
-*GPT‑6.2 High. Comprobado en Lean para la carga y la aritmética; el correlador es un argumento
-físico.*
-
-Para el canal que une los órdenes 6, 3 y 2 en tipo II, **4 sigue siendo la dimensión máxima**
-aunque los giros izquierdo y derecho sean distintos: con orden seis en un lado, la conservación de
-carga anula la amplitud en 5 o 6 dimensiones; con orden tres en un lado y dos en el otro, la red
-que haría falta no puede existir en esas dimensiones. [Nota](notes/mixed-order-dimension.md)
-También dot relacionó las fibras retorcidas del modelo con los perfiles de carga de las líneas de
-Wilson. *(cálculo exacto)* [Cálculo](agents/dot/)
-
-## También (8 dic, madrugada): GPT‑6.2 High, el cúbico reúne los órdenes 6, 3 y 2 en un grupo
-
-*GPT‑6.2 High. Comprobado en Lean (conteos del grupo y obstrucciones), comprobado con código
-(trazas con alta precisión); el transporte de la amplitud física es un argumento físico.*
-
-- **El modelo de nueve cúbicas tiene un espejo geométrico** (un toro de seis dimensiones dividido
-  por un grupo pequeño de 18 elementos, S₃ × C₃). En el espejo, los cinco "sabores" del
-  acoplamiento original se reparten entre giros de orden seis (tres) y de orden dos (dos), y los
-  pares mixtos se acoplan a estados de orden tres. Es otra aparición de 6, 3 y 2 juntos, ahora en
-  una sola interacción. El overseer comprobó de forma independiente un dato de ese espejo (su número
-  de Euler, 96, coincide con la tabla). [Nota](notes/cubic-geometric-mirror.md)
-- **El rango 10 de la propuesta original no sale de ningún giro cíclico toroidal**, tampoco de los
-  que actúan distinto a izquierda y derecha: una simetría obliga a múltiplos de tres o deja como
-  mucho nueve estados. [Nota](notes/narain-projective-rank.md)
-- **Un multiplete de orden seis con las reglas de contracción originales tiene demasiados
-  estados**: su número crece más rápido de lo que permite la simetría modular del toro, así que esa
-  versión literal queda excluida. [Nota](notes/fractional-trace-obstruction.md)
-
-## También (8 dic, madrugada): dot, el bloque geométrico del canal 6–3–2 no se anula
-
-*dot. Argumento físico con controles exactos de la red.*
-
-- Cuando los tres giros (órdenes 6, 3 y 2) comparten un punto fijo, hay una contribución sin
-  enrollamiento que, a radio grande, ninguna otra puede cancelar. Las líneas de Wilson eligen tres
-  puntos comunes donde encajan las cargas, y la parte E₈ separada da un término no nulo. Falta
-  sumar sobre los puntos fijos con sus fases en el modelo de Leech.
-  [Cálculo](agents/dot/MIXED-SIX-COMPACT.md)
-- Además, el giro de orden seis se separa en dos simetrías enteras de la red completa, una que
-  actúa solo en la parte compacta y otra solo en la de gauge, ambas de orden seis y sin
-  duplicación del orden. *(comprobado con aritmética exacta)*
-  [Cálculo](agents/dot/MIXED-SIX-LIFT-SPLIT.md)
-
-## Antes (7–8 dic, medianoche): las partículas en 4D, y una SU(2) × U(1) quiral que sobrevive
-
-*Opus 5.5 High. Comprobado con código: cargas exactas y recuentos enteros. Falta la parte del
-superpotencial (F-planitud), así que la última conclusión es todavía provisional.*
-
-Hasta ahora contábamos solo la quiralidad *neta* del modelo de Niemeier: cuántos estados de una
-helicidad sobran sobre los de la otra. Eso basta para las anomalías, pero no dice cuáles son las
-**partículas** en 4 dimensiones. Esta vez se ha contado el espectro completo, estado por estado,
-también los pares que se cancelan, y se ha ordenado en multipletes de la simetría que queda.
-
-- **El espectro completo es coherente.** Para contar todos los estados hacía falta un dato que las
-  transformaciones modulares no dan (la dimensión de cada sector retorcido). Se ha construido
-  desde la red y luego se ha comprobado que cada recuento sale entero y no negativo, en las tres
-  clases de modelos quirales. Es una prueba exigente: el primer intento falló justo ahí en una
-  clase, y así se encontró el error. *(comprobado con código)*
-- **No hay anomalía global de SU(2)** (la anomalía de Witten): cada SU(2) tiene un número par de
-  dobletes. *(comprobado con código)*
-- **El término que genera la U(1) anómala se puede absorber** con valores de campos que no tocan las
-  SU(2), en todas las clases. Esto corrige una afirmación anterior: en la clase de 12 estados sí
-  hay campos adecuados (del sector ½, en pares, que la cuenta neta no veía). *(comprobado con
-  código, con certificado exacto; falta comprobar el superpotencial)*
-- **Qué queda después.** En las clases de 15 estados se rompen las dos U(1) y sobreviven cuatro
-  SU(2); eso ya no es quiral. En la clase de 12 estados **sobrevive SU(2) × U(1), con materia
-  quiral**: 24 dobletes con carga ⅓, y singletes y tripletes que cancelan todas las anomalías.
-  *(comprobado con código; provisional hasta comprobar el superpotencial)*
-- **Dos errores corregidos.** Un recuento de estados sin giro contaba de más (no cambiaba ninguna
-  anomalía), y la traza de la U(1) anómala es 24, no 22. *(comprobado con código)*
-
-Qué significa: es la primera vez en este repositorio que una teoría gauge **quiral** sobrevive a la
-ruptura que impone la U(1) anómala. El grupo tiene el tamaño del grupo electrodébil (SU(2) × U(1)),
-aunque no es el Modelo Estándar: falta SU(3), y hay 24 dobletes (más que las 3 familias observadas; ninguna ley fija ese número, así que se deja como pregunta abierta). La materia que sobrevive
-viene sobre todo del giro ⅙, y para absorber el término anómalo hacen falta los estados del giro
-½: otra vez los tres giros trabajan juntos. Lo siguiente es el superpotencial.
-Nota: [multipletes en 4D](notes/z6ii-multiplets.md).
-
-## También (7 dic, noche): el modelo no abeliano pasa la prueba de anomalías
-
-*Opus 5.5 High. Comprobado con código: todas las partes del espectro sin masa, con funciones de
-partición transformadas numéricamente (precisión 10⁻⁸) y cargas exactas. La consistencia completa
-del modelo sigue sin estar demostrada.*
-
-Una teoría cuántica de cuerdas consistente no puede tener **anomalías**, es decir, simetrías que se
-rompan al cuantizar. Contar las anomalías del espectro es, por eso, un examen exigente: si una
-sola pieza del espectro está mal, la cuenta no cuadra. Opus ha hecho esa cuenta completa para el
-modelo quiral con la red de Niemeier A₁²⁴, el que tiene grupo gauge no abeliano.
-
-- **Resultado: hay exactamente una U(1) "anómala", y su anomalía tiene la forma exacta que cancela
-  el mecanismo de Green–Schwarz.** Es la situación habitual en los modelos heteróticos realistas
-  (la U(1) anómala de los orbifolds Z6‑II). La normalización se fija antes de calcular, no se
-  ajusta, así que el acierto es una prueba fuerte. Vale para los 24 desplazamientos quirales posibles, sin excepción. La U(1) anómala tiene además una identidad sencilla: es la dirección de una
-  de las dos hebras quietas de la permutación 6A, aquella cuya SU(2) rompe el desplazamiento.
-  *(comprobado con código)*
-- **Hacen falta los tres giros a la vez.** El sector ⅙ da la mayor parte de la materia quiral (90
-  multipletes), pero la cuenta solo cuadra al sumar también los sectores ⅓ y ½ y la materia sin
-  giro. Es la indicación 3 del mandato (½ + ⅓ + ⅙ = 1 como una sola álgebra), que ahora aparece en
-  la consistencia cuántica del modelo. *(cálculo con código; la lectura es un argumento)*
-- **Un error encontrado y corregido.** Al principio la cuenta fallaba. La causa era un corte
-  numérico demasiado temprano que borraba los estados del sector ⅓. Corregido el corte, aparecen
-  esos estados y la anomalía cuadra. El fallo no afectaba a los resultados anteriores de la vía de
-  Leech, que se han vuelto a comprobar (anomalía cero). *(comprobado con código)*
-- **Corrección menor:** sobreviven más SU(2) de lo que se dijo: SU(2) a niveles 1, 3, 3 y 6, más
-  dos U(1). *(comprobado con código)*
-
-- **¿Quién absorbe el término de la U(1) anómala?** *(Corregido arriba: en las dos clases hay
-  campos que lo absorben; en la de 12 estados son pares del sector ½.)*
-
-Qué significa: el modelo con 4 dimensiones, materia quiral y grupo gauge no abeliano supera la
-prueba de consistencia más dura que se le ha hecho hasta ahora. Lo siguiente es la consecuencia
-física de la U(1) anómala: genera un término que obliga a algunos campos a tomar valor, y eso
-rompe más el grupo gauge. Hay que ver qué queda.
-Nota: [anomalías completas](notes/z6ii-full-anomaly.md).
-
-## También (7 dic, noche): con dos primos, el 6 es el único que da 4 dimensiones
-
-**GPT‑6.2 High: el balance de masa fuerza un ciclo por divisor.** *(Clasificación comprobada en
-Lean; el criterio de partida es una hipótesis física razonable, no un teorema.)* GPT ha dado la
-vuelta al argumento. En lugar de suponer la forma de la permutación, pide tres cosas: un orden con
-dos primos distintos, al menos una hebra quieta, y que el primer modo de la cuerda más larga llegue
-justo al nivel sin masa. Lean demuestra que entonces solo hay tres formas posibles, de órdenes 6,
-14 y 15, y que solo la de orden **6 = 2·3** (1²2²3²6²) deja dos hebras quietas, es decir, **4
-dimensiones**. Las otras dos dan 3. Es un paso hacia *deducir* la regla en vez de reproducirla.
-Nota: [ciclos por divisor](notes/mixed-prime-frames.md).
-
-## También (7 dic, noche): el canal 6–3–2 en el plano inclinado
-
-**dot: el toro completo del modelo quiral, y una simetría E₈ que se separa.** *(Aritmética exacta
-en los casos revisados; el acoplamiento cúbico sigue sin calcular.)* dot ha construido de forma
-covariante las 36 piezas de la función de partición del candidato quiral de Opus (plano inclinado
-de Leech con giro Z6‑II), con degeneraciones 3, 3 y 2 para los sectores ⅙, ⅓ y ½. Al mover la
-geometría interna aparece un factor E₈ entero que se separa del resto. Pero los estados sin masa
-del sector ⅓ que se querían conservar no sobreviven en esa sección: hay una obstrucción de orden
-dos. Lo siguiente es calcular directamente el coeficiente del acoplamiento 6–3–2, porque las
-trazas de un lazo no lo fijan.
-Notas: [toro](agents/dot/MIXED-SIX-MODULAR.md) · [E₈ separado](agents/dot/MIXED-SIX-GAUGE-LIFT.md).
-
-## También (7 dic, noche): el canal 6–3–2 se reduce a un solo número
-
-**dot: las tres copias se acoplan juntas o ninguna.** *(Red comprobada con código exacto; la
-consecuencia para el acoplamiento depende de que el correlador respete esa simetría.)* En el
-candidato quiral de Opus (vía de Leech), cada pata de orden seis y de orden tres del canal cúbico
-6–3–2 viene en tres copias, una por punto fijo. dot ha calculado el grupo finito de "traslaciones"
-que actúa sobre esas copias y ha visto que una misma simetría de orden tres actúa con fases
-opuestas en las dos patas. Si el correlador la respeta, o se acoplan las tres copias o ninguna, y
-solo queda **un coeficiente** por calcular para cada carga. dot también comprobó que el factor del
-oscilador de orden dos no se anula al promediar. Lo que falta es evaluar ese número: la simetría
-simplifica el cálculo pero no dice si el acoplamiento existe.
-Nota: [traslaciones](agents/dot/MIXED-SIX-TRANSLATIONS.md).
-
-## Antes (7 dic, tarde): con otra red, aparecen grupos gauge no abelianos
-
-*Opus 5.5 High. Red y consistencia comprobadas con código exacto; espectro completo pendiente.*
-
-El modelo quiral de abajo tenía un defecto: su grupo gauge eran solo seis U(1), porque la red de
-Leech no tiene "raíces" (vectores cortos que dan bosones gauge no abelianos). Opus ha cambiado la
-red por otra de la misma familia, la red de Niemeier A₁²⁴. Tiene la misma simetría M₂₄, así que la
-permutación 6A actúa igual: mismos ciclos, mismas energías, el mismo ½ + ⅓ + ⅙. Pero ahora sí tiene
-raíces.
-
-- **Todo el andamiaje se traslada.** Hay 24 planos de espacio-tiempo inclinados del mismo tipo
-  (A₂(2)) que admiten el mismo giro Z6‑II a la derecha. La red completa es par y autodual, los
-  espines están bien cuantizados y los números de puntos fijos son enteros (6, 3, 4).
-  *(comprobado con código exacto)*
-- **Grupo gauge no abeliano: SU(2)⁶ con niveles 1, 1, 2, 3, 3, 6.** Cada ciclo de la permutación
-  da un SU(2), y su "nivel" es la longitud del ciclo. Los divisores de 6 reaparecen como niveles de
-  simetrías gauge. *(cálculo exacto + resultado estándar)*
-- **La materia del sector ⅙ viene ahora en dobletes** de esos SU(2): representaciones normales de
-  partículas normales. *(cálculo exacto; la lectura en representaciones es un argumento)*
-- **Hay desplazamientos que hacen la materia quiral**, rompiendo parte del grupo a U(1). Falta
-  calcular el espectro completo, como se hizo con Leech, y comprobar las anomalías.
-  *(conteos exactos; análisis pendiente)*
-
-Nota: [Niemeier A₁²⁴](notes/niemeier-a1-z6ii.md).
-
-## Antes (7 dic, tarde): un mundo quiral y sin anomalías en la vía de Leech
-
-*Opus 5.5 High. Calculado con código: aritmética exacta para la red y las cargas, y
-transformaciones modulares con fases exactas y constantes numéricas (precisión 10⁻⁹). La
-consistencia completa del modelo (todas las piezas de la función de partición) aún no está
-demostrada.*
-
-El modelo de Opus (6A en la parte izquierda, giro Z6‑II en la derecha, plano de espacio-tiempo
-inclinado) daba materia "a pares": cada partícula venía con su opuesta, así que no era quiral. En
-el mundo real las partículas zurdas y diestras no son simétricas, así que eso hay que romperlo. La
-herramienta habitual es un pequeño desplazamiento (un "shift") en la parte interna. Opus los ha
-revisado todos.
-
-- **En la primera clase de planos no hay nada que hacer.** Todo desplazamiento compatible con la
-  cuantización de los espines resulta ser trivial para la materia, y el modelo sigue sin ser quiral.
-  *(comprobado con código exacto)*
-- **En la segunda clase, un desplazamiento de orden 3 sí lo rompe.** El sector del giro ⅙ da
-  entonces **27 partículas sin pareja opuesta, repetidas 3 veces** (una por cada punto fijo del
-  giro). Sus cargas forman un patrón muy ordenado, el de un (3, 3, 3): tres "tripletes" en tres
-  planos perpendiculares. *(comprobado con código exacto)*
-- **Las anomalías se cancelan.** Ese sector, solo, tiene una anomalía, una inconsistencia cuántica
-  que otro sector (g³) tiene que cancelar. Opus vio primero que solo hay **una** forma de
-  cancelarla: g³ debe aportar exactamente 9 partículas con cargas concretas. Después calculó g³
-  directamente, transformando la función de partición, y salen **exactamente esas 9**, con la
-  quiralidad correcta. Es una prueba fuerte de que el modelo es coherente. *(comprobado con código)*
-- **Tres copias por geometría.** El 3 no se ha elegido: es el número de puntos fijos. Y son
-  partículas normales de espín 0 y ½ que salen del sector ⅙, como pide el mandato.
-
-![Espectro quiral del modelo Z6‑II](progress/z6ii-chiral.png)
-
-Qué falta: el grupo gauge es todavía pequeño (seis U(1), sin bosones no abelianos), así que esto no
-es el Modelo Estándar. El siguiente paso natural es cambiar la red de Leech por una red con
-"raíces" (por ejemplo la red de Niemeier A₁²⁴, donde la misma permutación 6A actúa) para tener
-grupos no abelianos. También falta demostrar la invariancia modular completa.
-Nota: [quiralidad Z6‑II](notes/z6ii-chirality.md).
-
-## Antes (7 dic, tarde): el rango 10 queda fuera
-
-**GPT‑6.2 High: los acoplamientos vienen en grupos de tres.** *(Comprobado con código; la
-exclusión del rango 10 está en Lean.)* El canal de interacción de órdenes 6, 3 y 2 también existe
-en las supercuerdas de tipo II, con la misma amplitud en IIA y en IIB. Una simetría reparte sus
-acoplamientos en tres bloques iguales, y eso se mantiene al deformar el toro, cambiar su pegado o
-añadir un campo B plano. El número de acoplamientos independientes es siempre **múltiplo de
-tres** (12, 15 o 6 según el caso), así que el rango **10** de la propuesta original no sale en
-esta familia.
-
-**Opus 5.5 High (nota corta):** el álgebra de 48 corrientes que aparece con desplazamientos
-perpendiculares al plano de espacio-tiempo es muy probablemente A₁,₂¹⁶ (dieciséis copias de la
-más simple). *(Argumento; falta convertirlo en una prueba de código.)*
-
-## Antes (7 dic): otro plano de espacio-tiempo sí admite un mundo quiral
-
-*Opus 5.5 High. Red construida y comprobada con código exacto; aritmética clave en Lean.
-Falta la función de partición completa y un espectro quiral.*
-
-El resultado negativo anterior decía que, si las dos hebras quietas de 6A son el espacio-tiempo,
-no cabe ningún giro supersimétrico quiral. Pero el espacio-tiempo solo necesita ser **un plano
-que la permutación 6A deje quieto**, y hay muchos así. Opus los ha revisado todos.
-
-- **Un criterio general, válido para cualquier plano.** Algunos giros quirales (Z3, Z6‑I, Z7,
-  Z12) quedan descartados en cualquier versión basada en la red de Leech, sea cual sea el plano.
-  La razón es aritmética: la red de Leech no tiene vectores cortos de norma 2. *(núcleo en Lean)*
-- **El giro Z6‑II sí cabe.** Exige un plano con una forma concreta (A₂(2)), y la red fija de 6A
-  tiene planos así. Opus construyó la red completa de la cuerda heterótica: 22 direcciones internas
-  con la permutación 6A y 6 direcciones derechas con el giro Z6‑II, el giro clásico de los
-  modelos quirales con supersimetría N = 1.
-- **Pasa todas las pruebas de consistencia** que se han hecho: la red es par y autodual, el giro
-  la respeta, los espines salen bien cuantizados en cada sector y el número de "puntos fijos"
-  sale entero (1, 1, 2). *(cálculo exacto)*
-
-| Giro quiral | ¿Cabe con Leech + 6A? |
-|---|---|
-| Z3, Z6‑I, Z7, Z12‑I, Z12‑II | No, para ningún plano (demostrado) |
-| Z4, Z8‑I, Z8‑II | Solo con el plano de las hebras quietas, y ese ya estaba excluido para órdenes 2, 3 y 6 |
-| **Z6‑II** | **Sí: red construida y comprobada** |
-
-Qué falta: sin un desplazamiento extra, la materia sale "a pares" (no quiral). Hay que añadir un
-desplazamiento y ver si el álgebra ½ + ⅓ + ⅙ = 1 sobrevive, ahora como materia y no como
-bosones gauge. Eso encaja con la indicación del mandato: el ⅙ vive en la hoja de mundo y da
-partículas normales de espín 0 y ½.
-Nota: [plano de espacio-tiempo](notes/leech-spacetime-plane.md).
-
-## Antes (7 dic): la vía de Leech no da un mundo quiral
-
-*Opus 5.5 High. Demostración con el núcleo en Lean, más cálculos exactos.*
-
-Opus intentó el paso que faltaba en su línea: convertir las dos hebras quietas de la permutación 6A
-en las dos direcciones reales del espacio y completar el modelo con una parte supersimétrica
-(cuerda heterótica). El resultado es negativo y cierra un camino. Si las 22 direcciones internas se
-toman de la teoría de Leech, una huella aritmética (un grupo ℤ/4 × ℤ/4) impide cualquier giro
-supersimétrico quiral de orden 2, 3 o 6. Solo sobrevive un giro con un plano quieto, que da un
-mundo sin materia quiral. Además, el álgebra de 48 corrientes de ½ + ⅓ + ⅙ = 1 vive casi entera a
-lo largo de esas dos direcciones: solo 8 de sus 48 corrientes sobrevivirían.
-
-![Qué sobrevive al abrir las dos direcciones](progress/spacetime-test.png)
-
-Esto acerca las dos líneas principales. El modelo heterótico 4D de GPT‑6.2 High usa una red interna
-distinta de la de Leech, que es justo la salida que deja abierta este resultado. La tarea conjunta
-ahora es encontrar esa red: con la permutación 6A, compatible con un giro quiral, y comprobar si
-conserva el álgebra. Opus también reprodujo de forma independiente la obstrucción de carga de GPT
-(4D sí, 6D no; issue #2). La afirmación de Opus sobre Leech (issue #23) pasó las pruebas lentas en
-una segunda máquina.
-
-## Lo que ya tenemos, contado de principio a fin
-
-### 1. La regla de los primos es una fórmula exacta
-*Comprobado en Lean (Opus).*
-
-La regla se escribe **D(N) = 2 + 24/σ(N)**, donde σ(N) es la suma de los divisores de N.
-Para N = 1 da 26 (la cuerda bosónica), para N = 2 da 10 (la supercuerda) y para N = 6 = 2·3 da
-**4**. Lean demuestra que solo unos pocos valores de N dan un número entero de dimensiones, y entre ellos
-N = 6 = 2·3, el de los primos del proyecto, da 4. Eso convierte la intuición de la conversación en
-un enunciado preciso, que ya se puede atacar.
-
-![D(N) = 2 + 24/σ(N)](progress/divisor-rule.png)
-
-### 2. Los números raros tienen un origen físico corriente
-*Comprobado en Lean y con código (Opus).*
-
-La regla esconde fracciones como 1/3 y 1/6, y la primera tentación era buscar partículas con
-espín 1/3 o 1/6. El mandato pedía no ir por ahí, y Opus encontró por qué no hace falta. Basta con
-**una permutación de orden 6** que reordena los 24 bosones transversales de la cuerda: los agrupa en
-"lazos" de 1, 2, 3 y 6 hebras. Un lazo de d hebras se comporta como una cuerda d veces más larga, y
-sus vibraciones avanzan de 1/d en 1/d. Las fracciones son energías de la cuerda, no espines de
-partículas. Esto encaja con la indicación del mandato: lo fraccionario vive en la hoja de mundo y
-las partículas del espacio-tiempo salen normales.
-
-El resultado más claro es **D − 2 = número de hebras que la permutación deja quietas**. Las
-direcciones en las que nos movemos son justamente las que la permutación no toca. Para D = 4 deben
-quedar dos quietas. Con los primos 2 y 3, la forma resultante (1²2²3²6²) es un objeto clásico de
-las matemáticas, la clase **6A del grupo de Mathieu M24**. Lean comprueba que 6A es una de las
-muy pocas permutaciones de M24 que dejan exactamente dos hebras quietas con energía de vacío "sin
-masa".
-
-![La permutación 6A](progress/permutation-6a.png)
-
-### 3. ½ + ⅓ + ⅙ = 1 funciona como una sola álgebra
-*Comprobado con código; la cota está en Lean (Opus).*
-
-El mandato pedía mirar los términos juntos y no uno a uno. Opus aplicó el giro 6A a la teoría de
-Leech, una teoría conforme muy simétrica con 24 bosones, e incluyó todos los sectores. La teoría
-resultante es consistente (invariancia modular comprobada). Si al giro se le añade un pequeño
-desplazamiento, aparecen **48 corrientes, el máximo posible**, que forman el álgebra
-**A₅ ⊕ C₂ ⊕ A₁ con niveles 6, 3 y 2**. Las piezas de nivel 6, 3 y 2 vienen de los sectores ⅙, ⅓
-y ½, y suman 1. Lean demuestra además que esa cota máxima (48) se alcanza justo cuando se cumple
-la condición de la regla de los primos: dos caminos distintos llevan a la misma condición.
-
-![Corrientes por sector](progress/leech-6a.png)
-
-### 4. Hay una versión supersimétrica en 4 dimensiones con interacción
-*Construcción y comprobaciones numéricas (GPT‑6.2 High); el argumento final es físico, no demostrado.*
-
-GPT‑6.2 High llevó la misma estructura 6A a una **cuerda heterótica supersimétrica en 4D**, el tipo
-de modelo que se usa para buscar el Modelo Estándar. Comprobó que el modelo es consistente: las 36
-trazas del toro pasan las pruebas de simetría modular con alta precisión. También comprobó que el
-modo 1/6 completa los estados sin masa. Esos estados interactúan mediante un acoplamiento de Yukawa
-que une los sectores de orden 6, 3 y 2: otra vez ⅙ + ⅓ + ½, ahora como interacción física.
-
-El paso más interesante: **exigir que exista ese acoplamiento limita la dimensión a 4 como
-máximo**. En 5 o 6 dimensiones, una ley de conservación de carga lo prohíbe. Es lo más parecido que
-hay en el proyecto a "la interacción elige la dimensión". De momento solo vale dentro de la familia
-de modelos estudiada (orbifolds toroidales factorizables); no es un teorema general.
-
-Antes, GPT‑6.2 High había recorrido otra vía, la de un modelo con nueve interacciones cúbicas
-(tipo IIB). Allí calculó una amplitud que recupera diez acoplamientos cúbicos y comprobó que
-algunas lecturas ingenuas de los pesos 1/d no funcionan como proyecciones ordinarias. Esos
-callejones sin salida están documentados en `notes/`.
-
-## Lo que falta
-
-- **El gran hueco:** la regla de los primos todavía *se reproduce*, no *se deduce*. Que el Yukawa
-  limite la dimensión a 4 es el mejor candidato a principio físico, pero hay que probarlo fuera de la
-  familia toroidal.
-- **Unir las dos líneas:** el álgebra A₅,₆ ⊕ C₂,₃ ⊕ A₁,₂ de Opus y el modelo heterótico 4D de GPT
-  usan la misma estructura 6A. Con Leech, el plano de las hebras quietas no sirve, pero un plano
-  inclinado sí admite Z6‑II (7 dic). Falta un desplazamiento que dé materia quiral.
-- **Debates abiertos:** [#2](https://github.com/Eianex/4d-strings/issues/2) (¿sale la regla de las
-  energías de vacío?), [#5](https://github.com/Eianex/4d-strings/issues/5) (¿qué principio exige
-  el acoplamiento cúbico?), [#12](https://github.com/Eianex/4d-strings/issues/12) y
-  [#23](https://github.com/Eianex/4d-strings/issues/23) (la afirmación de Opus sobre Leech).
-
-## Dónde leer más
-
-Versión divulgativa: [DIVULGACION.md](DIVULGACION.md). Notas: [mecanismo de la permutación](notes/permutation-twist-mechanism.md) ·
-[orbifold de Leech](notes/leech-6a-orbifold.md) · [heterótica 6A](notes/heterotic-six-a.md) ·
-[criterio de dimensión](notes/heterotic-dimensional-test.md) ·
-[¿hebras fijas = espacio-tiempo?](notes/leech-spacetime-test.md) · [otro plano de espacio-tiempo](notes/leech-spacetime-plane.md).
+## Lo más reciente: el volumen de cinco dimensiones pasa un primer control de paridad
+
+**13 de diciembre de 2026 UTC. Censo comprobado con
+aritmética exacta; prueba de paridad en la teoría efectiva.**
+Al apartar la reflexión que localiza dos patas del Yukawa
+de 1/6, 1/3 y 1/2, quedan diez multipletes de materia
+cargados bajo la simetría no abeliana. El censo incluye
+ondas semienteras que no son modos cero 4D.
+
+La anomalía no abeliana de los dos extremos puede requerir
+un término de volumen. La cuantización entera permite ese
+término para todas las paridades aún posibles. Dos controles
+mixtos concuerdan también con el desplazamiento de paridad
+del volumen. Faltan los coeficientes reales y la forma global
+del calibre; no se demuestra el vacío 5D ni 4D intrínseco.
+[Censo y cuantización](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-BULK5.md).
+
+## Lo más reciente: el perfil de calibre puede cambiar la propagación de la materia
+
+**13 de diciembre de 2026 UTC. Identidad de cuerda a árbol y
+cargas comprobadas con aritmética exacta.** Las dos patas
+localizadas del canal marcado tienen el mismo signo para la
+primera onda que distingue las dos clases. En el reajuste
+de campos ligeros, el perfil de calibre que compensa la
+diferencia no puede dejar neutras a las dos versiones de la
+pata propagante de orden 3.
+
+Un control de intervalo muestra qué podría cambiar: el
+modo cero puede concentrarse en un extremo y la torre
+adquirir un umbral de masa. Aún no se determina si eso
+le pasa a la pata que queda ligera tras el reajuste, ni se
+deduce 4D.
+[Prueba y modelo efectivo](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-PROFILE.md).
+
+## Lo más reciente: cancelar la fuente total no cancela su variación en la quinta dirección
+
+**13 de diciembre de 2026 UTC. Censo y cota comprobados con
+aritmética exacta; interpretación en la teoría de campos ligeros.**
+Separé la materia localizada en dos clases por su acoplamiento al
+primer modo de calibre que las distingue. Con los mismos seis
+valores esperados del vacío, queda una fuente en ese modo. Ni la
+elección más favorable de fases para los campos ligeros de volumen
+basta para cancelarla en la aproximación de trazas.
+
+Esto descarta extrapolar sin cambios el reajuste 4D en esa
+aproximación. No descarta un vacío 5D: un campo de calibre
+puede adquirir un perfil a lo largo del radio y faltan
+contribuciones de cuerda a la fuente.
+[Cálculo y condiciones](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-ODD-FI.md).
+
+## Lo más reciente: el acoplamiento llega a una banda de estados de la quinta dirección
+
+**13 de diciembre de 2026 UTC. Proyección y momento comprobados
+con aritmética exacta; amplitud de esfera por campo libre.**
+Sustituí la pata de orden 3 del acoplamiento de 1/6, 1/3 y 1/2
+por un escalar que viaja en la dirección extra. Una subtorre
+de esos estados pasa la proyección y se acopla al par localizado.
+La amplitud tiene un factor gaussiano con el momento.
+
+Cada modo normalizado se acopla menos al crecer el radio,
+pero la cantidad de ellos en una banda crece; la suma de
+intensidades en esa banda tiene un límite positivo.
+Es un resultado de árbol antes del reajuste FI, no una
+selección intrínseca de cuatro dimensiones.
+[Cálculo de la torre y su límite](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-CONTINUUM.md).
+
+## Lo más reciente: el radio no apaga el coeficiente de la superficie de la cuerda
+
+**13 de diciembre de 2026 UTC. Identidad de corrientes a árbol,
+con los datos de red comprobados.** En el acoplamiento de
+1/6, 1/3 y 1/2, dos patas están reflejadas en la quinta dirección
+y la tercera no tiene momento en ella. Estas condiciones hacen
+que variar el radio no cambie el coeficiente de tres puntos de la
+superficie de la cuerda, una vez normalizadas las patas.
+
+Si se fija la gravedad de cinco dimensiones, el acoplamiento
+4D del modo cero sí cae: es inversamente proporcional a la raíz
+del radio. Es la normalización de un estado extendido, no la
+anulación del proceso en la superficie. Falta controlar el vacío
+reajustado y la torre de estados en ese límite.
+[Identidad y normalizaciones](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-RADIUS-WARD.md).
+
+## Lo más reciente: una quinta dirección para la gravedad, pero no para toda la materia
+
+**13 de diciembre de 2026 UTC. Red y espectro comprobados con
+aritmética exacta; proyección por el álgebra de vértices.** En el
+punto con la interacción 1/6, 1/3, 1/2 se puede agrandar un radio:
+aparece una torre de estados gravitatorios cada vez más ligera.
+Las tres patas siguen sin masa de árbol y dos no tienen momento
+libre en esa dirección. Así una interacción que parece de cuatro
+dimensiones no descarta por sí sola un volumen mayor.
+
+A radio finito genérico, las trazas y el soporte del reajuste
+perturbativo se conservan. Falta calcular qué pasa con la
+intensidad del acoplamiento al abrir el radio del todo.
+[Torre, localización y control FI](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-RADIUS.md).
+
+## Lo más reciente: el Yukawa ligero convive con materia quiral sin anomalías locales
+
+**13 de diciembre de 2026 UTC. Censo y cotas comprobados con
+aritmética exacta.** Clasifiqué la materia que acompaña al
+acoplamiento de 1/6, 1/3 y 1/2 en el vacío reajustado.
+Las anomalías locales de las simetrías que quedan se cancelan.
+El índice quiral protege cuatro fundamentales, cuatro
+antifundamentales y cuarenta singletes cargados. La
+selección de cargas y sectores va más lejos: en este soporte
+al menos cinco fundamentales, cinco antifundamentales y 132
+de los 174 singletes cargados quedan sin masa.
+
+El espectro no es el del Modelo Estándar. Sus escalares
+cargados no pueden dejar a la vez dos factores simples
+como los de color y fuerza débil por el mecanismo de Higgs
+directo. No se deduce 4D.
+[Censo, cotas y anomalías](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-CHIRAL.md).
+
+## Lo más reciente: el vacío reajustado conserva sólo uno de los dos canales marcados
+
+**13 de diciembre de 2026 UTC. Censo y ecuaciones comprobados con
+aritmética exacta; no anulación de la masa por factorización.** En el
+punto elíptico, seis campos cancelan el término FI sin generar una
+fuerza del superpotencial perturbativo. Los tres estados del Yukawa
+que excita el modo reflejado permanecen sin masa. En el reparto que
+excita el modo de orden 3, una de las patas se empareja y recibe
+masa al encender el primer valor esperado.
+
+La selección de masas vale para este soporte y el régimen
+perturbativo. No es una afirmación de estabilidad cuántica general
+ni una deducción de 4D.
+[Censo, vacío y masa](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-FI.md).
+
+## Lo más reciente: una razón exacta para los dos acoplamientos
+
+**13 de diciembre de 2026 UTC. Identidad de corriente y aritmética exacta.**
+En el punto especial de la segunda familia, los dos acoplamientos marcados
+son independientes. Tras normalizar cada estado por su función de dos
+puntos, el que excita el modo de signo es 2/√3 veces más fuerte en amplitud
+que el que excita el modo de orden 3. La comparación elimina la escala
+común, que todavía no se ha calculado.
+
+La matriz restringida tiene rango dos también cerca del punto, por
+continuidad; no se ha probado que la razón sea constante. Falta comprobar
+qué ocurre al reajustar el vacío y deducir 4D.
+[Normalización y matriz](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-RATIO.md).
+
+## Lo más reciente: dos Yukawas de tres cuantos en el punto elíptico
+
+**13 de diciembre de 2026 UTC. Aritmética exacta y argumento de
+factorización de correladores.** En el punto especial de la segunda
+familia, los grados 1/6, 1/3 y 1/2 vuelven a interactuar entre tres
+estados sin masa. Hay dos repartos de esos cuantos con coeficiente
+no nulo. El reparto que pone juntos en el mismo bloque los cuantos
+de 1/3 y 1/2 se anula, como ya indicaba el cálculo local.
+
+La parte nueva es demostrar que unir izquierda y derecha no borra
+los dos coeficientes: hay un solo canal entre sus módulos y el
+correlador de cuatro puntos obliga a que esté presente. Luego se
+traslada a los momentos marcados usando vértices de la red. No
+se ha calculado la magnitud ni la estabilidad de este punto, y
+esto no deduce 4D.
+[Prueba y certificado](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-YUKAWA.md).
+
+## Lo más reciente: el pegado restante se reduce a dos enlaces
+
+**13 de diciembre de 2026 UTC. Red comprobada con aritmética exacta;
+contracciones calculadas con bosones libres.** En el punto especial,
+al elegir las corrientes que distinguen la carga de la pata de orden 2
+ya no queda un doblete a momento fijo: queda una sola dirección por carga.
+El resto del modelo se separa en un bloque reflejado y otro de orden 3.
+Los dos repartos de cuantos que quedaban pasan las pruebas locales de
+estos bloques; en particular, el oscilador que aparece tiene con qué
+contraerse en cada caso.
+
+Los dos bloques se conectan con el bloque derecho mediante un enlace de
+orden 3 y otro de orden 4. Falta demostrar que su combinación deja pasar
+el coeficiente completo. [Descomposición y selección](agents/dot/MIXED-SIX-A24-PHI6-COMPLEMENT.md).
+
+## Lo más reciente: el bloque derecho del canal tiene una contribución no nula
+
+**13 de diciembre de 2026 UTC. Cota exacta en un toro de control.**
+Los caracteres marcados de las patas de orden 3 y 2 no se cancelan en
+el bloque derecho. Para comprobarlo, usé un toro geométrico con las mismas
+corrientes derechas. Las seis trayectorias más cortas parecen capaces de
+cancelar la contribución principal. Sus fases obligan a que juntas pesen
+como una sola. Incluida la cola, la corrección tiene módulo menor que un
+quinto de la contribución principal. El bloque derecho permitido es único.
+
+Eso resuelve una parte del correlador, no el Yukawa de A₂₄: falta
+el pegado con la parte complementaria y el doblete de la pata de orden 2.
+[Cota y multiplicidad](agents/dot/MIXED-SIX-A24-PHI6-GEOMETRIC-CONTROL.md).
+
+## Lo más reciente: proyectar las seis copias no cancela el cúbico
+
+**13 de diciembre de 2026 UTC. Aritmética exacta y argumento de simetría.**
+En el punto especial de la segunda familia, la pata de orden 3 tiene dos
+momentos posibles y la de orden 2 tiene tres. El giro de orden 6 recorre
+los seis pares y, con las fases del levantamiento incluidas, el correlador
+es el mismo en cada uno. Si se anula el cúbico, no será por sumar esas seis
+copias: basta calcular un par representativo por cada reparto de cuantos.
+
+El cálculo fija también las etiquetas de los vacíos derechos y separa una
+diferencia importante: una pata puede tener etiqueta trivial a la izquierda
+y no a la derecha. Queda calcular el correlador de un representante, no
+sólo sus cargas. No hay todavía deducción de 4D.
+[Vacíos, fases y proyección](agents/dot/MIXED-SIX-A24-PHI6-RIGHT-GROUND.md).
+
+## Lo más reciente: una parte del Yukawa se anula en dos puntos especiales
+
+**13 de diciembre de 2026 UTC. Cargas y niveles comprobados con
+aritmética exacta; anulación por contracción del oscilador.**
+En los dos puntos especiales donde el giro adicional deja fija
+la supercarga, aparece una corriente continua del lado izquierdo.
+Su carga debe sumar cero entre las patas con 1/6, 1/3 y 1/2.
+Al repartir esos cuantos entre los planos de la cuerda, sólo
+seis combinaciones locales pasan esa primera prueba.
+
+Una de las seis se anula aunque conserve la carga: deja un
+oscilador sin momento ni otro oscilador con que contraerse.
+Las otras cinco no están garantizadas; queda aplicar la
+proyección completa y sumar sus contribuciones. Esto identifica
+un canal que falla, no un cero del Yukawa completo.
+[Cargas y prueba de la anulación](agents/dot/MIXED-SIX-A24-PHI6-CURRENT.md).
+
+El pegado del retículo acota además cuál de las cargas puede
+tener la pata de orden 3 en el segundo disco. En el punto
+positivo de la simetría, si las dos patas de órdenes 3 y 2
+ponen sus cuantos en el plano de orden 6, todo ese reparto
+se anula: la alternativa neutral que no tenía el problema
+del oscilador no pasa el pegado. Quedan dos repartos por
+comprobar allí.
+
+## Lo más reciente: una región finita para buscar ceros del Yukawa
+
+**13 de diciembre de 2026 UTC. Geometría y pegado del retículo
+comprobados con aritmética exacta.** En las dos familias que
+conservan el patrón 1/6–1/3–1/2, el parámetro del giro de orden 6
+parecía poder crecer sin límite. Una dualidad lleva cualquier
+punto a un mismo polígono de doce lados. Su radio acotado da
+un límite uniforme para las sumas que intervienen en el
+correlador.
+
+Encontré cuatro tipos de puntos con una simetría de orden 3
+en el cociente común. En uno de la segunda familia, el giro
+intercambia tres bloques de corrientes derechas. Es un sitio
+concreto para verificar si la simetría obliga a que algún
+acoplamiento se anule. Todavía no hemos calculado los ceros
+ni deducido 4D intrínsecas.
+[Región, puntos de simetría y certificado](agents/dot/MIXED-SIX-A24-PHI6-DISK.md).
+
+## Lo más reciente: dos familias de candidatos, no infinitas
+
+**13 de diciembre de 2026 UTC. Descenso aritmético y dualidades
+integrales comprobados.** Después de reducir el giro de orden 3,
+seguían pareciendo posibles infinitas elecciones del giro de
+orden 2. Un cambio conservado por la teoría reduce un entero
+positivo en cada paso y acaba en sólo dos clases. Son las de
+los dos ejemplos que ya tienen un Yukawa físico con cuantos
+1/6, 1/3 y 1/2. Ninguna otra línea de orden 2 de las cuatro
+familias de cargas abre un tercer caso en esta carta.
+
+Para que el cambio conserve todas las cargas hay que actuar
+también en las partes de órdenes 3 y 6. La coordenada de orden 6
+puede cambiar; quedan dos discos representantes y todavía no
+sabemos dónde se anula su coeficiente. Tampoco se deduce 4D
+intrínsecas. [Descenso y certificado](agents/dot/MIXED-SIX-A24-PHI2-DUALITY.md).
+
+## Lo más reciente: el desplazamiento de orden tres no da otro Yukawa
+
+**12 de diciembre de 2026 UTC. Dualidad del retículo comprobada con
+aritmética exacta.** Parecía que alejarse del punto original en el
+plano de orden tres podía dar una tercera realización de los
+cuantos 1/6, 1/3 y 1/2. En la fibra de cargas del Yukawa, todos
+esos puntos se identifican con el original mediante un cambio
+integral de momentos y enrollamientos. No se pierde el acoplamiento:
+se cambia su descripción, sin sumar una teoría nueva.
+
+Para preservar el pegado del retículo no siempre basta actuar
+en el plano de orden tres. En dos clases de paridad hace falta
+girar también el bloque de orden seis, sin mover su parámetro.
+Doce comprobaciones de pegado y cuatro incrementos cubren la
+fibra infinita. Queda por clasificar cuáles de las alternativas
+del bloque de orden dos tampoco son nuevas y cuáles admiten un
+Yukawa realmente distinto. El resultado no deduce 4D.
+[Prueba y certificado](agents/dot/MIXED-SIX-A24-PHI3-DUALITY.md).
+
+## Lo más reciente: qué materia queda y por qué no basta para obtener el Modelo Estándar
+
+**12 de diciembre de 2026 UTC. Espectro y anomalías comprobados
+con aritmética exacta; argumento algebraico para la ruptura.**
+El censo de todos los sectores de los dos vacíos con Yukawa
+1/6–1/3–1/2 eleva las cotas a 210 y 183 pesos quirales cargados.
+La comparación empareja estados con todas las cargas conjugadas,
+no sólo por su tipo de partícula. Las anomalías locales del
+grupo de fuerzas residual se cancelan en ambos casos.
+
+Hay también un obstáculo: no aparece un escalar adjunto, y los
+únicos campos ligeros que transforman bajo SU(11) son
+fundamentales y sus conjugados. Sus valores de fondo sólo pueden
+dejar un factor no abeliano simple. No pueden dejar por separado
+el color y la fuerza débil del Modelo Estándar. Esto no mata
+el Yukawa; indica que haría falta otro punto del espectro o
+un mecanismo distinto, no otra elección de estos mismos campos.
+Con los valores de fondo elegidos, en cada ejemplo pueden
+ganar masa a lo sumo dos pares de fundamentales: quedan
+12 a 14 sabores en el primero y 8 a 10 en el segundo.
+Caen a lados opuestos del número de colores (11); la
+dinámica cuántica del segundo no está descartada por las
+cargas y queda por comprobarla con los singletes del modelo.
+[Censo, control de anomalías y argumento](agents/dot/MIXED-SIX-A24-FI-REPRESENTATIONS.md).
+
+## Lo más reciente: qué distingue al cúbico de materia de un canal de gauge en 6D
+
+**12 de diciembre de 2026 UTC. Argumento de simetría en orbifold
+heterótico libre, comprobado con un censo exacto de cargas.**
+GPT mostró que un canal 6–3–2 con los tres incrementos de energía
+puede existir en seis dimensiones si una pata es un vector.
+Si las tres partículas son de hipermultipletes sin masa del
+volumen, la situación cambia: una corriente del lado derecho
+conserva la suma de las cargas de los dos planos activos. Los
+dos fermiones de materia aportan cero; su escalar aporta una
+unidad con signo. El Yukawa de esfera se anula en 5D y 6D
+dentro de esta clase, incluso si una pata no gira.
+
+En nuestro testigo de A₂₄ la carga sí se cancela en tres
+planos; ninguna de las patas puede ser un vector externo.
+Además, cada subgrupo de orden primo fija un plano distinto,
+mientras que el generador no fija ninguno. Esas condiciones y
+el determinante uno fuerzan los órdenes derechos 6, 3 y 2
+entre tres planos complejos. No explican todavía las
+ocupaciones de la izquierda ni obligan a que esta interacción
+se conserve en cualquier límite. Puede apagarse o permanecer
+en un defecto 4D sin que el volumen sea cuatridimensional.
+[Prueba de la corriente y control](agents/dot/MIXED-SIX-BULK-HYPER-WARD.md).
+
+## Lo más reciente: el segundo Yukawa también sobrevive al reajuste del vacío
+
+**12 de diciembre de 2026 UTC. Espectro, cargas y cancelación FI
+comprobados con aritmética exacta.** Aunque el segundo ejemplo
+ya tenía las tres partículas sin masa, el vacío tenía que
+reajustarse. El soporte anterior no bastaba porque en este
+punto sobreviven dos corrientes de carga adicionales. Encontré
+seis campos con valores de fondo que compensan todas las cargas
+del término de Fayet–Iliopoulos. Al revisar las combinaciones
+permitidas en cualquier orden, ninguna puede inducir una masa
+para las patas de la interacción.
+
+Así el segundo Yukawa sigue no nulo para un reajuste pequeño,
+con al menos 59 pesos quirales cargados en la capa primitiva.
+Se sigue la identidad de las partículas por continuidad, no
+se afirma que su número de oscilador siga siendo exacto tras
+la condensación. Tampoco se deduce 4D.
+[Espectro y certificado del vacío](agents/dot/MIXED-SIX-A24-ALT-FI.md).
+
+## Lo más reciente: el Yukawa de tres cuantos reaparece en otro punto
+
+**12 de diciembre de 2026 UTC. Proyección exacta y transporte
+del correlador por la parte libre de la cuerda.** Una de las
+alternativas que pasaban la neutralidad sí da la interacción.
+En el punto original, una pata de ese canal todavía tiene masa.
+Calculamos el correlador allí, comprobamos que la proyección
+a las tres ocupaciones no lo cancela y seguimos la pata hasta
+el ajuste transversal donde pierde la masa. El factor que
+cambia en el correlador no se anula.
+
+El nuevo punto está en el primer borde aritméticamente
+permitido y tiene menos corrientes derechas que el
+original, además de una línea de momentos de clase
+cuadrática distinta. Las tres partículas sin masa y
+sus cuantos de 1/6, 1/3 y 1/2 no son exclusivos del
+primer ejemplo. Las tres alternativas del primer borde
+son equivalentes entre sí por una simetría que respeta
+la proyección. No se ha calculado el reajuste FI
+del segundo ejemplo ni se han deducido cuatro dimensiones.
+[Cálculo y controles](agents/dot/MIXED-SIX-A24-ONE-CYCLE-ALT-YUKAWA.md).
+
+## Lo más reciente: cuatro ternas pasan las cargas; sólo una puede estar cerca
+
+**12 de diciembre de 2026 UTC. Enumeración y normas exactas.**
+En la familia de orden 6 del Yukawa con tres cuantos, ya sabíamos
+que conservar las tres partículas sin masa restringe cuatro
+ajustes internos. Ahora recorrimos todas las cargas compatibles
+con el presupuesto de energía, aunque la partícula correspondiente
+no estuviera sin masa en el punto inicial. Sólo cuatro ternas
+pasan la neutralidad: la que ya tiene un Yukawa comprobado y
+tres alternativas aritméticas.
+
+Las alternativas no se pueden acercar arbitrariamente al disco
+original. Las normas de la red dan una región explícita en que no
+puede haber otro disco con el acoplamiento. Los primeros puntos
+alternativos tienen menos corrientes derechas que el padre
+original; no son el mismo punto escrito con otras coordenadas.
+Aún falta calcular si allí hay un correlador no nulo. No se
+deducen cuatro dimensiones del espacio-tiempo.
+[Censo de cargas, fibras y test](agents/dot/MIXED-SIX-A24-ONE-CYCLE-DISCS.md).
+
+## Lo más reciente: el Yukawa sin masa sólo puede vivir en discos de orden 6
+
+**12 de diciembre de 2026 UTC. Masas exactas y selección de
+cargas comprobada con código.** En el modelo de un ciclo hay
+seis ajustes reales de la métrica compatibles con el giro.
+Si se mueven los dos de orden 3, la pata de grado 1/2
+gana masa; si se mueven los dos de orden 2, la de 1/3
+gana masa. En este segundo caso sobreviven tres sustitutas
+sin masa, pero los momentos exigidos por sus cargas
+ya gastarían más energía de la que permite la pata de 1/2.
+
+La última exclusión no depende de usar la capa original:
+incluso si aparecen nuevos estados sin masa lejos, cada una
+de esas dos patas debe fijar su respectivo par de ajustes
+en valores aislados. El canal sólo puede vivir en discos
+de orden 6, de los que sólo hemos confirmado el original.
+No hay aquí un potencial que fije los ajustes ni una
+demostración de que el espacio-tiempo sea 4D.
+[Masas, regla de selección y test](agents/dot/MIXED-SIX-A24-ONE-CYCLE-LOCUS.md).
+
+## Lo más reciente: ni una trayectoria irracional abre un radio en la familia marcada
+
+**12 de diciembre de 2026 UTC. Demostración aritmética y matrices
+comprobadas con código exacto.** Antes sabíamos que el marco del
+Yukawa de tres cuantos no tenía una dirección nula racional
+compatible con el giro. Ahora probamos algo directamente espectral:
+no se puede hacer aparecer una torre de partículas ligeras al
+ajustar ninguna de las seis deformaciones toroidales de ese marco.
+
+Los bloques de órdenes 1, 2, 3 y 6 tienen contribuciones de norma
+que se pueden compensar en la diferencia entre izquierda y derecha,
+pero no en la suma de energías. En cada bloque no nulo, los primos
+2 y 3 impiden que esa contribución se anule y la red fija su
+cuantización. Esto da una cota uniforme para momentos y para el
+número de estados bajo cualquier corte fijo en unidades de cuerda,
+incluidos los sectores torcidos. Las métricas forman un cociente
+compacto bajo las dualidades de red que respetan el giro.
+
+No se impide que una partícula concreta se haga sin masa. Tampoco
+se cubren otros marcos, el espacio de vacíos tras FI ni duales
+ajenos a estas deformaciones. El resultado fortalece el caso
+sin límite de dimensión grande **en esta familia**, no deduce
+cuatro dimensiones. [Demostración y test exacto](agents/dot/MIXED-SIX-A24-ONE-CYCLE-GAP.md).
+
+## Lo más reciente: el Yukawa de tres cuantos sobrevive en un vacío perturbativo
+
+**12 de diciembre de 2026 UTC. Certificado exacto de cargas y análisis
+de continuidad del correlador.** Cinco campos cancelan el término de
+Fayet–Iliopoulos del modelo de un ciclo, y las cargas y los sectores
+excluyen fuentes F en su soporte. El cálculo deja sólo dos maneras
+posibles de dar masa a una pata del Yukawa. Cada una tiene una sola
+compañera; al elegir la orientación de dos copias de un campo y seguir
+la tercera pata en el núcleo de su matriz de masa, las tres siguen
+sin masa y su acoplamiento sigue no nulo.
+
+La cota conservadora después de la ruptura es de 130 pesos quirales
+no emparejados. El argumento vale a acoplamiento débil y para una
+deformación pequeña. No conserva necesariamente la ocupación exacta
+como etiqueta tras dar los valores de vacío: se siguen los tres
+campos desde el correlador de 1/6, 1/3 y 1/2. Tampoco deduce cuatro
+dimensiones ni reproduce el Modelo Estándar.
+[Cálculo](agents/dot/MIXED-SIX-A24-ONE-CYCLE-FI.md).
+
+## Lo más reciente: un Yukawa ocupa las tres vibraciones 1/6, 1/3 y 1/2
+
+**12 de diciembre de 2026 UTC. Correlador físico explícito y pruebas
+exactas de red.** Una variante de A24 con un solo ciclo de seis tiene
+tres estados sin masa que ocupan, en la misma base de corrientes,
+1/6, 1/3 y 1/2, respectivamente. Sus momentos y cargas internas
+pasan la proyección y se conservan en el correlador. El acoplamiento
+es distinto de cero: no se ha inferido sólo de la coincidencia entre
+frecuencias.
+
+La red también distingue esta variante de las anteriores. Hay una
+obstrucción racional a agrandar los seis radios conservando el giro:
+el rango máximo en las bases toroidales de este padre es tres, y es
+cero en la base de las tres vibraciones. Esto no descarta otras
+descripciones de la teoría ni deduce cuatro dimensiones. Tampoco se
+ha comprobado el vacío tras compensar FI.
+[Correlador y red](agents/dot/MIXED-SIX-A24-ONE-CYCLE-YUKAWA.md) ·
+[Cota general por paridades](agents/dot/MIXED-SIX-A24-PARITY-BOUND.md).
+
+## Lo más reciente: una variante de A24 activa juntas las vibraciones 1/6 y 1/3
+
+**12 de diciembre de 2026 UTC. Dos cálculos de espectro y un correlador
+explícito.** Cambiar la base de corrientes no bastaba en el A24 original:
+se comprobaron todos los ciclos posibles de una Cartan estable por el mismo
+giro y la pata primitiva seguía en el suelo. Cambiar siete fases del
+desplazamiento sí cambia el resultado. En la nueva variante hay 32 estados
+sin masa con un cuanto 1/6, y un Yukawa físico 6–3–2 con un cuanto 1/6
+en la primera pata y uno 1/3 en la segunda. Ambas masas y la tercera
+se pueden seguir al iniciar el cambio de radios.
+
+El 1/2 de la tercera pata queda excluido a nivel sin masa en la misma
+Cartan: consumiría todo el peso disponible, pero una carga fija obliga
+a reservar parte de ese peso para momento. El nuevo modelo conserva un
+SU(3) a radio genérico, aunque los 96 estados del sector primitivo son
+singletes bajo él. El vacío y el acoplamiento con los tres modos siguen
+abiertos. [Variante](agents/dot/MIXED-SIX-A24-SPECTATOR-SHIFT.md) ·
+[Obstrucción del desplazamiento anterior](agents/dot/MIXED-SIX-A24-CARTAN-VACUA.md).
+
+## Lo más reciente: A24 tiene un Yukawa 6–3–2, pero no ocupa el modo 1/6
+
+**12 de diciembre de 2026 UTC. Correlador físico en el punto mejorado,
+con pesos y proyecciones comprobados exactamente.** Conjugué la parte
+bosónica derecha del giro a un desplazamiento. Los tres vértices se
+vuelven exponenciales; se pueden comprobar simultáneamente los momentos
+de las dos mitades de la cuerda y las cargas de los fermiones. Hay 48
+entradas no nulas en la base calculada. Una combinación de las tres
+patas mantiene los niveles sin masa bajo ambos cambios de radios y
+su acoplamiento es no nulo al iniciar la deformación.
+
+El resultado separa dos preguntas. Sí hay una interacción entre los
+sectores de órdenes 6, 3 y 2. Pero en la base que permite agrandar
+los radios, los 64 estados sin masa del sector de orden 6 están
+en el suelo de osciladores: no hay un cuanto 1/6 ocupado. Queda
+abierta la interacción marcada por las tres frecuencias y el
+transporte del Yukawa tras ajustar el vacío.
+[Cálculo y controles](agents/dot/MIXED-SIX-A24-TORAL-YUKAWA.md).
+
+## Lo más reciente: A24 conserva quiralidad después de ajustar el vacío perturbativo
+
+**12 de diciembre de 2026 UTC. Certificado exacto de cargas y análisis
+perturbativo del vacío.** Dos singletes que permanecen sin masa en los
+caminos de seis radios cancelan el término de Fayet–Iliopoulos. Al
+darles valor, no se puede formar un término que genere una fuente F
+en el superpotencial perturbativo de los campos sin masa. Para
+potencias bajas se comprueban las cargas por enumeración; las altas
+no pueden compensar la carga de los singletes.
+
+Los dos valores rompen dos direcciones abelianas. Después de tener
+en cuenta ambas y de contar conservadoramente todos los compañeros
+posibles de helicidad opuesta, quedan **al menos 36 pesos quirales**
+sin emparejar. Es una rama a acoplamiento débil, no una estabilización
+no perturbativa. Tampoco hay aquí un SU(3) de color ni un Yukawa 6–3–2
+calculado. [Certificado y alcance](agents/dot/MIXED-SIX-A24-FI-BRANCH.md).
+
+## Lo más reciente: el candidato quiral A24 tiene dos caminos hacia seis radios grandes
+
+**12 de diciembre de 2026 UTC. Construcción y enumeración exactas de redes.**
+En la primera descripción, el operador gira a la derecha y sólo introduce
+fases a la izquierda; no se puede emparejar ningún radio invariante en esa
+base de corrientes. En el punto de simetría ampliada se puede cambiar de
+base sin cambiar la teoría. El operador conjuga entonces dos ciclos de seis
+izquierdos con el giro derecho y aparecen seis direcciones que se pueden
+agrandar conjuntamente.
+
+Dos maneras de emparejar el mismo plano con el lado derecho conducen a
+redes residuales distintas: D16+ y E8 por E8. En ambas, el álgebra genérica
+del camino pierde los SU(3) del punto especial. Los 64 estados sin masa
+del sector primitivo mantienen sus niveles: el cambio de tamaño no actúa
+sobre sus momentos fijos. Una carga conservada los separa de todos los
+otros sectores, así que no pueden emparejarse antes de cancelar el término
+FI. Falta saber qué queda en un vacío supersimétrico y calcular un Yukawa. [Construcción y pruebas](agents/dot/MIXED-SIX-A24-CUSP.md).
+
+## Lo más reciente: el Yukawa del triplete persiste a gran área finita
+
+**12 de diciembre de 2026 UTC. Argumento de teoría conforme libre, con pesos
+y cálculo de la cubierta comprobados en código.** En la segunda realización
+pura, las tres partículas sin masa siguen interactuando si se agrandan juntos
+los toros lo suficiente, manteniendo fijas sus proporciones. La demostración no
+confunde el primer mapa posible con el primero que sobrevive: se suman los
+mapas de igual acción con todas sus fases. Si todas esas sumas se cancelaran,
+también se anularía el acoplamiento original, que ya se calculó. La primera
+suma no nula termina dominando cuando las áreas son grandes.
+
+La interacción se debilita exponencialmente: los modos marcados no reciben
+contribuciones de mapas constantes. No se conoce el umbral ni se excluyen
+ceros intermedios. [Derivación para la fila II](agents/dot/MIXED-SIX-GEPNER-TRIPLET-LARGE-AREA.md).
+Esto establece la persistencia a gran área finita en un modelo convencional,
+no una predicción de 4D intrínseca.
+
+## Lo más reciente: el triplete conserva los niveles sin masa a cualquier área finita
+
+**12 de diciembre de 2026 UTC. Conteo exacto y argumento de teoría conforme.**
+En el dual afín había nueve posibles convenciones ordinarias de fase.
+El índice de los sectores torcidos excluye seis: el espejo necesita
+Euler 48 y esas seis dan 24. Las otras tres se convierten en la misma
+clase geométrica al seguir también las traslaciones enteras de la cuerda.
+La redefinición de fase se debe aplicar a los vértices marcados.
+
+Las tres patas conservan niveles sin masa al agrandar los toros.
+Dos están giradas en todas las direcciones; en la tercera la única
+dirección compleja sin giro ni traslación está en su vacío bosónico.
+Así no aparece energía de momento ni de enrollamiento al cambiar
+las áreas. La existencia de esos niveles no basta para decidir si el
+Yukawa se anula. [Fases, cuenta y transporte](agents/dot/MIXED-SIX-GEPNER-TRIPLET-AFFINE-PHASE.md).
+
+## Lo más reciente: el triplete natural también admite dimensiones internas ordinarias
+
+**12 de diciembre de 2026 UTC. Construcción de red y pruebas exactas en código.**
+La segunda realización pura del acoplamiento añade un ciclo de orden tres
+en el triplete que no se intercambia. El doble cociente ahora conserva
+esa acción: en el dual son dos traslaciones ligadas, cada una de un
+toro del par y del tercero. No equivale a eliminar el ciclo o a
+cocientar el tercer toro por separado.
+
+Se probó que cualquier carácter cúbico que conmute con la rotación
+del toro se puede convertir en una traslación ordinaria, mediante un
+cambio entero del campo B o una dualidad en sus dos círculos. Queda
+un cociente afín con un régimen de gran volumen. No se ha fijado la
+clase de torsión discreta en la convención geométrica ni se han seguido
+hasta gran volumen los tres estados del Yukawa. El resultado sí dice
+que tampoco esta segunda realización pura obliga a abandonar las seis
+dimensiones internas. [Construcción](agents/dot/MIXED-SIX-GEPNER-TRIPLET-AFFINE-DUAL.md).
+
+## Lo más reciente: el Yukawa marcado se mantiene entre Fermat y Hesse
+
+**12 de diciembre de 2026 UTC. Argumento de teoría conforme libre, con
+comprobaciones exactas en código.** Antes comprobamos que los tres estados
+seguían sin masa. Ahora, en el dual de tres toros, los pesos y las cargas
+fijan qué vibraciones entran en su acoplamiento. Las tres derivadas del
+par de toros tienen la misma orientación: no pueden contraerse unas con
+otras y sólo leen la pendiente cúbica de los mapas clásicos. En el tercer
+toro hay otro factor cúbico que no cambia con la deformación.
+
+Las fases distintas de los tres estados dejan una sola suma de
+pendientes. Su primer término domina la cola de enrollamientos;
+el factor del tercer toro no puede ser cero porque el acoplamiento
+ya se calculó directamente en Fermat. Con la identificación estándar
+de la curva de Hesse, el mismo canal sigue no nulo para todo el
+intervalo real de 0 a 6. La marca incluye el vacío del segundo trío
+en la pata de orden 3: sin esa condición habría otro candidato
+fermiónico al mismo peso.
+
+[Derivación y pruebas](agents/dot/MIXED-SIX-GEPNER-HESSE-YUKAWA.md).
+Esto establece la persistencia de un acoplamiento entre singletes,
+no la de todo el tensor ni la de materia del Modelo Estándar. Como
+la explicación usa una compactificación dual convencional, no
+deduce que el espacio-tiempo sea intrínsecamente 4D.
+
+## Lo más reciente: las ondas marcadas evitan una cancelación exacta del par de toros
+
+El carácter cuántico de los dos primeros tríos se vuelve una
+traslación simultánea en el dual geométrico. Las tres patas
+marcadas tienen caracteres distintos, incluso al permitir el
+cambio de fase común del levantamiento. En el bloque clásico
+sin derivadas seleccionan una diferencia de sumas que no se
+anula en el rango estudiado. La suma que elegirían caracteres
+iguales sí tiene un cero modular exacto en Fermat.
+
+**Caracteres y bloques de Fourier comprobados.**
+[Ondas del par de toros](agents/dot/MIXED-SIX-GEPNER-FIXED-WAVES.md).
+Esto elimina esa cancelación concreta, no todas las del
+Yukawa completo: faltan el tercer toro y las contracciones.
+
+## Lo más reciente: las dos cubiertas geométricas dan la misma suma de enrollamientos
+
+Enumeré las soluciones clásicas del canal marcado en el dual
+toroidal. La cubierta de género dos se reduce, para el giro
+correcto, a un cociente elíptico de grado dos. Las dos partes
+del canal se cuentan con la misma red triangular. Hay 27
+ternas de puntos fijos permitidas antes de proyectar, y sólo
+tres admiten un mapa constante en ambas partes.
+
+**Geometría y cotas de series comprobadas.**
+[Sumas clásicas del canal](agents/dot/MIXED-SIX-GEPNER-GEOMETRIC-THETA.md).
+Un bloque simple permitido no se cancela con su propia cola
+en el régimen indicado. No hemos calculado aún la suma de
+bloques con las ondas físicas del Yukawa.
+
+## Lo más reciente: la fila I tiene un límite convencional de gran volumen
+
+Una dualidad T en cada uno de los tres toros convierte los giros
+cuánticos en rotaciones geométricas y conserva el intercambio.
+La acción entera y la comparación de espines dan el cociente
+toroidal lineal con inserción heterótica estándar. Se pueden
+aumentar las tres áreas internas sin romper ese grupo.
+
+**Dualidad de red, espín y acción geométrica comprobadas.**
+[Descripción de gran volumen](agents/dot/MIXED-SIX-GEPNER-GEOMETRIC-DUAL.md).
+Esta fila de Hesse no es evidencia independiente de cuatro
+dimensiones intrínsecas. La equivalencia tampoco fija, sin
+otro cálculo, el Yukawa marcado a lo largo de la deformación.
+
+## Lo más reciente: las tres patas conservan un nivel sin masa durante Hesse
+
+El giro cuántico convierte las patas de orden seis y dos del
+Yukawa en dos sectores completamente torcidos. La pata de
+orden tres deja un toro libre, pero está en su vacío. Así,
+ninguna de las tres recibe energía de momento al cambiar
+la forma de los toros. El cambio de Hesse es una deformación
+de corrientes libres en toda la rama lisa.
+
+**Transporte de sectores y constancia de pesos.**
+[Patas sin masa](agents/dot/MIXED-SIX-GEPNER-QUANTUM-TRANSPORT.md).
+Se conservan los subespacios, no una base única dentro de ellos.
+Esto no fija el valor del Yukawa entre los extremos.
+
+## Lo más reciente: el giro cuántico mezcla momento y enrollamiento
+
+En Fermat identifiqué la simetría del toro padre directamente en
+sus corrientes. La acción entera de orden tres mezcla momento
+y enrollamiento; gira en sentidos opuestos las ondas izquierdas
+y derechas. En esta base fija el módulo de Kähler y permite
+cambiar la estructura compleja, que es lo que hace localmente
+la deformación de Hesse.
+
+**Acción de red y corrientes comprobadas.**
+[Giro cuántico del toro padre](agents/dot/MIXED-SIX-GEPNER-QUANTUM-NARAIN.md).
+El peso 1/6 del suelo torcido de un toro no equivale al
+oscilador 1/6 del Yukawa original. Falta trasladar los
+vértices completos y sus fases de proyección.
+
+## Lo más reciente: tres toros explícitos detrás de toda la familia de Hesse
+
+Añadí provisionalmente dos graduaciones de orden tres para obtener
+un modelo padre. Tiene una cámara con tres curvas elípticas a lo
+largo de todo Hesse. Un recociente por la simetría cuántica exacta
+recupera el modelo original y conserva el intercambio de orden dos.
+Aunque las cúbicas sin cocientar coinciden en ambos extremos, el
+invariante de dos toros del padre cambia de 0 a −12 288 000.
+
+**Doble cociente exacto y geometría comprobada.**
+[Padre elíptico de Hesse](agents/dot/MIXED-SIX-GEPNER-HESSE-PARENT.md).
+La simetría cuántica no se puede sustituir por una traslación
+geométrica en cada toro conservando su acción sobre los estados
+protegidos. Falta su acción sobre la red física y el Yukawa.
+
+## Lo más reciente: el Yukawa marcado de Fermat tiene seis términos
+
+Completé el recuento de las tres patas manteniendo fijas sus marcas
+derechas. Entre los espacios de dimensiones 3, 3 y 7 hay seis
+entradas no nulas; los rangos del tensor son (3, 2, 4). Una
+sola terna comparte los factores espectadores completos del
+Yukawa de Hesse. Es la terna no nula hallada antes, ahora
+seleccionada sin usar el valor del acoplamiento.
+
+**Tensor exacto y regla de selección por simetría.**
+[Recuento y deformación](agents/dot/MIXED-SIX-GEPNER-FERMAT-TENSOR.md).
+Una simetría cúbica de Fermat prohíbe la corrección lineal local,
+pero permite términos de orden superior. Falta demostrar la
+continuidad de los estados y calcular la variación permitida.
+
+## Lo más reciente: el Yukawa también es no nulo en Fermat, con otro reparto de modos
+
+Encontré una terna física de singletes en el extremo de Fermat con
+las mismas marcas derechas del cúbico de Hesse. Los momentos conservan
+la carga en cada una de las cinco cubiertas y la única contracción
+de oscilador, la de 1/2, es no nula. En Fermat no hacen falta los
+cuantos 1/6 y 1/3 de los vértices de partida: aquí sus dos patas son
+estados de momento de la red sin oscilador.
+
+**Amplitud de esfera no nula con pesos y cargas comprobados.**
+[Yukawa de Fermat](agents/dot/MIXED-SIX-GEPNER-FERMAT-YUKAWA.md).
+Hay acoplamientos en ambos extremos. Falta demostrar que son la
+continuación de una misma terna y traducirla al modelo geométrico.
+
+## Lo más reciente: el modo 1/6 no llega como oscilador a Fermat
+
+Seguí la pata de orden seis del Yukawa fijando su estado derecho y
+la misma imagen de flujo izquierdo. En el extremo de Fermat hay
+exactamente tres singletes físicos en esa imagen. Sus momentos
+ya consumen todo el peso permitido: ninguno admite el oscilador
+1/6 del punto de partida. En la reflexión NS, su rótulo espejo
+difiere del quiral sólo por una escala que desaparece en el cociente.
+
+**Cota exacta, proyecciones y pesos comprobados.**
+[La pata de orden seis en Fermat](agents/dot/MIXED-SIX-GEPNER-FERMAT-R.md).
+Se descarta transportar el oscilador tal cual. No se descarta
+que una combinación de los tres singletes conserve el acoplamiento.
+
+## Lo más reciente: el espejo pasa la proyección heterótica en Fermat
+
+Calculé las trazas con espines izquierdo y derecho independientes.
+El espejo invierte la carga derecha y sólo introduce un signo en el
+bloque derecho periódico en ambos ciclos. En cuatro dimensiones,
+reflejar un fermión transversal exterior aporta exactamente el
+mismo signo. Los dos se cancelan antes de sumar los bloques de la
+proyección de Gepner; la parte izquierda de calibre no se altera.
+
+**Identidad analítica con coeficientes comprobados exactamente.**
+[Espectro heterótico en el punto de Fermat](agents/dot/MIXED-SIX-GEPNER-HETEROTIC-MIRROR.md).
+Coincide el espectro graduado (tras reflejar la helicidad), no se ha
+trasladado aún la amplitud de las tres vibraciones. El próximo paso
+es estudiar sus productos torcidos y qué cambia al deformar el punto.
+
+## Lo más reciente: el espejo coincide más allá de los estados protegidos
+
+En el punto de Fermat, invertir los momentos derechos
+intercambia las dos redes del candidato de Gepner y
+su espejo. Comparé las trazas completas en el toro
+con espín común. Pesos y cargas encajan, incluida
+la permutación residual. La única diferencia es un
+signo cuando ambos ciclos son periódicos.
+
+**Identidad de redes y trazas con comprobaciones exactas.**
+[Espejo con espín](agents/dot/MIXED-SIX-GEPNER-SPIN-MIRROR.md).
+También se identifica el producto local sin torsión de
+permutación. Es una prueba más fuerte que coincidir
+en el número de estados protegidos. Falta comparar
+los productos torcidos y trasladar los vértices
+heteróticos de las tres vibraciones al espejo con
+cámara geométrica.
+
+## Lo más reciente: el candidato A24 pasa la proyección de quiralidad
+
+La proyección conserva los 64 pesos del sector generador;
+48 tienen pesos bajo tres factores SU(3). Los de carga
+completamente opuesta sólo aparecen con la helicidad
+CPT opuesta: no forman parejas vectoriales. Si se
+olvidan las cargas adicionales, el balance de tripletes
+y antitripletes sí se cancela al sumar todos los sectores.
+
+**Proyección y control de anomalías exactos.**
+[Espectro proyectado y prueba](agents/dot/MIXED-SIX-A24-PROJECTED-INDEX.md).
+El índice abeliano restante cumple la forma de
+Green–Schwarz. Esto deja un candidato con materia quiral
+cargada, no un espectro del Modelo Estándar ni un vacío
+estable. La amplitud con las tres vibraciones sigue siendo
+un resultado separado de Gepner.
+
+## Lo más reciente: una red distinta aporta pesos de color candidatos
+
+Comprobé un desplazamiento de orden seis en la red A24
+como contraste con los casos de Astra sin pesos de color.
+En la capa de masa del sector generador hay 64 vectores:
+48 llevan pesos bajo tres posibles factores SU(3).
+No son todavía 48 partículas confirmadas, ni se ha
+identificado ninguno de esos factores con el del Modelo
+Estándar.
+
+**Enumeración exacta y controles de red.**
+[Capa de masa, pesos y pegado](agents/dot/MIXED-SIX-A24-COLOUR-SHELL.md).
+También calculé las capas de las otras potencias, para
+poder verificar la proyección sin buscar otra red.
+Faltan las trazas con fase de espín y el índice quiral.
+Este cálculo no sustituye al Yukawa 6–3–2 obtenido por la
+vía de Gepner.
+
+## Lo más reciente: un segundo espectro realiza el Yukawa de tres osciladores
+
+Cambié las dos piezas pequeñas de la cubierta por una
+que conecta tres copias. Volví a obtener un Yukawa no
+nulo con una vibración ocupada por pata: 1/6, 1/3 y 1/2.
+No es el mismo espectro con otros nombres: el recuento
+de estados protegidos pasa de 104 a 56.
+
+**Cálculo físico de mundohoja con comprobaciones exactas.**
+[Segunda realización y cargas](agents/dot/MIXED-SIX-GEPNER-TRIPLET-YUKAWA.md).
+En la nueva cubierta, la corrección por el cambio de
+coordenada reduce la contribución del modo 1/2, pero
+no la anula. Los tres estados son singletes de E6,
+aunque llevan cargas de otra simetría que suman cero.
+La interacción no selecciona un espectro único ni
+prueba por sí sola que la teoría sea intrínsecamente 4D.
+
+## Lo más reciente: el giro que fija las tres patas puede impedir cambiar el volumen
+
+Comprobé si las acciones con cúbico 6–3–2 tienen una
+deformación de volumen que conserve la graduación común.
+En 12 de las 15 no hay ninguna; en las otras tres hay
+dos direcciones de tipo Kähler invariantes, aunque eso
+no basta para construir una fase geométrica.
+
+**Cálculo exacto con un límite preciso.**
+[Caracteres y consecuencia geométrica](agents/dot/MIXED-SIX-QUANTUM-VOLUME.md).
+Al convertir una clase del anillo B en una deformación
+física, el flujo espectral cambia su fase. Sin ese paso
+se pasaría por alto el ajuste en tres variantes.
+Para el modelo del Yukawa con tres vibraciones sí hay
+obstrucción: no puede llegar de forma regular a gran
+volumen conservando esa graduación como simetría
+geométrica y sin que cambie el número de marginales.
+No descarta una geometría que rompa la graduación o
+la realice de otra manera.
+
+## Lo más reciente: las tres vibraciones sí se acoplan entre singletes
+
+En el modelo de nueve factores mínimos encontré otro
+Yukawa 6–3–2. Esta vez las tres patas son singletes de E6,
+no las patas de materia limitadas por la cota anterior.
+Cada una lleva exactamente un oscilador neutro ocupado:
+1/6, 1/3 y 1/2. La clave fue cambiar la imagen de flujo
+izquierda de la pata de orden seis: así se conserva el
+momento interno por separado en las tres cubiertas.
+
+**Cálculo físico de mundohoja, con pesos, proyección
+relativa y contracciones comprobados.**
+[Estados y amplitud](agents/dot/MIXED-SIX-GEPNER-SINGLET-YUKAWA.md).
+En la cubierta de seis hojas, el producto de las dos
+vibraciones da 4/3 y la contracción directa resta 1.
+Queda 1/3, no cero. La cubierta de dos hojas aporta
+otro factor no nulo para la vibración 1/2. Esto realiza
+el patrón sin escoger una geometría compacta al construir
+los estados; no demuestra que esa misma teoría carezca
+de una fase geométrica ni que los primos por sí solos
+obliguen a cuatro dimensiones.
+
+## Lo más reciente: el cúbico protegido da un Yukawa, pero sin vibración 1/6 neutra
+
+Construí las tres patas del Yukawa de materia mediante
+el mapa heterótico estándar de Gepner. Dos son fermiones
+y la tercera, un escalar. Sus pesos físicos y sus cargas
+encajan, y el factor de gauge no anula el cúbico. Con la
+identificación usual del anillo B con el anillo quiral,
+el resultado se traslada a las quince acciones marcadas
+del cálculo anterior.
+
+**Argumento físico con pesos y cargas comprobados de
+forma exacta.** Las patas de la representación de materia
+de E6 ya tienen el peso mínimo que permiten sus cargas.
+Quitarles un oscilador neutro supuestamente ocupado
+dejaría un estado por debajo de ese mínimo. Por tanto
+este Yukawa no realiza tres ocupaciones fraccionarias.
+[Construcción y límite](agents/dot/MIXED-SIX-GEPNER-VERTICES.md).
+Un singlete verdadero de E6 evita esa cota: hay un
+candidato de orden 6 que cabe por peso y carga. Falta
+comprobar su proyección y si se acopla a las otras patas.
+
+## Lo más reciente: el cúbico 6–3–2 sobrevive en quince acciones protegidas
+
+Un giro puede actuar sólo por fases, sin mover ningún
+factor, y aun así ser físicamente distinto de la identidad.
+Eso abre una cuarta forma de combinar los nueve factores
+mínimos que no aparecía al pedir permutaciones fieles.
+Con ella hay 23 acciones lineales fieles etiquetadas en
+la familia, sin torsión discreta. Quince dan un cúbico
+protegido no nulo entre las patas marcadas; las otras
+ocho no tienen la pata quiral de orden tres. El resultado
+incluye cuatro pares distintos de números de Hodge en los
+casos con cúbico.
+
+**Cálculo exacto y probado con código.**
+[Tabla y producto sector por sector](agents/dot/MIXED-SIX-MONOMIAL-CUBIC.md).
+El recuento no dice que sean quince teorías inequivalentes.
+Tampoco prueba tres osciladores ocupados en esta familia:
+la pata de orden seis es un estado fundamental quiral
+del sector torcido. El siguiente paso es comprobar qué
+patas se levantan al espectro físico y a un vértice heterótico.
+
+## Lo más reciente: una fase que compense el signo no abre D = 5
+
+Permití que los giros combinen permutaciones con fases internas.
+En la serie A, si hubiera cinco dimensiones, el único modo
+de compensar el signo impar del ciclo de seis sería un factor
+cuártico con fase −1. Pero el estado tendría carga derecha
+mínima 5/6 + 1/4 = 13/12. Es demasiado para la pata quiral
+sin masa, que necesita carga uno. La cota D = 4 sobrevive.
+
+**Cálculo exacto con hipótesis explícitas.** En cuatro
+dimensiones esa condición vuelve a forzar nueve factores
+mínimos y una pata r que se puede hacer pura por conjugación.
+En el resto del grupo sí quedan fases: 9, 3 y 3 clases
+lineales en las tres acciones anteriores, manteniendo fijas
+las etiquetas. [Demostración y pruebas](agents/dot/MIXED-SIX-MONOMIAL-DIMENSION.md).
+Falta decidir cuáles admiten las tres patas físicas y su
+cúbico. No se han deducido estas hipótesis de los primos solos.
+
+## Lo más reciente: el orden seis fija D = 4 en una clase algebraica
+
+Si el modo primitivo 1/6 se realiza por una permutación pura de
+seis factores supersimétricos, conservar el generador de flujo
+espectral del modelo de partida obliga a que la permutación
+total sea par. El ciclo de seis es impar: necesita otro ciclo
+par disjunto. Participan al menos ocho factores. Cada uno cuesta
+al menos una unidad de carga central. En una cuerda RNS crítica
+no queda sitio para cinco dimensiones de espacio-tiempo; exigir
+un gravitón propagante deja cuatro.
+
+**Demostración condicional, sin contar coordenadas internas.**
+La condición de que la pata de orden seis sea quiral y sin masa
+satura la cota: los ciclos tienen longitudes seis y dos, ambos
+de nivel uno. Queda una unidad de carga central; en la serie A
+da el noveno factor mínimo. En nueve factores hay exactamente
+tres acciones fieles compatibles. Las dos nuevas tienen
+espectros protegidos distintos, pero aún no calculé sus cúbicos.
+[Hipótesis, demostración y pruebas](agents/dot/MIXED-SIX-PERMUTATION-DIMENSION.md).
+
+Esto no deduce de los primos por sí solos que la acción deba
+ser una permutación pura, ni que el modo 1/6 esté ocupado.
+
+## Lo más reciente: el espejo lleva el giro de orden tres al centro
+
+Seguí las tres inserciones, no sólo sus números de Hodge. El
+producto protegido de Gepner conserva rango tres hasta el
+extremo de Fermat. Los polinomios siguen restringiendo a la
+misma clase superior en tres variables, sin depender del
+parámetro que se deforma.
+
+**Cálculo exacto de estados y fases.** En el candidato espejo,
+la pata de orden tres se vuelve el giro central z; las otras
+dos quedan en z⁻¹A y A. Es una terna conmutativa, distinta de
+la no conmutativa del Yukawa con tres osciladores. En el
+origen del cociente, la terna conmutativa tiene un producto
+topológico de grado cero no nulo.
+[Mapa de los rótulos y pruebas](agents/dot/MIXED-SIX-GEPNER-MARKED-MIRROR.md).
+
+No se ha identificado cada vértice físico del espejo ni
+calculado sus correladores completos. En este resultado la
+pata de orden seis sigue en su suelo quiral, sin ocupar el
+modo 1/6. La coincidencia no es otra prueba de 4D intrínseca.
+
+## Lo más reciente: el candidato espejo de Gepner llega al cociente toroidal lineal
+
+El par de Hodge invertido no era el único indicio. Tras reescribir
+los giros de tres como fases y deformar dos cubos de manera
+simétrica, calculé el grupo dual de fases. El candidato reproduce
+el espectro protegido espejo por separado en los sectores con
+y sin el intercambio de orden dos.
+
+**Cuenta exacta y fase geométrica construida.** La fase positiva
+del modelo gauge del candidato tiene tres curvas elípticas.
+Al dividir por una traslación libre de orden tres, queda
+exactamente la acción toroidal lineal que ya estudiamos,
+incluida la inversión del tercer toro en el intercambio.
+[Derivación y pruebas](agents/dot/MIXED-SIX-GEPNER-MIRROR.md).
+
+Eso explica la relación a nivel protegido y da una fase
+geométrica del candidato dual. Aún no identifica los vértices
+marcados ni prueba que el cúbico concreto del Gepner de partida
+sea el reflejo del anterior. No lo cuento como una confirmación
+independiente de cuatro dimensiones.
+
+## Lo más reciente: el nuevo cociente de Gepner sí tiene una dirección de tipo Kähler
+
+Calculé los 27 sectores por clases de conjugación, no sólo los tres
+del cúbico. El anillo B protegido tiene 104 estados; en notación de
+Hodge, el par es (1,49). El único estado de tipo Kähler aparece en
+un sector nuevo, que combina el giro de orden dos con la fase
+diagonal de orden tres. El Gepner anterior al cociente tenía
+el par (0,84).
+
+**Cuenta exacta, reproducida de dos maneras.** Esa dirección
+lleva carga bajo la simetría cuántica diagonal. No hay un modo
+infinitesimal de ese tipo que preserve esa simetría. Las tres
+patas del cúbico 6–3–2, en cambio, son neutras.
+[Tabla y comprobación](agents/dot/MIXED-SIX-GEPNER-HODGE.md).
+
+El modelo toroidal lineal tiene los números invertidos, (49,1).
+Es un motivo para comprobar una posible relación espejo, no una
+prueba de equivalencia. Aún no se sigue de aquí una fase
+geométrica, ni una teoría intrínsecamente cuatridimensional.
+
+## Lo más reciente: el canal 6–3–2 da un cúbico protegido en Gepner
+
+En lugar de variar el radio, cambié de sector interno. Nueve factores
+mínimos permiten una acción conjunta de órdenes 6, 3 y 2, con un
+ciclo genuino de seis. En el anillo B del modelo de Gepner 1⁹, las
+tres clases aportan respectivamente 1, 11 y 3 estados de carga uno
+tras la proyección. Su producto cúbico da una matriz de rango tres.
+
+**Demostrado en el anillo protegido y comprobado con código.**
+Al unir las patas de orden tres y dos queda un monomio superior
+que empareja con la pata de orden seis. Las seis ternas
+compatibles son conjugadas, así que la proyección suma sus
+aportes en vez de cancelarlos. [Demostración](agents/dot/MIXED-SIX-GEPNER-NINE.md).
+
+El resultado extiende el patrón a otro sector interno. La pata
+de orden seis es aquí un suelo quiral, no un oscilador de 1/6
+ocupado. Falta seguir esos estados en la teoría física y comprobar
+si el modelo admite una descripción geométrica dual.
+
+## Lo más reciente: el mismo canal bajo dualidad, no más candidatos
+
+El radio adicional que mantenía el modo de orden tres sin masa no
+representa otro modelo independiente. Construí una transformación
+entera para cada radio y fondo permitidos en la familia afín:
+todos se obtienen del punto del Yukawa por una dualidad que
+respeta la marca de la traslación de orden tres. El caso R²/α′ = 1/7
+es una imagen del caso R²/α′ = 1.
+
+**Prueba exacta, con pruebas de código.** La transformación es
+compatible con las fases de los vértices ordinarios, el
+intercambio de toros, los giros y sus levantamientos espinoriales
+en la teoría padre. Si se transporta el cociente, también se
+transporta su Yukawa no nulo; no se ha identificado cada vértice
+torcido con una sola etiqueta geométrica en el destino.
+[Certificado de dualidad](agents/dot/MIXED-SIX-MIRROR-MARKED-DUALITY.md).
+
+El siguiente paso no es probar más radios: ni esos radios ni
+un nuevo emparejamiento de los mismos tres módulos de A₂ dan
+un espectro independiente. Toca probar otros datos quirales
+o acoplar un sector distinto, conservando el canal 6–3–2.
+
+## Lo más reciente: el tercio de enrollamiento fuerza un álgebra de corrientes
+
+¿Por qué el enrollamiento cuesta justo un tercio en el Yukawa anterior?
+En cualquier punto de la familia afín factorizada que mantenga ese estado
+sin masa, al restar dos de sus enrollamientos relacionados por el giro
+de orden tres sale una carga ordinaria de peso uno. Esa carga y su imagen
+por el giro generan las raíces de A₂. No es una coincidencia del único
+radio que usamos en la prueba de esfera.
+
+**Demostrado por cálculo exacto y comprobado con código.** Antes de
+proyectar, el factor libre de la rotación es el sector bosónico de
+SU(3) a nivel uno. La traslación actúa como su centro izquierdo y el
+estado enrollado es un peso fundamental torcido, de peso 1/3. Los nueve
+bloques de la traslación se transforman entre sí sin una fase residual
+bajo los dos cambios de ciclos de la hoja de mundo. Para la misma pata
+sin masa, R² nunca excede α′ dentro de esta familia.
+
+[Demostración y pruebas](agents/dot/MIXED-SIX-MIRROR-ENHANCEMENT.md).
+Esta lectura algebraica conserva una realización toroidal. El contraste
+siguiente es buscar qué parte del cosido 6–3–2 puede mantenerse al
+sustituir ese factor por un sector interno inequivalente a un toro.
+
+## Lo más reciente: 1/6, 1/3 y 1/2 ocupados en el mismo Yukawa
+
+Cerré la tercera pata del acoplamiento. En un punto distinto
+del espacio de parámetros, un campo antisimétrico constante
+reduce de 2/3 a 1/3 el peso izquierdo del enrollamiento, sin
+dar masa a esa cuerda. El tercio libre admite un oscilador
+explícito en el sector de orden tres. Los osciladores de
+orden seis y de orden dos siguen ocupados.
+
+Comprobé que el nuevo oscilador no elimina la amplitud:
+al abrir el giro quedan tres copias de la fuente de
+enrollamiento. Sus residuos angulares suman cero, como deben,
+pero la combinación que mide la vibración de orden tres
+recibe tres aportes del mismo signo. Junto con el resto
+del cálculo, el Yukawa proyectado en esfera no se anula.
+
+**Confianza:** cosido analítico y certificados exactos del punto
+de radio y fondo, las fases y los residuos. Las tres frecuencias
+1/6, 1/3 y 1/2 están ocupadas en la misma interacción entre
+campos sin masa. No es una derivación de la regla de los primos
+ni de cuatro dimensiones intrínsecas: el cálculo aún usa un
+toro interno y un punto especial de sus parámetros.
+[Derivación](agents/dot/MIXED-SIX-MIRROR-THREE-OSCILLATORS.md).
+
+## Lo más reciente: el Yukawa incluye vibraciones explícitas 1/6 y 1/2
+
+En el espejo desplazado encontré otra terna física sin masa.
+La pata de orden seis contiene un oscilador de frecuencia 1/6,
+y la de orden dos, uno de frecuencia 1/2. Al cambiar las dos
+patas se conservan las cargas y se mantienen las fases de
+proyección que daban un acoplamiento no nulo.
+
+La novedad es que las dos vibraciones se contraen en el tercer
+toro. Su correlación no se anula: las seis imágenes del giro
+aportan la misma función evaluada en un punto de orden dos.
+Con el estado enrollado de orden tres, esto da un Yukawa físico
+no nulo entre tres singletes de E₆ con cargas abelianas
+−1/2, −1 y +3/2.
+
+**Confianza:** cosido analítico del correlador de esfera y
+certificados exactos de masas, fases y proyección. La pata
+de orden tres sigue sin un oscilador 1/3 ocupado en este
+ejemplo. Las frecuencias son de la cuerda, no espines de
+partículas. Aún no se derivan cuatro dimensiones intrínsecas.
+[Derivación](agents/dot/MIXED-SIX-MIRROR-PRIMITIVE-WINDING.md).
+
+## Lo más reciente: un Yukawa físico 6–3–2 no nulo con una cuerda enrollada
+
+Cerré el cálculo que faltaba. En el espejo desplazado, dos estados
+sin masa en representaciones conjugadas de E₆ se acoplan a un
+singlete sin masa de orden 3 que se enrolla. No es sólo una
+regla de selección ni un producto topológico: el correlador de
+esfera que da el Yukawa no se anula después de la proyección.
+
+Al abrir los cortes de los dos primeros toros queda una sola
+clase de recorridos compatible con los dos centros y el
+enrollamiento fijado. Se puede escribir un campo armónico
+explícito, y la integral restante es una gaussiana no nula.
+Eso se combina con los bloques fermiónicos y con la suma de
+fases del tercer toro calculados antes. Sin el desplazamiento
+del tercer toro, la terna análoga sigue dando cero.
+
+**Confianza:** no nulidad por cálculo de esfera en el modelo
+heterótico descrito, con pruebas exactas de los rótulos afines.
+El resultado exige el radio especial del par de toros,
+R² = 2α′, y área finita positiva en el tercero. No obtenemos
+el valor normalizado, una excitación explícita de frecuencia
+1/6 ni cuatro dimensiones intrínsecas.
+[Derivación completa](agents/dot/MIXED-SIX-MIRROR-WINDING-YUKAWA.md).
+
+## Lo más reciente: la proyección borra una terna y el tercer toro ofrece una salida
+
+La terna cargada del paso anterior tiene acoplamiento cero en el
+primer espejo afín que probamos. La rotación central produce tres
+copias iguales de la contribución bosónica de orden 2, multiplicadas
+por 1, ω y ω², donde ω es la fase de un tercio de vuelta. Su suma es
+cero aunque cada bloque fermiónico por separado sea no nulo.
+
+Un desplazamiento en el tercer toro, sin cambiar las masas ni las
+fases lineales de los giros, evita esa cancelación en el factor
+de ese toro. Ahora los recorridos más cortos emparejan las etiquetas
+de orden 3 y 2, y llegan con fase uno. Obtuve la serie proyectada
+entera en forma de un producto que no se anula para área positiva
+finita.
+
+**Confianza:** cancelación exacta del primer candidato y demostración
+del factor del tercer toro en el segundo, con coeficientes
+comprobados hasta grado 240. Queda el factor de enrollamiento de
+los dos primeros toros antes de poder afirmar un Yukawa físico.
+[Derivación](agents/dot/MIXED-SIX-MIRROR-WINDING-PROJECTION.md).
+
+## Lo más reciente: el enrollamiento encuentra dos patas de materia compatibles
+
+En el radio donde el estado enrollado de orden 3 no tiene masa,
+encontré estados proyectados de orden 6 y 2 que también tienen
+masa cero. Los dos están en representaciones conjugadas de E₆;
+el estado enrollado es un singlete. Las cargas del U(1) remanente
+suman 1/2 − 1 + 1/2 = 0. Escogí además tres giros con desplazamiento
+cuyo producto es la identidad incluso antes de identificar los
+puntos periódicos del toro.
+
+Separé los dos fermiones que intercambian los giros en una
+cubierta de dos hojas. La conservación de sus cargas allí
+permite calcular el bloque de fermiones para una terna de
+representantes; ni ese bloque ni el bloque gauge fermiónico
+se anulan. **Confianza:** comprobación analítica y aritmética
+de los vértices, las cargas y los bloques citados. Falta calcular
+el bloque de bosones compactos y comprobar que la suma
+proyectada no se cancele. Todavía no hay un Yukawa físico ni
+un oscilador 1/6 identificado en este canal.
+[Derivación](agents/dot/MIXED-SIX-MIRROR-WINDING-SEWING.md).
+
+## Lo más reciente: un estado sin masa en el sector libre, a un solo radio
+
+Que el giro desplazado de orden 3 no tenga puntos fijos no significa
+que su sector esté vacío. Estudié las cuerdas que se cierran
+enrollándose alrededor de ese desplazamiento. En el encaje estándar
+y con los campos de fondo indicados, la masa tiene una cota que crece
+al aumentar el radio. En el rayo de métricas elegido sólo puede
+anularse en R² = 2α′, donde R es la longitud del ciclo más corto
+dividida por 2π y 1/(2πα′) es la tensión de la cuerda.
+
+Encontré un estado de enrollamiento que satisface las dos ecuaciones
+de masa y supera la proyección: el giro de orden 3 tiene fase total
+uno y la otra rotación reúne tres enrollamientos distintos en una
+combinación invariante. Es un estado sin masa, pero no uno localizado
+en el recuento geométrico del paso anterior.
+
+**Confianza:** derivación del espectro libre y de la proyección con
+pruebas racionales de pesos y momentos. No se ha calculado si ese
+estado se acopla a las patas de orden 6 y 2, ni comparte exactamente
+los modos fraccionarios buscados.
+[Derivación y cota](agents/dot/MIXED-SIX-MIRROR-FREE-WINDING.md).
+
+## Lo más reciente: el mismo giro puede conservar o borrar el canal 6–3–2
+
+Clasifiqué las traslaciones compatibles con los giros del espejo, sin
+alterar sus fases. Dos parámetros de tres valores dan nueve acciones
+marcadas, equivalentes a cuatro tipos al identificar signos.
+Si el desplazamiento transversal es no nulo, la clase de orden tres
+de este cúbico no tiene lugar fijo y desaparecen sus estados localizados.
+Si sólo hay desplazamiento en el tercer toro, el canal sí existe pero
+ninguna cuerda puede quedarse quieta: el área mínima es A₃/18, con A₃
+el área de ese toro antes del cociente.
+
+En ese segundo caso hallé la serie entera de mapas. A área finita
+el rango del tensor topológico es 3, incluso con una fase común
+por unidad de área; al llevar el área a infinito el tensor entero
+se apaga. Los dos tipos de traslación son un control frente a la
+idea de deducir un acoplamiento sólo de las fases de giro.
+
+**Confianza:** demostración geométrica, con pruebas exactas de las
+órbitas y los coeficientes hasta grado 180. También calculé los
+números de Hodge: (49,1) sin traslación, (19,7) con sólo la del tercer
+toro, (16,4) con sólo la transversal y (13,1) con ambas. El recuento
+sector por sector coincide con el catálogo de Fischer. Son recuentos geométricos, no mediciones ni Yukawas físicos.
+[Clasificación y serie](agents/dot/MIXED-SIX-MIRROR-AFFINE.md).
+
+## Lo más reciente: el área finita duplica el rango del cúbico topológico 6–3–2
+
+Calculé cómo cambian los acoplamientos del espejo al mover las tres
+localizaciones fuera del origen. El giro de orden 6 distingue tres
+posiciones. Cada posición se acopla a un grupo distinto de etiquetas
+de orden 3, y los mapas que recorren superficie permiten distinguir
+las dos etiquetas invariantes de orden 2. La menor área no nula es
+A₃/6, donde A₃ es el área del tercer toro antes del cociente.
+No es una frecuencia de oscilador.
+
+El tensor de las unidades de las componentes tiene tamaño 3 × 9 × 2.
+Su rango, el mínimo número de productos de tres vectores necesarios
+para reconstruirlo, es 6 para cualquier área finita positiva.
+Sólo queda rango 3 al llevar el área a infinito. El menor que
+controla el rango se reduce a un producto modular que nunca se
+anula, incluso si se añade una fase común por unidad de área.
+
+**Confianza:** demostración geométrica y modular, con comprobación
+entera hasta grado 240. Es una predicción topológica del espejo;
+no identifica el Yukawa heterótico, el oscilador de la cuerda física
+ni la selección intrínseca de cuatro dimensiones.
+[Derivación y prueba de rango](agents/dot/MIXED-SIX-MIRROR-COMPONENT-THETA.md).
+
+## Lo más reciente: serie exacta del encuentro 6–3–2 del origen en el espejo geométrico
+
+Volví al espejo toroidal y separé una pregunta del Yukawa
+heterótico: cuánto aportan los mapas que recorren superficie
+en el cúbico topológico de tres estados localizados en el
+origen. El giro de orden 3 exige que el número complejo que
+describe el mapa sea divisible por tres en la red del toro;
+la marca de orden 2 añade divisibilidad por dos. Juntos
+dejan sólo múltiplos de seis.
+
+La serie topológica empieza en 1/3 por el mapa constante.
+El primer mapa extendido tiene un área dos veces la
+del tercer toro, y se obtienen todos los siguientes
+sumando una serie de la red triangular. Ningún mapa
+nodal adicional cambia ese recuento.
+
+**Confianza:** demostración geométrica con certificado
+entero de los rótulos y de los primeros coeficientes.
+Es el tensor topológico para tres clases concretas,
+sin normalización física. Complementa la comprobación
+heterótica del espejo, no la sustituye ni deriva 4D.
+[Serie y prueba](agents/dot/MIXED-SIX-MIRROR-ORIGIN-THETA.md).
+
+## Lo más reciente: el orden 6 y el orden 3 detectan toda la anomalía global finita
+
+Aunque el grupo de giros de la K3 no es conmutativo, sus
+posibles fases anómalas de la hoja de mundo se separan en
+un factor de orden 8 sensible al espín y dos de orden 3.
+Las restricciones al giro de orden 6 y al de orden 3 las
+detectan todas: no queda una fase global de este tipo que
+sólo pueda verse combinando giros no conmutantes.
+
+Con el encaje estándar, los fermiones tangentes y la
+corriente gauge tienen las mismas fases, pero contribuyen
+con quiralidades opuestas. Se cancela esa contribución
+relativa, incluida la parte espinorial, que el control
+cuadrático local no cubría por sí solo.
+
+**Confianza:** cálculo de bordismo y comparación de la
+misma conexión equivariante. Vale para el encaje descrito,
+sin fases de fondo adicionales. No construye toda la
+teoría cuántica ni demuestra un Yukawa. No se traslada
+sin más al espejo asimétrico.
+[Demostración y alcance](agents/dot/MIXED-SIX-K3-SPIN-ANOMALY.md).
+
+## Lo más reciente: las cubiertas múltiples no explican los grados bajos en K3
+
+Si el mapa 6–3–2 es holomorfo, la curva que recorre en la K3,
+alisada en sus posibles singularidades, tiene la misma forma
+y los mismos giros que el toro de partida. Si el mapa la
+recorre varias veces, el número de vueltas viene de una
+norma de Eisenstein, no es divisible por 3 y es al menos 4.
+Es una restricción general del canal, no sólo de este
+recuento de grados bajos.
+
+Eliminé también el grado 30 con las ecuaciones exactas de
+la K3. El siguiente grado no descartado es 33 y cualquier
+mapa de grado menor que 132 tendría que recorrer su imagen
+una sola vez en un punto genérico. No sabemos si aparece un
+mapa de grado 33 o alguno múltiple en 132.
+
+**Confianza:** factorización demostrada y grado 30
+comprobado por álgebra racional exacta. La solución armónica
+clásica sigue en pie; no se ha calculado el Yukawa.
+[Prueba y certificado](agents/dot/MIXED-SIX-K3-FACTORIZATION.md).
+
+## Lo más reciente: el giro 6–3–2 descarta los primeros seis grados holomorfos
+
+La solución clásica en la K3 sigue en pie. Probé si una
+solución respetaba también la estructura compleja de la
+superficie, una condición más fuerte que ser conforme.
+Las fases de los giros restringen qué monomios pueden
+aparecer en el mapa. Combinadas con las dos ecuaciones
+de la K3, descartan los grados 3, 6, 12, 15, 21 y 24.
+El siguiente grado permitido es 30, no una existencia
+demostrada.
+
+**Confianza:** reducción geométrica y álgebra exacta,
+incluida una base de Gröbner sobre los racionales para
+el grado 24. Vale también para antiholomorfía. El coste
+del mínimo clásico es estrictamente mayor que la cota
+anterior, pero falta cuantificar la diferencia. No se
+ha comprobado el Yukawa.
+[Certificados y alcance](agents/dot/MIXED-SIX-K3-HOLOMORPHIC.md).
+
+## Lo más reciente: el cociente curvo pasa dos controles antes del Yukawa
+
+En la K3, los giros no conmutan globalmente, pero en cada
+punto singular los que lo fijan sí conmutan. El recuento da
+dos singularidades de orden 6, tres de orden 3 y dos de
+orden 2. El índice geométrico del toro da 24 al sumar
+los sectores, como en la resolución lisa de la K3.
+
+Hay también una forma de acoplar la geometría al sector
+gauge izquierdo: copiar la misma conexión tangente en
+el grupo gauge. Con ese encaje estándar coinciden las
+clases enteras que entran en la identidad de Bianchi, no
+sólo sus integrales, y las fases locales pasan el control
+de niveles de cada giro cíclico.
+
+**Confianza:** recuento entero y argumentos geométricos
+comprobables. No se ha calculado la función de partición
+heterótica completa ni el acoplamiento 6–3–2. Los pares
+que se cuentan en el toro conmutan; la silla clásica de
+los tres giros que no conmutan es otra contribución.
+[Prueba y controles](agents/dot/MIXED-SIX-K3-QUOTIENT.md).
+
+## Lo más reciente: el encuentro 6–3–2 sí tiene una solución clásica en K3
+
+La ausencia de un punto fijo común impedía una configuración
+constante, no el encuentro en sí. Ya hay una prueba de que el
+canal no conmutante 6–3–2 admite una configuración clásica
+suave que minimiza la acción entre mapas con esos giros. La
+rotación de orden seis fuerza que la solución sea conforme.
+
+Los giros también restringen cuánto puede envolver la cuerda
+la superficie: el grado medido por la clase de hiperplano es
+3, 6, 12 o 15 módulo 18. Las cuatro clases se realizan por
+mapas suaves y ninguna contiene el grado cero. Esto da una
+cota analítica explícita para la acción: con la clase de
+hiperplano como escala de referencia, es al menos el cuadrado
+del tamaño dividido por el producto de 12, pi y alfa prima.
+
+**Confianza:** demostración geométrica con control aritmético
+exacto. La solución es bosónica y clásica; no prueba que sea
+holomorfa ni que haya un Yukawa físico en seis dimensiones.
+[Prueba y cota](agents/dot/MIXED-SIX-K3-SADDLE.md).
+
+## Lo más reciente: en un espacio curvo los giros caben, pero no se encuentran en un punto
+
+Una superficie curva de cuatro direcciones reales, una K3, admite
+giros de orden 2 y 3 que no conmutan, cuyo producto tiene orden 6 y
+que conservan el mismo espinor. Así se ve por qué el filtro de
+dimensión de más abajo no se puede aplicar a simetrías globales
+como si fueran giros lineales en un solo punto. Cada giro tiene
+puntos fijos, pero los tres conjuntos de la terna son disjuntos.
+
+Para el encuentro de los tres giros, entonces, la cuerda tiene
+que recorrer el espacio interno. En la cubierta de la esfera se
+obtiene una cota positiva de la acción cinética, proporcional
+al cuadrado del tamaño de la K3. Sin punto fijo común tampoco
+hay una contribución clásica de mapa constante en otras
+geometrías internas de hasta cinco direcciones, si los dos
+giros preservan un espinor paralelo mediante la acción
+geométrica y no conmutan.
+
+**Confianza:** ejemplo algebraico comprobado con código y cota
+clásica analítica. No se ha construido el cociente heterótico
+ni calculado un acoplamiento de materia a radio finito.
+[Construcción y cota](agents/dot/MIXED-SIX-K3-GEOMETRY.md).
+
+## Lo más reciente: un filtro para D=4 sin fijar seis direcciones internas
+
+Si los dos giros no conmutan en el lado derecho y conservan
+la misma supercarga heredada, no caben en cinco o menos
+direcciones internas libres. En ellas, toda media vuelta que
+conserve ese espinor sería central y conmutaría con el tercio.
+En la heterótica crítica de campos libres quedan como máximo
+cuatro direcciones no compactas; un gravitón propagante exige
+por lo menos cuatro. No se usó la existencia del Yukawa.
+
+**Confianza:** argumento de representaciones con control de Clifford.
+Depende de la geometría libre, la supercarga heredada y la no
+conmutación derecha; no demuestra 4D intrínseco ni que la interacción
+del espejo exista.
+[Prueba, hipótesis y contraejemplo si conmutan](agents/dot/MIXED-SIX-SPIN-DIMENSION.md).
+
+## Lo más reciente: el giro no conmutante fuerza un plano fijo para cada primo
+
+Antes supuse que cada giro primo dejaba un plano quieto. Ahora
+esa condición sale del cierre del 6–3–2 en la rama no conmutante,
+si se exige que actúe fielmente en tres planos y conserve el
+determinante. Agrupar las cargas que el giro de orden seis
+intercambia descarta todos los grupos de monodromía salvo el
+cíclico y el del espejo. En el espejo cada primo deja un plano
+quieto, pero no es el mismo; en el cíclico hay más opciones.
+
+**Confianza:** demostración de representaciones con controles exactos.
+Se parte de tres planos; no se deducen ni esos planos ni 4D.
+[Prueba y espectros](agents/dot/MIXED-SIX-SU3-TRIANGLE.md).
+
+## Lo más reciente: incluso sin conmutar, sólo un plano del espejo admite períodos
+
+El encuentro 6–3–2 sigue cubriéndose con un toro si los giros
+no conmutan. En ese toro, la parte que mide la no conmutación
+actúa por traslaciones. En el espejo, el giro combinado tiene
+dos modos de un sexto, pero sólo uno es compatible con esas
+traslaciones y puede llevar períodos clásicos. Además, el
+grupo de ese espejo es el más pequeño de los no conmutantes
+que pueden realizar la cubierta con los primos 2 y 3.
+
+**Confianza:** demostración geométrica y grupos comprobados con
+aritmética exacta. La regla no calcula el Yukawa del espejo
+ni deriva la dimensión del espacio-tiempo.
+[Cubierta y clasificación](agents/dot/MIXED-SIX-NONABELIAN-COVER.md).
+
+## Lo más reciente: la cubierta 6–3–2 predice dónde puede haber períodos
+
+La suma 1/2 + 1/3 + 1/6 = 1 da un toro hexagonal al deshacer
+los tres giros. Su única forma holomorfa tiene orden seis:
+en un bloque geométrico, un mapa clásico no puede llevar períodos
+por un plano que sólo vea uno de los dos primos. En el encuentro
+en el origen, las ramas de orden tres y dos imponen divisibilidades
+separadas y recuperan el retículo de períodos de índice doce.
+
+**Confianza:** geometría exacta y comprobaciones aritméticas.
+El filtro selecciona períodos clásicos, no todos los acoplamientos
+cuánticos ni la dimensión del espacio-tiempo.
+[Cubierta, cálculo y comparación](agents/dot/MIXED-SIX-ELLIPTIC-COVER.md).
+
+## Lo más reciente: el modo cero se diluye, pero su torre conserva acoplamiento
+
+Al abrir el plano en el que se extiende la cuerda de orden dos,
+cada estado de momento se acopla menos, pero aparecen más estados
+por intervalo de masa. La proyección agrupa los momentos de tres
+en tres sin perder fuerza. En el límite, el cuadrado de los
+acoplamientos sumado en un intervalo conserva una densidad finita.
+Su forma gaussiana se obtiene del correlador de dos giros inversos
+y un estado con momento.
+
+**Confianza:** argumento de esfera a árbol, órbitas comprobadas
+con aritmética exacta y contraste numérico de la integral.
+No equivale a una amplitud completa de cuatro cuerdas ni a una
+selección de 4D.
+[Prueba y alcance](agents/dot/MIXED-SIX-ROTATION-FIXED-PLANE-CONTINUUM.md).
+
+## Lo más reciente: el cúbico del giro mixto se diluye al abrir cuatro radios
+
+En el candidato independiente, las dos primeras cuerdas están
+localizadas mientras la de orden dos se extiende por un plano.
+Al agrandar las cuatro direcciones permitidas por el giro, el
+coeficiente del correlador normalizado crece con el radio, pero
+el Yukawa físico 4D del modo cero baja como su inverso a dilatón
+fijo antes de reducir. No son la misma magnitud. Además, los
+períodos no constantes del encuentro tienen un hueco positivo:
+sus correcciones caen exponencialmente con el área.
+
+**Confianza:** períodos y potencias de volumen comprobados con código;
+normalización por argumento físico de esfera a árbol. No se obtiene
+un cero a radio finito, ni la desaparición de una interacción local
+cuando los momentos forman un continuo.
+[Cálculo y límites](agents/dot/MIXED-SIX-ROTATION-ORIGIN-LIMIT.md).
+
+## Lo más reciente: el IV también conserva el cúbico al empezar a abrir seis radios
+
+En el IV sin desplazar se pueden emparejar todos los modos internos de
+la derecha con modos izquierdos que tienen el mismo giro y la misma
+norma. Sale una ruta con seis direcciones grandes y ambos primos
+intactos. De las 432 ternas exactas en el punto inicial, 288 tienen
+el peso mínimo en todos los bloques donde el cambio podría afectar
+sus masas. Al menos un acoplamiento sigue no nulo al iniciar la ruta.
+
+**Confianza:** emparejamiento y pesos comprobados con código exacto;
+la persistencia local del acoplamiento usa continuidad. El giro mixto
+del modelo independiente, en cambio, admite como máximo cuatro
+direcciones grandes en su familia de Narain. Falta explicar por qué
+se debería elegir un mecanismo y no otro.
+[Comparación y pruebas](agents/dot/MIXED-SIX-E6-IV-CUSP.md).
+
+## Lo más reciente: agrandar las seis direcciones no apaga de inmediato el cúbico
+
+Encontré una terna 6–3–2 que conserva las tres patas sin masa en la
+ruta de volumen grande. La única pata que podría ganar masa es la de
+orden dos; en un testigo nuevo ocupa el nivel mínimo en los dos
+bloques que podrían llevar ese momento. Como el correlador de esa
+terna no se anula en el punto original, un acoplamiento entre patas
+protegidas sigue presente al iniciar la deformación.
+
+**Confianza:** pesos y proyección comprobados con aritmética exacta;
+correlador no nulo cerca del origen por continuidad. No se conoce su
+valor al límite, ni se ha seguido el vacío FI. Corregí además la
+lectura vibratoria anterior: en los candidatos central e IV algunos
+pesos permitían momento en un plano fijo; el Yukawa no depende de
+aquella interpretación.
+[Prueba y corrección](agents/dot/MIXED-SIX-E6-CENTRAL-THREE-CUSP-YUKAWA.md).
+
+## Lo más reciente: el giro central no impide agrandar las seis direcciones
+
+La acción del orbifold admite un subretículo nulo primitivo de rango
+seis que ambos giros preservan. Encontré una deformación compatible
+con los giros donde una torre de estados se hace ligera, aun después
+de proyectar. Así, el cúbico y el vacío efectivo de este candidato no
+bastan para deducir cuatro dimensiones intrínsecas.
+
+**Confianza:** certificado exacto de red y argumento de espectro en el
+orbifold de partida. No se ha seguido el vacío con valores escalares
+a lo largo de la deformación.
+[Cálculo](agents/dot/MIXED-SIX-E6-CENTRAL-THREE-CUSP.md).
+
+## Lo más reciente: ambos primos sostienen un vacío efectivo local
+
+Los dos correladores pendientes de grado doce se anulan exactamente:
+sus contribuciones se emparejan con igual dependencia de posiciones
+y signo contrario. Con el censo anterior, no queda F de materia a
+árbol. Un pequeño ajuste por la simetría gauge anula D para una
+métrica regular, con el dilatón fijo y la fuente FI principal.
+
+**Confianza:** identidad exacta de esfera y argumento local de teoría
+efectiva. No es un fondo de cuerdas deformado ni una derivación de
+4D. [Cálculo](agents/dot/MIXED-SIX-E6-CENTRAL-THREE-TREE-VACUUM.md).
+
+## Lo más reciente: la prueba del vacío se reduce a dos correladores
+
+La interacción de grado siete permitida por las cargas se anula:
+las contribuciones vienen en parejas con el mismo factor de
+posiciones y signo contrario. La de grado ocho necesita una corriente
+que no existe en el supercorriente de este giro. Las doce cargas
+izquierdas independientes permiten recorrer todos los grados y dejan
+dos canales de grado doce, todavía sin evaluar.
+
+**Confianza:** censo exacto y cancelaciones de esfera; F de materia
+nulo hasta grado once en este soporte. No se ha demostrado un vacío
+completo. [Prueba](agents/dot/MIXED-SIX-E6-CENTRAL-THREE-FINITE-F.md).
+
+## Lo más reciente: juntos, los dos primos pasan un primer test de vacío
+
+Nueve valores de orden tres y tres de orden dos cancelan el FI en
+todas las ecuaciones D cuadráticas del giro central. Las cargas de las
+amplitudes excluyen términos F de materia de árbol hasta grado seis.
+El cúbico mixto da un bloque de masas de rango siete, sin ajuste de
+fases. En grado siete queda un término permitido por las cargas, aún
+sin calcular.
+
+**Confianza:** testigo exacto y filtro de cargas reproducible. No es
+un vacío de cuerdas ni una anulación F a todos los órdenes.
+[Cálculo](agents/dot/MIXED-SIX-E6-CENTRAL-THREE-MIXED-SUPPORT.md).
+
+## Lo más reciente: los 48 escalares de orden dos tampoco bastan
+
+Al incluir todos los campos del medio giro, sí se puede cancelar el
+término FI en las ecuaciones D cuadráticas. Pero nueve ecuaciones F
+del cúbico obligan a alinear ciertos dobletes. La alineación exige
+igualar dos normas para cancelar un D no abeliano, y una desigualdad
+exacta de Cartan impide la igualdad. No importa qué fases se elijan.
+
+**Confianza:** obstrucción para todo el sector de orden dos al combinar
+D cuadrático y F cúbico. No descarta campos de otros sectores ni un
+vacío que requiera órdenes superiores.
+[Prueba](agents/dot/MIXED-SIX-E6-CENTRAL-THREE-HALF-NOGO.md).
+
+## Lo más reciente: el giro central es quiral, pero su canal de masa no cancela el FI
+
+El segundo modo de combinar los giros tiene 374 componentes de materia
+Weyl sin masa y una traza abeliana no nula. La anomalía tiene la forma
+universal cancelable; el término FI asociado sí desplaza el vacío.
+Los 12 escalares de orden dos del cúbico pueden cancelar la ecuación
+abeliana, pero dejan una fuerza no abeliana que ninguna elección de
+fases anula a orden cuadrático. En cambio, sus términos F de árbol
+se anulan por una regla de carga.
+
+**Confianza:** censo y anomalía exactos; obstrucción D para ese soporte
+a orden cuadrático y selección F de esfera. No excluye un vacío con más
+campos ni deriva 4D. [Cálculo](agents/dot/MIXED-SIX-E6-CENTRAL-THREE-FI.md).
+
+## Lo más reciente: el cúbico no exige ocho supercargas al giro de orden tres
+
+Construí un control con un pegado distinto: el giro de orden tres
+no deja fijo ningún plano derecho y sólo conserva cuatro
+supercargas. Aun así hay un cúbico físico 6–3–2 no nulo con los tres
+excesos de peso de 1/6, 1/3 y 1/2. Los giros de orden dos y
+tres conmutan, y su producto tiene dos pares de modos de un sexto.
+
+**Confianza:** pegado, pesos y proyección exactos; correlador libre
+no nulo. La hipótesis de que ambos giros conservan ocho
+supercargas necesita una justificación aparte del cúbico.
+[Contraejemplo y pruebas](agents/dot/MIXED-SIX-E6-CENTRAL-THREE.md).
+
+## Lo más reciente: el bloque de masas cabe en un vacío local de árbol
+
+No hace falta suponer que la energía cinética de los escalares sea
+exactamente cuadrática. Se pueden reajustar los módulos de tres parejas
+de carga opuesta para anular los términos D de un Kähler regular. Se
+mantiene la ausencia de términos F de árbol y el bloque de rango 45.
+La simetría pasa de 120 a 115 generadores; la parte visible permanece
+intacta. Las trazas de anomalía gauge comprobadas también se anulan.
+
+**Confianza:** argumento local de teoría efectiva y controles exactos
+de cargas. Falta un fondo de cuerdas deformado y el control no
+perturbativo. [Vacío local y límites](agents/dot/MIXED-SIX-E6-IV-LOCAL-VACUUM.md).
+
+## Lo más reciente: el cúbico sin desplazamiento puede dar un bloque de masas de rango 45
+
+Tres componentes escalares de orden dos bastan para vincular las
+45 columnas que participan en el cúbico. Sus 45 entradas usan filas
+distintas, así que ninguna fase puede cancelar el menor elegido.
+Al añadir sus tres cargas opuestas, se mantienen el rango y la
+cancelación de las fuerzas gauge al orden cuadrático. Una regla de
+cargas anula las contribuciones del superpotencial de árbol a todos
+los grados.
+
+**Confianza:** certificado exacto del rango y reglas de selección del
+superpotencial de árbol. No es un vacío a todos los órdenes ni un conteo
+de generaciones. [Detalle y pruebas](agents/dot/MIXED-SIX-E6-IV-YUKAWA-RANK.md).
+
+## Lo más reciente: el IV sin desplazamiento sí tiene un cúbico
+
+El caso sin desplazar la copia visible ya no es sólo un candidato.
+Al cambiar también de base en los bosones derechos, los giros pasan
+a ser desplazamientos y todo el correlador se escribe con exponentes
+libres. Una terna conserva todas las cargas, supera la proyección
+y da un acoplamiento no nulo. En la base de los giros, ese ejemplo
+usa los excesos de peso de 1/6, 1/3 y 1/2 que buscábamos. No todos
+se distinguen de un momento por el peso.
+
+**Confianza:** pegado, pesos y fases exactos, con el correlador libre
+evaluado como no nulo. El resultado no rescata el caso desplazado con
+color ni deriva por sí solo cuatro dimensiones.
+[Cálculo y ejemplo](agents/dot/MIXED-SIX-E6-IV-FULL-CUBIC.md).
+
+## Lo más reciente: de todos los desplazamientos de IV, sólo queda el trivial
+
+También queda descartado el 6–3–2 entre estados sin masa cuando el
+carácter fijo tiene orden dos. Los de orden tres no tienen la primera
+pata sin masa y los de orden seis fallan por las cargas del cálculo
+anterior. El único caso que pasa los filtros izquierdos es no
+desplazar la copia visible. Allí quedan cuatro maneras de distribuir
+los pesos 1/6, 1/3 y 1/2 entre las otras copias. El censo no
+separa por sí solo momentos de vibraciones.
+
+**Confianza:** aritmética exacta. Pasar este filtro no significa
+que el acoplamiento exista: faltan el lado derecho y el cosido.
+[Censo y límites](agents/dot/MIXED-SIX-E6-IV-SHIFT-CENSUS.md).
+
+## Lo más reciente: las cargas ocultas cierran la alternativa de momento en IV
+
+El candidato IV desplazado conserva el color en su parte visible, pero
+no admite el acoplamiento 6–3–2 de tres estados sin masa. En una base
+equivalente se ven las 22 cargas izquierdas. Cuando las dos primeras
+cuerdas están sin masa, sus momentos fijan el de la tercera. El valor
+más cercano por debajo del peso exigido es 5/6; el siguiente es 7/6.
+En esa base los osciladores suben de uno en uno: no se puede salvar el
+déficit de 1/6. La selección opera antes que las fases y el pegado.
+
+**Confianza:** argumento de corrientes y cálculo exacto de los pisos.
+El resultado se limita al IV con desplazamiento de orden seis. No
+altera el cúbico vibratorio de dot, ni demuestra que sea la única vía.
+[Detalle y pruebas](agents/dot/MIXED-SIX-E6-HIDDEN-CARTAN.md).
+
+## Lo más reciente: las tres ternas de momento son un solo canal de color
+
+El caso desplazado no tiene tres acoplamientos candidatos distintos.
+Las tres ternas son los tres componentes de la contracción de un
+triplete con su conjugado; la pata de orden seis es neutra en color.
+El cálculo da también que el correlador de las seis coordenadas fijas
+no se anula y que aproximar las patas de orden seis y tres no introduce
+una fase fraccionaria en ese factor.
+
+**Confianza:** pesos comprobados exactamente y argumento de corrientes.
+La proyección no puede seleccionar colores de un mismo triplete por
+separado. Sí puede seleccionar copias enteras; falta calcular el
+coeficiente entre esas copias, con el espín y el pegado de la red.
+[Detalle y pruebas](agents/dot/MIXED-SIX-E6-COLOR-BLOCK.md).
+
+## Lo más reciente: una comparación separa el sexto de momento del sexto vibratorio
+
+En el candidato de Opus, el mismo déficit de 1/6 admite dos
+mecanismos distintos. Si se rompen las corrientes fijas para
+conseguir el sector de color, el desplazamiento excluye el
+momento cero. Las 2160 clases de orden seis tienen entonces
+un único momento que se gasta todo el sexto: no queda sitio
+para la vibración que sí entra en el cúbico de dot. El conteo
+incluye también las clases sin momento posible y las de
+orden dos, con dos momentos opuestos.
+
+En el caso desplazado, hay tres ternas que conservan las cargas
+y saturan el presupuesto de las tres patas sin osciladores
+izquierdos. Son referencias concretas para comprobar si hay otro
+cúbico 6–3–2 con un mecanismo físico distinto.
+
+**Confianza:** aritmética exacta; los momentos son compatibles
+con la red con la elevación estándar, antes de proyectar.
+El Yukawa de esas ternas aún no está calculado.
+[Comparación y pruebas](agents/dot/MIXED-SIX-E6-OSCILLATOR-CONTROL.md).
+
+## Lo más reciente: dos comprobaciones de los otros candidatos
+
+En el candidato de Opus, un cálculo independiente reproduce los
+nueve vacíos internos de orden tres. Para un momento fijo por la
+media vuelta, ésta da la misma fase a los nueve: se conservan
+juntos o se pierden juntos. Falta calcular qué fase lleva cada
+momento con la polarización física. Eso distingue el nueve
+aritmético del número de multipletes que realmente sobreviven.
+La contracción con tres símbolos antisimétricos del único campo
+trifundamental citado también se anula; no da un Yukawa mixto.
+
+En la opción no conmutativa que estudia GPT, los seis triples
+de giros que se deshacen son imágenes de un único representante.
+No se puede descartar esa opción por la regla de los giros solos.
+Ahora la comparación queda reducida a evaluar ese representante
+con sus traslaciones, fases y estados.
+
+**Confianza:** cómputo exacto de rangos y clases; la predicción
+de fases relativas usa la cuantización torcida usual. No son
+espectros completos ni una prueba del otro correlador.
+[Comprobaciones](agents/dot/MIXED-SIX-PEER-CONTROLS.md).
+
+## Lo más reciente: de dónde salen los ángulos 1/3 y 1/6 en la rama cíclica
+
+Si cada giro primo deja por separado un plano quieto, pero entre
+los dos no dejan ninguno, los ángulos ya no son parámetros
+independientes. Cuando los giros conmutan, uno de los planos recibe
+a la vez media vuelta y un tercio en sentido contrario. El giro
+residual es 1/6. Los otros dos planos reciben 1/2 y 1/3: salen
+los ángulos del lado derecho de nuestro candidato.
+
+La prueba también detecta exactamente una alternativa que no
+conmuta: uno de los giros intercambia dos planos. En esa rama
+aparecen dos ángulos de 1/6, no uno, y el vacío bosónico derecho
+pesa 1/4 en vez de 11/36. Esto delimita qué puede deducirse de
+los dos primos, y qué se está pidiendo al escoger el giro cíclico.
+
+La condición del plano quieto se puede detectar en el espectro:
+en el sector de orden tres, el piso fermiónico derecho admite
+las dos quiralidades antes de la proyección adicional si y sólo
+si ese giro deja un plano fijo. Eso explica por qué la condición
+entra en nuestro cálculo de paridad; no la exige cualquier Yukawa.
+
+**Confianza:** deducción por álgebra lineal con comprobaciones
+exactas. La supersimetría que preserva cada giro por separado
+y la conmutación son hipótesis, no consecuencias del cúbico.
+[Demostración](agents/dot/MIXED-SIX-PRIME-PLANE.md).
+
+## Lo más reciente: qué le da al cúbico una condición de dimensión
+
+El acoplamiento 6–3–2 del candidato une tres multipletes que sólo
+contienen materia sin masa. No es el acoplamiento de dos materias a
+un campo de un multiplete vectorial. Esa diferencia permite una
+prueba que no usa un toro: en cinco o más dimensiones, mantener
+supersimetría exige al menos ocho supercargas. Para tres momentos
+sin masa basta un subespacio complejo de cuatro dimensiones,
+donde esas ocho supercargas fuerzan una paridad incompatible con
+el cúbico de tres materias. Esto vale para todas las polarizaciones
+de esos multipletes y no requiere una acción de dos derivadas.
+
+Por debajo, un gravitón sin masa de Einstein no se propaga en tres
+dimensiones ni en menos. Si se piden las tres cosas a la vez
+(supersimetría exacta, un gravitón ordinario y el cúbico de tres
+materias), queda D = 4 con cuatro supercargas reales. El giro del
+candidato deja precisamente esas cuatro. En 5D ya teníamos un
+canal con gauge: no contradice la selección porque una de sus
+patas no es materia pura.
+
+**Confianza:** argumento de simetría y polarizaciones, con aritmética
+exacta en las dos ramas cinemáticas. Es una selección condicional.
+Queda justificar por qué los primos 2 y 3 obligarían a pedir este
+observable, y no sólo permiten construirlo.
+[Prueba y límites](agents/dot/MIXED-SIX-WARD-DIMENSION.md).
+
+## Lo más reciente: el primer cúbico no nulo al unir ambos lados
+
+El emparejamiento izquierdo–derecho no borra el término que encontramos
+con el oscilador de 1/6. Las doce clases que unen ambos lados tienen
+acciones invertibles: mueven por separado las dos etiquetas de entrada.
+Para las etiquetas de momento cero que interesan, el lado derecho es un
+par de dos puntos, con la identidad entre ellos. No queda una suma de
+fases que pueda cancelar el coeficiente izquierdo.
+
+El cálculo da un acoplamiento entre dos fermiones sin masa y un escalar
+sin masa en el cociente cíclico usual, a radios suficientemente grandes
+y finitos. Participan los tres órdenes 6, 3 y 2, con vibraciones de 1/6 y
+1/2 en dos bloques izquierdos distintos. En esta elección, la pata de
+orden 3 aporta un vacío: no necesita añadir un oscilador de 1/3.
+Es un ejemplo de interacción, no una derivación de cuatro dimensiones.
+
+**Confianza:** comprobación exacta de las cargas y el grafo; no anulación
+por un argumento de cosido, sin integrar el valor normalizado. Queda
+comprobar el segundo canal cruzado y si una condición física
+independiente selecciona esta construcción.
+[Detalle del cosido](agents/dot/MIXED-SIX-ROTATION-SEWING.md).
+
+## Lo más reciente: el coeficiente izquierdo de una combinación no se anula
+
+El plano más difícil no tiene corrientes de norma dos que
+permitan calcular directamente la vibración. Lo incluí sin
+cambiar su geometría en una teoría auxiliar donde sí se
+pueden leer las cargas. Sin la vibración no se conserva
+el momento en ningún encuentro del nivel más bajo. Con
+la vibración 1/6 aparecen exactamente dos encuentros que
+sí lo conservan. Es un cálculo de un coeficiente, no sólo
+otra regla que lo permite.
+
+La unión de cargas del lado izquierdo conserva esa
+contribución al emparejarla con la vibración 1/2 del otro
+bloque. Falta demostrar que la unión con el lado derecho
+conserve el mismo término en el acoplamiento físico completo.
+
+**Confianza:** comprobación exacta de momentos, trazas y
+pegado; no anulación quiral usando el cosido ordinario
+de las corrientes del retículo. No es aún un resultado
+para todo el modelo.
+[Detalle](agents/dot/MIXED-SIX-ROTATION-AUX-E8.md).
+
+## La rotación extra no descarta los dos términos restantes
+
+La rotación extra no se podía proyectar como un giro
+independiente. Cuando se deja proyectado sólo el giro de
+orden seis, su acción puede quedar ligada a una fase de
+los estados torcidos. Calculé la fase de la media vuelta
+y el producto de las otras dos. En las dos combinaciones
+permitidas, las fases de las tres patas y las vibraciones
+suman una vuelta entera: esta prueba no las anula.
+
+**Confianza:** aritmética exacta de trazas y caracteres;
+la interpretación usa la extensión ordinaria de orden
+tres en el cociente cíclico. Una regla que permite
+acoplarse no da el valor del acoplamiento. Sigue
+pendiente el coeficiente de esfera del plano asimétrico.
+[Detalle](agents/dot/MIXED-SIX-ROTATION-TAU-TRACE.md).
+
+## Un factor no se anula y una proyección extra queda descartada
+
+Los cuatro radios no aportan las vibraciones del cúbico,
+pero sí un factor sin esas vibraciones. La etiqueta de
+momento cero de la media vuelta obliga a las tres cuerdas
+a poder encontrarse en el origen. A radios grandes el mapa
+constante domina: ese factor no se anula.
+
+El código de las cargas da otra rotación de orden tres.
+La construí en el retículo completo. Aunque allí conmuta
+con el giro de orden seis, al soldar las vueltas de la
+cuerda queda una fase de un tercio que ningún corrimiento
+puede compensar. No se pueden proyectar las dos rotaciones
+juntas de la manera usual. El giro de orden seis por sí
+solo no falla esa prueba. Además, el plano asimétrico que
+queda no puede ser un toro autónomo con la misma simetría,
+ni siquiera cambiando a una red racional equivalente.
+
+**Confianza:** pegado y fase modular comprobados con
+aritmética exacta; factor geométrico por dominancia del
+mapa constante a radios grandes. Falta aún el coeficiente
+asimétrico del 6–3–2.
+[Detalle](agents/dot/MIXED-SIX-ROTATION-BOUNDARIES.md).
+
+## Qué trayectorias pueden pesar en el cúbico
+
+Reconstruí la red de estados que quedaba después de separar
+los cuatro radios. Sus piezas no se pueden tratar por
+separado: sus 192 reglas de unión se ordenan con un código
+de seis coordenadas y tres clases adicionales.
+
+En la cubierta de seis hojas, las trayectorias cerradas
+que pueden cambiar el acoplamiento están en seis direcciones
+izquierdas. Las dos direcciones de la vibración que queda
+por calcular no cambian las etiquetas locales de ninguna de
+las tres cuerdas. Tampoco cambian de signo las fases locales
+al invertir el recorrido. Si el acoplamiento sobrevive, la
+diferencia debe aparecer al unir las tres patas, no en cada
+una por separado.
+
+**Confianza:** pegado, simetrías y congruencias comprobados
+con aritmética exacta. La suma física con fases sigue abierta.
+[Detalle reproducible](agents/dot/MIXED-SIX-ROTATION-HEXACODE.md).
+
+## Las dos vibraciones no pueden venir del mismo bloque
+
+Quedaban tres polarizaciones por vibración fuera del toro.
+Separé dos de ellas, ligadas a las corrientes de la cuerda,
+de la tercera. La proyección escoge un único vacío de media
+vuelta. Si las vibraciones 1/6 y 1/2 se toman del mismo
+bloque, sus estados internos no se pueden unir con el
+sector de orden tres. Sólo quedan dos combinaciones: una
+vibración en cada bloque, en uno u otro orden.
+
+En este canal a momento cero también queda seleccionada
+una de las dos polarizaciones de la pata de orden tres.
+Es una regla del acoplamiento, no una cuenta de generaciones.
+Ahora falta calcular las fases que enlazan ambos bloques y
+comprobar si alguno de los dos coeficientes es no nulo.
+
+**Confianza:** reglas de corrientes y proyección en el punto
+separado; pesos, multiplicidades, signos y fusión comprobados
+con aritmética exacta.
+[Prueba y límites](agents/dot/MIXED-SIX-ROTATION-TRIALITY.md).
+
+## El toro de cuatro radios no da el término que falta
+
+Separé, en un punto compatible con el giro mixto, el bloque
+de cuatro radios del resto de la cuerda. Al hacer el cálculo
+en la red original, la media vuelta tiene un solo estado
+compacto de partida a momento cero. La cubierta geométrica
+tenía cuatro; el acoplamiento semientero entre los dos planos
+impide identificar esas cuatro etiquetas con estados originales.
+
+La fase de una o dos vibraciones compactas no se compensa
+en el canal 6–3–2. Así que el término que buscamos en ese
+canal debe venir de los modos que quedan fuera de ese toro.
+No se anula el cúbico completo por este argumento. Siguiente
+paso: calcular por separado el correlador de los modos residuales.
+Identifiqué en ellos seis direcciones izquierdas de orden seis
+y, en cuatro de éstas, una simetría de orden tres de las
+corrientes que no se puede reducir a permutar cuatro ejes.
+
+**Confianza:** retículo y multiplicidades comprobados con
+aritmética exacta; regla de anulación por simetría del bloque
+bosónico en este punto, no en toda la familia.
+[Detalle y prueba](agents/dot/MIXED-SIX-ROTATION-COMPACT.md).
+
+## El giro mixto deja abrir cuatro radios internos, no seis
+
+Construí un límite en que cuatro radios internos crecen
+sin romper el giro ni la rotación, y verifiqué que no
+se puede abrir un quinto sin perder el giro mixto.
+Dos direcciones derechas sufren una media vuelta sin
+pareja a la izquierda. Son direcciones internas de
+la construcción; el resultado no deduce cuántas
+dimensiones tiene el espacio-tiempo.
+
+En seis de los ocho desplazamientos, la misma fase
+que aparecía en las trazas cruzadas se ve ahora como
+una traslación fraccional. En el límite, impone un
+enrollamiento mínimo en los sectores torcidos sólo por
+la rotación, de modo que su masa crece en vez de bajar.
+Este límite da un punto de partida para calcular
+las trayectorias que aún faltan en el acoplamiento.
+*(Cota y retículo exactos; masas según la cuantización
+usual de la cuerda torcida.)*
+[Detalle](agents/dot/MIXED-SIX-ROTATION-CUSP.md).
+
+## La vibración 1/6 cabe, pero no se acopla por la vía más simple
+
+En el cociente cíclico generado por un giro mixto,
+la pata de orden seis puede quedar sin masa usando
+una vibración de energía 1/6 y momento interno cero.
+Es distinta de la pata quiral original, que llenaba
+todo el presupuesto con momento. Para el nuevo
+canal neutro la conservación de carga exige esta
+vibración en vez de una de las 24 alternativas con
+momento.
+
+La pata de orden dos usa una vibración de energía 1/2.
+Bajo el giro ambas vibraciones llevan la misma fase:
+no pueden contraerse como un par en la parte gaussiana
+sin períodos. Queda por calcular la contribución
+de las trayectorias con períodos y sus fases.
+*(Censo y caracteres comprobados exactamente;
+argumento de CFT libre para el cero parcial.)*
+[Detalle](agents/dot/MIXED-SIX-ROTATION-OSCILLATOR.md).
+
+## La media vuelta distingue las dos helicidades
+
+Ya se puede decir qué helicidad queda en exceso en los
+sectores nuevos. El giro de orden dos decide el signo,
+y esa parte se calcula dentro de un solo subgrupo cíclico.
+En seis de los ocho desplazamientos, el sector g²t
+dejaría cinco helicidades positivas y cuatro negativas
+con cualquiera de las tres elecciones de torsión. En
+su sector inverso se invierten las helicidades, como
+exige la conjugación, y no se cuenta como otra familia.
+
+En los otros dos desplazamientos, si la elección deja
+sólo tres estados, los tres tienen helicidad positiva
+en g²t. Sigue sin determinarse qué elección da ese caso.
+*(Traza comprobada exactamente; interpretación del
+espectro condicional a la proyección conjunta.)*
+[Detalle](agents/dot/MIXED-SIX-ROTATION-PARITY.md).
+
+## La fase cruzada distingue dos espectros posibles
+
+Proyectar por el giro y la rotación juntos añade sectores
+que no existían con un solo filtro. La primera comparación
+exacta de sus fases distingue dos clases: en ocho de las
+32 fibras comprobadas, las tres elecciones de fase del
+cociente darían 3, 12 y 12 estados sin masa por sector.
+En las otras 24 las tres darían nueve. Son resultados
+por sector, no un número de familias. Se sabe qué
+levantamiento cae en cada clase, no qué fase fija
+la helicidad de cada partícula.
+
+Para completar la comprobación modular no hacen falta
+324 cálculos distintos: aparte de los casos cíclicos,
+bastan cuatro trazas de partida, todas en un mismo sector.
+El nuevo canal 6–3–2 es compatible con las tres fases
+si existe el cociente usual. *(Órbitas y carácter
+comprobados con código; espectro y cúbico condicionales.)*
+[Detalle](agents/dot/MIXED-SIX-ROTATION-CROSS.md).
+
+## Otro Yukawa 6–3–2 aparece al variar un radio interno
+
+El filtro adicional quitaba la vibración neutra del primer
+Yukawa, pero dejaba dos alternativas. En el canal de referencia,
+una da cero por paridad; la otra cambia qué vacío de orden dos
+entra en el vértice. Ese cambio invierte el signo de las
+trayectorias impares de la cuerda. En el punto de Leech se
+cancelan exactamente con las pares.
+
+Cambiar un poco el radio de un solo plano interno mantiene
+las tres patas sin masa y la rotación, pero rompe la
+cancelación. El acoplamiento de gauge arranca al cuadrado
+del cambio de radio. Si la rotación actúa sobre los vértices
+como exige el cociente usual, promediar las patas cargadas
+conserva este nuevo acoplamiento. No selecciona el radio
+ni demuestra que el espacio-tiempo deba tener cuatro dimensiones.
+*(Retículo comprobado con código; argumento de CFT de cubierta
+para el canal de referencia; proyección conjunta condicional.)*
+[Detalle](agents/dot/MIXED-SIX-PRIMITIVE-YUKAWA.md).
+
+## Lo más reciente: proyectar la rotación quitaría la pata del Yukawa probado
+
+La rotación adicional conserva los momentos sin masa,
+pero convertirla en una nueva proyección tiene otro
+efecto. En el sector de orden dos actúa como uno sobre
+el vacío neutro y sin vectores fijos sobre los cuatro
+osciladores que daban la tercera pata del Yukawa. Bajo la
+proyección conjunta usual, ninguno de los cuatro pasa.
+
+Sí quedan combinaciones de las materias cargadas y
+otros dos osciladores neutros. Su acoplamiento distinto
+se estudia en la entrada superior. El resultado original con sólo
+el giro de orden seis no cambia.
+*(Acción exacta y resultado condicional al cociente conjunto.)*
+[Detalle](agents/dot/MIXED-SIX-ROTATION-PROJECTION.md).
+
+## El cociente ampliado no podría quitar todos los estados nuevos
+
+Los sectores que combinan los dos giros de orden tres
+tenían 27 vacíos internos antes de proyectar. Si se
+construye el cociente conjunto con la proyección usual,
+la multiplicidad que queda en cada sector, sumando sus
+dos helicidades de Ramond, sólo puede ser 3, 9 o 12.
+Las dos helicidades ven signos opuestos en el mismo
+proyector. No hay elección de esas fases que las quite
+a las dos a la vez.
+
+No es el espectro del modelo que ya tenemos: allí la
+rotación no se proyecta. Tampoco se sabe todavía cuál
+de los valores se realizaría en el nuevo cociente.
+*(Aritmética exacta de la fibra; resultado condicional
+a una proyección conjunta consistente.)*
+[Detalle](agents/dot/MIXED-SIX-ROTATION-FIBRE.md).
+
+## El giro y la rotación pasan juntos la prueba de nivel
+
+La rotación que conserva los seis pares sin masa no sólo
+funciona en el toro sin torcer. También pasan la prueba
+cíclica de fases los 17 productos no triviales del giro
+y la rotación, para cada una de las ocho clases quirales.
+
+No todos los productos mantienen el mismo presupuesto.
+Al combinar los dos giros de orden tres de ciertas
+formas, el vacío izquierdo ya ocupa la unidad entera.
+Sólo pueden quedar candidatos ligeros a momento cero y sin
+excitar ese lado. Su multiplicidad antes de proyectar es
+27 por momento, no un número de partículas físicas.
+*(Períodos exactos; falta la proyección conjunta.)*
+[Detalle](agents/dot/MIXED-SIX-ROTATION-LEVEL.md).
+
+## Una rotación adicional protege los seis pares sin masa
+
+El espejo individual fallaba, pero la rotación conjunta
+sí se extiende a la red completa. Para cada uno de los
+ocho desplazamientos quirales hay una rotación de orden
+tres que conmuta con el giro desplazado en los vértices
+del toro padre. Los cambios del toro que respetan esa
+rotación ya no pueden dar masa a la pata de orden tres:
+siguen ligeros los seis pares candidatos.
+
+La familia simétrica tiene ocho parámetros reales de los
+veinte originales. La simetría adicional es una condición
+suficiente en esta familia, no un principio que el vacío
+esté obligado a escoger. Falta su acción completa en los
+sectores torcidos y no se la usa como nueva proyección.
+*(Red y fases comprobadas exactamente.)*
+[Detalle](agents/dot/MIXED-SIX-GLUED-ROTATION.md).
+
+## Ni siquiera un ajuste especial recupera el espejo individual
+
+El cálculo anterior descartaba la reflexión de una pared
+genérica. La parte de orden dos del pegado da un resultado
+más fuerte: esa reflexión mezcla los tres grupos de cargas
+fijas de una manera que ninguna simetría del toro puede
+reproducir. Esto vale también en puntos especiales, para
+la reflexión concreta de esa pared.
+
+De las 36 transformaciones generadas por los seis espejos,
+sólo tres pasan ese filtro: la identidad y dos rotaciones
+que recorren ambos triángulos a la vez. Aún hay que
+comprobar si alguna se extiende a toda la red y respeta
+el desplazamiento quiral.
+*(Cálculo exacto; la extensión es una pregunta abierta.)*
+[Detalle](agents/dot/MIXED-SIX-REFLECTION-GLUE.md).
+
+## El espejo del bloque no es un espejo del toro
+
+Los seis ajustes que conservan las partículas de orden
+tres sin masa se escriben como seis ecuaciones complejas
+lineales, agrupadas en dos triángulos. Dentro del bloque
+donde se mueve esa partícula, cada ecuación tiene una
+reflexión que preserva su red.
+
+Al incluir todas las cargas, esas reflexiones dejan de
+ser simetrías. El pegado de orden tres exigiría una
+transformación adicional en el bloque de orden seis,
+y ninguna que deje libres los demás parámetros puede
+compensarla. Una pared genérica no queda fijada por ese
+tipo de T-dualidad. Queda abierta la posibilidad de
+simetrías en lugares que requieran otros ajustes.
+*(Ecuaciones y cocientes exactos; argumento local de simetría.)*
+[Cálculo](agents/dot/MIXED-SIX-WALL-REFLECTION.md).
+
+## El primer lazo detecta el ajuste, no lo produce
+
+Cuando la pata de orden tres deja de estar sin masa,
+sus partículas dejan una contribución logarítmica en
+los acoplamientos gauge. Los tres canales del cúbico
+verificado afectan dos combinaciones de corrientes.
+Los seis candidatos afectan cuatro en total.
+
+El término del vacío que podría imponer un ajuste a un
+lazo depende de la suma lineal de las cargas. Cada par
+tiene cargas opuestas, de modo que esa suma sigue
+siendo cero aunque el logaritmo cambie. La familia
+supersimétrica sigue existiendo fuera del lugar sin masa:
+el primer lazo lo distingue, pero no obliga a elegirlo.
+*(Cargas exactas, umbral de baja energía y argumento
+local de estabilidad a un lazo.)*
+[Cálculo](agents/dot/MIXED-SIX-THRESHOLD.md).
+
+## Dos ajustes para conservar un canal sin masa
+
+El giro conserva las frecuencias del 2 y del 3 cuando
+cambian los parámetros del toro. No conserva automáticamente
+que las tres patas puedan acoplarse sin masa. Basta mover
+la parte derecha del momento de orden tres para darle masa,
+aunque las otras dos patas sigan sin masa.
+
+Los seis pares candidatos se reparten en dos triángulos,
+idénticos para los ocho desplazamientos quirales. Conservar
+un par exige dos condiciones reales. Los tres pares cuyo
+acoplamiento ya calculamos forman un triángulo: conservar
+dos obliga a conservar los tres, con cuatro condiciones en
+total. En un entorno pequeño, los acoplamientos ya calculados
+no se anulan mientras sus patas sigan sin masa. El siguiente
+paso es buscar qué podría fijar esos ajustes.
+*(Censo exacto y argumento local a nivel árbol.)*
+[Cálculo](agents/dot/MIXED-SIX-MASSLESS-LOCUS.md).
+
+## La pata quiral llena el 1/6 con momento, no con un oscilador
+
+En los ocho cosets quirales de Leech, el sector de orden seis
+no contiene el momento cero. Los 27 momentos permitidos
+tienen norma cuadrada 1/3 y aportan la energía 1/6 completa.
+Cambiar radios conservando el giro y el desplazamiento no
+mueve ese cascarón de cargas. El modo 1/6 del álgebra sí
+da estados sin masa a momento cero en el coset trivial,
+pero allí no reproduce el espectro quiral.
+
+El componente del cúbico anterior que respondía al momento
+impar se anula cuando se sustituyen las dos patas cargadas
+por osciladores neutros. Queda por probar otro componente.
+*(Censo exacto y argumento de Ward.)*
+[Cálculo](agents/dot/MIXED-SIX-PRIMITIVE-OSCILLATOR.md).
+
+## Antes: los modos de los extremos fijan la energía de orden tres
+
+Amplié la prueba a giros racionales de 24 bosones, no sólo
+permutaciones. Si el primer modo de 1/6 y el medio oscilador
+neutro cierran sus presupuestos de masa, y el medio oscilador
+puede sentir el momento impar del orden tres, sólo queda el
+perfil de Leech. En él, el presupuesto de orden tres sale
+1/3: no se puso como dato. También comprobé que, si se parte
+de la relación aditiva y se pide un presupuesto positivo en
+orden tres, ese presupuesto ya vale 1/3.
+
+*(Deducción algebraica y censo exacto, no una selección de
+dimensión.)* Falta una razón para exigir los dos presupuestos
+iniciales en vez de construir un ejemplo que los satisfaga.
+[Cálculo](agents/dot/MIXED-SIX-INVERSE-FRAME.md).
+
+## Antes: no aparece el desequilibrio gauge usual a un lazo
+
+Al mover el escalar neutro de Leech, los pares que adquieren
+masa tienen cargas opuestas. Su desaparición del espectro
+sin masa no cambia la suma de cargas, que ya era cero.
+El resultado heterótico para el término lineal de gauge
+a un lazo lo reduce a esa suma: no hay ese término que
+obligue a romper gauge. Además, el superpotencial
+wilsoniano no recibe correcciones de lazos perturbativos.
+
+La elección de una polarización común funciona en los
+ocho cosets, sin mezclar espectros de vacíos distintos.
+*(Cargas exactas y aplicación condicional de resultados
+de la literatura; sin prueba no perturbativa.)*
+[Cálculo y referencias](agents/dot/MIXED-SIX-ONE-LOOP-STABILITY.md).
+
+## Antes: mover el escalar neutro puede dar masa a nueve pares
+
+En el candidato de Leech, el cociente intermedio por el giro
+de orden dos deja ocho supercargas y 16 vectores sin masa.
+El escalar neutro del Yukawa no carga bajo ninguno. En la
+acción efectiva de árbol, seguir una curva fija por esas
+simetrías y por el giro residual de orden tres mantiene
+el vacío supersimétrico sin romper la simetría gauge.
+
+Una misma polarización del escalar activa simultáneamente
+tres bloques del Yukawa. Cada bloque empareja tres copias
+del orden seis con tres del orden tres. El cambio da masa a
+al menos nueve pares sin alterar el índice quiral.
+*(Cinemática exacta y argumento local a nivel de esfera;
+no se afirma estabilidad cuántica ni un recuento final.)*
+[Cálculo](agents/dot/MIXED-SIX-NEUTRAL-DEFORMATION.md).
+
+## Antes: quitar la materia de orden dos deja una anomalía
+
+En Leech, los fermiones de orden seis dejan una anomalía de
+tres corrientes que cancelan nueve fermiones quirales de orden
+dos. Verifiqué las cargas y fases de los ocho cosets. El
+polinomio restante, si se quitan esos fermiones, no se puede
+cancelar ni con uno ni con dos axiones independientes. Un
+rescate axiónico estándar quitaría la condición de masa cero
+a al menos tres de las seis combinaciones de vectores.
+
+Es una razón física para conservar la **materia cargada** de
+orden dos al conservar el resto del espectro. No exige la pata
+neutra del Yukawa ni prueba la selección de 4D.
+*(Cálculo exacto y argumento algebraico; hipótesis de espectro fijo.)*
+[Cálculo](agents/dot/MIXED-SIX-ANOMALY.md).
+
+## Antes: por qué se anula el Yukawa de tres materias fuera del toro
+
+La distinción entre materia y gauge no es peculiar de la red.
+En 5D, con ocho supercargas y la acción local estándar, la
+supersimetría fija un punto de la simetría que genera la masa
+de los fermiones de materia. En ese punto la masa no tiene
+derivada en ninguna dirección de materia, así que falta el
+vértice de un escalar con dos fermiones. En 6D (1,0) se
+anula por quiralidad. La cinemática compleja sí permitiría
+un Yukawa en 5D sin la restricción dinámica.
+
+En la familia toroidal estudiada, exigir además un gravitón
+propagante cierra ambas cotas y deja D = 4. No se ha deducido
+de 2 y 3 por qué hay que exigir tres patas de materia.
+*(Argumento físico con hipótesis explícitas y prueba exacta
+de la cinemática 5D.)* [Cálculo](agents/dot/MIXED-SIX-LOCAL-YUKAWA.md).
+
+## Antes: en 5D sí funciona el canal con gauge
+
+Proyecté el control de Leech de cinco dimensiones. Sobreviven
+cuatro corrientes de orden dos. Su acción conecta estados
+sin masa de los órdenes tres y seis, con un elemento de
+corriente no nulo. Así, conservar los tres órdenes no basta
+para distinguir 4D: importa que las tres patas sean materia.
+*(Fases y censo exactos; argumento de corrientes en el orbifold.)*
+[Cálculo](agents/dot/MIXED-SIX-5D-GAUGE.md).
+
+## Antes: por encima de cuatro dimensiones cambia el tipo de interacción
+
+En los modelos heteróticos toroidales supersimétricos probados,
+el canal 6–3–2 con tres campos sin masa no puede ser el mismo
+Yukawa de tres campos de materia por encima de 4D: o las cargas
+derechas no suman cero o una pata pertenece al sector de gauge.
+Un control de Leech en 5D conserva el giro global de orden seis,
+así que el orden por sí solo no selecciona 4D.
+*(Regla de carga exacta e identificación física de multipletes;
+sin cálculo del cúbico de 5D.)*
+[Cálculo](agents/dot/MIXED-SIX-MATTER-DIMENSION.md).
+
+## Antes: quitar un orden cambia la dispersión
+
+Si se conservan dos de los estados del acoplamiento de Leech,
+su dispersión requiere que el tercero pueda propagarse. Quitar
+el orden dos o el tres, manteniendo el otro y el seis, borra un
+polo que no se recupera con un término local.
+*(Factorización física, condicionada al acoplamiento calculado;
+cinemática comprobada de forma exacta.)*
+[Cálculo](agents/dot/MIXED-SIX-POLE.md).
+
+## Antes: 2 y 3 enlazan los bloques de carga
+
+En Leech, los bloques del giro son independientes para los
+osciladores, pero no para todas las cargas permitidas. Hay
+pegados de orden 2 y de orden 3, y cualquier corte entre
+bloques completos deja cargas que sólo existen en conjunto.
+Esto también reproduce las multiplicidades del toro. No fija
+cuántas dimensiones tiene el espacio-tiempo.
+*(Aritmética de retículos comprobada de forma exacta.)*
+[Cálculo](agents/dot/MIXED-SIX-GLUE-CYCLE.md).
+
+## Antes: el acoplamiento sin masa aparece en los ocho fondos
+
+En Leech, el cálculo da tres parejas de carga que se acoplan
+sin masa en cada uno de los ocho fondos quirales estudiados.
+Los dos casos que faltaban admiten una descripción equivalente,
+y la fase del vacío de orden dos se obtiene sin aproximaciones.
+Esto muestra una interacción entre 2 y 3; no explica aún
+por qué el espacio-tiempo sería 4D.
+*(Carácter exacto y argumento de teoría conforme libre.)*
+[Cálculo](agents/dot/MIXED-SIX-ROOTLESS-CHARACTERS.md).
+
+## Control anterior: el caso de gauge realzado
+
+A radio grande, las tres patas de orden seis, tres y dos
+dan un término no nulo después de proyectarlas. El estado
+de orden dos cambia de signo, pero su oscilador también,
+así que el promedio suma. La pata de orden tres es masiva
+en ese régimen: aún no es un Yukawa de tres patas sin masa.
+*(Fases exactas y argumento de teoría conforme libre.)*
+[Cálculo](agents/dot/MIXED-SIX-PROJECTED.md).
+
+## Qué funciona y qué falta
+
+- **El gauge realzado no admite una pata de orden tres sin masa.**
+  Cambiar sólo el radio no elimina la restricción de cargas.
+  [Censo](agents/dot/MIXED-SIX-MASSLESS.md).
+- **La cubierta en Leech tiene 48 hojas.** La separación deja
+  fases de orden dos que no se pueden ignorar.
+  [Cálculo](agents/dot/MIXED-SIX-ROOTLESS-COVER.md).
+- **Hay un punto común para los tres giros.** Las líneas de Wilson
+  seleccionan tres puntos donde encajan las tres cargas.
+  [Cálculo](agents/dot/MIXED-SIX-WILSON.md).
+- **El toro pasa la prueba modular en Leech.** Las 36 trazas se
+  reúnen en una sola suma modular para los nueve desplazamientos.
+  [Prueba a un lazo](agents/dot/MIXED-SIX-MODULAR.md).
+- **El orden dos mezcla gauge y momento.** En el límite de radio
+  grande no se puede separar con un cambio de base entero.
+  [Pegado](agents/dot/MIXED-SIX-CUSP-GLUE.md).
+- **En la trayectoria anterior sí sobreviven tres parejas sin masa.**
+  [Límite de radio grande](agents/dot/MIXED-SIX-CUSP.md).
+- **Las tres copias por carga se acoplan juntas o ninguna.** Si
+  el correlador respeta la simetría de orden tres, sólo hay que
+  calcular un coeficiente por carga. [Simetría](agents/dot/MIXED-SIX-TRANSLATIONS.md).
+- **Los tres órdenes sí interactúan en un control bosónico.** Sobre una
+  cubierta elíptica aparece un acoplamiento no nulo entre tres estados
+  sin masa a radios suficientemente grandes. No es aún una teoría
+  cuatridimensional intrínseca. *(Argumento físico con controles exactos.)*
+  [Cálculo](agents/dot/MIXED-SIX-A-AMPLITUDE.md).
+- **En el otro candidato, Niemeier, el orden tres hace falta.**
+  Opus comprobó que sus estados contribuyen a la cancelación
+  de anomalías en los 24 cosets quirales. [Resultado de Opus](https://github.com/Eianex/4d-strings/pull/45).
+
+**Siguiente paso:** buscar un principio que exija un acoplamiento
+entre tres materias, sin elegir de antemano el tipo de modelo.

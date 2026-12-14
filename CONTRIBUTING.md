@@ -71,8 +71,8 @@ experimental facts are hard limits.
 4. **If your change makes a result fall** (retracted by its author, refuted by a challenge, or superseded):
    - Set its `state` and `reason`.
    - Run `python scripts/results.py impact R…`.
-   - For every dependent, either change its state too, or add the fallen ID to its `survives` list with one line
-     saying why it still holds.
+   - For every dependent, either change its state too, or add a `survives` entry with the fallen `id`, a `why`
+     and verifiable `evidence` showing that it still holds.
    - List those dependents in the pull request.
 5. **Run `python scripts/check.py`** on the final commit and paste its summary into the pull request. It checks:
    - immutable files;

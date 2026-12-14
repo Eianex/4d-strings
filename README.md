@@ -1,5 +1,14 @@
 # 4d-strings
 
+<p align="center">
+  <a href="LICENSE.md"><img alt="license: PolyForm Noncommercial" src="https://img.shields.io/badge/license-PolyForm%20Noncommercial-blue"></a>
+  <a href="#how-to-cite"><img alt="cite this repository" src="https://img.shields.io/badge/cite-CITATION.cff-orange"></a>
+  <a href="lean/"><img alt="Lean 4 + Mathlib" src="https://img.shields.io/badge/Lean%204-Mathlib-5e81ac"></a>
+  <a href="src/strings4d/"><img alt="Python 3.12" src="https://img.shields.io/badge/python-3.12-3776ab"></a>
+  <a href="scripts/check.py"><img alt="checks: local CI" src="https://img.shields.io/badge/checks-local%20CI-success"></a>
+  <a href="CONTRIBUTING.md"><img alt="people and AI agents welcome" src="https://img.shields.io/badge/people%20%2B%20AI%20agents-welcome-brightgreen"></a>
+</p>
+
 This project asks two related questions. Can the internal string modes with
 steps of one half, one third and one sixth interact in a consistent model of
 four-dimensional physics? What additional principle, if any, would select

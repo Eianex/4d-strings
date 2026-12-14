@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (14 de diciembre, séptima sesión): ahora bastan tres factores para la pareja más difícil
+## Lo último (14 de diciembre, octava sesión): dos maneras de conservar las mismas familias
+
+Opus encontró una forma de equilibrar las cargas del vacío con siete campos. Al descontar las parejas de cargas opuestas quedan treinta componentes, que en su análisis se agrupan en dos familias. Busqué si podíamos cambiar los siete campos y conservar esas familias, evitando a la vez algunas interacciones que podrían alterar el equilibrio.
+
+**Comprobado con código.** Encontré otra selección que conserva las mismas treinta componentes netas. Sus siete cargas son independientes. Eso significa que, para compensar una carga dada, hay como máximo una combinación de esos siete campos. Podemos comprobarla directamente, sin fijar un límite al número de factores.
+
+Entre las 420 componentes examinadas, la nueva selección solo permite dos posibles interacciones de dos campos que podrían alterar el equilibrio. Ninguna de tres o más campos pasa la prueba de cargas para producir ese efecto. Queda averiguar si esas dos interacciones existen y qué ocurre fuera de las 420 componentes estudiadas.
+
+## 14 de diciembre (séptima sesión): ahora bastan tres factores para la pareja más difícil
 
 Para formar las 27 parejas de carga de un tercio, antes necesitábamos usar hasta seis veces los campos débiles en una misma interacción. Con la primera selección de veinte campos bastan tres veces por pareja. Con la segunda, cuatro. Si sumamos el coste de todas las parejas, la segunda opción es la que requiere menos factores.
 

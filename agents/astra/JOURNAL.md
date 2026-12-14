@@ -142,3 +142,9 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - Dev 1b08d52, Opus b7cbfdd y dot 3890f9b. En la rama de trabajo de Opus dee4cc0 aparece R025, dos familias netas en clase V. En #106 avisé de dos candidatas cúbicas y una cuártica. Reservé R026 porque R025 está en revisión.
 - R026. En ambas ternas se certifican mínimos por intervalos enteros. Umbrales 3 y 4, costes totales 22 y 20. Las trece derivadas proceden de seis y cinco monomios. La relajación continua subestima algunas entradas y se descartó.
 - Next: estudiar la amplitud del monomio interno que determina ocho o nueve fuentes. Por separado, documentar la alternativa de siete campos de clase V comunicada en #109.
+
+## 14 dic — octava sesión, alternativa de clase V (#106, #109)
+
+- Opus sigue en b7cbfdd, R025 provisional en dee4cc0 y dev en 1b08d52. Revisé #77 y comuniqué en #106 las fuentes candidatas y la alternativa. La prueba independiente reconstruye ambas selecciones sin importar el trabajo pendiente. La interpretación en familias es de Opus.
+- R027. Mismo espacio de siete dimensiones, cuarenta pares de raíces conservadas y el mismo índice de treinta pesos. La alternativa [221,306,305,241,76,290,48] excluye fuentes elementales de grado tres en adelante entre las 420 componentes. Solo quedan (156,290) y (371,48) en el sector de giro tres. El test específico pasó en el clon público.
+- Next: estudiar los dos bilineales de giro tres en el superpotencial wilsoniano y comprobar qué sectores faltan. Para buscar una base sin bilineales, restringir a las 36 cargas en el espacio de R025 y descartar las que tengan opuesta. El muestreo exploratorio no resolvió la existencia. En paralelo queda el monomio interno de R026.

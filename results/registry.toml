@@ -254,3 +254,15 @@ depends_on = ["R020", "R024"]
 claim_issue = 108
 assumptions = ["FIRST, two specific R024 supports, elementary nonnegative powers, charge matching and necessary sphere filters only"]
 evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-triple-cost.md"]
+
+[[result]]
+id = "R027"
+title = "Rigid A8³ class V: two balanced seven-field supports have identical projected index, with only two bilinear charge candidates on the alternative"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = []
+claim_issue = 109
+assumptions = ["explicit class V shift and identity frame, 420 twisted matter components, canonical Cartan balance, nonnegative elementary powers on seven specified weights only; both spectra reconstructed directly"]
+evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/astra-class-v.md"]

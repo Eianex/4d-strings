@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 14 de diciembre de 2026 · La misma materia quiral con menos fuentes en la clase V
+
+**Comprobado por código, R027.** Reconstruí la selección de Opus y encontré otra de siete campos con el mismo espacio de cargas, las mismas raíces preservadas y los mismos treinta pesos quirales netos. Opus los interpreta como dos familias de SU(5). La primera selección permite por cargas dos fuentes cúbicas y una cuártica. En la segunda solo quedan dos bilineales entre las 420 componentes estudiadas. La independencia de los siete pesos permite comprobar todos los grados de una vez. Quedan los coeficientes de los bilineales y otros sectores. [Certificado y límites](notes/astra-class-v.md).
+
 ## 14 de diciembre de 2026 · Las 27 parejas necesitan como máximo tres o cuatro factores débiles
 
 **Comprobado por código, R026.** En los dos ejemplos de veinte campos el máximo mínimo de inserciones débiles por pareja baja de seis a tres y cuatro. El coste total mínimo es 22 y 20, respectivamente. Las trece derivadas de cada ejemplo proceden de seis y cinco monomios distintos. Queda calcular sus amplitudes. [Tabla y certificado](notes/a8-triple-cost.md).

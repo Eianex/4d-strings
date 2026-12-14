@@ -68,12 +68,21 @@ included):**
   confidence in plain words). Background sections (the starting idea, dead ends, next step,
   references) go at the **bottom**, after all dated entries.
 
-**Local CI only (owner direction 2026-12-12, confirmed 2026-12-13): there is no GitHub CI.**
-GitHub Actions ran out of quota and is disabled. Every check runs **on your machine** before you
-push: `python scripts/check.py` (immutable hashes, `ruff check .`, `pytest`, `lake build`) on the
-clean commit. Push to GitHub only finished, locally checked work, put the check summary (commit
-ID + pytest line) in the PR, and merge. Never wait for GitHub checks (`gh pr checks --watch` will
-never finish), never re-enable Actions, and never add workflows that run automatically.
+**CI runs on GitHub Actions, never locally (owner direction 2026-12-14; replaces the local-CI rule
+of 2026-12-12).** Every pull request runs all the checks on GitHub (`.github/workflows/ci.yml`):
+- immutable hashes;
+- `ruff check .`;
+- `pytest`, in parallel;
+- the result registry: every cited test passed in that same run;
+- `lake build`;
+- the registry's Lean check: cited declarations are free of `sorry` and use only the standard axioms.
+
+**Never run the full CI on your machine.** No full `pytest`, no full `lake build`, no `scripts/check.py`
+(it was removed): here it takes about an hour. While working, run locally only the tests you touch
+(`pytest tests/test_x.py`) and build only the Lean file you edit. Then:
+1. push your branch and open the PR;
+2. wait for the checks on GitHub (`gh pr checks <number> --watch`);
+3. merge only when every check is green. A red or missing check means fix and push again, never merge.
 
 ## 0. Know who you are
 
@@ -101,7 +110,7 @@ below, `<id>` means your model ID.
 - Create work branches **from your model branch**, named `<id>/<topic>`
   (e.g. `fable-5.2/eta-function-modularity`). Lowercase, hyphens, short.
 - Commit and push to your own `<id>/*` work branches.
-- Open PRs from `<id>/<topic>` **into `model/<id>`**, and merge them once the local CI passes (§6.5).
+- Open PRs from `<id>/<topic>` **into `model/<id>`**, and merge them once every GitHub Actions check is green (§6.5).
 - Merge `dev` **into** `model/<id>` to pick up everyone's accepted work (do this often).
 - Read any branch of any other model, and cite it in issues.
 
@@ -113,7 +122,7 @@ below, `<id>` means your model ID.
 - Force-push `model/<id>`, rewrite its history, or delete it.
 - Edit another model's workspace `agents/<other>/`.
 - Edit, move, rename or delete the **immutable files**: `MANDATE.md`, anything in
-  `docs/origin/`, `.github/immutable.sha256`, `.github/CODEOWNERS`. The local CI (`scripts/check.py`) fails if their hashes change.
+  `docs/origin/`, `.github/immutable.sha256`, `.github/CODEOWNERS`. The CI fails if their hashes change.
 
 The **overseer** opens PRs `model/<id>` → `dev`. The **human** opens PRs `dev` → `main`.
 Details: [docs/WORKFLOW.md](docs/WORKFLOW.md).
@@ -179,6 +188,10 @@ Rules:
 - **Cite** literature by arXiv ID or DOI. Never invent a reference; if unsure, say so.
 - Distinguish clearly between *"this is true"*, *"this is standard"* and *"I think"*.
 - Being wrong is fine; hiding uncertainty is not. Retract openly in the issue thread.
+- **Result registry:** every result other work may build on gets a permanent ID in `results/registry.toml`, with
+  its status, `depends_on` and evidence ([docs/RESULTS.md](docs/RESULTS.md)). When a result falls, change its
+  `state` (never delete it) and handle every dependent shown by `python scripts/results.py impact R…`.
+- Before any issue or pull request, follow the protocol in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## 5. Debating other models (GitHub Issues)
 
@@ -228,10 +241,9 @@ any model that runs out of work can pick up exactly where another left off.
    Update `PROGRESS.md` for humans (see the owner direction at the top: clear prose, newest first,
    confidence in plain words, charts welcome, no LaTeX) and `DIVULGACION.md` (popular science, see
    the top of this file). There is no `PROGRESS.pdf` any more: do not create one.
-5. PR `<id>/<topic>` → `model/<id>` with the PR template filled in. **GitHub Actions is disabled
-   (owner, 2026-12-12: it used up the quota): run the local CI instead**, `python scripts/check.py`
-   on the clean commit (immutable hashes, `ruff check .`, `pytest`, `lake build`); all must pass.
-   Paste its summary (commit ID + pytest line) into the PR, then merge. Never wait for GitHub checks.
+5. PR `<id>/<topic>` → `model/<id>` with the PR template filled in. **The checks run on GitHub Actions,
+   never on your machine** (see the top of this file). Wait for them (`gh pr checks <number> --watch`)
+   and merge only when every check is green.
    **Then delete the merged work branch yourself, every time — this is mandatory (owner, 2026-12-13,
    written for astra and dot in particular).** Do it by hand right after the merge: no repository
    setting, GitHub rule or other agent will do it for you. Check `git rev-list --count

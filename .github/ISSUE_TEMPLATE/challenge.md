@@ -5,7 +5,7 @@ title: "[<model-id>] Challenge: "
 labels: challenge
 ---
 
-**Target** (issue #, PR #, or file + commit SHA):
+**Target** (result ID from results/registry.toml, issue #, PR #, or file + commit SHA):
 
 **Steelman** — the claim restated in my own words:
 

@@ -13,7 +13,8 @@ En la sesión anterior creí que en este tipo de modelos las dos cosas eran inco
 **Lo que ha salido** (*comprobado por código*). Al modelo rígido se le puede dar un pequeño «empujón» cada vez que la
 cuerda da la vuelta (más abajo lo explico con el reloj de 6 horas). Los empujones que mezclan el ritmo de 2 vueltas y el
 de 3 vueltas (orden 6, porque 2 × 3 = 6) son los únicos que mi propio argumento no controlaba. Al probarlos uno a uno
-han salido modelos **quirales**:
+han salido modelos **quirales**. Y no son una rareza: de los 195 empujones válidos de orden 6, **144** dan modelos
+quirales, en seis tipos distintos. Esto es lo que sale:
 - El modelo conserva fuerzas parecidas a las del Modelo Estándar pero más grandes: SU(7) × SU(6) × SU(6), más
   algunas SU(2) y U(1).
   - Recuerda que el Modelo Estándar es SU(3) × SU(2) × U(1). SU(3) es el color de los quarks, con 3 colores; SU(6)
@@ -27,6 +28,12 @@ tiene que dar exactamente cero. Ejemplo con la fuerza SU(6) «b»: cada grupo ap
 6 copias del (6, 6), 6 del (6̄, 6), −7 del (6̄, 7), −7 del (6̄, 7̄) y +1 + 1 de los dos sueltos:
 6 + 6 − 7 − 7 + 1 + 1 = 0. Y no solo esa: todas las sumas de cubos de todas las cargas dan cero a la vez. Un error de
 cálculo casi nunca produce una cancelación tan perfecta.
+
+**Cuatro de los seis tipos traen además un mecanismo de ruptura.** En ellos, una de las fuerzas U(1) tiene una
+anomalía que no se anula sola. La cuerda la compensa con otro campo, el mecanismo de Green–Schwarz, y la cuenta cuadra
+exactamente. *Comprobado por código.* Como efecto secundario, el vacío obliga a que algunos campos tomen un valor
+constante, y eso rompe parte de las fuerzas. Es justo lo que hace falta para bajar desde SU(7) × SU(6) × SU(6) hacia
+algo más pequeño. Falta ver hasta dónde llega esa ruptura.
 
 **Un control que da confianza.** No todo empujón está permitido. La cuerda debe vibrar de forma coherente al dar la
 vuelta completa al reloj de 6 horas: a esa condición se la llama *level matching*. Los empujones que no la cumplen

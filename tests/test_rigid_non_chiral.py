@@ -241,3 +241,28 @@ def test_a_central_shift_that_fails_level_matching_gives_an_anomalous_spectrum()
     G = np.array(invariant_basis(sh, 1)[1].tolist(), dtype=float)
     gs = sum(np.einsum(f, L, G) for f in ("i,jk->ijk", "j,ik->ijk", "k,ij->ijk")) / 12
     assert abs(T - gs).max() > 1.0
+
+
+def test_a_green_schwarz_class_is_consistent():
+    """R016, class V of notes/d4-rigidity.md section 6: a level-matched central shift of order 6
+    with 420 massless twisted fields, 240 chiral weights and one anomalous U(1). The cubic anomaly
+    tensor is exactly of Green-Schwarz form T(x) = L(x)|x|^2/4 with L = sum of the charges."""
+    import numpy as np
+
+    from strings4d.z6ii_chirality import invariant_basis
+
+    a = (2, 4, 2, 5, 4) + (0,) * 6 + (1, 2, 3, 4, 5, 0, 0, 1, 4, 0, 0)
+    assert _level_matched(a)
+    fields = _rigid_fields(a)
+    assert len(fields) == 420
+    qs = Counter(tuple(q) for q, _, _ in fields)
+    excess = [n - qs.get(tuple(-x for x in q), 0) for q, n in qs.items()]
+    assert sum(e for e in excess if e > 0) == 240
+    Q = np.array([[float(x) for x in q] for q, _, _ in fields])
+    T = np.einsum("ni,nj,nk->ijk", Q, Q, Q)
+    L = Q.sum(0)
+    _, sh = _rigid_model()
+    G = np.array(invariant_basis(sh, 1)[1].tolist(), dtype=float)
+    gs = sum(np.einsum(f, L, G) for f in ("i,jk->ijk", "j,ik->ijk", "k,ij->ijk")) / 12
+    assert abs(L).max() > 1.0  # an anomalous U(1)
+    assert abs(T - gs).max() < 1e-6

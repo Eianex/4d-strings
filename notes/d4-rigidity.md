@@ -153,25 +153,36 @@ The rigid A₈³ model (identity frame action, Z6‑II right twist) keeps the ga
   SU(7) × SU(6) × SU(6) × SU(2)³ × U(1)³ (19 simple roots, rank 22).
 
 Central shifts keep all of it, so the model stays rigid in the sense of §2: no J∂̄X modulus, no free radius.
-As §5 predicted, shifts of order 6 can break the pairing between a and −a. In the first 140 of the 403 shifts
-(up to sign), the level-matched ones give two chiral classes:
+As §5 predicted, shifts of order 6 can break the pairing between a and −a. The full scan is done
+(`a8_order6_scan.log`). The 806 shifts of order 6 give 403 up to sign. Of these, 208 fail level matching: the
+scan ran 88 of them as controls and skipped the other 120. The remaining **195 are level matched**: 51 are
+vector-like (109, 309, 317, 327 or 517 fields) and **144 are chiral**, in six classes:
 
-| class | shifts so far | massless fields | chiral weights | chiral multiplets (SU(6)_a, SU(6)_b, SU(7)) |
-|-------|---------------|-----------------|----------------|---------------------------------------------|
-| I     | 12            | 216             | 24             | 2 × (1, 6, 1) + 2 × (1, 6̄, 1), chiral only through U(1) charges |
-| II    | 24            | 288             | 168            | (6, 6, 1) + (6̄, 6, 1) + (1, 6̄, 7) + (1, 6̄, 7̄) + 2 × (1, 6, 1) |
+| class | shifts (up to sign) | massless fields | chiral weights | anomalous U(1) | content (one representative) |
+|-------|---------------------|-----------------|----------------|----------------|----------------|
+| I     | 24 | 216 | 24  | no  | chiral: 2 × (1, 6, 1) + 2 × (1, 6̄, 1) under (SU(6)_a, SU(6)_b, SU(7)), only through U(1) charges |
+| II    | 48 | 288 | 168 | no  | chiral: (6, 6, 1) + (6̄, 6, 1) + (1, 6̄, 7) + (1, 6̄, 7̄) + 2 × (1, 6, 1) |
+| IV    | 12 | 388 | 280 | yes | fields: (2, 2, 7) and (2, 2, 7̄) of SU(2)² × SU(7), 21 and 21̄ of SU(7), (6, 6̄) and (6̄, 6), U(1)-charged singlets |
+| V     | 12 | 420 | 240 | yes | fields: (2, 2, 2), (2, 2), 20 of SU(6)_a and SU(6)_b, 21, 35̄ and 7̄ of SU(7), U(1)-charged singlets |
+| VI    | 24 | 436 | 328 | yes | fields: (2, 2, 7), (2, 2), (6_a, 7̄) and (6̄_b, 7̄), 21 and 35̄ of SU(7), U(1)-charged singlets |
+| VII   | 24 | 444 | 336 | yes | fields: (2, 2, 2), (2, 2, 7), (6_a, 7̄) and (6_b, 7̄), 20 of both SU(6), 21 and 21̄ of SU(7), U(1)-charged singlets |
+
+(Class III is the inconsistent control below.) For classes IV–VII the cubic anomaly tensor is exactly of
+Green–Schwarz form, T(x) = L(x)|x|²/4, with one anomalous U(1) along L = Σ q
+(`test_a_green_schwarz_class_is_consistent`). These classes have a one-loop Fayet–Iliopoulos term, so some
+charged fields must take vevs: a built-in breaking mechanism.
 
 Class II is chiral under the non-abelian factors. Check of the SU(6)_b cubic anomaly: 6 + 6 − 7 − 7 + 1 + 1 = 0.
-For both classes the whole cubic anomaly tensor Σ q⊗q⊗q over the chiral fields vanishes, and so does Σ q, so
+For classes I and II the whole cubic anomaly tensor Σ q⊗q⊗q over the chiral fields vanishes, and so does Σ q, so
 there is no anomalous U(1) and no Fayet–Iliopoulos term. A wrong projection would almost never give exactly
 cancelling anomalies, so this is a strong consistency check. The g‑projected multiplicities are integers in
 every sector (asserted by `shift_counts`).
 
 *Control: level matching matters.* The order-6 shifts that fail a·g1·a ≡ 0 (mod 12) give either no massless
-twisted field at all (48 so far) or 104 fields, all unpaired, in the g² sector (class III, 12 so far). Class III
+twisted field at all (60) or 104 fields, all unpaired, in the g² sector (class III, 12). Class III
 contains a 35-like SU(7) representation and its cubic anomaly tensor is far from the Green–Schwarz form
 (`test_a_central_shift_that_fails_level_matching_gives_an_anomalous_spectrum`). Every chiral class that passes
-level matching (I and II) is anomaly-free, and every chiral class that fails it is anomalous. Two independent
+level matching (I, II, IV–VII) is anomaly-free or Green–Schwarz, and every chiral class that fails it is anomalous. Two independent
 checks, level matching and anomaly cancellation, agree on which models are consistent.
 
 *Full massless twisted spectrum of class II* (a = (0,0,0,3,0,0,0,0,0,0,0,1,2,3,4,5,0,0,2,0,2,0), 288 fields).
@@ -224,7 +235,7 @@ D = 4 line is open again: there are models with no free radius and a chiral, ano
   which only counts untwisted moduli.
 - The gauge group SU(7) × SU(6)² × ... is far from SU(3) × SU(2) × U(1). Whether a breaking (twisted flat
   directions or a further Wilson line) leads towards Standard-Model families is open.
-- The scan is still running; other classes may appear.
+- Only the A₈³ lattice with the identity frame action was scanned.
 
-**Next.** Finish the scan and classify every chiral class. Then work out the light spectrum of class II
-after the possible flat directions, and run the charge screen (`notes/charge-screen.md`) on it.
+**Next.** The FI-driven vacua of classes IV–VII (which fields must take vevs, and what survives), the light
+spectrum of class II after possible flat directions, and the charge screen (`notes/charge-screen.md`) on both.

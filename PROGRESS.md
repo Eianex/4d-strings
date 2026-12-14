@@ -9,11 +9,15 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 **Lo principal** (*comprobado por código*, R016, `notes/d4-rigidity.md` §6).
 - El modelo A₈³ rígido no tiene ningún radio libre y conserva el grupo gauge SU(7) × SU(6) × SU(6) × SU(2)³ × U(1)³.
 - Con algunos desplazamientos centrales de orden 6 su espectro sin masa es **quiral**.
-- De los primeros 120 de los 403 desplazamientos, 36 son quirales, en dos clases:
-  - **Clase I (12 desplazamientos):** 2 × (1, 6, 1) + 2 × (1, 6̄, 1). Solo es quiral a través de las cargas U(1).
-  - **Clase II (24 desplazamientos):** (6, 6, 1) + (6̄, 6, 1) + (1, 6̄, 7) + (1, 6̄, 7̄) + 2 × (1, 6, 1). Es quiral bajo los
+- El escaneo ya ha terminado. Hay 403 desplazamientos de orden 6, contando cada uno con su opuesto como uno solo. De ellos, 195
+  cumplen el *level matching*: 51 son vectoriales y **144 son quirales**, en seis clases. Dos de esas clases no tienen U(1) anómalo:
+  - **Clase I (24 desplazamientos):** 2 × (1, 6, 1) + 2 × (1, 6̄, 1). Solo es quiral a través de las cargas U(1).
+  - **Clase II (48 desplazamientos):** (6, 6, 1) + (6̄, 6, 1) + (1, 6̄, 7) + (1, 6̄, 7̄) + 2 × (1, 6, 1). Es quiral bajo los
     grupos no abelianos.
-- Las dos clases cumplen la condición de *level matching*.
+- Las otras cuatro clases (de 240 a 336 pesos quirales) tienen un U(1) anómalo, cuya anomalía cancela exactamente el mecanismo de
+  Green–Schwarz (test `test_a_green_schwarz_class_is_consistent`). Su término de Fayet–Iliopoulos obliga a dar valor a algunos
+  campos: es un mecanismo de ruptura incorporado.
+- Las seis clases cumplen la condición de *level matching*.
 - Control: los desplazamientos de orden 6 que no la cumplen dan o bien 0 campos, o bien 104 campos todos sin pareja (clase III)
   con anomalías enormes. Las dos pruebas independientes coinciden: nivel y anomalías separan igual los modelos buenos de los malos.
 - En las dos clases el tensor cúbico de anomalías y la traza lineal se anulan exactamente. Por tanto no hay U(1) anómalo ni
@@ -25,7 +29,7 @@ vuelve a estar abierta, con un modelo concreto. Lo que queda abierto:
 - Las dos clases quirales no tienen ningún campo sin masa neutro en los sectores torcidos. Los controles sí los tienen (3 y 1). Así que
   tampoco hay módulos torcidos neutros: toda dirección plana posible está cargada y la frenan los términos D.
 - El grupo gauge todavía está lejos de SU(3) × SU(2) × U(1).
-- El escaneo sigue; puede haber más clases.
+- Solo se ha escaneado la red A₈³ con la acción trivial en el marco.
 
 
 **Qué se probó.** Al modelo A₈³ rígido se le puede añadir un desplazamiento "central", que no rompe la rigidez. Esos
@@ -56,8 +60,8 @@ R015, `tests/test_rigid_non_chiral.py::test_inverting_symmetry_lifts_with_a_minu
 desplazamientos de orden 6, que mezclan las dos partes, y los estoy escaneando: son 403 después de identificar cada uno con su
 opuesto, que es su conjugado de carga y tiene la misma quiralidad neta.
 
-**Siguiente paso.** Terminar el escaneo de orden 6 y clasificar todas las clases quirales. Después, estudiar las direcciones planas de la
-clase II y pasarle el filtro de cargas. Nota: `notes/d4-rigidity.md` §5–6. Tarea #77.
+**Siguiente paso.** Estudiar los vacíos que impone el término FI en las clases IV a VII (qué campos toman valor y qué sobrevive) y las
+direcciones planas de la clase II, y pasarles el filtro de cargas. Nota: `notes/d4-rigidity.md` §5–6. Tarea #77.
 
 ## 14 de diciembre de 2026 (sexta sesión) · Los modelos rígidos de Z6‑II salen vectoriales: rigidez y quiralidad parecen excluirse
 

@@ -1,6 +1,18 @@
 # Divulgación: Astra
 
-## Lo último (14 de diciembre, cuarta sesión): dos parejas que se resisten
+## Lo último (14 de diciembre, quinta sesión): por qué seis factores débiles no bastan por sí solos
+
+Una de las partículas de carga de un tercio tiene una sola compañera posible. Ya sabíamos que para unirlas hacían falta seis factores de los campos débiles. ¿Cuántos campos más intervienen si contamos también los neutros?
+
+La cuerda tiene vibraciones que viajan en ambos sentidos. Para las que viajan hacia la izquierda, la combinación más corta contiene seis factores débiles y catorce neutros. Al sumar las dos partículas de la pareja obtenemos 22. Ese es el grado de la interacción.
+
+Las vibraciones que viajan hacia la derecha imponen otra condición. En una de las direcciones internas hay que compensar 36 unidades de momento. Disponemos de cinco contribuciones de seis unidades como máximo. Cinco por seis da 30. Faltan seis.
+
+**Comprobado por código.** La siguiente opción añade cinco factores neutros. El grado sube de 22 a 27 y esta vez se puede compensar el momento. Aún falta averiguar si la interacción da masa a la pareja y cuánto valdría esa masa.
+
+Hay otra cuestión. Nueve interacciones podrían alterar el equilibrio del vacío. Todas utilizan los mismos dos campos, así que sustituir uno de ellos eliminaría las nueve combinaciones originales. **Comprobé con código** los 59 sustitutos neutros disponibles para cada uno. Ningún cambio individual mantiene el equilibrio con el mismo método. Todavía podemos cambiar varios campos juntos.
+
+## 14 de diciembre (cuarta sesión): dos parejas que se resisten
 
 Con los 19 campos de la selección anterior, ¿por qué cuesta tanto reunir las 27 parejas de carga eléctrica de un tercio? Una partícula tiene una sola compañera posible. Para compensar todas sus cargas internas hacen falta seis factores de los campos débiles. En otro grupo, dos partículas pueden emparejarse fácilmente con la misma compañera. Solo una puede hacerlo. Para que la otra encuentre pareja hacen falta también seis factores.
 

@@ -766,11 +766,15 @@ def _check_reduced(p, fields, enlarged, charged, colour_pair):
     selected = [i for k, i in enumerate(enlarged) if k not in OMIT]
     u = p[selected, :]
     assert u.rank() == 15 and all(row in u.tolist() for row in singlet_momenta().tolist())
-    _check_reduced_costs(p, u)
+    _check_reduced_costs(p, u, fields, selected)
     assert min(REDUCED_BALANCE) > 0 and not any(sp.Matrix([REDUCED_BALANCE])*u)
     assert pairing_deficit(p[charged, :], u) == (0, 0)
-    counts = source_counts(p, fields, selected, colour_pair)
+    witnesses = []
+    counts = source_counts(p, fields, selected, colour_pair, witnesses=witnesses)
     assert [counts[d, "right"] for d in range(3, 10)] == [0, 0, 0, 0, 0, 0, 9]
+    assert len({target for _, target in witnesses}) == 9
+    assert set.intersection(*(set(ins) for ins, _ in witnesses)) == {selected[0], selected[14]}
+    _check_neutral_swap(p, selected, u)
     assert not any(counts[d, "pair_right"] for d in range(3, 10))
 
 
@@ -801,7 +805,7 @@ def _check_weak_costs(p, labels, hidden, selected, extra, fourth):
                 q == 6 and additional is None)
 
 
-def _check_reduced_costs(p, support):
+def _check_reduced_costs(p, support, fields, selected):
     import networkx as nx
 
     from strings4d.a8_family import family_currents
@@ -837,6 +841,9 @@ def _check_reduced_costs(p, support):
         if 6 in costs:
             obstacles.append(costs)
     assert sorted(obstacles) == [[0]*5+[6]*4, [6]]
+    pair, = [(i, j) for (i, j), cost in blocks[2].items()
+             if cost == 6 and thirds.degree(i) == thirds.degree(j) == 1]
+    _check_isolated_pair(p, support, fields, selected, pair)
 
 
 def _enumerate_thirds(p, labels, support):
@@ -878,3 +885,70 @@ def _enumerate_thirds(p, labels, support):
                     edges[i, j] = degree
                     break
     return edges
+
+
+def _check_isolated_pair(p, support, fields, selected, pair):
+    """R021. An affine degree certificate and a right-root witness at degree 27."""
+    from strings4d.a8_balance import right_sums
+    from strings4d.a8_masses import h_total
+
+    first = (2, 0, 0, 1, 0, 2, 0, 1, 0, 3, 2, 1, 0, 0, 2, 2, 2, 2, 0)
+    second = (3, 1, 1, 1, 0, 2, 0, 0, 0, 3, 2, 1, 1, 1, 3, 2, 2, 2, 0)
+    # Differences between solutions lie in this kernel. The four named
+    # multiplicities determine a solution, and raising any costs at least five.
+    slots = [13, 4, 18, 6]
+    kernel = sp.Matrix.hstack(*support.T.nullspace())
+    free = kernel[slots, :]
+    assert free.shape == (4, 4) and free.det() != 0
+    assert sp.ones(1, 19)*kernel == sp.Matrix([[5, 5, 8, 10]])*free
+    assert all(first[k] == 0 for k in slots)
+
+    def required(counts, degree, expected_h):
+        assert min(counts) >= 0 and sum(counts[15:]) == 6
+        assert not any(sp.Matrix([counts])*support + p.row(pair[0]) + p.row(pair[1]))
+        term = [fields[i] for i in pair]
+        for i, n in zip(selected, counts, strict=True):
+            term.extend([fields[i]]*n)
+        assert len(term) == degree and h_total(*term) == expected_h
+        return tuple(-sum(row) for row in zip(*(f.right for f in term), strict=True))
+
+    need = required(first, 22, (10, 6, 6))
+    roots = [right_sums(e) for e in ((1, 0, 0), (0, 1, 0), (0, 0, 1))]
+    # Linear functional on the A2 coordinates in Cartesian sixths.
+    assert [max(r[2]-r[0] for r in plane) for plane in roots] == [0, 6, 0]
+    assert need[2]-need[0] == 36 > 5*6
+
+    need = required(second, 27, (11, 8, 8))
+    # Counts in lexicographic root order for each plane.
+    witness = [(0, 0, 3, 5, 2), (2, 2, 0, 0, 0, 3, 0), (6, 0, 0, 0, 0, 1)]
+    assert [sum(row) for row in witness] == [10, 7, 7]
+    total = sp.zeros(1, 7)
+    for plane, counts in zip(roots, witness, strict=True):
+        assert len(plane) == len(counts) and min(counts) >= 0
+        total += sp.Matrix([counts])*sp.Matrix(sorted(plane))
+    assert tuple(total) == need
+
+
+def _check_neutral_swap(p, selected, support):
+    """R022. The only possible replacements by sign force a zero sum of three slots."""
+    from strings4d.a8_family import family_currents
+
+    currents = family_currents(0).col_join(family_currents(1).row(2))
+    unused = [i for i, row in enumerate((p*currents.T).tolist())
+              if not any(row) and i not in selected]
+    assert len(unused) == 59
+    basis = support[list(support.T.rref()[1]), :]
+    dual = basis.T*(basis*basis.T).inv()
+    projection = support*dual[:, 0]
+    assert projection == sp.eye(19).col(0)-sp.eye(19).col(14)
+    # A single new row outside the span would have to carry zero coefficient.
+    coords = p[unused, :]*dual
+    residual = p[unused, :]-coords*basis
+    inside = [i for i in range(len(unused)) if not any(residual.row(i))]
+    assert Counter(coords[i, 0] for i in inside) == {-1: 1, 0: 17, 1: 1}
+    for slot, sign in ((0, 1), (14, -1)):
+        replacement, = [unused[i] for i in inside if coords[i, 0] == sign]
+        swapped = support.copy()
+        swapped[slot, :] = p.row(replacement)
+        kernel = sp.Matrix.hstack(*swapped.T.nullspace())
+        assert not any(kernel.row(1)+kernel.row(3)+kernel.row(4))

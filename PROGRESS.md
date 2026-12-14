@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 14 de diciembre de 2026 · La pareja aislada supera el filtro por primera vez a grado 27
+
+**Comprobado por código, R021.** Para la pareja aislada de carga de un tercio en el fondo de 19 campos, la conservación del momento izquierdo exige al menos veinte inserciones. La única combinación mínima falla al comprobar el momento derecho. No hay términos de grados 23 a 26. A grado 27 encontramos una suma permitida de raíces. Siguen siendo seis inserciones débiles y las otras diecinueve son neutras bajo ambos grupos débiles. Queda calcular la amplitud y comprobar la estabilidad del fondo. [Certificado exacto](notes/a8-isolated.md).
+
+**Comprobado por código, R022.** Las nueve fuentes candidatas comparten dos factores. Para sustituir cualquiera de ellos se examinaron los 59 campos disponibles neutros bajo ambos grupos débiles y las cargas visibles. Ningún cambio individual conserva la relación positiva de los 19 campos. Queda probar cambios conjuntos o resolver el balance FI directamente.
+
 ## 14 de diciembre de 2026 · Dos parejas requieren seis inserciones débiles
 
 **Comprobado por código, R020.** En el conjunto de 19 campos, las cargas permiten formar 25 de las 27 parejas de un tercio con hasta cinco factores débiles por entrada. Con seis se completan las 27. Un cálculo entero y una enumeración de 210 posibilidades coinciden para cada pareja. El coste mínimo total de ese bloque es 22. Falta determinar si los términos permitidos por cargas tienen amplitud distinta de cero. [Tabla y cálculo](notes/a8-weak-cost.md).

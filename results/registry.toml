@@ -156,7 +156,7 @@ state = "active"
 date = "2026-12-14"
 depends_on = ["R011"]
 claim_issue = 89
-assumptions = ["the identity frame action on A8³ with the Z6-II right twist (notes/d4-rigidity.md §3); central shifts of order 6 not yet scanned; the general statement for any rigid Z6-II model is heuristic (inverting symmetry τ, up to its lift phase)"]
+assumptions = ["the identity frame action on A8³ with the Z6-II right twist (notes/d4-rigidity.md §3); central shifts of order 6 not yet scanned; order 2 is explained by R015, order 3 has no explanation yet"]
 evidence = [
   "tests/test_rigid_non_chiral.py::test_inverting_symmetry_exists_for_both_right_twists",
   "tests/test_rigid_non_chiral.py::test_rigid_a8_lattice_models_are_non_chiral",
@@ -164,3 +164,18 @@ evidence = [
   "notes/d4-rigidity.md",
 ]
 slow_evidence = ["tests/test_rigid_non_chiral.py::test_every_central_shift_of_order_2_or_3_is_non_chiral"]
+
+[[result]]
+id = "R015"
+title = "Rigid Z6-II: the inverting symmetry τ lifts with a forced (−1)^F, so M(a) is vector-like iff M(a) ≅ M(−a); automatic for central shifts with a ≡ −a (order 1, 2)"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R011"]
+assumptions = ["the standard lift of −1 on the left lattice sends the shift a to −a; u is a lattice automorphism of the right part, trivial on the discriminant, with u w u⁻¹ = w⁻¹ and det u = +1"]
+evidence = [
+  "tests/test_rigid_non_chiral.py::test_inverting_symmetry_lifts_with_a_minus_sign_on_spinors",
+  "tests/test_rigid_non_chiral.py::test_inverting_symmetry_exists_for_both_right_twists",
+  "notes/d4-rigidity.md",
+]

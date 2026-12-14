@@ -82,20 +82,39 @@ fixed planes enlarge the momentum lattice, and other left lattices (Niemeier lat
 `leech_plane.GluedModel` with the identity frame action) are the next places to look for chiral matter.
 A rigid model with one family and quantised charges would select D = 4 and look like the Standard Model.
 
-## 5. Rigid models are vector-like (no-go, up to one loophole)
+## 5. Rigid models and chirality: vector-like for shifts of order 1 and 2, open for order 3 and 6
 
-**Status: `numerical` for the checks below; `heuristic` for the general statement.**
+**Status: `numerical` for the checks below (R014); `heuristic` for the lift argument (R015).**
 
-*Argument.* Take a rigid model, with g = (g_L; w) where g_L is trivial on the left current algebra and w is
-the Z6‑II right twist. Suppose there is a lattice automorphism u of the right part with u w u⁻¹ = w⁻¹,
-det u = +1 and u trivial on the discriminant group. Then τ = (−1_L; −u_R) is a symmetry of the Narain
-lattice that maps g to g⁻¹. It therefore exchanges the sectors g^k and g^{−k} and keeps their projections.
-Because det u = +1, it keeps the 4D chirality of the right movers. Because of −1_L, it flips every gauge
-charge. Every massless chiral multiplet in a representation R is thus paired with one in R̄: the spectrum
-is vector-like.
+*Argument (first version, 2026-12-14, session 16).* Take a rigid model, with g = (g_L; w) where g_L is
+trivial on the left current algebra (a central shift a) and w is the Z6‑II right twist. Suppose there is a
+lattice automorphism u of the right part with u w u⁻¹ = w⁻¹, det u = +1 and u trivial on the discriminant
+group. Then τ = (−1_L; −u_R) is a symmetry of the Narain lattice. On the lattice it maps g to g⁻¹, keeps
+the 4D chirality (det u = +1) and flips every gauge charge (−1_L), which would pair every chiral multiplet
+in R with one in R̄. The open point was the lift of τ to the full worldsheet theory.
 
-*Loophole.* τ must lift to the vertex algebra, and the lift may pick up an order-2 phase (cocycle) on
-some sectors. When it does, the pairing can fail. No such phase appeared in the cases checked.
+*Correction: the lift phase is forced, and it is (−1)^F (session 17, `heuristic`, exact group theory).*
+On the right movers the twist acts on spinors through its lift ŵ ∈ Spin(6) ≅ SU(4). In the code's
+H-coordinates (`strings4d.z6ii_g3.TWIST` = (0; 1/6, 1/3, −1/2)), ŵ acts on the four internal spinor weights
+of one 4D helicity with phases exp(2πi s·v), s·v ∈ {0, 1/6, 1/3, −1/2}. Its inverse ŵ⁻¹ has phases
+{0, −1/6, −1/3, 1/2}, a different set mod 1. The lift ũ of u lies in Spin(6), so it keeps that four-dimensional
+space and conjugation by ũ keeps the phases. Since ũ ŵ ũ⁻¹ lifts w⁻¹, it is ±ŵ⁻¹, and only the sign −
+matches the phases: ũ ŵ ũ⁻¹ = −ŵ⁻¹. The −1 is the 2π rotation on right-moving spinors, (−1)^F. (−1_R is
+central in Spin(6) and the lift of −1_L sends the shift a to −a exactly, so neither adds anything.) Hence
+
+  τ ĝ τ⁻¹ = (−a; −ŵ⁻¹) = (−1)^F ĝ⁻¹, not ĝ⁻¹.
+
+The clean statements are:
+- (A) The total reflection −1 of the Narain lattice gives M(a) ≅ C·M(−a): the model with shift −a is the
+  charge conjugate of the model with shift a, with the same 4D chirality.
+- (B) So M(a) is vector-like if M(a) ≅ M(−a). This holds automatically when a ≡ −a, i.e. for a = 0 and for
+  every central shift of order 2. This is now an argument, not only a scan.
+- (C) For shifts of order 3 or 6 the pairing needs an extra symmetry taking a to −a; τ does not give it,
+  because of the (−1)^F. Equivalently, M(a) is vector-like iff the two spin lifts ŵ and −ŵ (right twist
+  vectors (1/6, 1/3, −1/2) and (1/6, 1/3, 1/2)) give the same spectrum with the same shift.
+
+So the "loophole" is not an accident of cocycles. It is a definite sign, and it leaves exactly the shifts
+of order 3 and 6 open.
 
 *Checks* (`tests/test_rigid_non_chiral.py`):
 - `test_inverting_symmetry_exists_for_both_right_twists`: u exists for the Weyl element A5×A1 of E6
@@ -109,17 +128,14 @@ some sectors. When it does, the pairing can fail. No such phase appeared in the 
   109 (16 shifts), 327 (3) or 517 (12) fields; the 517-field ones have 204 + 109 + 204 fields in the
   three twisted sectors. `test_every_central_shift_of_order_2_or_3_is_non_chiral` (slow) rebuilds the
   group and checks all 57. Registered as R014 (claim #89).
-- Order 6 (in progress): the 806 shifts of order 6 reduce to 403 up to a → −a. The element (−a; w) generates the same
-  orbifold group as (a; w⁻¹), and w⁻¹ is w seen in complex-conjugate coordinates, which only exchanges the
-  two 4D chiralities; so a and −a have the same |net chirality|. Script `a8_order6_scan.py`.
+- Order 6 (in progress): the 806 shifts of order 6 reduce to 403 up to a → −a, because by (A) M(−a) is the
+  charge conjugate of M(a) and has the same |net chirality|. Script `a8_order6_scan.py`.
 
-*Why order 2 was expected to fail as a loophole.* A shift a of order 2 satisfies a ≡ −a, so τ maps the
-model to itself without any relabelling of the shift. For order 3 and 6, τ maps the shift a to −a, which
-is equivalent only up to a lattice vector; this is where a lift phase could enter. The scan confirms both.
+*Reading of the scans.* Order 2 is vector-like by (B). Order 3 is vector-like numerically although (B)
+does not apply. Some other symmetry of the A₈³ model must take a to −a for these shifts, and it is not
+identified yet. Order 6 is the real test.
 
 *Consequence.* In Z6‑II, rigidity (no free radius, §2) and chirality seem to exclude each other. A model
-that selects D = 4 through rigidity would need either:
-1. the lift phase above, or
-2. a right twist with no inverting u: none was found in the cases checked.
-
-This is the main open question of the line (Task #209).
+that selects D = 4 through rigidity needs a central shift of order 3 or 6 for which M(a) and M(−a) differ,
+or equivalently for which the two spin lifts of w give different spectra. Order 3 fails for A₈³; order 6
+is being scanned. Main open question of the line (task #77).

@@ -137,3 +137,24 @@ def test_every_central_shift_of_order_2_or_3_is_non_chiral():
     assert (len(order2), len(order3)) == (31, 26)
     for a in order2 + order3:
         assert _vector_like(_rigid_fields(a)), a
+
+
+def test_inverting_symmetry_lifts_with_a_minus_sign_on_spinors():
+    """u w u^-1 = w^-1 lifts to Spin(6) as u~ w~ u~^-1 = -w~^-1 (notes/d4-rigidity.md section 5).
+    Conjugation keeps the phases of w~ on the internal spinors of one 4D helicity; they match those
+    of -w~^-1 and not those of w~^-1. So tau maps g to (-1)^F g^-1."""
+    from fractions import Fraction as Fr
+    from itertools import product
+
+    from strings4d.z6ii_g3 import TWIST
+
+    v = TWIST[1:]
+    half = (Fr(1, 2), Fr(-1, 2))
+    spinors = [s for s in product(half, repeat=3) if sum(x < 0 for x in s) % 2 == 0]
+
+    def phases(sign, shift):
+        dots = [sum(a * b for a, b in zip(s, v, strict=True)) for s in spinors]
+        return Counter((sign * d + shift) % 1 for d in dots)
+
+    w, w_inv, minus_w_inv = phases(1, 0), phases(-1, 0), phases(-1, Fr(1, 2))
+    assert w != w_inv and w == minus_w_inv

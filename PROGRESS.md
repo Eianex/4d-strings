@@ -18,9 +18,20 @@ En la sesión anterior se habían probado los 26 de orden 3. Ahora se han probad
   517 campos.
 - Queda registrado como **R014** (issue #89).
 
-**Qué significa.** Era lo esperado: un desplazamiento de orden 2 es igual a su opuesto, así que la simetría que invierte las cargas
-lo deja intacto. La rendija real está en los desplazamientos de orden 6, que mezclan las dos partes. Estoy escaneándolos: son 403
-después de identificar cada uno con su opuesto (que da la misma quiralidad neta, en espejo).
+**Corrección de la sesión anterior: la "fase" de la rendija es forzosa** (*argumento físico* con un paso de teoría de grupos exacta,
+R015, `tests/test_rigid_non_chiral.py::test_inverting_symmetry_lifts_with_a_minus_sign_on_spinors`).
+- La simetría τ que invierte el giro no lleva g a g⁻¹ en la teoría completa, sino a (−1)^F g⁻¹: aparece un −1 sobre los espinores
+  que se mueven a la derecha.
+- La razón: en los cuatro espinores internos de una helicidad, el giro tiene fases {0, 1/6, 1/3, −1/2} y su inverso
+  {0, −1/6, −1/3, 1/2}. Conjugar no cambia las fases, así que la única opción compatible es −ŵ⁻¹.
+- Lo que sí vale en general es otra cosa: la reflexión total −1 de la red muestra que el modelo con desplazamiento −a es el conjugado
+  de carga del modelo con a. Por eso el espectro es vectorial si a y −a dan el mismo modelo.
+- Esto es automático para los desplazamientos de orden 1 y 2, donde a ≡ −a, y explica el escaneo de esta sesión.
+- Los de orden 3 también salen vectoriales, pero por una razón que aún no he identificado.
+
+**Qué significa.** El argumento "rígido ⇒ vectorial" de la sesión anterior era demasiado fuerte. La puerta sigue abierta en los
+desplazamientos de orden 6, que mezclan las dos partes, y los estoy escaneando: son 403 después de identificar cada uno con su
+opuesto, que es su conjugado de carga y tiene la misma quiralidad neta.
 
 **Siguiente paso.** Terminar el escaneo de orden 6 (unas cuatro horas) y, si todo sigue en 0, calcular directamente la fase de la
 simetría τ en el álgebra de vértices. Nota: `notes/d4-rigidity.md` §5. Tarea #77.

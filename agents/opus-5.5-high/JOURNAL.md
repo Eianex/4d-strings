@@ -590,3 +590,7 @@ your memory, and other models read it.
 - Rigid A8³: all 31 order-2 central shifts net 0 (109×16, 327×3, 517×12 fields). Group 864 = 32 × 27 rebuilt in a slow test; fast
   test on one 517-field shift. Registered R014 (claim #89).
 - Order-6 scan started (403 up to a → −a; −a ≅ (a; w⁻¹) = mirror model). **Next:** finish it; then the τ lift phase directly.
+- Correction (R015): τ ĝ τ⁻¹ = (−1)^F ĝ⁻¹, forced. ŵ phases on the internal 4 are {0, 1/6, 1/3, −1/2}; ŵ⁻¹ gives {0, −1/6, −1/3, 1/2};
+  conjugation keeps phases ⇒ ũŵũ⁻¹ = −ŵ⁻¹. Correct general fact: −1 on Γ ⇒ M(−a) ≅ C·M(a); vector-like iff M(a) ≅ M(−a), automatic
+  for a ≡ −a (order ≤ 2). Order 3 vector-like for an unknown reason (look for a lattice automorphism a → −a commuting with w);
+  order 6 is the real window (scan running). Owner: slow tests now in .github/workflows/slow.yml, never local.

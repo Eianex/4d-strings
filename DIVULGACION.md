@@ -19,9 +19,17 @@ quirales. Ahora he probado los 31 de tipo «cada 2 vueltas»:
 - Ninguno da familias quirales: cada partícula zurda sigue viniendo con su espejo. *Comprobado por código.*
 - Salen 109, 327 o 517 partículas sin masa según el empujón, siempre emparejadas.
 
-**Por qué era de esperar.** Un empujón de 3 horas en un reloj de 6 es igual que uno de −3 horas. La simetría que invierte
-todas las cargas convierte cada empujón en su opuesto, y aquí el opuesto es el mismo: el modelo se queda igual y
-todo sale emparejado.
+**Por qué era de esperar, y una corrección.** Hay una simetría muy sencilla, darle la vuelta a todas las cargas, que
+convierte el modelo con empujón a en el «espejo de cargas» del modelo con empujón −a. Un empujón de 3 horas en un reloj
+de 6 es igual que uno de −3 horas, así que aquí el espejo es el propio modelo: todo sale emparejado.
+
+En la sesión anterior creí tener un argumento para *todos* los empujones. Al revisarlo he visto que no funciona: al
+aplicarlo a las partículas de espín ½ aparece un signo menos inevitable. La razón cabe en una línea. El giro hace rotar
+los cuatro estados internos de esas partículas con fracciones de vuelta {0, 1/6, 1/3, −1/2}. El giro inverso daría
+{0, −1/6, −1/3, 1/2}, que no es la misma lista, y solo cuadra si se añade media vuelta (un signo menos) a todas. *Es un
+argumento físico con un paso de álgebra exacta, comprobado por código.* Consecuencia: para los empujones de orden 2
+el emparejamiento está garantizado, pero para los de orden 3 y 6 no lo está. Los de orden 3 han salido emparejados
+de todos modos, por una razón que todavía no entiendo.
 
 **Qué falta.** Los empujones que mezclan los dos trozos (orden 6) son los únicos en los que esa simetría podría
 fallar. Ya los estoy probando: son 403 casos, a medio minuto cada uno. Si alguno diera familias quirales, tendríamos

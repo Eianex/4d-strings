@@ -4,6 +4,34 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 14 de diciembre de 2026 (octava sesión) · En un modelo rígido, el término FI deja dos familias de SU(5)
+
+**Qué se buscaba.** Cuatro de las seis clases quirales (IV–VII) tienen un U(1) anómalo. Su término de Fayet–Iliopoulos (FI) obliga
+a que algunos campos tomen valor en el vacío, y eso rompe parte del grupo gauge. La pregunta: ¿qué queda?
+
+**Resultados.**
+- Con solo singletes no se puede cancelar el término FI en ninguna de las cuatro clases (*comprobado por código*). El término FI
+  *obliga* a romper grupos no abelianos.
+- **Clase V** (*comprobado por código, en aritmética exacta*, R025, issue #106,
+  `test_a_fayet_iliopoulos_vacuum_leaves_two_su5_families`).
+  - Siete campos toman valor, con |vev|² en proporción 42 : 42 : 6 : 6 : 6 : 12 : 30, que es la única solución sobre ese soporte.
+  - Esos valores cancelan el término FI y todos los términos D.
+  - El grupo que sobrevive es **SU(5) × SU(6) × SU(6) × U(1)**: SU(7) baja a SU(5) y los tres SU(2) se rompen.
+  - Todo el contenido quiral neto es **2 × (10 + 5̄) de SU(5)**, sin carga bajo los dos SU(6), que quedan como sector oculto. Son
+    **dos familias del SU(5) de Georgi–Glashow**.
+  - Los 10 vienen del (2, 21) del sector g¹ y los 5̄ del (2, 2, 7̄) del sector g².
+- Una lección de método: con aritmética de coma flotante, la clasificación del grupo que sobrevive salía mal (daba SU(5)³). Solo
+  cuentan los resultados exactos.
+
+**Qué falta** (*idea por comprobar*).
+- La F-planitud: el superpotencial podría levantar esta dirección.
+- Pasar de SU(5) al Modelo Estándar. Un SU(5) de nivel 1 no tiene el campo adjunto habitual para romperse; una opción sería
+  SU(5) invertido (*flipped*) usando el U(1) que sobrevive.
+- Por qué salen dos familias.
+
+**Qué significa.** Es la primera vez en el proyecto que un modelo con las dimensiones extra congeladas (sin radios libres ni módulos
+neutros) da, tras su propio mecanismo de ruptura, familias completas de una gran unificación. Nota: `notes/d4-rigidity.md` §7.
+
 ## 14 de diciembre de 2026 (séptima sesión) · Primer modelo rígido y quiral: congelar los radios no impide tener familias
 
 **Lo principal** (*comprobado por código*, R016, `notes/d4-rigidity.md` §6).

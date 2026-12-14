@@ -239,3 +239,35 @@ D = 4 line is open again: there are models with no free radius and a chiral, ano
 
 **Next.** The FI-driven vacua of classes IV–VII (which fields must take vevs, and what survives), the light
 spectrum of class II after possible flat directions, and the charge screen (`notes/charge-screen.md`) on both.
+
+## 7. The Fayet–Iliopoulos vacua: two SU(5) families in a rigid model
+
+**Status: `numerical`, exact arithmetic** (R025, `tests/test_rigid_non_chiral.py::test_a_fayet_iliopoulos_vacuum_leaves_two_su5_families`).
+**F-flatness is not checked.**
+
+Classes IV–VII have one anomalous U(1). Its Fayet–Iliopoulos term ξ ∝ L = Σ q must be cancelled by vevs:
+Σ_i |φ_i|² q_i = −ξ, which needs fields with charges along −L.
+- *Singlets are not enough.* In each of the four classes the non-abelian singlets (one or two) cannot produce
+  −L (linear-programming feasibility). So the FI term forces vevs of non-abelian multiplets: the gauge group
+  must break.
+- *D-flat directions.* I searched supports with a linear program (Σ w_i q_i = −L, w ≥ 0, random objectives)
+  and kept supports in which no two vev weights differ by a root. Then the Cartan D-terms vanish by
+  construction and the off-diagonal ones vanish too, because T_α maps a vev weight to a non-vev weight.
+  Float arithmetic mislabels the unbroken roots here: the classification below uses exact arithmetic only.
+
+*Class V* (a = (2,4,2,5,4,0,0,0,0,0,0,1,2,3,4,5,0,0,1,4,0,0), 420 fields). Seven vev weights with
+|vev|² ∝ 42 : 42 : 6 : 6 : 6 : 12 : 30, the unique solution on this support, give:
+- unbroken group **SU(5) × SU(6) × SU(6) × U(1)**. SU(7) → SU(5) and SU(2)³ is broken; both SU(6) stay
+  (80 roots, rank 15);
+- net chiral content under it: **2 × 10 + 2 × 5̄ of SU(5)**, singlets of both SU(6). The orbits have 10 and 5
+  weights, and SU(5) anomaly cancellation fixes the 5 to be a 5̄. The 10s come from the (2, 21) of
+  SU(2)_a × SU(7) in the g¹ sector, the 5̄s from the (2, 2, 7̄) of SU(2)_b × SU(2)_c × SU(7) in g².
+
+These are **two Georgi–Glashow families**, with a hidden SU(6)² sector, in a model with no free radius and no
+neutral twisted modulus.
+
+**Open.**
+- F-flatness: the superpotential of the twisted fields may lift this direction.
+- Level-1 SU(5) has no adjoint, so SU(5) → SU(3) × SU(2) × U(1) needs another mechanism (a Wilson line on
+  a non-rigid direction would cost rigidity; flipped SU(5) with the extra U(1) is a possibility).
+- The family number: two here. Other vacua and classes may give other numbers, and the open-mind rule applies.

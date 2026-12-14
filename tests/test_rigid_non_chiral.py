@@ -266,3 +266,94 @@ def test_a_green_schwarz_class_is_consistent():
     gs = sum(np.einsum(f, L, G) for f in ("i,jk->ijk", "j,ik->ijk", "k,ij->ijk")) / 12
     assert abs(L).max() > 1.0  # an anomalous U(1)
     assert abs(T - gs).max() < 1e-6
+
+
+# R020: a D-flat vacuum of class V that cancels the Fayet-Iliopoulos term (vev weights, charges)
+_SU5_VACUUM = [
+    tuple(sp.Rational(x) for x in row.split())
+    for row in (
+        "0 0 -5/3 0 0 -1 0 0 0 1 0 0 0 0 0 10/3 -2 -44 122/3 0 -33 0",
+        "0 0 -5/6 -1 1/2 0 0 0 0 -1 0 0 0 0 0 -10/3 1/2 24 -62/3 0 10 0",
+        "0 0 -1/3 1 -2 0 0 0 0 0 1 0 0 0 0 2/3 -1 -22 64/3 0 -17 0",
+        "0 0 1/3 0 0 0 0 0 0 0 -1 0 0 0 0 10/3 -1 -34 92/3 0 -18 0",
+        "0 0 2/3 1 0 0 0 0 0 0 0 0 0 0 0 14/3 -1 -32 82/3 0 -18 0",
+        "0 0 4/3 0 -2 1 0 0 0 0 0 0 0 0 0 -2/3 0 -2 8/3 0 -1 0",
+        "0 0 13/6 1 -3/2 1 0 0 0 0 0 0 0 0 0 -10/3 3/2 32 -86/3 0 24 0",
+    )
+]
+_SU5_WEIGHTS = (42, 42, 6, 6, 6, 12, 30)  # |vev|^2 ratios (the unique solution)
+
+
+def test_a_fayet_iliopoulos_vacuum_leaves_two_su5_families():
+    """R020. Class V (420 fields, one Green-Schwarz U(1)). Vevs on seven weights with |vev|^2 in the
+    ratios 42 : 42 : 6 : 6 : 6 : 12 : 30 (the unique solution) cancel the FI term (sum w q = -L) and
+    every D-term: the Cartan D-terms by construction, the others because no two vev weights differ
+    by a root. Exact arithmetic: SU(7) -> SU(5), SU(2)^3 broken, both SU(6) unbroken; the unbroken
+    group is SU(5) x SU(6)^2 x U(1) (80 roots, rank 15). The whole net chiral content is two 10s and
+    two 5-dimensional multiplets of SU(5), singlets of both SU(6): SU(5) anomaly cancellation makes
+    them 2 x (10 + 5bar), two Georgi-Glashow families. F-flatness is not checked."""
+    from strings4d.z6ii_chirality import invariant_basis
+
+    a = (2, 4, 2, 5, 4) + (0,) * 6 + (1, 2, 3, 4, 5, 0, 0, 1, 4, 0, 0)
+    fields = _rigid_fields(a)
+    _, sh = _rigid_model()
+    gi = invariant_basis(sh, 1)[1].inv()
+    keys = {tuple(q) for q, _, _ in fields}
+    assert all(q in keys for q in _SU5_VACUUM)
+    B = sp.Matrix([list(q) for q in _SU5_VACUUM])
+    L = sum((sp.Matrix([q]) for q, _, _ in fields), sp.zeros(1, 22))
+    assert sp.Matrix([_SU5_WEIGHTS]) * B == -L
+    R = _root_charges()
+    roots = {tuple(R.row(i)) for i in range(R.rows)}
+    roots |= {tuple(-x for x in r) for r in roots}
+    for p in _SU5_VACUUM:
+        for q in _SU5_VACUUM:
+            assert p == q or tuple(x - y for x, y in zip(p, q, strict=True)) not in roots
+    unbroken = [r for r in roots if not any(sp.Matrix([r]) * gi * B.T)]
+    assert len(unbroken) == 80 and B.rank() == 7  # SU(5) x SU(6)^2, rank 22 - 7 = 15
+    parent = {r: r for r in unbroken}
+
+    def find(x):
+        while parent[x] != x:
+            x = parent[x]
+        return x
+
+    ub = set(unbroken)
+    for r in unbroken:
+        for t in unbroken:
+            if tuple(x + y for x, y in zip(r, t, strict=True)) in ub:
+                parent[find(r)] = find(t)
+    comps = Counter(find(r) for r in unbroken)
+    assert sorted(comps.values()) == [20, 30, 30]
+    su5 = [r for r in unbroken if comps[find(r)] == 20]
+    mi = (B * gi * B.T).inv()
+
+    def proj(q):
+        q = sp.Matrix([q])
+        return tuple(q - (q * gi * B.T) * mi * B)
+
+    P = Counter(proj(q) for q, _, _ in fields)
+    chiral = {q: n - P.get(tuple(-x for x in q), 0) for q, n in P.items()}
+    chiral = {q: n for q, n in chiral.items() if n > 0}
+    assert sum(chiral.values()) == 30
+    orbits, seen = Counter(), set()
+    for q in chiral:
+        if q in seen:
+            continue
+        orbit, todo = {q}, [q]
+        while todo:
+            x = todo.pop()
+            for r in unbroken:
+                y = tuple(u + v for u, v in zip(x, r, strict=True))
+                if y in chiral and y not in orbit:
+                    orbit.add(y)
+                    todo.append(y)
+        seen |= orbit
+        only_su5 = all(
+            tuple(u + v for u, v in zip(x, r, strict=True)) not in orbit
+            for x in orbit
+            for r in unbroken
+            if r not in su5
+        )
+        orbits[(len(orbit), only_su5)] += chiral[q]
+    assert orbits == {(10, True): 2, (5, True): 2}

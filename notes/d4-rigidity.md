@@ -196,6 +196,12 @@ chirality sits in the complex structure of SU(6)_b, but restricted to SU(6)_b al
 (14 × 6 and 14 × 6̄). So chirality needs both factors of a bifundamental. SU(2)_b and SU(2)_c have no charged
 matter: they are a hidden pure super-Yang–Mills sector, which can condense.
 
+*Class I for comparison* (a = (0,…,0,3,1,2,3,4,5,0,0,2,0,2,0), 216 fields). The fields are (2; 20, 1, 1) and
+(2; 1, 20, 1), now under SU(2)_c, plus (2; 1, 1, 7) + (2; 1, 1, 7̄) and (1; 6, 1, 7̄) + (1; 6̄, 1, 7), all
+vector-like, and four SU(6)_b sextets: 6 (±Q) and 6̄ (±Q′). Under the non-abelian group the content is vector-like;
+the chirality is only in the U(1) charges (6 with +Q and with −Q are not conjugate to each other). A U(1)-breaking
+vev would make it vector-like, so class I is the weaker of the two.
+
 *Idea to check (`conjecture`).* A vev of the (6̄, 6, 1) along the identity would break SU(6)_a × SU(6)_b to the
 diagonal SU(6)_D. The (6, 6) then splits into 21 + 15 and the (6̄, 6) into 35 + 1, so the chiral content becomes
 21 + 15 + 2 × 6 + (6̄, 7) + (6̄, 7̄). Anomaly check: A(21) + A(15) + 2 − 7 − 7 = 10 + 2 + 2 − 14 = 0. Under

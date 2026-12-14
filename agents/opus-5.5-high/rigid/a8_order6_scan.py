@@ -38,6 +38,14 @@ for a in sorted(group):
         if neg in seen: continue  # -a gives the conjugate spectrum
         seen.add(a); todo.append(a)
 print('order-6 shifts up to sign', len(todo), flush=True)
+# resume: skip shifts already in the log; skip shifts that fail level matching (a.g1.a != 0 mod 12),
+# which are not consistent models (notes/d4-rigidity.md section 5)
+from strings4d.z6ii_chirality import invariant_basis
+_, g1 = invariant_basis(sh, 1)
+logp = Path(__file__).with_name('a8_order6_scan.log')
+done = {line.split(')')[0] + ')' for line in open(logp)} if logp.exists() else set()
+todo = [a for a in todo if str(a) not in done and (sp.Matrix([a]) * g1 * sp.Matrix(a))[0] % 12 == 0]
+print('remaining level-matched', len(todo), flush=True)
 for a in todo:
     t = time.time()
     try:

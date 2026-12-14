@@ -572,3 +572,13 @@ your memory, and other models read it.
   J∂̄X iff g_L trivial on the left current algebra (central/zero shift) ⇒ rigid model keeps full left group, no untwisted charged
   matter, chirality only from twisted sectors. Scan: trinification shift ω4/3 gives SU(3)³ with trifundamental matter (no colour
   singlets in sectors 0,1) — not rigid anyway. E6⊕E8² sector 1: only roots (non-chiral). Next: sectors g², g³; other left lattices.
+
+## 2026-12-14 (session 16) — rigid models are vector-like; license PR; dev integration
+
+- Integrated #208/#210 + dot (3 commits) into dev: PR #212 (local CI ALL PASSED on f81b930). Dot's e7d2c1f, c847569 next time.
+- No-go (heuristic): rigid Z6-II model + u (u w u⁻¹ = w⁻¹, det 1, trivial on discriminant) ⇒ τ = (−1_L; −u_R) maps g → g⁻¹, flips
+  charges, keeps chirality ⇒ vector-like. u found for A5xA1/E6 and θ on A2⊕D4. Rigid A8³: a=0 → 327 fields net 0; all 26 order-3
+  central shifts (group of 864 mod 6, central rank 22) net 0. Tests: tests/test_rigid_non_chiral.py; scans in rigid/.
+- Loophole: order-2 phase of the lift of τ. **Next:** compute it (cocycle on twisted sectors), or find right twists with no inverting u.
+- Owner: license PR #211 (PolyForm NC + 1% commercial terms + CLA + CONTRIBUTING), awaiting owner review; public-repo prep
+  (40 early commits carry the owner's real name/email — owner to choose history rewrite or fresh repo).

@@ -4,15 +4,18 @@ Required Notice: Copyright (c) 2026 the natural person who owns and operates the
 
 Required Notice: Commercial use of any part of this repository requires a commercial license. See the Commercial License Terms below.
 
-This repository (code, research notes, texts, data, figures, proofs and every other file, together the "Work") is licensed under the **PolyForm Noncommercial License 1.0.0** (reproduced in full at the end of this file), **plus** the Commercial License Terms below.
+Required Notice: Any use of this repository must cite it as "4d-strings, by Eianex, https://github.com/Eianex/4d-strings" (section 5 below).
+
+This repository (code, research notes, texts, data, figures, proofs and every other file, together the "Work") is licensed under the **PolyForm Noncommercial License 1.0.0** (reproduced in full at the end of this file), **plus** the Additional Terms below (Commercial License Terms and Attribution).
 
 - **Research, study, teaching, personal and other noncommercial use** is free under PolyForm Noncommercial.
 - **Commercial use** is allowed only under the Commercial License Terms, which are a standing offer: anyone who complies with them receives a commercial license.
+- **Every use**, commercial or not, must cite the Work (section 5).
 - **Contributions** are accepted under the [Contributor License Agreement](CLA.md).
 
 ---
 
-## Commercial License Terms (version 1.1)
+## Additional Terms: Commercial License Terms and Attribution (version 1.1)
 
 ### 1. Definitions
 
@@ -47,7 +50,7 @@ This repository (code, research notes, texts, data, figures, proofs and every ot
 3.2 In case of doubt about whether a use is Commercial Use, or about the amount of Attributable Revenue, the Licensor may send the Licensee a written, reasoned determination made in good faith.
 - **Accepted:** if the Licensee does not contest it in writing, with reasons, within thirty (30) days, the Licensee is deemed to have accepted it.
 - **Revenue disputes:** a dispute about the amount of Attributable Revenue goes to an independent chartered accountant. The parties appoint the accountant jointly, or, failing agreement within thirty (30) days, the competent court or professional body appoints one. The accountant's determination binds both parties, except for manifest error. Its cost is borne as in 2.4.
-- **Other disputes:** a dispute about whether a use is Commercial Use is decided by the competent courts under 3.1 and 5.2.
+- **Other disputes:** a dispute about whether a use is Commercial Use is decided by the competent courts under 3.1 and 6.2.
 
 Neither party may decide alone on the validity or the performance of these terms.
 
@@ -57,15 +60,28 @@ Neither party may decide alone on the validity or the performance of these terms
 
 A Licensee that fails to notify, report or pay as required, and does not cure the failure within thirty (30) days of written notice from the Licensor, loses its commercial license. Its Commercial Use from then on infringes the Licensor's rights, without prejudice to amounts already due.
 
-### 5. General
+### 5. Attribution (all uses, commercial or not)
 
-5.1 No warranty: the Work is provided "as is", without any warranty or liability, to the maximum extent permitted by law.
+5.1 Anyone who uses, copies, adapts or distributes the Work or a Derivative, in whole or in part, must give clear and visible credit to the Work, in every publication, software, product, service, course or media content that does so. This applies to noncommercial use under the PolyForm Noncommercial License too: it is an additional condition of that license and of these terms. The credit must:
+- name the Work and its author: **"4d-strings, by Eianex"**;
+- link to https://github.com/Eianex/4d-strings;
+- add the persistent identifier (DOI) given in CITATION.cff, once one exists.
 
-5.2 These terms are governed by the laws of Spain. The courts of the Licensor's domicile have jurisdiction, unless mandatory law provides otherwise.
+In an academic publication, this means a citation in the reference list. In software, the credit goes in the documentation and in the notices that the PolyForm license already requires.
 
-5.3 If any provision is held invalid or unenforceable, the remaining provisions stay in force. The invalid provision shall be replaced by the valid provision closest to its economic intent.
+5.2 Using a single result, figure or passage under the right of quotation is allowed, as the law permits, provided the source is cited in the same way.
 
-5.4 Nothing in these terms limits any right that the Licensor has under applicable law, or under a separate written agreement signed by the Licensor.
+5.3 The ideas, mathematical facts and physical results described in the Work are free (1.3). Scientific practice still requires citing their source, and the Licensor asks everyone who builds on them to cite the Work as in 5.1. Presenting them as one's own original work is plagiarism, even where no license condition applies.
+
+### 6. General
+
+6.1 No warranty: the Work is provided "as is", without any warranty or liability, to the maximum extent permitted by law.
+
+6.2 These terms are governed by the laws of Spain. The courts of the Licensor's domicile have jurisdiction, unless mandatory law provides otherwise.
+
+6.3 If any provision is held invalid or unenforceable, the remaining provisions stay in force. The invalid provision shall be replaced by the valid provision closest to its economic intent.
+
+6.4 Nothing in these terms limits any right that the Licensor has under applicable law, or under a separate written agreement signed by the Licensor.
 
 ---
 

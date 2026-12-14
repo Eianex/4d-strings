@@ -24,6 +24,21 @@ This repository started on 2026-12-14 from a snapshot of the project, without th
 Every issue was moved here with a new number. The old pull requests and commit messages are kept in
 [archive/](archive/README.md), which also maps the issue and PR numbers cited in older files.
 
+## How to cite
+
+Using any part of this repository (code, texts, data, figures, proofs) requires citing it ([LICENSE.md](LICENSE.md),
+section 5). If its ideas or results inform your work, please cite it too. GitHub's "Cite this repository" button
+reads [CITATION.cff](CITATION.cff).
+
+```bibtex
+@software{eianex_4d_strings,
+  author = {Eianex},
+  title  = {4d-strings: an open, collaborative investigation of a four-dimensional string theory},
+  year   = {2026},
+  url    = {https://github.com/Eianex/4d-strings}
+}
+```
+
 ## License
 
 Free for research, study, teaching and other noncommercial use under the

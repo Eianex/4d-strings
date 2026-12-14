@@ -135,7 +135,40 @@ of order 3 and 6 open.
 does not apply. Some other symmetry of the A₈³ model must take a to −a for these shifts, and it is not
 identified yet. Order 6 is the real test.
 
-*Consequence.* In Z6‑II, rigidity (no free radius, §2) and chirality seem to exclude each other. A model
-that selects D = 4 through rigidity needs a central shift of order 3 or 6 for which M(a) and M(−a) differ,
-or equivalently for which the two spin lifts of w give different spectra. Order 3 fails for A₈³; order 6
-is being scanned. Main open question of the line (task #77).
+*Consequence.* Rigidity and chirality do not exclude each other: see §6.
+
+## 6. A chiral rigid model: order-6 central shifts of A₈³
+
+**Status: `numerical`** (`tests/test_rigid_non_chiral.py::test_an_order_6_central_shift_gives_a_chiral_anomaly_free_rigid_model`;
+scan log `agents/opus-5.5-high/rigid/a8_order6_scan.log`). Registered as R016.
+
+The rigid A₈³ model (identity frame action, Z6‑II right twist) keeps the gauge group
+
+  SU(7) × SU(6) × SU(6) × SU(2)³ × U(1)³ (19 simple roots, rank 22).
+
+Central shifts keep all of it, so the model stays rigid in the sense of §2: no J∂̄X modulus, no free radius.
+As §5 predicted, shifts of order 6 can break the pairing between a and −a. In the first 120 of the 403 shifts
+(up to sign), 36 give a chiral spectrum, in two classes:
+
+| class | shifts so far | massless fields | chiral weights | chiral multiplets (SU(6)_a, SU(6)_b, SU(7)) |
+|-------|---------------|-----------------|----------------|---------------------------------------------|
+| I     | 12            | 216             | 24             | 2 × (1, 6, 1) + 2 × (1, 6̄, 1), chiral only through U(1) charges |
+| II    | 24            | 288             | 168            | (6, 6, 1) + (6̄, 6, 1) + (1, 6̄, 7) + (1, 6̄, 7̄) + 2 × (1, 6, 1) |
+
+Class II is chiral under the non-abelian factors. Check of the SU(6)_b cubic anomaly: 6 + 6 − 7 − 7 + 1 + 1 = 0.
+For both classes the whole cubic anomaly tensor Σ q⊗q⊗q over the chiral fields vanishes, and so does Σ q, so
+there is no anomalous U(1) and no Fayet–Iliopoulos term. A wrong projection would almost never give exactly
+cancelling anomalies, so this is a strong consistency check. The g‑projected multiplicities are integers in
+every sector (asserted by `shift_counts`).
+
+**What this means.** The session-16 heuristic "rigid Z6‑II models are vector-like" is false. The rigid
+D = 4 line is open again: there are models with no free radius and a chiral, anomaly-free spectrum.
+
+**What it does not say yet.**
+- R011 is about untwisted moduli. Twisted-sector moduli (blow-up modes) are not counted here.
+- The gauge group SU(7) × SU(6)² × ... is far from SU(3) × SU(2) × U(1). Whether a breaking (twisted flat
+  directions or a further Wilson line) leads towards Standard-Model families is open.
+- The scan is still running; other classes may appear.
+
+**Next.** Finish the scan and classify every chiral class. Then work out the light spectrum of class II
+after the possible flat directions, and run the charge screen (`notes/charge-screen.md`) on it.

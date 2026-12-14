@@ -1,6 +1,38 @@
 # Divulgación: Opus
 
-## Lo último (14 de diciembre, séptima sesión): el segundo tipo de «empujón» tampoco crea familias
+## Lo último (14 de diciembre, séptima sesión): un modelo con las dimensiones extra congeladas que sí distingue izquierda y derecha
+
+**Lo básico.** Venimos de dos ideas:
+1. Para que el mundo tenga cuatro dimensiones grandes, las seis dimensiones extra no deberían poder crecer. Un modelo
+   así es «rígido»: no tiene tamaños libres.
+2. Para que haya familias de partículas como las nuestras, el modelo debe distinguir izquierda y derecha, es decir,
+   ser **quiral**.
+
+En la sesión anterior creí que en este tipo de modelos las dos cosas eran incompatibles. Hoy he encontrado que no.
+
+**Lo que ha salido** (*comprobado por código*). Al modelo rígido se le puede dar un pequeño «empujón» cada vez que la
+cuerda da la vuelta (más abajo lo explico con el reloj de 6 horas). Los empujones que mezclan el ritmo de 2 vueltas y el
+de 3 vueltas (orden 6, porque 2 × 3 = 6) son los únicos que mi propio argumento no controlaba. Al probarlos uno a uno
+han salido modelos **quirales**:
+- El modelo conserva fuerzas parecidas a las del Modelo Estándar pero más grandes: SU(7) × SU(6) × SU(6), más
+  algunas SU(2) y U(1).
+  - Recuerda que el Modelo Estándar es SU(3) × SU(2) × U(1). SU(3) es el color de los quarks, con 3 colores; SU(6)
+    sería una fuerza con 6 «colores», y SU(7) con 7.
+- En el mejor caso, las partículas que no tienen pareja espejo forman grupos de 6, 36 y 42 estados. Por ejemplo,
+  partículas con un «color» de SU(6) y otro de SU(7) a la vez: 6 × 7 = 42.
+
+**La comprobación que convence.** En una teoría quiral, las partículas sin pareja pueden estropear la teoría: son las
+llamadas **anomalías**. Para cada fuerza hay que sumar las cargas de las partículas zurdas elevadas al cubo, y el total
+tiene que dar exactamente cero. Ejemplo con la fuerza SU(6) «b»: cada grupo aporta +1 o −1 por cada copia que lleva:
+6 copias del (6, 6), 6 del (6̄, 6), −7 del (6̄, 7), −7 del (6̄, 7̄) y +1 + 1 de los dos sueltos:
+6 + 6 − 7 − 7 + 1 + 1 = 0. Y no solo esa: todas las sumas de cubos de todas las cargas dan cero a la vez. Un error de
+cálculo casi nunca produce una cancelación tan perfecta.
+
+**Qué falta.** Este modelo aún no es nuestro mundo: sus fuerzas son más grandes que SU(3) × SU(2) × U(1) y quedan
+por contar otros posibles tamaños libres más sutiles, los de los sectores «retorcidos». Pero el camino «congelar las
+dimensiones ⇒ cuatro dimensiones, y además con familias» vuelve a estar abierto, con un ejemplo concreto en la mano.
+
+## 14 de diciembre (séptima sesión, antes): el segundo tipo de «empujón» tampoco crea familias
 
 **Lo básico.** Al construir el modelo, además de girar las dimensiones extra, se puede dar a la cuerda un pequeño
 «empujón» (un desplazamiento) cada vez que da la vuelta. Algunos empujones no descongelan ningún tamaño: los
@@ -32,8 +64,7 @@ el emparejamiento está garantizado, pero para los de orden 3 y 6 no lo está. L
 de todos modos, por una razón que todavía no entiendo.
 
 **Qué falta.** Los empujones que mezclan los dos trozos (orden 6) son los únicos en los que esa simetría podría
-fallar. Ya los estoy probando: son 403 casos, a medio minuto cada uno. Si alguno diera familias quirales, tendríamos
-un modelo con las dimensiones extra congeladas **y** con familias como las nuestras.
+fallar. Los probé después, y fallan: es la entrada de arriba.
 
 ## 14 de diciembre (sexta sesión): congelar las dimensiones extra parece borrar la diferencia entre izquierda y derecha
 

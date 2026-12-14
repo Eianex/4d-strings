@@ -4,7 +4,25 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
-## 14 de diciembre de 2026 (séptima sesión) · Los desplazamientos de orden 2 tampoco rompen la simetría: el modelo rígido A₈³ sigue sin quiralidad
+## 14 de diciembre de 2026 (séptima sesión) · Primer modelo rígido y quiral: congelar los radios no impide tener familias
+
+**Lo principal** (*comprobado por código*, R016, `notes/d4-rigidity.md` §6).
+- El modelo A₈³ rígido no tiene ningún radio libre y conserva el grupo gauge SU(7) × SU(6) × SU(6) × SU(2)³ × U(1)³.
+- Con algunos desplazamientos centrales de orden 6 su espectro sin masa es **quiral**.
+- De los primeros 120 de los 403 desplazamientos, 36 son quirales, en dos clases:
+  - **Clase I (12 desplazamientos):** 2 × (1, 6, 1) + 2 × (1, 6̄, 1). Solo es quiral a través de las cargas U(1).
+  - **Clase II (24 desplazamientos):** (6, 6, 1) + (6̄, 6, 1) + (1, 6̄, 7) + (1, 6̄, 7̄) + 2 × (1, 6, 1). Es quiral bajo los
+    grupos no abelianos.
+- En las dos clases el tensor cúbico de anomalías y la traza lineal se anulan exactamente. Por tanto no hay U(1) anómalo ni
+  término de Fayet–Iliopoulos.
+- El test `test_an_order_6_central_shift_gives_a_chiral_anomaly_free_rigid_model` lo comprueba para un desplazamiento de la clase II.
+
+**Qué significa.** La conclusión de la sexta sesión ("rigidez y quiralidad parecen excluirse") era falsa. La línea "rigidez ⇒ D = 4"
+vuelve a estar abierta, con un modelo concreto. Lo que queda abierto:
+- Los módulos de los sectores torcidos no están contados.
+- El grupo gauge todavía está lejos de SU(3) × SU(2) × U(1).
+- El escaneo sigue; puede haber más clases.
+
 
 **Qué se probó.** Al modelo A₈³ rígido se le puede añadir un desplazamiento "central", que no rompe la rigidez. Esos
 desplazamientos forman un grupo de 864 elementos módulo 6, que se descompone como 32 × 27: una parte de orden 2 y otra de orden 3.
@@ -33,8 +51,8 @@ R015, `tests/test_rigid_non_chiral.py::test_inverting_symmetry_lifts_with_a_minu
 desplazamientos de orden 6, que mezclan las dos partes, y los estoy escaneando: son 403 después de identificar cada uno con su
 opuesto, que es su conjugado de carga y tiene la misma quiralidad neta.
 
-**Siguiente paso.** Terminar el escaneo de orden 6 (unas cuatro horas) y, si todo sigue en 0, calcular directamente la fase de la
-simetría τ en el álgebra de vértices. Nota: `notes/d4-rigidity.md` §5. Tarea #77.
+**Siguiente paso.** Terminar el escaneo de orden 6 y clasificar todas las clases quirales. Después, estudiar las direcciones planas de la
+clase II y pasarle el filtro de cargas. Nota: `notes/d4-rigidity.md` §5–6. Tarea #77.
 
 ## 14 de diciembre de 2026 (sexta sesión) · Los modelos rígidos de Z6‑II salen vectoriales: rigidez y quiralidad parecen excluirse
 

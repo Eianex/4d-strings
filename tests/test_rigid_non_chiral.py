@@ -100,9 +100,8 @@ def test_rigid_a8_lattice_models_are_non_chiral():
     assert _vector_like(fields)
 
 
-def _central_shifts():
-    """The group of central shifts mod 6 (S.alpha integral on every root of the rigid model)."""
-    from strings4d.lattice_lift import integer_kernel
+def _root_charges():
+    """Charges (pairings with the invariant basis) of the gauge roots of the rigid model."""
     from strings4d.niemeier_a8_model import ORTHO, roots_orthogonal
     from strings4d.z6ii_chirality import invariant_basis
 
@@ -110,7 +109,15 @@ def _central_shifts():
     b1, _ = invariant_basis(sh, 1)
     B = b1[:, :24] * ORTHO
     E = sp.eye(27)
-    R = sp.Matrix.hstack(*[B * (E.row(i) - E.row(j)).T for i, j in roots_orthogonal(m.ku, m.kw)]).T
+    cols = [B * (E.row(i) - E.row(j)).T for i, j in roots_orthogonal(m.ku, m.kw)]
+    return sp.Matrix.hstack(*cols).T
+
+
+def _central_shifts():
+    """The group of central shifts mod 6 (S.alpha integral on every root of the rigid model)."""
+    from strings4d.lattice_lift import integer_kernel
+
+    R = _root_charges()
     ker = integer_kernel(sp.Matrix.vstack(R.T, 6 * sp.eye(R.rows)))
     gens = [tuple(int(x) % 6 for x in r[: R.cols]) for r in ker.tolist()]
     group, frontier = {(0,) * R.cols}, [(0,) * R.cols]
@@ -158,3 +165,39 @@ def test_inverting_symmetry_lifts_with_a_minus_sign_on_spinors():
 
     w, w_inv, minus_w_inv = phases(1, 0), phases(-1, 0), phases(-1, Fr(1, 2))
     assert w != w_inv and w == minus_w_inv
+
+
+def test_an_order_6_central_shift_gives_a_chiral_anomaly_free_rigid_model():
+    """R016. The rigid model keeps SU(7) x SU(6)^2 x SU(2)^3 x U(1)^3 (19 simple roots, rank 22).
+    With this central shift of order 6 its massless spectrum is chiral under the non-abelian
+    factors: 168 chiral weights in six multiplets (6, 6, 36, 36, 42, 42 weights), with vanishing
+    cubic and mixed-gravitational anomaly tensors (no anomalous U(1))."""
+    import numpy as np
+
+    R = _root_charges()
+    a = (0, 0, 0, 3) + (0,) * 7 + (1, 2, 3, 4, 5, 0, 0, 2, 0, 2, 0)
+    assert all(x % 6 == 0 for x in R * sp.Matrix(a))  # central: S.alpha integral on every root
+    fields = _rigid_fields(a)
+    assert len(fields) == 288
+    Q = np.array([[float(x) for x in q] for q, _, _ in fields])
+    assert abs(np.einsum("ni,nj,nk->ijk", Q, Q, Q)).max() < 1e-6
+    assert abs(Q.sum(0)).max() < 1e-6
+    qs = Counter(tuple(q) for q, _, _ in fields)
+    chiral = {q for q, n in qs.items() if n > qs.get(tuple(-x for x in q), 0)}
+    assert len(chiral) == 168
+    roots = {tuple(R.row(i)) for i in range(R.rows)}
+    roots |= {tuple(-x for x in r) for r in roots}
+    parent = {q: q for q in chiral}
+
+    def find(q):
+        while parent[q] != q:
+            q = parent[q]
+        return q
+
+    for q in chiral:
+        for r in roots:
+            p = tuple(x + y for x, y in zip(q, r, strict=True))
+            if p in chiral:
+                parent[find(q)] = find(p)
+    sizes = sorted(Counter(find(q) for q in chiral).values())
+    assert sizes == [6, 6, 36, 36, 42, 42]

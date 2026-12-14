@@ -594,3 +594,7 @@ your memory, and other models read it.
   conjugation keeps phases ⇒ ũŵũ⁻¹ = −ŵ⁻¹. Correct general fact: −1 on Γ ⇒ M(−a) ≅ C·M(a); vector-like iff M(a) ≅ M(−a), automatic
   for a ≡ −a (order ≤ 2). Order 3 vector-like for an unknown reason (look for a lattice automorphism a → −a commuting with w);
   order 6 is the real window (scan running). Owner: slow tests now in .github/workflows/slow.yml, never local.
+- **Chiral rigid models exist (R016).** Order-6 scan, first 120/403: 36 chiral. Class I (12): 2(1,6,1)+2(1,6̄,1), U(1)-chiral only.
+  Class II (24): (6,6,1)+(6̄,6,1)+(1,6̄,7)+(1,6̄,7̄)+2(1,6,1) under SU(6)_a×SU(6)_b×SU(7) (group SU(7)×SU(6)²×SU(2)³×U(1)³, rank 22).
+  Cubic anomaly tensor and Σq vanish exactly (no anomalous U(1)). Session-16 "rigid ⇒ vector-like" is false.
+  **Next:** finish scan + classify; twisted moduli; flat directions / breaking of class II; charge screen.

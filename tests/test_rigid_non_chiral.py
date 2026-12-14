@@ -11,6 +11,7 @@ non-chiral. The slow test (STRINGS4D_SLOW=1, ~40 min) rebuilds the group of cent
 agents/opus-5.5-high/rigid/.
 """
 
+import functools
 import os
 import sys
 from collections import Counter
@@ -86,6 +87,7 @@ def _level_matched(a) -> bool:
     return (v.T * g1 * v)[0] % 12 == 0
 
 
+@functools.lru_cache(maxsize=4)
 def _rigid_fields(a):
     from strings4d.niemeier_e6_shift import shift_counts
     from strings4d.z6ii_flat import left_handed_with_r
@@ -601,3 +603,199 @@ def test_an_f_safe_vacuum_carries_exactly_two_standard_model_families():
         conj = {((3 - t) % 3, d, -Y): 2 * n for (t, d, Y), n in family.items()}
         found |= net == conj or net == {k: 2 * n for k, n in family.items()}
     assert found
+
+
+_PS_FIFTEENS = [  # weak-weak (Y = 0) components of a 15bar and a 15 of the SU(6), both g^2
+    "0 0 1/3 0 -1 0 0 0 1 0 0 0 0 0 0 10/3 -1 -32 86/3 0 -18 0",
+    "0 0 -2/3 0 1 0 0 0 -1 0 0 0 0 0 0 4/3 0 -4 8/3 0 0 0",
+]
+
+
+def test_pati_salam_reaches_su4_x_su2_x_su2_but_not_the_standard_model():
+    """R037. Second stage of the R036 vacuum (class V), Pati-Salam -> Standard Model.
+    - Obstruction (both choices of SU(2)_R): every light SU(3) x SU(2)_L singlet with Y = 0 has
+      T3_R in {0, 1/2}; exactly two (the nu^c-like lepton components of the chiral (6, 2, 2)) have
+      T3_R = 1/2, and nothing has -1/2. T3_R is a Cartan generator of an unbroken non-abelian
+      factor (no FI term along it), so D_{T3_R} = sum T3_R |vev|^2 = 0 forces T3_R = 0 on every vev;
+      then B - L = 2 (Y - T3_R) = 0 too and the vev is a singlet of SU(4)_C and SU(2)_R. Stronger:
+      every SU(3) x SU(2)_L singlet with B - L != 0 is neutral under the three extra U(1)s, and
+      those with B - L = +1 have T3_R = 0, so no Y' = Y + (U(1)s) helps either: D_{B-L} < 0.
+    - What does work: a 15bar + 15 pair (weak-weak components, both from g^2) added to the seven
+      vevs. One relation k = (1,1,-2,2,2,1,1,2,2) with mixed signs: no monomial of vevs alone; the
+      D-terms vanish with |vev|^2 ratios 3:3:2:4:8:3:3:2:2; the charge test leaves only bilinears.
+      Unbroken SU(4)_C x SU(2)_L x SU(2)_R x SU(2)' x SU(6)_h x U(1)^3, rank 14, and the net chiral
+      content is exactly two Pati-Salam families, 2 x (4, 2, 1) + (4bar, 1, 2, 2) with SU(2)' acting
+      as a family symmetry on the right-handed part; the U(1)s do not act on it. The other two
+      15bar + 15 pairs fail: their relations are all non-negative (vev-only monomials of degree 3,
+      allowed by Z6 and H-momentum, and of degree 10)."""
+    from strings4d.z6ii_chirality import invariant_basis
+
+    a = (2, 4, 2, 5, 4) + (0,) * 6 + (1, 2, 3, 4, 5, 0, 0, 1, 4, 0, 0)
+    fields = [(tuple(q), t, tuple(r)) for q, t, r in _rigid_fields(a)]
+    info = {q: (t, r) for q, t, r in fields}
+    vev = [tuple(sp.Rational(x) for x in row.split()) for row in _PS_VACUUM]
+    new = [tuple(sp.Rational(x) for x in row.split()) for row in _PS_FIFTEENS]
+    _, sh = _rigid_model()
+    gi = invariant_basis(sh, 1)[1].inv()
+
+    def ip(x, y):
+        return (sp.Matrix([x]) * gi * sp.Matrix(y))[0]
+
+    def sub(x, y):
+        return tuple(p - q for p, q in zip(x, y, strict=True))
+
+    def neg(x):
+        return tuple(-p for p in x)
+
+    def components(B, roots):
+        unbroken = {r for r in roots if not any(sp.Matrix([r]) * gi * B.T)}
+        parent = {r: r for r in unbroken}
+
+        def find(x):
+            while parent[x] != x:
+                x = parent[x]
+            return x
+
+        for r in unbroken:
+            for s in unbroken:
+                if tuple(x + y for x, y in zip(r, s, strict=True)) in unbroken:
+                    parent[find(r)] = find(s)
+        comps = {}
+        for r in unbroken:
+            comps.setdefault(find(r), []).append(r)
+        return unbroken, list(comps.values())
+
+    def projected(B):
+        rows = sp.Matrix.vstack(*B.rowspace())
+        mi = (rows * gi * rows.T).inv()
+        P = Counter(
+            tuple(sp.Matrix([q]) - (sp.Matrix([q]) * gi * rows.T) * mi * rows) for q, _, _ in fields
+        )
+        chiral = {q: n - P.get(neg(q), 0) for q, n in P.items()}
+        return P, {q: n for q, n in chiral.items() if n > 0}
+
+    R = _root_charges()
+    pos = [tuple(R.row(i)) for i in range(R.rows)]
+    roots = set(pos) | {neg(r) for r in pos}
+    B = sp.Matrix([list(q) for q in vev])
+    L = sum((sp.Matrix([q]) for q, _, _ in fields), sp.zeros(1, 22))
+    ub, comps = components(B, roots)
+    _, chiral = projected(B)
+    M = sp.Matrix.vstack(B * gi, *[sp.Matrix([r]) * gi for r in pos if r in ub])
+    xs = [gi * v for v in M.nullspace()]  # the three extra U(1)s of stage one
+    assert len(xs) == 3
+    s6 = next(
+        c for c in comps if len(c) == 30 and any(ip(q, r) for q in chiral for r in c)
+    )
+    s6set = set(s6)
+    su2 = [c[0] for c in comps if len(c) == 1]
+    su2 = [x for x in su2 if x > neg(x)]
+    q0 = next(q for q in chiral if all(ip(q, e) != 0 for e in su2)
+              and sum(1 for y in chiral if sub(y, q) in s6set) == 5)
+    mus = [q0] + [y for y in chiral if sub(y, q0) in s6set]
+    # label the six SU(6) indices so that the 15 vev is the weak-weak component: the pair is the
+    # class of size 2 under a -> <new, mu_a - mu_0> (the Weyl group of the unbroken SU(6) fixes
+    # the stage-one vevs and permutes the spectrum, so any labelling is equivalent for the rest)
+    cls = Counter(ip(new[0], sub(m, mus[0])) for m in mus)
+    two = next(c for c, n in cls.items() if n == 2)
+    pair = tuple(i for i in range(6) if ip(new[0], sub(mus[i], mus[0])) == two)
+    rest = [i for i in range(6) if i not in pair]
+    colour, lepton = tuple(rest[:3]), rest[3]
+    perm = list(colour) + list(pair) + [lepton]
+    mus = [mus[i] for i in perm]
+    colour, pair, lepton = (0, 1, 2), (3, 4), 5
+    c3 = [sub(mus[i], mus[j]) for i in colour for j in colour if i != j]
+    c2 = [sub(mus[pair[0]], mus[pair[1]])]
+    su4 = [sub(mus[i], mus[j]) for i in colour + (lepton,) for j in colour + (lepton,) if i != j]
+    basis = sp.Matrix.hstack(*[sp.Matrix(x) for x in s6]).columnspace()[:5]
+    lam = sp.symbols("l0:6")
+    singlets = [(q, t) for q, t, _ in fields if q not in vev and not any(ip(q, r) for r in c3 + c2)]
+    for e in su2:  # either SU(2) as SU(2)_R: Y = diag(1/6,1/6,1/6,0,0,-1/2) + T3_R (as in R036)
+        y = [sp.Rational(1, 6)] * 3 + [0, 0, sp.Rational(-1, 2)]
+        v = sum((x * b for x, b in zip(lam[:5], basis, strict=True)), sp.zeros(22, 1))
+        v += lam[5] * sp.Matrix(e)
+        eqs = [ip(mus[i], v) - ip(mus[0], v) - (y[i] - y[0]) for i in range(1, 6)]
+        eqs += [ip(e, v) - 1, ip(mus[0], v) - y[0] - sp.sign(ip(mus[0], e)) / 2]
+        yv = v.subs(sp.solve(eqs, lam, dict=True)[0]).subs({x: 0 for x in lam})
+        assert ip(L, e) == 0 and ip(L, yv) == 0  # no FI term along T3_R or Y
+        t3 = Counter(ip(q, e) / 2 for q, _ in singlets if ip(q, yv) == 0)
+        assert t3 == {0: 229, sp.Rational(1, 2): 2}  # sign definite: D_{T3_R} > 0 if used
+        for q, _ in singlets:
+            if ip(q, yv) == 0 and ip(q, e) == 0:  # B - L = 0: SU(4)_C x SU(2)_R singlet
+                assert not any(ip(q, r) for r in su4)
+            bl = 2 * (ip(q, yv) - ip(q, e) / 2)
+            if bl != 0:  # B - L carriers: blind to the U(1)s, and none has Y = 0 with B - L = +1
+                assert all((sp.Matrix([q]) * x)[0] == 0 for x in xs)
+                assert bl in (-1, 1) and not (bl == 1 and ip(q, yv) == 0)
+    # the 15bar + 15 extension
+    assert all(info[q][0] == 2 for q in new)
+    V = vev + new
+    assert all(p == q or sub(p, q) not in roots for p in V for q in V)
+    M = sp.Matrix([list(q) for q in V])
+    (k,) = M.T.nullspace()
+    k = k * sp.ilcm(*[sp.fraction(x)[1] for x in k])
+    assert list(k) == [1, 1, -2, 2, 2, 1, 1, 2, 2]  # mixed signs: no vev-only monomial
+    w = [sp.Rational(3), 3, 2, 4, 8, 3, 3, 2, 2]  # |vev|^2 ratios
+    assert sp.Matrix([w]) * M == -L / 6 and all(x > 0 for x in w)
+    tw = [info[q][0] for q in V]
+    for q, _, _ in fields:  # charge test with one relation: n = n0 + s k
+        if q in V:
+            continue
+        try:
+            n0, free = M.T.gauss_jordan_solve(-sp.Matrix(q))
+        except ValueError:
+            continue
+        n0 = n0.subs({f: 0 for f in free})
+        lo = max(-a / b for a, b in zip(n0, k, strict=True) if b > 0)
+        hi = min(-a / b for a, b in zip(n0, k, strict=True) if b < 0)
+        for s in range(int(sp.ceiling(lo)), int(sp.floor(hi)) + 1):
+            n = n0 + s * k
+            if all(x.is_integer for x in n):
+                assert sum(n) == 1  # bilinears only
+    for other in [
+        "0 0 7/6 1 -1/2 0 0 0 1 0 0 0 0 0 0 2/3 1/2 2 -8/3 0 7 0",
+        "0 0 1/6 -1 1/2 0 0 0 1 0 0 0 0 0 0 2/3 1/2 6 -20/3 0 8 0",
+    ]:  # the two g^1 15bars: the relation with the 15 is non-negative
+        q = tuple(sp.Rational(x) for x in other.split())
+        assert info[q][0] == 1
+        (k2,) = sp.Matrix([list(p) for p in [*vev, q, new[1]]]).T.nullspace()
+        k2 = k2 * sp.ilcm(*[sp.fraction(x)[1] for x in k2])
+        assert all(x >= 0 for x in k2)
+        assert sum(x * t for x, t in zip(k2, tw[:7] + [1, 2], strict=True)) % 6 == 0
+        if sum(k2) == 3:  # phi_5 * 15bar * 15: also allowed by H-momentum
+            mono = [p for x, p in zip(k2, [*vev, q, new[1]], strict=True) if x]
+            hs = [sum(sp.Rational(info[p][1][i]) for p in mono) for i in range(3)]
+            assert hs == [1, 1, 1]
+    # stage two: unbroken group and chiral content
+    ub2, comps2 = components(M, roots)
+    assert sorted(len(c) for c in comps2) == [1, 1, 1, 1, 1, 1, 12, 30]  # SU(2)^3 SU(4) SU(6)
+    M2 = sp.Matrix.vstack(M * gi, *[sp.Matrix([r]) * gi for r in pos if r in ub2])
+    u1 = M2.nullspace()
+    assert len(u1) == 3  # rank 3 + 3 + 5 + 3 = 14 = 22 - 8
+    _, chiral = projected(M)
+    assert sum(chiral.values()) == 32
+    assert all((sp.Matrix([q]) * gi * x)[0] == 0 for q in chiral for x in u1)
+    fam = {(1, 6): 12, (-2, 3): 6, (1, 3): 6, (-1, 2): 4, (1, 1): 2, (0, 1): 2}  # two families
+    ys = Counter()
+    for q, n in chiral.items():
+        ys[ip(q, yv)] += n
+    assert ys in [{sp.Rational(s * a, b): n for (a, b), n in fam.items()} for s in (1, -1)]
+    s4 = next(c for c in comps2 if len(c) == 12)
+
+    def orbit(q, rts):
+        o, todo = {q}, [q]
+        while todo:
+            x = todo.pop()
+            for r in rts:
+                z = tuple(p + d for p, d in zip(x, r, strict=True))
+                if z in chiral and z not in o:
+                    o.add(z)
+                    todo.append(z)
+        return len(o)
+
+    groups = [s4, c2 + [neg(c2[0])], [su2[0], neg(su2[0])], [su2[1], neg(su2[1])]]
+    dims = Counter()
+    for q, n in chiral.items():
+        dims[tuple(orbit(q, g) for g in groups)] += n
+    # 2 x (4, 2, 1, 1) + (4bar, 1, 2, 2): two families, SU(2)' a family symmetry of the right part
+    assert dims == {(4, 2, 1, 1): 16, (4, 1, 2, 2): 16}

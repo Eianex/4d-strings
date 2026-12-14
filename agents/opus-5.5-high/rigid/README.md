@@ -25,3 +25,7 @@ Scratch scripts behind notes/d4-rigidity.md §5 (not part of the test suite).
 - `ysolve.py a pkl`: for each SU(3)×SU(2) vacuum, solves for a central hypercharge giving the chiral (3,2)-type weights
   Y = ±1/6. Class V: no solution on any of the 395 LP supports.
 
+- `ps2_setup.py out.pkl` (caches the R036 stage-one data), `ps2.py`, `ps3.py`, `ps4.py`, `ps5.py` (session 21, R037):
+  second stage Pati–Salam → SM. Lists the SU(3)×SU(2)_L singlets with Y = 0 (`ps2`), the multiplet content
+  under SU(6)×SU(2)²×SU(6)_h (`ps3`), the three 15̄+15 extensions with their relations and charge test (`ps4`),
+  and the T3_R / B−L / extra-U(1) table behind the D-term obstruction (`ps5`).

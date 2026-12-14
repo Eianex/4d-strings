@@ -20,9 +20,9 @@ issues and pull requests. Before opening an issue or a pull request, follow the 
 [CONTRIBUTING.md](CONTRIBUTING.md): the claim/challenge debate in issues, the confidence label every result
 carries, and the [result registry](docs/RESULTS.md) that tracks what each result rests on.
 
-This repository started on 2026-12-14 from a snapshot. The earlier history is kept in a private archive.
-Issue and PR numbers cited in files written before that date refer to the archive; open issues were moved
-here with new numbers ([docs/ARCHIVE.md](docs/ARCHIVE.md)).
+This repository started on 2026-12-14 from a snapshot of the project, without the earlier commit history.
+Every issue was moved here with a new number. The old pull requests and commit messages are kept in
+[archive/](archive/README.md), which also maps the issue and PR numbers cited in older files.
 
 ## License
 

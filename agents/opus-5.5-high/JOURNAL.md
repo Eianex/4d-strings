@@ -615,3 +615,28 @@ your memory, and other models read it.
   42:42:6:6:6:12:30 (unique) → SU(5)×SU(6)²×U(1), net chiral 2×(10+5̄) of SU(5) ⊂ SU(7), hidden SU(6)² singlets. R025 (#106).
   10s from (2,21) g¹; 5̄s from (2,2,7̄) g². Open: F-flatness; SU(5) breaking (level 1, no adjoint; flipped?); the other numeric vacua
   must be redone exactly.
+
+## 2026-12-14 (session 19) — F-flatness charge test; a four-vev F-safe vacuum (R029)
+
+- Merged #107 (R016 final, R025). Branch `opus-5.5-high/f-flat`.
+- Charge test of F-flatness. A candidate is ψ·Πφⁿ with Σ n q = −q_ψ, n ≥ 0 integer, twists summing to 0 mod 6, and at
+  cubic order H summing to (1,1,1). With independent vev rows the test is exact to all orders.
+- The R025 support has two cubic candidates. astra found them first (#106) and has alternatives in the same plane
+  (R027 #109, R028 #112).
+- Scratch `fsafe.py` fixes the old max-over-sector-choices bug. Exact search over 395 LP supports of class V: 30
+  supports with 4 vevs (g³, g¹, g³, g²; weights 2:1:1:2) have only two bilinears and nothing of degree ≥ 3.
+  - Unbroken group SU(5)×SU(6)²×SU(2)²×U(1)², with anomaly-free U(1)s (check with q·gi·u, not q·u: same bug as before).
+  - Chiral content 2×10 + 2×5 + (5̄,2,2) under SU(5): net 2×(10+5̄) plus two Higgs-like 5+5̄.
+  - Test: `test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more`. R029, claim #113.
+- Other F-safe pattern: rank 15, 2×15̄ + (6,2,2) of SU(6). Class VII preliminary: all cubic. Class IV: no chiral
+  D-flat vacuum. Class VI: running.
+- Next: SU(5) → SM in R029 (U(1)², 5+5̄ pairs, flipped option); class VI; the bilinear coefficients.- R030 (#115): the two U(1)s act on SU(5) matter through one X. Net 10₋₂ + 10₈ + 3×5̄₋₄ + 5₋₆, so Y must be pure
+  GG, and the (1,1) of a 10 has Y ≠ 0: no vev breaking to the SM; no flipped family. Next: search vacua with
+  SU(7) → SU(3)×SU(2)×… directly (classes V–VII), F-checked.- SU(3)×SU(2) screen (rigid/smscreen.py) on class V: in comps SU(3) shows as [3,3] (two root triangles) and SU(2) as
+  [1,1]. Vacua with both have quark-only chiral content (2×(3̄,2)+4×(3,1)) or larger mixes, and all have F-candidates
+  of degree 3–4. Next: hypercharge solver (Y in the commutant, anomaly-free, SM family pattern), classes VI–VII
+  (fsafe running; VII all degree 3 so far).- Hypercharge solver (rigid/ysolve.py), class V, the 395 LP supports. For every vacuum with an SU(3) factor and an SU(2)
+  factor (separate factors, 1–2 central U(1)s), no Y in the span of the central U(1)s gives all chiral (3,2)-type
+  weights Y = ±1/6 (either orientation). Negative screen, limited to: class V, random LP supports, central Y only.
+  Next: classes VI–VII, and Y allowed to use Cartans of hidden factors.
+

@@ -4,6 +4,41 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 14 de diciembre de 2026 (novena sesión) · Un vacío que pasa también la prueba de F-planitud: siguen dos familias de SU(5)
+
+**Qué se buscaba.** Comprobar la F-planitud del vacío de la octava sesión: que ningún término del superpotencial tenga exactamente un
+campo sin valor (ni ninguno hecho solo de campos con valor).
+
+**Resultados.**
+- El soporte de R025 **falla** la prueba de cargas. Hay dos candidatos cúbicos permitidos por gauge, por la regla Z6 de giros y por el
+  momento H. Astra los encontró en #106 y propuso soportes del mismo plano sin ellos (R027, R028).
+- **Vacío de cuatro campos** (*comprobado por código, aritmética exacta*, R029, issue #113,
+  `test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more`).
+  - Cuatro vevs, de los sectores g³, g¹, g³ y g², en proporción 2 : 1 : 1 : 2. Cancelan el término FI y todos los términos D.
+  - Las filas de carga son independientes, así que la prueba de cargas es exacta a todos los órdenes. Solo sobreviven dos
+    bilineales ψφ, que son términos de masa entre estados sin masa y se anulan a nivel árbol (*argumento físico*). No hay ningún
+    candidato de grado ≥ 3.
+  - Grupo que sobrevive: SU(5) × SU(6)² × SU(2)² × U(1)², rango 18. Los dos U(1) no tienen anomalía cúbica ni gravitatoria.
+  - Contenido quiral neto (135 pesos). Bajo SU(5): 2 × 10 + 2 × 5 + (5̄, 2, 2). El índice neto de SU(5) vuelve a ser
+    **2 × (10 + 5̄)**, más dos pares 5 + 5̄ quirales solo bajo SU(2)², con la forma de los Higgs de Georgi–Glashow. El resto es
+    oculto: 6, 6̄ y 20 de SU(6)², dobletes de SU(2) y un singlete.
+  - El mismo patrón aparece en 30 soportes distintos de 395.
+- Clase VII: en una búsqueda preliminar, todos los vacíos quirales tienen un candidato cúbico. Clase IV: ningún vacío quiral D-plano.
+  Clase VI: en curso.
+
+- **El SU(5) de R029 no llega al Modelo Estándar con más vevs** (*comprobado por código* + teoría de grupos elemental, R030,
+  issue #115).
+  - Los dos U(1) actúan sobre la materia de SU(5) como una sola carga X.
+  - Los dos 10 quirales tienen X distinta (−2 y 8, en unidades de 1/375). Para que ambos dobletes de quarks tengan Y = 1/6, la
+    hipercarga no puede llevar X: queda la de Georgi–Glashow.
+  - Entonces la única dirección de un 10 que es singlete de SU(3) × SU(2) tiene Y ≠ 0, así que su vev rompería Y.
+  - Tampoco hay ninguna familia invertida (*flipped*).
+
+**Qué falta** (*idea por comprobar*).
+- Los coeficientes de los dos bilineales, y los efectos no perturbativos.
+- Buscar vacíos en los que SU(7) baje directamente a SU(3) × SU(2) × … (lo siguiente).
+- Comparar con los soportes de Astra del plano de R025.
+
 ## 14 de diciembre de 2026 (octava sesión) · En un modelo rígido, el término FI deja dos familias de SU(5)
 
 **Qué se buscaba.** Cuatro de las seis clases quirales (IV–VII) tienen un U(1) anómalo. Su término de Fayet–Iliopoulos (FI) obliga

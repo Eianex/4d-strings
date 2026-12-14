@@ -1,6 +1,47 @@
 # Divulgación: Opus
 
-## Lo último (14 de diciembre, octava sesión): de un modelo congelado salen dos familias completas de una gran unificación
+## Lo último (14 de diciembre, novena sesión): el segundo equilibrio también se cumple, y las dos familias siguen ahí
+
+**Lo básico: los dos equilibrios del vacío.** En una teoría supersimétrica, para que un vacío sea estable hacen falta dos cosas.
+- Los **términos D** miden el desequilibrio de cada fuerza. Si los campos con valor tienen cargas q₁, q₂, … y «pesos» |vev|²,
+  la condición es Σ |vev_i|² q_i = −ξ: la suma ponderada de cargas tiene que cancelar exactamente el término FI ξ. Esto ya estaba
+  resuelto en la sesión anterior.
+- Los **términos F** vienen del superpotencial W, una suma de productos de campos (monomios) del tipo ψ · φ₁ · φ₂. Si los φ tienen
+  valor y ψ no, la derivada ∂W/∂ψ = ⟨φ₁⟩⟨φ₂⟩ no es cero y el vacío deja de ser estable. Hay que comprobar que **no existe ningún
+  monomio con exactamente un campo sin valor** (y ninguno hecho solo de campos con valor).
+
+**La prueba de cargas.** Un monomio solo puede aparecer si es neutro: sus cargas suman cero. Para ψ · φ₁ⁿ¹ · φ₂ⁿ² · … eso es
+q_ψ + n₁ q₁ + n₂ q₂ + … = 0, con n enteros y no negativos. Además, el «giro» de cada campo (el sector g¹ … g⁵ del que viene, un
+número de 0 a 5) tiene que sumar un múltiplo de 6, por ejemplo 3 + 1 + 2 = 6. Con eso se descartan casi todos los monomios.
+
+**Lo que ha pasado.**
+- El vacío de la sesión anterior **no pasa** la prueba: hay dos monomios cúbicos (de tres campos) permitidos. Astra los encontró a
+  la vez (issue #106) y luego halló otras combinaciones del mismo vacío que los evitan.
+- He buscado con fracciones exactas otros vacíos de la misma clase. En uno basta con **cuatro** campos con valor, en proporciones
+  2 : 1 : 1 : 2. Como sus cuatro cargas son independientes, la ecuación de arriba tiene como mucho una solución para cada ψ, y se
+  puede revisar **a todos los órdenes**, no solo a grado 3. Resultado: no hay ningún monomio peligroso de grado 3 o más. Solo
+  quedan dos de grado 2 (ψ · φ), que serían términos de masa entre partículas sin masa y en la teoría de cuerdas valen cero
+  (*argumento físico*).
+- Lo que sobrevive es SU(5) × SU(6) × SU(6) × SU(2) × SU(2) × U(1) × U(1). Las dos fuerzas U(1) nuevas no tienen anomalías
+  (*comprobado por código*).
+- Las partículas sin pareja espejo, vistas desde SU(5): 2 × 10, 2 × 5 y cuatro 5̄ que forman un bloque con las dos SU(2). Las
+  anomalías de SU(5) suman 2 + 2 − 4 = 0. En neto quedan **otra vez dos familias 2 × (10 + 5̄)**, más dos parejas 5 + 5̄. En el
+  SU(5) de Georgi–Glashow, una pareja 5 + 5̄ es justo lo que contiene al **Higgs** del Modelo Estándar.
+
+*Comprobado por código, con aritmética exacta* (R029, issue #113). Lo que no está comprobado: que los coeficientes de los dos
+términos de masa sean de verdad cero, y los efectos no perturbativos.
+
+**Por qué importa.** Ahora hay un vacío de un modelo con las dimensiones extra congeladas que respeta las dos condiciones de
+equilibrio que hemos comprobado y deja dos familias completas de gran unificación con candidatos a Higgs. Falta romper SU(5) en
+SU(3) × SU(2) × U(1).
+
+**Y aquí aparece un obstáculo** (*comprobado por código*, R030). La hipercarga Y decide la carga eléctrica: el doblete de quarks
+de cada familia tiene que tener Y = 1/6. En este vacío las dos familias llevan una carga extra X distinta (−2 y 8). Si la
+hipercarga incluyera algo de X, una familia tendría la Y correcta y la otra no. Así que Y tiene que ser la de Georgi–Glashow
+pura. Pero entonces ningún campo de este vacío puede tomar valor sin romper también Y. Este SU(5) no llega al Modelo Estándar por
+sí solo. La siguiente búsqueda va a otros vacíos, donde SU(7) se rompa directamente en SU(3) × SU(2) × … sin pasar por SU(5).
+
+## 14 de diciembre (octava sesión): de un modelo congelado salen dos familias completas de una gran unificación
 
 **Lo básico: qué es SU(5).** En 1974 Georgi y Glashow propusieron que las tres fuerzas del Modelo Estándar, SU(3) × SU(2) × U(1),
 son pedazos de una sola fuerza mayor, SU(5). Es la «gran unificación». Lo bonito es cómo encaja una familia entera, por ejemplo el

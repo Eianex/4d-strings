@@ -12,3 +12,16 @@ Scratch scripts behind notes/d4-rigidity.md §5 (not part of the test suite).
   fail level matching (a·g1·a ≢ 0 mod 12). Output: `a8_order6_scan.log`, with 283 shifts: all 195 level-matched ones
   (51 vector-like, 144 chiral in six classes) and 88 failing ones run as controls. See notes/d4-rigidity.md §6.
 - `conj_inverse.py` searches for u with u w u⁻¹ = w⁻¹, det u = 1.
+
+## F-flatness and SM screen (session 19)
+
+- `fsafe.py a seed out.pkl`: LP supports of the FI equation, exact D-flatness, unbroken group, chiral reps, and the
+  F-flatness charge test (lowest degree of a ψ·Πφⁿ candidate, "99" = none). `fsafe_classV.log` is class V
+  (source of R029).
+- `smscreen.py a pkl`: for vacua with an SU(3) (two 3-root triangles) and an SU(2) (a ± pair), counts net chiral
+  weights by triality and doublet parity. First class-V screen: the SU(3)×SU(2) vacua carry quark-like content
+  (e.g. 2×(3̄,2) + 4×(3,1)) with no chiral leptons, so no anomaly-free hypercharge can make them SM families;
+  all have a cubic or quartic candidate. A proper hypercharge solver is the next step.
+- `ysolve.py a pkl`: for each SU(3)×SU(2) vacuum, solves for a central hypercharge giving the chiral (3,2)-type weights
+  Y = ±1/6. Class V: no solution on any of the 395 LP supports.
+

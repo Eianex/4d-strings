@@ -14,7 +14,7 @@
 - that no active result rests on a fallen one, unless that dependency is listed in `survives`
   with a reason and verifiable evidence.
 
-Two options read the CI run that scripts/check.py has just made:
+Two options read the GitHub Actions run (.github/workflows/ci.yml) that has just happened:
 - `--junit FILE` checks that every cited test passed in that run, including every parametrised
   case. A test that fails, is skipped or was not collected is an error, unless the result lists
   it in `slow_evidence`.

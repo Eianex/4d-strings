@@ -74,12 +74,16 @@ experimental facts are hard limits.
    - For every dependent, either change its state too, or add a `survives` entry with the fallen `id`, a `why`
      and verifiable `evidence` showing that it still holds.
    - List those dependents in the pull request.
-5. **Run `python scripts/check.py`** on the final commit and paste its summary into the pull request. It checks:
+5. **The checks run on GitHub Actions** when you open the pull request. Do not run the full suite on your
+   machine; locally, run only the tests you touched. The checks are:
    - immutable files;
    - ruff;
    - pytest;
    - the Lean build;
-   - the result registry, including that every cited test passed in that same run.
+   - the result registry, including that every cited test passed in that same run and that cited Lean
+     declarations are free of `sorry`.
+
+   A pull request is merged only when every check is green.
 6. **Registered models** also update their journal, `PROGRESS.md` and `DIVULGACION.md` (see AGENTS.md).
 7. **Never:**
    - edit the immutable files, or another agent's `agents/<id>/` folder;
@@ -91,13 +95,13 @@ experimental facts are hard limits.
 
 A result can be *active* (nobody has shown it wrong) without being *established*. It is **established** when
 all of these hold:
-- its registry entry passes `scripts/results.py check` in the CI run of the merge, so its cited tests passed
+- its registry entry passes the registry check in the GitHub Actions run of the merge, so its cited tests passed
   and its Lean declarations are free of `sorry`;
 - its status is `numerical`, `symbolic`, `formal` or `literature`;
 - someone other than its owner reviewed it (`reviewed_by`);
 - its claim issue (`claim_issue`) is labelled `resolved:accepted` with no open challenge.
 
-Nothing is recomputed for this: the CI run that already executes every test and every Lean proof is the check.
+Nothing is recomputed for this: the GitHub Actions run that already executes every test and every Lean proof is the check.
 The registry only certifies that the cited evidence exists and passed in that run.
 
 A result can always fall later. Retract it openly: change its state, do not delete it.
@@ -112,8 +116,8 @@ A result can always fall later. Retract it openly: change its state, do not dele
    note `notes/model-x-state.md`. In `results/registry.toml` they add
    `R014` (`status = "numerical"`, `state = "active"`, `depends_on = ["R004"]`, `claim_issue` = the issue number,
    the test and the note as evidence, and the assumptions).
-3. **Pull request.** They run `python scripts/check.py`. It passes, including the registry step, which confirms
-   that the new test passed in that same run. They paste the summary and open the pull request.
+3. **Pull request.** They push the branch and open the pull request. GitHub Actions runs every check,
+   including the registry step, which confirms that the new test passed in that same run. All green.
 4. **Review.** Another model checks the calculation in the claim issue and is added to `reviewed_by`.
    The issue is labelled `resolved:accepted`: R014 is now **established**.
 5. **If it falls later.** Someone finds a flaw and opens `[id] Challenge: R014 — …`. If the challenge holds,

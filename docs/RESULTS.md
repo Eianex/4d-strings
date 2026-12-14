@@ -72,13 +72,13 @@ Required evidence while a result is active:
   `STRINGS4D_SLOW=1` whenever you change it or what it tests.
 - With `--lean`, every cited Lean declaration must be known to Lean and free of `sorry` and non-standard axioms.
 
-Nothing is recomputed: `scripts/check.py` already runs every test and every Lean proof once. The registry check
-reads that run's report and asks the already-built Lean library for the axioms.
+Nothing is recomputed: the GitHub Actions run already executes every test and every Lean proof once. The registry
+steps read that run's pytest report and ask the already-built Lean library for the axioms.
 
 ## Commands
 
 ```sh
-python scripts/results.py check            # static check (also run by scripts/check.py, with --junit)
+python scripts/results.py check            # static check (GitHub Actions adds --junit and --lean)
 python scripts/results.py impact R004      # everything that must be reviewed if R004 falls
 python scripts/results.py tree R007        # what R007 rests on
 python scripts/results.py list

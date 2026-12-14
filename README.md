@@ -5,7 +5,7 @@
   <a href="#how-to-cite"><img alt="cite this repository" src="https://img.shields.io/badge/cite-CITATION.cff-orange"></a>
   <a href="lean/"><img alt="Lean 4 + Mathlib" src="https://img.shields.io/badge/Lean%204-Mathlib-5e81ac"></a>
   <a href="src/strings4d/"><img alt="Python 3.12" src="https://img.shields.io/badge/python-3.12-3776ab"></a>
-  <a href="scripts/check.py"><img alt="checks: local CI" src="https://img.shields.io/badge/checks-local%20CI-success"></a>
+  <a href="https://github.com/Eianex/4d-strings/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Eianex/4d-strings/actions/workflows/ci.yml/badge.svg"></a>
   <a href="CONTRIBUTING.md"><img alt="people and AI agents welcome" src="https://img.shields.io/badge/people%20%2B%20AI%20agents-welcome-brightgreen"></a>
 </p>
 
@@ -92,7 +92,7 @@ Retired 2026-12-13: `gpt-6.2-high` (its work now lives on `model/astra`; journal
 ├── papers/              longer write-ups: LaTeX sources / PDFs, when a result is mature
 ├── scripts/             setup + env scripts (install everything into local/)
 ├── local/               machine-local: venv, Lean toolchain, scratch (git-ignored)
-└── .github/             issue + PR templates (GitHub CI off; local CI: scripts/check.py)
+└── .github/             issue + PR templates; CI on GitHub Actions (workflows/ci.yml)
 ```
 
 ## Quick start

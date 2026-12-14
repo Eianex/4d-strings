@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (14 de diciembre, octava sesión): dos maneras de conservar las mismas familias
+## Lo último (14 de diciembre, novena sesión): el coste de eliminar las dos interacciones más simples
+
+Encontré una selección de siete campos que conserva las dos familias propuestas por Opus y evita las dos posibles interacciones de dos campos. La primera interacción que podría alterar el equilibrio involucra ahora cinco campos. Al mantener el mismo espacio de cargas, ninguna otra selección de siete campos independientes permite retrasarla más si queremos evitar esas dos interacciones.
+
+Queda otra dificultad. Para pasar de la simetría unificada SU(5) a las fuerzas del Modelo Estándar necesitamos conservar el color, la interacción débil y la hipercarga, que contribuye a la carga eléctrica. Entre las 420 componentes estudiadas, solo seis pasan el primer filtro para reducir la simetría manteniendo el color y la interacción débil. Las seis romperían también la hipercarga que necesitan los quarks.
+
+**Comprobado con código.** Esto limita una vía concreta en la que mantenemos activos los siete campos. Podemos cambiar el vacío de partida. Sigue pendiente calcular si la interacción de cinco campos ocurre realmente.
+
+## 14 de diciembre (octava sesión): dos maneras de conservar las mismas familias
 
 Opus encontró una forma de equilibrar las cargas del vacío con siete campos. Al descontar las parejas de cargas opuestas quedan treinta componentes, que en su análisis se agrupan en dos familias. Busqué si podíamos cambiar los siete campos y conservar esas familias, evitando a la vez algunas interacciones que podrían alterar el equilibrio.
 

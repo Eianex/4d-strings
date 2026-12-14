@@ -67,3 +67,61 @@ def test_same_plane_without_higher_elementary_sources():
         371: (0, 0, 0, 0, 0, 0, 1),
     }
     assert all(ordered[i][1] == 3 for i in (156, 371, 290, 48))
+    _check_bilinear_bound(q, original)
+    _check_standard_breaking(q, original, cartan, inverse, root_set, index)
+
+    # The degree-five bound is sharp even with no bilinear candidates.
+    third = q[[50, 76, 83, 202, 215, 305, 368], :]
+    assert third.rank() == third.col_join(original).rank() == 7
+    assert sp.Matrix([[168, 72, 168, 72, 120, 192, 168]])*third == target
+    assert all(tuple(third.row(i)-third.row(j)) not in root_set
+               for i in range(7) for j in range(i))
+    assert _index(q, inverse, third) == index
+    low = {i: n for i, n in _sources(q, third).items() if sum(n) <= 4}
+    assert low == {251: (1, 1, 0, 0, 0, 1, 1)}
+    h = sp.Matrix([ordered[i][2] for i in (251, 50, 76, 305, 368)])
+    assert tuple(sp.ones(1, 5)*h) == (2, 2, 1)
+
+
+def _check_bilinear_bound(q, original):
+    from strings4d.class_v_sources import plane_coordinates, remaining_sevens
+
+    rows = plane_coordinates(q, original)
+    assert len(rows) == len(set(rows)) == 36
+    assert sum(tuple(-x for x in row) in rows for row in rows) == 8
+    candidates = list(remaining_sevens(rows, (42, 42, 6, 6, 6, 12, 30)))
+    assert len(candidates) == 8
+    assert all(sp.Matrix([rows[i] for i in indices]).rank() < 7 for indices in candidates)
+
+
+def _check_standard_breaking(q, support, cartan, inverse, roots, index):
+    """R031: all candidate singlets see the missing SU(5) Cartan direction."""
+    slots = [9, 13, 14, 15, 16]
+    simple = sp.Matrix.hstack(*(cartan.col(i)-cartan.col(j)
+                               for i, j in zip(slots[:-1], slots[1:], strict=True))).T
+    su5 = {tuple(cartan.col(i)-cartan.col(j)) for i in slots for j in slots if i != j}
+    assert len(su5) == 20 and su5 <= roots
+    assert not any(simple*inverse*support.T)
+    labels = (q*inverse*simple.T).tolist()
+    colours_weak = simple[[0, 1, 3], :]
+    fixed = support.col_join(colours_weak)
+    full = fixed.col_join(simple)
+    assert (fixed.rank(), full.rank()) == (10, 11)
+    candidates = [i for i, (a, b, c, d) in enumerate(labels) if not (a or b or d) and c]
+    assert len(candidates) == 6
+    for i in candidates:
+        assert fixed.col_join(q.row(i)).rank() == 11
+        assert full.col_join(q.row(i)).rank() == 11
+    # Zero labels alone would not exclude the zero weight of an adjoint.
+    # No projected SU(5) weight equals a root, so no ladder can act on it.
+    root_labels = {tuple(sp.Matrix([row])*inverse*simple.T) for row in su5}
+    assert all(tuple(row) not in root_labels for row in labels)
+    # Distinguish the two tens (squared SU(5) length 6/5) from the fives.
+    metric = (simple*inverse*simple.T).inv()
+    content = Counter()
+    for row, multiplicity in index.items():
+        weight = sp.Matrix([row])
+        label = weight*inverse*simple.T
+        length = (label*metric*label.T)[0]
+        content[length, simple.col_join(weight).rank()] += multiplicity
+    assert content == {(sp.Rational(6, 5), 4): 20, (sp.Rational(4, 5), 5): 10}

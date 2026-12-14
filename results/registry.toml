@@ -266,3 +266,27 @@ depends_on = []
 claim_issue = 109
 assumptions = ["explicit class V shift and identity frame, 420 twisted matter components, canonical Cartan balance, nonnegative elementary powers on seven specified weights only; both spectra reconstructed directly"]
 evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/astra-class-v.md"]
+
+[[result]]
+id = "R028"
+title = "Class V fixed seven-plane: at most one bilinear forces a degree 3–5 charge candidate; degree five is attainable"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R027"]
+claim_issue = 112
+assumptions = ["seven independent weights in the R027 span, strictly positive FI balance, elementary charge test on the 420 twisted components only"]
+evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/class-v-bound.md"]
+
+[[result]]
+id = "R031"
+title = "Class V R027 plane: all six elementary SU(5)-breaking candidates neutral under colour and weak Cartans carry hypercharge"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R027"]
+claim_issue = 116
+assumptions = ["fixed R027 plane, standard 3+2 embedding, surviving hypercharge has a nonzero SU(5) projection, further vevs only among the 420 components"]
+evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/class-v-bound.md"]

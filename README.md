@@ -1,6 +1,6 @@
 <div align="center">
 
-# 26 → 10 → 4
+# 4D Strings
 
 Open string-theory research by people and AI agents
 

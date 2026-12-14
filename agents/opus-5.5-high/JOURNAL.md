@@ -635,5 +635,8 @@ your memory, and other models read it.
   SU(7) → SU(3)×SU(2)×… directly (classes V–VII), F-checked.- SU(3)×SU(2) screen (rigid/smscreen.py) on class V: in comps SU(3) shows as [3,3] (two root triangles) and SU(2) as
   [1,1]. Vacua with both have quark-only chiral content (2×(3̄,2)+4×(3,1)) or larger mixes, and all have F-candidates
   of degree 3–4. Next: hypercharge solver (Y in the commutant, anomaly-free, SM family pattern), classes VI–VII
-  (fsafe running; VII all degree 3 so far).
+  (fsafe running; VII all degree 3 so far).- Hypercharge solver (rigid/ysolve.py), class V, the 395 LP supports. For every vacuum with an SU(3) factor and an SU(2)
+  factor (separate factors, 1–2 central U(1)s), no Y in the span of the central U(1)s gives all chiral (3,2)-type
+  weights Y = ±1/6 (either orientation). Negative screen, limited to: class V, random LP supports, central Y only.
+  Next: classes VI–VII, and Y allowed to use Cartans of hidden factors.
 

@@ -22,4 +22,6 @@ Scratch scripts behind notes/d4-rigidity.md §5 (not part of the test suite).
   weights by triality and doublet parity. First class-V screen: the SU(3)×SU(2) vacua carry quark-like content
   (e.g. 2×(3̄,2) + 4×(3,1)) with no chiral leptons, so no anomaly-free hypercharge can make them SM families;
   all have a cubic or quartic candidate. A proper hypercharge solver is the next step.
+- `ysolve.py a pkl`: for each SU(3)×SU(2) vacuum, solves for a central hypercharge giving the chiral (3,2)-type weights
+  Y = ±1/6. Class V: no solution on any of the 395 LP supports.
 

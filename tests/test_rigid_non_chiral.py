@@ -487,3 +487,117 @@ def test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more(
     # SU(5) to SU(3) x SU(2) x U(1) with both families standard.
     assert len({r for (_, _, r) in xs}) == 1
     assert len(tens) == 2 and tens[0] != tens[1]
+
+
+_PS_VACUUM = [
+    "-1 0 -1/2 -1 1/2 0 0 0 0 0 0 0 0 0 0 2 -1/2 -15 13 1 -12 0",  # g^3
+    "0 -1 -1/2 -1 1/2 0 0 0 0 0 0 0 0 0 0 -2 1/2 19 -17 -1 13 1",  # g^3
+    "0 0 -2/3 0 -1 0 0 0 0 0 0 0 0 0 0 4/3 -1 -24 68/3 0 -17 0",  # g^2
+    "0 0 1/6 1 -1/2 0 0 0 0 0 0 0 0 0 0 -4/3 1/2 10 -26/3 0 8 0",  # g^1
+    "0 0 1/2 1 -3/2 0 0 0 0 0 0 0 0 0 0 -2 -1/2 -2 4 0 -8 0",  # g^3
+    "0 1 -1/2 -1 1/2 0 0 0 0 0 0 0 0 0 0 -2 1/2 19 -17 0 13 -1",  # g^3
+    "1 0 -1/2 -1 1/2 0 0 0 0 0 0 0 0 0 0 2 -1/2 -15 13 0 -12 0",  # g^3
+]
+_PS_WEIGHTS = (1, 1, 2, 1, 3, 1, 1)  # |vev|^2 ratios
+
+
+def test_an_f_safe_vacuum_carries_exactly_two_standard_model_families():
+    """R036. Class V again. Seven vevs (|vev|^2 ratios 1:1:2:1:3:1:1) cancel the FI term and all
+    D-terms, and no superpotential source of degree >= 3 exists (independent rows, unique n).
+    SU(7) -> SU(6), SU(6)_a x SU(6)_b -> one SU(6); unbroken SU(6) x SU(6) x SU(2)^2 x U(1)^3,
+    rank 15. The whole net chiral content is 2 x 15bar + (6, 2, 2) of the SU(6) from SU(7), neutral
+    under the three U(1)s. With SU(6) > SU(4) x SU(2)_L (Pati-Salam colour SU(4) = indices 1,2,3,6)
+    and one extra SU(2) as SU(2)_R, the hypercharge Y = (B - L)/2 + T3_R, i.e.
+    diag(1/6, 1/6, 1/6, 0, 0, -1/2) + T3_R, turns it into exactly two Standard-Model families:
+    2 x (Q + u^c + d^c + L + e^c), nothing else chiral."""
+    from strings4d.z6ii_chirality import invariant_basis
+
+    a = (2, 4, 2, 5, 4) + (0,) * 6 + (1, 2, 3, 4, 5, 0, 0, 1, 4, 0, 0)
+    fields = [(tuple(q), t, tuple(r)) for q, t, r in _rigid_fields(a)]
+    vev = [tuple(sp.Rational(x) for x in row.split()) for row in _PS_VACUUM]
+    _, sh = _rigid_model()
+    gi = invariant_basis(sh, 1)[1].inv()
+
+    def ip(x, y):
+        return (sp.Matrix([x]) * gi * sp.Matrix(y))[0]
+
+    def sub(x, y):
+        return tuple(p - q for p, q in zip(x, y, strict=True))
+
+    B = sp.Matrix([list(q) for q in vev])
+    L = sum((sp.Matrix([q]) for q, _, _ in fields), sp.zeros(1, 22))
+    assert sp.Matrix([_PS_WEIGHTS]) * B == -L / 12 and B.rank() == 7
+    R = _root_charges()
+    pos = [tuple(R.row(i)) for i in range(R.rows)]
+    roots = set(pos) | {tuple(-x for x in r) for r in pos}
+    assert all(p == q or sub(p, q) not in roots for p in vev for q in vev)
+    for q, _, _ in fields:  # F-flatness charge test: no source of degree >= 3
+        if q in vev:
+            continue
+        try:
+            n, free = B.T.gauss_jordan_solve(-sp.Matrix(q))
+        except ValueError:
+            continue
+        assert free.shape[0] == 0
+        assert not (all(x.is_integer and x >= 0 for x in n) and sum(n) >= 2)
+    unbroken = [r for r in roots if not any(sp.Matrix([r]) * gi * B.T)]
+    ub = set(unbroken)
+    parent = {r: r for r in unbroken}
+
+    def find(x):
+        while parent[x] != x:
+            x = parent[x]
+        return x
+
+    for r in unbroken:
+        for s in unbroken:
+            if tuple(x + y for x, y in zip(r, s, strict=True)) in ub:
+                parent[find(r)] = find(s)
+    comps = {}
+    for r in unbroken:
+        comps.setdefault(find(r), []).append(r)
+    assert sorted(len(c) for c in comps.values()) == [1, 1, 1, 1, 30, 30]
+    mi = (B * gi * B.T).inv()
+    P = Counter(tuple(sp.Matrix([q]) - (sp.Matrix([q]) * gi * B.T) * mi * B) for q, _, _ in fields)
+    chiral = {q: n - P.get(tuple(-x for x in q), 0) for q, n in P.items()}
+    chiral = {q: n for q, n in chiral.items() if n > 0}
+    assert sum(chiral.values()) == 54  # 2 x 15 + 24
+    M = sp.Matrix.vstack(B * gi, *[sp.Matrix([r]) * gi for r in pos if r in ub])
+    for v in M.nullspace():  # the three U(1)s do not act on the chiral matter
+        assert all((sp.Matrix([q]) * gi * v)[0] == 0 for q in chiral)
+    s6 = next(
+        c for c in comps.values() if len(c) == 30 and any(ip(q, r) for q in chiral for r in c)
+    )
+    su2 = [c[0] for c in comps.values() if len(c) == 1]
+    su2 = [x for x in su2 if x > tuple(-v for v in x)]
+    s6set = set(s6)
+    q0 = next(q for q in chiral if all(ip(q, e) != 0 for e in su2)
+              and sum(1 for y in chiral if sub(y, q) in s6set) == 5)
+    mus = [q0] + [y for y in chiral if sub(y, q0) in s6set]
+    family = {(1, 1, sp.Rational(1, 6)): 6, (2, 0, sp.Rational(-2, 3)): 3,
+              (2, 0, sp.Rational(1, 3)): 3, (0, 1, sp.Rational(-1, 2)): 2, (0, 0, 1): 1}
+    basis = sp.Matrix.hstack(*[sp.Matrix(x) for x in s6]).columnspace()[:5]
+    lam = sp.symbols("l0:6")
+    pair, colour = (3, 4), (0, 1, 2)  # index 5 is the lepton index of SU(4)
+    found = False
+    for e in su2:
+        y = [sp.Rational(1, 6)] * 3 + [0, 0, sp.Rational(-1, 2)]
+        v = sum((x * b for x, b in zip(lam[:5], basis, strict=True)), sp.zeros(22, 1))
+        v += lam[5] * sp.Matrix(e)
+        eqs = [ip(mus[i], v) - ip(mus[0], v) - (y[i] - y[0]) for i in range(1, 6)]
+        eqs += [ip(e, v) - 1, ip(mus[0], v) - y[0] - sp.sign(ip(mus[0], e)) / 2]
+        sol = sp.solve(eqs, lam, dict=True)
+        if not sol:
+            continue
+        yv = v.subs(sol[0]).subs({x: 0 for x in lam})
+        a1, a2 = sub(mus[colour[0]], mus[colour[1]]), sub(mus[colour[1]], mus[colour[2]])
+        w = sub(mus[pair[0]], mus[pair[1]])
+        net = Counter()
+        for q, n in chiral.items():
+            key = (int((ip(q, a1) + 2 * ip(q, a2)) % 3), int(ip(q, w) % 2), ip(q, yv))
+            net[key] += n
+            net[((3 - key[0]) % 3, key[1], -key[2])] -= n
+        net = {k: n for k, n in net.items() if n > 0}
+        conj = {((3 - t) % 3, d, -Y): 2 * n for (t, d, Y), n in family.items()}
+        found |= net == conj or net == {k: 2 * n for k, n in family.items()}
+    assert found

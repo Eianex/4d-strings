@@ -644,3 +644,16 @@ your memory, and other models read it.
   (random root-difference-free weight set, then LP) gives D-flat supports in V (298/300), VI (255/300) and VII (297/300).
   First F-check on them: class VI, best is degree 4, no F-safe vacuum so far; class V finds R029's pattern again.
   Scratch: indep.py + fsafe.py with a support pickle. Resume: finish V/VII on the new supports, then ysolve.
+
+## 2026-12-14 (session 20) — two exact SM families with a Pati–Salam hypercharge (R036)
+
+- Merged #114 (R029, R030). Branch `opus-5.5-high/sm-search`. The R034 and R035 IDs were taken by astra, so this
+  result is R036 (#124).
+- Root-difference-free sampler (rigid/indep.py). Class VI has no F-safe vacuum (best degree 4). In class V, an F-safe
+  seven-vev vacuum: SU(6)×SU(6)×SU(2)²×U(1)³, chiral 2×15̄ + (6,2,2) of the SU(6) ⊂ SU(7), U(1)-neutral.
+  - Pati–Salam reading: Y = diag(1/6,1/6,1/6,0,0,−1/2) + T3_R gives exactly 2×SM family (rigid/ps.py, 120 equivalent
+    hits).
+  - Light Y=0 breaking directions exist: 4 of 15-type, 2 of 6-type.
+- Next: D/F-flatness of the second stage; whether the breaking fields are vector-like; class VII on the new sampler;
+  sin²θ_W.
+

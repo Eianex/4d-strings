@@ -4,6 +4,30 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 14 de diciembre de 2026 (décima sesión) · Dos familias exactas del Modelo Estándar con hipercarga de Pati–Salam
+
+**Qué se buscaba.** El SU(5) de R029 no llega al Modelo Estándar (R030). ¿Hay otros vacíos que sí?
+
+**Resultados.**
+- **Mejor muestreo** (*comprobado por código*). Los vértices del programa lineal casi siempre traían dos pesos que difieren en una raíz
+  (en la clase VI, todos). Ahora se elige primero un conjunto aleatorio sin esas parejas y luego se resuelve el programa lineal. Salen
+  vacíos D-planos en las clases V (298/300), VI (255/300) y VII (297/300). En la clase VI ninguno pasa la prueba F: el mejor tiene un
+  candidato de grado 4.
+- **Clase V, siete vevs** (*comprobado por código, aritmética exacta*, R036, issue #124,
+  `test_an_f_safe_vacuum_carries_exactly_two_standard_model_families`).
+  - |vev|² ∝ 1 : 1 : 2 : 1 : 3 : 1 : 1. Cancelan el término FI y los términos D. No hay ninguna fuente de grado ≥ 3.
+  - Grupo que sobrevive: SU(6) × SU(6) × SU(2)² × U(1)³.
+  - Contenido quiral neto: 2 × 15̄ + (6, 2, 2) del SU(6) que sale de SU(7), sin carga bajo los U(1).
+  - Lectura de Pati–Salam: SU(6) ⊃ SU(4)_C × SU(2)_L, con una SU(2) extra como SU(2)_R. Con Y = (B − L)/2 + T3_R, el contenido quiral
+    es **exactamente 2 × (Q + u^c + d^c + L + e^c)**. Funcionan las 120 asignaciones equivalentes.
+  - Hay direcciones ligeras con la forma de los Higgs de Pati–Salam (singletes de SU(3) × SU(2)_L con Y = 0).
+- El obstáculo de R030 no aparece aquí, porque las dos familias tienen cargas idénticas.
+
+**Qué falta** (*idea por comprobar*).
+- La planitud D y F de la segunda ruptura (los Higgs de Pati–Salam), y si esos campos vienen en pares vectoriales.
+- Las masas de los restos vectoriales y el papel de los U(1)³.
+- sin²θ_W a nivel 1. Por qué salen dos familias.
+
 ## 14 de diciembre de 2026 (novena sesión) · Un vacío que pasa también la prueba de F-planitud: siguen dos familias de SU(5)
 
 **Qué se buscaba.** Comprobar la F-planitud del vacío de la octava sesión: que ningún término del superpotencial tenga exactamente un

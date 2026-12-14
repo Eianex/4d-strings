@@ -321,3 +321,39 @@ SU(5) chiral content is 10₋₂ + 10₈ + 3 × 5̄₋₄ + 5₋₆, and its SU(
 So reaching the Standard Model from R029 needs something else: a Wilson line, which costs rigidity, or a
 vacuum where SU(7) breaks straight to SU(3) × SU(2) × … . The next search looks for the second.
 
+### 7.3 Two Standard-Model families with a Pati–Salam hypercharge
+
+**Status: `numerical`, exact arithmetic** (R036, issue #124,
+`tests/test_rigid_non_chiral.py::test_an_f_safe_vacuum_carries_exactly_two_standard_model_families`).
+
+*Sampling.* Plain LP vertices of the FI equation often contain two weights that differ by a root (in class VI,
+all 60 sampled do). A better sampler first draws a random set of weights with no root differences, then solves
+the LP on that set. It finds D-flat supports in classes V (298/300), VI (255/300) and VII (297/300).
+- With the charge test, class VI has no F-safe vacuum. Its best candidates have degree 4.
+- Class V gives the R029 pattern again and a second one, described below.
+
+*The vacuum.* Seven vevs (sectors g³, g³, g², g¹, g³, g³, g³; |vev|² ∝ 1 : 1 : 2 : 1 : 3 : 1 : 1). They cancel
+the FI term and all D-terms, and there is no source of degree ≥ 3.
+- Unbroken group: SU(6) × SU(6) × SU(2)² × U(1)³, rank 15. One SU(6) comes from SU(7); the other is what
+  survives of SU(6)_a × SU(6)_b.
+- Whole net chiral content: **2 × 15̄ + (6, 2, 2)** of the SU(6) from SU(7), neutral under the three U(1)s.
+  Per family that is 15̄ + 6 + 6, anomaly free (−2 + 1 + 1 = 0).
+
+*Reading.* Split the six indices of the SU(6) as colour (3) + lepton (1), which form the Pati–Salam SU(4),
+and weak (2). Then SU(6) ⊃ SU(4)_C × SU(2)_L × U(1). Let one extra SU(2) be SU(2)_R. With
+
+  Y = (B − L)/2 + T3_R = diag(1/6, 1/6, 1/6, 0, 0, −1/2) + T3_R,
+
+the net chiral content is exactly **2 × (Q + u^c + d^c + L + e^c)**, checked weight by weight.
+- The 15̄ carries Q, d^c, L and a Y = 0 singlet; the four 6s carry u^c, e^c, ν^c and doublet pairs.
+- The extra (3, 1) of each 15 pairs with a 3̄ of the 6s.
+- All 120 equivalent assignments work: the Weyl choices and either SU(2) as SU(2)_R.
+
+There are light directions that are SU(3) × SU(2)_L singlets with Y = 0 and are charged under the broken
+generators: four in 15-type multiplets (the weak–weak component) and two in 6-type multiplets (lepton index,
+T3_R ≠ 0). These are the analogues of the Pati–Salam breaking Higgs fields. Their D/F-flatness and whether they
+are vector-like are not checked.
+
+The families: two, again. The R030 obstruction does not apply here, because both families carry identical
+charges.
+

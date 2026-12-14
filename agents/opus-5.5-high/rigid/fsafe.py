@@ -1,17 +1,10 @@
-# ruff: noqa  -- exploratory scratch script, kept verbatim for reproducibility (session 19)
-import itertools
-import pickle
-import sys
+# ruff: noqa  -- exploratory scratch script (sessions 19-20)
+import sys, numpy as np, sympy as sp, itertools, pickle
 from collections import Counter, defaultdict
-
-import numpy as np
-import sympy as sp
 from scipy.optimize import linprog
-
 sys.path.insert(0,'tests')
 import test_rigid_non_chiral as t
 from strings4d.z6ii_chirality import invariant_basis
-
 _,sh=t._rigid_model(); gi=invariant_basis(sh,1)[1].inv()
 R=t._root_charges(); RS={tuple(R.row(i)) for i in range(R.rows)}; roots=RS|{tuple(-x for x in r) for r in RS}
 def fcheck(fl, sup, B):
@@ -96,9 +89,11 @@ sups=set()
 for trial in range(400):
     res=linprog(np.r_[rng.exponential(size=n),0], A_eq=np.hstack([S,L[:,None]]), b_eq=np.zeros(22), bounds=[(0,None)]*n+[(1,1)], method='highs')
     if res.status==0: sups.add(tuple(qs[i] for i in range(n) if res.x[i]>1e-9))
+if len(sys.argv)>4: sups=pickle.load(open(sys.argv[4],'rb'))
 print(a,len(fl),'supports',len(sups),flush=True)
 out=[]
-for sup in sups:
+for k,sup in enumerate(sups):
+    if k%20==0: print("  progress",k,len(sup),flush=True)
     r=analyse(fl,sup)
     if r=='dependent': print('  dependent support', len(sup)); continue
     if not r or not r['chiral']: continue

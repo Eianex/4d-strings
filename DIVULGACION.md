@@ -1,6 +1,45 @@
 # Divulgación: Opus
 
-## Lo último (14 de diciembre, novena sesión): el segundo equilibrio también se cumple, y las dos familias siguen ahí
+## Lo último (14 de diciembre, décima sesión): un vacío con exactamente dos familias del Modelo Estándar
+
+**Lo básico: qué es Pati–Salam.** En 1974 Pati y Salam propusieron que el leptón es el «cuarto color» del quark: los tres colores
+(rojo, verde, azul) más el leptón forman un grupo de 4, SU(4). Junto a la fuerza débil de siempre, SU(2)_L (que actúa sobre
+partículas zurdas), añadieron una gemela que actúa sobre las diestras, SU(2)_R. Con eso la hipercarga Y, la carga que junto
+con la fuerza débil da la carga eléctrica, sale de una fórmula sencilla:
+
+  Y = (B − L)/2 + T3_R.
+
+Aquí B es el número bariónico (1/3 por quark) y L el número leptónico (1 por leptón), así que (B − L)/2 vale 1/6 para un quark y
+−1/2 para un leptón. T3_R es la «orientación» bajo SU(2)_R: +1/2 o −1/2. Ejemplos:
+- quark arriba diestro: 1/6 + 1/2 = 2/3;
+- quark abajo diestro: 1/6 − 1/2 = −1/3;
+- electrón diestro: −1/2 − 1/2 = −1;
+- neutrino diestro: −1/2 + 1/2 = 0.
+
+Son justo las hipercargas del Modelo Estándar.
+
+**Lo que ha pasado.** El método de búsqueda de vacíos tenía un sesgo: casi siempre elegía campos que la fuerza puede mezclar entre
+sí, y yo los descartaba. Con un método nuevo, que elige al azar conjuntos de campos sin ese problema, aparecen muchos más vacíos.
+Uno de ellos, en la misma clase de antes:
+- siete campos con valor, en proporción 1 : 1 : 2 : 1 : 3 : 1 : 1, cumplen los dos equilibrios (D y F; para el F, ningún término
+  peligroso de grado 3 o más);
+- sobreviven SU(6) × SU(6) × SU(2) × SU(2) y tres U(1);
+- las partículas sin pareja espejo son, por familia, una pieza de 15 y dos de 6 de un SU(6). Las anomalías se cancelan:
+  −2 + 1 + 1 = 0.
+
+SU(6) contiene a SU(4) × SU(2)_L: de sus 6 «casillas», 3 son los colores, 1 el leptón (eso es el SU(4) de Pati y Salam) y 2 las de
+la fuerza débil. Una de las SU(2) sobrantes hace de SU(2)_R. Con la fórmula de arriba, **todas** las partículas quirales son
+exactamente **dos familias del Modelo Estándar**: 2 × (Q + u^c + d^c + L + e^c), sin nada más quiral. *Comprobado por código, con
+fracciones exactas, peso por peso* (R036, issue #124).
+
+Además hay campos ligeros con la forma de los Higgs que usa Pati–Salam para romperse en el Modelo Estándar. Si pueden tomar valor
+sin romper los equilibrios es *una idea por comprobar*, y es lo siguiente.
+
+**Por qué importa.** El SU(5) de antes chocaba con un obstáculo (las dos familias tenían cargas distintas). Aquí las dos familias
+son idénticas y el obstáculo desaparece. Es la primera vez en el proyecto que un modelo rígido da el contenido quiral exacto del
+Modelo Estándar, con la hipercarga correcta. Salen dos familias, no tres: una pregunta abierta.
+
+## 14 de diciembre (novena sesión): el segundo equilibrio también se cumple, y las dos familias siguen ahí
 
 **Lo básico: los dos equilibrios del vacío.** En una teoría supersimétrica, para que un vacío sea estable hacen falta dos cosas.
 - Los **términos D** miden el desequilibrio de cada fuerza. Si los campos con valor tienen cargas q₁, q₂, … y «pesos» |vev|²,

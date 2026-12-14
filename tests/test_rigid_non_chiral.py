@@ -450,6 +450,7 @@ def test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more(
     assert sum(chiral.values()) == 135
     su5 = [r for r in unbroken if comps[find(r)] == 20]
     h = gi * sum((k * k * sp.Matrix(r) for k, r in enumerate(sorted(su5), 3)), sp.zeros(22, 1))
+    tens = []
 
     def orbit(q, rts):
         o, todo = {q}, [q]
@@ -462,7 +463,7 @@ def test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more(
                     todo.append(y)
         return o
 
-    sizes, su5_reps, seen = Counter(), Counter(), set()
+    sizes, su5_reps, seen, xs = Counter(), Counter(), set(), Counter()
     for q in chiral:
         if q in seen:
             continue
@@ -473,6 +474,16 @@ def test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more(
         if d > 1:
             anomaly = sum((sp.Matrix([x]) * h)[0] ** 3 for x in o) * chiral[q]
             su5_reps[(d, len(o) // d, sp.sign(anomaly))] += chiral[q]
+            x1, x2 = ((sp.Matrix([q]) * u)[0] for u in u1)
+            xs[(d, sp.sign(anomaly), x1 / x2)] += 1
+            if d == 10:
+                tens.append(x1)
     assert sizes == {2: 8, 1: 1, 6: 4, 20: 3, 5: 2, 10: 2, 4: 1}
     s = next(sign for (d, _, sign) in su5_reps if d == 10)
     assert su5_reps == {(10, 1, s): 2, (5, 1, s): 2, (5, 4, -s): 1}  # 2x10 + 2x5 + (5bar,2,2)
+    # R030: on SU(5) matter the two U(1)s act through one combination X (fixed ratio), and the two
+    # chiral 10s have different X. So no hypercharge Y = c T24 + b X gives both Q's Y = 1/6 unless
+    # b = 0, and then the SM-singlet (1,1) of any 10 has Y = c != 0: no vev of a light field breaks
+    # SU(5) to SU(3) x SU(2) x U(1) with both families standard.
+    assert len({r for (_, _, r) in xs}) == 1
+    assert len(tens) == 2 and tens[0] != tens[1]

@@ -26,9 +26,17 @@ campo sin valor (ni ninguno hecho solo de campos con valor).
 - Clase VII: en una búsqueda preliminar, todos los vacíos quirales tienen un candidato cúbico. Clase IV: ningún vacío quiral D-plano.
   Clase VI: en curso.
 
+- **El SU(5) de R029 no llega al Modelo Estándar con más vevs** (*comprobado por código* + teoría de grupos elemental, R030,
+  issue #115).
+  - Los dos U(1) actúan sobre la materia de SU(5) como una sola carga X.
+  - Los dos 10 quirales tienen X distinta (−2 y 8, en unidades de 1/375). Para que ambos dobletes de quarks tengan Y = 1/6, la
+    hipercarga no puede llevar X: queda la de Georgi–Glashow.
+  - Entonces la única dirección de un 10 que es singlete de SU(3) × SU(2) tiene Y ≠ 0, así que su vev rompería Y.
+  - Tampoco hay ninguna familia invertida (*flipped*).
+
 **Qué falta** (*idea por comprobar*).
 - Los coeficientes de los dos bilineales, y los efectos no perturbativos.
-- Romper SU(5) hacia el Modelo Estándar. Los U(1) extra y los pares 5 + 5̄ son los ingredientes disponibles.
+- Buscar vacíos en los que SU(7) baje directamente a SU(3) × SU(2) × … (lo siguiente).
 - Comparar con los soportes de Astra del plano de R025.
 
 ## 14 de diciembre de 2026 (octava sesión) · En un modelo rígido, el término FI deja dos familias de SU(5)

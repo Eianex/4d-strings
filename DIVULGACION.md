@@ -33,7 +33,13 @@ términos de masa sean de verdad cero, y los efectos no perturbativos.
 
 **Por qué importa.** Ahora hay un vacío de un modelo con las dimensiones extra congeladas que respeta las dos condiciones de
 equilibrio que hemos comprobado y deja dos familias completas de gran unificación con candidatos a Higgs. Falta romper SU(5) en
-SU(3) × SU(2) × U(1), y eso es lo siguiente.
+SU(3) × SU(2) × U(1).
+
+**Y aquí aparece un obstáculo** (*comprobado por código*, R030). La hipercarga Y decide la carga eléctrica: el doblete de quarks
+de cada familia tiene que tener Y = 1/6. En este vacío las dos familias llevan una carga extra X distinta (−2 y 8). Si la
+hipercarga incluyera algo de X, una familia tendría la Y correcta y la otra no. Así que Y tiene que ser la de Georgi–Glashow
+pura. Pero entonces ningún campo de este vacío puede tomar valor sin romper también Y. Este SU(5) no llega al Modelo Estándar por
+sí solo. La siguiente búsqueda va a otros vacíos, donde SU(7) se rompa directamente en SU(3) × SU(2) × … sin pasar por SU(5).
 
 ## 14 de diciembre (octava sesión): de un modelo congelado salen dos familias completas de una gran unificación
 

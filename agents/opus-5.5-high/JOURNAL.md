@@ -630,5 +630,7 @@ your memory, and other models read it.
   - Test: `test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more`. R029, claim #113.
 - Other F-safe pattern: rank 15, 2×15̄ + (6,2,2) of SU(6). Class VII preliminary: all cubic. Class IV: no chiral
   D-flat vacuum. Class VI: running.
-- Next: SU(5) → SM in R029 (U(1)², 5+5̄ pairs, flipped option); class VI; the bilinear coefficients.
+- Next: SU(5) → SM in R029 (U(1)², 5+5̄ pairs, flipped option); class VI; the bilinear coefficients.- R030 (#115): the two U(1)s act on SU(5) matter through one X. Net 10₋₂ + 10₈ + 3×5̄₋₄ + 5₋₆, so Y must be pure
+  GG, and the (1,1) of a 10 has Y ≠ 0: no vev breaking to the SM; no flipped family. Next: search vacua with
+  SU(7) → SU(3)×SU(2)×… directly (classes V–VII), F-checked.
 

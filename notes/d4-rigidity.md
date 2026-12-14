@@ -305,3 +305,19 @@ vanish at tree level. By the non-renormalization of the superpotential they stay
 
 *Class VII* (444 fields), preliminary search: every chiral D-flat support found has a cubic candidate. *Class IV*: no chiral
 D-flat support found. Class VI is being searched.
+
+### 7.2 The SU(5) of R029 does not reach the Standard Model by vevs
+
+**Status: `numerical`** (R030, issue #115, extra assertions in the R029 test), plus elementary group theory.
+
+On all SU(5)-charged states the two unbroken U(1)s act through one combination X. In units of 1/375, the net
+SU(5) chiral content is 10₋₂ + 10₈ + 3 × 5̄₋₄ + 5₋₆, and its SU(5)²X anomaly is (3/2)·6 − (1/2)·12 − (1/2)·6 = 0.
+- A hypercharge Y = c T₂₄ + b X gives the quark doublets of the two 10s the values c/6 − 2b and c/6 + 8b.
+  Both are 1/6 only if b = 0 (Georgi–Glashow).
+- A vev that keeps SU(3) × SU(2) must sit in an SU(3) × SU(2) singlet. The only one in 5, 5̄, 10 and 10̄ is
+  the (1,1) of a 10 or 10̄, and with b = 0 it has Y = ±c ≠ 0.
+- No family is flipped: a flipped 10ₓ needs a 5̄₋₃ₓ, and the only 5̄s have X = −4.
+
+So reaching the Standard Model from R029 needs something else: a Wilson line, which costs rigidity, or a
+vacuum where SU(7) breaks straight to SU(3) × SU(2) × … . The next search looks for the second.
+

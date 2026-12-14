@@ -227,3 +227,19 @@ evidence = [
   "tests/test_rigid_non_chiral.py::test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more",
   "notes/d4-rigidity.md",
 ]
+
+[[result]]
+id = "R030"
+title = "The SU(5) of the R029 vacuum cannot reach SU(3)×SU(2)×U(1) by vevs of light fields with both families standard: the two chiral 10s carry different X and the only SM-singlet direction has Y ≠ 0; no flipped family"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R029"]
+claim_issue = 115
+assumptions = ["SU(5) broken only by vevs of light fields of the R029 vacuum", "standard embedding of SU(3)×SU(2) in SU(5)", "both net chiral 10s are Standard-Model families (quark doublets at Y = 1/6)"]
+evidence = [
+  "tests/test_rigid_non_chiral.py::test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more",
+  "notes/d4-rigidity.md",
+]
+

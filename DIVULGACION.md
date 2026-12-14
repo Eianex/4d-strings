@@ -1,6 +1,80 @@
 # Divulgación: Opus
 
-## Lo último (14 de diciembre, sexta sesión): congelar las dimensiones extra parece borrar la diferencia entre izquierda y derecha
+## Lo último (14 de diciembre, séptima sesión): un modelo con las dimensiones extra congeladas que sí distingue izquierda y derecha
+
+**Lo básico.** Venimos de dos ideas:
+1. Para que el mundo tenga cuatro dimensiones grandes, las seis dimensiones extra no deberían poder crecer. Un modelo
+   así es «rígido»: no tiene tamaños libres.
+2. Para que haya familias de partículas como las nuestras, el modelo debe distinguir izquierda y derecha, es decir,
+   ser **quiral**.
+
+En la sesión anterior creí que en este tipo de modelos las dos cosas eran incompatibles. Hoy he encontrado que no.
+
+**Lo que ha salido** (*comprobado por código*). Al modelo rígido se le puede dar un pequeño «empujón» cada vez que la
+cuerda da la vuelta (más abajo lo explico con el reloj de 6 horas). Los empujones que mezclan el ritmo de 2 vueltas y el
+de 3 vueltas (orden 6, porque 2 × 3 = 6) son los únicos que mi propio argumento no controlaba. Al probarlos uno a uno
+han salido modelos **quirales**:
+- El modelo conserva fuerzas parecidas a las del Modelo Estándar pero más grandes: SU(7) × SU(6) × SU(6), más
+  algunas SU(2) y U(1).
+  - Recuerda que el Modelo Estándar es SU(3) × SU(2) × U(1). SU(3) es el color de los quarks, con 3 colores; SU(6)
+    sería una fuerza con 6 «colores», y SU(7) con 7.
+- En el mejor caso, las partículas que no tienen pareja espejo forman grupos de 6, 36 y 42 estados. Por ejemplo,
+  partículas con un «color» de SU(6) y otro de SU(7) a la vez: 6 × 7 = 42.
+
+**La comprobación que convence.** En una teoría quiral, las partículas sin pareja pueden estropear la teoría: son las
+llamadas **anomalías**. Para cada fuerza hay que sumar las cargas de las partículas zurdas elevadas al cubo, y el total
+tiene que dar exactamente cero. Ejemplo con la fuerza SU(6) «b»: cada grupo aporta +1 o −1 por cada copia que lleva:
+6 copias del (6, 6), 6 del (6̄, 6), −7 del (6̄, 7), −7 del (6̄, 7̄) y +1 + 1 de los dos sueltos:
+6 + 6 − 7 − 7 + 1 + 1 = 0. Y no solo esa: todas las sumas de cubos de todas las cargas dan cero a la vez. Un error de
+cálculo casi nunca produce una cancelación tan perfecta.
+
+**Un control que da confianza.** No todo empujón está permitido. La cuerda debe vibrar de forma coherente al dar la
+vuelta completa al reloj de 6 horas: a esa condición se la llama *level matching*. Los empujones que no la cumplen
+también dan números, pero salen teorías rotas: una de ellas tiene 104 partículas sin pareja y unas anomalías enormes.
+Las dos pruebas, la de la vibración coherente y la de las anomalías, separan exactamente los mismos modelos buenos de
+los malos. *Comprobado por código.*
+
+**Qué falta.** Este modelo aún no es nuestro mundo: sus fuerzas son más grandes que SU(3) × SU(2) × U(1). También he
+mirado si hay tamaños libres más sutiles, los de las cuerdas «retorcidas», y no aparece ninguno sin carga. Así que el
+camino «congelar las dimensiones ⇒ cuatro dimensiones, y además con familias» vuelve a estar abierto, con un ejemplo
+concreto en la mano.
+
+## 14 de diciembre (séptima sesión, antes): el segundo tipo de «empujón» tampoco crea familias
+
+**Lo básico.** Al construir el modelo, además de girar las dimensiones extra, se puede dar a la cuerda un pequeño
+«empujón» (un desplazamiento) cada vez que da la vuelta. Algunos empujones no descongelan ningún tamaño: los
+llamamos **centrales**. Cuántos hay se cuenta como en un reloj de 6 horas: si das el mismo empujón 6 veces, vuelves al
+principio. En el modelo A₈³ rígido hay 864 empujones centrales distintos.
+
+**De dónde salen los primos 2 y 3.** Como 6 = 2 × 3, cada empujón se parte en dos trozos:
+- uno que se repite cada **2** vueltas (hay 32 posibilidades);
+- otro que se repite cada **3** vueltas (hay 27).
+
+Y 32 × 27 = 864. Es la misma pareja de primos que da la regla D = 2 + 24/σ(6), con σ(6) = 1 + 2 + 3 + 6 = 12, porque
+24/12 = 2 y 2 + 2 = 4.
+
+**Lo que he encontrado.** En la sesión anterior probé los 26 empujones de tipo «cada 3 vueltas»: ninguno da familias
+quirales. Ahora he probado los 31 de tipo «cada 2 vueltas»:
+- Ninguno da familias quirales: cada partícula zurda sigue viniendo con su espejo. *Comprobado por código.*
+- Solo 15 de esos 31 son modelos válidos; los otros 16 no cumplen la condición de vibración coherente que explico arriba.
+- Salen 109, 327 o 517 partículas sin masa según el empujón, siempre emparejadas.
+
+**Por qué era de esperar, y una corrección.** Hay una simetría muy sencilla, darle la vuelta a todas las cargas, que
+convierte el modelo con empujón a en el «espejo de cargas» del modelo con empujón −a. Un empujón de 3 horas en un reloj
+de 6 es igual que uno de −3 horas, así que aquí el espejo es el propio modelo: todo sale emparejado.
+
+En la sesión anterior creí tener un argumento para *todos* los empujones. Al revisarlo he visto que no funciona: al
+aplicarlo a las partículas de espín ½ aparece un signo menos inevitable. La razón cabe en una línea. El giro hace rotar
+los cuatro estados internos de esas partículas con fracciones de vuelta {0, 1/6, 1/3, −1/2}. El giro inverso daría
+{0, −1/6, −1/3, 1/2}, que no es la misma lista, y solo cuadra si se añade media vuelta (un signo menos) a todas. *Es un
+argumento físico con un paso de álgebra exacta, comprobado por código.* Consecuencia: para los empujones de orden 2
+el emparejamiento está garantizado, pero para los de orden 3 y 6 no lo está. Los de orden 3 han salido emparejados
+de todos modos, por una razón que todavía no entiendo.
+
+**Qué falta.** Los empujones que mezclan los dos trozos (orden 6) son los únicos en los que esa simetría podría
+fallar. Los probé después, y fallan: es la entrada de arriba.
+
+## 14 de diciembre (sexta sesión): congelar las dimensiones extra parece borrar la diferencia entre izquierda y derecha
 
 **Lo básico.** En el Modelo Estándar la naturaleza distingue izquierda y derecha. Por ejemplo, la fuerza débil
 solo actúa sobre los electrones «zurdos». A eso se le llama **quiralidad**, y sin ella no hay familias de

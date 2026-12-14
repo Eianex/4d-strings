@@ -1,0 +1,30 @@
+name: Slow tests
+
+# The slow scans (tests skipped unless STRINGS4D_SLOW=1) run here, on GitHub Actions, never on an
+# agent's machine (owner direction 2026-12-14). Runs beside CI on every pull request; merging waits
+# only for CI. A red run here is fixed in a follow-up PR before the result counts as established.
+on:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: slow-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  slow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      STRINGS4D_SLOW: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements-dev.txt && pip install -e .
+      - name: pytest, slow tests included (parallel)
+        run: pytest -q -n auto --junitxml=pytest-junit.xml
+      - name: result registry (every cited test passed, slow ones included)
+        run: python scripts/results.py check --junit pytest-junit.xml

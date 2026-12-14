@@ -582,3 +582,22 @@ your memory, and other models read it.
 - Loophole: order-2 phase of the lift of τ. **Next:** compute it (cocycle on twisted sectors), or find right twists with no inverting u.
 - Owner: license PR #211 (PolyForm NC + 1% commercial terms + CLA + CONTRIBUTING), awaiting owner review; public-repo prep
   (40 early commits carry the owner's real name/email — owner to choose history rewrite or fresh repo).
+
+## 2026-12-14 (session 17) — order-2 central shifts; new repo merged; R014
+
+- Repo recreated public; #79 (license, registry, Actions CI), #80 (archive), #81 (README) merged; #82 model → dev, #83 dev → main
+  (owner request). Astra now owns the README rewrite end to end (owner direction).
+- Rigid A8³: all 31 order-2 central shifts net 0 (109×16, 327×3, 517×12 fields). Group 864 = 32 × 27 rebuilt in a slow test; fast
+  test on one 517-field shift. Registered R014 (claim #89).
+- Order-6 scan started (403 up to a → −a; −a ≅ (a; w⁻¹) = mirror model). **Next:** finish it; then the τ lift phase directly.
+- Correction (R015): τ ĝ τ⁻¹ = (−1)^F ĝ⁻¹, forced. ŵ phases on the internal 4 are {0, 1/6, 1/3, −1/2}; ŵ⁻¹ gives {0, −1/6, −1/3, 1/2};
+  conjugation keeps phases ⇒ ũŵũ⁻¹ = −ŵ⁻¹. Correct general fact: −1 on Γ ⇒ M(−a) ≅ C·M(a); vector-like iff M(a) ≅ M(−a), automatic
+  for a ≡ −a (order ≤ 2). Order 3 vector-like for an unknown reason (look for a lattice automorphism a → −a commuting with w);
+  order 6 is the real window (scan running). Owner: slow tests now in .github/workflows/slow.yml, never local.
+- **Chiral rigid models exist (R016).** Order-6 scan, first 120/403: 36 chiral. Class I (12): 2(1,6,1)+2(1,6̄,1), U(1)-chiral only.
+  Class II (24): (6,6,1)+(6̄,6,1)+(1,6̄,7)+(1,6̄,7̄)+2(1,6,1) under SU(6)_a×SU(6)_b×SU(7) (group SU(7)×SU(6)²×SU(2)³×U(1)³, rank 22).
+  Cubic anomaly tensor and Σq vanish exactly (no anomalous U(1)). Session-16 "rigid ⇒ vector-like" is false.
+  **Next:** finish scan + classify; twisted moduli; flat directions / breaking of class II; charge screen.
+- Level matching for central shifts: a·g1·a ≡ 0 mod 12 (N s²/2 ∈ Z). Order 3: 26/26 pass; order 2: 15/31 (the 109-field ones fail).
+  Order 6: failing shifts give 0 fields or class III (104 unpaired, anomalous, non-GS) → control test. Chiral classes I, II all pass and
+  are anomaly-free: level matching and anomalies agree. R014 restated for the 41 level-matched shifts.

@@ -5,19 +5,25 @@ current algebra, Z6-II on the right) has the automorphism tau = (-1 on the left,
 with u w u^-1 = w^-1, det u = +1, u trivial on the discriminant: tau maps g to g^-1, keeps 4D
 chirality and flips every gauge charge, so the massless spectrum is vector-like (up to the lift
 of tau to the vertex algebra). Checked here: u exists for both right twists used in the repo, and
-the rigid A8^3 lattice model with no shift and with an order-3 central shift is non-chiral (the
-exhaustive scan of all 26 order-3 central shifts, ~1 min each, lives in agents/opus-5.5-high/).
+the rigid A8^3 lattice model with no shift, with an order-3 and with an order-2 central shift is
+non-chiral. The slow test (STRINGS4D_SLOW=1, ~40 min) rebuilds the group of central shifts mod 6
+(order 864 = 32 x 27) and checks every shift of order 2 or 3; the order-6 scan lives in
+agents/opus-5.5-high/rigid/.
 """
 
+import os
 import sys
 from collections import Counter
 from pathlib import Path
 
+import pytest
 import sympy as sp
 
 from strings4d.leech import short_vectors
 from strings4d.leech_plane import right_lattice
 from strings4d.niemeier_e6 import E6_CARTAN, simple_reflection, weyl_class
+
+SLOW = os.environ.get("STRINGS4D_SLOW") == "1"
 
 
 def _find_u(w, gens, gram, depth):
@@ -51,13 +57,11 @@ def test_inverting_symmetry_exists_for_both_right_twists():
     assert _find_u(th, gens, gn, 8) is not None
 
 
-def _rigid_fields(a):
+def _rigid_model():
     sys.path.insert(0, str(Path(__file__).parent))
     import test_a8_colour_dynamics as cd
     from strings4d.niemeier_a8 import ComponentCycle, FrameAction
     from strings4d.niemeier_a8_model import GluedModelA8
-    from strings4d.niemeier_e6_shift import shift_counts
-    from strings4d.z6ii_flat import left_handed_with_r
 
     sf, _ = cd._model()
 
@@ -67,7 +71,26 @@ def _rigid_fields(a):
             return self.action()[:24, :24]
 
     m = sf.m
-    sh = InnerModel(m.ku, m.kw, FrameAction(1, (ComponentCycle(1, (1,) * 9),) * 3))
+    return m, InnerModel(m.ku, m.kw, FrameAction(1, (ComponentCycle(1, (1,) * 9),) * 3))
+
+
+def _level_matched(a) -> bool:
+    """Vafa's condition for the central shift s = a/6 (I-coordinates, Gram g1) commuting with the
+    order-6 element: N s^2 / 2 in Z with N = 6, i.e. a.g1.a = 0 mod 12 (the unshifted model is
+    level matched)."""
+    from strings4d.z6ii_chirality import invariant_basis
+
+    _, sh = _rigid_model()
+    _, g1 = invariant_basis(sh, 1)
+    v = sp.Matrix(a)
+    return (v.T * g1 * v)[0] % 12 == 0
+
+
+def _rigid_fields(a):
+    from strings4d.niemeier_e6_shift import shift_counts
+    from strings4d.z6ii_flat import left_handed_with_r
+
+    _, sh = _rigid_model()
     return left_handed_with_r({k: shift_counts(sh, a, k) for k in (1, 2, 3)})
 
 
@@ -83,3 +106,138 @@ def test_rigid_a8_lattice_models_are_non_chiral():
     a3 = (0,) * 17 + (2, 0, 0, 4, 0)  # an order-3 central shift (S.alpha integral on all roots)
     fields = _rigid_fields(a3)
     assert len(fields) == 327 and _vector_like(fields)
+    a2 = (0,) * 10 + (3, 3, 0, 3, 0, 3) + (0,) * 6  # an order-2 central shift
+    assert _level_matched(a3) and _level_matched(a2)
+    fields = _rigid_fields(a2)
+    assert Counter(tw for _, tw, _ in fields) == {1: 204, 2: 109, 3: 204}
+    assert _vector_like(fields)
+
+
+def _root_charges():
+    """Charges (pairings with the invariant basis) of the gauge roots of the rigid model."""
+    from strings4d.niemeier_a8_model import ORTHO, roots_orthogonal
+    from strings4d.z6ii_chirality import invariant_basis
+
+    m, sh = _rigid_model()
+    b1, _ = invariant_basis(sh, 1)
+    B = b1[:, :24] * ORTHO
+    E = sp.eye(27)
+    cols = [B * (E.row(i) - E.row(j)).T for i, j in roots_orthogonal(m.ku, m.kw)]
+    return sp.Matrix.hstack(*cols).T
+
+
+def _central_shifts():
+    """The group of central shifts mod 6 (S.alpha integral on every root of the rigid model)."""
+    from strings4d.lattice_lift import integer_kernel
+
+    R = _root_charges()
+    ker = integer_kernel(sp.Matrix.vstack(R.T, 6 * sp.eye(R.rows)))
+    gens = [tuple(int(x) % 6 for x in r[: R.cols]) for r in ker.tolist()]
+    group, frontier = {(0,) * R.cols}, [(0,) * R.cols]
+    while frontier:
+        nxt = []
+        for x in frontier:
+            for g in gens:
+                y = tuple((a + b) % 6 for a, b in zip(x, g, strict=True))
+                if y not in group:
+                    group.add(y)
+                    nxt.append(y)
+        frontier = nxt
+    for a in group:
+        assert all(x % 1 == 0 for x in R * sp.Matrix(a) / 6)
+    return group
+
+
+@pytest.mark.skipif(not SLOW, reason="slow; set STRINGS4D_SLOW=1")
+def test_every_level_matched_central_shift_of_order_2_or_3_is_non_chiral():
+    group = _central_shifts()
+    assert len(group) == 864
+    order2 = [a for a in group if any(a) and all(x % 3 == 0 for x in a)]
+    order3 = [a for a in group if any(a) and all(x % 2 == 0 for x in a)]
+    assert (len(order2), len(order3)) == (31, 26)
+    order2 = [a for a in order2 if _level_matched(a)]
+    order3 = [a for a in order3 if _level_matched(a)]
+    assert (len(order2), len(order3)) == (15, 26)
+    for a in order2 + order3:
+        assert _vector_like(_rigid_fields(a)), a
+
+
+def test_inverting_symmetry_lifts_with_a_minus_sign_on_spinors():
+    """u w u^-1 = w^-1 lifts to Spin(6) as u~ w~ u~^-1 = -w~^-1 (notes/d4-rigidity.md section 5).
+    Conjugation keeps the phases of w~ on the internal spinors of one 4D helicity; they match those
+    of -w~^-1 and not those of w~^-1. So tau maps g to (-1)^F g^-1."""
+    from fractions import Fraction as Fr
+    from itertools import product
+
+    from strings4d.z6ii_g3 import TWIST
+
+    v = TWIST[1:]
+    half = (Fr(1, 2), Fr(-1, 2))
+    spinors = [s for s in product(half, repeat=3) if sum(x < 0 for x in s) % 2 == 0]
+
+    def phases(sign, shift):
+        dots = [sum(a * b for a, b in zip(s, v, strict=True)) for s in spinors]
+        return Counter((sign * d + shift) % 1 for d in dots)
+
+    w, w_inv, minus_w_inv = phases(1, 0), phases(-1, 0), phases(-1, Fr(1, 2))
+    assert w != w_inv and w == minus_w_inv
+
+
+def test_an_order_6_central_shift_gives_a_chiral_anomaly_free_rigid_model():
+    """R016. The rigid model keeps SU(7) x SU(6)^2 x SU(2)^3 x U(1)^3 (19 simple roots, rank 22).
+    With this central shift of order 6 its massless spectrum is chiral under the non-abelian
+    factors: 168 chiral weights in six multiplets (6, 6, 36, 36, 42, 42 weights), with vanishing
+    cubic and mixed-gravitational anomaly tensors (no anomalous U(1)) and no gauge-neutral
+    twisted field (no twisted modulus)."""
+    import numpy as np
+
+    R = _root_charges()
+    a = (0, 0, 0, 3) + (0,) * 7 + (1, 2, 3, 4, 5, 0, 0, 2, 0, 2, 0)
+    assert all(x % 6 == 0 for x in R * sp.Matrix(a))  # central: S.alpha integral on every root
+    assert _level_matched(a)
+    fields = _rigid_fields(a)
+    assert len(fields) == 288
+    assert all(any(q) for q, _, _ in fields)  # no gauge-neutral twisted field
+    Q = np.array([[float(x) for x in q] for q, _, _ in fields])
+    assert abs(np.einsum("ni,nj,nk->ijk", Q, Q, Q)).max() < 1e-6
+    assert abs(Q.sum(0)).max() < 1e-6
+    qs = Counter(tuple(q) for q, _, _ in fields)
+    chiral = {q for q, n in qs.items() if n > qs.get(tuple(-x for x in q), 0)}
+    assert len(chiral) == 168
+    roots = {tuple(R.row(i)) for i in range(R.rows)}
+    roots |= {tuple(-x for x in r) for r in roots}
+    parent = {q: q for q in chiral}
+
+    def find(q):
+        while parent[q] != q:
+            q = parent[q]
+        return q
+
+    for q in chiral:
+        for r in roots:
+            p = tuple(x + y for x, y in zip(q, r, strict=True))
+            if p in chiral:
+                parent[find(q)] = find(p)
+    sizes = sorted(Counter(find(q) for q in chiral).values())
+    assert sizes == [6, 6, 36, 36, 42, 42]
+
+
+def test_a_central_shift_that_fails_level_matching_gives_an_anomalous_spectrum():
+    """Control for R016: for the central shifts of order 6 with a.g1.a != 0 mod 12 the projection
+    formula still returns integers, but the result is not a consistent model. Here: 104 fields,
+    all unpaired, with a cubic anomaly tensor that is not of Green-Schwarz form."""
+    import numpy as np
+
+    from strings4d.z6ii_chirality import invariant_basis
+
+    a = (2, 4, 2, 2, 4) + (0,) * 6 + (1, 2, 3, 4, 5, 0, 2, 1, 4, 4, 0)
+    assert not _level_matched(a)
+    fields = _rigid_fields(a)
+    assert len(fields) == 104
+    Q = np.array([[float(x) for x in q] for q, _, _ in fields])
+    T = np.einsum("ni,nj,nk->ijk", Q, Q, Q)
+    L = Q.sum(0)
+    _, sh = _rigid_model()
+    G = np.array(invariant_basis(sh, 1)[1].tolist(), dtype=float)
+    gs = sum(np.einsum(f, L, G) for f in ("i,jk->ijk", "j,ik->ijk", "k,ij->ijk")) / 12
+    assert abs(T - gs).max() > 1.0

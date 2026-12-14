@@ -1,6 +1,7 @@
 -r requirements.txt
 
 pytest>=8.0
+pytest-xdist>=3.6
 hypothesis>=6.100
 ruff>=0.6
 jupyterlab>=4.2

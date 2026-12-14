@@ -194,3 +194,27 @@ depends_on = ["R019"]
 claim_issue = 98
 assumptions = ["FIRST, fixed 19-field support, nonnegative elementary powers, no baryons, charge constraints only"]
 evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-weak-cost.md"]
+
+[[result]]
+id = "R021"
+title = "A8³ isolated third-charge pair first passes the elementary sphere momentum filter at degree 27"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R020"]
+claim_issue = 100
+assumptions = ["FIRST on the 19-field support, nonnegative elementary powers only, sphere H selection and the allowed-root overestimate in the phase frame; no amplitude inferred"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-isolated.md"]
+
+[[result]]
+id = "R022"
+title = "A8³ nine elementary source candidates share two factors and neither admits a single neutral replacement preserving positive balance"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R019"]
+claim_issue = 101
+assumptions = ["FIRST, reduced support, other eighteen fields fixed, replacements neutral under both weak factors and visible charges, strictly positive homogeneous Cartan increments"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-isolated.md"]

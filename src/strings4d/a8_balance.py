@@ -65,7 +65,7 @@ def _right_allowed(term, changes):
     return need in right_sums(tuple(int(h)-1 for h in changes))
 
 
-def source_counts(momenta, fields, selected, colour_pair, max_degree=9):
+def source_counts(momenta, fields, selected, colour_pair, max_degree=9, *, witnesses=None):
     """Count (unordered insertions, differentiated field) after successive filters."""
     # Encode exact integer rows in a radix larger than any possible digit
     # difference. A zero sum of codes then forces each digit sum to vanish.
@@ -104,4 +104,6 @@ def source_counts(momenta, fields, selected, colour_pair, max_degree=9):
             counts[degree, "H"] += 1
             if _right_allowed(term, changes):
                 counts[degree, "right"] += 1
+                if witnesses is not None:
+                    witnesses.append((ins, target))
     return counts

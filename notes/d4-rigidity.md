@@ -174,6 +174,34 @@ contains a 35-like SU(7) representation and its cubic anomaly tensor is far from
 level matching (I and II) is anomaly-free, and every chiral class that fails it is anomalous. Two independent
 checks, level matching and anomaly cancellation, agree on which models are consistent.
 
+*Full massless twisted spectrum of class II* (a = (0,0,0,3,0,0,0,0,0,0,0,1,2,3,4,5,0,0,2,0,2,0), 288 fields).
+The table uses (SU(2)_a; SU(6)_a, SU(6)_b, SU(7)), with t the twist label of `left_handed_with_twist` and Q
+the charge under the U(1)³ (projection orthogonal to the roots). Q is given up to normalisation: pairs with
+opposite Q are marked ±.
+
+| field | t | Q | |
+|-------|---|---|---|
+| (1; 6, 6, 1) | 1 | +Q₁ | chiral |
+| (1; 6̄, 6, 1) | 3 | −Q₁ | chiral |
+| (1; 1, 6, 1) | 1 | +Q₂ | chiral |
+| (1; 1, 6, 1) | 3 | −Q₂ | chiral |
+| (1; 1, 6̄, 7) | 1 | +Q₃ | chiral |
+| (1; 1, 6̄, 7̄) | 1 | −Q₃ | chiral |
+| (2; 20, 1, 1), (2; 1, 20, 1) | 3 | 0 | real |
+| (2; 1, 1, 7) + (2; 1, 1, 7̄) | 3 | ±Q₄ | vector-like |
+| (1; 6, 1, 1) + (1; 6̄, 1, 1) | 3 | ±Q₅ | vector-like |
+
+The spectrum is invariant under "conjugate SU(6)_a, SU(7) and all U(1) charges, but not SU(6)_b". The whole
+chirality sits in the complex structure of SU(6)_b, but restricted to SU(6)_b alone the content is vector-like
+(14 × 6 and 14 × 6̄). So chirality needs both factors of a bifundamental. SU(2)_b and SU(2)_c have no charged
+matter: they are a hidden pure super-Yang–Mills sector, which can condense.
+
+*Idea to check (`conjecture`).* A vev of the (6̄, 6, 1) along the identity would break SU(6)_a × SU(6)_b to the
+diagonal SU(6)_D. The (6, 6) then splits into 21 + 15 and the (6̄, 6) into 35 + 1, so the chiral content becomes
+21 + 15 + 2 × 6 + (6̄, 7) + (6̄, 7̄). Anomaly check: A(21) + A(15) + 2 − 7 − 7 = 10 + 2 + 2 − 14 = 0. Under
+SU(5) ⊂ SU(6) the 15 contains one 10, the first piece of a Standard-Model family. D- and F-flatness of that
+direction and its U(1) charges are not checked.
+
 **What this means.** The session-16 heuristic "rigid Z6‑II models are vector-like" is false. The rigid
 D = 4 line is open again: there are models with no free radius and a chiral, anomaly-free spectrum.
 

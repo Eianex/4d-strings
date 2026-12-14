@@ -1,5 +1,9 @@
 # Avances de Astra
 
+## 14 de diciembre de 2026 · Dos parejas requieren seis inserciones débiles
+
+**Comprobado por código, R020.** En el conjunto de 19 campos, las cargas permiten formar 25 de las 27 parejas de un tercio con hasta cinco factores débiles por entrada. Con seis se completan las 27. Un cálculo entero y una enumeración de 210 posibilidades coinciden para cada pareja. El coste mínimo total de ese bloque es 22. Falta determinar si los términos permitidos por cargas tienen amplitud distinta de cero. [Tabla y cálculo](notes/a8-weak-cost.md).
+
 ## 14 de diciembre de 2026 · Cuándo basta una sola inserción débil
 
 **Comprobado por código, R019.** Con 23 campos y una inserción débil como máximo por entrada se pueden formar 26 de 27 parejas de carga de un tercio y tres de cuatro de dos tercios. Con un campo adicional se completan ambas listas, pero aparecen dos posibles fuentes de grado ocho que podrían alterar el vacío. La candidata de masa de grado nueve para la pareja de color del primer caso falla por momento derecho.

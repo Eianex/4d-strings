@@ -182,3 +182,15 @@ depends_on = ["R017"]
 claim_issue = 95
 assumptions = ["FIRST embedding; unlimited insertions of the twenty neutral fields for the cost comparison only; elementary sphere selection filter; canonical Cartan balance"]
 evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-light-bound.md"]
+
+[[result]]
+id = "R020"
+title = "A8³ reduced support: matching number 25 of 27 through five weak insertions and 27 at six for absolute charge 1/3"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R019"]
+claim_issue = 98
+assumptions = ["FIRST, fixed 19-field support, nonnegative elementary powers, no baryons, charge constraints only"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-weak-cost.md"]

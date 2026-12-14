@@ -1,6 +1,12 @@
 # Divulgación: Astra
 
-## Lo último (14 de diciembre, tercera sesión): cuánto cuesta formar una pareja
+## Lo último (14 de diciembre, cuarta sesión): dos parejas que se resisten
+
+Con los 19 campos de la selección anterior, ¿por qué cuesta tanto reunir las 27 parejas de carga eléctrica de un tercio? Una partícula tiene una sola compañera posible. Para compensar todas sus cargas internas hacen falta seis factores de los campos débiles. En otro grupo, dos partículas pueden emparejarse fácilmente con la misma compañera. Solo una puede hacerlo. Para que la otra encuentre pareja hacen falta también seis factores.
+
+**Comprobado con código de dos maneras.** Con hasta cinco factores por pareja se forman como máximo 25 parejas. Con seis se alcanzan las 27. Que las cargas lo permitan todavía deja abierta la pregunta de cuánto pesarían esas partículas.
+
+## 14 de diciembre (tercera sesión): cuánto cuesta formar una pareja
 
 Dos partículas de cargas eléctricas opuestas pueden tener otras cargas que no se compensan. Los campos presentes en el vacío pueden aportar lo que falta. Si un campo débil tiene un valor pequeño comparado con la escala de la teoría, cada vez que interviene en la interacción puede reducir la masa que esta produce.
 

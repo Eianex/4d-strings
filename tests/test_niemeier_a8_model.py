@@ -766,6 +766,7 @@ def _check_reduced(p, fields, enlarged, charged, colour_pair):
     selected = [i for k, i in enumerate(enlarged) if k not in OMIT]
     u = p[selected, :]
     assert u.rank() == 15 and all(row in u.tolist() for row in singlet_momenta().tolist())
+    _check_reduced_costs(p, u)
     assert min(REDUCED_BALANCE) > 0 and not any(sp.Matrix([REDUCED_BALANCE])*u)
     assert pairing_deficit(p[charged, :], u) == (0, 0)
     counts = source_counts(p, fields, selected, colour_pair)
@@ -798,3 +799,82 @@ def _check_weak_costs(p, labels, hidden, selected, extra, fourth):
             assert len(pairs) == n
             assert sum(graph[i][j]["weight"] for i, j in pairs) == first+second+int(
                 q == 6 and additional is None)
+
+
+def _check_reduced_costs(p, support):
+    import networkx as nx
+
+    from strings4d.a8_family import family_currents
+    from strings4d.a8_light import reduced_costs
+
+    labels = (p*family_currents(0).T).tolist()
+    blocks = reduced_costs(p, labels, support)
+    expected = {
+        1: ([32]*7, 0),
+        2: ([21, 23, 25, 25, 25, 25, 27], 22),
+        3: ([4]*7, 0),
+        4: ([0, 2, 4, 4, 4, 4, 4], 6),
+        6: ([2, 3, 3, 3, 3, 3, 3], 1),
+    }
+    assert blocks.keys() == expected.keys()
+    for q, (ranks, total) in expected.items():
+        edges = blocks[q]
+        graph = nx.Graph()
+        for limit, rank in enumerate(ranks):
+            graph.add_weighted_edges_from((i, j, w) for (i, j), w in edges.items() if w == limit)
+            assert len(nx.max_weight_matching(graph, maxcardinality=True)) == rank
+        graph.add_weighted_edges_from((i, j, w) for (i, j), w in edges.items())
+        pairs = nx.min_weight_matching(graph)
+        assert len(pairs) == ranks[-1]
+        assert sum(graph[i][j]["weight"] for i, j in pairs) == total
+    assert blocks[2] == _enumerate_thirds(p, labels, support)
+    thirds = nx.Graph()
+    thirds.add_weighted_edges_from((i, j, w) for (i, j), w in blocks[2].items())
+    obstacles = []
+    for component in nx.connected_components(thirds):
+        sub = thirds.subgraph(component)
+        costs = sorted(w for _, _, w in sub.edges(data="weight"))
+        if 6 in costs:
+            obstacles.append(costs)
+    assert sorted(obstacles) == [[0]*5+[6]*4, [6]]
+
+
+def _enumerate_thirds(p, labels, support):
+    """Independent enumeration through six, solving only for the 15 neutral fields."""
+    from itertools import combinations_with_replacement
+
+    neutral = support[:15, :]
+    basis = neutral[:13, :]
+    dual = basis.T*(basis*basis.T).inv()
+    kernel = neutral.T.nullspace()
+    assert all(v[4] == 0 for v in kernel)
+    positive = kernel[0]+3*kernel[1]
+    assert all(positive[i] > 0 for i in range(15) if i != 4)
+    assert all(v.is_integer for vector in kernel for v in vector)
+    assert neutral.T.rref()[1] == tuple(range(13))
+
+    # Group all weak sums by their residual outside the neutral span.
+    # Within each coset, slot 4 is the only sign constraint.
+    def key(row, coeff):
+        return tuple(row-coeff*basis), tuple(c % 1 for c in coeff)
+
+    sums = {}
+    for degree in range(7):
+        for ins in combinations_with_replacement(range(15, 19), degree):
+            row = sum((support.row(k) for k in ins), sp.zeros(1, p.cols))
+            coeff = row*dual
+            sums.setdefault(key(row, coeff), []).append((degree, coeff[4]))
+    edges = {}
+    positive_rows, negative_rows = [
+        [i for i, (a, b, w, y) in enumerate(labels) if not a and not b and 3*w+y == q]
+        for q in (2, -2)
+    ]
+    for i in positive_rows:
+        for j in negative_rows:
+            row = -p.row(i)-p.row(j)
+            coeff = row*dual
+            for degree, required in sums.get(key(row, coeff), []):
+                if coeff[4] >= required:
+                    edges[i, j] = degree
+                    break
+    return edges

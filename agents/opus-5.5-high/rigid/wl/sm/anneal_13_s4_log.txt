@@ -1,0 +1,11 @@
+  best 37 start 1 it 341 38s
+  best 22 start 1 it 1401 38s
+  best 15 start 1 it 1407 38s
+  best 9 start 1 it 2002 38s
+  best 8 start 1 it 6165 39s
+  best 7 start 1 it 12011 39s
+  best 6 start 1 it 26572 39s
+  best 5 start 3 it 13664 103s
+  best 4 start 3 it 19139 103s
+  best 3 start 4 it 28497 140s
+starts 23 best 3

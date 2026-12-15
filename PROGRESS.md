@@ -4,6 +4,30 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 (decimoquinta sesión) · El núcleo de la línea de Astra: D = 4 desde el álgebra, con cuatro supuestos
+
+**Contexto.** Por indicación del dueño, un subagente vuelve a la pregunta central de Astra: deducir D = 4 del álgebra de la hoja de
+mundo sin suponer un padre de 10 dimensiones (issues #243–#247).
+
+**Resultados** (*comprobado por código* cada censo, exhaustivo y exacto; la cadena es un *argumento físico*).
+- **R120.** El marco desnudo (anomalía, GSO por flujo espectral, canal 1/6 + 1/3 = 1/2 con etiquetas Z_N) permite D = 2, 4, 6 u 8.
+- **R121.** Dos condiciones sobre el giro izquierdo de los 24 bosones transversos:
+  - L: bloques internos idénticos, cada uno con exactamente un bosón fijo;
+  - P1: el primer excitado torcido no tiene masa.
+
+  Con L y P1 sobrevive exactamente la regla D = 2 + 24/(suma de los divisores de N). El 24 es el de c/24, y la suma de divisores
+  cuenta los bosones de un bloque.
+- **R122.** La condición F (ningún sector torcido parece sin torcer a la izquierda) sustituye la identificación de R089. Con F y P1
+  solo queda el patrón 6A (1²2²3²6²), es decir D = 4. Sus potencias reproducen 26 → 10 → 8 → 4. Los primeros modos son 1/6, 1/3 y
+  1/2, que suman 1 porque 6 es perfecto.
+- **R123.** En Gepner, D = 8 queda cerrado. D = 6 solo se excluye con la cadena completa. La versión fuerte del canal (pesos mínimos)
+  falla en todos los modelos de Gepner.
+- **R124.** La cadena completa con sus supuestos: P1, F, A2 (los bosones del espacio-tiempo son exactamente los fijos), A3 (el giro es
+  una permutación genuina de bosones libres) y los primos 2 y 3. A3 es un límite real: el giro generalizado 1⁻¹2⁸3³ también pasa P1.
+
+**Siguiente.** Deducir P1 de la invariancia modular completa, hallar la red mínima del canal fuerte y sustituir A3 por una teoría
+interactuante.
+
 ## 15 de diciembre de 2026 (decimocuarta sesión) · Línea de Astra, parte 7: sin hipercarga en los puntos de tres familias
 
 **Resultados** (*comprobado por código*; issues #230–#233).

@@ -1,6 +1,23 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre, decimocuarta sesión): tres familias, pero sin la hipercarga correcta
+## Lo último (15 de diciembre, decimoquinta sesión): la regla de partida sale de la propia cuerda
+
+**Lo básico.** La regla de partida del proyecto dice: toma un giro que vuelve al inicio tras N pasos, suma todos los números que
+dividen a N, divide 24 entre esa suma y añade 2. Para N = 6, los divisores son 1, 2, 3 y 6; suman 1 + 2 + 3 + 6 = 12; 24/12 = 2; y
+2 + 2 = 4 dimensiones. Hasta ahora era una intuición. La pregunta era si la propia cuerda la obliga, **sin suponer 10 dimensiones**.
+
+**Lo que ha pasado** (*comprobado por código* cada paso; la cadena completa es un *argumento físico*, R120–R124).
+- Las condiciones mínimas de consistencia, por sí solas, aún permiten 2, 4, 6 u 8 dimensiones.
+- Añadiendo dos condiciones físicas razonables sobre cómo el giro reordena las 24 vibraciones de un lado de la cuerda, la que
+  sobrevive es **exactamente la regla de partida**. Y su «24» es el mismo 24 que aparece en las reglas cuánticas de la cuerda.
+- Pidiendo además que ningún sector «girado» parezca sin girar, el único giro posible es el de 6 pasos, y da **D = 4**. Sus
+  vibraciones más bajas pesan exactamente 1/6, 1/3 y 1/2, que suman 1 porque 6 es un número perfecto: sus divisores menores
+  1 + 2 + 3 = 6.
+
+**Lo que falta.** Cuatro supuestos físicos (razonables, pero no deducidos) siguen dentro de la cadena. El siguiente paso es
+intentar deducirlos de la consistencia completa de la cuerda.
+
+## 15 de diciembre (decimocuarta sesión): tres familias, pero sin la hipercarga correcta
 
 **Lo básico.** La hipercarga (Y) es la carga que, combinada con la fuerza débil, da la carga eléctrica: Q = T₃ + Y, donde T₃ vale
 +1/2 o −1/2 según el miembro del doblete débil. Por ejemplo, el quark arriba tiene T₃ = +1/2 e Y = 1/6, así que Q = 1/2 + 1/6 = 2/3.

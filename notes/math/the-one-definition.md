@@ -75,7 +75,27 @@ Frobenius-renormalised interpolation `w080701.w926984` and the Gaussian law `w58
 construction of an absolute model (`w811547`, `v359527.w606551`, the ground model `v827334`) is in four (all but
 `EffectiveSubspace`).
 
-<!-- CROSS-PROJECT-TABLE -->
+**All 15 projects** (`numerical`, `math-tools/shared_core.py`, 56 `Proved` statement files across the 15 projects,
+parser v4). The statement cones have 3,403 to 110,956 declarations (median 38,616). **849 declarations are in
+every one of the 56 cones.** The most-referenced of them, by fan-in inside the cones, are `w560912` (filtrations),
+`w080701.e`, `v747052.Sub`, `w080701.w131897`, `w694147` (continuous geometry), `w322504` (length module), `ht`
+(height), `w142571` (combinatorial filtrations), `w903466.w530770` (inner product), `v746865` (absolute model),
+`w903466` (metric cone), `v767560` (CAT(0)), `v622112` (degree), `w904492.w143928` (Frobenius datum), `w058570`
+(model over a field), `w904492.w775528` (bundles on ℙ¹).
+
+| Key declaration | in how many of the 56 statement cones |
+|---|---|
+| `v747052`, `w924590`, `w322504`, `w560912`, `w919496`, `w694147`, `w903466`, `v767560` | 56 / 56 |
+| `w058570` (model over a field), `v746865` (absolute model), `v622112` (degree), `w877358` (local lattices) | 56 / 56 |
+| `w585380` (Gaussian law), `w904492.w143928` (Frobenius datum), `w080701.w926984` (Frobenius limit), `w904492.w775528` | 56 / 56 |
+| `v827334` (ground model), `w378748` (every absolute model has a degree) | 55 / 56 (not `EffectiveSubspace`) |
+| `w560388.w846893.w317477` (generic Witt vector), `v285448` (Witt zero lemma) | 52 / 56 (not the 4 of `project-zeros`) |
+| `w811547` (construction of an absolute model) | 51 / 56 (not `EffectiveSubspace`, not `project-zeros`) |
+
+So the absolute model, its degree, the Frobenius datum and the Gaussian law are needed by **every** published
+statement; the Witt-vector zero lemma by all the Diophantine ones but not by the four analytic statements of
+`project-zeros` (extended RH, Artin holomorphy, Dedekind), which reach the model by another route. `numerical` for
+the membership (an over-approximation of true dependence, see the caveats above), `heuristic` for the reading.
 
 The common cone lives almost entirely in one namespace, `w357961` (the shared library), and its most used
 structures, ranked by how many declarations of the common cone mention them, are the ones of §2 (`w357961.v747052.Sub`
@@ -313,9 +333,9 @@ and (c) running auxiliary-polynomial arguments in Witt coordinates inside that o
 
 ## 8. Open questions and next steps
 
-1. **Finish the cross-project cone** (`math-tools/shared_core.py`): list the declarations common to all statements
-   of all 15 projects and check that `w058570`, `v746865`, `v622112` are inside (the grep counts of §1 say they occur
-   in every project; the cone check says whether every statement *needs* them). `numerical` once run.
+1. **Cross-project cone — done** (§1): the core is in all 56 cones. Next: how `project-zeros` reaches it without
+   the Witt zero lemma (a route to L-functions through the same model), and a sharper, elaboration-based check of
+   the dependencies (the parser over-approximates).
 2. **Construction — partly answered.** The absolute model is **constructed**, not only assumed:
    `w357961.w811547 : v827334 → Nonempty v746865` (P/M27266) assembles one from a "ground model" `v827334`
    (a length module over ℚ with a map from combinatorial filtrations, P/M17294) through `v359527.w606551`, whose

@@ -881,4 +881,10 @@ your memory, and other models read it.
   - Full scan: 276 points with an exact SM Y and the hidden sector unbroken; 48 with k_Y = 5/3. Exotics are fractional.
   - R117 (mod 3) holds on all 389 points, with no proof.
   - Next: exotic masses at the k_Y = 5/3 points.
+- astra-core4 (4d11a0a, integration32), R165–R168 (#285–#288):
+  - D = 6 survives without F.
+  - F = P1 for the full twist; only 6A survives out of 586 shapes.
+  - c = 6 carriers are K3. R132 is corrected (det g = 1).
+  - A2′ on the right K3 closes D = 6. Lean: D − 2 ≤ m₁, 6A ⇒ D = 4, the rank-3 parity lemma.
+  - Next: the minimal D = 6 asymmetric orbifold and a gravitino chirality count.
 

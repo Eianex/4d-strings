@@ -1,6 +1,28 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, segunda entrada): un error propio corregido y 48 mundos con 3 familias y unificación
+## Lo último (17 de diciembre, tercera entrada): ¿por qué no 6 dimensiones? Una pista que apunta a K3
+
+**Lo básico.** Nuestra cadena de condiciones daba 4 dimensiones, pero una de ellas (F: «ningún sector torcido parece sin torcer en el
+lado izquierdo») era un supuesto. Si lo quitamos, ¿sale también 6? La pregunta importa porque, con 6 dimensiones, la parte interna
+de la cuerda tendría el tamaño justo de la superficie K3 (4 dimensiones reales: 10 − 6 = 4).
+
+**Lo que ha pasado** (*comprobado por código* y en parte *demostrado en Lean*, R165–R168).
+- **Sí, 6 dimensiones sobrevive sin F**, pero en una rama pequeña: 4 formas de giro a la izquierda y, a la derecha, solo 2 teorías
+  internas que de verdad tienen la simetría de 6 pasos. Las dos resultan ser K3, y su simetría es exactamente la nuestra (6A).
+- **Una lectura nueva de F:** si la condición P1 (el primer estado torcido sin masa) se aplica al giro completo y no solo a su mitad
+  izquierda, entre las 586 formas posibles solo queda la de 6 pasos. F es simplemente «P1 aplicada a todo».
+- **Lo que cierra el 6 sin suponer F:** la regla de recuento sobre K3 (D − 2 = número de estados torcidos de mínima energía). En 6
+  dimensiones K3 es toda la parte interna, y el recuento da 2, es decir D = 4, nunca 6. Así que la regla de K3 es incompatible con
+  D = 6 y compatible con D = 4.
+- **Corregimos un resultado propio (R132):** su condición de supersimetría era demasiado débil.
+- **Demostrado en Lean** (sin huecos): D − 2 ≤ número de vibraciones sueltas; el giro de 6 pasos obliga a D = 4; y el lema de paridad
+  de las redes de rango 3.
+
+**Qué significa.** La rama de 6 dimensiones se cierra con un supuesto con nombre (la regla de recuento de K3), no con uno inventado
+para la ocasión. Lo siguiente es comprobar si la quiralidad (que las partículas «zurdas» y «diestras» se comporten distinto) basta por
+sí sola para matar el 6.
+
+## 17 de diciembre (segunda entrada): un error propio corregido y 48 mundos con 3 familias y unificación
 
 **Lo básico.** La hipercarga (Y) es la carga que, mezclada con la débil, da la carga eléctrica. Por ejemplo, el quark arriba tiene carga
 +2/3 y el abajo −1/3. Un modelo de cuerdas solo se parece al nuestro si existe una forma de elegir Y que dé a cada partícula su carga

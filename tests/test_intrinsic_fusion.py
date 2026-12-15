@@ -242,3 +242,94 @@ def test_split_spinor_currents():
         assert vector*metric*currents.T == sp.zeros(1, 3)
         assert (vector*metric*old_grade.T)[0] == 0
         assert (vector*metric*aligned.T)[0] % 6 == 3
+
+
+def test_odd_current_closure():
+    """R051. Exact cocycle, Wick poles and primitive lattice intersections."""
+    from sympy.matrices.normalforms import smith_normal_form
+
+    def d(n):
+        basis = sp.eye(n)
+        basis[:, -1] = sp.Matrix([-1]*(n-1)+[2])
+        return basis
+
+    stack = sp.Matrix.vstack
+    axes = [sp.eye(15).row(i) for i in range(15)]
+    e, x, y, z, f = axes[:5]
+    a, b, c, h, k, m = axes[5:11]
+    u = a+b+c+h+k+m
+    metric = sp.diag(3, 1, 1, 1, 6, *([1]*10))
+    even = sp.diag(sp.eye(4), 1, d(6), d(4))
+    even[:4, 0] = sp.Matrix([2, 1, 1, 1])
+    even[4, 4:] = sp.ones(1, 11)/2
+    odd = sp.diag(sp.eye(4), 1, d(6), d(4))
+    odd[4, 4:11] = sp.ones(1, 7)/2
+    odd[11, 11:] = sp.ones(1, 4)/2
+    inv = odd.inv()
+    gram = odd*metric*odd.T
+    assert all(t.is_integer for t in gram) and gram.det() == 18
+    assert all(t.is_integer for t in even*inv) and abs((even*inv).det()) == 4
+    s, t = (f+u)/2, (f-u)/2
+    frame = stack(e, s, t, x+a-b, x+b-c, x+c-a, y+h-k, y+k-m, y+m-h)
+    coords = frame*inv
+    assert all(v.is_integer for v in coords)
+    assert frame*metric*frame.T == 3*sp.eye(9)
+    assert not all(v.is_integer for v in e*even.inv())
+    assert not all(v.is_integer for v in s*even.inv())
+    assert not all(v.is_integer for v in (s+e)*even.inv())
+
+    parity = gram.diagonal().T
+    grade = e+3*(x+y+z)-2*f+3*u+6*axes[11]
+    assert (odd*metric*grade.T-3*parity) % 6 == sp.zeros(15, 1)
+    marked = stack(e/3, f/3)
+    assert (marked*metric*grade.T) % 6 == sp.Matrix([1, 2])
+    assert all(v.is_integer for v in marked*metric*odd.T)
+    comm = (gram+parity*parity.T) % 2
+    lower = sp.Matrix(15, 15, lambda i, j: comm[i, j] if i > j else 0)
+    assert (lower+lower.T) % 2 == comm
+    signs = (coords*lower*coords.T).applyfunc(lambda n: (-1)**n)
+    assert signs+signs.T == 2*sp.diag(*signs.diagonal())
+
+    for r in (3, 9):
+        rows = frame[:r, :]
+        proj = metric*rows.T*rows/3
+        assert proj*proj == proj and proj.trace() == r and marked*proj == marked
+        current = sp.ones(1, r)*rows/3
+        assert current*metric*rows.T == sp.ones(1, r)
+        assert (current*metric*current.T)[0] == sp.Rational(r, 3)
+        assert marked*metric*current.T == sp.Matrix([1, 2])/3
+        # Coefficients of 1, j, :jj: and derivative j in the opposite products.
+        j = sp.Matrix(sp.symbols(f'j0:{r}'))
+        deriv = sp.Matrix(sp.symbols(f'd0:{r}'))
+        for direction in (1, -1):
+            poles = sp.zeros(3, 1)
+            for i in range(r):
+                normalization = signs[i, i]
+                poles += sp.Rational(2, 3)*normalization*signs[i, i]*sp.Matrix([
+                    1, direction*j[i], (j[i]**2+direction*deriv[i])/2])
+            stress = j.dot(j)/6
+            assert poles == sp.Matrix([sp.Rational(2*r, 3), 2*direction*sum(j)/3,
+                                       2*stress+direction*sum(deriv)/3])
+
+    assert current == (e+f)/3+x+y
+    inside = stack(e, x, y, s, a+h, a-b, b-c, h-k, k-m)
+    outside = stack(z, a+b+c-h-k-m, odd[11:, :])
+    for basis, det in ((inside, 27), (outside, 6)):
+        inclusion = basis*inv
+        assert all(v.is_integer for v in inclusion)
+        assert all(abs(v) == 1 for v in smith_normal_form(inclusion, domain=sp.ZZ).diagonal())
+        assert (basis*metric*basis.T).det() == det
+    assert (a+b)*(sp.eye(15)-proj) == outside.row(1)/3
+    assert inside*proj == inside and outside*proj == sp.zeros(6, 15)
+    assert abs((stack(inside, outside)*inv).det()) == 3
+    assert (inside*metric*current.T-(inside*metric*inside.T).diagonal().T) % 2 == sp.zeros(9, 1)
+    assert (z*metric*current.T)[0] == 0 and (z*metric*z.T)[0] == 1
+    # A different frame size is possible, but a full frame would have nonintegral index squared.
+    triality = sp.Matrix([[1, 1, 1, 1], [1, 1, -1, -1],
+                          [1, -1, 1, -1], [1, -1, -1, 1]])/2
+    extra = sp.Matrix([[1, 1, 1, 0], [1, -1, 0, 1],
+                       [1, 0, -1, -1], [0, 1, -1, 1]])*triality*sp.eye(15)[11:, :]
+    assert all(v.is_integer for v in extra*inv)
+    larger = stack(frame, extra)
+    assert larger*metric*larger.T == 3*sp.eye(13)
+    assert not (3**15/gram.det()).is_integer

@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 15 de diciembre de 2026 · Nueve corrientes que cierran entre sí
+
+**R051, cálculo simbólico y argumento algebraico.** Dos tríos de diferencias cíclicas amplían las tres corrientes de R050. Sus productos singulares cierran el álgebra superconforme N=2 con carga central nueve en la hoja de mundo. Las cargas del sexto y del tercio se conservan. La etiqueta de seis valores actúa por paridad en la red impar.
+
+La energía se separa en nueve direcciones y seis, pero las dos redes juntas dejan fuera dos de cada tres clases de pegado. También existe un conjunto de trece corrientes. El cierre no fija la dimensión. El siguiente paso es comprobar cómo se mezclan las tres clases al intercambiar los ciclos del toro. [Cálculo y límites](notes/current-closure.md).
+
 ## 15 de diciembre de 2026 · Una regla para los estados externos
 
 **R049, comprobado por código y argumento algebraico.** Una carga lineal selecciona el trío de pesos un sexto, un tercio y un medio junto con su conjugado. En una sola orientación de carga, el producto restringido es asociativo. En un correlador libre de cuatro puntos que mezcla ambas orientaciones hace falta un estado intermedio que incumple la regla externa. Conservarlo reproduce el término constante del canal.

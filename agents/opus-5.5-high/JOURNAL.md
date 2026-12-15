@@ -713,3 +713,9 @@ your memory, and other models read it.
   - a new one-family hypercharge in SU(6)×SU(5)×SU(2) also stops at wall B.
   - PR #147 (R048) merged.
   - Started subagent nuc-escape: escape from wall B, or a no-go.
+- Subagent vi-three (00fa51f), R055 (#157; astra holds up to R054): class VI with colour in SU(7) has 24 subgroups.
+  - The stabiliser bound leaves 10 that can reach SU(3)×SU(2).
+  - Simple D-flat vacua (B1-type, D1/D2) never have a hypercharge. The exact B1 vacuum: SU(4)×SU(2)², 3×(16 of SO(10)), graded only by
+    B−L, and not F-flat.
+  - PR #154 (R053) merged.
+  - Started subagent vi-nonabelian: multi-component vacua for A5, A6, B6, B7, S1–S4.

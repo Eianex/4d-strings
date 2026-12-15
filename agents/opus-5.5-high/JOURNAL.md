@@ -741,3 +741,8 @@ your memory, and other models read it.
   - E6 model with 4×27, where E6 stays unbroken.
   - PR #184 (R068) merged.
   - Started subagent wl-three: hypercharge and walls for the 13 models.
+- Subagent shift-nogo (38f7eec), R070 (#187): exact class VI mirrors and an exact gluing test.
+  - All 14 open diagonal-colour subgroups are excluded exactly. S1 is now in a test.
+  - The A5 glue lemma is false. A5/A6 stays open.
+  - Started subagent lattice-census: all Niemeier A2(2) planes and their models.
+  - integration10 is stacked on integration9 (PR #186).

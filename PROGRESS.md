@@ -27,6 +27,15 @@ trabajo de un subagente).
 - Un modelo E6 rígido con exactamente 4 × 27 (cuatro familias de la unificación E6). Ahí el muro A vuelve más fuerte: los términos D
   apagan toda vev en los 27, y E6 entero sobrevive.
 
+**Hacia un teorema de imposibilidad en la red original** (*comprobado por código*; R070, issue #187, trabajo de un subagente).
+- Hay dos simetrías espejo exactas en la clase VI: intercambiar los dos SU(6) e intercambiar dos de los SU(2). Emparejan los casos
+  A5↔A6, B6↔B7, S1↔S2–S4, C1↔C4, C2↔C3 y D1↔D2, así que basta estudiar uno de cada par.
+- Una prueba general y exacta de «pegado»: si un bosón con color o carga débil (que no sea del Modelo Estándar) no toca ningún campo
+  neutro bajo Y, sobrevive en cualquier vacío. Con ella se excluyen **de forma exacta** los 14 casos abiertos de color diagonal.
+- El lema que propusimos para A5 era **falso**: los campos de pegado sí pueden ser neutros. Pero sobreviven otros cuatro bosones
+  (dobletes de SU(6)₂ con Y = ±½) para la hipercarga conocida. A5/A6 sigue siendo el único caso abierto con color en SU(7).
+La tabla completa por clase e inmersión está en `notes/rigid-shift-nogo.md`.
+
 **Qué falta.** Buscar la hipercarga y probar los muros en los 13 modelos de tres familias. La búsqueda exacta no terminó porque el
 espacio de hipercargas tiene 19 dimensiones. Un subagente lo hace ahora por multipletes, empezando por el modelo sin FI. Otro termina
 la prueba de imposibilidad para la red original.

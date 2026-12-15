@@ -16,6 +16,10 @@ para pasar de una gran unificación al Modelo Estándar.
   forma más sencilla, con el color en un solo bloque. En la red original eso era imposible.
 - También aparece un modelo con exactamente cuatro familias de la unificación E6, pero ahí el grupo grande E6 no se puede romper.
 
+**Mientras tanto, en la red original** (*comprobado por código*, R070). El modelo tiene simetrías «espejo»: intercambiar dos bloques
+iguales del grupo deja todo igual. Eso reduce los casos a la mitad. Con una prueba nueva y exacta («si un bosón de más no toca ningún
+campo que pueda tomar valor, sobrevive») se cierran 14 casos más. Queda abierto un solo par, A5/A6.
+
 **Qué viene.** Ver si alguno de esos 13 modelos admite la hipercarga del Modelo Estándar y esquiva los dos muros.
 
 ## 15 de diciembre (cuarta sesión): repartir el color entre dos bloques tampoco basta

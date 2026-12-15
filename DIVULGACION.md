@@ -1,6 +1,27 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre, quinta sesión): cambiar la red interna da tres familias de una forma nueva
+## Lo último (15 de diciembre, sexta sesión): por primera vez, exactamente el grupo del Modelo Estándar con tres familias
+
+**Lo básico: qué buscábamos desde el principio.** El Modelo Estándar tiene tres fuerzas, descritas por tres grupos de simetría:
+SU(3) (la fuerte, con 8 gluones), SU(2) (la débil, con W⁺, W⁻ y Z) y U(1)_Y (la hipercarga, de la que sale el fotón). Además tiene
+tres familias de materia. Nuestro modelo de cuerdas empieza con un grupo mucho más grande. Para llegar al Modelo Estándar hay que
+elegir un «vacío»: dar valores fijos a algunos campos (vevs) de forma que se rompa todo lo que sobra y quede exactamente
+SU(3) × SU(2) × U(1). El vacío tiene que estar en equilibrio: las ecuaciones «D» (balance de cargas) y «F» (que ningún término de la
+energía empuje los campos) se tienen que cumplir.
+
+**Lo que ha pasado** (*comprobado por código, aritmética exacta*, R071). En tres de los modelos nuevos con líneas de Wilson hay vacíos
+que cumplen las ecuaciones D exactamente y dejan **justo el grupo del Modelo Estándar** (en dos de ellos, más un grupo «oculto» que no
+toca nuestra materia), con **exactamente tres familias**.
+- En el modelo 12 el ángulo de mezcla débil sale sin²θ_W = 3/8 = 0,375 a la escala de la cuerda, el mismo valor que en la gran
+  unificación clásica. Con la evolución habitual hacia energías bajas ese valor tiende a acercarse al 0,231 medido, aunque aquí aún no
+  está calculado.
+- En el modelo 13 queda el Modelo Estándar sin nada más, y todas las partículas de más tienen carga eléctrica entera.
+
+**Con cautela.** Las ecuaciones F solo están comprobadas hasta cierto orden: aparecen términos de grado 7, 4 y 5 que podrían romper el
+equilibrio si sus coeficientes no son cero. Tampoco sabemos aún si las partículas de más se vuelven pesadas, dónde está el bosón de
+Higgs, ni si las masas de los quarks salen bien. Es un primer candidato, no nuestro mundo todavía.
+
+## 15 de diciembre (quinta sesión): cambiar la red interna da tres familias de una forma nueva
 
 **Lo básico: líneas de Wilson.** Imagina que la cuerda da una vuelta completa por la parte interna del espacio. En muchos modelos, al
 volver al punto de partida, las partículas salen «giradas» dentro del grupo de fuerzas, como una flecha que vuelve rotada tras

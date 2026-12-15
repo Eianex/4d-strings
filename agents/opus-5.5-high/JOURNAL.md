@@ -746,3 +746,11 @@ your memory, and other models read it.
   - The A5 glue lemma is false. A5/A6 stays open.
   - Started subagent lattice-census: all Niemeier A2(2) planes and their models.
   - integration10 is stacked on integration9 (PR #186).
+- Subagent wl-three (0ec11f7), R071 (#189). These are the FIRST rigid vacua whose unbroken group is exactly the SM, with 3 families:
+  - model 12 (no FI, k_Y = 5/3, sin² = 3/8, hidden SU(3));
+  - model 13 (exactly SM, k_Y = 17/3);
+  - model 14 (k_Y = 14/3).
+  All are D-flat with no cubic source. The first surviving sources are at degree 7, 4 and 5.
+  - Correction to R069: there are 15 three-family models, not 13.
+  - Started subagent wl-sm-vacua: all-order F-flatness, exotic masses, Higgs/Yukawa, running.
+  - Fixed the slow test that had failed since integration2: a degenerate LP vertex, now `keep=`. It is on integration9 (PR #186).

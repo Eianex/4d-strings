@@ -1,0 +1,23 @@
+unbroken factors [30, 30, 6, 6, 2]
+colour inside G factor [2] size [6]
+hidden SU(3) inside G factor [3] [6]
+weak inside [5] [2]
+hidden factor 30 inside G [0] [30]
+hidden factor 30 inside G [1] [30]
+hidden factor 6 inside G [3] [6]
+hidden chain len 2
+  ('1c', '1h', 'd', Fraction(-1, 2)) 36
+  ('1c', '1h', 'd', Fraction(1, 2)) 30
+  ('1c', '1h', 's', Fraction(-1, 1)) 8
+  ('1c', '1h', 's', Fraction(0, 1)) 45
+  ('1c', '1h', 's', Fraction(1, 1)) 11
+  ('3bc', '3bh', 's', Fraction(-2, 3)) 18
+  ('3bc', '3bh', 's', Fraction(1, 3)) 45
+  ('3c', '3h', 'd', Fraction(1, 6)) 18
+  ('3c', '3h', 's', Fraction(-1, 3)) 36
+  ('3c', '3h', 's', Fraction(2, 3)) 9
+weights with colour and Y = 0: []
+hidden-charged colour singlets: {}
+SU(6) factor: charged weights Counter()
+SU(6) factor: charged weights Counter()
+root norms colour, hidden {Fraction(2, 1)} {Fraction(2, 1)}

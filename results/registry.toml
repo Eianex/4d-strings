@@ -1314,3 +1314,81 @@ depends_on = ["R120", "R121", "R122", "R123", "R089"]
 claim_issue = 247
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Each link exact (numerical); the chain rests on four named physical assumptions A2, A3, P1, F, none derived from modular invariance alone", "Interacting left internal theories not covered"]
 evidence = ["notes/intrinsic-core.md", "tests/test_intrinsic_core.py"]
+
+[[result]]
+id = "R075"
+title = "A5^4D4 #23 7-vev vacuum: every state is one lattice vertex (the fixed-point label is fixed by the charge), and the four degree-5 F-sources pass every known rule (gauge, twist, R-charge, right-momentum/space-group with fixed-point labels, full non-abelian gauge invariance with Bose symmetry); all-order tower classification: 13 of 22 towers dead at every order, 9 pass, I^t dead"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R074"]
+claim_issue = 239
+assumptions = ["selection rules are necessary conditions; the coefficient (a 5-point Koba-Nielsen integral) was not evaluated, its non-vanishing is heuristic", "invariant projections in float64 (tolerance 1e-8)"]
+evidence = [
+  "tests/test_rigid_a5d4_23.py::test_degree_five_sources_pass_every_rule_and_full_gauge_invariance",
+  "tests/test_rigid_a5d4_23.py::test_all_order_towers_of_the_seven_vev_vacuum",
+  "notes/rigid-a5d4-23.md",
+]
+
+[[result]]
+id = "R076"
+title = "A5^4D4 #23 (class (2,5), k_Y = 7/3): colour and the hidden SU(3) are distinct level-1 SU(3) factors, every coloured state is (3,3) or (3b,3b), no colour singlet is hidden-charged, no coloured state has Y = 0, SU(6)^2 has no matter: no colour-diagonal exists and SU(3)_h cannot be broken without breaking colour"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R074"]
+claim_issue = 240
+assumptions = ["the physics reading (equal running, degenerate families while SU(3)_h is exact, confinement with QCD) is heuristic"]
+evidence = [
+  "tests/test_rigid_a5d4_23.py::test_colour_and_hidden_su3_see_the_same_matter",
+  "notes/rigid-a5d4-23.md",
+]
+
+[[result]]
+id = "R077"
+title = "A5^4D4 #23 7-vev vacuum couplings (all orders): two H_u and one H_d-like doublet never massive (mu = 0), top Yukawa first at degree 9, no bottom-type coupling of the never-massive doublet to the light d^c, QQQL forbidden at every order (no invariant), u^c d^c d^c at degree 5, one light vector-like d-type pair, 2 doublet pairs, 2 charged-singlet pairs"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R074", "R075", "R072"]
+claim_issue = 241
+assumptions = ["selection rules are necessary conditions; generic coefficients for the mass-matrix ranks", "couplings at the level of multiplets of the unbroken group (R072 method)"]
+evidence = [
+  "tests/test_rigid_a5d4_23.py::test_couplings_of_the_seven_vev_vacuum",
+  "notes/rigid-a5d4-23.md",
+]
+
+[[result]]
+id = "R078"
+title = "A5^4D4 #23: the kernel-1 D-flat SM x SU(3)_h x SU(6)^2 vacua are exactly the 138812 positive 7-circuits of the 45 Y = 0 singlets (88988 conflict-free); 68 of them have no rule-passing F-term source at any order (congruences mod 6 + exact D4 cone certificates), e.g. CLEAN23 with equal |vev|^2 (top Yukawa at degree 5)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R074", "R075"]
+claim_issue = 248
+assumptions = ["selection rules are necessary conditions: twist, H-momentum at degree 3, astra's block rule (R033) with the picture-changing momenta of a8_balance.right_sums; a larger PCO momentum set would require redoing the certificates", "circuit enumeration in float64 (tolerances 1e-6, 1e-9) with exact recheck of every kernel vector"]
+evidence = [
+  "tests/test_rigid_a5d4_23.py::test_a_kernel_one_vacuum_with_no_source_at_any_order",
+  "tests/test_rigid_a5d4_23.py::test_exactly_68_kernel_one_vacua_have_no_source_at_any_order",
+  "notes/rigid-a5d4-23.md",
+]
+slow_evidence = ["tests/test_rigid_a5d4_23.py::test_exactly_68_kernel_one_vacua_have_no_source_at_any_order"]
+
+[[result]]
+id = "R079"
+title = "A3^8 #9 (k_Y = 11/3): integer charges, no massless state charged under the hidden SU(2)^2, 18 conflict-free kernel-1 D-flat supports of 17 vevs leaving exactly SM x SU(2)^2, all with rule-passing cubic F-sources"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R074", "R075"]
+claim_issue = 242
+assumptions = ["supports from the randomized exact reduction (vac2, seeds 2 and 3); that no kernel-1 support avoids cubic sources is a conjecture"]
+evidence = [
+  "tests/test_rigid_a5d4_23.py::test_a3_8_9_kernel_one_vacuum_has_cubic_sources",
+  "notes/rigid-a5d4-23.md",
+]

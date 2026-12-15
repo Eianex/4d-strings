@@ -4,6 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 · A5⁴D4 n.º 23: 68 vacíos F-planos a todos los órdenes, pero un SU(3) oculto que no se rompe
+
+**Resultados** (*comprobado por código*; reglas de selección como condición necesaria; issues #239–#242 y #248).
+- **R075/R078.** Las cuatro fuentes de grado 5 del vacío de 7 vevs pasan todas las reglas conocidas. Su coeficiente no se ha
+  calculado: es una integral de 5 puntos que ninguna regla anula.
+- **Búsqueda exhaustiva.** De los 138 812 circuitos de núcleo 1 (88 988 sin conflictos), **68 no tienen ninguna fuente que pase las
+  reglas, a ningún orden**. Cada uno lleva un certificado lineal exacto. Depende de que la lista de momentos de cambio de imagen de la
+  regla de bloques sea completa. CLEAN23 tiene los siete |vev|² iguales.
+- **R076.** El color diagonal es imposible: todo estado con color es un (3,3) o un (3̄,3̄) de SU(3)_c × SU(3)_h. Ningún vev que
+  conserve el color rompe SU(3)_h con esta hipercarga. Sería una segunda QCD con el índice de familia, y dejaría u, c y t degenerados
+  mientras no se rompa.
+- **R077.** μ = 0 en las dos H_u ligeras. Yukawa del top desde grado 9 (7 vevs) o grado 5 (CLEAN23). QQQL prohibido a todos los
+  órdenes; u^c d^c d^c desde grado 5.
+- **R079.** A3⁸ n.º 9 tiene 18 vacíos de núcleo 1, todos con fuentes cúbicas.
+
+**Siguiente.** Romper SU(3)_h con otra cara de hipercarga o con la otra clase del n.º 23, y comprobar si la lista de momentos de cambio
+de imagen es completa.
+
 ## 15 de diciembre de 2026 (decimoquinta sesión) · El núcleo de la línea de Astra: D = 4 desde el álgebra, con cuatro supuestos
 
 **Contexto.** Por indicación del dueño, un subagente vuelve a la pregunta central de Astra: deducir D = 4 del álgebra de la hoja de

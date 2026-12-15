@@ -1,0 +1,21 @@
+support (2, 11, 12, 15, 31, 37, 41) [1, 1, 1, 1, 1, 1, 1] stabiliser (6, 2, 1, (2, 6, 6, 30, 30)) conflict-free True
+all-order dead: True
+(3,3)_-1/3 x (3b,3b)_1/3: 4x5 rank 3 (with undecided entries 3); entries {'none': 14, 'pass': 5, 'dead': 1}; lowest [3, 3, 16, 16, 27]; never-massive rows [] cols [2, 3]
+(3,3)_2/3 x (3b,3b)_-2/3: 1x2 rank 0 (with undecided entries 0); entries {'dead': 1, 'none': 1}; lowest []; never-massive rows [0] cols [0, 1]
+Y=-1/2 x Y=+1/2 doublets: 18x15 rank 12 (with undecided entries 12); entries {'none': 168, 'pass': 70, 'dead': 32}; lowest [3, 3, 3, 3, 3, 3]; never-massive rows [] cols []
+(1,1)_-1 x (1,1)_+1: 8x11 rank 5 (with undecided entries 5); entries {'none': 57, 'pass': 26, 'dead': 5}; lowest [3, 3, 3, 3, 3, 5]; never-massive rows [2] cols [0, 1, 5, 8, 10]
+never-massive: Hu [] Hd/L [] d^c [2, 3] u^c [0, 1] 51s
+  top with any H_u, any u^c: Counter({('none', None): 27, ('pass', 29): 1, ('pass', 18): 1, ('pass', 5): 1})
+  top with any H_u, light u^c: Counter({29: 1, 18: 1, 5: 1})
+  Q d^c (H_d or L) with light d^c, any doublet: Counter({('pass', 8): 6, ('pass', 11): 4, ('pass', 5): 3, ('pass', 18): 2, ('pass', 26): 1, ('pass', 15): 1, ('pass', 23): 1, ('pass', 21): 1, ('pass', 14): 1})
+  u^c d^c d^c, light u^c and d^c: [(0, 2, 2, ('pass', 5)), (0, 2, 3, ('pass', 8)), (0, 3, 3, ('pass', 11)), (1, 2, 2, ('none', None)), (1, 2, 3, ('none', None)), (1, 3, 3, ('none', None))]
+  QQQL any doublet: Counter({'none': 16, 'pass': 2})
+Traceback (most recent call last):
+  File "/home/ubuntu/.t3/worktrees/4d-strings/t3-2152202b-987e4ab0dcb4679a/agents/opus-5.5-high/rigid/a5d4-23/ph3.py", line 50, in <module>
+    print('  u^c u^c d^c e^c light u^c, d^c, any e^c:', Counter(r for a in ul for b in dl for e in E for r in [c([U[a], U[a], D[b], e])]))
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/collections/__init__.py", line 607, in __init__
+    self.update(iterable, **kwds)
+  File "/usr/lib/python3.12/collections/__init__.py", line 699, in update
+    _count_elements(self, iterable)
+TypeError: unhashable type: 'list'

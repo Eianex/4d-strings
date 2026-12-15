@@ -827,3 +827,9 @@ your memory, and other models read it.
   - R124: the chain to D = 4 assumes P1, F, A2, A3 and primes 2 and 3; it is a physical argument. A3 is a real limit (1⁻¹2⁸3³).
   - Next: astra-core2 (P1 from modular invariance, the smallest strong-channel lattice).
 - verify-core-b (23a3b25): the referee confirms the arithmetic, which is known (Nikulin–Mukai K3, CHL, Govindarajan 0907.1410). P1 = the Persson–Volpato balanced condition. A2 is an ansatz: 6A has an 8-dimensional untwisted subspace. D = 4 enters via C (N = 8 also gives 4). A 10D parent is not excluded (Chaudhuri–Polchinski). "6 is perfect" is numerology and was removed. Steered astra-core2 to address A2, N = 8 and the 10D parent. The paper is on hold; its abstract draft is only in local/paper-core.
+- rigid-a5d4-23 (e8e8502, integration23), R075–R079 (#239–#242, #248):
+  - R075/R078: the degree-5 sources pass every known rule (coefficient not computed). Exhaustive search of 138,812 kernel-1 circuits: **68 vacua with no rule-passing source at any order** (exact certificates; this relies on the completeness of the picture-changing momentum list). CLEAN23 has equal vevs.
+  - R076: colour-diagonal impossible. SU(3)_h is unbreakable with this hypercharge. It is a second QCD with the family index, so u, c, t would have equal masses while it is unbroken.
+  - R077: μ = 0, top Yukawa at degree 5 or 9, QQQL forbidden at all orders, udd at degree 5.
+  - R079: A3⁸ #9 has 18 kernel-1 vacua, all with cubic sources.
+  - Next: rigid-hidden-su3 (another hypercharge face or class of #23 that breaks SU(3)_h).

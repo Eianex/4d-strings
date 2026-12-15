@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 15 de diciembre de 2026 · Una diferencia entre nueve y trece
+
+**R052, cálculo simbólico y argumento algebraico.** Si la carga interna debe reproducir por sí sola el signo de los campos impares, el ejemplo de nueve corrientes pasa y el de trece falla. En este último, seis proyecciones impares exigirían una longitud al cuadrado de al menos seis. La disponible es trece tercios.
+
+Las 108 clases de la red par de nueve direcciones separan el espín y tres factores de orden tres. El intercambio de ciclos del toro mezcla las tres etiquetas del pegado. De cuatro extensiones pares de índice tres, solo una conserva el medio flujo como sector local. Conserva la suma de los dos momentos marcados pero pierde su localidad individual. Falta estudiar si los campos externos compensan las fases. [Cálculo y condiciones](notes/spin-glue.md).
+
 ## 15 de diciembre de 2026 · Nueve corrientes que cierran entre sí
 
 **R051, cálculo simbólico y argumento algebraico.** Dos tríos de diferencias cíclicas amplían las tres corrientes de R050. Sus productos singulares cierran el álgebra superconforme N=2 con carga central nueve en la hoja de mundo. Las cargas del sexto y del tercio se conservan. La etiqueta de seis valores actúa por paridad en la red impar.

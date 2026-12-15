@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (15 de diciembre, tercera sesión): nueve vibraciones y una condición compartida
+## Lo último (15 de diciembre, cuarta sesión): una prueba que distingue nueve de trece
+
+Al dar una vuelta alrededor de otro campo, una vibración puede regresar igual o con el signo cambiado. Queremos saber si una sola carga interna de la cuerda predice ese signo para todas las vibraciones de nuestra red.
+
+Imagina la carga como una flecha. En el ejemplo de trece corrientes encontramos seis direcciones perpendiculares donde su sombra debe medir un número impar de unidades. La medida mínima en cada una es uno. Por Pitágoras, al sumar seis veces uno al cuadrado, la longitud al cuadrado de la flecha debe alcanzar al menos seis. Las reglas de las corrientes solo le dan trece dividido entre tres, algo más de cuatro.
+
+**Comprobado por código y argumento algebraico.** El ejemplo de nueve sí pasa esta prueba. Eso le da ventaja si exigimos que la carga explique el signo sin ayuda de otros campos. Sigue sin demostrar que el espacio-tiempo deba tener cuatro dimensiones.
+
+También comprobamos qué pasa al intercambiar las dos vueltas del toro. Las tres formas de emparejar vibraciones se mezclan. Intentamos ampliar el grupo de nueve sin recurrir a su compañero externo. De cuatro opciones, una conserva la regla del signo. En ella los dos momentos de peso un sexto y un tercio funcionan juntos, con peso un medio, pero por separado adquieren fases al rodear el nuevo campo. Queda por ver si otras vibraciones de la cuerda pueden compensarlas.
+
+## 15 de diciembre (tercera sesión): nueve vibraciones y una condición compartida
 
 La cuerda deja una superficie al moverse. En esa superficie estudiamos cómo se combinan las vibraciones de peso un sexto y un tercio para dar otra de peso un medio. Queríamos saber si las reglas de combinación también describen la energía.
 

@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (15 de diciembre, undécima sesión): seis ondas vuelven por otro camino
+## Lo último (15 de diciembre, duodécima sesión): vuelve el dibujo entero
+
+Al incluir las ondas que se cierran con un giro, recuperamos dos grupos de ocho vibraciones en el nivel sin masa. Podía ser una coincidencia de ese primer nivel. Para comprobarlo buscamos los pasos que permiten ir de una carga a otra a cualquier energía.
+
+El giro hace dos cosas. Primero selecciona una de cada seis clases de pasos. Después, las ondas que necesitan un giro para cerrarse aportan un paso nuevo. Podemos darlo seis veces antes de volver a la clase inicial. Así recuperamos la misma densidad de puntos. Pero dos dibujos igual de densos pueden tener formas distintas.
+
+Por eso también comparamos las longitudes y los ángulos. Encontramos cuatro ejes perpendiculares y, en las seis direcciones restantes, la misma disposición de 72 flechas cortas que antes del giro. **Comprobado por código.** En el ejemplo estudiado, los pasos reconstruyen la red completa de cargas a todas las energías.
+
+Queda una diferencia que el dibujo no puede resolver. Dos ondas con las mismas cargas pueden reforzarse o cancelarse al interactuar. Vamos a comprobar los signos de esas interacciones antes de decidir si el giro deja intacta la física.
+
+## 15 de diciembre (undécima sesión): seis ondas vuelven por otro camino
 
 Al imponer el giro de la cuerda, de dos grupos de ocho vibraciones solo quedaban dos de cada grupo en el nivel sin masa. Pero habíamos contado únicamente las ondas que vuelven a su posición inicial tras recorrer la cuerda. También hay ondas que se cierran al aplicar un giro.
 

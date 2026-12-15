@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 15 de diciembre de 2026 · La red reaparece a todos los niveles
+
+**R063, comprobado por código exacto.** Los octetos de R062 daban una pista. Ahora tenemos una base de toda la red de traslaciones proyectadas. Es D₄ más E₆ de nuevo, y el pegado con la izquierda se conserva salvo un posible cambio de signo. La coincidencia alcanza todos los niveles de carga del ejemplo simétrico.
+
+**Argumento condicionado.** Los 40 términos posibles de la supercorriente tienen una sola carga fermiónica en la nueva base. Si los productos de campos se transportan con la localidad habitual, el cierre fuerza seis corrientes libres. Antes de concluir que reaparecen deformaciones hay que verificar los coeficientes y signos de los sectores torcidos. [Cálculo y límites](notes/restored-lattice.md).
+
 ## 15 de diciembre de 2026 · Los sectores torcidos reconstruyen dos octetos
 
 **R062, cálculo exacto y argumento algebraico.** En el ejemplo simétrico de R061, conjugamos el giro derecho a un desplazamiento y construimos las fases de las 36 trazas del toro. En el nivel cero quedan dos pesos vectoriales y dos espinoriales sin giro. Los sectores uno, dos, cuatro y cinco añaden seis de cada tipo. En el tercero la proyección elimina toda la capa.

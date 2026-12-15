@@ -520,15 +520,17 @@ def _diag_open():
 
 
 def test_open_diagonal_colour_subgroups_have_no_glued_hypercharge():
-    """Exact, no bound on k_Y, any vevs (abelian or not). For #22 (colour diag(3bar, 3bar of SU(7),
-    3bar of SU(6)_1, 3 of SU(6)_2), k3 = 4, weak = a doublet of SU(6)_2) and #7 (colour
-    diag(3bar of SU(7), 3bar + 3bar of SU(6)_2), weak = diag of doublets in SU(7), SU(6)_1 and
-    SU(2)_c), both with three families: no Y in t' gives three SM families and makes some field of every Gamma_X Y-neutral. If a root
-    generator X (nonzero H-weight, not in H) moves no Y-neutral H-invariant field, it annihilates
-    every vev of every vacuum keeping H x U(1)_Y, so an extra gauge boson charged under
-    SU(3) x SU(2) survives (reductive stabiliser of a D-flat point). Y may be taken in a closed
-    Weyl chamber of the centraliser: all conditions are invariant under it. With the mirrors
-    (test_class_vi_mirror_symmetries_are_exact) this settles #22, #23, #7, #8, #14, #15."""
+    """Exact, no bound on k_Y, any vevs (abelian or not). Two three-family subgroups:
+    - #22: colour diag(3bar, 3bar of SU(7), 3bar of SU(6)_1, 3 of SU(6)_2), k3 = 4; weak = a
+      doublet of SU(6)_2;
+    - #7: colour diag(3bar of SU(7), 3bar + 3bar of SU(6)_2); weak = diag of doublets in SU(7),
+      SU(6)_1 and SU(2)_c.
+    For neither does any Y in t' give three SM families and make some field of every Gamma_X
+    Y-neutral. If a root generator X (nonzero H-weight, not in H) moves no Y-neutral H-invariant
+    field, it annihilates every vev of every vacuum keeping H x U(1)_Y, so an extra gauge boson
+    charged under SU(3) x SU(2) survives (reductive stabiliser of a D-flat point). Y may be taken
+    in a closed Weyl chamber of the centraliser: all conditions are invariant under it. With the
+    mirrors (test_class_vi_mirror_symmetries_are_exact) this settles #22, #23, #7, #8, #14, #15."""
     ro = vt._root_of()
     for name, (emb, simple) in _diag_open().items():
         n, ok = tf._family_number(tf._net_irreps(tf._fields(vt._A)), emb)

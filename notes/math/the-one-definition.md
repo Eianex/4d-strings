@@ -10,7 +10,16 @@ ready". We look for it empirically in the code and only compare it with named ob
 built: every statement below comes from reading Lean source and from the scripted dependency analysis in
 [`math-tools/`](../../math-tools/). Obfuscated names (`w058570`, `P/M32461.lean`) are quoted so that every claim can be
 checked with `git grep`; file paths are relative to `math/alpoge-arithmetic/Arithmetic/project-11/src` unless a project
-is named. Status labels as in `AGENTS.md` §4. Previous note: [`survey.md`](survey.md) §2.*
+is named. Status labels as in `AGENTS.md` §4. Previous note: [`survey.md`](survey.md) §2. **Part 2** (the construction by a central limit theorem, the degree,
+the `project-zeros` route, and a correction to the cone counts below):
+[`one-definition-construction.md`](one-definition-construction.md).*
+
+> **Correction (2026-12-15, parser v7).** The counts in §1 were made with parser v4, which resolved field notation
+> such as `h.summable` by suffix. That inflated the cones and created false links. In particular,
+> **`EffectiveSubspace` does not depend on the absolute model**: with the strict parser its cone has 1,989
+> declarations and none of the core structures. It is proved by a direct Witt-vector Siegel-lemma argument.
+> With the corrected parser the core is in 55 of 56 strict cones (all but `EffectiveSubspace`), and only 10
+> declarations are in all 56. See part 2, §4 and §7.
 
 ## 0. The answer in plain words
 
@@ -276,9 +285,9 @@ controlled by the degree; the degree is bounded by log c; and this forces rad(ab
 - **Szpiro, Vojta, Bombieri–Lang, Zilber–Pink, Serre uniformity** (other projects): the cross-project common cone
   (§1) contains the absolute model, the degree and the Frobenius data; each statement adds its own encoding
   (elliptic curves `jInv`, `minDiscOrd` in Szpiro; subvarieties in Zilber–Pink).
-- **Exception to watch:** `EffectiveSubspace` in project-11 has a much smaller cone (3,403). Either it is proved by
-  a reduction to a result whose proof the parser cannot follow (anonymous instances, field notation), or it really
-  uses a thinner part of the library. `idea to check`.
+- **Exception explained** (part 2, §4): `EffectiveSubspace` in project-11 has a much smaller cone because it really
+  uses a thinner part of the library, namely Witt-coordinate auxiliary polynomials and a counting bound. Its links to
+  the absolute model in parser v4 were suffix artefacts of field notation. `numerical` (parser v7, `--strict`).
 
 ## 6. Why one definition is enough (`heuristic`)
 
@@ -356,8 +365,11 @@ and (c) running auxiliary-polynomial arguments in Witt coordinates inside that o
    renamings that extends to an additive map dominating a family of constraints — a Hahn–Banach/linear-programming
    extension made invariant by averaging over a locally finite group (`w694434.w885816`). So the height is obtained
    by **duality**, not by a formula. `heuristic`; next: read `w916145` (the constraints).
-4. **EffectiveSubspace** cone of 3,403: explain the exception.
-5. **Typecheck** the readable restatement of §2 against Mathlib (optional; needs a Mathlib cache).
+4. **EffectiveSubspace** — answered in part 2, §4 (no absolute model; Witt-vector Siegel lemma).
+5. **Typecheck** — a definitions-only restatement of the construction is in
+   [`one-definition-core.lean`](one-definition-core.lean) (part 2, §5).
+6. The construction (`v359527`, `w722610`, `w811547`), the degree constraints `w916145` and the `project-zeros` route
+   are read in part 2.
 
 ## Reproduction
 

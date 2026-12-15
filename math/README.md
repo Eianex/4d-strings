@@ -48,8 +48,23 @@ are raised to the p-th power. That is the closest thing in the code to a "shtuka
 one-sided bounds on sums over primes, the same skeleton as the independent short proof in `grh-lean`, whose main
 inequality is even named `star` (comparison: heuristic).
 
-**Open:** the one deep combinatorial input of the starting model, whether the two `star` inequalities (abc side and
-RH side) are one inequality, and whether this "information geometry" helps with the lattices of our 4D-strings models.
+**One inequality underneath ("one star", parts 3–4).** Both `star` inequalities, and even the one deep combinatorial
+input of the starting model, reduce to the same elementary chain. For an integer matrix with nonzero determinant:
+
+  Σ_p log p · (rank lost mod p) ≤ log |det| ≤ log (Hadamard bound) and log |det| ≤ log perm.
+
+The left inequality holds because a nonzero integer is at least 1 in absolute value, so each prime p dividing it
+contributes at least log p. The right ones are size bounds. For example, the deep input says that "half the identity
+matrix, modulo integers" cannot have small rank. The reason is that det(1 + 2Z) is an odd integer, so it is ≥ 1 in
+absolute value, while a low rank would force it to be tiny. This chain is now **proved in Lean** with no `sorry`
+(`lean/FourDStrings/Math/OneStar.lean`, theorem `one_star`). Only the last link, Alpöge's entropy bound on the
+permanent, is still open. Calling this "the one idea" behind both proofs is a heuristic reading, not a theorem.
+
+**Open:**
+- formalise the entropy bound;
+- check with an expert whether the "½·identity mod ℤ" rank lemma is known;
+- prove that the twisted-sector slack of our 4D-strings lattices is always a perfect square (true in all 19 cases
+  computed).
 
 ## The submodules
 

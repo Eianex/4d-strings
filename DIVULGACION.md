@@ -20,6 +20,10 @@ consistencia, pero sí la combinación de tres ingredientes que Astra ya había 
 sean distintas, y la simetría de un objeto llamado E6). Juntos solo dejan el giro 1/2, 1/3, 1/6. Es una pieza más del rompecabezas, no
 la respuesta completa.
 
+**Un paso más** (*comprobado por código*, R087). La condición de «etiquetas distintas» resulta ser obligatoria. Dos etiquetas iguales
+solo son posibles si el orden del giro es múltiplo de 4, y 6 no lo es. Con eso, la única pieza que se supone sin demostrar es el propio
+número 6: el resto de la cadena lleva sola a cuatro dimensiones con el giro 1/2, 1/3, 1/6.
+
 ## 15 de diciembre (séptima sesión): el candidato se acerca, con deberes pendientes
 
 **Lo básico.** Un vacío es estable si ninguna «fuerza» empuja a los campos fuera de sus valores. En supersimetría esas fuerzas vienen

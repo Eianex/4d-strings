@@ -30,6 +30,17 @@ su línea, el álgebra de la hoja de mundo intrínsecamente en 4D (tarea #130), 
 - **R084 (#200), un recuento.** Con teorías internas resolubles (modelos de Gepner), la anomalía y el intercepto ni siquiera excluyen
   D = 8 (3683/168/17/3 combinaciones para D = 2/4/6/8).
 
+- **R085–R088 (#202–#205), comprobado por código** (continuando la línea de Astra).
+  - Con otras dos completaciones del lado izquierdo, la conclusión de R083 se mantiene: esos índices no son materia. El motivo es
+    general para los giros de tipo «6A», en cualquier red de Niemeier.
+  - En giros asimétricos, la condición de R082 aplicada a la red derecha deja pasar también Z8-II y Z12-II, salvo que el giro se
+    restrinja a su grupo de Weyl.
+  - **«Etiquetas distintas» ya no es una hipótesis:** se deduce de la paridad, porque dos etiquetas iguales exigen que 4 divida al
+    orden, y 4 no divide a 6. Con el trío de R039, eso deja **solo Z6-II en D = 4, sin necesitar E6.** La única entrada que queda es
+    el propio orden seis; un subagente intenta deducirlo.
+  - Recontando familias con el índice completado: el modelo 000123 tiene una familia neta tipo Modelo Estándar, sin anomalía de
+    SU(3).
+
 ## 15 de diciembre de 2026 (séptima sesión) · Los vacíos del Modelo Estándar, casi estables
 
 **Qué se buscaba.** Los vacíos de R071 tienen exactamente el grupo del Modelo Estándar, pero sobrevivían términos peligrosos de grado

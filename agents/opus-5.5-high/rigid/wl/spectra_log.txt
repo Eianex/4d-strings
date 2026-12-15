@@ -1,0 +1,120 @@
+E6^4 E6 D5 D5 D4 (0, 0, 0, 0, 0, 0, 1, 2, 3, 3, 2, 1, 2, 2, 4, 0, 0, 0, 0, 0, 0, 0) fields 272 chiral 0 GS True anomalousU1 False {3: 272} 29s
+E6^4 E6 D5 D5 D4 (0, 0, 0, 0, 0, 0, 1, 2, 3, 3, 2, 1, 5, 5, 1, 3, 0, 0, 0, 0, 0, 0) fields 272 chiral 0 GS True anomalousU1 False {3: 272} 53s
+E6^4 E6 D5 D5 D4 (0, 0, 0, 0, 0, 0, 2, 4, 0, 0, 4, 2, 1, 1, 5, 3, 0, 0, 0, 0, 0, 0) fields 272 chiral 108 GS True anomalousU1 False {1: 81, 3: 191} 77s
+E6^4 E6 D5 A4 A4 (0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 4, 0, 0, 4, 2, 0, 0, 0, 0, 0, 0) fields 248 chiral 108 GS True anomalousU1 False {1: 54, 3: 194} 107s
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 2, 0, 0, 0, 4, 1, 5, 3, 0, 3, 0, 0, 0, 0, 0, 0) fields 288 chiral 96 GS True anomalousU1 False {1: 72, 3: 216} 141s
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 2, 0, 3, 0, 1, 1, 5, 3, 0, 3, 0, 0, 0, 0, 0, 0) fields 240 chiral 0 GS True anomalousU1 False {3: 240} 170s
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 2, 0, 3, 0, 1, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0) fields 240 chiral 108 GS True anomalousU1 False {1: 81, 3: 159} 198s
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 2, 2, 1, 2, 5, 1, 3, 3, 2, 1, 0, 0, 0, 0, 0, 0) fields 240 chiral 0 GS True anomalousU1 False {3: 240} 226s
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 2, 2, 1, 2, 5, 4, 0, 0, 2, 4, 0, 0, 0, 0, 0, 0) fields 240 chiral 108 GS True anomalousU1 False {1: 81, 3: 159} 254s
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 2, 2, 4, 2, 2, 1, 3, 3, 2, 1, 0, 0, 0, 0, 0, 0) fields 288 chiral 96 GS True anomalousU1 False {1: 72, 3: 216} 283s
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 0, 0, 3, 1, 1, 5, 3, 0, 3, 0, 0, 0, 0, 0, 0) fields 288 chiral 96 GS True anomalousU1 False {1: 72, 3: 216} 312s
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 0, 0, 3, 1, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0) fields 240 chiral 108 GS True anomalousU1 False {1: 81, 3: 159} 341s
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 0, 3, 3, 4, 1, 5, 3, 0, 3, 0, 0, 0, 0, 0, 0) fields 288 chiral 96 GS True anomalousU1 False {1: 72, 3: 216} 370s
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 0, 3, 3, 4, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0) fields 240 chiral 108 GS True anomalousU1 False {1: 81, 3: 159} 398s
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 2, 1, 5, 2, 1, 3, 3, 2, 1, 0, 0, 0, 0, 0, 0) fields 288 chiral 96 GS True anomalousU1 False {1: 72, 3: 216} 427s
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 2, 1, 5, 2, 4, 0, 0, 2, 4, 0, 0, 0, 0, 0, 0) fields 240 chiral 108 GS True anomalousU1 False {1: 81, 3: 159} 455s
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 2, 4, 5, 5, 1, 3, 3, 2, 1, 0, 0, 0, 0, 0, 0) fields 288 chiral 96 GS True anomalousU1 False {1: 72, 3: 216} 484s
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 2, 4, 5, 5, 4, 0, 0, 2, 4, 0, 0, 0, 0, 0, 0) fields 240 chiral 108 GS True anomalousU1 False {1: 81, 3: 159} 512s
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 1, 2, 2, 3, 1, 2, 2, 1, 4, 5, 0, 0, 0, 0, 2, 0) fields 240 chiral 0 GS True anomalousU1 False {3: 240} 544s
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 1, 2, 2, 3, 1, 2, 2, 4, 4, 2, 0, 0, 0, 0, 2, 0) fields 240 chiral 108 GS True anomalousU1 False {1: 81, 3: 159} 571s
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 1, 2, 2, 3, 1, 2, 5, 1, 4, 5, 0, 0, 0, 0, 2, 0) fields 240 chiral 0 GS True anomalousU1 False {3: 240} 599s
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 1, 2, 2, 3, 1, 2, 5, 4, 4, 2, 0, 0, 0, 0, 2, 0) fields 240 chiral 108 GS True anomalousU1 False {1: 81, 3: 159} 625s
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 1, 2, 5, 3, 4, 2, 2, 1, 4, 5, 0, 0, 0, 0, 2, 0) fields 240 chiral 0 GS True anomalousU1 False {3: 240} 653s
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 1, 2, 5, 3, 4, 2, 2, 4, 4, 2, 0, 0, 0, 0, 2, 0) fields 240 chiral 108 GS True anomalousU1 False {1: 81, 3: 159} 680s
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 1, 2, 5, 3, 4, 2, 5, 1, 4, 5, 0, 0, 0, 0, 2, 0) fields 240 chiral 108 GS True anomalousU1 False {1: 81, 3: 159} 706s
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 1, 2, 5, 3, 4, 2, 5, 4, 4, 2, 0, 0, 0, 0, 2, 0) fields 240 chiral 0 GS True anomalousU1 False {3: 240} 734s
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 2, 4, 1, 0, 5, 4, 1, 2, 2, 4, 0, 0, 0, 0, 1, 0) fields 240 chiral 0 GS True anomalousU1 False {3: 240} 761s
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 2, 4, 1, 0, 5, 4, 1, 5, 2, 1, 0, 0, 0, 0, 1, 0) fields 240 chiral 0 GS True anomalousU1 False {3: 240} 789s
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 2, 4, 1, 0, 5, 4, 4, 2, 2, 4, 0, 0, 0, 0, 1, 0) fields 240 chiral 108 GS True anomalousU1 False {1: 81, 3: 159} 816s
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 2, 4, 1, 0, 5, 4, 4, 5, 2, 1, 0, 0, 0, 0, 1, 0) fields 240 chiral 108 GS True anomalousU1 False {1: 81, 3: 159} 843s
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 2, 4, 4, 0, 2, 4, 1, 2, 2, 4, 0, 0, 0, 0, 1, 0) fields 240 chiral 108 GS True anomalousU1 False {1: 81, 3: 159} 870s
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 2, 4, 4, 0, 2, 4, 1, 5, 2, 1, 0, 0, 0, 0, 1, 0) fields 240 chiral 108 GS True anomalousU1 False {1: 81, 3: 159} 897s
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 2, 4, 4, 0, 2, 4, 4, 5, 2, 1, 0, 0, 0, 0, 1, 0) fields 240 chiral 108 GS True anomalousU1 False {1: 81, 3: 159} 924s
+A8^3 A8 A5 A3 A2 A1 A1 (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2, 4, 5, 2, 0, 0, 0, 0, 0, 0) fields 490 chiral 378 GS True anomalousU1 True {1: 146, 2: 162, 3: 166, 4: 16} 959s
+A8^3 A8 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 0, 2, 4, 0, 0, 0, 1, 2, 2, 3, 4, 0, 0, 0, 0, 0, 0) fields 328 chiral 216 GS True anomalousU1 False {1: 114, 3: 166, 4: 48} 988s
+A8^3 A8 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 0, 2, 4, 0, 0, 2, 5, 4, 0, 5, 0, 0, 0, 0, 0, 0, 0) fields 658 chiral 438 GS True anomalousU1 False {1: 276, 2: 138, 3: 220, 4: 24} 1023s
+A8^3 A8 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 0, 2, 4, 0, 0, 4, 3, 0, 4, 1, 2, 0, 0, 0, 0, 0, 0) fields 568 chiral 456 GS True anomalousU1 True {1: 258, 2: 120, 3: 166, 4: 24} 1059s
+A8^3 A7 A7 A2 A1 A1 A1 (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 2, 0, 4, 3, 0, 0, 0, 0, 0, 0) fields 648 chiral 488 GS True anomalousU1 True {1: 323, 2: 130, 3: 163, 4: 32} 1099s
+A8^3 A7 A7 A2 A1 A1 A1 (0, 0, 3, 0, 3, 0, 0, 0, 0, 0, 0, 3, 2, 0, 1, 3, 0, 0, 0, 0, 0, 0) fields 600 chiral 434 GS True anomalousU1 True {1: 245, 2: 82, 3: 193, 4: 80} 1134s
+A8^3 A7 A7 A2 A1 A1 A1 (0, 0, 3, 0, 3, 0, 0, 0, 0, 0, 3, 3, 2, 0, 1, 0, 0, 0, 0, 0, 0, 0) fields 600 chiral 434 GS True anomalousU1 True {1: 245, 2: 82, 3: 193, 4: 80} 1169s
+A8^3 A6 A6 A6 (0, 0, 3, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 3, 0, 2, 0, 0, 0, 0, 2, 0) fields 420 chiral 420 GS True anomalousU1 True {1: 168, 2: 42, 3: 84, 4: 126} 1207s
+A8^3 A6 A6 A6 (0, 0, 3, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 3, 0, 5, 0, 0, 0, 0, 2, 0) fields 420 chiral 420 GS True anomalousU1 True {1: 168, 2: 42, 3: 84, 4: 126} 1241s
+A8^3 A6 A6 A6 (2, 4, 1, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 2, 0, 0, 0, 2, 4, 2, 0) fields 336 chiral 252 GS True anomalousU1 True {1: 98, 2: 42, 3: 126, 4: 70} 1271s
+A8^3 A6 A6 A6 (2, 4, 1, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 2, 3, 0, 0, 2, 4, 2, 0) fields 336 chiral 252 GS True anomalousU1 True {1: 98, 2: 42, 3: 126, 4: 70} 1301s
+A8^3 A6 A6 A6 (2, 4, 3, 2, 4, 2, 0, 4, 4, 0, 2, 4, 2, 5, 2, 1, 0, 0, 2, 4, 2, 0) fields 336 chiral 252 GS True anomalousU1 True {1: 98, 2: 42, 3: 126, 4: 70} 1332s
+A8^3 A6 A6 A6 (2, 4, 3, 2, 4, 2, 0, 4, 4, 0, 2, 4, 2, 5, 2, 4, 0, 0, 2, 4, 2, 0) fields 336 chiral 252 GS True anomalousU1 True {1: 98, 2: 42, 3: 126, 4: 70} 1362s
+A8^3 A6 A6 A6 (2, 4, 5, 4, 2, 4, 0, 2, 2, 2, 4, 2, 4, 3, 2, 0, 0, 0, 2, 4, 0, 0) fields 336 chiral 252 GS True anomalousU1 True {1: 98, 2: 42, 3: 126, 4: 70} 1393s
+A8^3 A6 A6 A6 (2, 4, 5, 4, 2, 4, 0, 2, 2, 2, 4, 2, 4, 3, 2, 3, 0, 0, 2, 4, 0, 0) fields 336 chiral 252 GS True anomalousU1 True {1: 98, 2: 42, 3: 126, 4: 70} 1423s
+A8^3 A8 A5 A5 (0, 0, 0, 3, 0, 3, 0, 3, 0, 3, 0, 0, 0, 0, 3, 1, 0, 0, 1, 0, 3, 0) fields 444 chiral 432 GS True anomalousU1 False {1: 324, 3: 120} 1464s
+A8^3 A8 A5 A5 (0, 0, 0, 3, 0, 3, 0, 3, 0, 3, 2, 4, 0, 2, 1, 1, 0, 0, 1, 0, 3, 0) fields 552 chiral 540 GS True anomalousU1 True {1: 270, 2: 54, 3: 120, 4: 108} 1498s
+A8^3 A8 A5 A5 (0, 0, 0, 3, 0, 3, 0, 3, 0, 3, 2, 4, 0, 2, 1, 3, 0, 0, 0, 0, 3, 0) fields 228 chiral 0 GS True anomalousU1 False {3: 228} 1525s
+A8^3 A8 A5 A5 (0, 0, 0, 3, 0, 3, 0, 3, 0, 3, 2, 4, 0, 2, 1, 5, 0, 0, 2, 0, 3, 0) fields 616 chiral 604 GS True anomalousU1 True {1: 262, 2: 86, 3: 120, 4: 148} 1561s
+A8^3 A8 A4 A4 A1 A1 (0, 1, 2, 4, 2, 0, 0, 0, 0, 0, 1, 4, 3, 1, 5, 2, 0, 0, 2, 4, 2, 0) fields 442 chiral 422 GS True anomalousU1 True {1: 236, 2: 46, 3: 116, 4: 44} 1602s
+A8^3 A8 A4 A4 A1 A1 (0, 1, 2, 4, 2, 0, 0, 0, 0, 0, 3, 4, 5, 1, 5, 0, 0, 0, 2, 4, 0, 0) fields 332 chiral 240 GS True anomalousU1 True {1: 140, 3: 152, 4: 40} 1636s
+A8^3 A8 A4 A4 A1 A1 (0, 1, 2, 4, 2, 0, 0, 0, 0, 0, 5, 4, 1, 1, 5, 4, 0, 0, 2, 4, 1, 0) fields 364 chiral 254 GS True anomalousU1 True {1: 111, 2: 52, 3: 161, 4: 40} 1668s
+A8^3 A8 A4 A4 A1 A1 (0, 1, 4, 2, 4, 0, 0, 0, 0, 0, 1, 2, 5, 5, 1, 2, 0, 0, 2, 4, 1, 0) fields 332 chiral 240 GS True anomalousU1 True {1: 140, 3: 152, 4: 40} 1701s
+A8^3 A8 A4 A4 A1 A1 (0, 1, 4, 2, 4, 0, 0, 0, 0, 0, 3, 2, 1, 5, 1, 0, 0, 0, 2, 4, 2, 0) fields 442 chiral 422 GS True anomalousU1 True {1: 236, 2: 46, 3: 116, 4: 44} 1739s
+A8^3 A8 A4 A4 A1 A1 (0, 1, 4, 2, 4, 0, 0, 0, 0, 0, 5, 2, 3, 5, 1, 4, 0, 0, 2, 4, 0, 0) fields 364 chiral 254 GS True anomalousU1 True {1: 111, 2: 52, 3: 161, 4: 40} 1771s
+A8^3 A8 A4 A4 A1 A1 (0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 3, 3, 2, 0, 0, 0, 0, 2, 0) fields 562 chiral 512 GS True anomalousU1 True {1: 261, 2: 94, 3: 131, 4: 76} 1809s
+A8^3 A6 A6 A5 A1 (0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 1, 2, 3, 0, 4, 5, 0, 0, 0, 0, 0, 0) fields 380 chiral 336 GS True anomalousU1 False {1: 168, 3: 128, 4: 84} 1851s
+A8^3 A7 A5 A5 (0, 0, 0, 3, 0, 3, 0, 3, 0, 3, 2, 4, 0, 0, 2, 4, 0, 0, 0, 0, 0, 0) fields 308 chiral 222 GS True anomalousU1 False {1: 174, 2: 12, 3: 122} 1889s
+A8^3 A7 A5 A5 (0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3, 0, 4, 5, 0, 0, 0, 0, 3, 3) fields 236 chiral 156 GS True anomalousU1 False {1: 78, 3: 146, 4: 12} 1921s
+A8^3 A7 A5 A5 (0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 1, 2, 3, 0, 4, 5, 0, 0, 0, 0, 3, 3) fields 332 chiral 294 GS True anomalousU1 False {1: 195, 3: 125, 4: 12} 1957s
+A8^3 A7 A5 A5 (2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3, 0, 4, 5, 0, 4, 0, 0, 5, 3) fields 436 chiral 416 GS True anomalousU1 True {1: 304, 2: 16, 3: 116} 1996s
+A8^3 A7 A5 A5 (2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 3, 0, 0, 3, 0, 4, 0, 0, 5, 3) fields 236 chiral 156 GS True anomalousU1 False {1: 78, 3: 146, 4: 12} 2028s
+A8^3 A7 A5 A5 (2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 5, 4, 3, 0, 2, 1, 0, 4, 0, 0, 5, 3) fields 484 chiral 392 GS True anomalousU1 True {1: 216, 2: 76, 3: 152, 4: 40} 2066s
+A8^3 A7 A5 A5 (2, 1, 0, 3, 0, 3, 0, 3, 0, 3, 1, 2, 3, 0, 4, 5, 0, 4, 0, 0, 5, 3) fields 416 chiral 408 GS True anomalousU1 True {1: 290, 3: 110, 4: 16} 2105s
+A8^3 A7 A5 A5 (2, 1, 0, 3, 0, 3, 0, 3, 0, 3, 3, 0, 3, 0, 0, 3, 0, 4, 0, 0, 5, 3) fields 332 chiral 294 GS True anomalousU1 False {1: 195, 3: 125, 4: 12} 2142s
+A8^3 A7 A5 A5 (2, 1, 0, 3, 0, 3, 0, 3, 0, 3, 5, 4, 3, 0, 2, 1, 0, 4, 0, 0, 5, 3) fields 392 chiral 240 GS True anomalousU1 True {1: 94, 2: 60, 3: 182, 4: 56} 2175s
+A8^3 A7 A5 A5 (2, 4, 0, 3, 0, 3, 0, 3, 0, 3, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 2, 0) fields 308 chiral 222 GS True anomalousU1 False {1: 174, 2: 12, 3: 122} 2208s
+A8^3 A7 A5 A5 (2, 4, 0, 3, 0, 3, 0, 3, 0, 3, 2, 4, 0, 0, 2, 4, 0, 4, 0, 0, 2, 0) fields 484 chiral 398 GS True anomalousU1 True {1: 246, 2: 100, 3: 122, 4: 16} 2245s
+A8^3 A7 A5 A5 (2, 4, 0, 3, 0, 3, 0, 3, 0, 3, 4, 2, 0, 0, 4, 2, 0, 4, 0, 0, 2, 0) fields 212 chiral 54 GS True anomalousU1 False {1: 38, 3: 158, 4: 16} 2274s
+A8^3 A7 A6 A3 A2 (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 0, 0, 3, 0, 0, 0, 0, 0, 0) fields 630 chiral 478 GS True anomalousU1 True {1: 310, 2: 98, 3: 182, 4: 40} 2322s
+A8^3 A7 A6 A3 A2 (0, 0, 3, 0, 3, 0, 0, 0, 0, 0, 1, 1, 0, 3, 0, 3, 0, 0, 0, 0, 0, 0) fields 596 chiral 522 GS True anomalousU1 True {1: 315, 2: 42, 3: 143, 4: 96} 2367s
+A8^3 A7 A6 A3 A2 (0, 0, 3, 0, 3, 0, 0, 0, 0, 0, 1, 1, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0) fields 566 chiral 414 GS True anomalousU1 True {1: 246, 2: 66, 3: 182, 4: 72} 2410s
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 4, 3, 3, 5, 5, 0, 0, 2, 0, 0, 0) fields 264 chiral 120 GS True anomalousU1 False {1: 42, 3: 174, 4: 48} 2453s
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 0, 0, 3, 0, 3, 0, 0, 1, 4, 3, 3, 5, 5, 0, 0, 2, 0, 0, 0) fields 348 chiral 192 GS True anomalousU1 False {1: 120, 2: 48, 3: 180} 2493s
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 0, 0, 3, 0, 3, 0, 0, 2, 2, 0, 0, 4, 4, 0, 0, 1, 0, 0, 0) fields 336 chiral 264 GS True anomalousU1 False {1: 150, 3: 138, 4: 48} 2533s
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 0, 2, 4, 2, 0, 1, 2, 1, 1, 5, 3, 0, 0, 0, 0, 0, 0) fields 452 chiral 320 GS True anomalousU1 True {1: 156, 2: 88, 3: 168, 4: 40} 2576s
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 0, 2, 4, 2, 0, 3, 4, 1, 1, 3, 1, 0, 0, 1, 0, 0, 0) fields 386 chiral 254 GS True anomalousU1 True {1: 120, 2: 82, 3: 168, 4: 16} 2615s
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 0, 2, 4, 2, 0, 5, 0, 1, 1, 1, 5, 0, 0, 2, 0, 0, 0) fields 526 chiral 334 GS True anomalousU1 True {1: 214, 2: 74, 3: 198, 4: 40} 2658s
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 3, 2, 1, 2, 0, 0, 4, 4, 4, 0, 4, 0, 0, 1, 0, 0, 0) fields 458 chiral 398 GS True anomalousU1 True {1: 228, 2: 82, 3: 132, 4: 16} 2701s
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 3, 2, 1, 2, 0, 1, 2, 1, 1, 5, 3, 0, 0, 0, 0, 0, 0) fields 428 chiral 278 GS True anomalousU1 True {1: 123, 2: 112, 3: 177, 4: 16} 2742s
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 3, 2, 1, 2, 0, 2, 0, 4, 4, 4, 2, 0, 0, 2, 0, 0, 0) fields 594 chiral 438 GS True anomalousU1 True {1: 300, 2: 90, 3: 180, 4: 24} 2787s
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 3, 2, 1, 2, 0, 3, 4, 1, 1, 3, 1, 0, 0, 1, 0, 0, 0) fields 508 chiral 358 GS True anomalousU1 True {1: 233, 2: 98, 3: 177} 2831s
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 3, 2, 1, 2, 0, 4, 2, 4, 4, 2, 0, 0, 0, 0, 0, 0, 0) fields 520 chiral 424 GS True anomalousU1 True {1: 242, 2: 104, 3: 150, 4: 24} 2876s
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 3, 2, 1, 2, 0, 5, 0, 1, 1, 1, 5, 0, 0, 2, 0, 0, 0) fields 568 chiral 370 GS True anomalousU1 True {1: 253, 2: 98, 3: 201, 4: 16} 2920s
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3, 0, 4, 2, 0, 0, 2, 0, 0, 0) fields 216 chiral 24 GS True anomalousU1 False {1: 18, 3: 198} 2952s
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 1, 2, 0, 3, 4, 5, 0, 0, 2, 0, 0, 0) fields 288 chiral 168 GS True anomalousU1 False {1: 126, 3: 162} 2983s
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 2, 4, 3, 3, 2, 1, 0, 0, 1, 0, 0, 0) fields 288 chiral 168 GS True anomalousU1 False {1: 126, 3: 162} 3014s
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 0, 1, 0, 3, 0, 0, 0, 0, 0, 1, 0, 0, 0) fields 436 chiral 328 GS True anomalousU1 True {1: 176, 2: 68, 3: 156, 4: 36} 3048s
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 0, 3, 4, 3, 0, 2, 4, 0, 0, 2, 0, 0, 0) fields 444 chiral 336 GS True anomalousU1 True {1: 188, 2: 72, 3: 156, 4: 28} 3081s
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 0, 5, 2, 3, 0, 4, 2, 0, 0, 0, 0, 0, 0) fields 288 chiral 168 GS True anomalousU1 False {1: 126, 3: 162} 3113s
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 3, 0, 4, 3, 3, 2, 1, 0, 0, 2, 0, 0, 0) fields 388 chiral 280 GS True anomalousU1 True {1: 132, 2: 44, 3: 156, 4: 56} 3144s
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 3, 1, 0, 0, 3, 0, 3, 0, 0, 1, 0, 0, 0) fields 436 chiral 328 GS True anomalousU1 True {1: 176, 2: 68, 3: 156, 4: 36} 3178s
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 3, 2, 2, 3, 3, 4, 5, 0, 0, 0, 0, 0, 0) fields 288 chiral 168 GS True anomalousU1 False {1: 126, 3: 162} 3209s
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 3, 3, 4, 0, 3, 2, 1, 0, 0, 2, 0, 0, 0) fields 444 chiral 336 GS True anomalousU1 True {1: 188, 2: 72, 3: 156, 4: 28} 3242s
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 3, 4, 0, 3, 3, 0, 3, 0, 0, 1, 0, 0, 0) fields 420 chiral 240 GS True anomalousU1 True {1: 124, 2: 96, 3: 192, 4: 8} 3273s
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 3, 5, 2, 0, 3, 4, 5, 0, 0, 0, 0, 0, 0) fields 216 chiral 24 GS True anomalousU1 False {1: 18, 3: 198} 3301s
+A8^3 A7 A4 A4 A2 A2 (0, 0, 3, 1, 3, 3, 2, 1, 0, 0, 0, 2, 0, 0, 4, 4, 0, 0, 1, 0, 0, 0) fields 300 chiral 192 GS True anomalousU1 False {1: 96, 3: 156, 4: 48} 3338s
+A8^3 A7 A4 A4 A2 A2 (0, 0, 3, 1, 3, 3, 2, 1, 0, 0, 2, 0, 4, 4, 4, 2, 0, 0, 2, 0, 0, 0) fields 532 chiral 394 GS True anomalousU1 True {1: 247, 2: 50, 3: 171, 4: 64} 3373s
+A8^3 A7 A4 A4 A2 A2 (0, 0, 3, 1, 3, 3, 2, 1, 0, 0, 4, 4, 2, 2, 4, 0, 0, 0, 0, 0, 0, 0) fields 384 chiral 294 GS True anomalousU1 False {1: 177, 2: 60, 3: 147} 3408s
+A8^3 A7 A4 A4 A2 A2 (0, 0, 3, 3, 3, 3, 0, 3, 0, 0, 2, 4, 4, 4, 0, 4, 0, 0, 1, 0, 0, 0) fields 532 chiral 394 GS True anomalousU1 True {1: 247, 2: 50, 3: 171, 4: 64} 3444s
+A8^3 A6 A6 A4 A1 A1 (0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 1, 2, 3, 3, 3, 3, 0, 0, 0, 0, 2, 0) fields 434 chiral 398 GS True anomalousU1 True {1: 247, 2: 58, 3: 93, 4: 36} 3491s
+A8^3 A6 A6 A4 A1 A1 (0, 0, 2, 2, 4, 0, 0, 0, 0, 0, 3, 4, 3, 3, 5, 5, 0, 0, 0, 0, 2, 0) fields 434 chiral 398 GS True anomalousU1 True {1: 247, 2: 58, 3: 93, 4: 36} 3534s
+A8^3 A6 A6 A4 A1 A1 (2, 4, 2, 2, 2, 2, 4, 0, 2, 4, 3, 2, 1, 1, 5, 3, 0, 0, 2, 4, 1, 0) fields 432 chiral 306 GS True anomalousU1 True {1: 164, 2: 102, 3: 138, 4: 28} 3574s
+A8^3 A6 A6 A4 A1 A1 (2, 4, 4, 2, 0, 2, 4, 0, 2, 4, 5, 4, 1, 1, 1, 5, 0, 0, 2, 4, 1, 0) fields 268 chiral 166 GS True anomalousU1 True {1: 134, 2: 8, 3: 126} 3612s
+A8^3 A6 A6 A3 A3 (0, 0, 0, 1, 0, 2, 4, 0, 2, 4, 4, 2, 0, 0, 0, 0, 2, 0, 4, 0, 0, 4) fields 402 chiral 366 GS True anomalousU1 True {1: 211, 2: 42, 3: 93, 4: 56} 3656s
+A8^3 A6 A6 A3 A3 (0, 0, 1, 0, 2, 4, 2, 0, 4, 2, 2, 3, 4, 0, 0, 0, 4, 0, 2, 0, 0, 2) fields 420 chiral 378 GS True anomalousU1 True {1: 199, 2: 54, 3: 123, 4: 44} 3696s
+A8^3 A6 A6 A3 A3 (0, 0, 1, 1, 2, 2, 4, 0, 2, 4, 4, 1, 4, 0, 0, 0, 2, 0, 4, 0, 0, 4) fields 494 chiral 440 GS True anomalousU1 True {1: 267, 2: 70, 3: 129, 4: 28} 3740s
+A8^3 A6 A6 A3 A3 (0, 0, 1, 1, 2, 4, 2, 0, 4, 2, 2, 3, 4, 0, 0, 0, 4, 0, 2, 0, 0, 2) fields 420 chiral 378 GS True anomalousU1 True {1: 199, 2: 54, 3: 123, 4: 44} 3781s
+A8^3 A6 A6 A3 A3 (0, 0, 1, 3, 2, 4, 2, 0, 4, 2, 2, 3, 4, 0, 0, 0, 4, 0, 2, 0, 0, 2) fields 420 chiral 378 GS True anomalousU1 True {1: 199, 2: 54, 3: 123, 4: 44} 3822s
+A8^3 A6 A6 A3 A3 (0, 0, 1, 4, 2, 2, 4, 0, 2, 4, 4, 1, 4, 0, 0, 0, 2, 0, 4, 0, 0, 4) fields 494 chiral 440 GS True anomalousU1 True {1: 267, 2: 70, 3: 129, 4: 28} 3865s
+A8^3 A6 A6 A3 A3 (0, 0, 1, 4, 2, 4, 2, 0, 4, 2, 2, 3, 4, 0, 0, 0, 4, 0, 2, 0, 0, 2) fields 420 chiral 378 GS True anomalousU1 True {1: 199, 2: 54, 3: 123, 4: 44} 3906s
+A8^3 A6 A6 A3 A3 (0, 0, 2, 3, 4, 2, 4, 0, 2, 4, 4, 0, 2, 0, 0, 0, 2, 0, 4, 0, 0, 4) fields 402 chiral 366 GS True anomalousU1 True {1: 211, 2: 42, 3: 93, 4: 56} 3947s
+A8^3 A6 A6 A3 A3 (0, 0, 2, 5, 4, 2, 4, 0, 2, 4, 4, 0, 2, 0, 0, 0, 2, 0, 4, 0, 0, 4) fields 402 chiral 366 GS True anomalousU1 True {1: 211, 2: 42, 3: 93, 4: 56} 3989s
+A8^3 A6 A6 A3 A3 (0, 0, 2, 5, 4, 4, 2, 0, 4, 2, 2, 2, 2, 0, 0, 0, 4, 0, 2, 0, 0, 2) fields 402 chiral 366 GS True anomalousU1 True {1: 211, 2: 42, 3: 93, 4: 56} 4028s
+A8^3 A6 A6 A3 A3 (0, 0, 3, 1, 0, 2, 4, 0, 2, 4, 4, 5, 0, 0, 0, 0, 2, 0, 4, 0, 0, 4) fields 494 chiral 440 GS True anomalousU1 True {1: 267, 2: 70, 3: 129, 4: 28} 4072s
+A8^3 A6 A6 A3 A3 (0, 0, 3, 2, 0, 4, 2, 0, 4, 2, 2, 1, 0, 0, 0, 0, 4, 0, 2, 0, 0, 2) fields 494 chiral 440 GS True anomalousU1 True {1: 267, 2: 70, 3: 129, 4: 28} 4116s
+done 4116s

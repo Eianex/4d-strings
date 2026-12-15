@@ -438,3 +438,19 @@ evidence = [
   "tests/test_rigid_vi_nonabelian.py",
   "notes/rigid-vi-nonabelian.md",
 ]
+
+[[result]]
+id = "R069"
+title = "Discrete Wilson lines of the rigid Z6-II model (Z3 x Z2^2) are the glue of the Narain lattice: new Wilson lines = new gauge lattice (complement of A2(2) in a Niemeier lattice); 107 new models (96 chiral, all GS-anomaly-consistent) on 12 A8^3 and 4 E6^4 backgrounds, 13 with three families from a regular embedding, and a rigid E6 x SO(10) x SU(5)^2 x U(1)^3 model with exactly 4 x 27"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R016", "R045", "R066"]
+claim_issue = 185
+assumptions = ["rigidity = central left shifts only (rotations, permutations, non-central shifts create moduli)", "plane survey up to an invariant: E8^3, A8^3, E6^4, A5^4D4 complete, A2^12 partial, other Niemeier lattices untouched", "hypercharge and wall tests for the 13 three-family models not done"]
+evidence = [
+  "tests/test_rigid_wilson_lines.py",
+  "notes/rigid-wilson-lines.md",
+  "src/strings4d/rigid_wilson_lines.py",
+]

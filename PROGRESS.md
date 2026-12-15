@@ -4,6 +4,33 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 (quinta sesión) · Líneas de Wilson: 96 modelos quirales nuevos, 13 con tres familias
+
+**Qué se buscaba.** Todos los caminos al Modelo Estándar con desplazamientos puros chocan con los muros A y B, que vienen de la lista de
+partículas sin masa. En los orbifolds habituales esa lista se cambia con «líneas de Wilson»: un giro extra en el grupo de fuerzas
+asociado a cada vuelta de la cuerda por la parte interna. La pregunta era si nuestro modelo rígido las admite (R069, issue #185,
+trabajo de un subagente).
+
+**Resultados** (*comprobado por código, aritmética exacta*, salvo donde se indica).
+- Las traslaciones internas compatibles con el giro forman un grupo de 12 elementos: una línea de Wilson de orden 3 y dos de orden 2,
+  la regla estándar de Z6-II.
+- **En el modelo rígido, las líneas de Wilson ya están dentro de la red.** Son el «pegado» de la red de Narain: los 12 puntos fijos del
+  primer sector torcido son las 12 clases de pegado. Con la red fija no hay nada nuevo, y los 20 modelos conocidos ya incluyen todas
+  sus líneas de Wilson.
+- **Líneas de Wilson nuevas = red nueva.** Cada red de fuerzas posible es el complemento de un plano A2(2) dentro de una de las 24
+  redes de Niemeier (las redes pares unimodulares de dimensión 24), con pegado único.
+- Sin líneas de Wilson no hay quiralidad: en E8³ no existe ningún desplazamiento de orden 6 válido.
+- **107 modelos nuevos, 96 quirales**, en 12 redes nuevas de tipo A8³ y 4 de tipo E6⁴. Todos cumplen la integralidad y tienen
+  anomalías de la forma de Green–Schwarz.
+- **Por primera vez salen tres familias con una inmersión regular:** 13 modelos en 6 redes A8³. En la red original era imposible.
+  Uno de ellos no tiene U(1) anómalo, es decir, no tiene término FI que fuerce vevs.
+- Un modelo E6 rígido con exactamente 4 × 27 (cuatro familias de la unificación E6). Ahí el muro A vuelve más fuerte: los términos D
+  apagan toda vev en los 27, y E6 entero sobrevive.
+
+**Qué falta.** Buscar la hipercarga y probar los muros en los 13 modelos de tres familias. La búsqueda exacta no terminó porque el
+espacio de hipercargas tiene 19 dimensiones. Un subagente lo hace ahora por multipletes, empezando por el modelo sin FI. Otro termina
+la prueba de imposibilidad para la red original.
+
 ## 15 de diciembre de 2026 (cuarta sesión) · El color «diagonal» tampoco salta los muros
 
 **Qué se buscaba.** Hasta ahora, los tres colores de los quarks vivían dentro de un solo bloque del grupo (una inmersión «regular»).

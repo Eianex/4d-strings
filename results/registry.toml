@@ -1039,3 +1039,18 @@ depends_on = ["R083", "R085", "R080"]
 claim_issue = 205
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Visible charges only; global sign is the helicity convention; no hypercharge search"]
 evidence = ["tests/test_other_completions.py::test_completed_family_content", "notes/other-completions.md"]
+
+[[result]]
+id = "R073"
+title = "Complete census of rigid Z6-II Wilson-line backgrounds: 382 A2(2)-plane orbits (381 in the 23 rooted Niemeier lattices + 1 in Leech, certified by orbit-size sums), 4411 level-matched order-6 models on 229 backgrounds (4348 chiral, all Green-Schwarz), 1592 with three families in a regular embedding (1581 new, 93 backgrounds), 107 without anomalous U(1); A7^2D5^2 #25 has exactly 3 quark families and both wall flags off"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R069", "R071"]
+claim_issue = 208
+assumptions = ["rigidity = central left shifts; backgrounds = A2(2) planes in Niemeier lattices", "A2^12 #6 and A1^24 #3 not enumerated (too large); Leech models not enumerated; GS checked on 6 random directions per model", "wall flags are group theory only; diagonal colour not scanned; equal-spectrum orbits not identified"]
+evidence = [
+  "tests/test_rigid_lattice_census.py",
+  "notes/rigid-lattice-census.md",
+]

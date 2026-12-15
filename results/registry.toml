@@ -1543,3 +1543,67 @@ evidence = [
   "tests/test_twistor_link.py",
   "notes/twistor-link.md",
 ]
+
+[[result]]
+id = "R146"
+title = "K3 twining genera for symplectic automorphisms 1A, 2A, 3A, 6A computed by fixed-point localisation: phi_g(tau, 0) = m1 = 24, 8, 6, 2; equal to (m1/12) phi_{0,1} + T_g phi_{-2,1} with T_6A = -(1/6) phi_2^(2) - (1/2) phi_2^(3) + (5/2) phi_2^(6) (the Cheng / GHV form); summing all twisted-twining sectors returns K3 exactly"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R143"]
+claim_issue = 268
+assumptions = ["geometric symplectic automorphisms with Nikulin's fixed-point data", "exact arithmetic in Q(omega) to O(q^3)"]
+evidence = [
+  "tests/test_twistor_k3.py::test_index_is_fixed_strands",
+  "tests/test_twistor_k3.py::test_matches_eta_quotient_form",
+  "tests/test_twistor_k3.py::test_orbifold_returns_k3",
+  "notes/twistor-k3.md",
+]
+
+[[result]]
+id = "R147"
+title = "The K3 twining genus of g^k vanishes identically at z = k/N; N = 4 plus this zero fixes the whole twining genus (m1 = 2|1 - zeta_N|^2, so 2 for N = 6), and on all powers forces exactly the P1 shapes 1^24, 1^8 2^8, 1^6 3^6, 1^4 2^2 4^4, 6A with twisted vacuum -1/N: P1 and A2' become one modular statement (the K3 piece, the 6A point, A2' and 6 | N remain choices)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R146", "R143", "R121"]
+claim_issue = 269
+assumptions = ["the internal theory contains a c = 6 N = 4 piece (K3) with an N = 4-preserving symmetry of order N", "A2' (D - 2 = twisted Witten index) is still an ansatz", "zero-count of index-1 Jacobi forms is standard theory"]
+evidence = [
+  "tests/test_twistor_k3.py::test_zero_at_one_over_n",
+  "tests/test_twistor_k3.py::test_zero_and_n4_fix_the_genus",
+  "tests/test_twistor_k3.py::test_zero_condition_gives_p1_shapes",
+  "notes/twistor-k3.md",
+]
+
+[[result]]
+id = "R148"
+title = "6A-twisted sector of K3 (S-transform): exactly 2 RR ground states (one per fixed point), so A2' reads D - 2 = dimension of the twisted ground states; lowest NS state at h = 1/N (energy -1/12 for 6A at c = 6); P1's -1/6 holds exactly in the c = 24 normalisation of the 24 RR ground states second-quantized (eta_g), not in the c = 6 theory"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R146", "R147"]
+claim_issue = 270
+assumptions = ["24 bosons identified with H*(K3) as in R143 and CHL models"]
+evidence = [
+  "tests/test_twistor_k3.py::test_twisted_sector",
+  "notes/twistor-k3.md",
+]
+
+[[result]]
+id = "R149"
+title = "'The internal theory is K3' stays a choice: D = 4 needs right internal c = 9, so K3 must come with a c = 3 piece (K3 x T^2, the CHL setting); the cubic Gepner point (1)^6 carries the 1/6 + 1/3 = 1/2 channel and an N = 4-preserving symmetry of order 6 = 2 x 3 with exactly the 6A traces on the 24 RR ground states"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R120", "R146", "R147"]
+claim_issue = 271
+assumptions = ["the Gepner symmetry acts trivially on the two twisted-sector ground states and by sgn(sigma) on d^6x (to be checked with the LG orbifold elliptic genus)", "N = 4 in the intrinsic frame is not derived"]
+evidence = [
+  "tests/test_twistor_k3.py::test_gepner_cubic_point",
+  "notes/twistor-k3.md",
+]

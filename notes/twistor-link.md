@@ -386,6 +386,9 @@ son de otra naturaleza (permutaciones decoradas). Estado: **sin vínculo encontr
 | Raíces del fibrado canónico (r-espín, §2.4) | Escribir el canal 1/6 + 1/3 = 1/2 como una condición sobre raíces sextas de K en una curva (2-espín × 3-espín) y comprobar, en género 1, si la invariancia modular de esos fibrados reproduce E_g = −1/6. |
 | Autodualidad y giros de un solo factor SL(2) (§1.4) | Comprobar si el giro derecho Z₆-II, v = (1/6, 1/3, −1/2), se descompone en rotaciones de un solo factor en cada plano y si eso fuerza la cuenta de ciclos fijos a la izquierda. |
 
+> **Hecho (R146–R149, [nota](twistor-k3.md)).** La primera fila está calculada: P1 y A2′ son
+> un solo enunciado modular (el cero del género torcido en z = 1/N); K3 sigue siendo una elección.
+
 **Lo más prometedor** es la primera fila. Es un cálculo cerrado con funciones eta (sin elegir
 nada a mano) que diría si «D − 2 = m₁» y «vacío −1/N» son el mismo enunciado modular sobre K3.
 Si lo son, A2 dejaría de ser un ansatz suelto y pasaría a ser la elección de K3 como teoría

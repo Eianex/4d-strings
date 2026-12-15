@@ -29,3 +29,13 @@ Scratch scripts behind notes/d4-rigidity.md §5 (not part of the test suite).
   second stage Pati–Salam → SM. Lists the SU(3)×SU(2)_L singlets with Y = 0 (`ps2`), the multiplet content
   under SU(6)×SU(2)²×SU(6)_h (`ps3`), the three 15̄+15 extensions with their relations and charge test (`ps4`),
   and the T3_R / B−L / extra-U(1) table behind the D-term obstruction (`ps5`).
+
+## Vacuum survey (session 21, notes/rigid-vacuum-survey.md)
+
+- `survey.py`: one script for the whole survey, in exact arithmetic. Subcommands `fields`, `sample`
+  (the root-difference-free sampler of `indep.py`), `analyse` (D-flatness, unbroken group, exact irrep
+  decomposition of the net chiral content, the F-flatness charge test of `fsafe.py`), `sm` (search for any
+  hypercharge in the commutant that gives n SM families, over regular and diagonal-SU(2) embeddings) and
+  `table`. Pickles go to `local/scratch/vacsurvey/` (ignored by git).
+- `survey_table.log`: classes IV–VII, 4 seeds × 300 trials each, plus the class-VI vacua with degree ≥ 6
+  sources. `survey_classV_members.log`: the 11 other class-V shifts with seed 201, all identical.

@@ -4,6 +4,30 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 (sexta sesión) · Primeros vacíos rígidos con exactamente el grupo del Modelo Estándar y tres familias
+
+**Qué se buscaba.** R069 encontró modelos rígidos nuevos (redes con líneas de Wilson) con tres familias en una inmersión regular. Aquí
+se buscó en ellos la hipercarga y un vacío concreto (R071, issue #189, trabajo de un subagente). Corrección a R069: los modelos con tres
+familias son 15, no 13.
+
+**Resultados** (*comprobado por código, aritmética exacta*, salvo el modelo 14, comprobado con un script de borrador).
+- **Modelo 12** (red A8 A5 A3 A2 A1², sin U(1) anómalo, es decir, sin término FI). Con 18 vevs de pesos enteros el vacío es exactamente
+  D-plano, y el grupo que queda sin romper es **exactamente SU(3) × SU(2) × U(1)_Y** por un SU(3) oculto, bajo el que nada es quiral.
+  El contenido quiral neto son **exactamente tres familias**. La hipercarga tiene k_Y = 5/3, así que sin²θ_W = 3/8 a la escala de la
+  cuerda, el valor de la gran unificación clásica. Ningún término peligroso del superpotencial hasta grado 6; sobreviven dos de grado 7.
+  Hay exóticos vectoriales, algunos con carga eléctrica fraccionaria.
+- **Modelo 13** (red A8 A5 A5). 18 vevs cancelan exactamente el término FI, y el grupo que queda es **exactamente el del Modelo
+  Estándar**, sin nada oculto ni U(1) de más. Tres familias exactas, y todos los exóticos tienen carga entera. Aquí k_Y = 17/3 y
+  sin²θ_W = 3/20. No hay términos peligrosos cúbicos, pero sobreviven siete de grado 4.
+- **Modelo 14.** Modelo Estándar por un SU(2) oculto, k_Y = 14/3, primeros términos peligrosos en grado 5.
+- Los demás casos chocan con los muros de siempre (SU(5) que sobrevive, U(1) de más, o un FI que no se puede cancelar).
+
+**Qué significa.** Es la primera vez en este proyecto que un modelo rígido, sin dimensiones extra geométricas, llega a un vacío con
+exactamente el grupo del Modelo Estándar y tres familias. **No está demostrado que sea un vacío completo:** los términos de grado alto
+(7, 4 y 5) podrían desestabilizarlo si sus coeficientes no se anulan. Tampoco se han calculado las masas de los exóticos, los
+dobletes de Higgs, los acoplamientos de Yukawa ni la evolución de sin²θ_W hasta la escala del bosón Z. Un subagente trabaja ahora en
+todo eso.
+
 ## 15 de diciembre de 2026 (quinta sesión) · Líneas de Wilson: 96 modelos quirales nuevos, 13 con tres familias
 
 **Qué se buscaba.** Todos los caminos al Modelo Estándar con desplazamientos puros chocan con los muros A y B, que vienen de la lista de

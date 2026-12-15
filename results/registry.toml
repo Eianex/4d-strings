@@ -469,3 +469,18 @@ evidence = [
   "tests/test_rigid_shift_nogo.py",
   "notes/rigid-shift-nogo.md",
 ]
+
+[[result]]
+id = "R071"
+title = "First rigid vacua with unbroken group exactly SU(3)xSU(2)xU(1)_Y (x hidden) and exactly three net families: Wilson-line model 12 (no anomalous U(1), k_Y = 5/3, sin^2 theta_W = 3/8, hidden SU(3)), model 13 (k_Y = 17/3, exactly the SM, integer-charge exotics) and model 14 (k_Y = 14/3, hidden SU(2)); all exactly D-flat with no cubic superpotential source, first sources at degree 7, 4 and 5"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R042", "R059", "R069"]
+claim_issue = 189
+assumptions = ["F-safety = charge test plus block rule (R033), which carries over to every Wilson-line background (checked one-to-one for model 12)", "hypercharge search limited to 3 (model 12) or 2 (others) free roots; model 14 only in a scratch script", "not F-flat to all orders (degree 7/4/5 sources survive); exotic masses, Higgs, Yukawas, proton decay and running not computed"]
+evidence = [
+  "tests/test_rigid_wl_three.py",
+  "notes/rigid-wl-three.md",
+]

@@ -423,3 +423,18 @@ evidence = [
   "tests/test_rigid_diag_colour.py",
   "notes/rigid-diag-colour.md",
 ]
+
+[[result]]
+id = "R068"
+title = "Class VI, colour in SU(7), candidates needing non-abelian vevs: B6 admits no three-family hypercharge compatible with FI cancellation (any vevs); A5 has three-family hypercharges (k_Y = 11/3, sin^2 theta_W = 9/20) whose FI-compatible vacua all keep extra weak bosons, because the glue fields of the diagonal SU(2)_L are not Y-neutral"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R055", "R066"]
+claim_issue = 183
+assumptions = ["hypercharge level k_Y <= 100", "any SM-preserving vacuum has only SU(3)xSU(2)-invariant, Y-neutral vevs, so -L must be in their charge cone", "B6 by float MILP with exact cuts; A5 search not complete (40 hypercharges excluded); S1 only in scratch; mirror pairs A6, B7, S2-S4 heuristic"]
+evidence = [
+  "tests/test_rigid_vi_nonabelian.py",
+  "notes/rigid-vi-nonabelian.md",
+]

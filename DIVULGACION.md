@@ -14,6 +14,11 @@ sincronizados.
 - En las clases VI y VII, cuando hay tres familias con su hipercarga, siempre sobreviven bosones de color de más: los X, Y de la
   unificación SU(5), o bosones tipo «leptoquark», que convertirían quarks en leptones.
 
+**Los últimos candidatos de la clase VI** (*comprobado por código*, R068). Quedaban unos casos en los que el vacío solo se equilibra
+repartiendo los valores entre varias componentes a la vez. Uno (B6) queda descartado. Otro (A5) sí da tres familias con hipercarga,
+pero la fuerza débil sale «triplicada»: es la mezcla de tres bloques SU(2) que nunca se llegan a fundir, porque los campos que los
+pegarían tienen carga eléctrica y no pueden tomar valor en el vacío. Sobran bosones W.
+
 **Qué significa.** Los dos muros reaparecen con otra cara. Como vienen de la lista de partículas ligeras, la idea siguiente es cambiar
 esa lista con «líneas de Wilson»: un giro extra en el grupo de fuerzas cada vez que la cuerda da la vuelta a la parte interna. Es la
 herramienta habitual en los modelos de orbifold para llegar al Modelo Estándar.

@@ -887,4 +887,9 @@ your memory, and other models read it.
   - c = 6 carriers are K3. R132 is corrected (det g = 1).
   - A2′ on the right K3 closes D = 6. Lean: D − 2 ≤ m₁, 6A ⇒ D = 4, the rank-3 parity lemma.
   - Next: the minimal D = 6 asymmetric orbifold and a gravitino chirality count.
+- k3-narain (30061a7, integration33), R170–R174 (#290–#294):
+  - The Γ^{22,6} exists and passes every check, but it is a symmetric K3 × T² orbifold in disguise (E7 × SU(2) × SU(9), anomaly 244 OK).
+  - m₁ is frame-dependent: 2 vs 22. A2 is meaningful only within H4 or for rootless parents.
+  - A2″ is an index choice.
+  - Next: a rootless (Leech) parent.
 

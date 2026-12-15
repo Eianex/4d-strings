@@ -4,6 +4,26 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (cuarta entrada) · K3 × toro, parte 4: la red de Narain existe; el marco 6A no es invariante
+
+**Resultados** (`notes/k3-narain.md`, `src/strings4d/k3_narain.py`; claims #290–#294; *comprobado por código*).
+- **R170.** Γ^{22,6} = E8 ⊕ E8 ⊕ U² ⊕ dos bloques hexagonales pegados: par, unimodular, firma (22,6). El automorfismo de orden 6 da
+  exactamente la forma 6A en los 22 bosones izquierdos internos y (1/6, −1/6, 0) a la derecha. Ajuste de niveles en k = 1…5 para toda
+  clase GSO, condición de red de orden par, degeneraciones 18, 81, 32, 81, 18 enteras. Sin traslación en E.
+- **R171** (+ clasificación de Kac). En cada E8 el automorfismo equivale a un desplazamiento gauge ((½,½,0⁶) y ⅓(1⁷,−1)): el modelo es
+  E8×E8 heterótica en (T⁴/Z₆) × T², un orbifold simétrico disfrazado.
+- **R172.** Espectro 6D: E7 × SU(2) × SU(9) con 2·(1,2,9) + 4·(1,1,36) + 10·(1,1,9) + 10·(1,2,1) + 3·(56,1,1) + 2 singletes;
+  n_H − n_V = 460 − 216 = 244; anomalías irreducibles canceladas y factorización GS. En 4D N = 2: n_V = 219, n_H = 460. No es CHL ℤ₆ ni
+  FHSV; sin comprobar en las tablas de Honecker–Trapletti (hep-th/0612030).
+- **R173.** Con desplazamientos, la forma izquierda es 1²⁰Φ₆² (m₁ = 22, no 2); los invariantes físicos (vacío −1/6, traza 26 en el
+  espacio de peso 1) coinciden. A2 solo tiene sentido dentro de la clase de permutaciones (H4) o con padres sin raíces; el teorema de
+  R134 se mantiene porque ya supone H4.
+- **R174** (*argumento físico*). El índice natural de 4D N = 2 (Cecotti–Fendley–Intriligator–Vafa) absorbe los ceros de E y deja el
+  índice torcido de K3 (2); nada lo liga a D − 2. A2″ es una elección de índice, no una consecuencia.
+
+**Siguiente.** Realizar 6A izquierda + (1/6, −1/6, 0) derecha desde un padre sin raíces (Leech o Niemeier sin raíces, como el CHL
+auténtico), donde m₁ sí es invariante.
+
 ## 17 de diciembre de 2026 (tercera entrada) · Núcleo de Astra, parte 4: la rama D = 6 y su cierre por A2′ en K3
 
 **Resultados** (`notes/intrinsic-core-d6.md`, `lean/FourDStrings/IntrinsicD6.lean`; claims #285–#288).

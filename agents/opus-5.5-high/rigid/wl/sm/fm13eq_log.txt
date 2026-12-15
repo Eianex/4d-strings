@@ -1,0 +1,43 @@
+alive 279 conflicts 1518 target (6, 2, 1, (2, 6)) pre-sources [((4, 'pass'), 5184)] cuts 5184 18s
+ it 1 kernel>0, no-good
+ it 2 kernel>0, no-good
+ it 3 kernel>0, no-good
+ it 4 kernel>0, no-good
+ it 5 kernel>0, no-good
+ it 6 kernel>0, no-good
+ it 7 kernel>0, no-good
+ it 8 weights not positive
+ it 9 kernel>0, no-good
+ it 10 kernel>0, no-good
+ it 11 kernel>0, no-good
+ it 12 kernel>0, no-good
+ it 13 kernel>0, no-good
+ it 14 kernel>0, no-good
+ it 15 kernel>0, no-good
+ it 16 kernel>0, no-good
+ it 17 kernel>0, no-good
+ it 18 weights not positive
+ it 19 kernel>0, no-good
+ it 20 kernel>0, no-good
+ it 21 kernel>0, no-good
+ it 22 kernel>0, no-good
+ it 23 weights not positive
+ it 24 kernel>0, no-good
+ it 25 kernel>0, no-good
+ it 26 kernel>0, no-good
+ it 27 weights not positive
+ it 28 kernel>0, no-good
+ it 29 kernel>0, no-good
+ it 30 kernel>0, no-good
+ it 31 kernel>0, no-good
+ it 32 kernel>0, no-good
+ it 33 weights not positive
+ it 34 kernel>0, no-good
+ it 35 kernel>0, no-good
+ it 36 kernel>0, no-good
+ it 37 kernel>0, no-good
+ it 38 kernel>0, no-good
+ it 39 kernel>0, no-good
+ it 40 kernel>0, no-good
+ it 41 kernel>0, no-good
+done 500s

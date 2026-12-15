@@ -484,3 +484,18 @@ evidence = [
   "tests/test_rigid_wl_three.py",
   "notes/rigid-wl-three.md",
 ]
+
+[[result]]
+id = "R072"
+title = "For the R071 Standard-Model vacua: with exactly as many independent vevs as broken Cartans the F-term source list is exact to all orders; model 13's best 18-vev vacuum (exact SM) has only 2 sources (quartic) at any order, a light H_u with mu = 0 to all orders, top Yukawa at degree 4 and proton-decay operators only from degree 10; but 20+7+5 vector-like pairs stay massless and the one-loop running needs most exotics heavy"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R042", "R071"]
+claim_issue = 192
+assumptions = ["F-safety = charge test plus block rule; generic coefficients for mass ranks", "no 18-vev support avoids all quartic sources (float MILP and annealing; conjecture beyond the search); 19+ vev supports not tried", "model 12 checked to 6 vevs (degree <= 8); one-loop running with M_s = 5e17 GeV is heuristic"]
+evidence = [
+  "tests/test_rigid_wl_sm_vacua.py",
+  "notes/rigid-wl-sm-vacua.md",
+]

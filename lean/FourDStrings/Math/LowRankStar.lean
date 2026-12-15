@@ -21,8 +21,8 @@ Here the rank `r` may be smaller than `ρ`. A *basis* is now a pair of embedding
 * `star_rect_basis'`: the full-row-rank case of part 6 is the special case `f = id`.
 
 The hypothesis `det v_{f,e} ≠ 0` with `r = rank_ℚ v` is satisfiable for every integer matrix
-(every matrix of rank `r` has a nonsingular `r × r` minor: standard linear algebra, `literature`,
-not proved here). That the mixed masses are exactly the subgradients Alpöge allows is `heuristic`
+(every matrix of rank `r` has a nonsingular `r × r` minor): proved in `NonsingularMinor.lean`
+(part 9, `exists_nonsingular_minor_int`), which also states `star_lowrank_rank` without it. That the mixed masses are exactly the subgradients Alpöge allows is `heuristic`
 (see the note).
 
 Status: `formal` (no `sorry`).

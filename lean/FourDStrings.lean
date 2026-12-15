@@ -45,3 +45,4 @@ import FourDStrings.Math.HalfIdentityRank
 import FourDStrings.Math.SquareTheorem
 import FourDStrings.Math.RectangularStar
 import FourDStrings.Math.LowRankStar
+import FourDStrings.Math.NonsingularMinor

@@ -44,3 +44,4 @@ import FourDStrings.Math.Entropy
 import FourDStrings.Math.HalfIdentityRank
 import FourDStrings.Math.SquareTheorem
 import FourDStrings.Math.RectangularStar
+import FourDStrings.Math.LowRankStar

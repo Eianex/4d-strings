@@ -348,3 +348,18 @@ evidence = [
   "notes/rigid-family-number.md",
 ]
 
+
+[[result]]
+id = "R048"
+title = "Class VII: no D-flat FI vacuum keeps a colour SU(3) in SU(7) (exact Farkas certificate), so 3 = 1 + 2 is impossible; an exact D-flat vacuum with exactly 3 SM families exists (colour in SU(6), weak SU(2) in SU(7), sin^2 theta_W = 9/20) but its unbroken group is SU(6)^2 x Sp(6) x SU(2)^2 and two cubic sources make it not F-flat"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R042", "R045"]
+claim_issue = 144
+assumptions = ["FI convention sum w q = -L, perturbative D-flatness", "F-safety = charge test plus astra's block rule (R033)", "FI cone scan of all embeddings is a float LP; the SU(7) colour obstruction is exact", "the hypercharge/F-safety incompatibility is sampled (807 vertex vacua), not proven"]
+evidence = [
+  "tests/test_rigid_three_families.py",
+  "notes/rigid-three-families.md",
+]

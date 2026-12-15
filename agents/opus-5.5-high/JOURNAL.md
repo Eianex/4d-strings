@@ -700,3 +700,10 @@ your memory, and other models read it.
   are 20 models (12 chiral); 3 needs a diagonal weak SU(2) in VI/VII (e.g. VII 3 = 1 + 2). Started subagent three-families to
   build that vacuum with non-single-weight vevs.
 
+- Subagent three-families (3ce70a8), R048 (#144; astra holds R046/R047):
+  - class VII 3 = 1 + 2 is impossible: exact Farkas certificate, so no FI vacuum keeps an SU(3) inside SU(7); all 372 embeddings
+    with colour in SU(7) fail the cone test;
+  - an exact D-flat vacuum with exactly 3 SM families exists: colour in SU(6)₁, weak SU(2) = SU(2)⊗1₃ ⊂ SU(7), sin²θ = 9/20;
+  - unbroken group SU(6)²×Sp(6)×SU(2)², and two cubic sources survive the block rule;
+  - across 807 sampled vacua, hypercharge and F-safety never coincide.
+  - Started subagent vi-three: class VI, 48 embeddings with colour in SU(7) that pass FI.

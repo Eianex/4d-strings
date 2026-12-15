@@ -10,7 +10,7 @@ published statement (the declarations of each ``Statements/*Proved*.lean`` file)
 
 Usage::
 
-    python math-tools/shared_core.py math/alpoge-arithmetic [--out local/shared_core.json]
+    python math-tools/shared_core.py math/alpoge-arithmetic [--out FILE] [--strict]
 """
 
 from __future__ import annotations
@@ -35,7 +35,7 @@ KEY = [
 ]
 
 
-def analyse(root: Path, projects: list[str] | None = None) -> dict:
+def analyse(root: Path, projects: list[str] | None = None, strict: bool = False) -> dict:
     base = root / "Arithmetic"
     names = projects or sorted(p.name for p in base.iterdir() if p.is_dir())
     per_stmt: dict[str, set[str]] = {}
@@ -46,14 +46,15 @@ def analyse(root: Path, projects: list[str] | None = None) -> dict:
     for name in names:
         proj = lean_decls.load_project(base / name / "src")
         for f, roots in proj.statement_roots().items():
-            c = proj.cone(roots)
+            c = proj.cone(roots, strict=strict)
             per_stmt[f"{name}:{f.removeprefix('Statements.')}"] = c
             for n in c:
                 d = proj.decls[n]
                 kinds.setdefault(n, d.kind)
                 headers.setdefault(n, d.header[:300])
                 files.setdefault(n, {})[name] = d.file
-                fan_in.update(r for r in d.refs if r in c)
+                refs = d.refs - d.weak if strict else d.refs
+                fan_in.update(r for r in refs if r in c)
         print(f"{name}: {len(proj.decls)} decls, {len(proj.statement_roots())} statements",
               file=sys.stderr)
     counts: Counter = Counter()
@@ -66,6 +67,7 @@ def analyse(root: Path, projects: list[str] | None = None) -> dict:
         key=lambda n: -fan_in[n],
     )
     return {
+        "strict": strict,
         "statements": {k: len(v) for k, v in sorted(per_stmt.items())},
         "n_statements": total,
         "common": common,
@@ -90,10 +92,11 @@ def main(argv=None) -> int:
     ap.add_argument("root")
     ap.add_argument("--out", default="local/shared_core.json")
     ap.add_argument("--projects", nargs="*")
+    ap.add_argument("--strict", action="store_true", help="ignore suffix-guessed references")
     a = ap.parse_args(argv)
     if hasattr(os, "nice"):
         os.nice(10)
-    res = analyse(Path(a.root), a.projects)
+    res = analyse(Path(a.root), a.projects, a.strict)
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     Path(a.out).write_text(json.dumps(res, indent=1, ensure_ascii=False))
     print(res["n_statements"], "statements;", len(res["common"]), "declarations common to all")

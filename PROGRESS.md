@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 15 de diciembre de 2026 · Los estados que oculta la suma de signos
+
+**R054, cálculo simbólico y argumento algebraico.** Añadimos un fermión complejo externo y alternamos los signos a lo largo del medio flujo combinado. De 432 etiquetas sobreviven 36, agrupadas en tres órbitas de doce. La condición módulo tres permanece independiente del espín externo. Pasa el momento suma de peso un medio, pero sus dos componentes por separado siguen fuera.
+
+La transformación modular cierra sobre las tres combinaciones formales. Una reflexión empareja momentos de igual energía y signo opuesto en cada órbita. Sin distinguir sus cargas, la suma vale cero. En el primer nivel contamos ocho momentos de cada signo. El próximo paso es identificar la red que queda al separar sus cuatro ejes unitarios y comprobar qué simetrías admite. El contenido transversal fue elegido y la dimensión sigue abierta. [Cálculo exacto](notes/spin-orbit.md).
+
 ## 15 de diciembre de 2026 · Una diferencia entre nueve y trece
 
 **R052, cálculo simbólico y argumento algebraico.** Si la carga interna debe reproducir por sí sola el signo de los campos impares, el ejemplo de nueve corrientes pasa y el de trece falla. En este último, seis proyecciones impares exigirían una longitud al cuadrado de al menos seis. La disponible es trece tercios.

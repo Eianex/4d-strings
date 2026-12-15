@@ -1090,3 +1090,64 @@ depends_on = ["R085", "R088"]
 claim_issue = 212
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Massless spectrum with all charges, not the full q-expansion of the partition function; hidden SO(8) content not decomposed; E6 breaking not studied", "Counting convention of R088 (one representative per conjugate pair); twisted traces float64 rounded to integers (tol 1e-7)"]
 evidence = ["tests/test_left_untwisted_spectrum.py::test_gauge_group", "tests/test_left_untwisted_spectrum.py::test_all_charges_anomaly_and_hidden_chirality", "notes/left-untwisted-spectrum.md"]
+
+[[result]]
+id = "R092"
+title = "The standard lift of IV^p on N(E6^4) is the left shift pW (V_L traces, all powers, to q^2); hidden gauge algebras IV^2: SU(2)^3 x U(1) | SO(8) x U(1)^2 | SU(3)^3 and IV^3: SU(2)^4 | SU(6) x SU(2) | E6 (rank 16, no rank reduction); in IV^3 with 000123 the unbroken copy-3 E6 has net 27 - 27b = -4"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R090", "R083"]
+claim_issue = 217
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Shift W of element IV from notes/niemeier-e6-z6ii.md S1; traces float64 to order q^2, tol 1e-6", "R090 anomaly checks used only the rank-10/14 charges of Gamma^g; the full 22-charge check is open"]
+evidence = ["tests/test_hidden_power_gauge.py::test_power_lift_is_the_shift_pw", "tests/test_hidden_power_gauge.py::test_hidden_gauge_groups", "tests/test_hidden_power_gauge.py::test_iv3_hidden_e6_chirality", "notes/hidden-power-gauge.md"]
+
+[[result]]
+id = "R093"
+title = "Where g^k is trivial on the left, the completion's norm-two count is a right-moving table R_s of the R067 phase j(p), blind to the E6 centre class; the R067 shell is R_s times -2, 1, 2, 1, -2 on c = 0 and sits where R_s = 0 on c = 1, 2; this gives the 1/2 of IV^2 and the 54/162 of IV^3, and the hidden twist drops out"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R090", "R085", "R067"]
+claim_issue = 218
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Default test uses shift 000123; 000240 under STRINGS4D_SLOW=1; twisted traces float64 rounded (tol 1e-7)", "Identification of |R_s| = 1, 2, 2 with the fixed-point degeneracies D_k times Ramond ground states is heuristic"]
+evidence = ["tests/test_hidden_power_gauge.py::test_shell_and_completion_tables", "tests/test_hidden_power_gauge.py::test_left_untwisted_completion_factorises", "tests/test_hidden_power_gauge.py::test_hidden_twist_does_not_change_the_norm_two_part", "tests/test_hidden_power_gauge.py::test_factorisation_order_three_coset", "notes/hidden-power-gauge.md"]
+slow_evidence = ["tests/test_hidden_power_gauge.py::test_factorisation_order_three_coset"]
+
+[[result]]
+id = "R094"
+title = "Non-6A completions on A11D7E6 (visible E6 = the E6 component, F = A2(2) in D7, Weyl twists of shapes 1^6 3^6 and 1^8 2^8, same Z6-II theta) are consistent and reproduce R090 exactly: 1/2 of the R067 diagnostic (order 3, 1/2 sector) and 54 of 162 labels (order 2, 1/3 sector), with R093's tables; net families of 000123: 0 (order 3) and 8, 2 (order 2)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R090", "R093", "R088"]
+claim_issue = 219
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "One plane F and one twist per order; shift 000123 only; E8^3 not built", "Hidden gauge groups by dimension count plus standard centraliser identification (heuristic); twisted traces float64 rounded (tol 1e-7)"]
+evidence = ["tests/test_a11d7e6_completion.py::test_a11d7e6_completions_are_consistent", "tests/test_a11d7e6_completion.py::test_order_three_twist", "tests/test_a11d7e6_completion.py::test_order_two_twist", "notes/a11d7e6-completion.md"]
+
+[[result]]
+id = "R095"
+title = "Breaking the hidden E6 (6 x 27) of the left-untwisted completion by a second left shift on copy 2: SO(10) x U(1) leaves no chirality, SU(3)^3 gives 6 net visible quark doublets per SU(2), and SU(3) x SU(2)^2 x U(1)^2 gives 6 net doublets of SU(2)_t (none of SU(2)_s) in both the hidden and the visible sector; never 3"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R091", "R088"]
+claim_issue = 220
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Only E6-class-zero shifts on copy 2, level matched with 000123 (the Kac census leaves three breakings); copy 3, glue classes and hidden twists not tried", "Families = net quark doublets (R088 convention), no hypercharge chosen; E6 GUT branching from the literature, checked by Weyl characters"]
+evidence = ["tests/test_hidden_e6_breaking.py::test_group_theory_of_the_27", "tests/test_hidden_e6_breaking.py::test_so10_breaking_is_vector_like", "tests/test_hidden_e6_breaking.py::test_trinification_breaking_moves_six_families_to_the_visible_sector", "tests/test_hidden_e6_breaking.py::test_left_right_breaking_gives_six_hidden_families", "notes/hidden-e6-breaking.md"]
+
+[[result]]
+id = "R096"
+title = "For a uniform left frame shape prod_{d|N} d^m the twisted vacuum is -1/N with N the order and m = 24/sigma(N) = D - 2 fixed strands; every completion built so far has a uniform left twist, and with primes 2 and 3, R089's S1 on the left (N = 6) is equivalent to no left-trivial twisted sector, i.e. to the R083 reading"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R001", "R089", "R085", "R090", "R094"]
+claim_issue = 221
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Arithmetic exact (numerical); the reading that the 1-cycles are exactly the transverse spacetime bosons is a physical argument, not derived", "Uniformity of the left frame shape is observed in the completions, not derived"]
+evidence = ["tests/test_label_order_shapes.py::test_uniform_shapes_realise_the_divisor_rule", "tests/test_label_order_shapes.py::test_completion_left_twists_are_uniform", "tests/test_label_order_shapes.py::test_left_trivial_sectors_exist_iff_order_below_six", "notes/label-order-shapes.md"]

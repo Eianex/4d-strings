@@ -1,4 +1,4 @@
-# The absolute штука: the before-and-after idea, as it stands after parts 1–8
+# The absolute штука: the before-and-after idea, as it stands after parts 1–9
 
 **Status:** a synthesis. Every claim carries its label (`AGENTS.md` §4):
 - `formal`: proved in Lean in this repository, with no `sorry`.
@@ -15,7 +15,8 @@ is not a theorem.
 **Sources:** [part 1](the-one-definition.md), [part 2](one-definition-construction.md),
 [part 3](one-definition-part3.md), [part 4](one-definition-part4.md),
 [part 5](one-definition-part5.md), [part 6](one-definition-part6.md),
-[part 7](one-definition-part7.md), [part 8](one-definition-part8.md).
+[part 7](one-definition-part7.md), [part 8](one-definition-part8.md),
+[part 9](one-definition-part9.md).
 
 "Shtuka" here is the Russian word *штука*, "the thing", as the owner reads Alpöge's phrase. It is
 the one pattern the proofs share, not (only) Drinfeld's technical notion.
@@ -135,6 +136,40 @@ The "before and after" of the owner's question is the pair (global object, Frobe
 reduction). The proofs never compute either side exactly. They only use that the comparison costs
 log ℓ per unit of loss and that the budget is finite.
 
+### 2.6 Tested statement by statement (part 9)
+
+Part 9 classified all 56 proof files of the 41 statements (`math-tools/shtuka_classify.py`;
+interface counts and dominators `numerical`, meanings `heuristic`). Four refinements:
+
+1. **`star` builds the model; the degree pays for the theorems.**
+   - `star` is in the cone of the ground model and of the construction, but not in the cone of
+     the absolute model or of its degree.
+   - Only 10 of 56 files refer to `star` at statement level: project-11 ×4, SharpMordell,
+     Vojta, Zilber–Pink ×2, project-13 ×2.
+   - 55 files spend the degree, and all 56 use Frobenius and Witt.
+2. **One spending point.** On every path from the statement to the model, 17 files pass through
+   one declaration: the **Witt-coordinate zero lemma with explicit bounds** (`w439130.w041746`,
+   `w873140.w794403`). 3 more pass through explicit abc (`w873140.v942309`), which itself rests on
+   the zero lemma. Seven files avoid the zero lemma altogether: the RH side (×4) and relative and
+   number-field abc (×3), which use the ground model's `Flat` geometry or go straight to the
+   construction.
+3. **Finite versus absolute.** `EffectiveSubspace` (Schmidt) uses no model, degree or `star`. Its
+   ingredients are the same inequality in finite dimension:
+   - before: a lattice;
+   - after: its reductions mod 𝔭^a;
+   - price: the kernel index ≤ Π N𝔭^a;
+   - budget: Minkowski;
+   - plus Cauchy–Binet and Witt-determinant levels.
+
+   **The штука is the inequality; the absolute model is its asymptotic amplifier.**
+4. **Squares come with theta functions.** The square law shows up at statement level exactly where
+   Siegel theta functions do: Torsion, Lang–Silverman, Height, Zilber–Pink ×2. There
+   h² = det(Cτ + D) and |det(Cτ + D)|²·det Im γτ = det Im τ. In grh-lean it is the Gram
+   determinant det(u*u) ("the index enters twice") and the squared L-values. Same
+   Heisenberg/metaplectic structure as §2.4.
+
+Fit: 40 statements fully, 1 partly (`EffectiveSubspace`), 0 not at all.
+
 ## 3. What is proved, what is not
 
 **Proved in Lean** (`formal`, no `sorry`, axioms propext/Classical.choice/Quot.sound;
@@ -143,6 +178,8 @@ log ℓ per unit of loss and that the budget is finite.
 - the entropy bound;
 - `star`: square, rectangular, and any rank;
 - the ½·I rank lemma;
+- a rank-r matrix has a nonsingular r × r minor, so `star_lowrank_rank` has no side hypothesis
+  (`NonsingularMinor.lean`, part 9);
 - the square theorem: group form, matrix form, lattice form.
 
 **Read off the source but not compiled here** (`heuristic` for meaning, `numerical` for paths):
@@ -167,7 +204,7 @@ log ℓ per unit of loss and that the budget is finite.
 **Open (`conjecture` or not done):**
 - whether the mod-1 Euclidean "spectral point" of `w026558` is new (part 3);
 - whether the matrix form of the square theorem is in the literature;
-- the Lean statement "rank r ⇒ a nonsingular r × r minor exists".
+- what the 7 files without the zero lemma use instead: is the `Flat` route a second idea?
 
 ## 4. What it predicts for the 4D-strings lattices
 
@@ -186,7 +223,8 @@ For Z6 those primes are 2 and 3 only.
 | The family labels live in the ω-planes, the only planes with 3-torsion. Couplings that do not twist those planes (T1T2T3) are a pure selection rule: no hierarchy. | `numerical` + `heuristic` | part 8 §1.3 |
 | Couplings that twist the ω-planes equilaterally (T1T1T4, T2T2T2) are suppressed by Gaussian/theta weights e^{−π Im τ \|v\|²}. The smallest cost is S = π√3 (e^{−S} ≈ 4·10⁻³) for every different-label class. | `numerical` minima, `heuristic` formula | part 8 §1.4 |
 | Possible pattern: one heavy family, two light near-degenerate ones | `idea to check` | part 8 §1.4 |
-| No Δ(54) from sign flips; the classical data are m ↦ −m symmetric | `numerical` (restricted search) | part 8 §1.5 |
+| ~~No Δ(54)~~ (part 8 searched only sign flips). The full centraliser (order 62 208) has −1 on the families fixing the shift, so **Δ(54) exists**, but every such element rotates the supercharge (60°/180°/300°) or reverses the right torus: an R- or CP-type symmetry, not flavour | `numerical` (exact) + `heuristic` (CFT lift) | part 9 §2 |
+| An order-3 shear of the family labels is purely left-moving and gauge-trivial, so the flavour group is at least **Δ(27) ⋊ ℤ3** (order 81) | `numerical` (lattice) + `heuristic` (CFT) | part 9 §2.3 |
 | HN polygons: no sublattice destabilises the gauge lattices at the certified ranks | `literature` + `numerical` | parts 4–7 |
 
 **The 4D reading of the pattern** (`heuristic`):
@@ -204,7 +242,8 @@ For Z6 those primes are 2 and 3 only.
 1. **Converge the instanton theta sums** in the Leech model (Poisson in the Φ6 directions). Then
    compare the size side with a `star`-type bound for the coupling matrix. Is the Yukawa matrix
    itself an instance of `one_star`, with Σ log ℓ·(rank lost mod 3) ≤ log |det Y|?
-2. **Formalise the existence of nonsingular minors**, so that `star_lowrank` needs no hypothesis.
+2. **The order-81 flavour group**: its action on the T1T2T3/T1T1T4 coupling classes, and the
+   R-charges of the superpotential under the Δ(54) ℤ2.
 3. **Ask an expert** (#191):
    - the matrix square theorem;
    - the Q8/SL(2, 3) structure of the g³ states;

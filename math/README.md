@@ -19,7 +19,7 @@ Levent Alpöge said that once they found "the right definition" for an "absolute
 as **the definitive thing**, the one idea all those proofs share. No file is called that, so we reconstructed it from
 which definitions every proof depends on (the core appears in 55 of the 56 statement files).
 
-**The short version (synthesis after part 8, [`notes/math/absolute-shtuka.md`](../notes/math/absolute-shtuka.md)).**
+**The short version (synthesis after part 9, [`notes/math/absolute-shtuka.md`](../notes/math/absolute-shtuka.md)).**
 - **Before:** an integer object (a matrix, a lattice).
 - **After:** the same object modulo every prime p at once.
 - **The price:** whatever is lost modulo ℓ costs log ℓ per unit.
@@ -124,15 +124,41 @@ where determinants 5–9 must still be ruled out.
   arithmetic; the area formula: a physical argument).
 - **A possible pattern.** If one of these drives the masses, one family is heavy and two are light,
   like the real quarks. This is an idea to check: the full sums and prefactors are not computed.
-- **No Δ(54).** The obvious mirror symmetry that would enlarge Δ(27) to Δ(54) flips the model's
-  internal shift, so it is not a symmetry (exact search over 10 368 candidates). The triangle
-  areas themselves are mirror-symmetric.
+- **No Δ(54)?** Corrected in part 9 (below): the part-8 search was too narrow.
 - **Lean.** Alpöge's `star` now holds for integer matrices of any rank (`LowRankStar.lean`).
 
+**The idea tested on all 41 statements (part 9, [`notes/math/one-definition-part9.md`](../notes/math/one-definition-part9.md)).**
+- **It fits.** 40 of the 41 statements use the "before" object, the "after" machinery and the
+  budget directly (dependency counts: exact computer arithmetic on the source; what each piece
+  means: our reading).
+- **The price rule is paid once.** Alpöge's `star` is used to *build* the before-object. Only 10
+  of the 56 proof files mention it; the proofs spend a size called the degree instead.
+- **One master lemma.** 17 proof files pass, on every path, through a single "zero lemma" for
+  auxiliary polynomials with explicit bounds, the classical Thue–Siegel–Roth method. 3 more pass
+  through explicit abc.
+- **The exception teaches the most.** Schmidt's subspace theorem is proved with no model at all,
+  but with the same inequality in finite dimension: a lattice, its reductions mod prime powers,
+  their index, and Minkowski's bound. So the "штука" is the inequality. The big model is what
+  makes it uniform and sharp.
+- **Squares again.** Wherever theta functions appear (torsion, heights, Zilber–Pink, the RH
+  proof), a square appears with them, as in our square theorem.
+
+**Δ(54) after all, plus a bigger flavour group (part 9).** We searched all 62 208 lattice
+symmetries that commute with the twist (exact computer arithmetic).
+- **Δ(54) exists, but not as flavour.** The mirror that enlarges Δ(27) to Δ(54) does exist. But
+  it always also rotates the supersymmetry charge or mirrors the right-moving torus, so it is an
+  "R-symmetry" or CP-like, not a flavour symmetry.
+- **A new flavour symmetry.** An order-3 "shear" of the family labels acts only on the left-movers
+  and does not touch the gauge group. So the family symmetry is at least a group of order 81,
+  Δ(27) ⋊ ℤ3. That this lattice symmetry is a symmetry of the whole theory is a physical
+  argument.
+- **Lean.** Every rank-r integer matrix has a nonsingular r × r minor, so Alpöge's `star` now
+  holds for any integer matrix with no extra hypothesis (`NonsingularMinor.lean`).
+
 **Open:**
-- converge the coupling sums and compute their prefactors; a full search for the Δ(54) mirror;
+- converge the coupling sums and compute their prefactors;
+- what the order-81 group does to the coupling patterns; the R-charges under the Δ(54) mirror;
 - the det 5–9 cases at the last HN ranks;
-- in Lean: "a matrix of rank r has a nonsingular r × r minor", which `star_lowrank` assumes;
 - check with an expert whether the rank lemma and the matrix form of the square theorem are known.
 
 ## The submodules

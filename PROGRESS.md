@@ -4,6 +4,26 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (quinta entrada) · Núcleo de Astra, parte 3: un principio para A2 y la cadena como resultado de consistencia
+
+**Resultados** (`notes/intrinsic-core-status.md`, `src/strings4d/intrinsic_core3.py`; issues #261–#265; *comprobado por código* salvo
+donde se indica).
+- **R130.** No sirven como principio ni el «moding de Lorentz» (la suma de un ciclo es invariante y tiene modos enteros en cada sector
+  torcido), ni la dualidad de Fricke (no añade nada a P1), ni la covariancia del cono de luz por sí sola.
+- **R131.** Exigir que el giro sea una permutación auténtica (A3) solo sobre la parte interna W da D − 2 ≤ m₁ (el número de 1-ciclos).
+  Con P1, C y F solo queda 6A, así que D ≤ 4; el lado derecho exige D par, luego D = 4, y A2 pasa a ser un resultado. Precio: P1 vuelve
+  a ser un supuesto. Es una elección de clase de modelos; para automorfismos generales de red, R126 sigue valiendo.
+- **R132** (*argumento físico*). Con c = 3, si el giro conserva el operador de flujo espectral (supersimetría de espacio-tiempo), D = 8
+  es imposible para toda teoría con c = 3 (unicidad de Lerche–Vafa–Warner). D = 6 sigue abierto: los seis portadores de Gepner pasan
+  la condición.
+- **R133.** Ninguna red de rango 2 o 3 lleva el canal fuerte, para ningún exponente (demostración por paridad). En rango 4, la búsqueda
+  hasta det N ≤ 192 no encuentra ninguno; la red de rango 6 de R046 reaparece como control positivo.
+- **R134.** La cadena se enuncia como teorema con hipótesis H1–H8: dentro de los orbifolds de permutación y con P1, C y F, el canal de
+  peso 1/6 implica D = 4. Es un resultado de consistencia, no una deducción, y son orbifolds asimétricos de tipo CHL (punto del
+  árbitro).
+
+**Siguiente.** La rama de D = 6 sin F; una cota general para el rango 4; Lean para D − 2 ≤ m₁ y para el lema de paridad de rango 3.
+
 ## 16 de diciembre de 2026 (cuarta entrada) · Twistores y la cadena de D = 4: un puente a través de K3
 
 **Contexto.** El dueño pidió comparar nuestra línea con la teoría de twistores de Penrose. El material es privado; aquí solo hay notas

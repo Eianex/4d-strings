@@ -1,0 +1,14 @@
+I: ('alive', [1, 4]) 2s
+('alive', [0, 3]) 2s
+('alive', [1, 4]) 2s
+('alive', [0, 3]) 2s
+('alive', [1, 4]) 2s
+('alive', [2, 5]) 3s
+('alive', [2, 5]) 4s
+('alive', [2, 5]) 4s
+('alive', [0, 3]) 4s
+('alive', [2, 5]) 12s
+('alive', [1, 4]) 12s
+('alive', [0, 3]) 12s
+('alive', [1, 4]) 12s
+('alive', [2, 5]) 12s

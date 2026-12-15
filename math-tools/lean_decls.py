@@ -18,7 +18,14 @@ The result is an **over-approximation** of the true dependency graph in three kn
 * ``variable`` binders are attached to every later declaration of the scope that
   mentions the bound name (instance binders ``[...]`` whenever their variables are used).
 
-and an **under-approximation** in one: anonymous instances are found by type-class
+References that Lean could not make are removed after resolution: a declaration can only
+be named from a module whose transitive imports contain its module, so every reference that
+fails this test (``filter_by_imports``, parser v6+) is dropped.  This removes most suffix
+artefacts of field notation (``h.injective`` → an unrelated ``Foo.injective``).  Homonyms
+(the same full name declared in two files; the first one wins) can make the filter drop a
+real reference: a small under-approximation.
+
+There is also an **under-approximation**: anonymous instances are found by type-class
 resolution, which the parser cannot see; with ``with_instances=True`` every instance of a
 class in the cone is added (an over-approximation again).
 
@@ -28,6 +35,7 @@ Usage (CLI)::
     python math-tools/lean_decls.py roots <project_src>
     python math-tools/lean_decls.py common <project_src> [--top 60]
     python math-tools/lean_decls.py show <project_src> <decl>
+    python math-tools/lean_decls.py path <project_src> <decl> <target> [--strict]
 
 ``<project_src>`` is the ``src`` folder of one project.  Parsed projects are cached in
 ``local/math-tools-cache`` (git-ignored).
@@ -95,6 +103,7 @@ class Decl:
     header: str  # text up to ``:=`` / ``where`` (the signature)
     refs: set[str] = field(default_factory=set)  # resolved full names
     parent: str | None = None  # for fields / constructors: the structure
+    weak: set[str] = field(default_factory=set)  # refs found only by a suffix guess
 
 
 @dataclass
@@ -105,10 +114,16 @@ class Project:
     decls: dict[str, Decl] = field(default_factory=dict)
     imports: dict[str, list[str]] = field(default_factory=dict)
     instances_of: dict[str, set[str]] = field(default_factory=dict)
+    dropped: int = 0  # references removed by the import filter (see ``filter_by_imports``)
 
     # ------------------------------------------------------------------ queries
-    def cone(self, roots, with_instances: bool = False) -> set[str]:
-        """Transitive dependency cone (declarations) of ``roots``."""
+    def cone(self, roots, with_instances: bool = False, strict: bool = False) -> set[str]:
+        """Transitive dependency cone (declarations) of ``roots``.
+
+        ``strict=True`` ignores the references found only by a suffix guess (``Decl.weak``,
+        mostly generalized field notation ``x.f`` on a local ``x``): a tighter estimate
+        that may miss genuine field projections.
+        """
         seen: set[str] = set()
         todo = deque(r for r in roots if r in self.decls)
         while todo:
@@ -117,7 +132,7 @@ class Project:
                 continue
             seen.add(n)
             d = self.decls[n]
-            nxt = set(d.refs)
+            nxt = set(d.refs) - d.weak if strict else set(d.refs)
             if d.parent:
                 nxt.add(d.parent)
             if with_instances:
@@ -125,7 +140,7 @@ class Project:
             todo.extend(x for x in nxt if x not in seen and x in self.decls)
         return seen
 
-    def path(self, src: str, dst: str) -> list[str] | None:
+    def path(self, src: str, dst: str, strict: bool = False) -> list[str] | None:
         """A shortest dependency path ``src → … → dst`` (breadth first), or ``None``."""
         prev: dict[str, str | None] = {src: None}
         todo = deque([src])
@@ -139,7 +154,8 @@ class Project:
             d = self.decls.get(n)
             if d is None:
                 continue
-            nxt = set(d.refs) | ({d.parent} if d.parent else set())
+            refs = set(d.refs) - d.weak if strict else set(d.refs)
+            nxt = refs | ({d.parent} if d.parent else set())
             for r in sorted(nxt):
                 if r not in prev and r in self.decls:
                     prev[r] = n
@@ -306,8 +322,12 @@ def parse_file(text: str, module: str):
             short = f"_inst@{module}:{lineno}"
         else:
             short = m.group(1)
-        full = short if short.startswith("_inst@") else ".".join(ns + [short])
-        full = full.replace("_root_.", "")
+        if short.startswith("_inst@"):
+            full = short
+        elif short.startswith("_root_."):  # ``theorem _root_.a.b`` ignores the namespace
+            full = short[len("_root_.") :]
+        else:
+            full = ".".join(ns + [short]).replace("_root_.", "")
         hm = _HEADER_END.search(body)
         header = body[: hm.start()] if hm else body
         toks = identifiers(body)
@@ -373,9 +393,12 @@ def build_project(src: str | Path, files: dict[str, str] | None = None) -> Proje
     for n in names:
         by_last[n.rsplit(".", 1)[-1]].append(n)
 
-    def resolve(tok: str, nsl: list[str], opens: list[str]) -> str | None:
+    def resolve(tok: str, nsl: list[str], opens: list[str], suffix: bool = True) -> str | None:
+        """Lean's lookup order; ``suffix=False`` disables the guesses by last component."""
         t = tok.lstrip("@")
         if t.startswith("."):
+            if not suffix:
+                return None
             cands = by_last.get(t[1:].split(".")[0], [])
             return cands[0] if len(cands) == 1 else None
         if t.startswith("_root_."):
@@ -395,9 +418,11 @@ def build_project(src: str | Path, files: dict[str, str] | None = None) -> Proje
                     return c
         parts = t.split(".")
         if len(parts) > 1:  # x.f field notation, or A.b with A opened: try the tail
-            r = resolve(".".join(parts[1:]), nsl, opens)
+            r = resolve(".".join(parts[1:]), nsl, opens, suffix)
             if r:
                 return r
+            if not suffix:
+                return None
             cands = by_last.get(parts[-1], [])
             if 0 < len(cands) <= 2:
                 return cands[0]
@@ -411,6 +436,8 @@ def build_project(src: str | Path, files: dict[str, str] | None = None) -> Proje
             r = resolve(tok, nsl, opens)
             if r and r != full:
                 d.refs.add(r)
+                if resolve(tok, nsl, opens, suffix=False) != r:
+                    d.weak.add(r)
             parts = tok.lstrip("@.").split(".")
             for k in range(len(parts) - 1, 0, -1):
                 # ``h.f`` where ``h`` is a declaration and ``f`` a field of its type
@@ -427,7 +454,65 @@ def build_project(src: str | Path, files: dict[str, str] | None = None) -> Proje
                 proj.instances_of.setdefault(h, set()).add(full)
         if kind == "export":
             d.refs |= {r for t in toks if (r := resolve(t, [], []))}
+    filter_by_imports(proj)
     return proj
+
+
+def import_masks(proj: Project) -> dict[str, int]:
+    """Transitive import closure of every module, as a bit mask over the modules.
+
+    Modules not in the project (``Mathlib``) are ignored.  Iterative depth-first
+    post-order, so deep import chains do not hit the recursion limit.
+    """
+    mods = sorted(proj.imports)
+    idx = {m: i for i, m in enumerate(mods)}
+    mask: dict[str, int] = {}
+    for start in mods:
+        if start in mask:
+            continue
+        stack = [(start, False)]
+        while stack:
+            m, done = stack.pop()
+            if m in mask:
+                continue
+            deps = [i for i in proj.imports.get(m, []) if i in idx]
+            if done:
+                acc = 1 << idx[m]
+                for i in deps:
+                    acc |= mask.get(i, 0)
+                mask[m] = acc
+                continue
+            stack.append((m, True))
+            stack.extend((i, False) for i in deps if i not in mask)
+    return mask
+
+
+def filter_by_imports(proj: Project) -> int:
+    """Drop every reference to a declaration whose module the referring module cannot see.
+
+    Lean can only name a declaration of a module in the import closure of the current
+    file, so such a reference is certainly a parser artefact (typically generalized field
+    notation ``h.injective`` resolved by suffix to an unrelated ``Foo.injective``).  This
+    removes the main source of over-approximation without elaborating anything.  Returns
+    the number of references dropped (also stored in ``proj.dropped``).
+    """
+    if not proj.imports:
+        return 0
+    mods = sorted(proj.imports)
+    bit = {m: 1 << i for i, m in enumerate(mods)}
+    mask = import_masks(proj)
+    dropped = 0
+    for d in proj.decls.values():
+        mk = mask.get(d.file)
+        if mk is None:
+            continue
+        bad = {r for r in d.refs if (b := bit.get(proj.decls[r].file)) is not None and not mk & b}
+        if bad:
+            d.refs -= bad
+            d.weak -= bad
+            dropped += len(bad)
+    proj.dropped = dropped
+    return dropped
 
 
 def load_project(src: str | Path, cache_dir: str | Path | None = None) -> Project:
@@ -438,7 +523,7 @@ def load_project(src: str | Path, cache_dir: str | Path | None = None) -> Projec
         cache_dir = here / "local" / "math-tools-cache"
     cache_dir = Path(cache_dir)
     nfiles = sum(1 for _ in src.rglob("*.lean"))
-    key = hashlib.sha1(f"{src}:{nfiles}:v4".encode()).hexdigest()[:16]
+    key = hashlib.sha1(f"{src}:{nfiles}:v7".encode()).hexdigest()[:16]
     cp = cache_dir / f"{src.parent.name}-{key}.pkl"
     if cp.exists():
         try:
@@ -454,10 +539,13 @@ def load_project(src: str | Path, cache_dir: str | Path | None = None) -> Projec
 
 
 # -------------------------------------------------------------------- analyses
-def common_cone(proj: Project, with_instances: bool = False) -> tuple[set[str], dict[str, set]]:
+def common_cone(
+    proj: Project, with_instances: bool = False, strict: bool = False
+) -> tuple[set[str], dict[str, set]]:
     """Intersection of the dependency cones of every ``Proved`` statement file."""
     cones = {
-        f: proj.cone(rs, with_instances=with_instances) for f, rs in proj.statement_roots().items()
+        f: proj.cone(rs, with_instances=with_instances, strict=strict)
+        for f, rs in proj.statement_roots().items()
     }
     common = set.intersection(*cones.values()) if cones else set()
     return common, cones
@@ -491,28 +579,30 @@ def _main(argv=None) -> int:
     ap.add_argument("--show", type=int, default=40)
     ap.add_argument("--top", type=int, default=60)
     ap.add_argument("--instances", action="store_true")
+    ap.add_argument("--strict", action="store_true", help="ignore suffix-guessed references")
     a = ap.parse_args(argv)
     os.nice(10) if hasattr(os, "nice") else None
     proj = load_project(a.src)
     if a.cmd == "roots":
         for f, rs in sorted(proj.statement_roots().items()):
-            print(f, len(proj.cone(rs, a.instances)), " ".join(rs))
+            print(f, len(proj.cone(rs, a.instances, a.strict)), " ".join(rs))
     elif a.cmd == "show":
         d = proj.decls[a.decl]
         print(d.kind, d.name, d.file, d.line)
         print(d.header)
         print("refs:", " ".join(sorted(d.refs)))
+        print("weak:", " ".join(sorted(d.weak)))
     elif a.cmd == "path":
-        for n in proj.path(a.decl, a.target) or ["(no path)"]:
+        for n in proj.path(a.decl, a.target, a.strict) or ["(no path)"]:
             d = proj.decls.get(n)
             print(f"{n}  [{d.file}:{d.line}]" if d else n)
     elif a.cmd == "cone":
-        c = proj.cone([a.decl], a.instances)
+        c = proj.cone([a.decl], a.instances, a.strict)
         print(len(c), "declarations;", len({proj.decls[n].file for n in c}), "files")
         for n, kind, fi in top_structures(proj, c, a.show):
             print(f"{fi:6d} {kind:10s} {n}")
     elif a.cmd == "common":
-        common, cones = common_cone(proj, a.instances)
+        common, cones = common_cone(proj, a.instances, a.strict)
         for f, c in sorted(cones.items()):
             print(f"{len(c):7d}  {f}")
         print(len(common), "declarations in the common cone")

@@ -7,6 +7,50 @@ this repository: the verification status below is the one reported by the author
 The research notes about these repositories live in [`notes/math/`](../notes/math/) (start with
 [`notes/math/survey.md`](../notes/math/survey.md)).
 
+## The "one definition" in plain words (what we found so far)
+
+*For math enthusiasts. Status: **heuristic reading** of the Lean code: the structure is read directly off the
+definitions (and the core restated in readable Lean typechecks against Mathlib), but nothing in Alpöge's repository has
+been compiled here, and the interpretation is ours. Details: [`notes/math/the-one-definition.md`](../notes/math/the-one-definition.md)
+and [`notes/math/one-definition-construction.md`](../notes/math/one-definition-construction.md).*
+
+Levent Alpöge said that once they found "the right definition" for an "absolute shtuka", everything was ready, and
+41 hard theorems (abc, Vojta, effective Mordell, …) followed. "Shtuka" is the Russian word *штука*, "thing": we read it
+as **the definitive thing**, the one idea all those proofs share. No file is called that, so we reconstructed it from
+which definitions every proof depends on (the core appears in 55 of the 56 statement files).
+
+**The thing: one way to measure "how much information" that works the same in every arithmetic.**
+
+1. **A dimension that can be any real number.** Think of a vector space, but where a subspace may have dimension 2.7.
+   The dimension still adds up correctly and does not change if you multiply by an integer matrix.
+2. **Orderings that behave like bell curves.** The objects are *filtrations* (ways of ordering information from
+   coarse to fine). Any two of them behave like two random variables with a joint **Gaussian** (bell-curve) law, and
+   the distance between them is like a variance. The space of all of them is "negatively curved" (CAT(0)), which means
+   averages and distances behave very well.
+3. **Where the bell curve comes from: the central limit theorem.** The model is not given by a formula. You start from a
+   simple model and replace every object by a weighted average of many independent copies (weights with
+   w₁² + w₂² + … = 1), then take a limit. Exactly as averages of many dice rolls become a bell curve, everything becomes
+   Gaussian. The code proves this central limit theorem itself; we also checked it numerically.
+4. **One model for every prime at once ("absolute").** The same model lives over the rational numbers **and** has a
+   version modulo every prime p, with the same dimensions. A single "Frobenius" ingredient (raising to the p-th power)
+   is trivial over the rationals and the real Frobenius mod p, so one piece of code covers all cases.
+5. **A size (degree), like a height.** Each object gets an arithmetic size. It has no formula either: it is defined as
+   the best additive measure compatible with six families of inequalities. Primes enter through one single rule, which
+   already has the shape of the abc inequality: Σ_p log p · (what you lose mod p) ≤ (size of the integer data).
+
+**The before-and-after trick behind the proofs.** Encode the problem (for example a + b = c in abc) as one of these
+orderings ("before"). At each prime p, compare it with a point built from the Frobenius ("after"). Bound the gap using
+the good geometry of the curved space, then add up log p over all primes and compare with the size. For abc this gives
+an explicit inequality: log c − log rad(abc) ≤ 12 log c / (log₂ log₂ log₂ c − 78).
+
+**The Riemann-hypothesis side** (`project-zeros`) adds one more rule: dimensions mod p do not change when the numbers
+are raised to the p-th power. That is the closest thing in the code to a "shtuka" in the technical sense. From it come
+one-sided bounds on sums over primes, the same skeleton as the independent short proof in `grh-lean`, whose main
+inequality is even named `star` (comparison: heuristic).
+
+**Open:** the one deep combinatorial input of the starting model, whether the two `star` inequalities (abc side and
+RH side) are one inequality, and whether this "information geometry" helps with the lattices of our 4D-strings models.
+
 ## The submodules
 
 | Path | Source | Pinned commit (upstream HEAD on 2026-12-15) | Licence |

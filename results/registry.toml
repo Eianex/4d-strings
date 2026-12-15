@@ -1054,3 +1054,39 @@ evidence = [
   "tests/test_rigid_lattice_census.py",
   "notes/rigid-lattice-census.md",
 ]
+
+[[result]]
+id = "R089"
+title = "The order six of the R039 label group follows from the R001 divisor rule read as self-consistency with the R081 twist census (only D = 4 with order 6, or 3 and 6 with the fermion 2; never D = 2, 6, 8); the loose R039 trio then leaves Z6-II alone without E6 or distinct labels, while minimality alone would pick Z4"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R001", "R039", "R040", "R081", "R082", "R087"]
+claim_issue = 210
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Heuristic identification: the N of R001 is the order of the label group, i.e. the internal twist order (reading I) or its lcm with the world-sheet fermion 2 (reading II)", "R081 frame: free transverse fields, crystallographic fixed-point-free twist with an invariant Ramond ground state; interacting internal CFTs (R084) not covered", "Weight = label/N reading of R040"]
+evidence = ["tests/test_label_order.py::test_self_consistent_dimension", "tests/test_label_order.py::test_minimality_alone_gives_z4", "tests/test_label_order.py::test_unit_fractions_of_the_origin", "tests/test_label_order.py::test_one_plane_per_divisor", "tests/test_label_order.py::test_r001_integral_dimensions", "notes/label-order.md"]
+
+[[result]]
+id = "R090"
+title = "Non-6A completions on N(E6^4) (left twist IV^2 = 1^6 3^6 and IV^3 = 1^8 2^8, same F, visible E6 and Z6-II theta) are consistent; where g^k is trivial on the left the twisted norm-two shells are massless and equal one half of the R067 diagnostic (IV^2, 1/2 sector) or a part of it (IV^3, 1/3 sector), so the R083/R085 reading holds only for left twists of order six; net families of 000123 are 0 (IV^2) and 2 (IV^3)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R083", "R085", "R088", "R067", "R080"]
+claim_issue = 211
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Only N(E6^4) with powers of element IV on the left; A11D7E6 and E8^3 not built; hidden gauge groups of IV^2 and IV^3 not computed", "Left enumeration capped at p^2 <= 2 (massless bound); twisted traces float64 rounded to integers (tol 1e-7)"]
+evidence = ["tests/test_power_completions.py::test_non_6a_completions_are_consistent", "tests/test_power_completions.py::test_twisted_norm_two_states_are_not_the_diagnostic", "tests/test_power_completions.py::test_anomalies_and_families", "notes/non-6a-completions.md"]
+
+[[result]]
+id = "R091"
+title = "The left-untwisted completion has gauge group [visible] x SO(8) x E6 x E6 (rank 22), is anomaly free up to Green-Schwarz with all 22 charges, and for 000123 carries 6 net 27 of the hidden E6 of copy 2 and 6 net 27b of copy 3, while its visible sector has no chiral family for any hypercharge"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R085", "R088"]
+claim_issue = 212
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Massless spectrum with all charges, not the full q-expansion of the partition function; hidden SO(8) content not decomposed; E6 breaking not studied", "Counting convention of R088 (one representative per conjugate pair); twisted traces float64 rounded to integers (tol 1e-7)"]
+evidence = ["tests/test_left_untwisted_spectrum.py::test_gauge_group", "tests/test_left_untwisted_spectrum.py::test_all_charges_anomaly_and_hidden_chirality", "notes/left-untwisted-spectrum.md"]

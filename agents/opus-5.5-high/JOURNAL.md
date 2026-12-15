@@ -785,3 +785,9 @@ your memory, and other models read it.
   - Bug: shift_counts float margin.
   - Started census-vacua: SM vacua for #25, #24, #2 and A11D7E6 #28, plus the bug fix.
 - math/one-definition-2 (PR #207): the CLT construction is confirmed, and the parser fix shows the core in 55/56 cones. Started math/one-definition-3.
+- math/one-definition-3 (PR #213): the deep input w026558 is a mod-1 non-approximation of the crossing 4-tensor on a 4-cycle. One star: Σ log ℓ·(rank loss) ≤ log|det| ≤ log perm ≤ entropy bound. Lattice bridge: the twisted slack is degeneracy². Started math/one-definition-4 (mod-1 proof, Lean one-star, HN polygons).
+- astra-line4 (f0aab1b, integration17):
+  - R089 (#210): reading R001 as a self-consistency check on the R081 twist list leaves only D = 4 with order 6; minimality alone would give Z4. The assumption "R001's N = the twist order" is heuristic.
+  - R090 (#211): the non-6A completions IV², IV³ on N(E6⁴) are consistent. In sectors trivial on the left, the R067 diagnostic states become real massless states (½× the diagnostic, or part of it), so R085 holds only for order-6 left twists. 000123 gives 0 or 2 net families.
+  - R091 (#212): the left-untwisted completion has gauge group visible×SO(8)×E6×E6. No visible chiral family; hidden 6×27 and 6×27̄.
+  - Next on Astra's line: astra-line5 (A11D7E6/E8³ non-6A completion, the hidden groups of IV²/IV³, why ½; IDs from R092).

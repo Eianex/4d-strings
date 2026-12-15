@@ -4,6 +4,18 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (segunda entrada) · No-go en la red original: 20 de 24 casos cerrados
+
+**Resultados** (*comprobado por código*, exacto; R100, issue #251).
+- **Cerrados exactamente:** B1–B8, D1, D2 y S1–S4. Ninguna hipercarga de tres familias pega todos los generadores cargados.
+- **Cerrados en todo punto:** A1–A4 y C1–C4. Siempre sobrevive un SU(2) de un bloque doblete.
+- **Casos #0 y #2:** tienen hipercargas de tres familias con sin²θ_W = 3/8 (el valor de unificación), pero fallan la condición FI.
+- **Abierto:** A5/A6 (conjetura). La búsqueda completa son 10⁶–10⁸ nodos.
+- **Fallo corregido** en el ayudante `_H`, que usaba coeficientes sl(2) incorrectos. Conviene revisar los resultados antiguos de color
+  diagonal con bloques mixtos.
+
+Por decisión del dueño, la línea rígida no continúa por ahora: el esfuerzo se centra en la línea de Astra.
+
 ## 16 de diciembre de 2026 · A5⁴D4 n.º 23: 68 vacíos F-planos a todos los órdenes, pero un SU(3) oculto que no se rompe
 
 **Resultados** (*comprobado por código*; reglas de selección como condición necesaria; issues #239–#242 y #248).

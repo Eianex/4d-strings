@@ -833,3 +833,4 @@ your memory, and other models read it.
   - R077: μ = 0, top Yukawa at degree 5 or 9, QQQL forbidden at all orders, udd at degree 5.
   - R079: A3⁸ #9 has 18 kernel-1 vacua, all with cubic sources.
   - Next: rigid-hidden-su3 (another hypercharge face or class of #23 that breaks SU(3)_h).
+- a5-close (cbfff9e, integration24), R100 (#251): 20 of 24 original-lattice subgroups closed exactly. The #0/#2 hypercharges with sin² = 3/8 die at FI. A5/A6 is open. The shared `_H` helper had a bug (sl(2) coefficients). Per the owner, the rigid line is not continued.

@@ -38,6 +38,17 @@ origen del número de familias.
   sin²θ_W = 3/8.
 - Con más semillas salen 30 vacíos F-seguros en la clase VI. Todos los que tienen un factor SU(6) o SU(5) dan **dos** familias.
 
+**De dónde sale el «dos»** (*comprobado por código*, R045, issue #140, trabajo de un subagente).
+- El número de familias es un **índice**: se fija por el contenido quiral a la escala de la cuerda, antes de cualquier vev, y ninguna
+  ruptura posterior lo cambia.
+- En la clase V es exactamente 2 para **todas** las 256 formas de meter SU(3) × SU(2). Sale de una cuenta por sectores: con
+  Georgi–Glashow, 1 − 3 = −2 (un 35 cancela uno de tres 21̄); con la SU(2) débil como factor, el 2 es el tamaño de otra SU(2) que actúa
+  como simetría de familia.
+- Los 12 desplazamientos de la clase V son en realidad el mismo modelo. Los 195 desplazamientos válidos se reducen a 20 modelos, 12 de
+  ellos quirales.
+- **Tres familias** solo son posibles en las clases VI y VII, con una SU(2) débil «diagonal» que combina dos SU(2). Por ejemplo,
+  3 = 1 + 2 entre dos sectores de la clase VII. Ningún vacío así está construido todavía: un subagente lo intenta.
+
 **Qué falta.** Los vacíos con U(1), donde X puede mezclarse en Y, y la clase VII con la regla de bloques (un subagente en marcha). El coeficiente del cúbico de
 R038. Más semillas.
 

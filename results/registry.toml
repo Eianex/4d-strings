@@ -333,3 +333,18 @@ evidence = [
   "notes/d4-rigidity.md",
 ]
 
+[[result]]
+id = "R045"
+title = "The family number is an index of the string-scale chiral content: class V gives exactly 2 for every embedding (256), the 195 level-matched order-6 shifts are 20 models (12 chiral), simple embeddings never give 3, and 3 needs a diagonal weak SU(2) in classes VI/VII"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R016", "R043"]
+claim_issue = 140
+assumptions = ["family number = clean (3,2) families of the string-scale net chiral content restricted to an embedding of SU(3)xSU(2) in G; invariance under vevs and masses is the standard field-theory argument", "no explicit 3-family vacuum has been built"]
+evidence = [
+  "tests/test_rigid_family_number.py",
+  "notes/rigid-family-number.md",
+]
+

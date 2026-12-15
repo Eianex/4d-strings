@@ -1253,3 +1253,64 @@ claim_issue = 233
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Only the plane F and twists of R094; visible chiral index only; twisted traces float64 rounded"]
 evidence = ["tests/test_a11d7e6_000240.py::test_order_three_is_vector_like", "tests/test_a11d7e6_000240.py::test_order_two_has_no_trinification_family", "notes/a11d7e6-000240.md"]
 slow_evidence = ["tests/test_a11d7e6_000240.py::test_order_two_has_no_trinification_family"]
+
+[[result]]
+id = "R120"
+title = "Intrinsic-4D core question without geometry: light-cone anomaly (24 left, 12 right), spectral-flow GSO and the R039 chiral-ring channel 1/6 + 1/3 = 1/2 allow D = 2, 4, 6, 8 with label order N in 6Z on the right, and P1 left permutations give D in {26, 10, 8, 6, 4}: the frame alone does not select D"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R039", "R081", "R084"]
+claim_issue = 243
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Spacetime carried by D - 2 free transverse fields, abstract internal CFT; GSO by internal N = 2 spectral flow needs c_R in 3Z (Banks-Dixon-Friedan-Martinec 1988)", "Chiral-primary bound h <= c/6 (Lerche-Vafa-Warner 1989)", "Left side restricted to permutations of the 24 transverse bosons with 2,3-smooth order"]
+evidence = ["tests/test_intrinsic_core.py::test_core_frame_census", "notes/intrinsic-core.md"]
+
+[[result]]
+id = "R121"
+title = "Lorentz blocks (D - 2 identical blocks with one fixed strand each) plus a massless first twisted level (twisted vacuum -1/N) leave exactly the uniform shapes prod_{d|N} d^m, N in {1, 2, 3, 6}, m = 24/sigma(N), among all 2,3-smooth permutations of the 24 left bosons: the divisor rule R001, with 24 = left central charge and sigma(N) = block size"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R001", "R096", "R120"]
+claim_issue = 244
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Exact census over genuine permutations; with virtual (negative) multiplicities L + P1 has a one-parameter family", "L and P1 are physical arguments, not derived from modular invariance (which only needs E_g in (1/N)Z)"]
+evidence = ["tests/test_intrinsic_core.py::test_lorentz_blocks_give_the_divisor_rule", "notes/intrinsic-core.md"]
+
+[[result]]
+id = "R122"
+title = "Left faithfulness (no twisted sector trivial on the left, so the label order divides the left order) replaces S1 of R089: with the R039 weight 1/6 (6 | N) and P1, only 6A = 1^2 2^2 3^2 6^2 survives among 2,3-smooth permutations of the 24 left bosons, so D = 4; its sectors g, g^2, g^3 have first modes 1/6, 1/3, 1/2 summing to c/24 = 1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R039", "R089", "R096", "R098", "R121"]
+claim_issue = 245
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "F and P1 are physical arguments; spacetime bosons = fixed strands (A2)", "Genuine permutation on the left (A3): R098's generalised 1^-1 2^8 3^3 also passes P1 with order 6", "Identifying the right-moving trio with the left first modes is heuristic"]
+evidence = ["tests/test_intrinsic_core.py::test_faithful_left_forces_six_a", "notes/intrinsic-core.md"]
+
+[[result]]
+id = "R123"
+title = "R084 loophole: no A-type Gepner product with c = 3 (D = 8) carries the R039 channel with Z6 phase labels; six with c = 6 (D = 6) and 95 with c = 9 (D = 4) do; with R046 sector minima (conjugates counted) no A-type Gepner product works in any D, by a parity lemma (odd label needs k + 2 even, generator weight <= 1/8)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R039", "R046", "R084", "R120"]
+claim_issue = 246
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "A-type Landau-Ginzburg chiral rings and abelian phase symmetries only; no D/E invariants, permutation or non-abelian symmetries, no full Gepner spectrum", "Sector minima over chiral primaries (and their conjugates), not the full Hilbert space"]
+evidence = ["tests/test_intrinsic_core.py::test_gepner_channel", "tests/test_intrinsic_core.py::test_gepner_sector_minima_obstruction", "tests/test_intrinsic_core.py::test_gepner_sector_minima_d4_slow", "notes/intrinsic-core.md"]
+slow_evidence = ["tests/test_intrinsic_core.py::test_gepner_sector_minima_d4_slow"]
+
+[[result]]
+id = "R124"
+title = "Chain 'algebra => D = 4': anomaly + R039 channel + left faithfulness + massless first twisted level + genuine left permutation + spacetime = fixed strands + primes 2, 3 give the 6A twist and D = 4; Gepner D = 8 never carries the channel and Gepner D = 6 carriers fail D_left = D_right"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R120", "R121", "R122", "R123", "R089"]
+claim_issue = 247
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Each link exact (numerical); the chain rests on four named physical assumptions A2, A3, P1, F, none derived from modular invariance alone", "Interacting left internal theories not covered"]
+evidence = ["notes/intrinsic-core.md", "tests/test_intrinsic_core.py"]

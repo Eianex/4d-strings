@@ -4,6 +4,28 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 (decimotercera sesión) · Vacíos del censo: A5⁴D4 n.º 23, tres familias sin cargas fraccionarias
+
+**Resultados** (*comprobado por código*, R074, issue #234; las reglas de selección solo como condición necesaria).
+- **A5⁴D4 n.º 23** (salió de la clasificación rápida, no de las cuatro elegidas del censo):
+  - sin U(1) anómalo, tres familias netas, k_Y = 7/3, sin²θ_W = 3/10;
+  - **ninguno de sus 91 estados con carga del Modelo Estándar tiene carga eléctrica fraccionaria**;
+  - un vacío de 7 vevs anula los términos D y deja exactamente SU(3)×SU(2)×U(1)_Y × SU(3)_h × SU(6)²;
+  - núcleo 1, así que la lista de fuentes F es exacta a todos los órdenes;
+  - ninguna fuente pasa las reglas hasta grado 4; aparecen desde grado 5.
+
+  Mejora a R071 en cargas enteras sin U(1) anómalo. Todos los quarks son tripletes de SU(3)_h (abierto: el color como diagonal de
+  SU(3)×SU(3)_h).
+- **Las cuatro elegidas del censo** no mejoran R071/R072:
+  - A7²D5² n.º 25 solo da Georgi–Glashow con SU(5) intacto;
+  - A5⁴D4 n.º 24 repite el modelo 12, con 232 multipletes fraccionarios;
+  - A6⁴ n.º 2 y A11D7E6 n.º 28 no dan nada útil.
+- **Clasificación** de los 107 modelos sin U(1) anómalo (solo la cara K = 0): 17 tienen hipercarga de tres familias y 2 no tienen
+  cargas fraccionarias (n.º 23 y A3⁸ n.º 9).
+- **Corregido el fallo de `shift_counts`.** Daba 355 campos no torcidos en lugar de 361 en A11D7E6 n.º 42, sin avisar.
+
+**Siguiente.** Los coeficientes de grado 5 en el n.º 23, el color diagonal, los acoplamientos y el vacío de A3⁸ n.º 9.
+
 ## 15 de diciembre de 2026 (duodécima sesión) · Línea de Astra, parte 6: tres familias alcanzables
 
 **Resultados** (*comprobado por código*; issues #224, #225 y #227; trabajo de un subagente).

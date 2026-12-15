@@ -1,0 +1,10 @@
+== A11D7E6_28b fields 774 anom False embs 2
+  class (colour factor, weak factor) (0, 2)
+  emb 0: H-rank 14; singlets 362, Y-independent D-flat stab (6, 2, 0, (2, 6, 6))
+    k<=0: subspaces 0, Y points 0, capped 0 13s
+    k<=1: subspaces 0, Y points 0, capped 0 16s
+  class (colour factor, weak factor) (2, 0)
+  emb 1: H-rank 15; singlets 264, Y-independent D-flat stab (6, 2, 0, (2, 6, 6))
+    k<=0: subspaces 0, Y points 0, capped 0 18s
+    k<=1: subspaces 0, Y points 0, capped 0 19s
+done 19s

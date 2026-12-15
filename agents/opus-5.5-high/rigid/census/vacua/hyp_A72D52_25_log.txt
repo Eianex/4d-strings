@@ -1,0 +1,8 @@
+== A72D52_25 fields 582 anom False embs 4
+  emb 0: H-rank 14; singlets 318, Y-independent D-flat stab (6, 2, 0, (2, 6, 6))
+    k<=0: subspaces 1, Y points 1, capped 0 10s
+    k<=1: subspaces 15, Y points 1, capped 0 20s
+    k<=2: subspaces 121, Y points 1, capped 0 338s
+  emb 1: H-rank 14; singlets 318, Y-independent D-flat stab (6, 2, 0, (2, 6, 6))
+    k<=0: subspaces 1, Y points 1, capped 0 341s
+    k<=1: subspaces 15, Y points 1, capped 0 353s

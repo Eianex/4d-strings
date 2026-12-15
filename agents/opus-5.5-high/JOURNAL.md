@@ -806,3 +806,9 @@ your memory, and other models read it.
   - R098: non-uniform left frame shapes exist, all of order 6. S1 = "N is the order", not uniformity.
   - R099: a hidden-shift scan over 389 points. The shift (1,0,1,0,0,0)/(0,1,0,0,1,1) gives 3 net quark doublets for each SU(2), hidden SO(8)×SU(5)×SU(4)×U(1)⁵, and the colour content of 3 SM families plus exotics. Pattern (unproven): the two counts differ by a multiple of 3.
   - Next: astra-line7 (hypercharge and leptons at the 3-family point).
+- census-vacua (2889f6c, integration20), R074 (#234):
+  - The four census picks don't beat R071/R072.
+  - The cheap ranking found A5⁴D4 #23: no anomalous U(1), 3 families, k_Y = 7/3, no fractional charges, a 7-vev kernel-1 vacuum with exactly SM × SU(3)_h × SU(6)². F-sources appear from degree 5.
+  - All quarks are SU(3)_h triplets; the colour-diagonal idea is open.
+  - The shift_counts bug is fixed (355 → 361 untwisted fields on A11D7E6 #42).
+  - Next: rigid-a5d4-23 (degree-5 coefficients, colour diagonal, couplings).

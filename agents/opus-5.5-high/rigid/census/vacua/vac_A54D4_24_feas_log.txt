@@ -1,0 +1,43 @@
+== A54D4_24 record 0 emb 1 k_Y 5/3 alive 177 target stab (6, 2, 1, (2, 6, 6))
+cubic-bad pairs 657 conflicts 454
+  support 22 stab (6, 2, 2, (2, 6, 6)) kernel 7 28s
+  support 17 stab (6, 2, 4, (2, 6, 6)) kernel 4 29s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 31s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 33s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 36s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 39s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 40s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 42s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 46s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 49s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 50s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 52s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 54s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 56s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 59s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 61s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 63s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 64s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 66s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 68s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 71s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 74s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 77s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 81s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 84s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 87s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 90s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 93s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 95s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 98s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 101s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 104s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 106s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 109s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 112s
+  support 18 stab (6, 2, 4, (2, 6, 6)) kernel 5 114s
+  support 17 stab (6, 2, 4, (2, 6, 6)) kernel 4 116s
+  support 17 stab (6, 2, 4, (2, 6, 6)) kernel 4 118s
+  support 17 stab (6, 2, 4, (2, 6, 6)) kernel 4 120s
+  support 17 stab (6, 2, 4, (2, 6, 6)) kernel 4 120s
+no support

@@ -1188,3 +1188,18 @@ claim_issue = 227
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Every Weyl left twist is a left shift (R092), so the scan covers those completions; only class-zero Kac shifts on copies 2 and 3, copy 0 unshifted, no glue classes", "Families = net quark doublets (R088 convention), chiral index only; the 3-family SM colour reading (one SU(2) broken) is heuristic; no hypercharge or leptons; s = t mod 3 observed, not derived; twisted traces float64 rounded (tol 1e-6)"]
 evidence = ["tests/test_three_family_shift.py::test_kac_census", "tests/test_three_family_shift.py::test_three_families", "tests/test_three_family_shift.py::test_other_family_numbers", "tests/test_three_family_shift.py::test_whole_two_copy_scan", "notes/three-family-scan.md"]
 slow_evidence = ["tests/test_three_family_shift.py::test_whole_two_copy_scan"]
+
+[[result]]
+id = "R074"
+title = "Census vacua: A5^4D4 #23 (no anomalous U(1), three net families, k_Y = 7/3) has no fractional electric charge among its 91 SM-charged states and a 7-vev kernel-1 D-flat vacuum leaving exactly SU(3)xSU(2)xU(1)_Y x SU(3)_h x SU(6)^2, with no rule-passing F-source up to degree 4 (sources from degree 5); the four census picks (A7^2D5^2 #25, A5^4D4 #24, A6^4 #2, A11D7E6 #28) do not improve on R071/R072; shift_counts fixed (exact enumeration)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R073", "R071", "R072"]
+claim_issue = 234
+assumptions = ["selection rules (twist, H-momentum, block) are necessary conditions only; coefficients not computed", "hypercharge searches cover only the faces searched (K = 0 face for the ranking of 107 models)", "all coloured states are hidden SU(3) triplets: the colour-diagonal reading is open"]
+evidence = [
+  "tests/test_rigid_census_vacua.py",
+  "notes/rigid-census-vacua.md",
+]

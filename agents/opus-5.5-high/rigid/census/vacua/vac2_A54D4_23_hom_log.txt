@@ -1,0 +1,34 @@
+== A54D4_23 record 0 k_Y 7/3 alive 45 target (6, 2, 1, (2, 6, 6, 30, 30)) rank 6
+  0: support 7, kernel 1, fields with sources 29, lowest degrees [3, 3, 3, 4, 4, 4, 4, 7] 8s
+  1: support 7, kernel 1, fields with sources 29, lowest degrees [3, 3, 3, 3, 4, 5, 5, 7] 8s
+  2: support 7, kernel 1, fields with sources 35, lowest degrees [3, 4, 6, 7, 7, 8, 9, 9] 9s
+  3: support 7, kernel 1, fields with sources 37, lowest degrees [3, 4, 4, 4, 5, 5, 5, 7] 9s
+  4: support 8, kernel 2, fields with sources 36, lowest degrees [3, 3, 3, 4, 4, 4, 5, 5] 10s
+  5: support 7, kernel 1, fields with sources 28, lowest degrees [3, 3, 3, 6, 7, 7, 7, 7] 10s
+  6: support 8, kernel 2, fields with sources 25, lowest degrees [3, 3, 3, 4, 4, 4, 5, 5] 11s
+  7: support 7, kernel 1, fields with sources 26, lowest degrees [3, 3, 3, 4, 5, 6, 8, 9] 12s
+  8: support 7, kernel 1, fields with sources 37, lowest degrees [3, 3, 4, 4, 6, 7, 7, 8] 12s
+  9: support 8, kernel 2, fields with sources 36, lowest degrees [3, 3, 3, 4, 4, 5, 5, 6] 13s
+  10: support 8, kernel 2, fields with sources 36, lowest degrees [3, 3, 4, 4, 4, 4, 5, 5] 14s
+  11: support 7, kernel 1, fields with sources 28, lowest degrees [3, 3, 3, 3, 4, 4, 4, 4] 15s
+  12: support 7, kernel 1, fields with sources 36, lowest degrees [3, 3, 6, 6, 6, 7, 7, 8] 15s
+  13: support 7, kernel 1, fields with sources 38, lowest degrees [3, 3, 5, 5, 5, 6, 8, 9] 16s
+  14: support 7, kernel 1, fields with sources 37, lowest degrees [3, 3, 4, 4, 4, 6, 9, 9] 16s
+  15: support 7, kernel 1, fields with sources 36, lowest degrees [4, 4, 4, 4, 4, 5, 5, 6] 17s
+  16: support 7, kernel 1, fields with sources 14, lowest degrees [3, 5, 5, 5, 5, 5, 5, 8] 17s
+  17: support 7, kernel 1, fields with sources 38, lowest degrees [3, 3, 4, 5, 6, 6, 7, 9] 18s
+  18: support 7, kernel 1, fields with sources 36, lowest degrees [3, 3, 5, 6, 7, 7, 9, 9] 18s
+  19: support 7, kernel 1, fields with sources 37, lowest degrees [3, 3, 3, 5, 6, 6, 7, 9] 19s
+  20: support 7, kernel 1, fields with sources 29, lowest degrees [3, 3, 3, 3, 3, 4, 4, 4] 19s
+  21: support 7, kernel 1, fields with sources 38, lowest degrees [4, 4, 5, 5, 5, 5, 6, 6] 20s
+  22: support 7, kernel 1, fields with sources 15, lowest degrees [3, 4, 5, 5, 5, 5, 5, 6] 20s
+  23: support 9, kernel 3, fields with sources 36, lowest degrees [3, 3, 3, 3, 3, 4, 4, 4] 21s
+  24: support 7, kernel 1, fields with sources 38, lowest degrees [3, 4, 5, 5, 5, 5, 5, 5] 22s
+  25: support 7, kernel 1, fields with sources 28, lowest degrees [3, 3, 3, 3, 5, 6, 7, 9] 22s
+  26: support 7, kernel 1, fields with sources 38, lowest degrees [3, 3, 4, 4, 5, 5, 6, 6] 23s
+  27: support 7, kernel 1, fields with sources 37, lowest degrees [3, 3, 3, 5, 5, 5, 7, 8] 23s
+  28: support 9, kernel 3, fields with sources 14, lowest degrees [3, 3, 4, 4, 4, 5, 5, 7] 24s
+  29: support 8, kernel 2, fields with sources 36, lowest degrees [3, 4, 4, 5, 5, 5, 5, 5] 25s
+attempts {True: 30}
+best (kernel, towers, lowest degree): [(1, 14, 3), (1, 15, 3), (1, 26, 3), (1, 28, 3), (1, 28, 3), (1, 28, 3), (1, 29, 3), (1, 29, 3), (1, 29, 3), (1, 35, 3)]
+done 25s

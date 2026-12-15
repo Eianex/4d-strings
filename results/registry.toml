@@ -1607,3 +1607,76 @@ evidence = [
   "tests/test_twistor_k3.py::test_gepner_cubic_point",
   "notes/twistor-k3.md",
 ]
+
+[[result]]
+id = "R150"
+title = "The cubic Gepner witness (x2<->x3, x4<->x5) x (omega on x3, omega^2 on x5) of K3 = (1)^6/Z_3 has LG-orbifold twining genus exactly phi_6A on every power; N = 4 fixes its lift to the twisted sectors (eps = 1) and the super-trace rule derives sgn(sigma) on d^6x, closing the assumption of R149"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R146", "R147", "R149"]
+claim_issue = 279
+assumptions = ["Witten / Kawai-Yamada-Yang LG elliptic genus and spectral-flow orbifold formula (literature)"]
+evidence = [
+  "tests/test_k3_torus.py::test_lg_orbifold_reproduces_k3_and_torus",
+  "tests/test_k3_torus.py::test_witness_is_6a_for_every_power",
+  "tests/test_k3_torus.py::test_other_lifts_break_n4",
+  "tests/test_k3_torus.py::test_witness_vanishes_at_one_sixth",
+  "tests/test_k3_torus.py::test_other_order6_class_has_no_zero",
+  "notes/k3-torus.md",
+  "arXiv:hep-th/9304026",
+  "arXiv:hep-th/9306096",
+]
+
+[[result]]
+id = "R151"
+title = "c = 3 cubic point: every LG symmetry k has twisted index |1 - det k|^2; for K3 x E and h = 6A x k the c = 9 index is 2|1 - det k|^2, i.e. 0 whenever h keeps the c = 9 spectral flow; A2' read on the whole c = 9 theory gives D - 2 = 0, so it must be read on the N = 4 factor (A2'')"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R120", "R148", "R150"]
+claim_issue = 280
+assumptions = ["geometric lift eps = omega^(-sum n) on the J-twisted sectors", "A2'' (D - 2 = index of the N = 4 factor) is a choice"]
+evidence = [
+  "tests/test_k3_torus.py::test_elliptic_curve_lefschetz",
+  "tests/test_k3_torus.py::test_c9_index",
+  "notes/k3-torus.md",
+]
+
+[[result]]
+id = "R152"
+title = "Right Z6-II v = (1/6, 1/3, -1/2) is not 6A on K3 x (anything on T^2); K3 x E with 6A realises v = (1/6, -1/6, 0): level matched with the left 6A in all sectors (lowest states), 4D N = 2, channel (C) kept with labels = eigenvalues of h; 6A x order-6 rotation (the only c = 9 index-2 option) fails level matching and keeps no supersymmetry"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R120", "R134", "R150", "R151"]
+claim_issue = 281
+assumptions = ["level matching checked on the lowest GSO-surviving states only (necessary condition)", "full modular invariance / Narain lattice with this automorphism not checked"]
+evidence = [
+  "tests/test_k3_torus.py::test_z6ii_is_not_k3_times_torus",
+  "tests/test_k3_torus.py::test_right_vacuum_and_level_matching",
+  "tests/test_k3_torus.py::test_supercharges",
+  "tests/test_k3_torus.py::test_channel_survives",
+  "notes/k3-torus.md",
+]
+
+[[result]]
+id = "R153"
+title = "Honesty: the chain's left side (6A on the 24 transverse left bosons, the two 1-cycles = transverse directions) is the known heterotic CHL Z6 structure (eta_g = eta(t)^2 eta(2t)^2 eta(3t)^2 eta(6t)^2); the Z6-II right side is not CHL and has no K3 factor; N = 4 on K3 is not forced in the intrinsic frame (only by asking 4D N >= 2)"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R134", "R143", "R149", "R152"]
+claim_issue = 282
+assumptions = ["the N >= 2 => (c = 6, N = 4) x torus splitting is a standard argument, not reread"]
+evidence = [
+  "notes/k3-torus.md",
+  "arXiv:0907.1410",
+  "arXiv:hep-th/9505054",
+  "arXiv:hep-th/9506048",
+  "arXiv:1504.07260",
+]

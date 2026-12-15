@@ -23,6 +23,17 @@ término FI. Se intentó construir vacíos concretos con ellas (R055, issue #157
 - **Obstáculo:** el generador que separaría u^c de d^c (un T3 «derecho») siempre se rompe con las vevs del FI o queda absorbido
   en el SU(2) débil diagonal que da el número 3.
 
+**El muro B es exacto** (*comprobado por código, aritmética exacta*; R059, issue #166, trabajo de un subagente). El muro B (R053) dice
+que los términos D obligan a que las direcciones tipo neutrino derecho ν^c tengan vev cero. Ahora tiene forma cerrada:
+- La razón es una carga, B − L (o el T3 de un SU(2) de más). Vive dentro de los grupos no abelianos, así que no tiene término FI.
+  Además tiene el mismo signo en **todos** los campos sin masa que podrían tener vev sin romper SU(3) × SU(2) × U(1)_Y. Entonces
+  ninguna combinación de vevs, en una etapa o en varias, sencillas o repartidas, puede encender ν^c.
+- Con dos familias, la causa es que **no existe** el compañero (4̄, 1, 2) («ν^c-barra») en todo el espectro sin masa.
+- Con una familia el compañero sí existe, pero un SU(2) de más bloquea a ν^c.
+- Si no se exige la hipercarga correcta, los vacíos sí rompen hasta SU(3) × SU(2). El muro viene de pedir Y, no de los términos D
+  solos (*comprobado por código*, programación lineal numérica).
+Esto vale para inmersiones «regulares». Un subagente prueba ahora inmersiones diagonales del color, que pueden esquivar ambos muros.
+
 **Qué falta.** Quedan 8 candidatos (A5, A6, B6, B7, S1–S4) cuyo término FI solo se puede cancelar con vevs no abelianas, repartidas
 entre varias componentes de un multiplete. Un subagente los estudia ahora.
 

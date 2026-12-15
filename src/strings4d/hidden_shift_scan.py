@@ -21,9 +21,11 @@ import copy
 from collections import Counter
 from fractions import Fraction
 
+import mpmath as mp
 import numpy as np
 import sympy as sp
 
+from strings4d.leech import short_vectors
 from strings4d.z6ii_anomaly import twisted_net, untwisted_net
 from strings4d.z6ii_g3 import Factor
 
@@ -52,6 +54,108 @@ class FastShell(Factor):
 
     def _vectors(self, xs, bound):
         return super()._vectors(xs, min(bound, 2.0001))
+
+    # -------------------------------------------------------------- vectorised theta (R114)
+    #
+    # Factor.at enumerates L* + x shift and evaluates every bilinear form in Fractions; here the
+    # enumeration is done once per x (the y-traces of one sector share it) in integers scaled by
+    # 12 (L* has exponent dividing det = 12, x shift has denominator 6), with exactly the same
+    # output as Factor.at (checked in tests/test_hidden_neutral_scan.py).
+
+    def _theta_data(self, x):
+        cache = self.__dict__.setdefault("_tcache", {})
+        if x in cache:
+            return cache[x]
+        d = 12
+        xs = [x * t for t in self.shift]
+        x12 = np.array([int(t * d) for t in xs], dtype=np.int64)
+        assert all((t * d).denominator == 1 for t in xs)
+        g = np.array([[int(v) for v in row] for row in self.gq], dtype=np.int64)
+        gi12 = np.array([[int(v * d) for v in row] for row in self.giq], dtype=np.int64)
+        assert all((v * d).denominator == 1 for row in self.giq for v in row)
+        if not hasattr(self, "_cidx"):
+            self._cidx = {tuple(int(t * d) % d for t in e): i for i, e in enumerate(self.disc)}
+        gx = g @ x12 / d
+        tdt = np.array(self.dual_t, dtype=float).T
+        z0 = -np.linalg.solve(tdt, gx)
+        zs = short_vectors(self.dual_gram, 2.0001, center=list(z0))
+        if not zs:
+            cache[x] = None
+            return None
+        dt = np.array([[int(v) for v in row] for row in self.dual_t], dtype=np.int64)
+        y = np.array(zs, dtype=np.int64) @ dt
+        mu12 = y @ gi12.T
+        w12 = mu12 + x12
+        nn = np.einsum("ij,jk,ik->i", w12, g, w12)          # 144 w^2
+        keep = nn <= 2 * d * d
+        w12, mu12, nn = w12[keep], mu12[keep], nn[keep]
+        s12 = np.array([int(t * d) for t in self.shift], dtype=np.int64)
+        ws = w12 @ g @ s12                                    # 144 w.shift
+        cm = np.array([[int(v) for v in row] for row in sp.Matrix(self.charge_matrix).tolist()],
+                      dtype=np.int64)
+        ch12 = w12 @ cm
+        co = np.array([self._cidx[tuple(int(t) for t in m % d)] for m in mu12], dtype=np.int64)
+        ex = [Fraction(int(n), 2 * d * d) for n in nn]
+        if getattr(self, "int_keys", False):      # 12 x charge as an int tuple (fast keys)
+            chs = [tuple(int(t) for t in row) for row in ch12]
+        else:
+            chs = [tuple(sp.Rational(int(t), d) for t in row) for row in ch12]
+        out = (co, ex, chs, [Fraction(int(t), d * d) for t in ws])
+        cache[x] = out
+        return out
+
+    def at(self, g, cut: Fraction) -> dict:
+        from strings4d.leech_orbifold import _e, _eta_num, _mul, sl2_word, upper_decomp
+        from strings4d.z6ii_g3 import eta_series
+        a_, b_, c_, d_ = g
+        r2 = self.r // 2
+        hh = self.bil(self.shift, self.shift)
+        v = self.init.copy()
+        x, y = Fraction(0), Fraction(1)
+        s = 1 + 0j
+        for op, k in sl2_word(g):
+            if op == "T":
+                v = v * np.exp(2j * np.pi * k * self.qf)
+                s *= _e(-k * x * x * hh / 2)
+                y = y + k * x
+            elif op == "S":
+                s *= (1j) ** r2 * _e(x * y * hh)
+                v = v @ self.weil_s
+                x, y = -y, x
+            else:
+                s *= k ** r2
+        self.last_labels = (x, y)
+        assert 2 * cut + 6 >= 2
+        theta: dict = {}
+        data = self._theta_data(x)
+        if data is not None:
+            for co, ex, ch, ws in zip(*data, strict=True):
+                if abs(v[co]) < 1e-12:
+                    continue
+                val = s * v[co] * _e(y * ws)
+                theta[(ex, ch)] = theta.get((ex, ch), 0) + val
+        etas: dict = {Fraction(0): 1 + 0j}
+        parts = []
+        for ell, m in self.shape.items():
+            a, b, d = upper_decomp(ell, g)
+            parts.append((ell, m, a, b, d))
+            etas = _mul(etas, eta_series(a, b, d, m, cut + 3), cut + 3)
+        consts = []
+        for t0 in (mp.mpc(-d_ / c_ if c_ else 0.1, 1.0 / max(abs(c_), 1)),
+                   mp.mpc((-d_ / c_ if c_ else 0.1) + 0.137, 0.71 / max(abs(c_), 1))):
+            gt = (a_ * t0 + b_) / (c_ * t0 + d_)
+            lhs, rhs = mp.mpf(1), (c_ * t0 + d_) ** r2
+            for ell, m, a, b, d in parts:
+                lhs *= _eta_num(ell * gt) ** m
+                rhs *= _eta_num((a * t0 + b) / d) ** m
+            consts.append(complex(lhs / rhs))
+        assert abs(consts[0] - consts[1]) < 1e-8 * max(1, abs(consts[0]))
+        out: dict = {}
+        for (ex, ch), cv in theta.items():
+            for ee, ev in etas.items():
+                if ex + ee <= cut:
+                    out[(ex + ee, ch)] = out.get((ex + ee, ch), 0) + cv * ev / consts[0]
+        return out
 
 
 def fast_left(m, a):

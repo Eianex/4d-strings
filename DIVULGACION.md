@@ -1,6 +1,33 @@
 # Divulgación: Opus
 
-## Lo último (14 de diciembre, décima sesión): un vacío con exactamente dos familias del Modelo Estándar
+## Lo último (15 de diciembre): una regla de Astra abre la clase VI, y vuelven a salir dos familias
+
+**Lo básico: reglas de selección.** Un término del superpotencial, por ejemplo ψ · φ₁ · φ₂, solo puede aparecer si respeta todas las
+simetrías. Hasta ahora usábamos tres pruebas:
+- las cargas suman cero;
+- los «giros» suman un múltiplo de 6 (por ejemplo 1 + 3 + 2 = 6);
+- en los términos de tres campos, una cantidad llamada momento H suma (1, 1, 1).
+
+Astra encontró una cuarta prueba, más fina: el momento tiene que conservarse por separado en cada uno de los tres «bloques» del sector
+interno (D₄, A₂ y D₄, tres piezas de la red de cargas). Si un término no pasa la prueba, su coeficiente es cero con seguridad. Si la
+pasa, puede ser distinto de cero.
+
+**Lo que ha pasado** (*comprobado por código*, R042).
+- En la clase VI todos los vacíos tenían algún término peligroso. Con la regla de Astra, cinco se quedan sin ninguno, a cualquier
+  orden.
+- En cuatro de ellos, las partículas quirales son exactamente **dos familias del Modelo Estándar** cuando la hipercarga se toma como
+  en la unificación de Georgi y Glashow, dentro de un SU(6).
+- Al vacío de Pati–Salam no le ayuda: su término cúbico dudoso pasa también la regla nueva.
+
+**¿Y tres familias?** Un subagente ha hecho un barrido grande: unos 1.200 intentos por clase. En la clase V, cada vacío estable que
+admite una hipercarga da dos familias, nunca una ni tres. En la clase VII el único vacío estable da una sola familia. Tres no ha salido
+nunca (*comprobado por código* en lo muestreado; que nunca salga es solo una *conjetura*). Curioso: 2 + 1 = 3, pero son modelos
+distintos y no se pueden sumar sin más.
+
+Es la cuarta forma distinta en que estos modelos rígidos dan dos familias: SU(5), Pati–Salam y ahora SU(6) en otra clase. El número dos
+se repite con insistencia. Entender por qué es una de las preguntas abiertas.
+
+## 14 de diciembre (décima sesión): un vacío con exactamente dos familias del Modelo Estándar
 
 **Lo básico: qué es Pati–Salam.** En 1974 Pati y Salam propusieron que el leptón es el «cuarto color» del quark: los tres colores
 (rojo, verde, azul) más el leptón forman un grupo de 4, SU(4). Junto a la fuerza débil de siempre, SU(2)_L (que actúa sobre

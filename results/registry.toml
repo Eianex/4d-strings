@@ -288,3 +288,33 @@ evidence = [
   "notes/d4-rigidity.md",
 ]
 
+[[result]]
+id = "R042"
+title = "astra's block rule (R033) does not remove the R038 cubic but makes five class VI D-flat vacua F-safe; four (SU(6)×SU(2)^k, no U(1)s) carry exactly two SM families with Y in SU(5) ⊂ SU(6)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R016", "R038", "R041"]
+claim_issue = 135
+assumptions = ["astra R033 (#120, on model/astra) block-rule assumptions (plane order D4, A2, D4; factor-preserving supercurrent); passing a rule only means 'may be nonzero'", "F-safety = no source of degree >= 3 under those rules, independent vev rows", "light content from the index"]
+evidence = [
+  "tests/test_rigid_block_rules.py",
+  "notes/d4-rigidity.md",
+]
+
+[[result]]
+id = "R043"
+title = "Survey of F-safe rigid vacua (classes IV-VII, 4 seeds x 300 trials): class V gives exactly 2 SM families in every pattern admitting a hypercharge, class VII's only F-safe vacuum gives 1, classes IV and VI none; no 3-family vacuum found"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R016", "R029", "R036"]
+claim_issue = 137
+assumptions = ["root-difference-free supports, 4 seeds x 300 trials per class (not exhaustive); 'never three' is a conjecture for the classes", "F-safety by the charge test", "hypercharge in the Cartan commutant of SU(3)xSU(2) (no diagonal or principal embeddings)"]
+evidence = [
+  "tests/test_rigid_vacuum_survey.py",
+  "notes/rigid-vacuum-survey.md",
+]
+

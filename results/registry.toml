@@ -554,3 +554,15 @@ depends_on = ["R063"]
 claim_issue = 175
 assumptions = ["Symmetric R062 parent and R063 ordinary integral extension, explicit Fourier frame and cocycle identification on common fields", "Matter current poles only, no claim of physical moduli or general heterotic restoration"]
 evidence = ["tests/test_orbit_twist.py::test_transported_current_poles", "notes/current-signs.md"]
+
+[[result]]
+id = "R065"
+title = "Supercurrent descent has rank 36 without left shift, while 6720 of 6804 level-compatible E6 translation residues remove all internal vector zero levels with zero left momentum"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R062", "R064"]
+claim_issue = 177
+assumptions = ["Exact integer and rational census of left E6 root translations divided by six in the symmetric R062 parent, no further phases", "Right vector shell at zero left bosonic momentum, two gluings and spin lifts, no quotient by Weyl symmetry or claim of full rigidity"]
+evidence = ["tests/test_orbit_twist.py::test_supercurrent_descent", "tests/test_orbit_twist.py::test_left_shift_screen", "notes/shift-screen.md"]

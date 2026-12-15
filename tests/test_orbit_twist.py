@@ -283,7 +283,7 @@ def test_shift_representative():
         assert [phases.count(i) for i in range(6)] == [5, 4, 5, 4, 5, 4]
 
 
-def shifted_shell(k, half, spin):
+def shifted_shell(k, half, spin, sector=0):
     # All coordinates scaled by 12. The last bosonic coordinate has metric 2.
     shift = (5, 3, 1, -1, -3, -5, 3, 0, half, 2, 4)
     metric = (1,)*6+(2,)+(1,)*4
@@ -298,7 +298,9 @@ def shifted_shell(k, half, spin):
     fermions = [f for f in product(*(options(t, spin) for t in shift[7:]))
                 if (sum(f)-k*sum(shift[7:])) % 24 == 12]
     for glue in (0, 6):
-        for a in product(*(options(t, glue) for t in shift[:6])):
+        offsets = (4, 4, -8, 4, 4, -8)  # 12 times W in the A5 coordinates
+        pairs = zip(shift[:6], offsets, strict=True)
+        for a in product(*(options(t, glue+sector*w) for t, w in pairs)):
             if sum(a):
                 continue
             for b, f in product(options(shift[6], glue), fermions):
@@ -306,7 +308,7 @@ def shifted_shell(k, half, spin):
                 if sum(t*t for t in v) != 144:
                     continue
                 phase = sum(t*u for t, u in zip(a+(b,)+f, dual, strict=True))-72*k
-                assert phase % 24 == 0 and k*phase % 144 == 0
+                assert phase % 24 == 0 and (sector != 0 or k*phase % 144 == 0)
                 yield v, (phase//24) % 6
 
 
@@ -543,3 +545,75 @@ def test_transported_current_poles():
         conjugate = {tuple(-n for n in r): -sp.conjugate(c) for r, c in broken.items()}
         assert current_poles(broken, conjugate, sign)[0] == 1
         assert any(current_poles(broken, currents[i], sign)[2] for i in (2, -2, 3, -3))
+
+
+def test_supercurrent_descent():
+    for frame in restored_frames():
+        currents, sign = transported_currents(*frame)
+        # G = sum psi_i J_i. Only psi_{-j} contracts with psi_j.
+        # The unit cocycle is strictly lower triangular in the unit axes.
+        lower = sp.Matrix(4, 4, lambda i, j: 1 if i > j else 0)
+        charges = {j: sp.sign(j)*sp.eye(4)[abs(j), :] for j in currents}
+        descendants = {}
+        for j, v in charges.items():
+            residues = []
+            for i, u in charges.items():
+                power = u.dot(v)
+                assert power >= -1
+                if power == -1:
+                    assert u+v == sp.zeros(1, 4) and (u*lower*v.T)[0] == 0
+                    residues.append(currents[i])
+            assert residues == [currents[-j]]
+            descendants[j] = residues[0]
+        metric = sp.Matrix([[current_poles(a, b, sign)[0] for a in descendants.values()]
+                            for b in descendants.values()])
+        assert metric*metric.T == sp.eye(6)
+        assert sp.kronecker_product(sp.eye(6), metric).rank() == 36
+
+
+def test_left_shift_screen():
+    # Coordinates of the right glue generator in the shifted_shell convention.
+    theta = sp.Matrix([[1, 2, 3, 2, 1, 2]])
+    embed = (sp.eye(7)[:5, :]-sp.eye(7)[1:6, :]).col_join(sp.eye(7)[6, :])
+    assert 12*W*sp.eye(6)[:5, :].col_join(theta).inv()*embed == sp.Matrix([[4, 4, -8, 4, 4, -8, 0]])
+    gram = np.array(G, dtype=np.int64)
+    shifts = np.array(list(product(range(6), repeat=6)), dtype=np.int64)
+    norm = ((shifts@gram)*shifts).sum(axis=1)
+    legal = norm % 12 == 0
+    shifts, norm = shifts[legal], norm[legal]
+    assert len(shifts) == 6804
+
+    def orders(rows):
+        return np.array([next(n for n in (1, 2, 3, 6) if not any(n*r % 6)) for r in rows])
+
+    order, effective = orders(shifts), orders(shifts@gram)
+    example = np.all(shifts == [0, 0, 1, 2, 3, 0], axis=1)
+    assert example.sum() == 1 and norm[example][0] == 12 and effective[example][0] == 6
+    glue = np.array(6*W, dtype=np.int64)
+    # Index by spin lift, vector/spinor, spatial twist, glue class and insertion charge.
+    shell = np.zeros((2, 2, 6, 3, 6), dtype=int)
+    for i, half in enumerate((-6, 6)):
+        for j, spin in enumerate((0, 6)):
+            for k, c in product(range(6), range(3)):
+                for v, phase in shifted_shell(k, half, spin, c):
+                    if spin or v[8] == 0:
+                        shell[i, j, k, c, phase] += 1
+    counts = np.zeros((len(shifts), 6), dtype=int)
+    for k in range(6):
+        covered = np.zeros(len(shifts), dtype=int)
+        for c in range(3):
+            mask = np.all((k*shifts+c*glue) % 6 == 0, axis=1)
+            covered += mask
+            # P_L=-ka/6 contributes +k a²/72 to the midpoint phase.
+            charge = (-k*(norm[mask]//12)) % 6
+            counts[mask, k] = shell[0, 0, k, c, charge]
+            for i, j, orientation in product(range(2), range(2), (-1, 1)):
+                values = shell[i, j, k, orientation*c % 3, charge]
+                assert np.array_equal(values, counts[mask, k]+2*j*int(k == 0))
+        assert np.array_equal(covered, (k % effective == 0).astype(int))
+    expected = {1: [0, 2, 1, 0, 1, 2], 2: [0, 0, 1, 0, 1, 0],
+                3: [0]*6, 6: [0]*6}
+    assert np.array_equal(counts, np.array([expected[n] for n in effective]))
+    pairs, sizes = np.unique(np.column_stack((order, effective)), axis=0, return_counts=True)
+    assert dict(zip(map(tuple, pairs), sizes, strict=True)) == {
+        (1, 1): 1, (2, 2): 27, (3, 1): 2, (3, 3): 240, (6, 2): 54, (6, 6): 6480}

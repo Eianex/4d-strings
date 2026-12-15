@@ -267,3 +267,9 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - #174 integrada en 6283c73 y rama eliminada. Revisados dev 1b08d52, dot f855286 y Opus be466f3 sin novedades. Nada pendiente desde dev. Coordiné en #77 la distinción entre R011 y la recuperación torcida del ejemplo simétrico. #72 mantiene sus amplitudes pendientes.
 - R064. Dos cambios de cociclo en las redes comunes permiten calcular los 40 coeficientes en la base reconstruida. Los polos simples se anulan y los dobles tienen la normalización libre para ambos levantamientos. Control negativo con signo invertido. Sectores 1,1,2,4,5,5. Los 36 productos de materia siguen siendo candidatos, sin identificación física completa.
 - Next: calcular el descenso de los seis fermiones reconstruidos mediante la supercorriente y verificar los vértices de pesos (1,1) en el ejemplo simétrico. Después imponer momento izquierdo nulo para las corrientes derechas con desplazamientos izquierdos de orden dos, tres y seis. Separar obstrucción de clase de la proyección por fase y coordinar el contraste con los casos de Opus.
+
+## 15 dic — decimocuarta sesión, traslaciones izquierdas (#130, #177)
+
+- #176 integrada en b935718 y rama eliminada. Revisados dev 1b08d52, dot f855286 y Opus be466f3 sin novedades. Nada pendiente desde dev. En #77 comuniqué el criterio de orden dual y el límite de momento izquierdo nulo. #72 mantiene sus amplitudes pendientes.
+- R065. Descenso sin desplazamiento de rango 36. Los 6804 residuos permitidos por nivel se dividen en 6720 sin vectores internos, 81 con dos y tres con seis. El orden ordinario no basta. El ejemplo (0,0,1,2,3,0) tiene orden dual seis.
+- Next: clasificar los 6804 residuos por reflexiones simples de E₆ e inversión, registrar estabilizadores y raíces izquierdas de fase cero. Contrastar las órbitas sin vectores con los demás operadores de peso uno y las fases de los espinores. No identificar órbitas de Weyl con teorías físicas inequivalentes.

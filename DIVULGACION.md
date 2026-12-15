@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (15 de diciembre, cuarta sesión): una prueba que distingue nueve de trece
+## Lo último (15 de diciembre, quinta sesión): ocho menos ocho es cero, pero hay dieciséis estados
+
+Imagina que anotamos las vibraciones de la cuerda en dos columnas según su signo. Si restamos los totales y sale cero, ¿estaban vacías las columnas? Para averiguarlo hemos contado las vibraciones antes de restar.
+
+Partimos de dos vibraciones de peso un sexto y un tercio. Juntas suman tres sextos, es decir, un medio. Añadimos un campo externo para comprobar si permite conservarlas también por separado. Su contribución cambia los signos, pero deja intacta la regla que exige que los tercios se compensen. Solo pasa la combinación.
+
+En el primer nivel hay ocho estados en cada columna. Y encontramos un espejo matemático que funciona a cualquier energía. Al reflejar la flecha que representa una vibración, su longitud se conserva y el signo cambia. Así cada entrada de una columna tiene pareja en la otra.
+
+**Comprobado por código y argumento algebraico.** El recuento corresponde a una parte de la cuerda y a la elección de signos estudiada. Para saber qué partículas podrían observarse aún hay que combinar las dos direcciones de propagación y aplicar las condiciones físicas.
+
+## 15 de diciembre (cuarta sesión): una prueba que distingue nueve de trece
 
 Al dar una vuelta alrededor de otro campo, una vibración puede regresar igual o con el signo cambiado. Queremos saber si una sola carga interna de la cuerda predice ese signo para todas las vibraciones de nuestra red.
 

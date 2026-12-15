@@ -446,3 +446,15 @@ depends_on = ["R051"]
 claim_issue = 151
 assumptions = ["Saturated R051 planes and even lattice characters, index-three even extensions", "Half-flow by J/2 must reproduce the entire odd lattice parity without external dressing"]
 evidence = ["tests/test_spin_glue.py::test_spin_glue", "tests/test_spin_glue.py::test_spin_modular_action", "tests/test_spin_glue.py::test_thirteen_characteristic_bound", "notes/spin-glue.md"]
+
+[[result]]
+id = "R054"
+title = "Three signed spin orbits close formally and cancel by reflection, with eight plus eight weight-half momenta and only the marked sum surviving external dressing"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R052"]
+claim_issue = 155
+assumptions = ["Even R052 lattice plus an external unit axis with even sublattice 2Z", "Alternating sign along combined half-flow, unrefined characters for cancellation, no physical state or left-right projection"]
+evidence = ["tests/test_spin_orbit.py::test_signed_fourier_orbits", "tests/test_spin_orbit.py::test_external_dressing", "tests/test_spin_orbit.py::test_unit_shell", "notes/spin-orbit.md"]

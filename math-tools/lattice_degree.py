@@ -1,0 +1,399 @@
+"""Arakelov (Bost) degree of the lattices of the 4D-strings line, and the `star` inequality on them.
+
+Part 3 of the one-definition notes (``notes/math/one-definition-part3.md`` §4). A positive definite
+lattice (L, G), with G its integer or rational Gram matrix, is a *Euclidean lattice*: a hermitian
+vector bundle over Spec Z. Its Arakelov degree and slope are
+
+    deg(L) = -1/2 log det G,        mu(L) = deg(L) / rank L,
+
+(J.-B. Bost, *Périodes et isogénies...*, Sém. Bourbaki 795 (1996); É. Gaudron, *Pentes des fibrés
+vectoriels adéliques*, Rend. Sem. Mat. Univ. Padova 119 (2008)). Everything here is exact: degrees
+are returned as the rational number det G (deg = -log(det G)/2), and inequalities between logs of
+integers are checked as divisibility or as inequalities between integers.
+
+The `star` axiom of the Alpöge model (``w988133``, part 2 §1.2) read with the true rank
+functionals J = rank over Q and Delta_l = rank over F_l of an integer square matrix v is
+
+    sum_l log l * (rank_Q v - rank_{F_l} v)  <=  log |det v|  <=  max_w [sum w log|v| - sum w log w]
+
+(left: product formula; right: Gibbs bound for the permanent). In multiplicative form the left
+inequality is the exact statement ``prod_l l^{corank_l(v)}`` divides ``det v``. Its *slack*
+``det v / prod_l l^{corank_l}`` is 1 exactly when every invariant factor of v is squarefree; for a
+1 x 1 matrix (d) the product is rad(d), the abc radical.
+
+Usage::
+
+    python math-tools/lattice_degree.py            # the table of the note (needs src/ on the path)
+"""
+
+from __future__ import annotations
+
+import math
+import sys
+from collections import Counter
+from fractions import Fraction
+from pathlib import Path
+
+import numpy as np
+import sympy as sp
+from sympy.matrices.normalforms import smith_normal_form
+
+# ------------------------------------------------------------------ exact degree data
+
+
+def as_matrix(g) -> sp.Matrix:
+    """A sympy Matrix with exact (integer or rational) entries."""
+    return sp.Matrix([[sp.Rational(str(x)) if isinstance(x, float) else sp.Rational(x)
+                       for x in row] for row in (g.tolist() if hasattr(g, "tolist") else g)])
+
+
+def determinant(g) -> sp.Rational:
+    """det G (exact). The degree is -log(det G)/2."""
+    return sp.Rational(as_matrix(g).det())
+
+
+def degree(g) -> sp.Expr:
+    """Arakelov degree -1/2 log det G as an exact sympy expression."""
+    return -sp.log(determinant(g)) / 2
+
+
+def slope(g) -> sp.Expr:
+    m = as_matrix(g)
+    return degree(m) / m.shape[0]
+
+
+def invariant_factors(g) -> list[int]:
+    """Smith invariants of an integer matrix (|d_1| | |d_2| | ...), zeros included."""
+    m = as_matrix(g)
+    s = smith_normal_form(m, domain=sp.ZZ)
+    return [abs(int(s[i, i])) for i in range(min(s.shape))]
+
+
+def discriminant_group(g) -> list[int]:
+    """The nontrivial invariant factors of an integral nondegenerate Gram: L*/L = ⊕ Z/d_i."""
+    return [d for d in invariant_factors(g) if d != 1]
+
+
+def rank_mod(g, ell: int) -> int:
+    """Rank of an integer matrix over F_ell (Gaussian elimination mod ell)."""
+    m = [[int(x) % ell for x in row] for row in as_matrix(g).tolist()]
+    rows, cols, r = len(m), len(m[0]), 0
+    for c in range(cols):
+        piv = next((i for i in range(r, rows) if m[i][c]), None)
+        if piv is None:
+            continue
+        m[r], m[piv] = m[piv], m[r]
+        inv = pow(m[r][c], -1, ell)
+        m[r] = [(x * inv) % ell for x in m[r]]
+        for i in range(rows):
+            if i != r and m[i][c]:
+                f = m[i][c]
+                m[i] = [(a - f * b) % ell for a, b in zip(m[i], m[r], strict=True)]
+        r += 1
+        if r == rows:
+            break
+    return r
+
+
+def star_data(g) -> dict:
+    """The `star` inequality for the true rank functionals on an integer matrix of full rank.
+
+    Returns det, the coranks mod each prime l | det, the product P = prod l^corank_l (the left
+    side, exponentiated), and slack = det / P (an integer: the left inequality holds exactly when
+    it is one). ``tight`` means slack == 1."""
+    m = as_matrix(g)
+    n = m.shape[0]
+    d = abs(int(m.det()))
+    assert d != 0, "star_data needs a nonsingular integer matrix"
+    cor = {int(ell): n - rank_mod(m, int(ell)) for ell in sp.primefactors(d)}
+    p = math.prod(ell ** c for ell, c in cor.items())
+    assert d % p == 0
+    return {"det": d, "corank": cor, "P": p, "slack": d // p, "tight": d == p,
+            "log_sum": sum(c * sp.log(ell) for ell, c in cor.items())}
+
+
+def gibbs_bound(v, iters: int = 5000, tol: float = 1e-13) -> float:
+    """max over doubly stochastic w supported on v != 0 of sum w log|v| - sum w log w.
+
+    By Lagrange duality the maximiser is the Sinkhorn scaling w = diag(x)|v|diag(y) and the value
+    is -sum log x - sum log y. It bounds log perm|v| >= log|det v| (Gibbs variational principle plus
+    subadditivity of entropy). Numerical (float64, Sinkhorn); returns inf if |v| has no
+    doubly stochastic pattern (then perm|v| = 0 too)."""
+    a = np.abs(np.array([[float(x) for x in row] for row in as_matrix(v).tolist()]))
+    n = a.shape[0]
+    x, y = np.ones(n), np.ones(n)
+    for _ in range(iters):
+        x = 1.0 / (a @ y)
+        y = 1.0 / (a.T @ x)
+        w = x[:, None] * a * y[None, :]
+        if np.max(np.abs(w.sum(axis=1) - 1)) < tol:
+            break
+    return float(-np.log(x).sum() - np.log(y).sum())
+
+
+def hadamard_bound(v) -> float:
+    """sum_i log ||row_i||_2 >= log |det v| (Hadamard)."""
+    a = np.array([[float(x) for x in row] for row in as_matrix(v).tolist()])
+    return float(np.log(np.linalg.norm(a, axis=1)).sum())
+
+
+# ------------------------------------------------------------------ minima and Minkowski
+
+
+def unit_ball_volume_log(n: int) -> float:
+    return n / 2 * math.log(math.pi) - math.lgamma(n / 2 + 1)
+
+
+def minkowski_window(g, minima_sq: list[int | Fraction]) -> tuple[float, float, float]:
+    """(lower, sum log lambda_i, upper) of Minkowski's second theorem in Arakelov form:
+
+        log(2^n / n!) - log V_n - deg  <=  sum log lambda_i  <=  n log 2 - log V_n - deg."""
+    m = as_matrix(g)
+    n = m.shape[0]
+    deg = float(degree(m))
+    s = sum(math.log(float(q)) / 2 for q in minima_sq)
+    lv = unit_ball_volume_log(n)
+    return (n * math.log(2) - math.lgamma(n + 1) - lv - deg, s, n * math.log(2) - lv - deg)
+
+
+class _Echelon:
+    """Exact incremental row echelon form over Q: add(v) is True iff v is independent."""
+
+    def __init__(self) -> None:
+        self.rows: list[tuple[int, list[Fraction]]] = []
+
+    def add(self, v) -> bool:
+        w = [Fraction(x) for x in v]
+        for piv, r in self.rows:
+            if w[piv]:
+                f = w[piv]
+                w = [a - f * b for a, b in zip(w, r, strict=True)]
+        piv = next((i for i, x in enumerate(w) if x), None)
+        if piv is None:
+            return False
+        w = [x / w[piv] for x in w]
+        self.rows = [(p, [a - r[piv] * b for a, b in zip(r, w, strict=True)]) for p, r in self.rows]
+        self.rows.append((piv, w))
+        return True
+
+
+def minima_from_vectors(n: int, vectors_by_norm: dict) -> list:
+    """Successive minima (as squared norms) from a complete list of short vectors grouped by
+    norm (all vectors of each norm up to the largest key): greedy independent selection, exact.
+    Returns fewer than n values if the list does not reach lambda_n."""
+    ech, out = _Echelon(), []
+    for q in sorted(vectors_by_norm):
+        for v in vectors_by_norm[q]:
+            if len(out) == n:
+                return out
+            if ech.add(v):
+                out.append(q)
+    return out
+
+
+def short_vectors_by_norm(g, bound: int) -> dict:
+    """{norm: [vectors]} for all nonzero vectors of norm <= bound (exact norms, LLL first)."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+    from strings4d.leech import lll_gram, short_vectors
+    m = as_matrix(g)
+    gq = [[Fraction(int(x.p), int(x.q)) for x in row] for row in m.tolist()]
+    t, _ = lll_gram(gq)
+    tm = sp.Matrix(t)
+    gr = tm * m * tm.T
+    zs = short_vectors([[Fraction(int(x.p), int(x.q)) for x in row] for row in gr.tolist()],
+                       float(bound))
+    out: dict = {}
+    for z in zs:
+        if not any(z):
+            continue
+        zz = sp.Matrix([z])
+        q = (zz * gr * zz.T)[0, 0]
+        if q <= bound:
+            out.setdefault(q, []).append(list(zz * tm))
+    return out
+
+
+def min_norm_off_span(g, span_vectors, bound: int, kmax: int = 3) -> int | None:
+    """Exact min norm of a lattice vector outside the rational span of `span_vectors` (lattice
+    coordinates), when that span has corank 1. Writes v = k e + y with y in S = lattice ∩ span and
+    solves a shifted enumeration (closest-vector problem) in S for k = 1..kmax. None if no such
+    vector has norm <= bound. lambda_n^2 equals this value when the span vectors give the first
+    n - 1 minima."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+    from strings4d.leech import _int_row_reduce, lll_gram, short_vectors
+    m = as_matrix(g)
+    n = m.shape[0]
+    r = sp.Matrix(span_vectors)
+    ns = (r * m).nullspace()
+    assert len(ns) == 1, "span must have corank 1"
+    f = ns[0]
+    t = [sp.Rational((sp.eye(n).row(i) * m * f)[0, 0]) for i in range(n)]
+    den = sp.ilcm(*[x.q for x in t])
+    ti = [int(x * den) for x in t]                       # t(v) = v · ti / den, integer row
+    gcd = math.gcd(*ti)
+    ti = [x // gcd for x in ti]
+    # basis of S = ker(ti) and a vector e with ti(e) = 1
+    h, u, rk = _int_row_reduce(np.array([[x] for x in ti], dtype=object))
+    umat = sp.Matrix(u)
+    e = umat.row(0)
+    assert (e * sp.Matrix(ti))[0, 0] in (1, -1)
+    bs = umat[1:, :]
+    gs = bs * m * bs.T
+    t_l, _ = lll_gram([[Fraction(int(x.p), int(x.q)) for x in row] for row in gs.tolist()])
+    tl = sp.Matrix(t_l)
+    bs, gs = tl * bs, tl * gs * tl.T
+    gsi = gs.inv()
+    best = None
+    for k in range(1, kmax + 1):
+        ek = k * e
+        a = (ek * m * bs.T) * gsi                        # coordinates of the S-span part of ek
+        par = (a * gs * a.T)[0, 0]
+        perp = (ek * m * ek.T)[0, 0] - par
+        if perp > bound:
+            break
+        # float Fincke-Pohst with margin (+1e-6), then exact norms: candidates are re-checked
+        cand = short_vectors([[float(x) for x in row] for row in gs.tolist()],
+                             float(bound - perp) + 1e-6, center=[-float(x) for x in a])
+        for z in cand:
+            v = ek + sp.Matrix([z]) * bs
+            q = (v * m * v.T)[0, 0]
+            if q <= bound and (best is None or q < best):
+                best = q
+    return None if best is None else int(best)
+
+
+def lll_diagonal(g) -> list:
+    """Diagonal of the LLL-reduced Gram (exact): norms of an LLL basis."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+    from strings4d.leech import lll_gram
+    m = as_matrix(g)
+    t, _ = lll_gram([[Fraction(int(x.p), int(x.q)) for x in row] for row in m.tolist()])
+    tm = sp.Matrix(t)
+    gr = tm * m * tm.T
+    return [gr[i, i] for i in range(m.shape[0])]
+
+
+# ------------------------------------------------- gluing = equality in the slope inequality
+
+
+def glue_equality(det_i, det_n, index: int, det_total: int = 1) -> bool:
+    """deg(I ⊕ N) + log[Γ : I ⊕ N] = deg Γ, exactly: det I · det N = index^2 · det Γ.
+
+    This is the equality case of the slope inequality for the inclusion I ⊕ N -> Γ (h(φ) = 0,
+    local terms = log of the index), i.e. Nikulin's gluing written in Arakelov language."""
+    return abs(int(det_i) * int(det_n)) == index ** 2 * abs(int(det_total))
+
+
+def lefschetz(theta: sp.Matrix, k: int = 1) -> int:
+    """det'(1 - theta^k): the product of the nonzero eigenvalues of 1 - theta^k (theta of finite
+    order, so the eigenvalue 0 is semisimple and det' is the lowest nonzero coefficient of the
+    characteristic polynomial, up to sign). For a twist of a torus lattice it is the number of
+    fixed points (fixed tori) of theta^k (Lefschetz)."""
+    a = sp.eye(theta.shape[0]) - theta ** k
+    coeffs = sp.Poly(a.charpoly(sp.Symbol("t")).as_expr(), sp.Symbol("t")).all_coeffs()[::-1]
+    return abs(int(next(c for c in coeffs if c != 0)))
+
+
+def nsv_degeneracy(lef: int, disc_order: int) -> Fraction:
+    """Narain-Sarmadi-Vafa twisted-sector degeneracy squared, det'(1 - theta^k) / |I_k*/I_k|
+    (Nucl. Phys. B288 (1987) 551). In Arakelov form: log of it = log det'(1 - theta^k)
+    + 2 deg(I_k), the slack of the slope inequality for 1 - theta^k (part 3, §4.3)."""
+    return Fraction(lef, disc_order)
+
+
+# ------------------------------------------------- the lattices of the strings line
+
+
+def _src():
+    root = Path(__file__).resolve().parent.parent
+    for p in (root / "src", root / "tests"):
+        if str(p) not in sys.path:
+            sys.path.insert(0, str(p))
+
+
+def niemeier_gram(name: str) -> sp.Matrix:
+    """Gram of a Niemeier lattice (24 x 24, even unimodular)."""
+    _src()
+    if name == "Leech":
+        from strings4d.leech import gram, leech_basis
+        return sp.Matrix(gram(leech_basis()).tolist())
+    import strings4d.rigid_wilson_lines as W
+    basis, form = W.lattice(name)
+    return basis * form * basis.T
+
+
+def root_lattice_gram(name: str) -> sp.Matrix:
+    """Gram of the root sublattice (the Cartan blocks) of a Niemeier lattice in root coordinates."""
+    _src()
+    import strings4d.rigid_wilson_lines as W
+    return W.lattice(name)[1]
+
+
+def rigid_model_data(name: str, u, w) -> dict:
+    """Degree data of a rigid Z6-II model: twist-invariant I, coinvariant N(-1), the gluing."""
+    _src()
+    import strings4d.rigid_wilson_lines as W
+    m = W.model(name, u, w)
+    b1, g1 = W.invariant_data(m)
+    gn, _ = W.right_lattice()
+    coords = m.coords                              # rows: a basis of Γ (30 coordinates)
+    n_rows = sp.Matrix([[0] * 24 + list(sp.eye(6).row(j)) for j in range(6)])
+    # N(-1) = Γ ∩ (0 + R^6): the right block; it is in Γ (generators of the model)
+    sub = sp.Matrix.vstack(b1, n_rows)
+    idx = _index_in(sub, coords)
+    return {"model": m, "I": g1, "N": gn, "index": idx, "dynkin": W.dynkin(name, m)}
+
+
+def _index_in(sub: sp.Matrix, lat: sp.Matrix) -> int:
+    """[Γ : S] for S ⊆ Γ of full rank (rows in common coordinates): solve sub = c · lat."""
+    c = sub * lat.T * (lat * lat.T).inv()
+    assert c * lat == sub, "rows of S are not in the span of the lattice rows"
+    assert all(x.is_integer for x in c), "not a sublattice"
+    return abs(int(c.det()))
+
+
+def _row(label: str, g) -> str:
+    st = star_data(g)
+    n = as_matrix(g).shape[0]
+    return (f"{label:<28} rank {n:>2}  det {st['det']:>6}  mu = -log({st['det']})/{2 * n}"
+            f" = {float(slope(g)):+.4f}  L*/L = {discriminant_group(g) or [1]}  "
+            f"prod l^corank = {st['P']}  slack {st['slack']}")
+
+
+def main() -> None:
+    _src()
+    from test_rigid_wilson_lines import _E6_U, _E6_W, _E8_PLANES
+    print("Niemeier lattices and their root sublattices")
+    for name in ("E8^3", "A8^3", "E6^4"):
+        print(_row(f"{name} (Niemeier)", niemeier_gram(name)))
+        print(_row(f"{name} root lattice R", root_lattice_gram(name)))
+    leech = niemeier_gram("Leech")
+    print(_row("Leech", leech), " LLL diag", sorted(set(lll_diagonal(leech))))
+    print("Rigid Z6-II models: I = Γ^g, N = A2 + D4, [Γ : I ⊕ N(-1)]")
+    planes = [("E8^3", *uw) for uw in _E8_PLANES.values()] + [("E6^4", _E6_U, _E6_W)]
+    for name, u, w in planes:
+        d = rigid_model_data(name, u, w)
+        print(_row(f"{name} {' '.join(d['dynkin'])}", d["I"]), " index", d["index"],
+              " glue equality", glue_equality(determinant(d["I"]), determinant(d["N"]), d["index"]))
+        if "--minima" in sys.argv:
+            sv = short_vectors_by_norm(d["I"], 4)
+            lam = minima_from_vectors(22, sv)
+            if len(lam) == 21:                         # corank 1 left after norm 4: solve a CVP
+                lam.append(min_norm_off_span(d["I"], sv[2], 6))
+            lo, mid, hi = minkowski_window(d["I"], lam)
+            print("   minima^2", dict(sorted(Counter(lam).items())), "#roots", len(sv.get(2, [])),
+                  f" Minkowski {lo:.3f} <= {mid:.3f} <= {hi:.3f}")
+    print("Twisted sectors: det Γ^(g^k) vs det'(1 - θ^k) (fixed points), NSV degeneracy^2")
+    _, th = __import__("strings4d.rigid_wilson_lines", fromlist=["x"]).right_lattice()
+    from strings4d.z6ii_chirality import invariant_basis
+    m = rigid_model_data("E6^4", _E6_U, _E6_W)["model"]
+    for k in (1, 2, 3):
+        _, gk = invariant_basis(m, k)
+        dk, lef = abs(int(gk.det())), lefschetz(th, k)
+        print(f"   k={k}: rank {gk.shape[0]}, |det| {dk}, disc {discriminant_group(gk)},"
+              f" det'(1-θ^k) {lef}, NSV^2 {nsv_degeneracy(lef, dk)},"
+              f" star slack {star_data(gk)['slack']}")
+
+
+if __name__ == "__main__":
+    main()

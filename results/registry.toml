@@ -916,3 +916,27 @@ depends_on = ["R065"]
 claim_issue = 179
 assumptions = ["E6 root translations modulo six, central quotient only for classifying root phases", "Left squared norm two paired with right spinor squared norm one at 000240, both gluings and lifts, no oscillators or extra phases. Diagnostic outside the symmetric massless shell"]
 evidence = ["tests/test_orbit_twist.py::test_shift_orbits", "tests/test_orbit_twist.py::test_order_three_weight_index", "notes/shift-orbits.md"]
+
+[[result]]
+id = "R080"
+title = "The 000123 norm-two signed index resolved by A2 + 2A1 and both primitive abelian charges is −(T−T*)(x−1/x)(y−1/y)F with F irreducible and no factor three; forgetting either charge cancels it"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R067", "R065", "R062"]
+claim_issue = 194
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Same diagnostic as R067: left norm two with integer left level assayed, right spinor squared norm one, both gluings and lifts, no oscillators; left side not completed and not modular-checked; not physical families"]
+evidence = ["tests/test_orbit_index.py::test_mixed_abelian_index", "tests/test_orbit_index.py::test_order_three_block_restriction", "notes/mixed-abelian-index.md"]
+
+[[result]]
+id = "R081"
+title = "Light-cone anomaly, Ramond intercept and a fixed-point-free crystallographic internal twist allow D = 2, 4, 6 but not 8 or 10; only adding one complex plane per order selects D = 4 with angles 1/2, 1/3, 1/6"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R067", "R062", "R001"]
+claim_issue = 195
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Free-field internal theory (8 bosons + 8 Majorana fermions transverse) with a crystallographic rotation and symmetric left; interacting internal CFTs, asymmetric twists and pure shifts not covered", "The one-plane-per-order hypothesis is an input, not derived"]
+evidence = ["tests/test_orbit_index.py::test_transverse_selection", "notes/transverse-selection.md"]

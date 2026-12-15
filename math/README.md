@@ -57,14 +57,22 @@ The left inequality holds because a nonzero integer is at least 1 in absolute va
 contributes at least log p. The right ones are size bounds. For example, the deep input says that "half the identity
 matrix, modulo integers" cannot have small rank. The reason is that det(1 + 2Z) is an odd integer, so it is ≥ 1 in
 absolute value, while a low rank would force it to be tiny. This chain is now **proved in Lean** with no `sorry`
-(`lean/FourDStrings/Math/OneStar.lean`, theorem `one_star`). Only the last link, Alpöge's entropy bound on the
-permanent, is still open. Calling this "the one idea" behind both proofs is a heuristic reading, not a theorem.
+(`lean/FourDStrings/Math/OneStar.lean`, theorem `one_star`). Part 5 closed the last link, Alpöge's entropy bound on
+the permanent: log perm ≤ Σ w log(a/w), where the gap between the two sides is a relative entropy, so it is ≥ 0.
+So Alpöge's `star` for square integer matrices is proved (`alpoge_star_square`), and so is the "½·identity mod ℤ"
+rank lemma (`rank_half_identity_mod_one`), both in Lean. Calling this "the one idea" behind both proofs is a
+heuristic reading, not a theorem.
+
+**A bridge to our 4D strings (part 5, proved on paper).** In the twisted sectors of our lattice orbifolds, the
+"slack" number is always a perfect square, namely the square of the number of twisted ground states. The reason is
+that a natural pairing on the slack group is alternating exactly when the lattice is even, and a finite group with
+such a pairing has square order. This matches all 172 even-lattice sectors computed; it fails on odd lattices,
+exactly where the proof says it should.
 
 **Open:**
-- formalise the entropy bound;
-- check with an expert whether the "½·identity mod ℤ" rank lemma is known;
-- prove that the twisted-sector slack of our 4D-strings lattices is always a perfect square (true in all 19 cases
-  computed).
+- `star` for rectangular matrices;
+- the square theorem in Lean;
+- check with an expert whether the rank lemma is known.
 
 ## The submodules
 

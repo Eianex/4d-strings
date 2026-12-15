@@ -718,7 +718,7 @@ Model**, with any regular embedding of SU(3) × SU(2)_L.
   breaks SU(5) or a ν^c-bar. Class VII under the block rule.
 
 *More seeds* (**`numerical`, scratch scan**, not in a test: `agents/opus-5.5-high/rigid/vi_seedscan.py` and
-`vi_classify.py`, log in `vi_seedscan.log`). This is the §7.3 sampler (random root-difference-free weight sets, then
+`vi_classify.py`, log in `vi_seedscan_log.txt`). This is the §7.3 sampler (random root-difference-free weight sets, then
 the LP for the FI term) with the full charge test plus `factor_allowed` at all orders on independent rows.
 - Seed 7 (300 draws) reproduces the five vacua of §7.6 exactly.
 - Seeds 8, 9 and 10 (300 draws each, 259–272 distinct supports each) give 25 more F-safe supports. Over seeds 7–10 that

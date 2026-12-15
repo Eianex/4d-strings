@@ -82,7 +82,8 @@ def main():
         pts += list(frames(f))
     pts.sort(key=lambda x: x[0])
     out = scan / (f"stage2-{worker}.jsonl" if mode == "info" else f"search-{worker}.jsonl")
-    done = {json.dumps(json.loads(line)["p"]) for line in out.open()} if out.exists() else set()
+    done = {json.dumps(json.loads(line)["p"])
+            for f in scan.glob(out.name.split("-")[0] + "-*.jsonl") for line in f.open()}
     from strings4d.hidden_neutral_scan import (
         chiral_weights_fast,
         families_fast,

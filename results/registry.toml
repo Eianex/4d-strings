@@ -1253,3 +1253,53 @@ claim_issue = 233
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Only the plane F and twists of R094; visible chiral index only; twisted traces float64 rounded"]
 evidence = ["tests/test_a11d7e6_000240.py::test_order_three_is_vector_like", "tests/test_a11d7e6_000240.py::test_order_two_has_no_trinification_family", "notes/a11d7e6-000240.md"]
 slow_evidence = ["tests/test_a11d7e6_000240.py::test_order_two_has_no_trinification_family"]
+
+[[result]]
+id = "R114"
+title = "Correction to R110's hypercharge search: a Q/D vector-like pair is (R, Y) + (Rbar, -Y), so the pairing equation is Y_i + Y_j = 0 (the code had Y_i = Y_j, an incomplete search); with the fix R110 (no hypercharge at the R099 point with the hidden groups unbroken; none with SU(5) broken, s weak; relaxed criterion none, 4586 strata) and R112 (none at P0 for any broken hidden groups) still hold; plus a fast exact path for the hidden-shift scan (about 0.7 s a point) and a complete staged, fail-first hypercharge search"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+claim_issue = 273
+depends_on = ["R110", "R112"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Chiral index only; strict criterion as in R110; twisted traces float64 rounded (tol 1e-6)"]
+evidence = ["tests/test_hidden_neutral_scan.py::test_pairing_sign", "tests/test_hidden_neutral_scan.py::test_fast_path_matches_slow", "tests/test_hidden_neutral_scan.py::test_r099_table_fast", "tests/test_hidden_neutral_scan.py::test_p0_no_hypercharge", "notes/hidden-neutral-scan.md"]
+
+[[result]]
+id = "R115"
+title = "At the R099 three-family point, breaking the hidden SU(4) (copy 3) with SU(2)_t weak and SO(8) x SU(5) unbroken, there are 4 Standard-Model hypercharges: exactly 3 SM families plus vector-like pairs and Y = 0 states, Y orthogonal to the anomalous U(1), k_Y = 8/3, Y breaking SU(2)_s (as SU(2)_R) and SU(4); vector-like exotics with fractional electric charge; none with SO(8) or SU(5) broken instead, nor with SU(2)_s weak and SU(4) broken"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+claim_issue = 274
+depends_on = ["R114", "R110", "R099"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Chiral index only; the Higgs breaking SU(4) and SU(2)_s is not constructed; searches with SU(4) and SU(5) both broken or all hidden broken did not finish; twisted traces float64 rounded (tol 1e-6)"]
+evidence = ["tests/test_hidden_neutral_scan.py::test_r099_hypercharge_with_su4_broken", "tests/test_hidden_neutral_scan.py::test_r099_table_fast", "notes/hidden-neutral-scan.md"]
+
+[[result]]
+id = "R116"
+title = "Whole scan of the 16172 hidden shifts of N(E6^4): 2436 points have 3 net quark doublets for at least one SU(2) (372 for both); no candidate has all coloured states hidden-neutral (minimum 12 hidden-charged coloured states), but 276 admit an exact SM hypercharge with every hidden group unbroken (3 SM families plus vector-like pairs and Y = 0 states, anomaly free), and 48 of them have k_Y = 5/3 (the SU(5) value), 12 with copy 0 unshifted (P2: copy 2 Kac (0,0,2,0,0,1), copy 3 (0,1,0,0,1,1))"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+claim_issue = 275
+depends_on = ["R114", "R112", "R099"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Chiral index only; strict criterion; Y orthogonal to the anomalous U(1) and commuting with all hidden groups; the vector-like exotics (fractionally charged) are not given masses; whole-scan counts from a scratch run (stage-2 searches in scripts/hidden_neutral_stage2.py), the two example points are tests; twisted traces float64 rounded (tol 1e-6)"]
+evidence = ["tests/test_hidden_neutral_scan.py::test_three_families_with_hidden_groups_unbroken", "tests/test_hidden_neutral_scan.py::test_gut_normalised_hypercharge_at_y0_zero", "tests/test_hidden_neutral_scan.py::test_hidden_singlet_count", "tests/test_hidden_neutral_scan.py::test_whole_scan_table", "tests/test_hidden_neutral_scan.py::test_whole_scan", "scripts/hidden_neutral_stage2.py", "notes/hidden-neutral-scan.md"]
+slow_evidence = ["tests/test_hidden_neutral_scan.py::test_whole_scan"]
+
+[[result]]
+id = "R117"
+title = "The R099 rule s = t mod 3 holds at every level-matched point exactly for y0 = 0 and its three images (D4 Kac labels with 6 on an outer node, which give the same (s, t) as y0 = 0 point by point); each of the other 36 copy-0 shifts violates it at 96 to 204 points; on y0 = 0 it is established by exhaustion (389 points), not by a structural proof; it does not hold sector by sector"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+claim_issue = 276
+depends_on = ["R099", "R111", "R116"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Chiral index only; families = net quark doublets (R088 convention); twisted traces float64 rounded (tol 1e-6)"]
+evidence = ["tests/test_hidden_neutral_scan.py::test_mod_three_copy0_examples", "tests/test_hidden_neutral_scan.py::test_whole_scan", "tests/test_three_family_shift.py::test_whole_two_copy_scan", "notes/hidden-neutral-scan.md"]
+slow_evidence = ["tests/test_hidden_neutral_scan.py::test_whole_scan", "tests/test_three_family_shift.py::test_whole_two_copy_scan"]

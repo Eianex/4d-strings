@@ -248,3 +248,49 @@ def test_gut_normalised_hypercharge_at_y0_zero():
     assert st == (-3, 0)
     assert hid == [(0, 12, 4), (2, 1, 1), (2, 6, 3), (3, 6, 3)]
     assert sorted(sols) == [(F(5, 3), False), (F(17, 3), False)]
+
+
+@pytest.mark.skipif(not SLOW, reason="whole scan of 16172 points, about 3 h on one CPU")
+def test_whole_scan():
+    """R116 and R117: (s, t) at every level-matched point (fast path), and s = t mod 3 at every
+    point exactly for y0 = 0 and the three D4 Kac points with a 6 on an outer node (each giving
+    the same (s, t) as y0 = 0 point by point)."""
+    from collections import Counter, defaultdict
+
+    from test_copy0_shift_scan import level_matched_points
+    mo = model()
+    _, b1, g1, _ = mo
+    unt = UntwistedData(mo)
+    vis = vis_matrix(g1, b1, PERM, G, rows_for(ORDER_SIX))
+    got, ok = {}, defaultdict(set)
+    for p in level_matched_points():
+        a = shift_coordinates(mo, total_shift(*p))
+        got[p] = families_fast(net_spectrum_fast(mo, a, unt), vis)
+        ok[p[0]].add((got[p][0] - got[p][1]) % 3 == 0)
+    assert Counter(got.values()) == WHOLE_SCAN
+    assert sorted(k for k, v in ok.items() if v == {True}) == [
+        (0, 0, 0, 0), (0, 0, 0, 6), (0, 0, 6, 0), (6, 0, 0, 0)]
+    assert len(ok) == 40
+    for s0 in ((0, 0, 0, 6), (0, 0, 6, 0), (6, 0, 0, 0)):
+        assert all(got[s0, s2, s3] == got[(0,) * 4, s2, s3] for z, s2, s3 in got if not any(z))
+
+
+# (s, t) -> number of points over the 16172 level-matched points (scratch run, 15 Dec 2026).
+WHOLE_SCAN = {(-12, 0): 6, (-10, -2): 6, (-8, -2): 24, (-7, -2): 12, (-7, -1): 24, (-6, -6): 24,
+              (-6, -1): 6, (-6, 0): 78, (-5, -2): 36, (-5, -1): 48, (-5, 0): 6, (-4, -4): 210,
+              (-4, -2): 48, (-4, -1): 240, (-4, 0): 12, (-3, -3): 336, (-3, -2): 96,
+              (-3, -1): 636, (-3, 0): 300, (-2, -10): 6, (-2, -8): 24, (-2, -7): 12,
+              (-2, -5): 36, (-2, -4): 48, (-2, -3): 96, (-2, -2): 1572, (-2, -1): 1422,
+              (-2, 0): 210, (-2, 1): 24, (-1, -7): 24, (-1, -6): 6, (-1, -5): 48, (-1, -4): 240,
+              (-1, -3): 636, (-1, -2): 1422, (-1, -1): 4804, (-1, 0): 402, (-1, 1): 72,
+              (0, -12): 6, (0, -6): 78, (0, -5): 6, (0, -4): 12, (0, -3): 300, (0, -2): 210,
+              (0, -1): 402, (0, 0): 1030, (0, 1): 24, (1, -2): 24, (1, -1): 72, (1, 0): 24,
+              (1, 1): 576, (2, 2): 108, (3, 3): 36, (6, 6): 12}
+
+
+def test_whole_scan_table():
+    """2436 points with 3 net quark doublets for at least one SU(2) (372 for both)."""
+    assert sum(WHOLE_SCAN.values()) == 16172
+    assert sum(n for (s, t), n in WHOLE_SCAN.items() if 3 in (abs(s), abs(t))) == 2436
+    assert sum(n for (s, t), n in WHOLE_SCAN.items() if abs(s) == abs(t) == 3) == 372
+    assert all(WHOLE_SCAN[t, s] == n for (s, t), n in WHOLE_SCAN.items())

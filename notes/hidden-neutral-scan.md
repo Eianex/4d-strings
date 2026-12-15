@@ -17,8 +17,11 @@ se redondean a semienteros (tolerancia 1e-6), como en R099–R112.
   **rompiendo el SU(4) oculto y con SU(2)_t como SU(2) débil, sí hay
   hipercarga**: exactamente 3 familias del Modelo Estándar más pares vectoriales.
   Es la primera hipercarga de esta línea.
-* **R116 (numérico, barrido completo):** los 16172 puntos, con el recuento de
-  familias y de estados de color con carga oculta.
+* **R116 (numérico, barrido completo):** de los 16172 puntos, 2436 tienen tres
+  familias. Ninguno tiene todo el color sin carga oculta, pero **276 admiten una
+  hipercarga del Modelo Estándar sin romper ningún grupo oculto**. En 48 la
+  normalización es **k_Y = 5/3, la de la unificación SU(5)**, y 12 de ellos tienen la
+  copia 0 sin desplazar.
 * **R117 (numérico, exhaustivo):** la regla s ≡ t (mod 3) vale exactamente para
   los desplazamientos de la copia 0 equivalentes a no desplazar; no se encontró
   una demostración estructural.
@@ -96,10 +99,12 @@ búsqueda completa para cada elección:
 | SO(8), SU(5) (SU(4) roto) | s | 0 |
 | **SO(8), SU(5) (SU(4) roto)** | **t** | **4** |
 | SO(8), SU(4) (SU(5) roto) | s | 0 |
+| SO(8), SU(4) (SU(5) roto) | t | 0 |
 | SU(5), SU(4) (SO(8) roto) | s | 0 |
 | SU(5), SU(4) (SO(8) roto) | t | 0 |
 
-R099_EXTRA_ROWS
+Con SU(4) y SU(5) rotos, o con todo roto, la búsqueda no terminó en esta sesión. Las
+filas de la tabla son búsquedas completas.
 
 **Las 4 soluciones** (SO(8) y SU(5) sin romper, SU(2)_t débil):
 
@@ -138,11 +143,143 @@ espectro vectorial, solo el índice quiral.
 
 ## R116 · El barrido completo y los puntos sin carga oculta (numérico)
 
-SCAN_SECTION
+**Etapa 1: familias en los 16172 puntos (numérico, completo).** Para cada punto
+coherente (y₀, y₂, y₃) se calcula el espectro quiral neto con las 22 cargas y se
+cuentan s y t. Tabla completa en `WHOLE_SCAN` del test. Lo principal:
+
+| (s, t) | puntos |
+|---|---|
+| (−1, −1) | 4804 |
+| (−2, −2) | 1572 |
+| (−2, −1) y (−1, −2) | 1422 cada uno |
+| (0, 0) | 1030 |
+| (−3, −1) y (−1, −3) | 636 cada uno |
+| (1, 1) | 576 |
+| **(−3, −3)** | **336** |
+| (−3, 0) y (0, −3) | 300 cada uno |
+| (3, 3) | 36 |
+| otros 43 valores | 2994 en total |
+
+* **2436 puntos tienen 3 dobletes netos de quarks para al menos un SU(2)**, y 372 para
+  los dos. Son los candidatos a tres familias: el SU(2) con |s| = 3 (o |t| = 3) hace de
+  SU(2) débil.
+* La tabla es simétrica bajo s ↔ t, punto por punto en número.
+* Aparecen hasta 12 familias netas, (−12, 0).
+
+**Etapa 2a: ¿hay color sin carga oculta? (numérico, completo).** Para cada candidato se
+cuentan los estados izquierdos con color que llevan carga de un grupo oculto no abeliano.
+Se usa una fórmula exacta y rápida: el número de singletes de un carácter es
+Σ_w signo(w) · m(ρ − wρ), una suma sobre el grupo de Weyl (51840 términos para E₆).
+Resultado:
+
+* **ningún candidato tiene todo el color sin carga oculta**;
+* el mínimo son **12 estados** (por ejemplo un (3, 4) de SU(4) oculto), en 216
+  candidatos; el máximo, 114.
+
+**Etapa 2b: hipercarga con todos los ocultos sin romper (numérico, búsqueda completa).**
+La pregunta pasa a ser si los estados con carga oculta **bloquean** la hipercarga. En
+cada candidato y para cada SU(2) con 3 familias se hace la búsqueda por etapas, con Y
+ortogonal al U(1) anómalo y conmutando con SU(3), con el SU(2) débil y con **todos** los
+grupos ocultos. Ningún grupo oculto se rompe. Todas las búsquedas terminan (ninguna
+llega al límite de nudos).
+
+* **276 puntos admiten una hipercarga del Modelo Estándar** con los ocultos intactos:
+  exactamente 3 familias más pares vectoriales y estados con Y = 0, sin anomalías. En
+  total son 312 lecturas: 264 con una solución y 48 con dos.
+* Por (s, t): 72 en (−3, −3), 72 en (−3, −1), 72 en (−1, −3), 48 en (−3, 0) y 48 en
+  (0, −3).
+* **La carga oculta del color no bloquea.** Los 144 puntos con el mínimo de 12 estados
+  con carga oculta tienen hipercarga. Los estados con carga oculta acaban en pares
+  vectoriales.
+* En ninguna solución rompe Y el otro SU(2). Queda como un SU(2) extra intacto. Bajo él,
+  algunos estados del Modelo Estándar pueden ser dobletes: una especie de simetría
+  horizontal, pregunta abierta.
+* **Normalización.** k_Y = 2y·y vale 35/3 (144 lecturas), 2 (72), 3 (48), o el par
+  {5/3, 17/3} (48 lecturas, dos soluciones). **k_Y = 5/3 es el valor de la unificación
+  SU(5)**, el que da sin²θ_W = 3/8 a la escala de la cuerda. Sale en 48 puntos: 12 con
+  y₀ = 0 (dentro del barrido de R099) y 12 en cada una de las tres imágenes.
+
+**El punto P2 (k_Y = 5/3), con la copia 0 sin desplazar** (test
+`test_gut_normalised_hypercharge_at_y0_zero`):
+
+* copia 2 con Kac (0,0,2,0,0,1) y copia 3 con (0,1,0,0,1,1), el mismo desplazamiento
+  de la copia 3 que en R099;
+* (s, t) = (−3, 0), con SU(2)_s débil;
+* oculto SO(8) × SU(2) × SU(4) × SU(4) × U(1)'s;
+* sin anomalías salvo Green–Schwarz.
+
+Con la hipercarga de k_Y = 5/3:
+
+| clase | Y: estados |
+|---|---|
+| (3,2) | 1/6: 4 (+) y 1 (−) → **3 Q** |
+| (3̄,1) | −2/3: 3 → **3 u^c**; 1/3: 10 (+) y −1/3: 7 (−) → **3 d^c** y 7 pares; ±1/6: 8 + 8 |
+| dobletes sin color | −1/2: 7 y 1/2: 4 → **3 L** y 4 pares; 32 con Y = 0 |
+| singletes | 1: 3 → **3 e^c**; 129 con Y = 0; ±1/2: 56 + 56 |
+
+Fuera de las tres familias todo va en pares vectoriales. Los exóticos tienen otra vez
+**carga eléctrica fraccionaria**: tripletes con carga ±1/6, singletes con ±1/2 y
+dobletes con Y = 0. Pueden ganar masa a pares sin romper el Modelo Estándar, pero no se
+ha comprobado que haya acoplamientos que lo hagan.
+
+**El punto P1 (k_Y = 35/3)** (test `test_three_families_with_hidden_groups_unbroken`):
+
+* y₀ = (0,0,0,2), copia 2 con (0,1,0,0,1,1) y copia 3 con (1,0,0,0,0,4);
+* (s, t) = (−1, −3), con SU(2)_t débil;
+* oculto SU(4) × SU(4) × SO(8);
+* 72 estados de color, 12 con carga oculta;
+* una sola hipercarga.
+
+**Lectura.** La hipótesis de partida era que la hipercarga fallaba por los exóticos de
+color con carga oculta. No es así en general: había un error de signo en la búsqueda
+(R114). Con la búsqueda corregida, **una de cada nueve configuraciones de tres familias
+admite exactamente el Modelo Estándar** sin romper nada oculto. En una de cada seis de
+esas la normalización es la de la gran unificación.
 
 ## R117 · La regla s ≡ t (mod 3) (numérico, exhaustivo)
 
-MOD3_SECTION
+**La regla.** [R099](three-family-scan.md) observó que, con la copia 0 sin desplazar,
+los dobletes netos de los dos SU(2) cumplen siempre s ≡ t (mod 3): s − t es múltiplo de
+3. [R111](copy0-shift-scan.md) mostró que falla con la copia 0 desplazada. La tarea era
+demostrarla donde vale.
+
+**Dónde vale exactamente (numérico, barrido completo).** De los 130 puntos de Kac del D₄
+de la copia 0, 40 admiten puntos coherentes. La regla vale en **todos** los puntos
+(y₂, y₃) de solo cuatro de ellos:
+
+* y₀ = 0 (389 puntos);
+* (0,0,0,6), (0,0,6,0) y (6,0,0,0) (389 puntos cada uno).
+
+Los tres últimos llevan un 6 en un nodo exterior: y₀ es un peso minúsculo de D₄. En el
+barrido dan **exactamente el mismo (s, t) que y₀ = 0 en cada uno de los 389 puntos**.
+Es la imagen de y₀ = 0 por la simetría del diagrama de D₄ extendido. En los otros 36
+valores de y₀ hay entre 96 y 204 puntos que violan la regla. Ejemplo comprobado en
+el test: y₀ = (0,0,0,2), copia 2 (0,0,0,0,0,3), copia 3 (0,0,0,0,1,1) da (s, t) =
+(−1, −3).
+
+**Qué está demostrado.** En el subespacio y₀ = 0 la regla es un enunciado sobre 389
+modelos, y los 389 están calculados ([R099](three-family-scan.md), recalculados aquí por
+el camino rápido). Es, por tanto, un **resultado exhaustivo comprobado por código**,
+no una muestra.
+
+**Qué no.** No encontramos una demostración estructural. Lo que se intentó:
+
+* **sector por sector.** Se calcularon (2s, 2t) por separado en el sector sin giro y en
+  los sectores g, g² y g³ (los 389 puntos y 38 más). La diferencia s − t **no** es
+  múltiplo de 3 sector por sector. Solo la suma lo es. Por ejemplo, los restos módulo 3
+  (sin giro, g, g², g³) salen (0, 1, 2, 0), (0, 2, 1, 0), (0, 0, 2, 1) o (0, 1, 1, 1).
+  Una demostración tiene que mezclar sectores, por ejemplo con la invariancia modular;
+* **identidad de Green–Schwarz.** La identidad lineal de R111 (Σ n·X igual en los
+  dobletes de los dos SU(2), para todo U(1) X) daría la regla si hubiera un X cuyas
+  cargas fueran, módulo 3, 1 en los tripletes, −1 en los antitripletes y 0 en los
+  singletes de color. Con las dos U(1) visibles (h₃, h₅ de R080) no hay ninguno: las
+  cargas de los dobletes de quarks y de leptones cambian de sector a sector.
+
+**Lectura.** La regla vale solo cuando la copia 0 no está desplazada de verdad (y₀ = 0
+o sus tres imágenes). Cualquier desplazamiento efectivo la rompe en algún punto, sea de
+orden 2, 3 o 6. Por ejemplo, (0,3,0,0) es de orden 2 y la rompe en 120 puntos. Una
+explicación plausible, sin demostrar (**conjetura**): con y₀ = 0 el SO(8) de la copia 0
+queda entero, y la regla sería una propiedad de los modelos con ese SO(8) intacto.
 
 ## Límites
 

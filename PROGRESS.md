@@ -4,7 +4,34 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
-## 15 de diciembre de 2026 · La regla de bloques de Astra: primeros vacíos F-seguros en la clase VI, otra vez con dos familias
+## 15 de diciembre de 2026 (segunda sesión) · Primer vacío con exactamente tres familias, todavía no el Modelo Estándar
+
+**Qué se buscaba.** R045 mostró que el número de familias es un índice: lo fija la lista de partículas quirales antes de cualquier
+vev. En la clase V sale siempre 2, y el 3 solo puede salir en las clases VI y VII si el SU(2) débil es «diagonal», es decir, si
+mezcla dos piezas del grupo. Aquí se intentó construir de verdad un vacío con tres familias en la clase VII (R048, issue #144,
+trabajo de un subagente).
+
+**Resultados.**
+- **La vía «3 = 1 + 2» es imposible** (*comprobado por código, exacto*). Esa vía pone el color dentro de SU(7). Ningún vacío que
+  cancele el término FI y sea D-plano deja intacto un SU(3) de color dentro de SU(7). La prueba es un «certificado de Farkas»: un
+  vector y con ⟨q, y⟩ ≥ 0 para los 318 pesos neutros de color y ⟨L, y⟩ = 1. Si el vacío existiera, un número no negativo valdría −1.
+  Lo mismo falla en las 372 inmersiones de tres familias con color en SU(7) (*comprobado por código*, programación lineal numérica).
+- **Existe un vacío D-plano con exactamente tres familias** (*comprobado por código, aritmética exacta*). El color vive en un SU(6),
+  y el SU(2) débil es SU(2) ⊗ 1₃ dentro de SU(7) (7 = 2 × 3 + 1). Seis vevs invariantes cancelan el FI y todos los términos D. Con una
+  hipercarga, el contenido quiral neto es exactamente 3 × (Q + u^c + d^c + L + e^c). A la escala de la cuerda, sin²θ_W = 9/20 (en la
+  gran unificación habitual es 3/8).
+- **Pero no es todavía el Modelo Estándar.** El grupo que queda sin romper es SU(6)² × Sp(6) × SU(2)²: 97 bosones gauge y ningún U(1).
+  El color está dentro de un SU(6) y el SU(2) débil dentro de Sp(6), así que sobran bosones con carga del Modelo Estándar. Además
+  aparecen dos términos cúbicos S·φ·φ que pasan todas las reglas de selección, incluida la de bloques de Astra: el vacío no es
+  F-plano.
+- **Obstáculo** (*comprobado por código en la muestra, conjetura para el caso general*). En 807 vacíos muestreados de esta inmersión,
+  los 140 que admiten hipercarga tienen todos un término cúbico peligroso, y los 102 sin términos peligrosos no admiten hipercarga.
+
+**Qué significa.** Por primera vez el 3 aparece en un vacío concreto y exacto de un modelo rígido. El precio es un grupo demasiado
+grande y una F-planitud que falla. Ahora dos subagentes estudian la clase VI: uno con color en SU(7), donde 48 inmersiones de tres
+familias pasan la prueba FI, y otro con vacíos que conservan un U(1).
+
+## 15 de diciembre de 2026 (primera sesión) · La regla de bloques de Astra: primeros vacíos F-seguros en la clase VI, otra vez con dos familias
 
 **Qué se buscaba.** Astra tiene una regla de selección más fina que la nuestra (R033, «regla de bloques»): exige que el término
 conserve los momentos en cada bloque D₄, A₂, D₄. La aplicamos a nuestros vacíos (trabajo de un subagente; R042, issue #135).

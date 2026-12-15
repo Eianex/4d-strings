@@ -1,6 +1,35 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre): una regla de Astra abre la clase VI, y vuelven a salir dos familias
+## Lo último (15 de diciembre, segunda sesión): sale un vacío con tres familias, pero sobra simetría
+
+**Lo básico.** En el Modelo Estándar la materia se repite en tres copias casi idénticas, las «familias» (electrón, muón, tau, con sus
+quarks). Ya vimos que en nuestro modelo el número de familias se lee en la lista de partículas antes de elegir el vacío, como quien
+cuenta cuántas veces aparece un mismo patrón. En la clase V el patrón sale 2 veces. Para el 3 hay que mirar las clases VI y VII, y
+colocar la fuerza débil de una forma más sutil: como una «diagonal» que mezcla dos piezas del grupo grande.
+
+**Una puerta cerrada, con prueba** (*comprobado por código, exacto*). Una idea era contar 3 = 1 + 2 (una familia de un sector y dos
+de otro), con los tres colores de los quarks dentro del bloque SU(7). Es imposible. El vacío tiene que cumplir una ecuación de
+equilibrio: una suma de cargas con pesos positivos debe dar −L, donde L es la suma de todas las cargas (el «término FI»). Hay un
+vector y que da un número ≥ 0 con cada carga permitida y da exactamente 1 con L. Si el equilibrio existiera, algo ≥ 0 valdría −1.
+Esa contradicción es un «certificado de Farkas», y cierra la puerta para siempre.
+
+**Una puerta abierta a medias** (*comprobado por código, exacto*). Con el color en otro bloque, SU(6), y la fuerza débil escondida en
+SU(7) partiendo 7 = 2 × 3 + 1, sí hay un vacío equilibrado. Sus partículas quirales son exactamente **tres familias del Modelo
+Estándar**: tres copias de (Q, u^c, d^c, L, e^c). El ángulo de mezcla débil sale sin²θ_W = 9/20 = 0,45 a la escala de la cuerda.
+En la unificación habitual es 3/8 = 0,375, y medido a baja energía vale unos 0,23.
+
+**Por qué no es todavía nuestro mundo.**
+- Queda demasiada simetría: un grupo con 97 bosones de fuerza, frente a los 12 del Modelo Estándar (8 gluones + W⁺, W⁻, Z + fotón).
+  Algunos de esos bosones de más tocarían a los quarks.
+- El vacío no es estable del todo: hay dos términos de tres campos permitidos por todas las reglas, que empujarían los campos fuera
+  del equilibrio.
+- En 807 vacíos de prueba, los que permiten definir la hipercarga siempre tienen esos términos peligrosos, y los que no los tienen
+  no permiten la hipercarga (*comprobado en la muestra; para el caso general es una conjetura*).
+
+**Qué viene.** Por primera vez el número 3 sale en un vacío concreto. Ahora se estudia la clase VI, donde hay 48 maneras de colocar
+tres familias con el color en SU(7) que superan la prueba del equilibrio.
+
+## 15 de diciembre (primera sesión): una regla de Astra abre la clase VI, y vuelven a salir dos familias
 
 **Lo básico: reglas de selección.** Un término del superpotencial, por ejemplo ψ · φ₁ · φ₂, solo puede aparecer si respeta todas las
 simetrías. Hasta ahora usábamos tres pruebas:

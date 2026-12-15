@@ -443,7 +443,7 @@ nine vevs of §7.4: gauge invariance Σq_ψ + n·V = 0 with integer nᵢ ≥ 0 (
 integer), twist sum ≡ 0 mod 6, and H-momenta adding up to (1, 1, 1) at total degree 3. These rules are necessary:
 an allowed term may still have a zero coefficient. The H-momentum rule is not imposed at higher degree, and astra's
 A₂ block test `factor_allowed` (`origin/model/astra:src/strings4d/class_v_sources.py`, R033) is **not** used.
-It works on astra's field objects; porting it is open. SU(2)_A and SU(2)_B are the two SU(2)s that act on the
+It works on astra's field objects; §7.6 ports it and applies it. SU(2)_A and SU(2)_B are the two SU(2)s that act on the
 antifamily. Either can be called SU(2)_R and the other SU(2)′.
 
 *Correction to §7.4 first (`test_the_r037_vacuum_has_one_cubic_f_term_source`).* With s free, the charge test finds
@@ -523,6 +523,90 @@ doublets, which could pair through vevs of the (1, 1, 2, 2) (*idea to check*).
 - The cubic source ψφ₅φ₉: compute its coefficient, or find a nearby vacuum without it (for example a different 15̄ +
   15 pair or a tenth vev that cancels F_ψ).
 - Port `factor_allowed` and the higher-order H-momentum rules to this model, and check whether they kill the
-  source, the degree-6 Yukawa or any exotic mass entry.
+  source, the degree-6 Yukawa or any exotic mass entry. **Done in §7.6** for `factor_allowed`: the source and the
+  Yukawa survive, and some exotic mass entries and H⁴φ₈² do not.
 - Estimate the Kähler-induced mass of the second family and the ε³ suppression of the first.
 - The massless exotics, especially (6, 2_L, 1, 1), which has colour and SU(2)_L charge.
+
+### 7.6 astra's block rules on our vacua: the PS cubic survives, five class VI vacua become F-safe
+
+**Status: `numerical`, exact arithmetic**, under the stated assumptions (`tests/test_rigid_block_rules.py`, six
+tests; scratch in the session's scratchpad). The rule is **astra's** (R033, issue #120, merged in astra's PR #121):
+`factor_allowed` in `src/strings4d/class_v_sources.py`, with the local-pole refinement `picture_masks` (R034) in
+`src/strings4d/a8_balance.py`. Both files are copied unchanged from `origin/model/astra`.
+
+*What the rule does.* Our charge test (§7.1) uses three necessary conditions: gauge invariance, twist sum ≡ 0 mod 6,
+and H-momenta adding up to (1, 1, 1) at cubic order. astra's rule also uses the right-moving lattice momenta. It
+rebuilds every vertex in the phase frame (`PhaseVertices`), with the right momenta as Cartesian 7-tuples in sixths
+and the exact H-momentum. The total H of a term fixes how many picture changes it needs in each internal plane
+(H − 1 per plane). Each picture change can supply only the momenta of the factor-preserving supercurrent, with the
+planes in the order D₄, A₂, D₄. The term survives only if the missing right momentum can be supplied that way. For
+total H = (1, 2, 1) this means exactly one A₂ root and zero total D₄ momentum. `False` excludes the term under these
+assumptions. `True` means only "may still be nonzero". The rule is not applied to bilinears.
+
+*Adapter.* astra's vertices carry the labels (charge, twist, H) in the same invariant basis as our `_rigid_fields`.
+In class V the 420 labels match ours one to one (`test_astra_vertices_match_our_class_v_fields`), and in class VI the
+436 do too (scratch check). Every charge belongs to one field only, so there is no degenerate realization to choose.
+
+*Results.*
+- **(a) The R038 cubic source survives** (`test_the_r038_cubic_source_passes_the_block_rules`). ψ·φ₅·φ₉ has total
+  H = (1, 1, 1), so it needs no picture change, and its right momenta already add up to zero. `factor_allowed` lets it
+  through, and `picture_masks` = {0}. It is still the only source of degree ≥ 3 (up to degree 60). **So the
+  nine-vev Pati–Salam vacuum of §7.4 is not F-safe under the stronger rules either.** F-flatness needs λ = 0 or
+  another vacuum. At cubic order the block rule only adds right-momentum conservation, and this term satisfies it.
+- **(b) R041 couplings** (`test_block_rules_on_the_yukawa_and_quartic_couplings_of_r041`,
+  `test_block_rules_on_the_exotic_mass_terms_of_r041`):
+  - the degree-6 Yukawa F_a·F^c·H·φ₅φ₈φ₉ passes (all 32 gauge-invariant component products, 10 picture masks each). So
+    does the H³ correction (degree 9). The F_b Yukawa stays forbidden at every order, so **the one-heavy,
+    one-massless family pattern of §7.5 is unchanged**;
+  - F_a³F_b and F_aF_b³ pass the rule, but they vanish by group theory anyway, so proton-decay operators are still
+    absent;
+  - **H⁴φ₈² is excluded** (all 216 products fail). The Higgs (2, 2, 2) then has no superpotential self-coupling at
+    degree 6;
+  - exotic mass entries. Excluded: (1, 1, 2, 2) at degrees 4 and 8; 4 × 4̄ at degrees 4, 5 and 10 and one of the two
+    degree-6 entries; SU(2)_L doublets at degrees 4, 6 and 10. Every degree-3 entry and every exact degree-2 pair
+    survives. With random coefficients (*heuristic*, Goldstones removed) the generic ranks drop: (1, 1, 2, 2) from
+    3 to 2, 4 × 4̄ from 4 to 3, SU(2)_L doublets from 8 to 6. **The block rules therefore leave more massless
+    exotics:** two (1, 1, 2, 2), two 4 + 4̄ pairs and two SU(2)_L doublets, on top of the §7.5 list.
+- **(c) Sanity checks** (`test_block_rules_on_the_r025_and_r029_vacua`). For R029 the only sources at all are the
+  two bilinears, as before. For R025 the two cubic candidates of #106 pass the rule, so R025 stays not F-safe. Its
+  only other source, a quartic with Z6 allowed, fails the rule.
+- **(d) Class VI: five vacua become F-safe** (`test_block_rules_make_five_class_vi_vacua_f_safe`). I regenerated the
+  D-flat supports with `indep.py` (seed 7, 300 draws: 262 distinct supports, 233 chiral) and ran `fsafe.py` on them.
+  Under the charge test alone the best cases have lowest source degree 4, as in §7.3: 124 supports have degree 3,
+  107 degree 4 and 2 degree 6. For these 233 I then applied `factor_allowed` to every source of degree ≥ 3, at every
+  order (the rows are independent, so the exponents are unique). The result:
+  - all 124 supports with a cubic source keep at least one cubic source. Of the 109 others, 104 keep a source that
+    passes the rule (lowest surviving degree 4 to 20);
+  - **five supports have no source left that passes the rule.** Their 2 to 6 charge-test sources, of degrees 4 to 12,
+    all fail it.
+  - so these five are F-safe under the block assumptions, to all orders. Their unbroken groups are SU(6) × SU(2)² (two supports), SU(6) × SU(2), SU(6) × SU(2)³ (no U(1)s,
+    ranks 7, 7, 6, 8) and SU(6) × SU(6) (rank 10);
+  - the four SU(6) × SU(2)ᵏ vacua have net chiral content 2 × 15̄ plus four net 6s of SU(6). For example "39" has
+    2 × 15̄ + 8 × 6 + 2 × (6̄, 2), anomaly −4 + 8 − 4 = 0. This is the R036 family content 2 × (15̄ + 6 + 6), but the 6s
+    are no longer (6, 2, 2). So the Pati–Salam hypercharge of §7.3 fails here (an SU(2)_R singlet 6 would give a
+    colour triplet with Y = 1/6). Instead **Y = diag(−1/3, −1/3, −1/3, 1/2, 1/2, 0)**, the Georgi–Glashow hypercharge
+    of an SU(5) inside SU(6), gives **exactly two Standard-Model families**. It works for all 6 × 10 choices of
+    the Y = 0 index and the colour triple, which are images of one another under the Weyl group of SU(6). Under
+    SU(5) the content is 2 × (10̄ + 5), the conjugate of two Georgi–Glashow families, and sin²θ_W = 3/8 (the standard
+    SU(5) value; not recomputed here). The test checks this for "39". A targeted scratch scan gives the same for "35",
+    "60" and "170", and finds that the Pati–Salam form diag(1/6, 1/6, 1/6, 0, 0, −1/2) ± T3 fails on every extra
+    SU(2) of all four. I have not done a general search over every hypercharge;
+  - the SU(6) × SU(6) vacuum ("174") has 2 × (1, 15̄) + 2 × (1, 6̄) + (6, 6) + 6 × (6̄, 1). The same counting
+    gives two families of the second SU(6), but part of them sits in the bifundamental (6, 6), so they would carry
+    charge of the other SU(6) (*idea to check*).
+
+*Reading.* astra's rule does not rescue the Pati–Salam vacuum: its one dangerous term is a cubic, and at cubic order
+the rule adds only right-momentum conservation. It does change the exotic mass matrix and the Higgs quartic. In
+class VI it is decisive: the degree-4 to 12 sources of the best supports all need picture changes that the
+factor-preserving supercurrent cannot supply. That gives the first F-safe class VI vacua, each with two Georgi–Glashow
+families of an SU(5) ⊂ SU(6). As in R029/R030, the open question is how SU(6) breaks to SU(3) × SU(2) × U(1).
+
+**Open.**
+- The assumptions of the rule: the plane order D₄, A₂, D₄, the factor-preserving supercurrent, and no cancellation
+  between picture realizations. `True` is not a proof that a coupling is nonzero, and `False` relies on them.
+- Class VI: break SU(6) → SU(3) × SU(2) × U(1) (or SU(5) × U(1)) with D-flat light vevs, and repeat the R030 and R038
+  obstructions there. Also compute the light spectrum, the super-Higgs effect and the Yukawas of the five vacua, and
+  sample more seeds.
+- The PS vacuum: λ of ψφ₅φ₉ is still not computed. The extra massless exotics from (b) may pair once SU(2)_R × SU(2)′
+  breaks.

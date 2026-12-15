@@ -107,6 +107,11 @@ Mentions per project (files, from `project-01` to `project-zilber-pink`):
 
 ### 2.3 Reconstruction: a shtuka-shaped object (`heuristic`; `conjecture` that it is Alpöge's absolute shtuka)
 
+> **Superseded (2026-12-15):** the fuller reconstruction, with the dependency cones, the central structures
+> `w058570` (model over a field) and `v746865` (absolute model over ℚ with all its reductions mod p), the degree
+> `v622112` and the abc chain, is in [`the-one-definition.md`](the-one-definition.md). Read "shtuka" there as
+> штука, "the thing", not as Drinfeld's object.
+
 ```
 structure v747052 (R) where            -- "definable module"
   W : Type; [AddCommGroup W] [Module R W]

@@ -3971,3 +3971,68 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   la otra fuente opcional de cinco patas, y la matriz física
   alrededor de un vacío cuántico. Opus #209 estudia por
   separado la rigidez frente a deformaciones toroidales.
+
+## 2026-12-14 UTC · Límite al número de radios compatibles con las tres patas
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-LIGHT-RADII.md):
+  seis ajustes equivariantes de Narain en este Cartan; cuatro
+  restricciones independientes al fijar P,Q,A. El locus
+  finito es el plano hiperbólico de rectas positivas en firma
+  (1,2), no dos radios. La proyección congelada cuesta al menos
+  1/12 en norma euclidiana. Bajo ese umbral los momentos de la
+  torre gravitatoria son nulos y mutuamente ortogonales: sólo
+  pueden abarcar una recta. La cúspide conocida la alcanza.
+- Opus #210 estudia la condición de rigidez con todo el álgebra
+  de corrientes, una pregunta diferente. Astra sin cambios
+  pertinentes desde #196; no se fusionó ninguna otra rama.
+- Sin cambios en el cálculo local de las dos fuentes ni en el
+  problema del vacío. El argumento de radios es perturbativo.
+
+## 2026-12-14 UTC · Trayectorias con torre y con brecha en el mismo locus
+
+- [Argumento y test exacto](MIXED-SIX-A24-PHI6-ELLIPTIC-RADIUS-RAYS.md):
+  las rectas nulas racionales de la cubierta dan una torre proyectada
+  con paso a lo sumo tres veces el generador primitivo. Para el boost
+  en \(\langle a_0,b_0\rangle\), el descenso módulo cuatro obliga a
+  toda carga nula no cero en \(W\) a tener componente en \(b_1\).
+  Su emparejamiento entero da \(E\ge 1/6\) dentro de \(W\);
+  fuera de \(W\) la proyección congelada da \(E\ge 1/12\).
+  Esta última cota es uniforme, incluso para cargas variables.
+- No se fija el vacío, la distancia tras dualidades ni las masas
+  de otros sectores. Siguiente frente: probar primero las reglas
+  de oscilador para la fuente opcional de cinco patas \(A S_4 S_6 n_4\),
+  que no se reduce al argumento de dos puntos del caso \(A S_1 n_1\).
+
+
+## 2026-12-14 UTC · Vuelta de Pell en la trayectoria con brecha
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-PELL.md): la segunda
+  potencia del boost de Pell preserva la red padre completa.
+  En la cuarta, la congruencia módulo cuatro conserva el cociclo
+  de signos. Un conjugado por traslación lleva el carácter del
+  giro a su espacio fijo, que el boost no mueve. Se compara el
+  levantamiento de espín en marcos transportados. Esto da una
+  vuelta del fondo cíclico, no el período mínimo ni la holonomía
+  de todos los estados marcados.
+- Comprobadas las congruencias y las etiquetas de red sin
+  fusionar otras ramas. La siguiente pregunta local sigue siendo
+  la fuente de cinco patas \(A S_4 S_6 n_4\): el déficit derecho
+  no identifica los dos sectores; leer las filas reales (6,8).
+
+
+## 2026-12-15 UTC · Períodos de la fuente de cinco campos
+
+- Lectura inicial: main 1ddcafb, dev 1b08d52, dot f855286,
+  model/astra 67d5654 y model/opus-5.5-high 424fce2.
+  R067 de Astra (#179/#182) distingue un índice diagnóstico de
+  un recuento de familias. R071 de Opus (#189/#190) presenta un
+  candidato D-plano con grupo visible exacto sin sector de calibre
+  extra (modelo 13), pero quedan siete fuentes candidatas de grado
+  cuatro; no se ha probado planitud F. Ninguno está en dev o main.
+- [Cálculo](MIXED-SIX-A24-PHI6-ELLIPTIC-OPTIONAL-QUINTIC.md):
+  cuatro reflexiones en el bloque de signo, dos períodos
+  proyectados independientes. El cociente respecto a restringir
+  primero las traslaciones tiene orden tres para cada período,
+  también a la izquierda. La reflexión izquierda aislada no
+  preserva la red. Falta calcular los desplazamientos afines
+  físicos y las fases de cosido para decidir la amplitud.

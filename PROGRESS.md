@@ -4,6 +4,389 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 (sexta sesión) · Primeros vacíos rígidos con exactamente el grupo del Modelo Estándar y tres familias
+
+**Qué se buscaba.** R069 encontró modelos rígidos nuevos (redes con líneas de Wilson) con tres familias en una inmersión regular. Aquí
+se buscó en ellos la hipercarga y un vacío concreto (R071, issue #189, trabajo de un subagente). Corrección a R069: los modelos con tres
+familias son 15, no 13.
+
+**Resultados** (*comprobado por código, aritmética exacta*, salvo el modelo 14, comprobado con un script de borrador).
+- **Modelo 12** (red A8 A5 A3 A2 A1², sin U(1) anómalo, es decir, sin término FI). Con 18 vevs de pesos enteros el vacío es exactamente
+  D-plano, y el grupo que queda sin romper es **exactamente SU(3) × SU(2) × U(1)_Y** por un SU(3) oculto, bajo el que nada es quiral.
+  El contenido quiral neto son **exactamente tres familias**. La hipercarga tiene k_Y = 5/3, así que sin²θ_W = 3/8 a la escala de la
+  cuerda, el valor de la gran unificación clásica. Ningún término peligroso del superpotencial hasta grado 6; sobreviven dos de grado 7.
+  Hay exóticos vectoriales, algunos con carga eléctrica fraccionaria.
+- **Modelo 13** (red A8 A5 A5). 18 vevs cancelan exactamente el término FI, y el grupo que queda es **exactamente el del Modelo
+  Estándar**, sin nada oculto ni U(1) de más. Tres familias exactas, y todos los exóticos tienen carga entera. Aquí k_Y = 17/3 y
+  sin²θ_W = 3/20. No hay términos peligrosos cúbicos, pero sobreviven siete de grado 4.
+- **Modelo 14.** Modelo Estándar por un SU(2) oculto, k_Y = 14/3, primeros términos peligrosos en grado 5.
+- Los demás casos chocan con los muros de siempre (SU(5) que sobrevive, U(1) de más, o un FI que no se puede cancelar).
+
+**Qué significa.** Es la primera vez en este proyecto que un modelo rígido, sin dimensiones extra geométricas, llega a un vacío con
+exactamente el grupo del Modelo Estándar y tres familias. **No está demostrado que sea un vacío completo:** los términos de grado alto
+(7, 4 y 5) podrían desestabilizarlo si sus coeficientes no se anulan. Tampoco se han calculado las masas de los exóticos, los
+dobletes de Higgs, los acoplamientos de Yukawa ni la evolución de sin²θ_W hasta la escala del bosón Z. Un subagente trabaja ahora en
+todo eso.
+
+## 15 de diciembre de 2026 (quinta sesión) · Líneas de Wilson: 96 modelos quirales nuevos, 13 con tres familias
+
+**Qué se buscaba.** Todos los caminos al Modelo Estándar con desplazamientos puros chocan con los muros A y B, que vienen de la lista de
+partículas sin masa. En los orbifolds habituales esa lista se cambia con «líneas de Wilson»: un giro extra en el grupo de fuerzas
+asociado a cada vuelta de la cuerda por la parte interna. La pregunta era si nuestro modelo rígido las admite (R069, issue #185,
+trabajo de un subagente).
+
+**Resultados** (*comprobado por código, aritmética exacta*, salvo donde se indica).
+- Las traslaciones internas compatibles con el giro forman un grupo de 12 elementos: una línea de Wilson de orden 3 y dos de orden 2,
+  la regla estándar de Z6-II.
+- **En el modelo rígido, las líneas de Wilson ya están dentro de la red.** Son el «pegado» de la red de Narain: los 12 puntos fijos del
+  primer sector torcido son las 12 clases de pegado. Con la red fija no hay nada nuevo, y los 20 modelos conocidos ya incluyen todas
+  sus líneas de Wilson.
+- **Líneas de Wilson nuevas = red nueva.** Cada red de fuerzas posible es el complemento de un plano A2(2) dentro de una de las 24
+  redes de Niemeier (las redes pares unimodulares de dimensión 24), con pegado único.
+- Sin líneas de Wilson no hay quiralidad: en E8³ no existe ningún desplazamiento de orden 6 válido.
+- **107 modelos nuevos, 96 quirales**, en 12 redes nuevas de tipo A8³ y 4 de tipo E6⁴. Todos cumplen la integralidad y tienen
+  anomalías de la forma de Green–Schwarz.
+- **Por primera vez salen tres familias con una inmersión regular:** 13 modelos en 6 redes A8³. En la red original era imposible.
+  Uno de ellos no tiene U(1) anómalo, es decir, no tiene término FI que fuerce vevs.
+- Un modelo E6 rígido con exactamente 4 × 27 (cuatro familias de la unificación E6). Ahí el muro A vuelve más fuerte: los términos D
+  apagan toda vev en los 27, y E6 entero sobrevive.
+
+**Hacia un teorema de imposibilidad en la red original** (*comprobado por código*; R070, issue #187, trabajo de un subagente).
+- Hay dos simetrías espejo exactas en la clase VI: intercambiar los dos SU(6) e intercambiar dos de los SU(2). Emparejan los casos
+  A5↔A6, B6↔B7, S1↔S2–S4, C1↔C4, C2↔C3 y D1↔D2, así que basta estudiar uno de cada par.
+- Una prueba general y exacta de «pegado»: si un bosón con color o carga débil (que no sea del Modelo Estándar) no toca ningún campo
+  neutro bajo Y, sobrevive en cualquier vacío. Con ella se excluyen **de forma exacta** los 14 casos abiertos de color diagonal.
+- El lema que propusimos para A5 era **falso**: los campos de pegado sí pueden ser neutros. Pero sobreviven otros cuatro bosones
+  (dobletes de SU(6)₂ con Y = ±½) para la hipercarga conocida. A5/A6 sigue siendo el único caso abierto con color en SU(7).
+La tabla completa por clase e inmersión está en `notes/rigid-shift-nogo.md`.
+
+**Qué falta.** Buscar la hipercarga y probar los muros en los 13 modelos de tres familias. La búsqueda exacta no terminó porque el
+espacio de hipercargas tiene 19 dimensiones. Un subagente lo hace ahora por multipletes, empezando por el modelo sin FI. Otro termina
+la prueba de imposibilidad para la red original.
+
+## 15 de diciembre de 2026 (cuarta sesión) · El color «diagonal» tampoco salta los muros
+
+**Qué se buscaba.** Hasta ahora, los tres colores de los quarks vivían dentro de un solo bloque del grupo (una inmersión «regular»).
+Los dos muros, A y B, son afirmaciones sobre esas inmersiones. Aquí el SU(3) de color se reparte entre dos o más bloques a la vez
+(color «diagonal»), lo que cambia el número de familias y los niveles. El objetivo era ver si así se esquivan los muros (R066,
+issue #180, trabajo de un subagente).
+
+**Resultados.**
+- **Las familias ya no son el problema** (*comprobado por código, exacto*). Con color diagonal sale cualquier número de familias de
+  1 a 12, en 240 (clase V), 2368 (clase VI) y 2732 (clase VII) inmersiones, con nivel de color k₃ = 2 o 3.
+- **Clase V, cerrada de forma exacta.** Ningún campo sin masa tiene carga a la vez bajo SU(7) y bajo un SU(6). Sin un campo que
+  «enlace» los dos bloques, ninguna vev puede fundirlos en un solo color, y el segundo SU(3) sobrevive siempre.
+- **Clases VI y VII.** Tres filtros exactos dejan 356 subgrupos. De los 38 con tres familias:
+  - en la clase VII ningún vacío admite una hipercarga de familias (*comprobado por código*, programación lineal entera numérica);
+  - en la clase VI hay 4 subgrupos con hipercargas de tres familias, pero todo vacío que conserva esa hipercarga deja vivos bosones
+    de color de más. Con el color diagonal en SU(7) × SU(6) (sin²θ_W = 6/13) sobreviven los bosones X, Y de un SU(5): el muro A otra
+    vez (*exacto*). En otra pareja (sin²θ_W = 3/13) sobreviven tripletes tipo leptoquark, la forma del muro B (*comprobado en un punto
+    genérico*).
+- **El obstáculo común:** las vevs que permite la hipercarga nunca terminan de fundir los bloques de color, así que siempre queda un
+  trozo de un grupo de color más grande.
+
+**Qué significa.** Con desplazamientos puros (sin «líneas de Wilson»), cada camino probado al Modelo Estándar exacto choca con un
+muro: inmersiones regulares, vevs repartidas y ahora color diagonal. Los muros vienen del espectro sin masa, así que lo natural es
+cambiar el espectro. Un subagente estudia si este modelo rígido admite líneas de Wilson discretas (de orden 2, 3 o 6). Otro termina
+los vacíos de la clase VI con vevs no abelianas.
+
+**Clase VI con vevs no abelianas** (*comprobado por código*; R068, issue #183, trabajo de un subagente). Quedaban 8 candidatos de la
+clase VI (color en SU(7)) cuyo término FI solo se cancela con vevs repartidas entre varias componentes.
+- El método: en cualquier vacío que conserve el Modelo Estándar, todas las vevs son neutras bajo Y. Por eso basta comprobar si −L cae
+  en el cono de cargas de los campos neutros, sin resolver los términos D fuera de la diagonal.
+- **B6 queda excluido:** ninguna hipercarga de tres familias es compatible con el FI (programación entera numérica con cortes
+  exactos). S1 también, por ahora solo en cálculos de borrador.
+- **A5 sí tiene hipercargas de tres familias** (k_Y = 11/3, sin²θ_W = 9/20), pero todo vacío compatible deja vivos bosones débiles
+  de más: dos tripletes y dobletes de SU(2)_L (*exacto* para cada hipercarga; la búsqueda no terminó: 40 excluidas).
+- El obstáculo común: el SU(2) débil es la diagonal de tres bloques, y los campos que los «pegarían» tienen Y ≠ 0, así que no pueden
+  tener vev.
+Un subagente intenta convertir todo esto en un teorema exacto de imposibilidad para los modelos rígidos de desplazamiento puro.
+
+**Qué falta.** 318 subgrupos con un número de familias distinto de 3 (140 con una familia), 14 subgrupos de la clase VI sin cerrar, y
+los sextetes de color.
+
+## 15 de diciembre de 2026 (tercera sesión) · Clase VI con el color en SU(7): tres familias, pero sin hipercarga
+
+**Qué se buscaba.** En la clase VI hay 48 maneras de colocar tres familias con el color dentro de SU(7) que pasan la prueba del
+término FI. Se intentó construir vacíos concretos con ellas (R055, issue #157, trabajo de un subagente).
+
+**Resultados.**
+- Las 48 son en realidad **24 subgrupos** distintos, porque el triplete de color 3 y su conjugado 3̄ dan el mismo subgrupo
+  (*comprobado por código*).
+- Una cota exacta: el grupo que queda sin romper siempre contiene al que deja un punto «genérico» invariante. Para 10 de los 24 ese
+  grupo es exactamente SU(3) × SU(2), así que pueden llegar al Modelo Estándar. Los otros 10 siempre conservan bosones de más con carga
+  del Modelo Estándar (*comprobado por código, exacto* en los casos solo con dobletes).
+- En algunos de ellos (los tipos B1 y D1/D2) hay vacíos D-planos sencillos, pero **ninguno admite una hipercarga** que dé las tres
+  familias. Para D1/D2 se revisaron todos los vacíos sencillos; para el tipo B1, 526 de muestra (*comprobado por código*).
+- El mejor vacío explícito (B1, *exacto*): grupo SU(4) × SU(2) × SU(2), con el color dentro de SU(4). Su contenido quiral es
+  exactamente 3 × (Q + u^c + d^c + L + e^c + ν^c), tres familias completas con neutrino derecho. Pero solo lo distingue una carga
+  proporcional a B − L, en la que u^c y d^c pesan igual, y por eso no hay hipercarga. Tampoco es F-plano (dos términos cúbicos).
+- **Obstáculo:** el generador que separaría u^c de d^c (un T3 «derecho») siempre se rompe con las vevs del FI o queda absorbido
+  en el SU(2) débil diagonal que da el número 3.
+
+**El muro B es exacto** (*comprobado por código, aritmética exacta*; R059, issue #166, trabajo de un subagente). El muro B (R053) dice
+que los términos D obligan a que las direcciones tipo neutrino derecho ν^c tengan vev cero. Ahora tiene forma cerrada:
+- La razón es una carga, B − L (o el T3 de un SU(2) de más). Vive dentro de los grupos no abelianos, así que no tiene término FI.
+  Además tiene el mismo signo en **todos** los campos sin masa que podrían tener vev sin romper SU(3) × SU(2) × U(1)_Y. Entonces
+  ninguna combinación de vevs, en una etapa o en varias, sencillas o repartidas, puede encender ν^c.
+- Con dos familias, la causa es que **no existe** el compañero (4̄, 1, 2) («ν^c-barra») en todo el espectro sin masa.
+- Con una familia el compañero sí existe, pero un SU(2) de más bloquea a ν^c.
+- Si no se exige la hipercarga correcta, los vacíos sí rompen hasta SU(3) × SU(2). El muro viene de pedir Y, no de los términos D
+  solos (*comprobado por código*, programación lineal numérica).
+Esto vale para inmersiones «regulares». Un subagente prueba ahora inmersiones diagonales del color, que pueden esquivar ambos muros.
+
+**Qué falta.** Quedan 8 candidatos (A5, A6, B6, B7, S1–S4) cuyo término FI solo se puede cancelar con vevs no abelianas, repartidas
+entre varias componentes de un multiplete. Un subagente los estudia ahora.
+
+## 15 de diciembre de 2026 (segunda sesión) · Primer vacío con exactamente tres familias, todavía no el Modelo Estándar
+
+**Qué se buscaba.** R045 mostró que el número de familias es un índice: lo fija la lista de partículas quirales antes de cualquier
+vev. En la clase V sale siempre 2, y el 3 solo puede salir en las clases VI y VII si el SU(2) débil es «diagonal», es decir, si
+mezcla dos piezas del grupo. Aquí se intentó construir de verdad un vacío con tres familias en la clase VII (R048, issue #144,
+trabajo de un subagente).
+
+**Resultados.**
+- **La vía «3 = 1 + 2» es imposible** (*comprobado por código, exacto*). Esa vía pone el color dentro de SU(7). Ningún vacío que
+  cancele el término FI y sea D-plano deja intacto un SU(3) de color dentro de SU(7). La prueba es un «certificado de Farkas»: un
+  vector y con ⟨q, y⟩ ≥ 0 para los 318 pesos neutros de color y ⟨L, y⟩ = 1. Si el vacío existiera, un número no negativo valdría −1.
+  Lo mismo falla en las 372 inmersiones de tres familias con color en SU(7) (*comprobado por código*, programación lineal numérica).
+- **Existe un vacío D-plano con exactamente tres familias** (*comprobado por código, aritmética exacta*). El color vive en un SU(6),
+  y el SU(2) débil es SU(2) ⊗ 1₃ dentro de SU(7) (7 = 2 × 3 + 1). Seis vevs invariantes cancelan el FI y todos los términos D. Con una
+  hipercarga, el contenido quiral neto es exactamente 3 × (Q + u^c + d^c + L + e^c). A la escala de la cuerda, sin²θ_W = 9/20 (en la
+  gran unificación habitual es 3/8).
+- **Pero no es todavía el Modelo Estándar.** El grupo que queda sin romper es SU(6)² × Sp(6) × SU(2)²: 97 bosones gauge y ningún U(1).
+  El color está dentro de un SU(6) y el SU(2) débil dentro de Sp(6), así que sobran bosones con carga del Modelo Estándar. Además
+  aparecen dos términos cúbicos S·φ·φ que pasan todas las reglas de selección, incluida la de bloques de Astra: el vacío no es
+  F-plano.
+- **Obstáculo** (*comprobado por código en la muestra, conjetura para el caso general*). En 807 vacíos muestreados de esta inmersión,
+  los 140 que admiten hipercarga tienen todos un término cúbico peligroso, y los 102 sin términos peligrosos no admiten hipercarga.
+
+**Los dos muros, en todas partes** (*comprobado por código, aritmética exacta*; R053, issue #153, trabajo de un subagente). Se
+buscaron, de forma exhaustiva en cada inmersión estudiada, todas las hipercargas posibles de los vacíos nuevos de la clase VI con
+factores U(1) y de los vacíos de la clase VII que la regla de bloques deja F-seguros. Ninguno llega exactamente a
+SU(3) × SU(2) × U(1)_Y. Siempre se para en uno de dos muros:
+- **Muro A (tipo Georgi–Glashow):** queda un SU(5) sin romper, porque faltan las vevs ligeras que lo romperían (como en R030).
+- **Muro B (tipo Pati–Salam):** un U(1) hace de T3_R (k_Y = 8/3, sin²θ_W = 3/11). Las cargas permitirían el Modelo Estándar, pero los
+  términos D obligan a que las direcciones tipo ν^c (neutrino derecho) tengan vev cero. Queda SU(4)_C × SU(2) × U(1).
+- Novedad: en el vacío SU(6) × SU(5) × SU(2) aparece una hipercarga con **una** familia, que también choca con el muro B.
+- En la clase VII, con la regla de bloques, 4 vacíos son F-seguros, pero ninguno admite una hipercarga con familias.
+Ojo: solo se consideraron vevs en direcciones de pesos sin masa, y quedan inmersiones sin explorar. Un subagente busca ahora la salida
+del muro B: hace falta un compañero «ν^c-barra» ligero, como en los modelos SO(10) habituales.
+
+**Qué significa.** Por primera vez el 3 aparece en un vacío concreto y exacto de un modelo rígido. El precio es un grupo demasiado
+grande y una F-planitud que falla. Ahora dos subagentes estudian la clase VI: uno con color en SU(7), donde 48 inmersiones de tres
+familias pasan la prueba FI, y otro con vacíos que conservan un U(1).
+
+## 15 de diciembre de 2026 (primera sesión) · La regla de bloques de Astra: primeros vacíos F-seguros en la clase VI, otra vez con dos familias
+
+**Qué se buscaba.** Astra tiene una regla de selección más fina que la nuestra (R033, «regla de bloques»): exige que el término
+conserve los momentos en cada bloque D₄, A₂, D₄. La aplicamos a nuestros vacíos (trabajo de un subagente; R042, issue #135).
+
+**Resultados** (*comprobado por código, aritmética exacta*, bajo las hipótesis de la regla de Astra).
+- El término cúbico ψ·φ₅·φ₉ del vacío de Pati–Salam (R038) **pasa** la regla. Ese vacío sigue dependiendo de que su coeficiente
+  sea cero.
+- Las masas de R041 siguen igual: una familia con masa a grado 6 y la otra sin masa. Ahora se excluye H⁴φ₈², y algunos exóticos
+  pierden posibles masas.
+- **Clase VI:** de 262 vacíos D-planos, la regla deja **cinco sin ningún término peligroso de grado ≥ 3**: son F-seguros a todos los
+  órdenes. Cuatro tienen el grupo SU(6) × SU(2)^k (sin U(1)) y un contenido quiral 2 × 15̄ + cuatro 6. Con la hipercarga de
+  Georgi–Glashow dentro de SU(6), son **exactamente dos familias del Modelo Estándar**.
+
+**Barrido de vacíos** (*comprobado por código* sobre los soportes muestreados, R043, issue #137, trabajo de un subagente).
+4 semillas × 300 intentos por clase:
+- **clase IV:** ningún vacío quiral;
+- **clase V:** 61 vacíos F-seguros en 19 patrones, y todos los que admiten hipercarga dan **exactamente 2 familias**;
+- **clase VI:** ninguno F-seguro con la prueba de cargas;
+- **clase VII:** un solo vacío F-seguro, con **exactamente 1 familia**.
+
+**No aparece ningún vacío con 3 familias.** Es una *conjetura* para las clases enteras, porque el muestreo no es exhaustivo. Los 12
+desplazamientos de la clase V dan estadísticas idénticas, lo que apunta a una simetría que los relaciona. Un subagente busca ahora el
+origen del número de familias.
+
+**Clase VI hacia el Modelo Estándar** (*comprobado por código*, R044, issue #138, trabajo de un subagente).
+- En los cuatro vacíos SU(6) × SU(2)^k, la única hipercarga con dos familias es la de Georgi–Glashow.
+- Con ella, toda dirección ligera neutra bajo el Modelo Estándar es también neutra bajo SU(5), así que la ruptura **se queda en SU(5)**.
+  Es el mismo obstáculo que R030.
+- En el vacío «60» la lectura de Pati–Salam se queda en SU(4) × SU(2) × U(1), porque falta el ν^c-bar. Es el mismo obstáculo que R038.
+- Lo más lejos que se llega: SU(6) → SU(5) × SU(2) con un par 6 + 6̄, F-seguro con la regla de bloques, dos familias y
+  sin²θ_W = 3/8.
+- Con más semillas salen 30 vacíos F-seguros en la clase VI. Todos los que tienen un factor SU(6) o SU(5) dan **dos** familias.
+
+**De dónde sale el «dos»** (*comprobado por código*, R045, issue #140, trabajo de un subagente).
+- El número de familias es un **índice**: se fija por el contenido quiral a la escala de la cuerda, antes de cualquier vev, y ninguna
+  ruptura posterior lo cambia.
+- En la clase V es exactamente 2 para **todas** las 256 formas de meter SU(3) × SU(2). Sale de una cuenta por sectores: con
+  Georgi–Glashow, 1 − 3 = −2 (un 35 cancela uno de tres 21̄); con la SU(2) débil como factor, el 2 es el tamaño de otra SU(2) que actúa
+  como simetría de familia.
+- Los 12 desplazamientos de la clase V son en realidad el mismo modelo. Los 195 desplazamientos válidos se reducen a 20 modelos, 12 de
+  ellos quirales.
+- **Tres familias** solo son posibles en las clases VI y VII, con una SU(2) débil «diagonal» que combina dos SU(2). Por ejemplo,
+  3 = 1 + 2 entre dos sectores de la clase VII. Ningún vacío así está construido todavía: un subagente lo intenta.
+
+**Qué falta.** Los vacíos con U(1), donde X puede mezclarse en Y, y la clase VII con la regla de bloques (un subagente en marcha). El coeficiente del cúbico de
+R038. Más semillas.
+
+## 14 de diciembre de 2026 (décima sesión) · Dos familias exactas del Modelo Estándar con hipercarga de Pati–Salam
+
+**Qué se buscaba.** El SU(5) de R029 no llega al Modelo Estándar (R030). ¿Hay otros vacíos que sí?
+
+**Resultados.**
+- **Mejor muestreo** (*comprobado por código*). Los vértices del programa lineal casi siempre traían dos pesos que difieren en una raíz
+  (en la clase VI, todos). Ahora se elige primero un conjunto aleatorio sin esas parejas y luego se resuelve el programa lineal. Salen
+  vacíos D-planos en las clases V (298/300), VI (255/300) y VII (297/300). En la clase VI ninguno pasa la prueba F: el mejor tiene un
+  candidato de grado 4.
+- **Clase V, siete vevs** (*comprobado por código, aritmética exacta*, R036, issue #124,
+  `test_an_f_safe_vacuum_carries_exactly_two_standard_model_families`).
+  - |vev|² ∝ 1 : 1 : 2 : 1 : 3 : 1 : 1. Cancelan el término FI y los términos D. No hay ninguna fuente de grado ≥ 3.
+  - Grupo que sobrevive: SU(6) × SU(6) × SU(2)² × U(1)³.
+  - Contenido quiral neto: 2 × 15̄ + (6, 2, 2) del SU(6) que sale de SU(7), sin carga bajo los U(1).
+  - Lectura de Pati–Salam: SU(6) ⊃ SU(4)_C × SU(2)_L, con una SU(2) extra como SU(2)_R. Con Y = (B − L)/2 + T3_R, el contenido quiral
+    es **exactamente 2 × (Q + u^c + d^c + L + e^c)**. Funcionan las 120 asignaciones equivalentes.
+  - Hay direcciones ligeras con la forma de los Higgs de Pati–Salam (singletes de SU(3) × SU(2)_L con Y = 0).
+  - La normalización de la hipercarga es la de gran unificación: k_Y = 5/3, así que sin²θ_W = 3/8 a la escala de la cuerda.
+- El obstáculo de R030 no aparece aquí, porque las dos familias tienen cargas idénticas.
+
+- **Segunda etapa** (*comprobado por código, aritmética exacta*, R038, issue #129, trabajo de un subagente).
+  - Con dos vevs más, en las componentes débil–débil de un 15̄ y un 15 del sector g², el vacío sigue siendo D-plano y pasa la
+    prueba F.
+  - Sobrevive exactamente **SU(4)_C × SU(2)_L × SU(2)_R** (más SU(2)′ × SU(6) oculto × U(1)³), con **dos familias de Pati–Salam**:
+    2 × (4,2,1) + (4̄,1,2,2). Las mitades diestras forman un doblete de SU(2)′, que parece una simetría de familia.
+  - *Corrección:* la prueba F tenía un hueco (solo probaba pasos enteros). Con un paso fraccionario aparece **un término cúbico
+    permitido**, ψ·φ₅·φ₉. Este vacío es F-plano solo si su coeficiente es cero (*idea por comprobar*).
+  - **Masas** (*comprobado por código*, R041, issue #134). Hay un único Higgs bidoblete. Las matrices de Yukawa tienen rango ≤ 1 a
+    todos los órdenes: una familia tiene masa (grado 6, suprimida por tres vevs) y la otra es exactamente sin masa en el
+    superpotencial. Hay jerarquía, pero sin mezcla CKM, y valen m_e = m_d y m_ν = m_u. No hay operadores de dimensión 5 de
+    desintegración del protón. Algunos exóticos vectoriales no reciben masa a ningún orden.
+  - **Pero de ahí no se pasa al Modelo Estándar con campos ligeros.** Ninguna dirección ligera tiene T3_R = −1/2, así que el término D
+    de SU(2)_R impide dar valor a la mitad (4,1,2) que existe. Falta la (4̄,1,2) del Higgs de Pati–Salam.
+
+**Qué falta** (*idea por comprobar*).
+- Buscar otros vacíos con las dos mitades del Higgs de Pati–Salam, o un ν^c-bar efectivo de estados masivos.
+- La estructura de masas (Yukawas) del vacío de Pati–Salam: en marcha con otro subagente.
+- Las masas de los restos vectoriales y el papel de los U(1)³.
+- Por qué salen dos familias.
+
+## 14 de diciembre de 2026 (novena sesión) · Un vacío que pasa también la prueba de F-planitud: siguen dos familias de SU(5)
+
+**Qué se buscaba.** Comprobar la F-planitud del vacío de la octava sesión: que ningún término del superpotencial tenga exactamente un
+campo sin valor (ni ninguno hecho solo de campos con valor).
+
+**Resultados.**
+- El soporte de R025 **falla** la prueba de cargas. Hay dos candidatos cúbicos permitidos por gauge, por la regla Z6 de giros y por el
+  momento H. Astra los encontró en #106 y propuso soportes del mismo plano sin ellos (R027, R028).
+- **Vacío de cuatro campos** (*comprobado por código, aritmética exacta*, R029, issue #113,
+  `test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more`).
+  - Cuatro vevs, de los sectores g³, g¹, g³ y g², en proporción 2 : 1 : 1 : 2. Cancelan el término FI y todos los términos D.
+  - Las filas de carga son independientes, así que la prueba de cargas es exacta a todos los órdenes. Solo sobreviven dos
+    bilineales ψφ, que son términos de masa entre estados sin masa y se anulan a nivel árbol (*argumento físico*). No hay ningún
+    candidato de grado ≥ 3.
+  - Grupo que sobrevive: SU(5) × SU(6)² × SU(2)² × U(1)², rango 18. Los dos U(1) no tienen anomalía cúbica ni gravitatoria.
+  - Contenido quiral neto (135 pesos). Bajo SU(5): 2 × 10 + 2 × 5 + (5̄, 2, 2). El índice neto de SU(5) vuelve a ser
+    **2 × (10 + 5̄)**, más dos pares 5 + 5̄ quirales solo bajo SU(2)², con la forma de los Higgs de Georgi–Glashow. El resto es
+    oculto: 6, 6̄ y 20 de SU(6)², dobletes de SU(2) y un singlete.
+  - El mismo patrón aparece en 30 soportes distintos de 395.
+- Clase VII: en una búsqueda preliminar, todos los vacíos quirales tienen un candidato cúbico. Clase IV: ningún vacío quiral D-plano.
+  Clase VI: en curso.
+
+- **El SU(5) de R029 no llega al Modelo Estándar con más vevs** (*comprobado por código* + teoría de grupos elemental, R030,
+  issue #115).
+  - Los dos U(1) actúan sobre la materia de SU(5) como una sola carga X.
+  - Los dos 10 quirales tienen X distinta (−2 y 8, en unidades de 1/375). Para que ambos dobletes de quarks tengan Y = 1/6, la
+    hipercarga no puede llevar X: queda la de Georgi–Glashow.
+  - Entonces la única dirección de un 10 que es singlete de SU(3) × SU(2) tiene Y ≠ 0, así que su vev rompería Y.
+  - Tampoco hay ninguna familia invertida (*flipped*).
+
+**Qué falta** (*idea por comprobar*).
+- Los coeficientes de los dos bilineales, y los efectos no perturbativos.
+- Buscar vacíos en los que SU(7) baje directamente a SU(3) × SU(2) × … (lo siguiente).
+- Comparar con los soportes de Astra del plano de R025.
+
+## 14 de diciembre de 2026 (octava sesión) · En un modelo rígido, el término FI deja dos familias de SU(5)
+
+**Qué se buscaba.** Cuatro de las seis clases quirales (IV–VII) tienen un U(1) anómalo. Su término de Fayet–Iliopoulos (FI) obliga
+a que algunos campos tomen valor en el vacío, y eso rompe parte del grupo gauge. La pregunta: ¿qué queda?
+
+**Resultados.**
+- Con solo singletes no se puede cancelar el término FI en ninguna de las cuatro clases (*comprobado por código*). El término FI
+  *obliga* a romper grupos no abelianos.
+- **Clase V** (*comprobado por código, en aritmética exacta*, R025, issue #106,
+  `test_a_fayet_iliopoulos_vacuum_leaves_two_su5_families`).
+  - Siete campos toman valor, con |vev|² en proporción 42 : 42 : 6 : 6 : 6 : 12 : 30, que es la única solución sobre ese soporte.
+  - Esos valores cancelan el término FI y todos los términos D.
+  - El grupo que sobrevive es **SU(5) × SU(6) × SU(6) × U(1)**: SU(7) baja a SU(5) y los tres SU(2) se rompen.
+  - Todo el contenido quiral neto es **2 × (10 + 5̄) de SU(5)**, sin carga bajo los dos SU(6), que quedan como sector oculto. Son
+    **dos familias del SU(5) de Georgi–Glashow**.
+  - Los 10 vienen del (2, 21) del sector g¹ y los 5̄ del (2, 2, 7̄) del sector g².
+- Una lección de método: con aritmética de coma flotante, la clasificación del grupo que sobrevive salía mal (daba SU(5)³). Solo
+  cuentan los resultados exactos.
+
+**Qué falta** (*idea por comprobar*).
+- La F-planitud: el superpotencial podría levantar esta dirección.
+- Pasar de SU(5) al Modelo Estándar. Un SU(5) de nivel 1 no tiene el campo adjunto habitual para romperse; una opción sería
+  SU(5) invertido (*flipped*) usando el U(1) que sobrevive.
+- Por qué salen dos familias.
+
+**Qué significa.** Es la primera vez en el proyecto que un modelo con las dimensiones extra congeladas (sin radios libres ni módulos
+neutros) da, tras su propio mecanismo de ruptura, familias completas de una gran unificación. Nota: `notes/d4-rigidity.md` §7.
+
+## 14 de diciembre de 2026 (séptima sesión) · Primer modelo rígido y quiral: congelar los radios no impide tener familias
+
+**Lo principal** (*comprobado por código*, R016, `notes/d4-rigidity.md` §6).
+- El modelo A₈³ rígido no tiene ningún radio libre y conserva el grupo gauge SU(7) × SU(6) × SU(6) × SU(2)³ × U(1)³.
+- Con algunos desplazamientos centrales de orden 6 su espectro sin masa es **quiral**.
+- El escaneo ya ha terminado. Hay 403 desplazamientos de orden 6, contando cada uno con su opuesto como uno solo. De ellos, 195
+  cumplen el *level matching*: 51 son vectoriales y **144 son quirales**, en seis clases. Dos de esas clases no tienen U(1) anómalo:
+  - **Clase I (24 desplazamientos):** 2 × (1, 6, 1) + 2 × (1, 6̄, 1). Solo es quiral a través de las cargas U(1).
+  - **Clase II (48 desplazamientos):** (6, 6, 1) + (6̄, 6, 1) + (1, 6̄, 7) + (1, 6̄, 7̄) + 2 × (1, 6, 1). Es quiral bajo los
+    grupos no abelianos.
+- Las otras cuatro clases (de 240 a 336 pesos quirales) tienen un U(1) anómalo, cuya anomalía cancela exactamente el mecanismo de
+  Green–Schwarz (test `test_a_green_schwarz_class_is_consistent`). Su término de Fayet–Iliopoulos obliga a dar valor a algunos
+  campos: es un mecanismo de ruptura incorporado.
+- Las seis clases cumplen la condición de *level matching*.
+- Control: los desplazamientos de orden 6 que no la cumplen dan o bien 0 campos, o bien 104 campos todos sin pareja (clase III)
+  con anomalías enormes. Las dos pruebas independientes coinciden: nivel y anomalías separan igual los modelos buenos de los malos.
+- En las dos clases el tensor cúbico de anomalías y la traza lineal se anulan exactamente. Por tanto no hay U(1) anómalo ni
+  término de Fayet–Iliopoulos.
+- El test `test_an_order_6_central_shift_gives_a_chiral_anomaly_free_rigid_model` lo comprueba para un desplazamiento de la clase II.
+
+**Qué significa.** La conclusión de la sexta sesión ("rigidez y quiralidad parecen excluirse") era falsa. La línea "rigidez ⇒ D = 4"
+vuelve a estar abierta, con un modelo concreto. Lo que queda abierto:
+- Las dos clases quirales no tienen ningún campo sin masa neutro en los sectores torcidos. Los controles sí los tienen (3 y 1). Así que
+  tampoco hay módulos torcidos neutros: toda dirección plana posible está cargada y la frenan los términos D.
+- El grupo gauge todavía está lejos de SU(3) × SU(2) × U(1).
+- Solo se ha escaneado la red A₈³ con la acción trivial en el marco.
+
+
+**Qué se probó.** Al modelo A₈³ rígido se le puede añadir un desplazamiento "central", que no rompe la rigidez. Esos
+desplazamientos forman un grupo de 864 elementos módulo 6, que se descompone como 32 × 27: una parte de orden 2 y otra de orden 3.
+En la sesión anterior se habían probado los 26 de orden 3. Ahora se han probado los 31 de orden 2.
+
+**Resultado** (*comprobado por código*):
+- Los 31 dan quiralidad neta 0. Pero solo 15 son modelos válidos. La condición de *level matching* de Vafa, que aquí se reduce a
+  a·g1·a ≡ 0 (mod 12), elimina los 16 de 109 campos.
+- Salen 109 campos sin masa en 16 casos, 327 en 3 casos y 517 en 12 casos (estos últimos con 204 + 109 + 204 por sector torcido).
+- Un test lento reconstruye el grupo completo y verifica los 57 desplazamientos de orden 2 y 3
+  (`tests/test_rigid_non_chiral.py::test_every_central_shift_of_order_2_or_3_is_non_chiral`). Un test rápido comprueba uno de
+  517 campos.
+- Queda registrado como **R014** (issue #89).
+
+**Corrección de la sesión anterior: la "fase" de la rendija es forzosa** (*argumento físico* con un paso de teoría de grupos exacta,
+R015, `tests/test_rigid_non_chiral.py::test_inverting_symmetry_lifts_with_a_minus_sign_on_spinors`).
+- La simetría τ que invierte el giro no lleva g a g⁻¹ en la teoría completa, sino a (−1)^F g⁻¹: aparece un −1 sobre los espinores
+  que se mueven a la derecha.
+- La razón: en los cuatro espinores internos de una helicidad, el giro tiene fases {0, 1/6, 1/3, −1/2} y su inverso
+  {0, −1/6, −1/3, 1/2}. Conjugar no cambia las fases, así que la única opción compatible es −ŵ⁻¹.
+- Lo que sí vale en general es otra cosa: la reflexión total −1 de la red muestra que el modelo con desplazamiento −a es el conjugado
+  de carga del modelo con a. Por eso el espectro es vectorial si a y −a dan el mismo modelo.
+- Esto es automático para los desplazamientos de orden 1 y 2, donde a ≡ −a, y explica el escaneo de esta sesión.
+- Los de orden 3 también salen vectoriales, pero por una razón que aún no he identificado.
+
+**Qué significa.** El argumento "rígido ⇒ vectorial" de la sesión anterior era demasiado fuerte. La puerta sigue abierta en los
+desplazamientos de orden 6, que mezclan las dos partes, y los estoy escaneando: son 403 después de identificar cada uno con su
+opuesto, que es su conjugado de carga y tiene la misma quiralidad neta.
+
+**Siguiente paso.** Estudiar los vacíos que impone el término FI en las clases IV a VII (qué campos toman valor y qué sobrevive) y las
+direcciones planas de la clase II, y pasarles el filtro de cargas. Nota: `notes/d4-rigidity.md` §5–6. Tarea #77.
+
 ## 14 de diciembre de 2026 (sexta sesión) · Los modelos rígidos de Z6‑II salen vectoriales: rigidez y quiralidad parecen excluirse
 
 **Argumento.** Sea g = (g_L trivial en las corrientes izquierdas; w el giro Z6‑II derecho). Si existe u con u w u⁻¹ = w⁻¹, det u = +1 y

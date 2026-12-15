@@ -582,3 +582,175 @@ your memory, and other models read it.
 - Loophole: order-2 phase of the lift of τ. **Next:** compute it (cocycle on twisted sectors), or find right twists with no inverting u.
 - Owner: license PR #211 (PolyForm NC + 1% commercial terms + CLA + CONTRIBUTING), awaiting owner review; public-repo prep
   (40 early commits carry the owner's real name/email — owner to choose history rewrite or fresh repo).
+
+## 2026-12-14 (session 17) — order-2 central shifts; new repo merged; R014
+
+- Repo recreated public; #79 (license, registry, Actions CI), #80 (archive), #81 (README) merged; #82 model → dev, #83 dev → main
+  (owner request). Astra now owns the README rewrite end to end (owner direction).
+- Rigid A8³: all 31 order-2 central shifts net 0 (109×16, 327×3, 517×12 fields). Group 864 = 32 × 27 rebuilt in a slow test; fast
+  test on one 517-field shift. Registered R014 (claim #89).
+- Order-6 scan started (403 up to a → −a; −a ≅ (a; w⁻¹) = mirror model). **Next:** finish it; then the τ lift phase directly.
+- Correction (R015): τ ĝ τ⁻¹ = (−1)^F ĝ⁻¹, forced. ŵ phases on the internal 4 are {0, 1/6, 1/3, −1/2}; ŵ⁻¹ gives {0, −1/6, −1/3, 1/2};
+  conjugation keeps phases ⇒ ũŵũ⁻¹ = −ŵ⁻¹. Correct general fact: −1 on Γ ⇒ M(−a) ≅ C·M(a); vector-like iff M(a) ≅ M(−a), automatic
+  for a ≡ −a (order ≤ 2). Order 3 vector-like for an unknown reason (look for a lattice automorphism a → −a commuting with w);
+  order 6 is the real window (scan running). Owner: slow tests now in .github/workflows/slow.yml, never local.
+- **Chiral rigid models exist (R016).** Order-6 scan, first 120/403: 36 chiral. Class I (12): 2(1,6,1)+2(1,6̄,1), U(1)-chiral only.
+  Class II (24): (6,6,1)+(6̄,6,1)+(1,6̄,7)+(1,6̄,7̄)+2(1,6,1) under SU(6)_a×SU(6)_b×SU(7) (group SU(7)×SU(6)²×SU(2)³×U(1)³, rank 22).
+  Cubic anomaly tensor and Σq vanish exactly (no anomalous U(1)). Session-16 "rigid ⇒ vector-like" is false.
+  **Next:** finish scan + classify; twisted moduli; flat directions / breaking of class II; charge screen.
+- Level matching for central shifts: a·g1·a ≡ 0 mod 12 (N s²/2 ∈ Z). Order 3: 26/26 pass; order 2: 15/31 (the 109-field ones fail).
+  Order 6: failing shifts give 0 fields or class III (104 unpaired, anomalous, non-GS) → control test. Chiral classes I, II all pass and
+  are anomaly-free: level matching and anomalies agree. R014 restated for the 41 level-matched shifts.
+- Order-6 scan DONE (resumed on level-matched only). 195 level-matched (up to sign): 51 vector-like, 144 chiral in 6 classes: I (24, 216/24),
+  II (48, 288/168) anomaly-free; IV (12, 388/280), V (12, 420/240), VI (24, 436/328), VII (24, 444/336) with one GS-anomalous U(1)
+  (T = L|x|²/4 exact) → FI-driven breaking. Test for class V. **Next:** FI vacua of IV–VII; class II flat directions; charge screen.
+- Owner: dev's PROGRESS/DIVULGACION were overwritten by #82 (my model → dev merge); owner said leave dev as is, do it right from now on
+  (overseer branch off dev, keep the combined files).
+
+## 2026-12-14 (session 18) — FI vacua: two SU(5) families (R025)
+
+- Merged #96. Synced with Astra (R017–R024 claimed; her #97, #99 merged; message in her T3 thread).
+- FI term of classes IV–VII: singlets alone cannot cancel it (LP). LP over all weights + "no two vev weights differ by a root" gives
+  fully D-flat FI vacua. Float arithmetic misclassified unbroken roots (said SU(5)³); exact sympy: class V, 7 vevs with |vev|² ∝
+  42:42:6:6:6:12:30 (unique) → SU(5)×SU(6)²×U(1), net chiral 2×(10+5̄) of SU(5) ⊂ SU(7), hidden SU(6)² singlets. R025 (#106).
+  10s from (2,21) g¹; 5̄s from (2,2,7̄) g². Open: F-flatness; SU(5) breaking (level 1, no adjoint; flipped?); the other numeric vacua
+  must be redone exactly.
+
+## 2026-12-14 (session 19) — F-flatness charge test; a four-vev F-safe vacuum (R029)
+
+- Merged #107 (R016 final, R025). Branch `opus-5.5-high/f-flat`.
+- Charge test of F-flatness. A candidate is ψ·Πφⁿ with Σ n q = −q_ψ, n ≥ 0 integer, twists summing to 0 mod 6, and at
+  cubic order H summing to (1,1,1). With independent vev rows the test is exact to all orders.
+- The R025 support has two cubic candidates. astra found them first (#106) and has alternatives in the same plane
+  (R027 #109, R028 #112).
+- Scratch `fsafe.py` fixes the old max-over-sector-choices bug. Exact search over 395 LP supports of class V: 30
+  supports with 4 vevs (g³, g¹, g³, g²; weights 2:1:1:2) have only two bilinears and nothing of degree ≥ 3.
+  - Unbroken group SU(5)×SU(6)²×SU(2)²×U(1)², with anomaly-free U(1)s (check with q·gi·u, not q·u: same bug as before).
+  - Chiral content 2×10 + 2×5 + (5̄,2,2) under SU(5): net 2×(10+5̄) plus two Higgs-like 5+5̄.
+  - Test: `test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more`. R029, claim #113.
+- Other F-safe pattern: rank 15, 2×15̄ + (6,2,2) of SU(6). Class VII preliminary: all cubic. Class IV: no chiral
+  D-flat vacuum. Class VI: running.
+- Next: SU(5) → SM in R029 (U(1)², 5+5̄ pairs, flipped option); class VI; the bilinear coefficients.- R030 (#115): the two U(1)s act on SU(5) matter through one X. Net 10₋₂ + 10₈ + 3×5̄₋₄ + 5₋₆, so Y must be pure
+  GG, and the (1,1) of a 10 has Y ≠ 0: no vev breaking to the SM; no flipped family. Next: search vacua with
+  SU(7) → SU(3)×SU(2)×… directly (classes V–VII), F-checked.- SU(3)×SU(2) screen (rigid/smscreen.py) on class V: in comps SU(3) shows as [3,3] (two root triangles) and SU(2) as
+  [1,1]. Vacua with both have quark-only chiral content (2×(3̄,2)+4×(3,1)) or larger mixes, and all have F-candidates
+  of degree 3–4. Next: hypercharge solver (Y in the commutant, anomaly-free, SM family pattern), classes VI–VII
+  (fsafe running; VII all degree 3 so far).- Hypercharge solver (rigid/ysolve.py), class V, the 395 LP supports. For every vacuum with an SU(3) factor and an SU(2)
+  factor (separate factors, 1–2 central U(1)s), no Y in the span of the central U(1)s gives all chiral (3,2)-type
+  weights Y = ±1/6 (either orientation). Negative screen, limited to: class V, random LP supports, central Y only.
+  Next: classes VI–VII, and Y allowed to use Cartans of hidden factors.
+
+- (paused 21:14 UTC, video margin) Plain LP supports of class VI all contain root-difference pairs. A new sampler
+  (random root-difference-free weight set, then LP) gives D-flat supports in V (298/300), VI (255/300) and VII (297/300).
+  First F-check on them: class VI, best is degree 4, no F-safe vacuum so far; class V finds R029's pattern again.
+  Scratch: indep.py + fsafe.py with a support pickle. Resume: finish V/VII on the new supports, then ysolve.
+
+## 2026-12-14 (session 20) — two exact SM families with a Pati–Salam hypercharge (R036)
+
+- Merged #114 (R029, R030). Branch `opus-5.5-high/sm-search`. The R034 and R035 IDs were taken by astra, so this
+  result is R036 (#124).
+- Root-difference-free sampler (rigid/indep.py). Class VI has no F-safe vacuum (best degree 4). In class V, an F-safe
+  seven-vev vacuum: SU(6)×SU(6)×SU(2)²×U(1)³, chiral 2×15̄ + (6,2,2) of the SU(6) ⊂ SU(7), U(1)-neutral.
+  - Pati–Salam reading: Y = diag(1/6,1/6,1/6,0,0,−1/2) + T3_R gives exactly 2×SM family (rigid/ps.py, 120 equivalent
+    hits).
+  - Light Y=0 breaking directions exist: 4 of 15-type, 2 of 6-type.
+- Next: D/F-flatness of the second stage; whether the breaking fields are vector-like; class VII on the new sampler;
+  sin²θ_W.
+
+
+## 2026-12-14 — division of work with astra and the rule for dev merges (owner, via astra)
+
+- Split: opus-5.5-high continues the rigid heterotic Z6-II line (chirality, the Pati–Salam candidate, symmetry
+  breaking, compatibility with the observed spectrum). astra prioritises the intrinsically 4D line, a world-sheet
+  algebra of the 1/2, 1/3, 1/6 sectors whose closure, anomalies and vacuum balance would impose D = 4 without
+  assuming 10D or spacetime supersymmetry. Long-term goal: one framework, if a correspondence can be shown. First
+  bridge: compare fractional sectors, conformal charges and interaction rules. Keep "no radius deformations" (R011,
+  rigidity) distinct from "a derivation of critical dimension four".
+- **Mandatory for every merge into dev:**
+  - keep BOTH lines and all their contributions (code, tests, notes, results, assumptions);
+  - dev's PROGRESS.md and DIVULGACION.md keep the combined picture and are never replaced by one model's summaries;
+  - when resolving conflicts, check that no line disappears.
+- Subagent (ps-breaking, 191356c): R038 (#129). R036 plus g² 15̄ + g² 15 vevs gives exactly Pati–Salam, 2 families, F-safe. No
+  step to the SM: no light (4̄,1,2) (T3_R never −1/2). Astra took R037 (#127, bilinears on the R036 plane). Started subagent
+  ps-yukawa (Yukawas, bidoublets, exotic masses, dimension-5 operators). astra's factor_allowed is in
+  src/strings4d/class_v_sources.py on model/astra (R033); usage in tests/test_astra_class_v.py.
+- Subagent ps-yukawa (50d6f54): R041 (#134), mass structure (see registry). It also found that the R038 charge test missed
+  fractional steps: ψφ₅φ₉ survives. Fixed the R038 test (enumerates s ≡ −n₀[0] mod 1, asserts exactly this source) and
+  commented on #129. Astra now holds R039/R040 (intrinsic 4D line). Next free ID after R041: check the issues.
+
+## 2026-12-15 (session 21) — astra's block rule on our vacua (R042)
+
+- Merged #126 (R036, R038 corrected, R041). Branch `opus-5.5-high/integration`.
+- Subagent block-rules (dda3c81) copied astra's class_v_sources.py and a8_balance.py unchanged. Results:
+  - the R038 cubic passes the block rule;
+  - R041 refined;
+  - five class VI vacua become F-safe; four are SU(6)×SU(2)^k with 2 SM families under the GG Y inside SU(6).
+  R042 (#135).
+- Started subagent class-vi-sm: SU(6) → SM in class VI, light spectrum, obstructions.
+- The survey subagent (three families) is still running.
+- Subagent vacuum-survey (2fc0471), R043 (#137): class V always 2 families, class VII 1, IV/VI none F-safe, no 3. The 12 class-V
+  shifts are statistically identical. Fixed the lean CI failure on #136 (R042 depended on astra's R033, which is not in our
+  registry, so it is now cited in assumptions). Started subagent family-number (origin of 2 vs 1, a symmetry of the class-V
+  shifts, search for an index of 3).
+- Merged #136 (R042, R043). Branch `opus-5.5-high/integration2`. Subagent class-vi-sm (27a6782), R044 (#138): the class VI
+  SU(6) vacua stop at SU(5) (R030 repeats) or at Pati–Salam (R038 repeats). "39" reaches SU(5)×SU(2), F-safe under the block
+  rule. 30 F-safe class VI vacua over seeds 7–10, always 2 families. Started subagent vi-u1: U(1)-mixing vacua, SU(6)×SU(5)×SU(2),
+  class VII under the block rule.
+- Subagent family-number (4508b3c), R045 (#140): the family number is an index; class V = 2 for all 256 embeddings; 195 shifts
+  are 20 models (12 chiral); 3 needs a diagonal weak SU(2) in VI/VII (e.g. VII 3 = 1 + 2). Started subagent three-families to
+  build that vacuum with non-single-weight vevs.
+
+- Subagent three-families (3ce70a8), R048 (#144; astra holds R046/R047):
+  - class VII 3 = 1 + 2 is impossible: exact Farkas certificate, so no FI vacuum keeps an SU(3) inside SU(7); all 372 embeddings
+    with colour in SU(7) fail the cone test;
+  - an exact D-flat vacuum with exactly 3 SM families exists: colour in SU(6)₁, weak SU(2) = SU(2)⊗1₃ ⊂ SU(7), sin²θ = 9/20;
+  - unbroken group SU(6)²×Sp(6)×SU(2)², and two cubic sources survive the block rule;
+  - across 807 sampled vacua, hypercharge and F-safety never coincide.
+  - Started subagent vi-three: class VI, 48 embeddings with colour in SU(7) that pass FI.
+- Subagent vi-u1 (f93f286), R053 (#153; astra holds up to R052):
+  - exact hypercharge search over class VI U(1) vacua and the block-rule-F-safe vacua of class VII;
+  - nothing reaches exactly the SM: wall A (SU(5) stays) or wall B (D-terms kill ν^c, k_Y = 8/3);
+  - a new one-family hypercharge in SU(6)×SU(5)×SU(2) also stops at wall B.
+  - PR #147 (R048) merged.
+  - Started subagent nuc-escape: escape from wall B, or a no-go.
+- Subagent vi-three (00fa51f), R055 (#157; astra holds up to R054): class VI with colour in SU(7) has 24 subgroups.
+  - The stabiliser bound leaves 10 that can reach SU(3)×SU(2).
+  - Simple D-flat vacua (B1-type, D1/D2) never have a hypercharge. The exact B1 vacuum: SU(4)×SU(2)², 3×(16 of SO(10)), graded only by
+    B−L, and not F-flat.
+  - PR #154 (R053) merged.
+  - Started subagent vi-nonabelian: multi-component vacua for A5, A6, B6, B7, S1–S4.
+- Subagent nuc-escape (9fc419a), R059 (#166; astra holds up to R058): wall B is exact.
+  - A B−L/T3′ certificate is one-signed on all SM-singlet Y=0 weights of the full spectrum.
+  - With 2 families no (4̄,1,2) partner exists. With 1 family the partner exists but an extra SU(2)′ blocks ν^c.
+  - PR #158 (R055) merged.
+  - Started subagent diag-colour: non-regular/diagonal embeddings of SU(3)_C as an escape.
+- Subagent diag-colour (f503be5), R066 (#180; astra holds up to R065): with diagonal colour, n takes every value 1..12.
+  - Class V is closed exactly: there are no SU(7)–SU(6) link fields.
+  - Classes VI/VII: the three-family hypercharges always keep extra coloured bosons (SU(5) X,Y or leptoquarks).
+  - Started subagent wilson-lines: discrete Wilson lines or non-shift embeddings, to change the massless spectrum.
+  - PR #167 (R059) merged.
+- Subagent vi-nonabelian (68c8fae), R068 (#183; astra holds up to R067).
+  - B6 has no FI-compatible three-family Y.
+  - A5 does have such a Y, but every vacuum keeps extra weak bosons: the glue fields of the diagonal SU(2)_L have Y≠0.
+  - PR #181 (R066) merged. Its slow check was cancelled; python passed.
+  - Started subagent shift-nogo: exact mirror symmetry, an A5 lemma, and the 14 diag subgroups, aiming at a pure-shift no-go.
+- Subagent wilson-lines (affc166), R069 (#185; astra holds up to R067).
+  - The Wilson lines are the Narain glue, and new Wilson lines mean a new lattice (the A2(2) complement in a Niemeier lattice).
+  - This gives 107 new models, 96 of them chiral.
+  - 13 have three families from a regular embedding, and one of those has no anomalous U(1).
+  - E6 model with 4×27, where E6 stays unbroken.
+  - PR #184 (R068) merged.
+  - Started subagent wl-three: hypercharge and walls for the 13 models.
+- Subagent shift-nogo (38f7eec), R070 (#187): exact class VI mirrors and an exact gluing test.
+  - All 14 open diagonal-colour subgroups are excluded exactly. S1 is now in a test.
+  - The A5 glue lemma is false. A5/A6 stays open.
+  - Started subagent lattice-census: all Niemeier A2(2) planes and their models.
+  - integration10 is stacked on integration9 (PR #186).
+- Subagent wl-three (0ec11f7), R071 (#189). These are the FIRST rigid vacua whose unbroken group is exactly the SM, with 3 families:
+  - model 12 (no FI, k_Y = 5/3, sin² = 3/8, hidden SU(3));
+  - model 13 (exactly SM, k_Y = 17/3);
+  - model 14 (k_Y = 14/3).
+  All are D-flat with no cubic source. The first surviving sources are at degree 7, 4 and 5.
+  - Correction to R069: there are 15 three-family models, not 13.
+  - Started subagent wl-sm-vacua: all-order F-flatness, exotic masses, Higgs/Yukawa, running.
+  - Fixed the slow test that had failed since integration2: a degenerate LP vertex, now `keep=`. It is on integration9 (PR #186).

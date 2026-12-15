@@ -1,0 +1,53 @@
+A8^3 roots 216 norm4 191376 blocks 3 7s
+u classes 5
+pair classes 49 31s
+A8 A8 A2 | roots 150 | classes 324 {1: 1, 2: 3, 3: 80, 6: 240} | o6 lm 0 up to sign 0 36s
+A8 A6 A4 | roots 134 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 0 up to sign 0 41s
+A8 A8 A2 A1 A1 A1 | roots 156 | classes 18 {1: 1, 2: 1, 3: 8, 6: 8} | o6 lm 0 up to sign 0 45s
+A8 A5 A3 A2 A1 A1 | roots 124 | classes 36 {1: 1, 2: 3, 3: 8, 6: 24} | o6 lm 8 up to sign 4 50s
+A7 A6 A4 A1 A1 A1 | roots 124 | classes 12 {1: 1, 2: 3, 3: 2, 6: 6} | o6 lm 0 up to sign 0 54s
+A7 A7 A2 A1 A1 A1 | roots 124 | classes 72 {1: 1, 2: 7, 3: 8, 6: 56} | o6 lm 6 up to sign 3 59s
+A8 A6 A4 | roots 134 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 0 up to sign 0 64s
+A6 A6 A6 | roots 126 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 16 up to sign 8 69s
+A8 A6 A4 | roots 134 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 0 up to sign 0 74s
+A8 A5 A5 | roots 132 | classes 324 {1: 1, 2: 3, 3: 80, 6: 240} | o6 lm 8 up to sign 4 79s
+A8 A4 A4 A1 A1 | roots 116 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 14 up to sign 7 84s
+A6 A6 A5 A1 | roots 116 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 2 up to sign 1 88s
+A7 A5 A5 | roots 116 | classes 648 {1: 1, 2: 7, 3: 80, 6: 560} | o6 lm 24 up to sign 12 94s
+A7 A6 A3 A2 | roots 116 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 6 up to sign 3 99s
+A6 A6 A4 A3 | roots 116 | classes 18 {1: 1, 2: 1, 3: 8, 6: 8} | o6 lm 0 up to sign 0 104s
+A8 A5 A3 A2 A1 A1 | roots 124 | classes 36 {1: 1, 2: 3, 3: 8, 6: 24} | o6 lm 8 up to sign 4 109s
+A5 A5 A5 A2 A2 A2 | roots 108 | classes 54 {1: 1, 2: 1, 3: 26, 6: 26} | o6 lm 0 up to sign 0 113s
+A8 A5 A3 A2 A1 A1 | roots 124 | classes 36 {1: 1, 2: 3, 3: 8, 6: 24} | o6 lm 8 up to sign 4 118s
+A7 A5 A3 A2 A1 A1 | roots 108 | classes 72 {1: 1, 2: 7, 3: 8, 6: 56} | o6 lm 24 up to sign 12 123s
+A6 A5 A5 A1 A1 A1 | roots 108 | classes 72 {1: 1, 2: 7, 3: 8, 6: 56} | o6 lm 24 up to sign 12 127s
+A7 A4 A4 A2 A2 | roots 108 | classes 18 {1: 1, 2: 1, 3: 8, 6: 8} | o6 lm 8 up to sign 4 132s
+A7 A5 A3 A2 A1 A1 | roots 108 | classes 72 {1: 1, 2: 7, 3: 8, 6: 56} | o6 lm 24 up to sign 12 137s
+A8 A2 A2 A2 A2 A2 A2 | roots 108 | classes 81 {1: 1, 3: 80} | o6 lm 0 up to sign 0 142s
+A7 A6 A4 A1 A1 A1 | roots 124 | classes 12 {1: 1, 2: 3, 3: 2, 6: 6} | o6 lm 0 up to sign 0 146s
+A6 A6 A5 A1 | roots 116 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 2 up to sign 1 151s
+A7 A5 A5 | roots 116 | classes 648 {1: 1, 2: 7, 3: 80, 6: 560} | o6 lm 24 up to sign 12 157s
+A7 A5 A3 A2 A1 A1 | roots 108 | classes 72 {1: 1, 2: 7, 3: 8, 6: 56} | o6 lm 24 up to sign 12 162s
+A6 A5 A5 A1 A1 A1 | roots 108 | classes 72 {1: 1, 2: 7, 3: 8, 6: 56} | o6 lm 24 up to sign 12 167s
+A7 A6 A4 A1 A1 A1 | roots 124 | classes 12 {1: 1, 2: 3, 3: 2, 6: 6} | o6 lm 0 up to sign 0 171s
+A6 A5 A5 A1 A1 A1 | roots 108 | classes 72 {1: 1, 2: 7, 3: 8, 6: 56} | o6 lm 24 up to sign 12 176s
+A6 A6 A5 A1 | roots 116 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 2 up to sign 1 181s
+A6 A6 A4 A1 A1 | roots 108 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 8 up to sign 4 186s
+A7 A5 A5 | roots 116 | classes 648 {1: 1, 2: 7, 3: 80, 6: 560} | o6 lm 24 up to sign 12 192s
+A6 A6 A4 A1 A1 | roots 108 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 8 up to sign 4 197s
+A6 A6 A3 A3 | roots 108 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 24 up to sign 12 201s
+A7 A5 A3 A2 A1 A1 | roots 108 | classes 72 {1: 1, 2: 7, 3: 8, 6: 56} | o6 lm 24 up to sign 12 206s
+A7 A7 A2 A1 A1 A1 | roots 124 | classes 72 {1: 1, 2: 7, 3: 8, 6: 56} | o6 lm 6 up to sign 3 211s
+A7 A6 A3 A2 | roots 116 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 6 up to sign 3 216s
+A7 A4 A4 A2 A2 | roots 108 | classes 18 {1: 1, 2: 1, 3: 8, 6: 8} | o6 lm 8 up to sign 4 220s
+A6 A6 A4 A1 A1 | roots 108 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 8 up to sign 4 225s
+A6 A6 A4 A3 | roots 116 | classes 18 {1: 1, 2: 1, 3: 8, 6: 8} | o6 lm 0 up to sign 0 230s
+A7 A4 A4 A2 A2 | roots 108 | classes 18 {1: 1, 2: 1, 3: 8, 6: 8} | o6 lm 8 up to sign 4 234s
+A7 A6 A3 A2 | roots 116 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 6 up to sign 3 239s
+A6 A6 A3 A3 | roots 108 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 24 up to sign 12 244s
+A7 A7 A2 A1 A1 A1 | roots 124 | classes 72 {1: 1, 2: 7, 3: 8, 6: 56} | o6 lm 6 up to sign 3 249s
+A7 A5 A3 A2 A1 A1 | roots 108 | classes 72 {1: 1, 2: 7, 3: 8, 6: 56} | o6 lm 24 up to sign 12 253s
+A7 A5 A3 A2 A1 A1 | roots 108 | classes 72 {1: 1, 2: 7, 3: 8, 6: 56} | o6 lm 24 up to sign 12 258s
+A6 A6 A3 A3 | roots 108 | classes 108 {1: 1, 2: 3, 3: 26, 6: 78} | o6 lm 24 up to sign 12 263s
+A6 A6 A4 A3 | roots 116 | classes 18 {1: 1, 2: 1, 3: 8, 6: 8} | o6 lm 0 up to sign 0 268s
+done 268s

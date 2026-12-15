@@ -20,6 +20,16 @@ su línea, el álgebra de la hoja de mundo intrínsecamente en 4D (tarea #130), 
   (1/2, 1/3, 1/6)**, el giro de orden 6 del origen del proyecto, coherente con D = 2 + 24/σ(6) = 4. Esa condición es una hipótesis,
   no un resultado. Un subagente intenta ahora deducirla.
 
+- **R082 (#198), comprobado por código.** La condición «un plano por orden» no sale de la anomalía, pero sí de tres ingredientes que ya
+  estaban en la línea de Astra juntos: el trío de R039, etiquetas distintas y la simetría E6. Solo sobrevive Z6-II (órdenes 2, 3 y 6).
+  Por separado, cada uno deja contraejemplos (Z8-II, Z12-II...). Como E6 tiene rango 6, esto aún no deduce D = 4.
+- **R083 (#199), comprobado por código.** Completando el lado izquierdo con el modelo heterótico de Opus sobre N(E6⁴), todo es
+  consistente (invariancia modular, carga central 24/12, anomalías canceladas). Pero en esa completación solo la parte no torcida de
+  los índices de R067/R080 es física: el factor 3 y las cancelaciones de R080 venían de sectores que aquí no son estados sin masa. Así
+  que esos ±1, ±2, ±3 no se deben leer como materia.
+- **R084 (#200), un recuento.** Con teorías internas resolubles (modelos de Gepner), la anomalía y el intercepto ni siquiera excluyen
+  D = 8 (3683/168/17/3 combinaciones para D = 2/4/6/8).
+
 ## 15 de diciembre de 2026 (séptima sesión) · Los vacíos del Modelo Estándar, casi estables
 
 **Qué se buscaba.** Los vacíos de R071 tienen exactamente el grupo del Modelo Estándar, pero sobrevivían términos peligrosos de grado

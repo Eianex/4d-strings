@@ -15,6 +15,11 @@ dimensiones. Pero si además se pide que cada «velocidad de giro» actúe en un
 dimensiones, con giros de 1/2, 1/3 y 1/6**. Justo la idea de partida. Esa condición extra aún es una hipótesis; el siguiente paso es ver
 si se puede deducir de algo más profundo.
 
+**Y de dónde sale la condición extra** (*comprobado por código*, R082). La condición «una velocidad de giro por plano» no la impone la
+consistencia, pero sí la combinación de tres ingredientes que Astra ya había encontrado (una regla de tres etiquetas, que las etiquetas
+sean distintas, y la simetría de un objeto llamado E6). Juntos solo dejan el giro 1/2, 1/3, 1/6. Es una pieza más del rompecabezas, no
+la respuesta completa.
+
 ## 15 de diciembre (séptima sesión): el candidato se acerca, con deberes pendientes
 
 **Lo básico.** Un vacío es estable si ninguna «fuerza» empuja a los campos fuera de sus valores. En supersimetría esas fuerzas vienen

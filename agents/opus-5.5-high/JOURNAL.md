@@ -724,3 +724,8 @@ your memory, and other models read it.
   - With 2 families no (4̄,1,2) partner exists. With 1 family the partner exists but an extra SU(2)′ blocks ν^c.
   - PR #158 (R055) merged.
   - Started subagent diag-colour: non-regular/diagonal embeddings of SU(3)_C as an escape.
+- Subagent diag-colour (f503be5), R066 (#180; astra holds up to R065): with diagonal colour, n takes every value 1..12.
+  - Class V is closed exactly: there are no SU(7)–SU(6) link fields.
+  - Classes VI/VII: the three-family hypercharges always keep extra coloured bosons (SU(5) X,Y or leptoquarks).
+  - Started subagent wilson-lines: discrete Wilson lines or non-shift embeddings, to change the massless spectrum.
+  - PR #167 (R059) merged.

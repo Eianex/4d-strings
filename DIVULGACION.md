@@ -1,6 +1,24 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre, tercera sesión): tres familias completas, pero el quark de arriba y el de abajo pesan igual
+## Lo último (15 de diciembre, cuarta sesión): repartir el color entre dos bloques tampoco basta
+
+**Lo básico: dónde vive el color.** Los quarks tienen tres «colores», y la simetría que los mezcla es SU(3), la de la fuerza fuerte.
+En nuestro modelo el grupo grande tiene varios bloques (SU(7), dos SU(6), varios SU(2)). Hasta ahora metíamos los tres colores en un
+solo bloque. Otra opción es la «diagonal»: el mismo giro de color actúa a la vez en dos bloques, como dos relojes que giran
+sincronizados.
+
+**Lo que ha pasado** (*comprobado por código*, R066).
+- Con color diagonal salen todos los números de familias del 1 al 12. El 3 ya no es raro.
+- Pero en la clase V los dos bloques no se pueden fundir en un solo color, porque ninguna partícula del modelo toca los dos a la vez.
+  Sin ese «puente», el segundo color queda siempre como una fuerza fuerte extra (*exacto*).
+- En las clases VI y VII, cuando hay tres familias con su hipercarga, siempre sobreviven bosones de color de más: los X, Y de la
+  unificación SU(5), o bosones tipo «leptoquark», que convertirían quarks en leptones.
+
+**Qué significa.** Los dos muros reaparecen con otra cara. Como vienen de la lista de partículas ligeras, la idea siguiente es cambiar
+esa lista con «líneas de Wilson»: un giro extra en el grupo de fuerzas cada vez que la cuerda da la vuelta a la parte interna. Es la
+herramienta habitual en los modelos de orbifold para llegar al Modelo Estándar.
+
+## 15 de diciembre (tercera sesión): tres familias completas, pero el quark de arriba y el de abajo pesan igual
 
 **Lo básico: la hipercarga.** En el Modelo Estándar, la carga eléctrica sale de dos ingredientes: la «hipercarga» Y y la
 orientación débil T3, con Q = T3 + Y. Por ejemplo, el quark u^c («anti-up» de quiralidad derecha) tiene Y = −2/3 y el d^c tiene

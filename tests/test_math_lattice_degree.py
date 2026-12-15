@@ -9,6 +9,7 @@ import importlib.util
 import itertools
 import math
 import sys
+from fractions import Fraction
 from pathlib import Path
 
 import numpy as np
@@ -115,3 +116,67 @@ def test_rigid_e6_model_gluing_and_twisted_sectors():
         dk = abs(int(gk.det()))
         got.append((dk, LD.lefschetz(th, k), LD.nsv_degeneracy(LD.lefschetz(th, k), dk)))
     assert got == [(12, 12, 1), (9, 9, 1), (4, 16, 4)]
+
+
+# ------------------------------------------------------------------ part 4: other twists, HN
+
+
+def test_coxeter_elements_have_the_coxeter_number_as_order():
+    for (kind, n), h in {("A", 2): 3, ("A", 3): 4, ("A", 6): 7, ("D", 4): 6, ("E", 6): 12,
+                         ("B", 2): 4, ("B", 4): 8, ("G", 2): 6, ("F", 4): 12}.items():
+        assert LD.twist_order(LD.coxeter(LD.cartan_gram(kind, n))) == h
+    assert LD.twist_order(LD._a2_rot6()) == 6
+
+
+def test_repo_z6ii_twisted_sectors_from_the_right_lattice_alone():
+    """Part 3 §4.3 numbers, now computed from (N, θ) only: det', disc, ratio = NSV^2."""
+    g, th = LD.standard_twists()["Z6-II (A2 x D4, repo)"]
+    got = [(d["lefschetz"], d["disc"], d["ratio"]) for d in
+           (LD.twisted_sector_data(g, th, k) for k in (1, 2, 3))]
+    assert got == [(12, 12, 1), (9, 9, 1), (16, 4, 4)]
+
+
+def test_twisted_sector_slack_is_a_square_for_even_lattices_with_trivial_discriminant_action():
+    """Part 4 §3: for every standard twist and sector k, if N is even and θ^k acts trivially on
+    N_k*/N_k, then [N_k : (1 - θ^k) N_k*] = det'/disc is a perfect square (NSV^2) and the Smith
+    invariants of 1 - θ^k are squarefree (star tight). Odd lattices (B_n = Z^n) can fail."""
+    rows = LD.twisted_sector_table()
+    even_triv = [d for d in rows if d["trivial_on_disc"]
+                 and all(LD.standard_twists()[d["twist"]][0][i, i] % 2 == 0 for i in range(6))]
+    assert len(even_triv) == 19
+    assert all(d["square"] and d["star_slack"] == 1 for d in even_triv)
+    degs = {(d["twist"], d["k"]): d["ratio"] for d in even_triv if d["ratio"] != 1}
+    assert degs == {("Z6-II (A2 x D4, repo)", 3): 4, ("Z12-I (E6)", 4): 9, ("Z12-I (E6)", 6): 4,
+                    ("Z12-II (F4(2) x A1^2)", 6): 4}
+    z8 = {d["k"]: d["ratio"] for d in rows if d["twist"] == "Z8-II (B4 x A1^2)"}
+    assert z8[1] == 2 and not next(d for d in rows if d["twist"] == "Z8-II (B4 x A1^2)")["square"]
+
+
+def test_outer_twists_do_not_act_trivially_on_the_discriminant():
+    """The G2 rotation of A2 acts by -1 on A2*/A2 = Z/3: (1 - θ) N* is not inside N."""
+    rows = {(d["twist"], d["k"]): d for d in LD.twisted_sector_table()}
+    assert not rows[("Z6-I (G2^2 x A2)", 1)]["trivial_on_disc"]
+    assert rows[("Z6-I (G2^2 x A2)", 2)]["trivial_on_disc"]
+
+
+def test_hn_polygon_of_an_orthogonal_sum_and_its_certificate():
+    """E8 + D4 + A2: HN filtration E8 ⊂ E8 + D4 ⊂ all, certified by the even-lattice bound."""
+    from strings4d.rigid_wilson_lines import cartan
+
+    g = sp.diag(cartan("E", 8), cartan("D", 4), cartan("A", 2))
+    comps = [sp.eye(14)[0:8, :], sp.eye(14)[8:12, :], sp.eye(14)[12:14, :]]
+    h = LD.hn_polygon(g, comps)
+    assert [r for r, _ in h["hull"]] == [0, 8, 12, 14]
+    assert h["dets"][8] == 1 and h["dets"][12] == 4 and h["dets"][14] == 12
+    assert LD.dual_min_norm(cartan("A", 2)) == Fraction(2, 3)
+
+
+def test_rigid_hn_polygon_e8_e8_d4_a2_is_certified():
+    """E8 E8 D4 A2 (I = its root lattice): HN filtration E8^2 ⊂ E8^2 + D4 ⊂ I, exact at every rank
+    (even-lattice bound, and corank 1 from lambda_1(I*)^2 = 2/3)."""
+    from test_rigid_wilson_lines import _E8_PLANES
+
+    h = LD.rigid_hn("E8^3", *_E8_PLANES["E8 E8 D4 A2"])
+    assert [r for r, _ in h["hull"]] == [0, 16, 20, 22]
+    assert h["dual_min"] == Fraction(2, 3)
+    assert h["uncertified"] == [21] and h["corank1_ok"]

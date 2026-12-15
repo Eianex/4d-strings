@@ -323,6 +323,12 @@ and (c) running auxiliary-polynomial arguments in Witt coordinates inside that o
    lattices `pl ℓ` and the reductions `res P` are produced prime by prime (`Z.w391324 ℓ.2`, `w826864 P`). The
    ground model's existence `w016441 := Nonempty v827334` is proved as `G.w148654` (P/M14770). In the abc cone the
    construction is used by `w439130.w873140.w292493` (P/M35315): `obtain ⟨A⟩ := w811547 …; obtain ⟨d⟩ := w378748 A`.
+   How the Gaussian law arises (`heuristic`): the ultralimit runs over `W i : w816265`, finite sets of weights
+   with Σ w_c² = 1 (P/M73749), and `W.v644959` combines independent copies of a configuration rescaled by w_c.
+   Normalised sums of independent copies with unit ℓ²-weights converging along an ultrafilter are the setting of the
+   **central limit theorem** — which would explain why pairs of filtrations in the limit model are jointly Gaussian
+   (`normal`). The functionals carried along (`J`, `Δ ℓ : w473935`, real functions of combinatorial data
+   `w911996 ρ κ`) look like a global entropy and its ℓ-adic parts. `idea to check`.
    The construction is in the cones of 4 of the 5 project-11 statements (all but `EffectiveSubspace`). Next: read
    `v359527` and the ultralimit `w722610` in full — that is very likely the "everything was ready" moment.
 3. **The degree `d` — partly answered.** Every absolute model has a degree: `w378748 (A : v746865) :

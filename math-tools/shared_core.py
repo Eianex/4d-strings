@@ -25,6 +25,15 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import lean_decls  # noqa: E402
 
+KEY = [
+    "w357961.v747052", "w357961.w924590", "w357961.w322504", "w357961.w560912",
+    "w357961.w919496", "w357961.w694147", "w357961.w903466", "w357961.v767560",
+    "w357961.w058570", "w357961.v746865", "w357961.v622112", "w357961.w877358",
+    "w357961.w585380", "w357961.w904492.w143928", "w357961.w080701.w926984",
+    "w357961.w904492.w775528", "w357961.w811547", "w357961.v827334", "w357961.w378748",
+    "w357961.w560388.w846893.w317477", "w439130.v285448",
+]
+
 
 def analyse(root: Path, projects: list[str] | None = None) -> dict:
     base = root / "Arithmetic"
@@ -65,11 +74,14 @@ def analyse(root: Path, projects: list[str] | None = None) -> dict:
              "header": headers[n]}
             for n in ranked
         ],
+        "key_membership": {
+            n: sorted(k for k, c in per_stmt.items() if n in c) for n in KEY
+        },
         "near_common": [
-            {"name": n, "in": k, "kind": kinds[n]}
+            {"name": n, "in": k, "kind": kinds[n], "fan_in": fan_in[n]}
             for n, k in counts.most_common()
-            if total * 0.9 <= k < total and kinds[n] in ("structure", "class")
-        ],
+            if total * 0.8 <= k < total and kinds[n] in ("structure", "class", "def", "abbrev")
+        ][:400],
     }
 
 
@@ -87,6 +99,8 @@ def main(argv=None) -> int:
     print(res["n_statements"], "statements;", len(res["common"]), "declarations common to all")
     for r in res["common_ranked"][:60]:
         print(f"{r['fan_in']:7d} {r['kind']:10s} {r['name']}")
+    for n, stmts in res["key_membership"].items():
+        print(f"{len(stmts):3d}/{res['n_statements']} {n}")
     return 0
 
 

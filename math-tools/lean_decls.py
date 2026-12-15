@@ -411,6 +411,16 @@ def build_project(src: str | Path, files: dict[str, str] | None = None) -> Proje
             r = resolve(tok, nsl, opens)
             if r and r != full:
                 d.refs.add(r)
+            parts = tok.lstrip("@.").split(".")
+            for k in range(len(parts) - 1, 0, -1):
+                # ``h.f`` where ``h`` is a declaration and ``f`` a field of its type
+                head = ".".join(parts[:k])
+                if head in LEAN_KEYWORDS or head == "_root_":
+                    break
+                rh = resolve(head, nsl, opens) if k > 1 or head[0].isalpha() else None
+                if rh and rh != full and rh != r:
+                    d.refs.add(rh)
+                    break
         if kind == "instance":
             heads = [r for r in d.refs if proj.decls[r].kind == "class"]
             for h in heads:
@@ -428,7 +438,7 @@ def load_project(src: str | Path, cache_dir: str | Path | None = None) -> Projec
         cache_dir = here / "local" / "math-tools-cache"
     cache_dir = Path(cache_dir)
     nfiles = sum(1 for _ in src.rglob("*.lean"))
-    key = hashlib.sha1(f"{src}:{nfiles}:v3".encode()).hexdigest()[:16]
+    key = hashlib.sha1(f"{src}:{nfiles}:v4".encode()).hexdigest()[:16]
     cp = cache_dir / f"{src.parent.name}-{key}.pkl"
     if cp.exists():
         try:

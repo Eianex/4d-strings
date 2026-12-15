@@ -100,3 +100,15 @@ def test_cones_and_common_core():
     assert path[0] == "s1.main" and path[-1] == "w1.v10"
     common, cones = lean_decls.common_cone(p)
     assert common == cones["Statements.FooProved"]
+
+
+def test_head_of_field_projection_is_resolved():
+    files = {
+        "P.A": (
+            "namespace n\nstructure S where\n  degree : True\n"
+            "theorem h : S := ⟨trivial⟩\nend n\n"
+        ),
+        "Statements.XProved": "import P.A\ntheorem x.main : True := n.h.degree\n",
+    }
+    p = lean_decls.build_project("synthetic", files=files)
+    assert "n.h" in p.decls["x.main"].refs

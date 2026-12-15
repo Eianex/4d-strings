@@ -9,6 +9,15 @@ representaciones son exactos; las trazas con giro se calculan en coma flotante y
 se redondean a semienteros (tolerancia 1e-6). La tabla completa está en el
 [apéndice](three-family-spectrum-table.md).
 
+> **Corrección y novedad (R114 y R115, 15 de diciembre, más tarde).** La búsqueda de
+> esta nota emparejaba un (3,2) con un (3̄,2) imponiendo Y_i = Y_j. Un par vectorial
+> es (R, Y) + (R̄, −Y), así que la ecuación correcta es **Y_i + Y_j = 0** (igual para
+> (3̄,1) con (3,1)). Corregido en `three_family_point.py`. Repetidas las búsquedas con
+> la corrección: **sigue sin haber hipercarga con los ocultos sin romper** (las dos
+> lecturas), ni con SU(5) roto y SU(2)_s débil, y el criterio débil sigue sin solución
+> (4586 estratos). Pero **rompiendo SU(4) con SU(2)_t débil sí hay hipercarga**: ver
+> [R115](hidden-neutral-scan.md).
+
 ## La pregunta
 
 [R099](three-family-scan.md) encontró un punto con **3 dobletes netos de quarks

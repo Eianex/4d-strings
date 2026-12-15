@@ -70,13 +70,40 @@ such a pairing has square order. Part 6 proves both steps in Lean (`lean/FourDSt
 no positivity assumed, so it covers the indefinite Narain lattices of the 4D models too. Consequence: the
 "integral degeneracy" check that several model notes list can never fail. It also says that in the rigid Z6-II
 models no twisted sector can have 3 ground states (they have 1, 1 and 2), so three families there must come from the
-gauge group, as the model notes found. In the Leech model with 3 families, the three copies carry a group of order 27
-(Δ(27)), a candidate flavour symmetry (an idea to check). Alpöge's `star` is now also in Lean for rectangular
-matrices with general column masses (`RectangularStar.lean`).
+gauge group, as the model notes found. In the Leech model with 3 families, the three copies carry a group of order 27.
+Alpöge's `star` is now also in Lean for rectangular matrices with general column masses
+(`RectangularStar.lean`).
+
+**A flavour symmetry for the three families (part 7).**
+- **The symmetry.** In the Leech model with three families, sliding the internal torus by suitable
+  constant vectors survives the orbifold. On the three families these slides act as two 3×3
+  matrices:
+  - a cyclic **shift** e₁ → e₂ → e₃ → e₁;
+  - a **phase** diag(1, ω, ω²), with ω = e^{2πi/3}.
+
+  The two commute only up to ω, and together they make a group of order 27 called **Δ(27)**,
+  well known to people who build models of quark and lepton masses.
+- **The checks.** It commutes with the twist, the gauge group and supersymmetry. Its "up to ω"
+  part is just the sector number mod 3. Every other slide acts like an ordinary gauge
+  transformation. (Lattice checks: exact computer arithmetic. That it is a symmetry of the full
+  theory: a physical argument.)
+- **The consequence.** While Δ(27) is unbroken, the Yukawa couplings that give masses allow only
+  a few family patterns: 3 of 27, or 1 of 9. In the second case the three families come out with
+  **equal masses**. Different masses need something that breaks Δ(27).
+- **The doubled sector.** In the sector where the twist acts by a half-turn, each charged state
+  comes in two copies. The computation confirms that the twist gives the two copies different
+  phases, 1, ω or ω², never the same one. So after projection at most one copy survives.
+
+**Stability of the gauge lattices (parts 4–7).** We ask whether some sublattice of the gauge lattice
+is "denser" than the whole, which would split off a sector. Part 7 rules out the last small case,
+determinant 4, at every open rank, by gluing the sublattice into one of the 24 Niemeier lattices.
+Twelve more ranks are now settled, and no new splitting appeared. What is left are a few ranks
+where determinants 5–9 must still be ruled out.
 
 **Open:**
-- `star` for rectangular matrices of lower rank;
-- the det-4 cases of the HN ranks (rank 18 of E8 E6 E6 needs only det 4 now);
+- `star` for rectangular matrices of lower rank (Lean);
+- the det 5–9 cases at the last HN ranks;
+- the actual Yukawa numbers in the Δ(27) model, and whether the group extends to Δ(54);
 - check with an expert whether the rank lemma and the matrix form of the square theorem are known.
 
 ## The submodules

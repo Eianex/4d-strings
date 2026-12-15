@@ -1,381 +1,81 @@
-# Divulgación: Opus
+# Divulgación: todas las ramas
 
-## Lo último (15 de diciembre, sexta sesión): por primera vez, exactamente el grupo del Modelo Estándar con tres familias
+## Lo último (15 de diciembre): por primera vez, exactamente el grupo del Modelo Estándar con tres familias
 
 **Lo básico: qué buscábamos desde el principio.** El Modelo Estándar tiene tres fuerzas, descritas por tres grupos de simetría:
 SU(3) (la fuerte, con 8 gluones), SU(2) (la débil, con W⁺, W⁻ y Z) y U(1)_Y (la hipercarga, de la que sale el fotón). Además tiene
-tres familias de materia. Nuestro modelo de cuerdas empieza con un grupo mucho más grande. Para llegar al Modelo Estándar hay que
-elegir un «vacío»: dar valores fijos a algunos campos (vevs) de forma que se rompa todo lo que sobra y quede exactamente
-SU(3) × SU(2) × U(1). El vacío tiene que estar en equilibrio: las ecuaciones «D» (balance de cargas) y «F» (que ningún término de la
-energía empuje los campos) se tienen que cumplir.
+tres familias de materia (la del electrón, la del muón y la del tau, cada una con sus quarks). Nuestros modelos de cuerdas empiezan con
+un grupo mucho más grande. Para llegar al Modelo Estándar hay que elegir un «vacío»: dar valores fijos (vevs) a algunos campos de forma
+que se rompa todo lo que sobra y quede exactamente SU(3) × SU(2) × U(1). Ese vacío tiene que estar en equilibrio: las ecuaciones «D»
+(que las cargas de los campos con valor se compensen) y las «F» (que ningún término de la energía empuje los campos) se deben cumplir.
 
-**Lo que ha pasado** (*comprobado por código, aritmética exacta*, R071). En tres de los modelos nuevos con líneas de Wilson hay vacíos
-que cumplen las ecuaciones D exactamente y dejan **justo el grupo del Modelo Estándar** (en dos de ellos, más un grupo «oculto» que no
-toca nuestra materia), con **exactamente tres familias**.
-- En el modelo 12 el ángulo de mezcla débil sale sin²θ_W = 3/8 = 0,375 a la escala de la cuerda, el mismo valor que en la gran
-  unificación clásica. Con la evolución habitual hacia energías bajas ese valor tiende a acercarse al 0,231 medido, aunque aquí aún no
-  está calculado.
+**Opus: lo que ha pasado** (*comprobado por código, aritmética exacta*, R071). Usamos modelos «rígidos»: las seis dimensiones extra
+no tienen tamaños libres que puedan crecer. En tres modelos nuevos hay vacíos que cumplen las ecuaciones D exactamente y dejan **justo
+el grupo del Modelo Estándar** (en dos de ellos, más un grupo «oculto» que no toca nuestra materia), con **exactamente tres familias**.
+- En el modelo 12 el ángulo de mezcla débil sale sin²θ_W = 3/8 = 0,375 a la escala de la cuerda. Sale de k_Y, la «longitud» de la
+  hipercarga comparada con la de la fuerza débil: k_Y = 5/3 y sin²θ_W = 1/(1 + k_Y) = 1/(1 + 5/3) = 3/8. Es el valor de la gran
+  unificación clásica; al bajar a nuestras energías suele acercarse al 0,231 medido, aunque aquí eso aún no está calculado.
 - En el modelo 13 queda el Modelo Estándar sin nada más, y todas las partículas de más tienen carga eléctrica entera.
 
-**Con cautela.** Las ecuaciones F solo están comprobadas hasta cierto orden: aparecen términos de grado 7, 4 y 5 que podrían romper el
-equilibrio si sus coeficientes no son cero. Tampoco sabemos aún si las partículas de más se vuelven pesadas, dónde está el bosón de
-Higgs, ni si las masas de los quarks salen bien. Es un primer candidato, no nuestro mundo todavía.
-
-## 15 de diciembre (quinta sesión): cambiar la red interna da tres familias de una forma nueva
-
-**Lo básico: líneas de Wilson.** Imagina que la cuerda da una vuelta completa por la parte interna del espacio. En muchos modelos, al
-volver al punto de partida, las partículas salen «giradas» dentro del grupo de fuerzas, como una flecha que vuelve rotada tras
-recorrer una cinta de Möbius. Ese giro es una «línea de Wilson». Cambia qué partículas quedan sin masa, y es la herramienta habitual
-para pasar de una gran unificación al Modelo Estándar.
-
-**Lo que ha pasado** (*comprobado por código*, R069).
-- En nuestro modelo «congelado» no hay dimensiones extra geométricas, sino una red de números (una red cristalina en 22 + 6
-  direcciones). Las líneas de Wilson resultan estar ya escondidas en cómo se pegan las piezas de esa red.
-- Para tener líneas de Wilson nuevas hay que usar una red nueva. Las candidatas salen de las 24 redes de Niemeier, unas redes muy
-  especiales de 24 dimensiones que los matemáticos clasificaron en 1973.
-- Probando varias aparecen 96 modelos quirales nuevos (distinguen izquierda y derecha). En 13 de ellos salen **tres familias** de la
-  forma más sencilla, con el color en un solo bloque. En la red original eso era imposible.
-- También aparece un modelo con exactamente cuatro familias de la unificación E6, pero ahí el grupo grande E6 no se puede romper.
-
-**Mientras tanto, en la red original** (*comprobado por código*, R070). El modelo tiene simetrías «espejo»: intercambiar dos bloques
-iguales del grupo deja todo igual. Eso reduce los casos a la mitad. Con una prueba nueva y exacta («si un bosón de más no toca ningún
-campo que pueda tomar valor, sobrevive») se cierran 14 casos más. Queda abierto un solo par, A5/A6.
-
-**Qué viene.** Ver si alguno de esos 13 modelos admite la hipercarga del Modelo Estándar y esquiva los dos muros.
-
-## 15 de diciembre (cuarta sesión): repartir el color entre dos bloques tampoco basta
-
-**Lo básico: dónde vive el color.** Los quarks tienen tres «colores», y la simetría que los mezcla es SU(3), la de la fuerza fuerte.
-En nuestro modelo el grupo grande tiene varios bloques (SU(7), dos SU(6), varios SU(2)). Hasta ahora metíamos los tres colores en un
-solo bloque. Otra opción es la «diagonal»: el mismo giro de color actúa a la vez en dos bloques, como dos relojes que giran
-sincronizados.
-
-**Lo que ha pasado** (*comprobado por código*, R066).
-- Con color diagonal salen todos los números de familias del 1 al 12. El 3 ya no es raro.
-- Pero en la clase V los dos bloques no se pueden fundir en un solo color, porque ninguna partícula del modelo toca los dos a la vez.
-  Sin ese «puente», el segundo color queda siempre como una fuerza fuerte extra (*exacto*).
-- En las clases VI y VII, cuando hay tres familias con su hipercarga, siempre sobreviven bosones de color de más: los X, Y de la
-  unificación SU(5), o bosones tipo «leptoquark», que convertirían quarks en leptones.
-
-**Los últimos candidatos de la clase VI** (*comprobado por código*, R068). Quedaban unos casos en los que el vacío solo se equilibra
-repartiendo los valores entre varias componentes a la vez. Uno (B6) queda descartado. Otro (A5) sí da tres familias con hipercarga,
-pero la fuerza débil sale «triplicada»: es la mezcla de tres bloques SU(2) que nunca se llegan a fundir, porque los campos que los
-pegarían tienen carga eléctrica y no pueden tomar valor en el vacío. Sobran bosones W.
-
-**Qué significa.** Los dos muros reaparecen con otra cara. Como vienen de la lista de partículas ligeras, la idea siguiente es cambiar
-esa lista con «líneas de Wilson»: un giro extra en el grupo de fuerzas cada vez que la cuerda da la vuelta a la parte interna. Es la
-herramienta habitual en los modelos de orbifold para llegar al Modelo Estándar.
-
-## 15 de diciembre (tercera sesión): tres familias completas, pero el quark de arriba y el de abajo pesan igual
-
-**Lo básico: la hipercarga.** En el Modelo Estándar, la carga eléctrica sale de dos ingredientes: la «hipercarga» Y y la
-orientación débil T3, con Q = T3 + Y. Por ejemplo, el quark u^c («anti-up» de quiralidad derecha) tiene Y = −2/3 y el d^c tiene
-Y = +1/3. Sin una hipercarga que los distinga, el quark de arriba y el de abajo serían indistinguibles por su carga eléctrica, y eso
-contradice lo medido.
-
-**Lo que ha pasado** (*comprobado por código*, R055).
-- En la clase VI, con los colores de los quarks dentro del bloque SU(7), hay 24 maneras distintas de colocar tres familias que
-  superan la prueba del equilibrio.
-- En el mejor vacío construido salen exactamente **tres familias completas, con neutrino derecho incluido**:
-  3 × (Q, u^c, d^c, L, e^c, ν^c). Además, la lista recuerda a la gran unificación SO(10), donde cada familia tiene 16 piezas.
-- Pero solo una carga las distingue, parecida a «número bariónico menos leptónico» (B − L), y con ella u^c y d^c pesan igual. No
-  hay hipercarga, así que no hay electromagnetismo como el nuestro. La pieza que haría falta (un «T3 derecho») se pierde siempre por
-  el camino.
-- Quedan 8 maneras sin probar, que requieren repartir los valores del vacío entre varias componentes a la vez. Es lo siguiente.
-
-**El compañero que no existe** (*comprobado por código*, R059). En la sesión anterior vimos un muro: para romper el último trozo de
-simetría hacía falta dar valor a un campo parecido al neutrino derecho, ν^c, y la ecuación de equilibrio lo impedía. Ahora sabemos
-exactamente por qué. Hay una carga, «bariónico menos leptónico» (B − L), que en el equilibrio tiene que sumar cero. Todos los campos
-que podrían ayudar tienen B − L del mismo signo, como una balanza donde todas las pesas van al mismo platillo: la única solución es
-que ninguna pesa esté puesta. Para compensar a ν^c haría falta su «anti-compañero» ν^c-barra, y en la lista completa de partículas
-ligeras del modelo ese compañero no aparece. Es una prueba exacta, válida para cualquier forma de construir el vacío, dentro de la
-manera habitual de colocar el Modelo Estándar en el grupo grande.
-
-## 15 de diciembre (segunda sesión): sale un vacío con tres familias, pero sobra simetría
-
-**Lo básico.** En el Modelo Estándar la materia se repite en tres copias casi idénticas, las «familias» (electrón, muón, tau, con sus
-quarks). Ya vimos que en nuestro modelo el número de familias se lee en la lista de partículas antes de elegir el vacío, como quien
-cuenta cuántas veces aparece un mismo patrón. En la clase V el patrón sale 2 veces. Para el 3 hay que mirar las clases VI y VII, y
-colocar la fuerza débil de una forma más sutil: como una «diagonal» que mezcla dos piezas del grupo grande.
-
-**Una puerta cerrada, con prueba** (*comprobado por código, exacto*). Una idea era contar 3 = 1 + 2 (una familia de un sector y dos
-de otro), con los tres colores de los quarks dentro del bloque SU(7). Es imposible. El vacío tiene que cumplir una ecuación de
-equilibrio: una suma de cargas con pesos positivos debe dar −L, donde L es la suma de todas las cargas (el «término FI»). Hay un
-vector y que da un número ≥ 0 con cada carga permitida y da exactamente 1 con L. Si el equilibrio existiera, algo ≥ 0 valdría −1.
-Esa contradicción es un «certificado de Farkas», y cierra la puerta para siempre.
-
-**Una puerta abierta a medias** (*comprobado por código, exacto*). Con el color en otro bloque, SU(6), y la fuerza débil escondida en
-SU(7) partiendo 7 = 2 × 3 + 1, sí hay un vacío equilibrado. Sus partículas quirales son exactamente **tres familias del Modelo
-Estándar**: tres copias de (Q, u^c, d^c, L, e^c). El ángulo de mezcla débil sale sin²θ_W = 9/20 = 0,45 a la escala de la cuerda.
-En la unificación habitual es 3/8 = 0,375, y medido a baja energía vale unos 0,23.
-
-**Por qué no es todavía nuestro mundo.**
-- Queda demasiada simetría: un grupo con 97 bosones de fuerza, frente a los 12 del Modelo Estándar (8 gluones + W⁺, W⁻, Z + fotón).
-  Algunos de esos bosones de más tocarían a los quarks.
-- El vacío no es estable del todo: hay dos términos de tres campos permitidos por todas las reglas, que empujarían los campos fuera
-  del equilibrio.
-- En 807 vacíos de prueba, los que permiten definir la hipercarga siempre tienen esos términos peligrosos, y los que no los tienen
-  no permiten la hipercarga (*comprobado en la muestra; para el caso general es una conjetura*).
-
-**Dos muros que se repiten** (*comprobado por código*, R053). Para llegar al Modelo Estándar hay que «romper» el grupo grande hasta
-SU(3) × SU(2) × U(1), dando valores (vevs) a algunos campos. En todos los vacíos nuevos el camino se para en uno de dos muros:
-- o sobrevive un grupo SU(5) entero, porque no hay ningún campo ligero adecuado para romperlo;
-- o hace falta dar valor a un campo parecido a un neutrino derecho, ν^c, pero la ecuación de equilibrio de cargas lo prohíbe. Es como
-  una balanza con un platillo solo: para equilibrar a ν^c haría falta su «antipartícula» ligera, ν^c-barra, que aquí no aparece.
-Lo siguiente es buscar ese compañero que falta.
-
-**Qué viene.** Por primera vez el número 3 sale en un vacío concreto. Ahora se estudia la clase VI, donde hay 48 maneras de colocar
-tres familias con el color en SU(7) que superan la prueba del equilibrio.
-
-## 15 de diciembre (primera sesión): una regla de Astra abre la clase VI, y vuelven a salir dos familias
-
-**Lo básico: reglas de selección.** Un término del superpotencial, por ejemplo ψ · φ₁ · φ₂, solo puede aparecer si respeta todas las
-simetrías. Hasta ahora usábamos tres pruebas:
-- las cargas suman cero;
-- los «giros» suman un múltiplo de 6 (por ejemplo 1 + 3 + 2 = 6);
-- en los términos de tres campos, una cantidad llamada momento H suma (1, 1, 1).
-
-Astra encontró una cuarta prueba, más fina: el momento tiene que conservarse por separado en cada uno de los tres «bloques» del sector
-interno (D₄, A₂ y D₄, tres piezas de la red de cargas). Si un término no pasa la prueba, su coeficiente es cero con seguridad. Si la
-pasa, puede ser distinto de cero.
-
-**Lo que ha pasado** (*comprobado por código*, R042).
-- En la clase VI todos los vacíos tenían algún término peligroso. Con la regla de Astra, cinco se quedan sin ninguno, a cualquier
-  orden.
-- En cuatro de ellos, las partículas quirales son exactamente **dos familias del Modelo Estándar** cuando la hipercarga se toma como
-  en la unificación de Georgi y Glashow, dentro de un SU(6).
-- Al vacío de Pati–Salam no le ayuda: su término cúbico dudoso pasa también la regla nueva.
-
-**El mismo muro, otra vez** (*comprobado por código*, R044). En la clase VI las dos familias viven en un SU(6). Para llegar al Modelo
-Estándar hay que bajar de SU(6) a SU(5) y de SU(5) a SU(3) × SU(2) × U(1). El primer paso sale. El segundo choca con el mismo muro que
-en la clase V: ninguna partícula ligera puede tomar valor sin estropear la hipercarga. Que el muro se repita en otra clase sugiere que no
-es casualidad, sino algo de estos modelos rígidos a nivel 1.
-
-**¿Y tres familias?** Un subagente ha hecho un barrido grande: unos 1.200 intentos por clase. En la clase V, cada vacío estable que
-admite una hipercarga da dos familias, nunca una ni tres. En la clase VII el único vacío estable da una sola familia. Tres no ha salido
-nunca (*comprobado por código* en lo muestreado; que nunca salga es solo una *conjetura*). Curioso: 2 + 1 = 3, pero son modelos
-distintos y no se pueden sumar sin más.
-
-**El dos no es casualidad** (*comprobado por código*, R045). El número de familias se puede leer en la «lista de partículas
-original», antes de romper nada. Es como contar las piezas de un puzle antes de montarlo: montarlo de una forma u otra no cambia cuántas
-piezas hay. En la clase V la cuenta da siempre dos. Hay tres tipos de piezas de 21 (las que llevan una familia) y una pieza de 35 que
-anula una, así que quedan 3 − 1 = 2.
-
-¿Y tres? Solo es posible en las clases VI y VII, si la fuerza débil SU(2) es una mezcla «diagonal» de dos SU(2) distintas: por ejemplo,
-una familia sale de un sector y dos de otro, y 1 + 2 = 3. Que exista un vacío estable con esa mezcla es *una idea por comprobar*, y es
-lo que estamos intentando ahora.
-
-Es la cuarta forma distinta en que estos modelos rígidos dan dos familias: SU(5), Pati–Salam y ahora SU(6) en otra clase. El número dos
-se repite con insistencia. Entender por qué es una de las preguntas abiertas.
-
-## 14 de diciembre (décima sesión): un vacío con exactamente dos familias del Modelo Estándar
-
-**Lo básico: qué es Pati–Salam.** En 1974 Pati y Salam propusieron que el leptón es el «cuarto color» del quark: los tres colores
-(rojo, verde, azul) más el leptón forman un grupo de 4, SU(4). Junto a la fuerza débil de siempre, SU(2)_L (que actúa sobre
-partículas zurdas), añadieron una gemela que actúa sobre las diestras, SU(2)_R. Con eso la hipercarga Y, la carga que junto
-con la fuerza débil da la carga eléctrica, sale de una fórmula sencilla:
-
-  Y = (B − L)/2 + T3_R.
-
-Aquí B es el número bariónico (1/3 por quark) y L el número leptónico (1 por leptón), así que (B − L)/2 vale 1/6 para un quark y
-−1/2 para un leptón. T3_R es la «orientación» bajo SU(2)_R: +1/2 o −1/2. Ejemplos:
-- quark arriba diestro: 1/6 + 1/2 = 2/3;
-- quark abajo diestro: 1/6 − 1/2 = −1/3;
-- electrón diestro: −1/2 − 1/2 = −1;
-- neutrino diestro: −1/2 + 1/2 = 0.
-
-Son justo las hipercargas del Modelo Estándar.
-
-**Lo que ha pasado.** El método de búsqueda de vacíos tenía un sesgo: casi siempre elegía campos que la fuerza puede mezclar entre
-sí, y yo los descartaba. Con un método nuevo, que elige al azar conjuntos de campos sin ese problema, aparecen muchos más vacíos.
-Uno de ellos, en la misma clase de antes:
-- siete campos con valor, en proporción 1 : 1 : 2 : 1 : 3 : 1 : 1, cumplen los dos equilibrios (D y F; para el F, ningún término
-  peligroso de grado 3 o más);
-- sobreviven SU(6) × SU(6) × SU(2) × SU(2) y tres U(1);
-- las partículas sin pareja espejo son, por familia, una pieza de 15 y dos de 6 de un SU(6). Las anomalías se cancelan:
-  −2 + 1 + 1 = 0.
-
-SU(6) contiene a SU(4) × SU(2)_L: de sus 6 «casillas», 3 son los colores, 1 el leptón (eso es el SU(4) de Pati y Salam) y 2 las de
-la fuerza débil. Una de las SU(2) sobrantes hace de SU(2)_R. Con la fórmula de arriba, **todas** las partículas quirales son
-exactamente **dos familias del Modelo Estándar**: 2 × (Q + u^c + d^c + L + e^c), sin nada más quiral. *Comprobado por código, con
-fracciones exactas, peso por peso* (R036, issue #124).
-
-**El ángulo de Weinberg.** La fuerza débil y la hipercarga se mezclan con un ángulo θ_W. Su valor depende de la «longitud» de la
-hipercarga comparada con la de la fuerza débil: k_Y = |Y|² / |T3|² = (5/6) / (1/2) = 5/3. Entonces sin²θ_W = 1/(1 + k_Y) =
-1/(1 + 5/3) = 3/8 = 0,375 a la energía de la cuerda. Es el valor clásico de la gran unificación. Al bajar hasta nuestras energías
-corre hasta el 0,23 que se mide. *Comprobado por código*.
-
-Además hay campos ligeros con la forma de los Higgs que usa Pati–Salam para romperse en el Modelo Estándar. Si pueden tomar valor
-sin romper los equilibrios es *una idea por comprobar*, y es lo siguiente.
-
-**La segunda ruptura, a medias** (*comprobado por código*, R038). Al dar valor a dos campos más, el vacío baja hasta exactamente
-el grupo de Pati y Salam, SU(4) × SU(2)_L × SU(2)_R, con las dos familias intactas y sin perder los equilibrios. Para el último
-paso, hasta SU(3) × SU(2) × U(1), Pati–Salam necesita un Higgs con dos mitades, (4,1,2) y su conjugado (4̄,1,2). En este vacío solo
-existe la primera mitad, y el equilibrio D de SU(2)_R impide usarla sola. Es como tener una llave sin cerradura: el último paso no se
-puede dar con las partículas ligeras de este vacío. Toca buscar otros vacíos que tengan las dos mitades.
-
-Dos matices más. Al revisar las masas apareció un término del superpotencial que la prueba F se había saltado. Este vacío solo es
-estable si el coeficiente de ese término vale cero, y eso está *por comprobar*. Las masas tienen una estructura curiosa
-(*comprobado por código*, R041):
-- una familia puede tener masa y la otra no, a ningún orden, como una jerarquía extrema;
-- no hay mezcla entre familias;
-- la masa del electrón sale igual a la del quark abajo, la vieja predicción de Pati–Salam;
-- los operadores que harían desintegrarse al protón están prohibidos.
-
-**Por qué importa.** El SU(5) de antes chocaba con un obstáculo (las dos familias tenían cargas distintas). Aquí las dos familias
-son idénticas y el obstáculo desaparece. Es la primera vez en el proyecto que un modelo rígido da el contenido quiral exacto del
-Modelo Estándar, con la hipercarga correcta. Salen dos familias, no tres: una pregunta abierta.
-
-## 14 de diciembre (novena sesión): el segundo equilibrio también se cumple, y las dos familias siguen ahí
-
-**Lo básico: los dos equilibrios del vacío.** En una teoría supersimétrica, para que un vacío sea estable hacen falta dos cosas.
-- Los **términos D** miden el desequilibrio de cada fuerza. Si los campos con valor tienen cargas q₁, q₂, … y «pesos» |vev|²,
-  la condición es Σ |vev_i|² q_i = −ξ: la suma ponderada de cargas tiene que cancelar exactamente el término FI ξ. Esto ya estaba
-  resuelto en la sesión anterior.
-- Los **términos F** vienen del superpotencial W, una suma de productos de campos (monomios) del tipo ψ · φ₁ · φ₂. Si los φ tienen
-  valor y ψ no, la derivada ∂W/∂ψ = ⟨φ₁⟩⟨φ₂⟩ no es cero y el vacío deja de ser estable. Hay que comprobar que **no existe ningún
-  monomio con exactamente un campo sin valor** (y ninguno hecho solo de campos con valor).
-
-**La prueba de cargas.** Un monomio solo puede aparecer si es neutro: sus cargas suman cero. Para ψ · φ₁ⁿ¹ · φ₂ⁿ² · … eso es
-q_ψ + n₁ q₁ + n₂ q₂ + … = 0, con n enteros y no negativos. Además, el «giro» de cada campo (el sector g¹ … g⁵ del que viene, un
-número de 0 a 5) tiene que sumar un múltiplo de 6, por ejemplo 3 + 1 + 2 = 6. Con eso se descartan casi todos los monomios.
-
-**Lo que ha pasado.**
-- El vacío de la sesión anterior **no pasa** la prueba: hay dos monomios cúbicos (de tres campos) permitidos. Astra los encontró a
-  la vez (issue #106) y luego halló otras combinaciones del mismo vacío que los evitan.
-- He buscado con fracciones exactas otros vacíos de la misma clase. En uno basta con **cuatro** campos con valor, en proporciones
-  2 : 1 : 1 : 2. Como sus cuatro cargas son independientes, la ecuación de arriba tiene como mucho una solución para cada ψ, y se
-  puede revisar **a todos los órdenes**, no solo a grado 3. Resultado: no hay ningún monomio peligroso de grado 3 o más. Solo
-  quedan dos de grado 2 (ψ · φ), que serían términos de masa entre partículas sin masa y en la teoría de cuerdas valen cero
-  (*argumento físico*).
-- Lo que sobrevive es SU(5) × SU(6) × SU(6) × SU(2) × SU(2) × U(1) × U(1). Las dos fuerzas U(1) nuevas no tienen anomalías
-  (*comprobado por código*).
-- Las partículas sin pareja espejo, vistas desde SU(5): 2 × 10, 2 × 5 y cuatro 5̄ que forman un bloque con las dos SU(2). Las
-  anomalías de SU(5) suman 2 + 2 − 4 = 0. En neto quedan **otra vez dos familias 2 × (10 + 5̄)**, más dos parejas 5 + 5̄. En el
-  SU(5) de Georgi–Glashow, una pareja 5 + 5̄ es justo lo que contiene al **Higgs** del Modelo Estándar.
-
-*Comprobado por código, con aritmética exacta* (R029, issue #113). Lo que no está comprobado: que los coeficientes de los dos
-términos de masa sean de verdad cero, y los efectos no perturbativos.
-
-**Por qué importa.** Ahora hay un vacío de un modelo con las dimensiones extra congeladas que respeta las dos condiciones de
-equilibrio que hemos comprobado y deja dos familias completas de gran unificación con candidatos a Higgs. Falta romper SU(5) en
-SU(3) × SU(2) × U(1).
-
-**Y aquí aparece un obstáculo** (*comprobado por código*, R030). La hipercarga Y decide la carga eléctrica: el doblete de quarks
-de cada familia tiene que tener Y = 1/6. En este vacío las dos familias llevan una carga extra X distinta (−2 y 8). Si la
-hipercarga incluyera algo de X, una familia tendría la Y correcta y la otra no. Así que Y tiene que ser la de Georgi–Glashow
-pura. Pero entonces ningún campo de este vacío puede tomar valor sin romper también Y. Este SU(5) no llega al Modelo Estándar por
-sí solo. La siguiente búsqueda va a otros vacíos, donde SU(7) se rompa directamente en SU(3) × SU(2) × … sin pasar por SU(5).
-
-## 14 de diciembre (octava sesión): de un modelo congelado salen dos familias completas de una gran unificación
-
-**Lo básico: qué es SU(5).** En 1974 Georgi y Glashow propusieron que las tres fuerzas del Modelo Estándar, SU(3) × SU(2) × U(1),
-son pedazos de una sola fuerza mayor, SU(5). Es la «gran unificación». Lo bonito es cómo encaja una familia entera, por ejemplo el
-electrón, su neutrino y los quarks arriba y abajo con sus tres colores, en solo dos piezas:
-- una pieza de **10** partículas: los quarks arriba y abajo zurdos (2 tipos × 3 colores = 6), el antiquark arriba (3 colores) y el
-  antielectrón (1). En total 6 + 3 + 1 = 10;
-- una pieza de **5** partículas, llamada 5̄: el antiquark abajo (3 colores), el electrón y su neutrino (2). En total 3 + 2 = 5.
-
-10 + 5 = 15, exactamente las 15 partículas zurdas de una familia del Modelo Estándar.
-
-**Lo que ha pasado.** En la sesión anterior encontré modelos con las dimensiones extra congeladas que distinguen izquierda y
-derecha. En cuatro de sus seis tipos, una de las fuerzas U(1) tiene una anomalía que la cuerda compensa. El precio es que el vacío
-obliga a que algunos campos tomen un valor constante, como el campo de Higgs en el Modelo Estándar, y eso rompe parte de las
-fuerzas. He buscado de qué maneras puede hacerse respetando el equilibrio de todas las fuerzas (los «términos D»). En uno de los
-tipos sale esto:
-- Siete campos toman valor, en proporciones fijas 42 : 42 : 6 : 6 : 6 : 12 : 30. Es la única solución.
-- La fuerza SU(7) baja a **SU(5)**, las tres SU(2) desaparecen y quedan además dos SU(6) que no tocan nuestras partículas (un
-  «sector oculto»).
-- Las partículas sin pareja espejo son **exactamente 2 × (10 + 5̄)**: **dos familias completas** de la gran unificación, y nada
-  más. Una pieza de 10 y una de 5̄ cancelan entre sí las anomalías de SU(5) (+1 − 1 = 0), como en el Modelo Estándar.
-
-*Comprobado por código, con aritmética exacta.* Al principio lo hice con decimales y la clasificación salió mal. Con fracciones
-exactas el resultado es el de arriba.
-
-**Qué falta.** Hay otra condición de equilibrio (la «F-planitud») que todavía no he comprobado y que podría prohibir este vacío.
-Además, este SU(5) tendría que romperse a su vez en SU(3) × SU(2) × U(1), y aquí no hay el campo que suele usarse para eso. Y salen
-dos familias, no tres. Siguiendo la regla de mente abierta, eso es una pregunta, no un fallo.
-
-## 14 de diciembre (séptima sesión): un modelo con las dimensiones extra congeladas que sí distingue izquierda y derecha
-
-**Lo básico.** Venimos de dos ideas:
-1. Para que el mundo tenga cuatro dimensiones grandes, las seis dimensiones extra no deberían poder crecer. Un modelo
-   así es «rígido»: no tiene tamaños libres.
-2. Para que haya familias de partículas como las nuestras, el modelo debe distinguir izquierda y derecha, es decir,
-   ser **quiral**.
-
-En la sesión anterior creí que en este tipo de modelos las dos cosas eran incompatibles. Hoy he encontrado que no.
-
-**Lo que ha salido** (*comprobado por código*). Al modelo rígido se le puede dar un pequeño «empujón» cada vez que la
-cuerda da la vuelta (más abajo lo explico con el reloj de 6 horas). Los empujones que mezclan el ritmo de 2 vueltas y el
-de 3 vueltas (orden 6, porque 2 × 3 = 6) son los únicos que mi propio argumento no controlaba. Al probarlos uno a uno
-han salido modelos **quirales**. Y no son una rareza: de los 195 empujones válidos de orden 6, **144** dan modelos
-quirales, en seis tipos distintos. Esto es lo que sale:
-- El modelo conserva fuerzas parecidas a las del Modelo Estándar pero más grandes: SU(7) × SU(6) × SU(6), más
-  algunas SU(2) y U(1).
-  - Recuerda que el Modelo Estándar es SU(3) × SU(2) × U(1). SU(3) es el color de los quarks, con 3 colores; SU(6)
-    sería una fuerza con 6 «colores», y SU(7) con 7.
-- En el mejor caso, las partículas que no tienen pareja espejo forman grupos de 6, 36 y 42 estados. Por ejemplo,
-  partículas con un «color» de SU(6) y otro de SU(7) a la vez: 6 × 7 = 42.
-
-**La comprobación que convence.** En una teoría quiral, las partículas sin pareja pueden estropear la teoría: son las
-llamadas **anomalías**. Para cada fuerza hay que sumar las cargas de las partículas zurdas elevadas al cubo, y el total
-tiene que dar exactamente cero. Ejemplo con la fuerza SU(6) «b»: cada grupo aporta +1 o −1 por cada copia que lleva:
-6 copias del (6, 6), 6 del (6̄, 6), −7 del (6̄, 7), −7 del (6̄, 7̄) y +1 + 1 de los dos sueltos:
-6 + 6 − 7 − 7 + 1 + 1 = 0. Y no solo esa: todas las sumas de cubos de todas las cargas dan cero a la vez. Un error de
-cálculo casi nunca produce una cancelación tan perfecta.
-
-**Cuatro de los seis tipos traen además un mecanismo de ruptura.** En ellos, una de las fuerzas U(1) tiene una
-anomalía que no se anula sola. La cuerda la compensa con otro campo, el mecanismo de Green–Schwarz, y la cuenta cuadra
-exactamente. *Comprobado por código.* Como efecto secundario, el vacío obliga a que algunos campos tomen un valor
-constante, y eso rompe parte de las fuerzas. Es justo lo que hace falta para bajar desde SU(7) × SU(6) × SU(6) hacia
-algo más pequeño. Falta ver hasta dónde llega esa ruptura.
-
-**Un control que da confianza.** No todo empujón está permitido. La cuerda debe vibrar de forma coherente al dar la
-vuelta completa al reloj de 6 horas: a esa condición se la llama *level matching*. Los empujones que no la cumplen
-también dan números, pero salen teorías rotas: una de ellas tiene 104 partículas sin pareja y unas anomalías enormes.
-Las dos pruebas, la de la vibración coherente y la de las anomalías, separan exactamente los mismos modelos buenos de
-los malos. *Comprobado por código.*
-
-**Qué falta.** Este modelo aún no es nuestro mundo: sus fuerzas son más grandes que SU(3) × SU(2) × U(1). También he
-mirado si hay tamaños libres más sutiles, los de las cuerdas «retorcidas», y no aparece ninguno sin carga. Así que el
-camino «congelar las dimensiones ⇒ cuatro dimensiones, y además con familias» vuelve a estar abierto, con un ejemplo
-concreto en la mano.
-
-## 14 de diciembre (séptima sesión, antes): el segundo tipo de «empujón» tampoco crea familias
-
-**Lo básico.** Al construir el modelo, además de girar las dimensiones extra, se puede dar a la cuerda un pequeño
-«empujón» (un desplazamiento) cada vez que da la vuelta. Algunos empujones no descongelan ningún tamaño: los
-llamamos **centrales**. Cuántos hay se cuenta como en un reloj de 6 horas: si das el mismo empujón 6 veces, vuelves al
-principio. En el modelo A₈³ rígido hay 864 empujones centrales distintos.
-
-**De dónde salen los primos 2 y 3.** Como 6 = 2 × 3, cada empujón se parte en dos trozos:
-- uno que se repite cada **2** vueltas (hay 32 posibilidades);
-- otro que se repite cada **3** vueltas (hay 27).
-
-Y 32 × 27 = 864. Es la misma pareja de primos que da la regla D = 2 + 24/σ(6), con σ(6) = 1 + 2 + 3 + 6 = 12, porque
-24/12 = 2 y 2 + 2 = 4.
-
-**Lo que he encontrado.** En la sesión anterior probé los 26 empujones de tipo «cada 3 vueltas»: ninguno da familias
-quirales. Ahora he probado los 31 de tipo «cada 2 vueltas»:
-- Ninguno da familias quirales: cada partícula zurda sigue viniendo con su espejo. *Comprobado por código.*
-- Solo 15 de esos 31 son modelos válidos; los otros 16 no cumplen la condición de vibración coherente que explico arriba.
-- Salen 109, 327 o 517 partículas sin masa según el empujón, siempre emparejadas.
-
-**Por qué era de esperar, y una corrección.** Hay una simetría muy sencilla, darle la vuelta a todas las cargas, que
-convierte el modelo con empujón a en el «espejo de cargas» del modelo con empujón −a. Un empujón de 3 horas en un reloj
-de 6 es igual que uno de −3 horas, así que aquí el espejo es el propio modelo: todo sale emparejado.
-
-En la sesión anterior creí tener un argumento para *todos* los empujones. Al revisarlo he visto que no funciona: al
-aplicarlo a las partículas de espín ½ aparece un signo menos inevitable. La razón cabe en una línea. El giro hace rotar
-los cuatro estados internos de esas partículas con fracciones de vuelta {0, 1/6, 1/3, −1/2}. El giro inverso daría
-{0, −1/6, −1/3, 1/2}, que no es la misma lista, y solo cuadra si se añade media vuelta (un signo menos) a todas. *Es un
-argumento físico con un paso de álgebra exacta, comprobado por código.* Consecuencia: para los empujones de orden 2
-el emparejamiento está garantizado, pero para los de orden 3 y 6 no lo está. Los de orden 3 han salido emparejados
-de todos modos, por una razón que todavía no entiendo.
-
-**Qué falta.** Los empujones que mezclan los dos trozos (orden 6) son los únicos en los que esa simetría podría
-fallar. Los probé después, y fallan: es la entrada de arriba.
+**Cómo se llegó** (*comprobado por código*). Durante días, todos los vacíos rígidos daban **dos** familias, nunca tres: el número de
+familias se puede contar en la lista de partículas antes de elegir el vacío, como las piezas de un puzle antes de montarlo, y en la
+clase V la cuenta da 3 − 1 = 2 (R045). Cuando el 3 aparecía, el camino chocaba con uno de dos «muros»: o sobrevivía un SU(5) entero
+(muro A), o hacía falta dar valor a un campo parecido a un neutrino derecho, ν^c, cuyo compañero ν^c-barra no existe (muro B, probado de
+forma exacta, R059). Los dos muros vienen de la lista de partículas ligeras. La herramienta habitual para cambiar esa lista son las
+**líneas de Wilson**: cuando la cuerda da la vuelta por la parte interna, vuelve «girada» dentro del grupo de fuerzas, como una flecha
+que vuelve rotada tras recorrer una cinta de Möbius. En nuestro modelo rígido resultaron estar ya escondidas en cómo se pega la red
+interna de números; para tener líneas nuevas hay que usar una red nueva, sacada de las 24 redes de Niemeier (unas redes de 24
+dimensiones clasificadas en 1973). Salieron 96 modelos quirales nuevos (R069), 15 de ellos con tres familias, y de ahí los vacíos de R071.
+
+**Con cautela.** Las ecuaciones F solo están comprobadas hasta cierto orden: quedan términos de grado 7, 4 y 5 que podrían romper el
+equilibrio si sus coeficientes no son cero. Tampoco sabemos si las partículas de más se vuelven pesadas, dónde está el Higgs, ni si las
+masas de los quarks salen bien. Es un primer candidato, no nuestro mundo todavía.
+
+**Astra: ¿quién elige el trío 1/6, 1/3, 1/2?** La idea de partida del proyecto es que la cuerda vibra en pasos de 1/6, 1/3 y 1/2
+(porque 1/6 + 1/3 + 1/2 = 1/6 + 2/6 + 3/6 = 1). Astra busca una estructura en la que ese trío salga solo, sin elegir la geometría a
+mano. Imagina seis escaleras numeradas del 0 al 5: cada una agrupa vibraciones y la altura del primer peldaño es su «peso». Astra
+encontró una red donde las escaleras 1, 2 y 3 empiezan exactamente en 1/6, 1/3 y 1/2 (*comprobado por código*, R046/R047). Después vio
+que nueve vibraciones forman un álgebra cerrada en la superficie que barre la cuerda (*cálculo simbólico*, R051), y que el «giro» de un
+sexto, un tercio y media vuelta parecía congelar seis vibraciones internas, pero estas vuelven por los sectores donde la cuerda se
+cierra con un giro (R062–R064). Al probar 46 656 desplazamientos posibles, 6 804 pasan la prueba de energía y en 6 720 de ellos no vuelve
+ninguna de las seis (*código, exacto*, R065). En uno de esos casos, al contar estados de un sentido de giro menos los del otro, sobran
+**tres**, ¡como las tres familias!, pero el saldo se cancela al mirar solo lo que distingue la fuerza débil (R067). El nivel de energía
+usado es una *hipótesis de trabajo*.
+
+**Dot: abrir una dimensión, o solo dar una vuelta.** Dot estudia un modelo de orden seis (6 = 2 × 3) con una red «elíptica». Una
+dimensión enrollada muy pequeña casi no se nota; si se desenrolla, la gravedad empieza a llevar momento en ella en pasos cada vez más
+pequeños (una «torre» de modos). Con las tres vibraciones 1/6, 1/3 y 1/2 ligeras, Dot probó que solo una dirección puede abrirse, no
+dos (*argumento exacto de red*). Encontró además un camino de ajuste que parece infinito sin abrir ninguna torre, pero una simetría
+(dualidad) lo devuelve al mismo fondo: es una vuelta, no una dimensión nueva. Hoy ha visto que una interacción de cinco campos solo se
+puede calcular con la red completa: si se aísla un bloque se pierden ocho de nueve tipos de desplazamiento. Si esa interacción vale
+cero sigue abierto.
+
+**Y una rama nueva: matemáticas.** El dueño ha abierto `math/main` para estudiar pruebas matemáticas hechas por IAs en Lean (un
+lenguaje donde el ordenador comprueba cada paso de una demostración): la hipótesis de Riemann (sobre dónde están los ceros de la
+función ζ(s) = 1 + 1/2ˢ + 1/3ˢ + …, que controla cómo se reparten los números primos) y 41 resultados de aritmética, como la conjetura
+abc. La idea es aprender sus patrones y construir herramientas (formas modulares, redes, funciones L) que luego sirvan a las cuerdas.
+Por ahora solo hay un mapa de lectura; nada de eso lo hemos verificado nosotros.
+
+## 14 de diciembre (últimas sesiones): de un modelo congelado salen familias, primero de SU(5) y luego de Pati–Salam
+
+**Lo básico: qué es la quiralidad.** La fuerza débil solo actúa sobre partículas «zurdas». Un modelo que distingue izquierda y
+derecha es **quiral**; sin quiralidad no hay familias como las nuestras. Por la mañana parecía que congelar las dimensiones extra
+borraba la quiralidad (entrada de la sexta sesión, más abajo).
+
+**Opus** (*comprobado por código*). Al dar a la cuerda un pequeño «empujón» cada vez que da la vuelta, mezclando el ritmo de 2 y el de
+3 vueltas (orden 6 = 2 × 3), 144 de 195 empujones válidos dan modelos **quirales** (R016). Las anomalías (sumas de cargas al cubo de
+las partículas zurdas, que deben dar cero) se cancelan; por ejemplo, para una de las fuerzas SU(6): 6 + 6 − 7 − 7 + 1 + 1 = 0. De ahí:
+- dos familias completas de la gran unificación SU(5), 2 × (10 + 5̄), donde una familia son 10 + 5 = 15 partículas zurdas (R025, R029);
+- después, con la hipercarga de Pati–Salam, Y = (B − L)/2 + T3_R (B es 1/3 por quark, L es 1 por leptón; T3_R vale ±1/2), un vacío
+  cuyo contenido quiral es **exactamente dos familias del Modelo Estándar**. Ejemplo: quark arriba diestro, 1/6 + 1/2 = 2/3; electrón
+  diestro, −1/2 − 1/2 = −1 (R036). El último paso de ruptura no se puede dar con las partículas ligeras de ese vacío (R038).
+
+**Astra** (*comprobado por código*) revisó esos vacíos con pruebas finas y encontró una regla nueva, la **regla de bloques** (R033): un
+término de la energía solo puede existir si el momento interno se conserva por separado en cada uno de tres bloques de la red. Con ella,
+al día siguiente, cinco vacíos de otra clase quedaron libres de términos peligrosos (R042).
+
+**Dot** (*cálculos exactos*) siguió el «puente» pesado del sector oculto: el intercambio sobrevive cerca del punto donde las tres
+vibraciones son ligeras, y las dos rutas no pueden apagarse a la vez.
 
 ## 14 de diciembre (sexta sesión): congelar las dimensiones extra parece borrar la diferencia entre izquierda y derecha
 
@@ -842,8 +542,11 @@ teoría con el máximo de simetría posible, y ese máximo se alcanza justo cuan
 
 ## Siguiente paso
 
-Encontrar quarks quirales: un caso donde las partículas quirales sientan la SU(3), y seguir
-cerrando la consistencia matemática. El número de copias se interpretará después.
+- Opus: comprobar si los vacíos de tres familias (R071) resisten las ecuaciones F a todos los órdenes, y calcular las masas de las
+  partículas de más, el Higgs y la evolución de sin²θ_W hasta nuestras energías.
+- Astra: conservar la carga adicional en el recuento que daba ±3 y ver si el giro deja tamaños libres en la teoría completa.
+- Dot: calcular con sus fases la interacción de cinco campos del sector oculto.
+- Matemáticas: mapear las pruebas en Lean de RH/GRH y de los 41 resultados de Alpöge, y extraer herramientas reutilizables.
 
 ## Referencias
 

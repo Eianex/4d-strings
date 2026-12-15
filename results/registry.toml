@@ -542,3 +542,15 @@ depends_on = ["R056", "R062"]
 claim_issue = 173
 assumptions = ["Symmetric R062 shift construction and both spin lifts, no additional phases", "Lattice and charge support only, not equality of full operator products or physical strings"]
 evidence = ["tests/test_orbit_twist.py::test_restored_translation_lattice", "notes/restored-lattice.md"]
+
+[[result]]
+id = "R064"
+title = "Transported Fourier coefficients give six commuting normalized currents in twisted sectors of the R063 integral extension"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R063"]
+claim_issue = 175
+assumptions = ["Symmetric R062 parent and R063 ordinary integral extension, explicit Fourier frame and cocycle identification on common fields", "Matter current poles only, no claim of physical moduli or general heterotic restoration"]
+evidence = ["tests/test_orbit_twist.py::test_transported_current_poles", "notes/current-signs.md"]

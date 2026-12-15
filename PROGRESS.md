@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 15 de diciembre de 2026 · Seis corrientes vuelven por los sectores torcidos
+
+**R064, comprobado por cálculo simbólico.** En la extensión integral de R063 hemos transportado los signos y coeficientes de los 40 términos de la supercorriente. Los 36 productos ordenados de las seis corrientes reconstruidas tienen los polos de seis corrientes libres. Al alterar un signo y su conjugado falla la cancelación, aunque la norma siga siendo correcta.
+
+Los sectores uno y cinco aportan dos corrientes cada uno. El dos y el cuatro aportan una cada uno. Con las seis izquierdas dan 36 candidatos a deformaciones de la teoría de materia. R058 sigue excluyendo los productos lineales originales sin torsión. Falta comprobar los vértices físicos y qué ocurre al desplazar también la izquierda. [Cálculo y condiciones](notes/current-signs.md).
+
 ## 15 de diciembre de 2026 · La red reaparece a todos los niveles
 
 **R063, comprobado por código exacto.** Los octetos de R062 daban una pista. Ahora tenemos una base de toda la red de traslaciones proyectadas. Es D₄ más E₆ de nuevo, y el pegado con la izquierda se conserva salvo un posible cambio de signo. La coincidencia alcanza todos los niveles de carga del ejemplo simétrico.

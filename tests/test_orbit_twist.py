@@ -362,7 +362,7 @@ def test_mixed_shift_phases():
     assert sorted(sizes) == [1, 3, 8, 24] and len(seen) == 36
 
 
-def test_restored_translation_lattice():
+def restored_frames():
     # R062 coordinates with the A1 coordinate duplicated.
     axes = sp.eye(12)
     theta = sp.Matrix([[1, 2, 3, 2, 1, 2]])
@@ -434,3 +434,112 @@ def test_restored_translation_lattice():
                                if not j])/12
             assert shell*simple.T == sp.zeros(8, 6)
             assert all(t.is_integer for t in (shell-sp.ones(8, 1)*shell.row(0))*inv)
+        yield shift, old, embed, units, simple, terms
+
+
+def test_restored_translation_lattice():
+    assert len(list(restored_frames())) == 2
+
+
+def rephase(delta, coords):
+    """Quadratic primitive of the symmetric mod-two difference of sign forms."""
+    assert all(t.is_integer for t in coords)
+    exponent = sum(delta[i, i]*n*(n-1)/2 for i, n in enumerate(coords))
+    exponent += sum(delta[i, j]*n*coords[j] for i, n in enumerate(coords) for j in range(i))
+    return (-1)**int(exponent % 2)
+
+
+def coordinates(basis):
+    return basis.T*(basis*basis.T).inv()
+
+
+def transported_currents(shift, old, embed, units, simple, terms):
+    axes = sp.eye(12)
+    root_sign = sp.Matrix(6, 6, lambda i, j: G[i, j] if i > j else int(i == j))
+    product_sign = sp.diag(root_sign, sp.Matrix(4, 4, lambda i, j: 1 if i > j else 0))
+    ambient = sp.Matrix(12, 12, lambda i, j: 1 if i > j else 0)
+    initial = old.col_join(axes[8:, :])
+    final = simple.col_join(units)
+    fourier = embed.col_join(axes[8:, :])
+    common = initial-6*(initial*shift.T)*old[0, :]
+    common[0, :] = 6*old[0, :]
+    assert (common*common.T).det() == 3*36
+    initial_inv, final_inv = coordinates(initial), coordinates(final)
+    restriction = fourier*initial_inv
+    before, after = common*initial_inv, common*final_inv
+    for inc in (restriction, before, after):
+        assert all(t.is_integer for t in inc)
+    first = fourier*ambient*fourier.T-restriction*product_sign*restriction.T
+    second = before*product_sign*before.T-after*product_sign*after.T
+    for delta in (first, second):
+        assert (delta-delta.T) % 2 == sp.zeros(10)
+    fourier_inv, common_inv = coordinates(fourier), coordinates(common)
+    currents = {i: {} for i in (-3, -2, -1, 1, 2, 3)}
+    for term in terms:
+        # Fourier images of the A5 cyclic diagonals and A1 half-turn.
+        if term[6]:
+            coeff = sp.I*term[9]*term[6]/2
+        else:
+            i, j = list(term[:6]).index(1), list(term[:6]).index(-1)
+            coeff = (1 if i < j else -1)/sp.sqrt(12 if term[9] else 6)
+        coeff *= rephase(first, term*fourier_inv)*rephase(second, term*common_inv)
+        row = term*final_inv
+        assert row*final == term and all(t.is_integer for t in row)
+        label = sum(i*n for i, n in enumerate(row[6:]))
+        currents[label][tuple(row[:6])] = coeff
+    return currents, root_sign
+
+
+def current_poles(left, right, sign):
+    double = 0
+    cartan = sp.zeros(1, 6)
+    poles = {}
+    for (a, c), (b, d) in product(left.items(), right.items()):
+        u, v = sp.Matrix([a]), sp.Matrix([b])
+        pairing = (u*G*v.T)[0]
+        if pairing >= 0:
+            continue
+        coeff = c*d*(-1)**int((u*sign*v.T)[0] % 2)
+        if pairing == -2:
+            double += coeff
+            cartan += coeff*u
+        else:
+            root = tuple(u+v)
+            poles[root] = poles.get(root, 0)+coeff
+    return double, cartan, {root: value for root, value in poles.items() if value != 0}
+
+
+def test_transported_current_poles():
+    for frame in restored_frames():
+        currents, sign = transported_currents(*frame)
+        for i, current in currents.items():
+            for root, coeff in current.items():
+                assert currents[-i][tuple(-n for n in root)] == -sp.conjugate(coeff)
+        for i, j in product(currents, repeat=2):
+            double, cartan, poles = current_poles(currents[i], currents[j], sign)
+            assert double == int(i == -j)
+            assert cartan == sp.zeros(1, 6)
+            assert not poles
+
+        shift, old, _, units, simple, _ = frame
+        original = old.col_join(sp.eye(12)[8:, :])
+        inv = coordinates(original)
+        # The sector is unique modulo six since the shift has exact order six.
+        assert sp.ilcm(*[t.q for t in shift*inv]) == 6
+        sectors = []
+        for i, current in currents.items():
+            sector = ((1, 2, 5)[abs(i)-1]*(1 if i < 0 else -1)) % 6
+            sectors.append(sector)
+            for root in current:
+                residue = sp.Matrix([root])*simple-sector*shift
+                assert all(t.is_integer for t in residue*inv)
+        assert sorted(sectors) == [1, 1, 2, 4, 5, 5]
+        assert units*simple.T == sp.zeros(4, 6)
+
+        # Control: a relative sign error and its conjugate preserve the norm
+        # but must spoil at least one of the mutual simple-pole cancellations.
+        broken = currents[1].copy()
+        broken[next(iter(broken))] *= -1
+        conjugate = {tuple(-n for n in r): -sp.conjugate(c) for r, c in broken.items()}
+        assert current_poles(broken, conjugate, sign)[0] == 1
+        assert any(current_poles(broken, currents[i], sign)[2] for i in (2, -2, 3, -3))

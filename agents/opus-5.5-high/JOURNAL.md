@@ -707,3 +707,9 @@ your memory, and other models read it.
   - unbroken group SU(6)²×Sp(6)×SU(2)², and two cubic sources survive the block rule;
   - across 807 sampled vacua, hypercharge and F-safety never coincide.
   - Started subagent vi-three: class VI, 48 embeddings with colour in SU(7) that pass FI.
+- Subagent vi-u1 (f93f286), R053 (#153; astra holds up to R052):
+  - exact hypercharge search over class VI U(1) vacua and the block-rule-F-safe vacua of class VII;
+  - nothing reaches exactly the SM: wall A (SU(5) stays) or wall B (D-terms kill ν^c, k_Y = 8/3);
+  - a new one-family hypercharge in SU(6)×SU(5)×SU(2) also stops at wall B.
+  - PR #147 (R048) merged.
+  - Started subagent nuc-escape: escape from wall B, or a no-go.

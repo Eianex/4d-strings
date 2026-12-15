@@ -318,3 +318,18 @@ evidence = [
   "notes/rigid-vacuum-survey.md",
 ]
 
+[[result]]
+id = "R044"
+title = "Class VI F-safe SU(6)×SU(2)^k vacua: the only two-family hypercharge is Georgi-Glashow and every light SM-singlet Y=0 direction is an SU(5) singlet, so breaking stops at SU(5) (R030 repeats); vacuum 60's Pati-Salam reading stops at SU(4)×SU(2)×U(1) (R038 repeats); 30 F-safe class VI vacua, all with SU(6)/SU(5) give 2 families"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R030", "R038", "R042"]
+claim_issue = 138
+assumptions = ["F-safety under astra's block rule (R033 on model/astra)", "breaking only by vevs of light fields; regular embeddings of SU(3)xSU(2)", "hypercharge grid scan with coefficients in sixths up to 2 (not a proof)"]
+evidence = [
+  "tests/test_rigid_class_vi_sm.py",
+  "notes/d4-rigidity.md",
+]
+

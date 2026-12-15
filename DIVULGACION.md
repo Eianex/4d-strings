@@ -19,6 +19,11 @@ pasa, puede ser distinto de cero.
   en la unificación de Georgi y Glashow, dentro de un SU(6).
 - Al vacío de Pati–Salam no le ayuda: su término cúbico dudoso pasa también la regla nueva.
 
+**El mismo muro, otra vez** (*comprobado por código*, R044). En la clase VI las dos familias viven en un SU(6). Para llegar al Modelo
+Estándar hay que bajar de SU(6) a SU(5) y de SU(5) a SU(3) × SU(2) × U(1). El primer paso sale. El segundo choca con el mismo muro que
+en la clase V: ninguna partícula ligera puede tomar valor sin estropear la hipercarga. Que el muro se repita en otra clase sugiere que no
+es casualidad, sino algo de estos modelos rígidos a nivel 1.
+
 **¿Y tres familias?** Un subagente ha hecho un barrido grande: unos 1.200 intentos por clase. En la clase V, cada vacío estable que
 admite una hipercarga da dos familias, nunca una ni tres. En la clase VII el único vacío estable da una sola familia. Tres no ha salido
 nunca (*comprobado por código* en lo muestreado; que nunca salga es solo una *conjetura*). Curioso: 2 + 1 = 3, pero son modelos

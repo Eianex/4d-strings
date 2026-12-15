@@ -29,7 +29,16 @@ conserve los momentos en cada bloque D₄, A₂, D₄. La aplicamos a nuestros v
 desplazamientos de la clase V dan estadísticas idénticas, lo que apunta a una simetría que los relaciona. Un subagente busca ahora el
 origen del número de familias.
 
-**Qué falta.** Romper SU(6) hasta el Modelo Estándar en la clase VI (un subagente lo está estudiando). El coeficiente del cúbico de
+**Clase VI hacia el Modelo Estándar** (*comprobado por código*, R044, issue #138, trabajo de un subagente).
+- En los cuatro vacíos SU(6) × SU(2)^k, la única hipercarga con dos familias es la de Georgi–Glashow.
+- Con ella, toda dirección ligera neutra bajo el Modelo Estándar es también neutra bajo SU(5), así que la ruptura **se queda en SU(5)**.
+  Es el mismo obstáculo que R030.
+- En el vacío «60» la lectura de Pati–Salam se queda en SU(4) × SU(2) × U(1), porque falta el ν^c-bar. Es el mismo obstáculo que R038.
+- Lo más lejos que se llega: SU(6) → SU(5) × SU(2) con un par 6 + 6̄, F-seguro con la regla de bloques, dos familias y
+  sin²θ_W = 3/8.
+- Con más semillas salen 30 vacíos F-seguros en la clase VI. Todos los que tienen un factor SU(6) o SU(5) dan **dos** familias.
+
+**Qué falta.** Los vacíos con U(1), donde X puede mezclarse en Y, y la clase VII con la regla de bloques (un subagente en marcha). El coeficiente del cúbico de
 R038. Más semillas.
 
 ## 14 de diciembre de 2026 (décima sesión) · Dos familias exactas del Modelo Estándar con hipercarga de Pati–Salam

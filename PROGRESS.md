@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 15 de diciembre de 2026 · La cancelación ocurre en cuatro ejes
+
+**R056, cálculo simbólico y argumento algebraico.** La red que traslada los momentos sin cambiar el signo de R054 es exactamente la suma ortogonal de D₄ y E₆. La reflexión intercambia dos clases de D₄ y fija cada momento de E₆. Incluso distinguiendo todas las cargas de E₆, los dos signos se anulan. La proyección sobre el eje externo sí los distingue.
+
+Los tres tríos de R051 dan tres planos A₂ unidos por un pegado de orden tres. En E₆ hay 72 raíces y cada una de las otras dos clases del dual tiene 27 momentos mínimos. Son recuentos internos. Queda por comprobar si la rotación sugerida por los tríos respeta las fases y el pegado de los campos. [Bases, recuento y límites](notes/orbit-lattice.md).
+
 ## 15 de diciembre de 2026 · Los estados que oculta la suma de signos
 
 **R054, cálculo simbólico y argumento algebraico.** Añadimos un fermión complejo externo y alternamos los signos a lo largo del medio flujo combinado. De 432 etiquetas sobreviven 36, agrupadas en tres órbitas de doce. La condición módulo tres permanece independiente del espín externo. Pasa el momento suma de peso un medio, pero sus dos componentes por separado siguen fuera.

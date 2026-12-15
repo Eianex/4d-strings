@@ -42,3 +42,5 @@ import FourDStrings.A8Flat
 import FourDStrings.Math.OneStar
 import FourDStrings.Math.Entropy
 import FourDStrings.Math.HalfIdentityRank
+import FourDStrings.Math.SquareTheorem
+import FourDStrings.Math.RectangularStar

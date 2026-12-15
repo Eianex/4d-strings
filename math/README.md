@@ -63,16 +63,21 @@ So Alpöge's `star` for square integer matrices is proved (`alpoge_star_square`)
 rank lemma (`rank_half_identity_mod_one`), both in Lean. Calling this "the one idea" behind both proofs is a
 heuristic reading, not a theorem.
 
-**A bridge to our 4D strings (part 5, proved on paper).** In the twisted sectors of our lattice orbifolds, the
+**A bridge to our 4D strings (parts 5–6, now proved in Lean).** In the twisted sectors of our lattice orbifolds, the
 "slack" number is always a perfect square, namely the square of the number of twisted ground states. The reason is
 that a natural pairing on the slack group is alternating exactly when the lattice is even, and a finite group with
-such a pairing has square order. This matches all 172 even-lattice sectors computed; it fails on odd lattices,
-exactly where the proof says it should.
+such a pairing has square order. Part 6 proves both steps in Lean (`lean/FourDStrings/Math/SquareTheorem.lean`), with
+no positivity assumed, so it covers the indefinite Narain lattices of the 4D models too. Consequence: the
+"integral degeneracy" check that several model notes list can never fail. It also says that in the rigid Z6-II
+models no twisted sector can have 3 ground states (they have 1, 1 and 2), so three families there must come from the
+gauge group, as the model notes found. In the Leech model with 3 families, the three copies carry a group of order 27
+(Δ(27)), a candidate flavour symmetry (an idea to check). Alpöge's `star` is now also in Lean for rectangular
+matrices with general column masses (`RectangularStar.lean`).
 
 **Open:**
-- `star` for rectangular matrices;
-- the square theorem in Lean;
-- check with an expert whether the rank lemma is known.
+- `star` for rectangular matrices of lower rank;
+- the det-4 cases of the HN ranks (rank 18 of E8 E6 E6 needs only det 4 now);
+- check with an expert whether the rank lemma and the matrix form of the square theorem are known.
 
 ## The submodules
 

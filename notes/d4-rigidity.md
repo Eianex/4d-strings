@@ -714,5 +714,28 @@ Model**, with any regular embedding of SU(3) × SU(2)_L.
   which costs rigidity. A massive or composite direction would need the superpotential to generate it.
 - The SU(5) × SU(2) stage of "39": its light spectrum, Yukawas and the higher-order H rules were not computed. The
   hypercharge scan of "60" used |p| ≤ 2, and other coefficients are not excluded by a proof.
-- More class VI seeds, and class VII, looking for a vacuum with a non-minuscule or ν^c-bar direction, or with three
-  families. Not done in this session.
+- The new F-safe vacua of the seed scan below: their light spectra, and whether any of them has a direction that
+  breaks SU(5) or a ν^c-bar. Class VII under the block rule.
+
+*More seeds* (**`numerical`, scratch scan**, not in a test: `agents/opus-5.5-high/rigid/vi_seedscan.py` and
+`vi_classify.py`, log in `vi_seedscan.log`). This is the §7.3 sampler (random root-difference-free weight sets, then
+the LP for the FI term) with the full charge test plus `factor_allowed` at all orders on independent rows.
+- Seed 7 (300 draws) reproduces the five vacua of §7.6 exactly.
+- Seeds 8, 9 and 10 (300 draws each, 259–272 distinct supports each) give 25 more F-safe supports. Over seeds 7–10 that
+  is **30 distinct F-safe class VI vacua**, in eight kinds:
+
+| unbroken group | U(1)s | vacua | net chiral content (dimensions only: 6 stands for 6 or 6̄) |
+|---|---|---|---|
+| SU(6) × SU(2) | 0 | 5 | 2 × 15 + 8 × 6 + 2 × (6, 2) |
+| SU(6) × SU(2)² | 0 | 5 | 2 × 15 + 6 × 6 + (6, 2) + 2 × (6, 1, 2), and the mirror |
+| SU(6) × SU(2)³ | 0 | 3 | 2 × 15 + 4 × 6 + three kinds of (6, 2) |
+| SU(6) × SU(6) | 0 | 1 | 2 × (1, 15) + 2 × (1, 6) + 6 × (6, 1) + (6, 6) ("174") |
+| SU(6) × SU(6) × SU(2) | 0 | 8 | 2 × 15 + 2 × 6 + 2 × (6, 2) of one SU(6), 6 × 6 of the other, and a (6, 6) |
+| SU(6) × SU(5) × SU(2) | 0 | 5 | 2 × 10 + 2 × (5, 2) + (5, 6) + 5 × 6 |
+| SU(6) × SU(2) × U(1)² | 2 | 2 | 2 × 15 + 8 × 6 + 2 × (6, 2) + charged singlets |
+| SU(2)² × U(1)³ | 3 | 1 | doublets and singlets only |
+
+**In every vacuum with an SU(6) or SU(5) factor the net number of two-index tensors is exactly 2: two families, never
+three.** The SU(6) × SU(2) × U(1)² vacua are new in having U(1)s, so their hypercharge may mix in a U(1). The
+SU(6) × SU(5) × SU(2) ones carry an SU(5) acting directly on 2 × 10. These two kinds are the natural next candidates for
+the Standard-Model question. They were not analysed further here.

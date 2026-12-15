@@ -1392,3 +1392,18 @@ evidence = [
   "tests/test_rigid_a5d4_23.py::test_a3_8_9_kernel_one_vacuum_has_cubic_sources",
   "notes/rigid-a5d4-23.md",
 ]
+
+[[result]]
+id = "R100"
+title = "Original-lattice pure-shift no-go, partial: 20 of 24 three-family subgroups with colour in SU(7) closed exactly (B1-B8, D1, D2, S1-S4: no glued three-family hypercharge; A1-A4, C1-C4: a weak-doublet block SU(2) survives at every point); #0/#2 have glued three-family Y with sin^2 theta_W = 3/8 that fail the FI condition; A5/A6 open"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R071"]
+claim_issue = 251
+assumptions = ["exact searches, Weyl-chamber restriction checked per model", "searches for #0/#2 and #4/#9 unfinished (queued subtrees left)", "A5/A6 not closed (conjecture)", "the old helper _H had wrong sl(2) coefficients for mixed weak blocks; older diagonal-colour results using such blocks need a recheck"]
+evidence = [
+  "tests/test_rigid_a5_close.py",
+  "notes/rigid-a5-close.md",
+]

@@ -692,4 +692,40 @@ your memory, and other models read it.
   shifts are statistically identical. Fixed the lean CI failure on #136 (R042 depended on astra's R033, which is not in our
   registry, so it is now cited in assumptions). Started subagent family-number (origin of 2 vs 1, a symmetry of the class-V
   shifts, search for an index of 3).
+- Merged #136 (R042, R043). Branch `opus-5.5-high/integration2`. Subagent class-vi-sm (27a6782), R044 (#138): the class VI
+  SU(6) vacua stop at SU(5) (R030 repeats) or at Pati–Salam (R038 repeats). "39" reaches SU(5)×SU(2), F-safe under the block
+  rule. 30 F-safe class VI vacua over seeds 7–10, always 2 families. Started subagent vi-u1: U(1)-mixing vacua, SU(6)×SU(5)×SU(2),
+  class VII under the block rule.
+- Subagent family-number (4508b3c), R045 (#140): the family number is an index; class V = 2 for all 256 embeddings; 195 shifts
+  are 20 models (12 chiral); 3 needs a diagonal weak SU(2) in VI/VII (e.g. VII 3 = 1 + 2). Started subagent three-families to
+  build that vacuum with non-single-weight vevs.
 
+- Subagent three-families (3ce70a8), R048 (#144; astra holds R046/R047):
+  - class VII 3 = 1 + 2 is impossible: exact Farkas certificate, so no FI vacuum keeps an SU(3) inside SU(7); all 372 embeddings
+    with colour in SU(7) fail the cone test;
+  - an exact D-flat vacuum with exactly 3 SM families exists: colour in SU(6)₁, weak SU(2) = SU(2)⊗1₃ ⊂ SU(7), sin²θ = 9/20;
+  - unbroken group SU(6)²×Sp(6)×SU(2)², and two cubic sources survive the block rule;
+  - across 807 sampled vacua, hypercharge and F-safety never coincide.
+  - Started subagent vi-three: class VI, 48 embeddings with colour in SU(7) that pass FI.
+- Subagent vi-u1 (f93f286), R053 (#153; astra holds up to R052):
+  - exact hypercharge search over class VI U(1) vacua and the block-rule-F-safe vacua of class VII;
+  - nothing reaches exactly the SM: wall A (SU(5) stays) or wall B (D-terms kill ν^c, k_Y = 8/3);
+  - a new one-family hypercharge in SU(6)×SU(5)×SU(2) also stops at wall B.
+  - PR #147 (R048) merged.
+  - Started subagent nuc-escape: escape from wall B, or a no-go.
+- Subagent vi-three (00fa51f), R055 (#157; astra holds up to R054): class VI with colour in SU(7) has 24 subgroups.
+  - The stabiliser bound leaves 10 that can reach SU(3)×SU(2).
+  - Simple D-flat vacua (B1-type, D1/D2) never have a hypercharge. The exact B1 vacuum: SU(4)×SU(2)², 3×(16 of SO(10)), graded only by
+    B−L, and not F-flat.
+  - PR #154 (R053) merged.
+  - Started subagent vi-nonabelian: multi-component vacua for A5, A6, B6, B7, S1–S4.
+- Subagent nuc-escape (9fc419a), R059 (#166; astra holds up to R058): wall B is exact.
+  - A B−L/T3′ certificate is one-signed on all SM-singlet Y=0 weights of the full spectrum.
+  - With 2 families no (4̄,1,2) partner exists. With 1 family the partner exists but an extra SU(2)′ blocks ν^c.
+  - PR #158 (R055) merged.
+  - Started subagent diag-colour: non-regular/diagonal embeddings of SU(3)_C as an escape.
+- Subagent diag-colour (f503be5), R066 (#180; astra holds up to R065): with diagonal colour, n takes every value 1..12.
+  - Class V is closed exactly: there are no SU(7)–SU(6) link fields.
+  - Classes VI/VII: the three-family hypercharges always keep extra coloured bosons (SU(5) X,Y or leptoquarks).
+  - Started subagent wilson-lines: discrete Wilson lines or non-shift embeddings, to change the massless spectrum.
+  - PR #167 (R059) merged.

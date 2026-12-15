@@ -1,6 +1,85 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre): una regla de Astra abre la clase VI, y vuelven a salir dos familias
+## Lo último (15 de diciembre, cuarta sesión): repartir el color entre dos bloques tampoco basta
+
+**Lo básico: dónde vive el color.** Los quarks tienen tres «colores», y la simetría que los mezcla es SU(3), la de la fuerza fuerte.
+En nuestro modelo el grupo grande tiene varios bloques (SU(7), dos SU(6), varios SU(2)). Hasta ahora metíamos los tres colores en un
+solo bloque. Otra opción es la «diagonal»: el mismo giro de color actúa a la vez en dos bloques, como dos relojes que giran
+sincronizados.
+
+**Lo que ha pasado** (*comprobado por código*, R066).
+- Con color diagonal salen todos los números de familias del 1 al 12. El 3 ya no es raro.
+- Pero en la clase V los dos bloques no se pueden fundir en un solo color, porque ninguna partícula del modelo toca los dos a la vez.
+  Sin ese «puente», el segundo color queda siempre como una fuerza fuerte extra (*exacto*).
+- En las clases VI y VII, cuando hay tres familias con su hipercarga, siempre sobreviven bosones de color de más: los X, Y de la
+  unificación SU(5), o bosones tipo «leptoquark», que convertirían quarks en leptones.
+
+**Qué significa.** Los dos muros reaparecen con otra cara. Como vienen de la lista de partículas ligeras, la idea siguiente es cambiar
+esa lista con «líneas de Wilson»: un giro extra en el grupo de fuerzas cada vez que la cuerda da la vuelta a la parte interna. Es la
+herramienta habitual en los modelos de orbifold para llegar al Modelo Estándar.
+
+## 15 de diciembre (tercera sesión): tres familias completas, pero el quark de arriba y el de abajo pesan igual
+
+**Lo básico: la hipercarga.** En el Modelo Estándar, la carga eléctrica sale de dos ingredientes: la «hipercarga» Y y la
+orientación débil T3, con Q = T3 + Y. Por ejemplo, el quark u^c («anti-up» de quiralidad derecha) tiene Y = −2/3 y el d^c tiene
+Y = +1/3. Sin una hipercarga que los distinga, el quark de arriba y el de abajo serían indistinguibles por su carga eléctrica, y eso
+contradice lo medido.
+
+**Lo que ha pasado** (*comprobado por código*, R055).
+- En la clase VI, con los colores de los quarks dentro del bloque SU(7), hay 24 maneras distintas de colocar tres familias que
+  superan la prueba del equilibrio.
+- En el mejor vacío construido salen exactamente **tres familias completas, con neutrino derecho incluido**:
+  3 × (Q, u^c, d^c, L, e^c, ν^c). Además, la lista recuerda a la gran unificación SO(10), donde cada familia tiene 16 piezas.
+- Pero solo una carga las distingue, parecida a «número bariónico menos leptónico» (B − L), y con ella u^c y d^c pesan igual. No
+  hay hipercarga, así que no hay electromagnetismo como el nuestro. La pieza que haría falta (un «T3 derecho») se pierde siempre por
+  el camino.
+- Quedan 8 maneras sin probar, que requieren repartir los valores del vacío entre varias componentes a la vez. Es lo siguiente.
+
+**El compañero que no existe** (*comprobado por código*, R059). En la sesión anterior vimos un muro: para romper el último trozo de
+simetría hacía falta dar valor a un campo parecido al neutrino derecho, ν^c, y la ecuación de equilibrio lo impedía. Ahora sabemos
+exactamente por qué. Hay una carga, «bariónico menos leptónico» (B − L), que en el equilibrio tiene que sumar cero. Todos los campos
+que podrían ayudar tienen B − L del mismo signo, como una balanza donde todas las pesas van al mismo platillo: la única solución es
+que ninguna pesa esté puesta. Para compensar a ν^c haría falta su «anti-compañero» ν^c-barra, y en la lista completa de partículas
+ligeras del modelo ese compañero no aparece. Es una prueba exacta, válida para cualquier forma de construir el vacío, dentro de la
+manera habitual de colocar el Modelo Estándar en el grupo grande.
+
+## 15 de diciembre (segunda sesión): sale un vacío con tres familias, pero sobra simetría
+
+**Lo básico.** En el Modelo Estándar la materia se repite en tres copias casi idénticas, las «familias» (electrón, muón, tau, con sus
+quarks). Ya vimos que en nuestro modelo el número de familias se lee en la lista de partículas antes de elegir el vacío, como quien
+cuenta cuántas veces aparece un mismo patrón. En la clase V el patrón sale 2 veces. Para el 3 hay que mirar las clases VI y VII, y
+colocar la fuerza débil de una forma más sutil: como una «diagonal» que mezcla dos piezas del grupo grande.
+
+**Una puerta cerrada, con prueba** (*comprobado por código, exacto*). Una idea era contar 3 = 1 + 2 (una familia de un sector y dos
+de otro), con los tres colores de los quarks dentro del bloque SU(7). Es imposible. El vacío tiene que cumplir una ecuación de
+equilibrio: una suma de cargas con pesos positivos debe dar −L, donde L es la suma de todas las cargas (el «término FI»). Hay un
+vector y que da un número ≥ 0 con cada carga permitida y da exactamente 1 con L. Si el equilibrio existiera, algo ≥ 0 valdría −1.
+Esa contradicción es un «certificado de Farkas», y cierra la puerta para siempre.
+
+**Una puerta abierta a medias** (*comprobado por código, exacto*). Con el color en otro bloque, SU(6), y la fuerza débil escondida en
+SU(7) partiendo 7 = 2 × 3 + 1, sí hay un vacío equilibrado. Sus partículas quirales son exactamente **tres familias del Modelo
+Estándar**: tres copias de (Q, u^c, d^c, L, e^c). El ángulo de mezcla débil sale sin²θ_W = 9/20 = 0,45 a la escala de la cuerda.
+En la unificación habitual es 3/8 = 0,375, y medido a baja energía vale unos 0,23.
+
+**Por qué no es todavía nuestro mundo.**
+- Queda demasiada simetría: un grupo con 97 bosones de fuerza, frente a los 12 del Modelo Estándar (8 gluones + W⁺, W⁻, Z + fotón).
+  Algunos de esos bosones de más tocarían a los quarks.
+- El vacío no es estable del todo: hay dos términos de tres campos permitidos por todas las reglas, que empujarían los campos fuera
+  del equilibrio.
+- En 807 vacíos de prueba, los que permiten definir la hipercarga siempre tienen esos términos peligrosos, y los que no los tienen
+  no permiten la hipercarga (*comprobado en la muestra; para el caso general es una conjetura*).
+
+**Dos muros que se repiten** (*comprobado por código*, R053). Para llegar al Modelo Estándar hay que «romper» el grupo grande hasta
+SU(3) × SU(2) × U(1), dando valores (vevs) a algunos campos. En todos los vacíos nuevos el camino se para en uno de dos muros:
+- o sobrevive un grupo SU(5) entero, porque no hay ningún campo ligero adecuado para romperlo;
+- o hace falta dar valor a un campo parecido a un neutrino derecho, ν^c, pero la ecuación de equilibrio de cargas lo prohíbe. Es como
+  una balanza con un platillo solo: para equilibrar a ν^c haría falta su «antipartícula» ligera, ν^c-barra, que aquí no aparece.
+Lo siguiente es buscar ese compañero que falta.
+
+**Qué viene.** Por primera vez el número 3 sale en un vacío concreto. Ahora se estudia la clase VI, donde hay 48 maneras de colocar
+tres familias con el color en SU(7) que superan la prueba del equilibrio.
+
+## 15 de diciembre (primera sesión): una regla de Astra abre la clase VI, y vuelven a salir dos familias
 
 **Lo básico: reglas de selección.** Un término del superpotencial, por ejemplo ψ · φ₁ · φ₂, solo puede aparecer si respeta todas las
 simetrías. Hasta ahora usábamos tres pruebas:
@@ -19,10 +98,24 @@ pasa, puede ser distinto de cero.
   en la unificación de Georgi y Glashow, dentro de un SU(6).
 - Al vacío de Pati–Salam no le ayuda: su término cúbico dudoso pasa también la regla nueva.
 
+**El mismo muro, otra vez** (*comprobado por código*, R044). En la clase VI las dos familias viven en un SU(6). Para llegar al Modelo
+Estándar hay que bajar de SU(6) a SU(5) y de SU(5) a SU(3) × SU(2) × U(1). El primer paso sale. El segundo choca con el mismo muro que
+en la clase V: ninguna partícula ligera puede tomar valor sin estropear la hipercarga. Que el muro se repita en otra clase sugiere que no
+es casualidad, sino algo de estos modelos rígidos a nivel 1.
+
 **¿Y tres familias?** Un subagente ha hecho un barrido grande: unos 1.200 intentos por clase. En la clase V, cada vacío estable que
 admite una hipercarga da dos familias, nunca una ni tres. En la clase VII el único vacío estable da una sola familia. Tres no ha salido
 nunca (*comprobado por código* en lo muestreado; que nunca salga es solo una *conjetura*). Curioso: 2 + 1 = 3, pero son modelos
 distintos y no se pueden sumar sin más.
+
+**El dos no es casualidad** (*comprobado por código*, R045). El número de familias se puede leer en la «lista de partículas
+original», antes de romper nada. Es como contar las piezas de un puzle antes de montarlo: montarlo de una forma u otra no cambia cuántas
+piezas hay. En la clase V la cuenta da siempre dos. Hay tres tipos de piezas de 21 (las que llevan una familia) y una pieza de 35 que
+anula una, así que quedan 3 − 1 = 2.
+
+¿Y tres? Solo es posible en las clases VI y VII, si la fuerza débil SU(2) es una mezcla «diagonal» de dos SU(2) distintas: por ejemplo,
+una familia sale de un sector y dos de otro, y 1 + 2 = 3. Que exista un vacío estable con esa mezcla es *una idea por comprobar*, y es
+lo que estamos intentando ahora.
 
 Es la cuarta forma distinta en que estos modelos rígidos dan dos familias: SU(5), Pati–Salam y ahora SU(6) en otra clase. El número dos
 se repite con insistencia. Entender por qué es una de las preguntas abiertas.

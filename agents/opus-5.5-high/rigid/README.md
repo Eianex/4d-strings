@@ -30,6 +30,18 @@ Scratch scripts behind notes/d4-rigidity.md §5 (not part of the test suite).
   under SU(6)×SU(2)²×SU(6)_h (`ps3`), the three 15̄+15 extensions with their relations and charge test (`ps4`),
   and the T3_R / B−L / extra-U(1) table behind the D-term obstruction (`ps5`).
 
+## nu^c-bar wall (nuc-escape subagent, 2026-12-15; notes/rigid-nuc-escape.md)
+
+- `nuc_sstar.py V VI VII`: for every embedding of SU(3) x SU(2)_L (123 per class), the maximal FI support over all
+  SU(3) x SU(2)_L singlet weights, ignoring Y, and its stabiliser (log `nuc_sstar_log.txt`).
+- `nuc_lex.py`, `nuc_lexd.py`: lexicographic D-term certificates from natural generators (B - L, T3s, SU(n) index
+  elements) for the Pati-Salam-like hypercharges of u1a, s5a, R036 and "60" (log `nuc_lexd_log.txt`).
+- `nuc_facts.py`: the B - L / Y / T3 tables quoted in the note.
+- `nuc_dropone.py VAC EMB`: lets Y leave the stage-one torus one vev direction at a time (exact search, 150 s per
+  direction) and evaluates each new Y at one stage (logs `nuc_dropone_*_log.txt`).
+- `nuc_onestage.py CLASS EMB SEED DRAWS`: one-stage D-flat sampler restricted to SM-singlet weights
+  (log `nuc_onestage_VI_c5-L5w_log.txt`).
+
 ## Vacuum survey (session 21, notes/rigid-vacuum-survey.md)
 
 - `survey.py`: one script for the whole survey, in exact arithmetic. Subcommands `fields`, `sample`
@@ -39,3 +51,12 @@ Scratch scripts behind notes/d4-rigidity.md §5 (not part of the test suite).
   `table`. Pickles go to `local/scratch/vacsurvey/` (ignored by git).
 - `survey_table.log`: classes IV–VII, 4 seeds × 300 trials each, plus the class-VI vacua with degree ≥ 6
   sources. `survey_classV_members.log`: the 11 other class-V shifts with seed 201, all identical.
+
+## Diagonal colour (diag-colour subagent, 2026-12-15; notes/rigid-diag-colour.md)
+
+- `diag/dlib.py`: library for general (non-regular) SU(3) x SU(2) embeddings of classes V, VI, VII:
+  H-invariant effective fields, H-graded stabiliser, first-moment test, exact Y search, joint MILP.
+- `diag/scan.py` (census + FI cone, `scan.log`), `diag/ymom.py` (first moments, `ymom.log`),
+  `diag/stab2.py` (generic stabilisers, `stab2_*.log`), `diag/links.py` (link fields), `census.log`.
+- `diag/yjoint.py` (support + Y, conflict-free), `diag/yall.py` (any vevs + stabiliser bound),
+  `diag/vac.py` (vertex sampling), `diag/cand.py`, `diag/ycand.py`. Pickles in `local/scratch/diag/`.

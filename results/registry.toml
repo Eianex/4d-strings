@@ -422,3 +422,15 @@ depends_on = ["R049"]
 claim_issue = 146
 assumptions = ["D6 plus D4 with the original half glue, momentum identities only, no full superconformal closure assumed"]
 evidence = ["tests/test_intrinsic_fusion.py::test_split_spinor_currents", "notes/chiral-selection.md"]
+
+[[result]]
+id = "R051"
+title = "Two cyclic triples extend the R050 currents to a c=9 worldsheet N=2 subalgebra with index-three gluing to its complement"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R050"]
+claim_issue = 149
+assumptions = ["Integral odd extension by the three R050 momenta, chiral free boson Wick products and bilinear sign cocycle", "Partial stress tensor only, no modular completion or selection of critical dimension"]
+evidence = ["tests/test_intrinsic_fusion.py::test_odd_current_closure", "notes/current-closure.md"]

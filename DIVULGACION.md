@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (15 de diciembre, segunda sesión): una vibración que solo necesitamos a mitad del cálculo
+## Lo último (15 de diciembre, tercera sesión): nueve vibraciones y una condición compartida
+
+La cuerda deja una superficie al moverse. En esa superficie estudiamos cómo se combinan las vibraciones de peso un sexto y un tercio para dar otra de peso un medio. Queríamos saber si las reglas de combinación también describen la energía.
+
+El truco consiste en tomar tres flechas perpendiculares de longitud uno. Restamos la segunda de la primera, la tercera de la segunda y la primera de la tercera. Cada pareja de diferencias tiene producto escalar menos uno. A las tres les sumamos la misma flecha unitaria perpendicular al dibujo. Esa flecha aporta más uno y cancela el menos uno. Ahora las tres diferencias modificadas son perpendiculares entre sí.
+
+Repetimos el dibujo dos veces. A las tres direcciones que ya teníamos añadimos dos grupos de tres. Así llegamos a nueve. **Comprobado por código y cálculo algebraico.** Sus vibraciones obedecen una regla común para la energía y conservan las cargas que nos interesaban. El nueve mide la contribución de estas vibraciones a la energía cuántica de la superficie. No cuenta dimensiones del espacio.
+
+Hay una sorpresa. Podemos separar la energía de las otras seis direcciones, pero algunas vibraciones solo están permitidas si ambos grupos cambian a la vez. Hay tres maneras de emparejarlos. Si conservamos únicamente la más sencilla, perdemos parte de la teoría original. Vamos a comprobar qué ocurre con las tres al intercambiar las dos vueltas de una superficie con forma de rosquilla. Sigue abierto por qué elegir nueve, pues también hemos encontrado un grupo de trece.
+
+## 15 de diciembre (segunda sesión): una vibración que solo necesitamos a mitad del cálculo
 
 En la red que estudiamos, cada vibración se representa mediante una flecha. Su peso es la mitad de la longitud al cuadrado. Elegimos una dirección sumando las flechas de peso un sexto y un tercio. La flecha resultante mide una unidad. La sombra de cualquier flecha sobre esa dirección mide, como máximo, el doble de su peso.
 

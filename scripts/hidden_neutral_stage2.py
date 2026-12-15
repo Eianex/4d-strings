@@ -1,12 +1,14 @@
 """R114 stage 2: hidden neutrality and hypercharge at every candidate three-family point.
 
-Usage: python scripts/hidden_neutral_stage2.py SCANDIR WORKER NWORKERS [MAX_CHARGED [LIMIT]]
-Reads the spec-*.pkl frames of scripts/hidden_neutral_scan.py (points with |s| = 3 or |t| = 3)
-and writes SCANDIR/stage2-WORKER.jsonl: hidden factors and the coloured left-handed irreps with
-hidden non-abelian charge. For points with at most MAX_CHARGED such irreps (default -1: none
-searched), and for each SU(2) with 3 net quark doublets, it runs the staged hypercharge search
-with every hidden group unbroken and with every hidden group broken (the most general Y: a
-solution with some hidden groups unbroken is also one with all of them broken).
+Usage: python scripts/hidden_neutral_stage2.py SCANDIR WORKER NWORKERS [MODE [MAX_CHARGED [LIMIT]]]
+Reads the spec-*.pkl frames of scripts/hidden_neutral_scan.py (points with |s| = 3 or |t| = 3).
+MODE info (default): writes SCANDIR/stage2-WORKER.jsonl with the hidden factors and the number
+of coloured left-handed states with hidden non-abelian charge.
+MODE search: writes SCANDIR/search-WORKER.jsonl; for each SU(2) with 3 net quark doublets, the
+staged hypercharge search with every hidden group unbroken (every point) and with every hidden
+group broken (only points with at most MAX_CHARGED hidden-charged coloured states; this is the
+most general Y: a solution with some hidden groups unbroken is also one with all of them
+broken). LIMIT caps the nodes of one stage ("limit" is recorded when it is hit).
 Author: opus-5.5-high (2026-12-15), astra's line (#130).
 """
 
@@ -19,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "src"), str(ROOT / "tests")]
 
-from strings4d.hidden_neutral_scan import coloured_hidden_content, staged_search  # noqa: E402
+from strings4d.hidden_neutral_scan import hidden_singlet_count, staged_search  # noqa: E402
 from strings4d.niemeier_e6_shift import unbroken_factors  # noqa: E402
 from strings4d.three_family_point import (  # noqa: E402
     Affine,
@@ -43,7 +45,9 @@ def frames(path):
                 return
 
 
-def search(total, facs, w, colour, weak, hidden, limit):
+def search(total, facs, w, colour, weak, hidden, limit, other=None):
+    """(number of solutions or "limit"/"exotic-class", stage stats, [k_Y, Y breaks `other`]
+    per solution)."""
     _, b1, g1, _ = model()
     keep = [facs[colour], facs[weak]] + [facs[h] for h in hidden]
     ys = u1_basis(b1, keep)
@@ -51,26 +55,33 @@ def search(total, facs, w, colour, weak, hidden, limit):
                                Fraction(0))
     st = sm_states(w, facs, colour, weak, ys)
     if not all(lab in ((0, 0), (1, 0), (0, 1)) and wd in (1, 2) for lab, wd, _, _ in st):
-        return "exotic-class", None
+        return "exotic-class", None, []
     cls = classify(st, (0, 1))
     forms = [[charge(x, y) for y in ys] for *_, x in cls]
     try:
         sols, stats = staged_search(cls, forms, base, limit=limit)
     except RuntimeError:
-        return "limit", None
-    return len(sols), stats
+        return "limit", None, []
+    info = []
+    for aff in sols:
+        c = aff.point()
+        y = [sum((ci * v[j] for ci, v in zip(c, ys, strict=True)), Fraction(0)) for j in range(24)]
+        brk = other is not None and any(charge(r, y) for r in facs[other].simple)
+        info.append([str(2 * dot(y, y)), brk, len(aff.rows) == aff.n])
+    return len(sols), stats, info
 
 
 def main():
     scan, worker, nw = Path(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3])
-    maxc = int(sys.argv[4]) if len(sys.argv) > 4 else -1
-    limit = int(sys.argv[5]) if len(sys.argv) > 5 else 200000
+    mode = sys.argv[4] if len(sys.argv) > 4 else "info"
+    maxc = int(sys.argv[5]) if len(sys.argv) > 5 else -1
+    limit = int(sys.argv[6]) if len(sys.argv) > 6 else 20000
     m, b1, g1, _ = model()
     pts = []
     for f in sorted(scan.glob("spec-*.pkl")):
         pts += list(frames(f))
     pts.sort(key=lambda x: x[0])
-    out = scan / (f"stage2-{worker}.jsonl" if maxc < 0 else f"search-{worker}.jsonl")
+    out = scan / (f"stage2-{worker}.jsonl" if mode == "info" else f"search-{worker}.jsonl")
     done = {json.dumps(json.loads(line)["p"]) for line in out.open()} if out.exists() else set()
     from strings4d.hidden_neutral_scan import (
         chiral_weights_fast,
@@ -96,23 +107,24 @@ def main():
             sw, tw = [i for i in vis_idx if len(facs[i].pos) == 1]
             hidden = [i for i, f in enumerate(facs) if f.copy != 1]
             w = chiral_weights_fast(total, wm)
-            ch = coloured_hidden_content(w, facs, colour, hidden)
-            charged = sum(n for (_, dims), n in ch.items() if any(d > 1 for d in dims))
+            ncol, nsing = hidden_singlet_count(w, facs, colour, hidden)
+            charged = ncol - nsing
             rec = {"p": key, "st": [s, t],
                    "hidden": [[facs[i].copy, len(facs[i].pos), facs[i].rank] for i in hidden],
-                   "coloured": sum(ch.values()), "coloured_hidden_charged": charged,
+                   "coloured_states": ncol, "coloured_hidden_charged": charged,
                    "search": {}}
-            if charged > maxc:
-                if maxc >= 0:
-                    continue
-            else:
+            if mode == "search":
                 for name, weak, fam in (("s", sw, s), ("t", tw, t)):
                     if abs(fam) != 3:
                         continue
-                    kept = search(total, facs, w, colour, weak, tuple(hidden), limit)
-                    broken = search(total, facs, w, colour, weak, (), limit)
-                    rec["search"][name] = {"all_kept": kept[0], "all_broken": broken[0],
-                                           "stats_broken": broken[1]}
+                    oth = tw if weak == sw else sw
+                    kept = search(total, facs, w, colour, weak, tuple(hidden), limit, oth)
+                    rec["search"][name] = {"all_kept": kept[0], "stats_kept": kept[1],
+                                           "sols_kept": kept[2]}
+                    if charged <= maxc:
+                        broken = search(total, facs, w, colour, weak, (), limit, oth)
+                        rec["search"][name].update(all_broken=broken[0], stats_broken=broken[1],
+                                                   sols_broken=broken[2])
             fh.write(json.dumps(rec) + "\n")
             fh.flush()
 

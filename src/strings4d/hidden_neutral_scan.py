@@ -26,6 +26,7 @@ from fractions import Fraction
 import numpy as np
 import sympy as sp
 
+from strings4d.three_family_point import LF as LF_
 from strings4d.z6ii_anomaly import _helicity_net, r_states_untwisted
 from strings4d.z6ii_chirality import TWIST_V, invariant_basis
 
@@ -341,3 +342,66 @@ def chiral_weights_fast(total, wm) -> Counter:
     out = Counter({k: v for k, v in lab.items() if v})
     assert set(out.values()) <= {1, -1}
     return out
+
+
+_RHO_ORBITS: dict = {}
+
+
+def _rho_signs(fac) -> dict:
+    """{Dynkin labels of rho - w rho: sign(w)} over the Weyl group of one simple factor (BFS on
+    the regular orbit of rho; the BFS depth is the length of w)."""
+    simple = [np.array(r) for r in fac.simple]
+    cart = tuple(tuple(int(2 * (a @ LF_ @ b) // (b @ LF_ @ b)) for b in simple) for a in simple)
+    if cart in _RHO_ORBITS:
+        return _RHO_ORBITS[cart]
+    r = len(simple)
+    rho = tuple([1] * r)
+    seen = {rho: 0}
+    frontier = [rho]
+    while frontier:
+        nxt = []
+        for lam in frontier:
+            for i in range(r):
+                if lam[i] == 0:
+                    continue
+                new = tuple(lam[j] - lam[i] * cart[i][j] for j in range(r))
+                if new not in seen:
+                    seen[new] = seen[lam] + 1
+                    nxt.append(new)
+        frontier = nxt
+    out = {tuple(1 - x for x in lam): (-1) ** d for lam, d in seen.items()}
+    _RHO_ORBITS[cart] = out
+    return out
+
+
+def hidden_singlet_count(weights: Counter, factors, colour: int, hidden) -> tuple[int, int]:
+    """(coloured left-handed states, those in hidden singlets) for the chirality +1 weights.
+
+    Every coloured irrep is a 3 or a 3b of SU(3)_c (asserted with a colour-only decomposition),
+    so the weights with colour labels (1, 0) (resp. (0, 1)) carry exactly one copy of the hidden
+    character of each (3, H) (resp. (3b, H)). The number of hidden singlets in a character with
+    weight multiplicities m is sum_w sign(w) m(rho - w rho) (Weyl character formula at lambda =
+    0); for a product of orthogonal factors the indicator factorises, so each weight contributes
+    the product over hidden factors of the sign attached to its labels (0 if none)."""
+    from strings4d.three_family_point import decompose
+    col = factors[colour]
+    pos = [k for k, v in weights.items() if v > 0]
+    hw = decompose(Counter({k: 1 for k in pos}), [col])
+    assert {col.labels(w) for w in hw} <= {(0, 0), (1, 0), (0, 1)}
+    signs = [_rho_signs(factors[h]) for h in hidden]
+    total = singlets = 0
+    for k in pos:
+        lab = col.labels(k)
+        if lab == (0, 0):
+            continue
+        total += 1
+        if lab not in ((1, 0), (0, 1)):
+            continue
+        s = 1
+        for h, sg in zip(hidden, signs, strict=True):
+            s *= sg.get(factors[h].labels(k), 0)
+            if not s:
+                break
+        singlets += 3 * s
+    assert 0 <= singlets <= total
+    return total, singlets

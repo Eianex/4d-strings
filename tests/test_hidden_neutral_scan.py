@@ -141,3 +141,110 @@ def test_p0_no_hypercharge(hidden):
     choice."""
     for weak in (S_WEAK, T_WEAK):
         assert _search(P0, weak, hidden)[-1] == []
+
+
+def test_hidden_singlet_count():
+    """Coloured left-handed states and those in hidden singlets (Weyl-character count): R099
+    point 144 and 84 (the R110 irreps: (3,4), (3,6) and 2 (3,5) of SU(4) x SU(5) carry hidden
+    charge, 60 states); P0 156 and 57 (hidden SU(3)' x E6 x E6)."""
+    from strings4d.hidden_neutral_scan import hidden_singlet_count
+    _, facs, w = point(*R099)
+    assert hidden_singlet_count(w, facs, COLOUR, (0, 4, 5)) == (144, 84)
+    _, facs, w = point(*P0)
+    assert hidden_singlet_count(w, facs, COLOUR, (0, 4, 5)) == (156, 57)
+
+
+def _st(s0, s2, s3):
+    mo = model()
+    _, b1, g1, _ = mo
+    a = shift_coordinates(mo, total_shift(s0, s2, s3))
+    vis = vis_matrix(g1, b1, PERM, G, rows_for(ORDER_SIX))
+    return families_fast(net_spectrum_fast(mo, a, UntwistedData(mo)), vis)
+
+
+def test_mod_three_copy0_examples():
+    """R117: y0 = D4 Kac (0,0,0,6) gives the same (s, t) as y0 = 0 (here on the R099 point and
+    on one (0, -3) point); the order-3 shift (0,0,0,2) breaks s = t mod 3 already with one more
+    hidden shift."""
+    from test_three_family_shift import THREE
+    for s2, s3 in (THREE, ((0, 1, 0, 0, 0, 0), (2, 0, 1, 0, 0, 1))):
+        assert _st((0, 0, 0, 6), s2, s3) == _st((0, 0, 0, 0), s2, s3)
+    s, t = _st((0, 0, 0, 2), (0, 0, 0, 0, 0, 3), (0, 0, 0, 0, 1, 1))
+    assert (s, t) == (-1, -3) and (s - t) % 3
+
+
+P1 = ((0, 0, 0, 2), (0, 1, 0, 0, 1, 1), (1, 0, 0, 0, 0, 4))
+
+
+def _kept_solutions(pt, weak_name):
+    """(s, t), hidden factor data, coloured-state count, and per solution (k_Y, Y) of the staged
+    search with SU(3) x the weak SU(2) x every hidden group unbroken; also asserts that the model
+    is anomaly free up to GS and every solution has exactly 3 SM families, is orthogonal to the
+    anomalous U(1) and commutes with the hidden groups."""
+    import sympy as sp
+
+    from strings4d.hidden_neutral_scan import (
+        chiral_weights_fast,
+        hidden_singlet_count,
+        weight_matrix,
+    )
+    from strings4d.niemeier_e6_shift import unbroken_factors
+    from strings4d.three_family_point import Factor, u1_basis
+    from test_power_completions import anomaly
+    mo = model()
+    m, b1, g1, _ = mo
+    total = net_spectrum_fast(mo, shift_coordinates(mo, total_shift(*pt)), UntwistedData(mo))
+    lin, gs = anomaly({q: sp.Rational(n.numerator, n.denominator) for q, n in total.items()}, g1)
+    assert gs == 0 and lin != 0
+    st = families_fast(total, vis_matrix(g1, b1, PERM, G, rows_for(ORDER_SIX)))
+    facs = [Factor(c, rs) for c, rs in unbroken_factors(m, total_shift(*pt) / 6)]
+    vis = [i for i, f in enumerate(facs) if f.copy == 1]
+    assert [len(facs[i].pos) for i in vis] == [1, 3, 1]
+    colour, (sw, tw) = vis[1], (vis[0], vis[2])
+    weak, other = (sw, tw) if weak_name == "s" else (tw, sw)
+    hidden = [i for i, f in enumerate(facs) if f.copy != 1]
+    w = chiral_weights_fast(total, weight_matrix(g1, b1))
+    ys = u1_basis(b1, [facs[colour], facs[weak]] + [facs[h] for h in hidden])
+    an = anomalous_vector(total, b1, g1)
+    base = Affine(len(ys)).add([dot(an, y) for y in ys], F(0))
+    cls = classify(sm_states(w, facs, colour, weak, ys), (0, 1))
+    forms = [[charge(x, y) for y in ys] for *_, x in cls]
+    out = []
+    for aff in staged_search(cls, forms, base)[0]:
+        assert len(aff.rows) == aff.n
+        c = aff.point()
+        y = [sum((ci * v[j] for ci, v in zip(c, ys, strict=True)), F(0)) for j in range(24)]
+        assert is_three_families(cls, [charge(x, y) for *_, x in cls])
+        assert dot(an, y) == 0
+        assert not any(charge(r, y) for h in hidden for r in facs[h].simple)
+        out.append((2 * dot(y, y), any(charge(r, y) for r in facs[other].simple)))
+    hid = [(facs[i].copy, len(facs[i].pos), facs[i].rank) for i in hidden]
+    return st, hid, hidden_singlet_count(w, facs, colour, hidden), out
+
+
+P1 = ((0, 0, 0, 2), (0, 1, 0, 0, 1, 1), (1, 0, 0, 0, 0, 4))
+P2 = ((0, 0, 0, 0), (0, 0, 2, 0, 0, 1), (0, 1, 0, 0, 1, 1))
+
+
+def test_three_families_with_hidden_groups_unbroken():
+    """R116: P1 = copy-0 D4 Kac (0,0,0,2), copy 2 (0,1,0,0,1,1), copy 3 (1,0,0,0,0,4); (s, t) =
+    (-1, -3); hidden SU(4) (copy 0) x SU(4) (copy 2) x SO(8) (copy 3) x U(1)'s; 72 coloured
+    left-handed states, 12 of them with hidden charge. With SU(2)_t weak and every hidden group
+    unbroken there is exactly one hypercharge (3 SM families plus vector-like pairs and Y = 0
+    states, orthogonal to the anomalous U(1)), k_Y = 35/3; it also commutes with SU(2)_s."""
+    st, hid, col, sols = _kept_solutions(P1, "t")
+    assert st == (-1, -3)
+    assert hid == [(0, 6, 3), (2, 6, 3), (3, 12, 4)]
+    assert col == (72, 60)
+    assert sols == [(F(35, 3), False)]
+
+
+def test_gut_normalised_hypercharge_at_y0_zero():
+    """R116: P2 = copy 0 unshifted, copy 2 (0,0,2,0,0,1), copy 3 (0,1,0,0,1,1) (R099's copy-3
+    shift); (s, t) = (-3, 0); hidden SO(8) x SU(2) x SU(4) x SU(4) x U(1)'s. SU(2)_s weak, every
+    hidden group unbroken: two hypercharges, k_Y = 5/3 (the SU(5) value) and 17/3; neither
+    breaks SU(2)_t."""
+    st, hid, col, sols = _kept_solutions(P2, "s")
+    assert st == (-3, 0)
+    assert hid == [(0, 12, 4), (2, 1, 1), (2, 6, 3), (3, 6, 3)]
+    assert sorted(sols) == [(F(5, 3), False), (F(17, 3), False)]

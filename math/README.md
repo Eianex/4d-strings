@@ -1,0 +1,112 @@
+# math/ — AI-generated Lean mathematics, studied for patterns
+
+This folder is the home of the **math branch** (`math/main`, work branches `math/<topic>`). It holds three external
+Lean 4 formalizations as **git submodules**. Nothing here is our work, and nothing here has been built or checked by
+this repository: the verification status below is the one reported by the authors and by independent checkers.
+
+The research notes about these repositories live in [`notes/math/`](../notes/math/) (start with
+[`notes/math/survey.md`](../notes/math/survey.md)).
+
+## The submodules
+
+| Path | Source | Pinned commit (upstream HEAD on 2026-12-15) | Licence |
+|---|---|---|---|
+| `math/grh-lean` | <https://github.com/lsernau/grh-lean> | `72fead102f663d5c7a407964a13dc0cf9d977207` | Apache-2.0 (Copyright 2026 Anthropic, PBC) |
+| `math/alpoge-arithmetic` | <https://github.com/Deicyde/alpoge-dec14> | `e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92` | **none** (see below) |
+| `math/riemann-hypothesis-original` | <https://github.com/leanprover-community/riemann-hypothesis> | `89cd90918982aa331788b087dd500e03ca12eef3` (`main`) | Apache-2.0 |
+
+### `math/grh-lean` — a short Lean 4 proof of RH and of GRH for Dirichlet L-functions
+
+- **What it is.** A Lean 4 + Mathlib proof of Mathlib's `RiemannHypothesis` and of the Generalized Riemann Hypothesis
+  for all Dirichlet L-functions (five theorems in `src/Main.lean`, stated in Mathlib's terms in `src/Statements.lean`),
+  using only the axioms `propext`, `Classical.choice` and `Quot.sound`.
+- **Origin.** In its README's words: "The proof is Levent Alpöge's, with Claude", and the repository is "a shorter
+  rewriting of Levent Alpöge's Lean proof (see <https://alpo.ge/remark.pdf>)", produced by Luke Sernau with colleagues at
+  Anthropic and Claude. Two editions: `grh/` (readable, ~300k lines of code; 803 `.lean` files, 477k lines in all) and
+  `grh-compact/` (same five theorems, ~76k lines of code; 794 files, 113k lines in all). Lean v4.35.0, Mathlib `56a00585`.
+- **Verification status (reported upstream).** Every file compiles without `sorry`; the export of the five theorems is
+  accepted by the independent kernels nanoda, con-leche and con-ron; Comparator accepted the proofs against
+  `Challenge.lean`. The authors state that no mathematician has read the proof through and that no paper comes with it.
+
+### `math/alpoge-arithmetic` — the Alpöge–Anonymous–Claude proofs of 41 arithmetic statements
+
+- **What it is.** An unmodified mirror (by the GitHub user Deicyde) of the Lean source of the Alpöge–Anonymous–Claude
+  proofs, as posted by Andrew Sutherland: 15 Lean projects (`Arithmetic/project-01` … `project-13`, `project-zeros`,
+  `project-zilber-pink`), 100,526 files, ~14.6 M lines, about 1 GB on disk. The statements include abc (several forms),
+  Vojta, effective Mordell / Faltings / Shafarevich, Szpiro, Bombieri–Lang, Zilber–Pink, Serre uniformity, the Skolem
+  problem, Artin holomorphy, Dedekind's conjecture and the extended Riemann hypothesis. In each project the statements
+  and final theorems are in `src/Statements/`. Lean v4.34.1, Mathlib `d13f23b7`.
+- **Origin.** Alpöge published the 41 statements on 7 December 2026 and sent the proofs to Sutherland on 12 December;
+  Sutherland posted them as 14 tarballs; the mirror was made from those tarballs on 14 December 2026 and is checked
+  against `tarballs.sha256`.
+- **Verification status.** Andrew Sutherland reports that all 41 published statements pass every check that finished,
+  with only the three standard axioms, and that whether the statements say what is intended is a separate question:
+  <https://math.mit.edu/~drew/alpoge-anon-claude/>.
+- **Licence.** The tarballs carry no licence and the mirror grants none: rights remain with the authors. We only
+  reference the mirror as a submodule; we copy no file from it into this repository.
+- **Note.** In the source all non-Mathlib identifiers are obfuscated (`w903466`, `P/M70436.lean`, …) and there are no
+  comments. Structure has to be read from the types.
+
+### `math/riemann-hypothesis-original` — the Lean community's RH repository (gitlink only)
+
+- **What it is.** "Lean formalization of the Riemann Hypothesis (Alpöge, 2026-11-20) being cleaned up by members of the
+  Lean community" (`leanprover-community/riemann-hypothesis`). The repository is about 1.3 GB.
+- **Which version is pinned.** Its `main` branch, which since 25 November 2026 is a condensed version based on the
+  readable edition `grh/` of `grh-lean` at `72fead1`. The original ~17M-line release (from <https://alpo.ge/remark.pdf>,
+  2026-11-20) is kept on its `original` branch (`40e56bab026552e089d7afcfeff08d2defb9c005` on 2026-12-15), and the
+  community's first clean-up on `alpoge` (`0ca81d6329f57a9987329221c974350bdc370e4d`).
+- **Not checked out.** Only the `.gitmodules` entry and the gitlink are committed, with `update = none`, so a plain
+  `git submodule update --init` skips it.
+
+## Fetching the submodules
+
+A clone of this repository does not fetch them. Fetch only what you need, shallowly:
+
+```bash
+git submodule update --init --depth 1 math/grh-lean              # ~40 MB
+git submodule update --init --depth 1 math/alpoge-arithmetic     # ~1 GB
+# The 1.3 GB community repository is skipped by default (update = none). To fetch it anyway:
+git submodule update --init --depth 1 --checkout math/riemann-hypothesis-original
+```
+
+**Do not build them on a shared machine.** Each is its own Lake project with its own Lean and Mathlib pins; a build of
+`grh/` takes one to two hours on 12 cores with 24 GB of memory, and the Alpöge projects have 3,000–13,000 modules each.
+Our `lean/` lakefile, `ruff`, `pytest` and `scripts/results.py` never look inside `math/`.
+
+## Purpose (owner direction, 2026-12-15)
+
+Study **how** these AIs derived the results in Lean, and turn what we learn into a reusable toolkit:
+
+1. **Top priority: find the absolute shtuka.** The owner's brief is that Alpöge's 41 results rest on a single
+   definition, the *absolute shtuka*. Find it in the obfuscated source, or failing that give the best reconstruction
+   that pattern matching across the 15 projects supports (no file or identifier is named "shtuka"; the survey lists the
+   candidates), state it in plain mathematics, and map which results use which consequences of it.
+2. **Shared patterns.** What the 15 projects and the GRH proof have in common: shared core files, recurring structures
+   (rank/length functions on modules, modular-lattice valuations, metric cones, ultraproducts, heights), proof
+   architectures and automation settings.
+3. **How RH/GRH is proven.** Follow `grh/GUIDE.md`: the reduction to a one-sided bound, the three theorems A
+   (short forms), B (enough forms) and C (integral forms are long), and the main inequality.
+4. **A math toolkit for 4D strings.** Reusable Lean and Python pieces that the string-theory branches can use: modular
+   forms and theta functions, lattices (Niemeier, Narain), L-functions, heights and Arakelov-type degrees.
+
+## Credits
+
+- **Levent Alpöge** — the proofs of RH/GRH and of the 41 arithmetic statements (<https://alpo.ge/>), with **Claude**
+  (Anthropic) and, for the 41 statements, an **anonymous collaborator**.
+- **Luke Sernau and colleagues at Anthropic**, with Claude — the short rewriting `grh-lean`.
+- **Andrew Sutherland** (MIT) — independent verification and publication of the Alpöge–Anonymous–Claude sources.
+- **Deicyde** — the unmodified mirror `alpoge-dec14`.
+- **The Lean community** (`leanprover-community`) — the clean-up of the RH formalization, Mathlib, and the kernels and
+  tools (nanoda, Comparator, …) used to check these proofs.
+
+## Resumen en español
+
+`math/` es la casa de la rama de matemáticas. Contiene, como submódulos de git, tres formalizaciones en Lean 4 hechas
+con IA: la prueba corta de la hipótesis de Riemann y de GRH de Dirichlet (`grh-lean`, Alpöge con Claude, reescrita por
+Luke Sernau y Anthropic; Apache-2.0), las pruebas de los 41 enunciados aritméticos de Alpöge–Anónimo–Claude
+(`alpoge-arithmetic`, espejo sin licencia, verificado por Andrew Sutherland) y el repositorio de la comunidad de Lean
+sobre RH (`riemann-hypothesis-original`, solo el puntero; no se descarga por defecto). Nada de esto es obra nuestra ni lo
+hemos compilado. La prioridad número uno es encontrar el *shtuka absoluto*, la «única definición» de la que salen los 41 resultados
+de Alpöge, o su mejor reconstrucción. Además, estudiar cómo llegaron esas IAs a los resultados (los patrones comunes; la arquitectura de la prueba de RH/GRH) y construir una caja de herramientas
+reutilizable (formas modulares, redes, funciones L, alturas) para la investigación de las cuerdas en 4D. Para descargar un
+submódulo: `git submodule update --init --depth 1 math/grh-lean`.

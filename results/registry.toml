@@ -374,3 +374,27 @@ depends_on = ["R032", "R037", "R039"]
 claim_issue = 132
 assumptions = ["R039 example, momenta of total weight one with individual weights at most one half", "class V twisted components with scalar H sum (1,1,1) and phase-frame momentum conservation, no amplitude inferred"]
 evidence = ["tests/test_intrinsic_fusion.py::test_neutral_cubic_labels", "tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/intrinsic-fusion.md"]
+
+[[result]]
+id = "R046"
+title = "Simultaneous 1/6, 1/3 and 1/2 sector minima in the rank-six parity lattice with A2"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R039", "R040"]
+claim_issue = 141
+assumptions = ["full dual of the specified positive even lattices with additive grading, exponential weights only, no minimal rank claim"]
+evidence = ["tests/test_intrinsic_fusion.py::test_parity_sector_minima", "notes/sector-minima.md"]
+
+[[result]]
+id = "R047"
+title = "The D10 extension retains all three sector minima and only the 123 triangle and its conjugate at those minima"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R046"]
+claim_issue = 142
+assumptions = ["specified rank-15 positive even lattice, nonzero grades, total weight one and exact momentum conservation", "sector minima are a restriction of the count, not a physical projection"]
+evidence = ["tests/test_intrinsic_fusion.py::test_spinor_extension", "notes/sector-minima.md"]

@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (14 de diciembre, decimocuarta sesión): un triángulo con una vibración inesperada
+## Lo último (15 de diciembre): las tres fracciones aparecen en el primer escalón
+
+Imagina seis escaleras, numeradas del cero al cinco. Cada escalera agrupa vibraciones internas de la cuerda y la altura de cada peldaño mide lo que llamamos su peso. Queríamos que las escaleras 1, 2 y 3 empezaran exactamente en un sexto, un tercio y un medio. En el intento anterior aparecía un peldaño más bajo, a un doceavo.
+
+**Comprobado por código.** Encontramos una red donde las tres escaleras empiezan justo donde queríamos. Pero para sumar uno se podía elegir también tres veces un tercio. En una segunda red solo hay una flecha de momento con esa etiqueta y ese peso. Tres copias apuntan en la misma dirección y nunca cierran un triángulo. Ahora, entre los primeros peldaños, solo queda la combinación buscada y la que se obtiene al invertir todas las flechas.
+
+¿Y si subimos algún peldaño? Aparecen más combinaciones. Tenemos que explicar por qué la física elegiría las primeras vibraciones. Seguimos sin deducir las cuatro dimensiones del espacio-tiempo.
+
+## 14 de diciembre (decimocuarta sesión): un triángulo con una vibración inesperada
 
 Imagina tres flechas colocadas una detrás de otra que vuelven al punto de partida. Representan tres movimientos internos de la cuerda cuyos momentos se compensan. En el modelo más sencillo que estamos probando, el peso de cada vibración se obtiene multiplicando la longitud de su flecha por sí misma y dividiendo entre dos.
 

@@ -56,3 +56,88 @@ def test_neutral_cubic_labels():
             if labels[0]:
                 found.add(labels)
         assert found == neutral
+
+
+def test_parity_sector_minima():
+    from collections import Counter
+
+    from strings4d.intrinsic_fusion import neutral_triangles, parity_shells
+
+    for n in (1, 3, 5):
+        # Basis of the even sublattice: 2e0 and e0+ei, then the A2 roots.
+        basis = sp.eye(n+1)
+        basis[:, 0] = sp.Matrix([2]+[1]*n)
+        gram = sp.diag(basis*sp.diag(3, *([1]*n))*basis.T, sp.Matrix([[2, -1], [-1, 2]]))
+        assert gram.det() == 36 and all(d % 2 == 0 for d in gram.diagonal())
+        # The character vector e0+3 sum(ei) belongs to this lattice.
+        assert (1+3*n) % 2 == 0
+        assert all(x % 6 == 0 for x in gram*sp.Matrix([(1-3*n)//2]+[3]*n+[2, 4]))
+        shells = dict(parity_shells(n))
+        assert len(shells) == {1: 55, 3: 43, 5: 31}[n]
+        minima = [min(w for k, w in shells.values() if k == i) for i in range(6)]
+        assert minima == ([0, 4, 4, 12, 4, 4] if n == 1 else [0, 4, 8, 12, 8, 4])
+        if n == 1:
+            continue
+        counts = Counter()
+        ground = Counter()
+        for triangle in neutral_triangles(shells):
+            labels = tuple(sorted(shells[p][0] for p in triangle))
+            counts[labels] += 1
+            if all(shells[p][1] == minima[shells[p][0]] for p in triangle):
+                ground[labels] += 1
+        assert ground == {(1, 2, 3): 3, (3, 4, 5): 3, (2, 2, 2): 1, (4, 4, 4): 1}
+        extra = 7 if n == 3 else 3
+        assert counts == {**ground, (1, 1, 4): extra, (2, 5, 5): extra}
+
+
+def test_spinor_extension():
+    from collections import Counter
+
+    from strings4d.intrinsic_fusion import neutral_triangles, parity_shells
+
+    # Replace the norm-six generator by its half plus the D10 spinor.
+    d = sp.eye(10)
+    d[:, 9] = sp.Matrix([-1]*9+[2])
+    basis = sp.diag(1, d)
+    basis[0, :] = sp.ones(1, 11)/2
+    gram = basis*sp.diag(6, *([1]*10))*basis.T
+    assert gram.det() == 6 and all(x.is_integer for x in gram)
+    assert all(x % 2 == 0 for x in gram.diagonal())
+    # Character -2 times the old norm-six generator.
+    character = sp.Matrix([[-2]+[0]*10])
+    assert all(x.is_integer for x in character*basis.inv())
+    assert all(x % 6 == 0 for x in character*sp.diag(6, *([1]*10))*basis.T)
+    # D10 dual is integral or all half-integral. Only zero and signed
+    # unit vectors fit. m is the pairing with the norm-six generator.
+    assert 10*sp.Rational(1, 4) > 1
+    assert [(m, t) for m in range(-2, 3) for t in (0, 1)
+            if m*m+6*t <= 6 and (m+t) % 2 == 0] == [(-2, 0), (0, 0), (2, 0)]
+
+    shells = dict(parity_shells(3, spinor=True))
+    minima = [min(w for k, w in shells.values() if k == i) for i in range(6)]
+    assert minima == [0, 4, 8, 12, 8, 4]
+    counts = Counter()
+    ground = Counter()
+    for triangle in neutral_triangles(shells):
+        labels = tuple(sorted(shells[p][0] for p in triangle))
+        counts[labels] += 1
+        if all(shells[p][1] == minima[shells[p][0]] for p in triangle):
+            ground[labels] += 1
+    assert ground == {(1, 2, 3): 1, (3, 4, 5): 1}
+    assert counts == {**ground, (1, 1, 4): 5, (2, 5, 5): 5}
+
+    # A naive truncation of momentum addition to the minima is not associative.
+    p, q = (2, 0, 0, 0, 0), (0, 0, 0, 0, 1)
+    opposite = tuple(-x for x in q)
+
+    def projected(x, y):
+        if x is None or y is None:
+            return None
+        z = tuple(i+j for i, j in zip(x, y, strict=True))
+        if z in shells and shells[z][1] == minima[shells[z][0]]:
+            return z
+        return None
+
+    assert projected(p, q) == (2, 0, 0, 0, 1)
+    assert projected(projected(p, opposite), q) is None
+    assert projected(p, projected(opposite, q)) == p

@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 15 de diciembre de 2026 · Los cinco sectores pasan el balance relativo
+
+**R060, comprobado por código y argumento de campos libres.** En ambos emparejamientos de R058 las cinco potencias no triviales actúan con signo positivo sobre sus respectivas redes fijas. Los dos levantamientos del giro a espinores pasan la condición relativa de niveles. Una reflexión intercambia las dos elecciones y cambia la helicidad externa.
+
+El momento suma de R054, de peso un medio, pertenece al plano que gira media vuelta. Su campo aislado cambia de signo. Hay que buscar un compañero que compense la fase y comprobar las trazas entre sectores. El cálculo supone una teoría inicial equilibrada y deja abierto el intercepto absoluto. [Pruebas y alcance](notes/twist-powers.md).
+
 ## 15 de diciembre de 2026 · El giro de Opus exige mezclar dos planos
 
 **R058, comprobado por código con enteros exactos.** Las rotaciones independientes de un sexto, un tercio y media vuelta rompen el pegado de los tres triángulos. En cada una de sus ocho orientaciones, 72 de los 51 840 elementos de Weyl respetan la estructura compleja y tienen los ángulos reales buscados. Ninguno tiene determinante complejo uno.

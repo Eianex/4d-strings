@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (15 de diciembre, octava sesión): dos planos que hay que mirar juntos
+## Lo último (15 de diciembre, novena sesión): la onda que cambia de signo
+
+Un sexto más un tercio son tres sextos, es decir, un medio. En nuestro modelo, las dos vibraciones juntas pasaban una primera prueba que cada una por separado fallaba. Ahora hemos seguido la onda combinada al aplicar el giro que une los tres planos.
+
+La onda cae justo en el plano que gira media vuelta. Una flecha en ese plano acaba apuntando al revés. Si sumamos la onda y sus cinco imágenes sucesivas, aparecen tres copias con signo positivo y tres con signo negativo. Se cancelan. Otra onda que también cambie de signo podría compensarla, porque menos por menos da más.
+
+**Comprobado por código y cálculo de campos libres.** También comparamos cómo cambia la energía de las ondas que viajan en sentidos opuestos. Estudiamos de uno a cinco giros, porque el sexto devuelve el dibujo original. En cada caso, al repetir la operación hasta cerrar la vuelta, la diferencia añadida da un número entero de ciclos. Esta prueba solo mide el cambio respecto al punto de partida. Sigue pendiente comprobar la teoría completa.
+
+## 15 de diciembre (octava sesión): dos planos que hay que mirar juntos
 
 Imagina tres dibujos triangulares transparentes. Queremos girarlos un sexto de vuelta, un tercio y media vuelta en sentido contrario. Los ángulos suman cero porque un sexto más dos sextos son tres sextos, justo media vuelta. Pero nuestros dibujos están unidos. Si giramos cada uno por su cuenta, algunas flechas permitidas acaban en lugares prohibidos.
 

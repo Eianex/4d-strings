@@ -494,3 +494,15 @@ depends_on = ["R011", "R056", "R057"]
 claim_issue = 163
 assumptions = ["Exact integer Weyl census on R056 E6, the eight oriented A2 triples and the specified mixed complex structure", "Right-only rotation, diagonal or conjugate E6 glue and bosonic cocycle lift, no twisted-sector consistency assumed"]
 evidence = ["tests/test_orbit_twist.py::test_complex_orientation", "tests/test_orbit_twist.py::test_paired_lift", "notes/orbit-twist.md"]
+
+[[result]]
+id = "R060"
+title = "All R058 powers have trivial fixed-lattice phases and integral relative level residues for both spin lifts, related by a helicity-reversing reflection"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R058", "R057"]
+claim_issue = 165
+assumptions = ["Two R058 bosonic pairings without additional shift, free twisted bosons and bosonized vector or spinor fermion weights", "Relative level condition only, with an already balanced parent, no full orbifold projection assumed"]
+evidence = ["tests/test_orbit_twist.py::test_paired_lift", "tests/test_orbit_twist.py::test_spin_lifts_and_levels", "notes/twist-powers.md"]

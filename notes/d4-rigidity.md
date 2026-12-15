@@ -739,3 +739,104 @@ the LP for the FI term) with the full charge test plus `factor_allowed` at all o
 three.** The SU(6) × SU(2) × U(1)² vacua are new in having U(1)s, so their hypercharge may mix in a U(1). The
 SU(6) × SU(5) × SU(2) ones carry an SU(5) acting directly on 2 × 10. These two kinds are the natural next candidates for
 the Standard-Model question. They were not analysed further here.
+
+### 7.8 The new class VI vacua (U(1)s, SU(5), SU(6)²) and class VII: still no Standard Model
+
+**Status: `numerical`, exact arithmetic**, unless marked otherwise (`tests/test_rigid_vi_u1.py`, four tests, about
+2.5 minutes on a loaded machine; scratch scripts `agents/opus-5.5-high/rigid/vi_u1_*.py`, summary in
+`vi_u1_scan_summary.txt` and `vi_u1_vii_scan_log.txt`). Subagent of opus-5.5-high, 2026-12-15.
+
+*Question.* §7.7 left two hopes among the 25 new F-safe class VI vacua of the seed scan: the two
+SU(6) × SU(2) × U(1)² vacua, where a U(1) could mix into Y (a flipped-type assignment might dodge the R030 obstruction),
+and the five SU(6) × SU(5) × SU(2) vacua, whose SU(5) acts directly on 2 × 10. Plus the eight SU(6)² × SU(2) vacua,
+and class VII under the block rule.
+
+*Method 1: an exact hypercharge search* (replaces the grid of §7.7). Fix a regular SU(3) × SU(2)_L (up to the Weyl
+group: SU(3) on two simple roots of an SU(n) factor; SU(2)_L on another simple root of the same factor or of another
+factor; also the diagonal SU(2)_L of two such roots). Y is a general element of the Cartan commutant, U(1) directions
+included: Y = p · x, where x are the coordinates of a state in a rational basis of the commutant. In a solution every
+net chiral state has one of three roles: it carries a Standard-Model value of Y for its type (for example Y = 1/6 for a
+colour triplet doublet), it is an SM singlet with Y = 0, or it cancels against a state of the conjugate type
+(p · (x + x′) = 0). Each role is one linear equation for p. The search branches over roles, intersects the affine
+subspaces exactly, prunes with the three linear anomaly conditions (Tr Y = Tr T3² Y = Tr_SU(3) Y = 0, true for any
+number of families and blind to vector-like pairs) and checks the net content exactly at each leaf, for any number of
+families n ≥ 1. So for each embedding the list of hypercharges is complete, not a grid sample. It reproduces §7.7: only
+Georgi–Glashow in "39"; in "60" it also finds the 2-family Pati–Salam-like families and, new, **one-family** solutions
+with SU(2)_L an extra SU(2) or a diagonal one (§7.7 only looked for two families; scratch, not in a test).
+
+*Method 2: the obstruction, stated precisely.* For a hypercharge Y, a vev that keeps SU(3) × SU(2) × U(1)_Y sits in
+weights that pair to zero with the SM roots and with Y ("candidates"; all non-vev fields are allowed, which only
+weakens the bound). (i) Every unbroken root orthogonal to all candidates stays unbroken for any such vevs ("all").
+(ii) The FI vector lies in the span of the stage-one vevs, so the D-terms of the unbroken Cartan read
+Σ |φ_c|² π(c) = 0 over the new vevs alone. If a Cartan element h has ⟨h, c⟩ ≥ 0 on every candidate and > 0 on some,
+those must vanish (Farkas). The test builds h exactly, then recomputes the unbroken roots ("D"). Both are lower bounds
+on the unbroken group; the second is the R038 argument of §7.4 and §7.7 made general.
+
+*(a) SU(6) × SU(2) × U(1)², two vacua* (`test_u1_vacua_hypercharges_and_obstructions`; both vacua in the scratch scan).
+- **The U(1)s do mix into Y, but only together with the extra SU(2).** With colour and weak inside SU(6), every
+  solution has two families and is one of two kinds:
+  - Georgi–Glashow, Y = diag(−1/3, −1/3, −1/3, 1/2, 1/2, 0) + γ T3 + Y_U(1). The U(1) part has |Y_U(1)|² = γ² exactly,
+    on the grid points γ = 0, ±1, ±2 and on one-parameter families. For γ = 0, k_Y = 5/3 and sin²θ_W = 3/8. **Every
+    one leaves SU(5) unbroken** ("all" and "D" agree): SU(5) for γ = 0, SU(5) × SU(2) × U(1) otherwise;
+  - Pati–Salam-like, Y = diag(1/6, 1/6, 1/6, 0, 0, −1/2) + Y_U(1) with |Y_U(1)|² = 1: the U(1) plays T3_R. Here
+    k_Y = 8/3 (sin²θ_W = 3/11). The weights alone would allow exactly SU(3) × SU(2) × U(1)_Y ("all"). **But the
+    D-terms force two ν^c-like directions to zero, and SU(4)_C × SU(2)_L × U(1) survives** ("D"), as in R038.
+- With SU(2)_L the SU(2) factor: only the Pati–Salam-like kind (lepton index 3, 4 or 5, 18 solutions), with the same
+  SU(4) obstruction. The diagonal SU(2)_L has no solution.
+- **No flipped-type assignment exists**: there is no third kind. Mixing in a U(1) only moves Georgi–Glashow along T3
+  or turns the Pati–Salam Y into its U(1) version, and both obstructions survive.
+
+*(b) SU(6) × SU(5) × SU(2), five vacua* (`test_su6_su5_su2_vacuum` checks "s5a"; scratch scan: every regular embedding
+in "s5a" and one more vacuum, most of them in the other three).
+- Colour in the SU(6): no hypercharge at all.
+- Colour and weak in the SU(5): Georgi–Glashow (two families, 451 solution points with Cartan admixtures of the SU(6)
+  and T3). SU(5) unbroken, as in R030.
+- SU(2)_L the SU(2) factor: Pati–Salam-like (two families), SU(4)_C × SU(2) × U(1) after the D-terms.
+- **New: SU(2)_L inside the SU(6) gives exactly ONE family**. In the test vacuum it has 48 solution points,
+  Y = diag(1/6, 1/6, 1/6, −1/2, 0) on the SU(5) (up to the Weyl group) + a T3-like element of the SU(6) ± T3 of the
+  SU(2). Here k_Y = 8/3 (sin²θ_W = 3/11). The weights would allow the Standard Model, but the D-terms stop at
+  **SU(4)_C × SU(2)_L × SU(2) × SU(2) with no U(1)**: the same ν^c-bar obstruction.
+- The diagonal embedding with SU(2)_L in the SU(5) and the SU(2) has 24 solutions; their obstruction was not
+  computed (the method needs a regular SU(2)_L to list singlets by weights).
+
+*(c) SU(6) × SU(6) × SU(2)* (`test_su6_squared_su2_vacuum`, direct check; scratch scan of one of the eight vacua).
+The two families sit in the second SU(6). Colour in the first SU(6): no solution, for any of the six choices of
+SU(2)_L. Colour and weak in the second SU(6): Georgi–Glashow (SU(5) stuck) and Pati–Salam-like, whose T3_R is a
+T3-like element of the first SU(6) (SU(4) × SU(2) × U(1) after the D-terms). SU(2)_L in the first SU(6) or the SU(2),
+with colour in the second, was not finished (the exact search takes several minutes per embedding at rank 11), and the
+other seven vacua were not run.
+
+*Class VII* (a = (2,4,2,2,4,0,0,0,0,0,3,5,4,3,2,1,0,0,0,4,2,0), `test_class_vii_under_the_block_rule`).
+- **The vertices match as in classes V and VI**: astra's 444 phase-frame vertices carry exactly our 444
+  (charge, twist, H) labels, one field per charge. The Gram matrix and the roots are the same as in class VI.
+- Seed scan (seeds 7–10, 300 draws each): 1178 distinct D-flat supports, all with independent rows.
+  **Under the charge test alone none is F-safe.** (The brief mentions one charge-test-safe vacuum with one family from
+  an earlier run; this sampler does not reproduce it, and §7.1's preliminary search also found only supports with
+  cubic sources.) **Under the block rule four are F-safe**: their 4–5 charge-test sources (degrees 4 to 14) all fail
+  `factor_allowed`.
+- Three of them leave SU(6) × SU(2)⁴ (rank 9, no U(1)), with net chiral content 4 × 6 + two (6̄, 2): only
+  fundamentals, no two-index tensor. The fourth leaves SU(2)⁴ × U(1)², with no colour.
+- **Zero families**: the exact search finds no hypercharge with n ≥ 1 Standard-Model families for any regular or
+  diagonal embedding (scratch, all three SU(6) vacua; the test repeats three embeddings of "7a").
+
+*Task 3 (a vacuum reaching exactly SU(3) × SU(2) × U(1)_Y).* **None was found.** Whenever the weights alone would
+allow the Standard Model, the Cartan D-terms of the unbroken group switch off the ν^c-like directions and leave
+SU(4)_C.
+
+*Reading.* Across all the new class VI kinds the picture of §7.7 is confirmed and sharpened. Every hypercharge that
+gives Standard-Model families is Georgi–Glashow or Pati–Salam-like, possibly dressed with T3s, U(1)s or hidden Cartans:
+- Georgi–Glashow always leaves SU(5), which needs an adjoint-like direction the level-1 spectrum lacks;
+- Pati–Salam-like always meets the R038 wall: the ν^c-like directions carry one sign of an unbroken Cartan generator
+  with no FI term, so D-flatness kills them, and there is no ν^c-bar partner;
+- this includes the new **one-family** hypercharges of "60" and of the SU(6) × SU(5) × SU(2) vacua.
+
+The U(1)s of (a) do enter Y, but tied to the extra SU(2): they never produce a flipped SU(5). Class VII adds four F-safe
+vacua, all without families. (*Physical argument*: what is missing is still a ν^c-bar or an SU(5)-adjoint-like light
+field; both need either more twisted matter of the right sign or a non-rigid ingredient.)
+
+**Open.**
+- (c): the SU(2)_L-outside embeddings of "s6a" and the other seven SU(6)² × SU(2) vacua. (b): the obstruction of the
+  diagonal-SU(2)_L solutions. Non-regular SU(3) embeddings (diagonal in SU(3) × SU(3)) are still not scanned.
+- The obstruction uses only Cartan D-terms and weights. A vev in a massive or composite direction, or a different
+  stage-one vacuum (other supports, or more seeds), could change it.
+- The one-family hypercharges are new (k_Y = 8/3). Is there any rigid vacuum in which their ν^c-bar exists?

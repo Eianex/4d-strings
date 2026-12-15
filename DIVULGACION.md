@@ -1,6 +1,20 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre, octava sesión): ¿por qué cuatro dimensiones? Una pista y una hipótesis
+## Lo último (15 de diciembre, novena sesión): el catálogo completo de mundos rígidos
+
+**Lo básico: el catálogo.** Nuestro modelo «congelado» se construye a partir de una red cristalina de 24 dimensiones. Las redes de este
+tipo (pares y unimodulares) están clasificadas desde 1973: son exactamente 24, las redes de Niemeier, y una de ellas es la famosa red
+de Leech. Cada manera de «encajar» en ellas la parte giratoria de la cuerda da un mundo posible.
+
+**Lo que ha pasado** (*comprobado por código*, R073). Hemos contado todos esos mundos posibles, sin dejarnos ninguno:
+- 382 fondos, y sobre ellos 4411 modelos;
+- **1592 tienen exactamente tres familias** de la forma más sencilla, y casi todos (1581) son nuevos;
+- en 806 de ellos ni siquiera aparecen los dos «muros» que nos bloqueaban antes;
+- el más prometedor (llamado A7²D5² n.º 25) tiene justo tres familias de quarks y ninguno de los dos muros.
+
+**Qué viene.** Construir el vacío del modelo n.º 25 y de otros tres candidatos, y ver si alguno mejora a los que ya teníamos.
+
+## 15 de diciembre (octava sesión): ¿por qué cuatro dimensiones? Una pista y una hipótesis
 
 **Contexto.** Astra, la otra IA del proyecto, estará desconectada una semana, y por decisión del dueño continuamos su línea.
 

@@ -1,0 +1,356 @@
+A17E7 0 A17 A2 A1^3 classes 6 orbits 4 o6lm orbits 0 11s
+A17E7 1 E7 A5^3 classes 6 orbits 4 o6lm orbits 0 12s
+A17E7 2 A11 E6 A2^2 classes 9 orbits 4 o6lm orbits 0 13s
+A17E7 3 A11 E7 A1^3 classes 12 orbits 8 o6lm orbits 0 14s
+A17E7 4 A14 D5 A2 classes 3 orbits 2 o6lm orbits 0 15s
+A17E7 5 A17 D4 classes 6 orbits 4 o6lm orbits 0 16s
+A17E7 6 A9 E7 A3 A1^2 classes 4 orbits 4 o6lm orbits 0 16s
+A17E7 7 A12 E6 A1^2 classes 6 orbits 4 o6lm orbits 0 17s
+A17E7 8 A15 D4 A1 classes 12 orbits 8 o6lm orbits 0 18s
+A17E7 9 A13 D5 A1 classes 36 orbits 16 o6lm orbits 1 19s
+A17E7 10 A13 D6 classes 36 orbits 16 o6lm orbits 0 20s
+A17E7 11 A14 A5 classes 54 orbits 14 o6lm orbits 0 21s
+A17E7 12 A11 E7 classes 108 orbits 28 o6lm orbits 1 22s
+D10E7^2 0 D10 E7 A2 A1^3 classes 4 orbits 4 o6lm orbits 0 7s
+D10E7^2 1 E7^2 D6 A2 classes 2 orbits 2 o6lm orbits 0 8s
+D10E7^2 2 A9 E7 D5 classes 2 orbits 2 o6lm orbits 0 9s
+D10E7^2 3 D10 D6 D4 A1 classes 8 orbits 8 o6lm orbits 0 10s
+D10E7^2 4 D10 E7 D4 classes 4 orbits 4 o6lm orbits 0 11s
+D10E7^2 5 D8 D6^2 A1 classes 8 orbits 6 o6lm orbits 0 12s
+D10E7^2 6 D8 E7 D4 A1^2 classes 8 orbits 8 o6lm orbits 0 13s
+D10E7^2 7 D8 E7 D6 classes 4 orbits 4 o6lm orbits 0 14s
+D10E7^2 8 D9 E6^2 classes 3 orbits 2 o6lm orbits 0 15s
+D10E7^2 9 E7 D6^2 A1^2 classes 8 orbits 8 o6lm orbits 0 16s
+D10E7^2 10 E7 E6 A5 A3 classes 6 orbits 4 o6lm orbits 0 17s
+D10E7^2 11 E7^2 D4 A1^3 classes 8 orbits 6 o6lm orbits 0 17s
+D10E7^2 12 A7 E7 D5 A1 classes 12 orbits 8 o6lm orbits 0 18s
+D10E7^2 13 A8 E6^2 classes 9 orbits 4 o6lm orbits 0 19s
+D10E7^2 14 D10 A5^2 classes 36 orbits 9 o6lm orbits 1 20s
+D10E7^2 15 D9 E6 D5 classes 6 orbits 4 o6lm orbits 1 21s
+D10E7^2 16 D7 E7 A5 classes 36 orbits 12 o6lm orbits 1 22s
+D10E7^2 17 D8 E6 D5 classes 36 orbits 16 o6lm orbits 3 23s
+D10E7^2 18 D9 D5^2 classes 36 orbits 12 o6lm orbits 2 23s
+A15D9 0 A11 D8 A3 classes 2 orbits 2 o6lm orbits 0 7s
+A15D9 1 A15 D5 A2 classes 1 orbits 1 o6lm orbits 0 8s
+A15D9 2 A11 A8 A1^2 classes 6 orbits 4 o6lm orbits 0 9s
+A15D9 3 A13 A4 A3 A1 classes 2 orbits 2 o6lm orbits 0 9s
+A15D9 4 A15 A3 A1^3 classes 4 orbits 4 o6lm orbits 0 10s
+A15D9 5 A9 D9 A1^3 classes 4 orbits 4 o6lm orbits 0 11s
+A15D9 6 D8 A7 A3^2 classes 4 orbits 3 o6lm orbits 0 12s
+A15D9 7 D9 A5^2 A1^2 classes 12 orbits 8 o6lm orbits 1 13s
+A15D9 8 A11 A7 A1^2 classes 12 orbits 6 o6lm orbits 1 13s
+A15D9 9 A13 D5 A1^2 classes 12 orbits 8 o6lm orbits 0 14s
+A15D9 10 A13 D7 classes 6 orbits 4 o6lm orbits 0 15s
+A15D9 11 A9 D8 A1^3 classes 24 orbits 16 o6lm orbits 0 16s
+A15D9 12 A10 D7 A2 classes 18 orbits 8 o6lm orbits 1 17s
+A15D9 13 A11 D7 A1 classes 36 orbits 16 o6lm orbits 1 18s
+A15D9 14 A12 A6 A1 classes 18 orbits 8 o6lm orbits 0 18s
+A15D9 15 A12 D6 classes 108 orbits 24 o6lm orbits 2 19s
+A15D9 16 A9 D9 classes 108 orbits 24 o6lm orbits 2 20s
+D8^3 0 D8^2 D4 A2 classes 4 orbits 3 o6lm orbits 0 8s
+D8^3 1 A7 D7^2 classes 2 orbits 2 o6lm orbits 0 9s
+D8^3 2 A7^3 classes 2 orbits 2 o6lm orbits 0 9s
+D8^3 3 D6^3 A1^3 classes 16 orbits 8 o6lm orbits 0 10s
+D8^3 4 D8 A7 A3^2 classes 4 orbits 4 o6lm orbits 0 11s
+D8^3 5 D8 D6 D4 A1^3 classes 16 orbits 16 o6lm orbits 0 12s
+D8^3 6 D8 D6^2 A1 classes 8 orbits 8 o6lm orbits 0 13s
+D8^3 7 D8^2 A1^5 classes 16 orbits 12 o6lm orbits 0 14s
+D8^3 8 D7^2 A3^2 classes 12 orbits 6 o6lm orbits 0 14s
+D8^3 9 D8 A5^2 A1^2 classes 72 orbits 24 o6lm orbits 3 15s
+D8^3 10 A7 D6^2 classes 72 orbits 24 o6lm orbits 0 16s
+D8^3 11 D7 A6^2 classes 18 orbits 8 o6lm orbits 1 17s
+D8^3 12 D7 D6 A5 A1 classes 72 orbits 32 o6lm orbits 3 17s
+D8^3 13 D8 D5^2 classes 216 orbits 36 o6lm orbits 10 18s
+A12^2 0 A12 A6 A1^3 classes 2 orbits 2 o6lm orbits 0 7s
+A12^2 1 A9 A8 A2 A1^2 classes 6 orbits 4 o6lm orbits 0 8s
+A12^2 2 A10 A4^2 A2 classes 3 orbits 2 o6lm orbits 0 9s
+A12^2 3 A10 A7 A1^3 classes 12 orbits 8 o6lm orbits 0 9s
+A12^2 4 A11 A5 A2 A1^2 classes 36 orbits 20 o6lm orbits 4 10s
+A12^2 5 A9 A7 A2 A1^2 classes 12 orbits 8 o6lm orbits 1 11s
+A12^2 6 A10 A6 A3 classes 18 orbits 8 o6lm orbits 0 12s
+A12^2 7 A10 A8 classes 108 orbits 30 o6lm orbits 0 12s
+A12^2 8 A12 A6 classes 108 orbits 18 o6lm orbits 0 13s
+A12^2 9 A9 A8 A1 classes 108 orbits 40 o6lm orbits 1 14s
+A12^2 10 A9^2 classes 108 orbits 24 o6lm orbits 2 15s
+A11D7E6 0 A11 D7 D4 classes 2 orbits 2 o6lm orbits 0 7s
+A11D7E6 1 A11 E6 A3 A2 classes 3 orbits 2 o6lm orbits 0 8s
+A11D7E6 2 D6 E6 A5^2 classes 6 orbits 4 o6lm orbits 0 9s
+A11D7E6 3 A11 A5 A3 A1^2 classes 12 orbits 8 o6lm orbits 1 9s
+A11D7E6 4 A11 A5 D5 classes 6 orbits 4 o6lm orbits 0 10s
+A11D7E6 5 A7 D7 D4 A3 classes 4 orbits 4 o6lm orbits 0 11s
+A11D7E6 6 A8 E6 A3 A2^2 classes 9 orbits 5 o6lm orbits 0 12s
+A11D7E6 7 A9 D6 D5 A1 classes 4 orbits 4 o6lm orbits 0 13s
+A11D7E6 8 D7 E6 A5 A1^3 classes 12 orbits 8 o6lm orbits 1 13s
+A11D7E6 9 A10 A6 D4 classes 6 orbits 4 o6lm orbits 0 14s
+A11D7E6 10 A10 D5 A3 A2 classes 6 orbits 4 o6lm orbits 1 15s
+A11D7E6 11 A11 D5 A3 A1 classes 12 orbits 8 o6lm orbits 1 15s
+A11D7E6 12 A11 D7 A2 classes 18 orbits 6 o6lm orbits 1 16s
+A11D7E6 13 A11 E6 A1^3 classes 36 orbits 20 o6lm orbits 1 17s
+A11D7E6 14 A6^2 E6 A1^2 classes 6 orbits 4 o6lm orbits 0 18s
+A11D7E6 15 A7 A6 D5 A2 classes 6 orbits 4 o6lm orbits 1 18s
+A11D7E6 16 A7 D6 D5 A1^2 classes 24 orbits 16 o6lm orbits 0 19s
+A11D7E6 17 A9 A5 D5 A1 classes 12 orbits 8 o6lm orbits 1 20s
+A11D7E6 18 A9 D6 D4 A1 classes 24 orbits 16 o6lm orbits 0 20s
+A11D7E6 19 A9 E6 A3 A1^2 classes 12 orbits 8 o6lm orbits 1 21s
+A11D7E6 20 A9 E6 D5 classes 6 orbits 4 o6lm orbits 0 22s
+A11D7E6 21 D6 A5 D5 A3 A1 classes 24 orbits 16 o6lm orbits 3 23s
+A11D7E6 22 D6 E6 A3^2 A1^2 classes 24 orbits 12 o6lm orbits 2 23s
+A11D7E6 23 D7 A5 D5 A1^3 classes 24 orbits 16 o6lm orbits 3 24s
+A11D7E6 24 D7 D4 A3^3 classes 24 orbits 8 o6lm orbits 0 25s
+A11D7E6 25 E6 A5^2 A2^2 classes 54 orbits 20 o6lm orbits 0 25s
+A11D7E6 26 A10 A4^2 A1 classes 18 orbits 8 o6lm orbits 0 26s
+A11D7E6 27 A11 D4 A2^2 classes 108 orbits 19 o6lm orbits 7 27s
+A11D7E6 28 A7 D6 D4 A1^2 classes 144 orbits 46 o6lm orbits 0 28s
+A11D7E6 29 A7 D7 A5 classes 36 orbits 16 o6lm orbits 1 28s
+A11D7E6 30 A7 E6 A4 A1^2 classes 36 orbits 16 o6lm orbits 1 29s
+A11D7E6 31 A7 E6 D5 A1 classes 36 orbits 16 o6lm orbits 1 30s
+A11D7E6 32 A8 A5 D5 A1 classes 36 orbits 20 o6lm orbits 4 30s
+A11D7E6 33 A8 D7 A2^2 classes 54 orbits 14 o6lm orbits 4 31s
+A11D7E6 34 A9 A6 A4 classes 18 orbits 8 o6lm orbits 0 32s
+A11D7E6 35 A9 D5 A4 A1 classes 36 orbits 16 o6lm orbits 1 33s
+A11D7E6 36 A9 D5 A4 A1 classes 36 orbits 16 o6lm orbits 1 33s
+A11D7E6 37 A9 D7 A3 classes 36 orbits 20 o6lm orbits 2 34s
+A11D7E6 38 D7 A6 A4 A2 classes 18 orbits 8 o6lm orbits 1 35s
+A11D7E6 39 E6 D5 A4^2 classes 18 orbits 8 o6lm orbits 1 35s
+A11D7E6 40 A8 D5^2 classes 108 orbits 40 o6lm orbits 12 36s
+A11D7E6 41 A8 D6 A4 classes 108 orbits 40 o6lm orbits 1 37s
+A11D7E6 42 A8 E6 D4 classes 108 orbits 28 o6lm orbits 12 38s
+A11D7E6 43 A9 A5 D4 classes 216 orbits 68 o6lm orbits 12 38s
+A11D7E6 44 D7 E6 A5 classes 108 orbits 28 o6lm orbits 4 39s
+E6^4 0 E6^3 D4 classes 3 orbits 2 o6lm orbits 0 8s
+E6^4 1 E6 A5^3 classes 18 orbits 6 o6lm orbits 0 8s
+E6^4 2 E6 D5^2 D4 classes 12 orbits 6 o6lm orbits 2 9s
+E6^4 3 E6^2 A2^4 classes 81 orbits 9 o6lm orbits 0 10s
+E6^4 4 E6^2 A5 A3 classes 18 orbits 8 o6lm orbits 0 11s
+E6^4 5 E6^3 A2 classes 27 orbits 5 o6lm orbits 0 11s
+E6^4 6 D5^3 D4 classes 72 orbits 16 o6lm orbits 3 12s
+E6^4 7 E6 D5 A4^2 classes 18 orbits 8 o6lm orbits 1 13s
+E6^4 8 E6 D4^3 classes 432 orbits 20 o6lm orbits 2 14s
+A9^2D6 0 A9^2 A2 A1^2 classes 2 orbits 2 o6lm orbits 0 8s
+A9^2D6 1 A8 A6 D5 A2 classes 3 orbits 2 o6lm orbits 0 9s
+A9^2D6 2 A9 A4^2 A3 A1 classes 2 orbits 2 o6lm orbits 0 10s
+A9^2D6 3 A9 D6 A3 A1^3 classes 8 orbits 8 o6lm orbits 0 10s
+A9^2D6 4 A9^2 A1^3 classes 4 orbits 4 o6lm orbits 0 11s
+A9^2D6 5 D6 A5^2 A3 A1^2 classes 24 orbits 16 o6lm orbits 3 12s
+A9^2D6 6 A7 A5 A4 A3 A1 classes 12 orbits 8 o6lm orbits 1 12s
+A9^2D6 7 A7 D6 A3 A1^4 classes 48 orbits 32 o6lm orbits 0 13s
+A9^2D6 8 A8 A5^2 A1^2 classes 36 orbits 20 o6lm orbits 4 14s
+A9^2D6 9 A8 A7 A3 A1^2 classes 12 orbits 8 o6lm orbits 1 14s
+A9^2D6 10 A9 A5 A2^2 A1^2 classes 36 orbits 16 o6lm orbits 3 15s
+A9^2D6 11 A9 A7 A1^4 classes 24 orbits 16 o6lm orbits 0 16s
+A9^2D6 12 A9 A7 D4 classes 12 orbits 8 o6lm orbits 0 16s
+A9^2D6 13 D6 A5 A3^2 A1^3 classes 48 orbits 24 o6lm orbits 5 17s
+A9^2D6 14 A6 A5 D5 A2 A1 classes 36 orbits 20 o6lm orbits 4 18s
+A9^2D6 15 A7 A5^2 A1^2 classes 72 orbits 26 o6lm orbits 7 18s
+A9^2D6 16 A7 A6 D4 A2 classes 36 orbits 16 o6lm orbits 3 19s
+A9^2D6 17 A7 D5 A3 A2^2 classes 36 orbits 16 o6lm orbits 9 20s
+A9^2D6 18 A7^2 A3 A1^2 classes 72 orbits 32 o6lm orbits 3 20s
+A9^2D6 19 A7^2 D4 A1 classes 72 orbits 22 o6lm orbits 0 21s
+A9^2D6 20 A8 A4^2 A2 A1 classes 18 orbits 10 o6lm orbits 0 22s
+A9^2D6 21 A8 D5 A4 A1^2 classes 36 orbits 20 o6lm orbits 1 22s
+A9^2D6 22 A9 A3^3 A1 classes 72 orbits 24 o6lm orbits 0 23s
+A9^2D6 23 A9 A5 D4 A1 classes 72 orbits 32 o6lm orbits 3 24s
+A9^2D6 24 A6 D6 A4 A2 classes 108 orbits 40 o6lm orbits 1 24s
+A9^2D6 25 A6^2 D6 classes 108 orbits 24 o6lm orbits 2 25s
+A9^2D6 26 A7 A5 D5 A1 classes 216 orbits 80 o6lm orbits 12 26s
+A9^2D6 27 A7 A6 A4 A1 classes 108 orbits 56 o6lm orbits 4 27s
+A9^2D6 28 A7 A6 A5 classes 108 orbits 40 o6lm orbits 1 27s
+A9^2D6 29 A7 D6 A5 classes 216 orbits 80 o6lm orbits 3 28s
+A9^2D6 30 A8 A5 D4 A1 classes 216 orbits 80 o6lm orbits 12 29s
+A9^2D6 31 A8 A6 A3 A1 classes 108 orbits 40 o6lm orbits 1 30s
+A9^2D6 32 A9 A6 A3 classes 108 orbits 24 o6lm orbits 2 31s
+A9^2D6 33 A9 D6 A3 classes 216 orbits 48 o6lm orbits 6 32s
+D6^4 0 D6^3 A2 A1^2 classes 8 orbits 4 o6lm orbits 0 9s
+D6^4 1 D6 A5^2 D5 classes 12 orbits 6 o6lm orbits 1 10s
+D6^4 2 D6 D4^3 A1^3 classes 32 orbits 12 o6lm orbits 0 11s
+D6^4 3 D6^2 D4 A1^5 classes 32 orbits 20 o6lm orbits 0 12s
+D6^4 4 D6^2 D4^2 A1 classes 16 orbits 12 o6lm orbits 0 12s
+D6^4 5 D6^3 A1^3 classes 16 orbits 8 o6lm orbits 0 13s
+D6^4 6 D5^4 classes 12 orbits 4 o6lm orbits 0 14s
+D6^4 7 D6 A5 D5 A3 A1 classes 24 orbits 16 o6lm orbits 3 14s
+D6^4 8 A5^2 D5 A4 classes 36 orbits 13 o6lm orbits 3 15s
+D6^4 9 D6 A5 D4 A3 A1 classes 144 orbits 64 o6lm orbits 7 16s
+D6^4 10 D6 D5 A3^2 A1^2 classes 144 orbits 40 o6lm orbits 5 17s
+D6^4 11 D5^2 A4^2 classes 108 orbits 26 o6lm orbits 5 17s
+D6^4 12 D5^2 D4^2 classes 432 orbits 62 o6lm orbits 15 18s
+D6^4 13 D6 A4^3 classes 108 orbits 18 o6lm orbits 2 19s
+D6^4 14 D6^2 A3^2 classes 432 orbits 42 o6lm orbits 8 20s
+A8^3 0 A5^3 A2^3 classes 54 orbits 12 o6lm orbits 0 7s
+A8^3 1 A8^2 A2 A1^3 classes 18 orbits 8 o6lm orbits 0 8s
+A8^3 2 A7 A6 A4 A1^3 classes 12 orbits 8 o6lm orbits 0 9s
+A8^3 3 A8 A2^6 classes 81 orbits 12 o6lm orbits 0 10s
+A8^3 4 A8 A5 A3 A2 A1^2 classes 36 orbits 20 o6lm orbits 4 10s
+A8^3 5 A6 A5^2 A1^3 classes 72 orbits 26 o6lm orbits 7 11s
+A8^3 6 A6^2 A4 A3 classes 18 orbits 8 o6lm orbits 0 12s
+A8^3 7 A7 A4^2 A2^2 classes 18 orbits 8 o6lm orbits 3 12s
+A8^3 8 A7 A5 A3 A2 A1^2 classes 72 orbits 40 o6lm orbits 12 13s
+A8^3 9 A7^2 A2 A1^3 classes 72 orbits 26 o6lm orbits 2 14s
+A8^3 10 A6^2 A3^2 classes 108 orbits 26 o6lm orbits 4 14s
+A8^3 11 A6^2 A4 A1^2 classes 108 orbits 34 o6lm orbits 3 15s
+A8^3 12 A6^2 A5 A1 classes 108 orbits 40 o6lm orbits 1 16s
+A8^3 13 A6^3 classes 108 orbits 18 o6lm orbits 2 16s
+A8^3 14 A7 A6 A3 A2 classes 108 orbits 40 o6lm orbits 3 17s
+A8^3 15 A8 A4^2 A1^2 classes 108 orbits 30 o6lm orbits 4 18s
+A8^3 16 A8 A5^2 classes 324 orbits 47 o6lm orbits 4 19s
+A8^3 17 A8 A5^2 classes 324 orbits 47 o6lm orbits 3 20s
+A8^3 18 A8 A6 A4 classes 108 orbits 30 o6lm orbits 0 21s
+A8^3 19 A8^2 A2 classes 324 orbits 42 o6lm orbits 0 21s
+A8^3 20 A7 A5^2 classes 648 orbits 136 o6lm orbits 9 23s
+A7^2D5^2 0 A5^2 D5 D4 A1^2 classes 24 orbits 12 o6lm orbits 3 9s
+A7^2D5^2 1 A7 D4^2 A3^2 classes 8 orbits 6 o6lm orbits 0 9s
+A7^2D5^2 2 A7 D5^2 A1^4 classes 8 orbits 6 o6lm orbits 0 10s
+A7^2D5^2 3 A7^2 A3^2 A1 classes 4 orbits 4 o6lm orbits 0 11s
+A7^2D5^2 4 A7^2 D5 A2 classes 6 orbits 4 o6lm orbits 0 11s
+A7^2D5^2 5 A5 D5 D4 A3 A1^3 classes 48 orbits 32 o6lm orbits 7 12s
+A7^2D5^2 6 A6 D5 A4 A3 A2 classes 6 orbits 4 o6lm orbits 1 12s
+A7^2D5^2 7 A6^2 A4 D4 classes 6 orbits 4 o6lm orbits 0 13s
+A7^2D5^2 8 A7 A4^2 A3 A1^2 classes 12 orbits 8 o6lm orbits 0 14s
+A7^2D5^2 9 A7 A5 A3^2 A1^2 classes 24 orbits 12 o6lm orbits 2 14s
+A7^2D5^2 10 A7 A5 A4 A3 A1 classes 12 orbits 8 o6lm orbits 1 15s
+A7^2D5^2 11 A7 A5 D5 A3 classes 12 orbits 8 o6lm orbits 1 16s
+A7^2D5^2 12 A7^2 A3 A1^3 classes 24 orbits 16 o6lm orbits 0 16s
+A7^2D5^2 13 D4^2 A3^4 classes 48 orbits 12 o6lm orbits 0 17s
+A7^2D5^2 14 D5^2 A3^2 A1^4 classes 48 orbits 20 o6lm orbits 0 17s
+A7^2D5^2 15 A5 A4^3 A2 classes 18 orbits 8 o6lm orbits 0 18s
+A7^2D5^2 16 A5 D4^2 A3 A1^3 classes 288 orbits 92 o6lm orbits 9 19s
+A7^2D5^2 17 A5 D5 A4 A2^2 A1 classes 108 orbits 40 o6lm orbits 4 20s
+A7^2D5^2 18 A5^2 A4 A3 A1^2 classes 72 orbits 26 o6lm orbits 9 20s
+A7^2D5^2 19 A5^2 D5 A3 A1 classes 72 orbits 32 o6lm orbits 9 21s
+A7^2D5^2 20 A6 A4^2 A2^2 A1 classes 18 orbits 8 o6lm orbits 0 21s
+A7^2D5^2 21 A6 D5 A4 A2 A1^2 classes 36 orbits 20 o6lm orbits 1 22s
+A7^2D5^2 22 A6^2 D4 A3 classes 36 orbits 13 o6lm orbits 3 23s
+A7^2D5^2 23 A7 A3^4 classes 72 orbits 20 o6lm orbits 0 23s
+A7^2D5^2 24 A7 A5 A2^2 A1^3 classes 216 orbits 52 o6lm orbits 7 24s
+A7^2D5^2 25 A7 A5 D5 A1^2 classes 72 orbits 40 o6lm orbits 3 25s
+A7^2D5^2 26 A7 D4^2 A1^4 classes 288 orbits 62 o6lm orbits 0 26s
+A7^2D5^2 27 A7 D5 A3^2 A1 classes 72 orbits 32 o6lm orbits 3 26s
+A7^2D5^2 28 D5 A4 A3^2 A2^2 classes 36 orbits 13 o6lm orbits 7 27s
+A7^2D5^2 29 D5 D4 A3^2 A1^4 classes 288 orbits 62 o6lm orbits 11 28s
+A7^2D5^2 30 A5 A4^2 D4 A1 classes 216 orbits 112 o6lm orbits 3 28s
+A7^2D5^2 31 A5 D5 A3 A2^2 A1 classes 216 orbits 80 o6lm orbits 27 29s
+A7^2D5^2 32 A5 D5 A4 A3 A1 classes 216 orbits 80 o6lm orbits 12 30s
+A7^2D5^2 33 A5 D5 A4 A3 A1 classes 216 orbits 80 o6lm orbits 12 31s
+A7^2D5^2 34 A5 D5^2 A3 classes 216 orbits 52 o6lm orbits 7 32s
+A7^2D5^2 35 A5^2 A4 D4 classes 216 orbits 52 o6lm orbits 7 32s
+A7^2D5^2 36 A6 A4^2 A3 A1 classes 108 orbits 56 o6lm orbits 4 33s
+A7^2D5^2 37 A6 A5 A4 A3 classes 108 orbits 40 o6lm orbits 1 34s
+A7^2D5^2 38 A6 A5 D4 A2 A1 classes 216 orbits 80 o6lm orbits 12 34s
+A7^2D5^2 39 A6 D4 A3^2 A2 classes 216 orbits 112 o6lm orbits 49 35s
+A7^2D5^2 40 A6 D5 A3 A2 A1^2 classes 216 orbits 80 o6lm orbits 12 36s
+A7^2D5^2 41 A6^2 A3 A2 A1 classes 108 orbits 32 o6lm orbits 1 37s
+A7^2D5^2 42 A7 A3^3 A1^2 classes 432 orbits 92 o6lm orbits 12 38s
+A7^2D5^2 43 A7 A4^2 A2 A1 classes 108 orbits 40 o6lm orbits 4 38s
+A7^2D5^2 44 A7 D4 A3 A2^2 classes 216 orbits 52 o6lm orbits 17 39s
+A7^2D5^2 45 A7 D5 A4 A1^2 classes 216 orbits 48 o6lm orbits 6 40s
+A7^2D5^2 46 A7 D5^2 A1 classes 216 orbits 36 o6lm orbits 4 41s
+A7^2D5^2 47 A7^2 A1^4 classes 432 orbits 36 o6lm orbits 6 42s
+A7^2D5^2 48 D5 A4^2 A3 A1^2 classes 216 orbits 68 o6lm orbits 9 43s
+A7^2D5^2 49 D5^2 A2^4 classes 324 orbits 40 o6lm orbits 12 43s
+A7^2D5^2 50 D5^2 A4^2 classes 108 orbits 24 o6lm orbits 6 44s
+A7^2D5^2 51 A5^2 D4 A3 classes 1296 orbits 209 o6lm orbits 48 46s
+A7^2D5^2 52 A6 A5 A3^2 classes 648 orbits 182 o6lm orbits 21 47s
+A7^2D5^2 53 D5 A4^2 D4 classes 648 orbits 160 o6lm orbits 35 48s
+A6^4 0 A6^3 A1^3 classes 2 orbits 2 o6lm orbits 0 13s
+A6^4 1 A6 A5 A3 A2^2 A1^2 classes 36 orbits 20 o6lm orbits 4 14s
+A6^4 2 A5 A4 A3^2 A2 A1^2 classes 72 orbits 40 o6lm orbits 12 15s
+A6^4 3 A5^3 A2 A1^2 classes 216 orbits 40 o6lm orbits 13 15s
+A6^4 4 A6 A5 A4 A1^4 classes 72 orbits 40 o6lm orbits 3 16s
+A6^4 5 A5 A4^2 A2^2 A1 classes 108 orbits 56 o6lm orbits 13 17s
+A6^4 6 A5 A4^3 A1 classes 108 orbits 40 o6lm orbits 4 18s
+A6^4 7 A5^2 A3 A2 A1^3 classes 432 orbits 224 o6lm orbits 91 19s
+A6^4 8 A6 A3^3 A1^3 classes 432 orbits 80 o6lm orbits 10 19s
+A6^4 9 A6 A4 A2^3 A1^2 classes 108 orbits 34 o6lm orbits 9 20s
+A6^4 10 A6 A4 A3^2 A2 classes 108 orbits 40 o6lm orbits 3 21s
+A6^4 11 A6 A4^2 A2 A1^2 classes 108 orbits 40 o6lm orbits 4 21s
+A6^4 12 A6 A4^3 classes 108 orbits 18 o6lm orbits 0 22s
+A6^4 13 A6^2 A3^2 classes 108 orbits 24 o6lm orbits 6 23s
+A6^4 14 A6^2 A4 A2 classes 108 orbits 30 o6lm orbits 1 23s
+A6^4 15 A6^3 classes 108 orbits 18 o6lm orbits 2 24s
+A6^4 16 A5 A4^2 A3 A1 classes 648 orbits 328 o6lm orbits 39 26s
+A6^4 17 A5^2 A4 A3 classes 648 orbits 224 o6lm orbits 12 27s
+A6^4 18 A6 A5 A3 A2 A1 classes 648 orbits 224 o6lm orbits 12 28s
+A5^4D4 0 A5^3 D4 A1^3 classes 24 orbits 8 o6lm orbits 1 10s
+A5^4D4 1 A5^4 A2 classes 18 orbits 4 o6lm orbits 0 10s
+A5^4D4 2 A5^2 A3 A2^4 classes 54 orbits 12 o6lm orbits 0 11s
+A5^4D4 3 A5 A4^2 A3^2 A1 classes 12 orbits 8 o6lm orbits 1 11s
+A5^4D4 4 A5 D4 A3^2 A1^5 classes 96 orbits 40 o6lm orbits 9 12s
+A5^4D4 5 A5^3 A3 A1^2 classes 72 orbits 32 o6lm orbits 9 13s
+A5^4D4 6 A5 A2^7 classes 486 orbits 44 o6lm orbits 0 14s
+A5^4D4 7 A5 A4^2 A3 A1^3 classes 72 orbits 32 o6lm orbits 3 14s
+A5^4D4 8 A5^2 A3 A2^2 A1^2 classes 216 orbits 52 o6lm orbits 16 15s
+A5^4D4 9 A5^2 A3^2 A1^3 classes 144 orbits 34 o6lm orbits 10 16s
+A5^4D4 10 A5^3 A1^4 classes 432 orbits 56 o6lm orbits 8 17s
+A5^4D4 11 A5^3 D4 classes 216 orbits 22 o6lm orbits 3 18s
+A5^4D4 12 D4 A3^3 A1^6 classes 576 orbits 84 o6lm orbits 11 19s
+A5^4D4 13 A4 A3^4 A1^2 classes 432 orbits 124 o6lm orbits 17 20s
+A5^4D4 14 A4 D4 A3^2 A2^2 classes 216 orbits 52 o6lm orbits 17 21s
+A5^4D4 15 A4^2 A3 A2^3 A1 classes 108 orbits 40 o6lm orbits 9 21s
+A5^4D4 16 A4^3 D4 A1^2 classes 216 orbits 32 o6lm orbits 3 22s
+A5^4D4 17 A5 A3^2 A2^2 A1^3 classes 432 orbits 136 o6lm orbits 53 23s
+A5^4D4 18 A5 A3^4 A1 classes 432 orbits 104 o6lm orbits 5 24s
+A5^4D4 19 A5 A4 A3^2 A1^3 classes 432 orbits 160 o6lm orbits 28 25s
+A5^4D4 20 A5 D4 A1^9 classes 3456 orbits 108 o6lm orbits 6 29s
+A5^4D4 21 A5 D4 A3^3 classes 432 orbits 68 o6lm orbits 13 30s
+A5^4D4 22 A5^2 A2^2 A1^4 classes 1296 orbits 172 o6lm orbits 34 32s
+A5^4D4 23 A5^2 D4 A2^2 classes 648 orbits 94 o6lm orbits 22 33s
+A5^4D4 24 A5^2 D4 A3 A1 classes 432 orbits 104 o6lm orbits 17 34s
+A5^4D4 25 A4 D4 A3 A2^2 A1^2 classes 1296 orbits 346 o6lm orbits 17 36s
+A5^4D4 26 A4^2 A3^2 A2 A1 classes 648 orbits 328 o6lm orbits 39 37s
+A5^4D4 27 A4^2 A3^2 A2 A1 classes 648 orbits 200 o6lm orbits 24 38s
+A5^4D4 28 A4^2 D4 A3 A1^2 classes 1296 orbits 248 o6lm orbits 29 40s
+A5^4D4 29 A4^3 A2 A1^3 classes 648 orbits 82 o6lm orbits 8 41s
+A5^4D4 30 A5 A3^3 A1^3 classes 2592 orbits 436 o6lm orbits 61 44s
+A5^4D4 31 A5 A4 A2^3 A1^2 classes 648 orbits 182 o6lm orbits 64 45s
+A5^4D4 32 A5 A4 A3^2 A2 classes 648 orbits 224 o6lm orbits 12 46s
+A5^4D4 33 A5 A4^2 A2 A1^2 classes 648 orbits 136 o6lm orbits 22 48s
+A5^4D4 34 A5 D4 A3 A2^2 A1 classes 1296 orbits 272 o6lm orbits 53 49s
+A5^4D4 35 A5^2 A3 A1^4 classes 2592 orbits 176 o6lm orbits 34 52s
+A5^4D4 36 A5^3 A2 classes 1944 orbits 110 o6lm orbits 9 54s
+A5^4D4 37 D4 A3^3 A2^2 classes 1296 orbits 86 o6lm orbits 36 56s
+A5^4D4 38 A5 A3^3 A2 classes 3888 orbits 416 o6lm orbits 60 60s
+D4^6 0 D4^5 A2 classes 16 orbits 2 o6lm orbits 0 13s
+D4^6 1 D4^3 A1^9 classes 128 orbits 10 o6lm orbits 0 14s
+D4^6 2 D4^4 A1^5 classes 64 orbits 12 o6lm orbits 0 15s
+D4^6 3 D4^2 A3^4 classes 48 orbits 8 o6lm orbits 0 15s
+D4^6 4 A3^6 classes 432 orbits 26 o6lm orbits 5 16s
+D4^6 5 D4^2 A3^2 A1^4 classes 1728 orbits 156 o6lm orbits 26 18s
+D4^6 6 D4 A3^3 A2^2 classes 1296 orbits 92 o6lm orbits 39 20s
+D4^6 7 D4^2 A2^4 classes 11664 orbits 92 o6lm orbits 25 31s
+D4^6 8 D4^4 classes 15552 orbits 94 o6lm orbits 24 46s
+A4^6 0 A4^2 A3^2 A2 A1^3 classes 72 orbits 26 o6lm orbits 2 12s
+A4^6 1 A3^3 A2^3 A1^3 classes 432 orbits 64 o6lm orbits 23 13s
+A4^6 2 A4^2 A2^4 A1^2 classes 324 orbits 52 o6lm orbits 7 14s
+A4^6 3 A4^3 A2^3 classes 108 orbits 18 o6lm orbits 5 14s
+A4^6 4 A4^4 A1^2 classes 108 orbits 18 o6lm orbits 2 15s
+A4^6 5 A4^4 A2 classes 108 orbits 24 o6lm orbits 0 16s
+A4^6 6 A3^4 A2 A1^3 classes 2592 orbits 352 o6lm orbits 50 19s
+A4^6 7 A4 A3 A2^4 A1^2 classes 648 orbits 182 o6lm orbits 72 20s
+A4^6 8 A4 A3^2 A2 A1^5 classes 2592 orbits 692 o6lm orbits 102 23s
+A4^6 9 A4 A3^3 A2^2 classes 648 orbits 136 o6lm orbits 17 24s
+A4^6 10 A4^2 A3 A2^2 A1^2 classes 648 orbits 224 o6lm orbits 39 25s
+A4^6 11 A3^4 A2^2 classes 3888 orbits 578 o6lm orbits 172 29s
+A4^6 12 A4 A3^2 A2^2 A1^2 classes 3888 orbits 1012 o6lm orbits 152 34s
+A4^6 13 A4^2 A2^2 A1^4 classes 3888 orbits 346 o6lm orbits 57 38s
+A4^6 14 A4^2 A3^2 A1^2 classes 3888 orbits 454 o6lm orbits 63 42s
+A3^8 0 A3^4 A1^8 classes 192 orbits 24 o6lm orbits 0 12s
+A3^8 1 A3^3 A2^4 A1^2 classes 216 orbits 20 o6lm orbits 5 13s
+A3^8 2 A3^6 A1 classes 144 orbits 24 o6lm orbits 0 14s
+A3^8 3 A3^2 A1^12 classes 6912 orbits 100 o6lm orbits 13 20s
+A3^8 4 A3^5 A1^3 classes 864 orbits 64 o6lm orbits 7 22s
+A3^8 5 A3^6 classes 432 orbits 30 o6lm orbits 8 23s
+A3^8 6 A3^3 A2^2 A1^4 classes 2592 orbits 320 o6lm orbits 65 26s
+A3^8 7 A3 A2^5 A1^3 classes 3888 orbits 632 o6lm orbits 267 30s
+A3^8 8 A3^2 A2^2 A1^6 classes 15552 orbits 1258 o6lm orbits 205 44s
+A3^8 9 A3^3 A2^3 A1 classes 3888 orbits 304 o6lm orbits 23 48s
+A3^8 10 A3^4 A1^4 classes 15552 orbits 486 o6lm orbits 97 61s
+A3^8 11 A3^2 A2^3 A1^3 classes 23328 orbits 2176 o6lm orbits 345 84s
+A3^8 12 A3^3 A1^6 classes 93312 orbits 1368 o6lm orbits 234 162s
+A2^12 0 A2^10 classes 729 orbits 11 o6lm orbits 0 13s
+A2^12 1 A2^9 classes 2916 orbits 33 o6lm orbits 0 16s
+A2^12 2 A2^6 A1^4 classes 11664 orbits 212 o6lm orbits 46 27s
+A2^12 3 A2^3 A1^9 classes 93312 orbits 660 o6lm orbits 121 114s
+A2^12 4 A2^4 A1^6 classes 139968 orbits 1933 o6lm orbits 323 245s
+A2^12 5 A2^6 classes 15116544 SKIPPED
+A1^24 0 A1^21 classes 1024 orbits 8 o6lm orbits 0 20s
+A1^24 1 A1^16 classes 248832 orbits 136 o6lm orbits 22 224s
+A1^24 2 A1^12 classes 20155392 SKIPPED

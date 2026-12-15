@@ -779,3 +779,9 @@ your memory, and other models read it.
   - Distinct labels follow from parity (R087), so only Z6-II in D = 4 without E6. The order six is the only input left.
   - 000123 completed: one net SM-like family.
   - Started astra-line4 (derive the order six; a non-6A completion; IDs from R089).
+- Subagent lattice-census (5ffe2df), R073 (#208): 382 backgrounds (complete, certified) and 4411 models.
+  - 1592 have three regular families (1581 new); 107 have no anomalous U(1).
+  - Best model: A7²D5² #25.
+  - Bug: shift_counts float margin.
+  - Started census-vacua: SM vacua for #25, #24, #2 and A11D7E6 #28, plus the bug fix.
+- math/one-definition-2 (PR #207): the CLT construction is confirmed, and the parser fix shows the core in 55/56 cones. Started math/one-definition-3.

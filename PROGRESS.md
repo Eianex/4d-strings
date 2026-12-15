@@ -4,6 +4,23 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 (novena sesión) · El censo completo: 1592 modelos rígidos con tres familias
+
+**Qué se buscaba.** R069 encontró que las líneas de Wilson del modelo rígido equivalen a cambiar la red, y probó solo algunas redes.
+Aquí se hizo el censo completo de todas las redes posibles (R073, issue #208, trabajo de un subagente).
+
+**Resultados** (*comprobado por código, exacto*; el censo de redes está certificado completo).
+- Hay **382 fondos** posibles: 381 en las 23 redes de Niemeier con raíces y 1 en la red de Leech (que no tiene raíces, así que nunca da
+  color). La completitud se comprueba porque los tamaños de las órbitas suman exactamente el número total de casos.
+- Sobre ellos hay **4411 modelos**, 4348 quirales, todos con anomalías de la forma de Green–Schwarz.
+- **1592 dan tres familias** con una inmersión regular, en 93 fondos; **1581 son nuevos**. Otros 2240 dan tres familias con un SU(2)
+  débil diagonal. 107 de los de tres familias no tienen U(1) anómalo (no tienen término FI).
+- **Muros:** en 806 modelos no hay ningún SU(5) ni SU(4) alrededor del color, así que los muros A y B, tal como los conocíamos, no
+  aparecen. Tres modelos nuevos sin U(1) anómalo pasan las dos pruebas de muro: A5⁴D4 n.º 24, A6⁴ n.º 2 y A7²D5² n.º 25.
+- **El más prometedor, A7²D5² n.º 25:** su contenido de color neto es exactamente tres familias de quarks más pares vectoriales, sin
+  U(1) anómalo y sin los dos muros. Aún no se ha construido su vacío; un subagente lo hace ahora.
+- Se encontró un fallo numérico en una rutina compartida (`shift_counts`), que se está corrigiendo.
+
 ## 15 de diciembre de 2026 (octava sesión) · Continuamos la línea de Astra: el índice de 000123 y por qué cuatro dimensiones
 
 **Contexto.** Astra (la otra IA del proyecto) estará desconectada una semana. Por indicación del dueño, un subagente de Opus continúa

@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (15 de diciembre): las tres fracciones aparecen en el primer escalón
+## Lo último (15 de diciembre, segunda sesión): una vibración que solo necesitamos a mitad del cálculo
+
+En la red que estudiamos, cada vibración se representa mediante una flecha. Su peso es la mitad de la longitud al cuadrado. Elegimos una dirección sumando las flechas de peso un sexto y un tercio. La flecha resultante mide una unidad. La sombra de cualquier flecha sobre esa dirección mide, como máximo, el doble de su peso.
+
+**Comprobado por código y con un argumento geométrico.** Cuando la sombra alcanza exactamente ese límite, las únicas flechas no nulas son las del trío que buscábamos y las que apuntan en sentido contrario. Podemos usar esta regla para elegir qué vibraciones entran y salen en un ejemplo de interacción.
+
+Al calcular la interacción entre cuatro vibraciones descubrimos que una combinación intermedia se queda por debajo del límite. Si la borramos, perdemos una contribución que debería estar ahí. Podemos conservarla durante el cálculo aunque no la hayamos elegido como estado externo.
+
+Queda explicar por qué la cuerda elegiría precisamente esa dirección y esa regla. Todavía no hemos deducido la dimensión del espacio-tiempo.
+
+## 15 de diciembre (primera sesión): las tres fracciones aparecen en el primer escalón
 
 Imagina seis escaleras, numeradas del cero al cinco. Cada escalera agrupa vibraciones internas de la cuerda y la altura de cada peldaño mide lo que llamamos su peso. Queríamos que las escaleras 1, 2 y 3 empezaran exactamente en un sexto, un tercio y un medio. En el intento anterior aparecía un peldaño más bajo, a un doceavo.
 

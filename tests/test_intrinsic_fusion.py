@@ -141,3 +141,104 @@ def test_spinor_extension():
     assert projected(p, q) == (2, 0, 0, 0, 1)
     assert projected(projected(p, opposite), q) is None
     assert projected(p, projected(opposite, q)) == p
+
+
+def test_saturation_and_crossed_channel():
+    from strings4d.intrinsic_fusion import neutral_triangles, parity_shells
+
+    shells = dict(parity_shells(3, spinor=True))
+    p = (2, 0, 0, 0, 0)
+    q = (0, 0, 0, 0, 1)
+
+    def negate(x):
+        return tuple(-i for i in x)
+
+    def add(x, y):
+        return tuple(i+j for i, j in zip(x, y, strict=True))
+
+    def dot12(x, y):
+        return x[0]*y[0]+3*sum(x[i]*y[i] for i in (1, 2, 3))+8*x[4]*y[4]
+
+    current = add(p, q)
+    assert dot12(current, current) == 12
+    saturated = {}
+    for x, (label, weight) in shells.items():
+        assert dot12(x, x) == weight
+        charge = dot12(current, x)
+        assert abs(charge) <= weight
+        if abs(charge) == weight:
+            saturated[x] = (label, weight)
+    positive = {p, q, current}
+    assert set(saturated) == positive | {negate(x) for x in positive} | {(0,)*5}
+    assert {tuple(sorted(saturated[x][0] for x in tri))
+            for tri in neutral_triangles(saturated)} == {(1, 2, 3), (3, 4, 5)}
+
+    # Positions 0, z, 1, infinity. Powers of z and (1-z) on the chiral side.
+    external = (p, negate(q), q, negate(p))
+    assert tuple(map(sum, zip(*external, strict=True))) == (0,)*5
+    assert (dot12(p, negate(q)), dot12(negate(q), q)) == (0, -8)
+    crossed = add(p, negate(q))
+    assert shells[crossed] == (5, 12) and crossed not in saturated
+    assert add(crossed, q) == add(p, add(negate(q), q)) == p
+    # Positive saturation, unlike absolute saturation, gives a closed
+    # associative product after setting non-saturating sums to zero.
+    ring = positive | {(0,)*5}
+
+    def multiply(x, y):
+        if x is None or y is None:
+            return None
+        total = add(x, y)
+        return total if total in ring else None
+
+    for x, y, z in product(ring, repeat=3):
+        assert multiply(multiply(x, y), z) == multiply(x, multiply(y, z))
+    assert multiply(p, p) is multiply(q, q) is None
+    assert multiply(p, q) == current
+
+
+def test_split_spinor_currents():
+    def d(n):
+        basis = sp.eye(n)
+        basis[:, -1] = sp.Matrix([-1]*(n-1)+[2])
+        return basis
+
+    first = sp.eye(4)
+    first[:, 0] = sp.Matrix([2, 1, 1, 1])
+    metric = sp.diag(3, 1, 1, 1, 6, *([1]*10))
+    old = sp.diag(first, 1, d(10))
+    new = sp.diag(first, 1, d(6), d(4))
+    for basis in (old, new):
+        basis[4, 4:] = sp.ones(1, 11)/2
+    inclusion = new*old.inv()
+    assert all(x.is_integer for x in inclusion) and abs(inclusion.det()) == 2
+
+    e, f = sp.eye(15).row(0), sp.eye(15).row(4)
+    spin = sp.zeros(1, 15)
+    spin[0, 5:11] = sp.ones(1, 6)
+    currents = sp.Matrix.vstack(e, (f+spin)/2, (f-spin)/2)
+    assert currents*metric*currents.T == 3*sp.eye(3)
+    assert sp.ones(1, 3)*currents == e+f
+    assert all(x.is_integer for x in currents*metric*new.T)
+    assert not all(x.is_integer for x in currents*metric*old.T)
+    assert currents*metric*sp.Matrix.vstack(e/3, f/3).T == sp.Matrix([[1, 0], [0, 1], [0, 1]])
+    assert all(x.is_integer for x in 2*currents*new.inv())
+    # D6 half-integral vectors cost at least 6/4. D4 half-integral
+    # vectors can fit only at norm one with zero line component.
+    old_grade = e+3*sum((sp.eye(15).row(i) for i in range(1, 4)), sp.zeros(1, 15))-2*f
+    aligned = old_grade+3*spin+6*sp.eye(15).row(11)
+    for g in (old_grade, aligned):
+        assert all(x.is_integer for x in g*new.inv())
+        assert all(x % 6 == 0 for x in g*metric*new.T)
+        assert tuple(x % 6 for x in g*metric*sp.Matrix.vstack(e/3, f/3).T) == (1, 2)
+    assert tuple(x % 6 for x in old_grade*metric*currents.T) == (3, 0, 0)
+    assert tuple(x % 6 for x in aligned*metric*currents.T) == (3, 3, 3)
+    assert (spin*metric*spin.T)[0]/4 > 1
+    extra = [t for t in product((-1, 1), repeat=4) if sum(t) % 4 == 0]
+    assert len(extra) == 8
+    for t in extra:
+        vector = sp.Matrix([[0]*11+list(t)])/2
+        assert all(x.is_integer for x in vector*metric*new.T)
+        assert (vector*metric*vector.T)[0] == 1
+        assert vector*metric*currents.T == sp.zeros(1, 3)
+        assert (vector*metric*old_grade.T)[0] == 0
+        assert (vector*metric*aligned.T)[0] % 6 == 3

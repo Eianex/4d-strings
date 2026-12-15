@@ -1203,3 +1203,53 @@ evidence = [
   "tests/test_rigid_census_vacua.py",
   "notes/rigid-census-vacua.md",
 ]
+
+[[result]]
+id = "R110"
+title = "No Standard Model hypercharge at the R099 three-family point with the hidden groups unbroken: the chiral spectrum is 94 left-handed irreps (496 states) of SO(8) x SU(2)_s x SU(3) x SU(2)_t x SU(5) x SU(4) x U(1)^7 with all 22 charges; a complete search over Y commuting with SU(3) x SU(2)_L and the hidden groups, orthogonal to the anomalous U(1) (T3 of the other SU(2) allowed), finds no Y giving exactly 3 SM families plus SM-vector-like states for either SU(2) as weak (also none with SU(5) broken, s weak); the diagonal SU(2) gives 2 net doublets and a coloured weak triplet"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R099", "R097", "R092"]
+claim_issue = 230
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Chiral index only (no vector-like spectrum); Y must lie in the Cartan of Gamma^g, orthogonal to the anomalous U(1); strict criterion = exactly 3 SM families plus pairs (R, Y) + (Rbar, -Y) and Y = 0 singlets; relaxed criterion (chiral exotics allowed) only on the plane left by the quark doublets with SU(2)_s weak; searches breaking more hidden groups unfinished; twisted traces float64 rounded (tol 1e-6)"]
+evidence = ["tests/test_three_family_hypercharge.py::test_three_family_point_irreps", "tests/test_three_family_hypercharge.py::test_no_hypercharge_with_the_hidden_groups_unbroken", "tests/test_three_family_hypercharge.py::test_diagonal_su2_gives_two_doublets", "notes/three-family-hypercharge.md", "notes/three-family-spectrum-table.md"]
+
+[[result]]
+id = "R111"
+title = "The R099 regularity s = t mod 3 is false: with a copy-0 shift (D4 Kac (2,0,0,4), E6 (3,0,0,0,0,0) on copy 2, (0,0,0,0,2,2) on copy 3) the net quark doublets are (s, t) = (3, 1) families, anomaly free up to Green-Schwarz; 5 and 7 also occur; the rule holds only on the 389 points with copy 0 unshifted"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R099"]
+claim_issue = 231
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Families = net quark doublets (R088 convention), chiral index only; twisted traces float64 rounded (tol 1e-6)"]
+evidence = ["tests/test_copy0_shift_scan.py::test_mod_three_rule_fails", "notes/copy0-shift-scan.md"]
+
+[[result]]
+id = "R112"
+title = "Copy-0 shifts: E6* meets the orthogonal complement of F in the D4 root lattice, so the glue classes (c, 0, c, c) contain no admissible shift; with D4 Kac points on copy 0 there are 16172 level-matched points; copy 0 alone (D4 Kac (0,0,2,2) and its extended-diagram images) gives 3 net quark doublets for each SU(2), hidden SU(3) x U(1)^2 x E6 x E6 with 3 net 27s per hidden E6, anomaly free up to Green-Schwarz, and no SM hypercharge for any choice of broken hidden groups"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R099", "R110"]
+claim_issue = 232
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Copy-0 shifts must be orthogonal to F (commute with theta); only orders dividing 6; the 150-point random sample covers about 1% of the 15776 mixed points; chiral index only; twisted traces float64 rounded (tol 1e-6)"]
+evidence = ["tests/test_copy0_shift_scan.py::test_copy0_lattice_facts", "tests/test_copy0_shift_scan.py::test_level_matched_census", "tests/test_copy0_shift_scan.py::test_copy0_only_points", "tests/test_copy0_shift_scan.py::test_copy0_sample", "tests/test_three_family_hypercharge.py::test_copy0_three_family_point", "notes/copy0-shift-scan.md"]
+slow_evidence = ["tests/test_copy0_shift_scan.py::test_copy0_sample"]
+
+[[result]]
+id = "R113"
+title = "A11D7E6 with the visible shift 000240 (SU(3)^3): both R094 completions are anomaly free with no anomalous U(1); the order-3 one is visibly vector-like and the order-2 one has left-handed (3b,3b,3) + (3b,3,3) + 6 (3,1,3b), no complete trinification family"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R094", "R088"]
+claim_issue = 233
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Only the plane F and twists of R094; visible chiral index only; twisted traces float64 rounded"]
+evidence = ["tests/test_a11d7e6_000240.py::test_order_three_is_vector_like", "tests/test_a11d7e6_000240.py::test_order_two_has_no_trinification_family", "notes/a11d7e6-000240.md"]
+slow_evidence = ["tests/test_a11d7e6_000240.py::test_order_two_has_no_trinification_family"]

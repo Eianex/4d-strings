@@ -4,6 +4,21 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 (decimocuarta sesión) · Línea de Astra, parte 7: sin hipercarga en los puntos de tres familias
+
+**Resultados** (*comprobado por código*; issues #230–#233).
+- **R110.** Espectro completo del punto R099: 94 multipletes con las 22 cargas. No existe ninguna hipercarga del Modelo Estándar
+  con los grupos ocultos intactos: la búsqueda es completa, con cualquiera de los dos SU(2) como el débil y Y ortogonal al U(1)
+  anómalo. El obstáculo es un triplete de color en un sexteto de SU(4) con Y forzada a −1/6. Rompiendo también SU(5) sigue sin haber
+  hipercarga; las búsquedas con SU(4) o SO(8) rotos no terminaron.
+- **R111.** La regla «s ≡ t mod 3» es falsa con desplazamientos en la copia 0, por ejemplo (−3, −1). Aparecen también 5 y 7.
+- **R112.** 16 172 puntos consistentes; las clases de pegado (c,0,c,c) están vacías. Nuevo punto de tres familias P0 (copia 0,
+  etiquetas de D4 (0,0,2,2)): SU(3)×U(1)²×E6×E6, sin hipercarga. En una muestra de 150 puntos salen 3 más con tres familias.
+- **R113.** A11D7E6 con 000240 no da una familia completa.
+
+**Siguiente.** Un punto de tres familias cuyos exóticos con color no lleven carga oculta, y terminar la búsqueda con SU(4) o SO(8)
+rotos.
+
 ## 15 de diciembre de 2026 (decimotercera sesión) · Vacíos del censo: A5⁴D4 n.º 23, tres familias sin cargas fraccionarias
 
 **Resultados** (*comprobado por código*, R074, issue #234; las reglas de selección solo como condición necesaria).

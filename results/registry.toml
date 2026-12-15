@@ -1468,3 +1468,64 @@ depends_on = ["R124", "R125", "R126", "R127", "R128"]
 claim_issue = 258
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Answers referee B objections 1, 3, 4, 5 (notes/verify-core-b.md)", "Interacting left side: only the vacuum-energy condition E_W(g) = -1/N + (D - 2)/24 is formulated, no model built"]
 evidence = ["notes/intrinsic-core-assumptions.md", "tests/test_intrinsic_core2.py"]
+
+[[result]]
+id = "R130"
+title = "A principle for A2: with the light-cone factorisation (D - 2 non-compact bosons) x W and A3 imposed on the internal theory (g|_W a genuine permutation of W's free bosons), the internal twist has generalised shape m_1 -> m_1 - (D - 2) for any choice of invariant spacetime directions, so D - 2 <= m_1 (the referee's 8-direction reading of 6A needs the non-permutation 1^-6 2^2 3^2 6^2); Lorentz moding (cycle diagonals are integer moded in every sector), Fricke (adds nothing beyond P1) and light-cone covariance alone do not select; in Z^d a cycle diagonal is glued to A_{d-1} with index d"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R122", "R125", "R126", "R129"]
+claim_issue = 261
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "A3 on W is a scope hypothesis (permutation orbifolds), not a consistency condition; general lattice automorphisms are excluded (R126: then order 6 with P1 never gives D = 4)", "Orthogonal conjugacy of finite-order maps fixed by eigenvalue multiplicities; lattice realisability of the internal twist not checked"]
+evidence = ["tests/test_intrinsic_core3.py::test_moding_does_not_select_a2", "tests/test_intrinsic_core3.py::test_internal_permutation_gives_the_inequality", "tests/test_intrinsic_core3.py::test_a3_int_census", "tests/test_intrinsic_core3.py::test_glue_of_cycle_diagonals", "notes/intrinsic-core-principle.md"]
+
+[[result]]
+id = "R131"
+title = "Intrinsic chain with A2 as an output: anomaly + light-cone factorisation (D >= 3) + spectral-flow GSO + A3 on W + P1 + C (6 | N_label) + F + primes 2, 3 give g = 6A, D = 4 and no internal fixed strand; with level matching instead of P1, or without F, D in {4, 6, 8}"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R120", "R122", "R125", "R130"]
+claim_issue = 262
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "P1, C, F are selections (physical arguments), A3 on W is a scope hypothesis; R125 derived P1 from A2, here A2 follows from P1", "D = 4 enters through the 6 of C; the converse (D = 4 => C) fails"]
+evidence = ["tests/test_intrinsic_core3.py::test_a3_int_census", "notes/intrinsic-core-status.md", "notes/intrinsic-core-principle.md"]
+
+[[result]]
+id = "R132"
+title = "D = 8 branch closed for every c = 3 N = 2 theory whose label symmetry preserves the spectral-flow operator: the channel product a.b has h = 1/2 = c/6, the unique top chiral primary (the spectral-flow operator), whose label would be 3; in A-type Gepner the only weight-1/2 chiral monomial at c = 3 is the top, and demanding chi(top) = 0 keeps all six c = 6 carriers and 94 of 95 c = 9 carriers"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R120", "R123", "R125"]
+claim_issue = 263
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Unitary N = 2 with unique vacuum: unique top chiral primary of charge c/3 (Lerche-Vafa-Warner 1989, not re-read)", "Trio purely right-moving (left part neutral), as in R039/R089/R123", "Condition S: the label symmetry preserves the spectral-flow operator (GSO of R120 (b) and spacetime SUSY survive); without S the D = 8 branch is open"]
+evidence = ["tests/test_intrinsic_core3.py::test_c3_channel_product_is_the_spectral_flow_operator", "notes/intrinsic-core-principle.md"]
+
+[[result]]
+id = "R133"
+title = "Strong R046 channel as a gluing problem: M = P glued to N* with N = L cap P^perp even, glue classes zeta_1 (odd norm), zeta_2 (norm 1/2 mod 2), |L*/L| = (9/2) det N; ranks 2 and 3 impossible for every exponent (parity; 2-adic valuation of n both even and odd), rank 4 has no strong channel for det N <= 192 (2,3-smooth, any exponent: 60 forms, 452 glue data); R046's rank-six lattice is P glued to A3 + A1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R046", "R128"]
+claim_issue = 264
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Toy positive even bosonic lattice as in R039/R046/R128, not the full Narain lattice", "Rank 4 complete only up to |L*/L| <= 864 with 2,3-smooth discriminant; no general bound for det N"]
+evidence = ["tests/test_intrinsic_core3.py::test_glue_structure_reproduces_r046", "tests/test_intrinsic_core3.py::test_rank_two_and_three_impossible_every_exponent", "tests/test_intrinsic_core3.py::test_rank_four_by_discriminant", "tests/test_intrinsic_core3.py::test_rank_four_by_discriminant_slow", "src/strings4d/channel_glue.py", "notes/intrinsic-core-principle.md"]
+slow_evidence = ["tests/test_intrinsic_core3.py::test_rank_four_by_discriminant_slow"]
+
+[[result]]
+id = "R134"
+title = "Status of the intrinsic-4D chain as a theorem with explicit hypotheses H1-H8 (anomaly, Poincare factorisation, spectral-flow GSO, A3 on W, P1, C, F, primes 2 and 3): a consistency result, not a derivation of D = 4 from world-sheet physics alone; the weight-1/6 channel implies D = 4 within permutation orbifolds; D = 6 without F stays open; CHL caveat kept"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R124", "R129", "R130", "R131", "R132", "R133"]
+claim_issue = 265
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Each link exact or cited; the whole rests on the named hypotheses H4-H7", "Answers referee B (notes/verify-core-b.md) objections 1, 3, 4, 5"]
+evidence = ["notes/intrinsic-core-status.md"]

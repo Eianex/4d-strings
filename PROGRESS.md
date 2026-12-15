@@ -4,6 +4,115 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 (tercera sesión) · Clase VI con el color en SU(7): tres familias, pero sin hipercarga
+
+**Qué se buscaba.** En la clase VI hay 48 maneras de colocar tres familias con el color dentro de SU(7) que pasan la prueba del
+término FI. Se intentó construir vacíos concretos con ellas (R055, issue #157, trabajo de un subagente).
+
+**Resultados.**
+- Las 48 son en realidad **24 subgrupos** distintos, porque el triplete de color 3 y su conjugado 3̄ dan el mismo subgrupo
+  (*comprobado por código*).
+- Una cota exacta: el grupo que queda sin romper siempre contiene al que deja un punto «genérico» invariante. Para 10 de los 24 ese
+  grupo es exactamente SU(3) × SU(2), así que pueden llegar al Modelo Estándar. Los otros 10 siempre conservan bosones de más con carga
+  del Modelo Estándar (*comprobado por código, exacto* en los casos solo con dobletes).
+- En algunos de ellos (los tipos B1 y D1/D2) hay vacíos D-planos sencillos, pero **ninguno admite una hipercarga** que dé las tres
+  familias. Para D1/D2 se revisaron todos los vacíos sencillos; para el tipo B1, 526 de muestra (*comprobado por código*).
+- El mejor vacío explícito (B1, *exacto*): grupo SU(4) × SU(2) × SU(2), con el color dentro de SU(4). Su contenido quiral es
+  exactamente 3 × (Q + u^c + d^c + L + e^c + ν^c), tres familias completas con neutrino derecho. Pero solo lo distingue una carga
+  proporcional a B − L, en la que u^c y d^c pesan igual, y por eso no hay hipercarga. Tampoco es F-plano (dos términos cúbicos).
+- **Obstáculo:** el generador que separaría u^c de d^c (un T3 «derecho») siempre se rompe con las vevs del FI o queda absorbido
+  en el SU(2) débil diagonal que da el número 3.
+
+**Qué falta.** Quedan 8 candidatos (A5, A6, B6, B7, S1–S4) cuyo término FI solo se puede cancelar con vevs no abelianas, repartidas
+entre varias componentes de un multiplete. Un subagente los estudia ahora.
+
+## 15 de diciembre de 2026 (segunda sesión) · Primer vacío con exactamente tres familias, todavía no el Modelo Estándar
+
+**Qué se buscaba.** R045 mostró que el número de familias es un índice: lo fija la lista de partículas quirales antes de cualquier
+vev. En la clase V sale siempre 2, y el 3 solo puede salir en las clases VI y VII si el SU(2) débil es «diagonal», es decir, si
+mezcla dos piezas del grupo. Aquí se intentó construir de verdad un vacío con tres familias en la clase VII (R048, issue #144,
+trabajo de un subagente).
+
+**Resultados.**
+- **La vía «3 = 1 + 2» es imposible** (*comprobado por código, exacto*). Esa vía pone el color dentro de SU(7). Ningún vacío que
+  cancele el término FI y sea D-plano deja intacto un SU(3) de color dentro de SU(7). La prueba es un «certificado de Farkas»: un
+  vector y con ⟨q, y⟩ ≥ 0 para los 318 pesos neutros de color y ⟨L, y⟩ = 1. Si el vacío existiera, un número no negativo valdría −1.
+  Lo mismo falla en las 372 inmersiones de tres familias con color en SU(7) (*comprobado por código*, programación lineal numérica).
+- **Existe un vacío D-plano con exactamente tres familias** (*comprobado por código, aritmética exacta*). El color vive en un SU(6),
+  y el SU(2) débil es SU(2) ⊗ 1₃ dentro de SU(7) (7 = 2 × 3 + 1). Seis vevs invariantes cancelan el FI y todos los términos D. Con una
+  hipercarga, el contenido quiral neto es exactamente 3 × (Q + u^c + d^c + L + e^c). A la escala de la cuerda, sin²θ_W = 9/20 (en la
+  gran unificación habitual es 3/8).
+- **Pero no es todavía el Modelo Estándar.** El grupo que queda sin romper es SU(6)² × Sp(6) × SU(2)²: 97 bosones gauge y ningún U(1).
+  El color está dentro de un SU(6) y el SU(2) débil dentro de Sp(6), así que sobran bosones con carga del Modelo Estándar. Además
+  aparecen dos términos cúbicos S·φ·φ que pasan todas las reglas de selección, incluida la de bloques de Astra: el vacío no es
+  F-plano.
+- **Obstáculo** (*comprobado por código en la muestra, conjetura para el caso general*). En 807 vacíos muestreados de esta inmersión,
+  los 140 que admiten hipercarga tienen todos un término cúbico peligroso, y los 102 sin términos peligrosos no admiten hipercarga.
+
+**Los dos muros, en todas partes** (*comprobado por código, aritmética exacta*; R053, issue #153, trabajo de un subagente). Se
+buscaron, de forma exhaustiva en cada inmersión estudiada, todas las hipercargas posibles de los vacíos nuevos de la clase VI con
+factores U(1) y de los vacíos de la clase VII que la regla de bloques deja F-seguros. Ninguno llega exactamente a
+SU(3) × SU(2) × U(1)_Y. Siempre se para en uno de dos muros:
+- **Muro A (tipo Georgi–Glashow):** queda un SU(5) sin romper, porque faltan las vevs ligeras que lo romperían (como en R030).
+- **Muro B (tipo Pati–Salam):** un U(1) hace de T3_R (k_Y = 8/3, sin²θ_W = 3/11). Las cargas permitirían el Modelo Estándar, pero los
+  términos D obligan a que las direcciones tipo ν^c (neutrino derecho) tengan vev cero. Queda SU(4)_C × SU(2) × U(1).
+- Novedad: en el vacío SU(6) × SU(5) × SU(2) aparece una hipercarga con **una** familia, que también choca con el muro B.
+- En la clase VII, con la regla de bloques, 4 vacíos son F-seguros, pero ninguno admite una hipercarga con familias.
+Ojo: solo se consideraron vevs en direcciones de pesos sin masa, y quedan inmersiones sin explorar. Un subagente busca ahora la salida
+del muro B: hace falta un compañero «ν^c-barra» ligero, como en los modelos SO(10) habituales.
+
+**Qué significa.** Por primera vez el 3 aparece en un vacío concreto y exacto de un modelo rígido. El precio es un grupo demasiado
+grande y una F-planitud que falla. Ahora dos subagentes estudian la clase VI: uno con color en SU(7), donde 48 inmersiones de tres
+familias pasan la prueba FI, y otro con vacíos que conservan un U(1).
+
+## 15 de diciembre de 2026 (primera sesión) · La regla de bloques de Astra: primeros vacíos F-seguros en la clase VI, otra vez con dos familias
+
+**Qué se buscaba.** Astra tiene una regla de selección más fina que la nuestra (R033, «regla de bloques»): exige que el término
+conserve los momentos en cada bloque D₄, A₂, D₄. La aplicamos a nuestros vacíos (trabajo de un subagente; R042, issue #135).
+
+**Resultados** (*comprobado por código, aritmética exacta*, bajo las hipótesis de la regla de Astra).
+- El término cúbico ψ·φ₅·φ₉ del vacío de Pati–Salam (R038) **pasa** la regla. Ese vacío sigue dependiendo de que su coeficiente
+  sea cero.
+- Las masas de R041 siguen igual: una familia con masa a grado 6 y la otra sin masa. Ahora se excluye H⁴φ₈², y algunos exóticos
+  pierden posibles masas.
+- **Clase VI:** de 262 vacíos D-planos, la regla deja **cinco sin ningún término peligroso de grado ≥ 3**: son F-seguros a todos los
+  órdenes. Cuatro tienen el grupo SU(6) × SU(2)^k (sin U(1)) y un contenido quiral 2 × 15̄ + cuatro 6. Con la hipercarga de
+  Georgi–Glashow dentro de SU(6), son **exactamente dos familias del Modelo Estándar**.
+
+**Barrido de vacíos** (*comprobado por código* sobre los soportes muestreados, R043, issue #137, trabajo de un subagente).
+4 semillas × 300 intentos por clase:
+- **clase IV:** ningún vacío quiral;
+- **clase V:** 61 vacíos F-seguros en 19 patrones, y todos los que admiten hipercarga dan **exactamente 2 familias**;
+- **clase VI:** ninguno F-seguro con la prueba de cargas;
+- **clase VII:** un solo vacío F-seguro, con **exactamente 1 familia**.
+
+**No aparece ningún vacío con 3 familias.** Es una *conjetura* para las clases enteras, porque el muestreo no es exhaustivo. Los 12
+desplazamientos de la clase V dan estadísticas idénticas, lo que apunta a una simetría que los relaciona. Un subagente busca ahora el
+origen del número de familias.
+
+**Clase VI hacia el Modelo Estándar** (*comprobado por código*, R044, issue #138, trabajo de un subagente).
+- En los cuatro vacíos SU(6) × SU(2)^k, la única hipercarga con dos familias es la de Georgi–Glashow.
+- Con ella, toda dirección ligera neutra bajo el Modelo Estándar es también neutra bajo SU(5), así que la ruptura **se queda en SU(5)**.
+  Es el mismo obstáculo que R030.
+- En el vacío «60» la lectura de Pati–Salam se queda en SU(4) × SU(2) × U(1), porque falta el ν^c-bar. Es el mismo obstáculo que R038.
+- Lo más lejos que se llega: SU(6) → SU(5) × SU(2) con un par 6 + 6̄, F-seguro con la regla de bloques, dos familias y
+  sin²θ_W = 3/8.
+- Con más semillas salen 30 vacíos F-seguros en la clase VI. Todos los que tienen un factor SU(6) o SU(5) dan **dos** familias.
+
+**De dónde sale el «dos»** (*comprobado por código*, R045, issue #140, trabajo de un subagente).
+- El número de familias es un **índice**: se fija por el contenido quiral a la escala de la cuerda, antes de cualquier vev, y ninguna
+  ruptura posterior lo cambia.
+- En la clase V es exactamente 2 para **todas** las 256 formas de meter SU(3) × SU(2). Sale de una cuenta por sectores: con
+  Georgi–Glashow, 1 − 3 = −2 (un 35 cancela uno de tres 21̄); con la SU(2) débil como factor, el 2 es el tamaño de otra SU(2) que actúa
+  como simetría de familia.
+- Los 12 desplazamientos de la clase V son en realidad el mismo modelo. Los 195 desplazamientos válidos se reducen a 20 modelos, 12 de
+  ellos quirales.
+- **Tres familias** solo son posibles en las clases VI y VII, con una SU(2) débil «diagonal» que combina dos SU(2). Por ejemplo,
+  3 = 1 + 2 entre dos sectores de la clase VII. Ningún vacío así está construido todavía: un subagente lo intenta.
+
+**Qué falta.** Los vacíos con U(1), donde X puede mezclarse en Y, y la clase VII con la regla de bloques (un subagente en marcha). El coeficiente del cúbico de
+R038. Más semillas.
+
 ## 14 de diciembre de 2026 (décima sesión) · Dos familias exactas del Modelo Estándar con hipercarga de Pati–Salam
 
 **Qué se buscaba.** El SU(5) de R029 no llega al Modelo Estándar (R030). ¿Hay otros vacíos que sí?

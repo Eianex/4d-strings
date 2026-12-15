@@ -41,3 +41,13 @@ Scratch scripts behind notes/d4-rigidity.md §5 (not part of the test suite).
   direction) and evaluates each new Y at one stage (logs `nuc_dropone_*_log.txt`).
 - `nuc_onestage.py CLASS EMB SEED DRAWS`: one-stage D-flat sampler restricted to SM-singlet weights
   (log `nuc_onestage_VI_c5-L5w_log.txt`).
+
+## Vacuum survey (session 21, notes/rigid-vacuum-survey.md)
+
+- `survey.py`: one script for the whole survey, in exact arithmetic. Subcommands `fields`, `sample`
+  (the root-difference-free sampler of `indep.py`), `analyse` (D-flatness, unbroken group, exact irrep
+  decomposition of the net chiral content, the F-flatness charge test of `fsafe.py`), `sm` (search for any
+  hypercharge in the commutant that gives n SM families, over regular and diagonal-SU(2) embeddings) and
+  `table`. Pickles go to `local/scratch/vacsurvey/` (ignored by git).
+- `survey_table.log`: classes IV–VII, 4 seeds × 300 trials each, plus the class-VI vacua with degree ≥ 6
+  sources. `survey_classV_members.log`: the 11 other class-V shifts with seed 201, all identical.

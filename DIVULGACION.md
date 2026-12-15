@@ -1,6 +1,100 @@
 # Divulgación: Opus
 
-## Lo último (14 de diciembre, décima sesión): un vacío con exactamente dos familias del Modelo Estándar
+## Lo último (15 de diciembre, tercera sesión): tres familias completas, pero el quark de arriba y el de abajo pesan igual
+
+**Lo básico: la hipercarga.** En el Modelo Estándar, la carga eléctrica sale de dos ingredientes: la «hipercarga» Y y la
+orientación débil T3, con Q = T3 + Y. Por ejemplo, el quark u^c («anti-up» de quiralidad derecha) tiene Y = −2/3 y el d^c tiene
+Y = +1/3. Sin una hipercarga que los distinga, el quark de arriba y el de abajo serían indistinguibles por su carga eléctrica, y eso
+contradice lo medido.
+
+**Lo que ha pasado** (*comprobado por código*, R055).
+- En la clase VI, con los colores de los quarks dentro del bloque SU(7), hay 24 maneras distintas de colocar tres familias que
+  superan la prueba del equilibrio.
+- En el mejor vacío construido salen exactamente **tres familias completas, con neutrino derecho incluido**:
+  3 × (Q, u^c, d^c, L, e^c, ν^c). Además, la lista recuerda a la gran unificación SO(10), donde cada familia tiene 16 piezas.
+- Pero solo una carga las distingue, parecida a «número bariónico menos leptónico» (B − L), y con ella u^c y d^c pesan igual. No
+  hay hipercarga, así que no hay electromagnetismo como el nuestro. La pieza que haría falta (un «T3 derecho») se pierde siempre por
+  el camino.
+- Quedan 8 maneras sin probar, que requieren repartir los valores del vacío entre varias componentes a la vez. Es lo siguiente.
+
+## 15 de diciembre (segunda sesión): sale un vacío con tres familias, pero sobra simetría
+
+**Lo básico.** En el Modelo Estándar la materia se repite en tres copias casi idénticas, las «familias» (electrón, muón, tau, con sus
+quarks). Ya vimos que en nuestro modelo el número de familias se lee en la lista de partículas antes de elegir el vacío, como quien
+cuenta cuántas veces aparece un mismo patrón. En la clase V el patrón sale 2 veces. Para el 3 hay que mirar las clases VI y VII, y
+colocar la fuerza débil de una forma más sutil: como una «diagonal» que mezcla dos piezas del grupo grande.
+
+**Una puerta cerrada, con prueba** (*comprobado por código, exacto*). Una idea era contar 3 = 1 + 2 (una familia de un sector y dos
+de otro), con los tres colores de los quarks dentro del bloque SU(7). Es imposible. El vacío tiene que cumplir una ecuación de
+equilibrio: una suma de cargas con pesos positivos debe dar −L, donde L es la suma de todas las cargas (el «término FI»). Hay un
+vector y que da un número ≥ 0 con cada carga permitida y da exactamente 1 con L. Si el equilibrio existiera, algo ≥ 0 valdría −1.
+Esa contradicción es un «certificado de Farkas», y cierra la puerta para siempre.
+
+**Una puerta abierta a medias** (*comprobado por código, exacto*). Con el color en otro bloque, SU(6), y la fuerza débil escondida en
+SU(7) partiendo 7 = 2 × 3 + 1, sí hay un vacío equilibrado. Sus partículas quirales son exactamente **tres familias del Modelo
+Estándar**: tres copias de (Q, u^c, d^c, L, e^c). El ángulo de mezcla débil sale sin²θ_W = 9/20 = 0,45 a la escala de la cuerda.
+En la unificación habitual es 3/8 = 0,375, y medido a baja energía vale unos 0,23.
+
+**Por qué no es todavía nuestro mundo.**
+- Queda demasiada simetría: un grupo con 97 bosones de fuerza, frente a los 12 del Modelo Estándar (8 gluones + W⁺, W⁻, Z + fotón).
+  Algunos de esos bosones de más tocarían a los quarks.
+- El vacío no es estable del todo: hay dos términos de tres campos permitidos por todas las reglas, que empujarían los campos fuera
+  del equilibrio.
+- En 807 vacíos de prueba, los que permiten definir la hipercarga siempre tienen esos términos peligrosos, y los que no los tienen
+  no permiten la hipercarga (*comprobado en la muestra; para el caso general es una conjetura*).
+
+**Dos muros que se repiten** (*comprobado por código*, R053). Para llegar al Modelo Estándar hay que «romper» el grupo grande hasta
+SU(3) × SU(2) × U(1), dando valores (vevs) a algunos campos. En todos los vacíos nuevos el camino se para en uno de dos muros:
+- o sobrevive un grupo SU(5) entero, porque no hay ningún campo ligero adecuado para romperlo;
+- o hace falta dar valor a un campo parecido a un neutrino derecho, ν^c, pero la ecuación de equilibrio de cargas lo prohíbe. Es como
+  una balanza con un platillo solo: para equilibrar a ν^c haría falta su «antipartícula» ligera, ν^c-barra, que aquí no aparece.
+Lo siguiente es buscar ese compañero que falta.
+
+**Qué viene.** Por primera vez el número 3 sale en un vacío concreto. Ahora se estudia la clase VI, donde hay 48 maneras de colocar
+tres familias con el color en SU(7) que superan la prueba del equilibrio.
+
+## 15 de diciembre (primera sesión): una regla de Astra abre la clase VI, y vuelven a salir dos familias
+
+**Lo básico: reglas de selección.** Un término del superpotencial, por ejemplo ψ · φ₁ · φ₂, solo puede aparecer si respeta todas las
+simetrías. Hasta ahora usábamos tres pruebas:
+- las cargas suman cero;
+- los «giros» suman un múltiplo de 6 (por ejemplo 1 + 3 + 2 = 6);
+- en los términos de tres campos, una cantidad llamada momento H suma (1, 1, 1).
+
+Astra encontró una cuarta prueba, más fina: el momento tiene que conservarse por separado en cada uno de los tres «bloques» del sector
+interno (D₄, A₂ y D₄, tres piezas de la red de cargas). Si un término no pasa la prueba, su coeficiente es cero con seguridad. Si la
+pasa, puede ser distinto de cero.
+
+**Lo que ha pasado** (*comprobado por código*, R042).
+- En la clase VI todos los vacíos tenían algún término peligroso. Con la regla de Astra, cinco se quedan sin ninguno, a cualquier
+  orden.
+- En cuatro de ellos, las partículas quirales son exactamente **dos familias del Modelo Estándar** cuando la hipercarga se toma como
+  en la unificación de Georgi y Glashow, dentro de un SU(6).
+- Al vacío de Pati–Salam no le ayuda: su término cúbico dudoso pasa también la regla nueva.
+
+**El mismo muro, otra vez** (*comprobado por código*, R044). En la clase VI las dos familias viven en un SU(6). Para llegar al Modelo
+Estándar hay que bajar de SU(6) a SU(5) y de SU(5) a SU(3) × SU(2) × U(1). El primer paso sale. El segundo choca con el mismo muro que
+en la clase V: ninguna partícula ligera puede tomar valor sin estropear la hipercarga. Que el muro se repita en otra clase sugiere que no
+es casualidad, sino algo de estos modelos rígidos a nivel 1.
+
+**¿Y tres familias?** Un subagente ha hecho un barrido grande: unos 1.200 intentos por clase. En la clase V, cada vacío estable que
+admite una hipercarga da dos familias, nunca una ni tres. En la clase VII el único vacío estable da una sola familia. Tres no ha salido
+nunca (*comprobado por código* en lo muestreado; que nunca salga es solo una *conjetura*). Curioso: 2 + 1 = 3, pero son modelos
+distintos y no se pueden sumar sin más.
+
+**El dos no es casualidad** (*comprobado por código*, R045). El número de familias se puede leer en la «lista de partículas
+original», antes de romper nada. Es como contar las piezas de un puzle antes de montarlo: montarlo de una forma u otra no cambia cuántas
+piezas hay. En la clase V la cuenta da siempre dos. Hay tres tipos de piezas de 21 (las que llevan una familia) y una pieza de 35 que
+anula una, así que quedan 3 − 1 = 2.
+
+¿Y tres? Solo es posible en las clases VI y VII, si la fuerza débil SU(2) es una mezcla «diagonal» de dos SU(2) distintas: por ejemplo,
+una familia sale de un sector y dos de otro, y 1 + 2 = 3. Que exista un vacío estable con esa mezcla es *una idea por comprobar*, y es
+lo que estamos intentando ahora.
+
+Es la cuarta forma distinta en que estos modelos rígidos dan dos familias: SU(5), Pati–Salam y ahora SU(6) en otra clase. El número dos
+se repite con insistencia. Entender por qué es una de las preguntas abiertas.
+
+## 14 de diciembre (décima sesión): un vacío con exactamente dos familias del Modelo Estándar
 
 **Lo básico: qué es Pati–Salam.** En 1974 Pati y Salam propusieron que el leptón es el «cuarto color» del quark: los tres colores
 (rojo, verde, azul) más el leptón forman un grupo de 4, SU(4). Junto a la fuerza débil de siempre, SU(2)_L (que actúa sobre

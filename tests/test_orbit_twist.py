@@ -172,3 +172,90 @@ def test_spin_lifts_and_levels():
             assert (order*(vacuum + k*k*v.dot(v)/2)).is_integer
         assert all((k*(twists[1]-twists[0]).dot(s)-sp.Rational(k, 2)).is_integer
                    for s in weights)
+
+
+def minimal_shell(seed):
+    """Simple reflections preserve the class. R056 fixes the full count."""
+    points = {tuple(seed): seed}
+    todo = [seed]
+    while todo:
+        v = todo.pop()
+        for i, t in enumerate(v*G):
+            u = v-t*sp.eye(6)[i, :]
+            if tuple(u) not in points:
+                points[tuple(u)] = u
+                todo.append(u)
+    assert len(points) == 27
+    assert all((u*G*u.T)[0] == sp.Rational(4, 3) for u in points.values())
+    assert all(t.is_integer for u in points.values() for t in u-seed)
+    return list(points.values())
+
+
+def test_first_dressing():
+    # For each left weight the signed permutation acts on a right 27.
+    # Work with actual lattice phases, including the glue generator.
+    for orientation in (1, -1):
+        basis = sp.eye(12)
+        basis[0, :] = W.row_join(orientation*W)
+        inv = basis.inv()
+        gram = basis*sp.diag(G, -G)*basis.T
+        action = basis*sp.diag(sp.eye(6), TWIST)*inv
+        cocycle = sp.Matrix(12, 12, lambda i, j, m=gram: m[i, j] if i > j else
+                            m[i, i]/2 if i == j else 0)
+        lower = lift_sign(action, cocycle)
+        for sector in (1, -1):
+            left = sp.Matrix.vstack(*minimal_shell(sector*W))
+            right = sp.Matrix.vstack(*minimal_shell(orientation*sector*W))
+            index = {tuple(right[i, :]): i for i in range(27)}
+            image = [index[tuple((right*TWIST)[i, :])] for i in range(27)]
+            unseen = set(range(27))
+            lengths = []
+            while unseen:
+                start = min(unseen)
+                j = start
+                signs = sp.zeros(27, 1)
+                length = 0
+                while j in unseen:
+                    unseen.remove(j)
+                    rows = left.row_join(sp.ones(27, 1)*right[j, :])*inv
+                    assert all(t.is_integer for t in rows)
+                    signs += (rows*lower).multiply_elementwise(rows)*sp.ones(12, 1)
+                    j = image[j]
+                    length += 1
+                assert j == start and signs % 2 == sp.zeros(27, 1)
+                lengths.append(length)
+            assert sorted(lengths) == [3, 6, 6, 6, 6]
+            assert [sum(n for n in lengths if k % n == 0) for k in range(6)] == [27, 0, 0, 3, 0, 0]
+            assert [sum(j*n % 6 == 0 for n in lengths) for j in range(6)] == [5, 4, 5, 4, 5, 4]
+    # Two equal transverse parents, each with twelve units of central charge.
+    assert sp.S.Half + sp.Rational(4, 3)/2 - sp.Rational(12, 24) == sp.Rational(2, 3)
+
+
+def test_helicity_insertions():
+    # z tracks twice helicity, t the sixth-root phase. Reduce modulo t^6-1.
+    z, t = sp.symbols('z t')
+    vectors = [sign*sp.eye(4).row(i) for i in range(4) for sign in (-1, 1)]
+    # R054 uses d+H (odd minus count). Also test the opposite chirality.
+    u = z+1/z
+    for half, chirality in product((-3, 3), (-1, 1)):
+        spinors = [sp.Matrix([s])/2 for s in product((-1, 1), repeat=4) if sp.prod(s) == chirality]
+        angles = sp.Matrix([0, half, 1, 2])
+        for mult, expected in [([1, 0, 0, 0, 0, 0], (u-2)*(u+1)),
+                               ([5, 4, 5, 4, 5, 4], (u-2)*(5*u-8))]:
+            signed = 0
+            projected = []
+            for sign, states in [(1, vectors), (-1, spinors)]:
+                unsigned = 0
+                for s in states:
+                    phase = s.dot(angles)
+                    assert phase.is_integer
+                    unsigned += z**(2*s[0])*sum(n*t**((j+phase) % 6)
+                                                 for j, n in enumerate(mult))
+                projected.append(sp.expand(unsigned).coeff(t, 0))
+                signed += sign*unsigned
+            if sum(mult) == 1:
+                assert projected == [z**2+z**-2, u]
+            else:
+                assert projected == [5*z**2+5*z**-2+26, 18*z+18/z]
+            assert sp.expand(signed).coeff(t, 0).expand() == expected.expand()
+            assert sp.expand(signed.subs(t, 1)-sum(mult)*(u-2)**2) == 0

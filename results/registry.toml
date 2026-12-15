@@ -506,3 +506,15 @@ depends_on = ["R058", "R057"]
 claim_issue = 165
 assumptions = ["Two R058 bosonic pairings without additional shift, free twisted bosons and bosonized vector or spinor fermion weights", "Relative level condition only, with an already balanced parent, no full orbifold projection assumed"]
 evidence = ["tests/test_orbit_twist.py::test_paired_lift", "tests/test_orbit_twist.py::test_spin_lifts_and_levels", "notes/twist-powers.md"]
+
+[[result]]
+id = "R061"
+title = "Four sign-compensating combinations per minimal E6 shell and left momentum, with matched positive shifted levels in a symmetric transverse parent"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R054", "R056", "R058", "R060"]
+claim_issue = 169
+assumptions = ["Untwisted right-only projection with fixed marked vector weight, either R058 pairing, no extra shifts", "Eight transverse real bosons and eight real fermions per side assumed for the level example, no twisted-sector bound"]
+evidence = ["tests/test_orbit_twist.py::test_first_dressing", "tests/test_orbit_twist.py::test_helicity_insertions", "notes/first-dressing.md"]

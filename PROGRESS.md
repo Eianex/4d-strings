@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 15 de diciembre de 2026 · Cuatro maneras de recuperar la onda de peso un medio
+
+**R061, comprobado por código.** En cada capa mínima de 27 momentos de E₆, el giro forma cuatro ciclos de seis y uno de tres. Los signos acumulados son positivos en todos. Cada ciclo largo permite una combinación que cambia de signo y compensa el del fermión marcado. Tras la proyección quedan 36 estados vectoriales y 36 espinoriales por capa y momento izquierdo, distinguibles por helicidad.
+
+**Ejemplo condicionado.** Con ocho bosones y ocho fermiones reales transversales por lado, el primer emparejamiento de este tipo alcanza peso siete sextos en ambos lados. Tras restar un medio queda un nivel positivo de dos tercios. El resultado se limita al sector sin giro espacial. Queda comparar con los sectores torcidos mediante transformaciones modulares. [Cálculo y límites](notes/first-dressing.md).
+
 ## 15 de diciembre de 2026 · Los cinco sectores pasan el balance relativo
 
 **R060, comprobado por código y argumento de campos libres.** En ambos emparejamientos de R058 las cinco potencias no triviales actúan con signo positivo sobre sus respectivas redes fijas. Los dos levantamientos del giro a espinores pasan la condición relativa de niveles. Una reflexión intercambia las dos elecciones y cambia la helicidad externa.

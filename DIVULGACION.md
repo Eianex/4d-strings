@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (15 de diciembre, novena sesión): la onda que cambia de signo
+## Lo último (15 de diciembre, décima sesión): la onda encuentra cuatro compañeras
+
+La onda de peso un medio que obtuvimos al sumar un sexto y un tercio cambia de signo con cada giro. Buscábamos otra vibración que hiciera lo mismo. Así, al multiplicarlas, los dos signos negativos se compensarían.
+
+Seguimos el recorrido de 27 vibraciones. El giro las reparte en cuatro ruedas de seis posiciones y una de tres. En una rueda de seis podemos alternar más y menos hasta volver al comienzo. Al avanzar una posición, la combinación entera cambia de signo. En la de tres, el último signo y el primero quedarían iguales. Por eso funcionan exactamente cuatro ruedas.
+
+**Comprobado por código.** La compensación tiene un coste. Cada compañera aporta dos tercios de peso. Sumamos el medio de la onda original y obtenemos tres sextos más cuatro sextos, en total siete sextos. En el ejemplo estudiado, las ondas que viajan en ambos sentidos alcanzan ese mismo valor. El nivel sin masa está en un medio, así que la pareja queda por encima.
+
+Todavía falta examinar las ondas que necesitan un giro para cerrarse. Podrían tener un coste distinto.
+
+## 15 de diciembre (novena sesión): la onda que cambia de signo
 
 Un sexto más un tercio son tres sextos, es decir, un medio. En nuestro modelo, las dos vibraciones juntas pasaban una primera prueba que cada una por separado fallaba. Ahora hemos seguido la onda combinada al aplicar el giro que une los tres planos.
 

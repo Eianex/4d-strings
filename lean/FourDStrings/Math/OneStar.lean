@@ -18,10 +18,10 @@ volume form of an oriented Euclidean space (`Orientation.abs_volumeForm_apply_le
 `det_one_add_two_smul_odd` is the ℓ = 2 Liouville step that closes the rank lemma `w056803` of the
 Alpöge release (part 4, §1).
 
-Status: `formal` for every theorem below (no `sorry`). Not formalised here (STATUS: open, #191):
-the entropy (Gibbs) bound `log perm |A| ≤ max_w [Σ w log|A| − Σ w log w]`, which turns the last line
-into the right-hand side of Alpöge's `star`; it is checked numerically in
-`tests/test_math_lattice_degree.py`.
+Status: `formal` for every theorem below (no `sorry`). The entropy (Gibbs) bound
+`log perm |A| ≤ max_w [Σ w log|A| − Σ w log w]`, which turns the last line into the right-hand side
+of Alpöge's `star`, is proved in `FourDStrings.Math.Entropy` (part 5); the rank lemma `w056803`
+itself is in `FourDStrings.Math.HalfIdentityRank`.
 -/
 
 namespace FourDStrings.Math.OneStar

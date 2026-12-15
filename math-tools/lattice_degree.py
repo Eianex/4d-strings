@@ -455,6 +455,65 @@ def twisted_sector_table() -> list[dict]:
     return rows
 
 
+# ------------------------------------------------- the square theorem (part 5)
+
+
+def commutator_form_data(g: sp.Matrix, theta: sp.Matrix, k: int) -> dict | None:
+    """Part 5 §3: the alternating form behind the square slack.
+
+    On N_k (coinvariant lattice of θ^k, row coordinates, Gram gk, a = 1 - θ^k) put
+    B(x, y) = <x, (1 - θ^k)^{-1} y> = x · gk · a^{-T} · y^T. If (1 - θ^k) N_k* ⊆ N_k, B is well
+    defined on M = N_k / (1 - θ^k) N_k* with values in Q/Z, B + B^T = gk exactly (so
+    B(x, x) = <x, x>/2) and |det B| = 1/|M| (so B is nondegenerate).
+    Returns None if θ^k is not trivial on N_k*/N_k."""
+    b, gk = coinvariant(g, theta, k)
+    r = gk.shape[0]
+    t = (b * theta ** k) * g * b.T * gk.inv()
+    a = sp.eye(r) - t
+    phi = gk.inv() * a                          # rows: generators of (1 - θ^k) N_k*
+    if not all(x.is_integer for x in phi):
+        return None
+    bm = gk * a.inv().T
+    order = abs(int(phi.det()))
+    inv = [d for d in invariant_factors(phi) if d != 1]
+    return {
+        "k": k, "rank": r, "m_order": order,
+        "invariants": inv,
+        "sym_part_is_gram": (bm + bm.T - gk) == sp.zeros(r, r),
+        "even": all(gk[i, i] % 2 == 0 for i in range(r)),
+        "alternating": all(sp.Rational(bm[i, i]).q == 1 for i in range(r))
+        and all(sp.Rational(bm[i, j] + bm[j, i]).q == 1 for i in range(r) for j in range(r)),
+        "well_defined": all(x.is_integer for x in phi * bm)
+        and all(x.is_integer for x in bm * phi.T),
+        "nondegenerate": abs(bm.det()) * order == 1,
+        "paired": all(inv.count(d) % 2 == 0 for d in set(inv)),
+        "square": math.isqrt(order) ** 2 == order,
+    }
+
+
+def coxeter_family() -> dict:
+    """(Gram, Coxeter element) of the irreducible even root lattices A1..A8, D4..D8, E6, E7, E8."""
+    out = {f"A{n}": ("A", n) for n in range(1, 9)}
+    out.update({f"D{n}": ("D", n) for n in range(4, 9)})
+    out.update({f"E{n}": ("E", n) for n in (6, 7, 8)})
+    return {name: (cartan_gram(*kn), coxeter(cartan_gram(*kn))) for name, kn in out.items()}
+
+
+def square_theorem_table() -> list[dict]:
+    """Every sector k = 1..order-1 of the standard Z_N twists and of the Coxeter elements of the
+    even root lattices where θ^k acts trivially on the discriminant group."""
+    rows = []
+    families = {**standard_twists(), **{f"Coxeter {n}": v for n, v in coxeter_family().items()}}
+    for name, (g, th) in families.items():
+        order = twist_order(th)
+        for k in range(1, order):
+            d = commutator_form_data(g, th, k)
+            if d is not None:
+                d["twist"], d["order"] = name, order
+                rows.append(d)
+    return rows
+
+
 # ------------------------------------------------- Harder-Narasimhan polygon (part 4)
 
 
@@ -533,6 +592,79 @@ def hn_polygon(g: sp.Matrix, components: list[sp.Matrix]) -> dict:
     unc = [r for r in range(1, n) if -math.log(even_min_det(r)) / 2 > env(r) + 1e-12]
     return {"hull": hull, "points": sorted(pts), "dets": dict(sorted(dets.items())),
             "uncertified": unc, "envelope": env}
+
+
+# ------------------------------------------------- small-determinant certificate (part 5 §4)
+
+# Every even lattice F with small det d and rank r is forced, by gluing its discriminant form to
+# A1, E7, A2 or E6 into an even unimodular lattice of rank 8, 16 or 24 (E8; E8^2, D16+; Niemeier),
+# to contain one of these root systems (part 5 §4.2). Each entry: list of alternatives, each a
+# list of irreducible root systems that F's roots must contain. Literature: even unimodular
+# lattices (Serre, A Course in Arithmetic, ch. V; Conway-Sloane SPLAG ch. 16-18), gluing of
+# discriminant forms (V. V. Nikulin, Math. USSR Izv. 14 (1980) 103).
+_NIEMEIER_E_HOSTS = {          # Niemeier root systems with an E-component, and what is left
+    "E7": [["E8", "E8"], ["D16"], ["A17"], ["D10", "E7"]],           # complement of E7
+    "E6": [["E8", "E8"], ["D16"], ["D10", "E7"], ["A17"], ["E6", "E6", "E6"], ["A11", "D7"]],
+}
+_FORCED = {
+    (1, 8): [["E8"]], (1, 16): [["E8", "E8"], ["D16"]],
+    (2, 7): [["E7"]], (2, 9): [["E8", "A1"]], (2, 15): [["E8", "E7"], ["D14"]],
+    (2, 17): _NIEMEIER_E_HOSTS["E7"],
+    (3, 2): [["A2"]], (3, 6): [["E6"]], (3, 10): [["E8", "A2"]], (3, 14): [["E8", "E6"], ["D13"]],
+    (3, 18): _NIEMEIER_E_HOSTS["E6"],
+}
+
+
+def _allowed_signatures(d: int) -> set[int] | None:
+    """Signature mod 8 of an even lattice with det d (Milgram), for d = 1, 2, 3; None = unknown."""
+    return {1: {0}, 2: {1, 7}, 3: {2, 6}}.get(d)
+
+
+def _fits(sub: str, host: str) -> bool:
+    """Necessary condition for the irreducible root system `sub` to embed in `host`."""
+    ks, ns = sub[0], int(sub[1:])
+    kh, nh = host[0], int(host[1:])
+    if ns > nh:
+        return False
+    if ks == "E":
+        return kh == "E"                       # E_n is not a subsystem of A_m or D_m
+    if ks == "D" and kh == "A":
+        return ns <= 3                         # D3 = A3; D_n (n >= 4) is not in A_m
+    return True
+
+
+def can_embed(subs: list[str], hosts: list[str]) -> bool:
+    """Conservative test: can the root systems `subs` sit in the components `hosts`, each in one
+    component, with total rank per component at most its rank? False = certainly impossible."""
+    if not subs:
+        return True
+    first, rest = subs[0], subs[1:]
+    for i, h in enumerate(hosts):
+        if _fits(first, h):
+            room = int(h[1:]) - int(first[1:])  # leftover rank, typed "E" (fits anything): safe
+            new = hosts[:i] + hosts[i + 1:] + ([f"E{room}"] if room > 0 else [])
+            if can_embed(rest, new):
+                return True
+    return False
+
+
+def small_det_certificate(dynkin: list[str], r: int, threshold: float) -> list[int]:
+    """Determinants d < threshold of a rank-r even sublattice of a lattice with root system
+    `dynkin` that the hand argument of part 5 §4 does NOT exclude ([] = rank r settled)."""
+    left = []
+    for d in range(1, math.ceil(threshold)):
+        if r % 2 == 1 and d % 2 == 1:
+            continue                           # odd rank => even det
+        sig = _allowed_signatures(d)
+        if sig is None:
+            left.append(d)
+            continue
+        if r % 8 not in sig:
+            continue
+        forced = _FORCED.get((d, r))
+        if forced is None or any(can_embed(f, list(dynkin)) for f in forced):
+            left.append(d)
+    return left
 
 
 # ------------------------------------------------- the lattices of the strings line
@@ -666,6 +798,13 @@ def main() -> None:
                   f" disc {d['disc']:>3} {d['disc_group']} ratio {d['ratio']}"
                   f" trivial-on-disc {d['trivial_on_disc']} square {d['square']}"
                   f" smith {d.get('smith')} star slack {d.get('star_slack')}")
+        return
+    if "--square" in sys.argv:                         # part 5 §3
+        for d in square_theorem_table():
+            print(f"{d['twist']:<24} k={d['k']:>2} rank {d['rank']} |M| {d['m_order']:>4}"
+                  f" M = {d['invariants'] or [1]} even {d['even']} alternating {d['alternating']}"
+                  f" B+B^T=G {d['sym_part_is_gram']} nondeg {d['nondegenerate']}"
+                  f" square {d['square']}")
         return
     if "--hn" in sys.argv:                             # part 4 §4
         from test_rigid_wilson_lines import _E6_U, _E6_W, _E8_PLANES

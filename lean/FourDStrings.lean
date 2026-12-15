@@ -40,3 +40,5 @@ import FourDStrings.NiemeierCuspPeriods
 import FourDStrings.CycleColour
 import FourDStrings.A8Flat
 import FourDStrings.Math.OneStar
+import FourDStrings.Math.Entropy
+import FourDStrings.Math.HalfIdentityRank

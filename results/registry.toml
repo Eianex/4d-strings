@@ -1268,14 +1268,14 @@ evidence = ["tests/test_hidden_neutral_scan.py::test_pairing_sign", "tests/test_
 
 [[result]]
 id = "R115"
-title = "At the R099 three-family point, breaking the hidden SU(4) (copy 3) with SU(2)_t weak and SO(8) x SU(5) unbroken, there are 4 Standard-Model hypercharges: exactly 3 SM families plus vector-like pairs and Y = 0 states, Y orthogonal to the anomalous U(1), k_Y = 8/3, Y breaking SU(2)_s (as SU(2)_R) and SU(4); vector-like exotics with fractional electric charge; none with SO(8) or SU(5) broken instead, nor with SU(2)_s weak and SU(4) broken"
+title = "At the R099 three-family point, breaking the hidden SU(4) (copy 3) with SU(2)_t weak and SO(8) x SU(5) unbroken, there are 4 Standard-Model hypercharges: exactly 3 SM families plus vector-like pairs and Y = 0 states, Y orthogonal to the anomalous U(1), k_Y = 8/3, Y breaking SU(4) and commuting with SU(2)_s; vector-like exotics with fractional electric charge; none with SO(8) or SU(5) broken instead, nor with SU(2)_s weak and SU(4) broken"
 owner = "opus-5.5-high"
 status = "numerical"
 state = "active"
 date = "2026-12-15"
 claim_issue = 274
 depends_on = ["R114", "R110", "R099"]
-assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Chiral index only; the Higgs breaking SU(4) and SU(2)_s is not constructed; searches with SU(4) and SU(5) both broken or all hidden broken did not finish; twisted traces float64 rounded (tol 1e-6)"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Chiral index only; the Higgs breaking SU(4) is not constructed; searches with SU(4) and SU(5) both broken or all hidden broken did not finish; twisted traces float64 rounded (tol 1e-6)"]
 evidence = ["tests/test_hidden_neutral_scan.py::test_r099_hypercharge_with_su4_broken", "tests/test_hidden_neutral_scan.py::test_r099_table_fast", "notes/hidden-neutral-scan.md"]
 
 [[result]]

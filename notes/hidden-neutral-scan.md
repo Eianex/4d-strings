@@ -112,9 +112,8 @@ filas de la tabla son búsquedas completas.
 * cada una da **exactamente 3 familias del Modelo Estándar** más pares
   vectoriales y estados con Y = 0;
 * Y es ortogonal al U(1) anómalo, así que no tiene anomalías;
-* Y tiene componentes en el Cartan de SU(4) y de SU(2)_s: **rompe SU(4) y
-  SU(2)_s**. SU(2)_s hace el papel del SU(2)_R de los modelos
-  izquierda-derecha;
+* Y tiene componentes en el Cartan de SU(4): **rompe SU(4)**. En cambio conmuta con
+  SU(2)_s, que queda como un SU(2) extra intacto (como en R116);
 * Y no tiene componente en la copia 0;
 * normalización k_Y = 2 y·y = **8/3**. En una gran unificación SU(5) sería 5/3.
   8/3 no es la de SU(5); es una pregunta abierta, no un defecto;
@@ -138,7 +137,7 @@ dobletes con Y = 0 (cargas ±1/2). Siguiendo la dirección del propietario, son
 preguntas abiertas: pueden ganar masa a la vez sin romper el Modelo Estándar,
 pero no se ha comprobado que haya acoplamientos que lo hagan.
 
-**Qué falta para que sea un modelo.** Romper SU(4) y SU(2)_s necesita un Higgs con
+**Qué falta para que sea un modelo.** Romper SU(4) necesita un Higgs con
 las cargas adecuadas y una dirección plana. No se ha estudiado. Tampoco el
 espectro vectorial, solo el índice quiral.
 

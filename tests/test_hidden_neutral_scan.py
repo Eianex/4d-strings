@@ -99,10 +99,10 @@ def _search(pt, weak, hidden, **kw):
 
 
 def test_r099_hypercharge_with_su4_broken():
-    """R115: R099 point, SU(3) x SU(2)_t x SO(8) x SU(5) kept, SU(4) and SU(2)_s broken by Y:
-    four hypercharges, each with exactly 3 SM families plus vector-like pairs, orthogonal to the
-    anomalous U(1), k_Y = 8/3; Y has components along SU(4) and SU(2)_s roots (it breaks
-    them), none in copy 0."""
+    """R115: R099 point, SU(3) x SU(2)_t x SO(8) x SU(5) kept, SU(4) broken by Y: four
+    hypercharges, each with exactly 3 SM families plus vector-like pairs, orthogonal to the
+    anomalous U(1), k_Y = 8/3; Y breaks SU(4) (component along its roots) but commutes with
+    SU(2)_s, and has no component in copy 0."""
     total, facs, ys, cls, forms, sols = _search(R099, T_WEAK, (0, 4))
     _, b1, g1, _ = model()
     an = anomalous_vector(total, b1, g1)
@@ -116,7 +116,7 @@ def test_r099_hypercharge_with_su4_broken():
         assert 2 * dot(y, y) == F(8, 3)
         assert not any(y[:6])
         assert any(charge(r, y) for r in facs[5].simple)            # SU(4) broken
-        assert any(charge(r, y) for r in facs[S_WEAK].simple)       # SU(2)_s broken
+        assert not any(charge(r, y) for r in facs[S_WEAK].simple)   # SU(2)_s unbroken
         assert not any(charge(r, y) for f in (0, 4) for r in facs[f].simple)
 
 

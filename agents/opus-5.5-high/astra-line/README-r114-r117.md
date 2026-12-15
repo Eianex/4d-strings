@@ -22,10 +22,10 @@ Note: `notes/hidden-neutral-scan.md`. Tests: `tests/test_hidden_neutral_scan.py`
     elements). It replaces the Weyl-denominator decomposition, which explodes for hidden E6.
 - R115: the R099 point with SU(4) broken, SU(2)_t weak, SO(8) x SU(5) kept. It has 4
   hypercharges, each with exactly 3 SM families + vector-like pairs + Y = 0, with
-  k_Y = 8/3. Y breaks SU(2)_s (it plays SU(2)_R) and SU(4). There are fractionally charged
-  vector-like exotics.
-  - Complete searches with no solution: every kept set with SU(2)_s weak, (0,5) t and
-    (4,5) t.
+  k_Y = 8/3. Y breaks SU(4) and commutes with SU(2)_s, which stays an extra unbroken SU(2).
+  There are fractionally charged vector-like exotics.
+  - Complete searches with no solution: the kept sets (0,4,5), (0,4), (0,5), (4,5) with
+    SU(2)_s weak, and (0,4,5), (0,5), (4,5) with SU(2)_t weak.
   - Not finished: (), (0,), (4,), (5,) with s weak. The fail-first nodes cost about 0.1 s
     each there.
 - R116: the whole scan.
@@ -52,7 +52,7 @@ Open:
    singlets, flat directions). Check the hidden-sector dynamics. The extra unbroken SU(2)
    (SU(2)_t at P2) acts on some SM states: a horizontal symmetry?
 2. Gauge-coupling and threshold story for the k_Y = 5/3 points; Yukawa selection rules.
-3. R115: the Higgs that breaks SU(4) and SU(2)_s; the unfinished kept sets.
+3. R115: the Higgs that breaks SU(4); the unfinished kept sets.
 4. A structural proof of R117. Try a Z3 charge mixing copy-0 SO(8) data with the GS
    identity, or modular invariance across sectors.
 5. E8^3 is still not started.

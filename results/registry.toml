@@ -470,3 +470,15 @@ depends_on = ["R051", "R054"]
 claim_issue = 159
 assumptions = ["R054 aligned external spin orbit, free lattice metric and no further physical projection", "Root and coset counts only, no spacetime gauge interpretation"]
 evidence = ["tests/test_orbit_lattice.py::test_orbit_lattice", "tests/test_orbit_lattice.py::test_cyclic_cartan", "notes/orbit-lattice.md"]
+
+[[result]]
+id = "R057"
+title = "Three cyclic E6 root sums yield complex Heisenberg currents with a sector-preserving rotation and three nine-state blocks on each minimal shell"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R051", "R056"]
+claim_issue = 161
+assumptions = ["Enlarged integral R056 lattice with product cocycle and ordinary lattice modules", "Exact pole and minimal-shell checks, zero-mode derivation argument at higher grades, no left-right or spacetime projection"]
+evidence = ["tests/test_cyclic_fields.py::test_cyclic_poles", "tests/test_cyclic_fields.py::test_glued_zero_modes", "notes/cyclic-fields.md"]

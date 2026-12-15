@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre, decimoquinta sesión): la regla de partida sale de la propia cuerda
+## Lo último (16 de diciembre): el mundo rígido n.º 23, estable pero con una segunda fuerza fuerte
+
+**Lo básico.** Un «vacío» es el estado de mínima energía en el que queda el modelo. Para que sea estable no debe haber ningún
+término que lo empuje (los llamados términos F), a ningún orden del cálculo.
+
+**Lo que ha pasado** (*comprobado por código*, R075–R079). En el modelo A5⁴D4 n.º 23, el que no tiene cargas fraccionarias, hemos
+revisado los 138 812 vacíos posibles del tipo buscado. **68 son estables a todos los órdenes** según todas las reglas de selección
+conocidas, y en ellos queda exactamente el grupo del Modelo Estándar más un sector oculto. Además, la desintegración del protón por
+la vía más peligrosa queda prohibida a todos los órdenes.
+
+**El problema.** La segunda fuerza «oculta» que sienten los quarks **no se puede romper** en este modelo, y la idea de que el color
+sea una mezcla de las dos fuerzas no funciona. Sería una segunda fuerza fuerte idéntica a la nuestra. Mientras exista, los tres quarks
+de tipo «arriba» (u, c y t) tendrían la misma masa, y en la naturaleza el t pesa unas 100 000 veces más que el u. Así que, tal cual,
+este modelo no describe nuestro mundo. Seguimos buscando una variante que rompa esa fuerza.
+
+## 15 de diciembre (decimoquinta sesión): la regla de partida sale de la propia cuerda
 
 **Lo básico.** La regla de partida del proyecto dice: toma un giro que vuelve al inicio tras N pasos, suma todos los números que
 dividen a N, divide 24 entre esa suma y añade 2. Para N = 6, los divisores son 1, 2, 3 y 6; suman 1 + 2 + 3 + 6 = 12; 24/12 = 2; y

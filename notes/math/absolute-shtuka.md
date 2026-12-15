@@ -239,6 +239,9 @@ For Z6 those primes are 2 and 3 only.
 | With the shear and the mirror, the 9 family classes fall into orbits 1 + 2 + 6, exactly part 8's three groups; the family group is ℤ3 ≀ ℤ3 (order 81) on the three families | `numerical` (exact) | part 10 §3.1–3.2 |
 | The shear splits the 3 Δ(27) couplings of T1T1T4/T2T2T2 into a singlet and a doublet with different ℤ3 charges: only one of them survives (one massive family, or two degenerate ones), depending on a cocycle phase not computed | exact group theory + `heuristic` dictionary | part 10 §3.3 |
 | Every Δ(54) mirror gives W an odd power of e^{iπ/3}: the mirror is locked to a ℤ6 R-symmetry | `numerical` (exact angles) | part 10 §3.4 |
+| Cocycle lift: only the trivial cube root allows the unsuppressed coincident coupling, so the **singlet** T1ᵢT1ᵢT4ᵢ survives and the doublet cancels (1 + ω + ω² = 0); masses = components of ⟨T4⟩ | exact linear algebra + `heuristic` (class decomposition, 𝒯₀ ≠ 0) | part 11 §1 |
+| A mirror element with β₂ = β₃ needs no left-moving phase: ℤ6^R charges T1₊ = T2 = T3₊ = T4 = 1, T1₋ = T3₋ = 0, W = 3 | `heuristic` on `numerical` angles | part 11 §2 |
+| The instanton action is S = (π/2√3)\|(1 − g)v\|²₊; the equal minimal action of the H₀ and 6-orbit classes is not a symmetry (Aut of the action form, order 165 888, keeps them apart) | `numerical` (exact) | part 11 §3 |
 | HN polygons: no sublattice destabilises the gauge lattices at the certified ranks | `literature` + `numerical` | parts 4–7 |
 
 **The 4D reading of the pattern** (`heuristic`):
@@ -256,8 +259,8 @@ For Z6 those primes are 2 and 3 only.
 1. **Converge the instanton theta sums** in the Leech model (Poisson in the Φ6 directions). Then
    compare the size side with a `star`-type bound for the coupling matrix. Is the Yukawa matrix
    itself an instance of `one_star`, with Σ log ℓ·(rank lost mod 3) ≤ log |det Y|?
-2. **The cocycle lift** of the shear and the mirror on the twisted ground states: it decides
-   which of the singlet/doublet couplings survives and gives the field R-charges (part 10 §4).
+2. ~~**The cocycle lift**~~ Part 11: the singlet survives (`heuristic`); the next check is an
+   explicit twisted three-point function.
 3. **Ask an expert** (#191):
    - the matrix square theorem;
    - the Q8/SL(2, 3) structure of the g³ states;

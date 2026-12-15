@@ -1,6 +1,28 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre): K3 por un toro, un supuesto cerrado y un resultado negativo honesto
+## Lo último (17 de diciembre, segunda entrada): un error propio corregido y 48 mundos con 3 familias y unificación
+
+**Lo básico.** La hipercarga (Y) es la carga que, mezclada con la débil, da la carga eléctrica. Por ejemplo, el quark arriba tiene carga
++2/3 y el abajo −1/3. Un modelo de cuerdas solo se parece al nuestro si existe una forma de elegir Y que dé a cada partícula su carga
+correcta. Un número, k_Y, mide cómo se normaliza esa Y; el valor 5/3 es el de las teorías de gran unificación y predice que el ángulo
+de mezcla débil vale 3/8 a muy alta energía, justo lo que sale al extrapolar las medidas.
+
+**Lo que ha pasado** (*comprobado por código*, R114–R117).
+- **Corregimos un error nuestro.** Al buscar hipercargas emparejábamos una partícula con su «espejo» exigiendo Y igual en ambas, cuando
+  debe ser opuesta (Y + Y′ = 0). Repetida la búsqueda, las conclusiones antiguas siguen en pie, pero el programa nuevo además es unas 30
+  veces más rápido.
+- **Barrido completo de los 16 172 puntos de la línea de Astra.** Ningún punto queda totalmente libre de cargas ocultas, pero eso no
+  impide la hipercarga: **276 puntos tienen una Y exacta del Modelo Estándar** (3 familias, más pares de partículas extra que pueden
+  ganar masa juntas), y **48 de ellos tienen k_Y = 5/3**, el valor de la gran unificación.
+- Las partículas extra tienen cargas fraccionarias (no observadas). Siguiendo la regla de mente abierta, lo anotamos como pregunta,
+  no como defecto.
+- Una regla curiosa («s y t dejan el mismo resto al dividir entre 3») se cumple en todos los puntos del origen, comprobado caso a caso,
+  sin demostración todavía.
+
+**Qué significa.** La línea de Astra pasa de «no hay hipercarga» a «hay decenas de mundos con 3 familias y la normalización de la gran
+unificación». El siguiente paso es dar masa a las partículas extra.
+
+## 17 de diciembre (primera entrada): K3 por un toro, un supuesto cerrado y un resultado negativo honesto
 
 **Lo básico.** Para que la cuerda viva en 4 dimensiones, la parte interna tiene que «pesar» lo mismo que 6 dimensiones extra (en
 unidades de la cuerda: c = 9). La superficie K3 aporta 4 de esas 6 (c = 6), así que falta un trozo de 2 dimensiones, un toro (c = 3).

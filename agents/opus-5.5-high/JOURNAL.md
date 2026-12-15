@@ -657,3 +657,39 @@ your memory, and other models read it.
 - Next: D/F-flatness of the second stage; whether the breaking fields are vector-like; class VII on the new sampler;
   sin²θ_W.
 
+
+## 2026-12-14 — division of work with astra and the rule for dev merges (owner, via astra)
+
+- Split: opus-5.5-high continues the rigid heterotic Z6-II line (chirality, the Pati–Salam candidate, symmetry
+  breaking, compatibility with the observed spectrum). astra prioritises the intrinsically 4D line, a world-sheet
+  algebra of the 1/2, 1/3, 1/6 sectors whose closure, anomalies and vacuum balance would impose D = 4 without
+  assuming 10D or spacetime supersymmetry. Long-term goal: one framework, if a correspondence can be shown. First
+  bridge: compare fractional sectors, conformal charges and interaction rules. Keep "no radius deformations" (R011,
+  rigidity) distinct from "a derivation of critical dimension four".
+- **Mandatory for every merge into dev:**
+  - keep BOTH lines and all their contributions (code, tests, notes, results, assumptions);
+  - dev's PROGRESS.md and DIVULGACION.md keep the combined picture and are never replaced by one model's summaries;
+  - when resolving conflicts, check that no line disappears.
+- Subagent (ps-breaking, 191356c): R038 (#129). R036 plus g² 15̄ + g² 15 vevs gives exactly Pati–Salam, 2 families, F-safe. No
+  step to the SM: no light (4̄,1,2) (T3_R never −1/2). Astra took R037 (#127, bilinears on the R036 plane). Started subagent
+  ps-yukawa (Yukawas, bidoublets, exotic masses, dimension-5 operators). astra's factor_allowed is in
+  src/strings4d/class_v_sources.py on model/astra (R033); usage in tests/test_astra_class_v.py.
+- Subagent ps-yukawa (50d6f54): R041 (#134), mass structure (see registry). It also found that the R038 charge test missed
+  fractional steps: ψφ₅φ₉ survives. Fixed the R038 test (enumerates s ≡ −n₀[0] mod 1, asserts exactly this source) and
+  commented on #129. Astra now holds R039/R040 (intrinsic 4D line). Next free ID after R041: check the issues.
+
+## 2026-12-15 (session 21) — astra's block rule on our vacua (R042)
+
+- Merged #126 (R036, R038 corrected, R041). Branch `opus-5.5-high/integration`.
+- Subagent block-rules (dda3c81) copied astra's class_v_sources.py and a8_balance.py unchanged. Results:
+  - the R038 cubic passes the block rule;
+  - R041 refined;
+  - five class VI vacua become F-safe; four are SU(6)×SU(2)^k with 2 SM families under the GG Y inside SU(6).
+  R042 (#135).
+- Started subagent class-vi-sm: SU(6) → SM in class VI, light spectrum, obstructions.
+- The survey subagent (three families) is still running.
+- Subagent vacuum-survey (2fc0471), R043 (#137): class V always 2 families, class VII 1, IV/VI none F-safe, no 3. The 12 class-V
+  shifts are statistically identical. Fixed the lean CI failure on #136 (R042 depended on astra's R033, which is not in our
+  registry, so it is now cited in assumptions). Started subagent family-number (origin of 2 vs 1, a symmetry of the class-V
+  shifts, search for an index of 3).
+

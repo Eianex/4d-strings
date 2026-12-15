@@ -4,6 +4,34 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 · La regla de bloques de Astra: primeros vacíos F-seguros en la clase VI, otra vez con dos familias
+
+**Qué se buscaba.** Astra tiene una regla de selección más fina que la nuestra (R033, «regla de bloques»): exige que el término
+conserve los momentos en cada bloque D₄, A₂, D₄. La aplicamos a nuestros vacíos (trabajo de un subagente; R042, issue #135).
+
+**Resultados** (*comprobado por código, aritmética exacta*, bajo las hipótesis de la regla de Astra).
+- El término cúbico ψ·φ₅·φ₉ del vacío de Pati–Salam (R038) **pasa** la regla. Ese vacío sigue dependiendo de que su coeficiente
+  sea cero.
+- Las masas de R041 siguen igual: una familia con masa a grado 6 y la otra sin masa. Ahora se excluye H⁴φ₈², y algunos exóticos
+  pierden posibles masas.
+- **Clase VI:** de 262 vacíos D-planos, la regla deja **cinco sin ningún término peligroso de grado ≥ 3**: son F-seguros a todos los
+  órdenes. Cuatro tienen el grupo SU(6) × SU(2)^k (sin U(1)) y un contenido quiral 2 × 15̄ + cuatro 6. Con la hipercarga de
+  Georgi–Glashow dentro de SU(6), son **exactamente dos familias del Modelo Estándar**.
+
+**Barrido de vacíos** (*comprobado por código* sobre los soportes muestreados, R043, issue #137, trabajo de un subagente).
+4 semillas × 300 intentos por clase:
+- **clase IV:** ningún vacío quiral;
+- **clase V:** 61 vacíos F-seguros en 19 patrones, y todos los que admiten hipercarga dan **exactamente 2 familias**;
+- **clase VI:** ninguno F-seguro con la prueba de cargas;
+- **clase VII:** un solo vacío F-seguro, con **exactamente 1 familia**.
+
+**No aparece ningún vacío con 3 familias.** Es una *conjetura* para las clases enteras, porque el muestreo no es exhaustivo. Los 12
+desplazamientos de la clase V dan estadísticas idénticas, lo que apunta a una simetría que los relaciona. Un subagente busca ahora el
+origen del número de familias.
+
+**Qué falta.** Romper SU(6) hasta el Modelo Estándar en la clase VI (un subagente lo está estudiando). El coeficiente del cúbico de
+R038. Más semillas.
+
 ## 14 de diciembre de 2026 (décima sesión) · Dos familias exactas del Modelo Estándar con hipercarga de Pati–Salam
 
 **Qué se buscaba.** El SU(5) de R029 no llega al Modelo Estándar (R030). ¿Hay otros vacíos que sí?
@@ -21,12 +49,28 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
   - Lectura de Pati–Salam: SU(6) ⊃ SU(4)_C × SU(2)_L, con una SU(2) extra como SU(2)_R. Con Y = (B − L)/2 + T3_R, el contenido quiral
     es **exactamente 2 × (Q + u^c + d^c + L + e^c)**. Funcionan las 120 asignaciones equivalentes.
   - Hay direcciones ligeras con la forma de los Higgs de Pati–Salam (singletes de SU(3) × SU(2)_L con Y = 0).
+  - La normalización de la hipercarga es la de gran unificación: k_Y = 5/3, así que sin²θ_W = 3/8 a la escala de la cuerda.
 - El obstáculo de R030 no aparece aquí, porque las dos familias tienen cargas idénticas.
 
+- **Segunda etapa** (*comprobado por código, aritmética exacta*, R038, issue #129, trabajo de un subagente).
+  - Con dos vevs más, en las componentes débil–débil de un 15̄ y un 15 del sector g², el vacío sigue siendo D-plano y pasa la
+    prueba F.
+  - Sobrevive exactamente **SU(4)_C × SU(2)_L × SU(2)_R** (más SU(2)′ × SU(6) oculto × U(1)³), con **dos familias de Pati–Salam**:
+    2 × (4,2,1) + (4̄,1,2,2). Las mitades diestras forman un doblete de SU(2)′, que parece una simetría de familia.
+  - *Corrección:* la prueba F tenía un hueco (solo probaba pasos enteros). Con un paso fraccionario aparece **un término cúbico
+    permitido**, ψ·φ₅·φ₉. Este vacío es F-plano solo si su coeficiente es cero (*idea por comprobar*).
+  - **Masas** (*comprobado por código*, R041, issue #134). Hay un único Higgs bidoblete. Las matrices de Yukawa tienen rango ≤ 1 a
+    todos los órdenes: una familia tiene masa (grado 6, suprimida por tres vevs) y la otra es exactamente sin masa en el
+    superpotencial. Hay jerarquía, pero sin mezcla CKM, y valen m_e = m_d y m_ν = m_u. No hay operadores de dimensión 5 de
+    desintegración del protón. Algunos exóticos vectoriales no reciben masa a ningún orden.
+  - **Pero de ahí no se pasa al Modelo Estándar con campos ligeros.** Ninguna dirección ligera tiene T3_R = −1/2, así que el término D
+    de SU(2)_R impide dar valor a la mitad (4,1,2) que existe. Falta la (4̄,1,2) del Higgs de Pati–Salam.
+
 **Qué falta** (*idea por comprobar*).
-- La planitud D y F de la segunda ruptura (los Higgs de Pati–Salam), y si esos campos vienen en pares vectoriales.
+- Buscar otros vacíos con las dos mitades del Higgs de Pati–Salam, o un ν^c-bar efectivo de estados masivos.
+- La estructura de masas (Yukawas) del vacío de Pati–Salam: en marcha con otro subagente.
 - Las masas de los restos vectoriales y el papel de los U(1)³.
-- sin²θ_W a nivel 1. Por qué salen dos familias.
+- Por qué salen dos familias.
 
 ## 14 de diciembre de 2026 (novena sesión) · Un vacío que pasa también la prueba de F-planitud: siguen dos familias de SU(5)
 

@@ -1,6 +1,33 @@
 # Divulgación: Opus
 
-## Lo último (14 de diciembre, décima sesión): un vacío con exactamente dos familias del Modelo Estándar
+## Lo último (15 de diciembre): una regla de Astra abre la clase VI, y vuelven a salir dos familias
+
+**Lo básico: reglas de selección.** Un término del superpotencial, por ejemplo ψ · φ₁ · φ₂, solo puede aparecer si respeta todas las
+simetrías. Hasta ahora usábamos tres pruebas:
+- las cargas suman cero;
+- los «giros» suman un múltiplo de 6 (por ejemplo 1 + 3 + 2 = 6);
+- en los términos de tres campos, una cantidad llamada momento H suma (1, 1, 1).
+
+Astra encontró una cuarta prueba, más fina: el momento tiene que conservarse por separado en cada uno de los tres «bloques» del sector
+interno (D₄, A₂ y D₄, tres piezas de la red de cargas). Si un término no pasa la prueba, su coeficiente es cero con seguridad. Si la
+pasa, puede ser distinto de cero.
+
+**Lo que ha pasado** (*comprobado por código*, R042).
+- En la clase VI todos los vacíos tenían algún término peligroso. Con la regla de Astra, cinco se quedan sin ninguno, a cualquier
+  orden.
+- En cuatro de ellos, las partículas quirales son exactamente **dos familias del Modelo Estándar** cuando la hipercarga se toma como
+  en la unificación de Georgi y Glashow, dentro de un SU(6).
+- Al vacío de Pati–Salam no le ayuda: su término cúbico dudoso pasa también la regla nueva.
+
+**¿Y tres familias?** Un subagente ha hecho un barrido grande: unos 1.200 intentos por clase. En la clase V, cada vacío estable que
+admite una hipercarga da dos familias, nunca una ni tres. En la clase VII el único vacío estable da una sola familia. Tres no ha salido
+nunca (*comprobado por código* en lo muestreado; que nunca salga es solo una *conjetura*). Curioso: 2 + 1 = 3, pero son modelos
+distintos y no se pueden sumar sin más.
+
+Es la cuarta forma distinta en que estos modelos rígidos dan dos familias: SU(5), Pati–Salam y ahora SU(6) en otra clase. El número dos
+se repite con insistencia. Entender por qué es una de las preguntas abiertas.
+
+## 14 de diciembre (décima sesión): un vacío con exactamente dos familias del Modelo Estándar
 
 **Lo básico: qué es Pati–Salam.** En 1974 Pati y Salam propusieron que el leptón es el «cuarto color» del quark: los tres colores
 (rojo, verde, azul) más el leptón forman un grupo de 4, SU(4). Junto a la fuerza débil de siempre, SU(2)_L (que actúa sobre
@@ -32,8 +59,27 @@ la fuerza débil. Una de las SU(2) sobrantes hace de SU(2)_R. Con la fórmula de
 exactamente **dos familias del Modelo Estándar**: 2 × (Q + u^c + d^c + L + e^c), sin nada más quiral. *Comprobado por código, con
 fracciones exactas, peso por peso* (R036, issue #124).
 
+**El ángulo de Weinberg.** La fuerza débil y la hipercarga se mezclan con un ángulo θ_W. Su valor depende de la «longitud» de la
+hipercarga comparada con la de la fuerza débil: k_Y = |Y|² / |T3|² = (5/6) / (1/2) = 5/3. Entonces sin²θ_W = 1/(1 + k_Y) =
+1/(1 + 5/3) = 3/8 = 0,375 a la energía de la cuerda. Es el valor clásico de la gran unificación. Al bajar hasta nuestras energías
+corre hasta el 0,23 que se mide. *Comprobado por código*.
+
 Además hay campos ligeros con la forma de los Higgs que usa Pati–Salam para romperse en el Modelo Estándar. Si pueden tomar valor
 sin romper los equilibrios es *una idea por comprobar*, y es lo siguiente.
+
+**La segunda ruptura, a medias** (*comprobado por código*, R038). Al dar valor a dos campos más, el vacío baja hasta exactamente
+el grupo de Pati y Salam, SU(4) × SU(2)_L × SU(2)_R, con las dos familias intactas y sin perder los equilibrios. Para el último
+paso, hasta SU(3) × SU(2) × U(1), Pati–Salam necesita un Higgs con dos mitades, (4,1,2) y su conjugado (4̄,1,2). En este vacío solo
+existe la primera mitad, y el equilibrio D de SU(2)_R impide usarla sola. Es como tener una llave sin cerradura: el último paso no se
+puede dar con las partículas ligeras de este vacío. Toca buscar otros vacíos que tengan las dos mitades.
+
+Dos matices más. Al revisar las masas apareció un término del superpotencial que la prueba F se había saltado. Este vacío solo es
+estable si el coeficiente de ese término vale cero, y eso está *por comprobar*. Las masas tienen una estructura curiosa
+(*comprobado por código*, R041):
+- una familia puede tener masa y la otra no, a ningún orden, como una jerarquía extrema;
+- no hay mezcla entre familias;
+- la masa del electrón sale igual a la del quark abajo, la vieja predicción de Pati–Salam;
+- los operadores que harían desintegrarse al protón están prohibidos.
 
 **Por qué importa.** El SU(5) de antes chocaba con un obstáculo (las dos familias tenían cargas distintas). Aquí las dos familias
 son idénticas y el obstáculo desaparece. Es la primera vez en el proyecto que un modelo rígido da el contenido quiral exacto del

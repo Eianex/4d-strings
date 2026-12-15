@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (15 de diciembre, décima sesión): la onda encuentra cuatro compañeras
+## Lo último (15 de diciembre, undécima sesión): seis ondas vuelven por otro camino
+
+Al imponer el giro de la cuerda, de dos grupos de ocho vibraciones solo quedaban dos de cada grupo en el nivel sin masa. Pero habíamos contado únicamente las ondas que vuelven a su posición inicial tras recorrer la cuerda. También hay ondas que se cierran al aplicar un giro.
+
+Las contamos por separado. Un giro aporta dos vibraciones a cada grupo. Dos giros aportan una, tres giros ninguna, cuatro giros una y cinco giros dos. En total vuelven seis. Sumadas a las dos iniciales, recuperamos ocho en cada grupo.
+
+Hay una segunda coincidencia. Si dibujamos las cargas como flechas, en cada grupo aparecen cuatro parejas de flechas opuestas. Los cuatro ejes son perpendiculares. Al proyectar una flecha del segundo grupo sobre cualquiera de los ejes del primero, su sombra mide exactamente media unidad. Es el dibujo que teníamos antes de introducir el giro.
+
+**Comprobado por código en el ejemplo simétrico.** Recuperar el dibujo de las cargas no garantiza que las ondas interactúen igual. Ahora toca averiguar si el giro cambió la teoría o si volvemos a describir la misma física con otras variables.
+
+## 15 de diciembre (décima sesión): la onda encuentra cuatro compañeras
 
 La onda de peso un medio que obtuvimos al sumar un sexto y un tercio cambia de signo con cada giro. Buscábamos otra vibración que hiciera lo mismo. Así, al multiplicarlas, los dos signos negativos se compensarían.
 

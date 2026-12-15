@@ -518,3 +518,15 @@ depends_on = ["R054", "R056", "R058", "R060"]
 claim_issue = 169
 assumptions = ["Untwisted right-only projection with fixed marked vector weight, either R058 pairing, no extra shifts", "Eight transverse real bosons and eight real fermions per side assumed for the level example, no twisted-sector bound"]
 evidence = ["tests/test_orbit_twist.py::test_first_dressing", "tests/test_orbit_twist.py::test_helicity_insertions", "notes/first-dressing.md"]
+
+[[result]]
+id = "R062"
+title = "In the symmetric R061 example the cyclic shift projection restores two right zero-level octets with D4 weight geometry"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R058", "R060", "R061"]
+claim_issue = 171
+assumptions = ["Symmetric transverse parent, right-only inner rotation, either E6 pairing and either spin lift with odd-sum spinor", "Standard midpoint cyclic phases, zero external momentum, no additional projections or shifts"]
+evidence = ["tests/test_orbit_twist.py::test_shift_representative", "tests/test_orbit_twist.py::test_projected_zero_levels", "tests/test_orbit_twist.py::test_mixed_shift_phases", "notes/shift-traces.md"]

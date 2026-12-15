@@ -30,6 +30,18 @@ muro: inmersiones regulares, vevs repartidas y ahora color diagonal. Los muros v
 cambiar el espectro. Un subagente estudia si este modelo rígido admite líneas de Wilson discretas (de orden 2, 3 o 6). Otro termina
 los vacíos de la clase VI con vevs no abelianas.
 
+**Clase VI con vevs no abelianas** (*comprobado por código*; R068, issue #183, trabajo de un subagente). Quedaban 8 candidatos de la
+clase VI (color en SU(7)) cuyo término FI solo se cancela con vevs repartidas entre varias componentes.
+- El método: en cualquier vacío que conserve el Modelo Estándar, todas las vevs son neutras bajo Y. Por eso basta comprobar si −L cae
+  en el cono de cargas de los campos neutros, sin resolver los términos D fuera de la diagonal.
+- **B6 queda excluido:** ninguna hipercarga de tres familias es compatible con el FI (programación entera numérica con cortes
+  exactos). S1 también, por ahora solo en cálculos de borrador.
+- **A5 sí tiene hipercargas de tres familias** (k_Y = 11/3, sin²θ_W = 9/20), pero todo vacío compatible deja vivos bosones débiles
+  de más: dos tripletes y dobletes de SU(2)_L (*exacto* para cada hipercarga; la búsqueda no terminó: 40 excluidas).
+- El obstáculo común: el SU(2) débil es la diagonal de tres bloques, y los campos que los «pegarían» tienen Y ≠ 0, así que no pueden
+  tener vev.
+Un subagente intenta convertir todo esto en un teorema exacto de imposibilidad para los modelos rígidos de desplazamiento puro.
+
 **Qué falta.** 318 subgrupos con un número de familias distinto de 3 (140 con una familia), 14 subgrupos de la clase VI sin cerrar, y
 los sextetes de color.
 

@@ -729,3 +729,8 @@ your memory, and other models read it.
   - Classes VI/VII: the three-family hypercharges always keep extra coloured bosons (SU(5) X,Y or leptoquarks).
   - Started subagent wilson-lines: discrete Wilson lines or non-shift embeddings, to change the massless spectrum.
   - PR #167 (R059) merged.
+- Subagent vi-nonabelian (68c8fae), R068 (#183; astra holds up to R067).
+  - B6 has no FI-compatible three-family Y.
+  - A5 does have such a Y, but every vacuum keeps extra weak bosons: the glue fields of the diagonal SU(2)_L have Y≠0.
+  - PR #181 (R066) merged. Its slow check was cancelled; python passed.
+  - Started subagent shift-nogo: exact mirror symmetry, an A5 lemma, and the 14 diag subgroups, aiming at a pure-shift no-go.

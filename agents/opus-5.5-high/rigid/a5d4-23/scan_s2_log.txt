@@ -1,0 +1,138 @@
+support 0: 7 vevs |n0|=16 I:('pass', 32) towers 14 dead 0 alive 0 pass 14 lowest [3, 3, 7, 7, 7, 9]  32s
+support 1: 7 vevs |n0|=9 I:('pass', 9) towers 16 dead 0 alive 0 pass 16 lowest [3, 5, 7, 7, 7, 7]  33s
+support 2: 7 vevs |n0|=9 I:('pass', 9) towers 14 dead 0 alive 0 pass 14 lowest [3, 5, 7, 9, 11, 11]  33s
+support 3: 7 vevs |n0|=14 I:('pass', 14) towers 15 dead 0 alive 1 pass 14 lowest [3, 5, 5, 5, 5, 5]  34s
+support 4: 7 vevs |n0|=15 I:('pass', 15) towers 18 dead 0 alive 2 pass 16 lowest [3, 3, 3, 6, 8, 12]  34s
+support 5: 7 vevs |n0|=30 I:('dead', None) towers 19 dead 12 alive 0 pass 7 lowest [5, 5, 8, 12, 12, 26]  35s
+support 6: 7 vevs |n0|=30 I:('dead', None) towers 19 dead 12 alive 0 pass 7 lowest [5, 5, 8, 12, 12, 26]  35s
+support 7: 7 vevs |n0|=18 I:('dead', None) towers 22 dead 13 alive 0 pass 9 lowest [5, 5, 5, 5, 8, 14]  35s
+support 8: 7 vevs |n0|=13 I:('pass', 26) towers 22 dead 0 alive 2 pass 20 lowest [5, 5, 5, 5, 14, 17]  35s
+support 9: 7 vevs |n0|=10 I:('pass', 20) towers 22 dead 0 alive 0 pass 22 lowest [5, 5, 5, 5, 5, 5]  35s
+support 10: 7 vevs |n0|=13 I:('pass', 26) towers 22 dead 0 alive 4 pass 18 lowest [5, 5, 5, 5, 14, 14]  36s
+support 11: 7 vevs |n0|=10 I:('pass', 20) towers 22 dead 0 alive 0 pass 22 lowest [5, 5, 5, 5, 5, 5]  36s
+support 12: 7 vevs |n0|=14 I:('pass', 14) towers 22 dead 0 alive 0 pass 22 lowest [5, 8, 8, 8, 8, 11]  36s
+support 13: 7 vevs |n0|=14 I:('pass', 14) towers 22 dead 0 alive 0 pass 22 lowest [5, 8, 8, 8, 8, 11]  36s
+support 14: 7 vevs |n0|=9 I:('pass', 9) towers 29 dead 0 alive 0 pass 29 lowest [3, 3, 3, 3, 5, 5]  37s
+support 15: 7 vevs |n0|=11 I:('pass', 11) towers 29 dead 0 alive 0 pass 29 lowest [3, 3, 3, 3, 5, 7]  43s
+support 16: 7 vevs |n0|=9 I:('pass', 9) towers 29 dead 0 alive 0 pass 29 lowest [3, 3, 3, 5, 7, 7]  43s
+support 17: 7 vevs |n0|=9 I:('dead', None) towers 29 dead 22 alive 0 pass 7 lowest [3, 3, 5, 7, 9, 10]  43s
+support 18: 7 vevs |n0|=14 I:('pass', 28) towers 29 dead 0 alive 2 pass 27 lowest [7, 7, 7, 7, 7, 7]  44s
+support 19: 7 vevs |n0|=12 I:('pass', 12) towers 29 dead 0 alive 5 pass 24 lowest [3, 7, 10, 10, 10, 12]  45s
+support 20: 7 vevs |n0|=7 I:('pass', 7) towers 29 dead 0 alive 0 pass 29 lowest [3, 3, 3, 3, 5, 5]  46s
+support 21: 7 vevs |n0|=17 I:('dead', None) towers 29 dead 22 alive 0 pass 7 lowest [3, 3, 9, 9, 9, 14]  46s
+support 22: 7 vevs |n0|=13 I:('pass', 26) towers 29 dead 0 alive 1 pass 28 lowest [3, 3, 3, 5, 6, 7]  46s
+support 23: 7 vevs |n0|=7 I:('pass', 7) towers 29 dead 0 alive 0 pass 29 lowest [3, 3, 3, 3, 5, 5]  46s
+support 24: 7 vevs |n0|=12 I:('pass', 12) towers 29 dead 0 alive 5 pass 24 lowest [3, 7, 10, 10, 10, 12]  46s
+support 25: 7 vevs |n0|=10 I:('pass', 20) towers 29 dead 0 alive 0 pass 29 lowest [3, 3, 3, 3, 5, 7]  47s
+support 26: 7 vevs |n0|=14 I:('pass', 14) towers 29 dead 0 alive 1 pass 28 lowest [3, 3, 3, 3, 5, 6]  48s
+support 27: 7 vevs |n0|=15 I:('dead', None) towers 29 dead 20 alive 0 pass 9 lowest [3, 3, 3, 3, 3, 5]  48s
+support 28: 7 vevs |n0|=20 I:('pass', 20) towers 29 dead 0 alive 10 pass 19 lowest [3, 3, 7, 7, 7, 7]  48s
+support 29: 7 vevs |n0|=23 I:('pass', 23) towers 29 dead 0 alive 5 pass 24 lowest [3, 3, 10, 13, 15, 15]  50s
+support 30: 7 vevs |n0|=14 I:('dead', None) towers 29 dead 19 alive 0 pass 10 lowest [3, 3, 3, 5, 5, 6]  50s
+support 31: 7 vevs |n0|=16 I:('dead', None) towers 29 dead 19 alive 0 pass 10 lowest [3, 3, 5, 5, 6, 7]  51s
+support 32: 7 vevs |n0|=14 I:('pass', 28) towers 29 dead 0 alive 2 pass 27 lowest [3, 7, 7, 7, 7, 7]  51s
+support 33: 7 vevs |n0|=10 I:('dead', None) towers 29 dead 18 alive 0 pass 11 lowest [3, 3, 3, 3, 6, 8]  51s
+support 34: 7 vevs |n0|=15 I:('pass', 30) towers 29 dead 0 alive 10 pass 19 lowest [3, 7, 7, 10, 10, 12]  51s
+support 35: 7 vevs |n0|=8 I:('pass', 16) towers 29 dead 0 alive 0 pass 29 lowest [3, 3, 3, 3, 5, 5]  51s
+support 36: 7 vevs |n0|=8 I:('pass', 16) towers 29 dead 0 alive 0 pass 29 lowest [3, 3, 5, 5, 7, 7]  52s
+support 37: 7 vevs |n0|=11 I:('pass', 11) towers 29 dead 0 alive 0 pass 29 lowest [3, 3, 5, 6, 8, 8]  52s
+support 38: 7 vevs |n0|=13 I:('pass', 26) towers 29 dead 0 alive 3 pass 26 lowest [3, 3, 3, 5, 5, 12]  52s
+support 39: 7 vevs |n0|=9 I:('dead', None) towers 29 dead 20 alive 0 pass 9 lowest [3, 5, 5, 5, 12, 12]  52s
+support 40: 7 vevs |n0|=14 I:('pass', 14) towers 29 dead 0 alive 4 pass 25 lowest [3, 6, 8, 8, 11, 11]  52s
+support 41: 7 vevs |n0|=10 I:('pass', 20) towers 29 dead 0 alive 0 pass 29 lowest [3, 3, 5, 5, 5, 5]  53s
+support 42: 7 vevs |n0|=13 I:('pass', 26) towers 29 dead 0 alive 3 pass 26 lowest [3, 3, 3, 5, 5, 12]  53s
+support 43: 7 vevs |n0|=24 I:('dead', None) towers 29 dead 20 alive 0 pass 9 lowest [3, 3, 8, 8, 15, 15]  53s
+support 44: 7 vevs |n0|=14 I:('pass', 14) towers 29 dead 0 alive 1 pass 28 lowest [3, 5, 5, 5, 5, 5]  53s
+support 45: 7 vevs |n0|=8 I:('pass', 8) towers 29 dead 0 alive 0 pass 29 lowest [3, 5, 5, 5, 6, 8]  53s
+support 46: 7 vevs |n0|=15 I:('dead', None) towers 29 dead 18 alive 0 pass 11 lowest [3, 3, 8, 8, 8, 8]  54s
+support 47: 7 vevs |n0|=18 I:('dead', None) towers 29 dead 19 alive 0 pass 10 lowest [3, 3, 5, 5, 8, 12]  54s
+support 48: 7 vevs |n0|=16 I:('pass', 32) towers 38 dead 0 alive 7 pass 31 lowest [3, 5, 5, 7, 7, 7]  60s
+support 49: 7 vevs |n0|=26 I:('pass', 26) towers 38 dead 0 alive 12 pass 26 lowest [3, 3, 3, 5, 7, 7]  60s
+support 50: 7 vevs |n0|=26 I:('pass', 26) towers 38 dead 0 alive 12 pass 26 lowest [3, 3, 3, 5, 7, 7]  61s
+support 51: 7 vevs |n0|=14 I:('pass', 14) towers 38 dead 0 alive 3 pass 35 lowest [3, 3, 5, 9, 10, 10]  63s
+support 52: 7 vevs |n0|=14 I:('pass', 14) towers 38 dead 0 alive 3 pass 35 lowest [3, 3, 3, 5, 7, 9]  64s
+support 53: 7 vevs |n0|=16 I:('pass', 32) towers 38 dead 0 alive 5 pass 33 lowest [3, 5, 7, 7, 7, 7]  64s
+support 54: 7 vevs |n0|=30 I:('alive', [1, 4]) towers 38 dead 0 alive 29 pass 9 lowest [3, 5, 7, 9, 12, 14]  65s
+support 55: 7 vevs |n0|=21 I:('dead', None) towers 38 dead 24 alive 0 pass 14 lowest [5, 5, 7, 7, 7, 7]  65s
+support 56: 7 vevs |n0|=24 I:('pass', 24) towers 38 dead 0 alive 22 pass 16 lowest [5, 5, 5, 7, 7, 7]  65s
+support 57: 7 vevs |n0|=15 I:('dead', None) towers 38 dead 23 alive 0 pass 15 lowest [3, 3, 5, 7, 7, 7]  65s
+support 58: 7 vevs |n0|=14 I:('pass', 14) towers 38 dead 0 alive 11 pass 27 lowest [3, 7, 7, 7, 9, 9]  66s
+support 59: 7 vevs |n0|=15 I:('dead', None) towers 38 dead 23 alive 0 pass 15 lowest [3, 3, 7, 7, 9, 9]  66s
+support 60: 7 vevs |n0|=31 I:('dead', None) towers 38 dead 30 alive 0 pass 8 lowest [3, 13, 19, 19, 22, 25]  66s
+support 61: 7 vevs |n0|=10 I:('pass', 20) towers 38 dead 0 alive 5 pass 33 lowest [3, 3, 5, 7, 7, 7]  66s
+support 62: 7 vevs |n0|=36 I:('dead', None) towers 38 dead 23 alive 0 pass 15 lowest [3, 3, 7, 7, 9, 9]  66s
+support 63: 7 vevs |n0|=15 I:('pass', 30) towers 38 dead 0 alive 6 pass 32 lowest [3, 3, 3, 3, 5, 7]  66s
+support 64: 7 vevs |n0|=18 I:('pass', 18) towers 38 dead 0 alive 12 pass 26 lowest [3, 3, 3, 7, 7, 9]  67s
+support 65: 7 vevs |n0|=23 I:('dead', None) towers 38 dead 27 alive 0 pass 11 lowest [3, 5, 7, 7, 7, 9]  68s
+support 66: 7 vevs |n0|=22 I:('pass', 22) towers 38 dead 0 alive 15 pass 23 lowest [3, 3, 5, 5, 5, 7]  68s
+support 67: 7 vevs |n0|=23 I:('alive', [1, 4]) towers 38 dead 0 alive 14 pass 24 lowest [3, 3, 3, 5, 5, 7]  68s
+support 68: 7 vevs |n0|=11 I:('dead', None) towers 38 dead 23 alive 0 pass 15 lowest [3, 5, 5, 7, 7, 8]  68s
+support 69: 7 vevs |n0|=11 I:('dead', None) towers 38 dead 23 alive 0 pass 15 lowest [3, 5, 5, 7, 7, 8]  68s
+support 70: 7 vevs |n0|=21 I:('alive', [1, 4]) towers 38 dead 0 alive 11 pass 27 lowest [3, 3, 7, 7, 9, 9]  69s
+support 71: 7 vevs |n0|=9 I:('pass', 9) towers 38 dead 0 alive 0 pass 38 lowest [5, 5, 5, 5, 5, 7]  69s
+support 72: 7 vevs |n0|=20 I:('dead', None) towers 38 dead 26 alive 0 pass 12 lowest [3, 3, 3, 5, 8, 12]  69s
+support 73: 7 vevs |n0|=19 I:('dead', None) towers 38 dead 22 alive 0 pass 16 lowest [3, 3, 5, 5, 7, 7]  69s
+support 74: 7 vevs |n0|=41 I:('alive', [0, 3]) towers 38 dead 0 alive 26 pass 12 lowest [3, 5, 5, 5, 7, 9]  69s
+support 75: 7 vevs |n0|=20 I:('dead', None) towers 38 dead 23 alive 0 pass 15 lowest [3, 3, 3, 5, 5, 5]  70s
+support 76: 7 vevs |n0|=11 I:('dead', None) towers 38 dead 27 alive 0 pass 11 lowest [3, 3, 3, 5, 14, 14]  70s
+support 77: 7 vevs |n0|=22 I:('pass', 22) towers 38 dead 0 alive 11 pass 27 lowest [3, 5, 5, 5, 5, 5]  70s
+support 78: 7 vevs |n0|=29 I:('dead', None) towers 38 dead 23 alive 0 pass 15 lowest [3, 5, 5, 8, 8, 8]  71s
+support 79: 7 vevs |n0|=36 I:('dead', None) towers 38 dead 21 alive 0 pass 17 lowest [3, 5, 5, 5, 7, 24]  71s
+support 80: 7 vevs |n0|=20 I:('pass', 40) towers 38 dead 0 alive 15 pass 23 lowest [3, 5, 5, 5, 5, 9]  71s
+support 81: 7 vevs |n0|=36 I:('alive', [1, 4]) towers 38 dead 0 alive 22 pass 16 lowest [5, 5, 5, 7, 8, 8]  72s
+support 82: 7 vevs |n0|=17 I:('pass', 34) towers 38 dead 0 alive 12 pass 26 lowest [3, 3, 5, 7, 7, 10]  72s
+support 83: 7 vevs |n0|=28 I:('pass', 28) towers 38 dead 0 alive 9 pass 29 lowest [3, 5, 5, 5, 8, 10]  72s
+support 84: 7 vevs |n0|=22 I:('dead', None) towers 38 dead 24 alive 0 pass 14 lowest [3, 3, 6, 10, 10, 13]  72s
+support 85: 7 vevs |n0|=27 I:('pass', 27) towers 38 dead 0 alive 19 pass 19 lowest [3, 3, 5, 5, 5, 5]  72s
+support 86: 7 vevs |n0|=9 I:('pass', 9) towers 38 dead 0 alive 0 pass 38 lowest [3, 5, 5, 5, 5, 7]  72s
+support 87: 7 vevs |n0|=9 I:('pass', 9) towers 38 dead 0 alive 0 pass 38 lowest [3, 5, 5, 5, 5, 7]  73s
+support 88: 7 vevs |n0|=16 I:('dead', None) towers 38 dead 24 alive 0 pass 14 lowest [3, 3, 3, 3, 7, 10]  73s
+support 89: 7 vevs |n0|=19 I:('dead', None) towers 38 dead 23 alive 0 pass 15 lowest [3, 3, 5, 5, 8, 8]  73s
+support 90: 7 vevs |n0|=8 I:('pass', 16) towers 38 dead 0 alive 0 pass 38 lowest [3, 3, 5, 5, 5, 5]  73s
+support 91: 7 vevs |n0|=17 I:('dead', None) towers 38 dead 26 alive 0 pass 12 lowest [3, 3, 5, 5, 7, 9]  73s
+support 92: 7 vevs |n0|=30 I:('pass', 30) towers 38 dead 0 alive 23 pass 15 lowest [3, 3, 3, 3, 12, 12]  74s
+support 93: 7 vevs |n0|=21 I:('alive', [1, 4]) towers 38 dead 0 alive 16 pass 22 lowest [3, 3, 10, 10, 11, 11]  74s
+support 94: 7 vevs |n0|=34 I:('pass', 34) towers 38 dead 0 alive 22 pass 16 lowest [3, 5, 5, 8, 8, 8]  74s
+support 95: 7 vevs |n0|=27 I:('dead', None) towers 38 dead 23 alive 0 pass 15 lowest [3, 3, 5, 7, 10, 10]  75s
+support 96: 7 vevs |n0|=11 I:('pass', 22) towers 38 dead 0 alive 5 pass 33 lowest [3, 3, 3, 5, 8, 10]  75s
+support 97: 7 vevs |n0|=20 I:('pass', 20) towers 38 dead 0 alive 11 pass 27 lowest [3, 3, 9, 9, 11, 12]  75s
+support 98: 7 vevs |n0|=12 I:('pass', 12) towers 38 dead 0 alive 6 pass 32 lowest [3, 3, 3, 5, 5, 5]  75s
+support 99: 7 vevs |n0|=12 I:('pass', 24) towers 38 dead 0 alive 6 pass 32 lowest [3, 5, 5, 5, 5, 5]  75s
+support 100: 7 vevs |n0|=44 I:('alive', [0, 3]) towers 38 dead 0 alive 26 pass 12 lowest [5, 5, 5, 5, 14, 18]  75s
+support 101: 7 vevs |n0|=17 I:('pass', 17) towers 38 dead 0 alive 7 pass 31 lowest [5, 5, 5, 5, 9, 11]  76s
+support 102: 7 vevs |n0|=16 I:('pass', 32) towers 38 dead 0 alive 2 pass 36 lowest [5, 5, 5, 5, 5, 5]  76s
+support 103: 7 vevs |n0|=16 I:('pass', 32) towers 38 dead 0 alive 6 pass 32 lowest [5, 5, 5, 5, 5, 5]  76s
+support 104: 7 vevs |n0|=16 I:('pass', 32) towers 38 dead 0 alive 5 pass 33 lowest [3, 3, 5, 5, 5, 5]  76s
+support 105: 7 vevs |n0|=18 I:('dead', None) towers 38 dead 25 alive 0 pass 13 lowest [3, 3, 5, 5, 5, 5]  77s
+support 106: 7 vevs |n0|=14 I:('pass', 14) towers 38 dead 0 alive 4 pass 34 lowest [3, 5, 5, 5, 5, 5]  77s
+support 107: 7 vevs |n0|=20 I:('pass', 20) towers 38 dead 0 alive 8 pass 30 lowest [3, 3, 5, 5, 6, 8]  77s
+support 108: 7 vevs |n0|=14 I:('pass', 14) towers 38 dead 0 alive 5 pass 33 lowest [3, 3, 3, 5, 5, 9]  77s
+support 109: 7 vevs |n0|=17 I:('pass', 17) towers 38 dead 0 alive 5 pass 33 lowest [3, 5, 5, 5, 5, 5]  77s
+support 110: 7 vevs |n0|=10 I:('pass', 20) towers 38 dead 0 alive 1 pass 37 lowest [3, 5, 5, 5, 5, 5]  78s
+support 111: 7 vevs |n0|=14 I:('pass', 14) towers 38 dead 0 alive 7 pass 31 lowest [3, 5, 5, 5, 5, 5]  78s
+support 112: 7 vevs |n0|=18 I:('dead', None) towers 38 dead 30 alive 0 pass 8 lowest [5, 11, 11, 14, 20, 26]  78s
+support 113: 7 vevs |n0|=24 I:('dead', None) towers 38 dead 30 alive 0 pass 8 lowest [5, 11, 14, 14, 14, 20]  78s
+support 114: 7 vevs |n0|=12 I:('dead', None) towers 38 dead 25 alive 0 pass 13 lowest [3, 3, 5, 8, 8, 8]  78s
+support 115: 7 vevs |n0|=14 I:('pass', 14) towers 38 dead 0 alive 5 pass 33 lowest [5, 5, 5, 5, 8, 9]  78s
+support 116: 7 vevs |n0|=24 I:('dead', None) towers 38 dead 30 alive 0 pass 8 lowest [5, 8, 11, 11, 14, 14]  79s
+support 117: 7 vevs |n0|=21 I:('dead', None) towers 38 dead 25 alive 0 pass 13 lowest [3, 5, 5, 5, 5, 11]  79s
+support 118: 7 vevs |n0|=27 I:('dead', None) towers 38 dead 23 alive 0 pass 15 lowest [3, 5, 5, 5, 12, 14]  79s
+support 119: 7 vevs |n0|=30 I:('dead', None) towers 38 dead 23 alive 0 pass 15 lowest [3, 5, 5, 5, 8, 8]  79s
+support 120: 7 vevs |n0|=16 I:('pass', 32) towers 38 dead 0 alive 3 pass 35 lowest [3, 3, 5, 5, 5, 5]  79s
+best (pass, alive, support, #vevs, |n0|, GIO, lowest):
+  (7, 0, 5, 7, 30, ('dead', None), [5, 5, 8, 12, 12, 26])
+  (7, 0, 6, 7, 30, ('dead', None), [5, 5, 8, 12, 12, 26])
+  (7, 0, 17, 7, 9, ('dead', None), [3, 3, 5, 7, 9, 10])
+  (7, 0, 21, 7, 17, ('dead', None), [3, 3, 9, 9, 9, 14])
+  (8, 0, 60, 7, 31, ('dead', None), [3, 13, 19, 19, 22, 25])
+  (8, 0, 112, 7, 18, ('dead', None), [5, 11, 11, 14, 20, 26])
+  (8, 0, 113, 7, 24, ('dead', None), [5, 11, 14, 14, 14, 20])
+  (8, 0, 116, 7, 24, ('dead', None), [5, 8, 11, 11, 14, 14])
+  (9, 0, 7, 7, 18, ('dead', None), [5, 5, 5, 5, 8, 14])
+  (9, 0, 27, 7, 15, ('dead', None), [3, 3, 3, 3, 3, 5])
+  (9, 0, 39, 7, 9, ('dead', None), [3, 5, 5, 5, 12, 12])
+  (9, 0, 43, 7, 24, ('dead', None), [3, 3, 8, 8, 15, 15])
+  (9, 29, 54, 7, 30, ('alive', [1, 4]), [3, 5, 7, 9, 12, 14])
+  (10, 0, 30, 7, 14, ('dead', None), [3, 3, 3, 5, 5, 6])
+  (10, 0, 31, 7, 16, ('dead', None), [3, 3, 5, 5, 6, 7])
+distinct kernel-1 supports 121

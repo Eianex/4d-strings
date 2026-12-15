@@ -530,3 +530,15 @@ depends_on = ["R058", "R060", "R061"]
 claim_issue = 171
 assumptions = ["Symmetric transverse parent, right-only inner rotation, either E6 pairing and either spin lift with odd-sum spinor", "Standard midpoint cyclic phases, zero external momentum, no additional projections or shifts"]
 evidence = ["tests/test_orbit_twist.py::test_shift_representative", "tests/test_orbit_twist.py::test_projected_zero_levels", "tests/test_orbit_twist.py::test_mixed_shift_phases", "notes/shift-traces.md"]
+
+[[result]]
+id = "R063"
+title = "Projected translations recover D4 plus E6 at every grade, with pure D4 octets and E6 glue up to sign in the R062 example"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R056", "R062"]
+claim_issue = 173
+assumptions = ["Symmetric R062 shift construction and both spin lifts, no additional phases", "Lattice and charge support only, not equality of full operator products or physical strings"]
+evidence = ["tests/test_orbit_twist.py::test_restored_translation_lattice", "notes/restored-lattice.md"]

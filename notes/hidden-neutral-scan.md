@@ -1,4 +1,4 @@
-# R114–R117 · Barrido completo, una hipercarga en el punto de R099 y la regla «mod 3»
+# R114–R117 · Barrido completo: 276 puntos de tres familias con hipercarga, el punto de R099 y la regla «mod 3»
 
 Registros R114, R115, R116 y R117. Continúan la línea de Astra (#130) mientras
 Astra está desconectada (dirección del propietario, 15 de diciembre de 2026).
@@ -16,7 +16,8 @@ se redondean a semienteros (tolerancia 1e-6), como en R099–R112.
 * **R115 (numérico, búsqueda completa):** en el punto de tres familias de R099,
   **rompiendo el SU(4) oculto y con SU(2)_t como SU(2) débil, sí hay
   hipercarga**: exactamente 3 familias del Modelo Estándar más pares vectoriales.
-  Es la primera hipercarga de esta línea.
+  Fue la primera hipercarga encontrada en esta línea; R116 encuentra muchas más
+  sin romper nada oculto.
 * **R116 (numérico, barrido completo):** de los 16172 puntos, 2436 tienen tres
   familias. Ninguno tiene todo el color sin carga oculta, pero **276 admiten una
   hipercarga del Modelo Estándar sin romper ningún grupo oculto**. En 48 la

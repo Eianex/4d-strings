@@ -25,11 +25,12 @@ about 2 minutes on a loaded machine, half of it building the class-VI spectrum).
   exact family conditions and a Weyl chamber, it gives a finite exact search with no bound on the hypercharge level.
   Status: exact argument (`literature` for the reductivity of the stabiliser of a D-flat point, as in the earlier
   notes).
-- **Diagonal colour: 12 of the 14 open subgroups are now excluded exactly** (§3). The search finds no hypercharge for
-  #5, #7, #12 and #22. Through the mirrors that covers #5, #6, #10, #11, #7, #8, #14, #15, #12, #13, #22 and #23. The
-  searches for #7 and #22 are in the test (`test_open_diagonal_colour_subgroups_have_no_glued_hypercharge`); #5 and
-  #12 are scratch runs with the same code.
-  #1 and #3 remain (§3). Status: `numerical`, exact; no bound on k_Y, and abelian and non-abelian vevs alike.
+- **Diagonal colour: all 14 open subgroups are now excluded exactly** (§3). The search finds no hypercharge for
+  #1, #5, #7, #12 and #22. Through the mirrors that covers #1, #3, #5, #6, #10, #11, #7, #8,
+  #14, #15, #12, #13, #22 and #23. The searches for #7 and #22 are in the test
+  (`test_open_diagonal_colour_subgroups_have_no_glued_hypercharge`); #1, #5 and #12 are scratch runs with the same
+  code (#1 needs 22 199 nodes, 26 minutes). Status: `numerical`, exact; no bound on k_Y, abelian and non-abelian vevs
+  alike.
 - **The leptoquark bound is now pointwise** (§3.3). For all 18 hypercharges found in each subgroup of the
   leptoquark pair, a colour triplet of generators annihilates each Y-neutral H-invariant vector separately. So it
   survives at every point, not just at a generic one. The same holds for the three X-boson hypercharges of each subgroup
@@ -49,7 +50,8 @@ about 2 minutes on a loaded machine, half of it building the class-VI spectrum).
     from the start ran through 93 proposals, and none of them carries a three-family Y. Status: `conjecture` that A5
     has no Standard Model; `numerical` evidence only.
 - **So, in plain words.** For three Standard-Model families in the pure-shift rigid models, the only class-VI cases
-  still open after this note are A5/A6 and the diagonal-colour pair #1/#3. Every case that could be closed dies the same
+  still open after this note are A5/A6, and (beyond this note's scope) the non-abelian vacua of B1-type and D1/D2
+  and the diagonal-colour hypercharges not yet found by the float MILP of the earlier note. Every case that could be closed dies the same
   way: whenever the hypercharge is right, some charged generator cannot be glued by the fields the hypercharge leaves
   neutral. The table in §6 lists every case.
 
@@ -120,9 +122,10 @@ The 14 class-VI subgroups left open in `notes/rigid-diag-colour.md` §4.3 are in
 scratch survivor list (`yall_VI_n3_*`). The exact mirrors group them into five orbits:
 - {#1, #3}: colour 3̄ of SU(7) + 3̄ + 3̄ of one SU(6); weak a doublet of the other SU(6);
 - {#5, #6, #10, #11}: colour 3̄ of SU(7) + 3̄ of SU(6)₂; weak SU(7) + SU(6)₁ + SU(2)_c doublets;
-- {#7, #8, #14, #15}: as #1, plus a weak SU(2)_b or SU(2)_c block;
+- {#7, #8, #14, #15}: colour as #1; weak doublets in SU(7), the other SU(6) and SU(2)_b or SU(2)_c;
 - {#12, #13}: colour 3̄ of SU(7) + 3̄ of SU(6)₁; weak doublets in SU(7), 2 × SU(6)₂, SU(2)_b, SU(2)_c;
-- {#22, #23}: colour 3̄ + 3̄ of SU(7) + 3 of an SU(6) (k₃ = 3); weak a doublet of the other SU(6).
+- {#22, #23}: colour 3̄ + 3̄ of SU(7) + 3̄ of one SU(6) + 3 of the other (k₃ = 4); weak a doublet of the SU(6)
+  that carries the 3.
 
 ### 3.2 Results of the exact search
 
@@ -134,10 +137,10 @@ scratch survivor list (`yall_VI_n3_*`). The exact mirrors group them into five o
 | #7 | 13 | 81 | 20 | 10 | **none** |
 | #5 | 15 | 97 | — | 157 | **none** |
 | #12 | 13 | 69 | 14 | 3145 | **none** |
-| #1 | 15 | 150 | 32 | not finished | open |
+| #1 | 15 | 150 | 32 | 22199 | **none** |
 
-So 12 of the 14 are excluded, for any vevs and any hypercharge level. #1 and #3 remain: the exact search on #1 was
-still running at the end of the session (scratch log `duni_1.log`).
+So all 14 are excluded, for any vevs and any hypercharge level (scratch logs `duni_*.log`; #7 and #22 also in the
+test).
 
 ### 3.3 The X-boson and leptoquark bounds, pointwise
 
@@ -247,7 +250,7 @@ The labels mean the following.
 | class VI #7, #8, #14, #15 | **excluded (exact)** | §3.2 (test) |
 | class VI #12, #13 | **excluded (exact)** | §3.2 (scratch) |
 | class VI #22, #23 | **excluded (exact)** | §3.2 (test) |
-| class VI #1, #3 | **open** | §3.2 |
+| class VI #1, #3 | **excluded (exact)** | §3.2 (scratch) |
 | survivors with n ≠ 3; spin ≥ 3/2; sextets | not treated | diag §7 |
 
 *Regular embeddings of the other vacua* (`notes/d4-rigidity.md` §7.4–§7.8): every hypercharge found is Georgi–Glashow
@@ -261,7 +264,7 @@ there.
    - use multiplets of generators instead of single roots for Γ_X, which gives smaller sets;
    - run on a less loaded machine. The search is self-contained (`_glued_search` in the test) and needs only
      `test_rigid_vi_three._Embedding("A5")`.
-2. **Diagonal #1/#3**: the same search, started (scratch `duni_1.log`).
+2. **Diagonal #1, #5, #12** are scratch-only: #5 and #12 (2–5 min) could join the test on a faster machine.
 3. **#0, #2, #4, #9 for all hypercharges**: run the gluing search. Their Y's found so far are excluded pointwise.
 4. **B1-type and D1/D2 with non-abelian vevs**: the gluing search applies unchanged, and it would make the abelian
    sampling of vi-three §4 unnecessary.

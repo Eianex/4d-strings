@@ -116,6 +116,29 @@ invariant, so within that scope the counts are complete.
 better status than claimed), "D = 6 Gepner fail via D_L = D_R" (argument), and "the right-side trio
 *is* the left T-matrix trio" (heuristic, labelled correctly).
 
+## Comparison with the repository code (read only after my results were final)
+
+I compared my results with `tests/test_intrinsic_core.py` and the docstrings and definitions of
+`src/strings4d/intrinsic_core.py`. My independent definitions of L
+(m₁ ≥ 1 and m₁ divides every multiplicity) and P1 (E_g = −1/ord g) coincide with `lorentz_blocks`
+and `first_level_massless`. Every count asserted in the tests agrees with my output: 7 P1 shapes,
+81 L shapes, the 4 L + P1 shapes, the unique 6A, the power chain, the first modes, and the Gepner
+graded list.
+
+Coverage differences, none of which is an error:
+
+- The repo checks the strong channel only on the products that pass the weak channel ("graded"),
+  and at D = 4 only without conjugates, in a slow test. My scan covers **all** 3 + 17 + 168 products
+  and all Z₆ characters, with conjugates, so it closes the D = 4 case that the note left at
+  "without conjugates".
+- The repo's "lemma" test only asserts 1/(2(k + 2)) ≤ 1/8 for even k + 2. That is the arithmetic of
+  one step, not the lemma. The lemma's proof is the argument above.
+- The repo's "each condition alone" test uses P1 on **all powers** (6 shapes; it drops 1²2⁷4²),
+  while the note's text uses P1 on g only (7 shapes). Both numbers are right for their condition,
+  but the note should say which one it means.
+- The R120 right-frame test scans D ≥ 3 and so does not list D = 2. The note includes D = 2
+  (c_R = 12). They are consistent.
+
 ## Overall
 
 All finite claims of R120–R123 were reproduced independently and exactly. R121 is stronger than

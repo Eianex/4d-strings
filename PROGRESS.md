@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 15 de diciembre de 2026 · Los signos permiten separar las corrientes
+
+**R057, cálculo simbólico y argumento algebraico.** En la extensión de R056, las nueve exponenciales se agrupan en tres fermiones complejos acoplados a tres pares de corrientes. Los signos cancelan los polos simples y cada par reproduce la energía de su plano. Una rotación interna lleva las seis corrientes reales a una base libre y respeta las clases pegadas. El código comprueba los polos y los dos niveles mínimos de 27 estados. La extensión a niveles superiores usa el argumento de modos cero.
+
+Esto plantea una prueba para la vía intrínseca. Si las dos partes de la cuerda admiten estas corrientes, hay que comprobar si se pueden deformar sus acoplamientos de forma continua. La separación quiral sola no fija el número de dimensiones ni exige una geometría concreta. [Cálculo y alcance](notes/cyclic-fields.md).
+
 ## 15 de diciembre de 2026 · La cancelación ocurre en cuatro ejes
 
 **R056, cálculo simbólico y argumento algebraico.** La red que traslada los momentos sin cambiar el signo de R054 es exactamente la suma ortogonal de D₄ y E₆. La reflexión intercambia dos clases de D₄ y fija cada momento de E₆. Incluso distinguiendo todas las cargas de E₆, los dos signos se anulan. La proyección sobre el eje externo sí los distingue.

@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (15 de diciembre, sexta sesión): dónde mirar para distinguir los dos grupos de ocho
+## Lo último (15 de diciembre, séptima sesión): tres triángulos esconden seis vibraciones libres
+
+Las vibraciones que empezamos a estudiar por sus pesos de un sexto y un tercio nos llevaron a nueve flechas agrupadas de tres en tres. Al quitar la parte común de cada grupo, las tres flechas restantes cierran un triángulo. Ahora queríamos saber qué ocurre cuando combinamos las ondas correspondientes. La dirección de una flecha no nos dice por sí sola si dos contribuciones se suman o se cancelan.
+
+En cada triángulo, al intercambiar dos flechas distintas cambia un signo. Así se cancelan por parejas los términos que podrían mezclar las ondas. Al combinar cada flecha con su opuesta, las tres contribuciones a la energía se suman. El resultado coincide con el de dos vibraciones libres en el plano del triángulo. Tres planos dan seis vibraciones.
+
+**Comprobado por código en los dos grupos de 27 estados.** Cada grupo se reparte en tres bloques de nueve. Un argumento algebraico explica por qué el cambio de base respeta también los niveles superiores.
+
+Esas seis vibraciones son internas. Para saber si se comportan como direcciones con un tamaño ajustable, falta juntar las ondas que viajan en sentidos opuestos por la cuerda y comprobar qué cambios permite la teoría.
+
+## 15 de diciembre (sexta sesión): dónde mirar para distinguir los dos grupos de ocho
 
 La vez anterior encontramos ocho vibraciones de cada signo a la misma energía. Ahora sabemos qué cambia al pasar de una a su pareja. La flecha que representa cada vibración se puede separar en dos partes. El espejo actúa en cuatro direcciones y deja las otras seis intactas. Las cuatro incluyen el eje externo que añadimos al cálculo. Contarlas no explica por qué vivimos en cuatro dimensiones.
 

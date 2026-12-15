@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 15 de diciembre de 2026 · Una regla para los estados externos
+
+**R049, comprobado por código y argumento algebraico.** Una carga lineal selecciona el trío de pesos un sexto, un tercio y un medio junto con su conjugado. En una sola orientación de carga, el producto restringido es asociativo. En un correlador libre de cuatro puntos que mezcla ambas orientaciones hace falta un estado intermedio que incumple la regla externa. Conservarlo reproduce el término constante del canal.
+
+**R050, comprobado por código.** Al exigir paridad por separado en bloques de seis y cuatro coordenadas aparecen tres vectores ortogonales que reproducen esa carga. Sus exponenciales tienen peso tres medios. Falta comprobar el álgebra completa de corrientes y explicar el papel de las doce direcciones restantes. [Prueba y límites](notes/chiral-selection.md).
+
 ## 15 de diciembre de 2026 · Los tres pesos pueden ser mínimos simultáneos
 
 **Comprobado por código, R046 y R047.** En una red interna de rango seis, los primeros pesos de las etiquetas 1, 2 y 3 son exactamente un sexto, un tercio y un medio. En otra red de rango quince, entre los estados de peso mínimo solo hay una terna neutra de peso total uno con esas etiquetas y su conjugada. El rango cuenta direcciones internas de la construcción matemática.

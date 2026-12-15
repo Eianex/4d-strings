@@ -1407,3 +1407,64 @@ evidence = [
   "tests/test_rigid_a5_close.py",
   "notes/rigid-a5-close.md",
 ]
+
+[[result]]
+id = "R125"
+title = "P1 (twisted vacuum -1/N) follows from level matching N E_g in Z plus D_left = D_right: with 6 | N only four 2,3-smooth permutations of the 24 left bosons are level matched (6A, 1^5 2^5 3 6, 1 2^3 3^3 4^2, 1^7 3 4^2 6, with k = -N E_g = 1, 2, 2, 4); with A2 they give D = 4, 7, 3, 9 and only D = 4 is in the right-allowed {2, 4, 6, 8}; P1 is the balanced (Fricke) condition on the whole census; without F also D = 8 (1^6 3^6)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R098", "R120", "R122", "R123", "R124"]
+claim_issue = 254
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Uses A2 (D = 2 + m_1), A3 (genuine permutation), C (6 | N) and F; level matching N E_g in Z is necessary for a cyclic orbifold whose right action is a supersymmetric rotation of even order (right twisted energies in (1/N)Z); extra even-order conditions only remove shapes", "Right side as in R120: c_R in 3Z and c_R >= 3; the D = 8 branch without F is excluded only for A-type Gepner (R123)", "Fricke reading cited from referee B (Persson-Volpato arXiv:1504.07260), not re-read"]
+evidence = ["tests/test_intrinsic_core2.py::test_level_matching_replaces_p1", "notes/intrinsic-core-assumptions.md"]
+
+[[result]]
+id = "R126"
+title = "A2 (spacetime bosons = the 1-cycles of the left permutation) is an ansatz: the invariant subspace has dimension sum m_d (8 for 6A); counting all invariant directions gives D = 26, 18, 14, 10 for the uniform shapes, Lorentz alone (D - 2 <= sum m_d) does not select D, and general automorphisms with a fixed-point-free internal twist, P1 and order 6 give D in {2, 6, 8, 10, 12}, never 4"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R090", "R098", "R121", "R122", "R124"]
+claim_issue = 255
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Concedes objection 1 of referee B (notes/verify-core-b.md on opus-5.5-high/verify-core-b)", "Generalised automorphisms counted by rational characteristic polynomials prod (x^d - 1)^{m_d}; lattice realisability and full modular consistency not checked", "The trace reading m_1 = Tr g and its Fricke interpretation are ideas to check"]
+evidence = ["tests/test_intrinsic_core2.py::test_a2_is_an_ansatz", "notes/intrinsic-core-assumptions.md"]
+
+[[result]]
+id = "R127"
+title = "Left faithfulness F is not implied by chirality or right-moving supersymmetry: extra twisted-sector gravitini need not survive the projection, and R090's chiral IV^3 completion (2 net families) violates F; F is a selection whose content is the absence of massless norm-two twisted states"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R090", "R096", "R122", "R124"]
+claim_issue = 256
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Relies on R090's numerical chiral index for the IV^3 completion", "4D N >= 2 supersymmetry implies a non-chiral spectrum (standard literature)"]
+evidence = ["tests/test_intrinsic_core2.py::test_faithfulness_content", "notes/intrinsic-core-assumptions.md", "notes/non-6a-completions.md"]
+
+[[result]]
+id = "R128"
+title = "No positive even lattice of rank 4 whose discriminant exponent divides 6, 12 or 18 carries the strong R046 channel (lightest weights 1/6, 1/3, 1/2 in label classes {1,5}, {2,4}, {3} with an orthogonal trio): 38, 130 and 288 dual lattices, complete search; R046's rank-six lattice (exponent 6) is the positive control; if general, a free internal lattice with the strong channel has rank >= 6, c_R >= 9 and D <= 4"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R039", "R046", "R120"]
+claim_issue = 257
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Toy positive even bosonic lattice as in R039/R046, not the full Narain lattice; bosonised fermions not included", "Complete only for discriminant exponents dividing 6, 12 or 18; rank 5 not searched (irrelevant for a free right side since c_R = 3r/2 in 3Z needs r even)"]
+evidence = ["tests/test_intrinsic_core2.py::test_strong_channel_control_rank_six", "tests/test_intrinsic_core2.py::test_strong_channel_rank_four_exponent_six", "tests/test_intrinsic_core2.py::test_strong_channel_rank_four_exponents_twelve_eighteen_slow", "src/strings4d/channel_rank.py"]
+slow_evidence = ["tests/test_intrinsic_core2.py::test_strong_channel_rank_four_exponents_twelve_eighteen_slow"]
+
+[[result]]
+id = "R129"
+title = "Revised intrinsic chain: P1 derived (R125), A2 an ansatz (R126), F a selection (R127), C is where D = 4 enters (P1 alone also gives m_1 = 2 for N = 4, 8); so D = 4 is an equivalence under A2 (weight 1/6 on the right <=> D = 4 on the left), not a derivation, and the construction is a CHL-type asymmetric orbifold of a Narain torus; with an interacting left internal theory the left-side selection of D disappears unless a block structure is added"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R124", "R125", "R126", "R127", "R128"]
+claim_issue = 258
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Answers referee B objections 1, 3, 4, 5 (notes/verify-core-b.md)", "Interacting left side: only the vacuum-energy condition E_W(g) = -1/N + (D - 2)/24 is formulated, no model built"]
+evidence = ["notes/intrinsic-core-assumptions.md", "tests/test_intrinsic_core2.py"]

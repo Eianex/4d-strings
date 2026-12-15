@@ -834,3 +834,12 @@ your memory, and other models read it.
   - R079: A3⁸ #9 has 18 kernel-1 vacua, all with cubic sources.
   - Next: rigid-hidden-su3 (another hypercharge face or class of #23 that breaks SU(3)_h).
 - a5-close (cbfff9e, integration24), R100 (#251): 20 of 24 original-lattice subgroups closed exactly. The #0/#2 hypercharges with sin² = 3/8 die at FI. A5/A6 is open. The shared `_H` helper had a bug (sl(2) coefficients). Per the owner, the rigid line is not continued.
+- a5-close → R100 (#251), integration24 / PR #252. math-11 → PR #253: singlet coupling survives (1 heavy + 2 massless families); math line closed per the owner.
+- astra-core2 (89ea45f, integration25), R125–R129 (#254–#258). A step back:
+  - Under A2, P1 follows from modular invariance; P1 = balanced/Fricke.
+  - A2 is conceded as an ansatz: counting every invariant direction gives D = 26, 18, 14, 10, and without A2 the left side selects nothing.
+  - F is not derived: IV³ violates F and is still chiral.
+  - D = 4 enters via C (6 divides N: the 2 of the fermion and the 3 of the cubic coupling), so "2 and 3 ⇒ 4D" is an equivalence under A2, not a derivation.
+  - "No 10D parent" is restated as "formulated intrinsically on the world sheet".
+  - R128: no rank-4 lattice carries the strong channel (exponents dividing 6, 12, 18).
+  - Next: astra-core3 (a principle fixing A2; close D = 8; generalise R128).

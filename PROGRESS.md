@@ -4,6 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (tercera entrada) · Núcleo de Astra, parte 2: A2 es un ansatz y la cadena ya no deduce D = 4
+
+**Resultados** (issues #254–#258; *comprobado por código* salvo donde se indica).
+- **R125.** Con A2, la invariancia modular (N·E_g entero) con 6 | N deja cuatro permutaciones (D = 4, 7, 3 y 9 bajo A2). El lado
+  derecho solo admite D ∈ {2, 4, 6, 8}, así que queda 6A y P1 se deduce. P1 coincide con «equilibrada» (Fricke).
+- **R126.** A2 es un ansatz, y se concede. Con todas las direcciones invariantes, las formas uniformes dan D = 26, 18, 14, 10, y 6A
+  da 10, que el lado derecho no admite. Sin A2, el lado izquierdo no selecciona D.
+- **R127** (*argumento físico* más contraejemplo). F no se deduce de la quiralidad: IV³ viola F y es quiral. Sin F vuelve D = 8, que
+  solo está cerrado en Gepner de tipo A.
+- **R129** (*argumento físico*). D = 4 entra por C (6 divide a N: el 2 del fermión y el 3 del acoplamiento cúbico). N = 4 y N = 8
+  también dan dos hebras fijas. Así que «el 2 y el 3 obligan a 4D» es una **equivalencia bajo A2**, no una deducción. La formulación
+  correcta es «intrínseca en la hoja de mundo», no «sin padre de 10D». Con un lado izquierdo interactuante, el lado izquierdo deja de
+  seleccionar D.
+- **R128.** Ninguna red de rango 4 lleva el canal fuerte (exponentes que dividen a 6, 12 o 18). Si vale en general, una red interna
+  libre con canal fuerte fuerza D ≤ 4.
+
+**Siguiente.** Un principio que fije A2 (traza nula, dualidad de Fricke…), cerrar D = 8 para toda teoría con c = 3 y generalizar R128.
+
 ## 16 de diciembre de 2026 (segunda entrada) · No-go en la red original: 20 de 24 casos cerrados
 
 **Resultados** (*comprobado por código*, exacto; R100, issue #251).

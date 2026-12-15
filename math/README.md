@@ -19,6 +19,20 @@ Levent Alpöge said that once they found "the right definition" for an "absolute
 as **the definitive thing**, the one idea all those proofs share. No file is called that, so we reconstructed it from
 which definitions every proof depends on (the core appears in 55 of the 56 statement files).
 
+**The short version (synthesis after part 8, [`notes/math/absolute-shtuka.md`](../notes/math/absolute-shtuka.md)).**
+- **Before:** an integer object (a matrix, a lattice).
+- **After:** the same object modulo every prime p at once.
+- **The price:** whatever is lost modulo ℓ costs log ℓ per unit.
+- **The budget:** the total price is at most the object's size, one real number (a determinant,
+  an entropy, a Gaussian/theta value).
+- **Why:** a nonzero integer is at least 1.
+
+Everything else makes this one rule work in every characteristic. The reductions are built over
+the prime fields, so the Frobenius fixes them. Sizes become Gaussian by a central limit theorem.
+When the object is even and self-dual, what is lost is always a square. The rule itself and the
+square law are **proved in Lean** here. The CLT and Frobenius parts are read off Alpöge's code, not
+compiled. Calling all this "the one idea" is our reading, not a theorem.
+
 **The thing: one way to measure "how much information" that works the same in every arithmetic.**
 
 1. **A dimension that can be any real number.** Think of a vector space, but where a subspace may have dimension 2.7.
@@ -72,7 +86,7 @@ no positivity assumed, so it covers the indefinite Narain lattices of the 4D mod
 models no twisted sector can have 3 ground states (they have 1, 1 and 2), so three families there must come from the
 gauge group, as the model notes found. In the Leech model with 3 families, the three copies carry a group of order 27.
 Alpöge's `star` is now also in Lean for rectangular matrices with general column masses
-(`RectangularStar.lean`).
+(`RectangularStar.lean`) and for matrices of any rank (`LowRankStar.lean`, part 8).
 
 **A flavour symmetry for the three families (part 7).**
 - **The symmetry.** In the Leech model with three families, sliding the internal torus by suitable
@@ -100,10 +114,25 @@ determinant 4, at every open rank, by gluing the sublattice into one of the 24 N
 Twelve more ranks are now settled, and no new splitting appeared. What is left are a few ranks
 where determinants 5–9 must still be ruled out.
 
+**Couplings between the three families (part 8).**
+- **Where couplings come from.** Three twisted strings join by sweeping a small triangle, and the
+  coupling falls exponentially with its area.
+- **The equal-mass coupling of part 7.** The twists forbid any triangle in the planes that carry
+  the families, so it is a pure selection rule. The masses are equal and of normal size.
+- **The other couplings.** Their triangles are equilateral, as in the classic Z3 orbifold. Every
+  "different family" entry costs at least e^{−π√3} ≈ 0.004 (lattice minima: exact computer
+  arithmetic; the area formula: a physical argument).
+- **A possible pattern.** If one of these drives the masses, one family is heavy and two are light,
+  like the real quarks. This is an idea to check: the full sums and prefactors are not computed.
+- **No Δ(54).** The obvious mirror symmetry that would enlarge Δ(27) to Δ(54) flips the model's
+  internal shift, so it is not a symmetry (exact search over 10 368 candidates). The triangle
+  areas themselves are mirror-symmetric.
+- **Lean.** Alpöge's `star` now holds for integer matrices of any rank (`LowRankStar.lean`).
+
 **Open:**
-- `star` for rectangular matrices of lower rank (Lean);
+- converge the coupling sums and compute their prefactors; a full search for the Δ(54) mirror;
 - the det 5–9 cases at the last HN ranks;
-- the actual Yukawa numbers in the Δ(27) model, and whether the group extends to Δ(54);
+- in Lean: "a matrix of rank r has a nonsingular r × r minor", which `star_lowrank` assumes;
 - check with an expert whether the rank lemma and the matrix form of the square theorem are known.
 
 ## The submodules

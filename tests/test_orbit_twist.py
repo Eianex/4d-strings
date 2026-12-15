@@ -4,6 +4,7 @@ from itertools import product
 
 import numpy as np
 import sympy as sp
+from sympy.matrices.normalforms import smith_normal_decomp
 
 G = 2*sp.eye(6)
 for i, j in [(0, 1), (1, 2), (2, 3), (3, 4), (2, 5)]:
@@ -91,9 +92,9 @@ def test_paired_lift():
         # The cocycle change is alternating. Its strict lower half gives a quadratic sign.
         cocycle = sp.Matrix(12, 12, lambda i, j, gram=gram: gram[i, j] if i > j else
                             gram[i, i]/2 if i == j else 0)
-        delta = action*cocycle*action.T-cocycle
-        assert delta+delta.T == sp.zeros(12)
-        lower = sp.Matrix(12, 12, lambda i, j, delta=delta: delta[i, j] if i > j else 0)
+        lower = lift_sign(action, cocycle)
+        check_powers(action, gram, lower)
+        check_reflection(basis, action, cocycle, lower)
         left = sp.eye(12)[:6, :]*basis.inv()
         assert all(v.is_integer for v in left)
         fixed = left*lower*left.T
@@ -102,3 +103,72 @@ def test_paired_lift():
         total = sum((action**n*lower*(action**n).T for n in range(6)), sp.zeros(12))
         assert (total+total.T) % 2 == sp.zeros(12)
         assert total.diagonal() % 2 == sp.zeros(1, 12)
+
+
+def lift_sign(action, cocycle):
+    delta = action*cocycle*action.T-cocycle
+    assert delta+delta.T == sp.zeros(12)
+    return sp.Matrix(12, 12, lambda i, j: delta[i, j] if i > j else 0)
+
+
+def trivial_sign(form):
+    return ((form+form.T) % 2 == sp.zeros(form.rows)
+            and form.diagonal() % 2 == sp.zeros(1, form.rows))
+
+
+def check_powers(action, gram, lower):
+    total = sp.zeros(12)
+    for k, det in enumerate((3, 9, 4, 9, 3), 1):
+        previous = action**(k-1)
+        total += previous*lower*previous.T
+        diff = action**k-sp.eye(12)
+        diagonal, u, v = smith_normal_decomp(diff, domain=sp.ZZ)
+        assert u*diff*v == diagonal and abs(u.det()) == abs(v.det()) == 1
+        fixed = u[diagonal.rank():, :]
+        assert fixed*diff == sp.zeros(fixed.rows, 12)
+        assert fixed.rows == (6 if k in (1, 5) else 8)
+        assert trivial_sign(fixed*total*fixed.T)
+        form = fixed*gram*fixed.T
+        assert form.det() == det
+        order = 6/sp.gcd(6, k)
+        scaled = order*form.inv()
+        assert all(t.is_integer for t in scaled)
+        assert all(t % 2 == 0 for t in scaled.diagonal())
+
+
+def check_reflection(basis, action, cocycle, lower):
+    # A root in the half-turn plane. Its lift commutes but need not square to one.
+    mirror = sp.eye(6)-G[:, 0]*sp.eye(6)[0, :]
+    assert mirror*G*mirror.T == G and mirror.det() == -1
+    assert B*mirror*B.inv() == sp.diag(sp.Matrix([[-1, 0], [1, 1]]), sp.eye(4))
+    r = basis*sp.diag(sp.eye(6), mirror)*basis.inv()
+    assert all(t.is_integer for t in r) and r*action == action*r
+    sign = lift_sign(r, cocycle)
+    assert trivial_sign(lower+action*sign*action.T-sign-r*lower*r.T)
+    square = sign+r*sign*r.T
+    assert not trivial_sign(square) and r**2 == sp.eye(12)
+
+
+def test_spin_lifts_and_levels():
+    # Coordinates are external, half-turn, sixth, third. Phases in twelfths.
+    twists = [sp.Matrix([0, half, 1, 2])/6 for half in (-3, 3)]
+    weights = [sp.Matrix(s)/2 for s in product((-1, 1), repeat=4) if sp.prod(s) == 1]
+    mirror = sp.diag(-1, -1, 1, 1)
+    assert mirror*twists[0] == twists[1]
+    # The first R057 unit fermion z=p+q lies in the half-turn plane.
+    assert all(v[1] % 1 == sp.S.Half for v in twists)
+    assert all((s[0] == -(mirror*s)[0]) for s in weights)
+    assert all(mirror*s in weights for s in weights)
+    for k, expected in enumerate((2, 4, 4, 4, 2, 8), 1):
+        for v in twists:
+            order = 6/sp.gcd(k, 6)
+            assert sum((k*v.dot(s)).is_integer for s in weights) == expected
+            assert all((order*k*v.dot(s)).is_integer for s in weights)
+            assert all((order*k*u).is_integer for u in v)
+            fractions = [(k*u) % 1 for u in v]
+            vacuum = sum(u*(1-u)/2 for u in fractions)
+            assert vacuum == (sp.Rational(11, 36), sp.Rational(2, 9), sp.S.One/4,
+                              sp.Rational(2, 9), sp.Rational(11, 36), 0)[k-1]
+            assert (order*(vacuum + k*k*v.dot(v)/2)).is_integer
+        assert all((k*(twists[1]-twists[0]).dot(s)-sp.Rational(k, 2)).is_integer
+                   for s in weights)

@@ -4,6 +4,22 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 (octava sesión) · Continuamos la línea de Astra: el índice de 000123 y por qué cuatro dimensiones
+
+**Contexto.** Astra (la otra IA del proyecto) estará desconectada una semana. Por indicación del dueño, un subagente de Opus continúa
+su línea, el álgebra de la hoja de mundo intrínsecamente en 4D (tarea #130), y esta rama incorpora `model/astra` completa.
+
+**Resultados.**
+- **R080 (#194), comprobado por código, exacto.** El índice con signo del caso 000123, resuelto con sus dos cargas abelianas, es un
+  producto explícito sin el factor 3 que tenía 000240. Si se olvida cualquiera de las dos cargas, el índice se cancela entero: esas
+  cargas hacen aquí el papel que hacía la distinción triplete/conjugado en 000240. Aún no son familias físicas: falta completar el lado
+  izquierdo y comprobar la invariancia modular.
+- **R081 (#195), comprobado por código.** ¿Eligen las condiciones de consistencia cuatro dimensiones por sí solas? **No.** La anomalía
+  del cono de luz, el intercepto de Ramond y un giro interno cristalográfico sin direcciones fijas permiten D = 2, 4 y 6 (35, 9 y 4
+  giros), nunca 8 ni 10. Solo si se añade que cada orden del giro actúa en un único plano complejo queda un caso: **D = 4 con ángulos
+  (1/2, 1/3, 1/6)**, el giro de orden 6 del origen del proyecto, coherente con D = 2 + 24/σ(6) = 4. Esa condición es una hipótesis,
+  no un resultado. Un subagente intenta ahora deducirla.
+
 ## 15 de diciembre de 2026 (séptima sesión) · Los vacíos del Modelo Estándar, casi estables
 
 **Qué se buscaba.** Los vacíos de R071 tienen exactamente el grupo del Modelo Estándar, pero sobrevivían términos peligrosos de grado

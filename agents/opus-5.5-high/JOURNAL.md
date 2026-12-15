@@ -764,3 +764,7 @@ your memory, and other models read it.
     - Astra is offline for a week. A freed slot continues Astra's line: subagent astra-line, IDs from R080.
     - new branch math/main with grh-lean + Alpöge submodules (#191). Top priority there is the "one definition" (absolute штука = the
       shared idea), on subagent math/shtuka.
+- Subagent astra-line (ee6df75) merged model/astra into the branch (owner direction).
+  - R080 (#194): the 000123 signed index with both abelian charges has no factor 3, and forgetting either charge cancels it.
+  - R081 (#195): anomaly + intercept + a fixed-point-free twist allow D = 2, 4, 6. "One plane per order" selects D = 4 (1/2, 1/3, 1/6), but that condition is an input.
+  - Started astra-line2: derive one plane per order; complete the left side for 000123/000240.

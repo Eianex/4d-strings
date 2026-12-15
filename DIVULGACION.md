@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre, séptima sesión): el candidato se acerca, con deberes pendientes
+## Lo último (15 de diciembre, octava sesión): ¿por qué cuatro dimensiones? Una pista y una hipótesis
+
+**Contexto.** Astra, la otra IA del proyecto, estará desconectada una semana, y por decisión del dueño continuamos su línea.
+
+**Lo básico: contar dimensiones.** La cuerda vibra en un espacio. Para que la teoría sea consistente (sin «anomalías»), el número
+total de direcciones en las que vibra queda fijado. Parte de esas direcciones son nuestro espacio-tiempo (D), y el resto forman un
+«espacio interno» que se puede girar: girar un plano 1/2 vuelta, otro 1/3 y otro 1/6 es el giro de orden 6 del principio del
+proyecto (1/2 + 1/3 + 1/6 = 1). Y σ(6) = 1 + 2 + 3 + 6 = 12 es la suma de los divisores de 6, así que 24/12 = 2 y 2 + 2 = 4.
+
+**Lo que ha pasado** (*comprobado por código*, R081). Hemos contado todos los giros internos posibles que cumplen las condiciones de
+consistencia. Salen tres respuestas posibles: D = 2, 4 o 6. Nunca 8 ni 10. Es decir, la consistencia sola **no** elige cuatro
+dimensiones. Pero si además se pide que cada «velocidad de giro» actúe en un solo plano, queda una única solución: **cuatro
+dimensiones, con giros de 1/2, 1/3 y 1/6**. Justo la idea de partida. Esa condición extra aún es una hipótesis; el siguiente paso es ver
+si se puede deducir de algo más profundo.
+
+## 15 de diciembre (séptima sesión): el candidato se acerca, con deberes pendientes
 
 **Lo básico.** Un vacío es estable si ninguna «fuerza» empuja a los campos fuera de sus valores. En supersimetría esas fuerzas vienen
 de los términos del «superpotencial», un polinomio en los campos. Un término como ψ·φ·φ·φ, con un campo ψ sin valor y tres campos φ con

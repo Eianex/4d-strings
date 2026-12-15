@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 15 de diciembre de 2026 · Cuándo un factor tres desaparece al contar familias
+
+**R067, comprobado por código con aritmética exacta.** Los 6 804 desplazamientos de R065 forman diez órbitas de Weyl. Al identificar también los opuestos quedan siete. Al permitir además traslaciones centrales quedan cuatro clases de fases de raíz. Dos reúnen los 6 720 casos que eliminan los vectores internos. La equivalencia de teorías completas sigue abierta.
+
+Para el representante 000240 ensayamos un nivel izquierdo entero junto a los espinores derechos. Es una prueba de materia fuera del espectro sin masa del modelo simétrico. El saldo de helicidades vale +3 en 108 pesos y −3 en otros 108. Se cancela al reducir cualquiera de los tres bloques a la interacción débil y omitir su carga complementaria. Queda conservar esa carga y comparar con 000123 antes de interpretar el espectro. [Cálculo y límites](notes/shift-orbits.md).
+
 ## 15 de diciembre de 2026 · Cuándo dejan de volver las seis corrientes
 
 **R065, comprobado con aritmética exacta.** Sin traslación izquierda, la supercorriente lleva los fermiones reconstruidos de R064 a seis corrientes. Sus productos con las seis izquierdas tienen rango 36 en la teoría de materia.

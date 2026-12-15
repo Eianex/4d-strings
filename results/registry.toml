@@ -566,3 +566,15 @@ depends_on = ["R062", "R064"]
 claim_issue = 177
 assumptions = ["Exact integer and rational census of left E6 root translations divided by six in the symmetric R062 parent, no further phases", "Right vector shell at zero left bosonic momentum, two gluings and spin lifts, no quotient by Weyl symmetry or claim of full rigidity"]
 evidence = ["tests/test_orbit_twist.py::test_supercurrent_descent", "tests/test_orbit_twist.py::test_left_shift_screen", "notes/shift-screen.md"]
+
+[[result]]
+id = "R067"
+title = "Ten Weyl orbits of R065 residues give four central classes and the order-three representative has a norm-two signed index of three times a product of triplet differences up to sign"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R065"]
+claim_issue = 179
+assumptions = ["E6 root translations modulo six, central quotient only for classifying root phases", "Left squared norm two paired with right spinor squared norm one at 000240, both gluings and lifts, no oscillators or extra phases. Diagnostic outside the symmetric massless shell"]
+evidence = ["tests/test_orbit_twist.py::test_shift_orbits", "tests/test_orbit_twist.py::test_order_three_weight_index", "notes/shift-orbits.md"]

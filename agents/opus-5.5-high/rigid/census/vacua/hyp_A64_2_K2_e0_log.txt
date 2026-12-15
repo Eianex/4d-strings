@@ -1,0 +1,9 @@
+== A64_2 fields 618 anom False embs 3
+  class (colour factor, weak factor) (1, 1)
+  emb 0: H-rank 15; singlets 306, Y-independent D-flat stab (6, 2, 0, (2, 6, 6))
+    k<=0: subspaces 1, Y points 1, capped 0 26s
+    k<=1: subspaces 16, Y points 1, capped 0 32s
+    k<=2: subspaces 122, Y points 2, capped 0 378s
+   (0, Fraction(11, 3), False, (30, 30, 1)) 1
+   (0, Fraction(5, 3), False, (20, 20, 0)) 1
+done 378s

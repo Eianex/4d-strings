@@ -773,3 +773,9 @@ your memory, and other models read it.
   - R083 (#199): completing the left side on N(E6⁴) is consistent, but only the untwisted part of the R067/R080 index is physical.
   - R084 (#200): Gepner products allow D up to 8.
   - Started astra-line3 (other completions, asymmetric twists, distinct labels; IDs from R085).
+- astra-line3 (c56d179), R085–R088 (#202–#205).
+  - The R083 reading holds across completions.
+  - Asymmetric twists need the Weyl restriction.
+  - Distinct labels follow from parity (R087), so only Z6-II in D = 4 without E6. The order six is the only input left.
+  - 000123 completed: one net SM-like family.
+  - Started astra-line4 (derive the order six; a non-6A completion; IDs from R089).

@@ -1607,3 +1607,25 @@ evidence = [
   "tests/test_twistor_k3.py::test_gepner_cubic_point",
   "notes/twistor-k3.md",
 ]
+
+[[result]]
+id = "R160"
+title = "WL three-family model 14, embedding (1,2), k_Y = 17/3: 3 families, unbroken group exactly SM, integer colour-singlet charges, 18 conflict-free vevs cancel FI, no cubic or quartic source (first at degree 5)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 277
+evidence = ["tests/test_rigid_wl_other_models.py::test_model_14_k_y_seventeen_thirds_vacuum_has_no_hidden_group_and_no_source_below_degree_5", "notes/rigid-wl-other-models.md"]
+assumptions = ["faces with at most 2 free roots; sin2 theta_W = 3/20 at the string scale, running not computed"]
+
+[[result]]
+id = "R161"
+title = "WL model 10: D-terms cannot break below SU(5) for any hypercharge (exact Farkas certificate)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 277
+evidence = ["tests/test_rigid_wl_other_models.py::test_model_10_su5_wall_is_exact_and_independent_of_the_hypercharge", "notes/rigid-wl-other-models.md"]
+

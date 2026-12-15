@@ -864,3 +864,9 @@ your memory, and other models read it.
   - K3 alone gives D = 6; D = 4 needs K3 × (c = 3), i.e. CHL.
   - The cubic Gepner witness assumes a trivial action on the two twisted-sector states.
   - Next: the Gepner genus with the witness inserted; K3 × hexagonal T² against Z₆-II.
+- wl-other-models (4dc5b38, integration29), R160–R161 (#277):
+  - Model 14 (1,2) at k_Y = 17/3: exactly the SM, no hidden group, integer charges, FI cancelled, first sources at degree 5.
+  - Model 10's SU(5) wall is exact.
+  - Float-only verdicts: models 6, 7, 8, 12.
+  - The WL line is closed per the owner (not replaced).
+

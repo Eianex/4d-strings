@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, quinta entrada): la superficie K3 une dos supuestos en uno
+## Lo último (16 de diciembre, sexta entrada): cierre de los modelos con «líneas de Wilson»
+
+**Lo básico.** Una línea de Wilson es un «hilo» de campo gauge enrollado en una dimensión extra; al dar la vuelta, rompe una simetría
+grande en otras más pequeñas, como el Modelo Estándar SU(3) × SU(2) × U(1). Llevábamos días revisando 15 modelos de este tipo con 3
+familias de partículas.
+
+**Lo que ha pasado** (*comprobado por código*, exacto, R160–R161). El mejor nuevo es el modelo 14 con una hipercarga concreta: da
+exactamente el grupo del Modelo Estándar, sin ninguna fuerza oculta extra, 3 familias y cargas enteras en las partículas sin color. Las
+interacciones peligrosas que podrían desestabilizarlo no aparecen hasta productos de 5 campos, así que son muy débiles. El ángulo de
+mezcla débil sale 3/20 en la escala de la cuerda; el valor medido (≈ 0,23) es a baja energía y falta calcular cómo cambia por el camino.
+Otro modelo (el 10) queda demostrado atascado en SU(5), una simetría más grande que la del Modelo Estándar.
+
+**Qué significa.** Esta línea, que no es la principal (la de Astra hacia 4 dimensiones), se cierra aquí como pidió el dueño, con un
+candidato limpio apuntado para el futuro.
+
+## 16 de diciembre (quinta entrada): la superficie K3 une dos supuestos en uno
 
 **Lo básico.** K3 es una superficie de 4 dimensiones reales muy estudiada en matemáticas y en cuerdas. Sus «agujeros» de todas las
 dimensiones suman 24: 1 + 22 + 1 = 24, el mismo 24 que las vibraciones transversas de la cuerda (26 − 2 = 24). Un giro de 6 pasos de K3

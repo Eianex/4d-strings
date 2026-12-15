@@ -434,3 +434,15 @@ depends_on = ["R050"]
 claim_issue = 149
 assumptions = ["Integral odd extension by the three R050 momenta, chiral free boson Wick products and bilinear sign cocycle", "Partial stress tensor only, no modular completion or selection of critical dimension"]
 evidence = ["tests/test_intrinsic_fusion.py::test_odd_current_closure", "notes/current-closure.md"]
+
+[[result]]
+id = "R052"
+title = "Rank-nine spin and ternary glue separate, with one half-flow-local isotropic line and a characteristic-charge obstruction on the R051 thirteen-plane"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R051"]
+claim_issue = 151
+assumptions = ["Saturated R051 planes and even lattice characters, index-three even extensions", "Half-flow by J/2 must reproduce the entire odd lattice parity without external dressing"]
+evidence = ["tests/test_spin_glue.py::test_spin_glue", "tests/test_spin_glue.py::test_spin_modular_action", "tests/test_spin_glue.py::test_thirteen_characteristic_bound", "notes/spin-glue.md"]

@@ -223,6 +223,12 @@ def _rational_row(v) -> sp.Matrix:
     return sp.Matrix([[sp.nsimplify(Fraction(float(x)).limit_denominator(360)) for x in v]])
 
 
+@cache
+def _anti_isometry(gk: tuple[int, ...]):
+    """find_anti_isometry for the plane Gram matrix gk (cached: it only depends on gk)."""
+    return find_anti_isometry(sp.Matrix(2, 2, list(gk)), right_lattice()[0])
+
+
 class RigidModel(GluedModel):
     """Gamma = glue(L ∩ F^perp, (A2 + D4)(-1)) for a Niemeier lattice L (24 x 24 basis rows in root
     coordinates with left form `form`) and a plane F = span(ku, kw) with Gram A2(2); g acts
@@ -234,7 +240,7 @@ class RigidModel(GluedModel):
         self.gk = kb * form * kb.T
         assert self.gk in (sp.Matrix([[4, -2], [-2, 4]]), sp.Matrix([[4, 2], [2, 4]]))
         self.gn, self.theta = right_lattice()
-        self.chi = find_anti_isometry(self.gk, self.gn)
+        self.chi = _anti_isometry(tuple(int(x) for x in self.gk))
         assert self.chi is not None
         gki = self.gk.inv()
         gens = []

@@ -110,4 +110,15 @@ def test_other_family_numbers(s2, s3, fam):
 @pytest.mark.skipif(not SLOW, reason="whole two-copy scan, about 1.5 h (STRINGS4D_SLOW=1)")
 def test_whole_two_copy_scan():
     got = Counter(run(s2, s3)[0] for s2, s3, _, _ in two_copy_jobs())
-    assert (-3, -3) in got and sum(got.values()) == 389
+    assert got == SCAN
+    assert all((s-t) % 3 == 0 for s, t in got)          # observed: s = t mod 3
+
+
+# The whole scan (two workers, scratch run of 15 Dec 2026): (s, t) -> number of points.
+SCAN = {(0, 0): 67, (-2, -2): 60, (-1, -1): 49, (1, 1): 39, (-4, -4): 36, (-3, 0): 30,
+        (0, -3): 30, (-6, 0): 18, (0, -6): 18, (-3, -3): 12, (-6, -6): 6, (-1, -4): 6,
+        (-4, -1): 6, (-2, 1): 6, (1, -2): 6}
+
+
+def test_scan_table_is_complete():
+    assert sum(SCAN.values()) == len(two_copy_jobs())

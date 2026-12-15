@@ -1175,3 +1175,16 @@ depends_on = ["R096", "R089", "R085", "R083", "R090"]
 claim_issue = 225
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Only N(E6^4) with copy 1 untouched and one W(E6) class per copy (copy 0 of class D4 or 4A1 for the A2(2) plane); no copy permutations, no other Niemeier lattices", "Consistency = R083 lattice checks, vacuum energies matched to 6A mod 1/n_k, trivial lift signs, integral chiral index with GS anomaly form; not a full partition function; twisted traces float64 rounded (tol 1e-6)"]
 evidence = ["tests/test_non_uniform_left_twists.py::test_vacuum_matched_census", "tests/test_non_uniform_left_twists.py::test_non_uniform_twists_are_consistent", "tests/test_non_uniform_left_twists.py::test_other_non_uniform_twists_fail", "tests/test_non_uniform_left_twists.py::test_non_uniform_spectra", "tests/test_non_uniform_left_twists.py::test_the_three_readings_agree_only_for_uniform_shapes", "notes/non-uniform-left-twists.md"]
+
+[[result]]
+id = "R099"
+title = "Three net families are reachable: with the visible shift 000123 and a hidden shift on copies 2 and 3 (E6 Kac labels (1,0,1,0,0,0) and (0,1,0,0,1,1), level matched together), the completion has hidden SO(8) x SU(5) x SU(4) x U(1)^5, is anomaly free up to Green-Schwarz in all 22 charges and has 3 net quark doublets for each SU(2); over all 389 two-copy class-zero shifts the net doublets (s, t) take 15 values (per SU(2): 0, +-1, 2, 3, 4, 6; never 5) with s = t mod 3"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R095", "R097", "R092", "R091", "R088"]
+claim_issue = 227
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Every Weyl left twist is a left shift (R092), so the scan covers those completions; only class-zero Kac shifts on copies 2 and 3, copy 0 unshifted, no glue classes", "Families = net quark doublets (R088 convention), chiral index only; the 3-family SM colour reading (one SU(2) broken) is heuristic; no hypercharge or leptons; s = t mod 3 observed, not derived; twisted traces float64 rounded (tol 1e-6)"]
+evidence = ["tests/test_three_family_shift.py::test_kac_census", "tests/test_three_family_shift.py::test_three_families", "tests/test_three_family_shift.py::test_other_family_numbers", "tests/test_three_family_shift.py::test_whole_two_copy_scan", "notes/three-family-scan.md"]
+slow_evidence = ["tests/test_three_family_shift.py::test_whole_two_copy_scan"]

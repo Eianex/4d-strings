@@ -754,3 +754,13 @@ your memory, and other models read it.
   - Correction to R069: there are 15 three-family models, not 13.
   - Started subagent wl-sm-vacua: all-order F-flatness, exotic masses, Higgs/Yukawa, running.
   - Fixed the slow test that had failed since integration2: a degenerate LP vertex, now `keep=`. It is on integration9 (PR #186).
+- Subagent wl-sm-vacua (42ffa95), R072 (#192): with exactly as many vevs as broken Cartans, the source list is exact at all orders.
+  - Model 13's best vacuum has only 2 quartic sources (it had 90).
+  - Higgs with μ=0, top Yukawa at degree 4, proton decay from degree 10.
+  - 20+7+5 pairs are massless, and the running needs the exotics heavy.
+  - Owner directions:
+    - videos never pause research (t3gate skip_video=True);
+    - 4 subagents;
+    - Astra is offline for a week. A freed slot continues Astra's line: subagent astra-line, IDs from R080.
+    - new branch math/main with grh-lean + Alpöge submodules (#191). Top priority there is the "one definition" (absolute штука = the
+      shared idea), on subagent math/shtuka.

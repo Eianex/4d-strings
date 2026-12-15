@@ -4,6 +4,28 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 (séptima sesión) · Los vacíos del Modelo Estándar, casi estables
+
+**Qué se buscaba.** Los vacíos de R071 tienen exactamente el grupo del Modelo Estándar, pero sobrevivían términos peligrosos de grado
+alto (4, 5 y 7). Aquí se intentó eliminarlos y se calculó la física que sale: Higgs, Yukawas, desintegración del protón, exóticos y
+la evolución de sin²θ_W (R072, issue #192, trabajo de un subagente).
+
+**Resultados.**
+- **Lista exacta a todos los órdenes** (*argumento exacto*). Si el vacío tiene justo tantas vevs independientes como direcciones de
+  Cartan rotas, ningún término se puede formar solo con vevs. Entonces la lista de términos peligrosos es finita y se calcula
+  exactamente, a cualquier grado.
+- **Modelo 13, mejor vacío** (*comprobado por código, exacto*). Un vacío nuevo de 18 vevs deja exactamente el Modelo Estándar y tiene
+  **solo dos términos peligrosos a cualquier orden**, ambos de grado 4 (el antiguo tenía 90). No se han podido eliminar del todo
+  con 18 vevs (*búsqueda numérica*; con 19 o más vevs queda abierto).
+- **Física del modelo 13** (*exacto, con las reglas de selección*): hay Higgs ligeros con μ = 0 a todos los órdenes; el Yukawa del top
+  aparece en grado 4; los operadores de desintegración del protón no aparecen hasta grado 10 y 13. Pero 20 pares de singletes con carga,
+  7 de dobletes y 5 de tripletes se quedan sin masa.
+- **Modelo 12:** el Yukawa del top es un término cúbico, pero también lo son términos que desintegran el protón rápidamente, salvo que
+  sus coeficientes se anulen. Queda abierto.
+- **sin²θ_W a la escala del Z** (*heurístico, un lazo*): con k_Y = 5/3 y el contenido del MSSM sale 0,217 (0,228 con un par de Higgs
+  más), cerca del 0,231 medido. Con el espectro ligero real de los modelos, los acoplamientos explotan antes de la escala de la cuerda,
+  así que la mayoría de los exóticos tienen que ser pesados.
+
 ## 15 de diciembre de 2026 (sexta sesión) · Primeros vacíos rígidos con exactamente el grupo del Modelo Estándar y tres familias
 
 **Qué se buscaba.** R069 encontró modelos rígidos nuevos (redes con líneas de Wilson) con tres familias en una inmersión regular. Aquí

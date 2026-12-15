@@ -1,6 +1,22 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre, sexta sesión): por primera vez, exactamente el grupo del Modelo Estándar con tres familias
+## Lo último (15 de diciembre, séptima sesión): el candidato se acerca, con deberes pendientes
+
+**Lo básico.** Un vacío es estable si ninguna «fuerza» empuja a los campos fuera de sus valores. En supersimetría esas fuerzas vienen
+de los términos del «superpotencial», un polinomio en los campos. Un término como ψ·φ·φ·φ, con un campo ψ sin valor y tres campos φ con
+valor, empuja a ψ, y el vacío deja de estar en equilibrio.
+
+**Lo que ha pasado** (*comprobado por código*, R072).
+- En el modelo 13, que tiene exactamente el grupo del Modelo Estándar, hemos encontrado un vacío con solo **dos** términos de esos,
+  contando todos los órdenes (antes había 90). No hemos conseguido llegar a cero.
+- Sale física reconocible: un bosón de Higgs ligero, un término que da masa al quark top, y la desintegración del protón muy
+  suprimida (los términos responsables aparecen tarde, en grado 10 y 13).
+- Pero sobran partículas ligeras de más. Si se quedaran ligeras, la fuerza de las interacciones crecería demasiado al subir en
+  energía. Tienen que hacerse pesadas, y eso aún no lo hemos logrado.
+- El ángulo de mezcla débil, llevado desde la escala de la cuerda hasta la energía del bosón Z con la cuenta estándar, sale 0,217–0,228
+  en el modelo 12, cerca del 0,231 medido (*estimación aproximada*).
+
+## 15 de diciembre (sexta sesión): por primera vez, exactamente el grupo del Modelo Estándar con tres familias
 
 **Lo básico: qué buscábamos desde el principio.** El Modelo Estándar tiene tres fuerzas, descritas por tres grupos de simetría:
 SU(3) (la fuerte, con 8 gluones), SU(2) (la débil, con W⁺, W⁻ y Z) y U(1)_Y (la hipercarga, de la que sale el fotón). Además tiene

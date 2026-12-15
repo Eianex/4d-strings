@@ -1,4 +1,4 @@
-# The absolute штука: the before-and-after idea, as it stands after parts 1–9
+# The absolute штука: the before-and-after idea, as it stands after parts 1–10
 
 **Status:** a synthesis. Every claim carries its label (`AGENTS.md` §4):
 - `formal`: proved in Lean in this repository, with no `sorry`.
@@ -16,7 +16,7 @@ is not a theorem.
 [part 3](one-definition-part3.md), [part 4](one-definition-part4.md),
 [part 5](one-definition-part5.md), [part 6](one-definition-part6.md),
 [part 7](one-definition-part7.md), [part 8](one-definition-part8.md),
-[part 9](one-definition-part9.md).
+[part 9](one-definition-part9.md), [part 10](one-definition-part10.md).
 
 "Shtuka" here is the Russian word *штука*, "the thing", as the owner reads Alpöge's phrase. It is
 the one pattern the proofs share, not (only) Drinfeld's technical notion.
@@ -151,8 +151,12 @@ interface counts and dominators `numerical`, meanings `heuristic`). Four refinem
    one declaration: the **Witt-coordinate zero lemma with explicit bounds** (`w439130.w041746`,
    `w873140.w794403`). 3 more pass through explicit abc (`w873140.v942309`), which itself rests on
    the zero lemma. Seven files avoid the zero lemma altogether: the RH side (×4) and relative and
-   number-field abc (×3), which use the ground model's `Flat` geometry or go straight to the
-   construction.
+   number-field abc (×3). Part 10 read the `Flat` route: "flat to order m" means "the m-jet is
+   integral", the different ideal is the price (δ^{m³}·x is flat), and a Siegel lemma over number
+   fields is the budget. It is the **derivative (Mason–Stothers) technique** applied to the same
+   inequality: Ω_{𝓞_F/ℤ} has order |disc F|, which gives the log|disc F| term of relative abc. A
+   second technique for "after" (differentiate instead of reduce mod p), **not a second idea**
+   (`heuristic`, part 10 §2).
 3. **Finite versus absolute.** `EffectiveSubspace` (Schmidt) uses no model, degree or `star`. Its
    ingredients are the same inequality in finite dimension:
    - before: a lattice;
@@ -161,7 +165,9 @@ interface counts and dominators `numerical`, meanings `heuristic`). Four refinem
    - budget: Minkowski;
    - plus Cauchy–Binet and Witt-determinant levels.
 
-   **The штука is the inequality; the absolute model is its asymptotic amplifier.**
+   **The штука is the inequality; the absolute model is its asymptotic amplifier.** Part 10
+   proves the ℤ-form in Lean (`FiniteShtuka.lean`): the left side of `star` is a log-index, and a
+   lattice whose log-index is below the box's log-volume has a short vector (Siegel/Minkowski).
 4. **Squares come with theta functions.** The square law shows up at statement level exactly where
    Siegel theta functions do: Torsion, Lang–Silverman, Height, Zilber–Pink ×2. There
    h² = det(Cτ + D) and |det(Cτ + D)|²·det Im γτ = det Im τ. In grh-lean it is the Gram
@@ -180,6 +186,9 @@ Fit: 40 statements fully, 1 partly (`EffectiveSubspace`), 0 not at all.
 - the ½·I rank lemma;
 - a rank-r matrix has a nonsingular r × r minor, so `star_lowrank_rank` has no side hypothesis
   (`NonsingularMinor.lean`, part 9);
+- the finite штука: reduction mod prime powers has index ≤ Π p^a, the left side of `one_star` /
+  `star_lowrank_rank` is ≤ the log-index of a lattice ≤ log Hadamard, and if that is below
+  n·log(B + 1) the lattice has a nonzero vector with ‖·‖∞ ≤ B (`FiniteShtuka.lean`, part 10);
 - the square theorem: group form, matrix form, lattice form.
 
 **Read off the source but not compiled here** (`heuristic` for meaning, `numerical` for paths):
@@ -204,7 +213,9 @@ Fit: 40 statements fully, 1 partly (`EffectiveSubspace`), 0 not at all.
 **Open (`conjecture` or not done):**
 - whether the mod-1 Euclidean "spectral point" of `w026558` is new (part 3);
 - whether the matrix form of the square theorem is in the literature;
-- what the 7 files without the zero lemma use instead: is the `Flat` route a second idea?
+- ~~is the `Flat` route a second idea?~~ Part 10: no, the same inequality with derivations
+  (Kähler differentials, price = the different) instead of reduction mod p (`heuristic`);
+- the number-field form of the finite штука (𝓞_K, N𝔭^a, successive minima) in Lean;
 
 ## 4. What it predicts for the 4D-strings lattices
 
@@ -225,6 +236,9 @@ For Z6 those primes are 2 and 3 only.
 | Possible pattern: one heavy family, two light near-degenerate ones | `idea to check` | part 8 §1.4 |
 | ~~No Δ(54)~~ (part 8 searched only sign flips). The full centraliser (order 62 208) has −1 on the families fixing the shift, so **Δ(54) exists**, but every such element rotates the supercharge (60°/180°/300°) or reverses the right torus: an R- or CP-type symmetry, not flavour | `numerical` (exact) + `heuristic` (CFT lift) | part 9 §2 |
 | An order-3 shear of the family labels is purely left-moving and gauge-trivial, so the flavour group is at least **Δ(27) ⋊ ℤ3** (order 81) | `numerical` (lattice) + `heuristic` (CFT) | part 9 §2.3 |
+| With the shear and the mirror, the 9 family classes fall into orbits 1 + 2 + 6, exactly part 8's three groups; the family group is ℤ3 ≀ ℤ3 (order 81) on the three families | `numerical` (exact) | part 10 §3.1–3.2 |
+| The shear splits the 3 Δ(27) couplings of T1T1T4/T2T2T2 into a singlet and a doublet with different ℤ3 charges: only one of them survives (one massive family, or two degenerate ones), depending on a cocycle phase not computed | exact group theory + `heuristic` dictionary | part 10 §3.3 |
+| Every Δ(54) mirror gives W an odd power of e^{iπ/3}: the mirror is locked to a ℤ6 R-symmetry | `numerical` (exact angles) | part 10 §3.4 |
 | HN polygons: no sublattice destabilises the gauge lattices at the certified ranks | `literature` + `numerical` | parts 4–7 |
 
 **The 4D reading of the pattern** (`heuristic`):
@@ -242,8 +256,8 @@ For Z6 those primes are 2 and 3 only.
 1. **Converge the instanton theta sums** in the Leech model (Poisson in the Φ6 directions). Then
    compare the size side with a `star`-type bound for the coupling matrix. Is the Yukawa matrix
    itself an instance of `one_star`, with Σ log ℓ·(rank lost mod 3) ≤ log |det Y|?
-2. **The order-81 flavour group**: its action on the T1T2T3/T1T1T4 coupling classes, and the
-   R-charges of the superpotential under the Δ(54) ℤ2.
+2. **The cocycle lift** of the shear and the mirror on the twisted ground states: it decides
+   which of the singlet/doublet couplings survives and gives the field R-charges (part 10 §4).
 3. **Ask an expert** (#191):
    - the matrix square theorem;
    - the Q8/SL(2, 3) structure of the g³ states;

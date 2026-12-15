@@ -19,7 +19,7 @@ Levent Alpöge said that once they found "the right definition" for an "absolute
 as **the definitive thing**, the one idea all those proofs share. No file is called that, so we reconstructed it from
 which definitions every proof depends on (the core appears in 55 of the 56 statement files).
 
-**The short version (synthesis after part 9, [`notes/math/absolute-shtuka.md`](../notes/math/absolute-shtuka.md)).**
+**The short version (synthesis after part 10, [`notes/math/absolute-shtuka.md`](../notes/math/absolute-shtuka.md)).**
 - **Before:** an integer object (a matrix, a lattice).
 - **After:** the same object modulo every prime p at once.
 - **The price:** whatever is lost modulo ℓ costs log ℓ per unit.
@@ -155,9 +155,37 @@ symmetries that commute with the twist (exact computer arithmetic).
 - **Lean.** Every rank-r integer matrix has a nonsingular r × r minor, so Alpöge's `star` now
   holds for any integer matrix with no extra hypothesis (`NonsingularMinor.lean`).
 
+**The finite штука in Lean, the "Flat" route, and what the order-81 group does (part 10,
+[`notes/math/one-definition-part10.md`](../notes/math/one-definition-part10.md)).**
+- **Lean.** The finite-dimensional version is now proved (`FiniteShtuka.lean`). Reduce ℤⁿ modulo
+  prime powers p^a: the vectors that become zero form a sublattice whose index is at most Π p^a.
+  If that price is smaller than the number of points in a box, (B + 1)ⁿ, two points of the box
+  have the same reduction, and their difference is a short nonzero vector (Siegel's lemma, the
+  pigeonhole form of Minkowski). For a lattice Aℤⁿ, the left side of `one_star` is at most the
+  log of the index, which is at most the log of Hadamard's bound. So `star`'s "price" is the
+  log-index of a lattice.
+- **The second route is the same idea.** The abc proofs that avoid the auxiliary-polynomial zero
+  lemma use derivatives instead of reductions mod p. Kähler differentials are killed by the
+  "different" of the number field, which has size |disc F|. That is where the log|disc F| term of
+  relative abc comes from. It is the polynomial abc proof by differentiation (Mason–Stothers),
+  applied to the same price/budget inequality: a second technique, not a second idea (reading of
+  the source).
+- **Family symmetry.** The order-81 group is "each family has its own cube-root phase, plus the
+  cyclic shift". Together with the mirror, it groups the 9 coupling classes into 1 + 2 + 6.
+  That is exactly the pattern of sizes found in part 8, so that pattern is symmetry, not
+  accident.
+- **It cuts the couplings.** It splits the three allowed couplings of T1·T1·T4 into one plus two
+  with different charges. Only one kind can survive: either one massive family, or two degenerate
+  ones (exact group theory; which one needs a phase we have not computed).
+- **The mirror is an R-symmetry.** The Δ(54) mirror always multiplies the superpotential by an odd
+  power of e^{iπ/3} (exact angles). It is an R-symmetry, as in the "eclectic" flavour groups of
+  string models.
+
 **Open:**
 - converge the coupling sums and compute their prefactors;
-- what the order-81 group does to the coupling patterns; the R-charges under the Δ(54) mirror;
+- the phases of the shear and the mirror on the twisted ground states (cocycle lift): they decide
+  which couplings survive and give the R-charges;
+- the number-field form of the finite штука, and Mason–Stothers, in Lean;
 - the det 5–9 cases at the last HN ranks;
 - check with an expert whether the rank lemma and the matrix form of the square theorem are known.
 

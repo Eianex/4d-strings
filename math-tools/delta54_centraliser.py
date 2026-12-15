@@ -220,6 +220,9 @@ def run() -> dict:
         res[f"{name}: left-only with tau = 1"] = len(good)
         res[f"witness {name}"] = element(good[0] if good else sts[0]) if sts else None
     res["witness"] = res["witness -1"]
+    # part 10: (action on M1, right-moving plane angles) over Stab(h); None = CP-type
+    res["stab(h): (M1, angles)"] = {
+        (st[0], plane_angles(np.array(st[2]).reshape(6, 6), theta_r, ri.gram)) for st in fix}
     return res
 
 
@@ -241,6 +244,32 @@ class _restriction:
         x = self.b.dot(t).dot(self.p)
         assert all(int(v) % self.d == 0 for v in x.flatten())
         return np.array([[int(v) // self.d for v in row] for row in x], dtype=np.int64)
+
+
+def plane_angles(s: np.ndarray, theta: np.ndarray, gram: np.ndarray) -> tuple | None:
+    """(β6, β3, β2) in degrees: the rotation angles of σ_R on the Φ6, Φ3 and Φ2 planes of R ⊗ ℝ,
+    with the orientation of the Φ3/Φ6 planes fixed by θ (θ rotates by +360°/d) and the Φ2 plane
+    oriented by the Gram form (θ = −1 there, so that orientation is a convention). None for an
+    orientation-reversing σ_R. Part 10 uses it for the R-charges of the superpotential."""
+    import math
+
+    import scipy.linalg as sl
+    i6 = np.eye(6)
+    polys = {6: theta @ theta - theta + i6, 3: theta @ theta + theta + i6, 2: theta + i6}
+    beta = {}
+    for d, k in polys.items():
+        b = sl.null_space(k.T).T                                  # rows v with v k = 0
+        x = (b @ s) @ np.linalg.pinv(b)
+        if np.linalg.det(x) < 0:
+            return None
+        if d in (3, 6):
+            phi = 2 * math.pi / d
+            j = ((b @ theta) @ np.linalg.pinv(b) - math.cos(phi) * np.eye(2)) / math.sin(phi)
+        else:
+            c = np.linalg.inv(np.linalg.cholesky(b @ (-gram if gram[0, 0] < 0 else gram) @ b.T))
+            j = np.linalg.inv(c) @ np.array([[0.0, 1.0], [-1.0, 0.0]]) @ c
+        beta[d] = round(math.degrees(math.atan2(-np.trace(x @ j) / 2, np.trace(x) / 2))) % 360
+    return beta[6], beta[3], beta[2]
 
 
 def susy_phase(s: np.ndarray, theta: np.ndarray, gram: np.ndarray) -> int | None:

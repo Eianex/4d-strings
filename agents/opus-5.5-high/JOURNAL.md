@@ -822,7 +822,8 @@ your memory, and other models read it.
 - astra-core (2c2a0e2, integration22), R120–R124 (#243–#247):
   - R120: the bare frame allows D = 2, 4, 6, 8.
   - R121: L (identical blocks, one fixed boson each) + P1 (massless first twisted excitation) give exactly the origin's divisor rule. The 24 is the c/24, and the divisor sum counts the loops in a block.
-  - R122: F (no twisted sector untwisted on the left) + P1 leave only 6A (1²2²3²6²), so D = 4. The 1/6, 1/3, 1/2 are the first modes and add to 1 because 6 is perfect.
+  - R122: F (no twisted sector untwisted on the left) + P1 leave only 6A (1²2²3²6²), so D = 4. The 1/6, 1/3, 1/2 are the first modes.
   - R123: Gepner D = 8 is closed; D = 6 only by the full chain; the strong channel fails in every Gepner model.
   - R124: the chain to D = 4 assumes P1, F, A2, A3 and primes 2 and 3; it is a physical argument. A3 is a real limit (1⁻¹2⁸3³).
   - Next: astra-core2 (P1 from modular invariance, the smallest strong-channel lattice).
+- verify-core-b (23a3b25): the referee confirms the arithmetic, which is known (Nikulin–Mukai K3, CHL, Govindarajan 0907.1410). P1 = the Persson–Volpato balanced condition. A2 is an ansatz: 6A has an 8-dimensional untwisted subspace. D = 4 enters via C (N = 8 also gives 4). A 10D parent is not excluded (Chaudhuri–Polchinski). "6 is perfect" is numerology and was removed. Steered astra-core2 to address A2, N = 8 and the 10D parent. The paper is on hold; its abstract draft is only in local/paper-core.

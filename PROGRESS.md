@@ -19,14 +19,25 @@ mundo sin suponer un padre de 10 dimensiones (issues #243–#247).
   cuenta los bosones de un bloque.
 - **R122.** La condición F (ningún sector torcido parece sin torcer a la izquierda) sustituye la identificación de R089. Con F y P1
   solo queda el patrón 6A (1²2²3²6²), es decir D = 4. Sus potencias reproducen 26 → 10 → 8 → 4. Los primeros modos son 1/6, 1/3 y
-  1/2, que suman 1 porque 6 es perfecto.
+  1/2.
 - **R123.** En Gepner, D = 8 queda cerrado. D = 6 solo se excluye con la cadena completa. La versión fuerte del canal (pesos mínimos)
   falla en todos los modelos de Gepner.
 - **R124.** La cadena completa con sus supuestos: P1, F, A2 (los bosones del espacio-tiempo son exactamente los fijos), A3 (el giro es
   una permutación genuina de bosones libres) y los primos 2 y 3. A3 es un límite real: el giro generalizado 1⁻¹2⁸3³ también pasa P1.
 
-**Siguiente.** Deducir P1 de la invariancia modular completa, hallar la red mínima del canal fuerte y sustituir A3 por una teoría
-interactuante.
+**Revisión de árbitro independiente** (`notes/verify-core-b.md`, rama verify-core-b). Los cálculos se reproducen. Pero:
+- la aritmética es conocida (puntos fijos de Nikulin–Mukai en K3, CHL y Govindarajan arXiv:0907.1410);
+- P1 es la condición «equilibrada» o de Fricke de Persson–Volpato (arXiv:1504.07260);
+- **A2 es un ansatz**: 1²2²3²6² tiene un subespacio no torcido de dimensión 8, no 2;
+- D = 4 entra por C, el peso 1/6, y N = 8 (1²2·4·8²) también da D = 4;
+- una permutación de bosones compactos es un orbifold asimétrico de un toro, así que no excluye un padre de 10D (Chaudhuri–Polchinski,
+  hep-th/9506048);
+- «6 es perfecto» es numerología, y se ha retirado.
+
+Estado: *argumento físico* con un ansatz discutible.
+
+**Siguiente.** Responder a A2 (por qué 2 y no 8 direcciones), deducir P1 o F de la invariancia modular y hallar la red mínima del
+canal fuerte.
 
 ## 15 de diciembre de 2026 (decimocuarta sesión) · Línea de Astra, parte 7: sin hipercarga en los puntos de tres familias
 

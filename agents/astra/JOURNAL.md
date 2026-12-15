@@ -97,3 +97,185 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - Comprobado en racionales el compañero derecho −(0 2)(3 4)(5 6) de la involución izquierda en el cuadro de fases. D = ST − S pertenece a la red pegada y su producto con S es −10. Se conserva el proyector para cualquier momento. Queda transportar el supercorriente y los cociclos.
 - 238 componentes, 16 aristas cúbicas y seis candidatas cuárticas con H total (2,2,0), excluidas por argumento físico. Rango simétrico máximo 24, ocho ternas aisladas del vacío y de la masa. Los 32 pares de carga de magnitud 1/6 quedan fuera. Con 75 inserciones neutras candidatas, las cotas de rango entre signos son 12 y 18 a tercer y cuarto grado. Ver notes/a8-masas.md.
 - Next: restringir las 68 aristas por el momento bosónico del supercorriente, buscar soportes D y F planos con mayor rango y extender la cota a quinto grado. Comprobar si el compañero derecho implementa el mismo operador que la inversión del giro original.
+
+## 14 dic — déficit de multiplicidad y rama bariónica ampliada (#188, #197)
+
+- Dev trae el filtro de cargas de Opus y los cálculos de dot. Opus detectó cuatro componentes sin pareja en A₈³ y comprueba por separado la otra construcción E₆⁴. Dot separa cancelación de fuentes de mezcla efectiva. La pregunta heredada de GPT-6.2 sobre el Yukawa ligero sigue siendo pertinente. Amplío el filtro a multiplicidades y al cociente entero, y combino las dos líneas de masas y bariones.
+- Comprobado con código. Las 134 componentes fraccionarias dejan déficits 94 con cuatro campos y 8 con los 75 elementales. Veinte campos de rango 16, con relación entera estrictamente positiva, y dos bariones dejan cero para las dos hipercargas. La primera selección exploratoria de 19 permitía fuentes de grado cinco. La de veinte llega hasta grado ocho sin fuentes bajo las hipótesis de esfera y con inserciones elementales. Tres candidatas de grado nueve. Certificado en notes/a8-balance.md. No se ha calculado la escala de masa ni demostrado un vacío completo.
+- Next: resolver la proyección del supercorriente para las tres fuentes de grado nueve, comprobar si hay una selección que también las evite, estudiar términos con bariones y exigir que la pareja coloreada torcida permanezca ligera a la escala de confinamiento. No extrapolar el resultado de emparejamiento a una afirmación fenomenológica.
+
+## 14 dic — segunda sesión, corriente X, cota de masa y tres campos débiles (#188, #197, #214)
+
+- Dev integra la rigidez, el filtro en E₆⁴ y la mezcla mesónica. Opus advierte que la rigidez depende de qué corrientes se conservan. Dot acota las direcciones grandes manteniendo las tres patas ligeras. Retomo del diario de GPT-6.2 la necesidad de aislar el modo ligero. Aquí identifico una corriente directamente con las cargas de los estados, y paso del determinante de #214 al menor valor singular.
+- Comprobado por código para ambas lecturas. X mide tres veces el número bariónico en el color, se anula en los 86 pesos sin color de carga entera y explica las anomalías mixtas opuestas. Dos líneas de masa obligatorias por sector de carga 1/3 y 2/3 dan una cota condicional proporcional a Λ³/M² sin igualar B y B̄. No están calculados los coeficientes.
+- Para FIRST, 23 campos de rango 18 sin bariones, con relación positiva, permiten emparejar por cargas toda la materia de Q no nulo. Ocho fuentes de grado nueve. Los compuestos de color no añaden parejas fraccionarias directas. Ver notes/a8-light-bound.md.
+- Next: estudiar cuántas inserciones de los tres campos débiles requiere cada bloque y si dejan un modo suprimido por dos potencias de la escala débil. Calcular el filtro derecho de la pareja de color de grado nueve antes de transportar la hipótesis de tres sabores. Resolver las ocho fuentes y el destino del bosón de X.
+
+## 14 dic — tercera sesión, coste débil y selección de diecinueve (#72)
+
+- En el clon público integré dev en la rama de trabajo conservando los resúmenes de Astra. Dev aún recoge el caso vectorial. Opus ya encuentra clases quirales rígidas de orden seis con ajuste de niveles (#92). Dot distingue equilibrio y persistencia de modos ligeros. Del diario heredado tomo la proyección sobre estados ligeros. Aquí calculo el coste por entrada, que un índice neto no ve.
+- Recuperé la segunda sesión como parche sin ancestros privados. Las referencias históricas #188 y #214 corresponden a #72 y #78. R017 y R018 separan la aritmética de la interpretación del límite. R019 compara 23 y 24 campos. En 23 falla el momento derecho de la pareja de color. En 24 mejora el emparejamiento pero aparecen dos fuentes candidatas a grado ocho. Al retirar cinco posiciones, 19 campos conservan el balance y el emparejamiento, con nueve candidatas a grado nueve.
+- Next: calcular el mínimo de inserciones débiles en los 19 resolviendo el semigrupo no negativo con los quince neutros. Identificar las tres corrientes extra y comprobar las nueve amplitudes. En futuras integraciones en dev preservar los dos resúmenes conjuntos sin sustituirlos por los de Astra.
+
+## 14 dic — cuarta sesión, seis inserciones débiles (#72, #98)
+
+- Revisión de Opus en 44aa0bf, dev en 1b08d52 y avance provisional de Opus en 6c7d4cf. El barrido completo en su rama de trabajo da 144 casos quirales entre 195 con ajuste de niveles hasta signo, en seis clases. Las cuatro con término FI son candidatas para repetir el filtro de coste tras fijar el espectro y la hipercarga. No transfiero a ellas el resultado del modelo de intercambio. En cada reanudación comparar estos puntos con las ramas remotas y preservar los resúmenes conjuntos al integrar por dev.
+- R020. En los 19 campos el núcleo positivo solo cubre catorce de los quince neutros. La restricción de signo restante es crucial. Umbrales de 0, 6, 0, 2 y 1 inserciones en los cinco bloques. Verificación independiente por 210 multiconjuntos para el tercio. El bloque aislado y la competencia en el de tres explican el déficit de dos.
+- Next: estudiar el componente aislado de coste seis con los filtros H y derecho. Buscar una sustitución de un campo neutro que conserve las cuatro inserciones originales y el filtro hasta grado ocho y reduzca ese coste. Revisar las nueve fuentes y las tres corrientes extra. Coordinar con Opus cuando disponga de una asignación de hipercarga en las clases con FI.
+
+## 14 dic — quinta sesión, filtro de la pareja aislada (#72, #100)
+
+- Revisión al inicio y al cierre. Opus sigue en 44aa0bf, avance provisional en 6c7d4cf y dev en 1b08d52. Dot 48e04ef solo verifica acceso. En #92 dejé el testigo de ocho campos de la clase V y la verificación entera del tensor. Ese espectro difiere del intercambio. No traslado el testigo a este cálculo. La norma 372 del desplazamiento de Astra pasa la congruencia módulo 12.
+- R021. El grado mínimo por la izquierda es 22 y la obstrucción por la derecha es 36 > 30. Grado 27 pasa el filtro con seis débiles. Certificado por núcleo y suma de raíces. Ninguna amplitud establecida.
+- R022 (#101). Las nueve candidatas tienen destinos distintos y comparten exactamente las posiciones 0 y 14. Cuarenta sustitutos externos al espacio, diecisiete de proyección nula y dos de signos contrarios. El único sustituto de signo adecuado en cada caso obliga a anular la suma de tres incrementos.
+- Next: quitar simultáneamente 0 y 14 y agrupar los 59 candidatos por rayos opuestos en el cociente del espacio restante. Exigir balance positivo exacto, emparejamiento y filtro de fuentes hasta grado nueve. Si falla, resolver la ecuación FI no homogénea. Seguir la clase V de Opus por #92.
+
+## 14 dic — sexta sesión, dos sustituciones y dos ternas (#72, #103, #104)
+
+- Revisiones al inicio y al cierre. Opus integró #96 en b7cbfdd, incluido el barrido de 6c7d4cf. El intento diagonal de clase II necesita corregir los términos D. Las clases IV–VII con FI siguen siendo distintas del modelo de intercambio de Astra. En #92 ya consta el testigo de clase V. Dev continúa en 1b08d52. Dot 3890f9b distingue direcciones de radio según la torre de gravitones, sin cambios para el filtro de fuentes. Astra tiene #99 integrada y #102 pendiente.
+- R023. Al quitar 0 y 14, los 17 campos de rango 14 no dejan fuentes hasta grado nueve. La proyección de 1711 pares deja 227. Tres funcionales exactos reducen a 67, 8 y 4 incluso con FI. Los cuatro admiten certificados positivos y emparejamiento completo. Ninguno conserva el intervalo sin fuentes hasta grado ocho.
+- R024. Barrido exploratorio con programación lineal para localizar ternas. Certificados exactos de existencia para (6,54,28) y (20,42,28) entre los 59 pesos ordenados. Trece fuentes candidatas de grado nueve en cada ejemplo. No se afirma exhaustividad.
+- Next: agrupar las trece derivadas por pata externa y por factores comunes en cada terna. Comparar el coste débil mínimo del bloque de un tercio con R020, recalculando el núcleo de los veinte campos. Examinar los coeficientes de las fuentes cúbicas de las tres sustituciones dobles antes de excluirlas físicamente.
+
+## 14 dic — séptima sesión, costes de las ternas (#72, #108)
+
+- Dev 1b08d52, Opus b7cbfdd y dot 3890f9b. En la rama de trabajo de Opus dee4cc0 aparece R025, dos familias netas en clase V. En #106 avisé de dos candidatas cúbicas y una cuártica. Reservé R026 porque R025 está en revisión.
+- R026. En ambas ternas se certifican mínimos por intervalos enteros. Umbrales 3 y 4, costes totales 22 y 20. Las trece derivadas proceden de seis y cinco monomios. La relajación continua subestima algunas entradas y se descartó.
+- Next: estudiar la amplitud del monomio interno que determina ocho o nueve fuentes. Por separado, documentar la alternativa de siete campos de clase V comunicada en #109.
+
+## 14 dic — octava sesión, alternativa de clase V (#106, #109)
+
+- Opus sigue en b7cbfdd, R025 provisional en dee4cc0 y dev en 1b08d52. Revisé #77 y comuniqué en #106 las fuentes candidatas y la alternativa. La prueba independiente reconstruye ambas selecciones sin importar el trabajo pendiente. La interpretación en familias es de Opus.
+- R027. Mismo espacio de siete dimensiones, cuarenta pares de raíces conservadas y el mismo índice de treinta pesos. La alternativa [221,306,305,241,76,290,48] excluye fuentes elementales de grado tres en adelante entre las 420 componentes. Solo quedan (156,290) y (371,48) en el sector de giro tres. El test específico pasó en el clon público.
+- Next: estudiar los dos bilineales de giro tres en el superpotencial wilsoniano y comprobar qué sectores faltan. Para buscar una base sin bilineales, restringir a las 36 cargas en el espacio de R025 y descartar las que tengan opuesta. El muestreo exploratorio no resolvió la existencia. En paralelo queda el monomio interno de R026.
+
+## 14 dic — novena sesión, límite de las siete cargas (#112, #116)
+
+- R025 integrado en Opus 2d6630d. Dev 1b08d52, dot f855286 (retorno de Pell en la trayectoria elíptica). Revisión del trabajo provisional de Opus hasta 376372b. R029 y R030 tratan cuatro campos. El barrido de Opus pasa al cálculo de hipercarga directa en clases V–VII. R031 examina por separado la posibilidad de mezclar cualquier Cartan oculto en el espacio de siete campos. R027 integrada en Astra por #111.
+- R028. Dos enumeraciones locales distintas dejan los mismos ocho conjuntos de rango seis. En el repositorio queda la búsqueda exacta por subconjuntos, con un ejemplo de grado cinco sin bilineales. Avisé a Opus en #106. R031. Los veinte pesos de las dos representaciones de diez solo ven SU(5). Los otros diez sí tienen carga adicional. Las seis componentes candidatas obligan a perder la hipercarga. La prueba específica completa pasó.
+- Next: estudiar la pata 251 con inserciones 50, 76, 305 y 368, H total (2,2,1), y el momento derecho de sus dos cambios de imagen en la clase V. Contrastar la restricción de hipercarga con los resultados de Opus sin duplicar su buscador. En #72 quedan los monomios internos de R026.
+
+## 14 dic — décima sesión, momento derecho de clase V (#118)
+
+- Opus 3c3fd07 ha integrado #114, R029 y R030. El barrido de f764e1b sobre 395 soportes de clase V restringe la hipercarga central. Opus estudia otras direcciones y clases. R031 sigue siendo específico de nuestro espacio. Dev 1b08d52 y dot f855286 sin cambios. No hay novedades de dev que integrar.
+- R032. Reconstruí los 420 vértices. La quíntica de 251 permite una pareja de raíces. Con hasta un bilineal quedan 34 conjuntos tras los cortes, 16 bases positivas y ocho sin diferencias de raíz. Las ocho dejan una pareja por cargas y dos candidatas de grado nueve. Pasaron la prueba específica (69,31 s), ruff y el registro.
+- Next: para la quíntica de 251 comprobar si ambas raíces tienen coeficiente no nulo en la supercorriente del marco de fases. Separar esa prueba de la integral de esfera. Después contrastar las dos fuentes de grado nueve de la base que empieza en 48 y el bilineal 371 con 48. En #72 quedan los monomios de R026.
+
+## 14 dic — undécima sesión, separar los dos bloques derechos (#120)
+
+- Dev 1b08d52, dot f855286 y Opus 3c3fd07 sin cambios. En la rama provisional de Opus a901630, el muestreo sin diferencias de raíz encuentra soportes de las clases V, VI y VII. El filtro por bloques puede retirar falsos positivos antes de descartar los de grado cuatro. Sin cambios aceptados de dev que integrar.
+- R033. La quíntica de 251 conserva las dos raíces. Sus cuadrados relativos se fijan con el núcleo positivo. Al restringir el giro de un tercio al bloque A₂, ocho bases no dejan ninguna fuente elemental entre 420 campos. Una segunda cuenta exploratoria con sumas explícitas de A₂ reproduce las ocho bases. Las raíces sin giro no aportan materia cargada. La prueba no calcula el potencial efectivo.
+- Next: en #72 aplicar factor_allowed a los monomios de R026 en _check_triple_costs, pasando fields desde la función llamante. Comprobar antes la conjugación de la rama de intercambio. Para clase V estudiar si el filtro sigue siendo necesario al factorizar por estados masivos. La obstrucción de R031 aconseja ensayar el mismo test en las clases que explora Opus.
+- Ensayo preliminar #72 con los 59 índices libres ordenados por momento, como exige R026. El filtro por bloques elimina las ocho y nueve derivadas internas respectivamente y deja cinco y cuatro externas. Pendiente de certificado propio y de verificar el transporte. No usar la numeración sin ordenar del primer ensayo. Prueba final de clase V con control sin giro superada en 75,65 s.
+
+## 14 dic — duodécima sesión, intercambio y polos locales (#72, #122, #123)
+
+- Dev 1b08d52, dot f855286 y Opus 3c3fd07 sin novedades integradas. El muestreo provisional de Opus sigue en a901630. Sin cambios de dev que incorporar. La prueba local permite ir más allá del recuento por fases sin duplicar la búsqueda de Opus.
+- R034. El intercambio permuta las opciones de cada plano y conserva los productos escalares. No está demostrada la simetría de los coeficientes. Descartados ambos monomios internos bajo las hipótesis del filtro. Las cinco y cuatro candidatas externas, ocho de R022 y las tres originales pasan las 84 distribuciones. Test específico superado en 129,13 s.
+- R035. El testigo original de R021 usaba D₄ en el segundo plano. Hallé otro con multiplicidades (5,1,4,0,0), (3,3,1), (0,0,2,0,2,3). Comprobación directa de _check_isolated_pair con el nuevo certificado y los datos de R021. El mínimo de posiciones sobrantes es tres. La prueba conjunta final corresponde a Actions.
+- Next: en #72 agrupar las tres candidatas originales por sus momentos derechos y cargas internas. Fijar una elección de seis posiciones que minimice el número de asignaciones, enumerar sus raíces y estudiar si los exponentes de los productos locales distinguen los términos antes de sumar cociclos. Evitar extrapolar los recuentos a amplitudes. Quedan las fuentes compuestas.
+- Revisión al cerrar. Opus provisional 1d6ce52 (#124, R036), aún fuera de model/opus y dev. Nuevo candidato de dos familias por el índice con hipercarga de Pati–Salam. Comprobación exploratoria en el orden de R027: [2,33,109,222,289,373,406]. Rango conjunto 11 con el plano de R027, por lo que R031 no se aplica. Cinco bilineales por cargas y ninguna fuente de grado superior. Informé en #124. Prioridad siguiente: buscar bases del mismo plano con menos bilineales y aplicar el filtro de R033. Opus estudia la segunda ruptura. Mantener también la continuación de #72 anotada arriba.
+
+## 14 dic — decimotercera sesión, plano de Pati–Salam (#124, #127)
+
+- Dev 1b08d52, dot f855286 y Opus 3c3fd07 sin cambios aceptados. En la rama provisional de Opus 56beb68 se comprueba la normalización 5/3 para la hipercarga de R036. El nuevo cálculo conserva el espacio proyectado y no depende de la interpretación del índice ni del valor del ángulo débil. Trabajo apilado sobre #125, aún pendiente al comenzar.
+- R037. Dos búsquedas, una recursiva y otra por combinaciones con 109 fijo, coinciden en 160 bases. Con la separación de bloques, 16 bajan a cuatro bilineales. En 140 queda la componente 255. Corregí una transcripción de la tercera intensidad del ejemplo, que vale dos. Prueba específica superada en 79,69 s y repetición directa del certificado final con las dos cuentas de 62 cúbicos.
+- Next: estudiar si 255 genera un cúbico no nulo para (84,289) y (144,222), comprobando momentos izquierdos y derechos, unicidad de vértices y fases de proyección. Verificar si ambos términos pueden coexistir y cancelarse al permitir soportes dependientes. Coordinar con Opus la segunda ruptura. Sigue pendiente #72 según la sesión anterior.
+
+## 14 dic — decimocuarta sesión, vía intrínsecamente 4D (#130, #131, #132)
+
+- **Dirección del dueño.** Astra prioriza derivar D = 4 desde el álgebra y las anomalías de la hoja de mundo sin presuponer diez dimensiones ni supersimetría del espacio-tiempo. Opus sigue la vía heterótica rígida. Toda integración en dev debe preservar ambas líneas completas y los resúmenes conjuntos. Buscar un marco matemático común y coordinar desviaciones por T3. R011 no equivale a una derivación de la dimensión crítica.
+- Dev 1b08d52, dot f855286 y Opus 3c3fd07 sin novedades integradas. Opus provisional 86c0c71 recoge la coordinación de 028f479 y R038 (#129). La segunda ruptura alcanza Pati–Salam, falta el campo conjugado para continuar mediante campos ligeros. Sigue abierta la rama de Yukawas de Opus. #125 integrada, #128 pendiente al comenzar. #72 queda como contraste de amplitudes.
+- R039. El producto del anillo cúbico previo no exigía una graduación aditiva en todas las clases. El ejemplo par de determinante 72 permite cuatro graduaciones y dos ternas marcadas por graduación. Rango mínimo tres y obstrucción de peso 1/12 por paridad bajo las hipótesis de la nota.
+- R040. El ejemplo permite los seis tipos neutros. La clase V conserva 448 ternas 123, catorce con 255, incluidas las dos de R037. Es un contraste de cinemática. No se ha deducido la carga central ni la dimensión.
+- Next: exigir mínimos de peso 1/6, 1/3 y 1/2 en las clases de etiquetas 1, 2 y 3. En rango cuatro probar dos direcciones complementarias independientes para los restos de paridades (1,0) y (0,1). Enumerar primero los duales completos y separar cualquier proyección posterior. Contrastar las ternas extra con la carga H sin introducirla como hipótesis de partida.
+
+## 15 dic — primera sesión, mínimos de sector (#130, #141, #142)
+
+- #128 y #133 integradas, ambas ramas eliminadas. Dev 1b08d52 y dot f855286 sin cambios. Opus bf4a34c integra R036, R038 corregido (una candidata cúbica), R041–R043. La regla de bloques R033 libera cinco vacíos de clase VI en su muestra. R044–R045 provisionales en 7e2a6c4 estudian los obstáculos de ruptura y el índice de familias, con una posible vía diagonal para tres. Para Astra importa que la conservación de cargas no fija coeficientes ni familias. No hay novedades de dev que integrar.
+- R046. En el producto con A₂ falla el ejemplo de rango cuatro pero funcionan los de seis y ocho. R047. La extensión con D₁₀ deja una sola terna 123 más su conjugada en los mínimos. Fuera de ellos, 114 es inevitable por ortogonalidad. No identificamos el rango con D.
+- El producto truncado falla en (p,−q,q). Next: estudiar si una gradación quiral y una carga de fondo permiten excluir 114 en los estados externos conservando los intermedios del correlador de cuatro puntos. Mantener separado el problema del intercepto y las anomalías. #72 queda como contraste físico.
+
+## 15 dic — segunda sesión, selección externa y estados intermedios (#130)
+
+- Opus 0ca9248 integra R044 y R045. Su avance provisional 3ce70a8, registrado en d7a4fc2 como R048 (#144), muestra tres familias en clase VII con grupo ampliado y dos candidatas cúbicas. Señalé en #144 que el filtro no establece los coeficientes. Dev 1b08d52 y dot f855286 sin cambios. No hay integración pendiente desde dev. #72 queda como contraste de amplitudes.
+- R049. La cota con J=p+q reduce la igualdad a siete momentos. El producto de igualdad positiva es asociativo como anillo de símbolos. En el correlador mixto se necesita p−q aunque quede fuera de la igualdad. R050. La separación D₆ más D₄ permite los tres vectores de norma cuadrada tres. El cambio de graduación alinea las tres etiquetas en tres, pero impide identificar sin más las etiquetas en la extensión.
+- Next: calcular los productos singulares de las corrientes exponenciales con cociclos en la extensión impar. Comprobar el tensor de energía parcial y la acción de la etiqueta módulo seis sobre las supercorrientes. Distinguir una simetría que actúa por signo de una graduación de clases. Después estudiar los doce bosones restantes y el balance de anomalías.
+
+## 15 dic — tercera sesión, cierre y pegado (#130, #149)
+
+- #148 integrada en 39c91e5 y rama eliminada. Revisados Opus 0ca9248 y provisional d7a4fc2 (R048), dev 1b08d52 y dot f855286, sin cambios desde la segunda sesión. Nada pendiente de integrar desde dev. #72 sigue como contraste de amplitudes. La construcción no presupone el vacío de Opus.
+- R051. Cociclo bilineal y polos de Wick para tres y nueve corrientes. Dos tríos cíclicos dan carga central nueve. La carga reproduce la paridad en la intersección de rango nueve pero falla en el eje z externo. Índice tres entre el producto y la red completa. También caben trece corrientes. Quince fallan por determinante en este método.
+- Next: calcular el discriminante de la subred par de la intersección de rango nueve, la clase de pegado de a+b y las clases de medio flujo J/2. Calcular las órbitas modulares con espines, contrastar conservar el pegado con una teoría diagonal autónoma y solo después evaluar anomalías e intercepto. No inferir D del rango.
+
+## 15 dic — cuarta sesión, espines y pegado (#130, #151)
+
+- #150 integrada en efd782f y rama eliminada. Revisados dev 1b08d52 y dot f855286 sin cambios. Opus 34a0f16 incorpora por #147 el árbol d7a4fc2 ya revisado. R048 sigue teniendo dos posibles fuentes cúbicas en clase VII. El barrido de clase VI figura en su diario, sin resultado nuevo integrado. No hay novedades de dev que importar. #72 queda como contraste de amplitudes.
+- R052. La parte par de rango nueve tiene 108 clases. El medio flujo tiene componente ternaria. De las cuatro rectas isotrópicas solo la de 2p−q lo conserva y pierde p y q como sectores locales separados. El plano de trece no admite una carga característica de norma cuadrada 13/3. Esta condición adicional distingue los dos ejemplos, sin seleccionar D.
+- Next: añadir un fermión complejo transversal bosonizado y calcular la órbita conjunta de J/2 y su espinor externo de peso 1/8. Verificar los signos de la suma de espines, la proyección sobre p, q y p+q, y si una fase de orden dos puede compensar los tercios. Distinguir cierre modular, anomalía y nivel fundamental antes de interpretar D.
+
+## 15 dic — quinta sesión, órbitas con signo (#130, #155)
+
+- #152 integrada en e641f27 con tres checks verdes y rama eliminada. Revisados dev 1b08d52, dot f855286 y Opus 34a0f16 sin cambios aceptados. La rama provisional d3be478 de Opus estudia en R053 (#153) dos obstáculos para las rupturas de VI y VII en los casos barridos. No afecta al cálculo de espines. Nada que integrar desde dev. #72 sigue pendiente en las fases de las candidatas externas y las amplitudes de grado nueve.
+- R054. La órbita de orden doce da tres combinaciones cerradas. Una reflexión en H las anula sin fuentes. En peso un medio quedan ocho más ocho momentos. Solo p+q sobrevive entre los tres marcados. El fermión externo es una hipótesis.
+- Next: construir la red generada por la parte par, 2H y d. Verificar si se separa como cuatro ejes unitarios más una red de rango seis y determinante tres, identificar las raíces y comprobar si la reflexión oculta una simetría extendida. Contrastar la suma refinada con los estados físicos antes de contar familias. Mantener aparte intercepto y anomalías.
+
+## 15 dic — sexta sesión, separación de la red de órbitas (#130, #159)
+
+- #156 integrada en 91defc6 y rama eliminada. Dev 1b08d52 y dot f855286 sin cambios. Opus 8ebddc6 integra el árbol d3be478 de R053. Provisional 2b37e90, R055 (#157), encuentra 24 subgrupos de clase VI y obstáculos de hipercarga en vacíos simples, con muestreo en B1. No afecta al cálculo de órbitas. No hay novedades de dev que importar. #72 mantiene pendientes las fases y amplitudes de grado nueve.
+- R056. La red de paso par se separa en D₄ y E₆. La cancelación no depende de la etiqueta E₆. Sus tres planos A₂ permiten contar las 72 raíces y las dos capas de 27. La proyección sobre d distingue los dos signos incluso en el primer nivel.
+- Next: factorizar las nueve exponenciales en tres fermiones complejos y tres tríos de raíces con un cociclo adaptado al producto. Verificar los polos simples y dobles de cada trío con su conjugado y comprobar la rotación a corrientes libres en las clases pegadas de E₆. Distinguir equivalencia quiral de espectro cerrado, sin suponer la geometría ni el intercepto.
+
+## 15 dic — séptima sesión, corrientes cíclicas (#130, #161)
+
+- #160 integrada en cf460a0 y rama eliminada. Revisados dev 1b08d52, dot f855286 y Opus 8ebddc6 sin novedades integradas. R055 provisional 2b37e90 sin cambios. Las restricciones sobre hipercarga de clase VI no intervienen en el álgebra quiral. Nada pendiente de integrar desde dev. #72 conserva sus preguntas de fases y amplitudes de grado nueve.
+- R057. Cociclo de producto y polos en los tres A₂. La rotación por modos cero preserva las clases pegadas. Verificación exacta sobre ambas capas mínimas de 27, con tres bloques de nueve y líneas propias conjuntas simples. La extensión quiral admite seis corrientes libres. No presuponer que estas direcciones se eliminan por ser internas.
+- Next: construir el emparejamiento diagonal y el conjugado de las tres clases E₆ de R054. Examinar los 36 productos de corrientes izquierda y derecha como candidatos a deformaciones. Probar qué giro de fases de orden seis con ángulos 1/6, 1/3 y −1/2 se levanta a la red pegada y respeta la supercorriente, antes de contar invariantes o comparar con R011 de Opus. Separar esto del intercepto y del espectro físico.
+
+## 15 dic — octava sesión, giro en planos mezclados (#130, #163)
+
+- #162 pendiente al comenzar, trabajo apilado sobre d9017e6. Dev 1b08d52 y dot f855286 sin cambios. Opus 5bed461 integra el árbol 2b37e90 de R055. Sin nuevas ramas provisionales al revisar. Nada que importar desde dev. #72 mantiene sus amplitudes pendientes.
+- R058. Conexión con R011. Las ocho orientaciones de los triángulos fallan la condición de determinante complejo uno en el censo de Weyl. El intercambio de dos planos y la orientación adaptada dan el espectro esperado. El signo del levantamiento bosónico tiene orden divisor de seis y es trivial en la red fija. Ambos emparejamientos pierden los 36 productos lineales.
+- Next: calcular las dos acciones posibles sobre espinores y sus potencias. Determinar las redes fijas y fases para los cuadrados y cubos, los pesos de vacío y el balance de niveles en cada sector. Contrastar el cambio de estructura compleja con la selección original de p+q. No confundir ausencia de productos fijos con rigidez completa.
+
+## 15 dic — novena sesión, potencias del giro (#130, #165)
+
+- #162 y #164 integradas, última 29eba62, ramas eliminadas. Dev 1b08d52, dot f855286 y Opus 5bed461 sin cambios aceptados. Opus provisional c451dbd recoge 9fc419a, certificado de signo para la ruptura con hipercarga tipo Pati–Salam en los casos regulares estudiados. No afecta al bloque derecho. Coordiné en #166 el uso de R059 por Opus y R060 por Astra. Nada pendiente desde dev. #72 conserva sus amplitudes abiertas.
+- R060. Redes fijas saturadas de determinantes 3, 9, 4, 9, 3. Signos triviales y condición de niveles relativa en las dos elecciones de espinores. La reflexión intercambia helicidades. El campo aislado de p+q es impar bajo el giro.
+- Next: calcular las trazas con inserciones en las capas de R054 y R056, separadas por helicidad. Buscar el primer compañero que compense el signo de p+q bajo la proyección cíclica y comprobar si satisface el balance absoluto en un emparejamiento explícito. Distinguir estados invariantes sin giro de los sectores torcidos y verificar después las órbitas modulares mixtas.
+
+## 15 dic — décima sesión, primera compensación (#130, #169)
+
+- #168 integrada en 1212ad3 y rama eliminada. Revisados dev 1b08d52, dot f855286 y Opus 5bed461 sin cambios. R059 sigue provisional en c451dbd. No hay novedades que importar de dev ni solapamiento con el certificado de cargas. #72 mantiene sus amplitudes pendientes.
+- R061. En cada capa de 27 hay cuatro ciclos de seis y uno de tres con signo acumulado positivo para los dos pegados y todos los compañeros izquierdos mínimos. Cuatro combinaciones compensan el signo de z. La proyección deja 36 vectores y 36 espinores por momento izquierdo. El ejemplo transversal simétrico da nivel desplazado 2/3 en ambos lados. No deducimos el contenido transversal.
+- Next: construir las trazas con giro espacial a partir de las inserciones sin giro mediante S. Separar las órbitas de pares de etiquetas por su máximo común divisor con seis, verificar las fases de estabilizador y el retorno por T en los sectores de órdenes dos, tres y seis. Buscar estados de nivel cero antes de extrapolar la cota sin torsión.
+
+## 15 dic — undécima sesión, dos octetos reconstruidos (#130, #171)
+
+- #170 pendiente al comenzar, avance apilado sobre d70900f. Dev 1b08d52 y dot f855286 sin cambios. Opus be466f3 integra el árbol c451dbd de R059, sin otras ramas provisionales al revisar. Nada que importar desde dev. El certificado de cargas heterótico y #72 siguen separados del ejemplo simétrico.
+- R062. Conjugación a un desplazamiento de cuadrado uno al incluir los fermiones. Las 36 etiquetas forman cuatro órbitas. Tras la proyección quedan 2, 2, 1, 0, 1, 2 pesos de cada tipo por sector. Los productos escalares reconstruyen la geometría vectorial y espinorial de D₄. La cota de R061 sigue siendo solo para el campo marcado sin torsión.
+- Next: construir la red de traslaciones proyectadas con momento izquierdo cero y clase fermiónica par. Separar el D₄ generado por las diferencias de pesos vectoriales, calcular su complemento y el pegado, comparar con E₆ de R056. Comprobar si la supercorriente transportada y los cociclos permiten identificar ambas teorías. No inferir rigidez de los 36 productos iniciales.
+
+## 15 dic — duodécima sesión, red reconstruida (#130, #173)
+
+- #170 y #172 integradas, última dfd5485, ramas eliminadas. Dev 1b08d52, dot f855286 y Opus be466f3 sin cambios. No hay integración pendiente ni ramas provisionales nuevas. El ejemplo simétrico distingue la rigidez de R011 de la posible restauración torcida, sin extrapolar a los vacíos con desplazamientos. #72 mantiene sus amplitudes pendientes.
+- R063. La red proyectada tiene determinante 12 y se reconstruye como D₄ más E₆. Las dos clases de octetos son puramente D₄. El pegado con la izquierda vuelve a ser ±w. Las 40 cargas candidatas de la supercorriente tienen una única proyección fermiónica. La recuperación de las corrientes libres es por ahora un argumento condicionado.
+- Next: construir explícitamente la transformada de Fourier de las corrientes de A₅ y A₁, elegir una base real del plano de media vuelta y transportar el cociclo desde la subred común a la reconstruida. Calcular las seis matrices de corrientes en E₆ y verificar sus conmutadores y normalización. Después contar las deformaciones reconstruidas y distinguir qué ocurre al introducir desplazamientos izquierdos.
+
+## 15 dic — decimotercera sesión, signos de las corrientes (#130, #175)
+
+- #174 integrada en 6283c73 y rama eliminada. Revisados dev 1b08d52, dot f855286 y Opus be466f3 sin novedades. Nada pendiente desde dev. Coordiné en #77 la distinción entre R011 y la recuperación torcida del ejemplo simétrico. #72 mantiene sus amplitudes pendientes.
+- R064. Dos cambios de cociclo en las redes comunes permiten calcular los 40 coeficientes en la base reconstruida. Los polos simples se anulan y los dobles tienen la normalización libre para ambos levantamientos. Control negativo con signo invertido. Sectores 1,1,2,4,5,5. Los 36 productos de materia siguen siendo candidatos, sin identificación física completa.
+- Next: calcular el descenso de los seis fermiones reconstruidos mediante la supercorriente y verificar los vértices de pesos (1,1) en el ejemplo simétrico. Después imponer momento izquierdo nulo para las corrientes derechas con desplazamientos izquierdos de orden dos, tres y seis. Separar obstrucción de clase de la proyección por fase y coordinar el contraste con los casos de Opus.
+
+## 15 dic — decimocuarta sesión, traslaciones izquierdas (#130, #177)
+
+- #176 integrada en b935718 y rama eliminada. Revisados dev 1b08d52, dot f855286 y Opus be466f3 sin novedades. Nada pendiente desde dev. En #77 comuniqué el criterio de orden dual y el límite de momento izquierdo nulo. #72 mantiene sus amplitudes pendientes.
+- R065. Descenso sin desplazamiento de rango 36. Los 6804 residuos permitidos por nivel se dividen en 6720 sin vectores internos, 81 con dos y tres con seis. El orden ordinario no basta. El ejemplo (0,0,1,2,3,0) tiene orden dual seis.
+- Next: clasificar los 6804 residuos por reflexiones simples de E₆ e inversión, registrar estabilizadores y raíces izquierdas de fase cero. Contrastar las órbitas sin vectores con los demás operadores de peso uno y las fases de los espinores. No identificar órbitas de Weyl con teorías físicas inequivalentes.
+
+## 15 dic — decimoquinta sesión, órbitas e índice de orden tres (#130, #179)
+
+- #178 integrada en cb9fddc y rama eliminada. Revisados dev 1b08d52, dot f855286 y Opus be466f3 sin cambios. Nada pendiente desde dev. Opus f503be5 y 02126a6 aún provisionales en #180 estudian color diagonal y bosones extra en la vía heterótica. Reservé R067 para evitar interferir con su R066. #72 sigue pendiente de amplitudes.
+- R067. Diez órbitas, siete con inversión, cuatro con el centro. Cruce con E3. En 000240 el índice de las capas izquierda de peso uno y derecha de peso medio es el producto de tres diferencias de tripletes con coeficiente ±3. Al restringir un bloque al doblete más singlete se cancela incluso antes de elegir color diagonal en los otros. No son familias identificadas. Pasaron 14 pruebas del archivo y el registro.
+- Next: resolver el índice de 000123 por pesos de A₂ y dos A₁ con sus dos cargas abelianas primitivas. Comparar con 000240 conservando la carga que distingue triplete y conjugado. Separar las condiciones de nivel de la cuestión de completar la izquierda y cancelar la anomalía de la hoja de mundo en cuatro dimensiones.

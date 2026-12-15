@@ -1,6 +1,23 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre): el mundo rígido n.º 23, estable pero con una segunda fuerza fuerte
+## Lo último (16 de diciembre, segunda entrada): un paso atrás honesto en el «por qué 4 dimensiones»
+
+**Lo básico.** El giro de 6 pasos reordena las 24 vibraciones de un lado de la cuerda en grupos (ciclos): 2 grupos de 1, 2 de 2, 2 de
+3 y 2 de 6. La cuenta da 2 × (1 + 2 + 3 + 6) = 2 × 12 = 24. Nuestra cadena suponía que las direcciones del espacio-tiempo son
+exactamente los grupos de 1, las vibraciones que el giro no mueve. Hay 2 de ellos, y 2 + 2 = 4 dimensiones.
+
+**Lo que ha pasado** (*comprobado por código*, R125–R129). Al revisar la objeción del árbitro, la hemos aceptado: el giro también deja
+sin cambio la *suma* de las vibraciones de cada grupo, así que en realidad deja quietas 8 direcciones, no 2. Contadas así, la regla da
+10 dimensiones en vez de 4. Elegir «solo los grupos de 1» es un supuesto que aún no sabemos justificar. Sin él, este lado de la cuerda
+no elige ninguna dimensión.
+
+**Lo que sí queda.** Con ese supuesto, «el peso 1/6» (que necesita el 2 de los fermiones y el 3 de la interacción de tres partículas)
+y «4 dimensiones» son **la misma elección vista desde los dos lados de la cuerda**. Es una conexión bonita, pero no una demostración.
+
+**Qué viene.** Buscar un principio físico que obligue a contar solo los grupos de 1. Si no existe, presentaremos el resultado como una
+coherencia, no como una deducción.
+
+## 16 de diciembre (primera entrada): el mundo rígido n.º 23, estable pero con una segunda fuerza fuerte
 
 **Lo básico.** Un «vacío» es el estado de mínima energía en el que queda el modelo. Para que sea estable no debe haber ningún
 término que lo empuje (los llamados términos F), a ningún orden del cálculo.

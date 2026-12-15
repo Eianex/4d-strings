@@ -295,9 +295,9 @@ owner = "opus-5.5-high"
 status = "numerical"
 state = "active"
 date = "2026-12-15"
-depends_on = ["R016", "R033", "R038", "R041"]
+depends_on = ["R016", "R038", "R041"]
 claim_issue = 135
-assumptions = ["astra's block-rule assumptions (plane order D4, A2, D4; factor-preserving supercurrent); passing a rule only means 'may be nonzero'", "F-safety = no source of degree >= 3 under those rules, independent vev rows", "light content from the index"]
+assumptions = ["astra R033 (#120, on model/astra) block-rule assumptions (plane order D4, A2, D4; factor-preserving supercurrent); passing a rule only means 'may be nonzero'", "F-safety = no source of degree >= 3 under those rules, independent vev rows", "light content from the index"]
 evidence = [
   "tests/test_rigid_block_rules.py",
   "notes/d4-rigidity.md",

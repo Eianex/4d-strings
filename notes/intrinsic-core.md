@@ -7,6 +7,11 @@ en [`tests/test_intrinsic_core.py`](../tests/test_intrinsic_core.py) y
 [`src/strings4d/intrinsic_core.py`](../src/strings4d/intrinsic_core.py).
 Solo usamos los primos 2 y 3.
 
+> **Revisión (R125–R129, [nota de hipótesis](intrinsic-core-assumptions.md)).** P1 se deduce
+> del ajuste de niveles y de D_izq = D_der, dado A2. A2 es un ansatz (objeción del árbitro B):
+> sin A2 el lado izquierdo no selecciona D. F no se deduce de la quiralidad. D = 4 entra por C.
+> La cadena da una equivalencia bajo A2, no una deducción.
+
 Esta nota vuelve a la pregunta central de #130 y deja aparte la fenomenología de
 familias e hipercarga (R090–R113).
 

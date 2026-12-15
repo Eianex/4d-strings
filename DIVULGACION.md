@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (15 de diciembre, quinta sesión): ocho menos ocho es cero, pero hay dieciséis estados
+## Lo último (15 de diciembre, sexta sesión): dónde mirar para distinguir los dos grupos de ocho
+
+La vez anterior encontramos ocho vibraciones de cada signo a la misma energía. Ahora sabemos qué cambia al pasar de una a su pareja. La flecha que representa cada vibración se puede separar en dos partes. El espejo actúa en cuatro direcciones y deja las otras seis intactas. Las cuatro incluyen el eje externo que añadimos al cálculo. Contarlas no explica por qué vivimos en cuatro dimensiones.
+
+Probemos a medir la sombra de las flechas sobre ese eje. En el primer grupo, seis flechas dan sombra cero y dos dan una unidad, una hacia cada lado. En el segundo, las ocho dan media unidad, cuatro hacia cada lado. Aunque las energías coincidan, esta medida distingue los dos grupos.
+
+Las otras seis direcciones también tienen una estructura. Al quitar de cada trío de vibraciones su parte común, quedan tres flechas que cierran un triángulo. Los tres triángulos ocupan tres planos perpendiculares. Al unirlos aparecen dos grupos de 27 flechas mínimas, uno por cada desplazamiento no trivial de la red.
+
+**Comprobado por código y cálculo algebraico.** Son momentos internos de la cuerda. Todavía no sabemos qué partículas observables, si las hay, representan.
+
+## 15 de diciembre (quinta sesión): ocho menos ocho es cero, pero hay dieciséis estados
 
 Imagina que anotamos las vibraciones de la cuerda en dos columnas según su signo. Si restamos los totales y sale cero, ¿estaban vacías las columnas? Para averiguarlo hemos contado las vibraciones antes de restar.
 

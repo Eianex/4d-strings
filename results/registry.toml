@@ -458,3 +458,15 @@ depends_on = ["R052"]
 claim_issue = 155
 assumptions = ["Even R052 lattice plus an external unit axis with even sublattice 2Z", "Alternating sign along combined half-flow, unrefined characters for cancellation, no physical state or left-right projection"]
 evidence = ["tests/test_spin_orbit.py::test_signed_fourier_orbits", "tests/test_spin_orbit.py::test_external_dressing", "tests/test_spin_orbit.py::test_unit_shell", "notes/spin-orbit.md"]
+
+[[result]]
+id = "R056"
+title = "R054 even-step translations split as D4 plus E6, with spin reflection fixing E6 and two nontrivial shells of 27 minimal E6 momenta"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R051", "R054"]
+claim_issue = 159
+assumptions = ["R054 aligned external spin orbit, free lattice metric and no further physical projection", "Root and coset counts only, no spacetime gauge interpretation"]
+evidence = ["tests/test_orbit_lattice.py::test_orbit_lattice", "tests/test_orbit_lattice.py::test_cyclic_cartan", "notes/orbit-lattice.md"]

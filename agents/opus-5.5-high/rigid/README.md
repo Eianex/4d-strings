@@ -51,3 +51,12 @@ Scratch scripts behind notes/d4-rigidity.md §5 (not part of the test suite).
   `table`. Pickles go to `local/scratch/vacsurvey/` (ignored by git).
 - `survey_table.log`: classes IV–VII, 4 seeds × 300 trials each, plus the class-VI vacua with degree ≥ 6
   sources. `survey_classV_members.log`: the 11 other class-V shifts with seed 201, all identical.
+
+## Diagonal colour (diag-colour subagent, 2026-12-15; notes/rigid-diag-colour.md)
+
+- `diag/dlib.py`: library for general (non-regular) SU(3) x SU(2) embeddings of classes V, VI, VII:
+  H-invariant effective fields, H-graded stabiliser, first-moment test, exact Y search, joint MILP.
+- `diag/scan.py` (census + FI cone, `scan.log`), `diag/ymom.py` (first moments, `ymom.log`),
+  `diag/stab2.py` (generic stabilisers, `stab2_*.log`), `diag/links.py` (link fields), `census.log`.
+- `diag/yjoint.py` (support + Y, conflict-free), `diag/yall.py` (any vevs + stabiliser bound),
+  `diag/vac.py` (vertex sampling), `diag/cand.py`, `diag/ycand.py`. Pickles in `local/scratch/diag/`.

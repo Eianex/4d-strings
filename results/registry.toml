@@ -976,3 +976,51 @@ depends_on = ["R081"]
 claim_issue = 200
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Central-charge census only: no GSO projection, left side or spectrum; distinct levels is one possible analogue of one plane per order", "c = 9 count 168 matches the literature (Lutken-Ross 1988, cited from memory)"]
 evidence = ["tests/test_plane_order.py::test_gepner_probe", "notes/gepner-probe.md"]
+
+[[result]]
+id = "R085"
+title = "Three left completions of the same E6 (N(E6^4) elements IV and V, and a left-untwisted completion with theta in W(A2+D4)) are consistent; IV and V give the same visible index, every 6A completion keeps twisted visible p^2 <= 1/3, 2/3, 1, and in none of them is the twisted part of the R067/R080 diagnostic the physical index"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R083", "R067", "R080"]
+claim_issue = 202
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Only completions built on N(E6^4); other Niemeier lattices covered only by the frame-shape bound when the twist is 6A", "Left-untwisted completion checked with the R083 tests (lattice conditions, integral NSV degeneracies and projected traces), not a full partition function; twisted traces float64 rounded to integers (tol 1e-7)"]
+evidence = ["tests/test_other_completions.py::test_element_v_gives_the_same_visible_index", "tests/test_other_completions.py::test_twisted_visible_norm_depends_only_on_the_left_frame_shape", "tests/test_other_completions.py::test_left_untwisted_completion", "notes/other-completions.md"]
+
+[[result]]
+id = "R086"
+title = "For asymmetric twists the R082 criterion moves to the right lattice: among the 16 simply-laced rank-6 root lattices the strict R039 trio leaves only Z6-II on A1+A2+A3, A1+A5, A2+A4, E6; R083's right lattice A2+D4 also admits Z8-II and Z12-II unless the twist is a Weyl element; with Weyl elements A1+D5 keeps Z8-II"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R082", "R083", "R039"]
+claim_issue = 203
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Gamma contains a full-rank right lattice; only simply-laced root lattices; left completions of each asymmetric twist not checked", "R039 weights read as plane angles (R040)"]
+evidence = ["tests/test_asymmetric_planes.py::test_asymmetric_twists_with_the_r082_criterion", "notes/asymmetric-planes.md"]
+
+[[result]]
+id = "R087"
+title = "Distinct labels in the R039 trio follow by parity when the label group Z_N has N = 2 mod 4 (equal labels need 4 | N); then the loose trio in D = 4 is Z6-II alone without E6, and the R046 minima force labels {1,2} and weights 1/6, 1/3"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R039", "R040", "R046", "R082"]
+claim_issue = 204
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Weight = label/N reading of R040; the order six is still an input (the label group of R039)"]
+evidence = ["tests/test_asymmetric_planes.py::test_distinct_labels_from_parity_and_minima", "notes/asymmetric-planes.md"]
+
+[[result]]
+id = "R088"
+title = "The completed 000123 index (IV = V) in SU(3) x SU(2)^2 x U(1)^2 irreducibles is anomaly free with one net quark doublet for either SU(2); in the left-untwisted completion the quark doublets cancel"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R083", "R085", "R080"]
+claim_issue = 205
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Visible charges only; global sign is the helicity convention; no hypercharge search"]
+evidence = ["tests/test_other_completions.py::test_completed_family_content", "notes/other-completions.md"]

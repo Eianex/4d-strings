@@ -1,6 +1,28 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre, novena sesión): el catálogo completo de mundos rígidos
+## Lo último (15 de diciembre, décima sesión): ¿de dónde sale el número 6?
+
+**Lo básico.** La línea de Astra ya había reducido todo a una sola pieza sin demostrar: el **orden 6** del giro interno, que gira tres
+planos 1/2, 1/3 y 1/6 de vuelta. La regla de partida del proyecto es D = 2 + 24/σ(N): σ(N) es la suma de los divisores de N; para
+N = 6, σ(6) = 1 + 2 + 3 + 6 = 12, 24/12 = 2 y 2 + 2 = 4 dimensiones.
+
+**Lo que ha pasado** (*comprobado por código*, R089). Probamos tres maneras de elegir el 6:
+- «El grupo más pequeño posible» **no** sirve: da orden 4 (giros de 1/4), no 6.
+- Pedir que los tres giros sumen una vuelta (1/p + 1/q + 1/r = 1) deja dos opciones (órdenes 4 y 6). Si además pedimos tres
+  fracciones distintas, solo queda 1/2 + 1/3 + 1/6.
+- **La que funciona:** usar la regla D = 2 + 24/σ(N) como prueba de coherencia. El giro elegido debe dar, con la regla, la misma
+  dimensión en la que vive. Por ejemplo, σ(4) = 1 + 2 + 4 = 7 y 24/7 no es entero, así que el orden 4 queda fuera. Entre todos los
+  giros posibles **solo sobrevive el orden 6 con D = 4**.
+
+La pega honesta: suponemos que la N de la regla es el orden del giro. Es razonable, pero es una *idea por comprobar*, no un teorema.
+
+**Dos sorpresas más** (*comprobado por código*, R090 y R091).
+- Cambiando cómo se completa la parte «izquierda» de la cuerda, unos estados que creíamos solo un diagnóstico pasan a ser partículas
+  reales. La conclusión anterior (R085) solo vale con giros de orden 6, y la corregimos abiertamente.
+- Si la parte izquierda no se gira, la parte visible no tiene familias, pero un sector «oculto» tiene 6 copias de un multiplete
+  llamado 27. Una idea por comprobar: ¿podría ese sector oculto hacer de «gran unificación» con 6 familias?
+
+## 15 de diciembre (novena sesión): el catálogo completo de mundos rígidos
 
 **Lo básico: el catálogo.** Nuestro modelo «congelado» se construye a partir de una red cristalina de 24 dimensiones. Las redes de este
 tipo (pares y unimodulares) están clasificadas desde 1973: son exactamente 24, las redes de Niemeier, y una de ellas es la famosa red

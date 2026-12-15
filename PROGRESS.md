@@ -4,6 +4,26 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 (décima sesión) · Línea de Astra, parte 4: de dónde sale el orden seis
+
+**Qué se buscaba.** Tras R087, la única pieza sin derivar de la cadena «consistencia → D = 4 con Z6-II» era el orden 6 (trabajo de
+un subagente que continúa la línea de Astra, tarea #130).
+
+**Resultados** (*comprobado por código*, exacto salvo donde se indica).
+- **R089 (#210).** La minimalidad sola daría Z4, no Z6. La ecuación 1/p + 1/q + 1/r = 1 deja los órdenes 4 y 6, y solo fracciones
+  distintas fuerzan 1/2 + 1/3 + 1/6. Lo que funciona es leer la regla R001, D = 2 + 24/σ(N), como autoconsistencia sobre el censo de
+  giros de R081: solo sobrevive D = 4 con orden 6. D = 2, 6 y 8 nunca pasan; σ(4) = 7, σ(8) = 15 y σ(12) = 28 no dividen a 24. Con
+  el trío de R039 queda Z6-II sin E6 ni más hipótesis. **Supuesto heurístico:** que la N de R001 sea el orden del giro.
+- **R090 (#211), corrige en parte R085.** Las completaciones de tipo no 6A (IV² e IV³ sobre N(E6⁴)) son consistentes. En los
+  sectores donde el giro es trivial a la izquierda, los estados diagnósticos de R067 son estados sin masa reales: la mitad del
+  diagnóstico con IV², 54 de 162 etiquetas con IV³. La lectura «±1, ±2, ±3 no son materia» solo vale para giros izquierdos de orden
+  seis. Familias netas de 000123: 1 con IV, 0 con IV², 2 con IV³.
+- **R091 (#212).** La completación sin giro a la izquierda da visible × SO(8) × E6 × E6 (rango 22), sin anomalías salvo el término
+  de Green–Schwarz. No hay familia quiral visible para ninguna hipercarga; en el sector oculto, 6 × 27 y 6 × 27̄. Usar ese E6 oculto
+  como unificación con 6 familias es solo una idea por comprobar.
+
+**Siguiente.** Una completación no 6A sobre A11D7E6 o E8³, los grupos ocultos de IV² e IV³, y el porqué del ½.
+
 ## 15 de diciembre de 2026 (novena sesión) · El censo completo: 1592 modelos rígidos con tres familias
 
 **Qué se buscaba.** R069 encontró que las líneas de Wilson del modelo rígido equivalen a cambiar la red, y probó solo algunas redes.

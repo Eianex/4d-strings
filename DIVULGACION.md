@@ -1,6 +1,24 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre, cuarta sesión): repartir el color entre dos bloques tampoco basta
+## Lo último (15 de diciembre, quinta sesión): cambiar la red interna da tres familias de una forma nueva
+
+**Lo básico: líneas de Wilson.** Imagina que la cuerda da una vuelta completa por la parte interna del espacio. En muchos modelos, al
+volver al punto de partida, las partículas salen «giradas» dentro del grupo de fuerzas, como una flecha que vuelve rotada tras
+recorrer una cinta de Möbius. Ese giro es una «línea de Wilson». Cambia qué partículas quedan sin masa, y es la herramienta habitual
+para pasar de una gran unificación al Modelo Estándar.
+
+**Lo que ha pasado** (*comprobado por código*, R069).
+- En nuestro modelo «congelado» no hay dimensiones extra geométricas, sino una red de números (una red cristalina en 22 + 6
+  direcciones). Las líneas de Wilson resultan estar ya escondidas en cómo se pegan las piezas de esa red.
+- Para tener líneas de Wilson nuevas hay que usar una red nueva. Las candidatas salen de las 24 redes de Niemeier, unas redes muy
+  especiales de 24 dimensiones que los matemáticos clasificaron en 1973.
+- Probando varias aparecen 96 modelos quirales nuevos (distinguen izquierda y derecha). En 13 de ellos salen **tres familias** de la
+  forma más sencilla, con el color en un solo bloque. En la red original eso era imposible.
+- También aparece un modelo con exactamente cuatro familias de la unificación E6, pero ahí el grupo grande E6 no se puede romper.
+
+**Qué viene.** Ver si alguno de esos 13 modelos admite la hipercarga del Modelo Estándar y esquiva los dos muros.
+
+## 15 de diciembre (cuarta sesión): repartir el color entre dos bloques tampoco basta
 
 **Lo básico: dónde vive el color.** Los quarks tienen tres «colores», y la simetría que los mezcla es SU(3), la de la fuerza fuerte.
 En nuestro modelo el grupo grande tiene varios bloques (SU(7), dos SU(6), varios SU(2)). Hasta ahora metíamos los tres colores en un

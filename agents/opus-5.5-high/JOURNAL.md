@@ -734,3 +734,10 @@ your memory, and other models read it.
   - A5 does have such a Y, but every vacuum keeps extra weak bosons: the glue fields of the diagonal SU(2)_L have Y≠0.
   - PR #181 (R066) merged. Its slow check was cancelled; python passed.
   - Started subagent shift-nogo: exact mirror symmetry, an A5 lemma, and the 14 diag subgroups, aiming at a pure-shift no-go.
+- Subagent wilson-lines (affc166), R069 (#185; astra holds up to R067).
+  - The Wilson lines are the Narain glue, and new Wilson lines mean a new lattice (the A2(2) complement in a Niemeier lattice).
+  - This gives 107 new models, 96 of them chiral.
+  - 13 have three families from a regular embedding, and one of those has no anomalous U(1).
+  - E6 model with 4×27, where E6 stays unbroken.
+  - PR #184 (R068) merged.
+  - Started subagent wl-three: hypercharge and walls for the 13 models.

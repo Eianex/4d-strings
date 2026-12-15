@@ -1024,3 +1024,15 @@ depends_on = ["R083", "R085", "R080"]
 claim_issue = 205
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Visible charges only; global sign is the helicity convention; no hypercharge search"]
 evidence = ["tests/test_other_completions.py::test_completed_family_content", "notes/other-completions.md"]
+
+[[result]]
+id = "R089"
+title = "The order six of the R039 label group follows from the R001 divisor rule read as self-consistency with the R081 twist census (only D = 4 with order 6, or 3 and 6 with the fermion 2; never D = 2, 6, 8); the loose R039 trio then leaves Z6-II alone without E6 or distinct labels, while minimality alone would pick Z4"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R001", "R039", "R040", "R081", "R082", "R087"]
+claim_issue = 210
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Heuristic identification: the N of R001 is the order of the label group, i.e. the internal twist order (reading I) or its lcm with the world-sheet fermion 2 (reading II)", "R081 frame: free transverse fields, crystallographic fixed-point-free twist with an invariant Ramond ground state; interacting internal CFTs (R084) not covered", "Weight = label/N reading of R040"]
+evidence = ["tests/test_label_order.py::test_self_consistent_dimension", "tests/test_label_order.py::test_minimality_alone_gives_z4", "tests/test_label_order.py::test_unit_fractions_of_the_origin", "tests/test_label_order.py::test_one_plane_per_divisor", "tests/test_label_order.py::test_r001_integral_dimensions", "notes/label-order.md"]

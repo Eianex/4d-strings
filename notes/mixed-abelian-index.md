@@ -73,3 +73,10 @@ probado su invariancia modular. Los ±1 y ±2 no cuentan familias físicas.
 La elección de qué A₁ se empareja con qué carga en la comparación es la
 natural por bloques; con el emparejamiento cruzado el término de mezcla
 tiene coeficiente uno. No identificamos 000123 y 000240 con teorías completas.
+
+## Actualización (R083)
+
+En la compleción izquierda del modelo IV sobre N(E₆⁴), [R083](left-completion.md),
+solo el sector sin giro de este índice es físico. Las cancelaciones al olvidar
+una carga vienen de capas de k ≠ 0 que allí no son estados sin masa, y el
+índice completo no se anula con x = 1, con y = 1 ni con b = 1.

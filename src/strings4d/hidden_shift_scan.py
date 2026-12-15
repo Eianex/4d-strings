@@ -117,3 +117,38 @@ def two_copy_jobs() -> list[tuple[tuple[int, ...], tuple[int, ...], sp.Matrix, s
     y2^2 + y3^2 = 0 mod 12, i.e. level matched together with a level-matched visible shift."""
     pts = kac_points_class_zero()
     return [(s2, s3, y2, y3) for s2, y2, n2 in pts for s3, y3, n3 in pts if (n2 + n3) % 12 == 0]
+
+
+# ------------------------------------------------------------------ copy-0 shifts (R112)
+#
+# Copy 0 carries the plane F; the shift there must be orthogonal to F, i.e. in the Cartan of
+# the D4 = SO(8) of E6 roots orthogonal to F. D4_SIMPLE are its simple roots in the E6 root
+# coordinates of copy 0 (central node second); a D4 Kac point s (marks (1, 2, 1, 1)) gives
+# 6 y0 = sum s_i omega_i. E6* ∩ F^perp is the D4 root lattice (the three minuscule D4 classes
+# have half-integral E6 Dynkin labels), so 6 y0 is always in copy 0's E6 root lattice and the
+# glue classes (c, 0, c, c) contain no shift orthogonal to F.
+
+D4_SIMPLE = ((0, -1, 0, 0, 0, 0), (0, 0, -1, -1, 0, 0), (0, 0, 0, 0, -1, 0), (0, 0, 1, 0, 0, 0))
+MARKS_D4 = (1, 2, 1, 1)
+
+
+def d4_fundamental_weights() -> list[sp.Matrix]:
+    """omega_i of the copy-0 D4 (E6 root coordinates of copy 0, 1 x 6)."""
+    from strings4d.niemeier_e6 import E6_CARTAN
+    al = [sp.Matrix([r]) for r in D4_SIMPLE]
+    c = sp.Matrix(4, 4, lambda i, j: (al[i] * E6_CARTAN * al[j].T)[0])
+    ci = c.inv()
+    return [sum((ci[i, j] * al[j] for j in range(4)), sp.zeros(1, 6)) for i in range(4)]
+
+
+def d4_kac_points() -> list[tuple[int, ...]]:
+    """D4 Kac labels (s0 implicit, sum marks * s <= 6): 130 points."""
+    from itertools import product
+    return [s for s in product(range(7), repeat=4)
+            if sum(a * b for a, b in zip(MARKS_D4, s, strict=True)) <= 6]
+
+
+def copy0_shift(s0) -> sp.Matrix:
+    """6 y0 in copy 0 (1 x 6, E6 root coordinates) for the D4 Kac labels s0."""
+    om = d4_fundamental_weights()
+    return sum((s0[i] * om[i] for i in range(4)), sp.zeros(1, 6))

@@ -62,12 +62,12 @@ analysis: [`math-tools/shared_core.py`](../../math-tools/shared_core.py), output
 
 | Statement (`Proved` file) | declarations in cone |
 |---|---|
-| `AbcInequalityRationals` | 21,924 |
-| `ClassGroupsAndFields` | 25,250 |
-| `EffectiveRoth` | 21,957 |
-| `EffectiveSubspace` | 3,465 |
-| `MordellPlaneCurves` | 22,931 |
-| **common to all five** | **1,949** |
+| `AbcInequalityRationals` | 27,396 |
+| `ClassGroupsAndFields` | 30,883 |
+| `EffectiveRoth` | 27,428 |
+| `EffectiveSubspace` | 3,403 |
+| `MordellPlaneCurves` | 28,412 |
+| **common to all five** (first parser version) | **1,949** |
 
 Membership of the key declarations in the five project-11 cones (`numerical`, `lean_decls.py`): the model over a
 field `w058570`, the absolute model `v746865`, the degree `v622112`, the Frobenius datum `w904492.w143928`, the
@@ -268,15 +268,15 @@ controlled by the degree; the degree is bounded by log c; and this forces rad(ab
 
 ## 5. How the same thing serves the other results (`heuristic`, from statement names and cones)
 
-- **Effective Roth, effective subspace** (project-11): same cone as abc (21,957 declarations for Roth); the Witt zero
+- **Effective Roth, effective subspace** (project-11): a cone of the same size as abc (27,428 declarations for Roth); the Witt zero
   lemma `v285448` has a number-field version `w763284` (house heights, discriminants) for algebraic points.
-- **Mordell for plane curves, class groups** (project-11): cones of 22,931 and 25,250 declarations; both contain
+- **Mordell for plane curves, class groups** (project-11): cones of 28,412 and 30,883 declarations; both contain
   the absolute model, its construction `w811547` and the degree `w378748` (`numerical`, cone membership). How each
   encodes its objects is not yet read.
 - **Szpiro, Vojta, Bombieri–Lang, Zilber–Pink, Serre uniformity** (other projects): the cross-project common cone
   (§1) contains the absolute model, the degree and the Frobenius data; each statement adds its own encoding
   (elliptic curves `jInv`, `minDiscOrd` in Szpiro; subvarieties in Zilber–Pink).
-- **Exception to watch:** `EffectiveSubspace` in project-11 has a much smaller cone (3,465). Either it is proved by
+- **Exception to watch:** `EffectiveSubspace` in project-11 has a much smaller cone (3,403). Either it is proved by
   a reduction to a result whose proof the parser cannot follow (anonymous instances, field notation), or it really
   uses a thinner part of the library. `idea to check`.
 
@@ -356,7 +356,7 @@ and (c) running auxiliary-polynomial arguments in Witt coordinates inside that o
    renamings that extends to an additive map dominating a family of constraints — a Hahn–Banach/linear-programming
    extension made invariant by averaging over a locally finite group (`w694434.w885816`). So the height is obtained
    by **duality**, not by a formula. `heuristic`; next: read `w916145` (the constraints).
-4. **EffectiveSubspace** cone of 3,465: explain the exception.
+4. **EffectiveSubspace** cone of 3,403: explain the exception.
 5. **Typecheck** the readable restatement of §2 against Mathlib (optional; needs a Mathlib cache).
 
 ## Reproduction

@@ -17,6 +17,9 @@ enumeration of strings4d.rigid_lattice_census.spectrum_fast, whose results are c
 3. A7^2D5^2 #25 (the census's "most promising" model): in the class colour + weak inside the
    SU(6), the only three-family hypercharge of the faces searched is the Georgi-Glashow one, and
    every Standard-Model singlet with Y = 0 is an SU(5) singlet: SU(5) cannot be broken (wall A).
+4. A5^4D4 #23 (found by the cheap ranking of the other models): a hypercharge with k_Y = 7/3 and
+   no fractional electric charge at all, and a 7-vev kernel-1 D-flat support leaving exactly
+   SM x SU(3) x SU(6)^2, F-flat (no source passing twist, H and block rules) through degree 4.
 """
 
 from fractions import Fraction
@@ -116,3 +119,39 @@ def test_a7_2d5_2_25_georgi_glashow_hypercharge_keeps_su5():
     # every Y = 0 singlet fixes an SU(5) (20 roots) containing colour and weak, and no U(1)
     # survives besides those inside it: the vevs cannot break SU(5)
     assert T.stabiliser(M, E25, cands) == (20, 20, 0, (6, 20))
+
+
+# A5^4D4 #23 "A5^2 A2^2 A1^4": the integer-charge hypercharge found by the K = 0 ranking
+# (agents/opus-5.5-high/rigid/census/vacua/: rank.py, top.py, mkrec.py, vac2.py, towers2.py)
+U23 = [0] * 5 + [3, 6, 9, 6, 3] + [0] * 5 + [3, 6, 9, 6, 3, 6, 6, 3, 3]
+W23 = [0] * 5 + [-3, -6, -9, -6, -3] + [0] * 5 + [3, 0, -3, 0, 3, 0, 6, 3, 3]
+A23 = (0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 4, 2, 0, 3, 0, 0, 0, 0, 0, 0, 0)
+E23 = (_v(["-1"] + ["0"] * 21), _v(["2", "-1"] + ["0"] * 20),
+       _v("0 -1 1 0 1 0 0 0 0 4 0 -7 -2 -1 2 8 0 -6 0 0 -4 0".split()))
+Y23 = _v("0 2/3 -1/6 0 -5/2 0 0 0 0 -1/2 0 5/2 0 -1/2 -4 -13 0 9 0 0 5 0".split())
+S23 = [5, 14, 33, 37, 18, 29, 6]
+W23_VEV = [3, 1, 3, 4, 3, 2, 2]
+
+
+def test_a5_4d4_23_integer_charges_and_kernel_one_vacuum():
+    """k_Y = 7/3 (sin^2 theta_W = 3/10), three net families, every Standard-Model-charged state
+    with integer electric charge; a 7-vev kernel-1 D-flat support leaving exactly
+    SM x SU(3) x SU(6)^2, with no rule-passing F-term source through degree 4."""
+    cm = V.CensusModel("A5^4D4", U23, W23, A23)
+    M = cm.M
+    assert not any(cm.L)
+    assert all(M.ip(Y23, v) == 0 for v in E23) and 2 * M.ip(Y23, Y23) == Fraction(7, 3)
+    assert V.net_families(M, E23, Y23) == T.target(3, 1)
+    mult = V.multiplets(M, E23, Y23)
+    assert not any(V.fractional(nm, y) for (nm, y) in mult)
+    assert sum(m for (nm, y), m in mult.items() if (nm, y) != ("(1,1)", 0)) == 91
+    cands = cm.singlets(E23, Y23)
+    assert len(cands) == 45
+    S = [cands[i] for i in S23]
+    assert cm.conflict_free(S)
+    assert all(sum(w * s[j] for w, s in zip(W23_VEV, S, strict=True)) == 0 for j in range(22))
+    assert len(V.kernel(S)) == 1
+    # unbroken: SU(3)_c, SU(2)_w, U(1)_Y, hidden SU(3) x SU(6) x SU(6)
+    assert T.stabiliser(M, E23, S) == (6, 2, 1, (2, 6, 6, 30, 30))
+    # kernel 1: every source is psi.phi^n1.I^t; none passes twist, H and the block rule to degree 4
+    assert all(r != "pass" for *_, r in V.sources(cm, S, 4))

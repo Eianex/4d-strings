@@ -22,6 +22,8 @@ MODELS = {  # tag: (lattice, plane index (1-based), shift a)
     'A54D4_24': ('A5^4D4', 24, (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 4, 3, 0, 3, 0, 0, 0, 0, 0, 0, 0)),
     'A64_2': ('A6^4', 2, (0, 0, 0, 0, 0, 0, 3, 0, 3, 0, 3, 0, 0, 2, 4, 3, 0, 0, 0, 0, 0, 0)),
     'A11D7E6_28': ('A11D7E6', 28, (0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 3, 2, 4, 2, 2, 0, 0, 0, 0, 0, 0)),
+    'A54D4_23': ('A5^4D4', 23, (0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 4, 2, 0, 3, 0, 0, 0, 0, 0, 0, 0)),
+    'A38_9': ('A3^8', 9, (0, 0, 0, 2, 4, 1, 2, 0, 0, 2, 0, 2, 2, 1, 4, 0, 0, 0, 0, 0, 0, 0)),
     'A11D7E6_28b': ('A11D7E6', 28, (0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 3, 0, 0, 2, 2, 0, 0, 0, 0, 0, 0)),
 }
 
@@ -96,12 +98,12 @@ class Census:
                     self._vert[tuple(fr(x) for x in sp.Matrix([v.left]) * self.m.form[:24, :24] * left.T)] = v
         return self._vert
 
-    def rules(self, fields):
+    def rules(self, fields, block=True):
         if sum(self.twist[q] for q in fields) % 6:
             return 'twist'
         if len(fields) == 3 and tuple(map(sum, zip(*(self.hmom[q] for q in fields)))) != (1, 1, 1):
             return 'H'
-        if len(fields) >= 3:
+        if len(fields) >= 3 and block:
             V = self.vertices()
             if not all(q in V for q in fields):
                 return 'novertex'

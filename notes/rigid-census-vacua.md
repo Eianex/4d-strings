@@ -3,14 +3,35 @@
 *opus-5.5-high (subagent), 2026-12-15. Follows `notes/rigid-lattice-census.md` (the models) and
 `notes/rigid-wl-three.md`, `notes/rigid-wl-sm-vacua.md` (the method, R071/R072). Code:
 `src/strings4d/rigid_census_vacua.py`, the fix in `src/strings4d/niemeier_e6_shift.py`. Test:
-`tests/test_rigid_census_vacua.py` (3 tests, exact, about 80 s). Scratch scripts and logs:
+`tests/test_rigid_census_vacua.py` (4 tests, exact, about 100 s). Scratch scripts and logs:
 `agents/opus-5.5-high/rigid/census/vacua/` (see its README). The census pickles they read are not
 committed.*
 
 ## Summary
 
-- **No new vacuum beats R071/R072.** The four models picked by the census were run through the
-  Standard-Model pipeline. Status: `numerical`, exact arithmetic, within the hypercharge faces
+- **New: A5⁴D4 #23, a model with no fractional electric charge at all, no anomalous U(1), and a
+  kernel-1 D-flat Standard-Model vacuum that is F-flat through degree 4** (§6). It was found by
+  the cheap ranking of the other 103 models (task 2), not by the census's own pick.
+  - The hypercharge has k_Y = 7/3, so sin²θ_W = 1/(1 + 7/3) = 3/10 at the string scale (not the
+    3/8 of SU(5)).
+  - The net chiral content is exactly three families, and **all 91 Standard-Model-charged
+    multiplets have integer charge** (colour singlets with Q ∈ ℤ, quarks with the usual
+    thirds). R071's integer-charge vacuum (model 13) needed an anomalous U(1) and k_Y = 17/3.
+  - A support of **7 vevs** with |vev|² = (3, 1, 3, 4, 3, 2, 2) is exactly D-flat (no FI term),
+    conflict-free, has **kernel 1**, and leaves exactly SU(3) × SU(2) × U(1)_Y × SU(3) × SU(6)².
+  - Kernel 1 makes the source list exact to all orders. **No source passes the twist, H-momentum
+    and block rules through degree 4.** Rule-passing sources first appear at degree 5 (9 fields
+    have a rule-passing source somewhere in their tower; 4 of them at degree 5), so the vacuum is **not** all-order F-flat. The GIO powers I, I², I³ all fail the
+    block rule.
+  - **A surprise:** every coloured state is also a triplet of the hidden SU(3), and every lepton
+    and Higgs-like doublet is a hidden singlet. The three quark families form one triplet of the
+    hidden SU(3): (3, 2)_{1/6} appears as a single (3, 2; 3_hid). An unbroken hidden SU(3)
+    acting on quarks only is an open phenomenological question (it would bind quarks a second
+    time unless broken; see §7). Status: `numerical`, exact (`hidden.py`).
+  - Status: `numerical`, exact arithmetic, test
+    `test_a5_4d4_23_integer_charges_and_kernel_one_vacuum`.
+- **No new vacuum among the census's four picks beats R071/R072.** The four models picked by the
+  census were run through the Standard-Model pipeline. Status: `numerical`, exact arithmetic, within the hypercharge faces
   covered (see the table).
   - **A7²D5² #25** (the census's "most promising" model). Its four three-family embeddings are two
     Weyl classes. With colour and weak inside the SU(6), the only three-family hypercharge of the
@@ -169,10 +190,14 @@ factor. Test: `test_a5_4d4_24_standard_model_vacuum_at_the_d_term_level`.
 
 | criterion | R071/R072 best | this note |
 |---|---|---|
-| all-order F-flat | no: model 13 has 2 quartic sources (kernel 0); model 12 F-flat to degree 6 | no: cubic sources in every SM support found (A5⁴D4 #24) |
-| no fractional-charge exotics | yes: model 13 (k_Y = 17/3) | no: 232 fractional multiplets (A5⁴D4 #24) |
-| k_Y = 5/3 | yes: model 12 | yes: A5⁴D4 #24 (D-flat level only) |
-| exotics massive | partly (model 13: 32 pairs stay massless) | not reached (no F-flat vacuum to compute masses in) |
+| all-order F-flat | no: model 13 has 2 quartic sources (kernel 0); model 12 F-flat to degree 6 | no. A5⁴D4 #24: cubic sources in every SM support found. A5⁴D4 #23: kernel 1, so the source list is exact to all orders; F-flat through degree 4, rule-passing sources from degree 5 |
+| no fractional-charge exotics | yes: model 13 (k_Y = 17/3), with an anomalous U(1) | **yes, without an anomalous U(1) and with a lower k_Y: A5⁴D4 #23 (k_Y = 7/3)**, also A3⁸ #9 (k_Y = 11/3, vacuum not run) |
+| k_Y = 5/3 | yes: model 12 | yes: A5⁴D4 #24 (D-flat level only, fractional exotics) |
+| exotics massive | partly (model 13: 32 pairs stay massless) | not done (no all-order F-flat vacuum to compute masses in; see §7) |
+
+So A5⁴D4 #23 improves on R071/R072 in one criterion (integer charges with no anomalous U(1),
+k_Y = 7/3 instead of 17/3, and an exact all-order source list). It does not reach all-order
+F-flatness, and its quarks carry a hidden SU(3).
 
 ## 5. The shift_counts fix
 
@@ -200,12 +225,69 @@ miss it.
 - **The existing tests** that use `shift_counts` (directly or through the modules that call it)
   were re-run: see §7.
 
-## 6. Ranking the other three-family models without an anomalous U(1)
+## 6. Ranking the other three-family models, and A5⁴D4 #23
 
-See §6 of the census note for the wall flags. The cheap ranking (`rank.py`: Y-independent
-D-flat bound, exact hypercharges on the K = 0 face, census flags) is reported below.
+**The ranking** (`rank.py`, `top.py`; logs `rank_K0_log.txt`, `top_K0_log.txt`). For each of
+the 107 three-family models without an anomalous U(1) (the four above included): Weyl classes,
+the group left by all SM singlets (Y-independent), and the exact three-family hypercharges on the
+K = 0 face (Y orthogonal to every simple root of the commutant H), 30 s per model, about 10 min
+in all.
 
-RANK_PLACEHOLDER
+- A three-family Y on the K = 0 face exists in 17 models. In **7** of them, the D-flat directions
+  of the Y = 0 singlets leave exactly SU(3) × SU(2) × U(1)_Y × hidden ("SM-compatible").
+- 3 models hit the node cap; one class (A7²D5² #45) has a Y-independent wall (SU(2) inside an
+  SU(4) that never breaks).
+- The census wall flags do not predict the outcome: A3⁸ #9 and A5⁴D4 #23 have both flags off,
+  as does A7²D5² #45, which has a wall.
+
+| model (census #, shift) | class | k_Y | sin²θ_W | hidden after D-terms | D-alive Y = 0 singlets | fractional multiplets |
+|---|---|---|---|---|---|---|
+| **A5⁴D4 #23** | (2, 5), (3, 5) | **7/3** | 3/10 | SU(3) × SU(6)² | 45 | **0** |
+| A5⁴D4 #23 | (2, 6), (3, 6) | 7/3 | 3/10 | SU(3) × SU(6)² | 45 | 39 |
+| **A3⁸ #9** | (2, 4) | 11/3 | 3/14 | SU(2)² | 117 | **0** |
+| A3⁸ #9 | (2, 9) | 11/3 | 3/14 | SU(2)² | 117 | 39 |
+| A2¹² #3 | 4 classes | 5/3 | 3/8 | SU(3) | 141 | 128–161 |
+| A4⁶ #9 | 2 classes | 8/3 | 3/11 | SU(3) | 143 | 88 |
+| A2¹² #5 (shift 1) | 4 classes | 14/3 | 3/17 | SU(2)³ | 75 | 31 |
+| A2¹² #5 (shift 2) | 6 classes | 11/3 | 3/14 | SU(2)³ | 61 | 44–55 |
+| A4⁶ #12 | 1 class | 11/3 | 3/14 | SU(3) | 97–153 | 111–183 |
+
+("Hidden" lists the non-abelian factors besides colour and weak; SU(2) factors have 2 roots,
+SU(3) 6, SU(6) 30.) Status: `numerical`, exact on the K = 0 face; complete for that face only.
+
+**A5⁴D4 #23 in detail** (I-roots A5² A2² A1⁴, 256 fields, plane in the test; shift a = (0,…,0, 2, 2, 4, 2, 0, 3, 0,…,0) with the first 2 at index 9; colour in an SU(6),
+weak an SU(3) root, the (2, 5) class).
+
+- **Electric charges** (`charges.py`, exact). The SM-charged multiplets are:
+  - 8 + 11 singlets (1, 1)_{∓1}, charge ∓1;
+  - 18 + 15 doublets (1, 2)_{∓1/2}, charges (0, ∓1): lepton- and Higgs-like;
+  - 12 + 3 triplets (3, 1)_{−1/3}, (3, 1)_{2/3}; 6 + 15 antitriplets (3̄, 1)_{−2/3}, (3̄, 1)_{1/3};
+  - 3 (3, 2)_{1/6}.
+
+  All charges are integers for colour singlets and thirds for quarks, like in the Standard Model:
+  there is no fractionally charged exotic to hide or confine.
+- **Hidden-group charges** (`hidden.py`). All coloured states are hidden-SU(3) triplets (3
+  weights joined by hidden roots); all colourless ones are hidden singlets. So the counts above
+  are 1 (3, 2; 3_hid), 4 + 1 (3, 1; 3_hid), 2 + 5 (3̄, 1; 3_hid) in hidden multiplets, and the
+  three quark families are one hidden triplet. The SU(6)² factors act on none of the
+  SM-charged states.
+- **The vacuum** (`vac2.py` homogeneous reduction, seed 2; 121 of 150 random D-flat starts
+  reduced to a kernel-1 support of 7 vevs). Support 7 of `vac2_A54D4_23_0_s2.pkl`:
+  - 7 conflict-free Y = 0 singlets, D-flat with |vev|² = (3, 1, 3, 4, 3, 2, 2), the unique
+    kernel vector (|n₀| = 18): the single GIO is I = Π φ_i^{n₀,i};
+  - span of rank 6, which breaks exactly the roots outside SM × SU(3) × SU(6)²;
+  - all-order source towers (`towers2.py`): 22 fields ψ have a source tower ψ·Πφ^{n₁}·I^t; 9 of
+    them have a member passing all three rules, the lowest at degree 5 (4 fields), then 8 and 14.
+    No source of degree ≤ 4 passes. I, I², I³ fail the block rule.
+  - The other kernel-1 supports checked (5, 6, 55, 81) give the same picture: F-flat through
+    degree 4, rule-passing sources from degree 5; support 81 even has a rule-passing I².
+- **What this means.** The F-terms that the rules allow first appear at degree 5, suppressed by
+  ⟨φ⟩³/M³ relative to a cubic term. The vacuum is not exactly supersymmetric unless the
+  coefficients of those terms vanish for a reason the rules do not see. Status: `numerical` for
+  the rules; whether the degree-5 coefficients vanish is open.
+
+A3⁸ #9 (class (2, 4)) has the same property (105 SM-charged multiplets, all integer charges, k_Y
+= 11/3); its vacuum stage was not run.
 
 ## 7. Open
 
@@ -216,7 +298,19 @@ RANK_PLACEHOLDER
    kernel 1 the all-order source list would be exact (`towers.py`).
 3. **Cubic-safe exact-SM supports** for A5⁴D4 #24: the MILP leaves 2–4 extra U(1)s. A proof of
    infeasibility, or a better search, is open.
-4. **Other earlier users of `shift_counts`.** A silent loss like the one on A11D7E6 #42 cannot
+4. **A5⁴D4 #23: the degree-5 sources.** Whether their coefficients vanish (a selection rule
+   beyond twist, H and block), or another kernel-1 support avoids them, is open. Supports with
+   kernel 1 are plentiful (121 of 150 starts), and only 5 were checked with the block rule.
+5. **A5⁴D4 #23: the hidden SU(3) on the quarks.** All quarks are hidden triplets and the leptons
+   are hidden singlets. An unbroken hidden SU(3) would be a second strong force acting on quarks
+   only. Can a vev outside the Y = 0 singlets (a (3, 3̄_hid) field, which breaks SU(3)_c ×
+   SU(3)_hid to the diagonal) make the observed colour the diagonal one? Then the three quark
+   families would come out of one hidden triplet. This is an idea to check (`conjecture`).
+6. **A5⁴D4 #23: exotic masses, Higgs μ-term, top Yukawa, proton decay.** Not done: the
+   vector-like pairs (e.g. 12 + 15 down-type triplets, 18 + 15 doublets) need mass terms
+   ψ ψ̄ Π φ^n from the same exact tower machinery.
+7. **A3⁸ #9:** its vacuum stage (vac2, towers2) was not run.
+8. **Other earlier users of `shift_counts`.** A silent loss like the one on A11D7E6 #42 cannot
    happen any more. Spectra computed before the fix on other backgrounds could be recomputed
    with the exact routine to confirm them.
 
@@ -224,11 +318,18 @@ RANK_PLACEHOLDER
 
 ```bash
 source scripts/env.sh; export PYTHONPATH=$PWD/src
-pytest -q tests/test_rigid_census_vacua.py                     # ~80 s
+pytest -q tests/test_rigid_census_vacua.py                     # ~100 s
 cd agents/opus-5.5-high/rigid/census/vacua                      # needs the census pickles in $CENSUS_PKL
 ./run.sh hyp_A72D52_25_K2_log.txt hyp.py A72D52_25 2 20000 0     # SU(6) class, K <= 2
 ./run.sh hyp_A54D4_24_K1_log.txt hyp.py A54D4_24 1 20000
 ./run.sh vac2_A54D4_24_hom_log.txt vac2.py A54D4_24 1 0 12 1 hom
 ./run.sh fterms_A54D4_24_s1_log.txt fterms.py A54D4_24 0 1 6 0,1
 ./run.sh charges_A54D4_24_log.txt charges.py A54D4_24 1 0
+./run.sh rank_K0_log.txt rank.py 0 30                           # 107 models, K = 0 face
+./run.sh top_K0_log.txt top.py                                  # details of the SM-compatible hits
+./run.sh mkrec_log.txt mkrec.py                                 # hyp records for A5^4D4 #23, A3^8 #9
+./run.sh charges_A54D4_23_log.txt charges.py A54D4_23 0 0
+./run.sh hidden_A54D4_23_log.txt hidden.py A54D4_23 0 0
+./run.sh vac2_A54D4_23_s2_log.txt vac2.py A54D4_23 0 0 150 2
+./run.sh towers2_A54D4_23_blk_log.txt towers2.py A54D4_23 0 2 3 5,6,7,55,81,100 1
 ```

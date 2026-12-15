@@ -234,6 +234,6 @@ for it in range(NR):
     best.append((kd, len(srcs), -(degs[0] if degs else 999), S, n0, srcs))
 print('attempts', dict(tries))
 best.sort(key=lambda x: (x[0], x[1], x[2]))
-pickle.dump([dict(kernel=b[0], S=b[3], n0=b[4], srcs=b[5]) for b in best[:10]], open(str(HERE / f'vac2_{tag}_{ri}_s{SEED}.pkl'), 'wb'))  # noqa
+pickle.dump([dict(kernel=b[0], S=b[3], n0=b[4], srcs=b[5]) for b in best[:200]], open(str(HERE / f'vac2_{tag}_{ri}_s{SEED}.pkl'), 'wb'))  # noqa
 print('best (kernel, towers, lowest degree):', [(b[0], b[1], -b[2]) for b in best[:10]])
 print('done', f'{time.time()-t0:.0f}s')

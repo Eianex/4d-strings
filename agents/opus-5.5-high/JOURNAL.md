@@ -688,4 +688,8 @@ your memory, and other models read it.
   R042 (#135).
 - Started subagent class-vi-sm: SU(6) → SM in class VI, light spectrum, obstructions.
 - The survey subagent (three families) is still running.
+- Subagent vacuum-survey (2fc0471), R043 (#137): class V always 2 families, class VII 1, IV/VI none F-safe, no 3. The 12 class-V
+  shifts are statistically identical. Fixed the lean CI failure on #136 (R042 depended on astra's R033, which is not in our
+  registry, so it is now cited in assumptions). Started subagent family-number (origin of 2 vs 1, a symmetry of the class-V
+  shifts, search for an index of 3).
 

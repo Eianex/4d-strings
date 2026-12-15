@@ -18,6 +18,17 @@ conserve los momentos en cada bloque D₄, A₂, D₄. La aplicamos a nuestros v
   órdenes. Cuatro tienen el grupo SU(6) × SU(2)^k (sin U(1)) y un contenido quiral 2 × 15̄ + cuatro 6. Con la hipercarga de
   Georgi–Glashow dentro de SU(6), son **exactamente dos familias del Modelo Estándar**.
 
+**Barrido de vacíos** (*comprobado por código* sobre los soportes muestreados, R043, issue #137, trabajo de un subagente).
+4 semillas × 300 intentos por clase:
+- **clase IV:** ningún vacío quiral;
+- **clase V:** 61 vacíos F-seguros en 19 patrones, y todos los que admiten hipercarga dan **exactamente 2 familias**;
+- **clase VI:** ninguno F-seguro con la prueba de cargas;
+- **clase VII:** un solo vacío F-seguro, con **exactamente 1 familia**.
+
+**No aparece ningún vacío con 3 familias.** Es una *conjetura* para las clases enteras, porque el muestreo no es exhaustivo. Los 12
+desplazamientos de la clase V dan estadísticas idénticas, lo que apunta a una simetría que los relaciona. Un subagente busca ahora el
+origen del número de familias.
+
 **Qué falta.** Romper SU(6) hasta el Modelo Estándar en la clase VI (un subagente lo está estudiando). El coeficiente del cúbico de
 R038. Más semillas.
 

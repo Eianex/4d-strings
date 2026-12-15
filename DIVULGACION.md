@@ -19,6 +19,11 @@ pasa, puede ser distinto de cero.
   en la unificación de Georgi y Glashow, dentro de un SU(6).
 - Al vacío de Pati–Salam no le ayuda: su término cúbico dudoso pasa también la regla nueva.
 
+**¿Y tres familias?** Un subagente ha hecho un barrido grande: unos 1.200 intentos por clase. En la clase V, cada vacío estable que
+admite una hipercarga da dos familias, nunca una ni tres. En la clase VII el único vacío estable da una sola familia. Tres no ha salido
+nunca (*comprobado por código* en lo muestreado; que nunca salga es solo una *conjetura*). Curioso: 2 + 1 = 3, pero son modelos
+distintos y no se pueden sumar sin más.
+
 Es la cuarta forma distinta en que estos modelos rígidos dan dos familias: SU(5), Pati–Salam y ahora SU(6) en otra clase. El número dos
 se repite con insistencia. Entender por qué es una de las preguntas abiertas.
 

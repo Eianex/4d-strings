@@ -303,3 +303,18 @@ evidence = [
   "notes/d4-rigidity.md",
 ]
 
+[[result]]
+id = "R043"
+title = "Survey of F-safe rigid vacua (classes IV-VII, 4 seeds x 300 trials): class V gives exactly 2 SM families in every pattern admitting a hypercharge, class VII's only F-safe vacuum gives 1, classes IV and VI none; no 3-family vacuum found"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R016", "R029", "R036"]
+claim_issue = 137
+assumptions = ["root-difference-free supports, 4 seeds x 300 trials per class (not exhaustive); 'never three' is a conjecture for the classes", "F-safety by the charge test", "hypercharge in the Cartan commutant of SU(3)xSU(2) (no diagonal or principal embeddings)"]
+evidence = [
+  "tests/test_rigid_vacuum_survey.py",
+  "notes/rigid-vacuum-survey.md",
+]
+

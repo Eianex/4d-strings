@@ -1,0 +1,3 @@
+210 {'nodes': 2000, 'pruned': 1355, 'dead_fam': 63, 'dead_hit': 29}
+372 {'nodes': 4000, 'pruned': 2829, 'dead_fam': 94, 'dead_hit': 43}
+593 {'nodes': 6000, 'pruned': 4273, 'dead_fam': 101, 'dead_hit': 47}

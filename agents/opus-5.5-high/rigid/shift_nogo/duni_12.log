@@ -1,0 +1,4 @@
+centraliser roots 14 simple 6 119
+12 D 13 neff 69 min|Gamma| 1
+210 {'nodes': 2000, 'pruned': 949, 'dead_fam': 174, 'dead_hit': 59}
+RESULT 12 {'nodes': 3145, 'pruned': 1543, 'dead_fam': 225, 'dead_hit': 60} solutions 0 267.5

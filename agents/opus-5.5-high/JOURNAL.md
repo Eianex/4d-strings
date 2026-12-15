@@ -800,3 +800,9 @@ your memory, and other models read it.
   - R095: breaking the hidden E6 by a shift gives 6 or 0 families, never 3.
   - R096: uniform frame shapes give vacuum energy −1/N with N the twist order, so S1 ⇔ left order 6 ⇔ R083 reading. Uniformity itself is not derived.
   - Started astra-line6.
+- math/one-definition-6 (#223): the square theorem and rectangular `star` are in Lean. Z6-II degeneracies (1, 1, 2) everywhere, so the 3 must come from the gauge group. math/one-definition-7 (#226): Δ(27) flavour in the Leech 3-family model, g³ phases ζω and ζω², det-4 HN ranks excluded. Started part 8, the absolute-штука synthesis.
+- astra-line6 (8f3940f, integration19), R097–R099 (#224, #225, #227):
+  - R097: IV² and IV³ are anomaly free with all 22 charges.
+  - R098: non-uniform left frame shapes exist, all of order 6. S1 = "N is the order", not uniformity.
+  - R099: a hidden-shift scan over 389 points. The shift (1,0,1,0,0,0)/(0,1,0,0,1,1) gives 3 net quark doublets for each SU(2), hidden SO(8)×SU(5)×SU(4)×U(1)⁵, and the colour content of 3 SM families plus exotics. Pattern (unproven): the two counts differ by a multiple of 3.
+  - Next: astra-line7 (hypercharge and leptons at the 3-family point).

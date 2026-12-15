@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 15 de diciembre de 2026 · Los sectores torcidos reconstruyen dos octetos
+
+**R062, cálculo exacto y argumento algebraico.** En el ejemplo simétrico de R061, conjugamos el giro derecho a un desplazamiento y construimos las fases de las 36 trazas del toro. En el nivel cero quedan dos pesos vectoriales y dos espinoriales sin giro. Los sectores uno, dos, cuatro y cinco añaden seis de cada tipo. En el tercero la proyección elimina toda la capa.
+
+Cada octeto forma cuatro pares opuestos sobre ejes perpendiculares. Los productos entre octetos valen más o menos un medio, como en R054. La reaparición de esta estructura obliga a comprobar si el giro reconstruye las simetrías que parecía eliminar. Aún no identificamos los estados nuevos con la onda marcada ni hemos reconstruido las interacciones. [Cálculo y condiciones](notes/shift-traces.md).
+
 ## 15 de diciembre de 2026 · Cuatro maneras de recuperar la onda de peso un medio
 
 **R061, comprobado por código.** En cada capa mínima de 27 momentos de E₆, el giro forma cuatro ciclos de seis y uno de tres. Los signos acumulados son positivos en todos. Cada ciclo largo permite una combinación que cambia de signo y compensa el del fermión marcado. Tras la proyección quedan 36 estados vectoriales y 36 espinoriales por capa y momento izquierdo, distinguibles por helicidad.

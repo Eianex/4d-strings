@@ -259,3 +259,104 @@ def test_helicity_insertions():
                 assert projected == [5*z**2+5*z**-2+26, 18*z+18/z]
             assert sp.expand(signed).coeff(t, 0).expand() == expected.expand()
             assert sp.expand(signed.subs(t, 1)-sum(mult)*(u-2)**2) == 0
+
+
+def test_shift_representative():
+    theta = sp.Matrix([[1, 2, 3, 2, 1, 2]])
+    roots = sp.eye(6)[:5, :].col_join(theta)
+    assert abs(roots.det()) == 2 and theta*G == sp.eye(6)[5, :]
+    coxeter = sp.prod(sp.eye(6)-G*r.T*r for r in (roots.row(i) for i in range(6)))
+    change = sp.Matrix([[1, 1, 2, 1, 1, 1], [0, 1, 1, 1, 0, 0],
+                        [0, -1, -1, -1, -1, 0], [0, 1, 1, 1, 1, 1],
+                        [0, -1, -1, 0, 0, -1], [0, 0, -1, -1, 0, -1]])
+    assert change*G*change.T == G and all(t.is_integer for t in W*(change-sp.eye(6)))
+    assert coxeter*change == change*TWIST
+    # Embed A5 in six coordinates of sum zero and A1 along a length-squared-two axis.
+    embed = (sp.eye(7)[:5, :]-sp.eye(7)[1:6, :]).col_join(sp.eye(7)[6, :])
+    lattice = roots.inv()*embed
+    assert lattice*sp.diag(1, 1, 1, 1, 1, 1, 2)*lattice.T == G
+    assert all(t % 1 == sp.S.Half for t in lattice[5, :])
+    # Phase multiset on the minimal 27 agrees with R061.
+    shift = sp.Matrix([5, 3, 1, -1, -3, -5, 6])/12
+    for sector in (1, -1):
+        phases = [6*(v*lattice*shift)[0] % 6 for v in minimal_shell(sector*W)]
+        assert [phases.count(i) for i in range(6)] == [5, 4, 5, 4, 5, 4]
+
+
+def shifted_shell(k, half, spin):
+    # All coordinates scaled by 12. The last bosonic coordinate has metric 2.
+    shift = (5, 3, 1, -1, -3, -5, 3, 0, half, 2, 4)
+    metric = (1,)*6+(2,)+(1,)*4
+    dual = tuple(a*b for a, b in zip(shift, metric, strict=True))
+    assert sum(a*b for a, b in zip(dual, shift, strict=True)) == 144
+    assert sum(shift[:6]) == 0 and all(t % 2 for t in shift[:7])
+    assert sum(shift[7:]) % 4 == 0 and all(t % 2 == 0 for t in shift[7:])
+
+    def options(t, offset):
+        return [n for n in range(-12, 13) if (n-k*t-offset) % 12 == 0]
+
+    fermions = [f for f in product(*(options(t, spin) for t in shift[7:]))
+                if (sum(f)-k*sum(shift[7:])) % 24 == 12]
+    for glue in (0, 6):
+        for a in product(*(options(t, glue) for t in shift[:6])):
+            if sum(a):
+                continue
+            for b, f in product(options(shift[6], glue), fermions):
+                v = a+(b, b)+f  # duplicate the A1 coordinate for Euclidean products
+                if sum(t*t for t in v) != 144:
+                    continue
+                phase = sum(t*u for t, u in zip(a+(b,)+f, dual, strict=True))-72*k
+                assert phase % 24 == 0 and k*phase % 144 == 0
+                yield v, (phase//24) % 6
+
+
+def test_projected_zero_levels():
+    for half in (-6, 6):
+        shells = []
+        for spin in (0, 6):
+            raw = [list(shifted_shell(k, half, spin)) for k in range(6)]
+            assert list(map(len, raw)) == [8, 2, 2, 4, 2, 2]
+            kept = [[v for v, j in sector if j == 0] for sector in raw]
+            assert list(map(len, kept)) == [2, 2, 1, 0, 1, 2]
+            expected = [[-12, 12], [0, 0], [0], [], [0], [0, 0]]
+            if spin:
+                expected = [[-6, 6], [half, half], [-half], [], [half], [-half, -half]]
+            assert [sorted(v[8] for v in sector) for sector in kept] == expected
+            shells.append(sp.Matrix([v for sector in kept for v in sector])/12)
+        vectors, spinors = shells
+        for shell in shells:
+            for row in (shell*shell.T).tolist():
+                assert sorted(row) == [-1]+[0]*6+[1]
+        assert all(abs(t) == sp.S.Half for t in vectors*spinors.T)
+
+
+def test_mixed_shift_phases():
+    # D4 Fourier matrix on O,V,S,C. V-C has S eigenvalue one.
+    fourier = sp.Matrix([[1, 1, 1, 1], [1, 1, -1, -1],
+                         [1, -1, 1, -1], [1, -1, -1, 1]])/2
+    signed = sp.Matrix([0, 1, 0, -1])
+    assert fourier*signed == signed
+    # In units of 1/6, the midpoint contribution is 3*k*ell.
+    seen = set()
+    sizes = []
+    for seed in product(range(6), repeat=2):
+        if seed in seen:
+            continue
+        pending = [seed]
+        orbit = set()
+        while pending:
+            k, ell = pending.pop()
+            if (k, ell) in orbit:
+                continue
+            orbit.add((k, ell))
+            pending.extend([(ell, -k % 6), (k, (ell+k) % 6)])
+            for j in range(6):
+                def phase(a, b, charge=j):
+                    return b*(charge+3*a) % 6
+                assert phase(k, ell+6) == phase(k, ell) == phase(k+6, ell, j-6)
+                assert (phase(k, ell)+k*j+3*k*k) % 6 == phase(k, ell+k)
+                assert (3*k*ell-6*k*ell) % 6 == (3*ell*(-k)) % 6
+        assert not seen.intersection(orbit)
+        seen.update(orbit)
+        sizes.append(len(orbit))
+    assert sorted(sizes) == [1, 3, 8, 24] and len(seen) == 36

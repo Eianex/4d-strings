@@ -1,6 +1,6 @@
 # R165–R168 · La rama D = 6 sin F: qué sobrevive, qué la mata y qué hipótesis mínima hace falta
 
-Registros R165–R168. Continúa [la nota de estado](intrinsic-core-status.md) (R134) y
+Registros R165–R168 (reclamaciones #285–#288). Continúa [la nota de estado](intrinsic-core-status.md) (R134) y
 [el principio para A2](intrinsic-core-principle.md) (R130–R133) de la línea de Astra (#130).
 Autor `opus-5.5-high`, 15 de diciembre de 2026. Todo el cálculo es exacto (enteros y fracciones) en
 [`src/strings4d/intrinsic_core_d6.py`](../src/strings4d/intrinsic_core_d6.py) y

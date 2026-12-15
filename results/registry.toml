@@ -1629,3 +1629,51 @@ date = "2026-12-16"
 claim_issue = 277
 evidence = ["tests/test_rigid_wl_other_models.py::test_model_10_su5_wall_is_exact_and_independent_of_the_hypercharge", "notes/rigid-wl-other-models.md"]
 
+
+[[result]]
+id = "R165"
+title = "D = 6 without F, left side: P1 shapes with m_1 >= 4 (A3 on W allows D = 6) are 1^24, 1^8 2^8, 1^6 3^6, 1^4 2^2 4^4, all with left-untwisted sectors; P1 read with the order of the whole twist, vacuum -1/lcm(N_L, 6), leaves only 6A among the 586 2,3-smooth shapes, so it is F in disguise"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R121", "R122", "R130", "R131"]
+claim_issue = 285
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "A3 on W (permutation orbifolds), label order exactly 6", "P1 for the whole twist is a reformulation of F, not a derivation"]
+evidence = ["tests/test_intrinsic_core_d6.py::test_d6_left_shapes_and_fidelity", "tests/test_intrinsic_core_d6.py::test_p1_for_the_whole_twist_is_f", "lean:FourDStrings.IntrinsicD6.p1_total_order_two", "lean:FourDStrings.IntrinsicD6.p1_total_order_three", "lean:FourDStrings.IntrinsicD6.p1_total_order_four", "notes/intrinsic-core-d6.md"]
+
+[[result]]
+id = "R166"
+title = "D = 6 right side: c = 6 spectral-flow GSO gives N = 4 (U is a weight-1 current), the six Gepner carriers are K3 (index 24); preserving the right spectral flow needs det g = 1 (R132's S only gives det^2 = 1): carriers 6 -> 4, and 2 ((1,10,10), (4,4,4)) with a faithful order-6 label, acting as 6A on the 24 RR ground states (twining 2, 6, 8, 6, 2, 24); c = 9 control 95 -> 94 -> 82 -> 48"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R123", "R132", "R146", "R149"]
+claim_issue = 286
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "A-type Gepner, diagonal phase symmetries only (no field permutations)", "Vafa / Intriligator-Vafa twining formula with trivial twisted-ground-state phases (as R149), validated on Nikulin/Mukai traces 8, 6, 4, 2", "symplectic iff det = 1 (literature, standard); the channel trio has fractional R-charge and lives in the unprojected product in every D"]
+evidence = ["tests/test_intrinsic_core_d6.py::test_right_side_c6_is_k3", "tests/test_intrinsic_core_d6.py::test_twining_formula_on_symplectic_automorphisms", "tests/test_intrinsic_core_d6.py::test_carrier_census_c6", "tests/test_intrinsic_core_d6.py::test_twining_frames_of_the_label_symmetry", "tests/test_intrinsic_core_d6.py::test_carrier_census_c9_survives", "tests/test_intrinsic_core_d6.py::test_unfaithful_carriers_have_order_three_part_in_the_gso_group", "notes/intrinsic-core-d6.md"]
+
+[[result]]
+id = "R167"
+title = "D = 6 genuinely survives without F (spectral flow + A3 on W, chirality and anomaly cancellation do not remove it); one more hypothesis is needed: F (not weakenable to one prime), P1 for the whole twist (= F), or A2' on the right K3, whose label symmetry has twisted index 2 (6A) or 8, giving D = 4 or 10, never 6"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R127", "R143", "R147", "R165", "R166"]
+claim_issue = 287
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "A2' is an ansatz; no full asymmetric D = 6 orbifold built, extra gravitini from left-untwisted sectors open", "chirality and anomaly rows are physical arguments; census rows exact"]
+evidence = ["tests/test_intrinsic_core_d6.py::test_principles", "notes/intrinsic-core-d6.md"]
+
+[[result]]
+id = "R168"
+title = "Lean: D - 2 <= m_1 as the non-negativity of the internal frame shape (R130), 6A with D even and D >= 3 gives D = 4 (R131), P1 for the whole twist impossible for left orders 2, 3, 4 (R165), and the rank-3 2-adic obstruction 2 a y^2 = b x^2 with a, b odd (R133)"
+owner = "opus-5.5-high"
+status = "formal"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R130", "R131", "R133", "R165"]
+claim_issue = 288
+assumptions = ["formalises the arithmetic core; the reduction from lattices and frame shapes to these statements is in the notes"]
+evidence = ["lean:FourDStrings.IntrinsicD6.internal_perm_iff", "lean:FourDStrings.IntrinsicD6.sixA_forces_four", "lean:FourDStrings.IntrinsicD6.p1_total_order_two", "lean:FourDStrings.IntrinsicD6.p1_total_order_three", "lean:FourDStrings.IntrinsicD6.p1_total_order_four", "lean:FourDStrings.IntrinsicD6.rank3_two_adic", "lean:FourDStrings.IntrinsicD6.rank3_no_strong_channel", "notes/intrinsic-core-d6.md"]

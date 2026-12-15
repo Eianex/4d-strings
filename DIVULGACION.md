@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (15 de diciembre, duodécima sesión): vuelve el dibujo entero
+## Lo último (15 de diciembre, decimotercera sesión): las seis vibraciones que volvieron con un giro
+
+El giro de un sexto, un tercio y media vuelta parecía eliminar las seis corrientes que estudiábamos. Una corriente describe aquí una vibración elemental de la superficie que recorre la cuerda. Al contar también las ondas que necesitan un giro para cerrarse, volvimos a encontrar el dibujo de sus cargas. Faltaba saber si al combinar las ondas se conservaban los signos correctos.
+
+Seguimos los signos de 40 contribuciones. Cuando dos corrientes distintas se acercan, las contribuciones que podrían mezclarlas se cancelan. Para comprobar que el cálculo detecta errores, cambiamos a propósito un signo y el de su pareja. La intensidad seguía siendo la misma, pero la cancelación se rompió.
+
+**Comprobado por código en el ejemplo simétrico.** Las seis corrientes reaparecen entre las ondas que necesitan giros para cerrarse. Podemos combinar cada una con seis corrientes que viajan en sentido contrario. Seis por seis da 36 posibles maneras de cambiar la teoría. Aún falta comprobar cuáles permiten variar una propiedad física de la cuerda.
+
+## 15 de diciembre (duodécima sesión): vuelve el dibujo entero
 
 Al incluir las ondas que se cierran con un giro, recuperamos dos grupos de ocho vibraciones en el nivel sin masa. Podía ser una coincidencia de ese primer nivel. Para comprobarlo buscamos los pasos que permiten ir de una carga a otra a cualquier energía.
 

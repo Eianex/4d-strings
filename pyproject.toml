@@ -25,6 +25,8 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+# math/ holds Lean submodules (math/README.md): never collect from them.
+norecursedirs = [".*", "*.egg", "build", "dist", "venv", "local", "lean", "math"]
 pythonpath = ["src"]
 addopts = "-ra"
 
@@ -32,6 +34,8 @@ addopts = "-ra"
 line-length = 100
 target-version = "py311"
 src = ["src", "tests"]
+# math/ holds external Lean submodules (math/README.md): never lint them.
+extend-exclude = ["math"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "NPY"]

@@ -4,6 +4,35 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 (cuarta sesión) · El color «diagonal» tampoco salta los muros
+
+**Qué se buscaba.** Hasta ahora, los tres colores de los quarks vivían dentro de un solo bloque del grupo (una inmersión «regular»).
+Los dos muros, A y B, son afirmaciones sobre esas inmersiones. Aquí el SU(3) de color se reparte entre dos o más bloques a la vez
+(color «diagonal»), lo que cambia el número de familias y los niveles. El objetivo era ver si así se esquivan los muros (R066,
+issue #180, trabajo de un subagente).
+
+**Resultados.**
+- **Las familias ya no son el problema** (*comprobado por código, exacto*). Con color diagonal sale cualquier número de familias de
+  1 a 12, en 240 (clase V), 2368 (clase VI) y 2732 (clase VII) inmersiones, con nivel de color k₃ = 2 o 3.
+- **Clase V, cerrada de forma exacta.** Ningún campo sin masa tiene carga a la vez bajo SU(7) y bajo un SU(6). Sin un campo que
+  «enlace» los dos bloques, ninguna vev puede fundirlos en un solo color, y el segundo SU(3) sobrevive siempre.
+- **Clases VI y VII.** Tres filtros exactos dejan 356 subgrupos. De los 38 con tres familias:
+  - en la clase VII ningún vacío admite una hipercarga de familias (*comprobado por código*, programación lineal entera numérica);
+  - en la clase VI hay 4 subgrupos con hipercargas de tres familias, pero todo vacío que conserva esa hipercarga deja vivos bosones
+    de color de más. Con el color diagonal en SU(7) × SU(6) (sin²θ_W = 6/13) sobreviven los bosones X, Y de un SU(5): el muro A otra
+    vez (*exacto*). En otra pareja (sin²θ_W = 3/13) sobreviven tripletes tipo leptoquark, la forma del muro B (*comprobado en un punto
+    genérico*).
+- **El obstáculo común:** las vevs que permite la hipercarga nunca terminan de fundir los bloques de color, así que siempre queda un
+  trozo de un grupo de color más grande.
+
+**Qué significa.** Con desplazamientos puros (sin «líneas de Wilson»), cada camino probado al Modelo Estándar exacto choca con un
+muro: inmersiones regulares, vevs repartidas y ahora color diagonal. Los muros vienen del espectro sin masa, así que lo natural es
+cambiar el espectro. Un subagente estudia si este modelo rígido admite líneas de Wilson discretas (de orden 2, 3 o 6). Otro termina
+los vacíos de la clase VI con vevs no abelianas.
+
+**Qué falta.** 318 subgrupos con un número de familias distinto de 3 (140 con una familia), 14 subgrupos de la clase VI sin cerrar, y
+los sextetes de color.
+
 ## 15 de diciembre de 2026 (tercera sesión) · Clase VI con el color en SU(7): tres familias, pero sin hipercarga
 
 **Qué se buscaba.** En la clase VI hay 48 maneras de colocar tres familias con el color dentro de SU(7) que pasan la prueba del

@@ -408,3 +408,18 @@ evidence = [
   "tests/test_rigid_nuc_escape.py",
   "notes/rigid-nuc-escape.md",
 ]
+
+[[result]]
+id = "R066"
+title = "Diagonal colour embeddings (SU(3) across several triplet blocks, k3 = 2 or 3) give every family number 1-12 but do not escape walls A/B: class V is closed exactly (no SU(7)-SU(6) link fields); in classes VI/VII the 38 three-family survivors either admit no family hypercharge in any vacuum or keep extra coloured bosons (SU(5) X,Y or leptoquark triplets) in every vacuum keeping Y"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R045", "R053", "R059"]
+claim_issue = 180
+assumptions = ["weak SU(2) blocks of spin <= 1; colour sextets and spin >= 3/2 blocks in VI/VII excluded (186 subgroups)", "class VII three-family exclusion by float MILP with hypercharge coefficients <= 60; leptoquark bound at one generic point", "318 survivors with n != 3 and 14 class-VI three-family subgroups not settled"]
+evidence = [
+  "tests/test_rigid_diag_colour.py",
+  "notes/rigid-diag-colour.md",
+]

@@ -486,6 +486,462 @@ evidence = [
 ]
 
 [[result]]
+id = "R017"
+title = "A8³ residual X current, cancelling mixed traces and integral pairing on the 23-field support"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R008"]
+claim_issue = 93
+assumptions = ["238 matter components, X normalized to +1 on triplets; 23-field extension for FIRST only; charge pairing does not imply a coupling"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-light-bound.md"]
+
+[[result]]
+id = "R018"
+title = "A8³ before weak breaking: conditional upper bound on one mass in each of the 1/3 and 2/3 sectors"
+owner = "astra"
+status = "heuristic"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R017"]
+claim_issue = 94
+assumptions = ["analytic masses with only baryon and antibaryon breaking X; zero mesons and three light colour flavours; controlled kinetic normalization and line norms"]
+evidence = ["notes/a8-light-bound.md"]
+
+[[result]]
+id = "R019"
+title = "A8³ weak insertion costs on 23 and 24 fields and a balanced 19-field support with no source candidates through degree eight"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R017"]
+claim_issue = 95
+assumptions = ["FIRST embedding; unlimited insertions of the twenty neutral fields for the cost comparison only; elementary sphere selection filter; canonical Cartan balance"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-light-bound.md"]
+
+[[result]]
+id = "R020"
+title = "A8³ reduced support: matching number 25 of 27 through five weak insertions and 27 at six for absolute charge 1/3"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R019"]
+claim_issue = 98
+assumptions = ["FIRST, fixed 19-field support, nonnegative elementary powers, no baryons, charge constraints only"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-weak-cost.md"]
+
+[[result]]
+id = "R021"
+title = "A8³ isolated third-charge pair first passes the elementary sphere momentum filter at degree 27"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R020"]
+claim_issue = 100
+assumptions = ["FIRST on the 19-field support, nonnegative elementary powers only, sphere H selection and the allowed-root overestimate in the phase frame; no amplitude inferred"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-isolated.md"]
+
+[[result]]
+id = "R022"
+title = "A8³ nine elementary source candidates share two factors and neither admits a single neutral replacement preserving positive balance"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R019"]
+claim_issue = 101
+assumptions = ["FIRST, reduced support, other eighteen fields fixed, replacements neutral under both weak factors and visible charges, strictly positive homogeneous Cartan increments"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-isolated.md"]
+
+[[result]]
+id = "R023"
+title = "A8³ simultaneous removal of both common factors gives four balanced double replacements, all with earlier source candidates"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R019", "R022"]
+claim_issue = 103
+assumptions = ["FIRST, seventeen retained fields active, two distinct unused visible and second-weak neutral fields, canonical Cartan balance for the original FI direction, elementary sphere filter only"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-double-swap.md"]
+
+[[result]]
+id = "R024"
+title = "A8³ two 20-field extensions of the retained seventeen restore the elementary source gap through degree eight"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R022", "R023"]
+claim_issue = 104
+assumptions = ["FIRST, two explicit triples only, canonical Cartan balance, elementary insertions and sphere filter"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-double-swap.md"]
+
+[[result]]
+id = "R026"
+title = "A8³ twenty-field examples lower the third-charge weak matching threshold to three and four; thirteen derivatives reduce to six and five monomials"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R020", "R024"]
+claim_issue = 108
+assumptions = ["FIRST, two specific R024 supports, elementary nonnegative powers, charge matching and necessary sphere filters only"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-triple-cost.md"]
+
+[[result]]
+id = "R027"
+title = "Rigid A8³ class V: two balanced seven-field supports have identical projected index, with only two bilinear charge candidates on the alternative"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = []
+claim_issue = 109
+assumptions = ["explicit class V shift and identity frame, 420 twisted matter components, canonical Cartan balance, nonnegative elementary powers on seven specified weights only; both spectra reconstructed directly"]
+evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/astra-class-v.md"]
+
+[[result]]
+id = "R028"
+title = "Class V fixed seven-plane: at most one bilinear forces a degree 3–5 charge candidate; degree five is attainable"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R027"]
+claim_issue = 112
+assumptions = ["seven independent weights in the R027 span, strictly positive FI balance, elementary charge test on the 420 twisted components only"]
+evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/class-v-bound.md"]
+
+[[result]]
+id = "R031"
+title = "Class V R027 plane: all six elementary SU(5)-breaking candidates neutral under colour and weak Cartans carry hypercharge"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R027"]
+claim_issue = 116
+assumptions = ["fixed R027 plane, standard 3+2 embedding, surviving hypercharge has a nonzero SU(5) projection, further vevs only among the 420 components"]
+evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/class-v-bound.md"]
+
+[[result]]
+id = "R032"
+title = "Class V seven-plane with at most one charge bilinear: eight bases clear the degree 3–8 sphere momentum tests, each with two degree-nine candidates"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R027", "R028"]
+claim_issue = 118
+assumptions = ["420 twisted components, positive FI balance on independent weights, no gauge-root differences, phase-frame overestimate of picture changes, bilinears counted by charge only"]
+evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/class-v-momenta.md"]
+
+[[result]]
+id = "R033"
+title = "Eight class V seven-plane bases exclude every elementary twisted source under factor-preserving sphere momentum tests"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R027", "R032"]
+claim_issue = 120
+assumptions = ["independent positive FI bases in R027 with no gauge-root differences, 420 twisted components only", "canonical factor-preserving D4, A2, D4 picture changes on the sphere, bilinears tested by charge"]
+evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/class-v-current.md"]
+
+[[result]]
+id = "R034"
+title = "A8³ exchange preserves the separated current test, excluding the two internal R026 terms and leaving five and four external candidates"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R022", "R026", "R033"]
+claim_issue = 122
+assumptions = ["canonical factor-preserving right currents, elementary degree-nine sphere terms with two fermions, simple-pole exponential test only", "R026 supports, R022 reduced support and the original balanced twenty-field support in the phase frame"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-exchange-current.md"]
+
+[[result]]
+id = "R035"
+title = "A8³ isolated R021 pair: one degree-27 root multiset satisfies the local pole test for all 2925 picture placements"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R021", "R034"]
+claim_issue = 123
+assumptions = ["fixed R021 degree-27 insertions, factor-preserving root sets, exponential simple poles only, positions distinguished"]
+evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-exchange-current.md"]
+
+[[result]]
+id = "R037"
+title = "On the seven-plane proposed in #124, sixteen bases minimize charge bilinears at four while excluding all higher elementary sources by the separated sphere filter"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R033"]
+claim_issue = 127
+assumptions = ["fixed seven-plane reconstructed independently in R027 order, positive independent bases without gauge-root differences", "420 twisted components only, R033 factor-preserving necessary sphere tests, bilinears counted by charges"]
+evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/ps-plane.md"]
+
+[[result]]
+id = "R039"
+title = "Rank-three even lattice realizes the neutral 1/6, 1/3, 1/2 channel with four global sixth gradings, with a forced lighter state in rank three"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = []
+claim_issue = 131
+assumptions = ["positive even lattice, full dual modulo the lattice, exponential weights p²/2, exact zero momentum sum and additive labels 1,2,3", "exact enumeration and residue checks, general rank bounds by algebra in the note"]
+evidence = ["tests/test_intrinsic_fusion.py::test_parity_obstructions", "tests/test_intrinsic_fusion.py::test_global_sixth_grading", "notes/intrinsic-fusion.md"]
+
+[[result]]
+id = "R040"
+title = "All six neutral nonzero grade triples occur in R039, while only 123 survives both momentum sums among 420 class V components"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R032", "R037", "R039"]
+claim_issue = 132
+assumptions = ["R039 example, momenta of total weight one with individual weights at most one half", "class V twisted components with scalar H sum (1,1,1) and phase-frame momentum conservation, no amplitude inferred"]
+evidence = ["tests/test_intrinsic_fusion.py::test_neutral_cubic_labels", "tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/intrinsic-fusion.md"]
+
+[[result]]
+id = "R046"
+title = "Simultaneous 1/6, 1/3 and 1/2 sector minima in the rank-six parity lattice with A2"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R039", "R040"]
+claim_issue = 141
+assumptions = ["full dual of the specified positive even lattices with additive grading, exponential weights only, no minimal rank claim"]
+evidence = ["tests/test_intrinsic_fusion.py::test_parity_sector_minima", "notes/sector-minima.md"]
+
+[[result]]
+id = "R047"
+title = "The D10 extension retains all three sector minima and only the 123 triangle and its conjugate at those minima"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R046"]
+claim_issue = 142
+assumptions = ["specified rank-15 positive even lattice, nonzero grades, total weight one and exact momentum conservation", "sector minima are a restriction of the count, not a physical projection"]
+evidence = ["tests/test_intrinsic_fusion.py::test_spinor_extension", "notes/sector-minima.md"]
+
+[[result]]
+id = "R049"
+title = "R047 linear charge saturation selects the marked triangle while its mixed four-point channel requires an unsaturated intermediate"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R047"]
+claim_issue = 145
+assumptions = ["J=p+q, full R047 dual, diagonal free exponential correlator, saturation imposed on external momenta only", "exact shell and exponent tests with algebraic argument beyond the shell"]
+evidence = ["tests/test_intrinsic_fusion.py::test_saturation_and_crossed_channel", "notes/chiral-selection.md"]
+
+[[result]]
+id = "R050"
+title = "An index-two sublattice admits three orthogonal norm-three dual vectors summing to 3J with integral marked pairings"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R049"]
+claim_issue = 146
+assumptions = ["D6 plus D4 with the original half glue, momentum identities only, no full superconformal closure assumed"]
+evidence = ["tests/test_intrinsic_fusion.py::test_split_spinor_currents", "notes/chiral-selection.md"]
+
+[[result]]
+id = "R051"
+title = "Two cyclic triples extend the R050 currents to a c=9 worldsheet N=2 subalgebra with index-three gluing to its complement"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R050"]
+claim_issue = 149
+assumptions = ["Integral odd extension by the three R050 momenta, chiral free boson Wick products and bilinear sign cocycle", "Partial stress tensor only, no modular completion or selection of critical dimension"]
+evidence = ["tests/test_intrinsic_fusion.py::test_odd_current_closure", "notes/current-closure.md"]
+
+[[result]]
+id = "R052"
+title = "Rank-nine spin and ternary glue separate, with one half-flow-local isotropic line and a characteristic-charge obstruction on the R051 thirteen-plane"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R051"]
+claim_issue = 151
+assumptions = ["Saturated R051 planes and even lattice characters, index-three even extensions", "Half-flow by J/2 must reproduce the entire odd lattice parity without external dressing"]
+evidence = ["tests/test_spin_glue.py::test_spin_glue", "tests/test_spin_glue.py::test_spin_modular_action", "tests/test_spin_glue.py::test_thirteen_characteristic_bound", "notes/spin-glue.md"]
+
+[[result]]
+id = "R054"
+title = "Three signed spin orbits close formally and cancel by reflection, with eight plus eight weight-half momenta and only the marked sum surviving external dressing"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R052"]
+claim_issue = 155
+assumptions = ["Even R052 lattice plus an external unit axis with even sublattice 2Z", "Alternating sign along combined half-flow, unrefined characters for cancellation, no physical state or left-right projection"]
+evidence = ["tests/test_spin_orbit.py::test_signed_fourier_orbits", "tests/test_spin_orbit.py::test_external_dressing", "tests/test_spin_orbit.py::test_unit_shell", "notes/spin-orbit.md"]
+
+[[result]]
+id = "R056"
+title = "R054 even-step translations split as D4 plus E6, with spin reflection fixing E6 and two nontrivial shells of 27 minimal E6 momenta"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R051", "R054"]
+claim_issue = 159
+assumptions = ["R054 aligned external spin orbit, free lattice metric and no further physical projection", "Root and coset counts only, no spacetime gauge interpretation"]
+evidence = ["tests/test_orbit_lattice.py::test_orbit_lattice", "tests/test_orbit_lattice.py::test_cyclic_cartan", "notes/orbit-lattice.md"]
+
+[[result]]
+id = "R057"
+title = "Three cyclic E6 root sums yield complex Heisenberg currents with a sector-preserving rotation and three nine-state blocks on each minimal shell"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R051", "R056"]
+claim_issue = 161
+assumptions = ["Enlarged integral R056 lattice with product cocycle and ordinary lattice modules", "Exact pole and minimal-shell checks, zero-mode derivation argument at higher grades, no left-right or spacetime projection"]
+evidence = ["tests/test_cyclic_fields.py::test_cyclic_poles", "tests/test_cyclic_fields.py::test_glued_zero_modes", "notes/cyclic-fields.md"]
+
+[[result]]
+id = "R058"
+title = "E6 Weyl twists with Z6-II spectrum miss determinant one in all eight triangle orientations, while a mixed orientation admits an order-six bosonic lift on both pairings"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R011", "R056", "R057"]
+claim_issue = 163
+assumptions = ["Exact integer Weyl census on R056 E6, the eight oriented A2 triples and the specified mixed complex structure", "Right-only rotation, diagonal or conjugate E6 glue and bosonic cocycle lift, no twisted-sector consistency assumed"]
+evidence = ["tests/test_orbit_twist.py::test_complex_orientation", "tests/test_orbit_twist.py::test_paired_lift", "notes/orbit-twist.md"]
+
+[[result]]
+id = "R060"
+title = "All R058 powers have trivial fixed-lattice phases and integral relative level residues for both spin lifts, related by a helicity-reversing reflection"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R058", "R057"]
+claim_issue = 165
+assumptions = ["Two R058 bosonic pairings without additional shift, free twisted bosons and bosonized vector or spinor fermion weights", "Relative level condition only, with an already balanced parent, no full orbifold projection assumed"]
+evidence = ["tests/test_orbit_twist.py::test_paired_lift", "tests/test_orbit_twist.py::test_spin_lifts_and_levels", "notes/twist-powers.md"]
+
+[[result]]
+id = "R061"
+title = "Four sign-compensating combinations per minimal E6 shell and left momentum, with matched positive shifted levels in a symmetric transverse parent"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R054", "R056", "R058", "R060"]
+claim_issue = 169
+assumptions = ["Untwisted right-only projection with fixed marked vector weight, either R058 pairing, no extra shifts", "Eight transverse real bosons and eight real fermions per side assumed for the level example, no twisted-sector bound"]
+evidence = ["tests/test_orbit_twist.py::test_first_dressing", "tests/test_orbit_twist.py::test_helicity_insertions", "notes/first-dressing.md"]
+
+[[result]]
+id = "R062"
+title = "In the symmetric R061 example the cyclic shift projection restores two right zero-level octets with D4 weight geometry"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R058", "R060", "R061"]
+claim_issue = 171
+assumptions = ["Symmetric transverse parent, right-only inner rotation, either E6 pairing and either spin lift with odd-sum spinor", "Standard midpoint cyclic phases, zero external momentum, no additional projections or shifts"]
+evidence = ["tests/test_orbit_twist.py::test_shift_representative", "tests/test_orbit_twist.py::test_projected_zero_levels", "tests/test_orbit_twist.py::test_mixed_shift_phases", "notes/shift-traces.md"]
+
+[[result]]
+id = "R063"
+title = "Projected translations recover D4 plus E6 at every grade, with pure D4 octets and E6 glue up to sign in the R062 example"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R056", "R062"]
+claim_issue = 173
+assumptions = ["Symmetric R062 shift construction and both spin lifts, no additional phases", "Lattice and charge support only, not equality of full operator products or physical strings"]
+evidence = ["tests/test_orbit_twist.py::test_restored_translation_lattice", "notes/restored-lattice.md"]
+
+[[result]]
+id = "R064"
+title = "Transported Fourier coefficients give six commuting normalized currents in twisted sectors of the R063 integral extension"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R063"]
+claim_issue = 175
+assumptions = ["Symmetric R062 parent and R063 ordinary integral extension, explicit Fourier frame and cocycle identification on common fields", "Matter current poles only, no claim of physical moduli or general heterotic restoration"]
+evidence = ["tests/test_orbit_twist.py::test_transported_current_poles", "notes/current-signs.md"]
+
+[[result]]
+id = "R065"
+title = "Supercurrent descent has rank 36 without left shift, while 6720 of 6804 level-compatible E6 translation residues remove all internal vector zero levels with zero left momentum"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R062", "R064"]
+claim_issue = 177
+assumptions = ["Exact integer and rational census of left E6 root translations divided by six in the symmetric R062 parent, no further phases", "Right vector shell at zero left bosonic momentum, two gluings and spin lifts, no quotient by Weyl symmetry or claim of full rigidity"]
+evidence = ["tests/test_orbit_twist.py::test_supercurrent_descent", "tests/test_orbit_twist.py::test_left_shift_screen", "notes/shift-screen.md"]
+
+[[result]]
+id = "R067"
+title = "Ten Weyl orbits of R065 residues give four central classes and the order-three representative has a norm-two signed index of three times a product of triplet differences up to sign"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R065"]
+claim_issue = 179
+assumptions = ["E6 root translations modulo six, central quotient only for classifying root phases", "Left squared norm two paired with right spinor squared norm one at 000240, both gluings and lifts, no oscillators or extra phases. Diagnostic outside the symmetric massless shell"]
+evidence = ["tests/test_orbit_twist.py::test_shift_orbits", "tests/test_orbit_twist.py::test_order_three_weight_index", "notes/shift-orbits.md"]
+
+[[result]]
+id = "R080"
+title = "The 000123 norm-two signed index resolved by A2 + 2A1 and both primitive abelian charges is −(T−T*)(x−1/x)(y−1/y)F with F irreducible and no factor three; forgetting either charge cancels it"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R067", "R065", "R062"]
+claim_issue = 194
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Same diagnostic as R067: left norm two with integer left level assayed, right spinor squared norm one, both gluings and lifts, no oscillators; left side not completed and not modular-checked; not physical families"]
+evidence = ["tests/test_orbit_index.py::test_mixed_abelian_index", "tests/test_orbit_index.py::test_order_three_block_restriction", "notes/mixed-abelian-index.md"]
+
+[[result]]
+id = "R081"
+title = "Light-cone anomaly, Ramond intercept and a fixed-point-free crystallographic internal twist allow D = 2, 4, 6 but not 8 or 10; only adding one complex plane per order selects D = 4 with angles 1/2, 1/3, 1/6"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R067", "R062", "R001"]
+claim_issue = 195
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Free-field internal theory (8 bosons + 8 Majorana fermions transverse) with a crystallographic rotation and symmetric left; interacting internal CFTs, asymmetric twists and pure shifts not covered", "The one-plane-per-order hypothesis is an input, not derived"]
+evidence = ["tests/test_orbit_index.py::test_transverse_selection", "notes/transverse-selection.md"]
+
+[[result]]
 id = "R072"
 title = "For the R071 Standard-Model vacua: with exactly as many independent vevs as broken Cartans the F-term source list is exact to all orders; model 13's best 18-vev vacuum (exact SM) has only 2 sources (quartic) at any order, a light H_u with mu = 0 to all orders, top Yukawa at degree 4 and proton-decay operators only from degree 10; but 20+7+5 vector-like pairs stay massless and the one-loop running needs most exotics heavy"
 owner = "opus-5.5-high"

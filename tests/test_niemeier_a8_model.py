@@ -522,12 +522,17 @@ def _check_twisted_channels(model, v):
 
 
 def _check_shift_exchange(model, v):
+    from strings4d.a8_balance import current_roots
     from strings4d.a8_family import FIRST, SECOND
     from strings4d.a8_masses import exchange
     from strings4d.niemeier_a5d4_cubic import RIGHT_CARTESIAN, RIGHT_PHASE_SIXTHS
     from strings4d.niemeier_a8_model import ORTHO
 
     t = exchange()
+    for plane, count in enumerate((5, 3, 6)):
+        roots = current_roots(plane)
+        assert len(roots) == count
+        assert set(map(tuple, (sp.Matrix(roots)*t[27:, 27:]).tolist())) == set(roots)
     assert t*t == sp.eye(34)
     assert tuple(sp.Matrix([FIRST])*t[:27, :27]) == SECOND
     lat = model.coords * sp.diag(ORTHO, RIGHT_CARTESIAN)
@@ -577,6 +582,7 @@ def _check_mass_support(fields, terms):
     assert Counter(map(len, nx.connected_components(graph))) == {2: 8, 3: 4}
     untouched = set(fields)-set(vevs)-{fields[i] for i in graph}
     assert sum(set(row) <= untouched for row in terms) == 8
+    _check_extended_support(p, fields)
     for choice in (0, 1):
         labels = list(map(tuple, (p*family_currents(choice).T).tolist()))
         assert all(labels[i][:3] == (0, 0, 0) for i in graph)
@@ -613,3 +619,484 @@ def _check_fractional(fields, momenta, labels, untouched):
                 if sorted(h_total(fields[i], fields[j], fields[k], fields[m])) == [1, 1, 2]:
                     graph.add_edge(i, j)
     verify_bound(68, 18)
+
+
+def _check_extended_support(p, fields):
+    from strings4d.a8_balance import BALANCE, SUPPORT, pairing_deficit, source_counts
+    from strings4d.a8_family import family_currents, singlet_momenta
+    from strings4d.a8_masses import exchange
+
+    four = singlet_momenta()
+    for choice in (0, 1):
+        c = family_currents(choice)
+        labels = (p*c.T).tolist()
+        hidden = family_currents(1-choice).row(2)
+        neutral = [i for i, q in enumerate(labels) if not any(q)]
+        both = sorted((i for i in neutral if not p.row(i).dot(hidden)),
+                      key=lambda i: tuple(p.row(i)))
+        assert (len(neutral), len(both)) == (75, 74)
+        if choice == 0:
+            selected = [both[i] for i in SUPPORT]
+            support = p[selected, :]
+            colour_pair = [i for i, (a, b, w, _) in enumerate(labels)
+                           if abs(a) == 1 and b == w == 0 and not p.row(i).dot(hidden)]
+            assert len(colour_pair) == 2
+            witnesses = []
+            counts = source_counts(p, fields, selected, colour_pair, witnesses=witnesses)
+            assert _picture_profile(fields, witnesses) == (3, 0)
+            assert {k: v for k, v in counts.items() if k[1] in ("pair", "pair_H", "zero")} == {
+                (4, "pair"): 1
+            }
+            assert [(counts[d, "left"], counts[d, "H"], counts[d, "right"])
+                    for d in range(3, 10)] == [
+                (0, 0, 0), (3, 0, 0), (1, 1, 0), (0, 0, 0),
+                (0, 0, 0), (1, 1, 0), (4, 4, 3)]
+        else:
+            support = support*exchange()[:27, :27]
+        assert all(row in p[both, :].tolist() for row in support.tolist())
+        assert all(row in support.tolist() for row in four.tolist())
+        assert support.rank() == 16 and min(BALANCE) > 0
+        assert not any(sp.Matrix([BALANCE])*support)
+
+        # Three flavours with the same colour weight. Subtract three times
+        # that weight to get the determinant's total Cartan charge.
+        baryons = []
+        for sign in (-1, 1):
+            reps = [i for i, q in enumerate(labels) if q[:2] == [sign, 0]]
+            assert len(reps) == 3
+            b = sp.ones(1, 3)*p[reps, :]-sign*(2*c.row(0)+c.row(1))
+            assert not any(b*c.T) and not b.dot(hidden)
+            baryons.append(b)
+        pair = sp.Matrix.vstack(*baryons)
+        assert not any(sp.ones(1, 2)*pair+sp.ones(1, 4)*four)
+        assert support.col_join(pair).rank() == 17
+        frac = [i for i, (a, b, w, y) in enumerate(labels)
+                if a == b == 0 and (3*w+y) % 6]
+        assert len(frac) == 134
+        weights = p[frac, :]
+        assert pairing_deficit(weights, four) == (90, 94)
+        assert pairing_deficit(weights, four.col_join(pair)) == (90, 94)
+        assert pairing_deficit(weights, p[neutral, :]) == (4, 8)
+        assert pairing_deficit(weights, support) == (4, 8)
+        assert pairing_deficit(weights, support.col_join(pair)) == (0, 0)
+        _check_light_blocks(p, choice, labels, pair, support)
+        if choice == 0:
+            _check_electroweak(p, fields, labels, selected, colour_pair)
+
+
+def _check_light_blocks(p, choice, labels, pair, support):
+    from strings4d.a8_family import family_currents
+    from strings4d.a8_light import baryon_current, charged_blocks, mixed_traces
+
+    x = baryon_current(p, choice)
+    charges = p*x.T
+    assert all(t.is_integer for t in charges)
+    assert not any(support*x.T)
+    assert tuple(pair*x.T) == (-3, 3)
+    assert not any(family_currents(choice)[:3, :]*x.T)
+    assert not family_currents(1-choice).row(2).dot(x)
+    colour, frac, ordinary = [], [], []
+    for i, (a, b, w, y) in enumerate(labels):
+        q = 3*w+y
+        assert (charges[i]-q) % 3 == 0
+        if a or b:
+            assert (q-4*(a+2*b)) % 6 == 0
+            colour.append(i)
+        elif q % 6:
+            frac.append(i)
+        else:
+            assert charges[i] == 0
+            ordinary.append(i)
+    assert (len(colour), len(frac), len(ordinary)) == (18, 134, 86)
+    for group, sign in ((colour, 1), (frac, -1), (ordinary, 0)):
+        assert mixed_traces(labels, charges, group) == {
+            "weak": 3*sign, "hypercharge": -54*sign, "colour": 0,
+            "linear": 0, "cubic": 0, "squared": 0,
+        }
+
+    # After transposing where necessary one entire exceptional row
+    # requires X compensation. All other lines have zero X sum.
+    for (q, weak), block in charged_blocks(labels, charges).items():
+        size = 25 if (q, weak) == (2, 0) else 2
+        assert block.shape == (size, size)
+        if (q, weak) in ((2, 1), (4, 0)):
+            block = block.T
+        expected = 3 if weak == 0 else -3
+        assert Counter(map(tuple, block.tolist())) == {
+            (0,)*size: size-1, (expected,)*size: 1,
+        }
+
+
+def _check_electroweak(p, fields, labels, selected, colour_pair):
+    from strings4d.a8_balance import pairing_deficit, source_counts
+    from strings4d.a8_family import family_currents
+    from strings4d.a8_light import EW_BALANCE, baryon_current
+
+    c = family_currents(0)
+    hidden = p*family_currents(1).row(2).T
+    neutral = [i for i, (a, b, w, y) in enumerate(labels) if a == b == 3*w+y == 0]
+    assert len(neutral) == 80 and p[neutral, :].rank() == 18
+    extra = []
+    for w, h in ((1, 0), (0, 1), (-1, -1)):
+        i, = [j for j in neutral if labels[j][2] == w and hidden[j] == h
+              and fields[j].scalar_h[0] != 0]
+        extra.append(i)
+    extended = selected+extra
+    u = p[extended, :]
+    assert min(EW_BALANCE) > 0 and not any(sp.Matrix([EW_BALANCE])*u)
+    assert u.rank() == 18
+    residual = sp.Matrix.vstack(c[:2, :], 3*c.row(2)+c.row(3), baryon_current(p, 0))
+    assert residual.rank() == 4 and not any(p[neutral, :]*residual.T)
+    charged = [i for i, (_, _, w, y) in enumerate(labels) if 3*w+y]
+    assert pairing_deficit(p[charged, :], u) == (0, 0)
+    counts = source_counts(p, fields, extended, colour_pair)
+    assert [counts[d, "right"] for d in range(3, 10)] == [0, 0, 0, 0, 0, 0, 8]
+    assert [counts[d, "pair_H"] for d in range(3, 10)] == [0, 0, 0, 0, 0, 0, 1]
+    assert not any(counts[d, "pair_right"] for d in range(3, 10))
+    fourth, = [j for j in neutral if labels[j][2] == hidden[j] == 1
+               and fields[j].scalar_h[0] != 0]
+    _check_weak_costs(p, labels, hidden, selected, extra, fourth)
+    enlarged = source_counts(p, fields, [*extended, fourth], colour_pair, max_degree=8)
+    assert [enlarged[d, "right"] for d in range(3, 9)] == [0, 0, 0, 0, 0, 2]
+    _check_reduced(p, fields, [*extended, fourth], charged, colour_pair)
+
+
+def _check_reduced(p, fields, enlarged, charged, colour_pair):
+    from strings4d.a8_balance import pairing_deficit, source_counts
+    from strings4d.a8_family import singlet_momenta
+    from strings4d.a8_light import OMIT, REDUCED_BALANCE
+
+    partial = [i for k, i in enumerate(enlarged) if k not in (4, 5)]
+    kernel = p[partial, :].T.nullspace()
+    forced = [i for k, i in enumerate(partial) if all(v[k] == 0 for v in kernel)]
+    assert forced == [enlarged[k] for k in (2, 3, 17)]
+    selected = [i for k, i in enumerate(enlarged) if k not in OMIT]
+    u = p[selected, :]
+    assert u.rank() == 15 and all(row in u.tolist() for row in singlet_momenta().tolist())
+    _check_reduced_costs(p, u, fields, selected)
+    assert min(REDUCED_BALANCE) > 0 and not any(sp.Matrix([REDUCED_BALANCE])*u)
+    assert pairing_deficit(p[charged, :], u) == (0, 0)
+    witnesses = []
+    counts = source_counts(p, fields, selected, colour_pair, witnesses=witnesses)
+    assert [counts[d, "right"] for d in range(3, 10)] == [0, 0, 0, 0, 0, 0, 9]
+    assert _picture_profile(fields, witnesses) == (8, 1)
+    assert len({target for _, target in witnesses}) == 9
+    assert set.intersection(*(set(ins) for ins, _ in witnesses)) == {selected[0], selected[14]}
+    _check_neutral_swap(p, selected, u)
+    _check_double_swaps(p, fields, selected, charged, colour_pair)
+    assert not any(counts[d, "pair_right"] for d in range(3, 10))
+
+
+def _check_weak_costs(p, labels, hidden, selected, extra, fourth):
+    import networkx as nx
+
+    from strings4d.a8_light import EW_FOUR, weak_costs
+
+    assert min(EW_FOUR) > 0
+    sizes = {1: 32, 2: 27, 3: 4, 4: 4, 6: 3}
+    for additional in (None, fourth):
+        blocks = weak_costs(p, labels, hidden, selected, extra, additional)
+        assert blocks.keys() == sizes.keys()
+        for q, edges in blocks.items():
+            ranks = []
+            for limit in range(3):
+                graph = nx.Graph(edge for edge, cost in edges.items() if cost <= limit)
+                ranks.append(len(nx.max_weight_matching(graph, maxcardinality=True)))
+            n = sizes[q]
+            first = {2: 2, 4: 2, 6: 1}.get(q, 0)
+            second = int(additional is None and q in (2, 4))
+            assert ranks == [n-first, n-second, n]
+            graph = nx.Graph()
+            graph.add_weighted_edges_from((i, j, cost) for (i, j), cost in edges.items())
+            pairs = nx.min_weight_matching(graph)
+            assert len(pairs) == n
+            assert sum(graph[i][j]["weight"] for i, j in pairs) == first+second+int(
+                q == 6 and additional is None)
+
+
+def _check_reduced_costs(p, support, fields, selected):
+    import networkx as nx
+
+    from strings4d.a8_family import family_currents
+    from strings4d.a8_light import reduced_costs
+
+    labels = (p*family_currents(0).T).tolist()
+    blocks = reduced_costs(p, labels, support)
+    expected = {
+        1: ([32]*7, 0),
+        2: ([21, 23, 25, 25, 25, 25, 27], 22),
+        3: ([4]*7, 0),
+        4: ([0, 2, 4, 4, 4, 4, 4], 6),
+        6: ([2, 3, 3, 3, 3, 3, 3], 1),
+    }
+    assert blocks.keys() == expected.keys()
+    for q, (ranks, total) in expected.items():
+        edges = blocks[q]
+        graph = nx.Graph()
+        for limit, rank in enumerate(ranks):
+            graph.add_weighted_edges_from((i, j, w) for (i, j), w in edges.items() if w == limit)
+            assert len(nx.max_weight_matching(graph, maxcardinality=True)) == rank
+        graph.add_weighted_edges_from((i, j, w) for (i, j), w in edges.items())
+        pairs = nx.min_weight_matching(graph)
+        assert len(pairs) == ranks[-1]
+        assert sum(graph[i][j]["weight"] for i, j in pairs) == total
+    assert blocks[2] == _enumerate_thirds(p, labels, support)
+    thirds = nx.Graph()
+    thirds.add_weighted_edges_from((i, j, w) for (i, j), w in blocks[2].items())
+    obstacles = []
+    for component in nx.connected_components(thirds):
+        sub = thirds.subgraph(component)
+        costs = sorted(w for _, _, w in sub.edges(data="weight"))
+        if 6 in costs:
+            obstacles.append(costs)
+    assert sorted(obstacles) == [[0]*5+[6]*4, [6]]
+    pair, = [(i, j) for (i, j), cost in blocks[2].items()
+             if cost == 6 and thirds.degree(i) == thirds.degree(j) == 1]
+    _check_isolated_pair(p, support, fields, selected, pair)
+
+
+def _enumerate_thirds(p, labels, support):
+    """Independent enumeration through six, solving only for the 15 neutral fields."""
+    from itertools import combinations_with_replacement
+
+    neutral = support[:15, :]
+    basis = neutral[:13, :]
+    dual = basis.T*(basis*basis.T).inv()
+    kernel = neutral.T.nullspace()
+    assert all(v[4] == 0 for v in kernel)
+    positive = kernel[0]+3*kernel[1]
+    assert all(positive[i] > 0 for i in range(15) if i != 4)
+    assert all(v.is_integer for vector in kernel for v in vector)
+    assert neutral.T.rref()[1] == tuple(range(13))
+
+    # Group all weak sums by their residual outside the neutral span.
+    # Within each coset, slot 4 is the only sign constraint.
+    def key(row, coeff):
+        return tuple(row-coeff*basis), tuple(c % 1 for c in coeff)
+
+    sums = {}
+    for degree in range(7):
+        for ins in combinations_with_replacement(range(15, 19), degree):
+            row = sum((support.row(k) for k in ins), sp.zeros(1, p.cols))
+            coeff = row*dual
+            sums.setdefault(key(row, coeff), []).append((degree, coeff[4]))
+    edges = {}
+    positive_rows, negative_rows = [
+        [i for i, (a, b, w, y) in enumerate(labels) if not a and not b and 3*w+y == q]
+        for q in (2, -2)
+    ]
+    for i in positive_rows:
+        for j in negative_rows:
+            row = -p.row(i)-p.row(j)
+            coeff = row*dual
+            for degree, required in sums.get(key(row, coeff), []):
+                if coeff[4] >= required:
+                    edges[i, j] = degree
+                    break
+    return edges
+
+
+def _check_isolated_pair(p, support, fields, selected, pair):
+    """R021. An affine degree certificate and a right-root witness at degree 27."""
+    from strings4d.a8_balance import right_sums
+    from strings4d.a8_masses import h_total
+
+    first = (2, 0, 0, 1, 0, 2, 0, 1, 0, 3, 2, 1, 0, 0, 2, 2, 2, 2, 0)
+    second = (3, 1, 1, 1, 0, 2, 0, 0, 0, 3, 2, 1, 1, 1, 3, 2, 2, 2, 0)
+    # Differences between solutions lie in this kernel. The four named
+    # multiplicities determine a solution, and raising any costs at least five.
+    slots = [13, 4, 18, 6]
+    kernel = sp.Matrix.hstack(*support.T.nullspace())
+    free = kernel[slots, :]
+    assert free.shape == (4, 4) and free.det() != 0
+    assert sp.ones(1, 19)*kernel == sp.Matrix([[5, 5, 8, 10]])*free
+    assert all(first[k] == 0 for k in slots)
+
+    def required(counts, degree, expected_h):
+        assert min(counts) >= 0 and sum(counts[15:]) == 6
+        assert not any(sp.Matrix([counts])*support + p.row(pair[0]) + p.row(pair[1]))
+        term = [fields[i] for i in pair]
+        for i, n in zip(selected, counts, strict=True):
+            term.extend([fields[i]]*n)
+        assert len(term) == degree and h_total(*term) == expected_h
+        return tuple(-sum(row) for row in zip(*(f.right for f in term), strict=True))
+
+    need = required(first, 22, (10, 6, 6))
+    roots = [right_sums(e) for e in ((1, 0, 0), (0, 1, 0), (0, 0, 1))]
+    # Linear functional on the A2 coordinates in Cartesian sixths.
+    assert [max(r[2]-r[0] for r in plane) for plane in roots] == [0, 6, 0]
+    assert need[2]-need[0] == 36 > 5*6
+
+    need = required(second, 27, (11, 8, 8))
+    # Counts in lexicographic root order for each plane.
+    witness = [(0, 0, 3, 5, 2), (2, 2, 0, 0, 0, 3, 0), (6, 0, 0, 0, 0, 1)]
+    assert [sum(row) for row in witness] == [10, 7, 7]
+    total = sp.zeros(1, 7)
+    for plane, counts in zip(roots, witness, strict=True):
+        assert len(plane) == len(counts) and min(counts) >= 0
+        total += sp.Matrix([counts])*sp.Matrix(sorted(plane))
+    assert tuple(total) == need
+    term = [fields[i] for i in pair]
+    term.extend(fields[i] for i, n in zip(selected, second, strict=True) for _ in range(n))
+    _check_picture_surplus(term, need)
+
+
+def _check_picture_surplus(term, need):
+    """R035: one root multiset works after removing any three positions."""
+    from strings4d.a8_balance import current_roots
+
+    counts = ((5, 1, 4, 0, 0), (3, 3, 1), (0, 0, 2, 0, 2, 3))
+    assert len(term) == 27 and tuple(map(sum, counts)) == (10, 7, 7)
+    total = sp.zeros(1, 7)
+    subsets = [(0, 0)]
+    for plane, row in enumerate(counts):
+        roots = current_roots(plane)
+        total += sp.Matrix([row])*sp.Matrix(roots)
+        for root, copies in zip(roots, row, strict=True):
+            if not copies:
+                continue
+            available = sum(
+                1 << j for j, v in enumerate(term)
+                if sum(x*y for x, y in zip(root, v.right, strict=True)) == 36*(v.scalar_h[plane]-1)
+            )
+            # Identical copies share all neighbours, so taking all is worst.
+            subsets += [(mask | available, n+copies) for mask, n in subsets]
+    assert tuple(total) == need
+    assert len(subsets) == 2**9
+    assert min(mask.bit_count()-n for mask, n in subsets if n) == 3
+
+
+def _check_neutral_swap(p, selected, support):
+    """R022. The only possible replacements by sign force a zero sum of three slots."""
+    from strings4d.a8_family import family_currents
+
+    currents = family_currents(0).col_join(family_currents(1).row(2))
+    unused = [i for i, row in enumerate((p*currents.T).tolist())
+              if not any(row) and i not in selected]
+    assert len(unused) == 59
+    basis = support[list(support.T.rref()[1]), :]
+    dual = basis.T*(basis*basis.T).inv()
+    projection = support*dual[:, 0]
+    assert projection == sp.eye(19).col(0)-sp.eye(19).col(14)
+    # A single new row outside the span would have to carry zero coefficient.
+    coords = p[unused, :]*dual
+    residual = p[unused, :]-coords*basis
+    inside = [i for i in range(len(unused)) if not any(residual.row(i))]
+    assert Counter(coords[i, 0] for i in inside) == {-1: 1, 0: 17, 1: 1}
+    for slot, sign in ((0, 1), (14, -1)):
+        replacement, = [unused[i] for i in inside if coords[i, 0] == sign]
+        swapped = support.copy()
+        swapped[slot, :] = p.row(replacement)
+        kernel = sp.Matrix.hstack(*swapped.T.nullspace())
+        assert not any(kernel.row(1)+kernel.row(3)+kernel.row(4))
+
+
+def _check_double_swaps(p, fields, selected, charged, colour_pair):
+    from strings4d.a8_balance import pairing_deficit, source_counts
+    from strings4d.a8_family import family_currents, singlet_momenta
+    from strings4d.a8_light import double_swaps
+
+    currents = family_currents(0).col_join(family_currents(1).row(2))
+    unused = sorted((i for i, row in enumerate((p*currents.T).tolist())
+                     if not any(row) and i not in selected), key=lambda i: tuple(p.row(i)))
+    fixed = [i for k, i in enumerate(selected) if k not in (0, 14)]
+    assert len(unused) == 59 and p[fixed, :].rank() == 14
+    four = singlet_momenta()
+    assert all(row in p[fixed, :].tolist() for row in four.tolist())
+    baseline = source_counts(p, fields, fixed, colour_pair)
+    assert not any(baseline[d, "right"] for d in range(3, 10))
+    counts, pairs = double_swaps(p, fixed, unused, sp.ones(1, 4)*four)
+    assert counts == [227, 67, 8, 4]
+    # The last two coefficients apply to the variable field and slot 37.
+    certificates = {
+        26: (1, 1, 4, 1, 2, 1, 4, 1, 3, 8, 4, 1, 1, 1, 1, 2, 1, 6, 3),
+        28: (1, 1, 4, 1, 8, 1, 10, 1, 9, 8, 4, 1, 1, 1, 1, 8, 7, 6, 3),
+        34: (1, 1, 4, 1, 8, 1, 4, 1, 3, 8, 4, 1, 1, 1, 1, 2, 1, 6, 3),
+        35: (1, 1, 4, 1, 8, 1, 4, 1, 3, 2, 4, 1, 1, 1, 1, 2, 1, 6, 3),
+    }
+    assert pairs == [(i, 37) for i in certificates]
+    for i, j in pairs:
+        active = fixed+[unused[i], unused[j]]
+        u = p[active, :]
+        balance = certificates[i]
+        assert u.rank() == 14 and min(balance) > 0 and not any(sp.Matrix([balance])*u)
+        assert pairing_deficit(p[charged, :], u) == (0, 0)
+        witnesses = []
+        degree = 8 if i == 28 else 3
+        source_counts(p, fields, active, colour_pair, max_degree=degree, witnesses=witnesses)
+        assert len(witnesses) == (3 if i == 28 else 2)
+        assert len({target for _, target in witnesses}) == len(witnesses)
+        assert all(len(ins)+1 == degree and unused[i] in ins for ins, _ in witnesses)
+
+    # R024: existence only, without classifying all three-field additions.
+    examples = {
+        (6, 54, 28): (1, 1, 1, 1, 5, 1, 10, 1, 6, 5, 1, 1, 1, 1, 1, 8, 7, 3, 3, 6),
+        (20, 42, 28): (1, 1, 1, 1, 5, 1, 10, 1, 9, 5, 1, 1, 1, 1, 1, 8, 7, 3, 3, 3),
+    }
+    for triple, balance in examples.items():
+        active = fixed+[unused[i] for i in triple]
+        u = p[active, :]
+        assert u.rank() == 15 and min(balance) > 0 and not any(sp.Matrix([balance])*u)
+        assert pairing_deficit(p[charged, :], u) == (0, 0)
+        witnesses = []
+        counts = source_counts(p, fields, active, colour_pair, witnesses=witnesses)
+        _check_triple_costs(p, fixed, active, witnesses, triple, fields)
+        assert [counts[d, "right"] for d in range(3, 10)] == [0, 0, 0, 0, 0, 0, 13]
+        assert counts[9, "pair_H"] == 1 and counts[9, "pair_right"] == 0
+
+
+def _check_triple_costs(p, fixed, active, witnesses, triple, fields):
+    import networkx as nx
+
+    from strings4d.a8_family import family_currents
+    from strings4d.a8_light import triple_third_costs
+
+    ranks, total, internal = {
+        (6, 54, 28): ([17, 19, 25, 27], 22, 8),
+        (20, 42, 28): ([18, 20, 24, 26, 27], 20, 9),
+    }[triple]
+    assert len({target for _, target in witnesses}) == 13
+    assert not set.intersection(*(set(ins) for ins, _ in witnesses))
+    terms = Counter(tuple(sorted((*ins, target))) for ins, target in witnesses)
+    assert sorted(terms.values()) == [1]*(13-internal)+[internal]
+    term, = [term for term in terms if set(term) <= set(active)]
+    assert len(set(term)) == terms[term] == internal
+    assert _picture_profile(fields, witnesses) == (13-internal, 1)
+    assert not _passes_pictures([fields[i] for i in term])
+
+    # Move the three new neutral fields before the four weak fields.
+    order = fixed[:13]+active[-3:]+fixed[13:]
+    labels = (p*family_currents(0).T).tolist()
+    edges = triple_third_costs(p, labels, p[order, :])
+    graph = nx.Graph()
+    for limit, rank in enumerate(ranks):
+        graph.add_weighted_edges_from((i, j, w) for (i, j), w in edges.items() if w == limit)
+        assert len(nx.max_weight_matching(graph, maxcardinality=True)) == rank
+    graph.add_weighted_edges_from((i, j, w) for (i, j), w in edges.items())
+    pairs = nx.min_weight_matching(graph)
+    assert len(pairs) == 27 and sum(graph[i][j]["weight"] for i, j in pairs) == total
+
+
+def _picture_profile(fields, witnesses):
+    """Count distinct surviving and rejected monomials, not derivatives."""
+    terms = {tuple(sorted((*ins, target))) for ins, target in witnesses}
+    passed = sum(_passes_pictures([fields[i] for i in term]) for term in terms)
+    return passed, len(terms)-passed
+
+
+def _passes_pictures(term):
+    from itertools import combinations
+
+    from strings4d.a8_balance import picture_masks
+    from strings4d.a8_masses import h_total
+    from strings4d.class_v_sources import factor_allowed
+
+    assert len(term) == 9
+    masks = picture_masks(term)
+    if factor_allowed(term):
+        assert masks == {sum(1 << i for i in subset) for subset in combinations(range(9), 6)}
+        return True
+    assert not masks
+    assert h_total(*term) == (5, 2, 2)
+    assert not any(sum(v.right[i] for v in term) for i in range(3))
+    return False

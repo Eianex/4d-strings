@@ -1468,3 +1468,18 @@ depends_on = ["R124", "R125", "R126", "R127", "R128"]
 claim_issue = 258
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Answers referee B objections 1, 3, 4, 5 (notes/verify-core-b.md)", "Interacting left side: only the vacuum-energy condition E_W(g) = -1/N + (D - 2)/24 is formulated, no model built"]
 evidence = ["notes/intrinsic-core-assumptions.md", "tests/test_intrinsic_core2.py"]
+
+[[result]]
+id = "R143"
+title = "Twistor/K3 bridge: reading the 24 transverse bosons as H*(K3), condition P1 applied to all powers of a 2/3-prime permutation twist coincides with K3's holomorphic Lefschetz fixed-point formula (all such shapes except one of order 8); with 6 | N only 6A remains, whose two fixed strands come from chi(O_K3) = 2 and |1 - e^{2 pi i/6}| = 1; the divisor rule equals this count exactly when (sum of divisors of N) * |1 - zeta_N|^2 = 12 (N = 2, 3, 6). Restates A2 (as A2': D - 2 = twisted Witten index), does not derive it"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R121", "R122", "R125", "R126"]
+claim_issue = 260
+assumptions = ["the 24 bosons are identified with H*(K3) (a choice of internal theory)", "A2' (D - 2 = twisted Witten index of the internal theory) is an idea to check, not derived", "twistor geometry alone selects D = 2, 4 (spacetime argument, not world-sheet); Witten's twistor string has zero central charge from spacetime fields and cannot count D", "the Z3 inside twistor scaling is a gauge redundancy and cannot carry our labels"]
+evidence = [
+  "tests/test_twistor_link.py",
+  "notes/twistor-link.md",
+]

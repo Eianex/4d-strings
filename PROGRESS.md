@@ -4,6 +4,27 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (cuarta entrada) · Twistores y la cadena de D = 4: un puente a través de K3
+
+**Contexto.** El dueño pidió comparar nuestra línea con la teoría de twistores de Penrose. El material es privado; aquí solo hay notas
+propias.
+
+**Resultados** (`notes/twistor-link.md`, `tests/test_twistor_link.py`; R143 en #260).
+- **R140** (bibliografía). Los twistores sin restricciones solo existen si (m − 2)(m − 3) ≤ 0 con m = (D + 2)/2, es decir D = 2 o 4
+  (Atiyah–Dunajski–Mason §1; Penrose–Rindler vol. 2, p. 453). Es un argumento de espacio-tiempo, no de hoja de mundo.
+- **R141.** La cuerda de twistores de Witten (hep-th/0312171) tiene carga central nula en sus campos de espacio-tiempo: no puede contar
+  D, la supone.
+- **R142/R144.** El «2» (Z → −Z es el signo fermiónico) tiene un hogar natural. El «3» no: el Z₃ del escalado es una redundancia gauge.
+- **R143** (*comprobado por código*, exacto). Al leer los 24 bosones como H*(K3), P1 sobre todas las potencias del giro equivale a la
+  fórmula de Lefschetz holomorfa de K3 (en todas las formas con primos 2 y 3 salvo una de orden 8). Con 6 | N queda 6A: sus 2 hebras
+  fijas son χ(O_K3) = 2 por |1 − e^{2πi/6}|² = 1. La regla de los divisores coincide con este recuento justo cuando (suma de los
+  divisores de N) × |1 − ζ_N|² = 12: (1 + 2) × 4, (1 + 3) × 3 y (1 + 2 + 3 + 6) × 1. A2 queda **reformulado** como A2′
+  (D − 2 = índice de Witten torcido), no deducido.
+- **Numerología señalada para no usarla:** el 6 de CP⁵, «28 = 4 + 24» y los «2 + 2 = 4» varios.
+
+**Siguiente.** Los géneros elípticos torcidos de K3 para órdenes 1, 2, 3 y 6: comprobar que en z = 0 dan las hebras fijas y que el
+sector torcido de 6A tiene vacío −1/6. Si es así, P1 y A2′ son una sola afirmación modular.
+
 ## 16 de diciembre de 2026 (tercera entrada) · Núcleo de Astra, parte 2: A2 es un ansatz y la cadena ya no deduce D = 4
 
 **Resultados** (issues #254–#258; *comprobado por código* salvo donde se indica).

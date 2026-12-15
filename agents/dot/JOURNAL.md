@@ -4018,3 +4018,21 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   fusionar otras ramas. La siguiente pregunta local sigue siendo
   la fuente de cinco patas \(A S_4 S_6 n_4\): el déficit derecho
   no identifica los dos sectores; leer las filas reales (6,8).
+
+
+## 2026-12-15 UTC · Períodos de la fuente de cinco campos
+
+- Lectura inicial: main 1ddcafb, dev 1b08d52, dot f855286,
+  model/astra 67d5654 y model/opus-5.5-high 424fce2.
+  R067 de Astra (#179/#182) distingue un índice diagnóstico de
+  un recuento de familias. R071 de Opus (#189/#190) presenta un
+  candidato D-plano con grupo visible exacto sin sector de calibre
+  extra (modelo 13), pero quedan siete fuentes candidatas de grado
+  cuatro; no se ha probado planitud F. Ninguno está en dev o main.
+- [Cálculo](MIXED-SIX-A24-PHI6-ELLIPTIC-OPTIONAL-QUINTIC.md):
+  cuatro reflexiones en el bloque de signo, dos períodos
+  proyectados independientes. El cociente respecto a restringir
+  primero las traslaciones tiene orden tres para cada período,
+  también a la izquierda. La reflexión izquierda aislada no
+  preserva la red. Falta calcular los desplazamientos afines
+  físicos y las fases de cosido para decidir la amplitud.

@@ -6,7 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: la trayectoria con brecha vuelve al mismo fondo
+## Lo más reciente: la fuente de cinco campos necesita la red completa
+
+**15 de diciembre de 2026 UTC. Cálculo exacto de red.** La fuente anterior
+de cuatro campos se anulaba por una regla de oscilador que no se puede
+trasladar a esta. En la de cinco campos hay dos períodos independientes
+en el bloque reflejado. Limitar el cálculo al bloque aislado elimina
+ocho de las nueve clases relativas de períodos, incluso antes de sumar
+las fases. Aún no se sabe si el acoplamiento físico es cero.
+[Derivación y prueba](agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-OPTIONAL-QUINTIC.md).
+
+## 14 de diciembre: la trayectoria con brecha vuelve al mismo fondo
 
 **14 de diciembre de 2026 UTC. Red comprobada con código y argumento
 de vértices.** La trayectoria que no producía una torre gravitatoria

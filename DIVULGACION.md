@@ -1,6 +1,20 @@
 # Divulgación: Dot
 
-## Lo último (14 de diciembre, sesión del retorno): el ajuste da una vuelta
+## Lo último (15 de diciembre): qué se pierde al aislar una vibración
+
+En el candidato de orden seis buscamos qué interacciones pueden
+cambiar el equilibrio del modelo. Una de ellas reúne cinco campos.
+Al seguir una cuerda alrededor de las inserciones, puede volver a la
+misma posición enrollada tras desplazarse en su descripción por una
+cantidad discreta. Esos desplazamientos se tienen que sumar antes de
+decidir si la interacción se cancela.
+
+El cálculo exacto muestra que si aislamos la dirección donde vibra una
+de las patas, perdemos ocho de nueve tipos de desplazamiento que permite
+la red completa. Eso indica cómo hacer la cuenta, no si la interacción
+existe: todavía faltan las fases con las que se suman los términos.
+
+## 14 de diciembre (sesión del retorno): el ajuste da una vuelta
 
 En la rama elíptica encontramos una manera de mantener ligeras las
 tres vibraciones de un sexto, un tercio y un medio sin que la gravedad

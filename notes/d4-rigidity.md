@@ -606,7 +606,136 @@ families of an SU(5) ⊂ SU(6). As in R029/R030, the open question is how SU(6) 
 - The assumptions of the rule: the plane order D₄, A₂, D₄, the factor-preserving supercurrent, and no cancellation
   between picture realizations. `True` is not a proof that a coupling is nonzero, and `False` relies on them.
 - Class VI: break SU(6) → SU(3) × SU(2) × U(1) (or SU(5) × U(1)) with D-flat light vevs, and repeat the R030 and R038
-  obstructions there. Also compute the light spectrum, the super-Higgs effect and the Yukawas of the five vacua, and
+  obstructions there. **Done in §7.7**: SU(5) × SU(2) is reached, and the Standard Model is not (R030 type; R038 type in
+  "60"). Also compute the light spectrum, the super-Higgs effect and the Yukawas of the five vacua, and
   sample more seeds.
 - The PS vacuum: λ of ψφ₅φ₉ is still not computed. The extra massless exotics from (b) may pair once SU(2)_R × SU(2)′
   breaks.
+
+### 7.7 Class VI: the SU(6) vacua reach SU(5), not the Standard Model
+
+**Status: `numerical`, exact arithmetic**, unless marked otherwise (`tests/test_rigid_class_vi_sm.py`, five tests,
+about one minute; scratch scripts in the session's scratchpad). Subagent of opus-5.5-high, 2026-12-15.
+
+*Starting point.* The four F-safe class VI vacua of §7.6 ("35", "39", "60", "170") leave SU(6) × SU(2)ᵏ (k = 2, 1, 3, 2)
+and **no U(1)**. Their net chiral content is 2 × 15̄ plus four net 6s, two families 2 × (15̄ + 6 + 6). Because there is
+no U(1), the hypercharge must be a Cartan generator of SU(6) × SU(2)ᵏ, and every further vev must keep
+SU(3) × SU(2)_L × U(1)_Y. Below the six indices of SU(6) are e₀ … e₅ (from a chain of simple roots, oriented so that the
+net two-index tensors are 15̄); colour = 0, 1, 2, weak = 3, 4. The Weyl group of SU(6) permutes complete multiplets, so
+this choice loses nothing.
+
+*Light spectrum of "39"* (`test_light_spectrum_of_vacuum_39`). The multiplets are the orbits of the unbroken roots in the
+full charge lattice. Every charge belongs to one field only, so every weight is simple and each orbit is one irreducible
+multiplet. The super-Higgs effect: each broken root α eats the combination T_α⟨φ⟩, and the 16 broken Cartan directions
+eat the 16 vev fields.
+
+| SU(6) × SU(2) | fields | eaten | light |
+|---|---|---|---|
+| (6, 1) | 17 | 1 | 16 |
+| (6̄, 1) | 9 | 1 | 8 |
+| (6̄, 2) | 2 | 0 | 2 |
+| (15̄, 1) | 3 | 0 | 3 |
+| (15, 1) | 1 | 0 | 1 |
+| (20, 1) | 1 | 0 | 1 |
+| (1, 2) | 8 | 0 | 8 |
+| (1, 1) | 144 | 64 | 80 |
+
+The net content is 2 × 15̄ + 8 × 6 + 2 × (6̄, 2), as in §7.6. The other three vacua have the same kind of spectrum: only 1,
+6, 6̄, 15, 15̄ and 20 of SU(6), and **every 15, 15̄ and 20 is a singlet of all the extra SU(2)s** (asserted for all four).
+There is no adjoint-like multiplet: the weights are simple, so no multiplet has a zero weight with multiplicity.
+
+*Which hypercharges give two families* (`test_the_hypercharge_is_georgi_glashow`, and the "60" test). I took three
+embeddings of SU(3) × SU(2)_L: (A) both inside SU(6), on indices 0–2 and 3–4; (B_j) SU(3) inside SU(6) and SU(2)_L the
+extra SU(2)_j; (C_j) SU(2)_L the diagonal of the weak SU(2) of SU(6) and SU(2)_j. In each case Y is the general element
+of the Cartan commutant (Y = y_C (e₀+e₁+e₂) + y_W (e₃+e₄) + Σ γ_j T3_j in A; the index-5 entry can be set to 0 because Y
+acts on traceless weights). I scanned all coefficients in sixths with |p| ≤ 2 and kept the Y that turn the net chiral
+content into exactly two Standard-Model families, Q + u^c + d^c + L + e^c (or their conjugates), up to vector-like pairs.
+The scan filters by odd moments, which vector-like pairs do not change, then checks every survivor exactly.
+- "35", "39", "170": **only the Georgi–Glashow Y = diag(−1/3, −1/3, −1/3, 1/2, 1/2, 0)**, with no T3 of the extra SU(2)s
+  (asserted). This also excludes a flipped SU(5) × U(1)_X ⊂ SU(6): the A-commutant contains its hypercharge, and the
+  scan finds nothing else.
+- "60": Georgi–Glashow plus Σ γ_j T3_j with |γ₀| = |γ₁| = |γ₂| (these T3 terms do not act on the chiral matter), and two
+  new families of solutions. A Pati–Salam-type one, Y = diag(1/6, 1/6, 1/6, 0, 0, −1/2) ± T3₀ ± T3₂, which is
+  (B − L)/2 + T3_R with SU(2)_R inside SU(2)₀ × SU(2)₂. And one with SU(2)_L = SU(2)₁ outside SU(6),
+  Y = diag(1/6, 1/6, 1/6, −1/2, 0, 0) ± T3₀ ± T3₂ (the test checks |p| ≤ 1, the scratch scan |p| ≤ 2).
+- No solution in the C embeddings.
+- The Georgi–Glashow value is k_Y = |Y|²/|T3_L|² = (5/6)/(1/2) = 5/3, so sin²θ_W = 3/8 at the string scale
+  (asserted).
+
+*Obstruction 1, the R030 type, in all four vacua* (`test_georgi_glashow_leaves_su5_unbroken`). Take
+Y = Y_GG + Σ γ_j T3_j, for any γ. A vev that keeps the Standard Model must sit in weights that are singlets of SU(3) and
+SU(2)_L and have Y = 0. In the multiplets present:
+- the SM-singlet weights of a 6 or 6̄ have their entry on index 5, so they are singlets of the SU(5) on indices 0–4;
+- those of a 15 (indices 3, 4) or a 20 (indices 0, 1, 2 or 3, 4, 5) have Y_GG = ±1. These multiplets carry no T3, so
+  Y = ±1 ≠ 0;
+- the SU(6) singlets are SU(5) singlets anyway.
+
+So **every vev that keeps SU(3) × SU(2) × U(1)_Y is an SU(5) singlet, and SU(5) stays unbroken**. Level-1 SU(5) has no
+adjoint. Compared with R030 (§7.2) this is sharper: there is no extra U(1) to mix with Y, and the scan above shows that
+no other hypercharge exists in "35", "39" and "170".
+
+*How far it goes: SU(6) → SU(5) is D-flat and F-safe in "39"*
+(`test_vacuum_39_reaches_su5_x_su2_f_safe_under_the_block_rule`). Add a 6 (twist 1) and a 6̄ (twist 3), both with their
+weight on index 5 and T3 = 0, neither a stage-one Goldstone, to the 16 vevs.
+- No two of the 18 vev weights differ by a root.
+- The rows have one relation, with mixed signs, so there is no monomial of vevs alone and only finitely many sources.
+- The D-terms vanish on a one-parameter family; the test uses |a|² = |b|² = 7.
+- The charge test leaves seven sources, of degrees 4, 4, 4, 4, 6, 10 and 12. **All seven fail astra's `factor_allowed`**,
+  so the vacuum is F-safe to all orders under the block assumptions of §7.6.
+- Unbroken group: **SU(5) × SU(2)** (22 roots, rank 5). The new vevs are Standard-Model singlets, so the net content
+  changes only by vector-like pairs. Under SU(5) it is still 2 × (10̄ + 5), two Georgi–Glashow families in conjugate
+  labels.
+- A scratch scan of all 128 (6, 6̄) pairs on index 5 with T3 = 0 and no root differences finds that only this one has no
+  source that passes the rule. 25 more pairs have root differences.
+
+So class VI gives a rigid, F-safe (under the block rules) **SU(5) × SU(2) model with exactly two families** and no
+U(1). This is the R029 situation of §7.1 without its two U(1)s, and it is stuck in the same place.
+
+*Obstruction 2, the R038 type, in "60"* (`test_vacuum_60_pati_salam_hypercharges_stop_at_su4_x_su2`). For the two new
+hypercharges of "60", H = −(T3₀ + T3₂) is ≥ 0 on every light SM singlet with Y = 0. It is > 0 on exactly two weights,
+the ν^c-like lepton entries of two 6̄s, each in an SU(2)₀ or SU(2)₂ doublet. H is a Cartan generator of the unbroken
+group, and the FI vector pairs to zero with every unbroken root (asserted). So D_H = Σ H |φ|² = 0 forces those two vevs to
+vanish. Every other candidate is a singlet of an SU(4)_C (colour + the lepton index: 0, 1, 2, 5 in A, and 0, 1, 2, 3 in
+B₁) and of SU(2)_L. **So the best one can reach is SU(4)_C × SU(2)_L × U(1)**: there is no ν^c-bar direction. This is
+exactly R038 (§7.4): the (4̄, 1, 2) half of the Pati–Salam Higgs is missing. (Scratch: with all usable vevs on, the
+unbroken group is SU(4) × SU(2) × U(1), 14 roots, rank 5.)
+
+*Reading.* Both class V obstructions come back in class VI, in a cleaner form. Without U(1)s the hypercharge is fixed by
+the chiral content: Georgi–Glashow in three vacua, and Georgi–Glashow or Pati–Salam-type in "60". The light spectrum has
+only "minuscule" multiplets (6, 15, 20 and doublets), and their SM singlets with Y = 0 cannot break SU(5). Nor can they
+separate SU(3)_C from lepton number without a ν^c-bar. Light D-flat vevs of these vacua **do not reach the Standard
+Model**, with any regular embedding of SU(3) × SU(2)_L.
+
+**Open.**
+- Non-regular embeddings, for example SU(3) diagonal in SU(3) × SU(3) ⊂ SU(6), were not scanned. They would put colour
+  sextets in the 15s (*idea to check*).
+- *Physical argument:* reaching the Standard Model needs a field the light spectrum lacks. That is an adjoint-like
+  direction of SU(5) (a 24, which needs level 2 or a composite), a ν^c-bar for the Pati–Salam route, or a Wilson line,
+  which costs rigidity. A massive or composite direction would need the superpotential to generate it.
+- The SU(5) × SU(2) stage of "39": its light spectrum, Yukawas and the higher-order H rules were not computed. The
+  hypercharge scan of "60" used |p| ≤ 2, and other coefficients are not excluded by a proof.
+- The new F-safe vacua of the seed scan below: their light spectra, and whether any of them has a direction that
+  breaks SU(5) or a ν^c-bar. Class VII under the block rule.
+
+*More seeds* (**`numerical`, scratch scan**, not in a test: `agents/opus-5.5-high/rigid/vi_seedscan.py` and
+`vi_classify.py`, log in `vi_seedscan_log.txt`). This is the §7.3 sampler (random root-difference-free weight sets, then
+the LP for the FI term) with the full charge test plus `factor_allowed` at all orders on independent rows.
+- Seed 7 (300 draws) reproduces the five vacua of §7.6 exactly.
+- Seeds 8, 9 and 10 (300 draws each, 259–272 distinct supports each) give 25 more F-safe supports. Over seeds 7–10 that
+  is **30 distinct F-safe class VI vacua**, in eight kinds:
+
+| unbroken group | U(1)s | vacua | net chiral content (dimensions only: 6 stands for 6 or 6̄) |
+|---|---|---|---|
+| SU(6) × SU(2) | 0 | 5 | 2 × 15 + 8 × 6 + 2 × (6, 2) |
+| SU(6) × SU(2)² | 0 | 5 | 2 × 15 + 6 × 6 + (6, 2) + 2 × (6, 1, 2), and the mirror |
+| SU(6) × SU(2)³ | 0 | 3 | 2 × 15 + 4 × 6 + three kinds of (6, 2) |
+| SU(6) × SU(6) | 0 | 1 | 2 × (1, 15) + 2 × (1, 6) + 6 × (6, 1) + (6, 6) ("174") |
+| SU(6) × SU(6) × SU(2) | 0 | 8 | 2 × 15 + 2 × 6 + 2 × (6, 2) of one SU(6), 6 × 6 of the other, and a (6, 6) |
+| SU(6) × SU(5) × SU(2) | 0 | 5 | 2 × 10 + 2 × (5, 2) + (5, 6) + 5 × 6 |
+| SU(6) × SU(2) × U(1)² | 2 | 2 | 2 × 15 + 8 × 6 + 2 × (6, 2) + charged singlets |
+| SU(2)² × U(1)³ | 3 | 1 | doublets and singlets only |
+
+**In every vacuum with an SU(6) or SU(5) factor the net number of two-index tensors is exactly 2: two families, never
+three.** The SU(6) × SU(2) × U(1)² vacua are new in having U(1)s, so their hypercharge may mix in a U(1). The
+SU(6) × SU(5) × SU(2) ones carry an SU(5) acting directly on 2 × 10. These two kinds are the natural next candidates for
+the Standard-Model question. They were not analysed further here.

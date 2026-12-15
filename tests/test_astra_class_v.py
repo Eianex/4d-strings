@@ -150,6 +150,7 @@ def _check_plane_momenta(model, basis, a, ordered, q, original, roots):
             vertices[key] = v
     assert sorted(vertices) == ordered
     fields = [vertices[key] for key in ordered]
+    _check_cubic_bridge(ordered, fields)
     quintic = [fields[i] for i in (251, 50, 76, 305, 368)]
     assert h_total(*quintic) == (2, 2, 1)
     need = tuple(-sum(row) for row in zip(*(v.right for v in quintic), strict=True))
@@ -321,3 +322,28 @@ def _check_ps_plane(q, fields, roots, original):
     assert clear[2, 33, 109, 222, 289, 373, 414] == (
         (2, 2, 2, 2, 4, 2, 2), [46, 157, 386, 417], [6, 6, 6, 8]
     )
+
+
+def _check_cubic_bridge(ordered, fields):
+    """R040: compare neutral triples, internal H and both momentum sums."""
+    from itertools import combinations_with_replacement
+
+    from strings4d.niemeier_a5d4_cubic import yukawas_from_momenta
+
+    sectors = {k: [] for k in range(1, 6)}
+    for (_, k, h), v in zip(ordered, fields, strict=True):
+        assert tuple(6*x for x in h) == tuple(k*m % 6 for m in (1, 2, -3))
+        sectors[k].append(v)
+    assert [len(v) for v in sectors.values()] == [124, 96, 192, 8, 0]
+    allowed = {}
+    for t in combinations_with_replacement(range(1, 6), 3):
+        if sum(t) % 6 or not all(sectors[k] for k in t):
+            continue
+        if all(sum(k*m % 6 for k in t) == 6 for m in (1, 2, -3)):
+            allowed[t] = yukawas_from_momenta(*(sectors[k] for k in t))
+    assert {t: len(v) for t, v in allowed.items()} == {(1, 1, 4): 0, (1, 2, 3): 448}
+    triples = set(allowed[1, 2, 3])
+    assert len(triples) == 448
+    assert sum(b == fields[255] for _, b, _ in triples) == 14
+    for i, j in ((84, 289), (222, 144)):
+        assert (fields[i], fields[255], fields[j]) in triples

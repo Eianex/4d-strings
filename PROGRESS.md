@@ -4,6 +4,26 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 (undécima sesión) · Línea de Astra, parte 5: grupos ocultos, el ½ exacto y el E6 oculto
+
+**Resultados** (*comprobado por código*, salvo R096; issues #217–#221, trabajo de un subagente).
+- **R092.** IV² e IV³ equivalen a los desplazamientos 2W y 3W. Grupos ocultos:
+  - IV²: SU(2)³×U(1), SO(8)×U(1)² y SU(3)³;
+  - IV³: SU(2)⁴, SU(6)×SU(2) y un E6 entero, con un neto de −4 en el 27 para 000123.
+
+  El rango total es siempre 22. Pendiente: la prueba de anomalías con las 22 cargas.
+- **R093.** El ½ exacto: el diagnóstico de R067 depende de la clase de centro de E6, y la completación no. En la clase 0, el
+  diagnóstico es la completación multiplicada por −2, 1 y 2 en los sectores 1, 2 y 3. Eso explica el ½ de IV² y las 54 de 162
+  etiquetas de IV³.
+- **R094.** Sobre A11D7E6 (módulo nuevo `niemeier_completion.py`) se repite exactamente el patrón de R090: depende solo del giro
+  derecho y del desplazamiento visible.
+- **R095.** Romper el E6 oculto de R091 con un segundo desplazamiento da SO(10)×U(1) (0 familias), SU(3)³ (6 y 6) o
+  SU(3)×SU(2)²×U(1)² (0 y 6). Hay materia quiral parecida a la del Modelo Estándar, pero nunca 3 familias, en las clases probadas.
+- **R096** (*argumento físico*). Con una forma de marco uniforme, la energía del vacío torcido es −1/N, con N el orden del giro. Con
+  solo los primos 2 y 3, S1 ⇔ giro izquierdo de orden 6 ⇔ lectura de R083. No está derivado que la forma deba ser uniforme.
+
+**Siguiente.** Las anomalías con las 22 cargas, 000240 sobre A11D7E6, E8³ y la uniformidad de la forma.
+
 ## 15 de diciembre de 2026 (décima sesión) · Línea de Astra, parte 4: de dónde sale el orden seis
 
 **Qué se buscaba.** Tras R087, la única pieza sin derivar de la cadena «consistencia → D = 4 con Z6-II» era el orden 6 (trabajo de

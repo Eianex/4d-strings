@@ -1,6 +1,26 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre, décima sesión): ¿de dónde sale el número 6?
+## Lo último (15 de diciembre, undécima sesión): el «medio» que faltaba y un sector oculto con 6 familias
+
+**Lo básico.** La cuerda tiene dos mitades que vibran por separado: la «derecha» (que da el espacio-tiempo y la supersimetría) y la
+«izquierda» (que da las fuerzas). En la sesión anterior vimos que, si la mitad izquierda se gira de cierta manera, unos estados que
+tomábamos por un simple diagnóstico se vuelven partículas reales, y justo la mitad de ellos (½).
+
+**Lo que ha pasado** (*comprobado por código*, R092–R095).
+- **Por qué exactamente la mitad.** Cada estado lleva una «etiqueta de centro» de un grupo llamado E6, que puede valer 0, 1 o 2 (es
+  como el resto de dividir entre 3). Solo los de etiqueta 0 coinciden con partículas reales, y en ese sector todos tienen etiqueta 0;
+  de ahí sale el ½ exacto.
+- **Otra red, mismo resultado.** En una red distinta (A11D7E6) sale el mismo ½. El efecto no depende de la red, solo del giro.
+- **Romper el sector oculto.** El sector oculto con 6 copias del multiplete 27 se puede «romper» en piezas más pequeñas. Algunas
+  roturas dejan materia parecida a la del Modelo Estándar, pero siempre **6 o 0 familias, nunca 3**. Lo anotamos como pregunta
+  abierta, no como fallo.
+
+**El orden 6, un paso más** (*argumento físico*, R096). Todos los giros izquierdos construidos hasta ahora tienen una forma
+«uniforme»: un ciclo de cada divisor de N. Con esa forma, la energía del vacío vale exactamente −1/N; para N = 6 es −1/6, la misma
+fracción de la idea de partida. Si la forma uniforme es obligatoria, el orden 6 y las cuatro dimensiones salen solos. Que tenga que
+serlo aún no está demostrado.
+
+## 15 de diciembre (décima sesión): ¿de dónde sale el número 6?
 
 **Lo básico.** La línea de Astra ya había reducido todo a una sola pieza sin demostrar: el **orden 6** del giro interno, que gira tres
 planos 1/2, 1/3 y 1/6 de vuelta. La regla de partida del proyecto es D = 2 + 24/σ(N): σ(N) es la suma de los divisores de N; para

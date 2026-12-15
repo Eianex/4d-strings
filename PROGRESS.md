@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 15 de diciembre de 2026 · El giro de Opus exige mezclar dos planos
+
+**R058, comprobado por código con enteros exactos.** Las rotaciones independientes de un sexto, un tercio y media vuelta rompen el pegado de los tres triángulos. En cada una de sus ocho orientaciones, 72 de los 51 840 elementos de Weyl respetan la estructura compleja y tienen los ángulos reales buscados. Ninguno tiene determinante complejo uno.
+
+Al combinar dos planos por suma y diferencia e invertir la orientación del plano suma aparece una solución. El giro derecho respeta ambos emparejamientos de E₆ y su acción sobre los campos bosónicos tiene orden seis. De los 36 productos de corrientes lineales no queda ninguno fijo, en consonancia con R011 de Opus. Aún hay que comprobar los espinores y los sectores torcidos. [Cálculo y límites](notes/orbit-twist.md).
+
 ## 15 de diciembre de 2026 · Los signos permiten separar las corrientes
 
 **R057, cálculo simbólico y argumento algebraico.** En la extensión de R056, las nueve exponenciales se agrupan en tres fermiones complejos acoplados a tres pares de corrientes. Los signos cancelan los polos simples y cada par reproduce la energía de su plano. Una rotación interna lleva las seis corrientes reales a una base libre y respeta las clases pegadas. El código comprueba los polos y los dos niveles mínimos de 27 estados. La extensión a niveles superiores usa el argumento de modos cero.

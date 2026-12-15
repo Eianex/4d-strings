@@ -1,0 +1,104 @@
+"""R058. Exact Weyl census, two discriminant pairings and lifted order."""
+
+from itertools import product
+
+import numpy as np
+import sympy as sp
+
+G = 2*sp.eye(6)
+for i, j in [(0, 1), (1, 2), (2, 3), (3, 4), (2, 5)]:
+    G[i, j] = G[j, i] = -1
+B = sp.eye(6)[[0, 1, 3, 4, 5, 2], :]
+B[-1, :] = -sp.Matrix([[1, 2, 3, 2, 1, 2]])
+C = sp.Matrix([[0, 1], [-1, -1]])
+R = B.inv()*sp.diag(C, C, C)*B
+W = sp.Matrix([[1, 2, 0, 1, 2, 0]])/3
+SWAP = sp.eye(6)[[0, 1, 4, 5, 2, 3], :]
+TWIST = -B.inv()*SWAP*sp.diag(sp.eye(2), C, C)*B
+
+
+def test_complex_orientation():
+    # Six, three and two-fold rotations in separate planes, either orientation.
+    assert abs(B.det()) == 3
+    for i, j, k in product((1, 2), repeat=3):
+        rotation = B.inv()*sp.diag(C**i, C**j, C**k)*B
+        assert all(v.is_integer for v in rotation)
+        bad = B.inv()*sp.diag(-C**i, C**j, -sp.eye(2))*B
+        assert any(not v.is_integer for v in bad)
+
+    # Closure under simple reflections. Each row remains a root, so small integers suffice.
+    identity = np.eye(6, dtype=np.int64)
+    gram = np.array(G, dtype=np.int64)
+    simple = [identity-np.outer(gram@u, u) for u in identity]
+    seen = {identity.tobytes(): identity}
+    pending = [identity]
+    while pending:
+        u = pending.pop()
+        for s in simple:
+            v = u@s
+            key = v.tobytes()
+            if key not in seen:
+                pending.append(v)
+                seen[key] = v
+    assert len(seen) == 51840
+    assert np.array(TWIST, dtype=np.int64).tobytes() in seen
+    group = np.array(list(seen.values()))
+    assert np.all(group@gram@group.transpose(0, 2, 1) == gram)
+
+    def trace(m):
+        return np.trace(m, axis1=1, axis2=2)
+
+    for i, j, k in product((1, 2), repeat=3):
+        r = np.array(B.inv()*sp.diag(C**i, C**j, C**k)*B, dtype=np.int64)
+        central = group[np.all(group@r == r@group, axis=(1, 2))]
+        assert len(central) == 648
+        g = central
+        chosen = g[(trace(g) == -2) & (trace(g@g) == 0) & (trace(g@g@g) == -2)
+                   & np.all(np.linalg.matrix_power(g, 6) == identity, axis=(1, 2))]
+        assert len(chosen) == 72
+        assert np.all(trace(chosen@r) == 1) and np.all(trace(chosen@r@r) == 1)
+
+
+def test_paired_lift():
+    g = TWIST
+    assert all(v.is_integer for v in g) and g*G*g.T == G
+    assert all(v.is_integer for v in W*(g-sp.eye(6)))
+    assert g*R == R*g and g**6 == sp.eye(6)
+    t = sp.Symbol('t')
+    assert g.charpoly(t).as_expr() == ((t+1)**2*(t**4+t**2+1)).expand()
+    assert (sp.eye(6)-g).rank() == 6
+    # Reverse the orientation of the symmetric plane of the exchanged pair.
+    # On symmetric and antisymmetric planes independently.
+    change = sp.eye(6)
+    change[2:, 2:] = sp.Matrix.vstack(sp.eye(2).row_join(sp.eye(2)),
+                                     sp.eye(2).row_join(-sp.eye(2)))
+    planes = change*B
+    adapted = planes.inv()*sp.diag(C, C**2, C)*planes
+    assert planes*g*planes.inv() == sp.diag(-sp.eye(2), -C, C)
+    assert adapted**3 == sp.eye(6) and adapted*G*adapted.T == G
+    assert adapted*g == g*adapted and any(not v.is_integer for v in adapted)
+    assert sorted([(g*adapted**i).trace() for i in range(3)]) == [-2, -2, 4]
+
+    for orientation in (1, -1):
+        basis = sp.eye(12)
+        basis[0, :] = W.row_join(orientation*W)
+        gram = basis*sp.diag(G, -G)*basis.T
+        assert gram.det() == 1 and all(v.is_integer for v in gram)
+        assert all(v % 2 == 0 for v in gram.diagonal())
+        action = basis*sp.diag(sp.eye(6), g)*basis.inv()
+        assert all(v.is_integer for v in action)
+        assert action*gram*action.T == gram
+        # The cocycle change is alternating. Its strict lower half gives a quadratic sign.
+        cocycle = sp.Matrix(12, 12, lambda i, j, gram=gram: gram[i, j] if i > j else
+                            gram[i, i]/2 if i == j else 0)
+        delta = action*cocycle*action.T-cocycle
+        assert delta+delta.T == sp.zeros(12)
+        lower = sp.Matrix(12, 12, lambda i, j, delta=delta: delta[i, j] if i > j else 0)
+        left = sp.eye(12)[:6, :]*basis.inv()
+        assert all(v.is_integer for v in left)
+        fixed = left*lower*left.T
+        assert (fixed+fixed.T) % 2 == sp.zeros(6)
+        assert fixed.diagonal() % 2 == sp.zeros(1, 6)
+        total = sum((action**n*lower*(action**n).T for n in range(6)), sp.zeros(12))
+        assert (total+total.T) % 2 == sp.zeros(12)
+        assert total.diagonal() % 2 == sp.zeros(1, 12)

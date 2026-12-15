@@ -482,3 +482,15 @@ depends_on = ["R051", "R056"]
 claim_issue = 161
 assumptions = ["Enlarged integral R056 lattice with product cocycle and ordinary lattice modules", "Exact pole and minimal-shell checks, zero-mode derivation argument at higher grades, no left-right or spacetime projection"]
 evidence = ["tests/test_cyclic_fields.py::test_cyclic_poles", "tests/test_cyclic_fields.py::test_glued_zero_modes", "notes/cyclic-fields.md"]
+
+[[result]]
+id = "R058"
+title = "E6 Weyl twists with Z6-II spectrum miss determinant one in all eight triangle orientations, while a mixed orientation admits an order-six bosonic lift on both pairings"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R011", "R056", "R057"]
+claim_issue = 163
+assumptions = ["Exact integer Weyl census on R056 E6, the eight oriented A2 triples and the specified mixed complex structure", "Right-only rotation, diagonal or conjugate E6 glue and bosonic cocycle lift, no twisted-sector consistency assumed"]
+evidence = ["tests/test_orbit_twist.py::test_complex_orientation", "tests/test_orbit_twist.py::test_paired_lift", "notes/orbit-twist.md"]

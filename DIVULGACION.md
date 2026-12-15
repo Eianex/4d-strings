@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (15 de diciembre, séptima sesión): tres triángulos esconden seis vibraciones libres
+## Lo último (15 de diciembre, octava sesión): dos planos que hay que mirar juntos
+
+Imagina tres dibujos triangulares transparentes. Queremos girarlos un sexto de vuelta, un tercio y media vuelta en sentido contrario. Los ángulos suman cero porque un sexto más dos sextos son tres sextos, justo media vuelta. Pero nuestros dibujos están unidos. Si giramos cada uno por su cuenta, algunas flechas permitidas acaban en lugares prohibidos.
+
+La solución fue combinar dos dibujos. En uno nuevo sumamos sus flechas y en otro restamos una de la otra. Miramos el dibujo de la suma desde la cara opuesta. Con esa elección, el giro respeta las uniones y después de seis pasos las ondas recuperan incluso sus signos.
+
+**Comprobado por código.** Hay seis corrientes en cada sentido de propagación de la cuerda. Al emparejar cada una con las seis del otro lado obtenemos seis por seis, es decir, 36 maneras de cambiar sus acoplamientos. Si aplicamos el giro solo a las ondas de un sentido, ninguna combinación distinta de cero queda intacta. Así llegamos desde los triángulos al mismo mecanismo que estudia Opus.
+
+Todavía podrían aparecer otros cambios en las ondas que se cierran con un giro. Falta estudiarlas antes de concluir si las seis direcciones internas tienen algún tamaño ajustable.
+
+## 15 de diciembre (séptima sesión): tres triángulos esconden seis vibraciones libres
 
 Las vibraciones que empezamos a estudiar por sus pesos de un sexto y un tercio nos llevaron a nueve flechas agrupadas de tres en tres. Al quitar la parte común de cada grupo, las tres flechas restantes cierran un triángulo. Ahora queríamos saber qué ocurre cuando combinamos las ondas correspondientes. La dirección de una flecha no nos dice por sí sola si dos contribuciones se suman o se cancelan.
 

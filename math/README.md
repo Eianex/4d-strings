@@ -19,7 +19,7 @@ Levent Alpöge said that once they found "the right definition" for an "absolute
 as **the definitive thing**, the one idea all those proofs share. No file is called that, so we reconstructed it from
 which definitions every proof depends on (the core appears in 55 of the 56 statement files).
 
-**The short version (synthesis after part 10, [`notes/math/absolute-shtuka.md`](../notes/math/absolute-shtuka.md)).**
+**The short version (synthesis after part 11, [`notes/math/absolute-shtuka.md`](../notes/math/absolute-shtuka.md)).**
 - **Before:** an integer object (a matrix, a lattice).
 - **After:** the same object modulo every prime p at once.
 - **The price:** whatever is lost modulo ℓ costs log ℓ per unit.
@@ -181,13 +181,47 @@ symmetries that commute with the twist (exact computer arithmetic).
   power of e^{iπ/3} (exact angles). It is an R-symmetry, as in the "eclectic" flavour groups of
   string models.
 
+**Which coupling survives, and the R-charges (part 11,
+[`notes/math/one-definition-part11.md`](../notes/math/one-definition-part11.md)).**
+- **The singlet survives.**
+  - **The question.** The shear acts on the three families with one extra cube-root phase. Pure
+    group theory and one-loop consistency leave that phase open.
+  - **What decides it.** A coupling is a sum over "how far apart" the strings meet. The
+    zero-distance term is of order 1 and never vanishes in known orbifolds.
+  - **The answer.** An exact linear-algebra computation shows it is allowed only for the trivial
+    phase. So the "same-label" coupling T1ᵢ·T1ᵢ·T4ᵢ survives, and the two-family alternative
+    cancels exactly, in threes, because 1 + ω + ω² = 0. (Exact algebra; that the
+    zero-distance term is nonzero: a physical argument.)
+  - **The consequence.** The three family masses are the three components of the T4 vacuum
+    value. A vacuum along one family gives one heavy family and two massless ones. The
+    instanton hierarchy of part 8 cancels out of these masses.
+- **R-charges.** One mirror element needs no correction from the left-movers. It gives a ℤ6
+  R-symmetry with charges T1₊ = T2 = T3₊ = T4 = 1, T1₋ = T3₋ = 0 and W = 3 (physical
+  argument).
+- **The equal-action "accident" is an accident.**
+  - The instanton action turns out to be one single length, |(1 − g)v|².
+  - None of its 165 888 symmetries relates the two orbits with action π√3 (exact computer
+    arithmetic).
+  - After the result above, the 6-orbit only feeds the cancelled doublet, so the accident does
+    not matter.
+
+**What the math line gave 4D, in one list:**
+[`notes/math/math-to-4d-summary.md`](../notes/math/math-to-4d-summary.md).
+- the square theorem;
+- the NSV check as a theorem;
+- the order-81 family symmetry and the mass pattern;
+- the R-symmetry;
+- the `one_star`/`star` tools.
+
+Verdict: no further *pure-math* direction would change a 4D conclusion. What is still worth doing
+is physics: an explicit twisted three-point function, and the alignment of the T4 vacuum.
+
 **Open:**
-- converge the coupling sums and compute their prefactors;
-- the phases of the shear and the mirror on the twisted ground states (cocycle lift): they decide
-  which couplings survive and give the R-charges;
-- the number-field form of the finite штука, and Mason–Stothers, in Lean;
-- the det 5–9 cases at the last HN ranks;
-- check with an expert whether the rank lemma and the matrix form of the square theorem are known.
+- an explicit three-point function of twisted fields, to make "the singlet survives" a computation;
+- the T4 vacuum alignment (F- and D-flatness with the order-81 × ℤ6^R symmetry);
+- couplings with untwisted fields, to fix the remaining R-charge freedom;
+- (pure math, no longer needed for 4D) the number-field finite штука and Mason–Stothers in Lean,
+  the det 5–9 HN cases, and an expert check of the rank lemma and the matrix square theorem.
 
 ## The submodules
 

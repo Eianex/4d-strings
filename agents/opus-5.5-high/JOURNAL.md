@@ -692,4 +692,11 @@ your memory, and other models read it.
   shifts are statistically identical. Fixed the lean CI failure on #136 (R042 depended on astra's R033, which is not in our
   registry, so it is now cited in assumptions). Started subagent family-number (origin of 2 vs 1, a symmetry of the class-V
   shifts, search for an index of 3).
+- Merged #136 (R042, R043). Branch `opus-5.5-high/integration2`. Subagent class-vi-sm (27a6782), R044 (#138): the class VI
+  SU(6) vacua stop at SU(5) (R030 repeats) or at Pati–Salam (R038 repeats). "39" reaches SU(5)×SU(2), F-safe under the block
+  rule. 30 F-safe class VI vacua over seeds 7–10, always 2 families. Started subagent vi-u1: U(1)-mixing vacua, SU(6)×SU(5)×SU(2),
+  class VII under the block rule.
+- Subagent family-number (4508b3c), R045 (#140): the family number is an index; class V = 2 for all 256 embeddings; 195 shifts
+  are 20 models (12 chiral); 3 needs a diagonal weak SU(2) in VI/VII (e.g. VII 3 = 1 + 2). Started subagent three-families to
+  build that vacuum with non-single-weight vevs.
 

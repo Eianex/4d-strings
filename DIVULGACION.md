@@ -19,10 +19,24 @@ pasa, puede ser distinto de cero.
   en la unificación de Georgi y Glashow, dentro de un SU(6).
 - Al vacío de Pati–Salam no le ayuda: su término cúbico dudoso pasa también la regla nueva.
 
+**El mismo muro, otra vez** (*comprobado por código*, R044). En la clase VI las dos familias viven en un SU(6). Para llegar al Modelo
+Estándar hay que bajar de SU(6) a SU(5) y de SU(5) a SU(3) × SU(2) × U(1). El primer paso sale. El segundo choca con el mismo muro que
+en la clase V: ninguna partícula ligera puede tomar valor sin estropear la hipercarga. Que el muro se repita en otra clase sugiere que no
+es casualidad, sino algo de estos modelos rígidos a nivel 1.
+
 **¿Y tres familias?** Un subagente ha hecho un barrido grande: unos 1.200 intentos por clase. En la clase V, cada vacío estable que
 admite una hipercarga da dos familias, nunca una ni tres. En la clase VII el único vacío estable da una sola familia. Tres no ha salido
 nunca (*comprobado por código* en lo muestreado; que nunca salga es solo una *conjetura*). Curioso: 2 + 1 = 3, pero son modelos
 distintos y no se pueden sumar sin más.
+
+**El dos no es casualidad** (*comprobado por código*, R045). El número de familias se puede leer en la «lista de partículas
+original», antes de romper nada. Es como contar las piezas de un puzle antes de montarlo: montarlo de una forma u otra no cambia cuántas
+piezas hay. En la clase V la cuenta da siempre dos. Hay tres tipos de piezas de 21 (las que llevan una familia) y una pieza de 35 que
+anula una, así que quedan 3 − 1 = 2.
+
+¿Y tres? Solo es posible en las clases VI y VII, si la fuerza débil SU(2) es una mezcla «diagonal» de dos SU(2) distintas: por ejemplo,
+una familia sale de un sector y dos de otro, y 1 + 2 = 3. Que exista un vacío estable con esa mezcla es *una idea por comprobar*, y es
+lo que estamos intentando ahora.
 
 Es la cuarta forma distinta en que estos modelos rígidos dan dos familias: SU(5), Pati–Salam y ahora SU(6) en otra clase. El número dos
 se repite con insistencia. Entender por qué es una de las preguntas abiertas.

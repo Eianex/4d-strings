@@ -1,0 +1,577 @@
+target t-dim 17 eff 144 FI cone OK
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+6 deg 3 Ysols 120 n=3 sign=1 dim=11->10 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+6 deg 3 Ysols 120 n=3 sign=1 dim=11->10 groups=108 calls=304
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+6 deg 3 Ysols 120 n=3 sign=1 dim=11->10 groups=108 calls=304
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+8 deg 4 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=7
+8 deg 3 Ysols 0 first moments
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=68 calls=303
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+6 deg 3 Ysols 120 n=3 sign=1 dim=11->10 groups=108 calls=304
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+6 deg 3 Ysols 120 n=3 sign=1 dim=11->10 groups=108 calls=304
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+6 deg 3 Ysols 120 n=3 sign=1 dim=11->10 groups=108 calls=304
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+11 deg 3 Ysols 0 n=3 sign=1 dim=6->5 groups=38 calls=7
+8 deg 4 Ysols 0 first moments
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+6 deg 3 Ysols 120 n=3 sign=1 dim=11->10 groups=108 calls=304
+7 deg 4 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 4 Ysols 0 first moments
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 4 Ysols 0 first moments
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+8 deg 4 Ysols 0 first moments
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 first moments
+7 deg 3 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 first moments
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+6 deg 3 Ysols 120 n=3 sign=1 dim=11->10 groups=108 calls=304
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+6 deg 3 Ysols 120 n=3 sign=1 dim=11->10 groups=108 calls=304
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=7
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=15
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+6 deg 3 Ysols 120 n=3 sign=1 dim=11->10 groups=108 calls=304
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=68 calls=303
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 4 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=68 calls=303
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 4 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 4 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+6 deg 3 Ysols 120 n=3 sign=1 dim=11->10 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 first moments
+7 deg 4 Ysols 0 first moments
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 first moments
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=15
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+11 deg 3 Ysols 0 n=3 sign=1 dim=6->5 groups=38 calls=7
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 4 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+8 deg 3 Ysols 0 first moments
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=68 calls=303
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+7 deg 4 Ysols 0 first moments
+8 deg 3 Ysols 0 first moments
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+11 deg 3 Ysols 0 n=3 sign=1 dim=6->5 groups=38 calls=7
+7 deg 3 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=15
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 4 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=15
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=15
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 first moments
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 first moments
+7 deg 4 Ysols 0 first moments
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=108 calls=304
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 120 n=3 sign=1 dim=8->7 groups=68 calls=303
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+7 deg 3 Ysols 0 first moments
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=7
+7 deg 3 Ysols 0 first moments
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 4 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=15
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+7 deg 3 Ysols 0 first moments
+6 deg 3 Ysols 120 n=3 sign=1 dim=11->10 groups=108 calls=304
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 4 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 4 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+10 deg 4 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+11 deg 3 Ysols 0 n=3 sign=1 dim=6->5 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+7 deg 4 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=7
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=15
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 first moments
+9 deg 6 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 0 first moments
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 4 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+11 deg 3 Ysols 0 n=3 sign=1 dim=6->5 groups=38 calls=7
+8 deg 3 Ysols 0 first moments
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+8 deg 4 Ysols 0 first moments
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 4 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=108 calls=304
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 first moments
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 4 Ysols 0 first moments
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 first moments
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 4 Ysols 0 first moments
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 first moments
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=108 calls=304
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 first moments
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+9 deg 3 Ysols 120 n=3 sign=1 dim=8->7 groups=68 calls=303
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+7 deg 3 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+11 deg 3 Ysols 0 n=3 sign=1 dim=6->5 groups=38 calls=7
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+11 deg 3 Ysols 0 n=3 sign=1 dim=6->5 groups=38 calls=7
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 first moments
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+8 deg 4 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=15
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+11 deg 3 Ysols 0 n=3 sign=1 dim=6->5 groups=38 calls=7
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+8 deg 3 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=108 calls=304
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+7 deg 3 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 first moments
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=15
+11 deg 3 Ysols 0 n=3 sign=1 dim=6->5 groups=38 calls=7
+8 deg 3 Ysols 0 first moments
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 4 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 4 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=15
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 4 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 0 first moments
+11 deg 3 Ysols 0 n=3 sign=1 dim=6->5 groups=38 calls=7
+10 deg 4 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 first moments
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 4 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+8 deg 4 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=15
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 4 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=15
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 4 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=15
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=16
+7 deg 3 Ysols 0 first moments
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 4 Ysols 0 first moments
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 first moments
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 120 n=3 sign=1 dim=8->7 groups=68 calls=303
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=48 calls=1
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 4 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=108 calls=16
+8 deg 3 Ysols 0 first moments
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 99 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+10 deg 4 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+7 deg 3 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 4 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+7 deg 4 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 0 n=3 sign=1 dim=9->8 groups=68 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 0 first moments
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=68 calls=303
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+8 deg 3 Ysols 120 n=3 sign=1 dim=9->8 groups=108 calls=304
+7 deg 4 Ysols 0 n=3 sign=1 dim=10->9 groups=108 calls=8
+10 deg 4 Ysols 0 n=3 sign=1 dim=7->6 groups=38 calls=7
+9 deg 3 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+10 deg 3 Ysols 0 n=3 sign=1 dim=7->6 groups=66 calls=8
+9 deg 4 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+7 deg 3 Ysols 120 n=3 sign=1 dim=10->9 groups=108 calls=304
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+9 deg 99 Ysols 0 n=3 sign=1 dim=8->7 groups=66 calls=8
+Counter({'ok': 575, 'nonpositive': 1}) 645.9953999519348

@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 15 de diciembre de 2026 · Cuándo dejan de volver las seis corrientes
+
+**R065, comprobado con aritmética exacta.** Sin traslación izquierda, la supercorriente lleva los fermiones reconstruidos de R064 a seis corrientes. Sus productos con las seis izquierdas tienen rango 36 en la teoría de materia.
+
+De 46 656 desplazamientos de E₆ en sextos, 6 804 pasan la condición de nivel. Con momento izquierdo nulo, 6 720 pierden los seis estados vectoriales internos, 81 conservan dos y tres conservan los seis. El criterio decisivo es el orden en la red dual junto con la fase de proyección. Incluso 54 desplazamientos de orden seis conservan dos estados. Son residuos antes de identificar simetrías. Falta agruparlos y estudiar las demás vías de deformación. [Barrido y límites](notes/shift-screen.md).
+
 ## 15 de diciembre de 2026 · Seis corrientes vuelven por los sectores torcidos
 
 **R064, comprobado por cálculo simbólico.** En la extensión integral de R063 hemos transportado los signos y coeficientes de los 40 términos de la supercorriente. Los 36 productos ordenados de las seis corrientes reconstruidas tienen los polos de seis corrientes libres. Al alterar un signo y su conjugado falla la cancelación, aunque la norma siga siendo correcta.

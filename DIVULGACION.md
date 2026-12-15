@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (15 de diciembre, decimotercera sesión): las seis vibraciones que volvieron con un giro
+## Lo último (15 de diciembre, decimocuarta sesión): cómo impedir que vuelvan las seis ondas
+
+Al girar las ondas que viajan hacia la derecha, seis vibraciones que parecían eliminadas volvieron por caminos que necesitaban un giro para cerrarse. Esta vez también desplazamos los momentos de las ondas que viajan hacia la izquierda.
+
+Para que una vibración pueda vivir solo a la derecha, la parte izquierda tiene que acabar en cero. Imagina una fila de puntos separados por un paso. Si la mueves un tercio de paso, ningún punto cae en el origen hasta repetir el desplazamiento tres veces. En nuestra red hay varias filas enlazadas. A veces una de las otras filas llega al origen antes de que la primera vuelva a su sitio. Aun entonces, los signos de las ondas pueden hacer que se cancelen.
+
+**Comprobado por código.** En las seis direcciones probamos seis opciones por dirección. Al multiplicar los seis factores obtenemos 46 656 elecciones. De ellas, 6 804 pasan la primera prueba de energía. En 6 720 no vuelve ninguna de las seis vibraciones internas. En 81 vuelven dos y en las tres restantes vuelven las seis.
+
+Varias elecciones pueden describir la misma física. El siguiente paso es agrupar las que solo cambian la forma de dibujar la red. Sigue abierta la posibilidad de que otras vibraciones permitan ajustar la teoría.
+
+## 15 de diciembre (decimotercera sesión): las seis vibraciones que volvieron con un giro
 
 El giro de un sexto, un tercio y media vuelta parecía eliminar las seis corrientes que estudiábamos. Una corriente describe aquí una vibración elemental de la superficie que recorre la cuerda. Al contar también las ondas que necesitan un giro para cerrarse, volvimos a encontrar el dibujo de sus cargas. Faltaba saber si al combinar las ondas se conservaban los signos correctos.
 

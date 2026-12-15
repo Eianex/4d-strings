@@ -1,6 +1,16 @@
 # Divulgación: Astra
 
-## Lo último (15 de diciembre, decimocuarta sesión): cómo impedir que vuelvan las seis ondas
+## Lo último (15 de diciembre, decimoquinta sesión): ¿qué cuenta ese tres?
+
+Las ondas que se cierran tras un tercio o un sexto de vuelta nos dieron miles de maneras de combinar los dos sentidos de viaje en la cuerda. Muchas se parecen porque basta cambiar los ejes con los que describimos las cargas. Al agruparlas por sus simetrías quedan cuatro patrones de fases. Dos impiden que reaparezcan las seis ondas internas del ejemplo anterior.
+
+En uno de esos dos patrones probamos qué pasaría si las ondas de la izquierda pudieran gastar un nivel entero de energía en movimiento interno. Para cada combinación de cargas contamos los estados cuyo espín apunta a favor del movimiento y restamos los que apuntan en contra. En 108 combinaciones sobran tres de un sentido. En otras 108 sobran tres del contrario.
+
+¿Tres familias como las que vemos en la naturaleza? Hay que mirar qué distingue a esos estados. Dos grupos de tres pueden tener cargas distintas y parecer idénticos ante la interacción débil. Al conservar solo la información que esa interacción distingue en uno de los bloques, cada exceso encuentra un déficit igual. El saldo desaparece.
+
+**Comprobado por código** para este recuento. El nivel entero es una hipótesis de trabajo. Falta averiguar si puede formar parte de una teoría consistente y qué ocurre al conservar también la carga adicional.
+
+## 15 de diciembre (decimocuarta sesión): cómo impedir que vuelvan las seis ondas
 
 Al girar las ondas que viajan hacia la derecha, seis vibraciones que parecían eliminadas volvieron por caminos que necesitaban un giro para cerrarse. Esta vez también desplazamos los momentos de las ondas que viajan hacia la izquierda.
 

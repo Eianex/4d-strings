@@ -617,3 +617,115 @@ def test_left_shift_screen():
     pairs, sizes = np.unique(np.column_stack((order, effective)), axis=0, return_counts=True)
     assert dict(zip(map(tuple, pairs), sizes, strict=True)) == {
         (1, 1): 1, (2, 2): 27, (3, 1): 2, (3, 3): 240, (6, 2): 54, (6, 6): 6480}
+
+
+def weyl_orbit(seed, modulus=None):
+    gram = np.array(G, dtype=np.int64)
+    seen = {seed}
+    queue = [seed]
+    for row in queue:
+        for i, t in enumerate(row@gram):
+            other = list(row)
+            other[i] -= t
+            if modulus:
+                other[i] %= modulus
+            key = tuple(other)
+            if key not in seen:
+                seen.add(key)
+                queue.append(key)
+    return seen
+
+
+def invariant_simple_roots(rep):
+    roots = np.array(sorted(weyl_orbit((1, 0, 0, 0, 0, 0))))
+    assert len(roots) == 72
+    phases = roots@np.array(G, dtype=np.int64)@rep % 6
+    positive = {tuple(r) for r in roots[phases == 0] if next(t for t in r if t) > 0}
+    sums = {tuple(np.add(i, j)) for i, j in product(positive, repeat=2)}
+    return np.array(sorted(positive-sums)), tuple(np.bincount(phases, minlength=6))
+
+
+def test_shift_orbits():
+    gram = np.array(G, dtype=np.int64)
+    shifts = np.array(list(product(range(6), repeat=6)), dtype=np.int64)
+    allowed = set(map(tuple, shifts[((shifts@gram)*shifts).sum(axis=1) % 12 == 0]))
+    assert len(allowed) == 6804
+    lookup = {}
+    stats = {}
+    types = {72: (1, 51840, 6, 3), 40: (27, 1920, 5, 4),
+             18: (240, 216, 6, 27), 10: (2160, 24, 4, 12)}
+    while allowed:
+        rep = min(allowed)
+        orbit = weyl_orbit(rep, 6)
+        assert orbit <= allowed
+        allowed -= orbit
+        simple, phases = invariant_simple_roots(rep)
+        form = sp.Matrix(simple@gram@simple.T)
+        assert (len(orbit), 51840//len(orbit), form.rows, form.det()) == types[phases[0]]
+        name = ''.join(map(str, rep))
+        stats[name] = phases
+        lookup.update(dict.fromkeys(orbit, name))
+    assert len(lookup) == 6804 and len(stats) == 10
+    center = np.array(6*W, dtype=np.int64)[0]
+    inverse, translated = {}, {}
+    for row, name in lookup.items():
+        opposite = lookup[tuple(-np.array(row) % 6)]
+        image = lookup[tuple((row+center) % 6)]
+        assert inverse.setdefault(name, opposite) == opposite
+        assert translated.setdefault(name, image) == image
+        assert stats[name] == stats[image] == stats[opposite]
+    assert {k: v for k, v in inverse.items() if k < v} == {
+        '000123': '000213', '120120': '210210', '240240': '420420'}
+    for cycle in [('000000', '240240', '420420'), ('000033', '210210', '120120'),
+                  ('000123', '001230', '000213'), ('000240',)]:
+        assert tuple(translated[s] for s in cycle) == cycle[1:]+cycle[:1]
+    assert set(stats.values()) == {(72, 0, 0, 0, 0, 0), (40, 0, 0, 32, 0, 0),
+                                   (18, 0, 27, 0, 27, 0), (10, 12, 15, 8, 15, 12)}
+
+
+def test_order_three_weight_index():
+    from collections import Counter
+
+    rep = (0, 0, 0, 2, 4, 0)
+    theta = sp.Matrix([[1, 2, 3, 2, 1, 2]])
+    embed = (sp.eye(7)[:5, :]-sp.eye(7)[1:6, :]).col_join(sp.eye(7)[6, :])
+    lattice = sp.eye(6)[:5, :].col_join(theta).inv()*embed
+    simple, _ = invariant_simple_roots(rep)
+    basis = sp.Matrix(simple[[0, 5, 1, 2, 3, 4]])*lattice
+    metric = sp.diag(1, 1, 1, 1, 1, 1, 2)
+    assert basis*metric*basis.T == sp.diag(*([sp.Matrix([[2, -1], [-1, 2]])]*3))
+    shift = [int(x) for x in 2*sp.Matrix([rep])*lattice]
+    center = [int(x) for x in 12*W*lattice]
+    # First fundamental triplet weights in Dynkin coordinates.
+    triplet = [(1, 0), (-1, 1), (0, -1)]
+    expected = {}
+    for signs in product((-1, 1), repeat=3):
+        for weights in product(triplet, repeat=3):
+            label = tuple(s*t for s, pair in zip(signs, weights, strict=True) for t in pair)
+            expected[label] = -3*sp.prod(signs)
+    for orientation, half in product((-1, 1), (-6, 6)):
+        index = Counter()
+        for k, c, glue in product(range(6), range(3), (0, 6)):
+            helicity = Counter()
+            for v, j in shifted_shell(k, half, 6, c*orientation):
+                helicity[j] += v[8]//6
+            # 12² times norm two is 288, so every component is at most 16.
+            opts = [[n for n in range(-16, 17) if (n-k*t-c*r-glue) % 12 == 0]
+                    for t, r in zip(shift, center, strict=True)]
+            for a in product(*opts):
+                if sum(a[:6]) or sum(n*n for n in a)+a[-1]**2 != 288:
+                    continue
+                phase = sum((2*n-k*t)*t for n, t in zip(a, shift, strict=True))
+                phase += (2*a[-1]-k*shift[-1])*shift[-1]
+                assert phase % 48 == 0
+                label = tuple(sp.Matrix([a])*metric*basis.T/12)
+                index[label] += helicity[phase//48 % 6]
+        assert {r: n for r, n in index.items() if n} == {
+            r: -half//6*n for r, n in expected.items()}
+        # Restrict one triplet to the simple-root SU(2), keeping both other
+        # factors resolved but forgetting the commuting charge in this one.
+        for i in (1, 3, 5):
+            restricted = Counter()
+            for label, coefficient in index.items():
+                restricted[label[:i]+label[i+1:]] += coefficient
+            assert not any(restricted.values())

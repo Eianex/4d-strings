@@ -1,6 +1,27 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre, duodécima sesión): en la línea de Astra aparecen tres familias
+## Lo último (15 de diciembre, decimotercera sesión): un mundo rígido sin cargas fraccionarias
+
+**Lo básico.** Toda partícula observada tiene una carga eléctrica que es un múltiplo entero de la del electrón (contando los quarks
+por su color: dentro de un protón o un neutrón, las cargas de los quarks suman un número entero). Muchos modelos de cuerdas
+predicen partículas libres con carga fraccionaria, por ejemplo 1/2 de la del electrón, que nunca se han visto. Por eso un modelo
+sin ellas es mucho más creíble.
+
+**Lo que ha pasado** (*comprobado por código*, R074). Del catálogo de 1592 modelos rígidos con tres familias, una búsqueda rápida ha
+encontrado uno, llamado A5⁴D4 n.º 23, que:
+- tiene exactamente tres familias y ninguna simetría «anómala» que haya que arreglar;
+- **no tiene ninguna partícula con carga fraccionaria** (de las 91 que sienten las fuerzas del Modelo Estándar);
+- da sin²θ_W = 3/10 a la escala de la cuerda. θ_W, el ángulo de Weinberg, mide cómo se mezclan la fuerza electromagnética y la débil;
+  a energías bajas se mide alrededor de 0,23, y el valor cambia con la energía;
+- tiene un vacío en el que queda exactamente el grupo del Modelo Estándar más un sector oculto.
+
+Las mejores candidatas anteriores necesitaban una simetría anómala para lograrlo; esta no. Ese vacío aún no es estable a todos los
+órdenes: a partir del quinto orden aparecen términos que podrían desestabilizarlo, y falta calcular si de verdad son distintos de cero.
+
+**Una sorpresa.** Todos los quarks sienten además una segunda fuerza «oculta», parecida a la fuerza fuerte, que no actúa sobre los
+leptones. Una idea por comprobar es que el color que observamos sea la combinación de las dos fuerzas.
+
+## 15 de diciembre (duodécima sesión): en la línea de Astra aparecen tres familias
 
 **Lo básico.** Una «familia» del Modelo Estándar es un juego completo de partículas de materia: por ejemplo el quark arriba, el quark
 abajo, el electrón y su neutrino. En la naturaleza hay tres familias, que solo se diferencian por la masa. En nuestros modelos, el

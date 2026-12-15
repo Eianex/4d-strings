@@ -180,3 +180,51 @@ def test_rigid_hn_polygon_e8_e8_d4_a2_is_certified():
     assert [r for r, _ in h["hull"]] == [0, 16, 20, 22]
     assert h["dual_min"] == Fraction(2, 3)
     assert h["uncertified"] == [21] and h["corank1_ok"]
+
+
+# ------------------------------------------------- part 5
+
+
+def test_square_theorem_alternating_form_on_all_even_sectors():
+    """Part 5 §3: for N_k even and θ^k trivial on N_k*/N_k, B(x, y) = <x, (1 - θ^k)^{-1} y> is a
+    well-defined, nondegenerate, alternating Q/Z-form on M = N_k/(1 - θ^k)N_k*, so |M| is a square
+    and M ≅ H ⊕ H (paired invariants). B + B^T = Gram exactly, so B(x, x) = <x, x>/2."""
+    rows = LD.square_theorem_table()
+    even = [d for d in rows if d["even"]]
+    assert len(even) == 172
+    for d in rows:
+        assert d["sym_part_is_gram"] and d["well_defined"] and d["nondegenerate"]
+    for d in even:
+        assert d["alternating"] and d["paired"] and d["square"], d
+    # odd lattices: B is antisymmetric but not alternating; the square can fail (Z8-II: |M| = 2)
+    odd = [d for d in rows if not d["even"]]
+    assert odd and not any(d["alternating"] for d in odd)
+    assert any(not d["square"] for d in odd if d["twist"].startswith("Z8-II"))
+    big = {(d["twist"], d["k"]): d["invariants"] for d in even if d["m_order"] > 16}
+    assert big[("Coxeter E8", 15)] == [2] * 8 and big[("Coxeter E8", 10)] == [3] * 4
+
+
+@pytest.mark.parametrize("dynkin,hull,settled,open_ranks", [
+    ("E8 E7 D6", [(0, 1), (8, 1), (15, 2), (21, 8), (22, 12)], [16, 17, 18], [19, 20]),
+    ("E7 E7 E7", [(0, 1), (21, 8), (22, 12)], [8, 9, 14], [15, 16, 17, 18, 19, 20]),
+    ("E8 E6 E6", [(0, 1), (8, 1), (22, 12)], [15], [16, 17, 18, 19, 20]),
+    ("E6 D5 A4 A4", [(0, 1), (22, 12)], [7, 8, 9, 10], [13, 14, 15, 16, 17, 18, 19, 20]),
+])
+def test_small_determinant_certificate_settles_hn_ranks(dynkin, hull, settled, open_ranks):
+    """Part 5 §4: the hand argument (parity, signature mod 8, gluing into E8 / E8^2, D16+ /
+    Niemeier, root-system embedding) settles the listed HN ranks; the others stay open (det 4+)."""
+    def threshold(r):
+        for (r1, d1), (r2, d2) in zip(hull, hull[1:], strict=False):
+            if r1 <= r <= r2:
+                return math.exp(math.log(d1) + (math.log(d2) - math.log(d1)) * (r - r1) / (r2 - r1))
+    for r in settled:
+        assert LD.small_det_certificate(dynkin.split(), r, threshold(r)) == []
+    for r in open_ranks:
+        assert LD.small_det_certificate(dynkin.split(), r, threshold(r)) != []
+
+
+def test_can_embed_root_systems():
+    assert not LD.can_embed(["E8", "E8"], ["E8", "E7", "D6"])
+    assert not LD.can_embed(["E7"], ["E6", "D5", "A4", "A4"])
+    assert LD.can_embed(["E6", "E6", "E6"], ["E8", "E6", "E6"])
+    assert LD.can_embed(["E7", "A1"], ["E8"]) and not LD.can_embed(["E7", "A2"], ["E8"])

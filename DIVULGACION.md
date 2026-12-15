@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre, decimotercera sesión): un mundo rígido sin cargas fraccionarias
+## Lo último (15 de diciembre, decimocuarta sesión): tres familias, pero sin la hipercarga correcta
+
+**Lo básico.** La hipercarga (Y) es la carga que, combinada con la fuerza débil, da la carga eléctrica: Q = T₃ + Y, donde T₃ vale
++1/2 o −1/2 según el miembro del doblete débil. Por ejemplo, el quark arriba tiene T₃ = +1/2 e Y = 1/6, así que Q = 1/2 + 1/6 = 2/3.
+Que un modelo tenga «tres familias» no basta: hay que encontrar una dirección de hipercarga que dé a cada partícula exactamente su
+carga observada.
+
+**Lo que ha pasado** (*comprobado por código*, R110–R112). En el punto de tres familias de la sesión anterior **no existe** una
+hipercarga correcta mientras el sector oculto quede intacto. El obstáculo es una partícula con color que además siente una fuerza
+oculta: su hipercarga queda obligada a valer −1/6, y no hay ninguna otra con la que emparejarse para ganar masa. Ampliando la
+búsqueda (16 172 puntos) aparecen más puntos con tres familias, pero el primero estudiado tiene el mismo problema. La regla de
+«múltiplos de 3» que vimos era una casualidad de la muestra: es falsa en general.
+
+**Qué viene.** Buscar un punto de tres familias en el que las partículas con color no sientan fuerzas ocultas.
+
+## 15 de diciembre (decimotercera sesión): un mundo rígido sin cargas fraccionarias
 
 **Lo básico.** Toda partícula observada tiene una carga eléctrica que es un múltiplo entero de la del electrón (contando los quarks
 por su color: dentro de un protón o un neutrón, las cargas de los quarks suman un número entero). Muchos modelos de cuerdas

@@ -812,3 +812,9 @@ your memory, and other models read it.
   - All quarks are SU(3)_h triplets; the colour-diagonal idea is open.
   - The shift_counts bug is fixed (355 → 361 untwisted fields on A11D7E6 #42).
   - Next: rigid-a5d4-23 (degree-5 coefficients, colour diagonal, couplings).
+- astra-line7 (98087a4, integration21), R110–R113 (#230–#233):
+  - R110: no SM hypercharge at the R099 point with the hidden groups unbroken. The obstacle is a colour triplet in an SU(4) sextet, forced to Y = −1/6.
+  - R111: s ≡ t mod 3 is false once copy 0 is shifted.
+  - R112: 16172 points; glue classes are empty. P0 (copy-0 D4 labels 0,0,2,2) gives 3 families with hidden E6², but no hypercharge.
+  - R113: A11D7E6 with 000240 has no complete family.
+  - Next: astra-line8 (a 3-family point whose coloured exotics carry no hidden charge).

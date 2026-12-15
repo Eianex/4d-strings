@@ -4,6 +4,28 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 (tercera sesión) · Clase VI con el color en SU(7): tres familias, pero sin hipercarga
+
+**Qué se buscaba.** En la clase VI hay 48 maneras de colocar tres familias con el color dentro de SU(7) que pasan la prueba del
+término FI. Se intentó construir vacíos concretos con ellas (R055, issue #157, trabajo de un subagente).
+
+**Resultados.**
+- Las 48 son en realidad **24 subgrupos** distintos, porque el triplete de color 3 y su conjugado 3̄ dan el mismo subgrupo
+  (*comprobado por código*).
+- Una cota exacta: el grupo que queda sin romper siempre contiene al que deja un punto «genérico» invariante. Para 10 de los 24 ese
+  grupo es exactamente SU(3) × SU(2), así que pueden llegar al Modelo Estándar. Los otros 10 siempre conservan bosones de más con carga
+  del Modelo Estándar (*comprobado por código, exacto* en los casos solo con dobletes).
+- En algunos de ellos (los tipos B1 y D1/D2) hay vacíos D-planos sencillos, pero **ninguno admite una hipercarga** que dé las tres
+  familias. Para D1/D2 se revisaron todos los vacíos sencillos; para el tipo B1, 526 de muestra (*comprobado por código*).
+- El mejor vacío explícito (B1, *exacto*): grupo SU(4) × SU(2) × SU(2), con el color dentro de SU(4). Su contenido quiral es
+  exactamente 3 × (Q + u^c + d^c + L + e^c + ν^c), tres familias completas con neutrino derecho. Pero solo lo distingue una carga
+  proporcional a B − L, en la que u^c y d^c pesan igual, y por eso no hay hipercarga. Tampoco es F-plano (dos términos cúbicos).
+- **Obstáculo:** el generador que separaría u^c de d^c (un T3 «derecho») siempre se rompe con las vevs del FI o queda absorbido
+  en el SU(2) débil diagonal que da el número 3.
+
+**Qué falta.** Quedan 8 candidatos (A5, A6, B6, B7, S1–S4) cuyo término FI solo se puede cancelar con vevs no abelianas, repartidas
+entre varias componentes de un multiplete. Un subagente los estudia ahora.
+
 ## 15 de diciembre de 2026 (segunda sesión) · Primer vacío con exactamente tres familias, todavía no el Modelo Estándar
 
 **Qué se buscaba.** R045 mostró que el número de familias es un índice: lo fija la lista de partículas quirales antes de cualquier

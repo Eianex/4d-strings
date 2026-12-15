@@ -378,3 +378,18 @@ evidence = [
   "tests/test_rigid_vi_u1.py",
   "notes/d4-rigidity.md",
 ]
+
+[[result]]
+id = "R055"
+title = "Class VI three families with colour in SU(7): the 48 FI-passing embeddings are 24 subgroups; 10 can reach exactly SU(3)xSU(2) by the stabiliser bound; the simple D-flat vacua (B1-type, D1/D2) never admit a hypercharge; an exact B1 vacuum keeps SU(4)xSU(2)^2 with exactly 3 x (Q+u^c+d^c+L+e^c+nu^c) graded only by B-L, and is not F-flat"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R042", "R045", "R048", "R053"]
+claim_issue = 157
+assumptions = ["regular embeddings; FI convention sum w q = -L; F-safety = charge test plus block rule (R033)", "FI supports by float MILP; stabiliser bounds and the B1 vacuum exact", "no-hypercharge: exhaustive over the simple D-flat vacua of D1/D2, sampled (526) for B1-type", "non-abelian multi-component vacua for A5, A6, B6, B7, S1-S4 not built"]
+evidence = [
+  "tests/test_rigid_vi_three.py",
+  "notes/rigid-vi-three-families.md",
+]

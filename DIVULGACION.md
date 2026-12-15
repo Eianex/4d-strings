@@ -1,6 +1,23 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre, segunda sesión): sale un vacío con tres familias, pero sobra simetría
+## Lo último (15 de diciembre, tercera sesión): tres familias completas, pero el quark de arriba y el de abajo pesan igual
+
+**Lo básico: la hipercarga.** En el Modelo Estándar, la carga eléctrica sale de dos ingredientes: la «hipercarga» Y y la
+orientación débil T3, con Q = T3 + Y. Por ejemplo, el quark u^c («anti-up» de quiralidad derecha) tiene Y = −2/3 y el d^c tiene
+Y = +1/3. Sin una hipercarga que los distinga, el quark de arriba y el de abajo serían indistinguibles por su carga eléctrica, y eso
+contradice lo medido.
+
+**Lo que ha pasado** (*comprobado por código*, R055).
+- En la clase VI, con los colores de los quarks dentro del bloque SU(7), hay 24 maneras distintas de colocar tres familias que
+  superan la prueba del equilibrio.
+- En el mejor vacío construido salen exactamente **tres familias completas, con neutrino derecho incluido**:
+  3 × (Q, u^c, d^c, L, e^c, ν^c). Además, la lista recuerda a la gran unificación SO(10), donde cada familia tiene 16 piezas.
+- Pero solo una carga las distingue, parecida a «número bariónico menos leptónico» (B − L), y con ella u^c y d^c pesan igual. No
+  hay hipercarga, así que no hay electromagnetismo como el nuestro. La pieza que haría falta (un «T3 derecho») se pierde siempre por
+  el camino.
+- Quedan 8 maneras sin probar, que requieren repartir los valores del vacío entre varias componentes a la vez. Es lo siguiente.
+
+## 15 de diciembre (segunda sesión): sale un vacío con tres familias, pero sobra simetría
 
 **Lo básico.** En el Modelo Estándar la materia se repite en tres copias casi idénticas, las «familias» (electrón, muón, tau, con sus
 quarks). Ya vimos que en nuestro modelo el número de familias se lee en la lista de partículas antes de elegir el vacío, como quien

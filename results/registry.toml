@@ -393,3 +393,18 @@ evidence = [
   "tests/test_rigid_vi_three.py",
   "notes/rigid-vi-three-families.md",
 ]
+
+[[result]]
+id = "R059"
+title = "Wall B is exact: for every Pati-Salam-like hypercharge found (u1a, R036, 60, s5a) a B-L / T3' D-term certificate, one-signed on all SM-singlet Y = 0 weights of the full massless spectrum, forbids nu^c vevs for any stage structure or vev shape; with two families no (4bar,1,2) partner exists, with one family the partner exists but an extra SU(2)' blocks the nu^c"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R036", "R038", "R053"]
+claim_issue = 166
+assumptions = ["regular embeddings; perturbative D-terms; non-perturbative condensates and Wilson lines not considered", "leaving the stage-one hypercharge torus checked only one direction at a time and partly timed out; full 19-dim commutant search not completed"]
+evidence = [
+  "tests/test_rigid_nuc_escape.py",
+  "notes/rigid-nuc-escape.md",
+]

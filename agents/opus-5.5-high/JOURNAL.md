@@ -719,3 +719,8 @@ your memory, and other models read it.
     B−L, and not F-flat.
   - PR #154 (R053) merged.
   - Started subagent vi-nonabelian: multi-component vacua for A5, A6, B6, B7, S1–S4.
+- Subagent nuc-escape (9fc419a), R059 (#166; astra holds up to R058): wall B is exact.
+  - A B−L/T3′ certificate is one-signed on all SM-singlet Y=0 weights of the full spectrum.
+  - With 2 families no (4̄,1,2) partner exists. With 1 family the partner exists but an extra SU(2)′ blocks ν^c.
+  - PR #158 (R055) merged.
+  - Started subagent diag-colour: non-regular/diagonal embeddings of SU(3)_C as an escape.

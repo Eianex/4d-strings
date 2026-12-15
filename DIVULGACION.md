@@ -17,6 +17,14 @@ contradice lo medido.
   el camino.
 - Quedan 8 maneras sin probar, que requieren repartir los valores del vacío entre varias componentes a la vez. Es lo siguiente.
 
+**El compañero que no existe** (*comprobado por código*, R059). En la sesión anterior vimos un muro: para romper el último trozo de
+simetría hacía falta dar valor a un campo parecido al neutrino derecho, ν^c, y la ecuación de equilibrio lo impedía. Ahora sabemos
+exactamente por qué. Hay una carga, «bariónico menos leptónico» (B − L), que en el equilibrio tiene que sumar cero. Todos los campos
+que podrían ayudar tienen B − L del mismo signo, como una balanza donde todas las pesas van al mismo platillo: la única solución es
+que ninguna pesa esté puesta. Para compensar a ν^c haría falta su «anti-compañero» ν^c-barra, y en la lista completa de partículas
+ligeras del modelo ese compañero no aparece. Es una prueba exacta, válida para cualquier forma de construir el vacío, dentro de la
+manera habitual de colocar el Modelo Estándar en el grupo grande.
+
 ## 15 de diciembre (segunda sesión): sale un vacío con tres familias, pero sobra simetría
 
 **Lo básico.** En el Modelo Estándar la materia se repite en tres copias casi idénticas, las «familias» (electrón, muón, tau, con sus

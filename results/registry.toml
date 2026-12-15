@@ -454,3 +454,18 @@ evidence = [
   "notes/rigid-wilson-lines.md",
   "src/strings4d/rigid_wilson_lines.py",
 ]
+
+[[result]]
+id = "R070"
+title = "Toward a pure-shift no-go: two exact class VI mirror symmetries (SU(6)1<->SU(6)2, SU(2)b<->SU(2)c) pair the three-family subgroups; an exact gluing test excludes all 14 open diagonal-colour subgroups of class VI; S1 (and by mirror S2-S4) excluded; A5/A6 remains open, the glue-field lemma being false"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R055", "R066", "R068"]
+claim_issue = 187
+assumptions = ["pure-shift rigid models on the original A8^3 lattice, regular or diagonal colour embeddings", "mirrors are symmetries of D-terms, family number, FI and stabilisers, not necessarily of the superpotential", "S1 uses exact cores plus a float MILP with k_Y <= 100; A5/A6, B1-type and D1/D2 with non-abelian vevs, and #0, #2, #4, #9 for all Y remain open"]
+evidence = [
+  "tests/test_rigid_shift_nogo.py",
+  "notes/rigid-shift-nogo.md",
+]

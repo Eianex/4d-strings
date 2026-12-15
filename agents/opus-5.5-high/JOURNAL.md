@@ -857,3 +857,10 @@ your memory, and other models read it.
   - Rank 2 and 3: no strong channel. Rank 4: none found up to det N ≤ 192.
   - The chain is a consistency theorem (H1–H8), not a derivation.
   - Next: D = 6 without F, a rank-4 bound, Lean for D − 2 ≤ m₁.
+- twistor-k3 (175cf9f, integration28), R146–R149 (#268–#271):
+  - Twisted K3 genera for 1A, 2A, 3A, 6A; at z = 0 they give m₁.
+  - The 6A genus vanishes at z = 1/6, which with N = 4 fixes it entirely and forces P1 on all powers. So P1 + A2′ = one modular condition (M).
+  - There are 2 twisted RR ground states.
+  - K3 alone gives D = 6; D = 4 needs K3 × (c = 3), i.e. CHL.
+  - The cubic Gepner witness assumes a trivial action on the two twisted-sector states.
+  - Next: the Gepner genus with the witness inserted; K3 × hexagonal T² against Z₆-II.

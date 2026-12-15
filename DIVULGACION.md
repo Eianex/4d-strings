@@ -1,6 +1,29 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, cuarta entrada): un principio que fija qué direcciones son el espacio-tiempo
+## Lo último (16 de diciembre, quinta entrada): la superficie K3 une dos supuestos en uno
+
+**Lo básico.** K3 es una superficie de 4 dimensiones reales muy estudiada en matemáticas y en cuerdas. Sus «agujeros» de todas las
+dimensiones suman 24: 1 + 22 + 1 = 24, el mismo 24 que las vibraciones transversas de la cuerda (26 − 2 = 24). Un giro de 6 pasos de K3
+deja quietos exactamente 2 puntos. Hay una función, el «género elíptico», que resume todos los estados de una cuerda que vive en K3;
+con el giro insertado, se puede calcular entera.
+
+**Lo que ha pasado** (*comprobado por código*, exacto, R146–R149).
+- Calculamos esa función para los giros de orden 1, 2, 3 y 6. En el punto más simple da 24, 8, 6 y 2: el número de vibraciones que el
+  giro deja quietas, como debía.
+- **El resultado principal:** para el giro de 6 pasos, la función se anula justo en 1/6. Ese único cero, más la supersimetría de K3,
+  fija la función entera. De ahí **sale** la condición P1 (el primer estado torcido sin masa), que antes era un supuesto aparte. Dos
+  supuestos se convierten en uno.
+- El sector torcido tiene exactamente 2 estados de mínima energía, uno por punto fijo: «D − 2 = 2» se puede leer como contar esos
+  estados.
+- **Pero K3 sola no basta para 4 dimensiones:** daría 6. Hace falta K3 por una pieza más pequeña (por ejemplo un toro de 2
+  dimensiones), que es justo el escenario llamado CHL que ya conocía el árbitro.
+- K3 tiene un punto especial construido con seis copias del acoplamiento cúbico X³, donde viven a la vez el 2 y el 3. Que su simetría
+  de 6 pasos sea exactamente la nuestra está comprobado bajo un supuesto que falta verificar (*idea con apoyo parcial*).
+
+**Qué significa.** El supuesto que faltaba (A2) no está demostrado, pero ahora tiene una forma geométrica concreta: «una parte de la
+teoría interna es K3 con una simetría de 6 pasos». Lo siguiente es comprobar el punto cúbico y construir K3 × toro.
+
+## 16 de diciembre (cuarta entrada): un principio que fija qué direcciones son el espacio-tiempo
 
 **Lo básico.** El giro de 6 pasos reordena las 24 vibraciones de un lado de la cuerda en grupos (ciclos): 2 grupos de 1, 2 de 2, 2 de 3
 y 2 de 6, porque 2 × (1 + 2 + 3 + 6) = 2 × 12 = 24. Las vibraciones sueltas (los «grupos de 1») son las que el giro no mueve. El paso

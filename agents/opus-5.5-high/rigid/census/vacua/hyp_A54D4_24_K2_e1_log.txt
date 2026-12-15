@@ -1,0 +1,6 @@
+== A54D4_24 fields 654 anom False embs 3
+  class (colour factor, weak factor) (0, 3)
+  emb 1: H-rank 13; singlets 338, Y-independent D-flat stab (6, 2, 0, (2, 6, 6))
+    k<=0: subspaces 0, Y points 0, capped 0 23s
+    SM-compatible: free (0,) k_Y 5/3 cand 177 alive 177 D (6, 2, 1, (2, 6, 6))
+    k<=1: subspaces 1, Y points 1, capped 0 74s

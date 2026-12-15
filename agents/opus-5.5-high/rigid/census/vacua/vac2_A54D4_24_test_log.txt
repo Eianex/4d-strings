@@ -1,0 +1,4 @@
+== A54D4_24 record 0 k_Y 5/3 alive 177 target (6, 2, 1, (2, 6, 6)) rank 16
+circuit attempts {'rank6': 2, False: 20, 'start': 7, 'rank5': 1, 'rank4': 1, 'rank10': 1, 'rank2': 1, 'rank11': 1, 'rank3': 1, 'rank9': 2, 'rank13': 1, 'rank12': 1, 'rank7': 1}
+best (kernel, towers, lowest degree): []
+done 17s

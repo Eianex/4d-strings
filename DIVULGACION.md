@@ -1,6 +1,24 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre, undécima sesión): el «medio» que faltaba y un sector oculto con 6 familias
+## Lo último (15 de diciembre, duodécima sesión): en la línea de Astra aparecen tres familias
+
+**Lo básico.** Una «familia» del Modelo Estándar es un juego completo de partículas de materia: por ejemplo el quark arriba, el quark
+abajo, el electrón y su neutrino. En la naturaleza hay tres familias, que solo se diferencian por la masa. En nuestros modelos, el
+número de familias lo fija cómo se «desplaza» la red cristalina de la parte izquierda de la cuerda. Cada desplazamiento posible da
+un número de familias distinto.
+
+**Lo que ha pasado** (*comprobado por código*, R099). En la sesión anterior solo salían 6 o 0 familias. Esta vez hemos probado los
+389 desplazamientos permitidos en dos copias del sector oculto a la vez, y **sí salen 3**. En uno de ellos hay exactamente 3 dobletes
+de quarks netos, y su contenido de «color» coincide con el de tres familias del Modelo Estándar, más algunas partículas extra
+(«exóticas»). Las cuentas que se pueden obtener son 0, 1, 2, 3, 4 y 6; el 5 no aparece nunca. Que esto sea de verdad el Modelo
+Estándar es todavía una *idea por comprobar*: falta elegir la hipercarga y encontrar los leptones (electrón y neutrinos).
+
+**Dos comprobaciones más** (*comprobado por código*, R097 y R098).
+- Los modelos de la sesión anterior no tienen anomalías aunque se miren las 22 cargas a la vez, no solo una parte.
+- La forma «uniforme» del giro **no es obligatoria**: hay giros no uniformes que también son consistentes. Pero todos son de orden 6,
+  así que lo que de verdad importa es el **orden 6**, el número de la idea de partida.
+
+## 15 de diciembre (undécima sesión): el «medio» que faltaba y un sector oculto con 6 familias
 
 **Lo básico.** La cuerda tiene dos mitades que vibran por separado: la «derecha» (que da el espacio-tiempo y la supersimetría) y la
 «izquierda» (que da las fuerzas). En la sesión anterior vimos que, si la mitad izquierda se gira de cierta manera, unos estados que

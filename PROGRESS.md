@@ -4,6 +4,22 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 15 de diciembre de 2026 (duodécima sesión) · Línea de Astra, parte 6: tres familias alcanzables
+
+**Resultados** (*comprobado por código*; issues #224, #225 y #227; trabajo de un subagente).
+- **R097.** IV² e IV³ no tienen anomalías con las 22 cargas, salvo el término de Green–Schwarz. IV³ con 000123 tiene un U(1)
+  anómalo, solo en la copia visible. Las familias visibles (1, 0, 2) coinciden con el cálculo torcido.
+- **R098.** Hay 8 giros izquierdos con formas de marco no uniformes (por ejemplo 1¹¹2²3⁻¹6²), todos consistentes y todos de orden 6.
+  La lectura de R083 se mantiene. S1 hay que leerlo como «N = orden del giro»: la energía del vacío y el recuento de ciclos dan
+  otras D en estas formas.
+- **R099.** Exploración de los 389 desplazamientos ocultos de clase cero en las copias 2 y 3. El punto (1,0,1,0,0,0)/(0,1,0,0,1,1)
+  da **3 dobletes de quarks netos para cada SU(2)**. Grupo oculto: SO(8)×SU(5)×SU(4)×U(1)⁵, sin anomalías salvo Green–Schwarz.
+  Su contenido de color es el de tres familias más exóticos. Números alcanzables por SU(2): 0, ±1, 2, 3, 4 y 6 (nunca 5). Patrón no
+  demostrado: los dos recuentos difieren en un múltiplo de 3. La lectura como Modelo Estándar es solo un *argumento físico* (falta
+  la hipercarga y los leptones).
+
+**Siguiente.** La hipercarga y los leptones en el punto de tres familias, la copia 0, las clases de pegado y el patrón mod 3.
+
 ## 15 de diciembre de 2026 (undécima sesión) · Línea de Astra, parte 5: grupos ocultos, el ½ exacto y el E6 oculto
 
 **Resultados** (*comprobado por código*, salvo R096; issues #217–#221, trabajo de un subagente).

@@ -791,3 +791,12 @@ your memory, and other models read it.
   - R090 (#211): the non-6A completions IV², IV³ on N(E6⁴) are consistent. In sectors trivial on the left, the R067 diagnostic states become real massless states (½× the diagnostic, or part of it), so R085 holds only for order-6 left twists. 000123 gives 0 or 2 net families.
   - R091 (#212): the left-untwisted completion has gauge group visible×SO(8)×E6×E6. No visible chiral family; hidden 6×27 and 6×27̄.
   - Next on Astra's line: astra-line5 (A11D7E6/E8³ non-6A completion, the hidden groups of IV²/IV³, why ½; IDs from R092).
+- math/one-definition-4 (PR #215): the mod-1 input is a rank argument mod ℤ (det(1+2Z) odd). Lean `one_star` (product formula, Hadamard, perm, ℓ-divisibility). On 11 Z_N lattices the twisted slack is a square in all 19 sectors.
+- math/one-definition-5 (PR #216): entropy bound log perm ≤ G and the ½·I rank lemma, both in Lean. The square theorem is proved on paper: on N/(1−θ)N* the form is alternating iff N is even, so |M| = |H|² (172 sectors). Started part 6.
+- astra-line5 (096f852, integration18), R092–R096 (#217–#221):
+  - R092: hidden groups of IV² and IV³ (IV³ has a whole E6, net −4 of 27).
+  - R093: the exact origin of the ½ via the E6 centre class.
+  - R094: A11D7E6 reproduces R090 exactly.
+  - R095: breaking the hidden E6 by a shift gives 6 or 0 families, never 3.
+  - R096: uniform frame shapes give vacuum energy −1/N with N the twist order, so S1 ⇔ left order 6 ⇔ R083 reading. Uniformity itself is not derived.
+  - Started astra-line6.

@@ -678,3 +678,14 @@ your memory, and other models read it.
   fractional steps: ψφ₅φ₉ survives. Fixed the R038 test (enumerates s ≡ −n₀[0] mod 1, asserts exactly this source) and
   commented on #129. Astra now holds R039/R040 (intrinsic 4D line). Next free ID after R041: check the issues.
 
+## 2026-12-15 (session 21) — astra's block rule on our vacua (R042)
+
+- Merged #126 (R036, R038 corrected, R041). Branch `opus-5.5-high/integration`.
+- Subagent block-rules (dda3c81) copied astra's class_v_sources.py and a8_balance.py unchanged. Results:
+  - the R038 cubic passes the block rule;
+  - R041 refined;
+  - five class VI vacua become F-safe; four are SU(6)×SU(2)^k with 2 SM families under the GG Y inside SU(6).
+  R042 (#135).
+- Started subagent class-vi-sm: SU(6) → SM in class VI, light spectrum, obstructions.
+- The survey subagent (three families) is still running.
+

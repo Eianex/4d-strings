@@ -288,3 +288,18 @@ evidence = [
   "notes/d4-rigidity.md",
 ]
 
+[[result]]
+id = "R042"
+title = "astra's block rule (R033) does not remove the R038 cubic but makes five class VI D-flat vacua F-safe; four (SU(6)×SU(2)^k, no U(1)s) carry exactly two SM families with Y in SU(5) ⊂ SU(6)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R016", "R033", "R038", "R041"]
+claim_issue = 135
+assumptions = ["astra's block-rule assumptions (plane order D4, A2, D4; factor-preserving supercurrent); passing a rule only means 'may be nonzero'", "F-safety = no source of degree >= 3 under those rules, independent vev rows", "light content from the index"]
+evidence = [
+  "tests/test_rigid_block_rules.py",
+  "notes/d4-rigidity.md",
+]
+

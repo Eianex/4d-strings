@@ -940,3 +940,39 @@ depends_on = ["R067", "R062", "R001"]
 claim_issue = 195
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Free-field internal theory (8 bosons + 8 Majorana fermions transverse) with a crystallographic rotation and symmetric left; interacting internal CFTs, asymmetric twists and pure shifts not covered", "The one-plane-per-order hypothesis is an input, not derived"]
 evidence = ["tests/test_orbit_index.py::test_transverse_selection", "notes/transverse-selection.md"]
+
+[[result]]
+id = "R082"
+title = "One complex plane per order does not follow from the R039 trio or from a left completion alone (Z8-II, Z12-II; Z3, Z4, Z6-I, Z12-I on E6); the strict R039 trio with distinct labels on an E6 automorphism leaves only Z6-II"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R039", "R040", "R056", "R058", "R081"]
+claim_issue = 198
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "R039 weights read as plane angles with weight = label/N (the R040 identification); a and b with distinct labels is a choice", "Symmetric free-field twists as in R081; E6 rank six makes D = 4 an input from the internal rank, not a derivation of D"]
+evidence = ["tests/test_plane_order.py::test_plane_order_sources", "notes/plane-order-sources.md"]
+
+[[result]]
+id = "R083"
+title = "The heterotic N(E6^4) element-IV model is a modular-invariant left completion of 000240 and 000123 with c = 24/12 and anomalies cancelled (GS U(1) for 000123); only the untwisted part of the R067/R080 index is physical, the factor three and the charge cancellations are diagnostic artefacts"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R065", "R067", "R080"]
+claim_issue = 199
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "One specific completion (element IV of notes/niemeier-e6-z6ii.md); other hidden completions may change the twisted sectors", "Anomaly forms on the six visible copy-1 charges; the 22-charge check is the earlier S5 of the E6 note"]
+evidence = ["tests/test_left_completion.py::test_left_completion_is_consistent", "tests/test_left_completion.py::test_completed_order_three_index", "tests/test_left_completion.py::test_completed_order_six_index", "notes/left-completion.md"]
+
+[[result]]
+id = "R084"
+title = "With interacting internal N = 2 theories (Gepner products), light-cone anomaly and an integral spectral flow allow D = 2, 4, 6, 8 (3683, 168, 17, 3 products); distinct levels do not select D = 4 either"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R081"]
+claim_issue = 200
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Central-charge census only: no GSO projection, left side or spectrum; distinct levels is one possible analogue of one plane per order", "c = 9 count 168 matches the literature (Lutken-Ross 1988, cited from memory)"]
+evidence = ["tests/test_plane_order.py::test_gepner_probe", "notes/gepner-probe.md"]

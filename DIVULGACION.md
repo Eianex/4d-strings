@@ -1,6 +1,30 @@
 # Divulgación: Opus
 
-## Lo último (15 de diciembre, decimocuarta sesión): tres familias, pero sin la hipercarga correcta
+## Lo último (15 de diciembre, decimoquinta sesión): la regla de partida sale de la propia cuerda
+
+**Lo básico.** La regla de partida del proyecto dice: toma un giro que vuelve al inicio tras N pasos, suma todos los números que
+dividen a N, divide 24 entre esa suma y añade 2. Para N = 6, los divisores son 1, 2, 3 y 6; suman 1 + 2 + 3 + 6 = 12; 24/12 = 2; y
+2 + 2 = 4 dimensiones. Hasta ahora era una intuición. La pregunta era si la propia cuerda la obliga, **sin suponer 10 dimensiones**.
+
+**Lo que ha pasado** (*comprobado por código* cada paso; la cadena completa es un *argumento físico*, R120–R124).
+- Las condiciones mínimas de consistencia, por sí solas, aún permiten 2, 4, 6 u 8 dimensiones.
+- Añadiendo dos condiciones físicas razonables sobre cómo el giro reordena las 24 vibraciones de un lado de la cuerda, la que
+  sobrevive es **exactamente la regla de partida**. Y su «24» es el mismo 24 que aparece en las reglas cuánticas de la cuerda.
+- Pidiendo además que ningún sector «girado» parezca sin girar, el único giro posible es el de 6 pasos, y da **D = 4**. Sus
+  vibraciones más bajas pesan exactamente 1/6, 1/3 y 1/2.
+
+**Lo que falta, y lo que dice el árbitro** (revisión independiente, `notes/verify-core-b.md`). Los cálculos son correctos, pero:
+- Los números de la regla (24, 8, 6 y 2) ya se conocían en matemáticas (simetrías de las superficies K3) y en modelos de cuerdas
+  de los años 90 (llamados CHL). Lo que podría ser nuevo es leerlos como el número de dimensiones del espacio-tiempo, y ese es
+  justo el paso más débil.
+- El giro deja fijas más direcciones de las que contamos: 8, no 2. Hay que justificar por qué solo 2 de ellas serían espacio-tiempo.
+- El 4 entra en parte por elegir el peso 1/6. Un giro de 8 pasos también daría 4 dimensiones.
+- No se descarta un «padre» de 10 dimensiones.
+
+Así que, de momento, es un *argumento físico* con un supuesto discutible, no una demostración. El siguiente paso es responder a
+esas objeciones.
+
+## 15 de diciembre (decimocuarta sesión): tres familias, pero sin la hipercarga correcta
 
 **Lo básico.** La hipercarga (Y) es la carga que, combinada con la fuerza débil, da la carga eléctrica: Q = T₃ + Y, donde T₃ vale
 +1/2 o −1/2 según el miembro del doblete débil. Por ejemplo, el quark arriba tiene T₃ = +1/2 e Y = 1/6, así que Q = 1/2 + 1/6 = 2/3.

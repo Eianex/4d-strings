@@ -211,9 +211,10 @@ class Instantons:
                 right = (pe[:, 24:] * self.m.gn * pe[:, 24:].T)[0]
                 split[d] = (sp.nsimplify(left), sp.nsimplify(right))
             out[cls] = {"Q": sp.nsimplify(q), "count": n, "S": float(2 * math.pi * ref * q),
-                        "theta": theta[cls], "split": split}
+                        "theta": theta[cls], "split": split,
+                        "rep": sp.Matrix([z]) * basis}            # N_k coords (part 10)
         return {"planes": planes, "rule_planes": rule, "rank": rows.rows, "ref": ref,
-                "classes": out, "bound": bound}
+                "classes": out, "bound": bound, "den": den}
 
 
 def shift_order(m=None) -> dict:

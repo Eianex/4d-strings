@@ -26,6 +26,13 @@ En la unificación habitual es 3/8 = 0,375, y medido a baja energía vale unos 0
 - En 807 vacíos de prueba, los que permiten definir la hipercarga siempre tienen esos términos peligrosos, y los que no los tienen
   no permiten la hipercarga (*comprobado en la muestra; para el caso general es una conjetura*).
 
+**Dos muros que se repiten** (*comprobado por código*, R053). Para llegar al Modelo Estándar hay que «romper» el grupo grande hasta
+SU(3) × SU(2) × U(1), dando valores (vevs) a algunos campos. En todos los vacíos nuevos el camino se para en uno de dos muros:
+- o sobrevive un grupo SU(5) entero, porque no hay ningún campo ligero adecuado para romperlo;
+- o hace falta dar valor a un campo parecido a un neutrino derecho, ν^c, pero la ecuación de equilibrio de cargas lo prohíbe. Es como
+  una balanza con un platillo solo: para equilibrar a ν^c haría falta su «antipartícula» ligera, ν^c-barra, que aquí no aparece.
+Lo siguiente es buscar ese compañero que falta.
+
 **Qué viene.** Por primera vez el número 3 sale en un vacío concreto. Ahora se estudia la clase VI, donde hay 48 maneras de colocar
 tres familias con el color en SU(7) que superan la prueba del equilibrio.
 

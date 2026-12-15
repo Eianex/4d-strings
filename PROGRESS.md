@@ -27,6 +27,18 @@ trabajo de un subagente).
 - **Obstáculo** (*comprobado por código en la muestra, conjetura para el caso general*). En 807 vacíos muestreados de esta inmersión,
   los 140 que admiten hipercarga tienen todos un término cúbico peligroso, y los 102 sin términos peligrosos no admiten hipercarga.
 
+**Los dos muros, en todas partes** (*comprobado por código, aritmética exacta*; R053, issue #153, trabajo de un subagente). Se
+buscaron, de forma exhaustiva en cada inmersión estudiada, todas las hipercargas posibles de los vacíos nuevos de la clase VI con
+factores U(1) y de los vacíos de la clase VII que la regla de bloques deja F-seguros. Ninguno llega exactamente a
+SU(3) × SU(2) × U(1)_Y. Siempre se para en uno de dos muros:
+- **Muro A (tipo Georgi–Glashow):** queda un SU(5) sin romper, porque faltan las vevs ligeras que lo romperían (como en R030).
+- **Muro B (tipo Pati–Salam):** un U(1) hace de T3_R (k_Y = 8/3, sin²θ_W = 3/11). Las cargas permitirían el Modelo Estándar, pero los
+  términos D obligan a que las direcciones tipo ν^c (neutrino derecho) tengan vev cero. Queda SU(4)_C × SU(2) × U(1).
+- Novedad: en el vacío SU(6) × SU(5) × SU(2) aparece una hipercarga con **una** familia, que también choca con el muro B.
+- En la clase VII, con la regla de bloques, 4 vacíos son F-seguros, pero ninguno admite una hipercarga con familias.
+Ojo: solo se consideraron vevs en direcciones de pesos sin masa, y quedan inmersiones sin explorar. Un subagente busca ahora la salida
+del muro B: hace falta un compañero «ν^c-barra» ligero, como en los modelos SO(10) habituales.
+
 **Qué significa.** Por primera vez el 3 aparece en un vacío concreto y exacto de un modelo rígido. El precio es un grupo demasiado
 grande y una F-planitud que falla. Ahora dos subagentes estudian la clase VI: uno con color en SU(7), donde 48 inmersiones de tres
 familias pasan la prueba FI, y otro con vacíos que conservan un U(1).

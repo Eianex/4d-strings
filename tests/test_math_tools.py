@@ -173,3 +173,13 @@ def test_weighted_sums_converge_to_the_gaussian_pair_law():
     errs = [r[3] for r in rows]
     assert errs[0] > errs[1] > errs[2]
     assert errs[2] < 1e-3
+
+
+def test_root_prefixed_declaration_name():
+    files = {
+        "P.A": "namespace a.b\ntheorem _root_.c.d : True := trivial\nend a.b\n",
+        "P.B": "import P.A\nnamespace e\ntheorem f : True := c.d\nend e\n",
+    }
+    p = lean_decls.build_project("synthetic", files=files)
+    assert "c.d" in p.decls
+    assert "c.d" in p.decls["e.f"].refs and "c.d" not in p.decls["e.f"].weak

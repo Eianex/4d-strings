@@ -20,7 +20,7 @@ The result is an **over-approximation** of the true dependency graph in three kn
 
 References that Lean could not make are removed after resolution: a declaration can only
 be named from a module whose transitive imports contain its module, so every reference that
-fails this test (``filter_by_imports``, parser v6) is dropped.  This removes most suffix
+fails this test (``filter_by_imports``, parser v6+) is dropped.  This removes most suffix
 artefacts of field notation (``h.injective`` → an unrelated ``Foo.injective``).  Homonyms
 (the same full name declared in two files; the first one wins) can make the filter drop a
 real reference: a small under-approximation.
@@ -322,8 +322,12 @@ def parse_file(text: str, module: str):
             short = f"_inst@{module}:{lineno}"
         else:
             short = m.group(1)
-        full = short if short.startswith("_inst@") else ".".join(ns + [short])
-        full = full.replace("_root_.", "")
+        if short.startswith("_inst@"):
+            full = short
+        elif short.startswith("_root_."):  # ``theorem _root_.a.b`` ignores the namespace
+            full = short[len("_root_.") :]
+        else:
+            full = ".".join(ns + [short]).replace("_root_.", "")
         hm = _HEADER_END.search(body)
         header = body[: hm.start()] if hm else body
         toks = identifiers(body)
@@ -519,7 +523,7 @@ def load_project(src: str | Path, cache_dir: str | Path | None = None) -> Projec
         cache_dir = here / "local" / "math-tools-cache"
     cache_dir = Path(cache_dir)
     nfiles = sum(1 for _ in src.rglob("*.lean"))
-    key = hashlib.sha1(f"{src}:{nfiles}:v6".encode()).hexdigest()[:16]
+    key = hashlib.sha1(f"{src}:{nfiles}:v7".encode()).hexdigest()[:16]
     cp = cache_dir / f"{src.parent.name}-{key}.pkl"
     if cp.exists():
         try:

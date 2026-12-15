@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 15 de diciembre de 2026 · Los tres pesos pueden ser mínimos simultáneos
+
+**Comprobado por código, R046 y R047.** En una red interna de rango seis, los primeros pesos de las etiquetas 1, 2 y 3 son exactamente un sexto, un tercio y un medio. En otra red de rango quince, entre los estados de peso mínimo solo hay una terna neutra de peso total uno con esas etiquetas y su conjugada. El rango cuenta direcciones internas de la construcción matemática.
+
+**Límite algebraico.** Si admitimos todos los momentos del dual, invertir uno de los dos primeros momentos obliga a admitir también el canal 114. Descartar sin más los productos que salen de los mínimos rompe la asociatividad. La selección necesita una justificación física. Quedan abiertas la dimensión crítica y la relación con el espectro observado. [Construcciones y prueba](notes/sector-minima.md).
+
 ## 14 de diciembre de 2026 · ¿Qué selecciona el trío de un sexto, un tercio y un medio?
 
 **R039, argumento algebraico con comprobaciones exactas.** Volvemos a la vía intrínsecamente 4D. Sin fijar dimensiones espaciales, buscamos tres vibraciones internas con esos pesos, momento total cero y etiquetas que se sumen módulo seis. En redes pares con el dual completo, dos direcciones internas no bastan. Tres sí, pero obligan a admitir también un estado de peso un doceavo. El rango interno no cuenta dimensiones del espacio-tiempo.

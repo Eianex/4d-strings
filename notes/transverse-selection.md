@@ -63,3 +63,11 @@ interactivas (modelos de Gepner, por ejemplo), giros asimétricos a izquierda y
 derecha y desplazamientos sin rotación. El contenido transversal 8 + 8 coincide
 con el del cono de luz en diez dimensiones aunque no se suponga esa teoría.
 No probamos que la hipótesis de un plano por orden se siga de otra condición.
+
+## Actualización (R082, R084)
+
+[R082](plane-order-sources.md): la condición de un plano por orden no se sigue
+ni de la etiqueta de R039 ni de una compleción izquierda por separado. Se sigue
+de las dos juntas si la red interna es la E₆ de R056 y las etiquetas de a y b
+son distintas. [R084](gepner-probe.md): con teorías internas de Gepner, la
+anomalía y el intercepto admiten D = 2, 4, 6 y 8.

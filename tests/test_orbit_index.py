@@ -22,14 +22,15 @@ METRIC = sp.diag(1, 1, 1, 1, 1, 1, 2)
 s, t, a, b, x, y = sp.symbols('s t a b x y')
 
 
-def norm_two_index(rep, orientation, half):
+def norm_two_index(rep, orientation, half, sectors=range(6)):
     """R067 pairing: left p in L + cW + kA with p² = 2, right spinor shell of R062.
 
-    Returns the signed count (twice the right helicity) per left momentum 12p."""
+    Returns the signed count (twice the right helicity) per left momentum 12p,
+    summed over the sectors k in `sectors` (all six by default)."""
     shift = [int(v) for v in 2*sp.Matrix([rep])*LATTICE]
     center = [int(v) for v in 12*W*LATTICE]
     index = Counter()
-    for k, c, glue in product(range(6), range(3), (0, 6)):
+    for k, c, glue in product(sectors, range(3), (0, 6)):
         helicity = Counter()
         for v, j in shifted_shell(k, half, 6, c*orientation):
             helicity[j] += v[8]//6

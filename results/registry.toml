@@ -2650,3 +2650,37 @@ depends_on = ["R195", "R197", "R220", "R270", "R271"]
 claim_issue = 316
 assumptions = ["bounded search (five papers plus web searches), not a systematic review of N = 2 asymmetric-orbifold classifications", "absence from the literature is not proved"]
 evidence = ["arXiv:hep-th/9602032", "arXiv:hep-th/0612030", "arXiv:hep-th/9807124", "notes/novelty-check.md"]
+
+[[result]]
+id = "R288"
+title = "No checked (7,31) Calabi-Yau is a K3-fibred IIA dual of R195 with its lattice: all 123 CICYs have obvious K3 fibrations (483), but the 78 rank-6 ones have fibre lattice det -80..-192, never -324 n^2 as U + D4(-3) needs; the mirror of P(9,12,13,14,17)[65] has a K3 fibration with rank-6 invariant lattice and no reducible fibre (the right shape) but det -45; the mirror of P(10,11,13,16,25)[75] only has rank <= 4. Other Kreuzer-Skarke (7,31) polytopes and the 72 non-favourable CICYs are unchecked"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R195", "R196", "R270", "R274"]
+claim_issue = 313
+assumptions = ["heterotic/IIA dictionary: invariant Narain lattice = U + (monodromy-invariant Picard lattice of the fibre), arXiv:hep-th/9510234", "7-factor CICYs with h11 = 7 taken as favourable", "toric K3 fibrations = reflexive 3D slices through the origin (arXiv:hep-th/9610154)"]
+evidence = [
+  "tests/test_k3_fibration.py::test_target_lattice_u_plus_d4_minus3",
+  "tests/test_k3_fibration.py::test_mirror_9_12_13_14_17_rank6_fibration_is_not_u_d4_minus3",
+  "tests/test_k3_fibration.py::test_cicy_5100_fibres",
+  "notes/k3-fibration.md",
+]
+
+[[result]]
+id = "R289"
+title = "R220 has no standard K3-fibred IIA dual: its invariant lattice D4 + U(2)^2 is 2-elementary with a = 6, delta = 0, so U + M would need M = N(2) with N even unimodular of signature (1,5), impossible (Nikulin). The concrete (7,79) candidate P(1,2,3,6,6)[18] is K3-fibred (unique pencil, fibre P(1,1,2,2)[6]) but with invariant rank 4 and a reducible fibre giving the other 2 classes; P(1,2,4,5,8)[20], P(1,2,4,6,7)[20], P(2,2,3,4,9)[20] fail the two-coordinate criterion"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R218", "R220", "R271", "R274"]
+claim_issue = 338
+assumptions = ["the dual is of Kachru-Vafa/KLM type (weak heterotic coupling = large base), so the invariant lattice must split off U; non-geometric or freely-acting duals are not excluded"]
+evidence = [
+  "tests/test_k3_fibration.py::test_weighted_criterion",
+  "tests/test_k3_fibration.py::test_p12366_fibration_rank4_with_reducible_fibre",
+  "tests/test_k3_fibration.py::test_toric_sanity_kachru_vafa",
+  "notes/k3-fibration.md",
+]

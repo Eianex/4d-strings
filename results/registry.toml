@@ -199,293 +199,6 @@ evidence = [
 ]
 
 [[result]]
-id = "R025"
-title = "Rigid A8³ class V: a D-flat vacuum cancelling the Fayet-Iliopoulos term leaves SU(5)×SU(6)²×U(1) with net chiral content 2×(10+5̄) of SU(5): two Georgi-Glashow families"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-14"
-depends_on = ["R016"]
-claim_issue = 106
-assumptions = ["D-flatness only: this support fails the charge test of F-flatness (two cubic candidates allowed by gauge, Z6 and H rules, found by astra in #106); astra R027/R028 give supports of the same plane without them, and R029 an F-safe vacuum of another plane", "the light chiral content is read from the index under the unbroken group"]
-evidence = [
-  "tests/test_rigid_non_chiral.py::test_a_fayet_iliopoulos_vacuum_leaves_two_su5_families",
-  "notes/d4-rigidity.md",
-]
-
-[[result]]
-id = "R029"
-title = "Rigid A8³ class V: a four-vev D-flat vacuum with no superpotential source of degree ≥ 3 leaves SU(5)×SU(6)²×SU(2)²×U(1)², anomaly-free U(1)s, and net SU(5) content 2×(10+5̄) plus two (5+5̄) pairs chiral under SU(2)²"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-14"
-depends_on = ["R016", "R025"]
-claim_issue = 113
-assumptions = ["F-flatness by the charge test only: gauge invariance with the vevs, exact to all orders because the vev rows are independent; the two surviving bilinears psi*phi are assumed absent (no tree-level mass terms between massless string states, superpotential non-renormalization)", "the light chiral content is read from the index under the unbroken group", "vevs of order the FI scale"]
-evidence = [
-  "tests/test_rigid_non_chiral.py::test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more",
-  "notes/d4-rigidity.md",
-]
-
-[[result]]
-id = "R030"
-title = "The SU(5) of the R029 vacuum cannot reach SU(3)×SU(2)×U(1) by vevs of light fields with both families standard: the two chiral 10s carry different X and the only SM-singlet direction has Y ≠ 0; no flipped family"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-14"
-depends_on = ["R029"]
-claim_issue = 115
-assumptions = ["SU(5) broken only by vevs of light fields of the R029 vacuum", "standard embedding of SU(3)×SU(2) in SU(5)", "both net chiral 10s are Standard-Model families (quark doublets at Y = 1/6)"]
-evidence = [
-  "tests/test_rigid_non_chiral.py::test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more",
-  "notes/d4-rigidity.md",
-]
-
-[[result]]
-id = "R036"
-title = "Rigid A8³ class V: an F-safe seven-vev vacuum (SU(6)×SU(6)×SU(2)²×U(1)³) whose whole net chiral content, 2×15̄+(6,2,2), is exactly two Standard-Model families under the Pati-Salam hypercharge Y=(B−L)/2+T3_R"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-14"
-depends_on = ["R016", "R029"]
-claim_issue = 124
-assumptions = ["F-flatness by the charge test only (independent rows, all orders)", "the light chiral content is read from the index under the unbroken group", "hypercharge built from Cartans of the unbroken SU(6) and one SU(2) (Pati-Salam embedding); the second-stage breaking vevs are not checked for D/F-flatness"]
-evidence = [
-  "tests/test_rigid_non_chiral.py::test_an_f_safe_vacuum_carries_exactly_two_standard_model_families",
-  "notes/d4-rigidity.md",
-]
-
-[[result]]
-id = "R038"
-title = "The R036 vacuum extended by two 15-type vevs is D-flat (one cubic F-term candidate) with SU(4)×SU(2)_L×SU(2)_R×SU(2)′×SU(6)×U(1)³ and two Pati-Salam families; no light vev can break further to the Standard Model (the (4̄,1,2) Higgs is missing)"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-14"
-depends_on = ["R036"]
-claim_issue = 129
-assumptions = ["F-flatness by the charge test is NOT satisfied: besides five twist-3 bilinears one cubic source psi*phi5*phi9 survives (fractional step s = 1/2); the vacuum is F-flat only if its coefficient vanishes", "light content read from the index", "the obstruction assumes breaking by vevs of light fields only"]
-evidence = [
-  "tests/test_rigid_non_chiral.py::test_pati_salam_reaches_su4_x_su2_x_su2_but_not_the_standard_model",
-  "notes/d4-rigidity.md",
-]
-
-[[result]]
-id = "R041"
-title = "Mass structure of the rigid Pati-Salam vacuum (R038): one bidoublet (1,2,2,2); Yukawa matrices of rank ≤ 1 at all orders with one family allowed at degree 6 and the other with a holomorphic zero; no dimension-5 proton decay; some vector-like exotics stay massless"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-14"
-depends_on = ["R038"]
-claim_issue = 134
-assumptions = ["the R038 vacuum is F-flat (the coefficient of psi*phi5*phi9 vanishes or a nearby vacuum exists)", "couplings allowed by gauge, twist mod 6 and cubic H-momentum only (necessary rules); generic coefficients"]
-evidence = [
-  "tests/test_rigid_ps_yukawa.py",
-  "notes/d4-rigidity.md",
-]
-
-[[result]]
-id = "R042"
-title = "astra's block rule (R033) does not remove the R038 cubic but makes five class VI D-flat vacua F-safe; four (SU(6)×SU(2)^k, no U(1)s) carry exactly two SM families with Y in SU(5) ⊂ SU(6)"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R016", "R038", "R041"]
-claim_issue = 135
-assumptions = ["astra R033 (#120, on model/astra) block-rule assumptions (plane order D4, A2, D4; factor-preserving supercurrent); passing a rule only means 'may be nonzero'", "F-safety = no source of degree >= 3 under those rules, independent vev rows", "light content from the index"]
-evidence = [
-  "tests/test_rigid_block_rules.py",
-  "notes/d4-rigidity.md",
-]
-
-[[result]]
-id = "R043"
-title = "Survey of F-safe rigid vacua (classes IV-VII, 4 seeds x 300 trials): class V gives exactly 2 SM families in every pattern admitting a hypercharge, class VII's only F-safe vacuum gives 1, classes IV and VI none; no 3-family vacuum found"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R016", "R029", "R036"]
-claim_issue = 137
-assumptions = ["root-difference-free supports, 4 seeds x 300 trials per class (not exhaustive); 'never three' is a conjecture for the classes", "F-safety by the charge test", "hypercharge in the Cartan commutant of SU(3)xSU(2) (no diagonal or principal embeddings)"]
-evidence = [
-  "tests/test_rigid_vacuum_survey.py",
-  "notes/rigid-vacuum-survey.md",
-]
-
-[[result]]
-id = "R044"
-title = "Class VI F-safe SU(6)×SU(2)^k vacua: the only two-family hypercharge is Georgi-Glashow and every light SM-singlet Y=0 direction is an SU(5) singlet, so breaking stops at SU(5) (R030 repeats); vacuum 60's Pati-Salam reading stops at SU(4)×SU(2)×U(1) (R038 repeats); 30 F-safe class VI vacua, all with SU(6)/SU(5) give 2 families"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R030", "R038", "R042"]
-claim_issue = 138
-assumptions = ["F-safety under astra's block rule (R033 on model/astra)", "breaking only by vevs of light fields; regular embeddings of SU(3)xSU(2)", "hypercharge grid scan with coefficients in sixths up to 2 (not a proof)"]
-evidence = [
-  "tests/test_rigid_class_vi_sm.py",
-  "notes/d4-rigidity.md",
-]
-
-[[result]]
-id = "R045"
-title = "The family number is an index of the string-scale chiral content: class V gives exactly 2 for every embedding (256), the 195 level-matched order-6 shifts are 20 models (12 chiral), simple embeddings never give 3, and 3 needs a diagonal weak SU(2) in classes VI/VII"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R016", "R043"]
-claim_issue = 140
-assumptions = ["family number = clean (3,2) families of the string-scale net chiral content restricted to an embedding of SU(3)xSU(2) in G; invariance under vevs and masses is the standard field-theory argument", "no explicit 3-family vacuum has been built"]
-evidence = [
-  "tests/test_rigid_family_number.py",
-  "notes/rigid-family-number.md",
-]
-
-
-[[result]]
-id = "R048"
-title = "Class VII: no D-flat FI vacuum keeps a colour SU(3) in SU(7) (exact Farkas certificate), so 3 = 1 + 2 is impossible; an exact D-flat vacuum with exactly 3 SM families exists (colour in SU(6), weak SU(2) in SU(7), sin^2 theta_W = 9/20) but its unbroken group is SU(6)^2 x Sp(6) x SU(2)^2 and two cubic sources make it not F-flat"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R042", "R045"]
-claim_issue = 144
-assumptions = ["FI convention sum w q = -L, perturbative D-flatness", "F-safety = charge test plus astra's block rule (R033)", "FI cone scan of all embeddings is a float LP; the SU(7) colour obstruction is exact", "the hypercharge/F-safety incompatibility is sampled (807 vertex vacua), not proven"]
-evidence = [
-  "tests/test_rigid_three_families.py",
-  "notes/rigid-three-families.md",
-]
-
-[[result]]
-id = "R053"
-title = "Class VI vacua with U(1)s and class VII under the block rule never reach exactly SU(3)xSU(2)xU(1)_Y: every hypercharge stops at SU(5) unbroken (Georgi-Glashow type) or at D-terms forcing the nu^c directions to zero (Pati-Salam-like, k_Y = 8/3, sin^2 theta_W = 3/11); a new one-family hypercharge in SU(6)xSU(5)xSU(2) stops at SU(4)xSU(2)^3"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R030", "R038", "R044", "R048"]
-claim_issue = 153
-assumptions = ["regular embeddings of SU(3)xSU(2)_L; exact rational hypercharge search, complete per embedding searched", "breaking bounds from SM-singlet Y = 0 weights and Cartan D-terms with FI cancelled at the first stage; massive or composite vev directions not considered", "not all embeddings/vacua covered: SU(6)^2xSU(2) partly, diagonal SU(3) in SU(3)xSU(3) not scanned"]
-evidence = [
-  "tests/test_rigid_vi_u1.py",
-  "notes/d4-rigidity.md",
-]
-
-[[result]]
-id = "R055"
-title = "Class VI three families with colour in SU(7): the 48 FI-passing embeddings are 24 subgroups; 10 can reach exactly SU(3)xSU(2) by the stabiliser bound; the simple D-flat vacua (B1-type, D1/D2) never admit a hypercharge; an exact B1 vacuum keeps SU(4)xSU(2)^2 with exactly 3 x (Q+u^c+d^c+L+e^c+nu^c) graded only by B-L, and is not F-flat"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R042", "R045", "R048", "R053"]
-claim_issue = 157
-assumptions = ["regular embeddings; FI convention sum w q = -L; F-safety = charge test plus block rule (R033)", "FI supports by float MILP; stabiliser bounds and the B1 vacuum exact", "no-hypercharge: exhaustive over the simple D-flat vacua of D1/D2, sampled (526) for B1-type", "non-abelian multi-component vacua for A5, A6, B6, B7, S1-S4 not built"]
-evidence = [
-  "tests/test_rigid_vi_three.py",
-  "notes/rigid-vi-three-families.md",
-]
-
-[[result]]
-id = "R059"
-title = "Wall B is exact: for every Pati-Salam-like hypercharge found (u1a, R036, 60, s5a) a B-L / T3' D-term certificate, one-signed on all SM-singlet Y = 0 weights of the full massless spectrum, forbids nu^c vevs for any stage structure or vev shape; with two families no (4bar,1,2) partner exists, with one family the partner exists but an extra SU(2)' blocks the nu^c"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R036", "R038", "R053"]
-claim_issue = 166
-assumptions = ["regular embeddings; perturbative D-terms; non-perturbative condensates and Wilson lines not considered", "leaving the stage-one hypercharge torus checked only one direction at a time and partly timed out; full 19-dim commutant search not completed"]
-evidence = [
-  "tests/test_rigid_nuc_escape.py",
-  "notes/rigid-nuc-escape.md",
-]
-
-[[result]]
-id = "R066"
-title = "Diagonal colour embeddings (SU(3) across several triplet blocks, k3 = 2 or 3) give every family number 1-12 but do not escape walls A/B: class V is closed exactly (no SU(7)-SU(6) link fields); in classes VI/VII the 38 three-family survivors either admit no family hypercharge in any vacuum or keep extra coloured bosons (SU(5) X,Y or leptoquark triplets) in every vacuum keeping Y"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R045", "R053", "R059"]
-claim_issue = 180
-assumptions = ["weak SU(2) blocks of spin <= 1; colour sextets and spin >= 3/2 blocks in VI/VII excluded (186 subgroups)", "class VII three-family exclusion by float MILP with hypercharge coefficients <= 60; leptoquark bound at one generic point", "318 survivors with n != 3 and 14 class-VI three-family subgroups not settled"]
-evidence = [
-  "tests/test_rigid_diag_colour.py",
-  "notes/rigid-diag-colour.md",
-]
-
-[[result]]
-id = "R068"
-title = "Class VI, colour in SU(7), candidates needing non-abelian vevs: B6 admits no three-family hypercharge compatible with FI cancellation (any vevs); A5 has three-family hypercharges (k_Y = 11/3, sin^2 theta_W = 9/20) whose FI-compatible vacua all keep extra weak bosons, because the glue fields of the diagonal SU(2)_L are not Y-neutral"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R055", "R066"]
-claim_issue = 183
-assumptions = ["hypercharge level k_Y <= 100", "any SM-preserving vacuum has only SU(3)xSU(2)-invariant, Y-neutral vevs, so -L must be in their charge cone", "B6 by float MILP with exact cuts; A5 search not complete (40 hypercharges excluded); S1 only in scratch; mirror pairs A6, B7, S2-S4 heuristic"]
-evidence = [
-  "tests/test_rigid_vi_nonabelian.py",
-  "notes/rigid-vi-nonabelian.md",
-]
-
-[[result]]
-id = "R069"
-title = "Discrete Wilson lines of the rigid Z6-II model (Z3 x Z2^2) are the glue of the Narain lattice: new Wilson lines = new gauge lattice (complement of A2(2) in a Niemeier lattice); 107 new models (96 chiral, all GS-anomaly-consistent) on 12 A8^3 and 4 E6^4 backgrounds, 13 with three families from a regular embedding, and a rigid E6 x SO(10) x SU(5)^2 x U(1)^3 model with exactly 4 x 27"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R016", "R045", "R066"]
-claim_issue = 185
-assumptions = ["rigidity = central left shifts only (rotations, permutations, non-central shifts create moduli)", "plane survey up to an invariant: E8^3, A8^3, E6^4, A5^4D4 complete, A2^12 partial, other Niemeier lattices untouched", "hypercharge and wall tests for the 13 three-family models not done"]
-evidence = [
-  "tests/test_rigid_wilson_lines.py",
-  "notes/rigid-wilson-lines.md",
-  "src/strings4d/rigid_wilson_lines.py",
-]
-
-[[result]]
-id = "R070"
-title = "Toward a pure-shift no-go: two exact class VI mirror symmetries (SU(6)1<->SU(6)2, SU(2)b<->SU(2)c) pair the three-family subgroups; an exact gluing test excludes all 14 open diagonal-colour subgroups of class VI; S1 (and by mirror S2-S4) excluded; A5/A6 remains open, the glue-field lemma being false"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R055", "R066", "R068"]
-claim_issue = 187
-assumptions = ["pure-shift rigid models on the original A8^3 lattice, regular or diagonal colour embeddings", "mirrors are symmetries of D-terms, family number, FI and stabilisers, not necessarily of the superpotential", "S1 uses exact cores plus a float MILP with k_Y <= 100; A5/A6, B1-type and D1/D2 with non-abelian vevs, and #0, #2, #4, #9 for all Y remain open"]
-evidence = [
-  "tests/test_rigid_shift_nogo.py",
-  "notes/rigid-shift-nogo.md",
-]
-
-[[result]]
-id = "R071"
-title = "First rigid vacua with unbroken group exactly SU(3)xSU(2)xU(1)_Y (x hidden) and exactly three net families: Wilson-line model 12 (no anomalous U(1), k_Y = 5/3, sin^2 theta_W = 3/8, hidden SU(3)), model 13 (k_Y = 17/3, exactly the SM, integer-charge exotics) and model 14 (k_Y = 14/3, hidden SU(2)); all exactly D-flat with no cubic superpotential source, first sources at degree 7, 4 and 5"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R042", "R059", "R069"]
-claim_issue = 189
-assumptions = ["F-safety = charge test plus block rule (R033), which carries over to every Wilson-line background (checked one-to-one for model 12)", "hypercharge search limited to 3 (model 12) or 2 (others) free roots; model 14 only in a scratch script", "not F-flat to all orders (degree 7/4/5 sources survive); exotic masses, Higgs, Yukawas, proton decay and running not computed"]
-evidence = [
-  "tests/test_rigid_wl_three.py",
-  "notes/rigid-wl-three.md",
-]
-
-[[result]]
 id = "R017"
 title = "A8³ residual X current, cancelling mixed traces and integral pairing on the 23-field support"
 owner = "astra"
@@ -582,6 +295,21 @@ assumptions = ["FIRST, two explicit triples only, canonical Cartan balance, elem
 evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-double-swap.md"]
 
 [[result]]
+id = "R025"
+title = "Rigid A8³ class V: a D-flat vacuum cancelling the Fayet-Iliopoulos term leaves SU(5)×SU(6)²×U(1) with net chiral content 2×(10+5̄) of SU(5): two Georgi-Glashow families"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R016"]
+claim_issue = 106
+assumptions = ["D-flatness only: this support fails the charge test of F-flatness (two cubic candidates allowed by gauge, Z6 and H rules, found by astra in #106); astra R027/R028 give supports of the same plane without them, and R029 an F-safe vacuum of another plane", "the light chiral content is read from the index under the unbroken group"]
+evidence = [
+  "tests/test_rigid_non_chiral.py::test_a_fayet_iliopoulos_vacuum_leaves_two_su5_families",
+  "notes/d4-rigidity.md",
+]
+
+[[result]]
 id = "R026"
 title = "A8³ twenty-field examples lower the third-charge weak matching threshold to three and four; thirteen derivatives reduce to six and five monomials"
 owner = "astra"
@@ -616,6 +344,36 @@ depends_on = ["R027"]
 claim_issue = 112
 assumptions = ["seven independent weights in the R027 span, strictly positive FI balance, elementary charge test on the 420 twisted components only"]
 evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/class-v-bound.md"]
+
+[[result]]
+id = "R029"
+title = "Rigid A8³ class V: a four-vev D-flat vacuum with no superpotential source of degree ≥ 3 leaves SU(5)×SU(6)²×SU(2)²×U(1)², anomaly-free U(1)s, and net SU(5) content 2×(10+5̄) plus two (5+5̄) pairs chiral under SU(2)²"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R016", "R025"]
+claim_issue = 113
+assumptions = ["F-flatness by the charge test only: gauge invariance with the vevs, exact to all orders because the vev rows are independent; the two surviving bilinears psi*phi are assumed absent (no tree-level mass terms between massless string states, superpotential non-renormalization)", "the light chiral content is read from the index under the unbroken group", "vevs of order the FI scale"]
+evidence = [
+  "tests/test_rigid_non_chiral.py::test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more",
+  "notes/d4-rigidity.md",
+]
+
+[[result]]
+id = "R030"
+title = "The SU(5) of the R029 vacuum cannot reach SU(3)×SU(2)×U(1) by vevs of light fields with both families standard: the two chiral 10s carry different X and the only SM-singlet direction has Y ≠ 0; no flipped family"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R029"]
+claim_issue = 115
+assumptions = ["SU(5) broken only by vevs of light fields of the R029 vacuum", "standard embedding of SU(3)×SU(2) in SU(5)", "both net chiral 10s are Standard-Model families (quark doublets at Y = 1/6)"]
+evidence = [
+  "tests/test_rigid_non_chiral.py::test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more",
+  "notes/d4-rigidity.md",
+]
 
 [[result]]
 id = "R031"
@@ -678,6 +436,21 @@ assumptions = ["fixed R021 degree-27 insertions, factor-preserving root sets, ex
 evidence = ["tests/test_niemeier_a8_model.py::test_hidden_abelian_chirality_without_three_plus_six", "notes/a8-exchange-current.md"]
 
 [[result]]
+id = "R036"
+title = "Rigid A8³ class V: an F-safe seven-vev vacuum (SU(6)×SU(6)×SU(2)²×U(1)³) whose whole net chiral content, 2×15̄+(6,2,2), is exactly two Standard-Model families under the Pati-Salam hypercharge Y=(B−L)/2+T3_R"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R016", "R029"]
+claim_issue = 124
+assumptions = ["F-flatness by the charge test only (independent rows, all orders)", "the light chiral content is read from the index under the unbroken group", "hypercharge built from Cartans of the unbroken SU(6) and one SU(2) (Pati-Salam embedding); the second-stage breaking vevs are not checked for D/F-flatness"]
+evidence = [
+  "tests/test_rigid_non_chiral.py::test_an_f_safe_vacuum_carries_exactly_two_standard_model_families",
+  "notes/d4-rigidity.md",
+]
+
+[[result]]
 id = "R037"
 title = "On the seven-plane proposed in #124, sixteen bases minimize charge bilinears at four while excluding all higher elementary sources by the separated sphere filter"
 owner = "astra"
@@ -688,6 +461,21 @@ depends_on = ["R033"]
 claim_issue = 127
 assumptions = ["fixed seven-plane reconstructed independently in R027 order, positive independent bases without gauge-root differences", "420 twisted components only, R033 factor-preserving necessary sphere tests, bilinears counted by charges"]
 evidence = ["tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/ps-plane.md"]
+
+[[result]]
+id = "R038"
+title = "The R036 vacuum extended by two 15-type vevs is D-flat (one cubic F-term candidate) with SU(4)×SU(2)_L×SU(2)_R×SU(2)′×SU(6)×U(1)³ and two Pati-Salam families; no light vev can break further to the Standard Model (the (4̄,1,2) Higgs is missing)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R036"]
+claim_issue = 129
+assumptions = ["F-flatness by the charge test is NOT satisfied: besides five twist-3 bilinears one cubic source psi*phi5*phi9 survives (fractional step s = 1/2); the vacuum is F-flat only if its coefficient vanishes", "light content read from the index", "the obstruction assumes breaking by vevs of light fields only"]
+evidence = [
+  "tests/test_rigid_non_chiral.py::test_pati_salam_reaches_su4_x_su2_x_su2_but_not_the_standard_model",
+  "notes/d4-rigidity.md",
+]
 
 [[result]]
 id = "R039"
@@ -714,6 +502,81 @@ assumptions = ["R039 example, momenta of total weight one with individual weight
 evidence = ["tests/test_intrinsic_fusion.py::test_neutral_cubic_labels", "tests/test_astra_class_v.py::test_same_plane_without_higher_elementary_sources", "notes/intrinsic-fusion.md"]
 
 [[result]]
+id = "R041"
+title = "Mass structure of the rigid Pati-Salam vacuum (R038): one bidoublet (1,2,2,2); Yukawa matrices of rank ≤ 1 at all orders with one family allowed at degree 6 and the other with a holomorphic zero; no dimension-5 proton decay; some vector-like exotics stay massless"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-14"
+depends_on = ["R038"]
+claim_issue = 134
+assumptions = ["the R038 vacuum is F-flat (the coefficient of psi*phi5*phi9 vanishes or a nearby vacuum exists)", "couplings allowed by gauge, twist mod 6 and cubic H-momentum only (necessary rules); generic coefficients"]
+evidence = [
+  "tests/test_rigid_ps_yukawa.py",
+  "notes/d4-rigidity.md",
+]
+
+[[result]]
+id = "R042"
+title = "astra's block rule (R033) does not remove the R038 cubic but makes five class VI D-flat vacua F-safe; four (SU(6)×SU(2)^k, no U(1)s) carry exactly two SM families with Y in SU(5) ⊂ SU(6)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R016", "R038", "R041"]
+claim_issue = 135
+assumptions = ["astra R033 (#120, on model/astra) block-rule assumptions (plane order D4, A2, D4; factor-preserving supercurrent); passing a rule only means 'may be nonzero'", "F-safety = no source of degree >= 3 under those rules, independent vev rows", "light content from the index"]
+evidence = [
+  "tests/test_rigid_block_rules.py",
+  "notes/d4-rigidity.md",
+]
+
+[[result]]
+id = "R043"
+title = "Survey of F-safe rigid vacua (classes IV-VII, 4 seeds x 300 trials): class V gives exactly 2 SM families in every pattern admitting a hypercharge, class VII's only F-safe vacuum gives 1, classes IV and VI none; no 3-family vacuum found"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R016", "R029", "R036"]
+claim_issue = 137
+assumptions = ["root-difference-free supports, 4 seeds x 300 trials per class (not exhaustive); 'never three' is a conjecture for the classes", "F-safety by the charge test", "hypercharge in the Cartan commutant of SU(3)xSU(2) (no diagonal or principal embeddings)"]
+evidence = [
+  "tests/test_rigid_vacuum_survey.py",
+  "notes/rigid-vacuum-survey.md",
+]
+
+[[result]]
+id = "R044"
+title = "Class VI F-safe SU(6)×SU(2)^k vacua: the only two-family hypercharge is Georgi-Glashow and every light SM-singlet Y=0 direction is an SU(5) singlet, so breaking stops at SU(5) (R030 repeats); vacuum 60's Pati-Salam reading stops at SU(4)×SU(2)×U(1) (R038 repeats); 30 F-safe class VI vacua, all with SU(6)/SU(5) give 2 families"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R030", "R038", "R042"]
+claim_issue = 138
+assumptions = ["F-safety under astra's block rule (R033 on model/astra)", "breaking only by vevs of light fields; regular embeddings of SU(3)xSU(2)", "hypercharge grid scan with coefficients in sixths up to 2 (not a proof)"]
+evidence = [
+  "tests/test_rigid_class_vi_sm.py",
+  "notes/d4-rigidity.md",
+]
+
+[[result]]
+id = "R045"
+title = "The family number is an index of the string-scale chiral content: class V gives exactly 2 for every embedding (256), the 195 level-matched order-6 shifts are 20 models (12 chiral), simple embeddings never give 3, and 3 needs a diagonal weak SU(2) in classes VI/VII"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R016", "R043"]
+claim_issue = 140
+assumptions = ["family number = clean (3,2) families of the string-scale net chiral content restricted to an embedding of SU(3)xSU(2) in G; invariance under vevs and masses is the standard field-theory argument", "no explicit 3-family vacuum has been built"]
+evidence = [
+  "tests/test_rigid_family_number.py",
+  "notes/rigid-family-number.md",
+]
+
+[[result]]
 id = "R046"
 title = "Simultaneous 1/6, 1/3 and 1/2 sector minima in the rank-six parity lattice with A2"
 owner = "astra"
@@ -736,6 +599,21 @@ depends_on = ["R046"]
 claim_issue = 142
 assumptions = ["specified rank-15 positive even lattice, nonzero grades, total weight one and exact momentum conservation", "sector minima are a restriction of the count, not a physical projection"]
 evidence = ["tests/test_intrinsic_fusion.py::test_spinor_extension", "notes/sector-minima.md"]
+
+[[result]]
+id = "R048"
+title = "Class VII: no D-flat FI vacuum keeps a colour SU(3) in SU(7) (exact Farkas certificate), so 3 = 1 + 2 is impossible; an exact D-flat vacuum with exactly 3 SM families exists (colour in SU(6), weak SU(2) in SU(7), sin^2 theta_W = 9/20) but its unbroken group is SU(6)^2 x Sp(6) x SU(2)^2 and two cubic sources make it not F-flat"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R042", "R045"]
+claim_issue = 144
+assumptions = ["FI convention sum w q = -L, perturbative D-flatness", "F-safety = charge test plus astra's block rule (R033)", "FI cone scan of all embeddings is a float LP; the SU(7) colour obstruction is exact", "the hypercharge/F-safety incompatibility is sampled (807 vertex vacua), not proven"]
+evidence = [
+  "tests/test_rigid_three_families.py",
+  "notes/rigid-three-families.md",
+]
 
 [[result]]
 id = "R049"
@@ -786,6 +664,21 @@ assumptions = ["Saturated R051 planes and even lattice characters, index-three e
 evidence = ["tests/test_spin_glue.py::test_spin_glue", "tests/test_spin_glue.py::test_spin_modular_action", "tests/test_spin_glue.py::test_thirteen_characteristic_bound", "notes/spin-glue.md"]
 
 [[result]]
+id = "R053"
+title = "Class VI vacua with U(1)s and class VII under the block rule never reach exactly SU(3)xSU(2)xU(1)_Y: every hypercharge stops at SU(5) unbroken (Georgi-Glashow type) or at D-terms forcing the nu^c directions to zero (Pati-Salam-like, k_Y = 8/3, sin^2 theta_W = 3/11); a new one-family hypercharge in SU(6)xSU(5)xSU(2) stops at SU(4)xSU(2)^3"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R030", "R038", "R044", "R048"]
+claim_issue = 153
+assumptions = ["regular embeddings of SU(3)xSU(2)_L; exact rational hypercharge search, complete per embedding searched", "breaking bounds from SM-singlet Y = 0 weights and Cartan D-terms with FI cancelled at the first stage; massive or composite vev directions not considered", "not all embeddings/vacua covered: SU(6)^2xSU(2) partly, diagonal SU(3) in SU(3)xSU(3) not scanned"]
+evidence = [
+  "tests/test_rigid_vi_u1.py",
+  "notes/d4-rigidity.md",
+]
+
+[[result]]
 id = "R054"
 title = "Three signed spin orbits close formally and cancel by reflection, with eight plus eight weight-half momenta and only the marked sum surviving external dressing"
 owner = "astra"
@@ -796,6 +689,21 @@ depends_on = ["R052"]
 claim_issue = 155
 assumptions = ["Even R052 lattice plus an external unit axis with even sublattice 2Z", "Alternating sign along combined half-flow, unrefined characters for cancellation, no physical state or left-right projection"]
 evidence = ["tests/test_spin_orbit.py::test_signed_fourier_orbits", "tests/test_spin_orbit.py::test_external_dressing", "tests/test_spin_orbit.py::test_unit_shell", "notes/spin-orbit.md"]
+
+[[result]]
+id = "R055"
+title = "Class VI three families with colour in SU(7): the 48 FI-passing embeddings are 24 subgroups; 10 can reach exactly SU(3)xSU(2) by the stabiliser bound; the simple D-flat vacua (B1-type, D1/D2) never admit a hypercharge; an exact B1 vacuum keeps SU(4)xSU(2)^2 with exactly 3 x (Q+u^c+d^c+L+e^c+nu^c) graded only by B-L, and is not F-flat"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R042", "R045", "R048", "R053"]
+claim_issue = 157
+assumptions = ["regular embeddings; FI convention sum w q = -L; F-safety = charge test plus block rule (R033)", "FI supports by float MILP; stabiliser bounds and the B1 vacuum exact", "no-hypercharge: exhaustive over the simple D-flat vacua of D1/D2, sampled (526) for B1-type", "non-abelian multi-component vacua for A5, A6, B6, B7, S1-S4 not built"]
+evidence = [
+  "tests/test_rigid_vi_three.py",
+  "notes/rigid-vi-three-families.md",
+]
 
 [[result]]
 id = "R056"
@@ -832,6 +740,21 @@ depends_on = ["R011", "R056", "R057"]
 claim_issue = 163
 assumptions = ["Exact integer Weyl census on R056 E6, the eight oriented A2 triples and the specified mixed complex structure", "Right-only rotation, diagonal or conjugate E6 glue and bosonic cocycle lift, no twisted-sector consistency assumed"]
 evidence = ["tests/test_orbit_twist.py::test_complex_orientation", "tests/test_orbit_twist.py::test_paired_lift", "notes/orbit-twist.md"]
+
+[[result]]
+id = "R059"
+title = "Wall B is exact: for every Pati-Salam-like hypercharge found (u1a, R036, 60, s5a) a B-L / T3' D-term certificate, one-signed on all SM-singlet Y = 0 weights of the full massless spectrum, forbids nu^c vevs for any stage structure or vev shape; with two families no (4bar,1,2) partner exists, with one family the partner exists but an extra SU(2)' blocks the nu^c"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R036", "R038", "R053"]
+claim_issue = 166
+assumptions = ["regular embeddings; perturbative D-terms; non-perturbative condensates and Wilson lines not considered", "leaving the stage-one hypercharge torus checked only one direction at a time and partly timed out; full 19-dim commutant search not completed"]
+evidence = [
+  "tests/test_rigid_nuc_escape.py",
+  "notes/rigid-nuc-escape.md",
+]
 
 [[result]]
 id = "R060"
@@ -906,6 +829,21 @@ assumptions = ["Exact integer and rational census of left E6 root translations d
 evidence = ["tests/test_orbit_twist.py::test_supercurrent_descent", "tests/test_orbit_twist.py::test_left_shift_screen", "notes/shift-screen.md"]
 
 [[result]]
+id = "R066"
+title = "Diagonal colour embeddings (SU(3) across several triplet blocks, k3 = 2 or 3) give every family number 1-12 but do not escape walls A/B: class V is closed exactly (no SU(7)-SU(6) link fields); in classes VI/VII the 38 three-family survivors either admit no family hypercharge in any vacuum or keep extra coloured bosons (SU(5) X,Y or leptoquark triplets) in every vacuum keeping Y"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R045", "R053", "R059"]
+claim_issue = 180
+assumptions = ["weak SU(2) blocks of spin <= 1; colour sextets and spin >= 3/2 blocks in VI/VII excluded (186 subgroups)", "class VII three-family exclusion by float MILP with hypercharge coefficients <= 60; leptoquark bound at one generic point", "318 survivors with n != 3 and 14 class-VI three-family subgroups not settled"]
+evidence = [
+  "tests/test_rigid_diag_colour.py",
+  "notes/rigid-diag-colour.md",
+]
+
+[[result]]
 id = "R067"
 title = "Ten Weyl orbits of R065 residues give four central classes and the order-three representative has a norm-two signed index of three times a product of triplet differences up to sign"
 owner = "astra"
@@ -916,6 +854,190 @@ depends_on = ["R065"]
 claim_issue = 179
 assumptions = ["E6 root translations modulo six, central quotient only for classifying root phases", "Left squared norm two paired with right spinor squared norm one at 000240, both gluings and lifts, no oscillators or extra phases. Diagnostic outside the symmetric massless shell"]
 evidence = ["tests/test_orbit_twist.py::test_shift_orbits", "tests/test_orbit_twist.py::test_order_three_weight_index", "notes/shift-orbits.md"]
+
+[[result]]
+id = "R068"
+title = "Class VI, colour in SU(7), candidates needing non-abelian vevs: B6 admits no three-family hypercharge compatible with FI cancellation (any vevs); A5 has three-family hypercharges (k_Y = 11/3, sin^2 theta_W = 9/20) whose FI-compatible vacua all keep extra weak bosons, because the glue fields of the diagonal SU(2)_L are not Y-neutral"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R055", "R066"]
+claim_issue = 183
+assumptions = ["hypercharge level k_Y <= 100", "any SM-preserving vacuum has only SU(3)xSU(2)-invariant, Y-neutral vevs, so -L must be in their charge cone", "B6 by float MILP with exact cuts; A5 search not complete (40 hypercharges excluded); S1 only in scratch; mirror pairs A6, B7, S2-S4 heuristic"]
+evidence = [
+  "tests/test_rigid_vi_nonabelian.py",
+  "notes/rigid-vi-nonabelian.md",
+]
+
+[[result]]
+id = "R069"
+title = "Discrete Wilson lines of the rigid Z6-II model (Z3 x Z2^2) are the glue of the Narain lattice: new Wilson lines = new gauge lattice (complement of A2(2) in a Niemeier lattice); 107 new models (96 chiral, all GS-anomaly-consistent) on 12 A8^3 and 4 E6^4 backgrounds, 13 with three families from a regular embedding, and a rigid E6 x SO(10) x SU(5)^2 x U(1)^3 model with exactly 4 x 27"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R016", "R045", "R066"]
+claim_issue = 185
+assumptions = ["rigidity = central left shifts only (rotations, permutations, non-central shifts create moduli)", "plane survey up to an invariant: E8^3, A8^3, E6^4, A5^4D4 complete, A2^12 partial, other Niemeier lattices untouched", "hypercharge and wall tests for the 13 three-family models not done"]
+evidence = [
+  "tests/test_rigid_wilson_lines.py",
+  "notes/rigid-wilson-lines.md",
+  "src/strings4d/rigid_wilson_lines.py",
+]
+
+[[result]]
+id = "R070"
+title = "Toward a pure-shift no-go: two exact class VI mirror symmetries (SU(6)1<->SU(6)2, SU(2)b<->SU(2)c) pair the three-family subgroups; an exact gluing test excludes all 14 open diagonal-colour subgroups of class VI; S1 (and by mirror S2-S4) excluded; A5/A6 remains open, the glue-field lemma being false"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R055", "R066", "R068"]
+claim_issue = 187
+assumptions = ["pure-shift rigid models on the original A8^3 lattice, regular or diagonal colour embeddings", "mirrors are symmetries of D-terms, family number, FI and stabilisers, not necessarily of the superpotential", "S1 uses exact cores plus a float MILP with k_Y <= 100; A5/A6, B1-type and D1/D2 with non-abelian vevs, and #0, #2, #4, #9 for all Y remain open"]
+evidence = [
+  "tests/test_rigid_shift_nogo.py",
+  "notes/rigid-shift-nogo.md",
+]
+
+[[result]]
+id = "R071"
+title = "First rigid vacua with unbroken group exactly SU(3)xSU(2)xU(1)_Y (x hidden) and exactly three net families: Wilson-line model 12 (no anomalous U(1), k_Y = 5/3, sin^2 theta_W = 3/8, hidden SU(3)), model 13 (k_Y = 17/3, exactly the SM, integer-charge exotics) and model 14 (k_Y = 14/3, hidden SU(2)); all exactly D-flat with no cubic superpotential source, first sources at degree 7, 4 and 5"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R042", "R059", "R069"]
+claim_issue = 189
+assumptions = ["F-safety = charge test plus block rule (R033), which carries over to every Wilson-line background (checked one-to-one for model 12)", "hypercharge search limited to 3 (model 12) or 2 (others) free roots; model 14 only in a scratch script", "not F-flat to all orders (degree 7/4/5 sources survive); exotic masses, Higgs, Yukawas, proton decay and running not computed"]
+evidence = [
+  "tests/test_rigid_wl_three.py",
+  "notes/rigid-wl-three.md",
+]
+
+[[result]]
+id = "R072"
+title = "For the R071 Standard-Model vacua: with exactly as many independent vevs as broken Cartans the F-term source list is exact to all orders; model 13's best 18-vev vacuum (exact SM) has only 2 sources (quartic) at any order, a light H_u with mu = 0 to all orders, top Yukawa at degree 4 and proton-decay operators only from degree 10; but 20+7+5 vector-like pairs stay massless and the one-loop running needs most exotics heavy"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R042", "R071"]
+claim_issue = 192
+assumptions = ["F-safety = charge test plus block rule; generic coefficients for mass ranks", "no 18-vev support avoids all quartic sources (float MILP and annealing; conjecture beyond the search); 19+ vev supports not tried", "model 12 checked to 6 vevs (degree <= 8); one-loop running with M_s = 5e17 GeV is heuristic"]
+evidence = [
+  "tests/test_rigid_wl_sm_vacua.py",
+  "notes/rigid-wl-sm-vacua.md",
+]
+
+[[result]]
+id = "R073"
+title = "Complete census of rigid Z6-II Wilson-line backgrounds: 382 A2(2)-plane orbits (381 in the 23 rooted Niemeier lattices + 1 in Leech, certified by orbit-size sums), 4411 level-matched order-6 models on 229 backgrounds (4348 chiral, all Green-Schwarz), 1592 with three families in a regular embedding (1581 new, 93 backgrounds), 107 without anomalous U(1); A7^2D5^2 #25 has exactly 3 quark families and both wall flags off"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R069", "R071"]
+claim_issue = 208
+assumptions = ["rigidity = central left shifts; backgrounds = A2(2) planes in Niemeier lattices", "A2^12 #6 and A1^24 #3 not enumerated (too large); Leech models not enumerated; GS checked on 6 random directions per model", "wall flags are group theory only; diagonal colour not scanned; equal-spectrum orbits not identified"]
+evidence = [
+  "tests/test_rigid_lattice_census.py",
+  "notes/rigid-lattice-census.md",
+]
+
+[[result]]
+id = "R074"
+title = "Census vacua: A5^4D4 #23 (no anomalous U(1), three net families, k_Y = 7/3) has no fractional electric charge among its 91 SM-charged states and a 7-vev kernel-1 D-flat vacuum leaving exactly SU(3)xSU(2)xU(1)_Y x SU(3)_h x SU(6)^2, with no rule-passing F-source up to degree 4 (sources from degree 5); the four census picks (A7^2D5^2 #25, A5^4D4 #24, A6^4 #2, A11D7E6 #28) do not improve on R071/R072; shift_counts fixed (exact enumeration)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R073", "R071", "R072"]
+claim_issue = 234
+assumptions = ["selection rules (twist, H-momentum, block) are necessary conditions only; coefficients not computed", "hypercharge searches cover only the faces searched (K = 0 face for the ranking of 107 models)", "all coloured states are hidden SU(3) triplets: the colour-diagonal reading is open"]
+evidence = [
+  "tests/test_rigid_census_vacua.py",
+  "notes/rigid-census-vacua.md",
+]
+
+[[result]]
+id = "R075"
+title = "A5^4D4 #23 7-vev vacuum: every state is one lattice vertex (the fixed-point label is fixed by the charge), and the four degree-5 F-sources pass every known rule (gauge, twist, R-charge, right-momentum/space-group with fixed-point labels, full non-abelian gauge invariance with Bose symmetry); all-order tower classification: 13 of 22 towers dead at every order, 9 pass, I^t dead"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R074"]
+claim_issue = 239
+assumptions = ["selection rules are necessary conditions; the coefficient (a 5-point Koba-Nielsen integral) was not evaluated, its non-vanishing is heuristic", "invariant projections in float64 (tolerance 1e-8)"]
+evidence = [
+  "tests/test_rigid_a5d4_23.py::test_degree_five_sources_pass_every_rule_and_full_gauge_invariance",
+  "tests/test_rigid_a5d4_23.py::test_all_order_towers_of_the_seven_vev_vacuum",
+  "notes/rigid-a5d4-23.md",
+]
+
+[[result]]
+id = "R076"
+title = "A5^4D4 #23 (class (2,5), k_Y = 7/3): colour and the hidden SU(3) are distinct level-1 SU(3) factors, every coloured state is (3,3) or (3b,3b), no colour singlet is hidden-charged, no coloured state has Y = 0, SU(6)^2 has no matter: no colour-diagonal exists and SU(3)_h cannot be broken without breaking colour"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R074"]
+claim_issue = 240
+assumptions = ["the physics reading (equal running, degenerate families while SU(3)_h is exact, confinement with QCD) is heuristic"]
+evidence = [
+  "tests/test_rigid_a5d4_23.py::test_colour_and_hidden_su3_see_the_same_matter",
+  "notes/rigid-a5d4-23.md",
+]
+
+[[result]]
+id = "R077"
+title = "A5^4D4 #23 7-vev vacuum couplings (all orders): two H_u and one H_d-like doublet never massive (mu = 0), top Yukawa first at degree 9, no bottom-type coupling of the never-massive doublet to the light d^c, QQQL forbidden at every order (no invariant), u^c d^c d^c at degree 5, one light vector-like d-type pair, 2 doublet pairs, 2 charged-singlet pairs"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R074", "R075", "R072"]
+claim_issue = 241
+assumptions = ["selection rules are necessary conditions; generic coefficients for the mass-matrix ranks", "couplings at the level of multiplets of the unbroken group (R072 method)"]
+evidence = [
+  "tests/test_rigid_a5d4_23.py::test_couplings_of_the_seven_vev_vacuum",
+  "notes/rigid-a5d4-23.md",
+]
+
+[[result]]
+id = "R078"
+title = "A5^4D4 #23: the kernel-1 D-flat SM x SU(3)_h x SU(6)^2 vacua are exactly the 138812 positive 7-circuits of the 45 Y = 0 singlets (88988 conflict-free); 68 of them have no rule-passing F-term source at any order (congruences mod 6 + exact D4 cone certificates), e.g. CLEAN23 with equal |vev|^2 (top Yukawa at degree 5)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R074", "R075"]
+claim_issue = 248
+assumptions = ["selection rules are necessary conditions: twist, H-momentum at degree 3, astra's block rule (R033) with the picture-changing momenta of a8_balance.right_sums; a larger PCO momentum set would require redoing the certificates", "circuit enumeration in float64 (tolerances 1e-6, 1e-9) with exact recheck of every kernel vector"]
+evidence = [
+  "tests/test_rigid_a5d4_23.py::test_a_kernel_one_vacuum_with_no_source_at_any_order",
+  "tests/test_rigid_a5d4_23.py::test_exactly_68_kernel_one_vacua_have_no_source_at_any_order",
+  "notes/rigid-a5d4-23.md",
+]
+slow_evidence = ["tests/test_rigid_a5d4_23.py::test_exactly_68_kernel_one_vacua_have_no_source_at_any_order"]
+
+[[result]]
+id = "R079"
+title = "A3^8 #9 (k_Y = 11/3): integer charges, no massless state charged under the hidden SU(2)^2, 18 conflict-free kernel-1 D-flat supports of 17 vevs leaving exactly SM x SU(2)^2, all with rule-passing cubic F-sources"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R074", "R075"]
+claim_issue = 242
+assumptions = ["supports from the randomized exact reduction (vac2, seeds 2 and 3); that no kernel-1 support avoids cubic sources is a conjecture"]
+evidence = [
+  "tests/test_rigid_a5d4_23.py::test_a3_8_9_kernel_one_vacuum_has_cubic_sources",
+  "notes/rigid-a5d4-23.md",
+]
 
 [[result]]
 id = "R080"
@@ -940,21 +1062,6 @@ depends_on = ["R067", "R062", "R001"]
 claim_issue = 195
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Free-field internal theory (8 bosons + 8 Majorana fermions transverse) with a crystallographic rotation and symmetric left; interacting internal CFTs, asymmetric twists and pure shifts not covered", "The one-plane-per-order hypothesis is an input, not derived"]
 evidence = ["tests/test_orbit_index.py::test_transverse_selection", "notes/transverse-selection.md"]
-
-[[result]]
-id = "R072"
-title = "For the R071 Standard-Model vacua: with exactly as many independent vevs as broken Cartans the F-term source list is exact to all orders; model 13's best 18-vev vacuum (exact SM) has only 2 sources (quartic) at any order, a light H_u with mu = 0 to all orders, top Yukawa at degree 4 and proton-decay operators only from degree 10; but 20+7+5 vector-like pairs stay massless and the one-loop running needs most exotics heavy"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R042", "R071"]
-claim_issue = 192
-assumptions = ["F-safety = charge test plus block rule; generic coefficients for mass ranks", "no 18-vev support avoids all quartic sources (float MILP and annealing; conjecture beyond the search); 19+ vev supports not tried", "model 12 checked to 6 vevs (degree <= 8); one-loop running with M_s = 5e17 GeV is heuristic"]
-evidence = [
-  "tests/test_rigid_wl_sm_vacua.py",
-  "notes/rigid-wl-sm-vacua.md",
-]
 
 [[result]]
 id = "R082"
@@ -1039,21 +1146,6 @@ depends_on = ["R083", "R085", "R080"]
 claim_issue = 205
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Visible charges only; global sign is the helicity convention; no hypercharge search"]
 evidence = ["tests/test_other_completions.py::test_completed_family_content", "notes/other-completions.md"]
-
-[[result]]
-id = "R073"
-title = "Complete census of rigid Z6-II Wilson-line backgrounds: 382 A2(2)-plane orbits (381 in the 23 rooted Niemeier lattices + 1 in Leech, certified by orbit-size sums), 4411 level-matched order-6 models on 229 backgrounds (4348 chiral, all Green-Schwarz), 1592 with three families in a regular embedding (1581 new, 93 backgrounds), 107 without anomalous U(1); A7^2D5^2 #25 has exactly 3 quark families and both wall flags off"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R069", "R071"]
-claim_issue = 208
-assumptions = ["rigidity = central left shifts; backgrounds = A2(2) planes in Niemeier lattices", "A2^12 #6 and A1^24 #3 not enumerated (too large); Leech models not enumerated; GS checked on 6 random directions per model", "wall flags are group theory only; diagonal colour not scanned; equal-spectrum orbits not identified"]
-evidence = [
-  "tests/test_rigid_lattice_census.py",
-  "notes/rigid-lattice-census.md",
-]
 
 [[result]]
 id = "R089"
@@ -1190,18 +1282,18 @@ evidence = ["tests/test_three_family_shift.py::test_kac_census", "tests/test_thr
 slow_evidence = ["tests/test_three_family_shift.py::test_whole_two_copy_scan"]
 
 [[result]]
-id = "R074"
-title = "Census vacua: A5^4D4 #23 (no anomalous U(1), three net families, k_Y = 7/3) has no fractional electric charge among its 91 SM-charged states and a 7-vev kernel-1 D-flat vacuum leaving exactly SU(3)xSU(2)xU(1)_Y x SU(3)_h x SU(6)^2, with no rule-passing F-source up to degree 4 (sources from degree 5); the four census picks (A7^2D5^2 #25, A5^4D4 #24, A6^4 #2, A11D7E6 #28) do not improve on R071/R072; shift_counts fixed (exact enumeration)"
+id = "R100"
+title = "Original-lattice pure-shift no-go, partial: 20 of 24 three-family subgroups with colour in SU(7) closed exactly (B1-B8, D1, D2, S1-S4: no glued three-family hypercharge; A1-A4, C1-C4: a weak-doublet block SU(2) survives at every point); #0/#2 have glued three-family Y with sin^2 theta_W = 3/8 that fail the FI condition; A5/A6 open"
 owner = "opus-5.5-high"
 status = "numerical"
 state = "active"
-date = "2026-12-15"
-depends_on = ["R073", "R071", "R072"]
-claim_issue = 234
-assumptions = ["selection rules (twist, H-momentum, block) are necessary conditions only; coefficients not computed", "hypercharge searches cover only the faces searched (K = 0 face for the ranking of 107 models)", "all coloured states are hidden SU(3) triplets: the colour-diagonal reading is open"]
+date = "2026-12-16"
+depends_on = ["R071"]
+claim_issue = 251
+assumptions = ["exact searches, Weyl-chamber restriction checked per model", "searches for #0/#2 and #4/#9 unfinished (queued subtrees left)", "A5/A6 not closed (conjecture)", "the old helper _H had wrong sl(2) coefficients for mixed weak blocks; older diagonal-colour results using such blocks need a recheck"]
 evidence = [
-  "tests/test_rigid_census_vacua.py",
-  "notes/rigid-census-vacua.md",
+  "tests/test_rigid_a5_close.py",
+  "notes/rigid-a5-close.md",
 ]
 
 [[result]]
@@ -1316,99 +1408,6 @@ assumptions = ["continues astra's line while astra is offline (owner direction 2
 evidence = ["notes/intrinsic-core.md", "tests/test_intrinsic_core.py"]
 
 [[result]]
-id = "R075"
-title = "A5^4D4 #23 7-vev vacuum: every state is one lattice vertex (the fixed-point label is fixed by the charge), and the four degree-5 F-sources pass every known rule (gauge, twist, R-charge, right-momentum/space-group with fixed-point labels, full non-abelian gauge invariance with Bose symmetry); all-order tower classification: 13 of 22 towers dead at every order, 9 pass, I^t dead"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R074"]
-claim_issue = 239
-assumptions = ["selection rules are necessary conditions; the coefficient (a 5-point Koba-Nielsen integral) was not evaluated, its non-vanishing is heuristic", "invariant projections in float64 (tolerance 1e-8)"]
-evidence = [
-  "tests/test_rigid_a5d4_23.py::test_degree_five_sources_pass_every_rule_and_full_gauge_invariance",
-  "tests/test_rigid_a5d4_23.py::test_all_order_towers_of_the_seven_vev_vacuum",
-  "notes/rigid-a5d4-23.md",
-]
-
-[[result]]
-id = "R076"
-title = "A5^4D4 #23 (class (2,5), k_Y = 7/3): colour and the hidden SU(3) are distinct level-1 SU(3) factors, every coloured state is (3,3) or (3b,3b), no colour singlet is hidden-charged, no coloured state has Y = 0, SU(6)^2 has no matter: no colour-diagonal exists and SU(3)_h cannot be broken without breaking colour"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R074"]
-claim_issue = 240
-assumptions = ["the physics reading (equal running, degenerate families while SU(3)_h is exact, confinement with QCD) is heuristic"]
-evidence = [
-  "tests/test_rigid_a5d4_23.py::test_colour_and_hidden_su3_see_the_same_matter",
-  "notes/rigid-a5d4-23.md",
-]
-
-[[result]]
-id = "R077"
-title = "A5^4D4 #23 7-vev vacuum couplings (all orders): two H_u and one H_d-like doublet never massive (mu = 0), top Yukawa first at degree 9, no bottom-type coupling of the never-massive doublet to the light d^c, QQQL forbidden at every order (no invariant), u^c d^c d^c at degree 5, one light vector-like d-type pair, 2 doublet pairs, 2 charged-singlet pairs"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R074", "R075", "R072"]
-claim_issue = 241
-assumptions = ["selection rules are necessary conditions; generic coefficients for the mass-matrix ranks", "couplings at the level of multiplets of the unbroken group (R072 method)"]
-evidence = [
-  "tests/test_rigid_a5d4_23.py::test_couplings_of_the_seven_vev_vacuum",
-  "notes/rigid-a5d4-23.md",
-]
-
-[[result]]
-id = "R078"
-title = "A5^4D4 #23: the kernel-1 D-flat SM x SU(3)_h x SU(6)^2 vacua are exactly the 138812 positive 7-circuits of the 45 Y = 0 singlets (88988 conflict-free); 68 of them have no rule-passing F-term source at any order (congruences mod 6 + exact D4 cone certificates), e.g. CLEAN23 with equal |vev|^2 (top Yukawa at degree 5)"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R074", "R075"]
-claim_issue = 248
-assumptions = ["selection rules are necessary conditions: twist, H-momentum at degree 3, astra's block rule (R033) with the picture-changing momenta of a8_balance.right_sums; a larger PCO momentum set would require redoing the certificates", "circuit enumeration in float64 (tolerances 1e-6, 1e-9) with exact recheck of every kernel vector"]
-evidence = [
-  "tests/test_rigid_a5d4_23.py::test_a_kernel_one_vacuum_with_no_source_at_any_order",
-  "tests/test_rigid_a5d4_23.py::test_exactly_68_kernel_one_vacua_have_no_source_at_any_order",
-  "notes/rigid-a5d4-23.md",
-]
-slow_evidence = ["tests/test_rigid_a5d4_23.py::test_exactly_68_kernel_one_vacua_have_no_source_at_any_order"]
-
-[[result]]
-id = "R079"
-title = "A3^8 #9 (k_Y = 11/3): integer charges, no massless state charged under the hidden SU(2)^2, 18 conflict-free kernel-1 D-flat supports of 17 vevs leaving exactly SM x SU(2)^2, all with rule-passing cubic F-sources"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-15"
-depends_on = ["R074", "R075"]
-claim_issue = 242
-assumptions = ["supports from the randomized exact reduction (vac2, seeds 2 and 3); that no kernel-1 support avoids cubic sources is a conjecture"]
-evidence = [
-  "tests/test_rigid_a5d4_23.py::test_a3_8_9_kernel_one_vacuum_has_cubic_sources",
-  "notes/rigid-a5d4-23.md",
-]
-
-[[result]]
-id = "R100"
-title = "Original-lattice pure-shift no-go, partial: 20 of 24 three-family subgroups with colour in SU(7) closed exactly (B1-B8, D1, D2, S1-S4: no glued three-family hypercharge; A1-A4, C1-C4: a weak-doublet block SU(2) survives at every point); #0/#2 have glued three-family Y with sin^2 theta_W = 3/8 that fail the FI condition; A5/A6 open"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-16"
-depends_on = ["R071"]
-claim_issue = 251
-assumptions = ["exact searches, Weyl-chamber restriction checked per model", "searches for #0/#2 and #4/#9 unfinished (queued subtrees left)", "A5/A6 not closed (conjecture)", "the old helper _H had wrong sl(2) coefficients for mixed weak blocks; older diagonal-colour results using such blocks need a recheck"]
-evidence = [
-  "tests/test_rigid_a5_close.py",
-  "notes/rigid-a5-close.md",
-]
-
-[[result]]
 id = "R125"
 title = "P1 (twisted vacuum -1/N) follows from level matching N E_g in Z plus D_left = D_right: with 6 | N only four 2,3-smooth permutations of the 24 left bosons are level matched (6A, 1^5 2^5 3 6, 1 2^3 3^3 4^2, 1^7 3 4^2 6, with k = -N E_g = 1, 2, 2, 4); with A2 they give D = 4, 7, 3, 9 and only D = 4 is in the right-allowed {2, 4, 6, 8}; P1 is the balanced (Fricke) condition on the whole census; without F also D = 8 (1^6 3^6)"
 owner = "opus-5.5-high"
@@ -1468,6 +1467,67 @@ depends_on = ["R124", "R125", "R126", "R127", "R128"]
 claim_issue = 258
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Answers referee B objections 1, 3, 4, 5 (notes/verify-core-b.md)", "Interacting left side: only the vacuum-energy condition E_W(g) = -1/N + (D - 2)/24 is formulated, no model built"]
 evidence = ["notes/intrinsic-core-assumptions.md", "tests/test_intrinsic_core2.py"]
+
+[[result]]
+id = "R130"
+title = "A principle for A2: with the light-cone factorisation (D - 2 non-compact bosons) x W and A3 imposed on the internal theory (g|_W a genuine permutation of W's free bosons), the internal twist has generalised shape m_1 -> m_1 - (D - 2) for any choice of invariant spacetime directions, so D - 2 <= m_1 (the referee's 8-direction reading of 6A needs the non-permutation 1^-6 2^2 3^2 6^2); Lorentz moding (cycle diagonals are integer moded in every sector), Fricke (adds nothing beyond P1) and light-cone covariance alone do not select; in Z^d a cycle diagonal is glued to A_{d-1} with index d"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R122", "R125", "R126", "R129"]
+claim_issue = 261
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "A3 on W is a scope hypothesis (permutation orbifolds), not a consistency condition; general lattice automorphisms are excluded (R126: then order 6 with P1 never gives D = 4)", "Orthogonal conjugacy of finite-order maps fixed by eigenvalue multiplicities; lattice realisability of the internal twist not checked"]
+evidence = ["tests/test_intrinsic_core3.py::test_moding_does_not_select_a2", "tests/test_intrinsic_core3.py::test_internal_permutation_gives_the_inequality", "tests/test_intrinsic_core3.py::test_a3_int_census", "tests/test_intrinsic_core3.py::test_glue_of_cycle_diagonals", "notes/intrinsic-core-principle.md"]
+
+[[result]]
+id = "R131"
+title = "Intrinsic chain with A2 as an output: anomaly + light-cone factorisation (D >= 3) + spectral-flow GSO + A3 on W + P1 + C (6 | N_label) + F + primes 2, 3 give g = 6A, D = 4 and no internal fixed strand; with level matching instead of P1, or without F, D in {4, 6, 8}"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R120", "R122", "R125", "R130"]
+claim_issue = 262
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "P1, C, F are selections (physical arguments), A3 on W is a scope hypothesis; R125 derived P1 from A2, here A2 follows from P1", "D = 4 enters through the 6 of C; the converse (D = 4 => C) fails"]
+evidence = ["tests/test_intrinsic_core3.py::test_a3_int_census", "notes/intrinsic-core-status.md", "notes/intrinsic-core-principle.md"]
+
+[[result]]
+id = "R132"
+title = "D = 8 branch closed for every c = 3 N = 2 theory whose label symmetry preserves the spectral-flow operator: the channel product a.b has h = 1/2 = c/6, the unique top chiral primary (the spectral-flow operator), whose label would be 3; in A-type Gepner the only weight-1/2 chiral monomial at c = 3 is the top, and demanding chi(top) = 0 keeps all six c = 6 carriers and 94 of 95 c = 9 carriers"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R120", "R123", "R125"]
+claim_issue = 263
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Unitary N = 2 with unique vacuum: unique top chiral primary of charge c/3 (Lerche-Vafa-Warner 1989, not re-read)", "Trio purely right-moving (left part neutral), as in R039/R089/R123", "Condition S: the label symmetry preserves the spectral-flow operator (GSO of R120 (b) and spacetime SUSY survive); without S the D = 8 branch is open"]
+evidence = ["tests/test_intrinsic_core3.py::test_c3_channel_product_is_the_spectral_flow_operator", "notes/intrinsic-core-principle.md"]
+
+[[result]]
+id = "R133"
+title = "Strong R046 channel as a gluing problem: M = P glued to N* with N = L cap P^perp even, glue classes zeta_1 (odd norm), zeta_2 (norm 1/2 mod 2), |L*/L| = (9/2) det N; ranks 2 and 3 impossible for every exponent (parity; 2-adic valuation of n both even and odd), rank 4 has no strong channel for det N <= 192 (2,3-smooth, any exponent: 60 forms, 452 glue data); R046's rank-six lattice is P glued to A3 + A1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R046", "R128"]
+claim_issue = 264
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Toy positive even bosonic lattice as in R039/R046/R128, not the full Narain lattice", "Rank 4 complete only up to |L*/L| <= 864 with 2,3-smooth discriminant; no general bound for det N"]
+evidence = ["tests/test_intrinsic_core3.py::test_glue_structure_reproduces_r046", "tests/test_intrinsic_core3.py::test_rank_two_and_three_impossible_every_exponent", "tests/test_intrinsic_core3.py::test_rank_four_by_discriminant", "tests/test_intrinsic_core3.py::test_rank_four_by_discriminant_slow", "src/strings4d/channel_glue.py", "notes/intrinsic-core-principle.md"]
+slow_evidence = ["tests/test_intrinsic_core3.py::test_rank_four_by_discriminant_slow"]
+
+[[result]]
+id = "R134"
+title = "Status of the intrinsic-4D chain as a theorem with explicit hypotheses H1-H8 (anomaly, Poincare factorisation, spectral-flow GSO, A3 on W, P1, C, F, primes 2 and 3): a consistency result, not a derivation of D = 4 from world-sheet physics alone; the weight-1/6 channel implies D = 4 within permutation orbifolds; D = 6 without F stays open; CHL caveat kept"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R124", "R129", "R130", "R131", "R132", "R133"]
+claim_issue = 265
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Each link exact or cited; the whole rests on the named hypotheses H4-H7", "Answers referee B (notes/verify-core-b.md) objections 1, 3, 4, 5"]
+evidence = ["notes/intrinsic-core-status.md"]
 
 [[result]]
 id = "R143"

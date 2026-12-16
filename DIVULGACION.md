@@ -1,6 +1,28 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, tercera entrada): los twistores de Penrose y un puente a través de la superficie K3
+## Lo último (16 de diciembre, cuarta entrada): un principio que fija qué direcciones son el espacio-tiempo
+
+**Lo básico.** El giro de 6 pasos reordena las 24 vibraciones de un lado de la cuerda en grupos (ciclos): 2 grupos de 1, 2 de 2, 2 de 3
+y 2 de 6, porque 2 × (1 + 2 + 3 + 6) = 2 × 12 = 24. Las vibraciones sueltas (los «grupos de 1») son las que el giro no mueve. El paso
+que nos faltaba (A2) era decir por qué el espacio-tiempo usa justo esas y no otras.
+
+**Lo que ha pasado** (*comprobado por código* salvo donde se indica, R130–R134).
+- **Un principio que funciona, con un precio.** Si exigimos que el giro, en la parte interna (lo que no es espacio-tiempo), sea una
+  permutación auténtica de vibraciones, sale una cota: el número de direcciones transversas del espacio-tiempo, D − 2, no puede pasar
+  del número de vibraciones sueltas. Para el giro de 6 pasos hay 2 sueltas, así que D − 2 ≤ 2, es decir D ≤ 4; y como el otro lado de
+  la cuerda exige D par y queremos al menos 3 dimensiones, queda D = 4. El precio: la condición P1 (el primer estado torcido sin masa)
+  vuelve a ser un supuesto.
+- **Se cierra la rama de 8 dimensiones** (*argumento físico* apoyado en un teorema conocido): si el giro respeta la supersimetría, D = 8
+  es imposible para toda una familia de teorías internas, no solo para los ejemplos que habíamos probado. La de 6 dimensiones sigue
+  abierta.
+- **Más redes descartadas:** ninguna red de rango 2 o 3 puede llevar el canal de peso 1/6 (demostración elemental); en rango 4 no
+  aparece ninguno en una búsqueda grande, aunque sin cota general.
+
+**Qué significa.** La cadena queda como un **resultado de consistencia**, no una deducción: dentro de una familia concreta de modelos
+(«giros que permutan vibraciones»), pedir el canal de peso 1/6 da exactamente 4 dimensiones. El 4 entra por el 6 (el 2 del fermión por
+el 3 del acoplamiento cúbico). El hueco principal que queda es la rama de 6 dimensiones.
+
+## 16 de diciembre (tercera entrada): los twistores de Penrose y un puente a través de la superficie K3
 
 **Lo básico.** La teoría de twistores de Roger Penrose (1967) parte de los rayos de luz en lugar de los puntos del espacio-tiempo. Cada
 rayo se convierte en un punto de un espacio complejo nuevo (el «espacio de twistores»), y los puntos del espacio-tiempo se reconstruyen

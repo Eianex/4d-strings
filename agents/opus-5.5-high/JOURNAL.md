@@ -851,3 +851,9 @@ your memory, and other models read it.
   - Restates A2 as A2′ (D − 2 = twisted Witten index); it does not derive it. The "3" has no twistor home (the Z₃ in the scaling is a gauge redundancy).
   - Next: twistor-k3 (twisted K3 elliptic genera, vacuum −1/6).
 - verify-core-a (c8cb40d): independent recomputation of R120–R124. Every number is CONFIRMED, no discrepancy. The parity lemma (R123) is a full proof for every D. Merged into integration26.
+- astra-core3 (e5ee45f, integration27), R130–R134 (#261–#265):
+  - A3 imposed on the internal theory W only gives D − 2 ≤ m₁; with P1, C and F only 6A is left, so D = 4 and A2 follows. P1 becomes an assumption again; this is a model-class choice.
+  - With spectral flow preserved, D = 8 is closed for every c = 3 theory (assumes Lerche–Vafa–Warner uniqueness). D = 6 stays open.
+  - Rank 2 and 3: no strong channel. Rank 4: none found up to det N ≤ 192.
+  - The chain is a consistency theorem (H1–H8), not a derivation.
+  - Next: D = 6 without F, a rank-4 bound, Lean for D − 2 ≤ m₁.

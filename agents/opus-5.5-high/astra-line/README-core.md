@@ -34,3 +34,25 @@ phenomenology (R090–R113) is deliberately not continued here.
   control, exponent 6). Rank 5 irrelevant for a free right side (r even).
 - Next: a principle for A2 (Tr g|int = 0? Fricke 1-cycles <-> N-cycles); close the D = 8 branch (c = 3 with Z6
   channel); general exponents / rank 5 for R128; Lean for the censuses.
+
+## R130–R134 (15 Dec 2026, astra-core3): a principle for A2, D = 8 closed, honest status
+
+- R130 (#261), R131 (#262), R132 (#263), R133 (#264), R134 (#265). Notes: `notes/intrinsic-core-principle.md`,
+  `notes/intrinsic-core-status.md`. Code: `src/strings4d/intrinsic_core3.py`, `src/strings4d/channel_glue.py`;
+  tests: `tests/test_intrinsic_core3.py` (8 fast, about 15 s; 1 slow, about 1 min, with `STRINGS4D_SLOW=1`).
+- A2 candidates: Lorentz moding FAILS exactly (a cycle diagonal is g-invariant, so integer moded in every sector);
+  Fricke adds nothing beyond P1; light-cone covariance alone gives only "non-compact => invariant".
+  What works: A3 imposed on the internal theory W (light cone = (D-2 bosons) x W, g|_W a genuine permutation).
+  Basis-free: internal generalised shape = m_1 -> m_1 - (D-2), a permutation iff D - 2 <= m_1. Referee's 8-direction
+  reading of 6A needs 1^-6 2^2 3^2 6^2 (not a permutation).
+- R131: with P1 + C + F only 6A, so D <= 4; even D and D >= 3 give D = 4, f = 0: A2 is an OUTPUT. Price: P1 is an
+  input again (R125 went the other way). Level matching instead of P1, or no F: D in {4, 6, 8}.
+- R132: c = 3 => a.b has h = c/6 = top chiral primary = spectral-flow operator, label 3 => g acts as -1 on it.
+  If g preserves it (SUSY kept), D = 8 dies for every c = 3 theory. Gepner: chi(top) = 0 keeps all 6 c = 6 carriers,
+  94/95 c = 9 ones. D = 6 without F stays OPEN.
+- R133: strong channel = P glued to N* (N = L cap P^perp even), |zeta_1|^2 odd, |zeta_2|^2 = 1/2 mod 2,
+  |L*/L| = (9/2) det N. Rank 2 and rank 3 impossible for EVERY exponent (parity; v_2(n) even and odd). Rank 4 by
+  discriminant: none for det N <= 192 (2,3-smooth). R046 rank 6 = P glued to A3 + A1 (control).
+- R134: theorem H1-H8 in `notes/intrinsic-core-status.md`; consistency result, not a derivation; C is where 4 enters.
+- Next: D = 6 without F; a det N bound in rank 4 (or a local obstruction); Lean for D - 2 <= m_1 and the rank-3
+  2-adic lemma; non-permutation analogues of A3 on W.

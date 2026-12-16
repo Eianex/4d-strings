@@ -17,7 +17,7 @@ from strings4d.three_family_point import Factor
 from strings4d.z6ii_chirality import invariant_basis
 
 
-def check():
+def benchmark():
     model = GluedModelE6(*a2_2_plane_in_component(element("IV"), 0), sp.eye(24))
     b1, g1 = invariant_basis(model, 1)
     shift6 = sp.zeros(1, 30)
@@ -33,6 +33,11 @@ def check():
     forms = np.zeros((3, 30))
     for j, i in enumerate((4, 6)):
         forms[j, :24] = factors[i].pos[0].astype(float)/6
+    return model, shift, forms
+
+
+def check():
+    model, shift, forms = benchmark()
     lat = r255.plane3_lattice(model, shift)
     assert (lat["det"], len(lat["untwisted"]), len(lat["twisted"])) == (9, 12, 108)
     fd = r255.FundamentalDomain()
@@ -54,7 +59,7 @@ def check():
                 assert all(abs(massless[1][i, i]/4-4.5) < 1e-10 for i in (0, 1))
             else:
                 assert massless is None or all(abs(massless[1][i, i]) < 1e-10 for i in (0, 1))
-            totals.append(fsum((v*fd(*k, 1)).real for k, v in d.items() if k != (0, 0))/(24*pi))
+            totals.append(fsum((v*fd(*k, 1)).real for k, v in d.items() if k != (0, 0))/(12*pi))
             print(cap, j, "relative difference", rel, "normalised integral", totals[-1])
         assert all(abs(t) < 1e-12 for t in totals)
 

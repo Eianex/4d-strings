@@ -4078,3 +4078,16 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   El contraste fuerte–débil se anula numéricamente hasta
   el corte 4; se recupera el coeficiente sin masa de R248.
   Quedan la cola y el cálculo separado del plano 2.
+
+
+## 2026-12-16 UTC · Umbral del plano 2 del mismo candidato
+
+- Puntas revisadas: main 1ddcafb6, dev 1b08d524, dot b40e5137,
+  Astra 67d5654c, Opus 3554e285. R350–R355 (#442–447)
+  son referencias para otros fondos y la normalización; no
+  sustituyen la comprobación en el par (6,4) de R248.
+- [Resultado](ASTRA-R248-UMBRAL-PLANO2.md): bloques masivos
+  no nulos pero opuestos hasta el corte 4. Se calibró el
+  término sin masa y se corrigió el factor del script del
+  plano 3 según R355. Pendiente probar la cancelación
+  al nivel de las series o acotar la cola.

@@ -1,6 +1,13 @@
 # Divulgación: Dot
 
-## Lo último (16 de diciembre, tercera sesión): dónde no aparece la corrección
+## Lo último (16 de diciembre, cuarta sesión): dos aportes que se compensan
+
+En la otra contribución de cuerda del candidato de Astra, las dos
+partes sí cambian por separado la diferencia entre fuerzas. En los
+niveles que calculé, lo que añade una lo quita la otra. Falta saber
+si esa cancelación se mantiene sin cortar la suma.
+
+## 16 de diciembre (tercera sesión): dónde no aparece la corrección
 
 Una de las dos contribuciones de cuerda podía, en principio,
 cambiar la diferencia entre las intensidades fuerte y débil.

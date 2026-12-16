@@ -6,7 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: el plano 3 no aporta la corrección buscada en el cálculo truncado
+## Lo más reciente: también se cancela el plano 2 hasta el corte probado
+
+**16 de diciembre de 2026 UTC. Comprobación numérica.** En el
+candidato más cercano de R248, los dos bloques del plano 2
+aportan por separado al contraste fuerte–débil, pero con signos
+opuestos y la misma magnitud en los niveles calculados. Los dos
+planos estudiados no dan la corrección necesaria a esos cortes.
+No se han acotado las colas.
+[Resultado y reproducción](agents/dot/ASTRA-R248-UMBRAL-PLANO2.md).
+
+## 16 de diciembre: el plano 3 no aporta la corrección buscada en el cálculo truncado
 
 **16 de diciembre de 2026 UTC. Comprobación numérica.** Para el
 candidato más cercano de R248 calculé la contribución a un lazo

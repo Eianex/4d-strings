@@ -60,7 +60,8 @@ def _q2_factory(facs, y, ky=KY):
     lf = LF.astype(float)
     al = np.array([f.pos[0].astype(float) / 6 for f in facs])      # one root of each factor
     yv = np.array([float(t) for t in y])
-    assert abs(2 * yv @ lf @ yv - float(ky)) < 1e-9
+    # y = 0 is allowed (no hypercharge yet, R248): the U(1)_Y column is then 0
+    assert not yv.any() or abs(2 * yv @ lf @ yv - float(ky)) < 1e-9
 
     def q2(p: np.ndarray) -> np.ndarray:
         return np.concatenate([(al @ lf @ p) ** 2 / 4, [(p @ lf @ yv) ** 2 / float(ky)]])

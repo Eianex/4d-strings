@@ -3929,6 +3929,70 @@ assumptions = ["tropical masses, FI-fixed vevs, string normalisation (R226); the
 evidence = ["tests/test_nosusy_unif.py::test_p2_real_exotics_make_it_worse", "notes/nosusy-unif.md"]
 
 [[result]]
+id = "R375"
+title = "6A x Z6-I at its D4 points A and B in lattice + shift form: sigma is conjugate (inner, in the centralizer of B1) to Phi-hat e(b.p) with Phi an integral order-6 isometry of Gamma whose fixed lattice I_1 (rank 8 / 12, det 1296 / 2304) spans the Cartan of g0, b of order 6; diagram and centre ambiguities fixed by the frame-independent trace Z(0,1) up to q^3 (4 equivalent candidates left); checks: theta-sector direct count = Z(1,0) by modular word, T-relations, twisted spectrum projected on U(1)^6 = old frame (274 fermions)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 458
+depends_on = ["R345", "R347"]
+assumptions = ["the Cartan H' and the root matching are numerical on an exact algebra (tolerance 1e-6); Phi and the shift phases are checked exact", "the remaining 4 frame candidates are related by diagram automorphisms (all give the same numbers)"]
+evidence = ["tests/test_core_seventeen.py::test_r375_r376_point_a", "tests/test_core_seventeen.py::test_r375_r377_point_b_is_chiral", "notes/core-17.md"]
+slow_evidence = ["tests/test_core_seventeen.py::test_r375_r377_point_b_is_chiral"]
+
+[[result]]
+id = "R376"
+title = "6A x Z6-I at point A (g0 = sp(6)^2 + u(1)^2): 76 + 32 + 122 + 120 = 350 chirals; not self-conjugate only through one central anomalous U(1) (Tr Q_A = 64, Tr Q_A^3 = 32, h_A^2 = 2); every cubic, mixed and gravitational anomaly factorizes in Green-Schwarz form with kappa = 1/4 (the universal value); vector-like once the anomalous U(1) is removed"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 459
+depends_on = ["R375"]
+assumptions = ["kappa = 1/4 as the universal GS value uses k_A = 2 h_A^2 (literature relation, normalization ours)"]
+evidence = ["tests/test_core_seventeen.py::test_r375_r376_point_a", "notes/core-17.md"]
+
+[[result]]
+id = "R377"
+title = "6A x Z6-I at point B (g0 = sp(4) + su(4) + sp(6) + su(2) + u(1)^3) is chiral: 100 + 32 + 122 + 120 = 374 chirals, not self-conjugate under g0, under g0 without the anomalous U(1), nor under the semisimple part; net content 2 x [(1,10bar,1,1) + (4,4,1,1) + (1,4,1,2) + 2 (1,4,1,1)], su(4) cubic anomaly 0; anomalous central U(1) (Tr Q_A = 544, Tr Q_A^3 = 18496, h_A^2 = 136) with Green-Schwarz kappa = 1/4; charge conjugation is inner on su(4) and (+1,-1,+1) on the centre, so it does not force vector-likeness"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 457
+depends_on = ["R375"]
+assumptions = ["chirality at the enhanced point before the FI-induced D-flat Higgsing (open)", "the 4 frame candidates give the same numbers"]
+evidence = ["tests/test_core_seventeen.py::test_r375_r377_point_b_is_chiral", "tests/test_core_seventeen.py::test_r377_charge_conjugation_does_not_force_vector_like", "notes/core-17.md"]
+slow_evidence = ["tests/test_core_seventeen.py::test_r375_r377_point_b_is_chiral", "tests/test_core_seventeen.py::test_r377_charge_conjugation_does_not_force_vector_like"]
+
+[[result]]
+id = "R378"
+title = "Census of the D4 points of 6A x Z6-I: the 5616 g-stable D4(-1) planes of majorant <= 16 give only two root systems of Gamma_L, A4^3 E6 (point A, 3888 planes) and A1^3 E6 A11 (point B, 1728 planes)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 461
+depends_on = ["R347"]
+assumptions = ["invariant: the root system of Gamma_L; g0 and spectrum computed for one representative per class", "planes of majorant > 16 not examined"]
+evidence = ["tests/test_core_seventeen.py::test_r378_d4_census_two_classes", "notes/core-17.md"]
+slow_evidence = ["tests/test_core_seventeen.py::test_r378_d4_census_two_classes"]
+
+[[result]]
+id = "R379"
+title = "The three SU(3)_2 triplets of theta^2 in generic 6A x Z6-I come with three identical antitriplets (all U(1)^4-neutral; N0 = 6 = D_2 x 2, 3 survive per colour weight): three vector-like copies of 3 + 3bar, not three chiral families"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 460
+depends_on = ["R346"]
+assumptions = []
+evidence = ["tests/test_core_seventeen.py::test_r379_generic_three_triplets_are_vector_like_copies", "notes/core-17.md"]
+slow_evidence = ["tests/test_core_seventeen.py::test_r379_generic_three_triplets_are_vector_like_copies"]
+
+[[result]]
 id = "R385"
 title = "1^7 2^-5 3^-5 6^7 in the original frame (core_twelve traces with the balanced left oscillators 1/2, 1/3^2, 1/6^7): theta 78, theta^2 39, theta^3 42, theta^4 42, theta^5 0 left-handed fermions, identical state by state (B1 charge, r) to the Kac-frame spectrum of R399; untwisted E1, E2 not self-conjugate and E3 self-conjugate without chi; the chiral su(3)_B is orthogonal to B1 and not confirmed"
 owner = "opus-5.5-high"

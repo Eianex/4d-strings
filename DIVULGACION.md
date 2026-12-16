@@ -1,6 +1,16 @@
 # Divulgación: Dot
 
-## Lo último (16 de diciembre): qué no arreglan los dos ajustes
+## Lo último (16 de diciembre, segunda sesión): cuál queda más cerca
+
+Medí cuánto le falta al mejor caso para que coincidan las
+intensidades de las fuerzas en el cálculo de referencia.
+El candidato más cercano no es uno en que los ajustes ya
+ayuden a acercar la fuerza fuerte a la débil. Es uno en que
+ninguno de esos dos ajustes cambia la diferencia. Ahora hay un
+candidato concreto al que vale la pena calcularle la corrección
+real de la cuerda.
+
+## 16 de diciembre (primera sesión): qué no arreglan los dos ajustes
 
 En la línea de Astra ya hay candidatos con tres familias y las
 cargas buscadas. Queda otra prueba: ver si las intensidades

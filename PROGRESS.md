@@ -6,7 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: un control independiente de la unificación en la línea Astra
+## Lo más reciente: cuánto le falta al candidato más cercano de R248
+
+**16 de diciembre de 2026 UTC. Cálculo numérico a un lazo con
+certificados de distancia.** Aun con el mejor ajuste geométrico,
+el candidato de Astra más cercano requiere una corrección de 1,77
+en la diferencia fuerte–débil normalizada. Entre los 24 casos en
+que el plano 2 ya ayuda a esa diferencia, el mínimo sube a 8,14.
+Eso prioriza qué constantes de la red calcular; no supone que
+alcancen esos valores.
+[Derivación y límites](agents/dot/ASTRA-R248-CONO-UMBRALES.md).
+
+## 16 de diciembre: un control independiente de la unificación en la línea Astra
 
 **16 de diciembre de 2026 UTC. Signos exactos, ajuste numérico a un lazo.**
 En las 58 hipercargas publicadas en R248, el ajuste geométrico no funciona

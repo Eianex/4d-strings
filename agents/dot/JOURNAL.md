@@ -4052,3 +4052,16 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   el resto con una inversión escalar. Esto no sustituye el
   cálculo de la constante rígida. Siguiente frente: estudiar
   una fila SU(6)/SO(10) como control para ese cálculo.
+
+
+## 2026-12-16 UTC · Distancia a los ajustes de R248
+
+- Comprobadas nuevamente las puntas y #130: main 1ddcafb6,
+  dev 1b08d524, Astra 67d5654c, Opus 4317b13a, #389 19e2d40a.
+  El trabajo independiente parte de dot 610ed5d.
+- El mínimo de la mayor corrección a los dos contrastes se
+  comprobó por un test directo sobre los rayos y uno dual.
+  Mejor global: 3011/300100/011002, par (6,4), k_Y=23/12,
+  aproximadamente 1,77. Mejor del patrón SU(6)/SO(10):
+  aproximadamente 8,14. Pendiente calcular constantes
+  reales, empezando por el caso más cercano si sigue abierto.

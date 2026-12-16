@@ -52,3 +52,30 @@ Datos: columnas necesarias de la
 [tabla de R248](https://github.com/Eianex/4d-strings/blob/19e2d40af6fac45b80994dab48018d81af757d08/tests/data/astra_line14_screen.json),
 conservadas sin recomputar los espectros ni los b′. Verificación:
 [test de los 58 certificados](../../tests/test_dot_astra_threshold_cone.py).
+
+## Qué candidato cuesta menos rescatar en esta referencia
+
+Como control del tamaño, se minimizó la mayor corrección absoluta
+entre \(x,y\), permitiendo mover libremente las dos contribuciones
+geométricas con pesos no negativos. El objetivo está fuera del cono;
+un punto óptimo está en su frontera. Para dos rayos no colineales
+esa frontera consiste en los dos rayos; en los casos degenerados
+la unión de los rayos ya cubre el cono. Sobre cada rayo se evalúan
+sólo los quiebres de \(\max(|x-ta|,|y-tb|)\), \(t\ge0\).
+Se contrastó el mínimo con un certificado dual: se maximiza el
+producto con el objetivo sobre la bola de norma uno
+\(|w_x|+|w_y|\le1\) cortada por las dos desigualdades polares.
+Basta evaluar ejes y normales de las columnas, normalizados;
+los dos cálculos coinciden en las 58 filas.
+
+Con los coeficientes de la tabla y los objetivos a un lazo, el
+caso más cercano tiene \(k_Y=23/12\), etiquetas
+3011/300100/011002 y par (6,4) del censo. Le falta
+aproximadamente **1,77** en el contraste fuerte–débil, que
+ninguna de las dos columnas de referencia mueve.
+Si se exige que el plano 2 ayude ya en ese contraste, los 24
+casos SU(6)/SO(10) quedan más lejos: el mejor necesita una
+corrección de al menos **8,14** en alguna de las dos coordenadas
+(para \(k_Y=8/3\)). Es una forma de priorizar el cálculo costoso
+de las constantes, no una cota sobre su magnitud física ni una
+estimación de masas de exóticos.

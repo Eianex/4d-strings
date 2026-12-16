@@ -22,6 +22,19 @@ DATA = json.loads((ROOT / "tests" / "data" / "astra_line17.json").read_text())
 POS_Y = ((3, 0, 0, 1, 0, 0), ((4, 1, 0, 0), (1, 0, 1, 0, 0, 3), (0, 1, 0, 0, 0, 3)))
 
 
+@pytest.fixture(autouse=True)
+def _fine_scale():
+    """astra_line17_scan._model() sets three_family_point.SCALE = 18 for good. Hold it at 18 during
+    each test here and put back the module default (6) afterwards, so that other test modules
+    sharing this pytest-xdist worker see the default."""
+    import astra_line15_scan as S15
+
+    import strings4d.three_family_point as tfp
+    tfp.SCALE = S15.FINE_SCALE
+    yield
+    tfp.SCALE = 6
+
+
 @pytest.fixture(scope="module")
 def pos_point():
     import astra_line17_scan as A

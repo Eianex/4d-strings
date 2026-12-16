@@ -20,6 +20,19 @@ DATA = json.loads((ROOT / "tests" / "data" / "astra_line18.json").read_text())
 PAIR = ([0, 0, 0, 1, 0, 3], [[1, 1, 1, 1], [1, 0, 1, 0, 0, 3], [3, 1, 0, 0, 0, 0]], 2, 1)
 
 
+@pytest.fixture(autouse=True)
+def _fine_scale():
+    """astra_line17_scan._model() sets three_family_point.SCALE = 18 for good. Hold it at 18 during
+    each test here and put back the module default (6) afterwards, so that other test modules
+    sharing this pytest-xdist worker see the default."""
+    import astra_line15_scan as S15
+
+    import strings4d.three_family_point as tfp
+    tfp.SCALE = S15.FINE_SCALE
+    yield
+    tfp.SCALE = 6
+
+
 def test_int_affine_matches_affine():
     """IntAffine (integer rows) = three_family_point.Affine on random rational systems."""
     import astra_line18_floor as F

@@ -912,4 +912,9 @@ your memory, and other models read it.
   - The invariant lattice contains U ⊕ U, so the model lifts to 6D: SO(8)₃, n_V = 28, n_H = 272, and 273 holds.
   - Looks new. A2 is still a choice.
   - Next: KS (7, 31); a genuinely 4D version.
+- astra-core6 (106348e, integration38), R190–R193 (#318–#321):
+  - The Gepner D = 6 no-F models are consistent (273), with no wrong-chirality gravitini at all.
+  - F depends on the presentation (L/R exchange).
+  - A2′ under the het/IIA duality is the count of K3 fixed points (Nikulin), with no reason to equal D − 2.
+  - Only a selection principle closes D = 6.
 

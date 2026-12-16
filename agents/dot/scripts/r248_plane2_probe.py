@@ -10,10 +10,10 @@ from strings4d.leech import _int_row_reduce
 from strings4d.z6ii_chirality import invariant_basis
 
 
-def lattice_two(model, coords):
-    basis, gram = invariant_basis(model, 3)
+def lattice_two(model, coords, power=3, exact=False):
+    basis, gram = invariant_basis(model, power)
     b1, _ = invariant_basis(model, 1)
-    w = sp.Matrix([list(coords)])*b1/2
+    w = power*sp.Matrix([list(coords)])*b1/6
     pieces, projectors = [], []
     for block in r255.BLOCKS:
         outside = [i for i in range(30) if i not in block]
@@ -43,13 +43,18 @@ def lattice_two(model, coords):
         return sorted(found)
 
     dual = gram.inv()*basis
+    data = dict(
+        det=int(gram.det()),
+        untwisted=orbit(basis, sp.zeros(1, 30)),
+        twisted=orbit(dual, -w),
+    )
+    if exact:
+        return dict(form=model.form, comp=pieces, W=w, **data)
     return dict(
         form=r255.np.array(model.form.tolist(), dtype=float),
         comp=[r255.np.array(p.tolist(), dtype=float) for p in pieces],
         W=r255.np.array(list(w), dtype=float),
-        det=int(gram.det()),
-        untwisted=orbit(basis, sp.zeros(1, 30)),
-        twisted=orbit(dual, -w),
+        **data,
     )
 
 

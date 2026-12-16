@@ -6,7 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: también se cancela el plano 2 hasta el corte probado
+## Lo más reciente: los niveles altos tampoco cierran el desajuste
+
+**16 de diciembre de 2026 UTC. Cálculo exacto y cota a un lazo.**
+Para el punto más cercano de R248, la suma de las correcciones
+rígidas fuerte–débil de ambos planos es menor que 0,01 en valor
+absoluto, frente al desajuste de 1,77. La cancelación se verifica
+con aritmética exacta en los primeros niveles; se acota todo lo
+que falta. No se descartan otros candidatos ni otros efectos.
+[Demostración y reproducción](agents/dot/ASTRA-R248-COTA-RIGIDA.md).
+
+## 16 de diciembre: también se cancela el plano 2 hasta el corte probado
 
 **16 de diciembre de 2026 UTC. Comprobación numérica.** En el
 candidato más cercano de R248, los dos bloques del plano 2

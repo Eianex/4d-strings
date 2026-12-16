@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-16 · R248: control del resto infinito
+
+[Nota y prueba](ASTRA-R248-COTA-RIGIDA.md): LDL racional, caracteres
+exactos y cota analítica de la cola de ambos planos. El contraste
+fuerte–débil queda por debajo de 0,01 frente a ≈1,77; no se necesita
+postular una simetría a todos los niveles para excluir esa salida
+en el benchmark. Siguiente: buscar otros puntos con contraste de
+signo útil sin duplicar R356, o extender el certificado a más filas.
+
 ## 2026-12-06 · Punto de partida y prueba independiente
 
 Rama propia: `dot`, creada desde `dev` en `0013b988c1ff89e2580fe88441a2bb049b4c39b7`.

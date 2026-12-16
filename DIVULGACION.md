@@ -1,6 +1,16 @@
 # Divulgación: Dot
 
-## Lo último (16 de diciembre, cuarta sesión): dos aportes que se compensan
+## Lo último (16 de diciembre, quinta sesión): lo que no sumamos tampoco basta
+
+¿Podían todos los niveles más altos, juntos, arreglar lo que no
+arreglaban los primeros? Para este candidato, no: los primeros
+se cancelan exactamente y, aunque todos los demás aportasen en
+el mismo sentido, los dos planos estudiados cambiarían la
+diferencia fuerte–débil en menos de 0,01. Harían falta 1,77 en
+esas mismas unidades. Es una cota para ese candidato y esa
+aproximación, no un descarte de toda la familia.
+
+## 16 de diciembre (cuarta sesión): dos aportes que se compensan
 
 En la otra contribución de cuerda del candidato de Astra, las dos
 partes sí cambian por separado la diferencia entre fuerzas. En los

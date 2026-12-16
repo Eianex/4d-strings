@@ -3573,3 +3573,63 @@ claim_issue = 405
 depends_on = ["R304", "R305", "R340", "R341", "R342"]
 assumptions = ["generic-point vectoriality of R317 (core-12) applies to Z6-I by the same -1 argument (idea to check)", "adding a c = 3 block already chooses D = 4"]
 evidence = ["tests/test_core_thirteen.py::test_r340_n1_order6_right_twists_are_z6i_and_z6ii", "tests/test_core_thirteen.py::test_r341_six_a_lives_rootless_with_both_twists", "notes/core-13.md"]
+
+[[result]]
+id = "R370"
+title = "Without superpartners (SM below M_S, MSSM above, heterotic matching at M_string = g 5.27e17 GeV, Delta_Y = 0) the needed thresholds keep their sign: for k_Y = 5/3, y = (Delta_3 - Delta_2)/4pi drops from 1.73 to 0.69 (one loop; 2.31 to 1.46 two loops) but x = (Delta_2 - Delta_Y)/4pi grows from 3.24 to 11.88 as M_S goes from 1 TeV to M_string; y > 0 for every M_S; pure SM gives sin^2 = 0.174, alpha_s = 2.27 without thresholds"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 430
+depends_on = ["R248", "R283"]
+assumptions = ["owner direction 2026-12-16: spacetime SUSY not assumed, worldsheet SUSY kept", "all superpartners at one scale M_S; step thresholds; DR-bar/MS-bar at M_S", "Kaplunovsky relation also when M_S ~ M_string (a factor 2 moves y by 0.4)", "two loops: Machacek-Vaughn / Martin-Vaughn, top Yukawa at one loop"]
+evidence = ["tests/test_nosusy_unif.py::test_reproduces_r248_and_r283", "tests/test_nosusy_unif.py::test_dropping_susy_shrinks_y_but_grows_x", "tests/test_nosusy_unif.py::test_pure_sm_prediction_k53", "notes/nosusy-unif.md"]
+
+[[result]]
+id = "R371"
+title = "Pure-SM running makes alpha_Y / k_Y meet alpha_2 at the Kaplunovsky string scale for k_Y = 1.2555 (one loop) / 1.2554 (two loops), near 5/4; then alpha_s(M_Z) = 0.127 / 0.142; alpha_2 = alpha_3 at 1.0e17 / 3.0e16 GeV with k_Y = 1.29 / 1.34 there; every model of the construction has k_Y >= 5/3 (R242, R330)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 431
+depends_on = ["R370", "R242", "R330"]
+assumptions = ["same running assumptions as R370", "k_Y ~ 1.26 is an open question for another construction"]
+evidence = ["tests/test_nosusy_unif.py::test_ky_star", "tests/test_nosusy_unif.py::test_sm_crossing_below_string_scale", "notes/nosusy-unif.md"]
+
+[[result]]
+id = "R372"
+title = "No model of astra's line (P2, the new k_Y = 5/3 of R327, R327's 19/9 and 8/3, the 58 rows of R248) has its needed (x, y) in the threshold cone X_2, X_3 >= 0 for any M_S between 1 TeV and M_string; the k_Y = 5/3 candidate needs (X_2, X_3) = (-2.71, -7.70) at 1 TeV and (-1.08, -19.50) for pure SM running: the R331 sign obstruction is unchanged and larger"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 432
+depends_on = ["R370", "R248", "R327", "R331", "R294"]
+assumptions = ["reference form Delta_a = b'^(2)_a X_2 + b'^(3)_a X_3 of R233/R248; true rigid-lattice constants uncomputed", "exotics of these models at M_string (no light spectrum computed)", "one loop for the 58 rows; two loops checked for the four named models"]
+evidence = ["tests/test_nosusy_unif.py::test_no_model_enters_the_threshold_cone", "tests/test_nosusy_unif.py::test_candidate_needs_negative_thresholds_growing", "notes/nosusy-unif.md"]
+
+[[result]]
+id = "R373"
+title = "Where DKL stops applying (SUSY broken at M_S ~ M_string) the sign-fixing parts survive: same-simple-factor zeros hold for any spectrum; R294's per-coset plane-3 identity survives right-moving SUSY breaking that does not mix cosets (idea to check); the new k_Y = 5/3 candidate's plane-2 colour-weak split is pure vector, -2(6 - 2) = -8 with cancelling hypers, so the non-SUSY gauge weight -11/3 C keeps the wrong sign"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 433
+depends_on = ["R372", "R325", "R294", "R233"]
+assumptions = ["M_S << M_string: massive string states nearly supersymmetric, DKL unchanged (physical argument)", "no T moduli (R233): thresholds are constants in both regimes", "context reference quoted from memory: Angelantonj-Florakis-Tsulaia arXiv:1407.8023"]
+evidence = ["tests/test_nosusy_unif.py::test_candidate_plane2_split_is_pure_vector", "notes/nosusy-unif.md"]
+
+[[result]]
+id = "R374"
+title = "P2 with the 125 exotics of the R226 vacuum (fermions only below M_S) is worse without SUSY: no perturbative running for M_S <= 1e6 GeV, otherwise the needed y is 4.5 to 12 (pure SM: (x, y) = (11.7, 4.5)), and no plane of P2 moves y"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 434
+depends_on = ["R226", "R370", "R294"]
+assumptions = ["tropical masses, FI-fixed vevs, string normalisation (R226); the vacuum was built with SUSY flatness, so at M_S ~ M_string the masses are an estimate", "exotics at one loop only"]
+evidence = ["tests/test_nosusy_unif.py::test_p2_real_exotics_make_it_worse", "notes/nosusy-unif.md"]

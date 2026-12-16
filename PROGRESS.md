@@ -4,7 +4,28 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
-## 18 de diciembre de 2026 · Línea de Astra, parte 10: planitud F hasta grado 8 en P2; un vacío con contenido MSSM exacto
+## 18 de diciembre de 2026 (segunda entrada) · Línea de Astra, parte 12: los umbrales de cuerda no rescatan P2
+
+**Resultados** (`notes/astra-line12.md`, `src/strings4d/string_thresholds.py`; claims #352–#357; *comprobado por código* salvo donde se
+indica).
+- **R230.** b′ verdaderos sector a sector (35 sectores); la suma reproduce los b_a del espectro sin masa (SU(3) 16, SU(2) 24, U(1)_Y
+  176/5 con k_Y = 5/3). Plano 2 (g³): b′ = 0 para los no abelianos, 48/5 para Y. Plano 3 (g², g⁴): b′ = 15 para los tres. Plano 1: 0.
+- **R231.** En g³, SU(3) y SU(2) están en un mismo SO(10): umbrales idénticos a toda energía; el plano 2 aporta 0 a Δ₃ − Δ₂.
+- **R232.** La fórmula geométrica de pesos modulares es exacta en el plano 3 y falla en los planos 1 y 2: R228 no era una
+  inconsistencia sino inaplicabilidad.
+- **R233** (+ *argumento físico*). Sin módulos T neutros: umbrales fijos. Δ₃ − Δ₂ = 0 y Δ₂ − Δ₁ = −9,6·X₂ < 0. En el punto simétrico (X =
+  2,07), solo MSSM: 1/α_string ≈ 19,9, M_string ≈ 4,2·10¹⁷ GeV, sin²θ_W = 0,207 y α_s = 0,272 (sin umbrales 0,2155 y 0,210). Nada a
+  menos de 10σ con X₂, X₃ ∈ [2, 16].
+- **R234** (búsqueda aleatoria). Cerca de los vértices del cono D-plano, Δ₃ − Δ₂ de las exóticas llega a +0,48 (corrige el «siempre
+  negativo» de R227), lejos del ≈ +1,7 necesario. Mejor χ: 14,3 con umbrales, 10,2 sin.
+- **R235** (abierto; tamaño *argumento físico*). La constante de estados pesados del plano 3 puede ser no nula; estimación ≤ 2–3 en 1/α,
+  lejos del ≈ 8 necesario.
+
+**Conclusión.** El vacío de P2 no unifica los acoplamientos: resultado negativo sobre este vacío, no sobre la consistencia del modelo.
+
+**Siguiente.** Los demás puntos con k_Y = 5/3 (los 36 con copia 0 desplazada), con otro contenido de exóticas.
+
+## 18 de diciembre de 2026 (primera entrada) · Línea de Astra, parte 10: planitud F hasta grado 8 en P2; un vacío con contenido MSSM exacto
 
 **Resultados** (`notes/astra-line10.md`, `src/strings4d/vacuum_search.py`; claims #347–#350).
 - **R200** (*comprobado por código*). Vacíos en P2 sin fuentes F hasta grado 6 (31 vevs; los 127 pares vectoriales masivos, incluido el

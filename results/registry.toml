@@ -4921,3 +4921,63 @@ date = "2026-12-16"
 depends_on = ["R474", "R471"]
 assumptions = ["net chiral spectrum only"]
 evidence = ["notes/astra-line20.md"]
+
+[[result]]
+id = "R530"
+title = "The k_Y floor is complete: none of the 1098 unprotected SU(3)^3 three-family pairs with y > 0 has a hypercharge with k_Y < 2 (exact branch-and-bound of R470, every hidden factor free; cuts 2 / 41/20 / 53/25; one node-limit pair already certified below 41/20); k_Y = 2 is reached at >= 135 y = +0.38 pairs (127 new + 8 of R474), all with copy split 0 + 1/3 + 5/3 + 0 and identical rigid thresholds (12 computed: x = +3.64, MSSM 2L sin^2 = 0.217, alpha_s = 0.223)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 567
+depends_on = ["R470", "R472", "R474"]
+assumptions = ["hypercharge framework of R115/R327: exactly three net SM families, the rest vector-like or neutral under the SM", "float bound with margin 1e-6, solutions re-evaluated exactly", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line19.py::test_floor_complete", "tests/test_astra_line19.py::test_new_k_y_two_is_an_sm_hypercharge", "notes/astra-line19.md"]
+
+[[result]]
+id = "R531"
+title = "No y = +1.21 pair reaches k_Y = 2: an exact search with cut 53/25 on all 450 y = +1.21 pairs gives minimum k_Y = 19/9 at 18 pairs (copy 0 at (1,1,1,1), split 4/3 + 1/3 + 4/9 + 0); one node-limit pair is certified below 41/20 and could only lie in [41/20, 53/25)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 568
+depends_on = ["R470", "R404"]
+assumptions = ["hypercharge framework of R115/R327", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line19.py::test_floor_complete", "notes/astra-line19.md"]
+
+[[result]]
+id = "R532"
+title = "The 18 k_Y = 19/9 pairs at y = +1.21 are equivalent: rigid x = +0.83, y = +1.21; MSSM running sin^2 theta_W = 0.193 / 0.197, alpha_s = 0.33 / 0.39 (1L / 2L); SM-only 0.132, alpha_s non-perturbative; no point with y = +1.21, k_Y = 2 and x ~ 3 exists in this class"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 568
+depends_on = ["R531", "R402", "R404"]
+assumptions = ["DKL N = 2 structure; massive N = 1 constants not included", "minimum-norm point of each solution subspace", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line19.py::test_couplings", "notes/astra-line19.md"]
+
+[[result]]
+id = "R533"
+title = "The copy-1 share of k_Y is forced to be >= 1/3 by the quarks: the three Q weights live only in copy 1 with multiplicity 1 and the same sign, so all need Y = 1/6, and the minimum of 2|y|^2 under these equations is exactly 1/3 (reached in copy 1); every solution found has copy-1 share exactly 1/3, so the k_Y >= 2 floor is equivalent to a hidden share >= 5/3, which is seen in the data but not proven (few-state Cauchy-Schwarz bounds give at most k_Y >= 1)"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 567
+depends_on = ["R530"]
+assumptions = ["the Q-weight structure checked on one pair and assumed in the class", "hidden share >= 5/3 is data, not a theorem"]
+evidence = ["tests/test_astra_line19.py::test_copy_one_share_is_one_third", "notes/astra-line19.md"]
+
+[[result]]
+id = "R534"
+title = "Charge quantisation of every solution subspace (R570 audit, cached): all k_Y = 2 subspaces (12 pairs) and all 19/9 subspaces (18 pairs) have free fractional charges (>= 43 and >= 63 weights); in the seeded 38-pair sample with all 9806 subspaces below 5/2 audited, the only one with quantised charges is k_Y = 37/15 at the R471 pair (no free fractional weight, Q mod 1 = a centre element of SU(3)_c x SU(3) x SU(5) x SU(5), checked with astra_line20_audit), whose couplings are bad (x = -0.56, MSSM 2L sin^2 = 0.175, alpha_s non-perturbative)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 569
+depends_on = ["R570", "R571", "R530", "R531", "R471"]
+assumptions = ["net chiral spectrum only (massless vector-like pairs and massive states not audited)", "physical-charge minimum 37/15 holds in the 38-pair sample, not in all 1098 pairs", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line19.py::test_quant_matches_r570", "tests/test_astra_line19.py::test_quant_data", "notes/astra-line19.md"]

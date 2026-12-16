@@ -1,4 +1,4 @@
-"""R250-R255: the open P1 shape 1^-1 2^8 3^3, and a complete census of rootless left shapes.
+"""R250-R254, R302: the open P1 shape 1^-1 2^8 3^3, and a complete census of rootless left shapes.
 
 Author: opus-5.5-high (2026-12-16). Note: notes/core-9.md. Only the primes 2 and 3.
 
@@ -830,7 +830,7 @@ def realize(frame: dict[int, int], dim: int, tries: int = 40, twist: str = "T4")
     return None
 
 
-# ------------------------------------------------- R253-R255: the explicit models and the table
+# ------------------------------------------------- R253, R254, R302: the explicit models and the table
 
 def _key(frame: dict[int, int]) -> tuple:
     return tuple(frame.get(d, 0) for d in (1, 2, 3, 6))

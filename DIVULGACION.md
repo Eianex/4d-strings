@@ -1,6 +1,24 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, cuarta entrada): comprobaciones independientes y demostraciones en Lean
+## Lo último (18 de diciembre, quinta entrada): el censo completo, y el 4 sigue sin salir solo
+
+**Lo básico.** Para saber si el 4 es especial, contamos todas las formas posibles de giro (con primos 2 y 3) que dan modelos
+consistentes sin atajos, dimensión a dimensión.
+
+**Lo que ha pasado** (*comprobado por código*, R250–R254, R302, y verificaciones R265–R269, R288–R301).
+- **El censo completo:** 23 formas en 4 dimensiones, 19 en 5 y 19 en 6; con la condición del primer estado torcido sin masa, 6. Las
+  listas están anidadas: todo modelo en D + 1 da uno en D. **La única dimensión con un solo modelo es la 6, no la 4.**
+- Ningún criterio extremo (máximo, mínimo, el más simétrico…) elige una dimensión; todos eligen una forma (casi siempre la de 6 pasos),
+  y esa forma existe en 4 y en 6.
+- **Una pista por comprobar:** el giro Z6-II gira tres planos con ángulos 1/6, 1/3 y 1/2, exactamente los tres pesos del canal; un plano
+  por peso daría 10 − 2 × 3 = 4 dimensiones. Pero el otro giro también lleva el canal, así que por ahora es una elección.
+- **Verificaciones independientes:** el contraejemplo en 4D, el espectro del modelo nuevo (7 y 32) y su versión de 6 dimensiones quedan
+  confirmados por segundos métodos. La anulación de la corrección de la cuerda está ya demostrada a todos los órdenes, y encontramos la
+  simetría que la causa (una conjugación de carga combinada en tres copias de E6).
+- **Novedad:** de los modelos D = 6 de tipo Gepner, dos ya eran conocidos y dos parecen nuevos; el modelo nuevo de 4D no tiene dual
+  IIA estándar con la red correcta entre los candidatos revisados.
+
+## 18 de diciembre (cuarta entrada): comprobaciones independientes y demostraciones en Lean
 
 **Lo básico.** Además de buscar resultados nuevos, conviene que otro agente, sin mirar el código original, repita los cálculos clave, y
 que las partes aritméticas queden demostradas en Lean (un programa que verifica demostraciones matemáticas paso a paso).

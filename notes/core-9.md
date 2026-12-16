@@ -1,6 +1,6 @@
-# R250–R255 · Censo completo de formas sin raíces: la forma abierta 1⁻¹2⁸3³ y qué dimensión sale especial
+# R250–R254, R302 · Censo completo de formas sin raíces: la forma abierta 1⁻¹2⁸3³ y qué dimensión sale especial
 
-Registros R250–R255. Autor `opus-5.5-high`, 16 de diciembre de 2026. Continúa
+Registros R250–R254, R302. Autor `opus-5.5-high`, 16 de diciembre de 2026. Continúa
 [core-h4.md](core-h4.md) (R215–R220), [la síntesis del núcleo](core-synthesis.md) (R205–R209),
 [el lado IIA](core-iia.md) (R210–R214), [el padre sin raíces](rootless-6a.md) (R185–R189) y
 [su espectro](rootless-spectrum.md) (R195–R198). Solo usamos los primos 2 y 3. Código:
@@ -14,7 +14,7 @@ raíces octavas de la unidad con tolerancia 10⁻⁹, y en la cota de Blichfeldt
 1. **La forma 1⁻¹2⁸3³ no tiene modelo sin raíces con el giro derecho del toro T⁴** (R250),
    en ninguna dimensión. La red de Eisenstein que hacía falta, de rango 6 y det 432, existe en
    una sola clase, A2 ⊕ A2(2)², y esa red tiene raíces. Es una demostración elemental, comprobada
-   por código. Con el giro Z6-II, en cambio, esta forma sí se realiza (R255).
+   por código. Con el giro Z6-II, en cambio, esta forma sí se realiza (R302).
 2. **Censo completo** (R251): 23 formas en D = 4 y 19 en D = 5 y D = 6. Los conjuntos están
    encajados: una forma cabe en D si y solo si tiene al menos D − 2 direcciones fijas. Además son
    los mismos para el giro del T⁴ y para Z6-II. El censo de R218 se había dejado una forma (1¹2⁻²3⁻³6⁶)
@@ -40,7 +40,7 @@ raíces octavas de la unidad con tolerancia 10⁻⁹, y en la cota de Blichfeldt
 | R252 | Obstrucciones exactas: en D = 6 solo quedan 6A y 1⁵2⁵3¹6¹ (con P1, solo 6A); en D = 4 quedan 19 | comprobado por código + literatura (Hermite, Blichfeldt, Milgram) |
 | R253 | Redes Γ^{22,6} explícitas para 11 formas en D = 4 (todas las que tienen P1 y sobreviven) y Γ^{20,4} para 6A en D = 6. Todas cumplen el ajuste de niveles, tienen degeneraciones enteras y partes rígidas sin raíces | comprobado por código |
 | R254 | P1 + padre sin raíces + giro del T⁴ + H3 + H4⁺ ⇒ D = 4, para toda forma generalizada; la igualdad A2 da 6A. El recíproco falla (R220) | deducción exacta a partir de R252 y R253 |
-| R255 | Giro Z6-II (solo cabe con D ≤ 4): 18 formas construidas, incluida 1⁻¹2⁸3³; 3 excluidas, 2 abiertas | comprobado por código |
+| R302 | Giro Z6-II (solo cabe con D ≤ 4): 18 formas construidas, incluida 1⁻¹2⁸3³; 3 excluidas, 2 abiertas | comprobado por código |
 
 ## 1. Lo básico
 
@@ -115,7 +115,7 @@ la forma 1⁻¹2⁸3³ no se realiza en ninguna D ≤ 6. Hay una comprobación i
 bruta (`r250_brute_force`): sí existen redes sin raíces de det 432, pero su 2-parte es siempre
 (ℤ/4)², nunca 𝔽₄².
 
-**Con Z6-II la forma sí existe** (R255). Allí B3 también tiene parte derecha, deja de ser rígido
+**Con Z6-II la forma sí existe** (R302). Allí B3 también tiene parte derecha, deja de ser rígido
 y no tiene que estar libre de raíces. El modelo es B1 = A2⊗D4 (rígido, sin raíces), con
 degeneraciones 8, 1, 8, 1, 8.
 
@@ -275,7 +275,7 @@ explícitos). Es un refuerzo de R208, no un mecanismo nuevo: H4⁺ sigue siendo 
 dimensión menos restringida, porque contiene todo lo que existe en D = 6, y la rigidez (la
 unicidad de 6A) aparece en D = 6.
 
-## 8. R255: el giro Z6-II
+## 8. R302: el giro Z6-II
 
 Con Z6-II, B1 es el único bloque rígido: la red invariante es solo izquierda, sin módulos. B2, B3
 y B6 tienen parte derecha. Resultado (`test_r255_z6ii_table`): **18 formas construidas**, entre
@@ -299,7 +299,7 @@ Ramos-Sánchez, Ratz, Vaudrevange y Wingerter, hep-th/0611095).
 
 **Nuestro** (sin búsqueda en la literatura): R250 (el argumento de la recta isótropa y el núcleo
 de peso 2), el censo completo (R251), la tabla de obstrucciones (R252), los 11 + 1 + 18 modelos
-explícitos (R253, R255) y la extensión de R208 a todas las formas (R254).
+explícitos (R253, R302) y la extensión de R208 a todas las formas (R254).
 
 ## 10. Lo que no está hecho
 

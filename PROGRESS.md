@@ -4,6 +4,26 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (quinta entrada) · Censo completo, verificaciones y simetría de los umbrales
+
+- **R250–R254, R302** (*comprobado por código*; claims #366–#371). 1⁻¹2⁸3³ imposible con el giro T⁴ (la única red de Eisenstein de
+  rango 6 y det 432, A2 ⊕ A2(2)², tiene raíces); sí existe con Z6-II. Censo: 23 formas en D = 4, 19 en D = 5, 6 (6 con P1), anidadas,
+  iguales para T⁴ y Z6-II. En D = 6 solo sobreviven 6A y 1⁵2⁵3¹6¹ (con P1, solo 6A). Modelos explícitos nuevos en 4D: 1⁵2⁻⁴3¹6⁴,
+  1⁴2¹3⁻⁴6⁵, 1⁷2⁻⁵3⁻⁵6⁷. H4⁺ fuerza D = 4 para toda forma generalizada (refuerza R208), pero sigue siendo una elección. **La dimensión
+  con modelo único es 6, no 4.** Idea por comprobar: los ángulos de Z6-II (1/6, 1/3, 1/2) son los tres pesos del canal C.
+- **R265–R269** (verificación independiente de R218–R220). Todo CONFIRMADO: red, polinomio característico, ajuste de niveles,
+  degeneraciones 4, 1, 128, 1, 4, sin raíces, n_V = 7, n_H = 80, sin U; det 1296 de R219.
+- **R288–R289.** Ningún CY candidato da un dual de R195 con red U ⊕ D4(−3); R220 no admite dual K3-fibrado estándar (D4 ⊕ U(2)² no se
+  escribe como U ⊕ M).
+- **R294–R295.** La anulación del umbral del plano 3 vale a todo nivel (cotas de Sturm, aritmética exacta). Simetría: un automorfismo
+  diagonal por bloques (1, σ₁, σ₂, σ₃, 1) que incluye la conjugación de carga de E6 (no está en el grupo de Weyl; por eso R235 no la vio).
+  Débil − Y: ningún automorfismo de red; solo una identidad de peso 11 entre copias.
+- **R296–R297.** Grupos de los modelos Gepner D = 6 (R190): A (4,4,4) E7 × E6 × SU(4) × U(1)² (rango 18), B E7 × SO(16) × U(1)², A
+  (1,10,10) E7 × E6 × SU(3) × U(1)². B conocidos (Honecker–Trapletti IVc); los dos A probablemente nuevos.
+- **R298–R299** (verificación de R195/R197 por enumeración directa). CONFIRMADOS (θ² y fase θ³ fijados por la anomalía 6D).
+- **R300–R301.** Puntos especiales de R220: hasta SO(8) × SU(3) o SU(2)³ × Sp(6); el punto de construcción de R220 es especial (n_V = 19,
+  n_H = 92). El punto D6³ de R219 se confirma en 6D.
+
 ## 18 de diciembre de 2026 (cuarta entrada) · Verificaciones, Lean y cierre de umbrales
 
 - **Lean** (*demostrado en Lean*): R260–R263 (`K3Census.lean`: ψ(N) = suma de divisores iff N libre de cuadrados; 24/ψ(6) = 2; sumas de

@@ -961,4 +961,11 @@ your memory, and other models read it.
   - Novelty: R270–R274.
   - R117: obstructions only (R275–R277).
   - verify-unif: all CONFIRMED (R280–R284).
+- 8-agent burst, part 2 (integration47):
+  - core-9 (census; the unique-model dimension is 6, not 4). Its R255 was renumbered to R302 because of an ID clash.
+  - verify-h4 and verify-r195: all CONFIRMED.
+  - k3-fibration: no standard dual.
+  - r255-sturm: all-level proof plus the symmetry.
+  - r190-groups: 2 known, 2 likely new.
+  - r220-points.
 

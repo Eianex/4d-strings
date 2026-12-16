@@ -2385,3 +2385,51 @@ depends_on = ["R188", "R195", "R208", "R218"]
 claim_issue = 340
 assumptions = ["generic point of moduli", "S,T modular-trace machinery of R195 with the left bosons changed"]
 evidence = ["tests/test_core_h4.py::test_rootless_d4_model_with_negative_internal_trace", "notes/core-h4.md"]
+
+[[result]]
+id = "R225"
+title = "String-scale unification at P2 (k_Y = 5/3, M_string = g 5.27e17 GeV, alpha_string fixed by alpha_em): the MSSM gives sin^2 theta_W = 0.218 and alpha_s = 0.235 (two loops, M_SUSY = 1 TeV); adding the light vector-like Q + Qbar pair of R175 fixes alpha_s only with M_Q ~ TeV (sin^2 0.294) or sin^2 only with M_Q ~ 1e14-1e15 GeV (alpha_s ~ 0.19): no M_Q fits both"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 342
+depends_on = ["R175"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Kaplunovsky relation M_string = g * 5.27e17 GeV (hep-th/9205070) with no large string threshold corrections", "two-loop gauge RGEs with top Yukawa, step thresholds, all superpartners at M_SUSY in 1-10 TeV, DR-bar to MS-bar at M_SUSY", "tolerance (0.002, 0.005) on (sin^2 theta_W, alpha_s)"]
+evidence = ["tests/test_astra_line11.py::test_mssm_betas", "tests/test_astra_line11.py::test_q_pair_betas", "tests/test_astra_line11.py::test_mssm_string_mismatch", "tests/test_astra_line11.py::test_one_loop_matches_closed_form", "tests/test_astra_line11.py::test_q_pair_alone_cannot_fit", "notes/astra-line11.md"]
+
+[[result]]
+id = "R226"
+title = "P2 vacuum thresholds: the FI term fixes <phi>/M_string = 0.11-0.71 (Tr Q_A drops out given the D-flat weights); all 1353 rule-passing mass monomials to degree 8 give (tropical, O(1) coefficients) 125 heavy masses from 1.2e10 GeV to M_string; their thresholds shift alpha_i^-1(M_Z) by (16.9, 17.2, 11.5): Delta_3 - Delta_2 = -5.7 (needed ~ +2.5, the 32 (1,2)_0 doublets dominate) and no perturbative solution (alpha_3^-1(M_Z) <= 0) with the Q pair light or heavy"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 343
+depends_on = ["R175", "R225"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "FI term xi = g^2 Tr Q_A M_Pl^2 / (192 pi^2) with canonical Kahler potential; operators suppressed by M_string (Planck suppression would give a ~0.6 GeV fractionally charged state, experimentally excluded)", "masses = tropical singular values (order of magnitude; generic O(1) coefficients)", "selection rules and F-flatness (degree 4) of R175"]
+evidence = ["tests/test_astra_line11.py::test_fi_normalisation", "tests/test_astra_line11.py::test_tropical_singular_values", "tests/test_astra_line11.py::test_edges_reproduce_r175_ranks", "tests/test_astra_line11.py::test_vacuum_thresholds_wrong_direction", "tests/data/astra_line11_p2_edges.json", "scripts/astra_line11_edges.py", "notes/astra-line11.md"]
+
+[[result]]
+id = "R227"
+title = "Scan of 400 D-flat neighbours of the R175 vacuum (random D-flat weights, O(1) coefficients, string-to-Planck vev normalisation, mass factor 1/10-10, M_SUSY 1-10 TeV, M_Q optimised): none reaches (sin^2 theta_W, alpha_s) within (0.002, 0.005); 332 have no perturbative solution, the rest give alpha_s >= 0.21 and sin^2 >= 0.243; the exotics' Delta_3 - Delta_2 is negative in every sample"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 344
+depends_on = ["R226"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "one-loop leading logs plus the MSSM two-loop offset; random sample (seed 1), not a proof over the whole cone; D-flat weights capped at 50", "no string threshold corrections (R228)"]
+evidence = ["tests/test_astra_line11.py::test_running_summary", "tests/test_astra_line11.py::test_dflat_cone_sample", "tests/data/astra_line11_running.json", "scripts/astra_line11_running.py", "notes/astra-line11.md"]
+
+[[result]]
+id = "R228"
+title = "DKL string thresholds at P2 (Z6-II: N = 2 sectors fix plane 3 (g^2, g^4) and plane 2 (g^3)): with geometric modular weights read off r_B, b'_a = -C(G_a) + sum T_a(R)(1 + 2 n_R) on plane 1 (no N = 2 sector) is not universal, (-6, -5, -5, -2, -2, -5, -5) for (SO(8), SU(2)_s, SU(3), SU(2)_t, SU(2)_h, SU(4), SU(4)'): the sign of the SM string thresholds cannot be read from the geometric formula in this lattice model"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 345
+depends_on = ["R175"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "modular weights n = r_B - 1 on a twisted plane, -r_B on an untwisted plane (Ibanez-Lust hep-th/9202046 for geometric T^6/Z_N); no oscillator states at P2", "the interpretation (non-geometric lattice model) is an idea to check"]
+evidence = ["tests/test_astra_line11.py::test_dkl_plane_one_not_universal", "notes/astra-line11.md"]

@@ -1114,4 +1114,8 @@ your memory, and other models read it.
   - Next: core-31.
 - core-30 (2e8d690, integration75), R600–R605: exact certified 3-family k_Y floors. E7 97/48; c52/c33 max 1 family; c48 239/30;
   su(4)₁ 1151/192; D4 + E7 + E8 impossible (2 families at 18/11). None fits ≤ 1.7. Next: core-32 (R520 colour points, the u^c filter).
+- astra-line19 (b1459a4, integration75), R530–R534:
+  - k_Y ≥ 2 on all 1098 pairs (exact); k_Y = 2 is one physical point (135 pairs); y = +1.21 gives at least 19/9.
+  - Charge audit: only 37/15 passes in the sample, with bad couplings.
+  - Next: astra-line21 (physical-charge floor on all pairs, or a Y-preserving hidden breaking).
 

@@ -1,6 +1,24 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, cuadragesimonovena entrada): el precio exacto de tres familias
+## Lo último (16 de diciembre, quincuagésima entrada): la línea de Astra, revisada entera: k_Y nunca baja de 2
+
+La línea de Astra tiene muchos modelos con tres familias: 1098 «pares» de elecciones. La pregunta era si alguno tiene el número de
+hipercarga dentro del presupuesto (entre 1,26 y 1,7). Ahora están **revisados los 1098, de forma exacta** (*comprobado por
+código*).
+
+- **Ninguno baja de k_Y = 2.** El 2 aparece en 135 pares, pero todos son en realidad el mismo modelo visto de formas distintas: dan
+  exactamente los mismos números.
+- **El 2 viene de dos partes.** 1/3 viene de que los tres dobletes de quarks salen del mismo sitio, y 5/3 de la parte «oculta» del
+  modelo. La primera parte está entendida; la segunda solo se ve en los datos.
+- **La regla de la carga entera** (las partículas libres nunca tienen carga fraccionaria, un hecho experimental) descarta casi
+  todo. De 9806 soluciones revisadas en una muestra, solo una la cumple, con **k_Y = 37/15 ≈ 2,47**. En ella todas las cargas
+  fraccionarias quedan encerradas por fuerzas ocultas, como los quarks dentro del protón. Pero con ese valor las intensidades de las
+  fuerzas no se parecen a las medidas.
+
+Junto con el cálculo exacto de la línea núcleo, el resultado de hoy es coherente: **con tres familias, el precio de la hipercarga
+siempre supera el presupuesto en los modelos estudiados**. Las dos líneas llegan al mismo muro.
+
+## 16 de diciembre (cuadragesimonovena entrada): el precio exacto de tres familias
 
 Hasta ahora los números de k_Y para tres familias salían de búsquedas con límite de tiempo, que pueden pasar por alto la mejor
 opción. Esta vez hemos calculado el **precio mínimo exacto**, sin límites, en seis puntos. El truco es que el número de familias

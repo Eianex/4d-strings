@@ -4,6 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (quincuagesimotercera entrada) · Línea de Astra, parte 19: k_Y ≥ 2 en los 1098 pares; con cargas físicas, 37/15
+
+- **R530** (*comprobado por código, exacto*; #567). **El suelo k_Y ≥ 2 vale para los 1098 pares con y > 0**: ninguna búsqueda
+  baja de 2, así que 5/3 (lo que pide el MSSM) y 1,26 (lo que pide el SM solo) quedan descartados en esta clase. k_Y = 2 aparece en
+  al menos 135 pares, todos con y = +0,38 y el mismo reparto entre las copias de E6 (0 + 1/3 + 5/3 + 0). Son un solo punto físico:
+  los 12 comprobados dan exactamente los números de R474.
+- **R531** (*comprobado por código, exacto*; #568). En los 450 pares con y = +1,21 no hay k_Y = 2: el mínimo es 19/9 (x = +0,83,
+  sin²θ_W = 0,197, α_s = 0,39).
+- **R532** (*argumento físico + código*). Razón parcial del suelo: los tres dobletes de quark viven solo en la copia 1, lo que
+  fuerza ≥ 1/3 ahí. El resto del suelo (≥ 5/3 de las copias ocultas) solo se ve en los datos; las cotas con pocas partículas dan
+  como mucho 1.
+- **R533–R534** (*comprobado por código, exacto en lo auditado*; #569). Auditoría de cargas de todas las soluciones: con k_Y = 2
+  siempre hay ≥ 43 cargas libres de ±1/2, y con 19/9 siempre hay ≥ 63 cargas libres fraccionarias. De 9806 soluciones con k_Y < 5/2
+  en la muestra de 38 pares, **solo una pasa: k_Y = 37/15** en el par R471, con todas las cargas fraccionarias confinadas por
+  SU(3) × SU(5) × SU(5) ocultos. Pero sus acoplos fallan: sin²θ_W = 0,175 con MSSM y α_s no perturbativo.
+- Siguiente: el suelo con cargas físicas en los 1098 pares (búsqueda hasta 5/2 con auditoría), o rupturas ocultas que conserven Y y
+  rescaten k_Y = 2.
+
 ## 16 de diciembre de 2026 (quincuagesimosegunda entrada) · Núcleo, parte 30: suelos exactos de k_Y para tres familias; ninguno cabe en el presupuesto
 
 - **Método** (*comprobado por código; búsqueda exacta y completa, sin límites*). El índice solo cambia cuando un multiplete cae justo

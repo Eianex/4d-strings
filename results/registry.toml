@@ -1397,6 +1397,69 @@ evidence = ["tests/test_hidden_neutral_scan.py::test_mod_three_copy0_examples", 
 slow_evidence = ["tests/test_hidden_neutral_scan.py::test_whole_scan", "tests/test_three_family_shift.py::test_whole_two_copy_scan"]
 
 [[result]]
+id = "R118"
+title = "The R116 counts are reproducible: the 2436 stage-2 records (tests/data/r116_candidates.txt) give 276 points with an exact SM hypercharge and every hidden group unbroken, 312 readings (264 + 48 x 2), k_Y in {35/3 (144), 2 (72), 3 (48), {5/3, 17/3} (48)}, 48 k_Y = 5/3 points, 12 with copy 0 unshifted; a fast subset and (slow) every record recomputed from scratch with scripts/hidden_neutral_stage2.py; correction: (s, t) = (-3, -3) has 36 such points (72 readings), not 72"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 301
+depends_on = ["R116"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Same criteria as R116 (strict criterion, chiral index, twisted traces float64 rounded, tol 1e-6); the stored records come from the R116 scratch run and are checked against a recomputation"]
+evidence = ["tests/test_astra_line9.py::test_r116_counts_from_records", "tests/test_astra_line9.py::test_r116_records_recomputed", "tests/test_astra_line9.py::test_r116_counts_recomputed", "tests/test_astra_line9.py::test_k53_points_at_y0_zero", "tests/data/r116_candidates.txt", "notes/astra-line9.md"]
+slow_evidence = ["tests/test_astra_line9.py::test_r116_counts_recomputed"]
+
+[[result]]
+id = "R119"
+title = "At the k_Y = 5/3 point P2 the full massless spectrum (vector-like states included, 110 irreps) has SM-charged states chiral under SU(2)_t, the hidden SU(2) and both hidden SU(4)'s, so no vev respecting any of them leaves exactly 3 SM families: the unique minimal breaking is SU(2)_t x SU(2)_h x SU(4) x SU(4)' (SO(8) may stay); the families are Q = 1 + 2_t, u^c = e^c = 1 + 2_h, d^c = L = 1 + 4 - 2 (mixing both SU(2)'s): the extra SU(2) is a partial horizontal symmetry that must be broken"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 302
+depends_on = ["R116", "R118"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Massless spectrum from niemeier_e6_shift.all_sectors (twisted traces float64 rounded, tol 1e-6); index argument: a mass term invariant under a kept group pairs an irrep only with its conjugate (exact, all orders, perturbative)"]
+evidence = ["tests/test_astra_line9.py::test_p2_index_obstruction", "tests/test_astra_line9.py::test_p2_families_and_cubic_yukawas", "src/strings4d/exotic_masses.py", "notes/astra-line9.md"]
+
+[[result]]
+id = "R175"
+title = "P2 vacuum: 33 vevs of SM x SO(8) singlets with Y = 0, exactly D-flat with the anomalous-U(1) FI term cancelled, one vev per multiplet of the broken groups, no F-source passing gauge, twist and H-momentum rules up to degree 4; SU(2)_t, SU(2)_h and both SU(4)'s broken; every fractionally charged exotic (72 + 8 + 32) pairs up by degree 8 (generic rank); light: 3 families, exactly one Higgs pair, one extra vector-like quark-doublet pair"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 303
+depends_on = ["R119"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Selection rules: gauge invariance, Z6 twist, exact H-momentum for cubic terms and the three right-lattice symmetry rules (rule B every monomial, A without g^3, C without g^2/g^4) at higher degree; no fixed-point rules; 'allowed' does not mean a non-zero coefficient", "Generic (structural) rank with independent coefficients, also for copies with equal quantum numbers", "F-flatness only to degree 4 (sets F-flat to degree 6 reached at best 102/127 of the mass rank); vevs found by a random greedy search, maximal at degree 4"]
+evidence = ["tests/test_astra_line9.py::test_p2_vacuum_flat", "tests/test_astra_line9.py::test_p2_vacuum_masses", "tests/test_astra_line9.py::test_p2_light_higgs_top_coupling", "tests/test_astra_line9.py::test_right_symmetry_scalars_on_this_lattice", "tests/test_astra_line9.py::test_rules_calibration", "tests/data/astra_line9_p2_vacuum.json", "scripts/astra_line9_vacua.py", "notes/astra-line9.md"]
+slow_evidence = ["tests/test_astra_line9.py::test_p2_vacuum_masses"]
+
+[[result]]
+id = "R176"
+title = "The 12 k_Y = 5/3 points with copy 0 unshifted all have hidden SO(8) x SU(2) x SU(4) x SU(4), the same unique minimal breaking for exactly 3 light families (other visible SU(2), hidden SU(2), both SU(4)'s) and P2's family pattern; no cubic up-type Yukawa with all groups unbroken"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 304
+depends_on = ["R119"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Index argument only: no vacuum searched at the other 11 points; the exotic content differs in detail (four variants)"]
+evidence = ["tests/test_astra_line9.py::test_k53_y0_zero_same_pattern", "notes/astra-line9.md"]
+slow_evidence = ["tests/test_astra_line9.py::test_k53_y0_zero_same_pattern"]
+
+[[result]]
+id = "R177"
+title = "P2 Yukawas: with every group unbroken no Q u^c H_u term is gauge invariant at order 3 (down-type and lepton cubic terms exist, one untwisted U1 U2 U3); in the R175 vacuum the light H_u (g^4 sector, no mass term to degree 8) couples to the top first at degree 4 (one vev insertion)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 305
+depends_on = ["R175"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Same selection rules as R175; lowest degree over all choices of the light fields; coefficients not computed"]
+evidence = ["tests/test_astra_line9.py::test_p2_families_and_cubic_yukawas", "tests/test_astra_line9.py::test_p2_light_higgs_top_coupling", "tests/data/astra_line9_p2_vacuum.json", "notes/astra-line9.md"]
+
+[[result]]
 id = "R120"
 title = "Intrinsic-4D core question without geometry: light-cone anomaly (24 left, 12 right), spectral-flow GSO and the R039 chiral-ring channel 1/6 + 1/3 = 1/2 allow D = 2, 4, 6, 8 with label order N in 6Z on the right, and P1 left permutations give D in {26, 10, 8, 6, 4}: the frame alone does not select D"
 owner = "opus-5.5-high"

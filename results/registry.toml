@@ -1876,3 +1876,86 @@ depends_on = ["R151", "R172", "R173"]
 claim_issue = 294
 assumptions = ["CFIV index hep-th/9204102 and its N = 2 threshold role (Harvey-Moore hep-th/9510182), literature"]
 evidence = ["notes/k3-narain.md"]
+
+[[result]]
+id = "R185"
+title = "CHL Z6 on Leech + E8(-1): g = M24 permutation 6A (frame 1^2 2^2 3^2 6^2) plus an order-6 CHL shift; Leech and the rank-16 coinvariant lattice are rootless; fixed lattices (8,1296), (12,729), (16,256) give NSV degeneracies 1 in every sector, lift of order 6, level matching in all sectors; l_2 = l_3 = 4 so five U's split off (Nikulin); 4D N = 4 with 6 vector multiplets, rank 12, twisted sectors massive at generic moduli (reproduces the known CHL Z6)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R173"]
+claim_issue = 306
+assumptions = ["Nikulin cor. 1.13.5 (U splits off an even indefinite lattice of rank >= 3 + l), literature", "Narain-Sarmadi-Vafa level-matching criteria (literature, NPB 288 (1987) 551, not reread)"]
+evidence = [
+  "tests/test_rootless_six_a.py::test_chl_z6_on_leech",
+  "notes/rootless-6a.md",
+  "arXiv:hep-th/9506048",
+  "arXiv:1504.07260",
+  "arXiv:0907.1410",
+]
+
+[[result]]
+id = "R186"
+title = "With a rootless parent m_1 is a conjugacy invariant (Aut(V_L) = torus . O^(L), Dong-Nagatomo): m_1 = Tr(g | left weight-one currents) at a generic point = 2 for Leech 6A (powers 2, 6, 8, 6, 2, 24), versus 26 for the R170 parent; at special CHL loci the 12 norm-1 vectors of Lambda_g^* all satisfy g a = -a, so mixed roots form SU(2)^2 swapped by an outer automorphism with Cartan trace 0 (single-pair loci; multi-pair loci not checked)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R173", "R185"]
+claim_issue = 307
+assumptions = ["Dong-Nagatomo structure of Aut(V_L), arXiv:math/9808088 (literature)"]
+evidence = [
+  "tests/test_rootless_six_a.py::test_m1_is_the_weight_one_twining_trace",
+  "tests/test_rootless_six_a.py::test_mixed_roots_only_from_the_minus_one_eigenspace",
+  "notes/rootless-6a.md",
+  "arXiv:math/9808088",
+]
+
+[[result]]
+id = "R187"
+title = "Even with a rootless parent A2 is a selection: the same 6A CHL model exists in D = 4, 5, 6 (five invariant U's), with m_1 = 2 fixed; for D > 4 the internal twist 1^-2 2^2 3^2 6^2 is not a permutation, so R134's chain holds only inside H4; invariant A2: D - 2 = Tr(g | weight-one currents) at a generic point"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R134", "R185", "R186"]
+claim_issue = 308
+assumptions = ["Nikulin cor. 1.13.5 (literature)", "D = 6 model = 6D CHL Z6 / IIA on K3 with symplectic Z6 (6A in M23), physical argument"]
+evidence = [
+  "tests/test_rootless_six_a.py::test_chl_z6_on_leech",
+  "notes/rootless-6a.md",
+]
+
+[[result]]
+id = "R188"
+title = "Explicit even self-dual Gamma^{22,6} glued from D4(3) (g=-1), A2xD4 (g=omega), A2x(U+U(2)) (g=rho60, signature (4,4)) and D4+U(3)^2 (g=1): left 6A on the 22 internal bosons, right rotation (1/6,-1/6,0), level matching in all sectors and GSO classes, lambda.g^3 lambda even, NSV degeneracies 2, 1, 8, 1, 2; the rigid left part Gamma ∩ (Phi2+Phi3) = D4(3)+A2xD4 has no roots"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R170", "R173"]
+claim_issue = 309
+assumptions = ["Narain-Sarmadi-Vafa / Vafa level-matching criteria (literature, not reread)"]
+evidence = [
+  "tests/test_rootless_six_a.py::test_blocks_are_automorphisms_and_twisted_blocks_rootless",
+  "tests/test_rootless_six_a.py::test_rotation_model_is_even_self_dual_with_6a_left_and_right_rotation",
+  "tests/test_rootless_six_a.py::test_rotation_model_level_matching_and_nsv",
+  "tests/test_rootless_six_a.py::test_rotation_model_twisted_part_has_no_roots",
+  "notes/rootless-6a.md",
+]
+
+[[result]]
+id = "R189"
+title = "Partial massless spectrum of the R188 model at a generic point: U(1)^6 left (n_V = 7 with S), 2 untwisted hypers, 4 hypers from theta + theta^5; unprojected left-massless states 30 (theta^2, theta^4: 6 oscillators + 24 momenta D4/3) and 64 (theta^3); projections open; rootless twisted part means it is not a disguised gauge-shift orbifold"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R188", "R186"]
+claim_issue = 310
+assumptions = ["standard hyper counting for twisted sectors coprime to 6 (physical argument)", "generic moduli"]
+evidence = [
+  "tests/test_rootless_six_a.py::test_rotation_model_twisted_massless_left_states",
+  "notes/rootless-6a.md",
+]

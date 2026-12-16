@@ -1,6 +1,24 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, quinta entrada): el censo completo, y el 4 sigue sin salir solo
+## Lo último (18 de diciembre, sexta entrada): la regla «un plano por peso» era una forma de mirar, no una propiedad
+
+Las seis direcciones extra se pueden ver como tres planos, y el giro del modelo rota cada plano por una fracción de vuelta completa:
+1/6, 1/3 y 1/2 (la suma es 1/6 + 1/3 + 1/2 = 1, una vuelta entera, que es lo que deja una supersimetría en 4 dimensiones). La parte
+anterior pedía además una condición más fina, «L», para que el 4 saliera del lado derecho de la cuerda.
+
+Ahora sabemos que esa condición no dice nada del modelo físico. Hay 19 683 maneras de escribir el mismo giro, y se diferencian solo en
+pequeños desplazamientos que la teoría no puede distinguir. Es como describir la misma rotación de un cubo desde otra esquina: el cubo
+no cambia. L se cumple en 1458 de esas descripciones y falla en las demás, así que solo depende del punto de vista. Lo que sí tiene
+contenido son los ángulos 1/6, 1/3 y 1/2, y elegirlos sigue siendo una decisión nuestra (*comprobado por código, con un paso
+apoyado en un argumento físico estándar*).
+
+También se contaron las partículas del modelo en 4 dimensiones. En un punto genérico hay 196 tipos de partículas de materia, pero
+cada carga q viene con su opuesta −q, así que el número neto de familias es cero, sin copias del Modelo Estándar (*comprobado por
+código*). En un punto especial (el punto de Gepner) aparecen muchas más fuerzas (72 bosones gauge) y 434 tipos de materia, y la materia
+sí distingue izquierda de derecha. Si ahí las anomalías se cancelan y cuántas familias salen sigue abierto: es lo siguiente que se
+calcula.
+
+## 18 de diciembre (quinta entrada): el censo completo, y el 4 sigue sin salir solo
 
 **Lo básico.** Para saber si el 4 es especial, contamos todas las formas posibles de giro (con primos 2 y 3) que dan modelos
 consistentes sin atajos, dimensión a dimensión.

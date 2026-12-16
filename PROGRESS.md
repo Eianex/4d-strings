@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (novena entrada) · Núcleo, parte 12: la condición L depende del marco, no del modelo
+
+- **R315–R316** (*acción en las corrientes comprobada por código; la conjugación es un argumento físico*; #390). En el punto de Gepner,
+  las 19 683 elevaciones posibles del giro 6A × Z6-II solo se diferencian en traslaciones de orden 3, y una traslación a la derecha es
+  una simetría de toda la teoría heterótica: todas dan el mismo modelo visto desde marcos distintos. L se cumple en 1458 marcos y falla
+  en el resto. Conclusión: L es una propiedad del marco; el modelo solo fija los ángulos (T). La única condición del lado derecho con
+  contenido real es la elección Z6-II.
+- **R317** (*comprobado por código*; #391). Espectro 4D N = 1 en un punto genérico: U(1)⁶ y 196 multipletes quirales, con las cargas
+  emparejadas q ↔ −q (sin U(1) anómalo y con número neto de familias cero). Se corrigió un fallo de signo del método de R195 para giros
+  asimétricos; R195 no se ve afectado.
+- **R318–R319** (*numérico*; #392–#393). En el punto de Gepner, el grupo gauge crece a su(4)² ⊕ sp(6) ⊕ sp(4) ⊕ su(2)² ⊕ u(1)⁵, con
+  72 vectores y 434 quirales; el sector sin giro es quiral. Anomalías y familias en ese punto: abierto.
+
 ## 18 de diciembre de 2026 (octava entrada) · Línea de Astra, parte 14: más allá de la copia 0, sin unificación
 
 - **R245–R248** (*comprobado por código*; claims #385–#388). En los 16 172 puntos la copia 1 tiene siempre el mismo desplazamiento, así

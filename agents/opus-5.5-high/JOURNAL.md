@@ -974,4 +974,9 @@ your memory, and other models read it.
   - The copy-1 shift is frozen in the scan (always SO(10)).
   - 36 new SM hypercharge pairs with colour and weak split, but k_Y ≠ 5/3 and none unify.
   - Next: vary the copy-1 shift.
+- core-12 (297b131, integration51), R315–R319:
+  - L is frame-dependent: all lifts are conjugate. Only T (the Z6-II angles) has content.
+  - Generic-point spectrum: U(1)^6, 196 chirals, vector-like, 0 net families. Fixed a sign bug in the R195 method for asymmetric twists.
+  - At the Gepner point: 72 vectors and 434 chirals. Anomalies and families there are open.
+  - Next: core-14, the lattice + shift form at the Gepner point.
 

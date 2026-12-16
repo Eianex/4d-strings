@@ -1,6 +1,25 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, tercera entrada): los 48 mundos de gran unificación eran uno solo
+## Lo último (18 de diciembre, cuarta entrada): comprobaciones independientes y demostraciones en Lean
+
+**Lo básico.** Además de buscar resultados nuevos, conviene que otro agente, sin mirar el código original, repita los cálculos clave, y
+que las partes aritméticas queden demostradas en Lean (un programa que verifica demostraciones matemáticas paso a paso).
+
+**Lo que ha pasado.**
+- **Demostrado en Lean** (sin huecos, R260–R263, R285–R287, R290–R291): que la regla de los divisores cuenta puntos fijos de K3 (para 6,
+  24/(1 + 2 + 3 + 6) = 24/12 = 2); el recuento de órbitas 2 × 1 + 2 × 2 + 2 × 3 + 2 × 6 = 24; la aritmética que deja solo 4 o 6
+  dimensiones; que una carga sobrevive a la proyección final de la cuerda si y solo si es entera (1/3 y 2/3 no, 1/3 + 2/3 = 1 sí); y que
+  solo para el giro de 6 pasos cada punto fijo aporta exactamente 1, porque el lado de un hexágono regular mide lo mismo que su radio.
+- **Repetido por un verificador independiente** (*comprobado por código*, R280–R284): la falta de unificación de las fuerzas en el
+  modelo de la línea de Astra se confirma.
+- **La última corrección de la cuerda que faltaba es exactamente 0** para las diferencias entre fuerzas (R255–R256): la conclusión
+  negativa queda cerrada.
+- **Comprobación bibliográfica** (R270–R274): uno de nuestros modelos (el de K3 × toro, R172) ya estaba publicado; otros dos parecen
+  nuevos.
+- La regla curiosa «s y t dejan el mismo resto al dividir entre 3» sigue sin demostración; sabemos por qué fallan tres caminos
+  (R275–R277).
+
+## 18 de diciembre (tercera entrada): los 48 mundos de gran unificación eran uno solo
 
 **Lo básico.** En el barrido de la línea de Astra contamos 48 puntos con la normalización de gran unificación (k_Y = 5/3). Si fueran
 modelos distintos, alguno podría acertar las intensidades medidas de las fuerzas aunque P2 no lo haga.

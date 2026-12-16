@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (cuarta entrada) · Verificaciones, Lean y cierre de umbrales
+
+- **Lean** (*demostrado en Lean*): R260–R263 (`K3Census.lean`: ψ(N) = suma de divisores iff N libre de cuadrados; 24/ψ(6) = 2; sumas de
+  órbitas = 24; censo D ∈ {4, 6, 8} → {4, 6} → 4 bajo C y H4⁺), R285–R287 (`GsoLemma.lean`: carga sobrevive a la GSO iff entera; etiqueta
+  = 6h = 3q; D − 2 ≤ m₁ para toda forma), R290–R291 (`LefschetzSix.lean`: |1 − e^{iπ/3}| = 1; contribución unidad por punto fijo iff
+  N = 6; corrección: «(24/ψ(N))/|1 − ζ_N|² = 2 iff N = 6» es falso, vale 2 también para N = 2, 3, 4).
+- **R255–R256** (*comprobado por código*). La constante del plano 3 (R235) es exactamente 0 en las diferencias hasta nivel 5; el valor
+  común −3,656 solo desplaza α_string. R235 queda superado.
+- **R270–R274** (*bibliografía*). R172 ya publicado (Nazaroglu 1309.6404; Stieberger hep-th/9807124). R188/R195/R197 y R218/R220
+  probablemente nuevos; existen CY con (7, 31) y (7, 79) para un dual IIA (falta comprobar fibración K3).
+- **R275–R277.** R117 sin prueba estructural: solo vale para la suma de sectores; la trialidad de SO(8) no es el mecanismo; la vía de
+  anomalías lo reduce a los leptones.
+- **R280–R284** (verificación independiente). Confirmados R225, los b y b′, el SO(10) de g³ y los Δ necesarios.
+
 ## 18 de diciembre de 2026 (tercera entrada) · Línea de Astra, parte 13: los 48 puntos con k_Y = 5/3 son un solo modelo
 
 **Resultados** (`notes/astra-line13.md`; claims #359–#361; *comprobado por código*).

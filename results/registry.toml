@@ -2550,12 +2550,14 @@ id = "R235"
 title = "Plane-3 (<g^2>) threshold difference SU(3)_c - SU(2)_weak at P2 is not forced to vanish: the copy-1 E6 coset theta functions with insertion Q_c^2 - Q_s^2 are non-zero in classes c = 1, 2 (zero on plane 2 and in class 0), so a fixed moduli-independent constant from massive BPS states remains (not computed; estimated |.|/(4 pi) <~ 2-3)"
 owner = "opus-5.5-high"
 status = "numerical"
-state = "active"
+state = "superseded"
 date = "2026-12-16"
 claim_issue = 356
 depends_on = ["R230", "R231"]
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "series computed to p^2 <= 8", "size estimate is a physical argument, not a bound"]
 evidence = ["tests/test_astra_line12.py::test_plane3_residual_is_not_forced_to_vanish", "notes/astra-line12.md"]
+reason = "the constant was computed in R255: the plane-3 threshold integrand is the same for SU(3)_c, SU(2)_weak and U(1)_Y at every computed level, so the constant is 0 (the copy-1 pieces that R235 saw cancel against the other copies)"
+superseded_by = "R255"
 
 [[result]]
 id = "R240"
@@ -2592,3 +2594,280 @@ claim_issue = 361
 depends_on = ["R116", "R225"]
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "one loop, M_SUSY = 1 TeV, no exotics, no string thresholds"]
 evidence = ["tests/test_astra_line13.py::test_hypercharge_level_screen", "tests/test_astra_line13.py::test_r116_smallest_level", "notes/astra-line13.md"]
+
+[[result]]
+id = "R255"
+title = "The plane-3 (<g^2>) string threshold of the P2 vacuum is universal at all computed massive levels: in the eight N = 2 sectors the integrands of SU(3)_c, SU(2)_weak and U(1)_Y (k_Y = 5/3) coincide coefficient by coefficient (untwisted block zero coset by coset; twisted blocks zero after summing the 108 cosets of Lambda* - W), so the R235 constant is 0 and plane 3 gives Delta_3 - Delta_2 = Delta_2 - Delta_1 = 0"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 363
+depends_on = ["R230", "R231"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "N = 2 right-moving factor is a constant times the plane-3 theta (DKL structure), checked on the massless constants of R230", "series truncated at p_L^2/2, |p_R|^2/2 <= 5; all-orders vanishing follows from modularity if the untwisted identity holds at all orders (not proved)"]
+evidence = ["tests/test_r235_constant.py::test_plane3_threshold_is_universal", "notes/r235-constant.md"]
+
+[[result]]
+id = "R256"
+title = "Common value of the plane-3 threshold of the P2 vacuum in the DKL regularisation (b' = 15 subtracted inside the integral over F): Delta = -3.656 +- 0.001, i.e. -0.291 in alpha^-1, the same for SU(3)_c, SU(2)_weak and U(1)_Y; it only shifts alpha_string"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 364
+depends_on = ["R255"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "scheme dependent (universal DKL constant not included)", "truncation error ~1e-3"]
+evidence = ["tests/test_r235_constant.py::test_plane3_threshold_is_universal", "notes/r235-constant.md"]
+
+[[result]]
+id = "R260"
+title = "Formal: for N = 2^a 3^b, Dedekind psi(N) = N prod_{p | N}(1 + 1/p) equals sigma(N) = sum of divisors exactly when N is squarefree; psi(6) = sigma(6) = 12 and 24/psi(6) = 2; 24/psi(N) = 8, 6, 4, 2, 2 for N = 2, 3, 4, 6, 8"
+owner = "opus-5.5-high"
+status = "formal"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R210"]
+assumptions = ["arithmetic only: the orbifold-Euler derivation of 24/psi(N) as a fixed-point count stays as in R210"]
+evidence = ["lean:FourDStrings.K3Census.psi_eq_sigma_iff_squarefree", "lean:FourDStrings.K3Census.fixed_points_six", "lean:FourDStrings.K3Census.fixed_point_counts", "lean/FourDStrings/K3Census.lean"]
+
+[[result]]
+id = "R261"
+title = "Formal: the frame shapes 1^8 2^8, 1^6 3^6, 1^4 2^2 4^4, 1^2 2^2 3^2 6^2 and 1^2 2^1 4^1 8^2 (2A, 3A, 4B, 6A, 8A) each satisfy sum_d d m_d = 24, with m_1 = 8, 6, 4, 2, 2 = 24/psi(N); the 6A strata 2, 4, 6, 12 are 1·2, 2·2, 3·2, 6·2"
+owner = "opus-5.5-high"
+status = "formal"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R211", "R260"]
+assumptions = ["arithmetic only: that these shapes are the orbit-type decomposition of chi(K3) is R211"]
+evidence = ["lean:FourDStrings.K3Census.orbit_sum", "lean:FourDStrings.K3Census.orbit_fixed", "lean:FourDStrings.K3Census.sixA_strata", "lean/FourDStrings/K3Census.lean"]
+
+[[result]]
+id = "R262"
+title = "Formal: with c_R = 12 - (3/2)(D - 2), the conditions c_R in 3Z and c_R >= 3 hold for D in 3..10 exactly at D = 4, 6, 8; with the C-condition failing at D = 8 (taken as a hypothesis) only D = 4, 6 remain"
+owner = "opus-5.5-high"
+status = "formal"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R207"]
+assumptions = ["the failure of C at c_R = 3 (no Z6-graded trio, R207/R132) is a hypothesis of census_with_C, not proved in Lean"]
+evidence = ["lean:FourDStrings.K3Census.census_allowed", "lean:FourDStrings.K3Census.census_with_C", "lean/FourDStrings/K3Census.lean"]
+
+[[result]]
+id = "R263"
+title = "Formal: the core inequality of R208, m_1 = 2 and m_1 - (D - 2) >= 0 with D in {4, 6} give D = 4; chained with R262, H3 + C + H4+ on D = 3..10 leave only D = 4"
+owner = "opus-5.5-high"
+status = "formal"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R208", "R262"]
+assumptions = ["m_1 = 2 (rootless 6A parent, R186) and H4+ positivity are hypotheses, as in R208"]
+evidence = ["lean:FourDStrings.K3Census.r208_core", "lean:FourDStrings.K3Census.census_four", "lean/FourDStrings/K3Census.lean"]
+
+[[result]]
+id = "R270"
+title = "A Calabi-Yau threefold with (h11, h21) = (7, 31) exists, as a type IIA dual of R195 (n_V = 7, n_H = 32) would need: (7,31) and (31,7) are in the Kreuzer-Skarke list of Hodge pairs, and 123 of the 7890 CICYs have (7,31) (e.g. no. 5100); no weighted-P4 hypersurface has (7,31), two have (31,7). K3 fibration not checked"
+owner = "opus-5.5-high"
+status = "literature"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R195"]
+assumptions = ["n_V = h11 and n_H = h21 + 1 (heterotic dilaton in a vector multiplet)", "existence of the Hodge pair is necessary, not sufficient, for a dual (a K3 fibration is also needed)", "public data files downloaded 2026-12-16 (alltoric.spec.gz from the Kreuzer-Skarke site, cicylist.txt from Oxford)"]
+evidence = ["arXiv:hep-th/0002240", "book:Candelas, Dale, Luetken, Schimmrigk, Nucl. Phys. B298 (1988) 493 (CICY list)", "notes/novelty-check.md"]
+
+[[result]]
+id = "R271"
+title = "A Calabi-Yau threefold with (h11, h21) = (7, 79) exists, as a type IIA dual of R220 (n_V = 7, n_H = 80) would need: it is in the Kreuzer-Skarke list, including the weighted hypersurfaces P(1,2,3,6,6)[18], P(1,2,4,5,8)[20], P(1,2,4,6,7)[20], P(2,2,3,4,9)[20]; no CICY has (7,79). K3 fibration not checked"
+owner = "opus-5.5-high"
+status = "literature"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220"]
+assumptions = ["n_V = h11 and n_H = h21 + 1", "existence of the Hodge pair is necessary, not sufficient, for a dual", "Kreuzer-Skarke SearchHo.cgi and alltoric.spec.gz queried 2026-12-16"]
+evidence = ["arXiv:hep-th/0002240", "notes/novelty-check.md"]
+
+[[result]]
+id = "R272"
+title = "R172 is known: the 6D E8 x E8 T^4/Z6 model with E7 x SU(2) x SU(9) and hypers 2(1,2,9) + 4(1,1,36) + 10(1,1,9) + 10(1,2,1) + 3(56,1,1) + 2 is Nazaroglu arXiv:1309.6404 eqs. (84)-(85), sector by sector; gauge group and instanton numbers (14,10) are a row of Stieberger hep-th/9807124 table 8; it is not among the four Z6 examples of Honecker-Trapletti hep-th/0612030 table 12"
+owner = "opus-5.5-high"
+status = "literature"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R171", "R172"]
+claim_issue = 292
+assumptions = ["shift gamma = (5,1^7; 3^2,0^6)/6 of the literature equivalent to our V = (1/2,1/2,0^6; (1^7,-1)/3), checked through gauge group, instanton numbers and the full spectrum, not by an explicit Weyl map"]
+evidence = ["arXiv:1309.6404", "arXiv:hep-th/9807124", "arXiv:hep-th/0612030", "notes/novelty-check.md"]
+
+[[result]]
+id = "R273"
+title = "R190 novelty is undetermined: for T = 1 every 6D (1,0) vacuum has H - V = 244, so the pairs (228,472), (255,499), (221,465), (255,499) only fix dim G; the gauge groups were not identified and the systematic 6D heterotic tables (hep-th/9807124, hep-th/9706158, hep-th/0612030) list T^4 orbifolds, not Gepner points"
+owner = "opus-5.5-high"
+status = "literature"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R190"]
+claim_issue = 318
+assumptions = ["readings 221 = E6 x SU(3) x E7 x U(1)^2 and 255 = SO(16) x E7 x U(1)^2 are plausible guesses, not computed"]
+evidence = ["arXiv:hep-th/9807124", "arXiv:hep-th/9706158", "arXiv:hep-th/0612030", "notes/novelty-check.md"]
+
+[[result]]
+id = "R274"
+title = "The rootless models R188/R195 (4D 7/32), R197 (6D SO(8)_3, 28/272) and R220 (4D 7/80) were not found in the sources checked; closest is Erler hep-th/9602032 (6D E8 level 2 x SO(8) with 2(248,1) + (1,8v+8s+8c)), different. Likely new as heterotic constructions, but the counts (7,32) and (7,80) are realised by known IIA Calabi-Yaus (R270, R271)"
+owner = "opus-5.5-high"
+status = "literature"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R195", "R197", "R220", "R270", "R271"]
+claim_issue = 316
+assumptions = ["bounded search (five papers plus web searches), not a systematic review of N = 2 asymmetric-orbifold classifications", "absence from the literature is not proved"]
+evidence = ["arXiv:hep-th/9602032", "arXiv:hep-th/0612030", "arXiv:hep-th/9807124", "notes/novelty-check.md"]
+
+[[result]]
+id = "R275"
+title = "The R117 rule s = t mod 3 mixes the three twisted sectors irreducibly: the untwisted (s, t) is always (-1, -1) (only copy-1 roots carry visible charge); on the 389 y0 = 0 points the residues (s_k - t_k) mod 3 of the g, g^2, g^3 sectors take all nine triples with sum 0 mod 3 and no others; smallest sector-by-sector failure shifts copy 3 only, Kac (0,0,1,0,1,0): (-1,-1), (-2,0), (-3,1), (0,0), total (-6, 0)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 276
+depends_on = ["R117"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "chiral index only; residue table from a scratch run of the fast path (R114), counterexamples in the test"]
+evidence = ["tests/test_r117_proof.py::test_minimal_sector_counterexample", "tests/test_r117_proof.py::test_untwisted_sector_is_constant", "notes/r117-proof.md"]
+
+[[result]]
+id = "R276"
+title = "SO(8) triality of copy 0 is not the mechanism of s = t mod 3: the triality-fixed copy-0 shift (0,3,0,0) breaks the rule at 120 of 362 points (smallest: y2 = (0,1,0,0,0,0), y3 = (1,0,0,0,0,1), (s, t) = (-2, -10), all from the g sector); (0,0,0,2) breaks it at 204 of 431 (smallest (s, t) = (-1, -2)); R240's dual-lattice image explains only why 0006, 0060, 6000 behave like y0 = 0"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 276
+depends_on = ["R117", "R240"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "chiral index only; failure counts from a scratch run of the fast path, smallest failures in the test"]
+evidence = ["tests/test_r117_proof.py::test_minimal_copy0_failures", "notes/r117-proof.md"]
+
+[[result]]
+id = "R277"
+title = "Green-Schwarz reduction: if some x commuting with SU(3) x SU(2)_s x SU(2)_t acts as the colour centre (x.p = +-1/3 mod 1 on (anti)triplets), equality of the mixed SU(2)_s^2 x and SU(2)_t^2 x anomalies gives s - t = L_t(x) - L_s(x) mod 3, with L the x-weighted count of colourless doublets; the rule is then equivalent to a congruence on the leptons, which is the missing step (not tested with the hidden U(1)s)"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 276
+depends_on = ["R117", "R111"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "universal GS coefficient for both level-1 SU(2)s"]
+evidence = ["notes/r117-proof.md"]
+
+[[result]]
+id = "R280"
+title = "Independent check of R225 (own two-loop RGEs, textbook SM and MSSM coefficients, upward running to the self-consistent M_string = g 5.27e17 GeV): MSSM gives (sin^2 theta_W, alpha_s) = (0.2155, 0.210) at one loop and (0.2177, 0.235) at two loops (M_SUSY = 1 TeV); with the Q + Qbar pair sin^2 falls and alpha_s rises monotonically with M_Q, from (0.294, 0.116) at 1 TeV to (0.231, 0.199) at 1e15 GeV: no M_Q fits both. R225 confirmed"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 342
+depends_on = ["R225"]
+assumptions = ["independent verifier: own code (strings4d.verify_unif), not strings4d.gauge_running", "Kaplunovsky relation without string thresholds", "step thresholds, all superpartners at M_SUSY, DR-bar/MS-bar at M_SUSY, y_t(M_Z) = 0.97, tan beta = 10 (effect < 1e-3)"]
+evidence = ["tests/test_verify_unif.py::test_textbook_coefficients", "tests/test_verify_unif.py::test_mssm_string_mismatch_reproduced", "tests/test_verify_unif.py::test_q_pair_cannot_fit", "notes/verify-unif.md"]
+
+[[result]]
+id = "R281"
+title = "Independent check of R230: b_a from the 110 massless P2 multiplets with own Dynkin-index tables is (SO(8), SU(2)_s, SU(3), SU(2)_t, SU(2)_h, SU(4), SU(4)', Y) = (-15, 24, 16, 22, 22, 11, 11, 176/5); it equals (1/6) of the sum of the 35 sector supertraces; with the N = 2 sectors identified independently from v = (1/6, 1/3, -1/2) (plane 2: (0,3), (3,0), (3,3); plane 3: h, g in {0, 2, 4}; plane 1: none), b' = (0, 0, 48/5) on plane 2 and (15, 15, 15) on plane 3 for (SU(3), SU(2), Y). R230 confirmed"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 352
+depends_on = ["R230"]
+assumptions = ["independent verifier", "per-sector supertraces taken from strings4d.string_thresholds.sector_betas (not recomputed)"]
+evidence = ["tests/test_verify_unif.py::test_p2_beta_from_spectrum", "tests/test_verify_unif.py::test_sector_sum_rule_and_planes", "notes/verify-unif.md"]
+
+[[result]]
+id = "R282"
+title = "Independent check of R231 (own root-system classification on the 240 roots of the left lattice): V.alpha integral gives D4 + A2 + A1^3 + A3^2 (the seven P2 factors); 3 V.alpha integral (the <g^3>, plane-2 theory) gives D4 + D5^3, with SU(3)_c, SU(2)_s and SU(2)_t, all their roots, inside one D5 = SO(10) carrying 1/6 of k_Y; 2 V.alpha gives colour and weak in different A2's. R231 confirmed"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 353
+depends_on = ["R231"]
+assumptions = ["independent verifier", "untwisted roots only (no twisted gauge bosons), see R284"]
+evidence = ["tests/test_verify_unif.py::test_g3_sector_so10", "notes/verify-unif.md"]
+
+[[result]]
+id = "R283"
+title = "Independent check of the needed thresholds (R241): to reach (0.2312, 0.118) from the MSSM (M_SUSY = 1 TeV) the shifts of alpha^-1(M_Z) are (x, y) = (Delta_2 - Delta_1, Delta_3 - Delta_2) = (+3.21, +1.71) at one loop and (+2.75, +2.50) at two loops (confirmed); as shifts of alpha^-1 at M_string (where string thresholds act) the two-loop values are (+2.86, +2.31)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 360
+depends_on = ["R241", "R280"]
+assumptions = ["independent verifier", "same RGE assumptions as R280"]
+evidence = ["tests/test_verify_unif.py::test_needed_shifts", "notes/verify-unif.md"]
+
+[[result]]
+id = "R284"
+title = "The plane-2 statement Delta_3 - Delta_2 = 0 of R231/R241 does not need the absence of twisted gauge bosons in the <g^3> theory: extra gauge bosons can only merge simple factors, so SU(3)_c and SU(2)_s stay in one simple factor containing the SO(10) of R282"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 353
+depends_on = ["R282"]
+assumptions = ["the N = 2 threshold of a sector depends on a factor only through its simple factor (standard group theory)"]
+evidence = ["notes/verify-unif.md"]
+
+[[result]]
+id = "R285"
+title = "Formal: for every rational charge q, exp(2 pi i q) = 1 iff q is an integer; on the trio charges 1/3, 2/3, 1 the GSO removes a and b and only a·b (charge 1) survives"
+owner = "opus-5.5-high"
+status = "formal"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R205"]
+assumptions = ["arithmetic only: the trio charges (1/3, 2/3, 1) and the identification of the GSO operator with exp(2 pi i J_0) are as in R205"]
+evidence = ["lean:FourDStrings.GsoLemma.gso_phase_eq_one_iff", "lean:FourDStrings.GsoLemma.trio_a_projected", "lean:FourDStrings.GsoLemma.trio_b_projected", "lean:FourDStrings.GsoLemma.trio_ab_survives", "lean:FourDStrings.GsoLemma.trio_survivors", "lean/FourDStrings/GsoLemma.lean"]
+
+[[result]]
+id = "R286"
+title = "Formal: for chiral primaries (q = 2h) the label l = 6h = 3q; on h = 1/6, 1/3, 1/2 the labels are 1, 2, 3; the label phase exp(2 pi i l/6) equals exp(i pi q) and its square is the GSO phase exp(2 pi i q); on a·b the label symmetry is -1"
+owner = "opus-5.5-high"
+status = "formal"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R205"]
+assumptions = ["q = 2h (chiral primaries) is a hypothesis, as in R205"]
+evidence = ["lean:FourDStrings.GsoLemma.label_eq", "lean:FourDStrings.GsoLemma.trio_labels", "lean:FourDStrings.GsoLemma.label_phase_eq", "lean:FourDStrings.GsoLemma.label_phase_sq", "lean:FourDStrings.GsoLemma.ab_label_phase", "lean/FourDStrings/GsoLemma.lean"]
+
+[[result]]
+id = "R287"
+title = "Formal: the R131 bound for any frame shape; if the D - 2 transverse directions are fixed coordinates of a permutation, D - 2 <= m_1 = n - sum(cycleType); for a shape as (length, multiplicity) pairs, it is (internal shape) + 1^(D-2) iff D - 2 <= m_1, keeping m_d (d != 1) and lowering degree by D - 2; 6A gives D - 2 <= 2"
+owner = "opus-5.5-high"
+status = "formal"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R130", "R131"]
+assumptions = ["the light-cone factorisation (transverse directions fixed by the twist) is a hypothesis, as in R130"]
+evidence = ["lean:FourDStrings.GsoLemma.transverse_le_fixed", "lean:FourDStrings.GsoLemma.shape_transverse_le", "lean:FourDStrings.GsoLemma.shape_transverse_iff", "lean:FourDStrings.GsoLemma.sixA_transverse_le", "lean/FourDStrings/GsoLemma.lean"]
+
+[[result]]
+id = "R290"
+title = "Formal: |1 - e^{i theta}|^2 = 2 - 2 cos theta; |1 - zeta_N|^2 = 4, 3, 2, 1, 2 - sqrt 2 for N = 2, 3, 4, 6, 8 (zeta_N = e^{2 pi i/N}); |1 - e^{i pi/3}| = 1"
+owner = "opus-5.5-high"
+status = "formal"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R213"]
+assumptions = ["pure trigonometry; no physical input"]
+evidence = ["lean:FourDStrings.LefschetzSix.normSq_one_sub_exp", "lean:FourDStrings.LefschetzSix.normSq_zeta_values", "lean:FourDStrings.LefschetzSix.normSq_one_sub_exp_pi_div_three", "lean:FourDStrings.LefschetzSix.abs_one_sub_exp_pi_div_three", "lean/FourDStrings/LefschetzSix.lean"]
+
+[[result]]
+id = "R291"
+title = "Formal: over N in {2, 3, 4, 6, 8}, the per-point Lefschetz contribution 1/|1 - zeta_N|^2 is 1 iff N = 6, and the fixed-point count 24/psi(N) equals the uniform-type sum (24/psi(N))/|1 - zeta_N|^2 iff N = 6 (both 2); the uniform-type sum is 2 for N = 2, 3, 4, 6 and 2 + sqrt 2 for N = 8, so '(24/psi(N))/|1 - zeta_N|^2 = 2 iff N = 6' is false as literally stated"
+owner = "opus-5.5-high"
+status = "formal"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R213", "R260", "R290"]
+assumptions = ["uniform local type (zeta_N, zeta_N^-1) at every fixed point is a modelling hypothesis; for N = 8 Nikulin's mixed types restore the true sum 2 (R213)", "fixed-point counts 24/psi(N) from K3Census (R260)"]
+evidence = ["lean:FourDStrings.LefschetzSix.unit_contribution_iff", "lean:FourDStrings.LefschetzSix.uniform_sum_values", "lean:FourDStrings.LefschetzSix.count_eq_sum_iff", "lean:FourDStrings.LefschetzSix.sixA_lefschetz", "lean/FourDStrings/LefschetzSix.lean"]

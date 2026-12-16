@@ -190,8 +190,8 @@ automatically.
 ## 7. So what exactly is the absolute shtuka?
 
 This is the "thing" itself. In the released code almost every definition has its name replaced by a
-meaningless string of letters and digits, so there is no official
-name yet. We use **absolute shtuka** for it. Here is what it is, in our reading of the code.
+meaningless string of letters and digits, so there is no official name yet. We use **absolute shtuka**
+for it. Here is what it is, in our reading of the code.
 
 ### The four ingredients
 
@@ -200,85 +200,109 @@ An absolute shtuka is one object made of four pieces that always come together:
 1. **The object.** Something built from whole numbers, like the tables of section 4.
 2. **Its views on every clock at once.** For each prime p, the same object read on the p-clock. These
    views are built directly from the clock's hours, so the twist of section 6 leaves them in place.
-3. **One size.** A single real number for the whole object, measured on the ordinary numbers (no clock).
-   This is the budget. For a table it plays the role of log |det A|.
+3. **Sizes.** A real number (an ordinary number on the number line, like −0.7 or 2.5) for each part of
+   the object, measured on the ordinary numbers (no clock).
 4. **The rule tying them together.** Whatever the object loses on the p-clock costs log p per lost
-   direction, and the total can never exceed the size:
+   direction, and the total can never exceed the budget:
 
-       corank₂ × log 2 + corank₃ × log 3 + corank₅ × log 5 + …  ≤  size
+       corank₂ × log 2 + corank₃ × log 3 + corank₅ × log 5 + …  ≤  budget
 
-   (log is the logarithm, which turns products into sums, as in section 5).
+   Here log is the logarithm, which turns products into sums, as in section 5, and the budget plays the
+   role of log |det A| for a table.
 
-Pieces 1, 2 and 4 already appeared in sections 3 to 5. What is new is piece 3, and the way the code
-makes the rule hold for **every** object at once. That uses the bell curve.
+Pieces 1, 2 and 4 already appeared in sections 3 to 5. What is new is piece 3. The code assumes the rule for
+a simple starting collection of objects. Then it uses the bell curve to turn that collection into a clean
+one, where all sizes behave like lengths and angles.
 
 ### The bell curve, with dice
 
 Roll one die. Each of the six results 1, 2, 3, 4, 5, 6 has the same chance, 1/6. A bar chart of the chances
 is flat.
 
-Now roll two dice and add them. There are 6 × 6 = 36 equally likely outcomes. A total of 2 happens only
-one way (1 + 1), but a total of 7 happens six ways (1 + 6, 2 + 5, 3 + 4, 4 + 3, 5 + 2, 6 + 1). So 7 has
-chance 6/36 = 1/6, and 2 has chance 1/36. The chart is now a triangle, peaked in the middle.
+Now roll two dice and add them. The dice are **independent**: what one shows tells you nothing about the
+other. There are 6 × 6 = 36 equally likely outcomes. A total of 2 happens only one way (1 + 1), but a total
+of 7 happens six ways (1 + 6, 2 + 5, 3 + 4, 4 + 3, 5 + 2, 6 + 1). So 7 has chance 6/36 = 1/6, and 2 has
+chance 1/36. The chart is now a triangle, peaked in the middle.
 
-Add ten dice, a hundred dice, a thousand dice, and the chart takes the same smooth shape every time: a
-symmetric hill called the **bell curve**, or **Gaussian** (after Gauss). This is the **central limit
-theorem**: add up many independent random pieces, each one small, and the total always ends up shaped
-like a bell, whatever the pieces looked like.
+Add ten dice, a hundred dice, a thousand dice, and the chart gets closer and closer to one smooth shape: a
+symmetric hill called the **bell curve**, or **Gaussian** (after Gauss). The shape the chart approaches as
+the number of dice grows without end is called the **limit**. This is the **central limit theorem**: add up
+many independent random pieces, each one small, and the total ends up shaped like a bell, whatever the
+pieces looked like. There are two conditions: first subtract each piece's average, and each piece's
+spread must be finite.
 
-To compare totals of different lengths, mathematicians shrink each piece by a **weight** before adding.
-The usual choice for n pieces is the weight 1/√n each (√ is the square root: √100 = 10, because
-10 × 10 = 100). The rule the weights must follow is
+**Spread** is the typical distance of a result from its average. For independent pieces the squares of
+the spreads add up, like the sides of a right triangle (Pythagoras). For example, spreads 3 and 4 give a
+total spread of 5, because 3² + 4² = 9 + 16 = 25 = 5².
 
-    w₁² + w₂² + … + wₙ² = 1
+To compare totals of different lengths, mathematicians multiply each piece by a **weight** before adding.
+Call the weights w₁, w₂, …, wₙ (the small number just labels the first, second, …, n-th piece). They
+must follow two rules:
 
-For 100 pieces with weight 1/√100 = 1/10 each: 100 × (1/10)² = 100 × 1/100 = 1. ✓
-The squares appear because random wobbles add up like the sides of a right triangle (Pythagoras): two
-independent wobbles of size 3 and 4 give a total wobble of size 5, since 3² + 4² = 5².
+- **The squares add up to 1:**
 
-The important point is what the bell curve **forgets**. Each piece can have any shape at all, but after
-the limit only two numbers per piece are left: how much it wobbles (its spread) and how much two pieces
-wobble together (their correlation, which works like an angle between them). Everything else is washed
-out.
+      w₁² + w₂² + … + wₙ² = 1
+
+  By Pythagoras, this keeps the total spread equal to the spread of a single piece. For example, take 100
+  pieces with weight 1/√100 each. Here √ is the square root: √100 = 10, because 10 × 10 = 100. So each
+  weight is 1/10, and 100 × (1/10)² = 100 × 1/100 = 1. ✓
+- **The largest weight shrinks towards 0** as more pieces are added. If one piece kept a big weight, say
+  0.9, its own shape would still show in the total.
+
+The important point is what the bell curve **forgets**. After the limit, only two kinds of numbers are
+left. One is the spread of each total. The other is the **correlation** of each pair of totals: a number
+between −1 and 1 that says how much two totals rise and fall together. Correlation works like the
+cosine of an angle between them: 1 means the same direction, and 0 means a right angle. Everything else
+about the pieces is washed out.
 
 ### How the code builds the absolute shtuka
 
 The code uses the dice trick on whole mathematical objects:
 
-1. Start from **any** collection of whole-number objects that satisfies the rule of section 5.
+1. Start from **any** collection of whole-number objects that satisfies the rule of section 5, plus a
+   few bookkeeping rules.
 2. Replace every object by a weighted sum of many independent copies of itself, with weights that
-   follow w₁² + … + wₙ² = 1 and are all tiny.
+   follow the two rules above.
 3. Take the limit, as with more and more dice.
 
 Two things survive the limit:
 
-- **The rule**, because adding copies cannot break it: if every copy obeys it, the weighted sum obeys it
-  too (the code proves this step).
-- **The distances and angles** between objects, which is exactly what the bell curve keeps.
+- **The rule**, because the construction carries it into the limit (the code proves this step).
+- **The spreads and correlations**, the lengths and angles between objects, which is exactly what the
+  bell curve keeps.
 
-Everything accidental washes out. What is left is a clean object in which every pair of pieces behaves
-exactly like a pair of bell-curve variables, the views on all the clocks are still recorded, and the rule
-holds for all of it at once. That limit object is the absolute shtuka.
+Everything accidental washes out. What is left is a clean collection in which every pair of objects
+behaves exactly like a pair of bell-curve totals. The views on all the clocks are still recorded, and the
+rule holds for all of it at once. That limit object is the absolute shtuka.
 
-### Its size, defined backwards
+### Its sizes, defined backwards
 
-The code never writes a formula for the size (piece 3). It defines it the other way round: the size is
-**any** way of giving each part of the object a real number that adds up correctly (the size of two
-pieces side by side is the sum of their sizes) and is compatible with the rule on every clock. A
-counting argument shows that such a size always exists. This is
-the same idea as the *degree* in a branch of number theory called Arakelov geometry. The idea of
-keeping every clock and the ordinary numbers together in one consistent package also has a standard
-name: the **adeles**.
+The code never writes a formula for the sizes (piece 3). It defines them the other way round. A size is
+**any** way of giving each part a real number with three properties:
+
+- it adds up correctly: two parts side by side have the sum of their sizes;
+- it does not change when parts are renamed;
+- it respects every constraint, including the clock rule.
+
+A standard theorem gives such a size as long as the constraints never contradict each other. That is
+checked by a counting trick. Suppose some mix of constraints gave a contradiction worth an amount c,
+bigger than 0. Taking k copies would make it worth k × c. But counting shows it can only grow about as
+fast as log k, which grows much more slowly than k × c. For large k the two cannot both hold, so no
+contradiction exists.
+
+In our reading, this size plays the role of the *degree* in a branch of number theory called Arakelov
+geometry. The closest standard way to keep every clock and the ordinary numbers together in one package
+is the **adeles**. They also use the finer clocks with p², p³, … hours for each prime p.
 
 ### In one sentence
 
-> The absolute shtuka is a whole-number object seen on every prime clock at once plus one real size,
-> obtained as a bell-curve limit so that the rule "what you lose on the clocks costs at most the size"
+> The absolute shtuka is a whole-number object seen on every prime clock at once, plus real sizes,
+> obtained as a bell-curve limit so that the rule "what you lose on the clocks costs at most the budget"
 > holds for everything at the same time.
 
 How sure are we? The four ingredients and the bell-curve construction are **read off the code**, and we
-checked the bell-curve mechanism numerically. The rule itself (piece 4) is **proved** with the Lean proof
-checker for square tables. That this is what Alpöge means by the name is **our reading**.
+checked the bell-curve mechanism numerically. In the code the rule is an assumption. We **proved** its
+table version with the Lean proof checker. That this is what Alpöge means by the name is **our reading**.
 
 ## 8. How the rule attacks the famous problems
 

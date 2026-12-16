@@ -2433,3 +2433,75 @@ claim_issue = 345
 depends_on = ["R175"]
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "modular weights n = r_B - 1 on a twisted plane, -r_B on an untwisted plane (Ibanez-Lust hep-th/9202046 for geometric T^6/Z_N); no oscillator states at P2", "the interpretation (non-geometric lattice model) is an idea to check"]
 evidence = ["tests/test_astra_line11.py::test_dkl_plane_one_not_universal", "notes/astra-line11.md"]
+
+[[result]]
+id = "R230"
+title = "True DKL threshold coefficients of P2 from the 35 orbifold sectors (helicity supertrace of Q_a^2): the sum rule reproduces b_a of the massless spectrum for all factors, (SO(8), SU(2)_s, SU(3), SU(2)_t, SU(2)_h, SU(4), SU(4)', Y) = (-15, 24, 16, 22, 22, 11, 11, 176/5); b'(plane 2, g^3) = (0, 0, 0, 0, 0, 0, 0, 48/5), b'(plane 3, g^2) = (-6, 15, 15, 15, 6, 6, 6, 15), plane 1 none"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 352
+depends_on = ["R175", "R228"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "shift picture of the N(E6^4) element-IV model; g^x acts as 1 on massless states of its own twisted sector (z6ii_anomaly), checked indirectly by the sum rule", "k_Y = 5/3 GUT normalisation"]
+evidence = ["tests/test_astra_line12.py::test_sector_sum_rule_and_plane_coefficients", "src/strings4d/string_thresholds.py", "notes/astra-line12.md"]
+
+[[result]]
+id = "R231"
+title = "In the <g^3> (plane 2) N = 2 theory of P2, SU(3)_c, SU(2)_weak and SU(2)_t lie in one SO(10) of copy 1, so the plane-2 threshold contribution to Delta_3 - Delta_2 vanishes identically; in the <g^2> theory they lie in different SU(3)'s"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 353
+depends_on = ["R230"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "N = 2 gauge algebra from untwisted roots with k V.alpha integral; no twisted-sector gauge bosons (no lambda = +-1 right-movers in the twisted sectors)", "identity of B_3 and B_2 follows from SO(10) invariance of the sector traces (physical argument), checked on the copy-1 coset series (R235 test)"]
+evidence = ["tests/test_astra_line12.py::test_n2_gauge_groups", "tests/test_astra_line12.py::test_plane3_residual_is_not_forced_to_vanish", "notes/astra-line12.md"]
+
+[[result]]
+id = "R232"
+title = "The geometric modular-weight formula of R228 gives exactly the true b' on plane 3 of P2 but not on plane 2 (formula (-3, -4, -2, -2, -2, -3, -3), true 0) nor plane 1 (true 0): the R228 non-universality is the wrong formula for this non-geometric model, not an inconsistency"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 354
+depends_on = ["R230", "R228"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)"]
+evidence = ["tests/test_astra_line12.py::test_geometric_weights_right_on_plane3_only", "notes/astra-line12.md"]
+
+[[result]]
+id = "R233"
+title = "P2 has no neutral T moduli, and string thresholds cannot fix its running: with the true b', Delta_3 - Delta_2 = 0 for any moduli and Delta_2 - Delta_1 = -9.6 X_2 < 0; at the symmetric point MSSM gives sin^2 = 0.207, alpha_s = 0.272, alpha_string^-1 = 19.9; nothing fits for X_2, X_3 in [2, 16] (negative result)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 355
+depends_on = ["R230", "R231", "R225"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "no moduli: physical argument (left shift, right twist fixes no plane)", "X_i of a geometric analogue used only for sign and size; one loop, M_SUSY = 1 TeV", "the fixed plane-3 residual (R235) not included"]
+evidence = ["tests/test_astra_line12.py::test_no_neutral_moduli", "tests/test_astra_line12.py::test_string_thresholds_cannot_fix_running", "notes/astra-line12.md"]
+
+[[result]]
+id = "R234"
+title = "P2 vacua near the vertices of the D-flat cone: Delta_3 - Delta_2 of the exotics can be slightly positive (up to +0.48, needed ~ +1.7), but no vacuum fits (sin^2, alpha_s) within (0.002, 0.005), with DKL thresholds (best chi 14.3) or without (best chi 10.2)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 357
+depends_on = ["R226", "R227", "R233"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "random search with hill climbing (24 restarts x 25 steps, seed 1), not exhaustive", "tropical masses (order of magnitude), one loop with fixed thresholds"]
+evidence = ["tests/test_astra_line12.py::test_vacuum_search_summary", "tests/data/astra_line12_search.json", "scripts/astra_line12_search.py", "notes/astra-line12.md"]
+
+[[result]]
+id = "R235"
+title = "Plane-3 (<g^2>) threshold difference SU(3)_c - SU(2)_weak at P2 is not forced to vanish: the copy-1 E6 coset theta functions with insertion Q_c^2 - Q_s^2 are non-zero in classes c = 1, 2 (zero on plane 2 and in class 0), so a fixed moduli-independent constant from massive BPS states remains (not computed; estimated |.|/(4 pi) <~ 2-3)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 356
+depends_on = ["R230", "R231"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "series computed to p^2 <= 8", "size estimate is a physical argument, not a bound"]
+evidence = ["tests/test_astra_line12.py::test_plane3_residual_is_not_forced_to_vanish", "notes/astra-line12.md"]

@@ -130,6 +130,19 @@ def test_r441_e7_spectrum_and_pati_salam(e7_point):
     assert sorted(abs(p["n_L"]) + abs(p["n_R"]) for p in lv1) == [1, 1, 1, 1]
 
 
+def test_r445_e7_standard_model_counts(e7_point):
+    """Y = T3_R + (B - L)/2 with su(2)_L level 1 (factor 2), su(2)_R level 3 (factor 3):
+    n_Q, n_u, n_d, n_L, n_e = 4, 1, 7, 10, 2 (one net family), k_Y = 11/3; with both su(2)
+    at level 1 (factors 2, 4): k_Y = 5/3 and n_u = n_e = 0 in every orientation."""
+    r = c.ps_hypercharge_counts(2, 3)
+    assert r["k_Y"] == F(11, 3)
+    assert r[(1, True)] == {"Q": 4, "u": 1, "d": 7, "L": 10, "e": 2}
+    assert max(min(v.values()) for k, v in r.items() if k != "k_Y") == 1
+    r = c.ps_hypercharge_counts(2, 4)
+    assert r["k_Y"] == F(5, 3)
+    assert all(v["u"] == 0 and v["e"] == 0 for k, v in r.items() if k != "k_Y")
+
+
 def test_r441_e7_singlet_vacuum(e7_point):
     """Three full g0-singlet vevs (two untwisted E3, one theta^2) cancel the FI term exactly,
     F-flat by absence to all orders (bound 7); unbroken: the whole semisimple part + one

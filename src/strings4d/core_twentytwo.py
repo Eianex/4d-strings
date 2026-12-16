@@ -612,7 +612,12 @@ def _solve(eqs: list, dim: int):
     return y0, null
 
 
-def max_families(net: Counter, seed: int = 0, depth: int = 2, extra: tuple = ()) -> dict:
+class _Done(Exception):
+    pass
+
+
+def max_families(net: Counter, seed: int = 0, depth: int = 2, extra: tuple = (),
+                 cap: int | None = None, seconds: float | None = None) -> dict:
     """Largest k = min(n_Q, n_u, n_d, n_L, n_e) over hypercharges y (Y = y . charges), both su(3)
     orientations. Exhaustive over the choice of one positive class per SM field (a family needs
     one), evaluated at a generic point of the solution space, then refined up to `depth` extra
@@ -620,21 +625,29 @@ def max_families(net: Counter, seed: int = 0, depth: int = 2, extra: tuple = ())
     (e.g. Y(vev) = 0)."""
     rng = np.random.default_rng(seed)
     dim = len(next(iter(net))[2]) if net else 0
-    best = {"k": 0}
-    for flip in (False, True):
-        _orient(net, flip, dim, rng, depth, extra, best)
+    import time
+
+    best = {"k": 0, "cap": family_bound(net) if cap is None else cap, "complete": True,
+            "deadline": None if seconds is None else time.monotonic() + seconds}
+    try:
+        for flip in (False, True):
+            _orient(net, flip, dim, rng, depth, extra, best)
+    except _Done:
+        pass
     return best
 
 
 def _orient(net: Counter, flip: bool, dim: int, rng, depth: int, extra: tuple,
             best: dict) -> None:
     """max_families for one su(3) orientation (updates best in place)."""
+    import time
+
     tg = _targets(flip)
     pos = {k: [q for (a, b, q), m in net.items() if a == l3 and b == n and m > 0]
            for k, (l3, n, _) in tg.items()}
     if not all(pos.values()):
         return
-    names = list(tg)
+    names = sorted(tg, key=lambda f: len(pos[f]))
 
     def generic(sol):
         y0, null = sol
@@ -651,6 +664,8 @@ def _orient(net: Counter, flip: bool, dim: int, rng, depth: int, extra: tuple,
         k = min(cnt.values())
         if k > best["k"]:
             best.update(k=k, counts=cnt, y=y, flip=flip)
+            if k >= best["cap"]:
+                raise _Done
         if d == 0:
             return
         for f, v in cnt.items():
@@ -661,6 +676,9 @@ def _orient(net: Counter, flip: bool, dim: int, rng, depth: int, extra: tuple,
                         rec(eqs + [e], d - 1)
 
     def grow(i, eqs, used):
+        if best["deadline"] is not None and time.monotonic() > best["deadline"]:
+            best["complete"] = False
+            raise _Done
         if _solve(eqs, dim) is None:
             return
         if i == len(names):
@@ -668,7 +686,7 @@ def _orient(net: Counter, flip: bool, dim: int, rng, depth: int, extra: tuple,
             return
         f = names[i]
         for q in pos[f]:
-            if f == "d" and q == used.get("u"):
+            if (f == "d" and q == used.get("u")) or (f == "u" and q == used.get("d")):
                 continue
             grow(i + 1, eqs + [(q, tg[f][2])], {**used, f: q})
 
@@ -1113,3 +1131,56 @@ def ps_index_frozen() -> dict:
                         "n_L": signed[(f, 2, 1)], "n_R": signed[(fb, 1, 2)]})
     fam = max((min(r["n_L"], r["n_R"]) for r in out), default=0)
     return {"pairs": out, "families": max(fam, 0), "level_su4": lv4}
+
+
+def ps_hypercharge_counts(i_l: int, i_r: int) -> dict:
+    """Frozen spectrum (use_point): su(3)_c in su(4) (4 -> 3 + 1), su(2)_L = factor i_l, and the
+    Pati-Salam hypercharge Y = T3_R + (B - L) / 2 (T3_R in factor i_r, B - L the su(4) Cartan
+    element commuting with su(3), 1/3 on the quarks and -1 on the lepton of the 4). Y lies in the
+    semisimple Cartan, so every vacuum of full g0-singlets leaves it unbroken. Returns the SM
+    counts n_Q, ..., n_e in both su(3) orientations (and both B - L signs), and the hypercharge
+    level k_Y = 2 |Y|^2 (lattice metric; 5/3 for level-one Pati-Salam)."""
+    ct = _ct()
+    facs = ct.point_b()["factors"]
+    fr = ct.factor_roots()
+    su4 = list(fr[[f["type"] for f in facs].index("su(4)")])
+    a3 = next(s for s in su3_embeddings() if s[2] == [f["type"] for f in facs].index("su(4)"))
+    s2 = (facs[i_l]["simple"][0],)
+    a_r = facs[i_r]["simple"][0]
+    s3r = [a3[0][0], a3[1][0]]
+    gi = ct.point_b()["gi"]
+    # B - L: in the span of the su(4) roots, orthogonal to the su(3) roots
+    span = sp.Matrix([[sp.Rational(str(x)) for x in r] for r in su4[:]]).T
+    cons = sp.Matrix([[sp.Rational(str(x)) for x in r] for r in s3r]) * gi * span
+    ns = cons.nullspace()
+    v = span * ns[0]
+    bl = tuple(F(str(x)) for x in v)
+    # normalise on the fundamental weights present: values must be {1/3 (x3), -1}
+    fw = ct.fermion_weights()
+    vals = sorted({_fip(w, bl) for w in fw if any(_fip(w, a) for a in su4)}, key=abs)
+    scale = None
+    for x in vals:
+        if x:
+            for target in (F(1, 3), F(-1)):
+                sc = target / x
+                if all((_fip(w, bl) * sc) * 3 == int((_fip(w, bl) * sc) * 3) for w in fw):
+                    scale = sc
+                    break
+        if scale:
+            break
+    out = {}
+    yv0 = tuple(a_r[i] / _fip(a_r, a_r) + scale * bl[i] / 2 for i in range(len(bl)))
+    out["k_Y"] = 2 * _fip(yv0, yv0)
+    z = _commutant(a3, s2)
+    net = sm_net(a3, s2)["net"]
+    zm = sp.Matrix([[sp.Rational(str(x)) for x in zz] for zz in z]) * gi
+    for sgn in (1, -1):
+        yv = [sp.Rational(str(a_r[i] / _fip(a_r, a_r) + sgn * scale * bl[i] / 2))
+              for i in range(len(bl))]
+        # y with sum_i y_i ip(w, z_i) = ip(w, yv) for all w: solve z G y = G yv on the span
+        target = (sp.Matrix([yv]) * gi).T
+        sol = (zm * zm.T).solve(zm * target)
+        y = tuple(F(str(x)) for x in sol)
+        for flip in (False, True):
+            out[(sgn, flip)] = _counts(net, _targets(flip), y)
+    return out

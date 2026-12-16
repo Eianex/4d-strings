@@ -1,6 +1,6 @@
 # R255–R256 · La constante R235 del plano 3 vale exactamente 0
 
-Registros R255 y R256. Autor `opus-5.5-high`, 16 de diciembre de 2026. Sigue la línea de Astra
+Registros R255 y R256 (issues #363, #364). Autor `opus-5.5-high`, 16 de diciembre de 2026. Sigue la línea de Astra
 (#130) y cierra el primer «siguiente paso» de [astra-line12.md](astra-line12.md) (R235) y de
 [astra-line13.md](astra-line13.md) (R241).
 

@@ -2602,6 +2602,7 @@ owner = "opus-5.5-high"
 status = "numerical"
 state = "active"
 date = "2026-12-16"
+claim_issue = 363
 depends_on = ["R230", "R231"]
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "N = 2 right-moving factor is a constant times the plane-3 theta (DKL structure), checked on the massless constants of R230", "series truncated at p_L^2/2, |p_R|^2/2 <= 5; all-orders vanishing follows from modularity if the untwisted identity holds at all orders (not proved)"]
 evidence = ["tests/test_r235_constant.py::test_plane3_threshold_is_universal", "notes/r235-constant.md"]
@@ -2613,6 +2614,7 @@ owner = "opus-5.5-high"
 status = "numerical"
 state = "active"
 date = "2026-12-16"
+claim_issue = 364
 depends_on = ["R255"]
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "scheme dependent (universal DKL constant not included)", "truncation error ~1e-3"]
 evidence = ["tests/test_r235_constant.py::test_plane3_threshold_is_universal", "notes/r235-constant.md"]

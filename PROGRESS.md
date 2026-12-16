@@ -4,6 +4,18 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (décima entrada) · Núcleo, parte 13: el censo avanza y la extensión de 6A no elige Z6-II
+
+- **R320–R323** (*comprobado por código, con la fórmula de masa de la literatura*; #395–#397). La forma 1⁻¹¹2¹³3¹6¹ queda excluida
+  en D = 4: su género tiene exactamente 46 clases (la suma de masas cuadra exactamente) y todas tienen raíces. Tabla D = 4: 11
+  construidas, 8 excluidas, 4 abiertas. 1⁻⁵2¹⁰3⁻¹6² sigue abierta, pero el bloque rígido ya no la mata. Los pares de espectro igual
+  (3, 76) y (5, 252) son datos de orbifold distintos con los mismos invariantes protegidos; si son la misma teoría está abierto.
+- **R340–R343** (*comprobado por código*; #405; propuesta de Astra). Pregunta: ¿una extensión consistente del bloque 6A de 6D
+  fuerza los ángulos Z6-II? **No**: orden 6, cuatro supercargas y fase en el flujo espectral dejan Z6-I = (1, 1, −2)/6 y Z6-II =
+  (1, 2, −3)/6, y con 6A ambos funcionan. Hay un modelo nuevo, 6A × Z6-I, sin raíces en D = 4 (degeneraciones 1, 3, 2, 3, 1).
+  Elegir Z6-II equivale a pedir planos de órdenes distintos (6, 3, 2), que es «un plano por peso» con otro nombre. Siguiente:
+  espectro e índice quiral de 6A × Z6-I frente a Z6-II.
+
 ## 18 de diciembre de 2026 (novena entrada) · Núcleo, parte 12: la condición L depende del marco, no del modelo
 
 - **R315–R316** (*acción en las corrientes comprobada por código; la conjugación es un argumento físico*; #390). En el punto de Gepner,

@@ -3332,3 +3332,99 @@ claim_issue = 393
 depends_on = ["R317", "R318"]
 assumptions = ["twisted-sector g0 representations not computed"]
 evidence = ["tests/test_core_twelve.py::test_r319_gepner_point_matter", "notes/core-12.md"]
+
+[[result]]
+id = "R320"
+title = "Mass formula (Conway-Sloane, normalised and checked on 9 known genera) and the genus of E6 + A2^2 + D4 (rank 14, det 108): 46 classes, sum 1/|Aut| = mass, every class has roots and contains an A2"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 395
+depends_on = ["R310", "R313"]
+assumptions = ["Smith-Minkowski-Siegel mass formula in the Conway-Sloane form (literature)", "|Aut| from PARI qfauto and distinctness from PARI qfisom (scratch run)"]
+evidence = ["tests/test_core_thirteen.py::test_mass_formula_reproduces_known_genera", "tests/test_core_thirteen.py::test_jordan_signs_match_hand_computations", "tests/test_core_thirteen.py::test_r320_genus_of_e6_a2_a2_d4_is_complete_and_has_roots", "notes/core-13.md"]
+
+[[result]]
+id = "R321"
+title = "1^-11 2^13 3^1 6^1 has no rootless model in D = 4 (T^4 twist): B2 lies in the genus of R320 (x = 2) or is an index-2 sublattice of a class (x = 4), and every class contains an A2; D = 4 table 11 / 8 / 4"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 395
+depends_on = ["R252", "R253", "R313", "R320"]
+assumptions = ["rootless = no norm-2 vectors in the rigid blocks"]
+evidence = ["tests/test_core_thirteen.py::test_r321_shape_minus11_13_1_1_excluded", "tests/test_core_thirteen.py::test_r320_genus_of_e6_a2_a2_d4_is_complete_and_has_roots", "notes/core-13.md"]
+
+[[result]]
+id = "R322"
+title = "1^-5 2^10 3^-1 6^2 is not excluded by B2: B2 = C^perp in M/2M (C totally singular, M in the genus of E6 + A2^3, 6 classes, or E6 + E6, 3 classes); no rootless B2 for x = 2 or z = 2, rootless B2 exist for (x, z) = (4, 4) (det 1296) and (6, 4); the shape stays open, reduced to gluing"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 396
+depends_on = ["R252", "R313", "R320"]
+assumptions = ["mass formula (R320)", "k = 3 search run in scratch (the test repeats k = 1, 2)"]
+evidence = ["tests/test_core_thirteen.py::test_r322_shape_minus5_10_minus1_2_reduces_to_gluing", "tests/test_core_thirteen.py::test_r322_rootless_sublattice_search_controls", "notes/core-13.md"]
+
+[[result]]
+id = "R323"
+title = "The equal-spectrum pairs (3, 76) and (5, 252) of R312 are different orbifold data (different characteristic polynomial of g on Gamma) with isometric B1 (A2(-1) + A2(2); U + U + A2) and equal untwisted enhancement data; their equivalence as CFT families is open"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 397
+depends_on = ["R312"]
+assumptions = ["uniqueness of indefinite lattices in their genus, Nikulin 1.13.3 (literature)"]
+evidence = ["tests/test_core_thirteen.py::test_r323_equal_spectra_pairs_are_different_orbifold_data_with_equal_invariants", "notes/core-13.md"]
+
+[[result]]
+id = "R340"
+title = "Right rotations of order 6 preserving exactly 4 supercharges and acting by a phase on the spectral-flow operator are only Z6-I (1,1,-2)/6 and Z6-II (1,2,-3)/6 (up to permutation and inversion, geometric or asymmetric); both admit the split torus (1/6) + K3 (phase -1/6), unique only for Z6-II"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 405
+depends_on = ["R302"]
+assumptions = ["h preserves U(1)_R (phase on spectral flow), so it lies in U(3)", "right translations are removable by conjugation when the rotation has no fixed vectors (R316, core-12)"]
+evidence = ["tests/test_core_thirteen.py::test_r340_n1_order6_right_twists_are_z6i_and_z6ii", "notes/core-13.md"]
+
+[[result]]
+id = "R341"
+title = "The 6A left block lives rootless in D = 4 with the Z6-I right twist (new model: B1 = A2(2)+D4(3), B2 = A2(2)^2, NSV degeneracies 1, 3, 2, 3, 1, level matching in all sectors, lambda.g^3 lambda even) as well as with Z6-II (R302)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 405
+depends_on = ["R253", "R302", "R340"]
+assumptions = ["standard lift (lambda.g^3 lambda even)", "rootless = no norm-2 vectors in the rigid blocks (B1, B2 for Z6-I)"]
+evidence = ["tests/test_core_thirteen.py::test_r341_six_a_lives_rootless_with_both_twists", "notes/core-13.md"]
+
+[[result]]
+id = "R342"
+title = "As a group extension <g_6A, h> the right point group is the same Z6 x Z6 = {v in (Z/6)^3 : sum v = 0} for every admissible h (contains Z6-I and Z6-II elements); a right-only h at the Gepner point has order 3 in glued planes (1/6 and 1/2 act as -1 on A2*/A2); Z6-I census in D = 4: 7 realized (5 with P1), 7 packing-excluded, 9 open (Z6-II: 18 / 3 / 2)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 405
+depends_on = ["R302", "R340", "R341"]
+assumptions = ["a right-only automorphism fixes the left-right glue (physical argument)", "open = no library model found, not excluded"]
+evidence = ["tests/test_core_thirteen.py::test_r342_extension_group_and_gepner_glue", "tests/test_core_thirteen.py::test_r342_z6i_census_rigid_filter", "notes/core-13.md"]
+
+[[result]]
+id = "R343"
+title = "Extending the 6D 6A block by spectral flow (N = 1, order-6 phase on Omega_K3, c = 3 block, level matching, rootless) does not force Z6-II: Z6-I survives every check; uniqueness of the K3 + torus split would force Z6-II but is equivalent to 'one plane per weight'; the chiral index does not discriminate at a generic point"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 405
+depends_on = ["R304", "R305", "R340", "R341", "R342"]
+assumptions = ["generic-point vectoriality of R317 (core-12) applies to Z6-I by the same -1 argument (idea to check)", "adding a c = 3 block already chooses D = 4"]
+evidence = ["tests/test_core_thirteen.py::test_r340_n1_order6_right_twists_are_z6i_and_z6ii", "tests/test_core_thirteen.py::test_r341_six_a_lives_rootless_with_both_twists", "notes/core-13.md"]

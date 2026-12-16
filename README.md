@@ -304,17 +304,24 @@ How sure are we? The four ingredients and the bell-curve construction are **read
 checked the bell-curve mechanism numerically. In the code the rule is an assumption. We **proved** its
 table version with the Lean proof checker. That this is what Alpöge means by the name is **our reading**.
 
-## 8. How the rule attacks the famous problems
+## 8. The shtuka at work
 
-**abc.** Let a + b = c with a, b and c positive whole numbers that share no prime factor. Multiply together the
+### The abc conjecture
+
+Let a + b = c with a, b and c positive whole numbers that share no prime factor. Multiply together the
 distinct primes that appear in a, b or c, each counted once. The result is called the **radical**, rad(abc).
 Example:
 
     1 + 8 = 9,   8 = 2 × 2 × 2,   9 = 3 × 3,   so rad(1 × 8 × 9) = 2 × 3 = 6
 
-Here c = 9 is bigger than the radical, 6. That happens because two primes (2 and 3) repeat many times.
-The abc conjecture says it cannot go much further: pick any small positive number ε (the Greek letter
-epsilon), say 0.01. Then there is a fixed number K, depending only on ε, such that always
+Here c = 9 is bigger than the radical, 6. That happens because two primes (2 and 3) repeat many times. The
+record example is
+
+    2 + 3¹⁰ × 109 = 23⁵,   that is,   2 + 6 436 341 = 6 436 343
+
+Its radical is 2 × 3 × 109 × 23 = 15 042, so c is about 428 times the radical. The abc conjecture says it
+cannot go much further: pick any small positive number ε (the Greek letter epsilon), say 0.01. Then there is
+a fixed number K, depending only on ε, such that always
 
     c ≤ K × rad(abc)^(1 + ε)
 
@@ -322,7 +329,220 @@ In clock language, the radical is the price: the list of clocks where a, b or c 
 price is at most the size, which is easy. abc turns this round: the size c cannot be much bigger than the
 price. A few clocks cannot hold that much vanishing.
 
-**Riemann hypothesis.** It is about the zeta function, which packs all the primes into one formula. Here s
+The rest of this section shows, in three steps, how the pieces of sections 1 to 7 are used to attack it.
+
+### Step 1. The rule alone already proves something
+
+The rule of section 3 in its purest form says that a whole number that is not 0 is at least 1 in size. It
+sounds empty, but here is what it gives.
+
+**Question:** how close can a fraction p/q get to √2? The best fraction with small numbers is
+99/70 = 1.4142857…, while √2 = 1.4142136…
+
+Look at the whole number p² − 2q². It is never 0, because √2 is not a fraction. So its size is at least 1.
+For 99/70 it is 99² − 2 × 70² = 9801 − 9800 = 1. Now split it into two factors:
+
+    p² − 2q² = (p − q√2) × (p + q√2)
+
+The second factor is large, about 2.83 × q. The product is at least 1 in size, so the first factor cannot
+be very small. Dividing by q turns this into a statement about the distance between p/q and √2:
+
+    |√2 − p/q| ≥ 1 / (q² × (p/q + √2)) ≈ 1 / (2.83 × q²)
+
+For q = 70 the bound is 1/13 860 ≈ 0.0000722. The true distance is 0.0000721. Without computing √2 at all,
+we know how close any fraction can get to it, just from "a nonzero whole number is at least 1". This is
+Liouville's theorem, the ancestor of everything below.
+
+### Step 2. Every piece at work, for polynomials, where it is easy
+
+For polynomials there is an exact version of abc, and its proof shows every piece of the shtuka at work.
+
+**The clocks of polynomials.** For a polynomial, every root r plays the role of a prime clock. The polynomial
+vanishes at r exactly when (x − r) divides it, just as a number lands on 0 on the p-clock exactly when p
+divides it. A double root is like dividing twice.
+
+**The statement (Mason–Stothers theorem).** If a + b = c are polynomials with no common root, then
+
+    degree of c ≤ N − 1,   where N is the number of distinct roots of a × b × c
+
+Example:
+
+    a = x²,   b = 2x + 1,   c = x² + 2x + 1 = (x + 1)²
+
+The distinct roots of a, b and c are 0, −1/2 and −1, so N = 3, and indeed degree of c = 2 ≤ 3 − 1.
+
+**The proof is price ≤ budget, with one helper object.** Let a′ be the derivative of a (the slope
+polynomial: the derivative of x² is 2x, of 2x + 1 it is 2). Build
+
+    W = a × b′ − a′ × b
+
+In the example, W = x² × 2 − 2x × (2x + 1) = −2x² − 2x = −2x(x + 1).
+
+- **W is not zero.** If it were, b would be a fixed multiple of a, and they would share their roots.
+- **The price.** Every repeated root of a, b or c also divides W, one time fewer than it repeats. In the
+  example, a = x² has 0 twice, and x divides W. c = (x + 1)² has −1 twice, and x + 1 divides W. This works
+  for c too because W can also be written as a × c′ − a′ × c (substitute c = a + b and the extra terms
+  cancel).
+- **The budget.** The degree of W is at most degree of a + degree of b − 1. Here, 2 + 1 − 1 = 2.
+- Since W is not zero, the price cannot exceed the budget. Rearranging the count gives degree of c ≤ N − 1.
+
+Every piece has a job: the clocks (the roots) say where you pay, the derivative is the one object that sees
+all the clocks at once and inherits every repeated root, the degree is the budget, and "looking like zero is
+never free" closes the proof.
+
+### Step 3. Why whole numbers need the shtuka
+
+Try the same with whole numbers: 1 + 8 = 9 has radical 6, and 9 > 6. The clean version fails, which is why
+abc for whole numbers needs the margin ε and the constant K.
+
+**The hidden obstacle: whole numbers have no derivative.** There is no "3′". Without a derivative there is no
+W, and the five-line proof falls apart. That is what made abc hard for forty years.
+
+**The Fermat twist acts as a derivative, one for each clock.** Since xᵖ and x land on the same hour of the
+p-clock (section 6), their difference is divisible by p, so
+
+    δₚ(x) = (x − xᵖ) / p
+
+is always a whole number. For x = 2 and p = 3: (2 − 8)/3 = −2. This is an arithmetic derivative: it measures
+how a number changes when it is twisted on the p-clock, as the derivative measures how a polynomial changes.
+(It is known as Buium's p-derivation.)
+
+These derivatives come for free from the **Witt coordinates** of a number, which write a number on the
+p-clock together with its twists. For a whole number z they are X₀, X₁, X₂, …, defined by
+
+    z = X₀
+    z = X₀ᵖ + p × X₁
+    z = X₀^(p²) + p × X₁ᵖ + p² × X₂
+    …
+
+For z = 7 and p = 3: X₀ = 7, and from 7 = 7³ + 3 × X₁ we get X₁ = (7 − 343)/3 = −112. The second Witt
+coordinate X₁ = (z − zᵖ)/p is exactly the Fermat derivative. The later coordinates are "derivatives of
+derivatives".
+
+The problem is that each clock has its own derivative, living on its own clock. The absolute shtuka is the
+object that brings them all together, with the twist, under a single budget that all of them must respect,
+as W did for polynomials.
+
+### The amplifier: why the loss does not grow
+
+With whole numbers, every honest estimate of the budget leaves a small leftover: bounding how many terms
+there are, rounding, passing from one clock to another. So the rule comes out as
+
+    price ≤ budget + loss
+
+In these proofs the loss is the **logarithm of a count**: how many terms the helper object has, or how many
+configurations must be counted. That is the arithmetic reason it does not grow like the rest:
+
+- price and budget are **sums** over the object: make the object k times bigger and they are multiplied
+  by k;
+- the loss is log(count): make the object k times bigger and the count is multiplied by k, but its
+  logarithm only **adds** log k, because log(k × n) = log k + log n.
+
+With numbers: if the object has 10 terms, the loss is log 10 ≈ 2.3. With k = 100 copies there are 1000 terms,
+and the loss is log 1000 ≈ 6.9. It went up by about 4.6, while price and budget were multiplied by 100.
+
+The rule is used **once**, on one big object made of all the copies. It is not used once per copy: that would
+pay the loss k times and gain nothing.
+
+In abc, the "copies" are not copies of a, b, c themselves. They come from the helper table: the table built
+from all the products aⁱ × bʲ with i + j up to k. Making k bigger makes the object bigger:
+
+| k | price and budget (grow like k²) | loss (grows like k × log k) | loss as a share |
+|---|---|---|---|
+| 10 | 100 | 23 | 23 % |
+| 100 | 10 000 | 460 | 4.6 % |
+| 1000 | 1 000 000 | 6 900 | 0.69 % |
+
+Divide everything by k² and the loss is a share of about (log k)/k of the whole. It can be made as small as
+you like by raising k, but it never reaches zero at any finite k.
+
+The bell curve of section 7 is what makes this work for whole numbers. Copying only helps if the sizes of
+the copies add up exactly. When objects are combined, cross terms appear (as 2xy in (x + y)² = x² + y² + 2xy),
+and if they are not controlled the loss grows as fast as the price and the trick fails. Independent copies
+have correlation 0, so the cross terms average out and the sizes add like Pythagoras.
+
+### How abc comes out
+
+Written with logarithms, abc says
+
+    log c ≤ (1 + ε) × log rad(abc) + log K
+
+and each piece now has a concrete origin:
+
+- **log c ≤ log rad** is the clean inequality, price ≤ budget, which would hold if the loss were zero.
+- **ε × log rad** is the loss left as a share, about (log k)/k. To keep it below ε you fix a large enough k.
+- **log K** is the fixed cost of building the table at that k. The smaller ε you ask for, the larger k must
+  be, and the larger K comes out. That is why K depends on ε.
+- **ε = 0 cannot be reached.** It would need an infinite k at an infinite cost. The examples confirm it:
+  in 1 + 8 = 9 and in the record above, c is bigger than the radical.
+
+This scheme is a century old. Thue, Siegel and Roth used it to approximate numbers like √2 by fractions,
+and Bombieri and Vojta used it for more general equations. Ridout and Schmidt brought prime clocks into it,
+but with a condition: the list of primes is fixed in advance, and the constants depend on that list. abc
+needs more. The primes that matter are those dividing a, b and c, they are not known in advance, and one
+constant K has to work whatever primes appear.
+
+### How the code gets one constant for every prime
+
+The released code reaches this through one lemma about when Witt coordinates vanish. It is the point most of
+the abc-type proofs pass through. It does not say "for every prime". It says something weaker and sharper:
+**there is a good prime p**, and every constant depends only on the complexity k of the problem, never on
+the prime. For abc, one prime is enough.
+
+1. **Weights that make the twist free.** The code gives the Witt coordinate Xⱼ the weight p^(j+1−n), where
+   n is the number of coordinates used. With these weights the Fermat twist (raising to the power p^(n−1))
+   has weight exactly 1, whatever p is. Twisting costs nothing, and a big prime does not "weigh" more than a
+   small one.
+2. **The prime drops out of the counts.** The price is measured by counting how many polynomials have weight
+   below some limit N. That number grows with p, but the code always divides by the total. Example with one
+   variable, two Witt coordinates and N = 60:
+
+   | p | polynomials with weight < N | with weight < N/2 | share |
+   |---|---|---|---|
+   | 3 | 5 490 | 1 395 | 0.2541 |
+   | 5 | 9 150 | 2 325 | 0.2541 |
+   | 101 | 184 830 | 46 965 | 0.2541 |
+
+   The counts grow in proportion to p, so the share is the same for every prime. Because the shares do not
+   depend on p, they can be compared with a model that has no prime in it, fixed from k **before** the
+   prime is chosen. They agree with it up to an error of at most 1/k at every large enough prime. That is why
+   the constants depend only on k.
+3. **The vanishing step.** In the code the rule takes the usual form, with the loss 1/k:
+
+       price + 1/k ≤ budget
+
+   When it holds, a helper polynomial, twisted by Fermat, **vanishes** at the Witt point of z. For a whole
+   number this means something concrete: f(z), twisted, vanishes on the p-clock exactly when p divides f(z).
+   This is the exact counterpart of W for polynomials.
+4. **Choosing the prime.** The code takes a finite list of candidate primes and discards two kinds: those
+   that divide a given number M (at most 2 × log M of them) and the "bad" ones, where the error of item 2
+   fails. The list is longer than everything discarded, so at least one good prime p, not dividing M,
+   always survives.
+
+The abc proof then works by contradiction:
+
+1. Assume abc fails: the radical is small, log rad(abc) ≤ (1 − 1/j) × log c. The parts of a, b and c made of
+   repeated primes are the budget.
+2. Build the helper object from X_b × (X_a + X_b). Since a + b = c, this is b × c.
+3. Ask the lemma for a good prime with M = b × c. It returns a prime p that does **not** divide b × c.
+4. The vanishing step says the helper vanishes at p, which means p **does** divide b × c. Contradiction.
+
+With 1 + 8 = 9, b × c = 72. The prime 3 divides 72, so the lemma cannot return it. For p = 5, 72⁵ leaves
+remainder 2 when divided by 5: no vanishing. The contradiction only arrives once the triple is large
+enough.
+
+What the code proves is c < rad(abc)^(1 + 1/(j − 1)) once log c is large enough. So ε = 1/(j − 1), and it
+comes from the loss 1/k. The constant K is explicit, but astronomically large: a tower of three
+exponentials of 2. "Explicit" means it can be written down, not that it is small.
+
+In short: the Fermat twist comes for free in the Witt coordinates, and the weights make it cost nothing.
+Counting in shares makes the prime disappear, so every constant can be fixed before the prime is chosen.
+After that, one good prime among a few candidates is enough for the contradiction. The bell curve is, in
+our reading, the prime-free model those shares are compared with.
+
+### The Riemann hypothesis
+
+It is about the zeta function, which packs all the primes into one formula. Here s
 is a number you choose, and 2⁻ˢ means 1/2ˢ:
 
     ζ(s) = 1 + 1/2ˢ + 1/3ˢ + 1/4ˢ + … = 1/(1 − 2⁻ˢ) × 1/(1 − 3⁻ˢ) × 1/(1 − 5⁻ˢ) × …
@@ -337,8 +557,25 @@ unknown on the size side: the sizes built from the primes cannot be bigger than 
 
 - **Checked by computer here:** the product formula and the price ≤ |det| ≤ permanent chain for square
   tables (sections 2 to 5), plus stronger versions for specialists.
-- **Our reading:** that this rule is the "one thing" behind all the released proofs. We read the code, but
-  we have not compiled it, because it needs hours on a large machine.
+- **Established mathematics:**
+  - Liouville's bound for √2;
+  - the Mason–Stothers theorem and its proof;
+  - the Fermat derivative and Witt coordinates;
+  - the amplification scheme of Thue, Siegel, Roth, Bombieri and Vojta, in which the loss grows like
+    k × log k against k²;
+  - the record 2 + 3¹⁰ × 109 = 23⁵.
+- **Read in the code** (two independent readings, checked against the source line by line):
+  - the vanishing lemma for Witt coordinates, which says "there is a good prime" with constants depending
+    only on k;
+  - the weights p^(j+1−n);
+  - the shares that do not depend on p;
+  - the abc proof by contradiction, with ε = 1/(j − 1) and a tower-shaped constant.
+- **Our reading:**
+  - that the vanishing step is a Thue–Siegel–Dyson-type argument;
+  - that the prime-free model is the bell-curve limit of section 7;
+  - that this rule is the "one thing" behind all the released proofs.
+
+  We read the code, but we have not compiled it, because it needs hours on a large machine.
 - **Unknown:** whether the author's real definition is this object, something underneath it, or something
   else. The paper with the definition has not been published.
 

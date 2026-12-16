@@ -4,6 +4,27 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (sexta entrada) · Twistores y K3, parte 2: P1 y A2′ como una sola condición modular
+
+**Resultados** (`notes/twistor-k3.md`, `src/strings4d/twistor_k3.py`; claims #268–#271).
+- **R146** (*comprobado por código*, exacto). Los géneros elípticos torcidos de K3 para 1A, 2A, 3A y 6A, construidos desde los puntos
+  fijos. En z = 0 dan 24, 8, 6, 2 = m₁; coinciden con la forma eta de Cheng (1005.5415) y Gaberdiel–Hohenegger–Volpato (1008.3778); la
+  suma de todos los sectores devuelve el género de K3.
+- **R147** (*comprobado por código* + argumento estándar). El género 6A se anula idénticamente en z = 1/6; con N = 4 eso lo fija entero,
+  da m₁ = 2|1 − ζ₆|² = 2 y, sobre todas las potencias, fuerza las cinco formas que cumplen P1 con vacío −1/N. P1 deja de ser un supuesto
+  aparte: P1 + A2′ = una sola condición (M). Lo que sigue siendo elegido: un factor K3 en la teoría interna, un punto con simetría 6A, A2′
+  y 6 | N.
+- **R148.** El sector torcido por 6A tiene 2 estados fundamentales RR: A2′ = «D − 2 = número de estados fundamentales torcidos» (un
+  recuento, no solo una traza). El −1/6 aparece en la normalización de P1 (η_g); dentro de la teoría de c = 6 el estado más bajo está en
+  h = 1/6.
+- **R149** (*argumento físico*; Gepner con un supuesto). D = 4 en el marco intrínseco necesita c = 9 interna a la derecha: K3 sola da
+  D = 6, así que hace falta K3 × (c = 3), p. ej. K3 × T² (el escenario CHL). El punto de Gepner cúbico (seis copias de X³) tiene una
+  simetría de orden 6 con las trazas de 6A, suponiendo que actúa trivialmente sobre los dos estados torcidos (no verificado). N = 4 no
+  está derivado.
+
+**Siguiente.** El género del Gepner cúbico con la simetría insertada; luego K3 × toro hexagonal (c = 9) y su compatibilidad con el giro
+Z₆-II v = (1/6, 1/3, −1/2).
+
 ## 16 de diciembre de 2026 (quinta entrada) · Núcleo de Astra, parte 3: un principio para A2 y la cadena como resultado de consistencia
 
 **Resultados** (`notes/intrinsic-core-status.md`, `src/strings4d/intrinsic_core3.py`; issues #261–#265; *comprobado por código* salvo

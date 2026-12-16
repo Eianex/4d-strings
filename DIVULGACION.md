@@ -1,6 +1,26 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, sexta entrada): en la red de Leech el «2» ya es físico, pero no obliga a 4 dimensiones
+## Lo último (17 de diciembre, séptima entrada): un vacío donde las partículas raras se vuelven pesadas
+
+**Lo básico.** Un modelo de cuerdas suele traer, además de las partículas conocidas, partículas «exóticas» extra. Si son pesadas
+(mucho más que lo que alcanzan los aceleradores) no contradicen nada. Se vuelven pesadas cuando algunos campos neutros toman un valor
+fijo en el vacío (un «vev», como el del Higgs) y emparejan cada exótica con su antipartícula.
+
+**Lo que ha pasado** (*comprobado por código*, R118–R119, R175–R177). En el mejor punto de la línea de Astra (P2, uno de los 48 con la
+normalización de gran unificación), encontramos un vacío con 33 de esos campos encendidos en el que:
+- **las 112 parejas de partículas con carga fraccionaria ganan masa**;
+- quedan ligeras las **3 familias**, **exactamente un par de dobletes de Higgs** (sin ajuste fino: uno de ellos no tiene ningún término
+  de masa permitido) y un par extra de quarks con cargas normales (pregunta abierta, no defecto);
+- las condiciones de estabilidad (términos D exactos; términos F sin fuentes hasta productos de 4 campos) se cumplen.
+
+Para lograrlo hay que romper cuatro fuerzas ocultas; una quinta puede quedarse. La SU(2) extra que parecía una simetría de familias
+lo es solo a medias y también se rompe. El acoplamiento del quark top al Higgs aparece con un campo de vacío de por medio, así que sale
+algo suprimido. Los otros 11 puntos parecidos se comportan igual que P2 en estructura.
+
+**Qué significa.** La línea de Astra ya tiene un candidato con 3 familias, el Higgs justo y las exóticas fraccionarias pesadas. Faltan
+comprobar la estabilidad a órdenes más altos y calcular los coeficientes reales.
+
+## 17 de diciembre (sexta entrada): en la red de Leech el «2» ya es físico, pero no obliga a 4 dimensiones
 
 **Lo básico.** La red de Leech es una cuadrícula de 24 dimensiones muy especial: no tiene «atajos» (raíces), es decir, ningún punto
 está a la distancia mínima posible del origen. Sin atajos, no se puede reescribir el modelo de otra forma que cambie el recuento de

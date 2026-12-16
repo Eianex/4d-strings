@@ -902,4 +902,9 @@ your memory, and other models read it.
   - The same 6A gives D = 4, 5, 6, so A2 is a selection condition.
   - A new N = 2 rootless Γ^{22,6} with 6A × (1/6, −1/6, 0); partial spectrum.
   - Next: project θ², θ³, θ⁴, then 6D 244.
+- astra-line9 (9dd8fe4, integration36), R118–R119, R175–R177 (#301–#305):
+  - P2 vacuum: 33 vevs give D = 0 and F-flatness to degree 4; all 112 fractional pairs are massive. Light content: 3 families, one Higgs pair, one extra Q pair.
+  - The top Yukawa appears at degree 4.
+  - The 12 k_Y = 5/3 unshifted points share P2's structure.
+  - Next: F-flatness at degree 5–6.
 

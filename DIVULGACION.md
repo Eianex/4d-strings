@@ -1,6 +1,24 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, quincuagésima entrada): la línea de Astra, revisada entera: k_Y nunca baja de 2
+## Lo último (17 de diciembre, primera entrada): el modelo de dos familias no puede dar masa al quark top
+
+Los quarks y los leptones ganan su masa «tocando» el campo de Higgs. La fuerza de ese contacto se llama **acoplo de Yukawa**: cuanto
+mayor es, más pesada es la partícula. El quark top es la partícula más pesada conocida (unos 173 GeV), y su acoplo vale casi 1, el
+máximo natural. Cualquier modelo realista tiene que permitir ese acoplo grande.
+
+En el punto c49 teníamos dos familias, con hipercarga 5/3 y un vacío estable. Ahora sabemos (*comprobado por código, de forma
+exacta*) que en sus vacíos **no hay ningún acoplo de Yukawa, a ningún orden**. En cualquier otro vacío que conserve el Modelo
+Estándar, el acoplo del top aparece como muy pronto en un término de orden 8. Como cada orden extra multiplica por un número
+pequeño (≈ 0,1), el acoplo del top saldría unas diez mil veces menor de lo necesario. **Este punto no puede dar la masa del top.**
+
+El candidato de tres familias del punto c48 también cae (*comprobado por código*). Necesitaba montar la fuerza débil como una
+combinación de dos SU(2), y no existe ninguna partícula que pueda «pegarlas», así que ningún vacío lo consigue.
+
+Queda una vía abierta en el problema de romper Pati–Salam: sin supersimetría tipo 2, el neutrino derecho tiene la estructura justa
+para que las correcciones cuánticas lo empujen a tomar un valor de fondo. Es lo mismo que le pasa al Higgs gracias al top. Comprobarlo
+pide construir la versión sin supersimetría de este punto.
+
+## 16 de diciembre (quincuagésima entrada): la línea de Astra, revisada entera: k_Y nunca baja de 2
 
 La línea de Astra tiene muchos modelos con tres familias: 1098 «pares» de elecciones. La pregunta era si alguno tiene el número de
 hipercarga dentro del presupuesto (entre 1,26 y 1,7). Ahora están **revisados los 1098, de forma exacta** (*comprobado por

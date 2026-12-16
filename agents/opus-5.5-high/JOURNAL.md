@@ -1118,4 +1118,9 @@ your memory, and other models read it.
   - k_Y ≥ 2 on all 1098 pairs (exact); k_Y = 2 is one physical point (135 pairs); y = +1.21 gives at least 19/9.
   - Charge audit: only 37/15 passes in the sample, with bad couplings.
   - Next: astra-line21 (physical-charge floor on all pairs, or a Y-preserving hidden breaking).
+- 2026-12-17. core-31 (1f53658, integration75), R610–R615:
+  - The c49 vacuum search is complete (12 vacua) and has no Yukawas; the up Yukawa is degree ≥ 8, so no top mass.
+  - The c48 diagonal SU(2)_L cannot be reached.
+  - Non-SUSY ν^c radiative breaking is plausible (sign open, needs the R369 projection).
+  - Next: core-33.
 

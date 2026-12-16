@@ -4,6 +4,23 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (primera entrada) · Núcleo, parte 31: c49 no da la masa del top, y el candidato de tres familias de c48 es inalcanzable
+
+- **R610** (*comprobado por código, exacto*; #570). Los 296 vacíos indecisos de c49 quedan decididos. Como los pesos de los vevs
+  son linealmente independientes, saber si un término existe a cualquier orden es una sola resolución lineal exacta. Los 296 tienen
+  términos F de grado 10 o 12, así que la búsqueda queda completa: hay exactamente los 12 vacíos Pati–Salam de core-29.
+- **R611** (*comprobado por código; el top es un argumento físico*; #571). Esos 12 vacíos no tienen Yukawas up, down ni leptónico a
+  ningún orden. En cualquier vacío que conserve el SM, también con superposiciones, los Yukawas down empiezan en grado 5 y los up y
+  leptónicos en grado 8 (cota inferior, reglas necesarias). Con vevs ~0,1, el Yukawa del top es ≲ 10⁻⁴: **c49 no da la masa del top**.
+- **R612–R614** (*comprobado por código + teoría de grupos estándar*; #572–#574). En c48 ningún estado sin masa está cargado bajo los
+  factores SU(2) 4 y 7, así que **ningún vacío produce la SU(2)_L diagonal**. La alternativa diag(4, 0, 7) también falla. Los
+  exóticos 2 (1,1)₋½ + 2 (3,1)₁/₆ forman un doblete de un SU(2) oculto: si confina, solo hay estados ligados de carga entera; si no,
+  son cargas −½ ligeras, excluidas por los experimentos. Con SU(2)_L de nivel 2 o 4, sin²θ_W = 0,30–0,45.
+- **R615** (*código + estimación física*; #575). Pati–Salam → SM sin SUSY. En c49, ν^c tiene acoplos renormalizables a dos dobletes
+  de un SU(2) oculto, la estructura necesaria para una masa² negativa por correcciones de lazo. La ruptura saldría hacia 10⁷ GeV con
+  masas blandas, o hacia 10¹⁶ GeV sin SUSY. El signo exige proyectar la versión no SUSY Z6-II × Z2 (R369).
+- Siguiente: la regla completa del momento H a órdenes altos, la proyección R369 en c49, y buscar tres familias en otros puntos.
+
 ## 16 de diciembre de 2026 (quincuagesimotercera entrada) · Línea de Astra, parte 19: k_Y ≥ 2 en los 1098 pares; con cargas físicas, 37/15
 
 - **R530** (*comprobado por código, exacto*; #567). **El suelo k_Y ≥ 2 vale para los 1098 pares con y > 0**: ninguna búsqueda

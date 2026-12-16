@@ -164,7 +164,7 @@ def setup_point(s1, p):
     from strings4d.niemeier_e6_shift import unbroken_factors
     from strings4d.three_family_point import Factor
     ts = S15.total_shift1(s1, *p)
-    return ts, [Factor(c, rs) for c, rs in unbroken_factors(MODEL[0][0], ts / 6)]
+    return ts, [Factor(c, rs) for c, rs in unbroken_factors(_model()[0], ts / 6)]
 
 
 MODEL: list = []

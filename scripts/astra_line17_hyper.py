@@ -2,8 +2,9 @@
 y > 0 ones.
 
 Usage: python scripts/astra_line17_hyper.py ydelta OUTDIR [SECONDS] [SHARD] [NSHARDS]
-       python scripts/astra_line17_hyper.py hyper OUTDIR [SECONDS] [LIMIT]
+       python scripts/astra_line17_hyper.py hyper OUTDIR [SECONDS] [LIMIT] [SHARD] [NSHARDS]
        python scripts/astra_line17_hyper.py full OUTDIR [SECONDS]
+       python scripts/astra_line17_hyper.py summary OUTDIR DATA.json
 
 Reads the stages of scripts/astra_line17_scan.py in OUTDIR.
 
@@ -46,18 +47,24 @@ def candidates(out: Path) -> list[dict]:
     stage), with the classes."""
     t3 = A.plane_table(out, 2)
     pts = {(s1, p): a for s1, p, a in A.points(out / "points.json")}
+    cache_path = out / "pair1.json"
+    cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
     res = []
     for s1, p, c, w, n, db2 in A.three_family_failing(out):
         a = pts[(s1, p)]
         bp3 = t3.get((s1, tuple(x % 3 for x in a)))
         if bp3 is None:
             continue
-        _, facs = A.setup_point(s1, p)
-        lc, lw = A.copy1_index(facs, c), A.copy1_index(facs, w)
+        key = json.dumps([list(s1), [list(x) for x in p], c, w])
+        if key not in cache:
+            _, facs = A.setup_point(s1, p)
+            cache[key] = [A.copy1_index(facs, c), A.copy1_index(facs, w)]
+        lc, lw = cache[key]
         res.append({"s1": list(s1), "p": [list(x) for x in p], "pair": [c, w], "net": n,
                     "db2": db2, "db3": round(bp3[lc] - bp3[lw], 6),
                     "bp3": [bp3[lw], bp3[lc]], "a3": [x % 3 for x in a],
                     "pair1": [lc, lw]})
+    cache_path.write_text(json.dumps(cache))
     return res
 
 
@@ -84,7 +91,10 @@ def stage_ydelta(out: Path, budget: float, shard: int, nshards: int) -> int:
     for r in cands:
         key = json.dumps([r["s1"], r["a3"], r["pair1"]])
         classes.setdefault(key, r)
-    todo = A.shard_of(sorted(classes), shard, nshards)
+    import random
+    order = sorted(classes)
+    random.Random(20261216).shuffle(order)            # a bounded run is a uniform sample
+    todo = A.shard_of(order, shard, nshards)
     path = out / f"ydelta_{shard}.jsonl"
     done = {json.dumps([r["s1"], r["a3"], r["pair1"]]) for r in A.load_jsonl(path)}
     t0, n = time.time(), 0
@@ -113,29 +123,62 @@ def y_table(out: Path) -> dict:
 
 
 def positive_pairs(out: Path) -> list[dict]:
-    """Every candidate pair (all points, not one per class) with its class y > 0."""
+    """Every candidate pair (all points, not one per class) with y > 0. y is the rigid value of
+    its class when computed ("y_from": "class"); otherwise the common value of all computed
+    classes with the same (b'_3 - b'_2) on both planes, if they all agree ("y_from": "db")."""
     tab = y_table(out)
+    common: dict = {}
+    for t in tab.values():
+        common.setdefault((t["db2"], t["db3"]), set()).add(tuple(t["delta3"]))
     res = []
     for r in candidates(out):
         t = tab.get(json.dumps([r["s1"], r["a3"], r["pair1"]]))
-        if t is None or not t["y"] > 0:
+        if t is not None:
+            d3, src = t["delta3"], "class"
+        elif len(common.get((r["db2"], r["db3"]), ())) == 1:
+            d3, src = list(next(iter(common[(r["db2"], r["db3"])]))), "db"
+        else:
             continue
-        d3 = t["delta3"]
-        res.append(dict(r, delta3=d3, y=round((X2 * r["db2"] + d3[1] - d3[0]) / (4 * math.pi),
-                                              4)))
+        y = round((X2 * r["db2"] + d3[1] - d3[0]) / (4 * math.pi), 4)
+        if y > 0:
+            res.append(dict(r, delta3=d3, y=y, y_from=src))
     return res
+
+
+_UNT: list = []
 
 
 def hyper_search(s1, p, c, w, net, limit: int = 20000) -> dict:
     """R327 staged search: all other factors kept, then each single factor broken."""
-    import astra_line15_scan as S15
+    import astra_line14_stage2 as S2
     from astra_line14_stage2 import hypercharges
-    from astra_line15_kmin import setup
 
-    from strings4d.three_family_point import dot
-    A._model()
-    ts = S15.total_shift1(tuple(s1), *[tuple(x) for x in p])
-    total, facs, wts = setup(ts)
+    from strings4d.hidden_neutral_scan import (
+        UntwistedData,
+        chiral_weights_fast,
+        net_spectrum_fast,
+        weight_matrix,
+    )
+    from strings4d.hidden_shift_scan import shift_coordinates
+    from strings4d.three_family_point import anomalous_vector, dot
+    mo = A._model()
+    A.install_caches()
+    if not _UNT:
+        _UNT.append((UntwistedData(mo), weight_matrix(mo[2], mo[1])))
+    unt, wm = _UNT[0]
+    if not getattr(S2, "_l17_cached", False):       # one anomalous vector per spectrum
+        memo: dict = {}
+
+        def cached_anom(total, b1, g1):
+            if id(total) not in memo:
+                memo.clear()
+                memo[id(total)] = (total, anomalous_vector(total, b1, g1))
+            return memo[id(total)][1]
+        S2.anomalous_vector = cached_anom
+        S2._l17_cached = True
+    ts, facs = A.setup_point(tuple(s1), tuple(tuple(x) for x in p))
+    total = net_spectrum_fast(mo, shift_coordinates(mo, ts), unt)
+    wts = chiral_weights_fast(total, wm)
     kept = [i for i in range(len(facs)) if i not in (c, w)]
     c3 = (1, 0) if net > 0 else (0, 1)
     rec = {"s1": list(s1), "p": [list(x) for x in p], "pair": [c, w], "net": net,
@@ -159,11 +202,15 @@ def hyper_search(s1, p, c, w, net, limit: int = 20000) -> dict:
     return rec
 
 
-def stage_hyper(out: Path, budget: float, limit: int) -> int:
+def stage_hyper(out: Path, budget: float, limit: int, shard: int = 0, nshards: int = 1) -> int:
+    import random
     pos = positive_pairs(out)
-    pos.sort(key=lambda r: -r["y"])
-    path = out / "hyper.jsonl"
-    done = {json.dumps([r["s1"], r["p"], r["pair"]]) for r in A.load_jsonl(path)}
+    pos.sort(key=lambda r: json.dumps([r["s1"], r["p"], r["pair"]]))
+    random.Random(20261216).shuffle(pos)              # a bounded run is a uniform sample
+    pos = A.shard_of(pos, shard, nshards)
+    path = out / f"hyper_{shard}.jsonl"
+    done = {json.dumps([r["s1"], r["p"], r["pair"]]) for f in out.glob("hyper_*.jsonl")
+            for r in A.load_jsonl(f)}
     t0, n = time.time(), 0
     with path.open("a") as fh:
         for r in pos:
@@ -175,6 +222,8 @@ def stage_hyper(out: Path, budget: float, limit: int) -> int:
             t1 = time.time()
             rec = hyper_search(r["s1"], r["p"], *r["pair"], r["net"], limit)
             rec["y_pair"] = r["y"]
+            rec["y_from"] = r["y_from"]
+            rec["db"] = [r["db2"], r["db3"]]
             rec["seconds"] = round(time.time() - t1, 1)
             fh.write(json.dumps(rec) + "\n")
             fh.flush()
@@ -226,7 +275,7 @@ def stage_full(out: Path, budget: float) -> int:
     done = {json.dumps([r["s1"], r["p"], r["pair"], r["sol"]["y"]])
             for r in A.load_jsonl(path)}
     t0, n = time.time(), 0
-    recs = A.load_jsonl(out / "hyper.jsonl")
+    recs = [r for f in sorted(out.glob("hyper_*.jsonl")) for r in A.load_jsonl(f)]
     with path.open("a") as fh:
         for r in recs:
             for sol in r["sols"]:
@@ -292,7 +341,7 @@ def summary(out: Path, path: Path):
                                      for s1, p, c, w, n, db2 in tf],
             "candidates": candidates(out),
             "ydelta": sorted(y_table(out).values(), key=lambda r: -r["y"]),
-            "hyper": A.load_jsonl(out / "hyper.jsonl"),
+            "hyper": [r for f in sorted(out.glob("hyper_*.jsonl")) for r in A.load_jsonl(f)],
             "full": A.load_jsonl(out / "full.jsonl")}
     path.write_text(json.dumps(data, indent=0) + "\n")
     return {k: (len(v) if isinstance(v, list | dict) else v) for k, v in data.items()}
@@ -309,7 +358,9 @@ def main():
         nshards = int(sys.argv[5]) if len(sys.argv) > 5 else 1
         print(stage_ydelta(out, budget, shard, nshards))
     elif stage == "hyper":
-        print(stage_hyper(out, budget, int(sys.argv[4]) if len(sys.argv) > 4 else 20000))
+        print(stage_hyper(out, budget, int(sys.argv[4]) if len(sys.argv) > 4 else 20000,
+                          int(sys.argv[5]) if len(sys.argv) > 5 else 0,
+                          int(sys.argv[6]) if len(sys.argv) > 6 else 1))
     elif stage == "full":
         print(stage_full(out, budget))
 

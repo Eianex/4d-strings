@@ -1,6 +1,27 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, primera entrada): el modelo de dos familias no puede dar masa al quark top
+## Lo último (17 de diciembre, segunda entrada): ¿pueden las correcciones de la cuerda saltar el muro? En el mejor caso, no
+
+El muro de los últimos días: con tres familias, el número de la hipercarga sale siempre como mínimo 2, y los datos piden entre
+1,26 y 1,7. Quedaba una salida posible. Al bajar de energía, las fuerzas también cambian al cruzar las masas de partículas
+pesadas y por efectos propios de la cuerda (los «umbrales»), y eso podría compensar un k_Y de 2.
+
+Lo hemos probado en el modelo concreto de la línea de Astra con k_Y = 2 (*comprobado por código; la conclusión depende de
+aproximaciones*):
+
+- Ese modelo tiene 41 parejas de partículas con carga fraccionaria que deben ganar masa. Cada pareja la gana con una combinación de
+  campos de fondo. Si cada campo de fondo vale una fracción ε de la escala de la cuerda, el total va como ε¹⁵⁴, con 154 factores.
+  Sus masas salen muy por debajo de la escala de la cuerda.
+- Estas partículas **debilitan** la hipercarga al bajar de energía, justo lo contrario de lo que haría falta.
+- Probando todas las escalas de supercompañeros (de 1 TeV a la escala de cuerda) o ninguna, lo mejor es un ángulo débil de 0,214 y
+  una fuerza fuerte de 0,205. Los valores medidos son 0,231 y 0,118.
+
+La única salida sería que los campos de fondo fueran casi tan grandes como la escala de cuerda (ε por encima de 0,85). En ese
+régimen nuestros cálculos dejan de ser fiables, así que es una **exclusión condicionada**: vale bajo las aproximaciones usadas. El
+siguiente paso es calcular ε directamente a partir de la condición de equilibrio del vacío. Si sale pequeño, el modelo queda
+descartado.
+
+## 17 de diciembre (primera entrada): el modelo de dos familias no puede dar masa al quark top
 
 Los quarks y los leptones ganan su masa «tocando» el campo de Higgs. La fuerza de ese contacto se llama **acoplo de Yukawa**: cuanto
 mayor es, más pesada es la partícula. El quark top es la partícula más pesada conocida (unos 173 GeV), y su acoplo vale casi 1, el

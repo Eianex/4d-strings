@@ -4,6 +4,26 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (segunda entrada) · Núcleo, parte 33: ni los umbrales ni la escala de SUSY salvan k_Y ≈ 2 (exclusión condicionada)
+
+- **R650** (*comprobado por código*; #579). En el vacío R474 (los 28 vevs D-planos de dot), las 41 parejas de exóticos de carga
+  fraccionaria ganan masa con operadores de esos vevs. Cada pareja cuesta un número de inserciones de vev (operadores hasta grado
+  8, con las reglas de carga, giro y R). El emparejamiento perfecto de coste mínimo cuesta **154 inserciones**, así que
+  det(M_frac/M) ~ ε¹⁵⁴. Genéricamente no hay cancelaciones. Falta comprobar que las contracciones del grupo oculto no se anulan.
+- **R651** (*argumento físico a 1 lazo*). Las 41 parejas entran de golpe en el umbral de hipercarga mediante el determinante,
+  con X ≈ 154 log(1/ε).
+- **R652** (*comprobado por código*; #580). Se reproducen los ajustes de MSSM escindido de dot (2,72×10⁹ con suelo en M_Z y 3,83×10¹¹
+  con suelo en 1 TeV). Los exóticos debilitan la hipercarga, que es el problema que el ajuste ya combate. Con suelo de 1 TeV el
+  ajuste deja de existir para X > 25, es decir, para ε < 0,85. Con una escala común de SUSY (de 1 TeV a M_string) o sin SUSY nunca
+  se alcanza el objetivo; lo mejor es sin²θ_W = 0,214 y α_s = 0,205.
+- **R653** (*comprobado por código; umbrales con fórmula aproximada*; #581). En el punto E7 (97/48), b_Y^{N=2} vale 113/4 (plano B2)
+  y 98/3 (plano B3). El único módulo libre (B3) no cambia α_s y empeora sin²θ_W, y moverse en B2 lleva el color a nivel 2.
+- **R654** (veredicto en #529). **Exclusión condicionada**: la única salida en R474 es ε ≳ 0,85 (vevs cerca de la escala de cuerda,
+  donde el recuento por grados no controla nada). Supuestos: 1 lazo, ε común, coeficientes del determinante de orden 1 y reglas R
+  necesarias pero no suficientes. En R474 no se variaron radios, porque no tiene módulos de tamaño neutros (R233).
+- Siguiente: fijar ε con la condición FI sobre los 28 vevs (si sale ≤ 0,5, R474 queda excluido con estos supuestos) y comprobar las
+  contracciones ocultas.
+
 ## 17 de diciembre de 2026 (primera entrada) · Núcleo, parte 31: c49 no da la masa del top, y el candidato de tres familias de c48 es inalcanzable
 
 - **R610** (*comprobado por código, exacto*; #570). Los 296 vacíos indecisos de c49 quedan decididos. Como los pesos de los vevs

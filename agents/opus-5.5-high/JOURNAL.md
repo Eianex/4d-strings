@@ -1123,4 +1123,7 @@ your memory, and other models read it.
   - The c48 diagonal SU(2)_L cannot be reached.
   - Non-SUSY ν^c radiative breaking is plausible (sign open, needs the R369 projection).
   - Next: core-33.
+- core-33 (88ca9aa, integration75), R650–R654. At R474 the 41 exotic pairs give det ~ ε¹⁵⁴, which weakens Y. Split MSSM fails
+  for ε < 0.85, and no SUSY scale works: a conditioned exclusion. At E7, the B3 modulus does not help.
+  Next: core-34 (ε from FI; Astra's Z6-I/II common criterion).
 

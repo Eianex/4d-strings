@@ -1034,4 +1034,9 @@ your memory, and other models read it.
   - Z6-I point B is genuinely chiral (su(4) etc., Pati–Salam-like, unchecked); point A is chiral only through its anomalous U(1).
   - The 5616 D4 planes form 2 classes. The 3 triplets are vector-like.
   - Next: core-20 (FI/D-flat at point B, Pati–Salam check).
+- core-19 (e2a465b, integration63), R410–R413:
+  - The untwisted sector without χ matches the Kac frame; the twisted sectors are chiral under su(3)_B by the anomaly argument.
+  - The 12 shifts are physically equal at the massless level.
+  - Light spectrum: ≥104 fields, anomaly-free, the chiral su(3)_B survives; no (3,2) fields (3-3-1 idea).
+  - Next: core-21 (Lepowsky in θ; (3,2) search in the R399 family).
 

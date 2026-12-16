@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (vigesimoprimera entrada) · Núcleo, parte 19: el espectro ligero del vacío R389
+
+- **R410** (*sector no girado comprobado por código; sectores girados por argumento de anomalías*; #467). Sin desplazamiento χ, el
+  sector no girado da E₁ = 3 + 2·6̄, E₂ = 6 + 2·3̄, E₃ = 8, igual que en la forma de Kac. Su anomalía su(3)_B es −8, así que los
+  sectores girados aportan +8 y son quirales bajo su(3)_B. Abierto: distinguir 8 tripletes de «1 triplete + 1 sextete» sin χ
+  (construcción de Lepowsky).
+- **R411** (*comprobado por código*; #468). Los 12 candidatos ℤ/3 dan la misma física sin masa: una isometría explícita del
+  Cartan los relaciona estado a estado. R389 vale para todos.
+- **R412** (*comprobado por código*; #469). En el vacío R389, 13 términos cúbicos de masa dan masa a 20 campos; quedan al menos
+  104 campos ligeros (270 estados), sin anomalías, y su(3)_B conserva 7 3̄ + 1 6 netos. **R413** (*idea a comprobar*): no hay
+  dobletes de quark (ningún campo con carga bajo su(3) y su(2) a la vez), pero sí 14 dobletes quirales «tipo leptón» por su(2).
+  Quizá su(3)_B sea una fuerza débil ampliada (modelos 3-3-1) y no el color. Siguiente: el cálculo de Lepowsky en θ y buscar
+  campos (3, 2) en la familia de R399.
+
 ## 18 de diciembre de 2026 (vigésima entrada) · Núcleo, parte 17: el modelo Z6-I es quiral en su punto B, con estructura tipo Pati–Salam
 
 - **R375–R376** (*comprobado por código*; #458–#459). Los puntos D4 A y B de 6A × Z6-I, reescritos como red + desplazamiento con

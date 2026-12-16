@@ -1,6 +1,17 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, decimoséptima entrada): la segunda manera de girar también da materia quiral, con un aire a Pati–Salam
+## Lo último (18 de diciembre, decimoctava entrada): ¿color o fuerza débil ampliada?
+
+Después de que el vacío se reajusta en el modelo 1⁷2⁻⁵3⁻⁵6⁷, miramos qué partículas quedan ligeras, las que veríamos a nuestras
+energías (*comprobado por código*). De 128 tipos de campos, al menos 104 quedan ligeros y sus anomalías siguen cancelándose. La
+fuerza quiral de tipo SU(3) conserva su exceso de 7 antitripletes y 1 sextete.
+
+Pero hay una sorpresa. En el Modelo Estándar, los quarks sienten a la vez la fuerza fuerte (SU(3)) y la débil (SU(2)): son «(3,
+2)». Aquí ninguna partícula ligera siente las dos a la vez. En cambio sí hay muchos dobletes de SU(2) sin pareja, como los
+leptones. Una idea a comprobar: quizá este SU(3) no sea el color sino una versión ampliada de la fuerza débil, como en los
+modelos llamados 3-3-1. Para tener quarks de verdad hace falta encontrar campos (3, 2), y eso es lo siguiente que buscamos.
+
+## 18 de diciembre (decimoséptima entrada): la segunda manera de girar también da materia quiral, con un aire a Pati–Salam
 
 La segunda manera de girar los planos, (1/6, 1/6, −1/3), tiene dos tipos de puntos especiales (lo hemos comprobado en los 5616
 posibles: 3888 son de un tipo y 1728 del otro). En el segundo tipo, el «punto B», la materia distingue izquierda de derecha de

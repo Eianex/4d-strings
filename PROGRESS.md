@@ -4,6 +4,14 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (séptima entrada) · Núcleo, parte 11: 6A es la única forma sin raíces en 6D
+
+- **R310–R313** (*comprobado por código*; claims #380–#383). 1⁵2⁵3¹6¹ no tiene modelo sin raíces en 6D (búsqueda exhaustiva de vecinos
+  de Kneser en las dos clases de rango 8 y det 36: 5 redes, todas con raíces). Así 6A es la única forma sin raíces en 6D, con o sin P1, y
+  «sin raíces + T⁴ + H3 + H4⁺ ⇒ D = 4» ya no necesita P1 (sigue siendo una elección). Espectros 4D de los 11 modelos: 1⁷2⁻⁵3⁻⁵6⁷ (3, 76),
+  1⁵2⁻⁴3¹6⁴ (5, 42), 1⁴2¹3⁻⁴6⁵ (5, 252), 6A (7, 248), R220 (7, 80). El modelo equilibrado no tiene vector de norma 0 en su red invariante:
+  genuinamente 4D. Tres formas 4D más excluidas; quedan 5 abiertas (ninguna con P1).
+
 ## 18 de diciembre de 2026 (sexta entrada) · Núcleo, parte 10: «un plano por peso» (Z6-II) da D = 4 desde la derecha, como elección
 
 - **R303–R308** (*comprobado por código*; claims #373–#378). Con planos derechos hexagonales en el punto de Gepner, D = 10 − 2·(planos);

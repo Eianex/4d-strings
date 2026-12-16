@@ -1102,4 +1102,9 @@ your memory, and other models read it.
 - core-28 (0db8e43, integration74), R550–R555: at the E7 point, 3 families need k_Y = 131/48 at the best consistent vacuum.
   R524's FI claim is corrected (it was a rounding artefact). The D4 + E7 + E8 helicities give an anomalous su(6).
   Next: core-30 (certified exact k_Y floor).
+- #549 merged. Debate seat A core-trinification (2b6b9b5, integration75), R560–R563:
+  - D4 + E7 + E8 has three su(3)₁ but no textbook trinification family.
+  - An FI vacuum keeping su(3)³ exists.
+  - Up to 3 quark doublets fit with colour in su(3) 1 and SU(2)_L in su(3) 3.
+  - The R562 hypercharge sweep was passed to core-30.
 

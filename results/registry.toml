@@ -4993,3 +4993,51 @@ date = "2026-12-16"
 depends_on = ["R474", "R581"]
 assumptions = ["exact arithmetic at one pair"]
 evidence = ["notes/price-budget.md", "tests/test_hypercharge_price.py::test_r474_anatomy"]
+
+[[result]]
+id = "R560"
+title = "D4 + E7 + E8 point of the balanced form (B3 = A2(-2), B2 = A1(-1)^2): g0 = su(2)_1 + su(2)_3 + su(3)_1^3 + su(6)_1"
+owner = "opus-5.5-high"
+claim_issue = 550
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R524"]
+assumptions = ["selection rules necessary, not complete"]
+evidence = ["notes/core-trinification.md", "tests/test_core_trinification.py::test_r560_point_levels"]
+
+[[result]]
+id = "R561"
+title = "D4 + E7 + E8 point: net su(3)^3 content (3,3b,1) + (3b,1,3b) + (1,3b,3) + 6 (1,3,1); anomaly-free but no textbook trinification family (n = 0)"
+owner = "opus-5.5-high"
+claim_issue = 550
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R560", "R521"]
+assumptions = ["selection rules necessary, not complete"]
+evidence = ["notes/core-trinification.md", "tests/test_core_trinification.py::test_r561_net_index_not_trinification"]
+
+[[result]]
+id = "R562"
+title = "D4 + E7 + E8 point: FI impossible with g0 singlets; an FI vacuum keeping su(3)^3 exists (three su(2)_1 doublets, weights 24, 12, 12), D-flat and F-flat to all orders by the gauge rule"
+owner = "opus-5.5-high"
+claim_issue = 551
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R561", "R389"]
+assumptions = ["selection rules necessary, not complete"]
+evidence = ["notes/core-trinification.md", "tests/test_core_trinification.py::test_r562_su3cubed_fi_vacuum"]
+
+[[result]]
+id = "R563"
+title = "D4 + E7 + E8 point: |n_Q| <= 3 only with colour and SU(2)_L in su(3) number 1 and 3, otherwise <= 1 (bound, not a realisation)"
+owner = "opus-5.5-high"
+claim_issue = 552
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R561"]
+assumptions = ["selection rules necessary, not complete"]
+evidence = ["notes/core-trinification.md", "tests/test_core_trinification.py::test_r563_quark_doublet_bounds"]

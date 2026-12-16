@@ -1,6 +1,23 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, cuadragesimosexta entrada): en el punto del color bueno, tres familias salen demasiado «caras»
+## Lo último (16 de diciembre, cuadragesimoséptima entrada): tres colores en un punto, pero no a la manera de libro
+
+La «trinificación» es una idea clásica de gran unificación. Usa **tres** copias de SU(3): una para el color, otra que contiene la
+fuerza débil y otra para la parte «derecha». Una familia entera cabe en tres piezas que conectan esas copias de dos en dos. Es
+atractiva porque trata a quarks y leptones con la misma estructura y da la hipercarga 5/3 automáticamente.
+
+En nuestro modelo encontramos un punto especial con justo eso, **tres SU(3) de nivel 1** (*comprobado por código*). Al calcular su
+contenido de partículas, las tres piezas aparecen, pero una de ellas tiene la orientación al revés. Es como un puzzle donde una pieza
+encaja solo si la giras, y aquí no se puede girar. Por eso no forma familias de trinificación «de libro».
+
+Lo bueno: en ese punto sí existe un vacío estable que mantiene intactas las tres SU(3) y cancela el desequilibrio de energía (el
+término FI). En el punto E7 de antes eso no se conseguía. Y si se coloca el color en la primera SU(3) y la fuerza débil dentro de
+la tercera, caben hasta tres dobletes de quarks.
+
+Lo que falta es ver si existe una hipercarga que dé tres familias completas sin pasar de 1,7. Eso lo calculará de forma exacta el
+agente que ya está midiendo el precio mínimo de las tres familias.
+
+## 16 de diciembre (cuadragesimosexta entrada): en el punto del color bueno, tres familias salen demasiado «caras»
 
 En el punto E7 aparecían dos colores de nivel 1: uno haría de color de verdad y el otro de simetría de familia. Con él, la fuerza
 fuerte salía bien. Faltaba ver si ahí caben **tres familias** con un número de hipercarga razonable: k_Y ≈ 5/3 = 1,67, y como

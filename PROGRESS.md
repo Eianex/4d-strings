@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (quincuagésima entrada) · Debate, asiento A: el punto con tres su(3)₁ no da trinificación de libro
+
+- **R560** (*comprobado por código*; #550). Punto D4 + E7 + E8 de la forma equilibrada (B3 = A2(−2), B2 = A1(−1)²): su(2)₁ +
+  su(2)₃ + **tres su(3)₁** + su(6)₁.
+- **R561** (*comprobado por código*; #550). Contenido neto bajo su(3)³: (3,3̄,1) + (3̄,1,3̄) + (1,3̄,3) + 6 (1,3,1). No tiene
+  anomalías, pero el segundo su(3) aparece como 3̄ en los dos bifundamentales, así que no hay familias de trinificación (n = 0).
+- **R562** (*comprobado por código; reglas de selección necesarias, no completas*; #551). Con singletes de g0 no se puede
+  cancelar FI. **Sí** existe un vacío FI que conserva su(3)³ (tres dobletes de su(2)₁, pesos 24, 12, 12), D-plano y F-plano a
+  todos los órdenes por la regla gauge. Esto es más de lo que se consiguió en el punto E7.
+- **R563** (*cota, no realización*; #552). Caben hasta 3 dobletes de quark netos solo con color y SU(2)_L en los su(3) 1 y 3; en
+  los demás casos, como mucho 1.
+- Siguiente: barrido exacto de hipercargas en el vacío R562, buscando 3 familias con k_Y entre 1,26 y 1,7. Se lo he pasado a
+  core-30.
+
 ## 16 de diciembre de 2026 (cuadragesimonovena entrada) · Núcleo, parte 28: en el punto E7, tres familias cuestan k_Y ≈ 2,73
 
 - **R550** (*comprobado por código; a órdenes altos es un argumento físico*; #543). La regla del momento H no cambia R524: los 15

@@ -185,7 +185,8 @@ Estado: **demostrado en Lean**.
 
 * No hemos construido el orbifold asimétrico completo de D = 6 (izquierda 1⁸2⁸, por ejemplo, con
   la derecha (4, 4, 4) y simetría 6A). Por eso no sabemos si los sectores triviales a la izquierda
-  dan gravitinos extra.
+  dan gravitinos extra. *Hecho después:* ver R180–R183 en
+  [intrinsic-core-d6-orbifold.md](intrinsic-core-d6-orbifold.md) (no los dan; D = 6 sobrevive).
 * Solo cubrimos Gepner de tipo A con simetrías de fase. R149 encontró en (1)⁶ simetrías de orden 6
   con permutaciones de campos y trazas de 6A, y también trazas (5, −3, 8, −3, 5, 24) que no
   vienen de una permutación. En D = 6 habría que repetir el censo con permutaciones.

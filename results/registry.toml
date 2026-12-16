@@ -1876,3 +1876,51 @@ depends_on = ["R151", "R172", "R173"]
 claim_issue = 294
 assumptions = ["CFIV index hep-th/9204102 and its N = 2 threshold role (Harvey-Moore hep-th/9510182), literature"]
 evidence = ["notes/k3-narain.md"]
+
+[[result]]
+id = "R180"
+title = "Explicit D = 6 asymmetric orbifolds without F: model A (Gamma = E8 + E8 + (D4 + D4(-1)), g = (tau + tau + sigma, -sigma), left 1^6 3^6) and model B (E8 + E8 + (A2^2 + A2^2(-1)), g = (1 + iota + (-1), -rho), left 1^8 2^8), right a symplectic Z_6 rotation (1/6, -1/6); even unimodular, g-invariant, no order doubling, level matched in every sector g^k"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R165", "R166", "R167"]
+claim_issue = 296
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "right side is the free T^4 representative of the symplectic Z_6 action, not the Gepner carriers (4,4,4) or (1,10,10)", "H4 holds spectrally (characteristic polynomial of a permutation), not as a permutation of a lattice basis", "no shift vectors"]
+evidence = ["tests/test_intrinsic_core_d6_orbifold.py::test_lattices_are_honest_narain_orbifolds", "tests/test_intrinsic_core_d6_orbifold.py::test_level_matching_all_sectors", "tests/test_intrinsic_core_d6_orbifold.py::test_left_shapes_have_p1", "notes/intrinsic-core-d6-orbifold.md"]
+
+[[result]]
+id = "R181"
+title = "The opposite-chirality gravitini of the left-untwisted sectors are projected out in both D = 6 models: they exist (A: 2 twisted ground states, B: 1) but carry the faithful characters of G/H = Z_{N_L} (A: omega + omega-bar, B: -1), so chirality does not kill D = 6 without F"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R127", "R167", "R180"]
+claim_issue = 297
+assumptions = ["as R180", "modular images at 20 digits, template ratios constant to 1e-10; spin structures tracked on a free fermion", "standard lift of g; the general G/H-character pattern is a conjecture beyond these two models"]
+evidence = ["tests/test_intrinsic_core_d6_orbifold.py::test_left_untwisted_gravitini_are_projected", "notes/intrinsic-core-d6-orbifold.md"]
+
+[[result]]
+id = "R182"
+title = "Both D = 6 orbifolds are chiral 6D (1,0) vacua with T = 1 satisfying H - V + 29 T = 273 exactly (A: V = 192, H = 436; B: V = 390, H = 634), so neither chirality nor anomalies close the no-F D = 6 branch; F, P1 for the whole twist or A2' on the right K3 remain necessary"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R167", "R180", "R181"]
+claim_issue = 298
+assumptions = ["as R180", "multiplets assigned by the right R ground-state charge (q = +-1 gaugini, q = 0 hyperini); T = 1", "gauge-group names ([SO(14) x U(1)]^2 x SU(3); E8 x E7 x SU(2) x SO(3)^2) are heuristic (Kac classification); dimensions are counted"]
+evidence = ["tests/test_intrinsic_core_d6_orbifold.py::test_spectrum_and_gravitational_anomaly", "notes/intrinsic-core-d6-orbifold.md"]
+
+[[result]]
+id = "R183"
+title = "The left-trivial shape 1^24 admits no shiftless Narain Z_6 asymmetric orbifold with a symplectic right twist: det(1 - g_R) = 1 forces an even unimodular definite lattice of rank 4, which does not exist"
+owner = "opus-5.5-high"
+status = "literature"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R165", "R180"]
+claim_issue = 299
+assumptions = ["no shift vectors", "right twist symplectic of exact order 6 on the 4 right bosons"]
+evidence = ["book:Serre, A Course in Arithmetic, ch. V (even unimodular definite lattices have rank divisible by 8)", "tests/test_intrinsic_core_d6_orbifold.py::test_left_trivial_shape_needs_rank4_unimodular", "notes/intrinsic-core-d6-orbifold.md"]

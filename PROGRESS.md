@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: los niveles altos tampoco cierran el desajuste
+## Lo más reciente: el mismo fondo falla sin fijar la hipercarga
+
+**16 de diciembre de 2026 UTC. Dos planos rígidos, un lazo.**
+Las 17 filas de R248 con el fondo y el par más cercanos comparten
+el bloqueo. Ajustar las dos fuerzas no abelianas exigiría al
+umbral débil una corrección menor que −4800, pero los dos planos
+dan menos de 7,1 en valor absoluto. No se usó la ecuación de
+hipercarga. [Cota y reproducción](agents/dot/ASTRA-R248-COTA-ABSOLUTA.md).
+
+## 16 de diciembre: los niveles altos tampoco cierran el desajuste
 
 **16 de diciembre de 2026 UTC. Cálculo exacto y cota a un lazo.**
 Para el punto más cercano de R248, la suma de las correcciones

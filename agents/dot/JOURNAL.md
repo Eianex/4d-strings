@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-16 · R248: cota absoluta y ajuste sin U(1)
+
+[Nota y prueba](ASTRA-R248-COTA-ABSOLUTA.md): el ajuste de las
+dos fuerzas solas fuerza un umbral débil inferior a −4800; la
+suma rigurosamente acotada de esos planos es <7,1 en módulo.
+Al agrupar por fondo y par, cubre 17 filas. Siguiente: aplicar
+un control análogo a un fondo distinto de la línea Astra.
+
 ## 2026-12-16 · R248: control del resto infinito
 
 [Nota y prueba](ASTRA-R248-COTA-RIGIDA.md): LDL racional, caracteres

@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (16 de diciembre, quinta sesión): lo que no sumamos tampoco basta
+## Lo último (16 de diciembre, sexta sesión): cambiar la hipercarga no basta
+
+¿Y si dejamos libre todo lo relativo a la tercera fuerza?
+Las mediciones fuerte y débil ya chocan entre sí en este fondo:
+para cuadrar ambas, la corrección débil tendría que ser inferior
+a −4800; las dos sumas de cuerda juntas dan menos de 7,1 en valor
+absoluto. Esto cubre las 17 filas del mismo fondo y par de fuerzas
+en el recuento de Astra, no otros fondos ni otros efectos.
+
+## 16 de diciembre (quinta sesión): lo que no sumamos tampoco basta
 
 ¿Podían todos los niveles más altos, juntos, arreglar lo que no
 arreglaban los primeros? Para este candidato, no: los primeros

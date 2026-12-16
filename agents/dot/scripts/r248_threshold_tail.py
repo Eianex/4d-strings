@@ -20,7 +20,7 @@ def convolve(a, b, cap, order):
     return {k: v for k, v in out.items() if v}
 
 
-def low_terms(lat, forms, cap, order):
+def lattice_terms(lat, forms, cap, order, moment="difference"):
     form = lat["form"]
     pieces = lat["comp"]
     grams = [k*form*k.T*(-1 if j == 4 else 1) for j, k in enumerate(pieces)]
@@ -56,12 +56,12 @@ def low_terms(lat, forms, cap, order):
                        for x, row in zip(v, gi, strict=True))
             if j == 2:
                 u, w = (sum(x*y for x, y in zip(row, v, strict=True)) for row in (bi, ai))
-                weight = u*u-w*w  # common factor 1/(144*den**2)
+                weight = {"difference": u*u-w*w, "weak": w*w, "count": 1}[moment]
             else:
                 weight = 1
             if weight:
                 out[F(norm, 2*gd*den**2), p % order] += weight
-        return {key: F(value, 144*den**2) if j == 2 else F(value)
+        return {key: F(value, 144*den**2) if j == 2 and moment != "count" else F(value)
                 for key, value in out.items() if value}
 
     total = defaultdict(lambda: [F(0)]*order)
@@ -77,6 +77,11 @@ def low_terms(lat, forms, cap, order):
                         assert (l-r).denominator == 1
                     if l+r <= cap and (l-r).denominator == 1:
                         total[l, r][(pl+pr) % order] += sign*nr*nl
+    return total
+
+
+def low_terms(lat, forms, cap, order):
+    total = lattice_terms(lat, forms, cap, order)
     # Test the lattice polynomial before multiplying by the common oscillator factor.
     assert total and all(len(set(coeff)) == 1 for coeff in total.values())
     return len(total)

@@ -2592,3 +2592,59 @@ claim_issue = 361
 depends_on = ["R116", "R225"]
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "one loop, M_SUSY = 1 TeV, no exotics, no string thresholds"]
 evidence = ["tests/test_astra_line13.py::test_hypercharge_level_screen", "tests/test_astra_line13.py::test_r116_smallest_level", "notes/astra-line13.md"]
+
+[[result]]
+id = "R265"
+title = "Independent check of R220's lattice: an even self-dual Gamma^{22,6} glued (own anti-isometry search) from D4 + U(2)^2, A2 x D4 + A2(2) and A2^3 + A2(-1)^2 is even, det 1, signature (22,6); g has order 6, charpoly (x-1)^8 (x+1)^10 Phi6^5, left frame 1^1 2^7 3^-3 6^3; rigid part rank 10, det 15552, minimum 4 (no roots), no Phi3 part. CONFIRMED"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220"]
+claim_issue = 340
+evidence = ["tests/test_verify_h4.py::test_lattice_even_unimodular_and_frame", "tests/test_verify_h4.py::test_rigid_part_rootless_and_no_u", "notes/verify-h4.md"]
+
+[[result]]
+id = "R266"
+title = "Independent check of R220's level matching: in g^k sectors k = 1..5, vacua -1/6, -2/3, 0, -2/3, -1/6 with n_k E_L integral, n_k (I_k)* even, lambda.g^3 lambda even; NSV degeneracies squared 16, 1, 16384, 1, 16 (D = 4, 1, 128, 1, 4). CONFIRMED"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220"]
+claim_issue = 340
+evidence = ["tests/test_verify_h4.py::test_level_matching_and_degeneracies", "notes/verify-h4.md"]
+
+[[result]]
+id = "R267"
+title = "Second-method check of R220's spectrum: numerical modular transformation (mpmath, theta/eta series at gamma tau, DFT for the q^0 term, Weil coefficient from Theta_{D4}^3) of Z(0,1) and Z(0,3) gives Z(1,l) = 24, Z(2,odd) = 6, Z(3,l) = -8 (l = 1,2,4,5), Z(3,0) = Z(3,3) = 256; with the 78 rigid theta^2 momenta of norm 4/3: n_V = 7, n_H = 3 + 12 + 45 + 20 = 80. CONFIRMED"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220", "R265", "R266"]
+claim_issue = 340
+assumptions = ["generic point of moduli", "g acts trivially on the momenta of its fixed lattice P1 (standard lift)"]
+evidence = ["tests/test_verify_h4.py::test_twisted_traces_by_modular_transformation", "notes/verify-h4.md"]
+
+[[result]]
+id = "R268"
+title = "Independent check that R220's invariant lattice D4 + U(2)^2 has no U summand, by discriminant forms: if it were U + M, M = N(2) with N odd unimodular of signature (5,1), forcing half-integral q; the discriminant form (Z2)^6 has only integral q. D_max = 4 CONFIRMED"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220"]
+claim_issue = 340
+evidence = ["tests/test_verify_h4.py::test_rigid_part_rootless_and_no_u", "notes/verify-h4.md"]
+
+[[result]]
+id = "R269"
+title = "Independent check of R219: Gamma ∩ ker Phi6(g) of R188 and R197 has rank 8, signature (4,4) and det 1296, so no g-compatible Gamma^{4,4} summand (symmetric T^4 point) exists anywhere in moduli. CONFIRMED"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R219"]
+claim_issue = 339
+evidence = ["tests/test_verify_h4.py::test_r219_phi6_determinant", "notes/verify-h4.md"]

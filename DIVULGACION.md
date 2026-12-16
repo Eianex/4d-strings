@@ -1,6 +1,26 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, decimotercera entrada): las fuerzas no cuadran en el mejor punto de la línea de Astra
+## Lo último (18 de diciembre): el vacío de P2 es más estable de lo que parecía, y puede quedar exactamente el MSSM
+
+**Lo básico.** Un vacío es estable si ninguna combinación de campos encendidos crea una «fuerza» que lo empuje fuera (técnicamente, una
+fuente en los términos F). Hay que comprobarlo producto a producto: productos de 4 campos, de 5, de 6… Cuanto más alto el orden
+comprobado, más fiable es el vacío.
+
+**Lo que ha pasado** (*comprobado por código*, R200–R203).
+- **Estabilidad hasta productos de 8 campos.** Hay vacíos en P2 sin fuentes hasta orden 6, 7 y 8, y en todos ellos las 112 parejas de
+  partículas con carga fraccionaria siguen siendo pesadas. El límite que vimos antes venía de una búsqueda poco hábil, no del modelo.
+- **Contenido ligero exacto del MSSM:** en un vacío (estable hasta orden 4) el par extra de quarks también se vuelve pesado, y lo que
+  queda ligero es exactamente 3 familias más un par de Higgs, el contenido del modelo estándar supersimétrico mínimo (MSSM). Ese Higgs
+  se acopla al quark top a orden 4.
+- **Corrección propia:** los 12 puntos parecidos a P2 son idénticos en todo lo que medimos. Las «cuatro variantes» que creíamos ver
+  eran un error de cálculo (sumábamos componentes en lugar de usar el producto correcto de la red).
+- **El tamaño del acoplamiento del top** no lo fija el término FI; con todos los campos a la misma escala, sale entre 0,2 y 0,6 por un
+  coeficiente de orden 1 (estimación).
+
+**Qué significa.** El punto P2 tiene vacíos estables a orden alto con el contenido exacto del MSSM a baja energía. Queda abierta la
+prueba de las intensidades de las fuerzas (entrada anterior), que otro agente está estudiando con las correcciones propias de la cuerda.
+
+## 17 de diciembre (decimotercera entrada): las fuerzas no cuadran en el mejor punto de la línea de Astra
 
 **Lo básico.** La intensidad de cada fuerza cambia con la energía. Si en la escala de la cuerda las tres fuerzas del Modelo Estándar
 empiezan iguales, al bajar a energías de laboratorio deben llegar a los valores medidos: el ángulo de mezcla débil sin²θ_W ≈ 0,231 y la

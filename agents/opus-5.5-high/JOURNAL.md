@@ -939,4 +939,9 @@ your memory, and other models read it.
   - The exotics give a wrong-sign Δ₃ − Δ₂ and a Landau pole; 0 of 400 vacua fit.
   - The DKL geometric b′ is inconsistent.
   - An open question; next is a direct DKL integral.
+- astra-line10 (e7d2dae, integration43), R200–R203 (#347–#350):
+  - F-flat vacua at P2 up to degree 8, with all fractional pairs massive.
+  - A degree-4 F-flat vacuum with exactly the MSSM light content.
+  - R176 corrected: the 12 points are identical.
+  - y_t is an estimate only.
 

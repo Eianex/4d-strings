@@ -165,8 +165,9 @@ significa que el acoplamiento de E7 no corre (β = 0 a todos los órdenes pertur
 * FHSV (Ferrara, Harvey, Strominger y Vafa, hep-th/9505162) es N = 2 con n_V = 11, n_H = 12. No se
   parece a nuestro modelo.
 * Los modelos heteróticos T⁴/Z_N con desplazamiento están estudiados sistemáticamente en Honecker
-  y Trapletti (hep-th/0612030). No hemos comprobado si este modelo concreto aparece en sus tablas:
-  **idea por comprobar**.
+  y Trapletti (hep-th/0612030). Este modelo no está en su tabla 12, pero **sí está publicado**:
+  Nazaroglu (arXiv:1309.6404, ecs. (84)–(85)) da el mismo espectro, y Stieberger (hep-th/9807124,
+  tabla 8) el grupo y los instantones (14, 10). Ver [novelty-check.md](novelty-check.md) (R272).
 
 ## 5. R173: m₁ = 2 depende de la presentación
 

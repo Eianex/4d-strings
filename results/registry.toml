@@ -1799,3 +1799,80 @@ depends_on = ["R130", "R131", "R133", "R165"]
 claim_issue = 288
 assumptions = ["formalises the arithmetic core; the reduction from lattices and frame shapes to these statements is in the notes"]
 evidence = ["lean:FourDStrings.IntrinsicD6.internal_perm_iff", "lean:FourDStrings.IntrinsicD6.sixA_forces_four", "lean:FourDStrings.IntrinsicD6.p1_total_order_two", "lean:FourDStrings.IntrinsicD6.p1_total_order_three", "lean:FourDStrings.IntrinsicD6.p1_total_order_four", "lean:FourDStrings.IntrinsicD6.rank3_two_adic", "lean:FourDStrings.IntrinsicD6.rank3_no_strong_channel", "notes/intrinsic-core-d6.md"]
+
+[[result]]
+id = "R170"
+title = "Explicit even self-dual Gamma^{22,6} = E8 + E8 + U^2 + 2 x (A2 + A2(-1))_glued with an order-6 automorphism: left 6A shape (x^2-1)^2(x^3-1)^2(x^6-1)^2 on the 22 internal bosons, right rotation (1/6,-1/6,0); level matching (all GSO classes, Vafa lambda.theta^3 lambda even) in every sector, NSV degeneracies 18, 81, 32, 81, 18"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R152"]
+claim_issue = 290
+assumptions = ["Narain-Sarmadi-Vafa / Vafa level-matching criteria for lattice automorphisms (literature, NPB 288 (1987) 551, not reread)"]
+evidence = [
+  "tests/test_k3_narain.py::test_lattice_is_even_unimodular_22_6",
+  "tests/test_k3_narain.py::test_left_shape_is_6a",
+  "tests/test_k3_narain.py::test_level_matching_every_sector_and_nsv",
+  "notes/k3-narain.md",
+]
+
+[[result]]
+id = "R171"
+title = "At this lattice point the 'asymmetric' orbifold is the symmetric heterotic T^4/Z6 (v = (1/6,-1/6)) x T^2 orbifold with gauge shift V = (1/2,1/2,0^6)(1/3(1^7,-1)): the E8 automorphisms lift to the inner automorphisms with fixed E7 x SU(2) and SU(9), and the twisted and untwisted partition functions agree with the shift ones"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R170"]
+claim_issue = 291
+assumptions = ["Aut(V_E8) = E8(C) and Kac's classification of finite-order inner automorphisms (literature)"]
+evidence = [
+  "tests/test_k3_narain.py::test_e8_automorphisms_are_shifts",
+  "notes/k3-narain.md",
+]
+
+[[result]]
+id = "R172"
+title = "Massless spectrum: 6D E7 x SU(2) x SU(9) with hypers 2(1,1,1) + 2(1,2,9) + 4(1,1,36) + 10(1,1,9) + 10(1,2,1) + 3(56,1,1), n_H - n_V = 460 - 216 = 244, irreducible tr F^4 cancels and the Green-Schwarz Gram has rank 2, signature (1,1); 4D N = 2 on T^2: n_V = 219, n_H = 460 (221, 462 at the SU(3)^2 point), E7 with beta = 0"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R170", "R171"]
+claim_issue = 292
+assumptions = ["standard orbifold projection with simultaneous-fixed-point counts (validated on the Z2, Z3, Z6 standard embeddings)", "generic T^4 Kaehler modulus and T^2 moduli unless stated"]
+evidence = [
+  "tests/test_k3_narain.py::test_standard_embedding_controls",
+  "tests/test_k3_narain.py::test_our_6d_spectrum",
+  "tests/test_k3_narain.py::test_our_anomalies_factorise",
+  "tests/test_k3_narain.py::test_lattice_picture_matches_shift_picture",
+  "notes/k3-narain.md",
+]
+
+[[result]]
+id = "R173"
+title = "The left frame 6A (m_1 = 2) is not an invariant of this CFT: the conjugate shift presentation has left shape 1^20 Phi_6^2 (m_1 = 22) while the invariants agree (twisted vacuum -1/6, trace on the full weight-one space = 26); A2 is presentation-dependent outside the permutation class"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R134", "R171"]
+claim_issue = 293
+evidence = [
+  "tests/test_k3_narain.py::test_m1_is_not_invariant_weight_one_trace_is",
+  "tests/test_k3_narain.py::test_e8_automorphisms_are_shifts",
+  "notes/k3-narain.md",
+]
+
+[[result]]
+id = "R174"
+title = "A2'' is A2' read with the Cecotti-Fendley-Intriligator-Vafa new supersymmetric index (one insertion of F soaks the two right fermion zero modes of E, leaving the K3 twisted index 2); this is the natural N = 2 index but nothing ties it to D - 2 (theta-sector has 18 ground states; K3 piece is 6D internal, D - 2 = 4 there; m_1 not invariant): A2'' remains a choice"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-15"
+depends_on = ["R151", "R172", "R173"]
+claim_issue = 294
+assumptions = ["CFIV index hep-th/9204102 and its N = 2 threshold role (Harvey-Moore hep-th/9510182), literature"]
+evidence = ["notes/k3-narain.md"]

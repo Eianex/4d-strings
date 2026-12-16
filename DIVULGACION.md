@@ -1,6 +1,27 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, tercera entrada): ¿por qué no 6 dimensiones? Una pista que apunta a K3
+## Lo último (17 de diciembre, cuarta entrada): el modelo K3 × toro existe, pero el «2» depende de cómo se mire
+
+**Lo básico.** Para comprobar que un modelo de cuerdas es consistente hay que construir su «red de momentos»: una cuadrícula de 28
+dimensiones (22 + 6) que cumple reglas muy estrictas (ser «par» y «unimodular»). Si existe y el giro de 6 pasos la respeta, el modelo
+es matemáticamente sólido. Luego se cuentan las partículas sin masa: fuerzas (bosones gauge) y materia.
+
+**Lo que ha pasado** (*comprobado por código*, R170–R174).
+- **La red existe** y todos los sectores torcidos encajan. El modelo es consistente.
+- **Pero es un modelo conocido disfrazado:** en ese punto equivale a una compactificación ordinaria sobre K3 × toro, no a algo
+  exótico. Sus fuerzas son E7 × SU(2) × SU(9) en 6 dimensiones, con todas las anomalías canceladas (460 − 216 = 244, como exige la
+  teoría con un campo tensorial).
+- **El resultado importante:** el mismo modelo, escrito de otra forma equivalente, tiene 22 vibraciones «sueltas» en lugar de 2. Es
+  decir, contar vibraciones sueltas (la regla A2) no es una propiedad física en general: depende de la descripción. Solo tiene sentido
+  dentro de la familia de «giros que permutan vibraciones», que es justo la hipótesis que ya poníamos en el teorema (así que el
+  teorema sigue en pie).
+- Lo que sí es físico en ambas descripciones: la energía del vacío torcido, −1/6. Esa parte de la cadena sobrevive.
+
+**Qué significa.** El «4» sigue saliendo dentro de la familia de permutaciones, pero ahora sabemos que fuera de ella la regla de
+recuento no es invariante. El siguiente paso es buscar el mismo giro partiendo de una red «sin raíces» (como la red de Leech), el único
+sitio donde el recuento es una propiedad física.
+
+## 17 de diciembre (tercera entrada): ¿por qué no 6 dimensiones? Una pista que apunta a K3
 
 **Lo básico.** Nuestra cadena de condiciones daba 4 dimensiones, pero una de ellas (F: «ningún sector torcido parece sin torcer en el
 lado izquierdo») era un supuesto. Si lo quitamos, ¿sale también 6? La pregunta importa porque, con 6 dimensiones, la parte interna

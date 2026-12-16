@@ -1,6 +1,23 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, trigesimonovena entrada): el ángulo débil casi encaja, pero el color sale demasiado débil
+## Lo último (16 de diciembre, cuadragésima entrada): el muro del 3 se cae en la línea de Astra
+
+En la línea de Astra, el modelo tiene tres familias, y la pregunta es si las tres fuerzas pueden nacer unificadas. Para eso, el
+número de la hipercarga, k_Y, tiene que valer 5/3 = 1,67 (el valor de las grandes teorías unificadas). Hace unas horas parecía
+haber un muro: en todos los casos encontrados salía k_Y ≥ 3.
+
+El muro era falso. La búsqueda antigua se detenía tras probar 5000 combinaciones, y por eso no veía las mejores. La nueva búsqueda
+calcula en cada paso el menor k_Y que todavía se puede alcanzar y descarta solo las ramas que ya no pueden bajar del objetivo. Así
+no se pierde ninguna solución, y además es unas 18 veces más rápida.
+
+- **Resultado** (*comprobado por código, con aritmética exacta*): hay hipercargas con **k_Y = 2**, sin perder las tres familias.
+  Es el mejor valor de esta línea.
+- **Qué implica:** con k_Y = 2 y con supercompañeros, el ángulo débil sale 0,217 (el medido es 0,231). La fuerza fuerte sale 0,22:
+  todavía es el doble de la medida (0,118), pero es el mejor valor de esta línea hasta ahora.
+- **Lo que queda:** en los 430 casos revisados de 1098, ninguno baja de 2. Todavía no hemos encontrado 5/3, y quedan 668 casos
+  por revisar.
+
+## 16 de diciembre (trigesimonovena entrada): el ángulo débil casi encaja, pero el color sale demasiado débil
 
 Las tres fuerzas del Modelo Estándar tienen intensidades distintas a nuestra escala de energía: la fuerte (el color) es la más
 intensa, después la débil, y después la de hipercarga. En una teoría de cuerdas las tres nacen con intensidades fijadas por unos

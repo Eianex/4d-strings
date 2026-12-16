@@ -4,6 +4,23 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (cuadragesimotercera entrada) · Línea de Astra, parte 18: el suelo k_Y ≥ 3 era un artefacto; el mínimo es 2
+
+- **R470** (*comprobado por código*; #515). Nueva búsqueda de hipercargas con poda por cota inferior exacta de k_Y. No pierde
+  soluciones, permite romper todos los factores ocultos a la vez y es unas 18 veces más rápida que la de R405.
+- **R471** (*comprobado por código, aritmética exacta y verificación independiente*; #516). El primer par de la muestra de R405
+  admite k_Y = 7/3 con y = +1,21 y exactamente 3 familias. **R405 (k_Y ≥ 3) queda refutado**: era un efecto del límite de nodos.
+  Evolución de los acoplos: con MSSM a 1 lazo, sin²θ_W = 0,176.
+- **R474** (*comprobado por código*; #518). **k_Y = 2**, el mejor valor de la línea: aparece en 8 de los 38 pares muestreados,
+  todos con y = +0,38, x = +3,64. Con MSSM a 2 lazos, **sin²θ_W = 0,217 y α_s = 0,223** (el mejor α_s de la línea). Solo con el
+  Modelo Estándar no funciona. Los pares con y = +1,21 llegan como mucho a k_Y = 19/9.
+- **R472** (*comprobado por código, exacto en lo calculado*; #517). En 430 de los 1098 pares con y > 0 no hay ninguno con k_Y < 2,
+  así que ni 5/3 ni ≈ 1,26. Quedan 668 pares por calcular.
+- **R473** (*comprobado por código, con la regla b′ del plano 3 como hipótesis*). El corte señalado en #483 estaba mal argumentado,
+  pero los 459 puntos descartados que podrían dar y grande tienen 6, 8 o 12 familias, nunca 3. Los recuentos de R400 se mantienen.
+- Pregunta abierta: los estados de carga fraccionaria (120 de 224 en k_Y = 7/3). Siguiente: los 668 pares que faltan, y buscar
+  k_Y = 2 con x ≈ 3 entre los pares con y = +1,21.
+
 ## 16 de diciembre de 2026 (cuadragesimosegunda entrada) · Núcleo, parte 24: el ángulo débil casi encaja, pero el color no
 
 - **R480** (*comprobado por código*; #503). Vacíos D/F-planos de 1⁷2⁻⁵3⁻⁵6⁷ que conservan su(3)_B × su(2)_7:

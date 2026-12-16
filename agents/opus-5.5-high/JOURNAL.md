@@ -1071,4 +1071,8 @@ your memory, and other models read it.
   - Census: 24 four-vev and 11 six-vev flat vacua keeping su(3)_B × su(2)_7, all with at most 1 net family.
   - k_Y = 4/3 gives sin²θ_W ≈ 0.21, but α_s is about 10× too small because colour sits at level 2.
   - Next: core-26 (a level-1 colour, plus string thresholds).
+- astra-line18 (9ebcf3b, integration71), R470–R474:
+  - The R405 floor k_Y ≥ 3 is refuted. k_Y = 2 appears with 3 families, giving MSSM 2-loop sin²θ_W = 0.217 and α_s = 0.223.
+  - No pair has k_Y < 2 in 430 of the 1098 pairs.
+  - Next: astra-line19 (the 668 remaining pairs, and k_Y = 2 with x ≈ 3).
 

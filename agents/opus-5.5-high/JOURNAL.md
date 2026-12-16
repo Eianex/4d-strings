@@ -1059,4 +1059,8 @@ your memory, and other models read it.
   - 1098 three-family pairs with y > 0, but k_Y ≥ 3 in every hypercharge found (sample).
   - The plane-2 b′ rule is never positive.
   - Next: astra-line18 (two-factor breaking; prove the k_Y ≥ 3 floor; certify the plane-3 cut from #483).
+- core-23 (433e049, integration68), R460–R463:
+  - In the R432 vacuum: 96 light fields, anomaly-free; the (3̄, 2) takes Y = 1/6 with k_Y = 7/3 (2 of 256 patterns).
+  - Net Q + 9 d^c + sextets; no net u^c or lepton doublet. The 3-3-1 reading fails.
+  - Next: core-24 (running with k₃ = 2, k_Y = 7/3; other vacua for u^c and L).
 

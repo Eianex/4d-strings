@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, trigesimosexta entrada): mil modelos con el empujón correcto, pero el número de carga no baja
+## Lo último (16 de diciembre, trigesimoséptima entrada): un doblete de quarks con la carga correcta
+
+En el Modelo Estándar, cada partícula lleva una «hipercarga», un número que, combinado con la fuerza débil, da su carga eléctrica.
+El doblete de quarks izquierdos (el par «arriba-abajo») tiene hipercarga +1/6, y de ahí salen las cargas +2/3 y −1/3 de los quarks
+u y d.
+
+En el vacío nuevo del modelo 1⁷2⁻⁵3⁻⁵6⁷, la partícula con forma de quark (3̄, 2) admite exactamente esa hipercarga, y todas las
+demás partículas con color pueden llevar cargas de quark a la vez (*cálculo exacto*). De 256 combinaciones posibles, solo 2
+funcionan. Las anomalías del Modelo Estándar se cancelan, y la teoría permite el término que da masa a los quarks de tipo «abajo».
+
+El contenido todavía es raro. Hay un doblete de quarks, nueve antiquarks de tipo «abajo» y partículas exóticas con seis colores,
+pero falta el antiquark de tipo «arriba» y un doblete de leptones (como el par electrón-neutrino). Además, el número de carga sale
+7/3, no 5/3. Es el modelo que más se parece al Modelo Estándar desde la regla del 4, pero aún no es nuestro mundo. Lo siguiente es
+buscar otros vacíos estables donde aparezcan las piezas que faltan, y calcular cómo evolucionan las fuerzas.
+
+## 16 de diciembre (trigesimosexta entrada): mil modelos con el empujón correcto, pero el número de carga no baja
 
 Recorrimos los 17 550 puntos donde falla la simetría de «tres copias» que bloqueaba la unificación en los modelos de Astra
 (*comprobado por código*). Hay 1098 modelos de tres familias donde las correcciones de la cuerda empujan la fuerza fuerte en el

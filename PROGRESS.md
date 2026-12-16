@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (cuadragésima entrada) · Núcleo, parte 23: el (3̄, 2) admite la hipercarga de un doblete de quarks
+
+- **R460** (*comprobado por código; cota inferior*; #490). En el vacío R432 queda su(2)⁵ ⊕ su(3)_A ⊕ su(3)_B ⊕ u(1)⁵; 33 términos
+  de masa dejan 96 campos ligeros (272 estados), con todas las anomalías nulas. El (3̄, 2) y el (6̄, 2) siguen ligeros.
+- **R461** (*exacto sobre los racionales*; #491). Con Y(3̄, 2) = 1/6 y todos los tripletes de color con cargas de quark singlete,
+  exactamente 2 de 256 patrones de signo funcionan, ambos con **k_Y mínimo = 7/3**. Los su(3) están a nivel 2 y los su(2) a nivel
+  1: en la escala de la cuerda sin²θ_W = 3/10 y α₃ = α₂/2 (evolución sin calcular).
+- **R462** (*comprobado por código; la lectura como quarks es idea a comprobar*; #492). Contenido neto bajo el grupo del Modelo
+  Estándar: Q + 9 d^c + sextetes de color + (1, 2)_{1/2} + e^c + singletes, con todas las anomalías del Modelo Estándar canceladas
+  (los sextetes suplen la falta de u^c). Se permite un Yukawa cúbico de tipo «down» Q·d^c·H_d. Faltan un u^c neto y un doblete
+  leptónico neto; 56 estados sin color con carga ±½ (pregunta abierta).
+- **R463** (*exacto*; #493). La lectura 3-3-1 invertida también falla en el vacío R432. Siguiente: evolución con k₃ = 2 y k_Y = 7/3,
+  y otros vacíos que conserven su(3)_B × su(2)_7 buscando u^c y dobletes leptónicos netos.
+
 ## 16 de diciembre de 2026 (trigesimonovena entrada) · Línea de Astra, parte 17: el signo correcto existe, pero la hipercarga no baja de 3
 
 - **R400–R401** (*comprobado por código; un corte heurístico señalado por dot en #483*; #484–#485). Se barrieron los 17 550 puntos

@@ -26,13 +26,17 @@ def _load(name):
 
 
 @pytest.fixture(scope="module")
-def p16():
+def _p16_modules():
+    return _load("astra_line16_plane3"), _load("astra_line15_scan")
+
+
+@pytest.fixture
+def p16(_p16_modules, monkeypatch):
+    # per test, not per module: under pytest-xdist's load distribution, tests of other modules
+    # run between ours on the same worker and must see the default SCALE
     import strings4d.three_family_point as tfp
-    s15 = _load("astra_line15_scan")
-    old = tfp.SCALE
-    tfp.SCALE = s15.FINE_SCALE
-    yield _load("astra_line16_plane3"), s15
-    tfp.SCALE = old
+    monkeypatch.setattr(tfp, "SCALE", _p16_modules[1].FINE_SCALE)
+    return _p16_modules
 
 
 def test_phase_tables_and_links(p16):

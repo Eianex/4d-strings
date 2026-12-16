@@ -3176,3 +3176,63 @@ claim_issue = 378
 depends_on = ["R253", "R302", "R304", "R305"]
 assumptions = ["L / T are a dictionary choice 'trio member <-> plane'"]
 evidence = ["tests/test_core_ten.py::test_r308_selector_is_independent_of_a2", "notes/core-10.md"]
+
+[[result]]
+id = "R315"
+title = "At the Gepner point the lattice twist of the Z6-II models 6A, 1^1 2^7 3^-3 6^3 and 1^7 2^-5 3^-5 6^7 maps the A2(-1) of B6, B3, B2 to itself as rotations of order 6, 3, 2 (traces 1, -1, -2)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 390
+depends_on = ["R302", "R307"]
+assumptions = ["Gepner point = A2(-1) spanning each right plane (R307)"]
+evidence = ["tests/test_core_twelve.py::test_r315_lattice_twist_on_gepner_planes", "notes/core-12.md"]
+
+[[result]]
+id = "R316"
+title = "The cover lift of a plane rotation is a choice of Gepner frame: all 27 lifts act on the torus currents as rotation x translation (9 translation classes), and right-moving translations (symmetries of the model) conjugate them into the lattice rotation; L holds in some frames and not others, so the model only fixes the angles (T)"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 390
+depends_on = ["R303", "R304", "R305", "R315"]
+assumptions = ["conjugation by right translations e^{2 pi i b.p_R} gives the same orbifold (standard for Narain orbifolds)", "cocycle signs of the phi-basis vertex operators not computed"]
+evidence = ["tests/test_core_twelve.py::test_r316_cover_lift_is_a_frame_choice", "notes/core-12.md"]
+
+[[result]]
+id = "R317"
+title = "6A x Z6-II at a generic point: 4D N = 1 with U(1)^6 and 196 chiral multiplets (10 untwisted, 64 theta, 90 theta^2 + theta^4, 32 theta^3); the U(1)^6 spectrum is vector-like, Tr Q = Tr QQQ = 0, no anomalous U(1), zero net families"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 391
+depends_on = ["R195", "R302"]
+assumptions = ["Vafa's prescription g^k = e(L0 - Lbar0) on H_k", "trace values in floating point rounded to integers (checked)"]
+evidence = ["tests/test_core_twelve.py::test_r317_generic_spectrum_and_anomalies", "notes/core-12.md"]
+
+[[result]]
+id = "R318"
+title = "6A x Z6-II at the Gepner point: left lattice of rank 22, det 27, roots E6 + D7 + E7; invariant gauge algebra su(4)^2 + sp(6) + sp(4) + su(2)^2 + u(1)^5 (dim 72, rank 18)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 392
+depends_on = ["R302", "R307"]
+assumptions = ["floating point, tolerance 1e-6, on an exact Lie algebra", "levels not checked"]
+evidence = ["tests/test_core_twelve.py::test_r318_gepner_point_gauge_algebra", "notes/core-12.md"]
+
+[[result]]
+id = "R319"
+title = "6A x Z6-II at the Gepner point: 72 vector and 434 chiral multiplets (136 untwisted, 64 theta, 90 theta^2 + theta^4, 144 theta^3); the untwisted sector is chiral under g0; twisted g0 representations and anomalies open"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 393
+depends_on = ["R317", "R318"]
+assumptions = ["twisted-sector g0 representations not computed"]
+evidence = ["tests/test_core_twelve.py::test_r319_gepner_point_matter", "notes/core-12.md"]

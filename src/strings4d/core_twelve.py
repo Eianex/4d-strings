@@ -54,6 +54,13 @@ LEFT_BOSONS = [F(1, 2)] * 2 + [F(1, 3)] * 4 + [F(1, 6)] * 2  # B2, B3, B6 left (
 RIGHT_BOSONS = [F(1, 6), F(1, 3), F(-1, 2)]  # B6, B3, B2 right planes
 NLF = 8  # light-cone 2 + B1 6
 NRF = 2  # light-cone 2
+TWIST = "Z6II"  # core_sixteen loads a second instance of this module with the Z6-I data
+RIGID = ("B1",)  # blocks with no right-moving part (listed first in the block order)
+
+
+def _choice(key: tuple) -> dict:
+    """The library blocks of the model for a left shape (core_nine.REALIZED)."""
+    return REALIZED[(TWIST, 4)][key]
 
 # ---------------------------------------------------------------------------- the model
 
@@ -61,15 +68,15 @@ NRF = 2  # light-cone 2
 @cache
 def model(key: tuple = KEY) -> dict:
     """The explicit Z6-II model of R302 for a left shape: Gram, g (rows), block choice."""
-    choice = REALIZED[("Z6II", 4)][key]
+    choice = _choice(key)
     m = build(choice)
-    m["checks"] = model_checks(m, frame_of_key(key), 4, "Z6II")
+    m["checks"] = model_checks(m, frame_of_key(key), 4, TWIST)
     return m
 
 
 def b1_factors(key: tuple = KEY) -> list[sp.Matrix]:
     """The orthogonal factors of the rigid invariant lattice B1 (atom Gram matrices)."""
-    return [atom(n)[0] for n in REALIZED[("Z6II", 4)][key]["B1"]]
+    return [atom(n)[0] for n in _choice(key)["B1"]]
 
 
 # ------------------------------------------------------------- Part A: the Gepner frame
@@ -80,7 +87,7 @@ def a2_in_block(block: str, key: tuple = KEY) -> tuple[np.ndarray, np.ndarray]:
     right block (B6, B3: w = u g; B2: a second vector), in the block's atom basis."""
     from strings4d.core_ten import _block_candidates
 
-    names = tuple(REALIZED[("Z6II", 4)][key][block])
+    names = tuple(_choice(key)[block])
     gram_s, g_s = assemble({block: names})[block]
     gram = np.array(gram_s.tolist(), dtype=np.int64)
     g = np.array(g_s.tolist(), dtype=np.int64)
@@ -104,7 +111,7 @@ def a2_in_block(block: str, key: tuple = KEY) -> tuple[np.ndarray, np.ndarray]:
 def plane_rotation(block: str, key: tuple = KEY) -> dict:
     """The lattice twist on the A2(-1) of a right block: its 2x2 matrix in the basis (u, w), its
     order, its trace (2 cos 2 pi t) and whether it maps the A2(-1) to itself."""
-    names = tuple(REALIZED[("Z6II", 4)][key][block])
+    names = tuple(_choice(key)[block])
     _, g_s = assemble({block: names})[block]
     g = np.array(g_s.tolist(), dtype=np.int64)
     gram, uw = a2_in_block(block, key)
@@ -466,7 +473,7 @@ def model_basis(key: tuple = KEY) -> dict:
     from strings4d.core_nine import _Form, equivariant_anti_isometry, glue_plan
     from strings4d.leech import _int_row_reduce
 
-    choice = REALIZED[("Z6II", 4)][key]
+    choice = _choice(key)
     for op in (2, 4):
         bl = assemble(choice, op)
         names = list(bl)
@@ -925,8 +932,9 @@ def gepner_extra_momenta(k: int, key: tuple = KEY) -> list[tuple]:
             continue
         p = sp.Matrix([v]) * tb
         blockc = p * binv  # block coordinates
-        if all(x == 0 for x in blockc[n1:]):
-            continue  # B1 only: already in the generic count
+        nrig = sum(mb["sizes"][b] for b in RIGID)
+        if all(x == 0 for x in blockc[nrig:]):
+            continue  # rigid part only: already in the generic count
         h = (p * gm * p.T)[0] / 2
         x1 = blockc[:n1]
         parts, o = [], 0

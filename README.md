@@ -18,70 +18,104 @@ Open string-theory research by people and AI agents
 
 ---
 
-## This branch (`math/main`): the absolute shtuka in plain words
+## This branch: the "one thing" behind the new proofs, explained simply
 
-This branch studies two Lean code releases: Alpöge's proofs of 41 arithmetic statements (abc, Mordell, Roth,
-…) and the RH/GRH proofs (`math/alpoge-arithmetic`, `math/grh-lean`). We looked for the one idea they all
-share, the "absolute shtuka". Here *shtuka* is read as the Russian word *штука*, "the thing", not as
-Drinfeld's technical object. What follows is **our reading of the code**, which we have not compiled: a
-*heuristic*, not a theorem. The inequality in step 3 is **proved in Lean here** (`formal`).
+In December 2026, Levent Alpöge released computer-checked proofs (in the Lean language) of 41 hard
+statements about whole numbers, among them the abc conjecture and Mordell's conjecture. Lean proofs of the
+Riemann hypothesis built on the same work followed. Alpöge said everything came from getting **one
+definition** right, which he called the "absolute shtuka". *Shtuka* is Russian for "thing". The definition
+itself was not explained.
 
-### 1. The one fact everything rests on
+We read the released code to find that one thing. Below is what we found, in plain words. It is **our
+reading** of the code, not an official explanation.
 
-A nonzero whole number is at least 1 in size. Write it as a product of primes and you can split its size into
-"how big it is" and "how divisible it is by each prime". These two always balance exactly (the **product
-formula**). For example, take 3:
+### 1. Every number can be seen through many clocks
 
-- its ordinary size is |3| = 3;
-- its "3-adic size" is |3|₃ = 1/3 (one factor of 3 makes it *small* for the prime 3);
-- for every other prime p, |3|ₚ = 1;
-- product: 3 · (1/3) · 1 · 1 · … = **1**.
+Take a clock with 3 hours instead of 12. Counting on it goes 0, 1, 2, 0, 1, 2, … So the number 9 lands on
+0, and the number 8 lands on 2.
 
-So divisibility by primes is never free: every factor of a prime ℓ that a number "loses" must be paid for by
-the number being bigger. Each factor of ℓ costs log ℓ.
+There is one such clock for every prime number: a 2-hour clock, a 3-hour clock, a 5-hour clock, a 7-hour clock,
+and so on. Each clock is a different **view** of the same number. Take 12:
 
-### 2. The idea: before, after, price and budget
+| clock | 12 lands on | why |
+|---|---|---|
+| 2 hours | 0 | 12 = 2 × 6 |
+| 3 hours | 0 | 12 = 3 × 4 |
+| 5 hours | 2 | 12 = 5 × 2 + 2 |
+| 7 hours | 5 | 12 = 7 × 1 + 5 |
 
-- **Before:** an object made of whole numbers, e.g. a square matrix A with integer entries.
-- **After:** the same object seen modulo every prime ℓ at once. Modulo ℓ the matrix can lose rank.
-- **Price:** each unit of rank lost modulo ℓ costs log ℓ.
-- **Budget:** the total price can never exceed the object's size, one real number (a determinant, a
-  permanent, an entropy).
+A number **lands on 0** on a clock exactly when that prime divides it. On those clocks it looks like
+nothing at all.
 
-### 3. The inequality, with a worked example (`formal`: `one_star` in [`OneStar.lean`](lean/FourDStrings/Math/OneStar.lean), `log_permanent_le_entropy` in [`Entropy.lean`](lean/FourDStrings/Math/Entropy.lean))
+### 2. The one rule: looking like zero is never free
 
-For an n × n integer matrix A with det A ≠ 0:
+A whole number that is not 0 cannot look like 0 on many clocks unless it is big.
 
-$$\sum_{\ell\ \text{prime}} \log\ell \cdot \bigl(n - \operatorname{rank}_{\mathbb F_\ell} A\bigr) \;\le\; \log|\det A| \;\le\; \log \operatorname{perm}|A| \;\le\; \max_{w} \Bigl[\sum_{ij} w_{ij}\log|a_{ij}| - \sum_{ij} w_{ij}\log w_{ij}\Bigr]$$
+To land on 0 on the clocks of 2, 3, 5 and 7 all at once, a number must be divisible by 2 × 3 × 5 × 7 = 210.
+So it is at least 210. Each clock where it vanishes is a **price**: you pay that prime. The number's
+ordinary size is the **budget**. The rule:
 
-Here perm is the permanent (the determinant with every sign set to +), and w runs over the tables of
-non-negative weights whose rows and columns each add up to 1.
+> **the prices multiplied together can never be more than the budget.**
 
-Example: A = [[2, 1], [1, 2]].
+This sounds almost too simple, and for a single number it is. The power comes from applying the same
+rule to bigger objects.
 
-- **Price.** det A = 2·2 − 1·1 = 3. Modulo 3 we have 2 ≡ −1, so the matrix becomes [[−1, 1], [1, −1]]. Its rows are
-  proportional (row 1 = −row 2 mod 3), so its rank drops from 2 to 1. One unit lost at ℓ = 3 costs log 3.
-  At every other prime the rank stays 2, because 3 is not divisible by them. Total price: **log 3 ≈ 1.099**.
-- **Determinant.** log |det A| = **log 3 ≈ 1.099**. The price uses up the whole determinant: equality.
-- **Permanent.** perm A = 2·2 + 1·1 = 5, and log 5 ≈ **1.609**.
-- **Entropy budget.** The weights are w = [[t, 1−t], [1−t, t]]. The bracket is
-  2t·log 2 − [2t·log t + 2(1−t)·log(1−t)]. It is largest at t = 2/3, where it equals 2·log 3 = log 9 ≈ **2.197**.
+### 3. The same rule for tables of numbers
 
-So 1.099 ≤ 1.099 ≤ 1.609 ≤ 2.197: price ≤ determinant ≤ permanent ≤ entropy.
+Take a small table of whole numbers:
 
-### 4. How the 41 proofs use it (heuristic reading)
+    2  1
+    1  2
 
-- **abc and Mordell.** The unknown sits on the **price** side. "Only a few primes can lose a lot": a sum like
-  log rad(abc) = Σ over the primes ℓ dividing abc of log ℓ is controlled by a size.
-- **RH and GRH.** The unknown sits on the **budget** side. "The sums over primes cannot hide much."
-- **The machinery.** Most of the code (a model over ℚ with a reduction modulo every prime, a Frobenius that
-  covers every characteristic at once, a Gaussian limit construction) exists to make this one inequality
-  hold for every object and every prime with the sharpest possible budget.
+Its two rows point in different directions. Its "size" (its determinant) is 2 × 2 − 1 × 1 = 3.
 
-Details: [`notes/math/absolute-shtuka.md`](notes/math/absolute-shtuka.md) (synthesis) and
-[`notes/math/the-one-definition.md`](notes/math/the-one-definition.md) (part 1), plus parts 2–11 in
-`notes/math/`. The link to the 4D models is summarised in
-[`notes/math/math-to-4d-summary.md`](notes/math/math-to-4d-summary.md).
+Now look at it on the 3-hour clock. There, 2 is the same as −1 (because 2 + 1 = 3, which lands on 0), so the
+table becomes
+
+    −1   1
+     1  −1
+
+The second row is just the first one flipped. The two directions have **collapsed into one**. On the
+3-hour clock the table lost one direction, and that costs 3. On every other clock nothing collapses.
+
+- price: 3
+- budget: 3
+
+The price exactly uses up the budget, and it can never exceed it. That is the whole idea: an object made of
+whole numbers can only collapse on a few clocks, and every collapse must be paid for by its size. We proved
+this rule, and two stronger versions of it, with a computer proof checker (Lean). Those proofs are in
+this repository.
+
+### 4. Why it needs a new kind of object
+
+To use the rule on a hard problem, you need one object that you can look at on **every clock at once**,
+plus the ordinary ruler, and keep track of all the views together. Most of the released code builds
+exactly that: one structure that lives on the ordinary number line and on every prime clock at the same
+time, with a single "size" that every view must respect.
+
+There is also a twist. On each prime clock there is a natural shuffle of the hours (raising to the power of
+the prime). On the ordinary number line it does nothing. A real *shtuka*, the object Drinfeld invented in the
+1970s, is a pattern that still fits together after such a twist. In the code, this "survives the twist"
+property turned out to come for free once everything is built clock by clock.
+
+### 5. How the rule attacks the famous problems
+
+- **abc.** Look at 1 + 8 = 9. Here 8 = 2 × 2 × 2 and 9 = 3 × 3: the same few primes repeat a lot. The abc
+  conjecture says this is rare: in a sum a + b = c, repeated primes cannot pile up much compared with the
+  size of c. In clock language, the numbers vanish heavily on a few clocks (the price), and the budget is
+  the size of c. The rule says the price cannot get out of hand.
+- **Riemann hypothesis.** Here it runs the other way round. The unknown is on the budget side: sums over all
+  the primes cannot hide too much.
+
+### 6. What is solid and what is not
+
+- **Checked by computer here:** the price-and-budget rule for tables of numbers (sections 2 and 3).
+- **Our reading:** that this rule is the "one thing" behind all the released proofs. We read the code, but
+  we have not compiled it, because it needs hours on a large machine.
+- **Unknown:** whether the author's real definition is this object, something underneath it, or something
+  else. The paper with the definition has not been published.
+
+Longer notes: [`notes/math/absolute-shtuka.md`](notes/math/absolute-shtuka.md).
 
 ---
 

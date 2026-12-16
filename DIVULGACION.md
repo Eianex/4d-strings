@@ -1,6 +1,22 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, cuarta entrada): el modelo K3 × toro existe, pero el «2» depende de cómo se mire
+## Lo último (17 de diciembre, quinta entrada): la «quiralidad» no basta para descartar las 6 dimensiones
+
+**Lo básico.** En la naturaleza, las partículas «zurdas» y «diestras» no se comportan igual (la fuerza débil solo actúa sobre las
+zurdas). A eso se le llama quiralidad. En 6 dimensiones pasa algo parecido con el gravitino, el compañero supersimétrico del
+gravitón. Si un modelo tuviera gravitinos de las dos manos en la proporción equivocada, sería inconsistente y quedaría descartado.
+
+**Lo que ha pasado** (*comprobado por código*, R180–R183). Construimos los dos modelos más pequeños de la rama de 6 dimensiones que
+quedaba abierta. Sí aparecen candidatos a gravitino de la mano «equivocada» (2 en uno, 1 en el otro), pero el propio giro de 6 pasos
+los elimina: al aplicar el giro, esos estados cambian de signo o de fase y la teoría los descarta. Los dos modelos quedan consistentes,
+con una sola mano, y cumplen exactamente la ecuación de anomalías de 6 dimensiones, H − V + 29T = 273: 436 − 192 + 29 × 1 = 273 y
+634 − 390 + 29 × 1 = 273.
+
+**Qué significa.** La quiralidad no cierra la puerta a 6 dimensiones. Para quedarnos solo con 4 seguimos necesitando uno de dos
+supuestos con nombre: la condición P1 aplicada al giro completo, o la regla de recuento sobre K3. Es un resultado negativo, pero
+limpia el mapa: ya sabemos qué no funciona.
+
+## 17 de diciembre (cuarta entrada): el modelo K3 × toro existe, pero el «2» depende de cómo se mire
 
 **Lo básico.** Para comprobar que un modelo de cuerdas es consistente hay que construir su «red de momentos»: una cuadrícula de 28
 dimensiones (22 + 6) que cumple reglas muy estrictas (ser «par» y «unimodular»). Si existe y el giro de 6 pasos la respeta, el modelo

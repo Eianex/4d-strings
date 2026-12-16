@@ -135,9 +135,11 @@ Dos pegas, que dejamos como preguntas abiertas (no como defectos):
   búsquedas de partículas con carga fraccionaria son un dato experimental fuerte; habría que ver si
   existe un vacío que les dé masa pesada o los confine en el sector oculto.
 
-Con SU(2)_L una raíz (nivel 1) la búsqueda con k_Y ≤ 5/3 no encuentra tres familias en las
-inmersiones que terminaron (ver la sección 7 para el estado exacto); con k_Y ≤ 11/3 sí aparecen
-(k_Y mínimo 1261/348 ≈ 3,62, índice 4, 5, 3, 4, 7).
+Con SU(3) dentro del su(4)₁ y SU(2)_L una raíz (nivel 1), solo dos factores dan cota ≥ 3 (el 1 y el
+6), y en los dos la búsqueda completa **no encuentra tres familias con k_Y ≤ 5/3** (10 112 y 134
+nodos; igual para las cuatro elecciones del A2 dentro de su(4)). Con k_Y ≤ 11/3 sí aparecen (k_Y
+mínimo 1261/348 ≈ 3,62, índice 4, 5, 3, 4, 7). Las inmersiones con SU(3) en el su(3)₂ oculto o
+diagonales no las terminamos.
 
 Confianza: **comprobado por código** (`test_r591_c48_no_three_families_at_ky_five_thirds`).
 
@@ -244,10 +246,10 @@ c93, c96, c99. Máximo de familias **exactas** (índice n, n, n, n, n y nada má
 * so(10)₁: ninguna.
 
 Estado de las búsquedas que no terminamos: en c48, la búsqueda exhaustiva de vacíos sobre los 82
-singletes de Pati–Salam con Y = 0 no terminó en el tiempo de la sesión (en una primera versión, con
-un error de poda que solo la hacía más corta, recorrió 884 nodos sin encontrar ningún vacío plano a
-todos los órdenes); y la lista completa de inmersiones de c48 con SU(2)_L raíz y k_Y ≤ 5/3 está en
-el registro de la sesión (sección 3).
+singletes de Pati–Salam con Y = 0 no terminó en el tiempo de la sesión (más de 3 horas). Una primera
+versión, que por un error se saltaba ramas, recorrió 884 nodos sin encontrar ningún vacío plano a
+todos los órdenes; 86 vértices distintos (400 costes aleatorios) son F-planos como mucho hasta grado 3. Sigue abierto si c48 tiene un
+vacío así. Las inmersiones de c48 con SU(3) fuera del su(4) tampoco las terminamos (sección 3).
 
 ## 8. R596: Yukawas en los puntos de una familia
 

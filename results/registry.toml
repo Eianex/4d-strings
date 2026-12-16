@@ -4885,3 +4885,88 @@ date = "2026-12-16"
 depends_on = ["R474", "R581"]
 assumptions = ["exact arithmetic at one pair"]
 evidence = ["notes/price-budget.md", "tests/test_hypercharge_price.py::test_r474_anatomy"]
+
+[[result]]
+id = "R590"
+title = "Z6-II census rebuilt (labels c0-c109 by points reproduce core-27); the so(10)_1 classes c90, c93, c96, c99 (so(10)_1 + su(6)_1 + su(2)_1^5; 435, 438, 432, 432 chirals) have zero net 16s, only 6 (10, complex); c107 has no integral frame"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 554
+depends_on = ["R541", "R540"]
+assumptions = ["first level-matched consistent frame", "one representative per class"]
+evidence = ["tests/test_core_twentynine.py::test_r590_class_representatives", "notes/core-29.md"]
+
+[[result]]
+id = "R591"
+title = "c48: complete hypercharge search (signed index, k_Y pruning): with the Pati-Salam su(2)_L two families at minimum k_Y = 5/3 and no three families with k_Y <= 5/3; with a diagonal level-2 su(2)_L (factors 4 + 7) index 3, 4, 4, 3, 4 at k_Y = 5/3 plus 2 (1,1)_{-1/2} + 2 (3,1)_{1/6} (fractional charge)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 555
+depends_on = ["R546", "R501"]
+assumptions = ["regular and two-factor diagonal embeddings of core_twentytwo", "Y orthogonal to t_A", "no vacuum imposed in the diagonal case"]
+evidence = ["tests/test_core_twentynine.py::test_r591_c48_no_three_families_at_ky_five_thirds", "tests/test_core_twentynine.py::test_r591_c48_three_families_with_diagonal_su2", "notes/core-29.md"]
+
+[[result]]
+id = "R592"
+title = "Point c49 (A2^3 + D4 + E7, frame (0, 6)): g0 = su(4)_1 + su(3)_2 + su(2)_1^3 + su(2)_2 + u(1)^7, 324 chirals; exactly two SM families (k_Y = 5/3, all PS factors level 1) kept by 12 vacua D- and F-flat to all orders (exhaustive search); Yukawas forbidden up to degree 10"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 556
+depends_on = ["R540", "R541", "R501", "R502"]
+assumptions = ["first consistent frame", "vevs on weight states", "selection rules necessary, not complete"]
+evidence = ["tests/test_core_twentynine.py::test_r592_c49_two_families_all_orders_vacuum", "notes/core-29.md"]
+
+[[result]]
+id = "R593"
+title = "Pati-Salam -> SM D-obstruction general at c52, c33, c48, c49: B - L orthogonal to t_A and all SM-singlet B - L charges of one sign, so no D-flat vev (superpositions and untwisted moduli included) breaks PS; non-SUSY D cost 5/4 x0^2"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 557
+depends_on = ["R543"]
+assumptions = ["massless field theory at the point", "Kempf-Ness / Luna-Richardson criterion (literature)"]
+evidence = ["tests/test_core_twentynine.py::test_r593_bl_obstruction_and_d_cost", "notes/core-29.md", "arXiv:hep-th/9506098"]
+
+[[result]]
+id = "R594"
+title = "Other su(4)_1 points of Z6-II: c26 (401 chirals) and c51 (347) one level-1 PS family; c19 (386) two exact families with su(2)_R level 2 (k_Y = 8/3); c27 no consistent frame among 16"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 558
+depends_on = ["R540", "R541"]
+assumptions = ["first consistent frame", "one representative per class"]
+evidence = ["tests/test_core_twentynine.py::test_r594_other_pati_salam_points_from_scratch", "notes/core-29.md"]
+slow_evidence = ["tests/test_core_twentynine.py::test_r594_other_pati_salam_points_from_scratch"]
+
+[[result]]
+id = "R595"
+title = "Z6-II landscape over the computed points: at most two exact SM families with k_Y = 5/3, level-1 factors and an all-orders flat vacuum (c49); three only with a level-2 diagonal su(2)_L and fractionally charged exotics (c48)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 559
+depends_on = ["R590", "R591", "R592", "R594", "R546"]
+assumptions = ["only the computed points", "searches complete where stated"]
+evidence = ["tests/test_core_twentynine.py::test_r591_c48_no_three_families_at_ky_five_thirds", "tests/test_core_twentynine.py::test_r592_c49_two_families_all_orders_vacuum", "notes/core-29.md"]
+
+[[result]]
+id = "R596"
+title = "Up, down and lepton Yukawas at degree 3 (renormalisable, theta theta theta^4) in the one-family vacua of c52 and c33; none up to degree 10 in the c49 vacua"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 560
+depends_on = ["R543", "R544", "R592"]
+assumptions = ["selection rules necessary, not complete", "coefficients not computed"]
+evidence = ["tests/test_core_twentynine.py::test_r596_yukawas_at_one_family_points", "notes/core-29.md"]

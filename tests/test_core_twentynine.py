@@ -4,6 +4,7 @@ point c48, and the Pati-Salam -> SM D-obstruction (B - L charges of SM singlets,
 
 Fast (about 3 min): everything on the frozen spectra of core_twentyseven."""
 
+import os
 from fractions import Fraction as F
 
 import numpy as np
@@ -12,6 +13,8 @@ import pytest
 from strings4d import core_twentynine as m
 from strings4d import core_twentyseven as c27
 from strings4d import core_twentytwo as c22
+
+SLOW = os.environ.get("STRINGS4D_SLOW") == "1"
 
 
 @pytest.fixture
@@ -134,3 +137,18 @@ def test_r591_c48_three_families_with_diagonal_su2(restore):
     res = m.sm_index_general(s3, s2, mk["Y"])
     assert res["counts"] == {"Q": 3, "u": 4, "d": 4, "L": 3, "e": 4} and res["families"] == 3
     assert res["other"] == {((0, 0), 1, F(-1, 2)): 2, ((1, 0), 1, F(1, 6)): 2}
+
+
+@pytest.mark.skipif(not SLOW, reason="slow: four Z6-II spectra from scratch (~15 min)")
+def test_r594_other_pati_salam_points_from_scratch():
+    """c26 and c51: one level-1 Pati-Salam family; c19: two families with su(2)_L, su(2)_R of
+    levels 3 and 2; so(10)_1 class c90: zero net 16s."""
+    expect = {"c26": ((0, 1), 401, 1, (1, 1, 1)), "c51": ((0, 1), 347, 1, (1, 1, 1)),
+              "c19": ((0, 1), 386, 2, (1, 3, 2))}
+    for lab, (fr, n, fam, lev) in expect.items():
+        ns = c22.net_semisimple(m.register(lab), fr)
+        assert sum(v for k, v in ns["counts"].items() if k < 5) == n
+        best, rows = m.best_ps(ns)
+        assert best == fam and any(tuple(int(x) for x in r[4]) == lev for r in rows)
+    ns = c22.net_semisimple(m.register("c90"), (0, 2))
+    assert [r[2] for r in m.so10_index(ns)] == [0]

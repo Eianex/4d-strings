@@ -4146,7 +4146,8 @@ id = "R405"
 title = "Hypercharges of the y > 0 three-family pairs (seeded random sample): only k_Y in {19/6, 11/3, 17/3}; the copy split is always (0, 1/3, a, b) with 8/3 in the copy whose SU(5) is broken, so k_Y >= 3; k_min (R330) = k_Y; no k_Y = 5/3 and none near 1.26; best (19/6): rigid x = 0.76, y = 0.38 against needed 13.9/1.93 (MSSM 1L) or 29.1/0.89 (SM 1L); alpha_s non-perturbative in MSSM and SM-only running"
 owner = "opus-5.5-high"
 status = "numerical"
-state = "active"
+state = "refuted"
+reason = "the k_Y >= 3 floor was an artifact of the 5000-node limit: the exact search of R470 finds k_Y = 7/3 at a y > 0 pair where R405 hit the limit (R471); the sampled k_Y values themselves stand"
 date = "2026-12-16"
 claim_issue = 489
 depends_on = ["R404", "R402", "R327", "R330"]
@@ -4505,6 +4506,66 @@ depends_on = ["R460", "R434"]
 assumptions = ["flipped 3-3-1 content as in arXiv:1606.01109", "X in the unbroken abelian directions only"]
 evidence = ["tests/test_core_twentythree.py::test_r463_no_flipped_331", "notes/core-23.md", "arXiv:1606.01109"]
 slow_evidence = ["tests/test_core_twentythree.py::test_r463_no_flipped_331"]
+
+[[result]]
+id = "R470"
+title = "Exact branch-and-bound hypercharge search: at every node of the R115 staged search the minimum of k_Y = 2 c^T G c on the node's affine space is a lower bound for every solution below it, so nodes above k_max are cut without losing solutions; with integer (primitive RREF) arithmetic and stage order Q, L, D, E it searches with every hidden factor free to break, ~18x faster than the Fraction search with identical nodes"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 515
+depends_on = ["R327"]
+assumptions = ["float evaluation of the bound with margin 1e-6 (cut only if k_node > k_max - 1e-6); solutions re-evaluated exactly", "same completeness argument as the R115 staged search"]
+evidence = ["tests/test_astra_line18.py::test_int_affine_matches_affine", "tests/test_astra_line18.py::test_int_search_matches_staged_search", "notes/astra-line18.md"]
+
+[[result]]
+id = "R471"
+title = "Counterexample to the k_Y >= 3 floor of R405: the y = +1.2078 pair s1 = 000103, (1111; 101003; 310000), colour 2, weak 1 (node limit in R405) has an exact SM hypercharge with k_Y = 7/3, copy split 0 + 1/3 + 1 + 1, no hidden factor broken (also 37/15 and 8/3); k_min (R330) = 7/3; rigid x = -0.50, y = +1.21; sin^2 theta_W = 0.176, alpha_s = 1.28 (MSSM 1L), 0.107 and non-perturbative alpha_s (SM-only 1L), no perturbative two-loop solution: still far from 0.2312"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 515
+depends_on = ["R470", "R404", "R402", "R330"]
+assumptions = ["hypercharge framework of R115/R327: exactly three net SM families, the rest vector-like or neutral", "DKL N = 2 structure; massive N = 1 constants not included", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line18.py::test_seven_thirds_is_an_sm_hypercharge", "tests/test_astra_line18.py::test_int_search_matches_staged_search", "notes/astra-line18.md"]
+
+[[result]]
+id = "R472"
+title = "No hypercharge with k_Y < 2 (every hidden factor free to break, exact branch-and-bound) in 430 of the 1098 y > 0 three-family pairs, including the whole R405 sample: k_Y >= 2 on those pairs; neither 5/3 nor 1.26; the remaining pairs are not done"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 517
+depends_on = ["R470", "R404"]
+assumptions = ["partial: 430 of 1098 pairs, seeded random order", "hypercharge framework of R115/R327", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line18.py::test_floor_run", "notes/astra-line18.md"]
+
+[[result]]
+id = "R473"
+title = "The plane-2 cut of R400 (#483) is right for a different reason: plane-3 b' of the copy-1 factors follows the <g^2>-type rule {3,9,9} (SU6,SU6), {5,6,6} (SU6,E6), {3,6,6} (E6,E6), {6,33,33} (E6,E6, copy 0 = 0 mod 3) on 1508 of 1508 computed classes; the last type gives Delta_3 - Delta_2 = 57.82 (y = +3.28 at plane-2 -8), but all 459 such dropped points with plane-2 >= -24 have no three-family pair (nets +-8, +-6, +-12); every other type has y <= -0.108; the 1728 / 1098 counts of R400-R404 stand"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 518
+depends_on = ["R400", "R401", "R404"]
+assumptions = ["the plane-3 rule is assumed on the ~11 450 dropped classes not computed (212 computed at random or dangerous, no exception)", "DKL N = 2 structure, truncation 2, Kaplunovsky convention", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line18.py::test_cut_data", "notes/astra-line18.md"]
+
+[[result]]
+id = "R474"
+title = "k_Y = 2 is reached and is the exact minimum at two y = +0.3839 pairs (s1 = 000100: (0120; 020000; 000000) colour 4 weak 2, and (0102; 600000; 202000) colour 3 weak 2): copy split 0 + 1/3 + 5/3 in one hidden copy, whose SU(6) breaks (also 19/9); rigid x = +3.64, y = +0.38; MSSM running sin^2 theta_W = 0.214 / 0.217 and alpha_s = 0.205 / 0.223 (1L / 2L), the closest of the line; SM-only 0.157 with non-perturbative alpha_s; in a seeded sample of 38 pairs (k_Y < 5/2 search) k_Y = 2 occurs only at y = +0.38 pairs (8), while y = +1.21 pairs reach at best 19/9 (x = +0.83, MSSM 2L sin^2 = 0.197, alpha_s = 0.39)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 516
+depends_on = ["R470", "R472", "R404", "R402"]
+assumptions = ["hypercharge framework of R115/R327; minimum-norm point of each solution subspace", "DKL N = 2 structure; massive N = 1 constants not included", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line18.py::test_k_y_two", "notes/astra-line18.md"]
 
 [[result]]
 id = "R480"

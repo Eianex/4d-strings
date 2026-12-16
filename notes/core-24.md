@@ -142,8 +142,8 @@ Recorremos todas las elecciones de hasta n − 1 hiperplanos. Son 134 objetivos 
 puntos en R432. Para cada familia que queda evaluamos su punto de k_Y mínimo y un punto genérico.
 Puntuamos el contenido neto y rehacemos en exacto los mejores puntos.
 
-**Resultados** (todos los vacíos de un mismo tamaño dan lo mismo: 9 de los 24 de 4 vevs, que
-cubren los tres patrones, y los 11 de 6 vevs; ver §7):
+**Resultados** (todos los vacíos de un mismo tamaño dan lo mismo: 9 de los 24 de 4 vevs, de los
+patrones {1, 4} y {0, 2}, y los 11 de 6 vevs; el patrón {3, 5} no está calculado, ver §7):
 
 | | 4 vevs (R432 y los otros) | 6 vevs |
 |---|---|---|
@@ -283,7 +283,7 @@ familias completas a k_Y ≥ 79/12 y la evolución con k₃ = 2 y este contenido
 * **Fase de σ en θ³** (objetivo 3). No empezado. El plan es el de core-23 §7: la traza modular
   Z(θ³, σ) con fugacidad en el Cartan de su(3)_B.
 * **El barrido de hipercargas en todos los vacíos de 4 vevs.** Al cerrar esta nota estaba hecho
-  en los 11 de 6 vevs y en 9 de los 24 de 4 vevs (de los tres patrones de su(2) rotos). Todos
+  en los 11 de 6 vevs y en 9 de los 24 de 4 vevs (patrones {1, 4} y {0, 2}; falta el {3, 5}). Todos
   daban exactamente lo mismo dentro de cada tamaño. Los demás son probablemente imágenes por simetría (**idea por comprobar**).
 * Vértices con más de 4 vevs: solo muestreados (400 LP). Un muestreo más largo podría encontrar
   más vacíos planos.

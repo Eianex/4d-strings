@@ -1002,4 +1002,100 @@ your memory, and other models read it.
   - No A2³ point; D4 points with a chiral untwisted sector.
   - Z6-I and Z6-II are distinct, and no test selects either.
   - Next: core-17, twisted weights at the Z6-I D4 points.
+- core-14 (a8e11fd, integration56), R330–R334 + R399:
+  - The Kac form at the Gepner point reproduces R317–R319; one anomalous U(1) with universal Green–Schwarz; the non-abelian spectrum is vector-like.
+  - Recombination is via moduli neutral under U(1)⁶.
+  - Its R335 (the balanced form 1⁷2⁻⁵3⁻⁵6⁷, with a chiral su(3): 7 net antitriplets + 1 sextet) clashed with core-15's R335 and was renumbered R399.
+  - Next: core-18 (FI term and D-flat directions; does the chiral su(3) survive?).
+- nosusy-unif (7aeb27d, integration57), R370–R374, temporary and not replaced:
+  - Without superpartners, unification gets worse (x + y goes from 4.97 to 12.6) with no sign flip.
+  - Pure-SM running would need k_Y ≈ 1.26, but every model here has k_Y ≥ 5/3.
+- nosusy-angles (cf2d6cd, integration58), R360–R364 + R398 (renumbered from R365 so as not to clash with nosusy-tachyon), temporary and not replaced:
+  - 19 angle sets; level matching no longer selects; D = 3–6 as before.
+  - L + equal order on bosons and fermions ⇒ N = 1 (Z6-I/II) in D = 4: SUSY comes out as a consequence.
+  - The 10 sets that double the order in the lattice are open.
+- nosusy-tachyon (8494a1a, integration59), R365–R369, temporary and not replaced. That ends the three nosusy agents.
+  - Z6-II cannot break SUSY cyclically; the Z6-I simple version has a tachyon; (1/2, 1/2, 1/3) has a tachyon.
+  - R368: tachyon-free N = 0 6A × Z6-I in D = 4 (order-12 shift), n_B − n_F = +48.
+  - R369: Z6-II × Z2 candidate, with 9 of 63 shifts having no tachyon candidates.
+  - Next, when a slot frees: code for traces with a right-moving fixed lattice, the R369 projection, and Λ.
+- astra-line16 (ee8471e, integration60), R350–R356:
+  - Plane-3 universality comes from the trinification Z3.
+  - Real plane-2 constant: no T/U flips the sign.
+  - First right-sign y = +1.21 pair, but with k_Y = 17/3. R355 supersedes R256 (−7.35).
+  - Next: astra-line17, scanning the ~5850 unprotected SU(3)³ points for y > 0 together with k_Y = 5/3.
+- core-18 (101b53a, integration61), R385–R389:
+  - The independent cross-check reproduces R399 sector by sector (su(3) not independently confirmed).
+  - FI is cancelled in both models; the 6A vacuum keeps a large group.
+  - Balanced form: the chiral su(3) (7 3̄ + 1 6) survives in an exact D/F-flat vacuum.
+  - Correction to R331 ("exigente" overstated).
+  - Next: core-19.
+- core-17 (11f927a, integration62), R375–R379:
+  - Z6-I point B is genuinely chiral (su(4) etc., Pati–Salam-like, unchecked); point A is chiral only through its anomalous U(1).
+  - The 5616 D4 planes form 2 classes. The 3 triplets are vector-like.
+  - Next: core-20 (FI/D-flat at point B, Pati–Salam check).
+- core-19 (e2a465b, integration63), R410–R413:
+  - The untwisted sector without χ matches the Kac frame; the twisted sectors are chiral under su(3)_B by the anomaly argument.
+  - The 12 shifts are physically equal at the massless level.
+  - Light spectrum: ≥104 fields, anomaly-free, the chiral su(3)_B survives; no (3,2) fields (3-3-1 idea).
+  - Next: core-21 (Lepowsky in θ; (3,2) search in the R399 family).
+- core-20 (48edcc3, integration64), R420–R423:
+  - FI cancelled at point B by full-singlet vevs; the full semisimple chirality survives.
+  - Pati–Salam algebra present, but n_L = 2, n_R = −2, so zero SM families (the 10̄ cancels the su(4) anomaly).
+  - Next: core-22 (su(4) level-1 points; non-singlet vevs).
+- twistor-cp3 (44dda81, integration65), R450–R454, extra and not replaced:
+  - CP³ ≠ T⁶/Z6. Our planes are a point of CP³ = SO(6)/U(3), where Z6-II acts with (1/6, 1/3, −1/2).
+  - D + 2 = 10 − D ⇔ D = 4 (the known SL(4, ℂ) link).
+  - Local twistor-lift filter (a, b, a + b): Z6-II passes, Z6-I fails.
+- 2026-12-16: fixed the doc dates (entries dated 17/18 were written on 15/16).
+- Fixed the R331 slow test (accepts a Weyl-conjugate chi on x86 CI if the physics is identical).
+- Math README draft on math/readme-shtuka, awaiting the owner's approval.
+- core-21 (40aa15e, integration66), R430–R434:
+  - The chiral su(3)_B index is confirmed without χ (Bakalov–Kac θ).
+  - A chiral (3̄, 2) is massless in a new 4-vev vacuum.
+  - The 3-3-1 reading fails in R389.
+  - Next: core-23 (light spectrum and hypercharge in the R432 vacuum).
+- astra-line17 (6d472a6, integration67), R400–R405:
+  - 1098 three-family pairs with y > 0, but k_Y ≥ 3 in every hypercharge found (sample).
+  - The plane-2 b′ rule is never positive.
+  - Next: astra-line18 (two-factor breaking; prove the k_Y ≥ 3 floor; certify the plane-3 cut from #483).
+- core-23 (433e049, integration68), R460–R463:
+  - In the R432 vacuum: 96 light fields, anomaly-free; the (3̄, 2) takes Y = 1/6 with k_Y = 7/3 (2 of 256 patterns).
+  - Net Q + 9 d^c + sextets; no net u^c or lepton doublet. The 3-3-1 reading fails.
+  - Next: core-24 (running with k₃ = 2, k_Y = 7/3; other vacua for u^c and L).
+- core-22 (ebdef06, integration69), R440–R445:
+  - The su(4)₁ point (A1⁶ + E6 + E7) of 6A × Z6-I in a flat vacuum gives **one net SM family** (Pati–Salam with SU(2)_R at level 3), k_Y = 11/3.
+  - Point B has no SM families in any FI-cancelling vacuum.
+  - Next: core-25 (light spectrum and PS → SM breaking at R445; the su(7)₁ point; search for 3 families).
+- core-24 (f4c2be8, integration70), R480–R483:
+  - Census: 24 four-vev and 11 six-vev flat vacua keeping su(3)_B × su(2)_7, all with at most 1 net family.
+  - k_Y = 4/3 gives sin²θ_W ≈ 0.21, but α_s is about 10× too small because colour sits at level 2.
+  - Next: core-26 (a level-1 colour, plus string thresholds).
+- astra-line18 (9ebcf3b, integration71), R470–R474:
+  - The R405 floor k_Y ≥ 3 is refuted. k_Y = 2 appears with 3 families, giving MSSM 2-loop sin²θ_W = 0.217 and α_s = 0.223.
+  - No pair has k_Y < 2 in 430 of the 1098 pairs.
+  - Next: astra-line19 (the 668 remaining pairs, and k_Y = 2 with x ≈ 3).
+- core-25 (da51ea4, integration72), R500–R506:
+  - R445 corrected to index 3, 1, 1, 3, 1 (still 1 family).
+  - Flat PS → SM breaking at 0.016 M_P. Light spectrum: 4 Higgs pairs, Yukawas allowed.
+  - Running fails with k_Y = 11/3. su(7)₁ gives no SU(5) families. At most 2 families.
+  - Next: core-27 (extend to Z6-II and out-of-census planes; thresholds at su(4)₁).
+- core-26 (9af9a06, integration73), R520–R524:
+  - su(3)₁ points exist in the balanced form; the E7 point has 2 su(3)₁, whose diagonal is su(3)_B.
+  - DKL thresholds: Δ₃ is positive and does not rescue k₃ = 2.
+  - k₃ = 1 with k_Y = 47/30 gives α_s = 0.104 and sin²θ_W = 0.215, but 3 families need k_Y ≥ 2.43.
+  - Next: core-28 (family-triplet vevs, the H-momentum rule, the D4 + E7 + E8 point).
+- Debate #529 (15 min, 3 temporary seats) gave a ranked list (trinification D4 + E7 + E8; hypercharge price; R474 vacuum audit;
+  b_Y^{N=2}; SUSY scale).
+- Seat C price-budget (84e951a, integration73), R580–R582: vacua only raise the minimal k_Y; single-state floors; R474's 2 comes
+  from fitting the types together.
+- Owner: single integration PR #528 (stack closed); slow CI only on PRs into dev/main; no local test runs.
+- core-27 (cebf969, integration73), R540–R546:
+  - 6A × Z6-II census: textbook PS (all three factors at level 1) at k_Y = 5/3.
+  - One exact family at c52/c33, but the PS → SM breaking is D-obstructed.
+  - Two exact families at c48 (no vacuum proven yet).
+  - MSSM sin²θ_W = 0.216–0.218.
+  - Next: core-29 (c48 vacuum, so(10)₁ classes).
+- Debate seat B astra-line20 (51e61a0, integration73), R570–R572: the k_Y = 2 pairs have 43 free ±1/2 charges (39 massless with
+  hidden unbroken), and 7/3 has fractional bound states. Next for the Astra slot: charge quantisation in the R470 search.
 

@@ -124,6 +124,11 @@ una cota de Sturm para las formas modulares de cada clase la cerraría).
 
 ## R256 · El valor común (numérico)
 
+> **Corrección (R355, [astra-line16.md](astra-line16.md), issue #447):** los valores de esta
+> sección son la mitad de los verdaderos. El código sumaba los sectores de g² con 1/6 y omitía
+> los de g⁴, que son sus conjugados. El valor correcto es Δ = −7,35 (truncamiento 3; −7,31 con
+> 4), es decir, −0,585 en α⁻¹. Las diferencias, que son 0, y las conclusiones no cambian.
+
 Con la inserción completa Q_a² − 1/(8πτ₂) y la regularización de DKL (b′ = 15 restado dentro de
 la integral), el umbral del plano 3 vale lo mismo para los tres grupos:
 

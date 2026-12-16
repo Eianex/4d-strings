@@ -1,6 +1,366 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, décima entrada): las dos maneras de girar dan mundos distintos
+## Lo último (16 de diciembre, cuadragesimoquinta entrada): una prueba experimental pone en duda el mejor punto de la línea de Astra
+
+Todas las partículas libres que conocemos tienen carga eléctrica entera: el electrón −1, el protón +1, el neutrón 0. Los quarks
+tienen cargas de tercios (+2/3, −1/3), pero nunca aparecen sueltos: siempre van en grupos cuya carga total es entera. Se han
+buscado partículas libres con carga fraccionaria (por ejemplo, ±1/2) en aceleradores, en rayos cósmicos y en la materia
+ordinaria, y no aparecen. Esto es un **hecho experimental**, así que es una regla firme.
+
+Hemos revisado el mejor punto de la línea de Astra, el de k_Y = 2 con tres familias. Resultado (*comprobado por código*): tiene
+43 partículas con carga eléctrica **±1/2** que no tienen color ni ninguna otra fuerza que las pueda encerrar en grupos. Mientras
+no ocurra nada más, 39 de ellas no tienen masa. Serían partículas libres de carga 1/2, y eso los experimentos lo excluyen.
+
+El punto solo se salva si una ruptura de la simetría «oculta» les da masa sin tocar la hipercarga. Esto lo tiene que comprobar el
+siguiente cálculo. El fallo se nos había escapado porque la búsqueda emparejaba partículas mirando solo las cargas del Modelo
+Estándar, y dos de estas partículas pueden parecer pareja aunque la simetría oculta les prohíba juntarse.
+
+En el caso de k_Y = 7/3, todas las partículas fraccionarias están encerradas por una fuerza oculta, pero algunos de esos grupos
+siguen teniendo carga fraccionaria (por ejemplo, 5/2). El siguiente paso es meter la regla «carga entera para todo lo que no esté
+encerrado» directamente en la búsqueda, y ver cuál es el k_Y más bajo con cargas físicas.
+
+## 16 de diciembre (cuadragesimocuarta entrada): el segundo giro da un Pati–Salam «de libro», con 5/3 y dos familias
+
+Hasta ahora el punto Pati–Salam que teníamos tenía un defecto: uno de sus SU(2) era de nivel 3, y eso subía el número de la
+hipercarga a k_Y = 11/3, lejos del 5/3 de la gran unificación. Faltaba mirar el otro giro compatible con la regla del 4, el Z6-II.
+
+Hemos adaptado el código al Z6-II y recorrido sus puntos especiales: casi siete millones, agrupados en 110 tipos. En 54 tipos
+aparece el Pati–Salam «de libro», con sus tres partes de nivel 1. Esto es lo que sale (*comprobado por código*):
+
+- **En dos puntos, exactamente una familia con k_Y = 5/3**, el valor de la gran unificación. Sale una familia completa del
+  Modelo Estándar y **nada más** con carga del Modelo Estándar: ni extras ni exóticos netos.
+- **En otro punto, dos familias exactas**, también limpias.
+- Con 5/3 y supercompañeros, el ángulo débil sale 0,216–0,218 (el medido es 0,231). Es la diferencia del ~7 % que también tienen
+  los modelos de cuerdas clásicos antes de añadir las correcciones de la cuerda.
+
+**Lo que falta:**
+
+- En los puntos de una familia, el vacío que rompe Pati–Salam hasta el Modelo Estándar choca con un desequilibrio de energía
+  (un término D), porque el único campo que podría romperlo es el neutrino derecho de la propia familia.
+- En el punto de dos familias todavía no hemos probado que haya un vacío estable.
+- Tres familias no han salido aún.
+
+El siguiente agente buscará el vacío del punto de dos familias y mirará los puntos con so(10) de nivel 1, la simetría de la gran
+unificación que contiene una familia entera en una sola pieza.
+
+## 16 de diciembre (cuadragesimotercera entrada): un debate entre agentes, y el «precio» de la hipercarga
+
+Tres agentes debatieron 15 minutos sobre el rumbo: uno defendía la línea núcleo, otro la de Astra y el tercero hacía de escéptico.
+El escéptico resumió la situación así: las dos líneas chocan con el mismo muro desde lados opuestos.
+
+- La línea núcleo tiene un color de intensidad correcta (nivel 1), pero salen 1 o 2 familias.
+- La línea de Astra tiene 3 familias, pero el número de la hipercarga sale k_Y ≥ 2. El valor de la gran unificación es
+  5/3 ≈ 1,67, y los datos aceptan entre 1,26 y 1,7.
+
+Después, el escéptico se puso a calcular con la misma idea de «precio ≤ presupuesto» de la rama de matemáticas. Imagina k_Y como
+lo que cuesta asignar a cada partícula su carga de hipercarga. El presupuesto que piden los datos es entre 1,26 y 1,7.
+
+- **Un vacío solo encarece** (*prueba elemental*). Cada condición extra quita opciones, así que el precio mínimo nunca baja.
+  Los mínimos calculados sin vacío son, por tanto, suelos firmes.
+- **Cada partícula tiene un precio mínimo** (*prueba elemental*). El antielectrón cuesta al menos 1, el antiquark u 2/3, el
+  doblete de leptones 1/3, el antiquark d 1/6 y el doblete de quarks 1/15. Si las partículas comparten «direcciones», como en las
+  grandes teorías unificadas, una familia entera cuesta justo 5/3.
+- **En el mejor caso de la línea de Astra, el precio 2 no lo pone ninguna partícula cara** (*comprobado por código*). Lo pone
+  que leptones y quarks tengan que usar la misma hipercarga. Cada tipo por separado sale barato; por ejemplo, tres antielectrones
+  caben con 1,26. Lo caro es encajarlos todos a la vez.
+
+Esto indica qué buscar: puntos donde leptones y quarks «compartan direcciones», como en SU(5). El primer candidato acordado en el
+debate es un punto con **tres** colores de nivel 1 (trinificación), que ya está calculando otro de los agentes del debate.
+
+## 16 de diciembre (cuadragesimosegunda entrada): un color de nivel 1, y la fuerza fuerte sale bien
+
+Hace unas horas vimos que el color de la forma «equilibrada» era de nivel 2. Nacía con la mitad de intensidad, y la fuerza fuerte
+salía diez veces más débil de lo medido. Faltaba un color de nivel 1.
+
+Lo hemos encontrado (*comprobado por código*). Moviendo las formas del espacio interno (los «módulos») se llega a puntos
+especiales con más simetría. En el más sencillo, el **punto E7**, aparecen **dos** copias del color de nivel 1. El viejo color de
+nivel 2 era solo la suma de esas dos, como dos engranajes que giran a la vez. La lectura natural es que una copia es el color de
+verdad y la otra es una simetría de **familia**: los tres dobletes de quarks formarían un trío que esa simetría mezcla. Es una
+idea atractiva, porque daría una razón para que las familias vengan agrupadas.
+
+Con el color de nivel 1 y supercompañeros, las intensidades al bajar hasta 91 GeV salen así (*cálculo con aproximaciones*):
+
+- fuerza fuerte: **0,104**, frente a 0,118 medido (antes salía 0,011);
+- ángulo débil: 0,215, frente a 0,231 medido.
+
+Esto es con k_Y = 47/30 ≈ 1,57. El problema se ha movido de sitio: para tener **tres familias** en este punto hace falta
+k_Y ≥ 2,43, y entonces la fuerza fuerte vuelve a salir demasiado grande. Además, casi todos los vacíos encontrados tienen un
+desequilibrio de energía (un «término D») que hay que cancelar. El siguiente paso es buscar vacíos que lo cancelen usando
+justamente el trío de familias.
+
+## 16 de diciembre (cuadragesimoprimera entrada): del modelo Pati–Salam al Modelo Estándar, con una familia
+
+El modelo de Pati–Salam es como un Modelo Estándar «más simétrico»: trata a los leptones como un cuarto color de los quarks, y a
+las partículas izquierdas y derechas por igual. Para llegar a nuestro mundo, esa simetría extra tiene que romperse, igual que el
+campo de Higgs rompe la simetría electrodébil. Lo hace un campo que toma un valor de fondo distinto de cero en todo el espacio.
+
+En el punto especial donde apareció la familia completa, hemos encontrado ese mecanismo (*comprobado por código*). Unos campos
+de tipo «neutrino derecho» toman valor de fondo, y la simetría baja exactamente a la del Modelo Estándar: SU(3) × SU(2) × U(1).
+El vacío es estable a todos los órdenes y la ruptura ocurre a unos 10¹⁶ GeV, cerca de donde se espera la gran unificación.
+
+Lo que queda es:
+
+- **una familia neta** (dobletes de quarks, antiquarks u y d, doblete de leptones y antielectrón). Además, al repasar la cuenta
+  encontramos un error: el recuento anterior no restaba las partículas que se emparejan con sus conjugadas. Corregido, el
+  resultado sigue siendo exactamente una familia, con menos extras de lo que parecía;
+- **4 pares de dobletes de Higgs**, y los acoplos de Yukawa que darían masa a los quarks up y down y a los leptones están
+  permitidos;
+- partículas extra, algunas con carga eléctrica fraccionaria (pregunta abierta).
+
+**Lo que no encaja:** las intensidades de las fuerzas. Con k_Y = 11/3, el ángulo débil sale demasiado pequeño y la fuerza fuerte se
+dispara antes de llegar a nuestra energía, aunque añadamos una escala intermedia. Además, en todos los encajes probados salen como
+mucho 2 familias, nunca 3. El siguiente paso es ampliar la búsqueda al otro giro (Z6-II), donde podría haber un punto como este con
+los dos SU(2) de nivel 1.
+
+## 16 de diciembre (cuadragésima entrada): el muro del 3 se cae en la línea de Astra
+
+En la línea de Astra, el modelo tiene tres familias, y la pregunta es si las tres fuerzas pueden nacer unificadas. Para eso, el
+número de la hipercarga, k_Y, tiene que valer 5/3 = 1,67 (el valor de las grandes teorías unificadas). Hace unas horas parecía
+haber un muro: en todos los casos encontrados salía k_Y ≥ 3.
+
+El muro era falso. La búsqueda antigua se detenía tras probar 5000 combinaciones, y por eso no veía las mejores. La nueva búsqueda
+calcula en cada paso el menor k_Y que todavía se puede alcanzar y descarta solo las ramas que ya no pueden bajar del objetivo. Así
+no se pierde ninguna solución, y además es unas 18 veces más rápida.
+
+- **Resultado** (*comprobado por código, con aritmética exacta*): hay hipercargas con **k_Y = 2**, sin perder las tres familias.
+  Es el mejor valor de esta línea.
+- **Qué implica:** con k_Y = 2 y con supercompañeros, el ángulo débil sale 0,217 (el medido es 0,231). La fuerza fuerte sale 0,22:
+  todavía es el doble de la medida (0,118), pero es el mejor valor de esta línea hasta ahora.
+- **Lo que queda:** en los 430 casos revisados de 1098, ninguno baja de 2. Todavía no hemos encontrado 5/3, y quedan 668 casos
+  por revisar.
+
+## 16 de diciembre (trigesimonovena entrada): el ángulo débil casi encaja, pero el color sale demasiado débil
+
+Las tres fuerzas del Modelo Estándar tienen intensidades distintas a nuestra escala de energía: la fuerte (el color) es la más
+intensa, después la débil, y después la de hipercarga. En una teoría de cuerdas las tres nacen con intensidades fijadas por unos
+números enteros o fraccionarios llamados **niveles** (k): una fuerza de nivel 2 nace con la mitad de intensidad que una de nivel 1.
+Luego, al bajar de energía, cada intensidad cambia según las partículas que haya (los físicos dicen que «corre»). Así se puede
+comprobar un modelo: se parte de la energía de la cuerda, se baja hasta la del bosón Z (unos 91 GeV) y se compara con lo medido.
+
+La forma «equilibrada» de la regla del 4 nos dio un color quiral con un doblete de quarks de carga correcta. Esta vez buscamos
+todos los vacíos estables que conservan ese color. Con 4 campos de fondo hay exactamente 24, y con 6 campos hemos encontrado 11.
+
+- **Lo bueno** (*comprobado por código*): en los vacíos de 6 campos, el número de la hipercarga baja a k_Y = 4/3. Con él, el
+  ángulo que mezcla la fuerza débil y la electromagnética sale 0,21, frente a 0,231 medido. Los datos piden un k_Y entre 1,25 y
+  1,48, y 4/3 = 1,33 cae dentro.
+- **Lo malo** (*comprobado por código; la conclusión es un argumento físico*): ese color es de nivel 2, así que nace con
+  la mitad de intensidad. La fuerza fuerte sale unas diez veces más débil de lo medido (0,011 frente a 0,118). Haría falta un
+  color de nivel 1.
+
+Además, ningún vacío de esta forma da más de una familia, y siguen faltando el antiquark u y el doblete de leptones netos.
+
+Este resultado señala dónde mirar. El punto Pati–Salam de la entrada anterior sí tiene un color de nivel 1, porque lo hereda de su
+SU(4) de nivel 1. El núcleo 25 está trabajando justo en ese punto, y un nuevo agente buscará otros puntos con color de nivel 1.
+
+## 16 de diciembre (trigesimoctava entrada): por primera vez, una familia completa del Modelo Estándar desde la regla del 4
+
+Una «familia» del Modelo Estándar es el lote de partículas que se repite tres veces en la naturaleza: un doblete de quarks
+izquierdos (u y d), los antiquarks u y d, un doblete de leptones (el electrón y su neutrino) y el antielectrón. En el modelo de
+Pati–Salam todo eso cabe en dos piezas: (4, 2, 1) con lo izquierdo y (4̄, 1, 2) con lo derecho.
+
+Hace unas horas el punto B nos daba las piezas izquierdas, pero en lugar de las derechas aparecía un exótico, el 10̄, porque el
+SU(4) era «de nivel 2». Buscamos entre los 1777 puntos especiales del segundo giro uno donde el SU(4) fuera de nivel 1. Hay
+exactamente uno. Allí el 10̄ no puede existir, y la cuenta de anomalías la cierran justo las piezas 4̄ que faltaban.
+
+En ese punto, con un vacío estable (tres campos neutros con valor de fondo que cancelan la energía extra), sale **una familia neta
+completa** (*comprobado por código, con aritmética exacta*). Sobran 3 piezas izquierdas y 1 derecha; combinadas dan exactamente
+una familia del Modelo Estándar: un doblete de quarks, un antiquark u, un antiquark d, un doblete de leptones y un antielectrón
+netos, más partículas extra que vienen en pares o aún sin interpretar. Al ser una cuenta «neta», no cambia aunque esos pares extra
+se vuelvan pesados.
+
+Es una familia, no tres, y el número de carga sale 11/3 en vez de 5/3. Pero es la primera vez que una familia completa sale de un
+modelo construido a partir de la regla del 4. Lo siguiente es ver qué queda ligero, cómo se rompe SU(4) × SU(2) hasta el grupo del
+Modelo Estándar y buscar puntos con tres familias.
+
+## 16 de diciembre (trigesimoséptima entrada): un doblete de quarks con la carga correcta
+
+En el Modelo Estándar, cada partícula lleva una «hipercarga», un número que, combinado con la fuerza débil, da su carga eléctrica.
+El doblete de quarks izquierdos (el par «arriba-abajo») tiene hipercarga +1/6, y de ahí salen las cargas +2/3 y −1/3 de los quarks
+u y d.
+
+En el vacío nuevo del modelo 1⁷2⁻⁵3⁻⁵6⁷, la partícula con forma de quark (3̄, 2) admite exactamente esa hipercarga, y todas las
+demás partículas con color pueden llevar cargas de quark a la vez (*cálculo exacto*). De 256 combinaciones posibles, solo 2
+funcionan. Las anomalías del Modelo Estándar se cancelan, y la teoría permite el término que da masa a los quarks de tipo «abajo».
+
+El contenido todavía es raro. Hay un doblete de quarks, nueve antiquarks de tipo «abajo» y partículas exóticas con seis colores,
+pero falta el antiquark de tipo «arriba» y un doblete de leptones (como el par electrón-neutrino). Además, el número de carga sale
+7/3, no 5/3. Es el modelo que más se parece al Modelo Estándar desde la regla del 4, pero aún no es nuestro mundo. Lo siguiente es
+buscar otros vacíos estables donde aparezcan las piezas que faltan, y calcular cómo evolucionan las fuerzas.
+
+## 16 de diciembre (trigesimosexta entrada): mil modelos con el empujón correcto, pero el número de carga no baja
+
+Recorrimos los 17 550 puntos donde falla la simetría de «tres copias» que bloqueaba la unificación en los modelos de Astra
+(*comprobado por código*). Hay 1098 modelos de tres familias donde las correcciones de la cuerda empujan la fuerza fuerte en el
+sentido correcto. Es mucho más que el único caso que teníamos.
+
+El problema está en otro número. Para que las fuerzas se encuentren hace falta que el número que fija la carga eléctrica dentro
+de la teoría grande valga 5/3 (o cerca de 1,26 si no hay partículas compañeras). En todos los modelos revisados sale 3 o más:
+19/6, 11/3 o 17/3. La razón es que una de las piezas del modelo siempre aporta 8/3 por sí sola. Con el mejor caso, 19/6, las
+fuerzas siguen sin encontrarse. Lo siguiente es probar si rompiendo dos piezas a la vez se puede bajar de 3, o demostrar que no.
+
+## 16 de diciembre (trigesimoquinta entrada): la fuerza quiral confirmada por otro camino, y aparece algo con forma de quark
+
+La fuerza tipo SU(3) del modelo 1⁷2⁻⁵3⁻⁵6⁷, la que distingue izquierda de derecha, solo estaba calculada por un método. Ahora la
+hemos recalculado por un camino completamente distinto y sale lo mismo: sobran 7 antitripletes y 1 sextete (*comprobado por
+código*). Ya no depende de un solo cálculo.
+
+Y hay una novedad. En el Modelo Estándar, los quarks izquierdos son «(3, 2)»: sienten a la vez la fuerza fuerte (el 3) y la débil
+(el 2). Aquí aparece exactamente una partícula de ese tipo, un (3̄, 2), sin pareja opuesta, así que no puede volverse pesada. Antes
+no la veíamos porque el vacío que habíamos elegido rompía justo ese SU(2). Encontramos otro vacío igual de estable que lo conserva,
+y en él la partícula queda ligera. Que sea de verdad un quark es todavía una idea por comprobar. Lo siguiente es ver qué más queda
+ligero en ese vacío y si hay una hipercarga que dé las cargas eléctricas correctas.
+
+## 16 de diciembre (trigesimocuarta entrada): los twistores de Penrose y nuestras 6 dimensiones escondidas
+
+El espacio de twistores de Penrose, llamado CP³, tiene 3 dimensiones complejas, o sea 6 reales. Nuestras 6 dimensiones escondidas
+también se organizan en 3 planos complejos. ¿Son lo mismo? (*comprobado por código y con la literatura*)
+
+No son el mismo espacio. CP³ es curvo como una esfera; nuestro espacio interno es plano por dentro y tiene la forma especial
+(«Calabi–Yau») que exige la cuerda. Sus «huecos» también son distintos: CP³ tiene característica de Euler 4 (una cuenta de huecos
+con signo) y el nuestro 48.
+
+Pero hay un vínculo real, y bonito. CP³ es el espacio de todas las maneras posibles de agrupar 6 dimensiones reales en 3 planos
+complejos. Nuestros 3 planos son una de esas maneras: un punto concreto dentro de CP³. Y desde ese punto, nuestro giro hace girar
+CP³ justo con los ángulos 1/6, 1/3 y −1/2.
+
+La coincidencia del 6 tampoco es casual. Las simetrías del espacio-tiempo que usa Penrose actúan en D + 2 dimensiones, y las
+rotaciones de las dimensiones escondidas de la cuerda en 10 − D. Las dos son del mismo tipo solo si D + 2 = 10 − D, es decir, si
+D = 4 (4 + 2 = 6 = 10 − 4). Es una relación ya conocida en física, que no deriva por sí sola el 4, pero muestra otra vez que el 4 es
+el punto donde todo encaja.
+
+## 16 de diciembre (trigesimotercera entrada): Pati–Salam aparece, pero las familias salen «al revés»
+
+En el punto B de la segunda manera de girar, el vacío se reajusta sin romper ninguna de las fuerzas no abelianas, y toda la
+quiralidad sobrevive (*comprobado por código*). Es la primera vez que pasa en esta línea.
+
+Además el grupo de Pati–Salam está ahí de verdad: SU(4) × SU(2) × SU(2). En ese modelo, una familia del Modelo Estándar son dos
+piezas: (4, 2, 1), que contiene los quarks y leptones izquierdos, y (4̄, 1, 2), con los derechos. Aquí salen 2 piezas izquierdas,
+pero en lugar de las derechas (con 4̄) salen piezas con 4. La cuenta de las anomalías no la cierran los 4̄ sino una partícula
+exótica más grande, el 10̄. Resultado: cero familias como las nuestras, aunque la estructura del grupo sea la correcta.
+
+Lo apuntamos como pregunta abierta, no como fallo. La pista para el siguiente paso es buscar un punto donde el SU(4) sea «de
+nivel 1». Ahí el 10 no puede aparecer, y las anomalías tendrían que cancelarlas los 4̄, justo las piezas derechas que faltan.
+
+## 16 de diciembre (trigesimosegunda entrada): ¿color o fuerza débil ampliada?
+
+Después de que el vacío se reajusta en el modelo 1⁷2⁻⁵3⁻⁵6⁷, miramos qué partículas quedan ligeras, las que veríamos a nuestras
+energías (*comprobado por código*). De 128 tipos de campos, al menos 104 quedan ligeros y sus anomalías siguen cancelándose. La
+fuerza quiral de tipo SU(3) conserva su exceso de 7 antitripletes y 1 sextete.
+
+Pero hay una sorpresa. En el Modelo Estándar, los quarks sienten a la vez la fuerza fuerte (SU(3)) y la débil (SU(2)): son «(3,
+2)». Aquí ninguna partícula ligera siente las dos a la vez. En cambio sí hay muchos dobletes de SU(2) sin pareja, como los
+leptones. Una idea a comprobar: quizá este SU(3) no sea el color sino una versión ampliada de la fuerza débil, como en los
+modelos llamados 3-3-1. Para tener quarks de verdad hace falta encontrar campos (3, 2), y eso es lo siguiente que buscamos.
+
+## 16 de diciembre (trigesimoprimera entrada): la segunda manera de girar también da materia quiral, con un aire a Pati–Salam
+
+La segunda manera de girar los planos, (1/6, 1/6, −1/3), tiene dos tipos de puntos especiales (lo hemos comprobado en los 5616
+posibles: 3888 son de un tipo y 1728 del otro). En el segundo tipo, el «punto B», la materia distingue izquierda de derecha de
+verdad, incluso mirando solo las fuerzas no abelianas, las del tipo de la fuerte y la débil (*comprobado por código*). Las
+anomalías se cancelan con el mecanismo de Green–Schwarz.
+
+Lo curioso es la forma de las fuerzas. Hay un grupo SU(4) junto con otros que recuerdan al modelo de Pati–Salam (1974). En él,
+SU(4) une a los quarks y a los leptones en una misma familia, como si el leptón fuera un «cuarto color», y las fuerzas débiles
+izquierda y derecha aparecen por separado. Que aquí sea Pati–Salam de verdad es solo una idea por comprobar.
+
+También comprobamos la pista de los «3 tripletes»: vienen acompañados de 3 antitripletes, así que no son tres familias. Lo
+siguiente es ver si la quiralidad del punto B sobrevive cuando el vacío se reajusta, como ya ocurrió en el otro modelo.
+
+## 16 de diciembre (trigésima entrada): la fuerza de color quiral sobrevive cuando el vacío se acomoda
+
+Hace poco encontramos, en el modelo 1⁷2⁻⁵3⁻⁵6⁷, una fuerza del tipo SU(3) (el grupo de la fuerza fuerte) bajo la que la materia
+distingue izquierda de derecha. Pero quedaba una duda. Estos modelos tienen una carga «anómala» que genera una energía extra
+(el término de Fayet–Iliopoulos), y el vacío tiene que reajustarse para anularla: algunos campos toman un valor de fondo, como
+el campo de Higgs en el Modelo Estándar. Ese reajuste podría haber roto el SU(3) o borrado la quiralidad.
+
+No ocurre (*comprobado por código*). Basta con que dos campos neutros bajo ese SU(3) tomen un valor de fondo de alrededor del 8 %
+de la escala de Planck. La energía extra se anula exactamente, el vacío es estable frente a todas las correcciones conocidas y el
+SU(3) sigue ahí con su materia quiral: sobran 7 antitripletes y 1 sextete, con anomalías canceladas (7 · (−1) + 7 = 0).
+
+También comprobamos el modelo por otro camino independiente, y coincide estado a estado. Ese camino no ve el SU(3), así que esa
+parte concreta aún depende de un solo cálculo. Lo siguiente es ver qué partículas quedan ligeras en ese vacío.
+
+## 16 de diciembre (vigesimonovena entrada): encontramos la simetría que frenaba la unificación, y un hueco
+
+En los modelos de Astra, uno de los dos planos escondidos corregía siempre por igual a la fuerza fuerte y a la débil, así que no
+ayudaba a que se encontraran. Ahora sabemos por qué (*comprobado por código*): en esos modelos hay tres copias de un mismo grupo
+de fuerzas, y una simetría que las rota en círculo (como girar un triángulo un tercio de vuelta) obliga a que las correcciones sean
+idénticas.
+
+Buscamos dónde esa simetría falla, y hay sitios. En una muestra pequeña aparecieron 45 modelos de tres familias sin ella, y en uno
+la corrección empuja la fuerza fuerte en el sentido correcto. Es la primera vez en esta línea. El obstáculo no es universal.
+
+Por desgracia, en ese modelo el número que fija la carga eléctrica vale 17/3 en lugar de 5/3, y con eso las fuerzas no se
+encuentran. El siguiente paso es claro: recorrer los unos 5850 puntos donde la simetría puede fallar, buscando uno que tenga a la
+vez el signo correcto y el 5/3.
+
+## 16 de diciembre (vigesimoctava entrada): un mundo de 4 dimensiones sin partículas compañeras y estable
+
+Sin la supersimetría tipo 2 (la de las partículas compañeras como el selectrón) suele aparecer un problema: el «taquión», un
+estado con masa al cuadrado negativa. No es una partícula más rápida que la luz, sino la señal de que el vacío está en lo alto de
+una colina y va a rodar hacia otro estado. Una teoría con taquión es inestable.
+
+Hemos encontrado una versión de uno de nuestros modelos 6A en 4 dimensiones sin supersimetría tipo 2 y sin ningún taquión, en
+ningún tamaño de las dimensiones escondidas (*muy probable: comprobado por código más un criterio estándar para los sectores que
+el código no alcanza*). Es la segunda manera de girar, (1/6, 1/6, −1/3), combinada con un cambio de signo para la materia y un
+pequeño desplazamiento de orden 12 (12 = 2 · 2 · 3, solo primos 2 y 3). El patrón 6A sigue intacto. Es el mismo tipo de truco
+que hace estable a la famosa cuerda SO(16) × SO(16) de 1986.
+
+Para nuestro modelo principal, (1/6, 1/3, −1/2), todavía no está: hay 9 candidatos prometedores sin taquiones a la vista, pero
+falta completar el cálculo. Tampoco sabemos aún la energía del vacío, que en un mundo sin compañeras no se cancela y es
+justamente lo que podría relacionarse con la energía oscura. A masa cero hay 48 bosones más que fermiones.
+
+## 16 de diciembre (vigesimoséptima entrada): sin imponer la supersimetría, sale sola
+
+Hasta ahora elegíamos los ángulos de giro de los tres planos escondidos exigiendo que sumaran cero (1/6 + 1/3 − 1/2 = 0), que es
+lo mismo que exigir la supersimetría tipo 2, la de las partículas compañeras. Quitamos esa exigencia y miramos qué pasa
+(*comprobado por código*).
+
+Si cada plano puede girar 0, 1/6, 1/3 o 1/2 de vuelta, hay 19 combinaciones distintas. Solo 6 conservan alguna supersimetría; las
+otras 13 no. Las vibraciones de la cuerda cuadran en las 19 combinaciones, así que la consistencia por sí sola ya no elige. Hay
+mundos con 3, 4, 5 y 6 dimensiones grandes, igual que antes.
+
+El resultado bonito es otro. Una condición geométrica que ya conocíamos (la «L», un plano complejo por cada peso) más una
+condición natural (que el giro tarde lo mismo en dar la vuelta completa para la luz y para la materia) dejan solo dos
+combinaciones, y las dos tienen exactamente una supersimetría en 4 dimensiones. Es decir: no la pusimos a mano, sale sola de esas
+dos condiciones. Eso no prueba que la naturaleza sea supersimétrica, pero dice que, en nuestro patrón, la supersimetría y las 4
+dimensiones van de la mano. Queda ver si los mundos sin supersimetría son estables, que es lo que mira el otro agente.
+
+## 16 de diciembre (vigesimosexta entrada): ¿y si no hay partículas compañeras? Las fuerzas se alejan más
+
+Hay dos supersimetrías. La de la propia cuerda (la llamamos tipo 1) es la que permite que exista la materia, y se queda. La del
+espacio-tiempo (tipo 2) predice una compañera para cada partícula, como el «selectrón», y nunca se ha visto. Por decisión del
+dueño, la tipo 2 ya no es un requisito, y pusimos tres agentes a ver qué cambia sin ella.
+
+La primera respuesta es sobre la unificación de las fuerzas en los modelos de Astra (*comprobado por código*). Con compañeras
+cerca de 1 TeV (mil veces la masa del protón, más o menos) ya faltaba un empujón. Si las compañeras son más pesadas, o no existen
+hasta la escala de la cuerda, uno de los dos empujones necesarios mejora un poco, pero el otro crece casi cuatro veces. En total
+empeora, y para ningún modelo cambia el sentido del problema.
+
+Lo interesante es lo que pediría la naturaleza sin compañeras. El número que fija cómo se mide la carga eléctrica dentro de la
+teoría grande tendría que valer alrededor de 1,26 (cerca de 5/4) en lugar del 5/3 de los libros de gran unificación. Con ese
+valor, las tres fuerzas del Modelo Estándar solas se encontrarían justo a la escala de la cuerda. Nuestros modelos actuales
+siempre dan 5/3 o más, así que esto apunta a buscar otro tipo de construcción. Es una pista, no un resultado.
+
+## 16 de diciembre (vigesimoquinta entrada): primera vez que una fuerza tipo «color» distingue izquierda de derecha
+
+En el Modelo Estándar, la materia es «quiral»: las partículas que giran hacia la izquierda y hacia la derecha no sienten las
+mismas fuerzas. Por eso existen familias: si cada partícula tuviera una gemela de la mano opuesta con las mismas cargas, podrían
+juntarse, volverse pesadísimas y desaparecer de nuestras energías.
+
+Una teoría así tiene que cumplir una condición estricta: las «anomalías» (unas sumas sobre todas las partículas) deben cancelarse.
+Si no, la teoría es inconsistente. En nuestro modelo principal, en su punto más simétrico, ninguna parte cancela sus anomalías por
+separado, pero la suma total sí, exactamente, gracias a un mecanismo conocido de la teoría de cuerdas (Green–Schwarz)
+(*comprobado por código, con fracciones exactas*). Además entendimos por qué la materia distingue izquierda de derecha en ese
+punto y no en los demás: al alejarse de él, las partículas se emparejan y la diferencia desaparece.
+
+La novedad está en otro modelo de la misma familia, la forma 1⁷2⁻⁵3⁻⁵6⁷. Allí aparece una fuerza del tipo SU(3), el grupo de la
+fuerza fuerte, y la materia sí es quiral bajo ella: sobran 7 antitripletes y 1 sextete. Sus anomalías se cancelan, porque el
+sextete cuenta +7 y cada antitriplete −1 (7·(−1) + 7 = 0) (*comprobado por código, solo con pruebas internas*). No son aún las
+familias del Modelo Estándar, pero es la primera vez en esta línea que una fuerza «de color» distingue izquierda de derecha. Lo
+siguiente es ver si esa quiralidad sobrevive cuando el vacío se acomoda.
+
+## 16 de diciembre (vigesimocuarta entrada): las dos maneras de girar dan mundos distintos
 
 Teníamos dos maneras de girar los tres planos escondidos que conservan una supersimetría: la nuestra, (1/6, 1/3, −1/2), y otra,
 (1/6, 1/6, −1/3). Ahora hemos calculado qué partículas salen de la segunda (*comprobado por código*).
@@ -12,7 +372,7 @@ igual que los quarks. Pero, como en el primer modelo, cada partícula viene con 
 Un detalle curioso, todavía por comprobar: uno de los sectores da exactamente 3 tripletes y aparece 3 veces. Lo siguiente es
 mirar los puntos especiales del segundo modelo, donde la materia sí distingue izquierda de derecha.
 
-## 18 de diciembre (novena entrada): ¿6 dimensiones con 2 enrolladas? Por ahora, no de la forma directa
+## 16 de diciembre (vigesimotercera entrada): ¿6 dimensiones con 2 enrolladas? Por ahora, no de la forma directa
 
 La idea era atractiva. En 6 dimensiones nuestro patrón 6A es el único posible. Si enrollamos 2 de esas dimensiones en una
 superficie diminuta (como la piel de un donut) y la doblamos sobre sí misma con un giro, quedarían 4 dimensiones grandes.
@@ -27,7 +387,7 @@ Conclusión provisional: lo especial de las 4 dimensiones está en los ángulos 
 único de 6 dimensiones. Quedan rendijas abiertas: añadir «líneas de Wilson» (pequeños campos de fondo en las dimensiones
 enrolladas), que podrían rescatar la idea.
 
-## 18 de diciembre (octava entrada): por qué las fuerzas no se encuentran, más acotado
+## 16 de diciembre (vigesimosegunda entrada): por qué las fuerzas no se encuentran, más acotado
 
 En el mundo real las tres fuerzas (fuerte, débil y electromagnética) tienen intensidades distintas a baja energía, pero si las
 extrapolamos hacia energías altísimas casi coinciden en un punto. Eso es la «unificación». Para que salga bien, el número que fija
@@ -43,7 +403,7 @@ el sentido contrario al que haría falta (*comprobado por código*). Ahora sabem
 es ver si una simetría de tipo «tres copias iguales» explica que el primer plano sea siempre neutral, y calcular el valor exacto
 de la corrección del segundo en el nuevo candidato.
 
-## 18 de diciembre (séptima entrada): dos maneras de girar, y la naturaleza no elige (todavía)
+## 16 de diciembre (vigesimoprimera entrada): dos maneras de girar, y la naturaleza no elige (todavía)
 
 Astra propuso una idea bonita. Para que quede supersimetría en 4 dimensiones, las rotaciones de los tres planos escondidos tienen
 que sumar una vuelta entera, o sea, sus fases tienen que cancelarse. En nuestro caso 1/6 + 1/3 − 1/2 = 0. El bloque de 6
@@ -58,7 +418,7 @@ Lo siguiente es ver si las partículas que salen distinguen las dos opciones.
 También avanzó el censo de formas en 4 dimensiones: una más queda excluida (8 excluidas, 11 construidas, 4 abiertas), usando la
 fórmula de masa, una suma que dice cuándo una lista de redes de puntos está completa.
 
-## 18 de diciembre (sexta entrada): la regla «un plano por peso» era una forma de mirar, no una propiedad
+## 16 de diciembre (vigésima entrada): la regla «un plano por peso» era una forma de mirar, no una propiedad
 
 Las seis direcciones extra se pueden ver como tres planos, y el giro del modelo rota cada plano por una fracción de vuelta completa:
 1/6, 1/3 y 1/2 (la suma es 1/6 + 1/3 + 1/2 = 1, una vuelta entera, que es lo que deja una supersimetría en 4 dimensiones). La parte
@@ -76,7 +436,7 @@ código*). En un punto especial (el punto de Gepner) aparecen muchas más fuerza
 sí distingue izquierda de derecha. Si ahí las anomalías se cancelan y cuántas familias salen sigue abierto: es lo siguiente que se
 calcula.
 
-## 18 de diciembre (quinta entrada): el censo completo, y el 4 sigue sin salir solo
+## 16 de diciembre (decimonovena entrada): el censo completo, y el 4 sigue sin salir solo
 
 **Lo básico.** Para saber si el 4 es especial, contamos todas las formas posibles de giro (con primos 2 y 3) que dan modelos
 consistentes sin atajos, dimensión a dimensión.
@@ -94,7 +454,7 @@ consistentes sin atajos, dimensión a dimensión.
 - **Novedad:** de los modelos D = 6 de tipo Gepner, dos ya eran conocidos y dos parecen nuevos; el modelo nuevo de 4D no tiene dual
   IIA estándar con la red correcta entre los candidatos revisados.
 
-## 18 de diciembre (cuarta entrada): comprobaciones independientes y demostraciones en Lean
+## 16 de diciembre (decimoctava entrada): comprobaciones independientes y demostraciones en Lean
 
 **Lo básico.** Además de buscar resultados nuevos, conviene que otro agente, sin mirar el código original, repita los cálculos clave, y
 que las partes aritméticas queden demostradas en Lean (un programa que verifica demostraciones matemáticas paso a paso).
@@ -113,7 +473,7 @@ que las partes aritméticas queden demostradas en Lean (un programa que verifica
 - La regla curiosa «s y t dejan el mismo resto al dividir entre 3» sigue sin demostración; sabemos por qué fallan tres caminos
   (R275–R277).
 
-## 18 de diciembre (tercera entrada): los 48 mundos de gran unificación eran uno solo
+## 16 de diciembre (decimoséptima entrada): los 48 mundos de gran unificación eran uno solo
 
 **Lo básico.** En el barrido de la línea de Astra contamos 48 puntos con la normalización de gran unificación (k_Y = 5/3). Si fueran
 modelos distintos, alguno podría acertar las intensidades medidas de las fuerzas aunque P2 no lo haga.
@@ -132,7 +492,7 @@ modelos distintos, alguno podría acertar las intensidades medidas de las fuerza
 unificación, pero ese modelo no reproduce las intensidades medidas de las fuerzas. Es un resultado negativo claro. Queda un único
 cálculo de la cuerda sin hacer, y aun en el mejor caso no arreglaría una de las dos diferencias.
 
-## 18 de diciembre (segunda entrada): las correcciones de la cuerda no salvan las intensidades de las fuerzas en P2
+## 16 de diciembre (decimosexta entrada): las correcciones de la cuerda no salvan las intensidades de las fuerzas en P2
 
 **Lo básico.** Al bajar desde la escala de la cuerda, cada fuerza cambia de intensidad según las partículas que «ve». Además, la propia
 cuerda añade una corrección de arranque (los «umbrales»), debida a los infinitos estados pesados que tiene. Esa corrección podía haber
@@ -150,7 +510,7 @@ arreglado el desajuste que encontramos en P2.
 vacío concreto, no sobre la consistencia del modelo. Como los 12 puntos parecidos son idénticos, el siguiente sitio donde mirar son los
 otros puntos con la normalización de gran unificación, que tienen otro contenido de partículas.
 
-## 18 de diciembre (primera entrada): el vacío de P2 es más estable de lo que parecía, y puede quedar exactamente el MSSM
+## 16 de diciembre (decimoquinta entrada): el vacío de P2 es más estable de lo que parecía, y puede quedar exactamente el MSSM
 
 **Lo básico.** Un vacío es estable si ninguna combinación de campos encendidos crea una «fuerza» que lo empuje fuera (técnicamente, una
 fuente en los términos F). Hay que comprobarlo producto a producto: productos de 4 campos, de 5, de 6… Cuanto más alto el orden
@@ -170,7 +530,7 @@ comprobado, más fiable es el vacío.
 **Qué significa.** El punto P2 tiene vacíos estables a orden alto con el contenido exacto del MSSM a baja energía. Queda abierta la
 prueba de las intensidades de las fuerzas (entrada anterior), que otro agente está estudiando con las correcciones propias de la cuerda.
 
-## 17 de diciembre (decimotercera entrada): las fuerzas no cuadran en el mejor punto de la línea de Astra
+## 16 de diciembre (decimocuarta entrada): las fuerzas no cuadran en el mejor punto de la línea de Astra
 
 **Lo básico.** La intensidad de cada fuerza cambia con la energía. Si en la escala de la cuerda las tres fuerzas del Modelo Estándar
 empiezan iguales, al bajar a energías de laboratorio deben llegar a los valores medidos: el ángulo de mezcla débil sin²θ_W ≈ 0,231 y la
@@ -189,7 +549,7 @@ intensidad de la fuerza fuerte α_s ≈ 0,118. Cada partícula que existe por de
 de la cuerda podrían cambiarlo y quedan otros vacíos), pero es la prueba más dura que ha pasado la línea de Astra y por ahora no la
 supera.
 
-## 17 de diciembre (duodécima entrada): la última condición no tiene razón física, y hay un contraejemplo en 4D
+## 16 de diciembre (decimotercera entrada): la última condición no tiene razón física, y hay un contraejemplo en 4D
 
 **Lo básico.** La entrada anterior dejaba el resultado así: el giro de 6 pasos más el canal de peso 1/6 permiten 4 o 6 dimensiones, y
 sale 4 si y solo si «la parte interna del giro es una permutación de vibraciones» (la condición H4⁺). Quedaba saber si esa condición
@@ -209,7 +569,7 @@ tiene una razón física o es solo una elección.
 de giros que permutan vibraciones». Esa clase es una elección, no una consecuencia: lo decimos claramente. La búsqueda de una deducción
 completa de las 4 dimensiones queda abierta.
 
-## 17 de diciembre (undécima entrada): el balance honesto, 4 o 6 dimensiones y una sola condición que decide
+## 16 de diciembre (duodécima entrada): el balance honesto, 4 o 6 dimensiones y una sola condición que decide
 
 **Lo básico.** La cadena tenía dos lados. A la izquierda, el giro de 6 pasos (que fija el «2»). A la derecha, el canal de peso 1/6: un
 trío de estados con pesos 1/6, 1/3 y su suma 1/6 + 1/3 = 1/2, que salía del acoplamiento cúbico X³. La esperanza era que el lado
@@ -230,7 +590,7 @@ derecho eligiera por sí solo las 4 dimensiones.
 la parte interna es una permutación». Es un enunciado limpio, comprobado, con su supuesto a la vista. No es todavía una deducción de
 las 4 dimensiones desde cero; el supuesto H4⁺ no tiene aún una razón física.
 
-## 17 de diciembre (décima entrada): la regla de partida cuenta los puntos fijos de K3
+## 16 de diciembre (undécima entrada): la regla de partida cuenta los puntos fijos de K3
 
 **Lo básico.** Nuestra regla de partida era D = 2 + 24/(suma de los divisores de N). Para N = 6, los divisores son 1, 2, 3 y 6, que
 suman 1 + 2 + 3 + 6 = 12; entonces 24/12 = 2 y D = 2 + 2 = 4. El 24 venía de las 24 vibraciones transversas de la cuerda (26 − 2 = 24).
@@ -252,7 +612,7 @@ Pero 24 también es el «número de Euler» de la superficie K3: una cuenta de s
 **Qué significa.** Es un resultado bonito y limpio: la regla de los divisores tiene una geometría detrás (los puntos fijos de K3). Pero
 el paso «2 puntos fijos = 2 direcciones transversas» sigue siendo una elección. No hemos encontrado ningún mecanismo que la imponga.
 
-## 17 de diciembre (novena entrada): la regla de K3 traducida a otra teoría de cuerdas cuenta puntos fijos, pero no dimensiones
+## 16 de diciembre (décima entrada): la regla de K3 traducida a otra teoría de cuerdas cuenta puntos fijos, pero no dimensiones
 
 **Lo básico.** Hay «dualidades» en teoría de cuerdas: dos teorías que parecen distintas describen la misma física. Una famosa dice que
 una cuerda heterótica sobre un toro de 4 dimensiones equivale a otra cuerda (llamada IIA) sobre la superficie K3. Al traducir nuestra
@@ -271,7 +631,7 @@ regla de recuento a ese lado, se convierte en algo geométrico: el número de pu
 selección, y hasta ahora todos los candidatos son formas distintas del mismo supuesto. Lo decimos claramente: la cadena hacia 4
 dimensiones descansa en un principio de selección, no en una deducción.
 
-## 17 de diciembre (octava entrada): el modelo nuevo es consistente, y viene de 6 dimensiones
+## 16 de diciembre (novena entrada): el modelo nuevo es consistente, y viene de 6 dimensiones
 
 **Lo básico.** Un modelo de cuerdas en 4 dimensiones con supersimetría N = 2 se resume en dos números: n_V (cuántos «multipletes
 vectoriales», que contienen bosones de fuerza) y n_H (cuántos «hipermultipletes», que contienen materia). Si un modelo de 4 dimensiones
@@ -287,7 +647,7 @@ conocido que hayamos comparado, aunque la búsqueda no es exhaustiva.
 **Qué significa.** Otro modelo consistente, probablemente nuevo, pero confirma la misma lección: el giro de 6 pasos fija el «2»,
 y aun así el modelo vive cómodamente en 6 dimensiones. Elegir 4 sigue siendo una decisión, no una consecuencia.
 
-## 17 de diciembre (séptima entrada): un vacío donde las partículas raras se vuelven pesadas
+## 16 de diciembre (octava entrada): un vacío donde las partículas raras se vuelven pesadas
 
 **Lo básico.** Un modelo de cuerdas suele traer, además de las partículas conocidas, partículas «exóticas» extra. Si son pesadas
 (mucho más que lo que alcanzan los aceleradores) no contradicen nada. Se vuelven pesadas cuando algunos campos neutros toman un valor
@@ -307,7 +667,7 @@ algo suprimido. Los otros 11 puntos parecidos se comportan igual que P2 en estru
 **Qué significa.** La línea de Astra ya tiene un candidato con 3 familias, el Higgs justo y las exóticas fraccionarias pesadas. Faltan
 comprobar la estabilidad a órdenes más altos y calcular los coeficientes reales.
 
-## 17 de diciembre (sexta entrada): en la red de Leech el «2» ya es físico, pero no obliga a 4 dimensiones
+## 16 de diciembre (séptima entrada): en la red de Leech el «2» ya es físico, pero no obliga a 4 dimensiones
 
 **Lo básico.** La red de Leech es una cuadrícula de 24 dimensiones muy especial: no tiene «atajos» (raíces), es decir, ningún punto
 está a la distancia mínima posible del origen. Sin atajos, no se puede reescribir el modelo de otra forma que cambie el recuento de
@@ -326,7 +686,7 @@ vibraciones sueltas. Por eso es el sitio natural para comprobar si nuestro «2»
 sueltas» a «2 direcciones transversas del espacio-tiempo» sigue siendo una elección. Es honesto decirlo: todavía no tenemos una
 deducción del 4.
 
-## 17 de diciembre (quinta entrada): la «quiralidad» no basta para descartar las 6 dimensiones
+## 16 de diciembre (sexta entrada): la «quiralidad» no basta para descartar las 6 dimensiones
 
 **Lo básico.** En la naturaleza, las partículas «zurdas» y «diestras» no se comportan igual (la fuerza débil solo actúa sobre las
 zurdas). A eso se le llama quiralidad. En 6 dimensiones pasa algo parecido con el gravitino, el compañero supersimétrico del
@@ -342,7 +702,7 @@ con una sola mano, y cumplen exactamente la ecuación de anomalías de 6 dimensi
 supuestos con nombre: la condición P1 aplicada al giro completo, o la regla de recuento sobre K3. Es un resultado negativo, pero
 limpia el mapa: ya sabemos qué no funciona.
 
-## 17 de diciembre (cuarta entrada): el modelo K3 × toro existe, pero el «2» depende de cómo se mire
+## 16 de diciembre (quinta entrada): el modelo K3 × toro existe, pero el «2» depende de cómo se mire
 
 **Lo básico.** Para comprobar que un modelo de cuerdas es consistente hay que construir su «red de momentos»: una cuadrícula de 28
 dimensiones (22 + 6) que cumple reglas muy estrictas (ser «par» y «unimodular»). Si existe y el giro de 6 pasos la respeta, el modelo
@@ -363,7 +723,7 @@ es matemáticamente sólido. Luego se cuentan las partículas sin masa: fuerzas 
 recuento no es invariante. El siguiente paso es buscar el mismo giro partiendo de una red «sin raíces» (como la red de Leech), el único
 sitio donde el recuento es una propiedad física.
 
-## 17 de diciembre (tercera entrada): ¿por qué no 6 dimensiones? Una pista que apunta a K3
+## 16 de diciembre (cuarta entrada): ¿por qué no 6 dimensiones? Una pista que apunta a K3
 
 **Lo básico.** Nuestra cadena de condiciones daba 4 dimensiones, pero una de ellas (F: «ningún sector torcido parece sin torcer en el
 lado izquierdo») era un supuesto. Si lo quitamos, ¿sale también 6? La pregunta importa porque, con 6 dimensiones, la parte interna
@@ -385,7 +745,7 @@ de la cuerda tendría el tamaño justo de la superficie K3 (4 dimensiones reales
 para la ocasión. Lo siguiente es comprobar si la quiralidad (que las partículas «zurdas» y «diestras» se comporten distinto) basta por
 sí sola para matar el 6.
 
-## 17 de diciembre (segunda entrada): un error propio corregido y 48 mundos con 3 familias y unificación
+## 16 de diciembre (tercera entrada): un error propio corregido y 48 mundos con 3 familias y unificación
 
 **Lo básico.** La hipercarga (Y) es la carga que, mezclada con la débil, da la carga eléctrica. Por ejemplo, el quark arriba tiene carga
 +2/3 y el abajo −1/3. Un modelo de cuerdas solo se parece al nuestro si existe una forma de elegir Y que dé a cada partícula su carga
@@ -407,7 +767,7 @@ de mezcla débil vale 3/8 a muy alta energía, justo lo que sale al extrapolar l
 **Qué significa.** La línea de Astra pasa de «no hay hipercarga» a «hay decenas de mundos con 3 familias y la normalización de la gran
 unificación». El siguiente paso es dar masa a las partículas extra.
 
-## 17 de diciembre (primera entrada): K3 por un toro, un supuesto cerrado y un resultado negativo honesto
+## 16 de diciembre (segunda entrada): K3 por un toro, un supuesto cerrado y un resultado negativo honesto
 
 **Lo básico.** Para que la cuerda viva en 4 dimensiones, la parte interna tiene que «pesar» lo mismo que 6 dimensiones extra (en
 unidades de la cuerda: c = 9). La superficie K3 aporta 4 de esas 6 (c = 6), así que falta un trozo de 2 dimensiones, un toro (c = 3).
@@ -426,7 +786,7 @@ El toro elegido es el hexagonal, el más simétrico, como un panal de abejas.
 
 **Qué significa.** El camino por K3 sigue vivo pero no demuestra por sí solo el 4: hay que explicar por qué solo cuenta el trozo K3.
 
-## 16 de diciembre (sexta entrada): cierre de los modelos con «líneas de Wilson»
+## 16 de diciembre (primera entrada): cierre de los modelos con «líneas de Wilson»
 
 **Lo básico.** Una línea de Wilson es un «hilo» de campo gauge enrollado en una dimensión extra; al dar la vuelta, rompe una simetría
 grande en otras más pequeñas, como el Modelo Estándar SU(3) × SU(2) × U(1). Llevábamos días revisando 15 modelos de este tipo con 3
@@ -441,7 +801,7 @@ Otro modelo (el 10) queda demostrado atascado en SU(5), una simetría más grand
 **Qué significa.** Esta línea, que no es la principal (la de Astra hacia 4 dimensiones), se cierra aquí como pidió el dueño, con un
 candidato limpio apuntado para el futuro.
 
-## 16 de diciembre (quinta entrada): la superficie K3 une dos supuestos en uno
+## 15 de diciembre (vigésima entrada): la superficie K3 une dos supuestos en uno
 
 **Lo básico.** K3 es una superficie de 4 dimensiones reales muy estudiada en matemáticas y en cuerdas. Sus «agujeros» de todas las
 dimensiones suman 24: 1 + 22 + 1 = 24, el mismo 24 que las vibraciones transversas de la cuerda (26 − 2 = 24). Un giro de 6 pasos de K3
@@ -464,7 +824,7 @@ con el giro insertado, se puede calcular entera.
 **Qué significa.** El supuesto que faltaba (A2) no está demostrado, pero ahora tiene una forma geométrica concreta: «una parte de la
 teoría interna es K3 con una simetría de 6 pasos». Lo siguiente es comprobar el punto cúbico y construir K3 × toro.
 
-## 16 de diciembre (cuarta entrada): un principio que fija qué direcciones son el espacio-tiempo
+## 15 de diciembre (decimonovena entrada): un principio que fija qué direcciones son el espacio-tiempo
 
 **Lo básico.** El giro de 6 pasos reordena las 24 vibraciones de un lado de la cuerda en grupos (ciclos): 2 grupos de 1, 2 de 2, 2 de 3
 y 2 de 6, porque 2 × (1 + 2 + 3 + 6) = 2 × 12 = 24. Las vibraciones sueltas (los «grupos de 1») son las que el giro no mueve. El paso
@@ -486,7 +846,7 @@ que nos faltaba (A2) era decir por qué el espacio-tiempo usa justo esas y no ot
 («giros que permutan vibraciones»), pedir el canal de peso 1/6 da exactamente 4 dimensiones. El 4 entra por el 6 (el 2 del fermión por
 el 3 del acoplamiento cúbico). El hueco principal que queda es la rama de 6 dimensiones.
 
-## 16 de diciembre (tercera entrada): los twistores de Penrose y un puente a través de la superficie K3
+## 15 de diciembre (decimoctava entrada): los twistores de Penrose y un puente a través de la superficie K3
 
 **Lo básico.** La teoría de twistores de Roger Penrose (1967) parte de los rayos de luz en lugar de los puntos del espacio-tiempo. Cada
 rayo se convierte en un punto de un espacio complejo nuevo (el «espacio de twistores»), y los puntos del espacio-tiempo se reconstruyen
@@ -507,7 +867,7 @@ artículos clave (Witten 2003 y otros), y comparó punto por punto.
 **Qué significa.** No demuestra todavía por qué solo cuentan las direcciones «fijas», pero lo convierte en algo con nombre y
 geometría detrás: «elegir K3 como la parte interna». Es la mejor pista hasta ahora para el supuesto que faltaba.
 
-## 16 de diciembre (segunda entrada): un paso atrás honesto en el «por qué 4 dimensiones»
+## 15 de diciembre (decimoséptima entrada): un paso atrás honesto en el «por qué 4 dimensiones»
 
 **Lo básico.** El giro de 6 pasos reordena las 24 vibraciones de un lado de la cuerda en grupos (ciclos): 2 grupos de 1, 2 de 2, 2 de
 3 y 2 de 6. La cuenta da 2 × (1 + 2 + 3 + 6) = 2 × 12 = 24. Nuestra cadena suponía que las direcciones del espacio-tiempo son
@@ -524,7 +884,7 @@ y «4 dimensiones» son **la misma elección vista desde los dos lados de la cue
 **Qué viene.** Buscar un principio físico que obligue a contar solo los grupos de 1. Si no existe, presentaremos el resultado como una
 coherencia, no como una deducción.
 
-## 16 de diciembre (primera entrada): el mundo rígido n.º 23, estable pero con una segunda fuerza fuerte
+## 15 de diciembre (decimosexta entrada): el mundo rígido n.º 23, estable pero con una segunda fuerza fuerte
 
 **Lo básico.** Un «vacío» es el estado de mínima energía en el que queda el modelo. Para que sea estable no debe haber ningún
 término que lo empuje (los llamados términos F), a ningún orden del cálculo.

@@ -6,7 +6,7 @@ Kac points, level matching, pair scan) and scripts/astra_line15_stage2.py (hyper
 b' of both planes, unification screen). Data: tests/data/astra_line15.json.
 
 Six of the nine copy-1 shifts are not in the E6 root lattice, so the left momenta have 18 p
-integral: the fixture sets three_family_point.SCALE = 18 and restores it afterwards.
+integral: the fixtures set three_family_point.SCALE = 18 and restore it afterwards.
 """
 
 import importlib.util
@@ -33,13 +33,17 @@ def _load(name):
 
 
 @pytest.fixture(scope="module")
-def s15():
+def _s15_module():
+    return _load("astra_line15_scan")
+
+
+@pytest.fixture
+def s15(_s15_module, monkeypatch):
+    # per test, not per module: under pytest-xdist's default load distribution, tests of other
+    # modules run between ours on the same worker and must see the default SCALE
     import strings4d.three_family_point as tfp
-    mod = _load("astra_line15_scan")
-    old = tfp.SCALE
-    tfp.SCALE = mod.FINE_SCALE
-    yield mod
-    tfp.SCALE = old
+    monkeypatch.setattr(tfp, "SCALE", _s15_module.FINE_SCALE)
+    return _s15_module
 
 
 def test_copy1_split_classification(s15):
@@ -89,7 +93,17 @@ def test_fast_spectrum_outside_root_lattice(s15):
 
 
 @pytest.fixture(scope="module")
-def hit(s15):
+def hit(_s15_module):
+    import strings4d.three_family_point as tfp
+    old = tfp.SCALE
+    tfp.SCALE = _s15_module.FINE_SCALE
+    try:
+        return _hit(_s15_module)
+    finally:
+        tfp.SCALE = old
+
+
+def _hit(s15):
     from strings4d.hidden_neutral_scan import (
         UntwistedData,
         chiral_weights_fast,

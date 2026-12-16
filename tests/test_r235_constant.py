@@ -10,7 +10,8 @@ def test_plane3_threshold_is_universal():
     and U(1)_Y (k_Y = 5/3) are the same function of tau at every computed mass level (p_L^2/2,
     |p_R|^2/2 <= 4): the R235 constant is 0, Delta_3 - Delta_2 = Delta_2 - Delta_1 = 0 from
     plane 3. Normalisation checked on the massless constants of R230 (b^{(0,2)} = 4.5,
-    3 b^{(2,0)} = 40.5, b' = 15). R256: the common value is Delta = -3.65 (DKL: b' subtracted)."""
+    3 b^{(2,0)} = 40.5, b' = 15). R256, corrected by R355: the common value is Delta = -7.31
+    (DKL: b' subtracted; R256 had -3.65, a factor 2 short)."""
     from test_astra_line12 import _p2
     d, _, _ = _p2()
     from strings4d.hidden_shift_scan import shift_coordinates
@@ -29,4 +30,4 @@ def test_plane3_threshold_is_universal():
     assert r["max_untwisted_coset_diff"] < 1e-8
     dl = r["delta"]
     assert abs(dl["c"] - dl["w"]) < 1e-9 and abs(dl["w"] - dl["Y"]) < 1e-9
-    assert abs(dl["c"] + 3.655) < 2e-3
+    assert abs(dl["c"] + 7.31) < 4e-3

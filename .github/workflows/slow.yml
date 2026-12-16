@@ -1,10 +1,12 @@
 name: Slow tests
 
 # The slow scans (tests skipped unless STRINGS4D_SLOW=1) run here, on GitHub Actions, never on an
-# agent's machine (owner direction 2026-12-14). Runs beside CI on every pull request; merging waits
-# only for CI. A red run here is fixed in a follow-up PR before the result counts as established.
+# agent's machine (owner direction 2026-12-14). Owner direction 2026-12-16: fewer Python runs, so it
+# runs only on pull requests into dev or main (and by hand from the Actions tab), not on every PR
+# into a model branch. A red run here is fixed before the result counts as established.
 on:
   pull_request:
+    branches: [dev, main]
   workflow_dispatch:
 
 concurrency:

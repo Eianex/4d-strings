@@ -105,9 +105,19 @@ def census(dim: int, twist: str = "T4") -> list[dict]:
     return out
 
 
+def _rotated(twist: str) -> dict[int, int]:
+    """Number of right planes with angle of exact order 2, 3, 6 (generic twists, nosusy-angles)."""
+    out = {2: 0, 3: 0, 6: 0}
+    for x in TWISTS[twist]:
+        d = (F(x) % 1).denominator
+        if d > 1:
+            out[d] += 1
+    return out
+
+
 def twist_fits(dim: int, twist: str) -> bool:
     """The right twist rotates 4 (T4) or 6 (Z6II) of the 10 - D right internal bosons."""
-    return 10 - dim >= (4 if twist == "T4" else 6)
+    return 10 - dim >= 2 * sum(_rotated(twist).values())
 
 
 # ----------------------------------------------------------------- R252: rigid filter
@@ -136,7 +146,11 @@ def block_signatures(mults: tuple, dim: int, twist: str = "T4") -> dict[str, tup
         return {"B1": (a1i, 6 - dim), "B2": (a2, 0), "B3": (2 * a3, 0), "B6": (2 * a6, 4)}
     if twist == "Z6I":
         return {"B1": (a1i, 4 - dim), "B2": (a2, 0), "B3": (2 * a3, 2), "B6": (2 * a6, 4)}
-    return {"B1": (a1i, 4 - dim), "B2": (a2, 2), "B3": (2 * a3, 2), "B6": (2 * a6, 2)}
+    if twist == "Z6II":
+        return {"B1": (a1i, 4 - dim), "B2": (a2, 2), "B3": (2 * a3, 2), "B6": (2 * a6, 2)}
+    rot = _rotated(twist)  # generic right twist (nosusy_angles): 2 real directions per plane
+    return {"B1": (a1i, 10 - dim - 2 * sum(rot.values())), "B2": (a2, 2 * rot[2]),
+            "B3": (2 * a3, 2 * rot[3]), "B6": (2 * a6, 2 * rot[6])}
 
 
 def rigid_filter(mults: tuple, dim: int, twist: str = "T4") -> dict:
@@ -755,7 +769,9 @@ def _right_charpoly(dim: int, twist: str = "T4"):
         return (X - 1) ** (6 - dim) * (X**2 - X + 1) ** 2
     if twist == "Z6I":
         return (X - 1) ** (4 - dim) * (X**2 + X + 1) * (X**2 - X + 1) ** 2
-    return (X - 1) ** (4 - dim) * (X + 1) ** 2 * (X**2 + X + 1) * (X**2 - X + 1)
+    rot = _rotated(twist)
+    return ((X - 1) ** (10 - dim - 2 * sum(rot.values())) * (X + 1) ** (2 * rot[2])
+            * (X**2 + X + 1) ** rot[3] * (X**2 - X + 1) ** rot[6])
 
 
 def model_checks(m: dict, frame: dict[int, int], dim: int, twist: str = "T4") -> dict:

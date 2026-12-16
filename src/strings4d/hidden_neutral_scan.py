@@ -252,12 +252,14 @@ def _class_ok(cls, ys, c, finished: bool) -> bool:
 
 
 def staged_search(cls, forms, base, order="QDLE", limit=10**6, log=None, fail_first=True,
-                  width=8):
+                  width=8, prune=None):
     """All affine subspaces on which every state has fixed Y and the net content is exactly 3 SM
     families (same criterion as search_hypercharge). Returns (solutions, nodes per stage).
     fail_first: branch on the free state with the fewest consistent options among the `width`
     free states of largest multiplicity (else on the one of largest multiplicity); every choice
-    is complete, fail-first makes much smaller trees."""
+    is complete, fail-first makes much smaller trees.
+    prune: optional predicate on an affine space; a node for which it is true is dropped with its
+    whole subtree (R470: a lower bound on k_Y above the wanted range)."""
     from strings4d.three_family_point import TARGETS
     current = {base.key(): base}
     stats = []
@@ -273,6 +275,8 @@ def staged_search(cls, forms, base, order="QDLE", limit=10**6, log=None, fail_fi
             nodes[0] += 1
             if nodes[0] > limit:
                 raise RuntimeError(f"stage {c}: node limit {limit}")
+            if prune is not None and prune(aff):
+                return
             ys = [aff.value(forms[i]) if cls[i][0] == c else None for i in range(len(cls))]
             free = [i for i in idx if ys[i] is None]
             if not _class_ok(cls, ys, c, not free):
@@ -293,7 +297,8 @@ def staged_search(cls, forms, base, order="QDLE", limit=10**6, log=None, fail_fi
                 news = {}
                 for a, b in opts:
                     new = aff.add(a, b)
-                    if new is not None and new is not aff and new.key() not in seen:
+                    if new is not None and new is not aff and new.key() not in seen \
+                            and new.key() not in news and not (prune and prune(new)):
                         news[new.key()] = new
                 return list(news.values())
 

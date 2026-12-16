@@ -2720,7 +2720,9 @@ id = "R256"
 title = "Common value of the plane-3 threshold of the P2 vacuum in the DKL regularisation (b' = 15 subtracted inside the integral over F): Delta = -3.656 +- 0.001, i.e. -0.291 in alpha^-1, the same for SU(3)_c, SU(2)_weak and U(1)_Y; it only shifts alpha_string"
 owner = "opus-5.5-high"
 status = "numerical"
-state = "active"
+state = "superseded"
+superseded_by = "R355"
+reason = "the integral omitted the conjugate g^4 sectors: the true value is twice R256 (-7.35); differences unchanged (R355, #447)"
 date = "2026-12-16"
 claim_issue = 364
 depends_on = ["R255"]
@@ -3466,6 +3468,42 @@ assumptions = ["per-plane threshold form Delta_a = b'^(2)_a X_2 + b'^(3)_a X_3 p
 evidence = ["tests/test_astra_line15.py::test_threshold_structure_obstruction", "notes/astra-line15.md"]
 
 [[result]]
+id = "R332"
+title = "6A x Z6-II at the Gepner point in Kac form: full massless spectrum with g0 weights (72 vectors; 136 + 64 + 90 + 144 chirals), identical to R317-R319 state by state after projection to B1; g0 representations per sector"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 419
+depends_on = ["R317", "R319", "R330", "R331"]
+assumptions = ["Vafa's prescription g^k = e(L0 - Lbar0) on H_k", "trace values in floating point rounded to integers (checked)"]
+evidence = ["tests/test_core_fourteen.py::test_r332_untwisted_sector_and_gauge_algebra", "tests/test_core_fourteen.py::test_r332_twisted_sectors_match_r319", "tests/test_core_fourteen.py::test_r332_all_sectors_match_r319_state_by_state", "notes/core-14.md"]
+slow_evidence = ["tests/test_core_fourteen.py::test_r332_all_sectors_match_r319_state_by_state"]
+
+[[result]]
+id = "R333"
+title = "6A x Z6-II at the Gepner point: no non-abelian or global anomaly; one anomalous U(1) with exact universal Green-Schwarz P = (1/4) L Q (Tr Q_A = |t_A|^2 = 5760); no sector cancels alone"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 420
+depends_on = ["R332"]
+evidence = ["tests/test_core_fourteen.py::test_r333_anomalies_and_green_schwarz", "notes/core-14.md"]
+
+[[result]]
+id = "R334"
+title = "6A x Z6-II at the Gepner point: zero net su(4) families (non-abelian spectrum vector-like); restricted to U(1)^6 = B1 the chiral index vanishes in every sector and t_A has no B1 charge: recombination along the g0-charged torus moduli"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 421
+depends_on = ["R317", "R332", "R333"]
+assumptions = ["Higgsing and pairing along the deformation is a physical argument (not followed state by state)"]
+evidence = ["tests/test_core_fourteen.py::test_r334_families", "tests/test_core_fourteen.py::test_r334_restriction_to_the_common_group_is_vector_like", "notes/core-14.md"]
+
+[[result]]
 id = "R335"
 title = "6A x Z6-II is not the 6D 6A model on T^2/Z_k: in Z6-II only g^2 (order 3) and g^3 (order 2) fix a plane; their left shapes are 1^6 3^6 and 1^8 2^8 and their invariant lattices ((10,2), det 729; (14,2), det 64) split U + U, so the 6D parents of R317 are a Z3 and a Z2 K3 model"
 owner = "opus-5.5-high"
@@ -3622,3 +3660,1264 @@ claim_issue = 415
 depends_on = ["R317", "R319", "R343", "R345", "R346", "R347"]
 assumptions = ["chirality at the enhanced points open (twisted weights)", "4D gauge anomaly cancellation (literature: Weinberg QFT II, sec. 22.4)"]
 evidence = ["notes/core-16.md"]
+
+[[result]]
+id = "R350"
+title = "At the three SU(3)^3 copy-1 shifts the plane-3 colour and weak threshold integrands are equal at all mass levels whenever the trinification Z3 of copy 1 (glue phase +-1/3 on the point-independent Z3 glue -omega_1, -omega_1, +omega_1 of Gamma^(g^2)) is compensated by isometries of copies 2, 3; true at all 300 three-family split pairs of R326, false at 36 of the 362 y0 = 0 points per shift (none three-family); criterion = direct lattice search at 12/12 pairs"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 442
+depends_on = ["R325", "R326", "R328", "R255", "R295"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "DKL structure of the N = 2 sectors (right side a constant times the plane theta), as R255", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line16.py::test_phase_tables_and_links", "tests/test_astra_line16.py::test_glue_structure", "tests/test_astra_line16.py::test_three_family_hits_are_universal", "tests/test_astra_line16.py::test_symmetry_found_and_failure_is_real", "tests/test_astra_line16.py::test_validation_data", "notes/astra-line16.md"]
+
+[[result]]
+id = "R351"
+title = "First non-universal plane-3 points: where the R350 criterion fails the colour and weak plane-3 series and b' differ (weak 6, colours 33, 33 at 000100; 0000/030000/000000, 12 families); of the 42 copy-1 (SU(3), SU(2)) pairs of the 139 Kac points 18 share a <g^2> factor, 12 lie in two SU(3) of an SU(3)^3 (point dependent), 12 have colour in an SU(5) and the SU(2) apart (no symmetry; its 432 three-family pairs have plane-3 b' (weak, colour) = (18, 9))"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 443
+depends_on = ["R350"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "DKL structure of the N = 2 sectors (right side a constant times the plane theta), as R255", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line16.py::test_symmetry_found_and_failure_is_real", "tests/test_astra_line16.py::test_class_table", "tests/test_astra_line16.py::test_mirror_class_wrong_sign", "notes/astra-line16.md"]
+
+[[result]]
+id = "R352"
+title = "Rigid plane-2 threshold (strings4d.plane_threshold, DKL integral on Gamma^(g^3), Kaplunovsky convention): at the line-15 k_Y = 5/3 candidate Delta_3 - Delta_2 = (b'_3 - b'_2) x 2.0670 = the geometric torus at T = U = e^(2 pi i/3), Y and colour identical; no moduli and X >= 2.067 anyway, so no T/U value flips the R331 sign"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 444
+depends_on = ["R331", "R327", "R233", "R255"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "DKL structure of the N = 2 sectors (right side a constant times the plane theta), as R255", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line16.py::test_candidate_rigid_thresholds", "tests/test_astra_line16.py::test_candidate_plane2_code", "notes/astra-line16.md"]
+
+[[result]]
+id = "R353"
+title = "The k_Y = 5/3 line-15 candidate with both rigid plane constants: x = -0.06, y = -1.32 (needed +3.24, +1.73); two-loop MSSM running (M_SUSY = 1 TeV) gives sin^2 theta_W = 0.217, alpha_s(M_Z) = 0.37"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 445
+depends_on = ["R352", "R201"]
+assumptions = ["massive N = 1 sector constants not included", "MSSM content only, M_SUSY = 1 TeV, M_string = g 5.27e17 GeV", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line16.py::test_candidate_rigid_thresholds", "notes/astra-line16.md"]
+
+[[result]]
+id = "R354"
+title = "Bounded random scan of the SU(3)^3 points with s0 != 0 where the R350 criterion fails: three-family pairs with unprotected plane 3 exist; plane-3 b'_3 - b'_2 in {-6, -1, +1, +6}, plane-2 in {-32, -8, 0}"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 446
+depends_on = ["R350", "R326"]
+assumptions = ["bounded random sample (seed 20261216), not exhaustive", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line16.py::test_nonuniversal_sample", "notes/astra-line16.md"]
+
+[[result]]
+id = "R355"
+title = "Correction of R256: the plane-3 constant of P2 in the DKL regularisation is Delta = -7.35 (truncation 3; -7.31 at 4), -0.585 in alpha^-1; r235_constant omitted the conjugate g^4 sectors (integrand -> b'/2); differences and conclusions unchanged"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 447
+depends_on = ["R255"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "DKL structure of the N = 2 sectors (right side a constant times the plane theta), as R255", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line16.py::test_r256_factor_two", "tests/test_r235_constant.py::test_plane3_threshold_is_universal", "notes/astra-line16.md"]
+
+[[result]]
+id = "R356"
+title = "First three-family pair with y = (Delta_3 - Delta_2)/4 pi > 0: 300100; 4100/101003/010003, pairs (5,3), (4,3): plane-2 colour and weak integrands equal (b' 16/3), plane 3 unprotected with b'_3 - b'_2 = +6, rigid y = +1.21; its only hypercharge has k_Y = 17/3 (needs x = 18.97, y = 2.12; rigid x = 0.75): one-loop sin^2 = 0.11, alpha_s non-perturbative"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 449
+depends_on = ["R354", "R352", "R327"]
+assumptions = ["DKL structure of the N = 2 sectors, truncation p_L^2/2, |p_R|^2/2 <= 2", "massive N = 1 sector constants not included", "hypercharge search with at most one other factor broken, 20000-node limit", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line16.py::test_positive_y_pair", "tests/test_astra_line16.py::test_nonuniversal_sample", "notes/astra-line16.md"]
+
+[[result]]
+id = "R360"
+title = "19 right twists with angles in {0,1/6,1/3,1/2} (up to order and sign): N = 2 for 3, N = 1 for 3 (Z3, Z6-I, Z6-II), N = 0 for 13; the spinor order doubles (g^Nb = (-1)^F) exactly when an odd number of planes has angle 1/6 or 1/2 (10 twists); N = 0 with M = Nb: (1/3,0,0), (1/2,1/6,0), (1/2,1/2,1/3)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 423
+depends_on = []
+assumptions = ["N counted in the untwisted sector (core_ten.supercharges); twisted-sector gravitini for M = 2Nb not computed"]
+evidence = ["tests/test_nosusy_angles.py::test_r360_twist_table", "notes/nosusy-angles.md"]
+
+[[result]]
+id = "R361"
+title = "Without spacetime SUSY, 6A passes vacuum level matching (all sectors of the group, order T = lcm(6, M)) with all 19 twists; in D = 4 the level-matching left shapes depend only on T: the 23 of R251 for T = 6, 51 (a superset) for T = 12"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 424
+depends_on = ["R251", "R360"]
+assumptions = ["vacuum level matching as in core_nine.census, extended to T sectors"]
+evidence = ["tests/test_nosusy_angles.py::test_r361_vacuum_level_matching_sees_only_the_group_order", "notes/nosusy-angles.md"]
+
+[[result]]
+id = "R362"
+title = "For 6A the (-1)-eigenlattice of g^3 has signature (8, 2r), r = planes with angle 1/6 or 1/2; r odd (exactly M = 2Nb) forces delta = 1 (Nikulin), so lambda.g^3 lambda is odd and the lattice lift doubles: g^6 = (-1)^F x lattice sign (SO(16)xSO(16) type); these 10 twists are outside core_nine's checks and open"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 425
+depends_on = ["R360"]
+assumptions = ["Nikulin: even 2-elementary lattice with delta = 0 has signature = 0 mod 4 (literature, not re-read)"]
+evidence = ["tests/test_nosusy_angles.py::test_r362_lift_order_doubles_with_the_spinor_order", "notes/nosusy-angles.md"]
+slow_evidence = ["tests/test_nosusy_angles.py::test_r362_doubled_lift_in_a_library_lattice"]
+
+[[result]]
+id = "R363"
+title = "Explicit rootless 6A lattices pass all lattice checks for the 9 twists of group order 6: all in D = 3 and 4, the one/two-plane ones in D = 5 and 6; N = 0 models in D = 4: (1/3,0,0), (1/2,1/6,0), (1/2,1/2,1/3); D = 8 excluded by packing for (1/3,0,0), D = 7 open"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 426
+depends_on = ["R302", "R360", "R361"]
+assumptions = ["core_nine library search (rootless rigid blocks); consistency = core_nine.model_checks with vacuum level matching over the whole group"]
+evidence = ["tests/test_nosusy_angles.py::test_r363_explicit_n0_lattices", "notes/nosusy-angles.md"]
+
+[[result]]
+id = "R364"
+title = "Strict localisation L without the SUSY condition holds for 6 oriented spectra in D = 4 and (1/6,1/3) in D = 6; with the same order on bosons and spinors (M = Nb) exactly (1/6,1/6,1/3), (1/6,1/3,1/2), (1/6,1/3,5/6) remain, all N = 1: L + same order gives N = 1 and D = 4; T still gives only Z6-II"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 427
+depends_on = ["R304", "R305", "R360"]
+assumptions = ["L is frame-dependent (R315)", "M = Nb is natural but not a consistency condition if M = 12 models exist (R362)"]
+evidence = ["tests/test_nosusy_angles.py::test_r364_l_without_susy", "notes/nosusy-angles.md"]
+
+[[result]]
+id = "R365"
+title = "Spin lifts of the right twist: for Z6-II every lift of g (also g (-1)^F) keeps a 4D supercharge (the -1/2 plane absorbs (-1)^F), so no cyclic orbifold breaks SUSY in 6A x Z6-II; for Z6-I and the T4 twist g (-1)^F keeps none"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 437
+depends_on = ["R302", "R340", "R341"]
+assumptions = ["core_twelve GSO convention (R spinors with an odd number of minus signs)", "untwisted supercharges only; twisted gravitini treated in R368/R369"]
+evidence = ["tests/test_nosusy_tachyon.py::test_r365_spin_lifts", "notes/nosusy-tachyon.md"]
+
+[[result]]
+id = "R366"
+title = "6A x Z6-I orbifolded by g (-1)^F (order 6) is consistent and N = 0 with one complex tachyon in theta (level -1/6); every order-6 shift in B1 is trivial (in B1*) or breaks level matching, so every order-6 cyclic N = 0 version is tachyonic; massless n_B - n_F = 0"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 438
+depends_on = ["R317", "R341", "R365"]
+assumptions = ["Vafa / Narain-Sarmadi-Vafa level matching (literature)", "theta-sector momenta B1* + delta"]
+evidence = ["tests/test_nosusy_tachyon.py::test_r366_right_levels", "tests/test_nosusy_tachyon.py::test_r366_z6i_order6_tachyon_and_shift_obstruction", "notes/nosusy-tachyon.md"]
+slow_evidence = ["tests/test_nosusy_tachyon.py::test_r368_massless_supertrace_slow"]
+
+[[result]]
+id = "R367"
+title = "The N = 0 lattice 6A x (1/2, 1/2, 1/3) in D = 4 (sibling line, flags R398) has a theta^2 / theta^4 tachyon (level -1/3, p = 0) that survives the projection ((9 - 3)/6 = 1) everywhere in moduli space; order-12 shifts remove the theta^2 candidate but always leave an unprojected one in theta^4 (open)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 439
+depends_on = ["R317", "R365"]
+assumptions = ["NSV degeneracy D_2 = 3", "Z(2, 0) = Z(2, 2) = Z(2, 4) on level-matched states", "order-12 projection in theta^4 not computed"]
+evidence = ["tests/test_nosusy_tachyon.py::test_r367_half_half_third_theta2_tachyon", "notes/nosusy-tachyon.md"]
+
+[[result]]
+id = "R368"
+title = "A tachyon-free N = 0 version of 6A x Z6-I in D = 4: the cyclic orbifold by g (-1)^F e(p.delta) of order 12 (delta in B1/12, delta^2 = 1/12 + 1/12 mod 1/6, 6 delta not in B1) is level-matched, consistent in the theta sectors, tachyon-free in every sector at every point of moduli space, without gravitino, rootless (B1 + 6 delta has no norm <= 2), with massless n_B - n_F = +48"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 440
+depends_on = ["R317", "R341", "R365", "R366"]
+assumptions = ["Vafa level matching of the generator suffices for cyclic asymmetric orbifolds (literature)", "Str Z(k, l) = 0 for pairs with a common supercharge; theta^3/theta^6/Z(0, 3) insertions computed by hand in code", "one-loop cosmological constant not computed (sign from boson excess is an idea to check)"]
+evidence = ["tests/test_nosusy_tachyon.py::test_r368_z12_theta_sectors_tachyon_free", "tests/test_nosusy_tachyon.py::test_r368_untwisted_insertion_crosscheck", "notes/nosusy-tachyon.md"]
+slow_evidence = ["tests/test_nosusy_tachyon.py::test_r368_massless_supertrace_slow"]
+
+[[result]]
+id = "R369"
+title = "6A x Z6-II needs Z6 x Z2 with h = (-1)^F e(p.delta): delta = 0 restores SUSY (twisted gravitino); of the 63 classes 2 delta in B1, 48 break level matching, 6 have tachyon candidates and 9 (delta^2 = 4) have none in any sector at a generic point (unprojected, purely left momenta)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 441
+depends_on = ["R302", "R317", "R365"]
+assumptions = ["generic point: purely left momenta P_k* + delta only", "projection with discrete torsion, p_R != 0 states and n_B - n_F open"]
+evidence = ["tests/test_nosusy_tachyon.py::test_r369_z6ii_times_z2", "notes/nosusy-tachyon.md"]
+
+[[result]]
+id = "R370"
+title = "Without superpartners (SM below M_S, MSSM above, heterotic matching at M_string = g 5.27e17 GeV, Delta_Y = 0) the needed thresholds keep their sign: for k_Y = 5/3, y = (Delta_3 - Delta_2)/4pi drops from 1.73 to 0.69 (one loop; 2.31 to 1.46 two loops) but x = (Delta_2 - Delta_Y)/4pi grows from 3.24 to 11.88 as M_S goes from 1 TeV to M_string; y > 0 for every M_S; pure SM gives sin^2 = 0.174, alpha_s = 2.27 without thresholds"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 430
+depends_on = ["R248", "R283"]
+assumptions = ["owner direction 2026-12-16: spacetime SUSY not assumed, worldsheet SUSY kept", "all superpartners at one scale M_S; step thresholds; DR-bar/MS-bar at M_S", "Kaplunovsky relation also when M_S ~ M_string (a factor 2 moves y by 0.4)", "two loops: Machacek-Vaughn / Martin-Vaughn, top Yukawa at one loop"]
+evidence = ["tests/test_nosusy_unif.py::test_reproduces_r248_and_r283", "tests/test_nosusy_unif.py::test_dropping_susy_shrinks_y_but_grows_x", "tests/test_nosusy_unif.py::test_pure_sm_prediction_k53", "notes/nosusy-unif.md"]
+
+[[result]]
+id = "R371"
+title = "Pure-SM running makes alpha_Y / k_Y meet alpha_2 at the Kaplunovsky string scale for k_Y = 1.2555 (one loop) / 1.2554 (two loops), near 5/4; then alpha_s(M_Z) = 0.127 / 0.142; alpha_2 = alpha_3 at 1.0e17 / 3.0e16 GeV with k_Y = 1.29 / 1.34 there; every model of the construction has k_Y >= 5/3 (R242, R330)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 431
+depends_on = ["R370", "R242", "R330"]
+assumptions = ["same running assumptions as R370", "k_Y ~ 1.26 is an open question for another construction"]
+evidence = ["tests/test_nosusy_unif.py::test_ky_star", "tests/test_nosusy_unif.py::test_sm_crossing_below_string_scale", "notes/nosusy-unif.md"]
+
+[[result]]
+id = "R372"
+title = "No model of astra's line (P2, the new k_Y = 5/3 of R327, R327's 19/9 and 8/3, the 58 rows of R248) has its needed (x, y) in the threshold cone X_2, X_3 >= 0 for any M_S between 1 TeV and M_string; the k_Y = 5/3 candidate needs (X_2, X_3) = (-2.71, -7.70) at 1 TeV and (-1.08, -19.50) for pure SM running: the R331 sign obstruction is unchanged and larger"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 432
+depends_on = ["R370", "R248", "R327", "R331", "R294"]
+assumptions = ["reference form Delta_a = b'^(2)_a X_2 + b'^(3)_a X_3 of R233/R248; true rigid-lattice constants uncomputed", "exotics of these models at M_string (no light spectrum computed)", "one loop for the 58 rows; two loops checked for the four named models"]
+evidence = ["tests/test_nosusy_unif.py::test_no_model_enters_the_threshold_cone", "tests/test_nosusy_unif.py::test_candidate_needs_negative_thresholds_growing", "notes/nosusy-unif.md"]
+
+[[result]]
+id = "R373"
+title = "Where DKL stops applying (SUSY broken at M_S ~ M_string) the sign-fixing parts survive: same-simple-factor zeros hold for any spectrum; R294's per-coset plane-3 identity survives right-moving SUSY breaking that does not mix cosets (idea to check); the new k_Y = 5/3 candidate's plane-2 colour-weak split is pure vector, -2(6 - 2) = -8 with cancelling hypers, so the non-SUSY gauge weight -11/3 C keeps the wrong sign"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 433
+depends_on = ["R372", "R325", "R294", "R233"]
+assumptions = ["M_S << M_string: massive string states nearly supersymmetric, DKL unchanged (physical argument)", "no T moduli (R233): thresholds are constants in both regimes", "context reference quoted from memory: Angelantonj-Florakis-Tsulaia arXiv:1407.8023"]
+evidence = ["tests/test_nosusy_unif.py::test_candidate_plane2_split_is_pure_vector", "notes/nosusy-unif.md"]
+
+[[result]]
+id = "R374"
+title = "P2 with the 125 exotics of the R226 vacuum (fermions only below M_S) is worse without SUSY: no perturbative running for M_S <= 1e6 GeV, otherwise the needed y is 4.5 to 12 (pure SM: (x, y) = (11.7, 4.5)), and no plane of P2 moves y"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 434
+depends_on = ["R226", "R370", "R294"]
+assumptions = ["tropical masses, FI-fixed vevs, string normalisation (R226); the vacuum was built with SUSY flatness, so at M_S ~ M_string the masses are an estimate", "exotics at one loop only"]
+evidence = ["tests/test_nosusy_unif.py::test_p2_real_exotics_make_it_worse", "notes/nosusy-unif.md"]
+
+[[result]]
+id = "R375"
+title = "6A x Z6-I at its D4 points A and B in lattice + shift form: sigma is conjugate (inner, in the centralizer of B1) to Phi-hat e(b.p) with Phi an integral order-6 isometry of Gamma whose fixed lattice I_1 (rank 8 / 12, det 1296 / 2304) spans the Cartan of g0, b of order 6; diagram and centre ambiguities fixed by the frame-independent trace Z(0,1) up to q^3 (4 equivalent candidates left); checks: theta-sector direct count = Z(1,0) by modular word, T-relations, twisted spectrum projected on U(1)^6 = old frame (274 fermions)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 458
+depends_on = ["R345", "R347"]
+assumptions = ["the Cartan H' and the root matching are numerical on an exact algebra (tolerance 1e-6); Phi and the shift phases are checked exact", "the remaining 4 frame candidates are related by diagram automorphisms (all give the same numbers)"]
+evidence = ["tests/test_core_seventeen.py::test_r375_r376_point_a", "tests/test_core_seventeen.py::test_r375_r377_point_b_is_chiral", "notes/core-17.md"]
+slow_evidence = ["tests/test_core_seventeen.py::test_r375_r377_point_b_is_chiral"]
+
+[[result]]
+id = "R376"
+title = "6A x Z6-I at point A (g0 = sp(6)^2 + u(1)^2): 76 + 32 + 122 + 120 = 350 chirals; not self-conjugate only through one central anomalous U(1) (Tr Q_A = 64, Tr Q_A^3 = 32, h_A^2 = 2); every cubic, mixed and gravitational anomaly factorizes in Green-Schwarz form with kappa = 1/4 (the universal value); vector-like once the anomalous U(1) is removed"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 459
+depends_on = ["R375"]
+assumptions = ["kappa = 1/4 as the universal GS value uses k_A = 2 h_A^2 (literature relation, normalization ours)"]
+evidence = ["tests/test_core_seventeen.py::test_r375_r376_point_a", "notes/core-17.md"]
+
+[[result]]
+id = "R377"
+title = "6A x Z6-I at point B (g0 = sp(4) + su(4) + sp(6) + su(2) + u(1)^3) is chiral: 100 + 32 + 122 + 120 = 374 chirals, not self-conjugate under g0, under g0 without the anomalous U(1), nor under the semisimple part; net content 2 x [(1,10bar,1,1) + (4,4,1,1) + (1,4,1,2) + 2 (1,4,1,1)], su(4) cubic anomaly 0; anomalous central U(1) (Tr Q_A = 544, Tr Q_A^3 = 18496, h_A^2 = 136) with Green-Schwarz kappa = 1/4; charge conjugation is inner on su(4) and (+1,-1,+1) on the centre, so it does not force vector-likeness"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 457
+depends_on = ["R375"]
+assumptions = ["chirality at the enhanced point before the FI-induced D-flat Higgsing (open)", "the 4 frame candidates give the same numbers"]
+evidence = ["tests/test_core_seventeen.py::test_r375_r377_point_b_is_chiral", "tests/test_core_seventeen.py::test_r377_charge_conjugation_does_not_force_vector_like", "notes/core-17.md"]
+slow_evidence = ["tests/test_core_seventeen.py::test_r375_r377_point_b_is_chiral", "tests/test_core_seventeen.py::test_r377_charge_conjugation_does_not_force_vector_like"]
+
+[[result]]
+id = "R378"
+title = "Census of the D4 points of 6A x Z6-I: the 5616 g-stable D4(-1) planes of majorant <= 16 give only two root systems of Gamma_L, A4^3 E6 (point A, 3888 planes) and A1^3 E6 A11 (point B, 1728 planes)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 461
+depends_on = ["R347"]
+assumptions = ["invariant: the root system of Gamma_L; g0 and spectrum computed for one representative per class", "planes of majorant > 16 not examined"]
+evidence = ["tests/test_core_seventeen.py::test_r378_d4_census_two_classes", "notes/core-17.md"]
+slow_evidence = ["tests/test_core_seventeen.py::test_r378_d4_census_two_classes"]
+
+[[result]]
+id = "R379"
+title = "The three SU(3)_2 triplets of theta^2 in generic 6A x Z6-I come with three identical antitriplets (all U(1)^4-neutral; N0 = 6 = D_2 x 2, 3 survive per colour weight): three vector-like copies of 3 + 3bar, not three chiral families"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 460
+depends_on = ["R346"]
+assumptions = []
+evidence = ["tests/test_core_seventeen.py::test_r379_generic_three_triplets_are_vector_like_copies", "notes/core-17.md"]
+slow_evidence = ["tests/test_core_seventeen.py::test_r379_generic_three_triplets_are_vector_like_copies"]
+
+[[result]]
+id = "R385"
+title = "1^7 2^-5 3^-5 6^7 in the original frame (core_twelve traces with the balanced left oscillators 1/2, 1/3^2, 1/6^7): theta 78, theta^2 39, theta^3 42, theta^4 42, theta^5 0 left-handed fermions, identical state by state (B1 charge, r) to the Kac-frame spectrum of R399; untwisted E1, E2 not self-conjugate and E3 self-conjugate without chi; the chiral su(3)_B is orthogonal to B1 and not confirmed"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 451
+depends_on = ["R317", "R319", "R399"]
+assumptions = ["core_twelve trace method (orientation-corrected right characteristics)", "B1-resolved comparison is blind to order-3 changes of chi (R386)"]
+evidence = ["tests/test_core_eighteen.py::test_r385_balanced_left_oscillators", "tests/test_core_eighteen.py::test_r385_original_frame_counts", "tests/test_core_eighteen.py::test_r385_cross_check_state_by_state", "notes/core-18.md"]
+slow_evidence = ["tests/test_core_eighteen.py::test_r385_cross_check_state_by_state"]
+
+[[result]]
+id = "R386"
+title = "The Z/3 shift ambiguity of R399, reduced by the affine Weyl group of the 168 roots of I1 orthogonal to B1, is a shift of s along B1 (one class of Kac labels on D4 + E6 + E6); no computed observable separates the 12 candidates; the twining identities (m = 1, 2, to q^2) and the B1-resolved theta spectrum do not detect an order-3 change of chi even in 6A, so they are necessary checks, not determinations (correction to the wording of R331)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 452
+depends_on = ["R331", "R385", "R399"]
+assumptions = ["Weyl reflections in roots of I1 orthogonal to B1 lift to inner symmetries (up to an order-2 sign character)", "ambiguity localized, not resolved"]
+evidence = ["tests/test_core_eighteen.py::test_r386_twining_and_alcove", "notes/core-18.md"]
+slow_evidence = ["tests/test_core_eighteen.py::test_r386_twining_and_alcove"]
+
+[[result]]
+id = "R387"
+title = "One-loop Fayet-Iliopoulos term: Tr Q_A = |t_A| = sqrt(5760) (6A x Z6-II) and sqrt(1440) (1^7 2^-5 3^-5 6^7) for the unit-normalised anomalous charge; sqrt(xi)/M_P = 0.141 and 0.100 at g^2 = 1/2; in both models cancelling xi needs vevs of non-abelian charged fields"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 453
+depends_on = ["R333", "R399"]
+assumptions = ["xi = g^2 Tr Q_A M_P^2 / (192 pi^2) (literature: Dine-Seiberg-Witten 1987, Atick-Dixon-Sen 1987)", "sqrt(2) level-normalisation ambiguity"]
+evidence = ["tests/test_core_eighteen.py::test_r387_fayet_iliopoulos_6a", "tests/test_core_eighteen.py::test_r387_r389_balanced_vacuum_keeps_the_chiral_su3", "notes/core-18.md"]
+slow_evidence = ["tests/test_core_eighteen.py::test_r387_r389_balanced_vacuum_keeps_the_chiral_su3"]
+
+[[result]]
+id = "R388"
+title = "6A x Z6-II: four B1-neutral vevs cancel the FI term exactly (D-flat on the whole Cartan of g0, no off-diagonal D-term) and are F-flat by absence to all orders under gauge, Z6-twist and cubic H-momentum rules; unbroken su(2) + su(4)^2 + sp(4) + sp(6) + u(1)^2 (dim 66) containing B1: the vacuum is not forced to the generic point"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 454
+depends_on = ["R332", "R333", "R387"]
+assumptions = ["selection rules necessary, not complete (missing rules only remove terms)", "single-weight vevs", "Kac-frame weights of R332"]
+evidence = ["tests/test_core_eighteen.py::test_r388_6a_vacuum_keeps_b1_and_most_of_g0", "notes/core-18.md"]
+
+[[result]]
+id = "R389"
+title = "1^7 2^-5 3^-5 6^7: two su(3)_B-singlet vevs (untwisted E3 and theta^3) cancel the FI term exactly and are F-flat by absence to all orders; unbroken su(2)^6 + su(3)_A + su(3)_B + u(1)^6 (dim 40); su(3)_B keeps 7 net 3bar + 1 net 6 and the remaining u(1)^6 is anomaly-free: non-abelian chirality survives in a consistent supersymmetric vacuum"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 455
+depends_on = ["R385", "R386", "R387", "R399"]
+assumptions = ["stored chi (12 candidates give identical spectra, R386)", "selection rules necessary, not complete", "index invariance under su(3)_B-preserving vevs (physical argument)", "7 3bar + 1 6 not confirmed outside the Kac frame"]
+evidence = ["tests/test_core_eighteen.py::test_r387_r389_balanced_vacuum_keeps_the_chiral_su3", "notes/core-18.md"]
+slow_evidence = ["tests/test_core_eighteen.py::test_r387_r389_balanced_vacuum_keeps_the_chiral_su3"]
+
+[[result]]
+id = "R398"
+title = "Verdict: without spacetime SUSY consistency does not fix D = 4 for 6A (checked models in D = 3-6, as with SUSY); D = 4 comes from rotating all three planes, from L + same order (which returns N = 1), or from T; vacuum-matched tachyon flags in the three N = 0 order-6 models"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 428
+depends_on = ["R360", "R361", "R362", "R363", "R364"]
+assumptions = ["tachyon flags are not a tachyon computation", "M = 12 models open"]
+evidence = ["tests/test_nosusy_angles.py::test_r365_tachyon_flags", "notes/nosusy-angles.md"]
+
+[[result]]
+id = "R399"
+title = "1^7 2^-5 3^-5 6^7 at its Gepner point: su(2)^7 + su(3)^2 + u(1)^7, 44 vectors and 326 chirals; one su(3) is chiral (7 net 3bar + 1 net 6); one anomalous U(1) with P = (1/4) L Q; vector-like on B1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 422
+depends_on = ["R312", "R330", "R331", "R333"]
+assumptions = ["chi fixed by roots up to one Z/3 direction; all 12 candidates give identical results", "internal consistency checks only (core_twelve hard-codes the 6A oscillators)"]
+evidence = ["tests/test_core_fourteen.py::test_r335_balanced_shape", "notes/core-14.md"]
+slow_evidence = ["tests/test_core_fourteen.py::test_r335_balanced_shape"]
+
+[[result]]
+id = "R400"
+title = "Complete staged scan of the 17550 unprotected SU(3)^3 points (s0 != 0, R354): plane-2 b' per class (s1, a mod 2) (3375 classes), net counts at the 2916 points open to y > 0, plane-3 b' per class (1296); 1728 three-family pairs with unprotected plane 3, plane-3 b'_3 - b'_2 in {+6, +1, -1, -6}; fast per-plane b' identical to plane_betas"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 484
+depends_on = ["R354", "R350"]
+assumptions = ["plane-2 (plane-3) sectors only see 3V (2V): class tables by shift coordinates mod 2 (mod 3)", "points with plane-2 b_3 - b_2 <= -8 excluded by a heuristic cut (plane-3 Delta_3 - Delta_2 > 16.54 would be needed; max seen 15.18), not certified (dot, #483)", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line17.py::test_fast_plane_betas", "tests/test_astra_line17.py::test_scan_counts", "notes/astra-line17.md"]
+
+[[result]]
+id = "R401"
+title = "Plane-2 rule (exhaustive, 3375 classes, three SU(3)^3 shifts identical): plane-2 b'_3 - b'_2 of every unprotected copy-1 pair depends only on the copy-0 parity and the <g^3> types (A = SU(6)xSU(2), D = SO(10)xU(1), E = E6) of copies 2, 3: even AD -8, even AE -24, odd AA -16, odd DE -32, odd DD 0, odd EE 0; never positive"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 485
+depends_on = ["R400"]
+assumptions = ["only primes 2 and 3"]
+evidence = ["tests/test_astra_line17.py::test_plane2_rule", "notes/astra-line17.md"]
+
+[[result]]
+id = "R402"
+title = "Top-down gauge running for any k_Y and any SUSY scale (strings4d.ky_running): MSSM above M_S, SM below, pure SM for M_S >= M_string, one and two loops; reproduces R353 and ky_prediction at k_Y = 5/3 and R371 (pure SM, k_Y = 1.2555: sin^2 = 0.2312)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 486
+depends_on = ["R201", "R370", "R371"]
+assumptions = ["two-loop gauge + one-loop top Yukawa as gauge_running", "M_string = g 5.27e17 GeV"]
+evidence = ["tests/test_astra_line17.py::test_running_generalises_r201", "notes/astra-line17.md"]
+
+[[result]]
+id = "R403"
+title = "Why plane 2 equalises colour and weak at the R356 pair: no lattice isometry exists (exhaustive over W(E6)x{+-1} per copy); plane 2 has the KKPR universal form Delta_a = 2.067 b'_a + U(point) (5 points), so equal b' means equal integrands; b' balance: untwisted (20,2) of E6 -> SU(6)xSU(2) give (colour, weak) = (0, 16/3) everywhere, twisted states give (16/3, 0) at odd copy 0 with DD (and (16, 32/3) with EE)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 487
+depends_on = ["R401", "R352", "R356"]
+assumptions = ["DKL structure of the N = 2 sectors", "why the balance closes exactly for DD/EE (6D Green-Schwarz factorisation) is an idea to check", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line17.py::test_plane2_split_at_r356", "tests/test_astra_line17.py::test_plane2_rule", "notes/astra-line17.md"]
+
+[[result]]
+id = "R404"
+title = "The rigid y of the unprotected three-family pairs depends only on b': with plane-2 b'_3 - b'_2 = 0, plane-3 (weak, colour) constants are (2.54348, 17.72156) for b'_3 - b'_2 = +6 (y = +1.2078) and (12.61727, 17.44098) for +1 (y = +0.3839) in every computed class (96 classes, all three shifts); y > 0 at the majority of the 1728 pairs"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 488
+depends_on = ["R400", "R401", "R403", "R356"]
+assumptions = ["DKL structure, truncation p_L^2/2, |p_R|^2/2 <= 2, Kaplunovsky convention", "uncomputed classes assigned by their b' (all computed classes agree to 1e-5)", "massive N = 1 sector constants not included", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line17.py::test_positive_y_and_hypercharges", "notes/astra-line17.md"]
+
+[[result]]
+id = "R405"
+title = "Hypercharges of the y > 0 three-family pairs (seeded random sample): only k_Y in {19/6, 11/3, 17/3}; the copy split is always (0, 1/3, a, b) with 8/3 in the copy whose SU(5) is broken, so k_Y >= 3; k_min (R330) = k_Y; no k_Y = 5/3 and none near 1.26; best (19/6): rigid x = 0.76, y = 0.38 against needed 13.9/1.93 (MSSM 1L) or 29.1/0.89 (SM 1L); alpha_s non-perturbative in MSSM and SM-only running"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "refuted"
+reason = "the k_Y >= 3 floor was an artifact of the 5000-node limit: the exact search of R470 finds k_Y = 7/3 at a y > 0 pair where R405 hit the limit (R471); the sampled k_Y values themselves stand"
+date = "2026-12-16"
+claim_issue = 489
+depends_on = ["R404", "R402", "R327", "R330"]
+assumptions = ["bounded random sample of the y > 0 pairs, not exhaustive", "hypercharge search with at most one other factor broken, 5000-node limit", "massive N = 1 sector constants not included", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line17.py::test_positive_y_and_hypercharges", "tests/test_astra_line17.py::test_copy_split_floor", "notes/astra-line17.md"]
+
+[[result]]
+id = "R410"
+title = "1^7 2^-5 3^-5 6^7: the untwisted su(3)_B content computed without the shift chi (original frame) is E1 = 3 + 2 6bar, E2 = 6 + 2 3bar, E3 = 8 (+ singlets), as in the Kac frame; its cubic anomaly -8 forces the twisted sectors to be chiral under su(3)_B (+8; Kac: +6, 0, +2)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 467
+depends_on = ["R385", "R399"]
+assumptions = ["floating point on an exact algebra (tolerance 1e-6)", "anomaly freedom of the full spectrum", "triplet/sextet split of the twisted sectors not checked without chi"]
+evidence = ["tests/test_core_nineteen.py::test_r410_untwisted_su3b_and_twisted_anomaly", "tests/test_core_nineteen.py::test_r410_original_frame_chi_free", "notes/core-19.md"]
+slow_evidence = ["tests/test_core_nineteen.py::test_r410_original_frame_chi_free"]
+
+[[result]]
+id = "R411"
+title = "1^7 2^-5 3^-5 6^7: the 12 shift candidates give isometric massless spectra (integral isometry of the g0 Cartan fixing t_A and B1, checked on every state); full-Narain twining identities m = 1, 2, 3 do not separate them"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 468
+depends_on = ["R386", "R399"]
+assumptions = ["massless spectrum only; full CFT equivalence not shown"]
+evidence = ["tests/test_core_nineteen.py::test_r411_candidates_give_isometric_spectra", "tests/test_core_nineteen.py::test_r411_full_lattice_twining_blind", "notes/core-19.md"]
+slow_evidence = ["tests/test_core_nineteen.py::test_r411_candidates_give_isometric_spectra", "tests/test_core_nineteen.py::test_r411_full_lattice_twining_blind"]
+
+[[result]]
+id = "R412"
+title = "R389 vacuum of 1^7 2^-5 3^-5 6^7: 128 fields, 4 eaten, only 13 cubic mass couplings pass the rules, 20 massive, 104 light fields (270 states); the light spectrum is anomaly-free under su(2)^6 + su(3)^2 + u(1)^6 and keeps the su(3)_B index 7 + 1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 469
+depends_on = ["R389", "R411"]
+assumptions = ["selection rules necessary, not complete: the light spectrum is a lower bound", "generic coefficients"]
+evidence = ["tests/test_core_nineteen.py::test_r412_light_spectrum_of_the_r389_vacuum", "notes/core-19.md"]
+
+[[result]]
+id = "R413"
+title = "R389 light spectrum vs the Standard Model: no field charged under both an su(3) and an su(2) (no quark doublets); every su(2) has doublets unpaired under u(1)^6; u(1)^6 directions give all su(3)_B triplets quark-singlet hypercharges (4 patterns, 2 free parameters)"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 469
+depends_on = ["R412"]
+assumptions = ["hypercharge not fixed by any string condition", "idea to check"]
+evidence = ["tests/test_core_nineteen.py::test_r413_hypercharge_like_directions", "notes/core-19.md"]
+
+[[result]]
+id = "R420"
+title = "6A x Z6-I at the D4 point B: the anomalous direction t_A is central with |t_A|^2 = 2176 (t_A = 4 h_A); Tr Q_A = |t_A| ~ 46.6 and sqrt(xi)/M_P ~ 0.111 at g^2 = 1/2; 102 of 273 weight states have Q_A < 0, 2 of the 4 full g0 singlets among them"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 463
+depends_on = ["R377", "R387"]
+assumptions = ["frame candidate (0, 1) of R377 (frozen spectrum, checked against core_seventeen)", "xi formula from the literature (Dine-Seiberg-Witten)"]
+evidence = ["tests/test_core_twenty.py::test_r420_fi_term_point_b", "tests/test_core_twenty.py::test_r420_frozen_data_matches_core_seventeen", "notes/core-20.md"]
+slow_evidence = ["tests/test_core_twenty.py::test_r420_frozen_data_matches_core_seventeen"]
+
+[[result]]
+id = "R421"
+title = "Point B: two g0-singlet vevs (theta^2, Q_A = -5/204; untwisted E3, Q_A = -1/34; w = 12, 24) cancel the FI term exactly and are F-flat by absence to all orders; unbroken sp(4) + su(4) + sp(6) + su(2) + u(1) (dim 50 of 52), the u(1) anomaly-free; the semisimple net chirality 2 x [10bar + (4,4) + (4,2) + 2 4] survives as an index"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 464
+depends_on = ["R420", "R377", "R388"]
+assumptions = ["selection rules (gauge, Z6 twist, cubic H-momentum) necessary, not complete", "index invariance under unbroken-group-preserving vevs (physical argument)", "single-weight vevs"]
+evidence = ["tests/test_core_twenty.py::test_r421_vacuum_two_singlets", "tests/test_core_twenty.py::test_r421_r423_other_frame", "notes/core-20.md"]
+slow_evidence = ["tests/test_core_twenty.py::test_r421_r423_other_frame"]
+
+[[result]]
+id = "R422"
+title = "Light spectrum at the R421 vacuum: of 61 g0 irreps only 8 get a mass (2 (6 of sp(6)), 4 su(2) doublets, 2 (5,2)); 53 irreps (334 states) stay massless with all allowed couplings to all orders, including vector-like 2 (4 + 4bar) + 3 [(4,2) + (4bar,2)] + [(4,4) + (4bar,4)]"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 465
+depends_on = ["R421"]
+assumptions = ["generic coefficients (random), not computed", "all fixed-point copies allowed to couple (upper bound on masses)", "selection rules necessary, not complete"]
+evidence = ["tests/test_core_twenty.py::test_r422_light_spectrum", "notes/core-20.md"]
+
+[[result]]
+id = "R423"
+title = "Pati-Salam test at point B: su(4)_2 x so(4)_1 (in sp(4) = so(5)) is a Pati-Salam algebra in the unbroken group; net 2 (4,2,1) + 2 (4,1,2) + 8 (4,1,1) + 2 (10bar,1,1): n_L = 2, n_R = -2, no SM-like family (the su(4) anomaly is cancelled by 10bar, not 4bar); same with su(2)_L the level-3 factor; su(2)_R in sp(6) gives n_R = 0"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 466
+depends_on = ["R421", "R377"]
+assumptions = ["Pati-Salam identified by the algebra only (levels 2, 1, 1 or 2, 3, 1 differ from the textbook level 1)"]
+evidence = ["tests/test_core_twenty.py::test_r423_pati_salam", "notes/core-20.md"]
+
+[[result]]
+id = "R430"
+title = "1^7 2^-5 3^-5 6^7, theta sector without chi: explicit Bakalov-Kac sigma-twisted module of the Narain lattice VOA (defect 6, 78 massless left states); the g0 zero modes close into g0; su(3)_B = 6 triplets + 60 singlets (no sextet), su(3)_A = 6 + 6bar + 42; profile equal to the Kac frame state by state"
+owner = "opus-5.5-high"
+claim_issue = 477
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R385", "R399", "R410"]
+assumptions = ["floating point on an exact algebra (Bakalov-Kac relations and zero-mode homomorphism checked to 1e-12)", "theta = sigma-twisted in the sense Y(sigma a, z) = Y(a, e^{2 pi i} z), the convention of r = q + V"]
+evidence = ["tests/test_core_twentyone.py::test_r430_bakalov_kac_relations_theta", "tests/test_core_twentyone.py::test_r430_theta_su3b_chi_free", "notes/core-21.md", "arXiv:math/0402315"]
+slow_evidence = ["tests/test_core_twentyone.py::test_r430_theta_su3b_chi_free"]
+
+[[result]]
+id = "R431"
+title = "1^7 2^-5 3^-5 6^7, theta^2 and theta^3 without chi (ground states, T of dimension 81 and 128, sigma action): theta^2 + theta^4 are su(3) singlets; theta^3 carries +-2 su(3)_B triplets and no sextet; no twisted sector has a sextet, so the vector-like alternative (1 triplet + 1 sextet) is refuted; with anomaly freedom the twisted total is 8 triplets and the index 7 3 + 1 6bar of R399 is confirmed chi-free"
+owner = "opus-5.5-high"
+claim_issue = 478
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R410", "R430"]
+assumptions = ["overall scalar of sigma on T_k not fixed: every sigma eigenclass reported (counts 39, 42 match R385)", "anomaly freedom used only to pick the theta^3 helicity class"]
+evidence = ["tests/test_core_twentyone.py::test_r431_bakalov_kac_relations_ground", "tests/test_core_twentyone.py::test_r431_ground_sectors_chi_free", "notes/core-21.md"]
+slow_evidence = ["tests/test_core_twentyone.py::test_r431_ground_sectors_chi_free"]
+
+[[result]]
+id = "R432"
+title = "1^7 2^-5 3^-5 6^7: the only fields charged under su(3)_B and su(2)_7 are one (3bar, 2) and one (6bar, 2), untwisted, with no conjugates (an index); a 4-vev vacuum is D-flat and F-flat to all orders under the R389 rules and keeps su(2)^5 + su(3)_A + su(3)_B + u(1)^5, so a chiral (3bar, 2) stays massless"
+owner = "opus-5.5-high"
+claim_issue = 479
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R389", "R399", "R431"]
+assumptions = ["selection rules necessary, not complete (more rules only remove F terms)", "masslessness of the (3bar, 2) by the index argument", "reading as a quark doublet is an idea to check (su(3)_B is chiral)"]
+evidence = ["tests/test_core_twentyone.py::test_r432_chiral_32_survives", "notes/core-21.md"]
+slow_evidence = ["tests/test_core_twentyone.py::test_r432_chiral_32_survives"]
+
+[[result]]
+id = "R433"
+title = "chi-free scan of su(n>=3) x su(2) bifundamentals at the Gepner points of the other Z6-II forms (untwisted sector): 8 of 18 forms have a Gepner point; only 6A has any, 2 (4,2) + 1 (4bar,2) and 3 (4,2) + 2 (6,2) of su(4) x su(2), and 6A is vector-like; no other form has an untwisted (3,2); 1^7 2^-5 3^-5 6^7 reproduces R432"
+owner = "opus-5.5-high"
+claim_issue = 480
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R399", "R432"]
+assumptions = ["untwisted sector only: twisted sectors of the other forms not computed (theta code assumes E1 = -1/6)", "Gepner point as constructed by core_twelve (A2(-1) planes)"]
+evidence = ["tests/test_core_twentyone.py::test_r433_untwisted_bifundamentals_other_forms", "notes/core-21.md"]
+slow_evidence = ["tests/test_core_twentyone.py::test_r433_untwisted_bifundamentals_other_forms"]
+
+[[result]]
+id = "R434"
+title = "3-3-1 reading: the su(3)_B index (7 3bar + 1 6 up to conjugation) equals the SU(3)_L index of the flipped 3-3-1 model and the R389 light content is its SU(3)_L content plus 3 vector-like pairs and an octet, but no su(3)_B field carries colour and no u(1)^6 direction gives the flipped X charges (X(3) in {X(6)/2, -X(6)}, needed X(L) = 2 X(6))"
+owner = "opus-5.5-high"
+claim_issue = 481
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R412", "R431"]
+assumptions = ["R389 vacuum only; other vacua (e.g. R432) not tested", "flipped 3-3-1 content as in arXiv:1606.01109"]
+evidence = ["tests/test_core_twentyone.py::test_r434_no_flipped_331_charges", "notes/core-21.md", "arXiv:1606.01109"]
+slow_evidence = ["tests/test_core_twentyone.py::test_r434_no_flipped_331_charges"]
+
+[[result]]
+id = "R440"
+title = "Census of rational points of 6A x Z6-I beyond D4: right planes = g-stable negative lattices of B6 generated by norm -2/-4 vectors (1777 planes, majorant <= 12) times the B3 atom, and the 49 A2(-k) lines of B3 (k <= 3); 17 root-system classes of Gamma_L, with g0 and the level (Dynkin index, frame-independent) of each factor; reproduces point B levels su(4)_2, sp(4)_1, sp(6)_1, su(2)_3"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 496
+depends_on = ["R375", "R378", "R420"]
+assumptions = ["census bounded: majorant <= 12, generators of norm -2 and -4, k <= 3 in B3"]
+evidence = ["tests/test_core_twentytwo.py::test_r440_blocks_and_known_points", "tests/test_core_twentytwo.py::test_r440_e7_plane_root_system", "notes/core-22.md"]
+slow_evidence = ["tests/test_core_twentytwo.py::test_r440_plane_census_small"]
+
+[[result]]
+id = "R441"
+title = "6A x Z6-I at the A2(-2)^2 plane of B6: Gamma_L = A1^6 + E6 + E7 (det 432), g0 = su(4)_1 + su(2)_1^2 + sp(6)_1 + su(2)_3^2 + u(1)^4; 374 chirals (100 + 32 + 122 + 120), Green-Schwarz with kappa = 1/4 (Tr Q_A = 728, Tr Q_A^3 = 33124, h_A^2 = 182); 4 of 24 frame candidates are level-matched; net semisimple content 2 (4) + (4,2_3) + (4,2_3') + (4bar,2_1) + (4bar,2_1,2_1'), su(4) anomaly cancelled by 4bar"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 497
+depends_on = ["R440", "R375", "R377"]
+assumptions = ["frame chosen by level matching + Green-Schwarz factorization, not by the full Z(0,1) trace", "net content checked in frames (0,2) and (2,2)"]
+evidence = ["tests/test_core_twentytwo.py::test_r441_su4_level_one", "tests/test_core_twentytwo.py::test_r441_e7_spectrum_and_pati_salam", "notes/core-22.md"]
+slow_evidence = ["tests/test_core_twentytwo.py::test_r441_e7_frames_agree"]
+
+[[result]]
+id = "R442"
+title = "6A x Z6-I at the det-64 planes of B6 (A1^3 + A3^3 + E8 for Gamma_L): g0 = su(7)_1 + sp(4)_3 + su(2)_3 + u(1)^3 (spectrum not computed)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 498
+depends_on = ["R440"]
+assumptions = ["same census bounds as R440"]
+evidence = ["tests/test_core_twentytwo.py::test_r440_blocks_and_known_points", "notes/core-22.md"]
+slow_evidence = ["tests/test_core_twentytwo.py::test_r440_plane_census_small"]
+
+[[result]]
+id = "R443"
+title = "Point B, Standard Model index over all 576 embeddings su(3)_c x su(2)_L x u(1)_Y in g0: realizable embeddings give at most 2 net families (colour in su(4)_2, su(2)_L a short root of sp(4), Y using central u(1)s); 3 only with diagonal colour su(4)+sp(6), which no state realizes"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 499
+depends_on = ["R420", "R377"]
+assumptions = ["family count = min of the net counts of Q, u, d, L, e; Y a Cartan combination orthogonal to t_A"]
+evidence = ["tests/test_core_twentytwo.py::test_r443_sm_index_point_b", "tests/test_core_twentytwo.py::test_r443_diagonal_colour_not_realizable", "notes/core-22.md"]
+
+[[result]]
+id = "R444"
+title = "Point B: no D-flat vacuum of su(3)_c x su(2)_L-singlet weight-state vevs cancels the FI term and keeps any of the hypercharges of R443 that give families (exhaustive search over hypercharge flats, with a positive control without hypercharge)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 500
+depends_on = ["R443", "R421"]
+assumptions = ["vevs in weight states only", "only D-terms imposed (F-terms can only remove vacua)"]
+evidence = ["tests/test_core_twentytwo.py::test_r444_flat_search_finds_vacua_without_hypercharge", "notes/core-22.md"]
+slow_evidence = ["tests/test_core_twentytwo.py::test_r444_no_vacuum_keeps_hypercharge"]
+
+[[result]]
+id = "R445"
+title = "su(4)_1 point (R441): vacuum of 3 full g0 singlets (weights 24, 12, 24) cancels the FI term exactly, F-flat to all orders under the core-20 rules (bound 7), keeps all of the semisimple g0 plus one anomaly-free u(1); Pati-Salam with su(2)_L level 1, su(2)_R level 3: n_L = 3, n_R = 1, one net family; with Y = T3_R + (B-L)/2 (k_Y = 11/3): n_Q, n_u, n_d, n_L, n_e = 4, 1, 7, 10, 2, one net Standard Model family plus extras; both su(2) at level 1 give no family"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 501
+depends_on = ["R441", "R421"]
+assumptions = ["F-flatness by absence of superpotential terms under gauge, Z6 and cubic H-momentum rules (core-20)", "family count is a net index; vector-like extras not yet given masses"]
+evidence = ["tests/test_core_twentytwo.py::test_r441_e7_singlet_vacuum", "tests/test_core_twentytwo.py::test_r445_e7_standard_model_counts", "tests/test_core_twentytwo.py::test_r441_e7_spectrum_and_pati_salam", "notes/core-22.md"]
+
+[[result]]
+id = "R450"
+title = "CP^3 versus T^6/Z6: stringy Hodge numbers (factorised torus) Z6-I (29, 5), Z6-II (35, 11), controls Z3 (36, 0), Z4 (31, 7), chi = 48, 48, 72, 48; CP^3 Betti 1,0,1,0,1,0,1, chi = 4, Fano; Z(K3) = K3 x S^2 Betti 1,0,23,0,23,0,1, chi = 48. Not the same space; chi = 48 shared with Z(K3) is a coincidence (Z4 also 48)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 472
+depends_on = ["R302"]
+assumptions = ["factorised torus T^2 x T^2 x T^2 with lattices compatible with the rotations", "Chen-Ruan orbifold cohomology without discrete torsion"]
+evidence = ["tests/test_twistor_cp3.py::test_orbifold_hodge", "tests/test_twistor_cp3.py::test_topology_comparison", "notes/twistor-cp3.md"]
+
+[[result]]
+id = "R451"
+title = "Twistor lift: a rotation (a, b) of C^2 acts on Z(C^2) = O(1) + O(1) with angles (a, b, a+b) at its fixed twistor point (K^-1 weight 2(a+b)); it is an SU(3) rotation only if a+b = 0 or 1/2 mod 1: 6A (1/6, -1/6, 0) and Z6-II (1/6, 1/3, 1/2) are twistor lifts, Z6-I is not (controls: Z4 yes, Z3 no). 6A acts trivially on the twistor spheres of Z(K3), fixes 2 twistor lines, chi_string(Z(K3)/6A) = 48"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 473
+depends_on = ["R146", "R152"]
+assumptions = ["local flat model of the twistor space; T^6 itself is not a twistor space", "symplectic automorphisms preserve the hyperkaehler triple of the averaged Ricci-flat metric"]
+evidence = ["tests/test_twistor_cp3.py::test_twistor_lift_angles", "tests/test_twistor_cp3.py::test_k3_6a_on_twistor_space", "notes/twistor-cp3.md", "doi:10.1098/rspa.1978.0143"]
+
+[[result]]
+id = "R452"
+title = "T^6/Z6-II = (K3_Z3 x T^2)/Z2 of Borcea-Voisin type: the involution has Lefschetz number 8, so r = 14, and with (35, 11) a = 6 (fixed genus-1 curve + 4 rational curves), consistent both ways; an isotrivial CY K3 fibration over T^2/Z2 = P^1, sharing the skeleton 'K3 over P^1' and chi = 48 with the (non-Kaehler) twistor family Z(K3) -> P^1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 474
+depends_on = ["R450"]
+assumptions = ["Borcea-Voisin Hodge formulas h11 = 5 + 3r - 2a, h21 = 65 - 3r - 2a (literature)", "factorised torus"]
+evidence = ["tests/test_twistor_cp3.py::test_borcea_voisin", "notes/twistor-cp3.md", "arXiv:1312.3481", "doi:10.1112/plms/s3-43.1.133"]
+
+[[result]]
+id = "R453"
+title = "CP^3 = SO(6)/U(3) is the space of orthogonal complex structures on the internal R^6 (projective pure spinors of Spin(6) = SU(4)); the Z6-II lift has spinor weights (0, 1/6, 1/3, -1/2), 4 fixed points = the 4 invariant structures (+-J1, +-J2, +-J3), tangent angles at J exactly v, only 2 of 4 fixed points SU(3)-type; Z6-I fixes 2 points + 1 line; Atiyah-Bott sum = 1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 475
+depends_on = ["R302"]
+assumptions = ["pure-spinor description of complex structures is standard mathematics", "numerical gamma-matrix checks at tolerance 1e-9"]
+evidence = ["tests/test_twistor_cp3.py::test_cp3_fixed_points", "tests/test_twistor_cp3.py::test_pure_spinor_map", "notes/twistor-cp3.md"]
+
+[[result]]
+id = "R454"
+title = "Twistor-string reading: in CP^{3|4} the internal Spin(6) acts as SU(4)_R on the 4 fermionic coordinates; the Z6 R-symmetry twists with weights (0,1,2,3)/6 (Z6-II) and (0,1,1,4)/6 (Z6-I) preserve the Berezinian and keep one psi (N = 4 -> N = 1). D + 2 = 10 - D only for D = 4, where the conformal group SU(2,2) and the internal SU(4) are real forms of one SL(4, C); a symmetry link, not an identity of spaces, and it does not derive D = 4"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 475
+depends_on = ["R453", "R143"]
+assumptions = ["SU(4)_R = Spin(6) of the internal R^6 (N = 4 SYM from 10D)", "interpretation only; the arithmetic is checked"]
+evidence = ["tests/test_twistor_cp3.py::test_super_cy_twists", "notes/twistor-cp3.md", "arXiv:hep-th/0312171"]
+
+[[result]]
+id = "R460"
+title = "1^7 2^-5 3^-5 6^7, light spectrum of the R432 vacuum: su(2)_1, su(2)_4 and two u(1) broken (8 eaten), 33 allowed mass terms (13 cubic, 15 quartic, 5 quintic), 28 massive, 96 light fields (272 states); anomaly free under su(2)^5 + su(3)_A + su(3)_B + u(1)^5; su(3)_B = 13 3 + 6 3bar + 2 6bar + 6 + 8; the (3bar, 2) and (6bar, 2) stay light"
+owner = "opus-5.5-high"
+claim_issue = 490
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R432", "R412"]
+assumptions = ["R389 selection rules, necessary not complete (the light spectrum is a lower bound)", "generic coefficients (random mass matrix, fixed seed)"]
+evidence = ["tests/test_core_twentythree.py::test_r460_light_spectrum_r432", "notes/core-23.md"]
+slow_evidence = ["tests/test_core_twentythree.py::test_r460_light_spectrum_r432"]
+
+[[result]]
+id = "R461"
+title = "R432 vacuum hypercharge: with Y(3bar, 2) = 1/6 (Q_L after 3 <-> 3bar) and quark-singlet charges for every light colour triplet, exactly 2 of 256 sign patterns are solvable, both with k_min = 7/3 (R330 normalisation); su(3)_A and su(3)_B are at level 2, the su(2) at level 1; with Q_L alone k_min = 49/39"
+owner = "opus-5.5-high"
+claim_issue = 491
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R460", "R330"]
+assumptions = ["Y in the unbroken u(1)^5 only (no Cartan of other non-abelian factors)", "su(3)_B as colour and su(2)_7 as SU(2)_L"]
+evidence = ["tests/test_core_twentythree.py::test_r461_levels", "tests/test_core_twentythree.py::test_r461_hypercharge", "notes/core-23.md"]
+slow_evidence = ["tests/test_core_twentythree.py::test_r461_hypercharge"]
+
+[[result]]
+id = "R462"
+title = "R432 vacuum, net content under su(3)_B x su(2)_7 x Y (both R461 patterns): Q + 9 d^c + (6,2)_{-1/6} + (6bar,1)_{-1/3} + (1,2)_{1/2} + e^c + 16 (1,1)_{-1/2}; no net u^c or lepton doublet; SM anomalies cancel with the sextets; a cubic down-type Yukawa is allowed in both patterns, a cubic up-type in one; 56 colourless states with half-integer charge"
+owner = "opus-5.5-high"
+claim_issue = 492
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R461"]
+assumptions = ["R389 selection rules for the Yukawas, coefficients not computed", "reading as quarks and diquark sextets is an idea to check"]
+evidence = ["tests/test_core_twentythree.py::test_r462_net_sm_content", "tests/test_core_twentythree.py::test_r462_yukawas", "notes/core-23.md"]
+slow_evidence = ["tests/test_core_twentythree.py::test_r462_net_sm_content", "tests/test_core_twentythree.py::test_r462_yukawas"]
+
+[[result]]
+id = "R463"
+title = "Flipped 3-3-1 in the R432 vacuum: no U(1)_X in u(1)^5 (or u(1)^5 + T3 of su(2)_7) gives the Fonseca-Hirsch charges, in either orientation of su(3)_B; su(3)_B still carries no colour"
+owner = "opus-5.5-high"
+claim_issue = 493
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R460", "R434"]
+assumptions = ["flipped 3-3-1 content as in arXiv:1606.01109", "X in the unbroken abelian directions only"]
+evidence = ["tests/test_core_twentythree.py::test_r463_no_flipped_331", "notes/core-23.md", "arXiv:1606.01109"]
+slow_evidence = ["tests/test_core_twentythree.py::test_r463_no_flipped_331"]
+
+[[result]]
+id = "R470"
+title = "Exact branch-and-bound hypercharge search: at every node of the R115 staged search the minimum of k_Y = 2 c^T G c on the node's affine space is a lower bound for every solution below it, so nodes above k_max are cut without losing solutions; with integer (primitive RREF) arithmetic and stage order Q, L, D, E it searches with every hidden factor free to break, ~18x faster than the Fraction search with identical nodes"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 515
+depends_on = ["R327"]
+assumptions = ["float evaluation of the bound with margin 1e-6 (cut only if k_node > k_max - 1e-6); solutions re-evaluated exactly", "same completeness argument as the R115 staged search"]
+evidence = ["tests/test_astra_line18.py::test_int_affine_matches_affine", "tests/test_astra_line18.py::test_int_search_matches_staged_search", "notes/astra-line18.md"]
+
+[[result]]
+id = "R471"
+title = "Counterexample to the k_Y >= 3 floor of R405: the y = +1.2078 pair s1 = 000103, (1111; 101003; 310000), colour 2, weak 1 (node limit in R405) has an exact SM hypercharge with k_Y = 7/3, copy split 0 + 1/3 + 1 + 1, no hidden factor broken (also 37/15 and 8/3); k_min (R330) = 7/3; rigid x = -0.50, y = +1.21; sin^2 theta_W = 0.176, alpha_s = 1.28 (MSSM 1L), 0.107 and non-perturbative alpha_s (SM-only 1L), no perturbative two-loop solution: still far from 0.2312"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 515
+depends_on = ["R470", "R404", "R402", "R330"]
+assumptions = ["hypercharge framework of R115/R327: exactly three net SM families, the rest vector-like or neutral", "DKL N = 2 structure; massive N = 1 constants not included", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line18.py::test_seven_thirds_is_an_sm_hypercharge", "tests/test_astra_line18.py::test_int_search_matches_staged_search", "notes/astra-line18.md"]
+
+[[result]]
+id = "R472"
+title = "No hypercharge with k_Y < 2 (every hidden factor free to break, exact branch-and-bound) in 430 of the 1098 y > 0 three-family pairs, including the whole R405 sample: k_Y >= 2 on those pairs; neither 5/3 nor 1.26; the remaining pairs are not done"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 517
+depends_on = ["R470", "R404"]
+assumptions = ["partial: 430 of 1098 pairs, seeded random order", "hypercharge framework of R115/R327", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line18.py::test_floor_run", "notes/astra-line18.md"]
+
+[[result]]
+id = "R473"
+title = "The plane-2 cut of R400 (#483) is right for a different reason: plane-3 b' of the copy-1 factors follows the <g^2>-type rule {3,9,9} (SU6,SU6), {5,6,6} (SU6,E6), {3,6,6} (E6,E6), {6,33,33} (E6,E6, copy 0 = 0 mod 3) on 1508 of 1508 computed classes; the last type gives Delta_3 - Delta_2 = 57.82 (y = +3.28 at plane-2 -8), but all 459 such dropped points with plane-2 >= -24 have no three-family pair (nets +-8, +-6, +-12); every other type has y <= -0.108; the 1728 / 1098 counts of R400-R404 stand"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 518
+depends_on = ["R400", "R401", "R404"]
+assumptions = ["the plane-3 rule is assumed on the ~11 450 dropped classes not computed (212 computed at random or dangerous, no exception)", "DKL N = 2 structure, truncation 2, Kaplunovsky convention", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line18.py::test_cut_data", "notes/astra-line18.md"]
+
+[[result]]
+id = "R474"
+title = "k_Y = 2 is reached and is the exact minimum at two y = +0.3839 pairs (s1 = 000100: (0120; 020000; 000000) colour 4 weak 2, and (0102; 600000; 202000) colour 3 weak 2): copy split 0 + 1/3 + 5/3 in one hidden copy, whose SU(6) breaks (also 19/9); rigid x = +3.64, y = +0.38; MSSM running sin^2 theta_W = 0.214 / 0.217 and alpha_s = 0.205 / 0.223 (1L / 2L), the closest of the line; SM-only 0.157 with non-perturbative alpha_s; in a seeded sample of 38 pairs (k_Y < 5/2 search) k_Y = 2 occurs only at y = +0.38 pairs (8), while y = +1.21 pairs reach at best 19/9 (x = +0.83, MSSM 2L sin^2 = 0.197, alpha_s = 0.39)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 516
+depends_on = ["R470", "R472", "R404", "R402"]
+assumptions = ["hypercharge framework of R115/R327; minimum-norm point of each solution subspace", "DKL N = 2 structure; massive N = 1 constants not included", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line18.py::test_k_y_two", "notes/astra-line18.md"]
+
+[[result]]
+id = "R480"
+title = "1^7 2^-5 3^-5 6^7, census of FI D-flat vacua with su(3)_B x su(2)_7 singlet vevs: none with <= 3 vevs, exactly 24 with 4 (exhaustive), all F-flat to all orders (su(2)^5 + su(3)^2 + u(1)^5); 343 LP vertices of 4-13 vevs, 35 all-orders F-flat (24 four-vev + 11 six-vev, su(2)^4 + su(3)^2 + u(1)^4), 304 cubic and 4 quartic F sources"
+owner = "opus-5.5-high"
+claim_issue = 503
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R432", "R389"]
+assumptions = ["R389 selection rules, necessary not complete", "exhaustive only up to 4 vevs; larger supports sampled (400 random-cost LP vertices)"]
+evidence = ["tests/test_core_twentyfour.py::test_r480_small_supports", "notes/core-24.md"]
+slow_evidence = ["tests/test_core_twentyfour.py::test_r480_small_supports"]
+
+[[result]]
+id = "R481"
+title = "In every vacuum keeping su(3)_B x su(2)_7 the net content depends only on Y and has exactly one net quark doublet (index: at most one family); R461-type hypercharge k_Y = 7/3 (4 vevs) and 4/3 (6 vevs), both with the R462 net content; a complete net family needs k_Y >= 79/12 (4 vevs) or >= 73/3 (6 vevs), with exotic-charge colour triplets"
+owner = "opus-5.5-high"
+claim_issue = 504
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R480", "R461", "R462", "R432"]
+assumptions = ["Y in the unbroken u(1)^n of the vacuum", "family scan: float screen (tol 1e-7) with exact recheck of the best points; families of positive dimension evaluated at their k_Y minimum and one generic point"]
+evidence = ["tests/test_core_twentyfour.py::test_r481_r432_family_hypercharge", "tests/test_core_twentyfour.py::test_r481_r482_six_vev_vacuum", "notes/core-24.md"]
+slow_evidence = ["tests/test_core_twentyfour.py::test_r481_r432_family_hypercharge", "tests/test_core_twentyfour.py::test_r481_r482_six_vev_vacuum"]
+
+[[result]]
+id = "R482"
+title = "Six-vev vacuum (su(2)_0, su(2)_3, su(2)_4 and three u(1) broken): 149 fields, 12 eaten, 55 allowed mass terms, 40 massive, 97 light (242 states), anomaly free under su(2)^4 + su(3)_A + su(3)_B + u(1)^4; cubic down-type (3) and up-type (1, vector-like u^c) Yukawas at k_Y = 4/3"
+owner = "opus-5.5-high"
+claim_issue = 505
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R480", "R460"]
+assumptions = ["R389 selection rules, necessary not complete (the light spectrum is a lower bound)", "generic coefficients (random mass matrix, fixed seed)"]
+evidence = ["tests/test_core_twentyfour.py::test_r481_r482_six_vev_vacuum", "notes/core-24.md"]
+slow_evidence = ["tests/test_core_twentyfour.py::test_r481_r482_six_vev_vacuum"]
+
+[[result]]
+id = "R483"
+title = "Running from the Kaplunovsky scale with k_3 = 2, k_2 = 1 and the R462 net content (1 and 2 loops, with/without SUSY): sin^2 theta_W(M_Z) = 0.09-0.14 at k_Y = 7/3 and 0.206-0.219 at k_Y = 4/3, but alpha_s(M_Z) = 0.011-0.019 in every case; the full light spectra cannot reach alpha_em(M_Z); data ask for k_3 ~ 1.0-1.1, k_Y ~ 1.25-1.48"
+owner = "opus-5.5-high"
+claim_issue = 506
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R461", "R462", "R481", "R402"]
+assumptions = ["gauge-only two-loop terms (no top Yukawa: no net u^c)", "step thresholds, M_SUSY = 1 TeV, no string threshold corrections, net content light down to M_Z"]
+evidence = ["tests/test_core_twentyfour.py::test_r483_betas_reproduce_sm_and_mssm", "tests/test_core_twentyfour.py::test_r483_sextet_and_octet_indices", "tests/test_core_twentyfour.py::test_r483_r432_running", "tests/test_core_twentyfour.py::test_r483_levels_the_data_ask_for", "notes/core-24.md", "arXiv:hep-ph/9311340", "arXiv:hep-th/9205070"]
+
+[[result]]
+id = "R500"
+title = "R445 vacuum light spectrum: mass terms (gauge, Z6, cubic H-momentum; all-orders bound 11, terms at degree 3-4) give masses to 25 of 81 g0 irreps, all self-conjugate; no su(4) 4 or 4bar gets a mass at any order; 56 light irreps (252 states); fixes the su(n) conjugation of core_twenty.mass_couplings at this point"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 508
+depends_on = ["R445"]
+assumptions = ["selection rules necessary, not complete: massive count is an upper bound"]
+evidence = ["tests/test_core_twentyfive.py::test_r500_light_spectrum_r445", "notes/core-25.md"]
+
+[[result]]
+id = "R501"
+title = "Correction to R445 (and R443): core_twentytwo._counts sums positive charge classes only (upper bound); the true SM index at the su(4)_1 point with Y = T3_R + (B-L)/2 is n_Q, n_u, n_d, n_L, n_e = 3, 1, 1, 3, 1 (one family) + 4 (3bar,1)_{-1/6} + 4 (1,1)_{1/2}; at point B the R443 example has signed e = 1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 509
+depends_on = ["R445", "R443"]
+assumptions = ["index under su(3) x su(2) x u(1)_Y alone"]
+evidence = ["tests/test_core_twentyfive.py::test_r501_true_sm_index", "tests/test_core_twentyfive.py::test_r501_signed_counts_point_b", "notes/core-25.md"]
+
+[[result]]
+id = "R502"
+title = "su(4)_1 point: R445 singlets + a theta^3 (B-L = -1) and a theta^2 (B-L = +1) SM-singlet state, weights 50, 22, 47, 2, 2: exactly D-flat, F-flat to all orders by gauge invariance alone (LP bound: no psi phi^n with n >= 2); breaks SU(4) x SU(2)_R -> SU(3) x U(1)_Y; unbroken su(3) x su(2)_L x u(1)_Y x sp(6) x su(2)^2 x u(1), anomaly-free u(1)s; <H> ~ 0.016 M_P"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 510
+depends_on = ["R445", "R500"]
+assumptions = ["vevs on weight states"]
+evidence = ["tests/test_core_twentyfive.py::test_r502_pati_salam_breaking_vacuum", "notes/core-25.md"]
+
+[[result]]
+id = "R503"
+title = "Light spectrum of the R502 vacuum (weight-level generic mass matrix, all orders n <= 5): 176 of 374 states massive; light SM content 4 Q + Qbar, 2 u^c + ubar, d^c, 7 (1,2)_{-1/2} + 4 (1,2)_{1/2}, 4 e^c + 3 ebar, fractional-charge exotics; index 3, 1, 1, 3, 1; cubic up, down and lepton Yukawas allowed"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 511
+depends_on = ["R502", "R501"]
+assumptions = ["selection rules necessary, not complete", "coefficients not computed"]
+evidence = ["tests/test_core_twentyfive.py::test_r503_light_sm_spectrum_and_yukawas", "notes/core-25.md"]
+
+[[result]]
+id = "R504"
+title = "Running at the su(4)_1 point (k_Y = 11/3, su(2)_L and su(3) level 1): sin^2 = 0.137 (MSSM) / 0.038 (SM), alpha_s non-perturbative; with a Pati-Salam stage (su(2)_R level 3, R445 light spectrum) sin^2 = 0.23 needs M_PS ~ 1e12 GeV (SUSY) or ~1e7 GeV (no SUSY) and alpha_3 is non-perturbative in every case"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 512
+depends_on = ["R402", "R500", "R502"]
+assumptions = ["one loop", "no string threshold corrections"]
+evidence = ["tests/test_core_twentyfive.py::test_r504_running", "notes/core-25.md"]
+
+[[result]]
+id = "R505"
+title = "su(7)_1 point (R442): 410 chirals (136+32+122+120), Green-Schwarz kappa = 1/4 (Tr Q_A = 1288, h_A^2 = 322), net 35 + 21 + 7 of su(7); its 3 g0-singlets all have Q_A > 0 so the FI term breaks su(7); D-flat vacua leave su(6)_1 or su(5)_1 (all-orders F-flat) and the spectrum is vector-like under them: no SU(5) family"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 513
+depends_on = ["R442"]
+assumptions = ["frame (0, 0) chosen by level matching", "vevs on weight states"]
+evidence = ["tests/test_core_twentyfive.py::test_r505_su7_point", "notes/core-25.md"]
+
+[[result]]
+id = "R506"
+title = "Family landscape with signed SM counts: over all regular SM embeddings at the su(4)_1 point (380) and the su(7)_1 point (385, su(2)_L a root), the best hypercharge (orthogonal to t_A) gives 2 families, never 3; at su(7)_1 the sign-blind bound is 3; no 2-family hypercharge checked against a vacuum"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 520
+depends_on = ["R501", "R505", "R441"]
+assumptions = ["time-limited search over hypercharges (not exhaustive)", "regular embeddings only (roots of g0)"]
+evidence = ["tests/test_core_twentyfive.py::test_r506_su7_representative_two_families", "tests/test_core_twentyfive.py::test_r506_e7_landscape", "notes/core-25.md"]
+slow_evidence = ["tests/test_core_twentyfive.py::test_r506_e7_landscape"]
+
+[[result]]
+id = "R520"
+title = "1^7 2^-5 3^-5 6^7, census of enhanced rational points (one block at a time, B3 x B2): su(3) at level 1 in 6 of 10 B3 x B2 classes (2311 of 3775 points); E7 point Gamma_L = E6^2 + E7 with g0 = su(2)_1^7 + su(3)_1^2; E8 point su(3)_1 + su(6)_1; none in B6 (majorant <= 8) nor in the partial census of 6A and 1^-5 2^10 3^-1 6^2"
+owner = "opus-5.5-high"
+claim_issue = 523
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R431"]
+assumptions = ["levels from Dynkin indices of the sigma-fixed algebra, one representative point per Gamma_L class", "not exhaustive: B6 majorant <= 8, other forms partial"]
+evidence = ["tests/test_core_twentysix.py::test_r520_gepner_point_levels", "tests/test_core_twentysix.py::test_r520_e7_point_level_one_colour", "tests/test_core_twentysix.py::test_r520_e8_point", "notes/core-26.md"]
+
+[[result]]
+id = "R521"
+title = "E7 point of 1^7 2^-5 3^-5 6^7, chi-free chiral spectrum: both su(3)_1 anomaly free, net (3,3bar) + 3 (3bar,1) + 3 (1,3) under su(3)_1 x su(3)_1, whose conjugate diagonal is the 6 + 7 3bar of su(3)_B: the level-2 colour of the Gepner point is the diagonal of colour x family su(3)_1"
+owner = "opus-5.5-high"
+claim_issue = 524
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R520", "R431"]
+assumptions = ["theta^2 / theta^3 helicity classes of the Gepner point carried to the E7 point (sigma classes are point independent)"]
+evidence = ["tests/test_core_twentysix.py::test_r521_e7_point_net_content", "notes/core-26.md"]
+slow_evidence = ["tests/test_core_twentysix.py::test_r521_e7_point_net_content"]
+
+[[result]]
+id = "R522"
+title = "1^7 2^-5 3^-5 6^7 at the Gepner point, N = 2 (DKL) beta coefficients for <g^2> and <g^3>: su(3)_B (6, 24), su(2)_7 (30, 12), su(3)_A (-12, 0); Delta_3 - 2 Delta_2 = 27 L(T, U) of the B2 plane only"
+owner = "opus-5.5-high"
+claim_issue = 525
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R431"]
+assumptions = ["traces of the fixed-sector spectra rounded to 1/4"]
+evidence = ["tests/test_core_twentysix.py::test_r522_n2_betas", "notes/core-26.md"]
+slow_evidence = ["tests/test_core_twentysix.py::test_r522_n2_betas"]
+
+[[result]]
+id = "R523"
+title = "DKL thresholds (fixed tori as (2,2), frozen Wilson lines): Delta_3 is positive, not ~ -100; a k_3 = 2 rescue with SM content needs T_2 ~ 22, alpha_string^-1 ~ 21, M_KK ~ 9e16 GeV and an uncomputed b_Y^{N=2} ~ 36"
+owner = "opus-5.5-high"
+claim_issue = 526
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R522", "R483"]
+assumptions = ["eta-product DKL formula instead of the full automorphic form of the fixed lattice", "Delta_Y treated as unknown"]
+evidence = ["tests/test_core_twentysix.py::test_r523_dkl_and_rescue", "notes/core-26.md"]
+
+[[result]]
+id = "R524"
+title = "E7 point: Y in the centre gives up to 3 net families at k_Y = 467/192; FI infeasible with g0 singlets; vacua keeping su(3)_c x su(2)_L F-flat to degree 8 have D conflicts except one, with no 3-family Y; running with k_3 = k_2 = 1 and SUSY gives alpha_s = 0.104 at k_Y = 47/30 but 0.44 at k_Y = 467/192"
+owner = "opus-5.5-high"
+claim_issue = 527
+status = "conjecture"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R521", "R483", "R389"]
+assumptions = ["non-exhaustive Y and vacuum searches", "F-flatness to degree 8 with gauge + Z6 rules, no H-momentum rule", "gauge-only two-loop running, M_SUSY = 1 TeV"]
+evidence = ["notes/core-26.md"]
+
+[[result]]
+id = "R540"
+title = "core-17 lattice + shift machinery for 6A x Z6-II: real -1-twisted left boson (odd number of -1 eigenvalues, outer twist of D_odd), S/T constants fixed at tau = i with squares equal to core_twelve's phases; g0 and levels per sigma-orbit of components; Gepner cross-check: g0 = su(4)_1^2 + sp(4)_1 + sp(6)_1 + su(2)_1^2 + u(1)^5, 136 + 64 + 32 + 144 + 58 = 434 chirals (R332), GS kappa = 1/4 with |t_A|^2 = 5760 (R333), no Pati-Salam family"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 530
+depends_on = ["R332", "R333", "R375", "R302"]
+assumptions = ["first level-matched frame (two frames checked equal at Gepner)", "real-boson constants fixed numerically at tau = i"]
+evidence = ["tests/test_core_twentyseven.py::test_r540_gepner_levels_component_wise", "tests/test_core_twentyseven.py::test_r540_real_boson_phases", "tests/test_core_twentyseven.py::test_r540_gepner_frozen_spectrum", "notes/core-27.md"]
+
+[[result]]
+id = "R541"
+title = "Census of rational points of 6A x Z6-II (A2(-k <= 3) lines in B6 and B3, norm -2/-4 planes in B2, majorant <= 12): 97 x 265 x 265 = 6,811,825 points, 775 signature classes, 110 (root system, det) classes; su(4)_1 in 68 classes (1,487,419 points), 54 with >= 2 su(2)_1; all factors level 1 in 27 classes; so(10)_1 (with su(6)_1) in 5 classes (582 points)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 531
+depends_on = ["R540", "R440"]
+assumptions = ["same plane signatures imply the same g0 (one representative per class)", "bounds k <= 3, majorant <= 12"]
+evidence = ["tests/test_core_twentyseven.py::test_r541_census_blocks_and_signatures", "notes/core-27.md"]
+
+[[result]]
+id = "R542"
+title = "6A x Z6-II point c52 (roots A1 + A2 + D6 + D8, one real boson): g0 = su(4)_1^2 + su(2)_1^3 + u(1)^10, 345 chirals, GS kappa = 1/4 (|t_A|^2 = 1120); one level-1 Pati-Salam family; true signed SM index 1, 1, 1, 1, 1 and no other net SM-charged state, k_Y = 5/3; c26 (A1 + A2 + D4 + D6 + D8, su(4)_1^2 + su(2)_1^6) has the same net form"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 532
+depends_on = ["R540", "R541", "R501"]
+assumptions = ["first level-matched frame", "real-boson extension of R540"]
+evidence = ["tests/test_core_twentyseven.py::test_r542_pati_salam_point", "tests/test_core_twentyseven.py::test_r542_pati_salam_point_from_scratch", "notes/core-27.md"]
+slow_evidence = ["tests/test_core_twentyseven.py::test_r542_pati_salam_point_from_scratch"]
+
+[[result]]
+id = "R543"
+title = "c52: 3-singlet vacuum (weights 12, 12, 36) exactly D-flat and F-flat to all orders keeps su(4)^2 su(2)^3 + 7 anomaly-free u(1) and the family; PS -> SM breaking D-obstructed: the only SM singlet with B - L != 0 is the family's nu^c (same at c33; at c48 two, same sign)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 533
+depends_on = ["R542", "R502"]
+assumptions = ["vevs on weight states", "selection rules necessary, not complete", "supersymmetric D-flatness"]
+evidence = ["tests/test_core_twentyseven.py::test_r543_pati_salam_vacuum_and_obstruction", "notes/core-27.md"]
+
+[[result]]
+id = "R544"
+title = "6A x Z6-II point c33 (roots A1^3 + A2^2 + A5 + D7): g0 = su(4)_1 + su(2)_1^6 + su(2)_3 + u(1)^8, 302 chirals; net content under the whole semisimple part is only (4,2,1) + (4b,1,2); SM index 1, 1, 1, 1, 1, k_Y = 5/3; 3-singlet vacuum (12, 36, 36) F-flat to all orders; PS breaking obstructed"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 534
+depends_on = ["R540", "R541", "R501", "R502"]
+assumptions = ["first level-matched frame", "vevs on weight states"]
+evidence = ["tests/test_core_twentyseven.py::test_r544_second_pati_salam_point", "notes/core-27.md"]
+
+[[result]]
+id = "R545"
+title = "Running at k_Y = 5/3, k_2 = k_3 = 1 from the Kaplunovsky scale (no thresholds): sin^2 theta_W(M_Z) = 0.2155 / 0.2178 and alpha_s = 0.210 / 0.235 (MSSM, 1 / 2 loops, M_string ~ 3.9e17 GeV); SM only 0.1735 with non-perturbative alpha_s"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 535
+depends_on = ["R483", "R542"]
+assumptions = ["no string thresholds", "no intermediate Pati-Salam stage"]
+evidence = ["tests/test_core_twentyseven.py::test_r545_running_ky_five_thirds", "notes/core-27.md"]
+
+[[result]]
+id = "R546"
+title = "6A x Z6-II point c48 (roots A2^2 + A5 + D4 + E7): g0 = su(4)_1 + su(2)_1^6 + su(2)_2 + su(3)_2 + u(1)^6, 332 chirals; level-1 Pati-Salam with n_L = n_R = 2; true signed SM index 2, 2, 2, 2, 2 (CP orientation) and nothing else, k_Y = 5/3; full singlets cannot cancel FI; 75 D-flat PS-preserving vertices, none proven F-flat to all orders; time-limited landscape: max 2 families, never 3"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 539
+depends_on = ["R540", "R541", "R501", "R502"]
+assumptions = ["first level-matched frame", "vevs on weight states", "time-limited family search over regular embeddings (not exhaustive)"]
+evidence = ["tests/test_core_twentyseven.py::test_r546_two_family_point", "notes/core-27.md"]
+
+[[result]]
+id = "R580"
+title = "Imposing vacuum conditions can only raise the minimal k_Y (monotonicity); at the R474 pair 65 of 139 singlets are Y-neutral at no cost, the other 74 under no three-family Y"
+owner = "opus-5.5-high"
+claim_issue = 536
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R474"]
+assumptions = ["minimum over the searched Y region only"]
+evidence = ["notes/price-budget.md", "tests/test_hypercharge_price.py::test_monotonicity_random", "tests/test_hypercharge_price.py::test_r474_vacuum_ledger"]
+
+[[result]]
+id = "R581"
+title = "Single-state k_Y floors by Cauchy-Schwarz: e^c 1, u^c 2/3, L 1/3, d^c 1/6, Q 1/15; orthogonal family 67/30, SU(5) overlaps 5/3; R474 saturates every cap"
+owner = "opus-5.5-high"
+claim_issue = 537
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R474"]
+assumptions = []
+evidence = ["notes/price-budget.md", "tests/test_hypercharge_price.py::test_single_state_floors", "tests/test_hypercharge_price.py::test_su5_family_costs_five_thirds", "tests/test_hypercharge_price.py::test_r474_projected_norms_saturate_the_caps"]
+
+[[result]]
+id = "R582"
+title = "R474's k_Y = 2 is set by fitting the SM types together: one type at a time costs e^c 15/8, d^c 13/8, u^c 26/27, L 1/2, Q 1/3; three cheap e^c exist at 39/31"
+owner = "opus-5.5-high"
+claim_issue = 538
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R474", "R581"]
+assumptions = ["exact arithmetic at one pair"]
+evidence = ["notes/price-budget.md", "tests/test_hypercharge_price.py::test_r474_anatomy"]
+
+[[result]]
+id = "R570"
+title = "k_Y = 2 pairs (R474): 43 colour- and hidden-singlet chiral states with electric charge +-1/2, 39 massless while the hidden group is unbroken; free half charges are excluded by experiment, so R474 survives only if a Y-preserving hidden breaking gives them mass (R470 paired them under the SM only)"
+owner = "opus-5.5-high"
+claim_issue = 540
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R474", "R470"]
+assumptions = ["net chiral spectrum plus SM-level pairing"]
+evidence = ["notes/astra-line20.md", "tests/test_astra_line20.py::test_k_y_two_has_free_half_charges"]
+
+[[result]]
+id = "R571"
+title = "k_Y = 7/3 pair (R471): no free fractional state (all carry hidden SU(5) or SU(3)), but confinement leaves fractionally charged bound states (e.g. SU(5) baryons of charge 5/2)"
+owner = "opus-5.5-high"
+claim_issue = 540
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R471"]
+assumptions = []
+evidence = ["notes/astra-line20.md", "tests/test_astra_line20.py::test_audit_data"]
+
+[[result]]
+id = "R572"
+title = "The k_Y = 2 pairs have no anomalous U(1) (no forced vacuum); at k_Y = 7/3 no FI-cancelling flat vacuum was found with the net chiral spectrum (inconclusive)"
+owner = "opus-5.5-high"
+claim_issue = 541
+status = "conjecture"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R474", "R471"]
+assumptions = ["net chiral spectrum only"]
+evidence = ["notes/astra-line20.md"]

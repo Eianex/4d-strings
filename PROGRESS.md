@@ -4,6 +4,21 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (séptima entrada) · Modelos con líneas de Wilson: cierre del barrido de los modelos 0–14
+
+**Resultados** (`notes/rigid-wl-other-models.md`; R160–R161 en #277; caras con ≤ 2 raíces libres).
+- **R160** (*comprobado por código*, exacto). Modelo 14, incrustación (1,2), k_Y = 17/3 (sin²θ_W = 3/20 en la escala de cuerda): 3
+  familias, grupo sin romper exactamente SU(3)×SU(2)×U(1)_Y sin sector oculto, cargas enteras en los singletes de color, 18 vevs sin
+  conflicto cancelan el término FI, y no hay fuentes cúbicas ni cuárticas (las primeras, de grado 5). Es más limpio que los vacíos de
+  los modelos 13 y 14 (k_Y = 14/3) que teníamos.
+- **R161** (*comprobado por código*, certificado de Farkas exacto). El modelo 10 no baja de SU(5) por términos D, para ninguna
+  hipercarga. Las incrustaciones con color y débil en el mismo SU(n) se quedan todas en SU(5).
+- Modelo 8 (0,4): Modelo Estándar exacto pero con sin²θ_W = 3/44 o 3/32, muy lejos de 3/8. Modelos 6, 7 (k_Y = 17/3) y 8 (11/3): sin
+  vacío seguro frente a fuentes cúbicas (MILP en coma flotante, no exacto). Nada supera al modelo 12 en «sin término FI» ni en k_Y = 5/3.
+
+**Abierto.** Hacer exactos los veredictos en coma flotante (modelos 6, 7, 8, 12); los coeficientes de grado 5, masas exóticas y Higgs
+del nuevo vacío; el running de sin²θ_W desde 3/20. Por decisión del dueño, esta línea se cierra aquí y no se reemplaza.
+
 ## 16 de diciembre de 2026 (sexta entrada) · Twistores y K3, parte 2: P1 y A2′ como una sola condición modular
 
 **Resultados** (`notes/twistor-k3.md`, `src/strings4d/twistor_k3.py`; claims #268–#271).

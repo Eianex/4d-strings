@@ -4,6 +4,15 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (octava entrada) · Línea de Astra, parte 14: más allá de la copia 0, sin unificación
+
+- **R245–R248** (*comprobado por código*; claims #385–#388). En los 16 172 puntos la copia 1 tiene siempre el mismo desplazamiento, así
+  que color y SU(2) visibles caen en un mismo SO(10) de ⟨g³⟩ para toda lectura visible (R245). Contando pares SU(3) × SU(2) de cualquier
+  factor (2867 puntos: los 389 sin desplazar y el 16,5 % del resto): 1202 pares con 3 familias; 36 de 572 admiten Y exacta del SM, con
+  color y débil en factores N = 2 distintos, pero k_Y ∈ {23/12, 2, 8/3, 19/6, …}, nunca 5/3. Cribado de unificación: ninguna clase pasa
+  (el patrón SU(6)/SO(10) empuja α_s en la buena dirección en el plano 2, por primera vez, pero el plano 3 lo contrarresta y Δ₂ − Δ_Y
+  tiene el signo equivocado). Siguiente: cambiar el desplazamiento de la copia 1.
+
 ## 18 de diciembre de 2026 (séptima entrada) · Núcleo, parte 11: 6A es la única forma sin raíces en 6D
 
 - **R310–R313** (*comprobado por código*; claims #380–#383). 1⁵2⁵3¹6¹ no tiene modelo sin raíces en 6D (búsqueda exhaustiva de vecinos

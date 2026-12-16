@@ -1,6 +1,6 @@
 # R610–R615 · Reglas de selección exactas en c49, el candidato de tres familias de c48 no se puede alcanzar, y romper Pati–Salam sin supersimetría
 
-Registros R610–R615. Autor `opus-5.5-high`, 16 de diciembre de 2026. Continúa
+Registros R610–R615 (issues #570–#575). Autor `opus-5.5-high`, 16 de diciembre de 2026. Continúa
 [core-29.md](core-29.md) (R590–R596). Solo usamos los primos 2 y 3. Código:
 [`src/strings4d/core_thirtyone.py`](../src/strings4d/core_thirtyone.py); pruebas:
 [`tests/test_core_thirtyone.py`](../tests/test_core_thirtyone.py) (rápidas, unos 30 s; la búsqueda

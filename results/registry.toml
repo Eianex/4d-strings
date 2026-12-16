@@ -4764,3 +4764,75 @@ date = "2026-12-16"
 depends_on = ["R521", "R483", "R389"]
 assumptions = ["non-exhaustive Y and vacuum searches", "F-flatness to degree 8 with gauge + Z6 rules, no H-momentum rule", "gauge-only two-loop running, M_SUSY = 1 TeV"]
 evidence = ["notes/core-26.md"]
+
+[[result]]
+id = "R550"
+title = "E7 point of 1^7 2^-5 3^-5 6^7: right-moving H-momentum rule (cubic exact; degree n > 3: Delta_i = 0 in planes with < 3 twisted fields, sum |Delta_i| <= n - 3) added to F-flatness; R524's 15 vacua stay F-flat to degree 8, 14 keep a real D conflict (single-copy theta^3 family antitriplet); the cubic terms killing conflict-free vertices (E1E2E3, E3T2T4, T1T2T3, E2T3T3) pass the H rule"
+owner = "opus-5.5-high"
+claim_issue = 543
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R524", "R521"]
+assumptions = ["conservative H rule for the asymmetric orbifold (no per-plane discrete R symmetry assumed)", "selection rules are necessary conditions; coefficients not computed"]
+evidence = ["tests/test_core_twentyeight.py::test_r550_data_and_h_momenta", "tests/test_core_twentyeight.py::test_r550_old_vacua_conflict_real", "notes/core-28.md"]
+
+[[result]]
+id = "R551"
+title = "E7 point: FI cancellation with g0 singlets is impossible (exact Farkas certificate) but possible keeping su(3)_c x su(3)_F x su(2)_L; corrects R524, whose infeasibility came from charges rounded to 6 decimals"
+owner = "opus-5.5-high"
+claim_issue = 544
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R524"]
+assumptions = ["vevs in weight states, one weight per multiplet copy"]
+evidence = ["tests/test_core_twentyeight.py::test_r551_fi_singlets_impossible_exact", "tests/test_core_twentyeight.py::test_r551_rounding_artefact_and_family_vacuum", "notes/core-28.md"]
+
+[[result]]
+id = "R552"
+title = "E7 point: conflict-free D-flat vacua (multiplet copies counted) F-flat to degree 8 with the H rule: 22 classes keep su(3)_c x su(3)_F x su(2)_L (vevs in hidden su(2) doublets), 41 break su(3)_F -> su(2)_F with family-triplet vevs and admit no SM hypercharge"
+owner = "opus-5.5-high"
+claim_issue = 545
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R550", "R551"]
+assumptions = ["random LP vertices, not exhaustive", "F-flatness by absence to degree 8 with necessary rules"]
+evidence = ["tests/test_core_twentyeight.py::test_r551_rounding_artefact_and_family_vacuum", "notes/core-28.md"]
+
+[[result]]
+id = "R553"
+title = "E7 point, exact hypercharges in the su(3)_F-keeping vacua: minimal k_Y 179/117 (1 family), 19/9 (2), 131/48 (3; true SM index 4,3,3,7,3; up, down, lepton Yukawas allowed at cubic order; light exotics with Y in Z/24); float-search k_Y ~ 1.33-1.50 were tolerance artefacts; apparent floor k_Y >~ 2.4 for 3 families at the E7 point"
+owner = "opus-5.5-high"
+claim_issue = 546
+status = "conjecture"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R552", "R501"]
+assumptions = ["Y in the centre of the unbroken algebra, Y(vev) = 0", "non-exhaustive Y search (one class per SM field plus greedy additions); each reported Y checked exactly", "light spectrum and Yukawas at weight level with necessary rules"]
+evidence = ["tests/test_core_twentyeight.py::test_r553_three_family_vacuum_exact", "notes/core-28.md"]
+
+[[result]]
+id = "R554"
+title = "Running with k_3 = k_2 = 1 (two loops, gauge only): k_Y = 131/48 (3 families) gives sin^2 theta_W = 0.150 with SUSY and no perturbative alpha_s, 0.085 without; k_Y = 179/117 (1 family) gives 0.218 / alpha_s = 0.099 with SUSY"
+owner = "opus-5.5-high"
+claim_issue = 547
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R553", "R483"]
+assumptions = ["three SM / MSSM families in the running, M_SUSY = 1 TeV, no thresholds"]
+evidence = ["tests/test_core_twentyeight.py::test_r554_running_three_families", "notes/core-28.md"]
+
+[[result]]
+id = "R555"
+title = "D4 + E7 + E8 point (B3 = A2(-2), B2 = A1(-1)^2): the chi-free method with Gepner helicity classes gives three vector-like su(3)_1 and an anomalous su(6)_1 (net 6 x 6bar + 10 x 15bar); the chiral spectrum there is not established"
+owner = "opus-5.5-high"
+claim_issue = 548
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R520", "R521"]
+assumptions = ["theta^2 / theta^3 helicity classes carried from the Gepner point"]
+evidence = ["scripts/core28_d4e7e8.py", "notes/core-28.md"]

@@ -472,7 +472,9 @@ def hypercharge_search(vevs: list, commute: tuple | None = None, extra: int = 2,
     """Minimal k_Y per number of net families (min over the five SM indices). Y = p cy with p
     the y_space; for one class per SM field (and up to `extra` greedy additions) the
     min-k solution of the linear conditions is evaluated (and a random point of the solution
-    space). Not exhaustive."""
+    space). Every candidate that would improve a record is snapped to rationals and checked
+    exactly (exact_hypercharge); best[f] = (k exact, exact index, False, Y as c). Not
+    exhaustive."""
     d = data()
     p = y_space(vevs, commute)
     if p.shape[1] == 0:
@@ -493,9 +495,18 @@ def hypercharge_search(vevs: list, commute: tuple | None = None, extra: int = 2,
         n = sm_counts(cls, cy, flip)
         fam = min(n.values())
         ky = float(cy @ kk @ cy)
-        for f in range(1, fam + 1):
-            if f not in best or ky < best[f][0] - 1e-9:
-                best[f] = (ky, n, flip, p @ cy)
+        if any(f not in best or ky < best[f][0] - 1e-9 for f in range(1, fam + 1)):
+            # exact check: snap to rationals, Y(vev) = 0, commutation, exact index and k
+            y = p @ cy
+            yc = snap(-y if flip else y)
+            if yc is None:
+                return n
+            e = exact_hypercharge(tuple(vevs), yc)
+            if not (e["y_vev_zero"] and e["commutes"]):
+                return n
+            for f in range(1, e["families"] + 1):
+                if f not in best or e["k"] < best[f][0]:
+                    best[f] = (e["k"], e["index"], False, np.array([float(x) for x in yc]))
         return n
 
     seen = set()
@@ -682,3 +693,76 @@ def exact_check(vevs: list, w: np.ndarray) -> dict:
     lq = [sum(row[c] for row in d["Rq"]) for c in range(21)]
     res = [sum(wq[t] * d["Rq"][i][c] for t, i in enumerate(vevs)) + lq[c] for c in range(21)]
     return {"w": wq, "exact": all(x == 0 for x in res) and all(x > 0 for x in wq)}
+
+
+def snap(cf, maxden: int = 1152, tol: float = 1e-4) -> tuple | None:
+    """Rational c (Fractions) from a float hypercharge (c_i = Y of basis state i, since the
+    basis states have unit charge rows), or None if some entry is not close to a small fraction."""
+    out = []
+    for x in cf:
+        f = F(float(x)).limit_denominator(maxden)
+        if abs(float(f) - x) > tol:
+            return None
+        out.append(f)
+    return tuple(out)
+
+
+def sm_index_exact(yc: tuple) -> dict:
+    """True SM index with exact charges: N(R, y) - N(Rbar, -y) for Q, u^c, d^c, L, e^c, counting
+    multiplets by their colour x su(2)_L highest-weight states (all irreps are minuscule)."""
+    d = data()
+    c = [F(x) for x in yc]
+    y = [sum(a * b for a, b in zip(row, c, strict=True)) for row in d["Rq"]]
+    lab = [(lb[COLOUR], lb[SU2L]) for lb in d["labels"]]
+    cnt = Counter(zip(lab, y, strict=True))
+    out = {}
+    for nm, (col, su2, yy) in SM.items():
+        out[nm] = cnt[((col, su2), yy)] - cnt[((_conj(col), su2), -yy)]
+    return out
+
+
+def exact_hypercharge(vevs: tuple, yc: tuple) -> dict:
+    """Exact checks of a hypercharge c (Fractions): Y(vev) = 0, Y commutes with every unbroken
+    root of g0, k_Y = c^T K c, and the true SM index."""
+    d = data()
+    c = [F(x) for x in yc]
+    yv = [sum(a * b for a, b in zip(d["Rq"][i], c, strict=True)) for i in vevs]
+    u = unbroken(list(vevs))
+    raw = json.loads(DATA.read_text())["roots"]
+    comm = all(sum(F(x) * b for x, b in zip(a, c, strict=True)) == 0
+               for f, (_, n) in u["factors"].items() if n for a in raw[f])
+    kq = _kform_q()
+    k = sum(c[i] * kq[i][j] * c[j] for i in range(21) for j in range(21))
+    idx = sm_index_exact(c)
+    return {"y_vev_zero": all(x == 0 for x in yv), "commutes": comm, "k": k, "index": idx,
+            "families": min(idx.values())}
+
+
+@cache
+def _kform_q() -> list:
+    raw = json.loads(DATA.read_text())
+    return [[F(x) for x in row] for row in raw["kform"]]
+
+
+def verify_best(vevs: tuple, best: dict) -> dict:
+    """Snap every stored best hypercharge to rationals and keep the exactly valid ones:
+    {families: (k exact, index)} (the minimal exact k reaching each family number)."""
+    out: dict = {}
+    for _, (_, _, flip, y) in best.items():
+        yc = snap(-y if flip else y)
+        if yc is None:
+            continue
+        e = exact_hypercharge(tuple(vevs), yc)
+        if not (e["y_vev_zero"] and e["commutes"]):
+            continue
+        for f in range(1, e["families"] + 1):
+            if f not in out or e["k"] < out[f][0]:
+                out[f] = (e["k"], e["index"], yc)
+    return out
+
+
+# best 3-family vacuum of the su(3)_F-keeping search (R552) and its hypercharge (c_i = Y of
+# basis state i, exact)
+VAC3 = (5, 38, 40, 306, 310, 338)
+Y3 = ("-5/8", "-5/8", "0", "1/2", "1/6", "0", "1/2", "1/6", "1/2", "1/2", "1/6", "1/6", "1/8",
+      "1/2", "1/6", "-1/4", "0", "0", "-3/8", "-1/4", "1/8")

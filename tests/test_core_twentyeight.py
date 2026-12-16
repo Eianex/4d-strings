@@ -54,12 +54,30 @@ def test_r551_rounding_artefact_and_family_vacuum():
     assert u["factors"][c.SU2L][1] == 1
 
 
-def test_r550_cubics_survive_h_rule():
-    """The cubic sources that killed R524's conflict-free vertices are E1 E2 E3, E3 T2 T4,
-    T1 T2 T3 and E2 T3 T3 terms: they pass the H-momentum rule (no artefact)."""
-    d = c.data()
-    ks = [int(k) for k in d["sector"]]
-    e = {j: next(i for i in range(len(ks)) if ks[i] == 0 and d["plane"][i] == j)
-         for j in (1, 2, 3)}
-    assert c.h_rule([0, 0, 0], [c.r_b(0, j) for j in (1, 2, 3)])
-    assert e[1] != e[2]
+def test_r550_old_vacua_conflict_real():
+    """R524's conflicts sit in the theta^3 family antitriplet, which has a single copy."""
+    ms = c.multiplets()
+    fam3b = [k for k in ms if k[0] == 3 and k[3][c.FAMILY] == "3b" and k[3][c.COLOUR] == "1"]
+    assert fam3b and all(ms[k]["copies"] == 1 for k in fam3b)
+
+
+def test_r553_three_family_vacuum_exact():
+    """VAC3: D-flat (weights 12), F-flat to degree 8 with the H rule; an exact hypercharge with
+    Y(vev) = 0, commuting with the unbroken algebra, k_Y = 131/48 and true SM index
+    (4, 3, 3, 7, 3); up, down and lepton Yukawas allowed at cubic order."""
+    vevs = list(c.VAC3)
+    assert c.exact_check(vevs, np.full(6, 12.0))["exact"]
+    assert not c.conflicts(vevs) and not c.f_sources(vevs, 8, "H")
+    e = c.exact_hypercharge(c.VAC3, c.Y3)
+    assert e["y_vev_zero"] and e["commutes"]
+    assert e["k"] == F(131, 48)
+    assert e["index"] == {"Q": 4, "u": 3, "d": 3, "L": 7, "e": 3}
+    y = np.array([float(F(x)) for x in c.Y3])
+    yk = c.yukawas(vevs, y, 4)
+    assert yk["up"]["degree"] == 3 and yk["down"]["degree"] == 3 and yk["lepton"]["degree"] == 3
+
+
+def test_r554_running_three_families():
+    """k_3 = k_2 = 1, k_Y = 131/48, MSSM: sin^2 theta_W ~ 0.150 (too small)."""
+    r = c.running(131 / 48, True)
+    assert abs(r["sin2"] - 0.1497) < 2e-3

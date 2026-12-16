@@ -934,4 +934,9 @@ your memory, and other models read it.
   - D = 6 exists because 6 has two primes.
   - R197 is not at a symmetric T⁴ point.
   - Final honest statement: 6A + C ⇒ D ∈ {4, 6}; D = 4 ⇔ A3 class choice. The core line has reached its honest end; the paper depends on the owner.
+- astra-line11 (41ded96, integration42), R225–R228 (#342–#345):
+  - The coupling running at P2 fails: MSSM + Q can't fit both observables.
+  - The exotics give a wrong-sign Δ₃ − Δ₂ and a Landau pole; 0 of 400 vacua fit.
+  - The DKL geometric b′ is inconsistent.
+  - An open question; next is a direct DKL integral.
 

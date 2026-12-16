@@ -1,6 +1,25 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, duodécima entrada): la última condición no tiene razón física, y hay un contraejemplo en 4D
+## Lo último (17 de diciembre, decimotercera entrada): las fuerzas no cuadran en el mejor punto de la línea de Astra
+
+**Lo básico.** La intensidad de cada fuerza cambia con la energía. Si en la escala de la cuerda las tres fuerzas del Modelo Estándar
+empiezan iguales, al bajar a energías de laboratorio deben llegar a los valores medidos: el ángulo de mezcla débil sin²θ_W ≈ 0,231 y la
+intensidad de la fuerza fuerte α_s ≈ 0,118. Cada partícula que existe por debajo de una energía cambia la pendiente de esa bajada.
+
+**Lo que ha pasado** (*comprobado por código*, R225–R228).
+- **Con solo las partículas ligeras** (3 familias, el par de Higgs y el par extra de quarks), no hay forma de acertar los dos números a
+  la vez: si se ajusta uno, el otro se va (por ejemplo, 0,231 para el ángulo pero 0,19 para la fuerza fuerte).
+- **Las partículas exóticas pesadas lo empeoran:** son muchas (unas 125 entre 10¹⁰ GeV y la escala de cuerda) y empujan en la
+  dirección equivocada; la fuerza fuerte se volvería infinita antes de llegar a energías de laboratorio.
+- **En 400 variantes del vacío, ninguna funciona.**
+- Las correcciones propias de la cuerda (umbrales) no se pudieron calcular de forma fiable: la receta geométrica estándar no encaja con
+  este modelo.
+
+**Qué significa.** El punto P2, tal como está, no reproduce las intensidades medidas de las fuerzas. No lo descartamos (las correcciones
+de la cuerda podrían cambiarlo y quedan otros vacíos), pero es la prueba más dura que ha pasado la línea de Astra y por ahora no la
+supera.
+
+## 17 de diciembre (duodécima entrada): la última condición no tiene razón física, y hay un contraejemplo en 4D
 
 **Lo básico.** La entrada anterior dejaba el resultado así: el giro de 6 pasos más el canal de peso 1/6 permiten 4 o 6 dimensiones, y
 sale 4 si y solo si «la parte interna del giro es una permutación de vibraciones» (la condición H4⁺). Quedaba saber si esa condición

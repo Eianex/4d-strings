@@ -280,14 +280,18 @@ def one_loop_prediction(thresholds, m_susy: float = 2.0e3, delta=(0.0, 0.0, 0.0)
 
 
 def ky_prediction(k_y: float, m_susy: float = 1.0e3,
-                  kaplunovsky: float = KAPLUNOVSKY) -> dict:
+                  kaplunovsky: float = KAPLUNOVSKY, delta=(0.0, 0.0, 0.0)) -> dict:
     """One-loop MSSM prediction for a hypercharge of level k_Y (R242): at M_string
     alpha_Y^-1 = k_Y alpha_string^-1, i.e. the GUT-normalised alpha_1^-1 = (3/5) k_Y
     alpha_string^-1, alpha_2^-1 = alpha_3^-1 = alpha_string^-1; then the leading-log running of
     one_loop_prediction (no exotics, no string thresholds), alpha_string fixed by alpha_em(M_Z),
-    M_string = g_string * kaplunovsky. k_Y = 5/3 reproduces one_loop_prediction([])."""
+    M_string = g_string * kaplunovsky. k_Y = 5/3 reproduces one_loop_prediction([]).
+    delta = (Delta_Y, Delta_2, Delta_3): string thresholds at M_string for the unit-normalised
+    hypercharge Y / sqrt(k_Y) and the two non-abelian factors (R248): alpha_Y^-1 =
+    k_Y (alpha_string^-1 + Delta_Y / 4 pi), alpha_i^-1 = alpha_string^-1 + Delta_i / 4 pi."""
     b_mssm = susy_betas(MSSM)[0]
     c = np.array([0.6 * k_y, 1.0, 1.0])
+    dl = np.array(delta, dtype=float) / (4 * math.pi)
     au = 22.0
     for _ in range(200):
         ms = math.sqrt(4 * math.pi / au) * kaplunovsky
@@ -295,14 +299,42 @@ def ky_prediction(k_y: float, m_susy: float = 1.0e3,
                 + SM_B / (2 * math.pi) * math.log(m_susy / M_Z)
                 + np.array(CASIMIR_G) / (12 * math.pi))
         # alpha_em^-1 = (5/3) a1 + a2 = (k_Y + 1) alpha_u^-1 + (5/3) rest_1 + rest_2
-        new = (ALPHA_EM_INV_MZ - 5 / 3 * rest[0] - rest[1]) / (k_y + 1)
+        new = (ALPHA_EM_INV_MZ - 5 / 3 * rest[0] - rest[1] - dl[0] * k_y - dl[1]) / (k_y + 1)
+        if new <= 0.05:                     # no perturbative string coupling
+            return {"alpha_u_inv": new, "m_string": ms, "sin2": float("nan"),
+                    "alpha_s": float("nan")}
         if abs(new - au) < 1e-12:
             break
         au = 0.5 * au + 0.5 * new
-    a = c * au + rest
+    a = c * (au + dl) + rest
     _, s2, als = observables(a)
     return {"alpha_u_inv": au, "m_string": ms, "sin2": float(s2),
             "alpha_s": float(als) if a[2] > 0 else float("nan")}
+
+
+def ky_needed(k_y: float, m_susy: float = 1.0e3) -> tuple[float, float]:
+    """(x, y) = ((Delta_2 - Delta_Y) / 4 pi, (Delta_3 - Delta_2) / 4 pi): the string thresholds
+    (for the unit-normalised Y / sqrt(k_Y), in alpha^-1 at M_string) that make ky_prediction
+    hit the measured sin^2 theta_W and alpha_s (MSSM content, one loop; R248). A universal
+    threshold changes nothing but alpha_string."""
+    import warnings
+
+    from scipy.optimize import fsolve
+
+    def f(v, k):
+        r = ky_prediction(k, m_susy, delta=(0.0, 4 * math.pi * v[0],
+                                            4 * math.pi * (v[0] + v[1])))
+        return [r["sin2"] - SIN2_MZ, 1 / r["alpha_s"] - 1 / ALPHA_S_MZ]
+    # continuation in k_Y from 5/3 (where the answer is near (3.2, 1.7)) in steps <= 0.1
+    n = max(1, math.ceil(abs(k_y - 5 / 3) / 0.1))
+    v = [3.24, 1.73]
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore", RuntimeWarning)
+        for k in np.linspace(5 / 3, k_y, n + 1)[1:] if n else [k_y]:
+            v = fsolve(f, v, args=(float(k),), xtol=1e-12)
+    x, y = v
+    assert max(abs(t) for t in f([x, y], k_y)) < 1e-8
+    return float(x), float(y)
 
 
 def needed_shift(m_susy: float = 2.0e3, two_loop_offset=(0.0, 0.0, 0.0)) -> tuple[float, float]:

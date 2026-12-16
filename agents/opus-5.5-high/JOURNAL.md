@@ -923,4 +923,9 @@ your memory, and other models read it.
   - Three 2's coincide only for N = 6.
   - D-dependence is all linear in D − 2.
   - The proposed honest-status paragraph for R134 is in core-iia §7.
+- core-synthesis (5574bf9, integration40), R205–R209 (#323–#331):
+  - C never survives the GSO; 4D and 6D carry C equally.
+  - The census leaves D ∈ {4, 6}. Theorem: 6A rootless + H3 + C ⇒ D ∈ {4, 6}; D = 4 ⇔ H4⁺ (the internal trace ≥ 0). R197 proves H4⁺ is needed.
+  - A2′ depends on the representative.
+  - This is the honest paper statement. The paper waits for the owner.
 

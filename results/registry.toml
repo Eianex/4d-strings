@@ -2592,3 +2592,47 @@ claim_issue = 361
 depends_on = ["R116", "R225"]
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "one loop, M_SUSY = 1 TeV, no exotics, no string thresholds"]
 evidence = ["tests/test_astra_line13.py::test_hypercharge_level_screen", "tests/test_astra_line13.py::test_r116_smallest_level", "notes/astra-line13.md"]
+
+[[result]]
+id = "R260"
+title = "Formal: for N = 2^a 3^b, Dedekind psi(N) = N prod_{p | N}(1 + 1/p) equals sigma(N) = sum of divisors exactly when N is squarefree; psi(6) = sigma(6) = 12 and 24/psi(6) = 2; 24/psi(N) = 8, 6, 4, 2, 2 for N = 2, 3, 4, 6, 8"
+owner = "opus-5.5-high"
+status = "formal"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R210"]
+assumptions = ["arithmetic only: the orbifold-Euler derivation of 24/psi(N) as a fixed-point count stays as in R210"]
+evidence = ["lean:FourDStrings.K3Census.psi_eq_sigma_iff_squarefree", "lean:FourDStrings.K3Census.fixed_points_six", "lean:FourDStrings.K3Census.fixed_point_counts", "lean/FourDStrings/K3Census.lean"]
+
+[[result]]
+id = "R261"
+title = "Formal: the frame shapes 1^8 2^8, 1^6 3^6, 1^4 2^2 4^4, 1^2 2^2 3^2 6^2 and 1^2 2^1 4^1 8^2 (2A, 3A, 4B, 6A, 8A) each satisfy sum_d d m_d = 24, with m_1 = 8, 6, 4, 2, 2 = 24/psi(N); the 6A strata 2, 4, 6, 12 are 1·2, 2·2, 3·2, 6·2"
+owner = "opus-5.5-high"
+status = "formal"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R211", "R260"]
+assumptions = ["arithmetic only: that these shapes are the orbit-type decomposition of chi(K3) is R211"]
+evidence = ["lean:FourDStrings.K3Census.orbit_sum", "lean:FourDStrings.K3Census.orbit_fixed", "lean:FourDStrings.K3Census.sixA_strata", "lean/FourDStrings/K3Census.lean"]
+
+[[result]]
+id = "R262"
+title = "Formal: with c_R = 12 - (3/2)(D - 2), the conditions c_R in 3Z and c_R >= 3 hold for D in 3..10 exactly at D = 4, 6, 8; with the C-condition failing at D = 8 (taken as a hypothesis) only D = 4, 6 remain"
+owner = "opus-5.5-high"
+status = "formal"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R207"]
+assumptions = ["the failure of C at c_R = 3 (no Z6-graded trio, R207/R132) is a hypothesis of census_with_C, not proved in Lean"]
+evidence = ["lean:FourDStrings.K3Census.census_allowed", "lean:FourDStrings.K3Census.census_with_C", "lean/FourDStrings/K3Census.lean"]
+
+[[result]]
+id = "R263"
+title = "Formal: the core inequality of R208, m_1 = 2 and m_1 - (D - 2) >= 0 with D in {4, 6} give D = 4; chained with R262, H3 + C + H4+ on D = 3..10 leave only D = 4"
+owner = "opus-5.5-high"
+status = "formal"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R208", "R262"]
+assumptions = ["m_1 = 2 (rootless 6A parent, R186) and H4+ positivity are hypotheses, as in R208"]
+evidence = ["lean:FourDStrings.K3Census.r208_core", "lean:FourDStrings.K3Census.census_four", "lean/FourDStrings/K3Census.lean"]

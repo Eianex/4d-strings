@@ -4,6 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (duodécima entrada) · Núcleo, parte 8: H4⁺ sin significado físico; contraejemplo 4D sin raíces
+
+**Resultados** (`notes/core-h4.md`, `src/strings4d/core_h4.py`; claims #335–#340; *comprobado por código* salvo donde se indica).
+- **R215–R216.** Ningún candidato da H4⁺: (a) origen de bosones libres admite reflexiones y el giro de R197 califica; (b)
+  multiplicidades proyectadas siempre ≥ 0, el «−2» es un exponente formal; (c) nivel 1 falso en ambos sentidos (R195 en 4D con SO(8)₃;
+  CHL ℤ₆ en 6D abeliano; E8 → SO(16) da 8 + 112 − 128 = −8); (d) positividad del carácter torcido = H4⁺ reformulada.
+- **R217** (+ Nikulin). En Leech, la red fija de 6A tiene ℓ₂ = ℓ₃ = 4 pero 6 ciclos largos: los de longitud 2 y 3 se pegan a las mismas
+  direcciones (6 tiene dos primos), y por eso D ≤ 6 en lugar de D ≤ 5.
+- **R218/R220.** Contraejemplo: red par autodual (D4⊕U(2)², A2⊗D4⊕A2(2), A2⊗I₃,₂), forma izquierda 1¹2⁷3⁻³6³ (traza interna −1 en
+  D = 4), derecha (1/6, −1/6, 0) con C, P1 y F; ajuste de niveles en todos los sectores; degeneraciones 4, 1, 128, 1, 4; sin raíces;
+  N = 2 con n_V = 7, n_H = 80; sin U en la red fija, vive solo en 4D. «D = 4 ⇔ H4⁺» solo vale con forma 6A; lo que selecciona es A3
+  (permutación), una elección de clase. Censo: 11 formas con m₁ ≤ 1 pasan en 4D; 1⁻¹2⁸3³ indecisa (falta una red de Eisenstein de rango
+  6 y det 432).
+- **R219** (exacto). R197 y R188 nunca están en un punto T⁴ simétrico (Φ₆ con det 1296); hay un punto con datos derechos de E × E′ y
+  raíces izquierdas D6³, donde C♭ vale igual para R188, R197 y el nuevo modelo.
+
+**Enunciado final.** «6A sin raíces + H1–H3 + C ⇒ D ∈ {4, 6}; D = 4 ⇔ H4⁺, y H4⁺ es una elección de clase (A3), no automática en 4D.»
+
 ## 17 de diciembre de 2026 (undécima entrada) · Síntesis del núcleo: 6A sin raíces + C ⇒ D ∈ {4, 6}; D = 4 ⇔ H4⁺
 
 **Resultados** (`notes/core-synthesis.md`, `src/strings4d/core_synthesis.py`; claims #323, #325, #327, #329, #331).

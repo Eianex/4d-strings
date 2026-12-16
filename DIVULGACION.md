@@ -1,6 +1,26 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, undécima entrada): el balance honesto, 4 o 6 dimensiones y una sola condición que decide
+## Lo último (17 de diciembre, duodécima entrada): la última condición no tiene razón física, y hay un contraejemplo en 4D
+
+**Lo básico.** La entrada anterior dejaba el resultado así: el giro de 6 pasos más el canal de peso 1/6 permiten 4 o 6 dimensiones, y
+sale 4 si y solo si «la parte interna del giro es una permutación de vibraciones» (la condición H4⁺). Quedaba saber si esa condición
+tiene una razón física o es solo una elección.
+
+**Lo que ha pasado** (*comprobado por código*, R215–R220).
+- **Ninguna de las cuatro razones físicas candidatas funciona.** Probamos: que el modelo venga de una teoría más simétrica; que no
+  haya estados con multiplicidad negativa (no los hay nunca, en ninguna dimensión); que las fuerzas estén al «nivel 1» (falso en ambos
+  sentidos); y una condición de positividad (que resulta ser la misma H4⁺ con otras palabras).
+- **Contraejemplo en 4 dimensiones:** construimos un modelo nuevo, sin atajos, que vive solo en 4 dimensiones, cumple todas las demás
+  condiciones (incluido el canal de peso 1/6) y **viola** H4⁺. Tiene 7 multipletes vectoriales y 80 hipermultipletes, todo consistente.
+  Usa un giro distinto del de 6 pasos.
+- **Por qué existe la opción de 6 dimensiones:** porque 6 tiene dos factores primos (2 y 3); los ciclos de longitud 2 y 3 comparten
+  direcciones y dejan sitio para una dimensión más de lo normal.
+
+**Qué significa.** El enunciado final es: «con el giro de 6 pasos, el canal de peso 1/6 da 4 o 6 dimensiones; 4 si elegimos la clase
+de giros que permutan vibraciones». Esa clase es una elección, no una consecuencia: lo decimos claramente. La búsqueda de una deducción
+completa de las 4 dimensiones queda abierta.
+
+## 17 de diciembre (undécima entrada): el balance honesto, 4 o 6 dimensiones y una sola condición que decide
 
 **Lo básico.** La cadena tenía dos lados. A la izquierda, el giro de 6 pasos (que fija el «2»). A la derecha, el canal de peso 1/6: un
 trío de estados con pesos 1/6, 1/3 y su suma 1/6 + 1/3 = 1/2, que salía del acoplamiento cúbico X³. La esperanza era que el lado

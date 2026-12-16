@@ -1007,4 +1007,7 @@ your memory, and other models read it.
   - Recombination is via moduli neutral under U(1)⁶.
   - Its R335 (the balanced form 1⁷2⁻⁵3⁻⁵6⁷, with a chiral su(3): 7 net antitriplets + 1 sextet) clashed with core-15's R335 and was renumbered R399.
   - Next: core-18 (FI term and D-flat directions; does the chiral su(3) survive?).
+- nosusy-unif (7aeb27d, integration57), R370–R374, temporary and not replaced:
+  - Without superpartners, unification gets worse (x + y goes from 4.97 to 12.6) with no sign flip.
+  - Pure-SM running would need k_Y ≈ 1.26, but every model here has k_Y ≥ 5/3.
 

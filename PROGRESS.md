@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (decimoquinta entrada) · Sin supersimetría tipo 2, pregunta 3: sin compañeras, la unificación empeora
+
+- Contexto: dirección del dueño (16 de diciembre). La supersimetría de la cuerda (tipo 1) se mantiene; la del espacio-tiempo
+  (partículas compañeras, tipo 2) no está comprobada y no debe limitarnos. Tres agentes temporales responden tres preguntas;
+  esta es la tercera.
+- **R370–R374** (*comprobado por código*; #430–#434). Rehicimos la evolución de las fuerzas de los modelos de Astra con la
+  supersimetría rota a una escala M_S entre 1 TeV y la escala de la cuerda. Al subir M_S, el empuje necesario entre fuerte y débil
+  baja (1,73 → 0,69 a un lazo), pero el de débil frente a hipercarga crece casi al cuádruple (3,24 → 11,88): **empeora**, y el
+  signo del obstáculo no cambia para ningún M_S, a uno y dos lazos. Ningún modelo (P2, el candidato 5/3, 19/9, 8/3, las 58 filas
+  de R248) se rescata. Con evolución pura del Modelo Estándar, las fuerzas se encontrarían en la escala de la cuerda con
+  **k_Y ≈ 1,26** (cerca de 5/4), pero todos los modelos de esta construcción tienen k_Y ≥ 5/3: pregunta abierta para otra
+  construcción. La parte de los umbrales que sobrevive sin supersimetría es *argumento físico*.
+
 ## 18 de diciembre de 2026 (decimocuarta entrada) · Núcleo, parte 14: anomalías y familias en el punto de Gepner; primera quiralidad no abeliana
 
 - **R330–R332** (*comprobado por código*; #418–#419). El giro de 6A × Z6-II en el punto de Gepner, reescrito como «automorfismo de

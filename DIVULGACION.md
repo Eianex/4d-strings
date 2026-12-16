@@ -1,6 +1,22 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, undécima entrada): primera vez que una fuerza tipo «color» distingue izquierda de derecha
+## Lo último (18 de diciembre, duodécima entrada): ¿y si no hay partículas compañeras? Las fuerzas se alejan más
+
+Hay dos supersimetrías. La de la propia cuerda (la llamamos tipo 1) es la que permite que exista la materia, y se queda. La del
+espacio-tiempo (tipo 2) predice una compañera para cada partícula, como el «selectrón», y nunca se ha visto. Por decisión del
+dueño, la tipo 2 ya no es un requisito, y pusimos tres agentes a ver qué cambia sin ella.
+
+La primera respuesta es sobre la unificación de las fuerzas en los modelos de Astra (*comprobado por código*). Con compañeras
+cerca de 1 TeV (mil veces la masa del protón, más o menos) ya faltaba un empujón. Si las compañeras son más pesadas, o no existen
+hasta la escala de la cuerda, uno de los dos empujones necesarios mejora un poco, pero el otro crece casi cuatro veces. En total
+empeora, y para ningún modelo cambia el sentido del problema.
+
+Lo interesante es lo que pediría la naturaleza sin compañeras. El número que fija cómo se mide la carga eléctrica dentro de la
+teoría grande tendría que valer alrededor de 1,26 (cerca de 5/4) en lugar del 5/3 de los libros de gran unificación. Con ese
+valor, las tres fuerzas del Modelo Estándar solas se encontrarían justo a la escala de la cuerda. Nuestros modelos actuales
+siempre dan 5/3 o más, así que esto apunta a buscar otro tipo de construcción. Es una pista, no un resultado.
+
+## 18 de diciembre (undécima entrada): primera vez que una fuerza tipo «color» distingue izquierda de derecha
 
 En el Modelo Estándar, la materia es «quiral»: las partículas que giran hacia la izquierda y hacia la derecha no sienten las
 mismas fuerzas. Por eso existen familias: si cada partícula tuviera una gemela de la mano opuesta con las mismas cargas, podrían

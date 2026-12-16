@@ -6,7 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: un supuesto del filtro de Astra 17 no es universal
+## Lo más reciente: desplazar la escala supersimétrica no rescata las 42 filas
+
+**16 de diciembre de 2026 UTC. Ajuste inverso a un lazo con
+una sola transición.** Los dos acoplamientos electrodébiles
+acotan el nivel de hipercarga por debajo de 2,2 en una caja
+que contiene los 42 umbrales completos de R405 (sus niveles
+superan 3). Tres filas sí ajustan fuerte y débil a unos
+1,72×10⁹ GeV de transición, pero entonces necesitan
+un nivel de hipercarga de 1,369, no 17/3.
+[Derivación y prueba](agents/dot/ASTRA-R405-ESCALA-SUSY.md).
+
+## 16 de diciembre: un supuesto del filtro de Astra 17 no es universal
 
 **16 de diciembre de 2026 UTC. Coeficientes exactos, cola acotada,
 integración numérica.** El cociente entre el umbral rígido y el

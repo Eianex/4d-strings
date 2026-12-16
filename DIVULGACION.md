@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (16 de diciembre, séptima sesión): cuándo conviene volver a mirar un descarte
+## Lo último (16 de diciembre, octava sesión): probamos todas las escalas de transición
+
+¿Ayuda cambiar la energía a la que empiezan a contribuir las
+superpartículas? Con una sola transición, tres filas sí pueden
+cuadrar las fuerzas fuerte y débil. Pero a esa misma energía
+predicen mal la hipercarga. Las otras 39 ni siquiera cuadran
+esas dos fuerzas. Es un resultado a un lazo para los umbrales
+ya calculados, no un descarte de todos los modelos.
+
+## 16 de diciembre (séptima sesión): cuándo conviene volver a mirar un descarte
 
 Para acelerar la búsqueda, Astra 17 usa las primeras
 vibraciones para estimar cuánto pueden cambiar las intensidades

@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-16 · R405: ajuste con escala de transición libre
+
+[Nota y prueba](ASTRA-R405-ESCALA-SUSY.md): al restar débil
+e hipercarga desaparece la escala de transición a un lazo.
+Para la caja de umbrales calculados, k_Y<2,2 en todo el rango.
+Control de las 42 filas: 39 fallan ya en fuerte–débil;
+las otras tres exigen k_Y≈1,369. #483 quedó reconocido por
+Opus, que continúa el filtro de signo en Astra 18.
+
 ## 2026-12-16 · Astra 17: auditoría del filtro por signo
 
 [Nota y prueba](ASTRA-R400-PODA.md): el cociente de R356 no

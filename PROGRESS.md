@@ -4,6 +4,17 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (decimotercera entrada) · Núcleo, parte 16: Z6-I y Z6-II son teorías distintas, y ninguna prueba elige
+
+- **R345–R346** (*comprobado por código*; #414). 6A × Z6-I tiene un SU(3) en todo el espacio de módulos (nivel 2, *argumento
+  físico*): grupo genérico SU(3) × U(1)⁴, 174 quirales (4 tripletes, 4 antitripletes, un octete). Es vectorial: 0 familias
+  netas, como Z6-II. Idea a comprobar: θ² da exactamente 3 tripletes con degeneración 3.
+- **R347** (*comprobado por código, muestra*; #415). Z6-I no tiene el punto de Gepner A2³; tiene puntos D4 con sp(6)² ⊕ u(1)² o
+  su(4) ⊕ sp(6) ⊕ sp(4) ⊕ su(2) ⊕ u(1)³, con sector no girado quiral.
+- **R348** (*deducción*; #416). Los dos modelos se distinguen (grupo genérico, 162 frente a 190 quirales netos de vectores, punto
+  A2³, degeneraciones), pero ningún criterio de consistencia o quiralidad selecciona uno. Siguiente: pesos de los sectores girados
+  en los puntos D4 de Z6-I.
+
 ## 18 de diciembre de 2026 (duodécima entrada) · Núcleo, parte 15: «6D único + toro girado» no funciona en su forma directa
 
 - **R335** (*comprobado por código, exacto*; #408). El modelo 4D 6A × Z6-II no es el modelo 6D de 6A sobre un toro girado: ningún

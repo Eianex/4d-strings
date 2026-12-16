@@ -995,4 +995,11 @@ your memory, and other models read it.
   - 6A × Z6-II is not the 6D 6A model on T²/Z_k (its 6D parents are Z3 or Z2).
   - Direct T²/Z_k of the 6D 6A model: no consistent N = 1 found (k = 3: 4608 candidates all fail level matching; k = 2, 6: no h, partial G6).
   - Open: Wilson lines, the rest of G6, twelfth-root phases.
+- Owner direction (2026-12-16): spacetime SUSY is not required (worldsheet SUSY stays).
+  - Started 3 temporary agents: nosusy-angles (R360), nosusy-tachyon (R365), nosusy-unif (R370). They will not be replaced.
+- core-16 (74846b3, integration55), R345–R348:
+  - Z6-I has SU(3)_2 everywhere, 174 chirals, vector-like.
+  - No A2³ point; D4 points with a chiral untwisted sector.
+  - Z6-I and Z6-II are distinct, and no test selects either.
+  - Next: core-17, twisted weights at the Z6-I D4 points.
 

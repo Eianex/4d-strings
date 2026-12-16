@@ -1,6 +1,18 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, novena entrada): ¿6 dimensiones con 2 enrolladas? Por ahora, no de la forma directa
+## Lo último (18 de diciembre, décima entrada): las dos maneras de girar dan mundos distintos
+
+Teníamos dos maneras de girar los tres planos escondidos que conservan una supersimetría: la nuestra, (1/6, 1/3, −1/2), y otra,
+(1/6, 1/6, −1/3). Ahora hemos calculado qué partículas salen de la segunda (*comprobado por código*).
+
+Son mundos claramente distintos. En el segundo aparece siempre, en cualquier tamaño de las dimensiones escondidas, una fuerza
+del tipo SU(3), el mismo tipo de grupo que la fuerza fuerte que une los quarks. Hay partículas con «tres colores» (tripletes),
+igual que los quarks. Pero, como en el primer modelo, cada partícula viene con su opuesta, así que no salen familias netas.
+
+Un detalle curioso, todavía por comprobar: uno de los sectores da exactamente 3 tripletes y aparece 3 veces. Lo siguiente es
+mirar los puntos especiales del segundo modelo, donde la materia sí distingue izquierda de derecha.
+
+## 18 de diciembre (novena entrada): ¿6 dimensiones con 2 enrolladas? Por ahora, no de la forma directa
 
 La idea era atractiva. En 6 dimensiones nuestro patrón 6A es el único posible. Si enrollamos 2 de esas dimensiones en una
 superficie diminuta (como la piel de un donut) y la doblamos sobre sí misma con un giro, quedarían 4 dimensiones grandes.

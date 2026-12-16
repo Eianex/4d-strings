@@ -2592,3 +2592,51 @@ claim_issue = 361
 depends_on = ["R116", "R225"]
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "one loop, M_SUSY = 1 TeV, no exotics, no string thresholds"]
 evidence = ["tests/test_astra_line13.py::test_hypercharge_level_screen", "tests/test_astra_line13.py::test_r116_smallest_level", "notes/astra-line13.md"]
+
+[[result]]
+id = "R245"
+title = "With the copy-1 shift fixed at 000123 (all 16172 points of R112/R116), SU(3)_c and both visible SU(2)s sit in one SO(10) (40 roots, dim 45) of the <g^3> N = 2 theory at every point: plane 2 gives Delta_3 - Delta_2 = 0 for every visible reading (all k_Y, also with hidden groups broken); the b' of that SO(10) depends on the hidden shifts (0, -8/3, 8 seen)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 385
+depends_on = ["R241", "R231", "R116"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "checked at three points; the root statement holds because copy-1 roots only see the copy-1 shift"]
+evidence = ["tests/test_astra_line14.py::test_visible_pair_always_in_one_so10", "notes/astra-line14.md"]
+
+[[result]]
+id = "R246"
+title = "Three families with colour or weak SU(2) from other copies: counting net (3,2) for every SU(3) x SU(2) pair of unbroken factors in 2867 points (all 389 with y0 = 0, a random 16.5 % of the rest) gives 1202 new pairs with exactly 3 families in 551 points, of every copy kind; colour and weak share a <g^3> factor in 14 of the 572 pairs that went through stage 2"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 386
+depends_on = ["R245", "R116", "R114"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "partial scan (seed 20261216); copy-0 minuscule images skipped (R117, R240)", "simple SU(3) and SU(2) factors only"]
+evidence = ["tests/test_astra_line14.py::test_hidden_three_family_pairs", "tests/test_astra_line14.py::test_scan_summary", "tests/test_astra_line14.py::test_pair_counts_reproduce_visible_families", "notes/astra-line14.md"]
+
+[[result]]
+id = "R247"
+title = "36 of the 572 new three-family pairs (27 points, all with copy 0 shifted) admit an exact SM hypercharge with every other factor unbroken, all with colour and weak in different <g^3> factors; k_Y in {23/12, 2, 8/3, 19/6, 10/3, 11/3, ...}, never 5/3; none of the 72 pairs with y0 = 0 (D-stage obstruction)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 387
+depends_on = ["R246", "R115"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "complete staged search with first-moment cuts; 3 of 572 searches hit the node limit", "the all-broken search is out of reach (more than 15 min per pair)"]
+evidence = ["tests/test_astra_line14.py::test_new_hypercharge_live", "tests/test_astra_line14.py::test_hidden_pair_has_no_kept_hypercharge", "tests/test_astra_line14.py::test_scan_summary", "notes/astra-line14.md"]
+
+[[result]]
+id = "R248"
+title = "Unification screen of the 58 (pair, Y) of R247 with exact b' of both planes: colour-SU(6)/weak-SO(10) gets plane-2 b'_3 - b'_2 = +8 (right sign) but plane 3 -6 and b'_2 - b'_Y < 0; colour-SU(6)/weak-SU(2) gets 0 (or -32) and 0; needed thresholds grow with k_Y (x = 3.24 at 5/3, 7.00 at 2); no row fits with X_2, X_3 >= 2.07 (negative result)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 388
+depends_on = ["R247", "R230", "R233", "R242"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "one loop, MSSM content, M_SUSY = 1 TeV", "the fit uses the geometric reference Delta = b'_2 X_2 + b'_3 X_3 (no T moduli here; true constants uncomputed)"]
+evidence = ["tests/test_astra_line14.py::test_unification_screen", "tests/test_astra_line14.py::test_needed_thresholds_grow_with_ky", "tests/test_astra_line14.py::test_best_plane2_split", "notes/astra-line14.md"]

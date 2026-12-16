@@ -1,6 +1,28 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, novena entrada): la regla de K3 traducida a otra teoría de cuerdas cuenta puntos fijos, pero no dimensiones
+## Lo último (17 de diciembre, décima entrada): la regla de partida cuenta los puntos fijos de K3
+
+**Lo básico.** Nuestra regla de partida era D = 2 + 24/(suma de los divisores de N). Para N = 6, los divisores son 1, 2, 3 y 6, que
+suman 1 + 2 + 3 + 6 = 12; entonces 24/12 = 2 y D = 2 + 2 = 4. El 24 venía de las 24 vibraciones transversas de la cuerda (26 − 2 = 24).
+Pero 24 también es el «número de Euler» de la superficie K3: una cuenta de sus agujeros con signo, 1 + 22 + 1 = 24.
+
+**Lo que ha pasado** (*comprobado por código* y bibliografía, R210–R214).
+- **La regla tiene un significado geométrico:** si una simetría de orden N de K3 tiene la propiedad de que, al «doblar» K3 por cada
+  parte de la simetría, vuelve a salir una K3, entonces el número de puntos que deja quietos es exactamente 24 dividido por (N por
+  (1 + 1/p) para cada primo p que divide a N). Para N = 6: 6 × (1 + 1/2) × (1 + 1/3) = 6 × 3/2 × 4/3 = 12, igual que la suma de
+  divisores, y 24/12 = 2 puntos fijos. Así que nuestra regla de partida **cuenta los puntos fijos de una simetría de K3**.
+- **La forma 1²2²3²6² es cómo se reparte el 24 de K3:** 2 puntos fijos, más 2 órbitas de 2 puntos, 2 de 3 y 2 de 6:
+  2 × 1 + 2 × 2 + 2 × 3 + 2 × 6 = 2 + 4 + 6 + 12 = 24.
+- **Tres «doses» distintos coinciden solo para el 6:** el número de puntos fijos, un número universal de K3 (2) y un peso que aparece
+  al contar agujeros negros cargados (2). La razón es que para el 6 cada punto fijo aporta exactamente 1, porque la distancia entre 1 y
+  un giro de 60° en el círculo unidad es 1 (el lado de un hexágono regular es igual a su radio).
+- **Pero nada de esto depende de D:** todas estas cantidades son iguales en 4, 5 y 6 dimensiones. Lo que sí cambia con D es lineal en
+  D − 2, así que cualquier condición que dé D = 4 es nuestro supuesto con otras palabras.
+
+**Qué significa.** Es un resultado bonito y limpio: la regla de los divisores tiene una geometría detrás (los puntos fijos de K3). Pero
+el paso «2 puntos fijos = 2 direcciones transversas» sigue siendo una elección. No hemos encontrado ningún mecanismo que la imponga.
+
+## 17 de diciembre (novena entrada): la regla de K3 traducida a otra teoría de cuerdas cuenta puntos fijos, pero no dimensiones
 
 **Lo básico.** Hay «dualidades» en teoría de cuerdas: dos teorías que parecen distintas describen la misma física. Una famosa dice que
 una cuerda heterótica sobre un toro de 4 dimensiones equivale a otra cuerda (llamada IIA) sobre la superficie K3. Al traducir nuestra

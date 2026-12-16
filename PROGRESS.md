@@ -4,6 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (séptima entrada) · Línea de Astra, parte 9: vacío en P2 con todas las exóticas fraccionarias masivas
+
+**Resultados** (`notes/astra-line9.md`, `src/strings4d/exotic_masses.py`; claims #301–#305; *comprobado por código*).
+- **R118.** Los recuentos 276/48 de R116 son reproducibles (2436 registros en `tests/data/r116_candidates.txt`; test rápido y lento).
+  Corrección: en (s, t) = (−3, −3) hay 36 puntos (72 lecturas).
+- **R119.** En P2, mientras la SU(2) extra, la SU(2) oculta o cualquiera de las dos SU(4) ocultas siga sin romper, hay estados que no
+  pueden ganar masa: hay que romper las cuatro; SO(8) puede quedarse. La SU(2) extra es simetría de familia solo en parte.
+- **R175.** Vacío en P2 con 33 vevs (Y = 0, singletes del SM y de SO(8)): términos D nulos con el FI anómalo cancelado, sin fuentes F
+  hasta grado 4, las 112 parejas fraccionarias (72 + 8 + 32) masivas con términos de grado ≤ 8. Ligeros: 3 familias, un par de Higgs
+  (un H_u sin término de masa hasta grado 8) y un par extra de dobletes de quark con carga entera.
+- **R176.** Los 12 puntos con copia 0 sin desplazar y k_Y = 5/3 tienen la misma estructura que P2 (vacío no buscado en los otros 11).
+- **R177.** Sin Yukawa del top a orden 3; en el vacío R175 aparece a grado 4 con una inserción de vev (supresión por un cociente
+  vev/escala de cuerda; coeficientes sin calcular).
+- Límites: reglas de selección sin las de puntos fijos; coeficientes genéricos; planitud F solo hasta grado 4; búsqueda voraz
+  aleatoria.
+
+**Siguiente.** Planitud F a grado 5–6 con búsqueda local; levantar el par extra de dobletes; un punto de cada variante de exóticas.
+
 ## 17 de diciembre de 2026 (sexta entrada) · Padre sin raíces (Leech): m₁ invariante, pero A2 sigue siendo una elección
 
 **Resultados** (`notes/rootless-6a.md`; claims #306–#310).

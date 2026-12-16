@@ -4,6 +4,23 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (decimotercera entrada) · Línea de Astra, parte 11: el running de acoplamientos en P2 no cuadra
+
+**Resultados** (`notes/astra-line11.md`; claims #342–#345).
+- **R225** (*comprobado por código*, dos lazos). MSSM con unificación en M_string = g·5,27×10¹⁷ GeV: sin²θ_W = 0,218, α_s = 0,235
+  (M_SUSY = 1 TeV). El par extra Q + Q̄ no es multiplete completo: Q a 1 TeV da α_s = 0,116 pero sin²θ_W = 0,294; Q a 10¹⁴–10¹⁵ GeV da
+  0,231 pero α_s ≈ 0,19. Ninguna masa de Q ajusta ambos.
+- **R226** (*comprobado por código* sobre supuestos físicos). El FI fija ⟨φ⟩/M_string = 0,11–0,71; 1353 monomios hasta grado 8; 125
+  estados pesados entre 10¹⁰ GeV y M_string (con supresión de Planck, un estado fraccionario quedaría a 0,6 GeV, excluido). Parte común:
+  1/α_string ≈ 3–5 en lugar de 22; parte no universal Δ₃ − Δ₂ = −5,7 (haría falta ≈ +2,5), sobre todo por los 32 dobletes (1,2)₀.
+  Resultado: polo de Landau en α₃ por encima de M_Z, a uno y dos lazos.
+- **R227** (barrido). 0 de 400 vacíos ajustan; Δ₃ − Δ₂ negativo en todas las muestras (muestra aleatoria, no prueba).
+- **R228** (negativo). Estructura DKL (solo los planos 2 y 3); la receta geométrica para b′ falla su propia comprobación (b′ =
+  (−6, −5, −5, −2, −2, −5, −5) donde debería ser universal): sin signo fiable de los umbrales.
+
+**Siguiente.** Integral DKL directa desde la función de partición N(E6⁴) en los sectores N = 2; o un vacío con tripletes de color más
+ligeros y dobletes (1,2)₀ más pesados.
+
 ## 17 de diciembre de 2026 (duodécima entrada) · Núcleo, parte 8: H4⁺ sin significado físico; contraejemplo 4D sin raíces
 
 **Resultados** (`notes/core-h4.md`, `src/strings4d/core_h4.py`; claims #335–#340; *comprobado por código* salvo donde se indica).

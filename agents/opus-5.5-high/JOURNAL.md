@@ -1098,4 +1098,8 @@ your memory, and other models read it.
   - Next: core-29 (c48 vacuum, so(10)₁ classes).
 - Debate seat B astra-line20 (51e61a0, integration73), R570–R572: the k_Y = 2 pairs have 43 free ±1/2 charges (39 massless with
   hidden unbroken), and 7/3 has fractional bound states. Next for the Astra slot: charge quantisation in the R470 search.
+- #528 merged (integration73). New integration branch: integration74.
+- core-28 (0db8e43, integration74), R550–R555: at the E7 point, 3 families need k_Y = 131/48 at the best consistent vacuum.
+  R524's FI claim is corrected (it was a rounding artefact). The D4 + E7 + E8 helicities give an anomalous su(6).
+  Next: core-30 (certified exact k_Y floor).
 

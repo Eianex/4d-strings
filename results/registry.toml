@@ -2648,3 +2648,26 @@ date = "2026-12-16"
 depends_on = ["R219"]
 claim_issue = 339
 evidence = ["tests/test_verify_h4.py::test_r219_phi6_determinant", "notes/verify-h4.md"]
+
+[[result]]
+id = "R300"
+title = "Special points of R220's moduli. Vector moduli (right 2-plane N in P1): roots of M = Gamma ∩ (P1+P2) orthogonal to N fold to long (b = 0) and short (b.b = 1, paired by g) roots; extra theta^2 momenta of M* have norm 4/3. In every point found dV = long + short roots, dH = short roots, so n_H - n_V drops by the long roots (Coulomb branch, not Higgs pairs). Rank-6 points found: SO(8) x SU(3)' (dV 30, dH 6), SU(2)^3 x Sp(6) (24, 12), SU(2)^6 (12, 0); search, not a classification. Hyper moduli: the construction point (right 4-plane = A2(-1)^2 of P6) is special: 72 roots = D4^3, g = Coxeter element on each D4, 12 orbits of 6 give 12 vectors + 12 hypers (n_V = 19, n_H = 92, n_H - n_V = 73 unchanged): full Higgs pairs"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220", "R265"]
+claim_issue = 340
+assumptions = ["standard (NSV) lift: invariant combinations of g-orbits carry no extra phase since lambda.g lambda is even and the lift has order 6", "theta^2 counting convention of R220: (theta^2 + theta^4)/2 bosonic states, 2 per hypermultiplet", "U(1)^12 abelian at the construction point by Kostant (lift of a Coxeter element), not checked by code"]
+evidence = ["tests/test_r220_points.py::test_construction_point_is_a_higgs_point", "tests/test_r220_points.py::test_vector_moduli_points", "notes/r220-points.md"]
+
+[[result]]
+id = "R301"
+title = "Recheck of R219's right A2(-1)^2 point in the 6D model (R197): the g-stable N = A2(-1)^2 from the R219 search box is saturated, N^perp ∩ Gamma has rank 20 and det 9, and its 180 roots form D6^3 (three components of 60 roots, rank 6). All 402 g-stable det-9 choices of N in the same search box give the same left lattice. CONFIRMED (6D; the 4D case also depends on the invariant right 2-plane and was not checked)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R219"]
+claim_issue = 339
+evidence = ["tests/test_r220_points.py::test_r219_d6_cubed_point", "notes/r220-points.md"]

@@ -1,6 +1,6 @@
 """What is H4+? Meaning, counterexample census and the Gepner-point caveat of R206.
 
-Author: opus-5.5-high (2026-12-16). Note: notes/core-h4.md (R215-R219).
+Author: opus-5.5-high (2026-12-16). Note: notes/core-h4.md (R215-R220).
 
 The honest theorem of R208 is: 6A rootless + H3 + C => D in {4, 6}, and D = 4 <=> H4+, where
 H4+ says Tr(g | internal left weight-one currents) = m_1 - (D - 2) >= 0. This module checks:
@@ -10,10 +10,11 @@ H4+ says Tr(g | internal left weight-one currents) = m_1 - (D - 2) >= 0. This mo
    * twining characters 1/eta_pi(tau) (untwisted, g inserted) and twisted Fock spaces
      prod_d eta(tau/d)^{-m_d} for the internal shape 1^{4-D} 2^2 3^2 6^2;
    * traces of gauge shifts of E8 on its 248 currents (level-one groups with negative trace).
-2. Decompactification bound versus H4+ (R216): for the Leech lattice and the powers of 6A, the
-   p-ranks l_p of the fixed lattice; "maximal D" gives D - 2 <= sum m_d - max_p l_p, H4+ gives
-   D - 2 <= m_1 = sum m_d - (number of cycles of length > 1).
-3. Census of generalised left shapes in D = 4 with right twist (1/6, -1/6, 0) (R217).
+2. Why D = 6 exists (R217): Nikulin's condition rank(I) >= l(I) on the invariant lattice gives
+   2D <= (number of cycles) + 8 - l(I) for the right twist (1/6, -1/6, 0); on Leech, 6A has
+   l_2 = l_3 = 4 < 6 long cycles (the 2- and 3-glue share directions), so D = 6 is allowed.
+3. Census of generalised left shapes in D = 4 with right twist (1/6, -1/6, 0) (R218), and an
+   explicit rootless D = 4 model with left trace 1 (R220).
 4. The R188 / R197 lattices are never at a symmetric T^4 point (R218): the Phi6 part has
    determinant 1296, but a right-moving A2(-1)^2 point exists.
 
@@ -205,6 +206,7 @@ MODEL_TABLE = [
     ("CHL Z6 Leech (R187)", 6, True, -2, False, "U(1)^n", False, True, "R186, R187"),
     ("R188 / R195", 4, True, 0, True, "U(1)^8", False, True, "R195, R196, R197"),
     ("R197", 6, True, -2, False, "SO(8) level 3", True, True, "R197"),
+    ("R220 (this note)", 4, True, -1, False, "U(1)^8", False, None, "R220"),
 ]
 
 
@@ -230,9 +232,17 @@ def long_cycles(frame: dict[int, int]) -> int:
     return sum(m for d, m in frame.items() if d > 1)
 
 
+def max_dim_r188_class(cycles: int, ell: int) -> int:
+    """Largest D allowed by Nikulin's necessary condition rank(I) >= l(I) for the invariant
+    lattice I of a model with right twist (1/6, -1/6, 0, ...): in D dimensions I has signature
+    (cycles - (D - 2), 6 - D), so rank(I) = cycles + 8 - 2D >= l(I)."""
+    return (cycles + 8 - ell) // 2
+
+
 def leech_power_table() -> list[dict]:
-    """For g = 6A in M24 (on Leech) and its powers g^2 (1^6 3^6), g^3 (1^8 2^8): the cycle data,
-    the p-ranks of the fixed lattice, and the two bounds on D - 2."""
+    """For g = 6A in M24 (on Leech) and its powers g^2 (1^6 3^6), g^3 (1^8 2^8): the cycle data
+    and the p-ranks l_p of the fixed lattice, compared with the number of cycles of length
+    divisible by p and with the number of long cycles (length > 1)."""
     from strings4d.leech import ELEMENT_6A, cycle_shape, fixed_sublattice, gram, leech_basis, power
 
     b = leech_basis()
@@ -242,16 +252,13 @@ def leech_power_table() -> list[dict]:
         fr = cycle_shape(el)
         fix = fixed_sublattice(b, el)
         gm = sp.Matrix(gram(fix))
-        ells = {p: p_rank(gm, p) for p in (2, 3)}
-        cycles = sum(fr.values())
         rows.append({
             "k": k,
             "frame": fr,
-            "cycles": cycles,
+            "cycles": sum(fr.values()),
             "long": long_cycles(fr),
-            "ell": ells,
-            "bound_max_D": cycles - max(ells.values()),
-            "bound_H4": fr.get(1, 0),
+            "ell": {p: p_rank(gm, p) for p in (2, 3)},
+            "divisible": {p: sum(m for d, m in fr.items() if d % p == 0) for p in (2, 3)},
         })
     return rows
 
@@ -480,3 +487,165 @@ def tensor_family_fails() -> bool:
         if sorted(int(snf[i, i]) for i in range(3)) != [1, 1, 4]:
             return False
     return found > 0
+
+
+# ------------------------------------- R220: a rootless D = 4 model with negative internal trace
+
+TRACE_ONE_FRAME = {1: 1, 2: 7, 3: -3, 6: 3}
+
+
+def glue_blocks(bl: dict, plan: tuple) -> dict:
+    """Glue blocks {name: (Gram, g)} along plan = ((src, p, tgt), ...) by g-equivariant
+    anti-isometries of the p-parts of the discriminant groups (as rootless_six_a)."""
+    import math
+
+    from strings4d.leech import _int_row_reduce
+    from strings4d.rootless_six_a import Disc, anti_isometry
+
+    names = list(bl)
+    sizes = [bl[n][0].shape[0] for n in names]
+    offs = dict(zip(names, np.cumsum([0, *sizes[:-1]]).tolist(), strict=True))
+    total = sum(sizes)
+    gtot = sp.diag(*[bl[n][0] for n in names])
+    rtot = sp.diag(*[bl[n][1] for n in names])
+    discs = {n: Disc(*bl[n]) for n in names}
+    rows = []
+    for src, p, tgt in plan:
+        phi = anti_isometry(discs[src], discs[src].p_part(p), discs[tgt], discs[tgt].p_part(p), p)
+        assert phi is not None, (src, p, tgt)
+        for x, y in phi.items():
+            row = [F(0)] * total
+            for i, v in enumerate(x):
+                row[offs[src] + i] = v
+            for i, v in enumerate(y):
+                row[offs[tgt] + i] = v
+            rows.append(row)
+    den = 1
+    for row in rows:
+        for v in row:
+            den = math.lcm(den, v.denominator)
+    gens = [[den * int(i == j) for j in range(total)] for i in range(total)]
+    gens += [[int(v * den) for v in row] for row in rows]
+    h, _, rank = _int_row_reduce(gens)
+    assert rank == total
+    basis = sp.Matrix(h[:total]) / den
+    return {"gram": basis * gtot * basis.T, "g": basis * rtot * basis.inv()}
+
+
+@cache
+def trace_one_blocks() -> dict:
+    """P1 = D4 + U(2)^2 (g = 1, signature (6, 2)); P2 = A2 x D4 + A2(2) (g = -1, rank 10,
+    minimum 4); P6 = A2 x I_{3,2} (g = 60-degree rotation, signature (6, 4)). Glue: P2-P6 along
+    the 3-parts (both g = -1), P2-P1 along the 2-parts."""
+    from strings4d.rootless_six_a import A2, D4, R60, U, kron
+
+    return {
+        "P1": (sp.diag(D4, 2 * U, 2 * U), sp.eye(8)),
+        "P2": (sp.diag(kron(A2, D4), 2 * A2), -sp.eye(10)),
+        "P6": (kron(A2, sp.diag(1, 1, 1, -1, -1)), kron(R60, sp.eye(5))),
+    }
+
+
+@cache
+def trace_one_model() -> dict:
+    return glue_blocks(trace_one_blocks(), (("P2", 3, "P6"), ("P2", 2, "P1")))
+
+
+def trace_one_checks() -> dict:
+    """Even self-dual Gamma^{22,6}, g of order 6 with char poly (x-1)^8 (x+1)^10 Phi6^5 (left
+    1^1 2^7 3^-3 6^3 with the 2 transverse directions, right (x-1)^2 Phi6^2 = (1/6, -1/6, 0)),
+    level matching in all sectors, NSV degeneracies, even lambda.g^3 lambda, rootless rigid part."""
+    from strings4d.k3_narain import right_energies
+    from strings4d.lattice_lift import integer_kernel
+    from strings4d.rootless_six_a import Disc, count_short, signature
+
+    m = trace_one_model()
+    gm, r = m["gram"], m["g"]
+    n = gm.shape[0]
+    one = sp.eye(n)
+    out = {
+        "integral": all(v.is_integer for v in gm),
+        "even": all(int(gm[i, i]) % 2 == 0 for i in range(n)),
+        "det": int(gm.det()),
+        "signature": signature(gm),
+        "isometry": all(v.is_integer for v in r) and r * gm * r.T == gm,
+        "order": next(k for k in range(1, 13) if r**k == one),
+        "charpoly": sp.factor(r.charpoly(X).as_expr()),
+    }
+    sectors = []
+    for k in range(1, 6):
+        nk = 6 // gcd(6, k)
+        ker = integer_kernel(r**k - one)
+        ik = ker * gm * ker.T
+        d = Disc(ik)
+        p = sp.Poly((r**k).charpoly(X).as_expr(), X)
+        while p.eval(1) == 0:
+            p = sp.Poly(sp.quo(p.as_expr(), X - 1), X)
+        el = vacuum(TRACE_ONE_FRAME, k)
+        sectors.append({
+            "k": k,
+            "E_L": el,
+            "vacuum_ok": all((nk * (el - e)).denominator == 1 for e in right_energies(k)),
+            "momenta_ok": all((nk * d.q(y) / 2).denominator == 1 for y in d.elements),
+            "D2": F(abs(int(p.eval(1))), abs(int(ik.det()))),
+        })
+    out["sectors"] = sectors
+    q = gm * (r**3).T
+    out["even_power"] = all(q[i, i] % 2 == 0 for i in range(n)) and all(
+        (q[i, j] + q[j, i]) % 2 == 0 for i in range(n) for j in range(i + 1, n))
+    k2 = integer_kernel(r + one)
+    out["rigid_roots"] = count_short(k2 * gm * k2.T, 2)
+    return out
+
+
+def trace_one_spectrum() -> dict:
+    """4D N = 2 massless spectrum at a generic point, with the S, T machinery of R195
+    (rootless_spectrum) for the left twists: 5 complex bosons at 1/2 (P2), 3 at 1/6 (P6 left),
+    8 fixed (2 transverse + 6 of P1); invariant lattice P1.
+    theta: 3 oscillators alpha_{-1/6} x D_1 = 4 -> 12 left states; theta^2: 9 oscillator states
+    at level 2/3 plus the rigid momenta of norm 4/3 (and 2/3) in P2 + (P2*)_3; theta^3: the
+    D_3 = 128 ground states. Untwisted: n_V = 6 + S = 7; 3 hypers from the Phi6 oscillators."""
+    import strings4d.rootless_spectrum as rs
+    from strings4d.rootless_six_a import Disc, dual_vectors_of_norm
+
+    saved = rs.LEFT_BOSONS
+    rs.LEFT_BOSONS = [F(1, 2)] * 5 + [F(1, 6)] * 3
+    try:
+        bl = trace_one_blocks()
+        gk = rs.gram_key(bl["P1"][0])
+        tab = rs.massless_table(gk)
+    finally:
+        rs.LEFT_BOSONS = saved
+    vals = {(v["k"], v["l"]): v["NS"] for v in tab.values()}
+    susy = all(abs(v["NS"] + v["R"]) < 1e-8 for v in tab.values())
+    p2 = bl["P2"][0]
+    c3 = Disc(p2).p_part(3)
+    mom = {h: dual_vectors_of_norm(p2, c3, h) for h in (F(2, 3), F(4, 3))}
+    n0 = {1: 3 * 4 * 2, 2: (9 + 3 * mom[F(2, 3)] + mom[F(4, 3)]) * 2, 3: 128 * 2}
+    b1 = vals[(1, 0)].real
+    b2 = (n0[2] + vals[(2, 3)].real) / 2
+    b3 = (2 * n0[3] + 2 * vals[(3, 1)].real + 2 * vals[(3, 5)].real) / 6
+    hyp = {"untwisted": 3, "theta1+5": b1 / 2, "theta2+4": b2 / 2, "theta3": b3 / 4}
+    return {"values": vals, "susy": susy, "momenta": mom, "N0": n0, "B": (b1, b2, b3),
+            "hypers": hyp, "n_H": sum(hyp.values()), "n_V": 7}
+
+
+def trace_one_decompactification() -> dict:
+    """p-ranks of the invariant lattice P1 = D4 + U(2)^2: l_2 = 6 on rank 8, so Nikulin's
+    rank condition already forbids D = 6; trace_one_no_u_summand shows D = 5 is impossible too."""
+    p1 = trace_one_blocks()["P1"][0]
+    return {"rank": p1.shape[0], 2: p_rank(p1, 2), 3: p_rank(p1, 3)}
+
+
+def trace_one_no_u_summand() -> bool:
+    """P1 = D4 + U(2)^2 contains no hyperbolic plane U, so the R220 model cannot decompactify:
+    D_max = 4. Proof checked here: an isotropic e = (d, u) has d^2 = -u^2 in 4Z (U(2) norms are
+    in 4Z); on the 16 classes of D4/2D4, d^2 = 0 mod 4 forces d.D4 in 2Z; U(2) pairings are even,
+    so e.P1 is in 2Z and no isotropic vector has divisor 1 (a U summand needs one)."""
+    from strings4d.rootless_six_a import D4
+
+    for c in itertools.product(range(2), repeat=4):
+        d = sp.Matrix([c])
+        if (d * D4 * d.T)[0] % 4 == 0 and any(v % 2 for v in d * D4):
+            return False
+    return True

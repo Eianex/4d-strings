@@ -1,4 +1,4 @@
-"""Tests for notes/core-h4.md (R215-R219): meaning of H4+, D = 4 census, Gepner-point caveat."""
+"""Tests for notes/core-h4.md (R215-R220): meaning of H4+, D = 4 census, Gepner-point caveat."""
 
 from fractions import Fraction as F
 
@@ -43,24 +43,24 @@ def test_level_does_not_track_h4():
     for name, dim, rootless, tr, h4, *_rest in h.MODEL_TABLE:
         assert h4 == (tr >= 0), name
         if rootless:
-            assert tr == h.trace(h.internal_frame(dim)), name
+            frame = h.TRACE_ONE_FRAME if name.startswith("R220") else h.SIX_A
+            assert tr == h.trace(h.internal_frame(dim, frame)), name
     rows = h.MODEL_TABLE
     assert any(not r[4] and not r[6] for r in rows)  # H4+ fails, no forced level > 1
     assert any(r[4] and r[7] and r[1] == 4 for r in rows)  # H4+ holds, level > 1 in 4D
 
 
-def test_decompactification_bound_versus_h4():
-    """R217: on Leech, the p-ranks of the fixed lattices of 6A, (6A)^2 = 1^6 3^6 and
-    (6A)^3 = 1^8 2^8 give the max-D bound sum m_d - max l_p. It equals the H4+ bound m_1 for the
-    prime-power elements and exceeds it by min(m_2, m_3) = 2 for 6A; the 6D model saturates it
-    (its invariant D4(3) has rank 4 = l_3, l_2 = 2 on the same directions)."""
+def test_two_primes_let_d6_decompactify():
+    """R217: on Leech, the fixed lattice of 6A has l_2 = l_3 = 4 (= cycles of even length, =
+    cycles of length divisible by 3) while 6 cycles are long; for the prime-power powers
+    1^6 3^6 and 1^8 2^8, l_p equals the number of long cycles. Nikulin's rank(I) >= l(I) in the
+    right-twist class gives D <= 6 for l = 4 (attained by R197, whose D4(3) has rank 4 = l_3,
+    l_2 = 2 on the same directions) and D <= 5 if every long cycle carried its own glue (l = 6)."""
     rows = {r["k"]: r for r in h.leech_power_table()}
-    assert rows[1]["ell"] == {2: 4, 3: 4} and rows[1]["long"] == 6
-    assert (rows[1]["bound_max_D"], rows[1]["bound_H4"]) == (4, 2)
-    assert rows[2]["frame"] == {1: 6, 3: 6} and rows[2]["bound_max_D"] == rows[2]["bound_H4"] == 6
-    assert rows[3]["frame"] == {1: 8, 2: 8} and rows[3]["bound_max_D"] == rows[3]["bound_H4"] == 8
-    fr = rows[1]["frame"]
-    assert rows[1]["bound_max_D"] - rows[1]["bound_H4"] == min(fr[2], fr[3])
+    assert rows[1]["ell"] == rows[1]["divisible"] == {2: 4, 3: 4} and rows[1]["long"] == 6
+    assert rows[2]["frame"] == {1: 6, 3: 6} and rows[2]["ell"][3] == rows[2]["long"] == 6
+    assert rows[3]["frame"] == {1: 8, 2: 8} and rows[3]["ell"][2] == rows[3]["long"] == 8
+    assert h.max_dim_r188_class(8, 4) == 6 and h.max_dim_r188_class(8, 6) == 5
     assert h.r197_fixed_p_ranks() == {"rank": 4, 2: 2, 3: 4}
 
 
@@ -98,3 +98,34 @@ def test_r188_r197_are_not_at_a_symmetric_t4_point():
     assert gl.shape[0] == 20 and gl.det() == 9
     assert h.root_components(gl) == [(60, 6)] * 3
     assert h.rigid_root_components("6d") == [(24, 4)] * 3
+
+
+def test_rootless_d4_model_with_negative_internal_trace():
+    """R220: Gamma^{22,6} glued from D4 + U(2)^2 (g = 1), A2 x D4 + A2(2) (g = -1) and
+    A2 x I_{3,2} (60-degree rotation) is even, self-dual, of signature (22, 6); g has order 6,
+    left shape 1^1 2^7 3^-3 6^3 (trace 1, so internal trace -1 in D = 4: H4+ fails), right twist
+    (1/6, -1/6, 0); P1 holds (E = -1/6); level matching and integral NSV degeneracies (4, 1, 128)
+    in every sector; the rigid left part has no roots. Spectrum at a generic point: N = 2,
+    n_V = 7, n_H = 3 + 12 + 45 + 20 = 80, bosons = fermions in every trace. The invariant lattice
+    D4 + U(2)^2 has no U summand, so D = 4 is the maximal dimension of this model."""
+    c = h.trace_one_checks()
+    assert c["integral"] and c["even"] and c["det"] == 1 and c["signature"] == (22, 6)
+    assert c["isometry"] and c["order"] == 6 and c["even_power"] and c["rigid_roots"] == 0
+    x = h.X
+    assert sp.expand(c["charpoly"] - (x - 1) ** 8 * (x + 1) ** 10 * (x**2 - x + 1) ** 5) == 0
+    assert all(s["vacuum_ok"] and s["momenta_ok"] for s in c["sectors"])
+    assert [s["D2"] for s in c["sectors"]] == [16, 1, 16384, 1, 16]
+    fr = h.TRACE_ONE_FRAME
+    assert h.trace(fr) == 1 and h.trace(h.internal_frame(4, fr)) == -1
+    assert h.vacuum(fr) == F(-1, 6)
+    s = h.trace_one_spectrum()
+    assert s["susy"] and s["momenta"] == {F(2, 3): 0, F(4, 3): 78}
+    assert s["N0"] == {1: 24, 2: 174, 3: 256}
+    tol = 1e-8
+    expect = {"untwisted": 3, "theta1+5": 12, "theta2+4": 45, "theta3": 20}
+    assert all(abs(s["hypers"][k] - v) < tol for k, v in expect.items())
+    assert abs(s["n_H"] - 80) < tol and s["n_V"] == 7
+    assert abs(s["values"][(0, 1)] - 6) < tol and abs(s["values"][(2, 3)] - 6) < tol
+    assert h.trace_one_decompactification() == {"rank": 8, 2: 6, 3: 0}
+    assert h.max_dim_r188_class(8, 6) == 5
+    assert h.trace_one_no_u_summand()  # no U at all: D_max = 4

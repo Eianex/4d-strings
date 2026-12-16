@@ -3332,3 +3332,76 @@ claim_issue = 393
 depends_on = ["R317", "R318"]
 assumptions = ["twisted-sector g0 representations not computed"]
 evidence = ["tests/test_core_twelve.py::test_r319_gepner_point_matter", "notes/core-12.md"]
+
+[[result]]
+id = "R330"
+title = "At the Gepner point of 6A x Z6-II, g' = g w (18 reflections in roots orthogonal to B1) preserves a Weyl chamber; on the left it is an involution fixing 18 directions; I1 = Gamma^{g'} has det 48 and roots D4 + D6 + E7"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 418
+depends_on = ["R318"]
+evidence = ["tests/test_core_fourteen.py::test_r330_kac_frame", "notes/core-14.md"]
+
+[[result]]
+id = "R331"
+title = "sigma is conjugate (Kac) to hat(g') e^{2 pi i s.p}; chi = e(s.p) on I1 read off from sigma (246 phase equations, rank 18 mod 2 and 3) reproduces Tr sigma resolved by B1 charge exactly to q^2"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 418
+depends_on = ["R318", "R330"]
+assumptions = ["Kac's conjugation theorem for finite-order automorphisms (Kac, Infinite dimensional Lie algebras, ch. 8)", "chi read in floating point on an exact algebra, phases rounded to sixths"]
+evidence = ["tests/test_core_fourteen.py::test_r331_shift_reproduces_the_twining_character", "tests/test_core_fourteen.py::test_r331_shift_from_sigma", "notes/core-14.md", "book:Kac, Infinite dimensional Lie algebras, 3rd ed., ch. 8"]
+slow_evidence = ["tests/test_core_fourteen.py::test_r331_shift_from_sigma"]
+
+[[result]]
+id = "R332"
+title = "6A x Z6-II at the Gepner point in Kac form: full massless spectrum with g0 weights (72 vectors; 136 + 64 + 90 + 144 chirals), identical to R317-R319 state by state after projection to B1; g0 representations per sector"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 419
+depends_on = ["R317", "R319", "R330", "R331"]
+assumptions = ["Vafa's prescription g^k = e(L0 - Lbar0) on H_k", "trace values in floating point rounded to integers (checked)"]
+evidence = ["tests/test_core_fourteen.py::test_r332_untwisted_sector_and_gauge_algebra", "tests/test_core_fourteen.py::test_r332_twisted_sectors_match_r319", "tests/test_core_fourteen.py::test_r332_all_sectors_match_r319_state_by_state", "notes/core-14.md"]
+slow_evidence = ["tests/test_core_fourteen.py::test_r332_all_sectors_match_r319_state_by_state"]
+
+[[result]]
+id = "R333"
+title = "6A x Z6-II at the Gepner point: no non-abelian or global anomaly; one anomalous U(1) with exact universal Green-Schwarz P = (1/4) L Q (Tr Q_A = |t_A|^2 = 5760); no sector cancels alone"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 420
+depends_on = ["R332"]
+evidence = ["tests/test_core_fourteen.py::test_r333_anomalies_and_green_schwarz", "notes/core-14.md"]
+
+[[result]]
+id = "R334"
+title = "6A x Z6-II at the Gepner point: zero net su(4) families (non-abelian spectrum vector-like); restricted to U(1)^6 = B1 the chiral index vanishes in every sector and t_A has no B1 charge: recombination along the g0-charged torus moduli"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 421
+depends_on = ["R317", "R332", "R333"]
+assumptions = ["Higgsing and pairing along the deformation is a physical argument (not followed state by state)"]
+evidence = ["tests/test_core_fourteen.py::test_r334_families", "tests/test_core_fourteen.py::test_r334_restriction_to_the_common_group_is_vector_like", "notes/core-14.md"]
+
+[[result]]
+id = "R335"
+title = "1^7 2^-5 3^-5 6^7 at its Gepner point: su(2)^7 + su(3)^2 + u(1)^7, 44 vectors and 326 chirals; one su(3) is chiral (7 net 3bar + 1 net 6); one anomalous U(1) with P = (1/4) L Q; vector-like on B1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 422
+depends_on = ["R312", "R330", "R331", "R333"]
+assumptions = ["chi fixed by roots up to one Z/3 direction; all 12 candidates give identical results", "internal consistency checks only (core_twelve hard-codes the 6A oscillators)"]
+evidence = ["tests/test_core_fourteen.py::test_r335_balanced_shape", "notes/core-14.md"]
+slow_evidence = ["tests/test_core_fourteen.py::test_r335_balanced_shape"]

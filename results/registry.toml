@@ -2313,3 +2313,75 @@ depends_on = ["R185", "R187", "R192", "R210", "R212", "R213"]
 claim_issue = 332
 assumptions = ["tested on the listed observables only", "4 always-fixed left bosons = (D - 2) transverse + (6 - D) torus (R192)"]
 evidence = ["tests/test_core_iia.py::test_chl_z6_observables_in_d4_d5_d6", "arXiv:hep-th/9501030", "arXiv:hep-th/9508094", "arXiv:1005.3044", "notes/core-iia.md"]
+
+[[result]]
+id = "R215"
+title = "Candidate meanings of H4+: the 6D internal twist 1^-2 2^2 3^2 6^2 is a signed permutation (2 flips, 4 three-cycles, 2 negative three-cycles) and the left contains the right in 4D and 6D; twisted Fock spaces are positive in every D; internal twining characters are nonnegative iff D <= 4 (a restatement of H4+, not a consistency condition)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R197", "R208"]
+claim_issue = 335
+assumptions = ["'none of the natural versions implies H4+' is a physical reading of the checked facts"]
+evidence = ["tests/test_core_h4.py::test_permutation_readings_of_the_internal_twist", "tests/test_core_h4.py::test_twining_positivity_is_h4_and_twisted_sectors_count_states", "notes/core-h4.md"]
+
+[[result]]
+id = "R216"
+title = "The gauge level does not track H4+: CHL Z6 in 6D violates H4+ with abelian generic gauge, R195 in 4D satisfies it and has SO(8)_3 at the decoupled-T^2 point, and level-one E8 shifts have traces 5 (E6 x SU(3)) and -8 (SO(16)) on the 248 currents"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R172", "R185", "R186", "R187", "R190", "R195", "R196", "R197"]
+claim_issue = 336
+assumptions = ["diagonal SU(2) at level 2 at special CHL points is a physical argument from R186"]
+evidence = ["tests/test_core_h4.py::test_level_does_not_track_h4", "notes/core-h4.md"]
+
+[[result]]
+id = "R217"
+title = "Why D = 6 exists: Nikulin's rank(I) >= l(I) gives 2D <= cycles + 8 - l(I) in the right-twist (1/6,-1/6,0) class; on Leech Fix(6A) has l_2 = l_3 = 4 < 6 long cycles (2- and 3-glue share directions), while (6A)^2 and (6A)^3 have l_p = number of long cycles; R197's D4(3) saturates rank = l"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R185", "R196", "R197"]
+claim_issue = 337
+assumptions = ["Nikulin's necessary condition for splitting U summands (literature, not reread)"]
+evidence = ["tests/test_core_h4.py::test_two_primes_let_d6_decompactify", "notes/core-h4.md"]
+
+[[result]]
+id = "R218"
+title = "Census in D = 4: 11 generalised order-6 left shapes with m1 <= 1 pass vacuum level matching against the C-carrying right twist (P1 for 1^-1 2^8 3^3 and 1^1 2^7 3^-3 6^3); Hermite excludes 2; 1^-1 2^8 3^3 needs a rank-6 Phi3 block of det exactly 432, not of the form A2 x M; with m1 >= 2, 6A is the only permutation with P1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R188", "R208"]
+claim_issue = 338
+assumptions = ["vacuum level matching only (necessary, not sufficient)"]
+evidence = ["tests/test_core_h4.py::test_d4_census_of_left_shapes", "notes/core-h4.md"]
+
+[[result]]
+id = "R219"
+title = "R188 and R197 are never at a symmetric T^4 (Gepner E x E') point: Gamma ∩ Phi6 has det 1296 at every point of moduli; a primitive g-stable right A2(-1)^2 point exists (right data of E x E', left det 9 with roots D6^3), so R206's C-evidence holds there equally for 4D and 6D"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R188", "R196", "R197", "R205", "R206"]
+claim_issue = 339
+assumptions = ["C-flat depends only on the right-moving data (physical argument, R205)"]
+evidence = ["tests/test_core_h4.py::test_r188_r197_are_not_at_a_symmetric_t4_point", "notes/core-h4.md"]
+
+[[result]]
+id = "R220"
+title = "Rootless 4D N = 2 model with C, P1 and F and internal left trace -1: even self-dual Gamma^{22,6} from D4 + U(2)^2, A2 x D4 + A2(2), A2 x I_{3,2}; left 1^1 2^7 3^-3 6^3, right (1/6,-1/6,0); level matched, NSV 4,1,128,1,4; n_V = 7, n_H = 80; no U in the invariant lattice (D_max = 4). H4+ is not automatic in D = 4"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R188", "R195", "R208", "R218"]
+claim_issue = 340
+assumptions = ["generic point of moduli", "S,T modular-trace machinery of R195 with the left bosons changed"]
+evidence = ["tests/test_core_h4.py::test_rootless_d4_model_with_negative_internal_trace", "notes/core-h4.md"]

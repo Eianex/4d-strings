@@ -1,5 +1,6 @@
 """Tests for notes/core-h4.md (R215-R220): meaning of H4+, D = 4 census, Gepner-point caveat."""
 
+import cmath
 from fractions import Fraction as F
 
 import sympy as sp
@@ -80,6 +81,10 @@ def test_d4_census_of_left_shapes():
     excluded = [f for f in feas if False in (v[2] for v in f.values())]
     assert len(excluded) == 2
     assert h.forced_rank6_phi3_det() == [432]
+    big = [r for r in h.d4_census(max_trace=24) if r["trace"] >= 2]
+    assert len(big) == 7
+    perms_p1 = [r["frame"] for r in big if min(r["frame"].values()) >= 0 and r["P1"]]
+    assert perms_p1 == [h.SIX_A]
     assert h.tensor_family_fails()
 
 
@@ -126,6 +131,11 @@ def test_rootless_d4_model_with_negative_internal_trace():
     assert all(abs(s["hypers"][k] - v) < tol for k, v in expect.items())
     assert abs(s["n_H"] - 80) < tol and s["n_V"] == 7
     assert abs(s["values"][(0, 1)] - 6) < tol and abs(s["values"][(2, 3)] - 6) < tol
+    # theta^3: Z(3,0) = Z(3,3) = 256, the other four -8 -> eigenvalue counts 80, 0, 88, 0, 88, 0
+    z3 = [256, -8, -8, 256, -8, -8]
+    counts = [sum(z3[m] * cmath.exp(-2j * cmath.pi * j * m / 6) for m in range(6)).real / 6
+              for j in range(6)]
+    assert all(abs(c - e) < tol for c, e in zip(counts, [80, 0, 88, 0, 88, 0], strict=True))
     assert h.trace_one_decompactification() == {"rank": 8, 2: 6, 3: 0}
     assert h.max_dim_r188_class(8, 6) == 5
     assert h.trace_one_no_u_summand()  # no U at all: D_max = 4

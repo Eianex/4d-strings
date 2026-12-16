@@ -4,6 +4,23 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (quinta entrada) · Núcleo de Astra, parte 5: la quiralidad no cierra D = 6
+
+**Resultados** (`notes/intrinsic-core-d6-orbifold.md`, `src/strings4d/intrinsic_core_d6_orbifold.py`; claims #296–#299; *comprobado
+por código*).
+- **R180.** Dos orbifolds asimétricos de Narain en T⁴ con rotación derecha Z₆ (1/6, −1/6), que conserva 6D (1,0): modelo A (1⁶3⁶ en
+  E8 ⊕ E8 ⊕ D4, derecha D4(−1)) y modelo B (1⁸2⁸ en E8 ⊕ E8 ⊕ A2², derecha A2²(−1)). Redes pares unimodulares, g⁶ = 1 sin duplicación
+  de orden, ajuste de niveles en k = 1…5, P1 a la izquierda.
+- **R181.** Los sectores sin torcer por la izquierda tienen candidatos a gravitino de quiralidad opuesta (2 en A, 1 en B), pero g² (fases
+  ω, ω̄) o g (fase −1) los proyectan fuera: queda (1,0) con un doblete de gravitinos.
+- **R182.** H − V + 29T = 273 exacto: A (192, 436, 1), B (390, 634, 1). Grupos gauge solo como *argumento físico*.
+- **R183.** 1²⁴ no se realiza sin vectores de desplazamiento (no existe red par unimodular definida de rango 4).
+- H7 (F) sigue necesaria, o sus sustitutos de R167 (P1 para todo el giro, A2′ en el K3 derecho). Quiralidad y anomalías descartadas
+  como cierres.
+
+**Siguiente.** La versión Gepner (derecha (4,4,4) con 6A) y el mismo recuento; si coincide, escribir A2′ en el K3 derecho como una
+afirmación de dualidad heterótica/IIA en 6D.
+
 ## 17 de diciembre de 2026 (cuarta entrada) · K3 × toro, parte 4: la red de Narain existe; el marco 6A no es invariante
 
 **Resultados** (`notes/k3-narain.md`, `src/strings4d/k3_narain.py`; claims #290–#294; *comprobado por código*).

@@ -892,4 +892,8 @@ your memory, and other models read it.
   - m₁ is frame-dependent: 2 vs 22. A2 is meaningful only within H4 or for rootless parents.
   - A2″ is an index choice.
   - Next: a rootless (Leech) parent.
+- astra-core5 (9292541, integration34), R180–R183 (#296–#299):
+  - Chirality does not close D = 6. The minimal no-F asymmetric orbifolds (1⁶3⁶, 1⁸2⁸) project out the wrong-chirality gravitini and satisfy 273.
+  - F (or P1 for the full twist, or A2′ on the right K3) is still needed.
+  - Next: the Gepner version and the heterotic/IIA reading.
 

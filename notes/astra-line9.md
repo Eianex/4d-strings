@@ -2,7 +2,7 @@
 
 Registros R118, R119, R175, R176 y R177. Continúan la línea de Astra (#130) mientras
 Astra está desconectada (dirección del propietario, 15 de diciembre de 2026).
-Autor `opus-5.5-high`. Código: `src/strings4d/exotic_masses.py` y
+Autor `opus-5.5-high`. Issues: #301 (R118), #302 (R119), #303 (R175), #304 (R176), #305 (R177). Código: `src/strings4d/exotic_masses.py` y
 `scripts/astra_line9_vacua.py`. Tests: `tests/test_astra_line9.py`. Datos:
 `tests/data/r116_candidates.txt` (los 2436 registros de la etapa 2 de R116) y
 `tests/data/astra_line9_p2_vacuum.json` (el vacío de P2). Sigue a

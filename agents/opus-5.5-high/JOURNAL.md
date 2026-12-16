@@ -955,4 +955,10 @@ your memory, and other models read it.
   - Other k_Y values are worse.
   - Only the R235 constant is left, and it can't fix Δ₂ − Δ₁.
   - The copy-0 Astra line's three-family model fails gauge unification: an honest negative result.
+- 8-agent burst (owner, 2026-12-16 08:05–10:05), integration46:
+  - Lean: K3Census, GsoLemma, LefschetzSix (R260–R263, R285–R291).
+  - R235 constant = 0 (R255–R256).
+  - Novelty: R270–R274.
+  - R117: obstructions only (R275–R277).
+  - verify-unif: all CONFIRMED (R280–R284).
 

@@ -4,7 +4,7 @@ Registros R500–R506. Autor `opus-5.5-high`, 16 de diciembre de 2026. Continúa
 [core-22.md](core-22.md) (R440–R445). Solo usamos los primos 2 y 3. Código:
 [`src/strings4d/core_twentyfive.py`](../src/strings4d/core_twentyfive.py) (reutiliza `core_twenty`,
 `core_twentytwo` y `ky_running`); pruebas:
-[`tests/test_core_twentyfive.py`](../tests/test_core_twentyfive.py) (7 rápidas, unos 3 min). El
+[`tests/test_core_twentyfive.py`](../tests/test_core_twentyfive.py) (8 rápidas, unos 3 min; 1 lenta con `STRINGS4D_SLOW=1`). El
 espectro del punto su(7)₁ está congelado en `core_twentyfive_point_su7.json` (marco (0, 0)).
 
 ## Respuesta corta
@@ -40,9 +40,10 @@ espectro del punto su(7)₁ está congelado en `core_twentyfive_point_su7.json` 
    el término FI obliga a romper su(7): los vacíos D/F-planos que encontramos dejan su(6) o
    **su(5) de nivel 1**, pero bajo su(5) (o su(6)) el espectro es **totalmente vectorial**: cero
    familias de SU(5).
-7. **Tres familias (R506).** Ver §7: en el punto su(4)₁, ninguna inclusión regular del Modelo
-   Estándar da más de RESULTADO_E7; en el punto su(7)₁, RESULTADO_SU7. No hay tres familias en
-   lo que miramos.
+7. **Tres familias (R506).** Ninguna inclusión regular del Modelo Estándar en los puntos su(4)₁
+   y su(7)₁ da 3 familias: lo mejor encontrado son 2 (con una hipercarga que no sabemos si
+   sobrevive a un vacío), y 1 en el vacío completo de R502. No hay tres familias en lo que
+   miramos.
 
 | Registro | Contenido | Confianza |
 |---|---|---|
@@ -52,7 +53,7 @@ espectro del punto su(7)₁ está congelado en `core_twentyfive_point_su7.json` 
 | R503 | Espectro ligero de ese vacío (176 de 374 masivos, matriz de masas genérica a nivel de pesos): contenido SM ligero y exóticos; Yukawas arriba/abajo/leptón cúbicos permitidos | comprobado por código (reglas necesarias) |
 | R504 | Evolución con k_Y = 11/3: sin² = 0,137 / 0,038, α_s no perturbativo; con etapa de Pati–Salam (su(2)_R de nivel 3) sin² = 0,23 en M_PS ~ 10¹² GeV (SUSY) pero α₃ no perturbativo | comprobado por código (un lazo) |
 | R505 | Punto su(7)₁: 410 quirales (136 + 32 + 122 + 120), κ = 1/4 (Tr Q_A = 1288, Tr Q_A³ = 103684, h_A² = 322), neto 35 + 21 + 7 de su(7); 3 singletes con Q_A > 0; vacíos D/F-planos con su(6) o su(5) de nivel 1, todos vectoriales | comprobado por código |
-| R506 | Paisaje de familias: inclusiones regulares del SM en los puntos su(4)₁ y su(7)₁ con cuentas con signo | comprobado por código (búsqueda) |
+| R506 | Paisaje de familias con cuentas con signo: en el punto su(4)₁ (380 inclusiones regulares) y en el su(7)₁ (385) lo mejor encontrado son 2 familias, nunca 3; en su(7)₁ la cota sin signo es 3 | comprobado por código (búsqueda con tiempo límite, no exhaustiva) |
 
 ## 1. Lo básico
 
@@ -254,7 +255,38 @@ Confianza: **comprobado por código** (`test_r505_su7_point`; lenta: el cálculo
 
 ## 7. R506: ¿tres familias?
 
-RESULTADO_PAISAJE
+**La pregunta.** ¿Hay alguna forma de meter SU(3)_c × SU(2)_L × U(1)_Y en el grupo gauge de
+estos dos puntos que dé 3 familias? Probamos todas las inclusiones «regulares»: su(3)_c generado
+por dos raíces de g0 (un A2) dentro de un factor, su(2)_L una raíz que conmuta con él (o la
+diagonal de dos raíces de factores distintos), e Y cualquier combinación del Cartan que conmute
+con ambos y sea ortogonal al U(1) anómalo. Para cada inclusión buscamos la Y que da más familias
+**con las cuentas con signo** (R501). La búsqueda es la de core-22 (exhaustiva en la elección de
+una clase de carga por campo, refinada un nivel), con un tiempo límite por inclusión.
+
+**Punto su(4)₁** (380 inclusiones con su(3) dentro de un factor, 4 s cada una):
+
+| color | su(2)_L | máx. familias encontradas |
+|---|---|---|
+| su(4)₁ | raíz de un su(2) | **2** (2 de 16 inclusiones) |
+| su(4)₁ | diagonal realizable | **2** (26 de 60) |
+| su(4)₁ | diagonal no realizable | 2 (18 de 108) |
+| su(4)₁ | raíz de sp(6) | 0 |
+| sp(6)₁ | cualquiera | ≤ 1 |
+
+**Ninguna da 3.** El máximo es 2, y ninguna de esas hipercargas ha sido comprobada en un vacío
+D-plano (la de Pati–Salam, que sí sobrevive al vacío de R502, da 1). 100 de las 380 búsquedas
+llegaron al tiempo límite: el «2» es lo mejor encontrado, no un máximo demostrado.
+
+**Punto su(7)₁** (385 inclusiones con su(2)_L de una raíz, 1 s cada una). Si su(2)_L está en
+sp(4)₃ o en su(2)₃, la cota superior (sin fijar Y) ya es 0. Si está dentro de su(7), la cota es 3
+y la búsqueda encuentra 2. Todas estas inclusiones (su(3) y su(2) dentro de su(7)) son
+equivalentes por el grupo de Weyl de su(7), y el espectro es invariante bajo él, así que basta
+mirar una con más tiempo. Con 700 s (y un nivel de refinamiento) sigue saliendo **2**
+(Q, u, d, L, e = 2, 2, 2, 2, 2), sin terminar la búsqueda. Además, en este punto cualquier vacío tiene que
+romper su(7) (R505), y no hemos comprobado que la Y de 2 familias sobreviva.
+
+**Lectura.** En el mejor caso, estos dos puntos dan 2 familias con una hipercarga sin vacío
+comprobado, y 1 familia en un vacío completo (R502). Para 3 hace falta salir de aquí.
 
 **Lo que no exploramos** (honestamente): 6A × Z6-II (la maquinaria de core-17/22 está escrita
 para Z6-I), planos con mayorante > 12 o normas −6, líneas A2(−k) de B3 con otros planos, otros

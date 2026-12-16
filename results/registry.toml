@@ -4577,3 +4577,16 @@ claim_issue = 513
 depends_on = ["R442"]
 assumptions = ["frame (0, 0) chosen by level matching", "vevs on weight states"]
 evidence = ["tests/test_core_twentyfive.py::test_r505_su7_point", "notes/core-25.md"]
+
+[[result]]
+id = "R506"
+title = "Family landscape with signed SM counts: over all regular SM embeddings at the su(4)_1 point (380) and the su(7)_1 point (385, su(2)_L a root), the best hypercharge (orthogonal to t_A) gives 2 families, never 3; at su(7)_1 the sign-blind bound is 3; no 2-family hypercharge checked against a vacuum"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 520
+depends_on = ["R501", "R505", "R441"]
+assumptions = ["time-limited search over hypercharges (not exhaustive)", "regular embeddings only (roots of g0)"]
+evidence = ["tests/test_core_twentyfive.py::test_r506_su7_representative_two_families", "tests/test_core_twentyfive.py::test_r506_e7_landscape", "notes/core-25.md"]
+slow_evidence = ["tests/test_core_twentyfive.py::test_r506_e7_landscape"]

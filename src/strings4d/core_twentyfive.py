@@ -692,3 +692,37 @@ def net_unbroken(S: list, keep_u1: bool = False) -> dict:
         out[(tuple(c.dim_of(f, p) for f, p in zip(facs, lab, strict=True)), lab, q)] += k
     return {"types": [f["type"] for f in facs], "levels": [f["level"] for f in facs],
             "net": out}
+
+
+# ------------------------------------------------------- R506: the family landscape
+
+
+def family_landscape(seconds: float = 4.0, depth: int = 1, diagonals: bool = True) -> Counter:
+    """At the loaded point: every regular embedding (su(3)_c an A2 inside one g0 factor, su(2)_L
+    a root commuting with it, or a diagonal of two), the most SM families found over hypercharges
+    orthogonal to t_A with the signed counts of R501 (core_twentytwo.max_families with
+    signed_counts, time limit `seconds` per embedding). Counter {(colour factor, su(2) factor or
+    'diag', realizable, family bound, families found, search complete): number}."""
+    c = ct()
+    names = [f["type"] for f in c.point_b()["factors"]]
+    fac = {r: i for i, rs in enumerate(c.factor_roots()) for r in rs}
+    old = c22._counts
+    c22._counts = signed_counts
+    try:
+        hist = Counter()
+        for s3 in c22.su3_embeddings():
+            if s3[2] < 0:
+                continue
+            for s2 in c22.su2_embeddings(s3):
+                if len(s2) > 1 and not diagonals:
+                    continue
+                net = c22.sm_net(s3, s2)["net"]
+                b = c22.family_bound(net)
+                r = (c22.max_families(net, depth=depth, seconds=seconds) if b
+                     else {"k": 0, "complete": True})
+                kind = "diag" if len(s2) > 1 else names[fac[s2[0]]]
+                real = c22.realizable(s3, s2) if len(s2) > 1 else True
+                hist[(names[s3[2]], kind, real, b, r["k"], r["complete"])] += 1
+        return hist
+    finally:
+        c22._counts = old

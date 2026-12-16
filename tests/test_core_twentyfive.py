@@ -158,3 +158,34 @@ def test_r505_su7_point():
         assert r["types"][0] == "su(6)" and not r["net"]
     finally:
         m.load_e7()
+
+
+def test_r506_su7_representative_two_families():
+    """su(7)_1 point, su(3)_c and su(2)_L inside su(7) (all such embeddings are Weyl-equivalent):
+    the sign-blind bound is 3, the signed search finds 2 families (Y orthogonal to t_A), not 3
+    (the long run of core-25, 700 s, also stops at 2)."""
+    m.load_point(m.SU7_DATA)
+    old = c22._counts
+    c22._counts = m.signed_counts
+    try:
+        c = m.ct()
+        fac = {r: i for i, rs in enumerate(c.factor_roots()) for r in rs}
+        s3 = [s for s in c22.su3_embeddings() if s[2] == 0][0]
+        s2 = [s for s in c22.su2_embeddings(s3) if len(s) == 1 and fac[s[0]] == 0][0]
+        net = c22.sm_net(s3, s2)["net"]
+        assert c22.family_bound(net) == 3
+        r = c22.max_families(net, depth=0, seconds=20)
+        assert r["k"] == 2 and r["counts"] == {"Q": 2, "u": 2, "d": 2, "L": 2, "e": 2}
+    finally:
+        c22._counts = old
+        m.load_e7()
+
+
+@pytest.mark.skipif(not SLOW, reason="slow: set STRINGS4D_SLOW=1 (about 10 min)")
+def test_r506_e7_landscape():
+    """su(4)_1 point, all 380 regular embeddings with su(3) inside one factor (4 s each): the
+    signed search never finds 3 families; the best is 2."""
+    m.load_e7()
+    h = m.family_landscape(seconds=4.0, depth=1)
+    assert sum(h.values()) == 380
+    assert max(k[4] for k in h) == 2

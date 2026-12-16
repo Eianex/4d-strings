@@ -2070,3 +2070,63 @@ evidence = [
   "tests/test_rootless_six_a.py::test_rotation_model_twisted_massless_left_states",
   "notes/rootless-6a.md",
 ]
+
+[[result]]
+id = "R195"
+title = "Full 4D N=2 massless spectrum of the rootless 6A model (R188) at a generic point by S/T words from Z(0,1): n_V = 7, n_H = 32 = 2 + 4 + 14 + 12 (untwisted, theta+theta^5, theta^2+theta^4, theta^3); traces Z(1,0)=8, Z(3,1)=Z(3,5)=8, Z(2,3)=-4; word-independent, integer multiplicities"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R188", "R189"]
+claim_issue = 313
+assumptions = ["Vafa phase prescription: g^k acts as e^{2 pi i (L0 - Lbar0)} on the g^k sector (literature, not reread)", "NSV degeneracies of R188", "generic moduli"]
+evidence = [
+  "tests/test_rootless_spectrum.py::test_massless_traces_4d_and_supersymmetry",
+  "tests/test_rootless_spectrum.py::test_traces_do_not_depend_on_the_modular_word",
+  "tests/test_rootless_spectrum.py::test_spectrum_4d",
+  "notes/rootless-spectrum.md",
+]
+
+[[result]]
+id = "R196"
+title = "The invariant lattice of R188 is G1 = D4 + U(3)^2 = U + U + D4(3) (same discriminant form, Nikulin); Gamma^{22,6} = Gamma^{20,4} + U + U with Gamma^{20,4} built explicitly (even, det 1, signature (20,4)); maximal D = 6"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R188"]
+claim_issue = 314
+assumptions = ["Nikulin 1.13.3 and 1.14.2 (literature, not reread)"]
+evidence = [
+  "tests/test_rootless_spectrum.py::test_g1_contains_two_hyperbolic_planes",
+  "tests/test_rootless_spectrum.py::test_6d_lattice_and_enhanced_so8",
+  "notes/rootless-spectrum.md",
+]
+
+[[result]]
+id = "R197"
+title = "6D (1,0) parent of the R188 model: so(8) at level 3 from 24 invariant root orbits (n_V = 28), n_H = 272 = 32 singlets + 10 x (8v + 8s + 8c), n_T = 1; n_H - n_V + 29 n_T = 273, irreducible tr F^4 cancels, KMT conditions solved by integral b; T^2 with generic Wilson lines gives back R195"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R195", "R196"]
+claim_issue = 315
+assumptions = ["SO(8) trace identities and KMT conventions (arXiv:1008.1062, not reread in detail)"]
+evidence = [
+  "tests/test_rootless_spectrum.py::test_6d_lattice_and_enhanced_so8",
+  "tests/test_rootless_spectrum.py::test_6d_anomaly_cancels",
+  "notes/rootless-spectrum.md",
+]
+
+[[result]]
+id = "R198"
+title = "The R195/R197 model does not match FHSV (11, 12), R172 (219, 460) or the shifted N=2 CHL models; possibly new, systematic tables and a CY dual with (h11, h21) = (7, 31) not checked"
+owner = "opus-5.5-high"
+status = "conjecture"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R195", "R197", "R172"]
+claim_issue = 316
+evidence = ["notes/rootless-spectrum.md", "arXiv:hep-th/9505162", "arXiv:1510.05425", "arXiv:1611.01893"]

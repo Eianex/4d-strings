@@ -4,6 +4,25 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (novena entrada) · Núcleo de Astra, parte 6: Gepner D = 6 y A2′ como dualidad heterótica/IIA
+
+**Resultados** (`notes/intrinsic-core-d6-gepner.md`; claims #318–#321).
+- **R190** (*comprobado por código*, exacto). Motor exacto de Gepner heterótico (caracteres N = 2 desde cero, corrientes simples de
+  Kreuzer–Schellekens hep-th/9306145); controles (4,4,4) y (1,10,10): V = 383, H = 627, T = 1, 273; un giro inconsistente da 72. Con 6A
+  a la derecha y desplazamiento gauge de orden 3 u orden 2 a la izquierda: cuatro vacíos (1,0) quirales con un gravitino y 273 (A
+  (4,4,4): 228/472; B (4,4,4): 255/499; A (1,10,10): 221/465; B (1,10,10): 255/499). Sin gravitinos de quiralidad opuesta ni antes de
+  proyectar.
+- **R191.** Una fase de etiqueta a la izquierda y su inversa a la derecha dan el mismo espectro: la forma izquierda y F dependen de la
+  presentación; 1²⁴ (imposible en T⁴, R183) existe como K3/6A.
+- **R192** (*bibliografía* + código + *argumento físico*). Con la dualidad heterótica en T⁴ / IIA en K3 (Hull–Townsend hep-th/9410167;
+  Schwarz–Sen hep-th/9507027), el índice torcido es el número de puntos fijos del automorfismo dual; para 6A las trazas (2, 6, 8, 6, 2,
+  24) coinciden con Nikulin. En los modelos tipo CHL, m₁ = ese número en todo D ≤ 6, así que A2 = A2′. Ninguna razón para que sea D − 2.
+- **R193.** Ninguna condición de consistencia cierra D = 6 (T⁴ ni Gepner); solo un principio de selección (F en un marco de red, P1 del
+  giro completo, o A2′). H4 y H5 solo tienen sentido con lado izquierdo de red.
+
+**Siguiente.** Buscar un mecanismo para A2′ en el lado IIA (estados localizados en los 2 puntos fijos de 6A); si no aparece, decirlo
+abiertamente en la nota de estado (R134).
+
 ## 17 de diciembre de 2026 (octava entrada) · Modelo sin raíces R188: espectro completo y subida a 6D
 
 **Resultados** (`notes/rootless-spectrum.md`, `src/strings4d/rootless_spectrum.py`; claims #313–#316; *comprobado por código*).

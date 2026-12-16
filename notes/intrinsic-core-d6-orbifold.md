@@ -194,7 +194,9 @@ Lo que cambia en la tabla «¿qué mata la rama D = 6 sin F?» de R167:
   simpléctica (T⁴ en los puntos D4 y A2²), no los portadores Gepner (4, 4, 4) o (1, 10, 10) de
   R166. Los Gepner no son modelos de red, así que haría falta otra técnica. El mecanismo de R181
   solo usa N = 4 a la derecha y la rotación simpléctica, así que esperamos lo mismo (**idea por
-  comprobar**).
+  comprobar**). *Hecho después:* ver R190–R193 en
+  [intrinsic-core-d6-gepner.md](intrinsic-core-d6-gepner.md) (D = 6 sobrevive; sobre Gepner ni
+  siquiera hay candidatos a gravitino de la otra quiralidad).
 * No hemos probado vectores de desplazamiento ni torsión discreta. Con desplazamientos, 1²⁴ podría
   existir.
 * No hemos comprobado si estos puntos de T⁴ llevan el canal C (a, b con pesos 1/6 y 1/3).

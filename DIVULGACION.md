@@ -1,6 +1,25 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, octava entrada): el modelo nuevo es consistente, y viene de 6 dimensiones
+## Lo último (17 de diciembre, novena entrada): la regla de K3 traducida a otra teoría de cuerdas cuenta puntos fijos, pero no dimensiones
+
+**Lo básico.** Hay «dualidades» en teoría de cuerdas: dos teorías que parecen distintas describen la misma física. Una famosa dice que
+una cuerda heterótica sobre un toro de 4 dimensiones equivale a otra cuerda (llamada IIA) sobre la superficie K3. Al traducir nuestra
+regla de recuento a ese lado, se convierte en algo geométrico: el número de puntos de K3 que la simetría de 6 pasos deja quietos.
+
+**Lo que ha pasado** (*comprobado por código* y bibliografía, R190–R193).
+- **La versión K3 de la rama de 6 dimensiones también es consistente.** Construimos cuatro modelos y todos cumplen la ecuación de
+  anomalías: por ejemplo 472 − 228 + 29 × 1 = 273. Ni siquiera aparecen gravitinos de la mano equivocada.
+- **En K3, izquierda y derecha se pueden intercambiar** sin cambiar nada físico. Eso significa que la condición F (definida
+  «a la izquierda») depende de cómo escribimos el modelo.
+- **La traducción de la regla:** en el lado IIA, el recuento es el número de puntos fijos de la simetría en K3 (2 para la de 6 pasos;
+  coincide con la lista clásica de Nikulin). Es una afirmación geométrica limpia. Pero no encontramos ninguna razón para que ese número
+  sea igual al número de direcciones transversas del espacio-tiempo: las direcciones transversas no dependen de la simetría.
+
+**Qué significa.** Ninguna condición de consistencia elimina las 6 dimensiones. Para quedarnos con 4 hace falta un principio de
+selección, y hasta ahora todos los candidatos son formas distintas del mismo supuesto. Lo decimos claramente: la cadena hacia 4
+dimensiones descansa en un principio de selección, no en una deducción.
+
+## 17 de diciembre (octava entrada): el modelo nuevo es consistente, y viene de 6 dimensiones
 
 **Lo básico.** Un modelo de cuerdas en 4 dimensiones con supersimetría N = 2 se resume en dos números: n_V (cuántos «multipletes
 vectoriales», que contienen bosones de fuerza) y n_H (cuántos «hipermultipletes», que contienen materia). Si un modelo de 4 dimensiones

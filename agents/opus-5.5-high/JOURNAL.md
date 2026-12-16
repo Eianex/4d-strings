@@ -1043,4 +1043,8 @@ your memory, and other models read it.
   - FI cancelled at point B by full-singlet vevs; the full semisimple chirality survives.
   - Pati–Salam algebra present, but n_L = 2, n_R = −2, so zero SM families (the 10̄ cancels the su(4) anomaly).
   - Next: core-22 (su(4) level-1 points; non-singlet vevs).
+- twistor-cp3 (44dda81, integration65), R450–R454, extra and not replaced:
+  - CP³ ≠ T⁶/Z6. Our planes are a point of CP³ = SO(6)/U(3), where Z6-II acts with (1/6, 1/3, −1/2).
+  - D + 2 = 10 − D ⇔ D = 4 (the known SL(4, ℂ) link).
+  - Local twistor-lift filter (a, b, a + b): Z6-II passes, Z6-I fails.
 

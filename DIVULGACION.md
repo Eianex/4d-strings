@@ -1,6 +1,24 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, decimonovena entrada): Pati–Salam aparece, pero las familias salen «al revés»
+## Lo último (18 de diciembre, vigésima entrada): los twistores de Penrose y nuestras 6 dimensiones escondidas
+
+El espacio de twistores de Penrose, llamado CP³, tiene 3 dimensiones complejas, o sea 6 reales. Nuestras 6 dimensiones escondidas
+también se organizan en 3 planos complejos. ¿Son lo mismo? (*comprobado por código y con la literatura*)
+
+No son el mismo espacio. CP³ es curvo como una esfera; nuestro espacio interno es plano por dentro y tiene la forma especial
+(«Calabi–Yau») que exige la cuerda. Sus «huecos» también son distintos: CP³ tiene característica de Euler 4 (una cuenta de huecos
+con signo) y el nuestro 48.
+
+Pero hay un vínculo real, y bonito. CP³ es el espacio de todas las maneras posibles de agrupar 6 dimensiones reales en 3 planos
+complejos. Nuestros 3 planos son una de esas maneras: un punto concreto dentro de CP³. Y desde ese punto, nuestro giro hace girar
+CP³ justo con los ángulos 1/6, 1/3 y −1/2.
+
+La coincidencia del 6 tampoco es casual. Las simetrías del espacio-tiempo que usa Penrose actúan en D + 2 dimensiones, y las
+rotaciones de las dimensiones escondidas de la cuerda en 10 − D. Las dos son del mismo tipo solo si D + 2 = 10 − D, es decir, si
+D = 4 (4 + 2 = 6 = 10 − 4). Es una relación ya conocida en física, que no deriva por sí sola el 4, pero muestra otra vez que el 4 es
+el punto donde todo encaja.
+
+## 18 de diciembre (decimonovena entrada): Pati–Salam aparece, pero las familias salen «al revés»
 
 En el punto B de la segunda manera de girar, el vacío se reajusta sin romper ninguna de las fuerzas no abelianas, y toda la
 quiralidad sobrevive (*comprobado por código*). Es la primera vez que pasa en esta línea.

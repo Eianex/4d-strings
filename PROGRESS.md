@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (vigesimotercera entrada) · Twistores, parte 3: CP³ no es nuestro espacio interno, pero sí su «espacio de maneras»
+
+- **R450–R451** (*comprobado por código + literatura*; #472–#473). CP³ (χ = 4, curvatura positiva, no Calabi–Yau) y T⁶/Z6
+  (Z6-I: Hodge (29, 5); Z6-II: (35, 11); χ = 48) son espacios distintos. El 48 de Z(K3) ≅ K3 × S² también es coincidencia (el
+  control Z₄ da 48). El vínculo real: CP³ = SO(6)/U(3) es el espacio de todas las maneras de partir el R⁶ interno en 3 planos
+  complejos; nuestros 3 planos son un punto de CP³. El giro Z6-II fija 4 puntos de CP³ y en el nuestro gira con (1/6, 1/3, −1/2).
+- **R452** (*comprobado por código*; #474). Filtro local nuevo: levantar un giro (a, b) de C² a su espacio de twistores da (a, b,
+  a + b), Calabi–Yau solo si a + b ∈ {0, 1/2}. Z6-II pasa (1/6 + 1/3 = 1/2); Z6-I no. Solo vale localmente. T⁶/Z6-II = (K3 ×
+  T²)/Z₂ (Borcea–Voisin, r = 14 por dos vías). 6A sobre Z(K3) da (1/6, −1/6, 0), el giro K3 × T², no Z6-II.
+- **R453–R454** (*aritmética trivial; lectura heurística*; #475). El CP³ de Penrose viene del grupo conforme (D + 2 dimensiones) y
+  el nuestro de las rotaciones internas (10 − D): coinciden solo si D + 2 = 10 − D, o sea D = 4, y entonces ambos son formas de
+  SL(4, ℂ). Es la simetría conocida de N = 4 Yang–Mills y de la cuerda de twistores de Witten; no deriva D = 4 ni los ángulos.
+
 ## 18 de diciembre de 2026 (vigesimosegunda entrada) · Núcleo, parte 20: el punto B conserva toda su quiralidad; Pati–Salam sí, familias no
 
 - **R420–R421** (*comprobado por código, cargas exactas*; #463–#464). En el punto B de 6A × Z6-I, el término FI (√ξ/M_P ≈ 0,111) se

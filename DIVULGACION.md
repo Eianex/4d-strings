@@ -1,6 +1,19 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, decimoctava entrada): ¿color o fuerza débil ampliada?
+## Lo último (18 de diciembre, decimonovena entrada): Pati–Salam aparece, pero las familias salen «al revés»
+
+En el punto B de la segunda manera de girar, el vacío se reajusta sin romper ninguna de las fuerzas no abelianas, y toda la
+quiralidad sobrevive (*comprobado por código*). Es la primera vez que pasa en esta línea.
+
+Además el grupo de Pati–Salam está ahí de verdad: SU(4) × SU(2) × SU(2). En ese modelo, una familia del Modelo Estándar son dos
+piezas: (4, 2, 1), que contiene los quarks y leptones izquierdos, y (4̄, 1, 2), con los derechos. Aquí salen 2 piezas izquierdas,
+pero en lugar de las derechas (con 4̄) salen piezas con 4. La cuenta de las anomalías no la cierran los 4̄ sino una partícula
+exótica más grande, el 10̄. Resultado: cero familias como las nuestras, aunque la estructura del grupo sea la correcta.
+
+Lo apuntamos como pregunta abierta, no como fallo. La pista para el siguiente paso es buscar un punto donde el SU(4) sea «de
+nivel 1». Ahí el 10 no puede aparecer, y las anomalías tendrían que cancelarlas los 4̄, justo las piezas derechas que faltan.
+
+## 18 de diciembre (decimoctava entrada): ¿color o fuerza débil ampliada?
 
 Después de que el vacío se reajusta en el modelo 1⁷2⁻⁵3⁻⁵6⁷, miramos qué partículas quedan ligeras, las que veríamos a nuestras
 energías (*comprobado por código*). De 128 tipos de campos, al menos 104 quedan ligeros y sus anomalías siguen cancelándose. La

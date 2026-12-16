@@ -1039,4 +1039,8 @@ your memory, and other models read it.
   - The 12 shifts are physically equal at the massless level.
   - Light spectrum: ≥104 fields, anomaly-free, the chiral su(3)_B survives; no (3,2) fields (3-3-1 idea).
   - Next: core-21 (Lepowsky in θ; (3,2) search in the R399 family).
+- core-20 (48edcc3, integration64), R420–R423:
+  - FI cancelled at point B by full-singlet vevs; the full semisimple chirality survives.
+  - Pati–Salam algebra present, but n_L = 2, n_R = −2, so zero SM families (the 10̄ cancels the su(4) anomaly).
+  - Next: core-22 (su(4) level-1 points; non-singlet vevs).
 

@@ -4,6 +4,18 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (vigesimosegunda entrada) · Núcleo, parte 20: el punto B conserva toda su quiralidad; Pati–Salam sí, familias no
+
+- **R420–R421** (*comprobado por código, cargas exactas*; #463–#464). En el punto B de 6A × Z6-I, el término FI (√ξ/M_P ≈ 0,111) se
+  cancela con dos vevs singletes de todo el grupo no abeliano, D-plano exacto y F-plano a todos los órdenes según las reglas
+  conocidas. Queda sp(4) ⊕ su(4) ⊕ sp(6) ⊕ su(2) ⊕ u(1): **primer vacío de la línea que conserva la quiralidad bajo todo el grupo
+  semisimple** (índice invariante, *argumento físico estándar*).
+- **R422** (*comprobado por código*; #465). Solo 8 de 61 irreps reciben masa; quedan al menos 53 (334 estados) ligeras.
+- **R423** (*comprobado por código*; #466). su(4) (nivel 2) con su(2) × su(2) dentro de sp(4) forma un álgebra de Pati–Salam.
+  Contenido neto 2 (4,2,1) + 2 (4,1,2) + 8 (4,1,1) + 2 (10̄,1,1): n_L = 2 pero n_R = −2, porque la anomalía de su(4) la cancela el
+  10̄ y no los 4̄. **Cero familias tipo Modelo Estándar.** Siguiente: un punto con su(4) de nivel 1 (sin 10) y vevs no singletes que
+  rompan sp(4) → su(2) × su(2).
+
 ## 18 de diciembre de 2026 (vigesimoprimera entrada) · Núcleo, parte 19: el espectro ligero del vacío R389
 
 - **R410** (*sector no girado comprobado por código; sectores girados por argumento de anomalías*; #467). Sin desplazamiento χ, el

@@ -2638,6 +2638,64 @@ assumptions = ["m_1 = 2 (rootless 6A parent, R186) and H4+ positivity are hypoth
 evidence = ["lean:FourDStrings.K3Census.r208_core", "lean:FourDStrings.K3Census.census_four", "lean/FourDStrings/K3Census.lean"]
 
 [[result]]
+id = "R270"
+title = "A Calabi-Yau threefold with (h11, h21) = (7, 31) exists, as a type IIA dual of R195 (n_V = 7, n_H = 32) would need: (7,31) and (31,7) are in the Kreuzer-Skarke list of Hodge pairs, and 123 of the 7890 CICYs have (7,31) (e.g. no. 5100); no weighted-P4 hypersurface has (7,31), two have (31,7). K3 fibration not checked"
+owner = "opus-5.5-high"
+status = "literature"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R195"]
+assumptions = ["n_V = h11 and n_H = h21 + 1 (heterotic dilaton in a vector multiplet)", "existence of the Hodge pair is necessary, not sufficient, for a dual (a K3 fibration is also needed)", "public data files downloaded 2026-12-16 (alltoric.spec.gz from the Kreuzer-Skarke site, cicylist.txt from Oxford)"]
+evidence = ["arXiv:hep-th/0002240", "book:Candelas, Dale, Luetken, Schimmrigk, Nucl. Phys. B298 (1988) 493 (CICY list)", "notes/novelty-check.md"]
+
+[[result]]
+id = "R271"
+title = "A Calabi-Yau threefold with (h11, h21) = (7, 79) exists, as a type IIA dual of R220 (n_V = 7, n_H = 80) would need: it is in the Kreuzer-Skarke list, including the weighted hypersurfaces P(1,2,3,6,6)[18], P(1,2,4,5,8)[20], P(1,2,4,6,7)[20], P(2,2,3,4,9)[20]; no CICY has (7,79). K3 fibration not checked"
+owner = "opus-5.5-high"
+status = "literature"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220"]
+assumptions = ["n_V = h11 and n_H = h21 + 1", "existence of the Hodge pair is necessary, not sufficient, for a dual", "Kreuzer-Skarke SearchHo.cgi and alltoric.spec.gz queried 2026-12-16"]
+evidence = ["arXiv:hep-th/0002240", "notes/novelty-check.md"]
+
+[[result]]
+id = "R272"
+title = "R172 is known: the 6D E8 x E8 T^4/Z6 model with E7 x SU(2) x SU(9) and hypers 2(1,2,9) + 4(1,1,36) + 10(1,1,9) + 10(1,2,1) + 3(56,1,1) + 2 is Nazaroglu arXiv:1309.6404 eqs. (84)-(85), sector by sector; gauge group and instanton numbers (14,10) are a row of Stieberger hep-th/9807124 table 8; it is not among the four Z6 examples of Honecker-Trapletti hep-th/0612030 table 12"
+owner = "opus-5.5-high"
+status = "literature"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R171", "R172"]
+claim_issue = 292
+assumptions = ["shift gamma = (5,1^7; 3^2,0^6)/6 of the literature equivalent to our V = (1/2,1/2,0^6; (1^7,-1)/3), checked through gauge group, instanton numbers and the full spectrum, not by an explicit Weyl map"]
+evidence = ["arXiv:1309.6404", "arXiv:hep-th/9807124", "arXiv:hep-th/0612030", "notes/novelty-check.md"]
+
+[[result]]
+id = "R273"
+title = "R190 novelty is undetermined: for T = 1 every 6D (1,0) vacuum has H - V = 244, so the pairs (228,472), (255,499), (221,465), (255,499) only fix dim G; the gauge groups were not identified and the systematic 6D heterotic tables (hep-th/9807124, hep-th/9706158, hep-th/0612030) list T^4 orbifolds, not Gepner points"
+owner = "opus-5.5-high"
+status = "literature"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R190"]
+claim_issue = 318
+assumptions = ["readings 221 = E6 x SU(3) x E7 x U(1)^2 and 255 = SO(16) x E7 x U(1)^2 are plausible guesses, not computed"]
+evidence = ["arXiv:hep-th/9807124", "arXiv:hep-th/9706158", "arXiv:hep-th/0612030", "notes/novelty-check.md"]
+
+[[result]]
+id = "R274"
+title = "The rootless models R188/R195 (4D 7/32), R197 (6D SO(8)_3, 28/272) and R220 (4D 7/80) were not found in the sources checked; closest is Erler hep-th/9602032 (6D E8 level 2 x SO(8) with 2(248,1) + (1,8v+8s+8c)), different. Likely new as heterotic constructions, but the counts (7,32) and (7,80) are realised by known IIA Calabi-Yaus (R270, R271)"
+owner = "opus-5.5-high"
+status = "literature"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R195", "R197", "R220", "R270", "R271"]
+claim_issue = 316
+assumptions = ["bounded search (five papers plus web searches), not a systematic review of N = 2 asymmetric-orbifold classifications", "absence from the literature is not proved"]
+evidence = ["arXiv:hep-th/9602032", "arXiv:hep-th/0612030", "arXiv:hep-th/9807124", "notes/novelty-check.md"]
+
+[[result]]
 id = "R285"
 title = "Formal: for every rational charge q, exp(2 pi i q) = 1 iff q is an integer; on the trio charges 1/3, 2/3, 1 the GSO removes a and b and only a·b (charge 1) survives"
 owner = "opus-5.5-high"

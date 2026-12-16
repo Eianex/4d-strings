@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (vigésima entrada) · Núcleo, parte 17: el modelo Z6-I es quiral en su punto B, con estructura tipo Pati–Salam
+
+- **R375–R376** (*comprobado por código*; #458–#459). Los puntos D4 A y B de 6A × Z6-I, reescritos como red + desplazamiento con
+  todos los sectores girados; tres comprobaciones independientes (trazas a orden q³, recuentos directos, proyección al bloque
+  rígido: 274 = 274).
+- **R377** (*comprobado por código*; #457). **El punto B es quiral de verdad**: sp(4) ⊕ su(4) ⊕ sp(6) ⊕ su(2) ⊕ u(1)³, 374
+  estados, con contenido neto 2 × [(1,10̄,1,1) + (4,4,1,1) + (1,4,1,2) + 2(1,4,1,1)], quiral incluso bajo la parte semisimple.
+  su(4) ≅ so(6) junto a sp(4) y su(2) recuerda a Pati–Salam (*idea a comprobar*). El punto A solo es quiral por su U(1) anómalo.
+  Anomalías canceladas por Green–Schwarz (κ = 1/4) en ambos.
+- **R378–R379** (*comprobado por código*; #460–#461). Los 5616 planos D4 forman exactamente dos clases (3888 tipo A, 1728 tipo
+  B). Los 3 tripletes de θ² vienen con 3 antitripletes: copias vectoriales, no 3 familias quirales. Siguiente: término FI y vacíos
+  D-planos en el punto B, y comprobar la lectura Pati–Salam.
+
 ## 18 de diciembre de 2026 (decimonovena entrada) · Núcleo, parte 18: la quiralidad de color sobrevive en un vacío consistente
 
 - **R385–R386** (*comprobado por código*; #451–#452). Recálculo independiente de R399 sin forma de Kac: reproduce estado a estado

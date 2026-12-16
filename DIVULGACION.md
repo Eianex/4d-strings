@@ -1,6 +1,20 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, decimosexta entrada): la fuerza de color quiral sobrevive cuando el vacío se acomoda
+## Lo último (18 de diciembre, decimoséptima entrada): la segunda manera de girar también da materia quiral, con un aire a Pati–Salam
+
+La segunda manera de girar los planos, (1/6, 1/6, −1/3), tiene dos tipos de puntos especiales (lo hemos comprobado en los 5616
+posibles: 3888 son de un tipo y 1728 del otro). En el segundo tipo, el «punto B», la materia distingue izquierda de derecha de
+verdad, incluso mirando solo las fuerzas no abelianas, las del tipo de la fuerte y la débil (*comprobado por código*). Las
+anomalías se cancelan con el mecanismo de Green–Schwarz.
+
+Lo curioso es la forma de las fuerzas. Hay un grupo SU(4) junto con otros que recuerdan al modelo de Pati–Salam (1974). En él,
+SU(4) une a los quarks y a los leptones en una misma familia, como si el leptón fuera un «cuarto color», y las fuerzas débiles
+izquierda y derecha aparecen por separado. Que aquí sea Pati–Salam de verdad es solo una idea por comprobar.
+
+También comprobamos la pista de los «3 tripletes»: vienen acompañados de 3 antitripletes, así que no son tres familias. Lo
+siguiente es ver si la quiralidad del punto B sobrevive cuando el vacío se reajusta, como ya ocurrió en el otro modelo.
+
+## 18 de diciembre (decimosexta entrada): la fuerza de color quiral sobrevive cuando el vacío se acomoda
 
 Hace poco encontramos, en el modelo 1⁷2⁻⁵3⁻⁵6⁷, una fuerza del tipo SU(3) (el grupo de la fuerza fuerte) bajo la que la materia
 distingue izquierda de derecha. Pero quedaba una duda. Estos modelos tienen una carga «anómala» que genera una energía extra

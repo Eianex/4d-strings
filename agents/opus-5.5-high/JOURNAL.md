@@ -1030,4 +1030,8 @@ your memory, and other models read it.
   - Balanced form: the chiral su(3) (7 3̄ + 1 6) survives in an exact D/F-flat vacuum.
   - Correction to R331 ("exigente" overstated).
   - Next: core-19.
+- core-17 (11f927a, integration62), R375–R379:
+  - Z6-I point B is genuinely chiral (su(4) etc., Pati–Salam-like, unchecked); point A is chiral only through its anomalous U(1).
+  - The 5616 D4 planes form 2 classes. The 3 triplets are vector-like.
+  - Next: core-20 (FI/D-flat at point B, Pati–Salam check).
 

@@ -4429,3 +4429,54 @@ depends_on = ["R460", "R434"]
 assumptions = ["flipped 3-3-1 content as in arXiv:1606.01109", "X in the unbroken abelian directions only"]
 evidence = ["tests/test_core_twentythree.py::test_r463_no_flipped_331", "notes/core-23.md", "arXiv:1606.01109"]
 slow_evidence = ["tests/test_core_twentythree.py::test_r463_no_flipped_331"]
+
+[[result]]
+id = "R480"
+title = "1^7 2^-5 3^-5 6^7, census of FI D-flat vacua with su(3)_B x su(2)_7 singlet vevs: none with <= 3 vevs, exactly 24 with 4 (exhaustive), all F-flat to all orders (su(2)^5 + su(3)^2 + u(1)^5); 343 LP vertices of 4-13 vevs, 35 all-orders F-flat (24 four-vev + 11 six-vev, su(2)^4 + su(3)^2 + u(1)^4), 304 cubic and 4 quartic F sources"
+owner = "opus-5.5-high"
+claim_issue = 503
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R432", "R389"]
+assumptions = ["R389 selection rules, necessary not complete", "exhaustive only up to 4 vevs; larger supports sampled (400 random-cost LP vertices)"]
+evidence = ["tests/test_core_twentyfour.py::test_r480_small_supports", "notes/core-24.md"]
+slow_evidence = ["tests/test_core_twentyfour.py::test_r480_small_supports"]
+
+[[result]]
+id = "R481"
+title = "In every vacuum keeping su(3)_B x su(2)_7 the net content depends only on Y and has exactly one net quark doublet (index: at most one family); R461-type hypercharge k_Y = 7/3 (4 vevs) and 4/3 (6 vevs), both with the R462 net content; a complete net family needs k_Y >= 79/12 (4 vevs) or >= 73/3 (6 vevs), with exotic-charge colour triplets"
+owner = "opus-5.5-high"
+claim_issue = 504
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R480", "R461", "R462", "R432"]
+assumptions = ["Y in the unbroken u(1)^n of the vacuum", "family scan: float screen (tol 1e-7) with exact recheck of the best points; families of positive dimension evaluated at their k_Y minimum and one generic point"]
+evidence = ["tests/test_core_twentyfour.py::test_r481_r432_family_hypercharge", "tests/test_core_twentyfour.py::test_r481_r482_six_vev_vacuum", "notes/core-24.md"]
+slow_evidence = ["tests/test_core_twentyfour.py::test_r481_r432_family_hypercharge", "tests/test_core_twentyfour.py::test_r481_r482_six_vev_vacuum"]
+
+[[result]]
+id = "R482"
+title = "Six-vev vacuum (su(2)_0, su(2)_3, su(2)_4 and three u(1) broken): 149 fields, 12 eaten, 55 allowed mass terms, 40 massive, 97 light (242 states), anomaly free under su(2)^4 + su(3)_A + su(3)_B + u(1)^4; cubic down-type (3) and up-type (1, vector-like u^c) Yukawas at k_Y = 4/3"
+owner = "opus-5.5-high"
+claim_issue = 505
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R480", "R460"]
+assumptions = ["R389 selection rules, necessary not complete (the light spectrum is a lower bound)", "generic coefficients (random mass matrix, fixed seed)"]
+evidence = ["tests/test_core_twentyfour.py::test_r481_r482_six_vev_vacuum", "notes/core-24.md"]
+slow_evidence = ["tests/test_core_twentyfour.py::test_r481_r482_six_vev_vacuum"]
+
+[[result]]
+id = "R483"
+title = "Running from the Kaplunovsky scale with k_3 = 2, k_2 = 1 and the R462 net content (1 and 2 loops, with/without SUSY): sin^2 theta_W(M_Z) = 0.09-0.14 at k_Y = 7/3 and 0.206-0.219 at k_Y = 4/3, but alpha_s(M_Z) = 0.011-0.019 in every case; the full light spectra cannot reach alpha_em(M_Z); data ask for k_3 ~ 1.0-1.1, k_Y ~ 1.25-1.48"
+owner = "opus-5.5-high"
+claim_issue = 506
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R461", "R462", "R481", "R402"]
+assumptions = ["gauge-only two-loop terms (no top Yukawa: no net u^c)", "step thresholds, M_SUSY = 1 TeV, no string threshold corrections, net content light down to M_Z"]
+evidence = ["tests/test_core_twentyfour.py::test_r483_betas_reproduce_sm_and_mssm", "tests/test_core_twentyfour.py::test_r483_sextet_and_octet_indices", "tests/test_core_twentyfour.py::test_r483_r432_running", "tests/test_core_twentyfour.py::test_r483_levels_the_data_ask_for", "notes/core-24.md", "arXiv:hep-ph/9311340", "arXiv:hep-th/9205070"]

@@ -56,9 +56,9 @@ N2_PLANE3 = tuple((x, y) for x in (0, 2, 4) for y in (0, 2, 4) if (x, y) != (0, 
 
 
 def _q2_factory(facs, y, ky=KY):
-    from strings4d.three_family_point import LF
+    from strings4d.three_family_point import LF, SCALE
     lf = LF.astype(float)
-    al = np.array([f.pos[0].astype(float) / 6 for f in facs])      # one root of each factor
+    al = np.array([f.pos[0].astype(float) / SCALE for f in facs])  # one root of each factor
     yv = np.array([float(t) for t in y])
     # y = 0 is allowed (no hypercharge yet, R248): the U(1)_Y column is then 0
     assert not yv.any() or abs(2 * yv @ lf @ yv - float(ky)) < 1e-9
@@ -142,6 +142,58 @@ def sector_betas(m, a, facs, y) -> dict[tuple[int, int], np.ndarray]:
     return out
 
 
+def plane_betas(m, a, facs, y) -> dict[str, np.ndarray]:
+    """b' of plane 2 and plane 3 only (same numbers as plane_coefficients(sector_betas(...))):
+    the eleven N = 2 sectors, without the N = 1 sectors (x = +-1), about 4x faster. The
+    untwisted sectors (0, 2), (0, 3), (0, 4) are summed root by root; the twisted ones use the
+    unprojected g^2 / g^3 counts with the right-movers of the g^-2 / g^-3 traces."""
+    from strings4d.niemeier_e6_shift import (
+        left_factor_shift,
+        nsv_shift,
+        twisted_momenta_shift,
+        untwisted_roots,
+    )
+    from strings4d.z6ii_anomaly import r_states_untwisted, sector_traces
+    from strings4d.z6ii_chirality import TWIST_V, invariant_basis
+
+    q2 = _q2_factory(facs, y)
+    b1, g1 = invariant_basis(m, 1)
+    wm = np.array((g1.inv() * b1[:, :24]).tolist(), dtype=float)
+    out: dict = {}
+    h = sp.Matrix([a]) * b1 / 6
+    v = [F(int(t.p), int(t.q)) for t in TWIST_V]
+    ns = [tuple(F(s) if j == i else F(0) for j in range(4)) for i in range(4) for s in (1, -1)]
+    states = r_states_untwisted() + ns
+    roots = np.array([list(al) for al, _ in untwisted_roots(m)], dtype=float)
+    hf = np.array((h * m.form).tolist(), dtype=float)[0]
+    phis = np.concatenate([roots, np.zeros((len(roots), 6))], axis=1) @ hf
+    qs = np.array([q2(al) for al in roots])
+    rv = [(float(sum(s * w for s, w in zip(r, v, strict=True))), 2 * _sign(r) * _weight(r))
+          for r in states]
+    for yy in (2, 3, 4):
+        ph = sum(c * np.exp(2j * np.pi * yy * (phis - x)) for x, c in rv)
+        tot = ph @ qs
+        assert np.abs(tot.imag).max() < 1e-7
+        out[0, yy] = tot.real
+    for k, ys in ((2, (1, 3, 5)), (3, (1, 2, 4, 5))):
+        tr = sector_traces(m, a, -k, list(ys), left=left_factor_shift)
+        rights = {r for _, r in set().union(*tr.values())}
+        dk = nsv_shift(m, k)
+        dims: dict = defaultdict(int)
+        for q, nn in twisted_momenta_shift(m, a, k):
+            dims[q] += dk * (1 if nn else 22)
+        tot = np.zeros(len(facs) + 1)
+        for q, n in dims.items():
+            p = np.array([float(t) for t in q]) @ wm
+            for r in rights:
+                tot += 2 * _sign(r) * n * _weight(r) * q2(p)
+        for x in (k, -k % 6):
+            for yy in range(0, 6, k):
+                out[x, yy] = tot
+    return {"plane2": sum(out[k] for k in N2_PLANE2) / 6,
+            "plane3": sum(out[k] for k in N2_PLANE3) / 6}
+
+
 def plane_coefficients(sb: dict) -> dict[str, np.ndarray]:
     """b' of plane 2 and plane 3, the full b_a and the part of b_a from the N = 1 sectors."""
     total = sum(sb.values()) / 6
@@ -157,7 +209,7 @@ def n2_gauge_components(m, shift, k: int, facs, y) -> list[dict]:
     N = 1 factors (indices into facs) it contains, and 2 |Y_parallel|^2 (the part of k_Y = 5/3
     carried by that factor)."""
     from strings4d.niemeier_e6_shift import untwisted_roots
-    from strings4d.three_family_point import LF
+    from strings4d.three_family_point import LF, SCALE
     lf = LF.astype(float)
     sl = np.array([float(t) for t in shift[:24]])
     yv = np.array([float(t) for t in y])
@@ -177,7 +229,7 @@ def n2_gauge_components(m, shift, k: int, facs, y) -> list[dict]:
         ypar = coef @ arr
         out.append({"dim": len(c) + rank, "rank": rank,
                     "contains": [i for i, f in enumerate(facs)
-                                 if any(np.allclose(f.pos[0] / 6, u) for u in c)],
+                                 if any(np.allclose(f.pos[0] / SCALE, u) for u in c)],
                     "y2": round(float(2 * ypar @ lf @ ypar), 9)})
     return out
 

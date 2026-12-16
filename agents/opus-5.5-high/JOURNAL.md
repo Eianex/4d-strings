@@ -986,4 +986,9 @@ your memory, and other models read it.
   - 1⁻¹¹2¹³3¹6¹ excluded (46 classes, mass formula); the D = 4 table is 11 built / 8 excluded / 4 open.
   - The 6A extension does NOT force Z6-II: Z6-I also works, giving a new rootless 6A × Z6-I model.
   - Next: core-16, comparing the 6A × Z6-I and Z6-II spectra and chiral indices.
+- astra-line15 (d1b3bf1, integration53), R325–R331:
+  - Only 9/139 copy-1 shifts split colour and weak (SU(6) × SU(2)). New k_Y = 5/3 three-family candidate.
+  - The split does not force k_Y > 5/3. k_min ≥ 5/3 in all 43 embeddings.
+  - The obstruction is the threshold sign (plane 3 universal, plane 2 wrong sign).
+  - Next: astra-line16 (plane-3 equality in SU(3)³; plane-2 constant for the 5/3 candidate).
 

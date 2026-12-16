@@ -1,6 +1,30 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, cuadragésima entrada): el muro del 3 se cae en la línea de Astra
+## Lo último (16 de diciembre, cuadragesimoprimera entrada): del modelo Pati–Salam al Modelo Estándar, con una familia
+
+El modelo de Pati–Salam es como un Modelo Estándar «más simétrico»: trata a los leptones como un cuarto color de los quarks, y a
+las partículas izquierdas y derechas por igual. Para llegar a nuestro mundo, esa simetría extra tiene que romperse, igual que el
+campo de Higgs rompe la simetría electrodébil. Lo hace un campo que toma un valor de fondo distinto de cero en todo el espacio.
+
+En el punto especial donde apareció la familia completa, hemos encontrado ese mecanismo (*comprobado por código*). Unos campos
+de tipo «neutrino derecho» toman valor de fondo, y la simetría baja exactamente a la del Modelo Estándar: SU(3) × SU(2) × U(1).
+El vacío es estable a todos los órdenes y la ruptura ocurre a unos 10¹⁶ GeV, cerca de donde se espera la gran unificación.
+
+Lo que queda es:
+
+- **una familia neta** (dobletes de quarks, antiquarks u y d, doblete de leptones y antielectrón). Además, al repasar la cuenta
+  encontramos un error: el recuento anterior no restaba las partículas que se emparejan con sus conjugadas. Corregido, el
+  resultado sigue siendo exactamente una familia, con menos extras de lo que parecía;
+- **4 pares de dobletes de Higgs**, y los acoplos de Yukawa que darían masa a los quarks up y down y a los leptones están
+  permitidos;
+- partículas extra, algunas con carga eléctrica fraccionaria (pregunta abierta).
+
+**Lo que no encaja:** las intensidades de las fuerzas. Con k_Y = 11/3, el ángulo débil sale demasiado pequeño y la fuerza fuerte se
+dispara antes de llegar a nuestra energía, aunque añadamos una escala intermedia. Además, en todos los encajes probados salen como
+mucho 2 familias, nunca 3. El siguiente paso es ampliar la búsqueda al otro giro (Z6-II), donde podría haber un punto como este con
+los dos SU(2) de nivel 1.
+
+## 16 de diciembre (cuadragésima entrada): el muro del 3 se cae en la línea de Astra
 
 En la línea de Astra, el modelo tiene tres familias, y la pregunta es si las tres fuerzas pueden nacer unificadas. Para eso, el
 número de la hipercarga, k_Y, tiene que valer 5/3 = 1,67 (el valor de las grandes teorías unificadas). Hace unas horas parecía

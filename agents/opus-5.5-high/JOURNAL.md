@@ -1075,4 +1075,9 @@ your memory, and other models read it.
   - The R405 floor k_Y ≥ 3 is refuted. k_Y = 2 appears with 3 families, giving MSSM 2-loop sin²θ_W = 0.217 and α_s = 0.223.
   - No pair has k_Y < 2 in 430 of the 1098 pairs.
   - Next: astra-line19 (the 668 remaining pairs, and k_Y = 2 with x ≈ 3).
+- core-25 (da51ea4, integration72), R500–R506:
+  - R445 corrected to index 3, 1, 1, 3, 1 (still 1 family).
+  - Flat PS → SM breaking at 0.016 M_P. Light spectrum: 4 Higgs pairs, Yukawas allowed.
+  - Running fails with k_Y = 11/3. su(7)₁ gives no SU(5) families. At most 2 families.
+  - Next: core-27 (extend to Z6-II and out-of-census planes; thresholds at su(4)₁).
 

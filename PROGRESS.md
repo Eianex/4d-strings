@@ -4,6 +4,30 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (cuadragesimocuarta entrada) · Núcleo, parte 25: el vacío Pati–Salam se rompe hasta el Modelo Estándar, con una familia
+
+- **R501** (*comprobado por código*; corrige R445). Los recuentos 4, 1, 7, 10, 2 de R445 eran cotas superiores: el código no
+  restaba los campos conjugados con los mismos números cuánticos. El índice verdadero es n_Q, n_u, n_d, n_L, n_e = **3, 1, 1, 3,
+  1**: sigue siendo exactamente una familia neta, más 2 Q y 2 L extra, y otros estados. El máximo de 2 familias de R443 en el
+  punto B también era una cota; la conclusión de R444 (ninguna familia) se mantiene.
+- **R500** (*comprobado por código; las reglas de selección son necesarias, no completas*). Solo 25 de las 81 representaciones
+  irreducibles pueden tener masa, y ningún 4 o 4̄ de SU(4) la tiene. Corregido un error de conjugación en
+  `core_twenty.light_spectrum`.
+- **R502** (*comprobado por código*). **Ruptura de Pati–Salam a SU(3) × SU(2)_L × U(1)_Y.** Los 3 singletes de R445, más las
+  componentes de tipo neutrino de (4,1,2) y (4̄,1,2), dan un vacío exactamente D-plano y F-plano a todos los órdenes. La escala es
+  ⟨H⟩ ≈ 0,016 M_P. Queda además un sector oculto sp(6) × su(2)² × u(1).
+- **R503** (*comprobado por código*). En el espectro ligero el índice sigue siendo 3, 1, 1, 3, 1. Hay 4 pares de dobletes de Higgs,
+  y los Yukawas up, down y leptónico están permitidos a orden cúbico. Hay exóticos ligeros de carga fraccionaria (pregunta
+  abierta).
+- **R504** (*a 1 lazo, sin umbrales de cuerda*). Con k_Y = 11/3, sin²θ_W = 0,137 (con supercompañeros) y α_s no perturbativo. Una
+  escala Pati–Salam intermedia arregla sin²θ_W, pero no α_s: **los acoplos medidos no se reproducen**.
+- **R505** (*comprobado por código*). El punto su(7)₁ es quiral, con Green–Schwarz κ = 1/4, pero todo vacío rompe su(7), y bajo
+  los su(6) o su(5)₁ que quedan el espectro es vectorial: no hay familias de SU(5).
+- **R506** (*búsqueda con límite de tiempo, no una prueba*). En 380 + 385 encajes del Modelo Estándar, el máximo es **2** familias,
+  nunca 3.
+- Siguiente: umbrales de cuerda en el punto su(4)₁, y extender la maquinaria a 6A × Z6-II y a planos fuera del censo, buscando un
+  su(4)₁ con SU(2)_R de nivel 1 o con 3 familias.
+
 ## 16 de diciembre de 2026 (cuadragesimotercera entrada) · Línea de Astra, parte 18: el suelo k_Y ≥ 3 era un artefacto; el mínimo es 2
 
 - **R470** (*comprobado por código*; #515). Nueva búsqueda de hipercargas con poda por cota inferior exacta de k_Y. No pierde

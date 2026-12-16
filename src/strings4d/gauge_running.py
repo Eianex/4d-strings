@@ -279,6 +279,32 @@ def one_loop_prediction(thresholds, m_susy: float = 2.0e3, delta=(0.0, 0.0, 0.0)
             "alpha_inv_mz": [float(x) for x in a], "perturbative": ok}
 
 
+def ky_prediction(k_y: float, m_susy: float = 1.0e3,
+                  kaplunovsky: float = KAPLUNOVSKY) -> dict:
+    """One-loop MSSM prediction for a hypercharge of level k_Y (R242): at M_string
+    alpha_Y^-1 = k_Y alpha_string^-1, i.e. the GUT-normalised alpha_1^-1 = (3/5) k_Y
+    alpha_string^-1, alpha_2^-1 = alpha_3^-1 = alpha_string^-1; then the leading-log running of
+    one_loop_prediction (no exotics, no string thresholds), alpha_string fixed by alpha_em(M_Z),
+    M_string = g_string * kaplunovsky. k_Y = 5/3 reproduces one_loop_prediction([])."""
+    b_mssm = susy_betas(MSSM)[0]
+    c = np.array([0.6 * k_y, 1.0, 1.0])
+    au = 22.0
+    for _ in range(200):
+        ms = math.sqrt(4 * math.pi / au) * kaplunovsky
+        rest = (b_mssm / (2 * math.pi) * math.log(ms / m_susy)
+                + SM_B / (2 * math.pi) * math.log(m_susy / M_Z)
+                + np.array(CASIMIR_G) / (12 * math.pi))
+        # alpha_em^-1 = (5/3) a1 + a2 = (k_Y + 1) alpha_u^-1 + (5/3) rest_1 + rest_2
+        new = (ALPHA_EM_INV_MZ - 5 / 3 * rest[0] - rest[1]) / (k_y + 1)
+        if abs(new - au) < 1e-12:
+            break
+        au = 0.5 * au + 0.5 * new
+    a = c * au + rest
+    _, s2, als = observables(a)
+    return {"alpha_u_inv": au, "m_string": ms, "sin2": float(s2),
+            "alpha_s": float(als) if a[2] > 0 else float("nan")}
+
+
 def needed_shift(m_susy: float = 2.0e3, two_loop_offset=(0.0, 0.0, 0.0)) -> tuple[float, float]:
     """(x, y) = (Delta_2 - Delta_1, Delta_3 - Delta_2) of alpha_i^-1(M_Z) (beyond the MSSM, at
     one loop) that reproduces the measured sin^2 theta_W and alpha_s: with alpha_em fixed,

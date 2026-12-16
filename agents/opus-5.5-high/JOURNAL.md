@@ -1047,4 +1047,12 @@ your memory, and other models read it.
   - CP³ ≠ T⁶/Z6. Our planes are a point of CP³ = SO(6)/U(3), where Z6-II acts with (1/6, 1/3, −1/2).
   - D + 2 = 10 − D ⇔ D = 4 (the known SL(4, ℂ) link).
   - Local twistor-lift filter (a, b, a + b): Z6-II passes, Z6-I fails.
+- 2026-12-16: fixed the doc dates (entries dated 17/18 were written on 15/16).
+- Fixed the R331 slow test (accepts a Weyl-conjugate chi on x86 CI if the physics is identical).
+- Math README draft on math/readme-shtuka, awaiting the owner's approval.
+- core-21 (40aa15e, integration66), R430–R434:
+  - The chiral su(3)_B index is confirmed without χ (Bakalov–Kac θ).
+  - A chiral (3̄, 2) is massless in a new 4-vev vacuum.
+  - The 3-3-1 reading fails in R389.
+  - Next: core-23 (light spectrum and hypercharge in the R432 vacuum).
 

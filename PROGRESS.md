@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (trigesimoctava entrada) · Núcleo, parte 21: el su(3) quiral confirmado sin χ, y un doblete (3̄, 2)
+
+- **R430–R431** (*comprobado por código; la quiralidad de θ³ por argumento de anomalías*; #477–#478). El sector θ construido en el
+  marco original, sin desplazamiento χ (Bakalov–Kac), da 6 tripletes de su(3)_B y ningún sextete, igual que la forma de Kac; θ² y
+  θ⁴ son singletes y θ³ lleva ±2 tripletes. **El índice 7 3̄ + 1 6 queda confirmado de forma independiente**, y la alternativa
+  vectorial queda refutada.
+- **R432** (*comprobado por código*; #479). Los únicos campos cargados a la vez bajo su(3)_B y un su(2) son un (3̄, 2) y un (6̄, 2)
+  sin conjugados. El vacío R389 rompía justo ese su(2); hay un vacío nuevo de 4 vevs, D- y F-plano a todos los órdenes, que lo
+  conserva, y en él el (3̄, 2) queda sin masa. Leerlo como doblete de quarks es *idea a comprobar* (ese «color» es quiral).
+- **R433–R434** (*parcial; lectura negativa*; #480–#481). Ninguna otra forma Z6-II con punto de Gepner da un (3, 2) no girado. La
+  lectura 3-3-1 falla en el vacío R389 (sin color, sin las cargas u(1) necesarias). Siguiente: espectro ligero e hipercarga en el
+  vacío R432.
+
 ## 16 de diciembre de 2026 (trigesimoséptima entrada) · Twistores, parte 3: CP³ no es nuestro espacio interno, pero sí su «espacio de maneras»
 
 - **R450–R451** (*comprobado por código + literatura*; #472–#473). CP³ (χ = 4, curvatura positiva, no Calabi–Yau) y T⁶/Z6

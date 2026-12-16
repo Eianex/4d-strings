@@ -1,6 +1,18 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, trigesimocuarta entrada): los twistores de Penrose y nuestras 6 dimensiones escondidas
+## Lo último (16 de diciembre, trigesimoquinta entrada): la fuerza quiral confirmada por otro camino, y aparece algo con forma de quark
+
+La fuerza tipo SU(3) del modelo 1⁷2⁻⁵3⁻⁵6⁷, la que distingue izquierda de derecha, solo estaba calculada por un método. Ahora la
+hemos recalculado por un camino completamente distinto y sale lo mismo: sobran 7 antitripletes y 1 sextete (*comprobado por
+código*). Ya no depende de un solo cálculo.
+
+Y hay una novedad. En el Modelo Estándar, los quarks izquierdos son «(3, 2)»: sienten a la vez la fuerza fuerte (el 3) y la débil
+(el 2). Aquí aparece exactamente una partícula de ese tipo, un (3̄, 2), sin pareja opuesta, así que no puede volverse pesada. Antes
+no la veíamos porque el vacío que habíamos elegido rompía justo ese SU(2). Encontramos otro vacío igual de estable que lo conserva,
+y en él la partícula queda ligera. Que sea de verdad un quark es todavía una idea por comprobar. Lo siguiente es ver qué más queda
+ligero en ese vacío y si hay una hipercarga que dé las cargas eléctricas correctas.
+
+## 16 de diciembre (trigesimocuarta entrada): los twistores de Penrose y nuestras 6 dimensiones escondidas
 
 El espacio de twistores de Penrose, llamado CP³, tiene 3 dimensiones complejas, o sea 6 reales. Nuestras 6 dimensiones escondidas
 también se organizan en 3 planos complejos. ¿Son lo mismo? (*comprobado por código y con la literatura*)

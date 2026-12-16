@@ -4505,3 +4505,75 @@ depends_on = ["R460", "R434"]
 assumptions = ["flipped 3-3-1 content as in arXiv:1606.01109", "X in the unbroken abelian directions only"]
 evidence = ["tests/test_core_twentythree.py::test_r463_no_flipped_331", "notes/core-23.md", "arXiv:1606.01109"]
 slow_evidence = ["tests/test_core_twentythree.py::test_r463_no_flipped_331"]
+
+[[result]]
+id = "R500"
+title = "R445 vacuum light spectrum: mass terms (gauge, Z6, cubic H-momentum; all-orders bound 11, terms at degree 3-4) give masses to 25 of 81 g0 irreps, all self-conjugate; no su(4) 4 or 4bar gets a mass at any order; 56 light irreps (252 states); fixes the su(n) conjugation of core_twenty.mass_couplings at this point"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 508
+depends_on = ["R445"]
+assumptions = ["selection rules necessary, not complete: massive count is an upper bound"]
+evidence = ["tests/test_core_twentyfive.py::test_r500_light_spectrum_r445", "notes/core-25.md"]
+
+[[result]]
+id = "R501"
+title = "Correction to R445 (and R443): core_twentytwo._counts sums positive charge classes only (upper bound); the true SM index at the su(4)_1 point with Y = T3_R + (B-L)/2 is n_Q, n_u, n_d, n_L, n_e = 3, 1, 1, 3, 1 (one family) + 4 (3bar,1)_{-1/6} + 4 (1,1)_{1/2}; at point B the R443 example has signed e = 1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 509
+depends_on = ["R445", "R443"]
+assumptions = ["index under su(3) x su(2) x u(1)_Y alone"]
+evidence = ["tests/test_core_twentyfive.py::test_r501_true_sm_index", "tests/test_core_twentyfive.py::test_r501_signed_counts_point_b", "notes/core-25.md"]
+
+[[result]]
+id = "R502"
+title = "su(4)_1 point: R445 singlets + a theta^3 (B-L = -1) and a theta^2 (B-L = +1) SM-singlet state, weights 50, 22, 47, 2, 2: exactly D-flat, F-flat to all orders by gauge invariance alone (LP bound: no psi phi^n with n >= 2); breaks SU(4) x SU(2)_R -> SU(3) x U(1)_Y; unbroken su(3) x su(2)_L x u(1)_Y x sp(6) x su(2)^2 x u(1), anomaly-free u(1)s; <H> ~ 0.016 M_P"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 510
+depends_on = ["R445", "R500"]
+assumptions = ["vevs on weight states"]
+evidence = ["tests/test_core_twentyfive.py::test_r502_pati_salam_breaking_vacuum", "notes/core-25.md"]
+
+[[result]]
+id = "R503"
+title = "Light spectrum of the R502 vacuum (weight-level generic mass matrix, all orders n <= 5): 176 of 374 states massive; light SM content 4 Q + Qbar, 2 u^c + ubar, d^c, 7 (1,2)_{-1/2} + 4 (1,2)_{1/2}, 4 e^c + 3 ebar, fractional-charge exotics; index 3, 1, 1, 3, 1; cubic up, down and lepton Yukawas allowed"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 511
+depends_on = ["R502", "R501"]
+assumptions = ["selection rules necessary, not complete", "coefficients not computed"]
+evidence = ["tests/test_core_twentyfive.py::test_r503_light_sm_spectrum_and_yukawas", "notes/core-25.md"]
+
+[[result]]
+id = "R504"
+title = "Running at the su(4)_1 point (k_Y = 11/3, su(2)_L and su(3) level 1): sin^2 = 0.137 (MSSM) / 0.038 (SM), alpha_s non-perturbative; with a Pati-Salam stage (su(2)_R level 3, R445 light spectrum) sin^2 = 0.23 needs M_PS ~ 1e12 GeV (SUSY) or ~1e7 GeV (no SUSY) and alpha_3 is non-perturbative in every case"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 512
+depends_on = ["R402", "R500", "R502"]
+assumptions = ["one loop", "no string threshold corrections"]
+evidence = ["tests/test_core_twentyfive.py::test_r504_running", "notes/core-25.md"]
+
+[[result]]
+id = "R505"
+title = "su(7)_1 point (R442): 410 chirals (136+32+122+120), Green-Schwarz kappa = 1/4 (Tr Q_A = 1288, h_A^2 = 322), net 35 + 21 + 7 of su(7); its 3 g0-singlets all have Q_A > 0 so the FI term breaks su(7); D-flat vacua leave su(6)_1 or su(5)_1 (all-orders F-flat) and the spectrum is vector-like under them: no SU(5) family"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 513
+depends_on = ["R442"]
+assumptions = ["frame (0, 0) chosen by level matching", "vevs on weight states"]
+evidence = ["tests/test_core_twentyfive.py::test_r505_su7_point", "notes/core-25.md"]

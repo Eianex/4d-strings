@@ -2592,3 +2592,63 @@ claim_issue = 361
 depends_on = ["R116", "R225"]
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "one loop, M_SUSY = 1 TeV, no exotics, no string thresholds"]
 evidence = ["tests/test_astra_line13.py::test_hypercharge_level_screen", "tests/test_astra_line13.py::test_r116_smallest_level", "notes/astra-line13.md"]
+
+[[result]]
+id = "R280"
+title = "Independent check of R225 (own two-loop RGEs, textbook SM and MSSM coefficients, upward running to the self-consistent M_string = g 5.27e17 GeV): MSSM gives (sin^2 theta_W, alpha_s) = (0.2155, 0.210) at one loop and (0.2177, 0.235) at two loops (M_SUSY = 1 TeV); with the Q + Qbar pair sin^2 falls and alpha_s rises monotonically with M_Q, from (0.294, 0.116) at 1 TeV to (0.231, 0.199) at 1e15 GeV: no M_Q fits both. R225 confirmed"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 342
+depends_on = ["R225"]
+assumptions = ["independent verifier: own code (strings4d.verify_unif), not strings4d.gauge_running", "Kaplunovsky relation without string thresholds", "step thresholds, all superpartners at M_SUSY, DR-bar/MS-bar at M_SUSY, y_t(M_Z) = 0.97, tan beta = 10 (effect < 1e-3)"]
+evidence = ["tests/test_verify_unif.py::test_textbook_coefficients", "tests/test_verify_unif.py::test_mssm_string_mismatch_reproduced", "tests/test_verify_unif.py::test_q_pair_cannot_fit", "notes/verify-unif.md"]
+
+[[result]]
+id = "R281"
+title = "Independent check of R230: b_a from the 110 massless P2 multiplets with own Dynkin-index tables is (SO(8), SU(2)_s, SU(3), SU(2)_t, SU(2)_h, SU(4), SU(4)', Y) = (-15, 24, 16, 22, 22, 11, 11, 176/5); it equals (1/6) of the sum of the 35 sector supertraces; with the N = 2 sectors identified independently from v = (1/6, 1/3, -1/2) (plane 2: (0,3), (3,0), (3,3); plane 3: h, g in {0, 2, 4}; plane 1: none), b' = (0, 0, 48/5) on plane 2 and (15, 15, 15) on plane 3 for (SU(3), SU(2), Y). R230 confirmed"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 352
+depends_on = ["R230"]
+assumptions = ["independent verifier", "per-sector supertraces taken from strings4d.string_thresholds.sector_betas (not recomputed)"]
+evidence = ["tests/test_verify_unif.py::test_p2_beta_from_spectrum", "tests/test_verify_unif.py::test_sector_sum_rule_and_planes", "notes/verify-unif.md"]
+
+[[result]]
+id = "R282"
+title = "Independent check of R231 (own root-system classification on the 240 roots of the left lattice): V.alpha integral gives D4 + A2 + A1^3 + A3^2 (the seven P2 factors); 3 V.alpha integral (the <g^3>, plane-2 theory) gives D4 + D5^3, with SU(3)_c, SU(2)_s and SU(2)_t, all their roots, inside one D5 = SO(10) carrying 1/6 of k_Y; 2 V.alpha gives colour and weak in different A2's. R231 confirmed"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 353
+depends_on = ["R231"]
+assumptions = ["independent verifier", "untwisted roots only (no twisted gauge bosons), see R284"]
+evidence = ["tests/test_verify_unif.py::test_g3_sector_so10", "notes/verify-unif.md"]
+
+[[result]]
+id = "R283"
+title = "Independent check of the needed thresholds (R241): to reach (0.2312, 0.118) from the MSSM (M_SUSY = 1 TeV) the shifts of alpha^-1(M_Z) are (x, y) = (Delta_2 - Delta_1, Delta_3 - Delta_2) = (+3.21, +1.71) at one loop and (+2.75, +2.50) at two loops (confirmed); as shifts of alpha^-1 at M_string (where string thresholds act) the two-loop values are (+2.86, +2.31)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 360
+depends_on = ["R241", "R280"]
+assumptions = ["independent verifier", "same RGE assumptions as R280"]
+evidence = ["tests/test_verify_unif.py::test_needed_shifts", "notes/verify-unif.md"]
+
+[[result]]
+id = "R284"
+title = "The plane-2 statement Delta_3 - Delta_2 = 0 of R231/R241 does not need the absence of twisted gauge bosons in the <g^3> theory: extra gauge bosons can only merge simple factors, so SU(3)_c and SU(2)_s stay in one simple factor containing the SO(10) of R282"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 353
+depends_on = ["R282"]
+assumptions = ["the N = 2 threshold of a sector depends on a factor only through its simple factor (standard group theory)"]
+evidence = ["notes/verify-unif.md"]

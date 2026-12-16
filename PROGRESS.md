@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (decimoctava entrada) · Línea de Astra, parte 16: la simetría que bloquea el plano 3, y dónde se rompe
+
+- **R350–R351** (*comprobado por código, exacto bajo la hipótesis DKL de R255*; #442–#443). En los tres desplazamientos SU(3)³,
+  la igualdad b′₃ = b′₂ del plano 3 viene de la simetría Z3 de trinificación (el intercambio cíclico de los tres SU(3)); vale en
+  los 300 pares de 3 familias del barrido R326. Falla en 36 de 362 puntos por desplazamiento, ninguno con 3 familias.
+- **R352–R353** (*comprobado por código*; #444–#445). El nuevo módulo `plane_threshold` calcula la integral real del umbral. Para
+  el candidato k_Y = 5/3, la constante del plano 2 es (b′₃ − b′₂) × 2,067, el mínimo sobre todo T, U: ningún módulo cambia el
+  signo de R331 (coincide con los commits 610ed5d y 2ce9c20 de dot). Con constantes reales: sin²θ_W = 0,217 y α_s = 0,37.
+- **R354–R356** (*comprobado por código, muestra de 86 puntos*; #446–#447, #449). Con la copia 0 desplazada hay 45 pares de 3
+  familias sin la simetría protectora, y uno (s1 = 300100, s0 = 4100, s2 = 101003, s3 = 010003) tiene **el signo correcto para
+  α_s (y = +1,21)**: el obstáculo de signo de R331 no es universal. Pero su hipercarga tiene k_Y = 17/3 y no unifica. R355 corrige
+  R256: la constante del plano 3 de P2 es −7,35. Siguiente: barrer los ~5850 puntos SU(3)³ sin protección buscando y > 0 y
+  k_Y = 5/3 a la vez.
+
 ## 18 de diciembre de 2026 (decimoséptima entrada) · Sin supersimetría tipo 2, pregunta 2: hay un mundo 6A estable sin compañeras
 
 - **R365–R367** (*comprobado por código*; #437–#439). En Z6-II, añadir (−1)^F al giro devuelve la supersimetría (el plano girado
@@ -171,7 +185,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
   = 6h = 3q; D − 2 ≤ m₁ para toda forma), R290–R291 (`LefschetzSix.lean`: |1 − e^{iπ/3}| = 1; contribución unidad por punto fijo iff
   N = 6; corrección: «(24/ψ(N))/|1 − ζ_N|² = 2 iff N = 6» es falso, vale 2 también para N = 2, 3, 4).
 - **R255–R256** (*comprobado por código*). La constante del plano 3 (R235) es exactamente 0 en las diferencias hasta nivel 5; el valor
-  común −3,656 solo desplaza α_string. R235 queda superado.
+  común (−7,35 según R355, que corrige el −3,656 inicial) solo desplaza α_string. R235 queda superado.
 - **R270–R274** (*bibliografía*). R172 ya publicado (Nazaroglu 1309.6404; Stieberger hep-th/9807124). R188/R195/R197 y R218/R220
   probablemente nuevos; existen CY con (7, 31) y (7, 79) para un dual IIA (falta comprobar fibración K3).
 - **R275–R277.** R117 sin prueba estructural: solo vale para la suma de sectores; la trialidad de SO(8) no es el mecanismo; la vía de

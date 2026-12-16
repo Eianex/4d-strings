@@ -1,6 +1,20 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, decimocuarta entrada): un mundo de 4 dimensiones sin partículas compañeras y estable
+## Lo último (18 de diciembre, decimoquinta entrada): encontramos la simetría que frenaba la unificación, y un hueco
+
+En los modelos de Astra, uno de los dos planos escondidos corregía siempre por igual a la fuerza fuerte y a la débil, así que no
+ayudaba a que se encontraran. Ahora sabemos por qué (*comprobado por código*): en esos modelos hay tres copias de un mismo grupo
+de fuerzas, y una simetría que las rota en círculo (como girar un triángulo un tercio de vuelta) obliga a que las correcciones sean
+idénticas.
+
+Buscamos dónde esa simetría falla, y hay sitios. En una muestra pequeña aparecieron 45 modelos de tres familias sin ella, y en uno
+la corrección empuja la fuerza fuerte en el sentido correcto. Es la primera vez en esta línea. El obstáculo no es universal.
+
+Por desgracia, en ese modelo el número que fija la carga eléctrica vale 17/3 en lugar de 5/3, y con eso las fuerzas no se
+encuentran. El siguiente paso es claro: recorrer los unos 5850 puntos donde la simetría puede fallar, buscando uno que tenga a la
+vez el signo correcto y el 5/3.
+
+## 18 de diciembre (decimocuarta entrada): un mundo de 4 dimensiones sin partículas compañeras y estable
 
 Sin la supersimetría tipo 2 (la de las partículas compañeras como el selectrón) suele aparecer un problema: el «taquión», un
 estado con masa al cuadrado negativa. No es una partícula más rápida que la luz, sino la señal de que el vacío está en lo alto de

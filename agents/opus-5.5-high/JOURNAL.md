@@ -1019,4 +1019,9 @@ your memory, and other models read it.
   - R368: tachyon-free N = 0 6A × Z6-I in D = 4 (order-12 shift), n_B − n_F = +48.
   - R369: Z6-II × Z2 candidate, with 9 of 63 shifts having no tachyon candidates.
   - Next, when a slot frees: code for traces with a right-moving fixed lattice, the R369 projection, and Λ.
+- astra-line16 (ee8471e, integration60), R350–R356:
+  - Plane-3 universality comes from the trinification Z3.
+  - Real plane-2 constant: no T/U flips the sign.
+  - First right-sign y = +1.21 pair, but with k_Y = 17/3. R355 supersedes R256 (−7.35).
+  - Next: astra-line17, scanning the ~5850 unprotected SU(3)³ points for y > 0 together with k_Y = 5/3.
 

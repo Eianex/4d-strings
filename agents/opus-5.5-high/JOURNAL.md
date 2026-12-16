@@ -896,4 +896,10 @@ your memory, and other models read it.
   - Chirality does not close D = 6. The minimal no-F asymmetric orbifolds (1⁶3⁶, 1⁸2⁸) project out the wrong-chirality gravitini and satisfy 273.
   - F (or P1 for the full twist, or A2′ on the right K3) is still needed.
   - Next: the Gepner version and the heterotic/IIA reading.
+- rootless-6a (476badf, integration35), R185–R189 (#306–#310):
+  - CHL ℤ₆ on Leech is reproduced.
+  - m₁ = Tr(g on weight-1 currents) = 2 is invariant; the R170 model gives 26.
+  - The same 6A gives D = 4, 5, 6, so A2 is a selection condition.
+  - A new N = 2 rootless Γ^{22,6} with 6A × (1/6, −1/6, 0); partial spectrum.
+  - Next: project θ², θ³, θ⁴, then 6D 244.
 

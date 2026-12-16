@@ -4,6 +4,27 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (sexta entrada) · Padre sin raíces (Leech): m₁ invariante, pero A2 sigue siendo una elección
+
+**Resultados** (`notes/rootless-6a.md`; claims #306–#310).
+- **R185** (*comprobado por código* + bibliografía). CHL ℤ₆: 6A sobre Leech ⊕ E8(−1) más el desplazamiento de orden 6 en un círculo; sin
+  raíces en la parte torcida, ajuste de niveles en todos los sectores, degeneraciones 1. 4D N = 4, 6 multipletes vectoriales, rango 12.
+  Conocido (Persson–Volpato 1504.07260; Govindarajan–Gopala Krishna 0907.1410).
+- **R186.** m₁ = Tr(g en las 24 corrientes de peso 1) = 2: invariante. Para el modelo de R170 vale 26, así que leído de forma invariante
+  no cumple A2. En los puntos especiales comprobados (un par de raíces) m₁ no cambia; varios pares a la vez, sin comprobar
+  (Dong–Nagatomo math/9808088).
+- **R187** (*argumento físico* + Nikulin). La red invariante admite cinco planos hiperbólicos: el mismo 6A da CHL en D = 4, 5, 6. P1, C,
+  F ⇒ D = 4 solo dentro de H4. Forma invariante de A2: D − 2 = Tr(g en corrientes de peso 1) en un punto genérico, una condición de
+  selección.
+- **R188** (*comprobado por código*, exacto). Nuevo Γ^{22,6} par autodual (D4(3), A2⊗D4, A2⊗(U⊕U(2)), D4⊕U(3)²) con 6A izquierda y
+  (1/6, −1/6, 0) derecha, parte izquierda rígida sin raíces, ajuste de niveles en todos los sectores, degeneraciones 2, 1, 8, 1, 2. Nuevo
+  hasta donde sabemos (búsqueda no exhaustiva).
+- **R189.** Espectro parcial: U(1)⁶, n_V = 7 con S, 2 + 4 hipermultipletes en untwisted y θ ⊕ θ⁵; θ², θ⁴ (30) y θ³ (64) sin proyectar.
+  Orbifold asimétrico genuino.
+
+**Siguiente.** Proyección de θ², θ³, θ⁴ en R188; si su bloque invariante tiene dos planos hiperbólicos, subir a 6D y comprobar
+n_H − n_V = 244.
+
 ## 17 de diciembre de 2026 (quinta entrada) · Núcleo de Astra, parte 5: la quiralidad no cierra D = 6
 
 **Resultados** (`notes/intrinsic-core-d6-orbifold.md`, `src/strings4d/intrinsic_core_d6_orbifold.py`; claims #296–#299; *comprobado

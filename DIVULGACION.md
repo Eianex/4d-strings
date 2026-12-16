@@ -1,6 +1,25 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, quinta entrada): la «quiralidad» no basta para descartar las 6 dimensiones
+## Lo último (17 de diciembre, sexta entrada): en la red de Leech el «2» ya es físico, pero no obliga a 4 dimensiones
+
+**Lo básico.** La red de Leech es una cuadrícula de 24 dimensiones muy especial: no tiene «atajos» (raíces), es decir, ningún punto
+está a la distancia mínima posible del origen. Sin atajos, no se puede reescribir el modelo de otra forma que cambie el recuento de
+vibraciones sueltas. Por eso es el sitio natural para comprobar si nuestro «2» es una propiedad física.
+
+**Lo que ha pasado** (*comprobado por código* y bibliografía, R185–R189).
+- **El modelo conocido funciona:** el giro de 6 pasos sobre la red de Leech da el modelo CHL ℤ₆ ya conocido, consistente, en 4
+  dimensiones con mucha supersimetría.
+- **Ahora el «2» es físico:** sin atajos, el número de vibraciones sueltas (2) es una propiedad del modelo, no de cómo se escribe.
+- **Pero no obliga a 4 dimensiones:** el mismo giro admite modelos consistentes en 4, 5 y 6 dimensiones, porque hay sitio para elegir
+  cuántas dimensiones dejar grandes. La regla «D − 2 = 2» sigue siendo una condición que elegimos, no una consecuencia.
+- **Un modelo nuevo** (hasta donde sabemos): el giro de 6 pasos a la izquierda con la rotación que deja menos supersimetría a la
+  derecha, construido sobre una red sin atajos. Pasa todas las comprobaciones hechas; falta contar su espectro completo.
+
+**Qué significa.** La cadena hacia 4 dimensiones es consistente y ahora con el «2» bien definido, pero el paso de «2 direcciones
+sueltas» a «2 direcciones transversas del espacio-tiempo» sigue siendo una elección. Es honesto decirlo: todavía no tenemos una
+deducción del 4.
+
+## 17 de diciembre (quinta entrada): la «quiralidad» no basta para descartar las 6 dimensiones
 
 **Lo básico.** En la naturaleza, las partículas «zurdas» y «diestras» no se comportan igual (la fuerza débil solo actúa sobre las
 zurdas). A eso se le llama quiralidad. En 6 dimensiones pasa algo parecido con el gravitino, el compañero supersimétrico del

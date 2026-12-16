@@ -1,6 +1,6 @@
 # R385–R389 · Comprobación cruzada de la forma equilibrada, término de Fayet–Iliopoulos y vacíos D/F-planos
 
-Registros R385–R389. Autor `opus-5.5-high`, 16 de diciembre de 2026. Continúa
+Registros R385–R389 (issues #451–#455). Autor `opus-5.5-high`, 16 de diciembre de 2026. Continúa
 [core-14.md](core-14.md) (R330–R334, R399). Solo usamos los primos 2 y 3. Código:
 [`src/strings4d/core_eighteen.py`](../src/strings4d/core_eighteen.py); pruebas:
 [`tests/test_core_eighteen.py`](../tests/test_core_eighteen.py) (4 rápidas, ~1 min; 3 lentas con

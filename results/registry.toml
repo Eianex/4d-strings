@@ -3660,6 +3660,70 @@ assumptions = ["chirality at the enhanced points open (twisted weights)", "4D ga
 evidence = ["notes/core-16.md"]
 
 [[result]]
+id = "R385"
+title = "1^7 2^-5 3^-5 6^7 in the original frame (core_twelve traces with the balanced left oscillators 1/2, 1/3^2, 1/6^7): theta 78, theta^2 39, theta^3 42, theta^4 42, theta^5 0 left-handed fermions, identical state by state (B1 charge, r) to the Kac-frame spectrum of R399; untwisted E1, E2 not self-conjugate and E3 self-conjugate without chi; the chiral su(3)_B is orthogonal to B1 and not confirmed"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 451
+depends_on = ["R317", "R319", "R399"]
+assumptions = ["core_twelve trace method (orientation-corrected right characteristics)", "B1-resolved comparison is blind to order-3 changes of chi (R386)"]
+evidence = ["tests/test_core_eighteen.py::test_r385_balanced_left_oscillators", "tests/test_core_eighteen.py::test_r385_original_frame_counts", "tests/test_core_eighteen.py::test_r385_cross_check_state_by_state", "notes/core-18.md"]
+slow_evidence = ["tests/test_core_eighteen.py::test_r385_cross_check_state_by_state"]
+
+[[result]]
+id = "R386"
+title = "The Z/3 shift ambiguity of R399, reduced by the affine Weyl group of the 168 roots of I1 orthogonal to B1, is a shift of s along B1 (one class of Kac labels on D4 + E6 + E6); no computed observable separates the 12 candidates; the twining identities (m = 1, 2, to q^2) and the B1-resolved theta spectrum do not detect an order-3 change of chi even in 6A, so they are necessary checks, not determinations (correction to the wording of R331)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 452
+depends_on = ["R331", "R385", "R399"]
+assumptions = ["Weyl reflections in roots of I1 orthogonal to B1 lift to inner symmetries (up to an order-2 sign character)", "ambiguity localized, not resolved"]
+evidence = ["tests/test_core_eighteen.py::test_r386_twining_and_alcove", "notes/core-18.md"]
+slow_evidence = ["tests/test_core_eighteen.py::test_r386_twining_and_alcove"]
+
+[[result]]
+id = "R387"
+title = "One-loop Fayet-Iliopoulos term: Tr Q_A = |t_A| = sqrt(5760) (6A x Z6-II) and sqrt(1440) (1^7 2^-5 3^-5 6^7) for the unit-normalised anomalous charge; sqrt(xi)/M_P = 0.141 and 0.100 at g^2 = 1/2; in both models cancelling xi needs vevs of non-abelian charged fields"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 453
+depends_on = ["R333", "R399"]
+assumptions = ["xi = g^2 Tr Q_A M_P^2 / (192 pi^2) (literature: Dine-Seiberg-Witten 1987, Atick-Dixon-Sen 1987)", "sqrt(2) level-normalisation ambiguity"]
+evidence = ["tests/test_core_eighteen.py::test_r387_fayet_iliopoulos_6a", "tests/test_core_eighteen.py::test_r387_r389_balanced_vacuum_keeps_the_chiral_su3", "notes/core-18.md"]
+slow_evidence = ["tests/test_core_eighteen.py::test_r387_r389_balanced_vacuum_keeps_the_chiral_su3"]
+
+[[result]]
+id = "R388"
+title = "6A x Z6-II: four B1-neutral vevs cancel the FI term exactly (D-flat on the whole Cartan of g0, no off-diagonal D-term) and are F-flat by absence to all orders under gauge, Z6-twist and cubic H-momentum rules; unbroken su(2) + su(4)^2 + sp(4) + sp(6) + u(1)^2 (dim 66) containing B1: the vacuum is not forced to the generic point"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 454
+depends_on = ["R332", "R333", "R387"]
+assumptions = ["selection rules necessary, not complete (missing rules only remove terms)", "single-weight vevs", "Kac-frame weights of R332"]
+evidence = ["tests/test_core_eighteen.py::test_r388_6a_vacuum_keeps_b1_and_most_of_g0", "notes/core-18.md"]
+
+[[result]]
+id = "R389"
+title = "1^7 2^-5 3^-5 6^7: two su(3)_B-singlet vevs (untwisted E3 and theta^3) cancel the FI term exactly and are F-flat by absence to all orders; unbroken su(2)^6 + su(3)_A + su(3)_B + u(1)^6 (dim 40); su(3)_B keeps 7 net 3bar + 1 net 6 and the remaining u(1)^6 is anomaly-free: non-abelian chirality survives in a consistent supersymmetric vacuum"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 455
+depends_on = ["R385", "R386", "R387", "R399"]
+assumptions = ["stored chi (12 candidates give identical spectra, R386)", "selection rules necessary, not complete", "index invariance under su(3)_B-preserving vevs (physical argument)", "7 3bar + 1 6 not confirmed outside the Kac frame"]
+evidence = ["tests/test_core_eighteen.py::test_r387_r389_balanced_vacuum_keeps_the_chiral_su3", "notes/core-18.md"]
+slow_evidence = ["tests/test_core_eighteen.py::test_r387_r389_balanced_vacuum_keeps_the_chiral_su3"]
+
+[[result]]
 id = "R399"
 title = "1^7 2^-5 3^-5 6^7 at its Gepner point: su(2)^7 + su(3)^2 + u(1)^7, 44 vectors and 326 chirals; one su(3) is chiral (7 net 3bar + 1 net 6); one anomalous U(1) with P = (1/4) L Q; vector-like on B1"
 owner = "opus-5.5-high"

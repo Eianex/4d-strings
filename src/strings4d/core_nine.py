@@ -37,6 +37,7 @@ F = Fraction
 TWISTS = {
     "T4": (F(1, 6), F(-1, 6), F(0)),
     "Z6II": (F(1, 6), F(1, 3), F(-1, 2)),
+    "Z6I": (F(1, 6), F(1, 6), F(-1, 3)),  # R342 (core-13): right char poly (x-1)^{4-D} Phi3 Phi6^2
 }
 SIX_A = {1: 2, 2: 2, 3: 2, 6: 2}
 R220_SHAPE = {1: 1, 2: 7, 3: -3, 6: 3}
@@ -133,6 +134,8 @@ def block_signatures(mults: tuple, dim: int, twist: str = "T4") -> dict[str, tup
     a1i = a1 - (dim - 2)
     if twist == "T4":
         return {"B1": (a1i, 6 - dim), "B2": (a2, 0), "B3": (2 * a3, 0), "B6": (2 * a6, 4)}
+    if twist == "Z6I":
+        return {"B1": (a1i, 4 - dim), "B2": (a2, 0), "B3": (2 * a3, 2), "B6": (2 * a6, 4)}
     return {"B1": (a1i, 4 - dim), "B2": (a2, 2), "B3": (2 * a3, 2), "B6": (2 * a6, 2)}
 
 
@@ -750,6 +753,8 @@ def build(choice: dict) -> dict | None:
 def _right_charpoly(dim: int, twist: str = "T4"):
     if twist == "T4":
         return (X - 1) ** (6 - dim) * (X**2 - X + 1) ** 2
+    if twist == "Z6I":
+        return (X - 1) ** (4 - dim) * (X**2 + X + 1) * (X**2 - X + 1) ** 2
     return (X - 1) ** (4 - dim) * (X + 1) ** 2 * (X**2 + X + 1) * (X**2 - X + 1)
 
 

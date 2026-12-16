@@ -4,6 +4,18 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (undécima entrada) · Línea de Astra, parte 15: el obstáculo es el signo de los umbrales, no 5/3
+
+- **R325–R328** (*comprobado por código*; #398–#401). De los 139 desplazamientos de la copia 1, solo 9 separan color y débil bajo
+  g³ (siempre como SU(6) × SU(2)). Con la copia 0 sin desplazar salen 660 pares de 3 familias; en los 31 revisados, 6 admiten la Y
+  exacta del SM y uno tiene **k_Y = 5/3** (s1 = 100100, s2 = 000013, s3 = 001003). Pero en todos los puntos muestreados el plano 2
+  da b′₃ − b′₂ con el signo equivocado y el plano 3 sigue siendo universal (b′₃ = b′₂).
+- **R329–R331** (*exacto*; #402–#404; obstrucción propuesta por Astra). Separar color y débil **no** obliga a k_Y > 5/3 (R329),
+  y 5/3 no exige una GUT: en P2 y en el nuevo candidato sale de mezclar tres copias de E6. El coste mínimo de hipercarga
+  k_min = 2qᵀ(QG⁻¹Qᵀ)⁺q nunca baja de 5/3 en 43 embeddings y coincide con el k_Y hallado en 38 (R330). El obstáculo real es el
+  **signo de los umbrales** (R331, argumento físico con álgebra exacta). Siguiente: probar o romper b′₃ = b′₂ del plano 3 en los
+  tres desplazamientos SU(3)³ (¿simetría Z3 de trinificación?) y calcular la constante del plano 2 para el candidato 5/3.
+
 ## 18 de diciembre de 2026 (décima entrada) · Núcleo, parte 13: el censo avanza y la extensión de 6A no elige Z6-II
 
 - **R320–R323** (*comprobado por código, con la fórmula de masa de la literatura*; #395–#397). La forma 1⁻¹¹2¹³3¹6¹ queda excluida

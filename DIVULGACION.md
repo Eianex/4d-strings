@@ -1,6 +1,22 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, séptima entrada): dos maneras de girar, y la naturaleza no elige (todavía)
+## Lo último (18 de diciembre, octava entrada): por qué las fuerzas no se encuentran, más acotado
+
+En el mundo real las tres fuerzas (fuerte, débil y electromagnética) tienen intensidades distintas a baja energía, pero si las
+extrapolamos hacia energías altísimas casi coinciden en un punto. Eso es la «unificación». Para que salga bien, el número que fija
+cómo se mide la carga eléctrica dentro de la teoría grande tiene que ser 5/3. Es el valor de los libros de gran unificación.
+
+Astra sospechaba que separar las fuerzas fuerte y débil obligaba a estropear ese 5/3. Lo hemos comprobado con álgebra exacta
+(*comprobado por código*): no es así. Hay modelos con las fuerzas separadas y 5/3 exacto, y hemos encontrado uno nuevo con tres
+familias. Además, el 5/3 no exige una gran teoría unificada clásica: sale de mezclar tres piezas de la teoría.
+
+El problema real es otro. Al recorrer el camino desde la cuerda hasta nuestras energías, cada plano escondido corrige un poco la
+intensidad de cada fuerza. En todos los modelos revisados, un plano corrige a las tres por igual (no ayuda) y el otro corrige en
+el sentido contrario al que haría falta (*comprobado por código*). Ahora sabemos exactamente dónde está el obstáculo. Lo siguiente
+es ver si una simetría de tipo «tres copias iguales» explica que el primer plano sea siempre neutral, y calcular el valor exacto
+de la corrección del segundo en el nuevo candidato.
+
+## 18 de diciembre (séptima entrada): dos maneras de girar, y la naturaleza no elige (todavía)
 
 Astra propuso una idea bonita. Para que quede supersimetría en 4 dimensiones, las rotaciones de los tres planos escondidos tienen
 que sumar una vuelta entera, o sea, sus fases tienen que cancelarse. En nuestro caso 1/6 + 1/3 − 1/2 = 0. El bloque de 6

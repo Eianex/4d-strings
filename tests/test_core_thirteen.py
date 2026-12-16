@@ -121,3 +121,60 @@ def test_r322_shape_minus5_10_minus1_2_reduces_to_gluing():
     b = c.sublattice_gram(a2_6, sols[0])
     assert count_short(b, 2) == 0 and b.det() == 1296
     assert disc_invariants(b) == {2: (16, True, 0, 0), 3: (81, True, 0, 4)}
+
+
+def test_r340_n1_order6_right_twists_are_z6i_and_z6ii():
+    """R340: order-6 right rotations of three planes preserving exactly 4 supercharges are
+    Z6-I (1, 1, -2)/6 and Z6-II (1, 2, -3)/6 only (up to permutation and conjugation). Both
+    admit the split 'c = 3 block with dz -> e^{2 pi i/6} dz + K3 block with the inverse phase';
+    in Z6-II the split is unique, in Z6-I either 1/6 plane can be the torus."""
+    from fractions import Fraction as Fr
+
+    assert c.n1_order6_right_twists() == [(1, 1, 4), (1, 2, 3)]
+    z6i = (Fr(1, 6), Fr(1, 6), Fr(-1, 3))
+    z6ii = (Fr(1, 6), Fr(1, 3), Fr(-1, 2))
+    assert c.supercharges(z6i) == c.supercharges(z6ii) == 4
+    assert c.supercharges(c.G6_RIGHT) == 8
+    assert c.k3_torus_splits(z6ii) == [0] and c.k3_torus_splits(z6i) == [0, 1]
+
+
+def test_r341_six_a_lives_rootless_with_both_twists():
+    """R341: the 6A left block is realized rootless in D = 4 with Z6-I (new; D = 1, 3, 2, 3, 1)
+    as well as with Z6-II (R302; D = 2, 3, 8, 3, 2): even self-dual, char poly, level matching
+    in all sectors, integral NSV degeneracies, lambda.g^3 lambda even, rootless."""
+    m = c9.build(c.SIX_A_Z6I)
+    chk = c9.model_checks(m, c9.SIX_A, 4, "Z6I")
+    assert chk["ok"] and chk["D"] == [1, 3, 2, 3, 1]
+    m2 = c9.build(c9.REALIZED[("Z6II", 4)][(2, 2, 2, 2)])
+    chk2 = c9.model_checks(m2, c9.SIX_A, 4, "Z6II")
+    assert chk2["ok"] and chk2["D"] == [2, 3, 8, 3, 2]
+
+
+def test_r342_extension_group_and_gepner_glue():
+    """R342: with g_6A = (1/6, -1/6, 0), every admissible h (Z6-I type, Z6-II type, or the N = 2
+    one) generates the same right point group, all v in (Z/6)^3 with sum 0 (order 36), which
+    contains elements of both types; and a right-only h at the Gepner point cannot rotate a
+    glued A2(-1) by 1/6 or 1/2 (they act as -1 on A2*/A2)."""
+    from fractions import Fraction as Fr
+
+    hs = [(Fr(1, 6), Fr(-1, 3), Fr(1, 6)), (Fr(1, 3), Fr(-1, 2), Fr(1, 6)),
+          (Fr(0), Fr(-1, 6), Fr(1, 6))]
+    groups = [c.extension_group(h) for h in hs]
+    assert all(gr == groups[0] for gr in groups) and len(groups[0]) == 36
+    assert groups[0] == {(a, b, (-a - b) % 6) for a in range(6) for b in range(6)}
+    types = {c._canon(tuple(Fr(x, 6) for x in v)) for v in groups[0]}
+    assert {(1, 1, 4), (1, 2, 3)} <= types
+    assert c.a2_disc_action() == {"1/6": -1, "1/3": 1, "1/2": -1}
+
+
+def test_r342_z6i_census_rigid_filter():
+    """R342: the Z6-I census in D = 4 has 23 level-matched shapes; the rigid filter excludes the
+    7 stored ones (with Z6-II it excludes only 3)."""
+    rows = c9.census(4, "Z6I")
+    assert len(rows) == 23
+    ex = sorted(c9._key(r["frame"]) for r in rows if c9.rigid_excluded(r["mults"], 4, "Z6I"))
+    assert ex == sorted(c.Z6I_PACKING)
+    keys = {c9._key(r["frame"]) for r in rows}
+    assert keys == set(c.Z6I_REALIZED) | set(c.Z6I_PACKING) | set(c.Z6I_OPEN)
+    ex2 = [r for r in c9.census(4, "Z6II") if c9.rigid_excluded(r["mults"], 4, "Z6II")]
+    assert len(ex2) == c.Z6II_COUNTS["packing"]

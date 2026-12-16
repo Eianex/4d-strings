@@ -224,3 +224,187 @@ los invariantes de los pares.
 2. **Bloques B3 de Eisenstein** (rangos 10, 12 y 14) para las otras tres formas: enumerar géneros
    hermíticos sobre ℤ[ω] con la masa.
 3. **Los pares**: comparar las partes polares del índice supersimétrico nuevo.
+
+---
+
+# R340–R343 · Extensión de 6A por flujo espectral
+
+Registros R340–R343. Mismo autor y fecha. Pregunta del propietario (vía el agente padre): **¿una
+extensión consistente del bloque 6A de 6D obliga a los ángulos de Z6-II?** Código en la segunda
+parte de [`core_thirteen.py`](../src/strings4d/core_thirteen.py). Las pruebas `test_r340_*` a
+`test_r342_*` están en el mismo archivo de pruebas. Los espectros de compactificaciones T²/Z_k los
+calcula otra línea (core-15), así que aquí no hay tablas de espectro.
+
+## Respuesta corta
+
+**No.** Las condiciones pedidas dejan exactamente **dos** ángulos posibles, Z6-I y Z6-II, y el
+bloque 6A vive sin raíces con **los dos**.
+
+1. **Lado derecho** (R340). Pedimos orden 6, una fase sobre el operador de flujo espectral (h
+   conserva U(1)_R, así que es una rotación de U(3)) y exactamente 4 supercargas. Salen solo
+   Z6-I = (1, 1, −2)/6 y Z6-II = (1, 2, −3)/6, salvo permutación e inversión. Da igual que la
+   realización sea geométrica o asimétrica: solo cuentan los autovalores. Los dos admiten el corte
+   «toro con dz → e^{2πi/6} dz más K3 con la fase inversa»:
+   * Z6-II: 1/6 | (1/3, −1/2), y es el único corte posible.
+   * Z6-I: 1/6 | (1/6, −1/3), y hay dos (cualquiera de los dos planos de 1/6 puede ser el toro).
+2. **Con el bloque izquierdo 6A** (R341). Z6-II ya estaba construido (R302). **Nuevo: 6A × Z6-I
+   también existe sin raíces en D = 4.** Cumple el ajuste de niveles en todos los sectores,
+   degeneraciones NSV enteras (1, 3, 2, 3, 1) y λ·g³λ par.
+3. **La extensión en sentido de grupo** (R342). Si la extensión es literal, es decir el grupo
+   ⟨g_6A, h⟩ con g_6A = (1/6, −1/6, 0) de 6D, el grupo puntual derecho es **el mismo** para todo
+   h admisible: todos los v de (ℤ/6)³ con suma 0, un ℤ6 × ℤ6. Contiene elementos de tipo Z6-I y
+   de tipo Z6-II, así que tampoco elige ángulos. Además, en el punto de Gepner un h solo derecho
+   no puede girar 1/6 ni 1/2 un plano pegado a la izquierda: ese giro actúa como −1 sobre el
+   pegado 𝔽₃. Así que h tiene que actuar también a la izquierda.
+4. **Censo Z6-I** (R342). En D = 4 se realizan 7 formas (5 con P1, entre ellas 6A), 7 quedan
+   excluidas por empaquetamiento y 9 abiertas. Con Z6-II: 18, 3 y 2.
+5. **Lo que sí distinguiría** (R343). Con Z6-II, el bloque c = 3 queda determinado sin
+   ambigüedad: es el único plano de ángulo ±1/6. Con Z6-I hay dos elecciones. Pedir que el corte
+   K3 + toro sea único equivale a pedir que los tres planos tengan órdenes distintos (6, 3, 2).
+   Eso es la hipótesis «un plano por peso» con otro nombre. **No hemos derivado Z6-II sin
+   suponerla.**
+
+| Registro | Contenido | Confianza |
+|---|---|---|
+| R340 | Giros derechos de orden 6 con N = 1 exacto y fase sobre el flujo espectral: solo Z6-I y Z6-II. Los dos admiten el corte toro (1/6) + K3 (fase −1/6); el corte es único solo en Z6-II | comprobado por código (enumeración exacta) |
+| R341 | 6A × Z6-I existe sin raíces en D = 4 (D = 1, 3, 2, 3, 1); 6A × Z6-II también (R302) | comprobado por código |
+| R342 | ⟨g_6A, h⟩ es el mismo ℤ6 × ℤ6 para todo h; un h solo derecho en el punto de Gepner tiene orden 3 en los planos pegados; censo Z6-I 7 / 7 / 9 | comprobado por código + argumento físico (pegado en Gepner) |
+| R343 | Las condiciones pedidas no obligan a Z6-II. Lo hace la unicidad del corte K3 + toro, que equivale a «un plano por peso» | deducción a partir de R340–R342 |
+
+## 1. Lo básico
+
+**El flujo espectral.** En una teoría de cuerdas con supersimetría, la parte interna derecha tiene
+una simetría U(1)_R. El operador de flujo espectral es el estado que corresponde a la forma
+holomorfa Ω: Ω_K3 (una 2-forma) en la K3 de 6D, y Ω₃ = Ω_K3 ∧ dz al añadir un toro T² de
+coordenada z. **Una supersimetría de 4D sobrevive si Ω₃ no cambia.** Por eso, si el toro gira
+dz → e^{2πi/6} dz, la K3 tiene que dar a Ω_K3 la fase inversa e^{−2πi/6}.
+
+**Ángulos.** Una rotación de tres planos se escribe v = (v₁, v₂, v₃): cada plano gira 2π v_j.
+Sobre Ω₃ la fase es e^{2πi(v₁ + v₂ + v₃)}, así que hace falta v₁ + v₂ + v₃ = 0 (módulo 1). Las
+supercargas de 4D son espinores con pesos s = (±½, ±½, ±½), cuatro por quiralidad. Uno sobrevive
+si s·v es entero, y cada uno que sobrevive son 4 supercargas reales.
+
+**Ejemplo, Z6-II**: v = (1/6, 1/3, −1/2). Sobrevive s = (½, ½, ½), porque s·v = 0. Con
+s = (½, −½, −½), s·v = (1/6 − 1/3 + 1/2)/2 = 1/6, no entero. Así que solo hay un espinor: 4
+supercargas, N = 1. La K3 son los planos 2 y 3, y 1/3 − 1/2 = −1/6 es la fase inversa del toro.
+El modelo 6A de 6D, en cambio, gira (1/6, −1/6, 0): conserva dos espinores (8 supercargas, N = 2).
+
+## 2. R340: solo hay dos ángulos
+
+El programa recorre los 6³ = 216 vectores v con v_j ∈ {0, 1/6, …, 5/6} y se queda con los de
+orden exactamente 6 que conservan exactamente 4 supercargas (con el levantamiento de suma 0). Salen
+dos clases, salvo permutar planos y cambiar v por −v:
+
+* **Z6-I** = (1/6, 1/6, −1/3);
+* **Z6-II** = (1/6, 1/3, −1/2).
+
+Esto vale para cualquier realización, geométrica o asimétrica. Que h dé una fase sobre el flujo
+espectral obliga a conservar U(1)_R, es decir a vivir en U(3). Una acción en U(3) de orden 6 está
+fijada por sus tres ángulos. Las traslaciones derechas no añaden nada: si la rotación no tiene
+vectores fijos, rotación × traslación es conjugada a la rotación (R316).
+
+**El corte K3 + toro.** Un plano puede ser el toro si su ángulo es ±1/6 y los otros dos dan la
+fase inversa de orden 6:
+
+* en Z6-II, solo el plano de 1/6 (K3 = (1/3, −1/2));
+* en Z6-I, cualquiera de los dos planos de 1/6 (K3 = (1/6, −1/3)).
+
+Confianza: **comprobado por código** (`test_r340_*`), enumeración exacta con fracciones.
+
+## 3. R341: el bloque 6A vive con los dos
+
+Recordatorio: 6A = 1²2²3²6² tiene autovalores 1, −1, ω, ζ₆ con multiplicidades a = (8, 4, 4, 2).
+Con Z6-I en D = 4, los bloques tienen signaturas:
+
+* B1 = (6, 0) y B2 = (4, 0), los dos rígidos (sin parte derecha);
+* B3 = (8, 2), que lleva el plano de −1/3;
+* B6 = (4, 4), que lleva los dos planos de 1/6.
+
+Con Z6-II, B2 = (4, 2) lleva el plano de 1/2. La búsqueda en biblioteca de `core_nine` (ampliada
+con el giro Z6-I) encuentra un modelo sin raíces:
+
+* B1 = A2(2) ⊕ D4(3), B2 = A2(2)²;
+* B3 = A2 ⊕ A2(−1) ⊕ A2(2)³, B6 = A2(−2)² ⊕ D4.
+
+Pasa todas las comprobaciones de R253: la red es par y autodual, el polinomio característico es
+el izquierdo (6A) por el derecho (Φ₃ Φ₆²), hay ajuste de niveles del vacío y de los momentos en
+todos los sectores, las degeneraciones NSV son enteras, D = (1, 3, 2, 3, 1), y λ·g³λ es par.
+Las dos partes rígidas (B1 y B2) no tienen raíces.
+
+Así que **las condiciones de consistencia que sabemos comprobar no separan Z6-I de Z6-II**.
+También las cumple 6A × Z6-I.
+
+Confianza: **comprobado por código** (`test_r341_*`). La invariancia modular completa en los
+sectores mixtos queda cubierta como en R253: ajuste de niveles en todos los sectores θ^k,
+degeneraciones NSV enteras y la condición de Vafa λ·g³λ par.
+
+## 4. R342: la extensión como grupo, el punto de Gepner y el censo Z6-I
+
+**Si «extender» quiere decir añadir un h que conmuta con g_6A**, el orbifold de 4D es por el
+grupo ⟨g_6A, h⟩. La parte derecha de g_6A es (1/6, −1/6, 0). Dos elecciones de h que difieran en
+una potencia de g_6A dan el mismo grupo, y todos los h admisibles (tipo Z6-I, tipo Z6-II, o el de
+N = 2 (0, −1/6, 1/6)) difieren así. El grupo es siempre
+
+> {v ∈ ((1/6)ℤ/ℤ)³ : v₁ + v₂ + v₃ = 0} ≅ ℤ6 × ℤ6 (36 elementos),
+
+que contiene elementos de los dos tipos. El grupo no elige ángulos. Que ese orbifold ℤ6 × ℤ6 sea
+consistente no lo hemos comprobado.
+
+**En el punto de Gepner** (R318), cada plano derecho es un A2(−1), pegado a la izquierda por su
+grupo discriminante A2*/A2 ≅ 𝔽₃. Un h que solo actúa a la derecha (trivial a la izquierda) tiene
+que dejar fijo ese pegado. Medimos la acción de los giros de A2 sobre 𝔽₃:
+
+* 1/3 actúa como +1;
+* 1/6 y 1/2 actúan como −1.
+
+Así que **un h solo derecho tiene orden 3** en los planos pegados. Un h de orden 6 tiene que
+actuar también sobre la red izquierda, y eso es lo que hacen los modelos 6A × Z6-I y 6A × Z6-II:
+un solo generador con parte izquierda 6A.
+
+**Censo Z6-I** (D = 4, las 23 formas con ajuste de niveles del vacío; son las mismas 23 que con
+Z6-II y con T⁴, porque las energías derechas son siempre múltiplos de 1/6):
+
+| giro | construidas | excluidas por empaquetamiento | abiertas |
+|---|---|---|---|
+| Z6-I | 7 (5 con P1: 1⁻¹2⁸3³, 6A, 1¹2⁷3⁻³6³, 1⁴2¹3⁻⁴6⁵, 1⁷2⁻⁵3⁻⁵6⁷) | 7 | 9 |
+| Z6-II | 18 | 3 | 2 |
+
+Con Z6-I hay más formas excluidas porque B2 es rígido (no lleva plano derecho), y un bloque rígido
+grande necesita det grande para no tener raíces. Es una diferencia de «tamaño» entre las dos
+familias, no una inconsistencia de Z6-I. Las 9 abiertas son búsquedas de biblioteca sin éxito, no
+exclusiones.
+
+Confianza: **comprobado por código** (`test_r342_*`). El grupo y la acción sobre 𝔽₃ son exactos;
+el censo comprueba el filtro rígido y guarda las construcciones. Que el pegado de Gepner obligue a
+fijar 𝔽₃ es un **argumento físico** (un h trivial a la izquierda fija los vectores pegados módulo
+la red derecha).
+
+## 5. R343: qué haría falta para obligar a Z6-II
+
+**La condición de índice quiral no ayuda, por ahora.** En un punto genérico, el espectro de
+6A × Z6-II es vectorial: índice quiral cero bajo U(1)⁶ (R317). El argumento de R317, que la
+isometría −1 conmuta con g, se aplicaría igual a Z6-I. Así que «índice quiral no nulo» no se
+cumple en el punto genérico para ninguno de los dos. Solo puede aparecer en puntos de simetría
+ampliada (Gepner, R319), donde el cálculo de los sectores torcidos está abierto. No hemos
+calculado el espectro de 6A × Z6-I: eso le toca a la línea de espectros.
+
+**La única diferencia estructural que encontramos** es la unicidad del corte. En Z6-II, el
+bloque c = 3 (el toro) es el único plano con ángulo ±1/6, así que la descomposición «K3 de 6D +
+toro» queda fijada por el propio giro. En Z6-I hay dos planos con 1/6 y la descomposición es
+ambigua. Si se exige que la extensión determine su propio toro, sale Z6-II. Pero esa exigencia
+equivale a que los tres planos tengan órdenes distintos (6, 3 y 2), que es la hipótesis «un plano
+por peso» de R304–R305. Así que **no hemos derivado Z6-II sin esa hipótesis.**
+
+**Sobre el bloque c = 3.** Añadir un bloque de c = 3 ya es elegir D = 4. La carga central interna
+derecha pasa de 6 (D = 6) a 9 (D = 4), y con ello se eligen los dos planos transversos que se
+compactan. Para que el bloque saliera solo haría falta un principio que pidiera una fase de orden
+6 sobre Ω, y no solo sobre Ω_K3. En D = 6 eso es imposible: con dos planos y suma 0, ninguna
+rotación con N = 1 de 6D tiene esa fase sobre Ω_K3, porque N = (1, 0) en 6D pide que Ω_K3 sea
+invariante. Esta parte es **argumento físico**, no un teorema del repositorio.
+
+## Siguiente paso (extensión)
+
+1. Espectro de 6A × Z6-I (genérico y en Gepner) con la maquinaria de core-12, para comparar el
+   índice quiral con el de 6A × Z6-II.
+2. Comprobar la consistencia del orbifold ℤ6 × ℤ6 = ⟨g_6A, h⟩ (sectores mixtos, torsión discreta).
+3. Buscar una condición física que haga único el corte K3 + toro sin suponer «un plano por peso».

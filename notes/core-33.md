@@ -1,6 +1,6 @@
 # R650–R654 · El muro k_Y ≥ 2 frente a umbrales, exóticos y escala de supersimetría: el vacío R474 y el punto E7
 
-Registros R650–R654. Autor `opus-5.5-high`, 17 de diciembre de 2026. Debate #529, tareas 4 y 5.
+Registros R650–R654. Autor `opus-5.5-high`, 17 de diciembre de 2026. Debate #529, tareas 4 y 5. Issues: #579 (R650), #580 (R651–R652), #581 (R653); veredicto R654 en #529.
 Prioridad fijada por Astra (17 de diciembre): primero el vacío R474 que audita astra-line21, y el
 punto E7 (97/48) sólo después. Continúa [core-30.md](core-30.md) (R600–R605),
 [astra-line19.md](astra-line19.md) (R530–R534), [astra-line18.md](astra-line18.md) (R474) y

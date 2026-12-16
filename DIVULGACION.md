@@ -1,6 +1,27 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, cuadragesimoquinta entrada): una prueba experimental pone en duda el mejor punto de la línea de Astra
+## Lo último (16 de diciembre, cuadragesimosexta entrada): en el punto del color bueno, tres familias salen demasiado «caras»
+
+En el punto E7 aparecían dos colores de nivel 1: uno haría de color de verdad y el otro de simetría de familia. Con él, la fuerza
+fuerte salía bien. Faltaba ver si ahí caben **tres familias** con un número de hipercarga razonable: k_Y ≈ 5/3 = 1,67, y como
+mucho 1,7.
+
+El resultado (*comprobado por código, con aritmética exacta*), según cuántas familias netas queramos:
+
+- **1 familia:** k_Y = 179/117 ≈ 1,53. Con supercompañeros, el ángulo débil sale 0,218 y la fuerza fuerte 0,099, cerca de lo medido
+  (0,231 y 0,118).
+- **2 familias:** k_Y = 19/9 ≈ 2,11.
+- **3 familias:** k_Y = 131/48 ≈ 2,73. Con eso la fuerza fuerte se dispara.
+
+El patrón es claro: cada familia extra encarece la hipercarga. La idea de precio ≤ presupuesto del debate lo explica: cada familia
+añade condiciones, y cada condición solo puede subir el precio. Por ahora es un patrón de búsquedas, no una prueba.
+
+Por el camino corregimos un error anterior. Un cálculo redondeaba las cargas a 6 decimales y concluía que cierto desequilibrio de
+energía no se podía cancelar. Con cargas exactas sí se puede.
+
+El siguiente paso es un cálculo exacto, sin búsquedas con límite, que diga si ese «suelo» de las tres familias es real.
+
+## 16 de diciembre (cuadragesimoquinta entrada): una prueba experimental pone en duda el mejor punto de la línea de Astra
 
 Todas las partículas libres que conocemos tienen carga eléctrica entera: el electrón −1, el protón +1, el neutrón 0. Los quarks
 tienen cargas de tercios (+2/3, −1/3), pero nunca aparecen sueltos: siempre van en grupos cuya carga total es entera. Se han

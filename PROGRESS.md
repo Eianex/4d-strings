@@ -4,6 +4,26 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (cuadragesimonovena entrada) · Núcleo, parte 28: en el punto E7, tres familias cuestan k_Y ≈ 2,73
+
+- **R550** (*comprobado por código; a órdenes altos es un argumento físico*; #543). La regla del momento H no cambia R524: los 15
+  vacíos siguen siendo F-planos hasta grado 8, y 14 mantienen un conflicto de término D real (un antitriplete de familia del sector
+  θ³ con una sola copia).
+- **R551** (*comprobado por código, exacto*; #544). **Corrige R524**: cancelar FI conservando color × su(3)_F × su(2)_L sí es
+  posible. El fallo anterior venía de redondear las cargas a 6 decimales. Solo con campos neutros bajo todo el grupo no abeliano
+  sigue siendo imposible, con certificado racional exacto.
+- **R552** (*comprobado por código; F-planitud hasta grado 8, búsqueda no exhaustiva*; #545). 22 vacíos limpios conservan color ×
+  su(3)_F × su(2)_L. Otros 41 rompen su(3)_F → su(2)_F, y ninguno admite ni una familia.
+- **R553** (*comprobado por código, aritmética exacta*; #546). k_Y mínimo según el número de familias netas: 1 → 179/117 ≈ 1,53;
+  2 → 19/9 ≈ 2,11; **3 → 131/48 ≈ 2,73**. El vacío de 3 familias tiene índice (4, 3, 3, 7, 3), Yukawas cúbicos permitidos y
+  exóticos de carga fraccionaria (pregunta abierta). Los valores más bajos de la búsqueda en coma flotante eran artefactos.
+- **R554** (*comprobado por código*; #547). Con k₃ = k₂ = 1: k_Y = 131/48 da α_s no perturbativo. k_Y = 179/117 da, con
+  supercompañeros, sin²θ_W = 0,218 y α_s = 0,099, pero con una sola familia.
+- **R555** (#548). En el punto D4 + E7 + E8, las helicidades heredadas del punto Gepner dan un su(6) anómalo: el espectro quiral
+  de ese punto sigue abierto.
+- Lectura: en el punto E7 parece haber un suelo de k_Y ≈ 2,4–2,7 para tres familias. Es un patrón, no una prueba, y concuerda con
+  R580. Siguiente: un programa entero exacto que certifique o rompa ese suelo.
+
 ## 16 de diciembre de 2026 (cuadragesimoctava entrada) · Línea de Astra, parte 20: el k_Y = 2 trae cargas de ±1/2 libres
 
 - **R570** (*comprobado por código, exacto*; #540). En los 8 pares con k_Y = 2 (R474) hay 43 estados quirales sin color ni carga

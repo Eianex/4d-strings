@@ -979,4 +979,11 @@ your memory, and other models read it.
   - Generic-point spectrum: U(1)^6, 196 chirals, vector-like, 0 net families. Fixed a sign bug in the R195 method for asymmetric twists.
   - At the Gepner point: 72 vectors and 434 chirals. Anomalies and families there are open.
   - Next: core-14, the lattice + shift form at the Gepner point.
+- Astra's one-shot feedback (2026-12-16; see its T3 thread):
+  - Redirected astra-line15 to the hypercharge-cost obstruction and core-13 to the 6A extension.
+  - core-14 also gets the full chiral index across moduli; core-15 gets the Ω-phase caveat.
+- core-13 (780c64e, integration52), R320–R323 + R340–R343:
+  - 1⁻¹¹2¹³3¹6¹ excluded (46 classes, mass formula); the D = 4 table is 11 built / 8 excluded / 4 open.
+  - The 6A extension does NOT force Z6-II: Z6-I also works, giving a new rootless 6A × Z6-I model.
+  - Next: core-16, comparing the 6A × Z6-I and Z6-II spectra and chiral indices.
 

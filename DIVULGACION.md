@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, sexta entrada): la regla «un plano por peso» era una forma de mirar, no una propiedad
+## Lo último (18 de diciembre, séptima entrada): dos maneras de girar, y la naturaleza no elige (todavía)
+
+Astra propuso una idea bonita. Para que quede supersimetría en 4 dimensiones, las rotaciones de los tres planos escondidos tienen
+que sumar una vuelta entera, o sea, sus fases tienen que cancelarse. En nuestro caso 1/6 + 1/3 − 1/2 = 0. El bloque de 6
+dimensiones ya trae su giro de 1/6; quizá la consistencia obligue a que los otros dos sean exactamente 1/3 y −1/2.
+
+Lo hemos comprobado (*comprobado por código*): no obliga. Con giros de orden 6 hay exactamente dos soluciones que conservan una
+supersimetría: la nuestra, (1, 2, −3)/6, y otra, (1, 1, −2)/6, donde dos planos giran igual (1/6 + 1/6 − 2/6 = 0). Las dos
+funcionan con nuestro bloque, y de paso ha salido un modelo nuevo en 4 dimensiones con la segunda. Elegir la primera equivale a
+pedir que los tres planos giren a ritmos distintos (cada 6, cada 3 y cada 2 pasos), que es la misma condición de antes con otro nombre.
+Lo siguiente es ver si las partículas que salen distinguen las dos opciones.
+
+También avanzó el censo de formas en 4 dimensiones: una más queda excluida (8 excluidas, 11 construidas, 4 abiertas), usando la
+fórmula de masa, una suma que dice cuándo una lista de redes de puntos está completa.
+
+## 18 de diciembre (sexta entrada): la regla «un plano por peso» era una forma de mirar, no una propiedad
 
 Las seis direcciones extra se pueden ver como tres planos, y el giro del modelo rota cada plano por una fracción de vuelta completa:
 1/6, 1/3 y 1/2 (la suma es 1/6 + 1/3 + 1/2 = 1, una vuelta entera, que es lo que deja una supersimetría en 4 dimensiones). La parte

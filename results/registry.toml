@@ -4182,6 +4182,71 @@ assumptions = ["Pati-Salam identified by the algebra only (levels 2, 1, 1 or 2, 
 evidence = ["tests/test_core_twenty.py::test_r423_pati_salam", "notes/core-20.md"]
 
 [[result]]
+id = "R430"
+title = "1^7 2^-5 3^-5 6^7, theta sector without chi: explicit Bakalov-Kac sigma-twisted module of the Narain lattice VOA (defect 6, 78 massless left states); the g0 zero modes close into g0; su(3)_B = 6 triplets + 60 singlets (no sextet), su(3)_A = 6 + 6bar + 42; profile equal to the Kac frame state by state"
+owner = "opus-5.5-high"
+claim_issue = 477
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R385", "R399", "R410"]
+assumptions = ["floating point on an exact algebra (Bakalov-Kac relations and zero-mode homomorphism checked to 1e-12)", "theta = sigma-twisted in the sense Y(sigma a, z) = Y(a, e^{2 pi i} z), the convention of r = q + V"]
+evidence = ["tests/test_core_twentyone.py::test_r430_bakalov_kac_relations_theta", "tests/test_core_twentyone.py::test_r430_theta_su3b_chi_free", "notes/core-21.md", "arXiv:math/0402315"]
+slow_evidence = ["tests/test_core_twentyone.py::test_r430_theta_su3b_chi_free"]
+
+[[result]]
+id = "R431"
+title = "1^7 2^-5 3^-5 6^7, theta^2 and theta^3 without chi (ground states, T of dimension 81 and 128, sigma action): theta^2 + theta^4 are su(3) singlets; theta^3 carries +-2 su(3)_B triplets and no sextet; no twisted sector has a sextet, so the vector-like alternative (1 triplet + 1 sextet) is refuted; with anomaly freedom the twisted total is 8 triplets and the index 7 3 + 1 6bar of R399 is confirmed chi-free"
+owner = "opus-5.5-high"
+claim_issue = 478
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R410", "R430"]
+assumptions = ["overall scalar of sigma on T_k not fixed: every sigma eigenclass reported (counts 39, 42 match R385)", "anomaly freedom used only to pick the theta^3 helicity class"]
+evidence = ["tests/test_core_twentyone.py::test_r431_bakalov_kac_relations_ground", "tests/test_core_twentyone.py::test_r431_ground_sectors_chi_free", "notes/core-21.md"]
+slow_evidence = ["tests/test_core_twentyone.py::test_r431_ground_sectors_chi_free"]
+
+[[result]]
+id = "R432"
+title = "1^7 2^-5 3^-5 6^7: the only fields charged under su(3)_B and su(2)_7 are one (3bar, 2) and one (6bar, 2), untwisted, with no conjugates (an index); a 4-vev vacuum is D-flat and F-flat to all orders under the R389 rules and keeps su(2)^5 + su(3)_A + su(3)_B + u(1)^5, so a chiral (3bar, 2) stays massless"
+owner = "opus-5.5-high"
+claim_issue = 479
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R389", "R399", "R431"]
+assumptions = ["selection rules necessary, not complete (more rules only remove F terms)", "masslessness of the (3bar, 2) by the index argument", "reading as a quark doublet is an idea to check (su(3)_B is chiral)"]
+evidence = ["tests/test_core_twentyone.py::test_r432_chiral_32_survives", "notes/core-21.md"]
+slow_evidence = ["tests/test_core_twentyone.py::test_r432_chiral_32_survives"]
+
+[[result]]
+id = "R433"
+title = "chi-free scan of su(n>=3) x su(2) bifundamentals at the Gepner points of the other Z6-II forms (untwisted sector): 8 of 18 forms have a Gepner point; only 6A has any, 2 (4,2) + 1 (4bar,2) and 3 (4,2) + 2 (6,2) of su(4) x su(2), and 6A is vector-like; no other form has an untwisted (3,2); 1^7 2^-5 3^-5 6^7 reproduces R432"
+owner = "opus-5.5-high"
+claim_issue = 480
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R399", "R432"]
+assumptions = ["untwisted sector only: twisted sectors of the other forms not computed (theta code assumes E1 = -1/6)", "Gepner point as constructed by core_twelve (A2(-1) planes)"]
+evidence = ["tests/test_core_twentyone.py::test_r433_untwisted_bifundamentals_other_forms", "notes/core-21.md"]
+slow_evidence = ["tests/test_core_twentyone.py::test_r433_untwisted_bifundamentals_other_forms"]
+
+[[result]]
+id = "R434"
+title = "3-3-1 reading: the su(3)_B index (7 3bar + 1 6 up to conjugation) equals the SU(3)_L index of the flipped 3-3-1 model and the R389 light content is its SU(3)_L content plus 3 vector-like pairs and an octet, but no su(3)_B field carries colour and no u(1)^6 direction gives the flipped X charges (X(3) in {X(6)/2, -X(6)}, needed X(L) = 2 X(6))"
+owner = "opus-5.5-high"
+claim_issue = 481
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R412", "R431"]
+assumptions = ["R389 vacuum only; other vacua (e.g. R432) not tested", "flipped 3-3-1 content as in arXiv:1606.01109"]
+evidence = ["tests/test_core_twentyone.py::test_r434_no_flipped_331_charges", "notes/core-21.md", "arXiv:1606.01109"]
+slow_evidence = ["tests/test_core_twentyone.py::test_r434_no_flipped_331_charges"]
+
+[[result]]
 id = "R450"
 title = "CP^3 versus T^6/Z6: stringy Hodge numbers (factorised torus) Z6-I (29, 5), Z6-II (35, 11), controls Z3 (36, 0), Z4 (31, 7), chi = 48, 48, 72, 48; CP^3 Betti 1,0,1,0,1,0,1, chi = 4, Fano; Z(K3) = K3 x S^2 Betti 1,0,23,0,23,0,1, chi = 48. Not the same space; chi = 48 shared with Z(K3) is a coincidence (Z4 also 48)"
 owner = "opus-5.5-high"

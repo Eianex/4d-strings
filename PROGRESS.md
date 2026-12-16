@@ -4,6 +4,28 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (undécima entrada) · Síntesis del núcleo: 6A sin raíces + C ⇒ D ∈ {4, 6}; D = 4 ⇔ H4⁺
+
+**Resultados** (`notes/core-synthesis.md`, `src/strings4d/core_synthesis.py`; claims #323, #325, #327, #329, #331).
+- **R205** (*comprobado por código* + bibliografía). En el trío, etiqueta = 6·peso = 3·carga: la simetría de etiqueta actúa como
+  exp(iπJ₀) y su cuadrado es la GSO. a y b (cargas 1/3, 2/3) siempre se proyectan fuera; solo a·b sobrevive. C nunca sobrevive a la GSO,
+  en ningún D (6 portadores en c = 6, 95 en c = 9). La «cubierta» sin proyectar no es intrínseca: (1)⁶ proyecta a K3 o a T⁴.
+- **R206** (*comprobado por código*, exacto). El giro derecho de R197 en el punto de Gepner E × E′: 729 pares de rotaciones de orden 6,
+  243 con C (mismo test que R152); añadir un T² trivial da el de R188 con C intacto. 4D y 6D en pie de igualdad para C (en el punto de
+  Gepner, no en la red de R188/R197).
+- **R207.** Censo D = 3–10: H3 (c_R ∈ 3ℤ, c_R ≥ 3) + C + modelo sin raíces con orden 6 a la derecha deja D ∈ {4, 6}; D impar cae por H3;
+  D = 8 por C; los CHL fallan C en todo D.
+- **R208** (deducción exacta; independencia por R196/R197). H1–H3 + padre sin raíces con 6A + **H4⁺: m₁ − (D − 2) ≥ 0** ⇒ D = 4 y la
+  igualdad de A2. H4⁺ = H4 en forma invariante (1^{4−D}2²3²6² es permutación iff D ≤ 4). H4 es independiente: R197 cumple H1–H3, P1, C,
+  F y {2,3}, vive en D = 6 y tiene traza interna −2.
+- **R209** (*comprobado por código*). A2′ depende del representante (2 en K3, 1 en T⁴, 0 en T⁴ × T²): no sustituye a H4.
+
+**Enunciado honesto para un artículo.** «6A sin raíces + H3 + C ⇒ D ∈ {4, 6}; D = 4 ⇔ H4⁺», con R197 como prueba de que H4⁺ hace falta.
+H4⁺ no tiene derivación física conocida.
+
+**Siguiente.** Buscar un argumento físico para H4⁺ o un modelo 4D sin raíces con traza interna negativa; comprobar si el punto de
+R197 es el de Gepner E × E′.
+
 ## 17 de diciembre de 2026 (décima entrada) · Núcleo, parte 7: el lado IIA no da mecanismo; la regla de partida cuenta puntos fijos de K3
 
 **Resultados** (`notes/core-iia.md`, `src/strings4d/core_iia.py`; claims #324, #326, #328, #330, #332).

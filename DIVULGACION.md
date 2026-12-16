@@ -1,6 +1,27 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, décima entrada): la regla de partida cuenta los puntos fijos de K3
+## Lo último (17 de diciembre, undécima entrada): el balance honesto, 4 o 6 dimensiones y una sola condición que decide
+
+**Lo básico.** La cadena tenía dos lados. A la izquierda, el giro de 6 pasos (que fija el «2»). A la derecha, el canal de peso 1/6: un
+trío de estados con pesos 1/6, 1/3 y su suma 1/6 + 1/3 = 1/2, que salía del acoplamiento cúbico X³. La esperanza era que el lado
+derecho eligiera por sí solo las 4 dimensiones.
+
+**Lo que ha pasado** (*comprobado por código*, R205–R209).
+- **El trío no sobrevive a la proyección final de la cuerda** (la «proyección GSO», que elimina los estados incompatibles con los
+  fermiones). Sus dos miembros tienen cargas 1/3 y 2/3, que no son enteras, y la proyección siempre los quita; solo sobrevive su
+  producto, de carga 1/3 + 2/3 = 1. Esto pasa en cualquier número de dimensiones.
+- **El modelo de 6 dimensiones lleva el canal exactamente igual que el de 4**, así que el canal no distingue 4 de 6.
+- **Recuento en D = 3 a 10:** juntando todas las condiciones quedan solo **D = 4 o D = 6**. Las dimensiones impares caen por otra
+  condición; el 8 cae por el canal.
+- **El teorema que sí vale:** con el giro de 6 pasos sobre una red sin atajos, más una condición (que llamamos H4⁺: «la parte interna
+  del giro sigue siendo una permutación de vibraciones»), sale **D = 4**. Y esa condición es imprescindible: el modelo de 6 dimensiones
+  cumple todo lo demás y solo falla en ella.
+
+**Qué significa.** Este es el balance honesto de la noche: «giro de 6 pasos + canal de peso 1/6 ⇒ 4 o 6 dimensiones; 4 si y solo si
+la parte interna es una permutación». Es un enunciado limpio, comprobado, con su supuesto a la vista. No es todavía una deducción de
+las 4 dimensiones desde cero; el supuesto H4⁺ no tiene aún una razón física.
+
+## 17 de diciembre (décima entrada): la regla de partida cuenta los puntos fijos de K3
 
 **Lo básico.** Nuestra regla de partida era D = 2 + 24/(suma de los divisores de N). Para N = 6, los divisores son 1, 2, 3 y 6, que
 suman 1 + 2 + 3 + 6 = 12; entonces 24/12 = 2 y D = 2 + 2 = 4. El 24 venía de las 24 vibraciones transversas de la cuerda (26 − 2 = 24).

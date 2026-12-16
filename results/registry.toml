@@ -2556,3 +2556,39 @@ claim_issue = 356
 depends_on = ["R230", "R231"]
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "series computed to p^2 <= 8", "size estimate is a physical argument, not a bound"]
 evidence = ["tests/test_astra_line12.py::test_plane3_residual_is_not_forced_to_vanish", "notes/astra-line12.md"]
+
+[[result]]
+id = "R240"
+title = "The 48 k_Y = 5/3 readings of R116 are one content class: the 36 with copy 0 'shifted' (D4 Kac 0006, 0060, 6000: y0 a minuscule SO(8) weight, in the dual of Gamma^g with y0^2 = 1, not in Gamma^g) have records identical to their unshifted twins; multiplets by representation, Y and anomalous charge, exotics, Tr Q_A = 5184, mass classes, 123 vev candidates, b and b' all agree"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 359
+depends_on = ["R116", "R117", "R202", "R230"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "equality checked on the massless spectrum and the listed invariants; a full isomorphism of the models is a conjecture"]
+evidence = ["tests/test_astra_line13.py::test_k53_points_are_one_class", "tests/test_astra_line13.py::test_shifted_point_recomputed", "tests/test_astra_line13.py::test_minuscule_copy0_shift_is_dual_vector", "tests/data/astra_line13_classes.json", "scripts/astra_line13_classify.py", "notes/astra-line13.md"]
+
+[[result]]
+id = "R241"
+title = "Unification screen of the single k_Y = 5/3 class: at all 48 points SU(3)_c and the weak SU(2) sit in one SO(10) of the <g^3> N = 2 theory (plane 2 gives Delta_3 - Delta_2 = 0 exactly), b' plane 3 = (15, 15, 15), b = (16, 24, 176/5); with MSSM light content the needed (x, y) is ~ (+3.2, +1.7) at one loop, ~ (+2.8, +2.5) at two loops; no point reaches it (negative result)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 360
+depends_on = ["R240", "R231", "R233", "R234"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "two-loop target with a fixed two-loop offset (approximate)", "the plane-3 constant of R235 not included"]
+evidence = ["tests/test_astra_line13.py::test_k53_class_unification_screen", "notes/astra-line13.md"]
+
+[[result]]
+id = "R242"
+title = "No hypercharge reading of R116 has k_Y < 5/3 (values 5/3, 2, 3, 17/3, 35/3); with MSSM content at one loop sin^2 theta_W(M_Z) falls with k_Y (0.2155 at 5/3, 0.105 at 17/3) and the measured value needs k_Y ~ 1.458 (then alpha_s ~ 0.147): no other hypercharge of R116 helps"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 361
+depends_on = ["R116", "R225"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "one loop, M_SUSY = 1 TeV, no exotics, no string thresholds"]
+evidence = ["tests/test_astra_line13.py::test_hypercharge_level_screen", "tests/test_astra_line13.py::test_r116_smallest_level", "notes/astra-line13.md"]

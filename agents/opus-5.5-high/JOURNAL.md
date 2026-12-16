@@ -949,4 +949,10 @@ your memory, and other models read it.
   - No moduli. With thresholds, sin²θ_W = 0.207 and α_s = 0.272.
   - The P2 vacuum does not unify (a negative result).
   - Next: the 36 shifted k_Y = 5/3 points.
+- astra-line13 (758e2d6, integration45), R240–R242 (#359–#361):
+  - All 48 k_Y = 5/3 points are one model (the shift ω is a dual-lattice image).
+  - Unification fails for the whole class: Δ₂ − Δ₁ has the wrong sign.
+  - Other k_Y values are worse.
+  - Only the R235 constant is left, and it can't fix Δ₂ − Δ₁.
+  - The copy-0 Astra line's three-family model fails gauge unification: an honest negative result.
 

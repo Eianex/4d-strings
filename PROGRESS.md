@@ -4,6 +4,22 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (tercera entrada) · Línea de Astra, parte 13: los 48 puntos con k_Y = 5/3 son un solo modelo
+
+**Resultados** (`notes/astra-line13.md`; claims #359–#361; *comprobado por código*).
+- **R240.** El desplazamiento de copia 0 en los 36 puntos (etiquetas de Kac 0006, 0060, 6000) es un peso minúsculo ω de SO(8) en el
+  dual de Γ^g con ω² = 1: la imagen de «sin desplazamiento» que R117 ya sugería. Los 48 comparten grupo, multipletes (representación,
+  hipercarga, carga anómala), exóticas, Tr Q_A = 5184, clases de masa, 123 candidatos a vev, b y b′. Un solo modelo (igualdad a todo
+  nivel de masa: conjetura).
+- **R241** (exacto). En los 48, SU(3) y SU(2) en un mismo SO(10) de g³ (plano 2: Δ₃ − Δ₂ = 0); b′ = (15, 15, 15) en el plano 3; b = (16,
+  24, 176/5). Objetivo real con el vacío MSSM `mssm4`: Δ₂ − Δ₁ ≈ +3,2 (+2,8 a dos lazos) y Δ₃ − Δ₂ ≈ +1,7 (+2,5). El «+8» de R233 era
+  del vacío R175. Disponible: 0 (plano 2), ≤ +0,5 (exóticas), y la constante sin calcular del plano 3 (R235).
+- **R242** (un lazo). R116 solo da k_Y = 5/3, 2, 3, 17/3, 35/3; con MSSM, sin²θ_W baja con k_Y (0,2155 → 0,105). 0,2312 pediría k_Y ≈ 1,46
+  (y aun así α_s ≈ 0,147).
+
+**Conclusión.** La línea de Astra (barrido copia 0) da un único modelo de 3 familias con k_Y = 5/3 y vacío MSSM, que no unifica: Δ₂ − Δ₁
+tiene el signo equivocado en todo lo que el modelo aporta. Queda la constante del plano 3 (R235), que no puede arreglar Δ₂ − Δ₁.
+
 ## 18 de diciembre de 2026 (segunda entrada) · Línea de Astra, parte 12: los umbrales de cuerda no rescatan P2
 
 **Resultados** (`notes/astra-line12.md`, `src/strings4d/string_thresholds.py`; claims #352–#357; *comprobado por código* salvo donde se

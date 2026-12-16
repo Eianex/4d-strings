@@ -1,6 +1,25 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, segunda entrada): las correcciones de la cuerda no salvan las intensidades de las fuerzas en P2
+## Lo último (18 de diciembre, tercera entrada): los 48 mundos de gran unificación eran uno solo
+
+**Lo básico.** En el barrido de la línea de Astra contamos 48 puntos con la normalización de gran unificación (k_Y = 5/3). Si fueran
+modelos distintos, alguno podría acertar las intensidades medidas de las fuerzas aunque P2 no lo haga.
+
+**Lo que ha pasado** (*comprobado por código*, R240–R242).
+- **Los 48 puntos son el mismo modelo.** Los 36 que parecían distintos llevan un «desplazamiento» que, mirado con el producto correcto
+  de la red, equivale a no desplazar nada. Todos tienen exactamente el mismo grupo de fuerzas, las mismas partículas, las mismas
+  cargas y los mismos coeficientes.
+- **La prueba de las fuerzas falla para todos:** las fuerzas fuerte y débil viven en el mismo grupo en un plano interno, así que la
+  cuerda no puede separarlas por ahí. Haría falta un empujón de unas 2,5 unidades en una dirección y de unas 3 en otra, y la segunda
+  tiene el signo equivocado en todo lo que el modelo puede aportar.
+- **Otras normalizaciones no ayudan:** el barrido solo da k_Y = 5/3, 2, 3, 17/3 o 35/3, y cuanto mayor es, peor sale el ángulo de mezcla
+  (0,2155 para 5/3; 0,105 para 17/3). Para acertar 0,231 haría falta k_Y ≈ 1,46, que no aparece.
+
+**Qué significa.** La línea de Astra produce un único modelo con 3 familias, el MSSM a baja energía y la normalización de gran
+unificación, pero ese modelo no reproduce las intensidades medidas de las fuerzas. Es un resultado negativo claro. Queda un único
+cálculo de la cuerda sin hacer, y aun en el mejor caso no arreglaría una de las dos diferencias.
+
+## 18 de diciembre (segunda entrada): las correcciones de la cuerda no salvan las intensidades de las fuerzas en P2
 
 **Lo básico.** Al bajar desde la escala de la cuerda, cada fuerza cambia de intensidad según las partículas que «ve». Además, la propia
 cuerda añade una corrección de arranque (los «umbrales»), debida a los infinitos estados pesados que tiene. Esa corrección podía haber

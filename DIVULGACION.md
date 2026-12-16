@@ -1,6 +1,22 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, decimotercera entrada): sin imponer la supersimetría, sale sola
+## Lo último (18 de diciembre, decimocuarta entrada): un mundo de 4 dimensiones sin partículas compañeras y estable
+
+Sin la supersimetría tipo 2 (la de las partículas compañeras como el selectrón) suele aparecer un problema: el «taquión», un
+estado con masa al cuadrado negativa. No es una partícula más rápida que la luz, sino la señal de que el vacío está en lo alto de
+una colina y va a rodar hacia otro estado. Una teoría con taquión es inestable.
+
+Hemos encontrado una versión de uno de nuestros modelos 6A en 4 dimensiones sin supersimetría tipo 2 y sin ningún taquión, en
+ningún tamaño de las dimensiones escondidas (*muy probable: comprobado por código más un criterio estándar para los sectores que
+el código no alcanza*). Es la segunda manera de girar, (1/6, 1/6, −1/3), combinada con un cambio de signo para la materia y un
+pequeño desplazamiento de orden 12 (12 = 2 · 2 · 3, solo primos 2 y 3). El patrón 6A sigue intacto. Es el mismo tipo de truco
+que hace estable a la famosa cuerda SO(16) × SO(16) de 1986.
+
+Para nuestro modelo principal, (1/6, 1/3, −1/2), todavía no está: hay 9 candidatos prometedores sin taquiones a la vista, pero
+falta completar el cálculo. Tampoco sabemos aún la energía del vacío, que en un mundo sin compañeras no se cancela y es
+justamente lo que podría relacionarse con la energía oscura. A masa cero hay 48 bosones más que fermiones.
+
+## 18 de diciembre (decimotercera entrada): sin imponer la supersimetría, sale sola
 
 Hasta ahora elegíamos los ángulos de giro de los tres planos escondidos exigiendo que sumaran cero (1/6 + 1/3 − 1/2 = 0), que es
 lo mismo que exigir la supersimetría tipo 2, la de las partículas compañeras. Quitamos esa exigencia y miramos qué pasa

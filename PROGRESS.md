@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (decimoséptima entrada) · Sin supersimetría tipo 2, pregunta 2: hay un mundo 6A estable sin compañeras
+
+- **R365–R367** (*comprobado por código*; #437–#439). En Z6-II, añadir (−1)^F al giro devuelve la supersimetría (el plano girado
+  −1/2 la absorbe), así que romperla exige un segundo generador (Z6 × Z2, como en SO(16) × SO(16)). La versión simple de Z6-I,
+  g·(−1)^F, es N = 0 pero tiene un taquión en θ. El modelo prioritario 6A × (1/2, 1/2, 1/3) tiene taquión en θ²/θ⁴ (abierto con
+  desplazamientos de orden 12).
+- **R368** (*muy probable*: código más el criterio de ajuste de niveles de Vafa; #440). **Primera versión estable sin supersimetría
+  tipo 2 de un modelo 6A en D = 4**: 6A × Z6-I con g·(−1)^F y un desplazamiento de orden 12 (solo primos 2 y 3), δ = (0, 1/4 | 0,
+  1/12, 1/12, 1/12). Sin taquiones en ningún sector ni punto de módulos, sin gravitino, forma 6A intacta, U(1)⁶, sin raíces;
+  n_B − n_F = +48 a masa cero. Constante cosmológica: sin calcular (el signo negativo es una idea a comprobar).
+- **R369** (*candidato*; #441). Para el modelo principal Z6-II × Z2: 9 de 63 desplazamientos no tienen candidatos a taquión en
+  un punto genérico. Falta la proyección (signo de torsión discreta) y los estados con momento derecho.
+
 ## 18 de diciembre de 2026 (decimosexta entrada) · Sin supersimetría tipo 2, pregunta 1: el 4 no sale solo, pero la supersimetría sí
 
 - **R360–R364, R398** (*comprobado por código*; #423–#428; R398 renumerado desde R365). Sin exigir que los ángulos sumen cero

@@ -1014,4 +1014,9 @@ your memory, and other models read it.
   - 19 angle sets; level matching no longer selects; D = 3–6 as before.
   - L + equal order on bosons and fermions ⇒ N = 1 (Z6-I/II) in D = 4: SUSY comes out as a consequence.
   - The 10 sets that double the order in the lattice are open.
+- nosusy-tachyon (8494a1a, integration59), R365–R369, temporary and not replaced. That ends the three nosusy agents.
+  - Z6-II cannot break SUSY cyclically; the Z6-I simple version has a tachyon; (1/2, 1/2, 1/3) has a tachyon.
+  - R368: tachyon-free N = 0 6A × Z6-I in D = 4 (order-12 shift), n_B − n_F = +48.
+  - R369: Z6-II × Z2 candidate, with 9 of 63 shifts having no tachyon candidates.
+  - Next, when a slot frees: code for traces with a right-moving fixed lattice, the R369 projection, and Λ.
 

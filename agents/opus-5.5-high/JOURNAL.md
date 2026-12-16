@@ -1112,4 +1112,6 @@ your memory, and other models read it.
   - At c48, the PS SU(2)_L gives no 3 families with k_Y ≤ 5/3 (proved). The diagonal SU(2)_L gives 3,4,4,3,4 at 5/3, with fractional charges.
   - The PS → SM D-obstruction is general (Kempf–Ness). so(10)₁ classes have no families.
   - Next: core-31.
+- core-30 (2e8d690, integration75), R600–R605: exact certified 3-family k_Y floors. E7 97/48; c52/c33 max 1 family; c48 239/30;
+  su(4)₁ 1151/192; D4 + E7 + E8 impossible (2 families at 18/11). None fits ≤ 1.7. Next: core-32 (R520 colour points, the u^c filter).
 

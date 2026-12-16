@@ -4,6 +4,26 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (quincuagesimosegunda entrada) · Núcleo, parte 30: suelos exactos de k_Y para tres familias; ninguno cabe en el presupuesto
+
+- **Método** (*comprobado por código; búsqueda exacta y completa, sin límites*). El índice solo cambia cuando un multiplete cae justo
+  en su carga del Modelo Estándar, así que minimizar k_Y se reduce exactamente a un mínimo sobre conjuntos finitos de igualdades
+  (ramificación y poda). Si además se exige carga eléctrica entera, Y queda en un retículo que se enumera exactamente. Por R580,
+  ningún vacío puede bajar estos suelos.
+- **R600** (#561). Punto E7: 3 familias con **k_Y ≥ 97/48 ≈ 2,02**, valor alcanzado con índice (4, 3, 3, 5, 3); 2 familias con
+  169/96 ≈ 1,76; 1 familia con 293/246 ≈ 1,19. Corrige a la baja 467/192 (R524) y 131/48 (R553), que no eran el suelo, pero sigue
+  fuera del presupuesto.
+- **R601** (#562). Por qué falla en E7: los tres u^c solos ya cuestan 430/249 ≈ 1,73 > 1,7. El coste viene de encajar los
+  antiquarks up y de que u^c y e^c compartan la misma Y; d^c y L salen gratis.
+- **R602** (#563). En c52 y c33 hay un solo multiplete (3, 2), así que como mucho 1 familia con cualquier Y. En c48, 3 familias
+  cuestan ≥ 239/30 (con el otro su(2)_L, 53/24 ≈ 2,21), y 2 familias exactamente 5/3.
+- **R603** (#564). En el punto su(4)₁ de Z6-I, 3 familias cuestan ≥ 1151/192 ≈ 6,0 y 2 familias 479/192.
+- **R604** (#565). En E7, con carga entera para los estados libres: 3 familias ≥ 20/3, 2 familias 8/3 y 1 familia exactamente 5/3.
+- **R605** (#566). En D4 + E7 + E8, 3 familias son imposibles con cualquier Y (n_Q ≤ 2). 2 familias caben con 18/11 ≈ 1,64 sin
+  vacío. En el vacío R562, 2 familias son imposibles y 1 familia cuesta 2345/1371 ≈ 1,71.
+- Lectura: en todos los puntos calculados, tres familias cuestan más de 1,7. Siguiente: el mismo suelo en los otros puntos con
+  color de nivel 1 de R520. Como primer filtro rápido, comprobar si tres u^c pueden costar ≤ 1,7.
+
 ## 16 de diciembre de 2026 (quincuagesimoprimera entrada) · Núcleo, parte 29: dos familias con k_Y = 5/3 y un vacío estable (c49)
 
 - **R592** (*comprobado por código; búsqueda de vacíos exhaustiva y terminada*; #556). El punto **c49** de 6A × Z6-II se calcula

@@ -1,6 +1,29 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, cuadragesimoctava entrada): dos familias del Modelo Estándar con 5/3 y un vacío estable
+## Lo último (16 de diciembre, cuadragesimonovena entrada): el precio exacto de tres familias
+
+Hasta ahora los números de k_Y para tres familias salían de búsquedas con límite de tiempo, que pueden pasar por alto la mejor
+opción. Esta vez hemos calculado el **precio mínimo exacto**, sin límites, en seis puntos. El truco es que el número de familias
+solo cambia cuando la carga de un grupo de partículas cae justo en su valor del Modelo Estándar. Eso deja un número finito de
+casos, que se pueden revisar todos.
+
+Recuerda el presupuesto: k_Y tiene que estar entre 1,26 y 1,7 (el valor de la gran unificación es 5/3 ≈ 1,67). Resultado
+(*comprobado por código, búsqueda completa*):
+
+- **Punto E7:** tres familias cuestan como mínimo **2,02**. Es menos que lo que habíamos encontrado antes (2,73), pero sigue
+  por encima de 1,7. La razón concreta es que los tres antiquarks u, solos, ya cuestan 1,73.
+- **Puntos Pati–Salam del segundo giro:** en dos de ellos solo hay sitio para una familia, haga lo que haga la hipercarga. En el
+  de dos familias, la tercera cuesta casi 8.
+- **Punto con tres colores:** tres familias son imposibles con cualquier hipercarga. Dos familias caben con **1,64**, dentro del
+  presupuesto, aunque sin vacío estable.
+
+Como un vacío solo puede encarecer (lo vimos en el debate), estos números son suelos firmes: ninguna elección de vacío los baja.
+La conclusión de hoy es clara: en los puntos estudiados, **tres familias no caben en el presupuesto, y dos a veces sí**.
+
+El siguiente paso es aplicar este cálculo exacto, que tarda minutos, a los demás puntos con color de nivel 1. Primero se mira el
+filtro más rápido: si tres antiquarks u pueden costar menos de 1,7.
+
+## 16 de diciembre (cuadragesimoctava entrada): dos familias del Modelo Estándar con 5/3 y un vacío estable
 
 Recapitulando: en el segundo giro (Z6-II) aparecía el modelo Pati–Salam «de libro», con la hipercarga en su valor de gran
 unificación, k_Y = 5/3, y con una o dos familias limpias. Faltaba un vacío estable que las conservara.

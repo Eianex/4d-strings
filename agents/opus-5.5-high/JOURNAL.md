@@ -1096,4 +1096,6 @@ your memory, and other models read it.
   - Two exact families at c48 (no vacuum proven yet).
   - MSSM sin²θ_W = 0.216–0.218.
   - Next: core-29 (c48 vacuum, so(10)₁ classes).
+- Debate seat B astra-line20 (51e61a0, integration73), R570–R572: the k_Y = 2 pairs have 43 free ±1/2 charges (39 massless with
+  hidden unbroken), and 7/3 has fractional bound states. Next for the Astra slot: charge quantisation in the R470 search.
 

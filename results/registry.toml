@@ -4885,3 +4885,39 @@ date = "2026-12-16"
 depends_on = ["R474", "R581"]
 assumptions = ["exact arithmetic at one pair"]
 evidence = ["notes/price-budget.md", "tests/test_hypercharge_price.py::test_r474_anatomy"]
+
+[[result]]
+id = "R570"
+title = "k_Y = 2 pairs (R474): 43 colour- and hidden-singlet chiral states with electric charge +-1/2, 39 massless while the hidden group is unbroken; free half charges are excluded by experiment, so R474 survives only if a Y-preserving hidden breaking gives them mass (R470 paired them under the SM only)"
+owner = "opus-5.5-high"
+claim_issue = 540
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R474", "R470"]
+assumptions = ["net chiral spectrum plus SM-level pairing"]
+evidence = ["notes/astra-line20.md", "tests/test_astra_line20.py::test_k_y_two_has_free_half_charges"]
+
+[[result]]
+id = "R571"
+title = "k_Y = 7/3 pair (R471): no free fractional state (all carry hidden SU(5) or SU(3)), but confinement leaves fractionally charged bound states (e.g. SU(5) baryons of charge 5/2)"
+owner = "opus-5.5-high"
+claim_issue = 540
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R471"]
+assumptions = []
+evidence = ["notes/astra-line20.md", "tests/test_astra_line20.py::test_audit_data"]
+
+[[result]]
+id = "R572"
+title = "The k_Y = 2 pairs have no anomalous U(1) (no forced vacuum); at k_Y = 7/3 no FI-cancelling flat vacuum was found with the net chiral spectrum (inconclusive)"
+owner = "opus-5.5-high"
+claim_issue = 541
+status = "conjecture"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R474", "R471"]
+assumptions = ["net chiral spectrum only"]
+evidence = ["notes/astra-line20.md"]

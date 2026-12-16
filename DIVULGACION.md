@@ -1,6 +1,25 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, cuadragesimocuarta entrada): el segundo giro da un Pati–Salam «de libro», con 5/3 y dos familias
+## Lo último (16 de diciembre, cuadragesimoquinta entrada): una prueba experimental pone en duda el mejor punto de la línea de Astra
+
+Todas las partículas libres que conocemos tienen carga eléctrica entera: el electrón −1, el protón +1, el neutrón 0. Los quarks
+tienen cargas de tercios (+2/3, −1/3), pero nunca aparecen sueltos: siempre van en grupos cuya carga total es entera. Se han
+buscado partículas libres con carga fraccionaria (por ejemplo, ±1/2) en aceleradores, en rayos cósmicos y en la materia
+ordinaria, y no aparecen. Esto es un **hecho experimental**, así que es una regla firme.
+
+Hemos revisado el mejor punto de la línea de Astra, el de k_Y = 2 con tres familias. Resultado (*comprobado por código*): tiene
+43 partículas con carga eléctrica **±1/2** que no tienen color ni ninguna otra fuerza que las pueda encerrar en grupos. Mientras
+no ocurra nada más, 39 de ellas no tienen masa. Serían partículas libres de carga 1/2, y eso los experimentos lo excluyen.
+
+El punto solo se salva si una ruptura de la simetría «oculta» les da masa sin tocar la hipercarga. Esto lo tiene que comprobar el
+siguiente cálculo. El fallo se nos había escapado porque la búsqueda emparejaba partículas mirando solo las cargas del Modelo
+Estándar, y dos de estas partículas pueden parecer pareja aunque la simetría oculta les prohíba juntarse.
+
+En el caso de k_Y = 7/3, todas las partículas fraccionarias están encerradas por una fuerza oculta, pero algunos de esos grupos
+siguen teniendo carga fraccionaria (por ejemplo, 5/2). El siguiente paso es meter la regla «carga entera para todo lo que no esté
+encerrado» directamente en la búsqueda, y ver cuál es el k_Y más bajo con cargas físicas.
+
+## 16 de diciembre (cuadragesimocuarta entrada): el segundo giro da un Pati–Salam «de libro», con 5/3 y dos familias
 
 Hasta ahora el punto Pati–Salam que teníamos tenía un defecto: uno de sus SU(2) era de nivel 3, y eso subía el número de la
 hipercarga a k_Y = 11/3, lejos del 5/3 de la gran unificación. Faltaba mirar el otro giro compatible con la regla del 4, el Z6-II.

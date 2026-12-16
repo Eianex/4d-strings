@@ -4,6 +4,21 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (cuadragesimoctava entrada) · Línea de Astra, parte 20: el k_Y = 2 trae cargas de ±1/2 libres
+
+- **R570** (*comprobado por código, exacto*; #540). En los 8 pares con k_Y = 2 (R474) hay 43 estados quirales sin color ni carga
+  oculta, todos con carga eléctrica ±1/2. 39 de ellos no tienen masa mientras el grupo oculto no se rompa. Las cargas ±1/2 libres
+  están excluidas por los experimentos, así que R474 solo sobrevive si una ruptura del grupo oculto que conserve la hipercarga les
+  da masa. R470 no lo detectó porque emparejaba estados solo bajo el Modelo Estándar: un 5 con Y = +1/2 y otro con Y = −1/2 no
+  pueden tener masa juntos si SU(5) lo prohíbe.
+- **R571** (*comprobado por código*; #540). En el par con k_Y = 7/3 no hay estados fraccionarios libres, porque todos llevan carga
+  de SU(5) o SU(3) oculto. Pero el confinamiento deja estados ligados con carga fraccionaria (por ejemplo, «bariones» de SU(5) con
+  carga 5/2).
+- **R572** (*conjetura*; #541). Los pares con k_Y = 2 no tienen U(1) anómalo. En k_Y = 7/3 no se encontró vacío que cancele FI,
+  pero solo se miró el espectro quiral neto.
+- Siguiente: añadir la condición de cuantización de la carga (lineal en Y) a la búsqueda R470 y recalcular el suelo de k_Y con
+  cargas físicas.
+
 ## 16 de diciembre de 2026 (cuadragesimoséptima entrada) · Núcleo, parte 27: Pati–Salam de libro en 6A × Z6-II, con k_Y = 5/3 y hasta dos familias
 
 - **R540** (*comprobado por código*; #530). La maquinaria de core-17 ya funciona con Z6-II: hay un bosón real con giro −1

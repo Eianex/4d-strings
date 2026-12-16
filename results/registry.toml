@@ -2874,7 +2874,7 @@ evidence = ["lean:FourDStrings.LefschetzSix.unit_contribution_iff", "lean:FourDS
 
 [[result]]
 id = "R292"
-title = "R277 anomaly route with all 18 Cartan directions commuting with SU(3) x SU(2)_s x SU(2)_t (visible U(1)s, hidden U(1)s and hidden non-abelian Cartans): B_s(x) = B_t(x) exactly at every y0 = 0 point; the colour-centre vector x (p.x = +-1/3 mod 1 on colour (anti)triplets, integral on colourless SU(2)-charged weights) exists at most points but not all, also not 3-locally; every failure has (s, t) = (0, 0); obstruction at y2 = 0, y3 = Kac (0,0,0,0,0,6): an antitriplet and three triplets with c2 - c3 + c4 - c1 = 0 in all 18 charges but trialities summing to 2 mod 3"
+title = "R277 anomaly route with all 18 Cartan directions commuting with SU(3) x SU(2)_s x SU(2)_t (visible U(1)s, hidden U(1)s and hidden non-abelian Cartans): B_s(x) = B_t(x) exactly at every y0 = 0 point; the colour-centre vector x (p.x = +-1/3 mod 1 on colour (anti)triplets, integral on colourless SU(2)-charged weights) exists at 374 of the 389 points; at the other 15 it fails also 3-locally, and all 15 have (s, t) = (0, 0) (same in control samples at y0 = 0002, 0300: the 3 points without x have s = t = 0); obstruction at y2 = 0, y3 = Kac (0,0,0,0,0,6): an antitriplet and three triplets with c2 - c3 + c4 - c1 = 0 in all 18 charges but trialities summing to 2 mod 3"
 owner = "opus-5.5-high"
 status = "numerical"
 state = "active"
@@ -2886,7 +2886,7 @@ evidence = ["tests/test_r117_anomaly.py::test_universality", "tests/test_r117_an
 
 [[result]]
 id = "R293"
-title = "Where the R277 vector exists, s - t = l_t - l_s (mod 3) holds at every point checked (y0 = 0 and samples of y0 = 0002, 0300), and l_s - l_t mod 3 does not depend on the choice of x (universality applied to the difference of two valid x), so the anomaly route only restates the rule as a lepton congruence; the strong vector (p.x = 0 mod 3 on colourless SU(2)-charged weights), which would prove it, exists at no point, not even 3-locally"
+title = "Where the R277 vector exists, s - t = l_t - l_s (mod 3) holds at every point checked (374 at y0 = 0, 44 + 34 in samples at y0 = 0002, 0300; l_s = l_t exactly where the rule holds), and l_s - l_t mod 3 does not depend on the choice of x (universality applied to the difference of two valid x), so the anomaly route only restates the rule as a lepton congruence; the strong vector (p.x = 0 mod 3 on colourless SU(2)-charged weights), which would prove it, exists at none of the 470 points, not even 3-locally"
 owner = "opus-5.5-high"
 status = "numerical"
 state = "active"

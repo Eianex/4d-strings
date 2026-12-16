@@ -58,12 +58,13 @@ módulo 3 («versión 3-local»).
 
 ## R292 · Universalidad sí; el x de R277 casi siempre, pero no siempre (numérico)
 
-Calculado en los 389 puntos con y₀ = 0 (barrido completo; cifras finales en la tabla de abajo):
+Calculado en los 389 puntos con y₀ = 0 (barrido completo) y en dos muestras de control con y₀ ≠ 0 (tabla de abajo):
 
 * **B_s(x) = B_t(x) exactamente para las 18 direcciones en todos los puntos.** La universalidad
   de Green–Schwarz se cumple también con las direcciones ocultas.
-* **El x de R277 existe en la gran mayoría de los puntos, pero no en todos.** Donde falla, falla
-  también en la versión 3-local, y todos los puntos donde falla tienen (s, t) = (0, 0).
+* **El x de R277 existe en 374 de los 389 puntos, pero no en todos.** En los 15 restantes falla
+  también en la versión 3-local, y los 15 tienen (s, t) = (0, 0). En las muestras con y₀ ≠ 0
+  pasa lo mismo: los 3 puntos sin x tienen s = t = 0, y todos los que rompen la regla tienen x.
 * **La obstrucción es una relación entre estados con color.** En el punto más simple, y₂ = 0 y
   y₃ = Kac (0,0,0,0,0,6) (test `test_no_colour_centre_vector`), hay un antitriplete c₁ y tres
   tripletes c₂, c₃, c₄ con
@@ -79,16 +80,17 @@ Calculado en los 389 puntos con y₀ = 0 (barrido completo; cifras finales en la
 ## R293 · Donde x existe, la identidad se cumple pero es equivalente a la regla (numérico + argumento)
 
 * **La identidad s − t ≡ ℓ_t − ℓ_s (mod 3) se cumple en todos los puntos donde x existe**,
-  también fuera de y₀ = 0 (comprobado en una muestra de los y₀ = (0,0,0,2) y (0,3,0,0)). Y en
+  también fuera de y₀ = 0 (muestras de 44 puntos con y₀ = (0,0,0,2) y 37 con (0,3,0,0)). Y en
   y₀ = 0 el lado de los leptones es siempre ℓ_s ≡ ℓ_t, como debe ser, porque la regla vale.
 * **ℓ_s − ℓ_t (mod 3) no depende de qué x se elija.** Dos x válidos difieren en un λ con p·λ
   entero en todos los estados con carga de SU(2). Para ese λ los quarks contribuyen a B/4 un
-  múltiplo de 3, y la universalidad da ℓ_s(λ) ≡ ℓ_t(λ). (*Argumento*, comprobado de paso por el
-  barrido, que usa en cada punto el x que da el algoritmo.) Así que la vía de anomalías no deja
+  múltiplo de 3 (cada triplete aporta sus 3 pesos con la misma carga entera), y la universalidad
+  da ℓ_s(λ) ≡ ℓ_t(λ). Es un argumento exacto una vez aceptada la universalidad, que el barrido
+  comprueba en cada punto. Así que la vía de anomalías no deja
   ninguna libertad: **reformula la regla como «ℓ_s ≡ ℓ_t (mod 3)», que es igual de difícil**.
 * **La versión fuerte no existe en ningún punto.** Pedir p·x ≡ 0 (mod 3) en todos los estados sin
   color con carga de SU(2) haría ℓ_s ≡ ℓ_t ≡ 0 automáticamente y demostraría la regla. No hay
-  ningún x así, ni con denominadores primos con 3, en ninguno de los puntos (test
+  ningún x así, ni con denominadores primos con 3, en ninguno de los 389 + 81 puntos (test
   `test_no_proof_vector`). En el punto de control de abajo la obstrucción que da el algoritmo
   (reducida a mano, no necesariamente la mínima) mezcla 11 pesos: dobletes sin color de los dos
   SU(2) y tres tripletes.
@@ -98,15 +100,17 @@ Calculado en los 389 puntos con y₀ = 0 (barrido completo; cifras finales en la
 
 | subconjunto | puntos | universalidad | x de R277 existe | identidad | ℓ_s ≡ ℓ_t | x fuerte |
 |---|---|---|---|---|---|---|
-| y₀ = 0 | RESULTS_ZERO |
-| y₀ = 0002, muestra | RESULTS_O3 |
-| y₀ = 0300, muestra | RESULTS_O2 |
+| y₀ = 0 (todos) | 389 | 389 | 374 (15 no, todos con s = t = 0) | 374 de 374 | 374 de 374 | 0 |
+| y₀ = (0,0,0,2), muestra | 44 | 44 | 44 | 44 de 44 | 22 (justo los 22 que cumplen la regla) | 0 |
+| y₀ = (0,3,0,0), muestra | 37 | 37 | 34 (3 no, con s = t = 0) | 34 de 34 | 19 (justo los 19 que cumplen la regla) | 0 |
 
 ## Lectura
 
 La vía de anomalías es **una reformulación, no una demostración**. La única información extra es
 que en y₀ = 0 la «regla de los leptones» ℓ_s ≡ ℓ_t vale siempre, y se rompe fuera, igual que la de
-los quarks. Lo que quedaría para una demostración (**idea por comprobar**):
+los quarks. Una observación sin explicar (**idea por comprobar**): el x de R277 solo falta en
+puntos con s = t = 0, en y₀ = 0 y fuera; es decir, en todo punto con familias netas el centro del
+color se puede imitar con una carga abeliana. Lo que quedaría para una demostración (**idea por comprobar**):
 
 * una condición más débil que la versión fuerte pero suficiente: pedir p·x ≡ 0 (mod 3) solo en
   multipletes completos de los grupos ocultos cuya dimensión no sea múltiplo de 3 (la suma sobre

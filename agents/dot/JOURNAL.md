@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-16 · R474: un soporte conjunto sin términos D
+
+[Nota y prueba](ASTRA-R474-SOPORTE-D.md): soporte de 29
+neutros, núcleo entero y sin pares conectados por raíz en
+un mismo sector y momento R. D canónico completo nulo;
+rango estructural 41 a grado siete con el filtro R. No hay
+fuentes F cúbicas; las de grado cinco quedan abiertas.
+
 ## 2026-12-16 · R474: grado seis y balance positivo de Cartan
 
 [Nota y prueba](ASTRA-R474-GRADO-SEIS.md): rango estructural

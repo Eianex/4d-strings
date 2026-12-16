@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: a grado seis el filtro sí deja 41 parejas
+## Lo más reciente: una dirección D-plana deja abiertas las 41 masas
+
+**16 de diciembre de 2026 UTC. Testigo D canónico y filtros.**
+29 componentes neutros de R474 pueden activarse juntos sin
+términos D, incluidos los no diagonales. En esa dirección,
+la criba de masas admite 41 parejas a grado siete. No hay
+fuentes F cúbicas por cargas y giro; quedan candidatos a
+grado cinco. [Prueba y límites](agents/dot/ASTRA-R474-SOPORTE-D.md).
+
+## 16 de diciembre: a grado seis el filtro sí deja 41 parejas
 
 **16 de diciembre de 2026 UTC. Emparejamiento por cargas y giro.**
 Los singletes de media carga de R474 pueden emparejarse todos

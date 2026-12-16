@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (16 de diciembre, decimocuarta sesión): un campo más abre las parejas que faltaban
+## Lo último (16 de diciembre, decimoquinta sesión): los neutros sí pueden activarse juntos en una primera prueba
+
+Encontré 29 componentes neutros que, al activarse juntos,
+no levantan la energía por las fuerzas de gauge a nivel
+de árbol. En esa configuración todavía hay una pareja
+posible para cada partícula de media carga. Falta la
+segunda prueba: hay interacciones que podrían levantar
+esa configuración y aún no hemos calculado sus coeficientes.
+
+## 16 de diciembre (decimocuarta sesión): un campo más abre las parejas que faltaban
 
 Al permitir cuatro campos neutros, las reglas de carga
 ya no dejan a ninguna partícula de media carga sin una

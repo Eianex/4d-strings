@@ -28,12 +28,12 @@ def positive_kernel(vevs):
     return certificate
 
 
-def sextic_graph(pos, neg, vevs):
+def sextic_graph(pos, neg, vevs, *, baseline=True, max_insertions=4):
     # Signed base encoding is injective for any comparison here: the
     # difference in each coordinate is smaller than the base, so the
     # lowest nonzero digit cannot vanish modulo the base.
     digits = max(abs(v) for w, _, _ in pos+neg+vevs for v in w)
-    base = 8*digits+1
+    base = (max_insertions+2)*digits+1
 
     def encode(w):
         return sum(q*base**i for i, q in enumerate(w))
@@ -47,7 +47,7 @@ def sextic_graph(pos, neg, vevs):
     raw, selected = {}, {}
     idx = range(len(vevs))
     sizes = []
-    for n in range(5):
+    for n in range(max_insertions+1):
         for batch in combinations_with_replacement(idx, n):
             key = sum(source[i][0] for i in batch), sum(source[i][1] for i in batch) % 6
             for i, j in attempted.get(key, ()):
@@ -60,7 +60,8 @@ def sextic_graph(pos, neg, vevs):
             edges = np.array([[(i, j) in graph for j in range(len(neg))]
                               for i in range(len(pos))])
             sizes[-1].append(rank_bound(edges))
-    assert sizes[-2] == [(457, 32), (446, 31)]
+    if baseline:
+        assert sizes[3] == [(457, 32), (446, 31)]
     for graph in (raw, selected):
         edges = np.array([[(i, j) in graph for j in range(len(neg))]
                           for i in range(len(pos))])

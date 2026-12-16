@@ -4,6 +4,21 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (cuadragesimoprimera entrada) · Núcleo, parte 22: **la primera familia neta del Modelo Estándar desde la regla del 4**
+
+- **R440–R442** (*comprobado por código*; #496–#498). Mapa de puntos especiales de 6A × Z6-I más allá de D4: 1777 planos y 49
+  líneas, 17 tipos de grupo gauge con niveles. Un único plano da **su(4) de nivel 1**: Γ_L = A1⁶ + E6 + E7, con su(4)₁ + su(2)₁² +
+  sp(6)₁ + su(2)₃² + u(1)⁴, 374 estados quirales, Green–Schwarz con κ = 1/4, y la anomalía de su(4) cancelada por 4̄ (sin 10). Otro
+  tipo de plano da su(7)₁ + sp(4)₃ + su(2)₃ + u(1)³ (espectro sin calcular).
+- **R443–R444** (*comprobado por código, búsqueda exhaustiva*; #499–#500). En el punto B, ninguno de los 576 encajes de SU(3) ×
+  SU(2) × U(1) da familias en un vacío que cancele el término FI.
+- **R445** (*comprobado por código, aritmética exacta; familias netas, invariantes bajo masas vectoriales*; #501). En el punto
+  su(4)₁, tres vevs singletes cancelan FI, planos a todos los órdenes con las reglas de core-20, sin romper el grupo semisimple.
+  Con SU(2)_L de nivel 1 y SU(2)_R de nivel 3: n_L = 3, n_R = 1, es decir **una familia neta (4,2,1) + (4̄,1,2)**. Con Y = T3_R +
+  (B − L)/2, los recuentos del Modelo Estándar son n_Q, n_u, n_d, n_L, n_e = 4, 1, 7, 10, 2: **exactamente una familia neta**, más
+  materia extra (pregunta abierta). k_Y = 11/3. Con los dos SU(2) de nivel 1 (Pati–Salam de libro) no hay familias. Siguiente:
+  espectro ligero del vacío R445, ruptura SU(4) × SU(2)_R → SU(3) × U(1)_Y, el punto su(7)₁ y buscar tres familias.
+
 ## 16 de diciembre de 2026 (cuadragésima entrada) · Núcleo, parte 23: el (3̄, 2) admite la hipercarga de un doblete de quarks
 
 - **R460** (*comprobado por código; cota inferior*; #490). En el vacío R432 queda su(2)⁵ ⊕ su(3)_A ⊕ su(3)_B ⊕ u(1)⁵; 33 términos

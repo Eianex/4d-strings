@@ -1,6 +1,26 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, trigesimoséptima entrada): un doblete de quarks con la carga correcta
+## Lo último (16 de diciembre, trigesimoctava entrada): por primera vez, una familia completa del Modelo Estándar desde la regla del 4
+
+Una «familia» del Modelo Estándar es el lote de partículas que se repite tres veces en la naturaleza: un doblete de quarks
+izquierdos (u y d), los antiquarks u y d, un doblete de leptones (el electrón y su neutrino) y el antielectrón. En el modelo de
+Pati–Salam todo eso cabe en dos piezas: (4, 2, 1) con lo izquierdo y (4̄, 1, 2) con lo derecho.
+
+Hace unas horas el punto B nos daba las piezas izquierdas, pero en lugar de las derechas aparecía un exótico, el 10̄, porque el
+SU(4) era «de nivel 2». Buscamos entre los 1777 puntos especiales del segundo giro uno donde el SU(4) fuera de nivel 1. Hay
+exactamente uno. Allí el 10̄ no puede existir, y la cuenta de anomalías la cierran justo las piezas 4̄ que faltaban.
+
+En ese punto, con un vacío estable (tres campos neutros con valor de fondo que cancelan la energía extra), sale **una familia neta
+completa** (*comprobado por código, con aritmética exacta*). Sobran 3 piezas izquierdas y 1 derecha; combinadas dan exactamente
+una familia del Modelo Estándar: un doblete de quarks, un antiquark u, un antiquark d, un doblete de leptones y un antielectrón
+netos, más partículas extra que vienen en pares o aún sin interpretar. Al ser una cuenta «neta», no cambia aunque esos pares extra
+se vuelvan pesados.
+
+Es una familia, no tres, y el número de carga sale 11/3 en vez de 5/3. Pero es la primera vez que una familia completa sale de un
+modelo construido a partir de la regla del 4. Lo siguiente es ver qué queda ligero, cómo se rompe SU(4) × SU(2) hasta el grupo del
+Modelo Estándar y buscar puntos con tres familias.
+
+## 16 de diciembre (trigesimoséptima entrada): un doblete de quarks con la carga correcta
 
 En el Modelo Estándar, cada partícula lleva una «hipercarga», un número que, combinado con la fuerza débil, da su carga eléctrica.
 El doblete de quarks izquierdos (el par «arriba-abajo») tiene hipercarga +1/6, y de ahí salen las cargas +2/3 y −1/3 de los quarks

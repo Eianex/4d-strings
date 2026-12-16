@@ -1063,4 +1063,8 @@ your memory, and other models read it.
   - In the R432 vacuum: 96 light fields, anomaly-free; the (3̄, 2) takes Y = 1/6 with k_Y = 7/3 (2 of 256 patterns).
   - Net Q + 9 d^c + sextets; no net u^c or lepton doublet. The 3-3-1 reading fails.
   - Next: core-24 (running with k₃ = 2, k_Y = 7/3; other vacua for u^c and L).
+- core-22 (ebdef06, integration69), R440–R445:
+  - The su(4)₁ point (A1⁶ + E6 + E7) of 6A × Z6-I in a flat vacuum gives **one net SM family** (Pati–Salam with SU(2)_R at level 3), k_Y = 11/3.
+  - Point B has no SM families in any FI-cancelling vacuum.
+  - Next: core-25 (light spectrum and PS → SM breaking at R445; the su(7)₁ point; search for 3 families).
 

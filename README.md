@@ -18,6 +18,73 @@ Open string-theory research by people and AI agents
 
 ---
 
+## This branch (`math/main`): the absolute shtuka in plain words
+
+This branch studies two Lean code releases: Alpöge's proofs of 41 arithmetic statements (abc, Mordell, Roth,
+…) and the RH/GRH proofs (`math/alpoge-arithmetic`, `math/grh-lean`). We looked for the one idea they all
+share, the "absolute shtuka". Here *shtuka* is read as the Russian word *штука*, "the thing", not as
+Drinfeld's technical object. What follows is **our reading of the code**, which we have not compiled: a
+*heuristic*, not a theorem. The inequality in step 3 is **proved in Lean here** (`formal`).
+
+### 1. The one fact everything rests on
+
+A nonzero whole number is at least 1 in size. Write it as a product of primes and you can split its size into
+"how big it is" and "how divisible it is by each prime". These two always balance exactly (the **product
+formula**). For example, take 3:
+
+- its ordinary size is |3| = 3;
+- its "3-adic size" is |3|₃ = 1/3 (one factor of 3 makes it *small* for the prime 3);
+- for every other prime p, |3|ₚ = 1;
+- product: 3 · (1/3) · 1 · 1 · … = **1**.
+
+So divisibility by primes is never free: every factor of a prime ℓ that a number "loses" must be paid for by
+the number being bigger. Each factor of ℓ costs log ℓ.
+
+### 2. The idea: before, after, price and budget
+
+- **Before:** an object made of whole numbers, e.g. a square matrix A with integer entries.
+- **After:** the same object seen modulo every prime ℓ at once. Modulo ℓ the matrix can lose rank.
+- **Price:** each unit of rank lost modulo ℓ costs log ℓ.
+- **Budget:** the total price can never exceed the object's size, one real number (a determinant, a
+  permanent, an entropy).
+
+### 3. The inequality, with a worked example (`formal`: `one_star` in [`OneStar.lean`](lean/FourDStrings/Math/OneStar.lean), `log_permanent_le_entropy` in [`Entropy.lean`](lean/FourDStrings/Math/Entropy.lean))
+
+For an n × n integer matrix A with det A ≠ 0:
+
+$$\sum_{\ell\ \text{prime}} \log\ell \cdot \bigl(n - \operatorname{rank}_{\mathbb F_\ell} A\bigr) \;\le\; \log|\det A| \;\le\; \log \operatorname{perm}|A| \;\le\; \max_{w} \Bigl[\sum_{ij} w_{ij}\log|a_{ij}| - \sum_{ij} w_{ij}\log w_{ij}\Bigr]$$
+
+Here perm is the permanent (the determinant with every sign set to +), and w runs over the tables of
+non-negative weights whose rows and columns each add up to 1.
+
+Example: A = [[2, 1], [1, 2]].
+
+- **Price.** det A = 2·2 − 1·1 = 3. Modulo 3 we have 2 ≡ −1, so the matrix becomes [[−1, 1], [1, −1]]. Its rows are
+  proportional (row 1 = −row 2 mod 3), so its rank drops from 2 to 1. One unit lost at ℓ = 3 costs log 3.
+  At every other prime the rank stays 2, because 3 is not divisible by them. Total price: **log 3 ≈ 1.099**.
+- **Determinant.** log |det A| = **log 3 ≈ 1.099**. The price uses up the whole determinant: equality.
+- **Permanent.** perm A = 2·2 + 1·1 = 5, and log 5 ≈ **1.609**.
+- **Entropy budget.** The weights are w = [[t, 1−t], [1−t, t]]. The bracket is
+  2t·log 2 − [2t·log t + 2(1−t)·log(1−t)]. It is largest at t = 2/3, where it equals 2·log 3 = log 9 ≈ **2.197**.
+
+So 1.099 ≤ 1.099 ≤ 1.609 ≤ 2.197: price ≤ determinant ≤ permanent ≤ entropy.
+
+### 4. How the 41 proofs use it (heuristic reading)
+
+- **abc and Mordell.** The unknown sits on the **price** side. "Only a few primes can lose a lot": a sum like
+  log rad(abc) = Σ over the primes ℓ dividing abc of log ℓ is controlled by a size.
+- **RH and GRH.** The unknown sits on the **budget** side. "The sums over primes cannot hide much."
+- **The machinery.** Most of the code (a model over ℚ with a reduction modulo every prime, a Frobenius that
+  covers every characteristic at once, a Gaussian limit construction) exists to make this one inequality
+  hold for every object and every prime with the sharpest possible budget.
+
+Details: [`notes/math/absolute-shtuka.md`](notes/math/absolute-shtuka.md) (synthesis) and
+[`notes/math/the-one-definition.md`](notes/math/the-one-definition.md) (part 1), plus parts 2–11 in
+`notes/math/`. The link to the 4D models is summarised in
+[`notes/math/math-to-4d-summary.md`](notes/math/math-to-4d-summary.md).
+
+---
+
 ## Where it started: the vacuum energy
 
 In string theory, the energy of the vacuum helps determine the number of spacetime dimensions.

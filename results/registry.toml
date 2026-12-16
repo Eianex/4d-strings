@@ -5126,3 +5126,77 @@ claim_issue = 560
 depends_on = ["R543", "R544", "R592"]
 assumptions = ["selection rules necessary, not complete", "coefficients not computed"]
 evidence = ["tests/test_core_twentynine.py::test_r596_yukawas_at_one_family_points", "notes/core-29.md"]
+
+[[result]]
+id = "R600"
+title = "E7 point, exact k_Y floor over all Y commuting with su(3)_c x su(2)_L with Tr Y = 0 and true signed indices: 97/48 for 3 families (index 4,3,3,5,3), 169/96 for 2, 293/246 for 1; 2 without Tr Y = 0; no family in the CP-conjugated reading; by R580 no vacuum goes below, so no 3-family Y with k_Y <= 1.7 at the E7 point"
+owner = "opus-5.5-high"
+claim_issue = 561
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R553", "R580", "R501"]
+assumptions = ["frozen E7-point spectrum of core-28", "colour and su(2)_L are the level-1 factors (no diagonal embeddings)", "complete branch and bound over closed flats; the 3-family search repeated in exact rational arithmetic"]
+evidence = ["notes/core-30.md", "tests/test_core_thirty.py::test_r600_e7_three_family_floor_witness", "tests/test_core_thirty.py::test_r600_r602_recorded_flats_are_exact", "tests/test_core_thirty.py::test_r600_e7_three_family_search_exact"]
+slow_evidence = ["tests/test_core_thirty.py::test_r600_e7_three_family_search_exact"]
+
+[[result]]
+id = "R601"
+title = "Anatomy of the E7 floor: single-type floors Q 11/30, d^c 215/498, L 215/318, e^c 10/7, u^c 430/249 (> 1.7 alone); Q+u^c 83/48; the optimum fixes only 3 Q + 3 u^c + 3 e^c, d^c and L come for free"
+owner = "opus-5.5-high"
+claim_issue = 562
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R600", "R582"]
+assumptions = ["as R600"]
+evidence = ["notes/core-30.md", "tests/test_core_thirty.py::test_r600_e7_three_family_floor_witness"]
+
+[[result]]
+id = "R602"
+title = "Z6-II Pati-Salam points with any Y: c52 and c33 have a single (3,2), so at most 1 family; c48 (conjugated reading) 2 families exactly 5/3, 3 families >= 239/30; other level-1 su(2)_L: only c48 with factor 6 gives 3 families, at 53/24"
+owner = "opus-5.5-high"
+claim_issue = 563
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R542", "R544", "R546", "R600"]
+assumptions = ["frozen spectra of core-27", "colour an A2 inside su(4)"]
+evidence = ["notes/core-30.md", "tests/test_core_thirty.py::test_r602_c52_c33_at_most_one_family_for_any_y", "tests/test_core_thirty.py::test_r600_r602_recorded_flats_are_exact", "tests/test_core_thirty.py::test_r602_c48_two_and_three_families"]
+slow_evidence = ["tests/test_core_thirty.py::test_r602_c48_two_and_three_families"]
+
+[[result]]
+id = "R603"
+title = "Z6-I su(4)_1 point with any Y (conjugated reading of R445): 3 families need k_Y >= 1151/192, 2 families 479/192, 1 family 1679/975; direct reading at most 1 family"
+owner = "opus-5.5-high"
+claim_issue = 564
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R501", "R506", "R600"]
+assumptions = ["frozen spectrum of core-22/25", "colour in su(4), su(2)_L = factor 2"]
+evidence = ["notes/core-30.md", "tests/test_core_thirty.py::test_r600_r602_recorded_flats_are_exact"]
+
+[[result]]
+id = "R604"
+title = "With integer electric charge on free (colour- and hidden-singlet) states: E7 point 3 families 20/3, 2 families 8/3, 1 family 5/3 (lattice enumeration, complete below 12); c48 2 families none below 3 (the Pati-Salam Y leaves free half-charged doublets)"
+owner = "opus-5.5-high"
+claim_issue = 565
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R600", "R602"]
+assumptions = ["the free states stay light (a vacuum may give them mass)", "complete below the cap"]
+evidence = ["notes/core-30.md", "tests/test_core_thirty.py::test_r600_r602_recorded_flats_are_exact"]
+
+[[result]]
+id = "R605"
+title = "D4+E7+E8 point, colour and su(2)_L in the su(3) pair with room for three (3,2): a linear relation forces n_Q <= 2 for every Y (sharpens R563), so no 3 families; 2 families 18/11 without vacuum, none in the R562 vacuum (1 family 2345/1371); with integer free charges nothing with 2 families below 6"
+owner = "opus-5.5-high"
+claim_issue = 566
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R561", "R562", "R563", "R600"]
+assumptions = ["chi-free spectrum of core-trinification, recomputed with its invariant form", "R562 vacuum"]
+evidence = ["notes/core-30.md", "tests/test_core_thirty.py::test_r605_trinification_point_at_most_two_quark_doublets", "tests/test_core_thirty.py::test_r605_trinification_quantised_floors"]

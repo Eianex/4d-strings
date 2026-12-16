@@ -26,6 +26,7 @@ import itertools
 from collections import Counter
 from fractions import Fraction
 from functools import cache
+from pathlib import Path
 
 import numpy as np
 import sympy as sp
@@ -780,7 +781,7 @@ def _lp_feasible(states: list) -> bool:
 
 
 def flat_search(net: Counter, qs: dict, tg: dict, base: list, dim: int,
-                max_nodes: int = 200000) -> dict:
+                max_nodes: int = 200000, stop_first: bool = False) -> dict:
     """Exhaustive search, inside the hypercharge space A = {y : base equations}, for a flat F
     (A cut by hyperplanes Y(mu_s) = 0) on which the D-flat cone condition holds with the states
     neutral on F. Pruning: the states that are neutral or non-constant on F bound every
@@ -813,6 +814,8 @@ def flat_search(net: Counter, qs: dict, tg: dict, base: list, dim: int,
             return
         seen.add(key)
         nodes += 1
+        if stop_first and found:
+            return
         if nodes > max_nodes:
             raise RuntimeError("node budget exceeded")
         a0 = qm @ p0
@@ -856,6 +859,17 @@ def flat_search(net: Counter, qs: dict, tg: dict, base: list, dim: int,
     return {"found": found, "nodes": nodes}
 
 
+def flat_search_inputs(su3: tuple, su2: tuple) -> tuple:
+    """(net, qs, dim) for flat_search: the SM net content, the commutant charges of the
+    su(3)_c x su(2)_L-singlet candidate states, the commutant dimension."""
+    ct = _ct()
+    net = sm_net(su3, su2)["net"]
+    z = _commutant(su3, su2)
+    cl = ct.classes()
+    qs = {i: tuple(_fip(cl[i][0][0], x) for x in z) for i in sm_singlet_states(su3, su2)}
+    return net, qs, len(z)
+
+
 def sm_vacuum_exhaustive(su3: tuple, su2: tuple, max_nodes: int = 200000) -> dict:
     """For every family assignment (one positive class per SM field, both orientations), the
     exhaustive flat_search for a D-flat vacuum of su(3)_c x su(2)_L-singlet states that leaves Y
@@ -892,3 +906,210 @@ def sm_vacuum_exhaustive(su3: tuple, su2: tuple, max_nodes: int = 200000) -> dic
             for f in r["found"]:
                 best = max(best, min(f["counts"].values()))
     return {"best": best, "spaces": n_spaces, "nodes": n_nodes, "d_flat_flats": n_found}
+
+
+# --------------------------------------------- the chiral content at a new point (R441-)
+
+
+def _conj_hw(ck: tuple, nm: tuple, lab: tuple) -> tuple:
+    """Highest weight of the conjugate irrep: minus the lowest weight (the antidominant weight
+    of the character); independent of the order of the simple roots."""
+    from strings4d.core_seventeen import character
+
+    a = sp.Matrix(ck)
+    r = a.shape[0]
+    pm = sp.Matrix(r, r, lambda k, m: a[k, m] * sp.Rational(nm[m]) / 2)
+    ainv = a.inv()
+    qm = ainv * pm * ainv.T
+
+    def norm(w):
+        v = sp.Matrix([list(w)])
+        return (v * qm * v.T)[0]
+
+    n0 = norm(lab)
+    low = [w for w in character(ck, nm, lab) if all(x <= 0 for x in w) and norm(w) == n0]
+    assert len(low) == 1
+    return tuple(-x for x in low[0])
+
+
+def net_semisimple(point: str, which: tuple, key: tuple = KEY) -> dict:
+    """Net chiral content at a point (core_seventeen frame `which`) under the semisimple part of
+    g0, with a conjugation that does not assume the order of the simple roots. Returns the
+    factor types, levels (2 / |long root|^2), and Counter {(dims, labels): N(R) - N(Rbar) > 0}."""
+    from strings4d import core_seventeen as c17
+
+    gs = c17.g0_structure(point, key, which)
+    fr = c17.frame(point, key, which)
+    lf = c17.left_fermions(point, key, which)
+    tot = Counter()
+    for v in lf.values():
+        tot += v
+    dec = c17.decompose(point, tot, key, which)
+    semi = Counter()
+    for (lab, _), m in dec.items():
+        semi[lab] += m
+    facs = []
+    for fa in gs["factors"]:
+        ck = tuple(tuple(int(x) for x in row) for row in fa["cartan"].tolist())
+        nm = tuple(str(c17.ip(fr, a, a)) for a in fa["simple"])
+        lv = F(2) / max(F(x) for x in nm)
+        facs.append((ck, nm, fa["type"], lv))
+
+    def conj(lab):
+        return tuple(_conj_hw(ck, nm, p) for (ck, nm, _, _), p in zip(facs, lab, strict=True))
+
+    net = Counter()
+    for lab, m in semi.items():
+        cl = conj(lab)
+        if cl != lab:
+            net[lab] += m
+            net[cl] -= m
+    out = Counter()
+    for lab, v in net.items():
+        if v > 0:
+            dims = tuple(sum(c17.character(ck, nm, p).values()) for (ck, nm, _, _), p in
+                         zip(facs, lab, strict=True))
+            out[(dims, lab)] = v
+    return {"types": [f[2] for f in facs], "levels": [f[3] for f in facs], "net": out,
+            "facs": facs, "counts": {k: sum(v.values()) for k, v in lf.items()}}
+
+
+def pati_salam_new(ns: dict) -> dict:
+    """Pati-Salam reading of net_semisimple: su(4) x su(2)_L x su(2)_R for every ordered pair of
+    su(2) factors of g0, all other factors summed by dimension; in both su(4) orientations
+    (which fundamental is called 4), n_L = N(4,2,1) - N(4b,2,1) and n_R = N(4b,1,2) - N(4,1,2).
+    A Standard-Model family is (4,2,1) + (4b,1,2): n_L = n_R > 0 in one orientation."""
+    from strings4d.core_seventeen import character
+
+    types, levels, facs = ns["types"], ns["levels"], ns["facs"]
+    i4 = types.index("su(4)")
+    ck4, nm4 = facs[i4][0], facs[i4][1]
+    s2 = [i for i, t in enumerate(types) if t == "su(2)"]
+    four = next(lab[i4] for (dims, lab) in ns["net"] if dims[i4] == 4)
+    fourb = _conj_hw(ck4, nm4, four)
+    assert sum(character(ck4, nm4, four).values()) == 4
+    out = []
+    for il, ir in itertools.permutations(s2, 2):
+        signed = Counter()
+        for (dims, lab), m in ns["net"].items():
+            rest = 1
+            for i, d in enumerate(dims):
+                if i not in (i4, il, ir):
+                    rest *= d
+            signed[(lab[i4], dims[il], dims[ir])] += m * rest
+            signed[(_conj_hw(ck4, nm4, lab[i4]), dims[il], dims[ir])] -= m * rest
+        for name, f, fb in (("4", four, fourb), ("4b", fourb, four)):
+            n_l = signed[(f, 2, 1)]
+            n_r = signed[(fb, 1, 2)]
+            out.append({"L": (il, str(levels[il])), "R": (ir, str(levels[ir])),
+                        "orientation": name, "n_L": n_l, "n_R": n_r})
+    fam = max((min(r["n_L"], r["n_R"]) for r in out), default=0)
+    return {"pairs": out, "families": max(fam, 0), "level_su4": levels[i4]}
+
+
+# ------------------------------------------------- frozen spectrum of a point (core_twenty)
+
+
+def build_point(point: str, which: tuple, key: tuple = KEY) -> dict:
+    """core_twenty.build_point_b for any registered point: frame Gram, roots, factors and the
+    chiral states (weight, sector, r_B), JSON-ready; core_twenty.use_data reads it."""
+    from strings4d import core_seventeen as c
+
+    half = F(1, 2)
+    fr = c.frame(point, key, which)
+    gs = c.g0_structure(point, key, which)
+    g0r = c.g0_roots(point, key, which)
+    states = []
+    for j, v in enumerate(c.V_Z6I[1:]):
+        rb = tuple(F(int(i == j)) for i in range(3))
+        for (wt, e), n in sorted(g0r["eig"].items()):
+            if e == v % 1:
+                states += [(wt, 0, rb)] * n
+    for k in range(1, 6):
+        for (p, r), n in sorted(c.invariant_new(point, k, key, which).items()):
+            if r[0].denominator == 2 and r[0] < 0:
+                states += [(c.weight(fr, p), k, tuple(x + half for x in r[1:]))] * (-n)
+
+    def s(v):
+        return [str(F(str(x))) for x in v]
+
+    return {"which": list(which),
+            "fgram": [s(row) for row in fr["fgram"].tolist()],
+            "roots": [s(r) for r in g0r["roots"]],
+            "factors": [{"type": f["type"], "simple": [s(a) for a in f["simple"]]}
+                        for f in gs["factors"]],
+            "states": [[s(w), t, s(rb)] for w, t, rb in states]}
+
+
+E7_DATA = Path(__file__).with_name("core_twentytwo_point_e7.json")
+
+
+def use_point(path=None) -> None:
+    """Point the SM-embedding machinery (and core_twenty) at a frozen spectrum: None = point B
+    (core_twenty's default), or a JSON from build_point (E7_DATA: the su(4)_1 point)."""
+    ct = _ct()
+    ct.use_data(ct.Path(__file__).with_name("core_twenty_point_b.json") if path is None
+                else path)
+    for f in (g0_roots_b, _weights_obj, _cone_data):
+        f.cache_clear()
+
+
+def _factor_cartan(f: dict) -> tuple:
+    """(Cartan matrix rows, simple-root norms as strings, level) of a frozen g0 factor."""
+    sr = f["simple"]
+    ck = tuple(tuple(int(2 * _fip(a, b) / _fip(b, b)) for b in sr) for a in sr)
+    nm = tuple(str(_fip(a, a)) for a in sr)
+    return ck, nm, F(2) / max(_fip(a, a) for a in sr)
+
+
+def ps_index_frozen() -> dict:
+    """Pati-Salam index on the frozen spectrum (use_point): su(4) x su(2)_L x su(2)_R for every
+    ordered pair of su(2) factors, other factors and u(1)s summed; n_L, n_R in both su(4)
+    orientations as pati_salam_new. Weight-level peeling with exact characters."""
+    from strings4d.core_seventeen import character
+
+    ct = _ct()
+    facs = ct.point_b()["factors"]
+    types = [f["type"] for f in facs]
+    i4 = types.index("su(4)")
+    ck4, nm4, lv4 = _factor_cartan(facs[i4])
+    s2 = [i for i, t in enumerate(types) if t == "su(2)"]
+    fw = ct.fermion_weights()
+    fund = next(lab for lab in itertools.product(range(2), repeat=3)
+                if sum(lab) == 1 and sum(character(ck4, nm4, lab).values()) == 4)
+    fundb = _conj_hw(ck4, nm4, fund)
+    out = []
+    for il, ir in itertools.permutations(s2, 2):
+        aL, aR = facs[il]["simple"][0], facs[ir]["simple"][0]
+        wt = Counter()
+        for w, m in fw.items():
+            l4 = tuple(int(2 * _fip(w, a) / _fip(a, a)) for a in facs[i4]["simple"])
+            wt[(l4, int(2 * _fip(w, aL) / _fip(aL, aL)), int(2 * _fip(w, aR) / _fip(aR, aR)))] += m
+        irr = Counter()
+        wt = +wt
+
+        def height(x):
+            return (sum(x[0]), x[1], x[2])
+
+        while wt:
+            top = max(wt, key=height)
+            l4, nl, nr = top
+            assert min(l4) >= 0 and nl >= 0 and nr >= 0
+            mult = wt[top]
+            irr[top] += mult
+            for w4, m4 in character(ck4, nm4, l4).items():
+                for tl in range(-nl, nl + 1, 2):
+                    for tr in range(-nr, nr + 1, 2):
+                        wt[(w4, tl, tr)] -= m4 * mult
+            wt = +wt
+            assert all(v >= 0 for v in wt.values())
+        signed = Counter()
+        for (l4, nl, nr), m in irr.items():
+            signed[(l4, nl + 1, nr + 1)] += m
+            signed[(_conj_hw(ck4, nm4, l4), nl + 1, nr + 1)] -= m
+        for name, f, fb in (("4", fund, fundb), ("4b", fundb, fund)):
+            out.append({"L": (il, str(_factor_cartan(facs[il])[2])),
+                        "R": (ir, str(_factor_cartan(facs[ir])[2])), "orientation": name,
+                        "n_L": signed[(f, 2, 1)], "n_R": signed[(fb, 1, 2)]})
+    fam = max((min(r["n_L"], r["n_R"]) for r in out), default=0)
+    return {"pairs": out, "families": max(fam, 0), "level_su4": lv4}

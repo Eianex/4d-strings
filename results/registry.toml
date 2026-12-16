@@ -2664,6 +2664,62 @@ assumptions = ["m_1 = 2 (rootless 6A parent, R186) and H4+ positivity are hypoth
 evidence = ["lean:FourDStrings.K3Census.r208_core", "lean:FourDStrings.K3Census.census_four", "lean/FourDStrings/K3Census.lean"]
 
 [[result]]
+id = "R265"
+title = "Independent check of R220's lattice: an even self-dual Gamma^{22,6} glued (own anti-isometry search) from D4 + U(2)^2, A2 x D4 + A2(2) and A2^3 + A2(-1)^2 is even, det 1, signature (22,6); g has order 6, charpoly (x-1)^8 (x+1)^10 Phi6^5, left frame 1^1 2^7 3^-3 6^3; rigid part rank 10, det 15552, minimum 4 (no roots), no Phi3 part. CONFIRMED"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220"]
+claim_issue = 340
+evidence = ["tests/test_verify_h4.py::test_lattice_even_unimodular_and_frame", "tests/test_verify_h4.py::test_rigid_part_rootless_and_no_u", "notes/verify-h4.md"]
+
+[[result]]
+id = "R266"
+title = "Independent check of R220's level matching: in g^k sectors k = 1..5, vacua -1/6, -2/3, 0, -2/3, -1/6 with n_k E_L integral, n_k (I_k)* even, lambda.g^3 lambda even; NSV degeneracies squared 16, 1, 16384, 1, 16 (D = 4, 1, 128, 1, 4). CONFIRMED"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220"]
+claim_issue = 340
+evidence = ["tests/test_verify_h4.py::test_level_matching_and_degeneracies", "notes/verify-h4.md"]
+
+[[result]]
+id = "R267"
+title = "Second-method check of R220's spectrum: numerical modular transformation (mpmath, theta/eta series at gamma tau, DFT for the q^0 term, Weil coefficient from Theta_{D4}^3) of Z(0,1) and Z(0,3) gives Z(1,l) = 24, Z(2,odd) = 6, Z(3,l) = -8 (l = 1,2,4,5), Z(3,0) = Z(3,3) = 256; with the 78 rigid theta^2 momenta of norm 4/3: n_V = 7, n_H = 3 + 12 + 45 + 20 = 80. CONFIRMED"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220", "R265", "R266"]
+claim_issue = 340
+assumptions = ["generic point of moduli", "g acts trivially on the momenta of its fixed lattice P1 (standard lift)"]
+evidence = ["tests/test_verify_h4.py::test_twisted_traces_by_modular_transformation", "notes/verify-h4.md"]
+
+[[result]]
+id = "R268"
+title = "Independent check that R220's invariant lattice D4 + U(2)^2 has no U summand, by discriminant forms: if it were U + M, M = N(2) with N odd unimodular of signature (5,1), forcing half-integral q; the discriminant form (Z2)^6 has only integral q. D_max = 4 CONFIRMED"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220"]
+claim_issue = 340
+evidence = ["tests/test_verify_h4.py::test_rigid_part_rootless_and_no_u", "notes/verify-h4.md"]
+
+[[result]]
+id = "R269"
+title = "Independent check of R219: Gamma ∩ ker Phi6(g) of R188 and R197 has rank 8, signature (4,4) and det 1296, so no g-compatible Gamma^{4,4} summand (symmetric T^4 point) exists anywhere in moduli. CONFIRMED"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R219"]
+claim_issue = 339
+evidence = ["tests/test_verify_h4.py::test_r219_phi6_determinant", "notes/verify-h4.md"]
+
+[[result]]
 id = "R270"
 title = "A Calabi-Yau threefold with (h11, h21) = (7, 31) exists, as a type IIA dual of R195 (n_V = 7, n_H = 32) would need: (7,31) and (31,7) are in the Kreuzer-Skarke list of Hodge pairs, and 123 of the 7890 CICYs have (7,31) (e.g. no. 5100); no weighted-P4 hypersurface has (7,31), two have (31,7). K3 fibration not checked"
 owner = "opus-5.5-high"
@@ -2871,3 +2927,26 @@ date = "2026-12-16"
 depends_on = ["R213", "R260", "R290"]
 assumptions = ["uniform local type (zeta_N, zeta_N^-1) at every fixed point is a modelling hypothesis; for N = 8 Nikulin's mixed types restore the true sum 2 (R213)", "fixed-point counts 24/psi(N) from K3Census (R260)"]
 evidence = ["lean:FourDStrings.LefschetzSix.unit_contribution_iff", "lean:FourDStrings.LefschetzSix.uniform_sum_values", "lean:FourDStrings.LefschetzSix.count_eq_sum_iff", "lean:FourDStrings.LefschetzSix.sixA_lefschetz", "lean/FourDStrings/LefschetzSix.lean"]
+
+[[result]]
+id = "R300"
+title = "Special points of R220's moduli. Vector moduli (right 2-plane N in P1): roots of M = Gamma ∩ (P1+P2) orthogonal to N fold to long (b = 0) and short (b.b = 1, paired by g) roots; extra theta^2 momenta of M* have norm 4/3. In every point found dV = long + short roots, dH = short roots, so n_H - n_V drops by the long roots (Coulomb branch, not Higgs pairs). Rank-6 points found: SO(8) x SU(3)' (dV 30, dH 6), SU(2)^3 x Sp(6) (24, 12), SU(2)^6 (12, 0); search, not a classification. Hyper moduli: the construction point (right 4-plane = A2(-1)^2 of P6) is special: 72 roots = D4^3, g = Coxeter element on each D4, 12 orbits of 6 give 12 vectors + 12 hypers (n_V = 19, n_H = 92, n_H - n_V = 73 unchanged): full Higgs pairs"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220", "R265"]
+claim_issue = 340
+assumptions = ["standard (NSV) lift: invariant combinations of g-orbits carry no extra phase since lambda.g lambda is even and the lift has order 6", "theta^2 counting convention of R220: (theta^2 + theta^4)/2 bosonic states, 2 per hypermultiplet", "U(1)^12 abelian at the construction point by Kostant (lift of a Coxeter element), not checked by code"]
+evidence = ["tests/test_r220_points.py::test_construction_point_is_a_higgs_point", "tests/test_r220_points.py::test_vector_moduli_points", "notes/r220-points.md"]
+
+[[result]]
+id = "R301"
+title = "Recheck of R219's right A2(-1)^2 point in the 6D model (R197): the g-stable N = A2(-1)^2 from the R219 search box is saturated, N^perp ∩ Gamma has rank 20 and det 9, and its 180 roots form D6^3 (three components of 60 roots, rank 6). All 402 g-stable det-9 choices of N in the same search box give the same left lattice. CONFIRMED (6D; the 4D case also depends on the invariant right 2-plane and was not checked)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R219"]
+claim_issue = 339
+evidence = ["tests/test_r220_points.py::test_r219_d6_cubed_point", "notes/r220-points.md"]

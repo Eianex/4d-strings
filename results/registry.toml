@@ -3272,3 +3272,87 @@ claim_issue = 383
 depends_on = ["R252", "R253"]
 assumptions = ["class number one of D4 (literature)", "Kneser neighbour closure = genus (literature)"]
 evidence = ["tests/test_core_eleven.py::test_r313_three_open_4d_shapes_excluded", "notes/core-11.md"]
+
+[[result]]
+id = "R325"
+title = "Copy-1 (visible) shift varied over the 139 E6 Kac points: only 9 leave a copy-1 SU(3) and SU(2) in different <g^3> factors, always SU(6) x SU(2) (colour in the SU(6), weak the SU(2)); <g^2> is SU(5) x SU(2) with colour and weak together (6 shifts, outside the root lattice, momenta with 18p integral) or SU(3)^3 with them split (3 shifts); level matching 15956 / 13392 points (362 / 324 with y0 = 0)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 398
+depends_on = ["R245", "R112"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Kac points as shift representatives, as for copies 2 and 3", "primes 2 and 3 only"]
+evidence = ["tests/test_astra_line15.py::test_copy1_split_classification", "tests/test_astra_line15.py::test_level_matched_census", "tests/test_astra_line15.py::test_fast_spectrum_outside_root_lattice", "notes/astra-line15.md"]
+
+[[result]]
+id = "R326"
+title = "All 3030 y0 = 0 points of the nine split copy-1 shifts: 660 copy-1 (SU(3), SU(2)) pairs split under <g^3> have exactly 3 net families, in 636 points (100 per root-lattice shift, 60 per other shift)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 399
+depends_on = ["R325", "R246"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "bounded scan: copy-0 shifted points (~120000) not scanned"]
+evidence = ["tests/test_astra_line15.py::test_scan_summary", "tests/test_astra_line15.py::test_hit_three_families_split", "notes/astra-line15.md"]
+
+[[result]]
+id = "R327"
+title = "Exact SM hypercharges for the split pairs (first 31 of 660): none with every other factor unbroken (D-stage obstruction); with one hidden factor broken 6 pairs, k_Y = 19/9, 8/3 and 5/3 (s1 = 100100, y0 = 0, s2 = 000013, s3 = 001003, copy-3 factor broken)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 400
+depends_on = ["R326", "R115", "R247"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "complete staged search for the chosen kept factors; 5 single-break searches hit the 20000-node limit; two or more broken factors not tried", "stage 2 covers 31 of 660 pairs"]
+evidence = ["tests/test_astra_line15.py::test_scan_summary", "tests/test_astra_line15.py::test_hit_has_no_hypercharge", "tests/test_astra_line15.py::test_five_thirds_is_mixed_not_unified", "notes/astra-line15.md"]
+
+[[result]]
+id = "R328"
+title = "Split colour/weak pairs: plane-2 b'_3 - b'_2 = -8 or -24 (wrong sign) and plane-3 b'_3 = b'_2 at all 37 sampled pairs, also for the SU(3)^3 shifts where colour and weak lie in different <g^2> factors (15 = 15); the k_Y = 5/3 candidate needs X_2 = -2.71, X_3 = -7.70"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 401
+depends_on = ["R327", "R230", "R233", "R248"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "b' exact from the eleven N = 2 sectors (plane_betas, checked against the 35-sector sum)", "the fit uses the geometric reference Delta = b'_2 X_2 + b'_3 X_3 (true constants uncomputed)", "one loop, MSSM, M_SUSY = 1 TeV"]
+evidence = ["tests/test_astra_line15.py::test_scan_summary", "tests/test_astra_line15.py::test_kmin_summary", "tests/test_astra_line15.py::test_threshold_structure_obstruction", "notes/astra-line15.md"]
+
+[[result]]
+id = "R329"
+title = "In each of the nine split copy-1 shifts, every hypercharge in the copy-1 Cartan that gives one 27 of E6 a full SM family has k_Y = 5/3 and lies in the <g^3> SU(6) holding colour; one of them also lies in the <g^2> SU(5) for the six SU(5) x SU(2) shifts (Georgi-Glashow type), none for the SU(3)^3 shifts: a <g^3> split of colour and weak does not force k_Y > 5/3"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 402
+depends_on = ["R325"]
+assumptions = ["exact rational linear algebra on the 27 weights", "the other 12 states of the 27 are left free"]
+evidence = ["tests/test_astra_line15.py::test_unified_copy1_hypercharges_are_five_thirds", "notes/astra-line15.md"]
+
+[[result]]
+id = "R330"
+title = "Rational minimum k_min = 2 q^T (Q G^-1 Q^T)^+ q (observed states, Y orthogonal to the anomalous U(1)) for 43 embeddings (P2, 36 pairs of R247, 6 of line 15): equal with and without hidden factors broken, equal to k_Y in 38 (below in 5), never below 5/3; a copy-1-only hypercharge is impossible in all 43; the k_Y = 5/3 of P2 and of the line-15 candidate are three-copy mixtures 2|y_c|^2 = (0, 1/3, 2/3, 2/3), not GUT embeddings"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 403
+depends_on = ["R327", "R247", "R116"]
+assumptions = ["observed states = the chiral highest weights at their class's SM Y value in each found solution (one identification per solution, not all)", "exact rational arithmetic"]
+evidence = ["tests/test_astra_line15.py::test_kmin_summary", "tests/test_astra_line15.py::test_five_thirds_is_mixed_not_unified", "notes/astra-line15.md"]
+
+[[result]]
+id = "R331"
+title = "Threshold sign obstruction: with b'_Y = b'_3 in plane 2 and b'_3 = b'_2 in plane 3, 4 pi (x + y) = (b'_2 - b'_Y)^(3) X_3 while the data need x + y = 4.97 > 0 at k_Y = 5/3; impossible for any X if Y is also in the <g^2> factor of colour (Georgi-Glashow type); the line-15 k_Y = 5/3 candidate needs X_2, X_3 < 0"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 404
+depends_on = ["R328", "R329", "R233", "R242"]
+assumptions = ["per-plane threshold form Delta_a = b'^(2)_a X_2 + b'^(3)_a X_3 plus a universal constant (geometric reference of R233; no T moduli here)", "one loop, MSSM, M_SUSY = 1 TeV"]
+evidence = ["tests/test_astra_line15.py::test_threshold_structure_obstruction", "notes/astra-line15.md"]

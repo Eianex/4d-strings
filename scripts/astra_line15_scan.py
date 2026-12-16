@@ -246,3 +246,108 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# ------------------------------------------------------------------ R329: unified embeddings
+#
+# Group theory of copy 1 alone (exact, rational): the hypercharges inside the copy-1 Cartan that
+# give one 27 of E6 a full SM family (Q 1/6, u^c -2/3, d^c 1/3, L -1/2, e^c 1), for colour and
+# weak = a split pair of the N = 1 algebra. The other 27 states are left free.
+
+
+def e6_27_weights() -> list[sp.Matrix]:
+    """The 27 weights of the fundamental of E6 (orbit of omega_1), root coordinates."""
+    ci = E6_CARTAN.inv()
+    cm = E6_CARTAN
+    top = sp.Matrix([[1, 0, 0, 0, 0, 0]]) * ci
+    seen, front = {tuple(top)}, [top]
+    while front:
+        new = []
+        for lam in front:
+            lab = lam * cm
+            for i in range(6):
+                for k in range(1, int(lab[i]) + 1):
+                    mu = lam - k * sp.Matrix([[int(j == i) for j in range(6)]])
+                    if tuple(mu) not in seen:
+                        seen.add(tuple(mu))
+                        new.append(mu)
+        front = new
+    return [sp.Matrix([list(t)]) for t in sorted(seen)]
+
+
+def _span_roots(comp) -> sp.Matrix:
+    return sp.Matrix([[int(x) for x in r] for r in comp])
+
+
+def unified_hypercharges(s1, colour_idx, weak_idx) -> list[dict]:
+    """All copy-1 y (root coordinates, k_Y = 2 y.C.y) orthogonal to colour and weak that give
+    the 27 one SM family (colour3 = the colour Dynkin label read as '3' chosen so that the
+    quark doublet is a (3, 2)), with: whether y commutes with the other copy-1 factors, and
+    whether y lies in the <g^2> / <g^3> factor holding colour (plane-3 / plane-2 universality of
+    all three couplings: then b'_Y = b'_3 = b'_2 there)."""
+    from itertools import product as iprod
+    cm = E6_CARTAN
+    c1 = copy1_components(s1, 1)
+    su3 = [c for c in c1 if _label(c) == "8/2"]
+    su2 = [c for c in c1 if _label(c) == "3/1"]
+    col, wk = su3[colour_idx], su2[weak_idx]
+    roots = _span_roots(col).col_join(_span_roots(wk))
+    basis = (roots * cm).nullspace()                     # y (column) with alpha.C.y = 0
+    # colour simple roots and weak root, to read labels
+    cpos = [r for r in col if sum(r) > 0]
+    csimple = [r for r in cpos if not any(np.array_equal(r - a, b) for a in cpos for b in cpos)]
+    wroot = next(r for r in wk if sum(r) > 0)
+    groups: dict = {}
+    for lam in e6_27_weights():
+        f = tuple(sp.nsimplify((lam * cm * u)[0]) for u in basis)
+        lab = tuple(int((lam * cm * sp.Matrix([list(a)]).T)[0]) for a in csimple)
+        wl = int((lam * cm * sp.Matrix([list(wroot)]).T)[0])
+        groups.setdefault(f, []).append((lab, wl))
+    kinds = {}
+    for f, ws in groups.items():
+        n, wls = len(ws), {wl for _, wl in ws}
+        wdim = 2 if wls == {1, -1} else 1
+        cdim = n // wdim
+        kinds[f] = (cdim, wdim, ws)
+    out = []
+    q = [f for f, (cd, wd, _) in kinds.items() if cd == 3 and wd == 2]
+    tr = [f for f, (cd, wd, _) in kinds.items() if cd == 3 and wd == 1]
+    lep = [f for f, (cd, wd, _) in kinds.items() if cd == 1 and wd == 2]
+    sing = [f for f, (cd, wd, _) in kinds.items() if cd == 1 and wd == 1]
+
+    def colour_of(f):
+        return sorted(lab for lab, _ in kinds[f][2])
+
+    sols = set()
+    for fq, fu, fd, fl, fe in iprod(q, tr, tr, lep, sing):
+        if fu == fd or colour_of(fu) != colour_of(fd) or colour_of(fu) == colour_of(fq):
+            continue                                     # u^c, d^c conjugate to Q's triplet
+        a = sp.Matrix([list(f) for f in (fq, fu, fd, fl, fe)])
+        b = sp.Matrix([sp.Rational(1, 6), sp.Rational(-2, 3), sp.Rational(1, 3),
+                       sp.Rational(-1, 2), 1])
+        try:
+            sol, params = a.gauss_jordan_solve(b)
+        except ValueError:
+            continue
+        if params.shape[0]:
+            sol = sol.subs({p: 0 for p in params})
+            free = True
+        else:
+            free = False
+        y = sum((sol[i] * basis[i] for i in range(len(basis))), sp.zeros(6, 1))
+        sols.add((tuple(y), free))
+    g2, g3 = copy1_components(s1, 2), copy1_components(s1, 3)
+    others = [c for c in c1 if c is not col and c is not wk]
+    for yt, free in sorted(sols):
+        y = sp.Matrix([list(yt)]).T
+        ky = 2 * (y.T * cm * y)[0]
+        comm = [all((sp.Matrix([list(r)]) * cm * y)[0] == 0 for r in c) for c in others]
+
+        def inside(comps, y=y):
+            hold = next(c for c in comps if any(np.array_equal(col[0], u) for u in c))
+            span = _span_roots(hold).T
+            return span.rank() == span.row_join(y).rank()
+        out.append({"y": [str(t) for t in yt], "ky": str(ky), "free": free,
+                    "commutes_with_other_copy1_factors": comm,
+                    "in_g2_colour_factor": inside(g2), "in_g3_colour_factor": inside(g3)})
+    return out

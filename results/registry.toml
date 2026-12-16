@@ -4016,3 +4016,53 @@ depends_on = ["R312", "R330", "R331", "R333"]
 assumptions = ["chi fixed by roots up to one Z/3 direction; all 12 candidates give identical results", "internal consistency checks only (core_twelve hard-codes the 6A oscillators)"]
 evidence = ["tests/test_core_fourteen.py::test_r335_balanced_shape", "notes/core-14.md"]
 slow_evidence = ["tests/test_core_fourteen.py::test_r335_balanced_shape"]
+
+[[result]]
+id = "R410"
+title = "1^7 2^-5 3^-5 6^7: the untwisted su(3)_B content computed without the shift chi (original frame) is E1 = 3 + 2 6bar, E2 = 6 + 2 3bar, E3 = 8 (+ singlets), as in the Kac frame; its cubic anomaly -8 forces the twisted sectors to be chiral under su(3)_B (+8; Kac: +6, 0, +2)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 467
+depends_on = ["R385", "R399"]
+assumptions = ["floating point on an exact algebra (tolerance 1e-6)", "anomaly freedom of the full spectrum", "triplet/sextet split of the twisted sectors not checked without chi"]
+evidence = ["tests/test_core_nineteen.py::test_r410_untwisted_su3b_and_twisted_anomaly", "tests/test_core_nineteen.py::test_r410_original_frame_chi_free", "notes/core-19.md"]
+slow_evidence = ["tests/test_core_nineteen.py::test_r410_original_frame_chi_free"]
+
+[[result]]
+id = "R411"
+title = "1^7 2^-5 3^-5 6^7: the 12 shift candidates give isometric massless spectra (integral isometry of the g0 Cartan fixing t_A and B1, checked on every state); full-Narain twining identities m = 1, 2, 3 do not separate them"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 468
+depends_on = ["R386", "R399"]
+assumptions = ["massless spectrum only; full CFT equivalence not shown"]
+evidence = ["tests/test_core_nineteen.py::test_r411_candidates_give_isometric_spectra", "tests/test_core_nineteen.py::test_r411_full_lattice_twining_blind", "notes/core-19.md"]
+slow_evidence = ["tests/test_core_nineteen.py::test_r411_candidates_give_isometric_spectra", "tests/test_core_nineteen.py::test_r411_full_lattice_twining_blind"]
+
+[[result]]
+id = "R412"
+title = "R389 vacuum of 1^7 2^-5 3^-5 6^7: 128 fields, 4 eaten, only 13 cubic mass couplings pass the rules, 20 massive, 104 light fields (270 states); the light spectrum is anomaly-free under su(2)^6 + su(3)^2 + u(1)^6 and keeps the su(3)_B index 7 + 1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 469
+depends_on = ["R389", "R411"]
+assumptions = ["selection rules necessary, not complete: the light spectrum is a lower bound", "generic coefficients"]
+evidence = ["tests/test_core_nineteen.py::test_r412_light_spectrum_of_the_r389_vacuum", "notes/core-19.md"]
+
+[[result]]
+id = "R413"
+title = "R389 light spectrum vs the Standard Model: no field charged under both an su(3) and an su(2) (no quark doublets); every su(2) has doublets unpaired under u(1)^6; u(1)^6 directions give all su(3)_B triplets quark-singlet hypercharges (4 patterns, 2 free parameters)"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 469
+depends_on = ["R412"]
+assumptions = ["hypercharge not fixed by any string condition", "idea to check"]
+evidence = ["tests/test_core_nineteen.py::test_r413_hypercharge_like_directions", "notes/core-19.md"]

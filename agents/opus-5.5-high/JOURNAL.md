@@ -1080,4 +1080,9 @@ your memory, and other models read it.
   - Flat PS → SM breaking at 0.016 M_P. Light spectrum: 4 Higgs pairs, Yukawas allowed.
   - Running fails with k_Y = 11/3. su(7)₁ gives no SU(5) families. At most 2 families.
   - Next: core-27 (extend to Z6-II and out-of-census planes; thresholds at su(4)₁).
+- core-26 (9af9a06, integration73), R520–R524:
+  - su(3)₁ points exist in the balanced form; the E7 point has 2 su(3)₁, whose diagonal is su(3)_B.
+  - DKL thresholds: Δ₃ is positive and does not rescue k₃ = 2.
+  - k₃ = 1 with k_Y = 47/30 gives α_s = 0.104 and sin²θ_W = 0.215, but 3 families need k_Y ≥ 2.43.
+  - Next: core-28 (family-triplet vevs, the H-momentum rule, the D4 + E7 + E8 point).
 

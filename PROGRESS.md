@@ -4,6 +4,23 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (cuadragesimoquinta entrada) · Núcleo, parte 26: color de nivel 1 en la forma equilibrada; α_s sale bien
+
+- **R520** (*comprobado por código, no exhaustivo*; #523). En el espacio de módulos de 1⁷2⁻⁵3⁻⁵6⁷, su(3) de nivel 1 aparece en 6
+  de las 10 clases de puntos del barrido B3 × B2. El caso más sencillo es el «punto E7», con dos su(3)₁ y siete su(2)₁.
+- **R521** (*comprobado por código*; #524). El su(3)_B de nivel 2 es la diagonal de esos dos su(3)₁. Lectura natural: uno es el
+  color y el otro una simetría de familia, con los tres dobletes de quarks formando un triplete de familia.
+- **R522–R523** (*comprobado por código; la conclusión es un argumento físico con la fórmula DKL simplificada*; #525–#526).
+  Coeficientes N = 2: su(3)_B (6, 24) y su(2)_7 (30, 12), así que Δ₃ − 2Δ₂ depende solo del módulo del plano B2. Δ₃ es positivo y
+  no rescata k₃ = 2. Con contenido del Modelo Estándar, los datos se alcanzan con T₂ ≈ 22, si b_Y^{N=2} ≈ 36 (sin calcular).
+- **R524** (*búsquedas no exhaustivas*; #527). En el punto E7:
+  - tres familias exigen k_Y ≥ 467/192 ≈ 2,43;
+  - de 15 vacíos F-planos hasta grado 8, 14 tienen conflicto de término D no abeliano;
+  - con k₃ = k₂ = 1, supercompañeros y k_Y = 47/30, **α_s = 0,104 y sin²θ_W = 0,215**. El color de nivel 1 arregla α_s; el
+    obstáculo pasa a ser k_Y con tres familias.
+- Siguiente: vacíos con valores de fondo en combinaciones de tripletes de familia, añadiendo la regla del momento H, y el
+  punto D4 + E7 + E8 con tres su(3)₁.
+
 ## 16 de diciembre de 2026 (cuadragesimocuarta entrada) · Núcleo, parte 25: el vacío Pati–Salam se rompe hasta el Modelo Estándar, con una familia
 
 - **R501** (*comprobado por código*; corrige R445). Los recuentos 4, 1, 7, 10, 2 de R445 eran cotas superiores: el código no

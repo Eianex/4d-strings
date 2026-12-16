@@ -1,6 +1,27 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, cuadragesimoprimera entrada): del modelo Pati–Salam al Modelo Estándar, con una familia
+## Lo último (16 de diciembre, cuadragesimosegunda entrada): un color de nivel 1, y la fuerza fuerte sale bien
+
+Hace unas horas vimos que el color de la forma «equilibrada» era de nivel 2. Nacía con la mitad de intensidad, y la fuerza fuerte
+salía diez veces más débil de lo medido. Faltaba un color de nivel 1.
+
+Lo hemos encontrado (*comprobado por código*). Moviendo las formas del espacio interno (los «módulos») se llega a puntos
+especiales con más simetría. En el más sencillo, el **punto E7**, aparecen **dos** copias del color de nivel 1. El viejo color de
+nivel 2 era solo la suma de esas dos, como dos engranajes que giran a la vez. La lectura natural es que una copia es el color de
+verdad y la otra es una simetría de **familia**: los tres dobletes de quarks formarían un trío que esa simetría mezcla. Es una
+idea atractiva, porque daría una razón para que las familias vengan agrupadas.
+
+Con el color de nivel 1 y supercompañeros, las intensidades al bajar hasta 91 GeV salen así (*cálculo con aproximaciones*):
+
+- fuerza fuerte: **0,104**, frente a 0,118 medido (antes salía 0,011);
+- ángulo débil: 0,215, frente a 0,231 medido.
+
+Esto es con k_Y = 47/30 ≈ 1,57. El problema se ha movido de sitio: para tener **tres familias** en este punto hace falta
+k_Y ≥ 2,43, y entonces la fuerza fuerte vuelve a salir demasiado grande. Además, casi todos los vacíos encontrados tienen un
+desequilibrio de energía (un «término D») que hay que cancelar. El siguiente paso es buscar vacíos que lo cancelen usando
+justamente el trío de familias.
+
+## 16 de diciembre (cuadragesimoprimera entrada): del modelo Pati–Salam al Modelo Estándar, con una familia
 
 El modelo de Pati–Salam es como un Modelo Estándar «más simétrico»: trata a los leptones como un cuarto color de los quarks, y a
 las partículas izquierdas y derechas por igual. Para llegar a nuestro mundo, esa simetría extra tiene que romperse, igual que el

@@ -76,10 +76,11 @@ def _rights(m, a, k: int, ys) -> set:
     return _RIGHTS[k]
 
 
-def plane_betas_k(m, a, facs, k: int) -> np.ndarray:
+def plane_betas_k(m, a, facs, k: int, split: bool = False):
     """The plane-k b' (k = 3: plane 2, k = 2: plane 3) of every factor of facs: the same sums as
     string_thresholds.plane_betas restricted to the N = 2 sectors of <g^k>, with the cached
-    right-moving labels. Exact values are small rationals (returned as floats)."""
+    right-moving labels. Exact values are small rationals (returned as floats). split: return
+    the untwisted ((0, k), (0, 2k)) and twisted parts separately."""
     import sympy as sp
 
     from strings4d.niemeier_e6_shift import nsv_shift, twisted_momenta_shift, untwisted_roots
@@ -118,7 +119,10 @@ def plane_betas_k(m, a, facs, k: int) -> np.ndarray:
         for r in rights:
             tw += 2 * _sign(r) * n * _weight(r) * q2(p)
     # twisted sectors (x, y): x in {k, -k mod 6}, y in {0, k, ..}: each gives tw
-    return (unt + len({k, -k % 6}) * (6 // k) * tw) / 6
+    tw = len({k, -k % 6}) * (6 // k) * tw
+    if split:
+        return unt / 6, tw / 6
+    return (unt + tw) / 6
 
 
 def shard_of(order, shard: int, nshards: int):
@@ -209,22 +213,70 @@ def stage_plane(out: Path, k: int, budget: float, shard: int, nshards: int,
             _, facs = setup_point(s1, p)
             bp = plane_betas_k(mo[0], a, facs, k)
             fh.write(json.dumps({"s1": list(s1), "amod": list(key[1]), "p": [list(x) for x in p],
-                                 "bp": [round(float(x), 6) for x in bp]}) + "\n")
+                                 "bp": [round(float(x), 6) for x in bp],
+                                 "bp1": copy1_values(facs, bp)}) + "\n")
             fh.flush()
             n += 1
     return n
 
 
+def copy1_values(facs, bp) -> list[float]:
+    """The entries of bp (indexed like facs) of the copy-1 factors, in copy-1 order. The
+    copy-1 factors only depend on s1, but their position in facs depends on how many copy-0
+    factors a point has: class tables must be keyed by the copy-1 position."""
+    return [round(float(bp[i]), 6) for i, f in enumerate(facs) if f.copy == 1]
+
+
+def copy1_index(facs, i: int) -> int:
+    return [j for j, f in enumerate(facs) if f.copy == 1].index(i)
+
+
+def add_copy1(out: Path, k: int):
+    """Add bp1 to plane-table rows written without it (recomputing the representative's
+    factors)."""
+    for f in sorted(out.glob(f"plane{6 // k}_*.jsonl")):
+        rows = load_jsonl(f)
+        if all("bp1" in r for r in rows):
+            continue
+        for r in rows:
+            if "bp1" not in r:
+                _, facs = setup_point(tuple(r["s1"]), tuple(tuple(x) for x in r["p"]))
+                r["bp1"] = copy1_values(facs, r["bp"])
+        f.write_text("".join(json.dumps(r) + "\n" for r in rows))
+
+
+def plane_table_rows(out: Path, k: int) -> list[dict]:
+    return [r for f in sorted(out.glob(f"plane{6 // k}_*.jsonl")) for r in load_jsonl(f)]
+
+
 def plane_table(out: Path, k: int) -> dict:
+    """{(s1, a mod (6/k)): b' of the copy-1 factors in copy-1 order}."""
     mod = 6 // k
     tab = {}
     for f in sorted(out.glob(f"plane{mod}_*.jsonl")):
         for r in load_jsonl(f):
-            tab[(tuple(r["s1"]), tuple(r["amod"]))] = r["bp"]
+            tab[(tuple(r["s1"]), tuple(r["amod"]))] = r["bp1"]
     return tab
 
 
-def stage_nets(out: Path, budget: float, shard: int, nshards: int) -> int:
+_TYPES: dict = {}
+
+
+def plane2_open(p) -> bool:
+    """R401: plane-2 b'_3 - b'_2 = 0 (and never > 0) iff copy 0 is odd mod 2 and copies 2, 3
+    have the same <g^3> type D (SO(10) x U(1)) or E (E6); otherwise it is < 0."""
+    import astra_line15_scan as S15
+
+    def typ(s):
+        if s not in _TYPES:
+            _TYPES[s] = "+".join(sorted(S15._label(c) for c in S15.copy1_components(s, 3)))
+        return _TYPES[s]
+    return (any(x % 2 for x in p[0]) and typ(tuple(p[1])) == typ(tuple(p[2]))
+            and typ(tuple(p[1])) in ("45/5", "78/6"))
+
+
+def stage_nets(out: Path, budget: float, shard: int, nshards: int,
+               bound: float = BOUND2) -> int:
     """Net (3, 2) counts of the copy-1 pairs at points with a failing pair whose plane-2
     b'_3 - b'_2 >= BOUND2 (cheapest filter first)."""
     import astra_line15_scan as S15
@@ -243,23 +295,28 @@ def stage_nets(out: Path, budget: float, shard: int, nshards: int) -> int:
     t2 = plane_table(out, 3)
     unt, wm = UntwistedData(mo), weight_matrix(g1, b1)
     pts = shard_of(points(out / "points.json"), shard, nshards)
-    path = out / f"nets_{shard}.jsonl"
-    done = {json.dumps([r["s1"], r["p"]]) for r in load_jsonl(path)}
+    name = "nets" if bound == BOUND2 else f"nets{bound:+g}"
+    path = out / f"{name}_{shard}.jsonl"
+    done = {json.dumps([r["s1"], r["p"]]) for f in out.glob(f"{name}_*.jsonl")
+            for r in load_jsonl(f)}
     t0, n = time.time(), 0
     with path.open("a") as fh:
         for s1, p, a in pts:
             key = json.dumps([list(s1), [list(x) for x in p]])
             if key in done:
                 continue
-            bp2 = t2.get((s1, tuple(x % 2 for x in a)))
-            if bp2 is None:
+            if bound >= 0 and not plane2_open(p):
+                continue                      # R401 rule: every pair has b'_3 - b'_2 < 0
+            b1 = t2.get((s1, tuple(x % 2 for x in a)))
+            if b1 is None:
                 continue
             if time.time() - t0 > budget:
                 break
             _, facs = setup_point(s1, p)
+            bp2 = {i: b1[copy1_index(facs, i)] for i, f in enumerate(facs) if f.copy == 1}
             fp = failing_pairs(s1, p, facs, tabs)
-            rec = {"s1": list(s1), "p": [list(x) for x in p], "pairs": [], "bp2": bp2}
-            want = [(c, w) for c, w, ok in fp if not ok and bp2[c] - bp2[w] >= BOUND2]
+            rec = {"s1": list(s1), "p": [list(x) for x in p], "pairs": [], "bp2": b1}
+            want = [(c, w) for c, w, ok in fp if not ok and bp2[c] - bp2[w] >= bound]
             if want:
                 total = net_spectrum_fast(mo, a, unt)
                 w = chiral_weights_fast(total, wm)
@@ -275,13 +332,13 @@ def stage_nets(out: Path, budget: float, shard: int, nshards: int) -> int:
 
 def three_family_failing(out: Path) -> list[tuple]:
     """[(s1, p, colour, weak, net, db2)] of the nets stage with |net| = 3."""
-    res = []
-    for f in sorted(out.glob("nets_*.jsonl")):
+    res = set()
+    for f in sorted(out.glob("nets*.jsonl")):
         for r in load_jsonl(f):
             for c, w, n, db2 in r["pairs"]:
                 if n is not None and abs(n) == 3:
-                    res.append((tuple(r["s1"]), tuple(tuple(x) for x in r["p"]), c, w, n, db2))
-    return res
+                    res.add((tuple(r["s1"]), tuple(tuple(x) for x in r["p"]), c, w, n, db2))
+    return sorted(res)
 
 
 def main():
@@ -293,7 +350,8 @@ def main():
     if stage == "plane2":
         print(stage_plane(out, 3, budget, shard, nshards))
     elif stage == "nets":
-        print(stage_nets(out, budget, shard, nshards))
+        bound = float(sys.argv[6]) if len(sys.argv) > 6 else BOUND2
+        print(stage_nets(out, budget, shard, nshards, bound))
     elif stage == "plane3":
         keep = {(s1, p) for s1, p, *_ in three_family_failing(out)}
         print(stage_plane(out, 2, budget, shard, nshards, keep=lambda s, q: (s, q) in keep))

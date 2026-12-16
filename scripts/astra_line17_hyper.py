@@ -52,9 +52,12 @@ def candidates(out: Path) -> list[dict]:
         bp3 = t3.get((s1, tuple(x % 3 for x in a)))
         if bp3 is None:
             continue
+        _, facs = A.setup_point(s1, p)
+        lc, lw = A.copy1_index(facs, c), A.copy1_index(facs, w)
         res.append({"s1": list(s1), "p": [list(x) for x in p], "pair": [c, w], "net": n,
-                    "db2": db2, "db3": round(bp3[c] - bp3[w], 6),
-                    "bp3": [bp3[w], bp3[c]], "a3": [x % 3 for x in a]})
+                    "db2": db2, "db3": round(bp3[lc] - bp3[lw], 6),
+                    "bp3": [bp3[lw], bp3[lc]], "a3": [x % 3 for x in a],
+                    "pair1": [lc, lw]})
     return res
 
 
@@ -79,11 +82,11 @@ def stage_ydelta(out: Path, budget: float, shard: int, nshards: int) -> int:
              and X2 * r["db2"] + 4.0 * r["db3"] > 0]
     classes: dict = {}
     for r in cands:
-        key = json.dumps([r["s1"], r["a3"], r["pair"]])
+        key = json.dumps([r["s1"], r["a3"], r["pair1"]])
         classes.setdefault(key, r)
     todo = A.shard_of(sorted(classes), shard, nshards)
     path = out / f"ydelta_{shard}.jsonl"
-    done = {json.dumps([r["s1"], r["a3"], r["pair"]]) for r in A.load_jsonl(path)}
+    done = {json.dumps([r["s1"], r["a3"], r["pair1"]]) for r in A.load_jsonl(path)}
     t0, n = time.time(), 0
     with path.open("a") as fh:
         for key in todo:
@@ -105,7 +108,7 @@ def y_table(out: Path) -> dict:
     tab = {}
     for f in sorted(out.glob("ydelta_*.jsonl")):
         for r in A.load_jsonl(f):
-            tab[json.dumps([r["s1"], r["a3"], r["pair"]])] = r
+            tab[json.dumps([r["s1"], r["a3"], r["pair1"]])] = r
     return tab
 
 
@@ -114,7 +117,7 @@ def positive_pairs(out: Path) -> list[dict]:
     tab = y_table(out)
     res = []
     for r in candidates(out):
-        t = tab.get(json.dumps([r["s1"], r["a3"], r["pair"]]))
+        t = tab.get(json.dumps([r["s1"], r["a3"], r["pair1"]]))
         if t is None or not t["y"] > 0:
             continue
         d3 = t["delta3"]
@@ -249,8 +252,57 @@ def stage_full(out: Path, budget: float) -> int:
     return n
 
 
+def g3_type(s) -> str:
+    """<g^3> algebra of an E6 copy at Kac point s: A = SU(6) x SU(2), D = SO(10) x U(1),
+    E = E6 (labels of astra_line15_scan.copy1_components)."""
+    import astra_line15_scan as S15
+    lab = "+".join(sorted(S15._label(c) for c in S15.copy1_components(tuple(s), 3)))
+    return {"3/1+35/5": "A", "45/5": "D", "78/6": "E"}[lab]
+
+
+def plane2_rule(out: Path) -> dict:
+    """Plane-2 b'_3 - b'_2 of every failing copy-1 pair over all plane-2 classes, keyed by
+    (s1, copy-0 parity, sorted <g^3> types of copies 2 and 3): {key: {db2: number of pairs}}."""
+    import astra_line16_plane3 as P
+    A._model()
+    res: dict = {}
+    for r in A.plane_table_rows(out, 3):
+        s1, p = tuple(r["s1"]), tuple(tuple(x) for x in r["p"])
+        _, facs = A.setup_point(s1, p)
+        odd = "odd" if any(x % 2 for x in p[0]) else "even"
+        key = "".join(map(str, s1)) + " " + odd + " " + "".join(sorted(g3_type(p[1])
+                                                                  + g3_type(p[2])))
+        for c, w, _, _ in P.copy1_pairs(facs):
+            d = res.setdefault(key, {})
+            k = f"{r['bp'][c] - r['bp'][w]:g}"
+            d[k] = d.get(k, 0) + 1
+    return res
+
+
+def summary(out: Path, path: Path):
+    """Compact data for tests/data/astra_line17.json."""
+    nets = [r for f in sorted(out.glob("nets*.jsonl")) for r in A.load_jsonl(f)]
+    tf = A.three_family_failing(out)
+    data = {"points": len(A.points(out / "points.json")),
+            "plane2_classes": len(A.plane_table(out, 3)),
+            "plane3_classes": len(A.plane_table(out, 2)),
+            "plane2_rule": plane2_rule(out),
+            "nets_points": len({json.dumps([r["s1"], r["p"]]) for r in nets}),
+            "three_family_failing": [[list(s1), [list(x) for x in p], c, w, n, db2]
+                                     for s1, p, c, w, n, db2 in tf],
+            "candidates": candidates(out),
+            "ydelta": sorted(y_table(out).values(), key=lambda r: -r["y"]),
+            "hyper": A.load_jsonl(out / "hyper.jsonl"),
+            "full": A.load_jsonl(out / "full.jsonl")}
+    path.write_text(json.dumps(data, indent=0) + "\n")
+    return {k: (len(v) if isinstance(v, list | dict) else v) for k, v in data.items()}
+
+
 def main():
     stage, out = sys.argv[1], Path(sys.argv[2])
+    if stage == "summary":
+        print(summary(out, Path(sys.argv[3])))
+        return
     budget = float(sys.argv[3]) if len(sys.argv) > 3 else 600
     if stage == "ydelta":
         shard = int(sys.argv[4]) if len(sys.argv) > 4 else 0

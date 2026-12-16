@@ -3573,3 +3573,76 @@ claim_issue = 405
 depends_on = ["R304", "R305", "R340", "R341", "R342"]
 assumptions = ["generic-point vectoriality of R317 (core-12) applies to Z6-I by the same -1 argument (idea to check)", "adding a c = 3 block already chooses D = 4"]
 evidence = ["tests/test_core_thirteen.py::test_r340_n1_order6_right_twists_are_z6i_and_z6ii", "tests/test_core_thirteen.py::test_r341_six_a_lives_rootless_with_both_twists", "notes/core-13.md"]
+
+[[result]]
+id = "R360"
+title = "19 right twists with angles in {0,1/6,1/3,1/2} (up to order and sign): N = 2 for 3, N = 1 for 3 (Z3, Z6-I, Z6-II), N = 0 for 13; the spinor order doubles (g^Nb = (-1)^F) exactly when an odd number of planes has angle 1/6 or 1/2 (10 twists); N = 0 with M = Nb: (1/3,0,0), (1/2,1/6,0), (1/2,1/2,1/3)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 423
+depends_on = []
+assumptions = ["N counted in the untwisted sector (core_ten.supercharges); twisted-sector gravitini for M = 2Nb not computed"]
+evidence = ["tests/test_nosusy_angles.py::test_r360_twist_table", "notes/nosusy-angles.md"]
+
+[[result]]
+id = "R361"
+title = "Without spacetime SUSY, 6A passes vacuum level matching (all sectors of the group, order T = lcm(6, M)) with all 19 twists; in D = 4 the level-matching left shapes depend only on T: the 23 of R251 for T = 6, 51 (a superset) for T = 12"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 424
+depends_on = ["R251", "R360"]
+assumptions = ["vacuum level matching as in core_nine.census, extended to T sectors"]
+evidence = ["tests/test_nosusy_angles.py::test_r361_vacuum_level_matching_sees_only_the_group_order", "notes/nosusy-angles.md"]
+
+[[result]]
+id = "R362"
+title = "For 6A the (-1)-eigenlattice of g^3 has signature (8, 2r), r = planes with angle 1/6 or 1/2; r odd (exactly M = 2Nb) forces delta = 1 (Nikulin), so lambda.g^3 lambda is odd and the lattice lift doubles: g^6 = (-1)^F x lattice sign (SO(16)xSO(16) type); these 10 twists are outside core_nine's checks and open"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 425
+depends_on = ["R360"]
+assumptions = ["Nikulin: even 2-elementary lattice with delta = 0 has signature = 0 mod 4 (literature, not re-read)"]
+evidence = ["tests/test_nosusy_angles.py::test_r362_lift_order_doubles_with_the_spinor_order", "notes/nosusy-angles.md"]
+slow_evidence = ["tests/test_nosusy_angles.py::test_r362_doubled_lift_in_a_library_lattice"]
+
+[[result]]
+id = "R363"
+title = "Explicit rootless 6A lattices pass all lattice checks for the 9 twists of group order 6: all in D = 3 and 4, the one/two-plane ones in D = 5 and 6; N = 0 models in D = 4: (1/3,0,0), (1/2,1/6,0), (1/2,1/2,1/3); D = 8 excluded by packing for (1/3,0,0), D = 7 open"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 426
+depends_on = ["R302", "R360", "R361"]
+assumptions = ["core_nine library search (rootless rigid blocks); consistency = core_nine.model_checks with vacuum level matching over the whole group"]
+evidence = ["tests/test_nosusy_angles.py::test_r363_explicit_n0_lattices", "notes/nosusy-angles.md"]
+
+[[result]]
+id = "R364"
+title = "Strict localisation L without the SUSY condition holds for 6 oriented spectra in D = 4 and (1/6,1/3) in D = 6; with the same order on bosons and spinors (M = Nb) exactly (1/6,1/6,1/3), (1/6,1/3,1/2), (1/6,1/3,5/6) remain, all N = 1: L + same order gives N = 1 and D = 4; T still gives only Z6-II"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 427
+depends_on = ["R304", "R305", "R360"]
+assumptions = ["L is frame-dependent (R315)", "M = Nb is natural but not a consistency condition if M = 12 models exist (R362)"]
+evidence = ["tests/test_nosusy_angles.py::test_r364_l_without_susy", "notes/nosusy-angles.md"]
+
+[[result]]
+id = "R365"
+title = "Verdict: without spacetime SUSY consistency does not fix D = 4 for 6A (checked models in D = 3-6, as with SUSY); D = 4 comes from rotating all three planes, from L + same order (which returns N = 1), or from T; vacuum-matched tachyon flags in the three N = 0 order-6 models"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 428
+depends_on = ["R360", "R361", "R362", "R363", "R364"]
+assumptions = ["tachyon flags are not a tachyon computation", "M = 12 models open"]
+evidence = ["tests/test_nosusy_angles.py::test_r365_tachyon_flags", "notes/nosusy-angles.md"]

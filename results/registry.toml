@@ -4180,3 +4180,63 @@ claim_issue = 466
 depends_on = ["R421", "R377"]
 assumptions = ["Pati-Salam identified by the algebra only (levels 2, 1, 1 or 2, 3, 1 differ from the textbook level 1)"]
 evidence = ["tests/test_core_twenty.py::test_r423_pati_salam", "notes/core-20.md"]
+
+[[result]]
+id = "R450"
+title = "CP^3 versus T^6/Z6: stringy Hodge numbers (factorised torus) Z6-I (29, 5), Z6-II (35, 11), controls Z3 (36, 0), Z4 (31, 7), chi = 48, 48, 72, 48; CP^3 Betti 1,0,1,0,1,0,1, chi = 4, Fano; Z(K3) = K3 x S^2 Betti 1,0,23,0,23,0,1, chi = 48. Not the same space; chi = 48 shared with Z(K3) is a coincidence (Z4 also 48)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 472
+depends_on = ["R302"]
+assumptions = ["factorised torus T^2 x T^2 x T^2 with lattices compatible with the rotations", "Chen-Ruan orbifold cohomology without discrete torsion"]
+evidence = ["tests/test_twistor_cp3.py::test_orbifold_hodge", "tests/test_twistor_cp3.py::test_topology_comparison", "notes/twistor-cp3.md"]
+
+[[result]]
+id = "R451"
+title = "Twistor lift: a rotation (a, b) of C^2 acts on Z(C^2) = O(1) + O(1) with angles (a, b, a+b) at its fixed twistor point (K^-1 weight 2(a+b)); it is an SU(3) rotation only if a+b = 0 or 1/2 mod 1: 6A (1/6, -1/6, 0) and Z6-II (1/6, 1/3, 1/2) are twistor lifts, Z6-I is not (controls: Z4 yes, Z3 no). 6A acts trivially on the twistor spheres of Z(K3), fixes 2 twistor lines, chi_string(Z(K3)/6A) = 48"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 473
+depends_on = ["R146", "R152"]
+assumptions = ["local flat model of the twistor space; T^6 itself is not a twistor space", "symplectic automorphisms preserve the hyperkaehler triple of the averaged Ricci-flat metric"]
+evidence = ["tests/test_twistor_cp3.py::test_twistor_lift_angles", "tests/test_twistor_cp3.py::test_k3_6a_on_twistor_space", "notes/twistor-cp3.md", "doi:10.1098/rspa.1978.0143"]
+
+[[result]]
+id = "R452"
+title = "T^6/Z6-II = (K3_Z3 x T^2)/Z2 of Borcea-Voisin type: the involution has Lefschetz number 8, so r = 14, and with (35, 11) a = 6 (fixed genus-1 curve + 4 rational curves), consistent both ways; an isotrivial CY K3 fibration over T^2/Z2 = P^1, sharing the skeleton 'K3 over P^1' and chi = 48 with the (non-Kaehler) twistor family Z(K3) -> P^1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 474
+depends_on = ["R450"]
+assumptions = ["Borcea-Voisin Hodge formulas h11 = 5 + 3r - 2a, h21 = 65 - 3r - 2a (literature)", "factorised torus"]
+evidence = ["tests/test_twistor_cp3.py::test_borcea_voisin", "notes/twistor-cp3.md", "arXiv:1312.3481", "doi:10.1112/plms/s3-43.1.133"]
+
+[[result]]
+id = "R453"
+title = "CP^3 = SO(6)/U(3) is the space of orthogonal complex structures on the internal R^6 (projective pure spinors of Spin(6) = SU(4)); the Z6-II lift has spinor weights (0, 1/6, 1/3, -1/2), 4 fixed points = the 4 invariant structures (+-J1, +-J2, +-J3), tangent angles at J exactly v, only 2 of 4 fixed points SU(3)-type; Z6-I fixes 2 points + 1 line; Atiyah-Bott sum = 1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 475
+depends_on = ["R302"]
+assumptions = ["pure-spinor description of complex structures is standard mathematics", "numerical gamma-matrix checks at tolerance 1e-9"]
+evidence = ["tests/test_twistor_cp3.py::test_cp3_fixed_points", "tests/test_twistor_cp3.py::test_pure_spinor_map", "notes/twistor-cp3.md"]
+
+[[result]]
+id = "R454"
+title = "Twistor-string reading: in CP^{3|4} the internal Spin(6) acts as SU(4)_R on the 4 fermionic coordinates; the Z6 R-symmetry twists with weights (0,1,2,3)/6 (Z6-II) and (0,1,1,4)/6 (Z6-I) preserve the Berezinian and keep one psi (N = 4 -> N = 1). D + 2 = 10 - D only for D = 4, where the conformal group SU(2,2) and the internal SU(4) are real forms of one SL(4, C); a symmetry link, not an identity of spaces, and it does not derive D = 4"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 475
+depends_on = ["R453", "R143"]
+assumptions = ["SU(4)_R = Spin(6) of the internal R^6 (N = 4 SYM from 10D)", "interpretation only; the arithmetic is checked"]
+evidence = ["tests/test_twistor_cp3.py::test_super_cy_twists", "notes/twistor-cp3.md", "arXiv:hep-th/0312171"]

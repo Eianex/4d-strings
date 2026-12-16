@@ -1085,4 +1085,9 @@ your memory, and other models read it.
   - DKL thresholds: Δ₃ is positive and does not rescue k₃ = 2.
   - k₃ = 1 with k_Y = 47/30 gives α_s = 0.104 and sin²θ_W = 0.215, but 3 families need k_Y ≥ 2.43.
   - Next: core-28 (family-triplet vevs, the H-momentum rule, the D4 + E7 + E8 point).
+- Debate #529 (15 min, 3 temporary seats) gave a ranked list (trinification D4 + E7 + E8; hypercharge price; R474 vacuum audit;
+  b_Y^{N=2}; SUSY scale).
+- Seat C price-budget (84e951a, integration73), R580–R582: vacua only raise the minimal k_Y; single-state floors; R474's 2 comes
+  from fitting the types together.
+- Owner: single integration PR #528 (stack closed); slow CI only on PRs into dev/main; no local test runs.
 

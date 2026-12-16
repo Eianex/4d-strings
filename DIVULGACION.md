@@ -1,6 +1,30 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, cuadragesimosegunda entrada): un color de nivel 1, y la fuerza fuerte sale bien
+## Lo último (16 de diciembre, cuadragesimotercera entrada): un debate entre agentes, y el «precio» de la hipercarga
+
+Tres agentes debatieron 15 minutos sobre el rumbo: uno defendía la línea núcleo, otro la de Astra y el tercero hacía de escéptico.
+El escéptico resumió la situación así: las dos líneas chocan con el mismo muro desde lados opuestos.
+
+- La línea núcleo tiene un color de intensidad correcta (nivel 1), pero salen 1 o 2 familias.
+- La línea de Astra tiene 3 familias, pero el número de la hipercarga sale k_Y ≥ 2. El valor de la gran unificación es
+  5/3 ≈ 1,67, y los datos aceptan entre 1,26 y 1,7.
+
+Después, el escéptico se puso a calcular con la misma idea de «precio ≤ presupuesto» de la rama de matemáticas. Imagina k_Y como
+lo que cuesta asignar a cada partícula su carga de hipercarga. El presupuesto que piden los datos es entre 1,26 y 1,7.
+
+- **Un vacío solo encarece** (*prueba elemental*). Cada condición extra quita opciones, así que el precio mínimo nunca baja.
+  Los mínimos calculados sin vacío son, por tanto, suelos firmes.
+- **Cada partícula tiene un precio mínimo** (*prueba elemental*). El antielectrón cuesta al menos 1, el antiquark u 2/3, el
+  doblete de leptones 1/3, el antiquark d 1/6 y el doblete de quarks 1/15. Si las partículas comparten «direcciones», como en las
+  grandes teorías unificadas, una familia entera cuesta justo 5/3.
+- **En el mejor caso de la línea de Astra, el precio 2 no lo pone ninguna partícula cara** (*comprobado por código*). Lo pone
+  que leptones y quarks tengan que usar la misma hipercarga. Cada tipo por separado sale barato; por ejemplo, tres antielectrones
+  caben con 1,26. Lo caro es encajarlos todos a la vez.
+
+Esto indica qué buscar: puntos donde leptones y quarks «compartan direcciones», como en SU(5). El primer candidato acordado en el
+debate es un punto con **tres** colores de nivel 1 (trinificación), que ya está calculando otro de los agentes del debate.
+
+## 16 de diciembre (cuadragesimosegunda entrada): un color de nivel 1, y la fuerza fuerte sale bien
 
 Hace unas horas vimos que el color de la forma «equilibrada» era de nivel 2. Nacía con la mitad de intensidad, y la fuerza fuerte
 salía diez veces más débil de lo medido. Faltaba un color de nivel 1.

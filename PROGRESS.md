@@ -4,6 +4,27 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (cuadragesimosexta entrada) · Debate (#529) y el «precio» de la hipercarga
+
+- **Debate de 15 minutos entre tres agentes** (#529: núcleo, línea de Astra y escéptico). Lista acordada de tareas:
+  1. el punto de trinificación D4 + E7 + E8, con tres su(3)₁;
+  2. el precio exacto de la hipercarga;
+  3. el vacío de R474 y la auditoría de cargas;
+  4. b_Y^{N=2};
+  5. barrido de la escala de ruptura de SUSY.
+
+  Objeciones del escéptico: k_Y se compara siempre con la banda 1,26–1,7; las búsquedas con límite se citan como «búsqueda
+  acotada, no suelo»; y el punto su(4)₁ es una demostración de consistencia con una familia, no una prueba del mecanismo.
+- **R580** (*prueba elemental, comprobada por código*; #536). Imponer un vacío solo puede subir el mínimo de k_Y, así que los
+  mínimos sin vacío (2 en R474, 467/192 en R524) son suelos firmes dentro de la región buscada. En el par R474, 65 singletes son
+  neutros bajo Y gratis, y los otros 74 no lo son bajo ninguna Y de tres familias.
+- **R581** (*prueba elemental*; #537). Precio mínimo de cada estado (Cauchy–Schwarz): e^c 1, u^c 2/3, L 1/3, d^c 1/6, Q 1/15. Una
+  familia con momentos perpendiculares cuesta 67/30, y los solapamientos tipo SU(5) la bajan a 5/3.
+- **R582** (*comprobado por código, aritmética exacta*; #538). El k_Y = 2 de R474 sale de encajar a la vez leptones y quarks, no de
+  un estado caro: cada tipo por separado cuesta como mucho 15/8, y tres e^c baratos existen con 39/31 ≈ 1,26.
+- Lectura del escéptico: las dos líneas chocan con el mismo muro desde lados opuestos. El núcleo tiene color de nivel 1 pero 1–2
+  familias; la línea de Astra tiene 3 familias pero k_Y ≥ 2.
+
 ## 16 de diciembre de 2026 (cuadragesimoquinta entrada) · Núcleo, parte 26: color de nivel 1 en la forma equilibrada; α_s sale bien
 
 - **R520** (*comprobado por código, no exhaustivo*; #523). En el espacio de módulos de 1⁷2⁻⁵3⁻⁵6⁷, su(3) de nivel 1 aparece en 6

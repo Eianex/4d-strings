@@ -4,6 +4,28 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (cuadragesimosegunda entrada) · Núcleo, parte 24: el ángulo débil casi encaja, pero el color no
+
+- **R480** (*comprobado por código*; #503). Vacíos D/F-planos de 1⁷2⁻⁵3⁻⁵6⁷ que conservan su(3)_B × su(2)_7:
+  - con 1, 2 o 3 vevs no hay ninguno;
+  - con 4 vevs hay exactamente 24 (búsqueda exhaustiva, R432 entre ellos);
+  - con 6 vevs, un muestreo de 400 vértices encuentra 11 planos a todos los órdenes (búsqueda no exhaustiva).
+- **R481** (*comprobado por código*; #504). Ningún vacío da más de una familia neta, porque el (3̄, 2) no tiene pareja en ningún
+  vacío.
+  - Con la condición de R461, los vacíos de 6 vevs bajan a **k_Y = 4/3**: es la primera vez que en esta línea sale por debajo
+    de 5/3. Pero siguen sin u^c neto y sin doblete leptónico neto.
+  - Una familia neta completa exige k_Y ≥ 79/12 y trae tripletes de color con cargas exóticas.
+  - El barrido de hipercarga cubre los 11 vacíos de 6 vevs, pero solo 9 de los 24 de 4 vevs.
+- **R482** (*comprobado por código*; #505). Espectro ligero de un vacío de 6 vevs: 97 campos sin anomalías. Hay 3 Yukawas
+  cúbicos de tipo down y 1 de tipo up, pero ese usa un u^c vectorial.
+- **R483** (*comprobado por código; la conclusión es un argumento físico*; #506). Evolución de los acoplos con los niveles
+  reales k₃ = 2, k₂ = 1:
+  - con k_Y = 4/3 sale sin²θ_W = 0,206–0,219, frente a 0,231 medido: **el ángulo débil casi encaja**, porque los datos piden
+    k_Y ≈ 1,25–1,48;
+  - en cambio α_s(M_Z) ≈ 0,011–0,012, unas diez veces menos de lo medido. Con color de nivel 2, su(3)_B solo podría ser el color
+    de la QCD con umbrales de cuerda enormes (Δ₃ ~ −100).
+  - Siguiente: buscar un color de nivel 1 (el punto Pati–Salam R445, núcleo 25, ya lo tiene) o calcular los umbrales.
+
 ## 16 de diciembre de 2026 (cuadragesimoprimera entrada) · Núcleo, parte 22: **la primera familia neta del Modelo Estándar desde la regla del 4**
 
 - **R440–R442** (*comprobado por código*; #496–#498). Mapa de puntos especiales de 6A × Z6-I más allá de D4: 1777 planos y 49

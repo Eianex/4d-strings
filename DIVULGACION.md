@@ -1,6 +1,29 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, trigesimoctava entrada): por primera vez, una familia completa del Modelo Estándar desde la regla del 4
+## Lo último (16 de diciembre, trigesimonovena entrada): el ángulo débil casi encaja, pero el color sale demasiado débil
+
+Las tres fuerzas del Modelo Estándar tienen intensidades distintas a nuestra escala de energía: la fuerte (el color) es la más
+intensa, después la débil, y después la de hipercarga. En una teoría de cuerdas las tres nacen con intensidades fijadas por unos
+números enteros o fraccionarios llamados **niveles** (k): una fuerza de nivel 2 nace con la mitad de intensidad que una de nivel 1.
+Luego, al bajar de energía, cada intensidad cambia según las partículas que haya (los físicos dicen que «corre»). Así se puede
+comprobar un modelo: se parte de la energía de la cuerda, se baja hasta la del bosón Z (unos 91 GeV) y se compara con lo medido.
+
+La forma «equilibrada» de la regla del 4 nos dio un color quiral con un doblete de quarks de carga correcta. Esta vez buscamos
+todos los vacíos estables que conservan ese color. Con 4 campos de fondo hay exactamente 24, y con 6 campos hemos encontrado 11.
+
+- **Lo bueno** (*comprobado por código*): en los vacíos de 6 campos, el número de la hipercarga baja a k_Y = 4/3. Con él, el
+  ángulo que mezcla la fuerza débil y la electromagnética sale 0,21, frente a 0,231 medido. Los datos piden un k_Y entre 1,25 y
+  1,48, y 4/3 = 1,33 cae dentro.
+- **Lo malo** (*comprobado por código; la conclusión es un argumento físico*): ese color es de nivel 2, así que nace con
+  la mitad de intensidad. La fuerza fuerte sale unas diez veces más débil de lo medido (0,011 frente a 0,118). Haría falta un
+  color de nivel 1.
+
+Además, ningún vacío de esta forma da más de una familia, y siguen faltando el antiquark u y el doblete de leptones netos.
+
+Este resultado señala dónde mirar. El punto Pati–Salam de la entrada anterior sí tiene un color de nivel 1, porque lo hereda de su
+SU(4) de nivel 1. El núcleo 25 está trabajando justo en ese punto, y un nuevo agente buscará otros puntos con color de nivel 1.
+
+## 16 de diciembre (trigesimoctava entrada): por primera vez, una familia completa del Modelo Estándar desde la regla del 4
 
 Una «familia» del Modelo Estándar es el lote de partículas que se repite tres veces en la naturaleza: un doblete de quarks
 izquierdos (u y d), los antiquarks u y d, un doblete de leptones (el electrón y su neutrino) y el antielectrón. En el modelo de

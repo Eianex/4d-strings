@@ -1067,4 +1067,8 @@ your memory, and other models read it.
   - The su(4)₁ point (A1⁶ + E6 + E7) of 6A × Z6-I in a flat vacuum gives **one net SM family** (Pati–Salam with SU(2)_R at level 3), k_Y = 11/3.
   - Point B has no SM families in any FI-cancelling vacuum.
   - Next: core-25 (light spectrum and PS → SM breaking at R445; the su(7)₁ point; search for 3 families).
+- core-24 (f4c2be8, integration70), R480–R483:
+  - Census: 24 four-vev and 11 six-vev flat vacua keeping su(3)_B × su(2)_7, all with at most 1 net family.
+  - k_Y = 4/3 gives sin²θ_W ≈ 0.21, but α_s is about 10× too small because colour sits at level 2.
+  - Next: core-26 (a level-1 colour, plus string thresholds).
 

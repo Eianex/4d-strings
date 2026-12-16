@@ -2720,7 +2720,9 @@ id = "R256"
 title = "Common value of the plane-3 threshold of the P2 vacuum in the DKL regularisation (b' = 15 subtracted inside the integral over F): Delta = -3.656 +- 0.001, i.e. -0.291 in alpha^-1, the same for SU(3)_c, SU(2)_weak and U(1)_Y; it only shifts alpha_string"
 owner = "opus-5.5-high"
 status = "numerical"
-state = "active"
+state = "superseded"
+superseded_by = "R355"
+reason = "the integral omitted the conjugate g^4 sectors: the true value is twice R256 (-7.35); differences unchanged (R355, #447)"
 date = "2026-12-16"
 claim_issue = 364
 depends_on = ["R255"]
@@ -3658,6 +3660,90 @@ claim_issue = 415
 depends_on = ["R317", "R319", "R343", "R345", "R346", "R347"]
 assumptions = ["chirality at the enhanced points open (twisted weights)", "4D gauge anomaly cancellation (literature: Weinberg QFT II, sec. 22.4)"]
 evidence = ["notes/core-16.md"]
+
+[[result]]
+id = "R350"
+title = "At the three SU(3)^3 copy-1 shifts the plane-3 colour and weak threshold integrands are equal at all mass levels whenever the trinification Z3 of copy 1 (glue phase +-1/3 on the point-independent Z3 glue -omega_1, -omega_1, +omega_1 of Gamma^(g^2)) is compensated by isometries of copies 2, 3; true at all 300 three-family split pairs of R326, false at 36 of the 362 y0 = 0 points per shift (none three-family); criterion = direct lattice search at 12/12 pairs"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 442
+depends_on = ["R325", "R326", "R328", "R255", "R295"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "DKL structure of the N = 2 sectors (right side a constant times the plane theta), as R255", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line16.py::test_phase_tables_and_links", "tests/test_astra_line16.py::test_glue_structure", "tests/test_astra_line16.py::test_three_family_hits_are_universal", "tests/test_astra_line16.py::test_symmetry_found_and_failure_is_real", "tests/test_astra_line16.py::test_validation_data", "notes/astra-line16.md"]
+
+[[result]]
+id = "R351"
+title = "First non-universal plane-3 points: where the R350 criterion fails the colour and weak plane-3 series and b' differ (weak 6, colours 33, 33 at 000100; 0000/030000/000000, 12 families); of the 42 copy-1 (SU(3), SU(2)) pairs of the 139 Kac points 18 share a <g^2> factor, 12 lie in two SU(3) of an SU(3)^3 (point dependent), 12 have colour in an SU(5) and the SU(2) apart (no symmetry; its 432 three-family pairs have plane-3 b' (weak, colour) = (18, 9))"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 443
+depends_on = ["R350"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "DKL structure of the N = 2 sectors (right side a constant times the plane theta), as R255", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line16.py::test_symmetry_found_and_failure_is_real", "tests/test_astra_line16.py::test_class_table", "tests/test_astra_line16.py::test_mirror_class_wrong_sign", "notes/astra-line16.md"]
+
+[[result]]
+id = "R352"
+title = "Rigid plane-2 threshold (strings4d.plane_threshold, DKL integral on Gamma^(g^3), Kaplunovsky convention): at the line-15 k_Y = 5/3 candidate Delta_3 - Delta_2 = (b'_3 - b'_2) x 2.0670 = the geometric torus at T = U = e^(2 pi i/3), Y and colour identical; no moduli and X >= 2.067 anyway, so no T/U value flips the R331 sign"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 444
+depends_on = ["R331", "R327", "R233", "R255"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "DKL structure of the N = 2 sectors (right side a constant times the plane theta), as R255", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line16.py::test_candidate_rigid_thresholds", "tests/test_astra_line16.py::test_candidate_plane2_code", "notes/astra-line16.md"]
+
+[[result]]
+id = "R353"
+title = "The k_Y = 5/3 line-15 candidate with both rigid plane constants: x = -0.06, y = -1.32 (needed +3.24, +1.73); two-loop MSSM running (M_SUSY = 1 TeV) gives sin^2 theta_W = 0.217, alpha_s(M_Z) = 0.37"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 445
+depends_on = ["R352", "R201"]
+assumptions = ["massive N = 1 sector constants not included", "MSSM content only, M_SUSY = 1 TeV, M_string = g 5.27e17 GeV", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line16.py::test_candidate_rigid_thresholds", "notes/astra-line16.md"]
+
+[[result]]
+id = "R354"
+title = "Bounded random scan of the SU(3)^3 points with s0 != 0 where the R350 criterion fails: three-family pairs with unprotected plane 3 exist; plane-3 b'_3 - b'_2 in {-6, -1, +1, +6}, plane-2 in {-32, -8, 0}"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 446
+depends_on = ["R350", "R326"]
+assumptions = ["bounded random sample (seed 20261216), not exhaustive", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line16.py::test_nonuniversal_sample", "notes/astra-line16.md"]
+
+[[result]]
+id = "R355"
+title = "Correction of R256: the plane-3 constant of P2 in the DKL regularisation is Delta = -7.35 (truncation 3; -7.31 at 4), -0.585 in alpha^-1; r235_constant omitted the conjugate g^4 sectors (integrand -> b'/2); differences and conclusions unchanged"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 447
+depends_on = ["R255"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "DKL structure of the N = 2 sectors (right side a constant times the plane theta), as R255", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line16.py::test_r256_factor_two", "tests/test_r235_constant.py::test_plane3_threshold_is_universal", "notes/astra-line16.md"]
+
+[[result]]
+id = "R356"
+title = "First three-family pair with y = (Delta_3 - Delta_2)/4 pi > 0: 300100; 4100/101003/010003, pairs (5,3), (4,3): plane-2 colour and weak integrands equal (b' 16/3), plane 3 unprotected with b'_3 - b'_2 = +6, rigid y = +1.21; its only hypercharge has k_Y = 17/3 (needs x = 18.97, y = 2.12; rigid x = 0.75): one-loop sin^2 = 0.11, alpha_s non-perturbative"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 449
+depends_on = ["R354", "R352", "R327"]
+assumptions = ["DKL structure of the N = 2 sectors, truncation p_L^2/2, |p_R|^2/2 <= 2", "massive N = 1 sector constants not included", "hypercharge search with at most one other factor broken, 20000-node limit", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line16.py::test_positive_y_pair", "tests/test_astra_line16.py::test_nonuniversal_sample", "notes/astra-line16.md"]
 
 [[result]]
 id = "R360"

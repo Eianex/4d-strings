@@ -407,12 +407,15 @@ class HeteroticGepner:
             self._act_cache[key] = (act, q)
         return self._act_cache[key]
 
-    def spectrum(self, check: bool = True, free: tuple[int, ...] = ()) -> dict:
+    def spectrum(self, check: bool = True, free: tuple[int, ...] = (),
+                 record: bool = False) -> dict:
         """Massless spectrum sector by sector (sector = exponent of J_g, or 0 without twist).
 
         ``free``: generator indices whose projection is *not* imposed (to list the candidates of a
-        sector before the orbifold projection)."""
+        sector before the orbifold projection).  ``record``: keep every massless state in
+        ``self.records`` as (sector, SO(4) kind, right labels, left labels, mult, n0, n1)."""
         self._tables()
+        self.records: list = []
         L = self.L
         rm = list(self.right_massless().items())
         n = len(self.mm)
@@ -464,6 +467,8 @@ class HeteroticGepner:
                     sec = a[-1] if twisted else 0
                     res[sec][kinds[r] + "1"] += int(mult[r]) * n1
                     res[sec][kinds[r] + "0"] += int(mult[r]) * n0
+                    if record:
+                        self.records.append((sec, kinds[r], rm[r][0], left, int(mult[r]), n0, n1))
         del d2, nr
         if check:
             assert bad == 0, f"{bad} level-mismatched states"

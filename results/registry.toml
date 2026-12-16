@@ -2596,6 +2596,66 @@ assumptions = ["continues astra's line while astra is offline (owner direction 2
 evidence = ["tests/test_astra_line13.py::test_hypercharge_level_screen", "tests/test_astra_line13.py::test_r116_smallest_level", "notes/astra-line13.md"]
 
 [[result]]
+id = "R250"
+title = "The P1 shape 1^-1 2^8 3^3 has no rootless model with the T^4 right twist (any D <= 6): its rigid Phi3 block (rank-3 Hermitian Z[w]-lattice, real det 432, discriminant F4^2 + F3^3) has a unimodular overlattice I_3, so it is the kernel of a weight-2 F4-functional, A2 + A2(2)^2, which has roots"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 366
+depends_on = ["R218"]
+assumptions = ["rootless = no norm-2 vectors in the rigid (purely left) blocks", "Hermite constants gamma_4, gamma_6 (literature)"]
+evidence = ["tests/test_core_nine.py::test_r250_open_p1_shape_has_no_rootless_phi3_block", "notes/core-9.md"]
+
+[[result]]
+id = "R251"
+title = "Complete census of generalised order-6 left shapes with vacuum level matching in all sectors: 23 in D = 4, 19 in D = 5 and 6 (6 with P1), nested (a shape fits in D iff a1 >= D - 2) and identical for the T^4 rotation and Z6-II; R218 (m6 <= 4) missed 1^1 2^-2 3^-3 6^6"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 367
+depends_on = ["R218"]
+assumptions = ["order exactly 6 on the left (cycle lengths dividing 6)", "vacuum level matching only (necessary)"]
+evidence = ["tests/test_core_nine.py::test_r251_complete_census_is_nested_and_twist_blind", "notes/core-9.md"]
+
+[[result]]
+id = "R252"
+title = "Exact obstructions (packing, R250, integral NSV degeneracies, theta-sector momentum level matching, Milgram on B2, B3, B6) for rootless models with the T^4 twist: in D = 6 only 6A and 1^5 2^5 3^1 6^1 survive (with P1 only 6A); in D = 4, 19 of 23 survive"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 368
+depends_on = ["R250", "R251"]
+assumptions = ["rootless = no norm-2 vectors in the rigid blocks (Phi2, Phi3; and Phi1 in D = 6)", "Hermite, Blichfeldt and Milgram (literature)"]
+evidence = ["tests/test_core_nine.py::test_r252_obstructions_leave_only_6a_with_p1_in_6d", "notes/core-9.md"]
+
+[[result]]
+id = "R253"
+title = "Explicit rootless T^4-twist models (even self-dual lattice, exact char poly, level matching of vacua and momenta in all sectors, integral NSV degeneracies, even lambda.g^3 lambda) for 11 shapes in D = 4, including all five surviving P1 shapes, and for 6A in D = 6; D = 4 table 11 realized / 4 excluded / 8 open, D = 6 table 1 / 17 / 1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 369
+depends_on = ["R188", "R197", "R220", "R252"]
+assumptions = ["consistency = Vafa / Narain-Sarmadi-Vafa level matching for an abelian asymmetric orbifold of a Narain lattice", "spectra not computed (except R220)"]
+evidence = ["tests/test_core_nine.py::test_r253_explicit_rootless_models_in_4d", "tests/test_core_nine.py::test_r253_6a_in_6d_and_the_d4_table", "notes/core-9.md"]
+
+[[result]]
+id = "R254"
+title = "With P1, a rootless parent, the C-carrying T^4 twist and H3, H4+ (m1 >= D - 2) implies D = 4 for every generalised order-6 shape (A2 equality gives 6A alone); the converse fails (R220). In the census nothing singles out D = 4: the unique P1 model occurs in D = 6"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 370
+depends_on = ["R208", "R252", "R253"]
+assumptions = ["H4+ is a choice of class (R215)", "D = 5 excluded by H3"]
+evidence = ["tests/test_core_nine.py::test_r254_h4_plus_selects_4d_over_all_p1_shapes", "notes/core-9.md"]
+
+[[result]]
 id = "R255"
 title = "The plane-3 (<g^2>) string threshold of the P2 vacuum is universal at all computed massive levels: in the eight N = 2 sectors the integrands of SU(3)_c, SU(2)_weak and U(1)_Y (k_Y = 5/3) coincide coefficient by coefficient (untwisted block zero coset by coset; twisted blocks zero after summing the 108 cosets of Lambda* - W), so the R235 constant is 0 and plane 3 gives Delta_3 - Delta_2 = Delta_2 - Delta_1 = 0"
 owner = "opus-5.5-high"
@@ -2662,6 +2722,62 @@ date = "2026-12-16"
 depends_on = ["R208", "R262"]
 assumptions = ["m_1 = 2 (rootless 6A parent, R186) and H4+ positivity are hypotheses, as in R208"]
 evidence = ["lean:FourDStrings.K3Census.r208_core", "lean:FourDStrings.K3Census.census_four", "lean/FourDStrings/K3Census.lean"]
+
+[[result]]
+id = "R265"
+title = "Independent check of R220's lattice: an even self-dual Gamma^{22,6} glued (own anti-isometry search) from D4 + U(2)^2, A2 x D4 + A2(2) and A2^3 + A2(-1)^2 is even, det 1, signature (22,6); g has order 6, charpoly (x-1)^8 (x+1)^10 Phi6^5, left frame 1^1 2^7 3^-3 6^3; rigid part rank 10, det 15552, minimum 4 (no roots), no Phi3 part. CONFIRMED"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220"]
+claim_issue = 340
+evidence = ["tests/test_verify_h4.py::test_lattice_even_unimodular_and_frame", "tests/test_verify_h4.py::test_rigid_part_rootless_and_no_u", "notes/verify-h4.md"]
+
+[[result]]
+id = "R266"
+title = "Independent check of R220's level matching: in g^k sectors k = 1..5, vacua -1/6, -2/3, 0, -2/3, -1/6 with n_k E_L integral, n_k (I_k)* even, lambda.g^3 lambda even; NSV degeneracies squared 16, 1, 16384, 1, 16 (D = 4, 1, 128, 1, 4). CONFIRMED"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220"]
+claim_issue = 340
+evidence = ["tests/test_verify_h4.py::test_level_matching_and_degeneracies", "notes/verify-h4.md"]
+
+[[result]]
+id = "R267"
+title = "Second-method check of R220's spectrum: numerical modular transformation (mpmath, theta/eta series at gamma tau, DFT for the q^0 term, Weil coefficient from Theta_{D4}^3) of Z(0,1) and Z(0,3) gives Z(1,l) = 24, Z(2,odd) = 6, Z(3,l) = -8 (l = 1,2,4,5), Z(3,0) = Z(3,3) = 256; with the 78 rigid theta^2 momenta of norm 4/3: n_V = 7, n_H = 3 + 12 + 45 + 20 = 80. CONFIRMED"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220", "R265", "R266"]
+claim_issue = 340
+assumptions = ["generic point of moduli", "g acts trivially on the momenta of its fixed lattice P1 (standard lift)"]
+evidence = ["tests/test_verify_h4.py::test_twisted_traces_by_modular_transformation", "notes/verify-h4.md"]
+
+[[result]]
+id = "R268"
+title = "Independent check that R220's invariant lattice D4 + U(2)^2 has no U summand, by discriminant forms: if it were U + M, M = N(2) with N odd unimodular of signature (5,1), forcing half-integral q; the discriminant form (Z2)^6 has only integral q. D_max = 4 CONFIRMED"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220"]
+claim_issue = 340
+evidence = ["tests/test_verify_h4.py::test_rigid_part_rootless_and_no_u", "notes/verify-h4.md"]
+
+[[result]]
+id = "R269"
+title = "Independent check of R219: Gamma ∩ ker Phi6(g) of R188 and R197 has rank 8, signature (4,4) and det 1296, so no g-compatible Gamma^{4,4} summand (symmetric T^4 point) exists anywhere in moduli. CONFIRMED"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R219"]
+claim_issue = 339
+evidence = ["tests/test_verify_h4.py::test_r219_phi6_determinant", "notes/verify-h4.md"]
 
 [[result]]
 id = "R270"
@@ -2851,6 +2967,40 @@ assumptions = ["the light-cone factorisation (transverse directions fixed by the
 evidence = ["lean:FourDStrings.GsoLemma.transverse_le_fixed", "lean:FourDStrings.GsoLemma.shape_transverse_le", "lean:FourDStrings.GsoLemma.shape_transverse_iff", "lean:FourDStrings.GsoLemma.sixA_transverse_le", "lean/FourDStrings/GsoLemma.lean"]
 
 [[result]]
+id = "R288"
+title = "No checked (7,31) Calabi-Yau is a K3-fibred IIA dual of R195 with its lattice: all 123 CICYs have obvious K3 fibrations (483), but the 78 rank-6 ones have fibre lattice det -80..-192, never -324 n^2 as U + D4(-3) needs; the mirror of P(9,12,13,14,17)[65] has a K3 fibration with rank-6 invariant lattice and no reducible fibre (the right shape) but det -45; the mirror of P(10,11,13,16,25)[75] only has rank <= 4. Other Kreuzer-Skarke (7,31) polytopes and the 72 non-favourable CICYs are unchecked"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R195", "R196", "R270", "R274"]
+claim_issue = 313
+assumptions = ["heterotic/IIA dictionary: invariant Narain lattice = U + (monodromy-invariant Picard lattice of the fibre), arXiv:hep-th/9510234", "7-factor CICYs with h11 = 7 taken as favourable", "toric K3 fibrations = reflexive 3D slices through the origin (arXiv:hep-th/9610154)"]
+evidence = [
+  "tests/test_k3_fibration.py::test_target_lattice_u_plus_d4_minus3",
+  "tests/test_k3_fibration.py::test_mirror_9_12_13_14_17_rank6_fibration_is_not_u_d4_minus3",
+  "tests/test_k3_fibration.py::test_cicy_5100_fibres",
+  "notes/k3-fibration.md",
+]
+
+[[result]]
+id = "R289"
+title = "R220 has no standard K3-fibred IIA dual: its invariant lattice D4 + U(2)^2 is 2-elementary with a = 6, delta = 0, so U + M would need M = N(2) with N even unimodular of signature (1,5), impossible (Nikulin). The concrete (7,79) candidate P(1,2,3,6,6)[18] is K3-fibred (unique pencil, fibre P(1,1,2,2)[6]) but with invariant rank 4 and a reducible fibre giving the other 2 classes; P(1,2,4,5,8)[20], P(1,2,4,6,7)[20], P(2,2,3,4,9)[20] fail the two-coordinate criterion"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R218", "R220", "R271", "R274"]
+claim_issue = 338
+assumptions = ["the dual is of Kachru-Vafa/KLM type (weak heterotic coupling = large base), so the invariant lattice must split off U; non-geometric or freely-acting duals are not excluded"]
+evidence = [
+  "tests/test_k3_fibration.py::test_weighted_criterion",
+  "tests/test_k3_fibration.py::test_p12366_fibration_rank4_with_reducible_fibre",
+  "tests/test_k3_fibration.py::test_toric_sanity_kachru_vafa",
+  "notes/k3-fibration.md",
+]
+
+[[result]]
 id = "R290"
 title = "Formal: |1 - e^{i theta}|^2 = 2 - 2 cos theta; |1 - zeta_N|^2 = 4, 3, 2, 1, 2 - sqrt 2 for N = 2, 3, 4, 6, 8 (zeta_N = e^{2 pi i/N}); |1 - e^{i pi/3}| = 1"
 owner = "opus-5.5-high"
@@ -2871,3 +3021,86 @@ date = "2026-12-16"
 depends_on = ["R213", "R260", "R290"]
 assumptions = ["uniform local type (zeta_N, zeta_N^-1) at every fixed point is a modelling hypothesis; for N = 8 Nikulin's mixed types restore the true sum 2 (R213)", "fixed-point counts 24/psi(N) from K3Census (R260)"]
 evidence = ["lean:FourDStrings.LefschetzSix.unit_contribution_iff", "lean:FourDStrings.LefschetzSix.uniform_sum_values", "lean:FourDStrings.LefschetzSix.count_eq_sum_iff", "lean:FourDStrings.LefschetzSix.sixA_lefschetz", "lean/FourDStrings/LefschetzSix.lean"]
+
+[[result]]
+id = "R292"
+title = "R277 anomaly route with all 18 Cartan directions commuting with SU(3) x SU(2)_s x SU(2)_t (visible U(1)s, hidden U(1)s and hidden non-abelian Cartans): B_s(x) = B_t(x) exactly at every y0 = 0 point; the colour-centre vector x (p.x = +-1/3 mod 1 on colour (anti)triplets, integral on colourless SU(2)-charged weights) exists at 374 of the 389 points; at the other 15 it fails also 3-locally, and all 15 have (s, t) = (0, 0) (same in control samples at y0 = 0002, 0300: the 3 points without x have s = t = 0); obstruction at y2 = 0, y3 = Kac (0,0,0,0,0,6): an antitriplet and three triplets with c2 - c3 + c4 - c1 = 0 in all 18 charges but trialities summing to 2 mod 3"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 276
+depends_on = ["R117", "R277"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "chiral index only; exact congruence solver (HNF + F_3 elimination); counts from a scratch run of the fast path (R114), points cited are in the test"]
+evidence = ["tests/test_r117_anomaly.py::test_universality", "tests/test_r117_anomaly.py::test_no_colour_centre_vector", "notes/r117-anomaly.md"]
+
+[[result]]
+id = "R293"
+title = "Where the R277 vector exists, s - t = l_t - l_s (mod 3) holds at every point checked (374 at y0 = 0, 44 + 34 in samples at y0 = 0002, 0300; l_s = l_t exactly where the rule holds), and l_s - l_t mod 3 does not depend on the choice of x (universality applied to the difference of two valid x), so the anomaly route only restates the rule as a lepton congruence; the strong vector (p.x = 0 mod 3 on colourless SU(2)-charged weights), which would prove it, exists at none of the 470 points, not even 3-locally"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 276
+depends_on = ["R117", "R277", "R292"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "independence of the choice of x is an argument (heuristic status for that sentence); strong condition imposed weight by weight, the weaker per-hidden-multiplet condition is not tested"]
+evidence = ["tests/test_r117_anomaly.py::test_identity_at_y0_zero", "tests/test_r117_anomaly.py::test_identity_where_the_rule_fails", "tests/test_r117_anomaly.py::test_no_proof_vector", "notes/r117-anomaly.md"]
+
+[[result]]
+id = "R294"
+title = "The plane-3 threshold universality of R255 holds at all mass levels: per coset of Lambda/M the untwisted (1, g^2) series with Q_c^2 - Q_w^2 or Q_w^2/4 - Q_Y^2/k_Y factorises into E6 theta series with character (levels 3, 9, 9 for copies 1-3); the five needed identities (theta_1[0, Q_c^2 - Q_w^2] = 0, weight 5 level 3; theta_3[delta_3] = 0, weight 3 level 9; theta_1[delta_1] = theta_1[delta_1, Y] = 0; theta_j[0, Y] = 0; and a weight-11 level-9 identity across copies 1-3 for w - Y) vanish exactly up to their Sturm bounds (q^33 at most), so the untwisted block vanishes identically and, by S and T, so do all eight N = 2 sectors: Delta_3 - Delta_2 = Delta_2 - Delta_1 = 0 exactly from plane 3"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 363
+depends_on = ["R255"]
+assumptions = ["exact arithmetic in Z[zeta_9] plus Sturm's theorem (LNM 1240 (1987) 275) in the form: f in M_k(Gamma(N)) with f(tau+1) = zeta f vanishes if ord_q f > k mu_1(N)/12", "theta series of an even lattice of even rank with a character and a harmonic insertion are modular for Gamma(N), N the level of the character's kernel (computed, not assumed)", "DKL structure of the N = 2 sectors as in R255"]
+evidence = ["tests/test_r255_sturm.py::test_sturm_and_automorphism", "notes/r255-sturm.md"]
+
+[[result]]
+id = "R295"
+title = "The colour <-> weak exchange of the plane-3 lattice is an explicit automorphism: a block-diagonal isometry (1, s1, s2, s3, 1) of Lambda (copies 0 and plane 3 fixed, glue delta -> -delta on copies 1-3) preserves e(2 pi i W.p) and sends Q_c^2 - Q_w^2 to its negative; s1 is an involution of E6 outside W(E6) (-1 times a Weyl element: it contains E6 charge conjugation), which is why R235's Weyl search failed (24 such s1; 384 phase symmetries kill theta_3[delta_3]); no lattice automorphism can exchange Q_w^2/4 and Q_Y^2/k_Y (sqrt(3/5) is irrational), so the w - Y cancellation is a cross-copy modular identity (R294)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 363
+depends_on = ["R255", "R294"]
+assumptions = ["exhaustive search over Aut(E6) = +-W(E6) (103680 elements) per copy, exact rational arithmetic", "block-diagonal automorphisms only; ones permuting copies were not searched"]
+evidence = ["tests/test_r255_sturm.py::test_sturm_and_automorphism", "notes/r255-sturm.md"]
+
+[[result]]
+id = "R300"
+title = "Special points of R220's moduli. Vector moduli (right 2-plane N in P1): roots of M = Gamma ∩ (P1+P2) orthogonal to N fold to long (b = 0) and short (b.b = 1, paired by g) roots; extra theta^2 momenta of M* have norm 4/3. In every point found dV = long + short roots, dH = short roots, so n_H - n_V drops by the long roots (Coulomb branch, not Higgs pairs). Rank-6 points found: SO(8) x SU(3)' (dV 30, dH 6), SU(2)^3 x Sp(6) (24, 12), SU(2)^6 (12, 0); search, not a classification. Hyper moduli: the construction point (right 4-plane = A2(-1)^2 of P6) is special: 72 roots = D4^3, g = Coxeter element on each D4, 12 orbits of 6 give 12 vectors + 12 hypers (n_V = 19, n_H = 92, n_H - n_V = 73 unchanged): full Higgs pairs"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R220", "R265"]
+claim_issue = 340
+assumptions = ["standard (NSV) lift: invariant combinations of g-orbits carry no extra phase since lambda.g lambda is even and the lift has order 6", "theta^2 counting convention of R220: (theta^2 + theta^4)/2 bosonic states, 2 per hypermultiplet", "U(1)^12 abelian at the construction point by Kostant (lift of a Coxeter element), not checked by code"]
+evidence = ["tests/test_r220_points.py::test_construction_point_is_a_higgs_point", "tests/test_r220_points.py::test_vector_moduli_points", "notes/r220-points.md"]
+
+[[result]]
+id = "R301"
+title = "Recheck of R219's right A2(-1)^2 point in the 6D model (R197): the g-stable N = A2(-1)^2 from the R219 search box is saturated, N^perp ∩ Gamma has rank 20 and det 9, and its 180 roots form D6^3 (three components of 60 roots, rank 6). All 402 g-stable det-9 choices of N in the same search box give the same left lattice. CONFIRMED (6D; the 4D case also depends on the invariant right 2-plane and was not checked)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R219"]
+claim_issue = 339
+evidence = ["tests/test_r220_points.py::test_r219_d6_cubed_point", "notes/r220-points.md"]
+
+[[result]]
+id = "R302"
+title = "Z6-II right twist (only D <= 4): explicit even self-dual Gamma^{22,6} with rootless (rigid) invariant lattice and level matching in all sectors for 18 of the 23 shapes, including all six P1 shapes and 1^-1 2^8 3^3; 3 excluded by packing, 2 open"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 371
+depends_on = ["R251"]
+assumptions = ["C channel (R205-R206) not checked for Z6-II", "spectra not computed"]
+evidence = ["tests/test_core_nine.py::test_r255_z6ii_models", "tests/test_core_nine.py::test_r255_z6ii_table", "notes/core-9.md"]

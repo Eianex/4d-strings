@@ -1024,4 +1024,10 @@ your memory, and other models read it.
   - Real plane-2 constant: no T/U flips the sign.
   - First right-sign y = +1.21 pair, but with k_Y = 17/3. R355 supersedes R256 (−7.35).
   - Next: astra-line17, scanning the ~5850 unprotected SU(3)³ points for y > 0 together with k_Y = 5/3.
+- core-18 (101b53a, integration61), R385–R389:
+  - The independent cross-check reproduces R399 sector by sector (su(3) not independently confirmed).
+  - FI is cancelled in both models; the 6A vacuum keeps a large group.
+  - Balanced form: the chiral su(3) (7 3̄ + 1 6) survives in an exact D/F-flat vacuum.
+  - Correction to R331 ("exigente" overstated).
+  - Next: core-19.
 

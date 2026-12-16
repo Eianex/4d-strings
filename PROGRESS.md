@@ -4,6 +4,21 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (decimonovena entrada) · Núcleo, parte 18: la quiralidad de color sobrevive en un vacío consistente
+
+- **R385–R386** (*comprobado por código*; #451–#452). Recálculo independiente de R399 sin forma de Kac: reproduce estado a estado
+  los cinco sectores girados (θ 78, θ² 39, θ³ 42, θ⁴ 42, θ⁵ 0). Límite: el su(3) quiral queda fuera de B1, así que sus 7 3̄ + 1 6
+  no se confirman de forma independiente. La ambigüedad ℤ/3 del desplazamiento queda localizada (solo la componente sobre B1).
+  Corrección a R331: las pruebas de trazas son necesarias, no determinantes («exigente» exageraba); el desplazamiento de 6A sigue
+  fijado por sus 252 ecuaciones de raíces.
+- **R387–R388** (*números comprobados por código, fórmula de la literatura*; #453–#454). Término de Fayet–Iliopoulos: √ξ/M_P ≈
+  0,141 (6A) y ≈ 0,100 (forma equilibrada). En 6A cuatro vevs neutros bajo B1 lo cancelan, F-plano a todos los órdenes por las
+  reglas de selección conocidas; queda su(2) ⊕ su(4)² ⊕ sp(4) ⊕ sp(6) ⊕ u(1)²: el vacío no se ve forzado al punto genérico.
+- **R389** (*comprobado por código; invariancia del índice: argumento físico*; #455). En la forma equilibrada, dos vevs singletes
+  de su(3) (≈ 0,08 M_P) cancelan ξ, F-planos a todos los órdenes; queda su(2)⁶ ⊕ su(3)² ⊕ u(1)⁶ sin anomalías y **el su(3) quiral
+  conserva 7 3̄ + 1 6 netos**. Siguiente: masas de los pares vectoriales y espectro ligero en ese vacío; un automorfismo que haga
+  equivalentes los 12 desplazamientos; buscar en la familia de R399 un factor quiral su(2) × u(1).
+
 ## 18 de diciembre de 2026 (decimoctava entrada) · Línea de Astra, parte 16: la simetría que bloquea el plano 3, y dónde se rompe
 
 - **R350–R351** (*comprobado por código, exacto bajo la hipótesis DKL de R255*; #442–#443). En los tres desplazamientos SU(3)³,

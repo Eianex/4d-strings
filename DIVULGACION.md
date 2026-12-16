@@ -1,6 +1,20 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, decimoquinta entrada): encontramos la simetría que frenaba la unificación, y un hueco
+## Lo último (18 de diciembre, decimosexta entrada): la fuerza de color quiral sobrevive cuando el vacío se acomoda
+
+Hace poco encontramos, en el modelo 1⁷2⁻⁵3⁻⁵6⁷, una fuerza del tipo SU(3) (el grupo de la fuerza fuerte) bajo la que la materia
+distingue izquierda de derecha. Pero quedaba una duda. Estos modelos tienen una carga «anómala» que genera una energía extra
+(el término de Fayet–Iliopoulos), y el vacío tiene que reajustarse para anularla: algunos campos toman un valor de fondo, como
+el campo de Higgs en el Modelo Estándar. Ese reajuste podría haber roto el SU(3) o borrado la quiralidad.
+
+No ocurre (*comprobado por código*). Basta con que dos campos neutros bajo ese SU(3) tomen un valor de fondo de alrededor del 8 %
+de la escala de Planck. La energía extra se anula exactamente, el vacío es estable frente a todas las correcciones conocidas y el
+SU(3) sigue ahí con su materia quiral: sobran 7 antitripletes y 1 sextete, con anomalías canceladas (7 · (−1) + 7 = 0).
+
+También comprobamos el modelo por otro camino independiente, y coincide estado a estado. Ese camino no ve el SU(3), así que esa
+parte concreta aún depende de un solo cálculo. Lo siguiente es ver qué partículas quedan ligeras en ese vacío.
+
+## 18 de diciembre (decimoquinta entrada): encontramos la simetría que frenaba la unificación, y un hueco
 
 En los modelos de Astra, uno de los dos planos escondidos corregía siempre por igual a la fuerza fuerte y a la débil, así que no
 ayudaba a que se encontraran. Ahora sabemos por qué (*comprobado por código*): en esos modelos hay tres copias de un mismo grupo

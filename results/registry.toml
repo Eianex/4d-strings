@@ -5260,3 +5260,76 @@ date = "2026-12-16"
 depends_on = ["R561", "R562", "R563", "R600"]
 assumptions = ["chi-free spectrum of core-trinification, recomputed with its invariant form", "R562 vacuum"]
 evidence = ["notes/core-30.md", "tests/test_core_thirty.py::test_r605_trinification_point_at_most_two_quark_doublets", "tests/test_core_thirty.py::test_r605_trinification_quantised_floors"]
+
+[[result]]
+id = "R610"
+title = "Exact all-orders F test (independent vev weights at an LP vertex: unique exponents) decides the 296 leaves R592 left open at c49 (16 vertices, all with F sources at degree 10 or 12); the complete branch search finds exactly the 12 Pati-Salam-preserving vacua"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 570
+depends_on = ["R592"]
+assumptions = ["selection rules necessary, not complete (gauge, Z6, cubic H-momentum)", "vevs on weight states"]
+evidence = ["tests/test_core_thirtyone.py::test_r610_exact_all_orders_f_test_at_c49", "tests/test_core_thirtyone.py::test_r610_c49_complete_search_exact", "notes/core-31.md"]
+slow_evidence = ["tests/test_core_thirtyone.py::test_r610_c49_complete_search_exact"]
+
+[[result]]
+id = "R611"
+title = "c49 Yukawas: none at any order in the 12 Pati-Salam-preserving vacua; over all SM singlets with B - L = 0 (superpositions included, flatness not imposed) the rules allow down from degree 4 (5 without the two states that can never get a vev), up and lepton only from degree 8, a lower bound since the rules are necessary: no top-quark Yukawa with FI-scale vevs; whether a flat vacuum hosts these vevs is open"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 571
+depends_on = ["R610", "R596"]
+assumptions = ["selection rules necessary, not complete; no higher-order H-momentum rule", "coefficients not computed"]
+evidence = ["tests/test_core_thirtyone.py::test_r611_c49_yukawas", "notes/core-31.md"]
+
+[[result]]
+id = "R612"
+title = "c48: no massless state is charged under both su(2) factors 4 and 7, so no vev breaks them to the diagonal su(2)_L of R591; the three-factor diagonal (4, 0, 7) gives the same 3-family index at k_Y = 5/3 (level 4) but 0 and 7 only meet in a (3, 2) with no diagonal singlet: the three-family candidate is not realisable at this point"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 572
+depends_on = ["R591", "R546"]
+assumptions = ["field-theory vevs of massless states at the point", "group theory: diagonal breaking needs a state charged under both factors with a diagonal singlet"]
+evidence = ["tests/test_core_thirtyone.py::test_r612_c48_diagonal_su2_unreachable", "notes/core-31.md"]
+
+[[result]]
+id = "R613"
+title = "c48 charge audit (su(2)_L = diag(4, 7), k_Y = 5/3): the chiral exotics 2 (1,1)_{-1/2} + 2 (3,1)_{1/6} form one doublet of the hidden su(2)_3 with Q = 2 tau/3 + d_3/2 mod 1 (integer-charged bound states if su(2)_3 confines; massless until electroweak breaking otherwise); 72 vector-like colour-singlet weight states with fractional charge not explained by any hidden centre"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 573
+depends_on = ["R591"]
+assumptions = ["confinement of su(2)_3 is a physical argument"]
+evidence = ["tests/test_core_thirtyone.py::test_r613_c48_charge_audit", "notes/core-31.md"]
+
+[[result]]
+id = "R614"
+title = "One-loop running with Kac-Moody levels (no thresholds): (k_Y, k_2) = (5/3, 1) reproduces R545; a level-2 (level-4) su(2)_L gives sin^2 theta_W = 0.30-0.31 (0.37-0.45) and non-perturbative alpha_s; no consistent three-family vacuum exists to run"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 574
+depends_on = ["R545", "R612"]
+assumptions = ["one loop", "no string thresholds or light exotics"]
+evidence = ["tests/test_core_thirtyone.py::test_r614_running_with_levels", "notes/core-31.md"]
+
+[[result]]
+id = "R615"
+title = "Non-supersymmetric Pati-Salam breaking: at c49 nu^c has renormalisable couplings (theta^4 theta^0 theta^2) to two hidden-su(2)_3 doublets, (4b,1,2)(4,1,1;2)(1,1,2;2), and the D-term quartic is 5/4 x^2; a negative mass^2 -mu^2 breaks PS at ~mu (radiative estimate ~1e7 GeV with soft masses); the sign needs the N = 0 lift of R369"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 575
+depends_on = ["R593", "R369"]
+assumptions = ["one-loop soft-mass running estimate", "sign of the nu^c mass not computed"]
+evidence = ["tests/test_core_thirtyone.py::test_r615_nu_couplings_and_estimate", "notes/core-31.md"]

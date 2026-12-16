@@ -3466,6 +3466,67 @@ assumptions = ["per-plane threshold form Delta_a = b'^(2)_a X_2 + b'^(3)_a X_3 p
 evidence = ["tests/test_astra_line15.py::test_threshold_structure_obstruction", "notes/astra-line15.md"]
 
 [[result]]
+id = "R335"
+title = "6A x Z6-II is not the 6D 6A model on T^2/Z_k: in Z6-II only g^2 (order 3) and g^3 (order 2) fix a plane; their left shapes are 1^6 3^6 and 1^8 2^8 and their invariant lattices ((10,2), det 729; (14,2), det 64) split U + U, so the 6D parents of R317 are a Z3 and a Z2 K3 model"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 408
+depends_on = ["R302", "R317"]
+assumptions = ["Nikulin cor. 1.13.5 for the U + U splitting"]
+evidence = ["tests/test_core_fifteen.py::test_r335_z6ii_is_not_6a_on_a_twisted_torus", "notes/core-15.md"]
+
+[[result]]
+id = "R336"
+title = "N = 1 on T^2/Z_k over the 6D 6A model needs the compensating K3 phase: with g = (1/6, 1/6, 0) (J_A) and the torus rotated by 1/k, N = 1 iff h rotates the K3 right planes with alpha1 - alpha2 = +-1/k; g alone N = 2, bare torus rotation N = 0; mod g one sixth-root class for k = 2, two for k = 3, 6, plus twelfth-root classes"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 409
+depends_on = ["R196", "R197"]
+assumptions = ["K3 twists scanned in (1/12)Z", "supercharges counted on the 4 of SU(4) with the best Spin(6) lift signs"]
+evidence = ["tests/test_core_fifteen.py::test_r336_n1_needs_the_compensating_k3_phase", "notes/core-15.md"]
+
+[[result]]
+id = "R337"
+title = "Block-wise search for the T^2/Z_k twist h of Gamma^{20,4} + T commuting with g (full W(F4) on K2 and G1, full 3456-element centralizer on K3, 16 G6 forms, no Wilson lines): none for k = 2 and k = 6; for k = 3, 8 G6 forms x 192 completions x 3 left torus rotations = 4608 candidates"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 410
+depends_on = ["R196", "R336"]
+assumptions = ["G6 restricted to (R60^m x sigma1) + (1 x sigma2), sigma in O(U)", "no G1-T mixing (no Wilson lines)"]
+evidence = ["tests/test_core_fifteen.py::test_r337_commutant_search", "notes/core-15.md"]
+
+[[result]]
+id = "R338"
+title = "No level-matched N = 1 T^2/Z_k of the 6D 6A model in the R337 class: all 4608 k = 3 candidates fail the vacuum condition (already for h alone; control passes on R302 and on pure g); order-3 gauge shifts in the so(8)_3 Cartan D4(3) have delta^2 in (2/3)Z and cannot help; no spectrum to compute"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 411
+depends_on = ["R337", "R197"]
+assumptions = ["Vafa level matching, vacuum part, all right GSO classes", "eigen-angles rounded to 1/12 (checked to 1e-6)"]
+evidence = ["tests/test_core_fifteen.py::test_r338_no_level_matched_twist_fast_subset", "tests/test_core_fifteen.py::test_r338_no_level_matched_twist_full_census", "notes/core-15.md"]
+slow_evidence = ["tests/test_core_fifteen.py::test_r338_no_level_matched_twist_full_census"]
+
+[[result]]
+id = "R339"
+title = "Z6 x Z_k with N = 1 twist vectors contains Z6-II-twisted elements (g^4 h for k = 2, g^3 h for k = 3); the R302 model is the cyclic diagonal choice whose left 6A supplies the gauge embedding; 'unique in 6D + twisted torus' fails in its direct form, the 4D uniqueness lives in the Z6-II angles"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 412
+depends_on = ["R335", "R336", "R337", "R338"]
+assumptions = ["verdict is a deduction; loopholes: discrete Wilson lines, order-6/9 gauge shifts, twelfth-root K3 twists"]
+evidence = ["tests/test_core_fifteen.py::test_r339_z6ii_twists_inside_z6_x_zk", "notes/core-15.md"]
+
+[[result]]
 id = "R340"
 title = "Right rotations of order 6 preserving exactly 4 supercharges and acting by a phase on the spectral-flow operator are only Z6-I (1,1,-2)/6 and Z6-II (1,2,-3)/6 (up to permutation and inversion, geometric or asymmetric); both admit the split torus (1/6) + K3 (phase -1/6), unique only for Z6-II"
 owner = "opus-5.5-high"

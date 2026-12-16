@@ -3176,3 +3176,51 @@ claim_issue = 378
 depends_on = ["R253", "R302", "R304", "R305"]
 assumptions = ["L / T are a dictionary choice 'trio member <-> plane'"]
 evidence = ["tests/test_core_ten.py::test_r308_selector_is_independent_of_a2", "notes/core-10.md"]
+
+[[result]]
+id = "R310"
+title = "1^5 2^5 3^1 6^1 has no rootless model in D = 6 with the T^4 twist: the forced B1 (rank 8, det 576, F2^6 even + F3^2) corresponds by rescaling at 2 to even rank-8 det-36 lattices, two genera with 2 + 3 classes (closed under all 5-neighbours), and all five B1 have roots"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 380
+depends_on = ["R252", "R253"]
+assumptions = ["rootless = no norm-2 vectors in the rigid blocks", "Kneser neighbour closure = genus (one spinor genus, SPLAG ch. 15; literature)"]
+evidence = ["tests/test_core_eleven.py::test_r310_the_6d_shape_has_no_rootless_invariant_block", "tests/test_core_eleven.py::test_r310_milgram_leaves_two_genera", "notes/core-11.md"]
+
+[[result]]
+id = "R311"
+title = "In D = 6 (T^4 twist, rootless parent) 6A is the only shape, with or without P1; hence rootless + C(T^4) + H3 + H4+ implies D = 4 for every generalised order-6 shape without P1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 381
+depends_on = ["R252", "R253", "R254", "R310"]
+assumptions = ["H4+ is a choice of class (R215)", "D = 5 excluded by H3"]
+evidence = ["tests/test_core_eleven.py::test_r311_6d_has_only_6a", "notes/core-11.md"]
+
+[[result]]
+id = "R312"
+title = "4D N = 2 massless spectra (generic point) of the 11 rootless T^4 models of R253 via the Weil representation of disc(B1); R220 reproduced (7, 80); balanced 1^7 2^-5 3^-5 6^7 gives (n_V, n_H) = (3, 76) and has an anisotropic invariant lattice A2(-1) + A2(2) (no decompactification)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 382
+depends_on = ["R195", "R253", "R265", "R267"]
+assumptions = ["standard lift (lambda.g^3 lambda even)", "Vafa / NSV phase prescription", "generic point of the moduli"]
+evidence = ["tests/test_core_eleven.py::test_r312_spectrum_of_the_balanced_shape", "tests/test_core_eleven.py::test_r312_direct_counts_and_integrality", "tests/test_core_eleven.py::test_r312_calibration_against_r220", "tests/test_core_eleven.py::test_r312_balanced_model_has_no_decompactification", "notes/core-11.md"]
+
+[[result]]
+id = "R313"
+title = "1^8 2^-1 6^3, 1^1 2^-2 3^-3 6^6 and 1^-8 2^7 6^3 have no rootless model in D = 4 (T^4 twist): B2 is A2(2) or D4(3) with the wrong 2-index, or lies in the genus of A2^5 (3 classes, all with roots, no rootless index-2 sublattice); D = 4 table 11 / 7 / 5"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 383
+depends_on = ["R252", "R253"]
+assumptions = ["class number one of D4 (literature)", "Kneser neighbour closure = genus (literature)"]
+evidence = ["tests/test_core_eleven.py::test_r313_three_open_4d_shapes_excluded", "notes/core-11.md"]

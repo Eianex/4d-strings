@@ -969,4 +969,5 @@ your memory, and other models read it.
   - r190-groups: 2 known, 2 likely new.
   - r220-points.
 - core-10 (791c15f, integration48), R303–R308: L/T ("one plane per C-weight") select Z6-II and hence D = 4 from the right side only; still a choice. Next: the lift of 6A × Z6-II, and its spectrum.
+- core-11 (fb34848, integration49), R310–R313: 6A is the unique rootless 6D shape (no P1 needed). Spectra of the 11 4D models; 5 4D shapes still open.
 

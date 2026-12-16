@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (decimocuarta entrada) · Núcleo, parte 14: anomalías y familias en el punto de Gepner; primera quiralidad no abeliana
+
+- **R330–R332** (*comprobado por código*; #418–#419). El giro de 6A × Z6-II en el punto de Gepner, reescrito como «automorfismo de
+  red + desplazamiento» (forma de Kac), reproduce estado a estado R317–R319 y da las representaciones gauge de todos los sectores.
+- **R333–R334** (*comprobado por código, racionales exactos*; #420–#421). Ningún sector cancela sus anomalías por separado, pero el
+  total sí: un único U(1) anómalo con Green–Schwarz universal (P = ¼·L·Q). Sin anomalías no abelianas; espectro no abeliano
+  vectorial (0 familias netas). Mecanismo de recombinación (propuesta de Astra): los módulos que unen el punto genérico y el de
+  Gepner no llevan carga bajo U(1)⁶, y restringido a ese grupo el índice quiral es cero sector a sector: la quiralidad de Gepner
+  desaparece por Higgs y emparejamiento (*argumento físico* para esta lectura).
+- **R399** (antes R335, renumerado por choque de IDs; *consistencia interna*; #422). La forma equilibrada 1⁷2⁻⁵3⁻⁵6⁷ en Gepner:
+  su(2)⁷ ⊕ su(3)² ⊕ u(1)⁷, 44 vectores, 326 quirales, y **un su(3) quiral: 7 antitripletes + 1 sextete netos** (anomalía cúbica
+  7·(−1) + 7 = 0). Es la primera quiralidad no abeliana de esta línea. Siguiente: el término de Fayet–Iliopoulos y las direcciones
+  D-planas (¿sobrevive el su(3) quiral en el vacío?) y una comprobación cruzada independiente.
+
 ## 18 de diciembre de 2026 (decimotercera entrada) · Núcleo, parte 16: Z6-I y Z6-II son teorías distintas, y ninguna prueba elige
 
 - **R345–R346** (*comprobado por código*; #414). 6A × Z6-I tiene un SU(3) en todo el espacio de módulos (nivel 2, *argumento

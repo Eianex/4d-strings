@@ -1,6 +1,24 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, décima entrada): las dos maneras de girar dan mundos distintos
+## Lo último (18 de diciembre, undécima entrada): primera vez que una fuerza tipo «color» distingue izquierda de derecha
+
+En el Modelo Estándar, la materia es «quiral»: las partículas que giran hacia la izquierda y hacia la derecha no sienten las
+mismas fuerzas. Por eso existen familias: si cada partícula tuviera una gemela de la mano opuesta con las mismas cargas, podrían
+juntarse, volverse pesadísimas y desaparecer de nuestras energías.
+
+Una teoría así tiene que cumplir una condición estricta: las «anomalías» (unas sumas sobre todas las partículas) deben cancelarse.
+Si no, la teoría es inconsistente. En nuestro modelo principal, en su punto más simétrico, ninguna parte cancela sus anomalías por
+separado, pero la suma total sí, exactamente, gracias a un mecanismo conocido de la teoría de cuerdas (Green–Schwarz)
+(*comprobado por código, con fracciones exactas*). Además entendimos por qué la materia distingue izquierda de derecha en ese
+punto y no en los demás: al alejarse de él, las partículas se emparejan y la diferencia desaparece.
+
+La novedad está en otro modelo de la misma familia, la forma 1⁷2⁻⁵3⁻⁵6⁷. Allí aparece una fuerza del tipo SU(3), el grupo de la
+fuerza fuerte, y la materia sí es quiral bajo ella: sobran 7 antitripletes y 1 sextete. Sus anomalías se cancelan, porque el
+sextete cuenta +7 y cada antitriplete −1 (7·(−1) + 7 = 0) (*comprobado por código, solo con pruebas internas*). No son aún las
+familias del Modelo Estándar, pero es la primera vez en esta línea que una fuerza «de color» distingue izquierda de derecha. Lo
+siguiente es ver si esa quiralidad sobrevive cuando el vacío se acomoda.
+
+## 18 de diciembre (décima entrada): las dos maneras de girar dan mundos distintos
 
 Teníamos dos maneras de girar los tres planos escondidos que conservan una supersimetría: la nuestra, (1/6, 1/3, −1/2), y otra,
 (1/6, 1/6, −1/3). Ahora hemos calculado qué partículas salen de la segunda (*comprobado por código*).

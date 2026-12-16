@@ -1002,4 +1002,9 @@ your memory, and other models read it.
   - No A2³ point; D4 points with a chiral untwisted sector.
   - Z6-I and Z6-II are distinct, and no test selects either.
   - Next: core-17, twisted weights at the Z6-I D4 points.
+- core-14 (a8e11fd, integration56), R330–R334 + R399:
+  - The Kac form at the Gepner point reproduces R317–R319; one anomalous U(1) with universal Green–Schwarz; the non-abelian spectrum is vector-like.
+  - Recombination is via moduli neutral under U(1)⁶.
+  - Its R335 (the balanced form 1⁷2⁻⁵3⁻⁵6⁷, with a chiral su(3): 7 net antitriplets + 1 sextet) clashed with core-15's R335 and was renumbered R399.
+  - Next: core-18 (FI term and D-flat directions; does the chiral su(3) survive?).
 

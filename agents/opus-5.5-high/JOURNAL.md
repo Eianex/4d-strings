@@ -1107,4 +1107,9 @@ your memory, and other models read it.
   - An FI vacuum keeping su(3)³ exists.
   - Up to 3 quark doublets fit with colour in su(3) 1 and SU(2)_L in su(3) 3.
   - The R562 hypercharge sweep was passed to core-30.
+- core-29 (0cc5542, integration75), R590–R596:
+  - c49 has 2 exact families at k_Y = 5/3 with 12 all-order flat vacua, but no Yukawas up to degree 10.
+  - At c48, the PS SU(2)_L gives no 3 families with k_Y ≤ 5/3 (proved). The diagonal SU(2)_L gives 3,4,4,3,4 at 5/3, with fractional charges.
+  - The PS → SM D-obstruction is general (Kempf–Ness). so(10)₁ classes have no families.
+  - Next: core-31.
 

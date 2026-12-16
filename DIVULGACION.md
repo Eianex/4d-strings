@@ -1,6 +1,28 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, cuadragesimoséptima entrada): tres colores en un punto, pero no a la manera de libro
+## Lo último (16 de diciembre, cuadragesimoctava entrada): dos familias del Modelo Estándar con 5/3 y un vacío estable
+
+Recapitulando: en el segundo giro (Z6-II) aparecía el modelo Pati–Salam «de libro», con la hipercarga en su valor de gran
+unificación, k_Y = 5/3, y con una o dos familias limpias. Faltaba un vacío estable que las conservara.
+
+**El avance** (*comprobado por código, con búsqueda exhaustiva*): en el punto c49 hay **exactamente dos familias** del Modelo
+Estándar, sin ninguna partícula neta de más, y existen **12 vacíos estables a todos los órdenes** que las conservan. Es la primera vez
+que tenemos dos familias, 5/3 y un vacío probado a la vez.
+
+**Lo que no encaja todavía:**
+
+- **Masas de los quarks.** En esos vacíos, las reglas de selección de la cuerda no permiten (hasta el orden calculado) los acoplos
+  de Yukawa, que son los que dan masa a los quarks a través del Higgs. Sin ellos, los quarks no tendrían masa.
+- **Romper Pati–Salam hasta el Modelo Estándar es imposible** en estos puntos manteniendo la supersimetría tipo 2, y ahora lo
+  sabemos por un teorema. Todos los campos que podrían hacerlo empujan en la misma dirección, así que no se pueden equilibrar. Sin
+  supersimetría tipo 2 quizá sí, pero eso pide un mecanismo extra.
+- **Tres familias.** En el punto de dos familias está demostrado que no caben tres con 5/3 tal como está. Pero si la fuerza débil se
+  monta como combinación de dos SU(2), salen tres familias con 5/3, acompañadas de partículas con carga fraccionaria. Ese candidato
+  queda abierto.
+
+Siguiente: buscar los Yukawas en c49 y un vacío para ese candidato de tres familias.
+
+## 16 de diciembre (cuadragesimoséptima entrada): tres colores en un punto, pero no a la manera de libro
 
 La «trinificación» es una idea clásica de gran unificación. Usa **tres** copias de SU(3): una para el color, otra que contiene la
 fuerza débil y otra para la parte «derecha». Una familia entera cabe en tres piezas que conectan esas copias de dos en dos. Es

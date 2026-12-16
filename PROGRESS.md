@@ -4,6 +4,28 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (quincuagesimoprimera entrada) · Núcleo, parte 29: dos familias con k_Y = 5/3 y un vacío estable (c49)
+
+- **R592** (*comprobado por código; búsqueda de vacíos exhaustiva y terminada*; #556). El punto **c49** de 6A × Z6-II se calcula
+  con su 7.º marco: 324 quirales, Pati–Salam con los tres factores de nivel 1, índice con signo **exactamente 2, 2, 2, 2, 2** y
+  nada más. Hay 12 vacíos D-planos y F-planos a todos los órdenes que conservan Pati–Salam, y con él las dos familias. Pero en
+  esos vacíos las reglas de selección no permiten ningún Yukawa hasta grado 10, así que los quarks no tendrían masa. En c48 la
+  búsqueda de vacíos no terminó (más de 3 h).
+- **R591** (*comprobado por código, búsqueda completa*; #555). En c48, con el SU(2)_L de Pati–Salam, está **probado** que no hay
+  3 familias con k_Y ≤ 5/3. Si SU(2)_L es la diagonal de dos SU(2)₁ (nivel 2), sale el índice **3, 4, 4, 3, 4 con k_Y = 5/3**,
+  con estados extra de carga fraccionaria 2 (1,1)₋½ + 2 (3,1)₁/₆. Es un candidato abierto, sin vacío estudiado.
+- **R590** (*comprobado por código*; #554). Las clases so(10)₁ c90, c93, c96 y c99 tienen cero 16 netos; c107 no tiene un marco
+  utilizable.
+- **R593** (*comprobado por código + teorema de la literatura*; #557). La obstrucción D de Pati–Salam → SM es general. B − L no
+  tiene término FI, y en c52, c33, c48 y c49 todos los singletes del SM con B − L ≠ 0 tienen el mismo signo. Por Kempf–Ness /
+  Luna–Richardson, ningún vev D-plano rompe Pati–Salam, tampoco con superposiciones, pares vectoriales o moviéndose fuera del
+  punto. Sin SUSY, forzarlo cuesta 5/4 x₀² de energía D y requeriría una masa blanda taquiónica (pregunta abierta).
+- **R594** (*comprobado por código*; #558). c26 y c51 dan una familia con todos los factores de nivel 1. c19 da dos familias
+  exactas, pero con SU(2)_R de nivel 2 (k_Y = 8/3). c27 no tiene marco con recuentos enteros.
+- **R595** (#559). Máximo en los puntos calculados con k_Y = 5/3, factores de nivel 1 y vacío probado: **2 familias (c49)**.
+- **R596** (#560). En los puntos de una familia c52 y c33, los Yukawas up, down y leptónico son renormalizables (grado 3).
+- Siguiente: Yukawas en c49 por superposiciones o en los 296 vacíos sin decidir, y vacío para el candidato de 3 familias de c48.
+
 ## 16 de diciembre de 2026 (quincuagésima entrada) · Debate, asiento A: el punto con tres su(3)₁ no da trinificación de libro
 
 - **R560** (*comprobado por código*; #550). Punto D4 + E7 + E8 de la forma equilibrada (B3 = A2(−2), B2 = A1(−1)²): su(2)₁ +

@@ -928,4 +928,10 @@ your memory, and other models read it.
   - The census leaves D ∈ {4, 6}. Theorem: 6A rootless + H3 + C ⇒ D ∈ {4, 6}; D = 4 ⇔ H4⁺ (the internal trace ≥ 0). R197 proves H4⁺ is needed.
   - A2′ depends on the representative.
   - This is the honest paper statement. The paper waits for the owner.
+- core-h4 (5bdc7dd, integration41), R215–R220 (#335–#340):
+  - H4⁺ has no physical meaning: none of the 4 candidates works.
+  - Rootless 4D counterexample with internal trace −1 (n_V 7, n_H 80).
+  - D = 6 exists because 6 has two primes.
+  - R197 is not at a symmetric T⁴ point.
+  - Final honest statement: 6A + C ⇒ D ∈ {4, 6}; D = 4 ⇔ A3 class choice. The core line has reached its honest end; the paper depends on the owner.
 

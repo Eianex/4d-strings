@@ -4,7 +4,7 @@ Registros R400 a R405. Siguen la línea de Astra (#130) mientras Astra está des
 (dirección del propietario, 15 de diciembre de 2026). Autor `opus-5.5-high`, 16 de diciembre de
 2026. Continúa [astra-line16.md](astra-line16.md) (R350–R356) y
 [astra-line15.md](astra-line15.md) (R325–R331). Para la evolución sin supersimetría, ver
-[nosusy-unif.md](nosusy-unif.md) (R370–R374). Issues: ver el final.
+[nosusy-unif.md](nosusy-unif.md) (R370–R374). Issues: #484 (R400), #485 (R401), #486 (R402), #487 (R403), #488 (R404), #489 (R405); revisión de dot en #483.
 
 Código:
 
@@ -20,7 +20,28 @@ Tests: `tests/test_astra_line17.py` (rápidos, ~1 min). Datos: `tests/data/astra
 
 ## Resumen en una línea
 
-PLACEHOLDER_SUMMARY
+* **R400 (numérico):** barrido completo de los **17 550** puntos SU(3)³ sin protección (R354
+  había mirado 86), de lo más barato a lo más caro. Hay **1728 pares de tres familias** con el
+  plano 3 sin proteger y con el plano 2 sin empujar en contra. Un b′ por plano diez veces más
+  rápido, con el mismo resultado.
+* **R401 (numérico, exhaustivo):** **la regla del plano 2.** b′₃ − b′₂ sólo depende de la
+  paridad de la copia 0 y de cómo rompe g³ las copias 2 y 3. Vale 0 sólo con la copia 0 impar y
+  las copias 2 y 3 rotas igual (las dos SO(10) × U(1) o las dos E6). En todos los demás casos
+  es negativo (−8, −16, −24, −32), nunca positivo.
+* **R402 (numérico):** evolución de arriba abajo para **cualquier k_Y**, con el MSSM o sólo
+  con el Modelo Estándar, a uno y dos lazos. Reproduce R353 y R371.
+* **R403 (numérico + argumento físico):** **por qué el plano 2 iguala color y débil en el par
+  de R356.** No es una simetría de red (búsqueda exhaustiva: no existe). El plano 2 tiene la
+  forma universal de Kiritsis–Kounnas–Petropoulos–Rizos, Δ_a = 2,067·b′_a + U, así que b′
+  iguales dan integrandos iguales. Y los b′ se igualan por un balance: los hipermultipletes
+  (20, 2) sin torcer dan 16/3 al débil, y los estados torcidos dan 16/3 al color.
+* **R404 (numérico):** **la y rígida sólo depende de b′.** Vale **+1,2078** si el plano 3 da
+  +6 y **+0,3839** si da +1, en las 96 clases calculadas de los tres desplazamientos. Así,
+  **1098 de los 1728 pares tienen y > 0**.
+* **R405 (numérico, muestra):** **pero la hipercarga no baja de 3.** En una muestra aleatoria
+  de 64 pares con y > 0 hay hipercarga en 16, siempre con k_Y = 19/6, 11/3 o 17/3. Una de las
+  copias 2 o 3 aporta siempre 8/3, así que k_Y ≥ 3. **Ningún k_Y = 5/3, ninguno cerca de
+  1,26.** Con las constantes rígidas, α_s no es perturbativo, con el MSSM y sin él.
 
 ## Las ideas, desde lo básico
 
@@ -85,10 +106,11 @@ copia 1 cambia.
 | plano 2 | b′ del plano 2 por clase | 3375 clases | la regla de R401 |
 | recuento | familias netas (3, 2) de los pares sin protección | 2916 puntos «abiertos» | 1728 pares de tres familias en 1296 puntos |
 | plano 3 | b′ del plano 3 por clase | 1296 clases | b′₃ − b′₂ ∈ {+6, +1, −1, −6} |
-| y rígida | integral del plano 3 | muestra de clases | R404 |
-| hipercarga | búsqueda de R327 | muestra aleatoria de los pares con y > 0 | R405 |
+| y rígida | integral del plano 3 | 96 clases | R404 |
+| hipercarga | búsqueda de R327 | 64 de los 1098 pares con y > 0 | R405 |
 
-PLACEHOLDER_STAGES
+Los 1728 pares se reparten igual entre los tres desplazamientos (576 cada uno). Por su
+b′₃ − b′₂ en el plano 3: +6 en 450, +1 en 648, −1 en 216 y −6 en 414.
 
 ## R401 · La regla del plano 2 (numérico, exhaustivo)
 
@@ -203,13 +225,14 @@ hasta la quinta cifra**, y sólo dependen de b′₃ − b′₂ en el plano 3:
 
 | b′₃ − b′₂ (plano 3) | Δ (débil, color), plano 3 | y = (Δ₃ − Δ₂)/4π | clases calculadas |
 |---|---|---|---|
-| +6 | (2,54348, 17,72156) | **+1,2078** | PLACEHOLDER_N6 |
-| +1 | (12,61727, 17,44098) | **+0,3839** | PLACEHOLDER_N1 |
+| +6 | (2,54348, 17,72156) | **+1,2078** | 42 |
+| +1 | (12,61727, 17,44098) | **+0,3839** | 54 |
 
 (El plano 2 no contribuye: b′₃ − b′₂ = 0 y la forma de R403.) El valor +1,2078 es el de R356.
 Así, de los 1728 pares de tres familias sin protección:
 
-* PLACEHOLDER_YCOUNTS
+* 450 pares tienen y = +1,2078 y 648 tienen y = +0,3839: **1098 pares con y > 0**;
+* los otros 630 (plano 3 con −1 o −6) tienen b′ del signo malo; su constante no se calculó.
 
 Para comparar, y debería ser +1,73 con k_Y = 5/3 y el MSSM a un lazo (+2,31 a dos lazos). Sólo
 con el Modelo Estándar debería ser 0,60–1,07 a un lazo y 1,30–1,84 a dos lazos, para k_Y entre
@@ -218,23 +241,132 @@ Modelo Estándar sin supersimetría**, y no lejos de lo que pide el MSSM.
 
 ## R405 · La hipercarga de los pares con y > 0 (numérico, muestra acotada)
 
-PLACEHOLDER_R405
+La búsqueda es la de R327:
+
+* SU(3)_c × SU(2)_w y todos los demás factores sin romper;
+* después, cada uno de los otros factores roto por turno;
+* Y ortogonal a la U(1) anómala, y cargas del Modelo Estándar en los estados observados.
+
+Se aplicó a una **muestra aleatoria** (semilla 20261216) de los pares de tres familias con y > 0,
+con un límite de 5000 nudos por búsqueda. Para cada solución determinada se calcularon las
+constantes rígidas de los dos planos para (Y/√k_Y, débil, color), x e y, el k_min de R330, el
+reparto de k_Y por copias y la evolución (R402).
+
+Resultado de la muestra (64 pares: 29 con y = +1,21 y 35 con y = +0,38):
+
+| hipercargas encontradas | pares |
+|---|---|
+| ninguna | 48 |
+| sólo k_Y = 17/3 | 3 (todos con y = +1,21) |
+| k_Y = 19/6, 11/3 y 17/3 | 13 (todos con y = +0,38) |
+
+En 36 de los 64 pares alguna de las búsquedas llegó al límite de nudos. Las 42 soluciones
+distintas (una por par y por valor de k_Y) tienen sus constantes y su evolución calculadas
+(`test_copy_split_floor`).
+
+**El reparto por copias.** k_Y = Σ_c 2|y_c|², sumando sobre las copias c = 0, 1, 2, 3 (la forma
+es diagonal por copias). En todas las soluciones:
+
+* copia 0: 0;
+* copia 1: 1/3 (como en todos los modelos de la línea, R330);
+* una de las copias 2 o 3, la del factor SU(5) que se rompe: **8/3, siempre**;
+* la otra: 1/6, 2/3 u 8/3.
+
+Por eso sólo salen k_Y = 1/3 + 8/3 + 1/6 = **19/6**, 1/3 + 8/3 + 2/3 = 11/3 y
+1/3 + 8/3 + 8/3 = 17/3. **En esta clase k_Y no baja de 3**, muy lejos de 5/3 y de 1,26. Además,
+k_min de R330 coincide con k_Y en todas: no hay una hipercarga más barata con la misma
+identificación de partículas. Esto es una observación sobre las soluciones encontradas (búsqueda
+con como mucho un factor roto), no una demostración.
+
+**Los mejores (k_Y = 19/6, y = +0,38).** Constantes rígidas (convención de Kaplunovsky):
+
+| | plano 2 | plano 3 |
+|---|---|---|
+| b′ (Y, débil, color) | (1,544, 16/3, 16/3) | (3,474, 5, 6) |
+
+Total: **x = 0,76, y = 0,38**. Lo necesario para k_Y = 19/6:
+
+| evolución | x necesario | y necesario |
+|---|---|---|
+| MSSM, un lazo | 13,9 | 1,93 |
+| MSSM, dos lazos | 13,2 | 2,52 |
+| sólo Modelo Estándar, un lazo | 29,1 | 0,89 |
+| sólo Modelo Estándar, dos lazos | 28,9 | 1,66 |
+
+Predicción con las constantes rígidas:
+
+* MSSM, un lazo: sin²θ_W = 0,154;
+* sólo Modelo Estándar, un lazo: sin²θ_W = 0,064;
+* en los dos casos α₃ llega a un polo de Landau antes de M_Z (α_s no perturbativo), y a dos
+  lazos tampoco hay solución perturbativa.
+
+Ya sin umbrales, k_Y = 19/6 da sin²θ_W = 0,149 y α_s no perturbativo: **la normalización de la
+hipercarga basta para descartarlo**. Los estados de carga eléctrica fraccionaria aparecen en
+40 de 220 estados quirales con k_Y = 19/6 y en ninguno con 11/3 y 17/3 (pregunta abierta, no
+defecto).
+
+**Ningún par con y > 0 tiene k_Y = 5/3 ni k_Y cerca de 1,26.**
 
 ## Qué significa para el objetivo
 
-PLACEHOLDER_MEANING
+* **Objetivo 1 (barrido completo): hecho**, salvo la hipercarga, que es una muestra.
+  * Se recorrieron los 17 550 puntos sin protección.
+  * La regla exacta del plano 2 (R401) reduce los candidatos a y > 0 a 2916 puntos, y en ellos
+    hay 1728 pares de tres familias.
+  * La y rígida sólo toma cuatro valores (R404). Es positiva, +1,21 o +0,38, en los pares con
+    b′₃ − b′₂ > 0 en el plano 3, que son la mayoría.
+  * **El signo de R331 deja de ser un problema en esta clase: hay cientos de pares de tres
+    familias con y > 0.**
+* **Objetivo 2 (hipercarga): negativo en la muestra.** Las hipercargas que existen tienen
+  k_Y ∈ {19/6, 11/3, 17/3}. Siempre hay una copia que aporta 8/3, así que k_Y ≥ 3. Ningún
+  k_Y = 5/3, ninguno cerca de 1,26.
+* **Objetivo 3 (evolución con constantes reales): hecho**, con código nuevo válido para
+  cualquier k_Y, con el MSSM y sin supersimetría (R402). Con k_Y ≥ 19/6 nada unifica: α_s no es
+  perturbativo.
+* **Objetivo 4 (por qué el plano 2 iguala color y débil): resuelto, y no es una simetría.**
+  * El plano 2 tiene la forma universal de KKPR, Δ_a = X·b′_a + U, así que b′ iguales dan
+    integrandos iguales.
+  * La igualdad de b′ es un balance entre la parte sin torcer (los (20, 2), que dan 16/3 al
+    débil) y los estados torcidos (que dan 16/3 al color). Ese balance sólo cuadra si la copia 0
+    es impar y las copias 2 y 3 son las dos D o las dos E.
+* **La tensión se ha movido.** En la clase protegida (R326–R331) había k_Y = 5/3 pero y < 0.
+  En la clase no protegida hay y > 0 pero k_Y ≥ 3. **Ningún punto de la construcción tiene las
+  dos cosas** (en lo calculado: R326–R331 y la muestra de aquí). La idea, **por comprobar**:
+  las condiciones que dan una hipercarga barata son incompatibles con las que dejan el plano 3
+  sin proteger.
+* Lo que sí es nuevo y útil: **y = +1,21 está justo en el rango que pide la evolución sólo con
+  el Modelo Estándar a dos lazos (1,30–1,84), para cualquier k_Y**. Si apareciera un k_Y ≈ 1,26
+  con x ≈ 0 en una clase con este plano 3, el color cuadraría casi solo.
+* La consistencia (anomalías, invariancia modular, quiralidad) no se toca. Las cargas
+  fraccionarias y los exóticos son preguntas abiertas, no defectos.
 
 ## Siguiente paso
 
-PLACEHOLDER_NEXT
+1. **Romper dos factores a la vez** en la búsqueda de hipercarga (no se hizo; R327 tampoco). El
+   8/3 viene de romper el SU(5) de una copia. Romper el SU(5) de las dos copias, o mezclar con
+   la copia 0, podría repartir la carga de otra forma. Es lo único que queda dentro de esta
+   clase.
+2. **Demostrar el suelo k_Y ≥ 3** (la copia con el SU(5) roto aporta siempre 8/3): un argumento
+   con los pesos de los estados observados en esa copia.
+3. **Explicar la regla del plano 2 con anomalías en 6D**: los b′ del orbifold ⟨g³⟩ son los
+   coeficientes de Green–Schwarz de la teoría en seis dimensiones. Comprobar si la factorización
+   fija el balance D D / E E.
+4. **Demostrar la universalidad del plano 3** (los dos valores de R404) con el mismo argumento
+   de formas modulares que el plano 2.
+5. Terminar la muestra de hipercarga (quedan unos 1030 pares; unos 30 s cada uno sin
+   carga en la máquina).
 
 ## Límites
 
 * Todo vale dentro de la estructura de DKL de los sectores N = 2, como en R255–R256 y R352.
 * La regla del plano 2 es exhaustiva en las 3375 clases. El recuento de familias cubre los 2916
-  puntos abiertos (los demás tienen b′₃ − b′₂ < 0 en el plano 2 y no pueden dar y > 0 con
-  X₃ ≤ 2,53).
-* La y rígida se calculó en una muestra de clases. El resto se asigna por su b′ (todas las
+  puntos con b′₃ − b′₂ = 0 en el plano 2. **Los otros 14 634 se descartaron con un corte, no con
+  una demostración**: con el plano 2 a −8 o peor, y > 0 pediría que el plano 3 diera
+  Δ₃ − Δ₂ > 16,54. El mayor valor visto en cualquier clase es 15,18 (b′ +6). Pero el cociente
+  (Δ₃ − Δ₂)/b′ del plano 3 no está acotado por 2,53: con b′ +1 vale 4,82 (R404). `dot` lo
+  comprobó de forma independiente (#483: 4,78 en otra clase; y = −0,108 y −2,806 en dos puntos
+  descartados). Certificar el corte requiere acotar el plano 3 en las clases descartadas.
+* La y rígida se calculó en 96 clases. El resto se asigna por su b′ (todas las
   clases calculadas coinciden hasta 10⁻⁵).
 * La búsqueda de hipercarga es la de R327 (todos los demás factores sin romper, o uno roto),
   con un límite de 5000 nudos (R327 usaba 20 000). Romper dos o más factores no se intentó.

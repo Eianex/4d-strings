@@ -271,16 +271,21 @@ def full_solution(s1, p, c, w, sol: dict, lmax: float = LMAX) -> dict:
 def stage_full(out: Path, budget: float) -> int:
     import astra_line15_scan as S15
     from astra_line15_kmin import analyse
+    A.install_caches()
     path = out / "full.jsonl"
     done = {json.dumps([r["s1"], r["p"], r["pair"], r["sol"]["y"]])
             for r in A.load_jsonl(path)}
     t0, n = time.time(), 0
     recs = [r for f in sorted(out.glob("hyper_*.jsonl")) for r in A.load_jsonl(f)]
     with path.open("a") as fh:
+        recs = sorted(recs, key=lambda r: min((Fraction(t["ky"]) for t in r["sols"]
+                                               if t["determined"]), default=99))
         for r in recs:
+            first: dict = {}                    # one solution per distinct k_Y of a pair
             for sol in r["sols"]:
-                if not sol["determined"]:
-                    continue
+                if sol["determined"]:
+                    first.setdefault(sol["ky"], sol)
+            for sol in sorted(first.values(), key=lambda t: Fraction(t["ky"])):
                 key = json.dumps([r["s1"], r["p"], r["pair"], sol["y"]])
                 if key in done:
                     continue

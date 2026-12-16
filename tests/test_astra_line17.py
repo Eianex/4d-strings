@@ -101,3 +101,19 @@ def test_positive_y_and_hypercharges():
                             / (4 * math.pi), abs_tol=1e-3) for r in yd)
     kys = {s["ky"] for r in DATA["hyper"] for s in r["sols"]}
     assert "5/3" not in kys
+
+
+def test_copy_split_floor():
+    """R405: every determined hypercharge found splits k_Y = sum over copies 2 |y_c|^2 as
+    (0, 1/3, a, b) with 8/3 in copy 2 or 3, so k_Y >= 3 > 5/3; k_min (R330) = k_Y; the rigid
+    thresholds leave alpha_s non-perturbative (MSSM and SM-only)."""
+    full = DATA["full"]
+    assert full
+    for r in full:
+        res = r["result"]
+        split = [Fraction(t) for t in res["kmin"]["copy_split"]]
+        assert split[0] == 0 and split[1] == Fraction(1, 3)
+        assert Fraction(8, 3) in split[2:]
+        assert sum(split) == Fraction(res["ky"]) >= 3
+        assert res["kmin"]["kmin_kept"] == res["ky"]
+        assert all(v["alpha_s"] is None for v in res["running"].values())

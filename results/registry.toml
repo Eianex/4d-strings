@@ -3952,3 +3952,76 @@ depends_on = ["R312", "R330", "R331", "R333"]
 assumptions = ["chi fixed by roots up to one Z/3 direction; all 12 candidates give identical results", "internal consistency checks only (core_twelve hard-codes the 6A oscillators)"]
 evidence = ["tests/test_core_fourteen.py::test_r335_balanced_shape", "notes/core-14.md"]
 slow_evidence = ["tests/test_core_fourteen.py::test_r335_balanced_shape"]
+
+
+[[result]]
+id = "R400"
+title = "Complete staged scan of the 17550 unprotected SU(3)^3 points (s0 != 0, R354): plane-2 b' per class (s1, a mod 2) (3375 classes), net counts at the 2916 points open to y > 0, plane-3 b' per class (1296); 1728 three-family pairs with unprotected plane 3, plane-3 b'_3 - b'_2 in {+6, +1, -1, -6}; fast per-plane b' identical to plane_betas"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 484
+depends_on = ["R354", "R350"]
+assumptions = ["plane-2 (plane-3) sectors only see 3V (2V): class tables by shift coordinates mod 2 (mod 3)", "points with plane-2 b_3 - b_2 <= -8 excluded by a heuristic cut (plane-3 Delta_3 - Delta_2 > 16.54 would be needed; max seen 15.18), not certified (dot, #483)", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line17.py::test_fast_plane_betas", "tests/test_astra_line17.py::test_scan_counts", "notes/astra-line17.md"]
+
+[[result]]
+id = "R401"
+title = "Plane-2 rule (exhaustive, 3375 classes, three SU(3)^3 shifts identical): plane-2 b'_3 - b'_2 of every unprotected copy-1 pair depends only on the copy-0 parity and the <g^3> types (A = SU(6)xSU(2), D = SO(10)xU(1), E = E6) of copies 2, 3: even AD -8, even AE -24, odd AA -16, odd DE -32, odd DD 0, odd EE 0; never positive"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 485
+depends_on = ["R400"]
+assumptions = ["only primes 2 and 3"]
+evidence = ["tests/test_astra_line17.py::test_plane2_rule", "notes/astra-line17.md"]
+
+[[result]]
+id = "R402"
+title = "Top-down gauge running for any k_Y and any SUSY scale (strings4d.ky_running): MSSM above M_S, SM below, pure SM for M_S >= M_string, one and two loops; reproduces R353 and ky_prediction at k_Y = 5/3 and R371 (pure SM, k_Y = 1.2555: sin^2 = 0.2312)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 486
+depends_on = ["R201", "R370", "R371"]
+assumptions = ["two-loop gauge + one-loop top Yukawa as gauge_running", "M_string = g 5.27e17 GeV"]
+evidence = ["tests/test_astra_line17.py::test_running_generalises_r201", "notes/astra-line17.md"]
+
+[[result]]
+id = "R403"
+title = "Why plane 2 equalises colour and weak at the R356 pair: no lattice isometry exists (exhaustive over W(E6)x{+-1} per copy); plane 2 has the KKPR universal form Delta_a = 2.067 b'_a + U(point) (5 points), so equal b' means equal integrands; b' balance: untwisted (20,2) of E6 -> SU(6)xSU(2) give (colour, weak) = (0, 16/3) everywhere, twisted states give (16/3, 0) at odd copy 0 with DD (and (16, 32/3) with EE)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 487
+depends_on = ["R401", "R352", "R356"]
+assumptions = ["DKL structure of the N = 2 sectors", "why the balance closes exactly for DD/EE (6D Green-Schwarz factorisation) is an idea to check", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line17.py::test_plane2_split_at_r356", "tests/test_astra_line17.py::test_plane2_rule", "notes/astra-line17.md"]
+
+[[result]]
+id = "R404"
+title = "The rigid y of the unprotected three-family pairs depends only on b': with plane-2 b'_3 - b'_2 = 0, plane-3 (weak, colour) constants are (2.54348, 17.72156) for b'_3 - b'_2 = +6 (y = +1.2078) and (12.61727, 17.44098) for +1 (y = +0.3839) in every computed class (96 classes, all three shifts); y > 0 at the majority of the 1728 pairs"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 488
+depends_on = ["R400", "R401", "R403", "R356"]
+assumptions = ["DKL structure, truncation p_L^2/2, |p_R|^2/2 <= 2, Kaplunovsky convention", "uncomputed classes assigned by their b' (all computed classes agree to 1e-5)", "massive N = 1 sector constants not included", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line17.py::test_positive_y_and_hypercharges", "notes/astra-line17.md"]
+
+[[result]]
+id = "R405"
+title = "Hypercharges of the y > 0 three-family pairs (seeded random sample): only k_Y in {19/6, 11/3, 17/3}; the copy split is always (0, 1/3, a, b) with 8/3 in the copy whose SU(5) is broken, so k_Y >= 3; k_min (R330) = k_Y; no k_Y = 5/3 and none near 1.26; best (19/6): rigid x = 0.76, y = 0.38 against needed 13.9/1.93 (MSSM 1L) or 29.1/0.89 (SM 1L); alpha_s non-perturbative in MSSM and SM-only running"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 489
+depends_on = ["R404", "R402", "R327", "R330"]
+assumptions = ["bounded random sample of the y > 0 pairs, not exhaustive", "hypercharge search with at most one other factor broken, 5000-node limit", "massive N = 1 sector constants not included", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line17.py::test_positive_y_and_hypercharges", "tests/test_astra_line17.py::test_copy_split_floor", "notes/astra-line17.md"]

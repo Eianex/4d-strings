@@ -4766,6 +4766,91 @@ assumptions = ["non-exhaustive Y and vacuum searches", "F-flatness to degree 8 w
 evidence = ["notes/core-26.md"]
 
 [[result]]
+id = "R540"
+title = "core-17 lattice + shift machinery for 6A x Z6-II: real -1-twisted left boson (odd number of -1 eigenvalues, outer twist of D_odd), S/T constants fixed at tau = i with squares equal to core_twelve's phases; g0 and levels per sigma-orbit of components; Gepner cross-check: g0 = su(4)_1^2 + sp(4)_1 + sp(6)_1 + su(2)_1^2 + u(1)^5, 136 + 64 + 32 + 144 + 58 = 434 chirals (R332), GS kappa = 1/4 with |t_A|^2 = 5760 (R333), no Pati-Salam family"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 530
+depends_on = ["R332", "R333", "R375", "R302"]
+assumptions = ["first level-matched frame (two frames checked equal at Gepner)", "real-boson constants fixed numerically at tau = i"]
+evidence = ["tests/test_core_twentyseven.py::test_r540_gepner_levels_component_wise", "tests/test_core_twentyseven.py::test_r540_real_boson_phases", "tests/test_core_twentyseven.py::test_r540_gepner_frozen_spectrum", "notes/core-27.md"]
+
+[[result]]
+id = "R541"
+title = "Census of rational points of 6A x Z6-II (A2(-k <= 3) lines in B6 and B3, norm -2/-4 planes in B2, majorant <= 12): 97 x 265 x 265 = 6,811,825 points, 775 signature classes, 110 (root system, det) classes; su(4)_1 in 68 classes (1,487,419 points), 54 with >= 2 su(2)_1; all factors level 1 in 27 classes; so(10)_1 (with su(6)_1) in 5 classes (582 points)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 531
+depends_on = ["R540", "R440"]
+assumptions = ["same plane signatures imply the same g0 (one representative per class)", "bounds k <= 3, majorant <= 12"]
+evidence = ["tests/test_core_twentyseven.py::test_r541_census_blocks_and_signatures", "notes/core-27.md"]
+
+[[result]]
+id = "R542"
+title = "6A x Z6-II point c52 (roots A1 + A2 + D6 + D8, one real boson): g0 = su(4)_1^2 + su(2)_1^3 + u(1)^10, 345 chirals, GS kappa = 1/4 (|t_A|^2 = 1120); one level-1 Pati-Salam family; true signed SM index 1, 1, 1, 1, 1 and no other net SM-charged state, k_Y = 5/3; c26 (A1 + A2 + D4 + D6 + D8, su(4)_1^2 + su(2)_1^6) has the same net form"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 532
+depends_on = ["R540", "R541", "R501"]
+assumptions = ["first level-matched frame", "real-boson extension of R540"]
+evidence = ["tests/test_core_twentyseven.py::test_r542_pati_salam_point", "tests/test_core_twentyseven.py::test_r542_pati_salam_point_from_scratch", "notes/core-27.md"]
+slow_evidence = ["tests/test_core_twentyseven.py::test_r542_pati_salam_point_from_scratch"]
+
+[[result]]
+id = "R543"
+title = "c52: 3-singlet vacuum (weights 12, 12, 36) exactly D-flat and F-flat to all orders keeps su(4)^2 su(2)^3 + 7 anomaly-free u(1) and the family; PS -> SM breaking D-obstructed: the only SM singlet with B - L != 0 is the family's nu^c (same at c33; at c48 two, same sign)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 533
+depends_on = ["R542", "R502"]
+assumptions = ["vevs on weight states", "selection rules necessary, not complete", "supersymmetric D-flatness"]
+evidence = ["tests/test_core_twentyseven.py::test_r543_pati_salam_vacuum_and_obstruction", "notes/core-27.md"]
+
+[[result]]
+id = "R544"
+title = "6A x Z6-II point c33 (roots A1^3 + A2^2 + A5 + D7): g0 = su(4)_1 + su(2)_1^6 + su(2)_3 + u(1)^8, 302 chirals; net content under the whole semisimple part is only (4,2,1) + (4b,1,2); SM index 1, 1, 1, 1, 1, k_Y = 5/3; 3-singlet vacuum (12, 36, 36) F-flat to all orders; PS breaking obstructed"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 534
+depends_on = ["R540", "R541", "R501", "R502"]
+assumptions = ["first level-matched frame", "vevs on weight states"]
+evidence = ["tests/test_core_twentyseven.py::test_r544_second_pati_salam_point", "notes/core-27.md"]
+
+[[result]]
+id = "R545"
+title = "Running at k_Y = 5/3, k_2 = k_3 = 1 from the Kaplunovsky scale (no thresholds): sin^2 theta_W(M_Z) = 0.2155 / 0.2178 and alpha_s = 0.210 / 0.235 (MSSM, 1 / 2 loops, M_string ~ 3.9e17 GeV); SM only 0.1735 with non-perturbative alpha_s"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 535
+depends_on = ["R483", "R542"]
+assumptions = ["no string thresholds", "no intermediate Pati-Salam stage"]
+evidence = ["tests/test_core_twentyseven.py::test_r545_running_ky_five_thirds", "notes/core-27.md"]
+
+[[result]]
+id = "R546"
+title = "6A x Z6-II point c48 (roots A2^2 + A5 + D4 + E7): g0 = su(4)_1 + su(2)_1^6 + su(2)_2 + su(3)_2 + u(1)^6, 332 chirals; level-1 Pati-Salam with n_L = n_R = 2; true signed SM index 2, 2, 2, 2, 2 (CP orientation) and nothing else, k_Y = 5/3; full singlets cannot cancel FI; 75 D-flat PS-preserving vertices, none proven F-flat to all orders; time-limited landscape: max 2 families, never 3"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 539
+depends_on = ["R540", "R541", "R501", "R502"]
+assumptions = ["first level-matched frame", "vevs on weight states", "time-limited family search over regular embeddings (not exhaustive)"]
+evidence = ["tests/test_core_twentyseven.py::test_r546_two_family_point", "notes/core-27.md"]
+
+[[result]]
 id = "R580"
 title = "Imposing vacuum conditions can only raise the minimal k_Y (monotonicity); at the R474 pair 65 of 139 singlets are Y-neutral at no cost, the other 74 under no three-family Y"
 owner = "opus-5.5-high"

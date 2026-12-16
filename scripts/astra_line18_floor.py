@@ -3,6 +3,8 @@
 Usage: python scripts/astra_line18_floor.py floor SCANDIR OUT.jsonl [SECONDS] [KMAX] [LIMIT]
                                              [SHARD] [NSHARDS]
        python scripts/astra_line18_floor.py base SCANDIR OUT.jsonl [SECONDS] [SHARD] [NSHARDS]
+       python scripts/astra_line18_floor.py summary SCANDIR K2DIR K3DIR K25DIR CUTDIR FULL.jsonl
+                                             FULL2.jsonl OUT
 
 SCANDIR holds the stages of scripts/astra_line17_scan.py / astra_line17_hyper.py (R400-R405).
 
@@ -392,7 +394,58 @@ def run(stage: str, scandir: Path, path: Path, budget: float, kmax: Fraction, li
     return n
 
 
+def summary(scandir: Path, k2dir: Path, k3dir: Path, k25dir: Path, cutdir: Path, full: Path,
+            full2: Path, out: Path) -> dict:
+    """Compact data for tests/data/astra_line18.json."""
+    from collections import Counter
+
+    import astra_line18_cut as C
+
+    def load(d):
+        return [r for f in sorted(d.glob("floor_*.jsonl")) for r in A.load_jsonl(f)]
+    k2, k3, k25 = load(k2dir), load(k3dir), load(k25dir)
+    kys = [Fraction(t["ky"]) for r in k3 for t in r.get("sols", [])]
+    sol0 = next(t for r in k3 for t in r["sols"] if Fraction(t["ky"]) == min(kys))
+    rec0 = next(r for r in k3 if sol0 in r["sols"])
+    danger = A.load_jsonl(cutdir / "danger.jsonl")
+    nets = Counter()
+    for r in danger:
+        for _, _, n, db3 in r["pairs"]:
+            nets[f"{r['db2']} {n} {db3:g}"] += 1
+    rep = C.report(scandir, cutdir)
+    data = {
+        "pairs_y_positive": len(pairs(scandir)),
+        "k2": {"pairs": len(pairs(scandir)), "done": len(k2),
+               "status": dict(Counter(r["status"] for r in k2)),
+               "records": [{k: r.get(k) for k in ("s1", "p", "pair", "status", "k_base",
+                                                  "nodes", "y_pair", "seconds")}
+                           for r in k2]},
+        "k3": {"done": len(k3), "status": dict(Counter(r["status"] for r in k3)),
+               "min_ky": str(min(kys)),
+               "kys": dict(Counter(str(k) for k in kys)), "records": k3},
+        "k25": {"done": len(k25), "status": dict(Counter(r["status"] for r in k25)),
+                "min_ky": [{"s1": r["s1"], "p": r["p"], "pair": r["pair"], "y_pair": r["y_pair"],
+                            "kys": dict(Counter(t["ky"] for t in r["sols"])),
+                            "best": r["sols"][0]} for r in k25 if r.get("sols")],
+                "records": [{k: r.get(k) for k in ("s1", "p", "pair", "status", "nodes",
+                                                   "y_pair", "seconds")} for r in k25]},
+        "r474_full": A.load_jsonl(full2),
+        "r470": {"s1": rec0["s1"], "p": rec0["p"], "pair": rec0["pair"], "solution": sol0,
+                 "full": A.load_jsonl(full)},
+        "cut": {"rule": C.rule_check(scandir, cutdir), "dropped_classes": rep["dropped_classes"],
+                "b3_done": rep["b3_done"], "patterns": rep["patterns"],
+                "danger_points": len(danger), "danger_nets": dict(nets),
+                "delta": A.load_jsonl(cutdir / "delta.jsonl")},
+    }
+    out.write_text(json.dumps(data, indent=0) + "\n")
+    return {k: (v["done"] if isinstance(v, dict) and "done" in v else "...")
+            for k, v in data.items()}
+
+
 def main():
+    if sys.argv[1] == "summary":
+        print(summary(*[Path(x) for x in sys.argv[2:10]]))
+        return
     stage, scandir, path = sys.argv[1], Path(sys.argv[2]), Path(sys.argv[3])
     a = sys.argv[4:]
     budget = float(a[0]) if a else 600

@@ -1,8 +1,10 @@
 """R473: certify (or refine) the plane-2 cut of R400 (#483).
 
 Usage: python scripts/astra_line18_cut.py b3 SCANDIR OUTDIR [SECONDS] [SHARD] [NSHARDS]
+       python scripts/astra_line18_cut.py danger SCANDIR OUTDIR [SECONDS]
        python scripts/astra_line18_cut.py delta SCANDIR OUTDIR [SECONDS] [EXTRA]
        python scripts/astra_line18_cut.py report SCANDIR OUTDIR
+       python scripts/astra_line18_cut.py rule SCANDIR OUTDIR
 
 R400 dropped the 14 634 unprotected SU(3)^3 points whose plane-2 b'_3 - b'_2 is < 0 (R401: -8,
 -16, -24 or -32) without counting their families, on the argument that y > 0 would need a
@@ -145,6 +147,115 @@ def stage_delta(scandir: Path, outdir: Path, budget: float, extra: int) -> int:
     return n
 
 
+def g2_type(s) -> str:
+    """<g^2> algebra of an E6 copy at Kac point s ('dim/rank' labels: 35/5 = SU(6) x U(1),
+    78/6 = E6, i.e. g^2 acts trivially)."""
+    import astra_line15_scan as S15
+    s = tuple(s)
+    if s not in _G2:
+        _G2[s] = "+".join(sorted(S15._label(c) for c in S15.copy1_components(s, 2)))
+    return _G2[s]
+
+
+_G2: dict = {}
+
+
+def dangerous(p) -> bool:
+    """R473 rule: plane-3 b' = 33 for two copy-1 factors iff copy 0 is 0 mod 3 and g^2 acts
+    trivially on copies 2 and 3 (both E6)."""
+    return (all(x % 3 == 0 for x in p[0]) and g2_type(p[1]) == "78/6"
+            and g2_type(p[2]) == "78/6")
+
+
+def stage_danger(scandir: Path, outdir: Path, budget: float) -> int:
+    """Net (3, 2) families of every failing copy-1 pair at the dropped points of the dangerous
+    plane-3 type with db2 >= -24 (the ones that y > 0 does not exclude), as in the R400 nets
+    stage; plane-3 b' of each new class."""
+    import astra_line15_scan as S15
+    import astra_line16_plane3 as P
+    from astra_line14_pairs import pair_counts
+
+    from strings4d.hidden_neutral_scan import (
+        UntwistedData,
+        chiral_weights_fast,
+        net_spectrum_fast,
+        weight_matrix,
+    )
+    mo = A._model()
+    m, b1, g1, _ = mo
+    tabs = {s: P.phase_table(s) for s in S15.KAC}
+    unt, wm = UntwistedData(mo), weight_matrix(g1, b1)
+    path = outdir / "danger.jsonl"
+    done = {json.dumps([r["s1"], r["p"]]) for r in A.load_jsonl(path)}
+    b3 = {(tuple(r["s1"]), tuple(r["amod"])): r["bp1"]
+          for f in outdir.glob("b3_*.jsonl") for r in A.load_jsonl(f)}
+    t0, n = time.time(), 0
+    with path.open("a") as fh:
+        for s1, p, a in A.points(scandir / "points.json"):
+            d = db2_of(p)
+            if d is None or d < -24 or not dangerous(p):
+                continue
+            key = json.dumps([list(s1), [list(x) for x in p]])
+            if key in done:
+                continue
+            if time.time() - t0 > budget:
+                break
+            _, facs = A.setup_point(s1, p)
+            ck = (s1, tuple(x % 3 for x in a))
+            if ck not in b3:
+                b3[ck] = A.copy1_values(facs, A.plane_betas_k(m, a, facs, 2))
+                with (outdir / "b3_danger.jsonl").open("a") as fb:
+                    fb.write(json.dumps({"s1": list(s1), "amod": list(ck[1]),
+                                         "p": [list(x) for x in p], "db2": [d],
+                                         "bp1": b3[ck]}) + "\n")
+            fp = [(c, w) for c, w, ok in A.failing_pairs(s1, p, facs, tabs) if not ok]
+            rec = {"s1": list(s1), "p": [list(x) for x in p], "db2": d, "bp3": b3[ck],
+                   "amod3": list(ck[1]), "pairs": []}
+            if fp:
+                w = chiral_weights_fast(net_spectrum_fast(mo, a, unt), wm)
+                sub = sorted({i for cw in fp for i in cw})
+                pc = {(sub[c], sub[s]): nn
+                      for c, s, nn, _ in pair_counts(w, [facs[i] for i in sub])}
+                for c, wk in fp:
+                    lc, lw = A.copy1_index(facs, c), A.copy1_index(facs, wk)
+                    rec["pairs"].append([c, wk, pc.get((c, wk)), b3[ck][lc] - b3[ck][lw]])
+            fh.write(json.dumps(rec) + "\n")
+            fh.flush()
+            n += 1
+    return n
+
+
+def predicted_b3(p) -> tuple:
+    """R473 rule (sorted plane-3 b' of the three copy-1 factors) from the <g^2> types of
+    copies 2 and 3 and copy 0 mod 3."""
+    t = tuple(sorted((g2_type(p[1]), g2_type(p[2]))))
+    if t == ("35/5", "35/5"):
+        return (3.0, 9.0, 9.0)
+    if t == ("35/5", "78/6"):
+        return (5.0, 6.0, 6.0)
+    if t == ("78/6", "78/6"):
+        return (6.0, 33.0, 33.0) if all(x % 3 == 0 for x in p[0]) else (3.0, 6.0, 6.0)
+    return ()
+
+
+def rule_check(scandir: Path, outdir: Path) -> dict:
+    """The R473 rule on every computed plane-3 class: the open classes of R400 and the
+    dropped ones computed here."""
+    rows = A.load_jsonl(scandir / "plane3_0.jsonl")
+    rows += [r for f in sorted(outdir.glob("b3_*.jsonl")) for r in A.load_jsonl(f)]
+    seen, ok, bad = set(), 0, []
+    for r in rows:
+        key = (tuple(r["s1"]), tuple(r["amod"]))
+        if key in seen:
+            continue
+        seen.add(key)
+        if tuple(sorted(r["bp1"])) == predicted_b3(r["p"]):
+            ok += 1
+        else:
+            bad.append(r)
+    return {"classes": len(seen), "agree": ok, "exceptions": bad[:5]}
+
+
 def report(scandir: Path, outdir: Path) -> dict:
     pats = patterns(scandir, outdir)
     dl: dict = {}
@@ -173,8 +284,12 @@ def main():
     elif stage == "delta":
         print(stage_delta(scandir, outdir, float(a[0]) if a else 600,
                           int(a[1]) if len(a) > 1 else 2))
+    elif stage == "danger":
+        print(stage_danger(scandir, outdir, float(a[0]) if a else 600))
     elif stage == "report":
         print(json.dumps(report(scandir, outdir), indent=1))
+    elif stage == "rule":
+        print(json.dumps(rule_check(scandir, outdir), indent=1))
 
 
 if __name__ == "__main__":

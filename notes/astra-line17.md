@@ -241,6 +241,9 @@ Modelo Estándar sin supersimetría**, y no lejos de lo que pide el MSSM.
 
 ## R405 · La hipercarga de los pares con y > 0 (numérico, muestra acotada)
 
+> **Corrección (R471, [astra-line18.md](astra-line18.md)):** el suelo k_Y ≥ 3 de esta sección era un
+> efecto del límite de nudos. La búsqueda exacta con poda encuentra k_Y = 7/3 en un par con y = +1,21.
+
 La búsqueda es la de R327:
 
 * SU(3)_c × SU(2)_w y todos los demás factores sin romper;

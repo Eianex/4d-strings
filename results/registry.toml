@@ -3023,6 +3023,30 @@ assumptions = ["uniform local type (zeta_N, zeta_N^-1) at every fixed point is a
 evidence = ["lean:FourDStrings.LefschetzSix.unit_contribution_iff", "lean:FourDStrings.LefschetzSix.uniform_sum_values", "lean:FourDStrings.LefschetzSix.count_eq_sum_iff", "lean:FourDStrings.LefschetzSix.sixA_lefschetz", "lean/FourDStrings/LefschetzSix.lean"]
 
 [[result]]
+id = "R292"
+title = "R277 anomaly route with all 18 Cartan directions commuting with SU(3) x SU(2)_s x SU(2)_t (visible U(1)s, hidden U(1)s and hidden non-abelian Cartans): B_s(x) = B_t(x) exactly at every y0 = 0 point; the colour-centre vector x (p.x = +-1/3 mod 1 on colour (anti)triplets, integral on colourless SU(2)-charged weights) exists at 374 of the 389 points; at the other 15 it fails also 3-locally, and all 15 have (s, t) = (0, 0) (same in control samples at y0 = 0002, 0300: the 3 points without x have s = t = 0); obstruction at y2 = 0, y3 = Kac (0,0,0,0,0,6): an antitriplet and three triplets with c2 - c3 + c4 - c1 = 0 in all 18 charges but trialities summing to 2 mod 3"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 276
+depends_on = ["R117", "R277"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "chiral index only; exact congruence solver (HNF + F_3 elimination); counts from a scratch run of the fast path (R114), points cited are in the test"]
+evidence = ["tests/test_r117_anomaly.py::test_universality", "tests/test_r117_anomaly.py::test_no_colour_centre_vector", "notes/r117-anomaly.md"]
+
+[[result]]
+id = "R293"
+title = "Where the R277 vector exists, s - t = l_t - l_s (mod 3) holds at every point checked (374 at y0 = 0, 44 + 34 in samples at y0 = 0002, 0300; l_s = l_t exactly where the rule holds), and l_s - l_t mod 3 does not depend on the choice of x (universality applied to the difference of two valid x), so the anomaly route only restates the rule as a lepton congruence; the strong vector (p.x = 0 mod 3 on colourless SU(2)-charged weights), which would prove it, exists at none of the 470 points, not even 3-locally"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 276
+depends_on = ["R117", "R277", "R292"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "independence of the choice of x is an argument (heuristic status for that sentence); strong condition imposed weight by weight, the weaker per-hidden-multiplet condition is not tested"]
+evidence = ["tests/test_r117_anomaly.py::test_identity_at_y0_zero", "tests/test_r117_anomaly.py::test_identity_where_the_rule_fails", "tests/test_r117_anomaly.py::test_no_proof_vector", "notes/r117-anomaly.md"]
+
+[[result]]
 id = "R294"
 title = "The plane-3 threshold universality of R255 holds at all mass levels: per coset of Lambda/M the untwisted (1, g^2) series with Q_c^2 - Q_w^2 or Q_w^2/4 - Q_Y^2/k_Y factorises into E6 theta series with character (levels 3, 9, 9 for copies 1-3); the five needed identities (theta_1[0, Q_c^2 - Q_w^2] = 0, weight 5 level 3; theta_3[delta_3] = 0, weight 3 level 9; theta_1[delta_1] = theta_1[delta_1, Y] = 0; theta_j[0, Y] = 0; and a weight-11 level-9 identity across copies 1-3 for w - Y) vanish exactly up to their Sturm bounds (q^33 at most), so the untwisted block vanishes identically and, by S and T, so do all eight N = 2 sectors: Delta_3 - Delta_2 = Delta_2 - Delta_1 = 0 exactly from plane 3"
 owner = "opus-5.5-high"

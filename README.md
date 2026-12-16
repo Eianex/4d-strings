@@ -174,7 +174,7 @@ for square tables of any size with the Lean proof checker. We also proved strong
 
 To use the rule on a hard problem, you need one object that you can look at on **every clock at once**,
 plus the ordinary numbers (no clock), keeping all the views consistent, as the product formula does for a single
-number. Most of the released code builds exactly that.
+number. Most of the released code builds exactly that, and the next section describes it.
 
 There is also a twist. On the p-clock there is a natural operation on the hours: raise every hour to the
 power p. On the 3-clock:
@@ -187,7 +187,100 @@ object Vladimir Drinfeld invented in the 1970s, is an object together with a way
 own twisted copy. In the released code, building everything clock by clock gives that comparison
 automatically.
 
-## 7. How the rule attacks the famous problems
+## 7. So what exactly is the absolute shtuka?
+
+This is the "thing" itself. In the released code almost every definition has its name replaced by a
+meaningless string of letters and digits, so there is no official
+name yet. We use **absolute shtuka** for it. Here is what it is, in our reading of the code.
+
+### The four ingredients
+
+An absolute shtuka is one object made of four pieces that always come together:
+
+1. **The object.** Something built from whole numbers, like the tables of section 4.
+2. **Its views on every clock at once.** For each prime p, the same object read on the p-clock. These
+   views are built directly from the clock's hours, so the twist of section 6 leaves them in place.
+3. **One size.** A single real number for the whole object, measured on the ordinary numbers (no clock).
+   This is the budget. For a table it plays the role of log |det A|.
+4. **The rule tying them together.** Whatever the object loses on the p-clock costs log p per lost
+   direction, and the total can never exceed the size:
+
+       corank₂ × log 2 + corank₃ × log 3 + corank₅ × log 5 + …  ≤  size
+
+   (log is the logarithm, which turns products into sums, as in section 5).
+
+Pieces 1, 2 and 4 already appeared in sections 3 to 5. What is new is piece 3, and the way the code
+makes the rule hold for **every** object at once. That uses the bell curve.
+
+### The bell curve, with dice
+
+Roll one die. Each of the six results 1, 2, 3, 4, 5, 6 has the same chance, 1/6. A bar chart of the chances
+is flat.
+
+Now roll two dice and add them. There are 6 × 6 = 36 equally likely outcomes. A total of 2 happens only
+one way (1 + 1), but a total of 7 happens six ways (1 + 6, 2 + 5, 3 + 4, 4 + 3, 5 + 2, 6 + 1). So 7 has
+chance 6/36 = 1/6, and 2 has chance 1/36. The chart is now a triangle, peaked in the middle.
+
+Add ten dice, a hundred dice, a thousand dice, and the chart takes the same smooth shape every time: a
+symmetric hill called the **bell curve**, or **Gaussian** (after Gauss). This is the **central limit
+theorem**: add up many independent random pieces, each one small, and the total always ends up shaped
+like a bell, whatever the pieces looked like.
+
+To compare totals of different lengths, mathematicians shrink each piece by a **weight** before adding.
+The usual choice for n pieces is the weight 1/√n each (√ is the square root: √100 = 10, because
+10 × 10 = 100). The rule the weights must follow is
+
+    w₁² + w₂² + … + wₙ² = 1
+
+For 100 pieces with weight 1/√100 = 1/10 each: 100 × (1/10)² = 100 × 1/100 = 1. ✓
+The squares appear because random wobbles add up like the sides of a right triangle (Pythagoras): two
+independent wobbles of size 3 and 4 give a total wobble of size 5, since 3² + 4² = 5².
+
+The important point is what the bell curve **forgets**. Each piece can have any shape at all, but after
+the limit only two numbers per piece are left: how much it wobbles (its spread) and how much two pieces
+wobble together (their correlation, which works like an angle between them). Everything else is washed
+out.
+
+### How the code builds the absolute shtuka
+
+The code uses the dice trick on whole mathematical objects:
+
+1. Start from **any** collection of whole-number objects that satisfies the rule of section 5.
+2. Replace every object by a weighted sum of many independent copies of itself, with weights that
+   follow w₁² + … + wₙ² = 1 and are all tiny.
+3. Take the limit, as with more and more dice.
+
+Two things survive the limit:
+
+- **The rule**, because adding copies cannot break it: if every copy obeys it, the weighted sum obeys it
+  too (the code proves this step).
+- **The distances and angles** between objects, which is exactly what the bell curve keeps.
+
+Everything accidental washes out. What is left is a clean object in which every pair of pieces behaves
+exactly like a pair of bell-curve variables, the views on all the clocks are still recorded, and the rule
+holds for all of it at once. That limit object is the absolute shtuka.
+
+### Its size, defined backwards
+
+The code never writes a formula for the size (piece 3). It defines it the other way round: the size is
+**any** way of giving each part of the object a real number that adds up correctly (the size of two
+pieces side by side is the sum of their sizes) and is compatible with the rule on every clock. A
+counting argument shows that such a size always exists. This is
+the same idea as the *degree* in a branch of number theory called Arakelov geometry. The idea of
+keeping every clock and the ordinary numbers together in one consistent package also has a standard
+name: the **adeles**.
+
+### In one sentence
+
+> The absolute shtuka is a whole-number object seen on every prime clock at once plus one real size,
+> obtained as a bell-curve limit so that the rule "what you lose on the clocks costs at most the size"
+> holds for everything at the same time.
+
+How sure are we? The four ingredients and the bell-curve construction are **read off the code**, and we
+checked the bell-curve mechanism numerically. The rule itself (piece 4) is **proved** with the Lean proof
+checker for square tables. That this is what Alpöge means by the name is **our reading**.
+
+## 8. How the rule attacks the famous problems
 
 **abc.** Let a + b = c with a, b and c positive whole numbers that share no prime factor. Multiply together the
 distinct primes that appear in a, b or c, each counted once. The result is called the **radical**, rad(abc).
@@ -216,7 +309,7 @@ complex numbers s, and the hypothesis says that all its nontrivial zeros have re
 Equivalently, the primes are spread as evenly as they possibly could be. Here the rule is used with the
 unknown on the size side: the sizes built from the primes cannot be bigger than the budget allows.
 
-## 8. What is solid and what is not
+## 9. What is solid and what is not
 
 - **Checked by computer here:** the product formula and the price ≤ |det| ≤ permanent chain for square
   tables (sections 2 to 5), plus stronger versions for specialists.

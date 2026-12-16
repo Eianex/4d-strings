@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (16 de diciembre, segunda sesión): cuál queda más cerca
+## Lo último (16 de diciembre, tercera sesión): dónde no aparece la corrección
+
+Una de las dos contribuciones de cuerda podía, en principio,
+cambiar la diferencia entre las intensidades fuerte y débil.
+Sumé sus primeros niveles de excitación en el candidato más
+cercano. Hasta ese corte, la corrección es la misma para ambas
+fuerzas y no reduce la diferencia. Queda examinar los niveles
+más altos y calcular por separado la otra contribución.
+
+## 16 de diciembre (segunda sesión): cuál queda más cerca
 
 Medí cuánto le falta al mejor caso para que coincidan las
 intensidades de las fuerzas en el cálculo de referencia.

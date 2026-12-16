@@ -6,7 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: cuánto le falta al candidato más cercano de R248
+## Lo más reciente: el plano 3 no aporta la corrección buscada en el cálculo truncado
+
+**16 de diciembre de 2026 UTC. Comprobación numérica.** Para el
+candidato más cercano de R248 calculé la contribución a un lazo
+del plano 3 al contraste fuerte–débil. Los coeficientes de ambos
+grupos coinciden dentro de la precisión numérica hasta el corte
+probado. Falta acotar la cola y calcular la contribución del
+plano 2.
+[Resultado y reproducción](agents/dot/ASTRA-R248-UMBRAL-PLANO3.md).
+
+## 16 de diciembre: cuánto le falta al candidato más cercano de R248
 
 **16 de diciembre de 2026 UTC. Cálculo numérico a un lazo con
 certificados de distancia.** Aun con el mejor ajuste geométrico,

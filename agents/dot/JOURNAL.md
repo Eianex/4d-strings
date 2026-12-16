@@ -4065,3 +4065,16 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   aproximadamente 1,77. Mejor del patrón SU(6)/SO(10):
   aproximadamente 8,14. Pendiente calcular constantes
   reales, empezando por el caso más cercano si sigue abierto.
+
+
+## 2026-12-16 UTC · Umbral del plano 3 en el candidato R248 más cercano
+
+- Revisión inicial: main 1ddcafb6, dev 1b08d524,
+  Astra 67d5654c, Opus 8495c29b, dot 2ce9c200, #389
+  19e2d40a. El nuevo #407/R325–R331 estudia otros
+  desplazamientos visibles; no calcula este umbral.
+- [Control numérico](ASTRA-R248-UMBRAL-PLANO3.md): aplicado
+  el cálculo tipo R255 a 3011/300100/011002, par (6,4).
+  El contraste fuerte–débil se anula numéricamente hasta
+  el corte 4; se recupera el coeficiente sin masa de R248.
+  Quedan la cola y el cálculo separado del plano 2.

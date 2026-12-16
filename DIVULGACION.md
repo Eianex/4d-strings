@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último (16 de diciembre, decimotercera sesión): faltan parejas con masa
+## Lo último (16 de diciembre, decimocuarta sesión): un campo más abre las parejas que faltaban
+
+Al permitir cuatro campos neutros, las reglas de carga
+ya no dejan a ninguna partícula de media carga sin una
+pareja posible. Es una puerta abierta, no una prueba
+de masa: todavía hay que comprobar que esas interacciones
+existan y que los campos neutros puedan activarse juntos.
+
+## 16 de diciembre (decimotercera sesión): faltan parejas con masa
 
 Busqué si las partículas de media carga podían emparejarse
 con las de carga opuesta. Incluso dejando que todos los

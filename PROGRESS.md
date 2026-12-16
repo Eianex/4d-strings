@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: R474 no da masa a todos los singletes a grado cinco
+## Lo más reciente: a grado seis el filtro sí deja 41 parejas
+
+**16 de diciembre de 2026 UTC. Emparejamiento por cargas y giro.**
+Los singletes de media carga de R474 pueden emparejarse todos
+al admitir operadores de grado seis, también bajo el filtro R
+implementado. Un certificado positivo equilibra las cargas del
+Cartan; aún faltan los invariantes, la planitud completa y las
+amplitudes. [Prueba](agents/dot/ASTRA-R474-GRADO-SEIS.md).
+
+## 16 de diciembre: R474 no da masa a todos los singletes a grado cinco
 
 **16 de diciembre de 2026 UTC. Cota de rango por cargas y giro.**
 Tomando espectro completo y permitiendo todos los candidatos

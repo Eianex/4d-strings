@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-16 · R474: grado seis y balance positivo de Cartan
+
+[Nota y prueba](ASTRA-R474-GRADO-SEIS.md): rango estructural
+41 con 1108 entradas por cargas y giro (1092 con filtro R);
+un núcleo positivo entero permite corregir signos en el
+retículo de inserciones. No se han resuelto las ecuaciones
+D no diagonales ni F ni calculado los coeficientes séxticos.
+
 ## 2026-12-16 · R474: criba de operadores de masa
 
 [Nota y prueba](ASTRA-R474-FILTRO-MASAS.md): espectro

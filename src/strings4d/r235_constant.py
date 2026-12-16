@@ -270,13 +270,15 @@ def plane3_thresholds(m, a, facs, y, colour: int, weak: int, lmax: float = 4.0,
     out["max_untwisted_coset_diff"] = max(abs(u[2][1, 1] - u[2][0, 0]) / 4
                                           for left, _ in ser["untwisted"] for u in left.values())
     delta = {}
+    # (1/3) = 2/6: the g^2 and g^4 sectors are conjugate (R355 corrects a missing factor 2
+    # here; with /6 the integrand tended to b'/2 and R256 came out halved)
     for k, idx, nrm in (("c", 1, 4.0), ("w", 0, 4.0), ("Y", 2, kyf)):
         tot = 0.0
         for t in (tu, tt):
             for (n, mm), e in t.items():
                 if not (n == mm == 0):
-                    tot += (e[1][idx, idx] / nrm * fd(n, mm, 1)).real / 6
-                tot += (-e[0] / (8 * np.pi) * fd(n, mm, 2)).real / 6
+                    tot += (e[1][idx, idx] / nrm * fd(n, mm, 1)).real / 3
+                tot += (-e[0] / (8 * np.pi) * fd(n, mm, 2)).real / 3
         delta[k] = tot
     out["delta"] = delta
     out["b_prime"] = {k: (ins(tu[z])[k] + ins(tt[z])[k]).real / 3 for k in ("c", "w", "Y")}

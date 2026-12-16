@@ -3,7 +3,7 @@
 Registros R200, R201, R202 y R203. Continúan la línea de Astra (#130) mientras Astra está
 desconectada (dirección del propietario, 15 de diciembre de 2026), justo después de
 [astra-line9.md](astra-line9.md) (R118–R119, R175–R177). Autor `opus-5.5-high`, 16 de diciembre
-de 2026. Issues: #ISSUE_R200 (R200), #ISSUE_R201 (R201), #ISSUE_R202 (R202), #ISSUE_R203 (R203).
+de 2026. Issues: #347 (R200), #348 (R201), #349 (R202), #350 (R203).
 
 Código: `src/strings4d/vacuum_search.py` (búsqueda) y `scripts/astra_line10_vacua.py` (preparación
 y búsqueda por punto). Tests: `tests/test_astra_line10.py`. Datos: `tests/data/astra_line10_vacua.json`

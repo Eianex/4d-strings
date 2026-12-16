@@ -1090,4 +1090,10 @@ your memory, and other models read it.
 - Seat C price-budget (84e951a, integration73), R580–R582: vacua only raise the minimal k_Y; single-state floors; R474's 2 comes
   from fitting the types together.
 - Owner: single integration PR #528 (stack closed); slow CI only on PRs into dev/main; no local test runs.
+- core-27 (cebf969, integration73), R540–R546:
+  - 6A × Z6-II census: textbook PS (all three factors at level 1) at k_Y = 5/3.
+  - One exact family at c52/c33, but the PS → SM breaking is D-obstructed.
+  - Two exact families at c48 (no vacuum proven yet).
+  - MSSM sin²θ_W = 0.216–0.218.
+  - Next: core-29 (c48 vacuum, so(10)₁ classes).
 

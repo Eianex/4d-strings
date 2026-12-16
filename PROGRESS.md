@@ -4,6 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (cuadragesimoséptima entrada) · Núcleo, parte 27: Pati–Salam de libro en 6A × Z6-II, con k_Y = 5/3 y hasta dos familias
+
+- **R540** (*comprobado por código*; #530). La maquinaria de core-17 ya funciona con Z6-II: hay un bosón real con giro −1
+  y g0 se calcula por órbitas. Reproduce core-14 en el punto Gepner (434 quirales, Green–Schwarz con κ = 1/4).
+- **R541** (*comprobado por código; g0 calculado en un representante por clase*; #531). Censo de 6 811 825 puntos racionales,
+  agrupados en 110 clases de sistema de raíces. Hay su(4)₁ en 68 clases, 54 de ellas con al menos dos su(2)₁, y so(10)₁ en 5
+  clases, todavía sin explorar.
+- **R542/R544** (*comprobado por código, índice con signo*; #532, #534). En los puntos c52 y c33 hay **Pati–Salam de libro** (los
+  tres factores de nivel 1), con k_Y = 5/3 y **exactamente una familia**: índice 1, 1, 1, 1, 1 y ningún otro estado neto con carga
+  del Modelo Estándar. En c33 esa familia es todo el contenido neto bajo la parte no abeliana.
+- **R543** (*comprobado por código*; #533). En esos puntos existe un vacío plano a todos los órdenes que conserva la familia,
+  pero la ruptura a SM choca con el término D: el único singlete con carga B − L es el propio ν^c de la familia. Pregunta abierta.
+- **R546** (*comprobado por código; búsqueda de familias con límite de tiempo*; #539). En el punto c48 hay **dos familias exactas**
+  (índice 2, 2, 2, 2, 2 y nada más). Hay 75 vacíos D-planos, pero de ninguno está probado que sea F-plano a todos los órdenes.
+- **R545** (*a 1 y 2 lazos, sin umbrales*; #535). Con k_Y = 5/3 y MSSM, sin²θ_W = 0,2155–0,2178 y α_s = 0,21–0,24: la diferencia
+  habitual de un ~7 % en la escala de cuerda. Solo con el Modelo Estándar no funciona.
+- Pendiente: el censo ampliado de Z6-I (9841 planos, se paró por CPU), y los puntos c19, c26, c27, c49, c51 y las clases so(10)₁.
+
 ## 16 de diciembre de 2026 (cuadragesimosexta entrada) · Debate (#529) y el «precio» de la hipercarga
 
 - **Debate de 15 minutos entre tres agentes** (#529: núcleo, línea de Astra y escéptico). Lista acordada de tareas:

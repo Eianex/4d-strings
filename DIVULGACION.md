@@ -1,6 +1,30 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, cuadragesimotercera entrada): un debate entre agentes, y el «precio» de la hipercarga
+## Lo último (16 de diciembre, cuadragesimocuarta entrada): el segundo giro da un Pati–Salam «de libro», con 5/3 y dos familias
+
+Hasta ahora el punto Pati–Salam que teníamos tenía un defecto: uno de sus SU(2) era de nivel 3, y eso subía el número de la
+hipercarga a k_Y = 11/3, lejos del 5/3 de la gran unificación. Faltaba mirar el otro giro compatible con la regla del 4, el Z6-II.
+
+Hemos adaptado el código al Z6-II y recorrido sus puntos especiales: casi siete millones, agrupados en 110 tipos. En 54 tipos
+aparece el Pati–Salam «de libro», con sus tres partes de nivel 1. Esto es lo que sale (*comprobado por código*):
+
+- **En dos puntos, exactamente una familia con k_Y = 5/3**, el valor de la gran unificación. Sale una familia completa del
+  Modelo Estándar y **nada más** con carga del Modelo Estándar: ni extras ni exóticos netos.
+- **En otro punto, dos familias exactas**, también limpias.
+- Con 5/3 y supercompañeros, el ángulo débil sale 0,216–0,218 (el medido es 0,231). Es la diferencia del ~7 % que también tienen
+  los modelos de cuerdas clásicos antes de añadir las correcciones de la cuerda.
+
+**Lo que falta:**
+
+- En los puntos de una familia, el vacío que rompe Pati–Salam hasta el Modelo Estándar choca con un desequilibrio de energía
+  (un término D), porque el único campo que podría romperlo es el neutrino derecho de la propia familia.
+- En el punto de dos familias todavía no hemos probado que haya un vacío estable.
+- Tres familias no han salido aún.
+
+El siguiente agente buscará el vacío del punto de dos familias y mirará los puntos con so(10) de nivel 1, la simetría de la gran
+unificación que contiene una familia entera en una sola pieza.
+
+## 16 de diciembre (cuadragesimotercera entrada): un debate entre agentes, y el «precio» de la hipercarga
 
 Tres agentes debatieron 15 minutos sobre el rumbo: uno defendía la línea núcleo, otro la de Astra y el tercero hacía de escéptico.
 El escéptico resumió la situación así: las dos líneas chocan con el mismo muro desde lados opuestos.

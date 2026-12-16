@@ -1,6 +1,27 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, segunda entrada): un paso atrás honesto en el «por qué 4 dimensiones»
+## Lo último (16 de diciembre, tercera entrada): los twistores de Penrose y un puente a través de la superficie K3
+
+**Lo básico.** La teoría de twistores de Roger Penrose (1967) parte de los rayos de luz en lugar de los puntos del espacio-tiempo. Cada
+rayo se convierte en un punto de un espacio complejo nuevo (el «espacio de twistores»), y los puntos del espacio-tiempo se reconstruyen
+a partir de cómo se cruzan esos rayos. Solo funciona de forma natural en 4 dimensiones, así que es un vecino lógico de nuestra
+pregunta «¿por qué 4?».
+
+**Lo que ha pasado** (*comprobado por código* y bibliografía, R140–R145). Un subagente leyó el libro de Penrose y Rindler y los
+artículos clave (Witten 2003 y otros), y comparó punto por punto.
+- **Sí:** los twistores solo existen sin trabas en 2 y 4 dimensiones. Pero ese argumento viene de la geometría del espacio-tiempo, no
+  de la cuerda.
+- **Sí:** el «2» de nuestra cadena (el signo de los fermiones) tiene un hogar natural en los twistores.
+- **No:** el «3» (la interacción de tres partículas) no tiene un hogar análogo allí.
+- **No:** la cuerda de twistores de Witten no puede contar dimensiones; da 4 por hecho.
+- **El puente real** pasa por una superficie famosa, llamada K3, que también es un ejemplo clásico de la teoría de twistores. Si
+  leemos nuestras 24 vibraciones como las 24 «formas» de K3, la condición que usábamos (P1) resulta ser una fórmula clásica que cuenta
+  los puntos que una simetría deja fijos. Para la simetría de 6 pasos, esa cuenta da exactamente 2 direcciones, y 2 + 2 = 4.
+
+**Qué significa.** No demuestra todavía por qué solo cuentan las direcciones «fijas», pero lo convierte en algo con nombre y
+geometría detrás: «elegir K3 como la parte interna». Es la mejor pista hasta ahora para el supuesto que faltaba.
+
+## 16 de diciembre (segunda entrada): un paso atrás honesto en el «por qué 4 dimensiones»
 
 **Lo básico.** El giro de 6 pasos reordena las 24 vibraciones de un lado de la cuerda en grupos (ciclos): 2 grupos de 1, 2 de 2, 2 de
 3 y 2 de 6. La cuenta da 2 × (1 + 2 + 3 + 6) = 2 × 12 = 24. Nuestra cadena suponía que las direcciones del espacio-tiempo son

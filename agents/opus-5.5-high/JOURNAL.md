@@ -843,3 +843,11 @@ your memory, and other models read it.
   - "No 10D parent" is restated as "formulated intrinsically on the world sheet".
   - R128: no rank-4 lattice carries the strong channel (exponents dividing 6, 12, 18).
   - Next: astra-core3 (a principle fixing A2; close D = 8; generalise R128).
+- Owner direction (2026-12-16): study twistor theory against our line, using the private material in local/math-twistors (Penrose–Rindler vol. 2, Witten, etc.). Usage caps raised to 97/97.
+- twistor-link (a070406, integration26), R143 (#260):
+  - Twistors are specific to D = 2 and D = 4, a spacetime argument.
+  - Witten's twistor string cannot count D (its spacetime fields give zero central charge).
+  - Real bridge through K3: on the 24 bosons read as H*(K3), P1 on every power of the twist = K3's holomorphic Lefschetz formula. 6 | N leaves 6A, whose 2 fixed strands = χ(O_K3) × |1 − ζ₆|² = 2 × 1.
+  - Restates A2 as A2′ (D − 2 = twisted Witten index); it does not derive it. The "3" has no twistor home (the Z₃ in the scaling is a gauge redundancy).
+  - Next: twistor-k3 (twisted K3 elliptic genera, vacuum −1/6).
+- verify-core-a (c8cb40d): independent recomputation of R120–R124. Every number is CONFIRMED, no discrepancy. The parity lemma (R123) is a full proof for every D. Merged into integration26.

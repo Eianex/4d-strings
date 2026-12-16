@@ -2871,3 +2871,27 @@ date = "2026-12-16"
 depends_on = ["R213", "R260", "R290"]
 assumptions = ["uniform local type (zeta_N, zeta_N^-1) at every fixed point is a modelling hypothesis; for N = 8 Nikulin's mixed types restore the true sum 2 (R213)", "fixed-point counts 24/psi(N) from K3Census (R260)"]
 evidence = ["lean:FourDStrings.LefschetzSix.unit_contribution_iff", "lean:FourDStrings.LefschetzSix.uniform_sum_values", "lean:FourDStrings.LefschetzSix.count_eq_sum_iff", "lean:FourDStrings.LefschetzSix.sixA_lefschetz", "lean/FourDStrings/LefschetzSix.lean"]
+
+[[result]]
+id = "R294"
+title = "The plane-3 threshold universality of R255 holds at all mass levels: per coset of Lambda/M the untwisted (1, g^2) series with Q_c^2 - Q_w^2 or Q_w^2/4 - Q_Y^2/k_Y factorises into E6 theta series with character (levels 3, 9, 9 for copies 1-3); the five needed identities (theta_1[0, Q_c^2 - Q_w^2] = 0, weight 5 level 3; theta_3[delta_3] = 0, weight 3 level 9; theta_1[delta_1] = theta_1[delta_1, Y] = 0; theta_j[0, Y] = 0; and a weight-11 level-9 identity across copies 1-3 for w - Y) vanish exactly up to their Sturm bounds (q^33 at most), so the untwisted block vanishes identically and, by S and T, so do all eight N = 2 sectors: Delta_3 - Delta_2 = Delta_2 - Delta_1 = 0 exactly from plane 3"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 363
+depends_on = ["R255"]
+assumptions = ["exact arithmetic in Z[zeta_9] plus Sturm's theorem (LNM 1240 (1987) 275) in the form: f in M_k(Gamma(N)) with f(tau+1) = zeta f vanishes if ord_q f > k mu_1(N)/12", "theta series of an even lattice of even rank with a character and a harmonic insertion are modular for Gamma(N), N the level of the character's kernel (computed, not assumed)", "DKL structure of the N = 2 sectors as in R255"]
+evidence = ["tests/test_r255_sturm.py::test_sturm_and_automorphism", "notes/r255-sturm.md"]
+
+[[result]]
+id = "R295"
+title = "The colour <-> weak exchange of the plane-3 lattice is an explicit automorphism: a block-diagonal isometry (1, s1, s2, s3, 1) of Lambda (copies 0 and plane 3 fixed, glue delta -> -delta on copies 1-3) preserves e(2 pi i W.p) and sends Q_c^2 - Q_w^2 to its negative; s1 is an involution of E6 outside W(E6) (-1 times a Weyl element: it contains E6 charge conjugation), which is why R235's Weyl search failed (24 such s1; 384 phase symmetries kill theta_3[delta_3]); no lattice automorphism can exchange Q_w^2/4 and Q_Y^2/k_Y (sqrt(3/5) is irrational), so the w - Y cancellation is a cross-copy modular identity (R294)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 363
+depends_on = ["R255", "R294"]
+assumptions = ["exhaustive search over Aut(E6) = +-W(E6) (103680 elements) per copy, exact rational arithmetic", "block-diagonal automorphisms only; ones permuting copies were not searched"]
+evidence = ["tests/test_r255_sturm.py::test_sturm_and_automorphism", "notes/r255-sturm.md"]

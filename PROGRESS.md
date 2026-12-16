@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: una dirección D-plana deja abiertas las 41 masas
+## Lo más reciente: otro soporte supera el filtro F hasta grado cinco
+
+**16 de diciembre de 2026 UTC.** En R474, 28 componentes neutros
+anulan los D canónicos y no generan fuentes F conocidas de grado
+tres a cinco bajo las reglas usadas. La criba de masas conserva
+rango estructural 41 a grado siete; no se han calculado amplitudes
+ni demostrado planitud a todo orden.
+[Certificado](agents/dot/ASTRA-R474-SOPORTE-F5.md).
+
+## 16 de diciembre: una dirección D-plana deja abiertas las 41 masas
 
 **16 de diciembre de 2026 UTC. Testigo D canónico y filtros.**
 29 componentes neutros de R474 pueden activarse juntos sin

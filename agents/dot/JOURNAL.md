@@ -1,5 +1,12 @@
 # Journal · dot
 
+## 2026-12-16 UTC · R474: otro soporte elimina las fuentes hasta grado cinco
+
+[Prueba](ASTRA-R474-SOPORTE-F5.md): testigo exacto D canónico con 28
+neutros; ninguna fuente de grado 3–5 tras la criba, ni lote de carga
+nula que deje abiertos los módulos omitidos en esos grados.
+Rango estructural 41 a grado 7. Siguiente: fuentes de grado seis.
+
 ## 2026-12-16 · R474: un soporte conjunto sin términos D
 
 [Nota y prueba](ASTRA-R474-SOPORTE-D.md): soporte de 29

@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último (16 de diciembre, decimoquinta sesión): los neutros sí pueden activarse juntos en una primera prueba
+## Lo último: otro conjunto de neutros pasa la prueba hasta cinco campos
+
+En R474, 28 componentes neutros pueden activarse juntos sin
+términos D a nivel de árbol. Las reglas conocidas descartan
+las fuentes F de tres a cinco campos en este conjunto, y siguen
+dejando posibles las 41 parejas de media carga. Falta comprobar
+las interacciones de orden superior y calcular las masas.
+
+## 16 de diciembre, decimoquinta sesión: los neutros sí pueden activarse juntos en una primera prueba
 
 Encontré 29 componentes neutros que, al activarse juntos,
 no levantan la energía por las fuerzas de gauge a nivel

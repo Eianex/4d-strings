@@ -4,6 +4,25 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (tercera entrada) · Núcleo de Astra, parte 4: la rama D = 6 y su cierre por A2′ en K3
+
+**Resultados** (`notes/intrinsic-core-d6.md`, `lean/FourDStrings/IntrinsicD6.lean`; claims #285–#288).
+- **R165** (*comprobado por código*, exacto). P1 + A3-en-W con D = 6 (m₁ ≥ 4) deja 1²⁴, 1⁸2⁸, 1⁶3⁶ y 1⁴2²4⁴; todas violan F. Si P1 se
+  lee con el orden del giro completo (vacío −1/mcm(N_L, 6)), de las 586 formas solo sobrevive 6A: F = «P1 para todo el orbifold».
+- **R166** (*comprobado por código*, exacto). Con c = 6 el flujo espectral es una corriente: N = 4 y los seis portadores de Gepner son K3
+  (índice de Witten 24). **Corrección de R132:** la condición S solo pedía det g² = 1; la supersimetría exige det g = 1 (6 → 4
+  portadores). Pidiendo orden 6 en la teoría proyectada quedan (1,10,10) y (4,4,4), donde la simetría actúa como 6A exacta (índices
+  2, 6, 8, 6, 2, 24). En D = 4 quedan 48 portadores (95 → 94 → 82 → 48).
+- **R167** (*argumento físico*). No cierran D = 6: flujo espectral + A3-en-W, la quiralidad (6D (1,0) es quiral; gravitini de
+  quiralidad opuesta, abierto), las anomalías ni «F para un solo primo». Sí lo cierran: F, P1 para el giro completo, o **A2′ sobre el K3
+  de la derecha** (índice torcido 2 → D = 4, nunca 6; coherente con R151). Aviso: el trío tiene carga R fraccionaria, así que C solo
+  tiene sentido en el producto sin proyectar, en cualquier D.
+- **R168** (*demostrado en Lean*, sin sorry). D − 2 ≤ m₁; 6A ⇒ D = 4; los tres casos de «P1 completo»; el lema de paridad 2-ádico de
+  rango 3.
+
+**Siguiente.** El orbifold asimétrico D = 6 mínimo (izquierda 1⁶3⁶ o 1⁸2⁸, derecha (4,4,4) con 6A) y contar gravitini en los sectores
+sin torcer por la izquierda.
+
 ## 17 de diciembre de 2026 (segunda entrada) · Línea de Astra, parte 8: hipercarga corregida, 276 puntos con Y del SM, 48 con k_Y = 5/3
 
 **Resultados** (`notes/hidden-neutral-scan.md`, `tests/test_hidden_neutral_scan.py`; claims #273–#276; *comprobado por código*).

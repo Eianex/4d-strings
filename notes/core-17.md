@@ -6,7 +6,7 @@ Registros R375–R379. Autor `opus-5.5-high`, 16 de diciembre de 2026. Continúa
 [`core_sixteen.py`](../src/strings4d/core_sixteen.py) y
 [`core_twelve.py`](../src/strings4d/core_twelve.py); pruebas:
 [`tests/test_core_seventeen.py`](../tests/test_core_seventeen.py) (2 rápidas, unos 2 min; 4 lentas
-con `STRINGS4D_SLOW=1`).
+con `STRINGS4D_SLOW=1`, unos 16 min). Issues #457–#461.
 
 ## Respuesta corta
 
@@ -42,11 +42,11 @@ quiralidad está en un U(1) anómalo.
 
 | Registro | Contenido | Confianza |
 |---|---|---|
-| R375 | Forma red + desplazamiento de σ en los puntos A y B: Φ entera de orden 6 (red fija I₁ de rango 8 / 12, det 1296 / 2304), b de orden 6; comprobaciones Z(0, 1), Z(1, 0) y proyección U(1)⁶ (274 fermiones) | comprobado por código |
-| R376 | Punto A: 76 + 32 + 122 + 120 = 350 quirales; no autoconjugado solo por un U(1) anómalo central (Tr Q_A = 64, Tr Q_A³ = 32, h_A² = 2); Green–Schwarz con κ = 1/4; vectorial sin ese U(1) | comprobado por código |
-| R377 | Punto B: 100 + 32 + 122 + 120 = 374 quirales; quiral también bajo la parte semisimple; contenido neto 2·[(1,10̄,1,1) + (4,4,1,1) + (1,4,1,2) + 2(1,4,1,1)]; anomalía de su(4) nula; U(1) anómalo (Tr Q_A = 544, Tr Q_A³ = 18496, h_A² = 136) con Green–Schwarz κ = 1/4; la conjugación de carga es interior en su(4) | comprobado por código |
-| R378 | Censo: 5616 planos D4(−1) (mayorante ≤ 16) → solo dos sistemas de raíces de Γ_L (A: 3888; B: 1728) | comprobado por código |
-| R379 | Genérico: θ² da 3 · (3 + 3̄) idénticos (N0 = 6 = D₂ · 2, sobreviven 3); tres copias vectoriales, no tres familias quirales | comprobado por código |
+| R375 (#458) | Forma red + desplazamiento de σ en los puntos A y B: Φ entera de orden 6 (red fija I₁ de rango 8 / 12, det 1296 / 2304), b de orden 6; comprobaciones Z(0, 1), Z(1, 0) y proyección U(1)⁶ (274 fermiones) | comprobado por código |
+| R376 (#459) | Punto A: 76 + 32 + 122 + 120 = 350 quirales; no autoconjugado solo por un U(1) anómalo central (Tr Q_A = 64, Tr Q_A³ = 32, h_A² = 2); Green–Schwarz con κ = 1/4; vectorial sin ese U(1) | comprobado por código |
+| R377 (#457) | Punto B: 100 + 32 + 122 + 120 = 374 quirales; quiral también bajo la parte semisimple; contenido neto 2·[(1,10̄,1,1) + (4,4,1,1) + (1,4,1,2) + 2(1,4,1,1)]; anomalía de su(4) nula; U(1) anómalo (Tr Q_A = 544, Tr Q_A³ = 18496, h_A² = 136) con Green–Schwarz κ = 1/4; la conjugación de carga es interior en su(4) | comprobado por código |
+| R378 (#461) | Censo: 5616 planos D4(−1) (mayorante ≤ 16) → solo dos sistemas de raíces de Γ_L (A: 3888; B: 1728) | comprobado por código |
+| R379 (#460) | Genérico: θ² da 3 · (3 + 3̄) idénticos (N0 = 6 = D₂ · 2, sobreviven 3); tres copias vectoriales, no tres familias quirales | comprobado por código |
 
 ## 1. Lo básico: por qué hacía falta otro marco
 

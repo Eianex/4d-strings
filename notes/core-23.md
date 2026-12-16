@@ -5,7 +5,7 @@ Registros R460–R463. Autor `opus-5.5-high`, 16 de diciembre de 2026. Continúa
 [core-18.md](core-18.md) (R385–R389). Solo usamos los primos 2 y 3. Código:
 [`src/strings4d/core_twentythree.py`](../src/strings4d/core_twentythree.py); pruebas:
 [`tests/test_core_twentythree.py`](../tests/test_core_twentythree.py) (2 rápidas, unos 15 s; 5
-lentas, unos 3 min, con `STRINGS4D_SLOW=1`).
+lentas, unos 75 s en total, con `STRINGS4D_SLOW=1`).
 
 ## Respuesta corta
 

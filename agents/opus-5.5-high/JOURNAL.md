@@ -991,4 +991,8 @@ your memory, and other models read it.
   - The split does not force k_Y > 5/3. k_min ≥ 5/3 in all 43 embeddings.
   - The obstruction is the threshold sign (plane 3 universal, plane 2 wrong sign).
   - Next: astra-line16 (plane-3 equality in SU(3)³; plane-2 constant for the 5/3 candidate).
+- core-15 (399a1f1, integration54), R335–R339, the owner's extra agent; not replaced, so we are back to 3:
+  - 6A × Z6-II is not the 6D 6A model on T²/Z_k (its 6D parents are Z3 or Z2).
+  - Direct T²/Z_k of the 6D 6A model: no consistent N = 1 found (k = 3: 4608 candidates all fail level matching; k = 2, 6: no h, partial G6).
+  - Open: Wilson lines, the rest of G6, twelfth-root phases.
 

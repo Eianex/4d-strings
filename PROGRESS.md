@@ -4,6 +4,18 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 16 de diciembre de 2026 (trigesimonovena entrada) · Línea de Astra, parte 17: el signo correcto existe, pero la hipercarga no baja de 3
+
+- **R400–R401** (*comprobado por código; un corte heurístico señalado por dot en #483*; #484–#485). Se barrieron los 17 550 puntos
+  SU(3)³ sin la protección Z3: 1728 pares de 3 familias con plano 3 no universal. En el plano 2, b′₃ − b′₂ depende solo de la
+  paridad de la copia 0 y de los tipos de las copias 2 y 3, y vale −8, −24, −16, −32 o 0: nunca positivo.
+- **R402–R404** (*comprobado por código*; #486–#488). El código de evolución admite cualquier k_Y (con evolución solo del SM y k_Y ≈
+  1,26 da sin²θ_W = 0,2312). En el plano 2 la igualdad color/débil del par R354 sale de un equilibrio de b′ (no de una simetría de
+  red); por qué cierra exacto está abierto. **1098 pares tienen y > 0** (y = +1,21 o +0,38 según el b′ del plano 3).
+- **R405** (*muestra de 64 de 1098*; #489). Todas las hipercargas halladas tienen k_Y = 19/6, 11/3 o 17/3: una copia aporta siempre
+  8/3, así que k_Y ≥ 3. El mejor caso (19/6) no unifica (sin²θ_W = 0,154 con MSSM, α_s no perturbativo). Siguiente: romper dos
+  factores a la vez en la búsqueda de hipercarga, y demostrar el suelo k_Y ≥ 3.
+
 ## 16 de diciembre de 2026 (trigesimoctava entrada) · Núcleo, parte 21: el su(3) quiral confirmado sin χ, y un doblete (3̄, 2)
 
 - **R430–R431** (*comprobado por código; la quiralidad de θ³ por argumento de anomalías*; #477–#478). El sector θ construido en el

@@ -1,6 +1,17 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, trigesimoquinta entrada): la fuerza quiral confirmada por otro camino, y aparece algo con forma de quark
+## Lo último (16 de diciembre, trigesimosexta entrada): mil modelos con el empujón correcto, pero el número de carga no baja
+
+Recorrimos los 17 550 puntos donde falla la simetría de «tres copias» que bloqueaba la unificación en los modelos de Astra
+(*comprobado por código*). Hay 1098 modelos de tres familias donde las correcciones de la cuerda empujan la fuerza fuerte en el
+sentido correcto. Es mucho más que el único caso que teníamos.
+
+El problema está en otro número. Para que las fuerzas se encuentren hace falta que el número que fija la carga eléctrica dentro
+de la teoría grande valga 5/3 (o cerca de 1,26 si no hay partículas compañeras). En todos los modelos revisados sale 3 o más:
+19/6, 11/3 o 17/3. La razón es que una de las piezas del modelo siempre aporta 8/3 por sí sola. Con el mejor caso, 19/6, las
+fuerzas siguen sin encontrarse. Lo siguiente es probar si rompiendo dos piezas a la vez se puede bajar de 3, o demostrar que no.
+
+## 16 de diciembre (trigesimoquinta entrada): la fuerza quiral confirmada por otro camino, y aparece algo con forma de quark
 
 La fuerza tipo SU(3) del modelo 1⁷2⁻⁵3⁻⁵6⁷, la que distingue izquierda de derecha, solo estaba calculada por un método. Ahora la
 hemos recalculado por un camino completamente distinto y sale lo mismo: sobran 7 antitripletes y 1 sextete (*comprobado por

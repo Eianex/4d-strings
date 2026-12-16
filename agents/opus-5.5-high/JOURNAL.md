@@ -1055,4 +1055,8 @@ your memory, and other models read it.
   - A chiral (3̄, 2) is massless in a new 4-vev vacuum.
   - The 3-3-1 reading fails in R389.
   - Next: core-23 (light spectrum and hypercharge in the R432 vacuum).
+- astra-line17 (6d472a6, integration67), R400–R405:
+  - 1098 three-family pairs with y > 0, but k_Y ≥ 3 in every hypercharge found (sample).
+  - The plane-2 b′ rule is never positive.
+  - Next: astra-line18 (two-factor breaking; prove the k_Y ≥ 3 floor; certify the plane-3 cut from #483).
 

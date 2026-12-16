@@ -4,6 +4,25 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (décima entrada) · Núcleo, parte 7: el lado IIA no da mecanismo; la regla de partida cuenta puntos fijos de K3
+
+**Resultados** (`notes/core-iia.md`, `src/strings4d/core_iia.py`; claims #324, #326, #328, #330, #332).
+- **R210** (*comprobado por código* + bibliografía). Si cada cociente K3/ℤ_d es de nuevo K3 (Euler orbifold 24), el número de puntos
+  fijos de un automorfismo de orden N es 24/ψ(N), con ψ(N) = N ∏_{p|N}(1 + 1/p). Para N = 6, ψ(6) = 12 = 1 + 2 + 3 + 6, así que 2.
+  A2′ en el lado IIA es la regla original D = 2 + 24/(1 + 2 + 3 + 6) con 24 = χ(K3).
+- **R211.** 1²2²3²6² es el reparto del 24 de K3 por tamaño de órbita (2 fijos + 2 órbitas de 2, 3 y 6); igual para 2A, 3A, 4B, 8A.
+- **R212** (*argumento físico*; rango comprobado por código). Corrección: el dual 6D de Schwarz–Sen es IIA en K3/ℤ₂ con flujo RR en los
+  puntos fijos (no (K3 × S¹)/ℤ₂). Para ℤ₆: singularidades 2A5 + 2A2 + 2A1 de rango 16 (extensión nuestra). En 5D y 4D, con el
+  desplazamiento, la acción es libre: nada localizado. Nada cuenta direcciones ni depende de D.
+- **R213** (sympy, exacto). Tres «2» (puntos fijos, χ(O_K3), peso k = 2 del conteo de dyones) coinciden solo para 6A, porque
+  |1 − e^{iπ/3}| = 1. Aritmética del 6, no de D.
+- **R214** (tabla por código; conclusión *argumento físico*). En D = 4, 5, 6 son independientes de D: forma de ciclos, conteo semi-BPS,
+  vacíos torcidos, datos de puntos fijos. Dependen de D, linealmente en D − 2: multipletes vectoriales 10 − D, rango 20 − 2D, m₁ interno
+  4 − D. La dualidad S existe solo en 4D, pero para todo N.
+
+**Conclusión.** A2′ es un principio de selección: no hay mecanismo dual. Párrafo de «estado honesto» propuesto para R134 en §7 de la
+nota, pendiente de aprobación.
+
 ## 17 de diciembre de 2026 (novena entrada) · Núcleo de Astra, parte 6: Gepner D = 6 y A2′ como dualidad heterótica/IIA
 
 **Resultados** (`notes/intrinsic-core-d6-gepner.md`; claims #318–#321).

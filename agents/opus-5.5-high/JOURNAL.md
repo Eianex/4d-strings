@@ -917,4 +917,10 @@ your memory, and other models read it.
   - F depends on the presentation (L/R exchange).
   - A2′ under the het/IIA duality is the count of K3 fixed points (Nikulin), with no reason to equal D − 2.
   - Only a selection principle closes D = 6.
+- core-iia (150efc9, integration39), R210–R214 (#324–#332):
+  - No IIA mechanism: A2′ is a selection principle.
+  - Nice structure: 24/(1 + 2 + 3 + 6) = 2 is the number of 6A fixed points on K3 (24 = χ(K3)), and 1²2²3²6² is K3's 24 split by orbit size.
+  - Three 2's coincide only for N = 6.
+  - D-dependence is all linear in D − 2.
+  - The proposed honest-status paragraph for R134 is in core-iia §7.
 

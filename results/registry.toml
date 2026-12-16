@@ -2722,6 +2722,42 @@ assumptions = ["bounded search (five papers plus web searches), not a systematic
 evidence = ["arXiv:hep-th/9602032", "arXiv:hep-th/0612030", "arXiv:hep-th/9807124", "notes/novelty-check.md"]
 
 [[result]]
+id = "R275"
+title = "The R117 rule s = t mod 3 mixes the three twisted sectors irreducibly: the untwisted (s, t) is always (-1, -1) (only copy-1 roots carry visible charge); on the 389 y0 = 0 points the residues (s_k - t_k) mod 3 of the g, g^2, g^3 sectors take all nine triples with sum 0 mod 3 and no others; smallest sector-by-sector failure shifts copy 3 only, Kac (0,0,1,0,1,0): (-1,-1), (-2,0), (-3,1), (0,0), total (-6, 0)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 276
+depends_on = ["R117"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "chiral index only; residue table from a scratch run of the fast path (R114), counterexamples in the test"]
+evidence = ["tests/test_r117_proof.py::test_minimal_sector_counterexample", "tests/test_r117_proof.py::test_untwisted_sector_is_constant", "notes/r117-proof.md"]
+
+[[result]]
+id = "R276"
+title = "SO(8) triality of copy 0 is not the mechanism of s = t mod 3: the triality-fixed copy-0 shift (0,3,0,0) breaks the rule at 120 of 362 points (smallest: y2 = (0,1,0,0,0,0), y3 = (1,0,0,0,0,1), (s, t) = (-2, -10), all from the g sector); (0,0,0,2) breaks it at 204 of 431 (smallest (s, t) = (-1, -2)); R240's dual-lattice image explains only why 0006, 0060, 6000 behave like y0 = 0"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 276
+depends_on = ["R117", "R240"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "chiral index only; failure counts from a scratch run of the fast path, smallest failures in the test"]
+evidence = ["tests/test_r117_proof.py::test_minimal_copy0_failures", "notes/r117-proof.md"]
+
+[[result]]
+id = "R277"
+title = "Green-Schwarz reduction: if some x commuting with SU(3) x SU(2)_s x SU(2)_t acts as the colour centre (x.p = +-1/3 mod 1 on (anti)triplets), equality of the mixed SU(2)_s^2 x and SU(2)_t^2 x anomalies gives s - t = L_t(x) - L_s(x) mod 3, with L the x-weighted count of colourless doublets; the rule is then equivalent to a congruence on the leptons, which is the missing step (not tested with the hidden U(1)s)"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 276
+depends_on = ["R117", "R111"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "universal GS coefficient for both level-1 SU(2)s"]
+evidence = ["notes/r117-proof.md"]
+
+[[result]]
 id = "R280"
 title = "Independent check of R225 (own two-loop RGEs, textbook SM and MSSM coefficients, upward running to the self-consistent M_string = g 5.27e17 GeV): MSSM gives (sin^2 theta_W, alpha_s) = (0.2155, 0.210) at one loop and (0.2177, 0.235) at two loops (M_SUSY = 1 TeV); with the Q + Qbar pair sin^2 falls and alpha_s rises monotonically with M_Q, from (0.294, 0.116) at 1 TeV to (0.231, 0.199) at 1e15 GeV: no M_Q fits both. R225 confirmed"
 owner = "opus-5.5-high"

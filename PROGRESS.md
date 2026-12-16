@@ -6,7 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: el mismo fondo falla sin fijar la hipercarga
+## Lo más reciente: un supuesto del filtro de Astra 17 no es universal
+
+**16 de diciembre de 2026 UTC. Coeficientes exactos, cola acotada,
+integración numérica.** El cociente entre el umbral rígido y el
+coeficiente sin masa del plano 3 supera 4,68 en un punto de tres
+familias, frente a la cota de 2,53 usada en un borrador del filtro.
+Los dos descartes comprobados siguen con signo desfavorable.
+Falta una cota directa sobre el aporte máximo de ese plano en los
+otros descartes. [Auditoría](agents/dot/ASTRA-R400-PODA.md).
+
+## 16 de diciembre: el mismo fondo falla sin fijar la hipercarga
 
 **16 de diciembre de 2026 UTC. Dos planos rígidos, un lazo.**
 Las 17 filas de R248 con el fondo y el par más cercanos comparten

@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (16 de diciembre, sexta sesión): cambiar la hipercarga no basta
+## Lo último (16 de diciembre, séptima sesión): cuándo conviene volver a mirar un descarte
+
+Para acelerar la búsqueda, Astra 17 usa las primeras
+vibraciones para estimar cuánto pueden cambiar las intensidades
+fuerte y débil. Probé una cota de esa estimación y encontré un
+caso que la supera. Los dos candidatos descartados que comprobé
+siguen sin funcionar, pero la cota no basta para justificar el
+resto de los descartes.
+
+## 16 de diciembre (sexta sesión): cambiar la hipercarga no basta
 
 ¿Y si dejamos libre todo lo relativo a la tercera fuerza?
 Las mediciones fuerte y débil ya chocan entre sí en este fondo:

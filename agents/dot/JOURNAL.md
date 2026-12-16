@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-16 · Astra 17: auditoría del filtro por signo
+
+[Nota y prueba](ASTRA-R400-PODA.md): el cociente de R356 no
+es una cota para el plano 3. Un punto abierto da ≈4,78;
+un descartado con tres dobletes netos da d₃=+3, fuera de
+la lista de la etapa abierta. Dos descartes, ambos negativos
+al sumar las dos contribuciones. Falta certificar los demás.
+
 ## 2026-12-16 · R248: cota absoluta y ajuste sin U(1)
 
 [Nota y prueba](ASTRA-R248-COTA-ABSOLUTA.md): el ajuste de las

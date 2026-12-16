@@ -20,14 +20,14 @@ def convolve(a, b, cap, order):
     return {k: v for k, v in out.items() if v}
 
 
-def lattice_terms(lat, forms, cap, order, moment="difference"):
+def lattice_terms(lat, forms, cap, order, moment="difference", moment_block=2):
     form = lat["form"]
     pieces = lat["comp"]
     grams = [k*form*k.T*(-1 if j == 4 else 1) for j, k in enumerate(pieces)]
     # Multiply the colour and weak Cartan vectors by 6 to get exact integer labels.
     roots = sp.Matrix([[int(round(6*x)) for x in row] for row in forms[:2]])
     assert roots*form*roots.T == 36*sp.diag(2, 2)
-    assert all((roots*form*p.T).is_zero_matrix for j, p in enumerate(pieces) if j != 2)
+    assert all((roots*form*p.T).is_zero_matrix for j, p in enumerate(pieces) if j != moment_block)
 
     @cache
     def block(j, offsets, inserted):
@@ -54,14 +54,14 @@ def lattice_terms(lat, forms, cap, order, moment="difference"):
                 p = 0
             norm = sum(x*sum(y*t for y, t in zip(row, v, strict=True))
                        for x, row in zip(v, gi, strict=True))
-            if j == 2:
+            if j == moment_block:
                 u, w = (sum(x*y for x, y in zip(row, v, strict=True)) for row in (bi, ai))
                 weight = {"difference": u*u-w*w, "weak": w*w, "count": 1}[moment]
             else:
                 weight = 1
             if weight:
                 out[F(norm, 2*gd*den**2), p % order] += weight
-        return {key: F(value, 144*den**2) if j == 2 and moment != "count" else F(value)
+        return {key: F(value, 144*den**2) if j == moment_block and moment != "count" else F(value)
                 for key, value in out.items() if value}
 
     total = defaultdict(lambda: [F(0)]*order)

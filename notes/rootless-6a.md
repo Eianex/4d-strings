@@ -232,3 +232,9 @@ la red indefinida), y buscar U ⊕ U en G1 para tener el control de anomalías e
 * V. V. Nikulin, *Integral symmetric bilinear forms and some of their applications*, Math. USSR Izv.
   14 (1980) 103 (cor. 1.13.5; libro/artículo, no releído).
 * K. Narain, M. Sarmadi, C. Vafa, *Asymmetric orbifolds*, Nucl. Phys. B288 (1987) 551 (no releído).
+
+## Continuación (R195–R198)
+
+La proyección de θ², θ³ y θ⁴ que faltaba en R189 está en
+[rootless-spectrum.md](rootless-spectrum.md). En 4D quedan n_V = 7 y n_H = 32. La parte invariante
+G1 contiene U ⊕ U, y el modelo viene de 6D con SO(8) de nivel 3, donde n_H − n_V = 272 − 28 = 244.

@@ -907,4 +907,9 @@ your memory, and other models read it.
   - The top Yukawa appears at degree 4.
   - The 12 k_Y = 5/3 unshifted points share P2's structure.
   - Next: F-flatness at degree 5–6.
+- rootless-spectrum (ca298c0, integration37), R195–R198 (#313–#316):
+  - R188 full spectrum: n_V = 7, n_H = 32.
+  - The invariant lattice contains U ⊕ U, so the model lifts to 6D: SO(8)₃, n_V = 28, n_H = 272, and 273 holds.
+  - Looks new. A2 is still a choice.
+  - Next: KS (7, 31); a genuinely 4D version.
 

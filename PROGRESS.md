@@ -4,6 +4,22 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (octava entrada) · Modelo sin raíces R188: espectro completo y subida a 6D
+
+**Resultados** (`notes/rootless-spectrum.md`, `src/strings4d/rootless_spectrum.py`; claims #313–#316; *comprobado por código*).
+- **R195.** Proyección de θ², θ³, θ⁴ con S/T y la representación de Weil de G1 (324 elementos): n_H = 2 (untwisted) + 4 (θ ⊕ θ⁵) + 14
+  (θ² ⊕ θ⁴) + 12 (θ³) = 32; n_V = 7. Varios caminos S/T coinciden; bosones = fermiones; multiplicidades enteras.
+- **R196** (+ Nikulin). G1 = D4 ⊕ U(3)² ≅ U ⊕ U ⊕ D4(3): el modelo es 6D en T²; D máxima = 6. Red 6D par, det 1, firma (20,4).
+- **R197.** 6D: SO(8) a nivel 3 (n_V = 28), n_H = 272 (32 neutros + 10 × (8v + 8s + 8c)); 272 − 28 + 29 = 273; tr F⁴ irreducible nula;
+  factorización KMT con soluciones enteras (convenciones sin releer). En T² con líneas de Wilson genéricas vuelve a (7, 32).
+- **R198** (*idea por comprobar*). No es FHSV (11, 12) ni R172 (219, 460) ni los CHL N = 2 con desplazamiento (1510.05425,
+  1611.01893). Parece nuevo; un dual IIA necesitaría un Calabi–Yau con (h¹¹, h²¹) = (7, 31), no buscado.
+
+**Qué significa.** Igual que R187: m₁ = 2 es fijo, pero D = 4 sigue siendo una elección (A2).
+
+**Siguiente.** Buscar (7, 31) en Kreuzer–Skarke; Green–Schwarz a nivel 3; una versión sin U ⊕ U invariante (desplazamiento CHL en T²)
+que sea genuinamente 4D.
+
 ## 17 de diciembre de 2026 (séptima entrada) · Línea de Astra, parte 9: vacío en P2 con todas las exóticas fraccionarias masivas
 
 **Resultados** (`notes/astra-line9.md`, `src/strings4d/exotic_masses.py`; claims #301–#305; *comprobado por código*).

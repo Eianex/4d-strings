@@ -3104,3 +3104,75 @@ claim_issue = 371
 depends_on = ["R251"]
 assumptions = ["C channel (R205-R206) not checked for Z6-II", "spectra not computed"]
 evidence = ["tests/test_core_nine.py::test_r255_z6ii_models", "tests/test_core_nine.py::test_r255_z6ii_table", "notes/core-9.md"]
+
+[[result]]
+id = "R303"
+title = "Order-6 det-1 right twists on n hexagonal Gepner planes (D = 10 - 2n): none in D = 8, only (1/6, 5/6) in D = 6, five classes in D = 4 (T^4 twist + fixed plane, Z6-I, Z6-II and the conjugates of the last two); all carry C in the cover, so C alone leaves D in {4, 6}"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 373
+depends_on = ["R205", "R206", "R207"]
+assumptions = ["right side = product of cubic Gepner points (1)^3/J", "C checked in the unprojected cover"]
+evidence = ["tests/test_core_ten.py::test_r303_census_of_right_twists_with_c", "notes/core-10.md"]
+
+[[result]]
+id = "R304"
+title = "L (a and b in distinct planes, each with its own plane's eigenvalue) holds only for Z6-II (1458 of 19683 lifts), hence only in D = 4: two planes with angles 1/6 and 1/3 need a third for SUSY, of angle 1/2 = h(ab). The weak forms L0 / L1 also hold for the T^4 twist (D = 4, 6) and Z6-I"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 374
+depends_on = ["R303"]
+assumptions = ["Gepner-point right side", "D >= 3"]
+evidence = ["tests/test_core_ten.py::test_r304_strict_localization_forces_z6ii", "notes/core-10.md"]
+
+[[result]]
+id = "R305"
+title = "Trio = tangent (T: plane spectrum = trio labels) holds only for Z6-II and implies det 1 (h(a) + h(b) + h(ab) = 1); under the torus GSO a, b and ab of the L witness all die (diagonal J keeps ab), while the plane fermions survive with the spectrum of T: T is what survives of C"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 375
+depends_on = ["R205", "R304"]
+assumptions = ["T is a dictionary (selection), not derived from consistency"]
+evidence = ["tests/test_core_ten.py::test_r305_trio_tangent_and_susy_arithmetic", "tests/test_core_ten.py::test_r305_gso_fate_of_localized_trio", "notes/core-10.md"]
+
+[[result]]
+id = "R306"
+title = "N = 1 does not single out Z6-II: Z6-I also carries C (10935 of 19683 lifts) with 4 supercharges, and Z6-I, Z6-II and the T^4 twist level-match the same 23 left shapes; 'minimal SUSY with C' selects D = 4 only as the lowest allowed D"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 376
+depends_on = ["R251", "R303"]
+assumptions = ["reading 'minimal SUSY = lowest D' is a physical argument"]
+evidence = ["tests/test_core_ten.py::test_r305_trio_tangent_and_susy_arithmetic", "tests/test_core_ten.py::test_r306_z6i_level_matches_same_shapes", "notes/core-10.md"]
+
+[[result]]
+id = "R307"
+title = "Gepner point E^3 reachable (A2(-1) in every right block) in 11 of the 18 explicit Z6-II models of R302, including 6A, 1^1 2^7 3^-3 6^3, 1^4 2^1 3^-4 6^5 and 1^7 2^-5 3^-5 6^7; in the other 7 one right block is an L(2) lattice without norm -2 vectors (certified); C and L are compatible with the angles, the cover lift of g is not determined"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 377
+depends_on = ["R302", "R304"]
+assumptions = ["Gepner 1^3 = hexagonal torus with right SU(3)_1 (literature, not re-read)", "statement is per constructed model, not per shape"]
+evidence = ["tests/test_core_ten.py::test_r307_gepner_point_on_r302_models", "notes/core-10.md"]
+
+[[result]]
+id = "R308"
+title = "L / T select D = 4 from the right side alone and are logically independent of A2 / H4+ (Z6-II models with negative internal left trace exist; the T^4 6A model satisfies A2 but not T); C does not imply L, so they remain a selection"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 378
+depends_on = ["R253", "R302", "R304", "R305"]
+assumptions = ["L / T are a dictionary choice 'trio member <-> plane'"]
+evidence = ["tests/test_core_ten.py::test_r308_selector_is_independent_of_a2", "notes/core-10.md"]

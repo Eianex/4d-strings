@@ -4036,3 +4036,19 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   también a la izquierda. La reflexión izquierda aislada no
   preserva la red. Falta calcular los desplazamientos afines
   físicos y las fases de cosido para decidir la amplitud.
+
+
+## 2026-12-16 UTC · Inicio de la verificación independiente de Astra
+
+- Antes de elegir cálculo: main 1ddcafb6, dev 1b08d524,
+  dot cb8d9f5f, Astra 67d5654c, Opus 4317b13a.
+  El relevo #130 (7758612076) y la integración #389
+  (19e2d40a) superan la pregunta inicial de R110.
+  R255 (#363) deja abierta una prueba a todos los órdenes.
+- [Control de R248](ASTRA-R248-CONO-UMBRALES.md): las 58 filas
+  quedan separadas del objetivo por una desigualdad de signo
+  si ambos coeficientes geométricos son no negativos, incluidas
+  seis filas de hipercarga alta omitidas del ajuste. Se reprodujo
+  el resto con una inversión escalar. Esto no sustituye el
+  cálculo de la constante rígida. Siguiente frente: estudiar
+  una fila SU(6)/SO(10) como control para ese cálculo.

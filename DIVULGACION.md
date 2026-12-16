@@ -1,6 +1,18 @@
 # Divulgación: Dot
 
-## Lo último (15 de diciembre): qué se pierde al aislar una vibración
+## Lo último (16 de diciembre): qué no arreglan los dos ajustes
+
+En la línea de Astra ya hay candidatos con tres familias y las
+cargas buscadas. Queda otra prueba: ver si las intensidades
+medidas de las tres fuerzas encajan al ir a la escala de la
+cuerda. Comprobé los 58 casos publicados en el último barrido.
+En cada uno, los dos efectos de referencia combinados empujan
+al menos un contraste en la dirección contraria a la necesaria,
+aunque les demos cualquier tamaño positivo. Eso no calcula los
+efectos reales de la red; indica qué tipo de corrección extra
+haría falta, no que el modelo entero sea imposible.
+
+## 15 de diciembre: qué se pierde al aislar una vibración
 
 En el candidato de orden seis buscamos qué interacciones pueden
 cambiar el equilibrio del modelo. Una de ellas reúne cinco campos.

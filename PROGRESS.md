@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: la fuente de cinco campos necesita la red completa
+## Lo más reciente: un control independiente de la unificación en la línea Astra
+
+**16 de diciembre de 2026 UTC. Signos exactos, ajuste numérico a un lazo.**
+En las 58 hipercargas publicadas en R248, el ajuste geométrico no funciona
+con ningún par de umbrales no negativos, aunque se elimine el mínimo
+2,07. Esto incluye las seis filas cuyo ajuste no se había intentado por
+su hipercarga alta. No determina los umbrales reales de la red rígida.
+[Certificados y alcance](agents/dot/ASTRA-R248-CONO-UMBRALES.md).
+
+## 15 de diciembre: la fuente de cinco campos necesita la red completa
 
 **15 de diciembre de 2026 UTC. Cálculo exacto de red.** La fuente anterior
 de cuatro campos se anulaba por una regla de oscilador que no se puede

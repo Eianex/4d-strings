@@ -2596,6 +2596,66 @@ assumptions = ["continues astra's line while astra is offline (owner direction 2
 evidence = ["tests/test_astra_line13.py::test_hypercharge_level_screen", "tests/test_astra_line13.py::test_r116_smallest_level", "notes/astra-line13.md"]
 
 [[result]]
+id = "R250"
+title = "The P1 shape 1^-1 2^8 3^3 has no rootless model with the T^4 right twist (any D <= 6): its rigid Phi3 block (rank-3 Hermitian Z[w]-lattice, real det 432, discriminant F4^2 + F3^3) has a unimodular overlattice I_3, so it is the kernel of a weight-2 F4-functional, A2 + A2(2)^2, which has roots"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 366
+depends_on = ["R218"]
+assumptions = ["rootless = no norm-2 vectors in the rigid (purely left) blocks", "Hermite constants gamma_4, gamma_6 (literature)"]
+evidence = ["tests/test_core_nine.py::test_r250_open_p1_shape_has_no_rootless_phi3_block", "notes/core-9.md"]
+
+[[result]]
+id = "R251"
+title = "Complete census of generalised order-6 left shapes with vacuum level matching in all sectors: 23 in D = 4, 19 in D = 5 and 6 (6 with P1), nested (a shape fits in D iff a1 >= D - 2) and identical for the T^4 rotation and Z6-II; R218 (m6 <= 4) missed 1^1 2^-2 3^-3 6^6"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 367
+depends_on = ["R218"]
+assumptions = ["order exactly 6 on the left (cycle lengths dividing 6)", "vacuum level matching only (necessary)"]
+evidence = ["tests/test_core_nine.py::test_r251_complete_census_is_nested_and_twist_blind", "notes/core-9.md"]
+
+[[result]]
+id = "R252"
+title = "Exact obstructions (packing, R250, integral NSV degeneracies, theta-sector momentum level matching, Milgram on B2, B3, B6) for rootless models with the T^4 twist: in D = 6 only 6A and 1^5 2^5 3^1 6^1 survive (with P1 only 6A); in D = 4, 19 of 23 survive"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 368
+depends_on = ["R250", "R251"]
+assumptions = ["rootless = no norm-2 vectors in the rigid blocks (Phi2, Phi3; and Phi1 in D = 6)", "Hermite, Blichfeldt and Milgram (literature)"]
+evidence = ["tests/test_core_nine.py::test_r252_obstructions_leave_only_6a_with_p1_in_6d", "notes/core-9.md"]
+
+[[result]]
+id = "R253"
+title = "Explicit rootless T^4-twist models (even self-dual lattice, exact char poly, level matching of vacua and momenta in all sectors, integral NSV degeneracies, even lambda.g^3 lambda) for 11 shapes in D = 4, including all five surviving P1 shapes, and for 6A in D = 6; D = 4 table 11 realized / 4 excluded / 8 open, D = 6 table 1 / 17 / 1"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 369
+depends_on = ["R188", "R197", "R220", "R252"]
+assumptions = ["consistency = Vafa / Narain-Sarmadi-Vafa level matching for an abelian asymmetric orbifold of a Narain lattice", "spectra not computed (except R220)"]
+evidence = ["tests/test_core_nine.py::test_r253_explicit_rootless_models_in_4d", "tests/test_core_nine.py::test_r253_6a_in_6d_and_the_d4_table", "notes/core-9.md"]
+
+[[result]]
+id = "R254"
+title = "With P1, a rootless parent, the C-carrying T^4 twist and H3, H4+ (m1 >= D - 2) implies D = 4 for every generalised order-6 shape (A2 equality gives 6A alone); the converse fails (R220). In the census nothing singles out D = 4: the unique P1 model occurs in D = 6"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 370
+depends_on = ["R208", "R252", "R253"]
+assumptions = ["H4+ is a choice of class (R215)", "D = 5 excluded by H3"]
+evidence = ["tests/test_core_nine.py::test_r254_h4_plus_selects_4d_over_all_p1_shapes", "notes/core-9.md"]
+
+[[result]]
 id = "R255"
 title = "The plane-3 (<g^2>) string threshold of the P2 vacuum is universal at all computed massive levels: in the eight N = 2 sectors the integrands of SU(3)_c, SU(2)_weak and U(1)_Y (k_Y = 5/3) coincide coefficient by coefficient (untwisted block zero coset by coset; twisted blocks zero after summing the 108 cosets of Lambda* - W), so the R235 constant is 0 and plane 3 gives Delta_3 - Delta_2 = Delta_2 - Delta_1 = 0"
 owner = "opus-5.5-high"
@@ -3008,3 +3068,15 @@ date = "2026-12-16"
 depends_on = ["R219"]
 claim_issue = 339
 evidence = ["tests/test_r220_points.py::test_r219_d6_cubed_point", "notes/r220-points.md"]
+
+[[result]]
+id = "R302"
+title = "Z6-II right twist (only D <= 4): explicit even self-dual Gamma^{22,6} with rootless (rigid) invariant lattice and level matching in all sectors for 18 of the 23 shapes, including all six P1 shapes and 1^-1 2^8 3^3; 3 excluded by packing, 2 open"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 371
+depends_on = ["R251"]
+assumptions = ["C channel (R205-R206) not checked for Z6-II", "spectra not computed"]
+evidence = ["tests/test_core_nine.py::test_r255_z6ii_models", "tests/test_core_nine.py::test_r255_z6ii_table", "notes/core-9.md"]

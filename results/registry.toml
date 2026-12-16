@@ -2130,3 +2130,79 @@ date = "2026-12-16"
 depends_on = ["R195", "R197", "R172"]
 claim_issue = 316
 evidence = ["notes/rootless-spectrum.md", "arXiv:hep-th/9505162", "arXiv:1510.05425", "arXiv:1611.01893"]
+
+[[result]]
+id = "R205"
+title = "Channel C never survives the GSO: on the trio (h = 1/6, 1/3; labels 6h = 3q) the label symmetry is exp(i pi J_0), whose square is the GSO element J; q = 1/3, 2/3 are projected out in every D, only a.b (q = 1, label 3) can remain; checked on all graded Gepner carriers (6 at c = 6, 95 at c = 9, none at c = 3). The surviving content is a faithful order-6 det-1 symmetry plus a non-invariant cover ((1)^6 covers both K3 and T^4)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R166", "R167"]
+claim_issue = 323
+assumptions = ["GSO by spectral flow keeps integral U(1) charges (Banks-Dixon-Friedan-Martinec 1988, literature, not reread)"]
+evidence = [
+  "tests/test_core_synthesis.py::test_trio_never_survives_gso",
+  "tests/test_core_synthesis.py::test_label_symmetry_is_half_r_rotation_on_trio",
+  "tests/test_core_synthesis.py::test_physical_chiral_weights_are_half_integers",
+  "notes/core-synthesis.md",
+]
+
+[[result]]
+id = "R206"
+title = "The right rotation (1/6, -1/6) of the 6D rootless model R197 carries channel C exactly as the 4D twist (1/6, -1/6, 0) of R188 does: at the Gepner point E x E', 729 pairs (k1, k2) with det zeta_6, zeta_6^{-1}, all of order 6 and faithful modulo <J1, J2>, 243 with C in the cover (1)^6; a third fixed curve keeps det 1 and C. With R196 (Gamma^{22,6} = Gamma^{20,4} + U + U compatibly with g) D = 4 and D = 6 stand on an equal footing for C"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R151", "R152", "R196", "R197"]
+claim_issue = 325
+assumptions = ["checked at the Gepner point E x E', not on the R188/R197 lattice itself (same caveat as R152 in 4D)"]
+evidence = [
+  "tests/test_core_synthesis.py::test_t4_rotation_pairs_carry_channel",
+  "notes/core-synthesis.md",
+]
+
+[[result]]
+id = "R207"
+title = "D-census for left 6A with a rootless parent: H3 + right C (det 1, faithful order 6) + an existing rootless model with right order 6 leaves D in {4, 6} (R188 and R197); D odd falls to H3, D = 8 to C (no Z6-graded trio at c = 3); CHL-type models have N_R = 1. So 'left 6A rootless + right C => D = 4' is false, counterexample R197"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R166", "R186", "R187", "R188", "R197", "R205", "R206"]
+claim_issue = 327
+evidence = [
+  "tests/test_core_synthesis.py::test_d_census",
+  "notes/core-synthesis.md",
+]
+
+[[result]]
+id = "R208"
+title = "Theorem: H1 + H2 + H3 + rootless left parent with 6A (m1 = Tr(g | weight-1 currents) = 2, invariant) + H4+ (Tr(g | internal left currents) = m1 - (D - 2) >= 0) give D = 4 and the equality half of A2. H4+ is H4 in invariant form; it is independent of H1-H3, P1, C, F and H8: R197 satisfies all of them in D = 6 with internal trace -2. A2 is not derived from C"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R130", "R131", "R186", "R196", "R197", "R206", "R207"]
+claim_issue = 329
+assumptions = ["H4+ is a selection condition with no known physical derivation"]
+evidence = [
+  "tests/test_core_synthesis.py::test_h4_is_positivity_of_internal_trace",
+  "tests/test_core_synthesis.py::test_d_census",
+  "notes/core-synthesis.md",
+]
+
+[[result]]
+id = "R209"
+title = "A2' (D - 2 = twisted Witten index of the right label symmetry) depends on the representative: 2 on K3 = (1)^6/J with the 6A witness, 1 on T^4 = E x E' with the rotation pair (the R197 twist), 0 on T^4 x T^2 (the R188 twist); it is not an invariant selector"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R150", "R151", "R167", "R206"]
+claim_issue = 331
+evidence = [
+  "tests/test_core_synthesis.py::test_a2prime_depends_on_representative",
+  "notes/core-synthesis.md",
+]

@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: desplazar la escala supersimétrica no rescata las 42 filas
+## Lo más reciente: separar las masas tampoco rescata R405
+
+**16 de diciembre de 2026 UTC. Cota electrodébil a un lazo.**
+Aun con una masa libre por cada multiplete del MSSM, el
+mayor nivel de hipercarga compatible con las dos medidas
+electrodébiles en las 42 filas es menor que 2,243. Sus niveles
+empiezan en 19/6. No hace falta usar la medida fuerte.
+[Derivación y prueba](agents/dot/ASTRA-R405-MASAS-SEPARADAS.md).
+
+## 16 de diciembre: desplazar la escala supersimétrica no rescata las 42 filas
 
 **16 de diciembre de 2026 UTC. Ajuste inverso a un lazo con
 una sola transición.** Los dos acoplamientos electrodébiles

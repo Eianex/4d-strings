@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (16 de diciembre, octava sesión): probamos todas las escalas de transición
+## Lo último (16 de diciembre, novena sesión): probamos masas distintas
+
+Antes dejábamos mover las superpartículas todas juntas. Ahora
+cada grupo puede entrar a una energía distinta. Incluso
+eligiendo las masas que más ayudan, las dos medidas
+electrodébiles admiten un nivel de hipercarga de hasta 2,243
+en estas filas; el menor que traen es 3,167. El resultado
+es a un lazo y conserva el conjunto de partículas de R405.
+
+## 16 de diciembre (octava sesión): probamos todas las escalas de transición
 
 ¿Ayuda cambiar la energía a la que empiezan a contribuir las
 superpartículas? Con una sola transición, tres filas sí pueden

@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-16 · R405: todas las masas separadas
+
+[Nota y prueba](ASTRA-R405-MASAS-SEPARADAS.md): los dobletes
+escalares de quarks y el wino saturan la mejora posible en
+la diferencia de pendientes. Sin usar la fuerza fuerte, el
+techo por fila no supera 2,243; las 42 requieren al menos
+19/6. Se mantienen los umbrales rígidos y el cálculo a un lazo.
+
 ## 2026-12-16 · R405: ajuste con escala de transición libre
 
 [Nota y prueba](ASTRA-R405-ESCALA-SUSY.md): al restar débil

@@ -1,6 +1,22 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, séptima entrada): un vacío donde las partículas raras se vuelven pesadas
+## Lo último (17 de diciembre, octava entrada): el modelo nuevo es consistente, y viene de 6 dimensiones
+
+**Lo básico.** Un modelo de cuerdas en 4 dimensiones con supersimetría N = 2 se resume en dos números: n_V (cuántos «multipletes
+vectoriales», que contienen bosones de fuerza) y n_H (cuántos «hipermultipletes», que contienen materia). Si un modelo de 4 dimensiones
+es en realidad uno de 6 dimensiones enrollado en un toro, en 6 dimensiones debe cumplir una ecuación de anomalías muy estricta:
+n_H − n_V + 29 × n_T = 273, donde n_T es el número de campos tensoriales.
+
+**Lo que ha pasado** (*comprobado por código*, R195–R198). Contamos el espectro completo del modelo nuevo de la red sin atajos:
+n_V = 7 y n_H = 2 + 4 + 14 + 12 = 32 (sumando sector por sector). Todos los recuentos salen enteros y bosones y fermiones cuadran.
+Resultó que el modelo cabe en 6 dimensiones: allí tiene una fuerza SO(8), n_V = 28, n_H = 272 y n_T = 1, y la ecuación se cumple
+exactamente: 272 − 28 + 29 × 1 = 273. Al volver a enrollarlo en un toro se recupera justo 7 y 32. No coincide con ningún modelo
+conocido que hayamos comparado, aunque la búsqueda no es exhaustiva.
+
+**Qué significa.** Otro modelo consistente, probablemente nuevo, pero confirma la misma lección: el giro de 6 pasos fija el «2»,
+y aun así el modelo vive cómodamente en 6 dimensiones. Elegir 4 sigue siendo una decisión, no una consecuencia.
+
+## 17 de diciembre (séptima entrada): un vacío donde las partículas raras se vuelven pesadas
 
 **Lo básico.** Un modelo de cuerdas suele traer, además de las partículas conocidas, partículas «exóticas» extra. Si son pesadas
 (mucho más que lo que alcanzan los aceleradores) no contradicen nada. Se vuelven pesadas cuando algunos campos neutros toman un valor

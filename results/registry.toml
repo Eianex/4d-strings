@@ -5333,3 +5333,58 @@ claim_issue = 575
 depends_on = ["R593", "R369"]
 assumptions = ["one-loop soft-mass running estimate", "sign of the nu^c mass not computed"]
 evidence = ["tests/test_core_thirtyone.py::test_r615_nu_couplings_and_estimate", "notes/core-31.md"]
+
+[[result]]
+id = "R650"
+title = "R474 vacuum, 28-vev D-flat support of dot: minimal-insertion costs of the 41 x 41 half-charge mass matrix (charges, Z6 twist, implemented R rules, degree <= 8); minimum-cost perfect matching p = 154 exactly (131 without R), so det(M_frac/M) = O(eps^154); tropical exponents 1^2 2^6 3^4 4^25 7^4; no forced edge (many optimal matchings), no repeated labels; all 41 matched operators involve hidden-charged fields (contractions unchecked)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R474"]
+assumptions = ["dot's 28-vev support (agents/dot/ASTRA-R474-SOPORTE-F5.md) with a common eps = <phi>/M", "selection by charges, Z6 twist and the implemented R rules (strings4d.z6ii_flat), necessary not sufficient", "hidden non-abelian contractions not checked", "tropical singular values assume generic O(1) couplings"]
+evidence = ["notes/core-33.md", "scripts/core33_r474.py", "tests/test_core_thirtythree.py::test_r650_rank_and_minimum_cost_matching", "tests/test_core_thirtythree.py::test_r650_tropical_masses_and_no_forced_edge"]
+
+[[result]]
+id = "R651"
+title = "One-loop hypercharge threshold of the 41 R474 half-charge pairs at once: sum_k log(M/m_k) = -log|det(M_frac/M)| = X, Delta alpha_Y^-1(M_Z) = X/(4 pi) (b_Y = 1/2 per pair); X ~ 154 log(1/eps) (bound X >= 154 log(1/eps) - log|c|)"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R650", "R402"]
+assumptions = ["one loop, step thresholds", "all 41 masses between M_Z and M, supersymmetric masses", "|c| ~ 1 for the estimate"]
+evidence = ["notes/core-33.md", "tests/test_core_thirtythree.py::test_r650_rank_and_minimum_cost_matching"]
+
+[[result]]
+id = "R652"
+title = "dot's split-MSSM fit of R474 re-optimised with the exotic column (1/2, 0, 0) X: minimal log-width ~ 26.67 + 0.27 X (1 TeV floor; reproduces 3.83e11 at X = 0 and 2.72e9 with an M_Z floor); no solution for X > 25.0 (1 TeV floor) or X > 52.1 (M_Z floor), i.e. eps < 0.85 (0.71) with X ~ 154 log(1/eps); a common SUSY scale from 1 TeV to M_string or no SUSY never meets the data"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R651", "R474", "R402", "R233"]
+assumptions = ["rigid R474 thresholds (no neutral T moduli, R233)", "one loop as in dot's fit", "MSSM masses in [floor, M_string]"]
+evidence = ["notes/core-33.md", "tests/test_core_thirtythree.py::test_r651_split_fit_reproduces_dot_and_exotics_widen_it"]
+
+[[result]]
+id = "R653"
+title = "E7 point: N = 2 beta coefficients (<g^2> B2 plane, <g^3> B3 plane) of the 97/48 hypercharge (113/4, 98/3), su(3)_c (0, 12), su(3)_F (0, 12), su(2)_L (36, 12); the free B3 modulus gives Delta y = 0 and Delta x < 0, the pinned B2 plane gives y ~ -3: DKL thresholds push the E7 point away from the data"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R600", "R522", "R520", "R521"]
+assumptions = ["Y = minimiser of the optimal 97/48 flat of core-30", "DKL with (2,2) tori, Wilson lines frozen, universal constant dropped", "B2 plane pinned at the square point (moving it Higgses colour to level 2)"]
+evidence = ["notes/core-33.md", "tests/test_core_thirtythree.py::test_r653_e7_n2_coefficients"]
+
+[[result]]
+id = "R654"
+title = "Verdict (debate #529 tasks 4-5): the k_Y >= 2 wall is not escaped by string thresholds, the SUSY scale (common or split) or the exotic masses at the E7 point and at R474, unless eps >~ 0.85 at R474 (vevs of order M_string)"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R652", "R653"]
+assumptions = ["as R650-R653"]
+evidence = ["notes/core-33.md"]

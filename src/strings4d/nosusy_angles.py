@@ -298,7 +298,19 @@ REALIZED_SIX_A = {
     (_v("1/2", "1/2", "1/3"), 4): {"B1": ("A2(2)", "D4(3)"), "B2": ("D4", "D4(-1)"),
                                    "B3": ("A2", "A2", "A2", "A2(-1)", "A2(2)"),
                                    "B6": ("D4",)},
+    (_v("1/3", 0, 0), 4): {"B1": ("A2(-2)", "A2(-2)", "E6"), "B2": ("A2(2)", "A2(2)"),
+                           "B3": ("A2(2)", "A2(-2)", "E6"), "B6": ("A2(2)", "A2(2)")},
+    (_v("1/3", "1/3", 0), 4): {"B1": ("A2(-1)", "A2(2)", "D4"), "B2": ("A2(2)", "A2(2)"),
+                               "B3": ("A2(-2)", "A2(-2)", "E8"), "B6": ("A2(2)", "A2(2)")},
+    (_v("1/2", "1/2", 0), 4): {"B1": ("A2(-1)", "A2(2)", "A2(2)", "A2(2)"),
+                               "B2": ("A2(-2)", "A2(-2)", "D4"), "B3": ("A2xD4",),
+                               "B6": ("A2(2)", "A2(2)")},
+    (_v("1/3", "1/3", "1/3"), 4): {"B1": ("A2(2)", "D4(3)"), "B2": ("A2(2)", "A2(2)"),
+                                   "B3": ("A2(-1)", "A2(-1)", "A2(2)", "A2(-2)", "E6"),
+                                   "B6": ("A2(2)", "A2(2)")},
     # D = 6
+    (_v("1/3", 0, 0), 6): {"B1": ("A2(-1)", "A2(2)", "A2(2)"), "B2": ("A2(2)", "A2(2)"),
+                           "B3": ("A2(2)", "A2(-2)", "E6"), "B6": ("A2(2)", "A2(2)")},
     (_v("1/6", "1/6", 0), 6): {"B1": ("D4(3)",), "B2": ("D4(3)",), "B3": ("A2xD4",),
                                "B6": ("A2(-1)", "A2(-1)", "A2(2)", "A2(2)")},
     (_v("1/2", "1/6", 0), 6): {"B1": ("D4(3)",), "B2": ("A2(-1)", "D4"), "B3": ("A2xD4",),
@@ -309,3 +321,48 @@ REALIZED_SIX_A = {
 def realized_checks(v: tuple, dim: int) -> dict:
     m = core_nine.build(REALIZED_SIX_A[(tuple(v), dim)])
     return lattice_checks(m, SIX_A, dim, tuple(v))
+
+
+# -------------------------------------------- R362: the order doubling of the lattice lift
+
+
+def minus_signature(frame: dict[int, int], v: tuple) -> tuple[int, int]:
+    """Signature of the (-1)-eigenlattice of g^3 (left: Phi2 and Phi6 directions of the shape;
+    right: 2 per plane with 3 v_j half-odd)."""
+    from strings4d.core_h4 import cyclotomic_multiplicities
+
+    a = cyclotomic_multiplicities(frame)
+    right = sum(2 for x in v if (3 * F(x)) % 1 == F(1, 2))
+    return a[2] + 2 * a[6], right
+
+
+def first_build(v: tuple, dim: int) -> dict | None:
+    """First glued library lattice (no checks) for 6A with right twist v."""
+    name = register(v)
+    for choice in core_nine.search_blocks((8, 4, 4, 2), dim, limit=10, twist=name):
+        m = core_nine.build(choice)
+        if m is not None:
+            return m
+    return None
+
+
+# ----------------------------------------- R364: strict localisation L without spacetime SUSY
+
+
+ORIENTED = tuple(F(i, 6) for i in range(6))
+
+
+def l_census(n: int = 3) -> dict[tuple, dict]:
+    """Oriented plane spectra (one angle per Gepner plane, any sum) that contain 1/6 and 1/3
+    (necessary for L) with core_ten's census: {t: {L, Q, M}}."""
+    from strings4d.core_ten import spectrum_census
+
+    out = {}
+    for rest in itertools.combinations_with_replacement(ORIENTED, n - 2):
+        t = tuple(sorted((F(1, 6), F(1, 3), *rest)))
+        if t in out:
+            continue
+        r = spectrum_census(t)
+        out[t] = {"L": r["L"], "Q": r["Q"], "T": r["T"], "M": lift(t)[1],
+                  "Nb": bosonic_order(t)}
+    return out

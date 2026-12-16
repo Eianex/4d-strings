@@ -1,6 +1,25 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, sexta entrada): cierre de los modelos con «líneas de Wilson»
+## Lo último (17 de diciembre): K3 por un toro, un supuesto cerrado y un resultado negativo honesto
+
+**Lo básico.** Para que la cuerda viva en 4 dimensiones, la parte interna tiene que «pesar» lo mismo que 6 dimensiones extra (en
+unidades de la cuerda: c = 9). La superficie K3 aporta 4 de esas 6 (c = 6), así que falta un trozo de 2 dimensiones, un toro (c = 3).
+El toro elegido es el hexagonal, el más simétrico, como un panal de abejas.
+
+**Lo que ha pasado** (*comprobado por código*, R150–R153).
+- **Supuesto cerrado.** El punto especial de K3 construido con seis copias del acoplamiento cúbico X³ tiene exactamente la simetría de
+  6 pasos que necesitamos: las dos funciones coinciden término a término. Lo que antes era un supuesto ahora está comprobado.
+- **El resultado negativo.** Nuestra regla «D − 2 = número de estados torcidos de mínima energía» funciona sobre K3 (da 2, y 2 + 2 = 4).
+  Pero sobre el conjunto completo K3 × toro, si se conserva la supersimetría, el recuento da 0, no 2. Para que siga dando 4 hay que
+  contar solo sobre el trozo K3: es otra elección, no una deducción.
+- **La versión que sí encaja:** un giro concreto de K3 × toro que respeta todas las comprobaciones de nivel más bajo y deja el canal
+  de peso 1/6. Falta comprobar la consistencia completa.
+- **Honestidad:** el lado izquierdo de nuestra cadena es un modelo ya conocido (llamado CHL de orden 6). Lo nuevo es el cálculo
+  explícito y el resultado negativo.
+
+**Qué significa.** El camino por K3 sigue vivo pero no demuestra por sí solo el 4: hay que explicar por qué solo cuenta el trozo K3.
+
+## 16 de diciembre (sexta entrada): cierre de los modelos con «líneas de Wilson»
 
 **Lo básico.** Una línea de Wilson es un «hilo» de campo gauge enrollado en una dimensión extra; al dar la vuelta, rompe una simetría
 grande en otras más pequeñas, como el Modelo Estándar SU(3) × SU(2) × U(1). Llevábamos días revisando 15 modelos de este tipo con 3

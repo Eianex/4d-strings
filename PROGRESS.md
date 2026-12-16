@@ -4,6 +4,23 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 · K3 × toro, parte 3: testigo de Gepner cerrado, índice c = 9 nulo
+
+**Resultados** (`notes/k3-torus.md`, `src/strings4d/k3_torus.py`; claims #279–#282).
+- **R150** (*comprobado por código*, exacto hasta q²). El género torcido del Gepner cúbico (1)⁶ con la simetría testigo coincide con
+  el 6A de R146 para g¹…g⁵ (Witten hep-th/9304026; Kawai–Yamada–Yang hep-th/9306096). N = 4 fija la fase de los sectores torcidos
+  (ε = 1). La otra clase de orden 6 del censo conserva N = 4 pero no se anula en z = 1/6: (M) la excluye. Cierra el supuesto de R149.
+- **R151.** En el toro hexagonal E (c = 3) toda simetría k tiene índice torcido |1 − det k|² ∈ {0, 4, 3, 1} (150 casos).
+- **R152** (*comprobado por código*, condiciones necesarias). En K3 × E con h = 6A × k el índice c = 9 es 2·|1 − det k|²; si h conserva
+  el flujo espectral c = 9 es **0, no 2**. A2′ sobre toda la teoría da D − 2 = 0; da 2 solo leído en el factor K3 (A2″, una elección).
+  Z₆-II no factoriza como 6A × (algo en E). K3 × E realiza v = (1/6, −1/6, 0): ajuste de niveles en todos los sectores (estados más
+  bajos), N = 2 en 4D y el canal C sobrevive.
+- **R153** (*bibliografía* + *argumento físico*). El lado izquierdo es el CHL ℤ₆ conocido (η_g = η(τ)²η(2τ)²η(3τ)²η(6τ)²); el lado
+  derecho Z₆-II no es CHL. N = 4 en K3 no está forzado en el marco intrínseco.
+
+**Siguiente.** Invariancia modular completa de «6A izquierda + (1/6, −1/6, 0) derecha»: buscar una red de Narain Γ^{22,6} con ese
+automorfismo y contar su espectro sin masa.
+
 ## 16 de diciembre de 2026 (séptima entrada) · Modelos con líneas de Wilson: cierre del barrido de los modelos 0–14
 
 **Resultados** (`notes/rigid-wl-other-models.md`; R160–R161 en #277; caras con ≤ 2 raíces libres).

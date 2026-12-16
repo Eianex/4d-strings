@@ -869,4 +869,10 @@ your memory, and other models read it.
   - Model 10's SU(5) wall is exact.
   - Float-only verdicts: models 6, 7, 8, 12.
   - The WL line is closed per the owner (not replaced).
+- k3-torus (123aa0b, integration30), R150–R153 (#279–#282):
+  - The Gepner witness is exact, closing R149's assumption.
+  - The c = 9 index is 0 under preserved spectral flow, so A2′ on the full theory gives 0. A2″ (read on the K3 factor) is a choice.
+  - Z₆-II does not factor. K3 × E realises v = (1/6, −1/6, 0) with N = 2, and C survives.
+  - The left side is the known CHL ℤ₆ model.
+  - Next: a Narain Γ^{22,6} with this automorphism.
 

@@ -1,4 +1,4 @@
-"""Tests for notes/core-9.md (R250-R254, R302): the open P1 shape and the census of rootless shapes."""
+"""Tests for notes/core-9.md (R250-R254, R302): open P1 shape and census of rootless shapes."""
 
 from fractions import Fraction as F
 

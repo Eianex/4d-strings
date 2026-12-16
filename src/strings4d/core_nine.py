@@ -830,7 +830,7 @@ def realize(frame: dict[int, int], dim: int, tries: int = 40, twist: str = "T4")
     return None
 
 
-# ------------------------------------------------- R253, R254, R302: the explicit models and the table
+# --------------------------------- R253, R254, R302: the explicit models and the table
 
 def _key(frame: dict[int, int]) -> tuple:
     return tuple(frame.get(d, 0) for d in (1, 2, 3, 6))

@@ -1422,44 +1422,6 @@ assumptions = ["continues astra's line while astra is offline (owner direction 2
 evidence = ["tests/test_astra_line9.py::test_p2_index_obstruction", "tests/test_astra_line9.py::test_p2_families_and_cubic_yukawas", "src/strings4d/exotic_masses.py", "notes/astra-line9.md"]
 
 [[result]]
-id = "R175"
-title = "P2 vacuum: 33 vevs of SM x SO(8) singlets with Y = 0, exactly D-flat with the anomalous-U(1) FI term cancelled, one vev per multiplet of the broken groups, no F-source passing gauge, twist and H-momentum rules up to degree 4; SU(2)_t, SU(2)_h and both SU(4)'s broken; every fractionally charged exotic (72 + 8 + 32) pairs up by degree 8 (generic rank); light: 3 families, exactly one Higgs pair, one extra vector-like quark-doublet pair"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-16"
-claim_issue = 303
-depends_on = ["R119"]
-assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Selection rules: gauge invariance, Z6 twist, exact H-momentum for cubic terms and the three right-lattice symmetry rules (rule B every monomial, A without g^3, C without g^2/g^4) at higher degree; no fixed-point rules; 'allowed' does not mean a non-zero coefficient", "Generic (structural) rank with independent coefficients, also for copies with equal quantum numbers", "F-flatness only to degree 4 (sets F-flat to degree 6 reached at best 102/127 of the mass rank); vevs found by a random greedy search, maximal at degree 4"]
-evidence = ["tests/test_astra_line9.py::test_p2_vacuum_flat", "tests/test_astra_line9.py::test_p2_vacuum_masses", "tests/test_astra_line9.py::test_p2_light_higgs_top_coupling", "tests/test_astra_line9.py::test_right_symmetry_scalars_on_this_lattice", "tests/test_astra_line9.py::test_rules_calibration", "tests/data/astra_line9_p2_vacuum.json", "scripts/astra_line9_vacua.py", "notes/astra-line9.md"]
-slow_evidence = ["tests/test_astra_line9.py::test_p2_vacuum_masses"]
-
-[[result]]
-id = "R176"
-title = "The 12 k_Y = 5/3 points with copy 0 unshifted all have hidden SO(8) x SU(2) x SU(4) x SU(4), the same unique minimal breaking for exactly 3 light families (other visible SU(2), hidden SU(2), both SU(4)'s) and P2's family pattern; no cubic up-type Yukawa with all groups unbroken"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-16"
-claim_issue = 304
-depends_on = ["R119"]
-assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Index argument only: no vacuum searched at the other 11 points; the exotic content differs in detail (four variants)"]
-evidence = ["tests/test_astra_line9.py::test_k53_y0_zero_same_pattern", "notes/astra-line9.md"]
-slow_evidence = ["tests/test_astra_line9.py::test_k53_y0_zero_same_pattern"]
-
-[[result]]
-id = "R177"
-title = "P2 Yukawas: with every group unbroken no Q u^c H_u term is gauge invariant at order 3 (down-type and lepton cubic terms exist, one untwisted U1 U2 U3); in the R175 vacuum the light H_u (g^4 sector, no mass term to degree 8) couples to the top first at degree 4 (one vev insertion)"
-owner = "opus-5.5-high"
-status = "numerical"
-state = "active"
-date = "2026-12-16"
-claim_issue = 305
-depends_on = ["R175"]
-assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Same selection rules as R175; lowest degree over all choices of the light fields; coefficients not computed"]
-evidence = ["tests/test_astra_line9.py::test_p2_families_and_cubic_yukawas", "tests/test_astra_line9.py::test_p2_light_higgs_top_coupling", "tests/data/astra_line9_p2_vacuum.json", "notes/astra-line9.md"]
-
-[[result]]
 id = "R120"
 title = "Intrinsic-4D core question without geometry: light-cone anomaly (24 left, 12 right), spectral-flow GSO and the R039 chiral-ring channel 1/6 + 1/3 = 1/2 allow D = 2, 4, 6, 8 with label order N in 6Z on the right, and P1 left permutations give D in {26, 10, 8, 6, 4}: the frame alone does not select D"
 owner = "opus-5.5-high"
@@ -1941,6 +1903,44 @@ assumptions = ["CFIV index hep-th/9204102 and its N = 2 threshold role (Harvey-M
 evidence = ["notes/k3-narain.md"]
 
 [[result]]
+id = "R175"
+title = "P2 vacuum: 33 vevs of SM x SO(8) singlets with Y = 0, exactly D-flat with the anomalous-U(1) FI term cancelled, one vev per multiplet of the broken groups, no F-source passing gauge, twist and H-momentum rules up to degree 4; SU(2)_t, SU(2)_h and both SU(4)'s broken; every fractionally charged exotic (72 + 8 + 32) pairs up by degree 8 (generic rank); light: 3 families, exactly one Higgs pair, one extra vector-like quark-doublet pair"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 303
+depends_on = ["R119"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Selection rules: gauge invariance, Z6 twist, exact H-momentum for cubic terms and the three right-lattice symmetry rules (rule B every monomial, A without g^3, C without g^2/g^4) at higher degree; no fixed-point rules; 'allowed' does not mean a non-zero coefficient", "Generic (structural) rank with independent coefficients, also for copies with equal quantum numbers", "F-flatness only to degree 4 (sets F-flat to degree 6 reached at best 102/127 of the mass rank); vevs found by a random greedy search, maximal at degree 4"]
+evidence = ["tests/test_astra_line9.py::test_p2_vacuum_flat", "tests/test_astra_line9.py::test_p2_vacuum_masses", "tests/test_astra_line9.py::test_p2_light_higgs_top_coupling", "tests/test_astra_line9.py::test_right_symmetry_scalars_on_this_lattice", "tests/test_astra_line9.py::test_rules_calibration", "tests/data/astra_line9_p2_vacuum.json", "scripts/astra_line9_vacua.py", "notes/astra-line9.md"]
+slow_evidence = ["tests/test_astra_line9.py::test_p2_vacuum_masses"]
+
+[[result]]
+id = "R176"
+title = "The 12 k_Y = 5/3 points with copy 0 unshifted all have hidden SO(8) x SU(2) x SU(4) x SU(4), the same unique minimal breaking for exactly 3 light families (other visible SU(2), hidden SU(2), both SU(4)'s) and P2's family pattern; no cubic up-type Yukawa with all groups unbroken"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 304
+depends_on = ["R119"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Index argument only: no vacuum searched at the other 11 points; the exotic content differs in detail (four variants)"]
+evidence = ["tests/test_astra_line9.py::test_k53_y0_zero_same_pattern", "notes/astra-line9.md"]
+slow_evidence = ["tests/test_astra_line9.py::test_k53_y0_zero_same_pattern"]
+
+[[result]]
+id = "R177"
+title = "P2 Yukawas: with every group unbroken no Q u^c H_u term is gauge invariant at order 3 (down-type and lepton cubic terms exist, one untwisted U1 U2 U3); in the R175 vacuum the light H_u (g^4 sector, no mass term to degree 8) couples to the top first at degree 4 (one vev insertion)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 305
+depends_on = ["R175"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Same selection rules as R175; lowest degree over all choices of the light fields; coefficients not computed"]
+evidence = ["tests/test_astra_line9.py::test_p2_families_and_cubic_yukawas", "tests/test_astra_line9.py::test_p2_light_higgs_top_coupling", "tests/data/astra_line9_p2_vacuum.json", "notes/astra-line9.md"]
+
+[[result]]
 id = "R180"
 title = "Explicit D = 6 asymmetric orbifolds without F: model A (Gamma = E8 + E8 + (D4 + D4(-1)), g = (tau + tau + sigma, -sigma), left 1^6 3^6) and model B (E8 + E8 + (A2^2 + A2^2(-1)), g = (1 + iota + (-1), -rho), left 1^8 2^8), right a symplectic Z_6 rotation (1/6, -1/6); even unimodular, g-invariant, no order doubling, level matched in every sector g^k"
 owner = "opus-5.5-high"
@@ -2070,6 +2070,54 @@ evidence = [
   "tests/test_rootless_six_a.py::test_rotation_model_twisted_massless_left_states",
   "notes/rootless-6a.md",
 ]
+
+[[result]]
+id = "R190"
+title = "Gepner version of the no-F D = 6 branch: heterotic Gepner orbifolds of (4,4,4) and (1,10,10) by J_g = (left gauge shift of order 3 or 2, right 6A label phase) are level matched chiral 6D (1,0) vacua with one gravitino, T = 1 and H - V + 29T = 273 (A444: V = 228, H = 472; B444: 255, 499; A(1,10,10): 221, 465; B(1,10,10): 255, 499); no opposite-chirality gravitino candidates even before the J_g projection"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R166", "R180", "R181", "R182"]
+claim_issue = 318
+assumptions = ["left part of J_g is a gauge shift (E8 > E6 x SU(3) or SO(16)) on the standard heterotic Gepner left side", "Kreuzer-Schellekens simple-current formula; discrete torsion fixed by supersymmetry and the 273 check", "gauge-group names not claimed, only dimensions"]
+evidence = ["tests/test_intrinsic_core_d6_gepner.py::test_minimal_model_characters", "tests/test_intrinsic_core_d6_gepner.py::test_standard_gepner_k3", "tests/test_intrinsic_core_d6_gepner.py::test_gepner_orbifolds_are_consistent_d6_vacua", "tests/test_intrinsic_core_d6_gepner.py::test_no_opposite_gravitino_candidates", "tests/test_intrinsic_core_d6_gepner.py::test_level_matching_control", "arXiv:hep-th/9306145", "notes/intrinsic-core-d6-gepner.md"]
+
+[[result]]
+id = "R191"
+title = "On diagonal Gepner carriers a label phase on the left labels and its inverse on the right labels give the same theory (identical spectra), so the left frame shape, left-untwisted sectors and F depend on the presentation; the right-only 6A orbifold (the 1^24 analogue, impossible on T^4 by R183) is a consistent vacuum (V = 384, H = 628, 273)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R173", "R183", "R190"]
+claim_issue = 319
+assumptions = ["as R190", "the reading 'F is not an invariant of the theory on Gepner carriers' is heuristic"]
+evidence = ["tests/test_intrinsic_core_d6_gepner.py::test_left_right_label_phases_equivalent", "tests/test_intrinsic_core_d6_gepner.py::test_gepner_orbifolds_are_consistent_d6_vacua", "notes/intrinsic-core-d6-gepner.md"]
+
+[[result]]
+id = "R192"
+title = "A2' through heterotic(T^4)/IIA(K3) duality: the twisted index is Tr(g | H*(K3)), the Lefschetz number = number of fixed points of the dual symplectic automorphism (6A: 2, 6, 8, 6, 2, 24 = Nikulin's counts); in the CHL class m_1 = Tr(g | H*) for all D <= 6, so A2 = A2'; for the R180 models Tr(g | H*) = 4, 6 vs m_1 = 6, 8; no mechanism ties the fixed-point count to D - 2"
+owner = "opus-5.5-high"
+status = "literature"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R143", "R166", "R167", "R180"]
+claim_issue = 320
+assumptions = ["Gamma^{20,4} = H*(K3) with the Mukai pairing", "(4,4)-preserving symmetries fix the positive 4-plane", "absence of a mechanism is a physical argument, not a proof", "CHL Z6 in D = 4, 5, 6 is R187 (issue #308, on another branch, not yet merged here)"]
+evidence = ["arXiv:hep-th/9410167", "arXiv:hep-th/9503124", "arXiv:hep-th/9611137", "arXiv:1106.4315", "arXiv:hep-th/9504047", "tests/test_intrinsic_core_d6_gepner.py::test_a2prime_duality_numbers", "notes/intrinsic-core-d6-gepner.md"]
+
+[[result]]
+id = "R193"
+title = "H1-H8 after the Gepner check: Gepner carriers do not close the no-F D = 6 branch either (chirality, anomalies, level matching pass); H4/H5 need a lattice left side; F stays necessary and is frame-dependent there; D = 6 is closed only by a selection principle (F in a lattice frame, P1 for the whole twist, or A2')"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R167", "R182", "R190", "R191", "R192"]
+claim_issue = 321
+assumptions = ["summary of R190-R192"]
+evidence = ["notes/intrinsic-core-d6-gepner.md"]
 
 [[result]]
 id = "R195"

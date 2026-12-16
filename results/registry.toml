@@ -3721,6 +3721,68 @@ assumptions = ["L is frame-dependent (R315)", "M = Nb is natural but not a consi
 evidence = ["tests/test_nosusy_angles.py::test_r364_l_without_susy", "notes/nosusy-angles.md"]
 
 [[result]]
+id = "R365"
+title = "Spin lifts of the right twist: for Z6-II every lift of g (also g (-1)^F) keeps a 4D supercharge (the -1/2 plane absorbs (-1)^F), so no cyclic orbifold breaks SUSY in 6A x Z6-II; for Z6-I and the T4 twist g (-1)^F keeps none"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 437
+depends_on = ["R302", "R340", "R341"]
+assumptions = ["core_twelve GSO convention (R spinors with an odd number of minus signs)", "untwisted supercharges only; twisted gravitini treated in R368/R369"]
+evidence = ["tests/test_nosusy_tachyon.py::test_r365_spin_lifts", "notes/nosusy-tachyon.md"]
+
+[[result]]
+id = "R366"
+title = "6A x Z6-I orbifolded by g (-1)^F (order 6) is consistent and N = 0 with one complex tachyon in theta (level -1/6); every order-6 shift in B1 is trivial (in B1*) or breaks level matching, so every order-6 cyclic N = 0 version is tachyonic; massless n_B - n_F = 0"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 438
+depends_on = ["R317", "R341", "R365"]
+assumptions = ["Vafa / Narain-Sarmadi-Vafa level matching (literature)", "theta-sector momenta B1* + delta"]
+evidence = ["tests/test_nosusy_tachyon.py::test_r366_right_levels", "tests/test_nosusy_tachyon.py::test_r366_z6i_order6_tachyon_and_shift_obstruction", "notes/nosusy-tachyon.md"]
+slow_evidence = ["tests/test_nosusy_tachyon.py::test_r368_massless_supertrace_slow"]
+
+[[result]]
+id = "R367"
+title = "The N = 0 lattice 6A x (1/2, 1/2, 1/3) in D = 4 (sibling line, flags R398) has a theta^2 / theta^4 tachyon (level -1/3, p = 0) that survives the projection ((9 - 3)/6 = 1) everywhere in moduli space; order-12 shifts remove the theta^2 candidate but always leave an unprojected one in theta^4 (open)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 439
+depends_on = ["R317", "R365"]
+assumptions = ["NSV degeneracy D_2 = 3", "Z(2, 0) = Z(2, 2) = Z(2, 4) on level-matched states", "order-12 projection in theta^4 not computed"]
+evidence = ["tests/test_nosusy_tachyon.py::test_r367_half_half_third_theta2_tachyon", "notes/nosusy-tachyon.md"]
+
+[[result]]
+id = "R368"
+title = "A tachyon-free N = 0 version of 6A x Z6-I in D = 4: the cyclic orbifold by g (-1)^F e(p.delta) of order 12 (delta in B1/12, delta^2 = 1/12 + 1/12 mod 1/6, 6 delta not in B1) is level-matched, consistent in the theta sectors, tachyon-free in every sector at every point of moduli space, without gravitino, rootless (B1 + 6 delta has no norm <= 2), with massless n_B - n_F = +48"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 440
+depends_on = ["R317", "R341", "R365", "R366"]
+assumptions = ["Vafa level matching of the generator suffices for cyclic asymmetric orbifolds (literature)", "Str Z(k, l) = 0 for pairs with a common supercharge; theta^3/theta^6/Z(0, 3) insertions computed by hand in code", "one-loop cosmological constant not computed (sign from boson excess is an idea to check)"]
+evidence = ["tests/test_nosusy_tachyon.py::test_r368_z12_theta_sectors_tachyon_free", "tests/test_nosusy_tachyon.py::test_r368_untwisted_insertion_crosscheck", "notes/nosusy-tachyon.md"]
+slow_evidence = ["tests/test_nosusy_tachyon.py::test_r368_massless_supertrace_slow"]
+
+[[result]]
+id = "R369"
+title = "6A x Z6-II needs Z6 x Z2 with h = (-1)^F e(p.delta): delta = 0 restores SUSY (twisted gravitino); of the 63 classes 2 delta in B1, 48 break level matching, 6 have tachyon candidates and 9 (delta^2 = 4) have none in any sector at a generic point (unprojected, purely left momenta)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 441
+depends_on = ["R302", "R317", "R365"]
+assumptions = ["generic point: purely left momenta P_k* + delta only", "projection with discrete torsion, p_R != 0 states and n_B - n_F open"]
+evidence = ["tests/test_nosusy_tachyon.py::test_r369_z6ii_times_z2", "notes/nosusy-tachyon.md"]
+
+[[result]]
 id = "R370"
 title = "Without superpartners (SM below M_S, MSSM above, heterotic matching at M_string = g 5.27e17 GeV, Delta_Y = 0) the needed thresholds keep their sign: for k_Y = 5/3, y = (Delta_3 - Delta_2)/4pi drops from 1.73 to 0.69 (one loop; 2.31 to 1.46 two loops) but x = (Delta_2 - Delta_Y)/4pi grows from 3.24 to 11.88 as M_S goes from 1 TeV to M_string; y > 0 for every M_S; pure SM gives sin^2 = 0.174, alpha_s = 2.27 without thresholds"
 owner = "opus-5.5-high"

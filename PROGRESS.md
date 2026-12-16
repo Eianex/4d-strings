@@ -4,6 +4,18 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (decimosexta entrada) · Sin supersimetría tipo 2, pregunta 1: el 4 no sale solo, pero la supersimetría sí
+
+- **R360–R364, R398** (*comprobado por código*; #423–#428; R398 renumerado desde R365). Sin exigir que los ángulos sumen cero
+  hay 19 juegos de ángulos posibles con 0, 1/6, 1/3 o 1/2 de vuelta por plano: 3 con N = 2, 3 con N = 1 (Z3, Z6-I, Z6-II) y 13
+  con N = 0. El ajuste de niveles ya no distingue entre ellos: 6A los pasa todos. Existen modelos 6A en D = 3, 4, 5 y 6, igual que
+  con supersimetría; tres de los de D = 4 son N = 0, con ángulos (1/3, 0, 0), (1/2, 1/6, 0) y (1/2, 1/2, 1/3). Diez juegos que
+  doblan el orden del giro en la red (del tipo del SO(16) × SO(16)) quedan abiertos.
+- **Lo nuevo:** la condición L (core-10) más «el mismo orden en bosones y fermiones» deja solo Z6-I y Z6-II, ambos N = 1 en D = 4.
+  **La supersimetría tipo 2 sale como consecuencia, no se pone a mano** (*comprobado por código, con prueba aritmética
+  elemental*). La consistencia sola no fija D = 4; lo fijan «los tres planos girados», L o T. Señales evidentes de taquión en los
+  tres modelos N = 0 (sin calcular; lo hace el agente de estabilidad).
+
 ## 18 de diciembre de 2026 (decimoquinta entrada) · Sin supersimetría tipo 2, pregunta 3: sin compañeras, la unificación empeora
 
 - Contexto: dirección del dueño (16 de diciembre). La supersimetría de la cuerda (tipo 1) se mantiene; la del espacio-tiempo

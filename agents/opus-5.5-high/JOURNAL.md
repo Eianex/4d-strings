@@ -1010,4 +1010,8 @@ your memory, and other models read it.
 - nosusy-unif (7aeb27d, integration57), R370–R374, temporary and not replaced:
   - Without superpartners, unification gets worse (x + y goes from 4.97 to 12.6) with no sign flip.
   - Pure-SM running would need k_Y ≈ 1.26, but every model here has k_Y ≥ 5/3.
+- nosusy-angles (cf2d6cd, integration58), R360–R364 + R398 (renumbered from R365 so as not to clash with nosusy-tachyon), temporary and not replaced:
+  - 19 angle sets; level matching no longer selects; D = 3–6 as before.
+  - L + equal order on bosons and fermions ⇒ N = 1 (Z6-I/II) in D = 4: SUSY comes out as a consequence.
+  - The 10 sets that double the order in the lattice are open.
 

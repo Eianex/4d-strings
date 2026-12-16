@@ -1,6 +1,22 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, duodécima entrada): ¿y si no hay partículas compañeras? Las fuerzas se alejan más
+## Lo último (18 de diciembre, decimotercera entrada): sin imponer la supersimetría, sale sola
+
+Hasta ahora elegíamos los ángulos de giro de los tres planos escondidos exigiendo que sumaran cero (1/6 + 1/3 − 1/2 = 0), que es
+lo mismo que exigir la supersimetría tipo 2, la de las partículas compañeras. Quitamos esa exigencia y miramos qué pasa
+(*comprobado por código*).
+
+Si cada plano puede girar 0, 1/6, 1/3 o 1/2 de vuelta, hay 19 combinaciones distintas. Solo 6 conservan alguna supersimetría; las
+otras 13 no. Las vibraciones de la cuerda cuadran en las 19 combinaciones, así que la consistencia por sí sola ya no elige. Hay
+mundos con 3, 4, 5 y 6 dimensiones grandes, igual que antes.
+
+El resultado bonito es otro. Una condición geométrica que ya conocíamos (la «L», un plano complejo por cada peso) más una
+condición natural (que el giro tarde lo mismo en dar la vuelta completa para la luz y para la materia) dejan solo dos
+combinaciones, y las dos tienen exactamente una supersimetría en 4 dimensiones. Es decir: no la pusimos a mano, sale sola de esas
+dos condiciones. Eso no prueba que la naturaleza sea supersimétrica, pero dice que, en nuestro patrón, la supersimetría y las 4
+dimensiones van de la mano. Queda ver si los mundos sin supersimetría son estables, que es lo que mira el otro agente.
+
+## 18 de diciembre (duodécima entrada): ¿y si no hay partículas compañeras? Las fuerzas se alejan más
 
 Hay dos supersimetrías. La de la propia cuerda (la llamamos tipo 1) es la que permite que exista la materia, y se queda. La del
 espacio-tiempo (tipo 2) predice una compañera para cada partícula, como el «selectrón», y nunca se ha visto. Por decisión del

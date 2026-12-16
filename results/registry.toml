@@ -3224,3 +3224,51 @@ claim_issue = 383
 depends_on = ["R252", "R253"]
 assumptions = ["class number one of D4 (literature)", "Kneser neighbour closure = genus (literature)"]
 evidence = ["tests/test_core_eleven.py::test_r313_three_open_4d_shapes_excluded", "notes/core-11.md"]
+
+[[result]]
+id = "R320"
+title = "Mass formula (Conway-Sloane, normalised and checked on 9 known genera) and the genus of E6 + A2^2 + D4 (rank 14, det 108): 46 classes, sum 1/|Aut| = mass, every class has roots and contains an A2"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 395
+depends_on = ["R310", "R313"]
+assumptions = ["Smith-Minkowski-Siegel mass formula in the Conway-Sloane form (literature)", "|Aut| from PARI qfauto and distinctness from PARI qfisom (scratch run)"]
+evidence = ["tests/test_core_thirteen.py::test_mass_formula_reproduces_known_genera", "tests/test_core_thirteen.py::test_jordan_signs_match_hand_computations", "tests/test_core_thirteen.py::test_r320_genus_of_e6_a2_a2_d4_is_complete_and_has_roots", "notes/core-13.md"]
+
+[[result]]
+id = "R321"
+title = "1^-11 2^13 3^1 6^1 has no rootless model in D = 4 (T^4 twist): B2 lies in the genus of R320 (x = 2) or is an index-2 sublattice of a class (x = 4), and every class contains an A2; D = 4 table 11 / 8 / 4"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 395
+depends_on = ["R252", "R253", "R313", "R320"]
+assumptions = ["rootless = no norm-2 vectors in the rigid blocks"]
+evidence = ["tests/test_core_thirteen.py::test_r321_shape_minus11_13_1_1_excluded", "tests/test_core_thirteen.py::test_r320_genus_of_e6_a2_a2_d4_is_complete_and_has_roots", "notes/core-13.md"]
+
+[[result]]
+id = "R322"
+title = "1^-5 2^10 3^-1 6^2 is not excluded by B2: B2 = C^perp in M/2M (C totally singular, M in the genus of E6 + A2^3, 6 classes, or E6 + E6, 3 classes); no rootless B2 for x = 2 or z = 2, rootless B2 exist for (x, z) = (4, 4) (det 1296) and (6, 4); the shape stays open, reduced to gluing"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 396
+depends_on = ["R252", "R313", "R320"]
+assumptions = ["mass formula (R320)", "k = 3 search run in scratch (the test repeats k = 1, 2)"]
+evidence = ["tests/test_core_thirteen.py::test_r322_shape_minus5_10_minus1_2_reduces_to_gluing", "tests/test_core_thirteen.py::test_r322_rootless_sublattice_search_controls", "notes/core-13.md"]
+
+[[result]]
+id = "R323"
+title = "The equal-spectrum pairs (3, 76) and (5, 252) of R312 are different orbifold data (different characteristic polynomial of g on Gamma) with isometric B1 (A2(-1) + A2(2); U + U + A2) and equal untwisted enhancement data; their equivalence as CFT families is open"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 397
+depends_on = ["R312"]
+assumptions = ["uniqueness of indefinite lattices in their genus, Nikulin 1.13.3 (literature)"]
+evidence = ["tests/test_core_thirteen.py::test_r323_equal_spectra_pairs_are_different_orbifold_data_with_equal_invariants", "notes/core-13.md"]

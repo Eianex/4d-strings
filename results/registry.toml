@@ -4556,3 +4556,65 @@ date = "2026-12-16"
 depends_on = ["R461", "R462", "R481", "R402"]
 assumptions = ["gauge-only two-loop terms (no top Yukawa: no net u^c)", "step thresholds, M_SUSY = 1 TeV, no string threshold corrections, net content light down to M_Z"]
 evidence = ["tests/test_core_twentyfour.py::test_r483_betas_reproduce_sm_and_mssm", "tests/test_core_twentyfour.py::test_r483_sextet_and_octet_indices", "tests/test_core_twentyfour.py::test_r483_r432_running", "tests/test_core_twentyfour.py::test_r483_levels_the_data_ask_for", "notes/core-24.md", "arXiv:hep-ph/9311340", "arXiv:hep-th/9205070"]
+
+[[result]]
+id = "R520"
+title = "1^7 2^-5 3^-5 6^7, census of enhanced rational points (one block at a time, B3 x B2): su(3) at level 1 in 6 of 10 B3 x B2 classes (2311 of 3775 points); E7 point Gamma_L = E6^2 + E7 with g0 = su(2)_1^7 + su(3)_1^2; E8 point su(3)_1 + su(6)_1; none in B6 (majorant <= 8) nor in the partial census of 6A and 1^-5 2^10 3^-1 6^2"
+owner = "opus-5.5-high"
+claim_issue = 523
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R431"]
+assumptions = ["levels from Dynkin indices of the sigma-fixed algebra, one representative point per Gamma_L class", "not exhaustive: B6 majorant <= 8, other forms partial"]
+evidence = ["tests/test_core_twentysix.py::test_r520_gepner_point_levels", "tests/test_core_twentysix.py::test_r520_e7_point_level_one_colour", "tests/test_core_twentysix.py::test_r520_e8_point", "notes/core-26.md"]
+
+[[result]]
+id = "R521"
+title = "E7 point of 1^7 2^-5 3^-5 6^7, chi-free chiral spectrum: both su(3)_1 anomaly free, net (3,3bar) + 3 (3bar,1) + 3 (1,3) under su(3)_1 x su(3)_1, whose conjugate diagonal is the 6 + 7 3bar of su(3)_B: the level-2 colour of the Gepner point is the diagonal of colour x family su(3)_1"
+owner = "opus-5.5-high"
+claim_issue = 524
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R520", "R431"]
+assumptions = ["theta^2 / theta^3 helicity classes of the Gepner point carried to the E7 point (sigma classes are point independent)"]
+evidence = ["tests/test_core_twentysix.py::test_r521_e7_point_net_content", "notes/core-26.md"]
+slow_evidence = ["tests/test_core_twentysix.py::test_r521_e7_point_net_content"]
+
+[[result]]
+id = "R522"
+title = "1^7 2^-5 3^-5 6^7 at the Gepner point, N = 2 (DKL) beta coefficients for <g^2> and <g^3>: su(3)_B (6, 24), su(2)_7 (30, 12), su(3)_A (-12, 0); Delta_3 - 2 Delta_2 = 27 L(T, U) of the B2 plane only"
+owner = "opus-5.5-high"
+claim_issue = 525
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R431"]
+assumptions = ["traces of the fixed-sector spectra rounded to 1/4"]
+evidence = ["tests/test_core_twentysix.py::test_r522_n2_betas", "notes/core-26.md"]
+slow_evidence = ["tests/test_core_twentysix.py::test_r522_n2_betas"]
+
+[[result]]
+id = "R523"
+title = "DKL thresholds (fixed tori as (2,2), frozen Wilson lines): Delta_3 is positive, not ~ -100; a k_3 = 2 rescue with SM content needs T_2 ~ 22, alpha_string^-1 ~ 21, M_KK ~ 9e16 GeV and an uncomputed b_Y^{N=2} ~ 36"
+owner = "opus-5.5-high"
+claim_issue = 526
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R522", "R483"]
+assumptions = ["eta-product DKL formula instead of the full automorphic form of the fixed lattice", "Delta_Y treated as unknown"]
+evidence = ["tests/test_core_twentysix.py::test_r523_dkl_and_rescue", "notes/core-26.md"]
+
+[[result]]
+id = "R524"
+title = "E7 point: Y in the centre gives up to 3 net families at k_Y = 467/192; FI infeasible with g0 singlets; vacua keeping su(3)_c x su(2)_L F-flat to degree 8 have D conflicts except one, with no 3-family Y; running with k_3 = k_2 = 1 and SUSY gives alpha_s = 0.104 at k_Y = 47/30 but 0.44 at k_Y = 467/192"
+owner = "opus-5.5-high"
+claim_issue = 527
+status = "conjecture"
+state = "active"
+date = "2026-12-16"
+depends_on = ["R521", "R483", "R389"]
+assumptions = ["non-exhaustive Y and vacuum searches", "F-flatness to degree 8 with gauge + Z6 rules, no H-momentum rule", "gauge-only two-loop running, M_SUSY = 1 TeV"]
+evidence = ["notes/core-26.md"]

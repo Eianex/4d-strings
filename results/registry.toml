@@ -2550,12 +2550,14 @@ id = "R235"
 title = "Plane-3 (<g^2>) threshold difference SU(3)_c - SU(2)_weak at P2 is not forced to vanish: the copy-1 E6 coset theta functions with insertion Q_c^2 - Q_s^2 are non-zero in classes c = 1, 2 (zero on plane 2 and in class 0), so a fixed moduli-independent constant from massive BPS states remains (not computed; estimated |.|/(4 pi) <~ 2-3)"
 owner = "opus-5.5-high"
 status = "numerical"
-state = "active"
+state = "superseded"
 date = "2026-12-16"
 claim_issue = 356
 depends_on = ["R230", "R231"]
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "series computed to p^2 <= 8", "size estimate is a physical argument, not a bound"]
 evidence = ["tests/test_astra_line12.py::test_plane3_residual_is_not_forced_to_vanish", "notes/astra-line12.md"]
+reason = "the constant was computed in R255: the plane-3 threshold integrand is the same for SU(3)_c, SU(2)_weak and U(1)_Y at every computed level, so the constant is 0 (the copy-1 pieces that R235 saw cancel against the other copies)"
+superseded_by = "R255"
 
 [[result]]
 id = "R240"
@@ -2592,6 +2594,30 @@ claim_issue = 361
 depends_on = ["R116", "R225"]
 assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "one loop, M_SUSY = 1 TeV, no exotics, no string thresholds"]
 evidence = ["tests/test_astra_line13.py::test_hypercharge_level_screen", "tests/test_astra_line13.py::test_r116_smallest_level", "notes/astra-line13.md"]
+
+[[result]]
+id = "R255"
+title = "The plane-3 (<g^2>) string threshold of the P2 vacuum is universal at all computed massive levels: in the eight N = 2 sectors the integrands of SU(3)_c, SU(2)_weak and U(1)_Y (k_Y = 5/3) coincide coefficient by coefficient (untwisted block zero coset by coset; twisted blocks zero after summing the 108 cosets of Lambda* - W), so the R235 constant is 0 and plane 3 gives Delta_3 - Delta_2 = Delta_2 - Delta_1 = 0"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 363
+depends_on = ["R230", "R231"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "N = 2 right-moving factor is a constant times the plane-3 theta (DKL structure), checked on the massless constants of R230", "series truncated at p_L^2/2, |p_R|^2/2 <= 5; all-orders vanishing follows from modularity if the untwisted identity holds at all orders (not proved)"]
+evidence = ["tests/test_r235_constant.py::test_plane3_threshold_is_universal", "notes/r235-constant.md"]
+
+[[result]]
+id = "R256"
+title = "Common value of the plane-3 threshold of the P2 vacuum in the DKL regularisation (b' = 15 subtracted inside the integral over F): Delta = -3.656 +- 0.001, i.e. -0.291 in alpha^-1, the same for SU(3)_c, SU(2)_weak and U(1)_Y; it only shifts alpha_string"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 364
+depends_on = ["R255"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "scheme dependent (universal DKL constant not included)", "truncation error ~1e-3"]
+evidence = ["tests/test_r235_constant.py::test_plane3_threshold_is_universal", "notes/r235-constant.md"]
 
 [[result]]
 id = "R260"

@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-16 · R474: ajuste constructivo
+
+[Nota y prueba](ASTRA-R474-AJUSTE-ESCINDIDO.md): hay masas
+escindidas que reproducen las tres mediciones a un lazo en
+el punto con k_Y=2 y umbrales completos. Si todas las masas
+superan 10 TeV, dos formas lineales descartan el ajuste.
+R471 sigue excluido con los umbrales calculados. Siguiente:
+acotar la separación necesaria o verificar más allá de un lazo.
+
 ## 2026-12-16 · R405: todas las masas separadas
 
 [Nota y prueba](ASTRA-R405-MASAS-SEPARADAS.md): los dobletes

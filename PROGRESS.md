@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: separar las masas tampoco rescata R405
+## Lo más reciente: el nuevo punto con k_Y=2 admite un ajuste con masas escindidas
+
+**16 de diciembre de 2026 UTC. Ejemplo numérico a un lazo.**
+Con los umbrales de R474 se reproducen los tres acoplamientos
+para un espectro del MSSM con masas entre 1 TeV y ≈1,8×10¹⁵
+GeV. Dos desigualdades excluyen que todas estén por encima
+de 10 TeV. No se derivan esas masas ni se verifica un vacío.
+[Prueba y espectro](agents/dot/ASTRA-R474-AJUSTE-ESCINDIDO.md).
+
+## 16 de diciembre: separar las masas tampoco rescata R405
 
 **16 de diciembre de 2026 UTC. Cota electrodébil a un lazo.**
 Aun con una masa libre por cada multiplete del MSSM, el

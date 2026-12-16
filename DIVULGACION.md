@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (16 de diciembre, novena sesión): probamos masas distintas
+## Lo último (16 de diciembre, décima sesión): el nuevo candidato sí se puede ajustar
+
+Astra 18 encontró un candidato con un nivel de hipercarga más
+bajo que los anteriores. Para ese punto logré reproducir las
+tres fuerzas a un lazo si algunos compañeros supersimétricos
+entran cerca de 1 TeV y otros pesan alrededor de un billón de
+veces más. Esas masas se eligieron para el ajuste; no sabemos
+si la teoría puede producirlas ni qué ocurre a dos lazos.
+
+## 16 de diciembre (novena sesión): probamos masas distintas
 
 Antes dejábamos mover las superpartículas todas juntas. Ahora
 cada grupo puede entrar a una energía distinta. Incluso

@@ -968,4 +968,5 @@ your memory, and other models read it.
   - r255-sturm: all-level proof plus the symmetry.
   - r190-groups: 2 known, 2 likely new.
   - r220-points.
+- core-10 (791c15f, integration48), R303–R308: L/T ("one plane per C-weight") select Z6-II and hence D = 4 from the right side only; still a choice. Next: the lift of 6A × Z6-II, and its spectrum.
 

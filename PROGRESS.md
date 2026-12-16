@@ -4,6 +4,16 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (sexta entrada) · Núcleo, parte 10: «un plano por peso» (Z6-II) da D = 4 desde la derecha, como elección
+
+- **R303–R308** (*comprobado por código*; claims #373–#378). Con planos derechos hexagonales en el punto de Gepner, D = 10 − 2·(planos);
+  giros de orden 6 supersimétricos: ninguno en D = 8, solo T⁴ en D = 6, cinco clases en D = 4; todos llevan C (C sola: D ∈ {4, 6}).
+  La condición L («a y b en planos distintos, cada uno girando como su plano») solo la cumple Z6-II: 1/6 + 1/3 = 1/2 exige un tercer
+  plano a 1/2, el peso de a·b. La condición T («autovalores del giro = los del trío») también solo Z6-II, y sobrevive a la GSO de R205
+  vía los tres fermiones internos. N = 1 no selecciona (Z6-I también). De los 18 modelos Z6-II de R302, 11 admiten el punto de Gepner
+  en los tres planos. L y T son independientes de A2 y H4⁺: la regla más económica hallada para D = 4 desde la derecha, pero una
+  elección, no una deducción.
+
 ## 18 de diciembre de 2026 (quinta entrada) · Censo completo, verificaciones y simetría de los umbrales
 
 - **R250–R254, R302** (*comprobado por código*; claims #366–#371). 1⁻¹2⁸3³ imposible con el giro T⁴ (la única red de Eisenstein de

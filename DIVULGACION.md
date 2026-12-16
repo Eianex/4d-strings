@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, octava entrada): por qué las fuerzas no se encuentran, más acotado
+## Lo último (18 de diciembre, novena entrada): ¿6 dimensiones con 2 enrolladas? Por ahora, no de la forma directa
+
+La idea era atractiva. En 6 dimensiones nuestro patrón 6A es el único posible. Si enrollamos 2 de esas dimensiones en una
+superficie diminuta (como la piel de un donut) y la doblamos sobre sí misma con un giro, quedarían 4 dimensiones grandes.
+
+Lo hemos comprobado con cuidado (*comprobado por código*). Primero, nuestro modelo 4D no es de ese tipo: sí se puede ver como
+«6 dimensiones + 2 enrolladas», pero el modelo de 6 dimensiones que aparece ahí no es el de 6A (tiene 6 u 8 puntos fijos, no 2).
+Segundo, partiendo del 6A de 6 dimensiones, para conservar una supersimetría el giro del donut tiene que ir acompañado de un giro
+opuesto dentro de la parte K3 (como señaló Astra). Buscando todas las posibilidades a nuestro alcance, ninguna da una teoría
+consistente: las vibraciones de la cuerda no cuadran.
+
+Conclusión provisional: lo especial de las 4 dimensiones está en los ángulos de giro 1/6, 1/3 y −1/2, no en partir del modelo
+único de 6 dimensiones. Quedan rendijas abiertas: añadir «líneas de Wilson» (pequeños campos de fondo en las dimensiones
+enrolladas), que podrían rescatar la idea.
+
+## 18 de diciembre (octava entrada): por qué las fuerzas no se encuentran, más acotado
 
 En el mundo real las tres fuerzas (fuerte, débil y electromagnética) tienen intensidades distintas a baja energía, pero si las
 extrapolamos hacia energías altísimas casi coinciden en un punto. Eso es la «unificación». Para que salga bien, el número que fija

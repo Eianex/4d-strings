@@ -4,6 +4,17 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (duodécima entrada) · Núcleo, parte 15: «6D único + toro girado» no funciona en su forma directa
+
+- **R335** (*comprobado por código, exacto*; #408). El modelo 4D 6A × Z6-II no es el modelo 6D de 6A sobre un toro girado: ningún
+  elemento de orden 6 deja un plano fijo. R317 es un modelo 6D Z3 (6 puntos fijos) sobre T²/Z2, o uno Z2 (8 puntos fijos) sobre
+  T²/Z3, nunca el de 6A (2 puntos fijos).
+- **R336–R338** (*exacto*; #409–#411). Una supersimetría en 4D exige que el giro del toro venga con la fase compensadora en K3 (la
+  advertencia de Astra). Buscando en la red sin líneas de Wilson: para k = 2 y k = 6 no hay simetría compatible (búsqueda parcial en
+  G6); para k = 3 hay 4608 candidatas y ninguna cumple el ajuste de niveles.
+- **R339** (*argumento físico*; #412). La unicidad que tenemos en 4D vive en los ángulos Z6-II, no en el modelo 6D. Abierto:
+  líneas de Wilson discretas, el resto de G6 y las fases de orden 12.
+
 ## 18 de diciembre de 2026 (undécima entrada) · Línea de Astra, parte 15: el obstáculo es el signo de los umbrales, no 5/3
 
 - **R325–R328** (*comprobado por código*; #398–#401). De los 139 desplazamientos de la copia 1, solo 9 separan color y débil bajo

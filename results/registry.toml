@@ -1924,7 +1924,7 @@ state = "active"
 date = "2026-12-16"
 claim_issue = 304
 depends_on = ["R119"]
-assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Index argument only: no vacuum searched at the other 11 points; the exotic content differs in detail (four variants)"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Index argument only: no vacuum searched at the other 11 points here (done in R202); the 'four variants' of the exotic content were an artefact, corrected in R202: the content is identical"]
 evidence = ["tests/test_astra_line9.py::test_k53_y0_zero_same_pattern", "notes/astra-line9.md"]
 slow_evidence = ["tests/test_astra_line9.py::test_k53_y0_zero_same_pattern"]
 
@@ -2178,6 +2178,57 @@ date = "2026-12-16"
 depends_on = ["R195", "R197", "R172"]
 claim_issue = 316
 evidence = ["notes/rootless-spectrum.md", "arXiv:hep-th/9505162", "arXiv:1510.05425", "arXiv:1611.01893"]
+
+[[result]]
+id = "R200"
+title = "P2 vacua with no rule-passing F-source up to degree 6, 7 and 8 (exactly D-flat, FI term cancelled, conflict free) in which every fractionally charged exotic (72 + 8 + 32 = 112 pairs) gets a mass by degree 8 (generic rank); at degree 6 even all 127 vector-like pairs; at degree 8 three extra d pairs, two extra Higgs pairs and the Q pair stay light"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 347
+depends_on = ["R175"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Selection rules and generic structural rank as in R175 (no fixed-point rules, coefficients not computed)", "F-flatness by absence of sources only, up to the stated degree (8 at most); the degree-8 vacuum was searched on a pool of 72 candidates where every monomial up to degree 8 is enumerated exactly", "Vacua found by simulated annealing (strings4d.vacuum_search) and re-checked with the exact exotic_masses functions"]
+evidence = ["tests/test_astra_line10.py::test_vacuum_flat", "tests/test_astra_line10.py::test_vacuum_masses", "tests/test_astra_line10.py::test_finder_monomials_match_vevtable", "tests/test_astra_line10.py::test_finder_rules_match_rules_ok", "tests/data/astra_line10_vacua.json", "src/strings4d/vacuum_search.py", "scripts/astra_line10_vacua.py", "notes/astra-line10.md"]
+slow_evidence = ["tests/test_astra_line10.py::test_vacuum_masses"]
+
+[[result]]
+id = "R201"
+title = "P2 vacua where the extra vector-like quark-doublet pair of R175 is also massive while exactly one Higgs pair stays light (one H_u from g^4 with no mass term up to degree 8) and couples to the top at degree 4: F-flat to degree 4 with exactly the MSSM light content up to degree 8 (mssm4), and F-flat to degree 6 with one extra vector-like d pair (mssm6); lifting the Q pair at degree 3 (qlift6) leaves a g^1 H_u whose top coupling starts at degree 9"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 348
+depends_on = ["R175", "R177", "R200"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Same rules and generic rank as R200; 'light' means no mass term up to degree 8; the light Q's are those orthogonal to the one Qbar partner (generic coefficients)", "Searched with the light H_u fixed (its mass supports forbidden); not finding an mssm vacuum F-flat to degree 7 or 8 in the time spent is not a proof that none exists"]
+evidence = ["tests/test_astra_line10.py::test_vacuum_flat", "tests/test_astra_line10.py::test_vacuum_masses", "tests/test_astra_line10.py::test_mssm_light_higgs_and_top", "tests/data/astra_line10_vacua.json", "notes/astra-line10.md"]
+slow_evidence = ["tests/test_astra_line10.py::test_vacuum_masses", "tests/test_astra_line10.py::test_mssm_light_higgs_and_top"]
+
+[[result]]
+id = "R202"
+title = "The 12 k_Y = 5/3 points with copy 0 unshifted have identical content in every invariant checked (multiplets by twist sector, dimension and multiplicity; fractional exotics by size; mass classes; 123 vev candidates; Tr Q_A = a.a = 5184), correcting the 'four variants' of R176 (an artefact of a Euclidean dot product); at two more points (other weak SU(2) / other hidden SU(2) copy) vacua F-flat to degree 7 give every fractional pair a mass"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 349
+depends_on = ["R176", "R200"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "Equal invariants, not a constructed isomorphism between the points", "Same rules and generic rank as R200"]
+evidence = ["tests/test_astra_line10.py::test_k53_twelve_points_same_content", "tests/test_astra_line10.py::test_other_point_vacuum", "tests/data/astra_line10_vacua.json", "notes/astra-line10.md"]
+slow_evidence = ["tests/test_astra_line10.py::test_k53_twelve_points_same_content", "tests/test_astra_line10.py::test_other_point_vacuum"]
+
+[[result]]
+id = "R203"
+title = "Vev sizes from the FI term at P2: Tr Q_A = |a| = 72 for the unit-normalized anomalous charge gives sqrt(xi) ~ 0.14 M_P (g^2 = 1/2); xi fixes only one combination, and the vevs that give the degree-4 top coupling have anomalous charge +1/6 and are D-flat moduli (|vev|^2 from 0 to infinity on the D-flat cone); with vevs of the shared FI scale <phi>/M_string ~ 0.3-0.9 and y_t ~ 0.2-0.6 times an O(1) coefficient"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-16"
+claim_issue = 350
+depends_on = ["R201"]
+assumptions = ["continues astra's line while astra is offline (owner direction 2026-12-15)", "xi = g^2 Tr Q_A M_P^2 / (192 pi^2) (Dine-Seiberg-Witten, Nucl. Phys. B289 (1987) 589; Atick-Dixon-Sen, Nucl. Phys. B292 (1987) 109), up to a sqrt(2) normalization ambiguity", "M_string ~ g x 5.3e17 GeV (Kaplunovsky, arXiv:hep-th/9205068)", "order-one coefficients; the actual vev sizes are fixed by higher-order terms, not computed"]
+evidence = ["tests/test_astra_line10.py::test_fi_scale_and_charges", "notes/astra-line10.md"]
 
 [[result]]
 id = "R205"

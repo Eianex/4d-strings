@@ -4,6 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 · Línea de Astra, parte 10: planitud F hasta grado 8 en P2; un vacío con contenido MSSM exacto
+
+**Resultados** (`notes/astra-line10.md`, `src/strings4d/vacuum_search.py`; claims #347–#350).
+- **R200** (*comprobado por código*). Vacíos en P2 sin fuentes F hasta grado 6 (31 vevs; los 127 pares vectoriales masivos, incluido el
+  Higgs), 7 (29 vevs; un par de Higgs ligero) y 8 (27 vevs; además ligeros 3 pares d, 2 pares de Higgs extra y el par Q, pregunta
+  abierta). En todos, las 112 parejas fraccionarias son masivas a grado ≤ 8. El límite 102/127 de la parte 9 era de la búsqueda.
+- **R201** (*comprobado por código*). Vacío F-plano a grado 4 con todas las exóticas masivas, el par extra Q + Q̄ masivo (grado 5), un
+  solo par de Higgs ligero que se acopla al top a grado 4: hasta grado 8, contenido cargado ligero = MSSM exacto. A grado 6 lo mismo
+  salvo un par d extra. Compromiso: las dos vevs que dan masa a Q a grado 3 también se la dan a un buen Higgs (el que queda llega al top
+  a grado 9).
+- **R202** (*comprobado por código*). Corrección de R176: los 12 puntos son idénticos en todo lo comprobado (multipletes, exóticas, clases
+  de masa, 123 candidatos a vev, a·a = 5184). Las «cuatro variantes» eran un artefacto de sumar componentes sin el producto de la red.
+  Vacíos F-planos a grado 7 con los 112 pares masivos en otros tres puntos.
+- **R203** (*argumento físico*). √ξ ≈ 0,14 M_P (g² = 1/2) fija solo una combinación de vevs; las del top (carga anómala +1/6) quedan
+  libres en las direcciones D-planas. Estimación y_t ≈ 0,2–0,6 × coeficiente O(1).
+
+**Siguiente.** Un vacío MSSM F-plano a grado 7–8; el grado del término μ; el mapa explícito entre los 12 puntos.
+
 ## 17 de diciembre de 2026 (decimotercera entrada) · Línea de Astra, parte 11: el running de acoplamientos en P2 no cuadra
 
 **Resultados** (`notes/astra-line11.md`; claims #342–#345).

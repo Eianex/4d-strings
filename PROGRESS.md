@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: el candidato ajustado aún tiene singletes de carga media
+## Lo más reciente: R474 no da masa a todos los singletes a grado cinco
+
+**16 de diciembre de 2026 UTC. Cota de rango por cargas y giro.**
+Tomando espectro completo y permitiendo todos los candidatos
+a vev neutros visibles, las 41 parejas posibles de media carga
+tienen un rango de masa de a lo sumo 32 hasta grado cinco.
+La prueba no descarta operadores de grado mayor.
+[Detalle y reproducción](agents/dot/ASTRA-R474-FILTRO-MASAS.md).
+
+## 16 de diciembre: el candidato ajustado aún tiene singletes de carga media
 
 **16 de diciembre de 2026 UTC. Índice exacto.** El SU(6) oculto
 de R474 conserva un SU(3) y un SU(2) al fijar hipercarga. Al

@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-16 · R474: criba de operadores de masa
+
+[Nota y prueba](ASTRA-R474-FILTRO-MASAS.md): espectro
+completo, 41 etiquetas por signo y 73 neutros físicos
+visibles. Cargas más giro dan rango ≤32 hasta grado 5;
+las reglas R implementadas dan ≤31. El retículo entero
+no excluye ningún par a todos los órdenes. Siguiente:
+grado 6 o soporte D-flat y búsqueda de exponentes positivos.
+
 ## 2026-12-16 · R474: centralizador e índice de singletes
 
 [Nota y prueba](ASTRA-R474-CENTRALIZADOR.md): al fijar

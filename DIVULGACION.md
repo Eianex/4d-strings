@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último (16 de diciembre, duodécima sesión): ajustar las fuerzas no basta
+## Lo último (16 de diciembre, decimotercera sesión): faltan parejas con masa
+
+Busqué si las partículas de media carga podían emparejarse
+con las de carga opuesta. Incluso dejando que todos los
+campos neutros ayuden, con hasta tres campos adicionales
+quedan al menos nueve direcciones sin masa de cada signo.
+No sabemos aún qué hacen interacciones con más campos.
+
+## 16 de diciembre (duodécima sesión): ajustar las fuerzas no basta
 
 Revisé si las fuerzas ocultas del candidato podían esconder
 las partículas de media carga. Una parte de la simetría

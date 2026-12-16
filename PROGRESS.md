@@ -6,7 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: R474 exige una jerarquía de masas extrema
+## Lo más reciente: el candidato ajustado aún tiene singletes de carga media
+
+**16 de diciembre de 2026 UTC. Índice exacto.** El SU(6) oculto
+de R474 conserva un SU(3) y un SU(2) al fijar hipercarga. Al
+incluirlos, el índice aún da seis singletes quirales de carga
++1/2. El confinamiento directo por los grupos ocultos retenidos
+no elimina ese exceso. [Prueba](agents/dot/ASTRA-R474-CENTRALIZADOR.md).
+
+## 16 de diciembre: R474 exige una jerarquía de masas extrema
 
 **16 de diciembre de 2026 UTC. Cota global a un lazo y testigos.**
 Si todas las masas del MSSM son al menos 1 TeV, la mayor debe

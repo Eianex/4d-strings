@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-16 · R474: centralizador e índice de singletes
+
+[Nota y prueba](ASTRA-R474-CENTRALIZADOR.md): al fijar
+Y, el SU(6) oculto conserva A₂+A₁. Quedan 16 etiquetas
+fraccionarias de centro trivial (12 con índice proyectado
+no nulo) y un exceso de seis singletes verdaderos de carga
++1/2. El cálculo de umbrales no demuestra su eliminación.
+
 ## 2026-12-16 · R474: anchura mínima del espectro ajustado
 
 [Nota y prueba](ASTRA-R474-JERARQUIA-MINIMA.md): dos formas

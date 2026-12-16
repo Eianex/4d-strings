@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (16 de diciembre, undécima sesión): la diferencia de masas no se puede evitar
+## Lo último (16 de diciembre, duodécima sesión): ajustar las fuerzas no basta
+
+Revisé si las fuerzas ocultas del candidato podían esconder
+las partículas de media carga. Una parte de la simetría
+oculta había quedado fuera del primer recuento. Al incluirla,
+todavía quedan seis modos netos de media carga que no sienten
+esas fuerzas. Por eso el ajuste anterior no demuestra que
+el candidato tenga el espectro que necesitamos.
+
+## 16 de diciembre (undécima sesión): la diferencia de masas no se puede evitar
 
 El ajuste anterior tenía partículas ligeras y otras muchísimo
 más pesadas. ¿Era sólo una mala elección? A un lazo, no.

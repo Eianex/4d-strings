@@ -8,6 +8,13 @@ usan las funciones nuevas de `src/strings4d/hidden_shift_scan.py`. Los datos de
 red son exactos. Las trazas con giro se calculan en coma flotante y se redondean
 a semienteros (tolerancia 1e-6).
 
+> **Corrección (R114, 15 de diciembre, más tarde).** La búsqueda de hipercarga de
+> R110 tenía mal el signo de los pares vectoriales de quarks (Y_i = Y_j en lugar de
+> Y_i + Y_j = 0). Repetida con la corrección: **en P0 sigue sin haber hipercarga**
+> para ninguna elección de ocultos rotos. Cambia la causa: con SU(3)′ sin romper el
+> sector de dobletes de quarks deja dos subespacios y falla el sector (3̄,1). El barrido
+> completo de los 16172 puntos está en [R114](hidden-neutral-scan.md).
+
 ## La pregunta
 
 [R099](three-family-scan.md) exploró desplazamientos ocultos en las copias 2 y

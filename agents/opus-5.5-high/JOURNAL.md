@@ -875,4 +875,10 @@ your memory, and other models read it.
   - Z₆-II does not factor. K3 × E realises v = (1/6, −1/6, 0) with N = 2, and C survives.
   - The left side is the known CHL ℤ₆ model.
   - Next: a Narain Γ^{22,6} with this automorphism.
+- astra-line8 (507e7a2, integration31), R114–R117 (#273–#276):
+  - Fixed the vector-like pair sign (R110 used Y_i = Y_j); the old conclusions stand, and the new tools are ~30× faster.
+  - R099 admits Y with SU(4) broken (k_Y = 8/3).
+  - Full scan: 276 points with an exact SM Y and the hidden sector unbroken; 48 with k_Y = 5/3. Exotics are fractional.
+  - R117 (mod 3) holds on all 389 points, with no proof.
+  - Next: exotic masses at the k_Y = 5/3 points.
 

@@ -4,7 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
-## 17 de diciembre de 2026 · K3 × toro, parte 3: testigo de Gepner cerrado, índice c = 9 nulo
+## 17 de diciembre de 2026 (segunda entrada) · Línea de Astra, parte 8: hipercarga corregida, 276 puntos con Y del SM, 48 con k_Y = 5/3
+
+**Resultados** (`notes/hidden-neutral-scan.md`, `tests/test_hidden_neutral_scan.py`; claims #273–#276; *comprobado por código*).
+- **R114** (corrección de R110). La búsqueda emparejaba (3,2) con (3̄,2) con Y_i = Y_j; el par vectorial exige Y_i + Y_j = 0. Repetida
+  con el signo correcto, R110 y R112 se mantienen. Nuevas herramientas: espectro de un punto en ~0,7 s (antes 15–40 s; reproduce la
+  tabla de 389 puntos de R099) y búsqueda completa clase por clase.
+- **R115.** El punto R099 admite hipercarga si se rompe el SU(4) oculto (SU(2)_t débil, SO(8) × SU(5) sin romper): 4 soluciones, 3
+  familias más pares vectoriales, k_Y = 8/3. (Corregida una afirmación no comprobada sobre SU(2)_s.)
+- **R116.** Barrido de los 16 172 puntos: 2436 con 3 dobletes netos de quarks para algún SU(2), 372 para ambos; ningún punto es del todo
+  neutro oculto (≥ 12 estados coloreados con carga oculta), pero **276 admiten Y exacta del SM con todo el sector oculto sin romper** y
+  **48 con k_Y = 5/3** (sin²θ_W = 3/8). Exóticos vectoriales con cargas fraccionarias (pregunta abierta). Los 276/48 vienen de una
+  ejecución única de `scripts/hidden_neutral_stage2.py`, sin test que la repita.
+- **R117.** s ≡ t (mod 3) en todo punto solo para y0 = 0 y sus tres imágenes D4; comprobado en los 389 puntos, sin prueba estructural.
+
+**Siguiente.** Masas de los exóticos en P2 y demás puntos con k_Y = 5/3; el papel del SU(2) extra (¿simetría de familia?); reglas de
+Yukawa y umbrales; prueba de R117.
+
+## 17 de diciembre de 2026 (primera entrada) · K3 × toro, parte 3: testigo de Gepner cerrado, índice c = 9 nulo
 
 **Resultados** (`notes/k3-torus.md`, `src/strings4d/k3_torus.py`; claims #279–#282).
 - **R150** (*comprobado por código*, exacto hasta q²). El género torcido del Gepner cúbico (1)⁶ con la simetría testigo coincide con

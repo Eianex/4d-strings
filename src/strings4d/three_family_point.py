@@ -288,12 +288,12 @@ def search_hypercharge(cls, forms, base: Affine, limit=10**6):
         for j in range(len(cls)):
             if j == i or cls[j][0] != c:
                 continue
-            if c in ("Q", "D"):
-                if cls[j][1] == sign:
-                    continue
-                opts.append(([x - y for x, y in zip(forms[i], forms[j], strict=True)], Fraction(0)))
-            else:
-                opts.append(([x + y for x, y in zip(forms[i], forms[j], strict=True)], Fraction(0)))
+            if c in ("Q", "D") and cls[j][1] == sign:
+                continue
+            # vector-like pair: (R, Y) + (Rbar, -Y), i.e. Y_i + Y_j = 0 in every class (for Q
+            # and D the two states have opposite signs; R114 fixed Y_i - Y_j here, see
+            # notes/hidden-neutral-scan.md)
+            opts.append(([x + y for x, y in zip(forms[i], forms[j], strict=True)], Fraction(0)))
         for a, b in opts:
             new = aff.add(a, b)
             if new is not None and new is not aff:
@@ -336,12 +336,9 @@ def coincidence_forms(cls, forms):
         for j in range(i + 1, len(cls)):
             if cls[j][0] != c:
                 continue
-            if c in ("Q", "D"):
-                if cls[j][1] != sign:
-                    out.append(([x - y for x, y in zip(forms[i], forms[j], strict=True)],
-                                Fraction(0)))
-            else:
-                out.append(([x + y for x, y in zip(forms[i], forms[j], strict=True)], Fraction(0)))
+            if c in ("Q", "D") and cls[j][1] == sign:
+                continue
+            out.append(([x + y for x, y in zip(forms[i], forms[j], strict=True)], Fraction(0)))
     return out
 
 

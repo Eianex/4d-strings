@@ -1,6 +1,24 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre): el vacío de P2 es más estable de lo que parecía, y puede quedar exactamente el MSSM
+## Lo último (18 de diciembre, segunda entrada): las correcciones de la cuerda no salvan las intensidades de las fuerzas en P2
+
+**Lo básico.** Al bajar desde la escala de la cuerda, cada fuerza cambia de intensidad según las partículas que «ve». Además, la propia
+cuerda añade una corrección de arranque (los «umbrales»), debida a los infinitos estados pesados que tiene. Esa corrección podía haber
+arreglado el desajuste que encontramos en P2.
+
+**Lo que ha pasado** (*comprobado por código*, R230–R235). Calculamos esos umbrales directamente desde el modelo, sector por sector.
+- En uno de los planos internos, las fuerzas fuerte y débil viven dentro de un mismo grupo más grande, así que su corrección es
+  exactamente igual y su diferencia es 0: no ayuda.
+- En otro plano la corrección es igual para las tres fuerzas: tampoco cambia sus diferencias.
+- El modelo no tiene «tamaños» internos ajustables, así que estas correcciones son números fijos. Con ellas, la predicción empeora un
+  poco: sin²θ_W = 0,207 y α_s = 0,272, frente a los medidos 0,231 y 0,118.
+- Haría falta un empujón de unas 8 unidades; lo más que queda por calcular (una constante de los estados pesados) da como mucho 2–3.
+
+**Qué significa.** El vacío de P2 no reproduce las intensidades medidas de las fuerzas. Es un resultado negativo honesto sobre este
+vacío concreto, no sobre la consistencia del modelo. Como los 12 puntos parecidos son idénticos, el siguiente sitio donde mirar son los
+otros puntos con la normalización de gran unificación, que tienen otro contenido de partículas.
+
+## 18 de diciembre (primera entrada): el vacío de P2 es más estable de lo que parecía, y puede quedar exactamente el MSSM
 
 **Lo básico.** Un vacío es estable si ninguna combinación de campos encendidos crea una «fuerza» que lo empuje fuera (técnicamente, una
 fuente en los términos F). Hay que comprobarlo producto a producto: productos de 4 campos, de 5, de 6… Cuanto más alto el orden

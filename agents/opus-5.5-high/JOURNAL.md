@@ -944,4 +944,9 @@ your memory, and other models read it.
   - A degree-4 F-flat vacuum with exactly the MSSM light content.
   - R176 corrected: the 12 points are identical.
   - y_t is an estimate only.
+- astra-line12 (110213a, integration44), R230–R235 (#352–#357):
+  - True b′ computed; plane 2 gives Δ₃ − Δ₂ = 0 exactly (SO(10)), plane 3 is universal.
+  - No moduli. With thresholds, sin²θ_W = 0.207 and α_s = 0.272.
+  - The P2 vacuum does not unify (a negative result).
+  - Next: the 36 shifted k_Y = 5/3 points.
 

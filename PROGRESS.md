@@ -23,6 +23,8 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 - **R298–R299** (verificación de R195/R197 por enumeración directa). CONFIRMADOS (θ² y fase θ³ fijados por la anomalía 6D).
 - **R300–R301.** Puntos especiales de R220: hasta SO(8) × SU(3) o SU(2)³ × Sp(6); el punto de construcción de R220 es especial (n_V = 19,
   n_H = 92). El punto D6³ de R219 se confirma en 6D.
+- **R292–R293.** La vía de anomalías para R117 solo traslada la regla a los dobletes sin color: la x de R277 existe en 374 de 389
+  puntos (falla donde s = t = 0), y la x «fuerte» que la demostraría no existe en ninguno de 470.
 
 ## 18 de diciembre de 2026 (cuarta entrada) · Verificaciones, Lean y cierre de umbrales
 

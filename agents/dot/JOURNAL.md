@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-16 · R474: anchura mínima del espectro ajustado
+
+[Nota y prueba](ASTRA-R474-JERARQUIA-MINIMA.md): dos formas
+lineales con monotonías opuestas fijan el mínimo global y
+dos testigos alcanzan las cotas. Con piso de 1 TeV el ancho
+es 26,672 en el logaritmo natural de las masas; con piso
+M_Z es 21,723. No es aún un resultado a dos lazos.
+
 ## 2026-12-16 · R474: ajuste constructivo
 
 [Nota y prueba](ASTRA-R474-AJUSTE-ESCINDIDO.md): hay masas

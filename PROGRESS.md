@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: el nuevo punto con k_Y=2 admite un ajuste con masas escindidas
+## Lo más reciente: R474 exige una jerarquía de masas extrema
+
+**16 de diciembre de 2026 UTC. Cota global a un lazo y testigos.**
+Si todas las masas del MSSM son al menos 1 TeV, la mayor debe
+superar a la menor por un factor de al menos ≈3,83×10¹¹.
+Incluso permitiendo masas desde M_Z el mínimo es ≈2,72×10⁹.
+La separación no es un detalle del ejemplo anterior.
+[Derivación y reproducción](agents/dot/ASTRA-R474-JERARQUIA-MINIMA.md).
+
+## 16 de diciembre: el nuevo punto con k_Y=2 admite un ajuste con masas escindidas
 
 **16 de diciembre de 2026 UTC. Ejemplo numérico a un lazo.**
 Con los umbrales de R474 se reproducen los tres acoplamientos

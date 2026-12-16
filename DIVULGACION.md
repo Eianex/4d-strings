@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (16 de diciembre, décima sesión): el nuevo candidato sí se puede ajustar
+## Lo último (16 de diciembre, undécima sesión): la diferencia de masas no se puede evitar
+
+El ajuste anterior tenía partículas ligeras y otras muchísimo
+más pesadas. ¿Era sólo una mala elección? A un lazo, no.
+Si ninguna baja de 1 TeV, incluso la distribución que
+menos separa las masas tiene un extremo unas 383 mil
+millones de veces más pesado que el otro. Eso da una
+exigencia concreta que un mecanismo físico tendría que explicar.
+
+## 16 de diciembre (décima sesión): el nuevo candidato sí se puede ajustar
 
 Astra 18 encontró un candidato con un nivel de hipercarga más
 bajo que los anteriores. Para ese punto logré reproducir las

@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import os
 import shutil
 import sys
 import time
@@ -40,7 +41,10 @@ def missing() -> list:
 
     rows = json.loads((OUT / "census.json").read_text())
     d = done32()
-    return [r for r in rows if m.has_level1_colour(r["g0"]) and r["label"] not in d]
+    out = [r for r in rows if m.has_level1_colour(r["g0"]) and r["label"] not in d]
+    # su(6)_1 / so(10)_1 classes first (the only ones with a level-1 A4 of roots in g0)
+    return sorted(out, key=lambda r: not any(t in ("su(6)", "so(10)")
+                                             for t, _ in r["g0"]["factors"]))
 
 
 def build(part: str) -> None:
@@ -72,9 +76,34 @@ def build_one(r: dict, m) -> None:
           flush=True)
 
 
+FILTER_SECONDS = 180
+
+
+def _uc_price_capped(pt, families: int = 3) -> dict:
+    """core_thirtytwo.uc_price with a wall-clock cap; a capped filter returns price -1 (the
+    reading is then sent to the bounded floor search; the report shows uc = '-1')."""
+    import signal
+    from fractions import Fraction
+
+    from strings4d import core_thirty as c30
+
+    signal.signal(signal.SIGALRM, s32._timeout)
+    signal.alarm(FILTER_SECONDS)
+    try:
+        r = c30.floor(pt, families, need=("u",), max_nodes=CAP)
+        signal.alarm(0)
+    except (RuntimeError, TimeoutError):
+        signal.alarm(0)
+        return {"price": Fraction(-1), "S": None, "nodes": -1}
+    return {"price": r.get("exact"), "S": r["S"], "nodes": r["nodes"]}
+
+
 def _use(out: Path) -> None:
+    from strings4d import core_thirtytwo as m
+
     s32.OUT = out
     s32.CAP, s32.SECONDS = CAP, SECONDS
+    m.uc_price = _uc_price_capped
 
 
 def _only_class_points(out: Path, labels: tuple = ()):
@@ -129,14 +158,16 @@ def _floor_rec(pt, ub: float | None = None, seconds: int = 300, cap: int = 200_0
             "nodes": r["nodes"], "seconds": round(time.time() - t, 1), "ub": ub}
 
 
+EXACT_SECONDS = int(os.environ.get("CORE39_EXACT", "90"))  # the unbounded search above the budget
 UB = 1.7 + 1e-9      # the budget bound (exact rational re-verification of any flat found)
 
 
 def two_step(pt) -> dict:
-    """Exact search (core-32 caps); if capped, the budget-bounded search with raised caps."""
-    rec = {"exact": _floor_rec(pt)}
-    if rec["exact"]["floor"] == "cap":
-        rec["budget"] = _floor_rec(pt, UB, SECONDS, CAP)
+    """Budget-bounded search first (complete below 1.7: the exact floor if it is <= 1.7), then,
+    if no flat is <= 1.7, a short unbounded search for the value above the budget."""
+    rec = {"budget": _floor_rec(pt, UB, SECONDS, CAP)}
+    if rec["budget"]["floor"] is None and EXACT_SECONDS:
+        rec["exact"] = _floor_rec(pt, None, EXACT_SECONDS, 200_000)
     return rec
 
 
@@ -172,6 +203,30 @@ def floors(k: int, n: int, only: str = "") -> None:
         print(key, {s: r["floor"] for s, r in out[key].items()}, flush=True)
 
 
+def exact_pass(part: str) -> None:
+    """Unbounded searches (EXACT_SECONDS) on readings whose bounded search found no flat <= 1.7
+    and that have no unbounded record yet."""
+    from strings4d import core_thirty as c30
+
+    k, n = map(int, part.split("/"))
+    for f in sorted(OUT.glob("floors-*.json")):
+        out = json.loads(f.read_text())
+        todo = [x for x, v in out.items() if v.get("budget", {}).get("floor", "cap") is None
+                and "exact" not in v]
+        todo = todo[k::n]
+        for key in todo:
+            lab = key.split("|")[0]
+            bl = {f"{la}|{emb}": mk for _, la, emb, mk in _only_class_points(OUT, (lab,))}
+            pt = bl[key.rsplit("|", 1)[0]]()
+            if key.endswith("|conj"):
+                pt = c30.conjugate(pt)
+            rec = _floor_rec(pt, None, EXACT_SECONDS, 200_000)
+            cur = json.loads(f.read_text())          # the pipe may be writing this file too
+            cur.setdefault(key, {})["exact"] = rec
+            f.write_text(json.dumps(cur, indent=0))
+            print(key, rec["floor"], flush=True)
+
+
 def recap(part: str) -> None:
     """core-32's capped three-family searches again, with CAP nodes and SECONDS seconds."""
     from strings4d import core_thirty as c30
@@ -201,15 +256,16 @@ def _all_floors() -> dict:
 
 
 def final_floor(rec: dict) -> tuple:
-    """(floor, status): status exact (search finished), budget-none (no flat <= 1.7: the floor is
-    > 1.7, value unknown), budget (finished bounded search found the floor <= 1.7), cap."""
+    """(floor, status). budget: the bounded search found the floor (<= 1.7, exact); exact: an
+    unbounded search finished (None = no three families at all); above: no flat <= 1.7 and the
+    unbounded search was capped (floor > 1.7, value unknown); cap: nothing finished."""
+    b = rec.get("budget", {}).get("floor", "cap")
+    if b not in (None, "cap"):
+        return b, "budget"
     e = rec.get("exact", {}).get("floor", "cap")
     if e != "cap":
-        return e, "exact" if e is not None else "none"
-    b = rec.get("budget", {}).get("floor", "cap")
-    if b == "cap":
-        return "cap", "cap"
-    return (b, "budget") if b is not None else (None, "budget-none")
+        return e, "exact"
+    return ("cap", "cap") if b == "cap" else ("cap", "above")
 
 
 def audit() -> None:
@@ -291,6 +347,8 @@ if __name__ == "__main__":
         _use(OUT)
         s32._points = lambda: _only_class_points(OUT, tuple(sys.argv[2:]))
         s32.filt(sys.argv[2:])
+    elif stage == "exact":           # second pass: unbounded searches above the budget
+        exact_pass(sys.argv[2])
     elif stage == "pipe":            # build -> filter -> floors, class by class
         from strings4d import core_thirtytwo as m
 

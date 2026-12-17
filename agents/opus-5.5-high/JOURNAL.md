@@ -1126,4 +1126,9 @@ your memory, and other models read it.
 - core-33 (88ca9aa, integration75), R650–R654. At R474 the 41 exotic pairs give det ~ ε¹⁵⁴, which weakens Y. Split MSSM fails
   for ε < 0.85, and no SUSY scale works: a conditioned exclusion. At E7, the B3 modulus does not help.
   Next: core-34 (ε from FI; Astra's Z6-I/II common criterion).
+- #553 merged. core-34 (c030f43, integration76; it includes core-32's pushed commit), R660–R665:
+  - R474 has no FI and is excluded unless v_max ~ M_string.
+  - Common criterion: only Z6-II D4 + E7 + E8 with the su(6)₁ embedding passes (3 families at k_Y = 5/3); the top Yukawa is allowed
+    by gauge + Z6 rules.
+  - Next: core-35 (top Yukawa with H-momentum at D4 + E7 + E8; Z6-I census with filter b).
 

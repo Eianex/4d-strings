@@ -4,6 +4,26 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (tercera entrada) · Núcleo, parte 34: R474 no tiene término FI; Z6-I frente a Z6-II con un mismo criterio
+
+- **R660–R663** (*comprobado por código*; #582). **R474 no tiene término FI**: la traza anómala de todo el espectro quiral es
+  exactamente 0 (confirma R572), así que nada a nivel árbol fija el tamaño de los vevs. El soporte de 28 vevs tiene una familia de
+  direcciones D-planas de dimensión 16. El ε de core-33 es en realidad una cota sobre el vev mayor: cualquier reparto da
+  X ≥ 154 log(1/v_max), y vevs desiguales empeoran (la forma de dot exige v_max ≥ 0,934). **R474 queda excluido con los supuestos
+  de core-33 salvo que los vevs estén a la escala de la cuerda.** Sin FI, lo esperable es ε ~ 10⁻⁴–10⁻² (argumento físico).
+- **R664–R665** (*idea con apoyo de código*; #583). **Criterio común de Astra**, aplicado a 105 encajes de todos los puntos
+  congelados con color y su(2)_L de nivel 1:
+  - (a) tres Q y tres u^c con una misma Y: pasan los dos giros;
+  - (b) suelo exacto de k_Y para Q + u^c: en Z6-I el mejor es 401/192 ≈ 2,09 (su(7)₁); en Z6-II, **5/3 en D4 + E7 + E8 con color
+    y su(2)_L dentro de su(6)₁** (el encaje de core-32), y después 83/48 en E7;
+  - (c) el Yukawa del top Q u^c H_u está permitido por las reglas en los dos giros (en D4 + E7 + E8 solo con las reglas gauge y Z6).
+
+  Con el presupuesto 1,7 solo pasa Z6-II, y en un único punto. Es una **preferencia fenomenológica bajo supuestos explícitos**: ni
+  una selección ni una derivación de D = 4. Z6-I solo tiene dos puntos muestreados, y el punto 5/3 aún no tiene un vacío que rompa
+  su(6) hasta el Modelo Estándar.
+- **Estado del programa.** Excluidos con supuestos: R474, E7, los puntos Pati–Salam de nivel 1 y los su(4)₁/su(7)₁ de Z6-I.
+  Abiertos: D4 + E7 + E8 con el encaje su(6)₁ (k_Y = 5/3, tres familias), el censo de Z6-I y el barrido de core-32.
+
 ## 17 de diciembre de 2026 (segunda entrada) · Núcleo, parte 33: ni los umbrales ni la escala de SUSY salvan k_Y ≈ 2 (exclusión condicionada)
 
 - **R650** (*comprobado por código*; #579). En el vacío R474 (los 28 vevs D-planos de dot), las 41 parejas de exóticos de carga

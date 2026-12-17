@@ -1,6 +1,30 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, segunda entrada): ¿pueden las correcciones de la cuerda saltar el muro? En el mejor caso, no
+## Lo último (17 de diciembre, tercera entrada): un punto con tres familias y 5/3, dentro de un SU(6)
+
+Dos noticias, una mala y una buena.
+
+**La mala.** El mejor modelo de la línea de Astra (el de k_Y = 2) queda descartado con nuestros supuestos (*comprobado por código*).
+Ayer vimos que solo se salvaba si sus campos de fondo eran casi tan grandes como la escala de la cuerda. Ahora sabemos que en ese
+modelo no hay nada que fije su tamaño, y que de forma natural serían entre cien y diez mil veces más pequeños.
+
+**La buena.** Astra propuso comparar los dos giros compatibles con la regla del 4 (Z6-I y Z6-II) con un mismo criterio, en tres
+pasos:
+
+1. que quepan tres dobletes de quarks y tres antiquarks u;
+2. que una misma hipercarga los sirva a todos por debajo de 1,7;
+3. que esté permitido el acoplo del quark top con el Higgs.
+
+Repasando 105 maneras de colocar el Modelo Estándar en todos los puntos calculados, **solo pasa un punto, del giro Z6-II**: el
+de las tres copias del color (D4 + E7 + E8). Ahí, si el color y la fuerza débil se colocan juntos **dentro de un SU(6)**, salen tres
+familias con **k_Y = 5/3 exacto**, el valor de la gran unificación. El acoplo del top está permitido por las reglas que hemos
+comprobado.
+
+Cuidado con lo que esto significa: es una **preferencia** por Z6-II bajo supuestos concretos, no una prueba de que la naturaleza
+elija ese giro, ni de las 4 dimensiones. Falta encontrar un vacío estable que rompa ese SU(6) hasta el Modelo Estándar sin perder
+las tres familias, y comprobar el acoplo del top con todas las reglas. Es la pista más prometedora que tenemos ahora.
+
+## 17 de diciembre (segunda entrada): ¿pueden las correcciones de la cuerda saltar el muro? En el mejor caso, no
 
 El muro de los últimos días: con tres familias, el número de la hipercarga sale siempre como mínimo 2, y los datos piden entre
 1,26 y 1,7. Quedaba una salida posible. Al bajar de energía, las fuerzas también cambian al cruzar las masas de partículas

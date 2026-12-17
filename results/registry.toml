@@ -9006,3 +9006,92 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1123", "R1124", "R1125", "R1126"]
 evidence = ["notes/front-a-3.md"]
+
+[[result]]
+id = "R1130"
+title = "The 6A-shaped Weyl element (6)(6)(3,3)(2,2,1,1)|1_D4 of N(A5^4 D4) (front-b-2 R1213), with the A2(2) spacetime plane in D4 and Z6-II on the right: written as conjugate shifts V = Kostant + mu (mu g-fixed, orthogonal to F), its lifts that are order 6 (6V in L) and level matched (V^2 in Z/3) fall into exactly three gauge classes: U(1)^22 (5184 lifts), SU(2)^3 x U(1)^19 (5184), SU(3)^2 x SU(2) x U(1)^17 (1296). The two-3-cycle block is always abelian; colour can only come as the SU(3)^2 pattern (x,y,x,y,x,y) of the two-2-cycle block"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1120"]
+assumptions = ["Weyl elements are inner, so every lift is conjugate to exp(2 pi i V.p) with V = rho/l per l-cycle plus a g-fixed mu (Kac ch. 8; Kostant 1959)", "classification by unbroken gauge algebra; inequivalent lifts may share a class"]
+evidence = ["src/strings4d/front_a4.py", "tests/test_front_a4.py::test_r1130_lift_classes", "lean/FourDStrings/FrontA4.lean", "notes/front-a-4.md"]
+
+[[result]]
+id = "R1131"
+title = "Shift-frame (exp(2 pi i V.p_L) | Z6-II_R) orbifolds of N(A5^4 D4): all 36 Z(g^a, g^b) close under T and S (defect 2e-15) for every class representative and for the colour profile of niemeier-a5d4-z6ii; invariant-lattice dets 12, 9, 4, NSV degeneracies (1, 1, 2). Negative control: an order-6 lift with V^2 = 31/18 fails closure (defect 2)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1130"]
+evidence = ["tests/test_front_a4.py::test_r1131_closure_and_degeneracies", "tests/test_front_a4.py::test_r1131_not_level_matched_fails_closure", "notes/front-a-4.md"]
+
+[[result]]
+id = "R1132"
+title = "Colour-keeping lift (class III): N = 1, no tachyons, 36 gauge bosons = SU(3) x SU(3)' x SU(2) x U(1)^17 at level 1, all untwisted; every cubic and mixed anomaly on the rank-22 Cartan vanishes exactly (no anomalous U(1)). Two inequivalent-looking class-III lifts give identical sector tables"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1131"]
+evidence = ["tests/test_front_a4.py::test_r1132_r1133_colour_keeping_lift", "notes/front-a-4.md"]
+
+[[result]]
+id = "R1133"
+title = "Class III matter: colour only in the untwisted sector and vector-like ((3,3bar)+(3bar,3) plus adjoints); net chiral index = 126 singlets + 6 SU(2) doublets, all doublets from the 1/3 sector, forming 3 x (pair with opposite charge under the U(1) of SU(3)_D4 -> SU(2) x U(1)), the 3 being a Z3 cyclic orbit of A5 charges; the 1/2 sector gives 8 vector-like doublets. 230 helicity +1/2 fermions before masses. No (3,2), no SM families, no k_Y"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1132"]
+evidence = ["tests/test_front_a4.py::test_r1132_r1133_colour_keeping_lift", "notes/front-a-4.md"]
+
+[[result]]
+id = "R1134"
+title = "Classes I (U(1)^22) and II (SU(2)^3 x U(1)^19): N = 1, no tachyons, net chiral 158 and 170; each has one anomalous U(1) satisfying the universal heterotic Green-Schwarz relation Tr(p.x)(p.y)(p.z) = sym[(x.y)(l.z)]/12 exactly in all 2024 components"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1131"]
+evidence = ["tests/test_front_a4.py::test_r1134_abelian_and_su2_lifts", "arXiv:hep-th/9612066", "notes/front-a-4.md"]
+
+[[result]]
+id = "R1135"
+title = "Cross-check of the colour profile (6)(6)(3,2,1)(3,2,1) of niemeier-a5d4-z6ii with the exact engine: full closure (3e-15), N = 1, no tachyons, SU(3) x SU(3) x SU(2) x U(1)^17, one GS anomalous U(1); net 126 singlets + 10 doublets + 2 triplets + 2 antitriplets of each SU(3) (one of each in the 1/3 sector), 8 net doublets from the 1/2 sector. '1/3 <-> colour, 1/2 <-> isospin' holds, but no state carries both: no (3,2)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1131"]
+evidence = ["tests/test_front_a4.py::test_r1135_colour_profile_cross_check", "notes/niemeier-a5d4-z6ii.md", "notes/front-a-4.md"]
+
+[[result]]
+id = "R1136"
+title = "Frame dependence: the same inner automorphism has NSV degeneracies (1, 1, 2) in the shift frame and (6, 3, 4) in the rotation frame of the front-b-2 element ((2, 1, 4) for the colour profile); with roots neither D1 nor the number of fixed strands is invariant, so '3 = D1' of Leech does not transfer. D = 4 survives: the decompactified plane F is fixed in every frame. The standard lift has order 12 (p.g^3p odd), and the engine with trivial lift phases fails closure in the rotation frame (defects 31 and 1.5): a direct frame-equivalence check is open"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1131"]
+evidence = ["tests/test_front_a4.py::test_r1136_rotation_frame_needs_lift_phases", "lean/FourDStrings/FrontA4.lean", "arXiv:math/0402315", "notes/front-a-4.md"]
+
+[[result]]
+id = "R1137"
+title = "Verdict front A-4: choosing the umbral element by principle and using that it is inner gives a finite, exhaustive list of three consistent N = 1 vacua; one contains SU(3) x SU(2) x U(1) anomaly-free and the 1/3 sector carries non-abelian charge, but colour (an A5 block) and isospin (the A2 of D4 next to spacetime) never meet on a massless state: no quarks. Next: put SU(3) x SU(2) inside one SU(6) block (3+2+1 split), via the diagonal plane or the (3,2,1)^2 profile's lift classification"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1132", "R1133", "R1134", "R1135", "R1136"]
+evidence = ["notes/front-a-4.md"]

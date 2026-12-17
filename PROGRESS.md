@@ -4,6 +4,23 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (quinta entrada) · Línea de Astra, parte 22: el punto su(6)₁ con 5/3 pasa la prueba de cargas pero no la de acoplos
+
+- **R680–R681** (*comprobado por código, aritmética exacta*; espectro quiral neto de core-30). En el encaje de D4 + E7 + E8 con
+  color y su(2)_L dentro de su(6)₁, Y deja sin romper exactamente SU(3)_c × SU(2)_L dentro de su(6), y los cinco factores ocultos
+  conmutan con Y y confinan. De los 403 estados, 114 tienen carga fraccionaria, pero **ninguno libre**: un elemento central
+  reproduce e^{2πiQ} en todos, en las 32 maneras de romper los factores ocultos. El suelo de k_Y con cargas físicas es **5/3 exacto**.
+- **R682** (*comprobado por código, índice neto*). Las tres familias forman un triplete del su(3)₁ oculto del factor 1: una
+  **simetría de familia SU(3) gaugeada**, que hay que romper para que no confine a quarks y leptones; romperla no toca Y.
+- **R683** (*condición necesaria*). 12 vevs de singletes con Y = 0 dan una dirección D-plana (solo Cartan) que cancela el FI y rompe
+  la SU(3) de familia y los dos su(2) ocultos. Con todo roto quedan **exactamente tres familias y nada más**; si solo se rompe la de
+  familia, quedan 4 × (5 + 5̄) vectoriales bajo el Modelo Estándar. Faltan la F-planitud y las reglas de selección.
+- **R684** (*comprobado por código con supuestos*: un lazo, escala de cuerda de Kaplunovsky, sin umbrales de cuerda). **Los acoplos no
+  encajan**: con SUSY espacio-temporal a 1 TeV, sin²θ_W = 0,2155 y α_s = 0,21 (medidos: 0,2312 y 0,118); sin esa SUSY, sin²θ_W ≈
+  0,172 y α_s pasa de 1. Es el hueco conocido entre la escala de cuerda y la de unificación; para cerrarlo harían falta umbrales de
+  cuerda (Δ₂−Δ_Y, Δ₃−Δ₂)/4π ≈ (3,24; 1,73).
+- **Siguiente.** Calcular los umbrales de cuerda (DKL) en D4 + E7 + E8 y ver si se acercan a (3,24; 1,73); F-planitud de los 12 vevs.
+
 ## 17 de diciembre de 2026 (cuarta entrada) · Línea de Astra, parte 21: la parte oculta paga al menos 5/3; corrección de Astra aplicada
 
 - **R640** (*comprobado por código*, exacto en los 1098 pares; #576). Los tres dobletes Q fijan por completo la parte de la

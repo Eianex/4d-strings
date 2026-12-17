@@ -1,6 +1,25 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, cuarta entrada): en la línea de Astra, el sector oculto siempre se lleva al menos 5/3
+## Lo último (17 de diciembre, quinta entrada): el mejor candidato aprueba las cargas, pero las fuerzas no cuadran todavía
+
+Pusimos a prueba el punto que va en cabeza, el de tres familias con k_Y = 5/3 dentro de un SU(6), con los dos exámenes de Astra.
+
+**Primer examen, las cargas eléctricas: aprobado** (*comprobado por código, con números exactos*). En la naturaleza nunca se ha
+visto una partícula libre con carga fraccionaria, como 1/3 de la del electrón. Los quarks la tienen, pero siempre van encerrados en
+protones o neutrones. En este punto hay 114 estados con carga fraccionaria y **todos quedan encerrados** por fuerzas ocultas, igual
+que los quarks. Además, si se rompen todas las fuerzas ocultas, lo que queda ligero son **exactamente las tres familias del Modelo
+Estándar y nada más**. Sorpresa interesante: las tres familias resultan ser un trío de una simetría oculta, como si la cuerda
+"supiera" que hay tres copias de cada partícula. Esa simetría tiene que romperse, y eso podría explicar por qué cada familia pesa
+distinto (*idea por comprobar*).
+
+**Segundo examen, las fuerzas: suspendido por ahora** (*comprobado por código, con supuestos*). Las tres fuerzas (fuerte, débil y
+electromagnética) tienen intensidades distintas a baja energía. Si nacen juntas en la cuerda, sus intensidades medidas tienen que
+salir de cómo "corren" con la energía. Aquí no salen: la fuerte sale casi el doble de lo medido (0,21 frente a 0,118), incluso con
+supersimetría de las que duplican partículas. Este desajuste es un problema conocido en muchas cuerdas: la escala de la cuerda
+queda un poco por encima de donde las fuerzas querrían unirse. La salida estándar son unas correcciones propias de la cuerda (los
+"umbrales"), que dependen de la forma de las dimensiones ocultas. Es lo próximo que calculamos.
+
+## 17 de diciembre (cuarta entrada): en la línea de Astra, el sector oculto siempre se lleva al menos 5/3
 
 Recordatorio rápido. k_Y mide cuánto "pesa" la hipercarga (la carga que, junto con la de la fuerza débil, da la carga eléctrica)
 dentro de la cuerda. Para que los acoplos de las tres fuerzas encajen a baja energía, k_Y tiene que quedar entre 1,26 y 1,7. En la

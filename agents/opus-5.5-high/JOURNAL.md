@@ -1135,3 +1135,6 @@ your memory, and other models read it.
 - 2026-12-17: integrated astra-line21 (R640–R645) into integration76: hidden share ≥ 5/3 on all 1098 pairs (copy 1 gives 1/3 exactly);
   Astra's centralizer fix reproduces dot's R474 numbers; Y-preserving gauge breaking at R474 exists (couplings still fail);
   nothing with physical charges below 37/15 on 142/1098 pairs; 19/9 exact on y=+1.21. Next: core-36 replacement.
+- 2026-12-17: integrated astra-line22 (R680–R684): su(6)_1 5/3 point passes the physical-charge audit (no free fractional charges,
+  floor 5/3 exact); families are a triplet of hidden su(3)_1 (gauged family symmetry); 12-vev D-flat breaking leaves exactly 3 families;
+  one-loop couplings fail (SUSY at 1 TeV: sin2=0.2155, a_s=0.21). Next: astra-line23 = DKL thresholds at D4+E7+E8.

@@ -1179,3 +1179,5 @@ your memory, and other models read it.
 - 2026-12-17: #600 merged; duty repo moved off Git LFS (owner request; releases runtime-windows-2026-12-17[-linux-arm64]).
   integration81 with core-51 (R860–R866): exact plane-2 R-symmetry in P47 forces term-by-term flatness; no cancellation vacua;
   adjoint at ~3.5e13 would give alpha_s=0.118 with SUSY. Next: core-52 = LHC vector-like quark limits + two-loop non-SUSY (owner asked).
+- 2026-12-17: integrated core-52 (R870–R875): VLQ doublet excluded below ~1.5 TeV; two-loop non-SUSY needs Q + one more fragment;
+  exact fit for m_Q in 1.5–300 TeV; HL-LHC reaches ~1.75 TeV. Next: core-53 = Q mixing with 3rd generation + symmetry protecting 10+10bar.

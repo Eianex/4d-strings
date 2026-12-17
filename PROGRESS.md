@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (vigésima cuarta entrada) · Núcleo, parte 52: el quark vectorial de P47 sin SUSY; límites del LHC y dos lazos
+
+- **R870** (*literatura leída*). Límites al 95 % para dobletes vectoriales (T, B) con Y = 1/6 que se desintegran a la tercera generación:
+  ATLAS 1,37 TeV (arXiv:1808.02343), CMS 1,48–1,56 TeV (arXiv:2209.07327), revisiones 1,49–1,52 TeV (arXiv:2405.17605,
+  arXiv:2412.01761). **Hoy, m_Q < ~1,5 TeV está excluido.** HL-LHC (proyección de CMS): descubrimiento a 5σ hasta 1,44 TeV, exclusión hasta
+  1,75 TeV. Si Q no se mezcla con la tercera generación, sería estable en colisionadores y aplicarían otros límites (no calculado).
+- **R871–R873** (*comprobado por código a dos lazos; k₃ = k₂ = 2, k_Y = 10/3*). **Q solo ya no basta**: falla un 8–12 % entre 1 y 10 TeV
+  (α_s ≈ 0,128–0,132). **Q más un fragmento ligero más (D, dos D, el octete fermiónico o el octete escalar) ajusta exactamente**
+  α_s = 0,1180 y sin²θ_W = 0,23121 para todo m_Q entre 1,5 TeV y ~300 TeV, con M_X = 5·10¹⁵–5·10¹⁶ GeV y M_cuerda = 4,0–4,9·10¹⁷ GeV. La
+  desintegración del protón pone el techo m_Q ≲ 10^5,5–10^6 GeV. Corrige la columna de sin²θ_W de core-49 (sin afectar a su métrica).
+- **R874–R875** (*argumento físico*). **Ventana: ~1,5 TeV a 300–1000 TeV.** Viable (no choca con ningún dato), pero comprobable solo en el
+  extremo bajo (el HL-LHC cubre ~1,5–1,75 TeV). Un descubrimiento apoyaría P47; no ver nada no lo descarta. El vacío da a estos pares masas
+  de 10¹³–10¹⁵ GeV, así que un Q ligero es un ajuste fino salvo que lo proteja una simetría.
+
 ## 17 de diciembre de 2026 (vigésima tercera entrada) · Núcleo, parte 51: una simetría R oculta impide el vacío bueno de P47
 
 - **R860** (*comprobado por código*). Superpotencial explícito hasta grado 8 en los singletes, con hasta tres inserciones Tr(ΦΦ̄): sin

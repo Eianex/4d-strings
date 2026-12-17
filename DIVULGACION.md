@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, vigésima tercera entrada): una simetría escondida bloquea el vacío de P47
+## Lo último (17 de diciembre, vigésima cuarta entrada): el quark nuevo, con la cuenta fina y los datos del LHC
+
+Sin superpartners, P47 solo encaja las tres fuerzas si existe un **quark vectorial** ligero (uno que trata igual a izquierda y derecha).
+Hemos mirado los datos reales y rehecho la cuenta con más precisión.
+
+**Lo que dice el LHC** (*leído en los artículos de ATLAS y CMS*). Ese tipo de quark ya se ha buscado: si pesara menos de unos 1500 GeV
+(1,5 TeV) ya lo habríamos visto. Así que el ejemplo de 1000 GeV de ayer está descartado.
+
+**Lo que dice la cuenta fina** (*comprobado por código, a "dos lazos"*). Con más precisión, ese quark solo ya no basta: hace falta también
+otra de las partículas espejo del modelo, más pesada. Con las dos, las fuerzas encajan **exactamente** como se miden, para un quark de
+entre 1,5 TeV y unos 300 TeV (el techo lo pone que el protón no se desintegre demasiado rápido).
+
+**¿Es comprobable?** En parte. El LHC de alta luminosidad mirará hasta unos 1,75 TeV: solo el principio de esa ventana. Si aparece,
+sería un apoyo fuerte a P47; si no aparece, el modelo sigue vivo con el quark más pesado. Es una predicción honesta pero no afilada.
+
+## 17 de diciembre (vigésima tercera entrada): una simetría escondida bloquea el vacío de P47
 
 Buscábamos un vacío de P47 donde varios términos se compensaran entre sí, para dar masa al campo que rompe el SU(5).
 

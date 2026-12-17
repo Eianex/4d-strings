@@ -1188,3 +1188,5 @@ your memory, and other models read it.
 - 2026-12-17: integrated core-54 (R890–R895): P47 N=2 thresholds universal for the SM (SM inside diagonal SU(5)_2); no moduli help;
   SM-only breaking threshold excluded by proton decay; light Q + breaking threshold fits exactly but Q is tuned.
   Next: core-56 = is the P47 class compatible with the 6A D=4 chain (gauge lattice vs 6A frame)?
+- 2026-12-17: integrated core-56 (R910–R915): P47 outside the 6A frame (gauge shape 1^16 2 6 vs needed 1^2 2 3^2 6 on 16 gauge bosons);
+  P50b/most P50a violate the energy bound; exactly one Spin(32)/Z2 class V* = (0^7,1/6,(1/3)^7,1/2) is 6A + P1. Next: core-57 = 3-family scan on V*.

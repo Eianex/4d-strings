@@ -4,6 +4,23 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (vigésima octava entrada) · Núcleo, parte 56: P47 queda fuera del marco 6A; hay una sola clase Spin(32)/Z2 que encaja (V*)
+
+- **R910** (*argumento físico; aritmética de formas comprobada por código*). El teorema de D = 4 (R134) trata el giro sobre los 24 bosones
+  transversos izquierdos (2 de espacio-tiempo, 6 geométricos y 16 gauge): restringe **cómo actúa el giro** sobre el sector gauge, no qué
+  retículo es. Con la rotación Z6-II en los bosones geométricos, 6A exige forma **1²2¹3²6¹** en los 16 bosones gauge; P47 tiene
+  1¹⁶2¹6¹ en los 24.
+- **R911** (*comprobado por código, exacto*). Energías izquierdas mínimas de los sectores torcidos (independientes del marco): 6A exige
+  al menos (−1/6, −1/3, −1/2). P47 da (−1/6, −1/3, 0) y cumple la condición 1/6 (P1); **P50b y 4 de las 6 variantes de P50a dan −2/3**
+  y no pueden ser giros 6A en ningún punto de moduli.
+- **R912–R913** (*comprobado por código*). Ninguno de los 296 tipos de elementos de Weyl de so(32) de orden que divide a 6 da a la clase
+  de P47 la forma 1²2¹3²6¹, ni en puntos su(3)³ ni en el retículo de Niemeier D₁₆⁺ ⊕ E8.
+- **R914** (*comprobado por código, exacto*). De las 75 clases de desplazamiento Spin(32)/Z2 Z6-II, 7 son marcos 6A y **exactamente una
+  cumple además la condición 1/6: V* = (0⁷, 1/6, (1/3)⁷, 1/2)**, con energías torcidas exactamente las de 6A (−1/6, −1/3, −1/2), grupo
+  SO(14) × SU(7) × U(1)³ y descripción de Niemeier con automorfismo 6A. core-50 no la exploró.
+- **R915** (*argumento físico*). **Veredicto (c): por ahora, la historia de D = 4 y la fenomenología de P47/P50 están desacopladas.** Queda
+  abierto el caso de líneas de Wilson que amplían el álgebra gauge. El puente: buscar tres familias sobre V*.
+
 ## 17 de diciembre de 2026 (vigésima séptima entrada) · Núcleo, parte 54: los umbrales de cuerda de P47 son universales
 
 - **R890** (*comprobado por código, exacto*). Espectros N = 2 de los sectores ⟨θ²⟩ (Z3, fija el plano 3, lleva W5 y W6) y ⟨θ³⟩ (Z2, fija

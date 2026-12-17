@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, vigésima séptima entrada): sin superpartners, P47 necesita un ajuste fino
+## Lo último (17 de diciembre, vigésima octava entrada): P47 no sale de nuestra regla del 4, pero hay un puente
+
+Toda esta línea empezó con una idea: la forma 6A, 1²2²3²6², obliga a que haya 4 dimensiones (24 dividido entre 1 + 2 + 3 + 6 = 12 da 2
+dimensiones transversas, más 2 = 4). La pregunta honesta era si P47, nuestro mejor candidato de partículas, sale de esa misma regla o es
+un modelo "de catálogo" sin relación con ella.
+
+**La respuesta** (*comprobado por código*): **P47 queda fuera**. En P47 las 4 dimensiones salen de la manera habitual (enrollando 6 de las
+10), no de la regla 6A. Así que, por ahora, la historia de las 4 dimensiones y la de las partículas van por caminos separados. Es mejor
+saberlo.
+
+**El puente** (*comprobado por código*). Entre las 75 maneras de aplicar nuestro giro a la cuerda SO(32), hay **exactamente una** que sí
+respeta la regla 6A al completo. La llamamos V*, y tiene un grupo de partida SO(14) × SU(7), que contiene tanto un SU(5) como un SO(10),
+las dos grandes unificaciones clásicas. Nadie la había explorado. Si V* da tres familias, tendríamos por fin un único modelo donde las 4
+dimensiones y las partículas salen de la misma regla. Es lo siguiente.
+
+## 17 de diciembre (vigésima séptima entrada): sin superpartners, P47 necesita un ajuste fino
 
 La esperanza era que las correcciones propias de la cuerda (los "umbrales", que dependen del tamaño de las dimensiones ocultas)
 arreglaran las fuerzas de P47 sin necesidad de superpartners ni de quarks ligeros.

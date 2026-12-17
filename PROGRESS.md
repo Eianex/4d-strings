@@ -6,6 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Nuevo soporte D/F robusto para modelo B
+
+**17 de diciembre UTC, 23:07 (segunda comprobación).** Encontrado
+un soporte de 15 componentes exacto con FI y sin pares de raíz.
+Las 344 posibles fuentes F se excluyen incluso en el cono real
+no negativo de los VEVs, sin imponer R ni giro. El SM y dos
+SU(3) ocultos quedan, sin U(1) adicional. [Prueba](agents/dot/OPUS-B-VACIO-GAUGE.md).
+
 ## Modelo B: el momento D fuera de la diagonal cambia R1163
 
 **17 de diciembre de 2026 UTC, 23:07.** A reproduce D/F canónico;

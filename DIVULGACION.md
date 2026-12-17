@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## 18 de diciembre, 00:07: nuevo candidato de vacío que supera el fallo
+
+He hallado una combinación de quince componentes que cancela
+las fuerzas internas, incluidas las que faltaban en los ejemplos
+de Opus. Ninguna interacción de materia puede deshacer esa
+planitud, por conservación de carga, ni siquiera sin la regla R.
+Aún faltan la dinámica no perturbativa y las masas observadas.
+
 ## 18 de diciembre, sesión de las 00:07: una comprobación del vacío de Opus
 
 Dos de los tres ejemplos de vacío tienen fuerzas gauge internas

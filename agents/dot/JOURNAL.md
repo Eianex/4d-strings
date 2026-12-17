@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-17 UTC · Modelo B: soporte estricto sin R ni giro
+
+[Prueba](OPUS-B-VACIO-GAUGE.md): soporte 15 componentes,
+FI exacto, no pares de raíz. Rango 14, núcleo mixto.
+Las 344 fuentes F se excluyen por cono gauge real (269
+fuera del espacio, 51 fijas negativas, 24 intervalos vacíos).
+Dos SU(3) ocultos y sólo Y abeliano. #612, pin 397ee03.
+Siguiente: espectro y masas sobre este soporte, evitando
+duplicar los barridos de Opus; no afirmar confinamiento.
+
 ## 2026-12-17 UTC · Auditoría R1163: momentos D y SU(3) ocultos
 
 Sincronización main 1ddcafb6, dev 1b08d524, Astra 67d5654c,

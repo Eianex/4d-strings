@@ -79,10 +79,34 @@ def reading_audit(path, a, b, al, i3: int, il: int, reading: str, S: list) -> di
         frac_r += (y - c30.allowed_charge(hw, nl)[0]).denominator != 1
         if hw != (0, 0) and nl != 0 and abs(y) == k / 2:      # |Y . r| = |Y|^2 = k_Y / 2
             lq += 1
-    return {"k": str(k), "index": v.get("index"), "frac_weights": frac_w,
+    net = net_spectrum(pt, v["x"])
+    return {"k": str(k), "index": v.get("index"), "index_min": v.get("index_at_minimiser"),
+            "attained": all(n >= 3 for n in v.get("index_at_minimiser", {}).values()),
+            "net": net, "frac_weights": frac_w,
             "weights": len(pb["states"]), "frac_roots": frac_r, "roots": len(pb["roots"]),
             "quantised": frac_w == 0 and frac_r == 0, "ladder": c37.ladder(k),
             "leptoquark_roots": lq}
+
+
+def net_spectrum(pt: c30.Point, x: list) -> dict:
+    """Net chiral content under SU(3) x SU(2) x U(1)_Y at x: multiplicity of (colour hw, su(2)
+    label, Y) minus that of its CP conjugate ((q, p), n, -Y), positive entries only, with the
+    SM names where they apply ('Q', 'u', ...; 'Q*' a conjugate). Hidden-charged multiplets are
+    counted with their hidden dimension (each reduced row is one colour x su(2) multiplet)."""
+    from collections import Counter
+
+    cnt: Counter = Counter()
+    for hw, nl, r, m in pt.mults:
+        cnt[(hw, nl, c30._dot(r, x))] += m
+    names = {v: k for k, v in c30.SM.items()}
+    names.update({((q, p), n, -y): k + "*" for k, ((p, q), n, y) in c30.SM.items()})
+    out = {}
+    for (hw, nl, y), m in cnt.items():
+        net = m - cnt.get(((hw[1], hw[0]), nl, -y), 0)
+        if net > 0 and not (hw == (0, 0) and nl == 0 and y == 0):
+            key = names.get((hw, nl, y), f"({hw[0]},{hw[1]}),{nl},{y}")
+            out[key] = net
+    return out
 
 
 def load() -> dict:

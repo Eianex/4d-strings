@@ -171,13 +171,13 @@ def two_step(pt) -> dict:
     return rec
 
 
-def floors(k: int, n: int, only: str = "") -> None:
+def floors(k: int, n: int, only: str = "", tag: str = "") -> None:
     """two_step on every reading of the new classes whose three-u^c price is <= 1.7."""
     from fractions import Fraction
 
     from strings4d import core_thirty as c30
 
-    path = OUT / f"floors-{k}.json"
+    path = OUT / f"floors-{k}{tag}.json"
     out = json.loads(path.read_text()) if path.exists() else {}
     res = json.loads((OUT / "filter.json").read_text())
     todo = []
@@ -205,26 +205,27 @@ def floors(k: int, n: int, only: str = "") -> None:
 
 def exact_pass(part: str) -> None:
     """Unbounded searches (EXACT_SECONDS) on readings whose bounded search found no flat <= 1.7
-    and that have no unbounded record yet."""
+    and that have no unbounded record yet; worker k writes exact-k.json."""
     from strings4d import core_thirty as c30
 
     k, n = map(int, part.split("/"))
-    for f in sorted(OUT.glob("floors-*.json")):
-        out = json.loads(f.read_text())
-        todo = [x for x, v in out.items() if v.get("budget", {}).get("floor", "cap") is None
-                and "exact" not in v]
-        todo = todo[k::n]
-        for key in todo:
-            lab = key.split("|")[0]
+    path = OUT / f"exact-{k}.json"
+    out = json.loads(path.read_text()) if path.exists() else {}
+    fl = _all_floors()
+    todo = sorted(x for x, v in fl.items() if x.startswith("c") and x.split("|")[0] in
+                  {p.stem for p in (OUT / "points").glob("c*.json")}
+                  and v.get("budget", {}).get("floor", "cap") is None and "exact" not in v)
+    bl: dict = {}
+    for key in todo[k::n]:
+        lab = key.split("|")[0]
+        if not any(x.startswith(lab + "|") for x in bl):
             bl = {f"{la}|{emb}": mk for _, la, emb, mk in _only_class_points(OUT, (lab,))}
-            pt = bl[key.rsplit("|", 1)[0]]()
-            if key.endswith("|conj"):
-                pt = c30.conjugate(pt)
-            rec = _floor_rec(pt, None, EXACT_SECONDS, 200_000)
-            cur = json.loads(f.read_text())          # the pipe may be writing this file too
-            cur.setdefault(key, {})["exact"] = rec
-            f.write_text(json.dumps(cur, indent=0))
-            print(key, rec["floor"], flush=True)
+        pt = bl[key.rsplit("|", 1)[0]]()
+        if key.endswith("|conj"):
+            pt = c30.conjugate(pt)
+        out[key] = {"exact": _floor_rec(pt, None, EXACT_SECONDS, 200_000)}
+        path.write_text(json.dumps(out, indent=0))
+        print(key, out[key]["exact"]["floor"], flush=True)
 
 
 def recap(part: str) -> None:
@@ -249,7 +250,8 @@ def recap(part: str) -> None:
 def _all_floors() -> dict:
     """key -> {'exact': rec, 'budget': rec} from every floors/recap file of this folder."""
     fl: dict = {}
-    for f in sorted(OUT.glob("floors-*.json")) + sorted(OUT.glob("recap-*.json")):
+    for f in (sorted(OUT.glob("floors-*.json")) + sorted(OUT.glob("recap-*.json"))
+              + sorted(OUT.glob("exact-*.json"))):
         for key, v in json.loads(f.read_text()).items():
             fl.setdefault(key, {}).update(v)
     return fl
@@ -310,16 +312,23 @@ def report() -> None:
         for rd in ("direct", "conj"):
             r = v.get(rd, {})
             k2 = f"{key}|{rd}"
-            f, st = final_floor(fl[k2]) if k2 in fl else (None, "not-run")
+            u = r.get("uc")
+            if k2 in fl:
+                f, st = final_floor(fl[k2])
+            else:
+                f, st = None, "no-uc" if u is None else "filtered"   # uc > 1.7: floor > 1.7
             rows.append({"point": v["point"], "emb": v["emb"], "reading": rd, "uc": r.get("uc"),
                          "floor3": f, "status": st,
                          "index3": (fl.get(k2, {}).get(
                              "exact" if st == "exact" else "budget", {}).get("index")),
+                         "attained": (fl.get(k2, {}).get(
+                             "exact" if st == "exact" else "budget", {}).get("attained")),
                          "audit": aud.get(k2)})
     recap = []
     for key in capped32():
         f, st = final_floor(fl.get(key, {}))
         recap.append({"key": key, "floor3": f, "status": st, "audit": aud.get(key),
+                      "attained": fl.get(key, {}).get("budget", {}).get("attained"),
                       "seconds": fl.get(key, {}).get("budget", {}).get("seconds")})
     data = {"classes": {lab: {k: census[lab][k] for k in ("roots", "det", "points", "g0")}
                         for lab in builds},
@@ -354,14 +363,19 @@ if __name__ == "__main__":
 
         k, n = map(int, sys.argv[2].split("/"))
         _use(OUT)
-        for r in missing()[k::n]:
+        todo = missing()[k::n]
+        if sys.argv[3:] == ["rev"]:      # a free worker helps from the other end of a list
+            todo = todo[::-1]
+        for r in todo:
+            if (OUT / "points" / f"{r['label']}.json").exists() and sys.argv[3:] == ["rev"]:
+                continue
             build_one(r, m)
             lab = r["label"]
             if "error" in json.loads((OUT / "points" / f"{lab}.json").read_text()):
                 continue
             s32._points = lambda lab=lab: _only_class_points(OUT, (lab,))
             s32.filt([lab])
-            floors(k, n, lab)
+            floors(k, n, lab, "r" if sys.argv[3:] == ["rev"] else "")
     elif stage == "floors":
         k, n = map(int, sys.argv[2].split("/"))
         _use(OUT)

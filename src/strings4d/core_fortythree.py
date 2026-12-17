@@ -641,8 +641,16 @@ def peel(labs: list, cms: list) -> dict:
     wts = Counter(labs)
     fw: dict = {}
     dec: Counter = Counter()
+    # height of a weight = sum of its simple-root coefficients (C^-1 rows): a weight of maximal
+    # height is dominant, so it is the highest weight of an irrep (the sum of Dynkin labels is
+    # not monotone for rank >= 3 and can pick a non-dominant weight)
+    hts = [np.linalg.inv(np.array(cm, dtype=float)).sum(axis=1) for cm in cms]
+
+    def height(t):
+        return sum(float(np.dot(h, x)) for h, x in zip(hts, t, strict=True))
+
     while wts:
-        top = max(wts, key=lambda t: (sum(sum(x) for x in t), t))
+        top = max(wts, key=lambda t: (round(height(t), 9), t))
         m = wts[top]
         dec[top] += m
         parts = []

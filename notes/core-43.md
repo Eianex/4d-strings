@@ -5,8 +5,8 @@ Registros R780–R784. Autor `opus-5.5-high`, 17 de diciembre de 2026. Continúa
 usamos los primos 2 y 3.
 
 Código: [`src/strings4d/core_fortythree.py`](../src/strings4d/core_fortythree.py); datos:
-[`scripts/core43_spectra.py`](../scripts/core43_spectra.py) → `tests/data/core43.json` (unos 10
-minutos por modelo con un proceso, @@HOURS@@ horas en total con dos); pruebas rápidas:
+[`scripts/core43_spectra.py`](../scripts/core43_spectra.py) → `tests/data/core43.json` (5 minutos por modelo B o C y
+15–25 por modelo A con un proceso; unas 8 horas en total con dos, en una máquina cargada); pruebas rápidas:
 [`tests/test_core_fortythree.py`](../tests/test_core_fortythree.py) (desde los datos
 guardados).
 
@@ -36,7 +36,12 @@ Ninguno pasa, y por dos razones independientes:
    hay uno solo. Sin tres (3, 2) no hay tres familias, sea cual sea k_Y. La búsqueda exacta de
    core-38 con cargas cuantizadas módulo cada clase del centro oculto (todas las clases, las dos
    lecturas) no encuentra nada hasta k_Y = 6.
-4. **R783 · Tipo A = el punto de siempre.** @@R783@@
+4. **R783 · Tipo A: la misma álgebra que D4 + E8², tampoco abre la ventana (comprobado por
+   código).** Los modelos A construidos tienen todos el mismo espectro (mismos irreps de g0,
+   Tr Q_A = 1440, 259 estados no torcidos). Con el color en el su(3)₁ suelto y su(2)_L en uno de
+   los su(2)₁ salen 8 dobletes de quarks netos, pero en las 24 clases de pegamento de la ventana
+   (h_c ≡ 1/12 o 1/24) no hay hipercarga de tres familias por debajo de 1,7. Con color y
+   su(2)_L dentro de un su(6)₁ es el 5/3 de SU(5) ya conocido (R720).
 5. **R784 · Veredicto (comprobado por código en la muestra).** En los 52 modelos no hay tres
    familias con k_Y ∈ {4/3, 3/2} y cargas confinadas, así que no hay grupo oculto que estudiar
    (no calculamos coeficientes beta) ni cargas que auditar (R641 no se aplica). La ventana de
@@ -47,7 +52,7 @@ Ninguno pasa, y por dos razones independientes:
 | R780 | Espectro quiral completo de los 52 modelos de R764 (con los estados de la línea de Wilson): base LLL + Smith con transformaciones pequeñas; una sola elección de clases de quiralidad θ²/θ³ sin anomalías por modelo, y con ella todas las anomalías cancelan (Green–Schwarz universal, c = 1/12) | comprobado por código |
 | R781 | Filtro R730 sobre las álgebras de los 52 modelos: B y B′ no tienen clase oculta con h_c ≡ 1/12 o 1/24; A sí (es D4 + E8²); C y C′ sin color de nivel 1 | comprobado por código (aritmética exacta) + teorema R730 (argumento físico a nivel > 1, R736) |
 | R782 | Contenido: 0 multipletes (3, 2) en los 24 modelos B, 1 en los 2 B′; la búsqueda confinada exacta no da nada hasta 6 en ninguna clase de pegamento | comprobado por código |
-| R783 | @@R783T@@ | comprobado por código |
+| R783 | Tipo A: espectros idénticos entre sí (Tr Q_A = 1440); con color su(3)₁ y su(2)_L = un su(2)₁ hay 8 (3, 2) netos en una elección, pero ninguna hipercarga de tres familias ≤ 1,7 en las clases de ventana | comprobado por código |
 | R784 | Veredicto: ningún modelo de la muestra tiene tres familias en 4/3 o 3/2 con cargas confinadas | comprobado por código (muestra de 52; no exhaustivo) |
 
 ## 1. Lo básico
@@ -127,7 +132,23 @@ anomalías cúbicas no abelianas son cero (t·x = 0 para x en un factor simple) 
 U(1)_A–G_a² van como el nivel k_a. Además la anomalía gravitatoria (1/24)·Tr Q_A tiene que
 coincidir con las mixtas, (1/k_a)·Tr(Q_A T_a²) = c·Tr Q_A/2, lo que fija **c = 1/12**.
 
-**Resultado.** @@R780RES@@
+**Resultado.** En todos los modelos construidos hay **una sola** elección de clases sin anomalía
+(la siguiente mejor deja un residuo relativo ≥ 0,02), y con ella:
+
+| tipo | modelos | estados (no torcidos + θ + θ² + θ⁴ + θ³) | Tr Q_A | residuo GS | c |
+|---|---|---|---|---|---|
+| A | @@NA@@ | 259 + 78 + 39 + 42 + 42 | 1440 | ≤ 10⁻¹⁴ | 1/12 |
+| B | 24 | 88 + 78 + 39 + 42 + 42 | 360 | ≤ 10⁻¹⁴ | 1/12 |
+| B′ | 2 | 88 + 78 + 39 + 42 + 42 | 1008 | ≤ 10⁻¹⁴ | 1/12 |
+| C | 12 | 58 + 78 + 39 + 42 + 42 | 216 | ≤ 10⁻¹⁴ | 1/12 |
+| C′ | 1 | 58 + 78 + 39 + 42 + 42 | 864 | ≤ 10⁻¹⁴ | 1/12 |
+
+(Tr Q_A con Q_A normalizado por B(Q_A, X) = Tr X.) La regla que sale es la misma que en Gepner,
+desplazada: los zurdos de θ² son siempre la clase de 39 estados y los diestros la de 42 (están a
+3 de distancia), y en θ³ una de las dos clases de 42 (la otra tiene 44). Lo que cambia de un
+modelo a otro es la etiqueta de la clase (un desplazamiento global de la fase de σ en el sector
+torcido), no el contenido. Confianza: **comprobado por código**
+(`test_r780_unique_anomaly_free_class_choice`, `test_r780_class_shift`).
 
 ## 3. R781: el filtro R730
 
@@ -156,7 +177,13 @@ Descomponemos cada espectro bajo su(3)_c × su(2)_L × (el resto, todo de tipo A
 lee como su(2)_L × su(2)′ con etiquetas a_l y a_s + a_l) y contamos los multipletes (3, 2) y
 (3̄, 2): cada familia del Modelo Estándar necesita uno (el doblete de quarks Q).
 
-@@R782RES@@
+| tipo | (3, 2) | (3̄, 2) | tripletes de color (con multiplicidad oculta) |
+|---|---|---|---|
+| B (24 modelos) | 0 | 0 | 20 |
+| B′ (2 modelos) | 1 y 0 | 0 y 1 | 20 |
+
+Es decir, en B **no hay ningún doblete de quarks**, y en B′ hay uno. Sin tres (3, 2) no hay
+tres familias del Modelo Estándar, con o sin confinamiento.
 
 El primer modelo B, por ejemplo, tiene 20 tripletes de color (contando la multiplicidad oculta),
 todos singletes de su(2)_L y de su(2)′. Los estados con su(2)_L son leptones o Higgs en potencia,
@@ -171,7 +198,22 @@ hay ningún punto admisible. Confianza: **comprobado por código** (`confined_sc
 
 ## 5. R783: los modelos de tipo A
 
-@@R783LONG@@
+El tipo A tiene el álgebra de D4 + E8² (su(6)₁² + su(3)₁ + su(2)₁² + su(2)₃). Pasa el filtro de
+R781 porque hay clases con h_c ≡ 1/12 (su(6)₁ clase 3 con h = 3/4 más su(3)₁ con 1/3:
+13/12 ≡ 1/12). Construimos @@NA@@ de los 13 espectros (cada uno cuesta 15–25 minutos con un
+proceso). Todos coinciden: mismos irreps de todo g0, Tr Q_A = 1440 y 259 + 78 + 39 + 42 + 42
+estados.
+
+Con el color en el su(3)₁ suelto, hay dos elecciones de su(2)_L de nivel 1 (los dos su(2)₁).
+Una da 8 (3, 2) netos, la otra |1|. Para las dos pasamos la búsqueda exacta de core-38 en las
+clases de pegamento de la ventana (las que tienen k_min(h_c) = 4/3 o 3/2, 24 por elección) y en
+las dos lecturas, con tope 1,7: **nada**. La elección con color y su(2)_L dentro de un mismo
+su(6)₁ es la de SU(5) (5/3, R720), ya conocida y con el problema de que su(6)₁ no se rompe con
+ingredientes de orden 2 y 3 (core-36).
+
+No comparamos estado a estado con el punto D4 + E8² sin línea de Wilson; que el álgebra y los
+invariantes coincidan en todos los modelos A sugiere que son el mismo modelo (core-41 ya decía
+que la red vecina reconstruye el E8), pero no lo hemos demostrado.
 
 ## 6. Qué es conocido y qué es nuestro
 

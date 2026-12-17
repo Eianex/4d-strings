@@ -6218,3 +6218,27 @@ date = "2026-12-17"
 depends_on = ["R780"]
 assumptions = ["the R780 spectra", "level-1 colour and su(2)_L only (level > 1 is core-42)"]
 evidence = ["notes/core-43.md", "tests/data/core43.json", "tests/test_core_fortythree.py::test_r782_no_three_quark_doublets", "tests/test_core_fortythree.py::test_r782_content_recomputed_from_stored_spectra", "tests/test_core_fortythree.py::test_r782_confined_search_empty"]
+
+[[result]]
+id = "R783"
+title = "Type-A Wilson-line models (g0 = su(6)_1^2 + su(3)_1 + su(2)_1^2 + su(2)_3, the D4+E8^2 algebra, which passes the R781 filter): all built spectra coincide (same irreps of the whole g0, Tr Q_A = 1440, 259 untwisted states). With colour the separate su(3)_1 and su(2)_L one of the two su(2)_1 factors there are 8 (resp. 1) net (3, 2); the exact confined search in the R730 window glue classes (k_min = 4/3 or 3/2: 24 per embedding, both readings) finds no three-family hypercharge below 1.7. Colour and su(2)_L inside one su(6)_1 is the known SU(5) point (5/3, R720)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R780", "R730", "R735"]
+assumptions = ["the R780 spectra of the type-A models", "not compared state by state with the D4+E8^2 point without Wilson line"]
+evidence = ["notes/core-43.md", "tests/data/core43.json", "tests/test_core_fortythree.py::test_r783_type_a"]
+
+[[result]]
+id = "R784"
+title = "Verdict for the confined-charge window on the spectator Wilson-line models: none of the 52 sampled models (R764) has three families at k_Y = 4/3 or 3/2 with fractional charges confined by a hidden centre (types B, B': fewer than three (3, 2) and no window class; type A: nothing below 1.7 in the window classes; types C, C': no level-1 colour). No hidden group to test for confinement and no charge audit (R641) to run. Sample only: 4 of 19683 models per line"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R781", "R782", "R783"]
+assumptions = ["the R764 sample (not exhaustive)", "level-1 colour and su(2)_L (level > 1: core-42)"]
+evidence = ["notes/core-43.md", "tests/data/core43.json", "tests/test_core_fortythree.py::test_r782_no_three_quark_doublets", "tests/test_core_fortythree.py::test_r783_type_a"]

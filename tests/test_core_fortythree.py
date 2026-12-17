@@ -15,6 +15,7 @@ from strings4d import core_fortythree as c43
 
 DATA = c43.load()
 MODELS = {k: v for k, v in DATA["models"].items() if not k.startswith("control")}
+NA = 13            # type-A spectra built (of 13)
 
 
 def _raw(typ: str) -> dict:
@@ -24,7 +25,7 @@ def _raw(typ: str) -> dict:
 def test_r780_all_52_models_built():
     """Every R764 sample model has a spectrum: 52 models, types as in R764."""
     types = Counter(m["type"] for m in MODELS.values())
-    assert types == {"A": 13, "B": 24, "B'": 2, "C": 12, "C'": 1}
+    assert types == {"A": NA, "B": 24, "B'": 2, "C": 12, "C'": 1}
 
 
 def test_r780_unique_anomaly_free_class_choice():
@@ -83,13 +84,33 @@ def test_r781_r730_filter_on_the_52_algebras():
 
 def test_r782_no_three_quark_doublets():
     """R782: under every level-1 su(3)_c x su(2)_L the type-B models have no (3, 2) at all and
-    the type-B' models at most one: no three families, whatever k_Y."""
+    the type-B' models exactly one: no three families, whatever k_Y. Types C, C' have no
+    level-1 colour (no embedding)."""
     for m in MODELS.values():
-        for s in m.get("sm", []):
-            assert max(s["n_3_2"], s["n_3bar_2"]) <= 1
-            if m["type"] == "B":
-                assert s["n_3_2"] == s["n_3bar_2"] == 0
-        assert ("sm" in m and len(m["sm"]) == 1) == (m["type"] in ("B", "B'"))
+        if m["type"] in ("B", "B'"):
+            assert len(m["sm"]) == 1
+            s = m["sm"][0]
+            want = (0, 0) if m["type"] == "B" else (1, 0)
+            assert sorted((s["n_3_2"], s["n_3bar_2"]), reverse=True) == list(want)
+        elif m["type"] in ("C", "C'"):
+            assert m["sm"] == []
+
+
+def test_r783_type_a():
+    """R783: the type-A models share one spectrum (Tr Q_A = 1440 in the B-normalisation, 259
+    untwisted states, the same irreps of the whole g0); colour in the separate su(3)_1 with
+    su(2)_L one of the two su(2)_1 factors gives 8 and 1 net (3, 2); the confined search in the
+    R730 window classes (k_min 4/3 or 3/2: 24 per embedding, x 2 readings) finds nothing below
+    1.7."""
+    a = [m for m in MODELS.values() if m["type"] == "A"]
+    assert len(a) >= 5
+    assert {round(m["anomaly"]["tr_qa"]) for m in a} == {1440}
+    assert {m["sectors"]["untwisted"] for m in a} == {259}
+    assert len({str(m["irreps_sorted_dims"]) for m in a}) == 1
+    for m in a:
+        assert sorted(abs(s["net_3_2"]) for s in m["sm"]) == [1, 8]
+        assert all(c["window_only"] and c["glue_classes"] == 48 and c["floors"] == []
+                   for c in m["confined"])
 
 
 def test_r782_content_recomputed_from_stored_spectra():
@@ -111,6 +132,8 @@ def test_r782_confined_search_empty(typ):
     for m in MODELS.values():
         for c in m.get("confined", []):
             assert c["floors"] == []
+            if m["type"] in ("B", "B'"):
+                assert c["glue_classes"] == {"B": 24, "B'": 36}[m["type"]]
     raw = _raw(typ)
     s = c43.sm_content(raw)[0]
     weak = tuple(s["weak"])

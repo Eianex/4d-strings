@@ -79,7 +79,9 @@ def run(key: str, j: int, typ: str, row: dict) -> dict:
     t0 = time.time()
     idx = c43.sample_index(key, j) if key != "control" else -1
     nb = c43.model(key, idx) if key != "control" else control_nb()
+    print("  model", key, j, round(time.time() - t0), flush=True)
     sw = c43.sector_weights(nb, f"{key}#{idx}")
+    print("  weights", round(time.time() - t0), flush=True)
     scan = []
     for cl in itertools.product(sorted(sw["g2"]), sorted(sw["g2"]), sorted(sw["g3"])):
         if cl[0] == cl[1]:
@@ -95,13 +97,16 @@ def run(key: str, j: int, typ: str, row: dict) -> dict:
            "best_residuals": sorted(s["res"] for s in scan)[:3]}
     if len(good) == 1:
         raw = c43.raw_of(sw, tuple(good[0]), f"{key}#{idx}")
+        print("  raw", round(time.time() - t0), flush=True)
         an = c43.anomaly_checks(raw)
         from collections import Counter
         rec.update(sectors=dict(Counter(raw["sectors"])), factors=raw["factors"],
                    levels=[str(fd["level"]) for fd in c43.c38.factor_data(raw)], anomaly=an,
                    states=len(raw["q"]))
         rec["irreps_sorted_dims"] = c43.irreps_summary(raw)
+        print("  irreps", round(time.time() - t0), flush=True)
         sm = c43.sm_content(raw)
+        print("  sm", round(time.time() - t0), flush=True)
         rec["sm"] = [{k: v for k, v in s.items() if k != "irreps"} for s in sm]
         rec["confined"] = []
         for s in sm:

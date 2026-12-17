@@ -8305,3 +8305,87 @@ date = "2026-12-17"
 depends_on = ["R1210", "R1211", "R1213", "R1214", "R1215"]
 assumptions = ["judgement of promise is heuristic"]
 evidence = ["notes/front-b-2.md"]
+
+[[result]]
+id = "R1220"
+title = "Front B-3: for a symplectic Z_n on K3 (Nikulin-Mukai F(d) = 24/psi(d)), the DHVW orbifold Euler number (1/m) sum_{e|m} J_2(e) F(e) is 24 for every subgroup and equals chi of the minimal resolution, because sum_{e|d} J_2(e) = d^2 (McKay for cyclic A_{d-1} points); K3/Z6 has 2A5 + 2A2 + 2A1, chi(X/G) = 8, 16 exceptional curves, dim H*^G = 8, 8 + 16 = 24"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1214"]
+assumptions = ["DHVW formula chi_orb = (1/|G|) sum over commuting pairs chi(X^g cap X^h): bibliographic data verified on INSPIRE (Nucl. Phys. B261 (1985) 678, B274 (1986) 285), text not re-read; we check it against a direct count of the resolution; 'the minimal resolution of K3/G is K3' is standard (Nikulin 1979), not re-read"]
+evidence = ["lean:FourDStrings.FrontB3.quotient_order_six", "lean:FourDStrings.FrontB3.jordan_sum_six", "tests/test_front_b3.py::test_dhvw_equals_resolution_for_every_subgroup", "tests/test_front_b3.py::test_resolution_identity_is_general", "tests/test_front_b3.py::test_order_six_quotient", "notes/front-b-3.md"]
+
+[[result]]
+id = "R1221"
+title = "Front B-3: R1200 is the K3 statement 'every resolved quotient of K3 by a subgroup of <f> again has Euler number 24': chi_orb = 24 for all subgroups <=> F(d) = 24/psi(d) (Moebius); on the string side F(d) = fixed strands = trace of g^a on the 24-dim permutation module, on K3 F(d) = Lefschetz trace on H*(K3), so the same equations; for n = 6 the system is solved in Lean"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200", "R1220"]
+assumptions = ["identification of the 24 strands with H*(K3) as a Z_n-module (equal characters) is literature (Mukai; Huybrechts ch. 15) plus R1222; Lean covers n = 6, code covers n <= 40"]
+evidence = ["lean:FourDStrings.FrontB3.euler24_iff_order_six", "lean:FourDStrings.FrontB3.psi_values", "tests/test_front_b3.py::test_euler_24_forces_mukai_count", "notes/front-b-3.md"]
+
+[[result]]
+id = "R1222"
+title = "Front B-3: physical meaning of D - 2 = |Fix(f)|: in heterotic on T^4 x T^n = IIA on K3 x T^n (n = 6 - D), the 24 left-moving transverse oscillators = (D-2) + n + (20 negative directions of H*(K3)) have the same Z_N character as H*(K3) (the positive 4-plane is fixed by a symplectic f), in every D; so tr(g | internal left) = |Fix| - (D - 2), and 'spacetime = fixed strands' <=> the CHL twist is traceless on the internal left bosons <=> for 6A in D = 4 it is the fixed-point-free permutation 2^2 3^2 6^2 of the 22 internal bosons; the largest D with spacetime inside the fixed strands is 2 + 24/psi(N) = 26, 10, 8, 6, 4 for N = 1, 2, 3, 4, 6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1221"]
+assumptions = ["heterotic/IIA duality with Gamma^{20,4} = H*(K3) (Harvey-Strominger hep-th/9504047, abstract read); requiring the internal twist to be traceless (no spectator internal strand) is a criterion, not a consistency condition: Z_N CHL models also exist where it fails"]
+evidence = ["tests/test_front_b3.py::test_oscillators_carry_k3_character", "lean:FourDStrings.FrontB3.chl_order_six", "arXiv:hep-th/9504047", "notes/front-b-3.md"]
+
+[[result]]
+id = "R1223"
+title = "Front B-3: the 4D N = 4 CHL Z6 string (cycle shape 1^2 2^2 3^2 6^2, Govindarajan-Gopala Krishna arXiv:0907.1410): Siegel weight k = 2 (sum of exponents = 2(k+2) = 8), 6 vector multiplets, gauge rank 12 (generic U(1)^12); the same counting reproduces Jatkar-Sen k = 24/(N+1) - 2 and r = 48/(N+1) + 4 for prime N (hep-th/0510147 eqs. 1.4, 2.1) and CHL's rank (6,14) for N = 2 (hep-th/9505054). D = 4 is an input there (T^6), N = 4 makes it non-chiral, and nothing selects 3 or SU(3)xSU(2)xU(1)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1222"]
+assumptions = ["rank = cycles + 4 for composite N is our invariant-lattice count, checked against the prime-N literature only; the Z6 table row of 0907.1410 was not read verbatim"]
+evidence = ["arXiv:0907.1410", "arXiv:hep-th/0510147", "arXiv:hep-th/9505054", "tests/test_front_b3.py::test_chl_z6_data_and_jatkar_sen", "notes/front-b-3.md"]
+
+[[result]]
+id = "R1224"
+title = "Front B-3: over all 1575 cycle shapes of 24 points, 'every power is balanced (m_l = m_{N/l})' and 'every power has a massless first twisted level' (R1200) select the same 12 shapes; balanced => twisted vacuum -1/N is proved in Lean for any N. With the Persson-Volpato balance criterion (arXiv:1504.07260 eq. 1.6) this reads: R1200 <=> every sub-CHL model is Fricke S-self-dual"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200"]
+assumptions = ["the Fricke-self-duality reading uses Persson-Volpato's criterion as quoted; their table of models was not read; the converse direction is exhaustive code, not a proof"]
+evidence = ["lean:FourDStrings.FrontB3.balanced_twisted_vacuum", "lean:FourDStrings.FrontB3.balanced_massless", "tests/test_front_b3.py::test_fricke_self_duality_equals_all_powers_massless", "arXiv:1504.07260", "notes/front-b-3.md"]
+
+[[result]]
+id = "R1225"
+title = "Front B-3: CHL Z6 = (6A | trivial) plus a 1/6 shift, N = 4, D = 4 chosen; front-a-1 = (6A | 1^2 3^2) without shift, N = 2, D = 4 forced by left-right level matching. Same left 6A and the same spacetime = the 2 fixed strands; they differ on the right. Reading front-a-1's right 1^2 3^2 as an order-3 rotation of the holomorphic 2-form of K3 plus one of T^2 is an idea to check"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1223"]
+assumptions = ["front-a-1 (R1100-R1107, in particular R1103) lives on branch opus-5.5-high/front-a-1, not yet merged here"]
+evidence = ["notes/front-b-3.md"]
+
+[[result]]
+id = "R1226"
+title = "Front B-3 synthesis: one object, a K3 surface with a symplectic automorphism of order 6 (M24 class 6A inside M23), gives chi = 24, the shape 1^2 2^2 3^2 6^2, |Fix| = 2 = D - 2, the eta product eta_6A that counts dyons in the 4D Z6 CHL string, Fricke self-duality, and 1/2 + 1/3 + 1/6 = 1 (6 perfect; also in K3/Z6, whose singular points have stabilisers of orders 2, 3, 6, two of each); not explained: why spacetime = the fixed strands, chirality (N = 4 is non-chiral), families, the SM group"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1201", "R1220", "R1221", "R1222", "R1223", "R1224"]
+assumptions = ["the thesis is a conjecture built on the formal and literature items above"]
+evidence = ["notes/front-b-3.md"]

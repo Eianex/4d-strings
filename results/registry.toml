@@ -9445,3 +9445,96 @@ date = "2026-12-17"
 depends_on = ["R1281"]
 assumptions = ["only the eight plane classes of Leech, N(A1^24) and N(A2^12) checked"]
 evidence = ["tests/test_front_b9.py::test_r1281_b_is_the_parity_of_I", "notes/front-b-9.md"]
+[[result]]
+id = "R1030"
+title = "Exact 6A frame search at theta-invariant enhanced points of the Spin(32)/Z2 Z6-II SU(3)^3 models with discrete Wilson lines: points as labelled lattices Y2 = Z[omega] y0 (y0^2 in {2/3, 4/3, 2}) and Y3 (one or two vectors of norm 1 or 2) glued to Lambda_A*/Lambda_A (a superset of the realisable ones); roots (x, y) with x in Lambda_A + c(y), x^2 + y^2 = 2; inner points (pure torus roots contain A1^2, A1 line or A2: theta^ = e(V + x_rho)) get the exact test (some embedding of menu pieces A1, A2, A5, D4, D6(3b3b), E6(a2), E7(a4), E8(a8) with x - P(u0) in (L cap span R')*); outer points get two necessary tests (linear part over the twisted Weyl cosets, and theta^2 / theta^3 frames); plane 1 never mixes and contributes PHI6 (generic T1) or REFL (its SU(3) point, the outer flip class), never -1 (order). Reproduces the core-66 witnesses (V* and the 12/12 witness: frame D4 + 3A2; 6/12 witnesses and the near miss: none)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1010", "R1011", "R1016"]
+assumptions = ["every Weyl element of order dividing 6 is conjugate to a product of the menu pieces (Carter 1972; checked for E6, 15 classes)", "the lift of each piece is e(x) with x = rho/h, rho/6 or the core-56 D6 coordinates (Kostant, Springer)", "points enumerated as consistent labelled configurations (superset)"]
+evidence = ["src/strings4d/core_sixtyeight.py", "tests/test_core_sixtyeight.py::test_r1030_menu_and_weyl_class_tables", "tests/test_core_sixtyeight.py::test_r1030_targets", "tests/test_core_sixtyeight.py::test_r1031_generic_point_is_exact_conjugacy", "notes/core-68.md"]
+
+[[result]]
+id = "R1031"
+title = "Exact conjugacy in G_A (generic point) for the 296 V* models that pass R960 and R960*: all 80 12/12 models are 6A with an explicit frame D4 + 3A2 (core-66 had 76 by trace), and none of the 216 open models has a frame there (also not the 13 with 8/12 whose fixed-lattice trace matched: the trace is not sufficient)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1030", "R1015"]
+assumptions = ["R1030 method assumptions"]
+evidence = ["scripts/core68_scan.py", "tests/data/core68.json", "tests/test_core_sixtyeight.py::test_r1031_generic_point_is_exact_conjugacy", "tests/test_core_sixtyeight.py::test_r1031_r1033_scan_summary", "notes/core-68.md"]
+
+[[result]]
+id = "R1032"
+title = "No 6A frame at any inner enhanced point for the 216 open V* models: 4047 inner points (with mixed roots or products), each with both plane-1 shapes (rotation PHI6 at generic T1, REFL at its SU(3) point), 8094 exact searches, no frame; mixing of gauge and torus bosons does not rescue 6A wherever the torus rotation is a Weyl element"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1030", "R1031"]
+assumptions = ["R1030 method assumptions"]
+evidence = ["scripts/core68_scan.py", "tests/data/core68.json", "tests/test_core_sixtyeight.py::test_r1031_r1033_scan_summary", "tests/test_core_sixtyeight.py::test_r1032_one_enhanced_model", "notes/core-68.md"]
+
+[[result]]
+id = "R1033"
+title = "Outer enhanced points of the 216 open V* models: the exact linear test (no rho' w of the target shape) excludes 26395 point tests, the theta^2 / theta^3 frame tests another 5147; 147 models have every point excluded and are not 6A in any frame (mixed frames included); 69 keep outer point tests that pass both necessary tests (counts for plane 1 generic + plane 1 at its SU(3) point: plane-3 outer passing theta^2 474 + 0, plane-2 outer (y0^2 = 4/3) passing theta^3 116 + 92, both planes outer 288 + 288) and are undecided; none is 6A"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1030", "R1032", "R1011"]
+assumptions = ["R1030 method assumptions", "at outer points only necessary conditions are tested (twisted Kac conjugacy with glue not programmed)"]
+evidence = ["scripts/core68_scan.py", "tests/data/core68.json", "tests/test_core_sixtyeight.py::test_r1031_r1033_scan_summary", "notes/core-68.md"]
+
+[[result]]
+id = "R1034"
+title = "Weyl class tables used at outer points: elements of order dividing 6 with cyclotomic characteristic polynomial: W(E6) 15 classes (Carter's list), W(E7) 26, W(E8) 39; twisted cosets -W(A_n), -W(E6), W(D_n) flip (odd number of negative cycles) and W(D4) triality (6 shapes, the triality itself Phi1^2 Phi3); an orbit of ell components contributes the ell-th roots of the eigenvalues"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1030"]
+evidence = ["tests/test_core_sixtyeight.py::test_r1030_menu_and_weyl_class_tables", "notes/core-68.md"]
+
+[[result]]
+id = "R1035"
+title = "Control without Wilson lines (no mixing): the exact point search gives V* a frame at 6 of its 8 labelled configurations (all inner) and none at any inner configuration for the other five shift classes that pass R960, as in R1012"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1030", "R1012"]
+evidence = ["tests/data/core68.json", "tests/test_core_sixtyeight.py::test_r1035_no_wilson_lines", "notes/core-68.md"]
+
+[[result]]
+id = "R1036"
+title = "Honest family count for the 296 V* models that pass R960 and R960*: the core-61 bound is the net chiral index n(3,2) - n(3b,2) summed over all other charges (invariant under every SU(3) x SU(2)-preserving mass, mixing or moduli change); it is at most 2 in all 296 (87 / 129 / 80 with 0 / 1 / 2, equal model by model to q_index_bound); gross copies of (3,2) reach 5-6 (40 models with >= 3 in some embedding) always with mirrors. Experiment fixes net 3 in (3,2)_{1/6} and no chiral coloured weak-doublet exotics, so net <= 2 is excluded whatever the mirrors do"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R966", "R1015"]
+assumptions = ["SU(3) x SU(2) regular and level 1 inside the gauge group at generic moduli (no diagonal or higher-level embeddings, no SU(3) built from mixed roots of an enhanced point)", "the experimental exclusion of chiral exotics with masses only from electroweak breaking (arXiv:1204.1252, arXiv:1204.1975) is literature, not checked here"]
+evidence = ["scripts/core68_scan.py", "tests/data/core68.json", "tests/test_core_sixtyeight.py::test_r1036_family_audit_matches_core61", "tests/test_core_sixtyeight.py::test_r1036_family_summary", "notes/core-68.md"]
+
+[[result]]
+id = "R1037"
+title = "Verdict core-68: V* with discrete Wilson lines on SU(3)^3 = G2 x SU(3) x SO(4) gives no three-family model, 6A or not (net index <= 2 in all 296 models that pass R960 and R960*); for the frame question 80 are 6A, 147 are not 6A in any frame (mixed included), 69 remain undecided only through twisted frames at outer points; there are no continuous Wilson lines for a shift embedding on this torus; other constructions with the same trace fingerprint (other Z6-II lattices, E8 x E8, gauge twists as rotations) are not covered"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1031", "R1032", "R1033", "R1036", "R1016", "R966"]
+assumptions = ["R1030 method assumptions", "twisted frames at outer points open for 69 models", "family count assumptions of R1036"]
+evidence = ["notes/core-68.md"]

@@ -15,6 +15,8 @@ import FourDStrings.FractionalModes
 import FourDStrings.FractionalShuffle
 import FourDStrings.FrontA
 import FourDStrings.FrontA2
+import FourDStrings.FrontA3
+import FourDStrings.FrontA4
 import FourDStrings.GeometricCubic
 import FourDStrings.GeometricSixA
 import FourDStrings.HeteroticRightCharges
@@ -53,3 +55,8 @@ import FourDStrings.FrontB
 import FourDStrings.FrontB2
 import FourDStrings.FrontB3
 import FourDStrings.FrontB4
+import FourDStrings.FrontB5
+import FourDStrings.FrontB6
+import FourDStrings.FrontB7
+import FourDStrings.FrontB8
+import FourDStrings.FrontB9

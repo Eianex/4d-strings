@@ -1,6 +1,102 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, cuadragésima tercera entrada): tus fracciones también dan la diferencia entre izquierda y derecha
+## Lo último (17 de diciembre, quincuagésima primera entrada): un "no" demostrado que señala el camino
+
+**Qué hemos demostrado.** En la versión más limpia del modelo, la que da exactamente 3 copias, la fuerza fuerte del Modelo Estándar no puede aparecer de forma normal. Lo único que surge es una fuerza parecida "en cada plano", y con ella no hay quarks normales. *Demostrado: una parte en papel, la aritmética en Lean y la búsqueda completa con código.*
+
+**Por qué es útil.** El teorema depende de unas condiciones concretas, y la única vía que las rompe es la que el frente A ya está probando: las tres fuerzas nacen de un mismo bloque, repartido como 6 = 3 + 2 + 1. Así que el "no" no cierra el camino. Señala por dónde hay que ir.
+
+## 17 de diciembre (quincuagésima entrada): por qué salen 3 copias y no 6
+
+**Qué hemos demostrado.**
+- **Sin los 3 puntos del plano que gira 1/3, no puede haber quiralidad, en ninguna red posible.** Es un teorema general, no una lista de casos. *Los pasos aritméticos están demostrados en Lean.*
+- **En los casos con 3 copias, el número exacto de estados, 27 = 3 × 3 × 3, sale de la geometría de tres hexágonos.** Antes solo lo habíamos observado.
+
+**Qué decide si salen 3 copias o 6.** En todos los casos estudiados, sale **exactamente 3** cuando las fuerzas que sobreviven son de "nivel 2 o más". Para nosotros, eso es una forma técnica de decir que la fuerza está repartida entre dos copias de una pieza de la red, y no cabe entera en una sola. Si la fuerza sale de una sola pieza (nivel 1), salen 6 o 12 copias. Es una pista muy concreta: para tener exactamente 3 familias, las fuerzas del Modelo Estándar tendrían que nacer de esa forma "repartida". *Observado en los 8 casos; falta demostrarlo.*
+
+**Los 9 estados extra** que aparecían en otro sector no son una cuarta familia. Son las partículas mínimas que hacen falta para que la teoría sea consistente, porque compensan una "anomalía" de las 3 copias. Podrían influir en cómo se relacionan las familias entre sí.
+
+## 17 de diciembre (cuadragésima novena entrada): aparecen las tres fuerzas del Modelo Estándar, pero todavía sin quarks
+
+**El contexto.** El modelo sin geometría de la red de Leech era consistente y daba 3 copias, pero no tenía fuerza fuerte ni débil. Para tenerlas hace falta una red de 24 dimensiones con "raíces". Elegimos la que el moonshine asocia al número 6, llamada A₅⁴D₄.
+
+**Qué hemos hecho.** Hemos encontrado **todas** las versiones consistentes del modelo sobre esa red. Solo hay tres.
+
+**Qué sale.**
+- **Las tres son totalmente consistentes, estables y quirales.** *Comprobado con código.*
+- **Una de ellas tiene exactamente las fuerzas del Modelo Estándar:** la fuerte (SU(3)), la débil (SU(2)) y la electromagnética, más algunas extra.
+- **Pero no hay quarks.** Un quark siente a la vez la fuerza fuerte y la débil. En este modelo, las partículas que sienten la fuerte y las que sienten la débil son siempre distintas, porque las dos fuerzas nacen de piezas separadas de la red.
+- **Aparecen 3 pares de partículas** que podrían hacer de Higgs. Otra vez un 3. *Esta interpretación está por comprobar.*
+
+**Qué viene.** Hacer que las dos fuerzas nazcan de la **misma** pieza de la red, un bloque llamado SU(6), repartido como 6 = 3 + 2 + 1. Curiosamente, es la misma forma que tus fracciones 1/2 + 1/3 + 1/6: un 3 para la fuerza fuerte, un 2 para la débil y un 1 para la electromagnética.
+
+## 17 de diciembre (cuadragésima octava entrada): el mismo detalle que da las 4 dimensiones da también el 3
+
+**El contexto.** Con dimensiones enrolladas salían 24 familias; sin enrollar nada, 3 copias. Queríamos saber por qué.
+
+**Qué sale.**
+- **Las 3 copias corresponden exactamente a los 3 puntos que deja quietos el plano que gira 1/3 de vuelta.** Es el mismo plano que hace falta para que la teoría sea consistente en **4 dimensiones**. *Comprobado con código, exacto.*
+- **La diferencia entre izquierda y derecha solo aparece si esos 3 puntos sobreviven.** Sin el plano del 1/3, no hay quiralidad. *Comprobado en los 8 casos posibles.*
+- **El 3 es el mínimo, pero no siempre exacto.** En algún caso sale 6 = 3 × 2, pero el 3 viene siempre de ese plano.
+
+**Qué significa.** Un solo detalle de la estructura, el plano que gira 1/3, explica a la vez tres cosas:
+1. que haya 4 dimensiones;
+2. que la naturaleza distinga izquierda de derecha;
+3. que la materia venga de 3 en 3.
+
+Es justo el tipo de pieza que "explica muchas cosas a la vez". Lo que falta es que aparezcan las fuerzas del Modelo Estándar, y en eso trabaja ahora el frente A.
+
+## 17 de diciembre (cuadragésima séptima entrada): con geometría salen familias de cuatro en cuatro; sin geometría, de tres
+
+**El contexto.** En la versión con geometría, la superficie K3 enrollada, salían 24 familias. Teníamos la esperanza de quedarnos solo con las 3 de los tres puntos especiales.
+
+**Qué sale.** Con la elección más natural de cómo se reparten las fuerzas, no se puede: las familias siempre van **de cuatro en cuatro**. Cada grupo tiene una extendida por todo el espacio y una en cada uno de los 3 puntos especiales, y 24 = 6 grupos de 4. *Comprobado con código.*
+
+**Lo interesante.** El modelo del frente A, que **no tiene geometría** (nada enrollado), da justo **3 copias**. Es decir:
+- con dimensiones enrolladas: 24 familias, en cuartetos;
+- sin enrollar nada: 3.
+
+Encaja con tu intuición de que el objeto de fondo no es un espacio enrollado, sino algo más abstracto. Esto todavía es una observación, no una demostración.
+
+## 17 de diciembre (cuadragésima sexta entrada): un modelo en 4D consistente, quiral y con 3 copias
+
+**El contexto.** El frente A apuntaba a un modelo concreto: el giro 6A en una mitad de la cuerda y el giro de ángulos 1/6, 1/3 y 1/2 en la otra. Hasta ahora no habíamos podido calcularlo entero.
+
+**Qué hemos hecho.** Hemos programado una herramienta nueva para esta clase de cuerdas "asimétricas", en las que las dos mitades de la cuerda giran de forma distinta. Primero la comprobamos con modelos de libro, y los reproduce bien.
+
+**Qué sale.**
+- **El modelo es totalmente consistente.** Las 36 piezas de su cálculo encajan entre sí hasta la decimotercera cifra decimal. Antes solo lo suponíamos.
+- **Es estable:** no tiene partículas "taquiónicas", que indicarían que el vacío se desmorona.
+- **Es quiral:** distingue izquierda de derecha.
+- **Su contenido de materia viene en 3 copias,** y ese 3 sale forzado por la estructura: es el número de puntos que deja quietos el giro de 1/6.
+
+*Comprobado con código y, la aritmética, en Lean.*
+
+**Lo que falta.** No hay fuerza fuerte ni débil. La red de 24 dimensiones que usamos, la de Leech, es tan "perfecta" que no tiene las piezas, llamadas "raíces", de las que nacen esas fuerzas.
+
+**Qué viene.** Repetir el cálculo con las otras redes de 24 dimensiones, las de Niemeier, que sí tienen raíces. Una de ellas, A₅⁴D₄, está ligada justo al número 6 en el moonshine. La pregunta es si allí aparecen las fuerzas del Modelo Estándar y si el 3 se convierte en 3 familias de verdad.
+
+## 17 de diciembre (cuadragésima quinta entrada): las 24 familias, y un 3 que sale del mismo sitio que el 4
+
+**El contexto.** El objeto que une los dos frentes (la superficie K3 con su simetría "gemela" de orden 6) produce, con la elección más sencilla, 24 familias de partículas. Nosotros vemos 3.
+
+**Qué hemos hecho.** Hemos investigado de dónde sale ese 24 y cómo se reparte.
+
+**Qué sale.**
+- **El 24 es el mismo 24 de siempre:** el de la superficie K3, el del moonshine, el de las 24 vibraciones de la cuerda. *Comprobado.*
+- **Las 24 familias no están repartidas al azar.** 6 se extienden por todo el espacio interno y las otras 18 se concentran en **3 puntos especiales**, 6 en cada uno. Esos 3 puntos son los que deja quietos el plano que gira 1/3 de vuelta, y ese plano es justo el que hace falta para obtener 4 dimensiones. *Comprobado con código.*
+- **Una simetría sobrante intercambia esos 3 puntos,** así que las familias van de tres en tres. Se parece a una simetría que los físicos ya usan para explicar las relaciones entre familias, la llamada Δ(54).
+- **Las formas fáciles de reducir el número de familias no funcionan en este espacio.** *Demostrado matemáticamente.*
+
+**La idea que queda.** Si las fuerzas se reparten sobre el espacio de modo que no quede ninguna familia neta extendida y quede una en cada uno de los 3 puntos especiales, salen **exactamente 3 familias**. Saldrían del mismo plano que da las 4 dimensiones: un solo detalle geométrico explicaría a la vez el 4 y el 3. Lo estamos comprobando.
+
+## 17 de diciembre (cuadragésima cuarta entrada): la otra cuerda, con la regla del 4, tampoco da nuestro mundo
+
+**Qué sale.** En la cuerda E8×E8, de los modelos que cumplen la regla del 4, 592 tienen exactamente 3 familias, pero con las tres fuerzas unidas en una "caja" que no se puede abrir. Con las fuerzas separadas, como en la naturaleza, salen como mucho 2 familias. *Comprobado con código, más de 15 000 modelos.*
+
+**Qué significa.** Se cierra la búsqueda entre modelos en 10D. El esfuerzo está en los dos frentes nuevos.
+
+## 17 de diciembre (cuadragésima tercera entrada): tus fracciones también dan la diferencia entre izquierda y derecha
 
 **El contexto.** La naturaleza distingue izquierda de derecha: la fuerza débil solo actúa sobre partículas que "giran" hacia un lado. Esta propiedad se llama **quiralidad**, y sin ella no puede haber familias como las nuestras. El modelo del frente A no la tenía.
 

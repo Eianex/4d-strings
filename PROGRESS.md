@@ -4,6 +4,125 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (quincuagésima primera entrada) · Frente B, parte 9: con exactamente 3 copias, el color del Modelo Estándar no puede salir de la red invariante; la salida es la vía SU(6) del frente A
+
+**Qué salió.** Todo bajo la hipótesis H1 (p·θ³p par, es decir, elemento de orden 6 y no 12).
+- **R1280–R1281, forma correcta de R1274:** b > 0 si y solo si I contiene un vector de norma 2 mod 4. Dicho de otro modo, b = 0 ⇔ I = J(2) con J par. Las raíces de nivel 1, y cualquier factor de nivel impar con Cartan en I, fuerzan b > 0. *Demostración en papel; pasos enteros en Lean.* El recíproco original no se sigue; queda como conjetura (R1286).
+- **R1282–R1283:** con b = 0, I es A₂(2)³ o E₆*(6), para toda red de Niemeier y todo plano. Por tanto, "exactamente 3 copias quirales" equivale a I = A₂(2)³. *Código exacto, vía E₈ y E₆.*
+- **R1284–R1285, el no-go:** sobre A₂(2)³ con un desplazamiento quiral, el único grupo no abeliano visible es SU(3)₆³, uno por plano, con cada copia en (3,3,3). *Búsqueda completa con código.* Si el Cartan del gauge está dentro de I, exactamente 3 copias son incompatibles con un color visible del Modelo Estándar. La pista "nivel ≥ 2" de la parte 8 era demasiado optimista.
+- **La salida:** romper la hipótesis, que es justo lo que hace el elemento de Weyl interno de A₅⁴D₄ (la vía del frente A, parte 5). Allí D₁ no cuenta familias, y hay que leer el número de familias del espectro.
+
+**Registro:** R1280–R1286. Lean: `FrontB9`.
+
+## 17 de diciembre de 2026 (quincuagésima entrada) · Frente B, parte 8: la mitad de "quiralidad ⇔ 3 | D₁" demostrada para toda red; "exactamente 3" ⇔ sin raíces invariantes de nivel 1
+
+**Qué salió.**
+- **Lema (R1270).** Sumar un vector sobre su órbita bajo el giro de orden 6 da un vector fijo. Eso obliga a 6·I* ⊂ I, así que el grupo discriminante de I, la red de momentos fija, solo tiene partes ℤ/2 y ℤ/3, con rangos fijados por D₁.
+- **Teorema (R1271).** Los desplazamientos admisibles de orden 3 son exactamente los vectores isótropos no nulos de un espacio cuadrático sobre 𝔽₃ de dimensión 1 + 2·v₃(D₁). Por tanto, **si 3 no divide a D₁, ningún desplazamiento hace quiral el sector ⅙**, para toda red y todo plano. *Lean para los pasos aritméticos; los pasos de red están en papel.*
+- **Suficiencia (R1273).** En las dos clases con D₁ = 3, I = A₂(2)³. Cada desplazamiento quiral está en el punto más profundo del hexágono en los tres planos a la vez, lo que da exactamente 27 = 3³ estados sin masa. Así el patrón (3,3,3) queda derivado, no solo observado. En las clases no quirales, I = E₆*(6): el pegamento E₆ es lo que mata la quiralidad. Falta la prueba general de suficiencia.
+- **Qué decide b en 3 × 2ᵇ (R1274).** Está demostrado que b = 0 si y solo si todos los productos en I son pares. Observado en las 8 clases, sin demostrar: b > 0 exactamente cuando sobreviven raíces invariantes de nivel 1. Los factores de nivel ≥ 2 conviven con b = 0. **Consecuencia:** si el grupo del Modelo Estándar viene de raíces de nivel 1, salen 6 o 12 copias; con nivel ≥ 2 se mantiene el 3 exacto.
+- **Los 9 estados del sector ½ (R1275–R1276)** son las esquinas de un 1̄0 de SU(3) en cada plano. Llevan toda la anomalía de las 3 copias (27 = 3 × 9), así que son los extras mínimos que exige la consistencia: ni una cuarta familia ni pares de Higgs. Podrían dar estructura de sabor; es una idea por comprobar.
+- **Callejón:** la estructura de Eisenstein del plano del espacio-tiempo no separa las clases quirales de las no quirales.
+
+**Registro:** R1270–R1276. Lean: `FrontB8`.
+
+## 17 de diciembre de 2026 (cuadragésima novena entrada) · Frente A, parte 4: sobre la red umbral A₅⁴D₄ aparece el grupo del Modelo Estándar, pero sin quarks
+
+**Qué se hizo.** Pusimos el modelo (6A | Z6-II) sobre N(A₅⁴D₄), la red de Niemeier umbral de lambencia 6, con el elemento de la forma 6A del frente B, parte 2. Ese elemento es interno, así que toda forma de extenderlo a los estados de la cuerda equivale a un desplazamiento de fase. Eso permite al motor del frente A, parte 3, calcularlo de forma exacta.
+
+**Qué salió.**
+- **Solo hay tres modelos consistentes (R1130):** U(1)²², SU(2)³ × U(1)¹⁹ y SU(3)² × SU(2) × U(1)¹⁷. Es una enumeración exhaustiva, no un recorrido de muestras. *Código, y Lean para un bloque.*
+- **Los tres son consistentes (R1131–R1134).** Tienen invariancia modular completa (defecto de unos 2·10⁻¹⁵), N = 1, ningún taquión y anomalías canceladas exactamente. En dos de ellos se cumple Green–Schwarz en las 2024 componentes.
+- **La clase con color (R1132–R1133)** tiene SU(3) × SU(3)′ × SU(2) × U(1)¹⁷ sin U(1) anómalo. Por primera vez el sector ⅓ lleva carga no abeliana. Pero el color es vectorial, y la materia quiral neta son 126 singletes y 6 dobletes de SU(2): 3 pares de carga opuesta, con aspecto de pares de Higgs. *Esta lectura es una idea por comprobar.*
+- **El perfil "de color" (6)(6)(3,2,1)(3,2,1) de notas anteriores (R1135):** el color sí es quiral, pero ningún estado lleva color e isospín a la vez. No hay (3,2), así que no hay dobletes de quarks.
+- **Con raíces, D₁ ya no es invariante (R1136).** El mismo automorfismo da (1,1,2) o (6,3,4) puntos fijos según se escriba como desplazamiento o como rotación. El "3 = D₁" de Leech no se traslada, pero D = 4 sobrevive. *Literatura: Kac, Kostant.*
+
+**Qué significa.** Elegir por principio dio una respuesta finita, y apareció un modelo libre de anomalías con el grupo del Modelo Estándar. Pero el color y el isospín vienen de bloques ortogonales de la red, así que no hay quarks. El siguiente paso es poner SU(3) × SU(2) dentro de un mismo bloque SU(6), con el reparto 6 = 3 + 2 + 1.
+
+**Registro:** R1130–R1137. Lean: `FrontA4`.
+
+## 17 de diciembre de 2026 (cuadragésima octava entrada) · Frente B, parte 7: el mecanismo 24 → 3; el mismo plano ⅓ da D = 4, la quiralidad y las 3 copias
+
+**Qué se hizo.** Buscamos por qué la versión geométrica da 24 familias y la no geométrica (Leech, frente A parte 3) da 3.
+
+**Qué salió.**
+- **R1260.** En el modelo quiral de Leech, los 3 estados fundamentales del sector ⅙ están etiquetados exactamente por los 3 puntos fijos del plano derecho que gira ⅓. Es el mismo plano que hace consistente D = 4. Las etiquetas de los otros planos, las direcciones de K3, desaparecen al pegar la red izquierda con la derecha. *Código, exacto.*
+- **R1261.** Las 24 geométricas se reparten como 6 donde el plano ⅓ no gira, más 3 × 6 en sus 3 puntos fijos. En el sector ⅙ hay 12 = 3 × 4 en el modelo geométrico y 3 × 1 en Leech. *El agrupamiento es un argumento físico.*
+- **R1262, fórmula.** El número de copias es D₁ = 12/i, donde 12 = 3 × 4 son los puntos fijos del giro derecho e i mide cómo se pega el plano del espacio-tiempo al resto de la red izquierda. *Código; aritmética en Lean.*
+- **R1263, resultado principal.** El sector ⅙ puede ser quiral si y solo si sobreviven los 3 puntos fijos del plano ⅓, es decir, si 3 divide a D₁. *Comprobado en las 8 clases de plano; Lean demuestra la mitad "orden 2 ⇒ pares".*
+- **R1264.** El 3 exacto no está forzado en general: una clase de N(A₁²⁴) es quiral con 6 = 3 × 2 copias. Las copias quirales son siempre 3 × 2ᵇ: el 3 viene siempre del plano ⅓ y es el mínimo. La clase (2,2,6,6) de N(A₁²⁴) repite exactamente el patrón de Leech y además tiene raíces.
+
+**Qué significa.** El 3 ya no es un número suelto. Un solo plano, el que gira ⅓, da D = 4, hace posible la quiralidad y fija su multiplicidad mínima en 3. Sigue sin aparecer el grupo del Modelo Estándar.
+
+**Registro:** R1260–R1266. Lean: `FrontB7`.
+
+## 17 de diciembre de 2026 (cuadragésima séptima entrada) · Frente B, parte 6: con E6, las familias del Calabi–Yau van de cuatro en cuatro
+
+**Qué se hizo.** Intentamos construir un fibrado gauge con 3 familias exactas: un triplete localizado y nada en el volumen.
+
+**Qué salió.**
+- **Para todo fibrado SU(3) que viene de K3 y es consistente en los puntos fijos, el número de familias del volumen es igual al número de tripletes (s = δ).** Así que las familias son s + 3δ = 4δ. Cada cuarteto tiene 1 familia en el volumen y 1 en cada uno de los 3 puntos fijos, y 24 = 6 × 4. Por tanto, **3 familias exactas son imposibles con E6**, y la idea R1246 se cierra como callejón (R1251–R1254). *Código, sobre una base y una malla de prueba; no está demostrado en general.*
+- **Los fibrados planos quedan excluidos (R1252).** La regla de consistencia local pide valores distintos en los puntos aislados y en las curvas fijas, y un desplazamiento plano tiene el mismo en ambos. *La aritmética está en Lean; la regla local es un argumento físico.*
+- **Queda una pista SU(5) (R1255),** con 3 familias exactas en el volumen. Pero el 3 está puesto a mano y el recuento en la curva C₀ no es fiable. *Idea por comprobar; no se espera que dé 3.*
+- **Δ(54) no sale de la geometría (R1256).** La geometría solo da S₃, que permuta los tres puntos fijos. El ℤ₃ × ℤ₃ extra viene de reglas de selección de la cuerda en el punto orbifold (hep-ph/0611020 §3.2), que no son simetrías del Calabi–Yau liso.
+- **Las multiplicidades proyectadas de los 36 bloques son enteros no negativos (R1250).** *Código.*
+
+**Qué significa.** El Calabi–Yau geométrico da familias en cuartetos: 24 = 6 × 4. En cambio, el modelo asimétrico del frente A, que no tiene geometría interna, da 3 copias (R1126). Ese contraste, geometría → 24 y sin geometría → 3, apoya la idea de buscar sin enrollar dimensiones.
+
+**Registro:** R1250–R1256. Lean: `FrontB6`.
+
+## 17 de diciembre de 2026 (cuadragésima sexta entrada) · Frente A, parte 3: el modelo (6A | Z6-II) es consistente y quiral, con 3 copias; la red de Leech no da color
+
+**Qué se hizo.** Escribimos un motor de orbifolds asimétricos (Narain–Sarmadi–Vafa) que construye cada sector a partir de los no torcidos con reglas modulares exactas, de modo que los puntos fijos y las fases salen del cálculo. Luego calculamos el modelo completo (6A | Z6-II) sobre la red de Leech.
+
+**Qué salió.**
+- **El motor reproduce los orbifolds simétricos de libro (R1120–R1122):**
+  - Z3: N = 1, E6×SU(3)×E8, 36 familias;
+  - Z6-II: N = 1, E6×U(1)²×E8, 24 familias = 2 + 12 + 6 + 4 por sectores, χ/2 = 24 otra vez.
+
+  *Código.*
+- **(6A | Z6-II) es modularmente invariante (R1123).** Las 36 piezas son consistentes entre sí bajo las dos transformaciones modulares, hasta 2·10⁻¹³. Las notas anteriores solo comprobaban que los conteos de estados fueran enteros, que es necesario pero no basta.
+- **Espectro (R1124):** N = 1, sin taquiones, grupo gauge U(1)⁶.
+  - Índice neto 90 = 3×27 del sector ⅙ + 9 del sector ½. Los dos sectores ⅓ se cancelan entre sí.
+  - Todas las anomalías se cancelan sin haberlas impuesto.
+  - Hay 178 multipletes quirales antes de masas. Sin término de Fayet–Iliopoulos, todos quedan sin masa en el origen.
+- **No hay color ni isospín (R1125).** La red de Leech no tiene raíces, así que no hay ningún grupo no abeliano.
+- **Las familias (R1126).** El Z6-II geométrico vuelve a dar el 24 de K3. El modelo asimétrico, sin geometría interna, da **3 copias, con 3 = D₁**, el número de puntos fijos del giro ⅙. Sin el grupo del Modelo Estándar, son copias de un patrón de cargas, no generaciones (*argumento físico*).
+
+**Qué significa.** La consistencia de (6A | Z6-II) ya no se supone: está comprobada. El 3 sale forzado por la aritmética de la red, no elegido. Para tener color hacen falta redes con raíces, las de Niemeier, y ese es el siguiente paso.
+
+**Registro:** R1120–R1127. Lean: `FrontA3`.
+
+## 17 de diciembre de 2026 (cuadragésima quinta entrada) · Frente B, parte 5: las 24 familias son el 24 de K3, y aparece un 3 natural
+
+**Qué se hizo.** Cerramos los huecos de la parte 4 y estudiamos el número de familias del Calabi–Yau Z = (K3 × T²)/ℤ₆ resuelto, construido con el automorfismo gemelo.
+
+**Qué salió.**
+- **La red entera.** Construimos una simetría explícita de H²(K3, ℤ) con las trazas de 6A. Sus subredes fijas coinciden con las de la superficie elíptica y con Artebani–Sarti y van Geemen–Sarti, y Ω está en un bloque de rotación de 120° (R1240). Encontramos en forma cerrada las secciones que faltaban, con discriminante 144 (R1241). *Código, en parte Lean; es un modelo entero válido, pero no se ha probado que sea el único.*
+- **Invariancia modular.** El orbifold gemelo en D = 4 pasa todas las condiciones a un lazo conocidas: igualación de momentos, paridad y degeneraciones enteras 9, 9, 1, 9, 9 (R1242). *Código; las multiplicidades proyectadas no se han comprobado una a una.*
+- **Las 24 familias son χ(K3) = 24 (R1243).** Z es una familia de K3 sobre una esfera, así que χ(Z) = 2·24.
+- **Aparece un 3 natural (R1243–R1244).** Por sectores, 24 = 6 en el volumen + 3 × 6, un grupo de seis en cada uno de los **tres puntos fijos del plano del toro que gira ⅓**. Ese plano es el mismo que la igualación de niveles exige para D = 4. Un ℤ₃ sobrante permuta los tres puntos, así que las familias localizadas forman tripletes, como los de la simetría de sabor Δ(54). Bajo ese ℤ₃ las familias se reparten como 12 + 6ω + 6ω̄, igual que las 24 hebras bajo 6A² = 3A (igualdad de caracteres). *Código.*
+- **Vías descartadas para llegar a 3 (R1245).** No hay cociente libre compatible con la fibración en K3. Tampoco hay líneas de Wilson, porque Z es simplemente conexo. *Argumento matemático.*
+- **Idea que queda (R1246):** un fibrado gauge no estándar con índice cero en el volumen y una familia en cada punto fijo daría 3 familias saliendo del mismo plano que da D = 4. *Idea por comprobar.* La parte 6 está en marcha.
+
+**Registro:** R1240–R1246. Lean: `FrontB5`.
+
+## 17 de diciembre de 2026 (cuadragésima cuarta entrada) · Núcleo, parte 63: E8×E8 dentro de 6A tampoco da el Modelo Estándar con tres familias
+
+**Qué salió.**
+- **Clasificación nueva de los desplazamientos E8×E8 de Z6-II simétricos:** 61 clases modulares, de las que 14 son marcos 6A y 5 son 6A con P1.
+- **15 370 modelos con líneas de Wilson** cumplen 6A en los 12 puntos fijos y P1. Todos están libres de anomalías.
+- **Hay 592 bloques SU(5)₁ con exactamente 3 familias limpias,** pero no se pueden romper: no hay adjunto a nivel 1, y la SU(5) diagonal de nivel 2 es imposible en E8×E8.
+- **Leyendo el Modelo Estándar con k_Y = 5/3,** lo mejor son 2 familias limpias.
+- **Las lecturas SU(5) invertida** llevan siempre exóticos.
+- **Se corrigió un fallo en la detección del Modelo Estándar de la parte 57.** Al arreglarlo no cambia ninguna conclusión.
+
+*Todo comprobado por código, recorriendo todos los casos.*
+
+**Qué significa.** Es el último resultado de la línea de filtrado en 10D. Ya solo queda por terminar la parte 68.
+
+**Registro:** R980–R987.
+
 ## 17 de diciembre de 2026 (cuadragésima tercera entrada) · Frente A, parte 2: la quiralidad elegante es Z6-II (⅙, ⅓, ½), pero los fermiones libres no la construyen
 
 **Qué se hizo.** Buscamos la forma más elegante de conseguir quiralidad en el modelo (6A | 1²3²) del frente A. También escribimos una calculadora de espectros para modelos de fermiones libres con fases racionales.

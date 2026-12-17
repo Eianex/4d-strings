@@ -45,3 +45,4 @@ import FourDStrings.GsoLemma
 import FourDStrings.LefschetzSix
 import FourDStrings.HyperchargeGlue
 import FourDStrings.HyperchargeGlueHidden
+import FourDStrings.HyperchargeGlueLevel

@@ -1,6 +1,25 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, decimocuarta entrada): la pista del bloque espectador no lleva a ningún modelo
+## Lo último (17 de diciembre, decimoquinta entrada): fuerzas "de nivel más alto" y una pista para romper el SU(5)
+
+En la cuerda, cada fuerza viene con un número entero, su **nivel**: 1 para el tipo más simple, 2, 3… para versiones "más ricas".
+La escalera de k_Y (5/3, 17/3…) estaba demostrada solo para nivel 1. ¿Qué pasa con niveles más altos?
+
+**La escalera general** (*demostrado; la aritmética, comprobada en Lean*). Con color de nivel k₃ y fuerza débil de nivel k₂, la regla
+es que k₃/3 + k₂/4 + k_Y/4 tiene que ser un número entero. Por ejemplo, con k₃ = k₂ = 1: 1/3 + 1/4 + (5/3)/4 = 1/3 + 1/4 + 5/12 = 1. Lo
+que de verdad importa para las fuerzas medidas es el cociente k_Y/k₂, y con niveles iguales sale siempre 5/3: otra vez el valor de
+SU(5).
+
+**Lo que hay en nuestros puntos** (*comprobado por código*, 602 casos). Seis puntos llegan a 5/3 con cuatro familias y una
+estructura distinta, de tipo Pati–Salam (que trata a los leptones como un "cuarto color"), y con todas las cargas raras encerradas.
+Pero su fuerza débil es de nivel 3, y eso estropea el ángulo que mezcla la fuerza débil y el electromagnetismo: sale 0,34–0,40 en vez
+de 0,231. Descartados.
+
+**La pista** (*idea por comprobar*). Un SU(5) de nivel 2 tendría el cociente correcto y, además, campos "adjuntos", que son justo
+los que en la gran unificación de libro rompen el SU(5). Ninguno de nuestros puntos lo tiene: hace falta construirlo de otra manera,
+intercambiando los dos bloques E8 de la cuerda (un giro de periodo 2, permitido con nuestras reglas).
+
+## 17 de diciembre (decimocuarta entrada): la pista del bloque espectador no lleva a ningún modelo
 
 Hace unas horas vimos que en uno de los puntos había un segundo bloque "espectador" donde unas líneas de
 Wilson parecían dejar un color nuevo, fuera del SU(5). Lo hemos intentado construir.

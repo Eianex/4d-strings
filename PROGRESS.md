@@ -4,6 +4,22 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (decimoquinta entrada) · Núcleo, parte 42: subir de nivel no saca de la trampa SU(5) en los puntos que tenemos
+
+- **R770–R771** (*demostrado en papel; aritmética en Lean*: `FourDStrings.HyperchargeGlueLevel`). Con color de nivel k₃ y su(2)_L de
+  nivel k₂, la cuantización de cargas obliga a que h_J = k₃/3 + k₂/4 + k_Y/4 sea entero: k_Y = k_min + 4m (con h_c añadido si un grupo
+  oculto confina). Lo que fija sin²θ_W en la escala de cuerda es k_Y/k₂ (sin²θ_W = 1/(1 + k_Y/k₂)); con niveles iguales (k ≤ 9) **solo
+  5/3 cabe**: el valor SU(5). Otros valores exigen niveles distintos (4/3 en (2, 4); 13/9 en (1, 6) y (4, 6)).
+- **R772** (*comprobado por código*). Inventario de 602 casos con color o su(2)_L de nivel > 1 (77 puntos del censo y los cuatro
+  equilibrados): el color de nivel 2 nunca da tres familias (sin dobletes de quarks, aunque hay octetos adjuntos, p. ej. en c48);
+  su(2)_L de nivel 2 tampoco. Tres familias solo con color de nivel 1 y su(2)_L = su(2)₃.
+- **R773–R774** (*comprobado por código*). c57, c61, c76, c84, c104 y c108 (color en su(4)₁, su(2)_L = su(2)₃) llegan a **k_Y = 5/3 con
+  cuatro familias completas** y una hipercarga tipo Pati–Salam, no SU(5); las cargas fraccionarias quedan todas confinadas (un elemento
+  central oculto de peso 1/2), y la obstrucción R593 no aplica. Pero su(2)₃ da sin²θ_W(M_s) = 9/14 y, a un lazo, 0,34–0,40 en M_Z
+  (medido 0,231): **excluidos por los acoplos** salvo umbrales enormes.
+- **Siguiente.** Ningún punto congelado tiene su(3) de nivel 3 ni su(3)₂ con dobletes de quarks: probar SU(5) de nivel 2 (k_Y = 10/3,
+  con adjuntos para romperlo) exige construcciones nuevas (orbifolds de permutación).
+
 ## 17 de diciembre de 2026 (decimocuarta entrada) · Núcleo, parte 41: la pista del E8 espectador (R714) queda cerrada
 
 - **R760–R761** (*comprobado por código, exhaustivo, con un lema propio*). Ninguna de las seis líneas de Wilson del E8 espectador de

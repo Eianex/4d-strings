@@ -4,6 +4,94 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (cuadragésima tercera entrada) · Frente A, parte 2: la quiralidad elegante es Z6-II (⅙, ⅓, ½), pero los fermiones libres no la construyen
+
+**Qué se hizo.** Buscamos la forma más elegante de conseguir quiralidad en el modelo (6A | 1²3²) del frente A. También escribimos una calculadora de espectros para modelos de fermiones libres con fases racionales.
+
+**Qué salió.**
+- **La respuesta elegante es el giro Z6-II, con ángulos ⅙, ⅓ y ½ (R1114).**
+  - Entre los giros de orden 6 de los tres planos internos que conservan algo de supersimetría y no dejan ningún plano fijo, solo hay dos (Z6-I y Z6-II), y solo Z6-II tiene como cuadrado el 3-ciclo del frente A.
+  - Su cubo es exactamente la reflexión del plano fijo, así que la estructura 2 × 3 aporta sola el Z₂ necesario.
+  - La condición N = 1 es literalmente ⅙ + ⅓ = ½.
+  - Emparejado con 6A, todas las potencias tienen un primer nivel sin masa en los dos lados.
+
+  *Aritmética en Lean; tabla de potencias por código; la consistencia del orbifold completo es una idea por comprobar.* Es una tercera vía independiente hacia Z6-II, tras core-10 y leech-spacetime-plane.
+- **Calculadora de espectros (R1110).** Da el grupo gauge con los bosones torcidos, el número de supersimetrías, la quiralidad neta y los taquiones, y comprueba la invariancia modular término a término. Reproduce el modelo SO(44) y el conjunto NAHE (N = 1, 48 familias). *Código.*
+- **Reglas KLT verificadas (R1111).** Las relaciones de fases se derivaron y se comprobaron numéricamente. El frente A, parte 1, contaba fermiones reales donde debían ser complejos.
+- **Espectro completo del modelo de la parte 1 (R1112):** N = 2 y nunca quiral, o bien N = 0 con taquiones.
+- **Callejón, avisado pronto (R1113, R1115, R1116).** Con fermiones libres no hay una completación quiral estable. (6A | −c) es quiral, pero tiene 96 taquiones, justo donde falla la regla del primer nivel sin masa (P1). Así que P1 funciona como criterio de estabilidad.
+
+**Qué significa.** Tres criterios independientes señalan (6A | Z6-II). Para calcular su espectro hace falta una herramienta de orbifolds asimétricos, porque los fermiones libres no bastan.
+
+**Registro:** R1110–R1117. Lean: `FrontA2`.
+
+## 17 de diciembre de 2026 (cuadragésima segunda entrada) · Frente B, parte 4: un mismo automorfismo de K3 une los dos frentes, y la consistencia obliga a D ≤ 4
+
+**Qué se hizo.** Buscamos por qué el espacio-tiempo deben ser las hebras fijas, y si el modelo del frente A, (6A | 1²3²), sale de K3.
+
+**Qué salió.**
+- **½ + ⅓ + ⅙ = 1 es un teorema sobre K3/ℤ₆ (R1230).** Los puntos de K3 se reparten en cuatro tipos de órbita según su estabilizador (1, 2, 3 y 6), con exactamente dos órbitas de cada tipo. Así, la característica de Euler orbifold vale 2·(1 + ½ + ⅓ + ⅙) = 4 = 24/6. La identidad dice que los puntos singulares pesan lo mismo que la parte libre, y eso pasa porque 6 es perfecto (1 + 2 + 3 = 6). *Lean y código.*
+- **Existe el "gemelo no simpléctico" de 6A (R1232).** Sobre y² = x³ + (t² − α)²(t² − β)²(t² − γ)(t² − δ), la aplicación (x, y, t) ↦ (ωx, −y, −t) tiene orden 6 y multiplica la forma holomorfa Ω por ω, un tercio de vuelta. Sus trazas en la cohomología de K3 son 24, 2, 6, 8, las mismas que 6A, y tiene 2 puntos fijos. *Código; coherente con Artebani–Sarti, arXiv:0801.3101. Solo se comprobó la acción racional.*
+- **Ese gemelo sobre K3 × T² da (6A | 1²3²), el modelo del frente A (R1233).** La CHL ℤ₆ (versión simpléctica) y el frente A son el mismo automorfismo en dos formas. *Coincidencia de caracteres; la dualidad completa es un argumento físico.*
+- **La consistencia obliga a D ≤ 4 (R1234).** La igualación de niveles para σ, σ² y σ³ solo se cumple si exactamente un plano del toro gira ⅓, así que hay al menos dos direcciones compactas. Si las direcciones intactas son no compactas, sale D = 4 con espacio-tiempo = hebras fijas, y N = 2 aparece sin suponerla. *Código; la deducción es un argumento físico.* Supuestos que quedan:
+  - que el giro sea el gemelo;
+  - el principio de "dimensión máxima";
+  - que basta la igualación de niveles (la invariancia modular completa no está comprobada).
+- **Callejones (R1235).**
+  - "Traza interna nula" no es una condición de consistencia: la CHL ℤ₆ también existe en D = 5 y D = 3.
+  - Lorentz solo da una desigualdad.
+  - Con el 6A simpléctico, la dimensión máxima sería D = 5.
+- **Camino a N = 1 (R1236, conjetura).** (K3 × T²)/ℤ₆ resuelto es un Calabi–Yau fibrado en K3, con h¹¹ = 35, h²¹ = 11 y χ = 48. La cuerda heterótica sobre él daría N = 1 y quiralidad desde el mismo objeto. Con el embedding estándar salen 24 familias netas, que queda como pregunta abierta.
+
+**Qué significa.** Es la primera vez que D = 4 sale de una condición de consistencia y no de un criterio elegido. Y un solo objeto, K3 con su automorfismo de orden 6, une los dos frentes.
+
+**Registro:** R1230–R1236. Lean: `FrontB4`.
+
+## 17 de diciembre de 2026 (cuadragésima primera entrada) · Frente B, partes 1–3: la regla del 4 sale de un principio y tiene tres caras (cuerdas, K3, dualidad)
+
+**Cambio de rumbo (dueño, 17 de diciembre).** Se acaba el filtrado de compactificaciones en 10D. Las 10 (o 26) dimensiones son una cuenta de consistencia del contenido cuántico interno, no necesariamente espacio enrollado de verdad. La investigación sigue por dos frentes nuevos:
+- **A:** cuerdas directamente en 4D (#605);
+- **B:** moonshine, es decir, la regla del 4 dentro de la estructura de Leech, Conway y M24 (#606).
+
+Criterio: una estructura nueva solo se justifica si explica varias cosas a la vez.
+
+**Qué se hizo y qué salió.**
+- **Primer principio (R1200).** Pedimos que *todas* las potencias del giro (g, g², g³, …) tengan un nivel sin masa. Eso obliga a que el número de hebras fijas sea 24/ψ(N), donde ψ(N) = N·∏(1 + 1/p) sobre los primos p que dividen a N; por ejemplo, ψ(6) = 6·(3/2)·(4/3) = 12. Así que D − 2 = 24/ψ(N), y la forma de ciclos queda fijada por completo. Pasan exactamente las 12 clases de M24 con un punto fijo, sin haber usado M24 en ningún momento. *Lean para los primos 2 y 3; código hasta N ≤ 40.*
+- **Segundo principio (R1201).** Añadimos ½ + ⅓ + ⅙ = 1: las energías de vacío torcidas suman la no torcida. Eso solo ocurre si N es un número perfecto, igual a la suma de sus divisores propios (6 = 1 + 2 + 3). Solo sobrevive N = 6, es decir, 6A y D = 4. El rival 8A da ½ + ¼ + ⅛ = 7/8. *Lean.*
+- **La versión fuerte de la conjetura "el Z₆ de 6A es el Z₆ del Modelo Estándar" queda refutada (R1210–R1211).** En los orbifolds de Leech, el Z₆ dual solo deja intacta un álgebra abeliana, y el elemento exp(2πiY) deja una no abeliana. El reparto "⅓ ↔ color, ½ ↔ isospín" era el de cualquier Z₆ principal. *Lean y código.*
+- **K3 (R1214, R1220–R1221).** La fórmula de R1200 es exactamente la de los puntos fijos de un automorfismo simpléctico de una superficie K3 (Huybrechts, *Lectures on K3*, cap. 15; Nikulin; Mukai): orden 6 da 2 puntos fijos. Además, R1200 equivale a que todo cociente resuelto de K3 por un subgrupo vuelva a ser K3, con número de Euler 24 (DHVW). K3/ℤ₆ tiene singularidades 2A₅ + 2A₂ + 2A₁, con estabilizadores 2, 3 y 6, dos de cada; ahí aparece ½ + ⅓ + ⅙ = 1, por ahora como observación. *Literatura y código; Lean para orden 6.*
+- **Tercera cara (R1224).** "Todas las potencias tienen un nivel sin masa" equivale a "todas las potencias están equilibradas" (m_ℓ = m_{N/ℓ}), es decir, son autoduales de Fricke. *Código exhaustivo sobre las 1575 formas; Lean para la mitad del enunciado.*
+- **La cuerda CHL ℤ₆ en 4D (R1223)** es consistente, con η_{6A} contando dyones, pero no es quiral y su D = 4 es una entrada, no un resultado. *Literatura.*
+
+**Qué significa.** Un solo objeto, K3 con un automorfismo de orden 6, da a la vez el 24, la forma 6A, el 2 de D − 2, el vínculo con M24 y las fracciones ½, ⅓, ⅙ (*conjetura de síntesis, R1226*). Falta deducir que "espacio-tiempo = hebras fijas", y siguen sin salir la quiralidad, las familias y el grupo del Modelo Estándar. La parte 4 del frente B está en marcha.
+
+**Registro:** R1200–R1226. Lean: `FrontB`, `FrontB2`, `FrontB3`.
+
+## 17 de diciembre de 2026 (cuadragésima entrada) · Frente A, parte 1: la regla del 4 escrita en lenguaje 4D, sin geometría
+
+**Qué se hizo.** Formulamos la regla del 4 en el lenguaje de las cuerdas construidas directamente en 4D (Kawai–Lewellen–Tye; Antoniadis–Bachas–Kounnas), sin ninguna dimensión enrollada.
+
+**Qué salió.**
+- **Los cuatro términos 1/24, 1/48, 1/72 y 1/144 son cuatro campos corrientes:** un bosón, su fermión compañero, y esa misma pareja sobre una cuerda tres veces más larga. La cuenta 1/6 − 2·(1/24 + 1/48 + 1/72 + 1/144) = 0 da D = 4. *Lean y código.*
+- **La supersimetría de la hoja de mundo cancela los ciclos pares,** así que en el lado supersimétrico solo hay que explicar el 3. Ahí D = 4 (forma 1²3²) es la única opción no trivial con primos 2 y 3. *Código, las 22 formas de 8 hebras.*
+- **Al emparejar el lado izquierdo con el derecho, el par (6A | 1²3²) sale forzado.** *Código sobre las 1575 formas de 24 y Lean.*
+- **Existe un modelo** (N = 2, con grupo gauge no torcido SO(4) × U(8) × U(4)³) que pasa los controles hechos, pero **no es quiral**. Las reglas de KLT se citaron de memoria; los artículos de 1987 no son de acceso abierto.
+
+**Qué significa.** El frente A y el frente B llegan de forma independiente al mismo 6A y a D = 4. La parte 2 del frente A busca la quiralidad.
+
+**Registro:** R1100–R1107. Lean: `FrontA`.
+
+## 17 de diciembre de 2026 (trigésima novena entrada) · Núcleo, parte 67: la vía 3-3-1 se cierra en V*; un candidato SU(4) con tres familias pero fuera de 6A
+
+**Qué salió.**
+- **La vía 3-3-1 no da ninguna hipercarga de tres familias en los 60 modelos.** *Código, exacto.*
+- **La vía con el color dentro de SU(4) sí da exactamente tres familias netas** en 17 modelos, con el Yukawa del top cúbico, pero con k_Y = 14/3 (sin² θ_W = 3/17) y muchos exóticos ligeros de carga ±1/2.
+- **Matiz importante:** esos 60 modelos **no pasan la prueba R960*** de la parte 66, así que no son 6A en ningún marco. El candidato queda fuera del marco D = 4.
+
+**Qué significa.** Es el último resultado de la línea de filtrado en 10D, que ahora se cierra.
+
+**Registro:** R1020–R1026.
+
 ## 17 de diciembre de 2026 (trigésima octava entrada) · Núcleo, parte 66: qué exige de verdad la regla del 4
 
 **Qué se hizo.** Seguimos la recomendación de la revisión de Astra y separamos tres preguntas:

@@ -8123,3 +8123,619 @@ date = "2026-12-17"
 depends_on = ["R1010", "R1011", "R1012", "R1013", "R1014", "R1015", "R966"]
 assumptions = ["exact conjugacy in G_A not programmed (common type + fixed-lattice trace are necessary)", "mixing frames analysed only through invariant traces"]
 evidence = ["notes/core-66.md"]
+
+[[result]]
+id = "R1020"
+title = "Field content of the 60 index-3 V* models of core-61 under (colour factor) x (weak factor): 64 3-3-1 embeddings (SU(3)_c x SU(3)_L in SU(5) x SU(3)^2 x SU(2) and SU(6) x SU(3)^2) with net 3 x (3b, 3b) (all three quark families in the same rep, conjugate reading), 9 net (3, 1) and 9 net (1, 3) (SU(3)_L anomaly cancels), 15-21 triplet and 5-12 antitriplet vev candidates; 28 SU(4)_c embeddings (SU(5) x SU(4) x SU(2)^2, SU(6) x SU(4) x SU(2)) with net 3 x (4b, 2) and 6 x (4, 1) (Pati-Salam-like without SU(2)_R), 15-17 quadruplet and 5-7 4b vev candidates"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R964"]
+assumptions = ["level-1 colour and weak SU(2) as root chains, one representative per Weyl class (core-61)"]
+evidence = ["src/strings4d/core_sixtyseven.py::route_table", "scripts/core67_scan.py", "tests/test_core_sixtyseven.py::test_r1020_routes", "notes/core-67.md"]
+
+[[result]]
+id = "R1021"
+title = "Exact hypercharge solver for the vev route (Y commutes with SU(3)_c x SU(2)_L and with the factors not holding colour or weak SU(2)): complete partition of the net chiral items into family values and zero-index classes, exact rational linear algebra, exact family check. 3-3-1: no hypercharge of any normalisation, quantisation or anomaly gives exactly three families in any of the 64 embeddings; SU(4)_c in SU(5) x SU(4) x SU(2)^2: none either; SU(4)_c in the 17 SU(6) x SU(4) x SU(2) x U(1)^7 models: a 2-dimensional family, 30 hypercharges per model with 12 Y in D16+, Y.T = 0 and k_Y <= 6 (8/3, 49/18, 26/9, 19/6, 32/9, 73/18, 14/3, 97/18), Y = (B - L)/2 + T_R-like, exactly three net SM families with no chiral exotics"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R964", "R965", "R1020"]
+assumptions = ["only the factor holding colour or weak SU(2) is broken; Y commutes with every other non-abelian factor (breaking the hidden SU(5)/SU(6) too, a 13-dimensional Y space, not covered)", "lattice search 12 Y in D16+ and k_Y <= 6 for the positive-dimensional family"]
+evidence = ["src/strings4d/core_sixtyseven.py::solve", "src/strings4d/core_sixtyseven.py::any_y", "scripts/core67_scan.py", "tests/test_core_sixtyseven.py::test_r1021_solver_positive_control", "tests/test_core_sixtyseven.py::test_r1021_scan_summary", "tests/test_core_sixtyseven.py::test_r1021_recompute_one_331_and_one_su4c", "notes/core-67.md"]
+
+[[result]]
+id = "R1022"
+title = "Breaking SU(3)_L (3-3-1) or SU(4) (SU(4)_c) is possible in all 92 embeddings (64 3-3-1, 28 SU(4)_c) of the 60 models: a Cartan-level D-flat vacuum with the FI term (sum n_j x_j = -T, n_j >= 0, on weights that are singlets of SU(3)_c x SU(2)_L and of the kept factors) with weight on the breaking direction T8 / T15 exists; its sparse support (4-8 weights) has no gauge-invariant term X * prod(vevs) of degree <= 6 passing the literature rules in 82 of the 92 embeddings (10 3-3-1 embeddings have a cubic). The 3-3-1 obstruction is the hypercharge (R1021), not the breaking"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1020", "R930"]
+assumptions = ["D-flatness at Cartan level with single-weight vevs", "F-flatness term by term to degree 6, first field carrying each vev weight"]
+evidence = ["src/strings4d/core_sixtyseven.py::d_flat_breaking", "src/strings4d/core_sixtyseven.py::f_flat_check", "tests/test_core_sixtyseven.py::test_r1022_vacuum_summary", "notes/core-67.md"]
+
+[[result]]
+id = "R1023"
+title = "Hypercharge-preserving vacua of the 17 SU(6) x SU(4) x SU(2) three-family models: with every vev Y-neutral, a Cartan-level D-flat vacuum with FI that breaks SU(4) exists only for the four hypercharges with k_Y = 14/3 and only if the hidden SU(6) is broken too; for k_Y = 8/3, 49/18, 26/9, 19/6, 32/9, 73/18, 97/18 there is none (with SU(6) kept: none at all). The 17 models give identical results"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1021", "R1022"]
+assumptions = ["Cartan-level D-flatness; off-diagonal SU(6) D-terms of the 14/3 vacuum (vev weights differing by SU(6) roots) not checked"]
+evidence = ["src/strings4d/core_sixtyseven.py::d_flat_with_y", "src/strings4d/core_sixtyseven.py::candidate_report", "tests/test_core_sixtyseven.py::test_r1023_r1024_candidates", "notes/core-67.md"]
+
+[[result]]
+id = "R1024"
+title = "The k_Y = 14/3 vacuum (12 vevs): F-flat term by term to degree 6; net index exactly 3 SM families; before masses 6 Q + 3 conj, 4 u^c + 1, 4 d^c + 1, 9 (1,2,-1/2) + 6, 19 e^c-type + 16, and vector-like exotics (3,1,1/6) 9+9, (1,2,0) 24+24, (1,1,1/2) 43+43, (1,2,1) 3+3 (components of the broken SU(6) counted); light after masses (generic coefficients, literature rules): minimal vacuum to degree 6 leaves 3 Q, 3 u^c + 1 pair, 3 d^c + 1 pair, 3 L + 3 Higgs pairs, 3 e^c + 5 pairs and 8 + 17 + 32 + 3 exotic pairs; all 68 Y-neutral vevs to degree 4 leave 3 Q, 3 u^c + 1, 3 d^c + 1, 3 L + one (H_u, H_d) pair, 3 e^c + 2 pairs and 3 + 14 + 31 + 1 fractionally charged exotic pairs. Top Yukawa Q u^c H_u allowed as a cubic (degree 3, no vevs; 12 of 144 multiplet choices)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1023", "R930"]
+assumptions = ["generic O(1) coefficients (mass rank = maximum matching)", "truncation: degree 6 (minimal vacuum) and 4 (all letters); the all-letter column ignores F- and D-flatness of the full set", "which doublet stays light and whether it is the cubic's H_u not computed"]
+evidence = ["src/strings4d/core_sixtyseven.py::mass_analysis", "src/strings4d/core_sixtyseven.py::yukawa", "tests/test_core_sixtyseven.py::test_r1023_r1024_candidates", "notes/core-67.md"]
+
+[[result]]
+id = "R1025"
+title = "Consequences of the k_Y = 14/3 candidate: tree-level sin^2 theta_W = 3/17 at the string scale; with MSSM running alpha_Y^-1 / alpha_2^-1 (SM normalisation) falls from 3.3 at M_Z, so it never reaches 14/3 (would need much light matter with weak charge and little hypercharge); light colour-singlet Q_em = +-1/2 states and Q_em = 1/6 triplets would be stable fractional charges unless heavy at higher order or confined by a remnant of SU(6); SU(4)/SU(3) leptoquarks and the B - L Z' sit at the FI scale (no LHC signal); the 3-3-1 predictions (Z' above ~4 TeV in the most constrained cases, arXiv:2203.02520; exotic J quarks) do not apply since 3-3-1 gives no families"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1021", "R1024"]
+assumptions = ["one-loop MSSM running; the effect of the light exotics on the running not computed"]
+evidence = ["notes/core-67.md"]
+
+[[result]]
+id = "R1026"
+title = "Verdict core-67: the 3-3-1 route is closed in V* (no hypercharge gives three families although the SU(3)_L breaking is D- and F-flat); the SU(4)_c route gives, for the first time in V* inside 6A, exactly three net SM families with a cubic top Yukawa, in 17 SU(6) x SU(4) x SU(2) models, but only k_Y = 14/3 has a Y-preserving vacuum, and its light spectrum (to degree 4-6) carries many vector-like fractionally charged exotics: an open candidate, not a model of our world yet"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1021", "R1022", "R1023", "R1024", "R1025"]
+assumptions = ["the hypotheses of R1021-R1024"]
+evidence = ["notes/core-67.md"]
+[[result]]
+id = "R1100"
+title = "Fermionic long string: d complex NS fermions permuted cyclically with the lift whose d-th power is -1 have KLT offsets (2k+1)/(2d) and vacuum energy -1/(24d), equal to a d-cycle of bosons; real NS fermions permuted like their bosonic partners (the lift that keeps T_F) give -1/(48 l) for odd l and +1/(24 l) for even l, so a superfield cycle gives -1/(16 l) (odd l) or exactly 0 (even l)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "formal"
+state = "active"
+date = "2026-12-17"
+evidence = ["lean:FourDStrings.FrontA.long_cycle_energy", "lean:FourDStrings.FrontA.superfield_odd_cycle", "tests/test_front_a.py::test_r1100_cycle_energies", "notes/front-a-1.md"]
+
+[[result]]
+id = "R1101"
+title = "The four terms of the original rule as four right-moving fields: 1/24 = transverse boson X, 1/48 = its NS partner psi, 1/72 = a boson on a triple-length string (3-cycle of internal bosons), 1/144 = an NS fermion on a triple-length string; the intercept 1/6 = (1/2)(1/3) is the first mode of that fermion; 1/6 - 2(1/24 + 1/48 + 1/72 + 1/144) = 0"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1100"]
+assumptions = ["light-cone gauge, NS sector of the right-moving N=1 superconformal side"]
+evidence = ["lean:FourDStrings.FrontA.four_terms", "lean:FourDStrings.FrontA.intercept_product", "tests/test_front_a.py::test_r1101_four_fields", "notes/front-a-1.md"]
+
+[[result]]
+id = "R1102"
+title = "Superconformal rule of 4: among all permutations of the 8 transverse right-moving superfields that keep T_F, are even (keep the GSO spinor chirality) and fix at least one superfield, a massless first twisted level occurs only for 1^8 (D=10), 1^2 3^2 (D=4) and 1 7 (D=3), with D-2 = fixed superfields; with the primes 2 and 3 and a non-trivial twist, only 1^2 3^2: D = 4. The odd shape 1^4 4 (D=6) is the only other solution"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1100"]
+assumptions = ["P1 on the right: twisted NS vacuum + lowest mode = 0", "fixed superfields = spacetime (f = 0)", "evenness: an odd permutation exchanges 8_s and 8_c, not a symmetry of the GSO-projected theory"]
+evidence = ["lean:FourDStrings.FrontA.super_rule", "tests/test_front_a.py::test_r1102_super_rule_classification", "notes/front-a-1.md"]
+
+[[result]]
+id = "R1103"
+title = "Heterotic rule of 4: over all 1575 cycle shapes of the 24 left bosons and the even P1 shapes of the 8 right superfields, the balanced pairs (both first twisted levels massless, E_L = E_R, same fixed count D-2) are (1^8 2^8 | 1^8) D=10, (6A = 1^2 2^2 3^2 6^2 | 1^2 3^2) D=4 and (1 2 7 14 | 1 7) D=3; always N_left = 2 N_right, because sigma(2M) = 3 sigma(M) for odd M and 24 = 3 x 8. With primes 2, 3 and a non-trivial right twist the pair is unique: 6A is forced, not chosen"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1102"]
+assumptions = ["P1 on both sides", "fixed strands = spacetime on both sides", "permutation class (H4 of R134) on both sides"]
+evidence = ["lean:FourDStrings.FrontA.sigma_two_mul_odd", "lean:FourDStrings.FrontA.heterotic_uniform", "lean:FourDStrings.FrontA.heterotic_six_a", "tests/test_front_a.py::test_r1103_heterotic_pairs", "notes/front-a-1.md"]
+
+[[result]]
+id = "R1104"
+title = "The twist g = (6A on the 22 left complex fermions | 3^2 on the 6 right triplets (chi, y, w)) of the KLT/ABK N=4 SO(44) model is a KLT boundary vector of order 12: left phases alpha = +-1/2 (2-cycles), 0, +-2/3 (3-cycles), +-1/6, +-1/2, +-5/6 (6-cycles); right: one complex fermion with alpha = 2/3 per triple; E_L = E_R = -1/6; b.b = 8, b.1 = -8, b.S = -8/3; T_F = psi dX + sum chi y w is invariant; the lattice action on (D22 + D6)^+ is a coordinate permutation"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1100", "R1103"]
+assumptions = ["KLT dot-product rules quoted from memory (N b.b = 0 mod 8, N b_i.b_j = 0 mod 4); the original papers are not open access and were not read in full", "doi:10.1016/0550-3213(87)90208-2", "doi:10.1016/0550-3213(87)90372-5"]
+evidence = ["tests/test_front_a.py::test_r1104_klt_vector", "notes/front-a-1.md"]
+
+[[result]]
+id = "R1105"
+title = "Level matching of the Z6 twist (6A | 3^2) holds in every sector g^k after the NS GSO projection: E_L(g^k) - (E_R + lowest fermion mode) lies in (1/N_k)Z, with E_L = -1/6, -1/3, -1/2 and right GSO level 0. The generator is balanced: left alpha_{-1/6} and right lambda_{-1/6} are both massless"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1104"]
+assumptions = ["level matching is necessary; sufficiency for this asymmetric orbifold is argued from Narain-Sarmadi-Vafa, not proven here", "doi:10.1016/0550-3213(87)90228-8"]
+evidence = ["tests/test_front_a.py::test_r1105_level_matching", "notes/front-a-1.md"]
+
+[[result]]
+id = "R1106"
+title = "Physics of the minimal model: untwisted left gauge group SO(4) x U(8) x U(4)^3 (rank 22, dim 118; twisted sectors may enlarge it); the right twist fixes the plane of the two 3-cycle diagonals, so 4D N = 2 (or N = 0 with (-1)^F_s) and the spectrum is vector-like: no chirality. Same conclusion as S7 of leech-spacetime-test"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1104"]
+assumptions = ["the zero mode of the untwisted right plane pairs both 4D chiralities in every sector", "twisted-sector gauge bosons not computed"]
+evidence = ["tests/test_front_a.py::test_r1106_gauge_and_susy", "notes/front-a-1.md"]
+
+[[result]]
+id = "R1107"
+title = "Verdict front A-1: in 4D free-fermion language the rule of 4 lives on the superconformal side. The 8 transverse superfields (the c = 12 consistency count) plus one T_F-preserving symmetry with a massless first twisted level give D in {10, 4, 3}; worldsheet supersymmetry supplies the prime 2, the permutation only the prime 3. This replaces hypothesis C of R134 (the 1/6 + 1/3 channel) by 'the right twist is non-trivial'; P1 and f = 0 remain inputs. The minimal model is consistent at every level checked but non-chiral"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1101", "R1102", "R1103", "R1105", "R1106", "R134"]
+evidence = ["notes/front-a-1.md"]
+
+[[result]]
+id = "R1200"
+title = "Front B-1: if every power g^a of a permutation g of the 24 transverse bosons has a massless first twisted level (equivalently every cyclic sub-orbifold of the 24 strands has orbifold Euler characteristic 24), the element of order d fixes F(d) = 24 phi(d)/J_2(d) = 24/psi(d) strands, psi = Dedekind psi = [SL2(Z):Gamma_0(d)], and the cycle shape of g is fixed by Moebius inversion; the solutions are exactly the M24 cycle shapes with a fixed point (without using M24); D - 2 = 24/psi(N), the divisor rule being the squarefree case (psi = sigma)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R001"]
+assumptions = ["light-cone 24 transverse bosons, permutation twists only", "Lean covers N <= 40 built from the primes 2 and 3; all N <= 40 checked by code"]
+evidence = ["lean:FourDStrings.FrontB.forced_six", "lean:FourDStrings.FrontB.smooth_solutions", "tests/test_front_b.py::test_forced_fixed_is_24_over_psi", "tests/test_front_b.py::test_principle_solutions_are_the_m24_shapes_with_a_fixed_point", "notes/front-b-1.md"]
+
+[[result]]
+id = "R1201"
+title = "Front B-1: adding 'the twisted vacua -1/d (one per non-trivial subgroup) sum to the untwisted vacuum -1' (1/2 + 1/3 + 1/6 = 1, MANDATE 4.3) means sigma(N) = 2N; among all solutions of R1200 only the perfect number N = 6 survives: shape 1^2 2^2 3^2 6^2 (6A) and D = 2 + 24/psi(6) = 4, uniquely and with no prime excluded by hand (8A gives 1/2+1/4+1/8 = 7/8)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200"]
+assumptions = ["arithmetic formal; reading (a) all powers massless and (b) vacua sum as physical principles is heuristic"]
+evidence = ["lean:FourDStrings.FrontB.perfect_unique", "lean:FourDStrings.FrontB.psi_six", "tests/test_front_b.py::test_six_is_the_only_perfect_order", "notes/front-b-1.md"]
+
+[[result]]
+id = "R1202"
+title = "Front B-1: eta_6A = eta(t)^2 eta(2t)^2 eta(3t)^2 eta(6t)^2 is weight 4 on Gamma_0(6), trivial character, simple zero at each of the 4 cusps (newform 6.4.a.a); eta_8A is weight 3 with quadratic character of discriminant -8 and cusp orders 1, 1/2, 1/2, 1; both levels genus 0 and both Hecke eigenforms (checked to q^60 for all 21 M24 shapes): genus zero / Hecke / hauptmodul do not separate 6A from 8A, R1201 does"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200"]
+assumptions = ["LMFDB label and Mason's eigenform theorem are literature, not re-read"]
+evidence = ["tests/test_front_b.py::test_eta_products_6a_versus_8a", "notes/front-b-1.md"]
+
+[[result]]
+id = "R1203"
+title = "Front B-1 literature placement: Duncan-Mack-Crane (arXiv:1409.3829 Thm 4.10) T^s_{g,tw} = -chi_g constant iff g has a fixed point on Leech, chi_6A = 2 = D - 2 (moonshine form of 'massless iff fixed point'); 1^2 2^2 3^2 6^2 is a Moller-Scheithauer generalised deep-hole shape (arXiv:1910.04947 Thm 6.10); 6A is an M24 class of Mathieu moonshine (arXiv:1004.0956, 1008.3778); umbral A5^4 D4 has lambency 6, G^X = GL2(3) (arXiv:1307.5793 Tables 2-3)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200"]
+assumptions = ["explicit T_6A twining genus and the CHL N=6 case (arXiv:0907.1410) not read in full"]
+evidence = ["arXiv:1409.3829", "arXiv:1910.04947", "arXiv:1004.0956", "arXiv:1307.5793", "notes/front-b-1.md"]
+
+[[result]]
+id = "R1204"
+title = "Front B-1: the owner's 1/3 + 1/2 + 1/6 = 1 is literally the neutrality of the quark doublet Q = (3,2)_{1/6} under the Z6 = Z2 x Z3 of (SU(3) x SU(2) x U(1))/Z6 (t/3 + d/2 + Y in Z for all SM fields, Tong arXiv:1705.01853); identifying this Z6 with the 6A Z6 (g^3 <-> SU(2) centre, g^2 <-> SU(3) centre, 1/6 <-> hypercharge quantum) is a conjecture"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "refuted"
+date = "2026-12-17"
+depends_on = ["R1201"]
+assumptions = ["SM Z6 condition: literature + code check; the link to 6A is unproven"]
+evidence = ["tests/test_front_b.py::test_standard_model_z6_condition", "notes/front-b-1.md"]
+reason = "R1210: the dual Z6 of any cyclic Leech orbifold fixes an abelian algebra while exp(2 pi i Y) fixes su3+su2+u1, so the identification fails; the arithmetic (Q neutral under the SM Z6, Tong) remains true"
+
+[[result]]
+id = "R1205"
+title = "Front B-1: in the deep-hole 6A orbifold V1 = A5,6 + C2,3 + A1,2, the roots of the 1/3-twisted sectors (g^2, g^4) form A2 + A2 (in A5) + A1 + A1 (long C2), those of the 1/2-twisted sector (g^3) form A1^5 (A1^3 in A5, short C2, A1,2); the dual Z6 acts on A5 as the regular grading diag(1, z, ..., z^5) (order-2 part fixes su3+su3+u1, order-3 part su2^3+u1^2): 1/3 twist <-> SU(3)-type, 1/2 twist <-> SU(2)-type"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1204"]
+assumptions = ["deep hole lambda = (5,1,3,4,2,5,4,0) of notes/leech-6a-orbifold.md only"]
+survives = [{ id = "R1204", why = "the root data by sector are computed facts independent of R1204; only the colour/isospin reading falls, and R1211 shows it is the CRT split of the principal grading", evidence = "tests/test_front_b2.py::test_crt_splitting_and_adjoint_eigenvalues" }]
+evidence = ["tests/test_front_b.py::test_deep_hole_roots_by_twist", "tests/test_front_b.py::test_a5_grading_blocks", "notes/front-b-1.md"]
+
+[[result]]
+id = "R1206"
+title = "Front B-1 verdict: a clean intrinsic principle selects 6A and D = 4 (R1200 + R1201); no Standard Model group with matching Z6 and no natural count of 3 families appears inside the c = 24 module alone; the spacetime/matter split still needs D - 2 = fixed strands (= chi_g), and the right-twist obstruction of notes/leech-spacetime-test.md stands"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200", "R1201", "R1203", "R1205"]
+assumptions = ["searched only the deep-hole orbifold and its dual-Z6 gradings"]
+evidence = ["notes/front-b-1.md"]
+
+[[result]]
+id = "R1210"
+title = "Front B-2: the dual Z6 zeta of any cyclic orbifold of the Leech theory fixes V^zeta = V_Lambda^g, whose weight-one space is abelian; the Standard Model element exp(2 pi i Y) fixes su3+su2+u1(+u1) (dim 13 in su6, 12 in su5), so it is never the restriction of zeta to a simple factor: the R1204 identification of the 6A Z6 with the SM Z6 is refuted for every Leech cyclic orbifold (any twist, any shift)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1201"]
+assumptions = ["zeta acts as e(i/n) on the i-th twisted sector (Moller-Scheithauer arXiv:1910.04947 section 3.3, read); the step V^zeta abelian is a short argument, not a Lean proof"]
+evidence = ["tests/test_front_b2.py::test_standard_model_element_is_not_principal", "lean:FourDStrings.FrontB2.hypercharge_not_abelian", "arXiv:1910.04947", "notes/front-b-2.md"]
+
+[[result]]
+id = "R1211"
+title = "Front B-2: an inner automorphism with abelian fixed algebra has all Kac labels >= 1, so order >= Coxeter number with equality only for the principal element rho/h; in su6 at order 6 the dual Z6 is forced to be principal. The R1205 pattern (1/3 sectors -> su3+su3, 1/2 sector -> su2^3) is just its CRT split 3+3 / 2+2+2; the SM element splits 4+2 / 3+3 instead. Its Kac labels in SU(6) are (2,0,0,1,0,3): clusters separated by arcs 1/2, 1/6, 1/3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1210"]
+assumptions = ["Kac coordinates and 'abelian fixed iff all s_i >= 1' are literature (Kac ch. 8, via arXiv:1910.04947 section 2); Lean proves the arithmetic only"]
+evidence = ["lean:FourDStrings.FrontB2.coxeter_le_order", "lean:FourDStrings.FrontB2.principal_of_eq", "lean:FourDStrings.FrontB2.kac_su6_principal", "lean:FourDStrings.FrontB2.hypercharge_arcs", "tests/test_front_b2.py::test_crt_splitting_and_adjoint_eigenvalues", "notes/front-b-2.md"]
+
+[[result]]
+id = "R1212"
+title = "Front B-2: the orbifold of the Niemeier lattice theory A5^4 D4 (umbral lambency 6, glue [2(024)0],[33001],[30302],[30033]) by exp(2 pi i Y) in all four su(6) (type 0, h^2 = 10/3) is the lattice theory of D4^6 (lambency 6+3); in two copies it is A5^4 D4 again; one or three copies are not type 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1210"]
+assumptions = ["inner orbifold of a lattice VOA = Kneser neighbour lattice theory (standard); physical meaning open"]
+evidence = ["tests/test_front_b2.py::test_niemeier_a5_4_d4", "tests/test_front_b2.py::test_hypercharge_orbifold_gives_d4_6", "notes/front-b-2.md"]
+
+[[result]]
+id = "R1213"
+title = "Front B-2: a Weyl element of A5^4 D4 (cycle types (6),(6),(3,3),(2,2,1,1) on the A5's, 1 on D4) has Frame shape 1^2 2^2 3^2 6^2 on the Cartan although its lift is inner; 'number of fixed strands' (D - 2) is an invariant only when V1 is abelian, i.e. for the Leech theory: the D = 4 rule needs abelian V1, the SM Z6 needs non-abelian V1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1210"]
+assumptions = ["Weyl group lifts are inner automorphisms of V_L (standard); the reading is heuristic"]
+evidence = ["tests/test_front_b2.py::test_weyl_element_has_6a_frame_shape", "notes/front-b-2.md"]
+
+[[result]]
+id = "R1214"
+title = "Front B-2: R1200's fixed-strand count 24/psi(N) is exactly the Nikulin-Mukai number of fixed points of a symplectic automorphism of order n of a K3 surface (Huybrechts, Lectures on K3 surfaces, ch. 15 Cor. 1.5; table n=2..8 -> 8,6,4,4,2,3,2; order 6 has 2 fixed points); trace identity 24 + sum |Fix(f^i)| = n dim H*^f gives 48 = 6 x 8 for 6A (8 = number of cycles); Mukai Thm 3.1: symplectic groups = subgroups of M23 with >= 5 orbits"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200"]
+assumptions = ["read in Huybrechts' book (draft); Mukai 1988 and Nikulin 1979 originals not read; 'R1200 = K3/<f^a> resolved is K3' via the orbifold Euler number is an idea to check"]
+evidence = ["book:Huybrechts, Lectures on K3 surfaces (Cambridge 2016), ch. 15, Cor. 1.5, Cor. 1.8, Thm. 3.1", "lean:FourDStrings.FrontB2.k3_order_six", "tests/test_front_b2.py::test_k3_fixed_points_and_6a_twining_genus", "notes/front-b-2.md"]
+
+[[result]]
+id = "R1215"
+title = "Front B-2: the Mathieu-moonshine 6A twining genus Z = (1/6) phi01 + phi-21 (-(1/6) phi2^(2) - (1/2) phi2^(3) + (5/2) phi2^(6)) (Cheng arXiv:1005.5415 eq. 2.12 = Eguchi-Hikami arXiv:1008.4924 eq. 2.11) equals Cheng's closed form 2 theta1(z+1/6) theta1(-z+1/6)/theta1(1/6)^2 (eq. 2.13) numerically; Z(tau,0) = chi(6A) = 2 = D - 2; Mason 1985 (Contemp. Math. 45, 223-244) bibliographic data checked via Cheng's references"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1214"]
+assumptions = ["Gaberdiel-Hohenegger-Volpato normalisation phi_g = Z_g/2 checked by the reader of the source, not by our code; Mason's paper itself not read"]
+evidence = ["arXiv:1005.5415", "arXiv:1008.4924", "arXiv:1006.0221", "arXiv:1008.3778", "tests/test_front_b2.py::test_k3_fixed_points_and_6a_twining_genus", "notes/front-b-2.md"]
+
+[[result]]
+id = "R1216"
+title = "Front B-2: umbral data (Cheng-Duncan-Harvey arXiv:1307.5793 Tables 2-3): A5^4 D4 has lambency 6, G^X = GL2(3), Coxeter Frame shape 2.6^5/(1^5.3) (class 6E); D4^6 has lambency 6+3, G^X = 3.Sym6; the number 3 appears as F3, D4 triality and the 3 of 3.Sym6, none counting families; SU(3)xSU(2)xU(1) only appears when exp(2 pi i Y) is chosen by hand (R1212)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1212"]
+assumptions = ["'no natural family count' is an argument, not a theorem; families from triality is an idea to check"]
+evidence = ["arXiv:1307.5793", "notes/front-b-2.md"]
+
+[[result]]
+id = "R1217"
+title = "Front B-2 verdict: one Z6 giving both D = 4 and the SM group is a dead end inside the Leech orbifolds (R1210, R1211, R1213); the most promising bridge is K3: one object gives the 24, the 6A shape, the 2 of D - 2 and M24 (R1214, R1215); next: orbifold Euler number proof of R1200 <-> K3 quotients, and the 4D N = 4 CHL Z6 model where eta_6A counts BPS states"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1210", "R1211", "R1213", "R1214", "R1215"]
+assumptions = ["judgement of promise is heuristic"]
+evidence = ["notes/front-b-2.md"]
+
+[[result]]
+id = "R1220"
+title = "Front B-3: for a symplectic Z_n on K3 (Nikulin-Mukai F(d) = 24/psi(d)), the DHVW orbifold Euler number (1/m) sum_{e|m} J_2(e) F(e) is 24 for every subgroup and equals chi of the minimal resolution, because sum_{e|d} J_2(e) = d^2 (McKay for cyclic A_{d-1} points); K3/Z6 has 2A5 + 2A2 + 2A1, chi(X/G) = 8, 16 exceptional curves, dim H*^G = 8, 8 + 16 = 24"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1214"]
+assumptions = ["DHVW formula chi_orb = (1/|G|) sum over commuting pairs chi(X^g cap X^h): bibliographic data verified on INSPIRE (Nucl. Phys. B261 (1985) 678, B274 (1986) 285), text not re-read; we check it against a direct count of the resolution; 'the minimal resolution of K3/G is K3' is standard (Nikulin 1979), not re-read"]
+evidence = ["lean:FourDStrings.FrontB3.quotient_order_six", "lean:FourDStrings.FrontB3.jordan_sum_six", "tests/test_front_b3.py::test_dhvw_equals_resolution_for_every_subgroup", "tests/test_front_b3.py::test_resolution_identity_is_general", "tests/test_front_b3.py::test_order_six_quotient", "notes/front-b-3.md"]
+
+[[result]]
+id = "R1221"
+title = "Front B-3: R1200 is the K3 statement 'every resolved quotient of K3 by a subgroup of <f> again has Euler number 24': chi_orb = 24 for all subgroups <=> F(d) = 24/psi(d) (Moebius); on the string side F(d) = fixed strands = trace of g^a on the 24-dim permutation module, on K3 F(d) = Lefschetz trace on H*(K3), so the same equations; for n = 6 the system is solved in Lean"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200", "R1220"]
+assumptions = ["identification of the 24 strands with H*(K3) as a Z_n-module (equal characters) is literature (Mukai; Huybrechts ch. 15) plus R1222; Lean covers n = 6, code covers n <= 40"]
+evidence = ["lean:FourDStrings.FrontB3.euler24_iff_order_six", "lean:FourDStrings.FrontB3.psi_values", "tests/test_front_b3.py::test_euler_24_forces_mukai_count", "notes/front-b-3.md"]
+
+[[result]]
+id = "R1222"
+title = "Front B-3: physical meaning of D - 2 = |Fix(f)|: in heterotic on T^4 x T^n = IIA on K3 x T^n (n = 6 - D), the 24 left-moving transverse oscillators = (D-2) + n + (20 negative directions of H*(K3)) have the same Z_N character as H*(K3) (the positive 4-plane is fixed by a symplectic f), in every D; so tr(g | internal left) = |Fix| - (D - 2), and 'spacetime = fixed strands' <=> the CHL twist is traceless on the internal left bosons <=> for 6A in D = 4 it is the fixed-point-free permutation 2^2 3^2 6^2 of the 22 internal bosons; the largest D with spacetime inside the fixed strands is 2 + 24/psi(N) = 26, 10, 8, 6, 4 for N = 1, 2, 3, 4, 6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1221"]
+assumptions = ["heterotic/IIA duality with Gamma^{20,4} = H*(K3) (Harvey-Strominger hep-th/9504047, abstract read); requiring the internal twist to be traceless (no spectator internal strand) is a criterion, not a consistency condition: Z_N CHL models also exist where it fails"]
+evidence = ["tests/test_front_b3.py::test_oscillators_carry_k3_character", "lean:FourDStrings.FrontB3.chl_order_six", "arXiv:hep-th/9504047", "notes/front-b-3.md"]
+
+[[result]]
+id = "R1223"
+title = "Front B-3: the 4D N = 4 CHL Z6 string (cycle shape 1^2 2^2 3^2 6^2, Govindarajan-Gopala Krishna arXiv:0907.1410): Siegel weight k = 2 (sum of exponents = 2(k+2) = 8), 6 vector multiplets, gauge rank 12 (generic U(1)^12); the same counting reproduces Jatkar-Sen k = 24/(N+1) - 2 and r = 48/(N+1) + 4 for prime N (hep-th/0510147 eqs. 1.4, 2.1) and CHL's rank (6,14) for N = 2 (hep-th/9505054). D = 4 is an input there (T^6), N = 4 makes it non-chiral, and nothing selects 3 or SU(3)xSU(2)xU(1)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1222"]
+assumptions = ["rank = cycles + 4 for composite N is our invariant-lattice count, checked against the prime-N literature only; the Z6 table row of 0907.1410 was not read verbatim"]
+evidence = ["arXiv:0907.1410", "arXiv:hep-th/0510147", "arXiv:hep-th/9505054", "tests/test_front_b3.py::test_chl_z6_data_and_jatkar_sen", "notes/front-b-3.md"]
+
+[[result]]
+id = "R1224"
+title = "Front B-3: over all 1575 cycle shapes of 24 points, 'every power is balanced (m_l = m_{N/l})' and 'every power has a massless first twisted level' (R1200) select the same 12 shapes; balanced => twisted vacuum -1/N is proved in Lean for any N. With the Persson-Volpato balance criterion (arXiv:1504.07260 eq. 1.6) this reads: R1200 <=> every sub-CHL model is Fricke S-self-dual"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200"]
+assumptions = ["the Fricke-self-duality reading uses Persson-Volpato's criterion as quoted; their table of models was not read; the converse direction is exhaustive code, not a proof"]
+evidence = ["lean:FourDStrings.FrontB3.balanced_twisted_vacuum", "lean:FourDStrings.FrontB3.balanced_massless", "tests/test_front_b3.py::test_fricke_self_duality_equals_all_powers_massless", "arXiv:1504.07260", "notes/front-b-3.md"]
+
+[[result]]
+id = "R1225"
+title = "Front B-3: CHL Z6 = (6A | trivial) plus a 1/6 shift, N = 4, D = 4 chosen; front-a-1 = (6A | 1^2 3^2) without shift, N = 2, D = 4 forced by left-right level matching. Same left 6A and the same spacetime = the 2 fixed strands; they differ on the right. Reading front-a-1's right 1^2 3^2 as an order-3 rotation of the holomorphic 2-form of K3 plus one of T^2 is an idea to check"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1223"]
+assumptions = ["front-a-1 (R1100-R1107, in particular R1103) lives on branch opus-5.5-high/front-a-1, not yet merged here"]
+evidence = ["notes/front-b-3.md"]
+
+[[result]]
+id = "R1226"
+title = "Front B-3 synthesis: one object, a K3 surface with a symplectic automorphism of order 6 (M24 class 6A inside M23), gives chi = 24, the shape 1^2 2^2 3^2 6^2, |Fix| = 2 = D - 2, the eta product eta_6A that counts dyons in the 4D Z6 CHL string, Fricke self-duality, and 1/2 + 1/3 + 1/6 = 1 (6 perfect; also in K3/Z6, whose singular points have stabilisers of orders 2, 3, 6, two of each); not explained: why spacetime = the fixed strands, chirality (N = 4 is non-chiral), families, the SM group"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1201", "R1220", "R1221", "R1222", "R1223", "R1224"]
+assumptions = ["the thesis is a conjecture built on the formal and literature items above"]
+evidence = ["notes/front-b-3.md"]
+
+[[result]]
+id = "R1230"
+title = "Front B-4: 1/2 + 1/3 + 1/6 = 1 is a theorem on K3/Z6: with F(1,2,3,6) = 24, 8, 6, 2 there are exactly 2 orbits of each type (stabiliser 1, 2, 3, 6), so chi = 2 sigma(6) = 24, chi(X/G) = 2 tau(6) = 8, chi^orb = 2(1 + 1/2 + 1/3 + 1/6) = 4 = 24/6, and 1/2 + 1/3 + 1/6 = 1 says the singular strata carry the same orbifold Euler number (2) as the free stratum; for every square-free N the orbit types are uniform with multiplicity 24/sigma(N) = D - 2; for balanced shapes the twisted vacuum is -chi^orb/24"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1220", "R1224"]
+assumptions = ["Nikulin-Mukai fixed-point numbers as in R1214/R1220; the free stratum is counted by its Euler number"]
+evidence = ["lean:FourDStrings.FrontB4.orbit_types_six", "lean:FourDStrings.FrontB4.half_third_sixth_balance", "tests/test_front_b4.py::test_orbit_types_uniform_for_squarefree", "tests/test_front_b4.py::test_half_third_sixth_is_orbifold_euler_balance", "notes/front-b-4.md"]
+
+[[result]]
+id = "R1231"
+title = "Front B-4: 1 - zeta_6 is a unit (|1 - zeta_6|^2 = 1, unique to order 6), so every fixed point of a symplectic order-6 automorphism has Atiyah-Bott weight 1 and |Fix| = holomorphic Lefschetz number = chi(O_K3) = 2; an observation, it does not derive D"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1230"]
+assumptions = ["Atiyah-Bott holomorphic Lefschetz formula (Ann. of Math. 88 (1968) 451), quoted, not re-read"]
+evidence = ["doi:10.2307/1970721", "tests/test_front_b4.py::test_twin_atiyah_bott", "notes/front-b-4.md"]
+
+[[result]]
+id = "R1232"
+title = "Front B-4: the non-symplectic twin of 6A exists: on y^2 = x^3 + (t^2-a)^2 (t^2-b)^2 (t^2-c)(t^2-d), sigma(x,y,t) = (w x, -y, -t) has order 6, sigma* Omega = w Omega, sigma^3 a Nikulin involution (8 points), sigma^2 non-symplectic of Artebani-Sarti type (n,k,g) = (4,2,1), m = 6; Lefschetz numbers (24, 2, 6, 8) give the rational class of 6A; exactly 2 fixed points of weight (zeta^3, zeta^5), no fixed curve, as forced by holomorphic Lefschetz; the generic family y^2 = x^3 + A t^12 + B t^6 + C has the symplectic 6A but no twin (four type IV fibres are needed)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1222"]
+assumptions = ["fixed loci computed geometrically on the explicit surface (standard fibre rules); only the rational (not integral) action on H^2(K3, Z) is checked; Artebani-Sarti formulas read in arXiv:0801.3101 Thm 2.2 / Cor 2.7; the example is probably known, no novelty claimed"]
+evidence = ["tests/test_front_b4.py::test_twin_is_rationally_6a", "tests/test_front_b4.py::test_twin_atiyah_bott", "tests/test_front_b4.py::test_generic_family_has_symplectic_6a_but_no_twin", "lean:FourDStrings.FrontB4.twin_rational_class", "lean:FourDStrings.FrontB4.twin_fixed_points", "lean:FourDStrings.FrontB4.weierstrass_twin", "arXiv:0801.3101", "arXiv:1006.1604", "arXiv:0912.5228", "notes/front-b-4.md"]
+
+[[result]]
+id = "R1233"
+title = "Front B-4: the twin on K3 x T^2 (hexagonal T^2 turned by 1/3) acts on the heterotic Narain directions as (6A | 1^2 3^2): left internal = 20 negative + T^2_L = 2^2 3^2 6^2, right internal = positive 4-plane (Omega-plane turned) + T^2_R = 3^2, both traceless; so front-a-1's pair is one K3 automorphism, the non-symplectic version of the CHL Z6 one"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1232", "R1225"]
+assumptions = ["character-level match only; the duality between the shift-free asymmetric heterotic orbifold and IIA on (K3 x T^2)/Z6 is not established (the adiabatic argument needs a free action); geometric action with invariant Kaehler class and B-field"]
+evidence = ["tests/test_front_b4.py::test_twin_reproduces_6a_and_1_2_3_2", "notes/front-b-4.md"]
+
+[[result]]
+id = "R1234"
+title = "Front B-4: with the twin, level matching of sigma, sigma^2, sigma^3 (NS GSO via the SO(8) vector class) holds iff exactly one torus plane turns by 1/3 and the rest is untouched (scan over all symmetric actions on up to two planes); hence D <= 4, and decompactifying the spectator directions gives D = 4 with spacetime = the fixed strands on both sides and N = 2 as an output; the assumption 'spacetime = fixed strands' is replaced by 'sigma turns Omega by w' + level matching + decompactified spectators"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1232", "R1233"]
+assumptions = ["level matching is necessary, full modular invariance of the asymmetric orbifold not checked; symmetric geometric action on the torus; the decompactification of untouched directions is a principle, not a consistency condition"]
+evidence = ["tests/test_front_b4.py::test_level_matching_forces_one_order_three_torus_plane", "lean:FourDStrings.FrontB4.twin_level_matching_d4", "lean:FourDStrings.FrontB4.twin_level_mismatch_d6", "notes/front-b-4.md"]
+
+[[result]]
+id = "R1235"
+title = "Front B-4 dead ends: zero internal trace is not a tadpole/anomaly/consistency condition (CHL Z6 exists in D = 5 and D = 3 by (de)compactifying the shift-free circle, with internal traces -1 and +1); Lorentz invariance only gives an inequality; maximal decompactification with the symplectic 6A gives D = 5, not 4; chi^orb = D is numerology (also N = 3)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1222", "R1223"]
+assumptions = ["the D = 5 CHL Z6 model is inferred from the 4D one by decompactifying the circle without shift, not from a read reference"]
+evidence = ["notes/front-b-4.md"]
+
+[[result]]
+id = "R1236"
+title = "Front B-4: Z = crepant resolution of (K3 x E)/Z6 with the twin and rho(z) = w^-1 z equals (Y x E)/Z3 (Borcea-Voisin type, Y = resolved K3/sigma^3 with a (4,2,1) order-3 action): a K3-fibred Calabi-Yau threefold over P^1 with h11 = 35, h21 = 11, chi = 48 (two counts); heterotic on Z gives N = 1 and chirality from the same object, 24 net families with the standard embedding (open question); the extra-involution route is front-a-2's"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1232"]
+assumptions = ["the type (4,2,1) of the induced order-3 action on Y follows from tracking fixed points, not from a reference; Hodge count by the standard twisted-sector rules for A2 curves and C^3/Z3(1,1,1) points; physics (spectrum, bundles) not computed"]
+evidence = ["tests/test_front_b4.py::test_borcea_voisin_cy3", "lean:FourDStrings.FrontB4.borcea_voisin_hodge", "notes/front-b-4.md"]
+[[result]]
+id = "R1110"
+title = "Spectrum calculator for 4D free-fermion heterotic models with rational phases on complex fermions (bosonised charges, generalised GSO, gauge group including twisted-sector gauge bosons, N, net chirality, tachyons) with a term-by-term numerical S and T test of the one-loop partition function; reproduces the N = 4 SO(44) model and the NAHE set (N = 1, SO(10) x SO(6)^3 x E8, 48 x 16 = 768 net chiral weights)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+assumptions = ["all internal fermions complex (real fermions paired globally)", "theta-function identities evaluated in float64 at one tau, tolerance 1e-7"]
+evidence = ["src/strings4d/front_a2.py", "tests/test_front_a2.py::test_r1110_n4_benchmark", "tests/test_front_a2.py::test_r1110_nahe_benchmark", "notes/front-a-2.md", "arXiv:hep-ph/9501361", "arXiv:hep-th/9208024"]
+
+[[result]]
+id = "R1111"
+title = "The KLT phase rules, checked instead of quoted: with C(alpha|beta) = eps_alpha chi_alpha(beta), S fixes chi_alpha(V_j) = eps_j eps_alpha exp 2 pi i [alpha.V_j/4 - sum a_i K_ji], with K_ij + K_ji = V_i.V_j/4 (+1/2 if exactly one of V_i, V_j is fermionic) and K_ii + K_i0 = V_i.V_i/8 + 1/2; every such well-defined K passes the numerical S and T test. In complex-fermion units the front-a-1 vector has N_b = 12, b.b = 4, b.1 = -4, b.S = -4/3 (front-a-1 quoted twice these, in real-fermion units); the rules hold and {1, S, b} is modular invariant for 16 phase choices"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1104", "R1110"]
+evidence = ["tests/test_front_a2.py::test_r1111_klt_rules_front_a1", "notes/front-a-2.md"]
+
+[[result]]
+id = "R1112"
+title = "Full massless spectrum of the front-a-1 model {1, S, (6A | c)}: depending on the discrete torsion, N = 2 with gauge group SU(2)^2 x SU(4) x SU(8) x SO(16) x U(1)^2 (dim 206) or SU(4)^4 x SU(8) x U(1)^3 (dim 126), the extra gauge bosons coming only from the 1/2-sectors b^3, b^9; or N = 0 with tachyons. Always vector-like (no net chirality): confirms R1106"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1104", "R1106", "R1110", "R1111"]
+evidence = ["tests/test_front_a2.py::test_r1112_front_a1_spectrum", "notes/front-a-2.md"]
+
+[[result]]
+id = "R1113"
+title = "No N = 1 completion of the rule element at the free-fermion point: of the 36 signed permutations of the six internal coordinates with det +1 that commute with c = (123)(456), none leaves exactly one internal spinor invariant together with c (every lift allowed); N is always 0 or 2. Shifts do not act on chi, so no free-fermion boundary vector commuting with c gives N = 1"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1104"]
+assumptions = ["right-moving symmetries that commute with S act on the chi^I as signed permutations (O(2) of each (y, w) pair fixes chi up to sign)"]
+evidence = ["tests/test_front_a2.py::test_r1113_no_n1_at_free_fermion_point", "notes/front-a-2.md"]
+
+[[result]]
+id = "R1114"
+title = "The elegant completion is Z6-II: the order-6 SU(3) twists with no fixed internal plane are Z6-I (1,1,4)/6 and Z6-II (1,2,3)/6, and only Z6-II squares to the rule element (one fixed plane, two planes at 1/3). Its condition 1/6 + 1/3 = 1/2 is the owner's sum and is exactly N = 1; its cube reflects the fixed plane. Paired with 6A every power g^k (k = 1..5) has a massless first level on both sides (left 6A^k, right Z6-II^k after the NS GSO). A third route to Z6-II, independent of the selectors L/T (R304, R305) and of the Leech exponent test (leech-spacetime-plane P4)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1102", "R1103", "R1113", "R304", "R305"]
+assumptions = ["level matching checked only at the lowest GSO-allowed level of each power; full modular invariance of the asymmetric (6A | Z6-II) orbifold not shown", "needs a right-moving internal lattice with a Z6-II symmetry (e.g. A2 + A2 + A2), which free fermions cannot provide (R1113)"]
+evidence = ["lean:FourDStrings.FrontA2.square_fixes_plane_iff_z6ii", "lean:FourDStrings.FrontA2.z6ii_one_susy", "lean:FourDStrings.FrontA2.rule_two_susy", "tests/test_front_a2.py::test_r1114_z6ii", "notes/front-a-2.md"]
+
+[[result]]
+id = "R1115"
+title = "One order-6 boundary vector on each side, g = (6A | -c) with (-c)^2 = c^2, is modular invariant and gives a chiral spectrum (520 net chiral weights, N = 0) but has 96 tachyons in the g, g^5, g^7, g^11 sectors, where the right first level is -1/12: the right-side P1 rule fails there, so P1 acts as a stability criterion"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1102", "R1110", "R1111"]
+evidence = ["tests/test_front_a2.py::test_r1115_order_six_free_fermion_tachyonic", "notes/front-a-2.md"]
+
+[[result]]
+id = "R1116"
+title = "Reflecting the whole fixed plane at the free-fermion point (h = -1 on the six internal coordinates, left part a power of 6A) is incompatible with {1, S, b} and with {1, b}: the group generated contains an order-2 element whose overlaps break the KLT rules (checked for all six left powers). Together with R1113 and R1115: no stable chiral completion of the front-a-1 model inside free fermions with the 6A/c frame"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1111", "R1113", "R1115"]
+assumptions = ["only left parts that are powers of 6A were tried; other left shifts were not scanned (owner direction: no brute force)"]
+evidence = ["tests/test_front_a2.py::test_r1116_reflection_incompatible", "notes/front-a-2.md"]
+
+[[result]]
+id = "R1117"
+title = "Verdict front A-2: the 1/2 + 1/3 + 1/6 structure points to (6A | Z6-II), N = 1, chiral in principle, every power massless on both sides; free fermions realise only its square (the non-chiral N = 2 front-a-1 model) or tachyonic N = 0 cousins. The next step is a lattice (not free-fermion) extension of the engine to compute the full spectrum of the existing (6A | Z6-II) tilted-plane model (leech-spacetime-plane, z6ii-chirality)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1112", "R1113", "R1114", "R1115", "R1116"]
+evidence = ["notes/front-a-2.md"]

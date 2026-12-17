@@ -13,6 +13,8 @@ import FourDStrings.CubicOrbifold
 import FourDStrings.DivisorSewing
 import FourDStrings.FractionalModes
 import FourDStrings.FractionalShuffle
+import FourDStrings.FrontA
+import FourDStrings.FrontA2
 import FourDStrings.GeometricCubic
 import FourDStrings.GeometricSixA
 import FourDStrings.HeteroticRightCharges
@@ -47,3 +49,7 @@ import FourDStrings.HyperchargeGlue
 import FourDStrings.HyperchargeGlueHidden
 import FourDStrings.HyperchargeGlueLevel
 import FourDStrings.LocalGlobalFrame
+import FourDStrings.FrontB
+import FourDStrings.FrontB2
+import FourDStrings.FrontB3
+import FourDStrings.FrontB4

@@ -9982,3 +9982,99 @@ date = "2026-12-17"
 depends_on = ["R1321", "R1323", "R1325", "R1316"]
 assumptions = ["the transfer from the symmetric Z3 benchmark to the asymmetric 4-ball is not computed; the T-phase link is a conjecture"]
 evidence = ["notes/front-b-14.md"]
+
+[[result]]
+id = "R1330"
+title = "Front B-16 benchmark identity: for the symmetric Z3 plane (Narain Gamma^{2,2}(T, U = rho), G = g A2, B = b eps, T = b + i g sqrt3) the Siegel theta of the whole lattice at the worldsheet point tau = rho = e^{2 pi i/3} equals (2/sqrt3) Im T (|Theta_{A2}(T)|^2 + |Theta_{A2+w}(T)|^2 + |Theta_{A2+2w}(T)|^2), i.e. the norm of the classical Yukawa vector y_j = Theta_{A2+jw}(T). Reading: the covering curve of a sphere with three Z3 branch points is the elliptic curve E_rho, and the squared instanton sum is the partition function of the lattice on it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1325"]
+assumptions = ["checked at four moduli points to relative 1e-12 (box |n_i| <= 7); the covering-curve reading follows Dixon-Friedan-Martinec-Shenker (Nucl. Phys. B 282 (1987) 13) and is not re-derived"]
+evidence = ["tests/test_front_b16.py::test_r1330_yukawa_norm_is_the_siegel_theta_at_rho", "notes/front-b-16.md"]
+
+[[result]]
+id = "R1331"
+title = "Front B-16: the norm of the family Yukawa vector as a function on the 4-ball. N(z) = Theta_{L_omega}(rho; z), the Siegel theta of the omega-block at tau = rho with the majorant of z in B^4, is the frame-independent part of the (1,1,4) classical coupling, ||y(z)||^2 proportional to N(z); at the geometric (Z3 torus) limit it reproduces sum_j |Theta_{A2+jw}|^2 (R1330). The zeta6 block, where the twists (1/6, 1/6, 2/3) also give instantons, has rank 6, signature (4, 2), det 432 and det(1 - theta) = 1: one fixed point, so its instanton sum is family-blind and the ratios y_j/y_k depend only on B^4 (refines R1323)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1330", "R1323", "R1320"]
+assumptions = ["the transfer of the covering-curve rule to the asymmetric omega-block (left 4 complex dims, right 1) is a physical argument; zeta6-block data checked by code"]
+evidence = ["tests/test_front_b16.py::test_r1331_zeta6_block_is_family_blind", "tests/test_front_b16.py::test_r1330_yukawa_norm_is_the_siegel_theta_at_rho", "notes/front-b-16.md"]
+
+[[result]]
+id = "R1332"
+title = "Front B-16 Leech point: L_omega contains L_L + A2(-1) with index 3, L_L of rank 8, det 1296 and the vector counts of A2 (x) D4 up to norm 8 (72, 192, 504); the three glue classes are the three fixed-point classes of the 1/3 plane. Glue-class thetas at rho: left 1.001337 and 0.014620 e^{2 pi i/3} (classes 1, 2; coset minimum 8/3 with 21 vectors), right 0.973999 and 0.4870 e^{-i pi/3}; N(z_Leech) = 0.961061. The left factor of the non-trivial classes is suppressed about 70 times; the right one only by 1/2 as in the benchmark. Classical |y1| = |y2| at every point of B^4 (quadratic instanton action, class 2 = -class 1). |y1/y0| at the Leech point is not determined: the naive 'glue term = |y_j|^2' fails (the class-1 term is negative, -0.00712)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1331", "R1324", "R1312"]
+assumptions = ["lattice data and thetas checked by code (double precision, tail < e^{-65}); L_L ≅ A2 (x) D4 not proved, only counts; that the quantum part of the twist-field coupling is family-independent is standard for symmetric orbifolds and assumed here"]
+evidence = ["tests/test_front_b16.py::test_r1332_leech_point_splitting_and_glue_thetas", "notes/front-b-16.md"]
+
+[[result]]
+id = "R1333"
+title = "Front B-16 dead end: no coset refinement of the Siegel theta of R1330 gives the single couplings. Restricting to any class of (1 - theta)Gamma (trivial included) or of (1 - theta)^{-1}Gamma/Gamma leaves least-squares residuals of order 1e-2 against the nine products Theta_j conj(Theta_k)(T), while the whole lattice fits to 1e-16. The frame-independent quantity is the norm; the y_j are components of a vector moved by the arithmetic group (the DFT of R1325) and need a cusp to be fixed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1330"]
+assumptions = ["12 random moduli points; only (1 - theta)-type cosets were tried"]
+evidence = ["tests/test_front_b16.py::test_r1333_no_coset_refinement_gives_single_couplings", "notes/front-b-16.md"]
+
+[[result]]
+id = "R1334"
+title = "Front B-16 benchmark: the four Higgs directions (eigenbases of the four lines Z, X, XZ, XZ^2 of F_3^2) are the four cusps of Gamma(3) (points of P^1(F_3)). Each texture is rank one at exactly one cusp: Z at i infinity, X at 0, XZ^2 at 1, XZ at -1. At symmetric points the ratios are algebraic: tau = i gives ((sqrt3-1)/2, (sqrt3-1)/2) for Z and X and (1, sqrt3 - 1) for XZ, XZ^2 ((sqrt3-1)/2 is the DFT eigenvector with y1 = y2, y0/y1 = 1 + sqrt3); tau = rho gives (1/2, 1/2) for Z, X, XZ and (1, 0) for XZ^2: one exactly massless family and two degenerate ones"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1325", "R1322", "R1321"]
+assumptions = ["y_j = Theta_{A2+jw}(T) (R1325); textures with s = 0 and the Higgs vev along one eigenvector of the line"]
+evidence = ["tests/test_front_b16.py::test_r1334_four_higgs_directions_are_the_four_cusps_of_gamma3", "notes/front-b-16.md"]
+
+[[result]]
+id = "R1335"
+title = "Front B-16 cusps of the 4-ball: in the window of Leech-majorant <= 16 there are 840 isotropic Z[omega]-lines I of L_omega and four transverse lattices K = I^perp/I (rank 6): det 3 with 72 roots (E6 counts), det 27 with 18 roots (A2^3 counts), det 48 with 24 roots, det 432 with 6 roots. The translations along I reach a line l_I of F_3^2 for the det-27 and det-432 types (all four lines occur: X, Z and the other two) and nothing (radical) for the E6 and det-48 types. So at least four cusp types; E6 and det-48 cusps do not separate families"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1323", "R1320", "R1311"]
+assumptions = ["window counts, not orbits of the arithmetic group; K classified by det and root count only; the rank-one transfer (texture of l_I becomes rank one at that cusp) is R1334 transferred, a physical argument"]
+evidence = ["tests/test_front_b16.py::test_r1335_cusp_census", "notes/front-b-16.md"]
+
+[[result]]
+id = "R1336"
+title = "Front B-16 physical meaning of a cusp: an isotropic Z[omega]-line combines one left complex direction with the right 1/3 plane into an ordinary Z3-symmetric T^2 whose volume grows; the other three left complex directions stay as the chiral lattice K. At the strict cusp D = 4 -> 6, but a hierarchy only needs a moderate torus: light/heavy ≈ 3 e^{-2 pi t/3} gives 1/300 at Im T ≈ 3.3, an interior point compatible with D = 4. With classical |y1| = |y2| the localized texture has two degenerate light families; separating all three needs a Higgs vev off a single Heisenberg line (open question)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1335", "R1334", "R1332"]
+assumptions = ["the constant between T and the physical volume is not fixed (R1325); decompactification reading of isotropic lines is the standard Narain picture"]
+evidence = ["tests/test_front_b16.py::test_r1336_hierarchy_needs_only_moderate_volume", "notes/front-b-16.md"]
+
+[[result]]
+id = "R1337"
+title = "Front B-16 bigger picture: at a symmetric point of the ball the Yukawa vector is an eigenvector of the Weil matrix of its stabilizer, so the ratios are algebraic O(1) numbers with partial degeneracies ((sqrt3-1)/2 at i; 1/2 or (1, 0) at rho), never a hierarchy; a hierarchy measures closeness to a cusp (log ratio ≈ 2 pi t/3, t exponential in hyperbolic distance), and each cusp chooses which Higgs direction gives the heavy family. 'Three degenerate families at the most symmetric point' is false in the benchmark. At the Leech point: if its stabilizer acts on F_3^2 by some g ≠ 1 (to be read from the 6A centralizer, front-b-15) the ratios are algebraic O(1); if not, the suppressed left factor of R1332 leaves room for a hierarchy"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1334", "R1335", "R1332", "R1326"]
+assumptions = ["Weil-eigenvector argument checked only in the Z3 benchmark; the Leech stabilizer is not computed here"]
+evidence = ["notes/front-b-16.md"]

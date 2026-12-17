@@ -4,6 +4,27 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (séptima entrada) · Núcleo, parte 32: en todo punto con color de nivel 1, lo mejor es 5/3 dentro de un SU(5) que los vevs no pueden romper
+
+- **R620** (*comprobado por código*). Barrido del suelo exacto de k_Y con tres familias (filtro u^c primero): 606 lecturas en 41
+  puntos (cinco de los seis de la forma equilibrada y 36 de las 83 clases Z6-II con color de nivel 1). 111 fallan el filtro u^c,
+  9 no tienen tres u^c, 456 no tienen ninguna hipercarga de tres familias, 6 la tienen por encima del presupuesto (13/6 a 95/12),
+  20 búsquedas topan con el límite de 5 min y **4 dan 5/3 exacto**.
+- **R621** (*comprobado por código*). Las cuatro (D4+E7+E8, A2+D4+E6+E8, A2²+D4+E6+E8, D4+E8²) usan siempre el mismo mecanismo: color y
+  su(2)_L dentro de un su(6)₁, como el Modelo Estándar dentro de SU(5). Contenido neto: **tres familias y nada más**, sin cargas
+  fraccionarias libres y sin anomalías U(1).
+- **R622** (*comprobado por código*). **Ningún vacío que conserve el Modelo Estándar rompe ese SU(5) dentro del presupuesto**:
+  romperlo con tres familias cuesta k_Y ≥ 2197/987 ≈ 2,23 (D4+E7+E8), 2911/1329 ≈ 2,19 (D4+E8²) y 8/3 en los otros dos. Esto choca con la
+  salida de la parte 23 de la línea de Astra (romper su(6) con vevs a ~1,5·10¹⁶ GeV): con vevs de campos, no cabe. Queda la ruptura
+  geométrica (líneas de Wilson o un punto vecino del espacio de moduli).
+- **R624** (*la desigualdad es una prueba; comprobada en cada lectura*). Cota de Cauchy–Schwarz k_Y ≥ 8/|P|²: tres u^c del sector no
+  torcido cuestan siempre ≥ 4/3; algo más barato necesita estados torcidos. La cota es exacta en 269 de 597 lecturas.
+- **R623** (*conjetura*). Tres familias con color y su(2)_L de nivel 1 exigen k_Y ≥ 5/3, con igualdad solo dentro de un SU(5) de nivel 1.
+- **R625** (*comprobado por código*). R555 era un error de etiquetado (raíces fuera de orden): el contenido correcto es
+  3 × (15 + 2·6̄), sin anomalía. R555 queda superado.
+- **Siguiente.** Ruptura geométrica del su(6)₁ (línea de Wilson o punto vecino de moduli) conservando tres familias y Y = 5/3; las 47
+  clases Z6-II que faltan.
+
 ## 17 de diciembre de 2026 (sexta entrada) · Línea de Astra, parte 23: los umbrales de cuerda son iguales para las tres fuerzas; los acoplos encajan si su(6) se rompe a ~1,5·10¹⁶ GeV
 
 - **R690–R691** (*comprobado por código, exacto*). Coeficientes N=2 (fórmula de trazas de core-26, extendida) para color, SU(2)_L e

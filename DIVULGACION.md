@@ -1,6 +1,26 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, sexta entrada): las fuerzas sí pueden cuadrar, si el SU(6) se rompe un poco antes
+## Lo último (17 de diciembre, séptima entrada): el 5/3 siempre llega envuelto en un SU(5)
+
+Un agente ha repasado todos los puntos que sabemos calcular (41 puntos, 606 maneras de colocar el Modelo Estándar) buscando el
+valor más bajo de k_Y con tres familias (*comprobado por código*).
+
+**Lo que sale.** En casi todos no caben tres familias con una misma hipercarga. Solo en 4 puntos se llega a 5/3, el valor ideal,
+y siempre de la misma forma: las fuerzas fuerte y débil juntas dentro de un SU(5), como en la gran unificación de los años 70
+(Georgi–Glashow). Y el contenido es limpio: **tres familias y nada más**, sin cargas raras.
+
+**El obstáculo.** Para llegar al mundo que vemos, ese SU(5) se tiene que romper. Con lo que suele romper simetrías en la cuerda
+(campos que toman un valor en el vacío, como el Higgs), no se puede sin subir k_Y por encima de 2,2, fuera del margen
+(*comprobado por código*). Así que la idea de la entrada anterior, romper el SU(6) a unos 10¹⁶ GeV, no puede hacerse con campos.
+
+**La salida que queda** es geométrica. En las dimensiones ocultas se puede "enrollar" un campo de fondo alrededor de un agujero
+(una línea de Wilson), y eso rompe la simetría sin pagar en k_Y. Es como se rompe el SU(5) en muchos modelos de cuerdas
+conocidos. Es lo próximo (*idea por comprobar*).
+
+**Una conjetura nueva** (*idea por comprobar*): siempre que el color y la fuerza débil son del tipo más simple, tres familias
+cuestan al menos 5/3, y solo se llega a 5/3 dentro de un SU(5). Se cumple en todos los casos calculados.
+
+## 17 de diciembre (sexta entrada): las fuerzas sí pueden cuadrar, si el SU(6) se rompe un poco antes
 
 En la entrada anterior las tres fuerzas no cuadraban en nuestro mejor candidato. La esperanza eran los "umbrales": correcciones
 de la cuerda que dependen del tamaño y la forma de las dimensiones ocultas.

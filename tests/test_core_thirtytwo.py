@@ -108,3 +108,14 @@ def test_r622_su5_cannot_break():
     assert r["positive_roots"] == 15 and r["unbroken"] == 10
     f = c30.floor(pt, 3, extra=((m.SU5_BREAKERS[2], F(0)),))
     assert f["exact"] == F(2197, 987)
+
+
+def test_r625_su6_net_content():
+    """The su(6)_1 of D4 + E7 + E8 has its simple roots stored out of chain order (chain
+    3 - 2 - 0 - 1 - 4). With the conjugation of that chain the net content is 3 x 15 + 6 x 6bar
+    = 3 x (15 + 2 x 6bar), anomaly-free (3 x 2 - 6 x 1 = 0): three SU(6) families. Reversing the
+    stored labels instead reproduces the anomalous 6 x 6bar + 10 x 15bar of R555."""
+    r = m.factor_net(m.tri_raw(), 0)
+    assert r["chain"] in ([3, 2, 0, 1, 4], [4, 1, 0, 2, 3])
+    assert r["net"] == {(0, 1, 0, 0, 0): 3, (0, 0, 0, 1, 0): 6}
+    assert r["naive"] == {(0, 0, 0, 0, 1): 6, (0, 0, 0, 1, 0): 10}

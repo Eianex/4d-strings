@@ -204,7 +204,9 @@ def embeddings(path) -> list:
                 if ct._neg(r) in seen or r in seen:
                     continue
                 seen.append(r)
-            for r in seen:
+            # another factor: its Weyl group (a symmetry of the spectrum commuting with the
+            # colour) makes all its roots equivalent; inside the colour factor keep them all
+            for r in (seen if il == i3 else seen[:1]):
                 out.append(((a, b), i3, r, il))
     return out
 
@@ -408,7 +410,9 @@ def uc_anatomy(pt: c30.Point, S: tuple | None = None) -> dict:
     (Tr Y projected out, dual metric h = M^-1), the Gram matrix H, the one-state prices
     (4/9) / H_ii, the exact price (4/9) 1^T H^-1 1 (when the rows are independent) and the
     Cauchy-Schwarz bound 4 / sum(H) (Y . (r_1 + r_2 + r_3) = -2 forces k_Y >= 4 / |r_1 + r_2 +
-    r_3|^2), the multiplicities and the sectors of each multiplet."""
+    r_3|^2), the multiplicities and the sectors of each multiplet. With k distinct rows (a row of
+    multiplicity m counts m times in n_u, so k can be 1 or 2): k_Y >= (8 k^2 / 9) / |P|^2,
+    |P|^2 = k sum |p_i|^2 - sum_{i<j} |p_i - p_j|^2 - (2/3) k^2 - A^2."""
     if S is None:
         S = c30.floor(pt, 3, need=("u",))["S"]
     if S is None:
@@ -434,17 +438,21 @@ def uc_anatomy(pt: c30.Point, S: tuple | None = None) -> dict:
         norms = sum(lg[i][i] for i in range(len(ws)))
         spread = sum(lg[i][i] + lg[j][j] - 2 * lg[i][j]
                      for i, j in itertools.combinations(range(len(ws)), 2))
-        sump = 3 * norms - spread
+        k = len(ws)
+        sump = k * norms - spread
+        a2 = a ** 2 / nt if nt else 0
+        col = F(2, 3) * k * k
+        num = F(8, 9) * k * k
         anat = {"sum_norm2": str(norms), "spread": str(spread), "sum_p2": str(sump),
-                "A2": str(a ** 2 / nt) if nt else "0",
-                "bound": str(8 / (sump - 6 - (a ** 2 / nt if nt else 0)))
-                if sump - 6 - (a ** 2 / nt if nt else 0) > 0 else None,
-                "bound_no_tr": str(8 / (sump - 6)) if sump > 6 else None}
+                "A2": str(a2), "k": k,
+                "bound": str(num / (sump - col - a2)) if sump - col - a2 > 0 else None,
+                "bound_no_tr": str(num / (sump - col)) if sump > col else None}
     return {"S": [(i, str(y)) for i, y in S], "rows": idx,
             "mult": [pt.mults[i][3] for i in idx],
             "gram": [[str(x) for x in row] for row in hs],
             "one_state": [str(x) for x in one], "sum_one_state": str(sum(one, F(0))),
-            "cs_bound": str(F(4) / tot) if tot else None, "price": str(price),
+            "cs_bound": str(F(4, 9) * len(idx) ** 2 / tot) if tot else None,
+            "price": str(price),
             "sectors": [secs[i] for i in idx] if secs else None, "lattice_gram": lat, **anat}
 
 
@@ -501,11 +509,10 @@ def build_balanced_point(name: str) -> dict:
 
     labs_all = [lb for s in labs for lb in labs[s]]
     q = tri.real_weights(cw)
-    assert np.max(np.abs(12 * q - np.rint(12 * q))) < 1e-5
     out = {"name": name, "factors": [list(f) for f in sp_["factors"]],
            "labels": [[list(x) for x in lb] for lb in labs_all],
            "sectors": [s for s in cw for _ in cw[s]],
-           "q12": np.rint(12 * q).astype(int).tolist(),
+           "q": [[fr(v, 1000) for v in row] for row in q],
            "kform": [[fr(x) for x in row] for row in kf],
            "roots": [[[fr(x) for x in (np.array(a) @ binv)] for a in f["simple"]]
                      for f in gf]}
@@ -570,10 +577,12 @@ def e7_raw() -> dict:
 
 
 def bal_embeddings(raw: dict) -> list:
-    """(colour, weak) choices at a balanced point: colour = the first two simple roots of a
-    level-1 factor of rank >= 2 (A2 adjacent in the Dynkin diagram: roots 0, 1 in the
-    core_twentyone ordering is checked through the Cartan entry), weak = simple root of a level-1
-    factor orthogonal and non-adjacent to them."""
+    """(colour, weak) choices at a balanced point: colour = two adjacent long simple roots
+    (i, i + 1 in the stored numbering) of a level-1 factor; weak = a long simple root orthogonal
+    to both. For another factor one root suffices (its Weyl group relates them). Inside the colour
+    factor (su(n): the commutant of the colour A2 contains an su(n - 3) whose roots are all
+    Weyl-conjugate) we take the orthogonal simple root nearest to the colour pair in the Dynkin
+    diagram, so that colour + weak + the path between them is an su(5) (the SU(5) embedding)."""
     kq = np.linalg.inv(np.array([[float(F(x)) for x in r] for r in raw["kform"]]))
     rts = [[np.array([float(F(x)) for x in a]) for a in rs] for rs in raw["roots"]]
 
@@ -584,22 +593,33 @@ def bal_embeddings(raw: dict) -> list:
     for fc, rs in enumerate(rts):
         if len(rs) < 2 or abs(ip(rs[0], rs[0]) - 2) > 1e-6:
             continue
-        pair = next(((i, j) for i, j in itertools.combinations(range(len(rs)), 2)
-                     if abs(ip(rs[i], rs[j]) + 1) < 1e-6), None)
-        if pair is None or pair[1] != pair[0] + 1:
+        pair = next(((i, i + 1) for i in range(len(rs) - 1)
+                     if abs(ip(rs[i], rs[i + 1]) + 1) < 1e-6
+                     and abs(ip(rs[i], rs[i]) - 2) < 1e-6
+                     and abs(ip(rs[i + 1], rs[i + 1]) - 2) < 1e-6), None)
+        if pair is None:
             continue
+        n = len(rs)
+        adj = {i: [j for j in range(n) if j != i and abs(ip(rs[i], rs[j])) > 1e-6]
+               for i in range(n)}
+        dist = {pair[0]: 0, pair[1]: 0}
+        frontier = list(pair)
+        while frontier:
+            nxt = []
+            for i in frontier:
+                for j in adj[i]:
+                    if j not in dist:
+                        dist[j] = dist[i] + 1
+                        nxt.append(j)
+            frontier = nxt
         for fw, ws in enumerate(rts):
-            if abs(ip(ws[0], ws[0]) - 2) > 1e-6 and len(ws) == 1:
+            cands = [iw for iw, r in enumerate(ws) if abs(ip(r, r) - 2) < 1e-6
+                     and not (fw == fc and iw in pair)
+                     and (fw != fc or all(abs(ip(r, rs[x])) < 1e-6 for x in pair))]
+            if not cands:
                 continue
-            for iw, r in enumerate(ws):
-                if abs(ip(r, r) - 2) > 1e-6:
-                    continue
-                if fw == fc and iw in (pair[0] - 1, pair[0], pair[1], pair[1] + 1):
-                    continue
-                if fw == fc and any(abs(ip(r, rs[x])) > 1e-6 for x in pair):
-                    continue
-                out.append(((fc, pair[0]), (fw, iw)))
-                break      # one root per weak factor
+            iw = min(cands, key=lambda c: dist.get(c, 99)) if fw == fc else cands[0]
+            out.append(((fc, pair[0]), (fw, iw)))
     return out
 
 
@@ -709,3 +729,131 @@ def su5_unbroken_roots(raw: dict, y: list) -> dict:
     unb = [r for r in pos if all((q.T * kinv * r)[0, 0] == 0 for q in allowed)]
     return {"positive_roots": len(pos), "allowed_states": len(allowed), "unbroken": len(unb)}
 
+
+
+def gut_obstruction(raw: dict, colour: tuple, weak: tuple, conj: bool, S: tuple,
+                    families: int = 3, run_floors: bool = True) -> dict:
+    """For colour and su(2)_L inside one level-1 factor (su(n >= 5)): the su(5) of simple roots on
+    the Dynkin path joining them, its 6 leptoquark roots, the SM-singlet Y = 0 weights at the
+    optimal flat S (pairing with leptoquark roots: if none, no SM-preserving vacuum breaks
+    SU(5)), and the k_Y floor with each leptoquark-charged SM-singlet multiplet forced to Y = 0
+    (a necessary step to break SU(5) with that Y)."""
+    fc, ic = colour
+    fw, iw = weak
+    assert fc == fw
+    kinv = sp.Matrix([[sp.Rational(str(v)) for v in r] for r in raw["kform"]]).inv()
+    simple = [sp.Matrix([sp.Rational(str(v)) for v in a]) for a in raw["roots"][fc]]
+    n = len(simple)
+    adj = {i: [j for j in range(n) if j != i and (simple[i].T * kinv * simple[j])[0, 0] != 0]
+           for i in range(n)}
+    # shortest path from the colour pair to the weak root in the Dynkin diagram
+    start = {ic, ic + 1}
+    prev, frontier, seen = {}, list(start), set(start)
+    while iw not in seen:
+        nxt = []
+        for i in frontier:
+            for j in adj[i]:
+                if j not in seen:
+                    seen.add(j)
+                    prev[j] = i
+                    nxt.append(j)
+        frontier = nxt
+    path, j = {iw}, iw
+    while j not in start:
+        j = prev[j]
+        path.add(j)
+    sub = sorted(start | path)
+    pos = su6_roots(raw, fc)
+
+    def in_span(r, idx):
+        a = sp.Matrix.hstack(*[simple[i] for i in idx])
+        try:
+            a.gauss_jordan_solve(r)
+            return True
+        except ValueError:
+            return False
+
+    sm = [r for r in pos if in_span(r, [ic, ic + 1]) or in_span(r, [iw])]
+    lq = [r for r in pos if in_span(r, sub) and r not in sm]
+    pt = bal_point(raw, colour, weak)
+    p = c30.conjugate(pt) if conj else pt
+    v = c30.verify(p, S, None, families)
+    x = v["x"]
+    y = full_y(raw, colour, weak, [-a for a in x] if conj else x)
+    qs = ([[F(a) for a in r] for r in raw["q"]] if "q" in raw
+          else [[F(a, 12) for a in r] for r in raw["q12"]])
+    qm = [sp.Matrix([sp.Rational(str(a)) for a in r]) for r in qs]
+    yv = sp.Matrix([sp.Rational(str(a)) for a in y])
+    labs = raw["labels"]
+
+    def smsing(lb):
+        return lb[fc][ic] == 0 and lb[fc][ic + 1] == 0 and lb[fw][iw] == 0
+
+    zero = [q for q, lb in zip(qm, labs, strict=True) if smsing(lb) and (q.T * yv)[0, 0] == 0]
+    unbroken_lq = [r for r in lq if all((q.T * kinv * r)[0, 0] == 0 for q in zero)]
+    basis = c30.nullspace([[F(a) for a in raw["roots"][fc][ic]],
+                           [F(a) for a in raw["roots"][fc][ic + 1]],
+                           [F(a) for a in raw["roots"][fw][iw]]], len(raw["kform"]))
+    rowidx = {r: i for i, (hw, nl, r, _) in enumerate(pt.mults) if hw == (0, 0) and nl == 0}
+    breakers = set()
+    for q, qq, lb in zip(qm, qs, labs, strict=True):
+        if not smsing(lb):
+            continue
+        r = tuple(c30._dot(qq, b) for b in basis)
+        if r in rowidx and any((q.T * kinv * b)[0, 0] != 0 for b in lq):
+            breakers.add(rowidx[r])
+    out = {"price": str(v["exact"]), "attained": v["attained"], "su5_simple": sub,
+           "leptoquark_roots": len(lq), "unbroken_leptoquark": len(unbroken_lq),
+           "net": {str(k): c for k, c in net_sm(p, x).items()},
+           "free_charges": {str(k): c for k, c in c30.light_charges(p, x).items()},
+           "breakers": sorted(breakers)}
+    if run_floors:
+        fl = {}
+        for i in sorted(breakers):
+            r = c30.floor(p, families, extra=((i, F(0)),))
+            fl[i] = None if r.get("exact") is None else str(r["exact"])
+        out["breaker_floors"] = fl
+        vals = [F(a) for a in fl.values() if a is not None]
+        out["min_breaking_floor"] = str(min(vals)) if vals else None
+    return out
+
+
+def factor_net(raw: dict, f: int = 0) -> dict:
+    """Net irreps N(R) - N(Rbar) > 0 of factor f (an A_n) from the weight labels, with the
+    conjugation read off the Dynkin diagram of the stored simple roots (which need not be in
+    chain order). Returns {'net': {labels: n}, 'naive': the same with reversed labels (the
+    convention of scripts/core28_d4e7e8.py, right only in chain order)}."""
+    from strings4d import core_twentyone as c21
+
+    kinv = np.linalg.inv(np.array([[float(F(v)) for v in r] for r in raw["kform"]]))
+    rts = [np.array([float(F(v)) for v in a]) for a in raw["roots"][f]]
+    n = len(rts)
+    cm = np.array([[int(round(2 * (a @ kinv @ b) / (b @ kinv @ b))) for b in rts] for a in rts])
+    # chain order: start from an end node (one neighbour) and walk
+    nb = {i: [j for j in range(n) if j != i and cm[i, j]] for i in range(n)}
+    chain = [next(i for i in range(n) if len(nb[i]) <= 1)]
+    while len(chain) < n:
+        chain.append(next(j for j in nb[chain[-1]] if j not in chain))
+    perm = {chain[k]: chain[n - 1 - k] for k in range(n)}
+    inv = np.linalg.inv(cm)
+    wts = Counter(tuple(lb[f]) for lb in raw["labels"])
+    dec, fw = Counter(), {}
+    while wts:
+        top = max(wts, key=lambda t: (float(np.sum(inv @ np.array(t))), t))
+        mlt = wts[top]
+        dec[top] += mlt
+        if top not in fw:
+            fw[top] = c21._freudenthal(cm, top)
+        for w, mm in fw[top].items():
+            wts[tuple(w)] -= mlt * mm
+        wts = Counter({k: v for k, v in wts.items() if v})
+    out = {}
+    for name, cj in (("net", lambda t: tuple(t[perm[i]] for i in range(n))),
+                     ("naive", lambda t: tuple(reversed(t)))):
+        net = Counter()
+        for hw, mlt in dec.items():
+            net[hw] += mlt
+            net[cj(hw)] -= mlt
+        out[name] = {k: v for k, v in net.items() if v > 0}
+    out["chain"] = chain
+    return out

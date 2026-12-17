@@ -4976,11 +4976,13 @@ title = "D4 + E7 + E8 point (B3 = A2(-2), B2 = A1(-1)^2): the chi-free method wi
 owner = "opus-5.5-high"
 claim_issue = 548
 status = "numerical"
-state = "active"
+state = "superseded"
 date = "2026-12-16"
 depends_on = ["R520", "R521"]
 assumptions = ["theta^2 / theta^3 helicity classes carried from the Gepner point"]
 evidence = ["scripts/core28_d4e7e8.py", "notes/core-28.md"]
+superseded_by = "R625"
+reason = "labelling artefact: the su(6)_1 simple roots are stored out of Dynkin-chain order (3-2-0-1-4); conjugating by reversing the stored labels gave the spurious anomaly; the correct net content is 3 x (15 + 2 x 6bar), anomaly-free (R625)"
 
 [[result]]
 id = "R560"
@@ -5646,3 +5648,75 @@ date = "2026-12-17"
 depends_on = ["R691", "R693"]
 assumptions = ["one loop, leading log, su(6) breaking threshold at a single scale v", "MSSM (or SM) content below v; the 4 x (5 + 5bar) extras of R682 heavy", "net chiral content only for b_6 (massless vector-like pairs would raise it)", "the existence of a D- and F-flat su(6)_1 -> SM vacuum at v ~ 0.03 M_string is NOT shown (core-32)"]
 evidence = ["tests/test_astra_line23.py::test_r694_su6_breaking_scale", "tests/test_astra_line23.py::test_frozen_analysis_matches", "notes/astra-line23.md"]
+[[result]]
+id = "R620"
+title = "u^c-filter sweep of every computable level-1-colour point: the balanced-form points E6^2+E7, D4+E7+E8, A2^2+D4+E6+E8, A2+D4+E6+E8, D4+E8^2 (A1+D4+E6+E8: chi-free method fails) and 36 Z6-II classes of R541, every Weyl-inequivalent level-1 colour A2 and long su(2)_L root, direct and CP-conjugate readings (606 readings): 111 fail the 3 u^c filter (> 1.7); of the rest, the only 3-family floors <= 1.7 are 5/3 at the four su(6)_1 readings of R621; 456 admit no 3-family hypercharge at all, 20 searches stopped at 300 s / 200000 nodes"
+owner = "opus-5.5-high"
+claim_issue = 589
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R600", "R601", "R520", "R541"]
+assumptions = ["chi-free spectra (core-21 method; Z6-II: first core-17 frame with integer counts, central t_A and no cubic anomaly)", "colour and su(2)_L are long-root subalgebras of level-1 factors; one A2 per factor and one root per other factor (Weyl equivalence)", "floors are float branch-and-bound with exact verification of the optimum (core-30)"]
+evidence = ["notes/core-32.md", "tests/data/core32_sweep.json", "tests/test_core_thirtytwo.py::test_r620_reducers_reproduce_core30", "tests/test_core_thirtytwo.py::test_r620_gen_point_c48"]
+
+
+[[result]]
+id = "R621"
+title = "D4+E7+E8 point with colour and su(2)_L inside su(6)_1 (SU(5)-like), CP-conjugate reading: exact 3-family floor k_Y = 5/3 (attained, index 3,3,3,3,3); at that Y the net SM content is exactly three families and nothing else, free colour singlets have integer charge, Y lies in the su(6) Cartan; the chi-free spectrum is anomaly-free (Tr q1q2q3 = 0 for every Cartan U(1) with Tr q = 0). Same 3 families at 5/3 (direct reading) at A2+D4+E6+E8 and A2^2+D4+E6+E8, and (conjugate reading, colour and su(2)_L in the second su(6)_1) at D4+E8^2; their spectra also pass Tr q1q2q3 = 0"
+owner = "opus-5.5-high"
+claim_issue = 590
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R600", "R605", "R520"]
+assumptions = ["chi-free spectrum (core-21 method, Gepner helicity classes) as recomputed by core-30 with its invariant form", "colour and su(2)_L are root subalgebras of the su(6)_1 (SU(5) embedding)"]
+evidence = ["notes/core-32.md", "tests/test_core_thirtytwo.py::test_r621_three_families_inside_su6", "tests/test_core_thirtytwo.py::test_r621_spectrum_anomaly_free"]
+
+[[result]]
+id = "R622"
+title = "SU(5) cannot be broken at the R621 points within the budget: at the 5/3 hypercharge every SM-singlet Y = 0 weight is orthogonal to all 10 positive su(5) roots (so every SM- and Y-preserving vacuum keeps SU(5)); forcing any of the SU(5)-charged SM singlets to Y = 0 costs k_Y >= 2197/987 (D4+E7+E8), >= 2911/1329 (D4+E8^2) and >= 8/3 (A2+D4+E6+E8, A2^2+D4+E6+E8) with three families"
+owner = "opus-5.5-high"
+claim_issue = 591
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R621", "R580"]
+assumptions = ["as R621", "level-1 su(6) matter is minuscule (zero pairing with a root = singlet of that su(2))", "vevs in SM singlets with Y = 0 (needed to keep the SM group and Y)"]
+evidence = ["notes/core-32.md", "tests/test_core_thirtytwo.py::test_r622_su5_cannot_break"]
+
+[[result]]
+id = "R623"
+title = "Conjecture: with level-1 colour and level-1 su(2)_L, three net families need k_Y >= 5/3, with equality only when colour and su(2)_L sit inside an su(5) of one level-1 factor (SU(5)-like hypercharge); holds at every reading of R620 whose search finished"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R620", "R621", "R624"]
+assumptions = ["as R620; Z6-II census incomplete (36 of 83 classes)", "searches stopped by the cap are not counted"]
+evidence = ["notes/core-32.md", "tests/data/core32_sweep.json"]
+
+[[result]]
+id = "R624"
+title = "Three u^c cost k_Y >= 8 / |P|^2 (Cauchy-Schwarz on Y.(p1+p2+p3) = -2) with |P|^2 = 3 sum|p_i|^2 - sum_{i<j}|p_i - p_j|^2 - 6 - A^2 exactly (A: anomalous charge of the triple); three untwisted u^c cost >= 4/3 (attained at D4+E7+E8); at E7 the anomalous charge lifts the bound from 16/11 to 720/431"
+owner = "opus-5.5-high"
+claim_issue = 593
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R601", "R581"]
+assumptions = ["massless states have |p|^2 <= 2; distinct untwisted weights are distinct roots of an even lattice"]
+evidence = ["notes/core-32.md", "tests/test_core_thirtytwo.py::test_r624_cauchy_schwarz_anatomy"]
+
+[[result]]
+id = "R625"
+title = "Correction of R555: the su(6)_1 simple roots of the D4+E7+E8 spectrum are stored out of chain order (3-2-0-1-4); with the right conjugation the net su(6) content is 3 x 15 + 6 x 6bar = 3 x (15 + 2 x 6bar), anomaly-free (three SU(6) families); reversing the stored labels reproduces the spurious 6 x 6bar + 10 x 15bar of R555"
+owner = "opus-5.5-high"
+claim_issue = 594
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R520"]
+assumptions = ["chi-free spectrum of core-30 (core30_trinification.json)"]
+evidence = ["notes/core-32.md", "tests/test_core_thirtytwo.py::test_r625_su6_net_content", "tests/test_core_thirtytwo.py::test_r621_spectrum_anomaly_free"]

@@ -8952,6 +8952,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1120"]
 evidence = ["tests/test_front_a3.py::test_r1122_z6ii_benchmark", "lean/FourDStrings/FrontA3.lean", "notes/front-a-3.md"]
+slow_evidence = ["tests/test_front_a3.py::test_r1122_z6ii_benchmark"]
 
 [[result]]
 id = "R1123"
@@ -8963,6 +8964,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1120"]
 evidence = ["tests/test_front_a3.py::test_r1124_leech_full_spectrum_and_closure", "src/strings4d/front_a3_leech.json", "notes/front-a-3.md"]
+slow_evidence = ["tests/test_front_a3.py::test_r1124_leech_full_spectrum_and_closure"]
 
 [[result]]
 id = "R1124"
@@ -8974,6 +8976,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1123"]
 evidence = ["tests/test_front_a3.py::test_r1123_leech_g_sector_and_half_sector", "tests/test_front_a3.py::test_r1124_leech_full_spectrum_and_closure", "notes/front-a-3.md"]
+slow_evidence = ["tests/test_front_a3.py::test_r1124_leech_full_spectrum_and_closure"]
 
 [[result]]
 id = "R1125"
@@ -8985,6 +8988,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1124"]
 evidence = ["tests/test_front_a3.py::test_r1124_leech_full_spectrum_and_closure", "notes/front-a-3.md"]
+slow_evidence = ["tests/test_front_a3.py::test_r1124_leech_full_spectrum_and_closure"]
 
 [[result]]
 id = "R1126"
@@ -9127,6 +9131,7 @@ date = "2026-12-17"
 depends_on = ["R1260"]
 assumptions = ["NSV formula D^2 = det'(1 - theta)/|disc Gamma^theta|; det K = |disc M| = det(1 - theta_R) = 12 (Coxeter-type Z6-II element); one plane per class"]
 evidence = ["tests/test_front_b7.py::test_r1262_d1_is_the_cokernel_of_the_glue", "tests/test_front_b7.py::test_r1263_survey_of_all_plane_classes", "lean:FourDStrings.FrontB7.d1_table", "lean:FourDStrings.FrontB7.d1_values", "notes/front-b-7.md"]
+slow_evidence = ["tests/test_front_b7.py::test_r1263_survey_of_all_plane_classes"]
 
 [[result]]
 id = "R1263"
@@ -9139,6 +9144,7 @@ date = "2026-12-17"
 depends_on = ["R1262"]
 assumptions = ["unpaired massless 1/6-sector momenta in I* + h as the chirality criterion (the projection there is level matching, z6ii-chirality T1); right lattice (A2 + D4)(-1) only; Leech, N(A1^24), N(A2^12) with frame shape 1^2 2^2 3^2 6^2, one plane per class"]
 evidence = ["tests/test_front_b7.py::test_r1263_chirality_needs_the_third_plane", "tests/test_front_b7.py::test_r1263_leech_chiral_cosets_have_order_three", "tests/test_front_b7.py::test_r1263_survey_of_all_plane_classes", "lean:FourDStrings.FrontB7.paired_of_two_torsion", "lean:FourDStrings.FrontB7.three_divides_iff", "notes/front-b-7.md"]
+slow_evidence = ["tests/test_front_b7.py::test_r1263_survey_of_all_plane_classes"]
 
 [[result]]
 id = "R1264"
@@ -9151,6 +9157,7 @@ date = "2026-12-17"
 depends_on = ["R1262", "R1263"]
 assumptions = ["as R1263; that 'copies' = D_1 in the 1/6 sector (each massless momentum counted once per ground state) as in z6ii-chirality T1; b = 2 (12 copies, the symmetric value) is not realised in the eight classes"]
 evidence = ["tests/test_front_b7.py::test_r1263_survey_of_all_plane_classes", "lean:FourDStrings.FrontB7.least_chiral_value", "notes/front-b-7.md"]
+slow_evidence = ["tests/test_front_b7.py::test_r1263_survey_of_all_plane_classes"]
 
 [[result]]
 id = "R1265"
@@ -9197,6 +9204,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1130"]
 evidence = ["tests/test_front_a4.py::test_r1131_closure_and_degeneracies", "tests/test_front_a4.py::test_r1131_not_level_matched_fails_closure", "notes/front-a-4.md"]
+slow_evidence = ["tests/test_front_a4.py::test_r1131_not_level_matched_fails_closure"]
 
 [[result]]
 id = "R1132"
@@ -9208,6 +9216,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1131"]
 evidence = ["tests/test_front_a4.py::test_r1132_r1133_colour_keeping_lift", "notes/front-a-4.md"]
+slow_evidence = ["tests/test_front_a4.py::test_r1132_r1133_colour_keeping_lift"]
 
 [[result]]
 id = "R1133"
@@ -9219,6 +9228,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1132"]
 evidence = ["tests/test_front_a4.py::test_r1132_r1133_colour_keeping_lift", "notes/front-a-4.md"]
+slow_evidence = ["tests/test_front_a4.py::test_r1132_r1133_colour_keeping_lift"]
 
 [[result]]
 id = "R1134"
@@ -9230,6 +9240,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1131"]
 evidence = ["tests/test_front_a4.py::test_r1134_abelian_and_su2_lifts", "arXiv:hep-th/9612066", "notes/front-a-4.md"]
+slow_evidence = ["tests/test_front_a4.py::test_r1134_abelian_and_su2_lifts"]
 
 [[result]]
 id = "R1135"
@@ -9241,6 +9252,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1131"]
 evidence = ["tests/test_front_a4.py::test_r1135_colour_profile_cross_check", "notes/niemeier-a5d4-z6ii.md", "notes/front-a-4.md"]
+slow_evidence = ["tests/test_front_a4.py::test_r1135_colour_profile_cross_check"]
 
 [[result]]
 id = "R1136"
@@ -9252,6 +9264,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1131"]
 evidence = ["tests/test_front_a4.py::test_r1136_rotation_frame_needs_lift_phases", "lean/FourDStrings/FrontA4.lean", "arXiv:math/0402315", "notes/front-a-4.md"]
+slow_evidence = ["tests/test_front_a4.py::test_r1136_rotation_frame_needs_lift_phases"]
 
 [[result]]
 id = "R1137"

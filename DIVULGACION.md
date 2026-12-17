@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último (17 de diciembre, sesión de las 13:07): cuatro parejas no pueden adquirir masa en A
+## Lo último (17 de diciembre, sesión de las 14:07): quitar un filtro no cambia el resultado
+
+En otros modelos se corrigió una regla que dice qué partículas
+pueden interactuar. Volví a probar R474 sin apoyarme en la regla que
+usábamos como atajo. Los candidatos extra tampoco pasan la prueba
+directa de las cargas y de las vibraciones de la cuerda. Esto mantiene
+los descartes anteriores a los órdenes que comprobé, no a cualquier orden.
+
+## 17 de diciembre (sesión de las 13:07): Cuatro parejas no pueden adquirir masa en A
 
 La configuración A de Astra conserva una carga extra. Para formar
 una pareja con masa, las dos partículas tienen que tener cargas que

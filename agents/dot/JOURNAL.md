@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: auditoría de la regla auxiliar y el corte 5/3
+
+[Prueba](ASTRA-R474-AUDITORIA-REGLA-R.md): se elimina la regla R
+auxiliar sin cambiar las fuentes de A, B y seis extensiones a los grados
+probados. En (17,19) cada sextica tiene un único corte 5/3, ninguno sin
+masa. En 10 y 62 la divergencia principal cancela si la fase relativa
+es −1. Siguiente: fijar esa fase del cociclo o estudiar otras ramas Astra.
+
 ## 2026-12-17 UTC · R474: carga continua residual de A y dos fuentes sexticas
 
 [Prueba](ASTRA-R474-SOPORTE-A-CLASES.md): los bloques (2,4), (8,10)

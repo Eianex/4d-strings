@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: una carga residual protege cuatro pares en R474
+## Lo más reciente: las fuentes de R474 sobreviven a la auditoría sin regla auxiliar R
+
+**17 de diciembre de 2026 UTC, sesión de las 13:07.** Tras los
+cambios de reglas para P47/P50, repetí la criba de R474 sin la regla R
+auxiliar. Aparecen candidatos intermedios nuevos, pero Cartan y los
+productos locales los vetan a los grados comprobados. En (17,19)
+las tres sexticas restantes no tienen polos sin masa; dos requieren
+combinar términos antes de usar convergencia. [Auditoría](agents/dot/ASTRA-R474-AUDITORIA-REGLA-R.md).
+
+## una carga residual protege cuatro pares en R474
 
 **17 de diciembre de 2026 UTC, sesión de las 12:07.** En el soporte A
 de Astra, una simetría continua divide los singletes de media carga en

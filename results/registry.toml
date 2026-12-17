@@ -6041,7 +6041,8 @@ id = "R714"
 title = "Open: a neighbour lattice (orbifold by an order-2/3 shift group A) could carry a level-1 colour made of new A-twisted states; that is a different point, not a breaking of the su(6)_1, and must go through the core-32 sweep. Lead: the 6 Wilson lines at the spectator E8 of D4+E8^2 (su(3)_1^2 + su(2)_1 kept) have characters with isotropic lifts in Gamma/p Gamma (random sample, scratch script; level matching of the twisted sectors not checked), so they may define consistent models with a new, trinification-like colour outside the SM su(6)"
 owner = "opus-5.5-high"
 status = "conjecture"
-state = "active"
+state = "refuted"
+reason = "R761 (core-41): none of the six spectator Wilson lines completes to a consistent Z6-II model (every isotropic sigma-stable translation group has no sigma-stable neighbour lattice: sigma permutes its discrete-torsion choices); the general question of new A-twisted colour continues in R764"
 date = "2026-12-17"
 depends_on = ["R713"]
 evidence = ["notes/core-36.md"]
@@ -6056,3 +6057,58 @@ date = "2026-12-17"
 depends_on = ["R622", "R711", "R712", "R713"]
 assumptions = ["as R711-R713", "non-perturbative breaking (gaugino condensation, strong coupling) not considered"]
 evidence = ["notes/core-36.md"]
+
+[[result]]
+id = "R760"
+title = "None of the six R714 Wilson lines of the spectator E8 of D4+E8^2 (u = a + m, a = sum f_i omega_i, a^2 = 2 mod p) is realised by a single sigma-stable isotropic translation: m must lie in the lambda-eigenspace of sigma on M / p M (M = E8_s^perp; lambda = 1 for p = 2, dim 2; lambda = -1 for p = 3, dim 6), where m^2 takes only the values 0 mod 4 (p = 2) and 0, 2 mod 3 (p = 3), never the needed -a^2 (2 mod 4, 1 mod 3)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R713"]
+assumptions = ["Wilson line = translation group of the Narain lattice (the R713 reading)", "lattice, sigma and right planes of core_thirtysix (D4+E8^2)"]
+evidence = ["notes/core-41.md", "tests/data/core41.json", "tests/test_core_fortyone.py::test_r760_single_translation"]
+
+[[result]]
+id = "R761"
+title = "The six R714 spectator Wilson lines give no consistent Z6-II model. Lemma: a sigma-stable even unimodular neighbour for a translation group U restricts to one for every sigma-stable subgroup; with the semisimple idempotent of sigma (sigma^3 mod 3, sigma^2 mod 2) every candidate U contains a cyclic F_p[sigma](a + m), m in the semisimple eigenspace of M / p M. Exhaustive: 3 such isotropic groups per line for p = 2 (of 16 generators) and 19602 per line for p = 3 (of 3^12 = 531441), all two-dimensional; none has a sigma-stable neighbour: sigma swaps the 2 (p = 2) or cyclically permutes the 3 (p = 3) discrete-torsion choices. Also checked: the m-only-on-the-torus families (6 and 8 groups, and all their isotropic sums)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R760", "R713"]
+assumptions = ["Wilson line = translation group of the Narain lattice (the R713 reading); the model is the orbifold by <sigma-hat, A>, which needs a sigma-invariant A-orbifold (a sigma-stable neighbour)", "lemma proved in notes/core-41.md section 3"]
+evidence = ["notes/core-41.md", "tests/data/core41.json", "tests/test_core_fortyone.py::test_frozen_six_lines", "tests/test_core_fortyone.py::test_r761_p2_exhaustive", "tests/test_core_fortyone.py::test_r761_sigma_permutes_torsion"]
+
+[[result]]
+id = "R762"
+title = "The three order-2 spectator lines fail twice: every candidate group pairs nontrivially with the g-fixed lattice B1 = A2(2), which drops to an index-2 sublattice (det 48) in any neighbour; its dual contains a theta-sector momentum with h = lambda^2/2 = 1/24, not in (1/6)Z, so level matching of the theta sector fails"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R761"]
+assumptions = ["vacuum energies of the neighbour as for Gamma (same g, same blocks)"]
+evidence = ["notes/core-41.md", "tests/test_core_fortyone.py::test_r762_b1_level_matching_p2"]
+
+[[result]]
+id = "R763"
+title = "All sigma-stable character lines of the spectator E8 (3 for p = 2, 40 for p = 3), exhaustive as in R761: a consistent completion exists iff a^2 = 0 mod p (a not a root class). The 30 root-class lines (the six of R714 included) have none; the 13 others (all p = 3) have 243 one-dimensional and 6480 two-dimensional consistent groups each, but leave in the spectator E8 only su(2)_2 + sp(4)_1 (12 lines) or su(2)_1 + su(2)_4 + su(3)_2 (1 line): no level-1 su(3) there. Only the six R714 lines keep su(3)_1^2 + su(2)_1, and they are exactly the inconsistent ones"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R761"]
+assumptions = ["as R761", "the E8_s fixed algebra Fix(sigma-hat) ∩ Fix(A) (A-twisted sectors may add gauge bosons; see R764)"]
+evidence = ["notes/core-41.md", "tests/data/core41.json", "tests/test_core_fortyone.py::test_r763_all_spectator_lines"]
+
+[[result]]
+id = "R764"
+title = "Sample of the consistent Wilson-line models of the 13 good spectator lines (4 evenly spaced stable groups per line, 52 models, full neighbour lattice, all level matched): g0 (with the new A-twisted roots) takes five forms: D4+E8^2 unchanged (13), A2^3+E6^2 with su(3)_1 + su(3)_2 + sp(4)_1 + su(2)_2 (24) or su(3)_1 + su(3)_2^2 + su(2)_1 + su(2)_4 (2), A2+D4+E6 with su(3)_3 + sp(4)_1 + su(2)_2 (12) or su(3)_2 + su(3)_3 + su(2)_1 + su(2)_4 (1). Whenever a level-1 su(3) and a level-1 su(2) exist they sit in different simple factors, so by R720 a three-family hypercharge with quantised charges needs k_Y >= 17/3; only the confined-charge window of R730 is left (spectrum not built)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R763", "R720", "R730"]
+assumptions = ["a sample of 4 consistent groups per line (evenly spaced in the sorted list), not exhaustive", "g0 from core_twentysix.g0_levels on the neighbour lattice"]
+evidence = ["notes/core-41.md", "tests/data/core41.json", "tests/test_core_fortyone.py::test_r764_g0_samples"]

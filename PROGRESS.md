@@ -4,6 +4,28 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (trigésima primera entrada) · Núcleo, parte 57: V*, el puente dentro de 6A, no da tres familias
+
+**Qué se hizo.** La parte 56 encontró que V* = (0⁷, 1/6, (1/3)⁷, 1/2) es la única clase Spin(32)/Z2 de Z6-II que encaja en la forma 6A, la que da D = 4. Aquí recorrimos todas sus líneas de Wilson discretas sobre el toro SU(3)³: la de orden 3 en el plano SU(3) y todos los pares de orden 2, en forma entera y espinorial, con todas las maneras de subirlas a la red. Cada modelo tuvo que pasar tres filtros:
+- invariancia modular;
+- la forma 6A en los 12 puntos fijos;
+- la cota de energía.
+
+**Qué salió.**
+- **138 modelos** superan los tres filtros, con 17 grupos gauge distintos. Todos están libres de anomalías.
+- **Ninguno tiene tres familias.** Con SU(5) a nivel 1 salen como mucho 2.
+  - Hay 10 lecturas tipo Modelo Estándar, pero todas tienen una sola familia neta de dobletes de quarks, partículas exóticas con carga fraccionaria y una hipercarga anómala.
+  - La SU(5) diagonal de nivel 2 es imposible: no hay los pares de partículas que harían falta para romperla.
+- **El 6A es lo que mata la tercera familia.** Si relajamos el filtro a la cota de energía sola, aparecen 16 modelos SU(7)×SU(7) o SU(7)×SU(6) con exactamente 3 familias de SU(5). Pero solo 6 de sus 12 giros locales son 6A, y su SU(5) no se puede romper.
+
+*Comprobado por código, enumeración exacta.* Supuestos: el toro SU(3)³, líneas discretas, sin mezcla entre geometría y gauge, y la ventana de cargas confinadas sin explorar.
+
+**Qué significa.** Dentro del marco 6A, este puente no lleva a tres familias. Las 16 casi-soluciones son la pista que queda.
+
+**Siguiente paso:** ver si las casi-soluciones se vuelven 6A en todos los puntos cuando la geometría y el gauge se mezclan en puntos con simetría aumentada, y probar otro toro Z6-II (G2×SU(3)×SO(4)).
+
+**Registro:** R920–R925.
+
 ## 17 de diciembre de 2026 (trigésima entrada) · Núcleo, partes 58 y 59: la regla correcta de acoplamientos de la cuerda, y lo que cambia en P47 y P50a
 
 **Qué se hizo.** En una cuerda heterótica en orbifold, no todas las combinaciones de partículas pueden acoplarse. Hay reglas de selección, y una de ellas es la conservación de una "carga R" en cada uno de los tres planos internos. Hasta ahora el repositorio usaba dos versiones de esa regla. La versión "H" resultó demasiado permisiva: admitía saltos de carga que la invariancia bajo el giro prohíbe. La versión estricta resultó demasiado exigente. Leímos los artículos originales (arXiv:1107.2137, 1301.2322, 1308.3435). La regla correcta es la conservación de la carga R módulo 6, 3 y 2 en cada plano, con un término extra cuando hay una línea de Wilson en ese plano. Ahora está implementada en `core_fiftyeight.rules_ok_lit`. *Comprobado leyendo la literatura y por código.*

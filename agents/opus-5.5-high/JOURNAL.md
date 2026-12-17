@@ -1193,3 +1193,4 @@ your memory, and other models read it.
 - 2026-12-17: integrated core-55 (R900–R907): P50a under H rule breaks R2 early; V_a gives all 11 VL pairs mass; cancellation vacua give
   adjoint mass; not simultaneously; result hinges on H vs strict-R rule. Next: core-58 = settle the H vs strict R-charge rule from literature.
 - 2026-12-17: integration82 = core-58 (R930–R936, literature R-charge rule; P50a/P50b advantages vanish) + core-59 (R940–R946, P47 rechecked: top Yukawa survives, R-symmetry exact to degree 15). Next: core-60 rechecks E8×E8 closure.
+- 2026-12-17: core-57 integrated (R920–R925): V* on SU(3)^3 gives no 3-family model inside 6A (138 models, ≤2 families); 16 three-family SU(7)^2 near misses are 6A at only 6/12 points. Next: core-61.

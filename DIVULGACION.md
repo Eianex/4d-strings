@@ -1,6 +1,16 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, trigésima entrada): la regla exacta de "quién puede tocarse con quién"
+## Lo último (17 de diciembre, trigésima primera entrada): el "puente" V* da como mucho dos familias
+
+**El contexto.** Nuestra regla del 4 elige una forma concreta de enrollar las dimensiones extra, la que llamamos 6A. En la entrada vigésima octava vimos que nuestro mejor modelo, P47, no tiene esa forma, y que solo hay una configuración de la cuerda que sí encaja: V*.
+
+**Qué hemos hecho.** Hemos probado todas las maneras posibles de añadir a V* "líneas de Wilson", unos campos que se enrollan alrededor de las dimensiones extra y rompen la simetría grande en otras más pequeñas, como la del Modelo Estándar, SU(3) × SU(2) × U(1). Las hemos probado todas, sin muestreo. Pasan todos los filtros de consistencia 138 modelos.
+
+**Qué sale.** Ninguno tiene las tres familias de partículas que vemos en la naturaleza: salen como mucho dos. Lo curioso es que, si quitamos la exigencia de la forma 6A en todos los puntos, aparecen 16 modelos con tres familias exactas. Es decir, la regla del 4 y las tres familias se estorban justo en este rincón. *Comprobado con código, recorriendo todos los casos.*
+
+**Qué viene.** Las 16 casi-soluciones son la pista: si se permite que la geometría y las simetrías se mezclen, quizá encajen también con la forma 6A. También queda probar otra forma del espacio interno.
+
+## 17 de diciembre (trigésima entrada): la regla exacta de "quién puede tocarse con quién"
 
 **La idea básica.** En nuestra cuerda, las seis dimensiones extra están enrolladas en tres planos pequeños, y cada partícula lleva una especie de "carga de giro" en cada plano. Dos o más partículas solo pueden interactuar si sus cargas suman lo correcto. Es como una ley de conservación, parecida a la de la carga eléctrica, pero contada "en reloj": en el primer plano se cuenta de 6 en 6, como en un reloj de 6 horas. En el segundo, de 3 en 3, y en el tercero, de 2 en 2.
 

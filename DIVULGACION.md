@@ -1,6 +1,44 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, quincuagésima sexta entrada): las familias son "girar entre los 3 puntos"
+## Lo último (17 de diciembre, sexagésima segunda entrada): por qué 6 y no 8
+
+**La pregunta.** El giro de orden 8 también da 4 dimensiones. Entonces, ¿es el 6 especial solo porque ½ + ⅓ + ⅙ = 1?
+
+**La respuesta: no.** Con giros cuyo orden es una potencia de 2 (2, 4, 8…), el número de puntos fijos es siempre una potencia de 2: 1, 2, 4, 8… Nunca sale un 3, y por tanto nunca 3 familias. El 6 queda elegido también por la física, porque es el que da el 3. *Comprobado con código, apoyándose en teoremas conocidos.*
+
+**Un solo enunciado.** La parte fija del giro 6A es una red con estructura "compleja". Si el espacio-tiempo es una "recta compleja" dentro de ella, salen de golpe las 4 dimensiones, el 3, la quiralidad y la simetría de familias. *Conjetura: falta demostrar la parte de la quiralidad.*
+
+## 17 de diciembre (sexagésima primera entrada): de dónde podrían salir las diferencias de masa entre familias
+
+**El problema.** Las tres familias se parecen mucho, pero sus masas son muy distintas: el electrón pesa unas 3500 veces menos que el tau.
+
+**Qué hemos visto.** El tamaño de los acoplamientos de masa depende de la "forma" del espacio interno, y esa forma puede variar. En los puntos más simétricos las masas salen parecidas, del mismo orden. Cerca de los "bordes" del espacio de formas, en cambio, una familia se vuelve mucho más pesada que las demás. Para una razón de 1 a 300 basta un toro de tamaño moderado, compatible con D = 4. *Una parte, comprobada con código; la otra, argumento físico.*
+
+## 17 de diciembre (sexagésima entrada): el plano de ⅓ no se elige, se impone
+
+Hay un argumento de paridad: tres ángulos impares, contados en sextos de vuelta, nunca suman un número par. De ahí se sigue que cualquier giro de orden 6 del lado derecho tiene siempre exactamente un plano que gira ⅓, con sus 3 puntos fijos. No hace falta supersimetría de compañeros. *Demostrado en papel y comprobado caso a caso con código.*
+
+Además, la red D₄⁶ resulta ser "Leech con raíces": conserva el 3 de Leech y añade fuerzas no abelianas, SU(3)³. *Comprobado con código.*
+
+## 17 de diciembre (quincuagésima novena entrada): el 25/3 tenía arreglo
+
+El número que fija las intensidades de las fuerzas valía 25/3 solo porque exigíamos no tocar una fuerza "oculta" del modelo. Si se deja que la hipercarga rompa esa fuerza oculta, el número baja exactamente a **3**, se siguen teniendo exactamente 3 familias, y las intensidades encajan con lo medido. *Comprobado con código.* Para encajar hace falta una de estas dos cosas:
+- supersimetría de compañeros (tipo 2) a unos 2 TeV, junto con unas pocas partículas extra del propio modelo;
+- un gluino y un wino ligeros.
+
+Las 72 partículas de carga fraccionaria podrían quedar encerradas, como los quarks dentro del protón.
+
+## 17 de diciembre (quincuagésima octava entrada): la simetría de las familias vive en un solo bloque
+
+Toda la simetría de sabor vive en un único bloque de la red, que mezcla los dos lados de la cuerda. La forma de ese bloque puede variar, y las masas de las familias dependen de ella. *Comprobado con código y argumento físico.*
+
+## 17 de diciembre (quincuagésima séptima entrada): la regla del 4 sale de una sola simetría
+
+**La simetría.** El giro de orden 6 tiene cuatro sectores (sin girar, ½, ⅓ y ⅙). Unas simetrías llamadas "dualidades de Fricke" los conectan entre sí. Si se exige que la teoría sea invariante bajo todas ellas, cada longitud de ciclo tiene que aparecer el mismo número de veces, y eso da D − 2 = 2. *Comprobado con código, con una demostración elemental.*
+
+**El enlace con el Monstruo.** La parte fija del giro 6A es la red A₂⊗D₄. Su serie coincide exactamente con la del 6A del Monstruo, el objeto central del "moonshine". *Comprobado con código.*
+
+## 17 de diciembre (quincuagésima sexta entrada): las familias son "girar entre los 3 puntos"
 
 **La idea.** El plano que gira 1/3 de vuelta tiene 3 puntos que no se mueven con el giro, sus "puntos fijos". Ya sabíamos que esos 3 puntos dan la quiralidad, es decir, que las partículas zurdas y diestras sean distintas, como en el Modelo Estándar.
 

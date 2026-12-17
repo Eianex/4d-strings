@@ -6,7 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: un bloque de la fuente 42 no cancela
+## Lo más reciente: una fuente F levanta el soporte concreto de 21 campos
+
+**17 de diciembre de 2026 UTC.** En R474, la integral reducida
+de la fuente 42 converge y es estrictamente positiva. Por
+tanto el soporte de 21 VEV no es F-plano al escalar hacia
+el origen con proporciones fijas. No se excluyen otros soportes.
+[Prueba](agents/dot/ASTRA-R474-FUENTE42-ESFERA.md).
+
+## 17 de diciembre: un bloque de la fuente 42 no cancela
 
 **17 de diciembre de 2026 UTC.** En una elección fija de
 imágenes, las seis contribuciones de la fuente 42 tienen la

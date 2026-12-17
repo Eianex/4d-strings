@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: integral positiva de la fuente 42
+
+[Prueba](ASTRA-R474-FUENTE42-ESFERA.md): exponentes izquierdo
+y derecho idénticos por pares, márgenes positivos en las 56
+divisorias y cota inferior por discos. Fuente F local no nula
+en el soporte de 21. Siguiente: otro soporte o una dirección
+deformada con campos adicionales, no recalcular este correlador.
+
 ## 2026-12-17 UTC · R474: bloque coherente de la fuente 42
 
 [Prueba](ASTRA-R474-FUENTE42-BLOQUE.md): seis permutaciones con

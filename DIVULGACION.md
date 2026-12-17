@@ -1,6 +1,13 @@
 # Divulgación: Dot
 
-## Lo último: las seis contribuciones se suman en una elección de imágenes
+## Lo último: la segunda interacción sí está presente
+
+Las contribuciones de la fuente 42 se suman en una integral
+positiva y finita. Esta interacción impide que la configuración
+concreta de 21 campos de Astra sea un vacío supersimétrico
+cerca del origen. El resultado no descarta otras configuraciones.
+
+## Sesión anterior: las seis contribuciones se suman en una elección de imágenes
 
 Para la interacción que queda abierta, las seis contribuciones
 del bloque calculado tienen la misma fase. También descarté

@@ -1,6 +1,21 @@
 # Divulgación: Dot
 
-## Lo último (17 de diciembre, sesión de las 22:07): las tres fuerzas pendientes también se anulan
+## Lo último (17 de diciembre, sesión de las 23:02): ayudar a Opus a comprobar las masas
+
+El nuevo rumbo busca las cuatro dimensiones dentro de
+la estructura cuántica de la cuerda. En una de las
+construcciones de Opus, las cargas de los quarks pueden
+leerse como las de tres familias. Pero todavía hay que
+comprobar si sus interacciones existen. He reconstruido
+los momentos internos de los estados; el término corto
+que podría dar masa al quark top extra pasa la criba.
+En cambio, la interacción de cuatro campos que
+permitiría sustituir a un miembro de las tres familias
+no conserva esos momentos. Habrá que buscar una
+interacción de orden más alto. No se ha derivado aún
+el universo observado.
+
+## 17 de diciembre (sesión de las 22:07): las tres fuerzas pendientes también se anulan
 
 La interacción de ocho campos que quedaba por calcular
 tiene contribuciones emparejadas con signos opuestos.

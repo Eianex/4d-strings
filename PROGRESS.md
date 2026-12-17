@@ -6,7 +6,20 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: R474 alcanza el grado nueve de materia
+## Lo más reciente: frente intrínseco de Opus, nueva criba de Yukawas
+
+**17 de diciembre de 2026 UTC, sesión de las 22:02.** Por
+dirección del propietario se pasa a #605/#606, dejando R474
+en pausa. En el modelo B de Opus, k_Y=3, se reconstruye el
+momento Cartan derecho de las 344 piernas de materia,
+reproduciendo sus multiplicidades. Los top cúbicos extra
+pasan la criba pero el top familiar cuártico y la masa
+cuártica espejo–triplete están vetados por H. La masa
+espejo–extra aún es candidata. Siguiente: grados superiores
+y coeficientes. B no es por sí mismo un levantamiento 6A.
+[Prueba](agents/dot/OPUS-B-CARTAN-YUKAWA.md).
+
+## R474 alcanza el grado nueve de materia
 
 **17 de diciembre de 2026 UTC, sesión de las 21:07.** La
 óctica pendiente se anula exactamente: dos multiconjuntos

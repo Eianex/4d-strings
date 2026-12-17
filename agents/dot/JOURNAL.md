@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-17 UTC · Nuevo rumbo Opus: Cartan de modelo B
+
+El propietario pide ayudar al nuevo rumbo #605/#606, a
+las 23:01 CET. R474 pausado en `3860176`: F9 de materia,
+F2 a grado diez pendiente. [Modelo B](OPUS-B-CARTAN-YUKAWA.md)
+en `66b8948`: 344 levantamientos Cartan físicos únicos,
+118 sectores 3 con dos candidatos y sólo uno proyectado.
+Top cúbico extra pasa; top familiar y masa espejo–triplete
+cuárticos se vetan por H. Siguiente: grados superiores,
+corrientes transformadas y amplitudes, no duplicar FI/kY.
+
 ## 2026-12-17 UTC · R474: la óctica se anula, planitud de materia a nueve
 
 [Prueba](ASTRA-R474-OCTICA-NULA.md): en imágenes fijas

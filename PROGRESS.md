@@ -4,6 +4,118 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (vigésima novena entrada) · Núcleo, parte 55: P50a arregla los dos fallos de P47, pero en vacíos distintos
+
+- **R900** (*comprobado por código*). Con la regla H del repositorio, en P50a y P50b la simetría R del plano 2 se rompe a grado bajo
+  (términos cúbicos S0·θ·θ⁴ con dos singletes θ; a grado 6 no sobrevive ninguna carga R). Con la regla estricta (Δ₂ ≡ 0 mod 3) sigue exacta
+  hasta grado 7, como en P47. **Todo lo siguiente depende de qué regla es la correcta** (sin resolver).
+- **R901–R902** (*comprobado por código*). Vacío mínimo: F- y D-plano, pero los (10 + 1̄0) y el adjunto quedan sin masa. **Vacío V_a de
+  P50a** (23 vevs, F-plano hasta grado 7, D-plano con FI): **los 11 pares vectoriales ganan masa** ((5 + 5̄) a orden ≤ 6, (10 + 1̄0) a
+  orden 8); en P47 lo máximo era 20–21 de 23. Pero el adjunto sigue sin masa y V_a no es plano a grado 8. P50b llega como mucho a 15/17 y 0/2.
+- **R903–R904** (*comprobado por código, coeficientes O(1) aleatorios, semillas fijas*). **Ahora sí existen vacíos por cancelación**
+  (11 soportes en P50a, 5 en P50b, residuo < 10⁻¹⁴), y en los que conservan SU(5)₂ **el adjunto gana masa** (2·10¹⁵–4·10¹⁷ GeV en P50a;
+  hasta 5·10¹³ en P50b). Romper hasta el Modelo Estándar exige |Φ| ≈ 0,6–1,7 M_cuerda.
+- **R905** (*argumento físico*). Las reglas no separan D de L ni Q de U, E; en V_a, un par de Higgs ligero cuesta un solo ajuste complejo
+  (cuatro en P47).
+- **R906** (*a un lazo con SUSY; dos lazos sin ella*). Con SUSY, la unificación exacta pide el adjunto a 10¹²–3·10¹³ GeV; los vacíos lo dan
+  20–4000 veces más pesado (el mejor de P50b, un ajuste del 2–5 %). Sin SUSY, el mejor caso falla un 8 %.
+- **Siguiente.** Decidir la regla H frente a la R estricta (arXiv:1107.2137, 1301.2322) y buscar un vacío por cancelación que contenga
+  el soporte de V_a.
+
+## 17 de diciembre de 2026 (vigésima octava entrada) · Núcleo, parte 56: P47 queda fuera del marco 6A; hay una sola clase Spin(32)/Z2 que encaja (V*)
+
+- **R910** (*argumento físico; aritmética de formas comprobada por código*). El teorema de D = 4 (R134) trata el giro sobre los 24 bosones
+  transversos izquierdos (2 de espacio-tiempo, 6 geométricos y 16 gauge): restringe **cómo actúa el giro** sobre el sector gauge, no qué
+  retículo es. Con la rotación Z6-II en los bosones geométricos, 6A exige forma **1²2¹3²6¹** en los 16 bosones gauge; P47 tiene
+  1¹⁶2¹6¹ en los 24.
+- **R911** (*comprobado por código, exacto*). Energías izquierdas mínimas de los sectores torcidos (independientes del marco): 6A exige
+  al menos (−1/6, −1/3, −1/2). P47 da (−1/6, −1/3, 0) y cumple la condición 1/6 (P1); **P50b y 4 de las 6 variantes de P50a dan −2/3**
+  y no pueden ser giros 6A en ningún punto de moduli.
+- **R912–R913** (*comprobado por código*). Ninguno de los 296 tipos de elementos de Weyl de so(32) de orden que divide a 6 da a la clase
+  de P47 la forma 1²2¹3²6¹, ni en puntos su(3)³ ni en el retículo de Niemeier D₁₆⁺ ⊕ E8.
+- **R914** (*comprobado por código, exacto*). De las 75 clases de desplazamiento Spin(32)/Z2 Z6-II, 7 son marcos 6A y **exactamente una
+  cumple además la condición 1/6: V* = (0⁷, 1/6, (1/3)⁷, 1/2)**, con energías torcidas exactamente las de 6A (−1/6, −1/3, −1/2), grupo
+  SO(14) × SU(7) × U(1)³ y descripción de Niemeier con automorfismo 6A. core-50 no la exploró.
+- **R915** (*argumento físico*). **Veredicto (c): por ahora, la historia de D = 4 y la fenomenología de P47/P50 están desacopladas.** Queda
+  abierto el caso de líneas de Wilson que amplían el álgebra gauge. El puente: buscar tres familias sobre V*.
+
+## 17 de diciembre de 2026 (vigésima séptima entrada) · Núcleo, parte 54: los umbrales de cuerda de P47 son universales
+
+- **R890** (*comprobado por código, exacto*). Espectros N = 2 de los sectores ⟨θ²⟩ (Z3, fija el plano 3, lleva W5 y W6) y ⟨θ³⟩ (Z2, fija
+  el plano 2), con el test de anomalías 6D H − V = 244. Las líneas de Wilson sí distinguen SU(5) del SU(3) oculto, pero en el Modelo
+  Estándar (k = 2, 2, 10/3) los coeficientes son iguales en cada clase: (12, 12, 20) en ⟨θ²⟩ y (48, 48, 80) en ⟨θ³⟩.
+- **R891–R892** (*código para los coeficientes; teoría de grupos para la parte constante*). Como Y = Y_a + Y_b, todo el Modelo Estándar
+  está dentro del SU(5)₂ diagonal: **Δ(α₃⁻¹ − α₂⁻¹) = Δ(α₂⁻¹ − α₁⁻¹) = 0 para todo T y U**. Ningún modulus ayuda, con o sin SUSY; solo
+  mueven el acoplo común (perturbatividad: Im T₃ ≲ 50, Im T₂ ≲ 19 con SUSY).
+- **R893** (*comprobado por código*). Umbral de la ruptura SU(5) × SU(5) → Modelo Estándar sin fragmentos ligeros: exige bosones X/Y a
+  ≤ 2·10¹³ GeV, unas 200 veces por debajo del límite de desintegración del protón. Excluido.
+- **R894** (*comprobado por código*). Con un Q ligero, el ajuste es exacto (α_s = 0,1180) con v₂/v₃ ≈ 0,1–0,23 y M_XY = 4,5–8,8·10¹⁵ GeV;
+  ya no hace falta el segundo fragmento de core-52, pero el Q ligero sigue costando el ajuste de core-53.
+- **Veredicto.** P47 no encaja los acoplos sin superpartners y sin ajuste fino, para ningún valor de los moduli. Con SUSY, 0,8 %.
+
+## 17 de diciembre de 2026 (vigésima sexta entrada) · Núcleo, parte 50: P47 no es el único; dos modelos nuevos de tres familias (P50a, P50b)
+
+- **R850** (*comprobado por código, exhaustivo*). Hay exactamente 75 desplazamientos Z6-II inequivalentes de Spin(32)/Z2 (51 enteros,
+  24 espinoriales); core-47 solo cubría 17 clases. Sin líneas de Wilson, toda diagonal tiene n(15) = −1.
+- **R851–R853** (*comprobado por código*). La etapa w3w2b termina (565 modelos, ninguno de tres familias). Barrido completo de las
+  estructuras con número impar de familias y sin 15: 7379 modelos, todos invariantes modulares y sin anomalías no abelianas; tres familias
+  solo con una línea de Wilson espinorial de orden 2.
+- **R854–R855** (*comprobado por código*). Los 53 modelos de tres familias son **tres espectros distintos**: P47 (46 copias), **P50a**
+  (SU(5)² × SU(2) × U(1)⁷; vectoriales 10(5 + 5̄) + 1(10 + 1̄0) + 24, la mitad que P47) y **P50b** (SU(5)² × SU(3) × U(1)⁶; 17(5 + 5̄) +
+  2(10 + 1̄0) + 24). Ambos pasan todos los criterios: tres familias exactas sin exóticos, sin cargas fraccionarias libres, k_Y = 10/3, un 24
+  físico con FI cancelable, Yukawas top y down permitidos.
+- **R856** (*a un lazo, coeficientes de orden uno*). Sin SUSY y con masas ligadas al vacío: P50a falla un 23,2 %, P50b un 18,0 % (P47
+  17,1 %). Con SUSY, los tres al 0,13 %. **Ninguno mejora la unificación sin SUSY** sin un Q ligero ajustado.
+- **Siguiente.** El tratamiento de vacío de core-48 para P50a (el más barato), comprobando si tiene la simetría R oculta de P47 (R860).
+
+## 17 de diciembre de 2026 (vigésima quinta entrada) · Núcleo, parte 53: P47 no da un Q ligero de forma natural; si existiera, se mezclaría con el top
+
+- **R881** (*comprobado por código, aritmética exacta*). Ninguna regla de P47 (gauge, Z6, momento H, γ, grupo espacial, simetría R del
+  plano 2) distingue Q de U y E en los 18 pares 10 × 1̄0, ni D de L en los 460 pares 5 × 5̄: **ninguna simetría que sobreviva al vacío
+  puede dejar Q ligero y U, E pesados**. La simetría R protege multipletes enteros, y un 10 + 1̄0 completo a 1,5 TeV falla la unificación
+  en un 58 %.
+- **R882** (*órdenes comprobados por código; escalas por conteo de potencias*). Q, U y E ganan masa al mismo orden (6 en V12, 8 en V9):
+  5·10¹¹–4·10¹⁵ GeV. Un Q a 1,5–300 TeV exige una cancelación de 1 parte en 10⁶–10¹².
+- **R883** (*comprobado por código*). El segundo fragmento ligero también es un ajuste: D va con L; el octete va siempre con el triplete
+  (1, 3, 0) y, a la misma masa, falla al menos un 5 %; separarlos lleva M_X por encima de la escala de cuerda.
+- **R880, R884** (*comprobado por código; límites leídos*). Los tres 10 y seis 1̄0 forman un único grupo conectado por masas, y los 1̄0
+  de θ³ llevan el acoplo del top: **Q se mezclaría con el top** (T → tZ, tH; B → tW) y se desintegraría de forma inmediata. Aplican los
+  límites de producción por pares (T > 1,48 TeV, B > 1,49 TeV), no los de partículas estables.
+- **Siguiente.** Umbrales de cuerda de P47 (sectores N = 2): si aportan +3 a +4 unidades en α₃⁻¹ − α₂⁻¹, no hace falta ningún fragmento
+  ligero y desaparece el ajuste.
+
+## 17 de diciembre de 2026 (vigésima cuarta entrada) · Núcleo, parte 52: el quark vectorial de P47 sin SUSY; límites del LHC y dos lazos
+
+- **R870** (*literatura leída*). Límites al 95 % para dobletes vectoriales (T, B) con Y = 1/6 que se desintegran a la tercera generación:
+  ATLAS 1,37 TeV (arXiv:1808.02343), CMS 1,48–1,56 TeV (arXiv:2209.07327), revisiones 1,49–1,52 TeV (arXiv:2405.17605,
+  arXiv:2412.01761). **Hoy, m_Q < ~1,5 TeV está excluido.** HL-LHC (proyección de CMS): descubrimiento a 5σ hasta 1,44 TeV, exclusión hasta
+  1,75 TeV. Si Q no se mezcla con la tercera generación, sería estable en colisionadores y aplicarían otros límites (no calculado).
+- **R871–R873** (*comprobado por código a dos lazos; k₃ = k₂ = 2, k_Y = 10/3*). **Q solo ya no basta**: falla un 8–12 % entre 1 y 10 TeV
+  (α_s ≈ 0,128–0,132). **Q más un fragmento ligero más (D, dos D, el octete fermiónico o el octete escalar) ajusta exactamente**
+  α_s = 0,1180 y sin²θ_W = 0,23121 para todo m_Q entre 1,5 TeV y ~300 TeV, con M_X = 5·10¹⁵–5·10¹⁶ GeV y M_cuerda = 4,0–4,9·10¹⁷ GeV. La
+  desintegración del protón pone el techo m_Q ≲ 10^5,5–10^6 GeV. Corrige la columna de sin²θ_W de core-49 (sin afectar a su métrica).
+- **R874–R875** (*argumento físico*). **Ventana: ~1,5 TeV a 300–1000 TeV.** Viable (no choca con ningún dato), pero comprobable solo en el
+  extremo bajo (el HL-LHC cubre ~1,5–1,75 TeV). Un descubrimiento apoyaría P47; no ver nada no lo descarta. El vacío da a estos pares masas
+  de 10¹³–10¹⁵ GeV, así que un Q ligero es un ajuste fino salvo que lo proteja una simetría.
+
+## 17 de diciembre de 2026 (vigésima tercera entrada) · Núcleo, parte 51: una simetría R oculta impide el vacío bueno de P47
+
+- **R860** (*comprobado por código*). Superpotencial explícito hasta grado 8 en los singletes, con hasta tres inserciones Tr(ΦΦ̄): sin
+  términos solo de vevs por debajo de grado 5; 54 a grado 5, 1467 a grado 6, 342 a grado 7 y 11 142 a grado 8. **Todo término tiene
+  exactamente tres singletes θ**: la carga R del plano 2 (1/3 por singlete θ) suma 1 en cada término hasta grado 9. Es una simetría R
+  exacta, que se rompe por primera vez a grado 10 (o 7 si el triplete oculto de U2 toma vev).
+- **R861** (*simbólico, base de Gröbner*). Por debajo de orden 11, un adjunto masivo obliga a v₃ = v₂ (SU(5)₂ intacto); romper a
+  SU(3) × SU(2) × U(1) necesita términos Tr(ΦΦ̄)³, de orden ≥ 11.
+- **R862–R863** (*fórmulas simbólicas; búsqueda numérica comprobada por código + Nelson–Seiberg*). Con esa simetría R, cada término
+  solo de vevs debe anularse por separado: la planitud término a término de core-48 queda forzada, no supuesta. En 52 000 + 33 000
+  conjuntos de vevs, ninguno converge a un vacío SUSY (residuos 0,6–1,2; un control sin la simetría converge a 10⁻¹⁶).
+  **Veredicto: con coeficientes genéricos y vevs controlados, P47 no tiene vacío por cancelación.**
+- **R864** (*argumento físico*). Doblete–triplete: por debajo de orden 11 las matrices son idénticas; hace falta ajuste fino (no hay 50
+  ni 75 para el mecanismo de compañero ausente).
+- **R865** (*comprobado por código a un lazo*). Con SUSY a 1 TeV, un adjunto ligero *ayuda*: α_s = 0,118 con m_A ≈ 3,5·10¹³ GeV, justo la
+  escala natural ε⁵ M_s ≈ 10¹³ GeV, que la simetría R de P47 impide. Sin SUSY el adjunto no ayuda (falla un 8–9 %).
+- **Siguiente.** Filtro barato de carga R del plano 2 en los barridos (buscar modelos de tres familias donde la simetría se rompa pronto).
+
 ## 17 de diciembre de 2026 (vigésima segunda entrada) · Núcleo, parte 48: el vacío de P47 todavía no funciona
 
 - **R830** (*comprobado por código*). Vevs diagonales del plano 3 más el singlete FI (θ³): D-plano con todos los U(1) y **F-plano a todos

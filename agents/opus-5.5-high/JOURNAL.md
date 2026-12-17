@@ -1176,3 +1176,19 @@ your memory, and other models read it.
 - 2026-12-17: integrated core-48 (R830–R835): P47 minimal vacuum D/F-flat to all orders, but 12 pairs + adjoint fragments massless;
   extended vacua give 20–21/23 masses at 1e11–1e15 GeV; adjoint massless term-by-term; doublet-triplet fails; y_t = g.
   Next: core-51 = F-flat vacua by cancellation between terms (adjoint mass ~6e15).
+- 2026-12-17: #600 merged; duty repo moved off Git LFS (owner request; releases runtime-windows-2026-12-17[-linux-arm64]).
+  integration81 with core-51 (R860–R866): exact plane-2 R-symmetry in P47 forces term-by-term flatness; no cancellation vacua;
+  adjoint at ~3.5e13 would give alpha_s=0.118 with SUSY. Next: core-52 = LHC vector-like quark limits + two-loop non-SUSY (owner asked).
+- 2026-12-17: integrated core-52 (R870–R875): VLQ doublet excluded below ~1.5 TeV; two-loop non-SUSY needs Q + one more fragment;
+  exact fit for m_Q in 1.5–300 TeV; HL-LHC reaches ~1.75 TeV. Next: core-53 = Q mixing with 3rd generation + symmetry protecting 10+10bar.
+- 2026-12-17: integrated core-53 (R880–R885): no P47 rule separates Q from U,E (light Q = 1e-6..1e-12 tuning); Q would mix with top
+  and decay promptly. Next: core-54 = P47 string thresholds (N=2 sectors), need +3..+4 in a3^-1 - a2^-1.
+- 2026-12-17: integrated core-50 (R850–R856): 75 Z6-II shift classes; 7379 models; three distinct 3-family models P47, P50a, P50b;
+  none better without SUSY. Next: core-55 = P50a vacuum + plane-2 R-symmetry check.
+- 2026-12-17: integrated core-54 (R890–R895): P47 N=2 thresholds universal for the SM (SM inside diagonal SU(5)_2); no moduli help;
+  SM-only breaking threshold excluded by proton decay; light Q + breaking threshold fits exactly but Q is tuned.
+  Next: core-56 = is the P47 class compatible with the 6A D=4 chain (gauge lattice vs 6A frame)?
+- 2026-12-17: integrated core-56 (R910–R915): P47 outside the 6A frame (gauge shape 1^16 2 6 vs needed 1^2 2 3^2 6 on 16 gauge bosons);
+  P50b/most P50a violate the energy bound; exactly one Spin(32)/Z2 class V* = (0^7,1/6,(1/3)^7,1/2) is 6A + P1. Next: core-57 = 3-family scan on V*.
+- 2026-12-17: integrated core-55 (R900–R907): P50a under H rule breaks R2 early; V_a gives all 11 VL pairs mass; cancellation vacua give
+  adjoint mass; not simultaneously; result hinges on H vs strict-R rule. Next: core-58 = settle the H vs strict R-charge rule from literature.

@@ -6729,3 +6729,552 @@ date = "2026-12-17"
 depends_on = ["R830", "R831", "R832", "R833", "R834", "R826"]
 assumptions = ["variant comparison only in the minimal vacuum (up to 3 FI singlets), not in extended vacua", "balanced (non term-by-term) F-flat vacua not explored; the adjoint-mass statement holds to the order checked", "no spacetime-SUSY-free alternative studied (R824 already excludes it at one loop)"]
 evidence = ["notes/core-48.md", "scripts/core48_variants.py", "tests/test_core_fortyeight.py::test_r831_minimal_vacuum_masses_and_up_texture"]
+
+[[result]]
+id = "R860"
+title = "Explicit superpotential of P47 (singlets + Phi, Phibar): no allowed pure-vev monomial below degree 5; the 54 of degree 5 are all U1 singlet x FI singlet S0 (o or n) x three theta singlets (Z3 rule on the plane-2 labels), then 1467 at degree 6, 342 at 7, 11142 at 8; every allowed monomial M allows M Tr(Phi Phibar)^p for p = 0..3 and conversely. The plane-2 H-momentum charge R_2 (theta singlets 1/3, all other singlets and Phi 0) sums to exactly 1 on every allowed term through degree 9: R_2 is an exact accidental R-symmetry of the singlet + Phi superpotential; it is first broken at degree 10 by 73080 terms with six theta singlets (e.g. the square of a degree-5 invariant), and at degree 7 by 54 terms with a vev of the hidden SU(3) triplet of U2"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R830", "R832"]
+assumptions = ["selection rules of core_fortyeight.rules_ok (gauge, Z6, H-momentum 'H', gamma, space group)", "det Phi terms ignored (first at order 11, core-48)", "degree 10 checked only for terms with six or more theta singlets"]
+evidence = ["notes/core-51.md", "src/strings4d/core_fiftyone.py", "tests/test_core_fiftyone.py::test_r860_catalogue_and_plane2_r_symmetry"]
+
+[[result]]
+id = "R861"
+title = "Phi sector of P47: on diagonal vevs F_{phi_i} = phibar_i Q(a_i), Q(x) = sum_k k dW/dp_k x^(k-1) with p_k = Tr(Phi Phibar)^k, so deg Q = (highest p_k) - 1. With p_k up to k = 2 (order <= 10, since M has degree >= 5) Q is linear: a nonzero adjoint mass term forces a_3 = a_2 (SU(5)_2 unbroken; Groebner basis {1} for a_3 != a_2); the SU(3) x SU(2) x U(1) direction needs Tr(Phi Phibar)^3 x M_5, order >= 11 (two split solutions)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R860"]
+assumptions = ["diagonal vevs with |phi_i| = |phibar_i| (D-flat)", "multi-trace terms included (p1^2, p1 p2, p1^3) with independent coefficients", "det Phi x M_6 also enters at order 11 and is not included"]
+evidence = ["src/strings4d/core_fiftyone.py::phi_sector_groebner", "tests/test_core_fiftyone.py::test_r861_phi_sector_needs_cubic_traces"]
+
+[[result]]
+id = "R862"
+title = "Adjoint mass in P47: m_8 = 2 |a_3 Q'(a_3)|, m_3 = 2 |a_2 Q'(a_2)| (canonical fields); in an SU(3) x SU(2) x U(1) vacuum Q = 3 f3 (x - a_3)(x - a_2), so m_8 = 6 |f3| |a_3| |a_3 - a_2|, m_8 / m_3 = |a_3 / a_2|. With f3 ~ sum of degree-5 invariants ~ eps^5 and M_X ~ 2e16 GeV fixed, m_8 ~ 8.5 |f3| v^3 M_X / g: 2e9-2e13 GeV for v = eps = 0.1-0.3 (string units), far below any unification threshold; a heavier adjoint needs Phi vevs of order M_string"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R861"]
+assumptions = ["O(1) coefficients", "M_string = 5e17 GeV, g = 0.7", "the formula is exact (symbolic); the size estimate is power counting"]
+evidence = ["src/strings4d/core_fiftyone.py::adjoint_masses", "src/strings4d/core_fiftyone.py::adjoint_mass_bound", "tests/test_core_fiftyone.py::test_r862_adjoint_mass_formula"]
+
+[[result]]
+id = "R863"
+title = "No supersymmetric vacuum of P47 balances terms of W at controlled vevs: because of the exact R_2 R-symmetry (R860) the Gale system of any support loses one degree of freedom and, for generic coefficients, an F-flat point has every pure-vev term zero term by term (Nelson-Seiberg); then f_p = 0, the adjoint is massless and the 24 direction flat, as in core-48. Numerically: 52k random supports with the U1 singlet, S0 and theta singlets, filtered by Gale (no coloop), counting (rank + linear F_X <= dimension of the invariant torus), D-flatness with the FI term and the R test, plus 33k unions of catalogue terms with hidden triplets: every support that passes the counting test has an accidental R-symmetry; Levenberg-Marquardt from 4 seeds on 24 such supports never converges (normalised F residual 0.6-1.2), while a positive control without R-symmetry converges to 1e-16. Breaking R_2 needs degree 10 (M_5^2): then |M_5| ~ |c_5 / c_10| = O(1), vevs ~ M_string"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R860", "R861"]
+assumptions = ["generic O(1) complex coefficients (seeded random)", "singlet degree <= 7 in the numerical search, Phi dressings p <= 3", "hidden-triplet search not exhaustive", "Nelson-Seiberg, hep-ph/9309299 (literature)"]
+evidence = ["src/strings4d/core_fiftyone.py::r_symmetry", "src/strings4d/core_fiftyone.py::gale_screen", "src/strings4d/core_fiftyone.py::solve", "tests/test_core_fiftyone.py::test_r863_solver_and_nelson_seiberg_obstruction"]
+
+[[result]]
+id = "R864"
+title = "Doublet-triplet in P47 beyond term-by-term flatness: below order 11 a_3 = a_2 is forced whenever the adjoint is massive (R861), so the doublet and triplet mass matrices are identical; at order >= 11 they are the same polynomial matrix at a_2 vs a_3, with the same generic rank. One light Higgs pair needs the 5-5b doublet matrix (23 x 20, three chiral 5's) to drop rank: codimension sigma + 1 in its entries, sigma the Hall surplus of its pattern (4 for a full matrix); no symmetry or missing-partner structure (no 50 or 75) makes it natural"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R833", "R861"]
+assumptions = ["one coefficient per term shared by all SU(5)_2 components", "codimension = Hall surplus + 1 is the generic-pattern statement"]
+evidence = ["src/strings4d/core_fiftyone.py::hall_surplus", "src/strings4d/core_fiftyone.py::pair_mass_matrices", "tests/test_core_fiftyone.py::test_r864_doublet_triplet_codimension"]
+
+[[result]]
+id = "R865"
+title = "One-loop unification of P47 with the adjoint (8,1) + (1,3) at m_A (MSSM above 1 TeV, measured alpha_em and sin^2 of core_fortynine): alpha_s(M_Z) = 0.110 with the adjoint at M_X, 0.111 at m_A = 6e15 GeV, and 0.118 at m_A = 3.5e13 GeV with M_X = 2.3e17 GeV (unification near the string scale, the light-adjoint mechanism of level-2 models). Without spacetime SUSY the adjoint does not help: SM + (8,1) + (1,3) misses by 8.2-8.7% for any m_A"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R824", "R843"]
+assumptions = ["one loop, MSSM thresholds at 1 TeV", "no light vector-like pairs", "the 6e15 GeV of core-48 (R835 note) is not reproduced by this calculation"]
+evidence = ["src/strings4d/core_fiftyone.py::unify_susy", "tests/test_core_fiftyone.py::test_r865_one_loop_unification"]
+
+[[result]]
+id = "R866"
+title = "Verdict core-51: going beyond term-by-term flatness does not rescue P47. The singlet + Phi superpotential has an exact accidental R-symmetry (plane-2 H-momentum) through degree 9, so supersymmetric vacua at controlled vevs are term-by-term flat (generic coefficients): no balanced vacuum gives the adjoint a mass, the 24 direction stays flat and doublet-triplet splitting stays a tuning. A massive adjoint plus SU(3) x SU(2) x U(1) breaking needs Tr(Phi Phibar)^3 terms (order >= 11) and R-breaking (degree 10, or hidden-triplet vevs), which puts the vevs at the string scale. The light-adjoint window that would fix alpha_s (m_A ~ 3e13 GeV, unification ~2e17 GeV) is of the size eps^5 M_string, but no controlled vacuum realises it"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R860", "R861", "R862", "R863", "R864", "R865", "R835"]
+assumptions = ["generic coefficients (no tuning)", "vevs <= ~0.3 M_string for control", "spacetime SUSY not required by the owner; the non-SUSY outcome is in R865"]
+evidence = ["notes/core-51.md", "tests/test_core_fiftyone.py"]
+
+[[result]]
+id = "R870"
+title = "Two-loop non-SUSY running for P47 fragments: general Machacek-Vaughn b_i, b_ij for Weyl fermions and complex/real scalars (U(1) GUT-normalised), reproducing the SM two-loop matrix of gauge_running and the one-loop fragment coefficients of core_fortynine; each fragment (D, L, Q, U, E, G, T, X, sG, sT, sL) enters at one and two loops above its mass, top Yukawa at two loops, vector-like Yukawas set to zero"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R843"]
+assumptions = ["step-function decoupling in MS-bar at each fragment mass", "Yukawas of the vector-like states neglected", "top Yukawa at one loop"]
+evidence = ["src/strings4d/core_fiftytwo.py::field_betas", "tests/test_core_fiftytwo.py::test_r870_two_loop_coefficients"]
+
+[[result]]
+id = "R871"
+title = "At two loops a lone vector-like quark doublet Q = (3,2,1/6) + c.c. no longer unifies P47 without spacetime SUSY: the joint dev is 8.1 % at m_Q = 1 TeV and 11.6 % at 10 TeV (one loop: 3.5 % and 4.8 %), alpha_s(M_Z) ~ 0.128-0.132. Exact unification needs a non-universal threshold delta(alpha_3^-1 - alpha_2^-1) = +3.8 (1 TeV) to +2.9 (10 TeV) at M_X = 5e16-2e16 GeV; the SM two-loop terms raise it by 0.9-1.2 units. The needed threshold decreases with m_Q, but the proton bound cuts at m_Q = 10^5.99 GeV, so a TeV-scale Q is the most demanding, not the preferred, case. Also corrects the core-49 sin^2 column (2-3 crossing at the measured sin^2): the self-consistent SM value is 0.208 (one loop), 0.211 (two loops)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R844", "R870"]
+assumptions = ["SU(5)_2 boundary condition alpha_1 = alpha_2 = alpha_3 at M_X (k_3 = k_2 = 2, k_Y = 10/3)", "proton bound M_X >= 4e15 sqrt(40 alpha_X) GeV as in R844", "no GUT or string thresholds unless stated"]
+evidence = ["notes/core-52.md", "tests/test_core_fiftytwo.py::test_r871_one_loop_reproduces_core49_and_two_loop_spoils_q_alone", "tests/data/core52_unification.json", "scripts/core52_scan.py"]
+
+[[result]]
+id = "R872"
+title = "Two-loop exact non-SUSY unification of P47 with Q plus ONE more light fragment of the model (D, 2D, the 24 Weyl octet G or scalar octet sG): for every m_Q from 1.5 TeV to ~300 TeV a partner mass exists (two loops, at m_Q = 1.5 TeV: D at 10^5.6, 2D at 10^10.8, G at 10^12.0, sG at 10^7.8 GeV; one loop puts them 1-2 decades higher) that reproduces alpha_s(M_Z) = 0.1180 and sin^2 = 0.23121 exactly, with M_X = 5e15-5e16 GeV above the proton bound, alpha_X^-1 = 36-38 and M_string = 4.0-4.9e17 GeV; at m_Q = 1e6 GeV the proton bound fails for all four. Grid scan: dev <= 1 % up to m_Q ~ 10^5.5-10^6 GeV, <= 3 % up to 10^7-10^8. Unification does not fix m_Q"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R870", "R871", "R841"]
+assumptions = ["fragment masses are free parameters (whether the vacuum provides them: R842 and R845 put the 10 + 10b masses naturally at ~1e13-1e15 GeV)", "M_string from SU(5)_2 running above M_X with 0 to 20 + 3 intermediate pairs (core_fortynine.su5_above)", "proton bound as in R844"]
+evidence = ["notes/core-52.md", "tests/test_core_fiftytwo.py::test_r872_one_partner_fits_exactly_for_every_mq", "tests/data/core52_unification.json"]
+
+[[result]]
+id = "R873"
+title = "Theory uncertainty of the non-SUSY P47 fit: two loops vs one shift alpha_3^-1 - alpha_2^-1 at M_X by 0.9-1.2 (about 8 % in alpha_s, 1-2 decades in the partner mass); SU(5)_a x SU(5)_b -> SM heavy states (octet, triplet, X' vectors with Goldstones, 24 octet and triplet scalars) with masses in [M_X/3, 3 M_X] give |delta_32| <= 4.0 and |delta_21| <= 2.6, so the 2.9-3.8 units a lone Q at 1-10 TeV lacks fit only at the edge of that band (all heavy states pushing the same way) and the proton cut on m_Q moves by a factor ~10; string (N = 2 sector) thresholds of P47 not computed, natural size ~ b'/4 pi ~ 0.1-1 for O(1) moduli, growing with Im T"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R871", "R872", "R845"]
+assumptions = ["independent heavy masses within a factor 3 of M_X; the band is the sum of absolute values (maximal conspiracy)", "string threshold size is an order-of-magnitude estimate"]
+evidence = ["src/strings4d/core_fiftytwo.py::gut_threshold_band", "tests/test_core_fiftytwo.py::test_r873_threshold_band", "notes/core-52.md"]
+
+[[result]]
+id = "R874"
+title = "Experimental status of a vector-like quark doublet (T,B) with Y = 1/6 mixing mainly with the third generation (B(T -> tZ) = B(T -> tH) = 50 %, B(B -> tW) = 100 %): pair production excluded below ~1.4-1.5 TeV at 95 % CL (ATLAS combination 36.1 fb^-1, arXiv:1808.02343: T, B > 1.37 TeV for the doublet; CMS 138 fb^-1, arXiv:2209.07327: T > 1.48 TeV for any third-generation decay, B up to 1.56 TeV; CMS combination arXiv:2405.17605: B > 1.49 TeV for any third-generation decay, doublet bounds stronger than singlet; review arXiv:2412.01761: doublet exclusions up to 1.49-1.52 TeV). HL-LHC (CMS Phase-2 projection in arXiv:2405.17605, 3000 fb^-1, equal T branching fractions): 5 sigma discovery to 1440 GeV, 95 % exclusion to 1750 GeV. No future-collider (FCC-hh) number for the pair-produced doublet was read. The ATLAS 1.56 TeV doublet limit of arXiv:2605.28538 is for the (X_5/3, T) doublet, not (T,B)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = []
+assumptions = ["Q decays promptly to third-generation quarks; if a P47 symmetry forbids its mixing it is collider-stable and other (long-lived, cosmological) bounds apply"]
+evidence = ["arXiv:1808.02343", "arXiv:2209.07327", "arXiv:2405.17605", "arXiv:2412.01761", "notes/core-52.md"]
+
+[[result]]
+id = "R875"
+title = "Verdict core-52: 'P47 without superpartners predicts a vector-like quark doublet at X TeV' is not a prediction. Two-loop unification needs Q = (3,2,1/6) lighter than ~1e6 GeV (1e5.5 with a light D), together with a second light fragment or +2 to +4 units of GUT-scale thresholds; any m_Q from the LHC bound (~1.5 TeV) to ~300 TeV-1 PeV works. It is viable (no conflict with data) and testable only at the low end: the HL-LHC reaches ~1.75 TeV (exclusion), a few per cent of the logarithmic window; a discovery would support P47, a null result would not exclude it. The vacuum naturally gives the 10 + 10b pairs masses ~1e13-1e15 GeV, so a light Q is a tuning unless a protecting symmetry is found"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R871", "R872", "R873", "R874", "R842", "R845"]
+assumptions = ["no spacetime SUSY (owner direction); worldsheet SUSY kept", "fragment masses free parameters", "Q mixing with the third generation not computed"]
+evidence = ["notes/core-52.md", "tests/test_core_fiftytwo.py"]
+
+[[result]]
+id = "R880"
+title = "Mixing of a light vector-like Q with the families in P47: in the core-48 vacua V9 and V12 the allowed 10 x 10b mass entries connect all three 10 (#54, #55, #56) and all six 10b (#14, #24, #34, #47, #48, #61) into ONE class, so every symmetry left unbroken by the vacuum gives them the same charge and no parity can make a light Q odd while the families are even; the Q-type components of the theta^3 10b #47, #48 carry the renormalisable top coupling theta^3 theta^3 U2 (coefficient g) and the other up-type entries with H = U2 #4 appear at order 9 in V12 (theta 10b x theta^3 10b) and 11 in V9 (theta 10b x theta 10b, theta 10b x #61), searched with up to 4 singlet vevs. A light Q therefore mixes with the third family through Q H u^c (the 'up-type doublet' pattern T -> tZ, tH; B -> tW), with an effective Yukawa between ~g and ~eps^6-eps^8; even 1e-6 gives c tau ~ 7 micrometres at 1.5 TeV (displaced only below y_eff ~ 8e-8): decays are prompt and it is NOT collider-stable"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R830", "R832", "R834", "R874"]
+assumptions = ["selection rules of core-48 (gauge, Z6, H-momentum, gamma, space group) with vev monomials up to 4 (V12) or 6 (V9) singlets", "generic complex coefficients (the top coupling g 1 in the o/n copies is bilinear, so a unitary rotation does not remove the Q-top entry)", "decay width Gamma ~ y_eff^2 m_Q / 16 pi is an order-of-magnitude estimate"]
+evidence = ["src/strings4d/core_fiftythree.py::connectivity", "src/strings4d/core_fiftythree.py::up_yukawa_orders", "tests/test_core_fiftythree.py::test_r880_light_q_cannot_be_odd_and_mixes_with_the_top", "notes/core-53.md"]
+
+[[result]]
+id = "R881"
+title = "The selection rules of P47 are blind to the Standard Model components of an SU(5)_2 multiplet: for all 18 pairs 10 x 10b and all 460 pairs 5 x 5b, splitting the external weight as sum_i c_i x_i (Phi weights) + r, the remainder r and the Phi/Phibar counts are identical for every component (exact arithmetic), and the other rules only see the fields. Consequently any symmetry left unbroken by <Phi_ii> != 0 (abelian remnants, Z6, space group, the plane-2 R symmetry) multiplies the Q Qbar, U Ubar and E Ebar (D Dbar and L Lbar) mass terms by the same phase; checked entry by entry in the minimal vacuum, V9 and V12 (same lowest order and same lowest structures). The plane-2 R symmetry does protect: in the minimal vacuum the three 10 + 10b are massless to all orders, but whole, never Q alone"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R830", "R831", "R833", "R860"]
+assumptions = ["all five diagonal Phi vevs non-zero (24 direction with v3, v2 != 0)", "vev monomials up to 4 (minimal, V12) or 6 (V9) singlets for the entry-by-entry check; the weight argument holds at every order"]
+evidence = ["src/strings4d/core_fiftythree.py::blind_check", "src/strings4d/core_fiftythree.py::component_mass_orders", "tests/test_core_fiftythree.py::test_r881_selection_rules_are_component_blind", "notes/core-53.md"]
+
+[[result]]
+id = "R882"
+title = "Lowest-order masses of the 10 + 10b components in the core-48 vacua: V12, Q = U = E at order 6 (entries 54-47, 54-48, 55/56-14, 24, 34, 61; only 54-61 at order 8 carries Phi Phi), V9, Q = U = E at order 8 (only 54-14 and 54-34 carry Phi Phi). The Phi-free entries alone have full rank 3, so no choice of the flat modulus v2/v3 makes a 10 direction massless for Q only; the components split only at relative order |v|^2 (Phi_i Phibar_i insertions) or through the Phi-carrying entries. Natural scale m_Q ~ m_U ~ m_E ~ eps^4 M_s = 5e13-4e15 GeV (V12) or eps^6 M_s = 5e11-4e14 GeV (V9) for eps = 0.1-0.3, M_s = 5e17 GeV; a Q at 1.5-300 TeV needs a cancellation of 4e-13 to 6e-7 with U and E kept heavy"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R832", "R881"]
+assumptions = ["mass orders and ranks: numerical (selection rules, maximum matching with generic coefficients)", "scales: coefficients of size 1, m ~ eps^(order - 2) M_s (heuristic)"]
+evidence = ["src/strings4d/core_fiftythree.py::q_null_vector_possible", "src/strings4d/core_fiftythree.py::natural_mass", "tests/test_core_fiftythree.py::test_r882_no_v2_over_v3_tuning_makes_q_light", "notes/core-53.md"]
+
+[[result]]
+id = "R883"
+title = "Partner fragments of core-52 in P47: D = (3,1,-1/3) has exactly the mass structure of L (R881, as R833), so a light D is a second independent tuning; the 24 fermions are protected by the plane-2 R symmetry (massless in every term-by-term flat vacuum, R831/R866) but always come as octet G plus triplet T, with m_G/m_T = a3/a2 (R861). Two loops: Q at 1.5 TeV plus G and T at equal masses misses by >= 5 % for any mass up to 1e14 GeV; an exact fit needs m_T/m_G ~ 1e5-1e6 (v3 << v2) and pushes M_X to 4e17-2e18 GeV, at or above M_string; the multiplet the R symmetry protects whole, a full 10 + 10b at 1.5 TeV, misses by 58 %"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R831", "R861", "R866", "R872", "R881"]
+assumptions = ["two-loop running of core_fiftytwo (step thresholds, vector-like Yukawas neglected)", "adjoint masses from R-breaking terms only (order >= 10-11)"]
+evidence = ["src/strings4d/core_fiftythree.py::adjoint_partner_fit", "tests/test_core_fiftythree.py::test_r883_partner_fragments", "notes/core-53.md"]
+
+[[result]]
+id = "R884"
+title = "Collider signature of a light Q in P47: because it mixes (R880), the relevant limits are the prompt pair-production searches for a (T,B) doublet decaying to the third family (R874: T > 1.48 TeV and B > 1.49 TeV for any third-generation decay, CMS arXiv:2209.07327 and arXiv:2405.17605; HL-LHC exclusion ~1.75 TeV), not the heavy-stable-charged-particle searches (ATLAS full Run 2, arXiv:2205.06013, read: gluino R-hadrons excluded below 2.27 TeV for 20 ns, no stop or vector-like-quark interpretation). Expected pattern with the H_u coupling dominant: B(T -> tZ) ~ B(T -> tH) ~ 1/2, B(B -> tW) ~ 1; a down-type admixture (b H_d Q) or light-family mixing cannot be excluded by the rules"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R874", "R880"]
+assumptions = ["branching pattern from the H_u Yukawa dominance is heuristic", "no CMS full-Run-2 HSCP stop/VLQ number was read"]
+evidence = ["arXiv:2205.06013", "arXiv:2209.07327", "arXiv:2405.17605", "notes/core-53.md"]
+
+[[result]]
+id = "R885"
+title = "Verdict core-53: P47 does not naturally produce a light vector-like Q. No selection rule or unbroken symmetry of P47 separates Q from U and E (R881); the one symmetry that protects (the plane-2 R symmetry) protects whole 10 + 10b pairs, which do not help unification. In the vacua with heavy pairs (V9, V12) Q, U, E all sit at 5e11-4e15 GeV and a 1.5-300 TeV Q is a 1e-6 to 1e-12 tuning; its partner needs a second tuning (D) or an unnatural v3 << v2 split with M_X >= M_string (G + T). If nevertheless light, Q mixes with the top and decays promptly (T -> tZ, tH; B -> tW), so the standard LHC vector-like-quark searches apply: excluded below ~1.5 TeV, HL-LHC to ~1.75 TeV"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R880", "R881", "R882", "R883", "R884", "R875"]
+assumptions = ["no spacetime SUSY (owner direction), worldsheet SUSY kept", "core-48 vacua V9, V12 and the minimal vacuum; other vacua not scanned", "naturalness judged by coefficients of size 1"]
+evidence = ["notes/core-53.md", "tests/test_core_fiftythree.py"]
+[[result]]
+id = "R850"
+title = "Exhaustive classification of the Z6-II shifts of Spin(32)/Z2 (v = (1, 2, -3)/6; 6V in D16 u (D16 + s), 6(V^2 - v^2) even) up to Weyl(D16) and lattice translations: 75 classes, 51 with 6V in D16 and 24 with 6V in D16 + s. Invariant: folded residues per coordinate plus two Z2 parities (sign flips F, translations T by e_i), freed by entries 0 (F) and d/2 (F + T), minimised over the spinor translation; invariance tested on random words. The 56 shift entries of core-47 are 17 of these classes. 20 classes have two unitary blocks of size >= 5 (22 block pairs), 10 of them with the untwisted bifundamental vev pair of the diagonal SU(5)_2; with no Wilson line every such diagonal has n(15) = -1 (R825 lemma, now on every class) and no three families"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R825"]
+assumptions = ["the Z6-II lattice is SU(3)^3 with v = (1, 2, -3)/6 (as core-46/47)", "W -> W + lambda (lattice) taken as an equivalence for shifts only; for Wilson lines the value sets of the ansatz are used (R852)"]
+evidence = ["notes/core-50.md", "src/strings4d/core_fifty.py", "tests/test_core_fifty.py::test_r850_shift_classes_exhaustive", "tests/test_core_fifty.py::test_r851_scan_stages"]
+
+[[result]]
+id = "R851"
+title = "core-47 stage w3w2b run to completion (the further members of each order-3 class with two integer order-2 lines W5, W6): 565 modular-invariant models, all free of non-abelian anomalies, all with n(15) = 0; net SU(5)_2 families 0, +-1, +-2, +-4, +-6, -8, never +-3. The R825 sample gap is closed: no three-family model in w3w2b"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R825"]
+assumptions = ["core-47 Wilson-line ansatz and value sets (scripts/core47_scan.py)"]
+evidence = ["notes/core-50.md", "tests/test_core_fifty.py::test_r851_scan_stages", "tests/data/core50_scan.json"]
+
+[[result]]
+id = "R852"
+title = "Exhaustive scan within the core-47 Wilson-line ansatz (lines constant, times the block signs, on the 10 diagonal coordinates; rest free by V-class multisets) on all 20 shift classes with the diagonal: no line 20, W (order 3) 281, W5 spinorial 118, spinorial W5 + integer W6 945, two spinorial 374, W + two integer lines 1613, W + spinorial W5 + integer W6 203, W + two spinorial 28 models; all modular invariant (3V.W even etc.) and free of non-abelian anomalies. Three net families with n(15) = 0 and nothing else appear only when a spinorial line (2w not in Z on the diagonal) and two order-2 lines split the plane-3 fixed points: 34 (W5s + W6), 12 (two spinorial), 4 (W + W5s + W6), 1 (W + two spinorial). With integer order-2 lines only (with or without W) never"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R825", "R850"]
+assumptions = ["exhaustive only within the value sets: W rest values {0, +-1/3, +-2/3} (the mod-2 class 1 is not tried), spinorial {+-1/4, +-3/4}, integer {-1/2, 0, 1/2, 1}; the diagonal value is fixed to one representative (1/3, 1/4, 0 or 1/2)", "rest coordinates grouped by |V_i| (core_fortyseven.wilson_options multisets)", "Wilson lines that are not constant on the diagonal blocks are not scanned"]
+evidence = ["notes/core-50.md", "scripts/core50_scan.py", "tests/test_core_fifty.py::test_r852_three_family_hits_by_stage", "tests/data/core50_scan.json"]
+
+[[result]]
+id = "R853"
+title = "Block pairs beyond core-47 (a 5-block inside an SO class made unitary by a line with 2w not in Z, or two 5-blocks inside one class of size >= 10): 58 pairs, 9 with the vev pair. Same stages: W 297, W5s 170, W5s + W6 1105, two spinorial 472, W + two integer 1058, W + W5s + W6 114, W + two spinorial 16 models, all modular invariant and anomaly free with n(15) = 0; three families only in W + W5s + W6 (2 models, both P50a, R854)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R850", "R852"]
+assumptions = ["the same value sets as R852", "blocks taken as the first 5 (and next 5) coordinates of a class (permutation symmetry inside the class)"]
+evidence = ["notes/core-50.md", "scripts/core50_scan.py", "tests/test_core_fifty.py::test_r852_three_family_hits_by_stage"]
+
+[[result]]
+id = "R854"
+title = "P47 is not the only three-family model of the class. The 53 three-family models of R851-R853 have three distinct massless spectra (core-49 fingerprint, generalised to any simply-laced hidden group by the Weyl dimension formula; equal to the core-49 value on P47): P47 (46 models, from W5s + W6 and two spinorial lines, one lattice column class, that of P47), P50a (6 models: W + W5s + W6, W + two spinorial and the R853 blocks; group SU(5) x SU(5) x SU(2) x U(1)^7; three column classes) and P50b (1 model, W + W5s + W6; SU(5) x SU(5) x SU(3) x U(1)^6). P50a: V = (1, 0, 1/6^6, 1/3^8), W = (-1/3, 0, 1/3^5, -1/3^6, 2/3^3), W5 = (3/4, -3/4, 1/4^5, -3/4, -1/4^5, -3/4, -1/4^2), W6 = (-1/2, 0, 1/2^5, -1/2^6, 1^3). P50a and P50b need the order-3 line together with a spinorial order-2 line, a combination core-47 never scanned"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R840", "R852", "R853"]
+assumptions = ["different fingerprints = different massless spectra (sound); equal fingerprints = same spectrum up to relabelling, lattice equivalence not shown for the three P50a column classes"]
+evidence = ["notes/core-50.md", "tests/test_core_fifty.py::test_r854_three_models_p47_p50a_p50b", "tests/test_core_fifty.py::test_r854_live_p50a", "tests/test_core_fifty.py::test_r854_live_p47_hit_and_generic_fingerprint", "scripts/core50_analyze.py"]
+
+[[result]]
+id = "R855"
+title = "Core-49 criteria on the new models. Both P50a and P50b: (a) exactly 3 SM families, no chiral exotic, no sextet, no 15 + 15b; (b) 0 free fractional charges (P50a 138/276 weights fractional, P50b 198/360, all coloured, 0 triality violations), k_Y = 10/3 (quantised, ladder floor); (c) two 24, one physical, FI cancellable at Cartan level in the SU(5)_2 and SM vacua; (d) top Yukawa theta theta theta^4 (P50a 30, P50b 45) and theta^3 theta^3 U2 (15), down theta theta^2 theta^3 (40); (e) vector-like 10 (5 + 5b) + 1 (10 + 10b) + 24 (dimension 144, P50a; 4 hidden SU(2) doublets, SU(5)_2 singlets) and 17 (5 + 5b) + 2 (10 + 10b) + 24 (234, P50b), against 284 for P47; cubic mass ranks 7/10 and 13/17 for the 5 pairs, 0 for the 10 pairs. Validations: Green-Schwarz universality (mixed T anomaly / dim = 50/3 for every factor, other U(1) traces < 2e-14) and the SM index from the weights equals the SU(5)_2 branching"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R841", "R842", "R854"]
+assumptions = ["as R841/R842: Yukawas by selection rules only; FI at Cartan level; cubic masses with the vev fields of core-49"]
+evidence = ["notes/core-50.md", "tests/test_core_fifty.py::test_r855_criteria_new_models", "tests/data/core50_scan.json"]
+
+[[result]]
+id = "R856"
+title = "Verdict: within the scanned class P47 is not unique; there are exactly three three-family spectra (P47, P50a, P50b). P50a is the leanest (vector-like dimension 144 vs 284) and passes all of (a)-(e), so it beats P47 on criterion (e). None beats P47 on non-SUSY unification: with vacuum-tied masses (core-49 R845 operators, the model's own pair numbers) the best non-SUSY point misses by 23.2 % (P50a) and 18.0 % (P50b) against 17.1 % for P47, and with SUSY all fit at 0.13 %; the free-fragment route (one vector-like Q = (3, 2, 1/6) near 1 TeV, 3.4 %) is available to all three, since each has a 10 + 10b pair, and is equally tuned. Non-SUSY unification without a tuned light Q is not found in this class"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R844", "R845", "R854", "R855"]
+assumptions = ["one-loop running, O(1) coefficients and the lowest-order mass operators of R845", "uniqueness statements hold within the R850-R853 ansatz and value sets only"]
+evidence = ["notes/core-50.md", "tests/test_core_fifty.py::test_r855_criteria_new_models", "src/strings4d/core_fifty.py"]
+[[result]]
+id = "R890"
+title = "N = 2 sectors of P47 (Z6-II, v = (1,2,-3)/6, W5, W6 in plane 3): the theory of <theta^2> (Z3, fixes plane 3, weight 1/2) has dim G_6D = 202 and 446 hypers, the theory of <theta^3> (Z2, fixes plane 2, weight 1/3, W5 and W6 discrete) has dim G_6D = 88 and 332 hypers: n_H - n_V = 244 in both (6D gravitational anomaly). Beta coefficients (Q.Q = k/2): SU(5)_a = SU(5)_b: b^<theta^2> = 6, split by Wilson-line momentum class chi = (0,0), (0,1/2), (1/2,0), (1/2,1/2) as -9, 13, 7, -5, and b^<theta^3> = 24; hidden SU(3): 6 (classes -5, 9, 11, -9) and 0. So b' = (3, 8) for each SU(5) and (3, 0) for the hidden SU(3): the Wilson lines make the classes non-universal between SU(5) and SU(3), but SU(5)_a and SU(5)_b are identical"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R690", "R825"]
+assumptions = ["N = 2 spectra from the P47 sector machinery of core_fortyseven (fixed-point classes, translation phases); each twisted state counted at every plane-1 fixed point (3 or 4)", "the <theta^2> Wilson lines are moduli of the fixed torus: classes by the momentum shift chi = (x.W5 - V_g.W5/2, x.W6 - V_g.W6/2) mod 1", "neutral untwisted K3 moduli added by hand (2 for T4/Z3, 4 for T4/Z2) in the 244 check"]
+evidence = ["src/strings4d/core_fiftyfour.py::n2_spectrum", "src/strings4d/core_fiftyfour.py::n2_betas", "tests/test_core_fiftyfour.py::test_r890_n2_spectra_and_betas", "notes/core-54.md"]
+
+[[result]]
+id = "R891"
+title = "The moduli-dependent string thresholds of P47 are exactly universal for the Standard Model: restricted to each N = 2 sector, (b_3, b_2, b_Y) = (12, 12, 20) for <theta^2> (b_1 = (3/5) b_Y = 12) and (48, 48, 80) for <theta^3> (b_1 = 48) at k = 2, 2, 10/3, and the equality b_i/k_i holds class by class in every Wilson-line momentum class. Hence Delta(alpha_3^-1 - alpha_2^-1) = Delta(alpha_2^-1 - alpha_1^-1) = 0 for every T3, U3, T2 (checked numerically on the massless class, exactly on the coefficients). Reason: colour, SU(2)_L and Y all lie in the diagonal SU(5)_2 of SU(5)_a x SU(5)_b (Y = Y_a + Y_b, k_Y = 10/3 exactly), every string state is an SU(5)_a x SU(5)_b representation and the Wilson lines commute with both factors, so only Delta_a + Delta_b enters the SM couplings; the same argument covers the moduli-independent part"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R890", "R692", "R821"]
+assumptions = ["DKL form of the N = 2 threshold with class-by-class coefficients; the chi != 0 functions F_chi are not evaluated (their coefficients are already universal)", "moduli-independent part: group-theory argument (the vacuum before the Phi vevs has unbroken SU(5)_a x SU(5)_b)"]
+evidence = ["src/strings4d/core_fiftyfour.py::sm_table", "src/strings4d/core_fiftyfour.py::nonuniversal_string", "tests/test_core_fiftyfour.py::test_r891_sm_thresholds_universal_for_all_moduli", "notes/core-54.md"]
+
+[[result]]
+id = "R892"
+title = "No value of the moduli can supply the non-universal threshold the non-SUSY fit needs: two-loop SM-only running requires (d21, d32) = (+7.9, -0.7) at M_X = 1e16 GeV, and SM + Q(1.5 TeV) requires (-1.3, +2.5) (+3 to +4 at the alpha_1 = alpha_2 crossing, R871), while the string moduli give (0, 0) at every T, so the 'required T' does not exist, near the self-dual points or at large T, with or without spacetime SUSY. The moduli only move the universal coupling: at large volume Delta_SU5 ~ pi Im T3 + (8 pi / 3) Im T2, which with alpha_string^-1 = alpha_X^-1/2 - Delta/4pi > 0 bounds Im T3 < 2 alpha_X^-1 (~50 SUSY, ~80 non-SUSY) and Im T2 < (3/4) alpha_X^-1 (~19 and ~30) if the Green-Schwarz term is neglected"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R891", "R871", "R873"]
+assumptions = ["requirements: numerical (core_fiftytwo two-loop running, needed_delta)", "large-volume slope (pi/3) Im T per class: Poisson zero-orbit argument, not computed for chi != 0", "perturbativity bound: Green-Schwarz coefficient set to zero, alpha_X^-1 at M_string approximated by 25 (SUSY) or 40 (non-SUSY)"]
+evidence = ["src/strings4d/core_fiftyfour.py::needed", "src/strings4d/core_fiftyfour.py::large_volume_slope", "src/strings4d/core_fiftyfour.py::perturbative_bound", "tests/test_core_fiftyfour.py::test_r892_universal_growth_and_bound", "notes/core-54.md"]
+
+[[result]]
+id = "R893"
+title = "Field-theory threshold of SU(5)_a x SU(5)_b -> SM by Phi = Phi-bar = diag(v3, v3, v3, v2, v2), with SM-only light content (no superpartners, no light fragments), two-loop SM running and one-loop matching: heavy vectors (octet 2g v3, triplet 2g v2, X' g(v3 + v2), X/Y g|v3 - v2|, each -(7/2) T with its Goldstone) and the physical Phi scalars (at f = 1/3, 1, 3 times their vector mass). For every r = v2/v3 in 1e-3..1e3 the exact alpha_1 = alpha_2 matching point has M_XY <= 2e13 GeV (best: r ~ 30, alpha_s = 0.117), 200 times below the proton bound ~4e15 GeV. Exact unification without superpartners and without light fragments is therefore excluded in P47 (reproduces at two loops the one-loop 17 % failure of R845)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R845", "R870", "R830"]
+assumptions = ["heavy spectrum of core_fortynine.product_group_pieces (non-SUSY: superpartners and Phi fermions not light)", "step-function decoupling, one-loop matching at the heaviest state, two-loop SM running", "proton bound of core_fortynine (M_X >~ 4e15 GeV sqrt(40 alpha_X))"]
+evidence = ["src/strings4d/core_fiftyfour.py::max_root_mxy", "src/strings4d/core_fiftyfour.py::solve_r", "tests/test_core_fiftyfour.py::test_r893_sm_only_breaking_threshold_needs_light_xy", "notes/core-54.md"]
+
+[[result]]
+id = "R894"
+title = "With one light vector-like Q the diagonal-breaking threshold replaces the second fragment of core-52: two loops, alpha_em and sin^2 exact, alpha_s = 0.1180 exactly at v2/v3 = 0.097 (Q at 1.5 TeV; M8 = 1.9e16, M3 = 1.9e15, M_XY = 8.8e15 GeV, alpha_X^-1 = 40), 0.145 (Q at 10 TeV) and 0.23 (Q at 100 TeV, M_XY = 4.5e15, at the proton bound); the 1 % window is Delta log10 r ~ 0.03, the 3 % window ~ 0.1, and f = 1/3..3 shifts r by ~0.1 in log10. The non-universal +3..+4 units come from the light axial SU(2)-triplet vector (M3/M8 = r). With spacetime SUSY the one-loop product-group fit already reaches 0.8 % (R845 reproduced); the string thresholds do not change either case"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R893", "R871", "R872", "R845"]
+assumptions = ["as R893; v2/v3 is a free (flat in the SUSY limit, R861) modulus", "Q light is the core-53 tuning (R881, R882), not explained here"]
+evidence = ["src/strings4d/core_fiftyfour.py::exact_r", "src/strings4d/core_fiftyfour.py::window", "tests/test_core_fiftyfour.py::test_r894_breaking_threshold_replaces_second_fragment", "notes/core-54.md"]
+
+[[result]]
+id = "R895"
+title = "Verdict core-54: P47 cannot fit the measured couplings without superpartners and without a tuned light fragment, at any moduli. The string thresholds (N = 2 sectors with Wilson lines) are exactly universal for the SM because the whole SM sits in the diagonal SU(5)_2 (R891), so no T helps (R892); the field-theory threshold of SU(5)_a x SU(5)_b -> SM fixes alpha_s only with X/Y bosons at ~2e13 GeV, excluded by proton decay (R893). With the core-53 tuned light Q, the breaking threshold at v2/v3 ~ 0.1-0.2 makes the fit exact and removes the need for a second light fragment (R894). With spacetime SUSY the fit works at ~1 % and the moduli are free up to Im T3 < ~50, Im T2 < ~19"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R891", "R892", "R893", "R894", "R885"]
+assumptions = ["no spacetime SUSY (owner direction), worldsheet SUSY kept", "one-loop thresholds, two-loop running", "heavy spectrum at the vev scale as in core-49 (other light fragments would reopen the question)"]
+evidence = ["notes/core-54.md", "tests/test_core_fiftyfour.py"]
+
+[[result]]
+id = "R910"
+title = "What the D = 4 chain fixes on the gauge side: R134 constrains the order-6 twist of all 24 transverse LEFT bosons (2 spacetime + 6 left geometric + 16 gauge-lattice bosons), not the gauge lattice itself (Gamma^{22,6} is unique, so E8 x E8 versus Spin(32)/Z2 is a moduli choice). With the Z6-II rotation on the geometric bosons (shape 1^-2 2 6 on 6), 6A = 1^2 2^2 3^2 6^2 needs the gauge twist to act on the 16-dim Cartan with shape 1^2 2 3^2 6; a symmetric shift orbifold (P47) has the canonical left frame 1^16 2 6 (shift = trivial Cartan action), vacua (-25/36, -7/9, -3/4) versus 6A's (-1/6, -1/3, -1/2)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R134", "R131", "R375", "R540"]
+assumptions = ["the 6A chain of R134 (permutation class, P1, C, F, primes 2 and 3)", "light-cone heterotic string, frame = lattice isometry + shift as in core-17"]
+evidence = ["src/strings4d/core_fiftysix.py::gauge_target", "src/strings4d/core_fiftysix.py::z6ii_left_canonical", "tests/test_core_fiftysix.py::test_r910_frame_arithmetic", "notes/core-56.md"]
+
+[[result]]
+id = "R911"
+title = "Frame-independent test: the lowest left energy of each twisted sector, E_L(theta^k) = -1 + delta_k + min over fixed-point classes of min_P (1/2)(P + V_g)^2, is a conjugation invariant and any 6A frame needs E_L >= (-1/6, -1/3, -1/2). P47 (all 46 realisations): E_L = (-1/6, -1/3, 0): P1 holds exactly (the 1/6 vacuum of the chain) and theta^2 saturates the 6A bound. P50b and 4 of the 6 P50a realisations: E_L(theta^2) = -2/3 < -1/3, so they are not 6A twists at any moduli point; the other 2 P50a realisations give (-1/6, -1/3, 0)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R910", "R825", "R850", "R854"]
+assumptions = ["twisted ground state of a frame Phi + b has L0 - 1 >= oscillator vacuum of Phi (twisted momenta add (1/2)p_L^2 >= 0)", "all fixed-point classes of theta^k belong to the single theta^k-twisted sector of the Narain twist"]
+evidence = ["src/strings4d/core_fiftysix.py::left_energy", "src/strings4d/core_fiftysix.py::h_min", "tests/test_core_fiftysix.py::test_r911_invariant_energies_p47_p50", "notes/core-56.md"]
+
+[[result]]
+id = "R912"
+title = "Weyl re-framing of the gauge twist: exp(2 pi i V.H) of P47 (V47 and every local theta-sector shift of P47, P50a, P50b) is NOT conjugate in Spin(32)/Z2 to a lift of any Weyl element of D16 with Cartan shape 1^2 2 3^2 6 (all 296 signed-cycle types of order | 6, both central lifts, exact class comparison with core_fifty.canonical_shift). The P47 class admits 31 gauge shapes (from 1^16 to 1^2 2^7), none of them the 6A one. Vector-representation dictionary checked numerically (positive d-cycle: theta + j/d; negative 1- and 3-cycles: {0, 1/2, 1/3, 1/6})"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R910", "R850"]
+assumptions = ["Aut of the D16+ lattice VOA = Spin(32)/Z2 (no diagram automorphism of D16+), so frames = N(T)-elements up to conjugation", "full Weyl group of so(32) used (a superset of what the Wilson lines allow)"]
+evidence = ["src/strings4d/core_fiftysix.py::type_reaches", "src/strings4d/core_fiftysix.py::reachable_shapes", "tests/test_core_fiftysix.py::test_r912_vector_dictionary_numeric", "tests/test_core_fiftysix.py::test_r912_p47_gauge_twist_is_not_a_6a_frame", "notes/core-56.md"]
+
+[[result]]
+id = "R913"
+title = "No 6A frame for P47 at enhanced torus points or in a Niemeier picture either: allowing each A2 plane at the su(3)_1 point to be re-framed inside Aut(su(3)) (plane 1 and 3 by any non-Weyl automorphism, plane 2 by the identity or the Coxeter element; 10 geometric frames, a permissive superset) gives 10 gauge targets, none reachable by the P47 class. In N(D16 E8) = D16+ + E8 with a 6A automorphism (w1, w2) in W(D16) x W(E8), 6A / (gauge shape) is never even a valid 8-dim shape for P47. Geometry-gauge mixing at Wilson-line enhanced points is not covered"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R912"]
+assumptions = ["geometric and gauge current algebras do not mix (product frames)", "geometric options per plane as listed (superset)", "N(D16 E8) as the 24-dim left lattice of the Spin(32)/Z2 string is the bosonic-string-map picture, heuristic here"]
+evidence = ["src/strings4d/core_fiftysix.py::geometric_frames", "src/strings4d/core_fiftysix.py::sixa_gauge_targets", "tests/test_core_fiftysix.py::test_r913_su3_points_and_niemeier_d16e8", "notes/core-56.md"]
+
+[[result]]
+id = "R914"
+title = "Census of the 75 Spin(32)/Z2 Z6-II shift classes: 40 pass the 6A energy bound, 28 have P1 (E_L(theta) = -1/6), 7 are 6A gauge frames (the same 7 at generic and su(3)^3 points; none violates the bound, a consistency check on 35 classes), and exactly ONE is a 6A frame with P1: V* = (0^7, 1/6, (1/3)^7, 1/2), with E_L(theta^k) = (-1/6, -1/3, -1/2) exactly the 6A vacua (zero twisted momentum in every sector) and unbroken group SO(14) x SU(7) x U(1)^3 (126 roots). Its complement 2 6 (Z6-II geometric + spacetime) is a W(E8) class, so V* fits N(D16 E8) with a 6A automorphism. The P47 class is P1 but not 6A"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R911", "R912", "R913", "R850"]
+assumptions = ["no Wilson lines in the census (V alone)", "W(E8) classes found by random words (21 shapes of order | 6)"]
+evidence = ["src/strings4d/core_fiftysix.py::shift_class_census", "tests/test_core_fiftysix.py::test_r914_shift_class_census", "notes/core-56.md"]
+
+[[result]]
+id = "R915"
+title = "Verdict core-56: (c) with a bridge. P47 lies outside the 6A frame family that gives D = 4 (it violates H4: its twist is not a 6A frame in any product frame we can build), although it satisfies the other selection conditions of R134: P1 (E_L(theta) = -1/6, computed), C (the Z6-II angles 1/6, 1/3, 1/2) and F. Its D = 4 comes from the T6 compactification, not from the 6A mechanism, so the D = 4 story and the P47/P50 phenomenology are currently decoupled (P50a/P50b even fail the 6A energy bound). A 6A-compatible Spin(32)/Z2 construction needs the gauge twist in the class V* (R914), Wilson lines that keep E_L(theta^k) >= (-1/6, -1/3, -1/2) and a 6A framing, and three families: next step core-57 = three-family scan on V*"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R910", "R911", "R912", "R913", "R914", "R134"]
+assumptions = ["as R911-R913; frames mixing geometry and gauge at Wilson-line enhanced points not excluded"]
+evidence = ["notes/core-56.md", "tests/test_core_fiftysix.py"]
+[[result]]
+id = "R900"
+title = "Plane-2 R-charge census of P50a and P50b (core-51 plane2_r_sums generalised). P50a: 53 singlet vev candidates (theta, theta^2, theta^3, theta^4; no untwisted singlet; FI singlet S0 in theta, n(S0) = 12); with the repository H rule the singlet superpotential has cubic terms (10, all S0/theta theta theta^4 with two theta singlets, e.g. (4, 18, 83)), the plane-2 H-momentum sum stops being 1 at degree 5 (44 terms sum 0, 10 sum 2) and no R-charge of any kind exists at degree 6 (least-squares residual of N r = 1 over all singlets 0.47; 0.48 with the hidden doublets). P50b: cubics (4), sum 2 at degree 5 (2 terms), no R-charge at degree 6 (0.45). With the strict rule (Delta_2 = 0 mod 3) the plane-2 sum is exactly 1 on every term through degree 7 in both models (exact R-symmetry, as P47)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R854", "R860"]
+assumptions = ["selection rules of core_fortyeight.rules_ok (gauge, Z6, H-momentum H or R variant, gamma, space group)", "representatives: first core50_scan.json hit of each fingerprint"]
+evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py::test_r900_fields_and_r_census", "src/strings4d/core_fiftyfive.py"]
+
+[[result]]
+id = "R901"
+title = "Minimal vacuum of P50a and P50b (S0 + diagonal Phi, Phibar): D-flat with the FI term, no pure-vev invariant and no F_X term with up to 4 S0; Phi-only cubic masses for 7/10 (P50a) and 13/17 (P50b) of the 5 + 5b pairs, the 10 + 10b pairs massless, adjoint massless (reproduces R855)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R855", "R900"]
+assumptions = ["mass terms with det Phi / det Phibar included (lam = -1, 0, 1)", "orders of the selection rules only, no coefficients"]
+evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py::test_r901_minimal_vacuum"]
+
+[[result]]
+id = "R902"
+title = "Term-by-term vacua by MILP (Cartan D-flat with FI, term-by-term F-flat against the catalogue, maximum matching of massive vector-like pairs). P50a: vacuum V_a with 23 singlet vevs, F-flat through degree 7, in which all 11 vector-like pairs are massive (5 + 5b rank 10/10 at order 6, 10 + 10b at order 8); P47 never exceeded 20-21/23. V_a is not flat at degree 8 (61 linear F_X terms). The adjoint stays massless in every term-by-term vacuum (all vev monomials vanish). P50b: best 15/17 (5 + 5b) and 0/2 (10 + 10b); one 10 + 10b pair stays massless even with all 37 singlets on up to 4 singlets"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R900", "R901", "R832"]
+assumptions = ["catalogue up to degree 7 (V_a fails at 8)", "mass terms with up to 4 singlets, order <= 8", "MILP time limit 300 s (optimal status reached)"]
+evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py::test_r902_vacuum_Va_all_pairs_massive", "tests/data/core55.json"]
+
+[[result]]
+id = "R903"
+title = "F- and D-flat vacua by cancellation between terms exist in P50a and P50b with the H rule (impossible in P47, R863): supports S0 + unions of 1-4 catalogue terms (20000 draws), screened by D-flatness, Gale coloops, single linear F_X, counting and absence of an R-symmetry; 12/11 pass/converge in P50a and 9/5 in P50b (log-coordinate least squares, normalised residual < 1e-14, singlet vevs <= 1.3-1.4, term values up to 0.04-1, fixed seeds, O(1) random complex coefficients)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R900", "R863"]
+assumptions = ["generic O(1) coefficients (seed 0)", "eps_FI = |S0| = 0.2", "random supports: not exhaustive"]
+evidence = ["notes/core-55.md", "scripts/core55_search.py", "tests/test_core_fiftyfive.py::test_r903_r904_cancellation_vacuum_and_phi_sector", "tests/test_core_fiftyfive.py::test_r903_stored_searches"]
+
+[[result]]
+id = "R904"
+title = "Phi sector at the cancellation vacua: since most allowed singlet monomials also allow (Phi Phibar)^p, p <= 3, all f_p are sums of the same vev monomials and the Phi equation Q(a) = 0 gives a ~ f1/f2 = O(1) independently of eps. Full coupled vacua (singlets + A, B, p <= 3) converge from every root: SU(5)_2-symmetric ones (P50a 21, |A| = 0.03-0.27, adjoint massive at 1.9e15-4.5e17 GeV; P50b 10, 4.8e13-4.2e17 GeV) and SM ones (P50a 17, P50b 9) that need |Phi| = 0.6-1.7 (P50a) and 0.65-4.2 (P50b) M_string, M_X = 3.6e17-2.7e18 GeV, m_8 = 1.6e14-3.4e18 GeV; 3 (5 + 5b) and 1 (10 + 10b) pairs stay light at these small supports in P50a (2-4 and 1-2 in P50b)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R903", "R861", "R862"]
+assumptions = ["as R903", "M_X = sqrt2 g |sqrt A - sqrt B| M_string with g = 0.7, M_string = 5e17 GeV", "masses with up to 3 singlets"]
+evidence = ["notes/core-55.md", "scripts/core55_vacua.py", "tests/data/core55.json", "tests/test_core_fiftyfive.py::test_r903_stored_searches"]
+
+[[result]]
+id = "R905"
+title = "Doublet-triplet and Q vs U, E in P50a/P50b: the selection-rule order patterns of D and L, and of Q, U and E, are identical in the minimal vacuum, in V_a and with all singlets on (no rule separates them, as R833/R881 in P47); the 10 + 10b mass comes from a Phi-free singlet monomial (P50a #41/42 #68 #69 at order 5, order 8 in V_a; P50b (4, 17, 35)), so no light Q without tuning. In V_a the 13 x 10 doublet pattern has structural rank 10 and Hall surplus 0, so one light Higgs pair costs one complex condition (codimension 1, versus 4 in P47 R864), touching the triplets only through sqrt A vs sqrt B of the Phi entries; no natural mechanism (no 50/75, no R-protection)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R902", "R864", "R881"]
+assumptions = ["patterns are code-checked; the codimension count is the generic-coefficient argument of core_fiftyone.hall_surplus"]
+evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py::test_r902_vacuum_Va_all_pairs_massive"]
+
+[[result]]
+id = "R906"
+title = "Unification for P50a/P50b vacua. SUSY, one loop: a massless adjoint (every term-by-term vacuum, V_a included) gives no alpha_1 = alpha_2 crossing below 1e19 GeV; the adjoint masses of the cancellation vacua (>= 2e15 GeV in P50a) give alpha_s = 0.110-0.112 with M_X(alpha_1 = alpha_2) = 1-2e16 GeV, inconsistent with their X bosons at >= 3.6e17; exact unification at the vacuum M_X needs m_3, m_8 = 3.4e13 (2.3e17), 6-8e12 (5e17), 1-2e12 GeV (1e18), i.e. adjoints 10^1.3-10^3.6 lighter than found (best: a P50b vacuum, factor 20-50). Non-SUSY, two loops: SM 63 %, adjoint fermions at 1 TeV 8.0 %, Q at 1.5 TeV 8.3 %, Q + G + T 7.9 %: no window"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R904", "R865", "R872"]
+assumptions = ["one-loop SUSY with SUSY at 1 TeV; two-loop non-SUSY of core_fiftytwo", "complete vector-like multiplets ignored (no one-loop effect on alpha_s)"]
+evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py::test_r906_unification"]
+
+[[result]]
+id = "R907"
+title = "Verdict core-55: P50a removes both structural failures of P47 but has no fully working vacuum. With the H rule it has (i) a term-by-term vacuum V_a with all 11 vector-like pairs massive (flat to degree 7) and (ii) cancellation vacua with a massive adjoint, which P47 cannot have; but not both at once: V_a keeps the adjoint massless, and the cancellation vacua reach SU(3) x SU(2) x U(1) only with |Phi| ~ M_string and an adjoint 20-4000 times too heavy for alpha_s = 0.118; doublet-triplet needs one tuning (four in P47) and Q is not separated from U, E. P50b is no better (a protected massless 10 + 10b in term-by-term vacua). No non-SUSY window. With the strict R rule both models fall back to the P47 situation, so the result hinges on which H-momentum rule is right"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R900", "R901", "R902", "R903", "R904", "R905", "R906", "R866"]
+assumptions = ["generic O(1) coefficients", "H rule of the repository (strict R rule changes the conclusion)", "vevs <= ~0.3-0.5 M_string counted as controlled", "spacetime SUSY not required by the owner"]
+evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py"]

@@ -1,6 +1,107 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, vigésima segunda entrada): P47 tiene vacío estable, pero todavía no el bueno
+## Lo último (17 de diciembre, vigésima novena entrada): el hermano P50a arregla lo que fallaba en P47, pero por separado
+
+**Buena noticia a medias** (*comprobado por código*). En P50a la simetría escondida que bloqueaba a P47 parece romperse, y eso abre dos
+puertas:
+
+- hay un vacío estable en el que **todas** las partículas espejo ganan masa (en P47 siempre quedaban algunas ligeras);
+- y hay otros vacíos en los que el campo que rompe el SU(5) por fin **gana masa**.
+
+El problema es que son vacíos distintos: todavía no hemos encontrado uno que haga las dos cosas a la vez. Y para llegar hasta el Modelo
+Estándar hacen falta campos de fondo del tamaño de la propia escala de la cuerda, donde las cuentas pierden precisión.
+
+**Una duda técnica que lo decide todo.** Hay dos versiones de una de las reglas de la cuerda que dicen qué términos están permitidos (la
+regla de "momento H" frente a una versión más estricta). Con una, P50a se libra de la simetría escondida; con la otra, vuelve al caso de P47.
+Lo próximo es zanjar cuál es la correcta leyendo los artículos de referencia.
+
+## 17 de diciembre (vigésima octava entrada): P47 no sale de nuestra regla del 4, pero hay un puente
+
+Toda esta línea empezó con una idea: la forma 6A, 1²2²3²6², obliga a que haya 4 dimensiones (24 dividido entre 1 + 2 + 3 + 6 = 12 da 2
+dimensiones transversas, más 2 = 4). La pregunta honesta era si P47, nuestro mejor candidato de partículas, sale de esa misma regla o es
+un modelo "de catálogo" sin relación con ella.
+
+**La respuesta** (*comprobado por código*): **P47 queda fuera**. En P47 las 4 dimensiones salen de la manera habitual (enrollando 6 de las
+10), no de la regla 6A. Así que, por ahora, la historia de las 4 dimensiones y la de las partículas van por caminos separados. Es mejor
+saberlo.
+
+**El puente** (*comprobado por código*). Entre las 75 maneras de aplicar nuestro giro a la cuerda SO(32), hay **exactamente una** que sí
+respeta la regla 6A al completo. La llamamos V*, y tiene un grupo de partida SO(14) × SU(7), que contiene tanto un SU(5) como un SO(10),
+las dos grandes unificaciones clásicas. Nadie la había explorado. Si V* da tres familias, tendríamos por fin un único modelo donde las 4
+dimensiones y las partículas salen de la misma regla. Es lo siguiente.
+
+## 17 de diciembre (vigésima séptima entrada): sin superpartners, P47 necesita un ajuste fino
+
+La esperanza era que las correcciones propias de la cuerda (los "umbrales", que dependen del tamaño de las dimensiones ocultas)
+arreglaran las fuerzas de P47 sin necesidad de superpartners ni de quarks ligeros.
+
+**No pueden** (*comprobado por código*). En P47 todo el Modelo Estándar vive dentro de un único SU(5), y por eso esas correcciones salen
+exactamente iguales para las tres fuerzas, para cualquier tamaño de las dimensiones ocultas. Una corrección igual para todas no cambia la
+diferencia entre ellas.
+
+**Balance de P47 sin superpartners**: las fuerzas solo cuadran con un quark ligero que la cuerda no produce de forma natural (haría falta
+una casualidad de 1 entre un millón o más). **Con superpartners**, en cambio, cuadran con menos de un 1 % de error. Eso no prueba que
+existan los superpartners; dice que, dentro de esta familia de modelos, son la opción natural. Queda por ver si sus hermanos P50a y P50b
+tienen un vacío mejor.
+
+## 17 de diciembre (vigésima sexta entrada): P47 tiene dos hermanos
+
+Hemos repasado **todas** las formas posibles de aplicar el giro Z6-II a la cuerda SO(32) (75 tipos distintos) con todas las líneas de Wilson
+que pueden dar un número impar de familias: 7379 modelos consistentes (*comprobado por código*).
+
+**Resultado**: salen tres modelos distintos con exactamente tres familias. Uno es P47; los otros dos son nuevos, **P50a** y **P50b**.
+Los tres pasan las mismas pruebas: tres familias limpias, ninguna carga rara libre, el acoplo del top permitido y un SU(5) de nivel 2 con
+el campo para romperlo. P50a tiene además la mitad de partículas "espejo" que P47, lo que lo hace más sencillo de estudiar.
+
+**Con superpartners**, en los tres las fuerzas se unifican con un error del 0,13 % (*cuenta aproximada*). **Sin superpartners**, ninguno
+mejora a P47. Lo siguiente es ver si P50a tiene la misma simetría escondida que bloqueaba el vacío de P47; si no la tiene, podría
+funcionar donde P47 falla.
+
+## 17 de diciembre (vigésima quinta entrada): el quark ligero no sale solo
+
+La pregunta era si P47 tiene alguna regla que mantenga ligero el quark vectorial que necesitaríamos sin superpartners.
+
+**La respuesta es no** (*comprobado por código*). Ese quark nace dentro de un "paquete" junto con otras dos partículas (como los tres
+colores de un semáforo en una misma caja), y ninguna regla de la cuerda distingue entre ellas: o pesan las tres o no pesa ninguna. Para
+que solo el quark fuera ligero haría falta una casualidad de 1 entre un millón o más.
+
+**Y si existiera, se vería así** (*comprobado por código; límites de los artículos*): se mezclaría con el quark top y se desintegraría
+enseguida en un top más un bosón Z, W o Higgs. Es justo lo que buscan ATLAS y CMS, y por eso su límite actual de ~1,5 TeV se aplica.
+
+**La salida que queda.** Las "correcciones de la cuerda" (los umbrales) que en el candidato anterior salían iguales para las tres fuerzas,
+en P47 podrían no serlo. Si aportan la diferencia justa, las fuerzas encajarían sin necesidad de ningún quark ligero. Es lo siguiente.
+
+## 17 de diciembre (vigésima cuarta entrada): el quark nuevo, con la cuenta fina y los datos del LHC
+
+Sin superpartners, P47 solo encaja las tres fuerzas si existe un **quark vectorial** ligero (uno que trata igual a izquierda y derecha).
+Hemos mirado los datos reales y rehecho la cuenta con más precisión.
+
+**Lo que dice el LHC** (*leído en los artículos de ATLAS y CMS*). Ese tipo de quark ya se ha buscado: si pesara menos de unos 1500 GeV
+(1,5 TeV) ya lo habríamos visto. Así que el ejemplo de 1000 GeV de ayer está descartado.
+
+**Lo que dice la cuenta fina** (*comprobado por código, a "dos lazos"*). Con más precisión, ese quark solo ya no basta: hace falta también
+otra de las partículas espejo del modelo, más pesada. Con las dos, las fuerzas encajan **exactamente** como se miden, para un quark de
+entre 1,5 TeV y unos 300 TeV (el techo lo pone que el protón no se desintegre demasiado rápido).
+
+**¿Es comprobable?** En parte. El LHC de alta luminosidad mirará hasta unos 1,75 TeV: solo el principio de esa ventana. Si aparece,
+sería un apoyo fuerte a P47; si no aparece, el modelo sigue vivo con el quark más pesado. Es una predicción honesta pero no afilada.
+
+## 17 de diciembre (vigésima tercera entrada): una simetría escondida bloquea el vacío de P47
+
+Buscábamos un vacío de P47 donde varios términos se compensaran entre sí, para dar masa al campo que rompe el SU(5).
+
+**Lo que encontramos** (*comprobado por código y con álgebra*): P47 tiene una **simetría escondida**. Todos los términos de energía que
+la cuerda permite contienen exactamente tres campos de un tipo concreto (los del sector "θ"), y eso actúa como una regla de
+conservación, igual que la carga eléctrica obliga a que lo que entra sea igual a lo que sale. Por culpa de esa regla, ningún término
+puede compensar a otro: cada uno tiene que anularse solo. Y así el campo que rompe el SU(5) se queda sin masa.
+
+**Lo curioso** (*a un lazo, con superpartners*): si ese campo pesara unos 10¹³ GeV, las fuerzas encajarían perfectamente, con la fuerza
+fuerte en 0,118, exactamente la medida. Y 10¹³ GeV es justo el valor "natural" que saldría de la cuerda si la simetría escondida no
+lo prohibiera. Es decir: P47 casi lo tiene, y lo que falla es una regla concreta y localizada.
+
+**Lo siguiente**: buscar parientes de P47 donde esa simetría escondida se rompa pronto. Es un filtro barato de aplicar a la búsqueda.
+
+## 17 de diciembre (vigésima segunda entrada): P47 tiene vacío estable, pero todavía no el bueno
 
 El **vacío** es el estado de mínima energía del universo: qué campos toman un valor de fondo (como el Higgs). En la cuerda tiene que
 cumplir unas condiciones de equilibrio ("planitud"): si no, el universo rodaría hacia otro estado.

@@ -4,6 +4,40 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (trigésima sexta entrada) · Núcleo, parte 65: en P47, el top pesado y el Higgs ligero no caben en el mismo vacío
+
+**Qué se hizo.** Seguimos la recomendación de la revisión de Astra. Construimos las matrices de masa completas de P47 en su mejor vacío plano, V16:
+- dobletes y tripletes 23×20, con un coeficiente por operador compartido entre ambos;
+- los bloques 10–1̄0;
+- el Yukawa del top proyectado sobre los modos ligeros.
+
+Antes buscamos cargas discretas residuales con el método de Dot, pero en V16 no protegen ningún estado.
+
+**Qué salió.**
+- **El Higgs del top (#4) se lleva una masa enorme**, μ = g·v₂ ≈ 6·10¹⁶ GeV, por un cúbico no torcido. Cualquier doblete que quede sin masa tiene como mucho un 10⁻² de #4. Por eso el Yukawa del top efectivo sale ≤ 5·10⁻⁴. *Comprobado por código.*
+- **Si se fuerza #4 a ser ligero, top y charm salen con el mismo Yukawa, g.** La degeneración sigue protegida hasta el orden comprobado. *Comprobado por código, con coeficientes aleatorios.*
+- **No hay separación doblete–triplete:** el doblete más ligero tiene un triplete de la misma masa.
+- **Hay extras:** pares 5+5̄ a 10¹¹–10¹⁶ GeV y pares 10+1̄0 a ~10¹², ~10⁹ GeV y por debajo. Además, el adjunto sin masa, un octete de color, lo excluye el LHC.
+- **Unificación a un lazo:** α_s = 0,087–0,096 con el Higgs ajustado, frente a 0,110 del MSSM en el mismo código.
+
+**Qué significa.** P47 queda cerrado como modelo de nuestro mundo en sus vacíos controlados (*argumento físico*). Quedan abiertos los vacíos con vevs cerca de la escala de cuerda y la idea de un v₂ a la escala del TeV. Esa idea daría bosones W′ medibles en el LHC; hay que comprobarla.
+
+**Registro:** R1000–R1006.
+
+## 17 de diciembre de 2026 (trigésima quinta entrada) · Núcleo, parte 61: una prueba de 6A válida en cualquier marco; V* sigue sin dar tres familias
+
+**Qué se hizo.** Al meter las líneas de Wilson en la red de Narain, el orbifold tiene un solo operador de giro, y los 12 giros locales de la parte 57 son ese mismo operador. Mezclar geometría y gauge es solo un cambio de marco, y la traza del giro sobre los estados no torcidos no cambia con él. Si el giro es 6A y se cumple P1, esa traza por un factor fijo de funciones eta debe ser la serie theta de una red par de rango 6. Por tanto, su coeficiente a₁ (el número de raíces de esa red) tiene que ser par. Es una condición necesaria.
+
+**Qué salió.**
+- **Las 16 casi-soluciones SU(7)² dan a₁ = 19 y 55, impares.** Ningún marco las hace 6A, ni siquiera mezclando. *Comprobado por código, exacto.*
+- **El toro G2×SU(3)×SO(4) tiene el mismo grupo espacial que SU(3)³**, así que el recorrido de V* es idéntico en los dos. *Código y literatura: hep-ph/0409098, hep-th/0611095.*
+- **Con la prueba nueva hay muchos más candidatos:** 6998 de 16 109 modelos de V* pasan, unas 50 veces los 138 de la parte 57. Así que el filtro por punto fijo era demasiado estricto, y 56 de los 138 incluso fallan la prueba nueva.
+- **Ninguno contiene limpio nuestras tres familias.** En 6938 el número neto de dobletes de quarks es ≤ 2. En los otros 60 es 3, pero ninguna de las 1,28·10⁹ hipercargas probadas (k_Y ≤ 1,7, ventana R730 incluida) da 3 familias sin exóticos quirales. *Comprobado por código.*
+
+**Qué significa.** La prueba de 6A ya no depende del marco: es un paso real para fijar qué exige la regla del 4. Queda un hueco: en esos 60 modelos la SU(2) débil vive dentro de una SU(3), y romperla con vevs, como en los modelos 3-3-1, no se ha estudiado.
+
+**Registro:** R960–R966.
+
 ## 17 de diciembre de 2026 (trigésima cuarta entrada) · Núcleo, parte 62: los tripletes ocultos rompen la simetría de P47 en grado 13, pero no la salvan
 
 **Qué se hizo.** El problema central de P47 es una simetría R exacta en el plano 2. Impide que el adjunto, una partícula pesada que debería tener masa, la consiga. La parte 59 dejó una rendija: si los tripletes de la SU(3) oculta toman valor en el vacío, la ruptura podría empezar en grado 10. Aquí añadimos las reglas exactas de contracción de SU(3) y comprobamos las condiciones D de planitud.

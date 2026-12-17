@@ -1197,3 +1197,5 @@ your memory, and other models read it.
 - 2026-12-17: core-60 integrated (R950–R956): E8×E8 closure survives the literature rule (SU(5) unbreakable by group theory; top–charm degeneracy from certain cubics). Next: core-62.
 - 2026-12-17: core-43 integrated (R780–R784): the confined window (4/3, 3/2) gives no 3-family model on the 52 sampled spectator-E8 models (B has no (3,2), B′ has one). Next: core-63.
 - 2026-12-17: core-62 integrated (R970–R975): hidden-triplet R-breaking first at degree 13, always dominated by R-symmetric cubics; adjoint stays massless; V16 18 pairs proven optimal. Next: core-65 = top + light Higgs in same vacuum (Astra review).
+- 2026-12-17: core-61 integrated (R960–R966): frame-invariant 6A test (a1 even); 16 near misses fail (a1 = 19, 55); 6998 V* models pass the new test, none contains 3 clean families; gap = 3-3-1 breaking in the 60 index-3 models.
+- 2026-12-17: core-65 integrated (R1000–R1006): in V16, #4 gets mass g·v2 ~ 6e16 GeV; light doublet gives y_t ≤ 5e-4; #4 by hand gives top = charm. P47 closed in controlled vacua; open: TeV-scale v2 (W′).

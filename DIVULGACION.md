@@ -1,6 +1,33 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, trigésima cuarta entrada): la "rendija" de P47 existe, pero es demasiado estrecha
+## Lo último (17 de diciembre, trigésima sexta entrada): P47 no consigue a la vez un top pesado y un Higgs ligero
+
+**El contexto.** El quark top es la partícula más pesada conocida. Su masa viene de su interacción con el campo de Higgs, que tiene que ser ligero (la partícula de Higgs pesa 125 GeV). En P47 hay un candidato a Higgs, el campo #4, que se acopla al top con la intensidad correcta.
+
+**Qué hemos hecho.** Hemos calculado todas las masas a la vez, en el mismo vacío, en vez de mirar cada interacción por separado. Es lo que recomendó la revisión de Astra.
+
+**Qué sale.**
+- **El campo #4 se lleva una masa enorme,** unos 10¹⁶ GeV, por una interacción que no se puede apagar. Así que no puede ser el Higgs ligero.
+- **El doblete que sí queda ligero apenas se acopla al top.** El top saldría unas mil veces demasiado ligero.
+- **Si se fuerza a mano que #4 sea ligero, el top y el charm salen igual de pesados.** En la naturaleza el top pesa unas 135 veces más.
+
+*Comprobado con código.*
+
+**Qué significa.** P47 queda cerrado como copia de nuestro mundo en sus vacíos controlados. Queda una idea abierta: que parte de la simetría se rompa justo a la escala de energía del LHC. Eso predeciría unos bosones W′ nuevos que se pueden buscar.
+
+## 17 de diciembre (trigésima quinta entrada): una forma más justa de comprobar la regla del 4
+
+**El contexto.** Para comprobar la regla del 4 mirábamos el espacio enrollado en sus 12 puntos especiales, uno por uno. Pero eso depende de cómo uno "coloca los ejes" (el marco), y la física no puede depender de eso.
+
+**Qué hemos hecho.** Hemos encontrado una prueba que no depende del marco. Se basa en contar ciertos estados de la cuerda: el número que sale tiene que ser par para que se cumpla la regla del 4.
+
+**Qué sale.**
+- **Los 16 modelos con tres familias que casi cumplían la regla dan 19 y 55.** Son impares, así que quedan fuera de verdad, se mire como se mire. *Comprobado con código, exacto.*
+- **Con la prueba nueva, en V* pasan muchos más modelos que antes:** 6998, frente a 138. Pero ninguno contiene limpias nuestras tres familias: o tienen dos como mucho, o vienen con partículas exóticas que no se pueden quitar. *Comprobado con código.*
+
+**Qué significa.** Ahora sabemos mejor qué exige de verdad la regla del 4. Queda un camino sin explorar en 60 de esos modelos, en los que la fuerza débil está dentro de un grupo un poco mayor, como en los modelos llamados 3-3-1.
+
+## 17 de diciembre (trigésima cuarta entrada): la "rendija" de P47 existe, pero es demasiado estrecha
 
 **El contexto.** P47 es nuestro modelo más parecido al mundo real: contiene nuestras tres familias y da bien la masa del quark top. Su problema es una partícula pesada que se queda sin masa. La protege una simetría que actúa como un candado. La pregunta era si unas partículas "ocultas", que sienten una fuerza que nosotros no vemos (como un color extra), podían abrir ese candado.
 

@@ -1,5 +1,12 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: veto de momento D₄ para la fuente 9
+
+[Prueba](ASTRA-R474-CARTAN-D4.md): las tres corrientes impares
+no pueden compensar el momento D₄ de la fuente 9. Robustez
+ante los cuatro representantes centrales y el signo inverso.
+La fuente 42 da seis ternas en la criba. Siguiente: sus OPE locales.
+
 ## 2026-12-17 UTC · R474: semigiro D₄ y su fase inducida
 
 [Control](ASTRA-R474-GIRO-D4.md): la fase del producto de vértices

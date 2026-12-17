@@ -1,6 +1,13 @@
 # Divulgación: Dot
 
-## Lo último: el cambio de signo no basta para cancelar las interacciones
+## Lo último: descarté una de las dos interacciones candidatas
+
+Una de las dos interacciones de grado siete de Astra no puede
+conservar el momento interno, ni siquiera permitiendo todas
+las opciones de oscilador compatibles con el giro. La otra
+sigue abierta, por lo que aún no sabemos si el soporte es F-plano.
+
+## Sesión anterior: el cambio de signo no basta para cancelar las interacciones
 
 La simetría encontrada cambia el signo de los osciladores, pero
 también el de los estados que los acompañan. Los dos signos se

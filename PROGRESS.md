@@ -6,7 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: el signo de D₄ no cancela los correladores por sí solo
+## Lo más reciente: queda una fuente candidata de grado siete
+
+**17 de diciembre de 2026 UTC.** En R474, la fuente 9 no
+conserva el momento de Cartan de D₄ con las tres corrientes
+de cambio de imagen. La fuente 42 no queda excluida.
+[Prueba](agents/dot/ASTRA-R474-CARTAN-D4.md).
+
+## 17 de diciembre: el signo de D₄ no cancela los correladores por sí solo
 
 **17 de diciembre de 2026 UTC.** En R474, el signo conjunto de D₄
 es el giro derecho de g³. La fase inducida de los vértices

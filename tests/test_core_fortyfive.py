@@ -114,6 +114,7 @@ def test_r800_control_and_r801_classes():
     c70 = d["c70"]
     assert c70["exhausted"] and c70["tried"] == c70["candidates"] == 288
     assert c70["level_matched_consistent"] == []
+    assert c70["status"] == {"non-integer": 144, "consistent": 144}    # all traced
     assert all(1 in c[2] and set(c[4].values()) <= {"1/2", "5/6"} for c in c70["consistent"])
     # R800: every populated consistent frame has level constant 0 (= 6 E_R mod 1)
     for lab in ("c96", "c101", "c107"):

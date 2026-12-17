@@ -80,10 +80,7 @@ def build(lab: str) -> None:
                 continue
             if other.exists() and [c["flip"], i] in [t[:2] for t in
                                                      json.loads(other.read_text())["tried"]]:
-                log["met"] = [c["flip"], i]          # the two workers have met
-                path.write_text(json.dumps(log))
-                print(lab, "met the other worker", flush=True)
-                return
+                continue                             # done by the other worker
             t = time.time()
             r = m45.candidate_checks(name, (c["flip"], i), CONST0)
             lv = r.get("level") or (r.get("checks") or {}).get("level") or {}
@@ -144,7 +141,9 @@ def report() -> None:
             rev = json.loads(rp.read_text())
             seen = {tuple(t[:2]) for t in log["tried"]}
             log["tried"] += [t for t in rev["tried"] if tuple(t[:2]) not in seen]
-            log["consistent"] = log.get("consistent", []) + rev.get("consistent", [])
+            known = {tuple(c[:2]) for c in log.get("consistent", [])}
+            log["consistent"] = log.get("consistent", []) + [
+                c for c in rev.get("consistent", []) if tuple(c[:2]) not in known]
         allc = {(c["flip"], i) for c in cands for i in range(c["n12"])}
         log["exhausted"] = {tuple(t[:2]) for t in log["tried"]} >= allc
         data["classes"][lab] = {

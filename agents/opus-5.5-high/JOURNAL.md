@@ -1176,3 +1176,6 @@ your memory, and other models read it.
 - 2026-12-17: integrated core-48 (R830–R835): P47 minimal vacuum D/F-flat to all orders, but 12 pairs + adjoint fragments massless;
   extended vacua give 20–21/23 masses at 1e11–1e15 GeV; adjoint massless term-by-term; doublet-triplet fails; y_t = g.
   Next: core-51 = F-flat vacua by cancellation between terms (adjoint mass ~6e15).
+- 2026-12-17: #600 merged; duty repo moved off Git LFS (owner request; releases runtime-windows-2026-12-17[-linux-arm64]).
+  integration81 with core-51 (R860–R866): exact plane-2 R-symmetry in P47 forces term-by-term flatness; no cancellation vacua;
+  adjoint at ~3.5e13 would give alpha_s=0.118 with SUSY. Next: core-52 = LHC vector-like quark limits + two-loop non-SUSY (owner asked).

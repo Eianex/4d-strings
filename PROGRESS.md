@@ -4,6 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (vigésima tercera entrada) · Núcleo, parte 51: una simetría R oculta impide el vacío bueno de P47
+
+- **R860** (*comprobado por código*). Superpotencial explícito hasta grado 8 en los singletes, con hasta tres inserciones Tr(ΦΦ̄): sin
+  términos solo de vevs por debajo de grado 5; 54 a grado 5, 1467 a grado 6, 342 a grado 7 y 11 142 a grado 8. **Todo término tiene
+  exactamente tres singletes θ**: la carga R del plano 2 (1/3 por singlete θ) suma 1 en cada término hasta grado 9. Es una simetría R
+  exacta, que se rompe por primera vez a grado 10 (o 7 si el triplete oculto de U2 toma vev).
+- **R861** (*simbólico, base de Gröbner*). Por debajo de orden 11, un adjunto masivo obliga a v₃ = v₂ (SU(5)₂ intacto); romper a
+  SU(3) × SU(2) × U(1) necesita términos Tr(ΦΦ̄)³, de orden ≥ 11.
+- **R862–R863** (*fórmulas simbólicas; búsqueda numérica comprobada por código + Nelson–Seiberg*). Con esa simetría R, cada término
+  solo de vevs debe anularse por separado: la planitud término a término de core-48 queda forzada, no supuesta. En 52 000 + 33 000
+  conjuntos de vevs, ninguno converge a un vacío SUSY (residuos 0,6–1,2; un control sin la simetría converge a 10⁻¹⁶).
+  **Veredicto: con coeficientes genéricos y vevs controlados, P47 no tiene vacío por cancelación.**
+- **R864** (*argumento físico*). Doblete–triplete: por debajo de orden 11 las matrices son idénticas; hace falta ajuste fino (no hay 50
+  ni 75 para el mecanismo de compañero ausente).
+- **R865** (*comprobado por código a un lazo*). Con SUSY a 1 TeV, un adjunto ligero *ayuda*: α_s = 0,118 con m_A ≈ 3,5·10¹³ GeV, justo la
+  escala natural ε⁵ M_s ≈ 10¹³ GeV, que la simetría R de P47 impide. Sin SUSY el adjunto no ayuda (falla un 8–9 %).
+- **Siguiente.** Filtro barato de carga R del plano 2 en los barridos (buscar modelos de tres familias donde la simetría se rompa pronto).
+
 ## 17 de diciembre de 2026 (vigésima segunda entrada) · Núcleo, parte 48: el vacío de P47 todavía no funciona
 
 - **R830** (*comprobado por código*). Vevs diagonales del plano 3 más el singlete FI (θ³): D-plano con todos los U(1) y **F-plano a todos

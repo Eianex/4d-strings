@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, vigésima segunda entrada): P47 tiene vacío estable, pero todavía no el bueno
+## Lo último (17 de diciembre, vigésima tercera entrada): una simetría escondida bloquea el vacío de P47
+
+Buscábamos un vacío de P47 donde varios términos se compensaran entre sí, para dar masa al campo que rompe el SU(5).
+
+**Lo que encontramos** (*comprobado por código y con álgebra*): P47 tiene una **simetría escondida**. Todos los términos de energía que
+la cuerda permite contienen exactamente tres campos de un tipo concreto (los del sector "θ"), y eso actúa como una regla de
+conservación, igual que la carga eléctrica obliga a que lo que entra sea igual a lo que sale. Por culpa de esa regla, ningún término
+puede compensar a otro: cada uno tiene que anularse solo. Y así el campo que rompe el SU(5) se queda sin masa.
+
+**Lo curioso** (*a un lazo, con superpartners*): si ese campo pesara unos 10¹³ GeV, las fuerzas encajarían perfectamente, con la fuerza
+fuerte en 0,118, exactamente la medida. Y 10¹³ GeV es justo el valor "natural" que saldría de la cuerda si la simetría escondida no
+lo prohibiera. Es decir: P47 casi lo tiene, y lo que falla es una regla concreta y localizada.
+
+**Lo siguiente**: buscar parientes de P47 donde esa simetría escondida se rompa pronto. Es un filtro barato de aplicar a la búsqueda.
+
+## 17 de diciembre (vigésima segunda entrada): P47 tiene vacío estable, pero todavía no el bueno
 
 El **vacío** es el estado de mínima energía del universo: qué campos toman un valor de fondo (como el Higgs). En la cuerda tiene que
 cumplir unas condiciones de equilibrio ("planitud"): si no, el universo rodaría hacia otro estado.

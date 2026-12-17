@@ -1,5 +1,12 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: soporte sin fuentes hasta grado seis
+
+[Certificado](ASTRA-R474-SOPORTE-F6.md): 21 neutros con D canónico
+nulo, ocho fuentes séxticas descartadas por R. Rango estructural
+37 hasta grado nueve; 41 sin tope por retículo y núcleo positivo.
+Siguiente: fuentes de grado siete e invariantes no abelianos.
+
 ## 2026-12-16 UTC · R474: otro soporte elimina las fuentes hasta grado cinco
 
 [Prueba](ASTRA-R474-SOPORTE-F5.md): testigo exacto D canónico con 28

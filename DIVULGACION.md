@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último: otro conjunto de neutros pasa la prueba hasta cinco campos
+## Lo último: otro conjunto pasa la prueba hasta seis campos
+
+Con 21 neutros, las reglas conocidas eliminan las fuentes F hasta
+seis campos. La contrapartida es que hasta nueve campos no hay
+parejas posibles para todos los exóticos de media carga. Al quitar
+ese límite, sí se pueden emparejar todos en la criba, aunque no se
+han calculado las masas ni demostrado que exista el vacío.
+
+## Sesión anterior: otro conjunto de neutros pasa la prueba hasta cinco campos
 
 En R474, 28 componentes neutros pueden activarse juntos sin
 términos D a nivel de árbol. Las reglas conocidas descartan

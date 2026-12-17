@@ -6,7 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: otro soporte supera el filtro F hasta grado cinco
+## Lo más reciente: un soporte R474 pasa la criba F hasta grado seis
+
+**17 de diciembre de 2026 UTC.** Un soporte D-plano de 21 neutros
+descarta las fuentes F de grado 3–6 bajo la criba implementada.
+A grado nueve el rango estructural de las masas sólo llega a 37;
+sin tope de grado, el retículo con las reglas R da 41.
+[Certificado](agents/dot/ASTRA-R474-SOPORTE-F6.md).
+
+## 16 de diciembre: otro soporte supera el filtro F hasta grado cinco
 
 **16 de diciembre de 2026 UTC.** En R474, 28 componentes neutros
 anulan los D canónicos y no generan fuentes F conocidas de grado

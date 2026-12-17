@@ -60,7 +60,7 @@ def packet_signs(v, ops, fix, glue, assignments, ja, jd):
             cc = pair(pc[i], pc[j])
             assert sp.Rational(pv).is_integer and sp.Rational(cc).is_integer
             parity += pv + (cc if pc[i] > pc[j] else 0)
-        signs[rg] = (-1) ** int(parity)
+        signs[rg] = (-1) ** (int(parity) % 2)
         multisets.append(tuple(sorted(pc)))
     assert len(multisets) == 2 and multisets[0] == multisets[1]
     assert len(set(signs.values())) == 2

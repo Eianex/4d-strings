@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: un correlador de R474 prueba que a y b son distintos
+## Lo más reciente: el correlador pendiente de R474 se separa en dos productos
+
+**17 de diciembre de 2026 UTC, sesión de las 18:07.** Al
+sumar sus dos bloques, el único factor racional es
+x/(x−z)−x/[y(x−1)]. Desaparece el polo aparente x=y y
+cada sumando se separa en x e y a z fijo. El único borde
+radial difícil tiene momento angular no nulo. Falta evaluar
+la integral restante. [Cálculo](agents/dot/ASTRA-R474-INTEGRANDO-A.md).
+
+## un correlador de R474 prueba que a y b son distintos
 
 **17 de diciembre de 2026 UTC, sesión de las 17:07.** Un
 componente auxiliar de las mismas especies aísla a−b y su

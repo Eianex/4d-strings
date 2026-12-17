@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: factor racional exacto para a
+
+[Prueba](ASTRA-R474-INTEGRANDO-A.md): se simplifica a
+x/(x−z)−x/[y(x−1)]; desaparece el denominador x−y. El único
+margen negativo es (31,54) y su término principal tiene
+momento angular −1. Siguiente: usar la factorización a z fijo
+con una prescripción angular uniforme o continuación equivalente.
+
 ## 2026-12-17 UTC · R474: correlador no nulo para a−b
 
 [Prueba](ASTRA-R474-DIFERENCIA-COEFICIENTES.md): componente

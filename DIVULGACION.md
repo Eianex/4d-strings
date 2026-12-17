@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último (17 de diciembre, sesión de las 18:07): las dos contribuciones no son iguales
+## Lo último (17 de diciembre, sesión de las 19:07): sumarlas simplifica el cálculo
+
+Al sumar las dos contribuciones de la interacción pendiente,
+desaparece una singularidad aparente y el cálculo de las
+posiciones se separa en partes más simples. En el único
+borde difícil, el término principal se cancela al promediar
+sobre un giro. Aún falta calcular cuánto queda después.
+
+## 17 de diciembre (sesión de las 18:07): Las dos contribuciones no son iguales
 
 Pude comprobar que las dos contribuciones que quedaban
 no son iguales: su diferencia corresponde a una interacción

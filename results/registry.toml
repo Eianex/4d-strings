@@ -9432,3 +9432,103 @@ date = "2026-12-17"
 depends_on = ["R1281"]
 assumptions = ["only the eight plane classes of Leech, N(A1^24) and N(A2^12) checked"]
 evidence = ["tests/test_front_b9.py::test_r1281_b_is_the_parity_of_I", "notes/front-b-9.md"]
+
+[[result]]
+id = "R1290"
+title = "Front B-10 Coxeter lemma: the right Z6-II rotation is the Coxeter element c of R = A2 + D4, and for a simply-laced root lattice (1 - c) Q* = Q ((1 - c) omega_i = s_1 ... s_{i-1} alpha_i, a unitriangular basis of Q). Hence det(1 - c) = |R*/R| = 12, the fixed points of c on the torus are exactly R*/R (isomorphic to L*/L by the gluing), and in the shift frame (left shift V, right c) D_1^2 = det(1 - c)/|L*/L| = 1 for every Niemeier lattice, plane and shift: D_1 no longer counts anything (D_2, D_3 = 1, 2 checked for N(A5^4 D4))"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1136"]
+assumptions = ["the general lemma is proved on paper in notes/front-b-10.md §2; Lean checks the two concrete Coxeter matrices (orders 3 and 6, det(1 - c) = 3 and 4)"]
+evidence = ["tests/test_front_b10.py::test_r1290_coxeter_lemma_and_shift_frame_degeneracies", "lean:FourDStrings.FrontB10.coxeter_a2", "lean:FourDStrings.FrontB10.coxeter_d4_det", "lean:FourDStrings.FrontB10.nsv_shift_frame", "notes/front-b-10.md"]
+
+[[result]]
+id = "R1291"
+title = "Front B-10: in the shift frame the 1/6 sector of (V | Z6-II) on N(A5^4 D4) with F = A2(2) in D4 is exactly the set of norm-2 vectors of the shifted dual lattice L* - V, one left-handed chiral multiplet each (g^5; g gives the CPT partners). No degeneracy: copies of a representation are distinct momenta, i.e. they differ in hidden U(1) charges. This replaces 'D_1 x (states of I* + h)' of the rotation frame"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1290", "R1131"]
+assumptions = ["checked against the exact modular engine of front_a3 on six shift-frame models (front-a-4 classes I, II, III, the colour profile and two P1 lifts)"]
+evidence = ["tests/test_front_b10.py::test_r1291_r1292_lattice_formula_reproduces_front_a4", "notes/front-b-10.md"]
+slow_evidence = ["tests/test_front_b10.py::test_r1292_blind_engine_comparison"]
+
+[[result]]
+id = "R1292"
+title = "Front B-10 lattice chirality formula (shift frame, right Z6-II): the net 4D chiral index of every left charge x is a sum of four lattice terms: untwisted roots with x.V = 5/6, 2/3 (+1) or 1/6, 1/3 (-1); 1/6 sector x in L* - V (+1); 1/3 sector x in L*_3 + 2V (classes of 3-torsion, the right plane 3 is fixed), sign +1 if 3x.V = 1/2 and -1 if 0; 1/2 sector x in L*_2 + 3V (2-torsion), +1 if 2x.V = 2/3, -1 if 1/3, 0 if 0; always x^2 = 2. It reproduces the full net spectrum of the engine weight by weight on 3 calibration models and 3 blind ones, in about 1.5 s instead of a modular computation"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1291"]
+assumptions = ["the sign rules were read off the engine on front-a-4 classes I, III and the colour profile, then confirmed blind on class II (V^2 = 7/3) and two P1 lifts; the derivation (fermion zero modes of the fixed right plane, projection phases with 3V^2, 2 . 3V^2/2 integral) is a physical argument; implemented only for the plane F = A2(2) in D4"]
+evidence = ["tests/test_front_b10.py::test_r1291_r1292_lattice_formula_reproduces_front_a4", "notes/front-b-10.md"]
+slow_evidence = ["tests/test_front_b10.py::test_r1292_blind_engine_comparison"]
+
+[[result]]
+id = "R1293"
+title = "Front B-10 family symmetry (the frame-independent replacement of D_1): copies of a visible representation are orbits of a lattice symmetry sigma with sigma V - V in L (or in L* with a compensating right translation) that fixes the visible block; where sigma acts freely the net count is a multiple of its order. For the front-b-2 element, tau = (g^2 on the two 6-cycles, g^-2 on the two 3-cycles) commutes with V and acts freely on the whole net spectrum of front-a-4 class III: 138 = 3 x 46 (the 6 Higgs-like doublets are 3 x 2). In P2 the factor 3 is the left 3-cycle of the A2 next to spacetime, a glue-class shift that mirrors the three fixed points of the right 1/3 plane. Answer to 'does the 1/3 plane still give 3': only through such a symmetry; the 3 fixed points survive as the Z3 glue grading of the twisted momenta, never as a degeneracy"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1292"]
+assumptions = ["invariance and freeness checked with the R1292 formula; the statement that a symmetry with sigma V - V in L* minus L survives the orbifold through a right-moving translation is a physical argument"]
+evidence = ["tests/test_front_b10.py::test_r1293_family_symmetry_tau_is_free_on_class_III", "tests/test_front_b10.py::test_r1293_sigma_a2_is_the_third_plane_in_p2", "lean:FourDStrings.FrontB10.tau_triplets", "notes/front-b-10.md"]
+
+[[result]]
+id = "R1294"
+title = "Front B-10: the R1285 no-go does not apply in the shift frame. Its premises (D_1^2 det I = 2^6 3^5 with rank I = 6, copies = D_1) become D_1^2 det I = 12 with rank 22 and copies = symmetry orbits (R1290, R1293); colour at level 1 with triplets and antitriplets of the same chirality is allowed (front-a-4 colour profile). A (3,2) with net multiplicity exactly 3 needs: (i) 6V in L and V^2 in Z/3; (ii) SU(3) x SU(2) in one A5 (3 + 2 + 1 residues); (iii) N_0 + N_1/6 + N_1/3 + N_1/2 = 3 in R1292, with N_0 = +1, -1 or 0 as d = r_T - r_P is 10 or 8, 2 or 4, 6; (iv) if a free Z3 fixing the SM block exists, N_1/6 and N_1/3 are multiples of 3, so N_0 + N_1/2 = 0 mod 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1285", "R1292", "R1293"]
+assumptions = ["the conditions are derived from R1292 and R1293; (iii) for the untwisted sector is checked by code"]
+evidence = ["tests/test_front_b10.py::test_r1296_untwisted_32_rule", "notes/front-b-10.md"]
+
+[[result]]
+id = "R1295"
+title = "Front B-10 no-go: with the spacetime plane F = A2(2) in D4, no 6A-shaped Weyl element of N(A5^4 D4) has a consistent lift with SU(3) x SU(2) x U(1) inside one A5. Only the blocks (1,1,1,1,2) and (1^6) can carry a 3 + 2 + 1 split, and only P1 = (6)(6)(3,3)(1,1,1,1,2)|(x3 x4) and P2 = (6)(6)(1,2,3)(1,1,1,1,2)|(x2 x3 x4) fix F with such a block. Every order-six lift has V^2 = 5/3 + mu^2, and the arithmetic is: the other blocks give 42 mod 48 (units 1/144), an odd 3 + 2 + 1 block gives 30, level matching needs 6. So V^2 = 1/6 mod 1/3 for all 2592 (P1) and 864 (P2) such lifts; level matching leaves only the patterns 2+2+1+1 and 3+3. The engine confirms: closure defect 2 for the 3 + 2 + 1 lift"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1130", "R1290"]
+assumptions = ["6A-shaped = the 13 signed cycle profiles of frame_profiles; lifts V = Kostant + mu with mu fixed by the element and orthogonal to F; the residue arithmetic is formal, the enumeration of lifts is code"]
+evidence = ["tests/test_front_b10.py::test_r1295_no_321_with_the_d4_plane", "lean:FourDStrings.FrontB10.odd_321_block_norm", "lean:FourDStrings.FrontB10.d4_plane_no_321", "lean:FourDStrings.FrontB10.p1_d4_norm", "lean:FourDStrings.FrontB10.kostant_energy_6A", "notes/front-b-10.md"]
+slow_evidence = ["tests/test_front_b10.py::test_r1295_engine_closure_fails_for_321"]
+
+[[result]]
+id = "R1296"
+title = "Front B-10 prediction for front-a-5: (a) with front-a-4's plane in D4, zero consistent (3,2,1)-in-one-A5 lifts (R1295); (b) without the plane condition, exactly five of the 13 6A-shaped profiles pass order six and level matching with a 3 + 2 + 1 block: P1, P2, (6)(6)(3,3)(1^6)|sign pair, (6)(3,3)(1,2,3)(1^6)|D4 Coxeter and (6)(3,3)(1,1,1,3)(1,1,1,1,2)|D4 Coxeter, so the plane must leave D4 (or its mu) free; (c) in all of them d = r_T - r_P is 2 or 10 (4 or 8 for the last two), never 6: the untwisted sector always gives exactly one net (3,2) or (3b,2); (d) where tau survives (two 6-cycles and a (3,3) block), the 1/6 and 1/3 sectors give multiples of 3, so exactly 3 net (3,2) needs the 1/2 sector to give 2 or 4 mod 3 (opposite to the untwisted sign)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1294", "R1295"]
+assumptions = ["(b) imposes 6V in N and V^2 in Z/3 only (necessary for any plane); the plane condition and full spectra for other planes are front-a-5's work; (d) assumes the chosen plane keeps tau a symmetry (it does if F avoids blocks 1-3)"]
+evidence = ["tests/test_front_b10.py::test_r1296_untwisted_32_rule", "notes/front-b-10.md"]
+slow_evidence = ["tests/test_front_b10.py::test_r1296_which_profiles_can_carry_321"]
+
+[[result]]
+id = "R1297"
+title = "Front B-10 verdict: in the shift frame 'number of families' is not a degeneracy but the orbit length of a family symmetry inside the centralizer of the shift; for the umbral 6A element that symmetry is a Z3 built from the element's own 6- and 3-cycles. The (3,2)-in-one-A5 route is closed with the D4 plane by level matching, a mismatch of exactly 1/6; the open door is a plane outside D4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1293", "R1295", "R1296"]
+assumptions = ["reading of R1290-R1296"]
+evidence = ["notes/front-b-10.md"]

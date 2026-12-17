@@ -7122,7 +7122,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R134", "R131", "R375", "R540"]
 assumptions = ["the 6A chain of R134 (permutation class, P1, C, F, primes 2 and 3)", "light-cone heterotic string, frame = lattice isometry + shift as in core-17"]
-evidence = ["src/strings4d/core_fiftysix.py::Shape", "src/strings4d/core_fiftysix.py::z6ii_left_canonical", "tests/test_core_fiftysix.py::test_r910_frame_arithmetic", "notes/core-56.md"]
+evidence = ["src/strings4d/core_fiftysix.py::gauge_target", "src/strings4d/core_fiftysix.py::z6ii_left_canonical", "tests/test_core_fiftysix.py::test_r910_frame_arithmetic", "notes/core-56.md"]
 
 [[result]]
 id = "R911"

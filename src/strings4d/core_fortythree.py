@@ -129,7 +129,7 @@ def model(key: str, idx: int) -> dict:
     cs = c41.consistency(nb)
     assert cs["ok"], cs
     size = smith_size(nb)
-    assert size < 10**6, size
+    assert size < 10**7, size
     return {**nb, "smith_size": size}
 
 

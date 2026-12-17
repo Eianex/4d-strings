@@ -6,7 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: la fuente 42 tiene cambios de imagen locales permitidos
+## Lo más reciente: un bloque de la fuente 42 no cancela
+
+**17 de diciembre de 2026 UTC.** En una elección fija de
+imágenes, las seis contribuciones de la fuente 42 tienen la
+misma fase relativa. Ningún canal propio admite intercambio
+sin masa. Falta integrar la amplitud.
+[Prueba](agents/dot/ASTRA-R474-FUENTE42-BLOQUE.md).
+
+## 17 de diciembre: la fuente 42 tiene cambios de imagen locales permitidos
 
 **17 de diciembre de 2026 UTC.** En R474 se transformaron las
 corrientes A₂ y D₄ de la fuente 42. Hay 300 distribuciones de

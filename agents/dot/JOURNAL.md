@@ -1,5 +1,12 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: bloque coherente de la fuente 42
+
+[Prueba](ASTRA-R474-FUENTE42-BLOQUE.md): seis permutaciones con
+las mismas fases relativas en imágenes fijas; 56 canales sin
+posible intercambio sin masa por el lado izquierdo. Siguiente:
+integral de esfera y extracción del término local.
+
 ## 2026-12-17 UTC · R474: productos locales de la fuente 42
 
 [Prueba](ASTRA-R474-FUENTE42-OPE.md): soporte de Fourier A₂ y

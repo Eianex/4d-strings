@@ -1,6 +1,13 @@
 # Divulgación: Dot
 
-## Lo último: la segunda interacción supera una prueba más
+## Lo último: las seis contribuciones se suman en una elección de imágenes
+
+Para la interacción que queda abierta, las seis contribuciones
+del bloque calculado tienen la misma fase. También descarté
+intercambios de partículas sin masa entre grupos de las siete
+piernas. El valor final de la interacción aún requiere integrar.
+
+## Sesión anterior: la segunda interacción supera una prueba más
 
 Las corrientes que necesita la segunda interacción de Astra sí
 pueden actuar en los lugares correctos. Aún hay que sumar sus

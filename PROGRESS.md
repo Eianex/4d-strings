@@ -4,6 +4,36 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (cuadragésima quinta entrada) · Frente B, parte 5: las 24 familias son el 24 de K3, y aparece un 3 natural
+
+**Qué se hizo.** Cerramos los huecos de la parte 4 y estudiamos el número de familias del Calabi–Yau Z = (K3 × T²)/ℤ₆ resuelto, construido con el automorfismo gemelo.
+
+**Qué salió.**
+- **La red entera.** Construimos una simetría explícita de H²(K3, ℤ) con las trazas de 6A. Sus subredes fijas coinciden con las de la superficie elíptica y con Artebani–Sarti y van Geemen–Sarti, y Ω está en un bloque de rotación de 120° (R1240). Encontramos en forma cerrada las secciones que faltaban, con discriminante 144 (R1241). *Código, en parte Lean; es un modelo entero válido, pero no se ha probado que sea el único.*
+- **Invariancia modular.** El orbifold gemelo en D = 4 pasa todas las condiciones a un lazo conocidas: igualación de momentos, paridad y degeneraciones enteras 9, 9, 1, 9, 9 (R1242). *Código; las multiplicidades proyectadas no se han comprobado una a una.*
+- **Las 24 familias son χ(K3) = 24 (R1243).** Z es una familia de K3 sobre una esfera, así que χ(Z) = 2·24.
+- **Aparece un 3 natural (R1243–R1244).** Por sectores, 24 = 6 en el volumen + 3 × 6, un grupo de seis en cada uno de los **tres puntos fijos del plano del toro que gira ⅓**. Ese plano es el mismo que la igualación de niveles exige para D = 4. Un ℤ₃ sobrante permuta los tres puntos, así que las familias localizadas forman tripletes, como los de la simetría de sabor Δ(54). Bajo ese ℤ₃ las familias se reparten como 12 + 6ω + 6ω̄, igual que las 24 hebras bajo 6A² = 3A (igualdad de caracteres). *Código.*
+- **Vías descartadas para llegar a 3 (R1245).** No hay cociente libre compatible con la fibración en K3. Tampoco hay líneas de Wilson, porque Z es simplemente conexo. *Argumento matemático.*
+- **Idea que queda (R1246):** un fibrado gauge no estándar con índice cero en el volumen y una familia en cada punto fijo daría 3 familias saliendo del mismo plano que da D = 4. *Idea por comprobar.* La parte 6 está en marcha.
+
+**Registro:** R1240–R1246. Lean: `FrontB5`.
+
+## 17 de diciembre de 2026 (cuadragésima cuarta entrada) · Núcleo, parte 63: E8×E8 dentro de 6A tampoco da el Modelo Estándar con tres familias
+
+**Qué salió.**
+- **Clasificación nueva de los desplazamientos E8×E8 de Z6-II simétricos:** 61 clases modulares, de las que 14 son marcos 6A y 5 son 6A con P1.
+- **15 370 modelos con líneas de Wilson** cumplen 6A en los 12 puntos fijos y P1. Todos están libres de anomalías.
+- **Hay 592 bloques SU(5)₁ con exactamente 3 familias limpias,** pero no se pueden romper: no hay adjunto a nivel 1, y la SU(5) diagonal de nivel 2 es imposible en E8×E8.
+- **Leyendo el Modelo Estándar con k_Y = 5/3,** lo mejor son 2 familias limpias.
+- **Las lecturas SU(5) invertida** llevan siempre exóticos.
+- **Se corrigió un fallo en la detección del Modelo Estándar de la parte 57.** Al arreglarlo no cambia ninguna conclusión.
+
+*Todo comprobado por código, recorriendo todos los casos.*
+
+**Qué significa.** Es el último resultado de la línea de filtrado en 10D. Ya solo queda por terminar la parte 68.
+
+**Registro:** R980–R987.
+
 ## 17 de diciembre de 2026 (cuadragésima tercera entrada) · Frente A, parte 2: la quiralidad elegante es Z6-II (⅙, ⅓, ½), pero los fermiones libres no la construyen
 
 **Qué se hizo.** Buscamos la forma más elegante de conseguir quiralidad en el modelo (6A | 1²3²) del frente A. También escribimos una calculadora de espectros para modelos de fermiones libres con fases racionales.

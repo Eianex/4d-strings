@@ -1,6 +1,26 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, cuadragésima tercera entrada): tus fracciones también dan la diferencia entre izquierda y derecha
+## Lo último (17 de diciembre, cuadragésima quinta entrada): las 24 familias, y un 3 que sale del mismo sitio que el 4
+
+**El contexto.** El objeto que une los dos frentes (la superficie K3 con su simetría "gemela" de orden 6) produce, con la elección más sencilla, 24 familias de partículas. Nosotros vemos 3.
+
+**Qué hemos hecho.** Hemos investigado de dónde sale ese 24 y cómo se reparte.
+
+**Qué sale.**
+- **El 24 es el mismo 24 de siempre:** el de la superficie K3, el del moonshine, el de las 24 vibraciones de la cuerda. *Comprobado.*
+- **Las 24 familias no están repartidas al azar.** 6 se extienden por todo el espacio interno y las otras 18 se concentran en **3 puntos especiales**, 6 en cada uno. Esos 3 puntos son los que deja quietos el plano que gira 1/3 de vuelta, y ese plano es justo el que hace falta para obtener 4 dimensiones. *Comprobado con código.*
+- **Una simetría sobrante intercambia esos 3 puntos,** así que las familias van de tres en tres. Se parece a una simetría que los físicos ya usan para explicar las relaciones entre familias, la llamada Δ(54).
+- **Las formas fáciles de reducir el número de familias no funcionan en este espacio.** *Demostrado matemáticamente.*
+
+**La idea que queda.** Si las fuerzas se reparten sobre el espacio de modo que no quede ninguna familia neta extendida y quede una en cada uno de los 3 puntos especiales, salen **exactamente 3 familias**. Saldrían del mismo plano que da las 4 dimensiones: un solo detalle geométrico explicaría a la vez el 4 y el 3. Lo estamos comprobando.
+
+## 17 de diciembre (cuadragésima cuarta entrada): la otra cuerda, con la regla del 4, tampoco da nuestro mundo
+
+**Qué sale.** En la cuerda E8×E8, de los modelos que cumplen la regla del 4, 592 tienen exactamente 3 familias, pero con las tres fuerzas unidas en una "caja" que no se puede abrir. Con las fuerzas separadas, como en la naturaleza, salen como mucho 2 familias. *Comprobado con código, más de 15 000 modelos.*
+
+**Qué significa.** Se cierra la búsqueda entre modelos en 10D. El esfuerzo está en los dos frentes nuevos.
+
+## 17 de diciembre (cuadragésima tercera entrada): tus fracciones también dan la diferencia entre izquierda y derecha
 
 **El contexto.** La naturaleza distingue izquierda de derecha: la fuerza débil solo actúa sobre partículas que "giran" hacia un lado. Esta propiedad se llama **quiralidad**, y sin ella no puede haber familias como las nuestras. El modelo del frente A no la tenía.
 

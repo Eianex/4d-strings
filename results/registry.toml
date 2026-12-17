@@ -9276,6 +9276,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1132", "R1133", "R1134", "R1135", "R1136"]
 evidence = ["notes/front-a-4.md"]
+
 [[result]]
 id = "R1270"
 title = "Front B-8 lemma: the invariant lattice I = Gamma^theta of every (6A | Z6-II) model has 6 I* ⊂ I (orbit sum: pi_I(Gamma) = I* for self-dual Gamma and 6 pi_I(x) = sum_k theta^k x lies in Gamma^theta), so I*/I = (Z/2)^r2 x (Z/3)^r3 with r_p = v_p(det I); with D_1^2 det I = 15552 = 2^6 3^5 this gives r3 = 5 - 2 v_3(D_1) and r2 = 6 - 2 v_2(D_1)"
@@ -9638,3 +9639,93 @@ date = "2026-12-17"
 depends_on = ["R1293", "R1295", "R1296"]
 assumptions = ["reading of R1290-R1296"]
 evidence = ["notes/front-b-10.md"]
+[[result]]
+id = "R1140"
+title = "SM element of SU(6): the order-6 elements diag(z^a x3, z^b x2, z^c) (z = e^{2 pi i/6}, a, b, c distinct, 3a + 2b + c = 0 mod 6) are 12; up to the centre and complex conjugation exactly one, exp(2 pi i Y) with the SU(5) hypercharge Y = (-1/3^3, 1/2^2, 0), the generator of the Standard Model Z6. In all 12 the eigenphase gaps are 1/2, 1/3, 1/6 and the broken roots carry phases +-1/6 on (3,2), +-1/3 on (3,1), 1/2 on (1,2): the Z6-II right angles. Centraliser SU(3) x SU(2) x U(1)^2"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1137"]
+evidence = ["lean:FourDStrings.FrontA5.sm_count", "lean:FourDStrings.FrontA5.sm_unique", "lean:FourDStrings.FrontA5.sm_root_phases", "tests/test_front_a5.py::test_r1140_sm_element", "notes/front-a-5.md"]
+
+[[result]]
+id = "R1141"
+title = "Family S on N(A5^4 D4) with Z6-II on the right: V = (SM element, 0, 0, 0; d), 6V in L, V^2 in Z/3, d over the Weyl alcove with 6d in the root lattice: 18 shift vectors with the D4 plane, 39 with the diagonal plane (6V1 is forced into the A5 root lattice: no glue word lives on one A5 block plus D4). All 57: modular closure of the 36 Z(g^a, g^b) to 4.5e-15, N = 1, no tachyons; the untwisted sector always holds one (3,2) + one (3bar,1) + a vector-like pair of doublets (or the conjugate)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1140", "R1131"]
+assumptions = ["shift-frame engine of front_a3 (exact input)", "level matching V^2 in Z/3 as in R1131 (checked by closure for every model)"]
+evidence = ["src/strings4d/front_a5.py", "tests/test_front_a5.py::test_r1141_family_s_diagonal", "tests/test_front_a5.py::test_r1141_family_s_d4_and_closure", "notes/front-a-5.md"]
+
+[[result]]
+id = "R1142"
+title = "Family S with the D4 spacetime plane of front-a-4: the net number of quark doublets #(3,2) - #(3bar,2) is 0 or +-2 in all 18 models (fixed by the centre class of the SM element, independent of d); never 3"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1141"]
+evidence = ["src/strings4d/front_a5.py", "notes/front-a-5.md"]
+
+[[result]]
+id = "R1143"
+title = "Family S with the diagonal spacetime plane (D4 free): net quark doublets in {0, +-1, +-2, +-3, +-4}; exactly +-3 in five classes A-E (10 vectors), each with #(3bar,1) - #(3,1) = 2 x 3 (the colour traces of 3 families). Model A: one doublet per sector (untwisted, 1/3, 1/6); model B: the three come from the 1/3 sector as a triplet of an SU(3) gauge (family) group inside D4"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1141"]
+evidence = ["tests/test_front_a5.py::test_r1143_three_quark_doublets", "notes/front-a-5.md"]
+
+[[result]]
+id = "R1144"
+title = "Colour test of the hypercharge (Y in the abelian unbroken Cartan; exhaustive over the choices of Q, u^c, d^c among charge classes and over vector-like pairings of the rest): models A, C, E admit no Y giving 3 coloured Standard-Model families; models B and D do (B: k_Y in {5/3, 8/3, 17/3, 71/12}; D: k_Y in {5/3, 8/3, 17/3, 41/3, ...})"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1143"]
+assumptions = ["Y commutes with every unbroken non-abelian factor (no breaking of hidden groups)"]
+evidence = ["tests/test_front_a5.py::test_r1144_hypercharge_model_b", "notes/front-a-5.md"]
+
+[[result]]
+id = "R1145"
+title = "Model B (SM element (1,2,5)/6 in one A5, D4 shift (1/2, 1/6, 1/6, -1/6), diagonal plane): N = 1, no tachyons, gauge SU(3)_c x SU(2)_L x SU(3)_F x SU(6) x SU(3)^2 x U(1)^8 (78 vectors); with one hypercharge (k_Y = 25/3) the chiral spectrum under SU(3) x SU(2) x U(1)_Y is exactly 3 Standard-Model families and no chiral exotics (e^c not imposed). Before masses: 5 quark doublets, 42 colour triplets, 17 doublets; 72 vector-like colourless states of charge +-1/3, +-2/3. No complete reading with smaller k_Y was found (search over pairings not exhaustive)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1144"]
+assumptions = ["the absence of a complete reading with k_Y < 25/3 is a conjecture (lepton search keeps the first consistent pairing)"]
+evidence = ["tests/test_front_a5.py::test_r1144_hypercharge_model_b", "lean:FourDStrings.FrontA5.model_b_numbers", "notes/front-a-5.md"]
+
+[[result]]
+id = "R1146"
+title = "Family W is empty: no lift of a 6A-shaped Weyl element fixing the D4 plane (6 profiles, 66 block assignments, all blocks odd twelfths) has a (3,2,1) block and is level matched. Only the cycle type (2,1^4) admits an odd (3,2,1) lift there; 144 V^2 mod 48 is fixed per cycle type and both profiles containing (2,1^4) give 24, i.e. V^2 = 1/6 mod 1/3"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1130"]
+evidence = ["tests/test_front_a5.py::test_r1146_weyl_lifts_never_level_matched", "tests/test_front_a5.py::test_r1146_weyl_family_empty", "lean:FourDStrings.FrontA5.weyl_lifts_not_level_matched", "notes/front-a-5.md"]
+
+[[result]]
+id = "R1147"
+title = "Verdict front A-5: putting colour and isospin in one SU(6) through the unique SM element (gaps 1/2, 1/3, 1/6; root phases = Z6-II angles) gives a finite list of 57 consistent N = 1 vacua; the D4 plane never gives 3 families, the diagonal plane does, and model B reads as exactly three chiral Standard-Model families (quark doublets = a triplet of a gauged SU(3)_F from the 1/3 sector) with no chiral exotics, at the price k_Y = 25/3. Next: model B vacuum (vector-like and fractional-charge masses, SU(3)_F breaking), a lower-k_Y reading, and whether B is a 6A Weyl lift for the diagonal plane"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1142", "R1143", "R1144", "R1145", "R1146"]
+evidence = ["notes/front-a-5.md"]

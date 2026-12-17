@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (décima entrada) · Línea de Astra, parte 24: espectro completo y dos lazos; el ajuste del 3 % sobrevive
+
+- **R700–R701** (*comprobado por código, exacto*). Espectro de D4 + E7 + E8 con su(6)₁ derivado, no supuesto: de las 12 asignaciones
+  de quiralidad de los sectores torcidos solo una cancela todas las anomalías (con un axión de Green–Schwarz y la condición
+  gravitatoria), y es exactamente el espectro congelado de 403 estados. Contenido su(6): 7×6 + 13×6̄ + 3×15 + 20, es decir 3 familias
+  netas más (10+10̄) + 10×(5+5̄) en lenguaje SU(5). La "anomalía" de R555 era un artefacto de convención (cadena de su(6) 4-1-0-2-3).
+- **R702** (*comprobado por código*). b₆ = +1 con el espectro completo (como en R694). Ningún factor oculto confina por encima de v.
+- **R703** (*comprobado por código a dos lazos, con supuestos*). Con SUSY espacio-temporal a 1 TeV, **ventana del 3 % en
+  v ≈ 1,1–1,6·10¹⁶ GeV** (ajustando α_s: sin²θ_W = 0,2319, +0,3 %); α_cuerda⁻¹ ≈ 24–29, M_cuerda ≈ 3,8·10¹⁷ GeV. Condición nueva: los
+  estados vectoriales extra deben pesar más de ~10¹⁴ GeV (si no, polo de Landau).
+- **R704** (*comprobado por código*). Sin esa SUSY no hay ventana al 3 % ni al 5 % (al 10 %, v ≈ 2,4–5,6·10¹⁴ GeV).
+- **Tensión abierta.** R622 dice que los vevs no rompen ese su(6) dentro del presupuesto; la ruptura tiene que ser geométrica (núcleo 36).
+
 ## 17 de diciembre de 2026 (novena entrada) · Núcleo, parte 37: con cargas enteras, k_Y = 5/3 + 4m; 5/3 solo dentro de SU(5)
 
 - **R720** (*demostrado en la nota; los pasos de retículo clave, en Lean sin sorry*: `FourDStrings.HyperchargeGlue`). Hipótesis:

@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, novena entrada): un teorema, una escalera y por qué siempre sale SU(5)
+## Lo último (17 de diciembre, décima entrada): con la cuenta más precisa, las fuerzas siguen cuadrando
+
+Repetimos la cuenta de cómo cambian las intensidades de las tres fuerzas con la energía, ahora con todas las partículas del
+candidato (no solo las tres familias) y con la aproximación más precisa (a "dos lazos", que incluye cómo se afectan las fuerzas
+entre sí).
+
+**Resultado** (*comprobado por código, con supuestos*). Si el SU(6) se rompe a unos 1,1–1,6·10¹⁶ GeV y existen las partículas
+compañeras de la supersimetría (tipo 2) cerca de 1 TeV, las tres fuerzas salen como se miden, con menos de un 3 % de error. Por
+ejemplo, el ángulo que mezcla la fuerza débil y el electromagnetismo sale 0,2319 frente al 0,2312 medido. Sin esa supersimetría no
+sale.
+
+**De paso, un dato limpio**: el contenido completo del candidato se ha derivado exigiendo que no haya anomalías, y de 12 opciones
+solo una funciona: tres familias más varias copias "espejo" que pueden volverse muy pesadas. La condición es que pesen más de
+10¹⁴ GeV.
+
+## 17 de diciembre (novena entrada): un teorema, una escalera y por qué siempre sale SU(5)
 
 **La conjetura de ayer era falsa** (*comprobado por código*). Decía que tres familias cuestan siempre al menos k_Y = 5/3. Un
 modelo de cuerdas de libro (el orbifold Z3) llega a 7/6 con tres familias, pero a cambio llena el espectro de partículas con carga

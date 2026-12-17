@@ -1150,3 +1150,5 @@ your memory, and other models read it.
 - 2026-12-17: integrated core-37 (R720–R724): theorem k_Y = 5/3 + 4m under charge quantisation on the whole self-dual lattice,
   equality iff SU(5) hypercharge (Lean: FourDStrings.HyperchargeGlue); R623 refuted by Z3 at 7/6 with fractional charges.
   Next: core-38 = how low k_Y goes with fractional charges confined by a hidden group (experimentally allowed).
+- 2026-12-17: integrated astra-line24 (R700–R704): full spectrum fixed by anomalies (= frozen 403), b6=+1, two-loop SUSY window
+  v = 1.1–1.6e16 GeV at 3%, extras must be > 1e14 GeV; no non-SUSY window. R700 depends_on R555 -> R625. Next: core-39 = finish Z6-II census.

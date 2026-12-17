@@ -8178,11 +8178,12 @@ title = "Front B-1: the owner's 1/3 + 1/2 + 1/6 = 1 is literally the neutrality 
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "conjecture"
-state = "active"
+state = "refuted"
 date = "2026-12-17"
 depends_on = ["R1201"]
 assumptions = ["SM Z6 condition: literature + code check; the link to 6A is unproven"]
 evidence = ["tests/test_front_b.py::test_standard_model_z6_condition", "notes/front-b-1.md"]
+reason = "R1210: the dual Z6 of any cyclic Leech orbifold fixes an abelian algebra while exp(2 pi i Y) fixes su3+su2+u1, so the identification fails; the arithmetic (Q neutral under the SM Z6, Tong) remains true"
 
 [[result]]
 id = "R1205"
@@ -8194,6 +8195,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1204"]
 assumptions = ["deep hole lambda = (5,1,3,4,2,5,4,0) of notes/leech-6a-orbifold.md only"]
+survives = [{ id = "R1204", why = "the root data by sector are computed facts independent of R1204; only the colour/isospin reading falls, and R1211 shows it is the CRT split of the principal grading", evidence = "tests/test_front_b2.py::test_crt_splitting_and_adjoint_eigenvalues" }]
 evidence = ["tests/test_front_b.py::test_deep_hole_roots_by_twist", "tests/test_front_b.py::test_a5_grading_blocks", "notes/front-b-1.md"]
 
 [[result]]
@@ -8207,3 +8209,99 @@ date = "2026-12-17"
 depends_on = ["R1200", "R1201", "R1203", "R1205"]
 assumptions = ["searched only the deep-hole orbifold and its dual-Z6 gradings"]
 evidence = ["notes/front-b-1.md"]
+
+[[result]]
+id = "R1210"
+title = "Front B-2: the dual Z6 zeta of any cyclic orbifold of the Leech theory fixes V^zeta = V_Lambda^g, whose weight-one space is abelian; the Standard Model element exp(2 pi i Y) fixes su3+su2+u1(+u1) (dim 13 in su6, 12 in su5), so it is never the restriction of zeta to a simple factor: the R1204 identification of the 6A Z6 with the SM Z6 is refuted for every Leech cyclic orbifold (any twist, any shift)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1201"]
+assumptions = ["zeta acts as e(i/n) on the i-th twisted sector (Moller-Scheithauer arXiv:1910.04947 section 3.3, read); the step V^zeta abelian is a short argument, not a Lean proof"]
+evidence = ["tests/test_front_b2.py::test_standard_model_element_is_not_principal", "lean:FourDStrings.FrontB2.hypercharge_not_abelian", "arXiv:1910.04947", "notes/front-b-2.md"]
+
+[[result]]
+id = "R1211"
+title = "Front B-2: an inner automorphism with abelian fixed algebra has all Kac labels >= 1, so order >= Coxeter number with equality only for the principal element rho/h; in su6 at order 6 the dual Z6 is forced to be principal. The R1205 pattern (1/3 sectors -> su3+su3, 1/2 sector -> su2^3) is just its CRT split 3+3 / 2+2+2; the SM element splits 4+2 / 3+3 instead. Its Kac labels in SU(6) are (2,0,0,1,0,3): clusters separated by arcs 1/2, 1/6, 1/3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1210"]
+assumptions = ["Kac coordinates and 'abelian fixed iff all s_i >= 1' are literature (Kac ch. 8, via arXiv:1910.04947 section 2); Lean proves the arithmetic only"]
+evidence = ["lean:FourDStrings.FrontB2.coxeter_le_order", "lean:FourDStrings.FrontB2.principal_of_eq", "lean:FourDStrings.FrontB2.kac_su6_principal", "lean:FourDStrings.FrontB2.hypercharge_arcs", "tests/test_front_b2.py::test_crt_splitting_and_adjoint_eigenvalues", "notes/front-b-2.md"]
+
+[[result]]
+id = "R1212"
+title = "Front B-2: the orbifold of the Niemeier lattice theory A5^4 D4 (umbral lambency 6, glue [2(024)0],[33001],[30302],[30033]) by exp(2 pi i Y) in all four su(6) (type 0, h^2 = 10/3) is the lattice theory of D4^6 (lambency 6+3); in two copies it is A5^4 D4 again; one or three copies are not type 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1210"]
+assumptions = ["inner orbifold of a lattice VOA = Kneser neighbour lattice theory (standard); physical meaning open"]
+evidence = ["tests/test_front_b2.py::test_niemeier_a5_4_d4", "tests/test_front_b2.py::test_hypercharge_orbifold_gives_d4_6", "notes/front-b-2.md"]
+
+[[result]]
+id = "R1213"
+title = "Front B-2: a Weyl element of A5^4 D4 (cycle types (6),(6),(3,3),(2,2,1,1) on the A5's, 1 on D4) has Frame shape 1^2 2^2 3^2 6^2 on the Cartan although its lift is inner; 'number of fixed strands' (D - 2) is an invariant only when V1 is abelian, i.e. for the Leech theory: the D = 4 rule needs abelian V1, the SM Z6 needs non-abelian V1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1210"]
+assumptions = ["Weyl group lifts are inner automorphisms of V_L (standard); the reading is heuristic"]
+evidence = ["tests/test_front_b2.py::test_weyl_element_has_6a_frame_shape", "notes/front-b-2.md"]
+
+[[result]]
+id = "R1214"
+title = "Front B-2: R1200's fixed-strand count 24/psi(N) is exactly the Nikulin-Mukai number of fixed points of a symplectic automorphism of order n of a K3 surface (Huybrechts, Lectures on K3 surfaces, ch. 15 Cor. 1.5; table n=2..8 -> 8,6,4,4,2,3,2; order 6 has 2 fixed points); trace identity 24 + sum |Fix(f^i)| = n dim H*^f gives 48 = 6 x 8 for 6A (8 = number of cycles); Mukai Thm 3.1: symplectic groups = subgroups of M23 with >= 5 orbits"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200"]
+assumptions = ["read in Huybrechts' book (draft); Mukai 1988 and Nikulin 1979 originals not read; 'R1200 = K3/<f^a> resolved is K3' via the orbifold Euler number is an idea to check"]
+evidence = ["book:Huybrechts, Lectures on K3 surfaces (Cambridge 2016), ch. 15, Cor. 1.5, Cor. 1.8, Thm. 3.1", "lean:FourDStrings.FrontB2.k3_order_six", "tests/test_front_b2.py::test_k3_fixed_points_and_6a_twining_genus", "notes/front-b-2.md"]
+
+[[result]]
+id = "R1215"
+title = "Front B-2: the Mathieu-moonshine 6A twining genus Z = (1/6) phi01 + phi-21 (-(1/6) phi2^(2) - (1/2) phi2^(3) + (5/2) phi2^(6)) (Cheng arXiv:1005.5415 eq. 2.12 = Eguchi-Hikami arXiv:1008.4924 eq. 2.11) equals Cheng's closed form 2 theta1(z+1/6) theta1(-z+1/6)/theta1(1/6)^2 (eq. 2.13) numerically; Z(tau,0) = chi(6A) = 2 = D - 2; Mason 1985 (Contemp. Math. 45, 223-244) bibliographic data checked via Cheng's references"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1214"]
+assumptions = ["Gaberdiel-Hohenegger-Volpato normalisation phi_g = Z_g/2 checked by the reader of the source, not by our code; Mason's paper itself not read"]
+evidence = ["arXiv:1005.5415", "arXiv:1008.4924", "arXiv:1006.0221", "arXiv:1008.3778", "tests/test_front_b2.py::test_k3_fixed_points_and_6a_twining_genus", "notes/front-b-2.md"]
+
+[[result]]
+id = "R1216"
+title = "Front B-2: umbral data (Cheng-Duncan-Harvey arXiv:1307.5793 Tables 2-3): A5^4 D4 has lambency 6, G^X = GL2(3), Coxeter Frame shape 2.6^5/(1^5.3) (class 6E); D4^6 has lambency 6+3, G^X = 3.Sym6; the number 3 appears as F3, D4 triality and the 3 of 3.Sym6, none counting families; SU(3)xSU(2)xU(1) only appears when exp(2 pi i Y) is chosen by hand (R1212)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1212"]
+assumptions = ["'no natural family count' is an argument, not a theorem; families from triality is an idea to check"]
+evidence = ["arXiv:1307.5793", "notes/front-b-2.md"]
+
+[[result]]
+id = "R1217"
+title = "Front B-2 verdict: one Z6 giving both D = 4 and the SM group is a dead end inside the Leech orbifolds (R1210, R1211, R1213); the most promising bridge is K3: one object gives the 24, the 6A shape, the 2 of D - 2 and M24 (R1214, R1215); next: orbifold Euler number proof of R1200 <-> K3 quotients, and the 4D N = 4 CHL Z6 model where eta_6A counts BPS states"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1210", "R1211", "R1213", "R1214", "R1215"]
+assumptions = ["judgement of promise is heuristic"]
+evidence = ["notes/front-b-2.md"]

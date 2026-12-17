@@ -9701,3 +9701,87 @@ date = "2026-12-17"
 depends_on = ["R1234", "R1263", "R1312", "R1314"]
 assumptions = ["the pieces are checked by code on Leech (and R1263 on eight plane classes); no general proof of R1263; the spin -1/3 link is a conjecture"]
 evidence = ["notes/front-b-12.md"]
+
+[[result]]
+id = "R1320"
+title = "Front B-14: the whole family Heisenberg group lives in the omega-block. L_omega = Gamma ∩ ker(theta^2 + theta + 1) (left: the 4 complex dimensions where 6A has eigenvalue e^{2 pi i/3}; right: exactly the 1/3 plane) has rank 10, signature (8, 2), Smith invariants (1^6, 2, 6, 6, 6). Its theta-commuting translations (1 - theta)^{-1} L_omega / L_omega (order 3^5, all of order 3) reach all 9 classes of A_1/rad = F_3^2, each class with representatives of spin 0, 1/3, 2/3 mod 1. No class off the T_w line has a pure-left representative: the Z generator mixes left and right"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1311", "R1312"]
+assumptions = ["chiral plane class (det 1728); exact rational arithmetic"]
+evidence = ["tests/test_front_b14.py::test_r1320_omega_block_carries_the_whole_family_heisenberg_group", "notes/front-b-14.md"]
+
+[[result]]
+id = "R1321"
+title = "Front B-14: the offset of the Z rule is s = 0, and the centre of Delta(27) is the quantum Z3. Every Delta(27) class is realised by an omega-block translation with no mixed anomaly with the orbifold (theta^k T_delta is conjugate to theta^k for 3 ∤ k since 1 - theta^k is invertible on V_omega; theta^3 = 1 there) and spin 0, so X and Z are honest Z3 symmetries of the theta-orbifold with Z^3 = 1 on every sector; their eigenvalues on each triplet are exactly {1, omega, omega^2}, these exponents are the labels f, and Z-charge conservation gives f1 + f2 + f3 = 0. The only leftover freedom, a character a_k = n k of the orbifold group, leaves the (1,1,4) offset unchanged. The commutator of X and Z on the theta^k ground states is omega^{±k} (chi_k = k chi_1; 1 for k = 3), so the central characters add to zero in (1,1,4), (1,2,3), (2,2,2). The 'Lepowsky normalisation' of front-b-12 is not needed: s was a convention as long as the sector normalisations were arbitrary"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1320", "R1310", "R1314"]
+assumptions = ["the commutators, spins and translation classes are checked by code; that a translation with no mixed anomaly lifts to an honest Z3 symmetry of the orbifold acting on twisted sectors (fixed up to a character of the orbifold group) is the standard orbifold argument, not re-derived from Lepowsky's twisted-module formulas"]
+evidence = ["tests/test_front_b14.py::test_r1321_offset_is_zero_and_centre_is_the_quantum_z3", "notes/front-b-14.md"]
+
+[[result]]
+id = "R1322"
+title = "Front B-14: no mass spectrum depends on s. For every offset the localized-Higgs matrix has singular values |y0|, |y1|, |y2| and the T_w-symmetric one is the same circulant. The physical data are the three couplings and the direction of the Higgs vev (one of the four mutually unbiased bases of the triplet: Z-, X-, XZ-, XZ^2-eigenvectors)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1314"]
+assumptions = ["leading-order Yukawa textures; the vev-alignment reading (the 4 eigenbases of the Heisenberg lines) is a physical argument"]
+evidence = ["tests/test_front_b14.py::test_r1322_textures_do_not_depend_on_the_offset", "notes/front-b-14.md"]
+
+[[result]]
+id = "R1323"
+title = "Front B-14 correction to R1315: the Leech model has an E-torus analogue. 6A has eigenvalue omega with complex multiplicity 4 on the left and Z6-II has it once on the right (the 1/3 plane), so the theta-invariant majorants of the omega-block form the complex 4-ball U(4,1)/U(4)xU(1) (4 complex untwisted moduli dX_L dbarX_R). The Leech point is an interior point of it (a CM point: the right line is rational). The family couplings y_j are functions on this ball: what plays the role of the area is the distance to its boundary"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1320", "R1315"]
+assumptions = ["multiplicities checked by code; that the theta-invariant majorants are exactly marginal and that y_j depend on them is the standard Narain-orbifold picture, not computed; the ball has the same type as the Allcock-Carlson-Toledo cubic-surface ball (math/0007048) but a different lattice (det 432, not 3^5)"]
+evidence = ["tests/test_front_b14.py::test_r1323_omega_block_moduli_are_a_complex_four_ball", "notes/front-b-14.md"]
+
+[[result]]
+id = "R1324"
+title = "Front B-14 dead end: the simplest reflection is absent. Of the maps P_fix ± P_{-1} ± theta^j P_zeta6 ± theta^i P_omega (spectral projectors of theta), 12 preserve Gamma and all act with +theta^i on the omega block; none acts as -1 there. So |y1| = |y2| (two degenerate light families, automatic in the symmetric Z3 plane) is not forced by these maps in Leech; whether another element of the centralizer of 6A forces it is open"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1320"]
+assumptions = ["only block-diagonal power maps with identity on the fixed block were searched; the full centralizer of 6A in Co0 was not"]
+evidence = ["tests/test_front_b14.py::test_r1324_no_block_reflection_of_the_omega_block", "notes/front-b-14.md"]
+
+[[result]]
+id = "R1325"
+title = "Front B-14 benchmark (symmetric Z3 plane, y_j ∝ Theta_{A2 + j w}(tau), tau ∝ i x area): y1 = y2 = 3 eta(3 tau)^3/eta(tau) never vanishes in the upper half plane and S: tau -> -1/tau maps the localized-Higgs spectrum to the symmetric-Higgs one (the DFT of the fixed points). A rank-one (top-like) texture occurs only at the cusps (tau -> i infinity localized, tau -> 0 symmetric), never at a self-dual point: light/heavy = (sqrt3 - 1)/2 at tau = i, 1/2 at tau = rho, 2^(-1/3) (localized) at the Fricke point i/sqrt3, and about 3 e^{-2 pi t/3} at tau = i t. T multiplies y1, y2 by e^{2 pi i q(w)}, q(w) = 1/3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1314"]
+assumptions = ["the identification y_j ∝ coset theta functions of the classical instanton sum follows Casas-Gomez-Munoz hep-th/9110060 in structure; the constant relating tau to the Kahler modulus is not fixed here, so which tau is the physical self-dual point is a convention; cusp/no-cusp statements do not depend on it"]
+evidence = ["tests/test_front_b14.py::test_r1325_z3_plane_benchmark_rank_one_only_at_cusps", "notes/front-b-14.md"]
+
+[[result]]
+id = "R1326"
+title = "Front B-14 bigger picture: the 1/3 rule now organises the whole flavour sector. One eigenvalue block (e^{2 pi i/3}: left 4 dims of 6A plus the right 1/3 plane) carries the family Z3 (T_w), the selection rule Z, their Heisenberg group Delta(27) whose centre is the quantum Z3 of the orbifold, and the moduli on which the couplings depend. The spin -1/3 of the T_w defect does not fix s (charge conservation does) but is the T-phase of the discriminant form A2*/A2: idea to check that it fixes how the phases of y1, y2 relative to y0 rotate under the B-field-like moduli of the 4-ball, as it does in the Z3 benchmark. A heavy family needs the Higgs vev near a cusp of the 4-ball (a geometric, large-volume limit); at interior special points the benchmark gives O(1) ratios"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1321", "R1323", "R1325", "R1316"]
+assumptions = ["the transfer from the symmetric Z3 benchmark to the asymmetric 4-ball is not computed; the T-phase link is a conjecture"]
+evidence = ["notes/front-b-14.md"]

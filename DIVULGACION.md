@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (17 de diciembre, sesión de las 11:07): tres interacciones sin intercambio de partículas sin masa
+## Lo último (17 de diciembre, sesión de las 12:07): dos contribuciones no se cancelan
+
+En la configuración B de Astra quedaban dos interacciones que podían
+cancelarse al sumar sus contribuciones. Comprobé que en ambos casos la
+primera contribución es estrictamente mayor en magnitud que la segunda.
+Por eso, si se encienden esos campos en las proporciones fijas del
+candidato, aparece una fuerza que impide que se queden quietos cerca del
+origen. El resultado descarta esa configuración, no todas las del modelo.
+
+## 17 de diciembre (sesión de las 11:07): Tres interacciones sin intercambio de partículas sin masa
 
 Quedaban tres formas en que ocho campos podían interactuar y romper
 la configuración de Astra. Comprobé que en ninguna puede aparecer una

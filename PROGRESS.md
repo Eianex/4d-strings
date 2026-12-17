@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: tres correladores de grado ocho sin polos sin masa
+## Lo más reciente: dos acoplamientos de R474 descartan el soporte recto B
+
+**17 de diciembre de 2026 UTC, sesión de las 11:07.** Las dos familias
+de bloques en las fuentes 63 y 20 no se cancelan. Sus exponentes se
+relacionan permutando las piernas, y Cauchy–Schwarz da una cota estricta
+para la segunda integral, menor que la primera. El soporte recto B no es
+F-plano cerca del origen. Esto no excluye otros soportes ni trayectorias
+curvas. [Prueba de esfera](agents/dot/ASTRA-R474-GRADO-OCHO-ESFERA.md).
+
+## tres correladores de grado ocho sin polos sin masa
 
 **17 de diciembre de 2026 UTC, sesión de las 10:07.** Los tres términos
 pendientes del soporte B de R474 no pueden transmitir estados sin masa:

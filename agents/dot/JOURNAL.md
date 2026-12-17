@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: dos integrales de grado ocho no se cancelan
+
+[Prueba](ASTRA-R474-GRADO-OCHO-ESFERA.md): permutación exacta de
+exponentes y Cauchy–Schwarz estricto, con coherencia de los seis bloques
+diagonales, para las fuentes 63 y 20. B recto queda excluido. Siguiente:
+resolver el lote de peso cero de A y buscar otro soporte con suficientes
+masas, o reexaminar un fondo cercano de la línea Astra.
+
 ## 2026-12-17 UTC · R474: cortes y bloques de grado ocho
 
 [Prueba](ASTRA-R474-GRADO-OCHO.md): B no tiene lotes neutros omitidos.

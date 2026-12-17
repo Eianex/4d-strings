@@ -1,6 +1,24 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, cuadragésima primera entrada): un solo objeto, la superficie K3, detrás de la regla del 4
+## Lo último (17 de diciembre, cuadragésima segunda entrada): los dos frentes son el mismo objeto, y la consistencia pide 4 dimensiones
+
+**El contexto.** Hasta ahora la regla del 4 necesitaba una suposición: que el espacio-tiempo fueran justo las direcciones que el giro deja quietas. Y teníamos dos frentes que llegaban al mismo giro 6A por caminos distintos: el de las cuerdas en 4D y el del moonshine con la superficie K3.
+
+**Qué hemos hecho y qué sale.**
+1. **Tus fracciones ya son un teorema.** Cuando la simetría de orden 6 actúa sobre K3, los puntos se agrupan en cuatro tipos:
+   - los que se mueven libremente;
+   - los que vuelven a su sitio cada 2 pasos;
+   - los que vuelven cada 3 pasos;
+   - los que no se mueven nunca.
+
+   Hay exactamente dos grupos de cada tipo. Al sumar el "peso" de cada tipo sale 1 + 1/2 + 1/3 + 1/6, y la identidad 1/2 + 1/3 + 1/6 = 1 dice que los puntos especiales pesan lo mismo que todos los demás juntos. Eso solo pasa porque 6 es un número perfecto. *Demostrado en Lean.*
+2. **K3 tiene un "gemelo" de esa simetría.** Hace lo mismo con los puntos, pero además gira la superficie un tercio de vuelta. *Comprobado con código.*
+3. **Ese gemelo es exactamente el modelo del frente A.** Los dos frentes son el mismo objeto visto desde dos lados.
+4. **Con el gemelo, la consistencia de la cuerda obliga a que haya como mucho 4 dimensiones grandes.** Es la primera vez que el 4 sale de una condición que la teoría *necesita*, y no de un criterio elegido por nosotros. *Comprobado con código; la última parte del razonamiento es un argumento físico.*
+
+**Qué falta.** Distinguir izquierda de derecha, y las familias. Aquí hay una pista: este mismo objeto da lugar a un espacio de 6 dimensiones de un tipo especial, un "Calabi–Yau", que sí distingue izquierda de derecha. Con la elección más sencilla da 24 familias. No es un fallo, es una pregunta abierta: ¿por qué 24, y cómo se relaciona con nuestras 3?
+
+## 17 de diciembre (cuadragésima primera entrada): un solo objeto, la superficie K3, detrás de la regla del 4
 
 **Un cambio de rumbo.** Hasta ahora buscábamos nuestro mundo entre miles de maneras de enrollar 6 dimensiones. Pero las 10 dimensiones de la teoría de cuerdas son, en el fondo, una cuenta de cuántos "ingredientes internos" necesita la cuerda para ser consistente. No tiene por qué haber espacio enrollado de verdad. Así que hemos cambiado la pregunta: ¿qué estructura matemática profunda hay detrás de nuestra regla del 4?
 

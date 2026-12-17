@@ -4,6 +4,28 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (cuadragésima segunda entrada) · Frente B, parte 4: un mismo automorfismo de K3 une los dos frentes, y la consistencia obliga a D ≤ 4
+
+**Qué se hizo.** Buscamos por qué el espacio-tiempo deben ser las hebras fijas, y si el modelo del frente A, (6A | 1²3²), sale de K3.
+
+**Qué salió.**
+- **½ + ⅓ + ⅙ = 1 es un teorema sobre K3/ℤ₆ (R1230).** Los puntos de K3 se reparten en cuatro tipos de órbita según su estabilizador (1, 2, 3 y 6), con exactamente dos órbitas de cada tipo. Así, la característica de Euler orbifold vale 2·(1 + ½ + ⅓ + ⅙) = 4 = 24/6. La identidad dice que los puntos singulares pesan lo mismo que la parte libre, y eso pasa porque 6 es perfecto (1 + 2 + 3 = 6). *Lean y código.*
+- **Existe el "gemelo no simpléctico" de 6A (R1232).** Sobre y² = x³ + (t² − α)²(t² − β)²(t² − γ)(t² − δ), la aplicación (x, y, t) ↦ (ωx, −y, −t) tiene orden 6 y multiplica la forma holomorfa Ω por ω, un tercio de vuelta. Sus trazas en la cohomología de K3 son 24, 2, 6, 8, las mismas que 6A, y tiene 2 puntos fijos. *Código; coherente con Artebani–Sarti, arXiv:0801.3101. Solo se comprobó la acción racional.*
+- **Ese gemelo sobre K3 × T² da (6A | 1²3²), el modelo del frente A (R1233).** La CHL ℤ₆ (versión simpléctica) y el frente A son el mismo automorfismo en dos formas. *Coincidencia de caracteres; la dualidad completa es un argumento físico.*
+- **La consistencia obliga a D ≤ 4 (R1234).** La igualación de niveles para σ, σ² y σ³ solo se cumple si exactamente un plano del toro gira ⅓, así que hay al menos dos direcciones compactas. Si las direcciones intactas son no compactas, sale D = 4 con espacio-tiempo = hebras fijas, y N = 2 aparece sin suponerla. *Código; la deducción es un argumento físico.* Supuestos que quedan:
+  - que el giro sea el gemelo;
+  - el principio de "dimensión máxima";
+  - que basta la igualación de niveles (la invariancia modular completa no está comprobada).
+- **Callejones (R1235).**
+  - "Traza interna nula" no es una condición de consistencia: la CHL ℤ₆ también existe en D = 5 y D = 3.
+  - Lorentz solo da una desigualdad.
+  - Con el 6A simpléctico, la dimensión máxima sería D = 5.
+- **Camino a N = 1 (R1236, conjetura).** (K3 × T²)/ℤ₆ resuelto es un Calabi–Yau fibrado en K3, con h¹¹ = 35, h²¹ = 11 y χ = 48. La cuerda heterótica sobre él daría N = 1 y quiralidad desde el mismo objeto. Con el embedding estándar salen 24 familias netas, que queda como pregunta abierta.
+
+**Qué significa.** Es la primera vez que D = 4 sale de una condición de consistencia y no de un criterio elegido. Y un solo objeto, K3 con su automorfismo de orden 6, une los dos frentes.
+
+**Registro:** R1230–R1236. Lean: `FrontB4`.
+
 ## 17 de diciembre de 2026 (cuadragésima primera entrada) · Frente B, partes 1–3: la regla del 4 sale de un principio y tiene tres caras (cuerdas, K3, dualidad)
 
 **Cambio de rumbo (dueño, 17 de diciembre).** Se acaba el filtrado de compactificaciones en 10D. Las 10 (o 26) dimensiones son una cuenta de consistencia del contenido cuántico interno, no necesariamente espacio enrollado de verdad. La investigación sigue por dos frentes nuevos:

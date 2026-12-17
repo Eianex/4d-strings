@@ -8739,3 +8739,91 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1112", "R1113", "R1114", "R1115", "R1116"]
 evidence = ["notes/front-a-2.md"]
+
+[[result]]
+id = "R1120"
+title = "Exact SL(2, Z) engine for cyclic lattice orbifolds whose twist is a rotation plus shift (symmetric or asymmetric): every Z(g^a, g^b) is built from the untwisted traces Z(0, d) as products of theta functions with characteristics and the characteristic theta function of the g^d-invariant lattice (Weil representation); fixed-point degeneracies and phases come out of S and T, and the characteristics keep charge and helicity labels. Full modular invariance = closure of all 36 Z(a, b) under T and S"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+assumptions = ["one-dimensional and lattice theta rules checked numerically to 1e-12", "trivial lift phases on the invariant lattices of g^2 and g^3 (checked a posteriori by closure and integrality)", "coefficients in float64, characteristics exact"]
+evidence = ["src/strings4d/front_a3.py", "tests/test_front_a3.py::test_r1120_theta_rules", "notes/front-a-3.md", "doi:10.1016/0550-3213(87)90228-8", "arXiv:hep-th/0402134"]
+
+[[result]]
+id = "R1121"
+title = "Benchmark: E8 x E8 on T^6/Z3 with the standard embedding (symmetric Narain lattice of A2^3): N = 1, E6 x SU(3) x E8 (plus 6 torus currents of the trivial lift), 27 fixed points x (27 + 3 x 3bar), net 36 = 9 + 27 families of 27 (chi/2 = 72/2), closure defect 3e-14"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1120"]
+evidence = ["tests/test_front_a3.py::test_r1121_z3_benchmark", "notes/front-a-3.md"]
+
+[[result]]
+id = "R1122"
+title = "Benchmark: E8 x E8 on T^6/Z6-II with the standard embedding (A2 + D4 torus): N = 1, E6 x U(1)^2 x E8 (plus 6 torus currents), no tachyons, closure defect 2e-14, net 24 families = chi/2 = 48/2, split by sector 2 (untwisted) + 12 (1/6) + 6 (1/3) + 4 (1/2). The same 24 as the K3-fibred Calabi-Yau of front-b-4/5 (chi = 48)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1120"]
+evidence = ["tests/test_front_a3.py::test_r1122_z6ii_benchmark", "lean/FourDStrings/FrontA3.lean", "notes/front-a-3.md"]
+
+[[result]]
+id = "R1123"
+title = "(6A | Z6-II) Leech model (tilted plane, det class 1728, order-3 shift coset 102211): all 36 Z(g^a, g^b), non-coprime ones included, close under T and S (defect 2e-13): full one-loop modular invariance, previously open. Every massless projection is a non-negative integer in all six sectors with trivial lift phases. Negative control: a g-fixed shift that is not level matched passes integrality but fails closure (defect 21)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1120"]
+evidence = ["tests/test_front_a3.py::test_r1124_leech_full_spectrum_and_closure", "src/strings4d/front_a3_leech.json", "notes/front-a-3.md"]
+
+[[result]]
+id = "R1124"
+title = "Full massless spectrum of the chiral (6A | Z6-II) Leech model: N = 1, no tachyons, gauge group U(1)^6 only (no twisted gauge bosons, no non-abelian factor). 184 helicity +1/2 Weyl fermions = 6 gauginos + 178 chiral multiplets (untwisted 16 neutral, 1/6 sector 81 = 3 x 27, 1/3 sectors 18 + 18, 1/2 sector 51). Before masses: 90 net + 36 charged vector-like pairs (18 between the 1/3 sectors, 18 inside the 1/2 sector) + 16 neutral. Net chiral index 90 = 3 x 27 (1/6 sector, (3,3,3) Hamming pattern) + 9 (1/2 sector, charges -3u); the 1/3 sectors are vector-like with each other. All U(1)^6 cubic and mixed anomalies vanish. Reproduces z6ii-chirality R2-R5/S3 without anomaly input. Without shift: same N, group and stability, net index 0"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1123"]
+evidence = ["tests/test_front_a3.py::test_r1123_leech_g_sector_and_half_sector", "tests/test_front_a3.py::test_r1124_leech_full_spectrum_and_closure", "notes/front-a-3.md"]
+
+[[result]]
+id = "R1125"
+title = "Colour and isospin: in the (6A | Z6-II) Leech vacuum the 1/3 sectors carry no SU(3) and the 1/2 sector no SU(2): there is no non-abelian gauge group at all (Leech has no roots, twisted sectors give no vectors). The would-be SU(3)^3 appears only as the (3,3,3) weight pattern of the 1/6-sector charges"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1124"]
+evidence = ["tests/test_front_a3.py::test_r1124_leech_full_spectrum_and_closure", "notes/front-a-3.md"]
+
+[[result]]
+id = "R1126"
+title = "Families: the symmetric (geometric) Z6-II gives 24 = chi/2, the 24 of K3 again (front-b-5); the asymmetric (6A | Z6-II) Leech model, with no internal geometry, replaces 24 by 3 = D1 (Narain-Sarmadi-Vafa degeneracy of the 1/6 twist): net 3 copies of a 27-charge pattern plus 9. No E6 or SM group, so these are not Standard-Model families"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1122", "R1124"]
+evidence = ["notes/front-a-3.md", "lean/FourDStrings/FrontA3.lean"]
+
+[[result]]
+id = "R1127"
+title = "Verdict front A-3: the engine settles consistency (modular invariance, stability, anomalies) of (6A | Z6-II) and shows that the 3 of the asymmetric model is a fixed-point degeneracy; the missing piece for physics is the gauge group, which the Leech lattice cannot give. Next: run the engine on the Niemeier versions with roots (A1^24, E6^4, A5^4 D4) already in the repo, where colour candidates exist"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1123", "R1124", "R1125", "R1126"]
+evidence = ["notes/front-a-3.md"]

@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: integración por partes y a numéricamente no nulo
+
+[Prueba y cuadratura](ASTRA-R474-INTEGRAL-A-REGULAR.md):
+R se sustituye por 3/4−(z+2)u/4 mediante continuación de
+e=1/5, con márgenes positivos certificados. La estimación
+de I es ~11427 (normalización reducida), no cota rigurosa.
+Siguiente: cota certificada o avanzar en (8,19) a grado
+siete manteniendo explícita la condición a≠0.
+
 ## 2026-12-17 UTC · R474: factor racional exacto para a
 
 [Prueba](ASTRA-R474-INTEGRANDO-A.md): se simplifica a

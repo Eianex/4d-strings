@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (17 de diciembre, sesión de las 19:07): sumarlas simplifica el cálculo
+## Lo último (17 de diciembre, sesión de las 20:07): una opción de equilibrio gana fuerza
+
+Pude transformar la integral difícil en otra que ya no
+necesita eliminar infinitos numéricamente. Cuatro cálculos
+con más de dos millones de puntos cada uno dan prácticamente
+el mismo valor, lejos de cero. Esto favorece la posibilidad
+de equilibrar la última ampliación a este orden. Todavía
+no es una demostración de un vacío estable.
+
+## 17 de diciembre (sesión de las 19:07): Sumarlas simplifica el cálculo
 
 Al sumar las dos contribuciones de la interacción pendiente,
 desaparece una singularidad aparente y el cálculo de las

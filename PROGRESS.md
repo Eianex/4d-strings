@@ -6,7 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: el correlador pendiente de R474 se separa en dos productos
+## Lo más reciente: evidencia numérica de a no nulo para la última ampliación de R474
+
+**17 de diciembre de 2026 UTC, sesión de las 19:07.** La
+integración por partes deja una integral absolutamente
+convergente (margen ≥1/3). Cuatro cuadraturas de 2^21 puntos
+dan una parte real reducida entre 11423.66 y 11430.09.
+Es evidencia numérica fuerte de a≠0, no una cota certificada.
+De confirmarse, (8,19) permite cancelación de materia a grado
+seis. [Reducción y cuadratura](agents/dot/ASTRA-R474-INTEGRAL-A-REGULAR.md).
+
+## el correlador pendiente de R474 se separa en dos productos
 
 **17 de diciembre de 2026 UTC, sesión de las 18:07.** Al
 sumar sus dos bloques, el único factor racional es

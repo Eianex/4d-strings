@@ -8123,3 +8123,86 @@ date = "2026-12-17"
 depends_on = ["R1010", "R1011", "R1012", "R1013", "R1014", "R1015", "R966"]
 assumptions = ["exact conjugacy in G_A not programmed (common type + fixed-lattice trace are necessary)", "mixing frames analysed only through invariant traces"]
 evidence = ["notes/core-66.md"]
+[[result]]
+id = "R1020"
+title = "Field content of the 60 index-3 V* models of core-61 under (colour factor) x (weak factor): 64 3-3-1 embeddings (SU(3)_c x SU(3)_L in SU(5) x SU(3)^2 x SU(2) and SU(6) x SU(3)^2) with net 3 x (3b, 3b) (all three quark families in the same rep, conjugate reading), 9 net (3, 1) and 9 net (1, 3) (SU(3)_L anomaly cancels), 15-21 triplet and 5-12 antitriplet vev candidates; 28 SU(4)_c embeddings (SU(5) x SU(4) x SU(2)^2, SU(6) x SU(4) x SU(2)) with net 3 x (4b, 2) and 6 x (4, 1) (Pati-Salam-like without SU(2)_R), 15-17 quadruplet and 5-7 4b vev candidates"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R964"]
+assumptions = ["level-1 colour and weak SU(2) as root chains, one representative per Weyl class (core-61)"]
+evidence = ["src/strings4d/core_sixtyseven.py::route_table", "scripts/core67_scan.py", "tests/test_core_sixtyseven.py::test_r1020_routes", "notes/core-67.md"]
+
+[[result]]
+id = "R1021"
+title = "Exact hypercharge solver for the vev route (Y commutes with SU(3)_c x SU(2)_L and with the factors not holding colour or weak SU(2)): complete partition of the net chiral items into family values and zero-index classes, exact rational linear algebra, exact family check. 3-3-1: no hypercharge of any normalisation, quantisation or anomaly gives exactly three families in any of the 64 embeddings; SU(4)_c in SU(5) x SU(4) x SU(2)^2: none either; SU(4)_c in the 17 SU(6) x SU(4) x SU(2) x U(1)^7 models: a 2-dimensional family, 30 hypercharges per model with 12 Y in D16+, Y.T = 0 and k_Y <= 6 (8/3, 49/18, 26/9, 19/6, 32/9, 73/18, 14/3, 97/18), Y = (B - L)/2 + T_R-like, exactly three net SM families with no chiral exotics"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R964", "R965", "R1020"]
+assumptions = ["only the factor holding colour or weak SU(2) is broken; Y commutes with every other non-abelian factor (breaking the hidden SU(5)/SU(6) too, a 13-dimensional Y space, not covered)", "lattice search 12 Y in D16+ and k_Y <= 6 for the positive-dimensional family"]
+evidence = ["src/strings4d/core_sixtyseven.py::solve", "src/strings4d/core_sixtyseven.py::any_y", "scripts/core67_scan.py", "tests/test_core_sixtyseven.py::test_r1021_solver_positive_control", "tests/test_core_sixtyseven.py::test_r1021_scan_summary", "tests/test_core_sixtyseven.py::test_r1021_recompute_one_331_and_one_su4c", "notes/core-67.md"]
+
+[[result]]
+id = "R1022"
+title = "Breaking SU(3)_L (3-3-1) or SU(4) (SU(4)_c) is possible in all 92 embeddings (64 3-3-1, 28 SU(4)_c) of the 60 models: a Cartan-level D-flat vacuum with the FI term (sum n_j x_j = -T, n_j >= 0, on weights that are singlets of SU(3)_c x SU(2)_L and of the kept factors) with weight on the breaking direction T8 / T15 exists; its sparse support (4-8 weights) has no gauge-invariant term X * prod(vevs) of degree <= 6 passing the literature rules in 82 of the 92 embeddings (10 3-3-1 embeddings have a cubic). The 3-3-1 obstruction is the hypercharge (R1021), not the breaking"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1020", "R930"]
+assumptions = ["D-flatness at Cartan level with single-weight vevs", "F-flatness term by term to degree 6, first field carrying each vev weight"]
+evidence = ["src/strings4d/core_sixtyseven.py::d_flat_breaking", "src/strings4d/core_sixtyseven.py::f_flat_check", "tests/test_core_sixtyseven.py::test_r1022_vacuum_summary", "notes/core-67.md"]
+
+[[result]]
+id = "R1023"
+title = "Hypercharge-preserving vacua of the 17 SU(6) x SU(4) x SU(2) three-family models: with every vev Y-neutral, a Cartan-level D-flat vacuum with FI that breaks SU(4) exists only for the four hypercharges with k_Y = 14/3 and only if the hidden SU(6) is broken too; for k_Y = 8/3, 49/18, 26/9, 19/6, 32/9, 73/18, 97/18 there is none (with SU(6) kept: none at all). The 17 models give identical results"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1021", "R1022"]
+assumptions = ["Cartan-level D-flatness; off-diagonal SU(6) D-terms of the 14/3 vacuum (vev weights differing by SU(6) roots) not checked"]
+evidence = ["src/strings4d/core_sixtyseven.py::d_flat_with_y", "src/strings4d/core_sixtyseven.py::candidate_report", "tests/test_core_sixtyseven.py::test_r1023_r1024_candidates", "notes/core-67.md"]
+
+[[result]]
+id = "R1024"
+title = "The k_Y = 14/3 vacuum (12 vevs): F-flat term by term to degree 6; net index exactly 3 SM families; before masses 6 Q + 3 conj, 4 u^c + 1, 4 d^c + 1, 9 (1,2,-1/2) + 6, 19 e^c-type + 16, and vector-like exotics (3,1,1/6) 9+9, (1,2,0) 24+24, (1,1,1/2) 43+43, (1,2,1) 3+3 (components of the broken SU(6) counted); light after masses (generic coefficients, literature rules): minimal vacuum to degree 6 leaves 3 Q, 3 u^c + 1 pair, 3 d^c + 1 pair, 3 L + 3 Higgs pairs, 3 e^c + 5 pairs and 8 + 17 + 32 + 3 exotic pairs; all 68 Y-neutral vevs to degree 4 leave 3 Q, 3 u^c + 1, 3 d^c + 1, 3 L + one (H_u, H_d) pair, 3 e^c + 2 pairs and 3 + 14 + 31 + 1 fractionally charged exotic pairs. Top Yukawa Q u^c H_u allowed as a cubic (degree 3, no vevs; 12 of 144 multiplet choices)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1023", "R930"]
+assumptions = ["generic O(1) coefficients (mass rank = maximum matching)", "truncation: degree 6 (minimal vacuum) and 4 (all letters); the all-letter column ignores F- and D-flatness of the full set", "which doublet stays light and whether it is the cubic's H_u not computed"]
+evidence = ["src/strings4d/core_sixtyseven.py::mass_analysis", "src/strings4d/core_sixtyseven.py::yukawa", "tests/test_core_sixtyseven.py::test_r1023_r1024_candidates", "notes/core-67.md"]
+
+[[result]]
+id = "R1025"
+title = "Consequences of the k_Y = 14/3 candidate: tree-level sin^2 theta_W = 3/17 at the string scale; with MSSM running alpha_Y^-1 / alpha_2^-1 (SM normalisation) falls from 3.3 at M_Z, so it never reaches 14/3 (would need much light matter with weak charge and little hypercharge); light colour-singlet Q_em = +-1/2 states and Q_em = 1/6 triplets would be stable fractional charges unless heavy at higher order or confined by a remnant of SU(6); SU(4)/SU(3) leptoquarks and the B - L Z' sit at the FI scale (no LHC signal); the 3-3-1 predictions (Z' above ~4 TeV in the most constrained cases, arXiv:2203.02520; exotic J quarks) do not apply since 3-3-1 gives no families"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1021", "R1024"]
+assumptions = ["one-loop MSSM running; the effect of the light exotics on the running not computed"]
+evidence = ["notes/core-67.md"]
+
+[[result]]
+id = "R1026"
+title = "Verdict core-67: the 3-3-1 route is closed in V* (no hypercharge gives three families although the SU(3)_L breaking is D- and F-flat); the SU(4)_c route gives, for the first time in V* inside 6A, exactly three net SM families with a cubic top Yukawa, in 17 SU(6) x SU(4) x SU(2) models, but only k_Y = 14/3 has a Y-preserving vacuum, and its light spectrum (to degree 4-6) carries many vector-like fractionally charged exotics: an open candidate, not a model of our world yet"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1021", "R1022", "R1023", "R1024", "R1025"]
+assumptions = ["the hypotheses of R1021-R1024"]
+evidence = ["notes/core-67.md"]

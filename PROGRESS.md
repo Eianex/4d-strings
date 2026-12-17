@@ -4,6 +4,21 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (cuadragésima novena entrada) · Frente A, parte 4: sobre la red umbral A₅⁴D₄ aparece el grupo del Modelo Estándar, pero sin quarks
+
+**Qué se hizo.** Pusimos el modelo (6A | Z6-II) sobre N(A₅⁴D₄), la red de Niemeier umbral de lambencia 6, con el elemento de la forma 6A del frente B, parte 2. Ese elemento es interno, así que toda forma de extenderlo a los estados de la cuerda equivale a un desplazamiento de fase. Eso permite al motor del frente A, parte 3, calcularlo de forma exacta.
+
+**Qué salió.**
+- **Solo hay tres modelos consistentes (R1130):** U(1)²², SU(2)³ × U(1)¹⁹ y SU(3)² × SU(2) × U(1)¹⁷. Es una enumeración exhaustiva, no un recorrido de muestras. *Código, y Lean para un bloque.*
+- **Los tres son consistentes (R1131–R1134).** Tienen invariancia modular completa (defecto de unos 2·10⁻¹⁵), N = 1, ningún taquión y anomalías canceladas exactamente. En dos de ellos se cumple Green–Schwarz en las 2024 componentes.
+- **La clase con color (R1132–R1133)** tiene SU(3) × SU(3)′ × SU(2) × U(1)¹⁷ sin U(1) anómalo. Por primera vez el sector ⅓ lleva carga no abeliana. Pero el color es vectorial, y la materia quiral neta son 126 singletes y 6 dobletes de SU(2): 3 pares de carga opuesta, con aspecto de pares de Higgs. *Esta lectura es una idea por comprobar.*
+- **El perfil "de color" (6)(6)(3,2,1)(3,2,1) de notas anteriores (R1135):** el color sí es quiral, pero ningún estado lleva color e isospín a la vez. No hay (3,2), así que no hay dobletes de quarks.
+- **Con raíces, D₁ ya no es invariante (R1136).** El mismo automorfismo da (1,1,2) o (6,3,4) puntos fijos según se escriba como desplazamiento o como rotación. El "3 = D₁" de Leech no se traslada, pero D = 4 sobrevive. *Literatura: Kac, Kostant.*
+
+**Qué significa.** Elegir por principio dio una respuesta finita, y apareció un modelo libre de anomalías con el grupo del Modelo Estándar. Pero el color y el isospín vienen de bloques ortogonales de la red, así que no hay quarks. El siguiente paso es poner SU(3) × SU(2) dentro de un mismo bloque SU(6), con el reparto 6 = 3 + 2 + 1.
+
+**Registro:** R1130–R1137. Lean: `FrontA4`.
+
 ## 17 de diciembre de 2026 (cuadragésima octava entrada) · Frente B, parte 7: el mecanismo 24 → 3; el mismo plano ⅓ da D = 4, la quiralidad y las 3 copias
 
 **Qué se hizo.** Buscamos por qué la versión geométrica da 24 familias y la no geométrica (Leech, frente A parte 3) da 3.

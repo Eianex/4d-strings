@@ -1,6 +1,20 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, cuadragésima octava entrada): el mismo detalle que da las 4 dimensiones da también el 3
+## Lo último (17 de diciembre, cuadragésima novena entrada): aparecen las tres fuerzas del Modelo Estándar, pero todavía sin quarks
+
+**El contexto.** El modelo sin geometría de la red de Leech era consistente y daba 3 copias, pero no tenía fuerza fuerte ni débil. Para tenerlas hace falta una red de 24 dimensiones con "raíces". Elegimos la que el moonshine asocia al número 6, llamada A₅⁴D₄.
+
+**Qué hemos hecho.** Hemos encontrado **todas** las versiones consistentes del modelo sobre esa red. Solo hay tres.
+
+**Qué sale.**
+- **Las tres son totalmente consistentes, estables y quirales.** *Comprobado con código.*
+- **Una de ellas tiene exactamente las fuerzas del Modelo Estándar:** la fuerte (SU(3)), la débil (SU(2)) y la electromagnética, más algunas extra.
+- **Pero no hay quarks.** Un quark siente a la vez la fuerza fuerte y la débil. En este modelo, las partículas que sienten la fuerte y las que sienten la débil son siempre distintas, porque las dos fuerzas nacen de piezas separadas de la red.
+- **Aparecen 3 pares de partículas** que podrían hacer de Higgs. Otra vez un 3. *Esta interpretación está por comprobar.*
+
+**Qué viene.** Hacer que las dos fuerzas nazcan de la **misma** pieza de la red, un bloque llamado SU(6), repartido como 6 = 3 + 2 + 1. Curiosamente, es la misma forma que tus fracciones 1/2 + 1/3 + 1/6: un 3 para la fuerza fuerte, un 2 para la débil y un 1 para la electromagnética.
+
+## 17 de diciembre (cuadragésima octava entrada): el mismo detalle que da las 4 dimensiones da también el 3
 
 **El contexto.** Con dimensiones enrolladas salían 24 familias; sin enrollar nada, 3 copias. Queríamos saber por qué.
 

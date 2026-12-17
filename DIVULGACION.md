@@ -1,6 +1,56 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, vigésima novena entrada): el hermano P50a arregla lo que fallaba en P47, pero por separado
+## Lo último (17 de diciembre, trigésima tercera entrada): las cargas "encerradas" tampoco salvan este camino
+
+**El contexto.** Las partículas con cargas fraccionarias, como 1/3 o 1/6 de la del electrón, nunca se han visto sueltas en la naturaleza. Los quarks sí tienen cargas de 1/3 y 2/3, pero siempre van encerrados dentro de protones y neutrones. Un teorema anterior nuestro (R730) dejaba una puerta abierta: algunos modelos con cargas raras serían aceptables si una fuerza "oculta" encerrara esas cargas, igual que la fuerza fuerte encierra los quarks.
+
+**Qué hemos hecho.** Hemos tomado 52 modelos de muestra con un E8 "espectador", una mitad de la cuerda que no participa en el Modelo Estándar. De cada uno hemos calculado la lista completa de partículas y hemos comprobado que todas las cuentas de consistencia, las anomalías, salen a cero.
+
+**Qué sale.** La puerta está cerrada en estos modelos, por dos motivos:
+- ningún grupo oculto encierra las cargas de la manera que haría falta;
+- casi todos tienen cero o un doblete de quarks como el (u, d) de cada familia, cuando harían falta tres.
+
+*Comprobado con código en los 52 modelos de la muestra; la muestra no cubre todos los casos.*
+
+**Qué significa.** Este camino lateral también se cierra. El esfuerzo se concentra en V*, que respeta la regla del 4, y en el problema principal de P47.
+
+## 17 de diciembre (trigésima segunda entrada): el camino E8×E8 sigue cerrado, ahora por razones más sólidas
+
+**El contexto.** En la trigésima entrada descubrimos que la regla de "quién puede interactuar con quién" que usábamos tenía un fallo. Habíamos cerrado un camino entero, el de la cuerda E8×E8, en parte con esa regla. Tocaba comprobar si ese cierre era legítimo.
+
+**Qué hemos hecho.** Hemos repetido los cálculos con la regla correcta. Ese modelo intentaba juntar las tres fuerzas del Modelo Estándar en un grupo mayor, SU(5), pero no había forma de volver a separarlas.
+
+**Qué sale.**
+- **SU(5) sigue sin poder romperse.** Y la razón no depende de ninguna regla de interacciones: ninguno de los 238 campos que podrían "encenderse" en el vacío es capaz de romper SU(5). *Comprobado con código, exacto.*
+- **Las masas del quark top y del charm siguen saliendo casi iguales, y en la naturaleza no lo son.** *Comprobado con código.*
+- **Con la regla correcta, algunas interacciones podrían incluso desaparecer**, y eso dejaría más partículas ligeras sobrantes. El modelo no mejora, empeora.
+
+**Qué significa.** El camino E8×E8 está bien cerrado. Seguimos con V*, que sí respeta la regla del 4.
+
+## 17 de diciembre (trigésima primera entrada): el "puente" V* da como mucho dos familias
+
+**El contexto.** Nuestra regla del 4 elige una forma concreta de enrollar las dimensiones extra, la que llamamos 6A. En la entrada vigésima octava vimos que nuestro mejor modelo, P47, no tiene esa forma, y que solo hay una configuración de la cuerda que sí encaja: V*.
+
+**Qué hemos hecho.** Hemos probado todas las maneras posibles de añadir a V* "líneas de Wilson", unos campos que se enrollan alrededor de las dimensiones extra y rompen la simetría grande en otras más pequeñas, como la del Modelo Estándar, SU(3) × SU(2) × U(1). Las hemos probado todas, sin muestreo. Pasan todos los filtros de consistencia 138 modelos.
+
+**Qué sale.** Ninguno tiene las tres familias de partículas que vemos en la naturaleza: salen como mucho dos. Lo curioso es que, si quitamos la exigencia de la forma 6A en todos los puntos, aparecen 16 modelos con tres familias exactas. Es decir, la regla del 4 y las tres familias se estorban justo en este rincón. *Comprobado con código, recorriendo todos los casos.*
+
+**Qué viene.** Las 16 casi-soluciones son la pista: si se permite que la geometría y las simetrías se mezclen, quizá encajen también con la forma 6A. También queda probar otra forma del espacio interno.
+
+## 17 de diciembre (trigésima entrada): la regla exacta de "quién puede tocarse con quién"
+
+**La idea básica.** En nuestra cuerda, las seis dimensiones extra están enrolladas en tres planos pequeños, y cada partícula lleva una especie de "carga de giro" en cada plano. Dos o más partículas solo pueden interactuar si sus cargas suman lo correcto. Es como una ley de conservación, parecida a la de la carga eléctrica, pero contada "en reloj": en el primer plano se cuenta de 6 en 6, como en un reloj de 6 horas. En el segundo, de 3 en 3, y en el tercero, de 2 en 2.
+
+**Qué hemos hecho.** Hasta ahora usábamos dos versiones de esa ley, y las dos estaban mal: una dejaba pasar demasiadas interacciones y la otra demasiado pocas. Hemos leído los artículos originales y programado la versión correcta. *Comprobado contra la literatura y con código.*
+
+**Qué cambia.**
+- Nuestro mejor modelo, P47, sigue dando bien la masa del quark top y las tres familias.
+- Su problema principal es una partícula pesada que se queda sin masa porque una simetría exacta la protege. Con la regla correcta ese problema es aún más firme: la protección dura hasta interacciones de 15 partículas a la vez. *Demostrado con código.*
+- Su "hermano" P50a parecía arreglar ese problema, pero el arreglo dependía de la regla equivocada y desaparece. *Comprobado con código; confianza media, porque la búsqueda fue aleatoria.*
+
+**Por qué importa.** Saber con precisión qué interacciones permite la cuerda es la base de todo lo demás. Ahora revisamos con la regla buena el camino E8×E8, que habíamos dado por cerrado, por si se reabre alguna puerta.
+
+## 17 de diciembre (vigésima novena entrada): el hermano P50a arregla lo que fallaba en P47, pero por separado
 
 **Buena noticia a medias** (*comprobado por código*). En P50a la simetría escondida que bloqueaba a P47 parece romperse, y eso abre dos
 puertas:

@@ -4,6 +4,80 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (trigésima tercera entrada) · Núcleo, parte 43: la ventana de cargas confinadas tampoco da tres familias en los modelos con E8 espectador
+
+**Qué se hizo.** El teorema R730 deja una ventana: k_Y = 4/3 o 3/2 serían posibles si las cargas fraccionarias quedan confinadas por un grupo oculto, como los quarks dentro de los protones. Aquí construimos el espectro quiral completo, incluidos los estados de las líneas de Wilson, de 52 modelos de muestra con un E8 "espectador" (R764). Todos cancelan sus anomalías; el término de Green–Schwarz cuadra con c = 1/12. Por el camino arreglamos tres fallos de la maquinaria:
+- un desbordamiento de enteros;
+- unas matrices de transformación gigantes en la forma normal de Smith;
+- un peso inicial mal elegido en su(6).
+
+**Qué salió.**
+- **No hay ninguna clase oculta con la carga de centro que pide la ventana** (h_c = 1/12 o 1/24), en ninguno de los tipos B, B′, C ni C′.
+- **Los modelos de tipo B no tienen ni un doblete de quarks (3,2), y los B′ tienen solo uno.** Tres familias son imposibles con cualquier k_Y. La búsqueda exacta de tres familias con cargas confinadas no encuentra nada hasta k_Y = 6.
+- **Los 13 modelos de tipo A tienen todos el mismo espectro**, y ninguna hipercarga con tres familias por debajo de 1.7.
+
+*Comprobado por código en la muestra de 52 modelos.* La muestra no es exhaustiva: cada línea tiene 19 683 modelos y cada uno tarda 5–25 minutos.
+
+**Qué significa.** La ventana de cargas confinadas no rescata el camino del E8 espectador. Si aparece otro punto de nivel 1 con el color y la SU(2) en factores distintos, el filtro barato R730 se aplicará primero.
+
+**Registro:** R780–R784.
+
+## 17 de diciembre de 2026 (trigésima segunda entrada) · Núcleo, parte 60: con la regla correcta, el camino E8×E8 sigue cerrado
+
+**Qué se hizo.** Varios resultados que cerraron el camino E8×E8 Z6-II se calcularon con la regla de acoplamientos vieja, la "H", que la parte 58 mostró incorrecta. Era el caso del punto SU(5)-en-su(6)₁ con k_Y = 5/3, que no se dejaba romper. Los revisamos con la regla correcta. El punto D4+E7+E8 es un orbifold de red y le faltan los datos que necesita la regla exacta: puntos fijos, osciladores y fases γ. Por eso allí usamos dos reglas "envolventes" que permiten todo lo que la regla exacta permite: lo que falta con ellas falta con seguridad.
+
+**Qué salió.**
+- **La SU(5) no se puede romper con ningún valor de vacío de ningún campo, con cualquier regla.** Es pura teoría de grupos: los 238 candidatos son singletes de su(5). *Comprobado por código, exacto.*
+- **Top y charm siguen degenerados.** El acoplamiento del top y la masa vectorial principal son cúbicos no torcidos, así que son seguros; la masa que rompería la degeneración necesita grado ≥ 5. *Comprobado por código.*
+- **Ningún acoplamiento de grado 3 cambia.** La regla correcta puede bajar 266 de las 1108 entradas de las tablas de grados, todas a grados 4–6, y no sube ninguna. Las tablas de dobletes y tripletes no cambian.
+- **Los acoplamientos que podrían desaparecer empeoran el modelo.** De las 10 masas del sector de Higgs, solo 6 son seguras; si fallan las otras 4, quedarían pares ligeros de más.
+- **P50a y P50b conservan sus Yukawas renormalizables:** el top sigue permitido. *Comprobado por código.*
+- **El resto de resultados con la regla vieja no afecta al veredicto D = 4:** la lista completa está en `notes/core-60.md` §9.
+
+**Qué significa.** El cierre del camino E8×E8 no dependía de la regla equivocada: se apoya en teoría de grupos y en acoplamientos seguros. El trabajo vuelve a la línea 6A (V*), ya con la regla correcta desde el principio.
+
+**Registro:** R950–R956.
+
+## 17 de diciembre de 2026 (trigésima primera entrada) · Núcleo, parte 57: V*, el puente dentro de 6A, no da tres familias
+
+**Qué se hizo.** La parte 56 encontró que V* = (0⁷, 1/6, (1/3)⁷, 1/2) es la única clase Spin(32)/Z2 de Z6-II que encaja en la forma 6A, la que da D = 4. Aquí recorrimos todas sus líneas de Wilson discretas sobre el toro SU(3)³: la de orden 3 en el plano SU(3) y todos los pares de orden 2, en forma entera y espinorial, con todas las maneras de subirlas a la red. Cada modelo tuvo que pasar tres filtros:
+- invariancia modular;
+- la forma 6A en los 12 puntos fijos;
+- la cota de energía.
+
+**Qué salió.**
+- **138 modelos** superan los tres filtros, con 17 grupos gauge distintos. Todos están libres de anomalías.
+- **Ninguno tiene tres familias.** Con SU(5) a nivel 1 salen como mucho 2.
+  - Hay 10 lecturas tipo Modelo Estándar, pero todas tienen una sola familia neta de dobletes de quarks, partículas exóticas con carga fraccionaria y una hipercarga anómala.
+  - La SU(5) diagonal de nivel 2 es imposible: no hay los pares de partículas que harían falta para romperla.
+- **El 6A es lo que mata la tercera familia.** Si relajamos el filtro a la cota de energía sola, aparecen 16 modelos SU(7)×SU(7) o SU(7)×SU(6) con exactamente 3 familias de SU(5). Pero solo 6 de sus 12 giros locales son 6A, y su SU(5) no se puede romper.
+
+*Comprobado por código, enumeración exacta.* Supuestos: el toro SU(3)³, líneas discretas, sin mezcla entre geometría y gauge, y la ventana de cargas confinadas sin explorar.
+
+**Qué significa.** Dentro del marco 6A, este puente no lleva a tres familias. Las 16 casi-soluciones son la pista que queda.
+
+**Siguiente paso:** ver si las casi-soluciones se vuelven 6A en todos los puntos cuando la geometría y el gauge se mezclan en puntos con simetría aumentada, y probar otro toro Z6-II (G2×SU(3)×SO(4)).
+
+**Registro:** R920–R925.
+
+## 17 de diciembre de 2026 (trigésima entrada) · Núcleo, partes 58 y 59: la regla correcta de acoplamientos de la cuerda, y lo que cambia en P47 y P50a
+
+**Qué se hizo.** En una cuerda heterótica en orbifold, no todas las combinaciones de partículas pueden acoplarse. Hay reglas de selección, y una de ellas es la conservación de una "carga R" en cada uno de los tres planos internos. Hasta ahora el repositorio usaba dos versiones de esa regla. La versión "H" resultó demasiado permisiva: admitía saltos de carga que la invariancia bajo el giro prohíbe. La versión estricta resultó demasiado exigente. Leímos los artículos originales (arXiv:1107.2137, 1301.2322, 1308.3435). La regla correcta es la conservación de la carga R módulo 6, 3 y 2 en cada plano, con un término extra cuando hay una línea de Wilson en ese plano. Ahora está implementada en `core_fiftyeight.rules_ok_lit`. *Comprobado leyendo la literatura y por código.*
+
+**Qué salió.**
+- **P47.** El bloqueo de P47 se mantiene: la simetría R es exacta hasta el grado 15 y solo puede romperse a partir del grado 16. Este último resultado es un óptimo demostrado con programación entera. Se mantienen:
+  - el acoplamiento de Yukawa del quark top;
+  - los acoplamientos de las tres familias;
+  - el vacío mínimo plano a todos los órdenes;
+  - la necesidad de ajuste fino para separar los dobletes de los tripletes.
+
+  Los vacíos extendidos V9 y V12 dejan de ser planos. El mejor vacío nuevo, V16, da masa a 18 pares de 5+5̄ al orden 6 y a los 20 al orden 9. El 18 es el mejor encontrado, no un máximo demostrado. La separación entre el top y el charm ya no sale dentro de la región plana. *Comprobado por código, salvo los máximos de la búsqueda de vacíos.*
+- **P50a y P50b.** Pierden las ventajas que había encontrado la parte 55. Los vacíos de cancelación dejan de ser válidos, y el vacío V_a, que daba masa a los 11 pares sobrantes, ya no es plano. Ninguno de los tres modelos tiene un vacío controlado en el que la partícula pesada en el adjunto gane masa. *Comprobado por código; en P50a la confianza es media, porque la búsqueda fue aleatoria.*
+
+**Qué significa.** P47 sigue siendo nuestro mejor modelo. Su problema central, una simetría exacta que impide dar masa a esa partícula pesada, ahora está más firme, no menos. Unos 40 resultados antiguos se calcularon con la regla vieja. La parte 60 revisa ahora con la regla correcta el camino E8×E8, que habíamos dado por cerrado.
+
+**Registro:** R930–R936 y R940–R946.
+
 ## 17 de diciembre de 2026 (vigésima novena entrada) · Núcleo, parte 55: P50a arregla los dos fallos de P47, pero en vacíos distintos
 
 - **R900** (*comprobado por código*). Con la regla H del repositorio, en P50a y P50b la simetría R del plano 2 se rompe a grado bajo

@@ -8123,3 +8123,96 @@ date = "2026-12-17"
 depends_on = ["R1010", "R1011", "R1012", "R1013", "R1014", "R1015", "R966"]
 assumptions = ["exact conjugacy in G_A not programmed (common type + fixed-lattice trace are necessary)", "mixing frames analysed only through invariant traces"]
 evidence = ["notes/core-66.md"]
+
+[[result]]
+id = "R1100"
+title = "Fermionic long string: d complex NS fermions permuted cyclically with the lift whose d-th power is -1 have KLT offsets (2k+1)/(2d) and vacuum energy -1/(24d), equal to a d-cycle of bosons; real NS fermions permuted like their bosonic partners (the lift that keeps T_F) give -1/(48 l) for odd l and +1/(24 l) for even l, so a superfield cycle gives -1/(16 l) (odd l) or exactly 0 (even l)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "formal"
+state = "active"
+date = "2026-12-17"
+evidence = ["lean:FourDStrings.FrontA.long_cycle_energy", "lean:FourDStrings.FrontA.superfield_odd_cycle", "tests/test_front_a.py::test_r1100_cycle_energies", "notes/front-a-1.md"]
+
+[[result]]
+id = "R1101"
+title = "The four terms of the original rule as four right-moving fields: 1/24 = transverse boson X, 1/48 = its NS partner psi, 1/72 = a boson on a triple-length string (3-cycle of internal bosons), 1/144 = an NS fermion on a triple-length string; the intercept 1/6 = (1/2)(1/3) is the first mode of that fermion; 1/6 - 2(1/24 + 1/48 + 1/72 + 1/144) = 0"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1100"]
+assumptions = ["light-cone gauge, NS sector of the right-moving N=1 superconformal side"]
+evidence = ["lean:FourDStrings.FrontA.four_terms", "lean:FourDStrings.FrontA.intercept_product", "tests/test_front_a.py::test_r1101_four_fields", "notes/front-a-1.md"]
+
+[[result]]
+id = "R1102"
+title = "Superconformal rule of 4: among all permutations of the 8 transverse right-moving superfields that keep T_F, are even (keep the GSO spinor chirality) and fix at least one superfield, a massless first twisted level occurs only for 1^8 (D=10), 1^2 3^2 (D=4) and 1 7 (D=3), with D-2 = fixed superfields; with the primes 2 and 3 and a non-trivial twist, only 1^2 3^2: D = 4. The odd shape 1^4 4 (D=6) is the only other solution"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1100"]
+assumptions = ["P1 on the right: twisted NS vacuum + lowest mode = 0", "fixed superfields = spacetime (f = 0)", "evenness: an odd permutation exchanges 8_s and 8_c, not a symmetry of the GSO-projected theory"]
+evidence = ["lean:FourDStrings.FrontA.super_rule", "tests/test_front_a.py::test_r1102_super_rule_classification", "notes/front-a-1.md"]
+
+[[result]]
+id = "R1103"
+title = "Heterotic rule of 4: over all 1575 cycle shapes of the 24 left bosons and the even P1 shapes of the 8 right superfields, the balanced pairs (both first twisted levels massless, E_L = E_R, same fixed count D-2) are (1^8 2^8 | 1^8) D=10, (6A = 1^2 2^2 3^2 6^2 | 1^2 3^2) D=4 and (1 2 7 14 | 1 7) D=3; always N_left = 2 N_right, because sigma(2M) = 3 sigma(M) for odd M and 24 = 3 x 8. With primes 2, 3 and a non-trivial right twist the pair is unique: 6A is forced, not chosen"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1102"]
+assumptions = ["P1 on both sides", "fixed strands = spacetime on both sides", "permutation class (H4 of R134) on both sides"]
+evidence = ["lean:FourDStrings.FrontA.sigma_two_mul_odd", "lean:FourDStrings.FrontA.heterotic_uniform", "lean:FourDStrings.FrontA.heterotic_six_a", "tests/test_front_a.py::test_r1103_heterotic_pairs", "notes/front-a-1.md"]
+
+[[result]]
+id = "R1104"
+title = "The twist g = (6A on the 22 left complex fermions | 3^2 on the 6 right triplets (chi, y, w)) of the KLT/ABK N=4 SO(44) model is a KLT boundary vector of order 12: left phases alpha = +-1/2 (2-cycles), 0, +-2/3 (3-cycles), +-1/6, +-1/2, +-5/6 (6-cycles); right: one complex fermion with alpha = 2/3 per triple; E_L = E_R = -1/6; b.b = 8, b.1 = -8, b.S = -8/3; T_F = psi dX + sum chi y w is invariant; the lattice action on (D22 + D6)^+ is a coordinate permutation"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1100", "R1103"]
+assumptions = ["KLT dot-product rules quoted from memory (N b.b = 0 mod 8, N b_i.b_j = 0 mod 4); the original papers are not open access and were not read in full", "doi:10.1016/0550-3213(87)90208-2", "doi:10.1016/0550-3213(87)90372-5"]
+evidence = ["tests/test_front_a.py::test_r1104_klt_vector", "notes/front-a-1.md"]
+
+[[result]]
+id = "R1105"
+title = "Level matching of the Z6 twist (6A | 3^2) holds in every sector g^k after the NS GSO projection: E_L(g^k) - (E_R + lowest fermion mode) lies in (1/N_k)Z, with E_L = -1/6, -1/3, -1/2 and right GSO level 0. The generator is balanced: left alpha_{-1/6} and right lambda_{-1/6} are both massless"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1104"]
+assumptions = ["level matching is necessary; sufficiency for this asymmetric orbifold is argued from Narain-Sarmadi-Vafa, not proven here", "doi:10.1016/0550-3213(87)90228-8"]
+evidence = ["tests/test_front_a.py::test_r1105_level_matching", "notes/front-a-1.md"]
+
+[[result]]
+id = "R1106"
+title = "Physics of the minimal model: untwisted left gauge group SO(4) x U(8) x U(4)^3 (rank 22, dim 118; twisted sectors may enlarge it); the right twist fixes the plane of the two 3-cycle diagonals, so 4D N = 2 (or N = 0 with (-1)^F_s) and the spectrum is vector-like: no chirality. Same conclusion as S7 of leech-spacetime-test"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1104"]
+assumptions = ["the zero mode of the untwisted right plane pairs both 4D chiralities in every sector", "twisted-sector gauge bosons not computed"]
+evidence = ["tests/test_front_a.py::test_r1106_gauge_and_susy", "notes/front-a-1.md"]
+
+[[result]]
+id = "R1107"
+title = "Verdict front A-1: in 4D free-fermion language the rule of 4 lives on the superconformal side. The 8 transverse superfields (the c = 12 consistency count) plus one T_F-preserving symmetry with a massless first twisted level give D in {10, 4, 3}; worldsheet supersymmetry supplies the prime 2, the permutation only the prime 3. This replaces hypothesis C of R134 (the 1/6 + 1/3 channel) by 'the right twist is non-trivial'; P1 and f = 0 remain inputs. The minimal model is consistent at every level checked but non-chiral"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1101", "R1102", "R1103", "R1105", "R1106", "R134"]
+evidence = ["notes/front-a-1.md"]

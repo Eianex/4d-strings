@@ -9658,7 +9658,7 @@ slow_evidence = ["tests/test_front_a_sixth.py::test_r1601_z12_models_are_consist
 
 [[result]]
 id = "R1602"
-title = "The Z12 models are not chiral in quarks: in every one computed (four shortest representatives of P1 and P2 and a scan of the 48 mixed SM-block classes of P1 up to S4, see the note for how many finished) the net number of quark doublets is 0. The (3,2) appears only as a vector-like pair (3,2) + (3bar,2) in the g^6 sector (the Z2 shift sector) and the unbroken group is SU(3) x SU(2) x SU(2) (P1) or SU(3) x SU(2) x SU(3) (P2) times U(1)s. No three-family reading, so no link to the k_Y = 3 reading of front-a-6"
+title = "The Z12 models are not chiral in quarks: in every one computed (four shortest representatives of P1 and P2 and all 48 mixed SM-block classes of P1 up to S4, each with N = 1 and the same net content of 138 singlets) the net number of quark doublets is 0. The (3,2) appears only as a vector-like pair (3,2) + (3bar,2) in the g^6 sector (the Z2 shift sector) and the unbroken group is SU(3) x SU(2) x SU(2) (P1) or SU(3) x SU(2) x SU(3) (P2) times U(1)s. No three-family reading, so no link to the k_Y = 3 reading of front-a-6"
 owner = "opus-5.5-high"
 claim_issue = 605
 status = "numerical"

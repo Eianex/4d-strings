@@ -165,7 +165,8 @@ que no distingue helicidades.
 
 **Barrido.** Para P1 recorremos las 48 clases de bloques MS de paridad mixta (salvo el S₄ que permuta sus
 cuatro entradas fijas). Para cada una completamos con el V más corto que cumple ℤ₁₂ y calculamos el
-espectro exacto (`z12_report`). SCAN_LINE *(Comprobado con código; el barrido fija los otros bloques en la
+espectro exacto (`z12_report`). **Las 48 clases dan lo mismo**: N = 1, grupo SU(3) × SU(2) × SU(2) por
+U(1), Q = 0 y un contenido neto de 138 singletes, sin ningún estado coloreado ni doblete quiral. *(Comprobado con código; el barrido fija los otros bloques en la
 compleción más corta.)*
 
 **Consecuencia.** Ningún modelo ℤ₁₂ calculado tiene tres familias, así que **no hay conexión con la

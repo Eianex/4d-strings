@@ -1,6 +1,22 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, cuadragésima séptima entrada): con geometría salen familias de cuatro en cuatro; sin geometría, de tres
+## Lo último (17 de diciembre, cuadragésima octava entrada): el mismo detalle que da las 4 dimensiones da también el 3
+
+**El contexto.** Con dimensiones enrolladas salían 24 familias; sin enrollar nada, 3 copias. Queríamos saber por qué.
+
+**Qué sale.**
+- **Las 3 copias corresponden exactamente a los 3 puntos que deja quietos el plano que gira 1/3 de vuelta.** Es el mismo plano que hace falta para que la teoría sea consistente en **4 dimensiones**. *Comprobado con código, exacto.*
+- **La diferencia entre izquierda y derecha solo aparece si esos 3 puntos sobreviven.** Sin el plano del 1/3, no hay quiralidad. *Comprobado en los 8 casos posibles.*
+- **El 3 es el mínimo, pero no siempre exacto.** En algún caso sale 6 = 3 × 2, pero el 3 viene siempre de ese plano.
+
+**Qué significa.** Un solo detalle de la estructura, el plano que gira 1/3, explica a la vez tres cosas:
+1. que haya 4 dimensiones;
+2. que la naturaleza distinga izquierda de derecha;
+3. que la materia venga de 3 en 3.
+
+Es justo el tipo de pieza que "explica muchas cosas a la vez". Lo que falta es que aparezcan las fuerzas del Modelo Estándar, y en eso trabaja ahora el frente A.
+
+## 17 de diciembre (cuadragésima séptima entrada): con geometría salen familias de cuatro en cuatro; sin geometría, de tres
 
 **El contexto.** En la versión con geometría, la superficie K3 enrollada, salían 24 familias. Teníamos la esperanza de quedarnos solo con las 3 de los tres puntos especiales.
 

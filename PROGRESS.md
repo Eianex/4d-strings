@@ -4,6 +4,21 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (cuadragésima octava entrada) · Frente B, parte 7: el mecanismo 24 → 3; el mismo plano ⅓ da D = 4, la quiralidad y las 3 copias
+
+**Qué se hizo.** Buscamos por qué la versión geométrica da 24 familias y la no geométrica (Leech, frente A parte 3) da 3.
+
+**Qué salió.**
+- **R1260.** En el modelo quiral de Leech, los 3 estados fundamentales del sector ⅙ están etiquetados exactamente por los 3 puntos fijos del plano derecho que gira ⅓. Es el mismo plano que hace consistente D = 4. Las etiquetas de los otros planos, las direcciones de K3, desaparecen al pegar la red izquierda con la derecha. *Código, exacto.*
+- **R1261.** Las 24 geométricas se reparten como 6 donde el plano ⅓ no gira, más 3 × 6 en sus 3 puntos fijos. En el sector ⅙ hay 12 = 3 × 4 en el modelo geométrico y 3 × 1 en Leech. *El agrupamiento es un argumento físico.*
+- **R1262, fórmula.** El número de copias es D₁ = 12/i, donde 12 = 3 × 4 son los puntos fijos del giro derecho e i mide cómo se pega el plano del espacio-tiempo al resto de la red izquierda. *Código; aritmética en Lean.*
+- **R1263, resultado principal.** El sector ⅙ puede ser quiral si y solo si sobreviven los 3 puntos fijos del plano ⅓, es decir, si 3 divide a D₁. *Comprobado en las 8 clases de plano; Lean demuestra la mitad "orden 2 ⇒ pares".*
+- **R1264.** El 3 exacto no está forzado en general: una clase de N(A₁²⁴) es quiral con 6 = 3 × 2 copias. Las copias quirales son siempre 3 × 2ᵇ: el 3 viene siempre del plano ⅓ y es el mínimo. La clase (2,2,6,6) de N(A₁²⁴) repite exactamente el patrón de Leech y además tiene raíces.
+
+**Qué significa.** El 3 ya no es un número suelto. Un solo plano, el que gira ⅓, da D = 4, hace posible la quiralidad y fija su multiplicidad mínima en 3. Sigue sin aparecer el grupo del Modelo Estándar.
+
+**Registro:** R1260–R1266. Lean: `FrontB7`.
+
 ## 17 de diciembre de 2026 (cuadragésima séptima entrada) · Frente B, parte 6: con E6, las familias del Calabi–Yau van de cuatro en cuatro
 
 **Qué se hizo.** Intentamos construir un fibrado gauge con 3 familias exactas: un triplete localizado y nada en el volumen.

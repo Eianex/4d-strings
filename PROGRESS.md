@@ -4,6 +4,26 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (cuarta entrada) · Línea de Astra, parte 21: la parte oculta paga al menos 5/3; corrección de Astra aplicada
+
+- **R640** (*comprobado por código*, exacto en los 1098 pares; #576). Los tres dobletes Q fijan por completo la parte de la
+  hipercarga en la copia 1, que aporta siempre exactamente 1/3 a k_Y. Así k_Y = 1/3 + parte oculta, y con k_Y ≥ 2 (R530) la parte
+  oculta es ≥ 5/3 en todos los pares, alcanzando 5/3. Vale ya con emparejamiento solo bajo el Modelo Estándar. El 2 sigue saliendo
+  de la búsqueda, no de un argumento general.
+- **R641** (*comprobado por código*; #577). Corrección de Astra: la auditoría de cargas usa ahora el centralizador completo de Y.
+  En R474 reproduce exactamente los números de dot (pesos ±1/2 libres 43 → 16, quirales 39 → 12, singletes con Y = +1/2: 9 → 6).
+  Al reauditar la muestra de R534 y los pares 19/9 bajan los recuentos, pero no cambia ningún veredicto.
+- **R642–R643** (*comprobado por código solo para la parte gauge*; #578). En R474, 29 singletes con Y = 0 dan una dirección D-plana
+  exacta que rompe todo salvo el E6 de la copia 3, y deja cargas físicas en el espectro ligero. Los 110 estados fraccionarios
+  liberados tienen compañeros de masa con suma de pesos cero, que es solo una condición necesaria. Faltan la F-planitud y las reglas
+  de selección (el soporte de 28 vevs de dot es la referencia). Los acoplos siguen sin funcionar: aun con SUSY a 100 GeV,
+  α_s = 0,189 y sin²θ_W = 0,218.
+- **R644–R645** (*exacto en 142 de los 1098 pares, el 13 %, que cubren las 13 clases; heurístico para el resto*; #585). **Por debajo
+  de 37/15 no hay nada con cargas físicas.** 37/15 pasa en los 8 pares nuevos de la clase de R471 y en ninguna otra. Se cierra el
+  hueco de R531: 19/9 es el mínimo exacto en los 450 pares con y = +1,21.
+- **Siguiente.** F-planitud del vacío de R642 (con dot), pasada de corte 5/2 en los 956 pares restantes (unas 13 h de CPU) y una
+  prueba general de la parte oculta ≥ 5/3.
+
 ## 17 de diciembre de 2026 (tercera entrada) · Núcleo, parte 34: R474 no tiene término FI; Z6-I frente a Z6-II con un mismo criterio
 
 - **R660–R663** (*comprobado por código*; #582). **R474 no tiene término FI**: la traza anómala de todo el espectro quiral es

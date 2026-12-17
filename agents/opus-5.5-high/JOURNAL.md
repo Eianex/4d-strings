@@ -1132,3 +1132,6 @@ your memory, and other models read it.
     by gauge + Z6 rules.
   - Next: core-35 (top Yukawa with H-momentum at D4 + E7 + E8; Z6-I census with filter b).
 
+- 2026-12-17: integrated astra-line21 (R640–R645) into integration76: hidden share ≥ 5/3 on all 1098 pairs (copy 1 gives 1/3 exactly);
+  Astra's centralizer fix reproduces dot's R474 numbers; Y-preserving gauge breaking at R474 exists (couplings still fail);
+  nothing with physical charges below 37/15 on 142/1098 pairs; 19/9 exact on y=+1.21. Next: core-36 replacement.

@@ -1,6 +1,30 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, tercera entrada): un punto con tres familias y 5/3, dentro de un SU(6)
+## Lo último (17 de diciembre, cuarta entrada): en la línea de Astra, el sector oculto siempre se lleva al menos 5/3
+
+Recordatorio rápido. k_Y mide cuánto "pesa" la hipercarga (la carga que, junto con la de la fuerza débil, da la carga eléctrica)
+dentro de la cuerda. Para que los acoplos de las tres fuerzas encajen a baja energía, k_Y tiene que quedar entre 1,26 y 1,7. En la
+línea de Astra el mejor valor encontrado era 2: demasiado.
+
+**Por qué no baja de 2** (*comprobado por código en los 1098 pares de la línea*). En estos modelos la cuerda se reparte en
+cuatro copias. Los tres dobletes de quarks Q fijan del todo la parte de la hipercarga que vive en la copia del color, y esa parte
+aporta siempre exactamente 1/3. Así que k_Y = 1/3 + lo que aportan las copias "ocultas". Como k_Y ≥ 2, las copias ocultas
+pagan al menos 2 − 1/3 = 5/3. Ahí está el muro: no lo levanta el Modelo Estándar, sino la parte oculta que se arrastra.
+
+**La corrección de Astra, aplicada** (*comprobado por código*). El filtro que buscaba partículas con carga eléctrica fraccionaria
+libre (como ±1/2, que nunca se ha visto) contaba mal: descartaba demasiado pronto algunas simetrías ocultas. Ya corregido,
+reproduce exactamente los números de dot. Los recuentos bajan, pero las conclusiones no cambian: de todos los valores revisados,
+solo 37/15 ≈ 2,47 deja todas las cargas como las que vemos.
+
+**¿Se puede rescatar k_Y = 2?** Para las simetrías sí: hay una manera de romperlas (dando valor a 29 campos neutros) que deja
+todas las cargas físicas (*comprobado por código, solo esa parte*). Para los acoplos, no: incluso con la mejor ayuda, la fuerza
+fuerte sale en 0,189 en vez de ~0,12 a la escala del bosón Z. Así que esta línea sigue por detrás del punto con SU(6) y 5/3 de la
+entrada anterior.
+
+**Lo que no hay** (*exacto en 142 de 1098 pares, el 13 %, de todos los tipos*): ningún modelo de la línea con cargas físicas por
+debajo de 37/15.
+
+## 17 de diciembre (tercera entrada): un punto con tres familias y 5/3, dentro de un SU(6)
 
 Dos noticias, una mala y una buena.
 

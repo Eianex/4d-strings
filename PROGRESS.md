@@ -4,6 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (octava entrada) · Núcleo, parte 35: el acoplo del top sale de orden uno (y_t = g); censo justo de Z6-I
+
+- **R670–R672** (*comprobado por código*; #587). En D4 + E7 + E8 con su(6)₁, los 528 acoplos cúbicos no torcidos permitidos son
+  todos no nulos y solo toman cuatro valores de teoría de grupos (1/√3, √(2/3), 1 y 2/√3, en unidades de g). La regla de momento H
+  deja 36 de los 72 tripletes Q u^c H_u de core-34, todos con **fuerza exactamente g**: el top sale con un acoplo de orden uno, como el
+  medido. Los acoplos entre las tres familias quirales (todas en el plano 2) quedan prohibidos; la copia vectorial del plano 1
+  permanece ligera y transmite el acoplo. Pega: la matriz de masas tipo up tiene rango 2 a nivel cúbico, y el charm podría salir tan
+  pesado como el top si el Higgs ligero no apunta bien; eso depende del vacío.
+- **R673** (*solo reglas de selección*; #588). Los acoplos down y de leptones también son cúbicos con fuerza g si d^c y L ligeros
+  son no torcidos, y de grado ≥ 5 si son torcidos. Con vevs genéricos no sobrevive ningún par de Higgs ligero: el problema
+  doblete–triplete, abierto.
+- **R674** (*comprobado por código*; #595). Censo completo de Z6-I: 8977 planos × 163 rectas → 95 clases, 15 con color de nivel 1.
+  Dos clases su(7)₁ nuevas llegan a 5/3 para Q + u^c, pero ese mínimo no lo alcanza una hipercarga real; exigiendo cargas libres
+  enteras, el mejor Z6-I es **17/3 ≈ 5,7**.
+- **R675** (*idea con apoyo de código*; #596; supera a R665). Con las condiciones "suelo alcanzado" y "sin cargas fraccionarias
+  libres", **Z6-II da 5/3 y Z6-I ≥ 17/3** con presupuesto 1,7. Preferencia bajo supuestos explícitos (nivel 1, cotas del censo, un
+  representante por firma, primer marco consistente), no una derivación de D = 4.
+
 ## 17 de diciembre de 2026 (séptima entrada) · Núcleo, parte 32: en todo punto con color de nivel 1, lo mejor es 5/3 dentro de un SU(5) que los vevs no pueden romper
 
 - **R620** (*comprobado por código*). Barrido del suelo exacto de k_Y con tres familias (filtro u^c primero): 606 lecturas en 41

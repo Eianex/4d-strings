@@ -5462,8 +5462,10 @@ title = "Verdict of the common criterion: both twists give three Q and three u^c
 owner = "opus-5.5-high"
 claim_issue = 583
 status = "heuristic"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
+superseded_by = "R675"
+reason = "the full Z6-I census (R674) has two su(7)_1 classes with Q + u^c floor 5/3, so (b) as stated does not separate the twists; the preference survives only with an attained floor and integer free charges (R675)"
 depends_on = ["R664"]
 assumptions = ["budget k_Y <= 1.7", "Z6-I sampled at 2 points only (census beyond the core-22 bounds not computed)", "the 5/3 point still lacks a vacuum breaking su(6) to the SM"]
 evidence = ["notes/core-34.md"]
@@ -5720,3 +5722,74 @@ date = "2026-12-17"
 depends_on = ["R520"]
 assumptions = ["chi-free spectrum of core-30 (core30_trinification.json)"]
 evidence = ["notes/core-32.md", "tests/test_core_thirtytwo.py::test_r625_su6_net_content", "tests/test_core_thirtytwo.py::test_r621_spectrum_anomaly_free"]
+[[result]]
+id = "R670"
+title = "D4+E7+E8 point with the untwisted planes: the rebuilt chi-free spectrum is identical to core30_trinification.json (untwisted planes 68 + 71 + 63, every untwisted weight once per plane); the exact untwisted cubic B(X1,[X2,X3]) of the left current algebra (invariance checked to 8e-15), normalised frame-independently with the dual states of weight -w, is non-zero on all 528 U1 U2 U3 triples with weights summing to zero, |y|/g in {1/sqrt3, sqrt(2/3), 1, 2/sqrt3}"
+owner = "opus-5.5-high"
+claim_issue = 587
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R664"]
+assumptions = ["untwisted cubic = g times the structure constant of the left current algebra (DFMS)", "floating point coefficients, error ~1e-14"]
+evidence = ["notes/core-35.md", "scripts/core35_tri_planes.py", "tests/test_core_thirtyfive.py::test_r670_planes_and_untwisted_couplings", "tests/test_core_thirtyfive.py::test_r670_r_b_cubic_rule"]
+
+[[result]]
+id = "R671"
+title = "Top Yukawa at the three-family k_Y = 5/3 point (su(6)_1 embedding, conj reading, five-type floor minimiser): of core-34's 72 gauge + Z6 triples Q u^c H_u, 36 pass the exact H-momentum rule, all U1 U2 U3 (Q(U1) u^c(U2) or Q(U2) u^c(U1), H_u(U3)) with |y| = g exactly; the 36 U2 U2 U2 couplings among the three chiral families (plane 2) are forbidden by H-momentum"
+owner = "opus-5.5-high"
+claim_issue = 587
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R670", "R664"]
+assumptions = ["selection rules of arXiv:1107.2137 (gauge, Z6, H-momentum)", "the su(6) -> SM vacuum (core-32) is not fixed"]
+evidence = ["notes/core-35.md", "scripts/core35_yukawa.py", "tests/test_core_thirtyfive.py::test_r671_where_the_families_live", "tests/test_core_thirtyfive.py::test_r671_top_yukawa_is_untwisted_and_equal_to_g"]
+
+[[result]]
+id = "R672"
+title = "Mixings at the 5/3 point: the vector-like Qbar, ubar, ebar (plane 1) marry the plane-2 copies at degree 3 and the plane-1 copy only at degree 5 (SM-singlet Y = 0 insertions, <= 3), so Q1, u1, e1 stay light (mixing O(eps^2)) and the cubic top Yukawa y = g reaches the light families; the cubic up-type mass matrix g [[0, P_u h], [P_Q h, 0]] has rank 2, the third entry needs degree 6 (Q2 u2 H_u(theta^2), rules H and R)"
+owner = "opus-5.5-high"
+claim_issue = 587
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R671"]
+assumptions = ["selection rules only, up to 3 singlet insertions", "tropical counting: generic coefficients, all vevs of the same order eps", "a light H_u with components in the plane-3 copies"]
+evidence = ["notes/core-35.md", "tests/test_core_thirtyfive.py::test_r672_vector_like_masses_keep_plane_one_light", "tests/test_core_thirtyfive.py::test_r672_plane_two_families_need_degree_six"]
+
+[[result]]
+id = "R673"
+title = "Down and lepton Yukawas at the 5/3 point: cubic U1 U2 U3 with y = g (Q or e^c from plane 2, d^c/L and H_d from planes 1 and 3; 72 and 24 weight triples) if the light d^c, L are untwisted, degree 5 (H rule) or >= 6 (R rule) if twisted; which 3 of the 13 stay light is vacuum-dependent (10 barred states married at degree 3, tied optima); the H_u - L and dbar - d^c degree tables are identical: no light Higgs pair for generic vevs (doublet-triplet problem)"
+owner = "opus-5.5-high"
+claim_issue = 588
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R671"]
+assumptions = ["selection rules only, up to 3 singlet insertions", "space-group rule and twisted coefficients not checked"]
+evidence = ["notes/core-35.md", "tests/test_core_thirtyfive.py::test_r673_down_and_lepton_cubics", "tests/test_core_thirtyfive.py::test_r673_twisted_yukawas_and_doublet_triplet"]
+
+[[result]]
+id = "R674"
+title = "Z6-I census beyond the core-22 bounds: 8977 B6 planes (norms -2, -4, -6, majorant <= 12, |ip| <= 2) x 163 B3 lines (A2(-k), k <= 4, majorant <= 16), 189 x 25 block signatures, 4725 root systems, 95 classes, 15 with a level-1 colour, all frozen at a consistent frame; Q + u^c floor (criterion b) on 16 readings: best 5/3 at two new su(7)_1 classes (A1^6+D4+E8 det 768, A3^3+D4+E8 det 48; colour and su(2)_L inside su(7)_1) but not attained (indices 0 at the minimiser); with integer charges for free colour singlets these give 116/3 and the census best is 17/3; controls reproduce core-34 (1289/579, 1843/762, 401/192, 131/12)"
+owner = "opus-5.5-high"
+claim_issue = 595
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R440", "R664"]
+assumptions = ["one plane/line representative per block signature (same short glue-class data, hence same root count)", "first consistent frame per class (integer counts, central t_A, no cubic anomaly)", "quantisation 'leptons': hidden-singlet colour singlets need integer charge, complete below 40"]
+evidence = ["notes/core-35.md", "scripts/core35_z6i_census.py", "tests/test_core_thirtyfive.py::test_r674_z6i_census_summary", "tests/test_core_thirtyfive.py::test_r674_new_z6i_su7_point_floor_and_quantisation", "tests/test_core_thirtyfive.py::test_r674_z6ii_point_keeps_five_thirds_with_quantisation"]
+
+[[result]]
+id = "R675"
+title = "Z6-I vs Z6-II verdict with the full Z6-I census: criterion (b) as stated no longer separates (both reach 5/3); with the floor attained and no free fractional charges, Z6-II su(6)_1 = 5/3 (all five indices 3) against Z6-I >= 17/3 on all 15 level-1-colour classes; (c) does not separate. A phenomenological preference under explicit assumptions, not a selection and not a derivation of D = 4"
+owner = "opus-5.5-high"
+claim_issue = 596
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R674", "R671", "R681"]
+assumptions = ["level-1 colour and su(2)_L", "census bounds of R674", "budget k_Y <= 1.7", "the Z6-II point still lacks an su(6) -> SM vacuum (core-32) and fails one-loop couplings without thresholds (R684)"]
+evidence = ["notes/core-35.md"]

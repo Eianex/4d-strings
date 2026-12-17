@@ -1,6 +1,22 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, séptima entrada): el 5/3 siempre llega envuelto en un SU(5)
+## Lo último (17 de diciembre, octava entrada): el quark top sale con el peso correcto
+
+El quark top es la partícula más pesada que conocemos: unas 173 veces la masa del protón. Su masa sale de un acoplo con el Higgs
+de intensidad casi 1, mucho mayor que la de cualquier otra partícula. Un modelo que no dé un acoplo así no sirve.
+
+**En nuestro mejor candidato sale justo eso** (*comprobado por código*). El acoplo del top resulta ser exactamente igual a la
+intensidad de las fuerzas en la cuerda, g. Es decir, de orden uno, como se mide. No hace falta ningún ajuste fino: sale de la
+propia geometría de la cuerda.
+
+**El aviso.** El mismo mecanismo podría dar también al quark charm una masa parecida a la del top, cuando en la realidad es unas 130
+veces más ligero. Depende de en qué dirección "apunte" el Higgs ligero, y eso lo decide el vacío, que aún no tenemos.
+
+**La comparación justa entre los dos giros** (*comprobado por código*). Revisando a fondo el otro giro compatible con 4 dimensiones
+(Z6-I), su mejor valor con cargas eléctricas como las que vemos es k_Y = 17/3 ≈ 5,7, muy lejos del margen (hasta 1,7). Nuestro giro
+(Z6-II) da 5/3. Es una preferencia clara bajo supuestos concretos, no una prueba.
+
+## 17 de diciembre (séptima entrada): el 5/3 siempre llega envuelto en un SU(5)
 
 Un agente ha repasado todos los puntos que sabemos calcular (41 puntos, 606 maneras de colocar el Modelo Estándar) buscando el
 valor más bajo de k_Y con tres familias (*comprobado por código*).

@@ -5591,3 +5591,58 @@ date = "2026-12-17"
 depends_on = ["R682", "R643"]
 assumptions = ["one loop, leading log, Kaplunovsky relation, Delta_i = 0", "extras degenerate at one scale; one light Higgs pair (SUSY) or doublet (non-SUSY) assumed from the vector-like sector", "hidden confinement effects on the running ignored"]
 evidence = ["tests/test_astra_line22.py::test_r684_couplings", "scripts/astra_line22.py", "notes/astra-line22.md"]
+
+[[result]]
+id = "R690"
+title = "DKL N = 2 coefficients at the su(6)_1 k_Y = 5/3 point (Z6-II D4+E7+E8): for colour, SU(2)_L and the unit-normalised Y alike, b^{<g^2>} = 3 (untwisted) + 9 (twisted) = 12 (B2 plane, weight 1/2) and b^{<g^3>} = -12 + 0 = -12 (B3 plane, weight 1/3); the adjoint trace over all 412 currents is 30 = h^v(E8) for each (the SM generators lie in the E8 summand; under g^2 E8 -> su(9), under g^3 E8 -> e7 + su(2))"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R522", "R664"]
+assumptions = ["core-26 N = 2 trace formula (vector -2 T, untwisted hypers from sigma^k eigenspaces, twisted hypers from the unprojected theta^k ground states)", "chi-free point machinery of core_trinification; the rebuilt spectrum reproduces the frozen 403 weights exactly", "traces rounded to rationals with error < 1e-6", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line23.py::test_r690_n2_coefficients_frozen", "scripts/astra_line23.py", "notes/astra-line23.md"]
+
+[[result]]
+id = "R691"
+title = "The exact three-family k_Y = 5/3 hypercharge of the su(6)_1 point lies entirely inside su(6)_1: its K-norm projection is 5/3 on su(6) and 0 on each of the five other g0 factors (the SU(5) hypercharge inside su(6)), so colour, SU(2)_L and Y sit in one simple level-1 factor (a level-1 SU(5)-type string GUT)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R664"]
+assumptions = ["the minimiser of core_thirty.floor at the su(6) embedding (CP-conjugate reading)", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line23.py::test_r691_y_inside_su6", "notes/astra-line23.md"]
+
+[[result]]
+id = "R692"
+title = "At the su(6)_1 point the moduli-dependent string thresholds are universal: (Delta_2 - Delta_Y, Delta_3 - Delta_2) = (0, 0) for every T_2, T_3, U_3 (checked on 60 moduli points, self-dual to Im T = 40), with or without spacetime SUSY; by the Killing-form argument the moduli-independent part is universal too while su(6) is unbroken at the string level. The needed (3.24, 1.73) cannot come from string thresholds at any moduli: not a wrong sign, the non-universal part vanishes by symmetry"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R690", "R691"]
+assumptions = ["moduli part: DKL with the fixed planes as (2,2) tori, Wilson-line moduli frozen (numerical)", "constant N = 1 part: group-theory argument (every massive level is an su(6) representation), not computed"]
+evidence = ["tests/test_astra_line23.py::test_r692_thresholds_universal_everywhere", "notes/astra-line23.md"]
+
+[[result]]
+id = "R693"
+title = "Thresholds the data need at M_string = g 5.27e17 GeV (one loop, Delta_Y = 0 convention): with SUSY (MSSM above 1 TeV) (Delta_2 - Delta_Y, Delta_3 - Delta_2)/4pi = (3.24, 1.73); without spacetime SUSY (SM, one Higgs) (11.93, 0.71). A universal threshold, all the moduli can give here, barely moves the prediction (Delta/4pi = -40: sin^2 theta_W 0.2155 -> 0.2177, alpha_s 0.210 -> 0.187)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R684", "R692"]
+assumptions = ["one loop, leading log, Kaplunovsky relation", "Green-Schwarz part of a universal threshold not computed"]
+evidence = ["tests/test_astra_line23.py::test_r693_requirements", "scripts/astra_line23.py", "notes/astra-line23.md"]
+
+[[result]]
+id = "R694"
+title = "Since Y, colour and SU(2)_L lie in su(6)_1, the couplings unify (k_Y = 5/3) at the su(6) -> SM breaking scale v, not at M_string: with SUSY (MSSM above 1 TeV) v = 1.4-2.1e16 GeV gives sin^2 theta_W and alpha_s within 3% (v = 1.5e16: 0.2296, 0.116), within 10% for v = 0.8-3.2e16; between v and M_string only alpha_6 runs, b_6 = -18 + 19 = +1 on the frozen chiral content, alpha_string^-1 = 25.4, M_string = 3.7e17 GeV (v/M_string ~ 0.03). Without spacetime SUSY no 5% window (sin^2 fitted at v = 1e13 GeV gives alpha_s = 0.071; 10% compromise at 3.4-6.2e14 GeV)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R691", "R693"]
+assumptions = ["one loop, leading log, su(6) breaking threshold at a single scale v", "MSSM (or SM) content below v; the 4 x (5 + 5bar) extras of R682 heavy", "net chiral content only for b_6 (massless vector-like pairs would raise it)", "the existence of a D- and F-flat su(6)_1 -> SM vacuum at v ~ 0.03 M_string is NOT shown (core-32)"]
+evidence = ["tests/test_astra_line23.py::test_r694_su6_breaking_scale", "tests/test_astra_line23.py::test_frozen_analysis_matches", "notes/astra-line23.md"]

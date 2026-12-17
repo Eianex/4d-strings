@@ -9617,3 +9617,87 @@ date = "2026-12-17"
 depends_on = ["R1300", "R1301", "R1302", "R1303", "R1304", "R1305"]
 assumptions = ["reading of R1300-R1305"]
 evidence = ["notes/front-b-11.md"]
+
+[[result]]
+id = "R1310"
+title = "Front B-12: in the Leech (6A | Z6-II) model the translation T_w by delta_w = (0; w), w in A2* \\ A2 (a fixed-point vector of the 1/3 rotation of the right A2 torus, no left component), is an order-3 symmetry commuting with every lift of theta and with the shift ((1 - theta) delta_w in Gamma, 3 delta_w in Gamma, delta_w not in Gamma; the lift's cocycle phases cancel because T_w is diagonal in momenta). It is anomaly free: its own twisted sector has spin -1/3 (3 x spin integral), and theta^k T_{jw} (3 not dividing k) is conjugate to theta^k by a real translation, so the mixed Z3 x Z3 class vanishes"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1260", "R1302"]
+assumptions = ["lattice statements checked by code in both Leech plane classes; anomaly freedom uses the type I/II classification of abelian 3-cocycles (de Wild Propitius, hep-th/9511195) and the detection of the mixed class on the diagonal subgroups, a physical argument"]
+evidence = ["tests/test_front_b12.py::test_r1310_fixed_point_translation_commutes_with_theta", "notes/front-b-12.md"]
+
+[[result]]
+id = "R1311"
+title = "Front B-12 Heisenberg structure of the Leech twisted sectors: with Lepowsky's commutator c_k(q, q') = -<(1 - theta^k)^{-1} q, q'> on Gamma_k = Gamma ∩ (Gamma^{theta^k})^perp, |Gamma_k / rad| = D_k^2 = 9, 9, 4 (chiral class) and 1, 1, 4 (non-chiral class). A theta-commuting translation T_delta acts on the theta^k sector as e_q with q = -(1 - theta^k) delta, so it has zero trace on the whole sector iff <delta, q'> is not an integer for some q' in Gamma_k (the rotation-frame dual of the H^1 criterion of R1300). In the 1/6 and 1/3 sectors theta acts trivially on A_k and the translations generate all of A_k, so theta acts as a scalar on each ground space: the projection keeps whole Heisenberg multiplets and no lift phase (R1136) is needed for the family question"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1260", "R1310"]
+assumptions = ["the commutator formula is Lepowsky's (PNAS 82 (1985) 8295), checked here only through the six D_k^2 values; 'theta acts as a scalar' also uses that all translations are symmetries (R1310)"]
+evidence = ["tests/test_front_b12.py::test_r1311_heisenberg_commutator_reproduces_the_degeneracies", "tests/test_front_b12.py::test_r1311_lift_phases_are_not_needed", "notes/front-b-12.md"]
+
+[[result]]
+id = "R1312"
+title = "Front B-12: the rotation-frame conjecture of R1302 holds on Leech. The family Z3 is T_w, the cyclic permutation of the three fixed points of the 1/3 plane: by R1311 it is free exactly when the A2 projection of Gamma_k reaches A2* \\ A2, i.e. when the 1/3-plane fixed points survive the glue (front-b-7's A2 image). Chiral class: free on k = 1, 2 (4, 5), not on k = 3; it permutes the D_1 = 3 copies of the 27 and the D_2 = 3 ground states with equal U(1)^6 charges. Non-chiral class: never free (D_1 = 1). Geometric A2 torus (E of K3 x T2): the same 3-cycle on the fixed points of R and R^2. With R1263 (eight of eight classes): chiral iff the family Z3 acts freely, so the net chirality comes in multiples of 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1263", "R1302", "R1310", "R1311"]
+assumptions = ["checked on the two Leech plane classes; the identification with the geometric Z3 of K3 x T2 is a physical argument; the gauge-type tau of N(A5^4 D4) in its rotation frame is not checked here"]
+evidence = ["tests/test_front_b12.py::test_r1312_family_z3_is_free_exactly_when_the_third_plane_survives", "tests/test_front_b12.py::test_r1312_geometric_picture_is_the_same_cyclic_permutation", "notes/front-b-12.md"]
+
+[[result]]
+id = "R1313"
+title = "Front B-12 Yukawa channels of the chiral Leech model with left charge conservation, twist selection and the right-moving H-momentum rule (fermions in the -1/2 picture with equal light-cone helicity, boson in the -1 picture, internal weights summing to zero): the superpotential types (1/6, 1/6, 2/3) and (1/6, 1/3, 1/2) are allowed and (1/3, 1/3, 1/3) is forbidden. The 1/3 sector has 12 massless momenta (norm 2/3), none theta-fixed (vector-like orbits, so the holomorphic Higgs exists); 48 ordered (24 unordered) family charge pairs couple to a 2/3-sector Higgs, all at <p1, p2> = -1/6 (Hamming distance 3 in the (3,3,3) pattern), through 6 Higgs charges with 4 pairs each; 24 of the 27 family charges take part; the (1/6, 1/3, 1/2) type has 42 channels, all with vector-like partners"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1312"]
+assumptions = ["one non-zero shift coset (all eight are equivalent for the g-sector pattern, z6ii-chirality R2); counts of charge channels, not of coupling values; the theta projection of the vector-like orbits keeps both chiralities (z6ii-chirality T3)"]
+evidence = ["tests/test_front_b12.py::test_r1313_yukawa_channels_with_right_mover_rules", "notes/front-b-12.md"]
+
+[[result]]
+id = "R1314"
+title = "Front B-12 family structure of the Leech Yukawas (translation type = Delta(27)): families and the 2/3-sector Higgs are triplets of the order-27 Heisenberg group with central characters adding to zero, so each charge channel has exactly 3 independent couplings y0, y1, y2 (non-central translations have zero trace; central ones reduce mod Gamma to theta-fixed translations, i.e. to U(1)^6 phases, which are 1 by charge conservation: 27/9 = 3). Textures: Higgs vev at one fixed point gives M = permutation x diag(y0, y1, y2), one mass per coupling, permutation mixing; a T_w-invariant vev gives a circulant M with masses |y0 + y1 w^j + y2 w^2j|, rank one iff y0 = y1 = y2 (democratic). Contrast with the gauge type (R1305): one orbit per triple"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1311", "R1313", "R1305"]
+assumptions = ["the invariant count and the matrix algebra are checked by code; the reduction of central translations to charge phases is a physical argument using |A_1| = |Gamma_1/rad| (code); the offset s of the Z-type rule (f1 + f2 + f3 = s mod 3) is not computed"]
+evidence = ["tests/test_front_b12.py::test_r1314_heisenberg_invariants_and_textures", "notes/front-b-12.md"]
+
+[[result]]
+id = "R1315"
+title = "Front B-12 reading: a rank-one leading Yukawa (one heavy family) arises either from a Higgs vev at one fixed point with one dominant coupling (geometric regime: same-fixed-point couplings O(1), others suppressed by worldsheet instantons; two light families degenerate at leading order if a reflection sets y1 = y2; no hierarchy is guaranteed if the Z-rule offset s is non-zero) or from a symmetric vev with near-democratic couplings. In Leech (no E-torus modulus) the y_j are fixed numbers not computed here, so whether the texture is hierarchical is open"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1314"]
+assumptions = ["instanton suppression of distinct-fixed-point couplings is standard for symmetric orbifolds (Hamidi-Vafa 1987; Dixon-Friedan-Martinec-Shenker 1987), quoted from memory; its asymmetric analogue is not checked"]
+evidence = ["notes/front-b-12.md"]
+
+[[result]]
+id = "R1316"
+title = "Front B-12 bigger picture: one object, the fixed-point group A2*/A2 = Z3 of the 1/3 plane (quadratic form q(w) = 1/3), carries D = 4 (the single 1/3-plane allowed by level matching, R1234), chirality (chiral iff it survives the glue, R1263) and the family Z3 (its translation T_w, free exactly then, R1312), and its Heisenberg group fixes three couplings per Yukawa channel (R1314). Idea to check: the T_w defect has spin -1/3, the mandate's 1/3 as an internal conformal spin that generates the families. The Mukai/M24 reading of this Z3 is not studied"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1234", "R1263", "R1312", "R1314"]
+assumptions = ["the pieces are checked by code on Leech (and R1263 on eight plane classes); no general proof of R1263; the spin -1/3 link is a conjecture"]
+evidence = ["notes/front-b-12.md"]

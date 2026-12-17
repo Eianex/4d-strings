@@ -4,6 +4,21 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (vigésima sexta entrada) · Núcleo, parte 50: P47 no es el único; dos modelos nuevos de tres familias (P50a, P50b)
+
+- **R850** (*comprobado por código, exhaustivo*). Hay exactamente 75 desplazamientos Z6-II inequivalentes de Spin(32)/Z2 (51 enteros,
+  24 espinoriales); core-47 solo cubría 17 clases. Sin líneas de Wilson, toda diagonal tiene n(15) = −1.
+- **R851–R853** (*comprobado por código*). La etapa w3w2b termina (565 modelos, ninguno de tres familias). Barrido completo de las
+  estructuras con número impar de familias y sin 15: 7379 modelos, todos invariantes modulares y sin anomalías no abelianas; tres familias
+  solo con una línea de Wilson espinorial de orden 2.
+- **R854–R855** (*comprobado por código*). Los 53 modelos de tres familias son **tres espectros distintos**: P47 (46 copias), **P50a**
+  (SU(5)² × SU(2) × U(1)⁷; vectoriales 10(5 + 5̄) + 1(10 + 1̄0) + 24, la mitad que P47) y **P50b** (SU(5)² × SU(3) × U(1)⁶; 17(5 + 5̄) +
+  2(10 + 1̄0) + 24). Ambos pasan todos los criterios: tres familias exactas sin exóticos, sin cargas fraccionarias libres, k_Y = 10/3, un 24
+  físico con FI cancelable, Yukawas top y down permitidos.
+- **R856** (*a un lazo, coeficientes de orden uno*). Sin SUSY y con masas ligadas al vacío: P50a falla un 23,2 %, P50b un 18,0 % (P47
+  17,1 %). Con SUSY, los tres al 0,13 %. **Ninguno mejora la unificación sin SUSY** sin un Q ligero ajustado.
+- **Siguiente.** El tratamiento de vacío de core-48 para P50a (el más barato), comprobando si tiene la simetría R oculta de P47 (R860).
+
 ## 17 de diciembre de 2026 (vigésima quinta entrada) · Núcleo, parte 53: P47 no da un Q ligero de forma natural; si existiera, se mezclaría con el top
 
 - **R881** (*comprobado por código, aritmética exacta*). Ninguna regla de P47 (gauge, Z6, momento H, γ, grupo espacial, simetría R del

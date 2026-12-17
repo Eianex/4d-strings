@@ -1,6 +1,19 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, vigésima quinta entrada): el quark ligero no sale solo
+## Lo último (17 de diciembre, vigésima sexta entrada): P47 tiene dos hermanos
+
+Hemos repasado **todas** las formas posibles de aplicar el giro Z6-II a la cuerda SO(32) (75 tipos distintos) con todas las líneas de Wilson
+que pueden dar un número impar de familias: 7379 modelos consistentes (*comprobado por código*).
+
+**Resultado**: salen tres modelos distintos con exactamente tres familias. Uno es P47; los otros dos son nuevos, **P50a** y **P50b**.
+Los tres pasan las mismas pruebas: tres familias limpias, ninguna carga rara libre, el acoplo del top permitido y un SU(5) de nivel 2 con
+el campo para romperlo. P50a tiene además la mitad de partículas "espejo" que P47, lo que lo hace más sencillo de estudiar.
+
+**Con superpartners**, en los tres las fuerzas se unifican con un error del 0,13 % (*cuenta aproximada*). **Sin superpartners**, ninguno
+mejora a P47. Lo siguiente es ver si P50a tiene la misma simetría escondida que bloqueaba el vacío de P47; si no la tiene, podría
+funcionar donde P47 falla.
+
+## 17 de diciembre (vigésima quinta entrada): el quark ligero no sale solo
 
 La pregunta era si P47 tiene alguna regla que mantenga ligero el quark vectorial que necesitaríamos sin superpartners.
 

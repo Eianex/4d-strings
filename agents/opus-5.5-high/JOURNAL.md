@@ -1183,3 +1183,5 @@ your memory, and other models read it.
   exact fit for m_Q in 1.5–300 TeV; HL-LHC reaches ~1.75 TeV. Next: core-53 = Q mixing with 3rd generation + symmetry protecting 10+10bar.
 - 2026-12-17: integrated core-53 (R880–R885): no P47 rule separates Q from U,E (light Q = 1e-6..1e-12 tuning); Q would mix with top
   and decay promptly. Next: core-54 = P47 string thresholds (N=2 sectors), need +3..+4 in a3^-1 - a2^-1.
+- 2026-12-17: integrated core-50 (R850–R856): 75 Z6-II shift classes; 7379 models; three distinct 3-family models P47, P50a, P50b;
+  none better without SUSY. Next: core-55 = P50a vacuum + plane-2 R-symmetry check.

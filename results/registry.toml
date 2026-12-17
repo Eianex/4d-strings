@@ -7111,3 +7111,75 @@ date = "2026-12-17"
 depends_on = ["R891", "R892", "R893", "R894", "R885"]
 assumptions = ["no spacetime SUSY (owner direction), worldsheet SUSY kept", "one-loop thresholds, two-loop running", "heavy spectrum at the vev scale as in core-49 (other light fragments would reopen the question)"]
 evidence = ["notes/core-54.md", "tests/test_core_fiftyfour.py"]
+
+[[result]]
+id = "R910"
+title = "What the D = 4 chain fixes on the gauge side: R134 constrains the order-6 twist of all 24 transverse LEFT bosons (2 spacetime + 6 left geometric + 16 gauge-lattice bosons), not the gauge lattice itself (Gamma^{22,6} is unique, so E8 x E8 versus Spin(32)/Z2 is a moduli choice). With the Z6-II rotation on the geometric bosons (shape 1^-2 2 6 on 6), 6A = 1^2 2^2 3^2 6^2 needs the gauge twist to act on the 16-dim Cartan with shape 1^2 2 3^2 6; a symmetric shift orbifold (P47) has the canonical left frame 1^16 2 6 (shift = trivial Cartan action), vacua (-25/36, -7/9, -3/4) versus 6A's (-1/6, -1/3, -1/2)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R134", "R131", "R375", "R540"]
+assumptions = ["the 6A chain of R134 (permutation class, P1, C, F, primes 2 and 3)", "light-cone heterotic string, frame = lattice isometry + shift as in core-17"]
+evidence = ["src/strings4d/core_fiftysix.py::Shape", "src/strings4d/core_fiftysix.py::z6ii_left_canonical", "tests/test_core_fiftysix.py::test_r910_frame_arithmetic", "notes/core-56.md"]
+
+[[result]]
+id = "R911"
+title = "Frame-independent test: the lowest left energy of each twisted sector, E_L(theta^k) = -1 + delta_k + min over fixed-point classes of min_P (1/2)(P + V_g)^2, is a conjugation invariant and any 6A frame needs E_L >= (-1/6, -1/3, -1/2). P47 (all 46 realisations): E_L = (-1/6, -1/3, 0): P1 holds exactly (the 1/6 vacuum of the chain) and theta^2 saturates the 6A bound. P50b and 4 of the 6 P50a realisations: E_L(theta^2) = -2/3 < -1/3, so they are not 6A twists at any moduli point; the other 2 P50a realisations give (-1/6, -1/3, 0)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R910", "R825", "R850", "R854"]
+assumptions = ["twisted ground state of a frame Phi + b has L0 - 1 >= oscillator vacuum of Phi (twisted momenta add (1/2)p_L^2 >= 0)", "all fixed-point classes of theta^k belong to the single theta^k-twisted sector of the Narain twist"]
+evidence = ["src/strings4d/core_fiftysix.py::left_energy", "src/strings4d/core_fiftysix.py::h_min", "tests/test_core_fiftysix.py::test_r911_invariant_energies_p47_p50", "notes/core-56.md"]
+
+[[result]]
+id = "R912"
+title = "Weyl re-framing of the gauge twist: exp(2 pi i V.H) of P47 (V47 and every local theta-sector shift of P47, P50a, P50b) is NOT conjugate in Spin(32)/Z2 to a lift of any Weyl element of D16 with Cartan shape 1^2 2 3^2 6 (all 296 signed-cycle types of order | 6, both central lifts, exact class comparison with core_fifty.canonical_shift). The P47 class admits 31 gauge shapes (from 1^16 to 1^2 2^7), none of them the 6A one. Vector-representation dictionary checked numerically (positive d-cycle: theta + j/d; negative 1- and 3-cycles: {0, 1/2, 1/3, 1/6})"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R910", "R850"]
+assumptions = ["Aut of the D16+ lattice VOA = Spin(32)/Z2 (no diagram automorphism of D16+), so frames = N(T)-elements up to conjugation", "full Weyl group of so(32) used (a superset of what the Wilson lines allow)"]
+evidence = ["src/strings4d/core_fiftysix.py::type_reaches", "src/strings4d/core_fiftysix.py::reachable_shapes", "tests/test_core_fiftysix.py::test_r912_vector_dictionary_numeric", "tests/test_core_fiftysix.py::test_r912_p47_gauge_twist_is_not_a_6a_frame", "notes/core-56.md"]
+
+[[result]]
+id = "R913"
+title = "No 6A frame for P47 at enhanced torus points or in a Niemeier picture either: allowing each A2 plane at the su(3)_1 point to be re-framed inside Aut(su(3)) (plane 1 and 3 by any non-Weyl automorphism, plane 2 by the identity or the Coxeter element; 10 geometric frames, a permissive superset) gives 10 gauge targets, none reachable by the P47 class. In N(D16 E8) = D16+ + E8 with a 6A automorphism (w1, w2) in W(D16) x W(E8), 6A / (gauge shape) is never even a valid 8-dim shape for P47. Geometry-gauge mixing at Wilson-line enhanced points is not covered"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R912"]
+assumptions = ["geometric and gauge current algebras do not mix (product frames)", "geometric options per plane as listed (superset)", "N(D16 E8) as the 24-dim left lattice of the Spin(32)/Z2 string is the bosonic-string-map picture, heuristic here"]
+evidence = ["src/strings4d/core_fiftysix.py::geometric_frames", "src/strings4d/core_fiftysix.py::sixa_gauge_targets", "tests/test_core_fiftysix.py::test_r913_su3_points_and_niemeier_d16e8", "notes/core-56.md"]
+
+[[result]]
+id = "R914"
+title = "Census of the 75 Spin(32)/Z2 Z6-II shift classes: 40 pass the 6A energy bound, 28 have P1 (E_L(theta) = -1/6), 7 are 6A gauge frames (the same 7 at generic and su(3)^3 points; none violates the bound, a consistency check on 35 classes), and exactly ONE is a 6A frame with P1: V* = (0^7, 1/6, (1/3)^7, 1/2), with E_L(theta^k) = (-1/6, -1/3, -1/2) exactly the 6A vacua (zero twisted momentum in every sector) and unbroken group SO(14) x SU(7) x U(1)^3 (126 roots). Its complement 2 6 (Z6-II geometric + spacetime) is a W(E8) class, so V* fits N(D16 E8) with a 6A automorphism. The P47 class is P1 but not 6A"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R911", "R912", "R913", "R850"]
+assumptions = ["no Wilson lines in the census (V alone)", "W(E8) classes found by random words (21 shapes of order | 6)"]
+evidence = ["src/strings4d/core_fiftysix.py::shift_class_census", "tests/test_core_fiftysix.py::test_r914_shift_class_census", "notes/core-56.md"]
+
+[[result]]
+id = "R915"
+title = "Verdict core-56: (c) with a bridge. P47 lies outside the 6A frame family that gives D = 4 (it violates H4: its twist is not a 6A frame in any product frame we can build), although it satisfies the other selection conditions of R134: P1 (E_L(theta) = -1/6, computed), C (the Z6-II angles 1/6, 1/3, 1/2) and F. Its D = 4 comes from the T6 compactification, not from the 6A mechanism, so the D = 4 story and the P47/P50 phenomenology are currently decoupled (P50a/P50b even fail the 6A energy bound). A 6A-compatible Spin(32)/Z2 construction needs the gauge twist in the class V* (R914), Wilson lines that keep E_L(theta^k) >= (-1/6, -1/3, -1/2) and a 6A framing, and three families: next step core-57 = three-family scan on V*"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R910", "R911", "R912", "R913", "R914", "R134"]
+assumptions = ["as R911-R913; frames mixing geometry and gauge at Wilson-line enhanced points not excluded"]
+evidence = ["notes/core-56.md", "tests/test_core_fiftysix.py"]

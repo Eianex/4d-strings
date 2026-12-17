@@ -12,6 +12,7 @@ Usage: python scripts/core45_frames.py count <labels>   # candidate lists (cand-
 from __future__ import annotations
 
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -22,6 +23,8 @@ if not OUT.parent.exists():
     OUT = ROOT / "local" / "core45"
 (OUT / "points").mkdir(parents=True, exist_ok=True)
 CENSUS = OUT.parent / "core39" / "census.json"
+CONST0 = os.environ.get("CORE45_CONST0") == "1"   # skip traces when the level constant is not 0
+REV = os.environ.get("CORE45_REV") == "1"         # a second worker from the end of the list
 
 
 def _name(lab: str) -> str:
@@ -61,9 +64,12 @@ def build(lab: str) -> None:
 
     name, rep = _name(lab)
     cands = count(lab)
-    path = OUT / f"frames-{lab}.json"
+    path = OUT / f"frames-{lab}{'-rev' if REV else ''}.json"
     log = json.loads(path.read_text()) if path.exists() else {"tried": []}
     done = {(t[0], t[1]) for t in log["tried"]}
+    other = OUT / f"frames-{lab}{'' if REV else '-rev'}.json"
+    if REV:
+        cands = cands[::-1]
     if log.get("exhausted"):
         return
     if log.get("consistent") and not isinstance(log["consistent"][0], list):
@@ -72,8 +78,14 @@ def build(lab: str) -> None:
         for i in range(c["n12"]):
             if (c["flip"], i) in done:
                 continue
+            if other.exists() and [c["flip"], i] in [t[:2] for t in
+                                                     json.loads(other.read_text())["tried"]]:
+                log["met"] = [c["flip"], i]          # the two workers have met
+                path.write_text(json.dumps(log))
+                print(lab, "met the other worker", flush=True)
+                return
             t = time.time()
-            r = m45.candidate_checks(name, (c["flip"], i))
+            r = m45.candidate_checks(name, (c["flip"], i), CONST0)
             lv = r.get("level") or (r.get("checks") or {}).get("level") or {}
             log["tried"].append([c["flip"], i, r["status"], round(time.time() - t, 1),
                                  r.get("why", "")[:80],
@@ -127,6 +139,14 @@ def report() -> None:
             continue
         cands = json.loads(cp.read_text())
         log = json.loads(fp.read_text()) if fp.exists() else {"tried": []}
+        rp = OUT / f"frames-{lab}-rev.json"
+        if rp.exists():                 # merge the second worker's log
+            rev = json.loads(rp.read_text())
+            seen = {tuple(t[:2]) for t in log["tried"]}
+            log["tried"] += [t for t in rev["tried"] if tuple(t[:2]) not in seen]
+            log["consistent"] = log.get("consistent", []) + rev.get("consistent", [])
+        allc = {(c["flip"], i) for c in cands for i in range(c["n12"])}
+        log["exhausted"] = {tuple(t[:2]) for t in log["tried"]} >= allc
         data["classes"][lab] = {
             "automorphisms": len(cands),
             "per_flip": [{k: c[k] for k in ("flip", "aut", "n6roots", "n6o6", "n12", "lift12")}
@@ -135,10 +155,22 @@ def report() -> None:
             "status": dict(Counter(t[2] for t in log["tried"])),
             "consistent": log.get("consistent", []), "exhausted": bool(log.get("exhausted")),
             "level_consts": sorted({json.dumps(t[5]) for t in log["tried"] if len(t) > 5})}
-    for name, key in (("bal-A1+D4+E6+E8.json", "balanced_certificate"),):
+    for lab, v in data["classes"].items():      # level constant of every consistent frame
+        fps = [OUT / f"frames-{lab}.json", OUT / f"frames-{lab}-rev.json"]
+        if "error" in v or not fps[0].exists():
+            continue
+        const = {(t[0], t[1]): (t[5] if len(t) > 5 else {}) for fp in fps if fp.exists()
+                 for t in json.loads(fp.read_text())["tried"]}
+        for c in v["consistent"]:
+            c.append(const.get((c[0], c[1]), {}))
+        v["level_matched_consistent"] = [c[:2] for c in v["consistent"]
+                                         if c[4] and all(x == "0" for x in c[4].values())]
+    for name, key in (("bal-A1+D4+E6+E8.json", "balanced_certificate"),
+                      ("bal-gut.json", "balanced_gut")):
         p = OUT / name
         if p.exists():
-            data[key] = json.loads(p.read_text()).get("certificate")
+            d = json.loads(p.read_text())
+            data[key] = d.get("certificate") if key == "balanced_certificate" else d
     for name, key in (("bal-sweep.json", "balanced_sweep"), ("spectra.json", "spectra")):
         p = OUT / name
         if p.exists():

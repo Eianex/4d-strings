@@ -308,9 +308,11 @@ def use_mod12() -> None:
     c17.frame, c17.shift_sublattice = frame, shift_sublattice
 
 
-def candidate_checks(name: str, which: tuple) -> dict:
-    """core_thirtytwo.build_class_point's checks on one (flip, mod-12 solution) frame. Returns
-    the status and, when consistent, the frozen spectrum."""
+def candidate_checks(name: str, which: tuple, require_const0: bool = False) -> dict:
+    """core_thirtytwo.build_class_point's checks on one (flip, mod-12 solution) frame, after the
+    lattice level-matching test. require_const0: also demand c = 6 (w^2/2 + E_L) = 0 mod 1 in
+    theta and theta^5 (= 6 E_R, the value of every frame with populated twisted sectors: R800).
+    Returns the status and, when consistent, the frozen spectrum."""
     import json
     import tempfile
     from collections import Counter
@@ -329,6 +331,8 @@ def candidate_checks(name: str, which: tuple) -> dict:
         return {"status": "frame-assert", "why": repr(e)[:160]}
     if not all(v["uniform"] for v in lm.values()):
         return {"status": "not-level-matched", "level": lm}
+    if require_const0 and any(v["const"] != "0" for v in lm.values()):
+        return {"status": "level-constant", "level": lm}
     try:
         empty = [k for k in (1, 2) if not c17.n0_new(name, k, c27.KEY, which)]
         chk = m32.frame_checks(name, which)

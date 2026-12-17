@@ -5855,3 +5855,87 @@ depends_on = ["R720", "R721", "R722", "R723"]
 assumptions = ["CFT version: completeness of the chiral algebra under local simple currents (standard argument; Schellekens, Phys. Lett. B237 (1990) 363, not reread)", "hidden-centre compensation (confined fractional charges) lowers the bound and is not excluded"]
 evidence = ["notes/core-37.md", "src/strings4d/core_thirtyseven.py"]
 
+
+[[result]]
+id = "R730"
+title = "Hypercharge ladder with confined fractional charges: Gamma even self-dual, colour + su(2)_L a root sublattice S = A2 + A1, hidden level-1 root sublattice H (S + H primitive), Y left-moving and orthogonal to S + H. If some centre class c of H*/H compensates every fractional charge (Y.x + t/3 + d/2 + <c, x> in Z for all x in Gamma), then h_J = 1/3 + 1/4 + h_c + k_Y/4 is an integer (h_c = mu(c)/2, the weight of the hidden simple current), so k_Y = k_min(h_c) + 4m with k_min the smallest positive number = -7/3 - 4 h_c mod 4. Examples: c = 0 gives 5/3 (R720); su(2) 2/3, su(3) 1/3, su(4) fundamental 1/6, su(4) 6 11/3, su(6) 4, 3, 8/3, so(2n) vector 11/3, so(10)/so(14)/so(16) spinors 19/6, 13/6, 5/3, E6 3, E7 8/3; products add h. The minimum is reached by v in Gamma of norm 7/6 + mu(c) + |Y|^2, a root (gauge boson joining colour, su(2)_L and H: GUT-like) iff mu(c) < 5/6"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R720"]
+assumptions = ["paper proof in the note (the R720 argument with S + H in place of S; characters of a discriminant group are pairings with a unique class)", "S + H primitive in Gamma (if not, the allowed classes shrink and the ladder congruence is unchanged)", "every hidden factor carrying c is unbroken and confines", "quantisation modulo the hidden centre on the whole lattice (massive states included)", "higher levels / non-simply-laced factors: same statement with the simple-current weight h_c (CFT version, R736)", "Lean checks the arithmetic (FourDStrings.HyperchargeGlueHidden.ladder, table); code checks the table"]
+evidence = ["notes/core-38.md", "lean/FourDStrings/HyperchargeGlueHidden.lean", "tests/test_core_thirtyeight.py::test_r730_ladder_table"]
+
+[[result]]
+id = "R731"
+title = "Window corollary of R730: with hidden centres built from the primes 2 and 3 (su(2), su(3), su(4), su(6), so(2n), E6, E7 and products at level 1) 24 h_c is an integer and k_Y lies in Z/6, so 1.26 <= k_Y <= 1.7 iff k_Y in {4/3, 3/2, 5/3} iff h_c = 1/12, 1/24, 0 (mod 1). A root (GUT-like boson that must be broken, R622) is needed only for c = 0 (SU(5)); every nontrivial window class (e.g. su(3) + E7 or su(3) + su(6)[3] for 4/3; su(4) + E6 for 3/2; su(3)^3, su(2)^4, so(16) spinor for 5/3) reaches the floor with a massive vector of norm >= 4"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R730"]
+assumptions = ["as R730", "the window 1.26-1.7 is the project budget (non-SUSY 1.26, MSSM-type up to 1.7)", "nontrivial hidden classes have mu(c) >= 1/2"]
+evidence = ["lean/FourDStrings/HyperchargeGlueHidden.lean", "tests/test_core_thirtyeight.py::test_r731_window"]
+
+[[result]]
+id = "R732"
+title = "Recorded values against the R730 ladder: core-32 sweep 5/3 readings need trivial glue (SU(5)); 53/24, 73/18 and 95/12 need hidden currents of weight 83/96, 29/72, 7/16 that no factor of their points has, so those hypercharges leave free fractional charges somewhere in the spectrum; 13/6 (c90, c79) needs 7/8, available (so(10) spinor + su(2), su(4) + so(8)); the Z3 counterexample 7/6 (R721) needs h = 1/8, absent (hidden su(3) x su(3) x E8 give 0, 1/3, 2/3), consistent with its free fractional singlets; Z6-I quantised 17/3 and 29/3 lie on the c = 0 ladder"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R730", "R620", "R721", "R674"]
+assumptions = ["g0 factor lists of the sweep classes (a superset of the hidden group): a 'no' is safe, a 'yes' is only possible", "the sweep floors were computed without charge conditions"]
+evidence = ["tests/test_core_thirtyeight.py::test_r732_recorded_values", "tests/data/core32_sweep.json", "tests/data/core35_z6i.json"]
+
+[[result]]
+id = "R733"
+title = "Astra's line against R730: the 37/15 hypercharge (the 8 R644 pass pairs, the R534 pair among them) needs h = 4/5 and the centre audit (astra_line21.FastQuant, all centre elements of colour x unbroken hidden su(3) x su(5) x su(5)) finds exactly one matching element at all 8 points, colour 3bar, su(3) trivial, su(5) class +-1 twice, with h_J = 1/3 + 1/4 + 2/5 + 2/5 + 37/60 = 2; the 19/9 solutions (9 distinct points of the 18 pairs) need a Z9 current that their hidden groups (su(3)s, su(6)) lack and indeed have 54 free fractional weights; k_Y = 2 (13 points, R474 included) needs h = 11/12, available (su(2) + E6), yet no centre element matches (16 free weights): the ladder is necessary, not sufficient"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R730", "R534", "R641", "R644"]
+assumptions = ["massless left-moving weights of the cached E6^4 spectra (astra_line21 setup)", "class weights of level-1 factors from the minimal norm of each centre coset", "the E6^4 points are CFT (Gepner-type) points: the ladder there is the R736 version"]
+evidence = ["tests/test_core_thirtyeight.py::test_r733_astra_values", "tests/data/core38_confined.json"]
+
+[[result]]
+id = "R734"
+title = "Exact three-family floor with charges quantised modulo a hidden centre class (every massless state, glued hidden factors unbroken) at the su(6)_1 points: D4 + E7 + E8 (hidden su(3)_1^3 x su(2)_1 x su(2)_3; factor 5 is su(2) at level 3, h = 3/4) in all 56 classes and both readings has nothing below 1.7 except the SU(5) 5/3 (c = 0); in its 13 window classes (h = 0 via su(3)^3 or su(2)_1 x su(2)_3; h = 13/12 via one su(3) + su(2)_3, k_min = 4/3) nothing below 6 except 5/3 (c = 0) and 17/3 (su(2)_1 x su(2)_3, on its ladder); A2 + D4 + E6 + E8 (hidden su(3)_1, su(2)_3, su(3)_2, su(2)_1, su(2)_4), both readings, window classes (cap 6): again only 5/3 (c = 0) and 17/3 (su(2)_3 x su(2)_1); D4 + E8^2 (hidden su(6)_1, su(3)_1, su(2)_1^2, su(2)_3), both readings, 22 window classes (4 of them root-free 4/3), cap 1.7: only 5/3 (c = 0); A2^2 + D4 + E6 + E8 (hidden su(3)_2, su(3)_1, su(3)_2, su(2)_3, su(2)_1), both readings, 13 window classes, cap 1.7: only 5/3 (c = 0)"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R730", "R731", "R621", "R722"]
+assumptions = ["chi-free spectra of core-30/core-32 at the balanced points (R555 caveat: the su(6) is anomalous at D4 + E7 + E8)", "three families = all five signed indices >= 3", "quantisation only on the massless states (weaker than R730's hypothesis, so 'nothing below X' is safe)", "colour and su(2)_L as in the core-32 sweep readings that reached 5/3"]
+evidence = ["tests/test_core_thirtyeight.py::test_r734_d4e7e8_confined", "tests/data/core38_confined.json"]
+
+[[result]]
+id = "R736"
+title = "CFT version of R730 for higher-level or non-simply-laced hidden factors: if every state satisfies the hidden-centre quantisation with class c, the current J = (colour 3bar) x (doublet) x (simple current c) x exp(i Y.phi) is local with the whole spectrum, hence in the chiral algebra, so h_J = 1/3 + 1/4 + h_c + k_Y/4 is an integer with h_c the simple-current weight (su(n)_k: k a(n-a)/2n; so(2n)_k: k/2, kn/8; sp(2n)_k: kn/4; E6_k: 2k/3; E7_k: 3k/4). Supported numerically by the su(2)_3 factor of D4 + E7 + E8 (floors 17/3 and 13/3 fall on the ladder only with h = 3/4) and by the 37/15 point (h_J = 2)"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R730", "R724"]
+assumptions = ["completeness of the chiral algebra under local simple currents in a modular-invariant theory (Schellekens, Phys. Lett. B237 (1990) 363, not reread)"]
+evidence = ["notes/core-38.md", "src/strings4d/core_thirtyeight.py"]
+
+[[result]]
+id = "R735"
+title = "Ranking for k_Y in [1.26, 1.7] with only confined fractional charges, three families and no SU(5) to break: confining only adds conditions, and every computed unconstrained three-family floor is >= 5/3, so at computed points only k_Y = 5/3 with a nontrivial h = 0 glue could work; exact confined searches at D4 + E7 + E8 (56 classes), A2 + D4 + E6 + E8 and D4 + E8^2 (all window classes, both readings; D4 + E8^2 has root-free 4/3 classes su(6)[3] + su(3)) find only the SU(5) 5/3; so does A2^2 + D4 + E6 + E8 (13 window classes, both readings, cap 1.7). Excluded: Astra's E6^4 line (k_Y >= 2, R530), E7 / c52 / c33 / c48 / su(4)_1 / trinification (floors > 1.7, R600-R605), Z6-I (5/3 not attained, R674), standard Z3 (no window glue). Open: the 20 capped core-32 readings and the 47 uncomputed Z6-II classes (where 4/3 or 3/2 are not excluded)"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R730", "R731", "R734", "R530", "R600", "R674"]
+assumptions = ["as R734 (massless-state quantisation, chi-free spectra, R620 family convention)", "only the colour / su(2)_L embeddings of the core-32 readings that reached 5/3", "D4 + E8^2 and A2^2 + D4 + E6 + E8 searched with cap 1.7, A2 + D4 + E6 + E8 with cap 6"]
+evidence = ["notes/core-38.md", "tests/test_core_thirtyeight.py::test_r735_balanced_points", "tests/data/core38_confined.json"]

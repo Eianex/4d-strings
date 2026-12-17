@@ -104,3 +104,23 @@ def test_r733_r734_recorded_searches():
         if r["exact"]:
             h = sum((hw[f + 1] for f, c in enumerate(r["glue"]) if c), F(0))
             assert m.on_ladder(F(r["exact"]), h)
+
+
+def test_r735_balanced_points():
+    """A2 + D4 + E6 + E8 (cap 6), D4 + E8^2 and A2^2 + D4 + E6 + E8 (cap 1.7), both readings,
+    every window glue class: the only three-family hypercharge at or below 1.7 is the SU(5)
+    one (no glue)."""
+    import json
+
+    d = json.loads((m.DATA / "core38_confined.json").read_text())["balanced_window"]
+    assert {k: len(v["rows"]) for k, v in d.items()} == {
+        "scan_A2+D4+E6+E8_True": 14, "scan_A2+D4+E6+E8_Trueflip": 14,
+        "scan_D4+E8^2_True": 22, "scan_D4+E8^2_Trueflip": 22,
+        "scan_A2^2+D4+E6+E8_True": 13, "scan_A2^2+D4+E6+E8_Trueflip": 13}
+    for v in d.values():
+        for r in v["rows"]:
+            if r["exact"] and F(r["exact"]) <= F(17, 10):
+                assert not any(j is not None for j in r["glue"].values())
+                assert F(r["exact"]) == F(5, 3)
+            if r["exact"]:
+                assert r["on_ladder"]

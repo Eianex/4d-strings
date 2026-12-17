@@ -5536,3 +5536,58 @@ claim_issue = 585
 depends_on = ["R531"]
 assumptions = ["R115/R327 frame", "only primes 2 and 3"]
 evidence = ["tests/test_astra_line21.py::test_limit_pair_closed", "notes/astra-line21.md"]
+
+[[result]]
+id = "R680"
+title = "Centralizer of the exact 5/3 hypercharge at Z6-II D4+E7+E8 (su(6)_1 SU(5)-like embedding, CP-conjugate reading): inside su(6) exactly SU(3)_c x SU(2)_L; every root of the hidden su(3)_1^3 + su(2)_1 + su(2)_3 commutes with Y, so all five hidden factors stay unbroken and confine (pairing (a, b) = 2 a K^-1 b checked on all 403 x 13 stored Dynkin labels)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R664", "R641"]
+assumptions = ["frozen chi-free spectrum of core-30 (tests/data/core30_trinification.json)", "the minimiser of the single optimal flat returned by core_thirty.floor", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line22.py::test_r680_point_and_conventions", "scripts/astra_line22.py", "notes/astra-line22.md"]
+
+[[result]]
+id = "R681"
+title = "R641 physical-charge audit at the su(6)_1 5/3 point passes with no breaking: 114 of 403 states have fractional Q (1/3, 2/3 mod 1), none is free (all carry colour or confining hidden centre charge) and a single central element of SU(3)_c x SU(3)^3 x SU(2)^2 reproduces e^{2 pi i Q} on all 403 states (0 Wen-Witten violations); it still passes under every one of the 32 breaking patterns of the hidden components. Hence the physical-charge floor at this embedding is the unquantised floor 5/3 exactly"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R680", "R641"]
+assumptions = ["net chiral spectrum only: massless vector-like pairs are not seen", "R642 light criterion (chiral under SU(3) x SU(2) x U(1)_Y x kept hidden components)", "chi-free spectrum of core-30 (its su(6) and su(3) cubic anomalies and U(1)^3 traces vanish, checked; the true chiral spectrum at this point is still not derived, R555)", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line22.py::test_r681_centralizer_audit_passes", "tests/test_astra_line22.py::test_frozen_json", "notes/astra-line22.md"]
+
+[[result]]
+id = "R682"
+title = "At the su(6)_1 5/3 point the three families form a triplet of the level-1 hidden su(3) of factor 1 (a gauged SU(3) family symmetry); if it stays unbroken it confines the quarks and leptons, so it must be broken. With it broken and the other hidden factors kept, the light SM-charged extras are exactly four complete SU(5)-like vector-like sets 4 x [(3,1)_{-1/3} + (3bar,1)_{1/3} + (1,2)_{1/2} + (1,2)_{-1/2}], chiral only under the hidden su(2)_1 x su(2)_3; with every hidden factor broken the light spectrum is exactly three SM families (45 weights)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R681"]
+assumptions = ["net chiral index; extra U(1)s broken", "vector-like states under the remaining group assumed heavy", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line22.py::test_r682_family_su3_and_light_content", "notes/astra-line22.md"]
+
+[[result]]
+id = "R683"
+title = "A Cartan-level D-flat direction with 12 SM-singlet, Y = 0 vevs (no two differing by a root of g0) cancels the anomalous-U(1) FI term and breaks the family su(3) and both hidden su(2) completely, leaving Y untouched: a necessary condition for the minimal physical breaking"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R682"]
+assumptions = ["Cartan D-terms + no root clash only; F-flatness, string selection rules and the su(6) -> SM breaking (core-32) not checked", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line22.py::test_r683_family_breaking_dflat", "notes/astra-line22.md"]
+
+[[result]]
+id = "R684"
+title = "One-loop couplings at k_Y = 5/3 with the actual light content (M_string = g 5.27e17 GeV, no string thresholds): with spacetime SUSY (MSSM above 1 TeV) sin^2 theta_W = 0.2155, alpha_s = 0.210 (two loops 0.218, 0.235); the 4 extra SU(5)-like sets only make it worse (alpha_s 0.23 at 1e10 GeV, non-perturbative at 1 TeV); without spacetime SUSY (SM + same extras) sin^2 theta_W = 0.171-0.173 and alpha_s > 1 (QCD near its pole). Measured: 0.2312, 0.118. Fitting needs string thresholds (Delta_2 - Delta_Y, Delta_3 - Delta_2)/4pi = (3.24, 1.73) in the SUSY case"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R682", "R643"]
+assumptions = ["one loop, leading log, Kaplunovsky relation, Delta_i = 0", "extras degenerate at one scale; one light Higgs pair (SUSY) or doublet (non-SUSY) assumed from the vector-like sector", "hidden confinement effects on the running ignored"]
+evidence = ["tests/test_astra_line22.py::test_r684_couplings", "scripts/astra_line22.py", "notes/astra-line22.md"]

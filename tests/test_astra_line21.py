@@ -174,15 +174,30 @@ def test_susy_scale_does_not_help():
 
 
 def test_pass_physical_floor():
-    """R644: the cut-5/2 pass with the centralizer audit on representatives of every
-    invariant group: no physical hypercharge below 37/15."""
+    """R644: the cut-5/2 pass with the centralizer audit on 8 new pairs of each of the 13
+    invariant groups (104 pairs; 142 with the R534 sample): no physical hypercharge below 37/15,
+    37/15 physical on all 8 new pairs of the R471 group and nowhere else, and no solution below
+    5/2 pairs everything under the full unbroken group."""
     pas = DATA["pass"]
-    assert pas
-    invs = {r["inv"] for r in pas}
-    assert invs <= set(DATA["groups"])
+    sample = {g for g, v in DATA["groups"].items() if v.get("sample")}
+    assert len(pas) == 104 and {r["inv"] for r in pas} == set(DATA["groups"]) == sample
+    keys = {json.dumps([r["s1"], r["p"], r["pair"]]) for r in pas}
+    assert len(keys) == 104
+    phys = {}
     for r in pas:
-        assert r["status"] in ("certified", "found", "no-solution", "limit")
-        if r.get("phys"):
-            assert Fraction(r["phys"]["ky"]) >= Fraction(37, 15)
+        assert r["status"] in ("certified", "found", "no-solution")
+        assert r.get("full_pairing") is None
         for ky in r.get("by_ky", {}):
             assert Fraction(ky) >= 2
+        if r.get("phys"):
+            assert r["phys"]["ky"] == "37/15"
+            phys.setdefault(r["inv"], 0)
+            phys[r["inv"]] += 1
+    assert phys == {"d7a5d8026c4f": 8}
+
+
+def test_limit_pair_closed():
+    """R645: the R531 node-limit pair has no hypercharge with k_Y < 19/9."""
+    r = DATA["limit_pair"]
+    assert r["s1"] == [0, 0, 0, 1, 0, 3] and r["pair"] == [5, 4]
+    assert r["kmax"] == "19/9" and r["status"] == "certified" and r["n_sols"] == 0

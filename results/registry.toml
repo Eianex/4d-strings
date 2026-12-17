@@ -5308,3 +5308,27 @@ claim_issue = 578
 depends_on = ["R474"]
 assumptions = ["one-loop leading-log running (gauge_running.ky_prediction)", "heavy states at the vev scale near M_string", "only primes 2 and 3"]
 evidence = ["tests/test_astra_line21.py::test_susy_scale_does_not_help", "notes/astra-line21.md"]
+
+[[result]]
+id = "R644"
+title = "Physical-charge floor below 5/2: exact cut-5/2 branch-and-bound plus centralizer audit on 104 new pairs (8 per invariant group, 13 groups) and the R534 sample, 142/1098 pairs: no hypercharge with physical charges below 37/15 (physical on all 8 new pairs of the R471 group, nowhere else); no solution below 5/2 pairs everything under the full unbroken group; groups not fully homogeneous (one 218-class pair differs), so the extension to all 1098 is heuristic"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+claim_issue = 585
+depends_on = ["R641", "R534", "R530", "R640"]
+assumptions = ["exact on the 142 pairs computed; the invariant grouping is heuristic", "net chiral spectrum only", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line21.py::test_pass_physical_floor", "notes/astra-line21.md"]
+
+[[result]]
+id = "R645"
+title = "The R531 node-limit pair (000103; 0140/101000/000011, (5, 4)) has no hypercharge with k_Y < 19/9 (certified, 104804 nodes), so 19/9 is the exact minimum on all 450 y = +1.21 pairs"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+claim_issue = 585
+depends_on = ["R531"]
+assumptions = ["R115/R327 frame", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line21.py::test_limit_pair_closed", "notes/astra-line21.md"]

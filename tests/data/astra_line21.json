@@ -10992,6 +10992,56 @@
 "status": "certified",
 "kys": []
 }
+],
+"pass": [
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+}
 ]
 },
 "aa3c63abba5b": {
@@ -11003,6 +11053,56 @@
 {
 "status": "certified",
 "kys": []
+}
+],
+"pass": [
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
 }
 ]
 },
@@ -11020,6 +11120,56 @@
 "status": "certified",
 "kys": []
 }
+],
+"pass": [
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+}
 ]
 },
 "04e16c9715a6": {
@@ -11034,6 +11184,48 @@
 }
 ],
 "pass": [
+{
+"status": "no-solution",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "no-solution",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "no-solution",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "no-solution",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "no-solution",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "no-solution",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "no-solution",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
 {
 "status": "no-solution",
 "kys": [],
@@ -11104,6 +11296,80 @@
 "19/9"
 ]
 }
+],
+"pass": [
+{
+"status": "found",
+"kys": [
+"2",
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"2",
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"2",
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"2",
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"2",
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"2",
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"2",
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"2",
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+}
 ]
 },
 "af9dc936ec96": {
@@ -11152,6 +11418,56 @@
 "status": "certified",
 "kys": []
 }
+],
+"pass": [
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+}
 ]
 },
 "8146f76aa034": {
@@ -11184,6 +11500,56 @@
 "status": "certified",
 "kys": []
 }
+],
+"pass": [
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+}
 ]
 },
 "d7a5d8026c4f": {
@@ -11199,6 +11565,80 @@
 "37/15"
 ]
 }
+],
+"pass": [
+{
+"status": "found",
+"kys": [
+"7/3",
+"37/15"
+],
+"phys": "37/15",
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"7/3",
+"37/15"
+],
+"phys": "37/15",
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"7/3",
+"37/15"
+],
+"phys": "37/15",
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"7/3",
+"37/15"
+],
+"phys": "37/15",
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"7/3",
+"37/15"
+],
+"phys": "37/15",
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"7/3",
+"37/15"
+],
+"phys": "37/15",
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"7/3",
+"37/15"
+],
+"phys": "37/15",
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"7/3",
+"37/15"
+],
+"phys": "37/15",
+"full_pairing": null
+}
 ]
 },
 "9c015abb25f9": {
@@ -11210,6 +11650,56 @@
 {
 "status": "certified",
 "kys": []
+}
+],
+"pass": [
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
 }
 ]
 },
@@ -11227,6 +11717,56 @@
 "status": "certified",
 "kys": []
 }
+],
+"pass": [
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+}
 ]
 },
 "c2c7534c1d62": {
@@ -11242,6 +11782,56 @@
 {
 "status": "certified",
 "kys": []
+}
+],
+"pass": [
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
 }
 ]
 },
@@ -11263,6 +11853,72 @@
 "19/9"
 ]
 }
+],
+"pass": [
+{
+"status": "found",
+"kys": [
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"19/9"
+],
+"phys": null,
+"full_pairing": null
+}
 ]
 },
 "e8e9d95dcad6": {
@@ -11276,6 +11932,59 @@
 "kys": [
 "37/15"
 ]
+}
+],
+"pass": [
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "found",
+"kys": [
+"7/3",
+"37/15"
+],
+"phys": null,
+"full_pairing": null
+},
+{
+"status": "certified",
+"kys": [],
+"phys": null,
+"full_pairing": null
 }
 ]
 }
@@ -11323,6 +12032,7661 @@
 "y_pair": 1.2078,
 "inv": "04e16c9715a6",
 "seconds": 8.3
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+0,
+4
+],
+[
+0,
+0,
+0,
+0,
+2,
+2
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+4,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2084,
+26
+],
+[
+"D",
+68882,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "45c63076fa72",
+"seconds": 326.2
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+14734,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "5b681ed3dda1",
+"seconds": 46.4
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+2,
+0
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+],
+[
+3,
+0,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+4,
+2
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+14,
+1
+],
+[
+"D",
+379,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "8146f76aa034",
+"seconds": 1.1
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+2,
+1,
+2,
+0
+],
+[
+2,
+0,
+2,
+0,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+4,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+11236,
+77
+],
+[
+"D",
+5354,
+1180
+],
+[
+"E",
+1180,
+1180
+]
+],
+"status": "found",
+"n_sols": 1180,
+"n_y": 1180,
+"by_ky": {
+"2": {
+"n": 60,
+"free_min": 16,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"5/3",
+"0"
+],
+"full_pairing": 0
+},
+"19/9": {
+"n": 1120,
+"free_min": 54,
+"viol_min": 216,
+"split": [
+"4/9",
+"1/3",
+"4/3",
+"0"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "85f08a867a1d",
+"seconds": 59.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+0,
+0,
+0,
+2,
+2
+],
+[
+2,
+0,
+2,
+0,
+0,
+0
+]
+],
+"pair": [
+2,
+1
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+5088,
+36
+],
+[
+"D",
+1512,
+120
+],
+[
+"E",
+120,
+120
+]
+],
+"status": "found",
+"n_sols": 120,
+"n_y": 120,
+"by_ky": {
+"19/9": {
+"n": 120,
+"free_min": 54,
+"viol_min": 126,
+"split": [
+"4/3",
+"1/3",
+"4/9",
+"0"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "8a0851a15a4f",
+"seconds": 17.7
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+],
+[
+1,
+0,
+1,
+0,
+0,
+3
+]
+],
+"pair": [
+1,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+14475,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "9c015abb25f9",
+"seconds": 41.5
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+4,
+0
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+],
+[
+3,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+5,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+15,
+2
+],
+[
+"D",
+3382,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "a2a6ac607c55",
+"seconds": 6.7
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+4,
+0
+],
+[
+1,
+0,
+1,
+0,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+3,
+4
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+15,
+2
+],
+[
+"D",
+9707,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "aa3c63abba5b",
+"seconds": 24.6
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+2,
+1,
+2,
+0
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+],
+[
+3,
+0,
+0,
+0,
+0,
+3
+]
+],
+"pair": [
+4,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+1024,
+61
+],
+[
+"D",
+478,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "af9dc936ec96",
+"seconds": 2.3
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+],
+[
+1,
+0,
+1,
+0,
+0,
+0
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+555,
+21
+],
+[
+"D",
+35168,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "c2c7534c1d62",
+"seconds": 83.1
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+0,
+1,
+0,
+0,
+0
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+]
+],
+"pair": [
+2,
+1
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+59,
+3
+],
+[
+"D",
+3366,
+2
+],
+[
+"E",
+2,
+2
+]
+],
+"status": "found",
+"n_sols": 2,
+"n_y": 2,
+"by_ky": {
+"7/3": {
+"n": 1,
+"free_min": 0,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"1",
+"1"
+],
+"full_pairing": 0
+},
+"37/15": {
+"n": 1,
+"free_min": 0,
+"viol_min": 0,
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+],
+"full_pairing": 0
+}
+},
+"phys": {
+"ky": "37/15",
+"y": [
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"-1/6",
+"-1/3",
+"-1/3",
+"1/5",
+"1/3",
+"2/5",
+"4/15",
+"2/15",
+"8/15",
+"1",
+"16/15",
+"8/5",
+"17/15",
+"2/3"
+],
+"audit": {
+"unbroken": [
+1,
+2,
+3
+],
+"groups": [
+[
+0,
+1,
+2,
+6
+],
+[
+3,
+2,
+4,
+20
+],
+[
+4,
+3,
+4,
+20
+]
+],
+"fractional": 206,
+"free": 0,
+"free_charges": [],
+"violations": 0
+},
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+]
+},
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "d7a5d8026c4f",
+"seconds": 10.5
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+]
+],
+"pair": [
+1,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+8715,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "e8e9d95dcad6",
+"seconds": 18.6
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+4,
+0
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+]
+],
+"pair": [
+5,
+4
+],
+"kmax": "5/2",
+"status": "no-solution",
+"y_pair": 1.2078,
+"inv": "04e16c9715a6",
+"seconds": 0.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+0,
+0
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+4,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2100,
+26
+],
+[
+"D",
+62258,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "45c63076fa72",
+"seconds": 175.9
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+]
+],
+"pair": [
+2,
+1
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+20037,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "5b681ed3dda1",
+"seconds": 45.8
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+2,
+1,
+0,
+2
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+],
+[
+3,
+0,
+0,
+0,
+0,
+3
+]
+],
+"pair": [
+2,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+14,
+1
+],
+[
+"D",
+394,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "8146f76aa034",
+"seconds": 1.2
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+2,
+1,
+0,
+2
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+],
+[
+6,
+0,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+3,
+2
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+12583,
+79
+],
+[
+"D",
+5442,
+1220
+],
+[
+"E",
+1220,
+1220
+]
+],
+"status": "found",
+"n_sols": 1220,
+"n_y": 1220,
+"by_ky": {
+"2": {
+"n": 60,
+"free_min": 16,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"5/3",
+"0"
+],
+"full_pairing": 0
+},
+"19/9": {
+"n": 1160,
+"free_min": 54,
+"viol_min": 216,
+"split": [
+"4/3",
+"1/3",
+"4/9",
+"0"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "85f08a867a1d",
+"seconds": 56.5
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+2,
+2
+]
+],
+"pair": [
+2,
+1
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+5200,
+36
+],
+[
+"D",
+1785,
+120
+],
+[
+"E",
+120,
+120
+]
+],
+"status": "found",
+"n_sols": 120,
+"n_y": 120,
+"by_ky": {
+"19/9": {
+"n": 120,
+"free_min": 54,
+"viol_min": 126,
+"split": [
+"4/3",
+"1/3",
+"0",
+"4/9"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "8a0851a15a4f",
+"seconds": 14.7
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+0,
+1,
+0,
+0,
+0
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+]
+],
+"pair": [
+1,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+15872,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "9c015abb25f9",
+"seconds": 46.2
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+4,
+0
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+]
+],
+"pair": [
+5,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+13,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "a2a6ac607c55",
+"seconds": 0.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+0,
+0
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+5,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+13,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "aa3c63abba5b",
+"seconds": 0.5
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+0,
+2
+],
+[
+0,
+0,
+0,
+0,
+0,
+3
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+3,
+2
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+922,
+66
+],
+[
+"D",
+534,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "af9dc936ec96",
+"seconds": 2.3
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+1,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+520,
+21
+],
+[
+"D",
+41789,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "c2c7534c1d62",
+"seconds": 80.2
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+0,
+1,
+0,
+0,
+0
+],
+[
+3,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+1,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+59,
+3
+],
+[
+"D",
+940,
+2
+],
+[
+"E",
+2,
+2
+]
+],
+"status": "found",
+"n_sols": 2,
+"n_y": 2,
+"by_ky": {
+"7/3": {
+"n": 1,
+"free_min": 0,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"1",
+"1"
+],
+"full_pairing": 0
+},
+"37/15": {
+"n": 1,
+"free_min": 0,
+"viol_min": 0,
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+],
+"full_pairing": 0
+}
+},
+"phys": {
+"ky": "37/15",
+"y": [
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"-1/3",
+"0",
+"-1/6",
+"0",
+"0",
+"0",
+"-1/3",
+"1/5",
+"1/3",
+"2/5",
+"4/15",
+"2/15",
+"2/15",
+"0",
+"1/15",
+"0",
+"-1/15",
+"-8/15"
+],
+"audit": {
+"unbroken": [
+1,
+2,
+3
+],
+"groups": [
+[
+2,
+1,
+2,
+6
+],
+[
+3,
+2,
+4,
+20
+],
+[
+4,
+3,
+4,
+20
+]
+],
+"fractional": 206,
+"free": 0,
+"free_charges": [],
+"violations": 0
+},
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+]
+},
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "d7a5d8026c4f",
+"seconds": 2.8
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+13455,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "e8e9d95dcad6",
+"seconds": 29.6
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+0,
+0
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+]
+],
+"pair": [
+5,
+4
+],
+"kmax": "5/2",
+"status": "no-solution",
+"y_pair": 1.2078,
+"inv": "04e16c9715a6",
+"seconds": 0.5
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+2,
+2
+],
+[
+2,
+0,
+2,
+0,
+0,
+0
+]
+],
+"pair": [
+3,
+4
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2074,
+26
+],
+[
+"D",
+69118,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "45c63076fa72",
+"seconds": 228.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+14722,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "5b681ed3dda1",
+"seconds": 30.7
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+2,
+2
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+],
+[
+3,
+0,
+0,
+0,
+0,
+3
+]
+],
+"pair": [
+2,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+15,
+1
+],
+[
+"D",
+353,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "8146f76aa034",
+"seconds": 1.0
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+0,
+2
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+4,
+2
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+12434,
+79
+],
+[
+"D",
+5469,
+1220
+],
+[
+"E",
+1220,
+1220
+]
+],
+"status": "found",
+"n_sols": 1220,
+"n_y": 1220,
+"by_ky": {
+"2": {
+"n": 60,
+"free_min": 16,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"5/3",
+"0"
+],
+"full_pairing": 0
+},
+"19/9": {
+"n": 1160,
+"free_min": 54,
+"viol_min": 216,
+"split": [
+"4/9",
+"1/3",
+"4/3",
+"0"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "85f08a867a1d",
+"seconds": 53.6
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+],
+[
+2,
+0,
+2,
+0,
+0,
+0
+]
+],
+"pair": [
+1,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+5175,
+36
+],
+[
+"D",
+1512,
+120
+],
+[
+"E",
+120,
+120
+]
+],
+"status": "found",
+"n_sols": 120,
+"n_y": 120,
+"by_ky": {
+"19/9": {
+"n": 120,
+"free_min": 54,
+"viol_min": 126,
+"split": [
+"4/3",
+"1/3",
+"4/9",
+"0"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "8a0851a15a4f",
+"seconds": 13.9
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+1,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+14698,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "9c015abb25f9",
+"seconds": 41.0
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+4,
+1,
+0,
+0
+],
+[
+3,
+0,
+0,
+0,
+1,
+1
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+4,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+13,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "a2a6ac607c55",
+"seconds": 0.5
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+0,
+4
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+],
+[
+1,
+0,
+1,
+0,
+0,
+0
+]
+],
+"pair": [
+4,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+13,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "aa3c63abba5b",
+"seconds": 0.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+2,
+1,
+0,
+2
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+],
+[
+3,
+0,
+0,
+0,
+0,
+3
+]
+],
+"pair": [
+2,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+940,
+66
+],
+[
+"D",
+534,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "af9dc936ec96",
+"seconds": 2.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+519,
+21
+],
+[
+"D",
+22865,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "c2c7534c1d62",
+"seconds": 50.2
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+3,
+0,
+0,
+0,
+1,
+1
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+59,
+3
+],
+[
+"D",
+3355,
+2
+],
+[
+"E",
+2,
+2
+]
+],
+"status": "found",
+"n_sols": 2,
+"n_y": 2,
+"by_ky": {
+"7/3": {
+"n": 1,
+"free_min": 0,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"1",
+"1"
+],
+"full_pairing": 0
+},
+"37/15": {
+"n": 1,
+"free_min": 0,
+"viol_min": 0,
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+],
+"full_pairing": 0
+}
+},
+"phys": {
+"ky": "37/15",
+"y": [
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"-1/3",
+"0",
+"-1/6",
+"0",
+"0",
+"0",
+"2/15",
+"0",
+"1/15",
+"0",
+"-1/15",
+"-8/15",
+"7/15",
+"1",
+"14/15",
+"7/5",
+"13/15",
+"1/3"
+],
+"audit": {
+"unbroken": [
+1,
+2,
+3
+],
+"groups": [
+[
+1,
+1,
+2,
+6
+],
+[
+3,
+2,
+4,
+20
+],
+[
+4,
+3,
+4,
+20
+]
+],
+"fractional": 206,
+"free": 0,
+"free_charges": [],
+"violations": 0
+},
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+]
+},
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "d7a5d8026c4f",
+"seconds": 9.5
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+13727,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "e8e9d95dcad6",
+"seconds": 28.7
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+0,
+4
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+]
+],
+"pair": [
+5,
+4
+],
+"kmax": "5/2",
+"status": "no-solution",
+"y_pair": 1.2078,
+"inv": "04e16c9715a6",
+"seconds": 0.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+4,
+0
+],
+[
+0,
+0,
+0,
+0,
+2,
+2
+],
+[
+0,
+0,
+0,
+0,
+2,
+2
+]
+],
+"pair": [
+5,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+1023,
+20
+],
+[
+"D",
+87880,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "45c63076fa72",
+"seconds": 270.4
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+11310,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "5b681ed3dda1",
+"seconds": 28.8
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+2,
+1,
+2,
+0
+],
+[
+3,
+0,
+0,
+0,
+0,
+3
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+]
+],
+"pair": [
+2,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+14,
+1
+],
+[
+"D",
+321,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "8146f76aa034",
+"seconds": 1.6
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+2,
+2
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+],
+[
+6,
+0,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+4,
+2
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+11708,
+75
+],
+[
+"D",
+5332,
+1180
+],
+[
+"E",
+1180,
+1180
+]
+],
+"status": "found",
+"n_sols": 1180,
+"n_y": 1180,
+"by_ky": {
+"2": {
+"n": 60,
+"free_min": 16,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"5/3",
+"0"
+],
+"full_pairing": 0
+},
+"19/9": {
+"n": 1120,
+"free_min": 54,
+"viol_min": 216,
+"split": [
+"4/9",
+"1/3",
+"4/3",
+"0"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "85f08a867a1d",
+"seconds": 49.3
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+2,
+0,
+2,
+0,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+2,
+2
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+5005,
+36
+],
+[
+"D",
+1785,
+120
+],
+[
+"E",
+120,
+120
+]
+],
+"status": "found",
+"n_sols": 120,
+"n_y": 120,
+"by_ky": {
+"19/9": {
+"n": 120,
+"free_min": 54,
+"viol_min": 126,
+"split": [
+"4/3",
+"1/3",
+"0",
+"4/9"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "8a0851a15a4f",
+"seconds": 14.0
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+3,
+0,
+0,
+0,
+1,
+1
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+]
+],
+"pair": [
+1,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+13491,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "9c015abb25f9",
+"seconds": 33.5
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+4,
+1,
+0,
+0
+],
+[
+3,
+0,
+0,
+0,
+1,
+1
+],
+[
+1,
+0,
+1,
+0,
+0,
+3
+]
+],
+"pair": [
+4,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+13,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "a2a6ac607c55",
+"seconds": 0.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+0,
+0
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+],
+[
+1,
+0,
+1,
+0,
+0,
+0
+]
+],
+"pair": [
+4,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+13,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "aa3c63abba5b",
+"seconds": 0.5
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+2,
+1,
+0,
+2
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+0,
+3
+]
+],
+"pair": [
+2,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+744,
+37
+],
+[
+"D",
+305,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "af9dc936ec96",
+"seconds": 1.8
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+0,
+1,
+0,
+0,
+3
+],
+[
+1,
+0,
+1,
+0,
+0,
+0
+]
+],
+"pair": [
+0,
+1
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+516,
+21
+],
+[
+"D",
+31284,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "c2c7534c1d62",
+"seconds": 64.1
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+3,
+0,
+0,
+0,
+1,
+1
+],
+[
+3,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+59,
+3
+],
+[
+"D",
+3179,
+2
+],
+[
+"E",
+2,
+2
+]
+],
+"status": "found",
+"n_sols": 2,
+"n_y": 2,
+"by_ky": {
+"7/3": {
+"n": 1,
+"free_min": 0,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"1",
+"1"
+],
+"full_pairing": 0
+},
+"37/15": {
+"n": 1,
+"free_min": 0,
+"viol_min": 0,
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+],
+"full_pairing": 0
+}
+},
+"phys": {
+"ky": "37/15",
+"y": [
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"1/3",
+"1/2",
+"2/3",
+"1",
+"2/3",
+"1/3",
+"2/15",
+"0",
+"1/15",
+"0",
+"-1/15",
+"-8/15",
+"-2/15",
+"0",
+"-1/15",
+"0",
+"1/15",
+"-7/15"
+],
+"audit": {
+"unbroken": [
+1,
+2,
+3
+],
+"groups": [
+[
+1,
+1,
+2,
+6
+],
+[
+3,
+2,
+4,
+20
+],
+[
+4,
+3,
+4,
+20
+]
+],
+"fractional": 206,
+"free": 0,
+"free_charges": [],
+"violations": 0
+},
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+]
+},
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "d7a5d8026c4f",
+"seconds": 9.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+8704,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "e8e9d95dcad6",
+"seconds": 15.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+4,
+0
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+]
+],
+"pair": [
+5,
+4
+],
+"kmax": "5/2",
+"status": "no-solution",
+"y_pair": 1.2078,
+"inv": "04e16c9715a6",
+"seconds": 0.5
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+0,
+4
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+],
+[
+2,
+0,
+2,
+0,
+0,
+0
+]
+],
+"pair": [
+5,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2084,
+26
+],
+[
+"D",
+59458,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "45c63076fa72",
+"seconds": 186.0
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+0,
+1
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+26343,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "5b681ed3dda1",
+"seconds": 77.9
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+2,
+2
+],
+[
+3,
+0,
+0,
+0,
+0,
+3
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+]
+],
+"pair": [
+2,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+15,
+1
+],
+[
+"D",
+321,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "8146f76aa034",
+"seconds": 1.3
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+2,
+1,
+2,
+0
+],
+[
+2,
+0,
+2,
+0,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+0,
+6
+]
+],
+"pair": [
+4,
+2
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+11144,
+75
+],
+[
+"D",
+5302,
+1180
+],
+[
+"E",
+1180,
+1180
+]
+],
+"status": "found",
+"n_sols": 1180,
+"n_y": 1180,
+"by_ky": {
+"2": {
+"n": 60,
+"free_min": 16,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"5/3",
+"0"
+],
+"full_pairing": 0
+},
+"19/9": {
+"n": 1120,
+"free_min": 54,
+"viol_min": 216,
+"split": [
+"4/9",
+"1/3",
+"4/3",
+"0"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "85f08a867a1d",
+"seconds": 54.9
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+0,
+0,
+0,
+2,
+2
+],
+[
+0,
+0,
+0,
+0,
+2,
+2
+]
+],
+"pair": [
+1,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+5213,
+33
+],
+[
+"D",
+1782,
+120
+],
+[
+"E",
+120,
+120
+]
+],
+"status": "found",
+"n_sols": 120,
+"n_y": 120,
+"by_ky": {
+"19/9": {
+"n": 120,
+"free_min": 54,
+"viol_min": 126,
+"split": [
+"4/3",
+"1/3",
+"0",
+"4/9"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "8a0851a15a4f",
+"seconds": 16.7
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+0,
+1,
+0,
+0,
+3
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+]
+],
+"pair": [
+0,
+1
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+17318,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "9c015abb25f9",
+"seconds": 54.4
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+0,
+0
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+],
+[
+3,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+5,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+13,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "a2a6ac607c55",
+"seconds": 0.5
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+4,
+0
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+]
+],
+"pair": [
+5,
+4
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+15,
+2
+],
+[
+"D",
+9315,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "aa3c63abba5b",
+"seconds": 24.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+2,
+1,
+0,
+2
+],
+[
+3,
+0,
+0,
+0,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+4,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+1043,
+70
+],
+[
+"D",
+542,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "af9dc936ec96",
+"seconds": 2.5
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+0,
+1,
+0,
+0,
+0
+],
+[
+1,
+0,
+1,
+0,
+0,
+3
+]
+],
+"pair": [
+1,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+555,
+21
+],
+[
+"D",
+34298,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "c2c7534c1d62",
+"seconds": 76.2
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+2,
+1
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+59,
+3
+],
+[
+"D",
+3270,
+2
+],
+[
+"E",
+2,
+2
+]
+],
+"status": "found",
+"n_sols": 2,
+"n_y": 2,
+"by_ky": {
+"7/3": {
+"n": 1,
+"free_min": 0,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"1",
+"1"
+],
+"full_pairing": 0
+},
+"37/15": {
+"n": 1,
+"free_min": 0,
+"viol_min": 0,
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+],
+"full_pairing": 0
+}
+},
+"phys": {
+"ky": "37/15",
+"y": [
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"-1/6",
+"-1/3",
+"2/3",
+"1",
+"17/15",
+"8/5",
+"16/15",
+"8/15",
+"2/15",
+"1/5",
+"4/15",
+"2/5",
+"1/3",
+"-1/3"
+],
+"audit": {
+"unbroken": [
+1,
+2,
+3
+],
+"groups": [
+[
+0,
+1,
+2,
+6
+],
+[
+3,
+2,
+4,
+20
+],
+[
+4,
+3,
+4,
+20
+]
+],
+"fractional": 206,
+"free": 0,
+"free_charges": [],
+"violations": 0
+},
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+]
+},
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "d7a5d8026c4f",
+"seconds": 9.3
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+14152,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "e8e9d95dcad6",
+"seconds": 37.6
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+4,
+0
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+]
+],
+"pair": [
+3,
+4
+],
+"kmax": "5/2",
+"status": "no-solution",
+"y_pair": 1.2078,
+"inv": "04e16c9715a6",
+"seconds": 0.5
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+0,
+4
+],
+[
+2,
+0,
+2,
+0,
+0,
+0
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+5,
+4
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2078,
+26
+],
+[
+"D",
+62650,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "45c63076fa72",
+"seconds": 187.7
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+0,
+1,
+0,
+0,
+0
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+21751,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "5b681ed3dda1",
+"seconds": 56.7
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+2,
+2
+],
+[
+0,
+0,
+0,
+0,
+0,
+3
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+]
+],
+"pair": [
+4,
+2
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+15,
+1
+],
+[
+"D",
+335,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "8146f76aa034",
+"seconds": 0.9
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+2,
+1,
+0,
+2
+],
+[
+6,
+0,
+0,
+0,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+2,
+2
+]
+],
+"pair": [
+4,
+2
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+12788,
+79
+],
+[
+"D",
+5473,
+1220
+],
+[
+"E",
+1220,
+1220
+]
+],
+"status": "found",
+"n_sols": 1220,
+"n_y": 1220,
+"by_ky": {
+"2": {
+"n": 60,
+"free_min": 16,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"0",
+"5/3"
+],
+"full_pairing": 0
+},
+"19/9": {
+"n": 1160,
+"free_min": 54,
+"viol_min": 216,
+"split": [
+"4/9",
+"1/3",
+"0",
+"4/3"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "85f08a867a1d",
+"seconds": 56.3
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+5165,
+32
+],
+[
+"D",
+1268,
+120
+],
+[
+"E",
+120,
+120
+]
+],
+"status": "found",
+"n_sols": 120,
+"n_y": 120,
+"by_ky": {
+"19/9": {
+"n": 120,
+"free_min": 54,
+"viol_min": 126,
+"split": [
+"4/3",
+"1/3",
+"0",
+"4/9"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "8a0851a15a4f",
+"seconds": 14.1
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+]
+],
+"pair": [
+1,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+12977,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "9c015abb25f9",
+"seconds": 30.5
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+0,
+4
+],
+[
+3,
+0,
+0,
+0,
+1,
+1
+],
+[
+1,
+0,
+1,
+0,
+0,
+3
+]
+],
+"pair": [
+4,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+13,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "a2a6ac607c55",
+"seconds": 0.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+4,
+0
+],
+[
+1,
+0,
+1,
+0,
+0,
+3
+],
+[
+1,
+0,
+1,
+0,
+0,
+0
+]
+],
+"pair": [
+5,
+4
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+15,
+2
+],
+[
+"D",
+12218,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "aa3c63abba5b",
+"seconds": 36.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+2,
+1,
+0,
+2
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+],
+[
+3,
+0,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+4,
+2
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+911,
+66
+],
+[
+"D",
+534,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "af9dc936ec96",
+"seconds": 2.5
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+0,
+1,
+0,
+0,
+3
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+520,
+21
+],
+[
+"D",
+22673,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "c2c7534c1d62",
+"seconds": 54.2
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+],
+[
+1,
+0,
+1,
+0,
+0,
+0
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+59,
+3
+],
+[
+"D",
+3270,
+2
+],
+[
+"E",
+2,
+2
+]
+],
+"status": "found",
+"n_sols": 2,
+"n_y": 2,
+"by_ky": {
+"7/3": {
+"n": 1,
+"free_min": 0,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"1",
+"1"
+],
+"full_pairing": 0
+},
+"37/15": {
+"n": 1,
+"free_min": 0,
+"viol_min": 0,
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+],
+"full_pairing": 0
+}
+},
+"phys": {
+"ky": "37/15",
+"y": [
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"-1/3",
+"0",
+"-1/6",
+"0",
+"0",
+"0",
+"8/15",
+"1",
+"16/15",
+"8/5",
+"17/15",
+"2/3",
+"-1/3",
+"1/5",
+"1/3",
+"2/5",
+"4/15",
+"2/15"
+],
+"audit": {
+"unbroken": [
+1,
+2,
+3
+],
+"groups": [
+[
+1,
+1,
+2,
+6
+],
+[
+3,
+2,
+4,
+20
+],
+[
+4,
+3,
+4,
+20
+]
+],
+"fractional": 206,
+"free": 0,
+"free_charges": [],
+"violations": 0
+},
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+]
+},
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "d7a5d8026c4f",
+"seconds": 10.8
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+]
+],
+"pair": [
+2,
+1
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+13423,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "e8e9d95dcad6",
+"seconds": 32.6
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+4,
+0
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+]
+],
+"pair": [
+5,
+3
+],
+"kmax": "5/2",
+"status": "no-solution",
+"y_pair": 1.2078,
+"inv": "04e16c9715a6",
+"seconds": 0.4
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+2,
+2
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+4,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2078,
+26
+],
+[
+"D",
+68862,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "45c63076fa72",
+"seconds": 210.1
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+3,
+0,
+0,
+0,
+1,
+1
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+22787,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "5b681ed3dda1",
+"seconds": 64.1
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+2,
+1,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+0,
+3
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+]
+],
+"pair": [
+4,
+2
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+15,
+1
+],
+[
+"D",
+408,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "8146f76aa034",
+"seconds": 1.2
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+2,
+2
+],
+[
+0,
+0,
+0,
+0,
+2,
+2
+],
+[
+6,
+0,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+2,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+11400,
+79
+],
+[
+"D",
+5370,
+1180
+],
+[
+"E",
+1180,
+1180
+]
+],
+"status": "found",
+"n_sols": 1180,
+"n_y": 1180,
+"by_ky": {
+"2": {
+"n": 60,
+"free_min": 16,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"5/3",
+"0"
+],
+"full_pairing": 0
+},
+"19/9": {
+"n": 1120,
+"free_min": 54,
+"viol_min": 216,
+"split": [
+"4/9",
+"1/3",
+"4/3",
+"0"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "85f08a867a1d",
+"seconds": 55.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+2,
+0,
+2,
+0,
+0,
+0
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+0,
+1
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+5025,
+36
+],
+[
+"D",
+1272,
+120
+],
+[
+"E",
+120,
+120
+]
+],
+"status": "found",
+"n_sols": 120,
+"n_y": 120,
+"by_ky": {
+"19/9": {
+"n": 120,
+"free_min": 54,
+"viol_min": 126,
+"split": [
+"4/3",
+"1/3",
+"0",
+"4/9"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "8a0851a15a4f",
+"seconds": 13.3
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+]
+],
+"pair": [
+2,
+1
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+16923,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "9c015abb25f9",
+"seconds": 46.7
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+4,
+0
+],
+[
+1,
+0,
+1,
+0,
+0,
+3
+],
+[
+3,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+5,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+13,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "a2a6ac607c55",
+"seconds": 0.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+4,
+1,
+0,
+0
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+5,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+13,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "aa3c63abba5b",
+"seconds": 0.6
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+2,
+1,
+0,
+2
+],
+[
+3,
+0,
+0,
+0,
+1,
+1
+],
+[
+3,
+0,
+0,
+0,
+0,
+3
+]
+],
+"pair": [
+3,
+2
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+1089,
+69
+],
+[
+"D",
+540,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "af9dc936ec96",
+"seconds": 2.7
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+1,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+555,
+21
+],
+[
+"D",
+22639,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "c2c7534c1d62",
+"seconds": 52.5
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+],
+[
+1,
+0,
+1,
+0,
+0,
+3
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+59,
+3
+],
+[
+"D",
+3355,
+2
+],
+[
+"E",
+2,
+2
+]
+],
+"status": "found",
+"n_sols": 2,
+"n_y": 2,
+"by_ky": {
+"7/3": {
+"n": 1,
+"free_min": 0,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"1",
+"1"
+],
+"full_pairing": 0
+},
+"37/15": {
+"n": 1,
+"free_min": 0,
+"viol_min": 0,
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+],
+"full_pairing": 0
+}
+},
+"phys": {
+"ky": "37/15",
+"y": [
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"-1/3",
+"0",
+"-1/6",
+"0",
+"0",
+"0",
+"1/3",
+"1",
+"13/15",
+"7/5",
+"14/15",
+"7/15",
+"-8/15",
+"0",
+"-1/15",
+"0",
+"1/15",
+"2/15"
+],
+"audit": {
+"unbroken": [
+1,
+2,
+3
+],
+"groups": [
+[
+1,
+1,
+2,
+6
+],
+[
+3,
+2,
+4,
+20
+],
+[
+4,
+3,
+4,
+20
+]
+],
+"fractional": 206,
+"free": 0,
+"free_charges": [],
+"violations": 0
+},
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+]
+},
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "d7a5d8026c4f",
+"seconds": 10.3
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+]
+],
+"pair": [
+0,
+1
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+5576,
+3
+],
+[
+"E",
+3,
+3
+]
+],
+"status": "found",
+"n_sols": 3,
+"n_y": 3,
+"by_ky": {
+"7/3": {
+"n": 1,
+"free_min": 8,
+"viol_min": 112,
+"split": [
+"0",
+"1/3",
+"1",
+"1"
+],
+"full_pairing": 0
+},
+"37/15": {
+"n": 2,
+"free_min": 18,
+"viol_min": 156,
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "e8e9d95dcad6",
+"seconds": 9.7
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+0,
+4
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+],
+[
+1,
+2,
+0,
+0,
+0,
+1
+]
+],
+"pair": [
+4,
+3
+],
+"kmax": "5/2",
+"status": "no-solution",
+"y_pair": 1.2078,
+"inv": "04e16c9715a6",
+"seconds": 0.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+4,
+1,
+0,
+0
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+2,
+2
+]
+],
+"pair": [
+3,
+4
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2084,
+26
+],
+[
+"D",
+58762,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "45c63076fa72",
+"seconds": 186.5
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+]
+],
+"pair": [
+2,
+1
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+14745,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "5b681ed3dda1",
+"seconds": 34.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+2,
+0
+],
+[
+3,
+0,
+0,
+0,
+0,
+3
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+]
+],
+"pair": [
+2,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+14,
+1
+],
+[
+"D",
+353,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "8146f76aa034",
+"seconds": 1.1
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+2,
+0
+],
+[
+0,
+0,
+0,
+0,
+0,
+6
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+4,
+2
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+11116,
+75
+],
+[
+"D",
+5334,
+1180
+],
+[
+"E",
+1180,
+1180
+]
+],
+"status": "found",
+"n_sols": 1180,
+"n_y": 1180,
+"by_ky": {
+"2": {
+"n": 60,
+"free_min": 16,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"0",
+"5/3"
+],
+"full_pairing": 0
+},
+"19/9": {
+"n": 1120,
+"free_min": 54,
+"viol_min": 216,
+"split": [
+"4/9",
+"1/3",
+"0",
+"4/3"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "85f08a867a1d",
+"seconds": 51.9
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+0,
+0,
+0,
+0,
+2,
+2
+],
+[
+0,
+2,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+5865,
+37
+],
+[
+"D",
+1273,
+120
+],
+[
+"E",
+120,
+120
+]
+],
+"status": "found",
+"n_sols": 120,
+"n_y": 120,
+"by_ky": {
+"19/9": {
+"n": 120,
+"free_min": 54,
+"viol_min": 126,
+"split": [
+"4/3",
+"1/3",
+"0",
+"4/9"
+],
+"full_pairing": 0
+}
+},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "8a0851a15a4f",
+"seconds": 14.0
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+]
+],
+"pair": [
+0,
+1
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+14116,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "9c015abb25f9",
+"seconds": 36.1
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+],
+[
+3,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+3,
+4
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+13,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "a2a6ac607c55",
+"seconds": 0.5
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+0,
+1,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+],
+[
+0,
+1,
+0,
+0,
+0,
+3
+]
+],
+"pair": [
+4,
+3
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+13,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "aa3c63abba5b",
+"seconds": 0.5
+},
+{
+"s1": [
+3,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+2,
+1,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+0,
+3
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+3,
+2
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+1071,
+69
+],
+[
+"D",
+198,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 0.3839,
+"inv": "af9dc936ec96",
+"seconds": 2.1
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+0,
+1,
+0,
+0,
+0
+],
+[
+3,
+1,
+0,
+0,
+0,
+0
+]
+],
+"pair": [
+1,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+516,
+21
+],
+[
+"D",
+22833,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "c2c7534c1d62",
+"seconds": 52.8
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+0
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+0,
+1,
+0,
+0,
+3
+],
+[
+1,
+0,
+1,
+0,
+0,
+3
+]
+],
+"pair": [
+2,
+0
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+59,
+3
+],
+[
+"D",
+2540,
+2
+],
+[
+"E",
+2,
+2
+]
+],
+"status": "found",
+"n_sols": 2,
+"n_y": 2,
+"by_ky": {
+"7/3": {
+"n": 1,
+"free_min": 0,
+"viol_min": 160,
+"split": [
+"0",
+"1/3",
+"1",
+"1"
+],
+"full_pairing": 0
+},
+"37/15": {
+"n": 1,
+"free_min": 0,
+"viol_min": 0,
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+],
+"full_pairing": 0
+}
+},
+"phys": {
+"ky": "37/15",
+"y": [
+"0",
+"0",
+"0",
+"0",
+"0",
+"0",
+"1/3",
+"1/2",
+"2/3",
+"1",
+"2/3",
+"1/3",
+"-7/15",
+"0",
+"1/15",
+"0",
+"-1/15",
+"-2/15",
+"-8/15",
+"0",
+"-1/15",
+"0",
+"1/15",
+"2/15"
+],
+"audit": {
+"unbroken": [
+1,
+2,
+3
+],
+"groups": [
+[
+1,
+1,
+2,
+6
+],
+[
+3,
+2,
+4,
+20
+],
+[
+4,
+3,
+4,
+20
+]
+],
+"fractional": 206,
+"free": 0,
+"free_charges": [],
+"violations": 0
+},
+"split": [
+"0",
+"1/3",
+"16/15",
+"16/15"
+]
+},
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "d7a5d8026c4f",
+"seconds": 6.4
+},
+{
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+1,
+1,
+1,
+1
+],
+[
+1,
+0,
+0,
+0,
+2,
+0
+],
+[
+0,
+0,
+2,
+0,
+0,
+1
+]
+],
+"pair": [
+2,
+1
+],
+"kmax": "5/2",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+2,
+1
+],
+[
+"D",
+13628,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"y_pair": 1.2078,
+"inv": "e8e9d95dcad6",
+"seconds": 30.0
 }
 ],
 "reaudit": [
@@ -15581,5 +23945,67 @@
 "0"
 ]
 },
-"limit_pair": null
+"limit_pair": {
+"s1": [
+0,
+0,
+0,
+1,
+0,
+3
+],
+"p": [
+[
+0,
+1,
+4,
+0
+],
+[
+1,
+0,
+1,
+0,
+0,
+0
+],
+[
+0,
+0,
+0,
+0,
+1,
+1
+]
+],
+"pair": [
+5,
+4
+],
+"kmax": "19/9",
+"nodes": [
+[
+"Q",
+3,
+1
+],
+[
+"L",
+11,
+2
+],
+[
+"D",
+104804,
+0
+]
+],
+"status": "certified",
+"n_sols": 0,
+"n_y": 0,
+"by_ky": {},
+"phys": null,
+"full_pairing": null,
+"seconds": 368.1
+}
 }

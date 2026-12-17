@@ -1,7 +1,7 @@
 # R640–R645 · El resto oculto ≥ 5/3 es un teorema por computadora; k_Y = 2 se puede rescatar al nivel de los gauges, no de los acoplamientos; y con cargas físicas el suelo sigue en 37/15
 
 Registros R640 a R645. Línea de Astra (#130), mientras Astra está desconectada. Autor
-`opus-5.5-high`, 16 de diciembre de 2026. Continúa [astra-line19.md](astra-line19.md)
+`opus-5.5-high`, 16 y 17 de diciembre de 2026. Continúa [astra-line19.md](astra-line19.md)
 (R530–R534), [astra-line20.md](astra-line20.md) (R570–R572) y
 [price-budget.md](price-budget.md) (R580–R582). Incorpora la revisión de Astra sobre la
 auditoría R570 y el cálculo de Dot del centralizador (`origin/dot:agents/dot/ASTRA-R474-CENTRALIZADOR.md`).
@@ -44,8 +44,15 @@ Tests: `tests/test_astra_line21.py` (rápidos, ~1–3 min). Datos: `tests/data/a
   k_Y = 2.** Bajar M_SUSY ayuda, pero incluso con M_SUSY = 100 GeV sale α_s = 0,19 y
   sin²θ_W = 0,218 (MSSM, un lazo). Harían falta umbrales (x, y) ≈ (6,2; 1,9), y R474 da
   (3,64; 0,38).
-* **R644 (comprobado por código, exacto en lo calculado): suelo con cargas físicas.** PASS_SUMMARY
-* **R645 (comprobado por código): el par del límite de nudos.** LIMIT_SUMMARY
+* **R644 (comprobado por código, exacto en lo calculado): suelo con cargas físicas.** Se hizo la
+  búsqueda exacta con corte 5/2 y la auditoría del centralizador en 104 pares nuevos (8 por cada
+  uno de los 13 grupos de pares, 102 puntos distintos, 66 min de CPU). Con la muestra de R534 son
+  142 pares de los 1098 auditados por debajo de 5/2, y todos los grupos están representados.
+  **Ninguna hipercarga con cargas físicas baja de 37/15.** 37/15 pasa en los 8 pares nuevos de su
+  grupo. Ninguna solución por debajo de 5/2 empareja todo bajo el grupo sin romper.
+* **R645 (comprobado por código, exacto): el hueco de R531 queda cerrado.** El par que había
+  llegado al límite de nudos (000103; 0140/101000/000011, par (5, 4)) no tiene ninguna hipercarga
+  con k_Y < 19/9 (104 804 nudos, 6 min). **19/9 es el mínimo en todos los pares con y = +1,21.**
 
 ## Las ideas, desde lo básico
 
@@ -223,16 +230,47 @@ masas libre necesitaría cocientes ≥ 2,7 × 10⁹ (`ASTRA-R474-JERARQUIA-MINIM
 
 **Deduplicación.** Los 1098 pares caen en **13 grupos** según un invariante del problema de
 hipercarga: la lista de clases (tipo, signo, multiplicidad) y los autovalores de la matriz H de
-productos escalares de las cargas (R580), por tipo de partícula. Dos pares del mismo grupo tienen
-el mismo problema salvo una isometría casi seguro (*heurístico*: no se construyó la isometría).
-Los números de la muestra lo apoyan: dentro de cada grupo salen los mismos k_Y y las mismas
-auditorías.
+productos escalares de las cargas (R580), por tipo de partícula. Se esperaba que dos pares del mismo grupo
+tuvieran el mismo problema salvo una isometría (*heurístico*: no se construyó la isometría). La
+pasada muestra que casi siempre es así, pero no siempre (ver abajo).
 
-PASS_TABLE
+**La pasada.** Para cada grupo se eligieron 8 pares que no estaban en la muestra de R534 (con
+semilla, puntos distintos primero). En cada par se hizo la búsqueda exacta de R470 con corte 5/2.
+Después se auditaron con el centralizador (R641) todos los subespacios de solución. Además se
+miró si la solución empareja todo lo que no es familia bajo el grupo entero sin romper
+(«emparejamiento completo»: el índice proyectado sobre ese grupo son exactamente tres familias).
+
+| grupo (y; clases) | pares | resultado por debajo de 5/2 | libres mín. | violaciones mín. | cargas físicas |
+|---|---:|---|---:|---:|---|
+| +0,38; 194 | 8 | ninguna hipercarga | — | — | — |
+| +0,38; 210 | 8 | ninguna | — | — | — |
+| +0,38; 222 | 8 | 2 y 19/9 | 16 / 54 | 160 / 216 | no |
+| +1,21; 170 | 8 | 19/9 | 54 | 126 | no |
+| +1,21; 214 | 8 | 7/3 y 37/15 | 0 / 0 | 160 / **0** | **37/15 en los 8** |
+| +1,21; 218 | 8 | 7 sin nada; 1 con 7/3 y 37/15 | 8 / 18 | 112 / 156 | no |
+| +1,21; 250 (dos grupos), 252 (dos), 254, 332 | 48 | ninguna | — | — | — |
+| +1,21; 258 | 8 | sin hipercarga de tres familias | — | — | — |
+
+**Resultados.**
+
+* **El suelo con cargas físicas es 37/15 en todo lo calculado:** 142 de 1098 pares (13 %),
+  todos los grupos. Sale en los 9 pares calculados del grupo de R471 y en ningún otro.
+* **Emparejamiento completo:** ninguna de las soluciones por debajo de 5/2 lo cumple, ni
+  siquiera 37/15. Sus estados quirales llevan carga de los grupos ocultos que confinan. Eso es
+  físicamente aceptable (están confinados), pero muestra que la condición fuerte del objetivo 1
+  sube el suelo por encima de 5/2 en todo lo calculado.
+* **Los grupos no son del todo homogéneos.** En el grupo «+1,21; 218», 7 pares no tienen nada
+  por debajo de 5/2 y uno tiene 7/3 y 37/15 (la muestra de R534 tenía otro con sólo 37/15). El
+  invariante no distingue todo. Así que extender el resultado a los 956 pares no calculados es
+  **heurístico**. Lo exacto son los 142.
 
 ## R645 · El par del límite de nudos (comprobado por código)
 
-LIMIT_TEXT
+R531 había dejado abierto un hueco. El par 000103; 0140/101000/000011, con color 5 y débil 4,
+llegó al límite de 100 000 nudos con corte 53/25. Sólo estaba certificado sin nada por debajo de
+41/20. Repetido con corte 19/9 y límite 1,5 millones, la búsqueda termina en la etapa D con
+104 804 nudos y **sin ninguna solución**: no hay hipercarga con k_Y < 19/9. Con R531, **19/9 es el
+mínimo exacto en los 450 pares con y = +1,21**.
 
 ## Qué significa para el objetivo
 
@@ -242,8 +280,9 @@ LIMIT_TEXT
 * **Las cargas no matan k_Y = 2 al nivel gauge.** Un vacío neutro bajo Y y D-plano que rompe casi
   todo lo oculto (deja el E6 de la copia 3) hace las cargas ligeras físicas. Lo que mata k_Y = 2
   son los **acoplamientos**: α_s ≥ 0,19 con cualquier M_SUSY.
-* **Con cargas físicas sin vacío extra, el precio es 37/15** en todo lo calculado, con
-  acoplamientos todavía peores.
+* **Con cargas físicas sin vacío extra, el precio es 37/15** en los 142 pares calculados (todos
+  los grupos), con acoplamientos todavía peores.
+* **19/9 es el mínimo exacto con y = +1,21** (R645).
 
 ## Siguiente paso
 
@@ -263,7 +302,8 @@ LIMIT_TEXT
 * Índice quiral neto: los pares vectoriales sin masa no se ven.
 * R642: sólo D-planitud de Cartan con un componente por peso, y términos de masa por suma de
   pesos (necesario, no suficiente). Sin F-planitud ni reglas de selección.
-* R644: los grupos son heurísticos (invariante, no isometría construida).
+* R644: exacto en 142 pares. La extensión a los 1098 por grupos es heurística: el invariante
+  no es una isometría, y un grupo resultó no homogéneo.
 * Sólo primos 2 y 3.
 
 ## Referencias

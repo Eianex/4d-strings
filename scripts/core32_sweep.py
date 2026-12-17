@@ -9,6 +9,8 @@ Usage (nice it; checkpoints in local/core32, each stage resumable):
 from __future__ import annotations
 
 import json
+import os
+import signal
 import sys
 import time
 from pathlib import Path
@@ -96,6 +98,15 @@ def balanced() -> None:
         print(name, d.get("factors"), d.get("anomaly"), d.get("error"), d["seconds"], flush=True)
 
 
+def _merge_write(path: Path, new: dict) -> None:
+    """Re-read the file and update only the given keys (several stages may write it)."""
+    cur = json.loads(path.read_text()) if path.exists() else {}
+    cur.update(new)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(cur, indent=0))
+    tmp.replace(path)
+
+
 def _points():
     """(tag, builder) for every computable level-1-colour reading."""
     from strings4d import core_thirty as c30
@@ -119,8 +130,8 @@ def _points():
         if "error" not in d:
             frozen[p.stem] = p
     for lab, path in frozen.items():
-        for (a, b), i3, al, il in m.embeddings(path):
-            yield ("II" if lab != "su4-Z6I" else "I", lab, f"{i3}/{il}/{al}",
+        for k, ((a, b), i3, al, il) in enumerate(m.embeddings(path)):
+            yield ("II" if lab != "su4-Z6I" else "I", lab, f"{i3}/{il}/{k}",
                    lambda path=path, a=a, b=b, al=al, i3=i3, il=il:
                    m.gen_point(path, a, b, al, i3, il))
 
@@ -141,17 +152,27 @@ def filt(only: list) -> None:
                     "seconds": round(time.time() - t, 1)}
         print(key, res[key].get("direct", {}).get("uc"), res[key].get("conj", {}).get("uc"),
               round(time.time() - t, 1), flush=True)
-        path.write_text(json.dumps(res, indent=0))
+        _merge_write(path, {key: res[key]})
 
 
-def floors(only: list, fams: tuple = (3, 2, 1)) -> None:
+CAP = 200000       # node cap of the floors stage (a capped search is reported as "cap")
+SECONDS = 300      # and a wall-clock cap per search
+
+
+def _timeout(*_):
+    raise TimeoutError
+
+
+def floors(only: list, fams: tuple = (3,)) -> None:
     """Full exact floors on every reading whose three-u^c price is <= 1.7."""
     from fractions import Fraction
 
     from strings4d import core_thirty as c30
 
     path = OUT / "filter.json"
-    fpath = OUT / "floors.json"
+    tag = os.environ.get("CORE32_TAG")
+    fpath = OUT / (f"floors-{tag}.json" if tag else "floors.json" if not only
+                   else f"floors-{'_'.join(only)}.json")
     out = json.loads(fpath.read_text()) if fpath.exists() else {}
     builders = {f"{lab}|{emb}": mk for _, lab, emb, mk in _points()
                 if not only or lab in only}
@@ -174,7 +195,19 @@ def floors(only: list, fams: tuple = (3, 2, 1)) -> None:
                 if str(f) in rec:
                     continue
                 t = time.time()
-                r = c30.floor(pt, f)
+                signal.signal(signal.SIGALRM, _timeout)
+                signal.alarm(SECONDS)
+                try:
+                    r = c30.floor(pt, f, max_nodes=CAP)
+                    signal.alarm(0)
+                except (RuntimeError, TimeoutError):
+                    signal.alarm(0)
+                    rec[str(f)] = {"floor": "cap", "nodes": CAP,
+                                   "seconds": round(time.time() - t, 1)}
+                    out[k2] = rec
+                    fpath.write_text(json.dumps(out, indent=0))
+                    print(k2, f, "cap", flush=True)
+                    continue
                 rec[str(f)] = {"floor": None if r.get("exact") is None else str(r["exact"]),
                                "index": r.get("index"), "attained": r.get("attained"),
                                "S": None if r["S"] is None else [[i, str(y)] for i, y in r["S"]],
@@ -210,10 +243,86 @@ def anatomy(only: list) -> None:
         path.write_text(json.dumps(res, indent=0))
 
 
+def report() -> None:
+    """Merge the stages into tests/data/core32_sweep.json and print the summaries."""
+    from collections import Counter
+    from fractions import Fraction as Fr
+
+    res = json.loads((OUT / "filter.json").read_text())
+    fl: dict = {}
+    for p in sorted(OUT.glob("floors*.json")):
+        for k, v in json.loads(p.read_text()).items():
+            fl.setdefault(k, {}).update(v)
+    census = {r["label"]: r for r in json.loads((OUT / "census.json").read_text())}
+    rows = []
+    for key, v in res.items():
+        for rd in ("direct", "conj"):
+            r = v.get(rd, {})
+            an = r.get("anatomy") or {}
+            f3 = fl.get(f"{key}|{rd}", {}).get("3", {})
+            if an.get("lattice_gram"):      # recompute the bound for k distinct rows
+                lg = [[Fr(x) for x in row] for row in an["lattice_gram"]]
+                k = len(lg)
+                nrm = sum(lg[i][i] for i in range(k))
+                spr = sum(lg[i][i] + lg[j][j] - 2 * lg[i][j]
+                          for i in range(k) for j in range(i + 1, k))
+                den = k * nrm - spr - Fr(2, 3) * k * k - Fr(an["A2"])
+                an = dict(an, k=k, spread=str(spr), sum_norm2=str(nrm),
+                          bound=str(Fr(8, 9) * k * k / den) if den > 0 else None,
+                          bound_no_tr=str(Fr(8, 9) * k * k / (den + Fr(an["A2"]))))
+            rows.append({"point": v["point"], "family": v["family"], "emb": v["emb"],
+                         "reading": rd, "uc": r.get("uc"), "bound": an.get("bound"),
+                         "bound_no_tr": an.get("bound_no_tr"), "A2": an.get("A2"),
+                         "sum_norm2": an.get("sum_norm2"), "spread": an.get("spread"),
+                         "k": an.get("k"), "mult": an.get("mult"),
+                         "sectors": [sorted(x) for x in an.get("sectors") or []],
+                         "floor3": f3.get("floor"), "index3": f3.get("index"),
+                         "floor3_done": bool(f3)})
+    pts = sorted({r["point"] for r in rows})
+    data = {"points": pts,
+            "classes": {p: {k: census[p][k] for k in ("roots", "det", "points", "g0")}
+                        for p in pts if p in census},
+            "rows": rows}
+    dst = ROOT / "tests" / "data" / "core32_sweep.json"
+    dst.write_text(json.dumps(data, indent=0) + "\n")
+    budget = Fr(17, 10)
+    st = Counter()
+    for r in rows:
+        u = r["uc"]
+        st["readings"] += 1
+        if u is None:
+            st["no u^c triple"] += 1
+            continue
+        if Fr(u) > budget:
+            st["u^c > 1.7"] += 1
+            continue
+        st["u^c <= 1.7"] += 1
+        f = r["floor3"]
+        st["floor3 " + ("impossible" if f is None and "floor3" in r and r["index3"] is None
+                        and f != "cap" else str(f))] += 1
+    print(dict(st))
+    good = [r for r in rows if r["floor3"] not in (None, "cap") and Fr(r["floor3"]) <= budget]
+    for r in good:
+        print("3 families within budget:", r["point"], r["emb"], r["reading"], r["floor3"])
+    ratios = [Fr(r["uc"]) / Fr(r["bound"]) for r in rows if r["uc"] and r["bound"]]
+    print("price / CS bound: min", float(min(ratios)), "max", float(max(ratios)), len(ratios))
+    unt = [Fr(r["uc"]) for r in rows if r["uc"] and r["sectors"] and r["k"] == 3
+           and all(s == ["0"] for s in r["sectors"])]
+    print("rows by k:", Counter(r["k"] for r in rows if r["uc"]))
+    print("cheapest with k < 3:", sorted((Fr(r["uc"]), r["point"], r["emb"], r["reading"], r["k"])
+                                         for r in rows if r["uc"] and r["k"] and r["k"] < 3)[:5])
+    print("untwisted triples:", len(unt), "min price", min(unt) if unt else None)
+    print("min u^c price overall:", min((Fr(r["uc"]) for r in rows if r["uc"]), default=None))
+
+
+if __name__ == "__main__" and sys.argv[1] == "report":
+    report()
 if __name__ == "__main__" and sys.argv[1] == "anatomy":
     anatomy(sys.argv[2:])
 if __name__ == "__main__" and sys.argv[1] == "floors":
     floors(sys.argv[2:])
+if __name__ == "__main__" and sys.argv[1] == "floors12":
+    floors(sys.argv[2:], fams=(2, 1))
 if __name__ == "__main__" and sys.argv[1] == "balanced":
     balanced()
 if __name__ == "__main__" and sys.argv[1] == "filter":

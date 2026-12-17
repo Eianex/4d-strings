@@ -6729,3 +6729,87 @@ date = "2026-12-17"
 depends_on = ["R830", "R831", "R832", "R833", "R834", "R826"]
 assumptions = ["variant comparison only in the minimal vacuum (up to 3 FI singlets), not in extended vacua", "balanced (non term-by-term) F-flat vacua not explored; the adjoint-mass statement holds to the order checked", "no spacetime-SUSY-free alternative studied (R824 already excludes it at one loop)"]
 evidence = ["notes/core-48.md", "scripts/core48_variants.py", "tests/test_core_fortyeight.py::test_r831_minimal_vacuum_masses_and_up_texture"]
+
+[[result]]
+id = "R860"
+title = "Explicit superpotential of P47 (singlets + Phi, Phibar): no allowed pure-vev monomial below degree 5; the 54 of degree 5 are all U1 singlet x FI singlet S0 (o or n) x three theta singlets (Z3 rule on the plane-2 labels), then 1467 at degree 6, 342 at 7, 11142 at 8; every allowed monomial M allows M Tr(Phi Phibar)^p for p = 0..3 and conversely. The plane-2 H-momentum charge R_2 (theta singlets 1/3, all other singlets and Phi 0) sums to exactly 1 on every allowed term through degree 9: R_2 is an exact accidental R-symmetry of the singlet + Phi superpotential; it is first broken at degree 10 by 73080 terms with six theta singlets (e.g. the square of a degree-5 invariant), and at degree 7 by 54 terms with a vev of the hidden SU(3) triplet of U2"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R830", "R832"]
+assumptions = ["selection rules of core_fortyeight.rules_ok (gauge, Z6, H-momentum 'H', gamma, space group)", "det Phi terms ignored (first at order 11, core-48)", "degree 10 checked only for terms with six or more theta singlets"]
+evidence = ["notes/core-51.md", "src/strings4d/core_fiftyone.py", "tests/test_core_fiftyone.py::test_r860_catalogue_and_plane2_r_symmetry"]
+
+[[result]]
+id = "R861"
+title = "Phi sector of P47: on diagonal vevs F_{phi_i} = phibar_i Q(a_i), Q(x) = sum_k k dW/dp_k x^(k-1) with p_k = Tr(Phi Phibar)^k, so deg Q = (highest p_k) - 1. With p_k up to k = 2 (order <= 10, since M has degree >= 5) Q is linear: a nonzero adjoint mass term forces a_3 = a_2 (SU(5)_2 unbroken; Groebner basis {1} for a_3 != a_2); the SU(3) x SU(2) x U(1) direction needs Tr(Phi Phibar)^3 x M_5, order >= 11 (two split solutions)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R860"]
+assumptions = ["diagonal vevs with |phi_i| = |phibar_i| (D-flat)", "multi-trace terms included (p1^2, p1 p2, p1^3) with independent coefficients", "det Phi x M_6 also enters at order 11 and is not included"]
+evidence = ["src/strings4d/core_fiftyone.py::phi_sector_groebner", "tests/test_core_fiftyone.py::test_r861_phi_sector_needs_cubic_traces"]
+
+[[result]]
+id = "R862"
+title = "Adjoint mass in P47: m_8 = 2 |a_3 Q'(a_3)|, m_3 = 2 |a_2 Q'(a_2)| (canonical fields); in an SU(3) x SU(2) x U(1) vacuum Q = 3 f3 (x - a_3)(x - a_2), so m_8 = 6 |f3| |a_3| |a_3 - a_2|, m_8 / m_3 = |a_3 / a_2|. With f3 ~ sum of degree-5 invariants ~ eps^5 and M_X ~ 2e16 GeV fixed, m_8 ~ 8.5 |f3| v^3 M_X / g: 2e9-2e13 GeV for v = eps = 0.1-0.3 (string units), far below any unification threshold; a heavier adjoint needs Phi vevs of order M_string"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R861"]
+assumptions = ["O(1) coefficients", "M_string = 5e17 GeV, g = 0.7", "the formula is exact (symbolic); the size estimate is power counting"]
+evidence = ["src/strings4d/core_fiftyone.py::adjoint_masses", "src/strings4d/core_fiftyone.py::adjoint_mass_bound", "tests/test_core_fiftyone.py::test_r862_adjoint_mass_formula"]
+
+[[result]]
+id = "R863"
+title = "No supersymmetric vacuum of P47 balances terms of W at controlled vevs: because of the exact R_2 R-symmetry (R860) the Gale system of any support loses one degree of freedom and, for generic coefficients, an F-flat point has every pure-vev term zero term by term (Nelson-Seiberg); then f_p = 0, the adjoint is massless and the 24 direction flat, as in core-48. Numerically: 52k random supports with the U1 singlet, S0 and theta singlets, filtered by Gale (no coloop), counting (rank + linear F_X <= dimension of the invariant torus), D-flatness with the FI term and the R test, plus 33k unions of catalogue terms with hidden triplets: every support that passes the counting test has an accidental R-symmetry; Levenberg-Marquardt from 4 seeds on 24 such supports never converges (normalised F residual 0.6-1.2), while a positive control without R-symmetry converges to 1e-16. Breaking R_2 needs degree 10 (M_5^2): then |M_5| ~ |c_5 / c_10| = O(1), vevs ~ M_string"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R860", "R861"]
+assumptions = ["generic O(1) complex coefficients (seeded random)", "singlet degree <= 7 in the numerical search, Phi dressings p <= 3", "hidden-triplet search not exhaustive", "Nelson-Seiberg, hep-ph/9309299 (literature)"]
+evidence = ["src/strings4d/core_fiftyone.py::r_symmetry", "src/strings4d/core_fiftyone.py::gale_screen", "src/strings4d/core_fiftyone.py::solve", "tests/test_core_fiftyone.py::test_r863_solver_and_nelson_seiberg_obstruction"]
+
+[[result]]
+id = "R864"
+title = "Doublet-triplet in P47 beyond term-by-term flatness: below order 11 a_3 = a_2 is forced whenever the adjoint is massive (R861), so the doublet and triplet mass matrices are identical; at order >= 11 they are the same polynomial matrix at a_2 vs a_3, with the same generic rank. One light Higgs pair needs the 5-5b doublet matrix (23 x 20, three chiral 5's) to drop rank: codimension sigma + 1 in its entries, sigma the Hall surplus of its pattern (4 for a full matrix); no symmetry or missing-partner structure (no 50 or 75) makes it natural"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R833", "R861"]
+assumptions = ["one coefficient per term shared by all SU(5)_2 components", "codimension = Hall surplus + 1 is the generic-pattern statement"]
+evidence = ["src/strings4d/core_fiftyone.py::hall_surplus", "src/strings4d/core_fiftyone.py::pair_mass_matrices", "tests/test_core_fiftyone.py::test_r864_doublet_triplet_codimension"]
+
+[[result]]
+id = "R865"
+title = "One-loop unification of P47 with the adjoint (8,1) + (1,3) at m_A (MSSM above 1 TeV, measured alpha_em and sin^2 of core_fortynine): alpha_s(M_Z) = 0.110 with the adjoint at M_X, 0.111 at m_A = 6e15 GeV, and 0.118 at m_A = 3.5e13 GeV with M_X = 2.3e17 GeV (unification near the string scale, the light-adjoint mechanism of level-2 models). Without spacetime SUSY the adjoint does not help: SM + (8,1) + (1,3) misses by 8.2-8.7% for any m_A"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R824", "R843"]
+assumptions = ["one loop, MSSM thresholds at 1 TeV", "no light vector-like pairs", "the 6e15 GeV of core-48 (R835 note) is not reproduced by this calculation"]
+evidence = ["src/strings4d/core_fiftyone.py::unify_susy", "tests/test_core_fiftyone.py::test_r865_one_loop_unification"]
+
+[[result]]
+id = "R866"
+title = "Verdict core-51: going beyond term-by-term flatness does not rescue P47. The singlet + Phi superpotential has an exact accidental R-symmetry (plane-2 H-momentum) through degree 9, so supersymmetric vacua at controlled vevs are term-by-term flat (generic coefficients): no balanced vacuum gives the adjoint a mass, the 24 direction stays flat and doublet-triplet splitting stays a tuning. A massive adjoint plus SU(3) x SU(2) x U(1) breaking needs Tr(Phi Phibar)^3 terms (order >= 11) and R-breaking (degree 10, or hidden-triplet vevs), which puts the vevs at the string scale. The light-adjoint window that would fix alpha_s (m_A ~ 3e13 GeV, unification ~2e17 GeV) is of the size eps^5 M_string, but no controlled vacuum realises it"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R860", "R861", "R862", "R863", "R864", "R865", "R835"]
+assumptions = ["generic coefficients (no tuning)", "vevs <= ~0.3 M_string for control", "spacetime SUSY not required by the owner; the non-SUSY outcome is in R865"]
+evidence = ["notes/core-51.md", "tests/test_core_fiftyone.py"]

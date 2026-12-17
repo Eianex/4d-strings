@@ -4,6 +4,22 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (trigésima segunda entrada) · Núcleo, parte 60: con la regla correcta, el camino E8×E8 sigue cerrado
+
+**Qué se hizo.** Varios resultados que cerraron el camino E8×E8 Z6-II se calcularon con la regla de acoplamientos vieja, la "H", que la parte 58 mostró incorrecta. Era el caso del punto SU(5)-en-su(6)₁ con k_Y = 5/3, que no se dejaba romper. Los revisamos con la regla correcta. El punto D4+E7+E8 es un orbifold de red y le faltan los datos que necesita la regla exacta: puntos fijos, osciladores y fases γ. Por eso allí usamos dos reglas "envolventes" que permiten todo lo que la regla exacta permite: lo que falta con ellas falta con seguridad.
+
+**Qué salió.**
+- **La SU(5) no se puede romper con ningún valor de vacío de ningún campo, con cualquier regla.** Es pura teoría de grupos: los 238 candidatos son singletes de su(5). *Comprobado por código, exacto.*
+- **Top y charm siguen degenerados.** El acoplamiento del top y la masa vectorial principal son cúbicos no torcidos, así que son seguros; la masa que rompería la degeneración necesita grado ≥ 5. *Comprobado por código.*
+- **Ningún acoplamiento de grado 3 cambia.** La regla correcta puede bajar 266 de las 1108 entradas de las tablas de grados, todas a grados 4–6, y no sube ninguna. Las tablas de dobletes y tripletes no cambian.
+- **Los acoplamientos que podrían desaparecer empeoran el modelo.** De las 10 masas del sector de Higgs, solo 6 son seguras; si fallan las otras 4, quedarían pares ligeros de más.
+- **P50a y P50b conservan sus Yukawas renormalizables:** el top sigue permitido. *Comprobado por código.*
+- **El resto de resultados con la regla vieja no afecta al veredicto D = 4:** la lista completa está en `notes/core-60.md` §9.
+
+**Qué significa.** El cierre del camino E8×E8 no dependía de la regla equivocada: se apoya en teoría de grupos y en acoplamientos seguros. El trabajo vuelve a la línea 6A (V*), ya con la regla correcta desde el principio.
+
+**Registro:** R950–R956.
+
 ## 17 de diciembre de 2026 (trigésima primera entrada) · Núcleo, parte 57: V*, el puente dentro de 6A, no da tres familias
 
 **Qué se hizo.** La parte 56 encontró que V* = (0⁷, 1/6, (1/3)⁷, 1/2) es la única clase Spin(32)/Z2 de Z6-II que encaja en la forma 6A, la que da D = 4. Aquí recorrimos todas sus líneas de Wilson discretas sobre el toro SU(3)³: la de orden 3 en el plano SU(3) y todos los pares de orden 2, en forma entera y espinorial, con todas las maneras de subirlas a la red. Cada modelo tuvo que pasar tres filtros:

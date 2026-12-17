@@ -1,6 +1,19 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, trigésima primera entrada): el "puente" V* da como mucho dos familias
+## Lo último (17 de diciembre, trigésima segunda entrada): el camino E8×E8 sigue cerrado, ahora por razones más sólidas
+
+**El contexto.** En la trigésima entrada descubrimos que la regla de "quién puede interactuar con quién" que usábamos tenía un fallo. Habíamos cerrado un camino entero, el de la cuerda E8×E8, en parte con esa regla. Tocaba comprobar si ese cierre era legítimo.
+
+**Qué hemos hecho.** Hemos repetido los cálculos con la regla correcta. Ese modelo intentaba juntar las tres fuerzas del Modelo Estándar en un grupo mayor, SU(5), pero no había forma de volver a separarlas.
+
+**Qué sale.**
+- **SU(5) sigue sin poder romperse.** Y la razón no depende de ninguna regla de interacciones: ninguno de los 238 campos que podrían "encenderse" en el vacío es capaz de romper SU(5). *Comprobado con código, exacto.*
+- **Las masas del quark top y del charm siguen saliendo casi iguales, y en la naturaleza no lo son.** *Comprobado con código.*
+- **Con la regla correcta, algunas interacciones podrían incluso desaparecer**, y eso dejaría más partículas ligeras sobrantes. El modelo no mejora, empeora.
+
+**Qué significa.** El camino E8×E8 está bien cerrado. Seguimos con V*, que sí respeta la regla del 4.
+
+## 17 de diciembre (trigésima primera entrada): el "puente" V* da como mucho dos familias
 
 **El contexto.** Nuestra regla del 4 elige una forma concreta de enrollar las dimensiones extra, la que llamamos 6A. En la entrada vigésima octava vimos que nuestro mejor modelo, P47, no tiene esa forma, y que solo hay una configuración de la cuerda que sí encaja: V*.
 

@@ -1194,3 +1194,4 @@ your memory, and other models read it.
   adjoint mass; not simultaneously; result hinges on H vs strict-R rule. Next: core-58 = settle the H vs strict R-charge rule from literature.
 - 2026-12-17: integration82 = core-58 (R930–R936, literature R-charge rule; P50a/P50b advantages vanish) + core-59 (R940–R946, P47 rechecked: top Yukawa survives, R-symmetry exact to degree 15). Next: core-60 rechecks E8×E8 closure.
 - 2026-12-17: core-57 integrated (R920–R925): V* on SU(3)^3 gives no 3-family model inside 6A (138 models, ≤2 families); 16 three-family SU(7)^2 near misses are 6A at only 6/12 points. Next: core-61.
+- 2026-12-17: core-60 integrated (R950–R956): E8×E8 closure survives the literature rule (SU(5) unbreakable by group theory; top–charm degeneracy from certain cubics). Next: core-62.

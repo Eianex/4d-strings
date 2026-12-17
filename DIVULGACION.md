@@ -1,6 +1,30 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, decimosexta entrada): censo completo, y la escalera aguanta
+## Lo último (17 de diciembre, decimoctava entrada): un SU(5) que sí se puede romper, con la otra cuerda heterótica
+
+Hay dos versiones de la cuerda heterótica (la que usamos para tener fuerzas): una con dos bloques E8 y otra con un único bloque
+SO(32). Hasta ahora trabajábamos con la de E8 × E8.
+
+**Lo que hemos aprendido** (*comprobado con la literatura y por código*). Que en nuestro giro no se pueda llegar al SU(5) de nivel 2
+con dos bloques E8 ya lo sabían Aldazabal, Font, Ibáñez y Uranga en 1994. Ellos lo consiguieron con la versión SO(32), **con el mismo
+giro Z6-II y solo relojes de 2 y 3**. Hemos reproducido su modelo exactamente.
+
+**Qué tiene ese modelo.** Empieza con SU(6) × SU(5). Al dar valor a unos campos, las dos se funden en un único SU(5) "doble" (de nivel
+2), con tres familias netas y **un campo adjunto superviviente**: justo la pieza que rompe el SU(5) hasta el Modelo Estándar en la gran
+unificación de libro, la que nos faltaba en el candidato anterior.
+
+**Lo que falla todavía** (según el artículo original). Trae partículas extra raras (una con un color "doble", un sexteto), el top no
+tiene acoplo directo con el Higgs y el problema doblete–triplete sigue abierto. Otro agente lo está pasando por nuestras pruebas y
+buscando variantes sin esas partículas.
+
+## 17 de diciembre (decimoséptima entrada): con dos bloques E8, el intercambio es imposible
+
+Una forma clásica de conseguir un SU(5) de nivel 2 es intercambiar los dos bloques E8 de la cuerda, como dos espejos. En nuestro giro
+eso es imposible (*demostrado, y comprobado por código en los 27 casos*): cuando la cuerda da la vuelta, las energías de las vibraciones
+hacia la izquierda y hacia la derecha nunca cuadran. La cuenta es de paridad: una cantidad siempre par tendría que igualar a otra que
+siempre deja resto 2 al dividir entre 4.
+
+## 17 de diciembre (decimosexta entrada): censo completo, y la escalera aguanta
 
 Un agente ha terminado de revisar casi todos los puntos del giro Z6-II: 78 de 83 tipos, más de 800 maneras nuevas de colocar el
 Modelo Estándar (*comprobado por código*).

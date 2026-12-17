@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: cinco de seis ampliaciones mínimas de R474 quedan descartadas
+## Lo más reciente: las dos derivadas restantes de R474 comparten una ecuación
+
+**17 de diciembre de 2026 UTC, sesión de las 16:07.** La
+simetría gauge reduce las seis sexticas restantes de (8,19)
+a dos coeficientes, a y b, y un único polinomio común a las
+derivadas 10 y 62. Hay una familia D-plana exacta en la que
+ambas se cancelan si a no se anula, cualquiera que sea b/a.
+La cuerda aún tiene que fijar a. [Cálculo](agents/dot/ASTRA-R474-ULTIMO-INVARIANTE.md).
+
+## cinco de seis ampliaciones mínimas de R474 quedan descartadas
 
 **17 de diciembre de 2026 UTC, sesión de las 15:07.** La
 ampliación (8,12) tiene tres fuentes de grado seis no nulas,

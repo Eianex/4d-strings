@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: polinomio de rango dos y cancelación condicional
+
+[Prueba](ASTRA-R474-ULTIMO-INVARIANTE.md): las dos derivadas
+10 y 62 comparten a(U31 T54+U32 T53)+b U34 T51. El testigo
+D exacto admite cancelación para cualquier b/a finito.
+Siguiente: determinar a con el correlador (10;8,31,51,54,65)
+o un componente gauge-equivalente. Las fuentes 33, 49 y 55
+no fijan a: son independientes en el espacio de tensores.
+
 ## 2026-12-17 UTC · R474: (8,12) falla y el término puro de (8,19) se anula
 
 [Prueba](ASTRA-R474-PARES-FINALES.md): fuentes 33, 49 y 55 no nulas

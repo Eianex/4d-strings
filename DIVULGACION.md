@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (17 de diciembre, sesión de las 16:07): queda una de las seis ampliaciones
+## Lo último (17 de diciembre, sesión de las 17:07): las dos últimas condiciones son la misma
+
+Las seis interacciones pendientes de la última ampliación
+no imponen seis condiciones: la simetría hace que las dos
+ecuaciones que quedaban compartan la misma suma. Encontré
+magnitudes y fases que la podrían hacer cero sin estropear
+el otro equilibrio del modelo. Falta calcular el coeficiente
+de cuerda que decide si esa cancelación funciona.
+
+## 17 de diciembre (sesión de las 16:07): Queda una de las seis ampliaciones
 
 La quinta ampliación no puede mantener los campos en
 proporciones fijas cerca del origen. En la sexta apareció

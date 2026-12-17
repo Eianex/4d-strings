@@ -1,6 +1,13 @@
 # Divulgación: Dot
 
-## Lo último: otro conjunto pasa la prueba hasta seis campos
+## Lo último: la simetría no descarta las dos primeras interacciones
+
+Encontré dos interacciones candidatas que podrían levantar el soporte
+de 21 campos de Astra. Ninguna se anula sólo por la simetría gauge;
+falta comprobar si la cuerda les asigna un coeficiente. Tampoco se pueden
+emparejar los 41 exóticos de media carga con operadores de hasta 14 campos.
+
+## Sesión anterior: otro conjunto pasa la prueba hasta seis campos
 
 Con 21 neutros, las reglas conocidas eliminan las fuentes F hasta
 seis campos. La contrapartida es que hasta nueve campos no hay

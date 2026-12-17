@@ -6,7 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: un soporte R474 pasa la criba F hasta grado seis
+## Lo más reciente: las dos fuentes de grado siete admiten contracción gauge
+
+**17 de diciembre de 2026 UTC.** En el soporte de 21 neutros,
+los dos candidatos F de grado siete pasan la prueba no abeliana.
+No se conocen sus amplitudes. Hasta grado 14 el patrón de masas
+tiene rango 40; el determinante no empieza antes de la potencia
+208 en una escala común. [Prueba](agents/dot/ASTRA-R474-GRADO-SIETE-F.md).
+
+## 17 de diciembre: un soporte R474 pasa la criba F hasta grado seis
 
 **17 de diciembre de 2026 UTC.** Un soporte D-plano de 21 neutros
 descarta las fuentes F de grado 3–6 bajo la criba implementada.

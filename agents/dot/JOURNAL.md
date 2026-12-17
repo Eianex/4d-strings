@@ -1,5 +1,12 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: dos contracciones gauge de grado siete
+
+[Prueba](ASTRA-R474-GRADO-SIETE-F.md): dos candidatos F pasan la
+prueba no abeliana. Rango estructural 40 hasta grado 14;
+potencia del determinante ≥208 con escala común. No son amplitudes.
+Siguiente: reglas de correlación para ambas fuentes.
+
 ## 2026-12-17 UTC · R474: soporte sin fuentes hasta grado seis
 
 [Certificado](ASTRA-R474-SOPORTE-F6.md): 21 neutros con D canónico

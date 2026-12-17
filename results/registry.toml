@@ -6301,3 +6301,75 @@ date = "2026-12-17"
 depends_on = ["R790", "R791", "R770"]
 assumptions = ["U3 content from the sigma and shift phases of the untwisted sector only; the model itself is not consistent (R790)", "routes (a)-(c) are ideas to check: no model built"]
 evidence = ["notes/core-44.md", "tests/test_core_fortyfour.py::test_r793_u3_adjoint"]
+
+[[result]]
+id = "R810"
+title = "Literature check of how heterotic level-2 GUTs get level 2. Aldazabal-Font-Ibanez-Uranga (hep-th/9410206, sec. 5, eq. p10) already prove R790: E8 <-> E8' symmetric shifts V = (d/N) x (d/N) need 2 sum d^2 - (a^2 + b^2 + c^2) = 0 mod 2N, impossible for even N since the first term is 0 mod 4 and the second 2 mod 4 ('the permutation modding mechanism in E8 x E8 through symmetric orbifolds cannot possibly work'). Their level-2 models use the Spin(32)/Z2 string instead: (i) permutation of SO(10) sub-blocks (5 coordinate pairs, vacuum shift R/16) realised as a quantised Wilson line (theta, e1 | Pi, W) in Z4 on SU(4)^2 or Z2 x Z2 (hep-th/9410206 sec. 5; hep-th/9508033 sec. 2-3), and (ii) flat directions that break a level-1 SU(6) x SU(5) to the diagonal SU(5)_2 in T6/Z6' = Z6-II, v = (1, 2, -3)/6 on SU(3)^3, V = (1/6)(1^6, -2^5, 3^4, 0), no Wilson lines (hep-th/9508033 sec. 5.2: 3 net families, an exotic 15 + 9 x 5, an adjoint 24 in U3, no tree-level top Yukawa). Dienes-March-Russell (hep-th/9604112 sec. 7) list SU(5)_2 as reachable only by diagonal embeddings. Kakushadze-Tye (hep-th/9512155, a talk) use asymmetric non-abelian orbifolds for level 2-3 GUTs. Lewellen (Nucl. Phys. B337 (1990) 61) and Font-Ibanez-Quevedo (Nucl. Phys. B345 (1990) 389) were not read"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R790"]
+assumptions = ["hep-th/9410206 and hep-th/9508033 read from the arXiv TeX source (sections quoted in the note); hep-th/9604112 and hep-th/9512155 read in part from the arXiv HTML; Lewellen and FIQ not read"]
+evidence = ["notes/core-46.md", "arXiv:hep-th/9410206", "arXiv:hep-th/9508033", "arXiv:hep-th/9604112", "arXiv:hep-th/9512155"]
+
+[[result]]
+id = "R811"
+title = "Independent reproduction of the AFIU Spin(32)/Z2 T6/Z6-II model (v = (0, 1/6, 1/3, -1/2), SU(3)^3 lattice, V = (1/6)(1^6, -2^5, 3^4, 0)) with new code (strings4d.core_fortysix: orthonormal lattice enumeration, theta-phase p_sh.V - q_sh.v + (N - Nbar).v - (k/2)(V^2 - v^2), fixed-point multiplicities 12 | 6, 3 | 8, 4, 4): gauge group SU(6) x SU(5) x SO(8) x U(1)^3 and every entry of the AFIU table (U1, U2, U3, theta, theta^2 = our T2 + T4, theta^3) with multiplicities and charges match exactly. SU(6) and SU(5) cubic anomalies vanish (the opposite vacuum-phase sign gives 203364, so the convention is fixed); Tr(Q1, Q2, Q3) = (-144, 120, -72): one anomalous U(1). Control: the E8 x E8 standard embedding gives E6 x E8 with vanishing E6 anomaly"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R810"]
+assumptions = ["symmetric shift orbifold without Wilson lines; fixed-point multiplicities for the SU(3)^3 lattice; gauge-singlet untwisted moduli (internal oscillators) not listed", "exact rational arithmetic"]
+evidence = ["notes/core-46.md", "tests/test_core_fortysix.py::test_r811_afiu_table_reproduced", "tests/test_core_fortysix.py::test_r811_anomalies_and_phase_convention", "tests/test_core_fortysix.py::test_r811_control_e8_standard_embedding"]
+
+[[result]]
+id = "R812"
+title = "Level-2 SU(5) with primes 2 and 3 only, in the R811 model: vevs <(6^i, 5b^a)> = <(6b^i, 5^a)> = nu delta^{ia} (i, a <= 5) in U3 break SU(6) x SU(5) to the diagonal SU(5) whose simple roots have Gram 2 C_A4 (level 2: k_Y = 10/3, k_Y/k2 = 5/3, sin^2 theta_W = 3/8). Under SU(5)_2 the left-handed matter has net 3 x (10b + 5), one exotic 15b and 9 extra 5 (SU(5) anomaly 0); both 24s of the spectrum are in U3, one is eaten, one adjoint survives (with the 5 + 5b and a singlet eaten). The direction is D-flat at the Cartan level including the FI term of the anomalous U(1): a non-negative solution uses only U3 (SO(8) 8v, Q3 = +1, two weights) and U1 (sixth component of the 6, Q3 = +1) besides an imbalance of the U3 pair; cubic F-terms vanish (the only U1 x U3 x U2 coupling contracts orthogonal SU(6) components) and pure U1/U3 monomials are forbidden by the H-momentum rule"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R811"]
+assumptions = ["net chiral counts and adjoint count are numerical (exact); F-flatness to all orders is a selection-rule argument (heuristic); off-Cartan SO(8) D-terms for the two 8v weights e16 +- e12 vanish (difference 2 e12 is not a root); FI sign convention: sum q |phi|^2 = -T with T the anomalous vector", "vector-like masses and the removal of the extra 10 follow AFIU's coupling argument, not recomputed"]
+evidence = ["notes/core-46.md", "tests/test_core_fortysix.py::test_r812_diagonal_su5_level_two", "tests/test_core_fortysix.py::test_r812_fi_term_cancelled_keeping_su5"]
+
+[[result]]
+id = "R813"
+title = "No level-2 SU(5) in E8 x E8 heterotic T6/Z6-II (symmetric, any torus lattice, abelian or non-abelian Wilson lines), neither from the orbifold projection nor from flat directions. SU(5)_2 must be the diagonal of two level-1 SU(5) (R810, DMR). (i) If both lie in one E8 they are the regular A4 + A4 with glue {(c, 2c)} mod 5; the only glue-preserving exchanges are (x, y) -> (y, xb) and (yb, x), which fix SO(5), so no automorphism fixes the diagonal (or antidiagonal) SU(5): it is never an unbroken orbifold group; across the two E8s it needs the swap, excluded by R790/R791. (ii) Breaking SU(5)_a x SU(5)_b to the diagonal needs a massless field with a component (R, Rbar), R nontrivial: no E8 vector lies in a class (c, -c), c != 0, of A4 + A4 (untwisted roots never), and a twisted state in such a class has p^2/2 >= 4/5, while massless Z6-II twisted states have p^2/2 <= 1 - E0 <= 7/9"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "symbolic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R790", "R791", "R810"]
+assumptions = ["DMR classification: SU(5) at level 2 only by diagonal embeddings in level-1 simply-laced groups (literature, hep-th/9604112 sec. 7, read in part)", "level-1 SU(5) subalgebras of E8 x E8 are regular (index 1 in a simply-laced algebra)", "symmetric orbifold: twisted E0 fixed by the rotation; asymmetric constructions escape (ii)"]
+evidence = ["notes/core-46.md", "tests/test_core_fortysix.py::test_r813_e8e8_no_diagonal_breaking"]
+
+[[result]]
+id = "R814"
+title = "SU(5)_2 to the Standard Model by the same flat direction: unequal U3 vevs <(6, 5b)> = <(6b, 5)> = diag(nu, nu, nu, mu, mu) (equivalently a vev of the surviving adjoint 24 along hypercharge) are D-flat (each a balanced pair) and F-flat by the same U3-only argument, and break SU(6) x SU(5) directly to SU(3)_2 x SU(2)_2 x U(1)_Y with Y = (y, 0, y, 0^5), y = (-1/3^3, 1/2^2), |Y|^2 = 5/3, k_Y = 10/3. GUT breaking is a modulus of the U3 plane (no adjoint potential at tree level), so its scale is not fixed perturbatively"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R812"]
+assumptions = ["flatness to all perturbative orders from the H-momentum rule (pure U3 monomials forbidden); non-perturbative and SUSY-breaking potentials ignored", "k_Y from the embedding norm (k = 2 |Y|^2 in the normalisation where level-1 SU(5) gives 5/3)"]
+evidence = ["notes/core-46.md", "tests/test_core_fortysix.py::test_r812_diagonal_su5_level_two"]
+
+[[result]]
+id = "R815"
+title = "Verdict and next step. Level-2 SU(5) with an adjoint is reachable with primes 2 and 3 in Z6-II, but in the Spin(32)/Z2 heterotic string (R811-R814), not in E8 x E8 (R790/R791/R813); the route is a flat direction to a diagonal subgroup, none of the R793 routes. In E8 x E8 a twisted bifundamental (5, 5b') needs a sector with 1 - E0 >= 4/5, i.e. a (0, 1/4, -1/4) or (0, 1/6, -1/6) twist: with primes 2 and 3 these are Z8-II, Z12-I, Z12-II, Z2 x Z4, Z2 x Z6, Z3 x Z6, Z4 x Z4, Z6 x Z6 (not Z3, Z4, Z6-I, Z6-II, Z2 x Z6', Z3 x Z3). Costs of the AFIU point: an exotic 15b (a colour sextet), 9 extra 5, no tree-level top Yukawa (theta^3 10b have no 10b 10b 5 coupling, AFIU), doublet-triplet splitting open"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R812", "R813"]
+assumptions = ["the E0 table is exact (code); that a massless twisted (5, 5b') exists in those groups is not built (necessary condition only)", "top Yukawa and doublet-triplet statements are AFIU's, not recomputed"]
+evidence = ["notes/core-46.md", "tests/test_core_fortysix.py::test_r815_point_groups_hosting_bifundamentals"]

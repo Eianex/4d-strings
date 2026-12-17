@@ -8564,3 +8564,87 @@ date = "2026-12-17"
 depends_on = ["R1201", "R1220", "R1221", "R1222", "R1223", "R1224"]
 assumptions = ["the thesis is a conjecture built on the formal and literature items above"]
 evidence = ["notes/front-b-3.md"]
+
+[[result]]
+id = "R1230"
+title = "Front B-4: 1/2 + 1/3 + 1/6 = 1 is a theorem on K3/Z6: with F(1,2,3,6) = 24, 8, 6, 2 there are exactly 2 orbits of each type (stabiliser 1, 2, 3, 6), so chi = 2 sigma(6) = 24, chi(X/G) = 2 tau(6) = 8, chi^orb = 2(1 + 1/2 + 1/3 + 1/6) = 4 = 24/6, and 1/2 + 1/3 + 1/6 = 1 says the singular strata carry the same orbifold Euler number (2) as the free stratum; for every square-free N the orbit types are uniform with multiplicity 24/sigma(N) = D - 2; for balanced shapes the twisted vacuum is -chi^orb/24"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1220", "R1224"]
+assumptions = ["Nikulin-Mukai fixed-point numbers as in R1214/R1220; the free stratum is counted by its Euler number"]
+evidence = ["lean:FourDStrings.FrontB4.orbit_types_six", "lean:FourDStrings.FrontB4.half_third_sixth_balance", "tests/test_front_b4.py::test_orbit_types_uniform_for_squarefree", "tests/test_front_b4.py::test_half_third_sixth_is_orbifold_euler_balance", "notes/front-b-4.md"]
+
+[[result]]
+id = "R1231"
+title = "Front B-4: 1 - zeta_6 is a unit (|1 - zeta_6|^2 = 1, unique to order 6), so every fixed point of a symplectic order-6 automorphism has Atiyah-Bott weight 1 and |Fix| = holomorphic Lefschetz number = chi(O_K3) = 2; an observation, it does not derive D"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1230"]
+assumptions = ["Atiyah-Bott holomorphic Lefschetz formula (Ann. of Math. 88 (1968) 451), quoted, not re-read"]
+evidence = ["doi:10.2307/1970721", "tests/test_front_b4.py::test_twin_atiyah_bott", "notes/front-b-4.md"]
+
+[[result]]
+id = "R1232"
+title = "Front B-4: the non-symplectic twin of 6A exists: on y^2 = x^3 + (t^2-a)^2 (t^2-b)^2 (t^2-c)(t^2-d), sigma(x,y,t) = (w x, -y, -t) has order 6, sigma* Omega = w Omega, sigma^3 a Nikulin involution (8 points), sigma^2 non-symplectic of Artebani-Sarti type (n,k,g) = (4,2,1), m = 6; Lefschetz numbers (24, 2, 6, 8) give the rational class of 6A; exactly 2 fixed points of weight (zeta^3, zeta^5), no fixed curve, as forced by holomorphic Lefschetz; the generic family y^2 = x^3 + A t^12 + B t^6 + C has the symplectic 6A but no twin (four type IV fibres are needed)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1222"]
+assumptions = ["fixed loci computed geometrically on the explicit surface (standard fibre rules); only the rational (not integral) action on H^2(K3, Z) is checked; Artebani-Sarti formulas read in arXiv:0801.3101 Thm 2.2 / Cor 2.7; the example is probably known, no novelty claimed"]
+evidence = ["tests/test_front_b4.py::test_twin_is_rationally_6a", "tests/test_front_b4.py::test_twin_atiyah_bott", "tests/test_front_b4.py::test_generic_family_has_symplectic_6a_but_no_twin", "lean:FourDStrings.FrontB4.twin_rational_class", "lean:FourDStrings.FrontB4.twin_fixed_points", "lean:FourDStrings.FrontB4.weierstrass_twin", "arXiv:0801.3101", "arXiv:1006.1604", "arXiv:0912.5228", "notes/front-b-4.md"]
+
+[[result]]
+id = "R1233"
+title = "Front B-4: the twin on K3 x T^2 (hexagonal T^2 turned by 1/3) acts on the heterotic Narain directions as (6A | 1^2 3^2): left internal = 20 negative + T^2_L = 2^2 3^2 6^2, right internal = positive 4-plane (Omega-plane turned) + T^2_R = 3^2, both traceless; so front-a-1's pair is one K3 automorphism, the non-symplectic version of the CHL Z6 one"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1232", "R1225"]
+assumptions = ["character-level match only; the duality between the shift-free asymmetric heterotic orbifold and IIA on (K3 x T^2)/Z6 is not established (the adiabatic argument needs a free action); geometric action with invariant Kaehler class and B-field"]
+evidence = ["tests/test_front_b4.py::test_twin_reproduces_6a_and_1_2_3_2", "notes/front-b-4.md"]
+
+[[result]]
+id = "R1234"
+title = "Front B-4: with the twin, level matching of sigma, sigma^2, sigma^3 (NS GSO via the SO(8) vector class) holds iff exactly one torus plane turns by 1/3 and the rest is untouched (scan over all symmetric actions on up to two planes); hence D <= 4, and decompactifying the spectator directions gives D = 4 with spacetime = the fixed strands on both sides and N = 2 as an output; the assumption 'spacetime = fixed strands' is replaced by 'sigma turns Omega by w' + level matching + decompactified spectators"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1232", "R1233"]
+assumptions = ["level matching is necessary, full modular invariance of the asymmetric orbifold not checked; symmetric geometric action on the torus; the decompactification of untouched directions is a principle, not a consistency condition"]
+evidence = ["tests/test_front_b4.py::test_level_matching_forces_one_order_three_torus_plane", "lean:FourDStrings.FrontB4.twin_level_matching_d4", "lean:FourDStrings.FrontB4.twin_level_mismatch_d6", "notes/front-b-4.md"]
+
+[[result]]
+id = "R1235"
+title = "Front B-4 dead ends: zero internal trace is not a tadpole/anomaly/consistency condition (CHL Z6 exists in D = 5 and D = 3 by (de)compactifying the shift-free circle, with internal traces -1 and +1); Lorentz invariance only gives an inequality; maximal decompactification with the symplectic 6A gives D = 5, not 4; chi^orb = D is numerology (also N = 3)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1222", "R1223"]
+assumptions = ["the D = 5 CHL Z6 model is inferred from the 4D one by decompactifying the circle without shift, not from a read reference"]
+evidence = ["notes/front-b-4.md"]
+
+[[result]]
+id = "R1236"
+title = "Front B-4: Z = crepant resolution of (K3 x E)/Z6 with the twin and rho(z) = w^-1 z equals (Y x E)/Z3 (Borcea-Voisin type, Y = resolved K3/sigma^3 with a (4,2,1) order-3 action): a K3-fibred Calabi-Yau threefold over P^1 with h11 = 35, h21 = 11, chi = 48 (two counts); heterotic on Z gives N = 1 and chirality from the same object, 24 net families with the standard embedding (open question); the extra-involution route is front-a-2's"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1232"]
+assumptions = ["the type (4,2,1) of the induced order-3 action on Y follows from tracking fixed points, not from a reference; Hodge count by the standard twisted-sector rules for A2 curves and C^3/Z3(1,1,1) points; physics (spectrum, bundles) not computed"]
+evidence = ["tests/test_front_b4.py::test_borcea_voisin_cy3", "lean:FourDStrings.FrontB4.borcea_voisin_hodge", "notes/front-b-4.md"]

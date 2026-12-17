@@ -9994,3 +9994,100 @@ date = "2026-12-17"
 depends_on = ["R1400", "R1402", "R1403", "R1404", "R1405", "R1406"]
 assumptions = ["the identification of the A2 factor with the physical 1/3-plane of the Z6-II torus (R1260) is suggestive, not derived"]
 evidence = ["notes/front-b-13.md"]
+
+[[result]]
+id = "R1410"
+title = "Front B-15: the centralizer of 6A in Co0 restricts onto the full automorphism group of its fixed lattice: every one of the 6912 automorphisms of Lambda^g = A2 (x) D4 extends to an element of Co0 commuting with g, in exactly 6 ways (kernel <g>), so C_Co0(6A)/<g> = O(A2 (x) D4) and |C_Co0(6A)| = 41472. This answers the open part of R1404: the order-3 automorphisms missing from the 384 monomial elements come from non-monomial elements of Co0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1403", "R1404"]
+assumptions = ["exact backtracking over the 196560 norm-4 Leech vectors: h is fixed by the images of ten norm-4 vectors whose Z[g]-span is Leech (checked: index 1), with all inner products <g^j h v_i, h v_l> and the projection to Lambda^g prescribed; enough to extend a generating set of O(Lambda^g) (7 elements, closure of order 6912 checked); one extension checked as an explicit orthogonal matrix preserving Leech and commuting with g"]
+evidence = ["tests/test_front_b15.py::test_r1410_every_automorphism_of_the_fixed_lattice_extends_to_co0", "notes/front-b-15.md"]
+
+[[result]]
+id = "R1411"
+title = "Front B-15: omega (x) 1 on Lambda^{6A} = A2 (x) D4 extends to Co0 commuting with g in six ways (h g^b); two lifts are fixed-point-free of order 3 with frame shape 3^12/1^12, so omega (x) 1 is the restriction of an Eisenstein (complex Leech) structure commuting with 6A and Lambda^g = D4 (x) Z[omega]; the other lifts have frames 1^6 3^6, 1^2 2^2 3^2 6^2 (another 6A) and 3^4 6^4/1^4 2^4 (twice). It has no fixed vector on Lambda^g, so it rotates the spacetime plane and is not an internal symmetry of the 4D model. On a 3-dim Heisenberg module (order 27) an operator lifting A in SL(2, F3) can have trace 0 only if A fixes a line of F3^2 (|tr|^2 in {1} for fix = 1, {0, 3} for fix = 3, {0, 9} for A = 1)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1410", "R1403"]
+assumptions = ["frame shapes from the exact characteristic polynomials of the six lifts; the reading 'fixed-point-free order 3 = complex structure of the Leech lattice, centraliser 6.Suz' is standard (Conway-Sloane SPLAG ch. 7 and Wilson's complex Leech lattice, quoted from memory, not re-read); Heisenberg traces computed numerically for every A and every lift"]
+evidence = ["tests/test_front_b15.py::test_r1411_omega_tensor_one_is_the_eisenstein_structure_of_leech", "notes/front-b-15.md"]
+
+[[result]]
+id = "R1412"
+title = "Front B-15: the family Z3 is not intrinsically right-moving. In the chiral Leech model (det 1728) the 1296 purely left translations delta_L in (1 - g)^{-1} Lambda_g act on the twisted-sector lattices Gamma_1, Gamma_2, Gamma_3 through a Z3 that contains the action of T_w; exactly one of them (mod Lambda_g) satisfies T_w = T_{delta_L} x (a U(1)^6 gauge rotation), i.e. delta_w - delta_L lies in Gamma + fixed space. Its Leech glue partner in A(Lambda^g) is w (x) alpha (w = the A2 fixed-point generator, alpha = the D4 root of the spacetime plane, q = 4/3): the 3-torsion of the spacetime plane K = A2 (x) alpha itself, the same class that glues to the right A2. In the non-chiral class (15552) all left translations act trivially on the twisted sectors"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1310", "R1311", "R1312", "R1410", "R1413"]
+assumptions = ["exact sympy arithmetic in the glued lattice of front_b12/z6ii_chirality; 'acts the same way' = equal pairings mod 1 with Gamma_k (k = 1, 2, 3), the freeness criterion of R1311; a translation by a vector of Gamma acts trivially up to the cocycle scalar"]
+evidence = ["tests/test_front_b15.py::test_r1412_the_family_z3_has_a_left_avatar_glued_to_w_tensor_alpha", "notes/front-b-15.md"]
+slow_evidence = ["tests/test_front_b15.py::test_r1412_non_chiral_class_left_translations_act_trivially"]
+
+[[result]]
+id = "R1413"
+title = "Front B-15: the chiral spacetime planes are exactly the complex lines through D4 roots. All 144 chiral norm-4 pairs (det 1728 class of leech_plane) span the 12 planes K = A2 (x) alpha, alpha a root of D4 (12 pairs each), and all are omega-stable (complex lines Z[omega] alpha of D4 (x) Z[omega]); none of the 576 non-chiral pairs is a tensor plane or omega-stable. Then Lambda^g ∩ K^perp = A2 (x) alpha^perp = A2 (x) 3A1 = A2(2)^3 (det 1728), with alpha, beta1, beta2, beta3 a frame of four orthogonal roots of D4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1263", "R1403"]
+assumptions = ["the two plane classes and the chirality of each are those of leech_plane / z6ii_chirality (P5 of leech-spacetime-plane, R1263); the tensor isometry is the explicit one of front_b13"]
+evidence = ["tests/test_front_b15.py::test_r1413_chiral_planes_are_the_complex_lines_through_d4_roots", "notes/front-b-15.md"]
+
+[[result]]
+id = "R1414"
+title = "Front B-15 synthesis (conjecture, every link labelled in the note): one statement gives D = 4, the 3, chirality and the family Z3: 'the 6A-fixed lattice of Leech is the Eisenstein lattice D4 (x) Z[omega] (R1403, R1411) and spacetime is a complex line Z[omega] alpha through a root alpha'. Then D - 2 = 2 is the real dimension of a complex line; 3 = |Z[omega]/(1 - omega)| = |A2*/A2| (D_1 = 3); chirality: the complex lines are exactly the chiral class (R1413, two classes); family Z3 = w (x) alpha, the (1 - omega)-torsion of that line, equal to T_w through the glue (R1412). It does not give 1/2 + 1/3 + 1/6 = 1 (still the perfectness of 6, R1230/R1406)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1407", "R1410", "R1411", "R1412", "R1413", "R1230", "R1406"]
+assumptions = ["the 'chiral iff complex line' link is a correlation over the two Leech plane classes, not a proof of mechanism; the identification of D1 = 3 with A2*/A2 is R1260/R1312"]
+evidence = ["notes/front-b-15.md"]
+
+[[result]]
+id = "R1415"
+title = "Front B-15: the 8A (1^2 2 4 8^2) fixed lattice of Leech has rank 6, det 512, discriminant Z2 x Z4 x Z8^2, theta 1 + 30 q^2 + 56 q^3 + 66 q^4 + ..., is 8-modular (sqrt(8) L* = L, but not 2-modular) and holds 21 primitive planes <4> + <4>. Its shape is Fricke-balanced, but Gamma_0(8) has 4 cusps and only 2 Atkin-Lehner involutions, so the sectors of orders 2 and 4 are not dual to the untwisted one (contrast R1400, R1403)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1400", "R1401", "R1403"]
+assumptions = ["ELEMENT_8A found by a random walk in the M24 generators of strings4d.leech; membership checked by preservation of the Golay code"]
+evidence = ["tests/test_front_b15.py::test_r1415_the_8a_fixed_lattice", "notes/front-b-15.md"]
+
+[[result]]
+id = "R1416"
+title = "Front B-15 gluing lemma: for any plane F in the fixed space of any g in Co0, a right twist theta of the heterotic completion (trivial on A_M, fixed-point free) extends with 1 on K = Lambda ∩ F to an automorphism of E8 = glue(K, M), hence lies in W(E8) and, by Steinberg's theorem, in W(R_M), R_M the roots of M, of full rank 6 and det >= det K >= 12 (K is rootless). No rank-6 root system with det >= 12 has an element with eigenvalue e^{2 pi i/8} (only D5 + A1, D6 and E6 do, det 8, 4, 3): no Z8-I or Z8-II right twist glues to any Leech plane. Z6-II passes through R_M = A2 + D4 (det 12, the existing model) and Z4 through A3 + A3 or D4 + 2A1 (det 16)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1415"]
+assumptions = ["Nikulin gluing (q_M = -q_K so M + K glue to an even unimodular positive lattice of rank 8, i.e. E8); O(E8) = W(E8) (Conway-Sloane SPLAG ch. 4/8); Steinberg's theorem that the pointwise stabiliser of a subspace in a finite reflection group is generated by the reflections it contains (Humphreys, Reflection Groups and Coxeter Groups, sec. 1.12, quoted from memory); theta trivial on A_M is P1 of leech-spacetime-plane; the code enumerates the rank-6 ADE systems and the binary bound"]
+evidence = ["tests/test_front_b15.py::test_r1416_no_order_eight_right_twist_glues_to_a_leech_plane", "notes/front-b-15.md", "notes/leech-spacetime-plane.md"]
+
+[[result]]
+id = "R1417"
+title = "Front B-15: an orbifold element of 2-power order never produces a 3. det'(1 - theta^k) = prod Phi_n(1)^{mult} is a power of 2 (Phi_n(1) = p for n = p^a), so every Narain-Sarmadi-Vafa degeneracy D_k (D_k^2 divides det') is a power of 2, and every theta-commuting translation acts on the twisted sectors through a 2-group: 8A with any right twist of order dividing 8 has neither a 3-fold fixed-point degeneracy nor a translation family Z3. Among the D = 4 classes built from 2 and 3 (6A, 8A; R1401), only 6A has 3 | order: 6A is singled out by the 3 (a physics criterion), not only by 1/2 + 1/3 + 1/6 = 1. Chirality of a possible 8A | Z4 model is not computed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1401", "R1415", "R1416", "R1311"]
+assumptions = ["NSV degeneracy formula D_k^2 = det'(1 - theta^k)/|A(Gamma^{theta^k})| (Narain-Sarmadi-Vafa 1987); the translation statement uses that coker(1 - theta) on the moving lattice has order det'(1 - theta)"]
+evidence = ["tests/test_front_b15.py::test_r1417_two_power_orders_never_give_a_three", "notes/front-b-15.md"]

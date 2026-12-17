@@ -1,6 +1,44 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, quincuagésima primera entrada): un "no" demostrado que señala el camino
+## Lo último (17 de diciembre, quincuagésima sexta entrada): las familias son "girar entre los 3 puntos"
+
+**La idea.** El plano que gira 1/3 de vuelta tiene 3 puntos que no se mueven con el giro, sus "puntos fijos". Ya sabíamos que esos 3 puntos dan la quiralidad, es decir, que las partículas zurdas y diestras sean distintas, como en el Modelo Estándar.
+
+**Lo nuevo.** En el modelo de Leech, la simetría que convierte una familia en otra es exactamente la traslación que lleva cada punto fijo al siguiente: 1 → 2 → 3 → 1. Así, un solo objeto, el trío de puntos fijos, explica tres cosas a la vez: que haya 4 dimensiones, que haya quiralidad y que las familias vengan de 3 en 3. *Comprobado con código; que la simetría no tenga anomalía es un argumento físico.*
+
+**Primeras reglas de masas.** La masa de una partícula sale de su acoplamiento con el Higgs (el "acoplamiento de Yukawa"). Aquí unos acoplamientos están permitidos y otros prohibidos, y toda la estructura de sabor queda fijada por solo **3 números**. Si uno de ellos domina, sale una familia mucho más pesada que las otras, como la del quark top. Esos 3 números aún no se han calculado. *Las reglas están comprobadas con código; la lectura es un argumento físico.*
+
+**Lo que no funciona:** los 9 estados del sector ½ no son familias.
+
+## 17 de diciembre (quincuagésima quinta entrada): por qué las familias salen de 3 en 3
+
+**Qué hemos demostrado.** La simetría de familias, de orden 3 (aplicarla 3 veces es no hacer nada), actúa sobre los cuatro sectores ligados al giro de ⅓ a la vez, o sobre ninguno. Cuando actúa, no deja ningún estado quieto, y por eso esos sectores dan siempre múltiplos de 3. *Demostrado en Lean.*
+
+**Dos caras de lo mismo.** Esta simetría aparece de dos formas:
+- **geométrica:** mueve los 3 puntos fijos (en Leech y en K3);
+- **como fuerza:** es un trozo de la fuerza de familias (en la red A₅⁴D₄).
+
+El mecanismo es el mismo en los dos casos. *Argumento físico; algunas partes, comprobadas con código.*
+
+**Herramienta nueva:** un contador de quiralidad que funciona para cualquier plano. Coincide estado por estado con el cálculo exacto y es unas 30 veces más rápido. *Comprobado con código.*
+
+## 17 de diciembre (quincuagésima cuarta entrada): sale una familia del Modelo Estándar… tres veces
+
+**El modelo B.** Mete la fuerza fuerte (SU(3)) y la débil (SU(2)), junto con un U(1), en un mismo bloque SU(6), repartido como 6 = 3 + 2 + 1. El giro que lo consigue es único y separa los tres trozos con saltos de ½, ⅓ y ⅙: otra vez las fracciones que suman 1. Lo que queda tras dar masa a lo que puede tenerla son **exactamente 3 familias como las nuestras, sin exóticos quirales**. Además, las 3 familias forman un trío de una simetría de familias. *Comprobado con código.*
+
+**El precio.**
+- Las intensidades de las fuerzas están fijadas por un número que en los modelos habituales vale 5/3 y aquí vale **25/3**. Es una tensión fuerte con lo medido, pero no una exclusión automática.
+- Hay **72 partículas extra** con cargas de 1/3 o 2/3. Es una pregunta abierta.
+
+## 17 de diciembre (quincuagésima tercera entrada): una predicción negativa útil
+
+Si el plano del espacio-tiempo está donde lo pusimos al principio, ningún giro puede meter las tres fuerzas en un mismo bloque: la cuenta de consistencia falla siempre por exactamente **1/6**. Esto obligaba a mover el plano, y el modelo B lo hace. Además, con los propios ciclos del 6A se construye una simetría de familias de orden 3. *Comprobado con código.*
+
+## 17 de diciembre (quincuagésima segunda entrada): se cierra la vieja vía de 10 dimensiones
+
+Los 296 modelos que quedaban en la búsqueda antigua (V*) dan como mucho 2 familias. Como vemos al menos 3, quedan excluidos por el experimento. *Comprobado con código.* Esa vía queda cerrada; seguimos solo con los frentes A y B.
+
+## 17 de diciembre (quincuagésima primera entrada): un "no" demostrado que señala el camino
 
 **Qué hemos demostrado.** En la versión más limpia del modelo, la que da exactamente 3 copias, la fuerza fuerte del Modelo Estándar no puede aparecer de forma normal. Lo único que surge es una fuerza parecida "en cada plano", y con ella no hay quarks normales. *Demostrado: una parte en papel, la aritmética en Lean y la búsqueda completa con código.*
 

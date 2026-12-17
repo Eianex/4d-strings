@@ -4,6 +4,57 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (quincuagésima sexta entrada) · Frente B, parte 12: en Leech, la simetría de familias es mover los 3 puntos fijos del plano de ⅓; primeras reglas de Yukawa
+
+**Qué salió.**
+- **R1310–R1312, la conjetura del marco de rotación, comprobada en Leech.** El ℤ₃ de familias es la traslación T_w, con w = (⅔, ⅓), sobre el toro A₂ derecho, que es el plano de ⅓. Conmuta con el giro para cualquier levantamiento, porque las fases de levantamiento se cancelan, así que no hacen falta las fases de R1136. T_w permuta cíclicamente los 3 puntos fijos, y mueve todos los estados de los sectores k = 1, 2, 4, 5 justo cuando esos puntos sobreviven al pegado, que es la condición de quiralidad de front-b-7. *Comprobado con código (D_k² = 9, 9, 4 en la clase quiral y 1, 1, 4 en la no quiral); que la simetría no tenga anomalía es un argumento físico.*
+- **R1313, reglas de Yukawa** (carga izquierda, suma de giros y momento H derecho). Los tipos (⅙, ⅙, ⅔) y (⅙, ⅓, ½) están permitidos; (⅓, ⅓, ⅓) está prohibido. 24 pares de familias se acoplan a través de 6 cargas de Higgs, y el Higgs sale del sector ⅓, donde hay estados de ambas quiralidades. *Comprobado con código.*
+- **R1314–R1315.** La simetría de sabor es Δ(27), con 3 acoplamientos y₀, y₁, y₂ por canal. Si el Higgs se condensa en un solo punto fijo, la matriz de masas es una permutación por diag(y₀, y₁, y₂). Si se condensa por igual en los tres, la matriz es circulante, y tiene rango 1 (como el top) solo con acoplamientos democráticos. *Argumento físico; las y_j aún no están calculadas.*
+- **R1316.** El grupo de los 3 puntos fijos del plano de ⅓ (A₂*/A₂ ≅ ℤ₃) da a la vez D = 4, la quiralidad y el ℤ₃ de familias. *Argumento físico.*
+- **Callejones sin salida:** el sector ½ no lleva ℤ₃ de familias, así que sus 9 estados no son familias; y solo con traslaciones derechas no se completa Δ(27).
+
+**Siguiente:** calcular s e y₀, y₁, y₂ en Leech (front-b-14).
+
+**Registro:** R1310–R1316.
+
+## 17 de diciembre de 2026 (quincuagésima quinta entrada) · Frente B, parte 11: el ℤ₃ de familias como simetría afín libre (criterio de cohomología), τ canónico y contador de quiralidad para cualquier plano
+
+**Qué salió.**
+- **R1300, criterio.** τ actúa sin dejar ningún estado fijo, a cualquier masa, si y solo si kλ (con λ = τV − V) tiene clase no nula en H¹(ℤ₃, L*). Tres veces esa clase es siempre cero, de lo que se sigue que τ nunca es libre en los sectores k = 0 y 3, y que es libre en los cuatro sectores del plano de ⅓ o en ninguno. *Lean, sin sorry.* Esto convierte en teorema la división de front-b-7 entre puntos fijos y bulk.
+- **R1301, τ canónico.** En N(A₅⁴D₄), de los 13 perfiles 6A solo los 4 con (6)(6)(3,3) admiten τ, y allí es único salvo inversión. Es una pieza discreta del grupo gauge que no se rompe (teorema de Steinberg). *Comprobado con código.*
+- **R1302, dos formas de un mismo mecanismo.** El ℤ₃ puede ser de tipo traslación (mueve los 3 puntos fijos: Leech, K3×T²) o de tipo gauge (τ). Leech no admite el tipo gauge. *Argumento físico; la parte sobre Leech, comprobada con código.*
+- **R1303–R1304.** Contador de quiralidad para cualquier plano: reproduce la clase III (138 pesos) y coincide peso a peso con el motor exacto en N(D₄⁶) y N(A₂¹²), unas 30 veces más rápido. Las reglas de signo de R1292 quedan derivadas de la transformación T, el emparejamiento de niveles y los pesos de Ramond. *Comprobado con código; la derivación es un argumento físico.*
+- **R1305–R1306, sabor.** En la clase III, los acoplamientos F·F·T unen siempre tres familias distintas: textura de "Higgs privado". *Conteos por código; la lectura es un argumento físico; solo con conservación de carga izquierda.*
+
+**Registro:** R1300–R1306. Lean: `FrontB11`.
+
+## 17 de diciembre de 2026 (quincuagésima cuarta entrada) · Frente A, parte 5: modelo B, primer modelo con exactamente 3 familias del Modelo Estándar y sin exóticos quirales
+
+**Qué salió.** Sobre la red umbral N(A₅⁴D₄), con un plano del espacio-tiempo diagonal:
+- **R1140–R1143.** El elemento de partida exp(2πiY), que es único, mete SU(3) × SU(2) × U(1) en un solo bloque SU(6) como 6 = 3 + 2 + 1, con saltos de fase ½, ⅓, ⅙. El grupo gauge es SU(3) × SU(2) × U(1)². Una vez dada masa a lo que puede tenerla, quedan **exactamente 3 familias del Modelo Estándar sin exóticos quirales**, y es libre de anomalías y modularmente invariante. *Comprobado con código.*
+- **R1144.** Los 3 dobletes de quarks forman un triplete de una SU(3)_F gauge de familias que sale de D₄ (sector ⅓). *Comprobado con código.*
+- **R1145–R1146, precio.** k_Y = 25/3 (sin²θ_W = 3/28 en la escala de la cuerda), frente a 5/3 en los modelos tipo GUT, y 72 estados vectoriales de carga fraccionaria. *Comprobado con código; si la tensión con lo medido es definitiva es una pregunta abierta.*
+- **R1147.** Con el plano dentro de D₄ no salen nunca 3 familias. *Comprobado con código.*
+
+**Siguiente:** front-a-6 (otras lecturas de k_Y, vacío, Yukawa del top) y un agente puntual sobre el 1/6 y el 25/3.
+
+**Registro:** R1140–R1147.
+
+## 17 de diciembre de 2026 (quincuagésima tercera entrada) · Frente B, parte 10: marco de desplazamiento, D₁ = 1 siempre, un ℤ₃ de familias libre hecho con los ciclos del 6A, y un no-go para el plano D₄
+
+**Qué salió.**
+- **R1290–R1292.** En el marco de desplazamiento, D₁ = 1 siempre, y el signo de la quiralidad se lee de conteos en la red. *Comprobado con código.*
+- **R1293.** Un ℤ₃ de familias libre τ construido con los propios ciclos del 6A: 138 = 3 × 46. *Comprobado con código.*
+- **R1295–R1296, no-go.** Con el plano del espacio-tiempo dentro de D₄, ningún levantamiento mete 3 + 2 + 1 en un solo SU(6): el emparejamiento de niveles falla siempre por exactamente 1/6. El plano tiene que salir de D₄, que es lo que hace el modelo B de front-a-5. *Comprobado con código.*
+
+**Registro:** R1290–R1297.
+
+## 17 de diciembre de 2026 (quincuagésima segunda entrada) · Línea antigua: core-68 cierra V* (296 modelos, como mucho 2 familias netas)
+
+**Qué salió.** core-68 terminó el recorrido de V*: sus 296 modelos dan como mucho 2 familias netas, lo que está excluido experimentalmente, porque vemos al menos 3. *Comprobado con código.* La línea 10D queda cerrada, sin sucesor, como pidió el dueño.
+
+**Registro:** R1030–R1037.
+
 ## 17 de diciembre de 2026 (quincuagésima primera entrada) · Frente B, parte 9: con exactamente 3 copias, el color del Modelo Estándar no puede salir de la red invariante; la salida es la vía SU(6) del frente A
 
 **Qué salió.** Todo bajo la hipótesis H1 (p·θ³p par, es decir, elemento de orden 6 y no 12).

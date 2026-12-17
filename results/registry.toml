@@ -10567,3 +10567,99 @@ date = "2026-12-17"
 depends_on = ["R1343", "R1344"]
 assumptions = ["statements (i)-(iii) rest on the numbers of R1344-R1345"]
 evidence = ["notes/front-b-17.md"]
+
+[[result]]
+id = "R1350"
+title = "Front B-20: the stabilizer of the Leech point in U(L_omega) (theta-commuting isometries preserving L_L and L_R) has order 864 (3456 unitary automorphisms of L_L ≅ Z[omega] (x) D4 times the 6 units of L_R = A2(-1), glued); it acts on the family Heisenberg group F_3^2 through Z6 = <-1, X -> X, Z -> XZ>. The elements of C_Co0(6A) that fix the spacetime plane K pointwise (48 automorphisms of Lambda^g = A2 (x) D4 times <g>, 288 elements, extended by 1 on the right lattice) restrict to 144 of them and act through the Z3 of transvections fixing X. So the Leech point fixes the X line and permutes Z, XZ, XZ^2 cyclically; on cusps it maps Z-line cusps to XZ/XZ^2-line cusps of the same Leech height and X-line cusps to X-line cusps (explains the R1344 observation)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1340", "R1344", "R1410"]
+assumptions = ["internal symmetry = element of C_Co0(6A) fixing the spacetime plane pointwise (extended by 1 on N); the -1 of F_3^2 comes from the central -1 of Gamma combined with a pi rotation of the transverse plane (Lorentz), physical argument"]
+evidence = ["tests/test_front_b20.py::test_r1350_leech_stabilizer_fixes_the_x_line_and_permutes_the_others", "tests/test_front_b20.py::test_r1350_transvection_maps_z_cusps_to_other_cusps_of_the_same_height", "notes/front-b-20.md"]
+
+[[result]]
+id = "R1351"
+title = "Front B-20: Weil constraint on the family Yukawa vector. The Weil lift U (det 1) of the transvection X -> X, Z -> XZ acts on the Heisenberg-invariant Yukawa tensors Y_abc = y_{b-a} delta(a+b+c=0) with eigenvalue 1 on {y0 + y1 + y2 = 0} and omega on (1, 1, 1); the inversion gives y1 = ±y2. A Z3-symmetric Yukawa vector at the Leech point is therefore (1, 1, 1) or (2, -1, -1) (or (0, 1, -1)) in the Z frame: |y1/y0| = 1 or 1/2. Which one depends on the cube-root phase of the lift on the twisted sector, not computed here"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1350", "R1321"]
+assumptions = ["the three legs of the coupling carry the same Heisenberg representation and the symmetry acts on them by the same Weil lift (up to a common scalar), as in the texture of R1321"]
+evidence = ["tests/test_front_b20.py::test_r1351_weil_eigenspaces_on_the_yukawa_vector", "notes/front-b-20.md"]
+
+[[result]]
+id = "R1352"
+title = "Front B-20: Hesse criterion for a massless family. For M[f1, f2] = y[f2 - f1] h[-f1 - f2], det M = h0 h1 h2 (y0^3 + y1^3 + y2^3) - y0 y1 y2 (h0^3 + h1^3 + h2^3): one family is massless exactly when the Yukawa vector y and the Higgs vev h lie on the same cubic of the Hesse pencil x0^3 + x1^3 + x2^3 = mu x0 x1 x2. All Z3-symmetric vectors (R1351) lie on its singular member mu = 3 (three lines), so at the Leech point every Z3-symmetric Higgs leaves at least one family massless; y = h = (1, 1, 1) is the democratic rank-1 texture (1, 0, 0), y = (2, -1, -1) with h = (1, 1, 1) gives (1, 1, 0)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1351"]
+assumptions = ["tree-level texture of R1321 (s = 0)"]
+evidence = ["tests/test_front_b20.py::test_r1352_hesse_criterion_and_massless_family_at_the_leech_point", "notes/front-b-20.md"]
+
+[[result]]
+id = "R1353"
+title = "Front B-20 (physical frame at the Leech point): the det-1 normalization of the Weil lift and the benchmark elliptic point T = rho - 1 (whose stabilizer also fixes the X cusp; y = (1, -1/2, -1/2) exactly) both select the eigenspace {sum y = 0}: y(Leech) ∝ (2, -1, -1) in the Z frame, |y1/y0| = 1/2 (and 0/inf in the X frame). The symmetric Higgs direction is the X eigenvector (1, 1, 1), the only isolated fixed point; the resulting texture is (1, 1, 0): two degenerate heavy families and one massless. Consequence: the frame norms N_j of R1343-R1344 (Z-frame ratios 0.951 and 1.257, different for two Z cusps) are not |y_j|^2 at the Leech point"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1351", "R1352", "R1344"]
+assumptions = ["the CFT acts on the three twisted ground states by the det-1 Weil lift (not proved; the alternative (1, 1, 1) would give the democratic texture (1, 0, 0)); the benchmark element carries a nontrivial automorphy factor, so it is supporting evidence, not a proof"]
+evidence = ["tests/test_front_b20.py::test_r1351_weil_eigenspaces_on_the_yukawa_vector", "notes/front-b-20.md"]
+
+[[result]]
+id = "R1354"
+title = "Front B-20 (kappa): along G -> lambda G at the Leech (B, A), kappa^2 tends exactly to (1/9) times the sum of the K-theta factors of the 9 leading class-1 instantons. The 3 with w = 0 carry Theta_K(rho) twisted by the character k -> exp(-2 pi i <k, A m>) (ratio 1.031, 1.040, 1.036), the 6 with w != 0 have Theta_K shifted by the fractional Wilson vector A w and are suppressed (|.| < 0.06). kappa = 0.574698 (Z/other, height 0.1237), 0.577301 (X, 0.0962), 0.584131 (Z/other, 0.2165): 1/sqrt3 up to corrections of order e^{-pi sqrt3}, not exactly. The 'phases (1, 1, omega)' mechanism is wrong: the 1/3 means that only 3 of 9 instantons survive the Wilson lines"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1343", "R1345"]
+assumptions = ["limit taken term by term on the minimal-action instantons of the Poisson-dual series (R1343); agrees with the finite-lambda values of R1345 to 1e-6"]
+evidence = ["tests/test_front_b20.py::test_r1354_kappa_is_one_over_sqrt3_only_to_leading_order", "notes/front-b-20.md"]
+
+[[result]]
+id = "R1355"
+title = "Front B-20: the fixed loci of the internal Z3. Of the 18 internal order-3 elements acting as a transvection, 2 fix only the Leech point (fixed lattice rank 2) and 16 fix a complex disc through it (fixed lattice rank 4, det 81, signature (2, 2)) whose cusps are all family-blind (det K = 48, 24 roots, family line 'none'). On such a disc the Yukawa vector stays in one Weil eigenspace, so |y1/y0| (Z frame) is constant; no Z3-symmetric locus reaches a Z or X cusp, where the hierarchy lives"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1350", "R1351"]
+assumptions = ["cusps of the disc from isotropic vectors of Leech majorant <= 60 in the fixed lattice; constancy along the disc assumes y is continuous and nonzero there"]
+evidence = ["tests/test_front_b20.py::test_r1355_symmetric_loci_do_not_reach_family_cusps", "notes/front-b-20.md"]
+
+[[result]]
+id = "R1356"
+title = "Front B-20 (measured masses, PDG 2024): on the Wilson-line-free sub-ball (B = 0), a Z-localized Higgs gives masses (|y0|, |y1|, |y1|), so one Im T fixes one ratio: m_mu/m_tau -> Im T = 1.872, m_e/m_tau -> 4.418, m_c/m_t -> 2.869, m_u/m_t -> 5.914. Both ratios of a sector need a second parameter, e.g. a Higgs admixture h = (1, eta, eta): leptons Im T = 2.201, eta = 0.0296; up quarks Im T = 3.199, |eta| = 0.0037. That is 10 to 26 times the Leech heights"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1343", "R1345"]
+assumptions = ["PDG 2024 masses (Navas et al., Phys. Rev. D 110 (2024) 030001); quark ratios mix scales (m_u at 2 GeV, m_c at m_c, m_t pole), which moves Im T by about 0.1-0.3; no Wilson lines, no RG running, tree-level texture of R1321"]
+evidence = ["tests/test_front_b20.py::test_r1356_pdg_heights", "notes/front-b-20.md"]
+
+[[result]]
+id = "R1357"
+title = "Front B-20 (bigger picture): the observed hierarchy is reachable only at a tuned point, not at a natural one. Symmetric points (Leech, elliptic points of the cusp tori) have |y1/y0| = O(1) and bounded heights (Im T <= 1); the only symmetric locus that reaches a family cusp is a whole sub-ball, the Wilson-line-free one (fixed by 1_H ⊕ -1_K), on which Im T is a free modulus. The central -1 forces |y1| = |y2| everywhere on the ball, so a Z-localized Higgs always gives two degenerate light families; splitting e from mu needs a second small number (a Higgs misalignment eta ~ 0.03). Exponential sensitivity makes the tuning mild (Im T ~ 2-3, O(1)), but nothing in the lattice picks that value"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1342", "R1350", "R1355", "R1356"]
+assumptions = ["moduli of B^4 unlifted (R1323); the -1 symmetry is the central -1 of Gamma combined with a Lorentz pi rotation; 'natural' = fixed by a nontrivial finite subgroup of U(L_omega)"]
+evidence = ["notes/front-b-20.md"]

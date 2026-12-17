@@ -1,6 +1,56 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, decimotercera entrada): con el SU(5) entero, el charm pesaría como el top
+## Lo último (17 de diciembre, decimosexta entrada): censo completo, y la escalera aguanta
+
+Un agente ha terminado de revisar casi todos los puntos del giro Z6-II: 78 de 83 tipos, más de 800 maneras nuevas de colocar el
+Modelo Estándar (*comprobado por código*).
+
+**Ninguna sorpresa, y eso es información.** En ningún caso nuevo salen tres familias dentro del margen (k_Y hasta 1,7). Todos los
+valores con cargas como las observadas caen en la escalera 5/3, 17/3, 29/3… que demostramos hace unas horas, y siempre que sale 5/3
+hay un SU(5) dentro. El teorema ha pasado su prueba con datos nuevos.
+
+**Un detalle curioso.** Dos puntos nuevos llegan a 5/3, pero con **dos familias exactas** en vez de tres: justo en ese valor, una
+familia "espejo" anula a una de las tres. Para tener tres habría que salirse de la escalera, y entonces aparecerían cargas raras.
+
+**Lo que significa.** Con cargas enteras, los únicos candidatos con tres familias siguen siendo los cuatro puntos con SU(5) que no se
+dejan romper. Por eso estamos explorando las dos salidas que quedan: cargas raras encerradas y el SU(5) de nivel 2.
+
+## 17 de diciembre (decimoquinta entrada): fuerzas "de nivel más alto" y una pista para romper el SU(5)
+
+En la cuerda, cada fuerza viene con un número entero, su **nivel**: 1 para el tipo más simple, 2, 3… para versiones "más ricas".
+La escalera de k_Y (5/3, 17/3…) estaba demostrada solo para nivel 1. ¿Qué pasa con niveles más altos?
+
+**La escalera general** (*demostrado; la aritmética, comprobada en Lean*). Con color de nivel k₃ y fuerza débil de nivel k₂, la regla
+es que k₃/3 + k₂/4 + k_Y/4 tiene que ser un número entero. Por ejemplo, con k₃ = k₂ = 1: 1/3 + 1/4 + (5/3)/4 = 1/3 + 1/4 + 5/12 = 1. Lo
+que de verdad importa para las fuerzas medidas es el cociente k_Y/k₂, y con niveles iguales sale siempre 5/3: otra vez el valor de
+SU(5).
+
+**Lo que hay en nuestros puntos** (*comprobado por código*, 602 casos). Seis puntos llegan a 5/3 con cuatro familias y una
+estructura distinta, de tipo Pati–Salam (que trata a los leptones como un "cuarto color"), y con todas las cargas raras encerradas.
+Pero su fuerza débil es de nivel 3, y eso estropea el ángulo que mezcla la fuerza débil y el electromagnetismo: sale 0,34–0,40 en vez
+de 0,231. Descartados.
+
+**La pista** (*idea por comprobar*). Un SU(5) de nivel 2 tendría el cociente correcto y, además, campos "adjuntos", que son justo
+los que en la gran unificación de libro rompen el SU(5). Ninguno de nuestros puntos lo tiene: hace falta construirlo de otra manera,
+intercambiando los dos bloques E8 de la cuerda (un giro de periodo 2, permitido con nuestras reglas).
+
+## 17 de diciembre (decimocuarta entrada): la pista del bloque espectador no lleva a ningún modelo
+
+Hace unas horas vimos que en uno de los puntos había un segundo bloque "espectador" donde unas líneas de
+Wilson parecían dejar un color nuevo, fuera del SU(5). Lo hemos intentado construir.
+
+**No se puede construir** (*comprobado por código, todos los casos*). Una línea de Wilson tiene que ser compatible con el giro de las
+dimensiones ocultas: al girar, el modelo tiene que volver a ser el mismo. Con esas seis líneas, cada manera de completar el modelo se
+convierte, al girar, en otra distinta. Es como intentar poner una baldosa que, al rotar el suelo, nunca vuelve a encajar en su sitio.
+Así que esos modelos no existen.
+
+**Las líneas que sí funcionan** (13 de 43) no dejan ese color nuevo. En los modelos que salen, el color y la fuerza débil quedan en
+bloques separados, y entonces el teorema de la escalera da k_Y ≥ 17/3, muy por encima del margen.
+
+**Dónde estamos.** Siguen abiertas dos vías: completar el censo de puntos (casos sin calcular) y probar colores de tipo más complejo,
+donde el teorema de la escalera no se aplica.
+
+## 17 de diciembre (decimotercera entrada): con el SU(5) entero, el charm pesaría como el top
 
 Las partículas de la misma clase pesan muy distinto según la familia: el top es unas 136 veces más pesado que el charm, y el charm
 unas 500 veces más que el quark up. Un modelo realista tiene que reproducir esas escaleras de masas.

@@ -6041,7 +6041,8 @@ id = "R714"
 title = "Open: a neighbour lattice (orbifold by an order-2/3 shift group A) could carry a level-1 colour made of new A-twisted states; that is a different point, not a breaking of the su(6)_1, and must go through the core-32 sweep. Lead: the 6 Wilson lines at the spectator E8 of D4+E8^2 (su(3)_1^2 + su(2)_1 kept) have characters with isotropic lifts in Gamma/p Gamma (random sample, scratch script; level matching of the twisted sectors not checked), so they may define consistent models with a new, trinification-like colour outside the SM su(6)"
 owner = "opus-5.5-high"
 status = "conjecture"
-state = "active"
+state = "refuted"
+reason = "R761 (core-41): none of the six spectator Wilson lines completes to a consistent Z6-II model (every isotropic sigma-stable translation group has no sigma-stable neighbour lattice: sigma permutes its discrete-torsion choices); the general question of new A-twisted colour continues in R764"
 date = "2026-12-17"
 depends_on = ["R713"]
 evidence = ["notes/core-36.md"]
@@ -6127,3 +6128,182 @@ date = "2026-12-17"
 depends_on = ["R753", "R754"]
 assumptions = ["tropical model of R753 with u^c_1 removed by hand (the Wilson line's own selection rules are not computed)", "measured ratios at low scale, running not included"]
 evidence = ["notes/core-40.md", "tests/test_core_forty.py::test_r755_split_ten_gives_rank_one"]
+[[result]]
+id = "R760"
+title = "None of the six R714 Wilson lines of the spectator E8 of D4+E8^2 (u = a + m, a = sum f_i omega_i, a^2 = 2 mod p) is realised by a single sigma-stable isotropic translation: m must lie in the lambda-eigenspace of sigma on M / p M (M = E8_s^perp; lambda = 1 for p = 2, dim 2; lambda = -1 for p = 3, dim 6), where m^2 takes only the values 0 mod 4 (p = 2) and 0, 2 mod 3 (p = 3), never the needed -a^2 (2 mod 4, 1 mod 3)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R713"]
+assumptions = ["Wilson line = translation group of the Narain lattice (the R713 reading)", "lattice, sigma and right planes of core_thirtysix (D4+E8^2)"]
+evidence = ["notes/core-41.md", "tests/data/core41.json", "tests/test_core_fortyone.py::test_r760_single_translation"]
+
+[[result]]
+id = "R761"
+title = "The six R714 spectator Wilson lines give no consistent Z6-II model. Lemma: a sigma-stable even unimodular neighbour for a translation group U restricts to one for every sigma-stable subgroup; with the semisimple idempotent of sigma (sigma^3 mod 3, sigma^2 mod 2) every candidate U contains a cyclic F_p[sigma](a + m), m in the semisimple eigenspace of M / p M. Exhaustive: 3 such isotropic groups per line for p = 2 (of 16 generators) and 19602 per line for p = 3 (of 3^12 = 531441), all two-dimensional; none has a sigma-stable neighbour: sigma swaps the 2 (p = 2) or cyclically permutes the 3 (p = 3) discrete-torsion choices. Also checked: the m-only-on-the-torus families (6 and 8 groups, and all their isotropic sums)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R760", "R713"]
+assumptions = ["Wilson line = translation group of the Narain lattice (the R713 reading); the model is the orbifold by <sigma-hat, A>, which needs a sigma-invariant A-orbifold (a sigma-stable neighbour)", "lemma proved in notes/core-41.md section 3"]
+evidence = ["notes/core-41.md", "tests/data/core41.json", "tests/test_core_fortyone.py::test_frozen_six_lines", "tests/test_core_fortyone.py::test_r761_p2_exhaustive", "tests/test_core_fortyone.py::test_r761_sigma_permutes_torsion"]
+
+[[result]]
+id = "R762"
+title = "The three order-2 spectator lines fail twice: every candidate group pairs nontrivially with the g-fixed lattice B1 = A2(2), which drops to an index-2 sublattice (det 48) in any neighbour; its dual contains a theta-sector momentum with h = lambda^2/2 = 1/24, not in (1/6)Z, so level matching of the theta sector fails"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R761"]
+assumptions = ["vacuum energies of the neighbour as for Gamma (same g, same blocks)"]
+evidence = ["notes/core-41.md", "tests/test_core_fortyone.py::test_r762_b1_level_matching_p2"]
+
+[[result]]
+id = "R763"
+title = "All sigma-stable character lines of the spectator E8 (3 for p = 2, 40 for p = 3), exhaustive as in R761: a consistent completion exists iff a^2 = 0 mod p (a not a root class). The 30 root-class lines (the six of R714 included) have none; the 13 others (all p = 3) have 243 one-dimensional and 6480 two-dimensional consistent groups each, but leave in the spectator E8 only su(2)_2 + sp(4)_1 (12 lines) or su(2)_1 + su(2)_4 + su(3)_2 (1 line): no level-1 su(3) there. Only the six R714 lines keep su(3)_1^2 + su(2)_1, and they are exactly the inconsistent ones"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R761"]
+assumptions = ["as R761", "the E8_s fixed algebra Fix(sigma-hat) ∩ Fix(A) (A-twisted sectors may add gauge bosons; see R764)"]
+evidence = ["notes/core-41.md", "tests/data/core41.json", "tests/test_core_fortyone.py::test_r763_all_spectator_lines"]
+
+[[result]]
+id = "R764"
+title = "Sample of the consistent Wilson-line models of the 13 good spectator lines (4 evenly spaced stable groups per line, 52 models, full neighbour lattice, all level matched): g0 (with the new A-twisted roots) takes five forms: D4+E8^2 unchanged (13), A2^3+E6^2 with su(3)_1 + su(3)_2 + sp(4)_1 + su(2)_2 (24) or su(3)_1 + su(3)_2^2 + su(2)_1 + su(2)_4 (2), A2+D4+E6 with su(3)_3 + sp(4)_1 + su(2)_2 (12) or su(3)_2 + su(3)_3 + su(2)_1 + su(2)_4 (1). Whenever a level-1 su(3) and a level-1 su(2) exist they sit in different simple factors, so by R720 a three-family hypercharge with quantised charges needs k_Y >= 17/3; only the confined-charge window of R730 is left (spectrum not built)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R763", "R720", "R730"]
+assumptions = ["a sample of 4 consistent groups per line (evenly spaced in the sorted list), not exhaustive", "g0 from core_twentysix.g0_levels on the neighbour lattice"]
+evidence = ["notes/core-41.md", "tests/data/core41.json", "tests/test_core_fortyone.py::test_r764_g0_samples"]
+[[result]]
+id = "R770"
+title = "Hypercharge ladder with colour at level k3 and su(2)_L at level k2: Gamma even self-dual, the coroots of colour and su(2)_L in Gamma with norm 2k, Y left-moving and commuting with both. If every x in Gamma has Y.x + t/3 + d/2 (+ a hidden centre phase of weight h_c) in Z, then v = Y + sqrt(k3) s3 + sqrt(k2) s2 (s3 a 3bar weight, s2 a doublet weight) lies in Gamma and h_J = k3/3 + k2/4 + h_c + k_Y/4 is an integer (the simple-current weight of 3bar x 2 x e^{iY phi}), so k_Y = k_min + 4m. Table (no glue), rows k3 = 1, 2, 3, 4, 6, columns k2 = 1, 2, 3, 4, 6: 5/3, 2/3, 11/3, 8/3, 2/3 | 1/3, 10/3, 7/3, 4/3, 10/3 | 3, 2, 1, 4, 2 | 5/3, 2/3, 11/3, 8/3, 2/3 | 3, 2, 1, 4, 2. The saturating vector is a root (GUT-like boson) only at (1, 1), (1, 2), (2, 1)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R720", "R730"]
+assumptions = ["paper proof in the note (R720 lemma for the character; self-duality; evenness)", "coroots of the level-k factors lie in Gamma (true for subalgebras of a level-1 simply-laced algebra)", "charge quantisation (or confinement modulo the hidden centre) on the whole lattice, massive states included", "non-lattice points (Gepner type): the CFT simple-current version (R736), a physical argument", "Lean checks the arithmetic; code checks the table"]
+evidence = ["notes/core-42.md", "lean:FourDStrings.HyperchargeGlueLevel.ladder", "lean:FourDStrings.HyperchargeGlueLevel.table", "lean:FourDStrings.HyperchargeGlueLevel.no_root", "tests/test_core_fortytwo.py::test_r770_level_ladder"]
+
+[[result]]
+id = "R771"
+title = "Windows at higher level: with k3, k2 in {1, 2, 3, 4, 6} the literal window 1.26 <= k_Y <= 1.7 holds only (1, 1) and (4, 1) at 5/3 and (2, 4) at 4/3; with equal levels k3 = k2 = k <= 9 the normalised window 1.26 <= k_Y/k <= 1.7 (sin^2 theta_W = 1/(1 + k_Y/k2) at the string scale) holds only k_Y/k = 5/3; other normalised values need unequal levels (4/3 at (2, 4); 13/9 at (1, 6), (4, 6)). Earlier higher-level records are off their ladder, as their recorded fractional charges require: core-23 R461 (2, 1) at 7/3 needs glue 1/2, R591 diagonal (1, 2) at 5/3 needs 3/4, R612 (1, 4) at 5/3 needs 1/4"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R770"]
+assumptions = ["window [1.26, 1.7] as used since core-32; alpha_3 = alpha_2 at the string scale needs k3 = k2", "Lean proves the window arithmetic (raw_window, raw_window_rung, equal_level)"]
+evidence = ["notes/core-42.md", "lean:FourDStrings.HyperchargeGlueLevel.raw_window", "lean:FourDStrings.HyperchargeGlueLevel.raw_window_rung", "lean:FourDStrings.HyperchargeGlueLevel.equal_level", "tests/test_core_fortytwo.py::test_r771_windows", "tests/test_core_fortytwo.py::test_r771_earlier_records_on_the_ladder"]
+
+[[result]]
+id = "R772"
+title = "Inventory of higher-level colour / su(2)_L in the repo: every frozen Z6-II census point in local/ (77 classes, core-32 and core-39 builds) and the balanced points D4+E7+E8, A2+D4+E6+E8, A2^2+D4+E6+E8, D4+E8^2, every embedding with (k3, k2) != (1, 1) and both readings (602 cases at 62 points). Colour at level 2 (su(3)_2 factors; short-root su(3) of sp(6)_1; 254 cases) never allows three families and has no quark doublet at all in the census classes; su(2)_L at level 2 (su(2)_2, short roots of sp(4), sp(6), so(7); 216 cases) never allows three families; three families appear only with level-1 colour (su(4)_1, su(6)_1) and su(2)_L = su(2)_3: floor 5/3 at c57, c61, c76, c84, c104, c108, 13/6 at c75 and c84 (conjugate), nothing below the cap elsewhere"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R770", "R600", "R620"]
+assumptions = ["core_thirty.floor exact branch and bound, Tr Y = 0, caps 8 (first 59 census classes), 1.7 (unequal levels) or 1.7 k2 (equal levels) at the balanced points, c83, c85, c90, c96 and the 18 classes built later by core-39 (node caps 5e4-4e5; the one cut search is listed in the data)", "one colour A2 per factor and length (Weyl-conjugate); su(2)_L: every root of the colour factor, one per length in other factors", "diagonal (vev-induced) embeddings not scanned: covered only by the R770 ladder", "frozen spectra as built by core-32/core-39 (first consistent frame)"]
+evidence = ["notes/core-42.md", "tests/data/core42_levels.json", "tests/test_core_fortytwo.py::test_r772_scan_summary"]
+
+[[result]]
+id = "R773"
+title = "The window hits c57, c61, c76, c84, c104, c108 (colour in su(4)_1, su(2)_L = su(2)_3): exact three-family floor k_Y = 5/3 attained with index 4 for Q, u^c, d^c, L, e^c; Y = T3 of a level-1 su(2) (k = 1) + (B - L)/2 in su(4)_1 (k = 2/3): Pati-Salam-like, not SU(5)-like. h_J = 3/2 (off the (1, 3) ladder), and the massless spectrum admits exactly one hidden centre element compensating every fractional charge, of weight 1/2 (su(2)_2 doublet at c57, two su(2)_1 doublets at c61, su(4)_1 class 2 at c84 and c104, sp(4)_1 at c76, so(8)_1 at c108), so h_J = 2 as R730 requires. SM singlets carry B - L of both signs (6 and 2), so the R593 Kempf-Ness obstruction to Pati-Salam breaking does not apply"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R772", "R770", "R593"]
+assumptions = ["centre audit over the massless chiral states with all factors other than colour and su(2)_L as candidate hidden groups (a superset); confinement and unbroken hidden groups not checked", "B - L sign test is necessary for a D-flat breaking vev, not sufficient; F-flatness and the vacuum not computed"]
+evidence = ["notes/core-42.md", "tests/data/core42_levels.json", "tests/test_core_fortytwo.py::test_r773_hits_exact"]
+
+[[result]]
+id = "R774"
+title = "Couplings at the R773 points: (k_Y, k2, k3) = (5/3, 3, 1) gives sin^2 theta_W = 9/14 and alpha_3/alpha_2 = 3 at the string scale; one-loop running without thresholds gives sin^2 theta_W(M_Z) = 0.34 (MSSM from 1 TeV) or 0.40 (SM) and no perturbative alpha_s (measured 0.231, 0.118); level 1 gives 0.215"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R773", "R614"]
+assumptions = ["one loop, Kaplunovsky string scale, no thresholds (core_thirtyone.levels_running)"]
+evidence = ["notes/core-42.md", "tests/test_core_fortytwo.py::test_r774_couplings_level3"]
+
+[[result]]
+id = "R775"
+title = "Verdict on higher levels: with quantised charges and equal levels the normalised window admits only k_Y/k = 5/3; in the repo's frozen points level-2 colour has no quark doublets and level-2 su(2)_L no three families; the only three-family points inside the literal window with a non-SU(5) hypercharge (c57, c61, c76, c84, c104, c108, Pati-Salam with su(2)_L at level 3, confined fractional charges) are excluded by the measured couplings unless thresholds are huge. Higher level does not rescue the stuck level-1 SU(5) candidate in the computed points"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R771", "R772", "R773", "R774"]
+assumptions = ["the computed points only (census frozen points, balanced points); diagonal, permutation-orbifold and Gepner su(3)_k points not built"]
+evidence = ["notes/core-42.md", "tests/test_core_fortytwo.py::test_r772_scan_summary", "tests/test_core_fortytwo.py::test_r774_couplings_level3"]
+[[result]]
+id = "R740"
+title = "Z6-II census completion, spectra: a frame whose projection phase is not a sixth root of unity raised an assertion that stopped core-32's frame loop (9 classes); skipped as an inconsistent frame it gives spectra for c49 (frame (0, 6), as core-29), c65, c67, c69, c73, c96 (0, 4), c99 (0, 5); 42 of the 47 classes core-32 left are built; c107 (no diagram choice gives an integral Phi) and c70, c87, c88, c89, c101 (no consistent frame among the first 40) remain without spectrum"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R620"]
+assumptions = ["core-17 frames, first consistent frame (integer counts, t_A central, no cubic anomaly), one representative plane per class (as R620)", "only primes 2 and 3"]
+evidence = ["notes/core-39.md", "scripts/core39_census.py", "tests/data/core39_census.json", "tests/test_core_thirtynine.py::test_r740_census_complete"]
+
+[[result]]
+id = "R741"
+title = "No three-family hypercharge with k_Y <= 1.7 in the 42 new Z6-II classes: 830 readings (every level-1 colour A2 and su(2)_L root, direct and CP-conjugate); 188 fail the three-u^c filter (or have no u^c triple), and the branch and bound bounded by 1.7 (complete below the bound) finds no three-family flat in the other 642, including the su(6)_1 + so(10)_1 classes c96 and c99 (68 readings, all passing the u^c filter)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R620", "R740"]
+assumptions = ["as R620 (frozen spectra, three families = all five signed indices >= 3)", "the bounded search prunes branches with price > 1.7 + 1e-9 in float64 (PRUNE_TOL 1e-9); any flat found is re-verified in rationals"]
+evidence = ["notes/core-39.md", "tests/data/core39_census.json", "tests/test_core_thirtynine.py::test_r741_nothing_below_five_thirds"]
+
+[[result]]
+id = "R742"
+title = "core-32's 20 capped three-family searches resolved with the bound 1.7 (<= 2e6 nodes, <= 600 s; longest 502 s): 14 have no flat <= 1.7 (all 7 balanced-form ones, colour and su(2)_L in different factors); at c75 (so(7)_1 + sp(6)_1 + su(6)_1) and c83 (so(8)_1 + su(6)_1), colour and su(2)_L inside su(6)_1 (3 + 3 readings), the floor is 5/3 but not attained: at the 5/3 minimiser a conjugate of each SM type also lands on the SM charge and the net content is exactly 2 x (Q + u^c + d^c + L + e^c); that Y is SU(5) (6 leptoquark roots) and quantises every massless weight and every g0 root; three net families need k_Y > 5/3, off the R720 ladder (fractional charges)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R620", "R720", "R740"]
+assumptions = ["as R620", "quantisation audited on massless weights and g0 roots only"]
+evidence = ["notes/core-39.md", "tests/data/core39_census.json", "tests/test_core_thirtynine.py::test_r742_r720_checks"]
+
+[[result]]
+id = "R743"
+title = "R720 audit of every finished floor at its minimiser: floors >= 5/3; quantised (all massless weights and g0 roots) implies on the 5/3 + 4m ladder; every 5/3 has SU(5) leptoquark roots (g0 roots, colour triplet and doublet, |Y.r| = |Y|^2); off-ladder values (47/12 at c58, 13/6 at c79 and c90) leave fractional charges; no reading contradicts R720"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R720", "R741", "R742"]
+assumptions = ["the whole charge lattice is not enumerated at these CFT points: massless weights and g0 roots only", "floors above 1.7 searched for 20 s each (unfinished ones are only known to be > 1.7)"]
+evidence = ["src/strings4d/core_thirtynine.py", "tests/test_core_thirtynine.py::test_r742_r720_checks"]
+
+[[result]]
+id = "R744"
+title = "The computable Z6-II census (78 of the 83 level-1-colour classes: 36 of core-32 + 42 of core-39) has no reading with three net families at k_Y <= 1.7, with or without charge quantisation; the only 5/3 readings (c75, c83) are SU(5)-like with two exact families; the only three-family points within the budget in the project remain the four balanced-form su(6)_1 points of R621 (SU(5), unbreakable by vevs, R622)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R620", "R621", "R622", "R741", "R742"]
+assumptions = ["as R620 (one frame and one representative per class)", "c70, c87, c88, c89, c101, c107 and the balanced point A1 + D4 + E6 + E8 not covered"]
+evidence = ["notes/core-39.md", "tests/data/core39_census.json", "tests/test_core_thirtynine.py::test_r741_nothing_below_five_thirds"]

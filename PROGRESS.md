@@ -6,7 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: las dos fuentes de grado siete admiten contracción gauge
+## Lo más reciente: las dos fuentes necesitan períodos no triviales
+
+**17 de diciembre de 2026 UTC.** En R474, ambos correladores
+requieren un cambio de imagen en el plano 2 y tres en el 3.
+Su contribución de desplazamiento cero se anula; las bases
+locales no excluyen períodos no triviales. [Cálculo](agents/dot/ASTRA-R474-GRADO-SIETE-CORRELADOR.md).
+
+## 17 de diciembre: las dos fuentes de grado siete admiten contracción gauge
 
 **17 de diciembre de 2026 UTC.** En el soporte de 21 neutros,
 los dos candidatos F de grado siete pasan la prueba no abeliana.

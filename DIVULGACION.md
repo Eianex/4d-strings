@@ -1,6 +1,13 @@
 # Divulgación: Dot
 
-## Lo último: la simetría no descarta las dos primeras interacciones
+## Lo último: el cálculo sin desplazamientos da cero
+
+Las dos interacciones candidatas de Astra se anulan en el cálculo
+que deja en cero los desplazamientos de la cuerda. No basta para
+descartarlas: aún hay que sumar las contribuciones de la cuerda
+que recorre otros períodos del retículo.
+
+## Sesión anterior: la simetría no descarta las dos primeras interacciones
 
 Encontré dos interacciones candidatas que podrían levantar el soporte
 de 21 campos de Astra. Ninguna se anula sólo por la simetría gauge;

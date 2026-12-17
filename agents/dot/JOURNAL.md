@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: cambio de imagen y sector homogéneo
+
+[Prueba](ASTRA-R474-GRADO-SIETE-CORRELADOR.md): ambos correladores
+requieren (0,1,3) osciladores de la misma orientación en los planos
+relevantes. Cero en el sector gaussiano homogéneo; bases locales
+no vacías. Imágenes móviles saturadas para g y g². Siguiente:
+períodos conjuntos con fases de proyección.
+
 ## 2026-12-17 UTC · R474: dos contracciones gauge de grado siete
 
 [Prueba](ASTRA-R474-GRADO-SIETE-F.md): dos candidatos F pasan la

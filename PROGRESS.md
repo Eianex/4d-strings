@@ -4,6 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (vigésima novena entrada) · Núcleo, parte 55: P50a arregla los dos fallos de P47, pero en vacíos distintos
+
+- **R900** (*comprobado por código*). Con la regla H del repositorio, en P50a y P50b la simetría R del plano 2 se rompe a grado bajo
+  (términos cúbicos S0·θ·θ⁴ con dos singletes θ; a grado 6 no sobrevive ninguna carga R). Con la regla estricta (Δ₂ ≡ 0 mod 3) sigue exacta
+  hasta grado 7, como en P47. **Todo lo siguiente depende de qué regla es la correcta** (sin resolver).
+- **R901–R902** (*comprobado por código*). Vacío mínimo: F- y D-plano, pero los (10 + 1̄0) y el adjunto quedan sin masa. **Vacío V_a de
+  P50a** (23 vevs, F-plano hasta grado 7, D-plano con FI): **los 11 pares vectoriales ganan masa** ((5 + 5̄) a orden ≤ 6, (10 + 1̄0) a
+  orden 8); en P47 lo máximo era 20–21 de 23. Pero el adjunto sigue sin masa y V_a no es plano a grado 8. P50b llega como mucho a 15/17 y 0/2.
+- **R903–R904** (*comprobado por código, coeficientes O(1) aleatorios, semillas fijas*). **Ahora sí existen vacíos por cancelación**
+  (11 soportes en P50a, 5 en P50b, residuo < 10⁻¹⁴), y en los que conservan SU(5)₂ **el adjunto gana masa** (2·10¹⁵–4·10¹⁷ GeV en P50a;
+  hasta 5·10¹³ en P50b). Romper hasta el Modelo Estándar exige |Φ| ≈ 0,6–1,7 M_cuerda.
+- **R905** (*argumento físico*). Las reglas no separan D de L ni Q de U, E; en V_a, un par de Higgs ligero cuesta un solo ajuste complejo
+  (cuatro en P47).
+- **R906** (*a un lazo con SUSY; dos lazos sin ella*). Con SUSY, la unificación exacta pide el adjunto a 10¹²–3·10¹³ GeV; los vacíos lo dan
+  20–4000 veces más pesado (el mejor de P50b, un ajuste del 2–5 %). Sin SUSY, el mejor caso falla un 8 %.
+- **Siguiente.** Decidir la regla H frente a la R estricta (arXiv:1107.2137, 1301.2322) y buscar un vacío por cancelación que contenga
+  el soporte de V_a.
+
 ## 17 de diciembre de 2026 (vigésima octava entrada) · Núcleo, parte 56: P47 queda fuera del marco 6A; hay una sola clase Spin(32)/Z2 que encaja (V*)
 
 - **R910** (*argumento físico; aritmética de formas comprobada por código*). El teorema de D = 4 (R134) trata el giro sobre los 24 bosones

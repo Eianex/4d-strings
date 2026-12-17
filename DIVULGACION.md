@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, vigésima octava entrada): P47 no sale de nuestra regla del 4, pero hay un puente
+## Lo último (17 de diciembre, vigésima novena entrada): el hermano P50a arregla lo que fallaba en P47, pero por separado
+
+**Buena noticia a medias** (*comprobado por código*). En P50a la simetría escondida que bloqueaba a P47 parece romperse, y eso abre dos
+puertas:
+
+- hay un vacío estable en el que **todas** las partículas espejo ganan masa (en P47 siempre quedaban algunas ligeras);
+- y hay otros vacíos en los que el campo que rompe el SU(5) por fin **gana masa**.
+
+El problema es que son vacíos distintos: todavía no hemos encontrado uno que haga las dos cosas a la vez. Y para llegar hasta el Modelo
+Estándar hacen falta campos de fondo del tamaño de la propia escala de la cuerda, donde las cuentas pierden precisión.
+
+**Una duda técnica que lo decide todo.** Hay dos versiones de una de las reglas de la cuerda que dicen qué términos están permitidos (la
+regla de "momento H" frente a una versión más estricta). Con una, P50a se libra de la simetría escondida; con la otra, vuelve al caso de P47.
+Lo próximo es zanjar cuál es la correcta leyendo los artículos de referencia.
+
+## 17 de diciembre (vigésima octava entrada): P47 no sale de nuestra regla del 4, pero hay un puente
 
 Toda esta línea empezó con una idea: la forma 6A, 1²2²3²6², obliga a que haya 4 dimensiones (24 dividido entre 1 + 2 + 3 + 6 = 12 da 2
 dimensiones transversas, más 2 = 4). La pregunta honesta era si P47, nuestro mejor candidato de partículas, sale de esa misma regla o es

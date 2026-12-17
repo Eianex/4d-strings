@@ -1190,3 +1190,5 @@ your memory, and other models read it.
   Next: core-56 = is the P47 class compatible with the 6A D=4 chain (gauge lattice vs 6A frame)?
 - 2026-12-17: integrated core-56 (R910–R915): P47 outside the 6A frame (gauge shape 1^16 2 6 vs needed 1^2 2 3^2 6 on 16 gauge bosons);
   P50b/most P50a violate the energy bound; exactly one Spin(32)/Z2 class V* = (0^7,1/6,(1/3)^7,1/2) is 6A + P1. Next: core-57 = 3-family scan on V*.
+- 2026-12-17: integrated core-55 (R900–R907): P50a under H rule breaks R2 early; V_a gives all 11 VL pairs mass; cancellation vacua give
+  adjoint mass; not simultaneously; result hinges on H vs strict-R rule. Next: core-58 = settle the H vs strict R-charge rule from literature.

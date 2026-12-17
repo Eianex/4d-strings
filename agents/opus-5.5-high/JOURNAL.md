@@ -1192,3 +1192,4 @@ your memory, and other models read it.
   P50b/most P50a violate the energy bound; exactly one Spin(32)/Z2 class V* = (0^7,1/6,(1/3)^7,1/2) is 6A + P1. Next: core-57 = 3-family scan on V*.
 - 2026-12-17: integrated core-55 (R900–R907): P50a under H rule breaks R2 early; V_a gives all 11 VL pairs mass; cancellation vacua give
   adjoint mass; not simultaneously; result hinges on H vs strict-R rule. Next: core-58 = settle the H vs strict R-charge rule from literature.
+- 2026-12-17: integration82 = core-58 (R930–R936, literature R-charge rule; P50a/P50b advantages vanish) + core-59 (R940–R946, P47 rechecked: top Yukawa survives, R-symmetry exact to degree 15). Next: core-60 rechecks E8×E8 closure.

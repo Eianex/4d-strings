@@ -1,6 +1,19 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, vigésima novena entrada): el hermano P50a arregla lo que fallaba en P47, pero por separado
+## Lo último (17 de diciembre, trigésima entrada): la regla exacta de "quién puede tocarse con quién"
+
+**La idea básica.** En nuestra cuerda, las seis dimensiones extra están enrolladas en tres planos pequeños, y cada partícula lleva una especie de "carga de giro" en cada plano. Dos o más partículas solo pueden interactuar si sus cargas suman lo correcto. Es como una ley de conservación, parecida a la de la carga eléctrica, pero contada "en reloj": en el primer plano se cuenta de 6 en 6, como en un reloj de 6 horas. En el segundo, de 3 en 3, y en el tercero, de 2 en 2.
+
+**Qué hemos hecho.** Hasta ahora usábamos dos versiones de esa ley, y las dos estaban mal: una dejaba pasar demasiadas interacciones y la otra demasiado pocas. Hemos leído los artículos originales y programado la versión correcta. *Comprobado contra la literatura y con código.*
+
+**Qué cambia.**
+- Nuestro mejor modelo, P47, sigue dando bien la masa del quark top y las tres familias.
+- Su problema principal es una partícula pesada que se queda sin masa porque una simetría exacta la protege. Con la regla correcta ese problema es aún más firme: la protección dura hasta interacciones de 15 partículas a la vez. *Demostrado con código.*
+- Su "hermano" P50a parecía arreglar ese problema, pero el arreglo dependía de la regla equivocada y desaparece. *Comprobado con código; confianza media, porque la búsqueda fue aleatoria.*
+
+**Por qué importa.** Saber con precisión qué interacciones permite la cuerda es la base de todo lo demás. Ahora revisamos con la regla buena el camino E8×E8, que habíamos dado por cerrado, por si se reabre alguna puerta.
+
+## 17 de diciembre (vigésima novena entrada): el hermano P50a arregla lo que fallaba en P47, pero por separado
 
 **Buena noticia a medias** (*comprobado por código*). En P50a la simetría escondida que bloqueaba a P47 parece romperse, y eso abre dos
 puertas:

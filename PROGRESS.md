@@ -4,6 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (trigésima entrada) · Núcleo, partes 58 y 59: la regla correcta de acoplamientos de la cuerda, y lo que cambia en P47 y P50a
+
+**Qué se hizo.** En una cuerda heterótica en orbifold, no todas las combinaciones de partículas pueden acoplarse. Hay reglas de selección, y una de ellas es la conservación de una "carga R" en cada uno de los tres planos internos. Hasta ahora el repositorio usaba dos versiones de esa regla. La versión "H" resultó demasiado permisiva: admitía saltos de carga que la invariancia bajo el giro prohíbe. La versión estricta resultó demasiado exigente. Leímos los artículos originales (arXiv:1107.2137, 1301.2322, 1308.3435). La regla correcta es la conservación de la carga R módulo 6, 3 y 2 en cada plano, con un término extra cuando hay una línea de Wilson en ese plano. Ahora está implementada en `core_fiftyeight.rules_ok_lit`. *Comprobado leyendo la literatura y por código.*
+
+**Qué salió.**
+- **P47.** El bloqueo de P47 se mantiene: la simetría R es exacta hasta el grado 15 y solo puede romperse a partir del grado 16. Este último resultado es un óptimo demostrado con programación entera. Se mantienen:
+  - el acoplamiento de Yukawa del quark top;
+  - los acoplamientos de las tres familias;
+  - el vacío mínimo plano a todos los órdenes;
+  - la necesidad de ajuste fino para separar los dobletes de los tripletes.
+
+  Los vacíos extendidos V9 y V12 dejan de ser planos. El mejor vacío nuevo, V16, da masa a 18 pares de 5+5̄ al orden 6 y a los 20 al orden 9. El 18 es el mejor encontrado, no un máximo demostrado. La separación entre el top y el charm ya no sale dentro de la región plana. *Comprobado por código, salvo los máximos de la búsqueda de vacíos.*
+- **P50a y P50b.** Pierden las ventajas que había encontrado la parte 55. Los vacíos de cancelación dejan de ser válidos, y el vacío V_a, que daba masa a los 11 pares sobrantes, ya no es plano. Ninguno de los tres modelos tiene un vacío controlado en el que la partícula pesada en el adjunto gane masa. *Comprobado por código; en P50a la confianza es media, porque la búsqueda fue aleatoria.*
+
+**Qué significa.** P47 sigue siendo nuestro mejor modelo. Su problema central, una simetría exacta que impide dar masa a esa partícula pesada, ahora está más firme, no menos. Unos 40 resultados antiguos se calcularon con la regla vieja. La parte 60 revisa ahora con la regla correcta el camino E8×E8, que habíamos dado por cerrado.
+
+**Registro:** R930–R936 y R940–R946.
+
 ## 17 de diciembre de 2026 (vigésima novena entrada) · Núcleo, parte 55: P50a arregla los dos fallos de P47, pero en vacíos distintos
 
 - **R900** (*comprobado por código*). Con la regla H del repositorio, en P50a y P50b la simetría R del plano 2 se rompe a grado bajo

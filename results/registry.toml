@@ -8123,3 +8123,87 @@ date = "2026-12-17"
 depends_on = ["R1010", "R1011", "R1012", "R1013", "R1014", "R1015", "R966"]
 assumptions = ["exact conjugacy in G_A not programmed (common type + fixed-lattice trace are necessary)", "mixing frames analysed only through invariant traces"]
 evidence = ["notes/core-66.md"]
+
+[[result]]
+id = "R1200"
+title = "Front B-1: if every power g^a of a permutation g of the 24 transverse bosons has a massless first twisted level (equivalently every cyclic sub-orbifold of the 24 strands has orbifold Euler characteristic 24), the element of order d fixes F(d) = 24 phi(d)/J_2(d) = 24/psi(d) strands, psi = Dedekind psi = [SL2(Z):Gamma_0(d)], and the cycle shape of g is fixed by Moebius inversion; the solutions are exactly the M24 cycle shapes with a fixed point (without using M24); D - 2 = 24/psi(N), the divisor rule being the squarefree case (psi = sigma)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R001"]
+assumptions = ["light-cone 24 transverse bosons, permutation twists only", "Lean covers N <= 40 built from the primes 2 and 3; all N <= 40 checked by code"]
+evidence = ["lean:FourDStrings.FrontB.forced_six", "lean:FourDStrings.FrontB.smooth_solutions", "tests/test_front_b.py::test_forced_fixed_is_24_over_psi", "tests/test_front_b.py::test_principle_solutions_are_the_m24_shapes_with_a_fixed_point", "notes/front-b-1.md"]
+
+[[result]]
+id = "R1201"
+title = "Front B-1: adding 'the twisted vacua -1/d (one per non-trivial subgroup) sum to the untwisted vacuum -1' (1/2 + 1/3 + 1/6 = 1, MANDATE 4.3) means sigma(N) = 2N; among all solutions of R1200 only the perfect number N = 6 survives: shape 1^2 2^2 3^2 6^2 (6A) and D = 2 + 24/psi(6) = 4, uniquely and with no prime excluded by hand (8A gives 1/2+1/4+1/8 = 7/8)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200"]
+assumptions = ["arithmetic formal; reading (a) all powers massless and (b) vacua sum as physical principles is heuristic"]
+evidence = ["lean:FourDStrings.FrontB.perfect_unique", "lean:FourDStrings.FrontB.psi_six", "tests/test_front_b.py::test_six_is_the_only_perfect_order", "notes/front-b-1.md"]
+
+[[result]]
+id = "R1202"
+title = "Front B-1: eta_6A = eta(t)^2 eta(2t)^2 eta(3t)^2 eta(6t)^2 is weight 4 on Gamma_0(6), trivial character, simple zero at each of the 4 cusps (newform 6.4.a.a); eta_8A is weight 3 with quadratic character of discriminant -8 and cusp orders 1, 1/2, 1/2, 1; both levels genus 0 and both Hecke eigenforms (checked to q^60 for all 21 M24 shapes): genus zero / Hecke / hauptmodul do not separate 6A from 8A, R1201 does"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200"]
+assumptions = ["LMFDB label and Mason's eigenform theorem are literature, not re-read"]
+evidence = ["tests/test_front_b.py::test_eta_products_6a_versus_8a", "notes/front-b-1.md"]
+
+[[result]]
+id = "R1203"
+title = "Front B-1 literature placement: Duncan-Mack-Crane (arXiv:1409.3829 Thm 4.10) T^s_{g,tw} = -chi_g constant iff g has a fixed point on Leech, chi_6A = 2 = D - 2 (moonshine form of 'massless iff fixed point'); 1^2 2^2 3^2 6^2 is a Moller-Scheithauer generalised deep-hole shape (arXiv:1910.04947 Thm 6.10); 6A is an M24 class of Mathieu moonshine (arXiv:1004.0956, 1008.3778); umbral A5^4 D4 has lambency 6, G^X = GL2(3) (arXiv:1307.5793 Tables 2-3)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200"]
+assumptions = ["explicit T_6A twining genus and the CHL N=6 case (arXiv:0907.1410) not read in full"]
+evidence = ["arXiv:1409.3829", "arXiv:1910.04947", "arXiv:1004.0956", "arXiv:1307.5793", "notes/front-b-1.md"]
+
+[[result]]
+id = "R1204"
+title = "Front B-1: the owner's 1/3 + 1/2 + 1/6 = 1 is literally the neutrality of the quark doublet Q = (3,2)_{1/6} under the Z6 = Z2 x Z3 of (SU(3) x SU(2) x U(1))/Z6 (t/3 + d/2 + Y in Z for all SM fields, Tong arXiv:1705.01853); identifying this Z6 with the 6A Z6 (g^3 <-> SU(2) centre, g^2 <-> SU(3) centre, 1/6 <-> hypercharge quantum) is a conjecture"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1201"]
+assumptions = ["SM Z6 condition: literature + code check; the link to 6A is unproven"]
+evidence = ["tests/test_front_b.py::test_standard_model_z6_condition", "notes/front-b-1.md"]
+
+[[result]]
+id = "R1205"
+title = "Front B-1: in the deep-hole 6A orbifold V1 = A5,6 + C2,3 + A1,2, the roots of the 1/3-twisted sectors (g^2, g^4) form A2 + A2 (in A5) + A1 + A1 (long C2), those of the 1/2-twisted sector (g^3) form A1^5 (A1^3 in A5, short C2, A1,2); the dual Z6 acts on A5 as the regular grading diag(1, z, ..., z^5) (order-2 part fixes su3+su3+u1, order-3 part su2^3+u1^2): 1/3 twist <-> SU(3)-type, 1/2 twist <-> SU(2)-type"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1204"]
+assumptions = ["deep hole lambda = (5,1,3,4,2,5,4,0) of notes/leech-6a-orbifold.md only"]
+evidence = ["tests/test_front_b.py::test_deep_hole_roots_by_twist", "tests/test_front_b.py::test_a5_grading_blocks", "notes/front-b-1.md"]
+
+[[result]]
+id = "R1206"
+title = "Front B-1 verdict: a clean intrinsic principle selects 6A and D = 4 (R1200 + R1201); no Standard Model group with matching Z6 and no natural count of 3 families appears inside the c = 24 module alone; the spacetime/matter split still needs D - 2 = fixed strands (= chi_g), and the right-twist obstruction of notes/leech-spacetime-test.md stands"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200", "R1201", "R1203", "R1205"]
+assumptions = ["searched only the deep-hole orbifold and its dual-Z6 gradings"]
+evidence = ["notes/front-b-1.md"]

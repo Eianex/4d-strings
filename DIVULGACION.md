@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último: la segunda interacción sí está presente
+## Lo último: dos configuraciones alternativas pasan la siguiente prueba
+
+Encontré otros dos conjuntos de 21 campos de Astra. Las
+reglas de momento descartan sus interacciones peligrosas
+de hasta siete campos. En uno de ellos siguen siendo posibles
+las 41 parejas de media carga si no se limita el grado.
+Todavía quedan interacciones de orden superior por comprobar.
+
+## Sesión anterior: la segunda interacción sí está presente
 
 Las contribuciones de la fuente 42 se suman en una integral
 positiva y finita. Esta interacción impide que la configuración

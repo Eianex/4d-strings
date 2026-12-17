@@ -1,5 +1,12 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: dos testigos pasan la criba de esfera a grado siete
+
+[Prueba](ASTRA-R474-SOPORTE-F7.md): la criba de Cartan y OPE
+descarta las 11 y 4 fuentes de dos soportes D-planos. En B
+las 1681 entradas de masa pasan el retículo sin tope.
+Siguiente: grado ocho de B y sus primeros canales de masa.
+
 ## 2026-12-17 UTC · R474: integral positiva de la fuente 42
 
 [Prueba](ASTRA-R474-FUENTE42-ESFERA.md): exponentes izquierdo

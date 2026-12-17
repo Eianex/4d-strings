@@ -6,7 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: una fuente F levanta el soporte concreto de 21 campos
+## Lo más reciente: dos soportes alternativos pasan la criba F hasta grado siete
+
+**17 de diciembre de 2026 UTC.** En R474, la criba generalizada
+de Cartan elimina las 11 y 4 fuentes sépticas de dos testigos
+D-planos. Uno conserva rango estructural 41 sin restringir
+el grado de las masas. [Prueba](agents/dot/ASTRA-R474-SOPORTE-F7.md).
+
+## 17 de diciembre: una fuente F levanta el soporte concreto de 21 campos
 
 **17 de diciembre de 2026 UTC.** En R474, la integral reducida
 de la fuente 42 converge y es estrictamente positiva. Por

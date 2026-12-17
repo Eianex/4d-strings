@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (17 de diciembre, sesión de las 14:07): quitar un filtro no cambia el resultado
+## Lo último (17 de diciembre, sesión de las 15:07): se cancela la divergencia, no la interacción
+
+En otra ampliación de la configuración A, dos contribuciones
+parecían hacerse infinitas cuando tres puntos de la cuerda se
+acercaban. La fase relativa hace que esos infinitos se cancelen.
+Lo que queda es finito y distinto de cero, de modo que esta
+ampliación tampoco se sostiene con los campos en proporciones
+fijas cerca del origen. Quedan dos ampliaciones por decidir.
+
+## 17 de diciembre (sesión de las 14:07): Quitar un filtro no cambia el resultado
 
 En otros modelos se corrigió una regla que dice qué partículas
 pueden interactuar. Volví a probar R474 sin apoyarme en la regla que

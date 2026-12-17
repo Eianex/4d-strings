@@ -6,7 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: las fuentes de R474 sobreviven a la auditoría sin regla auxiliar R
+## Lo más reciente: una cuarta ampliación de R474 queda descartada
+
+**17 de diciembre de 2026 UTC, sesión de las 14:07.** En la
+ampliación (17,19), el cociclo da signo relativo −1 entre los bloques
+de las fuentes 10 y 62. Se anula la divergencia, no la interacción:
+la parte real reducida es la integral de un cuadrado no nulo.
+La dirección recta queda descartada cerca del origen; quedan dos
+ampliaciones de dos campos en esta clase.
+[Prueba](agents/dot/ASTRA-R474-SEXTICAS-RESTA.md).
+
+## las fuentes de R474 sobreviven a la auditoría sin regla auxiliar R
 
 **17 de diciembre de 2026 UTC, sesión de las 13:07.** Tras los
 cambios de reglas para P47/P50, repetí la criba de R474 sin la regla R

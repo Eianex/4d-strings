@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: resta convergente en las fuentes 10 y 62
+
+[Prueba](ASTRA-R474-SEXTICAS-RESTA.md): intercambio de cociclos
+con el superfantasma incluido fija el signo −1; la suma regular
+es una norma al cuadrado no nula. Queda descartado (17,19) recto.
+Siguiente: revisar (8,12) y (8,19); el criterio exige comprobar
+la fase y la convergencia de las combinaciones reales.
+
 ## 2026-12-17 UTC · R474: auditoría de la regla auxiliar y el corte 5/3
 
 [Prueba](ASTRA-R474-AUDITORIA-REGLA-R.md): se elimina la regla R

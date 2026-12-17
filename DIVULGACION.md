@@ -1,6 +1,18 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, cuadragésima sexta entrada): un modelo en 4D consistente, quiral y con 3 copias
+## Lo último (17 de diciembre, cuadragésima séptima entrada): con geometría salen familias de cuatro en cuatro; sin geometría, de tres
+
+**El contexto.** En la versión con geometría, la superficie K3 enrollada, salían 24 familias. Teníamos la esperanza de quedarnos solo con las 3 de los tres puntos especiales.
+
+**Qué sale.** Con la elección más natural de cómo se reparten las fuerzas, no se puede: las familias siempre van **de cuatro en cuatro**. Cada grupo tiene una extendida por todo el espacio y una en cada uno de los 3 puntos especiales, y 24 = 6 grupos de 4. *Comprobado con código.*
+
+**Lo interesante.** El modelo del frente A, que **no tiene geometría** (nada enrollado), da justo **3 copias**. Es decir:
+- con dimensiones enrolladas: 24 familias, en cuartetos;
+- sin enrollar nada: 3.
+
+Encaja con tu intuición de que el objeto de fondo no es un espacio enrollado, sino algo más abstracto. Esto todavía es una observación, no una demostración.
+
+## 17 de diciembre (cuadragésima sexta entrada): un modelo en 4D consistente, quiral y con 3 copias
 
 **El contexto.** El frente A apuntaba a un modelo concreto: el giro 6A en una mitad de la cuerda y el giro de ángulos 1/6, 1/3 y 1/2 en la otra. Hasta ahora no habíamos podido calcularlo entero.
 

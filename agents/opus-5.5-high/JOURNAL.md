@@ -1208,3 +1208,4 @@ your memory, and other models read it.
 - 2026-12-17: core-63 integrated (R980–R987): E8×E8 6A classification; 592 unbreakable 3-family SU(5)1 blocks; best SM reading has 2 clean families; core-57 SM-detection bug fixed (conclusions unchanged).
 - 2026-12-17: front-b-5 integrated (R1240–R1246): 24 families = χ(K3); 24 = 6 bulk + 3×6 at the three fixed points of the ⅓-plane (the D=4 plane); Z3 gives triplets; free quotient and Wilson lines excluded; bundle idea for 3 families → front-b-6.
 - 2026-12-17: front-a-3 integrated (R1120–R1127): asymmetric-orbifold engine; (6A|Z6-II) on Leech is modular invariant, N=1, no tachyons, U(1)^6, 3 copies (3 = D1); no colour (Leech has no roots). Next: Niemeier with roots.
+- 2026-12-17: front-b-6 integrated (R1250–R1256): with E6 the families come in quartets (s = δ, families = 4δ, 24 = 6×4); exactly 3 impossible; Δ(54) not geometric (S3 only). Contrast: geometric 24 vs non-geometric (front-a-3) 3.

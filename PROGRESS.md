@@ -4,6 +4,21 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (cuadragésima séptima entrada) · Frente B, parte 6: con E6, las familias del Calabi–Yau van de cuatro en cuatro
+
+**Qué se hizo.** Intentamos construir un fibrado gauge con 3 familias exactas: un triplete localizado y nada en el volumen.
+
+**Qué salió.**
+- **Para todo fibrado SU(3) que viene de K3 y es consistente en los puntos fijos, el número de familias del volumen es igual al número de tripletes (s = δ).** Así que las familias son s + 3δ = 4δ. Cada cuarteto tiene 1 familia en el volumen y 1 en cada uno de los 3 puntos fijos, y 24 = 6 × 4. Por tanto, **3 familias exactas son imposibles con E6**, y la idea R1246 se cierra como callejón (R1251–R1254). *Código, sobre una base y una malla de prueba; no está demostrado en general.*
+- **Los fibrados planos quedan excluidos (R1252).** La regla de consistencia local pide valores distintos en los puntos aislados y en las curvas fijas, y un desplazamiento plano tiene el mismo en ambos. *La aritmética está en Lean; la regla local es un argumento físico.*
+- **Queda una pista SU(5) (R1255),** con 3 familias exactas en el volumen. Pero el 3 está puesto a mano y el recuento en la curva C₀ no es fiable. *Idea por comprobar; no se espera que dé 3.*
+- **Δ(54) no sale de la geometría (R1256).** La geometría solo da S₃, que permuta los tres puntos fijos. El ℤ₃ × ℤ₃ extra viene de reglas de selección de la cuerda en el punto orbifold (hep-ph/0611020 §3.2), que no son simetrías del Calabi–Yau liso.
+- **Las multiplicidades proyectadas de los 36 bloques son enteros no negativos (R1250).** *Código.*
+
+**Qué significa.** El Calabi–Yau geométrico da familias en cuartetos: 24 = 6 × 4. En cambio, el modelo asimétrico del frente A, que no tiene geometría interna, da 3 copias (R1126). Ese contraste, geometría → 24 y sin geometría → 3, apoya la idea de buscar sin enrollar dimensiones.
+
+**Registro:** R1250–R1256. Lean: `FrontB6`.
+
 ## 17 de diciembre de 2026 (cuadragésima sexta entrada) · Frente A, parte 3: el modelo (6A | Z6-II) es consistente y quiral, con 3 copias; la red de Leech no da color
 
 **Qué se hizo.** Escribimos un motor de orbifolds asimétricos (Narain–Sarmadi–Vafa) que construye cada sector a partir de los no torcidos con reglas modulares exactas, de modo que los puntos fijos y las fases salen del cálculo. Luego calculamos el modelo completo (6A | Z6-II) sobre la red de Leech.

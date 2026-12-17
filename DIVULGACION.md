@@ -1,6 +1,18 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, decimonovena entrada): P47, un candidato nuevo que pasa las tres pruebas
+## Lo último (17 de diciembre, vigésima entrada): censo cerrado; con los bloques E8, todo acaba en el mismo SU(5)
+
+Hemos terminado de revisar todos los tipos de punto del giro Z6-II con la versión E8 × E8 de la cuerda (*comprobado por código*): 81
+tienen partículas calculadas y 3 no admiten ningún modelo consistente. Dos de los casos que faltaban eran errores del código (una
+simetría triple de uno de los bloques que no se tenía en cuenta, y un redondeo).
+
+**Lo que sale**: un quinto punto con tres familias y k_Y = 5/3, otra vez con un SU(5) dentro que no se puede romper con campos. Los
+valores 4/3 y 3/2 que permitirían las cargas encerradas no aparecen en ningún sitio.
+
+**Conclusión del día con la cuerda E8 × E8**: todos los caminos a tres familias con un k_Y razonable llevan a un SU(5) que no se deja
+romper. Por eso la vía abierta es P47, con la otra versión de la cuerda (SO(32)), donde el SU(5) sí trae los campos para romperse.
+
+## 17 de diciembre (decimonovena entrada): P47, un candidato nuevo que pasa las tres pruebas
 
 **Primero, el modelo de 1995** (*comprobado por código*). Lo pasamos por nuestras pruebas. Las cargas, bien: todas las raras quedan
 encerradas. El top, mejor de lo que decía el artículo: su acoplo sí está permitido (el texto original citaba un término mal escrito).

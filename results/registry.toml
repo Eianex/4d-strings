@@ -6510,3 +6510,68 @@ date = "2026-12-17"
 depends_on = ["R820", "R821", "R822", "R823", "R824", "R825"]
 assumptions = ["vector-like masses at or above M_X not computed", "F-flatness, Yukawa coefficients, doublet-triplet splitting open", "one-loop couplings without string thresholds"]
 evidence = ["notes/core-47.md", "tests/test_core_fortyseven.py::test_r825_three_family_point_without_15", "tests/test_core_fortyseven.py::test_r824_couplings"]
+[[result]]
+id = "R800"
+title = "Complete frame enumeration for 6A x Z6-II classes: every outer (diagram) automorphism class of g_L with an integral Phi (core-17 only tried -1 per factor, which misses D4 triality and the D_2n spinor swap) x every shift beta in (1/12 Z / Z)^r solving the root equations AND sigma'^6 = 1 on all of Gamma (b . s_6(p) + chi_6(p)/2 in Z), plus lattice level matching on the theta/theta^5 sectors (6 P^2/2 mod 1 constant on I_1* + w, constant = 6 E_R = 0 mod 1). Control: c96 reproduces core-39's spectrum (sectors 150/64/32/128/58). Frames with all twisted sectors empty pass core-32's three checks vacuously; every such frame met (c70, c87, c101) has a non-zero level constant (1/2 or 5/6), i.e. is not level matched"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R620", "R740"]
+assumptions = ["core-17 frame construction (iota matched on B1 components; Weyl ambiguity irrelevant for integrality)", "level constant 6 E_R = 0 mod 1 read from every populated consistent frame (c96, c101, c107); the right-moving twist is common to the census (heuristic for its universality)"]
+evidence = ["src/strings4d/core_fortyfive.py", "scripts/core45_frames.py", "tests/data/core45.json", "tests/test_core_fortyfive.py::test_solve_mod_matches_brute_force", "tests/test_core_fortyfive.py::test_diagram_automorphisms", "tests/test_core_fortyfive.py::test_r800_control_and_r801_classes"]
+
+[[result]]
+id = "R801"
+title = "The five Z6-II classes without a frame in core-39: c88 and c89 (24 integral outer classes x 4 order-6 shifts = 96 candidates each) and c70 (8 x 36 = 288) have NO consistent level-matched frame (complete lists exhausted; the old den-6 root-only lists had 36 and 1296 per outer class); c101 has consistent frames (outer class of the A5 flip, shift 6: sectors 104/64/32/96/58), never reached by the 40-frame cap (432 root-only solutions per class); c87 has a consistent frame (outer class swapping two D4 legs, unreachable by -1 flips; sectors 66/64/32/128/58; 6th of 1152 candidates). The Z6-II level-1-colour census is closed: 81 classes with a spectrum, 3 without a consistent orbifold"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R800"]
+assumptions = ["as R800", "first consistent frame per class (core-32 rule) for c87 and c101", "c88, c89: every candidate fails integrality; c70: all 288 traced, the 144 passing core-32's checks all have an empty theta sector AND a level constant 1/2 or 5/6 (excluded both by core-27's non-empty rule and by R800 level matching)"]
+evidence = ["notes/core-45.md", "tests/data/core45.json", "tests/test_core_fortyfive.py::test_r800_control_and_r801_classes", "tests/test_core_fortyfive.py::test_r801_c87"]
+
+[[result]]
+id = "R802"
+title = "c107 (su(6)_1 + so(10)_1) failed because no -1 flip makes Phi integral: g_L = D4 + D4 + D13 and the needed iota differs by D4 triality; with all 72 diagram automorphisms, 36 give an integral Phi and consistent frames exist (444 chiral states). Its 34 readings: the only three-family floor <= 1.7 is 5/3 with colour and su(2)_L inside su(6)_1 (3 readings), an infimum not attained; at Y(5/3) all 444 weights and 82 roots are quantised, Y is SU(5)-like (leptoquark roots) and the net content is exactly two families (as c75/c83, R742)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R800", "R742", "R720"]
+assumptions = ["one consistent frame swept (8 tried, all with the same sectors 162/64/32/128/58)"]
+evidence = ["notes/core-45.md", "tests/data/core45.json", "tests/test_core_fortyfive.py::test_r802_c107"]
+
+[[result]]
+id = "R803"
+title = "A1 + D4 + E6 + E8 balanced point: the chi-free method succeeds (377 chiral states, g0 = su(6)_1 + su(3)_1 + su(2)_1 + su(3)_2 + su(2)_3 + u(1)^6); core-32's failure was the `fr` rounding (limit_denominator with a 1e-8 tolerance against ~1e-7 eigen-solver noise: a charge 1 + 5e-8 fails, a form entry 38/9 + 1e-7 passes with a spurious denominator). Fixed by the simplest rational within 1e-5 and an exact certificate (positive form, integral Cartan matrices, integral Dynkin labels of all 377 weights); no cubic anomaly"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R620"]
+assumptions = ["chi-free method of core-21 (Gepner helicity classes), as for the other R520 points"]
+evidence = ["src/strings4d/core_fortyfive.py", "scripts/core45_balanced.py", "tests/data/core45_balanced.json", "tests/test_core_fortyfive.py::test_r803_balanced_exact_certificate"]
+
+[[result]]
+id = "R804"
+title = "A1 + D4 + E6 + E8 is a fifth R621-type point: with colour and su(2)_L inside su(6)_1 (direct reading) the three-family floor is k_Y = 5/3, attained, net content exactly three SM families, all 377 charges quantised, Y = SU(5) hypercharge (6 leptoquark roots), and as in R622 no SM- and Y-preserving vev breaks SU(5) (forcing any of the 5 SU(5)-charged singlets to Y = 0 costs >= 8/3). The other 9 readings have no three-family hypercharge <= 1.7; with charges quantised modulo every hidden centre class (core-38, including h = 13/12, which would allow 4/3) nothing else is <= 1.7"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R803", "R621", "R622", "R730", "R734"]
+assumptions = ["as R620 (one level-1 colour A2 per factor, su(2)_L roots of bal_embeddings)"]
+evidence = ["notes/core-45.md", "tests/data/core45.json", "tests/test_core_fortyfive.py::test_r804_balanced_sweep"]
+
+[[result]]
+id = "R805"
+title = "No new three-family point at k_Y = 4/3 or 3/2: the new spectra (c87, 12 readings; c101, 4 frames, 64 readings; c107, 34 readings) give nothing below 1.7 except c107's non-attained SU(5) infimum 5/3; core-38's filter allows only 5/3 (no glue) on their hidden factors; A1 + D4 + E6 + E8 adds only the SU(5) 5/3 point (R804). Since confining never lowers a floor (R734), the confined window stays empty"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R801", "R802", "R804", "R731", "R734"]
+assumptions = ["as R620 and R800"]
+evidence = ["notes/core-45.md", "tests/data/core45.json", "tests/test_core_fortyfive.py::test_r805_new_spectra_no_window_point"]

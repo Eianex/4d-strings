@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (vigésima entrada) · Núcleo, parte 45: censo Z6-II de nivel 1 cerrado; un quinto punto SU(5) en A1+D4+E6+E8
+
+- **R800** (*comprobado por código*). La búsqueda de marcos se rehízo entera: todo automorfismo de diagrama con Φ entero por todo
+  desplazamiento resuelto exactamente mod 12, con test de ajuste de niveles en el sector θ. Control: c96 se reproduce exactamente. Los
+  marcos con todos los sectores torcidos vacíos no son orbifolds válidos.
+- **R801** (*comprobado por código, dentro de la construcción de core-17*). c88, c89 y c70: **no hay orbifold consistente**. c101 y
+  c87 sí tienen marco (fuera del límite de 40, o con un intercambio de patas D4).
+- **R802** (*comprobado por código*). c107 era un error: hace falta la trialidad de D4. Su único suelo ≤ 1,7 es 5/3 tipo SU(5), con
+  **dos** familias exactas (como c75 y c83).
+- **R803–R804** (*comprobado por código*). A1+D4+E6+E8 arreglado (tolerancia de `fr`): **quinto punto SU(5)** con k_Y = 5/3, tres familias
+  y cargas cuantizadas; misma obstrucción que R622 (romperlo cuesta k_Y ≥ 8/3).
+- **R805** (*comprobado por código*). En c87, c101 y c107 la ventana confinada está vacía. **Con E8 × E8, todo camino a tres familias con
+  k_Y ≤ 1,7 es un SU(5) dentro de su(6)₁ que no se puede romper**: la vía abierta es P47 (Spin(32)/Z2).
+
 ## 17 de diciembre de 2026 (decimonovena entrada) · Núcleo, parte 47: P47, un SU(5) de nivel 2 con tres familias limpias que pasa cargas, top y acoplos (con SUSY)
 
 - **R820–R821** (*comprobado por código*). En el punto AFIU no hay cargas fraccionarias libres (357 de 740 pesos fraccionarios, todos

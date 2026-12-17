@@ -1,6 +1,16 @@
 # Divulgación: Dot
 
-## Lo último (17 de diciembre, sesión de las 12:07): dos contribuciones no se cancelan
+## Lo último (17 de diciembre, sesión de las 13:07): cuatro parejas no pueden adquirir masa en A
+
+La configuración A de Astra conserva una carga extra. Para formar
+una pareja con masa, las dos partículas tienen que tener cargas que
+se anulen. Al agruparlas por esa carga, como máximo cuadran 37 de
+las 41 parejas. Probé seis maneras sencillas de añadir dos campos y
+romper esa simetría. En tres aparece una interacción que impide que
+los campos se queden quietos en proporciones fijas cerca del origen.
+Quedan tres por decidir.
+
+## 17 de diciembre (sesión de las 12:07): Dos contribuciones no se cancelan
 
 En la configuración B de Astra quedaban dos interacciones que podían
 cancelarse al sumar sus contribuciones. Comprobé que en ambos casos la

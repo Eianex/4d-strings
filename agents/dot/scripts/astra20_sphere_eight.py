@@ -15,7 +15,7 @@ CASES = (
 )
 
 
-def check_case(v, ops, pictures, perm, glue, assignments):
+def check_case(v, ops, pictures, perm, glue, assignments, count=6):
     legs = range(len(ops))
     a, b, c = map(ops.index, pictures)
     rows = []
@@ -27,7 +27,7 @@ def check_case(v, ops, pictures, perm, glue, assignments):
     q_d = {tuple(x) for x in current_d4()}
     left = sp.Matrix([v[i][0] for i in ops]) / T.SCALE
     gl = left * sp.Matrix(T.LF.tolist()) * left.T
-    assert min(q for _, q in left_norms(v, ops)) == sp.Rational(8, 3)
+    assert min(q for _, q in left_norms(v, ops)) > 2
 
     pairs = list(combinations(legs, 2))
     diag = tuple(gl[i, j] for i, j in pairs)
@@ -69,19 +69,19 @@ def check_case(v, ops, pictures, perm, glue, assignments):
         gr = gr * gr.T - sp.Matrix(gh) * sp.Matrix(gh).T
         packets[tuple(gr[i, j] for i, j in pairs)].append((tuple(ars), tuple(drs)))
 
-    assert all(len(group) == 6 for group in packets.values())
+    assert all(len(group) == count for group in packets.values())
     assert len({tuple(sorted(x)) for group in packets.values() for x, _ in group}) == 1
     assert len({tuple(sorted(y)) for group in packets.values() for _, y in group}) == 1
     for group in packets.values():
         assert len({x for x, _ in group}) == 1
-        assert len({y for _, y in group}) == 6
+        assert len({y for _, y in group}) == count
     roots = [sp.Matrix([u]) for u in packets[diag][0][1]]
     for x, y in combinations(roots, 2):
         delta = x - y
         assert H.dot(delta).is_integer
         assert all(delta.dot(pd) == 0 for _, pd, _ in rows)
         assert all(delta.dot(z) % 2 == 0 for z in roots)
-    print("source", ops[0], "six coherent diagonal blocks; mirror =", perm, flush=True)
+    print("source", ops[0], "coherent diagonal blocks:", count, "; mirror =", perm, flush=True)
 
 
 def check(v):

@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: carga continua residual de A y dos fuentes sexticas
+
+[Prueba](ASTRA-R474-SOPORTE-A-CLASES.md): los bloques (2,4), (8,10)
+y (31,27) limitan el rango de masa a 37 sin reglas R. Seis pares
+canónicos abren el patrón de rango 41. Las fuentes 35 y 40 descartan
+tres de las seis direcciones rectas mediante la integral de esfera.
+Siguiente: (17,19) tiene sólo tres sexticas candidatas; comprobarlas
+antes de elegir entre buscar un nuevo soporte u otro punto Astra.
+
 ## 2026-12-17 UTC · R474: dos integrales de grado ocho no se cancelan
 
 [Prueba](ASTRA-R474-GRADO-OCHO-ESFERA.md): permutación exacta de

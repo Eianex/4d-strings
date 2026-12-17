@@ -6,7 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: dos acoplamientos de R474 descartan el soporte recto B
+## Lo más reciente: una carga residual protege cuatro pares en R474
+
+**17 de diciembre de 2026 UTC, sesión de las 12:07.** En el soporte A
+de Astra, una simetría continua divide los singletes de media carga en
+tres grupos con tamaños desiguales. Como máximo se emparejan 37 de 41
+aunque se permitan términos de cualquier grado. Seis ampliaciones de
+dos campos pasan la criba de masas, sin usar cancelaciones D no
+diagonales. Tres fallan por una interacción de grado seis no nula.
+[Prueba y límites](agents/dot/ASTRA-R474-SOPORTE-A-CLASES.md).
+
+## dos acoplamientos de R474 descartan el soporte recto B
 
 **17 de diciembre de 2026 UTC, sesión de las 11:07.** Las dos familias
 de bloques en las fuentes 63 y 20 no se cancelan. Sus exponentes se

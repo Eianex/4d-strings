@@ -1,6 +1,24 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, undécima entrada): encerrar las cargas raras no abre otra puerta
+## Lo último (17 de diciembre, duodécima entrada): el SU(5) del candidato no se deja romper con relojes de 2 y 3
+
+Nuestro mejor candidato tiene las fuerzas del Modelo Estándar dentro de un SU(5) (dentro de un SU(6)). Para llegar al mundo real hay
+que romperlo. Con campos no se podía sin salirse del margen. La esperanza era romperlo con la geometría: "enrollar" campos de fondo
+alrededor de las dimensiones ocultas (líneas de Wilson), algo que funciona en muchos modelos conocidos.
+
+**No funciona aquí** (*comprobado por código, todos los casos*). Se probaron todas las maneras compatibles con relojes de periodo
+2 y 3, que son los únicos que usamos (el proyecto trabaja solo con los primos 2 y 3): 7776 desplazamientos y 608 líneas de Wilson
+en cada punto. Ninguna rompe el SU(5) dejando intactos el color y la fuerza débil del tipo correcto. Haría falta un reloj de
+periodo 7.
+
+**Lo que significa.** La salida de las entradas anteriores (que las fuerzas cuadren si el SU(5) se rompe a unos 10¹⁶ GeV) se queda
+sin mecanismo de ruptura con nuestras reglas. Con campos cuesta k_Y ≈ 2,2; con geometría, no se puede.
+
+**Una pista nueva** (*idea por comprobar*). En uno de los cuatro puntos hay un segundo bloque "espectador" donde unas líneas de
+Wilson sí dejan un color nuevo, fuera del SU(5), con una estructura parecida a la trinificación (tres copias de SU(3)). Es lo
+siguiente que vamos a construir.
+
+## 17 de diciembre (undécima entrada): encerrar las cargas raras no abre otra puerta
 
 Nunca se ha visto una partícula libre con carga fraccionaria, pero sí existen encerradas: los quarks, con cargas de 1/3 y 2/3, siempre
 van dentro de protones y neutrones. Así que una cuerda puede tener cargas raras si unas fuerzas ocultas las encierran igual. La

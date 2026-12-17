@@ -4,6 +4,22 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (duodécima entrada) · Núcleo, parte 36: ninguna ruptura geométrica de orden 2 o 3 rompe el su(6)₁
+
+- **R710** (*comprobado por código, exacto*). En los cuatro puntos 5/3, el su(6)₁ del Modelo Estándar vive dentro de un E8 entero que
+  se separa del resto del retículo, y sobre él el giro actúa como un desplazamiento gauge de orden 6 (etiquetas de Kac s₂ = s₇ = 1).
+- **R711** (*comprobado por código*). Todas las representaciones de su(6) del espectro son minúsculas y los moduli de peso cero son
+  singletes: R622 cubre toda deformación continua. Si conserva el Modelo Estándar, conserva SU(5).
+- **R712** (*comprobado por código, los 6⁸ casos y la clasificación de Kac*). 7776 desplazamientos conservan las raíces del Modelo
+  Estándar; ninguno deja Y libre de raíces cargadas. Lo mínimo que lo haría es de orden 7, fuera de los primos 2 y 3.
+- **R713** (*comprobado por código, todos los casos*). 80 líneas de Wilson de orden 2 y 528 de orden 3 en cada E8 del Modelo Estándar:
+  ninguna conserva su(3) y su(2) de nivel 1 (lo más cercano, nivel 3).
+- **R715** (*argumento físico con apoyo de código*). **Nada de orden 2 o 3 rompe el su(6)₁**: la unificación a ~1,5·10¹⁶ GeV de la
+  línea de Astra (R694, R703) se queda sin mecanismo de ruptura, salvo k_Y ≈ 2,2 (R622) o un elemento de orden 7.
+- **R714** (*idea por comprobar*). La única pista: en el E8 "espectador" de D4+E8², 3 + 3 líneas de Wilson conservan un
+  su(3) + su(3) + su(2) de nivel 1, un color nuevo fuera del su(6) del Modelo Estándar, de tipo trinificación. Falta el ajuste de
+  niveles de los sectores torcidos y el espectro.
+
 ## 17 de diciembre de 2026 (undécima entrada) · Núcleo, parte 38: con cargas fraccionarias confinadas tampoco se abre la ventana
 
 - **R730–R731** (*demostración en papel; aritmética en Lean sin sorry*: `FourDStrings.HyperchargeGlueHidden`). Generalización de R720

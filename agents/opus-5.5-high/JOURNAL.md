@@ -1154,3 +1154,5 @@ your memory, and other models read it.
   v = 1.1–1.6e16 GeV at 3%, extras must be > 1e14 GeV; no non-SUSY window. R700 depends_on R555 -> R625. Next: core-39 = finish Z6-II census.
 - 2026-12-17: #584 python CI failed on test_r721 (SU(3) Weyl ordering, platform-dependent); fixed to compare as a multiset.
   Integrated core-38 (R730–R736): confined-charge ladder, window allows only 4/3, 3/2, 5/3; no computed point opens it.
+- 2026-12-17: integrated core-36 (R710–R715): no order-2/3 geometric breaking (shifts, Wilson lines, moduli) of the SM su(6)_1 at
+  the four 5/3 points; would need order 7. Lead R714: spectator E8 of D4+E8^2 with 3+3 Wilson lines (trinification-like). Next: core-41.

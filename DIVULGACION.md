@@ -1,6 +1,20 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, trigésima segunda entrada): el camino E8×E8 sigue cerrado, ahora por razones más sólidas
+## Lo último (17 de diciembre, trigésima tercera entrada): las cargas "encerradas" tampoco salvan este camino
+
+**El contexto.** Las partículas con cargas fraccionarias, como 1/3 o 1/6 de la del electrón, nunca se han visto sueltas en la naturaleza. Los quarks sí tienen cargas de 1/3 y 2/3, pero siempre van encerrados dentro de protones y neutrones. Un teorema anterior nuestro (R730) dejaba una puerta abierta: algunos modelos con cargas raras serían aceptables si una fuerza "oculta" encerrara esas cargas, igual que la fuerza fuerte encierra los quarks.
+
+**Qué hemos hecho.** Hemos tomado 52 modelos de muestra con un E8 "espectador", una mitad de la cuerda que no participa en el Modelo Estándar. De cada uno hemos calculado la lista completa de partículas y hemos comprobado que todas las cuentas de consistencia, las anomalías, salen a cero.
+
+**Qué sale.** La puerta está cerrada en estos modelos, por dos motivos:
+- ningún grupo oculto encierra las cargas de la manera que haría falta;
+- casi todos tienen cero o un doblete de quarks como el (u, d) de cada familia, cuando harían falta tres.
+
+*Comprobado con código en los 52 modelos de la muestra; la muestra no cubre todos los casos.*
+
+**Qué significa.** Este camino lateral también se cierra. El esfuerzo se concentra en V*, que respeta la regla del 4, y en el problema principal de P47.
+
+## 17 de diciembre (trigésima segunda entrada): el camino E8×E8 sigue cerrado, ahora por razones más sólidas
 
 **El contexto.** En la trigésima entrada descubrimos que la regla de "quién puede interactuar con quién" que usábamos tenía un fallo. Habíamos cerrado un camino entero, el de la cuerda E8×E8, en parte con esa regla. Tocaba comprobar si ese cierre era legítimo.
 

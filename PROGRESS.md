@@ -4,6 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (trigésima tercera entrada) · Núcleo, parte 43: la ventana de cargas confinadas tampoco da tres familias en los modelos con E8 espectador
+
+**Qué se hizo.** El teorema R730 deja una ventana: k_Y = 4/3 o 3/2 serían posibles si las cargas fraccionarias quedan confinadas por un grupo oculto, como los quarks dentro de los protones. Aquí construimos el espectro quiral completo, incluidos los estados de las líneas de Wilson, de 52 modelos de muestra con un E8 "espectador" (R764). Todos cancelan sus anomalías; el término de Green–Schwarz cuadra con c = 1/12. Por el camino arreglamos tres fallos de la maquinaria:
+- un desbordamiento de enteros;
+- unas matrices de transformación gigantes en la forma normal de Smith;
+- un peso inicial mal elegido en su(6).
+
+**Qué salió.**
+- **No hay ninguna clase oculta con la carga de centro que pide la ventana** (h_c = 1/12 o 1/24), en ninguno de los tipos B, B′, C ni C′.
+- **Los modelos de tipo B no tienen ni un doblete de quarks (3,2), y los B′ tienen solo uno.** Tres familias son imposibles con cualquier k_Y. La búsqueda exacta de tres familias con cargas confinadas no encuentra nada hasta k_Y = 6.
+- **Los 13 modelos de tipo A tienen todos el mismo espectro**, y ninguna hipercarga con tres familias por debajo de 1.7.
+
+*Comprobado por código en la muestra de 52 modelos.* La muestra no es exhaustiva: cada línea tiene 19 683 modelos y cada uno tarda 5–25 minutos.
+
+**Qué significa.** La ventana de cargas confinadas no rescata el camino del E8 espectador. Si aparece otro punto de nivel 1 con el color y la SU(2) en factores distintos, el filtro barato R730 se aplicará primero.
+
+**Registro:** R780–R784.
+
 ## 17 de diciembre de 2026 (trigésima segunda entrada) · Núcleo, parte 60: con la regla correcta, el camino E8×E8 sigue cerrado
 
 **Qué se hizo.** Varios resultados que cerraron el camino E8×E8 Z6-II se calcularon con la regla de acoplamientos vieja, la "H", que la parte 58 mostró incorrecta. Era el caso del punto SU(5)-en-su(6)₁ con k_Y = 5/3, que no se dejaba romper. Los revisamos con la regla correcta. El punto D4+E7+E8 es un orbifold de red y le faltan los datos que necesita la regla exacta: puntos fijos, osciladores y fases γ. Por eso allí usamos dos reglas "envolventes" que permiten todo lo que la regla exacta permite: lo que falta con ellas falta con seguridad.

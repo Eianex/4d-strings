@@ -6189,6 +6189,7 @@ date = "2026-12-17"
 depends_on = ["R763", "R720", "R730"]
 assumptions = ["a sample of 4 consistent groups per line (evenly spaced in the sorted list), not exhaustive", "g0 from core_twentysix.g0_levels on the neighbour lattice"]
 evidence = ["notes/core-41.md", "tests/data/core41.json", "tests/test_core_fortyone.py::test_r764_g0_samples"]
+
 [[result]]
 id = "R770"
 title = "Hypercharge ladder with colour at level k3 and su(2)_L at level k2: Gamma even self-dual, the coroots of colour and su(2)_L in Gamma with norm 2k, Y left-moving and commuting with both. If every x in Gamma has Y.x + t/3 + d/2 (+ a hidden centre phase of weight h_c) in Z, then v = Y + sqrt(k3) s3 + sqrt(k2) s2 (s3 a 3bar weight, s2 a doublet weight) lies in Gamma and h_J = k3/3 + k2/4 + h_c + k_Y/4 is an integer (the simple-current weight of 3bar x 2 x e^{iY phi}), so k_Y = k_min + 4m. Table (no glue), rows k3 = 1, 2, 3, 4, 6, columns k2 = 1, 2, 3, 4, 6: 5/3, 2/3, 11/3, 8/3, 2/3 | 1/3, 10/3, 7/3, 4/3, 10/3 | 3, 2, 1, 4, 2 | 5/3, 2/3, 11/3, 8/3, 2/3 | 3, 2, 1, 4, 2. The saturating vector is a root (GUT-like boson) only at (1, 1), (1, 2), (2, 1)"
@@ -7643,3 +7644,62 @@ date = "2026-12-17"
 depends_on = ["R951", "R952", "R953", "R954", "R955"]
 assumptions = ["vacua made of field vevs; geometric breaking excluded at order 2 and 3 (R710-R715)", "selection rules only, generic O(1) coefficients"]
 evidence = ["tests/test_core_sixty.py::test_r956_e7_vacua_still_flat", "notes/core-60.md"]
+[[result]]
+id = "R780"
+title = "Full chi-free massless chiral spectrum of the 52 sampled spectator Wilson-line models of R764 (the A-twisted states included: the core-21 sector machinery runs on the neighbour lattice Gamma'). Two technical fixes are needed: an LLL-reduced basis of Gamma' (the core-41 basis has entries up to 2e10 and overflows the int64 theta cocycles) and a Smith decomposition with small transforms (sympy's reach 1e64). The theta^2/theta^3 chirality classes move away from the Gepner choice (2, 5, 3); on every model exactly one choice (the 39-state theta^2 class left-handed, the 42-state class right-handed, one of the two 42-state theta^3 classes) cancels the anomalies, and with it all of them cancel: zero cubic non-abelian anomalies and the universal Green-Schwarz form Tr(xyz) = c sym[(t.x) B(y,z)] with c = 1/12 (gravitational = mixed)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R764"]
+assumptions = ["chi-free spectrum (core_twentysix.chiral_weights method) with the standard lift of sigma on Gamma'", "chirality class of theta^2/theta^3 fixed by anomaly cancellation (unique on every model; the next best choice has relative residual >= 0.02)", "the R764 sample: 4 consistent groups per line, not exhaustive"]
+evidence = ["notes/core-43.md", "tests/data/core43.json", "tests/test_core_fortythree.py::test_r780_all_52_models_built", "tests/test_core_fortythree.py::test_r780_unique_anomaly_free_class_choice", "tests/test_core_fortythree.py::test_r780_class_shift", "tests/test_core_fortythree.py::test_snf_small_transforms"]
+
+[[result]]
+id = "R781"
+title = "R730 filter on the 52 sampled Wilson-line models: k_Y = 4/3 or 3/2 with confined fractional charges needs a hidden centre class with h_c = 1/12 or 1/24 (mod 1). Type B (su(3)_1 + su(3)_2 + sp(4)_1 + su(2)_2, su(2)_L a long root of sp(4)_1, hidden su(3)_2 x su(2)_2 x su(2)'_1) only reaches h_c in {0, 1/6, 1/4, 5/12, 1/2, 2/3, 3/4, 11/12}; type B' (su(3)_1 + su(3)_2^2 + su(2)_1 + su(2)_4) only {0, 1/3, 2/3}. Type A is the D4+E8^2 algebra (R735); types C, C' have no level-1 colour"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R730", "R736", "R764"]
+assumptions = ["R730 is proved for level-1 simply-laced hidden factors; here the hidden factors have levels 2 and 4 and su(2)_L sits in sp(4)_1, where R736 (the same rule with the simple-current weight) is a physical argument", "every product of centre classes allowed (a necessary condition)"]
+evidence = ["notes/core-43.md", "tests/test_core_fortythree.py::test_r781_r730_filter_on_the_52_algebras"]
+
+[[result]]
+id = "R782"
+title = "Content of the B and B' models under su(3)_c x su(2)_L: the 24 type-B models have no (3, 2) or (3bar, 2) multiplet at all (all 20 colour triplets are su(2)_L x su(2)' singlets), the 2 type-B' models exactly one; so no three families at any k_Y. The exact confined three-family search (core_thirtyeight.confined_floor, charges quantised modulo every product of hidden centre classes: 12 for B, 18 for B', both readings) finds nothing up to k_Y = 6"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R780"]
+assumptions = ["the R780 spectra", "level-1 colour and su(2)_L only (level > 1 is core-42)"]
+evidence = ["notes/core-43.md", "tests/data/core43.json", "tests/test_core_fortythree.py::test_r782_no_three_quark_doublets", "tests/test_core_fortythree.py::test_r782_content_recomputed_from_stored_spectra", "tests/test_core_fortythree.py::test_r782_confined_search_empty"]
+
+[[result]]
+id = "R783"
+title = "Type-A Wilson-line models (g0 = su(6)_1^2 + su(3)_1 + su(2)_1^2 + su(2)_3, the D4+E8^2 algebra, which passes the R781 filter): all built spectra coincide (same irreps of the whole g0, Tr Q_A = 1440, 259 untwisted states). With colour the separate su(3)_1 and su(2)_L one of the two su(2)_1 factors there are 8 (resp. 1) net (3, 2); the exact confined search in the R730 window glue classes (k_min = 4/3 or 3/2: 24 per embedding, both readings) finds no three-family hypercharge below 1.7. Colour and su(2)_L inside one su(6)_1 is the known SU(5) point (5/3, R720)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R780", "R730", "R735"]
+assumptions = ["the R780 spectra of the type-A models", "not compared state by state with the D4+E8^2 point without Wilson line"]
+evidence = ["notes/core-43.md", "tests/data/core43.json", "tests/test_core_fortythree.py::test_r783_type_a"]
+
+[[result]]
+id = "R784"
+title = "Verdict for the confined-charge window on the spectator Wilson-line models: none of the 52 sampled models (R764) has three families at k_Y = 4/3 or 3/2 with fractional charges confined by a hidden centre (types B, B': fewer than three (3, 2) and no window class; type A: nothing below 1.7 in the window classes; types C, C': no level-1 colour). No hidden group to test for confinement and no charge audit (R641) to run. Sample only: 4 of 19683 models per line"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R781", "R782", "R783"]
+assumptions = ["the R764 sample (not exhaustive)", "level-1 colour and su(2)_L (level > 1: core-42)"]
+evidence = ["notes/core-43.md", "tests/data/core43.json", "tests/test_core_fortythree.py::test_r782_no_three_quark_doublets", "tests/test_core_fortythree.py::test_r783_type_a"]

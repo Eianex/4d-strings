@@ -4,6 +4,28 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (decimonovena entrada) · Núcleo, parte 47: P47, un SU(5) de nivel 2 con tres familias limpias que pasa cargas, top y acoplos (con SUSY)
+
+- **R820–R821** (*comprobado por código*). En el punto AFIU no hay cargas fraccionarias libres (357 de 740 pesos fraccionarios, todos
+  con color), ni en el vacío SU(5)₂ ni en SU(3)₂ × SU(2)₂ × U(1)_Y. La carga está cuantizada en todo el retículo Spin(32)/Z2: k_Y = 10/3 + 4m
+  a niveles (2, 2), y AFIU está en el suelo (sin²θ_W = 3/8 en la escala de cuerda).
+- **R822** (*comprobado por código; la exclusión es argumento físico*). AFIU tiene un **sexteto de color (6̄, 1, 2/3) sin compañero**:
+  queda sin masa mientras el color no se rompa, lo que el experimento excluye. Eso mata AFIU.
+- **R823** (*reglas de selección*). El Yukawa del top **sí está permitido** en AFIU (1̄0·1̄0·5̄ con dos campos θ³ y uno no torcido del
+  plano 2); la frase de AFIU que lo niega cita un término no invariante. Corrige lo que R815 repetía.
+- **R824** (*comprobado por código a un lazo*). En AFIU los exóticos ligeros llevan α₃ a un polo de Landau a ~10⁹ GeV; sin SUSY
+  espacio-temporal, α_s = 0,071.
+- **R825** (*comprobado por código*). Barrido de **3537 modelos invariantes modulares**, todos sin anomalías no abelianas (corrigiendo la
+  condición: 3V·W debe ser par). Sin líneas de Wilson siempre aparece un 15 quiral; una línea de Wilson con 2w no entero lo elimina.
+  Con W5 espinorial + W6 entera, 160 de 1735 modelos tienen tres familias.
+- **R826, P47** (*espectro exacto; Yukawas por reglas de selección; acoplos a un lazo con supuestos*). V = (1/6)(−1, 1⁸, 2⁵, 3, 0),
+  W5 = (1/4)(−1, 1⁴, −1, 3³, −1⁶, 3), W6 = (1/2)(0⁶, 1³, 0⁵, −1, 2); grupo SU(5) × SU(5) × SU(3) × U(1)⁶. **Exactamente tres familias del
+  Modelo Estándar, sin exóticos quirales ni sexteto**, más pares vectoriales 3(10 + 1̄0) + 20(5 + 5̄) y dos 24. Sin cargas fraccionarias
+  libres, k_Y = 10/3, top permitido (θ³θ³U2 y θθθ⁴), FI cancelado manteniendo SU(5)₂. **Con SUSY espacio-temporal, unificación a un
+  lazo: M_X ≈ 10¹⁶ GeV, α_s = 0,110**, si los pares vectoriales pesan al menos M_X. Sin esa SUSY, falla (α_s ≈ 0,07).
+- **Falta.** Masas de los pares vectoriales en el vacío, F-planitud, Higgs ligeros (doblete–triplete), coeficientes de Yukawa y dos
+  lazos con umbrales; comparar las 160 variantes de tres familias.
+
 ## 17 de diciembre de 2026 (decimoctava entrada) · Núcleo, parte 46: el SU(5) de nivel 2 llega con la cuerda Spin(32)/Z2, no con E8 × E8
 
 - **R810** (*literatura, leída en la fuente TeX de arXiv*). R790 ya estaba en Aldazabal–Font–Ibáñez–Uranga (AFIU), hep-th/9410206

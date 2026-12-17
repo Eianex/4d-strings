@@ -1,6 +1,25 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, decimoctava entrada): un SU(5) que sí se puede romper, con la otra cuerda heterótica
+## Lo último (17 de diciembre, decimonovena entrada): P47, un candidato nuevo que pasa las tres pruebas
+
+**Primero, el modelo de 1995** (*comprobado por código*). Lo pasamos por nuestras pruebas. Las cargas, bien: todas las raras quedan
+encerradas. El top, mejor de lo que decía el artículo: su acoplo sí está permitido (el texto original citaba un término mal escrito).
+Pero tiene un "sexteto de color": un quark con un color doble que no puede ganar masa y que ya habríamos visto. Descartado.
+
+**Después, las variantes** (*comprobado por código*). Probamos 3537 modelos consistentes cambiando cómo se enrollan los campos de
+fondo (líneas de Wilson de periodo 2 y 3). En 160 salen tres familias. Elegimos uno, que llamamos **P47**, y tiene:
+
+- **exactamente tres familias** del Modelo Estándar, sin partículas raras con carga (solo copias "espejo" que pueden hacerse pesadas);
+- **ninguna carga fraccionaria libre**;
+- **acoplo del top permitido** (*por reglas de selección*);
+- **un SU(5) de nivel 2 con campos para romperlo**, que era lo que le faltaba a nuestro candidato anterior;
+- y, con supersimetría del tipo 2 (partículas compañeras), **las tres fuerzas se unifican** a unos 10¹⁶ GeV, con la fuerza fuerte en
+  0,110 frente a 0,118 medida (*a un lazo, con supuestos*). Sin esa supersimetría no sale.
+
+**Lo que falta.** Comprobar que las copias espejo se hacen pesadas en el vacío, que el vacío es estable, que el Higgs ligero sale sin su
+compañero con color y cuánto vale exactamente el acoplo del top. Es el candidato más completo que hemos tenido.
+
+## 17 de diciembre (decimoctava entrada): un SU(5) que sí se puede romper, con la otra cuerda heterótica
 
 Hay dos versiones de la cuerda heterótica (la que usamos para tener fuerzas): una con dos bloques E8 y otra con un único bloque
 SO(32). Hasta ahora trabajábamos con la de E8 × E8.

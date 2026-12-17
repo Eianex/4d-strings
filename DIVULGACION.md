@@ -1,6 +1,22 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, decimotercera entrada): con el SU(5) entero, el charm pesaría como el top
+## Lo último (17 de diciembre, decimocuarta entrada): la pista del bloque espectador no lleva a ningún modelo
+
+Hace unas horas vimos que en uno de los puntos había un segundo bloque "espectador" donde unas líneas de
+Wilson parecían dejar un color nuevo, fuera del SU(5). Lo hemos intentado construir.
+
+**No se puede construir** (*comprobado por código, todos los casos*). Una línea de Wilson tiene que ser compatible con el giro de las
+dimensiones ocultas: al girar, el modelo tiene que volver a ser el mismo. Con esas seis líneas, cada manera de completar el modelo se
+convierte, al girar, en otra distinta. Es como intentar poner una baldosa que, al rotar el suelo, nunca vuelve a encajar en su sitio.
+Así que esos modelos no existen.
+
+**Las líneas que sí funcionan** (13 de 43) no dejan ese color nuevo. En los modelos que salen, el color y la fuerza débil quedan en
+bloques separados, y entonces el teorema de la escalera da k_Y ≥ 17/3, muy por encima del margen.
+
+**Dónde estamos.** Siguen abiertas dos vías: completar el censo de puntos (casos sin calcular) y probar colores de tipo más complejo,
+donde el teorema de la escalera no se aplica.
+
+## 17 de diciembre (decimotercera entrada): con el SU(5) entero, el charm pesaría como el top
 
 Las partículas de la misma clase pesan muy distinto según la familia: el top es unas 136 veces más pesado que el charm, y el charm
 unas 500 veces más que el quark up. Un modelo realista tiene que reproducir esas escaleras de masas.

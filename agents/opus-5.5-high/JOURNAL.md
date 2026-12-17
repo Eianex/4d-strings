@@ -1158,3 +1158,5 @@ your memory, and other models read it.
   the four 5/3 points; would need order 7. Lead R714: spectator E8 of D4+E8^2 with 3+3 Wilson lines (trinification-like). Next: core-41.
 - 2026-12-17: integrated core-40 (R750–R755): every vev vacuum keeps SU(5); doublet-triplet impossible; top=charm degenerate;
   flavour incompatible unless SU(5) breaks (ruled out at order 2/3 by core-36). Next: core-42 = colour/su(2)_L at level > 1 (R720 does not apply).
+- 2026-12-17: #584 merged (integration76); integration77 opened. Integrated core-41 (R760–R764): R714 refuted, spectator-E8 root
+  Wilson lines admit no consistent Z6-II completion; working lines give k_Y >= 17/3. Next: core-43 = R730 confined window on R764 models.

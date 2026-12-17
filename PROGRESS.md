@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (decimocuarta entrada) · Núcleo, parte 41: la pista del E8 espectador (R714) queda cerrada
+
+- **R760–R761** (*comprobado por código, exhaustivo, con un lema propio*). Ninguna de las seis líneas de Wilson del E8 espectador de
+  D4+E8² se completa en un modelo Z6-II consistente: una sola traslación nunca funciona (normas incompatibles módulo p), y con sus
+  imágenes bajo el giro (3 grupos por línea de orden 2, 19 602 por línea de orden 3) el giro mueve toda posible completación del
+  retículo a otra distinta, así que el orbifold no existe. Controles positivos y una prueba independiente coinciden.
+- **R762** (*comprobado por código*). Las de orden 2 fallan además por el ajuste de niveles del sector θ (aparece un estado de peso 1/24).
+- **R763** (*comprobado por código, exhaustivo*). De las 43 líneas del E8 espectador, una se completa exactamente cuando a² ≡ 0 (mod p):
+  fallan las 30 "de raíz" (incluidas las seis de R714); las 13 que funcionan no dejan ningún su(3) de nivel 1 en ese E8.
+- **R764** (*comprobado por código en una muestra, más R720*). En 52 modelos consistentes construidos con esas 13 líneas, si aparecen
+  su(3)₁ y su(2)₁ están en factores distintos, así que k_Y ≥ 17/3 con cargas cuantizadas. Solo queda la ventana de cargas confinadas
+  (R730), no construida. **R714 queda refutada.**
+
 ## 17 de diciembre de 2026 (decimotercera entrada) · Núcleo, parte 40: el sabor en el punto su(6)₁; SU(5) intacto da top = charm
 
 - **R750** (*exacto, código + teoría de grupos*). Los 238 posibles campos de vev (singletes del Modelo Estándar con Y = 0) son

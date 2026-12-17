@@ -4,6 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (vigésima primera entrada) · Núcleo, parte 49: las 160 variantes son un solo modelo, P47; sin SUSY solo con un quark vectorial ligero
+
+- **R840** (*comprobado por código, por invariantes*). Las 160 variantes de tres familias tienen la misma huella espectral y caen en una
+  sola clase de equivalencia del retículo: **son P47 con 160 etiquetados distintos** (las 8 con −3 familias son copias CP).
+- **R841** (*comprobado por código*). Para todas: sin exóticos quirales ni sexteto; 0 cargas fraccionarias libres (234 de 416 pesos
+  fraccionarios, todos con color); un 24 físico; FI cancelado a nivel de Cartan con SU(5)₂ y en el vacío del Modelo Estándar; Yukawas
+  del top y down permitidos.
+- **R842** (*reglas de selección*). 11 de los 20 pares (5 + 5̄) ganan masa cúbica con el vev bifundamental; los 3 (10 + 1̄0) y el 24
+  físico no tienen masa cúbica. Corrige el test "espejo" de core-47, que comprobaba 10·10·5̄, no invariante.
+- **R843–R845** (*comprobado por código a un lazo, k = 2*). Con SUSY espacio-temporal: desviación 0,9 % (0,1–0,8 % con umbrales del
+  vacío). **Sin esa SUSY**, con masas libres: un único doblete vectorial de quarks Q = (3, 2, 1/6) a 1 TeV da α_s y sin²θ_W al 3,4 %; 900
+  de los 917 patrones al 5 % contienen un Q ligero. Con multipletes casi completos (factor ≤ 10) no hay ajuste al 5 %.
+- **R846** (*argumento físico*). Con los operadores de masa de orden más bajo, Q siempre queda entre U y E: el mejor punto sin SUSY se
+  desvía un 17 %. Un Q 100 veces más ligero exige una cancelación ajustada; **si la naturaleza fuera por ahí, predeciría un doblete
+  vectorial de quarks ligero**.
+- **Siguiente.** Operadores cuárticos de masa de los tres (10 + 1̄0) (con core-48), dos lazos en los mejores patrones, y la etapa
+  `w3w2b` sin terminar del barrido de core-47 (único sitio donde podría haber otro modelo de tres familias).
+
 ## 17 de diciembre de 2026 (vigésima entrada) · Núcleo, parte 45: censo Z6-II de nivel 1 cerrado; un quinto punto SU(5) en A1+D4+E6+E8
 
 - **R800** (*comprobado por código*). La búsqueda de marcos se rehízo entera: todo automorfismo de diagrama con Φ entero por todo

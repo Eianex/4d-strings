@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, vigésima entrada): censo cerrado; con los bloques E8, todo acaba en el mismo SU(5)
+## Lo último (17 de diciembre, vigésima primera entrada): las 160 variantes eran el mismo modelo, y una predicción sin supersimetría
+
+**Sorpresa** (*comprobado por código*). Las 160 variantes con tres familias resultaron ser **el mismo modelo, P47**, escrito de 160
+maneras distintas (como el mismo cubo de Rubik visto desde distintos lados). Es buena señal: no hay que elegir entre muchos, el
+giro y la cuerda SO(32) dan un único candidato de este tipo.
+
+**¿Hacen falta superpartners?** Con supersimetría del tipo 2, las tres fuerzas se unifican con menos de un 1 % de error (*a un lazo*).
+Sin ella, solo funciona si una de las partículas "espejo" del modelo, un doblete de quarks que no distingue izquierda de derecha
+(un **quark vectorial**), es mucho más ligera que sus compañeras: con una de esas a unos 1000 GeV, las fuerzas cuadran al 3,4 %
+(*comprobado por código*). Con las reglas más simples de la cuerda, ese quark no sale tan ligero por sí solo; haría falta un ajuste
+(*argumento físico*).
+
+**Lo bonito** es que eso sería una predicción comprobable: si este camino es el bueno y no hay superpartners, el LHC o un colisionador
+futuro debería encontrar un quark nuevo de este tipo.
+
+## 17 de diciembre (vigésima entrada): censo cerrado; con los bloques E8, todo acaba en el mismo SU(5)
 
 Hemos terminado de revisar todos los tipos de punto del giro Z6-II con la versión E8 × E8 de la cuerda (*comprobado por código*): 81
 tienen partículas calculadas y 3 no admiten ningún modelo consistente. Dos de los casos que faltaban eran errores del código (una

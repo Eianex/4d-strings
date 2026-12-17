@@ -14,8 +14,10 @@ and -6 (before -2, -4), B3 lines A2(-k) with k <= 4 and majorant <= 16 (before k
           (core_thirtytwo.build_class_point logic with the Z6-I planes)
   floors  Astra's criterion (b): exact k_Y floor with n_Q >= 3 and n_u >= 3 (core_thirty.floor,
           need = ("Q", "u")), every embedding of core_thirtytwo.embeddings, both readings
+  quant   (b) with integer charges for every free colour singlet (no free fractional charges)
+  detail  readings with (b) <= 1.7: minimiser, five-type floor, free charges, criterion (c)
 
-    python scripts/core35_z6i_census.py sig|roots|g0|build|floors|summary [args]
+    python scripts/core35_z6i_census.py sig|roots|g0|build|floors|quant|detail|summary [args]
 """
 from __future__ import annotations
 
@@ -275,11 +277,103 @@ def floors(args: list) -> None:
     c32.load = real_load
 
 
+def quant() -> None:
+    """The Q + u^c floor with charge quantisation (core_thirty.floor quant='leptons': every
+    hidden-singlet colour singlet must have an integer electric charge, i.e. no free fractional
+    charges; complete below core_thirty.QUANT_CAP = 40) for every reading with a finite floor."""
+    from strings4d import core_thirty as c30
+    from strings4d import core_thirtytwo as c32
+
+    path = OUT / "quant.jsonl"
+    done = {json.dumps([r["label"], r["emb"], r["conj"]]) for r in _jsonl(path)}
+    for r in _jsonl(OUT / "floors.jsonl"):
+        if r.get("Qu") in (None, "capped"):
+            continue
+        k = json.dumps([r["label"], r["emb"], r["conj"]])
+        if k in done:
+            continue
+        pth = OUT / "points" / f"{r['label']}.json"
+        c32.load(pth)
+        rec = {"label": r["label"], "emb": r["emb"], "conj": r["conj"], "Qu": r["Qu"]}
+        for (a, b), i3, al, il in c32.embeddings(pth):
+            if [i3, il] != r["emb"]:
+                continue
+            pt = c32.gen_point(pth, a, b, al, i3, il)
+            p = c30.conjugate(pt) if r["conj"] else pt
+            if str(c30.floor(p, 3, need=("Q", "u"))["exact"]) != r["Qu"]:
+                continue
+            try:
+                rq = c30.floor(p, 3, quant="leptons", need=("Q", "u"), max_nodes=200000)
+                rec["Qu_quant"] = None if rq.get("exact") is None else str(rq["exact"])
+            except RuntimeError:
+                rec["Qu_quant"] = "capped"
+            break
+        with path.open("a") as fh:
+            fh.write(json.dumps(rec) + "\n")
+        log(rec)
+
+
+def detail(budget: F = F(17, 10)) -> None:
+    """For every reading with Q + u^c floor <= budget: the minimiser (verify), the five-type floor
+    (capped, context), the three-family index at the minimiser, the free colour-singlet charges
+    and criterion (c), a cubic Q u^c H_u among the states with weights summing to zero, Z6 and
+    the exact H-momentum (core_twenty.rules_ok; Z6-I data stores r_B for every state)."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import core34_criterion as crit
+
+    from strings4d import core_thirty as c30
+    from strings4d import core_thirtytwo as c32
+
+    path = OUT / "detail.jsonl"
+    done = {json.dumps([r["label"], r["emb"], r["conj"]]) for r in _jsonl(path)}
+    for r in _jsonl(OUT / "floors.jsonl"):
+        if r.get("Qu") in (None, "capped") or F(r["Qu"]) > budget:
+            continue
+        k = json.dumps([r["label"], r["emb"], r["conj"]])
+        if k in done:
+            continue
+        pth = OUT / "points" / f"{r['label']}.json"
+        c32.load(pth)
+        embs = [e for e in c32.embeddings(pth) if [e[1], e[3]] == r["emb"]]
+        t = time.time()
+        rec = dict(r)
+        for (a, b), i3, al, il in embs:
+            pt = c32.gen_point(pth, a, b, al, i3, il)
+            p = c30.conjugate(pt) if r["conj"] else pt
+            rqu = c30.floor(p, 3, need=("Q", "u"))
+            if str(rqu["exact"]) != r["Qu"]:
+                continue
+            v = c30.verify(p, tuple(rqu["S"]), families=3)
+            st = crit.ct_states(pth, a, b, al)
+            rec.update(Qu_attained=min(v["index_at_minimiser"][x] for x in ("Q", "u")) >= 3,
+                       index_at_min=v["index_at_minimiser"],
+                       free={f"{n},{y}": c for (n, y), c in c30.light_charges(p, v["x"]).items()},
+                       cubic=crit.cubic(st, v["x"], r["conj"], crit.ct_rules),
+                       cubic_z6=crit.cubic(st, v["x"], r["conj"],
+                                           lambda parts: sum(t for t, _ in parts) % 6 == 0))
+            try:
+                fl = c30.floor(p, 3, max_nodes=20000)
+                rec["full"] = None if fl.get("exact") is None else str(fl["exact"])
+                if fl.get("exact") is not None:
+                    vf = c30.verify(p, tuple(fl["S"]), families=3)
+                    rec["full_index_at_min"] = vf["index_at_minimiser"]
+            except RuntimeError:
+                rec["full"] = "capped"
+            break
+        rec["detail_seconds"] = round(time.time() - t, 1)
+        with path.open("a") as fh:
+            fh.write(json.dumps(rec, default=str) + "\n")
+        log(rec)
+
+
 def summary() -> None:
     sigs = json.loads((OUT / "signatures.json").read_text())
     cls = json.loads((OUT / "g0.json").read_text()) if (OUT / "g0.json").exists() else classes()
     pts = {p.stem: json.loads(p.read_text()) for p in (OUT / "points").glob("z-*.json")}
     fl = [r for r in _jsonl(OUT / "floors.jsonl")]
+    det = _jsonl(OUT / "detail.jsonl")
+    qu = _jsonl(OUT / "quant.jsonl")
+    qvals = [F(r["Qu_quant"]) for r in qu if r.get("Qu_quant") not in (None, "capped")]
     best = None
     for r in fl:
         v = r.get("Qu")
@@ -294,7 +388,9 @@ def summary() -> None:
            "built": {k: ({"error": v["error"]} if "error" in v else
                          {"which": v.get("which"), "checks": v.get("checks"),
                           "states": len(v.get("states", []))}) for k, v in pts.items()},
-           "floors": fl, "best_Qu": best}
+           "floors": fl, "detail": det, "quant": qu, "best_Qu": best,
+           "best_Qu_quant": str(min(qvals)) if qvals else None,
+           "quant_cap": 40}
     SUMMARY.write_text(json.dumps(out, indent=0, default=str))
     log("wrote", SUMMARY, "best Q+u", best, "classes", len(cls), "built", len(pts))
 
@@ -303,4 +399,4 @@ if __name__ == "__main__":
     stage, rest = sys.argv[1], sys.argv[2:]
     {"sig": lambda: sig(), "roots": lambda: roots(rest[0] if rest else None),
      "g0": lambda: g0(), "build": lambda: build(rest), "floors": lambda: floors(rest),
-     "summary": lambda: summary()}[stage]()
+     "detail": lambda: detail(), "quant": lambda: quant(), "summary": lambda: summary()}[stage]()

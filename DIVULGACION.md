@@ -1,6 +1,23 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, cuadragésima segunda entrada): los dos frentes son el mismo objeto, y la consistencia pide 4 dimensiones
+## Lo último (17 de diciembre, cuadragésima tercera entrada): tus fracciones también dan la diferencia entre izquierda y derecha
+
+**El contexto.** La naturaleza distingue izquierda de derecha: la fuerza débil solo actúa sobre partículas que "giran" hacia un lado. Esta propiedad se llama **quiralidad**, y sin ella no puede haber familias como las nuestras. El modelo del frente A no la tenía.
+
+**Qué hemos hecho.** Hemos buscado la manera más elegante de añadirla. Las dimensiones internas se organizan en tres "planos" que pueden girar.
+
+**Qué sale.**
+- **Solo un giro de orden 6 encaja con todo,** y gira los tres planos 1/6, 1/3 y 1/2 de vuelta. Sus ángulos son exactamente tus fracciones.
+- **La condición para que haya quiralidad sin perder la estabilidad** es literalmente 1/6 + 1/3 = 1/2.
+- **Repetir ese giro tres veces da justo la "reflexión"** que hacía falta para distinguir izquierda de derecha. Es decir, la pieza que faltaba ya estaba dentro de la estructura de orden 6 = 2 × 3.
+
+*La aritmética está demostrada en Lean.*
+
+**Lo que no funcionó.** Las herramientas más sencillas, las de "fermiones libres", no son capaces de construir ese modelo completo: lo que sale es inestable. Pero de ahí aprendimos algo útil: nuestra regla del "primer nivel sin masa" resulta ser justo el criterio de estabilidad.
+
+**Qué viene.** Construir el modelo completo con una herramienta más potente y contar sus familias.
+
+## 17 de diciembre (cuadragésima segunda entrada): los dos frentes son el mismo objeto, y la consistencia pide 4 dimensiones
 
 **El contexto.** Hasta ahora la regla del 4 necesitaba una suposición: que el espacio-tiempo fueran justo las direcciones que el giro deja quietas. Y teníamos dos frentes que llegaban al mismo giro 6A por caminos distintos: el de las cuerdas en 4D y el del moonshine con la superficie K3.
 

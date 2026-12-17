@@ -4,6 +4,27 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (cuadragésima tercera entrada) · Frente A, parte 2: la quiralidad elegante es Z6-II (⅙, ⅓, ½), pero los fermiones libres no la construyen
+
+**Qué se hizo.** Buscamos la forma más elegante de conseguir quiralidad en el modelo (6A | 1²3²) del frente A. También escribimos una calculadora de espectros para modelos de fermiones libres con fases racionales.
+
+**Qué salió.**
+- **La respuesta elegante es el giro Z6-II, con ángulos ⅙, ⅓ y ½ (R1114).**
+  - Entre los giros de orden 6 de los tres planos internos que conservan algo de supersimetría y no dejan ningún plano fijo, solo hay dos (Z6-I y Z6-II), y solo Z6-II tiene como cuadrado el 3-ciclo del frente A.
+  - Su cubo es exactamente la reflexión del plano fijo, así que la estructura 2 × 3 aporta sola el Z₂ necesario.
+  - La condición N = 1 es literalmente ⅙ + ⅓ = ½.
+  - Emparejado con 6A, todas las potencias tienen un primer nivel sin masa en los dos lados.
+
+  *Aritmética en Lean; tabla de potencias por código; la consistencia del orbifold completo es una idea por comprobar.* Es una tercera vía independiente hacia Z6-II, tras core-10 y leech-spacetime-plane.
+- **Calculadora de espectros (R1110).** Da el grupo gauge con los bosones torcidos, el número de supersimetrías, la quiralidad neta y los taquiones, y comprueba la invariancia modular término a término. Reproduce el modelo SO(44) y el conjunto NAHE (N = 1, 48 familias). *Código.*
+- **Reglas KLT verificadas (R1111).** Las relaciones de fases se derivaron y se comprobaron numéricamente. El frente A, parte 1, contaba fermiones reales donde debían ser complejos.
+- **Espectro completo del modelo de la parte 1 (R1112):** N = 2 y nunca quiral, o bien N = 0 con taquiones.
+- **Callejón, avisado pronto (R1113, R1115, R1116).** Con fermiones libres no hay una completación quiral estable. (6A | −c) es quiral, pero tiene 96 taquiones, justo donde falla la regla del primer nivel sin masa (P1). Así que P1 funciona como criterio de estabilidad.
+
+**Qué significa.** Tres criterios independientes señalan (6A | Z6-II). Para calcular su espectro hace falta una herramienta de orbifolds asimétricos, porque los fermiones libres no bastan.
+
+**Registro:** R1110–R1117. Lean: `FrontA2`.
+
 ## 17 de diciembre de 2026 (cuadragésima segunda entrada) · Frente B, parte 4: un mismo automorfismo de K3 une los dos frentes, y la consistencia obliga a D ≤ 4
 
 **Qué se hizo.** Buscamos por qué el espacio-tiempo deben ser las hebras fijas, y si el modelo del frente A, (6A | 1²3²), sale de K3.

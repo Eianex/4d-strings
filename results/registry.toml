@@ -9347,3 +9347,88 @@ date = "2026-12-17"
 depends_on = ["R1275"]
 assumptions = ["space-group rule of symmetric Z3 orbifolds carried over to the Heisenberg labels of the asymmetric model; H-momentum (R-charge) selection rules and the coupling's order (quartic) not checked"]
 evidence = ["tests/test_front_b8.py::test_r1275_the_nine_states_are_ten_bar_corners", "notes/front-b-8.md"]
+
+[[result]]
+id = "R1280"
+title = "Front B-9 parity lemma: if p . theta^3 p is even for all p in Gamma (the standard lift of theta has order 6, hypothesis H1, checked in every repository model by g_cubed_even), then every w in I* with 2w in I has w^2 in Z. Proof: lift w to x in Gamma^{theta^2} (orbit sum under theta^2, minus 2w); there theta is an involution, x = w + u with theta u = -u, and x^2 = w^2 + u^2, x . theta^3 x = w^2 - u^2 are both even"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1270"]
+assumptions = ["proof on paper in notes/front-b-9.md §2 (core arithmetic formal); hypothesis H1 is essential: the A5^4 D4 rotation frame of front-a-4, whose standard lift has order 12, violates the conclusion (an A1 root r with r/2 in I*)"]
+evidence = ["tests/test_front_b9.py::test_r1280_parity_lemma_on_the_eight_classes", "tests/test_front_b9.py::test_r1281_hypothesis_is_needed", "lean:FourDStrings.FrontB9.half_sum_integral", "notes/front-b-9.md"]
+slow_evidence = ["tests/test_front_b9.py::test_r1281_a5d4_rotation_frame_lattice"]
+
+[[result]]
+id = "R1281"
+title = "Front B-9 (answers R1274 in its correct form): under H1, b > 0 iff I contains a vector of norm 2 mod 4; b = 0 iff I = J(2) with J even. Corollaries: level-1 roots of I force b > 0 (proved), and so does any gauge factor with Cartan in I at odd level k (its coroot lies in I with norm 2k). The converse 'b > 0 implies level-1 roots' is not implied by the arithmetic: it holds in the eight classes but stays open"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1274", "R1280"]
+assumptions = ["H1; coroot argument: weights of all untwisted states fill I* = pi_I(Gamma), so a coroot pairs integrally with I* and lies in I; gauge factors with Cartan outside I (interior Weyl-type elements) are not covered; proof on paper, integer steps formal, eight classes by code"]
+evidence = ["tests/test_front_b9.py::test_r1281_b_is_the_parity_of_I", "tests/test_front_b9.py::test_r1281_hypothesis_is_needed", "lean:FourDStrings.FrontB9.four_dvd_not_two", "lean:FourDStrings.FrontB9.odd_level_coroot", "lean:FourDStrings.FrontB9.sum_norm_two_mod_four", "notes/front-b-9.md"]
+
+[[result]]
+id = "R1282"
+title = "Front B-9: under H1, b = 0 forces I = A2(2)^3 (D_1 = 3) or I = E6*(6) (D_1 = 1), for every lattice N and every plane. J = I/2 is even with 3J* in J and det J = 243/D_1^2. det 243: J*(3) is even of det 3, glues with A2 to E8, so it is the complement of an A2 in E8, i.e. E6. det 27: the discriminant (Z/3)^3 has an isotropic vector, so J sits with index 3 in E6, and all 40 such sublattices with J*/J = (Z/3)^3 are A2^3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1281", "R1273"]
+assumptions = ["H1; uniqueness of E8 (even unimodular, rank 8) and transitivity of W(E8) on roots (standard); the 56 A2-complements and the 364 index-3 sublattices of E6 are exact code"]
+evidence = ["tests/test_front_b9.py::test_r1282_index_three_sublattices_of_e6", "tests/test_front_b9.py::test_r1282_e6_is_the_complement_of_a2_in_e8", "tests/test_front_b9.py::test_r1282_b_zero_lattices_are_a2_cube_or_e6_dual", "lean:FourDStrings.FrontB9.b_zero_dets", "notes/front-b-9.md"]
+
+[[result]]
+id = "R1283"
+title = "Front B-9 (R1263 sufficiency, b = 0 case for all lattices): under H1 with b = 0, the 1/6 sector is chiral iff D_1 = 3, and then each of the 8 candidate cosets holds exactly 27 = 3^3 massless states. 'Exactly 3 chiral copies' is therefore equivalent to I = A2(2)^3. For b > 0 (D_1 = 6 or 12) sufficiency remains open (checked by code in the one class with D_1 = 6)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1271", "R1273", "R1282"]
+assumptions = ["H1; chirality criterion of R1263"]
+evidence = ["tests/test_front_b9.py::test_r1282_b_zero_lattices_are_a2_cube_or_e6_dual", "tests/test_front_b8.py::test_r1273_the_two_rootless_shapes_of_i", "notes/front-b-9.md"]
+
+[[result]]
+id = "R1284"
+title = "Front B-9: on I = A2(2)^3 with a chiral shift, every non-abelian gauge factor with Cartan in I that acts on the twisted states lies in SU(3)_6^3, one SU(3) at level 6 per hexagonal plane, and the 27 states of a copy are (3,3,3). Complete classification: roots of such a factor are differences of the 27 states (they span I), and of the 702 differences only the 18 single-plane ones give a coroot in I, integral on the shift and with a consistent multiplet structure. Level-2 plane SU(3)'s are broken by every chiral shift; two- and three-plane diagonal SU(3)'s at levels 4 and 6 are inconsistent (states with different orthogonal charges would share a multiplet)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1283"]
+assumptions = ["H1; H2: gauge factors with Cartan inside I (true for permutation-type actions, false for interior Weyl elements); the 8 chiral cosets are related by sign flips of planes (automorphisms of I), one is computed"]
+evidence = ["tests/test_front_b9.py::test_r1284_visible_gauge_factors_on_a2_cube", "notes/front-b-9.md"]
+
+[[result]]
+id = "R1285"
+title = "Front B-9 no-go and target for front-a: under H1 and H2, exactly 3 chiral copies and a Standard-Model colour group visible in I are incompatible. Colour must be one plane's SU(3)_6, under which every 1/6-sector state is a triplet (9 per copy, no antitriplet), while an SM family needs triplets and antitriplets of the same chirality. No k_Y arises. The ways out are (a) b > 0 (6 or 12 copies, odd-level factors), or (b) dropping H1/H2: elements whose standard lift has order 12 and whose gauge rank exceeds 6, such as the A5^4 D4 Weyl element on which front-a-5 builds SU(6)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1284"]
+assumptions = ["families come from the 1/6 sector (the untwisted sector is vector-like and the 1/2 sector gives 9 states, front-a-3); exotic states are not a reason for rejection, but the absence of antiquarks of the right chirality is"]
+evidence = ["tests/test_front_b9.py::test_r1284_visible_gauge_factors_on_a2_cube", "notes/front-b-9.md"]
+
+[[result]]
+id = "R1286"
+title = "Front B-9 conjecture (refined R1274 converse): under H1, b > 0 iff some gauge factor with Cartan in I has odd level (1 or 3). One direction is R1281; the other would need the norm-2-mod-4 classes of I to contain coroots. In the eight classes every odd level comes with a level-1 factor"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1281"]
+assumptions = ["only the eight plane classes of Leech, N(A1^24) and N(A2^12) checked"]
+evidence = ["tests/test_front_b9.py::test_r1281_b_is_the_parity_of_I", "notes/front-b-9.md"]

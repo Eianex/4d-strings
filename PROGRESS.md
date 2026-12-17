@@ -4,6 +4,18 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (quincuagésima entrada) · Frente B, parte 8: la mitad de "quiralidad ⇔ 3 | D₁" demostrada para toda red; "exactamente 3" ⇔ sin raíces invariantes de nivel 1
+
+**Qué salió.**
+- **Lema (R1270).** Sumar un vector sobre su órbita bajo el giro de orden 6 da un vector fijo. Eso obliga a 6·I* ⊂ I, así que el grupo discriminante de I, la red de momentos fija, solo tiene partes ℤ/2 y ℤ/3, con rangos fijados por D₁.
+- **Teorema (R1271).** Los desplazamientos admisibles de orden 3 son exactamente los vectores isótropos no nulos de un espacio cuadrático sobre 𝔽₃ de dimensión 1 + 2·v₃(D₁). Por tanto, **si 3 no divide a D₁, ningún desplazamiento hace quiral el sector ⅙**, para toda red y todo plano. *Lean para los pasos aritméticos; los pasos de red están en papel.*
+- **Suficiencia (R1273).** En las dos clases con D₁ = 3, I = A₂(2)³. Cada desplazamiento quiral está en el punto más profundo del hexágono en los tres planos a la vez, lo que da exactamente 27 = 3³ estados sin masa. Así el patrón (3,3,3) queda derivado, no solo observado. En las clases no quirales, I = E₆*(6): el pegamento E₆ es lo que mata la quiralidad. Falta la prueba general de suficiencia.
+- **Qué decide b en 3 × 2ᵇ (R1274).** Está demostrado que b = 0 si y solo si todos los productos en I son pares. Observado en las 8 clases, sin demostrar: b > 0 exactamente cuando sobreviven raíces invariantes de nivel 1. Los factores de nivel ≥ 2 conviven con b = 0. **Consecuencia:** si el grupo del Modelo Estándar viene de raíces de nivel 1, salen 6 o 12 copias; con nivel ≥ 2 se mantiene el 3 exacto.
+- **Los 9 estados del sector ½ (R1275–R1276)** son las esquinas de un 1̄0 de SU(3) en cada plano. Llevan toda la anomalía de las 3 copias (27 = 3 × 9), así que son los extras mínimos que exige la consistencia: ni una cuarta familia ni pares de Higgs. Podrían dar estructura de sabor; es una idea por comprobar.
+- **Callejón:** la estructura de Eisenstein del plano del espacio-tiempo no separa las clases quirales de las no quirales.
+
+**Registro:** R1270–R1276. Lean: `FrontB8`.
+
 ## 17 de diciembre de 2026 (cuadragésima novena entrada) · Frente A, parte 4: sobre la red umbral A₅⁴D₄ aparece el grupo del Modelo Estándar, pero sin quarks
 
 **Qué se hizo.** Pusimos el modelo (6A | Z6-II) sobre N(A₅⁴D₄), la red de Niemeier umbral de lambencia 6, con el elemento de la forma 6A del frente B, parte 2. Ese elemento es interno, así que toda forma de extenderlo a los estados de la cuerda equivale a un desplazamiento de fase. Eso permite al motor del frente A, parte 3, calcularlo de forma exacta.

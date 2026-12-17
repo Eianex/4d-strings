@@ -452,7 +452,8 @@ def pair_terms(fa, wa, fb, wb, vev_fields_idx, dmax: int = 4, pmax: int = 1,
 def _index_of(w, d) -> int:
     """SU(5)_2 index i of a 5 / 5b component weight w (charge under diag(e_i))."""
     ch = [c48.dot(w, d.vector([1 if j == i else 0 for j in range(5)])) for i in range(5)]
-    nz = [i for i, x in enumerate(ch) if x]
+    common = Counter(ch).most_common(1)[0][0]
+    nz = [i for i, x in enumerate(ch) if x != common]
     assert len(nz) == 1, ch
     return nz[0]
 
@@ -487,7 +488,8 @@ def pair_mass_matrices(vac: dict, dmax: int = 4, seed: int = 0) -> dict:
                         else:
                             ch = [c48.dot(wa, d.vector([1 if j == i else 0 for j in range(5)]))
                                   for i in range(5)]
-                            if sorted(i for i, x in enumerate(ch) if x) != list(idx):
+                            common = Counter(ch).most_common(1)[0][0]
+                            if sorted(i for i, x in enumerate(ch) if x != common) != list(idx):
                                 continue
                         la = d.labels(wa)
                         wbs = [w for w in fb.weights if d.labels(w) == tuple(-x for x in la)]
@@ -632,3 +634,83 @@ def plane2_r_sums(cat) -> Counter:
     for t, _ in cat["terms"]:
         out[(float(sum(b[cat["var"][v][0]].R[1] for v in t)), len(t))] += 1
     return out
+
+
+# ------------------------------------------------------------------ unification (R865)
+
+# one chiral pair (R + Rbar) or one real chiral adjoint: (b1, b2, b3), U(1) GUT-normalised
+SUSY_PIECES = {"G": (0.0, 0.0, 3.0), "T": (0.0, 2.0, 0.0),
+               "D": (2 / 5, 0.0, 1.0), "L": (3 / 5, 1.0, 0.0),
+               "Q": (1 / 5, 3.0, 2.0), "U": (8 / 5, 0.0, 1.0), "E": (6 / 5, 0.0, 0.0)}
+M_SUSY = 1.0e3
+
+
+def unify_susy(thresholds=(), m_susy: float = M_SUSY) -> dict:
+    """One loop: SM below m_susy, MSSM above, plus SUSY pieces [(name, n, mass)] running above their
+    mass (SUSY_PIECES: the physical adjoint is G = (8, 1, 0) + T = (1, 3, 0)). M_X from
+    alpha_1 = alpha_2, then alpha_s(M_Z) predicted (alpha_3 = alpha_X at M_X), with the measured
+    alpha_em and sin^2 of core_fortynine."""
+    from strings4d import core_fortynine as c49
+    a = c49.low_couplings()
+    lz = math.log(c49.M_Z)
+
+    def B(lmx):
+        tot = [c49.SM_B[i] * (lmx - lz) for i in range(3)]
+        ls = math.log(m_susy)
+        for i in range(3):
+            tot[i] += (c49.MSSM_B[i] - c49.SM_B[i]) * max(lmx - ls, 0.0)
+        for name, n, mass in thresholds:
+            lm = math.log(mass)
+            if lm < lmx:
+                for i in range(3):
+                    tot[i] += n * SUSY_PIECES[name][i] * (lmx - max(lm, lz))
+        return tot
+
+    def g12(lmx):
+        b = B(lmx)
+        return (a[0] - a[1]) - (b[0] - b[1]) / (2 * math.pi)
+
+    lo, hi = math.log(1e10), math.log(1e19)
+    if g12(lo) * g12(hi) > 0:
+        return {"M_X": None}
+    for _ in range(100):
+        mid = (lo + hi) / 2
+        if g12(lo) * g12(mid) <= 0:
+            hi = mid
+        else:
+            lo = mid
+    b = B(lo)
+    ax = a[0] - b[0] / (2 * math.pi)
+    a3 = ax + b[2] / (2 * math.pi)
+    return {"M_X": math.exp(lo), "alpha_X_inv": ax, "alpha_s": 1 / a3 if a3 > 0 else None}
+
+
+def adjoint_scale_for(alpha_s: float = 0.1180) -> float:
+    """Common adjoint mass m_8 = m_3 for which one-loop SUSY unification gives alpha_s."""
+    def f(lm):
+        r = unify_susy([("G", 1, math.exp(lm)), ("T", 1, math.exp(lm))])
+        return r["alpha_s"] - alpha_s if r.get("alpha_s") else float("nan")
+    lo, hi = math.log(1e12), math.log(1e17)
+    if not f(lo) * f(hi) < 0:
+        return float("nan")
+    for _ in range(80):
+        mid = (lo + hi) / 2
+        if f(lo) * f(mid) <= 0:
+            hi = mid
+        else:
+            lo = mid
+    return math.exp(lo)
+
+
+M_STRING = 5.0e17   # GeV, the repository's heterotic string scale (core_fortynine.su5_above)
+
+
+def adjoint_mass_bound(v: float, f3: float, mx: float = 2.0e16, g: float = 0.7) -> dict:
+    """R862/R863 power counting (string units, M_s = 5e17 GeV). SU(5)_2 -> SM needs a_3 != a_2,
+    possible only through Tr (Phi Phibar)^3 x M (R861), Q(x) = 3 f3 (x - A)(x - B):
+    m_8 = 6 |f3| |A| |A - B|, m_3 = 6 |f3| |B| |A - B|. The X, Y bosons of SU(5)_2 have
+    M_X^2 = 2 g^2 |sqrt A - sqrt B|^2 M_s^2 (phi_i = phibar_i = sqrt a_i). For |A| ~ |B| ~ v^2
+    and M_X fixed: |A - B| ~ 2 v |sqrt A - sqrt B|, so m_8 ~ 6 |f3| v^3 sqrt(2) M_X / g."""
+    d = mx / (math.sqrt(2) * g * M_STRING)
+    m8 = 6 * abs(f3) * v ** 2 * (2 * v * d) * M_STRING
+    return {"sqrtA_minus_sqrtB": d, "m8_GeV": m8, "ratio_to_MX": m8 / mx}

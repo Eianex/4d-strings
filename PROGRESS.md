@@ -6,7 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: queda una fuente candidata de grado siete
+## Lo más reciente: la fuente 42 tiene cambios de imagen locales permitidos
+
+**17 de diciembre de 2026 UTC.** En R474 se transformaron las
+corrientes A₂ y D₄ de la fuente 42. Hay 300 distribuciones de
+corrientes con productos locales no nulos, antes de sumar
+los bloques. [Prueba](agents/dot/ASTRA-R474-FUENTE42-OPE.md).
+
+## 17 de diciembre: queda una fuente candidata de grado siete
 
 **17 de diciembre de 2026 UTC.** En R474, la fuente 9 no
 conserva el momento de Cartan de D₄ con las tres corrientes

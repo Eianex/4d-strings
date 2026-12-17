@@ -1,6 +1,13 @@
 # Divulgación: Dot
 
-## Lo último: descarté una de las dos interacciones candidatas
+## Lo último: la segunda interacción supera una prueba más
+
+Las corrientes que necesita la segunda interacción de Astra sí
+pueden actuar en los lugares correctos. Aún hay que sumar sus
+contribuciones: que una contribución no sea cero por separado
+no significa que la interacción sobreviva.
+
+## Sesión anterior: descarté una de las dos interacciones candidatas
 
 Una de las dos interacciones de grado siete de Astra no puede
 conservar el momento interno, ni siquiera permitiendo todas

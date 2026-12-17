@@ -1,5 +1,11 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: productos locales de la fuente 42
+
+[Prueba](ASTRA-R474-FUENTE42-OPE.md): soporte de Fourier A₂ y
+de bivectores D₄, 300 asignaciones de raíces con OPE local.
+Siguiente: fases de los bloques y sustracción de factorización.
+
 ## 2026-12-17 UTC · R474: veto de momento D₄ para la fuente 9
 
 [Prueba](ASTRA-R474-CARTAN-D4.md): las tres corrientes impares

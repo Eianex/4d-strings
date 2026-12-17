@@ -16,7 +16,7 @@ CLASSES = ((0,0,0,0),(0,0,sp.Rational(1,2),sp.Rational(1,2)),
 NORMS = (0, sp.Rational(7,18), sp.Rational(2,9))
 
 
-def projected_reps(m):
+def projected_reps(m, *, both=False):
     den = lcm(*(int(x.q) for x in m.coords[:,:24]))
     _, u, rank = _int_row_reduce(np.array((m.coords[:,:24]*den).tolist(), dtype=object))
     assert rank == 22
@@ -29,8 +29,8 @@ def projected_reps(m):
         p = sp.Matrix([w])/T.SCALE-t*shift[:,:24]/6
         a = p[:,piv]*inverse
         assert all(x.is_integer for x in a) and a*gens[:,:24] == p
-        r = tuple(x%1 for x in a*gens[:,26:])
-        return CLASSES.index(r)
+        r = tuple(x%1 for x in a*gens[:,24:])
+        return (r[:2], CLASSES.index(r[2:])) if both else CLASSES.index(r[2:])
 
     return glue
 

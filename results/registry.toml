@@ -6426,3 +6426,87 @@ date = "2026-12-17"
 depends_on = ["R812", "R813"]
 assumptions = ["the E0 table is exact (code); that a massless twisted (5, 5b') exists in those groups is not built (necessary condition only)", "top Yukawa and doublet-triplet statements are AFIU's, not recomputed"]
 evidence = ["notes/core-46.md", "tests/test_core_fortysix.py::test_r815_point_groups_hosting_bifundamentals"]
+
+[[result]]
+id = "R820"
+title = "Physical-charge audit (R641 rule: free = fractional Q_em and no charge under colour or an unbroken hidden group in the centralizer of Y) of the AFIU level-2 SU(5) point, on every weight of the full massless spectrum: 740 weights, 357 with fractional Q_em, all coloured, 0 free fractional charges, 0 colour-triality violations (3 Q = -t mod 3), both in the SU(5)_2 vacuum (hidden SO(8), 24 roots) and in the SU(3)_2 x SU(2)_2 x U(1)_Y vacuum with the FI vevs (hidden SO(6)); the result does not depend on hidden confinement since Y lies in SU(5)_2 (e^{2 pi i Q} is a colour-centre element)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R641", "R812", "R814"]
+assumptions = ["Y = (y, 0, y, 0^5), y = (-1/3^3, 1/2^2), purely inside SU(5)_2 (no admixture of the extra U(1)s)", "full massless spectrum (vector-like pairs included), exact rational arithmetic"]
+evidence = ["notes/core-47.md", "tests/test_core_fortyseven.py::test_r820_charge_audit_afiu"]
+
+[[result]]
+id = "R821"
+title = "Charge quantisation holds on the whole Spin(32)/Z2 lattice for the AFIU hypercharge (Q + t/3 in Z on the generators e_i - e_{i+1}, e_15 + e_16 and (1/2)^16), so the R770 ladder at (k3, k2) = (2, 2) applies: k_Y = 10/3 + 4m; the AFIU point sits on the floor (m = 0), k_Y / k2 = 5/3, sin^2 theta_W = 3/8 at the string scale"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R770", "R820"]
+assumptions = ["the lattice generators listed generate D16+", "Lean checks the ladder arithmetic (kmin6 2 2 = 20), code checks the residues"]
+evidence = ["notes/core-47.md", "tests/test_core_fortyseven.py::test_r821_quantisation_and_ladder", "lean:FourDStrings.HyperchargeGlueLevel.table"]
+
+[[result]]
+id = "R822"
+title = "The AFIU point has a net chiral colour sextet: the net Standard-Model index (computed by SU(5)_2 branching and independently by decomposing the weights under SU(3) x SU(2) x U(1)_Y) is 4 (3b,2,-1/6) + 3 (3,1,2/3) + 3 (1,1,-1) + 12 (3,1,-1/3) + 12 (1,2,1/2) + 1 (6b,1,2/3) + 1 (1,3,-1). A Weyl colour sextet with no 6 partner cannot get a mass in any vacuum that keeps SU(3)_c (no Dirac partner, no singlet in 6b x 6b), so a massless charge-2/3 sextet quark remains: experimentally excluded (it would shift b3 from -7 to -16/3 above Lambda_QCD and give light exotic hadrons)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R812"]
+assumptions = ["the index is exact (code); masslessness holds to all perturbative orders by the index; the experimental exclusion is a physical argument, not fitted to data here", "AFIU (hep-th/9508033 sec. 5.2) already note 'at least an extra colour-sextet quark'"]
+evidence = ["notes/core-47.md", "tests/test_core_fortyseven.py::test_r822_sextet_index", "arXiv:hep-th/9508033"]
+
+[[result]]
+id = "R823"
+title = "The top Yukawa of the AFIU point is allowed at the cubic level: 10b 10b 5b (Q u^c H_u in the conjugate reading of the families 3 x (10b + 5)) with both 10b from theta^3 at the same fixed point (gamma = 0, no oscillators, R = (1/2, 0, 1/2)) and the U2 (1, 5b) of Q3 = +1 (R = (0, 1, 0)) passes gauge (16-dim weights sum to zero), Z6, exact H-momentum (sum R = (1, 1, 1)) and the space-group/gamma rules: 60 weight triples, all theta^3 theta^3 U2. The down-type 10b 5 5 is U1 U2 U3 (coefficient g). This corrects the R815 item copied from AFIU ('no Yukawa couplings of the type 10b 5 10b'), whose literal coupling is not SU(5) invariant (10b x 10b contains 5, not 5b)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R811", "R812"]
+assumptions = ["selection rules only (gauge, Z6, H-momentum, fixed-point label equality and gamma sum); the theta^3 theta^3 U2 correlator coefficient is not computed", "whether the H_u doublet of that 5b stays light (doublet-triplet splitting) is open"]
+evidence = ["notes/core-47.md", "tests/test_core_fortyseven.py::test_r823_top_yukawa_allowed", "arXiv:hep-th/9508033"]
+
+[[result]]
+id = "R824"
+title = "Gauge couplings at the AFIU point (one loop, R814 scenario: SU(5)_2 broken at M_X by the flat direction). With spacetime SUSY the SM-chiral exotics 15b + 9 x 5 must be light; with them at 1 TeV (Delta b = 8 universal) alpha_3 has a Landau pole near 1.2e9 GeV, below M_X: no unification. Only with the exotics above ~1e9 GeV (impossible here) would the usual result follow: M_X ~ 1e16 GeV, alpha_s(M_Z) = 0.110 at one loop, and SU(5)_2 running (b5 = 5) to a self-consistent M_string ~ 5.5e17 GeV at k = 2. Without spacetime SUSY the predicted alpha_s = 0.071 for any exotic mass. Two-loop string-scale unification without an intermediate GUT gives sin^2 = 0.216, alpha_s = 0.263 at k = 2 (0.218, 0.235 at k = 1)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R821", "R822"]
+assumptions = ["leading-log one loop, M_SUSY = 1 TeV, measured couplings at M_Z from strings4d.gauge_running", "vector-like states and thresholds ignored; above M_X only 3 families + exotics + one 24 + one 5 + 5b", "two-loop numbers: gauge_running.string_prediction with M_string = sqrt(k) g_GUT 5.27e17 GeV, exotics encoded in triplets/doublets with the same one-loop indices (two-loop terms approximate)"]
+evidence = ["notes/core-47.md", "tests/test_core_fortyseven.py::test_r824_couplings"]
+
+[[result]]
+id = "R825"
+title = "Spin(32)/Z2 Z6-II variants with Wilson lines (W order 3 in plane 2, W5, W6 order 2 in plane 3; new fixed-point-class engine, reproduces core-46 exactly without lines). (a) Lemma: Z6-II twisted sectors carry no bifundamental of two level-1 SU(5) (needs p^2 >= 8/5 > 14/9), and without Wilson lines the untwisted (R, R) root gives exactly one chiral 15 of the diagonal SU(5)_2: n(15) = -1 on all 33 diagonal directions of the 56 symmetric shifts; a line with 2w not in Z on the 10 diagonal coordinates (order 3, w = 1/3; spinorial order 2, w = 1/4) removes it (n(15) = 0 on all 709 + 332 + 705 + 1735 models). (b) Modular invariance needs N V.W even (data: 3 V.W odd <=> anomalous, 247/247; even <=> anomaly free, 197/197); with it every one of the 3537 modular-invariant models is free of non-abelian anomalies, and AFIU and the new point satisfy Green-Schwarz universality (ratio 12). (c) Net families: order-3 line only 0, +-4, +-8; spinorial W5 even; W + W5 + W6 0, +-1, +-2, +-4, +-6, +-8; spinorial W5 + integer W6 gives +-3 (160 of 1735 models, 14 shifts, all A4 + A4 + A2). Representative P47: V = (1/6)(-1, 1^8, 2^5, 3, 0), W5 = (1/4)(-1, 1^4, -1, 3^3, -1^6, 3), W6 = (1/2)(0^6, 1^3, 0^5, -1, 2): SU(5) x SU(5) x SU(3) x U(1)^6, diagonal SU(5)_2 with exactly 3 net families and no other chiral SU(5)_2 or SM content (no sextet), vector-like 3 (10 + 10b) + 20 (5 + 5b), two 24; 0 free fractional charges (234 of 416 weights fractional, all coloured); k_Y = 10/3 on the ladder floor; top Yukawa allowed (theta^3 theta^3 U2 and theta theta theta^4), down theta theta^2 theta^3; FI term cancelled at Cartan level keeping SU(5)_2 by one theta^3 singlet"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R811", "R812", "R820", "R821", "R823"]
+assumptions = ["projection phases in the orbifolder form with exact translation parts, validated by anomalies and GS universality, not re-derived from the literature this session", "modular invariance: all products mod 2 (the N V.W parity fixed by the data, the cross conditions not independently tested beyond anomaly freedom)", "bounded scan: values of the lines restricted (blocks w * signs, rest in small sets), stage w3w2b stopped for the time budget; the lemma (a) is a paper proof checked on the data", "space-group rule for theta theta theta^4 imposed only as equal labels of the two theta fields; Yukawa coefficients not computed; F-flatness not checked"]
+evidence = ["notes/core-47.md", "tests/test_core_fortyseven.py::test_r825_engine_reproduces_core46_without_wilson_lines", "tests/test_core_fortyseven.py::test_r825_twisted_sectors_carry_no_bifundamental", "tests/test_core_fortyseven.py::test_r825_no_wilson_line_always_one_15", "tests/test_core_fortyseven.py::test_r825_order3_line_removes_the_15", "tests/test_core_fortyseven.py::test_r825_spinorial_order2_line_removes_the_15", "tests/test_core_fortyseven.py::test_r825_three_family_point_without_15", "tests/test_core_fortyseven.py::test_r825_three_family_point_u1_and_fi", "scripts/core47_scan.py"]
+
+[[result]]
+id = "R826"
+title = "Verdict: there is a level-2 SU(5) model in the Spin(32)/Z2 Z6-II family that passes charges, top Yukawa and couplings: not AFIU (massless chiral colour sextet, R822; Landau pole with SUSY, R824) but the R825 class with a spinorial and an integer order-2 Wilson line in plane 3 (P47: 3 exact families, no chiral exotics, 0 free fractional charges, k_Y = 10/3, top Yukawa allowed by selection rules, FI cancelled keeping SU(5)_2). Couplings work only with spacetime SUSY: one loop M_X ~ 1e16 GeV, alpha_s(M_Z) = 0.110, SU(5)_2 (b5 = -3 with 3 families + 24 + 5 + 5b) to a self-consistent M_string ~ 5.0e17 GeV at k = 2, provided the vector-like pairs and the second 24 are at or above M_X (all of them light above M_X gives a Landau pole); without spacetime SUSY alpha_s = 0.071, excluded"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R820", "R821", "R822", "R823", "R824", "R825"]
+assumptions = ["vector-like masses at or above M_X not computed", "F-flatness, Yukawa coefficients, doublet-triplet splitting open", "one-loop couplings without string thresholds"]
+evidence = ["notes/core-47.md", "tests/test_core_fortyseven.py::test_r825_three_family_point_without_15", "tests/test_core_fortyseven.py::test_r824_couplings"]

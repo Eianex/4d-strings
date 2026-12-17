@@ -118,7 +118,7 @@ relaciones del módulo θ se cumplen hasta 10⁻⁸ y el homomorfismo g0 → mod
 **La quiralidad de θ² y θ³.** En el punto de Gepner los zurdos de θ² son la clase 2 (39
 estados), los diestros la 5 (42), y en θ³ la clase 3 (core-26, `CLASSES`). En Γ′ las fases de σ
 sobre los estados fundamentales se desplazan: por ejemplo, en el primer modelo B las clases de θ²
-son 0 (39) y 3 (42). Probamos las 30 o 36 elecciones posibles y medimos la anomalía.
+son 0 (39) y 3 (42). Probamos las 6 elecciones posibles (qué clase de θ² es zurda y cuál diestra, por las 3 clases de θ³) y medimos la anomalía.
 
 **La prueba de anomalías.** Para tres elementos x, y, z del Cartan, la anomalía cúbica es
 Tr(xyz) = Σ (q·x)(q·y)(q·z) sobre los estados quirales. Un modelo heterótico consistente con un
@@ -137,7 +137,7 @@ coincidir con las mixtas, (1/k_a)·Tr(Q_A T_a²) = c·Tr Q_A/2, lo que fija **c 
 
 | tipo | modelos | estados (no torcidos + θ + θ² + θ⁴ + θ³) | Tr Q_A | residuo GS | c |
 |---|---|---|---|---|---|
-| A | @@NA@@ | 259 + 78 + 39 + 42 + 42 | 1440 | ≤ 10⁻¹⁴ | 1/12 |
+| A | 13 | 259 + 78 + 39 + 42 + 42 | 1440 | ≤ 10⁻¹⁴ | 1/12 |
 | B | 24 | 88 + 78 + 39 + 42 + 42 | 360 | ≤ 10⁻¹⁴ | 1/12 |
 | B′ | 2 | 88 + 78 + 39 + 42 + 42 | 1008 | ≤ 10⁻¹⁴ | 1/12 |
 | C | 12 | 58 + 78 + 39 + 42 + 42 | 216 | ≤ 10⁻¹⁴ | 1/12 |
@@ -200,7 +200,7 @@ hay ningún punto admisible. Confianza: **comprobado por código** (`confined_sc
 
 El tipo A tiene el álgebra de D4 + E8² (su(6)₁² + su(3)₁ + su(2)₁² + su(2)₃). Pasa el filtro de
 R781 porque hay clases con h_c ≡ 1/12 (su(6)₁ clase 3 con h = 3/4 más su(3)₁ con 1/3:
-13/12 ≡ 1/12). Construimos @@NA@@ de los 13 espectros (cada uno cuesta 15–25 minutos con un
+13/12 ≡ 1/12). Construimos los 13 espectros (cada uno cuesta 15–25 minutos con un
 proceso). Todos coinciden: mismos irreps de todo g0, Tr Q_A = 1440 y 259 + 78 + 39 + 42 + 42
 estados.
 

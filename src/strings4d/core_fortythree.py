@@ -262,7 +262,8 @@ def quick_anomaly(sw: dict, classes: tuple, trials: int = 4, seed: int = 5) -> d
     gauge_algebra cartan), t.x = Tr x, B the invariant form normalised to the lattice metric
     (core_twentysix.invariant_form). Returns the relative residual and c; the gravitational
     anomaly matches the mixed one iff c = 1/12 ((1/k) Tr Q_A T^2 = c (Tr Q_A) / 2 against
-    Tr Q_A / 24). A cheap screen over the 216 class choices."""
+    Tr Q_A / 24). A cheap screen over the class choices (6: which theta^2 class is
+    left-handed, times the 3 theta^3 classes)."""
     w = np.array([mu for ws in chiral(sw, classes).values() for mu in ws], dtype=complex)
     g = sw["B"]
     t = w.sum(axis=0)

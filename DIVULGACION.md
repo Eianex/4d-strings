@@ -1,6 +1,16 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, cuadragésima novena entrada): aparecen las tres fuerzas del Modelo Estándar, pero todavía sin quarks
+## Lo último (17 de diciembre, quincuagésima entrada): por qué salen 3 copias y no 6
+
+**Qué hemos demostrado.**
+- **Sin los 3 puntos del plano que gira 1/3, no puede haber quiralidad, en ninguna red posible.** Es un teorema general, no una lista de casos. *Los pasos aritméticos están demostrados en Lean.*
+- **En los casos con 3 copias, el número exacto de estados, 27 = 3 × 3 × 3, sale de la geometría de tres hexágonos.** Antes solo lo habíamos observado.
+
+**Qué decide si salen 3 copias o 6.** En todos los casos estudiados, sale **exactamente 3** cuando las fuerzas que sobreviven son de "nivel 2 o más". Para nosotros, eso es una forma técnica de decir que la fuerza está repartida entre dos copias de una pieza de la red, y no cabe entera en una sola. Si la fuerza sale de una sola pieza (nivel 1), salen 6 o 12 copias. Es una pista muy concreta: para tener exactamente 3 familias, las fuerzas del Modelo Estándar tendrían que nacer de esa forma "repartida". *Observado en los 8 casos; falta demostrarlo.*
+
+**Los 9 estados extra** que aparecían en otro sector no son una cuarta familia. Son las partículas mínimas que hacen falta para que la teoría sea consistente, porque compensan una "anomalía" de las 3 copias. Podrían influir en cómo se relacionan las familias entre sí.
+
+## 17 de diciembre (cuadragésima novena entrada): aparecen las tres fuerzas del Modelo Estándar, pero todavía sin quarks
 
 **El contexto.** El modelo sin geometría de la red de Leech era consistente y daba 3 copias, pero no tenía fuerza fuerte ni débil. Para tenerlas hace falta una red de 24 dimensiones con "raíces". Elegimos la que el moonshine asocia al número 6, llamada A₅⁴D₄.
 

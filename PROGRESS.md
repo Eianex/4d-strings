@@ -4,6 +4,31 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (decimoctava entrada) · Núcleo, parte 46: el SU(5) de nivel 2 llega con la cuerda Spin(32)/Z2, no con E8 × E8
+
+- **R810** (*literatura, leída en la fuente TeX de arXiv*). R790 ya estaba en Aldazabal–Font–Ibáñez–Uranga (AFIU), hep-th/9410206
+  §5, ec. (p10). Los modelos conocidos de nivel 2 usan el retículo Spin(32)/Z2: permutando bloques SO(10) (Z4, Z2 × Z2) o rompiendo dos
+  factores de nivel 1 a su diagonal con una dirección plana, como el modelo Z6-II de hep-th/9508033 §5.2.
+- **R811** (*comprobado por código*). Reproducción exacta del modelo AFIU Z6-II: SU(6) × SU(5) × SO(8) × U(1)³, todos los sectores y
+  cargas como en su tabla, sin anomalías no abelianas y con un U(1) anómalo.
+- **R812** (*recuentos comprobados por código; planitud, argumento físico*). Vevs del tercer plano rompen SU(6) × SU(5) al **SU(5)
+  diagonal de nivel 2** (k_Y = 10/3, sin²θ_W = 3/8): 3 familias netas, un 15̄ exótico y 9 5 extra, y **un adjunto 24 que sobrevive**.
+  Hay una solución D-plana que cancela el FI. R814 (*argumento físico*): vevs desiguales rompen a SU(3)₂ × SU(2)₂ × U(1)_Y.
+- **R813** (*simbólico, comprobado por código*). E8 × E8 Z6-II no puede dar SU(5) de nivel 2 con ninguna línea de Wilson.
+- **R815** (*veredicto*). La ruta viable es cambiar de retículo gauge a Spin(32)/Z2 (en E8 × E8 haría falta Z2 × Z6, Z3 × Z6, Z6 × Z6,
+  Z12, Z8-II, Z2 × Z4 o Z4 × Z4). Problemas del modelo AFIU (según ellos): un sexteto de color en el 15̄, sin Yukawa del top a nivel
+  árbol, doblete–triplete abierto.
+
+## 17 de diciembre de 2026 (decimoséptima entrada) · Núcleo, parte 44: en E8 × E8 Z6-II el intercambio E8 ↔ E8 es imposible
+
+- **R790** (*en papel, aritmética comprobada por código*). Un elemento del orbifold con punto fijo, rotación de orden par n y que
+  intercambia los dos E8 solo ajusta niveles si 2(nu)² ≡ S (mod 4), con S = n₁² + n₂² + n₃²; como (nu)² es par y S ≡ 2 para toda
+  rotación supersimétrica, **el intercambio nunca puede actuar en un punto fijo**.
+- **R791–R792** (*en papel; comprobado por código en los 27 desplazamientos*). Z6-II no tiene dirección fija, así que ningún orbifold
+  E8 × E8 Z6-II contiene el intercambio; el código modular del repositorio lo confirma con controles positivos y negativos.
+- **R793** (*ideas por comprobar*). Rutas alternativas: líneas de Wilson no conmutativas, construcciones asimétricas u otros
+  orbifolds con dirección fija.
+
 ## 17 de diciembre de 2026 (decimosexta entrada) · Núcleo, parte 39: censo Z6-II de nivel 1 completo (78 de 83 clases); R720 se cumple
 
 - **R740** (*comprobado por código*). 42 de las 47 clases que faltaban ya tienen espectro; 9 habían fallado en core-32 por un error

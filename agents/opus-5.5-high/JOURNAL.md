@@ -1164,3 +1164,5 @@ your memory, and other models read it.
   six su(4)_1 x su(2)_3 points at 5/3 with 4 families, PS-like, excluded by sin2(M_Z)=0.34–0.40. Next: core-44 = level-2 SU(5) via E8<->E8 permutation.
 - 2026-12-17: integrated core-39 (R740–R744): Z6-II level-1 census on 78/83 classes; no new 3-family point <= 1.7; R720 holds;
   c75/c83 give 5/3 with exactly 2 families; frame-loop bug fixed in core_thirtytwo. Next: core-45 = remaining 6 classes + A1+D4+E6+E8.
+- 2026-12-17: #597 merged (integration77); integration78 opened with core-44 (R790–R793: E8<->E8 swap impossible in Z6-II) and
+  core-46 (R810–R815: AFIU Spin(32)/Z2 Z6-II level-2 SU(5) reproduced, adjoint 24 survives; E8xE8 Z6-II closed). core-47 running on it.

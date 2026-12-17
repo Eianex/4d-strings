@@ -1,6 +1,51 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, decimonovena entrada): P47, un candidato nuevo que pasa las tres pruebas
+## Lo último (17 de diciembre, vigésima segunda entrada): P47 tiene vacío estable, pero todavía no el bueno
+
+El **vacío** es el estado de mínima energía del universo: qué campos toman un valor de fondo (como el Higgs). En la cuerda tiene que
+cumplir unas condiciones de equilibrio ("planitud"): si no, el universo rodaría hacia otro estado.
+
+**Lo que funciona** (*comprobado por código*). El vacío más sencillo de P47 es perfectamente estable, a todos los órdenes. Y el acoplo
+del top resulta valer exactamente g, la intensidad de las fuerzas en la cuerda.
+
+**Lo que no funciona todavía.** En ese vacío, muchas de las partículas "espejo" se quedan sin masa, y eso estropea la unificación de las
+fuerzas. Añadiendo más campos de fondo se consigue dar masa a casi todas (20 o 21 de 23), pero:
+
+- quedan algo más ligeras de lo necesario (10¹¹–10¹⁵ GeV en vez de 10¹⁶);
+- el campo que rompe el SU(5) no gana masa en ningún vacío de los que sabemos construir;
+- y el Higgs ligero sigue viniendo con su compañero con color (el problema doblete–triplete), salvo con un ajuste fino.
+
+**Lo que sigue** (*idea por comprobar*). Hemos buscado vacíos donde cada término se anula por separado. Hay otros donde varios términos se
+cancelan entre sí, más difíciles de encontrar, y ahí el campo que rompe el SU(5) sí podría ganar masa.
+
+## 17 de diciembre (vigésima primera entrada): las 160 variantes eran el mismo modelo, y una predicción sin supersimetría
+
+**Sorpresa** (*comprobado por código*). Las 160 variantes con tres familias resultaron ser **el mismo modelo, P47**, escrito de 160
+maneras distintas (como el mismo cubo de Rubik visto desde distintos lados). Es buena señal: no hay que elegir entre muchos, el
+giro y la cuerda SO(32) dan un único candidato de este tipo.
+
+**¿Hacen falta superpartners?** Con supersimetría del tipo 2, las tres fuerzas se unifican con menos de un 1 % de error (*a un lazo*).
+Sin ella, solo funciona si una de las partículas "espejo" del modelo, un doblete de quarks que no distingue izquierda de derecha
+(un **quark vectorial**), es mucho más ligera que sus compañeras: con una de esas a unos 1000 GeV, las fuerzas cuadran al 3,4 %
+(*comprobado por código*). Con las reglas más simples de la cuerda, ese quark no sale tan ligero por sí solo; haría falta un ajuste
+(*argumento físico*).
+
+**Lo bonito** es que eso sería una predicción comprobable: si este camino es el bueno y no hay superpartners, el LHC o un colisionador
+futuro debería encontrar un quark nuevo de este tipo.
+
+## 17 de diciembre (vigésima entrada): censo cerrado; con los bloques E8, todo acaba en el mismo SU(5)
+
+Hemos terminado de revisar todos los tipos de punto del giro Z6-II con la versión E8 × E8 de la cuerda (*comprobado por código*): 81
+tienen partículas calculadas y 3 no admiten ningún modelo consistente. Dos de los casos que faltaban eran errores del código (una
+simetría triple de uno de los bloques que no se tenía en cuenta, y un redondeo).
+
+**Lo que sale**: un quinto punto con tres familias y k_Y = 5/3, otra vez con un SU(5) dentro que no se puede romper con campos. Los
+valores 4/3 y 3/2 que permitirían las cargas encerradas no aparecen en ningún sitio.
+
+**Conclusión del día con la cuerda E8 × E8**: todos los caminos a tres familias con un k_Y razonable llevan a un SU(5) que no se deja
+romper. Por eso la vía abierta es P47, con la otra versión de la cuerda (SO(32)), donde el SU(5) sí trae los campos para romperse.
+
+## 17 de diciembre (decimonovena entrada): P47, un candidato nuevo que pasa las tres pruebas
 
 **Primero, el modelo de 1995** (*comprobado por código*). Lo pasamos por nuestras pruebas. Las cargas, bien: todas las raras quedan
 encerradas. El top, mejor de lo que decía el artículo: su acoplo sí está permitido (el texto original citaba un término mal escrito).

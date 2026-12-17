@@ -7040,3 +7040,99 @@ date = "2026-12-17"
 depends_on = ["R844", "R845", "R854", "R855"]
 assumptions = ["one-loop running, O(1) coefficients and the lowest-order mass operators of R845", "uniqueness statements hold within the R850-R853 ansatz and value sets only"]
 evidence = ["notes/core-50.md", "tests/test_core_fifty.py::test_r855_criteria_new_models", "src/strings4d/core_fifty.py"]
+
+[[result]]
+id = "R900"
+title = "Plane-2 R-charge census of P50a and P50b (core-51 plane2_r_sums generalised). P50a: 53 singlet vev candidates (theta, theta^2, theta^3, theta^4; no untwisted singlet; FI singlet S0 in theta, n(S0) = 12); with the repository H rule the singlet superpotential has cubic terms (10, all S0/theta theta theta^4 with two theta singlets, e.g. (4, 18, 83)), the plane-2 H-momentum sum stops being 1 at degree 5 (44 terms sum 0, 10 sum 2) and no R-charge of any kind exists at degree 6 (least-squares residual of N r = 1 over all singlets 0.47; 0.48 with the hidden doublets). P50b: cubics (4), sum 2 at degree 5 (2 terms), no R-charge at degree 6 (0.45). With the strict rule (Delta_2 = 0 mod 3) the plane-2 sum is exactly 1 on every term through degree 7 in both models (exact R-symmetry, as P47)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R854", "R860"]
+assumptions = ["selection rules of core_fortyeight.rules_ok (gauge, Z6, H-momentum H or R variant, gamma, space group)", "representatives: first core50_scan.json hit of each fingerprint"]
+evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py::test_r900_fields_and_r_census", "src/strings4d/core_fiftyfive.py"]
+
+[[result]]
+id = "R901"
+title = "Minimal vacuum of P50a and P50b (S0 + diagonal Phi, Phibar): D-flat with the FI term, no pure-vev invariant and no F_X term with up to 4 S0; Phi-only cubic masses for 7/10 (P50a) and 13/17 (P50b) of the 5 + 5b pairs, the 10 + 10b pairs massless, adjoint massless (reproduces R855)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R855", "R900"]
+assumptions = ["mass terms with det Phi / det Phibar included (lam = -1, 0, 1)", "orders of the selection rules only, no coefficients"]
+evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py::test_r901_minimal_vacuum"]
+
+[[result]]
+id = "R902"
+title = "Term-by-term vacua by MILP (Cartan D-flat with FI, term-by-term F-flat against the catalogue, maximum matching of massive vector-like pairs). P50a: vacuum V_a with 23 singlet vevs, F-flat through degree 7, in which all 11 vector-like pairs are massive (5 + 5b rank 10/10 at order 6, 10 + 10b at order 8); P47 never exceeded 20-21/23. V_a is not flat at degree 8 (61 linear F_X terms). The adjoint stays massless in every term-by-term vacuum (all vev monomials vanish). P50b: best 15/17 (5 + 5b) and 0/2 (10 + 10b); one 10 + 10b pair stays massless even with all 37 singlets on up to 4 singlets"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R900", "R901", "R832"]
+assumptions = ["catalogue up to degree 7 (V_a fails at 8)", "mass terms with up to 4 singlets, order <= 8", "MILP time limit 300 s (optimal status reached)"]
+evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py::test_r902_vacuum_Va_all_pairs_massive", "tests/data/core55.json"]
+
+[[result]]
+id = "R903"
+title = "F- and D-flat vacua by cancellation between terms exist in P50a and P50b with the H rule (impossible in P47, R863): supports S0 + unions of 1-4 catalogue terms (20000 draws), screened by D-flatness, Gale coloops, single linear F_X, counting and absence of an R-symmetry; 12/11 pass/converge in P50a and 9/5 in P50b (log-coordinate least squares, normalised residual < 1e-14, singlet vevs <= 1.3-1.4, term values up to 0.04-1, fixed seeds, O(1) random complex coefficients)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R900", "R863"]
+assumptions = ["generic O(1) coefficients (seed 0)", "eps_FI = |S0| = 0.2", "random supports: not exhaustive"]
+evidence = ["notes/core-55.md", "scripts/core55_search.py", "tests/test_core_fiftyfive.py::test_r903_r904_cancellation_vacuum_and_phi_sector", "tests/test_core_fiftyfive.py::test_r903_stored_searches"]
+
+[[result]]
+id = "R904"
+title = "Phi sector at the cancellation vacua: since most allowed singlet monomials also allow (Phi Phibar)^p, p <= 3, all f_p are sums of the same vev monomials and the Phi equation Q(a) = 0 gives a ~ f1/f2 = O(1) independently of eps. Full coupled vacua (singlets + A, B, p <= 3) converge from every root: SU(5)_2-symmetric ones (P50a 21, |A| = 0.03-0.27, adjoint massive at 1.9e15-4.5e17 GeV; P50b 10, 4.8e13-4.2e17 GeV) and SM ones (P50a 17, P50b 9) that need |Phi| = 0.6-1.7 (P50a) and 0.65-4.2 (P50b) M_string, M_X = 3.6e17-2.7e18 GeV, m_8 = 1.6e14-3.4e18 GeV; 3 (5 + 5b) and 1 (10 + 10b) pairs stay light at these small supports in P50a (2-4 and 1-2 in P50b)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R903", "R861", "R862"]
+assumptions = ["as R903", "M_X = sqrt2 g |sqrt A - sqrt B| M_string with g = 0.7, M_string = 5e17 GeV", "masses with up to 3 singlets"]
+evidence = ["notes/core-55.md", "scripts/core55_vacua.py", "tests/data/core55.json", "tests/test_core_fiftyfive.py::test_r903_stored_searches"]
+
+[[result]]
+id = "R905"
+title = "Doublet-triplet and Q vs U, E in P50a/P50b: the selection-rule order patterns of D and L, and of Q, U and E, are identical in the minimal vacuum, in V_a and with all singlets on (no rule separates them, as R833/R881 in P47); the 10 + 10b mass comes from a Phi-free singlet monomial (P50a #41/42 #68 #69 at order 5, order 8 in V_a; P50b (4, 17, 35)), so no light Q without tuning. In V_a the 13 x 10 doublet pattern has structural rank 10 and Hall surplus 0, so one light Higgs pair costs one complex condition (codimension 1, versus 4 in P47 R864), touching the triplets only through sqrt A vs sqrt B of the Phi entries; no natural mechanism (no 50/75, no R-protection)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R902", "R864", "R881"]
+assumptions = ["patterns are code-checked; the codimension count is the generic-coefficient argument of core_fiftyone.hall_surplus"]
+evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py::test_r902_vacuum_Va_all_pairs_massive"]
+
+[[result]]
+id = "R906"
+title = "Unification for P50a/P50b vacua. SUSY, one loop: a massless adjoint (every term-by-term vacuum, V_a included) gives no alpha_1 = alpha_2 crossing below 1e19 GeV; the adjoint masses of the cancellation vacua (>= 2e15 GeV in P50a) give alpha_s = 0.110-0.112 with M_X(alpha_1 = alpha_2) = 1-2e16 GeV, inconsistent with their X bosons at >= 3.6e17; exact unification at the vacuum M_X needs m_3, m_8 = 3.4e13 (2.3e17), 6-8e12 (5e17), 1-2e12 GeV (1e18), i.e. adjoints 10^1.3-10^3.6 lighter than found (best: a P50b vacuum, factor 20-50). Non-SUSY, two loops: SM 63 %, adjoint fermions at 1 TeV 8.0 %, Q at 1.5 TeV 8.3 %, Q + G + T 7.9 %: no window"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R904", "R865", "R872"]
+assumptions = ["one-loop SUSY with SUSY at 1 TeV; two-loop non-SUSY of core_fiftytwo", "complete vector-like multiplets ignored (no one-loop effect on alpha_s)"]
+evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py::test_r906_unification"]
+
+[[result]]
+id = "R907"
+title = "Verdict core-55: P50a removes both structural failures of P47 but has no fully working vacuum. With the H rule it has (i) a term-by-term vacuum V_a with all 11 vector-like pairs massive (flat to degree 7) and (ii) cancellation vacua with a massive adjoint, which P47 cannot have; but not both at once: V_a keeps the adjoint massless, and the cancellation vacua reach SU(3) x SU(2) x U(1) only with |Phi| ~ M_string and an adjoint 20-4000 times too heavy for alpha_s = 0.118; doublet-triplet needs one tuning (four in P47) and Q is not separated from U, E. P50b is no better (a protected massless 10 + 10b in term-by-term vacua). No non-SUSY window. With the strict R rule both models fall back to the P47 situation, so the result hinges on which H-momentum rule is right"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R900", "R901", "R902", "R903", "R904", "R905", "R906", "R866"]
+assumptions = ["generic O(1) coefficients", "H rule of the repository (strict R rule changes the conclusion)", "vevs <= ~0.3-0.5 M_string counted as controlled", "spacetime SUSY not required by the owner"]
+evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py"]

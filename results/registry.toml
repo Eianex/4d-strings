@@ -6658,3 +6658,74 @@ date = "2026-12-17"
 depends_on = ["R840", "R841", "R842", "R844", "R845"]
 assumptions = ["one-loop running; string threshold corrections and two loops not included", "vacuum masses beyond cubic order estimated by SU(5)_a x SU(5)_b operators, not by string selection rules"]
 evidence = ["notes/core-49.md", "tests/test_core_fortynine.py::test_r844_multiplet_splitting_needed", "tests/test_core_fortynine.py::test_r845_vacuum_tied_masses"]
+[[result]]
+id = "R830"
+title = "The minimal vacuum of P47 is D-flat and F-flat to all orders: diagonal vevs <Phi> = <Phibar> = diag(v3, v3, v3, v2, v2) of the plane-3 bifundamental (SU(5)_2 for v3 = v2, SU(3) x SU(2) x U(1)_Y along the 24 direction) plus the theta^3 FI singlet S0 (weight -T/12, n = 12 in FI units). All vev fields have plane-2 H-momentum R2 = 0, so every monomial of vevs has Delta_2 = -1 with no field twisted in plane 2: forbidden by the H rule and by the discrete R rule (mod 3); W and all its derivatives vanish at the vacuum to all orders, and no X M term exists (X would need R2 = 1, i.e. U2, and the S0 charges cannot be compensated). The ratio v2/v3 is a flat modulus"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R825", "R826"]
+assumptions = ["selection rules: gauge, Z6, H-momentum (KPRZ arXiv:1107.2137, rule 'H'; 'R' adds the discrete R symmetry mod (6, 3, 2)), gamma phases, space-group rules of the three planes as in core_fortyeight", "the all-order statement is the selection-rule argument (plane 2); the code checks it on all monomials up to 7 S0 and 3 Phi Phibar pairs and on the X M terms up to 4 FI singlets"]
+evidence = ["notes/core-48.md", "tests/test_core_fortyeight.py::test_r830_fields_and_minimal_vacuum", "tests/test_core_fortyeight.py::test_r831_minimal_vacuum_masses_and_up_texture"]
+
+[[result]]
+id = "R831"
+title = "In the minimal vacuum only 11 of the 23 vector-like SU(5)_2 pairs (20 x (5 + 5b), 3 x (10 + 10b)) get masses, all at cubic order (U1 U2 Phibar ~ g phibar_i, theta^2 theta^4 Phi ~ phi_i, theta theta^2 S0 ~ <S0>); 9 x (5 + 5b) and 3 x (10 + 10b) (theta^3 states) and the physical adjoint (8,1,0) + (1,3,0) of Phi, Phibar stay massless to all orders by the same plane-2 rule (a pair A B M needs R2(A) + R2(B) = 1 exactly). With them light the SUSY unification of R824 fails (18 units of universal Delta b drive alpha_GUT^-1 negative below M_X; one-loop SUSY unification needs the adjoint at M_A ~ 6e15 GeV)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R830", "R824"]
+assumptions = ["mass = existence of an allowed term (generic coefficients); rank = maximum bipartite matching", "unification consequences: one loop, measured couplings at M_Z, M_SUSY ~ M_Z (physical argument)"]
+evidence = ["notes/core-48.md", "tests/test_core_fortyeight.py::test_r831_minimal_vacuum_masses_and_up_texture"]
+
+[[result]]
+id = "R832"
+title = "Extended vacua of P47 (theta and theta^3 singlet vevs; the 21 theta singlets are the only full SU(5)_2 x SU(3) singlets with R2 != 0): an MILP over the vev set (Cartan D-flatness with the FI term; no allowed pure-vev term and no X M term up to order N_F; maximum matching of vector-like pairs with mass terms up to order N_M), every proposal re-checked by an independent exact enumeration. Vacuum V9 (theta #10, 25, 26, 32, 33; theta^3 #49, 53, 75, 90) is D-flat and F-flat through order 7 (first X M terms at order 8, 18 fields); the 20 (5 + 5b) pairs get masses up to order 6 (rank 11, 14, 20 at orders 3, 4, 6), the 3 (10 + 10b) only at order 8, where F-flatness fails. Vacuum V12 gives all 23 pairs masses at order 6 but has pure invariants and X M terms at order 6. For (N_F, N_M) = (6, 6) the optimum is 20 or 21 pairs (MILP dual bound). The physical adjoint stays massless in every term-by-term F-flat vacuum to the order checked (its mass term Tr(Phi Phibar) M is allowed only together with the pure invariant M)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R830", "R831"]
+assumptions = ["MILP catalogues: pure invariants and F sources up to 6 singlet vevs, mass terms up to 4 singlet vevs (order 6); vev candidates: SU(5)_a x SU(5)_b x SU(3) singlets (hidden-SU(3) triplet vevs not used)", "term-by-term (stringent) F-flatness; balanced vacua (several terms cancelling) not explored", "mass scales ~ eps^(n-2) M_string with eps ~ 0.1-0.3 (physical estimate)"]
+evidence = ["notes/core-48.md", "tests/test_core_fortyeight.py::test_r832_vacuum_v9_flat_to_order_7", "tests/test_core_fortyeight.py::test_r832_vacuum_v12_masses_at_order_6"]
+
+[[result]]
+id = "R833"
+title = "Doublet-triplet splitting at P47 is not natural: in every 5 - 5b pair with a mass term the five SU(5)_2 components receive the same lowest term (order, singlet set, number of Phi), with Phi_i in place of Phi_j (checked in the minimal vacuum, 17 pairs, and in V9, 58 pairs, terms up to 4 singlets), so the doublet mass matrix is M(v2) and the triplet one M(v3) of the same polynomial matrix, with equal generic rank. A light Higgs pair needs a tuning det M(v2) = 0 (possible along the flat modulus v2/v3, unprotected) or v2 << v3 (SU(2)_a x SU(2)_b broken at v2, W' at that scale); no vacuum computed leaves exactly one light doublet pair"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R831", "R832"]
+assumptions = ["generic coefficients; selection-rule structure only, coefficients not computed"]
+evidence = ["notes/core-48.md", "tests/test_core_fortyeight.py::test_r832_vacuum_v9_flat_to_order_7"]
+
+[[result]]
+id = "R834"
+title = "Up-type Yukawas of P47 at the renormalisable level: two disjoint blocks. theta^3 theta^3 U2: the two plane-1 copies (origin #47, symmetric orbit combination #48) of the theta^3 10b at plane-3 point (0, 0) couple diagonally to the U2 5b (o-o and n-n allowed, o-n forbidden by the plane-1 rule); theta^3 leaves plane 2 untwisted (N = 2 subsector), U2 is the internal component of the 6D vector, so the coefficient is g times the Clebsch, local and moduli independent, and equal for both copies (<n n U> = (1/3) sum_i <f_i f_i U>): Yukawa matrix g 1_2, an exact top-charm degeneracy in the minimal vacuum (as R753) if H_u contains the U2 5b. In the extended vacua the theta^3 10 (#54) pairs with one combination of #47, #48 (order 6 in V12, 8 in V9) and the other keeps the coupling g: one heavy top with y_t = g. theta theta theta^4: Z3 plane-2 rule j1 + j2 + j3 = 0 mod 3 (diagonal unsuppressed, all-different ~ exp(-c T2)); down type theta theta^2 theta^3 couples only the theta^3 10b to the theta 5 families"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R823", "R830", "R832"]
+assumptions = ["selection rules checked by code; the coefficient g and the equality of the two copies are CFT arguments (locality of the twisted-twisted-untwisted coupling with U along the fixed torus), not explicit correlators", "Z3 suppression form from the literature on Z_N Yukawa couplings (Casas-Gomez-Munoz; Burwick-Kaiser-Muller), not re-read this session"]
+evidence = ["notes/core-48.md", "tests/test_core_fortyeight.py::test_r831_minimal_vacuum_masses_and_up_texture"]
+
+[[result]]
+id = "R835"
+title = "Verdict on the P47 vacuum: the minimal vacuum (diagonal + 24 direction + FI singlet) is exactly flat but leaves 9 (5 + 5b), 3 (10 + 10b) and the adjoint (8,1) + (1,3) massless to all orders and has an exact top-charm degeneracy; extended vacua give masses to all vector-like pairs (V9: F-flat through order 7, 5-pairs by order 6, 10-pairs at order 8 where F-flatness fails), but the pairs sit below M_X (~eps^4-eps^6 M_string), the adjoint stays massless in every term-by-term flat vacuum, and doublet-triplet splitting needs a tuning; so P47 does not yet give a vacuum with SUSY unification. The same minimal-vacuum pattern holds in all 160 three-family variants of core-47 (all vevs R2 = 0, no F-terms, 12 light pairs, one o/n top degeneracy; 152 with +3 and 8 with -3 families): the failure is generic to the class"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R830", "R831", "R832", "R833", "R834", "R826"]
+assumptions = ["variant comparison only in the minimal vacuum (up to 3 FI singlets), not in extended vacua", "balanced (non term-by-term) F-flat vacua not explored; the adjoint-mass statement holds to the order checked", "no spacetime-SUSY-free alternative studied (R824 already excludes it at one loop)"]
+evidence = ["notes/core-48.md", "scripts/core48_variants.py", "tests/test_core_fortyeight.py::test_r831_minimal_vacuum_masses_and_up_texture"]

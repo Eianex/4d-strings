@@ -4,6 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (vigésima segunda entrada) · Núcleo, parte 48: el vacío de P47 todavía no funciona
+
+- **R830** (*comprobado por código*). Vevs diagonales del plano 3 más el singlete FI (θ³): D-plano con todos los U(1) y **F-plano a todos
+  los órdenes** (todos los campos con vev tienen carga R del plano 2 nula). Efecto secundario: el cociente v₂/v₃ (la dirección del 24)
+  es un modulus plano.
+- **R831–R832** (*reglas de selección, comprobado por código; vacíos extendidos con búsqueda MILP*). En el vacío mínimo solo 11 de los
+  23 pares vectoriales ganan masa (cúbica); 9 (5 + 5̄), 3 (10 + 1̄0) y el octete y triplete adjuntos quedan sin masa a todos los órdenes, y
+  la unificación SUSY de R824 falla. Con vevs extra de singletes: V9 es F-plano hasta orden 7 y da masa a los 20 (5 + 5̄) a orden 6, pero
+  los (10 + 1̄0) solo a orden 8; con F-planitud y masas hasta orden 6, lo máximo es 20–21 de 23 (cota dual). Esas masas,
+  ε⁴–ε⁶ M_cuerda ≈ 10¹¹–10¹⁵ GeV, quedan por debajo de M_X. **El adjunto no gana masa en ningún vacío F-plano término a término.**
+- **R833** (*reglas de selección*). **Doblete–triplete: no.** En cada par, la masa del doblete es la del triplete con v₃ → v₂: mismo
+  rango genérico. Hace falta ajuste fino o v₂ ≪ v₃.
+- **R834** (*argumentos de CFT; reglas comprobadas por código*). θ³θ³U2 tiene coeficiente g, independiente de los moduli, y matriz
+  g·𝟙: degeneración top–charm exacta en el vacío mínimo; en los vacíos extendidos queda un solo top pesado con y_t = g.
+- **R835** (*comprobado por código*). Las 160 variantes muestran el mismo patrón: el problema es de toda la clase.
+- **Siguiente.** Buscar vacíos F-planos por cancelación entre varios términos (no término a término) que den masa al adjunto cerca de
+  6·10¹⁵ GeV.
+
 ## 17 de diciembre de 2026 (vigésima primera entrada) · Núcleo, parte 49: las 160 variantes son un solo modelo, P47; sin SUSY solo con un quark vectorial ligero
 
 - **R840** (*comprobado por código, por invariantes*). Las 160 variantes de tres familias tienen la misma huella espectral y caen en una

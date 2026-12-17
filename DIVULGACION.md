@@ -1,6 +1,24 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, vigésima primera entrada): las 160 variantes eran el mismo modelo, y una predicción sin supersimetría
+## Lo último (17 de diciembre, vigésima segunda entrada): P47 tiene vacío estable, pero todavía no el bueno
+
+El **vacío** es el estado de mínima energía del universo: qué campos toman un valor de fondo (como el Higgs). En la cuerda tiene que
+cumplir unas condiciones de equilibrio ("planitud"): si no, el universo rodaría hacia otro estado.
+
+**Lo que funciona** (*comprobado por código*). El vacío más sencillo de P47 es perfectamente estable, a todos los órdenes. Y el acoplo
+del top resulta valer exactamente g, la intensidad de las fuerzas en la cuerda.
+
+**Lo que no funciona todavía.** En ese vacío, muchas de las partículas "espejo" se quedan sin masa, y eso estropea la unificación de las
+fuerzas. Añadiendo más campos de fondo se consigue dar masa a casi todas (20 o 21 de 23), pero:
+
+- quedan algo más ligeras de lo necesario (10¹¹–10¹⁵ GeV en vez de 10¹⁶);
+- el campo que rompe el SU(5) no gana masa en ningún vacío de los que sabemos construir;
+- y el Higgs ligero sigue viniendo con su compañero con color (el problema doblete–triplete), salvo con un ajuste fino.
+
+**Lo que sigue** (*idea por comprobar*). Hemos buscado vacíos donde cada término se anula por separado. Hay otros donde varios términos se
+cancelan entre sí, más difíciles de encontrar, y ahí el campo que rompe el SU(5) sí podría ganar masa.
+
+## 17 de diciembre (vigésima primera entrada): las 160 variantes eran el mismo modelo, y una predicción sin supersimetría
 
 **Sorpresa** (*comprobado por código*). Las 160 variantes con tres familias resultaron ser **el mismo modelo, P47**, escrito de 160
 maneras distintas (como el mismo cubo de Rubik visto desde distintos lados). Es buena señal: no hay que elegir entre muchos, el

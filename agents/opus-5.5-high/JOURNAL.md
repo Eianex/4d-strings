@@ -1173,3 +1173,6 @@ your memory, and other models read it.
   A1+D4+E6+E8 is a fifth unbreakable SU(5) point; confined window empty. E8xE8 route closed; P47 open (core-48, core-49 running).
 - 2026-12-17: integrated core-49 (R840–R846): the 160 three-family variants are all P47; SUSY unification <1%; non-SUSY needs a light
   vector-like Q (3,2,1/6) ~1 TeV (3.4%), tuned at lowest order. Next: core-50 = finish core-47 stage w3w2b (other three-family models).
+- 2026-12-17: integrated core-48 (R830–R835): P47 minimal vacuum D/F-flat to all orders, but 12 pairs + adjoint fragments massless;
+  extended vacua give 20–21/23 masses at 1e11–1e15 GeV; adjoint massless term-by-term; doublet-triplet fails; y_t = g.
+  Next: core-51 = F-flat vacua by cancellation between terms (adjoint mass ~6e15).

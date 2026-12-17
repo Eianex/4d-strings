@@ -8648,3 +8648,87 @@ date = "2026-12-17"
 depends_on = ["R1232"]
 assumptions = ["the type (4,2,1) of the induced order-3 action on Y follows from tracking fixed points, not from a reference; Hodge count by the standard twisted-sector rules for A2 curves and C^3/Z3(1,1,1) points; physics (spectrum, bundles) not computed"]
 evidence = ["tests/test_front_b4.py::test_borcea_voisin_cy3", "lean:FourDStrings.FrontB4.borcea_voisin_hodge", "notes/front-b-4.md"]
+
+[[result]]
+id = "R1240"
+title = "Front B-5: integral model of the twin on H^2(K3, Z) = U + U^2 + E8(-1)^2: sigma = id + R + beta, R an order-3 isometry of U^2 = A2 + A2(-1) (glued) carrying Omega, beta(x, y) = (g y, g x) with g = s1 s3 s5 s6 in W(E8); sigma^3 = the E8 swap (Morrison/van Geemen-Sarti Nikulin form); traces 24, 2, 6, 8 on H*; invariant lattices U + A2(-2)^2 (sigma, disc 144), U + A2(-1)^4 (sigma^2, disc 3^4 = Artebani-Sarti N(4,2)), U^3 + E8(-2) (sigma^3, disc 2^8), exactly those of the elliptic surface; T = rho3-part has rank 8, signature (2, 6), disc 144; Omega lies in a rho3 block, the rho6 blocks are algebraic"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1232"]
+assumptions = ["the model is one integral realisation with the geometric invariant lattices of sigma, sigma^2, sigma^3; uniqueness of the integral conjugacy class is not proved; the geometric invariant lattices follow from the fibre structure (no torsion sections, MW has no sigma^2-invariants)"]
+evidence = ["tests/test_front_b5.py::test_integral_model_is_an_isometry_of_the_k3_lattice", "tests/test_front_b5.py::test_integral_model_has_the_twin_class_and_lattices", "lean:FourDStrings.FrontB5.u2_rotation", "lean:FourDStrings.FrontB5.u2_rotation_no_fixed", "arXiv:math/0602015", "arXiv:0801.3101", "notes/front-b-5.md"]
+
+[[result]]
+id = "R1241"
+title = "Front B-5: on y^2 = x^3 + q^2 h (q = (t^2-a)(t^2-b), h = (t^2-c)(t^2-d)) the sections P = (r q, q(A t^2 + B)), r^3 = R, exist for both roots R of a quadratic; Shioda heights (IV fibres: contr 2/3, 1/3) give two orthogonal Z[zeta6]-orbits, MWL = A2*(2)^2 of det 16/9, so NS has rank 14 and |disc NS| = 3^4 * 16/9 = 144 = |disc T| of the integral model: the rho6 blocks of the twin are Mordell-Weil sections"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1240"]
+assumptions = ["heights evaluated on one seeded random member at 50 digits; that these sections generate the full MW group is inferred from the discriminant match with the model, not proved"]
+evidence = ["tests/test_front_b5.py::test_mordell_weil_lattice_matches_the_model", "lean:FourDStrings.FrontB5.mordell_weil_disc", "arXiv:0907.0298", "notes/front-b-5.md"]
+
+[[result]]
+id = "R1242"
+title = "Front B-5: the twin as an asymmetric orbifold of the heterotic Narain lattice H* + Gamma_{2,2}(hex) passes every known one-loop condition: vacuum level matching (R1234), N_k p^2/2 in Z on the twisted momentum lattices I_k^*, p.sigma^3 p even on Gamma (so by Harvey-Moore 6.4 a lift of order 6 is consistent with modular covariance), and integer twisted degeneracies sqrt(det'(1-theta)/|I*/I|) = 9, 9, 1, 9, 9 for sigma^1..5"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1234", "R1240"]
+assumptions = ["the full good-q-expansion (non-negative integer projected multiplicities in every sector) is not computed; the full set of orbifold consistency conditions is not known (Harvey-Moore 2.7); the degeneracy formula is the standard S-transform of Z(1, theta), checked on T^4/Z2 and T^2/Z3"]
+evidence = ["tests/test_front_b5.py::test_asymmetric_orbifold_nsv_conditions", "lean:FourDStrings.FrontB5.nsv_degeneracies", "arXiv:1707.08888", "notes/front-b-5.md"]
+
+[[result]]
+id = "R1243"
+title = "Front B-5: the 24 families are the 24 of K3: Z -> P^1 = E/Z3 has three special fibres, each with chi = 24 (free part 6 + A2 chains 6 + 0 + four P^2's 12), so chi(Z) = chi(P^1) chi(K3) = 48 and net families = chi(K3); by sectors h11 = 35, h21 = 11 and 24 = 6 (bulk: untwisted + sigma^3) + 3 x 6 (localized at the three fixed points of the 1/3-rotated plane E, the plane that level matching demands)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1236"]
+assumptions = ["Batyrev/DHVW sector rules with ages; the sigma-action on fixed components (orbits of the Nikulin points, invariance of dt/y' on C1) computed by hand from the explicit equations; standard embedding"]
+evidence = ["tests/test_front_b5.py::test_families_split_and_fibration", "lean:FourDStrings.FrontB5.family_sectors", "lean:FourDStrings.FrontB5.special_fibre_euler", "lean:FourDStrings.FrontB5.fibration_euler", "notes/front-b-5.md"]
+
+[[result]]
+id = "R1244"
+title = "Front B-5: the residual Z3 of Z (translations of E by rho-fixed points, permuting the three special fibres) has trace 6 on the families (stringy fixed-point count = sector split), so the families are 12 + 6w + 6wbar, the same Z3-module as the 24 strands under 6A^2 = 3A = 1^6 3^6; the 18 localized families form 6 triplets (Delta(54)-type, as in heterotic T^2/Z3 orbifolds without Wilson lines); 24 = 3 x 8 with 8 = cycles of 6A is arithmetic only (holds for traces (2, 6) only)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1243"]
+assumptions = ["equality of characters, not a natural isomorphism; the full Delta(54) needs the orbifold selection rules and an S3 relabelling symmetry, only the translation Z3 is checked on the smooth Z"]
+evidence = ["tests/test_front_b5.py::test_translation_character_is_3a", "tests/test_front_b5.py::test_three_times_eight_is_arithmetic_only", "lean:FourDStrings.FrontB5.translation_character", "arXiv:hep-ph/0611020", "notes/front-b-5.md"]
+
+[[result]]
+id = "R1245"
+title = "Front B-5 dead ends for 3 families: (a) no free quotient of Z preserving the K3 fibration exists (a free K3 automorphism is an Enriques involution; every automorphism fixing a special base point has a fixed point on the A2 chain over C0; base actions must then be 3-cycles whose fixed fibres are smooth K3s), and 3 families would need |G| = 8 anyway; (b) Z is simply connected (Armstrong), so there are no geometric Wilson lines, and Wilson lines on E would only break the triplet structure"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1243"]
+assumptions = ["the group action preserves the K3 fibration and is holomorphic; the component structure of the special fibres as computed in R1243"]
+evidence = ["lean:FourDStrings.FrontB5.free_k3_quotient", "lean:FourDStrings.FrontB5.three_families_needs_eight", "notes/front-b-5.md"]
+
+[[result]]
+id = "R1246"
+title = "Front B-5 target (idea): exactly 3 families in the most symmetric way = one triplet of the translation Z3 (character (3, 0, 0)): a bundle V on Z with c3(V) = 6, no net bulk chirality and net 1 per fixed point of E; a bundle pulled back from Y has zero bulk index, so the question is whether a Z3-equivariant bundle on the K3 Y gives local index 1 at each fixed point; 24 stays the natural standard-embedding answer (open question, not a flaw)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1243", "R1244"]
+assumptions = ["no bundle constructed; anomaly cancellation and stability not checked"]
+evidence = ["notes/front-b-5.md"]

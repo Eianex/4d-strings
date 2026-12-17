@@ -41,7 +41,7 @@ los Yukawas.
 | R1433 | sobre los 3 puntos fijos: S₃_perm y ℤ₃_ω triviales; s_α y CP actúan como −1 (Δ(54)) | código |
 | R1434 | el grupo de sabor completo y la comparación con la fenomenología | argumento físico |
 | R1435 | modelo Z6-I en N(E₆⁴) con K = A₂: consistente; D₁ = 12 (I) y 6 (IV) | código |
-| R1436 | el sector ⅙ del modelo Z6-I es quiral y nadie puede cancelarlo | código (rápida: muestra; lenta: todo) |
+| R1436 | el sector ⅙ del modelo Z6-I es quiral y nadie puede cancelarlo (I: todas las clases; IV: 72 de 80) | código (rápida: muestra; lenta: todo) |
 | R1437 | respuesta: ½ + ⅓ + ⅙ = 1 la elige Leech, no la física del sector ⅙ | argumento físico sobre piezas comprobadas |
 
 ## 1. Lo básico
@@ -217,9 +217,11 @@ Por ejemplo, para I: D₁² = 3888/27 = 144, así que D₁ = 12 = 3 · 4. Para I
 sin masa tienen una sola helicidad, mientras que en Z6-II tienen las dos). Así que, en principio, el
 sector 2 podría cancelar la quiralidad del sector ⅙. Lo comprobamos directamente. Para cada clase quiral
 calculamos las cargas invariantes de **todos** los estados sin masa de los sectores 0, 2 y 3, con
-cualquier nivel de osciladores, y sus opuestas. **Ninguna coincide con las cargas sin pareja del sector
-⅙.** Así que la quiralidad neta en cada una de esas cargas es D₁ (12 o 6), y nadie la cancela.
-*(Código: dos clases en la prueba rápida, las 216 + 80 en la lenta.)*
+cualquier nivel de osciladores, y sus opuestas. **En las 216 clases de I y en las 72 clases de IV con 6 cargas sin
+pareja, ninguna coincide con las cargas sin pareja del sector ⅙.** Así que la quiralidad neta en cada
+una de esas cargas es D₁ (12 o 6), y nadie la cancela. En las 8 clases de IV con 9 cargas sin pareja,
+las 9 aparecen también en otros sectores: esta prueba no decide si allí se cancelan (queda abierto).
+*(Código: dos clases en la prueba rápida, todas en la lenta.)*
 
 ## 8. R1437: la respuesta a la pregunta 2
 

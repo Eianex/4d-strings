@@ -10630,7 +10630,7 @@ evidence = ["tests/test_front_b19.py::test_r1435_z6i_model_element_i", "tests/te
 
 [[result]]
 id = "R1436"
-title = "Front B-19: the Z6-I models of R1435 are chiral and carry the 3. In 216 of the 252 shift cosets of element I the 1/6 sector has 3 unpaired invariant charges (D_1 = 12 = 3 x 4 states each), and in 80 of the 90 cosets of IV it has 6 or 9 (D_1 = 6 = 3 x 2). No massless state of sectors 0, 2 or 3 (any oscillator level) carries one of these charges with either sign, so no other sector can cancel their chirality, although the Z6-I sector 2 is itself chiral (one Ramond helicity, unlike Z6-II)"
+title = "Front B-19: the Z6-I models of R1435 are chiral and carry the 3. In 216 of the 252 shift cosets of element I the 1/6 sector has 3 unpaired invariant charges (D_1 = 12 = 3 x 4 states each), and in 80 of the 90 cosets of IV it has 6 or 9 (D_1 = 6 = 3 x 2). For all 216 cosets of I and the 72 cosets of IV with 6 unpaired charges, no massless state of sectors 0, 2 or 3 (any oscillator level) carries one of these charges with either sign, so no other sector can cancel their chirality; in the 8 cosets of IV with 9 unpaired charges all 9 also occur in other sectors and the net chirality is not decided by this test, although the Z6-I sector 2 is itself chiral (one Ramond helicity, unlike Z6-II)"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"

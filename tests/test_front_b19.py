@@ -3,6 +3,7 @@
 protection survey of the two Z6-I classes (all 216 + 80 chiral shift cosets, about 10 min) needs
 STRINGS4D_SLOW=1."""
 import os
+from collections import Counter
 from fractions import Fraction
 
 import pytest
@@ -133,12 +134,13 @@ def test_r1436_chirality_protected_sample():
 
 @SLOW
 def test_r1436_chirality_protected_all_cosets():
-    for el, expected in (("I", {3}), ("IV", {6, 9})):
+    # element I: all 216 chiral cosets protected; element IV: the 72 cosets with 6 unpaired
+    # charges are protected, the 8 with 9 are not decided (all 9 charges also occur elsewhere)
+    for el, expected in (("I", {(3, 0): 216}), ("IV", {(6, 0): 72, (9, 9): 8})):
         m = f.z6i_model(el)
-        sizes = set()
+        seen = Counter()
         for a in zc.shift_cosets(m).values():
             unp, clash = f.protected_chirality(m, a)
             if unp:
-                assert clash == 0
-                sizes.add(unp)
-        assert sizes == expected
+                seen[(unp, clash)] += 1
+        assert seen == expected

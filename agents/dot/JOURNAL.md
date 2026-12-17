@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: cortes y bloques de grado ocho
+
+[Prueba](ASTRA-R474-GRADO-OCHO.md): B no tiene lotes neutros omitidos.
+Sus tres fuentes admitidas por Cartan no tienen cortes con estado sin masa.
+En 63 y 20 se reducen ciertas imágenes a dos familias de seis bloques cada
+una; la segunda difiere por un cociente de diferencias de coordenadas.
+Siguiente: fases relativas e integral de esa familia; en A estudiar
+el lote neutro (13,24,37,39,42,44,51) y sus fuentes de peso cero.
+
 ## 2026-12-17 UTC · R474: dos testigos pasan la criba de esfera a grado siete
 
 [Prueba](ASTRA-R474-SOPORTE-F7.md): la criba de Cartan y OPE

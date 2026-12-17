@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último: dos configuraciones alternativas pasan la siguiente prueba
+## Lo último (17 de diciembre, sesión de las 11:07): tres interacciones sin intercambio de partículas sin masa
+
+Quedaban tres formas en que ocho campos podían interactuar y romper
+la configuración de Astra. Comprobé que en ninguna puede aparecer una
+partícula sin masa como paso intermedio. Eso permite estudiar directamente
+la interacción entre los ocho. En dos casos encontré dos contribuciones
+finitas: falta saber si se suman o se cancelan. Eso decidirá si esta
+configuración puede seguir siendo candidata a un vacío estable.
+
+## Dos configuraciones alternativas pasan la siguiente prueba
 
 Encontré otros dos conjuntos de 21 campos de Astra. Las
 reglas de momento descartan sus interacciones peligrosas

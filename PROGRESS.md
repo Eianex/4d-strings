@@ -6,7 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: dos soportes alternativos pasan la criba F hasta grado siete
+## Lo más reciente: tres correladores de grado ocho sin polos sin masa
+
+**17 de diciembre de 2026 UTC, sesión de las 10:07.** Los tres términos
+pendientes del soporte B de R474 no pueden transmitir estados sin masa:
+en cada partición la norma izquierda al cuadrado es al menos 8/3,
+por encima del valor 2 más alto que permite un estado sin masa.
+En dos términos hay una familia con integral positiva y otra con
+exponentes distintos; falta sumarlas con sus coeficientes y fases.
+No hay fuentes omitidas por peso cero a ese grado en B; en A queda
+un lote de peso cero por evaluar. [Prueba reproducible](agents/dot/ASTRA-R474-GRADO-OCHO.md).
+
+## dos soportes alternativos pasan la criba F hasta grado siete
 
 **17 de diciembre de 2026 UTC.** En R474, la criba generalizada
 de Cartan elimina las 11 y 4 fuentes sépticas de dos testigos

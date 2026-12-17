@@ -5472,6 +5472,7 @@ reason = "the full Z6-I census (R674) has two su(7)_1 classes with Q + u^c floor
 depends_on = ["R664"]
 assumptions = ["budget k_Y <= 1.7", "Z6-I sampled at 2 points only (census beyond the core-22 bounds not computed)", "the 5/3 point still lacks a vacuum breaking su(6) to the SM"]
 evidence = ["notes/core-34.md"]
+
 [[result]]
 id = "R640"
 title = "Copy-1 lemma: on all 1098 unprotected y > 0 three-family pairs the kernel of the three Q conditions has zero copy-1 projection, so the copy-1 part of every three-family hypercharge is fixed and its share of k_Y is exactly 1/3; with R530 the hidden share k_Y - 1/3 is >= 5/3 on all pairs (equality at k_Y = 2), a fortiori under full-group pairing"
@@ -5653,6 +5654,7 @@ date = "2026-12-17"
 depends_on = ["R691", "R693"]
 assumptions = ["one loop, leading log, su(6) breaking threshold at a single scale v", "MSSM (or SM) content below v; the 4 x (5 + 5bar) extras of R682 heavy", "net chiral content only for b_6 (massless vector-like pairs would raise it)", "the existence of a D- and F-flat su(6)_1 -> SM vacuum at v ~ 0.03 M_string is NOT shown (core-32)"]
 evidence = ["tests/test_astra_line23.py::test_r694_su6_breaking_scale", "tests/test_astra_line23.py::test_frozen_analysis_matches", "notes/astra-line23.md"]
+
 [[result]]
 id = "R620"
 title = "u^c-filter sweep of every computable level-1-colour point: the balanced-form points E6^2+E7, D4+E7+E8, A2^2+D4+E6+E8, A2+D4+E6+E8, D4+E8^2 (A1+D4+E6+E8: chi-free method fails) and 36 Z6-II classes of R541, every Weyl-inequivalent level-1 colour A2 and long su(2)_L root, direct and CP-conjugate readings (606 readings): 111 fail the 3 u^c filter (> 1.7); of the rest, the only 3-family floors <= 1.7 are 5/3 at the four su(6)_1 readings of R621; 456 admit no 3-family hypercharge at all, 20 searches stopped at 300 s / 200000 nodes"
@@ -5726,6 +5728,7 @@ date = "2026-12-17"
 depends_on = ["R520"]
 assumptions = ["chi-free spectrum of core-30 (core30_trinification.json)"]
 evidence = ["notes/core-32.md", "tests/test_core_thirtytwo.py::test_r625_su6_net_content", "tests/test_core_thirtytwo.py::test_r621_spectrum_anomaly_free"]
+
 [[result]]
 id = "R670"
 title = "D4+E7+E8 point with the untwisted planes: the rebuilt chi-free spectrum is identical to core30_trinification.json (untwisted planes 68 + 71 + 63, every untwisted weight once per plane); the exact untwisted cubic B(X1,[X2,X3]) of the left current algebra (invariance checked to 8e-15), normalised frame-independently with the dual states of weight -w, is non-zero on all 528 U1 U2 U3 triples with weights summing to zero, |y|/g in {1/sqrt3, sqrt(2/3), 1, 2/sqrt3}"
@@ -5912,6 +5915,7 @@ date = "2026-12-17"
 depends_on = ["R702", "R694"]
 assumptions = ["one Higgs doublet, no light extras below v", "only primes 2 and 3"]
 evidence = ["tests/test_astra_line24.py::test_r704_no_susy", "notes/astra-line24.md"]
+
 [[result]]
 id = "R730"
 title = "Hypercharge ladder with confined fractional charges: Gamma even self-dual, colour + su(2)_L a root sublattice S = A2 + A1, hidden level-1 root sublattice H (S + H primitive), Y left-moving and orthogonal to S + H. If some centre class c of H*/H compensates every fractional charge (Y.x + t/3 + d/2 + <c, x> in Z for all x in Gamma), then h_J = 1/3 + 1/4 + h_c + k_Y/4 is an integer (h_c = mu(c)/2, the weight of the hidden simple current), so k_Y = k_min(h_c) + 4m with k_min the smallest positive number = -7/3 - 4 h_c mod 4. Examples: c = 0 gives 5/3 (R720); su(2) 2/3, su(3) 1/3, su(4) fundamental 1/6, su(4) 6 11/3, su(6) 4, 3, 8/3, so(2n) vector 11/3, so(10)/so(14)/so(16) spinors 19/6, 13/6, 5/3, E6 3, E7 8/3; products add h. The minimum is reached by v in Gamma of norm 7/6 + mu(c) + |Y|^2, a root (gauge boson joining colour, su(2)_L and H: GUT-like) iff mu(c) < 5/6"
@@ -5995,6 +5999,7 @@ date = "2026-12-17"
 depends_on = ["R730", "R731", "R734", "R530", "R600", "R674"]
 assumptions = ["as R734 (massless-state quantisation, chi-free spectra, R620 family convention)", "only the colour / su(2)_L embeddings of the core-32 readings that reached 5/3", "D4 + E8^2 and A2^2 + D4 + E6 + E8 searched with cap 1.7, A2 + D4 + E6 + E8 with cap 6"]
 evidence = ["notes/core-38.md", "tests/test_core_thirtyeight.py::test_r735_balanced_points", "tests/data/core38_confined.json"]
+
 [[result]]
 id = "R710"
 title = "At the four k_Y = 5/3 points (D4+E7+E8, A2+D4+E6+E8, A2^2+D4+E6+E8, D4+E8^2) the su(6)_1 lies in an E8 component of Gamma_L; E8 is unimodular so Gamma = E8 + E8^perp, and sigma-hat acts on that e8 as an inner automorphism: traces (0, -4, 24, -4, 0), the unique order-6 Kac class s_2 = s_7 = 1 (su(3) + su(6) + u(1)); at D4+E8^2 this is the E8 of the SM su(6) (core-32 factor 1, paired with the su(3)_1 in untwisted states); the other E8 there (spectator su(6), core-32 factor 0) is the class s_3 = s_8 = 1 (traces 1, 5, -8, 5, 1; su(2)^2 + su(6) + u(1)); the roots of the SM E8s have no B1 or B2 component, and all E8 roots are orthogonal to the fixed sublattice of sigma"
@@ -6060,6 +6065,7 @@ date = "2026-12-17"
 depends_on = ["R622", "R711", "R712", "R713"]
 assumptions = ["as R711-R713", "non-perturbative breaking (gaugino condensation, strong coupling) not considered"]
 evidence = ["notes/core-36.md"]
+
 [[result]]
 id = "R750"
 title = "At the su(6)_1 k_Y = 5/3 point all 238 SM-singlet Y = 0 weights have zero Dynkin labels on the su(5) (nodes 0-3) of su(6)_1, and Y = 2/3 a_0 + 1/3 a_1 + a_2 + 1/2 a_3 exactly on all 403 states: SU(5) is an exact gauge symmetry of every vacuum made of field vevs; matter = T (10, family singlet, plane 1) + T_a (10, family triplet, plane 2) + Tbar (10bar, plane 1) + ten 5 + thirteen 5bar in complete SU(5) x SU(3)_family multiplets"
@@ -6135,6 +6141,7 @@ assumptions = ["tropical model of R753 with u^c_1 removed by hand (the Wilson li
 evidence = ["notes/core-40.md", "tests/test_core_forty.py::test_r755_split_ten_gives_rank_one"]
 superseded_by = "R956"
 reason = "restated under the literature-rule brackets: the verdict holds (SU(5) unbreakable by any rule, R951; top-charm degeneracy robust because mu_0 = Tbar T needs degree >= 5 with H-momentum alone, R952; textures as before, R954); see R956"
+
 [[result]]
 id = "R760"
 title = "None of the six R714 Wilson lines of the spectator E8 of D4+E8^2 (u = a + m, a = sum f_i omega_i, a^2 = 2 mod p) is realised by a single sigma-stable isotropic translation: m must lie in the lambda-eigenspace of sigma on M / p M (M = E8_s^perp; lambda = 1 for p = 2, dim 2; lambda = -1 for p = 3, dim 6), where m^2 takes only the values 0 mod 4 (p = 2) and 0, 2 mod 3 (p = 3), never the needed -a^2 (2 mod 4, 1 mod 3)"
@@ -6261,6 +6268,7 @@ date = "2026-12-17"
 depends_on = ["R771", "R772", "R773", "R774"]
 assumptions = ["the computed points only (census frozen points, balanced points); diagonal, permutation-orbifold and Gepner su(3)_k points not built"]
 evidence = ["notes/core-42.md", "tests/test_core_fortytwo.py::test_r772_scan_summary", "tests/test_core_fortytwo.py::test_r774_couplings_level3"]
+
 [[result]]
 id = "R740"
 title = "Z6-II census completion, spectra: a frame whose projection phase is not a sixth root of unity raised an assertion that stopped core-32's frame loop (9 classes); skipped as an inconsistent frame it gives spectra for c49 (frame (0, 6), as core-29), c65, c67, c69, c73, c96 (0, 4), c99 (0, 5); 42 of the 47 classes core-32 left are built; c107 (no diagram choice gives an integral Phi) and c70, c87, c88, c89, c101 (no consistent frame among the first 40) remain without spectrum"
@@ -6315,6 +6323,7 @@ date = "2026-12-17"
 depends_on = ["R620", "R621", "R622", "R741", "R742"]
 assumptions = ["as R620 (one frame and one representative per class)", "c70, c87, c88, c89, c101, c107 and the balanced point A1 + D4 + E6 + E8 not covered"]
 evidence = ["notes/core-39.md", "tests/data/core39_census.json", "tests/test_core_thirtynine.py::test_r741_nothing_below_five_thirds"]
+
 [[result]]
 id = "R790"
 title = "Local swap lemma: in the E8 x E8 heterotic string, an orbifold element with a fixed point, rotation of even order n, right twist w = (n1, n2, n3)/n (sum n_i = 0) and gauge part sigma . exp(2 pi i u.J_diag) (sigma the E8 <-> E8 swap; every sigma . (inner) is conjugate to this) is level matched iff n (2 u^2 + 1 - w^2) is in 2Z, i.e. 2 (n u)^2 = S mod 4 with S = n1^2 + n2^2 + n3^2; the +1 is the sigma-twisted left vacuum 1/2 (eight antiperiodic bosons). Since n u is in E8, (n u)^2 is even, while S = 2 (n1^2 + n1 n2 + n2^2) = 2 mod 4 for every geometric supersymmetric twist (n1, n2 not both even). So the swap can never sit at a fixed point of a supersymmetric rotation (Z2 on T4, Z4, Z6-I, Z6-II and its theta^3, Z8-I/II, Z12-I/II tabulated)"
@@ -6518,6 +6527,7 @@ date = "2026-12-17"
 depends_on = ["R820", "R821", "R822", "R823", "R824", "R825"]
 assumptions = ["vector-like masses at or above M_X not computed", "F-flatness, Yukawa coefficients, doublet-triplet splitting open", "one-loop couplings without string thresholds"]
 evidence = ["notes/core-47.md", "tests/test_core_fortyseven.py::test_r825_three_family_point_without_15", "tests/test_core_fortyseven.py::test_r824_couplings"]
+
 [[result]]
 id = "R800"
 title = "Complete frame enumeration for 6A x Z6-II classes: every outer (diagram) automorphism class of g_L with an integral Phi (core-17 only tried -1 per factor, which misses D4 triality and the D_2n spinor swap) x every shift beta in (1/12 Z / Z)^r solving the root equations AND sigma'^6 = 1 on all of Gamma (b . s_6(p) + chi_6(p)/2 in Z), plus lattice level matching on the theta/theta^5 sectors (6 P^2/2 mod 1 constant on I_1* + w, constant = 6 E_R = 0 mod 1). Control: c96 reproduces core-39's spectrum (sectors 150/64/32/128/58). Frames with all twisted sectors empty pass core-32's three checks vacuously; every such frame met (c70, c87, c101) has a non-zero level constant (1/2 or 5/6), i.e. is not level matched"
@@ -6583,6 +6593,7 @@ date = "2026-12-17"
 depends_on = ["R801", "R802", "R804", "R731", "R734"]
 assumptions = ["as R620 and R800"]
 evidence = ["notes/core-45.md", "tests/data/core45.json", "tests/test_core_fortyfive.py::test_r805_new_spectra_no_window_point"]
+
 [[result]]
 id = "R840"
 title = "The 160 three-family Spin(32)/Z2 Z6-II level-2 SU(5) variants of R825 (stage w2sw2: spinorial W5 + integer W6, 14 shifts; 152 with +3 and 8 with -3 net families) are one model: (i) a relabelling-invariant fingerprint of the full massless spectrum (irreps of SU(5)_a x SU(5)_b x SU(3)_hid per sector with right movers, oscillators, |U(1) part|^2 and overlap with the anomalous direction) is identical for all 160; (ii) the coarse lattice invariant (columns (V_i, W5_i, W6_i) mod 1 up to coordinate permutations and sign flips, spinor shifts, origin change V -> V + n5 W5 + n6 W6 and the GL(2, Z2) basis change of (W5, W6)) has a single class; (iii) all ranking data (SU(5)_2 counts, charge audit, Yukawa patterns, vector-like content, cubic mass ranks, FI feasibility) coincide. The -3 models are the conjugate (CP) copies. P47 is a faithful representative; the ranking of the 160 is a 160-way tie"
@@ -6666,6 +6677,7 @@ date = "2026-12-17"
 depends_on = ["R840", "R841", "R842", "R844", "R845"]
 assumptions = ["one-loop running; string threshold corrections and two loops not included", "vacuum masses beyond cubic order estimated by SU(5)_a x SU(5)_b operators, not by string selection rules"]
 evidence = ["notes/core-49.md", "tests/test_core_fortynine.py::test_r844_multiplet_splitting_needed", "tests/test_core_fortynine.py::test_r845_vacuum_tied_masses"]
+
 [[result]]
 id = "R830"
 title = "The minimal vacuum of P47 is D-flat and F-flat to all orders: diagonal vevs <Phi> = <Phibar> = diag(v3, v3, v3, v2, v2) of the plane-3 bifundamental (SU(5)_2 for v3 = v2, SU(3) x SU(2) x U(1)_Y along the 24 direction) plus the theta^3 FI singlet S0 (weight -T/12, n = 12 in FI units). All vev fields have plane-2 H-momentum R2 = 0, so every monomial of vevs has Delta_2 = -1 with no field twisted in plane 2: forbidden by the H rule and by the discrete R rule (mod 3); W and all its derivatives vanish at the vacuum to all orders, and no X M term exists (X would need R2 = 1, i.e. U2, and the S0 charges cannot be compensated). The ratio v2/v3 is a flat modulus"
@@ -7069,6 +7081,7 @@ date = "2026-12-17"
 depends_on = ["R844", "R845", "R854", "R855"]
 assumptions = ["one-loop running, O(1) coefficients and the lowest-order mass operators of R845", "uniqueness statements hold within the R850-R853 ansatz and value sets only"]
 evidence = ["notes/core-50.md", "tests/test_core_fifty.py::test_r855_criteria_new_models", "src/strings4d/core_fifty.py"]
+
 [[result]]
 id = "R890"
 title = "N = 2 sectors of P47 (Z6-II, v = (1,2,-3)/6, W5, W6 in plane 3): the theory of <theta^2> (Z3, fixes plane 3, weight 1/2) has dim G_6D = 202 and 446 hypers, the theory of <theta^3> (Z2, fixes plane 2, weight 1/3, W5 and W6 discrete) has dim G_6D = 88 and 332 hypers: n_H - n_V = 244 in both (6D gravitational anomaly). Beta coefficients (Q.Q = k/2): SU(5)_a = SU(5)_b: b^<theta^2> = 6, split by Wilson-line momentum class chi = (0,0), (0,1/2), (1/2,0), (1/2,1/2) as -9, 13, 7, -5, and b^<theta^3> = 24; hidden SU(3): 6 (classes -5, 9, 11, -9) and 0. So b' = (3, 8) for each SU(5) and (3, 0) for the hidden SU(3): the Wilson lines make the classes non-universal between SU(5) and SU(3), but SU(5)_a and SU(5)_b are identical"
@@ -7212,6 +7225,7 @@ date = "2026-12-17"
 depends_on = ["R910", "R911", "R912", "R913", "R914", "R134"]
 assumptions = ["as R911-R913; frames mixing geometry and gauge at Wilson-line enhanced points not excluded"]
 evidence = ["notes/core-56.md", "tests/test_core_fiftysix.py"]
+
 [[result]]
 id = "R900"
 title = "Plane-2 R-charge census of P50a and P50b (core-51 plane2_r_sums generalised). P50a: 53 singlet vev candidates (theta, theta^2, theta^3, theta^4; no untwisted singlet; FI singlet S0 in theta, n(S0) = 12); with the repository H rule the singlet superpotential has cubic terms (10, all S0/theta theta theta^4 with two theta singlets, e.g. (4, 18, 83)), the plane-2 H-momentum sum stops being 1 at degree 5 (44 terms sum 0, 10 sum 2) and no R-charge of any kind exists at degree 6 (least-squares residual of N r = 1 over all singlets 0.47; 0.48 with the hidden doublets). P50b: cubics (4), sum 2 at degree 5 (2 terms), no R-charge at degree 6 (0.45). With the strict rule (Delta_2 = 0 mod 3) the plane-2 sum is exactly 1 on every term through degree 7 in both models (exact R-symmetry, as P47)"
@@ -7861,6 +7875,7 @@ date = "2026-12-17"
 depends_on = ["R960", "R961", "R962", "R963", "R964", "R965", "R925"]
 assumptions = ["as R963 and R965", "R960 is a necessary condition, so the negative verdict is robust to it"]
 evidence = ["notes/core-61.md", "tests/data/core61.json"]
+
 [[result]]
 id = "R1000"
 title = "Residual charges of P47 vacua to all orders (Dot's R474 method, made integral): the linear selection rules (gauge weights x 12, Z6, plane-2 and plane-3 space group, the three corrected R laws mod (6, 3, 2)) give a lattice; a mass term A B M with M ANY product of vevs needs chi(A) + chi(B) - target in the lattice spanned by the vev charges and the moduli. Minimal vacuum (Phi, Phibar, S0): exactly the 23 cubic 5 - 5b entries survive, rank 11, and no 10 - 10b entry (reproduces the all-order R831/R941 obstruction). V16: every one of the 460 doublet and 460 triplet 5 - 5b entries and the 18 entries of each of Q, U, E is allowed by the lattice: no residual continuous or discrete charge protects any state of V16. The off-diagonal top entry 47 48 4 is not forbidden by any linear charge either, so the top-charm degeneracy is not an exact symmetry"
@@ -8040,6 +8055,7 @@ date = "2026-12-17"
 depends_on = ["R990", "R991", "R992", "R993", "R994", "R995", "R996"]
 assumptions = ["the cheapest three-family Y is tested, not every Y", "capped searches open"]
 evidence = ["notes/core-64.md"]
+
 [[result]]
 id = "R1010"
 title = "core-66 (Astra's review of core-57/core-61): R134 needs ONE frame of the single Narain generator theta^ (internal left shape 2^2 3^2 6^2, P1 with trivial phase); core-57 additionally asked each of the 12 local shifts e(V_h.H), as automorphisms of the decompactified D16+ theory, to be 6A with an independent Spin(32)/Z2 conjugation; the 12 local twists theta^ e(V_h - V) are conjugate to theta^ in Aut(V_Gamma(A)) by fractional torus translations, so no separate common-frame condition exists and the Wilson-line relations are inside Gamma(A)"
@@ -8207,6 +8223,7 @@ date = "2026-12-17"
 depends_on = ["R1021", "R1022", "R1023", "R1024", "R1025"]
 assumptions = ["the hypotheses of R1021-R1024"]
 evidence = ["notes/core-67.md"]
+
 [[result]]
 id = "R1100"
 title = "Fermionic long string: d complex NS fermions permuted cyclically with the lift whose d-th power is -1 have KLT offsets (2k+1)/(2d) and vacuum energy -1/(24d), equal to a d-cycle of bosons; real NS fermions permuted like their bosonic partners (the lift that keeps T_F) give -1/(48 l) for odd l and +1/(24 l) for even l, so a superfield cycle gives -1/(16 l) (odd l) or exactly 0 (even l)"
@@ -8836,6 +8853,7 @@ date = "2026-12-17"
 depends_on = ["R980", "R981", "R982", "R983", "R984", "R985", "R986", "R925"]
 assumptions = ["as R983 and R986", "product frames only (R913 caveat)", "SU(5)-type or flipped hypercharge; confined-charge window and higher-level colour not searched"]
 evidence = ["tests/test_core_sixtythree.py::test_r985_summary", "notes/core-63.md"]
+
 [[result]]
 id = "R1240"
 title = "Front B-5: integral model of the twin on H^2(K3, Z) = U + U^2 + E8(-1)^2: sigma = id + R + beta, R an order-3 isometry of U^2 = A2 + A2(-1) (glued) carrying Omega, beta(x, y) = (g y, g x) with g = s1 s3 s5 s6 in W(E8); sigma^3 = the E8 swap (Morrison/van Geemen-Sarti Nikulin form); traces 24, 2, 6, 8 on H*; invariant lattices U + A2(-2)^2 (sigma, disc 144), U + A2(-1)^4 (sigma^2, disc 3^4 = Artebani-Sarti N(4,2)), U^3 + E8(-2) (sigma^3, disc 2^8), exactly those of the elliptic surface; T = rho3-part has rank 8, signature (2, 6), disc 144; Omega lies in a rho3 block, the rho6 blocks are algebraic"
@@ -9540,6 +9558,7 @@ date = "2026-12-17"
 depends_on = ["R1031", "R1032", "R1033", "R1036", "R1016", "R966"]
 assumptions = ["R1030 method assumptions", "twisted frames at outer points open for 69 models", "family count assumptions of R1036"]
 evidence = ["notes/core-68.md"]
+
 [[result]]
 id = "R1290"
 title = "Front B-10 Coxeter lemma: the right Z6-II rotation is the Coxeter element c of R = A2 + D4, and for a simply-laced root lattice (1 - c) Q* = Q ((1 - c) omega_i = s_1 ... s_{i-1} alpha_i, a unitriangular basis of Q). Hence det(1 - c) = |R*/R| = 12, the fixed points of c on the torus are exactly R*/R (isomorphic to L*/L by the gluing), and in the shift frame (left shift V, right c) D_1^2 = det(1 - c)/|L*/L| = 1 for every Niemeier lattice, plane and shift: D_1 no longer counts anything (D_2, D_3 = 1, 2 checked for N(A5^4 D4))"
@@ -9662,6 +9681,7 @@ date = "2026-12-17"
 depends_on = ["R1140", "R1131"]
 assumptions = ["shift-frame engine of front_a3 (exact input)", "level matching V^2 in Z/3 as in R1131 (checked by closure for every model)"]
 evidence = ["src/strings4d/front_a5.py", "tests/test_front_a5.py::test_r1141_family_s_diagonal", "tests/test_front_a5.py::test_r1141_family_s_d4_and_closure", "notes/front-a-5.md"]
+slow_evidence = ["tests/test_front_a5.py::test_r1141_family_s_d4_and_closure"]
 
 [[result]]
 id = "R1142"
@@ -9684,6 +9704,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1141"]
 evidence = ["tests/test_front_a5.py::test_r1143_three_quark_doublets", "notes/front-a-5.md"]
+slow_evidence = ["tests/test_front_a5.py::test_r1143_three_quark_doublets"]
 
 [[result]]
 id = "R1144"
@@ -9696,6 +9717,7 @@ date = "2026-12-17"
 depends_on = ["R1143"]
 assumptions = ["Y commutes with every unbroken non-abelian factor (no breaking of hidden groups)"]
 evidence = ["tests/test_front_a5.py::test_r1144_hypercharge_model_b", "notes/front-a-5.md"]
+slow_evidence = ["tests/test_front_a5.py::test_r1144_hypercharge_model_b"]
 
 [[result]]
 id = "R1145"
@@ -9708,6 +9730,7 @@ date = "2026-12-17"
 depends_on = ["R1144"]
 assumptions = ["the absence of a complete reading with k_Y < 25/3 is a conjecture (lepton search keeps the first consistent pairing)"]
 evidence = ["tests/test_front_a5.py::test_r1144_hypercharge_model_b", "lean:FourDStrings.FrontA5.model_b_numbers", "notes/front-a-5.md"]
+slow_evidence = ["tests/test_front_a5.py::test_r1144_hypercharge_model_b"]
 
 [[result]]
 id = "R1146"
@@ -9719,6 +9742,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1130"]
 evidence = ["tests/test_front_a5.py::test_r1146_weyl_lifts_never_level_matched", "tests/test_front_a5.py::test_r1146_weyl_family_empty", "lean:FourDStrings.FrontA5.weyl_lifts_not_level_matched", "notes/front-a-5.md"]
+slow_evidence = ["tests/test_front_a5.py::test_r1146_weyl_family_empty"]
 
 [[result]]
 id = "R1147"
@@ -9730,6 +9754,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1142", "R1143", "R1144", "R1145", "R1146"]
 evidence = ["notes/front-a-5.md"]
+
 [[result]]
 id = "R1300"
 title = "Front B-11 cohomological criterion for a free family Z3 (shift frame, any lattice): a lattice symmetry tau of order 3 with lambda = tau V - V in L commutes with the orbifold and acts on the theta^k momenta L* + kV by the affine map p -> tau p + k lambda; it has a fixed momentum iff k lambda is in (1 - tau) L*, i.e. iff the class of k lambda in H^1(Z3, L*) = ker(1 + tau + tau^2)/(1 - tau) L* vanishes. Since (1 - tau)(1 - tau^2) lambda = 3 lambda, the class is killed by 3: tau is never free on the sectors with 3 | k, and for 3 not dividing k it is free on one sector twisted in the 1/3 plane iff it is free on all four (k = 1, 2, 4, 5). Free means the twined trace Z(theta^k, tau) vanishes at every mass level"
@@ -10103,3 +10128,871 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1163", "R1165", "R1166"]
 evidence = ["notes/front-a-8.md"]
+
+[[result]]
+id = "R1400"
+title = "Front B-13: twisted sectors are the cusps of Gamma_0(N): for square-free N the cusp 1/c carries the g^c-twisted sector, its width N/c is the order of g^c (widths 1, 2, 3, 6 for N = 6, sum psi(6) = sigma(6) = 12), and the Atkin-Lehner involution W_Q sends the untwisted cusp to the order-Q sector while acting on cycle lengths by l -> lQ/gcd(l,Q)^2 (W_6: 1<->6, 2<->3; W_2: 1<->2, 3<->6; W_3: 1<->3, 2<->6). Hence eta_g is invariant under the whole Atkin-Lehner group (every twisted sector dual to the untwisted one) iff m_l is the same for every divisor l, i.e. m_l = 24/sigma(N) = D - 2: the divisor rule R001 follows from this one symmetry. The Atkin-Lehner group is transitive on the cusps iff N is square-free"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R001", "R1224"]
+assumptions = ["cusp <-> sector dictionary: a modular transformation with lower row (c, d) turns the g-twined trace into the g^c-twisted sector (standard orbifold convention, up to g -> g^-1); action of W_Q on eta(l tau) is the standard one for eta quotients (constant factors ignored); the code checks N built from 2 and 3 (N <= 72 for transitivity), the general statement has the elementary proof given in the note"]
+evidence = ["tests/test_front_b13.py::test_r1400_sectors_are_cusps_and_atkin_lehner_gives_the_divisor_rule", "notes/front-b-13.md"]
+
+[[result]]
+id = "R1401"
+title = "Front B-13: at order 6 the Fricke involution alone forces 6A and D = 4: balance m_1 = m_6, m_2 = m_3 with 24 strands reads 7 m_1 + 5 m_2 = 24, whose only non-negative solution is (2, 2), so the shape is 1^2 2^2 3^2 6^2 and D - 2 = m_1 = 2 (no all-powers condition, no Moebius inversion). Fricke does not choose N: among N <= 24 built from 2 and 3, Fricke-balanced shapes with a fixed strand exist for N = 2, 3, 4, 6, 8 (D - 2 = 8, 6, 2 or 4, 2, 2), and in this census Fricke balance equals full Atkin-Lehner invariance"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1400"]
+assumptions = ["'Fricke-invariant' read as the balance m_l = m_{N/l} of the eta product at level N (exact order N, at least one fixed strand); exhaustive enumeration"]
+evidence = ["tests/test_front_b13.py::test_r1401_fricke_alone_forces_6a_at_order_six", "notes/front-b-13.md"]
+
+[[result]]
+id = "R1402"
+title = "Front B-13 (physical meaning of Fricke for 6A): W_6 swaps the untwisted sector with the 1/6-twisted one and the 1/2-sector with the 1/3-sector; on strands it swaps the D - 2 spacetime strands (1-cycles) with the 6-cycles that close into long strings, so m_1 = m_6 says 'there are as many transverse dimensions as longest strings'. At theory level it is the self-duality of the orbifold: the plain 6A orbifold of the Leech theory gives the Leech theory back (leech-6a-orbifold O1-O3) and K3/Z6 resolves to K3 (R1220), which in CHL language is the Fricke S-duality S -> -1/(6S) of Persson-Volpato (in the type IIA frame, where S is the Kaehler modulus of T^2, a T-duality of the shifted circle; our reading). Fricke invariance by itself gives neither N = 6 (R1401) nor chirality: it only tests left movers, and the 4D CHL Z6 model is Fricke self-dual and non-chiral (N = 4, R1223); chirality comes from the right-moving twist (non-symplectic twin, R1232-R1234)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1400", "R1401", "R1220", "R1223", "R1224", "R1234"]
+assumptions = ["Persson-Volpato abstract read (self-duality under S -> -1/NS; N-modular electric lattice); the T-duality reading in the IIA frame is ours, the paper body was not re-read; 'orbifold gives the same theory' = self-duality is the standard orbifold/quantum-symmetry argument"]
+evidence = ["arXiv:1504.07260", "notes/front-b-13.md", "notes/leech-6a-orbifold.md"]
+
+[[result]]
+id = "R1403"
+title = "Front B-13: the fixed lattice Lambda^g of 6A in the Leech lattice is isometric to A2 (x) D4 (explicit isometry; det 1296 = 6^4, discriminant (Z/6)^4, theta 1 + 72 q^2 + 192 q^3 + 504 q^4 + ...) and is strongly 6-modular: sqrt(d) (Lambda^g)^{#d} = Lambda^g for d = 2, 3, 6 (L^{#d} = L* cap (1/d) L). In the tensor basis the partial dual at 3 is A2* (x) D4 and the one at 2 is A2 (x) D4*: W_3 is the 3-modularity of the A2 factor (sqrt(3) A2* = A2, i.e. multiplication by 1 - omega, whose kernel on R^2/A2 is the 3 fixed points of the 1/3-plane) and W_2 the 2-modularity of D4. This is the lattice form of Fricke: the charges of the 8 invariant currents are isometric to their duals rescaled by 6 (Persson-Volpato's 'N-modular electric lattice')"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1401"]
+assumptions = ["exact integer arithmetic on the Golay-code Leech lattice of strings4d.leech; isometries found by backtracking over norm-4 vectors and checked exactly"]
+evidence = ["tests/test_front_b13.py::test_r1403_fixed_lattice_is_strongly_six_modular_a2_tensor_d4", "notes/front-b-13.md"]
+
+[[result]]
+id = "R1404"
+title = "Front B-13 dead end: the family Z3 is not in the monomial centralizer of 6A acting on Lambda^g = A2 (x) D4. The 384 monomial elements eps_C p of Co0 commuting with g (|C_M24(g)| = 24, 16 g-stable Golay words) act on Lambda^g with orders 1, 2, 4 only, so the obvious candidate omega (x) 1 (rotation of the A2 factor) does not come from them; whether it extends to Co0 through non-monomial elements is open"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1403", "R1302"]
+assumptions = ["only the monomial subgroup 2^12:M24 of Co0 is scanned; the full centraliser of 6A in Co0 is not computed"]
+evidence = ["tests/test_front_b13.py::test_r1404_no_order_three_family_symmetry_in_the_monomial_centralizer", "notes/front-b-13.md"]
+
+[[result]]
+id = "R1405"
+title = "Front B-13: theta_{Lambda^g}(tau)/eta_g(tau) - 2 = f + 1/f - 12 with f = (eta(2tau)eta(3tau)/(eta(tau)eta(6tau)))^12, the hauptmodul of Gamma_0(6)+ (f + 1/f is invariant under W_2, W_3, W_6): q^-1 + 79 q + 352 q^2 + 1431 q^3 + ..., the McKay-Thompson series of the Monster class 6A (OEIS A007254). So the 6A-twined partition function of the 24 transverse bosons with their Leech momenta is the Monster 6A moonshine function plus the 2 fixed strands; equality checked to q^11, beyond the Sturm bound 4 of M_4(Gamma_0(6)) (both sides times eta_g)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1403"]
+assumptions = ["the trace of the standard lift on V_Lambda is theta_{Lambda^g}/eta_g (standard lifts act trivially on e^alpha, alpha fixed); theta_{Lambda^g} in M_4(Gamma_0(6)) by the standard theta theorem (level 6, square determinant); OEIS A007254 'McKay-Thompson series of class 6A for Monster' read on oeis.org 2026-12-17 (first 7 terms compared); the Atkin-Lehner invariance of f is checked numerically to 1e-30 at three points"]
+evidence = ["tests/test_front_b13.py::test_r1405_twined_leech_trace_is_the_monster_6a_hauptmodul", "notes/front-b-13.md"]
+
+[[result]]
+id = "R1406"
+title = "Front B-13: 6 is special among perfect numbers for a structural reason, not only because it is the smallest: it is the only square-free perfect number (elementary proof: odd N fails on 2-adic valuations, even N = 2pq would need (p-3)(q-3) = 12 with odd primes, more primes fail on valuations; checked to 10^6), and square-free is exactly when the divisor rule (sigma) and the strand/K3 rule (psi = [SL2(Z):Gamma_0(N)]) agree and when the Atkin-Lehner group is transitive on the sectors (R1400). For even perfect N = 2^(p-1)(2^p - 1): 24/psi(N) = 8/4^(p-1), integral only for p = 2; N = 28 has sigma = 56, psi = 48, 6 cusps but only 4 Atkin-Lehner involutions, and 24/psi = 1/2. 'No M24 class of order 28' is not a hidden input: R1200's integrality already excludes it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200", "R1201", "R1400"]
+assumptions = ["the proof is in the note (elementary, not in Lean); the code checks square-free perfect numbers up to 10^6 and the finite case (p-3)(q-3) = 12"]
+evidence = ["tests/test_front_b13.py::test_r1406_six_is_the_only_squarefree_perfect_number", "notes/front-b-13.md"]
+
+[[result]]
+id = "R1407"
+title = "Front B-13 synthesis (conjecture): the cleanest single object is the strongly 6-modular lattice A2 (x) D4 = Lambda^{6A} together with its Gamma_0(6)+ hauptmodul (Monster 6A). It gives the 24 (theta/eta_g), D - 2 = 2 (q^0 term; full Atkin-Lehner invariance), the four sectors 1, 1/2, 1/3, 1/6 as its four Atkin-Lehner images, and the 3 as the 3-modularity of the A2 factor (det(1 - omega) = 3 fixed points). It does not give chirality (left-moving only: needs the non-symplectic twin, R1232-R1234), nor 1/2 + 1/3 + 1/6 = 1 as a consequence (perfectness is a separate input, R1406), nor the family Z3 (R1404)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1400", "R1402", "R1403", "R1404", "R1405", "R1406"]
+assumptions = ["the identification of the A2 factor with the physical 1/3-plane of the Z6-II torus (R1260) is suggestive, not derived"]
+evidence = ["notes/front-b-13.md"]
+
+[[result]]
+id = "R1320"
+title = "Front B-14: the whole family Heisenberg group lives in the omega-block. L_omega = Gamma ∩ ker(theta^2 + theta + 1) (left: the 4 complex dimensions where 6A has eigenvalue e^{2 pi i/3}; right: exactly the 1/3 plane) has rank 10, signature (8, 2), Smith invariants (1^6, 2, 6, 6, 6). Its theta-commuting translations (1 - theta)^{-1} L_omega / L_omega (order 3^5, all of order 3) reach all 9 classes of A_1/rad = F_3^2, each class with representatives of spin 0, 1/3, 2/3 mod 1. No class off the T_w line has a pure-left representative: the Z generator mixes left and right"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1311", "R1312"]
+assumptions = ["chiral plane class (det 1728); exact rational arithmetic"]
+evidence = ["tests/test_front_b14.py::test_r1320_omega_block_carries_the_whole_family_heisenberg_group", "notes/front-b-14.md"]
+
+[[result]]
+id = "R1321"
+title = "Front B-14: the offset of the Z rule is s = 0, and the centre of Delta(27) is the quantum Z3. Every Delta(27) class is realised by an omega-block translation with no mixed anomaly with the orbifold (theta^k T_delta is conjugate to theta^k for 3 ∤ k since 1 - theta^k is invertible on V_omega; theta^3 = 1 there) and spin 0, so X and Z are honest Z3 symmetries of the theta-orbifold with Z^3 = 1 on every sector; their eigenvalues on each triplet are exactly {1, omega, omega^2}, these exponents are the labels f, and Z-charge conservation gives f1 + f2 + f3 = 0. The only leftover freedom, a character a_k = n k of the orbifold group, leaves the (1,1,4) offset unchanged. The commutator of X and Z on the theta^k ground states is omega^{±k} (chi_k = k chi_1; 1 for k = 3), so the central characters add to zero in (1,1,4), (1,2,3), (2,2,2). The 'Lepowsky normalisation' of front-b-12 is not needed: s was a convention as long as the sector normalisations were arbitrary"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1320", "R1310", "R1314"]
+assumptions = ["the commutators, spins and translation classes are checked by code; that a translation with no mixed anomaly lifts to an honest Z3 symmetry of the orbifold acting on twisted sectors (fixed up to a character of the orbifold group) is the standard orbifold argument, not re-derived from Lepowsky's twisted-module formulas"]
+evidence = ["tests/test_front_b14.py::test_r1321_offset_is_zero_and_centre_is_the_quantum_z3", "notes/front-b-14.md"]
+
+[[result]]
+id = "R1322"
+title = "Front B-14: no mass spectrum depends on s. For every offset the localized-Higgs matrix has singular values |y0|, |y1|, |y2| and the T_w-symmetric one is the same circulant. The physical data are the three couplings and the direction of the Higgs vev (one of the four mutually unbiased bases of the triplet: Z-, X-, XZ-, XZ^2-eigenvectors)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1314"]
+assumptions = ["leading-order Yukawa textures; the vev-alignment reading (the 4 eigenbases of the Heisenberg lines) is a physical argument"]
+evidence = ["tests/test_front_b14.py::test_r1322_textures_do_not_depend_on_the_offset", "notes/front-b-14.md"]
+
+[[result]]
+id = "R1323"
+title = "Front B-14 correction to R1315: the Leech model has an E-torus analogue. 6A has eigenvalue omega with complex multiplicity 4 on the left and Z6-II has it once on the right (the 1/3 plane), so the theta-invariant majorants of the omega-block form the complex 4-ball U(4,1)/U(4)xU(1) (4 complex untwisted moduli dX_L dbarX_R). The Leech point is an interior point of it (a CM point: the right line is rational). The family couplings y_j are functions on this ball: what plays the role of the area is the distance to its boundary"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1320", "R1315"]
+assumptions = ["multiplicities checked by code; that the theta-invariant majorants are exactly marginal and that y_j depend on them is the standard Narain-orbifold picture, not computed; the ball has the same type as the Allcock-Carlson-Toledo cubic-surface ball (math/0007048) but a different lattice (det 432, not 3^5)"]
+evidence = ["tests/test_front_b14.py::test_r1323_omega_block_moduli_are_a_complex_four_ball", "notes/front-b-14.md"]
+
+[[result]]
+id = "R1324"
+title = "Front B-14 dead end: the simplest reflection is absent. Of the maps P_fix ± P_{-1} ± theta^j P_zeta6 ± theta^i P_omega (spectral projectors of theta), 12 preserve Gamma and all act with +theta^i on the omega block; none acts as -1 there. So |y1| = |y2| (two degenerate light families, automatic in the symmetric Z3 plane) is not forced by these maps in Leech; whether another element of the centralizer of 6A forces it is open"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1320"]
+assumptions = ["only block-diagonal power maps with identity on the fixed block were searched; the full centralizer of 6A in Co0 was not"]
+evidence = ["tests/test_front_b14.py::test_r1324_no_block_reflection_of_the_omega_block", "notes/front-b-14.md"]
+
+[[result]]
+id = "R1325"
+title = "Front B-14 benchmark (symmetric Z3 plane, y_j ∝ Theta_{A2 + j w}(tau), tau ∝ i x area): y1 = y2 = 3 eta(3 tau)^3/eta(tau) never vanishes in the upper half plane and S: tau -> -1/tau maps the localized-Higgs spectrum to the symmetric-Higgs one (the DFT of the fixed points). A rank-one (top-like) texture occurs only at the cusps (tau -> i infinity localized, tau -> 0 symmetric), never at a self-dual point: light/heavy = (sqrt3 - 1)/2 at tau = i, 1/2 at tau = rho, 2^(-1/3) (localized) at the Fricke point i/sqrt3, and about 3 e^{-2 pi t/3} at tau = i t. T multiplies y1, y2 by e^{2 pi i q(w)}, q(w) = 1/3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1314"]
+assumptions = ["the identification y_j ∝ coset theta functions of the classical instanton sum follows Casas-Gomez-Munoz hep-th/9110060 in structure; the constant relating tau to the Kahler modulus is not fixed here, so which tau is the physical self-dual point is a convention; cusp/no-cusp statements do not depend on it"]
+evidence = ["tests/test_front_b14.py::test_r1325_z3_plane_benchmark_rank_one_only_at_cusps", "notes/front-b-14.md"]
+
+[[result]]
+id = "R1326"
+title = "Front B-14 bigger picture: the 1/3 rule now organises the whole flavour sector. One eigenvalue block (e^{2 pi i/3}: left 4 dims of 6A plus the right 1/3 plane) carries the family Z3 (T_w), the selection rule Z, their Heisenberg group Delta(27) whose centre is the quantum Z3 of the orbifold, and the moduli on which the couplings depend. The spin -1/3 of the T_w defect does not fix s (charge conservation does) but is the T-phase of the discriminant form A2*/A2: idea to check that it fixes how the phases of y1, y2 relative to y0 rotate under the B-field-like moduli of the 4-ball, as it does in the Z3 benchmark. A heavy family needs the Higgs vev near a cusp of the 4-ball (a geometric, large-volume limit); at interior special points the benchmark gives O(1) ratios"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1321", "R1323", "R1325", "R1316"]
+assumptions = ["the transfer from the symmetric Z3 benchmark to the asymmetric 4-ball is not computed; the T-phase link is a conjecture"]
+evidence = ["notes/front-b-14.md"]
+
+[[result]]
+id = "R1500"
+title = "Front A-7: for every Weyl element of frame shape prod d^(e_d) in any Niemeier lattice, the Kostant vector (sum of rho_j/h_j over its Coxeter pieces) has |V_K|^2 = sum_d e_d (d - 1/d)/12 = twice the twisted-boson vacuum energy; for 6A (1^2 2^2 3^2 6^2) this is 5/3 in every lattice, and since mu (w-fixed) is orthogonal to V_K, level matching of V = V_K + mu reduces to mu^2 in Z/3"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1290"]
+assumptions = ["Freudenthal-de Vries strange formula |rho|^2 = h dim/12 (simply laced, standard); checked exactly for the D4^6 element and the E6^4 elements IV and I (also 6 V_K in N and V_K orthogonal to N^w)"]
+evidence = ["tests/test_front_a7.py::test_r1500_universal_kostant_norm", "notes/front-a-7.md"]
+
+[[result]]
+id = "R1501"
+title = "Front A-7: N(D4^6) is 'Leech with roots'. Its only 6A-shaped Weyl elements are two D4 Coxeter elements (Phi2^2 Phi6) and four A2 Coxeter elements (Phi1^2 Phi3), up to placement and conjugacy in each W(D4); N^w has exactly two A2(2)-plane classes, as Leech: det K' = 1728 with D_1 = 3, I = A2(2)^3, H1, 8 chiral cosets x 27 states, and det K' = 15552 with D_1 = 1 and no chiral coset (I-charges). In a chiral lift the unbroken gauge group is SU(3)^3 x U(1)^16 (rank 22), so R1285 is escaped through H2 while H1 holds"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1262", "R1271", "R1273", "R1285"]
+assumptions = ["uniqueness of the element: paper argument on signed permutations of W(D4) (Phi6 only in the Coxeter class, Phi3^2 absent); triality classes not separated; the plane census uses every one of the 720 A2(2) pairs (test samples 60)"]
+evidence = ["tests/test_front_a7.py::test_r1501_d4_6_has_the_two_leech_plane_classes", "tests/test_front_a7.py::test_r1501_d4_6_plane_census", "tests/test_front_a7.py::test_r1506_r1507_family_grading_and_fffx", "notes/front-a-7.md"]
+
+[[result]]
+id = "R1502"
+title = "Front A-7: N(E6^4) elements IV = (D4, 1, A5xA1, 3A2) and I = (A2, A2, A5xA1, A5xA1) have left fixed points of their own (det N^w = 36, 81, so D_L = 6, 4) and give D_1 = 18, 6 (IV) and 12, 4 (I). 'Chirality of the invariant charges iff 3 | D_1' holds in all four classes (80, 8, 80 and 0 chiral cosets), so with front-b-7 and N(D4^6) it holds in 14 classes over 5 lattices; sufficiency now holds with b = 1, b = 2 (D_1 = 12, the first case) and v_3(D_1) = 2 (D_1 = 18, 80 = 3^4 - 1 isotropic classes of a 5-dimensional V_3). D_1 need not divide 12"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1262", "R1271", "R1283"]
+assumptions = ["planes sampled (120 random A2(2) pairs per element), so the class list is not a proof of completeness; the element V (piece C3C6C6) has no Kostant vector of Coxeter type and is not used; H1 holds in all four classes"]
+evidence = ["tests/test_front_a7.py::test_r1502_e6_4_left_fixed_points", "notes/front-a-7.md"]
+slow_evidence = ["tests/test_front_a7.py::test_r1502_e6_4_survey"]
+
+[[result]]
+id = "R1503"
+title = "Front A-7 fibre theorem (frame equivalence at the level of counts, H1 elements): in the shift frame the norm-2 vectors of L* - V project onto the w-invariant charges p with fibres of size exactly D_1 for p^2 = 1/3 and 2 D_1 for p = 0 (the two alpha_{-1/6} oscillators), D_1 the rotation-frame NSV degeneracy; the shift-frame chirality of the invariant charges equals the rotation-frame survey coset by coset. Checked on all lift classes of both N(D4^6) classes and on up to 25 lift classes of each N(E6^4) class (D_1 = 1, 3, 4, 6, 12, 18). So D_1 has a frame-independent meaning: the D_1 copies are distinct vectors that differ only in the w-moved directions, and every invariant charge appears a multiple of D_1 times"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1136", "R1291", "R1500", "R1501"]
+assumptions = ["mechanism (theta function of the moved coset = D_1 x twisted-boson character) is a physical argument, not proved; only elements with H1"]
+evidence = ["tests/test_front_a7.py::test_r1503_fibres_are_d1_copies_d4_6", "tests/test_front_a7.py::test_r1503_all_lift_classes_d4_6", "notes/front-a-7.md"]
+slow_evidence = ["tests/test_front_a7.py::test_r1502_e6_4_survey"]
+
+[[result]]
+id = "R1504"
+title = "Front A-7 correction (dead end reported early): 'chirality needs the 1/3 plane' (R1263, R1271) is a statement about the invariant charges (gauge factors with Cartan in I, H2). With roots, the 1/6 sector is unpaired under the full rank-22 Cartan whenever 2V is not in L*, with or without the 3: N(D4^6) det-15552 class (D_1 = 1, modular closure 3e-15) has 74 chiral states paired in the invariant charges, N(E6^4) I det-972 (D_1 = 4) has 64 or 104. What the 1/3 plane guarantees in general is invariant chirality only if 3 | D_1, and multiplicity D_1 (R1503). Without H1 even the multiplicity 3 can fail (A5^4 D4 colour profile: 64 states, D_1 = 2)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1263", "R1271", "R1503", "R1136"]
+assumptions = ["whether a Standard-Model factor with part of its Cartan in the w-moved directions can be chiral without the 3 is open (physical argument); the A5^4 D4 figure is quoted from the existing front_b10 counter, no new work on that lattice"]
+evidence = ["tests/test_front_a7.py::test_r1503_fibres_are_d1_copies_d4_6", "notes/front-a-7.md"]
+slow_evidence = ["tests/test_front_a7.py::test_r1504_d4_6_d1_one_model_is_modular_invariant", "tests/test_front_a7.py::test_r1502_e6_4_survey"]
+
+[[result]]
+id = "R1505"
+title = "Front A-7 (why a 1/3 plane, any right-moving sector): an internal right rotation by (a, b, c)/6 with no fixed plane (needed for a one-helicity 1/6 sector), of order exactly 6, whose spinor lift also has order 6 ((-1)^(a+b+c) = 1), is Z6-I (1,1,2)/6 or Z6-II (1,2,3)/6 up to orientation: three odd angles would sum to an odd number, so a 1/3 plane (angle 2/6) is forced, exactly one, with |1 - omega|^2 = 3 fixed points (3 of the 3 and 12 right fixed points). Both admit an invariant spinor (1/6 + 1/6 = 1/3, 1/6 + 1/3 = 1/2) but the other spinor lift (times (-1)^F) also has order 6 and removes it: the 1/3 plane does not depend on spacetime supersymmetry"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1234", "R1291"]
+assumptions = ["proof on paper (parity) in notes/front-a-7.md §2, enumeration of all 125 angle triples by code; 'order 6 on spinors' is the owner's N = 6 rule applied to all fields; Z6-I with a 6A left side is not constructed"]
+evidence = ["tests/test_front_a7.py::test_r1505_the_one_third_plane_is_forced", "notes/front-a-7.md"]
+
+[[result]]
+id = "R1506"
+title = "Front A-7: in the chiral N(D4^6) models the D_1 = 3 copies of each family are the three fixed points of the 1/3 plane: in each of the 27 fibres the momenta p = x + V carry the three Z3 classes (0, 1/3, 2/3) of L*/L = K*/K, and every 1/2-sector state has class 0. Neither w nor w^2 preserves the 1/6 sector: the family Z3 is of translation type (front-b-11), not the 6A element itself"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1260", "R1290", "R1302", "R1501"]
+evidence = ["tests/test_front_a7.py::test_r1506_r1507_family_grading_and_fffx", "notes/front-a-7.md"]
+
+[[result]]
+id = "R1507"
+title = "Front A-7 flavour in a chiral N(D4^6) lift: gauge group SU(3)^3 x U(1)^16, the 81 family states are SU(3)^3 singlets; the 1/2 sector has 109 net states, all family-neutral (Z3 class 0) and in non-abelian multiplets; left-charge-conserving F F F X couplings: 432, all 'one of each family', through 24 X states that are SU(3)^3 singlets. Since the Z3 classes add, 'a = b = c or all distinct' (R1276) is exact in the shift frame; here the full charge picks only 'all distinct'. Reading: X are flavour singlets that couple the three families democratically (an epsilon_abc cubic texture); not Higgs copies or triplet x triplet; right-handed-neutrino reading needs a hypercharge, not identified"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1276", "R1506"]
+assumptions = ["one chiral lift; only left charge conservation and the twist rule (no right H-momentum rules); the reading is a physical argument, the counts are exact code"]
+evidence = ["tests/test_front_a7.py::test_r1506_r1507_family_grading_and_fffx", "notes/front-a-7.md"]
+
+[[result]]
+id = "R1410"
+title = "Front B-15: the centralizer of 6A in Co0 restricts onto the full automorphism group of its fixed lattice: every one of the 6912 automorphisms of Lambda^g = A2 (x) D4 extends to an element of Co0 commuting with g, in exactly 6 ways (kernel <g>), so C_Co0(6A)/<g> = O(A2 (x) D4) and |C_Co0(6A)| = 41472. This answers the open part of R1404: the order-3 automorphisms missing from the 384 monomial elements come from non-monomial elements of Co0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1403", "R1404"]
+assumptions = ["exact backtracking over the 196560 norm-4 Leech vectors: h is fixed by the images of ten norm-4 vectors whose Z[g]-span is Leech (checked: index 1), with all inner products <g^j h v_i, h v_l> and the projection to Lambda^g prescribed; enough to extend a generating set of O(Lambda^g) (7 elements, closure of order 6912 checked); one extension checked as an explicit orthogonal matrix preserving Leech and commuting with g"]
+evidence = ["tests/test_front_b15.py::test_r1410_every_automorphism_of_the_fixed_lattice_extends_to_co0", "notes/front-b-15.md"]
+
+[[result]]
+id = "R1411"
+title = "Front B-15: omega (x) 1 on Lambda^{6A} = A2 (x) D4 extends to Co0 commuting with g in six ways (h g^b); two lifts are fixed-point-free of order 3 with frame shape 3^12/1^12, so omega (x) 1 is the restriction of an Eisenstein (complex Leech) structure commuting with 6A and Lambda^g = D4 (x) Z[omega]; the other lifts have frames 1^6 3^6, 1^2 2^2 3^2 6^2 (another 6A) and 3^4 6^4/1^4 2^4 (twice). It has no fixed vector on Lambda^g, so it rotates the spacetime plane and is not an internal symmetry of the 4D model. On a 3-dim Heisenberg module (order 27) an operator lifting A in SL(2, F3) can have trace 0 only if A fixes a line of F3^2 (|tr|^2 in {1} for fix = 1, {0, 3} for fix = 3, {0, 9} for A = 1)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1410", "R1403"]
+assumptions = ["frame shapes from the exact characteristic polynomials of the six lifts; the reading 'fixed-point-free order 3 = complex structure of the Leech lattice, centraliser 6.Suz' is standard (Conway-Sloane SPLAG ch. 7 and Wilson's complex Leech lattice, quoted from memory, not re-read); Heisenberg traces computed numerically for every A and every lift"]
+evidence = ["tests/test_front_b15.py::test_r1411_omega_tensor_one_is_the_eisenstein_structure_of_leech", "notes/front-b-15.md"]
+
+[[result]]
+id = "R1412"
+title = "Front B-15: the family Z3 is not intrinsically right-moving. In the chiral Leech model (det 1728) the 1296 purely left translations delta_L in (1 - g)^{-1} Lambda_g act on the twisted-sector lattices Gamma_1, Gamma_2, Gamma_3 through a Z3 that contains the action of T_w; exactly one of them (mod Lambda_g) satisfies T_w = T_{delta_L} x (a U(1)^6 gauge rotation), i.e. delta_w - delta_L lies in Gamma + fixed space. Its Leech glue partner in A(Lambda^g) is w (x) alpha (w = the A2 fixed-point generator, alpha = the D4 root of the spacetime plane, q = 4/3): the 3-torsion of the spacetime plane K = A2 (x) alpha itself, the same class that glues to the right A2. In the non-chiral class (15552) all left translations act trivially on the twisted sectors"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1310", "R1311", "R1312", "R1410", "R1413"]
+assumptions = ["exact sympy arithmetic in the glued lattice of front_b12/z6ii_chirality; 'acts the same way' = equal pairings mod 1 with Gamma_k (k = 1, 2, 3), the freeness criterion of R1311; a translation by a vector of Gamma acts trivially up to the cocycle scalar"]
+evidence = ["tests/test_front_b15.py::test_r1412_the_family_z3_has_a_left_avatar_glued_to_w_tensor_alpha", "notes/front-b-15.md"]
+slow_evidence = ["tests/test_front_b15.py::test_r1412_non_chiral_class_left_translations_act_trivially"]
+
+[[result]]
+id = "R1413"
+title = "Front B-15: the chiral spacetime planes are exactly the complex lines through D4 roots. All 144 chiral norm-4 pairs (det 1728 class of leech_plane) span the 12 planes K = A2 (x) alpha, alpha a root of D4 (12 pairs each), and all are omega-stable (complex lines Z[omega] alpha of D4 (x) Z[omega]); none of the 576 non-chiral pairs is a tensor plane or omega-stable. Then Lambda^g ∩ K^perp = A2 (x) alpha^perp = A2 (x) 3A1 = A2(2)^3 (det 1728), with alpha, beta1, beta2, beta3 a frame of four orthogonal roots of D4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1263", "R1403"]
+assumptions = ["the two plane classes and the chirality of each are those of leech_plane / z6ii_chirality (P5 of leech-spacetime-plane, R1263); the tensor isometry is the explicit one of front_b13"]
+evidence = ["tests/test_front_b15.py::test_r1413_chiral_planes_are_the_complex_lines_through_d4_roots", "notes/front-b-15.md"]
+
+[[result]]
+id = "R1414"
+title = "Front B-15 synthesis (conjecture, every link labelled in the note): one statement gives D = 4, the 3, chirality and the family Z3: 'the 6A-fixed lattice of Leech is the Eisenstein lattice D4 (x) Z[omega] (R1403, R1411) and spacetime is a complex line Z[omega] alpha through a root alpha'. Then D - 2 = 2 is the real dimension of a complex line; 3 = |Z[omega]/(1 - omega)| = |A2*/A2| (D_1 = 3); chirality: the complex lines are exactly the chiral class (R1413, two classes); family Z3 = w (x) alpha, the (1 - omega)-torsion of that line, equal to T_w through the glue (R1412). It does not give 1/2 + 1/3 + 1/6 = 1 (still the perfectness of 6, R1230/R1406)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "superseded"
+superseded_by = "R1426"
+reason = "front-b-18 turns the chirality link into a mechanism (R1421: D_1 = 3 for complex lines, 1 for real planes) and adds the 27 = 3^3 pattern (R1422) and 1/2 + 1/3 + 1/6 = 1 from the rootlessness of Leech (R1423), which R1414 listed as not derived"
+date = "2026-12-17"
+depends_on = ["R1407", "R1410", "R1411", "R1412", "R1413", "R1230", "R1406"]
+assumptions = ["the 'chiral iff complex line' link is a correlation over the two Leech plane classes, not a proof of mechanism; the identification of D1 = 3 with A2*/A2 is R1260/R1312"]
+evidence = ["notes/front-b-15.md"]
+
+[[result]]
+id = "R1415"
+title = "Front B-15: the 8A (1^2 2 4 8^2) fixed lattice of Leech has rank 6, det 512, discriminant Z2 x Z4 x Z8^2, theta 1 + 30 q^2 + 56 q^3 + 66 q^4 + ..., is 8-modular (sqrt(8) L* = L, but not 2-modular) and holds 21 primitive planes <4> + <4>. Its shape is Fricke-balanced, but Gamma_0(8) has 4 cusps and only 2 Atkin-Lehner involutions, so the sectors of orders 2 and 4 are not dual to the untwisted one (contrast R1400, R1403)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1400", "R1401", "R1403"]
+assumptions = ["ELEMENT_8A found by a random walk in the M24 generators of strings4d.leech; membership checked by preservation of the Golay code"]
+evidence = ["tests/test_front_b15.py::test_r1415_the_8a_fixed_lattice", "notes/front-b-15.md"]
+
+[[result]]
+id = "R1416"
+title = "Front B-15 gluing lemma: for any plane F in the fixed space of any g in Co0, a right twist theta of the heterotic completion (trivial on A_M, fixed-point free) extends with 1 on K = Lambda ∩ F to an automorphism of E8 = glue(K, M), hence lies in W(E8) and, by Steinberg's theorem, in W(R_M), R_M the roots of M, of full rank 6 and det >= det K >= 12 (K is rootless). No rank-6 root system with det >= 12 has an element with eigenvalue e^{2 pi i/8} (only D5 + A1, D6 and E6 do, det 8, 4, 3): no Z8-I or Z8-II right twist glues to any Leech plane. Z6-II passes through R_M = A2 + D4 (det 12, the existing model) and Z4 through A3 + A3 or D4 + 2A1 (det 16)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1415"]
+assumptions = ["Nikulin gluing (q_M = -q_K so M + K glue to an even unimodular positive lattice of rank 8, i.e. E8); O(E8) = W(E8) (Conway-Sloane SPLAG ch. 4/8); Steinberg's theorem that the pointwise stabiliser of a subspace in a finite reflection group is generated by the reflections it contains (Humphreys, Reflection Groups and Coxeter Groups, sec. 1.12, quoted from memory); theta trivial on A_M is P1 of leech-spacetime-plane; the code enumerates the rank-6 ADE systems and the binary bound"]
+evidence = ["tests/test_front_b15.py::test_r1416_no_order_eight_right_twist_glues_to_a_leech_plane", "notes/front-b-15.md", "notes/leech-spacetime-plane.md"]
+
+[[result]]
+id = "R1417"
+title = "Front B-15: an orbifold element of 2-power order never produces a 3. det'(1 - theta^k) = prod Phi_n(1)^{mult} is a power of 2 (Phi_n(1) = p for n = p^a), so every Narain-Sarmadi-Vafa degeneracy D_k (D_k^2 divides det') is a power of 2, and every theta-commuting translation acts on the twisted sectors through a 2-group: 8A with any right twist of order dividing 8 has neither a 3-fold fixed-point degeneracy nor a translation family Z3. Among the D = 4 classes built from 2 and 3 (6A, 8A; R1401), only 6A has 3 | order: 6A is singled out by the 3 (a physics criterion), not only by 1/2 + 1/3 + 1/6 = 1. Chirality of a possible 8A | Z4 model is not computed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1401", "R1415", "R1416", "R1311"]
+assumptions = ["NSV degeneracy formula D_k^2 = det'(1 - theta^k)/|A(Gamma^{theta^k})| (Narain-Sarmadi-Vafa 1987); the translation statement uses that coker(1 - theta) on the moving lattice has order det'(1 - theta)"]
+evidence = ["tests/test_front_b15.py::test_r1417_two_power_orders_never_give_a_three", "notes/front-b-15.md"]
+
+[[result]]
+id = "R1330"
+title = "Front B-16 benchmark identity: for the symmetric Z3 plane (Narain Gamma^{2,2}(T, U = rho), G = g A2, B = b eps, T = b + i g sqrt3) the Siegel theta of the whole lattice at the worldsheet point tau = rho = e^{2 pi i/3} equals (2/sqrt3) Im T (|Theta_{A2}(T)|^2 + |Theta_{A2+w}(T)|^2 + |Theta_{A2+2w}(T)|^2), i.e. the norm of the classical Yukawa vector y_j = Theta_{A2+jw}(T). Reading: the covering curve of a sphere with three Z3 branch points is the elliptic curve E_rho, and the squared instanton sum is the partition function of the lattice on it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1325"]
+assumptions = ["checked at four moduli points to relative 1e-12 (box |n_i| <= 7); the covering-curve reading follows Dixon-Friedan-Martinec-Shenker (Nucl. Phys. B 282 (1987) 13) and is not re-derived"]
+evidence = ["tests/test_front_b16.py::test_r1330_yukawa_norm_is_the_siegel_theta_at_rho", "notes/front-b-16.md"]
+
+[[result]]
+id = "R1331"
+title = "Front B-16: the norm of the family Yukawa vector as a function on the 4-ball. N(z) = Theta_{L_omega}(rho; z), the Siegel theta of the omega-block at tau = rho with the majorant of z in B^4, is the frame-independent part of the (1,1,4) classical coupling, ||y(z)||^2 proportional to N(z); at the geometric (Z3 torus) limit it reproduces sum_j |Theta_{A2+jw}|^2 (R1330). The zeta6 block, where the twists (1/6, 1/6, 2/3) also give instantons, has rank 6, signature (4, 2), det 432 and det(1 - theta) = 1: one fixed point, so its instanton sum is family-blind and the ratios y_j/y_k depend only on B^4 (refines R1323)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1330", "R1323", "R1320"]
+assumptions = ["the transfer of the covering-curve rule to the asymmetric omega-block (left 4 complex dims, right 1) is a physical argument; zeta6-block data checked by code"]
+evidence = ["tests/test_front_b16.py::test_r1331_zeta6_block_is_family_blind", "tests/test_front_b16.py::test_r1330_yukawa_norm_is_the_siegel_theta_at_rho", "notes/front-b-16.md"]
+
+[[result]]
+id = "R1332"
+title = "Front B-16 Leech point: L_omega contains L_L + A2(-1) with index 3, L_L of rank 8, det 1296 and the vector counts of A2 (x) D4 up to norm 8 (72, 192, 504); the three glue classes are the three fixed-point classes of the 1/3 plane. Glue-class thetas at rho: left 1.001337 and 0.014620 e^{2 pi i/3} (classes 1, 2; coset minimum 8/3 with 21 vectors), right 0.973999 and 0.4870 e^{-i pi/3}; N(z_Leech) = 0.961061. The left factor of the non-trivial classes is suppressed about 70 times; the right one only by 1/2 as in the benchmark. Classical |y1| = |y2| at every point of B^4 (quadratic instanton action, class 2 = -class 1). |y1/y0| at the Leech point is not determined: the naive 'glue term = |y_j|^2' fails (the class-1 term is negative, -0.00712)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1331", "R1324", "R1312"]
+assumptions = ["lattice data and thetas checked by code (double precision, tail < e^{-65}); L_L ≅ A2 (x) D4 not proved, only counts; that the quantum part of the twist-field coupling is family-independent is standard for symmetric orbifolds and assumed here"]
+evidence = ["tests/test_front_b16.py::test_r1332_leech_point_splitting_and_glue_thetas", "notes/front-b-16.md"]
+
+[[result]]
+id = "R1333"
+title = "Front B-16 dead end: no coset refinement of the Siegel theta of R1330 gives the single couplings. Restricting to any class of (1 - theta)Gamma (trivial included) or of (1 - theta)^{-1}Gamma/Gamma leaves least-squares residuals of order 1e-2 against the nine products Theta_j conj(Theta_k)(T), while the whole lattice fits to 1e-16. The frame-independent quantity is the norm; the y_j are components of a vector moved by the arithmetic group (the DFT of R1325) and need a cusp to be fixed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1330"]
+assumptions = ["12 random moduli points; only (1 - theta)-type cosets were tried"]
+evidence = ["tests/test_front_b16.py::test_r1333_no_coset_refinement_gives_single_couplings", "notes/front-b-16.md"]
+
+[[result]]
+id = "R1334"
+title = "Front B-16 benchmark: the four Higgs directions (eigenbases of the four lines Z, X, XZ, XZ^2 of F_3^2) are the four cusps of Gamma(3) (points of P^1(F_3)). Each texture is rank one at exactly one cusp: Z at i infinity, X at 0, XZ^2 at 1, XZ at -1. At symmetric points the ratios are algebraic: tau = i gives ((sqrt3-1)/2, (sqrt3-1)/2) for Z and X and (1, sqrt3 - 1) for XZ, XZ^2 ((sqrt3-1)/2 is the DFT eigenvector with y1 = y2, y0/y1 = 1 + sqrt3); tau = rho gives (1/2, 1/2) for Z, X, XZ and (1, 0) for XZ^2: one exactly massless family and two degenerate ones"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1325", "R1322", "R1321"]
+assumptions = ["y_j = Theta_{A2+jw}(T) (R1325); textures with s = 0 and the Higgs vev along one eigenvector of the line"]
+evidence = ["tests/test_front_b16.py::test_r1334_four_higgs_directions_are_the_four_cusps_of_gamma3", "notes/front-b-16.md"]
+
+[[result]]
+id = "R1335"
+title = "Front B-16 cusps of the 4-ball: in the window of Leech-majorant <= 16 there are 840 isotropic Z[omega]-lines I of L_omega and four transverse lattices K = I^perp/I (rank 6): det 3 with 72 roots (E6 counts), det 27 with 18 roots (A2^3 counts), det 48 with 24 roots, det 432 with 6 roots. The translations along I reach a line l_I of F_3^2 for the det-27 and det-432 types (all four lines occur: X, Z and the other two) and nothing (radical) for the E6 and det-48 types. So at least four cusp types; E6 and det-48 cusps do not separate families"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1323", "R1320", "R1311"]
+assumptions = ["window counts, not orbits of the arithmetic group; K classified by det and root count only; the rank-one transfer (texture of l_I becomes rank one at that cusp) is R1334 transferred, a physical argument"]
+evidence = ["tests/test_front_b16.py::test_r1335_cusp_census", "notes/front-b-16.md"]
+
+[[result]]
+id = "R1336"
+title = "Front B-16 physical meaning of a cusp: an isotropic Z[omega]-line combines one left complex direction with the right 1/3 plane into an ordinary Z3-symmetric T^2 whose volume grows; the other three left complex directions stay as the chiral lattice K. At the strict cusp D = 4 -> 6, but a hierarchy only needs a moderate torus: light/heavy ≈ 3 e^{-2 pi t/3} gives 1/300 at Im T ≈ 3.3, an interior point compatible with D = 4. With classical |y1| = |y2| the localized texture has two degenerate light families; separating all three needs a Higgs vev off a single Heisenberg line (open question)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1335", "R1334", "R1332"]
+assumptions = ["the constant between T and the physical volume is not fixed (R1325); decompactification reading of isotropic lines is the standard Narain picture"]
+evidence = ["tests/test_front_b16.py::test_r1336_hierarchy_needs_only_moderate_volume", "notes/front-b-16.md"]
+
+[[result]]
+id = "R1337"
+title = "Front B-16 bigger picture: at a symmetric point of the ball the Yukawa vector is an eigenvector of the Weil matrix of its stabilizer, so the ratios are algebraic O(1) numbers with partial degeneracies ((sqrt3-1)/2 at i; 1/2 or (1, 0) at rho), never a hierarchy; a hierarchy measures closeness to a cusp (log ratio ≈ 2 pi t/3, t exponential in hyperbolic distance), and each cusp chooses which Higgs direction gives the heavy family. 'Three degenerate families at the most symmetric point' is false in the benchmark. At the Leech point: if its stabilizer acts on F_3^2 by some g ≠ 1 (to be read from the 6A centralizer, front-b-15) the ratios are algebraic O(1); if not, the suppressed left factor of R1332 leaves room for a hierarchy"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1334", "R1335", "R1332", "R1326"]
+assumptions = ["Weil-eigenvector argument checked only in the Z3 benchmark; the Leech stabilizer is not computed here"]
+evidence = ["notes/front-b-16.md"]
+
+[[result]]
+id = "R1420"
+title = "Front B-18: every norm-4 vector of A2 (x) D4 = Lambda^{6A} is a pure tensor u (x) beta (u a minimal vector of A2, beta a root of D4: x = e1 (x) f + e2 (x) f' has norm |f|^2 + |f'|^2 + |f - f'|^2, and norm 4 forces two of them to be roots and one zero), 72 in all. Hence the 60 planes A2(2) spanned by norm-4 pairs (the 720 pairs of leech_plane) are 12 complex lines A2 (x) beta (one per root up to sign; omega-stable) and 48 real planes u (x) B (u up to sign, B one of the 16 A2 subsystems of D4; not omega-stable), and O(A2 (x) D4) (order 6912) has exactly these two orbits"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1403", "R1413"]
+assumptions = ["paper proof in notes/front-b-18.md §2; the case split is formal (pure_tensor_cases), the counts are checked by code in the tensor basis of A2 (x) D4"]
+evidence = ["tests/test_front_b18.py::test_r1420_norm4_vectors_are_pure_tensors", "tests/test_front_b18.py::test_r1420_orbits_of_the_automorphism_group", "lean:FourDStrings.FrontB18.pure_tensor_cases", "lean:FourDStrings.FrontB18.plane_census", "notes/front-b-18.md"]
+
+[[result]]
+id = "R1421"
+title = "Front B-18 (main; R1413 as a theorem): for the spacetime plane K of the Leech 6A | Z6-II model, D_1 = [K* : pi_K(Lambda^g)] is 3 if K is a complex line A2 (x) alpha (pi_K(Lambda^g) = A2 (x) alpha/2 inside K* = A2* (x) alpha/2, cokernel A2*/A2 = Z[w]/(1 - w), the (1 - w)-torsion of the line: only the 2-part of disc K is glued, the 3-part survives and lands on disc(A2_R), the three fixed points of the 1/3 plane) and 1 if K is a real plane u (x) B (pi_K(Lambda^g) = (u/2) (x) B* = K*: all of disc K is glued away). With R1271 (no chirality when 3 does not divide D_1, any shift) real planes are never chiral; the 12 complex lines are one O(Lambda^g)-orbit whose elements extend to Co0 commuting with 6A (R1410), so all give the model of z6ii-chirality, which is chiral. Chiral <=> complex line. Also D_1(A2 (x) v) = 3 c(v)^2 for any primitive v in D4, c(v) = gcd(v . D4)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1420", "R1262", "R1271", "R1410", "R1413", "R1260"]
+assumptions = ["the D_1 formula of R1262 with D_L = 1 on Leech; chirality criterion of R1263/R1271 (unpaired massless 1/6-sector momenta); the 'chiral' direction uses that equivalent planes give isomorphic models (R1410 extensions transport the glue) and the explicit computation of z6ii-chirality on one plane; K = A2(2) is forced (rootless_binary_det12)"]
+evidence = ["tests/test_front_b18.py::test_r1421_complex_line_iff_d1_three", "tests/test_front_b18.py::test_r1421_complex_lines_through_other_vectors", "tests/test_front_b18.py::test_r1420_orbits_of_the_automorphism_group", "lean:FourDStrings.FrontB18.rootless_binary_det12", "lean:FourDStrings.FrontB18.eisenstein_three", "lean:FourDStrings.FrontB18.complex_line_d1", "notes/front-b-18.md"]
+
+[[result]]
+id = "R1422"
+title = "Front B-18: the (3,3,3) pattern of the 27 family charges (R1262/R1276, z6ii-chirality) is the other three complex lines. In the chiral Leech model the invariant lattice I = Lambda^g ∩ K^perp = A2 (x) <beta1, beta2, beta3> = A2(2)^3 (alpha, beta1, beta2, beta3 a frame of orthogonal D4 roots); the projections of the 27 charges (norm 1/3) on the three planes A2 (x) beta_i have norm 1/9 and take exactly 3 values each, an equilateral triangle (Gram 1/9 on the diagonal, -1/18 off it: an orbit of the 120-degree rotation omega of that line), and the 27 charges are exactly the 27 triples. With the 3 copies from the spacetime line alpha: 3 x 27 = 81 = 3^4, one Z[w]/(1 - w) per root of the frame"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1420", "R1421", "R1262", "R1312"]
+assumptions = ["one chiral shift coset (front_b12.chiral_shift); the identification of the three planes of I with A2 (x) beta_i is the paper argument of notes/front-b-18.md §4 (the planes of I spanned by norm-4 vectors are pure tensors orthogonal to K), checked on the tensor side by tensor_internal_lattice"]
+evidence = ["tests/test_front_b18.py::test_r1422_the_27_charges_are_three_complex_lines", "lean:FourDStrings.FrontB18.det_one_minus_theta", "notes/front-b-18.md"]
+
+[[result]]
+id = "R1423"
+title = "Front B-18 (1/2 + 1/3 + 1/6 = 1 from Leech): let theta_R be a right twist of order 6 with no fixed plane and spinor lift of order 6 (R1505: Z6-I (1,1,2)/6 or Z6-II (1,2,3)/6) that glues to a plane F of the Leech lattice, for any g in Co0. By the gluing lemma of R1416, theta_R lies in W(R_M), R_M the roots of M = K^perp in E8, of rank 6 with det R_M >= det M = det K >= 12 (K rootless). Among all rank-6 simply-laced root systems only A2 + D4 and A5 + A1 have det >= 12 and a Weyl element of type Z6-I or Z6-II, and both have only Z6-II; A5 + A1 is excluded because its discriminant form is not minus that of K = A2(2) (the only rootless even binary lattice of det 12). So theta_R is Z6-II: its angles 1/6, 1/3, 1/2 add up to one full turn. Z6-I needs E6 (det 3), i.e. a plane with roots: it glues to Niemeier lattices with roots, never to Leech"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1416", "R1505", "R1420"]
+assumptions = ["the gluing lemma of R1416 (Nikulin gluing, O(E8) = W(E8), Steinberg's fixed-point theorem; standard theorems cited from memory); the physical conditions of R1505 on the right twist (order exactly 6, no fixed plane, spinor lift of order 6); Weyl-group characteristic polynomials from signed cycle types (A, D) and from the full W(E6) (51840 elements)"]
+evidence = ["tests/test_front_b18.py::test_r1423_only_z6_ii_glues_to_leech", "lean:FourDStrings.FrontB18.z6_angles", "lean:FourDStrings.FrontB18.rootless_binary_det12", "notes/front-b-18.md"]
+
+[[result]]
+id = "R1424"
+title = "Front B-18: the orthogonal complement of A2(2) in E8 is A2 + D4 (all 280 norm-4 v with u.v = 2 for a fixed norm-4 u: 30 roots, root lattice of det 12 = det M, so M = A2 + D4), and the Z6-II twist is the product of the Coxeter elements, Coxeter(A2) x Coxeter(D4): the 1/3 comes from A2 (Coxeter number 3, the same Z[w] as the left complex structure) and the 1/6 and 1/2 from D4 (exponents 1 and 3 of Coxeter number 6); det(1 - theta_R) = 2^2 x 3 x 1 = 12 = |disc M|"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1423"]
+evidence = ["tests/test_front_b18.py::test_r1424_e8_complement_of_a2_2_is_a2_plus_d4", "tests/test_front_b18.py::test_r1423_only_z6_ii_glues_to_leech", "lean:FourDStrings.FrontB18.det_one_minus_theta", "notes/front-b-18.md"]
+
+[[result]]
+id = "R1425"
+title = "Front B-18 dead end (the Hurwitz route): reading D4 as the Hurwitz quaternions (24 units = 24 roots), left multiplication by the unit (1 + i + j + k)/2 is an automorphism of D4 of order 6 with characteristic polynomial Phi_6^2 (isoclinic angles 1/6, 1/6: the D4 part of Z6-I), but it is not in W(D4) (192 elements, generated by the unit reflections): it is a triality-type automorphism. The gluing lemma only allows Weyl elements, so the quaternionic structure of D4 does not produce 1/2 + 1/3 + 1/6; the Weyl group does (R1423)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1423"]
+evidence = ["tests/test_front_b18.py::test_r1425_hurwitz_rotation_is_not_a_weyl_element", "notes/front-b-18.md"]
+
+[[result]]
+id = "R1426"
+title = "Front B-18 synthesis (replaces R1414): 'the Leech lattice with 6A, whose fixed lattice is the Eisenstein lattice D4 (x) Z[omega], and spacetime a complex line Z[omega] alpha through a root' gives D - 2 = 2 (a complex line), the 3 (D_1 = |Z[w]/(1 - w)|, R1421), chirality (complex <=> chiral, R1421, now a mechanism and not a correlation), the family Z3 (w (x) alpha, R1412), the 27 = 3^3 charge pattern (the other three complex lines of the D4 frame, R1422) and, with the physical conditions of R1505 and the rootlessness of Leech, the right twist Z6-II with angles 1/6 + 1/3 + 1/2 = 1 (R1423-R1424). Remaining inputs: the order 6 itself (6A, chosen by D = 4 and the 3: R1401, R1417) and R1505's conditions. Not derived: the K3/Z6 form of the identity (R1230) as such"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1421", "R1422", "R1423", "R1424", "R1412", "R1411", "R1401", "R1417", "R1505"]
+assumptions = ["each link carries its own status (notes/front-b-18.md §7); the synthesis is a reading of those links as one statement; the identification of 'the' 1/2 + 1/3 + 1/6 = 1 of the mandate with the right twist angles is an interpretation (same arithmetic identity, 1 + 2 + 3 = 6)"]
+evidence = ["notes/front-b-18.md"]
+
+[[result]]
+id = "R1600"
+title = "The 1/6 level-matching miss of R1295 is a Z2 anomaly of the 1/2 sector: for V^2 = 1/6 mod 1/3 the subgroup <g^3> violates level matching and the subgroup <g^2> does not; the exact Z6 partition functions of an R1295 lift of P1 fail to close on <g^3> (defect 2) and close on <g^2> (2e-15). The hypercharge element exp(2 pi i Y) of SU(6) carries the same sixth by itself: Y^2 = 1/2 + 1/3 = 5/6 = 1/6 mod 1/3 (6 of the 12 SM elements; the other 6 differ by the Z2 centre and have V^2 = 0 mod 1/3)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1295", "R1140"]
+evidence = [
+  "tests/test_front_a_sixth.py::test_r1600_the_sixth_is_a_z2_anomaly",
+  "tests/test_front_a_sixth.py::test_r1600_engine_z2_anomaly",
+  "notes/front-a-sixth.md",
+]
+slow_evidence = ["tests/test_front_a_sixth.py::test_r1600_engine_z2_anomaly"]
+
+[[result]]
+id = "R1601"
+title = "The 1/6 can be supplied: lifts of the same 6A-shaped Weyl elements P1 and P2 of order 12 (a mixed-parity 3 + 2 + 1 block, so 6V is not in N and g^6 is a Z2 shift) obey the Z12 condition V^2 in Z/6. With the D4 plane, 279936 + 279936 lifts per profile pass (144 V^2 = 0 or 24 mod 48), all with a mixed SM block; every order-6 lift still misses by 1/6. The exact Z12 engine on the four shortest representatives: closure defect <= 7e-15, N = 1, no tachyons, SU(3) x SU(2) inside one A5 with the plane in D4"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1295", "R1600"]
+evidence = [
+  "tests/test_front_a_sixth.py::test_r1601_order12_census",
+  "tests/test_front_a_sixth.py::test_r1601_z12_models_are_consistent",
+  "notes/front-a-sixth.md",
+]
+slow_evidence = ["tests/test_front_a_sixth.py::test_r1601_z12_models_are_consistent"]
+
+[[result]]
+id = "R1602"
+title = "The Z12 models are not chiral in quarks: in every one computed (four shortest representatives of P1 and P2 and all 48 mixed SM-block classes of P1 up to S4, each with N = 1 and the same net content of 138 singlets) the net number of quark doublets is 0. The (3,2) appears only as a vector-like pair (3,2) + (3bar,2) in the g^6 sector (the Z2 shift sector) and the unbroken group is SU(3) x SU(2) x SU(2) (P1) or SU(3) x SU(2) x SU(3) (P2) times U(1)s. No three-family reading, so no link to the k_Y = 3 reading of front-a-6"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1601"]
+assumptions = ["the P1 scan fixes the other blocks at the shortest completion of each SM block; other completions and the P2 classes beyond the two representatives are not scanned"]
+evidence = [
+  "tests/test_front_a_sixth.py::test_r1601_z12_models_are_consistent",
+  "tests/test_front_a_sixth.py::test_r1602_z12_scan_sample",
+  "notes/front-a-sixth.md",
+]
+slow_evidence = ["tests/test_front_a_sixth.py::test_r1601_z12_models_are_consistent", "tests/test_front_a_sixth.py::test_r1602_z12_scan_sample"]
+
+[[result]]
+id = "R1603"
+title = "Dead ends for the D4-plane obstruction: (a) a right-moving shift or discrete Wilson line is a conjugation, det(1 - theta_R) = 12 (R1290); (b) a left shift commuting with the lift is a change of mu, already in R1295, and a change of lift or cocycle is conjugation by the torus, again a mu; (c) a second Z2 twist (Z6 x Z2) keeps the anomalous cyclic subgroup <g> (level matching is per cyclic subgroup); (d) every 2-plane inside D4 fixed by P1 that glues to the Z6-II right lattice (normal |n_i| <= 4) is one of the 4 D4-images of A2(2) and has no level-matched lift; the plane of P2 is the whole fixed space, hence unique; (e) the other Niemeier lattice with Coxeter number 6, D4^6, has no A2 + A1 in a component; (f) both frame shapes are 1^2 2^2 3^2 6^2, invariant under Fricke W6 and Atkin-Lehner W2, W3, so these involutions map the family to itself"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1290", "R1295"]
+assumptions = ["(b) and (c) are standard arguments (torus conjugation of lifts; Vafa's per-subgroup level matching), not new computations; (e) checks only Coxeter number 6; Niemeier lattices with other Coxeter numbers were not enumerated"]
+evidence = ["tests/test_front_a_sixth.py::test_r1603_dead_ends", "notes/front-a-sixth.md"]
+
+[[result]]
+id = "R1604"
+title = "Hypercharge normalization from charge quantization: if Z = Y + w_col + w_iso + (weights of h hidden SU(3) factors) is a vector of the even lattice L with Z.V integral, every state (massive included) has Q_em + t_col/3 - t_hidden/3 integral and k_Y = 2 (Z^2 - 1/2 - (2/3)(1 + h)) with Z^2 even. Hence k_Y = 5/3 - 4h/3 mod 4 and k_Y/2 = 1/6 mod 1/3 always. Without hidden help (no fractional charges at all) k_Y is in {5/3, 17/3, 29/3, ...}; with one hidden SU(3) {1/3, 13/3, 25/3, ...}; with two {3, 7, ...}"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1145"]
+assumptions = ["SU(3) and SU(2) at level 1, Y in the Cartan of the lattice CFT; the derivation is a paper argument (a variant of Schellekens, Phys. Lett. B 237 (1990) 363, not reread); the code checks the arithmetic and the two models of R1605"]
+evidence = ["tests/test_front_a_sixth.py::test_r1604_k_y_ladder", "notes/front-a-sixth.md"]
+
+[[result]]
+id = "R1605"
+title = "k_Y = 25/3 is not 5 x 5/3: in model B, Z' = Y + w_col + w_iso - w(SU(3)_b4) lies in L with Z'.V = 0 and Z'^2 = 6, the unique choice over the five hidden SU(3) factors, so k_Y = 2 (6 - 1/2 - 2/3 - 2/3) = 25/3; the fractional charges are exactly hidden SU(3)_b4 triality. Front-a-6's k_Y = 3 reading has Z''^2 = 4 with two hidden SU(3) (from the broken SU(6) and block 3): 2 (4 - 1/2 - 3 (2/3)) = 3; Z'' is a shortest vector of its glue class (Lambda^2, w1, w1, 0; spinor). The -5/6 entries are SU(6) fundamental weights, norm 5/6 = 1 - 1/6; 25/3 = 5 x 5/3 is numerology"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1604", "R1145"]
+evidence = ["tests/test_front_a_sixth.py::test_r1605_charge_vector_in_the_lattice", "notes/front-a-sixth.md"]
+
+[[result]]
+id = "R1606"
+title = "The 72 colourless fractional states of model B (helicity +1/2 Weyl states, hidden dimensions counted): 27 from the 1/2 sector g^3 and 45 from the 1/6 sector g^5; charges +1/3 (24), -1/3 (24), +2/3 (12), -2/3 (12); all SU(2) singlets and all triplets or antitriplets of the hidden SU(3)_b4, so 72 = 3 x 24 with the 3 = hidden colour (24 SU(3)_b4 multiplets: 9 + 15). Under the family SU(3)_F 27 are in triplets and 45 are singlets: not 3 copies of a 24. Links to chi(K3) = 24 or to the rule of 4 are numerology"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1145", "R1605"]
+evidence = ["tests/test_front_a_sixth.py::test_r1606_the_72_fractional_states", "notes/front-a-sixth.md"]
+slow_evidence = ["tests/test_front_a_sixth.py::test_r1606_the_72_fractional_states"]
+
+[[result]]
+id = "R1607"
+title = "Front A-sixth verdict: the sixth is the Z2 (1/2-sector) anomaly carried by the hypercharge element itself (Y^2 = 5/6); doubling the lift to order 12 removes it and gives consistent N = 1 models with 3 + 2 + 1 in one A5 and the plane in D4, but with no net quark doublets in everything computed. k_Y is set by the length of the charge-quantization lattice vector and the number of hidden SU(3) that confine the fractional charges, not by a factor 5"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1600", "R1601", "R1602", "R1603", "R1604", "R1605", "R1606"]
+assumptions = ["reading of R1600-R1606 and R1608"]
+evidence = ["notes/front-a-sixth.md"]
+
+[[result]]
+id = "R1608"
+title = "The Z12 fix seen as two steps: orbifolding first by the pure Z2 shift W = 6V replaces N(A5^4 D4) by its Kneser 2-neighbour N' = N0 u (N0 + W). For the P1 representatives N' has 128 + 16 = 144 roots (Coxeter number 6) and keeps A5^3, so N' is again A5^4 D4 (D4^6 has no A5): the SM block's A3 + A1 plus 16 new roots form a new A5. The fix is a re-gluing of the same Niemeier lattice, not a different one; on N' the element has order 6 and is level matched, so by R1295 it is not a 6A-shaped Weyl lift of N'"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1601", "R1295"]
+assumptions = ["root count by coset shells (entries |n| <= 3, enough for norm 2); the identification uses only the root count and A5^3 inside N0; the last clause is a consequence of R1295, not a separate computation"]
+evidence = ["tests/test_front_a_sixth.py::test_r1608_kneser_neighbour_is_a5_4_d4_again", "notes/front-a-sixth.md"]
+slow_evidence = ["tests/test_front_a_sixth.py::test_r1608_kneser_neighbour_is_a5_4_d4_again"]
+
+[[result]]
+id = "R1340"
+title = "Front B-17 (Q1 proved): the pure-left lattice L_L of L_omega at the Leech point (rank 8, det 1296) is isometric to A2 (x) D4, theta-equivariantly (theta = rotation of A2 (x) 1): explicit unimodular basis with Gram kron(A2, D4) whose second half is theta of the first. Hence it carries the strong 6-modularity of R1403; its 3-partial dual is exactly (1 - theta)^{-1} L_L (the 81 left fixed points of theta), and the family glue vector lies there with D4 class (0, 0, 1, 2) mod 3 (D4-norm 1 mod 3), glued diagonally to the fixed point w of the 1/3 plane (q = 1/3 - 1/3 = 0)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1332"]
+assumptions = ["exact integer arithmetic; the strong 6-modularity is inherited from R1403 through the isometry (R1403 is on branch opus-5.5-high/front-b-13)"]
+evidence = ["tests/test_front_b17.py::test_r1340_left_lattice_is_a2_tensor_d4", "notes/front-b-17.md"]
+
+[[result]]
+id = "R1341"
+title = "Front B-17 reading of R1340: the 3 of the families is the same 3 on both sides of the Leech point: on the right the fixed points A2*/A2 of the 1/3 plane, on the left the kernel of the 3-modularity (Atkin-Lehner W_3) of the A2 factor of A2 (x) D4 = Lambda^{6A}; a family is a diagonal pair (left fixed point, right fixed point). The D4 factor (W_2) is family-blind"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1340", "R1316"]
+assumptions = ["R1403 (Lambda^{6A} = A2 (x) D4, strongly 6-modular) lives on branch opus-5.5-high/front-b-13, not merged here; L_L and Lambda^g are different sublattices of the Leech side with the same isometry class; no map between them is used"]
+evidence = ["notes/front-b-17.md"]
+
+[[result]]
+id = "R1342"
+title = "Front B-17: at every det-432 cusp of the 4-ball (all of them in the window are checked on three representatives), L_omega = H ⊕ K exactly, with H the even unimodular (2, 2) Narain lattice of the symmetric Z3 torus (theta block-diagonal, the standard Z3 rotation) and K ≅ A2 ⊕ A2(2) ⊕ A2(2) theta-equivariantly. The translations (1 - theta)^{-1} H reach all 9 classes of the family Heisenberg group F_3^2 and (1 - theta)^{-1} K reaches none: the three families are exactly the three fixed points of the torus H, and K is family-blind"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1335", "R1311"]
+assumptions = ["K checked by explicit equivariant basis; cusps from the window of Leech-majorant <= 12 (contains every isotropic line of height >= 0.096)"]
+evidence = ["tests/test_front_b17.py::test_r1342_det432_cusps_split_into_z3_torus_and_family_blind_k", "notes/front-b-17.md"]
+
+[[result]]
+id = "R1343"
+title = "Front B-17: the family couplings in the frame of a cusp. In Narain coordinates (n, w, k) of H ⊕ K with moduli (G, B, Wilson lines A), Poisson over the momenta writes the Siegel theta at rho as a sum over instanton numbers (m, w); the class c = (1,2).m + (2,1).w mod 3 splits it into three family norms N_j (an explicit Fourier-Jacobi series with K-thetas Theta_K[Aw](rho; Am)). Without Wilson lines N_j = Theta_K(rho) (2/sqrt3) Im T |Theta_{A2+jw}(T)|^2 exactly (the benchmark). Equivalently N_j = (1/3) sum_s omega^{-sj} Z_s with Z_s the theta of L_omega shifted by s delta (delta generating (1 - theta)^{-1} I / I) and twined by exp(-2 pi i <s delta, lambda>), which is intrinsic to the cusp. Off the Wilson-line-free sub-ball N_j is not |holomorphic|^2: |y_j|^2 := N_j is a frame-dependent definition"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1330", "R1331", "R1342"]
+assumptions = ["identities checked to 1e-8; reading N_j as |y_j|^2 in the cusp frame is a physical argument (exact on the split sub-ball, by R1330)"]
+evidence = ["tests/test_front_b17.py::test_r1343_family_projector_reproduces_benchmark", "tests/test_front_b17.py::test_r1343_instanton_form_with_wilson_lines", "notes/front-b-17.md"]
+
+[[result]]
+id = "R1344"
+title = "Front B-17 (Q2 at the Leech point): the Leech point is far from every cusp: its height Im T = sqrt(det G) is at most sqrt3/8 = 0.2165 (benchmark units, where the symmetric point has 0.87), and |q|^{1/3} >= 0.63, so truncated Fourier-Jacobi series are not controlled; the full sums are exact lattice sums (truncation error < 1e-9). Family ratios |y1/y0| = sqrt(N1/N0): 1.0828 (X frame, height 0.0962), 0.9511 (Z/other, 0.1237), 1.2569 (Z/other, 0.2165): O(1), no hierarchy at the Leech point in any det-432 cusp frame; |y1| = |y2| exactly. The leading term alone gives 1.33 instead of 0.95 in the 0.1237 frame. Front-b-16's two guesses (0.085, 0.007) are not supported. Observation: Z and 'other' cusps of equal height give identical twined sums (hint that the Leech stabilizer permutes the lines Z, XZ, XZ^2; not proved)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1343", "R1332", "R1337"]
+assumptions = ["window Leech-majorant <= 12; frame-dependent definition of |y_j| (R1343); det-27 and E6 cusps not treated"]
+evidence = ["tests/test_front_b17.py::test_r1344_leech_point_in_every_cusp_frame", "notes/front-b-17.md"]
+
+[[result]]
+id = "R1345"
+title = "Front B-17: along the geodesic from the Leech point to a det-432 cusp (G -> lambda G at the Leech B field and Wilson lines) the family ratio becomes |y1/y0| ≈ kappa 3 e^{-2 pi t/3} with kappa = 0.5747 (Z/other frame) and 0.5773 (X frame), within 0.5 % of 1/sqrt3; the Leech Wilson lines only rescale the benchmark. 1/300 needs t ≈ 3.0, i.e. about 14 to 31 times the Leech height (depending on the frame)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1343", "R1336"]
+assumptions = ["the scaling of G at fixed (B, A) is taken as the geodesic to the cusp; the origin of 1/sqrt3 (interference of the three leading instantons with Wilson-line phases) is an idea to check"]
+evidence = ["tests/test_front_b17.py::test_r1345_fourier_jacobi_along_the_geodesic_to_the_cusp", "notes/front-b-17.md"]
+
+[[result]]
+id = "R1346"
+title = "Front B-17 (Q3, bigger picture): yes, the ball has cusps whose decompactifying torus is the 1/3-plane torus: at the det-432 cusps H is the symmetric Z3 torus whose right movers are the 1/3 plane and whose three fixed points carry the whole family Heisenberg group (R1342); the Z-line cusps are its geometric (large-volume, localized-Higgs) frame, the X-line cusps the T-dual frame, as in the four cusps of Gamma(3). So the family hierarchy is the size of the very torus whose fixed points give D = 4, chirality and the 3 (R1316): log(heavy/light) ≈ 2 pi Im T/3 + log(1/(3 kappa)). At the Leech point that torus is sub-stringy (Im T <= 0.22), and the families are nearly degenerate; a realistic hierarchy needs a modulus of the omega-block, not the Leech point itself"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1342", "R1344", "R1345", "R1316"]
+assumptions = ["only the omega-block decompactifies at these cusps (the fixed and zeta6 blocks are untouched), so this is the 'E-torus' part of a K3 x T^2/Z6 limit, not the full geometric limit; the B^4 moduli are taken as unlifted untwisted moduli (R1323)"]
+evidence = ["notes/front-b-17.md"]
+
+[[result]]
+id = "R1347"
+title = "Front B-17 dead ends and limits: (i) no 'leading instanton' estimate at the Leech point (|q|^{1/3} >= 0.63; the first term misses by 40 %); (ii) individual y_j are not holomorphic off the Wilson-line-free sub-ball (N_j is a sesquilinear sum over K-momenta), so frame dependence (0.95 to 1.26 at Leech) is intrinsic, not a numerical error; (iii) the det-27 (A2^3-like) cusps do not split as unimodular ⊕ K (det H = 16) and were not expanded; (iv) a single-frame value |y1/y0| at the Leech point therefore needs the physical Higgs direction, i.e. the Leech stabilizer (front-b-15)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1343", "R1344"]
+assumptions = ["statements (i)-(iii) rest on the numbers of R1344-R1345"]
+evidence = ["notes/front-b-17.md"]
+
+[[result]]
+id = "R1350"
+title = "Front B-20: the stabilizer of the Leech point in U(L_omega) (theta-commuting isometries preserving L_L and L_R) has order 864 (3456 unitary automorphisms of L_L ≅ Z[omega] (x) D4 times the 6 units of L_R = A2(-1), glued); it acts on the family Heisenberg group F_3^2 through Z6 = <-1, X -> X, Z -> XZ>. The elements of C_Co0(6A) that fix the spacetime plane K pointwise (48 automorphisms of Lambda^g = A2 (x) D4 times <g>, 288 elements, extended by 1 on the right lattice) restrict to 144 of them and act through the Z3 of transvections fixing X. So the Leech point fixes the X line and permutes Z, XZ, XZ^2 cyclically; on cusps it maps Z-line cusps to XZ/XZ^2-line cusps of the same Leech height and X-line cusps to X-line cusps (explains the R1344 observation)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1340", "R1344", "R1410"]
+assumptions = ["internal symmetry = element of C_Co0(6A) fixing the spacetime plane pointwise (extended by 1 on N); the -1 of F_3^2 comes from the central -1 of Gamma combined with a pi rotation of the transverse plane (Lorentz), physical argument"]
+evidence = ["tests/test_front_b20.py::test_r1350_leech_stabilizer_fixes_the_x_line_and_permutes_the_others", "tests/test_front_b20.py::test_r1350_transvection_maps_z_cusps_to_other_cusps_of_the_same_height", "notes/front-b-20.md"]
+
+[[result]]
+id = "R1351"
+title = "Front B-20: Weil constraint on the family Yukawa vector. The Weil lift U (det 1) of the transvection X -> X, Z -> XZ acts on the Heisenberg-invariant Yukawa tensors Y_abc = y_{b-a} delta(a+b+c=0) with eigenvalue 1 on {y0 + y1 + y2 = 0} and omega on (1, 1, 1); the inversion gives y1 = ±y2. A Z3-symmetric Yukawa vector at the Leech point is therefore (1, 1, 1) or (2, -1, -1) (or (0, 1, -1)) in the Z frame: |y1/y0| = 1 or 1/2. Which one depends on the cube-root phase of the lift on the twisted sector, not computed here"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1350", "R1321"]
+assumptions = ["the three legs of the coupling carry the same Heisenberg representation and the symmetry acts on them by the same Weil lift (up to a common scalar), as in the texture of R1321"]
+evidence = ["tests/test_front_b20.py::test_r1351_weil_eigenspaces_on_the_yukawa_vector", "notes/front-b-20.md"]
+
+[[result]]
+id = "R1352"
+title = "Front B-20: Hesse criterion for a massless family. For M[f1, f2] = y[f2 - f1] h[-f1 - f2], det M = h0 h1 h2 (y0^3 + y1^3 + y2^3) - y0 y1 y2 (h0^3 + h1^3 + h2^3): one family is massless exactly when the Yukawa vector y and the Higgs vev h lie on the same cubic of the Hesse pencil x0^3 + x1^3 + x2^3 = mu x0 x1 x2. All Z3-symmetric vectors (R1351) lie on its singular member mu = 3 (three lines), so at the Leech point every Z3-symmetric Higgs leaves at least one family massless; y = h = (1, 1, 1) is the democratic rank-1 texture (1, 0, 0), y = (2, -1, -1) with h = (1, 1, 1) gives (1, 1, 0)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1351"]
+assumptions = ["tree-level texture of R1321 (s = 0)"]
+evidence = ["tests/test_front_b20.py::test_r1352_hesse_criterion_and_massless_family_at_the_leech_point", "notes/front-b-20.md"]
+
+[[result]]
+id = "R1353"
+title = "Front B-20 (physical frame at the Leech point): the det-1 normalization of the Weil lift and the benchmark elliptic point T = rho - 1 (whose stabilizer also fixes the X cusp; y = (1, -1/2, -1/2) exactly) both select the eigenspace {sum y = 0}: y(Leech) ∝ (2, -1, -1) in the Z frame, |y1/y0| = 1/2 (and 0/inf in the X frame). The symmetric Higgs direction is the X eigenvector (1, 1, 1), the only isolated fixed point; the resulting texture is (1, 1, 0): two degenerate heavy families and one massless. Consequence: the frame norms N_j of R1343-R1344 (Z-frame ratios 0.951 and 1.257, different for two Z cusps) are not |y_j|^2 at the Leech point"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1351", "R1352", "R1344"]
+assumptions = ["the CFT acts on the three twisted ground states by the det-1 Weil lift (not proved; the alternative (1, 1, 1) would give the democratic texture (1, 0, 0)); the benchmark element carries a nontrivial automorphy factor, so it is supporting evidence, not a proof"]
+evidence = ["tests/test_front_b20.py::test_r1351_weil_eigenspaces_on_the_yukawa_vector", "notes/front-b-20.md"]
+
+[[result]]
+id = "R1354"
+title = "Front B-20 (kappa): along G -> lambda G at the Leech (B, A), kappa^2 tends exactly to (1/9) times the sum of the K-theta factors of the 9 leading class-1 instantons. The 3 with w = 0 carry Theta_K(rho) twisted by the character k -> exp(-2 pi i <k, A m>) (ratio 1.031, 1.040, 1.036), the 6 with w != 0 have Theta_K shifted by the fractional Wilson vector A w and are suppressed (|.| < 0.06). kappa = 0.574698 (Z/other, height 0.1237), 0.577301 (X, 0.0962), 0.584131 (Z/other, 0.2165): 1/sqrt3 up to corrections of order e^{-pi sqrt3}, not exactly. The 'phases (1, 1, omega)' mechanism is wrong: the 1/3 means that only 3 of 9 instantons survive the Wilson lines"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1343", "R1345"]
+assumptions = ["limit taken term by term on the minimal-action instantons of the Poisson-dual series (R1343); agrees with the finite-lambda values of R1345 to 1e-6"]
+evidence = ["tests/test_front_b20.py::test_r1354_kappa_is_one_over_sqrt3_only_to_leading_order", "notes/front-b-20.md"]
+
+[[result]]
+id = "R1355"
+title = "Front B-20: the fixed loci of the internal Z3. Of the 18 internal order-3 elements acting as a transvection, 2 fix only the Leech point (fixed lattice rank 2) and 16 fix a complex disc through it (fixed lattice rank 4, det 81, signature (2, 2)) whose cusps are all family-blind (det K = 48, 24 roots, family line 'none'). On such a disc the Yukawa vector stays in one Weil eigenspace, so |y1/y0| (Z frame) is constant; no Z3-symmetric locus reaches a Z or X cusp, where the hierarchy lives"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1350", "R1351"]
+assumptions = ["cusps of the disc from isotropic vectors of Leech majorant <= 60 in the fixed lattice; constancy along the disc assumes y is continuous and nonzero there"]
+evidence = ["tests/test_front_b20.py::test_r1355_symmetric_loci_do_not_reach_family_cusps", "notes/front-b-20.md"]
+
+[[result]]
+id = "R1356"
+title = "Front B-20 (measured masses, PDG 2024): on the Wilson-line-free sub-ball (B = 0), a Z-localized Higgs gives masses (|y0|, |y1|, |y1|), so one Im T fixes one ratio: m_mu/m_tau -> Im T = 1.872, m_e/m_tau -> 4.418, m_c/m_t -> 2.869, m_u/m_t -> 5.914. Both ratios of a sector need a second parameter, e.g. a Higgs admixture h = (1, eta, eta): leptons Im T = 2.201, eta = 0.0296; up quarks Im T = 3.199, |eta| = 0.0037. That is 10 to 26 times the Leech heights"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1343", "R1345"]
+assumptions = ["PDG 2024 masses (Navas et al., Phys. Rev. D 110 (2024) 030001); quark ratios mix scales (m_u at 2 GeV, m_c at m_c, m_t pole), which moves Im T by about 0.1-0.3; no Wilson lines, no RG running, tree-level texture of R1321"]
+evidence = ["tests/test_front_b20.py::test_r1356_pdg_heights", "notes/front-b-20.md"]
+
+[[result]]
+id = "R1357"
+title = "Front B-20 (bigger picture): the observed hierarchy is reachable only at a tuned point, not at a natural one. Symmetric points (Leech, elliptic points of the cusp tori) have |y1/y0| = O(1) and bounded heights (Im T <= 1); the only symmetric locus that reaches a family cusp is a whole sub-ball, the Wilson-line-free one (fixed by 1_H ⊕ -1_K), on which Im T is a free modulus. The central -1 forces |y1| = |y2| everywhere on the ball, so a Z-localized Higgs always gives two degenerate light families; splitting e from mu needs a second small number (a Higgs misalignment eta ~ 0.03). Exponential sensitivity makes the tuning mild (Im T ~ 2-3, O(1)), but nothing in the lattice picks that value"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1342", "R1350", "R1355", "R1356"]
+assumptions = ["moduli of B^4 unlifted (R1323); the -1 symmetry is the central -1 of Gamma combined with a Lorentz pi rotation; 'natural' = fixed by a nontrivial finite subgroup of U(L_omega)"]
+evidence = ["notes/front-b-20.md"]

@@ -1185,3 +1185,6 @@ your memory, and other models read it.
   and decay promptly. Next: core-54 = P47 string thresholds (N=2 sectors), need +3..+4 in a3^-1 - a2^-1.
 - 2026-12-17: integrated core-50 (R850–R856): 75 Z6-II shift classes; 7379 models; three distinct 3-family models P47, P50a, P50b;
   none better without SUSY. Next: core-55 = P50a vacuum + plane-2 R-symmetry check.
+- 2026-12-17: integrated core-54 (R890–R895): P47 N=2 thresholds universal for the SM (SM inside diagonal SU(5)_2); no moduli help;
+  SM-only breaking threshold excluded by proton decay; light Q + breaking threshold fits exactly but Q is tuned.
+  Next: core-56 = is the P47 class compatible with the 6A D=4 chain (gauge lattice vs 6A frame)?

@@ -1,6 +1,20 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, vigésima sexta entrada): P47 tiene dos hermanos
+## Lo último (17 de diciembre, vigésima séptima entrada): sin superpartners, P47 necesita un ajuste fino
+
+La esperanza era que las correcciones propias de la cuerda (los "umbrales", que dependen del tamaño de las dimensiones ocultas)
+arreglaran las fuerzas de P47 sin necesidad de superpartners ni de quarks ligeros.
+
+**No pueden** (*comprobado por código*). En P47 todo el Modelo Estándar vive dentro de un único SU(5), y por eso esas correcciones salen
+exactamente iguales para las tres fuerzas, para cualquier tamaño de las dimensiones ocultas. Una corrección igual para todas no cambia la
+diferencia entre ellas.
+
+**Balance de P47 sin superpartners**: las fuerzas solo cuadran con un quark ligero que la cuerda no produce de forma natural (haría falta
+una casualidad de 1 entre un millón o más). **Con superpartners**, en cambio, cuadran con menos de un 1 % de error. Eso no prueba que
+existan los superpartners; dice que, dentro de esta familia de modelos, son la opción natural. Queda por ver si sus hermanos P50a y P50b
+tienen un vacío mejor.
+
+## 17 de diciembre (vigésima sexta entrada): P47 tiene dos hermanos
 
 Hemos repasado **todas** las formas posibles de aplicar el giro Z6-II a la cuerda SO(32) (75 tipos distintos) con todas las líneas de Wilson
 que pueden dar un número impar de familias: 7379 modelos consistentes (*comprobado por código*).

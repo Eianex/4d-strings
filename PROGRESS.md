@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (vigésima séptima entrada) · Núcleo, parte 54: los umbrales de cuerda de P47 son universales
+
+- **R890** (*comprobado por código, exacto*). Espectros N = 2 de los sectores ⟨θ²⟩ (Z3, fija el plano 3, lleva W5 y W6) y ⟨θ³⟩ (Z2, fija
+  el plano 2), con el test de anomalías 6D H − V = 244. Las líneas de Wilson sí distinguen SU(5) del SU(3) oculto, pero en el Modelo
+  Estándar (k = 2, 2, 10/3) los coeficientes son iguales en cada clase: (12, 12, 20) en ⟨θ²⟩ y (48, 48, 80) en ⟨θ³⟩.
+- **R891–R892** (*código para los coeficientes; teoría de grupos para la parte constante*). Como Y = Y_a + Y_b, todo el Modelo Estándar
+  está dentro del SU(5)₂ diagonal: **Δ(α₃⁻¹ − α₂⁻¹) = Δ(α₂⁻¹ − α₁⁻¹) = 0 para todo T y U**. Ningún modulus ayuda, con o sin SUSY; solo
+  mueven el acoplo común (perturbatividad: Im T₃ ≲ 50, Im T₂ ≲ 19 con SUSY).
+- **R893** (*comprobado por código*). Umbral de la ruptura SU(5) × SU(5) → Modelo Estándar sin fragmentos ligeros: exige bosones X/Y a
+  ≤ 2·10¹³ GeV, unas 200 veces por debajo del límite de desintegración del protón. Excluido.
+- **R894** (*comprobado por código*). Con un Q ligero, el ajuste es exacto (α_s = 0,1180) con v₂/v₃ ≈ 0,1–0,23 y M_XY = 4,5–8,8·10¹⁵ GeV;
+  ya no hace falta el segundo fragmento de core-52, pero el Q ligero sigue costando el ajuste de core-53.
+- **Veredicto.** P47 no encaja los acoplos sin superpartners y sin ajuste fino, para ningún valor de los moduli. Con SUSY, 0,8 %.
+
 ## 17 de diciembre de 2026 (vigésima sexta entrada) · Núcleo, parte 50: P47 no es el único; dos modelos nuevos de tres familias (P50a, P50b)
 
 - **R850** (*comprobado por código, exhaustivo*). Hay exactamente 75 desplazamientos Z6-II inequivalentes de Spin(32)/Z2 (51 enteros,

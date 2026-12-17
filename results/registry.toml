@@ -7040,3 +7040,74 @@ date = "2026-12-17"
 depends_on = ["R844", "R845", "R854", "R855"]
 assumptions = ["one-loop running, O(1) coefficients and the lowest-order mass operators of R845", "uniqueness statements hold within the R850-R853 ansatz and value sets only"]
 evidence = ["notes/core-50.md", "tests/test_core_fifty.py::test_r855_criteria_new_models", "src/strings4d/core_fifty.py"]
+[[result]]
+id = "R890"
+title = "N = 2 sectors of P47 (Z6-II, v = (1,2,-3)/6, W5, W6 in plane 3): the theory of <theta^2> (Z3, fixes plane 3, weight 1/2) has dim G_6D = 202 and 446 hypers, the theory of <theta^3> (Z2, fixes plane 2, weight 1/3, W5 and W6 discrete) has dim G_6D = 88 and 332 hypers: n_H - n_V = 244 in both (6D gravitational anomaly). Beta coefficients (Q.Q = k/2): SU(5)_a = SU(5)_b: b^<theta^2> = 6, split by Wilson-line momentum class chi = (0,0), (0,1/2), (1/2,0), (1/2,1/2) as -9, 13, 7, -5, and b^<theta^3> = 24; hidden SU(3): 6 (classes -5, 9, 11, -9) and 0. So b' = (3, 8) for each SU(5) and (3, 0) for the hidden SU(3): the Wilson lines make the classes non-universal between SU(5) and SU(3), but SU(5)_a and SU(5)_b are identical"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R690", "R825"]
+assumptions = ["N = 2 spectra from the P47 sector machinery of core_fortyseven (fixed-point classes, translation phases); each twisted state counted at every plane-1 fixed point (3 or 4)", "the <theta^2> Wilson lines are moduli of the fixed torus: classes by the momentum shift chi = (x.W5 - V_g.W5/2, x.W6 - V_g.W6/2) mod 1", "neutral untwisted K3 moduli added by hand (2 for T4/Z3, 4 for T4/Z2) in the 244 check"]
+evidence = ["src/strings4d/core_fiftyfour.py::n2_spectrum", "src/strings4d/core_fiftyfour.py::n2_betas", "tests/test_core_fiftyfour.py::test_r890_n2_spectra_and_betas", "notes/core-54.md"]
+
+[[result]]
+id = "R891"
+title = "The moduli-dependent string thresholds of P47 are exactly universal for the Standard Model: restricted to each N = 2 sector, (b_3, b_2, b_Y) = (12, 12, 20) for <theta^2> (b_1 = (3/5) b_Y = 12) and (48, 48, 80) for <theta^3> (b_1 = 48) at k = 2, 2, 10/3, and the equality b_i/k_i holds class by class in every Wilson-line momentum class. Hence Delta(alpha_3^-1 - alpha_2^-1) = Delta(alpha_2^-1 - alpha_1^-1) = 0 for every T3, U3, T2 (checked numerically on the massless class, exactly on the coefficients). Reason: colour, SU(2)_L and Y all lie in the diagonal SU(5)_2 of SU(5)_a x SU(5)_b (Y = Y_a + Y_b, k_Y = 10/3 exactly), every string state is an SU(5)_a x SU(5)_b representation and the Wilson lines commute with both factors, so only Delta_a + Delta_b enters the SM couplings; the same argument covers the moduli-independent part"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R890", "R692", "R821"]
+assumptions = ["DKL form of the N = 2 threshold with class-by-class coefficients; the chi != 0 functions F_chi are not evaluated (their coefficients are already universal)", "moduli-independent part: group-theory argument (the vacuum before the Phi vevs has unbroken SU(5)_a x SU(5)_b)"]
+evidence = ["src/strings4d/core_fiftyfour.py::sm_table", "src/strings4d/core_fiftyfour.py::nonuniversal_string", "tests/test_core_fiftyfour.py::test_r891_sm_thresholds_universal_for_all_moduli", "notes/core-54.md"]
+
+[[result]]
+id = "R892"
+title = "No value of the moduli can supply the non-universal threshold the non-SUSY fit needs: two-loop SM-only running requires (d21, d32) = (+7.9, -0.7) at M_X = 1e16 GeV, and SM + Q(1.5 TeV) requires (-1.3, +2.5) (+3 to +4 at the alpha_1 = alpha_2 crossing, R871), while the string moduli give (0, 0) at every T, so the 'required T' does not exist, near the self-dual points or at large T, with or without spacetime SUSY. The moduli only move the universal coupling: at large volume Delta_SU5 ~ pi Im T3 + (8 pi / 3) Im T2, which with alpha_string^-1 = alpha_X^-1/2 - Delta/4pi > 0 bounds Im T3 < 2 alpha_X^-1 (~50 SUSY, ~80 non-SUSY) and Im T2 < (3/4) alpha_X^-1 (~19 and ~30) if the Green-Schwarz term is neglected"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R891", "R871", "R873"]
+assumptions = ["requirements: numerical (core_fiftytwo two-loop running, needed_delta)", "large-volume slope (pi/3) Im T per class: Poisson zero-orbit argument, not computed for chi != 0", "perturbativity bound: Green-Schwarz coefficient set to zero, alpha_X^-1 at M_string approximated by 25 (SUSY) or 40 (non-SUSY)"]
+evidence = ["src/strings4d/core_fiftyfour.py::needed", "src/strings4d/core_fiftyfour.py::large_volume_slope", "src/strings4d/core_fiftyfour.py::perturbative_bound", "tests/test_core_fiftyfour.py::test_r892_universal_growth_and_bound", "notes/core-54.md"]
+
+[[result]]
+id = "R893"
+title = "Field-theory threshold of SU(5)_a x SU(5)_b -> SM by Phi = Phi-bar = diag(v3, v3, v3, v2, v2), with SM-only light content (no superpartners, no light fragments), two-loop SM running and one-loop matching: heavy vectors (octet 2g v3, triplet 2g v2, X' g(v3 + v2), X/Y g|v3 - v2|, each -(7/2) T with its Goldstone) and the physical Phi scalars (at f = 1/3, 1, 3 times their vector mass). For every r = v2/v3 in 1e-3..1e3 the exact alpha_1 = alpha_2 matching point has M_XY <= 2e13 GeV (best: r ~ 30, alpha_s = 0.117), 200 times below the proton bound ~4e15 GeV. Exact unification without superpartners and without light fragments is therefore excluded in P47 (reproduces at two loops the one-loop 17 % failure of R845)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R845", "R870", "R830"]
+assumptions = ["heavy spectrum of core_fortynine.product_group_pieces (non-SUSY: superpartners and Phi fermions not light)", "step-function decoupling, one-loop matching at the heaviest state, two-loop SM running", "proton bound of core_fortynine (M_X >~ 4e15 GeV sqrt(40 alpha_X))"]
+evidence = ["src/strings4d/core_fiftyfour.py::max_root_mxy", "src/strings4d/core_fiftyfour.py::solve_r", "tests/test_core_fiftyfour.py::test_r893_sm_only_breaking_threshold_needs_light_xy", "notes/core-54.md"]
+
+[[result]]
+id = "R894"
+title = "With one light vector-like Q the diagonal-breaking threshold replaces the second fragment of core-52: two loops, alpha_em and sin^2 exact, alpha_s = 0.1180 exactly at v2/v3 = 0.097 (Q at 1.5 TeV; M8 = 1.9e16, M3 = 1.9e15, M_XY = 8.8e15 GeV, alpha_X^-1 = 40), 0.145 (Q at 10 TeV) and 0.23 (Q at 100 TeV, M_XY = 4.5e15, at the proton bound); the 1 % window is Delta log10 r ~ 0.03, the 3 % window ~ 0.1, and f = 1/3..3 shifts r by ~0.1 in log10. The non-universal +3..+4 units come from the light axial SU(2)-triplet vector (M3/M8 = r). With spacetime SUSY the one-loop product-group fit already reaches 0.8 % (R845 reproduced); the string thresholds do not change either case"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R893", "R871", "R872", "R845"]
+assumptions = ["as R893; v2/v3 is a free (flat in the SUSY limit, R861) modulus", "Q light is the core-53 tuning (R881, R882), not explained here"]
+evidence = ["src/strings4d/core_fiftyfour.py::exact_r", "src/strings4d/core_fiftyfour.py::window", "tests/test_core_fiftyfour.py::test_r894_breaking_threshold_replaces_second_fragment", "notes/core-54.md"]
+
+[[result]]
+id = "R895"
+title = "Verdict core-54: P47 cannot fit the measured couplings without superpartners and without a tuned light fragment, at any moduli. The string thresholds (N = 2 sectors with Wilson lines) are exactly universal for the SM because the whole SM sits in the diagonal SU(5)_2 (R891), so no T helps (R892); the field-theory threshold of SU(5)_a x SU(5)_b -> SM fixes alpha_s only with X/Y bosons at ~2e13 GeV, excluded by proton decay (R893). With the core-53 tuned light Q, the breaking threshold at v2/v3 ~ 0.1-0.2 makes the fit exact and removes the need for a second light fragment (R894). With spacetime SUSY the fit works at ~1 % and the moduli are free up to Im T3 < ~50, Im T2 < ~19"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R891", "R892", "R893", "R894", "R885"]
+assumptions = ["no spacetime SUSY (owner direction), worldsheet SUSY kept", "one-loop thresholds, two-loop running", "heavy spectrum at the vev scale as in core-49 (other light fragments would reopen the question)"]
+evidence = ["notes/core-54.md", "tests/test_core_fiftyfour.py"]

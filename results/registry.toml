@@ -9617,3 +9617,99 @@ date = "2026-12-17"
 depends_on = ["R1300", "R1301", "R1302", "R1303", "R1304", "R1305"]
 assumptions = ["reading of R1300-R1305"]
 evidence = ["notes/front-b-11.md"]
+
+[[result]]
+id = "R1400"
+title = "Front B-13: twisted sectors are the cusps of Gamma_0(N): for square-free N the cusp 1/c carries the g^c-twisted sector, its width N/c is the order of g^c (widths 1, 2, 3, 6 for N = 6, sum psi(6) = sigma(6) = 12), and the Atkin-Lehner involution W_Q sends the untwisted cusp to the order-Q sector while acting on cycle lengths by l -> lQ/gcd(l,Q)^2 (W_6: 1<->6, 2<->3; W_2: 1<->2, 3<->6; W_3: 1<->3, 2<->6). Hence eta_g is invariant under the whole Atkin-Lehner group (every twisted sector dual to the untwisted one) iff m_l is the same for every divisor l, i.e. m_l = 24/sigma(N) = D - 2: the divisor rule R001 follows from this one symmetry. The Atkin-Lehner group is transitive on the cusps iff N is square-free"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R001", "R1224"]
+assumptions = ["cusp <-> sector dictionary: a modular transformation with lower row (c, d) turns the g-twined trace into the g^c-twisted sector (standard orbifold convention, up to g -> g^-1); action of W_Q on eta(l tau) is the standard one for eta quotients (constant factors ignored); the code checks N built from 2 and 3 (N <= 72 for transitivity), the general statement has the elementary proof given in the note"]
+evidence = ["tests/test_front_b13.py::test_r1400_sectors_are_cusps_and_atkin_lehner_gives_the_divisor_rule", "notes/front-b-13.md"]
+
+[[result]]
+id = "R1401"
+title = "Front B-13: at order 6 the Fricke involution alone forces 6A and D = 4: balance m_1 = m_6, m_2 = m_3 with 24 strands reads 7 m_1 + 5 m_2 = 24, whose only non-negative solution is (2, 2), so the shape is 1^2 2^2 3^2 6^2 and D - 2 = m_1 = 2 (no all-powers condition, no Moebius inversion). Fricke does not choose N: among N <= 24 built from 2 and 3, Fricke-balanced shapes with a fixed strand exist for N = 2, 3, 4, 6, 8 (D - 2 = 8, 6, 2 or 4, 2, 2), and in this census Fricke balance equals full Atkin-Lehner invariance"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1400"]
+assumptions = ["'Fricke-invariant' read as the balance m_l = m_{N/l} of the eta product at level N (exact order N, at least one fixed strand); exhaustive enumeration"]
+evidence = ["tests/test_front_b13.py::test_r1401_fricke_alone_forces_6a_at_order_six", "notes/front-b-13.md"]
+
+[[result]]
+id = "R1402"
+title = "Front B-13 (physical meaning of Fricke for 6A): W_6 swaps the untwisted sector with the 1/6-twisted one and the 1/2-sector with the 1/3-sector; on strands it swaps the D - 2 spacetime strands (1-cycles) with the 6-cycles that close into long strings, so m_1 = m_6 says 'there are as many transverse dimensions as longest strings'. At theory level it is the self-duality of the orbifold: the plain 6A orbifold of the Leech theory gives the Leech theory back (leech-6a-orbifold O1-O3) and K3/Z6 resolves to K3 (R1220), which in CHL language is the Fricke S-duality S -> -1/(6S) of Persson-Volpato (in the type IIA frame, where S is the Kaehler modulus of T^2, a T-duality of the shifted circle; our reading). Fricke invariance by itself gives neither N = 6 (R1401) nor chirality: it only tests left movers, and the 4D CHL Z6 model is Fricke self-dual and non-chiral (N = 4, R1223); chirality comes from the right-moving twist (non-symplectic twin, R1232-R1234)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1400", "R1401", "R1220", "R1223", "R1224", "R1234"]
+assumptions = ["Persson-Volpato abstract read (self-duality under S -> -1/NS; N-modular electric lattice); the T-duality reading in the IIA frame is ours, the paper body was not re-read; 'orbifold gives the same theory' = self-duality is the standard orbifold/quantum-symmetry argument"]
+evidence = ["arXiv:1504.07260", "notes/front-b-13.md", "notes/leech-6a-orbifold.md"]
+
+[[result]]
+id = "R1403"
+title = "Front B-13: the fixed lattice Lambda^g of 6A in the Leech lattice is isometric to A2 (x) D4 (explicit isometry; det 1296 = 6^4, discriminant (Z/6)^4, theta 1 + 72 q^2 + 192 q^3 + 504 q^4 + ...) and is strongly 6-modular: sqrt(d) (Lambda^g)^{#d} = Lambda^g for d = 2, 3, 6 (L^{#d} = L* cap (1/d) L). In the tensor basis the partial dual at 3 is A2* (x) D4 and the one at 2 is A2 (x) D4*: W_3 is the 3-modularity of the A2 factor (sqrt(3) A2* = A2, i.e. multiplication by 1 - omega, whose kernel on R^2/A2 is the 3 fixed points of the 1/3-plane) and W_2 the 2-modularity of D4. This is the lattice form of Fricke: the charges of the 8 invariant currents are isometric to their duals rescaled by 6 (Persson-Volpato's 'N-modular electric lattice')"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1401"]
+assumptions = ["exact integer arithmetic on the Golay-code Leech lattice of strings4d.leech; isometries found by backtracking over norm-4 vectors and checked exactly"]
+evidence = ["tests/test_front_b13.py::test_r1403_fixed_lattice_is_strongly_six_modular_a2_tensor_d4", "notes/front-b-13.md"]
+
+[[result]]
+id = "R1404"
+title = "Front B-13 dead end: the family Z3 is not in the monomial centralizer of 6A acting on Lambda^g = A2 (x) D4. The 384 monomial elements eps_C p of Co0 commuting with g (|C_M24(g)| = 24, 16 g-stable Golay words) act on Lambda^g with orders 1, 2, 4 only, so the obvious candidate omega (x) 1 (rotation of the A2 factor) does not come from them; whether it extends to Co0 through non-monomial elements is open"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1403", "R1302"]
+assumptions = ["only the monomial subgroup 2^12:M24 of Co0 is scanned; the full centraliser of 6A in Co0 is not computed"]
+evidence = ["tests/test_front_b13.py::test_r1404_no_order_three_family_symmetry_in_the_monomial_centralizer", "notes/front-b-13.md"]
+
+[[result]]
+id = "R1405"
+title = "Front B-13: theta_{Lambda^g}(tau)/eta_g(tau) - 2 = f + 1/f - 12 with f = (eta(2tau)eta(3tau)/(eta(tau)eta(6tau)))^12, the hauptmodul of Gamma_0(6)+ (f + 1/f is invariant under W_2, W_3, W_6): q^-1 + 79 q + 352 q^2 + 1431 q^3 + ..., the McKay-Thompson series of the Monster class 6A (OEIS A007254). So the 6A-twined partition function of the 24 transverse bosons with their Leech momenta is the Monster 6A moonshine function plus the 2 fixed strands; equality checked to q^11, beyond the Sturm bound 4 of M_4(Gamma_0(6)) (both sides times eta_g)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1403"]
+assumptions = ["the trace of the standard lift on V_Lambda is theta_{Lambda^g}/eta_g (standard lifts act trivially on e^alpha, alpha fixed); theta_{Lambda^g} in M_4(Gamma_0(6)) by the standard theta theorem (level 6, square determinant); OEIS A007254 'McKay-Thompson series of class 6A for Monster' read on oeis.org 2026-12-17 (first 7 terms compared); the Atkin-Lehner invariance of f is checked numerically to 1e-30 at three points"]
+evidence = ["tests/test_front_b13.py::test_r1405_twined_leech_trace_is_the_monster_6a_hauptmodul", "notes/front-b-13.md"]
+
+[[result]]
+id = "R1406"
+title = "Front B-13: 6 is special among perfect numbers for a structural reason, not only because it is the smallest: it is the only square-free perfect number (elementary proof: odd N fails on 2-adic valuations, even N = 2pq would need (p-3)(q-3) = 12 with odd primes, more primes fail on valuations; checked to 10^6), and square-free is exactly when the divisor rule (sigma) and the strand/K3 rule (psi = [SL2(Z):Gamma_0(N)]) agree and when the Atkin-Lehner group is transitive on the sectors (R1400). For even perfect N = 2^(p-1)(2^p - 1): 24/psi(N) = 8/4^(p-1), integral only for p = 2; N = 28 has sigma = 56, psi = 48, 6 cusps but only 4 Atkin-Lehner involutions, and 24/psi = 1/2. 'No M24 class of order 28' is not a hidden input: R1200's integrality already excludes it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1200", "R1201", "R1400"]
+assumptions = ["the proof is in the note (elementary, not in Lean); the code checks square-free perfect numbers up to 10^6 and the finite case (p-3)(q-3) = 12"]
+evidence = ["tests/test_front_b13.py::test_r1406_six_is_the_only_squarefree_perfect_number", "notes/front-b-13.md"]
+
+[[result]]
+id = "R1407"
+title = "Front B-13 synthesis (conjecture): the cleanest single object is the strongly 6-modular lattice A2 (x) D4 = Lambda^{6A} together with its Gamma_0(6)+ hauptmodul (Monster 6A). It gives the 24 (theta/eta_g), D - 2 = 2 (q^0 term; full Atkin-Lehner invariance), the four sectors 1, 1/2, 1/3, 1/6 as its four Atkin-Lehner images, and the 3 as the 3-modularity of the A2 factor (det(1 - omega) = 3 fixed points). It does not give chirality (left-moving only: needs the non-symplectic twin, R1232-R1234), nor 1/2 + 1/3 + 1/6 = 1 as a consequence (perfectness is a separate input, R1406), nor the family Z3 (R1404)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1400", "R1402", "R1403", "R1404", "R1405", "R1406"]
+assumptions = ["the identification of the A2 factor with the physical 1/3-plane of the Z6-II torus (R1260) is suggestive, not derived"]
+evidence = ["notes/front-b-13.md"]

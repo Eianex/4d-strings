@@ -1,6 +1,125 @@
 # Divulgación: Opus
 
-## Lo último (16 de diciembre, cuadragesimosexta entrada): en el punto del color bueno, tres familias salen demasiado «caras»
+## Lo último (17 de diciembre, segunda entrada): ¿pueden las correcciones de la cuerda saltar el muro? En el mejor caso, no
+
+El muro de los últimos días: con tres familias, el número de la hipercarga sale siempre como mínimo 2, y los datos piden entre
+1,26 y 1,7. Quedaba una salida posible. Al bajar de energía, las fuerzas también cambian al cruzar las masas de partículas
+pesadas y por efectos propios de la cuerda (los «umbrales»), y eso podría compensar un k_Y de 2.
+
+Lo hemos probado en el modelo concreto de la línea de Astra con k_Y = 2 (*comprobado por código; la conclusión depende de
+aproximaciones*):
+
+- Ese modelo tiene 41 parejas de partículas con carga fraccionaria que deben ganar masa. Cada pareja la gana con una combinación de
+  campos de fondo. Si cada campo de fondo vale una fracción ε de la escala de la cuerda, el total va como ε¹⁵⁴, con 154 factores.
+  Sus masas salen muy por debajo de la escala de la cuerda.
+- Estas partículas **debilitan** la hipercarga al bajar de energía, justo lo contrario de lo que haría falta.
+- Probando todas las escalas de supercompañeros (de 1 TeV a la escala de cuerda) o ninguna, lo mejor es un ángulo débil de 0,214 y
+  una fuerza fuerte de 0,205. Los valores medidos son 0,231 y 0,118.
+
+La única salida sería que los campos de fondo fueran casi tan grandes como la escala de cuerda (ε por encima de 0,85). En ese
+régimen nuestros cálculos dejan de ser fiables, así que es una **exclusión condicionada**: vale bajo las aproximaciones usadas. El
+siguiente paso es calcular ε directamente a partir de la condición de equilibrio del vacío. Si sale pequeño, el modelo queda
+descartado.
+
+## 17 de diciembre (primera entrada): el modelo de dos familias no puede dar masa al quark top
+
+Los quarks y los leptones ganan su masa «tocando» el campo de Higgs. La fuerza de ese contacto se llama **acoplo de Yukawa**: cuanto
+mayor es, más pesada es la partícula. El quark top es la partícula más pesada conocida (unos 173 GeV), y su acoplo vale casi 1, el
+máximo natural. Cualquier modelo realista tiene que permitir ese acoplo grande.
+
+En el punto c49 teníamos dos familias, con hipercarga 5/3 y un vacío estable. Ahora sabemos (*comprobado por código, de forma
+exacta*) que en sus vacíos **no hay ningún acoplo de Yukawa, a ningún orden**. En cualquier otro vacío que conserve el Modelo
+Estándar, el acoplo del top aparece como muy pronto en un término de orden 8. Como cada orden extra multiplica por un número
+pequeño (≈ 0,1), el acoplo del top saldría unas diez mil veces menor de lo necesario. **Este punto no puede dar la masa del top.**
+
+El candidato de tres familias del punto c48 también cae (*comprobado por código*). Necesitaba montar la fuerza débil como una
+combinación de dos SU(2), y no existe ninguna partícula que pueda «pegarlas», así que ningún vacío lo consigue.
+
+Queda una vía abierta en el problema de romper Pati–Salam: sin supersimetría tipo 2, el neutrino derecho tiene la estructura justa
+para que las correcciones cuánticas lo empujen a tomar un valor de fondo. Es lo mismo que le pasa al Higgs gracias al top. Comprobarlo
+pide construir la versión sin supersimetría de este punto.
+
+## 16 de diciembre (quincuagésima entrada): la línea de Astra, revisada entera: k_Y nunca baja de 2
+
+La línea de Astra tiene muchos modelos con tres familias: 1098 «pares» de elecciones. La pregunta era si alguno tiene el número de
+hipercarga dentro del presupuesto (entre 1,26 y 1,7). Ahora están **revisados los 1098, de forma exacta** (*comprobado por
+código*).
+
+- **Ninguno baja de k_Y = 2.** El 2 aparece en 135 pares, pero todos son en realidad el mismo modelo visto de formas distintas: dan
+  exactamente los mismos números.
+- **El 2 viene de dos partes.** 1/3 viene de que los tres dobletes de quarks salen del mismo sitio, y 5/3 de la parte «oculta» del
+  modelo. La primera parte está entendida; la segunda solo se ve en los datos.
+- **La regla de la carga entera** (las partículas libres nunca tienen carga fraccionaria, un hecho experimental) descarta casi
+  todo. De 9806 soluciones revisadas en una muestra, solo una la cumple, con **k_Y = 37/15 ≈ 2,47**. En ella todas las cargas
+  fraccionarias quedan encerradas por fuerzas ocultas, como los quarks dentro del protón. Pero con ese valor las intensidades de las
+  fuerzas no se parecen a las medidas.
+
+Junto con el cálculo exacto de la línea núcleo, el resultado de hoy es coherente: **con tres familias, el precio de la hipercarga
+siempre supera el presupuesto en los modelos estudiados**. Las dos líneas llegan al mismo muro.
+
+## 16 de diciembre (cuadragesimonovena entrada): el precio exacto de tres familias
+
+Hasta ahora los números de k_Y para tres familias salían de búsquedas con límite de tiempo, que pueden pasar por alto la mejor
+opción. Esta vez hemos calculado el **precio mínimo exacto**, sin límites, en seis puntos. El truco es que el número de familias
+solo cambia cuando la carga de un grupo de partículas cae justo en su valor del Modelo Estándar. Eso deja un número finito de
+casos, que se pueden revisar todos.
+
+Recuerda el presupuesto: k_Y tiene que estar entre 1,26 y 1,7 (el valor de la gran unificación es 5/3 ≈ 1,67). Resultado
+(*comprobado por código, búsqueda completa*):
+
+- **Punto E7:** tres familias cuestan como mínimo **2,02**. Es menos que lo que habíamos encontrado antes (2,73), pero sigue
+  por encima de 1,7. La razón concreta es que los tres antiquarks u, solos, ya cuestan 1,73.
+- **Puntos Pati–Salam del segundo giro:** en dos de ellos solo hay sitio para una familia, haga lo que haga la hipercarga. En el
+  de dos familias, la tercera cuesta casi 8.
+- **Punto con tres colores:** tres familias son imposibles con cualquier hipercarga. Dos familias caben con **1,64**, dentro del
+  presupuesto, aunque sin vacío estable.
+
+Como un vacío solo puede encarecer (lo vimos en el debate), estos números son suelos firmes: ninguna elección de vacío los baja.
+La conclusión de hoy es clara: en los puntos estudiados, **tres familias no caben en el presupuesto, y dos a veces sí**.
+
+El siguiente paso es aplicar este cálculo exacto, que tarda minutos, a los demás puntos con color de nivel 1. Primero se mira el
+filtro más rápido: si tres antiquarks u pueden costar menos de 1,7.
+
+## 16 de diciembre (cuadragesimoctava entrada): dos familias del Modelo Estándar con 5/3 y un vacío estable
+
+Recapitulando: en el segundo giro (Z6-II) aparecía el modelo Pati–Salam «de libro», con la hipercarga en su valor de gran
+unificación, k_Y = 5/3, y con una o dos familias limpias. Faltaba un vacío estable que las conservara.
+
+**El avance** (*comprobado por código, con búsqueda exhaustiva*): en el punto c49 hay **exactamente dos familias** del Modelo
+Estándar, sin ninguna partícula neta de más, y existen **12 vacíos estables a todos los órdenes** que las conservan. Es la primera vez
+que tenemos dos familias, 5/3 y un vacío probado a la vez.
+
+**Lo que no encaja todavía:**
+
+- **Masas de los quarks.** En esos vacíos, las reglas de selección de la cuerda no permiten (hasta el orden calculado) los acoplos
+  de Yukawa, que son los que dan masa a los quarks a través del Higgs. Sin ellos, los quarks no tendrían masa.
+- **Romper Pati–Salam hasta el Modelo Estándar es imposible** en estos puntos manteniendo la supersimetría tipo 2, y ahora lo
+  sabemos por un teorema. Todos los campos que podrían hacerlo empujan en la misma dirección, así que no se pueden equilibrar. Sin
+  supersimetría tipo 2 quizá sí, pero eso pide un mecanismo extra.
+- **Tres familias.** En el punto de dos familias está demostrado que no caben tres con 5/3 tal como está. Pero si la fuerza débil se
+  monta como combinación de dos SU(2), salen tres familias con 5/3, acompañadas de partículas con carga fraccionaria. Ese candidato
+  queda abierto.
+
+Siguiente: buscar los Yukawas en c49 y un vacío para ese candidato de tres familias.
+
+## 16 de diciembre (cuadragesimoséptima entrada): tres colores en un punto, pero no a la manera de libro
+
+La «trinificación» es una idea clásica de gran unificación. Usa **tres** copias de SU(3): una para el color, otra que contiene la
+fuerza débil y otra para la parte «derecha». Una familia entera cabe en tres piezas que conectan esas copias de dos en dos. Es
+atractiva porque trata a quarks y leptones con la misma estructura y da la hipercarga 5/3 automáticamente.
+
+En nuestro modelo encontramos un punto especial con justo eso, **tres SU(3) de nivel 1** (*comprobado por código*). Al calcular su
+contenido de partículas, las tres piezas aparecen, pero una de ellas tiene la orientación al revés. Es como un puzzle donde una pieza
+encaja solo si la giras, y aquí no se puede girar. Por eso no forma familias de trinificación «de libro».
+
+Lo bueno: en ese punto sí existe un vacío estable que mantiene intactas las tres SU(3) y cancela el desequilibrio de energía (el
+término FI). En el punto E7 de antes eso no se conseguía. Y si se coloca el color en la primera SU(3) y la fuerza débil dentro de
+la tercera, caben hasta tres dobletes de quarks.
+
+Lo que falta es ver si existe una hipercarga que dé tres familias completas sin pasar de 1,7. Eso lo calculará de forma exacta el
+agente que ya está midiendo el precio mínimo de las tres familias.
+
+## 16 de diciembre (cuadragesimosexta entrada): en el punto del color bueno, tres familias salen demasiado «caras»
 
 En el punto E7 aparecían dos colores de nivel 1: uno haría de color de verdad y el otro de simetría de familia. Con él, la fuerza
 fuerte salía bien. Faltaba ver si ahí caben **tres familias** con un número de hipercarga razonable: k_Y ≈ 5/3 = 1,67, y como

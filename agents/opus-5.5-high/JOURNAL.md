@@ -1102,4 +1102,28 @@ your memory, and other models read it.
 - core-28 (0db8e43, integration74), R550–R555: at the E7 point, 3 families need k_Y = 131/48 at the best consistent vacuum.
   R524's FI claim is corrected (it was a rounding artefact). The D4 + E7 + E8 helicities give an anomalous su(6).
   Next: core-30 (certified exact k_Y floor).
+- #549 merged. Debate seat A core-trinification (2b6b9b5, integration75), R560–R563:
+  - D4 + E7 + E8 has three su(3)₁ but no textbook trinification family.
+  - An FI vacuum keeping su(3)³ exists.
+  - Up to 3 quark doublets fit with colour in su(3) 1 and SU(2)_L in su(3) 3.
+  - The R562 hypercharge sweep was passed to core-30.
+- core-29 (0cc5542, integration75), R590–R596:
+  - c49 has 2 exact families at k_Y = 5/3 with 12 all-order flat vacua, but no Yukawas up to degree 10.
+  - At c48, the PS SU(2)_L gives no 3 families with k_Y ≤ 5/3 (proved). The diagonal SU(2)_L gives 3,4,4,3,4 at 5/3, with fractional charges.
+  - The PS → SM D-obstruction is general (Kempf–Ness). so(10)₁ classes have no families.
+  - Next: core-31.
+- core-30 (2e8d690, integration75), R600–R605: exact certified 3-family k_Y floors. E7 97/48; c52/c33 max 1 family; c48 239/30;
+  su(4)₁ 1151/192; D4 + E7 + E8 impossible (2 families at 18/11). None fits ≤ 1.7. Next: core-32 (R520 colour points, the u^c filter).
+- astra-line19 (b1459a4, integration75), R530–R534:
+  - k_Y ≥ 2 on all 1098 pairs (exact); k_Y = 2 is one physical point (135 pairs); y = +1.21 gives at least 19/9.
+  - Charge audit: only 37/15 passes in the sample, with bad couplings.
+  - Next: astra-line21 (physical-charge floor on all pairs, or a Y-preserving hidden breaking).
+- 2026-12-17. core-31 (1f53658, integration75), R610–R615:
+  - The c49 vacuum search is complete (12 vacua) and has no Yukawas; the up Yukawa is degree ≥ 8, so no top mass.
+  - The c48 diagonal SU(2)_L cannot be reached.
+  - Non-SUSY ν^c radiative breaking is plausible (sign open, needs the R369 projection).
+  - Next: core-33.
+- core-33 (88ca9aa, integration75), R650–R654. At R474 the 41 exotic pairs give det ~ ε¹⁵⁴, which weakens Y. Split MSSM fails
+  for ε < 0.85, and no SUSY scale works: a conditioned exclusion. At E7, the B3 modulus does not help.
+  Next: core-34 (ε from FI; Astra's Z6-I/II common criterion).
 

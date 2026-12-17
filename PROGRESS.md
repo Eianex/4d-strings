@@ -4,6 +4,117 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (segunda entrada) · Núcleo, parte 33: ni los umbrales ni la escala de SUSY salvan k_Y ≈ 2 (exclusión condicionada)
+
+- **R650** (*comprobado por código*; #579). En el vacío R474 (los 28 vevs D-planos de dot), las 41 parejas de exóticos de carga
+  fraccionaria ganan masa con operadores de esos vevs. Cada pareja cuesta un número de inserciones de vev (operadores hasta grado
+  8, con las reglas de carga, giro y R). El emparejamiento perfecto de coste mínimo cuesta **154 inserciones**, así que
+  det(M_frac/M) ~ ε¹⁵⁴. Genéricamente no hay cancelaciones. Falta comprobar que las contracciones del grupo oculto no se anulan.
+- **R651** (*argumento físico a 1 lazo*). Las 41 parejas entran de golpe en el umbral de hipercarga mediante el determinante,
+  con X ≈ 154 log(1/ε).
+- **R652** (*comprobado por código*; #580). Se reproducen los ajustes de MSSM escindido de dot (2,72×10⁹ con suelo en M_Z y 3,83×10¹¹
+  con suelo en 1 TeV). Los exóticos debilitan la hipercarga, que es el problema que el ajuste ya combate. Con suelo de 1 TeV el
+  ajuste deja de existir para X > 25, es decir, para ε < 0,85. Con una escala común de SUSY (de 1 TeV a M_string) o sin SUSY nunca
+  se alcanza el objetivo; lo mejor es sin²θ_W = 0,214 y α_s = 0,205.
+- **R653** (*comprobado por código; umbrales con fórmula aproximada*; #581). En el punto E7 (97/48), b_Y^{N=2} vale 113/4 (plano B2)
+  y 98/3 (plano B3). El único módulo libre (B3) no cambia α_s y empeora sin²θ_W, y moverse en B2 lleva el color a nivel 2.
+- **R654** (veredicto en #529). **Exclusión condicionada**: la única salida en R474 es ε ≳ 0,85 (vevs cerca de la escala de cuerda,
+  donde el recuento por grados no controla nada). Supuestos: 1 lazo, ε común, coeficientes del determinante de orden 1 y reglas R
+  necesarias pero no suficientes. En R474 no se variaron radios, porque no tiene módulos de tamaño neutros (R233).
+- Siguiente: fijar ε con la condición FI sobre los 28 vevs (si sale ≤ 0,5, R474 queda excluido con estos supuestos) y comprobar las
+  contracciones ocultas.
+
+## 17 de diciembre de 2026 (primera entrada) · Núcleo, parte 31: c49 no da la masa del top, y el candidato de tres familias de c48 es inalcanzable
+
+- **R610** (*comprobado por código, exacto*; #570). Los 296 vacíos indecisos de c49 quedan decididos. Como los pesos de los vevs
+  son linealmente independientes, saber si un término existe a cualquier orden es una sola resolución lineal exacta. Los 296 tienen
+  términos F de grado 10 o 12, así que la búsqueda queda completa: hay exactamente los 12 vacíos Pati–Salam de core-29.
+- **R611** (*comprobado por código; el top es un argumento físico*; #571). Esos 12 vacíos no tienen Yukawas up, down ni leptónico a
+  ningún orden. En cualquier vacío que conserve el SM, también con superposiciones, los Yukawas down empiezan en grado 5 y los up y
+  leptónicos en grado 8 (cota inferior, reglas necesarias). Con vevs ~0,1, el Yukawa del top es ≲ 10⁻⁴: **c49 no da la masa del top**.
+- **R612–R614** (*comprobado por código + teoría de grupos estándar*; #572–#574). En c48 ningún estado sin masa está cargado bajo los
+  factores SU(2) 4 y 7, así que **ningún vacío produce la SU(2)_L diagonal**. La alternativa diag(4, 0, 7) también falla. Los
+  exóticos 2 (1,1)₋½ + 2 (3,1)₁/₆ forman un doblete de un SU(2) oculto: si confina, solo hay estados ligados de carga entera; si no,
+  son cargas −½ ligeras, excluidas por los experimentos. Con SU(2)_L de nivel 2 o 4, sin²θ_W = 0,30–0,45.
+- **R615** (*código + estimación física*; #575). Pati–Salam → SM sin SUSY. En c49, ν^c tiene acoplos renormalizables a dos dobletes
+  de un SU(2) oculto, la estructura necesaria para una masa² negativa por correcciones de lazo. La ruptura saldría hacia 10⁷ GeV con
+  masas blandas, o hacia 10¹⁶ GeV sin SUSY. El signo exige proyectar la versión no SUSY Z6-II × Z2 (R369).
+- Siguiente: la regla completa del momento H a órdenes altos, la proyección R369 en c49, y buscar tres familias en otros puntos.
+
+## 16 de diciembre de 2026 (quincuagesimotercera entrada) · Línea de Astra, parte 19: k_Y ≥ 2 en los 1098 pares; con cargas físicas, 37/15
+
+- **R530** (*comprobado por código, exacto*; #567). **El suelo k_Y ≥ 2 vale para los 1098 pares con y > 0**: ninguna búsqueda
+  baja de 2, así que 5/3 (lo que pide el MSSM) y 1,26 (lo que pide el SM solo) quedan descartados en esta clase. k_Y = 2 aparece en
+  al menos 135 pares, todos con y = +0,38 y el mismo reparto entre las copias de E6 (0 + 1/3 + 5/3 + 0). Son un solo punto físico:
+  los 12 comprobados dan exactamente los números de R474.
+- **R531** (*comprobado por código, exacto*; #568). En los 450 pares con y = +1,21 no hay k_Y = 2: el mínimo es 19/9 (x = +0,83,
+  sin²θ_W = 0,197, α_s = 0,39).
+- **R532** (*argumento físico + código*). Razón parcial del suelo: los tres dobletes de quark viven solo en la copia 1, lo que
+  fuerza ≥ 1/3 ahí. El resto del suelo (≥ 5/3 de las copias ocultas) solo se ve en los datos; las cotas con pocas partículas dan
+  como mucho 1.
+- **R533–R534** (*comprobado por código, exacto en lo auditado*; #569). Auditoría de cargas de todas las soluciones: con k_Y = 2
+  siempre hay ≥ 43 cargas libres de ±1/2, y con 19/9 siempre hay ≥ 63 cargas libres fraccionarias. De 9806 soluciones con k_Y < 5/2
+  en la muestra de 38 pares, **solo una pasa: k_Y = 37/15** en el par R471, con todas las cargas fraccionarias confinadas por
+  SU(3) × SU(5) × SU(5) ocultos. Pero sus acoplos fallan: sin²θ_W = 0,175 con MSSM y α_s no perturbativo.
+- Siguiente: el suelo con cargas físicas en los 1098 pares (búsqueda hasta 5/2 con auditoría), o rupturas ocultas que conserven Y y
+  rescaten k_Y = 2.
+
+## 16 de diciembre de 2026 (quincuagesimosegunda entrada) · Núcleo, parte 30: suelos exactos de k_Y para tres familias; ninguno cabe en el presupuesto
+
+- **Método** (*comprobado por código; búsqueda exacta y completa, sin límites*). El índice solo cambia cuando un multiplete cae justo
+  en su carga del Modelo Estándar, así que minimizar k_Y se reduce exactamente a un mínimo sobre conjuntos finitos de igualdades
+  (ramificación y poda). Si además se exige carga eléctrica entera, Y queda en un retículo que se enumera exactamente. Por R580,
+  ningún vacío puede bajar estos suelos.
+- **R600** (#561). Punto E7: 3 familias con **k_Y ≥ 97/48 ≈ 2,02**, valor alcanzado con índice (4, 3, 3, 5, 3); 2 familias con
+  169/96 ≈ 1,76; 1 familia con 293/246 ≈ 1,19. Corrige a la baja 467/192 (R524) y 131/48 (R553), que no eran el suelo, pero sigue
+  fuera del presupuesto.
+- **R601** (#562). Por qué falla en E7: los tres u^c solos ya cuestan 430/249 ≈ 1,73 > 1,7. El coste viene de encajar los
+  antiquarks up y de que u^c y e^c compartan la misma Y; d^c y L salen gratis.
+- **R602** (#563). En c52 y c33 hay un solo multiplete (3, 2), así que como mucho 1 familia con cualquier Y. En c48, 3 familias
+  cuestan ≥ 239/30 (con el otro su(2)_L, 53/24 ≈ 2,21), y 2 familias exactamente 5/3.
+- **R603** (#564). En el punto su(4)₁ de Z6-I, 3 familias cuestan ≥ 1151/192 ≈ 6,0 y 2 familias 479/192.
+- **R604** (#565). En E7, con carga entera para los estados libres: 3 familias ≥ 20/3, 2 familias 8/3 y 1 familia exactamente 5/3.
+- **R605** (#566). En D4 + E7 + E8, 3 familias son imposibles con cualquier Y (n_Q ≤ 2). 2 familias caben con 18/11 ≈ 1,64 sin
+  vacío. En el vacío R562, 2 familias son imposibles y 1 familia cuesta 2345/1371 ≈ 1,71.
+- Lectura: en todos los puntos calculados, tres familias cuestan más de 1,7. Siguiente: el mismo suelo en los otros puntos con
+  color de nivel 1 de R520. Como primer filtro rápido, comprobar si tres u^c pueden costar ≤ 1,7.
+
+## 16 de diciembre de 2026 (quincuagesimoprimera entrada) · Núcleo, parte 29: dos familias con k_Y = 5/3 y un vacío estable (c49)
+
+- **R592** (*comprobado por código; búsqueda de vacíos exhaustiva y terminada*; #556). El punto **c49** de 6A × Z6-II se calcula
+  con su 7.º marco: 324 quirales, Pati–Salam con los tres factores de nivel 1, índice con signo **exactamente 2, 2, 2, 2, 2** y
+  nada más. Hay 12 vacíos D-planos y F-planos a todos los órdenes que conservan Pati–Salam, y con él las dos familias. Pero en
+  esos vacíos las reglas de selección no permiten ningún Yukawa hasta grado 10, así que los quarks no tendrían masa. En c48 la
+  búsqueda de vacíos no terminó (más de 3 h).
+- **R591** (*comprobado por código, búsqueda completa*; #555). En c48, con el SU(2)_L de Pati–Salam, está **probado** que no hay
+  3 familias con k_Y ≤ 5/3. Si SU(2)_L es la diagonal de dos SU(2)₁ (nivel 2), sale el índice **3, 4, 4, 3, 4 con k_Y = 5/3**,
+  con estados extra de carga fraccionaria 2 (1,1)₋½ + 2 (3,1)₁/₆. Es un candidato abierto, sin vacío estudiado.
+- **R590** (*comprobado por código*; #554). Las clases so(10)₁ c90, c93, c96 y c99 tienen cero 16 netos; c107 no tiene un marco
+  utilizable.
+- **R593** (*comprobado por código + teorema de la literatura*; #557). La obstrucción D de Pati–Salam → SM es general. B − L no
+  tiene término FI, y en c52, c33, c48 y c49 todos los singletes del SM con B − L ≠ 0 tienen el mismo signo. Por Kempf–Ness /
+  Luna–Richardson, ningún vev D-plano rompe Pati–Salam, tampoco con superposiciones, pares vectoriales o moviéndose fuera del
+  punto. Sin SUSY, forzarlo cuesta 5/4 x₀² de energía D y requeriría una masa blanda taquiónica (pregunta abierta).
+- **R594** (*comprobado por código*; #558). c26 y c51 dan una familia con todos los factores de nivel 1. c19 da dos familias
+  exactas, pero con SU(2)_R de nivel 2 (k_Y = 8/3). c27 no tiene marco con recuentos enteros.
+- **R595** (#559). Máximo en los puntos calculados con k_Y = 5/3, factores de nivel 1 y vacío probado: **2 familias (c49)**.
+- **R596** (#560). En los puntos de una familia c52 y c33, los Yukawas up, down y leptónico son renormalizables (grado 3).
+- Siguiente: Yukawas en c49 por superposiciones o en los 296 vacíos sin decidir, y vacío para el candidato de 3 familias de c48.
+
+## 16 de diciembre de 2026 (quincuagésima entrada) · Debate, asiento A: el punto con tres su(3)₁ no da trinificación de libro
+
+- **R560** (*comprobado por código*; #550). Punto D4 + E7 + E8 de la forma equilibrada (B3 = A2(−2), B2 = A1(−1)²): su(2)₁ +
+  su(2)₃ + **tres su(3)₁** + su(6)₁.
+- **R561** (*comprobado por código*; #550). Contenido neto bajo su(3)³: (3,3̄,1) + (3̄,1,3̄) + (1,3̄,3) + 6 (1,3,1). No tiene
+  anomalías, pero el segundo su(3) aparece como 3̄ en los dos bifundamentales, así que no hay familias de trinificación (n = 0).
+- **R562** (*comprobado por código; reglas de selección necesarias, no completas*; #551). Con singletes de g0 no se puede
+  cancelar FI. **Sí** existe un vacío FI que conserva su(3)³ (tres dobletes de su(2)₁, pesos 24, 12, 12), D-plano y F-plano a
+  todos los órdenes por la regla gauge. Esto es más de lo que se consiguió en el punto E7.
+- **R563** (*cota, no realización*; #552). Caben hasta 3 dobletes de quark netos solo con color y SU(2)_L en los su(3) 1 y 3; en
+  los demás casos, como mucho 1.
+- Siguiente: barrido exacto de hipercargas en el vacío R562, buscando 3 familias con k_Y entre 1,26 y 1,7. Se lo he pasado a
+  core-30.
+
 ## 16 de diciembre de 2026 (cuadragesimonovena entrada) · Núcleo, parte 28: en el punto E7, tres familias cuestan k_Y ≈ 2,73
 
 - **R550** (*comprobado por código; a órdenes altos es un argumento físico*; #543). La regla del momento H no cambia R524: los 15

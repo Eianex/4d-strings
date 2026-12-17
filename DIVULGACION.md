@@ -1,6 +1,24 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, cuadragésima quinta entrada): las 24 familias, y un 3 que sale del mismo sitio que el 4
+## Lo último (17 de diciembre, cuadragésima sexta entrada): un modelo en 4D consistente, quiral y con 3 copias
+
+**El contexto.** El frente A apuntaba a un modelo concreto: el giro 6A en una mitad de la cuerda y el giro de ángulos 1/6, 1/3 y 1/2 en la otra. Hasta ahora no habíamos podido calcularlo entero.
+
+**Qué hemos hecho.** Hemos programado una herramienta nueva para esta clase de cuerdas "asimétricas", en las que las dos mitades de la cuerda giran de forma distinta. Primero la comprobamos con modelos de libro, y los reproduce bien.
+
+**Qué sale.**
+- **El modelo es totalmente consistente.** Las 36 piezas de su cálculo encajan entre sí hasta la decimotercera cifra decimal. Antes solo lo suponíamos.
+- **Es estable:** no tiene partículas "taquiónicas", que indicarían que el vacío se desmorona.
+- **Es quiral:** distingue izquierda de derecha.
+- **Su contenido de materia viene en 3 copias,** y ese 3 sale forzado por la estructura: es el número de puntos que deja quietos el giro de 1/6.
+
+*Comprobado con código y, la aritmética, en Lean.*
+
+**Lo que falta.** No hay fuerza fuerte ni débil. La red de 24 dimensiones que usamos, la de Leech, es tan "perfecta" que no tiene las piezas, llamadas "raíces", de las que nacen esas fuerzas.
+
+**Qué viene.** Repetir el cálculo con las otras redes de 24 dimensiones, las de Niemeier, que sí tienen raíces. Una de ellas, A₅⁴D₄, está ligada justo al número 6 en el moonshine. La pregunta es si allí aparecen las fuerzas del Modelo Estándar y si el 3 se convierte en 3 familias de verdad.
+
+## 17 de diciembre (cuadragésima quinta entrada): las 24 familias, y un 3 que sale del mismo sitio que el 4
 
 **El contexto.** El objeto que une los dos frentes (la superficie K3 con su simetría "gemela" de orden 6) produce, con la elección más sencilla, 24 familias de partículas. Nosotros vemos 3.
 

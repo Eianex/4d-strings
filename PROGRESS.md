@@ -4,6 +4,28 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (cuadragésima sexta entrada) · Frente A, parte 3: el modelo (6A | Z6-II) es consistente y quiral, con 3 copias; la red de Leech no da color
+
+**Qué se hizo.** Escribimos un motor de orbifolds asimétricos (Narain–Sarmadi–Vafa) que construye cada sector a partir de los no torcidos con reglas modulares exactas, de modo que los puntos fijos y las fases salen del cálculo. Luego calculamos el modelo completo (6A | Z6-II) sobre la red de Leech.
+
+**Qué salió.**
+- **El motor reproduce los orbifolds simétricos de libro (R1120–R1122):**
+  - Z3: N = 1, E6×SU(3)×E8, 36 familias;
+  - Z6-II: N = 1, E6×U(1)²×E8, 24 familias = 2 + 12 + 6 + 4 por sectores, χ/2 = 24 otra vez.
+
+  *Código.*
+- **(6A | Z6-II) es modularmente invariante (R1123).** Las 36 piezas son consistentes entre sí bajo las dos transformaciones modulares, hasta 2·10⁻¹³. Las notas anteriores solo comprobaban que los conteos de estados fueran enteros, que es necesario pero no basta.
+- **Espectro (R1124):** N = 1, sin taquiones, grupo gauge U(1)⁶.
+  - Índice neto 90 = 3×27 del sector ⅙ + 9 del sector ½. Los dos sectores ⅓ se cancelan entre sí.
+  - Todas las anomalías se cancelan sin haberlas impuesto.
+  - Hay 178 multipletes quirales antes de masas. Sin término de Fayet–Iliopoulos, todos quedan sin masa en el origen.
+- **No hay color ni isospín (R1125).** La red de Leech no tiene raíces, así que no hay ningún grupo no abeliano.
+- **Las familias (R1126).** El Z6-II geométrico vuelve a dar el 24 de K3. El modelo asimétrico, sin geometría interna, da **3 copias, con 3 = D₁**, el número de puntos fijos del giro ⅙. Sin el grupo del Modelo Estándar, son copias de un patrón de cargas, no generaciones (*argumento físico*).
+
+**Qué significa.** La consistencia de (6A | Z6-II) ya no se supone: está comprobada. El 3 sale forzado por la aritmética de la red, no elegido. Para tener color hacen falta redes con raíces, las de Niemeier, y ese es el siguiente paso.
+
+**Registro:** R1120–R1127. Lean: `FrontA3`.
+
 ## 17 de diciembre de 2026 (cuadragésima quinta entrada) · Frente B, parte 5: las 24 familias son el 24 de K3, y aparece un 3 natural
 
 **Qué se hizo.** Cerramos los huecos de la parte 4 y estudiamos el número de familias del Calabi–Yau Z = (K3 × T²)/ℤ₆ resuelto, construido con el automorfismo gemelo.

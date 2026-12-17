@@ -10988,3 +10988,74 @@ date = "2026-12-17"
 depends_on = ["R1342", "R1350", "R1355", "R1356"]
 assumptions = ["moduli of B^4 unlifted (R1323); the -1 symmetry is the central -1 of Gamma combined with a Lorentz pi rotation; 'natural' = fixed by a nontrivial finite subgroup of U(L_omega)"]
 evidence = ["notes/front-b-20.md"]
+
+[[result]]
+id = "R1440"
+title = "Front B-22: in a Z6-I model (K = N ∩ F = A2, right lattice E6) the number of 1/6-sector copies is D_1 = 3 D_L / i, with D_L^2 = 1296 / det N^w = product of the nonzero elementary divisors of w - 1 on N, and i = [N^w : K + K'] in {1, 3}; D_1 = 3 exactly iff D_L = i. For a Weyl element det N^w = prod_j det(Q_j^{w_j}) / |G_w|^2 (G_w the glue words whose cosets all contain fixed vectors). Checked on front-b-19's elements I (D_L = 4, i = 1, D_1 = 12) and IV (6, 3, 6) and on all ten (D_L, i) types of N(E6^4)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1435"]
+evidence = ["tests/test_front_b22.py::test_r1440_d1_formula_on_known_and_new_models", "tests/test_front_b22.py::test_r1442_census_profiles", "notes/front-b-22.md"]
+slow_evidence = ["tests/test_front_b22.py::test_r1442_census_profiles"]
+
+[[result]]
+id = "R1441"
+title = "Front B-22 (sharpens R1423): what forces Z6-II, hence 1/2 + 1/3 + 1/6 = 1, is a rootless spacetime plane, not the Leech lattice. For any Niemeier lattice, any 6A-shaped element and any plane F: K = N ∩ F rootless implies det K >= 12 (reduced even binary form, minimum >= 4, det >= 3 min^2 / 4), so by the gluing lemma (R1416) det R_M >= 12 and the right twist is Z6-II on A2 + D4; Z6-I needs R_M = E6, hence K = A2 (two roots in the spacetime plane). Leech has no root in any plane; N(D4^6) has rootless planes too (R1501). In Z6-II theta^2 fixes a plane (2 x 1/2 = 1) and its sector has both helicities; in Z6-I theta^2 rotates every plane and its sector has the helicity of the 1/6 sector"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1416", "R1423", "R1505", "R1501"]
+evidence = ["tests/test_front_b22.py::test_r1441_rootless_even_plane_has_det_at_least_12", "tests/test_front_b22.py::test_r1441_theta_squared_helicities", "notes/front-b-22.md"]
+
+[[result]]
+id = "R1442"
+title = "Front B-22: Z6-I models with exactly D_1 = 3 exist. Census of 6A-shaped Weyl elements (one Weyl element per component, no component permutations) with a fixed A2 on all Niemeier lattices with roots except A5^4D4 (not scanned): D_1 = 3 combinations occur in A11D7E6, E6^4, A8^3, A17E7, D10E7^2, D16E8, E8^3; 28 pass H1 and spin quantisation, 24 in E6^4 and 4 in D10E7^2, half with D_L = i = 3 and half with D_L = i = 1. All 28 have det I = 432, D = (3, 9, 8) and 9 shift cosets, 8 of them with a chiral 1/6 sector of 9 unpaired invariant charges (3 copies each). Example: N(E6^4) with w = (A2 fixed + Coxeter of the other A2 of 2A2, D4, D4, 3A2). E7 and E8 classes come from the maximal parabolic subgroups plus seeded sampling of elliptic elements, so the E7/E8 part is not proven complete"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1440", "R1435", "R1505"]
+assumptions = ["Weyl (inner) left elements only; E7/E8 conjugacy classes partly by sampling; consistency = even unimodular Gamma, theta preserved, H1 and spin quantisation in sectors 1-3 as in R1435"]
+evidence = ["tests/test_front_b22.py::test_r1442_z6i_models_with_d1_three_are_consistent", "tests/test_front_b22.py::test_r1442_census_profiles", "tests/test_front_b22.py::test_r1443_census_of_d1_three_z6i_models", "notes/front-b-22.md"]
+slow_evidence = ["tests/test_front_b22.py::test_r1442_census_profiles", "tests/test_front_b22.py::test_r1443_census_of_d1_three_z6i_models"]
+
+[[result]]
+id = "R1443"
+title = "Front B-22: in all 28 consistent D_1 = 3 Z6-I models of R1442 the net chirality of each family charge is -6, not 3. Sectors 0 and 3 carry neither q nor -q; the theta^2 sector (chiral in Z6-I, same helicity as the 1/6 sector) carries -q through one pair of momenta -q +- y (y^2 = 1/3, theta y = -y), which keeps all D_2 = 9 states after the projection, so net = D_1 - D_2 = 3 - 9. With Z6-II the half-turn makes theta^2 vector-like and the net is D_1. So 'exactly three net families' excludes Z6-I in the census and selects 1/2 + 1/3 + 1/6 = 1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1442", "R1441", "R1436"]
+assumptions = ["theta^2 acts trivially on level-matched theta^2-twisted states (T-transformation), so a theta-orbit of length 2 of momenta keeps D_2 invariant states; not checked against the full partition function", "census scope of R1442"]
+evidence = ["tests/test_front_b22.py::test_r1443_theta_squared_overcancels_the_three", "tests/test_front_b22.py::test_r1443_census_of_d1_three_z6i_models", "notes/front-b-22.md"]
+slow_evidence = ["tests/test_front_b22.py::test_r1443_census_of_d1_three_z6i_models"]
+
+[[result]]
+id = "R1444"
+title = "Front B-22: candidate reasons to prefer the rootless (Leech) lattice. Minimal gauge group selects it (Weyl elements are inner and keep rank 22; length-6 root orbits in L always give gauge bosons, 20 of them in the E6^4 Z6-I example; Leech gives exactly U(1)^6) but conflicts with the observed SU(3) x SU(2) (R1285). Maximal symmetry: |O(N)| is larger for E8^3 and D24 than |Co0|; only |O(N)/W(R)| is maximal for Leech (aesthetic). Conway moonshine module (math/0502267, 1409.3829): no concrete link (the N = 1 side here has c = 9). Untwisted moduli exist for Leech too (not selective). 6-modularity of the fixed lattice: the 6A Weyl element of N(D4^6) has a fixed lattice with det 1296 and the same theta counts (1, 72, 192, 504 to norm 8), also for its 6-rescaled dual, as A2 (x) D4 (not unique to Leech; isometry not proven). Strong coupling/stability: not addressed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1285", "R1501", "R1441"]
+evidence = ["tests/test_front_b22.py::test_r1444_d4_six_fixed_lattice_looks_like_leech", "tests/test_front_b22.py::test_r1444_extra_gauge_bosons_with_roots", "tests/test_front_b22.py::test_r1444_automorphism_orders", "notes/front-b-22.md"]
+
+[[result]]
+id = "R1445"
+title = "Front B-22 one-sentence synthesis: 6A (chosen by D = 4 and the 3) plus 'exactly three net families' forces a half-turn in the right twist, i.e. Z6-II with 1/2 + 1/3 + 1/6 = 1, because only the 1/2 makes the theta^2 sector vector-like; a rootless spacetime plane forces Z6-II as well, and Leech is the lattice where every plane is rootless, but it is not the only lattice with such planes. 'Why Leech?' is answered only aesthetically; 'why 1/2 + 1/3 + 1/6 = 1?' is answered by the net 3 (census of Weyl elements)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1441", "R1442", "R1443", "R1444", "R1401", "R1505", "R1421"]
+evidence = ["notes/front-b-22.md"]

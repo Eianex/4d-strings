@@ -9532,3 +9532,88 @@ date = "2026-12-17"
 depends_on = ["R1293", "R1295", "R1296"]
 assumptions = ["reading of R1290-R1296"]
 evidence = ["notes/front-b-10.md"]
+
+[[result]]
+id = "R1300"
+title = "Front B-11 cohomological criterion for a free family Z3 (shift frame, any lattice): a lattice symmetry tau of order 3 with lambda = tau V - V in L commutes with the orbifold and acts on the theta^k momenta L* + kV by the affine map p -> tau p + k lambda; it has a fixed momentum iff k lambda is in (1 - tau) L*, i.e. iff the class of k lambda in H^1(Z3, L*) = ker(1 + tau + tau^2)/(1 - tau) L* vanishes. Since (1 - tau)(1 - tau^2) lambda = 3 lambda, the class is killed by 3: tau is never free on the sectors with 3 | k, and for 3 not dividing k it is free on one sector twisted in the 1/3 plane iff it is free on all four (k = 1, 2, 4, 5). Free means the twined trace Z(theta^k, tau) vanishes at every mass level"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1293"]
+assumptions = ["tau extends to Gamma by the identity on the right (tau acts trivially on L*/L, true for Weyl elements fixing the plane); the physical reading (twisted states labelled by L* + kV) is the shift-frame description of R1291"]
+evidence = ["lean:FourDStrings.FrontB11.three_smul_coboundary", "lean:FourDStrings.FrontB11.three_smul_mem_image", "lean:FourDStrings.FrontB11.free_iff_of_not_dvd", "tests/test_front_b11.py::test_r1300_free_exactly_on_the_one_third_plane_sectors", "notes/front-b-11.md"]
+
+[[result]]
+id = "R1301"
+title = "Front B-11: in N(A5^4 D4) the family Z3 is canonical. Among the 13 6A-shaped Weyl profiles, a rotation of the 3-divisible A5 cycles that commutes with every lift V = Kostant + mu exists iff the profile contains (6)(6)(3,3); it is then unique up to inversion, tau = g^(l/3) on every cycle of length l divisible by 3, with lambda of glue word (4,4,4,0) (not in the root lattice, so tau is a non-identity component of the disconnected unbroken gauge group). tau fixes every g-fixed vector, hence every spacetime plane, and by the Kostant residue lemma (entries at distance l/3 differ by 1/3) it is free on the four 1/3-plane sectors for every lift and plane; on class III it fixes no norm-2 vector in sectors 1, 2 and all 16 of sector 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1300", "R1296"]
+assumptions = ["6A-shaped = the 13 profiles of frame_profiles; only rotations inside A5 cycles are scanned (D4 3-cycles give lambda outside N, the translation type of R1302); the gauge-group reading uses Steinberg's theorem (centralisers of semisimple elements of simply connected groups are connected)"]
+evidence = ["tests/test_front_b11.py::test_r1300_r1301_family_z3_is_canonical_and_exists_for_four_profiles", "tests/test_front_b11.py::test_r1300_free_exactly_on_the_one_third_plane_sectors", "lean:FourDStrings.FrontB11.kostant_third", "notes/front-b-11.md"]
+
+[[result]]
+id = "R1302"
+title = "Front B-11 unification: the three 'threes' (Leech's 3 fixed points of the 1/3 plane, the Z3 permuting the three fixed points of E in K3 x T2, and tau of R1293) are one mechanism, a Z3 commuting with theta that acts on the 1/3-plane-twisted states as a fixed-point-free affine map (nonzero H^1 class, vanishing twined traces), carried in two ways: translation type (class in the 3-part of L*/L = A2*/A2, the fixed points of the 1/3 plane: Leech, K3 x T2, P2's sigma_A2) and gauge type (lambda in L but outside the root lattice: tau). Leech can only carry the translation type: it has no roots (no shift frame), and in its M24 permutation frame tau would force tau g^-2 of shape 1^18 3^2, impossible because an octad through a moved point avoiding the other five moved points (at least 32 exist in S(5,8,24)) would give a weight-2 Golay word. Conjecture: in the rotation frame of front-a-4, tau becomes the permutation of the D_2 = 3 fixed points"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1300", "R1301", "R1260", "R1244", "R1293"]
+assumptions = ["the identification of the geometric and Leech Z3 as translations acting freely on the fixed points is a physical argument (Heisenberg module of front-b-7); the S(5,8,24) property is checked exhaustively in code and the M24 exclusion follows by inclusion-exclusion; the rotation-frame statement is a conjecture (lift phases unresolved, R1136)"]
+evidence = ["tests/test_front_b11.py::test_r1302_no_gauge_type_tau_in_the_m24_frame", "notes/front-b-11.md"]
+
+[[result]]
+id = "R1303"
+title = "Front B-11 chirality counter for any spacetime plane (shift frame, right Z6-II): from the exact engine's own input (Grams of Gamma, right rotation, left shift), the massless left momenta of sector k are the norm-2 vectors of P_k + kV, P_k = left projection of {p in Gamma : p_R orthogonal to the theta^k-fixed right plane}; the torsion rule of R1292 becomes an output. With the sign rules of R1304 it reproduces the class-III net spectrum of front-a-4 (138) in about 2 s and, blind, the exact engine weight by weight on N(D4^6) with the plane in one D4 (152 weights) and on N(A2^12) with a diagonal plane across two A2 components (228 weights), about 1 s against 30 s"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1292", "R1304"]
+assumptions = ["shift frame only (left action trivial); right side = Z6-II on A2 + D4 with the engine's fermion twist; both blind models pass the exact closure test (defect < 1e-14)"]
+evidence = ["tests/test_front_b11.py::test_r1303_any_plane_counter_reproduces_class_iii", "notes/front-b-11.md"]
+slow_evidence = ["tests/test_front_b11.py::test_r1303_blind_engine_comparison_d4_6", "tests/test_front_b11.py::test_r1303_blind_engine_comparison_a2_12_diagonal_plane"]
+
+[[result]]
+id = "R1304"
+title = "Front B-11 derivation of the R1292 sign rules: in sector k, theta^k acts on level-matched states as the T phase, so only theta^m with m = 1, -, 3, 2 (k = 0, 1, 2, 3) imposes a projection; the phase is m[(x.V - k V^2/2) - (q.v + k v^2/2)] with q = r + k v the massless right Ramond weight (odd GSO, helicity q_0), plus for k = 3 the theta^2 eigenvalues of the 2-dimensional ground-state module of the -1-twisted D4 bosons. m k V^2/2 is an integer (V^2 in Z/3), and every class-dependent right phase has order 3 (k = 2) or 2 (k = 3) and is killed by m: that is why V^2 and the glue class never appear. The derived table equals R1292 on all residues x.V in Z/36; the 1/6 sector needs no condition and has one helicity"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1292"]
+assumptions = ["the fermionic phases follow from the Ramond weights; the D4 module eigenvalue ratio omega follows from the Weil representation of an order-3 symplectic map of F2^2; the common offset 1/2 of the k = 3 bosonic phases is the one normalisation fixed by modular invariance and taken from the engine; the equality with R1292 is checked by code"]
+evidence = ["tests/test_front_b11.py::test_r1304_sign_rules_derived_from_ramond_weights", "notes/front-b-11.md"]
+
+[[result]]
+id = "R1305"
+title = "Front B-11 flavour from a free gauge-type Z3 (class III of front-a-4): the 1/2-sector states are all tau-singlets (16 of 16 fixed, as R1300 demands for 3 | k); there is no charge-conserving F F F X coupling; F_a F_b T_c couplings (1/6, 1/6, 1/3 sectors) come as exactly one tau-orbit per orbit triple, always with a, b, c distinct, i.e. a 'private Higgs' texture: each family pair couples through one Higgs copy, mass matrix = permutation x diag(<T_c>), masses set by the three Higgs vevs and leading-order mixing a permutation. In this N = 1 model the T partners have the opposite chirality, so these terms are not holomorphic. The 'a = b = c or all distinct' rule of R1276 is the translation-type (grading) Z3, not the gauge type"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1301", "R1276"]
+assumptions = ["only left charge conservation and the twist selection rule are imposed (right H-momentum rules and non-abelian invariance not checked); the texture reading is a physical argument; counts are checked by code"]
+evidence = ["tests/test_front_b11.py::test_r1305_coupling_textures_in_class_iii", "tests/test_front_b11.py::test_r1300_free_exactly_on_the_one_third_plane_sectors", "lean:FourDStrings.FrontB11.class_iii_orbits", "notes/front-b-11.md"]
+
+[[result]]
+id = "R1306"
+title = "Front B-11 verdict: the number of families in these 4D strings is the order of a fixed-point-free Z3 on the sectors twisted in the 1/3 plane, a frame-independent cohomological statement; it is fixed by the 6A structure in two ways, the 1/3-plane fixed points (geometry, Leech) or the 6A element's own 3-divisible cycles (Niemeier with roots, (6)(6)(3,3) only). Dead end reported: gauge-type tau cannot give the Z3 grading rule of R1276 and cannot live on Leech. Next: count with R1303 on planes outside D4 (front-a-5) and test the rotation-frame conjecture of R1302"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1300", "R1301", "R1302", "R1303", "R1304", "R1305"]
+assumptions = ["reading of R1300-R1305"]
+evidence = ["notes/front-b-11.md"]

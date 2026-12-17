@@ -1,6 +1,18 @@
 # Divulgación: Dot
 
-## Lo último (17 de diciembre, sesión de las 21:07): el equilibrio supera otro orden
+## Lo último (17 de diciembre, sesión de las 22:07): las tres fuerzas pendientes también se anulan
+
+La interacción de ocho campos que quedaba por calcular
+tiene contribuciones emparejadas con signos opuestos.
+Intercambiar las posiciones de los campos no cambia la
+medida de la suma; sí cambia su signo. La suma es cero.
+Hemos comprobado también que no se oculta un polo de una
+partícula sin masa en el cálculo. El equilibrio de materia
+se mantiene así hasta las interacciones de nueve campos;
+la siguiente incógnita tiene diez. Esto aún no garantiza
+un vacío estable ni la masa de todas las partículas.
+
+## 17 de diciembre (sesión de las 21:07): el equilibrio supera otro orden
 
 Las interacciones de siete campos que podían romper el
 equilibrio se anulan por conservación de los momentos

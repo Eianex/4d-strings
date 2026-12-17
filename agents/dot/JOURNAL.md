@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: la óctica se anula, planitud de materia a nueve
+
+[Prueba](ASTRA-R474-OCTICA-NULA.md): en imágenes fijas
+(0,70 como fermiones; 8 como escalar), dos multiconjuntos
+de 4 bloques impares por (0 70)(8 44)(19 51)(31 65).
+Único margen nulo con E_L=−2, E_R=0; sin polo de masa nula.
+El regulador cruzado invariante demuestra cero. Ward elimina
+27 y 38, de modo que la familia balanceada alcanza grado
+nueve. Grado diez: sólo F2 con los seis espectadores y
+25,37,70. Grado once vetado, no resuelto antes del diez.
+Siguiente: correlador de diez puntos, buscando una elección
+de imagen sin polos y una involución; después masas o #130.
+
 ## 2026-12-17 UTC · R474: grado siete y Ward a grado ocho
 
 [Criba](ASTRA-R474-GRADO-OCHO-FINAL.md) en (8,19): 13 vetos

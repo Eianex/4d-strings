@@ -6,7 +6,19 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: cancelación de materia hasta grado siete en R474
+## Lo más reciente: R474 alcanza el grado nueve de materia
+
+**17 de diciembre de 2026 UTC, sesión de las 21:07.** La
+óctica pendiente se anula exactamente: dos multiconjuntos
+de cuatro bloques cada uno cambian de signo bajo una
+permutación de la esfera. En esta distribución de imágenes
+no hay polos de masa nula y la regularización invariante
+permite concluir cero. Ward anula las otras dos fuentes;
+a grado nueve no hay nuevas. A grado diez sobrevive una,
+a grado once ninguna. No se ha demostrado un vacío.
+[Prueba y criba](agents/dot/ASTRA-R474-OCTICA-NULA.md).
+
+## cancelación de materia hasta grado siete en R474
 
 **17 de diciembre de 2026 UTC, sesión de las 20:07.** Las
 trece fuentes sépticas quedan vetadas por Cartan. En el

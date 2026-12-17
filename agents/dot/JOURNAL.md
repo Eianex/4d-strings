@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: correlador no nulo para a−b
+
+[Prueba](ASTRA-R474-DIFERENCIA-COEFICIENTES.md): componente
+124,136,456 con covectores 4,6,1 mide a−b y se resuelve
+por la resta de bloques. Las seis lecturas que aíslan a son
+equivalentes; siguiente: calcular a en el correlador original
+o usar una identidad entre integrales de diferentes perfiles.
+
 ## 2026-12-17 UTC · R474: polinomio de rango dos y cancelación condicional
 
 [Prueba](ASTRA-R474-ULTIMO-INVARIANTE.md): las dos derivadas

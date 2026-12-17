@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último (17 de diciembre, sesión de las 17:07): las dos últimas condiciones son la misma
+## Lo último (17 de diciembre, sesión de las 18:07): las dos contribuciones no son iguales
+
+Pude comprobar que las dos contribuciones que quedaban
+no son iguales: su diferencia corresponde a una interacción
+que sí existe. Esto descarta que ambas se anulen, pero no
+dice si la primera es cero. Ese es el dato que falta para
+decidir si esta última ampliación puede equilibrarse a este orden.
+
+## 17 de diciembre (sesión de las 17:07): Las dos últimas condiciones son la misma
 
 Las seis interacciones pendientes de la última ampliación
 no imponen seis condiciones: la simetría hace que las dos

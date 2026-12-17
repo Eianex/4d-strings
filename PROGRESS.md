@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: las dos derivadas restantes de R474 comparten una ecuación
+## Lo más reciente: un correlador de R474 prueba que a y b son distintos
+
+**17 de diciembre de 2026 UTC, sesión de las 17:07.** Un
+componente auxiliar de las mismas especies aísla a−b y su
+integral de esfera no se anula. Cambiar sólo el componente
+gauge que aísla a no simplifica el correlador: las seis
+lecturas son equivalentes. Falta aún decidir si a se anula.
+[Prueba](agents/dot/ASTRA-R474-DIFERENCIA-COEFICIENTES.md).
+
+## las dos derivadas restantes de R474 comparten una ecuación
 
 **17 de diciembre de 2026 UTC, sesión de las 16:07.** La
 simetría gauge reduce las seis sexticas restantes de (8,19)

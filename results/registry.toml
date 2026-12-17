@@ -4916,11 +4916,13 @@ title = "E7 point of 1^7 2^-5 3^-5 6^7: right-moving H-momentum rule (cubic exac
 owner = "opus-5.5-high"
 claim_issue = 543
 status = "numerical"
-state = "active"
+state = "superseded"
 date = "2026-12-16"
 depends_on = ["R524", "R521"]
 assumptions = ["conservative H rule for the asymmetric orbifold (no per-plane discrete R symmetry assumed)", "selection rules are necessary conditions; coefficients not computed"]
 evidence = ["tests/test_core_twentyeight.py::test_r550_data_and_h_momenta", "tests/test_core_twentyeight.py::test_r550_old_vacua_conflict_real", "notes/core-28.md"]
+superseded_by = "R950"
+reason = "the H rule is neither the literature rule (R930) nor a safe superset for these lattice points: it forbids Delta_i != 0 in planes with 1-2 twisted fields, which only the per-plane R laws could do; the safe necessary rules are H-momentum alone (hmom) and exact conservation in untwisted planes (litp), R950"
 
 [[result]]
 id = "R551"
@@ -4945,6 +4947,7 @@ date = "2026-12-16"
 depends_on = ["R550", "R551"]
 assumptions = ["random LP vertices, not exhaustive", "F-flatness by absence to degree 8 with necessary rules"]
 evidence = ["tests/test_core_twentyeight.py::test_r551_rounding_artefact_and_family_vacuum", "notes/core-28.md"]
+survives = [{ id = "R550", why = "the cited vacua (R551 and VAC3 of R553) have no F-term source up to degree 8 even with H-momentum alone (hmom, a superset of every admissible rule), so they are F-flat to degree 8 under the literature rules too (R950, R956); the other LP vertices of the 22 + 41 classes were not rechecked", evidence = "tests/test_core_sixty.py::test_r956_e7_vacua_still_flat" }]
 
 [[result]]
 id = "R553"
@@ -6111,11 +6114,13 @@ title = "Down and lepton textures in SU(5) vacua: Y_e = Y_d^T; the cubic T_a F_b
 owner = "opus-5.5-high"
 claim_issue = 130
 status = "heuristic"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R753", "R673"]
 assumptions = ["tropical model of R753", "light d^c / L = null space of the generic 10 x 13 mass matrix"]
 evidence = ["notes/core-40.md", "tests/test_core_forty.py::test_r753_r754_textures_su5"]
+superseded_by = "R954"
+reason = "with the literature-rule brackets (R950) the tables change only at degree >= 4 (R953); m_s/m_b = O(1), Y_e = Y_d^T and O(1) CKM stay (litp medians 0.43/0.32 and |V_cb| ~ 0.65-0.7), while m_d/m_b ~ eps is no longer certain: its degree-4 entries vanish if the gamma/oscillator corrections are zero (lit0), R954"
 
 [[result]]
 id = "R755"
@@ -6123,11 +6128,13 @@ title = "Flavour verdict at the 5/3 point: with field vevs (SU(5) intact) the pa
 owner = "opus-5.5-high"
 claim_issue = 130
 status = "heuristic"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R753", "R754"]
 assumptions = ["tropical model of R753 with u^c_1 removed by hand (the Wilson line's own selection rules are not computed)", "measured ratios at low scale, running not included"]
 evidence = ["notes/core-40.md", "tests/test_core_forty.py::test_r755_split_ten_gives_rank_one"]
+superseded_by = "R956"
+reason = "restated under the literature-rule brackets: the verdict holds (SU(5) unbreakable by any rule, R951; top-charm degeneracy robust because mu_0 = Tbar T needs degree >= 5 with H-momentum alone, R952; textures as before, R954); see R956"
 [[result]]
 id = "R760"
 title = "None of the six R714 Wilson lines of the spectator E8 of D4+E8^2 (u = a + m, a = sum f_i omega_i, a^2 = 2 mod p) is realised by a single sigma-stable isotropic translation: m must lie in the lambda-eigenspace of sigma on M / p M (M = E8_s^perp; lambda = 1 for p = 2, dim 2; lambda = -1 for p = 3, dim 6), where m^2 takes only the values 0 mod 4 (p = 2) and 0, 2 mod 3 (p = 3), never the needed -a^2 (2 mod 4, 1 mod 3)"
@@ -7481,3 +7488,87 @@ date = "2026-12-17"
 depends_on = ["R940", "R941", "R942", "R943", "R944", "R945", "R861", "R863"]
 assumptions = ["generic O(1) coefficients", "term-by-term flatness at controlled vevs (Nelson-Seiberg with the exact R_2)", "MILP vacua not proven optimal", "other three-family models (P50a, P50b) treated in core-58"]
 evidence = ["notes/core-59.md", "tests/test_core_fiftynine.py"]
+
+[[result]]
+id = "R950"
+title = "Literature-rule brackets for the E8 x E8 Z6-II lattice points (D4+E7+E8 at k_Y = 5/3, the E7 point): their data has no fixed points, oscillator numbers or gamma phases, so corrected R charges cannot be computed; per field the unknown corrections are integers living only in the planes where the field is twisted. Hence hmom (Z6 + H-momentum, Delta_i = sum r_B^i - 1 a non-negative integer) and litp (hmom + Delta_i = 0 mod (6, 3, 2) in planes where no field is twisted) contain every literature-allowed term (absence under litp = absence under the literature rules), and lit0 (all corrections zero) is a reference instance. Exact inclusions H in litp in hmom and R in lit0 in litp on every key multiset of the 5/3 spectrum up to degree 7 (H 218, R 10, hmom 462, litp 378, lit0 24); all rules agree on cubics, and untwisted cubics are literature-exact. The literature set is not comparable with H. Supersedes R550"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R930", "R931"]
+assumptions = ["the points are lattice (asymmetric) orbifolds: only the necessary core of R930 is used (H-momentum; exact conservation in a plane with no twisted field, from free right-moving bosons with p_R = 0); space-group-like and further R rules can only remove terms", "gamma and oscillator corrections are integers (R931 form)"]
+evidence = ["src/strings4d/core_sixty.py::rule_ok", "tests/test_core_sixty.py::test_r950_rule_bracket_inclusions", "notes/core-60.md"]
+
+[[result]]
+id = "R951"
+title = "The E8 x E8 closure does not depend on the coupling rule: at the 5/3 point every SM-singlet Y = 0 weight (238) is an su(5) singlet and Y lies in su(5) (R750, group theory), so no coupling, new or old, can let a field vev break SU(5); the doublet = triplet equality of R751 is the same group theory. The other closing results (no order-2/3 geometric breaking R710-R715, spectator Wilson lines R760-R764, E8 <-> E8 swap R790-R793, k_Y theorem R720, Z6-II census R740-R744 and R800-R805, no level-2 SU(5) in E8 x E8 R813) use lattices, group theory or hypercharge floors and no selection rule"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R750", "R751", "R950"]
+assumptions = ["vacua made of field vevs (as R750)", "the list of closing results read from the registry and their code (no call of core_twentyeight.h_rule or core_fortyeight.rules_ok)"]
+evidence = ["tests/test_core_sixty.py::test_r951_su5_unbreakable_whatever_the_rule", "notes/core-60.md"]
+
+[[result]]
+id = "R952"
+title = "Top and 10-sector at the 5/3 point under the literature brackets: the top cubic g T T_a H^a (U1 U2 U3) and the cubic down T_a F_b F'_c are untwisted, hence literature-exact (R671, R673 cubic parts survive; U2 U2 U2 stays forbidden by H-momentum); the vector-like mass mu = Tbar T_a is an untwisted cubic (exact), while mu_0 = Tbar T needs degree >= 5 even with H-momentum alone (absent through degree 6 if the corrections vanish). So mu_0/mu <~ eps^2 under any admissible rule and the bound m_t - m_c <= 2 g |mu_0/mu| |h| (R753) keeps top and charm degenerate to O(eps^2)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R950", "R671", "R672", "R753"]
+assumptions = ["up to 3 SM-singlet Y = 0 insertions (all 238 candidates), as core-40", "selection rules only; coefficients not computed"]
+evidence = ["tests/test_core_sixty.py::test_r952_top_and_ten_sector_robust", "tests/data/core60_tables.json", "scripts/core60_tables.py", "notes/core-60.md"]
+
+[[result]]
+id = "R953"
+title = "Degree tables of the 5/3 point (core-40: 10bar-10, 5-5bar doublets and triplets, up and down Yukawas; 238 vevs, <= 3 insertions) under hmom, litp and lit0: no degree-3 entry changes; litp lowers 266 of 1108 entries (to degree 4-6: 5-5bar 5 -> 4 in 4 entries and absent -> 5 in 9 entries per table (doublet, triplet), 240 Yukawa entries) and raises none; lit0 raises or removes 604 H entries; doublet and triplet tables are identical under every rule; the 5 x 5bar structural rank is 10 under every rule, of which 6 come from untwisted cubics (certain) and 4 from twisted theta^2 cubics (not certain); R752's 12-vev direction keeps rank 6 to 6 insertions under H, litp and hmom (5 under lit0)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R950", "R751", "R752", "R673"]
+assumptions = ["as R952", "litp degrees are lower bounds on the literature degrees; lit0 is one instance"]
+evidence = ["tests/test_core_sixty.py::test_r953_tables_under_brackets", "tests/test_core_sixty.py::test_r953_r752_direction_same_rank", "tests/data/core60_tables.json", "notes/core-60.md"]
+
+[[result]]
+id = "R954"
+title = "Flavour textures of the 5/3 point with the litp tables (tropical model of R753, 60 seeds): SU(5) vacua m_c/m_t = 0.90, 0.992, 0.9993 at eps = 0.3, 0.1, 0.03; m_s/m_b = 0.43, 0.32, 0.31; |V_us| ~ 0.45, |V_cb| ~ 0.64-0.71; m_d/m_b ~ eps (litp) but absent if the corrections vanish (lit0). The split-ten scenario (u^c_1 heavy by hand) gives m_c/m_t ~ 2.7 eps^3 and m_u/m_c ~ 0.33 (measured 1.7e-3). Same pattern as with the H rule: incompatible with the measured hierarchies. Supersedes R754"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R953", "R952"]
+assumptions = ["random O(1) coefficients (medians), exact family-invariant cubics", "light Higgs = smallest singular pair (tuned mu)", "litp is a superset of the literature terms: extra entries can only add contributions of order eps^(n-3)"]
+evidence = ["src/strings4d/core_sixty.py::texture_medians", "tests/test_core_sixty.py::test_r954_textures_litp", "notes/core-60.md"]
+
+[[result]]
+id = "R955"
+title = "P50a and P50b renormalisable Yukawas under the literature rules (core_fiftyeight.use_rules, plane-2 Wilson-line corrections included): the up (10b 10b 5b) and down (10b 5 5) field triples are identical to the H-rule ones (P50a: 4 theta theta theta^4 + 2 theta^3 theta^3 U2, 8 theta theta^2 theta^3; P50b: 6 + 2, 8), so R855 (d) (top Yukawa allowed) survives"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R855", "R930", "R931"]
+assumptions = ["field-level triples (R855 counted weight triples)", "selection rules only"]
+evidence = ["src/strings4d/core_sixty.py::p50_cubics", "tests/test_core_sixty.py::test_r955_p50_cubics_unchanged", "notes/core-60.md"]
+
+[[result]]
+id = "R956"
+title = "Verdict core-60: under the literature selection rules the E8 x E8 Z6-II closure holds; no door reopens. SU(5) at the 5/3 point cannot be broken by field vevs whatever the coupling rule (R951); no coupling below degree 4 changes; the new possible couplings (degree 4-6) cannot lift the top-charm degeneracy (mu_0 needs degree >= 5, R952) and leave doublet = triplet, m_s/m_b = O(1) and O(1) CKM (R953, R954). Certain masses get fewer, not more: 4 of the 10 Higgs-sector pairings rest on twisted cubics the literature rules may remove. The E7 point vacua stay F-flat to degree 8 (R552 survives). Remaining old-rule results that matter for the D = 4 verdict: none; the others are listed in notes/core-60.md. Supersedes R755"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R951", "R952", "R953", "R954", "R955"]
+assumptions = ["vacua made of field vevs; geometric breaking excluded at order 2 and 3 (R710-R715)", "selection rules only, generic O(1) coefficients"]
+evidence = ["tests/test_core_sixty.py::test_r956_e7_vacua_still_flat", "notes/core-60.md"]

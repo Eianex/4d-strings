@@ -35,7 +35,8 @@ def test_r721_z3_counterexample(z3):
     assert z3["counts"] == (78, 81, 30)
     assert z3["floor"] == z3["k"] == F(7, 6) and z3["attained"]
     assert z3["index"] == {"Q": 30, "u": 3, "d": 3, "L": 30, "e": 3}
-    assert z3["su3_component"] == [F(-1, 4), F(1, 4), F(0)]
+    # the minimiser is fixed only up to the Weyl group of SU(3): compare as a multiset
+    assert sorted(z3["su3_component"]) == [F(-1, 4), F(0), F(1, 4)]
     assert z3["fractional_weights"] == 68 and z3["weights"] == 111
     assert z3["tr_y"] == 0 and z3["tr_h3"] == 0
 

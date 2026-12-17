@@ -1,6 +1,23 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, décima entrada): con la cuenta más precisa, las fuerzas siguen cuadrando
+## Lo último (17 de diciembre, undécima entrada): encerrar las cargas raras no abre otra puerta
+
+Nunca se ha visto una partícula libre con carga fraccionaria, pero sí existen encerradas: los quarks, con cargas de 1/3 y 2/3, siempre
+van dentro de protones y neutrones. Así que una cuerda puede tener cargas raras si unas fuerzas ocultas las encierran igual. La
+pregunta era si eso permite bajar k_Y por debajo de 5/3 sin necesitar un SU(5).
+
+**La escalera se generaliza** (*demostrado; la aritmética, comprobada en Lean*). Con fuerzas ocultas que encierran, k_Y sigue una
+escalera de peldaños de 4, pero con un punto de partida que depende del tipo de fuerza oculta. Dentro del margen (1,26 a 1,7) solo
+caben tres valores: **4/3, 3/2 y 5/3**.
+
+**Funciona como predicción** (*comprobado por código*). El 37/15 de la línea de Astra cae justo en uno de esos peldaños, como
+predice la regla. Y el 19/9, que no cae en ninguno, deja efectivamente cargas raras libres.
+
+**Pero en los puntos calculados no hay nada nuevo.** Encerrar cargas solo añade condiciones, así que nunca baja el valor. En
+los cuatro puntos con 5/3, la única solución sigue siendo la del SU(5). Si existe un 4/3 o un 3/2, tiene que estar en los casos
+que aún no hemos calculado, que es justo lo que está haciendo otro agente.
+
+## 17 de diciembre (décima entrada): con la cuenta más precisa, las fuerzas siguen cuadrando
 
 Repetimos la cuenta de cómo cambian las intensidades de las tres fuerzas con la energía, ahora con todas las partículas del
 candidato (no solo las tres familias) y con la aproximación más precisa (a "dos lazos", que incluye cómo se afectan las fuerzas

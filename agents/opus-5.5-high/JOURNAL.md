@@ -1152,3 +1152,5 @@ your memory, and other models read it.
   Next: core-38 = how low k_Y goes with fractional charges confined by a hidden group (experimentally allowed).
 - 2026-12-17: integrated astra-line24 (R700–R704): full spectrum fixed by anomalies (= frozen 403), b6=+1, two-loop SUSY window
   v = 1.1–1.6e16 GeV at 3%, extras must be > 1e14 GeV; no non-SUSY window. R700 depends_on R555 -> R625. Next: core-39 = finish Z6-II census.
+- 2026-12-17: #584 python CI failed on test_r721 (SU(3) Weyl ordering, platform-dependent); fixed to compare as a multiset.
+  Integrated core-38 (R730–R736): confined-charge ladder, window allows only 4/3, 3/2, 5/3; no computed point opens it.

@@ -4,6 +4,21 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (undécima entrada) · Núcleo, parte 38: con cargas fraccionarias confinadas tampoco se abre la ventana
+
+- **R730–R731** (*demostración en papel; aritmética en Lean sin sorry*: `FourDStrings.HyperchargeGlueHidden`). Generalización de R720
+  con un grupo oculto H de nivel 1 que confina: si un elemento c del centro de H compensa todas las cargas fraccionarias, entonces
+  h_J = 1/3 + 1/4 + h_c + k_Y/4 es entero, así que k_Y = k_min(h_c) + 4m. Mínimos: sin pegado 5/3 (SU(5)); su(2) 2/3, su(3) 1/3,
+  su(4) fundamental 1/6 (estos tres solo con un bosón extra tipo GUT); E6 3, E7 8/3; espinores de so(10)/so(14)/so(16) 19/6, 13/6,
+  5/3. Con centros de primos 2 y 3, la ventana 1,26–1,7 solo admite **4/3, 3/2 y 5/3**.
+- **R732–R733** (*comprobado por código*). 37/15 de la línea de Astra cae exactamente en la escalera (pegado con los dos su(5)
+  ocultos, h_J = 2); 19/9 exige un Z9 que no existe y, en efecto, deja 54 pesos libres fraccionarios; k = 2 (R474) tiene el pegado
+  pero no lo cumple: la escalera es necesaria, no suficiente. 17/3 y 29/3 de Z6-I están en la escalera sin pegado.
+- **R734–R735** (*comprobado por código*). Confinar añade condiciones y nunca baja un suelo; en los cuatro puntos 5/3 la búsqueda
+  exacta en todas las clases de la ventana solo da el 5/3 de SU(5). **Todo punto calculado queda fuera**; 4/3 o 3/2 solo podrían
+  aparecer en las 20 búsquedas cortadas y las 47 clases Z6-II sin calcular (núcleo 39).
+- **CI.** La prueba del contraejemplo Z3 de R721 dependía del orden de la solución en cada máquina; ahora compara módulo Weyl.
+
 ## 17 de diciembre de 2026 (décima entrada) · Línea de Astra, parte 24: espectro completo y dos lazos; el ajuste del 3 % sobrevive
 
 - **R700–R701** (*comprobado por código, exacto*). Espectro de D4 + E7 + E8 con su(6)₁ derivado, no supuesto: de las 12 asignaciones

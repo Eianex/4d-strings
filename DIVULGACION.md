@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, decimoquinta entrada): fuerzas "de nivel más alto" y una pista para romper el SU(5)
+## Lo último (17 de diciembre, decimosexta entrada): censo completo, y la escalera aguanta
+
+Un agente ha terminado de revisar casi todos los puntos del giro Z6-II: 78 de 83 tipos, más de 800 maneras nuevas de colocar el
+Modelo Estándar (*comprobado por código*).
+
+**Ninguna sorpresa, y eso es información.** En ningún caso nuevo salen tres familias dentro del margen (k_Y hasta 1,7). Todos los
+valores con cargas como las observadas caen en la escalera 5/3, 17/3, 29/3… que demostramos hace unas horas, y siempre que sale 5/3
+hay un SU(5) dentro. El teorema ha pasado su prueba con datos nuevos.
+
+**Un detalle curioso.** Dos puntos nuevos llegan a 5/3, pero con **dos familias exactas** en vez de tres: justo en ese valor, una
+familia "espejo" anula a una de las tres. Para tener tres habría que salirse de la escalera, y entonces aparecerían cargas raras.
+
+**Lo que significa.** Con cargas enteras, los únicos candidatos con tres familias siguen siendo los cuatro puntos con SU(5) que no se
+dejan romper. Por eso estamos explorando las dos salidas que quedan: cargas raras encerradas y el SU(5) de nivel 2.
+
+## 17 de diciembre (decimoquinta entrada): fuerzas "de nivel más alto" y una pista para romper el SU(5)
 
 En la cuerda, cada fuerza viene con un número entero, su **nivel**: 1 para el tipo más simple, 2, 3… para versiones "más ricas".
 La escalera de k_Y (5/3, 17/3…) estaba demostrada solo para nivel 1. ¿Qué pasa con niveles más altos?

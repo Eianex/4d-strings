@@ -121,11 +121,18 @@ def build_class_point(label: str, rep: tuple, max_frames: int = 40) -> dict:
             which = (fl, so)
             if not all(c17.n0_new(name, k, c27.KEY, which) for k in (1, 2)):
                 continue
-            chk = frame_checks(name, which)
+            try:   # core-39: a non-integral projection phase in this frame is a bad frame
+                chk = frame_checks(name, which)
+            except AssertionError:
+                chk = {"integer": False}
             if not chk["integer"]:
                 tried.append([fl, so, "non-integer"])
                 continue
-            d = c27.build_point(name, which)
+            try:
+                d = c27.build_point(name, which)
+            except AssertionError as e:
+                tried.append([fl, so, "build-assert", repr(e)[:80]])
+                continue
             with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as fh:
                 json.dump(d, fh)
             ct.use_data(fh.name)

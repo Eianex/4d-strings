@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (decimosexta entrada) · Núcleo, parte 39: censo Z6-II de nivel 1 completo (78 de 83 clases); R720 se cumple
+
+- **R740** (*comprobado por código*). 42 de las 47 clases que faltaban ya tienen espectro; 9 habían fallado en core-32 por un error
+  (un marco con fase que no era raíz sexta de la unidad detenía todo el bucle), corregido en `core_thirtytwo.py`. Siguen sin espectro
+  c107, c70, c87, c88, c89 y c101.
+- **R741–R742** (*comprobado por código*). Ninguna de las 830 lecturas nuevas da tres familias con k_Y ≤ 1,7; las 20 búsquedas
+  cortadas de core-32 quedan resueltas (14 sin nada ≤ 1,7). Suelos finitos sin cota: 47/12 (c58), 95/12 (c76), 13/6 (c94, c95).
+- **c75 y c83**: suelo 5/3 tipo SU(5), pero con **exactamente dos familias netas**; tres exigen salirse de la escalera y dejar cargas
+  fraccionarias (por R720).
+- **R743–R744** (*comprobado por código*). En las 78 clases con espectro: todo suelo terminado ≥ 5/3; todo valor cuantizado en
+  5/3 + 4m; todo 5/3 tipo SU(5); los valores fuera de la escalera dejan cargas fraccionarias. **Los cuatro puntos su(6)₁ de R621
+  siguen siendo los únicos con tres familias dentro del presupuesto.** (Cuantización comprobada en pesos sin masa y raíces, no en
+  los estados masivos.)
+
 ## 17 de diciembre de 2026 (decimoquinta entrada) · Núcleo, parte 42: subir de nivel no saca de la trampa SU(5) en los puntos que tenemos
 
 - **R770–R771** (*demostrado en papel; aritmética en Lean*: `FourDStrings.HyperchargeGlueLevel`). Con color de nivel k₃ y su(2)_L de

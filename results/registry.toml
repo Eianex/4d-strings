@@ -8919,6 +8919,7 @@ date = "2026-12-17"
 depends_on = ["R1243", "R1244"]
 assumptions = ["no bundle constructed; anomaly cancellation and stability not checked"]
 evidence = ["notes/front-b-5.md"]
+
 [[result]]
 id = "R1120"
 title = "Exact SL(2, Z) engine for cyclic lattice orbifolds whose twist is a rotation plus shift (symmetric or asymmetric): every Z(g^a, g^b) is built from the untwisted traces Z(0, d) as products of theta functions with characteristics and the characteristic theta function of the g^d-invariant lattice (Weil representation); fixed-point degeneracies and phases come out of S and T, and the characteristics keep charge and helicity labels. Full modular invariance = closure of all 36 Z(a, b) under T and S"
@@ -9006,3 +9007,86 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1123", "R1124", "R1125", "R1126"]
 evidence = ["notes/front-a-3.md"]
+[[result]]
+id = "R1250"
+title = "Front B-6 gap (asymmetric orbifold of R1242): the twisted ground-state groups A_k = K/(1 - sigma^k)Gamma (K = orthogonal complement of the fixed lattice) are (Z/3)^4, (Z/3)^4 and 0 for k = 1, 2, 3, of orders D^2 = 81, 81, 1; sigma and sigma^3 fix all of A_1 and A_2, so sigma acts on each twisted ground space by a scalar times a Heisenberg operator and every projected multiplicity, at every level, is a non-negative integer"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1242"]
+assumptions = ["twisted ground states form the irreducible module of the finite Heisenberg group of A_k (Lepowsky-type lattice twisted modules, not re-read); |tr U|^2 = sum over A^g of a character (proved in the note); the eigenvalue phases are fixed by modular transformations and their order-6 consistency is the parity condition of R1242; the 36 partition functions were not written out"]
+evidence = ["tests/test_front_b6.py::test_twisted_ground_states_of_the_asymmetric_orbifold", "lean:FourDStrings.FrontB6.ground_degeneracies", "notes/front-b-6.md"]
+
+[[result]]
+id = "R1251"
+title = "Front B-6: for any bundle on Z coming from a tau-equivariant bundle W on the K3 Y (pulled back to Y x E, any extension over the resolution), the number of bulk singlets of the translation Z3 equals the invariant (untwisted) index (1/3) sum_k L_Y(tau^k, W) L_E(rho^k, O), because the fixed set of the translation (two copies of Fix tau) lies in the smooth part of Z; the localised (exceptional) part comes in triplets. Standard embedding: 6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1244", "R1246"]
+assumptions = ["holomorphic Lefschetz (Atiyah-Bott) with the convention checked on P^1 and on O_Y (L(tau, O) = 1 + conj eigenvalue on H^{2,0}); Fix(tau) = C0 + C1 + 4 points with d tau = (z, z) and normal eigenvalue z^-1, as in front-b-5"]
+evidence = ["tests/test_front_b6.py::test_lefschetz_conventions", "tests/test_front_b6.py::test_bulk_index_of_the_twisted_standard_embeddings", "notes/front-b-6.md"]
+
+[[result]]
+id = "R1252"
+title = "Front B-6: local level matching (3 v^2 = 3 phi^2 mod 2, with 3 phi^2 = 2 at the isolated C^3/Z3 points and 2/3 along the A2 curves) excludes every flat orbifold gauge bundle (pure shift, with or without Wilson lines on E), since Y is simply connected and the shift is the same at points and curves; for SU(3) it forces scalar characters at the points and the regular characters (1, z, z^2) on the curves, i.e. the bundle must carry the K3's own curvature pattern"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1251"]
+assumptions = ["the standard orbifold level-matching rule N (v^2 - phi^2) = 0 mod 2 applied locally at each fixed component (not re-read in a reference this session); a flat hidden-E8 shift is allowed and only the difference between points and curves matters"]
+evidence = ["tests/test_front_b6.py::test_local_modular_invariance_and_flat_obstruction", "lean:FourDStrings.FrontB6.flat_shift_obstruction", "lean:FourDStrings.FrontB6.twist_norms", "notes/front-b-6.md"]
+
+[[result]]
+id = "R1253"
+title = "Front B-6: twisted families per fixed locus by E8-lattice enumeration: an isolated point gives +1, -1, 0 for the scalar characters z, z^2, 1; a fixed curve gives the degree of the invariant eigenline of W on it. This reproduces 24 = 6 + 3 (4 + 2 + 0) for the standard embedding, -24 for its conjugate and 0 for the self-conjugate twist: the three SU(3) structures on TY + O compatible with det = 1 give 24, -24, 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1243", "R1251", "R1252"]
+assumptions = ["massless twisted states: P^2/2 + N = 2/3 (points) and 7/9 (curves, 6D-like); every level-matched theta-sector state of a prime-order twist survives; the curve degree formula has one overall sign fixed by the standard embedding and is checked by the conjugate (-24) and self-conjugate (0) cases; the oscillator and right-moving charge terms cancel in all SU(3) cases (B = C = 0)"]
+evidence = ["tests/test_front_b6.py::test_twisted_counts_reproduce_24_minus_24_and_0", "lean:FourDStrings.FrontB6.standard_split", "notes/front-b-6.md"]
+
+[[result]]
+id = "R1254"
+title = "Front B-6 (main): for every SU(3) (E6) bundle from Y with locally consistent fixed-point data, bulk singlets = number of triplets (s = delta), so the families are 4 delta: they come in quartets (1 bulk + 1 per fixed point of the 1/3-plane), 24 = 6 x 4, and 3 families, in particular 'zero bulk + one triplet' (R1246), are impossible for E6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1251", "R1252", "R1253"]
+assumptions = ["bundle pulled back from a tau-equivariant SU(3) bundle on Y (no other E-dependence); the local rules of R1252 and R1253; s and delta are both linear in the fixed-point data and agree on a basis (checked) and on a test grid"]
+evidence = ["tests/test_front_b6.py::test_bulk_equals_triplets_so_families_are_4_delta", "lean:FourDStrings.FrontB6.families_four_delta", "notes/front-b-6.md"]
+
+[[result]]
+id = "R1255"
+title = "Front B-6 open lead: among the natural rank-4/5 extensions TY (x) z^c + flat lines, only W = TY (x) z^2 + 3 O(z) (SU(5) bundle, SU(5) GUT) and its conjugate are locally consistent and new; W has exactly 3 bulk families (each flat line of character z carries one: h^{2,0}(Y) h^{1,0}(E) = 1) but its 4 points add one family each, so 3 total would need the curve C0 to give -4; the curve term is not settled (oscillator/right-moving charges no longer cancel)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1251", "R1252", "R1253"]
+assumptions = ["the SU(5) family count by 10-weights is reliable at the points (integer) but gives non-integer curve terms, so the curve part is not trusted; stability and the hidden sector not checked"]
+evidence = ["tests/test_front_b6.py::test_su5_extension_with_three_bulk_families", "notes/front-b-6.md"]
+
+[[result]]
+id = "R1256"
+title = "Front B-6 flavour: the residual symmetries of Z that act on the families are the translation t and iota' = (j, -1_E) with j: y -> -y the elliptic involution (commutes with sigma, keeps Omega_Z); iota' t iota' = t^-1, so they generate S3 (relabelling of the three fixed points), and a triplet is 1 + 2 (or 1' + 2). The Z3 x Z3 of Delta(54) comes from the space-group selection rules of the orbifold (hep-ph/0611020, eqs. 19-21), which are not automorphisms of the smooth Z; the plane rotation (1, rho) is an extra Z3 R-symmetry commuting with S3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1244"]
+assumptions = ["sign of iota' on the localised states not computed; whether the selection-rule Z3's survive as accidental symmetries away from the orbifold point not studied"]
+evidence = ["arXiv:hep-ph/0611020", "notes/front-b-6.md"]

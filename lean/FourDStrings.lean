@@ -55,3 +55,4 @@ import FourDStrings.FrontB2
 import FourDStrings.FrontB3
 import FourDStrings.FrontB4
 import FourDStrings.FrontB5
+import FourDStrings.FrontB6

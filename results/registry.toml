@@ -4976,11 +4976,13 @@ title = "D4 + E7 + E8 point (B3 = A2(-2), B2 = A1(-1)^2): the chi-free method wi
 owner = "opus-5.5-high"
 claim_issue = 548
 status = "numerical"
-state = "active"
+state = "superseded"
 date = "2026-12-16"
 depends_on = ["R520", "R521"]
 assumptions = ["theta^2 / theta^3 helicity classes carried from the Gepner point"]
 evidence = ["scripts/core28_d4e7e8.py", "notes/core-28.md"]
+superseded_by = "R625"
+reason = "labelling artefact: the su(6)_1 simple roots are stored out of Dynkin-chain order (3-2-0-1-4); conjugating by reversing the stored labels gave the spurious anomaly; the correct net content is 3 x (15 + 2 x 6bar), anomaly-free (R625)"
 
 [[result]]
 id = "R560"
@@ -5393,3 +5395,735 @@ date = "2026-12-17"
 depends_on = ["R652", "R653"]
 assumptions = ["as R650-R653"]
 evidence = ["notes/core-33.md"]
+
+[[result]]
+id = "R660"
+title = "R474 has no FI term: the anomalous vector of the full net chiral spectrum is exactly zero, so Tr Q_A = 0 and xi = 0; the D-terms do not fix the vev scale. dot's 28-vev support: Cartan weight matrix of rank 12, D-flat cone of dimension 16 (scale included)"
+owner = "opus-5.5-high"
+claim_issue = 582
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R474", "R572", "R650"]
+assumptions = ["tree-level canonical D-terms; root D-terms vanish on the support (dot's certificate)"]
+evidence = ["notes/core-34.md", "scripts/core34_r474.py", "tests/test_core_thirtyfour.py::test_r660_no_fi_term_and_sixteen_flat_directions", "tests/test_core_thirtyfour.py::test_r660_r_rule_port_agrees_with_z6ii_flat"]
+
+[[result]]
+id = "R661"
+title = "R474 half-charge masses with individual vevs: all allowed vev batches up to 8 insertions (941 entries, 6197 batches; reproduce core-33); for any distribution X = -log|det(M_frac/M)| >= 154 log(1/v_max), so the split-MSSM fit needs v_max >= 0.85 (1 TeV floor) or 0.71 (M_Z floor): the core-33 eps bounds the largest vev"
+owner = "opus-5.5-high"
+claim_issue = 582
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R650", "R651", "R652"]
+assumptions = ["as R650-R652: one loop, R rules necessary not sufficient, hidden contractions unchecked, |c| ~ 1"]
+evidence = ["notes/core-34.md", "tests/test_core_thirtyfour.py::test_r661_batches_reproduce_core33_and_common_cost"]
+
+[[result]]
+id = "R662"
+title = "R474 with individual D-flat vevs (tropical determinant over all batches): dot's shape needs v_max >= 0.934 (1 TeV) / 0.868 (M_Z); 400 LP vertices of the 16-dim cone need min 0.912 / 0.818; with v_max <= 0.5, X >= 147: R474 excluded under the core-33 assumptions unless the largest vev is of order M_string"
+owner = "opus-5.5-high"
+claim_issue = 582
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R660", "R661"]
+assumptions = ["as R661", "the cone is sampled (400 vertices), not swept; the general bound of R661 holds everywhere"]
+evidence = ["notes/core-34.md", "tests/test_core_thirtyfour.py::test_r662_individual_vevs_need_order_one_largest_vev"]
+
+[[result]]
+id = "R663"
+title = "Vev scale at R474 without FI: set by higher-order F-terms (176 R-passing degree-6 source candidates of dot) against SUSY breaking, eps ~ (m/M)^(1/(d-2)) ~ 2e-4 (d = 6) to 4e-3 (d = 8) for m = 1 TeV, or a free modulus if exactly flat; nothing points to eps ~ 0.9"
+owner = "opus-5.5-high"
+claim_issue = 582
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R660", "R662"]
+assumptions = ["a surviving F source of degree d with O(1) coefficient", "soft mass of order 1 TeV, M ~ 5e17 GeV"]
+evidence = ["notes/core-34.md"]
+
+[[result]]
+id = "R664"
+title = "Common criterion Z6-I vs Z6-II at level-1 colour and su(2)_L (105 readings: all embeddings, both readings): (a) n_Q, n_u >= 3 for one Y in both twists; (b) exact Q + u^c floor: Z6-I su(4)_1 1289/579, su(7)_1 401/192; Z6-II D4+E7+E8 (su(6)_1) 5/3, E7 83/48, c48 13724/6537, c49 301/141, Gepner 20/9, c52/c33 none; (c) a cubic Q u^c H_u at the minimiser at su(4)_1, su(7)_1, Gepner and E7 (H-momentum checked) and D4+E7+E8 (gauge + Z6 only)"
+owner = "opus-5.5-high"
+claim_issue = 583
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R600", "R601", "R602", "R603"]
+assumptions = ["frozen spectra of core-22/25/27/28/29/30 and core-32's D4+E7+E8 embedding", "selection rules only for (c): coefficients not computed", "five-type floors capped at 3000 nodes are context only"]
+evidence = ["notes/core-34.md", "scripts/core34_criterion.py", "tests/test_core_thirtyfour.py::test_r663_cubic_selection_toy", "tests/test_core_thirtyfour.py::test_r664_criterion_table"]
+
+[[result]]
+id = "R665"
+title = "Verdict of the common criterion: both twists give three Q and three u^c; only Z6-II reaches k_Y <= 1.7 (5/3 at D4+E7+E8, core-32's SU(5)-like embedding), Z6-I's best is 401/192 on its only two level-1-colour points; (c) does not separate them. A phenomenological preference under explicit assumptions, not a selection and not a derivation of D = 4"
+owner = "opus-5.5-high"
+claim_issue = 583
+status = "heuristic"
+state = "superseded"
+date = "2026-12-17"
+superseded_by = "R675"
+reason = "the full Z6-I census (R674) has two su(7)_1 classes with Q + u^c floor 5/3, so (b) as stated does not separate the twists; the preference survives only with an attained floor and integer free charges (R675)"
+depends_on = ["R664"]
+assumptions = ["budget k_Y <= 1.7", "Z6-I sampled at 2 points only (census beyond the core-22 bounds not computed)", "the 5/3 point still lacks a vacuum breaking su(6) to the SM"]
+evidence = ["notes/core-34.md"]
+[[result]]
+id = "R640"
+title = "Copy-1 lemma: on all 1098 unprotected y > 0 three-family pairs the kernel of the three Q conditions has zero copy-1 projection, so the copy-1 part of every three-family hypercharge is fixed and its share of k_Y is exactly 1/3; with R530 the hidden share k_Y - 1/3 is >= 5/3 on all pairs (equality at k_Y = 2), a fortiori under full-group pairing"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 576
+depends_on = ["R530", "R533", "R580"]
+assumptions = ["three net SM families, everything else vector-like under the SM (R115/R327 frame)", "computer-assisted (exact sympy kernel per pair); not a uniform argument", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line21.py::test_copy_one_lemma_all_pairs", "tests/test_astra_line21.py::test_copy_one_lemma_recomputed", "notes/astra-line21.md"]
+
+[[result]]
+id = "R641"
+title = "Charge audit with the full centralizer of Y (all roots with alpha.Y = 0, components, centre by closure) instead of whole factors: reproduces dot's R474 numbers 43/39/9 -> 16/12/6 exactly; re-audit of the R534 sample and of the 19/9 pairs lowers the free counts but changes no verdict (only 37/15 at R471 passes)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 577
+depends_on = ["R570", "R534"]
+assumptions = ["net chiral spectrum only", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line21.py::test_centralizer_matches_dot", "tests/test_astra_line21.py::test_audit_r471_unchanged", "tests/test_astra_line21.py::test_reaudit_sample", "notes/astra-line21.md"]
+
+[[result]]
+id = "R642"
+title = "Index/gauge-level rescue of k_Y = 2 at R474: breaking SU(2)^2 (copy 0), SU(3)' (copy 1) and SU(3) x SU(2) in SU(6) (copy 2), keeping E6 (copy 3), leaves no light free fractional charge and no centre violation among light states; 29 root-clash-free Y-neutral SM singlets give an exact Cartan D-flat direction doing this breaking, and all 110 then-free fractional weights have weight-sum-allowed mass partners (degree <= 4, full matching)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 578
+depends_on = ["R641", "R572", "R474"]
+assumptions = ["net chiral spectrum only (vector-like pairs not seen)", "Cartan D-flatness with one component per weight", "mass terms by weight sums only: necessary, not sufficient (no non-abelian invariants, no correlator / H-momentum rules)", "F-flatness not checked", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line21.py::test_rescue_r474_data", "tests/test_astra_line21.py::test_rescue_r474_dflat_exact", "notes/astra-line21.md"]
+
+[[result]]
+id = "R643"
+title = "No SUSY scale rescues the k_Y = 2 couplings: with the R474 thresholds, one-loop MSSM gives alpha_s = 0.189 and sin^2 = 0.218 even at M_SUSY = 100 GeV (0.205 / 0.214 at 1 TeV); the needed thresholds (x, y) ~ (6.2, 1.9) are far from R474's (3.64, 0.38)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-16"
+claim_issue = 578
+depends_on = ["R474"]
+assumptions = ["one-loop leading-log running (gauge_running.ky_prediction)", "heavy states at the vev scale near M_string", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line21.py::test_susy_scale_does_not_help", "notes/astra-line21.md"]
+
+[[result]]
+id = "R644"
+title = "Physical-charge floor below 5/2: exact cut-5/2 branch-and-bound plus centralizer audit on 104 new pairs (8 per invariant group, 13 groups) and the R534 sample, 142/1098 pairs: no hypercharge with physical charges below 37/15 (physical on all 8 new pairs of the R471 group, nowhere else); no solution below 5/2 pairs everything under the full unbroken group; groups not fully homogeneous (one 218-class pair differs), so the extension to all 1098 is heuristic"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+claim_issue = 585
+depends_on = ["R641", "R534", "R530", "R640"]
+assumptions = ["exact on the 142 pairs computed; the invariant grouping is heuristic", "net chiral spectrum only", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line21.py::test_pass_physical_floor", "notes/astra-line21.md"]
+
+[[result]]
+id = "R645"
+title = "The R531 node-limit pair (000103; 0140/101000/000011, (5, 4)) has no hypercharge with k_Y < 19/9 (certified, 104804 nodes), so 19/9 is the exact minimum on all 450 y = +1.21 pairs"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+claim_issue = 585
+depends_on = ["R531"]
+assumptions = ["R115/R327 frame", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line21.py::test_limit_pair_closed", "notes/astra-line21.md"]
+
+[[result]]
+id = "R680"
+title = "Centralizer of the exact 5/3 hypercharge at Z6-II D4+E7+E8 (su(6)_1 SU(5)-like embedding, CP-conjugate reading): inside su(6) exactly SU(3)_c x SU(2)_L; every root of the hidden su(3)_1^3 + su(2)_1 + su(2)_3 commutes with Y, so all five hidden factors stay unbroken and confine (pairing (a, b) = 2 a K^-1 b checked on all 403 x 13 stored Dynkin labels)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R664", "R641"]
+assumptions = ["frozen chi-free spectrum of core-30 (tests/data/core30_trinification.json)", "the minimiser of the single optimal flat returned by core_thirty.floor", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line22.py::test_r680_point_and_conventions", "scripts/astra_line22.py", "notes/astra-line22.md"]
+
+[[result]]
+id = "R681"
+title = "R641 physical-charge audit at the su(6)_1 5/3 point passes with no breaking: 114 of 403 states have fractional Q (1/3, 2/3 mod 1), none is free (all carry colour or confining hidden centre charge) and a single central element of SU(3)_c x SU(3)^3 x SU(2)^2 reproduces e^{2 pi i Q} on all 403 states (0 Wen-Witten violations); it still passes under every one of the 32 breaking patterns of the hidden components. Hence the physical-charge floor at this embedding is the unquantised floor 5/3 exactly"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R680", "R641"]
+assumptions = ["net chiral spectrum only: massless vector-like pairs are not seen", "R642 light criterion (chiral under SU(3) x SU(2) x U(1)_Y x kept hidden components)", "chi-free spectrum of core-30 (its su(6) and su(3) cubic anomalies and U(1)^3 traces vanish, checked; the true chiral spectrum at this point is still not derived, R555)", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line22.py::test_r681_centralizer_audit_passes", "tests/test_astra_line22.py::test_frozen_json", "notes/astra-line22.md"]
+
+[[result]]
+id = "R682"
+title = "At the su(6)_1 5/3 point the three families form a triplet of the level-1 hidden su(3) of factor 1 (a gauged SU(3) family symmetry); if it stays unbroken it confines the quarks and leptons, so it must be broken. With it broken and the other hidden factors kept, the light SM-charged extras are exactly four complete SU(5)-like vector-like sets 4 x [(3,1)_{-1/3} + (3bar,1)_{1/3} + (1,2)_{1/2} + (1,2)_{-1/2}], chiral only under the hidden su(2)_1 x su(2)_3; with every hidden factor broken the light spectrum is exactly three SM families (45 weights)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R681"]
+assumptions = ["net chiral index; extra U(1)s broken", "vector-like states under the remaining group assumed heavy", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line22.py::test_r682_family_su3_and_light_content", "notes/astra-line22.md"]
+
+[[result]]
+id = "R683"
+title = "A Cartan-level D-flat direction with 12 SM-singlet, Y = 0 vevs (no two differing by a root of g0) cancels the anomalous-U(1) FI term and breaks the family su(3) and both hidden su(2) completely, leaving Y untouched: a necessary condition for the minimal physical breaking"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R682"]
+assumptions = ["Cartan D-terms + no root clash only; F-flatness, string selection rules and the su(6) -> SM breaking (core-32) not checked", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line22.py::test_r683_family_breaking_dflat", "notes/astra-line22.md"]
+
+[[result]]
+id = "R684"
+title = "One-loop couplings at k_Y = 5/3 with the actual light content (M_string = g 5.27e17 GeV, no string thresholds): with spacetime SUSY (MSSM above 1 TeV) sin^2 theta_W = 0.2155, alpha_s = 0.210 (two loops 0.218, 0.235); the 4 extra SU(5)-like sets only make it worse (alpha_s 0.23 at 1e10 GeV, non-perturbative at 1 TeV); without spacetime SUSY (SM + same extras) sin^2 theta_W = 0.171-0.173 and alpha_s > 1 (QCD near its pole). Measured: 0.2312, 0.118. Fitting needs string thresholds (Delta_2 - Delta_Y, Delta_3 - Delta_2)/4pi = (3.24, 1.73) in the SUSY case"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R682", "R643"]
+assumptions = ["one loop, leading log, Kaplunovsky relation, Delta_i = 0", "extras degenerate at one scale; one light Higgs pair (SUSY) or doublet (non-SUSY) assumed from the vector-like sector", "hidden confinement effects on the running ignored"]
+evidence = ["tests/test_astra_line22.py::test_r684_couplings", "scripts/astra_line22.py", "notes/astra-line22.md"]
+
+[[result]]
+id = "R690"
+title = "DKL N = 2 coefficients at the su(6)_1 k_Y = 5/3 point (Z6-II D4+E7+E8): for colour, SU(2)_L and the unit-normalised Y alike, b^{<g^2>} = 3 (untwisted) + 9 (twisted) = 12 (B2 plane, weight 1/2) and b^{<g^3>} = -12 + 0 = -12 (B3 plane, weight 1/3); the adjoint trace over all 412 currents is 30 = h^v(E8) for each (the SM generators lie in the E8 summand; under g^2 E8 -> su(9), under g^3 E8 -> e7 + su(2))"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R522", "R664"]
+assumptions = ["core-26 N = 2 trace formula (vector -2 T, untwisted hypers from sigma^k eigenspaces, twisted hypers from the unprojected theta^k ground states)", "chi-free point machinery of core_trinification; the rebuilt spectrum reproduces the frozen 403 weights exactly", "traces rounded to rationals with error < 1e-6", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line23.py::test_r690_n2_coefficients_frozen", "scripts/astra_line23.py", "notes/astra-line23.md"]
+
+[[result]]
+id = "R691"
+title = "The exact three-family k_Y = 5/3 hypercharge of the su(6)_1 point lies entirely inside su(6)_1: its K-norm projection is 5/3 on su(6) and 0 on each of the five other g0 factors (the SU(5) hypercharge inside su(6)), so colour, SU(2)_L and Y sit in one simple level-1 factor (a level-1 SU(5)-type string GUT)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R664"]
+assumptions = ["the minimiser of core_thirty.floor at the su(6) embedding (CP-conjugate reading)", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line23.py::test_r691_y_inside_su6", "notes/astra-line23.md"]
+
+[[result]]
+id = "R692"
+title = "At the su(6)_1 point the moduli-dependent string thresholds are universal: (Delta_2 - Delta_Y, Delta_3 - Delta_2) = (0, 0) for every T_2, T_3, U_3 (checked on 60 moduli points, self-dual to Im T = 40), with or without spacetime SUSY; by the Killing-form argument the moduli-independent part is universal too while su(6) is unbroken at the string level. The needed (3.24, 1.73) cannot come from string thresholds at any moduli: not a wrong sign, the non-universal part vanishes by symmetry"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R690", "R691"]
+assumptions = ["moduli part: DKL with the fixed planes as (2,2) tori, Wilson-line moduli frozen (numerical)", "constant N = 1 part: group-theory argument (every massive level is an su(6) representation), not computed"]
+evidence = ["tests/test_astra_line23.py::test_r692_thresholds_universal_everywhere", "notes/astra-line23.md"]
+
+[[result]]
+id = "R693"
+title = "Thresholds the data need at M_string = g 5.27e17 GeV (one loop, Delta_Y = 0 convention): with SUSY (MSSM above 1 TeV) (Delta_2 - Delta_Y, Delta_3 - Delta_2)/4pi = (3.24, 1.73); without spacetime SUSY (SM, one Higgs) (11.93, 0.71). A universal threshold, all the moduli can give here, barely moves the prediction (Delta/4pi = -40: sin^2 theta_W 0.2155 -> 0.2177, alpha_s 0.210 -> 0.187)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R684", "R692"]
+assumptions = ["one loop, leading log, Kaplunovsky relation", "Green-Schwarz part of a universal threshold not computed"]
+evidence = ["tests/test_astra_line23.py::test_r693_requirements", "scripts/astra_line23.py", "notes/astra-line23.md"]
+
+[[result]]
+id = "R694"
+title = "Since Y, colour and SU(2)_L lie in su(6)_1, the couplings unify (k_Y = 5/3) at the su(6) -> SM breaking scale v, not at M_string: with SUSY (MSSM above 1 TeV) v = 1.4-2.1e16 GeV gives sin^2 theta_W and alpha_s within 3% (v = 1.5e16: 0.2296, 0.116), within 10% for v = 0.8-3.2e16; between v and M_string only alpha_6 runs, b_6 = -18 + 19 = +1 on the frozen chiral content, alpha_string^-1 = 25.4, M_string = 3.7e17 GeV (v/M_string ~ 0.03). Without spacetime SUSY no 5% window (sin^2 fitted at v = 1e13 GeV gives alpha_s = 0.071; 10% compromise at 3.4-6.2e14 GeV)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R691", "R693"]
+assumptions = ["one loop, leading log, su(6) breaking threshold at a single scale v", "MSSM (or SM) content below v; the 4 x (5 + 5bar) extras of R682 heavy", "net chiral content only for b_6 (massless vector-like pairs would raise it)", "the existence of a D- and F-flat su(6)_1 -> SM vacuum at v ~ 0.03 M_string is NOT shown (core-32)"]
+evidence = ["tests/test_astra_line23.py::test_r694_su6_breaking_scale", "tests/test_astra_line23.py::test_frozen_analysis_matches", "notes/astra-line23.md"]
+[[result]]
+id = "R620"
+title = "u^c-filter sweep of every computable level-1-colour point: the balanced-form points E6^2+E7, D4+E7+E8, A2^2+D4+E6+E8, A2+D4+E6+E8, D4+E8^2 (A1+D4+E6+E8: chi-free method fails) and 36 Z6-II classes of R541, every Weyl-inequivalent level-1 colour A2 and long su(2)_L root, direct and CP-conjugate readings (606 readings): 111 fail the 3 u^c filter (> 1.7); of the rest, the only 3-family floors <= 1.7 are 5/3 at the four su(6)_1 readings of R621; 456 admit no 3-family hypercharge at all, 20 searches stopped at 300 s / 200000 nodes"
+owner = "opus-5.5-high"
+claim_issue = 589
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R600", "R601", "R520", "R541"]
+assumptions = ["chi-free spectra (core-21 method; Z6-II: first core-17 frame with integer counts, central t_A and no cubic anomaly)", "colour and su(2)_L are long-root subalgebras of level-1 factors; one A2 per factor and one root per other factor (Weyl equivalence)", "floors are float branch-and-bound with exact verification of the optimum (core-30)"]
+evidence = ["notes/core-32.md", "tests/data/core32_sweep.json", "tests/test_core_thirtytwo.py::test_r620_reducers_reproduce_core30", "tests/test_core_thirtytwo.py::test_r620_gen_point_c48"]
+
+
+[[result]]
+id = "R621"
+title = "D4+E7+E8 point with colour and su(2)_L inside su(6)_1 (SU(5)-like), CP-conjugate reading: exact 3-family floor k_Y = 5/3 (attained, index 3,3,3,3,3); at that Y the net SM content is exactly three families and nothing else, free colour singlets have integer charge, Y lies in the su(6) Cartan; the chi-free spectrum is anomaly-free (Tr q1q2q3 = 0 for every Cartan U(1) with Tr q = 0). Same 3 families at 5/3 (direct reading) at A2+D4+E6+E8 and A2^2+D4+E6+E8, and (conjugate reading, colour and su(2)_L in the second su(6)_1) at D4+E8^2; their spectra also pass Tr q1q2q3 = 0"
+owner = "opus-5.5-high"
+claim_issue = 590
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R600", "R605", "R520"]
+assumptions = ["chi-free spectrum (core-21 method, Gepner helicity classes) as recomputed by core-30 with its invariant form", "colour and su(2)_L are root subalgebras of the su(6)_1 (SU(5) embedding)"]
+evidence = ["notes/core-32.md", "tests/test_core_thirtytwo.py::test_r621_three_families_inside_su6", "tests/test_core_thirtytwo.py::test_r621_spectrum_anomaly_free"]
+
+[[result]]
+id = "R622"
+title = "SU(5) cannot be broken at the R621 points within the budget: at the 5/3 hypercharge every SM-singlet Y = 0 weight is orthogonal to all 10 positive su(5) roots (so every SM- and Y-preserving vacuum keeps SU(5)); forcing any of the SU(5)-charged SM singlets to Y = 0 costs k_Y >= 2197/987 (D4+E7+E8), >= 2911/1329 (D4+E8^2) and >= 8/3 (A2+D4+E6+E8, A2^2+D4+E6+E8) with three families"
+owner = "opus-5.5-high"
+claim_issue = 591
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R621", "R580"]
+assumptions = ["as R621", "level-1 su(6) matter is minuscule (zero pairing with a root = singlet of that su(2))", "vevs in SM singlets with Y = 0 (needed to keep the SM group and Y)"]
+evidence = ["notes/core-32.md", "tests/test_core_thirtytwo.py::test_r622_su5_cannot_break"]
+
+[[result]]
+id = "R623"
+title = "Conjecture: with level-1 colour and level-1 su(2)_L, three net families need k_Y >= 5/3, with equality only when colour and su(2)_L sit inside an su(5) of one level-1 factor (SU(5)-like hypercharge); holds at every reading of R620 whose search finished"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "conjecture"
+state = "refuted"
+reason = "false as a general statement: the standard Z3 orbifold of E8 x E8 with colour and su(2)_L inside E6 at level 1 has all five indices >= 3 at k_Y = 7/6 (R721); true when every state of the charge lattice has SM-quantised charge (R720, k_Y in 5/3 + 4N, equality only for an SU(5) A4); the data part (every finished R620 reading >= 5/3, equality only SU(5)-like) stands (R723)"
+date = "2026-12-17"
+depends_on = ["R620", "R621", "R624"]
+assumptions = ["as R620; Z6-II census incomplete (36 of 83 classes)", "searches stopped by the cap are not counted"]
+evidence = ["notes/core-32.md", "tests/data/core32_sweep.json"]
+
+[[result]]
+id = "R624"
+title = "Three u^c cost k_Y >= 8 / |P|^2 (Cauchy-Schwarz on Y.(p1+p2+p3) = -2) with |P|^2 = 3 sum|p_i|^2 - sum_{i<j}|p_i - p_j|^2 - 6 - A^2 exactly (A: anomalous charge of the triple); three untwisted u^c cost >= 4/3 (attained at D4+E7+E8); at E7 the anomalous charge lifts the bound from 16/11 to 720/431"
+owner = "opus-5.5-high"
+claim_issue = 593
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R601", "R581"]
+assumptions = ["massless states have |p|^2 <= 2; distinct untwisted weights are distinct roots of an even lattice"]
+evidence = ["notes/core-32.md", "tests/test_core_thirtytwo.py::test_r624_cauchy_schwarz_anatomy"]
+
+[[result]]
+id = "R625"
+title = "Correction of R555: the su(6)_1 simple roots of the D4+E7+E8 spectrum are stored out of chain order (3-2-0-1-4); with the right conjugation the net su(6) content is 3 x 15 + 6 x 6bar = 3 x (15 + 2 x 6bar), anomaly-free (three SU(6) families); reversing the stored labels reproduces the spurious 6 x 6bar + 10 x 15bar of R555"
+owner = "opus-5.5-high"
+claim_issue = 594
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R520"]
+assumptions = ["chi-free spectrum of core-30 (core30_trinification.json)"]
+evidence = ["notes/core-32.md", "tests/test_core_thirtytwo.py::test_r625_su6_net_content", "tests/test_core_thirtytwo.py::test_r621_spectrum_anomaly_free"]
+[[result]]
+id = "R670"
+title = "D4+E7+E8 point with the untwisted planes: the rebuilt chi-free spectrum is identical to core30_trinification.json (untwisted planes 68 + 71 + 63, every untwisted weight once per plane); the exact untwisted cubic B(X1,[X2,X3]) of the left current algebra (invariance checked to 8e-15), normalised frame-independently with the dual states of weight -w, is non-zero on all 528 U1 U2 U3 triples with weights summing to zero, |y|/g in {1/sqrt3, sqrt(2/3), 1, 2/sqrt3}"
+owner = "opus-5.5-high"
+claim_issue = 587
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R664"]
+assumptions = ["untwisted cubic = g times the structure constant of the left current algebra (DFMS)", "floating point coefficients, error ~1e-14"]
+evidence = ["notes/core-35.md", "scripts/core35_tri_planes.py", "tests/test_core_thirtyfive.py::test_r670_planes_and_untwisted_couplings", "tests/test_core_thirtyfive.py::test_r670_r_b_cubic_rule"]
+
+[[result]]
+id = "R671"
+title = "Top Yukawa at the three-family k_Y = 5/3 point (su(6)_1 embedding, conj reading, five-type floor minimiser): of core-34's 72 gauge + Z6 triples Q u^c H_u, 36 pass the exact H-momentum rule, all U1 U2 U3 (Q(U1) u^c(U2) or Q(U2) u^c(U1), H_u(U3)) with |y| = g exactly; the 36 U2 U2 U2 couplings among the three chiral families (plane 2) are forbidden by H-momentum"
+owner = "opus-5.5-high"
+claim_issue = 587
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R670", "R664"]
+assumptions = ["selection rules of arXiv:1107.2137 (gauge, Z6, H-momentum)", "the su(6) -> SM vacuum (core-32) is not fixed"]
+evidence = ["notes/core-35.md", "scripts/core35_yukawa.py", "tests/test_core_thirtyfive.py::test_r671_where_the_families_live", "tests/test_core_thirtyfive.py::test_r671_top_yukawa_is_untwisted_and_equal_to_g"]
+
+[[result]]
+id = "R672"
+title = "Mixings at the 5/3 point: the vector-like Qbar, ubar, ebar (plane 1) marry the plane-2 copies at degree 3 and the plane-1 copy only at degree 5 (SM-singlet Y = 0 insertions, <= 3), so Q1, u1, e1 stay light (mixing O(eps^2)) and the cubic top Yukawa y = g reaches the light families; the cubic up-type mass matrix g [[0, P_u h], [P_Q h, 0]] has rank 2, the third entry needs degree 6 (Q2 u2 H_u(theta^2), rules H and R)"
+owner = "opus-5.5-high"
+claim_issue = 587
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R671"]
+assumptions = ["selection rules only, up to 3 singlet insertions", "tropical counting: generic coefficients, all vevs of the same order eps", "a light H_u with components in the plane-3 copies"]
+evidence = ["notes/core-35.md", "tests/test_core_thirtyfive.py::test_r672_vector_like_masses_keep_plane_one_light", "tests/test_core_thirtyfive.py::test_r672_plane_two_families_need_degree_six"]
+
+[[result]]
+id = "R673"
+title = "Down and lepton Yukawas at the 5/3 point: cubic U1 U2 U3 with y = g (Q or e^c from plane 2, d^c/L and H_d from planes 1 and 3; 72 and 24 weight triples) if the light d^c, L are untwisted, degree 5 (H rule) or >= 6 (R rule) if twisted; which 3 of the 13 stay light is vacuum-dependent (10 barred states married at degree 3, tied optima); the H_u - L and dbar - d^c degree tables are identical: no light Higgs pair for generic vevs (doublet-triplet problem)"
+owner = "opus-5.5-high"
+claim_issue = 588
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R671"]
+assumptions = ["selection rules only, up to 3 singlet insertions", "space-group rule and twisted coefficients not checked"]
+evidence = ["notes/core-35.md", "tests/test_core_thirtyfive.py::test_r673_down_and_lepton_cubics", "tests/test_core_thirtyfive.py::test_r673_twisted_yukawas_and_doublet_triplet"]
+
+[[result]]
+id = "R674"
+title = "Z6-I census beyond the core-22 bounds: 8977 B6 planes (norms -2, -4, -6, majorant <= 12, |ip| <= 2) x 163 B3 lines (A2(-k), k <= 4, majorant <= 16), 189 x 25 block signatures, 4725 root systems, 95 classes, 15 with a level-1 colour, all frozen at a consistent frame; Q + u^c floor (criterion b) on 16 readings: best 5/3 at two new su(7)_1 classes (A1^6+D4+E8 det 768, A3^3+D4+E8 det 48; colour and su(2)_L inside su(7)_1) but not attained (indices 0 at the minimiser); with integer charges for free colour singlets these give 116/3 and the census best is 17/3; controls reproduce core-34 (1289/579, 1843/762, 401/192, 131/12)"
+owner = "opus-5.5-high"
+claim_issue = 595
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R440", "R664"]
+assumptions = ["one plane/line representative per block signature (same short glue-class data, hence same root count)", "first consistent frame per class (integer counts, central t_A, no cubic anomaly)", "quantisation 'leptons': hidden-singlet colour singlets need integer charge, complete below 40"]
+evidence = ["notes/core-35.md", "scripts/core35_z6i_census.py", "tests/test_core_thirtyfive.py::test_r674_z6i_census_summary", "tests/test_core_thirtyfive.py::test_r674_new_z6i_su7_point_floor_and_quantisation", "tests/test_core_thirtyfive.py::test_r674_z6ii_point_keeps_five_thirds_with_quantisation"]
+
+[[result]]
+id = "R675"
+title = "Z6-I vs Z6-II verdict with the full Z6-I census: criterion (b) as stated no longer separates (both reach 5/3); with the floor attained and no free fractional charges, Z6-II su(6)_1 = 5/3 (all five indices 3) against Z6-I >= 17/3 on all 15 level-1-colour classes; (c) does not separate. A phenomenological preference under explicit assumptions, not a selection and not a derivation of D = 4"
+owner = "opus-5.5-high"
+claim_issue = 596
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R674", "R671", "R681"]
+assumptions = ["level-1 colour and su(2)_L", "census bounds of R674", "budget k_Y <= 1.7", "the Z6-II point still lacks an su(6) -> SM vacuum (core-32) and fails one-loop couplings without thresholds (R684)"]
+evidence = ["notes/core-35.md"]
+
+[[result]]
+id = "R720"
+title = "Charge quantisation forces k_Y >= 5/3 at level 1: if Gamma is an even self-dual lattice (Euclidean or Lorentzian) with colour su(3) and su(2)_L as a root sublattice A2 + A1 and every vector of Gamma has SM-quantised hypercharge (Y + T/2 + triality/3 in Z), then k_Y = 5/3 + 4m (m >= 0); k_Y = 5/3 iff Y is the projection of a root with colour 3bar and su(2) doublet, i.e. Y is the SU(5) hypercharge of an A4 inside Gamma. Proof: the quantisation character of (A2 + A1)*/(A2 + A1) = Z3 x Z2 is represented only by the class (2, 1) (shortest norm 7/6); self-duality gives v in Gamma of that class with projection Y; |v|^2 even gives |Y|^2 = 2n - 7/6"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R624"]
+assumptions = ["the parent charge lattice is even and self-dual and Y lies in its left-moving part", "quantisation on the whole lattice (massive states included; in a shift orbifold every lattice vector appears in the untwisted massive spectrum)", "no hidden-centre compensation (fractional charges confined by a hidden group are not allowed; with them the bound drops, note section 2.4)", "paper proof in the note; Lean checks the class lemma and the arithmetic, tests check the theorem in two models"]
+evidence = ["notes/core-37.md", "lean:FourDStrings.HyperchargeGlue.glue_class_unique", "lean:FourDStrings.HyperchargeGlue.norm_ge_five_sixths", "lean:FourDStrings.HyperchargeGlue.kY_ladder", "lean:FourDStrings.HyperchargeGlue.equality_iff_root", "tests/test_core_thirtyseven.py::test_r720_glue_class_and_ladder", "tests/test_core_thirtyseven.py::test_r722_quantised_floor_is_su5"]
+
+[[result]]
+id = "R721"
+title = "Counterexample to R623 without charge quantisation: the standard Z3 orbifold of E8 x E8 (shift (1/3, 1/3, -2/3, 0^5), E6 x SU(3) x E8, 3 (27, 3) + 27 (27, 1) + 81 (1, 3bar), anomaly-free), colour and su(2)_L inside E6 at level 1: the exact floor with all five indices >= 3 is k_Y = 7/6, attained, indices (Q, u, d, L, e) = (30, 3, 3, 30, 3); Y mixes the E6 and SU(3) Cartans and 68 of the 111 distinct massless weights get fractional charge"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = []
+assumptions = ["three families = all five signed indices >= 3 (R620 convention); Q and L indices are 30", "the SM group is not reached at this point (E6 must still break, R622-type obstruction)", "exact core_thirty.floor on the reduced problem"]
+evidence = ["src/strings4d/core_thirtyseven.py", "tests/test_core_thirtyseven.py::test_r721_z3_counterexample"]
+
+[[result]]
+id = "R722"
+title = "Equality case of R720 in two models: at the D4 + E7 + E8 su(6)_1 point (R621) the 5/3 hypercharge has |Y|^2 = 5/6, is the projection of exactly the 6 su(6) leptoquark roots, and all 403 massless weights (hidden-charged included) have SM-quantised charge; in the Z3 model the quantised floor is 5/3, attained, with Y inside E6 (no SU(3) part) and again the projection of 6 E8 roots"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R720", "R621", "R721"]
+assumptions = ["chi-free spectrum of core-30 at D4 + E7 + E8 (as R621)", "quantisation 'all' on the massless states of the Z3 model"]
+evidence = ["tests/test_core_thirtyseven.py::test_r722_su6_point_equality_case", "tests/test_core_thirtyseven.py::test_r722_quantised_floor_is_su5"]
+
+[[result]]
+id = "R723"
+title = "Recorded readings against R720/R721: the 10 finished three-family floors of the core-32 sweep are >= 5/3 (5/3 four times, always colour and su(2)_L in one su(6)_1; 13/6, 53/24, 73/18, 95/12 otherwise, off the 5/3 + 4N ladder, so those Y leave fractional charges somewhere); Z6-I (core-35): unquantised Q + u^c prices >= 5/3, quantised ones >= 17/3 (17/3 and 29/3 on the ladder; 44/3 and 116/3 off it, quantised only on free singlets); one family at D4 + E7 + E8 costs 7/6 with 353 fractionally charged weights"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R620", "R674", "R720"]
+assumptions = ["20 capped searches and the 47 uncomputed Z6-II classes are not covered", "the repo points are not given as a parent self-dual lattice (untwisted weights of norm 2/3 and 0 in the stored coordinates): the ladder is a prediction only under full quantisation"]
+evidence = ["tests/test_core_thirtyseven.py::test_r723_recorded_readings", "tests/data/core32_sweep.json", "tests/data/core35_z6i.json"]
+
+[[result]]
+id = "R724"
+title = "What replaces R623: three families do not by themselves force k_Y >= 5/3 at level 1 (R721: one family repeated by orbifold multiplicity is enough); what forces 5/3 is the absence of fractional charges (R720), with equality only for an SU(5) A4. For CFT (Gepner-type) points the same bound follows from the simple current J = (3bar, 2, Y): if it is local with every state it is in the chiral algebra, so h_J = 1/3 + 1/4 + |Y|^2/2 is a positive integer (or half-integer), giving k_Y >= 5/3. So the budget k_Y <= 1.7 with integer charges means an SU(5)-type embedding, the R622 tension"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R720", "R721", "R722", "R723"]
+assumptions = ["CFT version: completeness of the chiral algebra under local simple currents (standard argument; Schellekens, Phys. Lett. B237 (1990) 363, not reread)", "hidden-centre compensation (confined fractional charges) lowers the bound and is not excluded"]
+evidence = ["notes/core-37.md", "src/strings4d/core_thirtyseven.py"]
+
+[[result]]
+id = "R700"
+title = "At the su(6)_1 k_Y = 5/3 point (Z6-II D4+E7+E8) the twisted helicity classes are fixed by anomalies: of the 12 assignments of the non-empty sigma classes (T_2: classes 2, 5 = 39, 42 states; T_3: classes 1, 3, 5 = 44, 42, 42) only theta^2 L = 2, theta^4 = CPT of class 5, theta^3 L = 3 gives Tr (q.x)^3 = (1/8)(t.x)(x K x) for all x (all non-abelian anomalies zero, mixed U(1) anomalies Green-Schwarz universal with the gravitational condition, exact); it is exactly the frozen 403-state spectrum of core-30, and the theta^3 right class is the CPT image of the left one"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R625", "R690"]
+assumptions = ["chi-free method of core_trinification (untwisted sigma eigenspaces, Lepowsky theta sector, T_2 and T_3 ground states at momentum 0, fixed-point degeneracy inside dim T_k)", "the only ambiguity is the scalar of sigma on each T_k (helicity steps 3 in theta^2, 2 in theta^3)", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line24.py::test_r700_helicity_fixed_by_anomalies", "scripts/astra_line24.py", "notes/astra-line24.md"]
+
+[[result]]
+id = "R701"
+title = "The 403 states are the full massless chiral spectrum, vector-like pairs included: su(6) content 7 x 6 + 13 x 6bar + 3 x 15 + 20 (+ 218 singlets), pairs 7 (6 + 6bar) + 20, net 6 x 6bar + 3 x 15 (three families, SU(5): net 3 (10 + 5bar), pairs (10 + 10bar) + 10 (5 + 5bar)); under all of g0 65 multiplets, 24 paired or real, 34 net; with every U(1) charge only 3 copies of (6 + 6bar) (36 of 185 su(6)-charged states) are exactly vector-like. R555's anomalous su(6) is an artefact: reversed Dynkin labels are not conjugation in the 4-1-0-2-3 chain and reproduce its 6 + 10 net"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R700"]
+assumptions = ["highest-weight peeling with the Cartan matrices recomputed from the stored roots", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line24.py::test_r701_su6_content_and_pairs", "notes/astra-line24.md"]
+
+[[result]]
+id = "R702"
+title = "N = 1 beta coefficients with the full spectrum at the su(6)_1 point: b = (+1, +23, +4, +4, +19, +19) for su(6)_1, su(3)_1^3, su(2)_1, su(2)_3 (no hidden factor is asymptotically free), b_66 = 911/3; net-only b_6 = -9, MSSM su(6) completions only b_6 = -8. SM: all charged content b = (19, 13, 10) (universal 19); extras beyond 3 families and one Higgs pair = (10 + 10bar) + 9 (5 + 5bar) + the Higgs colour-triplet pair, Delta b = (12.4, 12, 13)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R701", "R691"]
+assumptions = ["exact k_Y = 5/3 hypercharge of core-30 / astra-line23", "one Higgs pair taken light", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line24.py::test_r702_betas", "notes/astra-line24.md"]
+
+[[result]]
+id = "R703"
+title = "Two-loop su(6) unification at the su(6)_1 point with spacetime SUSY: MSSM (two loops, top Yukawa) below v, alpha_1 = alpha_2 = alpha_3 at v; sin^2 theta_W and alpha_s both within 3% for v = 1.1-1.6e16 GeV (one loop 1.4-2.0e16), sin^2 exact at v = 1.57e16 with alpha_s = 0.121, alpha_s exact at v = 1.32e16 with sin^2 = 0.2319; above v all six g0 factors at two loops with the full spectrum give alpha_string^-1 = 23.9, M_string = 3.8e17 GeV, v/M_string = 0.041 (extras at M_string: b_6 = -8, alpha_string^-1 = 29.0); b_6 could reach ~26-32 before perturbativity fails; the extras must be heavier than ~1e14 GeV (below ~1e11 GeV a Landau pole)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R694", "R702"]
+assumptions = ["single su(6) breaking scale v, its field-theory thresholds not included (they depend on the core-32 vacuum)", "M_SUSY = 1 TeV, Yukawas above v dropped", "string thresholds universal (R692)", "the existence of the su(6)-breaking D/F-flat vacuum giving the extras mass at v is NOT shown (core-32)", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line24.py::test_r703_two_loop_running", "notes/astra-line24.md"]
+
+[[result]]
+id = "R704"
+title = "Without spacetime SUSY the su(6)_1 point still has no 3% or 5% window at two loops (SM below v): sin^2 exact at v = 1.1e13 GeV gives alpha_s = 0.074, 10% window 2.4-5.6e14 GeV; above v the non-SUSY su(6) is asymptotically free (b_6 = -9.3 Weyl fermions only, -3 with all scalars)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R702", "R694"]
+assumptions = ["one Higgs doublet, no light extras below v", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line24.py::test_r704_no_susy", "notes/astra-line24.md"]
+[[result]]
+id = "R730"
+title = "Hypercharge ladder with confined fractional charges: Gamma even self-dual, colour + su(2)_L a root sublattice S = A2 + A1, hidden level-1 root sublattice H (S + H primitive), Y left-moving and orthogonal to S + H. If some centre class c of H*/H compensates every fractional charge (Y.x + t/3 + d/2 + <c, x> in Z for all x in Gamma), then h_J = 1/3 + 1/4 + h_c + k_Y/4 is an integer (h_c = mu(c)/2, the weight of the hidden simple current), so k_Y = k_min(h_c) + 4m with k_min the smallest positive number = -7/3 - 4 h_c mod 4. Examples: c = 0 gives 5/3 (R720); su(2) 2/3, su(3) 1/3, su(4) fundamental 1/6, su(4) 6 11/3, su(6) 4, 3, 8/3, so(2n) vector 11/3, so(10)/so(14)/so(16) spinors 19/6, 13/6, 5/3, E6 3, E7 8/3; products add h. The minimum is reached by v in Gamma of norm 7/6 + mu(c) + |Y|^2, a root (gauge boson joining colour, su(2)_L and H: GUT-like) iff mu(c) < 5/6"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R720"]
+assumptions = ["paper proof in the note (the R720 argument with S + H in place of S; characters of a discriminant group are pairings with a unique class)", "S + H primitive in Gamma (if not, the allowed classes shrink and the ladder congruence is unchanged)", "every hidden factor carrying c is unbroken and confines", "quantisation modulo the hidden centre on the whole lattice (massive states included)", "higher levels / non-simply-laced factors: same statement with the simple-current weight h_c (CFT version, R736)", "Lean checks the arithmetic (FourDStrings.HyperchargeGlueHidden.ladder, table); code checks the table"]
+evidence = ["notes/core-38.md", "lean/FourDStrings/HyperchargeGlueHidden.lean", "tests/test_core_thirtyeight.py::test_r730_ladder_table"]
+
+[[result]]
+id = "R731"
+title = "Window corollary of R730: with hidden centres built from the primes 2 and 3 (su(2), su(3), su(4), su(6), so(2n), E6, E7 and products at level 1) 24 h_c is an integer and k_Y lies in Z/6, so 1.26 <= k_Y <= 1.7 iff k_Y in {4/3, 3/2, 5/3} iff h_c = 1/12, 1/24, 0 (mod 1). A root (GUT-like boson that must be broken, R622) is needed only for c = 0 (SU(5)); every nontrivial window class (e.g. su(3) + E7 or su(3) + su(6)[3] for 4/3; su(4) + E6 for 3/2; su(3)^3, su(2)^4, so(16) spinor for 5/3) reaches the floor with a massive vector of norm >= 4"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R730"]
+assumptions = ["as R730", "the window 1.26-1.7 is the project budget (non-SUSY 1.26, MSSM-type up to 1.7)", "nontrivial hidden classes have mu(c) >= 1/2"]
+evidence = ["lean/FourDStrings/HyperchargeGlueHidden.lean", "tests/test_core_thirtyeight.py::test_r731_window"]
+
+[[result]]
+id = "R732"
+title = "Recorded values against the R730 ladder: core-32 sweep 5/3 readings need trivial glue (SU(5)); 53/24, 73/18 and 95/12 need hidden currents of weight 83/96, 29/72, 7/16 that no factor of their points has, so those hypercharges leave free fractional charges somewhere in the spectrum; 13/6 (c90, c79) needs 7/8, available (so(10) spinor + su(2), su(4) + so(8)); the Z3 counterexample 7/6 (R721) needs h = 1/8, absent (hidden su(3) x su(3) x E8 give 0, 1/3, 2/3), consistent with its free fractional singlets; Z6-I quantised 17/3 and 29/3 lie on the c = 0 ladder"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R730", "R620", "R721", "R674"]
+assumptions = ["g0 factor lists of the sweep classes (a superset of the hidden group): a 'no' is safe, a 'yes' is only possible", "the sweep floors were computed without charge conditions"]
+evidence = ["tests/test_core_thirtyeight.py::test_r732_recorded_values", "tests/data/core32_sweep.json", "tests/data/core35_z6i.json"]
+
+[[result]]
+id = "R733"
+title = "Astra's line against R730: the 37/15 hypercharge (the 8 R644 pass pairs, the R534 pair among them) needs h = 4/5 and the centre audit (astra_line21.FastQuant, all centre elements of colour x unbroken hidden su(3) x su(5) x su(5)) finds exactly one matching element at all 8 points, colour 3bar, su(3) trivial, su(5) class +-1 twice, with h_J = 1/3 + 1/4 + 2/5 + 2/5 + 37/60 = 2; the 19/9 solutions (9 distinct points of the 18 pairs) need a Z9 current that their hidden groups (su(3)s, su(6)) lack and indeed have 54 free fractional weights; k_Y = 2 (13 points, R474 included) needs h = 11/12, available (su(2) + E6), yet no centre element matches (16 free weights): the ladder is necessary, not sufficient"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R730", "R534", "R641", "R644"]
+assumptions = ["massless left-moving weights of the cached E6^4 spectra (astra_line21 setup)", "class weights of level-1 factors from the minimal norm of each centre coset", "the E6^4 points are CFT (Gepner-type) points: the ladder there is the R736 version"]
+evidence = ["tests/test_core_thirtyeight.py::test_r733_astra_values", "tests/data/core38_confined.json"]
+
+[[result]]
+id = "R734"
+title = "Exact three-family floor with charges quantised modulo a hidden centre class (every massless state, glued hidden factors unbroken) at the su(6)_1 points: D4 + E7 + E8 (hidden su(3)_1^3 x su(2)_1 x su(2)_3; factor 5 is su(2) at level 3, h = 3/4) in all 56 classes and both readings has nothing below 1.7 except the SU(5) 5/3 (c = 0); in its 13 window classes (h = 0 via su(3)^3 or su(2)_1 x su(2)_3; h = 13/12 via one su(3) + su(2)_3, k_min = 4/3) nothing below 6 except 5/3 (c = 0) and 17/3 (su(2)_1 x su(2)_3, on its ladder); A2 + D4 + E6 + E8 (hidden su(3)_1, su(2)_3, su(3)_2, su(2)_1, su(2)_4), both readings, window classes (cap 6): again only 5/3 (c = 0) and 17/3 (su(2)_3 x su(2)_1); D4 + E8^2 (hidden su(6)_1, su(3)_1, su(2)_1^2, su(2)_3), both readings, 22 window classes (4 of them root-free 4/3), cap 1.7: only 5/3 (c = 0); A2^2 + D4 + E6 + E8 (hidden su(3)_2, su(3)_1, su(3)_2, su(2)_3, su(2)_1), both readings, 13 window classes, cap 1.7: only 5/3 (c = 0)"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R730", "R731", "R621", "R722"]
+assumptions = ["chi-free spectra of core-30/core-32 at the balanced points (R555 caveat: the su(6) is anomalous at D4 + E7 + E8)", "three families = all five signed indices >= 3", "quantisation only on the massless states (weaker than R730's hypothesis, so 'nothing below X' is safe)", "colour and su(2)_L as in the core-32 sweep readings that reached 5/3"]
+evidence = ["tests/test_core_thirtyeight.py::test_r734_d4e7e8_confined", "tests/data/core38_confined.json"]
+
+[[result]]
+id = "R736"
+title = "CFT version of R730 for higher-level or non-simply-laced hidden factors: if every state satisfies the hidden-centre quantisation with class c, the current J = (colour 3bar) x (doublet) x (simple current c) x exp(i Y.phi) is local with the whole spectrum, hence in the chiral algebra, so h_J = 1/3 + 1/4 + h_c + k_Y/4 is an integer with h_c the simple-current weight (su(n)_k: k a(n-a)/2n; so(2n)_k: k/2, kn/8; sp(2n)_k: kn/4; E6_k: 2k/3; E7_k: 3k/4). Supported numerically by the su(2)_3 factor of D4 + E7 + E8 (floors 17/3 and 13/3 fall on the ladder only with h = 3/4) and by the 37/15 point (h_J = 2)"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R730", "R724"]
+assumptions = ["completeness of the chiral algebra under local simple currents in a modular-invariant theory (Schellekens, Phys. Lett. B237 (1990) 363, not reread)"]
+evidence = ["notes/core-38.md", "src/strings4d/core_thirtyeight.py"]
+
+[[result]]
+id = "R735"
+title = "Ranking for k_Y in [1.26, 1.7] with only confined fractional charges, three families and no SU(5) to break: confining only adds conditions, and every computed unconstrained three-family floor is >= 5/3, so at computed points only k_Y = 5/3 with a nontrivial h = 0 glue could work; exact confined searches at D4 + E7 + E8 (56 classes), A2 + D4 + E6 + E8 and D4 + E8^2 (all window classes, both readings; D4 + E8^2 has root-free 4/3 classes su(6)[3] + su(3)) find only the SU(5) 5/3; so does A2^2 + D4 + E6 + E8 (13 window classes, both readings, cap 1.7). Excluded: Astra's E6^4 line (k_Y >= 2, R530), E7 / c52 / c33 / c48 / su(4)_1 / trinification (floors > 1.7, R600-R605), Z6-I (5/3 not attained, R674), standard Z3 (no window glue). Open: the 20 capped core-32 readings and the 47 uncomputed Z6-II classes (where 4/3 or 3/2 are not excluded)"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R730", "R731", "R734", "R530", "R600", "R674"]
+assumptions = ["as R734 (massless-state quantisation, chi-free spectra, R620 family convention)", "only the colour / su(2)_L embeddings of the core-32 readings that reached 5/3", "D4 + E8^2 and A2^2 + D4 + E6 + E8 searched with cap 1.7, A2 + D4 + E6 + E8 with cap 6"]
+evidence = ["notes/core-38.md", "tests/test_core_thirtyeight.py::test_r735_balanced_points", "tests/data/core38_confined.json"]
+[[result]]
+id = "R710"
+title = "At the four k_Y = 5/3 points (D4+E7+E8, A2+D4+E6+E8, A2^2+D4+E6+E8, D4+E8^2) the su(6)_1 lies in an E8 component of Gamma_L; E8 is unimodular so Gamma = E8 + E8^perp, and sigma-hat acts on that e8 as an inner automorphism: traces (0, -4, 24, -4, 0), the unique order-6 Kac class s_2 = s_7 = 1 (su(3) + su(6) + u(1)); at D4+E8^2 this is the E8 of the SM su(6) (core-32 factor 1, paired with the su(3)_1 in untwisted states); the other E8 there (spectator su(6), core-32 factor 0) is the class s_3 = s_8 = 1 (traces 1, 5, -8, 5, 1; su(2)^2 + su(6) + u(1)); the roots of the SM E8s have no B1 or B2 component, and all E8 roots are orthogonal to the fixed sublattice of sigma"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R520", "R621"]
+assumptions = ["the lattice and right planes of core_trinification / core_thirtytwo.E8_B2", "standard lift of sigma (core_twelve)"]
+evidence = ["notes/core-36.md", "tests/data/core36.json", "tests/test_core_thirtysix.py::test_r710_structure"]
+
+[[result]]
+id = "R711"
+title = "Every su(6) representation of the stored spectra of the four 5/3 points (untwisted E_1 + E_2 + E_3 with vector-like moduli, and all twisted sectors) has Dynkin labels in {-1, 0, 1}, so it is minuscule or trivial; the zero-weight untwisted states (2, 4, 5, 1) are g0 singlets; hence R622 extends to every modulus: a continuous deformation (= vev of untwisted E_1/E_2/E_3 fields) that keeps SU(3) x SU(2) x U(1)_Y keeps SU(5). On the lattice: moving the B2 plane does not touch the SM E8; moving the B3 plane never keeps an su(3) of the E8"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R622", "R710"]
+assumptions = ["a continuous deformation of the right planes is a vev of an untwisted chiral field (exactly marginal J dbar X, Chaudhuri-Schwartz)", "stored chi-free spectra of core-30/core-32"]
+evidence = ["notes/core-36.md", "tests/test_core_thirtysix.py::test_r711_minuscule_moduli", "tests/test_core_thirtysix.py::test_r714_plane_moduli"]
+
+[[result]]
+id = "R712"
+title = "Changing the E8 gauge shift, sigma-hat -> sigma-hat exp(2 pi i delta) with delta in (1/6)E8/E8 (all 6^8 elements of order 1, 2, 3, 6): 7776 keep the SM roots of the su(6), none leaves a gauge algebra without Y-charged roots (Y = SU(5) hypercharge, k_Y = 5/3); by Kac, no inner automorphism of e8 of order dividing 6 has a fixed algebra su(3) + su(2) + (rank 4 in su(5)') + u(1) with Y central; the smallest such element has order 7"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R710"]
+assumptions = ["Y-clean (no root of the new gauge algebra with Y != 0) is required for SU(3) x SU(2) x U(1)_Y to be the gauge group without further breaking", "Kac classification of finite-order automorphisms (literature)"]
+evidence = ["notes/core-36.md", "tests/test_core_thirtysix.py::test_r712_gauge_shifts"]
+
+[[result]]
+id = "R713"
+title = "Discrete Wilson lines of order 2 and 3 (sigma-stable groups A of lattice shifts; on the E8 they act through a sigma-stable subspace W of characters mod p): exhaustive over all W (80 for p = 2, 528 for p = 3 at the su(3) + su(6) + u(1) E8s; pruned exhaustive search at the spectator E8 of D4+E8^2), at every E8 carrying the SM su(6) the untwisted gauge algebra Fix(sigma-hat) ∩ Fix(A) never contains level-1 su(3) and su(2) components; the closest case (one W, p = 2) leaves su(3)_3 + su(2)_3 + u(1). At the spectator E8 of D4+E8^2, 3 + 3 W (p = 2, 3) leave su(3)_1^2 (inside the spectator su(6)) + su(2)_1 (outside it) + u(1)^3; they break only the spectator su(6). A-twisted sectors only add gauge bosons, so no order-2/3 Wilson line breaks the su(6)_1 to the SM inside it"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R710"]
+assumptions = ["the untwisted gauge algebra of the orbifold by <sigma-hat, A> is Fix(sigma-hat) ∩ Fix(A)", "colour and SU(2)_L must be the level-1 su(3) and su(2) of the su(6)_1 (SU(5) embedding)"]
+evidence = ["notes/core-36.md", "tests/data/core36.json", "tests/test_core_thirtysix.py::test_r713_wilson_lines"]
+
+[[result]]
+id = "R714"
+title = "Open: a neighbour lattice (orbifold by an order-2/3 shift group A) could carry a level-1 colour made of new A-twisted states; that is a different point, not a breaking of the su(6)_1, and must go through the core-32 sweep. Lead: the 6 Wilson lines at the spectator E8 of D4+E8^2 (su(3)_1^2 + su(2)_1 kept) have characters with isotropic lifts in Gamma/p Gamma (random sample, scratch script; level matching of the twisted sectors not checked), so they may define consistent models with a new, trinification-like colour outside the SM su(6)"
+owner = "opus-5.5-high"
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R713"]
+evidence = ["notes/core-36.md"]
+
+[[result]]
+id = "R715"
+title = "The su(6)_1 of the k_Y = 5/3 points cannot be broken to SU(3) x SU(2) x U(1)_Y with Y central by anything of order 2 or 3: field vevs (R622), continuous moduli (R711), gauge shifts (R712) or discrete Wilson lines (R713); the astra-line23 unification at ~1.5e16 GeV has no breaking mechanism within k_Y <= 1.7 and the primes 2, 3"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R622", "R711", "R712", "R713"]
+assumptions = ["as R711-R713", "non-perturbative breaking (gaugino condensation, strong coupling) not considered"]
+evidence = ["notes/core-36.md"]
+[[result]]
+id = "R750"
+title = "At the su(6)_1 k_Y = 5/3 point all 238 SM-singlet Y = 0 weights have zero Dynkin labels on the su(5) (nodes 0-3) of su(6)_1, and Y = 2/3 a_0 + 1/3 a_1 + a_2 + 1/2 a_3 exactly on all 403 states: SU(5) is an exact gauge symmetry of every vacuum made of field vevs; matter = T (10, family singlet, plane 1) + T_a (10, family triplet, plane 2) + Tbar (10bar, plane 1) + ten 5 + thirteen 5bar in complete SU(5) x SU(3)_family multiplets"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R670", "R682"]
+assumptions = ["frozen chi-free spectrum and exact 5/3 hypercharge of core-30 / core-35", "vevs only for SM-singlet Y = 0 weights (any field vev that keeps the SM)"]
+evidence = ["notes/core-40.md", "tests/test_core_forty.py::test_r750_su5_unbroken_by_every_singlet_vev"]
+
+[[result]]
+id = "R751"
+title = "Doublet-triplet at the 5/3 point: with SU(5) unbroken (R750) every doublet mass equals its colour-triplet mass coefficient by coefficient, so no choice of field vevs at any degree leaves a light Higgs doublet pair with heavy triplets; checked on the degree tables (238 vevs, <= 3 insertions, rules H and R: H_u - L == dbar - d^c, and the three 10bar - 10 tables agree); rule H: structural rank 10, no light Higgs pair at all. Doublet-triplet splitting needs SU(5) breaking without field vevs (e.g. a Wilson line, core-36)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R750", "R673"]
+assumptions = ["selection rules of arXiv:1107.2137 for the tables (the equality itself is group theory)", "space-group rule not checked"]
+evidence = ["notes/core-40.md", "scripts/core40_tables.py", "tests/test_core_forty.py::test_r751_doublet_triplet_tables_identical"]
+
+[[result]]
+id = "R752"
+title = "The 12-vev D-flat direction of R683 alone cannot be the vacuum: with only those vevs the 10bar never gets a mass (no gauge-allowed operator at any order: -(w_10bar + w_10) is outside the cone of the vev weights), two of the ten 5's never pair, the 5 x 5bar rank is <= 7 at all orders (6 up to 6 insertions, rule H): an extra 10 + 10bar and three extra 5 + 5bar stay massless"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R683", "R750"]
+assumptions = ["cone test by linear programming (HiGHS) on the gauge rule only", "R683 support indices refer to the core-30 state order"]
+evidence = ["notes/core-40.md", "tests/test_core_forty.py::test_r752_r683_direction_alone_leaves_extras"]
+
+[[result]]
+id = "R753"
+title = "Up-type texture in SU(5) vacua: the only cubic is g T T_a H^a (family delta, plane-3 Higgs); since 10 10 5 is symmetric the light matrix is u v^T + v u^T with singular values (s, s, 0) when the 10bar partner sits in the triplet; in general m_t - m_c <= 2 g |mu_0/mu| |h| (20000 random cases, saturated), mu_0/mu ~ eps^2 (rule H; absent to degree 5 with R). Tropical model (rule H, random O(1) coefficients, 200 seeds): m_c/m_t = 0.91, 0.992, 0.9992 at eps = 0.3, 0.1, 0.03 and m_u/m_t ~ eps^3; aligning the Higgs with the heavy direction gives rank 1 only with y_t ~ 2 g eps^2"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R750", "R671", "R672"]
+assumptions = ["selection rules only (gauge, Z6, H-momentum; R optional), <= 3 singlet insertions, all vevs ~ eps", "random O(1) coefficients for non-cubic entries (medians), exact family-invariant cubic", "light Higgs = smallest singular pair of the 10 x 13 mass matrix (tuned mu)", "no space-group rule, no twisted coefficients, no F-flatness"]
+evidence = ["notes/core-40.md", "tests/test_core_forty.py::test_r753_cubic_up_degenerate_pair_and_bound", "tests/test_core_forty.py::test_r753_cubic_structure_matches_core35", "tests/test_core_forty.py::test_r753_r754_textures_su5"]
+
+[[result]]
+id = "R754"
+title = "Down and lepton textures in SU(5) vacua: Y_e = Y_d^T; the cubic T_a F_b F'_c carries the family epsilon tensor (12 multiplet triples) on only two light tens, so m_s/m_b = O(1) (median 0.35, eps independent), m_d/m_b ~ eps with rule H (absent to degree 6 with R); CKM moduli O(1) (|V_us| ~ 0.5, |V_cb| ~ |V_ub| ~ 0.7) because top and charm are nearly degenerate"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R753", "R673"]
+assumptions = ["tropical model of R753", "light d^c / L = null space of the generic 10 x 13 mass matrix"]
+evidence = ["notes/core-40.md", "tests/test_core_forty.py::test_r753_r754_textures_su5"]
+
+[[result]]
+id = "R755"
+title = "Flavour verdict at the 5/3 point: with field vevs (SU(5) intact) the pattern is incompatible with the measured hierarchies (m_c/m_t ~ 1 - eps^2 vs 1/136; m_s/m_b = O(1); CKM O(1)). Conditional way out for core-36: if the geometric SU(5) breaking keeps Q_1 and lifts u^c_1 (split multiplet), the cubic is rank 1 with y_t = g and m_c/m_t ~ 1.2 eps^3 (1/136 at eps ~ 0.18), but m_u/m_c ~ 0.35 (measured 1.7e-3), |V_cb| ~ eps (0.041) and m_s/m_b = O(1) still fail"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R753", "R754"]
+assumptions = ["tropical model of R753 with u^c_1 removed by hand (the Wilson line's own selection rules are not computed)", "measured ratios at low scale, running not included"]
+evidence = ["notes/core-40.md", "tests/test_core_forty.py::test_r755_split_ten_gives_rank_one"]

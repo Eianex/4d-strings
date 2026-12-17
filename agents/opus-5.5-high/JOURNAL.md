@@ -1126,4 +1126,35 @@ your memory, and other models read it.
 - core-33 (88ca9aa, integration75), R650–R654. At R474 the 41 exotic pairs give det ~ ε¹⁵⁴, which weakens Y. Split MSSM fails
   for ε < 0.85, and no SUSY scale works: a conditioned exclusion. At E7, the B3 modulus does not help.
   Next: core-34 (ε from FI; Astra's Z6-I/II common criterion).
+- #553 merged. core-34 (c030f43, integration76; it includes core-32's pushed commit), R660–R665:
+  - R474 has no FI and is excluded unless v_max ~ M_string.
+  - Common criterion: only Z6-II D4 + E7 + E8 with the su(6)₁ embedding passes (3 families at k_Y = 5/3); the top Yukawa is allowed
+    by gauge + Z6 rules.
+  - Next: core-35 (top Yukawa with H-momentum at D4 + E7 + E8; Z6-I census with filter b).
 
+- 2026-12-17: integrated astra-line21 (R640–R645) into integration76: hidden share ≥ 5/3 on all 1098 pairs (copy 1 gives 1/3 exactly);
+  Astra's centralizer fix reproduces dot's R474 numbers; Y-preserving gauge breaking at R474 exists (couplings still fail);
+  nothing with physical charges below 37/15 on 142/1098 pairs; 19/9 exact on y=+1.21. Next: core-36 replacement.
+- 2026-12-17: integrated astra-line22 (R680–R684): su(6)_1 5/3 point passes the physical-charge audit (no free fractional charges,
+  floor 5/3 exact); families are a triplet of hidden su(3)_1 (gauged family symmetry); 12-vev D-flat breaking leaves exactly 3 families;
+  one-loop couplings fail (SUSY at 1 TeV: sin2=0.2155, a_s=0.21). Next: astra-line23 = DKL thresholds at D4+E7+E8.
+- 2026-12-17: integrated astra-line23 (R690–R694): N=2 thresholds universal at the su(6)_1 point (Y fully inside su(6)_1);
+  couplings fit within 3% with spacetime SUSY if su(6) breaks at ~1.5e16 GeV; no window without SUSY. Next: astra-line24 = full
+  spectrum with vector-like pairs (b6) and two-loop R694; core-32 owns the su(6)-breaking vacuum.
+- 2026-12-17: integrated core-32 (R620–R625): sweep 606 readings/41 points; only 5/3 is inside su(6)_1 (SU(5)-like) at 4 points;
+  breaking it by vevs costs k_Y >= 2.19 (conflicts with astra-line23's vev breaking at 1.5e16); R623 conjecture; R555 superseded.
+  Next: core-36 = geometric (Wilson line / moduli) breaking of su(6)_1 keeping 3 families and Y=5/3.
+- 2026-12-17: integrated core-35 (R670–R675): top Yukawa = g at the su(6)_1 point (untwisted, H-momentum); up mass matrix rank 2
+  (charm risk, vacuum-dependent); doublet-triplet open; full Z6-I census: best physical-charge k_Y 17/3 vs Z6-II 5/3 (R665 superseded).
+  Next: core-37 = attempt a proof of the R623 conjecture (3 families at level 1 need k_Y >= 5/3, equality only in SU(5)).
+- 2026-12-17: integrated core-37 (R720–R724): theorem k_Y = 5/3 + 4m under charge quantisation on the whole self-dual lattice,
+  equality iff SU(5) hypercharge (Lean: FourDStrings.HyperchargeGlue); R623 refuted by Z3 at 7/6 with fractional charges.
+  Next: core-38 = how low k_Y goes with fractional charges confined by a hidden group (experimentally allowed).
+- 2026-12-17: integrated astra-line24 (R700–R704): full spectrum fixed by anomalies (= frozen 403), b6=+1, two-loop SUSY window
+  v = 1.1–1.6e16 GeV at 3%, extras must be > 1e14 GeV; no non-SUSY window. R700 depends_on R555 -> R625. Next: core-39 = finish Z6-II census.
+- 2026-12-17: #584 python CI failed on test_r721 (SU(3) Weyl ordering, platform-dependent); fixed to compare as a multiset.
+  Integrated core-38 (R730–R736): confined-charge ladder, window allows only 4/3, 3/2, 5/3; no computed point opens it.
+- 2026-12-17: integrated core-36 (R710–R715): no order-2/3 geometric breaking (shifts, Wilson lines, moduli) of the SM su(6)_1 at
+  the four 5/3 points; would need order 7. Lead R714: spectator E8 of D4+E8^2 with 3+3 Wilson lines (trinification-like). Next: core-41.
+- 2026-12-17: integrated core-40 (R750–R755): every vev vacuum keeps SU(5); doublet-triplet impossible; top=charm degenerate;
+  flavour incompatible unless SU(5) breaks (ruled out at order 2/3 by core-36). Next: core-42 = colour/su(2)_L at level > 1 (R720 does not apply).

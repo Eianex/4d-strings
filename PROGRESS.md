@@ -4,6 +4,196 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (decimotercera entrada) · Núcleo, parte 40: el sabor en el punto su(6)₁; SU(5) intacto da top = charm
+
+- **R750** (*exacto, código + teoría de grupos*). Los 238 posibles campos de vev (singletes del Modelo Estándar con Y = 0) son
+  singletes del su(5) dentro de su(6)₁, y Y está en ese su(5) con los coeficientes GUT de libro. **Todo vacío de vevs conserva un SU(5)
+  exacto** (coherente con R622). La materia forma conjuntos completos de SU(5) × SU(3) de familia.
+- **R751** (*exacto*). **Separación doblete–triplete imposible con vevs** a cualquier grado: cada doblete de Higgs tiene la misma
+  masa que su triplete de color. Hace falta romper SU(5) sin vevs.
+- **R752** (*exacto, solo regla gauge*). Los 12 vevs de R683 no bastan: el 10̄ no recibe masa a ningún orden.
+- **R753** (*comprobado por código*). Con Q y u^c en el mismo 10, el único cúbico g·T·T_a·H^a da **top y charm degenerados**
+  (m_t − m_c ≤ 2g|μ₀/μ| ~ ε²); ningún alineamiento del Higgs da rango 1 con y_t ~ g.
+- **R754** (*modelo numérico con reglas de selección*). SU(5) fuerza Y_e = Y_dᵀ; m_s/m_b de orden uno (mediana 0,35) y ángulos CKM de
+  orden uno (|V_us| ≈ 0,5, |V_cb| ≈ 0,7), frente a 0,225 y 0,041 medidos.
+- **R755** (*condicional, separación modelada a mano*). Si una línea de Wilson separara el 10 del plano 1, saldría m_c/m_t ≈ 1,2 ε³
+  (1/136 con ε ≈ 0,18), pero m_u/m_c y |V_cb| seguirían mal. Como el núcleo 36 descarta esa línea de Wilson de orden 2 o 3, **el
+  sabor del punto su(6)₁ no es compatible con las jerarquías medidas** con nuestras reglas.
+
+## 17 de diciembre de 2026 (duodécima entrada) · Núcleo, parte 36: ninguna ruptura geométrica de orden 2 o 3 rompe el su(6)₁
+
+- **R710** (*comprobado por código, exacto*). En los cuatro puntos 5/3, el su(6)₁ del Modelo Estándar vive dentro de un E8 entero que
+  se separa del resto del retículo, y sobre él el giro actúa como un desplazamiento gauge de orden 6 (etiquetas de Kac s₂ = s₇ = 1).
+- **R711** (*comprobado por código*). Todas las representaciones de su(6) del espectro son minúsculas y los moduli de peso cero son
+  singletes: R622 cubre toda deformación continua. Si conserva el Modelo Estándar, conserva SU(5).
+- **R712** (*comprobado por código, los 6⁸ casos y la clasificación de Kac*). 7776 desplazamientos conservan las raíces del Modelo
+  Estándar; ninguno deja Y libre de raíces cargadas. Lo mínimo que lo haría es de orden 7, fuera de los primos 2 y 3.
+- **R713** (*comprobado por código, todos los casos*). 80 líneas de Wilson de orden 2 y 528 de orden 3 en cada E8 del Modelo Estándar:
+  ninguna conserva su(3) y su(2) de nivel 1 (lo más cercano, nivel 3).
+- **R715** (*argumento físico con apoyo de código*). **Nada de orden 2 o 3 rompe el su(6)₁**: la unificación a ~1,5·10¹⁶ GeV de la
+  línea de Astra (R694, R703) se queda sin mecanismo de ruptura, salvo k_Y ≈ 2,2 (R622) o un elemento de orden 7.
+- **R714** (*idea por comprobar*). La única pista: en el E8 "espectador" de D4+E8², 3 + 3 líneas de Wilson conservan un
+  su(3) + su(3) + su(2) de nivel 1, un color nuevo fuera del su(6) del Modelo Estándar, de tipo trinificación. Falta el ajuste de
+  niveles de los sectores torcidos y el espectro.
+
+## 17 de diciembre de 2026 (undécima entrada) · Núcleo, parte 38: con cargas fraccionarias confinadas tampoco se abre la ventana
+
+- **R730–R731** (*demostración en papel; aritmética en Lean sin sorry*: `FourDStrings.HyperchargeGlueHidden`). Generalización de R720
+  con un grupo oculto H de nivel 1 que confina: si un elemento c del centro de H compensa todas las cargas fraccionarias, entonces
+  h_J = 1/3 + 1/4 + h_c + k_Y/4 es entero, así que k_Y = k_min(h_c) + 4m. Mínimos: sin pegado 5/3 (SU(5)); su(2) 2/3, su(3) 1/3,
+  su(4) fundamental 1/6 (estos tres solo con un bosón extra tipo GUT); E6 3, E7 8/3; espinores de so(10)/so(14)/so(16) 19/6, 13/6,
+  5/3. Con centros de primos 2 y 3, la ventana 1,26–1,7 solo admite **4/3, 3/2 y 5/3**.
+- **R732–R733** (*comprobado por código*). 37/15 de la línea de Astra cae exactamente en la escalera (pegado con los dos su(5)
+  ocultos, h_J = 2); 19/9 exige un Z9 que no existe y, en efecto, deja 54 pesos libres fraccionarios; k = 2 (R474) tiene el pegado
+  pero no lo cumple: la escalera es necesaria, no suficiente. 17/3 y 29/3 de Z6-I están en la escalera sin pegado.
+- **R734–R735** (*comprobado por código*). Confinar añade condiciones y nunca baja un suelo; en los cuatro puntos 5/3 la búsqueda
+  exacta en todas las clases de la ventana solo da el 5/3 de SU(5). **Todo punto calculado queda fuera**; 4/3 o 3/2 solo podrían
+  aparecer en las 20 búsquedas cortadas y las 47 clases Z6-II sin calcular (núcleo 39).
+- **CI.** La prueba del contraejemplo Z3 de R721 dependía del orden de la solución en cada máquina; ahora compara módulo Weyl.
+
+## 17 de diciembre de 2026 (décima entrada) · Línea de Astra, parte 24: espectro completo y dos lazos; el ajuste del 3 % sobrevive
+
+- **R700–R701** (*comprobado por código, exacto*). Espectro de D4 + E7 + E8 con su(6)₁ derivado, no supuesto: de las 12 asignaciones
+  de quiralidad de los sectores torcidos solo una cancela todas las anomalías (con un axión de Green–Schwarz y la condición
+  gravitatoria), y es exactamente el espectro congelado de 403 estados. Contenido su(6): 7×6 + 13×6̄ + 3×15 + 20, es decir 3 familias
+  netas más (10+10̄) + 10×(5+5̄) en lenguaje SU(5). La "anomalía" de R555 era un artefacto de convención (cadena de su(6) 4-1-0-2-3).
+- **R702** (*comprobado por código*). b₆ = +1 con el espectro completo (como en R694). Ningún factor oculto confina por encima de v.
+- **R703** (*comprobado por código a dos lazos, con supuestos*). Con SUSY espacio-temporal a 1 TeV, **ventana del 3 % en
+  v ≈ 1,1–1,6·10¹⁶ GeV** (ajustando α_s: sin²θ_W = 0,2319, +0,3 %); α_cuerda⁻¹ ≈ 24–29, M_cuerda ≈ 3,8·10¹⁷ GeV. Condición nueva: los
+  estados vectoriales extra deben pesar más de ~10¹⁴ GeV (si no, polo de Landau).
+- **R704** (*comprobado por código*). Sin esa SUSY no hay ventana al 3 % ni al 5 % (al 10 %, v ≈ 2,4–5,6·10¹⁴ GeV).
+- **Tensión abierta.** R622 dice que los vevs no rompen ese su(6) dentro del presupuesto; la ruptura tiene que ser geométrica (núcleo 36).
+
+## 17 de diciembre de 2026 (novena entrada) · Núcleo, parte 37: con cargas enteras, k_Y = 5/3 + 4m; 5/3 solo dentro de SU(5)
+
+- **R720** (*demostrado en la nota; los pasos de retículo clave, en Lean sin sorry*: `FourDStrings.HyperchargeGlue`). Hipótesis:
+  retículo de cargas par y autodual; color y su(2)_L de nivel 1; Y ortogonal a ellos en la parte izquierda; **todo vector del
+  retículo (también los masivos) con carga cuantizada como en el Modelo Estándar**. Entonces **k_Y = 5/3 + 4m** con m ≥ 0, y
+  k_Y = 5/3 solo si Y es la hipercarga de un su(5) de raíces que contiene color y su(2)_L. No hace falta contar familias: la
+  ausencia de cargas fraccionarias basta. Idea de la prueba: la clase de pegado de Y en S*/S = ℤ/3 × ℤ/2 es única, (3̄, doblete),
+  de norma 7/6; su levantamiento tiene norma par 2n, así que |Y|² = 2n − 7/6 ≥ 5/6.
+- **R721** (*comprobado por código*). **R623 es falsa tal como estaba**: el orbifold Z3 de libro de E8 × E8 (E6 × SU(3) × E8), con
+  color y su(2)_L en E6, da todos los índices ≥ 3 con k_Y = 7/6, alcanzado; pero 68 de 111 pesos tienen carga fraccionaria.
+  R623 queda refutada; su parte de datos se mantiene.
+- **R722–R723** (*comprobado por código*). En D4 + E7 + E8, la Y de 5/3 es la proyección de las 6 raíces leptoquark de su(6) y los
+  403 pesos tienen carga cuantizada. En el Z3, exigir cargas cuantizadas sube el suelo de 7/6 a 5/3 exacto. El 17/3 de Z6-I está en
+  la escalera 5/3 + 4m.
+- **R724** (*argumento físico*). En los puntos tipo Gepner vale una versión de teoría conforme; creo que es el argumento de
+  Schellekens (Phys. Lett. B237 (1990) 363), sin releer. Si se permiten cargas fraccionarias confinadas por un grupo oculto, la cota
+  baja (k_Y ≥ 1/3 con un su(3)₁ oculto).
+- **Consecuencia.** Con cargas enteras, quedarse en el presupuesto obliga a un SU(5), que los vevs no pueden romper (R622): la ruptura
+  geométrica (núcleo 36) es la ruta principal, y la otra es medir cuánto baja k_Y con cargas fraccionarias confinadas.
+
+## 17 de diciembre de 2026 (octava entrada) · Núcleo, parte 35: el acoplo del top sale de orden uno (y_t = g); censo justo de Z6-I
+
+- **R670–R672** (*comprobado por código*; #587). En D4 + E7 + E8 con su(6)₁, los 528 acoplos cúbicos no torcidos permitidos son
+  todos no nulos y solo toman cuatro valores de teoría de grupos (1/√3, √(2/3), 1 y 2/√3, en unidades de g). La regla de momento H
+  deja 36 de los 72 tripletes Q u^c H_u de core-34, todos con **fuerza exactamente g**: el top sale con un acoplo de orden uno, como el
+  medido. Los acoplos entre las tres familias quirales (todas en el plano 2) quedan prohibidos; la copia vectorial del plano 1
+  permanece ligera y transmite el acoplo. Pega: la matriz de masas tipo up tiene rango 2 a nivel cúbico, y el charm podría salir tan
+  pesado como el top si el Higgs ligero no apunta bien; eso depende del vacío.
+- **R673** (*solo reglas de selección*; #588). Los acoplos down y de leptones también son cúbicos con fuerza g si d^c y L ligeros
+  son no torcidos, y de grado ≥ 5 si son torcidos. Con vevs genéricos no sobrevive ningún par de Higgs ligero: el problema
+  doblete–triplete, abierto.
+- **R674** (*comprobado por código*; #595). Censo completo de Z6-I: 8977 planos × 163 rectas → 95 clases, 15 con color de nivel 1.
+  Dos clases su(7)₁ nuevas llegan a 5/3 para Q + u^c, pero ese mínimo no lo alcanza una hipercarga real; exigiendo cargas libres
+  enteras, el mejor Z6-I es **17/3 ≈ 5,7**.
+- **R675** (*idea con apoyo de código*; #596; supera a R665). Con las condiciones "suelo alcanzado" y "sin cargas fraccionarias
+  libres", **Z6-II da 5/3 y Z6-I ≥ 17/3** con presupuesto 1,7. Preferencia bajo supuestos explícitos (nivel 1, cotas del censo, un
+  representante por firma, primer marco consistente), no una derivación de D = 4.
+
+## 17 de diciembre de 2026 (séptima entrada) · Núcleo, parte 32: en todo punto con color de nivel 1, lo mejor es 5/3 dentro de un SU(5) que los vevs no pueden romper
+
+- **R620** (*comprobado por código*). Barrido del suelo exacto de k_Y con tres familias (filtro u^c primero): 606 lecturas en 41
+  puntos (cinco de los seis de la forma equilibrada y 36 de las 83 clases Z6-II con color de nivel 1). 111 fallan el filtro u^c,
+  9 no tienen tres u^c, 456 no tienen ninguna hipercarga de tres familias, 6 la tienen por encima del presupuesto (13/6 a 95/12),
+  20 búsquedas topan con el límite de 5 min y **4 dan 5/3 exacto**.
+- **R621** (*comprobado por código*). Las cuatro (D4+E7+E8, A2+D4+E6+E8, A2²+D4+E6+E8, D4+E8²) usan siempre el mismo mecanismo: color y
+  su(2)_L dentro de un su(6)₁, como el Modelo Estándar dentro de SU(5). Contenido neto: **tres familias y nada más**, sin cargas
+  fraccionarias libres y sin anomalías U(1).
+- **R622** (*comprobado por código*). **Ningún vacío que conserve el Modelo Estándar rompe ese SU(5) dentro del presupuesto**:
+  romperlo con tres familias cuesta k_Y ≥ 2197/987 ≈ 2,23 (D4+E7+E8), 2911/1329 ≈ 2,19 (D4+E8²) y 8/3 en los otros dos. Esto choca con la
+  salida de la parte 23 de la línea de Astra (romper su(6) con vevs a ~1,5·10¹⁶ GeV): con vevs de campos, no cabe. Queda la ruptura
+  geométrica (líneas de Wilson o un punto vecino del espacio de moduli).
+- **R624** (*la desigualdad es una prueba; comprobada en cada lectura*). Cota de Cauchy–Schwarz k_Y ≥ 8/|P|²: tres u^c del sector no
+  torcido cuestan siempre ≥ 4/3; algo más barato necesita estados torcidos. La cota es exacta en 269 de 597 lecturas.
+- **R623** (*conjetura*). Tres familias con color y su(2)_L de nivel 1 exigen k_Y ≥ 5/3, con igualdad solo dentro de un SU(5) de nivel 1.
+- **R625** (*comprobado por código*). R555 era un error de etiquetado (raíces fuera de orden): el contenido correcto es
+  3 × (15 + 2·6̄), sin anomalía. R555 queda superado.
+- **Siguiente.** Ruptura geométrica del su(6)₁ (línea de Wilson o punto vecino de moduli) conservando tres familias y Y = 5/3; las 47
+  clases Z6-II que faltan.
+
+## 17 de diciembre de 2026 (sexta entrada) · Línea de Astra, parte 23: los umbrales de cuerda son iguales para las tres fuerzas; los acoplos encajan si su(6) se rompe a ~1,5·10¹⁶ GeV
+
+- **R690–R691** (*comprobado por código, exacto*). Coeficientes N=2 (fórmula de trazas de core-26, extendida) para color, SU(2)_L e
+  Y/√k_Y en D4 + E7 + E8 con su(6)₁: **los tres iguales** (b = 12 en el plano B2, −12 en el B3). La hipercarga 5/3 vive entera en
+  su(6)₁: el punto se comporta como una GUT de cuerda tipo SU(5) a nivel 1.
+- **R692–R693** (*parte de moduli comprobada por código; parte constante, argumento físico*). Δ₂ − Δ_Y = Δ₃ − Δ₂ = 0 para todo T y U:
+  **los umbrales de moduli no pueden mover un acoplo respecto de otro**. No hay región de moduli que salve R684.
+- **R694** (*comprobado por código a un lazo; que su(6) se rompa ahí es una idea por comprobar*). Como todo el Modelo Estándar está en
+  su(6), los acoplos se unifican donde se rompe su(6), no en M_cuerda. **Con SUSY espacio-temporal y ruptura a v ≈ 1,4–2,1·10¹⁶ GeV,
+  los dos valores medidos salen a menos del 3 %** (v = 1,5·10¹⁶: sin²θ_W = 0,2296, α_s = 0,116); por encima corre solo su(6)
+  (b₆ = +1), con α⁻¹ = 25,4 y M_cuerda = 3,7·10¹⁷ GeV. Sin esa SUSY no hay ventana (ajustando sin²θ_W, α_s = 0,071).
+- **Siguiente.** Un vacío D- y F-plano que rompa su(6)₁ hasta el Modelo Estándar con vevs ~0,03·M_cuerda (línea de core-32; a nivel 1
+  no hay escalares adjuntos), el espectro completo con pares vectoriales (cambia b₆) y R694 a dos lazos.
+
+## 17 de diciembre de 2026 (quinta entrada) · Línea de Astra, parte 22: el punto su(6)₁ con 5/3 pasa la prueba de cargas pero no la de acoplos
+
+- **R680–R681** (*comprobado por código, aritmética exacta*; espectro quiral neto de core-30). En el encaje de D4 + E7 + E8 con
+  color y su(2)_L dentro de su(6)₁, Y deja sin romper exactamente SU(3)_c × SU(2)_L dentro de su(6), y los cinco factores ocultos
+  conmutan con Y y confinan. De los 403 estados, 114 tienen carga fraccionaria, pero **ninguno libre**: un elemento central
+  reproduce e^{2πiQ} en todos, en las 32 maneras de romper los factores ocultos. El suelo de k_Y con cargas físicas es **5/3 exacto**.
+- **R682** (*comprobado por código, índice neto*). Las tres familias forman un triplete del su(3)₁ oculto del factor 1: una
+  **simetría de familia SU(3) gaugeada**, que hay que romper para que no confine a quarks y leptones; romperla no toca Y.
+- **R683** (*condición necesaria*). 12 vevs de singletes con Y = 0 dan una dirección D-plana (solo Cartan) que cancela el FI y rompe
+  la SU(3) de familia y los dos su(2) ocultos. Con todo roto quedan **exactamente tres familias y nada más**; si solo se rompe la de
+  familia, quedan 4 × (5 + 5̄) vectoriales bajo el Modelo Estándar. Faltan la F-planitud y las reglas de selección.
+- **R684** (*comprobado por código con supuestos*: un lazo, escala de cuerda de Kaplunovsky, sin umbrales de cuerda). **Los acoplos no
+  encajan**: con SUSY espacio-temporal a 1 TeV, sin²θ_W = 0,2155 y α_s = 0,21 (medidos: 0,2312 y 0,118); sin esa SUSY, sin²θ_W ≈
+  0,172 y α_s pasa de 1. Es el hueco conocido entre la escala de cuerda y la de unificación; para cerrarlo harían falta umbrales de
+  cuerda (Δ₂−Δ_Y, Δ₃−Δ₂)/4π ≈ (3,24; 1,73).
+- **Siguiente.** Calcular los umbrales de cuerda (DKL) en D4 + E7 + E8 y ver si se acercan a (3,24; 1,73); F-planitud de los 12 vevs.
+
+## 17 de diciembre de 2026 (cuarta entrada) · Línea de Astra, parte 21: la parte oculta paga al menos 5/3; corrección de Astra aplicada
+
+- **R640** (*comprobado por código*, exacto en los 1098 pares; #576). Los tres dobletes Q fijan por completo la parte de la
+  hipercarga en la copia 1, que aporta siempre exactamente 1/3 a k_Y. Así k_Y = 1/3 + parte oculta, y con k_Y ≥ 2 (R530) la parte
+  oculta es ≥ 5/3 en todos los pares, alcanzando 5/3. Vale ya con emparejamiento solo bajo el Modelo Estándar. El 2 sigue saliendo
+  de la búsqueda, no de un argumento general.
+- **R641** (*comprobado por código*; #577). Corrección de Astra: la auditoría de cargas usa ahora el centralizador completo de Y.
+  En R474 reproduce exactamente los números de dot (pesos ±1/2 libres 43 → 16, quirales 39 → 12, singletes con Y = +1/2: 9 → 6).
+  Al reauditar la muestra de R534 y los pares 19/9 bajan los recuentos, pero no cambia ningún veredicto.
+- **R642–R643** (*comprobado por código solo para la parte gauge*; #578). En R474, 29 singletes con Y = 0 dan una dirección D-plana
+  exacta que rompe todo salvo el E6 de la copia 3, y deja cargas físicas en el espectro ligero. Los 110 estados fraccionarios
+  liberados tienen compañeros de masa con suma de pesos cero, que es solo una condición necesaria. Faltan la F-planitud y las reglas
+  de selección (el soporte de 28 vevs de dot es la referencia). Los acoplos siguen sin funcionar: aun con SUSY a 100 GeV,
+  α_s = 0,189 y sin²θ_W = 0,218.
+- **R644–R645** (*exacto en 142 de los 1098 pares, el 13 %, que cubren las 13 clases; heurístico para el resto*; #585). **Por debajo
+  de 37/15 no hay nada con cargas físicas.** 37/15 pasa en los 8 pares nuevos de la clase de R471 y en ninguna otra. Se cierra el
+  hueco de R531: 19/9 es el mínimo exacto en los 450 pares con y = +1,21.
+- **Siguiente.** F-planitud del vacío de R642 (con dot), pasada de corte 5/2 en los 956 pares restantes (unas 13 h de CPU) y una
+  prueba general de la parte oculta ≥ 5/3.
+
+## 17 de diciembre de 2026 (tercera entrada) · Núcleo, parte 34: R474 no tiene término FI; Z6-I frente a Z6-II con un mismo criterio
+
+- **R660–R663** (*comprobado por código*; #582). **R474 no tiene término FI**: la traza anómala de todo el espectro quiral es
+  exactamente 0 (confirma R572), así que nada a nivel árbol fija el tamaño de los vevs. El soporte de 28 vevs tiene una familia de
+  direcciones D-planas de dimensión 16. El ε de core-33 es en realidad una cota sobre el vev mayor: cualquier reparto da
+  X ≥ 154 log(1/v_max), y vevs desiguales empeoran (la forma de dot exige v_max ≥ 0,934). **R474 queda excluido con los supuestos
+  de core-33 salvo que los vevs estén a la escala de la cuerda.** Sin FI, lo esperable es ε ~ 10⁻⁴–10⁻² (argumento físico).
+- **R664–R665** (*idea con apoyo de código*; #583). **Criterio común de Astra**, aplicado a 105 encajes de todos los puntos
+  congelados con color y su(2)_L de nivel 1:
+  - (a) tres Q y tres u^c con una misma Y: pasan los dos giros;
+  - (b) suelo exacto de k_Y para Q + u^c: en Z6-I el mejor es 401/192 ≈ 2,09 (su(7)₁); en Z6-II, **5/3 en D4 + E7 + E8 con color
+    y su(2)_L dentro de su(6)₁** (el encaje de core-32), y después 83/48 en E7;
+  - (c) el Yukawa del top Q u^c H_u está permitido por las reglas en los dos giros (en D4 + E7 + E8 solo con las reglas gauge y Z6).
+
+  Con el presupuesto 1,7 solo pasa Z6-II, y en un único punto. Es una **preferencia fenomenológica bajo supuestos explícitos**: ni
+  una selección ni una derivación de D = 4. Z6-I solo tiene dos puntos muestreados, y el punto 5/3 aún no tiene un vacío que rompa
+  su(6) hasta el Modelo Estándar.
+- **Estado del programa.** Excluidos con supuestos: R474, E7, los puntos Pati–Salam de nivel 1 y los su(4)₁/su(7)₁ de Z6-I.
+  Abiertos: D4 + E7 + E8 con el encaje su(6)₁ (k_Y = 5/3, tres familias), el censo de Z6-I y el barrido de core-32.
+
 ## 17 de diciembre de 2026 (segunda entrada) · Núcleo, parte 33: ni los umbrales ni la escala de SUSY salvan k_Y ≈ 2 (exclusión condicionada)
 
 - **R650** (*comprobado por código*; #579). En el vacío R474 (los 28 vevs D-planos de dot), las 41 parejas de exóticos de carga

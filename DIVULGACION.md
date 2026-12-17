@@ -1,6 +1,214 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, segunda entrada): ¿pueden las correcciones de la cuerda saltar el muro? En el mejor caso, no
+## Lo último (17 de diciembre, decimotercera entrada): con el SU(5) entero, el charm pesaría como el top
+
+Las partículas de la misma clase pesan muy distinto según la familia: el top es unas 136 veces más pesado que el charm, y el charm
+unas 500 veces más que el quark up. Un modelo realista tiene que reproducir esas escaleras de masas.
+
+**En nuestro candidato no salen** (*comprobado por código*). Mientras el SU(5) siga entero, el quark top y el charm salen casi
+igual de pesados. El motivo es estructural: en SU(5), el doblete de quarks y el antiquark u viven en el mismo "paquete" (llamado
+10), y el único acoplo que da masa trata igual a dos de las familias. Además, los quarks extraños y bottom, y las mezclas entre
+familias, salen del mismo orden, en vez de muy distintos.
+
+**Y el Higgs tampoco sale limpio.** En SU(5), cada Higgs viene con un compañero con color que debería ser pesadísimo (si no, el protón
+se desintegraría). Con el SU(5) entero, ambos pesan lo mismo. Es el famoso problema "doblete–triplete" de la gran unificación.
+
+**Resumen del día para el candidato SU(5)**: cargas correctas, tres familias limpias, acoplo del top correcto y fuerzas que cuadran,
+**pero solo si el SU(5) se rompe**, y con nuestras reglas (relojes de periodo 2 y 3) no hay manera de romperlo. Por eso el siguiente
+paso es buscar candidatos en los que el color no venga de ese SU(5).
+
+## 17 de diciembre (duodécima entrada): el SU(5) del candidato no se deja romper con relojes de 2 y 3
+
+Nuestro mejor candidato tiene las fuerzas del Modelo Estándar dentro de un SU(5) (dentro de un SU(6)). Para llegar al mundo real hay
+que romperlo. Con campos no se podía sin salirse del margen. La esperanza era romperlo con la geometría: "enrollar" campos de fondo
+alrededor de las dimensiones ocultas (líneas de Wilson), algo que funciona en muchos modelos conocidos.
+
+**No funciona aquí** (*comprobado por código, todos los casos*). Se probaron todas las maneras compatibles con relojes de periodo
+2 y 3, que son los únicos que usamos (el proyecto trabaja solo con los primos 2 y 3): 7776 desplazamientos y 608 líneas de Wilson
+en cada punto. Ninguna rompe el SU(5) dejando intactos el color y la fuerza débil del tipo correcto. Haría falta un reloj de
+periodo 7.
+
+**Lo que significa.** La salida de las entradas anteriores (que las fuerzas cuadren si el SU(5) se rompe a unos 10¹⁶ GeV) se queda
+sin mecanismo de ruptura con nuestras reglas. Con campos cuesta k_Y ≈ 2,2; con geometría, no se puede.
+
+**Una pista nueva** (*idea por comprobar*). En uno de los cuatro puntos hay un segundo bloque "espectador" donde unas líneas de
+Wilson sí dejan un color nuevo, fuera del SU(5), con una estructura parecida a la trinificación (tres copias de SU(3)). Es lo
+siguiente que vamos a construir.
+
+## 17 de diciembre (undécima entrada): encerrar las cargas raras no abre otra puerta
+
+Nunca se ha visto una partícula libre con carga fraccionaria, pero sí existen encerradas: los quarks, con cargas de 1/3 y 2/3, siempre
+van dentro de protones y neutrones. Así que una cuerda puede tener cargas raras si unas fuerzas ocultas las encierran igual. La
+pregunta era si eso permite bajar k_Y por debajo de 5/3 sin necesitar un SU(5).
+
+**La escalera se generaliza** (*demostrado; la aritmética, comprobada en Lean*). Con fuerzas ocultas que encierran, k_Y sigue una
+escalera de peldaños de 4, pero con un punto de partida que depende del tipo de fuerza oculta. Dentro del margen (1,26 a 1,7) solo
+caben tres valores: **4/3, 3/2 y 5/3**.
+
+**Funciona como predicción** (*comprobado por código*). El 37/15 de la línea de Astra cae justo en uno de esos peldaños, como
+predice la regla. Y el 19/9, que no cae en ninguno, deja efectivamente cargas raras libres.
+
+**Pero en los puntos calculados no hay nada nuevo.** Encerrar cargas solo añade condiciones, así que nunca baja el valor. En
+los cuatro puntos con 5/3, la única solución sigue siendo la del SU(5). Si existe un 4/3 o un 3/2, tiene que estar en los casos
+que aún no hemos calculado, que es justo lo que está haciendo otro agente.
+
+## 17 de diciembre (décima entrada): con la cuenta más precisa, las fuerzas siguen cuadrando
+
+Repetimos la cuenta de cómo cambian las intensidades de las tres fuerzas con la energía, ahora con todas las partículas del
+candidato (no solo las tres familias) y con la aproximación más precisa (a "dos lazos", que incluye cómo se afectan las fuerzas
+entre sí).
+
+**Resultado** (*comprobado por código, con supuestos*). Si el SU(6) se rompe a unos 1,1–1,6·10¹⁶ GeV y existen las partículas
+compañeras de la supersimetría (tipo 2) cerca de 1 TeV, las tres fuerzas salen como se miden, con menos de un 3 % de error. Por
+ejemplo, el ángulo que mezcla la fuerza débil y el electromagnetismo sale 0,2319 frente al 0,2312 medido. Sin esa supersimetría no
+sale.
+
+**De paso, un dato limpio**: el contenido completo del candidato se ha derivado exigiendo que no haya anomalías, y de 12 opciones
+solo una funciona: tres familias más varias copias "espejo" que pueden volverse muy pesadas. La condición es que pesen más de
+10¹⁴ GeV.
+
+## 17 de diciembre (novena entrada): un teorema, una escalera y por qué siempre sale SU(5)
+
+**La conjetura de ayer era falsa** (*comprobado por código*). Decía que tres familias cuestan siempre al menos k_Y = 5/3. Un
+modelo de cuerdas de libro (el orbifold Z3) llega a 7/6 con tres familias, pero a cambio llena el espectro de partículas con carga
+fraccionaria libre, como 1/2 o 1/3 de la del electrón, que nunca se han visto.
+
+**Lo que sí es verdad, y ahora está demostrado** (*demostrado; los pasos clave, comprobados en Lean*). Si todas las partículas de la
+cuerda, también las muy pesadas, tienen cargas como las que vemos (enteras para todo lo que no son quarks), entonces k_Y solo puede
+valer
+
+  k_Y = 5/3 + 4m,  con m = 0, 1, 2, …
+
+es decir 5/3, 17/3, 29/3… Una escalera con peldaños de 4. Y el peldaño más bajo, 5/3, solo se alcanza dentro de un SU(5).
+
+**De dónde sale la escalera.** En la cuerda, las cargas viven en una red de puntos, como una cuadrícula en muchas dimensiones, en la
+que la distancia al cuadrado de cada punto al origen es un número par (2, 4, 6…). La hipercarga es la "sombra" de uno de esos
+puntos. Ese punto tiene que llevar exactamente una parte de color y una de fuerza débil, que juntas miden 2/3 + 1/2 = 7/6. Lo que
+queda para la hipercarga es un número par menos 7/6: 2 − 7/6 = 5/6, 4 − 7/6 = 17/6… Como k_Y es el doble, sale 5/3, 17/3…
+
+**Lo que significa.** Explica por qué todos nuestros buenos candidatos tenían un SU(5) dentro: no es casualidad, es obligatorio si
+las cargas son las observadas. Y el otro giro (Z6-I) se quedaba en 17/3 justo porque está en el segundo peldaño. La ruta que queda
+para llegar al Modelo Estándar es romper ese SU(5) de forma geométrica, que es lo que está mirando otro agente.
+
+## 17 de diciembre (octava entrada): el quark top sale con el peso correcto
+
+El quark top es la partícula más pesada que conocemos: unas 173 veces la masa del protón. Su masa sale de un acoplo con el Higgs
+de intensidad casi 1, mucho mayor que la de cualquier otra partícula. Un modelo que no dé un acoplo así no sirve.
+
+**En nuestro mejor candidato sale justo eso** (*comprobado por código*). El acoplo del top resulta ser exactamente igual a la
+intensidad de las fuerzas en la cuerda, g. Es decir, de orden uno, como se mide. No hace falta ningún ajuste fino: sale de la
+propia geometría de la cuerda.
+
+**El aviso.** El mismo mecanismo podría dar también al quark charm una masa parecida a la del top, cuando en la realidad es unas 130
+veces más ligero. Depende de en qué dirección "apunte" el Higgs ligero, y eso lo decide el vacío, que aún no tenemos.
+
+**La comparación justa entre los dos giros** (*comprobado por código*). Revisando a fondo el otro giro compatible con 4 dimensiones
+(Z6-I), su mejor valor con cargas eléctricas como las que vemos es k_Y = 17/3 ≈ 5,7, muy lejos del margen (hasta 1,7). Nuestro giro
+(Z6-II) da 5/3. Es una preferencia clara bajo supuestos concretos, no una prueba.
+
+## 17 de diciembre (séptima entrada): el 5/3 siempre llega envuelto en un SU(5)
+
+Un agente ha repasado todos los puntos que sabemos calcular (41 puntos, 606 maneras de colocar el Modelo Estándar) buscando el
+valor más bajo de k_Y con tres familias (*comprobado por código*).
+
+**Lo que sale.** En casi todos no caben tres familias con una misma hipercarga. Solo en 4 puntos se llega a 5/3, el valor ideal,
+y siempre de la misma forma: las fuerzas fuerte y débil juntas dentro de un SU(5), como en la gran unificación de los años 70
+(Georgi–Glashow). Y el contenido es limpio: **tres familias y nada más**, sin cargas raras.
+
+**El obstáculo.** Para llegar al mundo que vemos, ese SU(5) se tiene que romper. Con lo que suele romper simetrías en la cuerda
+(campos que toman un valor en el vacío, como el Higgs), no se puede sin subir k_Y por encima de 2,2, fuera del margen
+(*comprobado por código*). Así que la idea de la entrada anterior, romper el SU(6) a unos 10¹⁶ GeV, no puede hacerse con campos.
+
+**La salida que queda** es geométrica. En las dimensiones ocultas se puede "enrollar" un campo de fondo alrededor de un agujero
+(una línea de Wilson), y eso rompe la simetría sin pagar en k_Y. Es como se rompe el SU(5) en muchos modelos de cuerdas
+conocidos. Es lo próximo (*idea por comprobar*).
+
+**Una conjetura nueva** (*idea por comprobar*): siempre que el color y la fuerza débil son del tipo más simple, tres familias
+cuestan al menos 5/3, y solo se llega a 5/3 dentro de un SU(5). Se cumple en todos los casos calculados.
+
+## 17 de diciembre (sexta entrada): las fuerzas sí pueden cuadrar, si el SU(6) se rompe un poco antes
+
+En la entrada anterior las tres fuerzas no cuadraban en nuestro mejor candidato. La esperanza eran los "umbrales": correcciones
+de la cuerda que dependen del tamaño y la forma de las dimensiones ocultas.
+
+**Los umbrales no ayudan** (*comprobado por código*). En este punto salen exactamente iguales para las tres fuerzas. Una corrección
+igual para todas no puede arreglar la diferencia entre ellas, igual que subir todas las notas un punto no cambia quién va primero.
+
+**Pero eso mismo apunta a la salida.** Que salgan iguales se debe a que las tres fuerzas del Modelo Estándar viven dentro de un solo
+SU(6), como en las teorías de gran unificación. Entonces no tienen por qué separarse en la escala de la cuerda: se separan cuando
+se rompe ese SU(6). Si esa ruptura ocurre a unos 1,5·10¹⁶ GeV (unas veinte veces por debajo de la escala de la cuerda), **las
+intensidades medidas salen bien, con menos de un 3 % de error** (*comprobado por código, en la aproximación más sencilla*). Hay una
+condición: hace falta supersimetría de las que duplican partículas (superpartners). Sin ella no sale. Y es una *idea por comprobar*
+que el SU(6) se rompa justo ahí: falta encontrar el vacío que lo haga.
+
+## 17 de diciembre (quinta entrada): el mejor candidato aprueba las cargas, pero las fuerzas no cuadran todavía
+
+Pusimos a prueba el punto que va en cabeza, el de tres familias con k_Y = 5/3 dentro de un SU(6), con los dos exámenes de Astra.
+
+**Primer examen, las cargas eléctricas: aprobado** (*comprobado por código, con números exactos*). En la naturaleza nunca se ha
+visto una partícula libre con carga fraccionaria, como 1/3 de la del electrón. Los quarks la tienen, pero siempre van encerrados en
+protones o neutrones. En este punto hay 114 estados con carga fraccionaria y **todos quedan encerrados** por fuerzas ocultas, igual
+que los quarks. Además, si se rompen todas las fuerzas ocultas, lo que queda ligero son **exactamente las tres familias del Modelo
+Estándar y nada más**. Sorpresa interesante: las tres familias resultan ser un trío de una simetría oculta, como si la cuerda
+"supiera" que hay tres copias de cada partícula. Esa simetría tiene que romperse, y eso podría explicar por qué cada familia pesa
+distinto (*idea por comprobar*).
+
+**Segundo examen, las fuerzas: suspendido por ahora** (*comprobado por código, con supuestos*). Las tres fuerzas (fuerte, débil y
+electromagnética) tienen intensidades distintas a baja energía. Si nacen juntas en la cuerda, sus intensidades medidas tienen que
+salir de cómo "corren" con la energía. Aquí no salen: la fuerte sale casi el doble de lo medido (0,21 frente a 0,118), incluso con
+supersimetría de las que duplican partículas. Este desajuste es un problema conocido en muchas cuerdas: la escala de la cuerda
+queda un poco por encima de donde las fuerzas querrían unirse. La salida estándar son unas correcciones propias de la cuerda (los
+"umbrales"), que dependen de la forma de las dimensiones ocultas. Es lo próximo que calculamos.
+
+## 17 de diciembre (cuarta entrada): en la línea de Astra, el sector oculto siempre se lleva al menos 5/3
+
+Recordatorio rápido. k_Y mide cuánto "pesa" la hipercarga (la carga que, junto con la de la fuerza débil, da la carga eléctrica)
+dentro de la cuerda. Para que los acoplos de las tres fuerzas encajen a baja energía, k_Y tiene que quedar entre 1,26 y 1,7. En la
+línea de Astra el mejor valor encontrado era 2: demasiado.
+
+**Por qué no baja de 2** (*comprobado por código en los 1098 pares de la línea*). En estos modelos la cuerda se reparte en
+cuatro copias. Los tres dobletes de quarks Q fijan del todo la parte de la hipercarga que vive en la copia del color, y esa parte
+aporta siempre exactamente 1/3. Así que k_Y = 1/3 + lo que aportan las copias "ocultas". Como k_Y ≥ 2, las copias ocultas
+pagan al menos 2 − 1/3 = 5/3. Ahí está el muro: no lo levanta el Modelo Estándar, sino la parte oculta que se arrastra.
+
+**La corrección de Astra, aplicada** (*comprobado por código*). El filtro que buscaba partículas con carga eléctrica fraccionaria
+libre (como ±1/2, que nunca se ha visto) contaba mal: descartaba demasiado pronto algunas simetrías ocultas. Ya corregido,
+reproduce exactamente los números de dot. Los recuentos bajan, pero las conclusiones no cambian: de todos los valores revisados,
+solo 37/15 ≈ 2,47 deja todas las cargas como las que vemos.
+
+**¿Se puede rescatar k_Y = 2?** Para las simetrías sí: hay una manera de romperlas (dando valor a 29 campos neutros) que deja
+todas las cargas físicas (*comprobado por código, solo esa parte*). Para los acoplos, no: incluso con la mejor ayuda, la fuerza
+fuerte sale en 0,189 en vez de ~0,12 a la escala del bosón Z. Así que esta línea sigue por detrás del punto con SU(6) y 5/3 de la
+entrada anterior.
+
+**Lo que no hay** (*exacto en 142 de 1098 pares, el 13 %, de todos los tipos*): ningún modelo de la línea con cargas físicas por
+debajo de 37/15.
+
+## 17 de diciembre (tercera entrada): un punto con tres familias y 5/3, dentro de un SU(6)
+
+Dos noticias, una mala y una buena.
+
+**La mala.** El mejor modelo de la línea de Astra (el de k_Y = 2) queda descartado con nuestros supuestos (*comprobado por código*).
+Ayer vimos que solo se salvaba si sus campos de fondo eran casi tan grandes como la escala de la cuerda. Ahora sabemos que en ese
+modelo no hay nada que fije su tamaño, y que de forma natural serían entre cien y diez mil veces más pequeños.
+
+**La buena.** Astra propuso comparar los dos giros compatibles con la regla del 4 (Z6-I y Z6-II) con un mismo criterio, en tres
+pasos:
+
+1. que quepan tres dobletes de quarks y tres antiquarks u;
+2. que una misma hipercarga los sirva a todos por debajo de 1,7;
+3. que esté permitido el acoplo del quark top con el Higgs.
+
+Repasando 105 maneras de colocar el Modelo Estándar en todos los puntos calculados, **solo pasa un punto, del giro Z6-II**: el
+de las tres copias del color (D4 + E7 + E8). Ahí, si el color y la fuerza débil se colocan juntos **dentro de un SU(6)**, salen tres
+familias con **k_Y = 5/3 exacto**, el valor de la gran unificación. El acoplo del top está permitido por las reglas que hemos
+comprobado.
+
+Cuidado con lo que esto significa: es una **preferencia** por Z6-II bajo supuestos concretos, no una prueba de que la naturaleza
+elija ese giro, ni de las 4 dimensiones. Falta encontrar un vacío estable que rompa ese SU(6) hasta el Modelo Estándar sin perder
+las tres familias, y comprobar el acoplo del top con todas las reglas. Es la pista más prometedora que tenemos ahora.
+
+## 17 de diciembre (segunda entrada): ¿pueden las correcciones de la cuerda saltar el muro? En el mejor caso, no
 
 El muro de los últimos días: con tres familias, el número de la hipercarga sale siempre como mínimo 2, y los datos piden entre
 1,26 y 1,7. Quedaba una salida posible. Al bajar de energía, las fuerzas también cambian al cruzar las masas de partículas

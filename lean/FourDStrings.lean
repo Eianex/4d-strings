@@ -13,6 +13,7 @@ import FourDStrings.CubicOrbifold
 import FourDStrings.DivisorSewing
 import FourDStrings.FractionalModes
 import FourDStrings.FractionalShuffle
+import FourDStrings.FrontA
 import FourDStrings.GeometricCubic
 import FourDStrings.GeometricSixA
 import FourDStrings.HeteroticRightCharges

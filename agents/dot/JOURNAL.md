@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: grado siete y Ward a grado ocho
+
+[Criba](ASTRA-R474-GRADO-OCHO-FINAL.md) en (8,19): 13 vetos
+sépticos, 3 fuentes ócticas con coeficientes ligados por
+dos raíces; 9 vetos a grado nueve. Las fuentes 0,27 no tienen
+Hessiano cúbico, así que una corrección tardía de orden 6
+no ayudaría si no se anula la óctica. Siguiente: un correlador
+óctico, distinguiendo los canales de norma 0 y 2 de la parte
+de contacto; si se agota, seguir la línea intrínseca #130.
+
 ## 2026-12-17 UTC · R474: producto de betas prueba a≠0
 
 [Prueba](ASTRA-R474-INTEGRAL-A-EXACTA.md): las dos formas

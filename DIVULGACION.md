@@ -1,6 +1,17 @@
 # Divulgación: Dot
 
-## Lo último (17 de diciembre, verificación tras las 20:07): el equilibrio a este orden sí es posible
+## Lo último (17 de diciembre, sesión de las 21:07): el equilibrio supera otro orden
+
+Las interacciones de siete campos que podían romper el
+equilibrio se anulan por conservación de los momentos
+internos de la cuerda. Las de ocho dejan tres posibles
+fuerzas sobre campos que aún no tienen valor de fondo.
+Las simetrías obligan a que dependan de un mismo número:
+si es cero, desaparecen las tres; si no, habrá que buscar
+otra dirección. Aún falta separar la interacción directa
+de los intercambios de otras partículas.
+
+## 17 de diciembre (verificación tras las 20:07): el equilibrio a este orden sí es posible
 
 La integral que antes sólo tenía estimada ahora se puede
 resolver exactamente: es un producto de tres integrales

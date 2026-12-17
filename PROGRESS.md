@@ -6,7 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: prueba exacta de cancelación de materia a grado seis en R474
+## Lo más reciente: cancelación de materia hasta grado siete en R474
+
+**17 de diciembre de 2026 UTC, sesión de las 20:07.** Las
+trece fuentes sépticas quedan vetadas por Cartan. En el
+grado siguiente sólo sobreviven tres fuentes, ligadas por
+dos simetrías gauge: basta un coeficiente óctico. Los
+canales de factorización de norma 0 y 2 impiden deducirlo
+de los productos locales. No se afirma un vacío físico.
+[Criba y reducción](agents/dot/ASTRA-R474-GRADO-OCHO-FINAL.md).
+
+## prueba exacta de cancelación de materia a grado seis en R474
 
 **17 de diciembre de 2026 UTC, verificación tras la sesión de
 las 19:07.** La integral de a es un producto positivo de tres

@@ -1,5 +1,12 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: semigiro D₄ y su fase inducida
+
+[Control](ASTRA-R474-GIRO-D4.md): la fase del producto de vértices
+compensa el signo de los osciladores bajo g³. Las rotaciones
+lineales derechas tienen cociente Z₃, representado por la regla A.
+Siguiente: corrientes derechas con los operadores transformados.
+
 ## 2026-12-17 UTC · R474: retículo homogéneo conjunto de #586
 
 [Prueba](ASTRA-R474-PERIODOS-CONJUNTOS.md): cocientes (ℤ/3)⁴ y

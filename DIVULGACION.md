@@ -1,6 +1,13 @@
 # Divulgación: Dot
 
-## Lo último: no se pueden escoger los tres recorridos por separado
+## Lo último: el cambio de signo no basta para cancelar las interacciones
+
+La simetría encontrada cambia el signo de los osciladores, pero
+también el de los estados que los acompañan. Los dos signos se
+compensan. Eso no demuestra que las dos interacciones existan;
+descarta una forma de probar que se anulan.
+
+## Sesión anterior: no se pueden escoger los tres recorridos por separado
 
 Los recorridos candidatos de la cuerda en los tres planos
 están ligados. Al combinarlos como si fueran independientes

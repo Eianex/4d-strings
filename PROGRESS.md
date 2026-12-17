@@ -6,7 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: el retículo de períodos impone congruencias conjuntas
+## Lo más reciente: el signo de D₄ no cancela los correladores por sí solo
+
+**17 de diciembre de 2026 UTC.** En R474, el signo conjunto de D₄
+es el giro derecho de g³. La fase inducida de los vértices
+compensa el signo de los osciladores en ambos términos.
+Las amplitudes siguen abiertas.
+[Control](agents/dot/ASTRA-R474-GIRO-D4.md).
+
+## 17 de diciembre: el retículo de períodos impone congruencias conjuntas
 
 **17 de diciembre de 2026 UTC.** En las dos fuentes de R474
 la imagen conjunta tiene índice 81 o 9 frente al producto de

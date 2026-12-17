@@ -4,6 +4,67 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (trigésima octava entrada) · Núcleo, parte 66: qué exige de verdad la regla del 4
+
+**Qué se hizo.** Seguimos la recomendación de la revisión de Astra y separamos tres preguntas:
+- qué necesita R134 del generador global;
+- qué se añadió al exigir 6A punto por punto;
+- si hace falta un marco común.
+
+**Qué salió.**
+- **R134 solo necesita un marco del generador único θ̂ de la red de Narain:** forma izquierda interna 2²3²6² y P1 con fase trivial. No dice nada de los 12 giros locales. Esos giros son conjugados de θ̂ dentro de la teoría de Narain, así que no hay que imponer un marco común. *Argumento físico, con identidades comprobadas por código.*
+- **El filtro local de la parte 57 solo es necesario en marcos que no mezclan geometría y gauge** (R1011). En ellos los 12 desplazamientos se mueven con el mismo elemento de Weyl. *El paso de redes está en Lean.*
+- **La prueba de paridad de la parte 61 (R960) no es suficiente:** sin líneas de Wilson solo V* es 6A, pero 5 clases pasan R960. *Comprobado por código, exacto.*
+- **Nueva prueba necesaria, R960*:** la transformada S de la identidad de R960 obliga a que det K = 15552/N₀², donde N₀ es el número de estados fundamentales torcidos. Separa los testigos 12/12 de los 6/12. *Código exacto; la aritmética está en Lean.*
+- **Recorrido:**
+  - 296 de los 6998 modelos de R960 pasan R960*;
+  - 80 de los 82 modelos 12/12 sobreviven, y 76 de ellos tienen un marco explícito;
+  - 216 solo podrían ser 6A en un marco que mezcle geometría y gauge;
+  - **los 60 modelos de índice 3 fallan R960*.**
+
+  Los 296 tienen como mucho 2 familias, así que R966 se refuerza.
+
+**Qué significa.** La regla del 4 está mejor definida. La vía 3-3-1 en esos 60 modelos (parte 67, en marcha) pierde base, porque esos modelos no pasan la prueba nueva. Quedan abiertos los 216 modelos en marcos mixtos.
+
+**Registro:** R1010–R1016. Lean: `FourDStrings.LocalGlobalFrame`.
+
+## 17 de diciembre de 2026 (trigésima séptima entrada) · Núcleo, parte 64: auditoría de filtros; qué descarte es experimento y cuál suposición
+
+**Qué se hizo.** Por petición del dueño, clasificamos los 17 filtros usados en los recorridos en cinco grupos: experimento, mixto, consistencia, suposición y marco D = 4. Luego repetimos los recorridos sin los filtros que son solo suposiciones.
+
+**Qué salió.**
+- **Experimento (6):**
+  - al menos 3 familias;
+  - 3 familias quirales netas: una cuarta familia secuencial está excluida por los ritmos del Higgs (1204.1252, 1207.0438);
+  - nada de exóticos quirales bajo el Modelo Estándar;
+  - la desintegración del protón;
+  - nada de SU(5) sin romper;
+  - nada de hipercarga anómala.
+- **Mixto (1):** las cargas fraccionarias quirales están excluidas por experimento, pero si son vectoriales y pesadas es solo una suposición.
+- **Consistencia (1):** invariancia modular, anomalías y coincidencia de niveles.
+- **Suposición (7):**
+  - la ventana de k_Y;
+  - la ventana R730;
+  - la unificación solo con contenido SM o MSSM;
+  - solo nivel 1;
+  - la hipercarga solo tipo SU(5);
+  - el ajuste fino;
+  - no exigir SUSY de supercompañeros.
+- **Marco (2):** 6A y P1.
+- **La ventana de k_Y no era la razón real de ningún descarte.** Sin ella, k_Y depende de los estados ligeros. Con quarks vectoriales a ≥ 2 TeV puede ir de 1,0 a 3,1, y con octetes y tripletes de SU(2) hasta 14 (*código, un lazo*). Al quitarla no se reabre nada en la hipercarga más barata de cada modelo: o no hay hipercarga de tres familias, o aparecen cargas fraccionarias quirales sin masa, que están excluidas por experimento.
+- **Los recorridos repetidos confirman que los descartes se apoyan en experimento:**
+  - el censo E8×E8;
+  - los puntos SU(5);
+  - los modelos 6A de la parte 57;
+  - los 1281 modelos con 4, 6 u 8 familias.
+
+  Las casi-soluciones leídas como "SU(5) invertida" dan tres familias completas, pero con 25–39 tipos de exóticos fraccionarios.
+- **La única reapertura real es P47.** Se descartó por ajuste fino y por estar fuera de 6A, no por experimento. Para ser nuestro mundo, las piezas de color y SU(2) de su 24 tendrían que pesar unos pocos TeV, algo que el LHC podría ver.
+
+**Advertencias.** Solo se probó la hipercarga de tres familias más barata de cada modelo. Además, 62 lecturas del censo y 8 modelos de la parte 57 se quedaron sin resolver por límite de tiempo.
+
+**Registro:** R990–R997.
+
 ## 17 de diciembre de 2026 (trigésima sexta entrada) · Núcleo, parte 65: en P47, el top pesado y el Higgs ligero no caben en el mismo vacío
 
 **Qué se hizo.** Seguimos la recomendación de la revisión de Astra. Construimos las matrices de masa completas de P47 en su mejor vacío plano, V16:

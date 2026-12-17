@@ -9661,7 +9661,8 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1140", "R1131"]
 assumptions = ["shift-frame engine of front_a3 (exact input)", "level matching V^2 in Z/3 as in R1131 (checked by closure for every model)"]
-evidence = ["src/strings4d/front_a5.py", "tests/test_front_a5.py::test_r1141_family_s_diagonal", "tests/test_front_a5.py::test_r1141_family_s_d4_and_closure", "notes/front-a-5.md"]
+evidence = ["src/strings4d/front_a5.py", "tests/test_front_a5.py::test_r1141_family_s_diagonal", "notes/front-a-5.md"]
+slow_evidence = ["tests/test_front_a5.py::test_r1141_family_s_d4_and_closure"]
 
 [[result]]
 id = "R1142"
@@ -9683,7 +9684,8 @@ status = "numerical"
 state = "active"
 date = "2026-12-17"
 depends_on = ["R1141"]
-evidence = ["tests/test_front_a5.py::test_r1143_three_quark_doublets", "notes/front-a-5.md"]
+evidence = ["notes/front-a-5.md"]
+slow_evidence = ["tests/test_front_a5.py::test_r1143_three_quark_doublets"]
 
 [[result]]
 id = "R1144"
@@ -9695,7 +9697,8 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1143"]
 assumptions = ["Y commutes with every unbroken non-abelian factor (no breaking of hidden groups)"]
-evidence = ["tests/test_front_a5.py::test_r1144_hypercharge_model_b", "notes/front-a-5.md"]
+evidence = ["notes/front-a-5.md"]
+slow_evidence = ["tests/test_front_a5.py::test_r1144_hypercharge_model_b"]
 
 [[result]]
 id = "R1145"
@@ -9707,7 +9710,8 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1144"]
 assumptions = ["the absence of a complete reading with k_Y < 25/3 is a conjecture (lepton search keeps the first consistent pairing)"]
-evidence = ["tests/test_front_a5.py::test_r1144_hypercharge_model_b", "lean:FourDStrings.FrontA5.model_b_numbers", "notes/front-a-5.md"]
+evidence = ["lean:FourDStrings.FrontA5.model_b_numbers", "notes/front-a-5.md"]
+slow_evidence = ["tests/test_front_a5.py::test_r1144_hypercharge_model_b"]
 
 [[result]]
 id = "R1146"
@@ -9718,7 +9722,8 @@ status = "numerical"
 state = "active"
 date = "2026-12-17"
 depends_on = ["R1130"]
-evidence = ["tests/test_front_a5.py::test_r1146_weyl_lifts_never_level_matched", "tests/test_front_a5.py::test_r1146_weyl_family_empty", "lean:FourDStrings.FrontA5.weyl_lifts_not_level_matched", "notes/front-a-5.md"]
+evidence = ["tests/test_front_a5.py::test_r1146_weyl_lifts_never_level_matched", "lean:FourDStrings.FrontA5.weyl_lifts_not_level_matched", "notes/front-a-5.md"]
+slow_evidence = ["tests/test_front_a5.py::test_r1146_weyl_family_empty"]
 
 [[result]]
 id = "R1147"

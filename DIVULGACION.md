@@ -1,6 +1,19 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, trigésima tercera entrada): las cargas "encerradas" tampoco salvan este camino
+## Lo último (17 de diciembre, trigésima cuarta entrada): la "rendija" de P47 existe, pero es demasiado estrecha
+
+**El contexto.** P47 es nuestro modelo más parecido al mundo real: contiene nuestras tres familias y da bien la masa del quark top. Su problema es una partícula pesada que se queda sin masa. La protege una simetría que actúa como un candado. La pregunta era si unas partículas "ocultas", que sienten una fuerza que nosotros no vemos (como un color extra), podían abrir ese candado.
+
+**Qué hemos hecho.** Hemos buscado la interacción más sencilla, la que junta menos partículas, capaz de romper la simetría. Hacerla bien exige que las partículas ocultas se combinen de forma "neutra" para esa fuerza oculta, igual que tres quarks forman un protón sin color neto.
+
+**Qué sale.**
+- **El candado se puede abrir,** pero solo con una interacción de 13 partículas a la vez. La sospecha anterior, de 10, no cumplía esa neutralidad. *Demostrado con código.*
+- **Cada vez que esa interacción está presente, hay otra que respeta la simetría y es muchísimo más fuerte** (unas diez potencias). El efecto queda tapado. *Lo de "contiene" está demostrado; lo de "más fuerte" es un argumento físico.*
+- **Aunque se forzara, la partícula pesada tendría una masa entre 400 y 100 000 veces menor que la necesaria.**
+
+**Qué significa.** El problema de P47 es de fondo, no un detalle. Lo siguiente es comprobar si P47 da a la vez un quark top pesado y un Higgs ligero en el mismo vacío, con las cuentas de masas completas.
+
+## 17 de diciembre (trigésima tercera entrada): las cargas "encerradas" tampoco salvan este camino
 
 **El contexto.** Las partículas con cargas fraccionarias, como 1/3 o 1/6 de la del electrón, nunca se han visto sueltas en la naturaleza. Los quarks sí tienen cargas de 1/3 y 2/3, pero siempre van encerrados dentro de protones y neutrones. Un teorema anterior nuestro (R730) dejaba una puerta abierta: algunos modelos con cargas raras serían aceptables si una fuerza "oculta" encerrara esas cargas, igual que la fuerza fuerte encierra los quarks.
 

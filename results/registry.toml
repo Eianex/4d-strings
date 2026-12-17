@@ -6327,7 +6327,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-17"
 depends_on = ["R800"]
-assumptions = ["as R800", "first consistent frame per class (core-32 rule) for c87 and c101"]
+assumptions = ["as R800", "first consistent frame per class (core-32 rule) for c87 and c101", "c88, c89: every candidate fails integrality (no use of the level constant); c70: 223 of 288 candidates excluded by the level constant alone (needs 6 E_R = 0 mod 1, R800)"]
 evidence = ["notes/core-45.md", "tests/data/core45.json", "tests/test_core_fortyfive.py::test_r800_control_and_r801_classes", "tests/test_core_fortyfive.py::test_r801_c87"]
 
 [[result]]

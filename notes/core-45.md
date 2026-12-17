@@ -111,7 +111,7 @@ estas clases el levantamiento estándar tiene orden 6, así que no aparece ning�
 |---|---|---|---|---|---|
 | c88 | D4 + A5 + D7 | 24 | 36 → 4 | 96 | ninguno consistente (todos fallan la integridad: proyecciones 1/2, 1/6, …) |
 | c89 | D4 + A5 + D7 | 24 | 36 → 4 | 96 | ninguno consistente (igual) |
-| c70 | A2 + A5 + D7 | 8 | 1296 → 36 | 288 | ninguno consistente y ajustado en nivel: 11 marcos pasan las comprobaciones de core-32 pero con el sector θ vacío y constante de nivel 1/2 o 5/6 |
+| c70 | A2 + A5 + D7 | 8 | 1296 → 36 | 288 | ninguno consistente y ajustado en nivel: 11 marcos pasan las comprobaciones de core-32 pero con el sector θ vacío y constante de nivel 1/2 o 5/6. 223 candidatos se descartaron solo por la constante ≠ 0 (sin calcular trazas): esta fila depende de que 6E_R ≡ 0 |
 | c101 | A5 + D10 | 4 | 432 → 12 | 48 | **4 consistentes**: (2, 6) y (3, 6) con todos los sectores poblados (104 / 64 / 32 / 96 / 58, constante 0); (2, 9) y (3, 9) con θ vacío y constante 1/2 (no ajustados) |
 | c87 | A1³ + A2² + D4 + D7 | 288 | 36 → 4 | 1152 | **consistente** en el sexto candidato, (1, 0): la clase exterior intercambia dos patas de D4 (nodos 16 ↔ 17); sectores 66 / 64 / 32 / 128 / 58, constante 0. Paramos en el primero (regla de core-32) |
 | c96 (control) | D4 + D13 | 12 | 6 → 2 | 24 | 12 consistentes, todos con los sectores de core-39 (150 / 64 / 32 / 128 / 58) |
@@ -119,7 +119,9 @@ estas clases el levantamiento estándar tiene orden 6, así que no aparece ning�
 **La prueba de agotamiento.** Para c70, c88 y c89, la lista de candidatos es completa por
 construcción: contiene todas las clases exteriores con Φ entera y todos los b (mód. 12) que
 cumplen las raíces y el orden 6. Cualquier marco consistente tendría que estar en ella. Los hemos
-probado **todos**, y ninguno da a la vez proyecciones enteras y ajuste de nivel. Por tanto, dentro de
+probado **todos**, y ninguno da a la vez proyecciones enteras y ajuste de nivel (en c88 y c89 sin
+usar la constante de nivel: todos fallan ya la integridad; en c70, 223 de los 288 se descartan
+por la constante). Por tanto, dentro de
 la construcción de core-17 (ι ajustada por las componentes de B1), estas tres clases **no dan un
 orbifold consistente**. No es que falte cálculo: no hay espectro que calcular.
 

@@ -6885,3 +6885,75 @@ date = "2026-12-17"
 depends_on = ["R871", "R872", "R873", "R874", "R842", "R845"]
 assumptions = ["no spacetime SUSY (owner direction); worldsheet SUSY kept", "fragment masses free parameters", "Q mixing with the third generation not computed"]
 evidence = ["notes/core-52.md", "tests/test_core_fiftytwo.py"]
+
+[[result]]
+id = "R880"
+title = "Mixing of a light vector-like Q with the families in P47: in the core-48 vacua V9 and V12 the allowed 10 x 10b mass entries connect all three 10 (#54, #55, #56) and all six 10b (#14, #24, #34, #47, #48, #61) into ONE class, so every symmetry left unbroken by the vacuum gives them the same charge and no parity can make a light Q odd while the families are even; the Q-type components of the theta^3 10b #47, #48 carry the renormalisable top coupling theta^3 theta^3 U2 (coefficient g) and the other up-type entries with H = U2 #4 appear at order 9 in V12 (theta 10b x theta^3 10b) and 11 in V9 (theta 10b x theta 10b, theta 10b x #61), searched with up to 4 singlet vevs. A light Q therefore mixes with the third family through Q H u^c (the 'up-type doublet' pattern T -> tZ, tH; B -> tW), with an effective Yukawa between ~g and ~eps^6-eps^8; even 1e-6 gives c tau ~ 7 micrometres at 1.5 TeV (displaced only below y_eff ~ 8e-8): decays are prompt and it is NOT collider-stable"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R830", "R832", "R834", "R874"]
+assumptions = ["selection rules of core-48 (gauge, Z6, H-momentum, gamma, space group) with vev monomials up to 4 (V12) or 6 (V9) singlets", "generic complex coefficients (the top coupling g 1 in the o/n copies is bilinear, so a unitary rotation does not remove the Q-top entry)", "decay width Gamma ~ y_eff^2 m_Q / 16 pi is an order-of-magnitude estimate"]
+evidence = ["src/strings4d/core_fiftythree.py::connectivity", "src/strings4d/core_fiftythree.py::up_yukawa_orders", "tests/test_core_fiftythree.py::test_r880_light_q_cannot_be_odd_and_mixes_with_the_top", "notes/core-53.md"]
+
+[[result]]
+id = "R881"
+title = "The selection rules of P47 are blind to the Standard Model components of an SU(5)_2 multiplet: for all 18 pairs 10 x 10b and all 460 pairs 5 x 5b, splitting the external weight as sum_i c_i x_i (Phi weights) + r, the remainder r and the Phi/Phibar counts are identical for every component (exact arithmetic), and the other rules only see the fields. Consequently any symmetry left unbroken by <Phi_ii> != 0 (abelian remnants, Z6, space group, the plane-2 R symmetry) multiplies the Q Qbar, U Ubar and E Ebar (D Dbar and L Lbar) mass terms by the same phase; checked entry by entry in the minimal vacuum, V9 and V12 (same lowest order and same lowest structures). The plane-2 R symmetry does protect: in the minimal vacuum the three 10 + 10b are massless to all orders, but whole, never Q alone"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R830", "R831", "R833", "R860"]
+assumptions = ["all five diagonal Phi vevs non-zero (24 direction with v3, v2 != 0)", "vev monomials up to 4 (minimal, V12) or 6 (V9) singlets for the entry-by-entry check; the weight argument holds at every order"]
+evidence = ["src/strings4d/core_fiftythree.py::blind_check", "src/strings4d/core_fiftythree.py::component_mass_orders", "tests/test_core_fiftythree.py::test_r881_selection_rules_are_component_blind", "notes/core-53.md"]
+
+[[result]]
+id = "R882"
+title = "Lowest-order masses of the 10 + 10b components in the core-48 vacua: V12, Q = U = E at order 6 (entries 54-47, 54-48, 55/56-14, 24, 34, 61; only 54-61 at order 8 carries Phi Phi), V9, Q = U = E at order 8 (only 54-14 and 54-34 carry Phi Phi). The Phi-free entries alone have full rank 3, so no choice of the flat modulus v2/v3 makes a 10 direction massless for Q only; the components split only at relative order |v|^2 (Phi_i Phibar_i insertions) or through the Phi-carrying entries. Natural scale m_Q ~ m_U ~ m_E ~ eps^4 M_s = 5e13-4e15 GeV (V12) or eps^6 M_s = 5e11-4e14 GeV (V9) for eps = 0.1-0.3, M_s = 5e17 GeV; a Q at 1.5-300 TeV needs a cancellation of 4e-13 to 6e-7 with U and E kept heavy"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R832", "R881"]
+assumptions = ["mass orders and ranks: numerical (selection rules, maximum matching with generic coefficients)", "scales: coefficients of size 1, m ~ eps^(order - 2) M_s (heuristic)"]
+evidence = ["src/strings4d/core_fiftythree.py::q_null_vector_possible", "src/strings4d/core_fiftythree.py::natural_mass", "tests/test_core_fiftythree.py::test_r882_no_v2_over_v3_tuning_makes_q_light", "notes/core-53.md"]
+
+[[result]]
+id = "R883"
+title = "Partner fragments of core-52 in P47: D = (3,1,-1/3) has exactly the mass structure of L (R881, as R833), so a light D is a second independent tuning; the 24 fermions are protected by the plane-2 R symmetry (massless in every term-by-term flat vacuum, R831/R866) but always come as octet G plus triplet T, with m_G/m_T = a3/a2 (R861). Two loops: Q at 1.5 TeV plus G and T at equal masses misses by >= 5 % for any mass up to 1e14 GeV; an exact fit needs m_T/m_G ~ 1e5-1e6 (v3 << v2) and pushes M_X to 4e17-2e18 GeV, at or above M_string; the multiplet the R symmetry protects whole, a full 10 + 10b at 1.5 TeV, misses by 58 %"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R831", "R861", "R866", "R872", "R881"]
+assumptions = ["two-loop running of core_fiftytwo (step thresholds, vector-like Yukawas neglected)", "adjoint masses from R-breaking terms only (order >= 10-11)"]
+evidence = ["src/strings4d/core_fiftythree.py::adjoint_partner_fit", "tests/test_core_fiftythree.py::test_r883_partner_fragments", "notes/core-53.md"]
+
+[[result]]
+id = "R884"
+title = "Collider signature of a light Q in P47: because it mixes (R880), the relevant limits are the prompt pair-production searches for a (T,B) doublet decaying to the third family (R874: T > 1.48 TeV and B > 1.49 TeV for any third-generation decay, CMS arXiv:2209.07327 and arXiv:2405.17605; HL-LHC exclusion ~1.75 TeV), not the heavy-stable-charged-particle searches (ATLAS full Run 2, arXiv:2205.06013, read: gluino R-hadrons excluded below 2.27 TeV for 20 ns, no stop or vector-like-quark interpretation). Expected pattern with the H_u coupling dominant: B(T -> tZ) ~ B(T -> tH) ~ 1/2, B(B -> tW) ~ 1; a down-type admixture (b H_d Q) or light-family mixing cannot be excluded by the rules"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "literature"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R874", "R880"]
+assumptions = ["branching pattern from the H_u Yukawa dominance is heuristic", "no CMS full-Run-2 HSCP stop/VLQ number was read"]
+evidence = ["arXiv:2205.06013", "arXiv:2209.07327", "arXiv:2405.17605", "notes/core-53.md"]
+
+[[result]]
+id = "R885"
+title = "Verdict core-53: P47 does not naturally produce a light vector-like Q. No selection rule or unbroken symmetry of P47 separates Q from U and E (R881); the one symmetry that protects (the plane-2 R symmetry) protects whole 10 + 10b pairs, which do not help unification. In the vacua with heavy pairs (V9, V12) Q, U, E all sit at 5e11-4e15 GeV and a 1.5-300 TeV Q is a 1e-6 to 1e-12 tuning; its partner needs a second tuning (D) or an unnatural v3 << v2 split with M_X >= M_string (G + T). If nevertheless light, Q mixes with the top and decays promptly (T -> tZ, tH; B -> tW), so the standard LHC vector-like-quark searches apply: excluded below ~1.5 TeV, HL-LHC to ~1.75 TeV"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R880", "R881", "R882", "R883", "R884", "R875"]
+assumptions = ["no spacetime SUSY (owner direction), worldsheet SUSY kept", "core-48 vacua V9, V12 and the minimal vacuum; other vacua not scanned", "naturalness judged by coefficients of size 1"]
+evidence = ["notes/core-53.md", "tests/test_core_fiftythree.py"]

@@ -6736,11 +6736,13 @@ title = "Explicit superpotential of P47 (singlets + Phi, Phibar): no allowed pur
 owner = "opus-5.5-high"
 claim_issue = 130
 status = "numerical"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R830", "R832"]
 assumptions = ["selection rules of core_fortyeight.rules_ok (gauge, Z6, H-momentum 'H', gamma, space group)", "det Phi terms ignored (first at order 11, core-48)", "degree 10 checked only for terms with six or more theta singlets"]
 evidence = ["notes/core-51.md", "src/strings4d/core_fiftyone.py", "tests/test_core_fiftyone.py::test_r860_catalogue_and_plane2_r_symmetry"]
+superseded_by = "R932"
+reason = "catalogue computed with the repository H rule, which violates twist invariance (R930); with the literature rules P47 has degree-4 terms (theta^3 theta^3 ... with gamma terms) but R_2 still sums to exactly 1 on every term through degree 7 (R932)"
 
 [[result]]
 id = "R861"
@@ -6753,6 +6755,7 @@ date = "2026-12-17"
 depends_on = ["R860"]
 assumptions = ["diagonal vevs with |phi_i| = |phibar_i| (D-flat)", "multi-trace terms included (p1^2, p1 p2, p1^3) with independent coefficients", "det Phi x M_6 also enters at order 11 and is not included"]
 evidence = ["src/strings4d/core_fiftyone.py::phi_sector_groebner", "tests/test_core_fiftyone.py::test_r861_phi_sector_needs_cubic_traces"]
+survives = [{ id = "R860", why = "with the literature rules the lowest pure-vev M of P47 has degree 4 instead of 5 and R_2 stays exact through degree 7 (R932): Q is still linear up to order 9 and the SU(3) x SU(2) x U(1) direction still needs Tr(Phi Phibar)^3 x M, now at order >= 10", evidence = "tests/test_core_fiftyeight.py::test_r932_census" }]
 
 [[result]]
 id = "R862"
@@ -6777,6 +6780,7 @@ date = "2026-12-17"
 depends_on = ["R860", "R861"]
 assumptions = ["generic O(1) complex coefficients (seeded random)", "singlet degree <= 7 in the numerical search, Phi dressings p <= 3", "hidden-triplet search not exhaustive", "Nelson-Seiberg, hep-ph/9309299 (literature)"]
 evidence = ["src/strings4d/core_fiftyone.py::r_symmetry", "src/strings4d/core_fiftyone.py::gale_screen", "src/strings4d/core_fiftyone.py::solve", "tests/test_core_fiftyone.py::test_r863_solver_and_nelson_seiberg_obstruction"]
+survives = [{ id = "R860", why = "the exact R_2 symmetry it uses holds with the literature rules through degree 7 (R932), the degree of its numerical search", evidence = "tests/test_core_fiftyeight.py::test_r932_census" }]
 
 [[result]]
 id = "R864"
@@ -6813,6 +6817,7 @@ date = "2026-12-17"
 depends_on = ["R860", "R861", "R862", "R863", "R864", "R865", "R835"]
 assumptions = ["generic coefficients (no tuning)", "vevs <= ~0.3 M_string for control", "spacetime SUSY not required by the owner; the non-SUSY outcome is in R865"]
 evidence = ["notes/core-51.md", "tests/test_core_fiftyone.py"]
+survives = [{ id = "R860", why = "its no-go rests on the exact R_2 symmetry, which holds with the literature rules through degree 7 (R932)", evidence = "tests/test_core_fiftyeight.py::test_r932_census" }]
 
 [[result]]
 id = "R870"
@@ -6909,6 +6914,7 @@ date = "2026-12-17"
 depends_on = ["R830", "R831", "R833", "R860"]
 assumptions = ["all five diagonal Phi vevs non-zero (24 direction with v3, v2 != 0)", "vev monomials up to 4 (minimal, V12) or 6 (V9) singlets for the entry-by-entry check; the weight argument holds at every order"]
 evidence = ["src/strings4d/core_fiftythree.py::blind_check", "src/strings4d/core_fiftythree.py::component_mass_orders", "tests/test_core_fiftythree.py::test_r881_selection_rules_are_component_blind", "notes/core-53.md"]
+survives = [{ id = "R860", why = "the blindness argument uses only weights and field identities (independent of the H-momentum rule); the R_2 protection it quotes holds with the literature rules through degree 7 (R932)", evidence = "tests/test_core_fiftyeight.py::test_r932_census" }]
 
 [[result]]
 id = "R882"
@@ -7189,11 +7195,13 @@ title = "Plane-2 R-charge census of P50a and P50b (core-51 plane2_r_sums general
 owner = "opus-5.5-high"
 claim_issue = 130
 status = "numerical"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R854", "R860"]
 assumptions = ["selection rules of core_fortyeight.rules_ok (gauge, Z6, H-momentum H or R variant, gamma, space group)", "representatives: first core50_scan.json hit of each fingerprint"]
 evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py::test_r900_fields_and_r_census", "src/strings4d/core_fiftyfive.py"]
+superseded_by = "R932"
+reason = "census with the repository H / R rules; the literature rules (R930) change it: P50a breaks R at degree 5, P50b keeps it through 6 (R932)"
 
 [[result]]
 id = "R901"
@@ -7206,6 +7214,7 @@ date = "2026-12-17"
 depends_on = ["R855", "R900"]
 assumptions = ["mass terms with det Phi / det Phibar included (lam = -1, 0, 1)", "orders of the selection rules only, no coefficients"]
 evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py::test_r901_minimal_vacuum"]
+survives = [{ id = "R900", why = "the minimal vacuum stays flat and its mass ranks are unchanged with the literature rules (R935)", evidence = "tests/test_core_fiftyeight.py::test_r935_va_and_minimal_vacuum" }]
 
 [[result]]
 id = "R902"
@@ -7213,11 +7222,13 @@ title = "Term-by-term vacua by MILP (Cartan D-flat with FI, term-by-term F-flat 
 owner = "opus-5.5-high"
 claim_issue = 130
 status = "numerical"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R900", "R901", "R832"]
 assumptions = ["catalogue up to degree 7 (V_a fails at 8)", "mass terms with up to 4 singlets, order <= 8", "MILP time limit 300 s (optimal status reached)"]
 evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py::test_r902_vacuum_Va_all_pairs_massive", "tests/data/core55.json"]
+superseded_by = "R935"
+reason = "V_a is not F-flat with the literature rules (87 linear F_X terms from degree 3, R935)"
 
 [[result]]
 id = "R903"
@@ -7225,11 +7236,13 @@ title = "F- and D-flat vacua by cancellation between terms exist in P50a and P50
 owner = "opus-5.5-high"
 claim_issue = 130
 status = "numerical"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R900", "R863"]
 assumptions = ["generic O(1) coefficients (seed 0)", "eps_FI = |S0| = 0.2", "random supports: not exhaustive"]
 evidence = ["notes/core-55.md", "scripts/core55_search.py", "tests/test_core_fiftyfive.py::test_r903_r904_cancellation_vacuum_and_phi_sector", "tests/test_core_fiftyfive.py::test_r903_stored_searches"]
+superseded_by = "R933"
+reason = "the supports were found with the H rule; under the literature rules all of them are R-symmetric or have coloops (R933)"
 
 [[result]]
 id = "R904"
@@ -7237,11 +7250,13 @@ title = "Phi sector at the cancellation vacua: since most allowed singlet monomi
 owner = "opus-5.5-high"
 claim_issue = 130
 status = "numerical"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R903", "R861", "R862"]
 assumptions = ["as R903", "M_X = sqrt2 g |sqrt A - sqrt B| M_string with g = 0.7, M_string = 5e17 GeV", "masses with up to 3 singlets"]
 evidence = ["notes/core-55.md", "scripts/core55_vacua.py", "tests/data/core55.json", "tests/test_core_fiftyfive.py::test_r903_stored_searches"]
+superseded_by = "R933"
+reason = "built on the R903 vacua, which do not survive the literature rules (R933)"
 
 [[result]]
 id = "R905"
@@ -7249,11 +7264,13 @@ title = "Doublet-triplet and Q vs U, E in P50a/P50b: the selection-rule order pa
 owner = "opus-5.5-high"
 claim_issue = 130
 status = "heuristic"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R902", "R864", "R881"]
 assumptions = ["patterns are code-checked; the codimension count is the generic-coefficient argument of core_fiftyone.hall_surplus"]
 evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py::test_r902_vacuum_Va_all_pairs_massive"]
+superseded_by = "R936"
+reason = "the doublet-triplet count is made in V_a, which is not F-flat under the literature rules (R935); the order patterns were computed with the H rule"
 
 [[result]]
 id = "R906"
@@ -7261,11 +7278,13 @@ title = "Unification for P50a/P50b vacua. SUSY, one loop: a massless adjoint (ev
 owner = "opus-5.5-high"
 claim_issue = 130
 status = "numerical"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R904", "R865", "R872"]
 assumptions = ["one-loop SUSY with SUSY at 1 TeV; two-loop non-SUSY of core_fiftytwo", "complete vector-like multiplets ignored (no one-loop effect on alpha_s)"]
 evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py::test_r906_unification"]
+superseded_by = "R936"
+reason = "the adjoint masses come from the R904 vacua, which do not survive (R933); with no controlled vacuum with a massive adjoint (R936) the R865 numbers for P47 apply"
 
 [[result]]
 id = "R907"
@@ -7273,8 +7292,93 @@ title = "Verdict core-55: P50a removes both structural failures of P47 but has n
 owner = "opus-5.5-high"
 claim_issue = 130
 status = "heuristic"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R900", "R901", "R902", "R903", "R904", "R905", "R906", "R866"]
 assumptions = ["generic O(1) coefficients", "H rule of the repository (strict R rule changes the conclusion)", "vevs <= ~0.3-0.5 M_string counted as controlled", "spacetime SUSY not required by the owner"]
 evidence = ["notes/core-55.md", "tests/test_core_fiftyfive.py"]
+superseded_by = "R936"
+reason = "the verdict rested on the H rule; with the literature rules (R930) see R936"
+
+[[result]]
+id = "R930"
+title = "Coupling selection rules of heterotic T6/Z6-II orbifolds from the literature (read from the arXiv sources): gauge invariance; the space-group rule (KPRZ eq. SGSR); H-momentum conservation sum_a q_sh^i - Nbar_R^i = 1 with Nbar_R^i >= 0, sum_i Nbar_R^i = L - 3 (KPRZ eq. Hmomentum); twist invariance N_L^i - Nbar_L^i - Nbar_R^i = 0 mod N^i (KPRZ eq. twistinvfin); together the R-charge laws sum_a R_a^i = 1 mod N^i per plane, N = (6, 3, 2), R^i = q_sh^i - N_L^i + Nbar_L^i (KPRZ eq. Rconservation; 1301.2322 eq. E:Rfact and the Z6-II paragraph of sec. 3.3.1), with gamma-phase terms R^j -> R^j - N^j gamma(g, theta^(j)) that also carry the Wilson lines (NRRV 1308.3435 eq. Reff; plane 2: gamma(g, theta^(2)) = -k (n3 + n4) gamma(g, e3); plane 3: n5 gamma(g, e5) + n6 gamma(g, e6)); there is no independent gamma rule (1301.2322 Conclusions; NRRV end of sec. 2.3); Rules 4 (same fixed point, mod 6 on A2 planes) and 5 (instanton existence) are extra string rules that effective Kahler couplings can evade (KPRZ sec. 3.4). Z36^R x Z18^R x Z4^R (NRRV eq. ZNR) is only the integer normalisation of the same mod-N^i laws. Compared with the repository: the 'H' rule (Delta_i = +-1, +-2 allowed with >= 3 twisted fields) is too weak (violates twist invariance); the 'R' rule (Delta_i = 0 mod N_i on uncorrected charges plus a separate gamma sum) is too strict; it coincides with the literature on plane 2 only without a plane-2 Wilson line (P47, not P50a/P50b)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "literature"
+state = "active"
+date = "2026-12-17"
+assumptions = ["the SU(3)^3 lattice of the repository: plane-1 (Z6 on A2) and plane-3 (Z2 on A2) gamma analysis of NRRV carried over from G2 and SU(2)^2 (same hexagonal lattice in plane 1; the plane-3 argument only uses the Z2 rotation)", "sign conventions mapped through the invariance condition (repo Phi_h + gamma = 0 has the form of NRRV eq. orbifoldinvariance); sign fixed numerically in R931"]
+evidence = ["arXiv:1107.2137", "arXiv:1301.2322", "arXiv:1308.3435", "notes/core-58.md", "src/strings4d/core_fiftyeight.py"]
+
+[[result]]
+id = "R931"
+title = "The corrected R-charges in the repository conventions: Rc^1 = R^1 - 6 gamma, Rc^2 = R^2 + 3 j gamma(e3) (k = 1, 2, 4, 5, j the plane-2 fixed point), Rc^3 = R^3 - 2 (a5 gamma(e5) + a6 gamma(e6)) (odd k), gamma(e_t) = -(p_sh.W_t - V_g.W_t / 2) mod 1, laws sum Rc^i = 1 mod (6, 3, 2). The signs are fixed by NRRV's consistency identity: sum (Rc^1 + 2 Rc^2 - 3 Rc^3) = 0 mod 6 holds on every gauge- and space-group-allowed singlet monomial (degree <= 5: 1885 in P50a, 744 in P50b, 290 in P47) only with these signs (flipping the plane-1 or plane-2 sign breaks it on 74-1234 monomials). P47 (no plane-2 Wilson line) has no plane-2 correction; in P50a/P50b 37/30 fields have one (plane 1: 31/21/22, plane 3: 28/18/13 fields in P47/P50a/P50b)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R930"]
+assumptions = ["field data of core_fortyeight.fields and core_fortyseven.Model.classes (exact V_g)"]
+evidence = ["src/strings4d/core_fiftyeight.py::corrections", "src/strings4d/core_fiftyeight.py::identity_census", "tests/test_core_fiftyeight.py::test_r931_gamma_corrections_and_signs"]
+
+[[result]]
+id = "R932"
+title = "Plane-2 R-symmetry census with the literature rules (gauge, Z6, space group, corrected R laws, H-momentum; also with Rules 5 and 4+5), singlet superpotential to degree 7. P47: 54/54/1530/702 terms at degrees 4/5/6/7 (degree-4 terms theta theta theta theta^3 now allowed, they need the gamma term); every term has R_2 sum exactly 1: the accidental continuous R-symmetry of R860 survives through degree 7. P50a: 18/121/276/1358/6093 terms at degrees 3-7; no R-charge of any kind exists from degree 5 (residual 0.39; old H rule: from degree 6; old R rule: exact to 7). P50b: 4/28/68/232/1486; exact R-charge through degree 6, broken at degree 7 (residual 0.58; old H: broken at 6). The old H rule lets through 398 (P50a) and 21 (P50b, degree <= 6) terms that violate the corrected R laws; the old R set is contained in the literature set. Supersedes R900"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R930", "R931", "R854"]
+assumptions = ["representatives: first core50_scan.json hit of each fingerprint (as R900)", "singlet vev candidates only (no hidden doublets/triplets)", "Rule 4 and Rule 5 implemented as in KPRZ (no Wilson-line version known); they change no verdict"]
+evidence = ["src/strings4d/core_fiftyeight.py::catalogue", "scripts/core58_census.py", "tests/data/core58.json", "tests/test_core_fiftyeight.py::test_r932_census", "tests/test_core_fiftyeight.py::test_r930_old_h_rule_too_weak_r_rule_too_strict"]
+
+[[result]]
+id = "R933"
+title = "None of the core-55 cancellation vacua (R903-R904) survives the literature rules: of the 11 converged P50a supports, 7 carry an exact R-symmetry on the support and 4 have Gale coloops (catalogue to degree 6 or 7); all 5 P50b supports carry an R-symmetry at degree 6 (at degree 7: R-symmetric or failing the count). With the old H catalogue all 16 pass the same screens. Supersedes R903 and R904"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R932"]
+assumptions = ["screens of scripts/core55_search.py (Gale coloops, single linear F_X, counting, R-symmetry on the support)"]
+evidence = ["scripts/core58_summary.py", "tests/data/core58.json", "tests/test_core_fiftyeight.py::test_r933_core55_vacua_do_not_survive"]
+
+[[result]]
+id = "R934"
+title = "New cancellation-vacuum searches with the literature rules (core-55 method: S0 + unions of 1-4 catalogue terms, 20000 draws, seed 55): P50a, catalogue to degree 5, 6 and 7: no support passes the screens (coloops, single linear F_X, counting; 53 / 3 / 6 R-symmetric); P50b, degree 7 (its R-symmetry is broken only there): 2 pass, 1 converges (normalised residual 1.5e-14) with singlet vevs up to 1.35 M_string and terms of size 2: a cancellation vacuum exists only at string-scale vevs, where the expansion is not controlled"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R932"]
+assumptions = ["random supports, not exhaustive", "generic O(1) coefficients (seed 0), eps_FI = 0.2, singlet sector only (p = 0)"]
+evidence = ["scripts/core58_search.py", "tests/data/core58.json", "tests/test_core_fiftyeight.py::test_r934_searches_with_literature_rules"]
+
+[[result]]
+id = "R935"
+title = "Term-by-term vacua under the literature rules: the P50a vacuum V_a (R902) is no longer F-flat (87 linear F_X terms, the lowest of degree 3); the minimal vacuum S0 + Phi, Phibar stays flat in P47, P50a, P50b (catalogue to degree 7) and its Phi-only mass ranks are unchanged (P50a 7/10, P50b 13/17 5 + 5b pairs, 10 + 10b massless). Supersedes R902"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R932"]
+assumptions = ["mass orders with up to 4 S0 and p <= 2 (core_fiftyfive.pair_orders, rules swapped by core_fiftyeight.use_rules)"]
+evidence = ["src/strings4d/core_fiftyeight.py::minimal_vacuum_orders", "tests/data/core58.json", "tests/test_core_fiftyeight.py::test_r935_va_and_minimal_vacuum"]
+
+[[result]]
+id = "R936"
+title = "Verdict core-58: the repository's H-momentum rule was too weak and its strict R rule too strict; the literature rule (R-charge conservation mod (6, 3, 2) per plane with gamma-phase and Wilson-line terms) gives: P47's no-go stands (exact plane-2 R-symmetry through degree 7, so term-by-term flatness and a massless adjoint at controlled vevs, R860-R863); P50a breaks the R-symmetry already at degree 5, but no cancellation vacuum was found (no support out of 20000 draws passes at degree 5, 6 or 7), the core-55 vacua all fail and V_a is not flat; P50b keeps the R-symmetry through degree 6 and its only cancellation vacuum has vevs ~ M_string. So none of P47, P50a, P50b has a controlled vacuum with a massive adjoint: the core-55 advantages of P50a/P50b came from the wrong rule. Supersedes R907"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R930", "R932", "R933", "R934", "R935", "R863"]
+assumptions = ["random-support searches are not exhaustive (a P50a cancellation vacuum with larger support is not excluded)", "generic O(1) coefficients", "vevs <= ~0.3-0.5 M_string counted as controlled", "Rule 4 with Wilson lines unknown (does not change the census)"]
+evidence = ["notes/core-58.md", "tests/test_core_fiftyeight.py"]

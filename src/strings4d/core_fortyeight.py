@@ -164,6 +164,10 @@ def fields(model: c.Model = P47, d: c.Diagonal | None = None) -> tuple:
 # ------------------------------------------------------------------ selection rules
 
 def h_ok(fs, strong: bool = False) -> bool:
+    """SUPERSEDED (core-58, R930): "H" lets Delta_i = +-1, +-2 through, which violates twist
+    invariance (KPRZ arXiv:1107.2137 eq. twistinvfin); "R" (strong) ignores the gamma-phase
+    terms of the R-charges (arXiv:1301.2322, arXiv:1308.3435). Kept unchanged for the old
+    results; new work: core_fiftyeight.rules_ok_lit."""
     n = len(fs)
     delta = [sum((f.R[i] for f in fs), Fr(0)) - 1 for i in range(3)]
     if any(x.denominator != 1 for x in delta):
@@ -201,6 +205,8 @@ def geometry_ok(fs) -> bool:
 
 
 def rules_ok(fs, rules: str = "H") -> bool:
+    """Old rules (SUPERSEDED by core_fiftyeight.rules_ok_lit, R930): geometry (with a separate
+    gamma-sum rule, not justified by arXiv:1301.2322 / 1308.3435) and h_ok."""
     return geometry_ok(fs) and h_ok(fs, strong=(rules == "R"))
 
 

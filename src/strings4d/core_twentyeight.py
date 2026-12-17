@@ -152,7 +152,8 @@ def anomalous() -> np.ndarray:
 
 def h_rule(ks: list, rbs: list, strong: bool = False) -> bool:
     """H-momentum rule for a superpotential term with sectors ks and H-momenta rbs (Fractions
-    or floats). See the module docstring."""
+    or floats). See the module docstring. SUPERSEDED (core-58, R930): "H" violates twist
+    invariance and "R" omits the gamma-phase terms; see core_fiftyeight.rules_ok_lit."""
     n = len(ks)
     delta = [round(float(sum(r[i] for r in rbs)) - 1, 6) for i in range(3)]
     if any(abs(x - round(x)) > 1e-6 for x in delta):

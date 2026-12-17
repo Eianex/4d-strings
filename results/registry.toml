@@ -5909,3 +5909,58 @@ date = "2026-12-17"
 depends_on = ["R702", "R694"]
 assumptions = ["one Higgs doublet, no light extras below v", "only primes 2 and 3"]
 evidence = ["tests/test_astra_line24.py::test_r704_no_susy", "notes/astra-line24.md"]
+
+[[result]]
+id = "R740"
+title = "Z6-II census completion, spectra: a frame whose projection phase is not a sixth root of unity raised an assertion that stopped core-32's frame loop (9 classes); skipped as an inconsistent frame it gives spectra for c49 (frame (0, 6), as core-29), c65, c67, c69, c73, c96 (0, 4), c99 (0, 5); 42 of the 47 classes core-32 left are built; c107 (no diagram choice gives an integral Phi) and c70, c87, c88, c89, c101 (no consistent frame among the first 40) remain without spectrum"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R620"]
+assumptions = ["core-17 frames, first consistent frame (integer counts, t_A central, no cubic anomaly), one representative plane per class (as R620)", "only primes 2 and 3"]
+evidence = ["notes/core-39.md", "scripts/core39_census.py", "tests/data/core39_census.json", "tests/test_core_thirtynine.py::test_r740_census_complete"]
+
+[[result]]
+id = "R741"
+title = "No three-family hypercharge with k_Y <= 1.7 in the 42 new Z6-II classes: 830 readings (every level-1 colour A2 and su(2)_L root, direct and CP-conjugate); 188 fail the three-u^c filter (or have no u^c triple), and the branch and bound bounded by 1.7 (complete below the bound) finds no three-family flat in the other 642, including the su(6)_1 + so(10)_1 classes c96 and c99 (68 readings, all passing the u^c filter)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R620", "R740"]
+assumptions = ["as R620 (frozen spectra, three families = all five signed indices >= 3)", "the bounded search prunes branches with price > 1.7 + 1e-9 in float64 (PRUNE_TOL 1e-9); any flat found is re-verified in rationals"]
+evidence = ["notes/core-39.md", "tests/data/core39_census.json", "tests/test_core_thirtynine.py::test_r741_nothing_below_five_thirds"]
+
+[[result]]
+id = "R742"
+title = "core-32's 20 capped three-family searches resolved with the bound 1.7 (<= 2e6 nodes, <= 600 s; longest 502 s): 14 have no flat <= 1.7 (all 7 balanced-form ones, colour and su(2)_L in different factors); at c75 (so(7)_1 + sp(6)_1 + su(6)_1) and c83 (so(8)_1 + su(6)_1), colour and su(2)_L inside su(6)_1 (3 + 3 readings), the floor is 5/3 but not attained: at the 5/3 minimiser a conjugate of each SM type also lands on the SM charge and the net content is exactly 2 x (Q + u^c + d^c + L + e^c); that Y is SU(5) (6 leptoquark roots) and quantises every massless weight and every g0 root; three net families need k_Y > 5/3, off the R720 ladder (fractional charges)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R620", "R720", "R740"]
+assumptions = ["as R620", "quantisation audited on massless weights and g0 roots only"]
+evidence = ["notes/core-39.md", "tests/data/core39_census.json", "tests/test_core_thirtynine.py::test_r742_r720_checks"]
+
+[[result]]
+id = "R743"
+title = "R720 audit of every finished floor at its minimiser: floors >= 5/3; quantised (all massless weights and g0 roots) implies on the 5/3 + 4m ladder; every 5/3 has SU(5) leptoquark roots (g0 roots, colour triplet and doublet, |Y.r| = |Y|^2); off-ladder values (47/12 at c58, 13/6 at c79 and c90) leave fractional charges; no reading contradicts R720"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R720", "R741", "R742"]
+assumptions = ["the whole charge lattice is not enumerated at these CFT points: massless weights and g0 roots only", "floors above 1.7 searched for 20 s each (unfinished ones are only known to be > 1.7)"]
+evidence = ["src/strings4d/core_thirtynine.py", "tests/test_core_thirtynine.py::test_r742_r720_checks"]
+
+[[result]]
+id = "R744"
+title = "The computable Z6-II census (78 of the 83 level-1-colour classes: 36 of core-32 + 42 of core-39) has no reading with three net families at k_Y <= 1.7, with or without charge quantisation; the only 5/3 readings (c75, c83) are SU(5)-like with two exact families; the only three-family points within the budget in the project remain the four balanced-form su(6)_1 points of R621 (SU(5), unbreakable by vevs, R622)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R620", "R621", "R622", "R741", "R742"]
+assumptions = ["as R620 (one frame and one representative per class)", "c70, c87, c88, c89, c101, c107 and the balanced point A1 + D4 + E6 + E8 not covered"]
+evidence = ["notes/core-39.md", "tests/data/core39_census.json", "tests/test_core_thirtynine.py::test_r741_nothing_below_five_thirds"]

@@ -114,19 +114,22 @@ def load() -> dict:
 
 
 def summary(d: dict | None = None) -> dict:
-    """Counts of the stored census: readings, filter, floors, and the R720 checks."""
+    """Counts of the stored census (new readings and core-32's capped searches together)."""
     d = d or load()
-    rows = d["rows"]
+    rows = d["rows"] + d["recap"]
     fin = [r for r in rows if r.get("floor3") not in (None, "cap")]
     eq = [r for r in fin if F(r["floor3"]) == F(5, 3)]
-    quant = [r for r in fin if r.get("audit", {}).get("quantised")]
-    return {"classes": len(d["classes"]), "readings": len(rows),
-            "pass_filter": sum(1 for r in rows if r.get("uc") and F(r["uc"]) <= F(17, 10)),
+    quant = [r for r in fin if (r.get("audit") or {}).get("quantised")]
+    return {"classes": len(d["classes"]), "readings": len(d["rows"]),
+            "pass_filter": sum(1 for r in d["rows"] if r.get("uc") and F(r["uc"]) <= F(17, 10)),
             "finished_3fam": len(fin),
-            "capped": sum(1 for r in rows if r.get("floor3") == "cap"),
+            "capped": sum(1 for r in rows if r.get("status") == "cap"),
             "min_floor": min((F(r["floor3"]) for r in fin), default=None),
-            "below_5_3": [r["point"] for r in fin if F(r["floor3"]) < F(5, 3)],
+            "below_5_3": [r.get("point", r.get("key")) for r in fin if F(r["floor3"]) < F(5, 3)],
+            "within_budget": [r.get("point", r.get("key")) for r in fin
+                              if F(r["floor3"]) <= F(17, 10)],
             "at_5_3": len(eq),
             "quantised": len(quant),
-            "quantised_off_ladder": [r["point"] for r in quant if not c37.ladder(F(r["floor3"]))],
-            "at_5_3_su5": all(r.get("audit", {}).get("leptoquark_roots", 0) > 0 for r in eq)}
+            "quantised_off_ladder": [r.get("point", r.get("key")) for r in quant
+                                     if not c37.ladder(F(r["floor3"]))],
+            "at_5_3_su5": all((r.get("audit") or {}).get("leptoquark_roots", 0) > 0 for r in eq)}

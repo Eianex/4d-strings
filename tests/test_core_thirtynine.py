@@ -43,3 +43,19 @@ def test_r742_r720_checks():
             assert not a["quantised"]
         if k == F(5, 3):
             assert a["leptoquark_roots"] > 0
+
+
+def test_r742_su6_readings_two_families():
+    """c75 and c83 (colour and su(2)_L inside su(6)_1): floor 5/3 not attained; at 5/3 the net
+    content is exactly two SM families, every charge quantised, Y the SU(5) hypercharge."""
+    s = m39.summary(D)
+    assert all(r["floor3"] is None or r["floor3"] == "cap" or F(r["floor3"]) > F(17, 10)
+               for r in D["rows"])
+    hits = [r for r in D["recap"] if r["floor3"] not in (None, "cap")]
+    assert sorted(r["key"].split("|")[0] for r in hits) == ["c75"] * 3 + ["c83"] * 3
+    assert sorted(s["within_budget"]) == sorted(r["key"] for r in hits)
+    for r in hits:
+        a = r["audit"]
+        assert r["floor3"] == "5/3" and r["attained"] is False and a["attained"] is False
+        assert a["net"] == {t: 2 for t in ("Q", "u", "d", "L", "e")}
+        assert a["quantised"] and a["leptoquark_roots"] == 12

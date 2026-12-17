@@ -5393,3 +5393,75 @@ date = "2026-12-17"
 depends_on = ["R652", "R653"]
 assumptions = ["as R650-R653"]
 evidence = ["notes/core-33.md"]
+
+[[result]]
+id = "R660"
+title = "R474 has no FI term: the anomalous vector of the full net chiral spectrum is exactly zero, so Tr Q_A = 0 and xi = 0; the D-terms do not fix the vev scale. dot's 28-vev support: Cartan weight matrix of rank 12, D-flat cone of dimension 16 (scale included)"
+owner = "opus-5.5-high"
+claim_issue = 582
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R474", "R572", "R650"]
+assumptions = ["tree-level canonical D-terms; root D-terms vanish on the support (dot's certificate)"]
+evidence = ["notes/core-34.md", "scripts/core34_r474.py", "tests/test_core_thirtyfour.py::test_r660_no_fi_term_and_sixteen_flat_directions", "tests/test_core_thirtyfour.py::test_r660_r_rule_port_agrees_with_z6ii_flat"]
+
+[[result]]
+id = "R661"
+title = "R474 half-charge masses with individual vevs: all allowed vev batches up to 8 insertions (941 entries, 6197 batches; reproduce core-33); for any distribution X = -log|det(M_frac/M)| >= 154 log(1/v_max), so the split-MSSM fit needs v_max >= 0.85 (1 TeV floor) or 0.71 (M_Z floor): the core-33 eps bounds the largest vev"
+owner = "opus-5.5-high"
+claim_issue = 582
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R650", "R651", "R652"]
+assumptions = ["as R650-R652: one loop, R rules necessary not sufficient, hidden contractions unchecked, |c| ~ 1"]
+evidence = ["notes/core-34.md", "tests/test_core_thirtyfour.py::test_r661_batches_reproduce_core33_and_common_cost"]
+
+[[result]]
+id = "R662"
+title = "R474 with individual D-flat vevs (tropical determinant over all batches): dot's shape needs v_max >= 0.934 (1 TeV) / 0.868 (M_Z); 400 LP vertices of the 16-dim cone need min 0.912 / 0.818; with v_max <= 0.5, X >= 147: R474 excluded under the core-33 assumptions unless the largest vev is of order M_string"
+owner = "opus-5.5-high"
+claim_issue = 582
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R660", "R661"]
+assumptions = ["as R661", "the cone is sampled (400 vertices), not swept; the general bound of R661 holds everywhere"]
+evidence = ["notes/core-34.md", "tests/test_core_thirtyfour.py::test_r662_individual_vevs_need_order_one_largest_vev"]
+
+[[result]]
+id = "R663"
+title = "Vev scale at R474 without FI: set by higher-order F-terms (176 R-passing degree-6 source candidates of dot) against SUSY breaking, eps ~ (m/M)^(1/(d-2)) ~ 2e-4 (d = 6) to 4e-3 (d = 8) for m = 1 TeV, or a free modulus if exactly flat; nothing points to eps ~ 0.9"
+owner = "opus-5.5-high"
+claim_issue = 582
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R660", "R662"]
+assumptions = ["a surviving F source of degree d with O(1) coefficient", "soft mass of order 1 TeV, M ~ 5e17 GeV"]
+evidence = ["notes/core-34.md"]
+
+[[result]]
+id = "R664"
+title = "Common criterion Z6-I vs Z6-II at level-1 colour and su(2)_L (105 readings: all embeddings, both readings): (a) n_Q, n_u >= 3 for one Y in both twists; (b) exact Q + u^c floor: Z6-I su(4)_1 1289/579, su(7)_1 401/192; Z6-II D4+E7+E8 (su(6)_1) 5/3, E7 83/48, c48 13724/6537, c49 301/141, Gepner 20/9, c52/c33 none; (c) a cubic Q u^c H_u at the minimiser at su(4)_1, su(7)_1, Gepner and E7 (H-momentum checked) and D4+E7+E8 (gauge + Z6 only)"
+owner = "opus-5.5-high"
+claim_issue = 583
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R600", "R601", "R602", "R603"]
+assumptions = ["frozen spectra of core-22/25/27/28/29/30 and core-32's D4+E7+E8 embedding", "selection rules only for (c): coefficients not computed", "five-type floors capped at 3000 nodes are context only"]
+evidence = ["notes/core-34.md", "scripts/core34_criterion.py", "tests/test_core_thirtyfour.py::test_r663_cubic_selection_toy", "tests/test_core_thirtyfour.py::test_r664_criterion_table"]
+
+[[result]]
+id = "R665"
+title = "Verdict of the common criterion: both twists give three Q and three u^c; only Z6-II reaches k_Y <= 1.7 (5/3 at D4+E7+E8, core-32's SU(5)-like embedding), Z6-I's best is 401/192 on its only two level-1-colour points; (c) does not separate them. A phenomenological preference under explicit assumptions, not a selection and not a derivation of D = 4"
+owner = "opus-5.5-high"
+claim_issue = 583
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R664"]
+assumptions = ["budget k_Y <= 1.7", "Z6-I sampled at 2 points only (census beyond the core-22 bounds not computed)", "the 5/3 point still lacks a vacuum breaking su(6) to the SM"]
+evidence = ["notes/core-34.md"]

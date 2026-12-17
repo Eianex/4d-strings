@@ -5720,3 +5720,68 @@ date = "2026-12-17"
 depends_on = ["R520"]
 assumptions = ["chi-free spectrum of core-30 (core30_trinification.json)"]
 evidence = ["notes/core-32.md", "tests/test_core_thirtytwo.py::test_r625_su6_net_content", "tests/test_core_thirtytwo.py::test_r621_spectrum_anomaly_free"]
+
+[[result]]
+id = "R710"
+title = "At the four k_Y = 5/3 points (D4+E7+E8, A2+D4+E6+E8, A2^2+D4+E6+E8, D4+E8^2) the su(6)_1 lies in an E8 component of Gamma_L; E8 is unimodular so Gamma = E8 + E8^perp, and sigma-hat acts on that e8 as an inner automorphism: traces (0, -4, 24, -4, 0), the unique order-6 Kac class s_2 = s_7 = 1 (su(3) + su(6) + u(1)); at D4+E8^2 this is the E8 of the SM su(6) (core-32 factor 1, paired with the su(3)_1 in untwisted states); the other E8 there (spectator su(6), core-32 factor 0) is the class s_3 = s_8 = 1 (traces 1, 5, -8, 5, 1; su(2)^2 + su(6) + u(1)); the roots of the SM E8s have no B1 or B2 component, and all E8 roots are orthogonal to the fixed sublattice of sigma"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R520", "R621"]
+assumptions = ["the lattice and right planes of core_trinification / core_thirtytwo.E8_B2", "standard lift of sigma (core_twelve)"]
+evidence = ["notes/core-36.md", "tests/data/core36.json", "tests/test_core_thirtysix.py::test_r710_structure"]
+
+[[result]]
+id = "R711"
+title = "Every su(6) representation of the stored spectra of the four 5/3 points (untwisted E_1 + E_2 + E_3 with vector-like moduli, and all twisted sectors) has Dynkin labels in {-1, 0, 1}, so it is minuscule or trivial; the zero-weight untwisted states (2, 4, 5, 1) are g0 singlets; hence R622 extends to every modulus: a continuous deformation (= vev of untwisted E_1/E_2/E_3 fields) that keeps SU(3) x SU(2) x U(1)_Y keeps SU(5). On the lattice: moving the B2 plane does not touch the SM E8; moving the B3 plane never keeps an su(3) of the E8"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R622", "R710"]
+assumptions = ["a continuous deformation of the right planes is a vev of an untwisted chiral field (exactly marginal J dbar X, Chaudhuri-Schwartz)", "stored chi-free spectra of core-30/core-32"]
+evidence = ["notes/core-36.md", "tests/test_core_thirtysix.py::test_r711_minuscule_moduli", "tests/test_core_thirtysix.py::test_r714_plane_moduli"]
+
+[[result]]
+id = "R712"
+title = "Changing the E8 gauge shift, sigma-hat -> sigma-hat exp(2 pi i delta) with delta in (1/6)E8/E8 (all 6^8 elements of order 1, 2, 3, 6): 7776 keep the SM roots of the su(6), none leaves a gauge algebra without Y-charged roots (Y = SU(5) hypercharge, k_Y = 5/3); by Kac, no inner automorphism of e8 of order dividing 6 has a fixed algebra su(3) + su(2) + (rank 4 in su(5)') + u(1) with Y central; the smallest such element has order 7"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R710"]
+assumptions = ["Y-clean (no root of the new gauge algebra with Y != 0) is required for SU(3) x SU(2) x U(1)_Y to be the gauge group without further breaking", "Kac classification of finite-order automorphisms (literature)"]
+evidence = ["notes/core-36.md", "tests/test_core_thirtysix.py::test_r712_gauge_shifts"]
+
+[[result]]
+id = "R713"
+title = "Discrete Wilson lines of order 2 and 3 (sigma-stable groups A of lattice shifts; on the E8 they act through a sigma-stable subspace W of characters mod p): exhaustive over all W (80 for p = 2, 528 for p = 3 at the su(3) + su(6) + u(1) E8s; pruned exhaustive search at the spectator E8 of D4+E8^2), at every E8 carrying the SM su(6) the untwisted gauge algebra Fix(sigma-hat) ∩ Fix(A) never contains level-1 su(3) and su(2) components; the closest case (one W, p = 2) leaves su(3)_3 + su(2)_3 + u(1). At the spectator E8 of D4+E8^2, 3 + 3 W (p = 2, 3) leave su(3)_1^2 (inside the spectator su(6)) + su(2)_1 (outside it) + u(1)^3; they break only the spectator su(6). A-twisted sectors only add gauge bosons, so no order-2/3 Wilson line breaks the su(6)_1 to the SM inside it"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R710"]
+assumptions = ["the untwisted gauge algebra of the orbifold by <sigma-hat, A> is Fix(sigma-hat) ∩ Fix(A)", "colour and SU(2)_L must be the level-1 su(3) and su(2) of the su(6)_1 (SU(5) embedding)"]
+evidence = ["notes/core-36.md", "tests/data/core36.json", "tests/test_core_thirtysix.py::test_r713_wilson_lines"]
+
+[[result]]
+id = "R714"
+title = "Open: a neighbour lattice (orbifold by an order-2/3 shift group A) could carry a level-1 colour made of new A-twisted states; that is a different point, not a breaking of the su(6)_1, and must go through the core-32 sweep. Lead: the 6 Wilson lines at the spectator E8 of D4+E8^2 (su(3)_1^2 + su(2)_1 kept) have characters with isotropic lifts in Gamma/p Gamma (random sample, scratch script; level matching of the twisted sectors not checked), so they may define consistent models with a new, trinification-like colour outside the SM su(6)"
+owner = "opus-5.5-high"
+status = "conjecture"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R713"]
+evidence = ["notes/core-36.md"]
+
+[[result]]
+id = "R715"
+title = "The su(6)_1 of the k_Y = 5/3 points cannot be broken to SU(3) x SU(2) x U(1)_Y with Y central by anything of order 2 or 3: field vevs (R622), continuous moduli (R711), gauge shifts (R712) or discrete Wilson lines (R713); the astra-line23 unification at ~1.5e16 GeV has no breaking mechanism within k_Y <= 1.7 and the primes 2, 3"
+owner = "opus-5.5-high"
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R622", "R711", "R712", "R713"]
+assumptions = ["as R711-R713", "non-perturbative breaking (gaugino condensation, strong coupling) not considered"]
+evidence = ["notes/core-36.md"]

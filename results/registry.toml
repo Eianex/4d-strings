@@ -8299,6 +8299,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1101", "R1102", "R1103", "R1105", "R1106", "R134"]
 evidence = ["notes/front-a-1.md"]
+
 [[result]]
 id = "R1200"
 title = "Front B-1: if every power g^a of a permutation g of the 24 transverse bosons has a massless first twisted level (equivalently every cyclic sub-orbifold of the 24 strands has orbifold Euler characteristic 24), the element of order d fixes F(d) = 24 phi(d)/J_2(d) = 24/psi(d) strands, psi = Dedekind psi = [SL2(Z):Gamma_0(d)], and the cycle shape of g is fixed by Moebius inversion; the solutions are exactly the M24 cycle shapes with a fixed point (without using M24); D - 2 = 24/psi(N), the divisor rule being the squarefree case (psi = sigma)"
@@ -8648,3 +8649,93 @@ date = "2026-12-17"
 depends_on = ["R1232"]
 assumptions = ["the type (4,2,1) of the induced order-3 action on Y follows from tracking fixed points, not from a reference; Hodge count by the standard twisted-sector rules for A2 curves and C^3/Z3(1,1,1) points; physics (spectrum, bundles) not computed"]
 evidence = ["tests/test_front_b4.py::test_borcea_voisin_cy3", "lean:FourDStrings.FrontB4.borcea_voisin_hodge", "notes/front-b-4.md"]
+[[result]]
+id = "R1110"
+title = "Spectrum calculator for 4D free-fermion heterotic models with rational phases on complex fermions (bosonised charges, generalised GSO, gauge group including twisted-sector gauge bosons, N, net chirality, tachyons) with a term-by-term numerical S and T test of the one-loop partition function; reproduces the N = 4 SO(44) model and the NAHE set (N = 1, SO(10) x SO(6)^3 x E8, 48 x 16 = 768 net chiral weights)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+assumptions = ["all internal fermions complex (real fermions paired globally)", "theta-function identities evaluated in float64 at one tau, tolerance 1e-7"]
+evidence = ["src/strings4d/front_a2.py", "tests/test_front_a2.py::test_r1110_n4_benchmark", "tests/test_front_a2.py::test_r1110_nahe_benchmark", "notes/front-a-2.md", "arXiv:hep-ph/9501361", "arXiv:hep-th/9208024"]
+
+[[result]]
+id = "R1111"
+title = "The KLT phase rules, checked instead of quoted: with C(alpha|beta) = eps_alpha chi_alpha(beta), S fixes chi_alpha(V_j) = eps_j eps_alpha exp 2 pi i [alpha.V_j/4 - sum a_i K_ji], with K_ij + K_ji = V_i.V_j/4 (+1/2 if exactly one of V_i, V_j is fermionic) and K_ii + K_i0 = V_i.V_i/8 + 1/2; every such well-defined K passes the numerical S and T test. In complex-fermion units the front-a-1 vector has N_b = 12, b.b = 4, b.1 = -4, b.S = -4/3 (front-a-1 quoted twice these, in real-fermion units); the rules hold and {1, S, b} is modular invariant for 16 phase choices"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1104", "R1110"]
+evidence = ["tests/test_front_a2.py::test_r1111_klt_rules_front_a1", "notes/front-a-2.md"]
+
+[[result]]
+id = "R1112"
+title = "Full massless spectrum of the front-a-1 model {1, S, (6A | c)}: depending on the discrete torsion, N = 2 with gauge group SU(2)^2 x SU(4) x SU(8) x SO(16) x U(1)^2 (dim 206) or SU(4)^4 x SU(8) x U(1)^3 (dim 126), the extra gauge bosons coming only from the 1/2-sectors b^3, b^9; or N = 0 with tachyons. Always vector-like (no net chirality): confirms R1106"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1104", "R1106", "R1110", "R1111"]
+evidence = ["tests/test_front_a2.py::test_r1112_front_a1_spectrum", "notes/front-a-2.md"]
+
+[[result]]
+id = "R1113"
+title = "No N = 1 completion of the rule element at the free-fermion point: of the 36 signed permutations of the six internal coordinates with det +1 that commute with c = (123)(456), none leaves exactly one internal spinor invariant together with c (every lift allowed); N is always 0 or 2. Shifts do not act on chi, so no free-fermion boundary vector commuting with c gives N = 1"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1104"]
+assumptions = ["right-moving symmetries that commute with S act on the chi^I as signed permutations (O(2) of each (y, w) pair fixes chi up to sign)"]
+evidence = ["tests/test_front_a2.py::test_r1113_no_n1_at_free_fermion_point", "notes/front-a-2.md"]
+
+[[result]]
+id = "R1114"
+title = "The elegant completion is Z6-II: the order-6 SU(3) twists with no fixed internal plane are Z6-I (1,1,4)/6 and Z6-II (1,2,3)/6, and only Z6-II squares to the rule element (one fixed plane, two planes at 1/3). Its condition 1/6 + 1/3 = 1/2 is the owner's sum and is exactly N = 1; its cube reflects the fixed plane. Paired with 6A every power g^k (k = 1..5) has a massless first level on both sides (left 6A^k, right Z6-II^k after the NS GSO). A third route to Z6-II, independent of the selectors L/T (R304, R305) and of the Leech exponent test (leech-spacetime-plane P4)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "formal"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1102", "R1103", "R1113", "R304", "R305"]
+assumptions = ["level matching checked only at the lowest GSO-allowed level of each power; full modular invariance of the asymmetric (6A | Z6-II) orbifold not shown", "needs a right-moving internal lattice with a Z6-II symmetry (e.g. A2 + A2 + A2), which free fermions cannot provide (R1113)"]
+evidence = ["lean:FourDStrings.FrontA2.square_fixes_plane_iff_z6ii", "lean:FourDStrings.FrontA2.z6ii_one_susy", "lean:FourDStrings.FrontA2.rule_two_susy", "tests/test_front_a2.py::test_r1114_z6ii", "notes/front-a-2.md"]
+
+[[result]]
+id = "R1115"
+title = "One order-6 boundary vector on each side, g = (6A | -c) with (-c)^2 = c^2, is modular invariant and gives a chiral spectrum (520 net chiral weights, N = 0) but has 96 tachyons in the g, g^5, g^7, g^11 sectors, where the right first level is -1/12: the right-side P1 rule fails there, so P1 acts as a stability criterion"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1102", "R1110", "R1111"]
+evidence = ["tests/test_front_a2.py::test_r1115_order_six_free_fermion_tachyonic", "notes/front-a-2.md"]
+
+[[result]]
+id = "R1116"
+title = "Reflecting the whole fixed plane at the free-fermion point (h = -1 on the six internal coordinates, left part a power of 6A) is incompatible with {1, S, b} and with {1, b}: the group generated contains an order-2 element whose overlaps break the KLT rules (checked for all six left powers). Together with R1113 and R1115: no stable chiral completion of the front-a-1 model inside free fermions with the 6A/c frame"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1111", "R1113", "R1115"]
+assumptions = ["only left parts that are powers of 6A were tried; other left shifts were not scanned (owner direction: no brute force)"]
+evidence = ["tests/test_front_a2.py::test_r1116_reflection_incompatible", "notes/front-a-2.md"]
+
+[[result]]
+id = "R1117"
+title = "Verdict front A-2: the 1/2 + 1/3 + 1/6 structure points to (6A | Z6-II), N = 1, chiral in principle, every power massless on both sides; free fermions realise only its square (the non-chiral N = 2 front-a-1 model) or tachyonic N = 0 cousins. The next step is a lattice (not free-fermion) extension of the engine to compute the full spectrum of the existing (6A | Z6-II) tilted-plane model (leech-spacetime-plane, z6ii-chirality)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1112", "R1113", "R1114", "R1115", "R1116"]
+evidence = ["notes/front-a-2.md"]

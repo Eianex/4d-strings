@@ -10335,7 +10335,9 @@ title = "Front B-15 synthesis (conjecture, every link labelled in the note): one
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "conjecture"
-state = "active"
+state = "superseded"
+superseded_by = "R1426"
+reason = "front-b-18 turns the chirality link into a mechanism (R1421: D_1 = 3 for complex lines, 1 for real planes) and adds the 27 = 3^3 pattern (R1422) and 1/2 + 1/3 + 1/6 = 1 from the rootlessness of Leech (R1423), which R1414 listed as not derived"
 date = "2026-12-17"
 depends_on = ["R1407", "R1410", "R1411", "R1412", "R1413", "R1230", "R1406"]
 assumptions = ["the 'chiral iff complex line' link is a correlation over the two Leech plane classes, not a proof of mechanism; the identification of D1 = 3 with A2*/A2 is R1260/R1312"]
@@ -10471,3 +10473,85 @@ date = "2026-12-17"
 depends_on = ["R1334", "R1335", "R1332", "R1326"]
 assumptions = ["Weil-eigenvector argument checked only in the Z3 benchmark; the Leech stabilizer is not computed here"]
 evidence = ["notes/front-b-16.md"]
+
+[[result]]
+id = "R1420"
+title = "Front B-18: every norm-4 vector of A2 (x) D4 = Lambda^{6A} is a pure tensor u (x) beta (u a minimal vector of A2, beta a root of D4: x = e1 (x) f + e2 (x) f' has norm |f|^2 + |f'|^2 + |f - f'|^2, and norm 4 forces two of them to be roots and one zero), 72 in all. Hence the 60 planes A2(2) spanned by norm-4 pairs (the 720 pairs of leech_plane) are 12 complex lines A2 (x) beta (one per root up to sign; omega-stable) and 48 real planes u (x) B (u up to sign, B one of the 16 A2 subsystems of D4; not omega-stable), and O(A2 (x) D4) (order 6912) has exactly these two orbits"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1403", "R1413"]
+assumptions = ["paper proof in notes/front-b-18.md §2; the case split is formal (pure_tensor_cases), the counts are checked by code in the tensor basis of A2 (x) D4"]
+evidence = ["tests/test_front_b18.py::test_r1420_norm4_vectors_are_pure_tensors", "tests/test_front_b18.py::test_r1420_orbits_of_the_automorphism_group", "lean:FourDStrings.FrontB18.pure_tensor_cases", "lean:FourDStrings.FrontB18.plane_census", "notes/front-b-18.md"]
+
+[[result]]
+id = "R1421"
+title = "Front B-18 (main; R1413 as a theorem): for the spacetime plane K of the Leech 6A | Z6-II model, D_1 = [K* : pi_K(Lambda^g)] is 3 if K is a complex line A2 (x) alpha (pi_K(Lambda^g) = A2 (x) alpha/2 inside K* = A2* (x) alpha/2, cokernel A2*/A2 = Z[w]/(1 - w), the (1 - w)-torsion of the line: only the 2-part of disc K is glued, the 3-part survives and lands on disc(A2_R), the three fixed points of the 1/3 plane) and 1 if K is a real plane u (x) B (pi_K(Lambda^g) = (u/2) (x) B* = K*: all of disc K is glued away). With R1271 (no chirality when 3 does not divide D_1, any shift) real planes are never chiral; the 12 complex lines are one O(Lambda^g)-orbit whose elements extend to Co0 commuting with 6A (R1410), so all give the model of z6ii-chirality, which is chiral. Chiral <=> complex line. Also D_1(A2 (x) v) = 3 c(v)^2 for any primitive v in D4, c(v) = gcd(v . D4)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1420", "R1262", "R1271", "R1410", "R1413", "R1260"]
+assumptions = ["the D_1 formula of R1262 with D_L = 1 on Leech; chirality criterion of R1263/R1271 (unpaired massless 1/6-sector momenta); the 'chiral' direction uses that equivalent planes give isomorphic models (R1410 extensions transport the glue) and the explicit computation of z6ii-chirality on one plane; K = A2(2) is forced (rootless_binary_det12)"]
+evidence = ["tests/test_front_b18.py::test_r1421_complex_line_iff_d1_three", "tests/test_front_b18.py::test_r1421_complex_lines_through_other_vectors", "tests/test_front_b18.py::test_r1420_orbits_of_the_automorphism_group", "lean:FourDStrings.FrontB18.rootless_binary_det12", "lean:FourDStrings.FrontB18.eisenstein_three", "lean:FourDStrings.FrontB18.complex_line_d1", "notes/front-b-18.md"]
+
+[[result]]
+id = "R1422"
+title = "Front B-18: the (3,3,3) pattern of the 27 family charges (R1262/R1276, z6ii-chirality) is the other three complex lines. In the chiral Leech model the invariant lattice I = Lambda^g ∩ K^perp = A2 (x) <beta1, beta2, beta3> = A2(2)^3 (alpha, beta1, beta2, beta3 a frame of orthogonal D4 roots); the projections of the 27 charges (norm 1/3) on the three planes A2 (x) beta_i have norm 1/9 and take exactly 3 values each, an equilateral triangle (Gram 1/9 on the diagonal, -1/18 off it: an orbit of the 120-degree rotation omega of that line), and the 27 charges are exactly the 27 triples. With the 3 copies from the spacetime line alpha: 3 x 27 = 81 = 3^4, one Z[w]/(1 - w) per root of the frame"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1420", "R1421", "R1262", "R1312"]
+assumptions = ["one chiral shift coset (front_b12.chiral_shift); the identification of the three planes of I with A2 (x) beta_i is the paper argument of notes/front-b-18.md §4 (the planes of I spanned by norm-4 vectors are pure tensors orthogonal to K), checked on the tensor side by tensor_internal_lattice"]
+evidence = ["tests/test_front_b18.py::test_r1422_the_27_charges_are_three_complex_lines", "lean:FourDStrings.FrontB18.det_one_minus_theta", "notes/front-b-18.md"]
+
+[[result]]
+id = "R1423"
+title = "Front B-18 (1/2 + 1/3 + 1/6 = 1 from Leech): let theta_R be a right twist of order 6 with no fixed plane and spinor lift of order 6 (R1505: Z6-I (1,1,2)/6 or Z6-II (1,2,3)/6) that glues to a plane F of the Leech lattice, for any g in Co0. By the gluing lemma of R1416, theta_R lies in W(R_M), R_M the roots of M = K^perp in E8, of rank 6 with det R_M >= det M = det K >= 12 (K rootless). Among all rank-6 simply-laced root systems only A2 + D4 and A5 + A1 have det >= 12 and a Weyl element of type Z6-I or Z6-II, and both have only Z6-II; A5 + A1 is excluded because its discriminant form is not minus that of K = A2(2) (the only rootless even binary lattice of det 12). So theta_R is Z6-II: its angles 1/6, 1/3, 1/2 add up to one full turn. Z6-I needs E6 (det 3), i.e. a plane with roots: it glues to Niemeier lattices with roots, never to Leech"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1416", "R1505", "R1420"]
+assumptions = ["the gluing lemma of R1416 (Nikulin gluing, O(E8) = W(E8), Steinberg's fixed-point theorem; standard theorems cited from memory); the physical conditions of R1505 on the right twist (order exactly 6, no fixed plane, spinor lift of order 6); Weyl-group characteristic polynomials from signed cycle types (A, D) and from the full W(E6) (51840 elements)"]
+evidence = ["tests/test_front_b18.py::test_r1423_only_z6_ii_glues_to_leech", "lean:FourDStrings.FrontB18.z6_angles", "lean:FourDStrings.FrontB18.rootless_binary_det12", "notes/front-b-18.md"]
+
+[[result]]
+id = "R1424"
+title = "Front B-18: the orthogonal complement of A2(2) in E8 is A2 + D4 (all 280 norm-4 v with u.v = 2 for a fixed norm-4 u: 30 roots, root lattice of det 12 = det M, so M = A2 + D4), and the Z6-II twist is the product of the Coxeter elements, Coxeter(A2) x Coxeter(D4): the 1/3 comes from A2 (Coxeter number 3, the same Z[w] as the left complex structure) and the 1/6 and 1/2 from D4 (exponents 1 and 3 of Coxeter number 6); det(1 - theta_R) = 2^2 x 3 x 1 = 12 = |disc M|"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1423"]
+evidence = ["tests/test_front_b18.py::test_r1424_e8_complement_of_a2_2_is_a2_plus_d4", "tests/test_front_b18.py::test_r1423_only_z6_ii_glues_to_leech", "lean:FourDStrings.FrontB18.det_one_minus_theta", "notes/front-b-18.md"]
+
+[[result]]
+id = "R1425"
+title = "Front B-18 dead end (the Hurwitz route): reading D4 as the Hurwitz quaternions (24 units = 24 roots), left multiplication by the unit (1 + i + j + k)/2 is an automorphism of D4 of order 6 with characteristic polynomial Phi_6^2 (isoclinic angles 1/6, 1/6: the D4 part of Z6-I), but it is not in W(D4) (192 elements, generated by the unit reflections): it is a triality-type automorphism. The gluing lemma only allows Weyl elements, so the quaternionic structure of D4 does not produce 1/2 + 1/3 + 1/6; the Weyl group does (R1423)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1423"]
+evidence = ["tests/test_front_b18.py::test_r1425_hurwitz_rotation_is_not_a_weyl_element", "notes/front-b-18.md"]
+
+[[result]]
+id = "R1426"
+title = "Front B-18 synthesis (replaces R1414): 'the Leech lattice with 6A, whose fixed lattice is the Eisenstein lattice D4 (x) Z[omega], and spacetime a complex line Z[omega] alpha through a root' gives D - 2 = 2 (a complex line), the 3 (D_1 = |Z[w]/(1 - w)|, R1421), chirality (complex <=> chiral, R1421, now a mechanism and not a correlation), the family Z3 (w (x) alpha, R1412), the 27 = 3^3 charge pattern (the other three complex lines of the D4 frame, R1422) and, with the physical conditions of R1505 and the rootlessness of Leech, the right twist Z6-II with angles 1/6 + 1/3 + 1/2 = 1 (R1423-R1424). Remaining inputs: the order 6 itself (6A, chosen by D = 4 and the 3: R1401, R1417) and R1505's conditions. Not derived: the K3/Z6 form of the identity (R1230) as such"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1421", "R1422", "R1423", "R1424", "R1412", "R1411", "R1401", "R1417", "R1505"]
+assumptions = ["each link carries its own status (notes/front-b-18.md §7); the synthesis is a reading of those links as one statement; the identification of 'the' 1/2 + 1/3 + 1/6 = 1 of the mandate with the right twist angles is an interpretation (same arithmetic identity, 1 + 2 + 3 = 6)"]
+evidence = ["notes/front-b-18.md"]

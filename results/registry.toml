@@ -6658,3 +6658,87 @@ date = "2026-12-17"
 depends_on = ["R840", "R841", "R842", "R844", "R845"]
 assumptions = ["one-loop running; string threshold corrections and two loops not included", "vacuum masses beyond cubic order estimated by SU(5)_a x SU(5)_b operators, not by string selection rules"]
 evidence = ["notes/core-49.md", "tests/test_core_fortynine.py::test_r844_multiplet_splitting_needed", "tests/test_core_fortynine.py::test_r845_vacuum_tied_masses"]
+
+[[result]]
+id = "R850"
+title = "Exhaustive classification of the Z6-II shifts of Spin(32)/Z2 (v = (1, 2, -3)/6; 6V in D16 u (D16 + s), 6(V^2 - v^2) even) up to Weyl(D16) and lattice translations: 75 classes, 51 with 6V in D16 and 24 with 6V in D16 + s. Invariant: folded residues per coordinate plus two Z2 parities (sign flips F, translations T by e_i), freed by entries 0 (F) and d/2 (F + T), minimised over the spinor translation; invariance tested on random words. The 56 shift entries of core-47 are 17 of these classes. 20 classes have two unitary blocks of size >= 5 (22 block pairs), 10 of them with the untwisted bifundamental vev pair of the diagonal SU(5)_2; with no Wilson line every such diagonal has n(15) = -1 (R825 lemma, now on every class) and no three families"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R825"]
+assumptions = ["the Z6-II lattice is SU(3)^3 with v = (1, 2, -3)/6 (as core-46/47)", "W -> W + lambda (lattice) taken as an equivalence for shifts only; for Wilson lines the value sets of the ansatz are used (R852)"]
+evidence = ["notes/core-50.md", "src/strings4d/core_fifty.py", "tests/test_core_fifty.py::test_r850_shift_classes_exhaustive", "tests/test_core_fifty.py::test_r851_scan_stages"]
+
+[[result]]
+id = "R851"
+title = "core-47 stage w3w2b run to completion (the further members of each order-3 class with two integer order-2 lines W5, W6): 565 modular-invariant models, all free of non-abelian anomalies, all with n(15) = 0; net SU(5)_2 families 0, +-1, +-2, +-4, +-6, -8, never +-3. The R825 sample gap is closed: no three-family model in w3w2b"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R825"]
+assumptions = ["core-47 Wilson-line ansatz and value sets (scripts/core47_scan.py)"]
+evidence = ["notes/core-50.md", "tests/test_core_fifty.py::test_r851_scan_stages", "tests/data/core50_scan.json"]
+
+[[result]]
+id = "R852"
+title = "Exhaustive scan within the core-47 Wilson-line ansatz (lines constant, times the block signs, on the 10 diagonal coordinates; rest free by V-class multisets) on all 20 shift classes with the diagonal: no line 20, W (order 3) 281, W5 spinorial 118, spinorial W5 + integer W6 945, two spinorial 374, W + two integer lines 1613, W + spinorial W5 + integer W6 203, W + two spinorial 28 models; all modular invariant (3V.W even etc.) and free of non-abelian anomalies. Three net families with n(15) = 0 and nothing else appear only when a spinorial line (2w not in Z on the diagonal) and two order-2 lines split the plane-3 fixed points: 34 (W5s + W6), 12 (two spinorial), 4 (W + W5s + W6), 1 (W + two spinorial). With integer order-2 lines only (with or without W) never"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R825", "R850"]
+assumptions = ["exhaustive only within the value sets: W rest values {0, +-1/3, +-2/3} (the mod-2 class 1 is not tried), spinorial {+-1/4, +-3/4}, integer {-1/2, 0, 1/2, 1}; the diagonal value is fixed to one representative (1/3, 1/4, 0 or 1/2)", "rest coordinates grouped by |V_i| (core_fortyseven.wilson_options multisets)", "Wilson lines that are not constant on the diagonal blocks are not scanned"]
+evidence = ["notes/core-50.md", "scripts/core50_scan.py", "tests/test_core_fifty.py::test_r852_three_family_hits_by_stage", "tests/data/core50_scan.json"]
+
+[[result]]
+id = "R853"
+title = "Block pairs beyond core-47 (a 5-block inside an SO class made unitary by a line with 2w not in Z, or two 5-blocks inside one class of size >= 10): 58 pairs, 9 with the vev pair. Same stages: W 297, W5s 170, W5s + W6 1105, two spinorial 472, W + two integer 1058, W + W5s + W6 114, W + two spinorial 16 models, all modular invariant and anomaly free with n(15) = 0; three families only in W + W5s + W6 (2 models, both P50a, R854)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R850", "R852"]
+assumptions = ["the same value sets as R852", "blocks taken as the first 5 (and next 5) coordinates of a class (permutation symmetry inside the class)"]
+evidence = ["notes/core-50.md", "scripts/core50_scan.py", "tests/test_core_fifty.py::test_r852_three_family_hits_by_stage"]
+
+[[result]]
+id = "R854"
+title = "P47 is not the only three-family model of the class. The 53 three-family models of R851-R853 have three distinct massless spectra (core-49 fingerprint, generalised to any simply-laced hidden group by the Weyl dimension formula; equal to the core-49 value on P47): P47 (46 models, from W5s + W6 and two spinorial lines, one lattice column class, that of P47), P50a (6 models: W + W5s + W6, W + two spinorial and the R853 blocks; group SU(5) x SU(5) x SU(2) x U(1)^7; three column classes) and P50b (1 model, W + W5s + W6; SU(5) x SU(5) x SU(3) x U(1)^6). P50a: V = (1, 0, 1/6^6, 1/3^8), W = (-1/3, 0, 1/3^5, -1/3^6, 2/3^3), W5 = (3/4, -3/4, 1/4^5, -3/4, -1/4^5, -3/4, -1/4^2), W6 = (-1/2, 0, 1/2^5, -1/2^6, 1^3). P50a and P50b need the order-3 line together with a spinorial order-2 line, a combination core-47 never scanned"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R840", "R852", "R853"]
+assumptions = ["different fingerprints = different massless spectra (sound); equal fingerprints = same spectrum up to relabelling, lattice equivalence not shown for the three P50a column classes"]
+evidence = ["notes/core-50.md", "tests/test_core_fifty.py::test_r854_three_models_p47_p50a_p50b", "tests/test_core_fifty.py::test_r854_live_p50a", "tests/test_core_fifty.py::test_r854_live_p47_hit_and_generic_fingerprint", "scripts/core50_analyze.py"]
+
+[[result]]
+id = "R855"
+title = "Core-49 criteria on the new models. Both P50a and P50b: (a) exactly 3 SM families, no chiral exotic, no sextet, no 15 + 15b; (b) 0 free fractional charges (P50a 138/276 weights fractional, P50b 198/360, all coloured, 0 triality violations), k_Y = 10/3 (quantised, ladder floor); (c) two 24, one physical, FI cancellable at Cartan level in the SU(5)_2 and SM vacua; (d) top Yukawa theta theta theta^4 (P50a 30, P50b 45) and theta^3 theta^3 U2 (15), down theta theta^2 theta^3 (40); (e) vector-like 10 (5 + 5b) + 1 (10 + 10b) + 24 (dimension 144, P50a; 4 hidden SU(2) doublets, SU(5)_2 singlets) and 17 (5 + 5b) + 2 (10 + 10b) + 24 (234, P50b), against 284 for P47; cubic mass ranks 7/10 and 13/17 for the 5 pairs, 0 for the 10 pairs. Validations: Green-Schwarz universality (mixed T anomaly / dim = 50/3 for every factor, other U(1) traces < 2e-14) and the SM index from the weights equals the SU(5)_2 branching"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R841", "R842", "R854"]
+assumptions = ["as R841/R842: Yukawas by selection rules only; FI at Cartan level; cubic masses with the vev fields of core-49"]
+evidence = ["notes/core-50.md", "tests/test_core_fifty.py::test_r855_criteria_new_models", "tests/data/core50_scan.json"]
+
+[[result]]
+id = "R856"
+title = "Verdict: within the scanned class P47 is not unique; there are exactly three three-family spectra (P47, P50a, P50b). P50a is the leanest (vector-like dimension 144 vs 284) and passes all of (a)-(e), so it beats P47 on criterion (e). None beats P47 on non-SUSY unification: with vacuum-tied masses (core-49 R845 operators, the model's own pair numbers) the best non-SUSY point misses by 23.2 % (P50a) and 18.0 % (P50b) against 17.1 % for P47, and with SUSY all fit at 0.13 %; the free-fragment route (one vector-like Q = (3, 2, 1/6) near 1 TeV, 3.4 %) is available to all three, since each has a 10 + 10b pair, and is equally tuned. Non-SUSY unification without a tuned light Q is not found in this class"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R844", "R845", "R854", "R855"]
+assumptions = ["one-loop running, O(1) coefficients and the lowest-order mass operators of R845", "uniqueness statements hold within the R850-R853 ansatz and value sets only"]
+evidence = ["notes/core-50.md", "tests/test_core_fifty.py::test_r855_criteria_new_models", "src/strings4d/core_fifty.py"]

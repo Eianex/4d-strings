@@ -7703,3 +7703,99 @@ date = "2026-12-17"
 depends_on = ["R781", "R782", "R783"]
 assumptions = ["the R764 sample (not exhaustive)", "level-1 colour and su(2)_L (level > 1: core-42)"]
 evidence = ["notes/core-43.md", "tests/data/core43.json", "tests/test_core_fortythree.py::test_r782_no_three_quark_doublets", "tests/test_core_fortythree.py::test_r783_type_a"]
+
+[[result]]
+id = "R980"
+title = "E8 x E8 Z6-II gauge shifts: the 27 Kac classes of order | 6 of E8 are separated by their adjoint spectrum; the symmetric E8 x E8 Z6-II orbifolds have 61 modular shift classes (unordered pairs of Kac classes with 6(V^2 - v^2) in 2Z, a class function); 33 pass the 6A twisted-energy bound E_L(theta^k) >= (-1/6, -1/3, -1/2) and 20 satisfy P1 (18 both)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R911", "R914"]
+assumptions = ["symmetric T6/Z6-II orbifold, v = (1, 2, -3)/6; gauge twist exp(2 pi i V.p) on the lattice VOA of E8 x E8"]
+evidence = ["src/strings4d/core_sixtythree.py::shift_class_census", "tests/test_core_sixtythree.py::test_r980_kac_classes_and_census", "notes/core-63.md"]
+
+[[result]]
+id = "R981"
+title = "Weyl re-framing inside E8 with explicit Tits lifts in the 248 (Frenkel-Kac cocycle): every order-|6 lift n_w e(b) (b over the w-fixed torus mod 6 (E8 cap F)) of every W(E8) class of order | 6 (40 classes by eigenvalues + cycle type on the 240 roots, 37 shapes, saturated sampling) has its Kac class identified by its adjoint spectrum; controls: Coxeter^5 lifts to exp(2 pi i rho/6), -1 lifts to the Spin(16) involution, and no reachable (class, shape) violates h(kV) >= 1/3 + E_k(shape). Re-framings are inner, so each E8 is re-framed separately"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R912"]
+assumptions = ["W(E8) classes from saturated random sampling (products of <= 8 reflections and their powers), not from Carter's table; counts agree for involutions (9) and order 3 (4)"]
+evidence = ["src/strings4d/core_sixtythree.py::lift_kac_classes", "tests/data/core63_lifts.json", "tests/test_core_sixtythree.py::test_r982_tits_lifts_known_cases", "tests/test_core_sixtythree.py::test_r982_lift_table_saturated_and_consistent", "notes/core-63.md"]
+
+[[result]]
+id = "R982"
+title = "E8 x E8 Z6-II classes in the 6A frame: 12 are 6A gauge frames at generic T6 moduli, 14 at the su(3)^3 point (every one passes the energy bound); 5 are 6A + P1; 3 of them have twisted energies exactly (-1/6, -1/3, -1/2) (E1: SO(10) x SU(2)^2 x SO(14) x U(1)^2, E2: E6^2 x SU(3) x U(1)^2, E3: SU(7) x SO(14) x U(1)^3, the group of the Spin(32)/Z2 class V*), 2 only at the su(3)^3 point with energies (-1/6, 0, 0) (E4: SU(5) x SU(4) x SO(10) x SU(2) x U(1)^3, E5: SO(10) x SU(6) x SU(3)^2 x U(1)^2)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R980", "R981", "R913"]
+assumptions = ["product frames (geometric frame list of core-56 R913 at the su(3)^3 point)"]
+evidence = ["src/strings4d/core_sixtythree.py::sixa_p1_classes", "tests/test_core_sixtythree.py::test_r980_kac_classes_and_census", "tests/test_core_sixtythree.py::test_r981_exact_classes", "notes/core-63.md"]
+
+[[result]]
+id = "R983"
+title = "Wilson-line scan on the five E8 x E8 6A + P1 classes (SU(3)^3 lattice, order-3 W, order-2 W5 and W6 integer or spinorial on each E8, all lattice lifts, permutations of equal columns identified): 15370 models with the 6A frame at all 12 local theta twists, P1 and the energy bound (E1 1823, E2 748, E3 1364, E4 8288, E5 3147); all evaluated models are free of cubic non-abelian anomalies, and the energy bound never removes a 6A-framed model"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R982", "R920"]
+assumptions = ["one shift representative per class (brother models V + lambda with different discrete torsion not scanned)", "every surviving model evaluated (massless chiral spectrum of core_fortyseven)"]
+evidence = ["src/strings4d/core_sixtythree.py::scan_class", "scripts/core63_scan.py", "tests/data/core63_scan.json", "tests/test_core_sixtythree.py::test_r984_scan_counts", "notes/core-63.md"]
+
+[[result]]
+id = "R984"
+title = "Inside the E8 x E8 6A frame no model has three Standard-Model families with a level-1 SU(5)-type hypercharge (colour and weak as whole unbroken factors, Y = -(2c1 + 4c2 + 6beta + 3w)/6 over every lattice root beta, k_Y = 5/3): |Q index| = 3 always comes with chiral (mostly fractionally charged) exotics; the best is 2 exact families with no exotics and Y.T = 0 (classes E2 and E3; Spin(32)/Z2 reached only 1)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R983", "R720"]
+assumptions = ["as R983", "SU(5)-type hypercharge at level 1; the confined-charge window (R730) not searched"]
+evidence = ["src/strings4d/core_sixtythree.py::sm_embeddings_gen", "tests/test_core_sixtythree.py::test_r985_summary", "tests/test_core_sixtythree.py::test_r985_recompute_stored_models", "notes/core-63.md"]
+
+[[result]]
+id = "R985"
+title = "Unlike Spin(32)/Z2 (R921, at most 2), the E8 x E8 6A frame admits level-1 SU(5) blocks with exactly three net families (10 + 5bar, no 15, nothing else chiral under SU(5)), 592 blocks over the five classes (inside SU(5), SU(6) or SU(7) components); they cannot be broken by field vevs (no massless level-1 adjoint) and SU(5)_2 is impossible in E8 x E8 Z6-II (R813)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R983", "R813"]
+assumptions = ["as R983", "one A4 chain per unbroken simple component of rank >= 4"]
+evidence = ["src/strings4d/core_sixtythree.py::su5_level1_gen", "tests/test_core_sixtythree.py::test_r985_summary", "notes/core-63.md"]
+
+[[result]]
+id = "R986"
+title = "Flipped SU(5) x U(1)_X readings (Y = -Y_GG/5 + u, u orthogonal to the unbroken roots, u.p = +-1/5 on a chosen set of >= 3 family 10s, u.T = 0, min-norm u) of every three-family SU(5)_1 block of the scan (531 models, 903 readings): none gives three clean SM families (all have chiral exotics), although several have k_Y in 1.26-1.7 (4/3, 17/12, 22/15, 181/125, 5/3). Recheck of core-57: its SM enumeration missed the readings with the opposite relative sign of the weak part of Y (another lattice A4); with them the readings double (48 -> 96 on the 138 6A models, 46 -> 92 on the R924 completions) but |Q index| <= 1 stays, so R922/R925 hold"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R985", "R922"]
+assumptions = ["flipped search not exhaustive: one min-norm u per subset of family 10 classes", "flipped readings computed as vev-independent net SM indices"]
+evidence = ["src/strings4d/core_sixtythree.py::flipped_search", "scripts/core63_flipped.py", "scripts/core63_recheck57.py", "tests/data/core63_scan.json", "notes/core-63.md"]
+
+[[result]]
+id = "R987"
+title = "Verdict core-63: no E8 x E8 three-family Standard Model inside the 6A frame (T6/Z6-II on SU(3)^3, the five 6A + P1 classes, all discrete Wilson lines). The 6A frame itself does not kill it (three-family SU(5)_1 exists, R985); what fails is breaking SU(5) while keeping three families: no level-1 adjoint, SU(5)_2 impossible (R813), geometric breaking inside 6A gives at most 2 clean families (R984), flipped readings leave chiral exotics (R986). So there is no gauge group, k_Y, exotic list or top Yukawa to report. Negative result on an exhaustive space (with the stated caveats), not a general impossibility"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R980", "R981", "R982", "R983", "R984", "R985", "R986", "R925"]
+assumptions = ["as R983 and R986", "product frames only (R913 caveat)", "SU(5)-type or flipped hypercharge; confined-charge window and higher-level colour not searched"]
+evidence = ["tests/test_core_sixtythree.py::test_r985_summary", "notes/core-63.md"]

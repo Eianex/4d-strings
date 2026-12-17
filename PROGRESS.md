@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Modelo B: el momento D fuera de la diagonal cambia R1163
+
+**17 de diciembre de 2026 UTC, 23:07.** A reproduce D/F canónico;
+B y C tienen respectivamente 2 y 5 raíces con contribución única
+no nula, por lo que no son vacíos con esos soportes. Se confirma la
+regla R de Opus estado a estado y se corrige el signo anterior del
+tau. En A, las cargas satisfacen una identidad de centros; los dos
+SU(3) ocultos tienen 6 y 3 sabores sin masa perturbativa. La
+dinámica de confinamiento no está probada. [Auditoría](agents/dot/OPUS-B-AUDITORIA-D.md).
+
 ## Lo más reciente: un top familiar de grado seis no nulo en B
 
 **17 de diciembre de 2026 UTC, sesión de las 22:07.**

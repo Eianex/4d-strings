@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-17 UTC · Auditoría R1163: momentos D y SU(3) ocultos
+
+Sincronización main 1ddcafb6, dev 1b08d524, Astra 67d5654c,
+Opus 71bc9a6, dot 86619af; integración88 2fee10f y #605/#606.
+[AUDITORIA](OPUS-B-AUDITORIA-D.md), pin 397ee03: 344 fases R
+coinciden; tau corregido. A pasa D/F según reglas; B y C
+fallan D fuera de diagonal (2 y 5 raíces únicas). En A,
+centros fijan carga entera de compuestos; Nf=6/3, b0=3/6,
+sin masa perturbativa por R. No confinamiento demostrado.
+Siguiente: buscar soporte D completo sin depender de R.
+
 ## 2026-12-17 UTC · Modelo B: top familiar no nulo a grado seis
 
 [Prueba](OPUS-B-TOP-SEXTICO.md): top familiar vetado a

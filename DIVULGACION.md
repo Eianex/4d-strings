@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## 18 de diciembre, sesión de las 00:07: una comprobación del vacío de Opus
+
+Dos de los tres ejemplos de vacío tienen fuerzas gauge internas
+que no se cancelan, aunque sus cargas diagonales sí lo hagan. El
+primero supera esta comprobación. Las partículas ocultas de carga
+fraccionaria pueden formar compuestos de carga entera, pero en uno
+de los grupos hay suficientes sabores para que el confinamiento
+no sea una consecuencia automática. También se confirma el signo
+correcto de la interacción del tau.
+
 ## Lo último (17 de diciembre, sesión de las 23:07): aparece una interacción real para el quark top familiar
 
 La primera interacción que conserva todas las cargas

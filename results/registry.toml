@@ -10078,3 +10078,99 @@ date = "2026-12-17"
 depends_on = ["R1334", "R1335", "R1332", "R1326"]
 assumptions = ["Weil-eigenvector argument checked only in the Z3 benchmark; the Leech stabilizer is not computed here"]
 evidence = ["notes/front-b-16.md"]
+
+[[result]]
+id = "R1340"
+title = "Front B-17 (Q1 proved): the pure-left lattice L_L of L_omega at the Leech point (rank 8, det 1296) is isometric to A2 (x) D4, theta-equivariantly (theta = rotation of A2 (x) 1): explicit unimodular basis with Gram kron(A2, D4) whose second half is theta of the first. Hence it carries the strong 6-modularity of R1403; its 3-partial dual is exactly (1 - theta)^{-1} L_L (the 81 left fixed points of theta), and the family glue vector lies there with D4 class (0, 0, 1, 2) mod 3 (D4-norm 1 mod 3), glued diagonally to the fixed point w of the 1/3 plane (q = 1/3 - 1/3 = 0)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1332"]
+assumptions = ["exact integer arithmetic; the strong 6-modularity is inherited from R1403 through the isometry (R1403 is on branch opus-5.5-high/front-b-13)"]
+evidence = ["tests/test_front_b17.py::test_r1340_left_lattice_is_a2_tensor_d4", "notes/front-b-17.md"]
+
+[[result]]
+id = "R1341"
+title = "Front B-17 reading of R1340: the 3 of the families is the same 3 on both sides of the Leech point: on the right the fixed points A2*/A2 of the 1/3 plane, on the left the kernel of the 3-modularity (Atkin-Lehner W_3) of the A2 factor of A2 (x) D4 = Lambda^{6A}; a family is a diagonal pair (left fixed point, right fixed point). The D4 factor (W_2) is family-blind"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1340", "R1316"]
+assumptions = ["R1403 (Lambda^{6A} = A2 (x) D4, strongly 6-modular) lives on branch opus-5.5-high/front-b-13, not merged here; L_L and Lambda^g are different sublattices of the Leech side with the same isometry class; no map between them is used"]
+evidence = ["notes/front-b-17.md"]
+
+[[result]]
+id = "R1342"
+title = "Front B-17: at every det-432 cusp of the 4-ball (all of them in the window are checked on three representatives), L_omega = H ⊕ K exactly, with H the even unimodular (2, 2) Narain lattice of the symmetric Z3 torus (theta block-diagonal, the standard Z3 rotation) and K ≅ A2 ⊕ A2(2) ⊕ A2(2) theta-equivariantly. The translations (1 - theta)^{-1} H reach all 9 classes of the family Heisenberg group F_3^2 and (1 - theta)^{-1} K reaches none: the three families are exactly the three fixed points of the torus H, and K is family-blind"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1335", "R1311"]
+assumptions = ["K checked by explicit equivariant basis; cusps from the window of Leech-majorant <= 12 (contains every isotropic line of height >= 0.096)"]
+evidence = ["tests/test_front_b17.py::test_r1342_det432_cusps_split_into_z3_torus_and_family_blind_k", "notes/front-b-17.md"]
+
+[[result]]
+id = "R1343"
+title = "Front B-17: the family couplings in the frame of a cusp. In Narain coordinates (n, w, k) of H ⊕ K with moduli (G, B, Wilson lines A), Poisson over the momenta writes the Siegel theta at rho as a sum over instanton numbers (m, w); the class c = (1,2).m + (2,1).w mod 3 splits it into three family norms N_j (an explicit Fourier-Jacobi series with K-thetas Theta_K[Aw](rho; Am)). Without Wilson lines N_j = Theta_K(rho) (2/sqrt3) Im T |Theta_{A2+jw}(T)|^2 exactly (the benchmark). Equivalently N_j = (1/3) sum_s omega^{-sj} Z_s with Z_s the theta of L_omega shifted by s delta (delta generating (1 - theta)^{-1} I / I) and twined by exp(-2 pi i <s delta, lambda>), which is intrinsic to the cusp. Off the Wilson-line-free sub-ball N_j is not |holomorphic|^2: |y_j|^2 := N_j is a frame-dependent definition"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1330", "R1331", "R1342"]
+assumptions = ["identities checked to 1e-8; reading N_j as |y_j|^2 in the cusp frame is a physical argument (exact on the split sub-ball, by R1330)"]
+evidence = ["tests/test_front_b17.py::test_r1343_family_projector_reproduces_benchmark", "tests/test_front_b17.py::test_r1343_instanton_form_with_wilson_lines", "notes/front-b-17.md"]
+
+[[result]]
+id = "R1344"
+title = "Front B-17 (Q2 at the Leech point): the Leech point is far from every cusp: its height Im T = sqrt(det G) is at most sqrt3/8 = 0.2165 (benchmark units, where the symmetric point has 0.87), and |q|^{1/3} >= 0.63, so truncated Fourier-Jacobi series are not controlled; the full sums are exact lattice sums (truncation error < 1e-9). Family ratios |y1/y0| = sqrt(N1/N0): 1.0828 (X frame, height 0.0962), 0.9511 (Z/other, 0.1237), 1.2569 (Z/other, 0.2165): O(1), no hierarchy at the Leech point in any det-432 cusp frame; |y1| = |y2| exactly. The leading term alone gives 1.33 instead of 0.95 in the 0.1237 frame. Front-b-16's two guesses (0.085, 0.007) are not supported. Observation: Z and 'other' cusps of equal height give identical twined sums (hint that the Leech stabilizer permutes the lines Z, XZ, XZ^2; not proved)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1343", "R1332", "R1337"]
+assumptions = ["window Leech-majorant <= 12; frame-dependent definition of |y_j| (R1343); det-27 and E6 cusps not treated"]
+evidence = ["tests/test_front_b17.py::test_r1344_leech_point_in_every_cusp_frame", "notes/front-b-17.md"]
+
+[[result]]
+id = "R1345"
+title = "Front B-17: along the geodesic from the Leech point to a det-432 cusp (G -> lambda G at the Leech B field and Wilson lines) the family ratio becomes |y1/y0| ≈ kappa 3 e^{-2 pi t/3} with kappa = 0.5747 (Z/other frame) and 0.5773 (X frame), within 0.5 % of 1/sqrt3; the Leech Wilson lines only rescale the benchmark. 1/300 needs t ≈ 3.0, i.e. about 14 to 31 times the Leech height (depending on the frame)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1343", "R1336"]
+assumptions = ["the scaling of G at fixed (B, A) is taken as the geodesic to the cusp; the origin of 1/sqrt3 (interference of the three leading instantons with Wilson-line phases) is an idea to check"]
+evidence = ["tests/test_front_b17.py::test_r1345_fourier_jacobi_along_the_geodesic_to_the_cusp", "notes/front-b-17.md"]
+
+[[result]]
+id = "R1346"
+title = "Front B-17 (Q3, bigger picture): yes, the ball has cusps whose decompactifying torus is the 1/3-plane torus: at the det-432 cusps H is the symmetric Z3 torus whose right movers are the 1/3 plane and whose three fixed points carry the whole family Heisenberg group (R1342); the Z-line cusps are its geometric (large-volume, localized-Higgs) frame, the X-line cusps the T-dual frame, as in the four cusps of Gamma(3). So the family hierarchy is the size of the very torus whose fixed points give D = 4, chirality and the 3 (R1316): log(heavy/light) ≈ 2 pi Im T/3 + log(1/(3 kappa)). At the Leech point that torus is sub-stringy (Im T <= 0.22), and the families are nearly degenerate; a realistic hierarchy needs a modulus of the omega-block, not the Leech point itself"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1342", "R1344", "R1345", "R1316"]
+assumptions = ["only the omega-block decompactifies at these cusps (the fixed and zeta6 blocks are untouched), so this is the 'E-torus' part of a K3 x T^2/Z6 limit, not the full geometric limit; the B^4 moduli are taken as unlifted untwisted moduli (R1323)"]
+evidence = ["notes/front-b-17.md"]
+
+[[result]]
+id = "R1347"
+title = "Front B-17 dead ends and limits: (i) no 'leading instanton' estimate at the Leech point (|q|^{1/3} >= 0.63; the first term misses by 40 %); (ii) individual y_j are not holomorphic off the Wilson-line-free sub-ball (N_j is a sesquilinear sum over K-momenta), so frame dependence (0.95 to 1.26 at Leech) is intrinsic, not a numerical error; (iii) the det-27 (A2^3-like) cusps do not split as unimodular ⊕ K (det H = 16) and were not expanded; (iv) a single-frame value |y1/y0| at the Leech point therefore needs the physical Higgs direction, i.e. the Leech stabilizer (front-b-15)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1343", "R1344"]
+assumptions = ["statements (i)-(iii) rest on the numbers of R1344-R1345"]
+evidence = ["notes/front-b-17.md"]

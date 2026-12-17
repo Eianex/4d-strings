@@ -1,6 +1,36 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, trigésima sexta entrada): P47 no consigue a la vez un top pesado y un Higgs ligero
+## Lo último (17 de diciembre, trigésima octava entrada): la regla del 4, mejor definida
+
+**El contexto.** La regla del 4 dice que una cierta forma de enrollar las 6 dimensiones sobrantes, con la huella dactilar "6A", da exactamente 4 dimensiones grandes. Hasta ahora la comprobábamos en los 12 puntos especiales del espacio enrollado, uno por uno. Pero no estaba claro si eso era lo que la regla pide de verdad, o si estábamos exigiendo de más o de menos.
+
+**Qué hemos hecho.** Hemos separado lo que la regla necesita de lo que añadimos nosotros por el camino. Además hemos encontrado una segunda prueba que tiene que cumplir cualquier modelo que respete la regla. Consiste en contar cuántos estados de la cuerda "torcidos" hay en el estado de mínima energía, y comprobar que ese número encaja con el tamaño del espacio enrollado.
+
+**Qué sale.**
+- **La regla solo habla de un giro global, no de los 12 puntos por separado.** Mirar punto por punto solo es correcto cuando el giro del espacio y el de la simetría interna no se mezclan. *Una parte está demostrada formalmente con Lean.*
+- **Con las dos pruebas juntas quedan 296 modelos de V*,** y todos tienen como mucho 2 familias. Los 60 que parecían tener 3 no pasan la prueba nueva. *Comprobado con código, exacto.*
+- **Siguen abiertos 216 modelos** que solo podrían cumplir la regla si el espacio y la simetría interna se mezclan.
+
+**Qué significa.** Ahora sabemos con mucha más precisión qué exige la regla del 4. En V*, de momento, la regla y nuestras tres familias siguen sin coincidir. La puerta que queda es la de los modelos en los que espacio y simetría se mezclan.
+
+## 17 de diciembre (trigésima séptima entrada): ¿descartamos modelos por experimentos o por suposiciones?
+
+**El contexto.** Un modelo vale si contiene nuestro universo tal como lo medimos, aunque traiga partículas o fuerzas de más. Así que solo deberíamos descartar modelos por **experimentos** o por **inconsistencias matemáticas**, nunca por suposiciones.
+
+**Qué hemos hecho.** Hemos revisado los 17 criterios que usábamos para descartar modelos y los hemos clasificado. Después hemos repetido los recorridos quitando los que eran solo suposiciones.
+
+**Qué sale.**
+- **Casi todos los descartes importantes se apoyan en experimentos.** Por ejemplo:
+  - una cuarta familia copia de las nuestras está excluida porque cambiaría cuánto se produce el Higgs en el LHC;
+  - no se han visto partículas sueltas con cargas fraccionarias que no puedan ganar masa.
+
+  *Comprobado con código.*
+- **El "presupuesto" de 1,26 a 1,7 era una suposición:** solo vale si no hay partículas extra ligeras. Pero al quitarlo no se recupera ningún modelo, porque los descartados ya fallaban por motivos experimentales.
+- **La única reapertura es P47.** Se había descartado por necesitar "ajuste fino" (que ciertos números se compensen casi exactamente), que es una cuestión de gusto, no de experimento. Para que P47 fuera nuestro mundo harían falta partículas nuevas de unos pocos miles de GeV, que el LHC podría buscar.
+
+**Qué significa.** Los cierres son sólidos. P47 sigue siendo un candidato vivo fuera de la regla del 4, con predicciones comprobables.
+
+## 17 de diciembre (trigésima sexta entrada): P47 no consigue a la vez un top pesado y un Higgs ligero
 
 **El contexto.** El quark top es la partícula más pesada conocida. Su masa viene de su interacción con el campo de Higgs, que tiene que ser ligero (la partícula de Higgs pesa 125 GeV). En P47 hay un candidato a Higgs, el campo #4, que se acopla al top con la intensidad correcta.
 

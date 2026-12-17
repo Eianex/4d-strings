@@ -46,3 +46,4 @@ import FourDStrings.LefschetzSix
 import FourDStrings.HyperchargeGlue
 import FourDStrings.HyperchargeGlueHidden
 import FourDStrings.HyperchargeGlueLevel
+import FourDStrings.LocalGlobalFrame

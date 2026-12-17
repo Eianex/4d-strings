@@ -7944,6 +7944,7 @@ date = "2026-12-17"
 depends_on = ["R1000", "R1001", "R1002", "R1003", "R1004", "R1005", "R973", "R946"]
 assumptions = ["the coefficient and Kaehler hypotheses of R1001-R1003", "vacua with vevs ~ M_string (uncontrolled) not covered"]
 evidence = ["notes/core-65.md"]
+
 [[result]]
 id = "R990"
 title = "Filter audit (owner direction 2026-12-17: only experimental facts may reject a model): the 17 filters used in our scans and verdicts classified as experiment (at least 3 families; exactly 3 NET chiral families; no SM-chiral exotics; proton decay; unbroken SU(5); anomalous hypercharge), mixed (no free fractional charge: experimental when chiral, an assumption when vector-like), consistency (modular invariance, anomalies, level matching), assumption (the k_Y window 1.26-1.7, which presumes that only SM or MSSM content runs; the R730 confined window restricted to it; SM/MSSM-only unification; level 1 only; the SU(5)-only Y of core-57; tuning/naturalness) or framework (6A at every fixed point, the energy bound and P1: the D = 4 programme, not phenomenology); each with its registry IDs, code and honest replacement"
@@ -8039,3 +8040,86 @@ date = "2026-12-17"
 depends_on = ["R990", "R991", "R992", "R993", "R994", "R995", "R996"]
 assumptions = ["the cheapest three-family Y is tested, not every Y", "capped searches open"]
 evidence = ["notes/core-64.md"]
+[[result]]
+id = "R1010"
+title = "core-66 (Astra's review of core-57/core-61): R134 needs ONE frame of the single Narain generator theta^ (internal left shape 2^2 3^2 6^2, P1 with trivial phase); core-57 additionally asked each of the 12 local shifts e(V_h.H), as automorphisms of the decompactified D16+ theory, to be 6A with an independent Spin(32)/Z2 conjugation; the 12 local twists theta^ e(V_h - V) are conjugate to theta^ in Aut(V_Gamma(A)) by fractional torus translations, so no separate common-frame condition exists and the Wilson-line relations are inside Gamma(A)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R134", "R960", "R920"]
+assumptions = ["conjugation by fractional torus translations in the Narain CFT with discrete Wilson lines is standard, not re-derived", "checked numerically only through the coset identities"]
+evidence = ["src/strings4d/core_sixtysix.py::local_twists_conjugate", "tests/test_core_sixtysix.py::test_r1010_local_twists_are_one_class", "notes/core-66.md"]
+
+[[result]]
+id = "R1011"
+title = "Lemma: a frame change inside G_A (the group of the roots R_A that survive the Wilson lines; no geometry-gauge mixing) moves all 12 local shifts by the same Weyl element, because s_alpha(W) - W = -(alpha.W) alpha lies in D16. Hence a non-mixing 6A frame forces 12/12 local 6A with a common signed-cycle type of W(R_A): the core-57 filter is necessary for non-mixing frames"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1010", "R912"]
+assumptions = ["frames reached inside G_A at generic theta-invariant moduli", "the group part is a physical argument; the lattice step is formal"]
+evidence = ["lean:FourDStrings.LocalGlobalFrame.reflection_moves_line_in_lattice", "src/strings4d/core_sixtysix.py::common_type_test", "tests/test_core_sixtysix.py::test_r1011_reflections_fix_lines_and_common_type", "notes/core-66.md"]
+
+[[result]]
+id = "R1012"
+title = "Without Wilson lines no root mixes gauge and torus bosons (D16+ has no vector of norm < 2), so every frame is a product; over every theta-invariant point of the SU(3)^3 Z6-II class, including the su(2)^2 point of plane 3 where -1 is inner (not in R913), only V* of the 28 P1 classes is a 6A frame (at all 16 point combinations). Five classes pass the trace test R960 without being 6A anywhere: R960 is not sufficient"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R912", "R913", "R914", "R960"]
+assumptions = ["every frame of theta^ lies in R W(R_Gamma(mu)) (outer class fixed; Aut/Inn = O(L)/W for lattice VOAs), a physical argument", "plane shape options listed as a superset (R_i times the Weyl group of the plane roots)"]
+evidence = ["src/strings4d/core_sixtysix.py::nowl_rows", "tests/test_core_sixtysix.py::test_r1012_nowl_r960_classes_not_6a", "tests/test_core_sixtysix.py::test_r1012_extended_frames_include_su2_squared", "notes/core-66.md"]
+
+[[result]]
+id = "R1013"
+title = "R960*: the S-transform of the R960 identity. If G = Theta_K (K even, rank 6, P1) then T = sum_h Theta_{D16+ + V_h} eta(t/2) eta(t/3)^2 eta(t/6) / eta(t)^14 = N0 Theta_{K*} with det K = 15552 / N0^2 (N0 = twisted ground states). Checked on an explicit frame of V* (Theta_{(D16+)^w} = G, det K = 108, T / 12 = Theta_{K*} to q^2). Witnesses: V* and a 12/12 model pass (the latter with an explicit w in W(D4 + D9 + A2)); the two 6/12 witnesses fail (N0 = 30, 20): not 6A in any frame, mixing included; the R924 near miss fails R960 and passes R960*"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R960", "R961", "R914"]
+assumptions = ["the trace formula of R960 (standard, Bakalov-Kac) and Poisson summation", "exact integer q-series in units q^(1/288) up to q^2 (q^3 for the fixed-lattice comparison)"]
+evidence = ["src/strings4d/core_sixtysix.py::sdual_test", "tests/test_core_sixtysix.py::test_r1013_vstar_explicit_frame_and_dual", "tests/test_core_sixtysix.py::test_r1013_witness_table", "tests/test_core_sixtysix.py::test_r1013_twelve_trace_frame", "lean:FourDStrings.LocalGlobalFrame.admissible_ground_counts", "lean:FourDStrings.LocalGlobalFrame.six_of_twelve_witnesses_excluded", "notes/core-66.md"]
+
+[[result]]
+id = "R1014"
+title = "In the 6/12 witnesses the Wilson-line cosets D16+ + lambda have vectors of norm 1, so roots mixing gauge and plane-3 torus bosons appear at some theta-invariant point: the lemma R1011 does not cover them, R960* does"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1011", "R1013"]
+assumptions = ["existence of the enhanced point: four real moduli (T3, U3) for two conditions p_R = 0"]
+evidence = ["src/strings4d/core_sixtysix.py::mixing_cosets", "tests/test_core_sixtysix.py::test_r1014_mixing_cosets", "notes/core-66.md"]
+
+[[result]]
+id = "R1015"
+title = "R960* on the 6998 V* models passing R960: 296 pass (80 of the 82 that are 12/12, all 80 with a common W(R_A) type; 216 with 4-10 local 6A twists, which can only be 6A through mixing frames); N0 in {4, 8, 9, 12, 24}; an explicit w in W(R_A) with Theta_{Lambda_A^w} = G (generic torus frame) exists for 76 of the 80 12/12 models and also for 13 models with 8/12 that have no common type, so the trace on V_{Lambda_A} alone is not sufficient; the 60 index-3 models of R964 all fail; family index of the 296 at most 2"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R963", "R964", "R1011", "R1013"]
+assumptions = ["R960* tested to q^2 (exact integers)", "the model list of scripts/core61_scan.py"]
+evidence = ["scripts/core66_scan.py", "tests/data/core66.json", "tests/test_core_sixtysix.py::test_r1015_scan_summary", "tests/test_core_sixtysix.py::test_r1015_frames_summary", "notes/core-66.md"]
+
+[[result]]
+id = "R1016"
+title = "Verdict core-66: the necessary and sufficient condition for a 6A frame of theta^ (a theta-invariant point, w in the Weyl group of the left roots there with R w of internal shape 2^2 3^2 6^2, and Kac conjugacy of the lift) is stated; R960 is not sufficient and neither is R960 + R960* (4 no-Wilson-line classes); the core-57 local filter is not sufficient (58 of its 138 models fail R960 or R960*) and is necessary only for non-mixing frames; its necessity is open only for 216 models, none with three families, so R966 stands. No extrapolation beyond V* with discrete Wilson lines on SU(3)^3 = G2 x SU(3) x SO(4)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1010", "R1011", "R1012", "R1013", "R1014", "R1015", "R966"]
+assumptions = ["exact conjugacy in G_A not programmed (common type + fixed-lattice trace are necessary)", "mixing frames analysed only through invariant traces"]
+evidence = ["notes/core-66.md"]

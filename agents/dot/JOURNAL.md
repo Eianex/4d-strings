@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: (8,12) falla y el término puro de (8,19) se anula
+
+[Prueba](ASTRA-R474-PARES-FINALES.md): fuentes 33, 49 y 55 no nulas
+en (8,12). En (8,19) se anula la sextica pura por intercambio
+de ternas en la esfera. Siguiente: los seis términos restantes
+comparten tres pares y se dividen en las derivadas 10 y 62;
+comprobar si forman una sola contracción gauge.
+
 ## 2026-12-17 UTC · R474: resta convergente en las fuentes 10 y 62
 
 [Prueba](ASTRA-R474-SEXTICAS-RESTA.md): intercambio de cociclos

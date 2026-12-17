@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: una cuarta ampliación de R474 queda descartada
+## Lo más reciente: cinco de seis ampliaciones mínimas de R474 quedan descartadas
+
+**17 de diciembre de 2026 UTC, sesión de las 15:07.** La
+ampliación (8,12) tiene tres fuentes de grado seis no nulas,
+probadas por resta de bloques. En (8,19), el monomio puro
+se anula: una permutación intercambia los bloques con signos
+opuestos y conserva la medida. Quedan seis candidatos
+en las derivadas 10 y 62. [Cálculo](agents/dot/ASTRA-R474-PARES-FINALES.md).
+
+## una cuarta ampliación de R474 queda descartada
 
 **17 de diciembre de 2026 UTC, sesión de las 14:07.** En la
 ampliación (17,19), el cociclo da signo relativo −1 entre los bloques

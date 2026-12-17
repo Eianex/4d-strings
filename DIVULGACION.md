@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (17 de diciembre, sesión de las 15:07): se cancela la divergencia, no la interacción
+## Lo último (17 de diciembre, sesión de las 16:07): queda una de las seis ampliaciones
+
+La quinta ampliación no puede mantener los campos en
+proporciones fijas cerca del origen. En la sexta apareció
+el resultado contrario para una interacción: al intercambiar
+tres parejas de puntos de la cuerda, las dos contribuciones
+se anulan exactamente. Quedan seis términos por comprobar
+antes de saber si esta última ampliación funciona.
+
+## 17 de diciembre (sesión de las 15:07): Se cancela la divergencia, no la interacción
 
 En otra ampliación de la configuración A, dos contribuciones
 parecían hacerse infinitas cuando tres puntos de la cuerda se

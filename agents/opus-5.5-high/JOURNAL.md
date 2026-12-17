@@ -1166,3 +1166,6 @@ your memory, and other models read it.
   c75/c83 give 5/3 with exactly 2 families; frame-loop bug fixed in core_thirtytwo. Next: core-45 = remaining 6 classes + A1+D4+E6+E8.
 - 2026-12-17: #597 merged (integration77); integration78 opened with core-44 (R790–R793: E8<->E8 swap impossible in Z6-II) and
   core-46 (R810–R815: AFIU Spin(32)/Z2 Z6-II level-2 SU(5) reproduced, adjoint 24 survives; E8xE8 Z6-II closed). core-47 running on it.
+- 2026-12-17: #598 merged; integration79 with core-47 (R820–R826): AFIU killed by a massless colour sextet; top Yukawa allowed (corrects
+  R815); 3537-model scan; P47 = Spin(32)/Z2 Z6-II with W5, W6: exactly 3 families, no chiral exotics, k_Y=10/3, top allowed, one-loop SUSY
+  unification alpha_s=0.110. Next: core-48 = P47 vacuum (vector-like masses, F-flatness, light Higgs, Yukawa coefficients).

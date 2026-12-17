@@ -105,11 +105,15 @@ def run(key: str, j: int, typ: str, row: dict) -> dict:
         rec["sm"] = [{k: v for k, v in s.items() if k != "irreps"} for s in sm]
         rec["confined"] = []
         for s in sm:
-            rows = c43.confined_scan(raw, s["colour"], tuple(s["weak"]), cap=6.0)
+            # types B, B': every glue class up to 6; type A (the D4 + E8^2 algebra, 432 glue
+            # classes per embedding): the R730 window classes (k_min 4/3, 3/2) up to 1.7
+            rows = (c43.confined_scan(raw, s["colour"], tuple(s["weak"]), cap=1.7,
+                                      window_only=True) if typ == "A" else
+                    c43.confined_scan(raw, s["colour"], tuple(s["weak"]), cap=6.0))
             rec["confined"].append({"colour": s["colour"], "weak": s["weak"],
                                     "floors": sorted({r["exact"] for r in rows
                                                       if r["exact"] is not None}),
-                                    "glue_classes": len(rows)})
+                                    "glue_classes": len(rows), "window_only": typ == "A"})
         if typ in KEEP_RAW:
             rec["raw"] = raw
             rec["irreps"] = [s["irreps"] for s in sm]

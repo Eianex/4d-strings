@@ -95,41 +95,46 @@ def reduce_basis(nb: dict, perm: np.ndarray | None = None) -> dict:
     return out
 
 
-def smith_size(nb: dict) -> int:
-    """Largest integer the twisted-module code (core_twentyone.lattice_data and TwistedGround for
-    theta^2, theta^3, with `snf`) stores in int64 for this basis: adapted Smith bases and
-    transforms. Above ~1e8 the cocycle products overflow."""
+def smith_size(nb: dict) -> dict:
+    """Largest integers the twisted-module code (core_twentyone.lattice_data and TwistedGround
+    for theta^2, theta^3, with `snf`) stores in int64 for this basis. 'quad': the adapted bases
+    and S (they enter quadratic cocycle products such as basis P basis^T: must stay below
+    ~1e8); 'lin': T and the inverse basis (only linear uses: coordinates)."""
     from strings4d.lattice_lift import integer_kernel
 
     gm = sp.Matrix([[int(x) for x in r] for r in nb["gram"]])
     g = sp.Matrix([[int(x) for x in r] for r in nb["g"]])
     n = gm.shape[0]
-    big = 0
+    quad = lin = 0
+
+    def mx(m):
+        return max(abs(int(x)) for x in m)
+
     for k in (1, 2, 3):
         gk = g**k
         ifix = integer_kernel(gk - sp.eye(n))
         kk = integer_kernel(gm * ifix.T)
         mk = (gk - sp.eye(n)) * kk.T * (kk * kk.T).inv()
         _, s, t = snf(mk)
-        mats = [t.inv() * kk, t, s]
+        kp = t.inv() * kk
+        quad, lin = max(quad, mx(kp), mx(s)), max(lin, mx(t))
         if k == 1:
             _, _, t0 = snf(kk)
-            basis = (t.inv() * kk).col_join(t0.inv()[kk.shape[0]:, :])
-            mats += [basis, basis.inv()]
-        big = max(big, *(max(abs(int(x)) for x in m) for m in mats))
-    return big
+            basis = kp.col_join(t0.inv()[kk.shape[0]:, :])
+            quad, lin = max(quad, mx(basis)), max(lin, mx(basis.inv()))
+    return {"quad": quad, "lin": lin}
 
 
 def model(key: str, idx: int) -> dict:
     """Neighbour lattice of stable group idx of line key, LLL-reduced, with its consistency
-    (core_fortyone.consistency) and the size of its twisted-module integers."""
+    (core_fortyone.consistency) and the size of its twisted-module integers (`smith_size`)."""
     p, _ = line_of(key)
     ub, anti = stable_groups(key)[idx]
     nb = reduce_basis(next(x for x in c41.neighbours(ub, p) if x["anti"] == anti))
+    size = smith_size(nb)
+    assert size["quad"] < 10**6 and size["lin"] < 10**12, size
     cs = c41.consistency(nb)
     assert cs["ok"], cs
-    size = smith_size(nb)
-    assert size < 10**7, size
     return {**nb, "smith_size": size}
 
 
@@ -138,6 +143,44 @@ def model(key: str, idx: int) -> dict:
 
 def _ground_weights(m21, k: int) -> dict:
     return c26._ground_weights(m21, k, K)
+
+
+def invariant_matrix(m) -> np.ndarray:
+    """B(cart_i, cart_j) for the Cartan basis of g0: core_twentysix.invariant_form evaluated in
+    one batch per simple ideal (one tensordot per ideal instead of two per pair; the same
+    formula: Killing_c / (2 h_c) on each ideal, the lattice metric on the centre)."""
+    ct_ = m.ct
+    ca = ct_.current_algebra(K)
+    ads = np.array(ct_.fixed_subalgebra(K)["ads"])
+    nh, rootc, glf = ca["nh"], ca["rootc"], ca["gram_l"]
+    roots = np.array(ca["roots"], dtype=np.int64)
+    gm = np.array([[int(x) for x in r] for r in ct_.model_basis(K)["gram"].tolist()])
+    comp = c26._components(roots, gm)
+    cart = ct_.gauge_algebra(K)["cartan"]
+    r = cart.shape[1]
+    out = np.zeros((r, r), dtype=complex)
+    allc = []
+    for cc in sorted(set(comp)):
+        idx = [i for i, x in enumerate(comp) if x == cc]
+        cols = rootc[idx].T
+        u, sv, _ = np.linalg.svd(cols)
+        bas = u[:, :int(np.sum(sv > 1e-8))]
+        allc.append(bas)
+        pc = bas @ np.linalg.inv(bas.T @ glf @ bas) @ bas.T @ glf
+        hc = len(idx) / bas.shape[1]
+        xs = np.zeros_like(cart)
+        xs[:nh] = pc @ cart[:nh]
+        for i in idx:
+            xs[nh + i] = cart[nh + i]
+        ax = np.tensordot(xs.T, ads, axes=(1, 0))            # (r, d, d)
+        out += np.einsum("iab,jba->ij", ax, ax) / (2 * hc)
+    if allc:
+        rb = np.hstack(allc)
+        pr = rb @ np.linalg.pinv(rb.T @ glf @ rb) @ rb.T @ glf
+    else:
+        pr = np.zeros((nh, nh))
+    pz = (np.eye(nh) - pr) @ cart[:nh]
+    return out + pz.T @ glf @ pz
 
 
 SNF_PATCH = (("from sympy.matrices.normalforms import smith_normal_decomp",
@@ -162,11 +205,7 @@ def sector_weights(nb: dict, tag: str = "") -> dict:
     m = mods["c21"]
     rel = m.twisted(K).check_relations()
     un = m.untwisted_h0_weights(K)
-    cart = m.ct.gauge_algebra(K)["cartan"]
-    bf = c26.invariant_form(m, K)
-    bmat = np.array([[bf(cart[:, i], cart[:, j]) for j in range(cart.shape[1])]
-                     for i in range(cart.shape[1])])
-    return {"m": m, "B": bmat, "untwisted": [mu for j in (1, 2, 3) for mu in un[j]],
+    return {"m": m, "B": invariant_matrix(m), "untwisted": [mu for j in (1, 2, 3) for mu in un[j]],
             "theta": list(m.theta_weights(K)), "g2": _ground_weights(m, 2),
             "g3": _ground_weights(m, 3),
             "theta_relations": {"sigma_err": rel["sigma_relation_err"],
@@ -388,6 +427,14 @@ def _ip(raw: dict, a: list, b: list) -> F:
     return F(str(2 * (va.T * ki * vb)[0, 0]))
 
 
+def cartan(raw: dict, f: int) -> tuple:
+    """Cartan matrix of factor f in the stored order of its simple roots (not always a chain:
+    the su(6) of core-32 is stored as 3 - 2 - 0 - 1 - 4)."""
+    ki = np.linalg.inv(np.array([[float(F(x)) for x in r] for r in raw["kform"]]))
+    rs = [np.array([float(F(x)) for x in a]) for a in raw["roots"][f]]
+    return tuple(tuple(int(round(2 * (a @ ki @ b) / (b @ ki @ b))) for b in rs) for a in rs)
+
+
 def sp4_roles(raw: dict, f: int) -> dict:
     """For an sp(4) factor f of raw: index of its long simple root, of its short one, and the
     long root r' = 2 short + long orthogonal to the long simple root (the commutant su(2)')."""
@@ -480,12 +527,16 @@ def glue_sets(raw: dict, colour_f: int, weak: tuple) -> list:
     return out
 
 
-def confined_scan(raw: dict, colour_f: int, weak: tuple, cap: float = 1.7) -> list:
+def confined_scan(raw: dict, colour_f: int, weak: tuple, cap: float = 1.7,
+                  window_only: bool = False) -> list:
     """Exact 3-family k_Y floor below cap with charges quantised modulo each hidden glue class
-    (core_thirtyeight.confined_floor), both readings (direct and CP-conjugate)."""
+    (core_thirtyeight.confined_floor), both readings (direct and CP-conjugate). window_only:
+    only the classes whose R730 minimum k_min(h_c) is 4/3 or 3/2."""
     iw = sp4_roles(raw, weak[0])["long"] if weak[1] == "sp4-long" else 0
     out = []
     for sel, h in glue_sets(raw, colour_f, weak):
+        if window_only and c38.kmin(h) not in (F(4, 3), F(3, 2)):
+            continue
         for conj in (False, True):
             pt, chi = confined_point_x(raw, (colour_f, 0), (weak[0], iw), sel, conj)
             r = c38.confined_floor(pt, chi, 3, cap)
@@ -521,8 +572,7 @@ def sub_labels(raw: dict, colour_f: int, weak: tuple) -> tuple:
         if not typ.startswith("A"):
             raise ValueError(typ)
         names.append(f"su({rank + 1})_{fd[f]['level']}")
-        cms.append(tuple(tuple(int(i == j) * 2 - int(abs(i - j) == 1) for j in range(rank))
-                         for i in range(rank)))
+        cms.append(cartan(raw, f))
         idx.append(f)
     labs = []
     for lb in raw["labels"]:
@@ -635,7 +685,75 @@ def _rdiv(a: int, b: int) -> int:
     return q if b > 0 else -q
 
 
+def _lll_rows(rows: list) -> tuple:
+    """LLL of integer rows: (reduced rows, unimodular U with reduced = U rows)."""
+    from sympy import ZZ
+    from sympy.polys.matrices import DomainMatrix
+
+    if len(rows) <= 1:
+        return [list(r) for r in rows], [[int(i == j) for j in range(len(rows))]
+                                          for i in range(len(rows))]
+    dm = DomainMatrix([[ZZ(int(x)) for x in r] for r in rows], (len(rows), len(rows[0])), ZZ)
+    red, u = dm.lll_transform()
+    return ([[int(x) for x in r] for r in red.to_Matrix().tolist()],
+            [[int(x) for x in r] for r in u.to_Matrix().tolist()])
+
+
+def _size_reduce(x: list, basis: list) -> tuple:
+    """x - c.basis with integer c rounding the least-squares coefficients (Babai, twice)."""
+    if not basis:
+        return list(x), [0] * 0
+    b = np.array(basis, dtype=float)
+    cs = np.zeros(len(basis), dtype=object)
+    xv = np.array(x, dtype=object)
+    for _ in range(2):
+        c = np.rint(np.linalg.lstsq(b.T, xv.astype(float), rcond=None)[0]).astype(np.int64)
+        xv = xv - np.array(c, dtype=object).dot(np.array(basis, dtype=object))
+        cs = cs + np.array(c, dtype=object)
+    return [int(v) for v in xv], [int(v) for v in cs]
+
+
 def snf(a, domain=None) -> tuple:
+    """Smith normal form D = S A T with small transforms: `_snf_raw`, then (full column rank)
+    the adapted basis P = T^-1 is LLL-reduced block by block (rows with equal d_i; a row may
+    take integer multiples of earlier rows, whose d_j divides d_i), T' = T U^-1,
+    S'_top = (D U D^-1) S_top, the relation rows S_bottom are LLL-reduced and S'_top is size
+    reduced against them. Same D."""
+    d, s, t = _snf_raw(a)
+    r, c = d.shape
+    dd = [int(d[i, i]) for i in range(min(r, c))]
+    if r < c or any(x == 0 for x in dd):
+        return d, s, t
+    am = sp.Matrix(a)
+    pm = [[int(x) for x in row] for row in t.inv().tolist()]
+    u = [[0] * c for _ in range(c)]
+    new_p: list = [None] * c
+    for val in sorted(set(dd), key=lambda v: (dd.index(v), v)):
+        idx = [i for i in range(c) if dd[i] == val]
+        earlier = [j for j in range(c) if new_p[j] is not None and val % dd[j] == 0]
+        red, ub = _lll_rows([pm[i] for i in idx])
+        for k, i in enumerate(idx):
+            row, cf = _size_reduce(red[k], [new_p[j] for j in earlier])
+            new_p[i] = row
+            for k2, i2 in enumerate(idx):
+                u[i][i2] += ub[k][k2]
+            for jj, j in enumerate(earlier):     # new_p[j] = sum_m u[j][m] pm[m]
+                for m in range(c):
+                    u[i][m] -= cf[jj] * u[j][m]
+    um = sp.Matrix(u)
+    assert um * sp.Matrix(pm) == sp.Matrix(new_p) and abs(um.det()) == 1
+    t2 = t * um.inv()
+    v = sp.Matrix(c, c, lambda i, j: sp.Integer(dd[i] * u[i][j]) / dd[j])
+    assert all(x.is_integer for x in v)
+    top = v * s[:c, :]
+    bot, _ = _lll_rows(s[c:, :].tolist()) if r > c else ([], None)
+    top_rows = [_size_reduce([int(x) for x in top.row(i)], bot)[0] for i in range(c)]
+    s2 = sp.Matrix(top_rows + bot) if bot else sp.Matrix(top_rows)
+    assert s2 * am * t2 == d and abs(s2.det()) == 1
+    return d, s2, t2
+
+
+def _snf_raw(a) -> tuple:
     """Smith normal form D = S A T (sympy Matrices, the convention of sympy's
     smith_normal_decomp), by elimination with the smallest pivot and nearest-integer quotients,
     which keeps S and T small (sympy's transforms reach 1e64 on some Wilson-line lattices)."""
@@ -700,8 +818,7 @@ def irreps_summary(raw: dict) -> list | None:
 
     if not all(t.startswith("A") for t, _ in raw["factors"]):
         return None
-    cms = [tuple(tuple(2 * int(i == j) - int(abs(i - j) == 1) for j in range(r))
-                 for i in range(r)) for _, r in raw["factors"]]
+    cms = [cartan(raw, f) for f in range(len(raw["factors"]))]
     labs = [tuple(tuple(x) for x in lb) for lb in raw["labels"]]
     dec = peel(labs, cms)
     tot: Counter = Counter()

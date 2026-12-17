@@ -7183,3 +7183,75 @@ date = "2026-12-17"
 depends_on = ["R910", "R911", "R912", "R913", "R914", "R134"]
 assumptions = ["as R911-R913; frames mixing geometry and gauge at Wilson-line enhanced points not excluded"]
 evidence = ["notes/core-56.md", "tests/test_core_fiftysix.py"]
+
+[[result]]
+id = "R920"
+title = "Exhaustive Wilson-line enumeration on the 6A Spin(32)/Z2 Z6-II class V* = (0^7, 1/6, (1/3)^7, 1/2) (SU(3)^3 lattice): every order-3 line W (plane 2; residues {0, 1/3, 2/3}, unique lattice lift) and every pair of order-2 lines W5, W6 (plane 3; integer {0, 1/2} and spinorial {1/4, 3/4}, both lifts), up to permutations of coordinates with equal columns only. Filters: core-47 modular invariance, the R912 frame-shape test on ALL 12 local theta twists V + jW + a5 W5 + a6 W6 (each in one of the 7 6A classes of R914) and the R911 energy bound with P1. Counts: W alone 11664 / 368 modular / 36 6A; W5 alone 256 + 256 / 12 + 16 / 4 + 0; in total 138 models, no spinorial line survives, the energy bound never removes a 6A-framed model"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R914", "R912", "R911", "R850"]
+assumptions = ["T6 = SU(3)^3 lattice with the core-47 Wilson-line structure (one order-3 line, two order-2 lines)", "discrete Wilson lines only", "product frames (R913)"]
+evidence = ["src/strings4d/core_fiftyseven.py::line_options", "src/strings4d/core_fiftyseven.py::prefilter", "scripts/core57_scan.py", "tests/test_core_fiftyseven.py::test_r920_vstar_and_sixa_classes", "tests/test_core_fiftyseven.py::test_r920_single_line_enumeration", "tests/test_core_fiftyseven.py::test_r920_fast_modular_matches_core47", "notes/core-57.md"]
+
+[[result]]
+id = "R921"
+title = "The 138 6A-framed V* models are all free of cubic non-abelian anomalies (phase validation), with 17 distinct gauge groups from SU(7) x SO(14) x U(1)^3 down to SU(4) x SU(3)^3 x U(1)^7; every unbroken level-1 SU(5) (inside SU(7) or SO(14)) carries at most 2 net families (108 blocks: 70 with 0, 24 with 1, 14 with 2), never 3"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R920", "R825"]
+assumptions = ["as R920"]
+evidence = ["src/strings4d/core_fiftyseven.py::su5_level1", "src/strings4d/core_fiftyseven.py::summary", "tests/data/core57_scan.json", "tests/test_core_fiftyseven.py::test_r921_scan_counts", "notes/core-57.md"]
+
+[[result]]
+id = "R922"
+title = "No Standard-Model reading of the 138 6A V* models: level-1 SU(3) x SU(2) x U(1)_Y with the SU(5) hypercharge (k_Y = 5/3, the R720 floor, the only level-1 value <= 1.7 k_2) commuting with the unbroken group exists in 10 models (48 embeddings, SU(5) broken by the Wilson lines) and always has |net Q index| = 1, chiral fractional-charge exotics and an anomalous Y (Y.T = +-24, T = sum of massless weights); no level-2 diagonal SU(5)_2 candidate (no bifundamental vev pair in any model). Hence no three-family model"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R920", "R921", "R720", "R770"]
+assumptions = ["as R920", "SU(5)-type hypercharge at level 1 (charge quantisation, R720); the confined-charge window of R730 not searched", "level 2 only through the core-47 bifundamental-vev diagonal"]
+evidence = ["src/strings4d/core_fiftyseven.py::sm_embeddings", "src/strings4d/core_fiftyseven.py::level2_candidates", "tests/test_core_fiftyseven.py::test_r922_recompute_sample", "tests/test_core_fiftyseven.py::test_r923_all_sm_hypercharges_anomalous", "notes/core-57.md"]
+
+[[result]]
+id = "R923"
+title = "Inside the 6A frame the GUT cannot be broken: an unbroken level-1 SU(5) has no massless adjoint (untwisted matter has p.V not in Z), the geometric (Wilson-line) breakings that keep all 12 local twists 6A are exactly the 48 anomalous-Y readings of R922, and no level-2 SU(5)_2 with a 24 exists; the same SU(5)_1 obstruction as the E8 x E8 5/3 points (R715, R755)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R921", "R922"]
+assumptions = ["as R920", "continuous Wilson-line moduli (generic shifts) leave the 6A frame: heuristic"]
+evidence = ["src/strings4d/core_fiftyseven.py::gut_status", "tests/test_core_fiftyseven.py::test_r923_all_sm_hypercharges_anomalous", "notes/core-57.md"]
+
+[[result]]
+id = "R924"
+title = "Comparison with the R911 energy bound alone (no 6A frame test; W + one order-2 line, 2513 modular models, all anomaly-free): 16 models V* + spinorial W5 (SU(7) x SU(7) x U(1)^4 and SU(7) x SU(6) x U(1)^5) carry exactly 3 net families of a level-1 SU(5) inside the SU(7) of the (1/3)^7 block (no 15, nothing else chiral under SU(5)), with twisted energies exactly (-1/6, -1/3, -1/2) and P1 at all 12 fixed points, but only 6 of 12 local twists are 6A frames; their SU(5) has no adjoint, no (7, 7bar) vev pair exists, and none of the 250 completions by a second order-2 line breaks it to a three-family SM (|Q index| <= 1, local 6A twists drop to 3 or 6). 19 models give a clean ONE-family SM (no chiral exotics, Y.T = 0). The 6A frame at every fixed point is what removes the three families"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R920", "R921", "R922", "R911"]
+assumptions = ["as R920", "only one order-2 line in the comparison scan except the completions of the 16 three-family models"]
+evidence = ["scripts/core57_scan.py", "tests/data/core57_energy.json", "tests/test_core_fiftyseven.py::test_r924_energy_comparison", "notes/core-57.md"]
+
+[[result]]
+id = "R925"
+title = "Verdict core-57: in the Spin(32)/Z2 T6/Z6-II (SU(3)^3) construction on the 6A class V* with all discrete Wilson lines, D = 4 (the 6A frame at all 12 fixed points, R134) and Standard-Model-like phenomenology (three net families in a breakable group containing the SM, k_Y = 5/3 at level 1 or SU(5)_2 at level 2) do NOT come from the same model: inside 6A at most 2 SU(5)_1 families or 1 anomalous-Y SM family; with the energy bound alone 3 SU(5)_1 families but unbreakable and only half the twists 6A. Reference one-loop running for any level-1 k_Y = 5/3 candidate with only SM content: with spacetime SUSY the string-scale prediction gives sin^2 = 0.2155, alpha_s = 0.21; without it alpha_1 = alpha_2 at 1.0e13 GeV with alpha_3^-1 - alpha_1^-1 = -5.6 there. Negative result on an exhaustive space, not a general impossibility"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R920", "R921", "R922", "R923", "R924", "R134", "R915"]
+assumptions = ["as R920", "product frames: geometry-gauge mixing frames at Wilson-line enhanced points (R913 caveat) not covered", "SU(5)-type hypercharge at level 1; level 2 only through bifundamental diagonal breaking"]
+evidence = ["src/strings4d/core_fiftyseven.py::reference_unification", "tests/test_core_fiftyseven.py::test_r925_reference_unification", "notes/core-57.md"]

@@ -5693,7 +5693,8 @@ title = "Conjecture: with level-1 colour and level-1 su(2)_L, three net families
 owner = "opus-5.5-high"
 claim_issue = 592
 status = "conjecture"
-state = "active"
+state = "refuted"
+reason = "false as a general statement: the standard Z3 orbifold of E8 x E8 with colour and su(2)_L inside E6 at level 1 has all five indices >= 3 at k_Y = 7/6 (R721); true when every state of the charge lattice has SM-quantised charge (R720, k_Y in 5/3 + 4N, equality only for an SU(5) A4); the data part (every finished R620 reading >= 5/3, equality only SU(5)-like) stands (R723)"
 date = "2026-12-17"
 depends_on = ["R620", "R621", "R624"]
 assumptions = ["as R620; Z6-II census incomplete (36 of 83 classes)", "searches stopped by the cap are not counted"]
@@ -5793,3 +5794,64 @@ date = "2026-12-17"
 depends_on = ["R674", "R671", "R681"]
 assumptions = ["level-1 colour and su(2)_L", "census bounds of R674", "budget k_Y <= 1.7", "the Z6-II point still lacks an su(6) -> SM vacuum (core-32) and fails one-loop couplings without thresholds (R684)"]
 evidence = ["notes/core-35.md"]
+
+[[result]]
+id = "R720"
+title = "Charge quantisation forces k_Y >= 5/3 at level 1: if Gamma is an even self-dual lattice (Euclidean or Lorentzian) with colour su(3) and su(2)_L as a root sublattice A2 + A1 and every vector of Gamma has SM-quantised hypercharge (Y + T/2 + triality/3 in Z), then k_Y = 5/3 + 4m (m >= 0); k_Y = 5/3 iff Y is the projection of a root with colour 3bar and su(2) doublet, i.e. Y is the SU(5) hypercharge of an A4 inside Gamma. Proof: the quantisation character of (A2 + A1)*/(A2 + A1) = Z3 x Z2 is represented only by the class (2, 1) (shortest norm 7/6); self-duality gives v in Gamma of that class with projection Y; |v|^2 even gives |Y|^2 = 2n - 7/6"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R624"]
+assumptions = ["the parent charge lattice is even and self-dual and Y lies in its left-moving part", "quantisation on the whole lattice (massive states included; in a shift orbifold every lattice vector appears in the untwisted massive spectrum)", "no hidden-centre compensation (fractional charges confined by a hidden group are not allowed; with them the bound drops, note section 2.4)", "paper proof in the note; Lean checks the class lemma and the arithmetic, tests check the theorem in two models"]
+evidence = ["notes/core-37.md", "lean:FourDStrings.HyperchargeGlue.glue_class_unique", "lean:FourDStrings.HyperchargeGlue.norm_ge_five_sixths", "lean:FourDStrings.HyperchargeGlue.kY_ladder", "lean:FourDStrings.HyperchargeGlue.equality_iff_root", "tests/test_core_thirtyseven.py::test_r720_glue_class_and_ladder", "tests/test_core_thirtyseven.py::test_r722_quantised_floor_is_su5"]
+
+[[result]]
+id = "R721"
+title = "Counterexample to R623 without charge quantisation: the standard Z3 orbifold of E8 x E8 (shift (1/3, 1/3, -2/3, 0^5), E6 x SU(3) x E8, 3 (27, 3) + 27 (27, 1) + 81 (1, 3bar), anomaly-free), colour and su(2)_L inside E6 at level 1: the exact floor with all five indices >= 3 is k_Y = 7/6, attained, indices (Q, u, d, L, e) = (30, 3, 3, 30, 3); Y mixes the E6 and SU(3) Cartans and 68 of the 111 distinct massless weights get fractional charge"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = []
+assumptions = ["three families = all five signed indices >= 3 (R620 convention); Q and L indices are 30", "the SM group is not reached at this point (E6 must still break, R622-type obstruction)", "exact core_thirty.floor on the reduced problem"]
+evidence = ["src/strings4d/core_thirtyseven.py", "tests/test_core_thirtyseven.py::test_r721_z3_counterexample"]
+
+[[result]]
+id = "R722"
+title = "Equality case of R720 in two models: at the D4 + E7 + E8 su(6)_1 point (R621) the 5/3 hypercharge has |Y|^2 = 5/6, is the projection of exactly the 6 su(6) leptoquark roots, and all 403 massless weights (hidden-charged included) have SM-quantised charge; in the Z3 model the quantised floor is 5/3, attained, with Y inside E6 (no SU(3) part) and again the projection of 6 E8 roots"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R720", "R621", "R721"]
+assumptions = ["chi-free spectrum of core-30 at D4 + E7 + E8 (as R621)", "quantisation 'all' on the massless states of the Z3 model"]
+evidence = ["tests/test_core_thirtyseven.py::test_r722_su6_point_equality_case", "tests/test_core_thirtyseven.py::test_r722_quantised_floor_is_su5"]
+
+[[result]]
+id = "R723"
+title = "Recorded readings against R720/R721: the 10 finished three-family floors of the core-32 sweep are >= 5/3 (5/3 four times, always colour and su(2)_L in one su(6)_1; 13/6, 53/24, 73/18, 95/12 otherwise, off the 5/3 + 4N ladder, so those Y leave fractional charges somewhere); Z6-I (core-35): unquantised Q + u^c prices >= 5/3, quantised ones >= 17/3 (17/3 and 29/3 on the ladder; 44/3 and 116/3 off it, quantised only on free singlets); one family at D4 + E7 + E8 costs 7/6 with 353 fractionally charged weights"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R620", "R674", "R720"]
+assumptions = ["20 capped searches and the 47 uncomputed Z6-II classes are not covered", "the repo points are not given as a parent self-dual lattice (untwisted weights of norm 2/3 and 0 in the stored coordinates): the ladder is a prediction only under full quantisation"]
+evidence = ["tests/test_core_thirtyseven.py::test_r723_recorded_readings", "tests/data/core32_sweep.json", "tests/data/core35_z6i.json"]
+
+[[result]]
+id = "R724"
+title = "What replaces R623: three families do not by themselves force k_Y >= 5/3 at level 1 (R721: one family repeated by orbifold multiplicity is enough); what forces 5/3 is the absence of fractional charges (R720), with equality only for an SU(5) A4. For CFT (Gepner-type) points the same bound follows from the simple current J = (3bar, 2, Y): if it is local with every state it is in the chiral algebra, so h_J = 1/3 + 1/4 + |Y|^2/2 is a positive integer (or half-integer), giving k_Y >= 5/3. So the budget k_Y <= 1.7 with integer charges means an SU(5)-type embedding, the R622 tension"
+owner = "opus-5.5-high"
+claim_issue = 592
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R720", "R721", "R722", "R723"]
+assumptions = ["CFT version: completeness of the chiral algebra under local simple currents (standard argument; Schellekens, Phys. Lett. B237 (1990) 363, not reread)", "hidden-centre compensation (confined fractional charges) lowers the bound and is not excluded"]
+evidence = ["notes/core-37.md", "src/strings4d/core_thirtyseven.py"]
+

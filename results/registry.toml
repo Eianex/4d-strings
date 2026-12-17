@@ -10555,3 +10555,123 @@ date = "2026-12-17"
 depends_on = ["R1421", "R1422", "R1423", "R1424", "R1412", "R1411", "R1401", "R1417", "R1505"]
 assumptions = ["each link carries its own status (notes/front-b-18.md §7); the synthesis is a reading of those links as one statement; the identification of 'the' 1/2 + 1/3 + 1/6 = 1 of the mandate with the right twist angles is an interpretation (same arithmetic identity, 1 + 2 + 3 = 6)"]
 evidence = ["notes/front-b-18.md"]
+[[result]]
+id = "R1600"
+title = "The 1/6 level-matching miss of R1295 is a Z2 anomaly of the 1/2 sector: for V^2 = 1/6 mod 1/3 the subgroup <g^3> violates level matching and the subgroup <g^2> does not; the exact Z6 partition functions of an R1295 lift of P1 fail to close on <g^3> (defect 2) and close on <g^2> (2e-15). The hypercharge element exp(2 pi i Y) of SU(6) carries the same sixth by itself: Y^2 = 1/2 + 1/3 = 5/6 = 1/6 mod 1/3 (6 of the 12 SM elements; the other 6 differ by the Z2 centre and have V^2 = 0 mod 1/3)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1295", "R1140"]
+evidence = [
+  "tests/test_front_a_sixth.py::test_r1600_the_sixth_is_a_z2_anomaly",
+  "tests/test_front_a_sixth.py::test_r1600_engine_z2_anomaly",
+  "notes/front-a-sixth.md",
+]
+slow_evidence = ["tests/test_front_a_sixth.py::test_r1600_engine_z2_anomaly"]
+
+[[result]]
+id = "R1601"
+title = "The 1/6 can be supplied: lifts of the same 6A-shaped Weyl elements P1 and P2 of order 12 (a mixed-parity 3 + 2 + 1 block, so 6V is not in N and g^6 is a Z2 shift) obey the Z12 condition V^2 in Z/6. With the D4 plane, 279936 + 279936 lifts per profile pass (144 V^2 = 0 or 24 mod 48), all with a mixed SM block; every order-6 lift still misses by 1/6. The exact Z12 engine on the four shortest representatives: closure defect <= 7e-15, N = 1, no tachyons, SU(3) x SU(2) inside one A5 with the plane in D4"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1295", "R1600"]
+evidence = [
+  "tests/test_front_a_sixth.py::test_r1601_order12_census",
+  "tests/test_front_a_sixth.py::test_r1601_z12_models_are_consistent",
+  "notes/front-a-sixth.md",
+]
+slow_evidence = ["tests/test_front_a_sixth.py::test_r1601_z12_models_are_consistent"]
+
+[[result]]
+id = "R1602"
+title = "The Z12 models are not chiral in quarks: in every one computed (four shortest representatives of P1 and P2 and all 48 mixed SM-block classes of P1 up to S4, each with N = 1 and the same net content of 138 singlets) the net number of quark doublets is 0. The (3,2) appears only as a vector-like pair (3,2) + (3bar,2) in the g^6 sector (the Z2 shift sector) and the unbroken group is SU(3) x SU(2) x SU(2) (P1) or SU(3) x SU(2) x SU(3) (P2) times U(1)s. No three-family reading, so no link to the k_Y = 3 reading of front-a-6"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1601"]
+assumptions = ["the P1 scan fixes the other blocks at the shortest completion of each SM block; other completions and the P2 classes beyond the two representatives are not scanned"]
+evidence = [
+  "tests/test_front_a_sixth.py::test_r1601_z12_models_are_consistent",
+  "tests/test_front_a_sixth.py::test_r1602_z12_scan_sample",
+  "notes/front-a-sixth.md",
+]
+slow_evidence = ["tests/test_front_a_sixth.py::test_r1601_z12_models_are_consistent", "tests/test_front_a_sixth.py::test_r1602_z12_scan_sample"]
+
+[[result]]
+id = "R1603"
+title = "Dead ends for the D4-plane obstruction: (a) a right-moving shift or discrete Wilson line is a conjugation, det(1 - theta_R) = 12 (R1290); (b) a left shift commuting with the lift is a change of mu, already in R1295, and a change of lift or cocycle is conjugation by the torus, again a mu; (c) a second Z2 twist (Z6 x Z2) keeps the anomalous cyclic subgroup <g> (level matching is per cyclic subgroup); (d) every 2-plane inside D4 fixed by P1 that glues to the Z6-II right lattice (normal |n_i| <= 4) is one of the 4 D4-images of A2(2) and has no level-matched lift; the plane of P2 is the whole fixed space, hence unique; (e) the other Niemeier lattice with Coxeter number 6, D4^6, has no A2 + A1 in a component; (f) both frame shapes are 1^2 2^2 3^2 6^2, invariant under Fricke W6 and Atkin-Lehner W2, W3, so these involutions map the family to itself"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1290", "R1295"]
+assumptions = ["(b) and (c) are standard arguments (torus conjugation of lifts; Vafa's per-subgroup level matching), not new computations; (e) checks only Coxeter number 6; Niemeier lattices with other Coxeter numbers were not enumerated"]
+evidence = ["tests/test_front_a_sixth.py::test_r1603_dead_ends", "notes/front-a-sixth.md"]
+
+[[result]]
+id = "R1604"
+title = "Hypercharge normalization from charge quantization: if Z = Y + w_col + w_iso + (weights of h hidden SU(3) factors) is a vector of the even lattice L with Z.V integral, every state (massive included) has Q_em + t_col/3 - t_hidden/3 integral and k_Y = 2 (Z^2 - 1/2 - (2/3)(1 + h)) with Z^2 even. Hence k_Y = 5/3 - 4h/3 mod 4 and k_Y/2 = 1/6 mod 1/3 always. Without hidden help (no fractional charges at all) k_Y is in {5/3, 17/3, 29/3, ...}; with one hidden SU(3) {1/3, 13/3, 25/3, ...}; with two {3, 7, ...}"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1145"]
+assumptions = ["SU(3) and SU(2) at level 1, Y in the Cartan of the lattice CFT; the derivation is a paper argument (a variant of Schellekens, Phys. Lett. B 237 (1990) 363, not reread); the code checks the arithmetic and the two models of R1605"]
+evidence = ["tests/test_front_a_sixth.py::test_r1604_k_y_ladder", "notes/front-a-sixth.md"]
+
+[[result]]
+id = "R1605"
+title = "k_Y = 25/3 is not 5 x 5/3: in model B, Z' = Y + w_col + w_iso - w(SU(3)_b4) lies in L with Z'.V = 0 and Z'^2 = 6, the unique choice over the five hidden SU(3) factors, so k_Y = 2 (6 - 1/2 - 2/3 - 2/3) = 25/3; the fractional charges are exactly hidden SU(3)_b4 triality. Front-a-6's k_Y = 3 reading has Z''^2 = 4 with two hidden SU(3) (from the broken SU(6) and block 3): 2 (4 - 1/2 - 3 (2/3)) = 3; Z'' is a shortest vector of its glue class (Lambda^2, w1, w1, 0; spinor). The -5/6 entries are SU(6) fundamental weights, norm 5/6 = 1 - 1/6; 25/3 = 5 x 5/3 is numerology"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1604", "R1145"]
+evidence = ["tests/test_front_a_sixth.py::test_r1605_charge_vector_in_the_lattice", "notes/front-a-sixth.md"]
+
+[[result]]
+id = "R1606"
+title = "The 72 colourless fractional states of model B (helicity +1/2 Weyl states, hidden dimensions counted): 27 from the 1/2 sector g^3 and 45 from the 1/6 sector g^5; charges +1/3 (24), -1/3 (24), +2/3 (12), -2/3 (12); all SU(2) singlets and all triplets or antitriplets of the hidden SU(3)_b4, so 72 = 3 x 24 with the 3 = hidden colour (24 SU(3)_b4 multiplets: 9 + 15). Under the family SU(3)_F 27 are in triplets and 45 are singlets: not 3 copies of a 24. Links to chi(K3) = 24 or to the rule of 4 are numerology"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1145", "R1605"]
+evidence = ["tests/test_front_a_sixth.py::test_r1606_the_72_fractional_states", "notes/front-a-sixth.md"]
+slow_evidence = ["tests/test_front_a_sixth.py::test_r1606_the_72_fractional_states"]
+
+[[result]]
+id = "R1607"
+title = "Front A-sixth verdict: the sixth is the Z2 (1/2-sector) anomaly carried by the hypercharge element itself (Y^2 = 5/6); doubling the lift to order 12 removes it and gives consistent N = 1 models with 3 + 2 + 1 in one A5 and the plane in D4, but with no net quark doublets in everything computed. k_Y is set by the length of the charge-quantization lattice vector and the number of hidden SU(3) that confine the fractional charges, not by a factor 5"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1600", "R1601", "R1602", "R1603", "R1604", "R1605", "R1606"]
+assumptions = ["reading of R1600-R1606 and R1608"]
+evidence = ["notes/front-a-sixth.md"]
+
+[[result]]
+id = "R1608"
+title = "The Z12 fix seen as two steps: orbifolding first by the pure Z2 shift W = 6V replaces N(A5^4 D4) by its Kneser 2-neighbour N' = N0 u (N0 + W). For the P1 representatives N' has 128 + 16 = 144 roots (Coxeter number 6) and keeps A5^3, so N' is again A5^4 D4 (D4^6 has no A5): the SM block's A3 + A1 plus 16 new roots form a new A5. The fix is a re-gluing of the same Niemeier lattice, not a different one; on N' the element has order 6 and is level matched, so by R1295 it is not a 6A-shaped Weyl lift of N'"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1601", "R1295"]
+assumptions = ["root count by coset shells (entries |n| <= 3, enough for norm 2); the identification uses only the root count and A5^3 inside N0; the last clause is a consequence of R1295, not a separate computation"]
+evidence = ["tests/test_front_a_sixth.py::test_r1608_kneser_neighbour_is_a5_4_d4_again", "notes/front-a-sixth.md"]
+slow_evidence = ["tests/test_front_a_sixth.py::test_r1608_kneser_neighbour_is_a5_4_d4_again"]

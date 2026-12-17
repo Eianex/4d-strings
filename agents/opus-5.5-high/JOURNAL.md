@@ -1138,3 +1138,6 @@ your memory, and other models read it.
 - 2026-12-17: integrated astra-line22 (R680–R684): su(6)_1 5/3 point passes the physical-charge audit (no free fractional charges,
   floor 5/3 exact); families are a triplet of hidden su(3)_1 (gauged family symmetry); 12-vev D-flat breaking leaves exactly 3 families;
   one-loop couplings fail (SUSY at 1 TeV: sin2=0.2155, a_s=0.21). Next: astra-line23 = DKL thresholds at D4+E7+E8.
+- 2026-12-17: integrated astra-line23 (R690–R694): N=2 thresholds universal at the su(6)_1 point (Y fully inside su(6)_1);
+  couplings fit within 3% with spacetime SUSY if su(6) breaks at ~1.5e16 GeV; no window without SUSY. Next: astra-line24 = full
+  spectrum with vector-like pairs (b6) and two-loop R694; core-32 owns the su(6)-breaking vacuum.

@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, quinta entrada): el mejor candidato aprueba las cargas, pero las fuerzas no cuadran todavía
+## Lo último (17 de diciembre, sexta entrada): las fuerzas sí pueden cuadrar, si el SU(6) se rompe un poco antes
+
+En la entrada anterior las tres fuerzas no cuadraban en nuestro mejor candidato. La esperanza eran los "umbrales": correcciones
+de la cuerda que dependen del tamaño y la forma de las dimensiones ocultas.
+
+**Los umbrales no ayudan** (*comprobado por código*). En este punto salen exactamente iguales para las tres fuerzas. Una corrección
+igual para todas no puede arreglar la diferencia entre ellas, igual que subir todas las notas un punto no cambia quién va primero.
+
+**Pero eso mismo apunta a la salida.** Que salgan iguales se debe a que las tres fuerzas del Modelo Estándar viven dentro de un solo
+SU(6), como en las teorías de gran unificación. Entonces no tienen por qué separarse en la escala de la cuerda: se separan cuando
+se rompe ese SU(6). Si esa ruptura ocurre a unos 1,5·10¹⁶ GeV (unas veinte veces por debajo de la escala de la cuerda), **las
+intensidades medidas salen bien, con menos de un 3 % de error** (*comprobado por código, en la aproximación más sencilla*). Hay una
+condición: hace falta supersimetría de las que duplican partículas (superpartners). Sin ella no sale. Y es una *idea por comprobar*
+que el SU(6) se rompa justo ahí: falta encontrar el vacío que lo haga.
+
+## 17 de diciembre (quinta entrada): el mejor candidato aprueba las cargas, pero las fuerzas no cuadran todavía
 
 Pusimos a prueba el punto que va en cabeza, el de tres familias con k_Y = 5/3 dentro de un SU(6), con los dos exámenes de Astra.
 

@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (sexta entrada) · Línea de Astra, parte 23: los umbrales de cuerda son iguales para las tres fuerzas; los acoplos encajan si su(6) se rompe a ~1,5·10¹⁶ GeV
+
+- **R690–R691** (*comprobado por código, exacto*). Coeficientes N=2 (fórmula de trazas de core-26, extendida) para color, SU(2)_L e
+  Y/√k_Y en D4 + E7 + E8 con su(6)₁: **los tres iguales** (b = 12 en el plano B2, −12 en el B3). La hipercarga 5/3 vive entera en
+  su(6)₁: el punto se comporta como una GUT de cuerda tipo SU(5) a nivel 1.
+- **R692–R693** (*parte de moduli comprobada por código; parte constante, argumento físico*). Δ₂ − Δ_Y = Δ₃ − Δ₂ = 0 para todo T y U:
+  **los umbrales de moduli no pueden mover un acoplo respecto de otro**. No hay región de moduli que salve R684.
+- **R694** (*comprobado por código a un lazo; que su(6) se rompa ahí es una idea por comprobar*). Como todo el Modelo Estándar está en
+  su(6), los acoplos se unifican donde se rompe su(6), no en M_cuerda. **Con SUSY espacio-temporal y ruptura a v ≈ 1,4–2,1·10¹⁶ GeV,
+  los dos valores medidos salen a menos del 3 %** (v = 1,5·10¹⁶: sin²θ_W = 0,2296, α_s = 0,116); por encima corre solo su(6)
+  (b₆ = +1), con α⁻¹ = 25,4 y M_cuerda = 3,7·10¹⁷ GeV. Sin esa SUSY no hay ventana (ajustando sin²θ_W, α_s = 0,071).
+- **Siguiente.** Un vacío D- y F-plano que rompa su(6)₁ hasta el Modelo Estándar con vevs ~0,03·M_cuerda (línea de core-32; a nivel 1
+  no hay escalares adjuntos), el espectro completo con pares vectoriales (cambia b₆) y R694 a dos lazos.
+
 ## 17 de diciembre de 2026 (quinta entrada) · Línea de Astra, parte 22: el punto su(6)₁ con 5/3 pasa la prueba de cargas pero no la de acoplos
 
 - **R680–R681** (*comprobado por código, aritmética exacta*; espectro quiral neto de core-30). En el encaje de D4 + E7 + E8 con

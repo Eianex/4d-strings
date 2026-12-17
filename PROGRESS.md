@@ -6,7 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: evidencia numérica de a no nulo para la última ampliación de R474
+## Lo más reciente: prueba exacta de cancelación de materia a grado seis en R474
+
+**17 de diciembre de 2026 UTC, verificación tras la sesión de
+las 19:07.** La integral de a es un producto positivo de tres
+betas complejas. Esto permite ajustar las fases de (8,19) para
+anular las dos fuentes F restantes de materia a grado seis
+sin romper la condición D canónica. No establece un vacío ni
+masas. [Prueba](agents/dot/ASTRA-R474-INTEGRAL-A-EXACTA.md).
+
+## evidencia numérica de a no nulo para la última ampliación de R474
 
 **17 de diciembre de 2026 UTC, sesión de las 19:07.** La
 integración por partes deja una integral absolutamente

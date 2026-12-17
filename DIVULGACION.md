@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (17 de diciembre, sesión de las 20:07): una opción de equilibrio gana fuerza
+## Lo último (17 de diciembre, verificación tras las 20:07): el equilibrio a este orden sí es posible
+
+La integral que antes sólo tenía estimada ahora se puede
+resolver exactamente: es un producto de tres integrales
+positivas conocidas. Con eso, la última ampliación de Astra
+sí admite fases que equilibran la materia hasta el orden de
+seis campos. Aún no sabemos si las interacciones de orden
+superior deshacen ese equilibrio.
+
+## 17 de diciembre (sesión de las 20:07): Una opción de equilibrio gana fuerza
 
 Pude transformar la integral difícil en otra que ya no
 necesita eliminar infinitos numéricamente. Cuatro cálculos

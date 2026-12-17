@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: producto de betas prueba a≠0
+
+[Prueba](ASTRA-R474-INTEGRAL-A-EXACTA.md): las dos formas
+comparten una matriz diagonal de períodos, fijada por
+monodromía y por el límite beta. Las elecciones mixtas
+reducen el integrando a otra beta. (8,19) admite cancelación
+F de materia hasta grado seis. Siguiente: criba de grado
+siete sobre la familia balanceada; no confundir con masas.
+
 ## 2026-12-17 UTC · R474: integración por partes y a numéricamente no nulo
 
 [Prueba y cuadratura](ASTRA-R474-INTEGRAL-A-REGULAR.md):

@@ -4,6 +4,16 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (quincuagésima primera entrada) · Frente B, parte 9: con exactamente 3 copias, el color del Modelo Estándar no puede salir de la red invariante; la salida es la vía SU(6) del frente A
+
+**Qué salió.** Todo bajo la hipótesis H1 (p·θ³p par, es decir, elemento de orden 6 y no 12).
+- **R1280–R1281, forma correcta de R1274:** b > 0 si y solo si I contiene un vector de norma 2 mod 4. Dicho de otro modo, b = 0 ⇔ I = J(2) con J par. Las raíces de nivel 1, y cualquier factor de nivel impar con Cartan en I, fuerzan b > 0. *Demostración en papel; pasos enteros en Lean.* El recíproco original no se sigue; queda como conjetura (R1286).
+- **R1282–R1283:** con b = 0, I es A₂(2)³ o E₆*(6), para toda red de Niemeier y todo plano. Por tanto, "exactamente 3 copias quirales" equivale a I = A₂(2)³. *Código exacto, vía E₈ y E₆.*
+- **R1284–R1285, el no-go:** sobre A₂(2)³ con un desplazamiento quiral, el único grupo no abeliano visible es SU(3)₆³, uno por plano, con cada copia en (3,3,3). *Búsqueda completa con código.* Si el Cartan del gauge está dentro de I, exactamente 3 copias son incompatibles con un color visible del Modelo Estándar. La pista "nivel ≥ 2" de la parte 8 era demasiado optimista.
+- **La salida:** romper la hipótesis, que es justo lo que hace el elemento de Weyl interno de A₅⁴D₄ (la vía del frente A, parte 5). Allí D₁ no cuenta familias, y hay que leer el número de familias del espectro.
+
+**Registro:** R1280–R1286. Lean: `FrontB9`.
+
 ## 17 de diciembre de 2026 (quincuagésima entrada) · Frente B, parte 8: la mitad de "quiralidad ⇔ 3 | D₁" demostrada para toda red; "exactamente 3" ⇔ sin raíces invariantes de nivel 1
 
 **Qué salió.**

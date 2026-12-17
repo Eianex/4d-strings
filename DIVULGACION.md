@@ -1,6 +1,12 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, quincuagésima entrada): por qué salen 3 copias y no 6
+## Lo último (17 de diciembre, quincuagésima primera entrada): un "no" demostrado que señala el camino
+
+**Qué hemos demostrado.** En la versión más limpia del modelo, la que da exactamente 3 copias, la fuerza fuerte del Modelo Estándar no puede aparecer de forma normal. Lo único que surge es una fuerza parecida "en cada plano", y con ella no hay quarks normales. *Demostrado: una parte en papel, la aritmética en Lean y la búsqueda completa con código.*
+
+**Por qué es útil.** El teorema depende de unas condiciones concretas, y la única vía que las rompe es la que el frente A ya está probando: las tres fuerzas nacen de un mismo bloque, repartido como 6 = 3 + 2 + 1. Así que el "no" no cierra el camino. Señala por dónde hay que ir.
+
+## 17 de diciembre (quincuagésima entrada): por qué salen 3 copias y no 6
 
 **Qué hemos demostrado.**
 - **Sin los 3 puntos del plano que gira 1/3, no puede haber quiralidad, en ninguna red posible.** Es un teorema general, no una lista de casos. *Los pasos aritméticos están demostrados en Lean.*

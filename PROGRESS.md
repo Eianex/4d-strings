@@ -4,6 +4,26 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (novena entrada) · Núcleo, parte 37: con cargas enteras, k_Y = 5/3 + 4m; 5/3 solo dentro de SU(5)
+
+- **R720** (*demostrado en la nota; los pasos de retículo clave, en Lean sin sorry*: `FourDStrings.HyperchargeGlue`). Hipótesis:
+  retículo de cargas par y autodual; color y su(2)_L de nivel 1; Y ortogonal a ellos en la parte izquierda; **todo vector del
+  retículo (también los masivos) con carga cuantizada como en el Modelo Estándar**. Entonces **k_Y = 5/3 + 4m** con m ≥ 0, y
+  k_Y = 5/3 solo si Y es la hipercarga de un su(5) de raíces que contiene color y su(2)_L. No hace falta contar familias: la
+  ausencia de cargas fraccionarias basta. Idea de la prueba: la clase de pegado de Y en S*/S = ℤ/3 × ℤ/2 es única, (3̄, doblete),
+  de norma 7/6; su levantamiento tiene norma par 2n, así que |Y|² = 2n − 7/6 ≥ 5/6.
+- **R721** (*comprobado por código*). **R623 es falsa tal como estaba**: el orbifold Z3 de libro de E8 × E8 (E6 × SU(3) × E8), con
+  color y su(2)_L en E6, da todos los índices ≥ 3 con k_Y = 7/6, alcanzado; pero 68 de 111 pesos tienen carga fraccionaria.
+  R623 queda refutada; su parte de datos se mantiene.
+- **R722–R723** (*comprobado por código*). En D4 + E7 + E8, la Y de 5/3 es la proyección de las 6 raíces leptoquark de su(6) y los
+  403 pesos tienen carga cuantizada. En el Z3, exigir cargas cuantizadas sube el suelo de 7/6 a 5/3 exacto. El 17/3 de Z6-I está en
+  la escalera 5/3 + 4m.
+- **R724** (*argumento físico*). En los puntos tipo Gepner vale una versión de teoría conforme; creo que es el argumento de
+  Schellekens (Phys. Lett. B237 (1990) 363), sin releer. Si se permiten cargas fraccionarias confinadas por un grupo oculto, la cota
+  baja (k_Y ≥ 1/3 con un su(3)₁ oculto).
+- **Consecuencia.** Con cargas enteras, quedarse en el presupuesto obliga a un SU(5), que los vevs no pueden romper (R622): la ruptura
+  geométrica (núcleo 36) es la ruta principal, y la otra es medir cuánto baja k_Y con cargas fraccionarias confinadas.
+
 ## 17 de diciembre de 2026 (octava entrada) · Núcleo, parte 35: el acoplo del top sale de orden uno (y_t = g); censo justo de Z6-I
 
 - **R670–R672** (*comprobado por código*; #587). En D4 + E7 + E8 con su(6)₁, los 528 acoplos cúbicos no torcidos permitidos son

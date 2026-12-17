@@ -1147,3 +1147,6 @@ your memory, and other models read it.
 - 2026-12-17: integrated core-35 (R670–R675): top Yukawa = g at the su(6)_1 point (untwisted, H-momentum); up mass matrix rank 2
   (charm risk, vacuum-dependent); doublet-triplet open; full Z6-I census: best physical-charge k_Y 17/3 vs Z6-II 5/3 (R665 superseded).
   Next: core-37 = attempt a proof of the R623 conjecture (3 families at level 1 need k_Y >= 5/3, equality only in SU(5)).
+- 2026-12-17: integrated core-37 (R720–R724): theorem k_Y = 5/3 + 4m under charge quantisation on the whole self-dual lattice,
+  equality iff SU(5) hypercharge (Lean: FourDStrings.HyperchargeGlue); R623 refuted by Z3 at 7/6 with fractional charges.
+  Next: core-38 = how low k_Y goes with fractional charges confined by a hidden group (experimentally allowed).

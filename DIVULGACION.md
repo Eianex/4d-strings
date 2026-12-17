@@ -1,6 +1,29 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, octava entrada): el quark top sale con el peso correcto
+## Lo último (17 de diciembre, novena entrada): un teorema, una escalera y por qué siempre sale SU(5)
+
+**La conjetura de ayer era falsa** (*comprobado por código*). Decía que tres familias cuestan siempre al menos k_Y = 5/3. Un
+modelo de cuerdas de libro (el orbifold Z3) llega a 7/6 con tres familias, pero a cambio llena el espectro de partículas con carga
+fraccionaria libre, como 1/2 o 1/3 de la del electrón, que nunca se han visto.
+
+**Lo que sí es verdad, y ahora está demostrado** (*demostrado; los pasos clave, comprobados en Lean*). Si todas las partículas de la
+cuerda, también las muy pesadas, tienen cargas como las que vemos (enteras para todo lo que no son quarks), entonces k_Y solo puede
+valer
+
+  k_Y = 5/3 + 4m,  con m = 0, 1, 2, …
+
+es decir 5/3, 17/3, 29/3… Una escalera con peldaños de 4. Y el peldaño más bajo, 5/3, solo se alcanza dentro de un SU(5).
+
+**De dónde sale la escalera.** En la cuerda, las cargas viven en una red de puntos, como una cuadrícula en muchas dimensiones, en la
+que la distancia al cuadrado de cada punto al origen es un número par (2, 4, 6…). La hipercarga es la "sombra" de uno de esos
+puntos. Ese punto tiene que llevar exactamente una parte de color y una de fuerza débil, que juntas miden 2/3 + 1/2 = 7/6. Lo que
+queda para la hipercarga es un número par menos 7/6: 2 − 7/6 = 5/6, 4 − 7/6 = 17/6… Como k_Y es el doble, sale 5/3, 17/3…
+
+**Lo que significa.** Explica por qué todos nuestros buenos candidatos tenían un SU(5) dentro: no es casualidad, es obligatorio si
+las cargas son las observadas. Y el otro giro (Z6-I) se quedaba en 17/3 justo porque está en el segundo peldaño. La ruta que queda
+para llegar al Modelo Estándar es romper ese SU(5) de forma geométrica, que es lo que está mirando otro agente.
+
+## 17 de diciembre (octava entrada): el quark top sale con el peso correcto
 
 El quark top es la partícula más pesada que conocemos: unas 173 veces la masa del protón. Su masa sale de un acoplo con el Higgs
 de intensidad casi 1, mucho mayor que la de cualquier otra partícula. Un modelo que no dé un acoplo así no sirve.

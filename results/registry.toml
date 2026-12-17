@@ -6688,11 +6688,13 @@ title = "Extended vacua of P47 (theta and theta^3 singlet vevs; the 21 theta sin
 owner = "opus-5.5-high"
 claim_issue = 130
 status = "numerical"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R830", "R831"]
 assumptions = ["MILP catalogues: pure invariants and F sources up to 6 singlet vevs, mass terms up to 4 singlet vevs (order 6); vev candidates: SU(5)_a x SU(5)_b x SU(3) singlets (hidden-SU(3) triplet vevs not used)", "term-by-term (stringent) F-flatness; balanced vacua (several terms cancelling) not explored", "mass scales ~ eps^(n-2) M_string with eps ~ 0.1-0.3 (physical estimate)"]
 evidence = ["notes/core-48.md", "tests/test_core_fortyeight.py::test_r832_vacuum_v9_flat_to_order_7", "tests/test_core_fortyeight.py::test_r832_vacuum_v12_masses_at_order_6"]
+superseded_by = "R942"
+reason = "with the literature rules (R930) V9 and V12 are not F-flat (theta theta theta theta^3 terms give a pure invariant and F_X terms at order 4); the flat replacement V16 gives 18 pairs mass at order 6, 20 (all 5 + 5b) at order 9 and only one 10 + 10b pair before F-flatness fails at order 11 (R942)"
 
 [[result]]
 id = "R833"
@@ -6705,6 +6707,7 @@ date = "2026-12-17"
 depends_on = ["R831", "R832"]
 assumptions = ["generic coefficients; selection-rule structure only, coefficients not computed"]
 evidence = ["notes/core-48.md", "tests/test_core_fortyeight.py::test_r832_vacuum_v9_flat_to_order_7"]
+survives = [{ id = "R832", why = "the selection rules see only fields, not SU(5)_2 components, under both rules; with the literature rules the minimal vacuum (17 pairs) and V16 give identical doublet and triplet structures (R944)", evidence = "tests/test_core_fiftynine.py::test_r944_component_blindness_in_v16" }]
 
 [[result]]
 id = "R834"
@@ -6712,11 +6715,13 @@ title = "Up-type Yukawas of P47 at the renormalisable level: two disjoint blocks
 owner = "opus-5.5-high"
 claim_issue = 130
 status = "heuristic"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R823", "R830", "R832"]
 assumptions = ["selection rules checked by code; the coefficient g and the equality of the two copies are CFT arguments (locality of the twisted-twisted-untwisted coupling with U along the fixed torus), not explicit correlators", "Z3 suppression form from the literature on Z_N Yukawa couplings (Casas-Gomez-Munoz; Burwick-Kaiser-Muller), not re-read this session"]
 evidence = ["notes/core-48.md", "tests/test_core_fortyeight.py::test_r831_minimal_vacuum_masses_and_up_texture"]
+superseded_by = "R945"
+reason = "renormalisable part unchanged (R940), but its extended-vacuum statement used V9/V12, which are not flat with the literature rules; in the flat vacuum V16 the theta^3 10 #54 meets #47, #48 only at order 13, so the g 1_2 top-charm degeneracy is not lifted through order 10 (R945)"
 
 [[result]]
 id = "R835"
@@ -6724,11 +6729,13 @@ title = "Verdict on the P47 vacuum: the minimal vacuum (diagonal + 24 direction 
 owner = "opus-5.5-high"
 claim_issue = 130
 status = "heuristic"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R830", "R831", "R832", "R833", "R834", "R826"]
 assumptions = ["variant comparison only in the minimal vacuum (up to 3 FI singlets), not in extended vacua", "balanced (non term-by-term) F-flat vacua not explored; the adjoint-mass statement holds to the order checked", "no spacetime-SUSY-free alternative studied (R824 already excludes it at one loop)"]
 evidence = ["notes/core-48.md", "scripts/core48_variants.py", "tests/test_core_fortyeight.py::test_r831_minimal_vacuum_masses_and_up_texture"]
+superseded_by = "R946"
+reason = "its extended-vacuum part (V9 flat through order 7, all pairs massive) used the repository H rule; with the literature rules V9 is not flat and the best flat vacuum found leaves two 10 + 10b pairs light through order 10 (R942, R945, R946)"
 
 [[result]]
 id = "R860"
@@ -6812,12 +6819,14 @@ title = "Verdict core-51: going beyond term-by-term flatness does not rescue P47
 owner = "opus-5.5-high"
 claim_issue = 130
 status = "heuristic"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R860", "R861", "R862", "R863", "R864", "R865", "R835"]
 assumptions = ["generic coefficients (no tuning)", "vevs <= ~0.3 M_string for control", "spacetime SUSY not required by the owner; the non-SUSY outcome is in R865"]
 evidence = ["notes/core-51.md", "tests/test_core_fiftyone.py"]
 survives = [{ id = "R860", why = "its no-go rests on the exact R_2 symmetry, which holds with the literature rules through degree 7 (R932)", evidence = "tests/test_core_fiftyeight.py::test_r932_census" }]
+superseded_by = "R946"
+reason = "with the literature rules the plane-2 R-symmetry of P47 is exact through degree 15 (first breaking at degree 16, integer program, R943) instead of 9; the verdict is the same and stronger (R946)"
 
 [[result]]
 id = "R870"
@@ -6902,6 +6911,7 @@ date = "2026-12-17"
 depends_on = ["R830", "R832", "R834", "R874"]
 assumptions = ["selection rules of core-48 (gauge, Z6, H-momentum, gamma, space group) with vev monomials up to 4 (V12) or 6 (V9) singlets", "generic complex coefficients (the top coupling g 1 in the o/n copies is bilinear, so a unitary rotation does not remove the Q-top entry)", "decay width Gamma ~ y_eff^2 m_Q / 16 pi is an order-of-magnitude estimate"]
 evidence = ["src/strings4d/core_fiftythree.py::connectivity", "src/strings4d/core_fiftythree.py::up_yukawa_orders", "tests/test_core_fiftythree.py::test_r880_light_q_cannot_be_odd_and_mixes_with_the_top", "notes/core-53.md"]
+survives = [{ id = "R832", why = "in the flat literature vacuum V16 the three 10 (#54-#56) stay connected to the top-carrying theta^3 10b #47, #48 (R945), so a light Q still mixes with the top; #24, #34 decouple there", evidence = "tests/test_core_fiftynine.py::test_r944_component_blindness_in_v16" }, { id = "R834", why = "its renormalisable top coupling theta^3 theta^3 U2 (g 1_2 on #47, #48) is unchanged with the literature rules (R940) and is the up-type entry of the flat vacuum V16 (R945)", evidence = "tests/test_core_fiftynine.py::test_r940_yukawa_cubics_unchanged" }]
 
 [[result]]
 id = "R881"
@@ -6922,11 +6932,13 @@ title = "Lowest-order masses of the 10 + 10b components in the core-48 vacua: V1
 owner = "opus-5.5-high"
 claim_issue = 130
 status = "heuristic"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R832", "R881"]
 assumptions = ["mass orders and ranks: numerical (selection rules, maximum matching with generic coefficients)", "scales: coefficients of size 1, m ~ eps^(order - 2) M_s (heuristic)"]
 evidence = ["src/strings4d/core_fiftythree.py::q_null_vector_possible", "src/strings4d/core_fiftythree.py::natural_mass", "tests/test_core_fiftythree.py::test_r882_no_v2_over_v3_tuning_makes_q_light", "notes/core-53.md"]
+superseded_by = "R945"
+reason = "V9 and V12 are not flat with the literature rules; in the flat vacuum V16 at most one 10 + 10b pair is massive (order 9) before F-flatness fails (R945)"
 
 [[result]]
 id = "R883"
@@ -6939,6 +6951,7 @@ date = "2026-12-17"
 depends_on = ["R831", "R861", "R866", "R872", "R881"]
 assumptions = ["two-loop running of core_fiftytwo (step thresholds, vector-like Yukawas neglected)", "adjoint masses from R-breaking terms only (order >= 10-11)"]
 evidence = ["src/strings4d/core_fiftythree.py::adjoint_partner_fit", "tests/test_core_fiftythree.py::test_r883_partner_fragments", "notes/core-53.md"]
+survives = [{ id = "R866", why = "the plane-2 R symmetry that protects the 24 fermions is exact through degree 15 with the literature rules (R943)", evidence = "tests/test_core_fiftynine.py::test_r943_first_r_breaking_degree" }]
 
 [[result]]
 id = "R884"
@@ -6963,6 +6976,8 @@ date = "2026-12-17"
 depends_on = ["R880", "R881", "R882", "R883", "R884", "R875"]
 assumptions = ["no spacetime SUSY (owner direction), worldsheet SUSY kept", "core-48 vacua V9, V12 and the minimal vacuum; other vacua not scanned", "naturalness judged by coefficients of size 1"]
 evidence = ["notes/core-53.md", "tests/test_core_fiftythree.py"]
+survives = [{ id = "R882", why = "its no-go is structural (component blindness, R881/R944); in the flat vacuum V16 the 10 + 10b pairs are even lighter or massless (R945), so a light Q is still not separated from U and E", evidence = "tests/test_core_fiftynine.py::test_r944_component_blindness_in_v16" }]
+
 [[result]]
 id = "R850"
 title = "Exhaustive classification of the Z6-II shifts of Spin(32)/Z2 (v = (1, 2, -3)/6; 6V in D16 u (D16 + s), 6(V^2 - v^2) even) up to Weyl(D16) and lattice translations: 75 classes, 51 with 6V in D16 and 24 with 6V in D16 + s. Invariant: folded residues per coordinate plus two Z2 parities (sign flips F, translations T by e_i), freed by entries 0 (F) and d/2 (F + T), minimised over the spinor translation; invariance tested on random words. The 56 shift entries of core-47 are 17 of these classes. 20 classes have two unitary blocks of size >= 5 (22 block pairs), 10 of them with the untwisted bifundamental vev pair of the diagonal SU(5)_2; with no Wilson line every such diagonal has n(15) = -1 (R825 lemma, now on every class) and no three families"
@@ -7382,3 +7397,87 @@ date = "2026-12-17"
 depends_on = ["R930", "R932", "R933", "R934", "R935", "R863"]
 assumptions = ["random-support searches are not exhaustive (a P50a cancellation vacuum with larger support is not excluded)", "generic O(1) coefficients", "vevs <= ~0.3-0.5 M_string counted as controlled", "Rule 4 with Wilson lines unknown (does not change the census)"]
 evidence = ["notes/core-58.md", "tests/test_core_fiftyeight.py"]
+
+[[result]]
+id = "R940"
+title = "P47 renormalisable Yukawas under the literature rules (R930): the 10b 10b 5b (up) and 10b 5 5 (down and charged lepton) field triples are identical to the old H rule: 14 up triples (theta^3 theta^3 U2 diagonal in the plane-1 copies #47, #48 with the U2 5b #4, o-n forbidden; 12 theta theta theta^4 with the Z3 plane-2 rule) and 24 down/lepton triples. The top Yukawa y_t = g of R825/R834 and the R841(d) Yukawa checks survive; the cubic vector-like mass rank is 11 under both rules, also with every singlet allowed a vev (R842 survives)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R930", "R931", "R825", "R841", "R842"]
+assumptions = ["selection rules only; correlator coefficients not computed (the g of theta^3 theta^3 U2 is the CFT argument of R834)"]
+evidence = ["src/strings4d/core_fiftynine.py::cubic_sets", "tests/test_core_fiftynine.py::test_r940_yukawa_cubics_unchanged", "notes/core-59.md"]
+
+[[result]]
+id = "R941"
+title = "P47 minimal vacuum (diagonal Phi, Phibar + FI singlet S0) under the literature rules: identical to R830/R831 (no F-term, no pure invariant, rank 11 of 23 pairs, 12 light pairs, the adjoint massless, one o/n top-charm degeneracy). All orders: every vev has corrected Rc_2 = 0, so no vev monomial passes Sum Rc_2 = 1 mod 3; every 5-5b and 10-10b pair has Rc_2(A) + Rc_2(B) in [0, 2], so the literature condition (= 1 mod 3) and the old one (= 1) select the same massive pairs at every order"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R930", "R931", "R830", "R831"]
+assumptions = ["code check with up to 2 S0 (test) and 4 S0 (script); the all-order statement is the plane-2 arithmetic"]
+evidence = ["src/strings4d/core_fiftynine.py::minimal_vacuum", "tests/test_core_fiftynine.py::test_r941_minimal_vacuum_unchanged", "notes/core-59.md"]
+
+[[result]]
+id = "R942"
+title = "P47 extended vacua under the literature rules: V9 and V12 of R832 are not F-flat (the new degree-4 terms theta theta theta theta^3 give pure invariants and F_X terms at order 4 in both). MILP (Cartan D-flat with FI, term-by-term F-flat against the degree-6 literature catalogue, mass sets to order 6; 3 seeds x 150 s, not proven optimal): best 18 massive pairs vs 20 with the H rule under the same code. The best vacuum V16 (singlets 13, 15, 16, 20, 21, 22, 32 of theta; 59, 67, 68, 69, 84, 85, 89 of theta^3; S0 82, 83) is D-flat and F-flat through order 10 (all monomials of up to 10 singlet vevs and any Phi), first pure invariants and F_X at order 11; 5 + 5b ranks 11, 14, 18, 19, 20 at orders 3, 4, 6, 8, 9 (all 20 pairs by order 9); 10 + 10b only 1 of 3 pairs before order 11. The adjoint stays massless (term-by-term flat, exact R_2). Supersedes R832"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R930", "R931", "R932", "R830"]
+assumptions = ["term-by-term (stringent) F-flatness, generic coefficients", "MILP time-limited (status 1): the 18 is a lower bound on the optimum, not a proof", "singlet vevs only (no hidden-triplet vevs)"]
+evidence = ["src/strings4d/core_fiftynine.py::vacuum", "scripts/core59_recheck.py", "tests/test_core_fiftynine.py::test_r942_v9_v12_not_flat_v16_flat", "notes/core-59.md"]
+
+[[result]]
+id = "R943"
+title = "Plane-2 R-symmetry of P47 under the literature rules to degree 9 and beyond: the singlet catalogue (43 singlets, p = 0) has 54/54/1530/702/15552/16701 terms at degrees 4-9 and every one has corrected R_2 sum exactly 1 (residual of N r = 1 below 1e-11). All orders: only the 21 theta singlets carry R_2 (1/3 each), the law Sum R_2 = 1 mod 3 allows n_theta = 3, 12, 21, ..., so breaking needs n_theta >= 12; an integer program over the multiplicities (gauge, Z6, space group, the three corrected R laws, H-momentum, (Phi Phibar)^p up to p = 20) proves the first R-breaking monomial has degree 16 (12 theta + 4 theta^3 singlets, certificate rechecked with rules_ok_lit). With the hidden SU(3) triplet weights the bound is degree >= 10 (weight-zero necessary condition; SU(3) contraction unchecked). Old H rule: breaking at degree 10 (singlets) and 7 (triplets)"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R930", "R931", "R932"]
+assumptions = ["singlet vev candidates of core_fiftyfive.ctx (no det Phi terms)", "integer program solved to proven optimality by HiGHS (dual bound = 16)", "the hidden-triplet bound uses only weight zero"]
+evidence = ["src/strings4d/core_fiftynine.py::first_r_breaking", "scripts/core59_recheck.py", "tests/test_core_fiftynine.py::test_r943_first_r_breaking_degree", "notes/core-59.md"]
+
+[[result]]
+id = "R944"
+title = "Doublet-triplet and component blindness of P47 survive the literature rules: the rules depend only on the fields (their corrected charges), never on the SU(5)_2 component, so R833/R864/R881 carry over; checked in the minimal vacuum (17 5-5b pairs, all components the same lowest structure) and in the flat vacuum V16 (5-5b and 10-10b components blind, catalogue to 7 singlets): doublet-triplet splitting remains a tuning and Q is not separated from U, E"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R833", "R881", "R942"]
+assumptions = ["generic coefficients, one per term shared by the components"]
+evidence = ["src/strings4d/core_fiftynine.py::components", "src/strings4d/core_fiftythree.py::component_mass_orders", "tests/test_core_fiftynine.py::test_r944_component_blindness_in_v16", "notes/core-59.md"]
+
+[[result]]
+id = "R945"
+title = "10 + 10b sector and top of P47 in the flat literature vacuum V16: the theta^3 10 #54 meets the theta 10b #14 at order 9 and #61 at 11, the top-carrying theta^3 10b #47, #48 only at order 13, the other 10 (#55, #56) only at order 13; so through order 10 (where V16 is flat) only one 10 + 10b pair is massive, the top coupling g 1_2 of #47, #48 is the only up-type entry (up to 6 singlets) and the top-charm degeneracy is not lifted; #54-#56 stay in one class with #14, #47, #48, #61 (a light Q mixes with the top) while #24, #34 are isolated. Supersedes R834 (extended part) and R882"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R940", "R942", "R881"]
+assumptions = ["V16 is the best MILP vacuum found, not proven optimal", "mass terms with up to 7 singlet vevs, up-type entries with up to 6"]
+evidence = ["src/strings4d/core_fiftynine.py::ten_sector", "tests/test_core_fiftynine.py::test_r944_component_blindness_in_v16", "notes/core-59.md"]
+
+[[result]]
+id = "R946"
+title = "Verdict core-59 on P47 under the literature rules: what survives unchanged: the Yukawa selection (top y_t = g from theta^3 theta^3 U2, down/lepton cubics), the minimal vacuum and its 12 light pairs, the adjoint massless at controlled vevs, doublet-triplet as a tuning, Q not separated from U, E. What changes: V9/V12 fail and the best flat vacuum (V16) gives all 20 5 + 5b pairs mass by order 9 but at most one of three 10 + 10b pairs before order 11, and leaves the top-charm degeneracy unlifted; the plane-2 R-symmetry is exact through degree 15 (was 9), so R-breaking and an adjoint mass need degree-16 terms and vevs even closer to M_string. P47's phenomenological status is slightly worse than with the H rule; no result flips from failure to success. Supersedes R835 and R866"
+owner = "opus-5.5-high"
+claim_issue = 130
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R940", "R941", "R942", "R943", "R944", "R945", "R861", "R863"]
+assumptions = ["generic O(1) coefficients", "term-by-term flatness at controlled vevs (Nelson-Seiberg with the exact R_2)", "MILP vacua not proven optimal", "other three-family models (P50a, P50b) treated in core-58"]
+evidence = ["notes/core-59.md", "tests/test_core_fiftynine.py"]

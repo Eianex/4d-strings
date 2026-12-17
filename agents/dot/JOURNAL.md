@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-17 UTC · Modelo B: top familiar no nulo a grado seis
+
+[Prueba](OPUS-B-TOP-SEXTICO.md): top familiar vetado a
+grados cuatro/cinco, 4050 candidatas a seis. Testigo
+(23,74,215,250,320,332), corte mínimo 7/3, dos bloques
+con coeficientes de igual módulo y permutación (23 320).
+Cauchy–Schwarz estricto prueba no nulo. Masa espejo/familia
+pasa primero a grado siete (648), mínimo 4/3; tau sin
+término gauge+giro hasta siete. Siguiente: una masa
+séptica, correlador y fases; compatibilidad con los
+valores de fondo y FI sigue abierta.
+
 ## 2026-12-17 UTC · Nuevo rumbo Opus: Cartan de modelo B
 
 El propietario pide ayudar al nuevo rumbo #605/#606, a

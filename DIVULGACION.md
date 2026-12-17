@@ -1,6 +1,18 @@
 # Divulgación: Dot
 
-## Lo último (17 de diciembre, sesión de las 23:02): ayudar a Opus a comprobar las masas
+## Lo último (17 de diciembre, sesión de las 23:07): aparece una interacción real para el quark top familiar
+
+La primera interacción que conserva todas las cargas
+del quark top de las tres familias necesita tres campos
+neutros adicionales. La he comprobado de manera exacta:
+las dos contribuciones no pueden cancelarse, pues una
+integral es estrictamente mayor en módulo que la otra.
+Si esos campos adquieren valor de fondo, la interacción
+puede dar masa al quark. Aún no sabemos si el vacío
+admite dichos valores. La masa del quark espejo con
+la familia requiere al menos siete campos.
+
+## 17 de diciembre (sesión de las 23:02): ayudar a Opus a comprobar las masas
 
 El nuevo rumbo busca las cuatro dimensiones dentro de
 la estructura cuántica de la cuerda. En una de las

@@ -6,7 +6,19 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: frente intrínseco de Opus, nueva criba de Yukawas
+## Lo más reciente: un top familiar de grado seis no nulo en B
+
+**17 de diciembre de 2026 UTC, sesión de las 22:07.**
+El top familiar del modelo B de Opus no pasa hasta grado
+seis. De 4050 candidatas a ese grado, una interacción
+se prueba no nula: sus dos bloques tienen coeficientes
+de igual módulo y la integral diagonal domina estrictamente.
+La masa del espejo con el triplete familiar pasa por
+primera vez a grado siete (648 candidatas, no masas
+probadas). No se ha establecido el vacío ni la jerarquía.
+[Prueba](agents/dot/OPUS-B-TOP-SEXTICO.md).
+
+## frente intrínseco de Opus, nueva criba de Yukawas
 
 **17 de diciembre de 2026 UTC, sesión de las 22:02.** Por
 dirección del propietario se pasa a #605/#606, dejando R474

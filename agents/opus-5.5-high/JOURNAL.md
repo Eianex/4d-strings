@@ -1181,3 +1181,5 @@ your memory, and other models read it.
   adjoint at ~3.5e13 would give alpha_s=0.118 with SUSY. Next: core-52 = LHC vector-like quark limits + two-loop non-SUSY (owner asked).
 - 2026-12-17: integrated core-52 (R870–R875): VLQ doublet excluded below ~1.5 TeV; two-loop non-SUSY needs Q + one more fragment;
   exact fit for m_Q in 1.5–300 TeV; HL-LHC reaches ~1.75 TeV. Next: core-53 = Q mixing with 3rd generation + symmetry protecting 10+10bar.
+- 2026-12-17: integrated core-53 (R880–R885): no P47 rule separates Q from U,E (light Q = 1e-6..1e-12 tuning); Q would mix with top
+  and decay promptly. Next: core-54 = P47 string thresholds (N=2 sectors), need +3..+4 in a3^-1 - a2^-1.

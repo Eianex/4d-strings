@@ -4,6 +4,22 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (vigésima quinta entrada) · Núcleo, parte 53: P47 no da un Q ligero de forma natural; si existiera, se mezclaría con el top
+
+- **R881** (*comprobado por código, aritmética exacta*). Ninguna regla de P47 (gauge, Z6, momento H, γ, grupo espacial, simetría R del
+  plano 2) distingue Q de U y E en los 18 pares 10 × 1̄0, ni D de L en los 460 pares 5 × 5̄: **ninguna simetría que sobreviva al vacío
+  puede dejar Q ligero y U, E pesados**. La simetría R protege multipletes enteros, y un 10 + 1̄0 completo a 1,5 TeV falla la unificación
+  en un 58 %.
+- **R882** (*órdenes comprobados por código; escalas por conteo de potencias*). Q, U y E ganan masa al mismo orden (6 en V12, 8 en V9):
+  5·10¹¹–4·10¹⁵ GeV. Un Q a 1,5–300 TeV exige una cancelación de 1 parte en 10⁶–10¹².
+- **R883** (*comprobado por código*). El segundo fragmento ligero también es un ajuste: D va con L; el octete va siempre con el triplete
+  (1, 3, 0) y, a la misma masa, falla al menos un 5 %; separarlos lleva M_X por encima de la escala de cuerda.
+- **R880, R884** (*comprobado por código; límites leídos*). Los tres 10 y seis 1̄0 forman un único grupo conectado por masas, y los 1̄0
+  de θ³ llevan el acoplo del top: **Q se mezclaría con el top** (T → tZ, tH; B → tW) y se desintegraría de forma inmediata. Aplican los
+  límites de producción por pares (T > 1,48 TeV, B > 1,49 TeV), no los de partículas estables.
+- **Siguiente.** Umbrales de cuerda de P47 (sectores N = 2): si aportan +3 a +4 unidades en α₃⁻¹ − α₂⁻¹, no hace falta ningún fragmento
+  ligero y desaparece el ajuste.
+
 ## 17 de diciembre de 2026 (vigésima cuarta entrada) · Núcleo, parte 52: el quark vectorial de P47 sin SUSY; límites del LHC y dos lazos
 
 - **R870** (*literatura leída*). Límites al 95 % para dobletes vectoriales (T, B) con Y = 1/6 que se desintegran a la tercera generación:

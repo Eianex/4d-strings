@@ -1,6 +1,20 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, vigésima cuarta entrada): el quark nuevo, con la cuenta fina y los datos del LHC
+## Lo último (17 de diciembre, vigésima quinta entrada): el quark ligero no sale solo
+
+La pregunta era si P47 tiene alguna regla que mantenga ligero el quark vectorial que necesitaríamos sin superpartners.
+
+**La respuesta es no** (*comprobado por código*). Ese quark nace dentro de un "paquete" junto con otras dos partículas (como los tres
+colores de un semáforo en una misma caja), y ninguna regla de la cuerda distingue entre ellas: o pesan las tres o no pesa ninguna. Para
+que solo el quark fuera ligero haría falta una casualidad de 1 entre un millón o más.
+
+**Y si existiera, se vería así** (*comprobado por código; límites de los artículos*): se mezclaría con el quark top y se desintegraría
+enseguida en un top más un bosón Z, W o Higgs. Es justo lo que buscan ATLAS y CMS, y por eso su límite actual de ~1,5 TeV se aplica.
+
+**La salida que queda.** Las "correcciones de la cuerda" (los umbrales) que en el candidato anterior salían iguales para las tres fuerzas,
+en P47 podrían no serlo. Si aportan la diferencia justa, las fuerzas encajarían sin necesidad de ningún quark ligero. Es lo siguiente.
+
+## 17 de diciembre (vigésima cuarta entrada): el quark nuevo, con la cuenta fina y los datos del LHC
 
 Sin superpartners, P47 solo encaja las tres fuerzas si existe un **quark vectorial** ligero (uno que trata igual a izquierda y derecha).
 Hemos mirado los datos reales y rehecho la cuenta con más precisión.

@@ -4,6 +4,52 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (sexagésima sexta entrada) · Frente B, parte 20: la simetría del punto de Leech deja una familia sin masa; la jerarquía observada pide un punto ajustado
+
+**Qué salió.**
+- **R1350.** El estabilizador del punto de Leech tiene 864 elementos. Sobre las 3 familias actúa como un ℤ₃ (X fijo, Z → X^cZ); con el −1, como un ℤ₆. Esto explica la pista de R1344. *Comprobado con código.*
+- **R1351–R1352.** La simetría fuerza y ∝ (1,1,1) o (2,−1,−1). Además det M = h₀h₁h₂(y₀³+y₁³+y₂³) − y₀y₁y₂(h₀³+h₁³+h₂³) (haz de Hesse), así que con un Higgs simétrico una familia queda exactamente sin masa en el punto de Leech. *Simbólico.*
+- **R1353.** Indicios débiles favorecen la textura (1,1,0). La alternativa democrática (1,0,0) depende de una fase todavía sin calcular. *Argumento físico.*
+- **R1354, callejón sin salida.** κ = 1/√3 no es exacto: solo vale salvo correcciones O(e^{−π√3}). *Comprobado con código.*
+- **R1355–R1357.** No hay ningún locus simétrico que llegue a una cúspide de familias. Con las masas del PDG 2024, la jerarquía de leptones pide Im T ≈ 2.2 y la de quarks up Im T ≈ 3.2, con una pequeña mezcla de Higgs: un punto ajustado, no uno natural. *Comprobado con código; la lectura es un argumento físico.*
+
+**Siguiente:** la fase del ℤ₃ en el estado fundamental torcido, para decidir entre (1,1,0) y (1,0,0) (front-b-21).
+
+**Registro:** R1350–R1357.
+
+## 17 de diciembre de 2026 (sexagésima quinta entrada) · Frente A, agente puntual: el 1/6 se puede quitar, pero sin quarks netos; 25/3 = 5 × 5/3 y 72 = 24 × 3 son numerología
+
+**Qué salió.**
+- **R1600.** El 1/6 que falta es una anomalía ℤ₂ del sector ½, y la hipercarga lleva el mismo 1/6, porque Y² = ½ + ⅓ = 5/6. *Comprobado con código.*
+- **R1601–R1602, R1608.** Los levantamientos de orden 12 eliminan el 1/6 y dan modelos consistentes, pero todos con 0 dobletes netos de quarks. Hechos en dos pasos, vuelven a caer en A₅⁴D₄ con un elemento que ya no es 6A. *Comprobado con código.*
+- **R1603, callejones sin salida.** Desplazamiento derecho o línea de Wilson discreta, otro levantamiento o cociclo, un segundo ℤ₂ independiente, el sector ⅙, reescalar el plano, otra red de Niemeier, Fricke. *Comprobado con código y con argumentos estándar.*
+- **R1604–R1605.** Fórmula exacta k_Y = 2(Z² − ½ − ⅔(1+h)). Da 25/3 en el modelo B (h = 1, Z² = 6) y 3 en la lectura de front-a-6 (h = 2, Z² = 4). Toda hipercarga con cargas cuantizadas cumple k_Y/2 ≡ 1/6 (mod ⅓). Llegar a 5/3 exige no tener ninguna carga fraccionaria. *Fórmula derivada en papel y comprobada con código.*
+- **R1606.** Los 72 estados son 27 del sector ½ y 45 del sector ⅙. Todos son tripletes del SU(3) oculto del bloque 4, así que 72 = 3 × 24, donde el 3 es un color oculto que puede confinarlos y no un índice de familias. *Comprobado con código.*
+- **R1607, veredicto.** 25/3 = 5 × 5/3 y el vínculo con χ(K3) = 24 son numerología. *Argumento físico.*
+
+**Registro:** R1600–R1608.
+
+## 17 de diciembre de 2026 (sexagésima cuarta entrada) · Frente B, parte 17: el retículo izquierdo de Leech es A₂⊗D₄; en Leech no hay jerarquía, y las cúspides relevantes son el toro del plano de ⅓
+
+**Qué salió.**
+- **R1340.** El retículo izquierdo en el punto de Leech es A₂⊗D₄, con θ actuando como la rotación de 120° del factor A₂. *Comprobado con código, exacto.*
+- **R1341.** El 3 de las familias es el mismo 3 a ambos lados (la 3-modularidad del factor A₂). *Argumento físico.*
+- **R1342–R1343.** En las cúspides de det 432, L_ω = (Narain del toro ℤ₃) ⊕ K, y los 3 puntos fijos del toro llevan las 9 clases de familias. *Comprobado con código, a 10⁻⁹.*
+- **R1344–R1345.** En Leech, |y₁/y₀| vale entre 0.95 y 1.26 según el marco, sin jerarquía. Hacia la cúspide decae como κ·3e^{−2πt/3}, y una razón de 1/300 pide Im T ≈ 3. *Comprobado con código.*
+- **R1346.** Las cúspides de det 432 son el toro del plano de ⅓: el tamaño del toro que da D = 4, quiralidad y el 3 fija también la jerarquía. *Argumento físico.*
+
+**Registro:** R1340–R1347.
+
+## 17 de diciembre de 2026 (sexagésima tercera entrada) · Frente B, parte 18: teorema "recta compleja ⇔ quiral"; el patrón (3,3,3) son las tres rectas internas; ½+⅓+⅙=1 sale de que Leech no tiene raíces
+
+**Qué salió.**
+- **R1420–R1421, teorema.** Todo vector de norma 4 de A₂⊗D₄ es un tensor puro, así que los 60 planos posibles son 12 rectas complejas y 48 planos reales. En una recta compleja sobreviven los 3 puntos fijos (D₁ = 3); en un plano real no (D₁ = 1). Por tanto, quiral ⇔ recta compleja. *Demostración en papel, comprobada con código; el paso clave, en Lean (`FrontB18`).*
+- **R1422.** Los tres planos del patrón (3,3,3) son las tres rectas internas A₂⊗βᵢ, y 81 = 3⁴, un 3 por cada raíz del marco de D₄. *Comprobado con código.*
+- **R1423–R1424.** Un giro derecho que cumple R1505 y se pega a Leech tiene que ser Z6-II, porque Z6-I necesita raíces de E₆. De ahí ½ + ⅓ + ⅙ = 1, con retículo derecho A₂⊕D₄. *Comprobado con código, con teoremas estándar citados de memoria.* Salvedad: esto viene de haber elegido Leech, no de la recta compleja.
+- **R1425–R1426.** Callejón sin salida: la vía de los cuaterniones de Hurwitz. El enunciado combinado sustituye a R1414.
+
+**Registro:** R1420–R1426.
+
 ## 17 de diciembre de 2026 (sexagésima segunda entrada) · Frente B, parte 15: el ℤ₃ de familias es w⊗α dentro de A₂⊗D₄; el 8A nunca da el 3, así que el 6A queda elegido por la física
 
 **Qué salió.**

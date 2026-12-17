@@ -1,6 +1,33 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, sexagésima segunda entrada): por qué 6 y no 8
+## Lo último (17 de diciembre, sexagésima sexta entrada): en el punto más simétrico, una familia no tiene masa
+
+El punto de Leech es el más simétrico del espacio de formas. Ahí la simetría que permuta las familias obliga a que, con un Higgs simétrico, **una de las tres familias tenga masa exactamente cero**. Quedan dos patrones posibles:
+- **(1,1,0):** dos familias pesadas iguales y una sin masa.
+- **(1,0,0):** una sola familia pesada. Se parece a lo que vemos, con el top mucho más pesado que el resto.
+
+Qué patrón sale lo decide una fase que todavía estamos calculando. Para reproducir las masas medidas hay que alejarse del punto simétrico una distancia concreta. Por ahora el modelo permite la jerarquía, pero no la predice. *Cálculo simbólico y comprobado con código.*
+
+## 17 de diciembre (sexagésima quinta entrada): el 1/6 tiene arreglo, pero no con quarks
+
+**El 1/6 tiene arreglo.** El 1/6 que faltaba se puede eliminar haciendo que el giro sea de orden 12 en vez de 6. Pero entonces desaparecen los quarks netos, así que no hay 3 familias. *Comprobado con código.*
+
+**Las coincidencias numéricas.** Hay una fórmula exacta para el número que fija las intensidades de las fuerzas:
+- da 25/3 o 3 según cómo se lea la hipercarga;
+- "25/3 = 5 × 5/3" es casualidad;
+- las 72 partículas extra sí son 3 × 24, pero ese 3 es un "color oculto" que podría encerrarlas, no un número de familias.
+
+## 17 de diciembre (sexagésima cuarta entrada): el mismo toro que da las 4 dimensiones regula las masas
+
+La pieza "izquierda" de la red es A₂⊗D₄: demostrado. En el punto de Leech las tres familias pesan parecido. Pero si se agranda el toro del plano de ⅓ (el de los 3 puntos fijos), la familia ligera se aleja exponencialmente de la pesada. Así, un mismo toro da las 4 dimensiones, la quiralidad, el 3 y la jerarquía de masas. *Comprobado con código; la lectura es un argumento físico.*
+
+## 17 de diciembre (sexagésima tercera entrada): demostrado, la quiralidad viene de una "recta compleja"
+
+De los 60 planos posibles para el espacio-tiempo, solo las 12 "rectas complejas" conservan los 3 puntos fijos del plano de ⅓. Esos son exactamente los que dan quiralidad. *Demostrado.*
+
+Además, como Leech no tiene raíces, es decir, no tiene vectores de la longitud más corta posible, el giro del lado derecho tiene que tener ángulos ⅙, ⅓ y ½: suman una vuelta entera. *Comprobado con código, con teoremas estándar citados de memoria.*
+
+## 17 de diciembre (sexagésima segunda entrada): por qué 6 y no 8
 
 **La pregunta.** El giro de orden 8 también da 4 dimensiones. Entonces, ¿es el 6 especial solo porque ½ + ⅓ + ⅙ = 1?
 

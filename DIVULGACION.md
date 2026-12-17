@@ -1,6 +1,40 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, trigésima octava entrada): la regla del 4, mejor definida
+## Lo último (17 de diciembre, cuadragésima primera entrada): un solo objeto, la superficie K3, detrás de la regla del 4
+
+**Un cambio de rumbo.** Hasta ahora buscábamos nuestro mundo entre miles de maneras de enrollar 6 dimensiones. Pero las 10 dimensiones de la teoría de cuerdas son, en el fondo, una cuenta de cuántos "ingredientes internos" necesita la cuerda para ser consistente. No tiene por qué haber espacio enrollado de verdad. Así que hemos cambiado la pregunta: ¿qué estructura matemática profunda hay detrás de nuestra regla del 4?
+
+**Primer paso: la regla del 4 sale de dos principios.**
+1. **Cada repetición del giro deja estados sin masa.** El giro es una forma de "barajar" las 24 vibraciones de la cuerda. Pedimos que hacerlo una vez, dos, tres… siempre deje algún estado sin masa. Esa condición fija sola cuántas direcciones quedan quietas, y por tanto cuántas dimensiones grandes hay.
+2. **Las fracciones de energía suman uno:** 1/2 + 1/3 + 1/6 = 1. Eso solo pasa con el número 6, porque 6 es un **número perfecto**: sus divisores 1, 2 y 3 suman 6. El candidato más cercano, el 8, da 1/2 + 1/4 + 1/8 = 7/8, y no llega.
+
+Con las dos condiciones, el único giro que queda es el 6A, y da **4 dimensiones**. *Demostrado en Lean.*
+
+**Segundo paso: esa regla ya existía, en la superficie K3.** K3 es una superficie con 4 dimensiones reales, muy famosa en teoría de cuerdas. Hay un teorema matemático conocido: si una simetría de K3 se repite cada 6 pasos, deja exactamente **2 puntos quietos**. Ese 2 es justo el de "4 dimensiones = 2 + 2". Además, si "doblas" K3 con esa simetría y alisas los pliegues, vuelve a salir una K3, y los pliegues son de tipos 2, 3 y 6, dos de cada: las mismas piezas que 1/2 + 1/3 + 1/6. *Comprobado con fuentes y con código; lo de las fracciones es por ahora una observación.*
+
+**Lo que no funcionó.** Esperábamos que el mismo giro diera también las fuerzas del Modelo Estándar, pero no: la regla del 4 necesita simetrías "simples" y las fuerzas del Modelo Estándar no lo son. *Demostrado.*
+
+**Qué significa.** Un solo objeto, K3 con su simetría de orden 6, explica a la vez el número 24, la huella 6A, las 4 dimensiones, la conexión con el moonshine y tus fracciones 1/2, 1/3 y 1/6. Falta entender por qué el espacio-tiempo son justo las direcciones que quedan quietas, y cómo salen la diferencia entre izquierda y derecha y las familias.
+
+## 17 de diciembre (cuadragésima entrada): cuerdas en 4D sin enrollar nada llegan al mismo sitio
+
+**La idea básica.** En los años 80 se descubrió que se pueden construir cuerdas directamente en 4 dimensiones, con un "sistema interno" abstracto en lugar de dimensiones enrolladas.
+
+**Qué hemos hecho.** Hemos escrito la regla del 4 en ese lenguaje. Los cuatro números de la regla, 1/24, 1/48, 1/72 y 1/144, resultan ser cuatro piezas muy sencillas de la cuerda: una vibración, su compañera, y esas dos sobre una cuerda tres veces más larga.
+
+**Qué sale.**
+- **Las dos mitades de la cuerda tienen que encajar.** Eso obliga a que una mitad lleve justo el giro 6A y deja **D = 4** como única opción. *Demostrado en Lean y con código.*
+- **El modelo resultante es consistente, pero no distingue izquierda de derecha.** Esa propiedad, la **quiralidad**, es imprescindible para tener familias como las nuestras.
+
+**Qué significa.** Dos caminos independientes, este y el del moonshine, llegan al mismo 6A y a las mismas 4 dimensiones. Lo siguiente es conseguir la quiralidad.
+
+## 17 de diciembre (trigésima novena entrada): el último resultado de la búsqueda en 10D
+
+**Qué sale.** En V*, una vía conocida para partir la fuerza débil ("3-3-1") no da nuestras familias. Otra vía sí da exactamente tres familias, pero con muchas partículas de carga ±1/2 y, sobre todo, esos modelos no cumplen la regla del 4 cuando se comprueba bien. *Comprobado con código.*
+
+**Qué significa.** Cierra la búsqueda entre modelos en 10D.
+
+## 17 de diciembre (trigésima octava entrada): la regla del 4, mejor definida
 
 **El contexto.** La regla del 4 dice que una cierta forma de enrollar las 6 dimensiones sobrantes, con la huella dactilar "6A", da exactamente 4 dimensiones grandes. Hasta ahora la comprobábamos en los 12 puntos especiales del espacio enrollado, uno por uno. Pero no estaba claro si eso era lo que la regla pide de verdad, o si estábamos exigiendo de más o de menos.
 

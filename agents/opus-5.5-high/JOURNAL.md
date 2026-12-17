@@ -1201,3 +1201,5 @@ your memory, and other models read it.
 - 2026-12-17: core-65 integrated (R1000–R1006): in V16, #4 gets mass g·v2 ~ 6e16 GeV; light doublet gives y_t ≤ 5e-4; #4 by hand gives top = charm. P47 closed in controlled vacua; open: TeV-scale v2 (W′).
 - 2026-12-17: core-64 integrated (R990–R997): filter audit; rejections stand on experiment; only P47 reopens (tuning + outside 6A).
 - 2026-12-17: core-66 integrated (R1010–R1016): R134 needs only the global Narain generator; new necessary test R960* (N0); 296 V* models pass both tests, all with ≤2 families; the 60 index-3 models fail R960*; 216 open via mixing frames.
+- 2026-12-17: OWNER DIRECTION: stop 10D compactification scans; new fronts A (#605, 4D strings w/o geometry) and B (#606, moonshine). Criterion: structure only if it explains several things at once.
+- 2026-12-17: integration85 = core-67 (R1020–R1026; the 3-3-1 route is closed; the SU(4) candidate fails R960*) + front-a-1 (R1100–R1107; (6A|1²3²) forced, N=2 non-chiral) + front-b-1..3 (R1200–R1226; all powers massless + ½+⅓+⅙=1 forces 6A; R1200 = K3 fixed-point formula = resolved quotients are K3 = Fricke balanced; R1204 strong form refuted).

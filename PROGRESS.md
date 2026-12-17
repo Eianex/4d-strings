@@ -4,6 +4,22 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 17 de diciembre de 2026 (decimotercera entrada) · Núcleo, parte 40: el sabor en el punto su(6)₁; SU(5) intacto da top = charm
+
+- **R750** (*exacto, código + teoría de grupos*). Los 238 posibles campos de vev (singletes del Modelo Estándar con Y = 0) son
+  singletes del su(5) dentro de su(6)₁, y Y está en ese su(5) con los coeficientes GUT de libro. **Todo vacío de vevs conserva un SU(5)
+  exacto** (coherente con R622). La materia forma conjuntos completos de SU(5) × SU(3) de familia.
+- **R751** (*exacto*). **Separación doblete–triplete imposible con vevs** a cualquier grado: cada doblete de Higgs tiene la misma
+  masa que su triplete de color. Hace falta romper SU(5) sin vevs.
+- **R752** (*exacto, solo regla gauge*). Los 12 vevs de R683 no bastan: el 10̄ no recibe masa a ningún orden.
+- **R753** (*comprobado por código*). Con Q y u^c en el mismo 10, el único cúbico g·T·T_a·H^a da **top y charm degenerados**
+  (m_t − m_c ≤ 2g|μ₀/μ| ~ ε²); ningún alineamiento del Higgs da rango 1 con y_t ~ g.
+- **R754** (*modelo numérico con reglas de selección*). SU(5) fuerza Y_e = Y_dᵀ; m_s/m_b de orden uno (mediana 0,35) y ángulos CKM de
+  orden uno (|V_us| ≈ 0,5, |V_cb| ≈ 0,7), frente a 0,225 y 0,041 medidos.
+- **R755** (*condicional, separación modelada a mano*). Si una línea de Wilson separara el 10 del plano 1, saldría m_c/m_t ≈ 1,2 ε³
+  (1/136 con ε ≈ 0,18), pero m_u/m_c y |V_cb| seguirían mal. Como el núcleo 36 descarta esa línea de Wilson de orden 2 o 3, **el
+  sabor del punto su(6)₁ no es compatible con las jerarquías medidas** con nuestras reglas.
+
 ## 17 de diciembre de 2026 (duodécima entrada) · Núcleo, parte 36: ninguna ruptura geométrica de orden 2 o 3 rompe el su(6)₁
 
 - **R710** (*comprobado por código, exacto*). En los cuatro puntos 5/3, el su(6)₁ del Modelo Estándar vive dentro de un E8 entero que

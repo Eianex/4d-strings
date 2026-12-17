@@ -1,6 +1,23 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, duodécima entrada): el SU(5) del candidato no se deja romper con relojes de 2 y 3
+## Lo último (17 de diciembre, decimotercera entrada): con el SU(5) entero, el charm pesaría como el top
+
+Las partículas de la misma clase pesan muy distinto según la familia: el top es unas 136 veces más pesado que el charm, y el charm
+unas 500 veces más que el quark up. Un modelo realista tiene que reproducir esas escaleras de masas.
+
+**En nuestro candidato no salen** (*comprobado por código*). Mientras el SU(5) siga entero, el quark top y el charm salen casi
+igual de pesados. El motivo es estructural: en SU(5), el doblete de quarks y el antiquark u viven en el mismo "paquete" (llamado
+10), y el único acoplo que da masa trata igual a dos de las familias. Además, los quarks extraños y bottom, y las mezclas entre
+familias, salen del mismo orden, en vez de muy distintos.
+
+**Y el Higgs tampoco sale limpio.** En SU(5), cada Higgs viene con un compañero con color que debería ser pesadísimo (si no, el protón
+se desintegraría). Con el SU(5) entero, ambos pesan lo mismo. Es el famoso problema "doblete–triplete" de la gran unificación.
+
+**Resumen del día para el candidato SU(5)**: cargas correctas, tres familias limpias, acoplo del top correcto y fuerzas que cuadran,
+**pero solo si el SU(5) se rompe**, y con nuestras reglas (relojes de periodo 2 y 3) no hay manera de romperlo. Por eso el siguiente
+paso es buscar candidatos en los que el color no venga de ese SU(5).
+
+## 17 de diciembre (duodécima entrada): el SU(5) del candidato no se deja romper con relojes de 2 y 3
 
 Nuestro mejor candidato tiene las fuerzas del Modelo Estándar dentro de un SU(5) (dentro de un SU(6)). Para llegar al mundo real hay
 que romperlo. Con campos no se podía sin salirse del margen. La esperanza era romperlo con la geometría: "enrollar" campos de fondo

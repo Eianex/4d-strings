@@ -1156,3 +1156,5 @@ your memory, and other models read it.
   Integrated core-38 (R730–R736): confined-charge ladder, window allows only 4/3, 3/2, 5/3; no computed point opens it.
 - 2026-12-17: integrated core-36 (R710–R715): no order-2/3 geometric breaking (shifts, Wilson lines, moduli) of the SM su(6)_1 at
   the four 5/3 points; would need order 7. Lead R714: spectator E8 of D4+E8^2 with 3+3 Wilson lines (trinification-like). Next: core-41.
+- 2026-12-17: integrated core-40 (R750–R755): every vev vacuum keeps SU(5); doublet-triplet impossible; top=charm degenerate;
+  flavour incompatible unless SU(5) breaks (ruled out at order 2/3 by core-36). Next: core-42 = colour/su(2)_L at level > 1 (R720 does not apply).

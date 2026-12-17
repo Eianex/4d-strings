@@ -5646,3 +5646,58 @@ date = "2026-12-17"
 depends_on = ["R691", "R693"]
 assumptions = ["one loop, leading log, su(6) breaking threshold at a single scale v", "MSSM (or SM) content below v; the 4 x (5 + 5bar) extras of R682 heavy", "net chiral content only for b_6 (massless vector-like pairs would raise it)", "the existence of a D- and F-flat su(6)_1 -> SM vacuum at v ~ 0.03 M_string is NOT shown (core-32)"]
 evidence = ["tests/test_astra_line23.py::test_r694_su6_breaking_scale", "tests/test_astra_line23.py::test_frozen_analysis_matches", "notes/astra-line23.md"]
+
+[[result]]
+id = "R700"
+title = "At the su(6)_1 k_Y = 5/3 point (Z6-II D4+E7+E8) the twisted helicity classes are fixed by anomalies: of the 12 assignments of the non-empty sigma classes (T_2: classes 2, 5 = 39, 42 states; T_3: classes 1, 3, 5 = 44, 42, 42) only theta^2 L = 2, theta^4 = CPT of class 5, theta^3 L = 3 gives Tr (q.x)^3 = (1/8)(t.x)(x K x) for all x (all non-abelian anomalies zero, mixed U(1) anomalies Green-Schwarz universal with the gravitational condition, exact); it is exactly the frozen 403-state spectrum of core-30, and the theta^3 right class is the CPT image of the left one"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R555", "R690"]
+assumptions = ["chi-free method of core_trinification (untwisted sigma eigenspaces, Lepowsky theta sector, T_2 and T_3 ground states at momentum 0, fixed-point degeneracy inside dim T_k)", "the only ambiguity is the scalar of sigma on each T_k (helicity steps 3 in theta^2, 2 in theta^3)", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line24.py::test_r700_helicity_fixed_by_anomalies", "scripts/astra_line24.py", "notes/astra-line24.md"]
+
+[[result]]
+id = "R701"
+title = "The 403 states are the full massless chiral spectrum, vector-like pairs included: su(6) content 7 x 6 + 13 x 6bar + 3 x 15 + 20 (+ 218 singlets), pairs 7 (6 + 6bar) + 20, net 6 x 6bar + 3 x 15 (three families, SU(5): net 3 (10 + 5bar), pairs (10 + 10bar) + 10 (5 + 5bar)); under all of g0 65 multiplets, 24 paired or real, 34 net; with every U(1) charge only 3 copies of (6 + 6bar) (36 of 185 su(6)-charged states) are exactly vector-like. R555's anomalous su(6) is an artefact: reversed Dynkin labels are not conjugation in the 4-1-0-2-3 chain and reproduce its 6 + 10 net"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R700"]
+assumptions = ["highest-weight peeling with the Cartan matrices recomputed from the stored roots", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line24.py::test_r701_su6_content_and_pairs", "notes/astra-line24.md"]
+
+[[result]]
+id = "R702"
+title = "N = 1 beta coefficients with the full spectrum at the su(6)_1 point: b = (+1, +23, +4, +4, +19, +19) for su(6)_1, su(3)_1^3, su(2)_1, su(2)_3 (no hidden factor is asymptotically free), b_66 = 911/3; net-only b_6 = -9, MSSM su(6) completions only b_6 = -8. SM: all charged content b = (19, 13, 10) (universal 19); extras beyond 3 families and one Higgs pair = (10 + 10bar) + 9 (5 + 5bar) + the Higgs colour-triplet pair, Delta b = (12.4, 12, 13)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R701", "R691"]
+assumptions = ["exact k_Y = 5/3 hypercharge of core-30 / astra-line23", "one Higgs pair taken light", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line24.py::test_r702_betas", "notes/astra-line24.md"]
+
+[[result]]
+id = "R703"
+title = "Two-loop su(6) unification at the su(6)_1 point with spacetime SUSY: MSSM (two loops, top Yukawa) below v, alpha_1 = alpha_2 = alpha_3 at v; sin^2 theta_W and alpha_s both within 3% for v = 1.1-1.6e16 GeV (one loop 1.4-2.0e16), sin^2 exact at v = 1.57e16 with alpha_s = 0.121, alpha_s exact at v = 1.32e16 with sin^2 = 0.2319; above v all six g0 factors at two loops with the full spectrum give alpha_string^-1 = 23.9, M_string = 3.8e17 GeV, v/M_string = 0.041 (extras at M_string: b_6 = -8, alpha_string^-1 = 29.0); b_6 could reach ~26-32 before perturbativity fails; the extras must be heavier than ~1e14 GeV (below ~1e11 GeV a Landau pole)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R694", "R702"]
+assumptions = ["single su(6) breaking scale v, its field-theory thresholds not included (they depend on the core-32 vacuum)", "M_SUSY = 1 TeV, Yukawas above v dropped", "string thresholds universal (R692)", "the existence of the su(6)-breaking D/F-flat vacuum giving the extras mass at v is NOT shown (core-32)", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line24.py::test_r703_two_loop_running", "notes/astra-line24.md"]
+
+[[result]]
+id = "R704"
+title = "Without spacetime SUSY the su(6)_1 point still has no 3% or 5% window at two loops (SM below v): sin^2 exact at v = 1.1e13 GeV gives alpha_s = 0.074, 10% window 2.4-5.6e14 GeV; above v the non-SUSY su(6) is asymptotically free (b_6 = -9.3 Weyl fermions only, -3 with all scalars)"
+owner = "opus-5.5-high"
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R702", "R694"]
+assumptions = ["one Higgs doublet, no light extras below v", "only primes 2 and 3"]
+evidence = ["tests/test_astra_line24.py::test_r704_no_susy", "notes/astra-line24.md"]

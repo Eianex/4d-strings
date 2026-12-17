@@ -9898,3 +9898,104 @@ date = "2026-12-17"
 depends_on = ["R1234", "R1263", "R1312", "R1314"]
 assumptions = ["the pieces are checked by code on Leech (and R1263 on eight plane classes); no general proof of R1263; the spin -1/3 link is a conjecture"]
 evidence = ["notes/front-b-12.md"]
+
+
+[[result]]
+id = "R1150"
+title = "Exact hypercharge floor: the set of Y giving exactly n SM families with no chiral exotics (net content under SU(3) x SU(2) x U(1)_Y) is a closed finite union of affine subspaces of the arrangement {y_e = +-y_f, y_e = t}; best-first branch and bound over flats ordered by least norm is complete (at a non-valid flat a mismatched affine function must meet another function, a target value or 0), so the first valid flat gives the minimum k_Y = 2 Y^2. Implemented exactly (rationals) in front_a6.ky_floor; on model B (abelian space, 8 dims) it reproduces k_Y = 25/3 in 313 nodes"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1145"]
+assumptions = ["completeness of the branching is a paper argument (notes/front-a-6.md section 2); the code is exact rational arithmetic"]
+evidence = ["src/strings4d/front_a6.py", "tests/test_front_a6.py::test_r1150_toy_floor_is_exact", "tests/test_front_a6.py::test_r1150_y_spaces_model_b", "tests/test_front_a6.py::test_r1150_floor_model_b", "notes/front-a-6.md"]
+slow_evidence = ["tests/test_front_a6.py::test_r1150_floor_model_b"]
+
+[[result]]
+id = "R1151"
+title = "Model B and model D: if Y commutes with the hidden SU(6) of block 2, the exact floor is k_Y = 25/3 (no reading at 5/3, 8/3, 11/3, 17/3 or anything below 25/3), also when Y may mix with the Cartans of SU(3)_F (D4), of the SU(3)s of blocks 3 and 4, or of all three. The SM-block part of Y is always (0, 0, 0, -1/6, -1/6, 1/3): zero on the colour entries, k-contribution 1/3"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1150"]
+assumptions = ["Y in the Cartan of the left lattice orthogonal to the plane and to the SU(3)_c x SU(2)_L roots; three families exactly, every other state vector-like or neutral under the SM"]
+evidence = ["tests/test_front_a6.py::test_r1150_floor_model_b", "tests/test_front_a6.py::test_r1151_model_d_floors", "notes/front-a-6.md"]
+slow_evidence = ["tests/test_front_a6.py::test_r1150_floor_model_b", "tests/test_front_a6.py::test_r1151_model_d_floors"]
+
+[[result]]
+id = "R1152"
+title = "If Y may break the hidden SU(6) of block 2 (to SU(3) x SU(3) x U(1)), the exact floor of model B drops to k_Y = 3, i.e. sin^2 theta_W = 1/4 at the string scale, with exactly three SM families and no chiral exotics. The 20 floor readings are the 3 + 3 splits of block 2 (one orbit of its Weyl group); the next value is 10/3 (15 readings). Same floor 3 in the full 19-dimensional commutant of SU(3)_c x SU(2)_L (B) and for model D. Y3 = (0,0,0,-1,-1,2)/6 + (1,1,-1,-1,1,-1)/6 + (1,1,1,-1,-1,-1)/6 + (-1,-1,-1,1)/2, norms 1/6 + 1/6 + 1/6 + 1; Y3 is orthogonal to the anomalous direction"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1150", "R1151"]
+assumptions = ["the hidden SU(6) must be Higgsed to the commutant of Y at a high scale by Y-neutral vevs (necessary condition checked in R1154, D- and F-flatness not)"]
+evidence = ["tests/test_front_a6.py::test_r1150_floor_model_b", "tests/test_front_a6.py::test_r1150_floor_model_b_commutant", "tests/test_front_a6.py::test_r1152_floor_three_orbit", "tests/test_front_a6.py::test_r1151_model_d_floors", "lean:FourDStrings.FrontA6.ky_three", "notes/front-a-6.md"]
+slow_evidence = ["tests/test_front_a6.py::test_r1150_floor_model_b", "tests/test_front_a6.py::test_r1150_floor_model_b_commutant", "tests/test_front_a6.py::test_r1152_floor_three_orbit", "tests/test_front_a6.py::test_r1151_model_d_floors"]
+
+[[result]]
+id = "R1153"
+title = "One-loop running with the model's own vector-like states (core_sixtyfour.ky_interval, masses >= 2 TeV, |delta| <= 1, alpha_string <= 1/4): k_Y = 25/3 cannot match the measured couplings (reach 5.56 with SUSY at 2 TeV and every vector-like pair of B; 9.2 only if alpha_string ~ 1/2, non-perturbative); k_Y = 3 fits with SUSY at 2 TeV plus two vector-like (3,1,1/3) pairs and the extra (3,2,1/6) pair of the model, or without SUSY with the model's vector-like fermions plus a light gluino and wino (reach 3.60); without SUSY and without light adjoints the reach is 1.56"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1152", "R991"]
+assumptions = ["one loop; Kaplunovsky string scale; thresholds and two loops inside |delta| <= 1 in alpha^-1", "vector-like pairs counted from the massless spectrum under the reading; their masses are free parameters"]
+evidence = ["tests/test_front_a6.py::test_r1153_running_and_fractional", "notes/front-a-6.md"]
+slow_evidence = ["tests/test_front_a6.py::test_r1153_running_and_fractional"]
+
+[[result]]
+id = "R1154"
+title = "Vacuum of model B, necessary conditions: the 72 colourless states of fractional electric charge are vector-like and every one carries a weight of an unbroken hidden non-abelian factor (both readings), so hidden confinement can bind them; there is an anomalous U(1) (t_A != 0, FI term) and both hypercharges are orthogonal to it; for Y3, 22 Y-neutral SM-singlet weights charged under the hidden SU(6) exist and each of the 18 broken roots raises one of them (Higgsing to SU(3) x SU(3) x U(1) not excluded). D/F-flatness and the actual masses are not computed"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1152"]
+evidence = ["tests/test_front_a6.py::test_r1153_running_and_fractional", "tests/test_front_a6.py::test_r1154_anomalous_u1_and_hidden_higgsing", "notes/front-a-6.md"]
+slow_evidence = ["tests/test_front_a6.py::test_r1153_running_and_fractional", "tests/test_front_a6.py::test_r1154_anomalous_u1_and_hidden_higgsing"]
+
+[[result]]
+id = "R1155"
+title = "Yukawas of model B with Y3 under exact gauge invariance (all 28 Cartan entries) and the sector rule (R-symmetry rule not imposed): the cubic top term exists only for the extra SU(3)_F-singlet doublet of the 1/6 sector (sectors 5, 3, 4), the family triplet first at quartic order with a Y-neutral singlet (sectors 2, 2, 4, 4); the cubic bottom term Q_F d^c H_d (sectors 2, 4, 0) is SU(3)_F symmetric (three degenerate down-type families until SU(3)_F breaks); no tau Yukawa at cubic or quartic order; no cubic mass term for the vector-like quark doublet pair"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1152"]
+assumptions = ["necessary rules only: a term listed may still vanish by the H-momentum rule of this asymmetric orbifold, which needs the twisted ground-state phases under the separate A2 and D4 Coxeter rotations (not derived)"]
+evidence = ["tests/test_front_a6.py::test_r1155_couplings", "notes/front-a-6.md"]
+slow_evidence = ["tests/test_front_a6.py::test_r1155_couplings"]
+
+[[result]]
+id = "R1156"
+title = "Origin of model B: it is not the lift of any 6A-shaped Weyl element for the diagonal plane. Fixing the plane forces two blocks into cycle types inside three coordinates, leaving 4 profiles, none with a (1^6) block; a lift Kostant + mu keeps a whole SU(6) only on a (1^6) block (inside an l-cycle the entries differ by 12/l twelfths), and B has an unbroken SU(6). Its family 3 is a gauge triplet of SU(3)_F: the cyclic permutation of the three families is a Weyl element of the unbroken SU(3)_F (continuous, conjugate to diag(1, w, w^2)), not a free discrete Z3 like front-b-10's tau, and the centre of SU(3)_F permutes nothing; front-b-10's mod-3 rule does not apply"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1145", "R1146"]
+assumptions = ["the unbroken algebra is a conjugation invariant of the element (standard); 'Weyl element' means a product of reflections of N, no block permutations"]
+evidence = ["tests/test_front_a6.py::test_r1156_no_6a_lift_for_the_diagonal_plane", "lean:FourDStrings.FrontA6.kostant_not_constant", "notes/front-a-6.md"]
+
+[[result]]
+id = "R1157"
+title = "Verdict front A-6: the 25/3 of model B is not a property of the model but of keeping the hidden SU(6) intact; breaking it (one 3 + 3 split) gives the exact floor k_Y = 3, sin^2 theta_W = 1/4 at the string scale, which the measured couplings accept at one loop with SUSY and a few of the model's own vector-like quarks (or light gluino and wino without SUSY); 25/3 is excluded at one loop with perturbative couplings. Open: the hidden SU(6) Higgsing with D/F-flatness, the R-rule of the couplings (the top is cubic only for the extra doublet), SU(3)_F breaking"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1151", "R1152", "R1153", "R1154", "R1155", "R1156"]
+evidence = ["notes/front-a-6.md"]

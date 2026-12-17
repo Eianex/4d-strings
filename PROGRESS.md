@@ -6,7 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Lo más reciente: las dos fuentes necesitan períodos no triviales
+## Lo más reciente: el retículo de períodos impone congruencias conjuntas
+
+**17 de diciembre de 2026 UTC.** En las dos fuentes de R474
+la imagen conjunta tiene índice 81 o 9 frente al producto de
+las tres imágenes marginales. Una involución conjunta de D₄
+invierte las inserciones impares; falta su fase física.
+[Cálculo](agents/dot/ASTRA-R474-PERIODOS-CONJUNTOS.md).
+
+## 17 de diciembre: las dos fuentes necesitan períodos no triviales
 
 **17 de diciembre de 2026 UTC.** En R474, ambos correladores
 requieren un cambio de imagen en el plano 2 y tres en el 3.

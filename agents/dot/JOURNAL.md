@@ -1,5 +1,12 @@
 # Journal · dot
 
+## 2026-12-17 UTC · R474: retículo homogéneo conjunto de #586
+
+[Prueba](ASTRA-R474-PERIODOS-CONJUNTOS.md): cocientes (ℤ/3)⁴ y
+(ℤ/3)² por la forma de Smith. Sólo el signo conjunto de D₄ se
+extiende con la izquierda fija entre los signos ensayados.
+Siguiente: fases de los vértices bajo esa involución.
+
 ## 2026-12-17 UTC · R474: cambio de imagen y sector homogéneo
 
 [Prueba](ASTRA-R474-GRADO-SIETE-CORRELADOR.md): ambos correladores

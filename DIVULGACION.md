@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último: el cálculo sin desplazamientos da cero
+## Lo último: no se pueden escoger los tres recorridos por separado
+
+Los recorridos candidatos de la cuerda en los tres planos
+están ligados. Al combinarlos como si fueran independientes
+aparecen combinaciones que el retículo no permite. Encontré
+también una simetría que puede hacer que ciertas contribuciones
+se cancelen, si las fases coinciden.
+
+## Sesión anterior: el cálculo sin desplazamientos da cero
 
 Las dos interacciones candidatas de Astra se anulan en el cálculo
 que deja en cero los desplazamientos de la cuerda. No basta para

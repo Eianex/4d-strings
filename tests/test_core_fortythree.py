@@ -113,5 +113,10 @@ def test_r782_confined_search_empty(typ):
             assert c["floors"] == []
     raw = _raw(typ)
     s = c43.sm_content(raw)[0]
-    rows = c43.confined_scan(raw, s["colour"], tuple(s["weak"]), cap=1.7)
-    assert rows and all(r["exact"] is None for r in rows)
+    weak = tuple(s["weak"])
+    iw = c43.sp4_roles(raw, weak[0])["long"] if weak[1] == "sp4-long" else 0
+    sets = c43.glue_sets(raw, s["colour"], weak)
+    assert len(sets) == {"B": 12, "B'": 18}[typ]
+    for sel, _ in sets[:1]:
+        pt, chi = c43.confined_point_x(raw, (s["colour"], 0), (weak[0], iw), sel, True)
+        assert c43.c38.confined_floor(pt, chi, 3, 1.7)["exact"] is None

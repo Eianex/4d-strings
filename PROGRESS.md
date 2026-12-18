@@ -26,6 +26,14 @@ sigue protegido para ambas torsiones. En W_R quedan 42/28
 canales I+H para las dos torsiones (no coeficientes); todos los
 Higgs θ³/θ³k son ciegos a H, matriz A⊗1_3, no top de rango1.
 
+**Control P*.** Reconstrucción de los tres motores con Gram
+nuevo: 1520/1472 componentes, 22 vectores sin torcer más 8/12
+en k. Todas las proyecciones de carácter enteras; CPT y anomalías
+I como W_R. Las nuevas corrientes son singletes SU(3)_F por
+presupuesto h≤1/2 (sólo 1/8) y multiplicidades de I. La base
+LLL transportada de W_R perdía 2 raíces; nueva reducción las
+recupera. No se clasifica todavía toda el álgebra mejorada.
+
 ## Frente A-14: tres familias netas sin ruptura débil plana
 
 **18 de diciembre UTC, 05:07.** Espectro bruto R1534: 382 componentes

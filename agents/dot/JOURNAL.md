@@ -16,6 +16,10 @@ momento 0/raíz pura D4; demás h_D4<1. Decuplete quiral protegido
 en ambas torsiones, cualquier módulo D4_F. 42/28 canales I+H
 proyectados. Higgs H-momento0 en W_R por misma obstrucción.
 Rango múltiplo3 por Heisenberg aun con múltiples Higgs.
+P* directo: 1520/1472 componentes, 22+8/12 vectores, proyecciones
+G todas enteras; CPT, anomalies I mismas. k vectores singletes F:
+1/8 presupuesto, multiplicidades I, 4 osciladores vacío D4.
+A3 LLL antigua a P* perdía dos raíces, nueva reducción recupera.
 Lectura familiar/otros colores y cuatro nuevas corrientes abiertos.
 
 ## 2026-12-18 UTC · A14: D débil de signo único

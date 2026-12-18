@@ -246,3 +246,41 @@ singulares no nulos van de tres en tres. Rango 1 no se consigue
 sin romper la simetría. Esto no es una prueba de correladores
 no nulos, ni una obstrucción en todo B^4, donde la separación
 física izquierda/derecha respecto a H cambia.
+
+## 8. Control numérico directo en P*
+
+Se reconstruyeron además los tres motores cíclicos directamente en P*
+con el mismo Gram lorentziano y sus nuevas formas izquierda/derecha.
+Las semillas y las 54 condiciones de soporte se vuelven a calcular;
+las 12 proyecciones de carácter son enteras no negativas para las dos
+torsiones y se conserva CPT. Las anomalías I reproducen exactamente
+las de W_R, incluido el coeficiente GS 1/12 de (+,-). No se emplean
+anomalías de toda el álgebra mejorada para inferir representaciones.
+
+| torsión | componentes a masa cero | vectores sin torcer | vectores nuevos k |
+|---|---:|---:|---:|
+| (-,+) | 1520 | 22 | 8 |
+| (+,-) | 1472 | 22 | 12 |
+
+Los nuevos vectores son singletes del SU(3)_F del decuplete.
+En k (giro izquierdo θ³), las únicas irreps D4_F ordinarias bajo
+SU(3)_3 con h≤1/2 son 1 y 8, y las corrientes I conmutan con F.
+Para (-,+), cada uno de los ocho tiene una carga I distinta de
+multiplicidad 1: no caben octetes a carga I fija. Para (+,-), cuatro
+tienen carga I no nula y multiplicidad 1, cuatro tienen carga I cero
+y p_L²/2=0 (osciladores de la parte reflejada, ortogonal a D4_F,
+así que D4_F está en su vacío), y cuatro tienen carga I cero y
+p_L²/2=1/2. Tampoco caben octetes. Esto no clasifica los demás
+factores gauge de P* ni las cargas de materia bajo ellos.
+
+Aviso numérico útil para reproducir: para un cálculo preliminar se
+transportó la base LLL de W_R a P* sin volver a reducir el retículo
+completo. Esa base perdió dos vectores en la traza sin torcer con
+inserción θ³k, dando 46 en lugar de 48 raíces de I cero y multiplicidades
+fraccionarias precisas (1/6). Reconstruir los tres motores desde sus
+Grams en P* (con la propia reducción LLL) recupera los 48 y verifica
+las doce proyecciones. Al reducir hay avisos de aritmética flotante
+en A3, por eso la prueba del decuplete de §6 no depende de este
+conteo de cascarones.
+
+Reproducción: `PYTHONPATH=<checkout Opus b50fd99>/src OPENBLAS_NUM_THREADS=1 python agents/dot/scripts/opus_b33_pstar.py`.

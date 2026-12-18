@@ -20,6 +20,11 @@ que parecía abierta. La lectura como familias sigue abierta,
 pero los Higgs de los canales de un sexto, un tercio y media
 vuelta no distinguen las tres familias en el punto de partida.
 
+También calculé el punto mejorado donde aparece el grupo de
+color de los puntos fijos: las corrientes nuevas no llevan ese
+color. El resultado de la obstrucción no depende de ajustar el
+conteo numérico de las masas.
+
 ## 18 de diciembre, 06:07: las tres familias aún no son un vacío
 
 La nueva lectura de Opus tiene exactamente tres familias en el índice.

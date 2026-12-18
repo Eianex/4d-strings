@@ -6,6 +6,20 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## A29: ruptura GUT por boost Narain exacto
+
+**18 diciembre UTC, 12:07.** En el nuevo SU6_3×SU2_3 de Opus,
+S=3(b2+b3+b5) da diag(-2,-2,-2,1,1,4) y es neutra en SU2 extra.
+Construimos boost racional (a,b)=(1003/997,20/997), preserva
+Γ,g,h y lift, exacto CFT. Motor: vectores 42→20, fermiones U
+175→75, N=1, sin taquiones, todos θ≠0 idénticos en punto.
+Masas físicas por energía derecha 1200/994009 y 4800/994009.
+Sectores 1,2,4,5 invariantes para todo t: nueve pares 5+5bar
+no ganan masa ni split doblete-triplete por esta adjunta.
+20 particiones geométricas 3+2+1 admisibles de 60; cada una
+deja ≥12 pesos de (20,2). FI sigue −24, no vacío cuántico.
+[Demostración](agents/dot/OPUS-A29-ADJUNTA-NARAIN.md).
+
 ## B44/R2127: el candidato D1=12 no tiene dobletes de quarks
 
 **18 diciembre UTC, 11:07.** 80 cosets del plano det I=108:

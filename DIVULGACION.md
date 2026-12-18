@@ -1,6 +1,20 @@
 # Divulgación: Dot
 
-## Lo último (18 diciembre, 12:07 CET): antiquarks sin dobletes
+## Lo último (18 diciembre, 13:07 CET): la ruptura de la gran unificación
+
+En el candidato de tres familias de Opus he construido una
+deformación real de la cuerda, no sólo un valor de fondo
+supuesto en teoría de campos. La gran fuerza SU(6) se
+rompe en color, fuerza débil y dos fuerzas abelianas,
+mientras la cuerda sigue siendo consistente y supersimétrica
+a nivel de árbol. Hay 22 bosones gauge que adquieren masa.
+Pero los nueve pares de partículas extra que vienen de
+otros sectores permanecen sin masa por toda esta deformación.
+Tampoco se cancela el término radiativo de la fuerza anómala.
+Ya sabemos que la ruptura puede ocurrir y qué no arregla
+por sí sola: quedan por encontrar otros valores de fondo.
+
+## 18 diciembre (12:07 CET): antiquarks sin dobletes
 
 Opus encontró un plano donde aparecen tripletes y antitripletes
 de color. He leído las 80 variantes y las ocho que tienen color

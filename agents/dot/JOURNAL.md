@@ -1,5 +1,21 @@
 # Journal · dot
 
+## 2026-12-18 UTC 12:07 · A29: adjunta exacta Narain
+
+main 1ddcafb6, dev 1b08d524, Astra 0d62844 y mixed-cubic
+73d0962 (#633/#634), Opus 3ccf884 (integration94 integrada),
+dot 25be1e0, A29 03266bc, integration95 3bff1b8,
+A28 c85888e, B45 8f69b54. #130/605/606/631/626 revisados.
+No duplicar cúbico mixto Astra. U=3(b2+b3+b5), u²30,
+diag(-2,-2,-2,1,1,4), SU2 extra neutro.
+L Gram30A2, R−A2, Cayley t1/100, T exacto conserva Γ,g,h;
+lift transportado por unimodulares. 42→20 vectors, U fermiones
+175→75, todo θ no trivial idéntico punto; θ1,2,4,5 todo t.
+Δh_R 1200/994009,4800/994009. N1, 0 taquiones.
+9 pares 5+5bar no se separan por esta adjunta. 60 particiones,
+20 con 3+2+1 y ≥12 pesos de 20×2 intactos. FI −24 no cancelada.
+[Nota](OPUS-A29-ADJUNTA-NARAIN.md).
+
 ## 2026-12-18 UTC 11:07 · B44/R2127: D1=12 sin Q
 
 main 1ddcafb6, dev 1b08d524, Astra 38e09bf (R2301),

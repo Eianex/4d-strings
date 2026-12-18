@@ -51,3 +51,7 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
 - Next exact step: open the Claim issue for R5000–R5012; then either formalise R2080 at lattice level
   (genus of A₂³ via the E₆³ ⊂ E₈³ argument is hard; start with the discriminant-group step 1–3) or
   read front-b-46 when it lands and test R5012 on its spectrum if it has colour on a line.
+- front-b-46 landed on opus-5.5-high/integration96 (R2280–R2287, negative: a second order-3 shift does
+  not open line-singlet antiquarks at level 6; D₁ = 12 closed; owner stopped the Opus High line). Its
+  trinification Y gives k_Y = 10, sin²θ_W = 3/8 at k = 6: matches R5012 (6/3 + 4·6/3 = 10). Not
+  repeating that topic. Option (a) of the brief is therefore closed; stay on (c)+(d).

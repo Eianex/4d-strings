@@ -184,14 +184,15 @@ class FilterResult:
 
 def breaking_filter(md: Model, rd: Reading, f_flat: bool = True, yfam=None, sign: int = 0,
                     time_limit: float = 120.0, max_support: int | None = None,
-                    exclude_sectors: tuple = ()) -> FilterResult:
+                    exclude_sectors: tuple = (), keep=None) -> FilterResult:
     """One MILP for conditions 1-4 of the module docstring. yfam = (y0, N) adds a hypercharge
     Y = y0 + N t with t free and Y.x = 0 on the support (big-M); otherwise Y is left free
     (stage A, a necessary test for every Y). sign = +1/-1 fixes the sign of the FI coefficient,
-    0 lets it free. exclude_sectors drops the vev candidates of those sectors. Minimises the
-    support size."""
+    0 lets it free. exclude_sectors drops the vev candidates of those sectors; keep (a predicate
+    on a field (k, q_b, x)) keeps only the candidates it accepts. Minimises the support size."""
     from scipy.optimize import Bounds, LinearConstraint, milp
-    cand = [i for i in h_singlets(md, rd) if md.fields[i][0] not in exclude_sectors]
+    cand = [i for i in h_singlets(md, rd) if md.fields[i][0] not in exclude_sectors
+            and (keep is None or keep(md.fields[i]))]
     if yfam is not None and yfam[1].shape[1] == 0:          # Y fixed: prefilter
         cand = [i for i in cand if abs(md.fields[i][2] @ yfam[0]) < 1e-9]
     nc = len(cand)

@@ -13738,3 +13738,88 @@ date = "2026-12-18"
 depends_on = ["R2061", "R2062", "R2063", "R1924"]
 assumptions = ["the level-six identification of r_X with the (3, 2)_{-5/6} matter of front-b-41 (R2022, not merged on this branch) is not computed"]
 evidence = ["notes/front-a-23.md"]
+
+[[result]]
+id = "R2100"
+title = "Front A-24 norm formula at any level: with phi_Y = Y + T3 + omega_C (phi_Y.p = Q + t/3) and Y commuting with SU(3) x SU(2), k_Y = 2|phi_Y|^2 - k2 - 4 k3/3; integer colourless charges plus one SM quark put phi_Y in the gauge lattice, and if that lattice is even 3 k_Y + 3 k2 + 4 k3 = 0 mod 12 (Schellekens' condition)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2061"]
+assumptions = ["roots of norm 2/k for SU(2) (k2) and SU(3) (k3)", "the gauge lattice (dual of the charge lattice of every sector, massive included) is even"]
+evidence = ["tests/test_front_a24.py::test_r2100_formula_and_schellekens_congruence", "notes/front-a-24.md"]
+
+[[result]]
+id = "R2101"
+title = "Front A-24 level-one theorem (generalises R2061): in any lattice model (even self-dual Gamma, every vector carrying a state) with SU(3) x SU(2) at level one from left roots, Y commuting with them, integer colourless charges and one quark doublet with Y = 1/6, phi_Y is in Gamma, k_Y in 5/3 + 4N; k_Y = 5/3 makes r_X = a1 + a2 - phi_Y a massless (3, 2)_{-5/6} gauge boson completing SU(5); exact SM group => k_Y >= 17/3. E8 census: 6 / 60 / 90 phi at 5/3 / 17/3 / 29/3 and nothing else up to norm 6, every 5/3 case an A4"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2100", "R2061"]
+assumptions = ["lattice models only (covariant lattices, Narain with Wilson lines and shifts, orbifolds whose twist acts only on right movers); non-lattice level-one models by the spectral-flow argument, not proved"]
+evidence = ["tests/test_front_a24.py::test_r2101_e8_census", "tests/test_front_a24.py::test_r2100_formula_and_schellekens_congruence", "notes/front-a-24.md"]
+
+[[result]]
+id = "R2102"
+title = "Front A-24 witnesses for front-a-19: in E8^3(a) the 18 product readings with |phi_Y|^2 odd (k_Y = 11/3, 35/3) have 16 massless colourless net states with Q = +-1/2 (SU(2)_L singlets, hidden SU(2) doublets; untwisted and theta^3), the 9 with |phi_Y|^2 = 4 (17/3) have phi_Y in K, phi_Y.V integral and none; in D10E7^2(a) the readings with |phi_Y|^2 not even (14/3, 38/3, 115/6) have Q = +-1/2 (or quarters), those at 17/3, 29/3, 41/3 none"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2101", "R1862"]
+assumptions = ["shift-frame massless net spectrum of the first chiral lift; quark triality read from the net doublet Q"]
+evidence = ["tests/test_front_a24.py::test_r2102_e8a_eleven_thirds_witnesses", "tests/test_front_a24.py::test_r2102_other_readings", "notes/front-a-24.md"]
+slow_evidence = ["tests/test_front_a24.py::test_r2102_other_readings"]
+
+[[result]]
+id = "R2103"
+title = "Front A-24 the X-type charge vector (colour triplet, SU(2) doublet, Y = -5/6) has norm 2/(3k) + 1/(2k) + 25/(18 k_Y) = 2/k when k2 = k3 = k and k_Y = 5k/3: a root of the level (2 at level one, 1/3 at level six = the norm of a fixed-point family charge)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2100"]
+evidence = ["tests/test_front_a24.py::test_r2100_formula_and_schellekens_congruence", "tests/test_front_a24.py::test_r2103_level_six_m24_d4", "notes/front-a-24.md"]
+
+[[result]]
+id = "R2104"
+title = "Front A-24 level six without GUT: in the families-as-fixed-points models every sector-k state has triality k mod 3 (R2021), so the X-type vector (colour triplet) lives only in sectors 1 and 4 and is never a gauge boson (untwisted, triality 0): k_Y/k2 = 5/3 with no SU(5). Colour reading on the M24 and N(D4^6) line lattices: k2 = k3 = 6, k_Y = 10 = 2*12 - 6 - 8, phi_Y integral on every sector, three X-type family vectors of norm 1/3, triality (1, 1, 1), outside I*"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2021", "R2022", "R2023", "R2103"]
+assumptions = ["the colour reading is hypothetical: no model yet has a full SU(3) on one line (front-b-39); the check is on the line geometry"]
+evidence = ["tests/test_front_a24.py::test_r2103_level_six_m24_d4", "tests/test_front_a24.py::test_r2103_level_six_more_frames", "notes/front-a-24.md"]
+slow_evidence = ["tests/test_front_a24.py::test_r2103_level_six_more_frames"]
+
+[[result]]
+id = "R2105"
+title = "Front A-24 literature: the congruence of R2100 is Schellekens' charge-quantisation condition 3k1 + 3k2 + 4k3 = 0 mod 12 (Phys. Lett. B 237 (1990) 363, doi:10.1016/0370-2693(90)91190-M, as quoted in hep-ph/9912244); new here: the two-line even-lattice derivation, the lower bound |phi_Y|^2 >= |c|^2, the forced X boson at 5/3 and the exact gap 4"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "literature"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2100", "R2101"]
+assumptions = ["the original paper was not read; its condition is taken from citing papers"]
+evidence = ["doi:10.1016/0370-2693(90)91190-M", "arXiv:hep-ph/9912244", "notes/front-a-24.md"]
+
+[[result]]
+id = "R2106"
+title = "Front A-24 conclusion: under the lattice hypotheses level one is capped -- k_Y = 5/3 only with unbroken SU(5); otherwise fractionally charged colourless states (the 11/3 readings: half-integer hidden doublets, possibly confined) or k_Y >= 17/3 (couplings fail, R2063). 5/3 with the exact SM group and integer charges needs level > 1; the fixed-point models give it at level six (alpha_string ~ 0.25, R2024)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2101", "R2102", "R2104", "R2063", "R2024"]
+assumptions = ["mixed levels k2 != k3 and non-lattice level-one models not covered", "confinement of hidden SU(2) doublets not studied"]
+evidence = ["notes/front-a-24.md"]

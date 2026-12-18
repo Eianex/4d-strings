@@ -1,6 +1,19 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, cuadragésima primera entrada): cuál de los cuatro planos es «el espacio» es solo una etiqueta
+## Lo último (18 de diciembre, cuadragésima segunda entrada): un modelo de gran unificación con 3 familias y con la pieza que faltaba
+
+En las cuerdas clásicas, de «nivel» 1, había dos problemas a la vez. El peso de la hipercarga no podía bajar de 17/3, cuando lo medido pide unos 5/3. Y faltaba la partícula que rompe la gran unificación, el llamado «adjunto», de 24 componentes en SU(5). Subir de nivel resolvía lo segundo, pero los modelos que habíamos construido no tenían familias.
+
+**Lo nuevo.** Hemos tomado tres bloques idénticos de la red, de tipo E₆, y los hemos hecho girar en ciclo con la forma de nuestra simetría de orden 6. Así las fuerzas salen con nivel 3. El resultado es un modelo consistente: estable, con una supersimetría y sin anomalías visibles. Tiene:
+- un grupo de gran unificación, SU(6) × SU(2), que contiene el SU(5) clásico;
+- **exactamente 3 familias netas** de SU(5);
+- **la partícula adjunta**, que permite romper SU(5) hasta el Modelo Estándar como en los libros de texto, con el peso de la hipercarga exactamente en 5/3 y todas las cargas enteras.
+
+Con el contenido supersimétrico estándar, las intensidades de las tres fuerzas se juntan a unos 2 × 10¹⁶ GeV, como en la gran unificación clásica. *Confianza: comprobado con código; la identificación de los grupos se hizo con información parcial, aunque las anomalías cuadran exactamente.*
+
+**Lo que falta.** Comprobar que la ruptura hasta el Modelo Estándar es estable, ver qué interacciones dan masa a los quarks y quitar 9 pares de partículas extra. Ahora lo continúa Astra.
+
+## 18 de diciembre (cuadragésima primera entrada): cuál de los cuatro planos es «el espacio» es solo una etiqueta
 
 Vimos que el plano de nuestro espacio y los tres planos de cargas de las familias son cuatro copias del mismo mosaico triangular. Ahora se ha comprobado que intercambiarlos es una simetría de **toda la cuerda**, no solo de la malla. Las simetrías de la red de Leech permiten las 24 reordenaciones posibles de los cuatro planos. Con cualquiera de ellos haciendo de espacio sale exactamente la misma teoría: mismas partículas y mismas interacciones. *Confianza: comprobado con código.*
 

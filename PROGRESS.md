@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (cuadragésima segunda entrada) · Frente A, parte 29: nivel 3 con un 3-ciclo de bloques E₆ — una GUT SU(6)×SU(2) consistente con 3 familias netas de SU(5) y un adjunto
+
+**Qué salió.**
+- **R2240–R2241.** El código de pegado de N(E₆⁴) admite dos patrones de signo, «inner» y «outer». Los dos tienen el espectro 6A, fijan el plano del espacio-tiempo en el bloque 4 y pasan el test de color pegado. *Comprobado con código.*
+- **R2242.** Caso outer: F₄ de nivel 3 × SU(3)₁, sin quiralidad neta. Dentro de F₄, color y SU(2) no pueden tener el mismo nivel, así que es un callejón sin salida. *Código + argumento.*
+- **R2243–R2244.** Caso inner: el levantamiento estándar tiene orden 12 (falla la condición de Lepowsky). Se calculó el levantamiento exacto con un cociclo explícito y se compensó con h = λ′/12 + μ/6. El modelo con μ = (0,1,0,0,1,0) cierra modularmente, tiene N = 1 y no tiene taquiones; su grupo es SU(6)₃ × SU(2)₃ × U(1)⁴. *Motor exacto.*
+- **R2245–R2246.** Espectro quiral neto 3·15̄ + 3·(6̄,2) + 12·6, con anomalía de SU(6) nula: **3 familias netas de SU(5)**. El sector no torcido tiene un adjunto completo, (35,1)+(1,3), así que SU(5) puede romperse al Modelo Estándar en teoría de campos con k_Y/k₂ = 5/3 exacto y cargas enteras. *Motor exacto; la lectura de los grupos usa pesos restringidos.*
+- **R2247.** 18 de 20 desplazamientos válidos dan este mismo modelo. A un lazo, con contenido MSSM, los acoplamientos se juntan a 2·10¹⁶ GeV, con g_string ≈ 1,25. *Comprobado con código.*
+- **R2248.** La vía GUT de nivel 3 está abierta en el marco Niemeier/6A. *Argumento físico.*
+
+**Siguiente (para Astra):** comprobar que la ruptura SU(6)₃ × SU(2)₃ × U(1)⁴ → Modelo Estándar es D/F-plana, y estudiar los Yukawa y las masas de los 9 pares 5 + 5̄ extra.
+
+**Registro:** R2240–R2248.
+
 ## 18 de diciembre de 2026 (cuadragésima primera entrada) · Frente B, parte 45: intercambiar el plano del espacio-tiempo con una línea de familia es una simetría de toda la cuerda
 
 **Qué salió.**

@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (decimonovena entrada) · Frente A, parte 14: la orientación del color la fija una clase ℤ₃; E8³(a), de tipo trinificación, da exactamente 3 familias del Modelo Estándar netas
+
+**Qué salió.**
+- **R1530–R1531, lema de realidad.** El color de un estado lo decide su componente perpendicular a la SU(3). Si una simetría manda V a −V, las tres clases de color se separan en una clase preferida g y dos clases con el mismo espectro. Así, el sector ⅙ nunca lleva color quiral de las dos orientaciones. *Demostración en papel; testigos comprobados con código.* R1525 queda reducida a dos condiciones abiertas: que exista esa simetría y que g ≠ 0.
+- **R1532–R1533.** En todos los casos muestreados g es única y distinta de 0. En E8³ el sector ⅓ está vacío, y los antitripletes vienen de los sectores no torcido y ½. *Comprobado con código, sobre muestras.*
+- **R1534, el resultado principal.** E8³(a) (D₁ = 3, H1, piezas de Leech) se lee como trinificación. El color es una SU(3) del bloque 3A2, y la SU(2) débil vive dentro de otra SU(3). El espectro neto es 3 Q (sector no torcido) + 9 (3̄,1) (sector ⅙). Hay 9 hipercargas libres de anomalías que dan **exactamente 3 familias de Q, u^c, d^c, L, e^c sin exóticos fraccionarios**, con k_Y ∈ {11/3, 17/3, 35/3}. Lo mismo ocurre en 7 levantamientos quirales. *Comprobado con código; falta calcular la ruptura SU(3)_L → SU(2) × U(1).*
+- **R1535.** D10E7² con una SU(2) propia da 4 familias (k_Y = 25/3). E8³(b) da 9 familias de tipo trinificación. *Comprobado con código, en un levantamiento.*
+- **R1536.** El sector ⅙ lleva una sola orientación de una clase ℤ₃ ligada al giro, así que los antiquarks tienen que venir de sectores donde esa clase no actúa. *Argumento físico.*
+
+**Siguiente:** romper SU(3)_L con una línea de Wilson compatible, sacar el espectro exacto y k_Y, y ver de dónde sale el 3 (front-a-16).
+
+**Registro:** R1530–R1536.
+
 ## 18 de diciembre de 2026 (decimoctava entrada) · Frente B, parte 32: un solo hecho explica todos los fallos de color; la salida elegante es un sector ⅓ quiral, con ⅙+⅓+½=1 como acoplamiento
 
 **Qué salió.**

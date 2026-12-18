@@ -1,6 +1,14 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, decimoctava entrada): por qué no salían los antiquarks, y una salida elegante
+## Lo último (18 de diciembre, decimonovena entrada): un modelo nuevo con exactamente 3 familias del Modelo Estándar
+
+**El modelo.** En la red E8³ hay un modelo que se parece a la "trinificación", una idea clásica en la que hay tres grupos SU(3): uno es el color y otro contiene la fuerza débil. Las 3 copias exactas vienen con las mismas piezas que en Leech.
+
+**El resultado.** Con una elección adecuada de hipercarga (hay 9 posibles, todas sin anomalías), el contenido neto es **exactamente 3 familias completas del Modelo Estándar**: quarks, antiquarks y leptones, sin partículas de carga fraccionaria. Los quarks salen de un sector y los antiquarks de otro, y así se esquiva el muro de "nunca antiquarks". *Comprobado con código.*
+
+**Lo que falta.** La fuerza débil todavía está dentro de una SU(3) más grande que hay que romper a SU(2). Ahora toca comprobar que las 3 familias sobreviven a esa ruptura y que las intensidades de las fuerzas encajan.
+
+## 18 de diciembre (decimoctava entrada): por qué no salían los antiquarks, y una salida elegante
 
 **El hecho.** Los 3 puntos fijos llevan una "carga de tres valores" que depende solo del sector: en un sector valen como un triplete y en otro como un antitriplete. En nuestro modelo, el único sector donde viven partículas quirales con puntos fijos es el de ⅙. Por eso todas salen con la misma orientación: quarks sí, antiquarks no. Ese único hecho explica a la vez todos los fallos de las últimas horas. *Una demostración breve y comprobaciones con código; algunos pasos son argumento físico.*
 

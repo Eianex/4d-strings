@@ -1,6 +1,122 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, quincuagésima sexta entrada): las familias son "girar entre los 3 puntos"
+## Lo último (18 de diciembre, sexta entrada): el modelo B da masa a todos, pero las fuerzas piden un precio
+
+**Lo bueno.** Hemos encontrado vacíos estables en los que las 3 familias de quarks up, quarks down y leptones tienen todas sus acoplamientos de masa a órdenes razonables. *Comprobado con código, dando por buena la regla R.* La regla de selección que usamos (la "regla R") ha superado una comprobación independiente en dos de los sectores.
+
+**El precio.** Para que las intensidades de las fuerzas encajen con lo medido hacen falta dos cosas a la vez:
+- supersimetría de compañeros (tipo 2);
+- unos quarks extra protegidos por esa regla, con masas enormes, de unos 10¹⁴ GeV.
+
+Sin supersimetría no encaja, así que no se verían quarks extra en el LHC. *Comprobado con código.* Ahora toca ver qué mecanismo podría dar a esos quarks una masa tan grande.
+
+## 18 de diciembre (quinta entrada): ½ + ⅓ + ⅙ = 1 sale de pedir exactamente 3 familias
+
+**Dos giros posibles.** Hay dos giros de orden 6 posibles para el lado derecho de la cuerda:
+- uno con ángulos ⅙, ⅓ y ½, que suman 1;
+- otro con ángulos ⅙, ⅙ y ⅓, que suman ⅔.
+
+**Lo que hemos visto.** El segundo también puede dar 3 copias de familias, pero además aparece otro sector con 9 copias de "antifamilias". El resultado neto es 3 − 9 = −6, no 3. Con el primero ese sector no cuenta, porque el ángulo ½ deja un plano quieto al doblar el giro, y el neto es exactamente 3. *Comprobado con código, salvo una suposición estándar que ahora estamos verificando.*
+
+**Por qué importa.** Si se pide algo observado, exactamente 3 familias netas, la suma ½ + ⅓ + ⅙ = 1 sale sola. Ya no es un postulado.
+
+**"¿Por qué la red de Leech?"** Todavía no tenemos una razón física. Las que hemos probado son estéticas o no la distinguen de otras redes.
+
+## 18 de diciembre (cuarta entrada): el tamaño del toro no se fija solo, por ahora
+
+Las masas medidas piden que el toro de los 3 puntos fijos sea moderadamente grande. Los mecanismos estándar para fijar su tamaño, en los modelos con supersimetría de compañeros, lo dejan más pequeño, donde las familias pesan parecido. Por ahora, la jerarquía de masas sigue siendo un parámetro libre. *Comprobado con código.*
+
+## 18 de diciembre (tercera entrada): en Leech, dos familias pesadas y una sin masa
+
+**El patrón.** En el punto más simétrico sale el patrón (1,1,0): dos familias igual de pesadas y una sin masa. El patrón "una sola pesada" queda descartado.
+
+**Qué implica.** Cerca de ese punto las masas salen al revés de lo que vemos, así que la jerarquía real tiene que venir de alejarse de él. *Las piezas están comprobadas con código; la conclusión es un argumento físico.*
+
+## 18 de diciembre (segunda entrada): la simetría de sabor completa
+
+**El grupo.** Las simetrías del modelo que actúan sobre las familias forman un grupo llamado Δ(27) × S₃. Contiene a Δ(54), uno de los grupos que ya se usan para explicar los patrones de masas de las familias. Algunas de estas simetrías actúan como una "CP generalizada", relacionada con la diferencia entre materia y antimateria. *Las matrices están comprobadas con código; la lectura es un argumento físico.*
+
+**El otro giro.** El giro de ángulos ⅙, ⅙ y ⅓ también da quiralidad en una red con raíces. *Comprobado con código.*
+
+## 18 de diciembre (primera entrada): el modelo B gana un tau y vacíos estables
+
+**Qué sale.**
+- En el modelo B hay 288 vacíos estables que rompen la fuerza oculta justo como pide el valor 3 de la intensidad de las fuerzas.
+- El top sale de un único acoplamiento de orden más bajo.
+- El tau ya tiene acoplamiento: el "sin tau" anterior era un error de signo.
+
+*Comprobado con código, dando por buena una regla de selección nueva (la "regla R").*
+
+**Quarks vectoriales.** Quedan sin masa unos quarks "vectoriales". Podrían aparecer a escala de TeV, al alcance del LHC.
+
+**Lo que falta:** masas razonables para los quarks down ligeros.
+
+## 17 de diciembre (sexagésima sexta entrada): en el punto más simétrico, una familia no tiene masa
+
+El punto de Leech es el más simétrico del espacio de formas. Ahí la simetría que permuta las familias obliga a que, con un Higgs simétrico, **una de las tres familias tenga masa exactamente cero**. Quedan dos patrones posibles:
+- **(1,1,0):** dos familias pesadas iguales y una sin masa.
+- **(1,0,0):** una sola familia pesada. Se parece a lo que vemos, con el top mucho más pesado que el resto.
+
+Qué patrón sale lo decide una fase que todavía estamos calculando. Para reproducir las masas medidas hay que alejarse del punto simétrico una distancia concreta. Por ahora el modelo permite la jerarquía, pero no la predice. *Cálculo simbólico y comprobado con código.*
+
+## 17 de diciembre (sexagésima quinta entrada): el 1/6 tiene arreglo, pero no con quarks
+
+**El 1/6 tiene arreglo.** El 1/6 que faltaba se puede eliminar haciendo que el giro sea de orden 12 en vez de 6. Pero entonces desaparecen los quarks netos, así que no hay 3 familias. *Comprobado con código.*
+
+**Las coincidencias numéricas.** Hay una fórmula exacta para el número que fija las intensidades de las fuerzas:
+- da 25/3 o 3 según cómo se lea la hipercarga;
+- "25/3 = 5 × 5/3" es casualidad;
+- las 72 partículas extra sí son 3 × 24, pero ese 3 es un "color oculto" que podría encerrarlas, no un número de familias.
+
+## 17 de diciembre (sexagésima cuarta entrada): el mismo toro que da las 4 dimensiones regula las masas
+
+La pieza "izquierda" de la red es A₂⊗D₄: demostrado. En el punto de Leech las tres familias pesan parecido. Pero si se agranda el toro del plano de ⅓ (el de los 3 puntos fijos), la familia ligera se aleja exponencialmente de la pesada. Así, un mismo toro da las 4 dimensiones, la quiralidad, el 3 y la jerarquía de masas. *Comprobado con código; la lectura es un argumento físico.*
+
+## 17 de diciembre (sexagésima tercera entrada): demostrado, la quiralidad viene de una "recta compleja"
+
+De los 60 planos posibles para el espacio-tiempo, solo las 12 "rectas complejas" conservan los 3 puntos fijos del plano de ⅓. Esos son exactamente los que dan quiralidad. *Demostrado.*
+
+Además, como Leech no tiene raíces, es decir, no tiene vectores de la longitud más corta posible, el giro del lado derecho tiene que tener ángulos ⅙, ⅓ y ½: suman una vuelta entera. *Comprobado con código, con teoremas estándar citados de memoria.*
+
+## 17 de diciembre (sexagésima segunda entrada): por qué 6 y no 8
+
+**La pregunta.** El giro de orden 8 también da 4 dimensiones. Entonces, ¿es el 6 especial solo porque ½ + ⅓ + ⅙ = 1?
+
+**La respuesta: no.** Con giros cuyo orden es una potencia de 2 (2, 4, 8…), el número de puntos fijos es siempre una potencia de 2: 1, 2, 4, 8… Nunca sale un 3, y por tanto nunca 3 familias. El 6 queda elegido también por la física, porque es el que da el 3. *Comprobado con código, apoyándose en teoremas conocidos.*
+
+**Un solo enunciado.** La parte fija del giro 6A es una red con estructura "compleja". Si el espacio-tiempo es una "recta compleja" dentro de ella, salen de golpe las 4 dimensiones, el 3, la quiralidad y la simetría de familias. *Conjetura: falta demostrar la parte de la quiralidad.*
+
+## 17 de diciembre (sexagésima primera entrada): de dónde podrían salir las diferencias de masa entre familias
+
+**El problema.** Las tres familias se parecen mucho, pero sus masas son muy distintas: el electrón pesa unas 3500 veces menos que el tau.
+
+**Qué hemos visto.** El tamaño de los acoplamientos de masa depende de la "forma" del espacio interno, y esa forma puede variar. En los puntos más simétricos las masas salen parecidas, del mismo orden. Cerca de los "bordes" del espacio de formas, en cambio, una familia se vuelve mucho más pesada que las demás. Para una razón de 1 a 300 basta un toro de tamaño moderado, compatible con D = 4. *Una parte, comprobada con código; la otra, argumento físico.*
+
+## 17 de diciembre (sexagésima entrada): el plano de ⅓ no se elige, se impone
+
+Hay un argumento de paridad: tres ángulos impares, contados en sextos de vuelta, nunca suman un número par. De ahí se sigue que cualquier giro de orden 6 del lado derecho tiene siempre exactamente un plano que gira ⅓, con sus 3 puntos fijos. No hace falta supersimetría de compañeros. *Demostrado en papel y comprobado caso a caso con código.*
+
+Además, la red D₄⁶ resulta ser "Leech con raíces": conserva el 3 de Leech y añade fuerzas no abelianas, SU(3)³. *Comprobado con código.*
+
+## 17 de diciembre (quincuagésima novena entrada): el 25/3 tenía arreglo
+
+El número que fija las intensidades de las fuerzas valía 25/3 solo porque exigíamos no tocar una fuerza "oculta" del modelo. Si se deja que la hipercarga rompa esa fuerza oculta, el número baja exactamente a **3**, se siguen teniendo exactamente 3 familias, y las intensidades encajan con lo medido. *Comprobado con código.* Para encajar hace falta una de estas dos cosas:
+- supersimetría de compañeros (tipo 2) a unos 2 TeV, junto con unas pocas partículas extra del propio modelo;
+- un gluino y un wino ligeros.
+
+Las 72 partículas de carga fraccionaria podrían quedar encerradas, como los quarks dentro del protón.
+
+## 17 de diciembre (quincuagésima octava entrada): la simetría de las familias vive en un solo bloque
+
+Toda la simetría de sabor vive en un único bloque de la red, que mezcla los dos lados de la cuerda. La forma de ese bloque puede variar, y las masas de las familias dependen de ella. *Comprobado con código y argumento físico.*
+
+## 17 de diciembre (quincuagésima séptima entrada): la regla del 4 sale de una sola simetría
+
+**La simetría.** El giro de orden 6 tiene cuatro sectores (sin girar, ½, ⅓ y ⅙). Unas simetrías llamadas "dualidades de Fricke" los conectan entre sí. Si se exige que la teoría sea invariante bajo todas ellas, cada longitud de ciclo tiene que aparecer el mismo número de veces, y eso da D − 2 = 2. *Comprobado con código, con una demostración elemental.*
+
+**El enlace con el Monstruo.** La parte fija del giro 6A es la red A₂⊗D₄. Su serie coincide exactamente con la del 6A del Monstruo, el objeto central del "moonshine". *Comprobado con código.*
+
+## 17 de diciembre (quincuagésima sexta entrada): las familias son "girar entre los 3 puntos"
 
 **La idea.** El plano que gira 1/3 de vuelta tiene 3 puntos que no se mueven con el giro, sus "puntos fijos". Ya sabíamos que esos 3 puntos dan la quiralidad, es decir, que las partículas zurdas y diestras sean distintas, como en el Modelo Estándar.
 

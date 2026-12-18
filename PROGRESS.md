@@ -4,6 +4,181 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (sexta entrada) · Frente A, parte 10: Yukawa down a orden bajo en el mejor vacío; la regla R pasa la prueba en los sectores 0 y 3; k_Y = 3 solo encaja con supersimetría y los quarks protegidos por R muy pesados
+
+**Qué salió.**
+- **R1170, corrección.** Los vacíos B y C de front-a-8 no son D-planos, así que R1163 queda sustituido. El vacío A sí es válido. *Comprobado con código.*
+- **R1171.** 327 de 400 direcciones son planas a todos los órdenes, y 8 dan los nueve Yukawa. En el mejor vacío (13 vevs), los órdenes por familia son: up (3,6,6); down (3,3,3) o (3,6,6) según cuál sea H_d; leptones (5,5,5) u (8,8,8). *Comprobado con código, dando por buena la regla R.*
+- **R1172.** Los Yukawa down escaseaban por una simetría discreta que el vacío A deja sin romper, no por el modelo. *Comprobado con código.*
+- **R1173.** La regla R se comprueba de forma independiente en los sectores 0 y 3. Las fases de los sectores 1, 2, 4 y 5 siguen apoyándose solo en el argumento de Kac. *Comprobado con código.*
+- **R1174–R1175, punto débil.** Con todos los estados ligeros reales, k_Y = 3 solo encaja con supersimetría de compañeros y con los pares protegidos por R por encima de unos 3·10¹⁴ GeV. Sin supersimetría no encaja a ninguna masa. Los "quarks vectoriales a escala de TeV" y k_Y = 3 no pueden darse a la vez. *Comprobado con código.*
+
+**Siguiente:** qué rompe la simetría R y a qué escala; el H_d físico (front-a-11).
+
+**Registro:** R1170–R1176.
+
+## 18 de diciembre de 2026 (quinta entrada) · Frente B, parte 22: "exactamente 3 familias netas" obliga a ½+⅓+⅙=1; "¿por qué Leech?" solo tiene respuestas estéticas
+
+**Qué salió.**
+- **R1440–R1442.** En Z6-I, el número de copias es D₁ = 3·D_L/i. Existen 28 modelos Z6-I consistentes con D₁ = 3 exacto: 24 en N(E₆⁴) y 4 en N(D₁₀E₇²). *Comprobado con código (test lento).*
+- **R1443.** En los 28, el neto por carga de familia es 3 − 9 = −6, porque el sector θ² también es quiral, con las cargas opuestas. En Z6-II el ángulo ½ hace que θ² deje un plano fijo, así que ese sector es vectorial y el neto es 3. **"Exactamente 3 familias netas" selecciona Z6-II, y con él ½ + ⅓ + ⅙ = 1.** *Comprobado con código, suponiendo (de forma estándar) que θ² actúa trivialmente sobre sus estados torcidos físicos; front-b-25 lo comprueba con la función de partición completa.*
+- **R1441.** Un plano del espacio-tiempo sin raíces también obliga a Z6-II. Leech es la red en la que todos los planos carecen de raíces, pero N(D₄⁶) también tiene planos así. *Comprobado con código.*
+- **R1444–R1445.** Razones candidatas para preferir Leech: el grupo gauge mínimo va contra el experimento (R1285); la simetría máxima no la elige; no se ha encontrado vínculo concreto con el módulo de moonshine de Conway; taquiones y módulos no distinguen. *Argumento físico.*
+
+**Registro:** R1440–R1445.
+
+## 18 de diciembre de 2026 (cuarta entrada) · Frente B, parte 23: y(Leech) ≠ 0; los mecanismos mínimos no fijan el tamaño del toro en la jerarquía
+
+**Qué salió.**
+- **R1370–R1372.** Los 8 elementos del núcleo de orden 3 fijan una subbola de dimensión 2 que llega a cúspides de familias de det 27 (K = A₂³, permutado cíclicamente). Actúan sin fase, así que y(Leech) ∝ (2,−1,−1) no se anula. *Comprobado con código; la ausencia de fase es un argumento físico.*
+- **R1373.** j(T) = 27(1+8x)³/(x(1−x)³), con x = (y₁/y₀)³. Las masas del PDG piden |j| ≈ 10⁵–10⁹. *Comprobado con código.*
+- **R1374–R1376.** El umbral DKL solo es estacionario en i y ρ. La condensación de gauginos lleva a Im T ≈ 1.2–1.3; con F-término del dilatón, a i o ρ. En todos esos casos |y₁/y₀| ≥ 0.19. Que el toro fije su propio tamaño falla en los mecanismos mínimos. *Comprobado con código.*
+
+**Siguiente:** la variante sin supersimetría de compañeros (front-b-24).
+
+**Registro:** R1370–R1376.
+
+## 18 de diciembre de 2026 (tercera entrada) · Frente B, parte 21: en Leech sale la textura (1,1,0); la democrática queda descartada
+
+**Qué salió.**
+- **R1360–R1361.** θ se descompone en tres simetrías de Γ que conmutan entre sí. El ℤ₃ interno actúa sobre los acoplamientos como una rotación solo del lado derecho, así que la normalización de det 1 no se aplica en Leech. *Comprobado con código.*
+- **R1362–R1363.** El caso de prueba tiene un análogo exacto del punto de Leech, con y = (1, −½, −½). En Leech, y ∝ (2,−1,−1): textura (1,1,0), y la democrática (1,0,0) queda excluida. *Las piezas están comprobadas con código; la conclusión es un argumento físico.*
+- **R1365.** La subbola sin líneas de Wilson es un locus simétrico de todo Γ. *Comprobado con código.*
+- **R1366.** Cerca de Leech el patrón natural es 1 : 1 : δ, el inverso del observado. La jerarquía apunta a la cúspide de familias. *Argumento físico.*
+
+**Registro:** R1360–R1366.
+
+## 18 de diciembre de 2026 (segunda entrada) · Frente B, parte 19: grupo de sabor Δ(27) × S₃ ⊃ Δ(54) con CP generalizada; Z6-I con raíces también es quiral
+
+**Qué salió.**
+- **R1430–R1431.** Los 576 elementos de O(A₂⊗D₄) que fijan el plano del espacio-tiempo se extienden a Γ. Los que conservan el desplazamiento actúan sobre las 27 cargas como S₃ × S₃′ (orden 36). La permutación de los tres planos viene de la trialidad de D₄, no de W(D₄). *Comprobado con código.*
+- **R1432–R1434.** Las reflexiones actúan como CP generalizada. El grupo de sabor completo se lee como Δ(27) × S₃, que contiene Δ(54), comparado con la literatura de fenomenología de sabor. *Argumento físico.*
+- **R1435–R1437.** Un modelo Z6-I en N(E₆⁴) es consistente y quiral, con D₁ = 12 o 6. ½ + ⅓ + ⅙ = 1 no hace falta para la quiralidad ni para el 3. *Comprobado con código (test lento).*
+
+**Registro:** R1430–R1437.
+
+## 18 de diciembre de 2026 (primera entrada) · Frente A, parte 8: regla R en tercios, 288 vacíos planos a todos los órdenes, top cúbico y tau a orden 5; faltan los quarks down ligeros
+
+**Qué salió.**
+- **R1160–R1161.** Regla R: las fases torcidas van en tercios, y un término del superpotencial está permitido si sus fases suman 2/3. No hay otra simetría R. *Argumento físico, más código para la unicidad.*
+- **R1162.** Con la regla R sobreviven el top cúbico y el bottom cúbico, y aparece un tau cúbico. Esto sustituye a R1155, cuyo "sin tau" venía de un error de signo en la hipercarga. *Comprobado con código.*
+- **R1163–R1164.** 400 direcciones D-planas cancelan el término FI y rompen SU(6) como pide k_Y = 3. De ellas, 288 son F-planas a todos los órdenes con la regla R. SU(3)_F se rompe, y las 54 cargas fraccionarias siguen siendo confinables. *Comprobado con código.*
+- **R1165–R1166.** 4 pares vectoriales tipo u y un par (3,2,⅙) quedan sin masa, protegidos por R: candidatos a quarks vectoriales a escala de TeV. El top es el doblete singlete de SU(3)_F del sector ⅙, de rango 1. El Yukawa del tau aparece a orden 5. *Comprobado con código.*
+- **Punto débil:** los Yukawa de los quarks down ligeros salen a orden 7, o no salen.
+
+**Registro:** R1160–R1167.
+
+## 17 de diciembre de 2026 (sexagésima sexta entrada) · Frente B, parte 20: la simetría del punto de Leech deja una familia sin masa; la jerarquía observada pide un punto ajustado
+
+**Qué salió.**
+- **R1350.** El estabilizador del punto de Leech tiene 864 elementos. Sobre las 3 familias actúa como un ℤ₃ (X fijo, Z → X^cZ); con el −1, como un ℤ₆. Esto explica la pista de R1344. *Comprobado con código.*
+- **R1351–R1352.** La simetría fuerza y ∝ (1,1,1) o (2,−1,−1). Además det M = h₀h₁h₂(y₀³+y₁³+y₂³) − y₀y₁y₂(h₀³+h₁³+h₂³) (haz de Hesse), así que con un Higgs simétrico una familia queda exactamente sin masa en el punto de Leech. *Simbólico.*
+- **R1353.** Indicios débiles favorecen la textura (1,1,0). La alternativa democrática (1,0,0) depende de una fase todavía sin calcular. *Argumento físico.*
+- **R1354, callejón sin salida.** κ = 1/√3 no es exacto: solo vale salvo correcciones O(e^{−π√3}). *Comprobado con código.*
+- **R1355–R1357.** No hay ningún locus simétrico que llegue a una cúspide de familias. Con las masas del PDG 2024, la jerarquía de leptones pide Im T ≈ 2.2 y la de quarks up Im T ≈ 3.2, con una pequeña mezcla de Higgs: un punto ajustado, no uno natural. *Comprobado con código; la lectura es un argumento físico.*
+
+**Siguiente:** la fase del ℤ₃ en el estado fundamental torcido, para decidir entre (1,1,0) y (1,0,0) (front-b-21).
+
+**Registro:** R1350–R1357.
+
+## 17 de diciembre de 2026 (sexagésima quinta entrada) · Frente A, agente puntual: el 1/6 se puede quitar, pero sin quarks netos; 25/3 = 5 × 5/3 y 72 = 24 × 3 son numerología
+
+**Qué salió.**
+- **R1600.** El 1/6 que falta es una anomalía ℤ₂ del sector ½, y la hipercarga lleva el mismo 1/6, porque Y² = ½ + ⅓ = 5/6. *Comprobado con código.*
+- **R1601–R1602, R1608.** Los levantamientos de orden 12 eliminan el 1/6 y dan modelos consistentes, pero todos con 0 dobletes netos de quarks. Hechos en dos pasos, vuelven a caer en A₅⁴D₄ con un elemento que ya no es 6A. *Comprobado con código.*
+- **R1603, callejones sin salida.** Desplazamiento derecho o línea de Wilson discreta, otro levantamiento o cociclo, un segundo ℤ₂ independiente, el sector ⅙, reescalar el plano, otra red de Niemeier, Fricke. *Comprobado con código y con argumentos estándar.*
+- **R1604–R1605.** Fórmula exacta k_Y = 2(Z² − ½ − ⅔(1+h)). Da 25/3 en el modelo B (h = 1, Z² = 6) y 3 en la lectura de front-a-6 (h = 2, Z² = 4). Toda hipercarga con cargas cuantizadas cumple k_Y/2 ≡ 1/6 (mod ⅓). Llegar a 5/3 exige no tener ninguna carga fraccionaria. *Fórmula derivada en papel y comprobada con código.*
+- **R1606.** Los 72 estados son 27 del sector ½ y 45 del sector ⅙. Todos son tripletes del SU(3) oculto del bloque 4, así que 72 = 3 × 24, donde el 3 es un color oculto que puede confinarlos y no un índice de familias. *Comprobado con código.*
+- **R1607, veredicto.** 25/3 = 5 × 5/3 y el vínculo con χ(K3) = 24 son numerología. *Argumento físico.*
+
+**Registro:** R1600–R1608.
+
+## 17 de diciembre de 2026 (sexagésima cuarta entrada) · Frente B, parte 17: el retículo izquierdo de Leech es A₂⊗D₄; en Leech no hay jerarquía, y las cúspides relevantes son el toro del plano de ⅓
+
+**Qué salió.**
+- **R1340.** El retículo izquierdo en el punto de Leech es A₂⊗D₄, con θ actuando como la rotación de 120° del factor A₂. *Comprobado con código, exacto.*
+- **R1341.** El 3 de las familias es el mismo 3 a ambos lados (la 3-modularidad del factor A₂). *Argumento físico.*
+- **R1342–R1343.** En las cúspides de det 432, L_ω = (Narain del toro ℤ₃) ⊕ K, y los 3 puntos fijos del toro llevan las 9 clases de familias. *Comprobado con código, a 10⁻⁹.*
+- **R1344–R1345.** En Leech, |y₁/y₀| vale entre 0.95 y 1.26 según el marco, sin jerarquía. Hacia la cúspide decae como κ·3e^{−2πt/3}, y una razón de 1/300 pide Im T ≈ 3. *Comprobado con código.*
+- **R1346.** Las cúspides de det 432 son el toro del plano de ⅓: el tamaño del toro que da D = 4, quiralidad y el 3 fija también la jerarquía. *Argumento físico.*
+
+**Registro:** R1340–R1347.
+
+## 17 de diciembre de 2026 (sexagésima tercera entrada) · Frente B, parte 18: teorema "recta compleja ⇔ quiral"; el patrón (3,3,3) son las tres rectas internas; ½+⅓+⅙=1 sale de que Leech no tiene raíces
+
+**Qué salió.**
+- **R1420–R1421, teorema.** Todo vector de norma 4 de A₂⊗D₄ es un tensor puro, así que los 60 planos posibles son 12 rectas complejas y 48 planos reales. En una recta compleja sobreviven los 3 puntos fijos (D₁ = 3); en un plano real no (D₁ = 1). Por tanto, quiral ⇔ recta compleja. *Demostración en papel, comprobada con código; el paso clave, en Lean (`FrontB18`).*
+- **R1422.** Los tres planos del patrón (3,3,3) son las tres rectas internas A₂⊗βᵢ, y 81 = 3⁴, un 3 por cada raíz del marco de D₄. *Comprobado con código.*
+- **R1423–R1424.** Un giro derecho que cumple R1505 y se pega a Leech tiene que ser Z6-II, porque Z6-I necesita raíces de E₆. De ahí ½ + ⅓ + ⅙ = 1, con retículo derecho A₂⊕D₄. *Comprobado con código, con teoremas estándar citados de memoria.* Salvedad: esto viene de haber elegido Leech, no de la recta compleja.
+- **R1425–R1426.** Callejón sin salida: la vía de los cuaterniones de Hurwitz. El enunciado combinado sustituye a R1414.
+
+**Registro:** R1420–R1426.
+
+## 17 de diciembre de 2026 (sexagésima segunda entrada) · Frente B, parte 15: el ℤ₃ de familias es w⊗α dentro de A₂⊗D₄; el 8A nunca da el 3, así que el 6A queda elegido por la física
+
+**Qué salió.**
+- **R1410–R1411.** Las 6912 simetrías de A₂⊗D₄ se extienden a Co₀ conmutando con g, así que el centralizador del 6A tiene orden 41472. ω⊗1 sí se extiende, pero es la estructura compleja de Leech (Λ^{6A} = D₄⊗ℤ[ω]): rota el plano del espacio-tiempo y no es una simetría interna. *Comprobado con código, exacto.*
+- **R1412–R1413.** En la clase quiral, la traslación derecha T_w equivale a una única traslación izquierda, w⊗α: el generador de puntos fijos de A₂ sobre la raíz α de D₄ que define el plano del espacio-tiempo. Los 144 pares quirales son exactamente los 12 planos A₂⊗α, las "rectas complejas"; ninguno de los 576 no quirales lo es. *Comprobado con código, exacto.*
+- **R1414, un solo enunciado.** "Λ^{6A} = D₄⊗ℤ[ω] y el espacio-tiempo es una recta compleja por una raíz" da D − 2 = 2, el 3, la quiralidad y el ℤ₃ de familias. No da ½+⅓+⅙=1. *Conjetura: la quiralidad es por ahora una correlación entre las dos clases de planos.*
+- **R1415–R1417.** El 8A también está equilibrado por Fricke, pero ningún giro derecho Z8 se pega a Leech, y con giros de orden potencia de 2 todas las degeneraciones son potencias de 2. **El 8A nunca da el 3, así que el 6A queda elegido por el 3 (física) y no solo por ½+⅓+⅙=1.** *Código más teoremas estándar citados de memoria.*
+- **Callejones sin salida:** ω⊗1 como ℤ₃ de familias; "el ℤ₃ de familias tiene que ser derecho"; giros Z8; 8A con el 3.
+
+**Siguiente:** demostrar "recta compleja ⇒ quiral".
+
+**Registro:** R1410–R1417.
+
+## 17 de diciembre de 2026 (sexagésima primera entrada) · Frente B, parte 16: la norma de los Yukawa es una theta de Siegel en la bola B⁴; la jerarquía viene de acercarse a una cúspide
+
+**Qué salió.**
+- **R1330–R1331.** ‖y‖² es proporcional a la theta de Siegel de L_ω, como función sobre la bola compleja B⁴. Reproduce el caso de prueba (a 1e-12) y su límite geométrico. *Comprobado con código; la extensión a toda la bola es un argumento físico.*
+- **R1332.** Clásicamente |y₁| = |y₂| en toda la bola. En el punto de Leech, L_ω contiene un retículo izquierdo de rango 8 y det 1296 que coincide en conteos con A₂⊗D₄ (sin demostrar). *Argumento físico.*
+- **R1334–R1335.** Cada textura de Higgs tiene rango 1 solo en su propia cúspide de Γ(3); en ρ sale (1, 1, 0), una familia sin masa y dos degeneradas. En B⁴ hay al menos 4 tipos de cúspide (E₆, A₂³, det 48, det 432). *Comprobado con código.*
+- **R1336–R1337.** Una razón de 1/300 entre familias pide Im T ≈ 3.3, un toro moderado compatible con D = 4. En los puntos simétricos, las razones son números de orden 1 y no hay jerarquía. *Argumento físico y conjetura.*
+- **Callejón sin salida:** las y_j por separado no salen de refinar por clases laterales (R1333).
+
+**Registro:** R1330–R1337.
+
+## 17 de diciembre de 2026 (sexagésima entrada) · Frente A, parte 7: el plano de ⅓ es obligatorio para cualquier red; N(D₄⁶) es "Leech con raíces"
+
+**Qué salió.**
+- **R1505.** Todo giro derecho de orden 6, sin planos fijos y con levantamiento espinorial de orden 6, es Z6-I o Z6-II, porque tres ángulos impares en sextos no suman un número par. Por tanto siempre hay exactamente un plano de ⅓ con 3 puntos fijos, sin necesidad de supersimetría de compañeros. *Demostración en papel más enumeración por código.*
+- **R1500.** |V_K|² = 5/3 para todo elemento de Weyl 6A. *Comprobado con código.*
+- **R1501.** N(D₄⁶) tiene las mismas dos clases de planos que Leech. La de D₁ = 3 da I = A₂(2)³, 8 × 27 estados quirales y gauge SU(3)³ × U(1)¹⁶, y evita el no-go R1285 rompiendo H2. *Comprobado con código.*
+- **R1502–R1503.** "Quiralidad ⇔ 3 | D₁" se cumple en 14 clases de 5 redes. Teorema de la fibra: la multiplicidad en el sector ⅙ es D₁. *Comprobado con código; muestreo de planos.*
+- **R1504, corrección.** Con raíces, el sector ⅙ puede ser quiral bajo todo el Cartan sin el 3. *Comprobado con código.*
+- **R1506–R1507.** El ℤ₃ de familias es la traslación de los puntos fijos; hay 432 acoplamientos democráticos F F F X a través de 24 singletes. *Conteos por código; la lectura es un argumento físico.*
+
+**Registro:** R1500–R1507.
+
+## 17 de diciembre de 2026 (quincuagésima novena entrada) · Frente A, parte 6: el 25/3 no es obligatorio; leyendo la hipercarga de otra forma, k_Y = 3 y encaja con lo medido
+
+**Qué salió.**
+- **R1150–R1152.** Si la hipercarga respeta la SU(6) oculta del bloque 2, k_Y = 25/3 es forzado. Si la rompe a SU(3) × SU(3) × U(1), el mínimo exacto es **k_Y = 3** (sin²θ_W = 1/4), con exactamente 3 familias y sin exóticos quirales. Es una única lectura salvo simetría, y el modelo D da lo mismo. *Comprobado con código; la aritmética, en Lean.*
+- **R1153, evolución a un lazo.** k_Y = 3 encaja con supersimetría de compañeros a 2 TeV más unos pocos quarks vectoriales del propio modelo, o sin ella, con un gluino y un wino ligeros. k_Y = 25/3 no encaja. *Comprobado con código, dentro de estas suposiciones.*
+- **R1154–R1155.** Los 72 estados fraccionarios van en pares con carga oculta, así que podrían quedar confinados. Hay un U(1) anómalo y la hipercarga es perpendicular a él. Para los Yukawa (solo invariancia gauge y regla de sectores): el top tiene término cúbico con el doblete vectorial del sector ⅙; el bottom sale igual en las 3 familias; no hay tau hasta orden 4. *Comprobado con código; condiciones necesarias.*
+- **R1156, callejón sin salida.** B no es el levantamiento de un elemento de Weyl 6A, y SU(3)_F no es el τ del frente B. *Comprobado con código y en Lean.*
+
+**Registro:** R1150–R1157. Lean: `FrontA6`.
+
+## 17 de diciembre de 2026 (quincuagésima octava entrada) · Frente B, parte 14: s = 0, toda la estructura de sabor vive en el bloque ω, y la jerarquía solo aparece en las cúspides
+
+**Qué salió.**
+- **R1320–R1321.** El grupo de Heisenberg de familias completo vive en el bloque ω (signatura (8,2), det 432). s = 0, y el centro de Δ(27) es el ℤ₃ cuántico del orbifold. *Comprobado con código más el argumento estándar del orbifold.*
+- **R1322–R1323.** Ninguna masa depende de s. Los módulos forman una bola compleja de dimensión 4, U(4,1)/U(4)×U(1), y el punto de Leech está en su interior. *Comprobado con código y argumento físico.*
+- **R1325.** En el caso de prueba, y₁ = y₂ = 3η(3τ)³/η(τ) nunca se anula, así que una familia pesada solo aparece en las cúspides. *Comprobado con código y literatura.*
+
+**Registro:** R1320–R1326.
+
+## 17 de diciembre de 2026 (quincuagésima séptima entrada) · Frente B, parte 13: la regla del 4 sale de las involuciones de Atkin–Lehner; Λ^{6A} = A₂⊗D₄ y la serie del 6A del Monstruo
+
+**Qué salió.**
+- **R1400–R1401.** Cada sector torcido corresponde a una cúspide de Γ₀(N), y para N = 6 las anchuras de esas cúspides son 1, 2, 3 y 6. Exigir invariancia bajo W₂, W₃ y W₆ obliga a que cada longitud de ciclo aparezca igual número de veces, lo que da D − 2 = 2. Con orden 6, Fricke por sí solo obliga al 6A. *Comprobado con código, con demostración elemental.*
+- **R1402.** W₆ intercambia las direcciones del espacio-tiempo con las cadenas de 6: autodualidad del orbifold (Leech → Leech, K3 → K3). **Fricke no da la quiralidad.** *Argumento físico.*
+- **R1403, R1405.** Λ^{6A} = A₂⊗D₄ es fuertemente 6-modular, y θ/η_g − 2 es el hauptmodul de Γ₀(6)+, igual a la serie McKay–Thompson del 6A del Monstruo. *Comprobado con código, exacto.*
+- **R1406.** 6 es el único número perfecto sin factores primos repetidos, y el 28 queda fuera por la propia cuenta. *Demostración elemental.*
+
+**Registro:** R1400–R1407.
+
 ## 17 de diciembre de 2026 (quincuagésima sexta entrada) · Frente B, parte 12: en Leech, la simetría de familias es mover los 3 puntos fijos del plano de ⅓; primeras reglas de Yukawa
 
 **Qué salió.**

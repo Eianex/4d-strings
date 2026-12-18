@@ -107,6 +107,28 @@ hipercarga es hipótesis.
 * **R5008.** Los suelos 5/3 + 4/k valen 17/3, 11/3, 3 y 7/3 para k = 1, 2, 3, 6, los divisores de 6
   (las longitudes de ciclo de la forma 6A), y se alcanzan con a = b = 1.
 
+## 8. R5009–R5011: por qué el giro derecho es ⅙ + ⅓ + ½
+
+Archivo [`lean/FourDStrings/TwistSelection.lean`](../lean/FourDStrings/TwistSelection.lean).
+Formaliza la aritmética de front-b-36 (R1800–R1802).
+
+* **R5009.** Un giro derecho de orden 6 gira los tres planos internos a/6, b/6 y c/6 de vuelta, con
+  a, b, c no nulos módulo 6 (ningún plano queda fijo) y a + b + c ≡ 0 (mód 6). Lean recorre los 216
+  casos: **todas las potencias propias g², g³, g⁴ fijan algún plano si y solo si {a, b, c} = {1, 2, 3}**
+  (o su conjugado {5, 4, 3}), es decir, los ángulos ⅙, ⅓, ½, con ⅙ + ⅓ + ½ = 1: Z6-II. Por qué
+  importa: una potencia que fija un plano empareja las dos helicidades (lema de R1800), así que en
+  Z6-II solo los estados fijos por el giro pueden ser quirales. En Z6-I, (1, 1, 4), g² y g⁴ no fijan
+  ningún plano.
+* **R5010.** Con las energías del vacío de 6A (−1, −⅙, −⅓, −½ en los sectores 0, ±1, ±2, 3) y los modos
+  de oscilador en múltiplos de 1, ⅙, ⅓, ½, un momento no nulo sin masa tiene p² = 2, ⅓, ⅔, 1: la norma
+  de las familias, ⅓, solo cabe en los sectores ±1.
+* **R5011.** El coset I* + h coincide con I* − h si y solo si el orden de h divide a 2; el índice neto
+  por carga de familia, D₁([q ∈ C] − [−q ∈ C]), es 0 o ±D₁.
+
+Juntos dan el esqueleto formal de R1802: en Z6-II, las familias netas son exactamente los D₁ puntos
+fijos. La elección ½ + ⅓ + ⅙ = 1 deja de ser un dato: es la única en la que cada potencia propia del
+giro fija un plano.
+
 ## Qué significa
 
 Antes había cuatro afirmaciones comprobadas por separado en cinco modelos: que el espacio-tiempo y
@@ -120,6 +142,6 @@ en Lean* para el teorema.
 
 * Formalizar también R2080 (D₁ = 3 ⇒ I ≅ A₂(2)³) y R2084 (repetición ⇔ S ≅ A₂ ⊗ D₄) a nivel de
   redes, no solo de códigos.
-* La cota de nivel ya está (R5007); falta «familias = puntos fijos ⇔ Z6-II» (R1490–R1494): paso 3
-  de #638.
+* Los pasos 2 y 3 de #638 están (R5006–R5011). Falta un enunciado que ate el 5/3 directamente al
+  código de cuatro palabras, y llevar a Lean R2080 a nivel de redes.
 * Un enunciado que ate el 5/3 directamente al código (sin pasar por R2023).

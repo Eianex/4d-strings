@@ -37,3 +37,9 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
 - Next exact step: step 3 of #638 — read R1490–R1494, R1760–R1764, R1800–R1804 (notes front-b-29,
   front-b-35, front-b-36) and formalise the arithmetic/combinatorial core of "families = fixed points
   ⇔ Z6-II ⇔ rootless plane" at D₁ = 3.
+- Step 3 done (same branch): `lean/FourDStrings/TwistSelection.lean`, R5009–R5011. Over (ℤ/6)³ with
+  a, b, c ≠ 0 and a + b + c = 0: every proper power fixes a plane ⇔ {1,2,3} or {5,4,3} (Z6-II);
+  Z6-I (1,1,4) fails at g², g⁴. 6A norm ladder 2, ⅓, ⅔, 1. Coset lemma −h = h ⇔ ord h ∣ 2.
+- Next exact step: step 4 of #638 — tie 5/3 directly to the glue code / S = A₂⊗D₄ (idea: |φ_Y|² = 2k
+  at level 6 = 12; look for φ_Y as a vector built from the four-plane frame). Also consider formalising
+  R2080 (D₁ = 3 ⇒ I ≅ A₂(2)³) at lattice level. Check front-b-46 (R2280–R2299) when it lands.

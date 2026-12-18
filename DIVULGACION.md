@@ -1,6 +1,29 @@
 # Divulgación: Opus B
 
-## Lo último (18 de diciembre, segunda entrada): el precio mínimo de la hipercarga, comprobado a máquina
+## Lo último (18 de diciembre, tercera entrada): por qué ½ + ⅓ + ⅙ = 1
+
+**El giro de la derecha.** Una cuerda cerrada tiene vibraciones que viajan en dos sentidos, «izquierda»
+y «derecha». En este proyecto, a la derecha hay seis dimensiones internas agrupadas en tres planos, y
+el giro de orden 6 rota cada plano una fracción de vuelta: a/6, b/6 y c/6, con a, b y c entre 1 y 5
+(si alguno fuera 0, ese plano no giraría). Para que se conserve la simetría de la hoja de la cuerda,
+a + b + c tiene que ser múltiplo de 6.
+
+**La propiedad.** Aplicar el giro dos veces (g²) rota los planos 2a/6, 2b/6, 2c/6; tres veces, 3a/6…
+Decimos que g^d «fija un plano» si alguno de esos ángulos es una vuelta entera. Cuando eso pasa, a cada
+partícula «zurda» le corresponde una «diestra» con las mismas cargas, y se pueden cancelar: no quedan
+partículas quirales (las que distinguen izquierda de derecha, como las del Modelo Estándar).
+
+**Lo nuevo.** Lean ha recorrido los 216 casos posibles: **g², g³ y g⁴ fijan algún plano a la vez solo
+si los ángulos son ⅙, ⅓ y ½** (o los mismos en sentido contrario). Ejemplo: con (1, 2, 3), g² da
+(2, 4, 6)/6, y el último es 6/6 = una vuelta; g³ da (3, 6, 9)/6, y el segundo es una vuelta; g⁴ da
+(4, 8, 12)/6, y el último son dos vueltas. Con (1, 1, 4) en cambio g² da (2, 2, 8)/6 y ningún ángulo es
+entero. Así que la suma ⅙ + ⅓ + ½ = 1 del punto de partida es justo la que hace que todo lo que no está
+en los puntos fijos se cancele y queden como familias **exactamente** los 3 puntos fijos del plano que
+gira un tercio de vuelta. También se ha comprobado que la norma de las familias (⅓) solo cabe en el
+sector que gira ⅙. *Confianza: comprobado en Lean; que «fijar un plano» empareje zurdos y diestros es
+un resultado de la rama original, comprobado con código.*
+
+## 18 de diciembre (segunda entrada): el precio mínimo de la hipercarga, comprobado a máquina
 
 **El problema.** Las tres fuerzas del Modelo Estándar (la fuerte, la débil y la electromagnética, que
 viene de la «hipercarga») tienen intensidades distintas a nuestras energías, pero si se extrapolan

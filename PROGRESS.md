@@ -6,6 +6,31 @@ rama son las de `model/opus-5.5-high` y se conservan tal cual. El resumen conjun
 modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3 (N = 6),
 por decisión del dueño.
 
+## 18 de diciembre de 2026 (cuarta entrada) · Frente B, parte 2 de Opus B: ½ + ⅓ + ⅙ = 1 es el único giro en el que cada potencia fija un plano
+
+**La idea.** Del lado derecho de la cuerda, el giro de orden 6 rota los tres planos internos ciertas
+fracciones de vuelta. La rama original demostró que, si las familias netas tienen que ser exactamente
+los puntos fijos (sin compañeros espejo en otros sectores), el giro tiene que ser el de ángulos ⅙, ⅓ y ½.
+El mecanismo: cuando una potencia del giro deja quieto algún plano, empareja estados de las dos
+helicidades y los vuelve no quirales.
+
+**Qué salió.**
+- **R5009.** Entre todos los giros de orden 6 sin plano fijo cuyos ángulos suman una vuelta entera
+  (216 casos), **cada potencia propia fija un plano si y solo si los ángulos son ⅙, ⅓ y ½**. Así
+  ½ + ⅓ + ⅙ = 1 queda seleccionado por una propiedad, no elegido. El otro giro habitual (⅙, ⅙, ⅔) falla
+  en las potencias 2 y 4. *Comprobado en Lean (el emparejamiento de helicidades es de la rama original,
+  papel + código).*
+- **R5010.** La «escalera de normas»: un estado sin masa de los sectores 0, ±1, ±2 y 3 tiene carga de
+  norma 2, ⅓, ⅔ o 1, así que las familias (norma ⅓) solo viven en los sectores ±1. *Comprobado en Lean.*
+- **R5011.** Un desplazamiento da familias quirales si y solo si su orden no divide a 2; el número neto
+  por carga es 0 o ±D₁. *Comprobado en Lean.*
+
+**Qué significa.** Con esto, las tres piezas de la cadena «3 familias = puntos fijos ⇔ giro ⅙ + ⅓ + ½
+⇔ cuatro planos intercambiables» tienen su núcleo verificado a máquina, y la suma ½ + ⅓ + ⅙ = 1 del
+mandato aparece como la condición que hace que todo lo que no está en los puntos fijos se cancele.
+
+**Registro:** R5009–R5011.
+
 ## 18 de diciembre de 2026 (tercera entrada) · Frente A, parte 1 de Opus B: el precio mínimo de la hipercarga a cada nivel, en Lean
 
 **La idea.** El «peso» de la hipercarga, k_Y, comparado con el de la fuerza débil, k₂, tiene que valer

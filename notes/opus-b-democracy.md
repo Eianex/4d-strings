@@ -202,7 +202,7 @@ antitripletes zurdos; θ²k (izquierda w⁵, derecha v²) es el único candidato
 la clase de las familias. Como v² fija el plano ½, la quiralidad de θ²k solo puede venir de la
 proyección por θ o θk. Sin k el único candidato es θ⁵: el candado R5016.
 
-Es una condición necesaria, no una construcción: dice dónde mirar (y dónde no hace falta mirar) en los
+Es la versión formal de R2121–R2122 de front-b-44 (allí en papel + código, junto con la «rebanada única» R2124). Es una condición necesaria, no una construcción: dice dónde mirar (y dónde no hace falta mirar) en los
 barridos de líneas de Wilson de #654, que encuentran justamente las rebanadas de antiquarks en θ²k.
 
 ## 12. R5019: un solo toro hexagonal

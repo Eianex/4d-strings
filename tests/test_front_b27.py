@@ -12,7 +12,9 @@ def test_r1470_standard_lift_rebuilt_independently():
     h = m.standard_lift_holonomies()
     assert h["eta_character_on_I"]
     assert np.allclose(h["std_on_I"], 1, atol=1e-9)
-    assert np.allclose(h["std"], 1, atol=1e-5) and np.allclose(h["physical"], 1, atol=1e-5)
+    # numerical holonomies (roots of unity): 1e-3 separates 1 from any other root of order <= 12;
+    # float noise reaches ~2.5e-5 on some BLAS builds
+    assert np.allclose(h["std"], 1, atol=1e-3) and np.allclose(h["physical"], 1, atol=1e-3)
     assert sorted(h["orbit_sizes"]) == [3] * 8 + [6] * 16
 
 

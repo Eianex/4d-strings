@@ -14,10 +14,11 @@ from strings4d import front_b25 as b25
 from strings4d import front_b33 as b
 
 
-def engines(plane=0, coset=0, x=(0,0,0,1,0,1), ktors=1, ttors=0):
+def engines(plane=0, coset=0, x=(0,0,0,1,0,1), ktors=1, ttors=0, a_override=None):
     m, shifts, old, G, co, M, _, _ = setup(plane)
-    if coset:
-        old=b25.orbifold(m,shifts[coset][1],"Z6-II")
+    a=shifts[coset][1] if a_override is None else a_override
+    if tuple(a)!=tuple(shifts[0][1]):
+        old=b25.orbifold(m,a,"Z6-II")
     h = sp.Matrix([old.h])
     A = sp.Matrix([x])*old.I.basis/2
     p = a21.wilson_basis(G, A, 2)
@@ -25,19 +26,29 @@ def engines(plane=0, coset=0, x=(0,0,0,1,0,1), ktors=1, ttors=0):
     # order-two quantum phase, as in the original witness.
     tau = sp.zeros(1,28)
     if ktors or ttors:
-        tau = next(row for row in b46.left_lattice(old).tolist()
-                   if (A*G*sp.Matrix(row))[0]%1)
-        tau=sp.Matrix([tau])
+        rows=b46.left_lattice(old).tolist()
+        vec=next((row for row in rows if (A*G*sp.Matrix(row))[0]%1),None)
+        if vec is None:
+            vec=next(row for row in sp.eye(28).tolist() if (A*G*sp.Matrix(row))[0]%1)
+        tau=sp.Matrix([vec])
     out = []
     for j,e in b.GENERATORS:
         rot = co*sp.diag(m.element**(j+3*e),m.theta**j)*M
         pr = sum((rot**z for z in range(6)),sp.zeros(28))/6
         hs = (j+3*e)*h+(j*ttors+e*ktors)*tau*pr
+        # The lattice theta characteristics permit a fixed shift with
+        # right component as well. Initialize with zero in that case, then
+        # install the full fixed shift and explicitly check modular closure
+        # in the caller. (Opus's constructor only asserts left shifts.)
+        mixed=bool((hs*old.gram_r*hs.T)[0])
         out.append(fa.Orbifold(6,p*old.gram_l*p.T,p*old.gram_r*p.T,p*rot*p.inv(),
-                               list(hs*p.inv()),
+                               [F(0)]*28 if mixed else list(hs*p.inv()),
                                [F((j+3*e)*v%1) for v in fa.LEECH_LEFT_ANGLES],
                                [F(j*v%1) for v in fa.Z6II_ANGLES],
                                [j*v for v in fa.Z6II_V]))
+        if mixed:
+            assert hs*rot==hs
+            out[-1].h=[F(v) for v in hs*p.inv()]
     # Affine group relations before projecting shifts to each fixed space.
     T=out[0].A
     K=out[1].A*T.inv()
@@ -147,6 +158,14 @@ def traces(es,tau):
         tr=defaultdict(complex)
         for (ch,pl,r),c in raw.items():
             tr[tuple(sum(x*y for x,y in zip(row,ch,strict=True)) for row in mp),r,pl]+=c
+        if src is not None and g in ((0,0),(2,0),(4,0)) and h in ((0,0),(2,0),(4,0)):
+            for idx,gen in enumerate(b.GENERATORS):
+                powers={b._pow(gen,u):u for u in range(6)}
+                other=defaultdict(complex)
+                for (ch,pl,r),c in es[idx].expand(powers[g],powers[h]).items():
+                    v=tuple(sum(x*y for x,y in zip(row,ch,strict=True)) for row in maps[idx])
+                    other[v,r,pl]+=c
+                assert all(abs(tr[key]-other[key])<1e-6 for key in tr.keys()|other.keys())
         out[g,h]=(dict(tr),grp)
     return out
 

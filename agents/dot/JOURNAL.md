@@ -1,5 +1,35 @@
 # Journal · dot
 
+## 2026-12-18 UTC 17:07 · B46 cierre de una línea par
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 y
+adjoint-mixing f116afa; Opus-high 8a7f6b8 #644;
+Opus-b ea5e49f #656/655; dot 1a7816e; #130/605/606/638/639/654
+y issues recientes revisados, sin nueva bifurcación.
+Pin c61a430. Weyl trialidad central orden12,
+mapas Narain exactos entre 12 planos (F ordenado).
+Clave toral N primitivo; 22 diferencias de lifts,
+4 caracteres no toralmente equivalentes, no
+unicidad. Restricciones 11 cíclicas exactas.
+6 lifts derechos propios sobre F (6 impropios
+excluidos), ocho permutaciones de pegamento,
+Weyl en pares. 13824 h admisibles quirales,
+1244160 etiquetas antes tθ, 124416 dos ventanas.
+1792 claves y 18 clases con tθ; 288 claves
+dos ventanas, 2 clases. Representantes todos F0,
+lista en script full_inventory. θ² completo por
+12 trazas cíclicas: sólo 7/8/11/12 índices -3/+3/+3/-3,
+transversales; corrige la cancelación automática
+antigua de #654. Semillas 7,8,11: dimensión uno exacta por grafo de
+fases mod 93312/10368; no sólo SVD. Proyección completa 7,8,11:
+cuatro opciones quirales T=-36u único 3bar,
+dos vectorlike; no dos antiquarks netos para
+una línea par, color/débil heredados. No descarta
+h no quirales del padre, otros k/lifts/realces,
+múltiples líneas. Siguiente: revisar impar con
+θ² transversal y/o varias líneas pares.
+[Nota](OPUS-B46-WILSON-EQUIVALENCIAS.md).
+
 ## 2026-12-18 UTC 16:07 · B46 inventario par y alternativa
 
 main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 y

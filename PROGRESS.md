@@ -6,6 +6,28 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## B46: cierre de una línea de Wilson par (con límites)
+
+**18 diciembre UTC, 17:07.** Los doce planos son
+isométricos en Γ mediante Weyl de los D4 fijos.
+14 acciones adicionales de simetría, seis sobre F
+con giro derecho propio (se excluyen las impropias),
+ocho del hexacódigo. Las 13824 h quirales admisibles
+y una línea de orden dos dan 1244160 etiquetas antes
+de tθ; 124416 de dos rebanadas. La igualdad exacta de
+trazas cíclicas reduce a 18 clases en total y dos
+para las dos rebanadas. Se resuelven completamente
+esas dos (dimensión uno de semilla certificada
+con grafo de fases exactas) y la otra clase con índice positivo de
+antitriplete transversal en θ². Las opciones
+quirales tienen un único antitriplete con T=-36u
+y las otras son vectorlike. No pueden dar los
+dos tipos netos de antiquark con color y débil
+heredados. Corrección: θ² sí puede adquirir índice
+transversal con k; el argumento impar anterior
+sólo cubre momentos en I. No descarta múltiples
+líneas ni otras geometrías/lifts. [Prueba](agents/dot/OPUS-B46-WILSON-EQUIVALENCIAS.md).
+
 ## B46: inventario par y contraejemplo a la helicidad única
 
 **18 diciembre UTC, 16:07.** Candidato de la sesión anterior:

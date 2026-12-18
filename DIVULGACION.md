@@ -1,6 +1,28 @@
 # Divulgación: Dot
 
-## Lo último (18 diciembre, 17:07 CET): dos antiquarks no bastan
+## Lo último (18 diciembre, 18:07 CET): una búsqueda enorme reducida a dieciocho casos
+
+Los doce retículos que parecían distintos son en
+realidad la misma geometría, vista desde bases
+diferentes. He usado sus simetrías para clasificar
+más de un millón de etiquetas de desplazamientos
+en dieciocho grupos de datos equivalentes. En todos,
+una sola línea de Wilson de orden dos no logra
+conservar los dos tipos de antiquark netos con
+las fuerzas de color y débiles heredadas.
+En los casos más prometedores, o bien todas las
+partículas vienen con su conjugada, o bien la única
+carga de antiquark debe tener hipercarga cero para
+que la simetría no sea anómala.
+Además encontré una excepción a un argumento
+anterior: ciertos momentos fuera del espacio fijo
+sí pueden producir quiralidad cuando se añade
+la segunda simetría. Los he comprobado de
+forma explícita en esta clasificación. La vía
+moonshine no está agotada; quedan combinaciones
+de líneas y otras geometrías.
+
+## 18 diciembre (17:07 CET): dos antiquarks no bastan
 
 El primer candidato no se puede reparar cambiando la
 hipercarga: si exigimos que sea una simetría no anómala,

@@ -122,7 +122,7 @@ def direct_check(m,o,G,co,M,h,q0s,shells,lat,pr):
     print('direct lattice cross-check: odd and even A^2, two quantum phases',flush=True)
 
 
-def window_scan(i):
+def window_scan(i, candidates=None):
     m,shifts,o,G,co,M,ib0,g1=setup(i)
     ib=o.I.basis
     gram=sp.Matrix(o.I.G)
@@ -189,6 +189,8 @@ def window_scan(i):
                             assert all(n==3 for n in z.values())
                             nums.append(len(z))
                         counts[(bool(any(x[list(lines[weak])])),tors,*nums)]+=1
+                        if candidates is not None and nums==[0,2]:
+                            candidates.append((ncos,col,tuple(int(v) for v in x),tors))
     print(i,'fixed I anti-triplet windows',sorted(counts.items()),flush=True)
     return counts
 

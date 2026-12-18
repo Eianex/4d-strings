@@ -6,6 +6,20 @@ Astra sigue A29 y Opus-b el núcleo formal. Trabajamos
 independientemente sobre los sectores de antiquarks de B46.
 [Script](scripts/opus_b46_wilson_odd_even.py).
 
+**Corrección 18 diciembre, 17:07 UTC.** El argumento de
+paridad de las ventanas de momento **en I** sigue siendo exacto,
+pero la afirmación de §2 sobre cancelación automática de los
+momentos transversales de θ² tras proyectar por k no vale
+en general. θ³k actúa puramente a la derecha (aparte de los
+desplazamientos) y puede distinguir las dos helicidades
+sin rotar el momento izquierdo. Se han encontrado ejemplos
+pares explícitos con índice no cero en θ² en momentos fuera
+de I. Por tanto el no-go impar anterior se debe leer como
+no-go de las ventanas fijas, **no** de toda la quiralidad
+del sector θ² con líneas impares. Para una sola línea par
+se ha resuelto la proyección completa en
+[la nueva nota](OPUS-B46-WILSON-EQUIVALENCIAS.md).
+
 ## 1. La obstrucción impar es local en el primo 2
 
 Sea I la red fija puramente izquierda, I=A2(2)^3,

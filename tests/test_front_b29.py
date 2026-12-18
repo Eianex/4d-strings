@@ -104,6 +104,29 @@ def test_r1490_d1_three_plane_is_not_level_matched(a12_rows):
     assert not m.spin_quantised(1)                                   # ... but no level matching
 
 
+@pytest.mark.parametrize("name", ["A6^4", "A12^2", "D4^6"])
+def test_r1490_small_lattices_no_level_matched_d1_three(name):
+    for row in f.a1_six_census(name):
+        for p in row.planes:
+            assert (f.d1_on_a1_six(row.product.d_l, p.i) == 3) <= (not p.level_matched)
+            assert p.level_matched <= (p.i in (1, 2, 3, 6))
+
+
+@SLOW
+def test_r1490_full_a1_six_census():
+    from strings4d.niemeier_glue import GLUE
+    d1_three = 0
+    for name in GLUE:
+        if name == "A5^4D4":
+            continue
+        for row in f.a1_six_census(name):
+            for p in row.planes:
+                if f.d1_on_a1_six(row.product.d_l, p.i) == 3:
+                    d1_three += 1
+                    assert not p.level_matched, (name, row.product.labels)
+    assert d1_three == 1229
+
+
 def test_r1490_census_summary():
     data = json.loads((DATA / "front_b29_a1_six.json").read_text())
     assert data["summary"]["d1_three_planes"] > 0
@@ -143,3 +166,53 @@ def test_r1491_z6ii_on_a1_six_nets_d1_from_the_engine():
     spec = fa.spectrum(orb)
     assert f25.family_profile(spec) == Counter({(0, 6, 0, 0, 6): 15})
     assert f25.green_schwarz(orb, spec) == (True, 12)                # one Green-Schwarz U(1)
+
+
+# ---------------------------------------------------------------- R1492-R1493: the Z6-I census
+
+@pytest.fixture(scope="module")
+def viii():
+    from strings4d import front_b25 as f25
+    m = f25.z6_model_on_a2("E6^4", f25.e6_4_from_labels(f25.VIII), 0, "Z6-I")
+    return m, f.z6i_coset_nets(m)
+
+
+def test_r1492_viii_cosets_by_the_fast_counter(viii):
+    _, rows = viii
+    assert len(rows) == 80
+    tally = Counter(tuple(sorted(c.items())) for _, c in rows)
+    assert tally == Counter({((6, 6),): 72, ((-3, 9),): 8})        # 6 - 9 = -3 in 8 cosets
+
+
+@pytest.mark.parametrize("coset, row", [(0, (0, 6, -9, 0, -3)), (2, (0, 6, 0, 0, 6))])
+def test_r1492_engine_agrees_with_the_fast_counter(viii, coset, row):
+    from strings4d import front_a3 as fa
+    from strings4d import front_b25 as f25
+    m, rows = viii
+    key, cheap = rows[coset]
+    a = f25.chiral_shifts(m)[key]
+    spec = fa.spectrum(f25.orbifold(m, a, "Z6-I"))
+    prof = f25.family_profile(spec)
+    assert set(prof) == {row}
+    assert {row[-1]: prof[row]} == cheap
+
+
+def test_r1492_census_summary():
+    data = json.loads((DATA / "front_b29_z6i.json").read_text())
+    assert data["n_models"] == 233
+    assert data["engine_vs_counter"] == {"agree": 218, "disagree": []}  # + 4 with no chiral coset
+    tally = {(d1, v): n for d1, v, n in data["tally_cosets"]}
+    assert tally == {(3, -6): 224, (6, -12): 112, (6, -3): 576, (6, 6): 11824, (12, 12): 5184,
+                     (18, -36): 240, (18, 18): 1200, (36, 36): 2160}
+    eng = {(d1, tuple(k)): n for d1, k, n in data["tally_engine_profiles"]}
+    assert sum(eng.values()) == 229
+    for (d1, k), _ in eng.items():
+        pair0, p1, p2, pair3, net = k
+        assert pair0 == 0 and pair3 == 0 and p1 == d1 and p2 % 9 == 0 and net == p1 + p2
+    skipped = [r for r in data["models"] if "coset_nets" not in r]
+    assert len(skipped) == 11 and all(r["d1"] == 36 for r in skipped)  # 36 - 9k is never +-3
+    for r in data["models"]:
+        for v, _ in r.get("coset_nets", []):
+            assert (r["d1"] - v) % 9 == 0 and v <= r["d1"]              # net = D_1 - 9k
+            if abs(v) == 3:
+                assert (r["d1"], v) == (6, -3)                           # 6 - 9, never 3 points

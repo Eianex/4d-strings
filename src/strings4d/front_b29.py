@@ -309,3 +309,22 @@ def consistent(m) -> bool:
     """Gamma even unimodular and preserved, H1 (g^3 even), spin quantisation k = 1, 2, 3."""
     return (m.is_even_unimodular() and m.preserved() and m.g_cubed_even()
             and all(m.spin_quantised(k) for k in (1, 2, 3)))
+
+
+# ================================================================ the Z6-I census, every coset
+
+def z6i_coset_nets(m) -> list[tuple[tuple, dict[int, int]]]:
+    """[(shift key, {net per family charge: number of charges})] for every chiral shift coset of
+    a Z6-I model, in shift_cosets order, by front_b22.net_chirality_theta2: net = D_1 + D_2 k
+    with k from the theta^2-sector momenta (sectors 0 and 3 carry no family charge). That counter
+    assumed theta^2 trivial on its own level-matched sector; the exact engine (front_b25)
+    confirms it coset by coset where both were run (R1450, R1453, R1492)."""
+    from strings4d import front_b25 as f25
+    out = []
+    for key, a in f25.chiral_shifts(m).items():
+        nets = f22.net_chirality_theta2(m, a)
+        c: dict[int, int] = {}
+        for v in nets.values():
+            c[int(v)] = c.get(int(v), 0) + 1
+        out.append((key, dict(sorted(c.items()))))
+    return out

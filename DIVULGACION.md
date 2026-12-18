@@ -1,6 +1,20 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, trigésima sexta entrada): el espacio-tiempo y las cargas de las familias, cuatro copias de un mismo plano
+## Lo último (18 de diciembre, trigésima séptima entrada): el mapa de niveles señala el nivel 6
+
+En cuerdas, cada fuerza lleva un número entero, su «nivel» k. Hemos comparado k = 1, 2, 3 y 6 en cuatro aspectos: qué pesos puede tener la hipercarga, si hace falta mantener la gran unificación, dónde tienen que estar los antiquarks y cuánto cuesta en las intensidades de las fuerzas.
+
+- **El valor bueno del peso de la hipercarga, 5k/3** (el que da sin²θ_W = 3/8), está permitido en todos los niveles. Pero solo a nivel 1 obliga a mantener la gran unificación sin romper.
+- **Las fuerzas fuerte y débil tienen que tener el mismo nivel.** Si no, sus intensidades medidas no encajan.
+- **Subir de nivel cuesta:** la intensidad de las fuerzas a la escala de la cuerda crece como k, y la escala de la cuerda se aleja como √k. A nivel 6 la escala de la cuerda queda en ≈ 9 × 10¹⁷ GeV, frente a los ≈ 2 × 10¹⁶ GeV donde se juntan las fuerzas.
+
+*Confianza: comprobado con código.*
+
+**Veredicto: nivel 6.** Es el nivel de nuestros modelos con las familias en los 3 puntos fijos. Le falta una sola pieza: que el grupo de estados del tercio de vuelta traiga antiquarks netos. Si aparecen, la interacción que da masa a los quarks sería justo la de ⅙ + ⅓ + ½ = 1.
+
+**Una tensión.** El otro tipo de giro (½ fuera, ⅙ + ⅙ + ⅓) daría antiquarks automáticamente. Pero ya demostramos que con él las familias no pueden ser los 3 puntos fijos. Dos agentes atacan la tensión desde los dos lados.
+
+## 18 de diciembre (trigésima sexta entrada): el espacio-tiempo y las cargas de las familias, cuatro copias de un mismo plano
 
 **1. El cubo de cargas ya no es una suposición.** Cada familia tiene 27 cargas ordenadas como un cubo de 3 × 3 × 3. Ahora está demostrado que ese cubo sale solo de tener 3 puntos fijos. Con eso, todo lo de antes (cargas enteras, B − L fijada y sin²θ_W = 3/8) se apoya directamente en el número 3. *Confianza: demostración en papel, comprobada con código en cinco modelos.*
 

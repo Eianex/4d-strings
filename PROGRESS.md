@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (trigésima séptima entrada) · Frente A, parte 27: el mapa de niveles — el nivel 6 es el más prometedor y solo le falta un sector θ² con antitripletes quirales netos
+
+**Qué salió.**
+- **R2180.** Los valores permitidos son k_Y = 4ℕ − 7k/3, es decir {5/3, 17/3}, {10/3, 22/3}, {1, 5, 9} y {2, 6, 10} para k = 1, 2, 3 y 6. El valor GUT 5k/3 está siempre permitido. *Comprobado con código.*
+- **R2181.** El vector X tiene norma 2/k. Solo a k = 1 está obligado a ser un bosón gauge, con SU(5) forzado; a k ≥ 2 puede ser materia o un estado masivo. *Comprobado con código.*
+- **R2182–R2183.** La anomalía SU(3) garantiza antiquarks solo a k = 1; a k ≥ 2, los sextetes pueden cancelar los tripletes. Lema del candado: si la trialidad de color es constante por sector, entonces t(j) = j·t₁ y 3 | N, y el X nunca es un bosón gauge. El candado es imposible a nivel 1. *Comprobado con código.*
+- **R2184–R2185.** Bajo el candado, en Z6-I Q va en θ¹ y u^c en θ², los dos quirales automáticamente. En Z6-II u^c solo puede venir de θ², que tiene un toro fijo. A nivel 6, con familias en los puntos fijos: Modelo Estándar quiral ⇔ θ² con antitripletes quirales netos, con Yukawa en los sectores (1,2,3), es decir ⅙+⅓+½ = 1. *Código + argumento físico.*
+- **R2186–R2187.** α_string = k·α_U = 0,041 / 0,082 / 0,123 / 0,247 y M_string ∝ √k. Solo los niveles iguales encajan con los acoplamientos medidos. Veredicto: nivel 6. *Comprobado con código.*
+
+**Tensión:** Z6-I daría antiquarks gratis, pero 3 familias netas en los puntos fijos fuerzan Z6-II (R1764). Para resolverla: front-a-28 (Z6-I con candado contando las familias globalmente) y front-b-44 (θ² en Z6-II).
+
+**Registro:** R2180–R2187.
+
 ## 18 de diciembre de 2026 (trigésima sexta entrada) · Frente B, parte 43: el patrón 3×3×3 queda demostrado a partir de D₁ = 3; en Leech y N(D₄⁶), el plano del espacio-tiempo y las tres líneas de carga son cuatro copias intercambiables de un mismo plano
 
 **Qué salió.**

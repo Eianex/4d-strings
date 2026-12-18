@@ -1,6 +1,12 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, undécima entrada): fuerzas nuevas, pero no son las nuestras
+## Lo último (18 de diciembre, duodécima entrada): una corrección sobre ½ + ⅓ + ⅙ = 1
+
+En la quinta entrada de hoy dijimos que pedir exactamente 3 familias netas obligaba a ½ + ⅓ + ⅙ = 1. **Eso era demasiado fuerte.** Con el cálculo exacto hemos encontrado un modelo con el otro giro (⅙, ⅙, ⅓) que da 3 familias netas por otra cuenta: 6 − 9 = −3. *Comprobado con código.*
+
+**Lo que sí se cumple.** Si se pide que las 3 familias sean justo los 3 puntos fijos del plano que gira ⅓ (un origen geométrico, no una resta entre sectores), entonces sale ½ + ⅓ + ⅙ = 1. *Argumento físico, apoyado en los cálculos.* Ahora estamos comprobando el último caso que podría estropearlo.
+
+## 18 de diciembre (undécima entrada): fuerzas nuevas, pero no son las nuestras
 
 **Qué esperábamos.** En la zona del espacio de formas donde las familias tienen masas distintas aparecen fuerzas nuevas del mismo tipo que el color y la fuerza débil, SU(3) y SU(2). Esperábamos que fueran las del Modelo Estándar.
 
@@ -40,7 +46,7 @@ Hemos construido versiones del modelo de Leech sin supersimetría de compañeros
 
 Sin supersimetría no encaja, así que no se verían quarks extra en el LHC. *Comprobado con código.* Ahora toca ver qué mecanismo podría dar a esos quarks una masa tan grande.
 
-## 18 de diciembre (quinta entrada): ½ + ⅓ + ⅙ = 1 sale de pedir exactamente 3 familias
+## 18 de diciembre (quinta entrada): ½ + ⅓ + ⅙ = 1 sale de pedir exactamente 3 familias (corregido en la duodécima entrada)
 
 **Dos giros posibles.** Hay dos giros de orden 6 posibles para el lado derecho de la cuerda:
 - uno con ángulos ⅙, ⅓ y ½, que suman 1;

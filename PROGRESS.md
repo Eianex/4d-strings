@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (vigésima quinta entrada) · Frente B, parte 34: el primer orbifold no cíclico de la línea 6A, ⟨θ⟩×⟨θ³_L⟩ sobre Leech, calculado entero; quiral y sin anomalías, pero con 27 = 3·9 tripletes
+
+**Qué salió.**
+- **R1740–R1742.** La traza de k = θ³_L sobre los estados fundamentales torcidos no es una constante, sino una fase cuadrática en el momento (relaciones de Bakalov–Kac, arXiv:math/0402315, §4). Por eso fallaba R1734. Para quedarse con una sola fase hacen falta tres cosas: que las 54 trazas mixtas caigan sobre estados que existen, que todos los conteos de los 12 sectores sean enteros y que la invariancia modular se cumpla (con error < 10⁻¹³). La solución es única salvo el signo de torsión discreta. *Comprobado con código.*
+- **R1743.** El espectro completo tiene N = 1 y ninguna anomalía en U(1)⁶. Sectores ⅙: 17 cargas en θ y 10 en θk, todas zurdas y por triplicado. Sectores ⅓: 2 zurdas y 4 diestras en θ², y 4 y 2 en θ²k. Las familias sobreviven enteras o desaparecen enteras, nunca 2 + 1, porque k no toca el toro de los 3 puntos fijos. *Comprobado con código.*
+- **R1744.** Leyendo «color = puntos fijos» salen 27 tripletes zurdos de los sectores ⅙, y los sectores ⅓ se cancelan entre sí: 27 = 3·9, y ningún 3 neto. La regla «múltiplo de 9» se mantiene, pero R1733 queda corregida: la cuenta da −1 mod 9, no −2. *Comprobado con código.*
+- **R1745.** Con el otro signo de torsión el modelo también es consistente, con un U(1) anómalo que cancela Green–Schwarz. *Comprobado con código.*
+- **R1746.** Hay 42 canales de Yukawa, en vez de los 14 de R1735. *Comprobado con código.*
+- **R1747, veredicto.** Es un paso real: el primer modelo no cíclico calculado entero en esta línea. Pero bajo la lectura de color es un callejón sin salida, porque cualquier ℤ₂ que respete el toro de puntos fijos deja la cuenta en múltiplos de 9. *Argumento físico.*
+
+**Siguiente:** leer ese espectro con «familias = puntos fijos» en los puntos V_W y P*, donde U(1)⁶ crece a un grupo no abeliano (front-b-38).
+
+**Registro:** R1740–R1747.
+
 ## 18 de diciembre de 2026 (vigésima cuarta entrada) · Frente A, parte 19: la pared de k_Y tiene causa estructural; o k_Y = 5/3 con una SU(6) irrompible, o k_Y grande con la fuerza débil rompible
 
 **Qué salió.**

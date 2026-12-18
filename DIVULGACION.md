@@ -1,6 +1,23 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, vigésima cuarta entrada): una balanza con dos platos
+## Lo último (18 de diciembre, vigésima quinta entrada): el primer modelo con dos giros, calculado entero
+
+Hasta ahora todos nuestros modelos usaban un solo giro de orden 6. Llamamos θ a ese giro: aplicarlo 6 veces es lo mismo que no hacer nada. Ayer añadimos un segundo giro, k, de orden 2 (dos veces k es no hacer nada). k actúa solo sobre la mitad «izquierda» de la cuerda. En una cuerda cerrada las ondas que corren en un sentido y en el otro son independientes, y aquí se pueden girar por separado.
+
+**La dificultad.** Hay que saber qué hace k sobre los estados que ya estaban girados por θ. No es una simple fase fija. Es una fase que depende del momento de la partícula de forma cuadrática, como e^{iπ p²}. Lo fijan tres requisitos a la vez:
+- cada traza tiene que caer sobre estados que existen;
+- todos los conteos de partículas tienen que salir enteros;
+- la cuerda tiene que ser consistente al cambiar la forma del toro, lo que se llama invariancia modular.
+
+Solo queda una respuesta, salvo un signo («torsión discreta»).
+
+**Lo que sale.** Un modelo consistente: con N = 1, sin anomalías y quiral, es decir, que distingue izquierda de derecha. Las familias asociadas a los 3 puntos fijos sobreviven enteras o desaparecen enteras, nunca 2 + 1. *Confianza: comprobado con código.*
+
+**Lo que no sale.** Si se interpretan los 3 puntos fijos como los 3 colores de los quarks, salen 27 = 3 × 9 tripletes, no 3. Esa lectura queda cerrada.
+
+**Siguiente:** leer el mismo modelo con los puntos fijos como **familias**, en los puntos especiales donde aparecen fuerzas como SU(3) o SU(2).
+
+## 18 de diciembre (vigésima cuarta entrada): una balanza con dos platos
 
 El número k_Y mide cuánto «pesa» la hipercarga Y, la carga de la fuerza U(1) del Modelo Estándar, en comparación con las otras fuerzas. Para que las tres intensidades medidas encajen tiene que salir cerca de 5/3 ≈ 1,67. Ese es justo el valor de la gran unificación SU(5).
 

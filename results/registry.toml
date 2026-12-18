@@ -15228,3 +15228,14 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R1802", "R5009", "R5010"]
 evidence = ["lean:FourDStrings.TwistSelection.coset_vectorlike_iff", "lean:FourDStrings.TwistSelection.net_index", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5012"
+title = "The 5/3 is level democracy (exact code + Lean): in a trinification reading of three lines (27 = (3,3b,1) + (1,3,3b) + (3b,1,3)), a hypercharge Y = a T8_L + b T3_R + c T8_R is fixed by the measured charges of Q (1/6), D (-1/3), u^c (-2/3), d^c and D^c (1/3) to a^2 = c^2 = 1/3, b^2 = 1, giving the standard lepton content (L, H_d at -1/2, H_u at 1/2, e^c at 1, two neutral singlets) with integer electric charges; then k_Y = k_L/3 + 4 k_R/3, so k_Y/k_L = 5/3 (and sin^2 theta_W = 3/8) iff k_R = k_L. With the S3 among the family lines (R2205) or the equal root norms (R2023) the two lines have equal level, hence 5/3"
+owner = "opus-5.5-b"
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2022", "R2023"]
+assumptions = ["trinification-type reading of the lines (colour, SU(2)_L, SU(2)_R in three SU(3) lines); Cartan generators normalised as T3"]
+evidence = ["lean:FourDStrings.LevelGap.five_thirds_iff_equal_levels", "tests/test_opus_b_trinification.py::test_r5012_hypercharge_coefficients_and_27", "tests/test_opus_b_trinification.py::test_r5012_five_thirds_iff_equal_levels", "src/strings4d/opus_b_trinification.py", "notes/opus-b-democracy.md"]

@@ -18,6 +18,8 @@ there on paper and checked by code. The lattice inputs are hypotheses.
   `r ≥ 5/3 + 4/k`.
 * `gap_values` (R5008): the floors `5/3 + 4/k` are `17/3, 11/3, 3, 7/3` at `k = 1, 2, 3, 6` (the
   divisors of 6, the cycle lengths of the 6A shape), and they are attained (`a = 1`, `b = 1`).
+* `five_thirds_iff_equal_levels` (R5012): for a trinification-type hypercharge,
+  `k_Y = k_L/3 + 4 k_R/3`, so `k_Y / k_L = 5/3` (and `sin²θ_W = 3/8`) iff `k_R = k_L`.
 -/
 
 namespace FourDStrings.LevelGap
@@ -83,5 +85,18 @@ theorem gap_values :
   intro k hk
   simp only [Finset.mem_insert, Finset.mem_singleton] at hk
   rcases hk with rfl | rfl | rfl | rfl <;> norm_num [ratio]
+
+/-- **R5012.** Trinification-type hypercharge `Y = a T₈ᴸ + b T₃ᴿ + c T₈ᴿ` with `a² = c² = ⅓`,
+`b² = 1` (fixed by the measured charges, `opus_b_trinification.py`): `k_Y = k_L/3 + 4 k_R/3`, so
+`k_Y / k_L = 5/3` and `sin²θ_W = k_L / (k_L + k_Y) = 3/8` each hold iff the two lines have equal
+level. The `5/3` is level democracy between the left and right lines. -/
+theorem five_thirds_iff_equal_levels (kL kR : ℚ) (hL : 0 < kL) (hR : 0 < kR) :
+    let kY := kL / 3 + 4 * kR / 3
+    (kY / kL = 5 / 3 ↔ kR = kL) ∧ (kL / (kL + kY) = 3 / 8 ↔ kR = kL) := by
+  intro kY
+  have hY : 0 < kL + kY := by simp only [kY]; positivity
+  constructor
+  · rw [div_eq_iff hL.ne']; simp only [kY]; constructor <;> intro h <;> linarith
+  · rw [div_eq_iff hY.ne']; simp only [kY]; constructor <;> intro h <;> linarith
 
 end FourDStrings.LevelGap

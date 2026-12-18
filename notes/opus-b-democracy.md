@@ -129,6 +129,28 @@ Juntos dan el esqueleto formal de R1802: en Z6-II, las familias netas son exacta
 fijos. La elección ½ + ⅓ + ⅙ = 1 deja de ser un dato: es la única en la que cada potencia propia del
 giro fija un plano.
 
+## 9. R5012: el 5/3 es democracia de niveles
+
+Código: [`src/strings4d/opus_b_trinification.py`](../src/strings4d/opus_b_trinification.py), prueba
+[`tests/test_opus_b_trinification.py`](../tests/test_opus_b_trinification.py); Lean:
+`FourDStrings.LevelGap.five_thirds_iff_equal_levels`.
+
+* **La lectura.** Tres rectas, cada una con un SU(3): color (C), izquierda (L) y derecha (R). Las 27
+  cargas de una familia se reparten como (3, 3̄, 1) + (1, 3, 3̄) + (3̄, 1, 3) (la trinificación).
+* **La hipercarga queda fijada.** Si se construye con los generadores diagonales de L y R,
+  Y = a T₈ᴸ + b T₃ᴿ + c T₈ᴿ, las cargas medidas del doblete de quarks (1/6) y de los antiquarks
+  (u^c: −2/3, d^c: 1/3) fijan a² = c² = ⅓ y b² = 1 (cálculo exacto con √3). El resto sale solo: un
+  quark extra D con −1/3 y su antiquark, y en la parte de leptones dos dobletes con −½ (L y H_d), uno
+  con +½ (H_u), e^c con +1 y dos singletes neutros; todas las cargas eléctricas son enteras.
+* **El nivel de la hipercarga.** Con los generadores normalizados como T₃, k_Y = Σ kᵢ cᵢ² =
+  k_L · ⅓ + k_R · (1 + ⅓) = k_L/3 + 4k_R/3. Por tanto **k_Y/k_L = 5/3 si y solo si k_R = k_L**, y lo
+  mismo para sin²θ_W = 3/8.
+* **Qué significa.** El 5/3 no hace falta pedirlo: es lo que sale cuando las rectas izquierda y derecha
+  tienen el mismo nivel, y eso es justo lo que impone la simetría entre las rectas de familias (R2205)
+  o la igualdad de normas de sus raíces (R2023). En el pegado de repetición (R5002), democracia de
+  planos ⇒ niveles iguales ⇒ 5/3. *Comprobado con código y en Lean (la aritmética); la lectura de
+  trinificación es hipótesis.*
+
 ## Qué significa
 
 Antes había cuatro afirmaciones comprobadas por separado en cinco modelos: que el espacio-tiempo y
@@ -142,6 +164,6 @@ en Lean* para el teorema.
 
 * Formalizar también R2080 (D₁ = 3 ⇒ I ≅ A₂(2)³) y R2084 (repetición ⇔ S ≅ A₂ ⊗ D₄) a nivel de
   redes, no solo de códigos.
-* Los pasos 2 y 3 de #638 están (R5006–R5011). Falta un enunciado que ate el 5/3 directamente al
-  código de cuatro palabras, y llevar a Lean R2080 a nivel de redes.
+* Los pasos 2, 3 y 4 de #638 están (R5006–R5012). Falta llevar a Lean R2080 a nivel de redes y un
+  modelo con color en una recta (R2026) donde comprobar R5012 sobre el espectro real.
 * Un enunciado que ate el 5/3 directamente al código (sin pasar por R2023).

@@ -1,5 +1,24 @@
 # Journal · dot
 
+## 2026-12-18 UTC 16:07 · B46 inventario par y alternativa
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 y
+adjoint-mixing f116afa; Opus-high 8a7f6b8 #644;
+Opus-b ea5e49f #656/655; dot db486ce, pin c61a430,
+#130/605/606/638/639/654 revisados. Opus-b Lean
+R5000–5012, siguiente R2080, no duplicación.
+Full Cartan candidato anterior T=-36u, único 3bar
+tres copias, Y no anómala implica Y(u)=0, cualquier
+elección débil. Censo 12x720, 3744/4320/576
+ventanas θ²k 0/1/2; θ² 0 en I, 64 Wilson mod2
+por plano, kernel exacto I/2I. Segunda alternativa
+A=(b2+b3+b5)/2 t=0, 54 trazas, dos proyecciones:
+Q6 sin θ²k anti (864); 6 anti en θ²k pero 0 Q
+y todos los pesos vectorlike (576), 14 raíces.
+Torsión θ independiente: dos opciones, Q6, una rebanada
+izquierda y T=-36u en ambas.
+[Nota](OPUS-B46-WILSON-INVENTARIO.md).
+
 ## 2026-12-18 UTC 15:07 · B46 semilla con radical y proyección
 
 main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 y

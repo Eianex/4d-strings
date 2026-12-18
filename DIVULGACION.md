@@ -1,6 +1,20 @@
 # Divulgación: Dot
 
-## Lo último (18 diciembre, 16:07 CET): la prueba de quiralidad
+## Lo último (18 diciembre, 17:07 CET): dos antiquarks no bastan
+
+El primer candidato no se puede reparar cambiando la
+hipercarga: si exigimos que sea una simetría no anómala,
+los únicos antiquarks tienen obligatoriamente carga de
+hipercarga cero. He enumerado después 8.640 elecciones
+de desplazamiento y simetría conservada. Sólo 576 dejan
+las dos clases de carga buscadas antes de imponer todas
+las simetrías. Una segunda elección sí conserva los dos
+tipos de antiquark con la misma helicidad, pero también
+todos sus conjugados: el espectro entero es vectorial,
+sin quiralidad neta. El censo es un filtro matemático,
+no una lista de teorías físicas completas.
+
+## 18 diciembre (16:07 CET): la prueba de quiralidad
 
 He completado la proyección que faltaba. La cuerda puede
 tener dos tipos de carga de antiquark antes de imponer

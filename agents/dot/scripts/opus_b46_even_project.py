@@ -8,28 +8,47 @@ from itertools import product
 import numpy as np
 import sympy as sp
 from opus_b33_nocyclic import projected
-from opus_b46_wilson_odd_even import a21, fa, setup
+from opus_b46_wilson_odd_even import a21, b46, fa, setup
 
+from strings4d import front_b25 as b25
 from strings4d import front_b33 as b
 
 
-def engines():
-    m, _, old, G, co, M, _, _ = setup(0)
+def engines(plane=0, coset=0, x=(0,0,0,1,0,1), ktors=1, ttors=0):
+    m, shifts, old, G, co, M, _, _ = setup(plane)
+    if coset:
+        old=b25.orbifold(m,shifts[coset][1],"Z6-II")
     h = sp.Matrix([old.h])
-    A = (old.I.basis.row(3)+old.I.basis.row(5))/2
+    A = sp.Matrix([x])*old.I.basis/2
     p = a21.wilson_basis(G, A, 2)
-    tau = sp.eye(28).row(15)
+    # Choose the old left-lattice representative of the nontrivial
+    # order-two quantum phase, as in the original witness.
+    tau = sp.zeros(1,28)
+    if ktors or ttors:
+        tau = next(row for row in b46.left_lattice(old).tolist()
+                   if (A*G*sp.Matrix(row))[0]%1)
+        tau=sp.Matrix([tau])
     out = []
     for j,e in b.GENERATORS:
         rot = co*sp.diag(m.element**(j+3*e),m.theta**j)*M
         pr = sum((rot**z for z in range(6)),sp.zeros(28))/6
-        hs = (j+3*e)*h+e*tau*pr
+        hs = (j+3*e)*h+(j*ttors+e*ktors)*tau*pr
         out.append(fa.Orbifold(6,p*old.gram_l*p.T,p*old.gram_r*p.T,p*rot*p.inv(),
                                list(hs*p.inv()),
                                [F((j+3*e)*v%1) for v in fa.LEECH_LEFT_ANGLES],
                                [F(j*v%1) for v in fa.Z6II_ANGLES],
                                [j*v for v in fa.Z6II_V]))
-    return out, old, p, tau*p.inv()
+    # Affine group relations before projecting shifts to each fixed space.
+    T=out[0].A
+    K=out[1].A*T.inv()
+    th=(h+ttors*tau)*p.inv()
+    kh=(3*h+ktors*tau)*p.inv()
+    assert T*K==K*T and K**2==sp.eye(28)
+    assert all(v.is_Integer for v in sum((th*T**j for j in range(6)),sp.zeros(1,28)))
+    assert all(v.is_Integer for v in kh+kh*K)
+    assert all(v.is_Integer for v in th*(K-sp.eye(28))-kh*(T-sp.eye(28)))
+    out[0]._dot_hfull=th
+    return out, old, p, (ktors-3*ttors)*tau*p.inv()
 
 
 def arr(x):
@@ -38,7 +57,7 @@ def arr(x):
 
 
 def spatial_shift(o, tau, g):
-    return sp.Matrix([o.h])*(g[0]+3*g[1])+g[1]*tau
+    return getattr(o,"_dot_hfull",sp.Matrix([o.h]))*(g[0]+3*g[1])+g[1]*tau
 
 
 def allowed(o, es, tau, g, lat, den, mu):

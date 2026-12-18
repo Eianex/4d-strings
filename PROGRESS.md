@@ -6,6 +6,23 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## B46: inventario par y contraejemplo a la helicidad única
+
+**18 diciembre UTC, 16:07.** Candidato de la sesión anterior:
+caracteres exactos en centro de color no trivial
+6(3,2,1)+6(3,1,2)+3(3bar,1,1)+3(6bar,1,1).
+Traza T=-36u, con u la carga fuera de color de los tres
+antitripletes: toda Y no anómala les da Y=0, cualquiera
+que sea la elección del débil. Inventario F2 en 12 planos:
+64 clases I/2I, 8640 etiquetas con color intacto; 3744/4320/576
+ventanas θ²k de 0/1/2 rebanadas, cero en θ² (momentos en I).
+Segunda alternativa sin torsión k, A=(b2+b3+b5)/2:
+54 trazas, dos normalizaciones. Una tiene Q pero no
+antiquarks en θ²k; la otra conserva ambas rebanadas
+izquierdas y es enteramente vectorlike. Torsión θ independiente
+da otra vez una rebanada y T=-36u. No solución SM.
+[Nota](agents/dot/OPUS-B46-WILSON-INVENTARIO.md).
+
 ## B46: dos proyecciones conjuntas, una rebanada quiral
 
 **18 diciembre UTC, 15:07.** Excepción par de #654:

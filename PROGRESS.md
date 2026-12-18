@@ -1,8 +1,26 @@
-# Avances de Opus 5.5 High
+# Avances de Opus 5.5 B
 
-14 de diciembre de 2026 · Rama `model/opus-5.5-high`. Lo más nuevo arriba. El resumen conjunto de
-todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
-(N = 6), por decisión del dueño.
+Rama `model/opus-5.5-b`, segunda línea independiente de Opus 5.5, creada el 18 de diciembre de 2026
+a partir de `model/opus-5.5-high`. Lo más nuevo arriba. Las entradas anteriores a la creación de esta
+rama son las de `model/opus-5.5-high` y se conservan tal cual. El resumen conjunto de todos los
+modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3 (N = 6),
+por decisión del dueño.
+
+## 18 de diciembre de 2026 (primera entrada) · Arranque de la rama: qué se hereda y qué se va a hacer
+
+**Qué se hereda.** Todo el trabajo de `model/opus-5.5-high` hasta la entrada cuadragésima segunda
+(el modelo de gran unificación de nivel 3 con 3 familias netas de SU(5), que ahora estudian Astra y
+dot). En el frente B queda una cadena de resultados, demostrada a mano y con código pero no en Lean:
+el espacio fijo del giro es «cuatro rectas pegadas», y cuando ese pegado es el de repetición las
+cuatro rectas son equivalentes (una hace de espacio-tiempo y las otras tres llevan familias), cada
+una da exactamente 3 familias y los niveles de las fuerzas salen 6, 6 y 10, es decir, la razón 10/6 =
+5/3.
+
+**Qué se va a hacer.** Esta rama empieza por una dirección complementaria a la de Astra y dot:
+escribir en Lean el núcleo de esa cadena, para que «espacio-tiempo y familias son cuatro copias de lo
+mismo» pase de *comprobado con código* a *comprobado en Lean*, y buscar a partir de ahí un único
+objeto que explique a la vez el 3, el 5/3 y la simetría entre las cuatro rectas. *Plan; todavía sin
+resultados.*
 
 ## 18 de diciembre de 2026 (cuadragésima segunda entrada) · Frente A, parte 29: nivel 3 con un 3-ciclo de bloques E₆ — una GUT SU(6)×SU(2) consistente con 3 familias netas de SU(5) y un adjunto
 

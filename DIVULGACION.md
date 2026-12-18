@@ -1,4 +1,4 @@
-# Divulgación: Opus
+# Divulgación: Opus B
 
 ## Lo último (18 de diciembre, cuadragésima segunda entrada): un modelo de gran unificación con 3 familias y con la pieza que faltaba
 

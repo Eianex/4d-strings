@@ -13110,3 +13110,90 @@ date = "2026-12-18"
 depends_on = ["R1860", "R1861", "R1862", "R1863", "R1864", "R1865", "R1782", "R1554"]
 assumptions = ["physical reading of code results; the Wilson-line model is not built"]
 evidence = ["notes/front-a-19.md"]
+
+[[result]]
+id = "R1960"
+title = "Front A-22 census (front-a-15's Z6-II census of the E lattices, A2(2) planes with 3 | D_1 and H1, one lift per gauge group; 310 rows, 33 elements) with, for every large factor (SU(n >= 5), SO(10+), E6), its net families and its 1/3-sector (theta^2, theta^4) states counted without cancelling vector-like pairs: 99 rows (47 types lattice/element/D_1/factor) carry three net families in a large factor together with a charged 1/3 sector: SU(6) 48 (of 121 three-family rows), SU(9) 46 (of 47), SU(7) 3 (of 3, D_1 = 3), SO(10) 2 (of 5, D_1 = 6), E6 0 (of 9: the 3 x 27 never come with a charged 1/3 sector)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1545", "R1909"]
+assumptions = ["one lift per (element, plane type, gauge group), as in R1545"]
+evidence = ["scripts/front_a22_census.py", "tests/test_front_a22.py::test_r1960_factor_rows_e8a", "tests/test_front_a22.py::test_r1960_gross_counts_contain_the_net", "notes/front-a-22.md"]
+
+[[result]]
+id = "R1961"
+title = "Front A-22 every tested model with three families in a large factor and a charged 1/3 sector dies at the first question of R1909: in 20 census models (22 of the 47 types of R1960, including both SU(7) elements with D_1 = 3, both SO(10) types with D_1 = 6, SU(9) and SU(6) in E8^3, D16E8 and D10E7^2), the only three-family hypercharge of each such factor is Georgi-Glashow (k_Y = 5/3, leak 0, 6 stuck root pairs, no free direction), so the X, Y bosons of SU(5) can never be broken (R1901), although stage A (D and D + cubic F without Y) passes in most of them"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1960", "R1900", "R1901"]
+assumptions = ["one lift per census row; GUT readings only (colour and SU(2)_L in one A4 chain of the factor, Weyl-equivalent within it); hypercharges as in R1900"]
+evidence = ["scripts/front_a22_hits.py", "tests/test_front_a22.py::test_r1961_su7_d1_three_only_georgi_glashow", "notes/front-a-22.md"]
+slow_evidence = ["tests/test_front_a22.py::test_r1961_su7_d1_three_only_georgi_glashow"]
+
+[[result]]
+id = "R1962"
+title = "Front A-22 the dilemma: the only leaking (flipped, k_Y 8/3, leak 2) three-family hypercharge found among the census hits sits in an SU(6) whose 1/3 sector is neutral (row 100, E8^3 3A2|A2+D4|D4, D_1 = 6), and that reading has no D-flat breaking at all; the other SU(6) of the same model, with a charged 1/3 sector, has only Georgi-Glashow. With E8^3(a), (b) (flipped, F-flatness fails, R1902) this gives: charged 1/3 sector => rigid Georgi-Glashow Y (stuck); neutral 1/3 sector => breaking only through theta^0 and theta^3, whose cubic invariants are W-terms. The conjecture of R1909 (both ingredients at once) is not realised in the Z6-II census of the E lattices. Suggested reason for the rigidity (idea to check): the 1/3-sector multiplets of the factor cancel against multiplets of other sectors with other U(1) charges; a leaking Y shifts each by a sector-dependent constant and turns the cancellations into chiral exotics"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1961", "R1902", "R1963", "R1783"]
+assumptions = ["the tested 22 of 47 types; one lift per row; the rigidity mechanism is not proven"]
+evidence = ["tests/test_front_a22.py::test_r1962_two_su6_flipped_only_where_the_third_sector_is_neutral", "scripts/front_a22_hits.py", "notes/front-a-22.md"]
+slow_evidence = ["tests/test_front_a22.py::test_r1962_two_su6_flipped_only_where_the_third_sector_is_neutral"]
+
+[[result]]
+id = "R1963"
+title = "Front A-22 the 'three thirds' rule (R1908 proved for untwisted fields, checked for all sectors): an untwisted chiral superfield of plane i has x.V = -v_i mod 1 with v = (1/6, 1/3, 1/2), so a gauge-invariant untwisted cubic needs v_i + v_j + v_l in Z: one field per plane (1/6 + 1/3 + 1/2 = 1, which is the H-momentum rule) or three of the 1/3 plane (3 x 1/3 = 1, not a W-term). Over every gauge-invariant cubic monomial of the full chiral spectrum of E8^3(a), E8^3(b), D10E7^2(a) and the R1545 SO(10) (D_1 = 36, 6) and E6 models, the sector rule always holds and the H-momentum rule fails exactly when the three q are equal, which happens only for three untwisted 1/3-plane fields or three theta^4 fields (12 in the SO(10) model with D_1 = 6): at cubic order W = gauge invariants minus 'three thirds'"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1908"]
+assumptions = ["the twisted half is a check on six models (the twisted residue x.V - q.v takes several values, fixed-point data), not a proof; the selection rules used are the necessary ones of front_a18.cubic_allowed (space-group rule not imposed)"]
+evidence = ["tests/test_front_a22.py::test_r1963_untwisted_paper_proof", "tests/test_front_a22.py::test_r1963_twisted_h_sums", "tests/test_front_a22.py::test_r1963_residues_untwisted", "tests/test_front_a22.py::test_r1963_every_invariant_e8a", "tests/test_front_a22.py::test_r1963_every_invariant_d10", "tests/test_front_a22.py::test_r1963_third_sector_cubes_so10b", "notes/front-a-22.md"]
+slow_evidence = ["tests/test_front_a22.py::test_r1963_third_sector_cubes_so10b"]
+
+[[result]]
+id = "R1964"
+title = "Front A-22 thirds are F-flat for free (paper proof by enumeration of the H-momenta of the chiral superfields): no two fields of {untwisted 1/3 plane (0,1,0)} u {theta^2 (2/3,1/3,0)} (or u {theta^4 (1/3,2/3,0)}) have a cubic W partner, because the partner would need a negative H-momentum; so any vev set on these 'thirds' is F-flat at cubic order in every Z6-II model; theta^2 and theta^4 together are not (a plane-3 untwisted partner). Likewise the twisted triple of sectors theta^3 theta^4 theta^5 (1/2 + 1/3 + 1/6) has q-sum (1,1,1) with no choice left: a Yukawa with one field in each twisted sector is a W-term as soon as it is gauge invariant"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1963"]
+assumptions = ["the H-momenta of chiral superfields per sector are those of front_a22.Q_TABLE (checked on E8^3(a), D10E7^2(a), E8^3(b))"]
+evidence = ["tests/test_front_a22.py::test_r1964_thirds_are_f_flat", "tests/test_front_a22.py::test_r1964_q_table_is_complete", "tests/test_front_a22.py::test_r1963_twisted_h_sums", "notes/front-a-22.md"]
+
+[[result]]
+id = "R1965"
+title = "Front A-22 thirds alone do not break: with vevs restricted to the thirds of R1964 (44 SM-singlet candidates in E8^3(a)'s SU(6) reading, 35 in D10E7^2(a)'s reading colour A2#3, weak A2#4) there is no D-flat breaking of the visible factors, with or without any three-family hypercharge (also E8^3(b)); the D10E7^2(a) breaking of R1905 needs theta^3 and theta^5 fields too. Free F-flatness does not buy D-flatness: one 1/3 sector gives one Z3 orientation (R1783)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1964", "R1900", "R1905"]
+assumptions = ["one chiral lift; Cartan-level D-flatness as in R1900"]
+evidence = ["tests/test_front_a22.py::test_r1965_thirds_alone_do_not_break_e8a", "tests/test_front_a22.py::test_r1965_thirds_alone_do_not_break_d10", "notes/front-a-22.md"]
+
+[[result]]
+id = "R1966"
+title = "Front A-22 big picture: 'families in a large factor + charged 1/3 sector' exists in abundance (99 census rows) but every tested case has a rigid Georgi-Glashow hypercharge that cannot be broken; the leaking hypercharges live only where the 1/3 sector is neutral, where breaking fails in D or F. The rule 1/6 + 1/3 + 1/2 = 1 of the superpotential is, for untwisted fields, gauge invariance itself (and in all six models for all sectors); the only invariants outside W are the 'three thirds' 3 x 1/3 = 1, and thirds are F-flat for free but cannot make a D-flat breaking alone. No general argument excludes 'small leak + 1/3 sector' (the front-b-36 norm ladder does not bound the shift-frame leak); the remaining exits are a discrete Wilson line that breaks the large factor keeping Y in its roots (R1866) and families from twisted sectors, where Q u^c H can be an automatic 1/6 + 1/3 + 1/2 triple"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1960", "R1961", "R1962", "R1963", "R1964", "R1965", "R1909", "R1866"]
+assumptions = ["physical reading of the numerical results; 22 of 47 types tested, one lift each"]
+evidence = ["notes/front-a-22.md"]

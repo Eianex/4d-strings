@@ -36,10 +36,21 @@ def test_r2120_d1_six_planes_no_antitriplets():
     data = scan()
     b3 = {k: v for k, v in data["theta2"].items() if k.startswith("('B3'")}
     assert len(b3) == 10 and sum(len(rows) for rows in b3.values()) == 9 * 24 + 80
-    # every net theta^2 charge of the 1.2.3 element is a colour sextet corner, never a 3bar
-    assert data["b3_colour"]["antitriplet_net"] == 0
-    assert data["b3_colour"]["net_charges"] > 0
-    assert set(data["b3_colour"]["colour_norms"]) == {"4/9"}
+    assert all(r["n2"] == r["n4"] > 0 for rows in b3.values() for r in rows)
+    # every net theta^2 charge of the 1.2.3 element is a colour-sextet corner, never a 3 or 3bar
+    col = data["b3_colour"]
+    # classified: 216 cosets x 6 (D_1 = 6) + the 8 D_1 = 12 cosets with an SU(3) x 18
+    assert sum(len(r["net"]) for rows in b3.values() for r in rows) == 216 * 6 + 80 * 18
+    assert col["net_charges"] == 216 * 6 + 8 * 18
+    corners = {"(2, 0)", "(-2, 2)", "(0, -2)", "(-2, 0)", "(2, -2)", "(0, 2)"}
+    for tag, p in col["planes"].items():
+        if "432" in tag:
+            assert p["colour_c2"] == {"1/3": 24} and set(p["dynkin"]) == corners
+    # det I = 108 (D_1 = 12): 72 cosets with no SU(3) at all; 8 with an index-3 SU(3) (c^2 = 2/3,
+    # not a line), under which theta^2 has net 3 and 3bar weights (16 each per weight, 48 singlets)
+    p = col["planes"]["('B3', (108, 0))"]
+    assert p["colour_c2"] == {"2/3": 8, "None": 72}
+    assert col["antitriplet_net"] == 96 and p["dynkin"]["(0, 0)"] == 48
 
 
 # ---------------------------------------------------------------- R2121: the lock for G
@@ -94,7 +105,9 @@ def test_r2123_scan_all_planes():
     assert len(data) == 12
     rows = [r for v in data.values() for r in v]
     assert len(rows) == 96 and all("error" not in r for r in rows)
-    assert all(r["charges"] == 9 and r["one_slice"] and r["norms"] == ["1/3"] for r in rows)
+    # theta^2 k: one abelian slice of 9 charges (48 cosets) or empty (48 cosets)
+    assert Counter(r["charges"] for r in rows) == Counter({9: 48, 0: 48})
+    assert all(r["one_slice"] and r["norms"] in (["1/3"], []) for r in rows)
     assert all(r["tk"] == 0 and r["roots"] == 12 for r in rows)
 
 

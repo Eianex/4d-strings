@@ -12541,7 +12541,7 @@ evidence = ["notes/front-b-41.md"]
 
 [[result]]
 id = "R2120"
-title = "Front B-44 theta^2 scan: net chirality of the theta^2 / theta^4 pair at every charge, exact engine, every chiral coset. The 12 D_1 = 3 planes of omega.(2 3)(4 5) in N(D4^6) (R1982, 96 cosets): theta^2 and theta^4 have no massless states at all. The 10 planes of the 1.2.3 element (R2040; det I = 432: 9 x 24 cosets, det I = 108: 80 cosets): theta^2 is chiral (6 or 18 net charges per coset) but every net charge is a colour-sextet corner, never a colour (anti)triplet. No coset has net 3bar antiquarks in theta^2"
+title = "Front B-44 theta^2 scan: net chirality of the theta^2 / theta^4 pair at every charge, exact engine, every chiral coset. The 12 D_1 = 3 planes of omega.(2 3)(4 5) in N(D4^6) (R1982, 96 cosets): theta^2 and theta^4 have no massless states at all. The 9 det I = 432 (D_1 = 6) planes of the 1.2.3 element (R2040; 216 cosets): theta^2 is chiral (6 net charges per coset) but every net charge is a sextet corner of the line colour, never a (anti)triplet. The det I = 108 (D_1 = 12) plane (80 cosets, 18 net charges each): 72 cosets have no SU(3) at all; 8 have an index-3 SU(3) (roots c^2 = 2/3, not a line) under which theta (12 copies) and theta^2 (3 copies) both carry 3 + 3bar + 3 singlets of the same chirality (Standard-Model colour balance; the triality lock does not apply; one anomalous U(1)). With line colour, no coset has net 3bar antiquarks in theta^2"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
@@ -12578,7 +12578,7 @@ evidence = ["tests/test_front_b44.py::test_r2122_vacuum_energies", "tests/test_f
 
 [[result]]
 id = "R2123"
-title = "Front B-44 engine on <theta^2 k> and <theta k> (k = theta^3_L with shift 3h) for the D_1 = 3 colour model, all 12 planes x 8 chiral cosets: the cyclic orbifold <theta^2 k> = (w^5, theta_R^2, 5h) is consistent (integral multiplicities, no tachyons, U(1) anomaly free, N = 2, SU(3) x SU(3) kept); its theta^2 and theta^4 sectors are empty and its theta^2 k sector has exactly 9 charges x 3 copies in both helicities, the conjugates -(u_c + u_C + u_ab^{b0}) of one abelian slice of families (one (3bar, 3bar) of SU(3) x SU(3)). The theta k sector of <theta k> is empty. Since every sector of G = <theta> x <k> is a subspace of the same sector of a cyclic subgroup containing it, G has no theta^2 states and its theta^2 k states lie in that slice, whatever the Bakalov-Kac phases and the discrete torsion"
+title = "Front B-44 engine on <theta^2 k> and <theta k> (k = theta^3_L with shift 3h) for the D_1 = 3 colour model, all 12 planes x 8 chiral cosets: the cyclic orbifold <theta^2 k> = (w^5, theta_R^2, 5h) is consistent (integral multiplicities, no tachyons, U(1) anomaly free, N = 2, SU(3) x SU(3) kept); its theta^2 and theta^4 sectors are empty and its theta^2 k sector is empty (48 cosets) or has exactly 9 charges x 3 copies in both helicities (48 cosets), the conjugates -(u_c + u_C + u_ab^{b0}) of one abelian slice of families (one (3bar, 3bar) of SU(3) x SU(3)). The theta k sector of <theta k> is empty. Since every sector of G = <theta> x <k> is a subspace of the same sector of a cyclic subgroup containing it, G has no theta^2 states and its theta^2 k states lie in that slice, whatever the Bakalov-Kac phases and the discrete torsion"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
@@ -12624,7 +12624,7 @@ evidence = ["notes/front-b-44.md"]
 
 [[result]]
 id = "R2127"
-title = "Front B-44 next step (idea to check): antiquarks outside the 3^3 pattern need 1/3-sector charges with zero weak-line component and -u on the colour line, i.e. a class with n = 0 on the weak line and n = 2 on the colour line. A single shift h moves the three lines together (n_i = j mod 3 on all lines), so this needs a second order-3 shift that distinguishes the lines (a discrete Wilson line on the weak line), the lattice analogue of how Z3 orbifolds with Wilson lines separate u^c, d^c from Q"
+title = "Front B-44 next step (idea to check): antiquarks outside the 3^3 pattern need 1/3-sector charges with zero weak-line component and -u on the colour line, i.e. a class with n = 0 on the weak line and n = 2 on the colour line. A single shift h moves the three lines together (n_i = j mod 3 on all lines), so this needs a second order-3 shift that distinguishes the lines (a discrete Wilson line on the weak line), the lattice analogue of how Z3 orbifolds with Wilson lines separate u^c, d^c from Q. Open lead: the D_1 = 12 plane of the 1.2.3 element has, in 8 of 80 cosets, an index-3 SU(3) under which every family carries 3 and 3bar of one chirality (R2120); read its full group (24 roots), hypercharge and any SU(2) on the same families"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "conjecture"

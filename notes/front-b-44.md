@@ -24,8 +24,10 @@ deciden si eso puede pasar:
 ## La respuesta en seis frases
 
 1. **Barrido (R2120).** En los 12 planos con D₁ = 3 (96 cosets) θ² y θ⁴ **no tienen ningún estado sin
-   masa**. En los 10 planos del elemento 1·2·3 (D₁ = 6 y 12; 296 cosets) θ² sí es quiral, pero
-   **todas** sus cargas netas son esquinas de sextete de color, nunca antitripletes.
+   masa**. En los 9 planos del elemento 1·2·3 con D₁ = 6 (216 cosets) θ² sí es quiral, pero
+   **todas** sus cargas netas son esquinas de sextete de color, nunca antitripletes. El plano con
+   D₁ = 12 (80 cosets) no tiene color de línea; en 8 cosets aparece otro SU(3), de índice 3, con
+   tripletes y antitripletes en la misma quiralidad (una pista abierta, fuera de esta clase).
 2. **El candado vale para el grupo grande (R2121).** Con G = ⟨θ⟩ × ⟨k⟩ y k de orden 2, la trialidad
    de color es un homomorfismo G → ℤ₃, así que k no aporta nada: el sector θʲkˡ tiene trialidad j·t₁.
    Como k no toca los movimientos a la derecha, θʲkˡ tiene las helicidades de θʲ. Los antitripletes
@@ -35,9 +37,9 @@ deciden si eso puede pasar:
    son exactamente las 27 cargas −S27, conjugadas de las familias. Un u^c necesita norma ≥ ⅔.
 4. **El motor (R2123).** El orbifold cíclico ⟨θ²k⟩ sale consistente (enteros, sin taquiones, sin
    anomalías, con SU(3) × SU(3)). θ² dentro de G es vacío (ya lo era en ⟨θ⟩). θ²k tiene **9 cargas**
-   con 3 copias cada una y las dos helicidades: exactamente −(u_c + u_C + u_ab^{b₀}), es decir, **una sola
-   rebanada abeliana** de familias conjugadas, un (3̄, 3̄) de SU(3) × SU(3). El sector θk de ⟨θk⟩
-   está vacío.
+   con 3 copias cada una y las dos helicidades (en 48 de los 96 cosets; en los otros 48 está vacío):
+   exactamente −(u_c + u_C + u_ab^{b₀}), es decir, **una sola rebanada abeliana** de familias
+   conjugadas, un (3̄, 3̄) de SU(3) × SU(3). El sector θk de ⟨θk⟩ está vacío.
 5. **La obstrucción (R2124, R2125).** Todo antitriplete zurdo de G está en esa rebanada. Para cualquier
    hipercarga que conmute con SU(3)_c × SU(2)_L, los singletes de SU(2)_L de la rebanada tienen **todos
    la misma Y**. u^c (Y = −⅔) y d^c (Y = +⅓) tienen Y distintas: **no pueden estar los dos.** No
@@ -49,14 +51,14 @@ deciden si eso puede pasar:
 
 | Registro | Contenido | Confianza |
 |---|---|---|
-| R2120 | barrido θ²/θ⁴: D₁ = 3 vacío (96 cosets); 1·2·3 solo sextetes (296 cosets), ningún 3̄ neto | código (motor) |
+| R2120 | barrido θ²/θ⁴: D₁ = 3 vacío (96 cosets); 1·2·3 con D₁ = 6 solo sextetes (216 cosets); D₁ = 12: SU(3) de índice 3 en 8 de 80 cosets | código (motor) |
 | R2121 | candado en G = ⟨θ⟩ × ⟨k⟩: trialidad j·t₁, helicidades de θʲ; antitripletes zurdos solo en θ², θ²k | argumento + tabla |
 | R2122 | cota: θ²k (w⁵) solo tiene cargas de norma ⅓ = −S27; u^c necesita norma ≥ ⅔ | código (aritmética exacta) |
-| R2123 | motor ⟨θ²k⟩ y ⟨θk⟩: θ²k = 9 cargas × 3, una rebanada abeliana, ambas helicidades; θk vacío | código (motor, 96 cosets) |
+| R2123 | motor ⟨θ²k⟩ y ⟨θk⟩: θ²k = una rebanada de 9 cargas × 3 (48 cosets) o vacío (48); θk vacío | código (motor, 96 cosets) |
 | R2124 | obstrucción: todos los singletes 3̄ zurdos tienen la misma Y; u^c y d^c no pueden coexistir | argumento sobre piezas comprobadas |
 | R2125 | k = θ³_L es la única involución del grupo de código que conmuta con el elemento y fija U(1)⁶ | código (censo) |
 | R2126 | veredicto: ninguna familia completa del Modelo Estándar en esta clase | argumento sobre piezas comprobadas |
-| R2127 | siguiente paso: antiquarks singletes de la segunda línea, fuera del patrón 3³ | idea por comprobar |
+| R2127 | siguiente paso: antiquarks singletes de la segunda línea (segundo desplazamiento); pista D₁ = 12 con SU(3) de índice 3 | idea por comprobar |
 
 ## 1. Lo básico (recordatorio)
 
@@ -84,9 +86,14 @@ carga, #(zurdos) − #(diestros).
 |---|---|---|---|---|---|
 | ω·(2 3)(4 5) (D₁ = 3) | 12 | 96 | **0 / 0** en todos | 0 | — |
 | 1·2·3, det I = 432 (D₁ = 6) | 9 | 216 | 54 / 54 | 6 por coset | esquinas de sextete (etiquetas de Dynkin ±(2, 0), ±(−2, 2), ±(0, −2)) |
-| 1·2·3, det I = 108 (D₁ = 12) | 1 | 80 | 162 / 162 | 18 por coset | ídem |
+| 1·2·3, det I = 108 (D₁ = 12) | 1 | 80 | 162 / 162 | 18 por coset | 72 cosets sin ningún SU(3); 8 con un SU(3) de índice 3 (raíces de c² = ⅔): 3 + 3̄ + 3 singletes |
 
-**Ningún coset tiene antitripletes netos en θ².** *(Código: `test_r2120_*`; datos en
+**Con color en una línea, ningún coset tiene antitripletes netos en θ².** La excepción del plano
+D₁ = 12 no es color de línea: su SU(3) está hecho de raíces de c² = ⅔ (índice 3), y bajo él tanto
+las familias de θ (12 copias) como θ² (3 copias) llevan 3 + 3̄ + 3 singletes con la misma quiralidad
+(la anomalía cúbica de ese SU(3) se anula sola; hay un U(1) anómalo). Es el equilibrio de color de una
+familia del Modelo Estándar (dos 3 y dos 3̄ zurdos por familia), y el candado de la trialidad no se
+aplica porque ese SU(3) no vive en una línea. Lo dejamos como pista abierta (R2127). *(Código: `test_r2120_*`; datos en
 `tests/data/front_b44_scan.json`.)*
 
 ## 3. R2121: el candado para ⟨θ⟩ × ⟨k⟩
@@ -135,12 +142,13 @@ Ejemplo de la cuenta, para w: 2 · (⅙ · ⅚)/2 + 4 · (⅓ · ⅔)/2 + 2 · (
 
 El motor de front-a-3 acepta cualquier elemento cíclico (giro izquierdo, giro derecho, desplazamiento).
 Con g′ = θ²k = (w⁵, θ²_R, 5h) el orbifold ⟨g′⟩ sale consistente: multiplicidades enteras y no negativas,
-sin taquiones, sin anomalías U(1), N = 2 (el giro derecho θ²_R deja fijo un toro) y SU(3) × SU(3) intacto.
+sin taquiones, sin anomalías U(1) (comprobado en un coset), N = 2 (el giro derecho θ²_R deja fijo un toro) y SU(3) × SU(3) intacto.
 Contiene θ², θ⁴, k, θ²k y θ⁴k, pero no θ. Como G solo proyecta más (cada sector de G es un subespacio
 del mismo sector de cualquier subgrupo cíclico que lo contenga):
 
 * **θ² y θ⁴ de G: vacíos** (ya lo eran en ⟨θ⟩ y en ⟨θ²k⟩).
-* **θ²k de G ⊂ 9 cargas × 3 copias, en las dos helicidades.** Las 9 cargas son
+* **θ²k de G ⊂ 9 cargas × 3 copias, en las dos helicidades** (en 48 de los 96 cosets; en los otros 48
+  θ²k está vacío). Las 9 cargas son
   −(u_c^a + u_C^b + u_ab^{b₀}) con a, b libres y **b₀ fijo**: un (3̄, 3̄) de SU(3) × SU(3) en una sola
   rebanada de la línea abeliana. (Por qué solo 9 de 27: θ²_R deja fijo un toro derecho y la red fija de
   θ²k tiene signatura (6, 2); las cargas con p_R = 0 forman una subred de índice 3 de I*.)
@@ -186,10 +194,14 @@ un solo desplazamiento h (las tres líneas van juntas), posible con un segundo d
 distinga líneas (una línea de Wilson discreta de orden 3 en la línea débil). Es la versión «sin
 geometría» de lo que hacen los modelos Z₃ con líneas de Wilson para separar u^c y d^c de Q.
 
+**Pista abierta.** En el plano D₁ = 12 del elemento 1·2·3, 8 de 80 cosets tienen un SU(3) de índice 3
+bajo el que cada familia lleva 3 y 3̄ en la misma quiralidad (R2120). Falta leer el grupo completo
+(24 raíces), la hipercarga y si hay un SU(2) que actúe sobre las mismas familias.
+
 ## Callejones sin salida (aviso temprano)
 
 * **θ²/θ⁴ en los 12 planos con D₁ = 3:** vacíos en los 96 cosets.
-* **θ² en los 10 planos de 1·2·3:** solo sextetes de color, ningún 3̄ neto.
+* **θ² en los 9 planos D₁ = 6 de 1·2·3:** solo sextetes de color, ningún 3̄ neto.
 * **k = θ³_L sin desplazamiento:** rompe el color (sin SU(3) en ⟨θk⟩).
 * **k = θ³_L con desplazamiento:** θ²k solo da una rebanada de familias conjugadas; u^c y d^c no
   pueden coexistir.

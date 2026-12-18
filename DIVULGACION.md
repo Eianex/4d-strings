@@ -1,6 +1,42 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, vigésima entrada): conseguimos un sector ⅓ quiral
+## Lo último (18 de diciembre, vigésima segunda entrada): las familias en los puntos fijos piden una red sin raíces, y ya está demostrado
+
+En nuestra construcción hay un plano interno girado un tercio de vuelta (120°). Ese giro deja **3 puntos fijos**, como el centro de un triángulo y sus dos «gemelos» en un mosaico de triángulos. La idea que perseguimos es que **las 3 familias de materia** (electrón, muon y tau con sus quarks) **sean esos 3 puntos**.
+
+Para fijar ideas: el giro total de orden 6 actúa sobre tres planos internos con fracciones de vuelta. Hay dos maneras compatibles con lo que ya sabemos:
+- **Z6-I:** ⅙, ⅙ y ⅓ de vuelta.
+- **Z6-II:** ⅙, ⅓ y ½. Aquí ½ + ⅓ + ⅙ = 3/6 + 2/6 + 1/6 = 6/6 = 1.
+
+Hoy se cerró una cadena de razonamiento con una demostración válida para todas las redes posibles, no solo para los ejemplos calculados:
+
+1. **Si las 3 familias son los 3 puntos fijos, el giro tiene que ser Z6-II.** Con Z6-I la cuenta da siempre 3 − 9 = −6: el sector con un tercio de vuelta trae 9 estados de signo contrario que tapan los 3 de los puntos fijos.
+2. **Con Z6-II sale exactamente una familia por punto fijo.** Solo pueden ser «quirales», es decir distinguir izquierda de derecha como hace la fuerza débil, los estados que el giro deja quietos. Los demás vienen en parejas izquierda-derecha que se anulan.
+3. **Con 3 puntos fijos, Z6-II equivale a que el plano del espacio-tiempo no tenga «raíces».** Una raíz es un vector de longitud al cuadrado 2 en la red, el ingrediente que fabrica fuerzas como la de los gluones. La red de Leech es famosa precisamente por no tener ninguna.
+
+*Confianza: demostración general en papel, comprobada con código. Se apoya en las hipótesis técnicas habituales: consistencia de la cuerda («level matching») y un levantamiento de orden 6.*
+
+**Lo que todavía no sabemos.** Hay otra red, N(D₄⁶), que también tiene planos sin raíces, así que la física aún no elige Leech frente a ella. Además, en los modelos calculados las familias de los puntos fijos no sienten fuerzas como SU(3) o SU(2); solo cargas de tipo electromagnético, U(1). Para sentirlas haría falta una raíz «corta». Ahora buscamos si existe o si un teorema lo prohíbe.
+
+## 18 de diciembre (vigésima primera entrada): un modelo con 3 familias que se queda a un paso, y la razón de fondo
+
+El modelo E8³(a) de ayer resultó consistente: sin anomalías, sin inestabilidades y con 3 familias netas. Pero no llega al Modelo Estándar.
+
+**Por qué no llega.** La fuerza débil del Modelo Estándar es SU(2) × U(1). Aquí aparece dentro de un grupo más grande, SU(3). Para «romper» SU(3) a SU(2) × U(1), como el Higgs rompe la simetría electrodébil, hacen falta partículas de las dos orientaciones: «tripletes» y «antitripletes», como quarks y antiquarks. Este modelo solo tiene tripletes. Además, el número que fija la intensidad relativa de las fuerzas, k_Y, sale como mínimo 11/3 ≈ 3,7, cuando los acoplamientos medidos piden como mucho ≈ 1,5. *Confianza: demostración y código.*
+
+**Lo que sí salió.**
+- **Familias completas de gran unificación.** En una red (N(E8³)) hay modelos con un grupo SU(6) que contiene SU(5), el de la gran unificación de Georgi–Glashow. Sus familias completas son exactamente 3. Pero ese 3 viene de una fuerza nueva que distingue familias, no de los puntos fijos. *Comprobado con código.*
+- **Una sola regla explica cuatro fracasos.** Cada sector «girado k veces» lleva una orientación fija, k veces una clase de orden 3. Esa regla explica:
+  - por qué el color sale siempre con una sola orientación;
+  - por qué faltaban antiquarks;
+  - por qué E8³(a) no rompe su SU(3) débil;
+  - por qué otro modelo, N(D₁₀E₇²), sí escapa, gracias al sector de un tercio de vuelta.
+
+  Ese sector «⅓» es la puerta común. *La parte geométrica está demostrada; el resto, código y argumento físico.*
+
+**Siguiente:** intentar romper la SU(6) hasta el Modelo Estándar.
+
+## 18 de diciembre (vigésima entrada): conseguimos un sector ⅓ quiral
 
 **Qué hemos conseguido.** Hemos encontrado una manera de hacer quiral el sector ⅓, que es donde podrían vivir los antiquarks. Consiste en añadir medio giro que actúa solo sobre el lado izquierdo de la cuerda. Las partes del modelo que ya podemos calcular son consistentes. *Comprobado con código.*
 

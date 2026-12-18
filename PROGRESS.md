@@ -4,6 +4,39 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (vigésima segunda entrada) · Frente B, partes 29, 35 y 36: ya es un teorema general que, con 3 puntos fijos, «familias = puntos fijos» ⇔ Z6-II (½+⅓+⅙=1) ⇔ plano del espacio-tiempo sin raíces
+
+**Qué salió.**
+- **R1490.** Z6-II sobre un plano con raíces nunca da D₁ = 3 con *level matching*, en ninguna red par unimodular de rango 24 ni con ningún giro de forma 6A. En K = A₁⊕⟨6⟩, D₁ = 3 exige un pegado con espín ¾ en el sector ⅙, que no es múltiplo de ⅙. Por eso, con D₁ = 3, «Z6-II» y «plano sin raíces» son la misma condición. *Demostración en papel, más un censo de 1229 tipos de plano.*
+- **R1491.** Z6-II sobre A₁⊕⟨6⟩ existe, en N(D₁₆E₈), con D₁ = 6 y un neto de +6. *Comprobado con código.*
+- **R1492–R1493.** Censo Z6-I con 233 modelos: el neto es siempre D₁ − 9k, y +3 no sale nunca. *Comprobado con código.*
+- **R1760–R1763 (front-b-35).** Z6-I con D₁ = 3 da un neto de −6 por carga familiar en **toda** red y todo giro 6A, no solo en el censo. Con D₁ = 3 la parte w = −1 es J = A₂(2)⊕A₂(2), y el orden del desplazamiento h decide la cuenta: orden ≤ 2 da vectorial, orden 6 da D₁, orden 3 da D₁ − D₂k. *Demostración en papel, lemas comprobados con código, más el censo.*
+- **R1800–R1802 (front-b-36).** Z6-II da exactamente D₁ en todo coseto quiral, para toda red. Solo los momentos fijos por el giro pueden ser quirales, porque g² y g³ fijan los planos ½ y ⅓; las demás órbitas son vectoriales. La «escalera de normas» 2, ⅓, ⅔, 1 por sector pone las cargas familiares (norma ⅓) solo en el sector ⅙. *Demostración en papel, más el motor exacto.*
+- **R1803.** Un bosón gauge solo actúa sobre las familias si su raíz tiene c² < 4/3. En N(D₄⁶) con plano sin raíces el grupo es SU(3)³ × U(1)¹⁶, pero las 27 familias son singletes. *Comprobado con código.*
+- **R1804, la equivalencia.** Con D₁ = 3: «3 familias netas = los 3 puntos fijos del plano ⅓» ⇔ Z6-II ⇔ plano sin raíces, ya en las dos direcciones. Hipótesis: H1, *level matching* y la convención de fases de Vafa. *Demostración general, comprobada con código.*
+- **Leech o N(D₄⁶).** Las dos redes tienen planos sin raíces, así que la física no elige todavía entre ellas. Leech solo da U(1)⁶, y N(D₄⁶) conserva SU(3)³. Preferir Leech es por ahora una cuestión estética.
+
+**Siguiente:** buscar «raíces cortas» (c² < 4/3) que dejen a las familias de los puntos fijos sentir una fuerza no abeliana, o demostrar que no existen (front-b-37).
+
+**Registro:** R1490–R1494, R1760–R1764, R1800–R1804 (R1494 queda superado por R1764).
+
+## 18 de diciembre de 2026 (vigésima primera entrada) · Frente A, partes 15, 16 y 17: E8³(a) es consistente pero no llega al Modelo Estándar; familias completas de gran unificación con exactamente 3; una sola graduación ℤ₃ explica cuatro no-go
+
+**Qué salió.**
+- **R1550–R1551 (front-a-16).** E8³(a) es consistente: N = 1, sin taquiones, anomalías no abelianas canceladas y un U(1) anómalo cancelado por Green–Schwarz. Tiene 3 familias netas. *Comprobado con código.*
+- **R1552.** Corrige R1534. Los dobletes leptónicos vienen del sector ⅙, y solo k_Y = 17/3 da cargas del Modelo Estándar en todo el espectro. *Comprobado con código.*
+- **R1553–R1555.** SU(3)_L no se puede romper a SU(2)×U(1). Sus campos sin color son solo tripletes, y ni una vev D-plana, ni una línea de Wilson discreta, ni un módulo continuo lo evitan. Además, k_Y ≥ 11/3 choca con el valor ≲ 1,5 que piden los acoplamientos medidos. *Demostración más código.*
+- **R1557.** El 3 de E8³(a) es el tamaño de tripletes gauge de familia, no los puntos fijos. *Argumento físico.*
+- **R1540–R1546 (front-a-15).** Con D₁ = 3 y H1, solo N(E8³) conserva un grupo de gran unificación: SU(6) con 3 × (15 + 6̄ + 6̄), es decir, 3 familias netas de SU(5). El 3 viene de una SU(3) gauge de sabor, como en los orbifolds Z3 clásicos. El sector ⅙ nunca da 10, 16 ni 27 netos; cancela la anomalía de sabor. En el censo de 309 elementos, SO(10) con 3 × 16 pide D₁ ≥ 6. *Comprobado con código.*
+- **R1780 (front-a-17).** Criterio general: romper de forma D-plana una SU(3) débil a SU(2)×U(1) exige un 3 y un 3̄ (o un 8) sin color. *Demostración más código.*
+- **R1781–R1782.** Solo N(D₁₀E₇²)(a) escapa: el Higgs de orientación opuesta viene siempre del sector ⅓. *Comprobado con código, a nivel de Cartan; F-planitud sin comprobar.*
+- **R1783–R1785.** Graduación ℤ₃ de sectores: θᵏ lleva la clase k·g. Un mismo hecho explica el candado del color, el no-go de antiquarks de front-b-32, el no-go débil de E8³(a) y la salida de D10. El sector ⅓ es la puerta común. *La parte de isometría está demostrada; lo demás, código y argumento físico.*
+- **R1784.** Pared de k_Y: toda lectura con 3 familias da k_Y ≥ 11/3 (≥ 17/3 con cargas limpias). *Comprobado con código.*
+
+**Siguiente:** romper la SU(6) de N(E8³)/a hacia el Modelo Estándar (front-a-18).
+
+**Registro:** R1540–R1546, R1550–R1557, R1780–R1785 (R1534 queda superado).
+
 ## 18 de diciembre de 2026 (vigésima entrada) · Frente B, parte 33: con un ℤ₂ sobre la parte izquierda (θ³_L), el sector ⅓ se vuelve quiral; ⅙+⅓+½=1 es la regla de selección de Q u^c H, pero con rango 3
 
 **Qué salió.**

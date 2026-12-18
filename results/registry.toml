@@ -14084,3 +14084,90 @@ date = "2026-12-18"
 depends_on = ["R1960", "R1961", "R1962", "R1963", "R1964", "R1965", "R1909", "R1866"]
 assumptions = ["physical reading of the numerical results; 22 of 47 types tested, one lift each; the leak 3 exception's absence of D-flat directions is a Cartan-level statement (R1900)"]
 evidence = ["notes/front-a-22.md"]
+[[result]]
+id = "R2060"
+title = "Front A-23 minimal hidden hypercharge: with Y = Y5 + y_h (y_h orthogonal to every unbroken root and to the SU(6) plane), integral Q + t/3 in the Z6 x Z3 Wilson-line models of front-a-21 costs exactly k_Y = 17/3 (> 11/3) in MODEL_A and in all 12 sampled exact models (lattice condition, massless states and colourless massless states agree in all 13); never below 17/3. The cheapest y_h has norm 2 (a root of a hidden E8 removed by the same line: phi.A = 1/3, y_h.A = 2/3 mod 1). Anomaly-free minimum: 17/3 in 8 models, 29/3 in 4, 41/3 in MODEL_A"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1921", "R1923", "R1924"]
+assumptions = ["one chiral lift of E8^3(a); 12 Wilson lines sampled with seed 1, not classified", "closest-vector search exact (integer row reduction, exact LLL and centre reduction), enumeration in floats with 1e-9 tolerance"]
+evidence = ["tests/test_front_a23.py::test_r2060_lattice_minimum_model_a", "tests/test_front_a23.py::test_r2060_sampled_lines", "tests/test_front_a23.py::test_r2060_r2062_exact_model_a", "scripts/front_a23_census.py", "notes/front-a-23.md"]
+slow_evidence = ["tests/test_front_a23.py::test_r2060_r2062_exact_model_a"]
+
+[[result]]
+id = "R2061"
+title = "Front A-23 charge-quantisation gap theorem (paper proof + code): for colour and SU(2)_L at level one in an even self-dual Narain lattice and a left-only Y orthogonal to their roots, phi_Y = Y + b/2 + (a1 + 2 a2)/3 gives k_Y = 2|phi_Y|^2 - 7/3 (|c|^2 = 1/2 + 2/3 = 7/6). Integral charges for every colourless string state (massive included) plus one SM quark force phi_Y into the even lattice K_A, so k_Y is in {5/3, 17/3, 29/3, 41/3, ...}; k_Y = 5/3 makes r_X = a1 + a2 - phi_Y a massless (3, 2)_{-5/6} gauge boson (SU(5) unbroken) once theta-sector charges are integral. With the exact SM group: k_Y >= 17/3, and 11/3 is impossible"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1921", "R1924"]
+assumptions = ["shift-frame heterotic models (Narain lattice even and self-dual), Y acting on the left only", "integrality required on the full string spectrum (massive states included); on massless states alone it is a numerical observation (R2060), not a theorem"]
+evidence = ["tests/test_front_a23.py::test_r2061_charge_vector_norms", "tests/test_front_a23.py::test_r2060_lattice_minimum_model_a", "notes/front-a-23.md"]
+
+[[result]]
+id = "R2062"
+title = "Front A-23 MODEL_B (exact engine): a Z6 x Z3 Wilson line on E8^3(a) (sample_lines seed 1, index 9) with gauge group SU(3)_C x SU(2)_L x SU(2)^5 x U(1)^14, N = 1, no tachyons, cubic anomalies zero and universal Green-Schwarz, Y-blind doublet index 3; its unique anomaly-free integral-charge hypercharge Y = Y5 + y_h (|y_h|^2 = 2 in the third E8) has k_Y = 17/3, gives exactly three net SM families with no chiral exotic, integral charges on the whole lattice (phi_Y in K_A, phi_Y.V = 0, |phi_Y|^2 = 4) and allowed cubic Q u^c H_u, Q d^c H_d, L e^c H_d couplings (necessary selection rules)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1921", "R1923", "R2060", "R2061"]
+assumptions = ["one chiral lift; the line comes from a random sample of 12, not a classification", "Yukawa statements use the necessary selection rules of front-a-18 (an allowed coupling may vanish)"]
+evidence = ["tests/test_front_a23.py::test_r2062_model_b_lattice", "tests/test_front_a23.py::test_r2062_exact_model_b_three_families", "scripts/front_a23_census.py", "notes/front-a-23.md"]
+slow_evidence = ["tests/test_front_a23.py::test_r2062_exact_model_b_three_families"]
+
+[[result]]
+id = "R2063"
+title = "Front A-23 couplings at k_Y = 17/3: sin^2 theta_W = 3/20 at the string scale and, at one loop with no extra light states, -0.016 (SM running) or 0.114 (MSSM) at M_Z against 0.231; thresholds of 32.6 (SM) or 18.6 (MSSM) alpha^-1 units would be needed (29/3: 39.3 / 22.0). MODEL_B has no vector-like quark doublet, so the R1865 menu does not rescue it"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1865", "R2060", "R2062"]
+assumptions = ["front_a19.sin2_one_loop and threshold_needed (one loop, Kaplunovsky string scale, MSSM from M_Z)"]
+evidence = ["tests/test_front_a23.py::test_r2063_couplings_fail_at_17_3", "notes/front-a-23.md"]
+
+[[result]]
+id = "R2064"
+title = "Front A-23 U(1) breaking filter: with the cheapest anomaly-free integral-charge Y of each of the 13 exact models, SM-singlet chiral superfields with Y = 0 admit a support that is D-flat on every Cartan (FI along u_A, either sign) and F-flat at cubic order in the stringent form and breaks every U(1) except Y (rank 9 of 9 in MODEL_A, 13 of 13 in MODEL_B)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1900", "R2060", "R2062"]
+assumptions = ["necessary test: cubic selection rules only (couplings assumed generic), quartic and higher orders not checked", "hidden non-abelian factors may stay unbroken"]
+evidence = ["tests/test_front_a23.py::test_r2060_r2062_exact_model_a", "tests/test_front_a23.py::test_r2062_exact_model_b_three_families", "scripts/front_a23_census.py", "notes/front-a-23.md"]
+slow_evidence = ["tests/test_front_a23.py::test_r2060_r2062_exact_model_a", "tests/test_front_a23.py::test_r2062_exact_model_b_three_families"]
+
+[[result]]
+id = "R2065"
+title = "Front A-23 the net number of (3,2) minus (3bar,2) multiplets is an SU(3) x SU(2) index, blind to Y: MODEL_A has -1, so no hypercharge (hidden part or not) gives it three families; in the 12 sampled lines it is -1 (2), 0 (2), 1 (5), 2 (1), 3 (2). Of the two index-3 lines, MODEL_B gives exactly three families at its minimal Y (17/3); L8 has minimal Y at 29/3 and does not"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1925", "R2060"]
+assumptions = ["sample of 12 lines (seed 1); for L8 only the minimal Y was examined"]
+evidence = ["tests/test_front_a23.py::test_r2060_r2062_exact_model_a", "tests/test_front_a23.py::test_r2062_exact_model_b_three_families", "scripts/front_a23_census.py", "notes/front-a-23.md"]
+slow_evidence = ["tests/test_front_a23.py::test_r2060_r2062_exact_model_a", "tests/test_front_a23.py::test_r2062_exact_model_b_three_families"]
+
+[[result]]
+id = "R2066"
+title = "Front A-23 big picture (with front-b-41): integral charges plus k_Y/k_2 = 5/3 put an X-type vector r_X = a1 + a2 - phi_Y with charges (3, 2)_{-5/6} in the charge lattice, with the norm of a root of the level the SM lives at. At level one it is a gauge boson (SU(5), unbreakable without an adjoint); removing it by a Wilson line makes charges fractional (R1924) and restoring them costs one lattice shell, Delta k_Y = 4 (R2061). At level six (front-b-41) the same norm is that of the family charges, so the X-type vector appears as chiral matter (the (3, 2)_{-5/6} of R2022's colour reading) and 5/3 comes with no GUT group. The Z3 behind the fractional third is the Wilson line here and the sector number there"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2061", "R2062", "R2063", "R1924"]
+assumptions = ["the level-six identification of r_X with the (3, 2)_{-5/6} matter of front-b-41 (R2022, not merged on this branch) is not computed"]
+evidence = ["notes/front-a-23.md"]

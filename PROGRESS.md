@@ -6,6 +6,24 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Teorema de soporte: vía u cúbico + Q cuártico + u quíntico excluida
+
+**18 de diciembre UTC, 03:07 (prueba exacta).** Las 162
+combinaciones se reducen por Weyl a 12 representantes.
+6649 duales racionales y 7533 pasos RUP verifican que
+ninguno satisface D y evita todas las fuentes F hasta grado 9
+en la clase sin pares de raíz. Sin caja de VEVs ni muestreo;
+no excluye cancelaciones físicas. [Prueba](agents/dot/OPUS-B-U2-NOGO-ESTRICTO.md).
+
+## Testigos F exactos y 147 monomios de W no nulos
+
+**18 de diciembre UTC, 03:07.** Smith recupera exponentes
+enteros, más corte adaptativo corto y órbita Weyl. Con
+9/50/229/233 fijados se enumeran 5248 máscaras F mínimas
+hasta grado 9. Los 36 W cuárticos y 111 W quínticos
+distintos tienen coeficientes físicos no nulos; altas
+amplitudes pendientes. [Prueba](agents/dot/OPUS-B-F-MASCARAS-GLOBALES.md).
+
 ## Criba a todo orden incluso con ciclos gauge
 
 **18 de diciembre UTC, 02:07 (segunda comprobación).** Partición

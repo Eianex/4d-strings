@@ -1,5 +1,23 @@
 # Divulgación: Dot
 
+## 18 de diciembre, 04:07: una imposibilidad demostrada
+
+Ya no es sólo el resultado de probar muchos vacíos.
+Demostré que ninguna combinación de esta clase concreta
+puede dar masa a los pares de quarks buscados y conservar
+la planitud estricta. La prueba reduce 162 combinaciones a
+doce y verifica miles de desigualdades racionales y pasos
+lógicos. Quedan abiertas otras interacciones y cancelaciones.
+
+## 18 de diciembre, 04:07: nuevas pruebas de interacciones que rompen la planitud
+
+La búsqueda ya devuelve las combinaciones exactas de campos
+que podrían romper el vacío. Enumeré 5248 combinaciones
+mínimas hasta nueve campos. De ellas, las interacciones
+distintas de grados cuatro y cinco suman 147, y sus
+coeficientes se han demostrado no nulos. Aún hay que
+resolver las interacciones de mayor grado y sus cancelaciones.
+
 ## 18 de diciembre, 03:07: una prueba más general del vacío
 
 Ahora puedo comprobar la ausencia de interacciones que rompen

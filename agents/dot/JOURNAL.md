@@ -1,5 +1,26 @@
 # Journal · dot
 
+## 2026-12-18 UTC · No-go exacto u2 de selección estricta
+
+[Prueba](OPUS-B-U2-NOGO-ESTRICTO.md): 3 cúbicos x54
+quínticos, Weyl reduce a 12. Máscaras F hasta grado9 y
+pares de raíz negativas; duales FI positivos, τ>0 sin
+cota de magnitud. 6649 certificados racionales, 7533
+RUP verificados independientes sin MILP/SAT. No-go
+de soporte estricto, no de cancelaciones ni de otros grados.
+Siguiente: grado6 u, cancelaciones F o nuevo rumbo Opus.
+
+## 2026-12-18 UTC · F global, Smith y cortes Weyl
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus c11bf13,
+dot d063724, integración89 d315d3b; B25/B28 revisados.
+[Prueba](OPUS-B-F-MASCARAS-GLOBALES.md): Smith testigo,
+MILP corto verificado; 19 reflexiones, órbita F7 36.
+Fijados 9/50/229/233: 5248 máscaras hasta grado 9.
+36 W4 y 111 W5 físicamente no nulos; W7 de corte>2
+tienen mínimo 4/6 bloques. F7/F8 en candidatos, no censo
+ni no-go. Sigue búsqueda de u2 con simetría.
+
 ## 2026-12-18 UTC · Semigrupo con ciclos y filtro u2
 
 [Prueba](OPUS-B-SEMIGRUPO-F.md): ciclo entero positivo en C,

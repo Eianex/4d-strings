@@ -68,3 +68,5 @@ import FourDStrings.FrontB18
 import FourDStrings.Democracy
 import FourDStrings.LevelGap
 import FourDStrings.TwistSelection
+import FourDStrings.FamilyPattern
+import FourDStrings.EscapeSector

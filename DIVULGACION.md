@@ -1,6 +1,19 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, vigésima séptima entrada): las familias de los puntos fijos ya sienten una fuerza como la débil
+## Lo último (18 de diciembre, vigésima octava entrada): el ángulo de mezcla débil sale con el valor de la gran unificación, sin gran unificación
+
+En el Modelo Estándar, la fuerza electromagnética es una mezcla de la débil SU(2) y de la hipercarga U(1). La proporción de la mezcla la fija el ángulo de Weinberg θ_W. A la energía del bosón Z se mide sin²θ_W ≈ 0,231. Las teorías de gran unificación, como SU(5), predicen que a energías enormes vale exactamente 3/8 = 0,375. Al bajar en energía, ese valor evoluciona hacia el medido. Es uno de los argumentos clásicos a favor de la gran unificación.
+
+**Lo nuevo.** El modelo de M24, el que tiene sus 3 familias en los 3 puntos fijos, da exactamente sin²θ_W = 3/8 sin tener ningún grupo de gran unificación. La razón está en cómo se normalizan las fuerzas en la cuerda. Cada fuerza lleva un número entero, su «nivel»: la SU(2) débil sale con nivel 6 y la hipercarga con nivel 10. El cociente es 10/6 = 5/3, y sin²θ_W = 1/(1 + 5/3) = 3/8. *Confianza: comprobado con código.*
+
+**Qué son esas familias.** Son exactamente los leptones de un modelo de «trinificación», que usa tres SU(3): una para el color, otra para la izquierda y otra para la derecha. En cada familia aparecen el electrón y su neutrino como doblete izquierdo, sus compañeros derechos como otro doblete, dos dobletes de tipo Higgs y un neutro. Además:
+- La carga B − L (número bariónico menos leptónico) no hay que elegirla: sale forzada y única.
+- No aparece ninguna partícula con carga eléctrica fraccionaria. La causa es una simetría de orden 3, la «trialidad», que actúa igual sobre todo el modelo.
+- Todas las anomalías se anulan.
+
+**Lo que falta, y por qué.** Esa misma trialidad impide que quarks y leptones vivan en la misma estructura. Así que los quarks no pueden ser el «cuarto color» de estos leptones, como en Pati–Salam, sino que necesitan su propia SU(3) de color, que esta red no tiene. La siguiente pregunta es si el valor 3/8 es un accidente de este modelo o un teorema para todos los modelos de este tipo.
+
+## 18 de diciembre (vigésima séptima entrada): las familias de los puntos fijos ya sienten una fuerza como la débil
 
 Hasta ahora, en los modelos donde las 3 familias son los 3 puntos fijos, las familias solo tenían cargas de tipo electromagnético (grupos U(1)). Ninguna fuerza «no abeliana», como la fuerte SU(3) o la débil SU(2), actuaba sobre ellas. Temíamos que fuera una prohibición general.
 

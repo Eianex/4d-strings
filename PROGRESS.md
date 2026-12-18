@@ -4,6 +4,21 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (vigésima octava entrada) · Frente B, parte 40: el modelo de M24 da la mitad leptónica de la trinificación, con sin²θ_W = 3/8 sin grupo de gran unificación y sin cargas fraccionarias
+
+**Qué salió.**
+- **R2000–R2001.** Espectro completo: 182 supercampos quirales por desplazamiento. Las familias son 9 × [(2,1)₋₁ + (1,2)₊₁ + (2,2)₀ + (1,1)₀]: 3 puntos fijos × 3 valores de la tercera línea. Todas las anomalías se anulan sin Green–Schwarz, y no hay anomalía de Witten (36 dobletes por SU(2)). *Comprobado con código.*
+- **R2002.** B−L queda forzada y es única, (t₂ − t₁)/3. Con Y = T3_R + (B−L)/2 salen exactamente L, L^c = (e^c, ν^c), H_u, H_d y un singlete N: cada familia es el bi-triplete leptónico de la trinificación. *Comprobado con código.*
+- **R2003.** No hay ninguna carga fraccionaria en ningún sector. La causa es una única trialidad ℤ₃ compartida por las tres líneas: el sector k tiene trialidad k mod 3. *Comprobado con código.*
+- **R2004.** Niveles: 6 para cada SU(2), 10 para Y. Entonces k_Y/k₂ = 5/3, es decir sin²θ_W = 3/8 a la escala de la cuerda, sin ningún grupo de gran unificación. Contrapartida: los acoplamientos de las SU(2) son 6 veces más débiles. *Comprobado con código.*
+- **R2005.** La ruptura SU(2)_R × U(1)_{B−L} → U(1)_Y tiene direcciones D-planas. Falla la F-planitud cúbica estricta y pasa la débil, con dos pares vectoriales del sector ½. *Comprobado con código; las reglas de selección son solo condiciones necesarias.*
+- **R2006–R2007.** El grupo máximo que puede actuar sobre las familias es SU(3)³, con 27 = (3,3,3). No caben ni SU(4) ni Pati–Salam, y por trialidad quarks y leptones nunca comparten sector. *Comprobado con código.*
+- **R2008, síntesis.** M24 da la mitad leptónica de la trinificación con normalización GUT. Los quarks necesitan una SU(3) de color sobre una línea, en otra red de Niemeier. *Argumento físico.*
+
+**Siguiente:** demostrar en general que la trialidad compartida fuerza B−L, cargas enteras y sin²θ_W = 3/8 (front-b-41). Además, la SU(3) de color sobre una línea (front-b-39).
+
+**Registro:** R2000–R2008.
+
 ## 18 de diciembre de 2026 (vigésima séptima entrada) · Frente B, partes 37 y 38: las familias de los puntos fijos sí pueden sentir una fuerza no abeliana (modelo M24 con SU(2)×SU(2)); se cierra la línea ℤ₆×ℤ₂ sobre Leech
 
 **Qué salió.**

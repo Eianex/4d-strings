@@ -1,6 +1,34 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, duodécima entrada): una corrección sobre ½ + ⅓ + ⅙ = 1
+## Lo último (18 de diciembre, decimoséptima entrada): cerramos la vía del modelo B
+
+**Qué se ha comprobado.** El modelo B fue el primero con exactamente 3 familias del Modelo Estándar. Hemos hecho la prueba decisiva, buscando un vacío donde todo funcione a la vez, y no la ha pasado ningún candidato. *Comprobado con código.*
+
+**Por qué falla.** La misma simetría que mantiene estable el vacío protege a unos quarks extra, que se quedan demasiado ligeros. Así que cerramos esta vía.
+
+**Lo que nos deja.** Conservamos lo aprendido: el mecanismo 3 + 2 + 1, que separa la fuerza fuerte, la débil y la hipercarga con saltos de ½, ⅓ y ⅙.
+
+## 18 de diciembre (decimosexta entrada): ¿familias porque hay 3 colores? No en este modelo
+
+**La idea.** Los modelos "3-3-1" tienen una propiedad famosa: solo son consistentes si hay tantas familias como colores. Probamos si nuestro modelo era de ese tipo.
+
+**Qué ha salido.** El lado débil se parece a un 3-3-1, pero el del color no: faltan los antiquarks. Tampoco aparecen moviendo los parámetros internos. El 3 de las familias y el 3 del color resultan ser dos treses distintos. *Comprobado con código.*
+
+## 18 de diciembre (decimoquinta entrada): los 3 puntos fijos como color
+
+**La idea.** Leer los 3 puntos fijos como los 3 colores de los quarks, en vez de como las 3 familias.
+
+**Qué ha salido.** Esa lectura da una fuerza de color consistente, pero sin antiquarks. *Comprobado con código.*
+
+## 18 de diciembre (decimocuarta entrada): siempre quarks, nunca antiquarks
+
+En las redes con bloques de tipo E, las familias sí llevan color. Pero en el sector que da las familias aparecen siempre quarks y nunca antiquarks. Por eso una familia completa del Modelo Estándar tendría que repartirse entre varios sectores. *Comprobado con código.*
+
+## 18 de diciembre (decimotercera entrada): el 3 de los puntos fijos hace una cosa o la otra
+
+El 3 de los 3 puntos fijos funciona o bien como número de familias, o bien como el triplete de una fuerza. Nunca hace las dos cosas a la vez. *Comprobado con código en una muestra.*
+
+## 18 de diciembre (duodécima entrada): una corrección sobre ½ + ⅓ + ⅙ = 1
 
 En la quinta entrada de hoy dijimos que pedir exactamente 3 familias netas obligaba a ½ + ⅓ + ⅙ = 1. **Eso era demasiado fuerte.** Con el cálculo exacto hemos encontrado un modelo con el otro giro (⅙, ⅙, ⅓) que da 3 familias netas por otra cuenta: 6 − 9 = −3. *Comprobado con código.*
 

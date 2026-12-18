@@ -11333,6 +11333,7 @@ date = "2026-12-18"
 depends_on = ["R1373", "R1374", "R1375", "R1357", "R1366"]
 assumptions = ["only the potentials of R1374/R1375 examined; the racetrack and non-supersymmetric alternatives are ideas to check"]
 evidence = ["tests/test_front_b23.py::test_r1372_family_ratio_is_an_algebraic_function_of_j", "tests/test_front_b23.py::test_r1374_condensate_minimum_stays_near_self_dual_region", "notes/front-b-23.md"]
+
 [[result]]
 id = "R1170"
 title = "Off-diagonal D-flatness in model B: vacua B and C of R1163 are not D-flat. Each puts vevs on two components of one multiplicity-one multiplet (same sector and fermion momenta) whose weights differ by a root of the hidden SU(6) (B, C) or of SU(3)_b4 (B, C), so D_alpha = phi*_(w+alpha) phi_w != 0 and no other vev cancels it; vacuum A is off-diagonal safe. Among the 75 neutral singlets there are 96 such conflicting pairs, and only 30 of 400 LP vertex directions (the method of R1163, seed 1) avoid them, so the 288 count of R1163 is not a count of vacua"
@@ -11494,3 +11495,88 @@ date = "2026-12-17"
 depends_on = ["R1511", "R1512", "R1513", "R1514"]
 assumptions = ["true in the three A/D-lattice cases with D_1 = 3 and H1 (D4^6 by the colour budget, D8^3 by a full scan, A7^2D5^2 has no unbroken SU(3)); lattices with E components not surveyed; why the chiral states of D8^3 are singlets is not proven"]
 evidence = ["notes/front-a-9.md"]
+[[result]]
+id = "R1380"
+title = "Front B-24 (correction to R1505): every spinor lift of the Z6-II right twist keeps a 4D supercharge (R365: the -1/2 plane absorbs (-1)^F), so 'the other spinor lift' does not remove spacetime supersymmetry in the Leech (6A | Z6-II) model. The 1/3 plane of R1505 is still forced, but its non-supersymmetric example fails for Z6-II. Supersymmetry is broken only by an extra generator: in Z6 x Z2 = <theta> x <h>, h = (-1)^F e(p.delta), the elements theta^k h keep 0, 2, 0, 4, 0, 2 supercharges and none survives the whole group"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R365", "R1505"]
+assumptions = ["right-moving fermions bosonised on the D4 weight lattice; supercharges counted as invariant spinor weights (nosusy_tachyon.surviving_supercharges)"]
+evidence = ["tests/test_front_b24.py::test_r1380_every_lift_of_z6ii_is_supersymmetric_but_z6_x_z2_is_not", "notes/front-b-24.md"]
+
+[[result]]
+id = "R1381"
+title = "Front B-24: no Scherk-Schwarz breaking along the 1/3-plane torus. The theta-compatible order-2 translations s in (1/2) Gamma with (theta - 1) s in Gamma form 2^6 classes, all in Gamma' (purely left, no modulus); on the torus lattice H = Gamma^{2,2} there are none, since det(1 - theta)|_H = 9 is odd. The only theta-compatible translations of H are the 9 family translations (order 3), which would identify the families"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1365"]
+assumptions = ["torus H at the det-432 cusp of front_b21.cusp_split, Gamma = H + Gamma'"]
+evidence = ["tests/test_front_b24.py::test_r1381_no_two_torsion_translation_on_the_torus", "notes/front-b-24.md"]
+
+[[result]]
+id = "R1382"
+title = "Front B-24: the non-supersymmetric Leech model (6A | Z6-II) x Z2, h = (-1)^F e(p.delta), delta = c.b1/2 in (1/2) Gamma^theta: of the 63 classes all are level matched in the h sector (delta^2 in Z), 21 obey the mixed condition 2 h0.delta in Z (all in (Gamma^theta)*), and 11 of these (exactly those with delta^2 even) have no tachyon candidate in the only sectors with negative right level (h: -1/2; theta^2 h, theta^4 h: -1/6), a check that does not depend on T. No gravitino (delta not in Gamma). D = 4 and the 3 fixed points / F3^2 family group are untouched (h acts trivially on H); the chiral index of Z6 x Z2 is not computed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1380", "R1381", "R1365"]
+assumptions = ["tachyon scan on the Wilson-line-free sub-ball with the other moduli at their Leech-point values", "D = 4 and the 3 preserved: argument (h trivial on H), not a spectrum computation", "chirality open: the theta^3 insertion in the h, theta^2 h, theta^4 h sectors is not built"]
+evidence = ["tests/test_front_b24.py::test_r1382_shift_classes_and_tachyon_scan", "notes/front-b-24.md"]
+
+[[result]]
+id = "R1383"
+title = "Front B-24: in Z6 x Z2 the T-dependence of the one-loop vacuum energy comes only from the 16 pairs of H2 = <sigma, h>, sigma = theta^3 (the only elements trivial on the torus). Built from Gamma' ⊇ A2(2)^3 + (A2 + A2(2)^2) + E8(2) + D4(-1) (glue group order 248832): S-fitted constants are exactly +-1, 8 independent S/T relations hold to 7e-13, the 7 pairs inside <sigma> or <sigma h> vanish identically, and the 6 pairs generating H2 cancel pairwise, so V(T) is independent of the discrete torsion and comes only from {(1,h), (h,1), (h,h)}"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1382"]
+assumptions = ["numerical modular checks at generic tau with lattice sums truncated at norm 40 (rank 2) and 26 (rank 4)"]
+evidence = ["tests/test_front_b24.py::test_r1383_pieces_of_gamma_prime", "tests/test_front_b24.py::test_r1383_h2_suborbifold_is_modular", "notes/front-b-24.md"]
+
+[[result]]
+id = "R1384"
+title = "Front B-24: the term linear in Im T of the one-loop potential does NOT cancel in the non-supersymmetric Z6 x Z2 Leech model. For all 11 tachyon-free classes c_lin = -(1/24) int_F d^2tau tau2^-4 |eta|^-8 Psi is -19.5208 (10 classes, n_B - n_F = 2816 massless states in 6D counting) or -44.6635 (class (0,0,1,0,0,1), n_B - n_F = 4352): no super no-scale structure (Abel-Dienes-Mavroudi arXiv:1502.03087, Kounnas-Partouche arXiv:1511.02709), as expected since the breaking is not of Scherk-Schwarz type along the torus (R1381)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1383", "R1381"]
+assumptions = ["strip tau2 >= 1 integrated exactly from level-matched q-expansions (FFT, reconstruction error 1.7e-12, levels up to 8); bottom of F by Gauss-Legendre 16 x 12; a 24 x 18 grid with levels up to 10 agrees to 1e-12"]
+evidence = ["tests/test_front_b24.py::test_r1383_h2_suborbifold_is_modular", "tests/test_front_b24.py::test_r1384_r1385_linear_term_and_runaway", "notes/front-b-24.md"]
+slow_evidence = ["tests/test_front_b24.py::test_r1384_r1385_linear_term_and_runaway"]
+
+[[result]]
+id = "R1385"
+title = "Front B-24: the one-loop potential v(T) = V (4 pi^2 alpha')^2 on the Wilson-line-free sub-ball decreases monotonically with Im T (class (0,0,0,1,0,1): -40.05, -46.62, -62.03, -98.86 at Im T = 1, 2, 3, 5; class (0,0,1,0,0,1): -80.28, -101.14, -139.36, -225.25), is T-duality invariant, and has no minimum at Im T ≈ 2-3: runaway to decompactification (a non-supersymmetric 6D string). At one loop T enters only through Gamma_{2,2}, whose corrections are e^{-2 pi n Im T} with n integer; there are no e^{-2 pi Im T/3} terms (the theta, theta^2 twisted sectors rotate the torus)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1384"]
+assumptions = ["values computed on Re T = 0 and at rho, 1/2 + 0.9i; the absence of e^{-2 pi Im T/3} terms is the standard orbifold argument, not a computation"]
+evidence = ["tests/test_front_b24.py::test_r1383_h2_suborbifold_is_modular", "tests/test_front_b24.py::test_r1384_r1385_linear_term_and_runaway", "notes/front-b-24.md"]
+slow_evidence = ["tests/test_front_b24.py::test_r1384_r1385_linear_term_and_runaway"]
+
+[[result]]
+id = "R1386"
+title = "Front B-24 (bigger picture, honest): removing spacetime supersymmetry in the most economical way available does not let the 1/3-plane torus fix its own size. The lift change is still N = 1 (R1380), the torus admits no theta-compatible half shift (R1381), so the breaking lives in Gamma' at the string scale, the decompactified 6D theory keeps a nonzero vacuum energy (R1384) and V(T) runs away (R1385). The Z6 x Z2 model is a consistent one-loop non-supersymmetric vacuum (modular, 11 tachyon-free classes, no gravitino, D = 4 and the 3 kept), but the hierarchy is still not predicted. Most promising next step: a two-condensate racetrack in T in the supersymmetric model, where the one-loop V is exactly flat"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1380", "R1381", "R1382", "R1384", "R1385", "R1376"]
+assumptions = ["only the Z2 extensions by (-1)^F times a translation in (1/2) Gamma^theta are considered; chirality of Z6 x Z2 and the dilaton tadpole not analysed"]
+evidence = ["tests/test_front_b24.py::test_r1382_shift_classes_and_tachyon_scan", "notes/front-b-24.md"]

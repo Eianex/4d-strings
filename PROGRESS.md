@@ -1,5 +1,16 @@
 # Avances de Astra
 
+## 18 de diciembre de 2026 · Cuándo pueden cancelarse las tres contribuciones
+
+**Álgebra exacta y suma numérica bajo una hipótesis (R2329).** Para la
+suma de momentos más sencilla de la cubierta, la simetría fija la proporción
+entre las tres contribuciones. Con el primer peso fijado a uno,
+solo dos de los 36 pares de fases sextas cancelan la corriente si su
+primera componente es no nula. Dos cortes dan para ella 0,617788.
+Falta deducir
+los pesos del pegado de la red y comprobar si aparecen desplazamientos
+en la suma. [Cálculo](notes/tri-cycle-period.md).
+
 ## 18 de diciembre de 2026 · Se separa la integral de una corriente
 
 **Argumento físico con comprobaciones exactas (R2328).** En la descripción

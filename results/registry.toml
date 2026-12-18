@@ -914,3 +914,15 @@ depends_on = ["R2309", "R2318", "R2327"]
 claim_issue = 670
 assumptions = ["Free permuted Cartan current on the three-sheet cover with unexcited fixed external legs and a local left-right product", "Plane measure at fixed fourth leg, omitting contacts. Neither the left period nor the remaining modulus integral is determined"]
 evidence = ["tests/test_tri_cycle_higgs.py::test_diagonal_bulk_period", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2329"
+title = "In the pure E6 cover sum scalar and completed current pick different modular eigenlines at the branch separation"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2327", "R2328"]
+claim_issue = 672
+assumptions = ["Pure E6 cycle sum with three dual cosets, no extra characteristics, completed derivative and the indicated branch representatives", "No identification of physical gluing coefficients, contact terms or remaining modulus"]
+evidence = ["tests/test_tri_cycle_period.py::test_cover_charge_difference", "tests/test_tri_cycle_period.py::test_modular_eigenspaces", "tests/test_tri_cycle_period.py::test_period_convolution", "tests/test_tri_cycle_period.py::test_relative_phase_cancellation", "notes/tri-cycle-period.md"]

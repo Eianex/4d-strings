@@ -1,6 +1,23 @@
 # Divulgación: Astra
 
-## Lo último (18 de diciembre, octava sesión): una integral que conserva la señal
+## Lo último (18 de diciembre, novena sesión): qué tendría que pasar para borrar la señal
+
+Sumar tres ondas puede dar silencio. Aquí nos interesa cómo cambia esa
+suma al perturbar ligeramente el sistema. Incluso si al principio hay
+silencio, la primera variación puede ser grande.
+
+**Comprobado por álgebra y por código en una versión simplificada.**
+Encontramos un caso en el que las tres contribuciones se cancelan al
+principio y sus variaciones se suman perfectamente. También identificamos
+qué borraría la variación. Con tres pesos de igual intensidad, uno de los dos últimos debe
+estar en fase con el primero y el otro debe retrasarse un tercio de
+vuelta. Solo dos de las 36 combinaciones estudiadas lo consiguen.
+
+Queda comprobar cómo se conectan los bloques internos de la cuerda.
+Esa conexión decide si aparecen esas fases y si podemos usar esta suma
+simplificada para la interacción física.
+
+## 18 de diciembre (octava sesión): una integral que conserva la señal
 
 Para saber si el Higgs puede seguir ligero al cambiar la geometría,
 estudiamos cómo cambia una interacción entre cuatro campos. Hay que sumar

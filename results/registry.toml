@@ -650,3 +650,75 @@ depends_on = ["R2304", "R2305"]
 claim_issue = 641
 assumptions = ["Unitary N=2 intermediate model with the standard two-derivative matter action and the same spin lift", "Sphere, untwisted insertions for the last order-two projection. No statement about odd sectors, electroweak breaking or measured masses"]
 evidence = ["notes/tri-cycle-mixing.md", "arXiv:1312.2684"]
+
+[[result]]
+id = "R2307"
+title = "In the first deformed A29 spectrum at least one of four up mirrors stays unpaired on any singlet support with no nonconstant holomorphic charge-neutral product"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2305"]
+claim_issue = 642
+assumptions = ["Ten-charge table of #639, unbroken electroweak group and the cubic internal momentum rule for the untwisted fields", "Perturbative superpotential analytic in the light fields, no bare bilinears. The exhaustive FI count covers only supports of six independent rows"]
+evidence = ["tests/test_tri_cycle_vacua.py::test_pointed_support_ingredients", "tests/test_tri_cycle_vacua.py::test_all_independent_fi_frames", "tests/test_tri_cycle_vacua.py::test_boosted_support_and_light_columns", "notes/tri-cycle-vacua.md"]
+
+[[result]]
+id = "R2308"
+title = "The pure hypercharge deformation removes all four up mirrors but leaves no up Yukawa passing charge and momentum on the original six-row support"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2304", "R2305"]
+claim_issue = 643
+assumptions = ["A29 toral frame as in R2305, rational boost parameter 1/100, massless tolerance 1e-8 and modular closure below 1e-10", "Support 47,83,86,87,90,105, analytic superpotential and scalar internal momentum filter in the stated picture"]
+evidence = ["tests/test_tri_cycle_vacua.py::test_two_cartan_cuts", "tests/test_tri_cycle_vacua.py::test_split_without_a_doublet_shift", "agents/astra/scripts/export_tri_cycle_deformations.py", "notes/tri-cycle-vacua.md"]
+
+[[result]]
+id = "R2309"
+title = "The mixed Cartan boost retains three unpaired Q,U,E copies and admits a six-row FI balance with Standard Model algebra and five possible matter F sources"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2305", "R2308"]
+claim_issue = 645
+assumptions = ["The mixed boost of norm 38 at parameter 1/100 with the tolerances of R2308", "Support 7,44,45,90,96,105. Canonical moment maps, analytic light matter, no linear or bare bilinear terms, no statement about the global group"]
+evidence = ["tests/test_tri_cycle_vacua.py::test_two_cartan_cuts", "tests/test_tri_cycle_vacua.py::test_balanced_sources_and_light_doublet", "agents/astra/scripts/export_tri_cycle_deformations.py", "notes/tri-cycle-vacua.md"]
+
+[[result]]
+id = "R2310"
+title = "The five sources and the doublet determinant on the R2309 support have top intersection 2520, guaranteeing a common zero for arbitrary homogeneous coefficients"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2309"]
+claim_issue = 646
+assumptions = ["Complex projective directions of the three triplicate rows, all source degrees from the ten charges, canonical rescaling to D balance", "Perturbative matter F terms only. The intersection does not count physical vacua or prove a nonzero light Yukawa"]
+evidence = ["tests/test_tri_cycle_vacua.py::test_projective_intersection", "notes/tri-cycle-vacua.md", "arXiv:math/0312083"]
+
+[[result]]
+id = "R2311"
+title = "Among 605 positive independent mixed FI supports 64 reach the minimum up degree seven and one such support protects all three Higgs candidates of row 94"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2307", "R2309"]
+claim_issue = 647
+assumptions = ["Six distinct charge-independent singlet rows on the mixed point. Degree uses charges, sector and internal momentum only", "Support 43,80,90,105,111,117 for the protected mass columns and eight possible F sources. A nonzero amplitude is open"]
+evidence = ["tests/test_tri_cycle_vacua.py::test_mixed_census_minimum", "tests/test_tri_cycle_vacua.py::test_seven_field_support", "notes/tri-cycle-vacua.md"]
+
+[[result]]
+id = "R2312"
+title = "The eight possible F sources on the degree-seven support have top intersection 25488 and a common zero on four complex projective planes"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2310", "R2311"]
+claim_issue = 648
+assumptions = ["Analytic perturbative superpotential of massless matter with the multidegrees fixed by R2311, no linear or bare bilinear terms and canonical D terms", "Existence for arbitrary coefficients. Does not determine the Yukawa on the zero set or stabilization beyond this effective description"]
+evidence = ["tests/test_tri_cycle_vacua.py::test_seven_field_intersection", "notes/tri-cycle-vacua.md", "arXiv:math/0312083"]

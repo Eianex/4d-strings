@@ -13373,3 +13373,101 @@ date = "2026-12-18"
 depends_on = ["R1960", "R1961", "R1962", "R1963", "R1964", "R1965", "R1909", "R1866"]
 assumptions = ["physical reading of the numerical results; 22 of 47 types tested, one lift each; the leak 3 exception's absence of D-flat directions is a Cartan-level statement (R1900)"]
 evidence = ["notes/front-a-22.md"]
+
+[[result]]
+id = "R2140"
+title = "Front A-25 no cyclic block permutation in N(E8^3): g = (x1, x2, x3) -> (x3 u3, x1 u1, x2 u2) (u_i any isometries of E8, any shift) fixes only (x, x u1, x u1 u2), of norm 3|x|^2 in 6Z, so it never fixes the spacetime plane F = A2(2) (norm 4); level 3 by a block 3-cycle needs at least four equal components (e.g. N(E6^4) with F in the fourth)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = []
+assumptions = ["front-b-37 R1840 (orbit of length l -> diagonal at level l) is on origin/opus-5.5-high/front-b-37, not merged here", "the plane F is fixed pointwise by the left twist and glued to the right movers (niemeier_completion.GluedModelNiemeier)"]
+evidence = ["tests/test_front_a25.py::test_r2140_cyclic_block_permutation_fixes_only_norms_in_6z", "notes/front-a-25.md"]
+
+[[result]]
+id = "R2141"
+title = "Front A-25 the 6A shape and block orbits: a k-cycle of blocks with return map c has char. poly P_c(x^k); with 6A = Phi1^8 Phi2^4 Phi3^4 Phi6^2, a Z2 swap of two E8 blocks forces c and the third-block element w3 to have shape 1^2 3^2 (Coxeter of A2 + A2), giving exactly the 6A angles (1/6)^2 (1/3)^4 (1/2)^2; a 3-cycle of E8 blocks is impossible (degree <= 6 < 8); a 3-cycle of E6 blocks forces c of shape 1^4 2^2"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2140"]
+assumptions = ["'6A-compatible' read as: the left twist has the characteristic polynomial of 6A on the 24 directions"]
+evidence = ["tests/test_front_a25.py::test_r2141_six_a_shapes", "tests/test_front_a25.py::test_r2141_swap_element_has_the_6a_spectrum", "notes/front-a-25.md"]
+
+[[result]]
+id = "R2142"
+title = "Front A-25 the 6A-shaped E8 swap g = (x2, x1 c, x3 w3) | Z6-II of N(E8^3) is a consistent string: exact SL(2, Z) engine closure 2e-13, integral projections, N = 1, no tachyons; invariant lattice A2(2)^3 (det 1728); 104 gauge bosons, the level-2 part visible in I being SU(3) x SU(3) (12 roots of norm 1 = 2/k); without a shift every sector is vector-like"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2141", "R1120"]
+assumptions = ["standard lift of the twist (no orbit signs: alpha . g alpha even on the swapped orbits)", "no shift (h = 0)"]
+evidence = ["tests/test_front_a25.py::test_r2142_invariant_lattice_is_a2_2_cubed", "tests/test_front_a25.py::test_r2142_exact_engine", "scripts/front_a25_models.py", "notes/front-a-25.md"]
+slow_evidence = ["tests/test_front_a25.py::test_r2142_exact_engine"]
+
+[[result]]
+id = "R2143"
+title = "Front A-25 level-k hypercharge gap (generalises R2061): with colour, SU(2)_L and Y on the diagonal of a k-block orbit (unimodular blocks), phi_Y = (x, ..., x) + z (x in the block, z hidden, both of even norm) and k_Y/k_2 = 2|x|^2 - 7/3 + 2|z|^2/k. 5/3 forces x a root and z = 0, and then xi = a1 + a2 - x is a root whose diagonal X boson survives iff the twisted-sector charges are integral: SU(5)_k unbroken at any level. With the exact SM group and integral charges k_Y/k_2 >= 5/3 + 4/k: 17/3 (k = 1, R2061), 11/3 (k = 2), 3 (k = 3), 7/3 (k = 6)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2061", "R1924"]
+assumptions = ["uses front-b-37 R1840 (not merged on this branch)", "paper proof; integrality on the full string spectrum (massive included)", "standard lift (the u-fixed root xi carries no sign)", "Y, colour and SU(2) Cartans in the g-invariant lattice"]
+evidence = ["tests/test_front_a25.py::test_r2143_ladder", "tests/test_front_a25.py::test_r2143_norm_two_x_is_the_x_boson", "notes/front-a-25.md"]
+
+[[result]]
+id = "R2144"
+title = "Front A-25 no-go for the 6A-shaped E8 swap: E8^c = A2 + A2 with no glue (tetracode), so the level-2 colour SU(3) is an orthogonal summand A2(2) of the invariant lattice; (a1 + 2 a2)/3 is not in its projection, the dual vector d1 lies in I*, and for every hypercharge and every shift two g-sector states differ in Q + t/3 by 1/3: fractional charges (massive at least)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2141", "R2142", "R2143"]
+assumptions = ["colour among the untwisted level-2 gauge bosons (no twisted-sector enhancement)"]
+evidence = ["tests/test_front_a25.py::test_r2144_colour_is_an_orthogonal_summand", "notes/front-a-25.md"]
+
+[[result]]
+id = "R2145"
+title = "Front A-25 the E8 swap without the 6A shape (c = 1, w3 = Coxeter of A2 + A2): rejected by the exact engine without a shift (closure 83; twist energy 13/18 vs 5/6, 6 x 1/9 = 2/3); with h = lambda/6, lambda^2 = 8 (the two minimal choices) consistent (closure 9e-13, N = 1, no tachyons, chiral): A = SO(14) x U(1) at level 2 with one adjoint chiral multiplet, one 64 and ten 14; B = E7 x U(1) at level 2 with one adjoint chiral multiplet and one 56. Zero net SM families in both (64 -> 2 x 16 + 2 x 16bar of SO(10); 56 -> 27 + 27bar + 2)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2142", "R1864"]
+assumptions = ["only the two minimal shifts tested; no census of I/6", "the SO(10) and E6 branchings of the 64 and the 56 are standard (not recomputed)"]
+evidence = ["tests/test_front_a25.py::test_r2145_level_matching_arithmetic", "tests/test_front_a25.py::test_r2145_shifted_c1_swaps", "scripts/front_a25_models.py", "notes/front-a-25.md"]
+slow_evidence = ["tests/test_front_a25.py::test_r2145_shifted_c1_swaps"]
+
+[[result]]
+id = "R2146"
+title = "Front A-25 cost of a non-GUT ratio (one loop, measured couplings of R2024): alpha_Y^-1 = r alpha_2^-1 is reached at 2.0e16 GeV (MSSM) for r = 5/3, 1.6e11 GeV for 7/3, 1.8e5 GeV for 3 and never above M_Z for 11/3 or 17/3 (the ratio is already 3.33 at M_Z and falls); g_string = 0.72, 1.02, 1.25, 1.76 and M_string = g_string x 5.27e17 GeV for k = 1, 2, 3, 6. The level softens the cap as 4/k but does not remove it"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2143"]
+assumptions = ["inputs and the sqrt(k) coupling cost from front-b-41 R2024 (not merged on this branch)", "one-loop running with SM or MSSM content only (extra matter would change the slopes: open question)"]
+evidence = ["tests/test_front_a25.py::test_r2146_meeting_scales", "notes/front-a-25.md"]
+
+[[result]]
+id = "R2147"
+title = "Front A-25 big picture: a block permutation keeps the string-level cap (5/3 with integral charges is still SU(5)_k, R2143) but removes the other half of the level-one obstruction: at level 2 an adjoint chiral multiplet exists and appears (R2145), so a level-2 GUT can be broken in field theory with k_Y/k_2 = 5/3 exact, integral charges and a massive X boson; the missing piece is family chirality (zero in the computed models) and in N(E8^3) the 6A shape closes this door (R2144); next: the E6^4 3-cycle (level 3, c of shape 1^4 2^2) or a census of c = 1 shifts"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2143", "R2144", "R2145", "R2146", "R1864"]
+assumptions = ["the adjoint vev breaking is field-theoretic (flat direction not computed)"]
+evidence = ["notes/front-a-25.md"]

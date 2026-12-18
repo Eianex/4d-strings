@@ -17,7 +17,9 @@ por decisión del dueño.
   θk está vacío y todas las cargas de θ²k tienen norma ⅓, como exige el teorema de la puerta única.
   *Comprobado con código.*
 
-**Registro:** R5019 (y una prueba nueva para R5017).
+- **R5020 (frente A).** La aritmética de grupos del mejor candidato actual (A29, SU(6) × SU(2) de nivel 3): anomalía nula, 3 familias netas de SU(5), 9 pares extra vectoriales, razón 5/3 dentro de SU(6) y cargas centrales compatibles. *Comprobado en Lean (el espectro, del motor exacto de la rama original).*
+
+**Registro:** R5019–R5020 (y una prueba nueva para R5017).
 
 ## 18 de diciembre de 2026 (sexta entrada) · Frente B, parte 4 de Opus B: el mismo ℤ/3 da las 3 familias y prohíbe los antiquarks, y hay una sola puerta de salida
 

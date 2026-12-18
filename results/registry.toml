@@ -12827,3 +12827,77 @@ date = "2026-12-18"
 depends_on = ["R1553", "R1823", "R1825", "R1826", "R1827", "R1828"]
 assumptions = ["physical argument on top of the numerical results; supersymmetry breaking at a scale M_S (allowed by the owner) could relax the D- and F-term conditions near M_S, not computed"]
 evidence = ["notes/front-a-18.md"]
+
+[[result]]
+id = "R1780"
+title = "Front A-17 weak-breaking criterion (paper proof, numerical checks): let W be an unbroken SU(3), H = SU(2) inside it and T the generator of W commuting with H. A vev fixed by H has moment map in Lie(W)^H = R T, with T-component sum_i q_i |v_i|^2 over its H-singlet components. So D-flat vevs that break W but keep H exist only if the colourless W-charged chiral superfields have H-singlet T-charges of both signs, or a charge-0 singlet in a non-trivial multiplet. For the multiplets that occur (3, 3bar, 8): both a 3 and a 3bar, or an 8 (a 6 counts like a 3 although its triality is that of a 3bar). The FI term of the anomalous U(1) never helps, since u_A is orthogonal to every non-abelian factor. This generalises the rank argument of R1553"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1553"]
+assumptions = ["spacetime SUSY unbroken, so the D-terms are exact (without SUSY the criterion becomes a statement about the scale of the breaking, not computed)", "necessary condition at the level of D-terms; F-flatness needs the superpotential and is not checked"]
+evidence = ["tests/test_front_a17.py::test_r1780_singlet_charges_of_small_irreps", "tests/test_front_a17.py::test_r1780_moment_map_lemma", "notes/front-a-17.md"]
+
+[[result]]
+id = "R1781"
+title = "Front A-17 readings of the elements with the exact 3 (D_1 = 3, H1): with colour an unbroken A2 factor and SU(2)_L inside any other factor, three net quark doublets occur only in N(E8^3)(a) and N(D10E7^2)(a), always with colour and SU(2)_L in two A2 factors of the same 3A2-twisted E block. N(D4^6) and N(D8^3): no net quark doublets in any reading; N(E8^3)(b): 0, 6 or 9; N(A7^2D5^2): no SU(3) survives (R1513). In every element the lifts split into two lift groups (13824 + 1728); the 1728 are all non-chiral (60 states in the 1/6 sector), so every chiral lift has the same gauge group. In E8^3(a) the readings with weak SU(3) = SU(3)' (A2 + D4 block) have 3 net Q but no Standard-Model hypercharge"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1513", "R1524", "R1552", "R1535", "R1554"]
+assumptions = ["one chiral lift per element for the sweep (4 lifts sampled per element in the exploration, same counts); SU(3) colour = an A2 factor (colour inside a larger A_n is not covered); quark doublets counted with front_a14.sm_table"]
+evidence = ["tests/test_front_a17.py::test_r1781_quark_doublet_sweep", "tests/test_front_a17.py::test_r1781_exact_readings_no_three", "tests/test_front_a17.py::test_r1781_small_lift_group_is_not_chiral", "notes/front-a-17.md"]
+slow_evidence = ["tests/test_front_a17.py::test_r1781_exact_readings_no_three", "tests/test_front_a17.py::test_r1781_small_lift_group_is_not_chiral"]
+
+[[result]]
+id = "R1782"
+title = "Front A-17 N(D10E7^2)(a) escapes the weak no-go: in all 6 readings with colour and SU(2)_L in the 3A2 block of the twisted E7 (3 net Q), the colourless weak-SU(3) fields are 7 of one orientation and 1 of the other (exact engine, all 326 chiral superfields): 6 from theta^5 plus a 3 + 3bar pair from the 1/3 sector (one in theta^2, one in theta^4). R1780 allows the breaking, and the Cartan-level LP (Y = 0, colourless, SU(2)-singlet weights, FI term of U(1)_A either sign) finds D-flat directions for some of the anomaly-free hypercharges with exactly 3 net SM families; every such direction uses a 1/3-sector field. The charge-clean ones (no fractional colourless charge, Q + t/3 integral) start at k_Y = 17/3; k_Y = 14/3 has 28 colourless states with fractional charge. Y is orthogonal to U(1)_A"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1780", "R1781", "R1535", "R1551"]
+assumptions = ["D-flatness at the Cartan level (Luty-Taylor: a gauge-invariant monomial exists); F-flatness not checked (no superpotential computed)", "one chiral lift in the fast test, three more in the slow test (criterion and sector split only)"]
+evidence = ["tests/test_front_a17.py::test_r1782_d10_readings", "tests/test_front_a17.py::test_r1782_d10_clean_dflat", "tests/test_front_a17.py::test_r1782_more_d10_lifts", "notes/front-a-17.md"]
+slow_evidence = ["tests/test_front_a17.py::test_r1782_more_d10_lifts"]
+
+[[result]]
+id = "R1783"
+title = "Front A-17 Z3 sector grading of the orientation: for an unbroken SU(3) W with reality class g (R1531), the same isometry sigma = -u acts on the coset of theta^k (shift kV) and fixes the class k g, pairing the singlets with the class -k g (paper proof). By code (exact engine, every W-charged chiral superfield, every A2 factor of E8^3(a), E8^3(b), D10E7^2(a), D4^6, two chiral lifts each): each twisted sector k = 1, 2, 4, 5 carries a single triality, equal to k g' for one g' per factor (g' = -g in the engine's sector numbering). So theta and theta^5 are locked to one orientation, theta^2 and theta^4 carry opposite ones, and only theta^0 and theta^3 (3g = 0) are ungraded. It is the lattice twin of R1720 (the Heisenberg charge of theta^k is k mod 3)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1531", "R1532", "R1720"]
+assumptions = ["that massless theta^2 / theta^4 states sit only in the class k g is checked by code, not proven (oscillators allow other classes in principle); in E8^3 and D4^6 the 1/3 sector carries no W-charged states, so D10E7^2(a) is the only test of the 1/3-sector part"]
+evidence = ["tests/test_front_a17.py::test_r1783_grading_d10", "tests/test_front_a17.py::test_r1783_grading_e8a", "notes/front-a-17.md"]
+
+[[result]]
+id = "R1784"
+title = "Front A-17 k_Y wall: every reading with a weak SU(3) and 3 net SM families in the exact-3 elements has k_Y >= 11/3 (E8^3(a)) or >= 14/3 (D10E7^2(a)), and >= 17/3 with clean charges. At one loop (core-64 method) the measured couplings allow k_Y <= 1.29 (SM) or <= 1.50 (MSSM) with the models' own vector-like D, L, E pairs (up to 5, 4 and 26), and only 3.08 / 7.28 with arbitrary extra vector-like Q, U, D, L, E. So D10E7^2(a) passes the D-flat test but fails gauge-coupling running unless superpartners and vector-like quarks foreign to the model are added"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1555", "R1782", "R1781"]
+assumptions = ["one loop, thresholds |delta| <= 1, alpha_string <= 1/4 (core-64); the weak SU(3), family and hidden groups assumed broken or decoupled at the string scale"]
+evidence = ["tests/test_front_a17.py::test_r1784_ky_wall", "tests/test_front_a17.py::test_r1782_d10_readings", "notes/front-a-17.md"]
+
+[[result]]
+id = "R1785"
+title = "Front A-17 big picture: one Z3 grading (the class of theta^k is k g mod 3, R1783; on the moduli side the Heisenberg charge k mod 3, R1720) explains four results: the colour orientation lock of the 1/6 sector (R1531), the absence of chiral antiquarks from fixed points (R1724, R1725), the weak no-go of E8^3(a) (R1553: its colourless SU(3)_L fields all come from theta^5 because its 1/3 sector is empty), and the escape of D10E7^2(a) (R1782: the opposite orientation comes from the 1/3 sector). 'Only triplets' is generic exactly when no colourless W-charged field comes from the 1/3, 1/2 or untwisted sectors. The weak Higgs pair needs only a vector-like 1/3-sector pair; antiquarks need a chiral 1/3 sector (R1727, front-b-33). The 1/3 sector is thus the common door of Fronts A and B, and the obstruction that remains is the size of k_Y (R1784)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1783", "R1782", "R1553", "R1531", "R1720", "R1724", "R1725", "R1727", "R1784"]
+assumptions = ["physical reading of code results; why the 1/3 sector of the E8 blocks is empty is not proven"]
+evidence = ["notes/front-a-17.md"]

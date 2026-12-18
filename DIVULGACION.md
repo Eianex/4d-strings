@@ -1,6 +1,86 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, vigésima quinta entrada): el primer modelo con dos giros, calculado entero
+## Lo último (18 de diciembre, trigésima primera entrada): el 3/8 no es casualidad, es un teorema
+
+Esta mañana vimos que el modelo de M24 da el ángulo de mezcla débil con el valor de la gran unificación, sin²θ_W = 3/8, sin tener ningún grupo de gran unificación. La pregunta era si era casualidad. **No lo es:** se ha demostrado para todo modelo en el que las familias son los 3 puntos fijos.
+
+**Por qué.** Cada familia tiene 27 cargas, que se ordenan como un cubo de 3 × 3 × 3. La demostración muestra que eso obliga a que la «red de cargas» de las fuerzas sea tres copias exactas de la red triangular del plano del espacio-tiempo. Es decir, **el espacio-tiempo y las tres direcciones de carga están hechos de la misma pieza** (la red triangular A₂, la misma de los mosaicos de triángulos). De ahí salen solas varias cosas:
+
+- **Ninguna partícula sin color tiene carga eléctrica fraccionaria.** Todas las cargas observadas en partículas libres son enteras, y aquí eso se demuestra en vez de imponerse.
+- **La carga B − L** (número bariónico menos leptónico) no se elige: sale forzada.
+- **La fuerza fuerte y la débil salen con el mismo «nivel»**, 6, y la hipercarga con 10. Como 10/6 = 5/3, sin²θ_W = 1/(1 + 5/3) = 3/8. Con supersimetría, al bajar a energías accesibles eso da α_s ≈ 0,117, muy cerca del valor medido, 0,118.
+
+*Confianza: demostración general, comprobada con código en cinco modelos.*
+
+**El coste honesto.** Ese nivel 6 hace las fuerzas 6 veces más débiles a la escala de la cuerda. Eso aleja un poco más la escala de la cuerda (≈ 10¹⁸ GeV) del punto donde las tres fuerzas se juntan (≈ 2 × 10¹⁶ GeV). Es una tensión conocida en cuerdas, y aquí empeora un factor √6 ≈ 2,4.
+
+**Lo que falta:** demostrar que el patrón de cubo 3 × 3 × 3 sale solo de tener 3 puntos fijos, en vez de suponerlo.
+
+## 18 de diciembre (trigésima entrada): romper la gran unificación con un giro tiene un precio, las cargas fraccionarias
+
+Teníamos un modelo con un grupo de gran unificación (SU(5) dentro de SU(6)) en el que la hipercarga pesaba justo 5/3, el valor bueno. El problema era que ninguna partícula del modelo podía romper ese grupo hasta el Modelo Estándar.
+
+**La salida clásica.** En otras construcciones de cuerdas, el grupo grande se rompe con un segundo giro de las dimensiones extra, sin necesidad de ninguna partícula especial. Lo hemos probado aquí. El segundo giro tiene que ser de orden 3: un giro de orden 2 solo puede separar el grupo en dos bloques, y el Modelo Estándar necesita tres (color, débil, hipercarga). Con un giro de orden 3 bien elegido, el grupo queda **exactamente** SU(3) × SU(2) × U(1) y la hipercarga sigue pesando 5/3. *Confianza: comprobado con código.*
+
+**El precio.** Se ha demostrado que, a la vez que el giro elimina los bosones «X» de la gran unificación (los que convertirían quarks en leptones), todas las partículas nuevas que aparece ese giro tienen carga eléctrica fraccionaria, de ±⅓. Y las 3 familias no sobreviven: entre las partículas con cargas normales queda como mucho un doblete de quarks. *Confianza: demostración de una línea, comprobada en 273 casos.*
+
+**Siguiente:** la hipercarga puede tomar un pequeño trozo de las fuerzas ocultas del modelo, y eso podría devolver las cargas enteras. Ese trozo encarece el peso de la hipercarga. La pregunta es si se queda entre 5/3 y 11/3. Si es así, sería la primera vez que tenemos el grupo exacto del Modelo Estándar, cargas normales y un peso de la hipercarga por debajo del muro de 11/3.
+
+## 18 de diciembre (vigésima novena entrada): aparece el color, y con él los dobletes de quarks
+
+Esta mañana teníamos familias en los puntos fijos que sentían una fuerza como la débil, pero ninguna sentía el color, la SU(3) de la fuerza fuerte. Sin color no hay quarks.
+
+**Lo nuevo.** En otra de las redes emparentadas con la «locura lunar», ligada al grupo de simetría 3.S6, ha salido un modelo consistente en el que actúan sobre las familias dos fuerzas SU(3). Es estable, no tiene anomalías y tiene una supersimetría. Si una SU(3) es el color y la débil SU(2) vive dentro de la otra, cada familia contiene:
+- un **doblete de quarks (3,2)**, la partícula que siente a la vez la fuerza fuerte y la débil, con hipercarga exactamente 1/6, como en el Modelo Estándar;
+- un quark sin carga débil, con carga eléctrica −⅓ como el quark d.
+
+*Confianza: comprobado con código.*
+
+**Un límite general.** Las 27 cargas de cada familia se ordenan como un cubo de 3 × 3 × 3. Se ha demostrado que cualquier fuerza que actúe sobre las familias tiene que actuar sobre una sola «arista» del cubo. Por eso el grupo más grande posible son tres SU(3), una por arista: justo el modelo de «trinificación», en el que el color, la izquierda y la derecha tienen cada uno su SU(3). Este modelo ya tiene dos de las tres.
+
+**Lo que falta.**
+- La tercera arista no tiene todavía fuerza no abeliana.
+- El quark sin carga débil sale con la quiralidad contraria a la del Modelo Estándar.
+- Hay unas partículas exóticas de color, de 10 componentes, que habría que quitar.
+
+Buscamos ahora un elemento de la misma simetría que dé las tres SU(3) a la vez.
+
+## 18 de diciembre (vigésima octava entrada): el ángulo de mezcla débil sale con el valor de la gran unificación, sin gran unificación
+
+En el Modelo Estándar, la fuerza electromagnética es una mezcla de la débil SU(2) y de la hipercarga U(1). La proporción de la mezcla la fija el ángulo de Weinberg θ_W. A la energía del bosón Z se mide sin²θ_W ≈ 0,231. Las teorías de gran unificación, como SU(5), predicen que a energías enormes vale exactamente 3/8 = 0,375. Al bajar en energía, ese valor evoluciona hacia el medido. Es uno de los argumentos clásicos a favor de la gran unificación.
+
+**Lo nuevo.** El modelo de M24, el que tiene sus 3 familias en los 3 puntos fijos, da exactamente sin²θ_W = 3/8 sin tener ningún grupo de gran unificación. La razón está en cómo se normalizan las fuerzas en la cuerda. Cada fuerza lleva un número entero, su «nivel»: la SU(2) débil sale con nivel 6 y la hipercarga con nivel 10. El cociente es 10/6 = 5/3, y sin²θ_W = 1/(1 + 5/3) = 3/8. *Confianza: comprobado con código.*
+
+**Qué son esas familias.** Son exactamente los leptones de un modelo de «trinificación», que usa tres SU(3): una para el color, otra para la izquierda y otra para la derecha. En cada familia aparecen el electrón y su neutrino como doblete izquierdo, sus compañeros derechos como otro doblete, dos dobletes de tipo Higgs y un neutro. Además:
+- La carga B − L (número bariónico menos leptónico) no hay que elegirla: sale forzada y única.
+- No aparece ninguna partícula con carga eléctrica fraccionaria. La causa es una simetría de orden 3, la «trialidad», que actúa igual sobre todo el modelo.
+- Todas las anomalías se anulan.
+
+**Lo que falta, y por qué.** Esa misma trialidad impide que quarks y leptones vivan en la misma estructura. Así que los quarks no pueden ser el «cuarto color» de estos leptones, como en Pati–Salam, sino que necesitan su propia SU(3) de color, que esta red no tiene. La siguiente pregunta es si el valor 3/8 es un accidente de este modelo o un teorema para todos los modelos de este tipo.
+
+## 18 de diciembre (vigésima séptima entrada): las familias de los puntos fijos ya sienten una fuerza como la débil
+
+Hasta ahora, en los modelos donde las 3 familias son los 3 puntos fijos, las familias solo tenían cargas de tipo electromagnético (grupos U(1)). Ninguna fuerza «no abeliana», como la fuerte SU(3) o la débil SU(2), actuaba sobre ellas. Temíamos que fuera una prohibición general.
+
+**No lo es.** Ha salido un modelo consistente, estable y sin anomalías, con exactamente 3 familias netas, todas en los puntos fijos, sobre el que actúan dos fuerzas del tipo SU(2). Dentro de cada familia, las partículas forman dobletes de una SU(2), de la otra o de las dos a la vez. Es el esquema de los modelos «izquierda-derecha», una extensión clásica del Modelo Estándar con una SU(2) para cada quiralidad. *Confianza: comprobado con código.*
+
+Lo llamativo es de dónde sale. La estructura de fondo es la asociada al grupo M24, uno de los protagonistas de la «locura lunar». La simetría de orden 6 que usamos tiene en M24 justo la forma 1²2²3²6² que da nuestra regla del 4: 2 hebras fijas, 2 + 2 = 4 dimensiones. El mismo objeto da a la vez las 4 dimensiones, las 3 familias y una fuerza no abeliana sobre ellas.
+
+**Lo que falta:** el color, es decir, una SU(3) completa actuando sobre las familias, que haría aparecer los quarks.
+
+**Una vía cerrada.** El modelo con dos giros sobre la red de Leech no da dobletes de quarks en ninguno de sus puntos especiales, porque en Leech no existe una SU(2) que trate igual a las tres familias.
+
+## 18 de diciembre (vigésima sexta entrada): tres preguntas para saber si un modelo puede llegar al Modelo Estándar
+
+Antes había que analizar cada modelo entero para saber si su simetría grande podía romperse hasta SU(3)×SU(2)×U(1). Ahora tres preguntas rápidas lo deciden, y aciertan en los seis modelos que teníamos:
+
+1. ¿La hipercarga sale en parte de fuera del grupo de gran unificación? Si sale entera de dentro, la simetría no se puede romper.
+2. ¿Hay partículas con las dos orientaciones, tripletes y antitripletes? La ruptura necesita las dos.
+3. ¿La combinación que rompe la simetría queda libre? Si es a la vez un término de la energía del modelo, ese término la anula.
+
+Solo un modelo pasa las tres, gracias al grupo de estados del tercio de vuelta. Aun así cae después: el peso de su hipercarga sale 17/3 cuando lo medido pide unos 5/3, y no da masa directa a los quarks. *Confianza: comprobado con código.*
+
+## 18 de diciembre (vigésima quinta entrada): el primer modelo con dos giros, calculado entero
 
 Hasta ahora todos nuestros modelos usaban un solo giro de orden 6. Llamamos θ a ese giro: aplicarlo 6 veces es lo mismo que no hacer nada. Ayer añadimos un segundo giro, k, de orden 2 (dos veces k es no hacer nada). k actúa solo sobre la mitad «izquierda» de la cuerda. En una cuerda cerrada las ondas que corren en un sentido y en el otro son independientes, y aquí se pueden girar por separado.
 

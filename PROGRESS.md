@@ -4,6 +4,91 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (trigésima primera entrada) · Frente B, parte 41: sin²θ_W = 3/8, B−L forzada y cargas enteras son teoremas para todo modelo «familias = puntos fijos» con el patrón 3×3×3; la red de carga es A₂(2)³
+
+**Qué salió.**
+- **R2020.** Con el patrón 3³ y D₁ = 3, las raíces de una sola línea generan todo I*. Su determinante es (1/12)³ = 1/1728 = det I*, así que I ≅ A₂(2)³. Junto con el plano del espacio-tiempo, el espacio fijo contiene cuatro copias de A₂(2). *Demostración + código, en 5 modelos.*
+- **R2021.** La trialidad compartida es un teorema: todo estado del sector k, incluidos los masivos, tiene trialidad (k, k, k). *Comprobado con el motor exacto.*
+- **R2022.** B−L e Y están forzadas. Con la lectura leptónica, B−L = (t₂−t₁)/3 y todas las cargas son enteras. Con la lectura de color, B−L = −(t₁+t₂)/3 y Q ≡ 2k/3 mod 1, el patrón del Modelo Estándar. *Simbólico.*
+- **R2023.** Toda raíz que actúa sobre las familias tiene norma ⅓, de donde k₃ = k₂ = 6, k_Y = 10 y k_Y/k₂ = 5/3. *Simbólico.*
+- **R2024.** A un lazo, el MSSM da M_U = 2,0×10¹⁶ GeV y α_s = 0,117; sin SUSY, α_s = 0,071. El nivel 6 cuesta α_string ≈ 0,25 y una escala de cuerda ≈ 9,3×10¹⁷ GeV, √6 más lejos de M_U que a nivel 1. *Comprobado con código.*
+- **R2025.** En los modelos abelianos hay 54 marcos izquierda-derecha equivalentes, así que allí B−L no es una predicción. *Comprobado con código.*
+- **R2026–R2027.** Si una línea lleva color: los quarks están en los puntos fijos y los antiquarks solo en el sector ⅓, sin singletes de color con carga fraccionaria. Cada paso usa solo el patrón y D₁ = 3, sin H1 ni SUSY. *Argumento físico.*
+
+**Abierto:** derivar el patrón 3³ de D₁ = 3 (front-b-43).
+
+**Registro:** R2020–R2027.
+
+## 18 de diciembre de 2026 (trigésima entrada) · Frente A, parte 21: una línea de Wilson ℤ₃ rompe SU(6) exactamente al Modelo Estándar con k_Y = 5/3, pero a nivel 1 eso obliga a cargas fraccionarias
+
+**Qué salió.**
+- **R1920.** Un elemento de orden 2 de SU(6) solo tiene dos autovalores, así que no puede romper al Modelo Estándar en un paso: hace falta orden 3. 54 clases ℤ₃ llegan al Modelo Estándar y ninguna ℤ₂. *Demostración + código.*
+- **R1921.** Un Z6×Zn cuyo segundo generador actúa solo a la izquierda es un orbifold cíclico Z6 de una red modificada Γ_A. Es consistente si y solo si nA² es par y 6A·V es entero. El motor exacto lo confirma en 14 casos. *Comprobado con código.*
+- **R1922–R1923.** Las líneas confinadas en el E8 visible nunca dan el Modelo Estándar. Con una componente oculta larga sale exactamente SU(3)×SU(2)×U(1)_Y con k_Y = 5/3. El modelo MODEL_A tiene N = 1, no tiene taquiones y cancela sus anomalías por Green–Schwarz. *Motor exacto.*
+- **R1924, teorema.** φ = Y + T3 + t/3 = (a1+a2) − r_X, con r_X la raíz del bosón X. Quitar los bosones X equivale a que todo estado de los sectores torcidos por g tenga carga fraccionaria. *Prueba de una línea + 273 clases comprobadas.*
+- **R1925.** Las familias no sobreviven: en la parte con cargas enteras queda como mucho un doblete de quarks neto. *4 modelos exactos + argumento físico.*
+- **R1926.** Las dos ramas de front-a-19 pasan a ser tres: GUT sin romper, pared de k_Y, o GUT rota por Wilson con cargas fraccionarias. El ℤ₂ del frente B no rompe ningún grupo gauge, así que no es esta línea. *Argumento físico.*
+
+**Siguiente:** añadir a Y una pieza oculta que devuelva cargas enteras, y ver si k_Y = 5/3 + 2|y_h|² queda entre 5/3 y 11/3 (front-a-23).
+
+**Registro:** R1920–R1926.
+
+## 18 de diciembre de 2026 (vigésima novena entrada) · Frente B, parte 39: aparece el color sobre las familias de los puntos fijos; en N(D4⁶) cada familia es (3,2)+(3,1), y el grupo máximo posible es SU(3)³
+
+**Qué salió.**
+- **R1980, regla de las líneas.** Las 27 cargas familiares tienen 1296 simetrías, y solo 9 son reflexiones, todas dentro de una línea. Por eso toda raíz que actúa sobre las familias tiene c² = ⅓ y mueve una sola línea. El grupo gauge cabe siempre dentro de SU(3)³, y SU(n ≥ 4) sobre una línea es imposible. *Demostración en papel + código.*
+- **R1981–R1982.** Una SU(3) de índice 6 solo puede venir de tres sitios: un 6-ciclo de bloques A2, un 3-ciclo de E6 o A5 con el giro del diagrama, o un 2-ciclo de bloques D4 con trialidad. De esas fuentes, solo N(D4⁶) da D₁ = 3 con H1 (12 planos). *Comprobado con código; la tabla de índices de Kac está citada de memoria.*
+- **R1983–R1984.** En N(D4⁶), el elemento ω·(2 3)(4 5) del grupo umbral 3.S6 da un modelo Z6-II con N = 1, sin taquiones y sin anomalías. Su grupo es SU(3)×SU(3)×U(1)² y las familias son (3,3), en los 8 cosetos quirales. El sector ℤ₂ cancela la anomalía cúbica con (10̄ − 8 + 1) por SU(3). *Comprobado con el motor exacto.*
+- **R1985.** Hay una sola hipercarga posible. Con ella aparecen Q = (3,2) con Y = 1/6, un quark de tipo d zurdo de carga −⅓, un e^c, un cuadruplete débil y un 10̄ de color. No hay anomalías y las cargas van en tercios: parece un modelo 3-3-1. *Comprobado con código.*
+- **R1986.** Las raíces con c² = 1 nunca sobreviven. *Demostración en papel + código.*
+- **R1987, síntesis.** El color existe en la imagen «familias = puntos fijos». Faltan tres cosas: una SU(2) en la tercera línea, la quiralidad correcta del (3,1) y quitar el 10̄ exótico. *Argumento físico.*
+
+**Siguiente:** combinar el color (2-ciclo con trialidad) con una SU(2) en otra línea dentro de 3.S6 (front-b-42).
+
+**Registro:** R1980–R1987.
+
+## 18 de diciembre de 2026 (vigésima octava entrada) · Frente B, parte 40: el modelo de M24 da la mitad leptónica de la trinificación, con sin²θ_W = 3/8 sin grupo de gran unificación y sin cargas fraccionarias
+
+**Qué salió.**
+- **R2000–R2001.** Espectro completo: 182 supercampos quirales por desplazamiento. Las familias son 9 × [(2,1)₋₁ + (1,2)₊₁ + (2,2)₀ + (1,1)₀]: 3 puntos fijos × 3 valores de la tercera línea. Todas las anomalías se anulan sin Green–Schwarz, y no hay anomalía de Witten (36 dobletes por SU(2)). *Comprobado con código.*
+- **R2002.** B−L queda forzada y es única, (t₂ − t₁)/3. Con Y = T3_R + (B−L)/2 salen exactamente L, L^c = (e^c, ν^c), H_u, H_d y un singlete N: cada familia es el bi-triplete leptónico de la trinificación. *Comprobado con código.*
+- **R2003.** No hay ninguna carga fraccionaria en ningún sector. La causa es una única trialidad ℤ₃ compartida por las tres líneas: el sector k tiene trialidad k mod 3. *Comprobado con código.*
+- **R2004.** Niveles: 6 para cada SU(2), 10 para Y. Entonces k_Y/k₂ = 5/3, es decir sin²θ_W = 3/8 a la escala de la cuerda, sin ningún grupo de gran unificación. Contrapartida: los acoplamientos de las SU(2) son 6 veces más débiles. *Comprobado con código.*
+- **R2005.** La ruptura SU(2)_R × U(1)_{B−L} → U(1)_Y tiene direcciones D-planas. Falla la F-planitud cúbica estricta y pasa la débil, con dos pares vectoriales del sector ½. *Comprobado con código; las reglas de selección son solo condiciones necesarias.*
+- **R2006–R2007.** El grupo máximo que puede actuar sobre las familias es SU(3)³, con 27 = (3,3,3). No caben ni SU(4) ni Pati–Salam, y por trialidad quarks y leptones nunca comparten sector. *Comprobado con código.*
+- **R2008, síntesis.** M24 da la mitad leptónica de la trinificación con normalización GUT. Los quarks necesitan una SU(3) de color sobre una línea, en otra red de Niemeier. *Argumento físico.*
+
+**Siguiente:** demostrar en general que la trialidad compartida fuerza B−L, cargas enteras y sin²θ_W = 3/8 (front-b-41). Además, la SU(3) de color sobre una línea (front-b-39).
+
+**Registro:** R2000–R2008.
+
+## 18 de diciembre de 2026 (vigésima séptima entrada) · Frente B, partes 37 y 38: las familias de los puntos fijos sí pueden sentir una fuerza no abeliana (modelo M24 con SU(2)×SU(2)); se cierra la línea ℤ₆×ℤ₂ sobre Leech
+
+**Qué salió.**
+- **R1840–R1841 (front-b-37).** Una órbita de raíces de longitud ℓ da c² = 2/ℓ (2, 1, ⅔, ⅓), los mismos números que la escalera de normas de los sectores torcidos. Lo que sobrevive es la SU(2) diagonal, a nivel ℓ. Las familias solo pueden estar en representaciones minúsculas, como toda la materia del Modelo Estándar. *Demostración en papel + código.*
+- **R1842–R1843.** En N(A1²⁴), con la clase 6A de M24 (cuya forma de ciclos 1²2²3²6² es la propia forma 6A), un plano A2(2) sin raíces con D₁ = 3 da modelos Z6-II consistentes: N = 1, sin taquiones, anomalías U(1) canceladas y 3 familias netas por carga, todas en los puntos fijos. El grupo gauge es SU(2)×SU(2)×U(1)⁴, y las 27 cargas familiares forman 3 × [(2,2)+(2,1)+(1,2)+(1,1)], el patrón izquierda-derecha. La cota general c² ≥ 4/3 que esperábamos es falsa. *Comprobado con código.*
+- **R1844–R1845.** En N(A2¹²) las raíces con c² = 1 mueren en la proyección. «Familias = puntos fijos» es compatible con un grupo no abeliano, que actúa como un subgrupo por «línea» de las 27 = 3×3×3 cargas. El color (una SU(3) entera en una línea) no ha aparecido todavía. *Código + argumento físico.*
+- **R1940–R1945 (front-b-38).** El modelo ℤ₆×ℤ₂ sobre Leech en los puntos V_W y P* es consistente. Pero no hay ninguna su(2) que trate igual a las tres familias, así que no sale ningún (3,2) ni antiquarks del sector ⅓. k no puede cambiar eso. *Comprobado con código.*
+- **R1946–R1947, veredicto.** La línea ℤ₆×ℤ₂ sobre Leech queda cerrada para el Modelo Estándar. *Argumento físico.*
+
+**Siguiente:** buscar una SU(3) entera sobre una línea en las redes de la moonshine umbral (front-b-39), y leer el modelo de M24 como la mitad leptónica de Pati–Salam (front-b-40).
+
+**Registro:** R1840–R1845, R1940–R1947.
+
+## 18 de diciembre de 2026 (vigésima sexta entrada) · Frente A, parte 20: un filtro de ruptura; tres preguntas predicen todos los veredictos y solo D10E7²(a) pasa, pero con k_Y = 17/3
+
+**Qué salió.**
+- **R1900.** El filtro de ruptura comprueba cuatro condiciones a la vez: D-planitud con el término FI, ruptura de toda raíz visible ajena al Modelo Estándar, F-planitud cúbica y la hipercarga. Reproduce R1822–R1825. *Comprobado con código.*
+- **R1901, lema de la fuga.** A nivel 1, una Y que se queda dentro del grupo visible es siempre Georgi–Glashow, y entonces la ruptura se atasca. Y tiene que «fugarse» a los U(1), y esa fuga es lo que encarece k_Y. *Demostración en papel + código.*
+- **R1902–R1904.** E8³(b), los modelos SO(10) y SU(9) y el E6 con 3 × 27 mueren todos en la ruptura. *Comprobado con código.*
+- **R1905–R1907.** D10E7²(a) pasa D + F cúbica en sus 6 lecturas con k_Y = 17/3, gracias al sector ⅓. Pero no supera el test de acoplamientos (≤ 1,5) ni tiene Yukawas cúbicos de quarks. *Comprobado con código.*
+- **R1908.** Un invariante cúbico es término del superpotencial justo cuando sus tres campos están en planos distintos. *Comprobado con código; la razón es una idea por demostrar.*
+- **R1909.** Tres preguntas baratas predicen los seis veredictos: si Y se fuga, si hay singletes de las dos orientaciones y si el invariante de ruptura queda fuera de W. *Argumento físico.*
+
+**Siguiente:** buscar modelos que tengan a la vez campos visibles en el sector ⅓ y familias en un factor grande (front-a-22).
+
+**Registro:** R1900–R1909.
+
 ## 18 de diciembre de 2026 (vigésima quinta entrada) · Frente B, parte 34: el primer orbifold no cíclico de la línea 6A, ⟨θ⟩×⟨θ³_L⟩ sobre Leech, calculado entero; quiral y sin anomalías, pero con 27 = 3·9 tripletes
 
 **Qué salió.**

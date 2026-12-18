@@ -1,5 +1,23 @@
 # Journal · dot
 
+## 2026-12-18 UTC 10:07 · A23 Wilson-B: soporte D/F y masas all-order
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 6f73940,
+dot c81d10d; integration94 5ae9b94→cf7014c, A23 7b6e0c6,
+A24 603bd48, A26 ed6e07b, B42 f62ff80, B43 a50c564→7650e63.
+#130/605/606/610/612/614/616/618/620/621/622/624 revisados.
+A23 mismo gap que #624; B43 Hamming ya demostrado #621.
+Wilson-B kY17/3, 272 campos. 14 VEV independientes Σ|v|²X=−T,
+sin pares D. Dos fuentes bilineares ausentes, ninguna W≥3 por gauge.
+Root locks descartados 6, Cartan left8, raíces rank5; 3 U1 incluyendo Y.
+Rangos masa E6 D1 U0 L0 por completación única, Cartan R único272,
+11 cubos, Q0 up cuártico, E cuártico+quíntico con Gram L=R,
+cortes7/3, coeficientes D4 reales no nulos. Det6×6 E único.
+Up rango2 y down rango2 máximo all-order, Q0 sin down. VEVs en nota.
+C combinación bC≥10 split SUSY, ≥12 completo; Kaplunovsky, rho≥4
+Δmin4.328/8.729, no un lazo con |δ|≤1 para pares propios.
+[Nota](OPUS-A23-WILSON-B-VACIO.md). No vacío SM, no derivación4D.
+
 ## 2026-12-18 UTC 09:07 · A21: cuantización de Y, mínimo exacto
 
 main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 9c9b399,

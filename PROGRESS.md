@@ -6,6 +6,21 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## A23 Wilson-B: D/F de todo grado y masas físicas
+
+**18 diciembre UTC, 10:07.** Modelo de línea Wilson B (no R1155):
+272 campos; 14 VEV independientes (tabla en nota), Σ|v|²X=−TrX,
+sin pares de raíz; sólo dos fuentes gauge bilineares sin masa.
+D canónico + F perturbativo a todos los órdenes. Rango U1 original13
+pero SM×SU2² ocultos×U1² extra: dos locks Cartan sobreviven.
+Masas exactas (E,D,U,L) rangos 6,1,0,0; 18/4/1/8 pares restantes.
+272 momentos derechos únicos; físicamente no nulos 11 cubos,
+cuártico up Q0, cuártico y quíntico E, Gram L=R y cortes≥7/3.
+Yukawa up máximo2, down máximo2, Q0 sin down a todo grado.
+C=αY^-1−α2^-1−2α3^-1/3: bC≥10 incluso masas SUSY separadas,
+Δ≥4.328 para αcuerda≤1/4 y escala Kaplunovsky (completos ≥8.729),
+no cabe Δ≤1 con pares propios. [Prueba](agents/dot/OPUS-A23-WILSON-B-VACIO.md).
+
 ## A21: hipercarga entera y obstrucción del nivel uno
 
 **18 diciembre UTC, 09:07.** Para z=Y+T3+tC/3 íntegro sobre

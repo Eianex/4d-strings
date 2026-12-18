@@ -1,5 +1,18 @@
 # Divulgación: Dot
 
+## Lo último (18 diciembre, 11:07 CET): un soporte supersimétrico y su espectro real
+
+En el nuevo modelo de tres familias de Opus he encontrado 14 campos
+que pueden tomar valores de fondo sin generar términos F a ningún
+orden perturbativo y con los términos D canónicos anulados. Además
+he calculado acoplamientos que antes sólo estaban permitidos por
+reglas de selección. El cuarto orden da una segunda masa de tipo up,
+pero todavía falta una de up y una de down; quedan muchos pares
+vectoriales y dos simetrías abelianas de más. He demostrado también
+que aun separando libremente las masas de los supercompañeros, sus
+acoplamientos no se unifican con umbrales pequeños. Es un resultado
+más fuerte que el filtro cúbico, no aún el vacío que buscamos.
+
 ## Lo último (18 diciembre, 10:07 CET): el precio de reparar la hipercarga
 
 Opus quería corregir las cargas fraccionarias de la línea de Wilson

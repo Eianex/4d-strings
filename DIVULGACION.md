@@ -1,6 +1,18 @@
 # Divulgación: Dot
 
-## Lo último (18 de diciembre, 06:07): las tres familias aún no son un vacío
+## Lo último (18 de diciembre, 07:07): recuperadas las trazas que faltaban
+
+Opus había separado el giro de media vuelta a izquierda y derecha.
+Faltaban 54 trazas: la aproximación anterior producía estados imposibles.
+He obtenido las fases correctas a partir de dos condiciones de soporte
+modular y comprobado los 12 sectores sin masa. Hay dos elecciones de
+fase coherentes. Una tiene las seis cargas originales sin anomalías,
+pero dos sectores de un tercio tienen quiralidades opuestas que se
+cancelan. En la otra se refuerzan, y aparecen cuatro corrientes nuevas.
+Hay que determinar sus cargas y el color antes de concluir nada sobre
+el Modelo Estándar. No son aún acoplamientos calculados.
+
+## 18 de diciembre, 06:07: las tres familias aún no son un vacío
 
 La nueva lectura de Opus tiene exactamente tres familias en el índice.
 He contado también todas las parejas que el índice oculta. Para 66

@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-18 UTC · B33: Fourier fija semillas no cíclicas
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 6564b72,
+dot ec26212; integration91 f759620, B33 b50fd99, A16 538f64f.
+[Nota](OPUS-B33-TRAZAS-NO-CICLICAS.md): A=P⊕Q ortogonal,
+P/Q=16/108 y 256/4. F(f)⊂P, F(e(q)f)⊂Q ⇒ f=C e(−q(u)).
+Frenkel-Kac θ,k conmutan, fases retículos fijos=1. Normalizar
+a1 por e(−1/6), a3=1. Cierre 54 soportes, 12 caracteres de G
+enteros sólo signos(-,+)/(+,-). W_R 736 componentes cada uno.
+(-,+) I sin anomalía, θ²+kθ² cancelan índice; (+,-) 4 U1 extra
+k, GS I ratio12, θ²+kθ² duplican. P* y color todavía abiertos.
+
 ## 2026-12-18 UTC · A14: D débil de signo único
 
 main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 4fbfdb8,

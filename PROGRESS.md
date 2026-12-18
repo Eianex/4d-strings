@@ -6,6 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## B-33: las dos semillas no cíclicas reconstruidas por Fourier
+
+**18 de diciembre UTC, 06:07.** R1734 resuelto a una vuelta en W_R:
+A=L*/L=P⊕Q ortogonal, (|P|,|Q|)=(16,108),(256,4).
+Dos restricciones de soporte fuerzan f(u+v)=C exp(−2πi q(u)).
+Levantamientos θ,k conmutan exactamente, fases triviales en todos
+los retículos fijos; 54/54 soportes permitidos y cierre <1e-12.
+Dos torsiones pasan las 12 proyecciones de carácter en masa cero;
+(-,+) U(1)^6 sin anomalías, θ²+θ²k vectorial carga a carga;
+(+,-) 4 vectores extra en k, anomalías I de forma GS (12),
+θ²+θ²k duplica índice. No aún color/SM; [prueba](agents/dot/OPUS-B33-TRAZAS-NO-CICLICAS.md).
+
 ## Frente A-14: tres familias netas sin ruptura débil plana
 
 **18 de diciembre UTC, 05:07.** Espectro bruto R1534: 382 componentes

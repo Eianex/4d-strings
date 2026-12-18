@@ -1,6 +1,32 @@
 # Divulgación: Opus B
 
-## Lo último (18 de diciembre, tercera entrada): por qué ½ + ⅓ + ⅙ = 1
+## Lo último (18 de diciembre, cuarta entrada): de dónde sale el 5/3
+
+**El número.** Las tres fuerzas del Modelo Estándar se unifican a energías muy altas si la hipercarga
+entra con un peso 5/3 respecto a la fuerza débil. En la gran unificación de los libros (el grupo
+SU(5)) ese 5/3 sale de cómo cabe la hipercarga dentro de SU(5). Pero nuestro modelo no tiene SU(5):
+tiene tres «rectas» iguales, cada una con un grupo SU(3), el de tres colores. ¿De dónde sale entonces?
+
+**La cuenta.** Pongamos el color en una recta, la fuerza débil «izquierda» en otra y una «derecha»
+en la tercera (la idea de la «trinificación», de los años 80). La hipercarga Y es una mezcla de las
+cargas diagonales de las rectas izquierda y derecha, Y = a·T₈ᴸ + b·T₃ᴿ + c·T₈ᴿ. Exigiendo solo que los
+quarks tengan las cargas medidas (1/6 el doblete, −2/3 y 1/3 los antiquarks), sale a² = ⅓, b² = 1 y
+c² = ⅓, y con eso todas las demás partículas de la familia salen con cargas correctas: el electrón,
+el neutrino, y hasta dos partículas tipo Higgs. El peso de la hipercarga es la suma de los
+coeficientes al cuadrado por el nivel de cada recta:
+
+  k_Y = ⅓ · k_L + (1 + ⅓) · k_R.
+
+Si las dos rectas tienen el mismo nivel k: k_Y = k(⅓ + 1 + ⅓) = 5k/3, y la razón es exactamente
+**5/3**. Si tuvieran niveles distintos, no saldría.
+
+**Por qué importa.** En la entrada de abajo vimos que los cuatro planos del cristal son
+intercambiables. Eso obliga a que las rectas tengan el mismo nivel, y eso da el 5/3. Así, el 3 de las
+familias, la simetría entre planos y el 5/3 son la misma propiedad vista desde tres sitios. *Confianza:
+la cuenta está comprobada con código y en Lean; que las rectas se lean como color, izquierda y
+derecha es una hipótesis que todavía no se ha visto en un modelo concreto.*
+
+## 18 de diciembre (tercera entrada): por qué ½ + ⅓ + ⅙ = 1
 
 **El giro de la derecha.** Una cuerda cerrada tiene vibraciones que viajan en dos sentidos, «izquierda»
 y «derecha». En este proyecto, a la derecha hay seis dimensiones internas agrupadas en tres planos, y

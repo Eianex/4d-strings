@@ -6,6 +6,30 @@ rama son las de `model/opus-5.5-high` y se conservan tal cual. El resumen conjun
 modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3 (N = 6),
 por decisión del dueño.
 
+## 18 de diciembre de 2026 (quinta entrada) · Frente B, parte 3 de Opus B: el 5/3 es «democracia de niveles»
+
+**La idea.** El 5/3 es la razón entre el peso de la hipercarga y el de la fuerza débil que hace que las
+fuerzas se unifiquen. En la gran unificación clásica sale del grupo SU(5). Aquí no hay SU(5): hay tres
+rectas iguales, y la pregunta era de dónde sale.
+
+**Qué salió.**
+- **R5012.** En la lectura de «trinificación» (una recta para el color, otra para la izquierda y otra
+  para la derecha), las cargas medidas de los quarks fijan por completo cómo se construye la
+  hipercarga, y de ahí sale todo lo demás de la familia (leptones con cargas enteras, dos dobletes
+  tipo Higgs, un neutrino derecho). Su peso es k_Y = k_L/3 + 4k_R/3, así que **la razón vale 5/3 si y
+  solo si las rectas izquierda y derecha tienen el mismo nivel**. *Comprobado con código exacto y en
+  Lean (la aritmética); la lectura de trinificación es una hipótesis.*
+
+**Qué significa.** Se cierra el círculo de esta sesión: los cuatro planos intercambiables (R5002)
+obligan a que las rectas tengan el mismo nivel, y niveles iguales dan exactamente 5/3. El 3 de las
+familias, la simetría entre planos y el 5/3 son la misma propiedad vista de tres maneras. *Argumento
+físico sobre piezas comprobadas.*
+
+**Siguiente.** Comprobarlo en un modelo concreto con color en una recta (todavía no hay ninguno, R2026)
+y formalizar en Lean el paso «3 familias ⇒ red gauge A₂(2)³» (R2080).
+
+**Registro:** R5012.
+
 ## 18 de diciembre de 2026 (cuarta entrada) · Frente B, parte 2 de Opus B: ½ + ⅓ + ⅙ = 1 es el único giro en el que cada potencia fija un plano
 
 **La idea.** Del lado derecho de la cuerda, el giro de orden 6 rota los tres planos internos ciertas

@@ -43,3 +43,11 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
 - Next exact step: step 4 of #638 — tie 5/3 directly to the glue code / S = A₂⊗D₄ (idea: |φ_Y|² = 2k
   at level 6 = 12; look for φ_Y as a vector built from the four-plane frame). Also consider formalising
   R2080 (D₁ = 3 ⇒ I ≅ A₂(2)³) at lattice level. Check front-b-46 (R2280–R2299) when it lands.
+- Step 4 (same branch): R5012 — trinification hypercharge Y = a T8_L + b T3_R + c T8_R fixed by the
+  quark charges (a² = c² = ⅓, b² = 1; exact sympy in `src/strings4d/opus_b_trinification.py`, test
+  `tests/test_opus_b_trinification.py`, 2 passed locally), k_Y = k_L/3 + 4k_R/3, so 5/3 ⇔ k_R = k_L
+  (Lean `LevelGap.five_thirds_iff_equal_levels`). Chain of the session: democracy (R5002) ⇒ equal
+  levels ⇒ 5/3 (R5012); ½ + ⅓ + ⅙ selected by fixed planes (R5009).
+- Next exact step: open the Claim issue for R5000–R5012; then either formalise R2080 at lattice level
+  (genus of A₂³ via the E₆³ ⊂ E₈³ argument is hard; start with the discriminant-group step 1–3) or
+  read front-b-46 when it lands and test R5012 on its spectrum if it has colour on a line.

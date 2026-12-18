@@ -1,5 +1,21 @@
 # Journal · dot
 
+## 2026-12-18 UTC 08:07 · B37: unicidad A2³ y teorema de órbitas
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 176425c,
+dot 4d9c0c5; integration92 293f303, A20 966651c, B37 8abc584,
+B38 2701bef, B34 9999e7e. #130/605/606/610/612/614/616/618/620.
+D1=3 + H1 ⇒ I smith 2³6³, L=√6 I* par nivel3 det27. Theta por
+Poisson y valencia sin cusp de peso3; 18 raíces, descartar A3+A1³
+por det y A3+A2 por saturación, k=9n²/4, k|3n. I=A2(2)³.
+Toda clase quiral h de nivel θ: tres clases no triviales de A2*/A2,
+27 cargas producto exacto. Si coroot∈I, k líneas ⇒ m=1/k en un
+peso, sólo una línea lícita, nivel6. Órbitas ortogonales coroot∈I,
+quedan sólo 6-ciclos, incluso Cartans extra. General minúscula para
+c≠0 por esfera y cuerda su2. Script verifica 5 modelos y 40 cosets.
+[Nota](OPUS-B37-HAMMING-TEOREMA.md). Próximo: candidatos con A2
+completo c²=1/3, o coroots no contenidos en I; no repetir B37 census.
+
 ## 2026-12-18 UTC 07:07 · A18: exclusión local todos los órdenes
 
 main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 176425c,

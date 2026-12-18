@@ -6,6 +6,20 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## B37: teorema universal del retículo Hamming 3³
+
+**18 diciembre UTC, 08:07.** H1 y D₁=3 ⇒ det I=1728, Smith
+(2,2,2,6,6,6); L=√6 I* par de rango6 nivel3 det27. Su theta
+es la de A2³ (no hay formas cusp de peso3 nivel3 carácter −3).
+18 raíces: A3+A1³ imposible por det; A3+A2 rango5 imposible
+por saturación y k|3n, k=9n²/4. Luego I=A2(2)³ siempre, no sólo
+las cinco redes censadas, y toda clase quiral θ de nivel ajustado
+es Hamming 3³. Coroot en I exige raíz de una línea, c²=1/3:
+si mueve k>1, un peso tiene 1/k no entero. Órbitas ortogonales
+sólo sobreviven con longitud6, aun con Cartans extra. Minúscula
+para cualquier raíz con proyección no nula por cuerda su2 y esfera.
+5 modelos, 40 cosets quirales, exactos; [prueba](agents/dot/OPUS-B37-HAMMING-TEOREMA.md).
+
 ## A18: obstrucción flipped local a todos los órdenes
 
 **18 diciembre UTC, 07:07.** Sin asumir ausencia de cancelaciones:

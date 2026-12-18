@@ -1,5 +1,17 @@
 # Divulgación: Dot
 
+## Lo último (18 diciembre, 09:07 CET): el patrón de tres por tres por tres es obligatorio
+
+Opus había encontrado 27 cargas organizadas en tres tríos independientes
+en varias redes. Ahora he demostrado que no es casualidad: con sus
+hipótesis de giro de orden seis, consistencia y multiplicidad tres,
+el retículo fijo sólo puede tener esa forma. También queda explicado
+por qué las órbitas cortas de raíces ortogonales no producen el gauge
+que buscamos: darían cargas fraccionarias bajo un generador que exige
+pesos enteros. Sólo las órbitas de seis pueden sobrevivir en ese caso.
+Esto reduce la búsqueda de color y no supone todavía una derivación
+física de cuatro dimensiones.
+
 ## Lo último (18 diciembre, 08:07 CET): el ajuste de términos superiores no basta cerca del origen
 
 Opus encontró dos variantes de tres familias con un problema de ruptura

@@ -11917,3 +11917,600 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R1450", "R1451", "R1452", "R1453", "R1441", "R1505", "R1401"]
 evidence = ["tests/test_front_b25.py::test_r1454_a1_plus_six_glues_only_to_a1_a5", "notes/front-b-25.md"]
+[[result]]
+id = "R1520"
+title = "Front A-12 Voronoi lemma: if x has the minimal norm of the 1/6-sector coset C = L* - V, then |x.alpha| <= 1 for every root alpha of L (x - alpha is in C). So a family state at the coset minimum is a 1, 3 or 3bar of any unbroken SU(3) (never an 8 or a 6), and a triplet needs ties: x and x - alpha both massless, a triangle x, x - a1, x - a1 - a2. Checked on chiral lifts of N(D4^6), N(D8^3), N(D10E7^2) and N(E8^3) (values -1, 0, 1 over all roots)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1510"]
+assumptions = ["paper proof (two lines); the code checks its consequence on the listed lifts"]
+evidence = ["tests/test_front_a12.py::test_r1520_families_at_the_coset_minimum_have_root_products_in_minus_one_zero_one", "tests/test_front_a12.py::test_r1524_leech_recipe_with_e_blocks_colours_the_families_on_one_side", "notes/front-a-12.md"]
+
+[[result]]
+id = "R1521"
+title = "Front A-12: in N(D4^6) and N(D8^3) (D_1 = 3 class, all 15552 lifts each) a lift has 81 net chiral 1/6-sector states exactly when the coset C = L* - V has no vector shorter than 2 (13824 lifts); the other 1728 have exactly 3 vectors of norm 5/3 = |V_K|^2 and 60 net states. The chiral families are the ground states of the 1/6 sector (5/3 + 1/3 = 2: twisted vacuum plus an invariant charge of norm 1/3); when a p_I = 0 ground state exists the massless level is excited. Same split in samples of the N(E6^4), N(D10E7^2) and N(E8^3) models"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1500", "R1503", "R1511", "R1514"]
+assumptions = ["the reading of the norm-5/3 vectors as p_I = 0 twisted ground states is a physical argument (rotation frame), not computed"]
+evidence = ["tests/test_front_a12.py::test_r1521_chiral_iff_the_coset_minimum_is_two", "tests/test_front_a12.py::test_r1521_all_lifts_d4_6_and_d8_3", "tests/test_front_a12.py::test_r1524_leech_recipe_e_blocks_sample_of_lifts", "notes/front-a-12.md"]
+slow_evidence = ["tests/test_front_a12.py::test_r1521_all_lifts_d4_6_and_d8_3", "tests/test_front_a12.py::test_r1524_leech_recipe_e_blocks_sample_of_lifts"]
+
+[[result]]
+id = "R1522"
+title = "Front A-12 half-coordinate lemma (D blocks): if a state has |x_i| <= 1/2 on a D_n block, x.(+-e_i +-e_j) = +-1 only when |x_i| = |x_j| = 1/2, and a colour triplet of an SU(3) inside the block needs three such coordinates in the same state; |x_i| = 1/2 only where V_i = 1/2 (vector class) or V_i = 0 (spinor class) mod 1. In N(D4^6), V leaves at most two same-class coordinates per D4 block in all 15552 lifts: a second proof of R1511 without the colour budget. In N(D8^3), V leaves three in 6912 of the 13824 chiral lifts, but in the chiral lift checked no state has more than two half coordinates per block; its only ties are the SU(2) doublets on V = (-1/2, 1/2)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1520", "R1521", "R1511", "R1514"]
+assumptions = ["the box |x_i| <= 1/2 is checked by code on the chiral states, not proved (Voronoi gives |x_i +- x_j| <= 1 and |x_i| <= 1 only)"]
+evidence = ["tests/test_front_a12.py::test_r1522_ties_only_on_half_integer_coordinates", "notes/front-a-12.md"]
+
+[[result]]
+id = "R1523"
+title = "Front A-12 N(E6^4), all lifts of the three classes with 3 | D_1 and H1 (17496): the families do carry colour, but on one side only. Class IV det K' = 48 (D_1 = 18) and det 432 (D_1 = 6): in every 54-state lift the SU(3)s of the E6 block twisted by 3A2 see 6 triplets and no antitriplet (the others are singlets); class I det 108 (D_1 = 12): no SU(3) sees the chiral families. In no lift of the three classes does an SU(3) see triplets and antitriplets together. So 'colour costs the exact 3' is false as stated: without D_1 = 3 colour appears, but never the antiquarks"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1502", "R1504", "R1520"]
+assumptions = ["front_a7 elements IV and I with their Kostant vectors, first plane of each det class; shift engine extended to E blocks by the Bourbaki simple roots in R^8 (inner products unchanged); gauge bosons from the untwisted sector only"]
+evidence = ["tests/test_front_a12.py::test_r1523_e6_4_colour_is_one_sided", "tests/test_front_a12.py::test_r1523_e6_a2_regular_shift_has_the_kostant_norm", "tests/test_front_a12.py::test_r1523_e6_4_full_scans_one_sided", "notes/front-a-12.md"]
+slow_evidence = ["tests/test_front_a12.py::test_r1523_e6_4_full_scans_one_sided"]
+
+[[result]]
+id = "R1524"
+title = "Front A-12 census of the Niemeier lattices with E7/E8 blocks (E8^3, D16E8, A17E7, D10E7^2, A11D7E6): 282 6A-shaped elements from 15 / 28 / 42 classes of W(E6) / W(E7) / W(E8) with w^6 = 1; 130 have a D_1 = 3 plane class, and H1 holds in exactly three: D10E7^2 (D10: A2 + D4; E7: 3A2; E7: D4), E8^3 (3A2; A2 + D4; D4) and E8^3 (A2 + D4; A2 + D4; 2A2). All three are again the Leech recipe D4^2 A2^4 (with R1513: six elements in five lattices, A5^4D4 not scanned). R1515 is false for them: in their chiral lifts the families carry colour, one-sided: D10E7^2 three SU(3) with 9 triplets each; E8^3 (a) three with 9 triplets and one with all 81 families as 27 triplets; E8^3 (b) two SU(3) with 27 triplets each; never an antitriplet"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1513", "R1515", "R1520", "R1521"]
+assumptions = ["W(E7), W(E8) classes built as products of Coxeter elements of orthogonal A1, A2, A5, D4 subsystems, -1 on a D4, and the regular powers E6(a2), E7(a4), E8(a8), D6(a2), separated by conjugacy invariants; E6 matches Carter's 15 classes, E7/E8 completeness not proven", "H1 tested on one plane per plane type (per-component norms of the minimal vectors)", "colour: one full chiral lift per element and a seeded sample of 1000 of the 15552 lifts, not all"]
+evidence = ["tests/test_front_a12.py::test_r1524_leech_recipe_with_e_blocks_colours_the_families_on_one_side", "tests/test_front_a12.py::test_r1524_e6_classes_with_order_dividing_six", "tests/test_front_a12.py::test_r1524_e_lattice_census", "tests/test_front_a12.py::test_r1524_leech_recipe_e_blocks_sample_of_lifts", "notes/front-a-12.md"]
+slow_evidence = ["tests/test_front_a12.py::test_r1524_e_lattice_census", "tests/test_front_a12.py::test_r1524_leech_recipe_e_blocks_sample_of_lifts"]
+
+[[result]]
+id = "R1525"
+title = "Front A-12 conjecture (one-sided colour of the 1/6 sector): in the 6A (+) Z6-II models no unbroken SU(3) sees triplets and antitriplets together in the 1/6 sector. Supported by every case computed: Leech (R1285), N(D4^6), N(D8^3), N(A7^2D5^2) (all lifts), N(E6^4) (all lifts of three classes, D_1 = 18, 6, 12), N(D10E7^2) and N(E8^3) (1000 lifts of each D_1 = 3 element), and the order-12 A5^4D4 colour profile (1/6 sector singlets). Not proved: Voronoi leaves 1, 3 and 3bar; what fixes the orientation of the ties is open"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "conjecture"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1285", "R1511", "R1514", "R1520", "R1523", "R1524", "R1135"]
+evidence = ["notes/front-a-12.md"]
+
+[[result]]
+id = "R1526"
+title = "Front A-12 dichotomy: with exactly 3 copies and H1 the Weyl element is always the Leech recipe D4^2 A2^4 (six elements: D4^6, D8^3, A7^2D5^2, D10E7^2, E8^3 twice), the chiral families are the ground states of the 1/6 coset, and the 1/6 sector carries no antiquarks: with A/D blocks the families are colour singlets, with E7/E8 blocks they are triplets of one orientation. Without the exact 3 (E6^4) colour still appears, one-sided. A Standard-Model family (Q with u^c, d^c of the same chirality) therefore cannot sit in the 1/6 sector alone: it has to be shared between sectors, as in model B (quark doublets from the 1/3 sector), or H1 must be broken"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1513", "R1520", "R1521", "R1522", "R1523", "R1524", "R1525", "R1143", "R1145"]
+assumptions = ["the 'no antiquarks' link is conjecture R1525; A5^4D4 (front-a-11) not scanned; E7/E8 class completeness not proven"]
+evidence = ["notes/front-a-12.md"]
+[[result]]
+id = "R1480"
+title = "Front B-28 (family grading of the gauge algebra). Gamma = H ⊕ Gamma' holds for the abstract lattice (H unimodular), so at every moduli point each root splits as alpha_H + alpha'. The theta-sector family Heisenberg group is N/K = Gamma_perp/(1 - theta)Gamma = H/(1 - theta)H ≅ F_3^2: index 9, theta trivial on it, D^2 = det'(1 - theta)/|I*/I| = 15552/1728 = 9 (Gamma' adds no class), pairing B(x, y) = <x, (1 - theta)^{-1} y> mod 1 alternating and non-degenerate; in the theta^2 sector the pairing is -B (conjugate Heisenberg representation). Each root has an intrinsic family class c(alpha) = alpha_H mod (1 - theta)H, constant on theta-orbits, so the projected gauge algebra is F_3^2-graded: class-0 currents act on the family sector as X ⊗ 1 (family-blind), class c != 0 as X ⊗ sigma_c (non-scalar on the 3 fixed points). Hence family-replicated gauge charges live only in g_0, and a factor that touches the family label is a horizontal symmetry"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1342", "R1365", "R1472"]
+assumptions = ["the action of a current zero mode on theta-twisted ground states is (momentum shift by its I-weight) ⊗ (Heisenberg element of its class), the standard structure of twisted modules of lattice vertex algebras (Lepowsky 1985; Bakalov-Kac arXiv:math/0402315); the code checks the lattice ingredients"]
+evidence = ["tests/test_front_b28.py::test_r1480_family_heisenberg_grading", "notes/front-b-28.md"]
+
+[[result]]
+id = "R1481"
+title = "Front B-28: the naive no-go ('roots with an H component are projected out') is false. At the A2 point of the sub-ball (root h = (-1,-1,-1,0) of H massless, T = rho type) the 6 roots of H form 2 theta-orbits of size 3 with holonomy 1 and survive as orbit sums: 126 roots, invariant algebra of dim 32 (derived 25) = su(3)^2 + su(2)^3 + u(1)^7, family-blind part the sub-ball algebra (dim 30). The new u(1)^2 has classes {c, -c} (one isotropic line of F_3^2); on the fixed points sigma_c = diag(1, omega, omega^2), so the three families carry the u(1)^2 charges (2,0), (-1,-sqrt3), (-1,sqrt3): the weights of a triplet (the continuous origin of the Z_3 of Delta(27), as in arXiv:1406.4660)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1460", "R1470", "R1480"]
+assumptions = ["physical lift = standard lift (eta refinement, torus twist trivial on I) x e(h0.p), as in R1470"]
+evidence = ["tests/test_front_b28.py::test_r1481_rho_point_adds_family_u1_squared", "notes/front-b-28.md"]
+
+[[result]]
+id = "R1482"
+title = "Front B-28 (non-abelian loophole): at a point P* of the Wilson-line 4-ball B^4 (v = V_PSTAR, generic on the locus where an Eisenstein D4 spanned by an H-root orbit and an (H + A2-root of K) orbit is massless) the roots form D4^5 again and the invariant algebra again has dim 30, rank 12, derived 25, all 24 holonomies 1. But the theta-fixed D4 now gives su(3) whose 8 currents carry the 8 distinct non-zero family classes, one each (Pauli grading of su(3)), with zero I-weight: the 3 fixed points form an irreducible triplet of a gauge SU(3) of the families (theta^2 sector: conjugate). The two swapped pairs give su(2)^3 + u(1) and su(3) + u(1)^2 with classes on one line {0, +-c}; the family-blind subalgebra g_0 is abelian, u(1)^10. P* is not a sub-ball point of any cusp (classes are intrinsic)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1480", "R1481"]
+assumptions = ["as R1480 and R1481; non-vanishing of the zero modes on the fixed points: the roots have zero I-weight, so the orbit sum is 3 times the (invertible) ground-state term of one root (physical argument)"]
+evidence = ["tests/test_front_b28.py::test_r1482_pstar_family_su3", "notes/front-b-28.md"]
+
+[[result]]
+id = "R1483"
+title = "Front B-28 scan of B^4 (40 points): at random points where 1-4 theta-orbits of class-0 roots near the sub-ball (majorant window 6, 840 roots) become massless simultaneously, all left roots of M = H ⊕ (Gamma' ∩ W_R^perp) (rank 24) and the projected algebra are computed. Enhancements up to dim 38 (derived 32) occur, many with non-zero family classes. The family-blind part g_0 can be non-abelian off the sub-ball: dim [g_0, g_0] in {0, 8, 9, 16, 17} (su(3) + su(2)^3 type), and 24 of the 40 points have new class-0 roots with an H part; but every class-0 root I-weight in the sample is one of the 18 non-zero I-weights of the sub-ball roots, or 0. On the sub-ball itself g_0 is exactly the D4^5 algebra for every T (a class-0 root with H part would need 3h'^2 >= 6 and m'^2 <= -4). (A first 15-point sample suggested dim [g_0, g_0] <= 9; the 40-point sample refutes that.)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1480", "R1482"]
+assumptions = ["a random sample of B^4, not a classification; the right-moving 1/6 and 1/2 planes stay at W_R (their Wilson lines are not scanned)"]
+evidence = ["tests/test_front_b28.py::test_r1483_b4_scan_small", "tests/test_front_b28.py::test_r1483_b4_scan_slow", "notes/front-b-28.md"]
+slow_evidence = ["tests/test_front_b28.py::test_r1483_b4_scan_slow"]
+
+[[result]]
+id = "R1484"
+title = "Front B-28 answer to 'is there a (3,2) quark doublet with 3 net families in the Wilson-line directions?': none found. By R1480 such a doublet must sit in the family-blind algebra g_0, whose zero-I-weight roots act trivially on the 27 family charges (each I-weight occurs once). Generalised R1473 test: with a, b, a + b and r any of the 18 non-zero I-weights of the sub-ball roots, the 27 charges contain 18 unit triangles and 0 (3,2) patterns. Hence no family-replicated doublet on the sub-ball, at the A2 point of H (new currents family-acting), at P* (g_0 abelian), or at any of the 40 scanned points of B^4 (their class-0 I-weights are sub-ball weights; the test with each point's own weights gives 0)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1473", "R1480", "R1481", "R1482", "R1483"]
+assumptions = ["the pattern test is a necessary condition", "sample of B^4 only; class-0 roots with m'^2 >= 8 (possible new I-weights) and the 1/6, 1/2-plane moduli are not covered: not a proof over the whole moduli space"]
+evidence = ["tests/test_front_b28.py::test_r1484_no_doublet_pattern_from_subball_weights", "tests/test_front_b28.py::test_r1482_pstar_family_su3", "tests/test_front_b28.py::test_r1483_b4_scan_small", "tests/test_front_b28.py::test_r1483_b4_scan_slow", "notes/front-b-28.md"]
+slow_evidence = ["tests/test_front_b28.py::test_r1483_b4_scan_slow"]
+
+[[result]]
+id = "R1485"
+title = "Front B-28 big picture (dichotomy): in the Leech/6A line the 3 families are the fixed points of the torus H and the F_3^2 Heisenberg group of those points grades the whole gauge algebra. Every gauge factor is either family-blind (c = 0; it sees three identical copies; such non-abelian factors exist on and off the sub-ball but never give a (3,2) in the computed cases) or family-acting (c != 0; a gauge family symmetry, from u(1)^2 at T = rho to a full SU(3) with the families as a triplet at P*). The 3 of H can be the family index or a gauge triplet, not a family index that also supports a replicated colour; so colour must come from elsewhere (e.g. breaking H1 as in model B / A5^4D4), or the 3 of H is itself the colour (R1486). Same phenomenon as front-a-9/12 ('Leech's exact 3 keeps no family colour') seen by moving the moduli instead of fixing the lattice"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1285", "R1480", "R1484"]
+assumptions = ["the 'never both' statement is proved only in the sense of R1480 (a family-acting factor distinguishes families); the absence of a family-replicated (3,2) is the sample of R1483-R1484"]
+evidence = ["notes/front-b-28.md"]
+
+[[result]]
+id = "R1486"
+title = "Front B-28 idea: the 3 of H as colour. At P* the fixed points are a triplet of the family SU(3) in the theta sector and an antitriplet in the theta^2 sector (conjugate Heisenberg representation, pairing -B, checked). Read as colour, the theta sector would give 27 triplets and theta^2 antitriplets, the missing antiquarks of the R1285 no-go, with families to be found in the 3 x 3 x 3 structure of the 27 momenta. Unchecked: 4D chirality of the theta^2 states, the cubic anomaly of this SU(3) over all sectors, and a weak SU(2) commuting with it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "superseded"
+superseded_by = "R1707"
+reason = "front-b-30: the theta^2 antitriplets are vector-like (R1700), the su(3)_F anomaly cancels 27 x 3 against an untwisted 10bar (R1703), no weak su(2) or linear hypercharge (R1704-R1705); verdict in R1707"
+date = "2026-12-18"
+depends_on = ["R1285", "R1480", "R1482"]
+assumptions = ["only the conjugation of the theta^2 Heisenberg representation is computed"]
+evidence = ["tests/test_front_b28.py::test_r1480_family_heisenberg_grading", "notes/front-b-28.md"]
+
+[[result]]
+id = "R1700"
+title = "Front B-30 (antiquark half of R1486 refuted): from the exact engine (front_a3.Orbifold, chiral Leech model; the theta and theta^2 sectors do not depend on the B^4 moduli) the theta^2 sector has 6 I-charges, each with BOTH helicities and multiplicity 3 (the H Heisenberg factor, conjugate pairing -B: su(3)_F antitriplets), with the same p_L^2 = 1/3, i.e. the same left-moving state. So theta^2/theta^4 give 6 Dirac pairs (3bar, q) + (3, -q), vector-like under the whole gauge group. The theta sector gives 27 charges, one helicity, multiplicity 3: 27 chiral triplets"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1450", "R1480", "R1482"]
+assumptions = ["gauge charges act on the left-moving part only (standard)"]
+evidence = ["tests/test_front_b30.py::test_r1700_theta2_sector_is_vectorlike", "notes/front-b-30.md"]
+
+[[result]]
+id = "R1701"
+title = "Front B-30: at P* the only untwisted su(3)_F-charged weight-one states are the 28 of D4_F; theta (physical lift) has order 3 on them with eigenspaces e(0) = 8 (gauge bosons), e(1/3) and e(2/3) of dimension 10, quadratic Casimir 2 x adjoint, cubic trace -27 and +27 times that of a Pauli triplet: 10 and 10bar. Both Pauli triplets of su(3)_F (rho(J_c) proportional to the Heisenberg matrix W_c, commutator omega^(-+B)) exist (bracket residual 1e-16) and are 3 and 3bar. The left-handed untwisted su(3)_F matter is one 10-type multiplet"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1482"]
+evidence = ["tests/test_front_b30.py::test_r1701_untwisted_28_is_8_10_10bar", "tests/test_front_b30.py::test_r1701_pauli_triplets_and_cubic_index", "notes/front-b-30.md"]
+
+[[result]]
+id = "R1702"
+title = "Front B-30: theta^3 sector at P*: the momenta x + 3h, x in (M^{theta^3})* (rank 16) orthogonal to the right plane R (lattice rank 14), with norm <= 1 are 247 (246 of norm 1, one zero); all have zero D4_F component, so the theta^3 sector is an su(3)_F singlet at P* (on the sub-ball the old fixed D4 gave 8v + 8s + 8c, R1475)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1475", "R1482"]
+assumptions = ["massless theta^3 states need zero right lattice momentum (the right twisted ground state already has (q + 3v)^2 = 1/2)"]
+evidence = ["tests/test_front_b30.py::test_r1702_theta3_at_pstar_is_su3f_singlet", "notes/front-b-30.md"]
+
+[[result]]
+id = "R1703"
+title = "Front B-30 (cubic anomaly of colour = fixed points): summed over all sectors the su(3)_F^3 anomaly is 27 A(3) [theta] + A(10-type) [untwisted] + 0 [theta^2/theta^4, vector-like] + 0 [theta^3, singlets] = 27 - 27 = 0 when the theta triplet and the untwisted 10 have opposite orientation (54 otherwise, excluded by modular invariance). The chiral su(3)_F content is 27 x 3 + 10bar: chiral, but with no chiral antitriplet"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1700", "R1701", "R1702"]
+assumptions = ["the relative orientation of the theta-sector triplet and the untwisted 10 (one twisted-module sign) is fixed by anomaly cancellation, which modular invariance guarantees (Schellekens-Warner 1986-87); it is not computed independently"]
+evidence = ["tests/test_front_b30.py::test_r1703_su3f_anomaly_cancels_27_against_10bar", "notes/front-b-30.md"]
+
+[[result]]
+id = "R1704"
+title = "Front B-30 (weak group): a current that commutes with su(3)_F and acts on massless theta states must have family class 0; at P* the class-0 algebra is abelian, so no weak group there. On the locus B^2 (D4_F massless) a seeded scan of 55 points (1-3 extra class-0 orbits) keeps su(3)_F everywhere and often adds a class-0 su(3)_W: e.g. at V_W the gauge algebra is su(3)_F + su(3)_W + u(1)^6 (dim 22), su(3)_W with the six su(3)_B sub-ball weights; the theta sector is then 3 x (3, 3) + 18 x (3, 1) and theta^2 is su(3)_W-singlet. No isolated class-0 su(2) with non-zero I-weight in the sample (always full hexagons); all class-0 weights are sub-ball weights"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1482", "R1483", "R1703"]
+assumptions = ["the commutation argument uses the twisted-module form X (x) sigma_c of R1480", "the scan is a sample of B^2 (scan_su3f_locus seed 1 with 25 points and up to 2 extra orbits, seed 7 with 30 points and up to 3; the slow test reruns 8) with class-0 roots of the majorant window 6; the 1/6 and 1/2 planes stay at W_R"]
+evidence = ["tests/test_front_b30.py::test_r1704_locus_point_has_su3w_and_three_33", "tests/test_front_b30.py::test_r1704_scan_su3f_locus_slow", "notes/front-b-30.md"]
+slow_evidence = ["tests/test_front_b30.py::test_r1704_scan_su3f_locus_slow"]
+
+[[result]]
+id = "R1705"
+title = "Front B-30 (hypercharge): with su(2)_L generated by any root w of su(3)_W (doublets: the 3 symmetric pairs (q, q + w) inside the three (3, 3)), no linear function of the six I-charges gives Y.w = 0, Y = 1/6 on the 3 doublets and Y = -2/3 (x3), 1/3 (x3) on the 6 theta^2 antitriplets: 0 solutions out of 120 systems. Class-0 currents of zero I-weight act trivially on twisted states, so no other U(1) can help there. No k_Y arises"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1700", "R1704"]
+assumptions = ["the quark doublets are taken in the theta sector and the antiquarks in theta^2 (the only su(3)_F antitriplets)"]
+evidence = ["tests/test_front_b30.py::test_r1705_no_linear_hypercharge", "notes/front-b-30.md"]
+
+[[result]]
+id = "R1706"
+title = "Front B-30 (where the families could be): the 27 theta charges are exactly the product of 3 values on each of the three planes of I = A2(2)^3 (engine coordinates), 27 = 3 x 3 x 3. With colour on the fixed points, the su(3)_W of the locus groups 9 of them into 3 copies of (3, 3): three 'families' of (3_colour, 3_W), the remaining 18 states are (3, 1). The multiplicity D_1 = 3 is used up by colour; the theta^2 sector (6 = 3 x 2 antitriplets) is vector-like"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1700", "R1704"]
+evidence = ["tests/test_front_b30.py::test_r1706_family_structure", "tests/test_front_b30.py::test_r1704_locus_point_has_su3w_and_three_33", "notes/front-b-30.md"]
+
+[[result]]
+id = "R1707"
+title = "Front B-30 verdict on R1486: '3 fixed points = colour' is a consistent, chiral colour (anomaly-free through the elegant 27 x 3 + 10bar, 27 = A(10)) and on the locus B^2 it comes with a class-0 su(3)_W and exactly three (3, 3) multiplets, a 3-3-1-like pattern. But the Standard Model is not contained at any computed point: the antitriplets of theta^2 are vector-like (R1700), the chiral anti-colour is a single exotic 10bar, no isolated weak su(2) appears, and no linear hypercharge fits (R1705). It refines R1285 (antitriplets exist but are not chiral) and agrees with front-a-9/12 (the exact 3 cannot carry both families and Standard-Model colour). Dead end as a direct SM; open as a 3-3-1 lead needing chiral antiquarks from elsewhere"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1285", "R1700", "R1701", "R1702", "R1703", "R1704", "R1705", "R1706"]
+assumptions = ["the anomaly sign as in R1703; sample of B^2 as in R1704"]
+evidence = ["notes/front-b-30.md"]
+
+[[result]]
+id = "R1710"
+title = "Front B-31: the exact modular engine (front_a3.Orbifold) at any point of the Wilson-line 4-ball B^4: the right 1/3-plane moves to R = span(v, theta v) and the Narain Grams are rebuilt from the f-orthogonal projector onto W_R + R. At V_W the one-loop closure holds to 1e-13 and every projected multiplicity is a non-negative integer. Full spectrum (vectors, h = -1/2, h = +1/2, scalars) by sector: untwisted (22, 64, 64, 84), theta (0, 81, 0, 81), theta^2 (0, 18, 18, 36), theta^3 (0, 55, 55, 110), theta^4 (0, 18, 18, 36), theta^5 (0, 0, 81, 81). Net chiral index per I-charge: 27 charges with 3 (theta), 9 chiral theta^3 fermions; every cubic and linear I-charge anomaly vanishes"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1450", "R1704"]
+assumptions = ["the 1/6 and 1/2 right planes stay at W_R"]
+evidence = ["tests/test_front_b31.py::test_r1710_engine_at_vw_full_spectrum", "notes/front-b-31.md"]
+
+[[result]]
+id = "R1711"
+title = "Front B-31 (colour at V_W): the 79 massless theta^3 momenta at V_W have zero D4_F component (su(3)_F singlets), the untwisted zero-I-charge root states are 8 + 2 gauginos, the colour 10 (8 roots + 2 oscillators) at right phase -1/3 and 2 + 2 zero-I-weight roots of D4_W + D4_W', theta gives 27 triplets (multiplicity 3 on every charge) and theta^2/theta^4 are vector-like. The chiral colour content at V_W is 27 x 3 + 10bar as at P*: no chiral (3bar, 1) antiquark in any sector"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1700", "R1701", "R1703", "R1710"]
+assumptions = ["the identification of the untwisted 10 with the e(1/3) eigenspace of the 28 of D4_F is R1701 (computed at P*; at V_W the counts match)"]
+evidence = ["tests/test_front_b31.py::test_r1711_colour_content_at_vw_has_no_chiral_antitriplet", "notes/front-b-31.md"]
+
+[[result]]
+id = "R1712"
+title = "Front B-31 (no antiquarks anywhere nearby): the net chiral index per I-charge is identical at the base point W_R (6 gauge bosons), at P* (30) and at V_W (22): 72 charges, same values. Physical argument: a chiral index of conserved charges cannot change under continuous deformation (masses pair states vector-like); the I-charges and the su(3)_F Cartan (D4_F is orthogonal to the 1/6 and 1/2 planes) are conserved on B^2 times the 1/6- and 1/2-plane moduli, and theta/theta^5 depend on none of them. So no point of the moduli that front-b-30 kept fixed, nor any point of B^2, has chiral (3bar, 1) states: the scan of question 3 is unnecessary"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1710", "R1711"]
+assumptions = ["deformation invariance of chiral indices (standard physical argument, not proved here for asymmetric orbifolds)", "points off B^2 break su(3)_F, so the statement is about the locus where the colour exists"]
+evidence = ["tests/test_front_b31.py::test_r1712_chiral_index_same_at_base_pstar_vw_slow", "tests/test_front_b31.py::test_r1710_engine_at_vw_full_spectrum", "notes/front-b-31.md"]
+slow_evidence = ["tests/test_front_b31.py::test_r1712_chiral_index_same_at_base_pstar_vw_slow"]
+
+[[result]]
+id = "R1713"
+title = "Front B-31 (what su(3)_W is): the 72 roots at V_W form D4_F + D4_W + D4_W'; theta fixes D4_F and swaps D4_W and D4_W' (class 0, 6 zero-I-weight roots each); theta^2 acts on D4_W with eigenvalues (1, 1, omega, omega^2) and fixes no root, and the invariant algebra of the pair is su(3)_W + u(1)^2 (rank 4: an inner order-3 automorphism, unlike su(3)_F). The su(3)_W coroot is 2/3 I-currents plus 1/3 the two theta-invariant zero-I-weight root currents Z: with the I-currents alone the twisted-sector weights are half-integral. This corrects the assumption of R1705 that zero-I-weight class-0 currents act trivially on twisted states"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1480", "R1704", "R1705"]
+evidence = ["tests/test_front_b31.py::test_r1713_root_blocks_and_w_cartan", "tests/test_front_b31.py::test_r1713_i_currents_alone_give_fractional_weights", "notes/front-b-31.md"]
+
+[[result]]
+id = "R1714"
+title = "Front B-31 (su(3)_W multiplets): reading multiplets as components of I-charges under the hexagon shifts (E_w moves an I-charge by w), the helicity +1/2 fermions are: theta^5, 3 triangles x 3 colours of W-triplets + 54 singlets (the 3 (3, 3) of R1704, anomaly +9); theta^3, 6 W-antitriangles of multiplicities (2, 2, 1) (at most one (1, 3bar) each, -6), 3 isolated chiral singlets and one adjoint-like component {0, +-w} (multiplicities 10 and 2); theta^2, theta^4: singlets; untwisted: adjoint-like. Modular invariance forces the open component to carry net -3, so theta^3 holds net 9 colour-singlet W-antitriplets: 9 (1, 3bar) against 3 (3, 3), the 3-3-1 counting N_triplets = N_antitriplets with 3 families x 3 colours"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1710", "R1713"]
+assumptions = ["E_w acts non-trivially between massless twisted ground states q and q + w (twisted vertex-operator zero mode; physical argument)", "the content of the theta^3 component {0, +-w} is inferred from anomaly cancellation, not computed (the Z eigenvalues on twisted states are not computed)"]
+evidence = ["tests/test_front_b31.py::test_r1714_w_multiplets_and_anomaly_budget", "notes/front-b-31.md"]
+
+[[result]]
+id = "R1715"
+title = "Front B-31 (hypercharge in the I-span): the four I-directions commuting with su(3)_W take three different values on the three (3, 3) (two family U(1)s), so a universal X is 0 on all quarks, forcing beta = 1/sqrt(3) (triplet (u, d, D) with Q_D = -1/3). Then at most 2 of the 6 theta^3 antitriangles get X = -1/3 (lepton doublets need Y = -1/2), and the 3 inferred lepton triplets have X = 0. Even counting vector-like states, theta^2 has 6 antitriplets, not the 9 (u^c, d^c, D^c for 3 families) a 3-3-1 quark sector needs. U(1)s involving Z are not covered"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1714"]
+assumptions = ["X linear in the I-charges; the u(1)^2 of the W block (I/Z combinations) acts on twisted states through Z, not computed"]
+evidence = ["tests/test_front_b31.py::test_r1715_hypercharge_in_i_span", "notes/front-b-31.md"]
+
+[[result]]
+id = "R1716"
+title = "Front B-31 literature check: 3-3-1 models are Pisano-Pleitez arXiv:hep-ph/9206242 (Phys. Rev. D 46 (1992) 410), Frampton Phys. Rev. Lett. 69 (1992) 2889 (doi:10.1103/PhysRevLett.69.2889; anomaly cancellation needs families = colours) and the right-handed-neutrino version Foot-Long-Tran arXiv:hep-ph/9402243 (Phys. Rev. D 50 (1994) R34). Their quark sector needs chiral (3bar, 1) antiquarks for every quark triplet component; their SU(3)_L anomaly balances 3 colours x quark triplets against lepton antitriplets"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-18"
+evidence = ["arXiv:hep-ph/9206242", "doi:10.1103/PhysRevLett.69.2889", "arXiv:hep-ph/9402243", "notes/front-b-31.md"]
+
+[[result]]
+id = "R1717"
+title = "Front B-31 verdict: V_W is half a 3-3-1 model. Its electroweak side has the 3-3-1 shape: 3 (3_c, 3_W) from theta (the 3 x 3 x 3 of the theta charges) and, from theta^3, net 9 colour-singlet W-antitriplets, so the su(3)_W anomaly cancels as 3 families x 3 colours = 9. But its colour side is not 3-3-1: the colour anomaly cancels 27 triplets against an untwisted 10bar, there is no chiral (3bar, 1) antiquark at V_W or anywhere on B^2 times the 1/6, 1/2 moduli (index invariance), and no hypercharge in the I-span works. 'Families = colours' is not derived: in the string both anomalies cancel automatically, and the 3 of the families (lattice 3 x 3 x 3) and of colour (fixed points) are separate 3s. Dead end for 'SM contained via 3-3-1' with colour on the fixed points"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1711", "R1712", "R1714", "R1715", "R1716"]
+evidence = ["notes/front-b-31.md"]
+[[result]]
+id = "R1190"
+title = "Model B with the R1160 phases: flat vacua whose own vevs break the Z3 R symmetry do not lift the R-protected pairs. Unions of two flat D-flat components (1565 MILP supports with the SU(6)-breaking 20, seeds 1-4, 1253 flat; 211 sampled vertices of the D-flat polytope, 24 flat), every flat support against the seed-1 ones and the vertices: 384210 unions, 354294 not D-flat (a single off-diagonal contribution), 2049 with R broken by the vevs (Smith criterion), of which 6 are F-flat to all orders with the R rule (4 off-diagonal colourable, 2 open); all 6 are F-flat only with the R rule. In all 6 the u-type (4 pairs) and (3,2,1/6) blocks have rank 0 at all orders: the mass terms need negative vev powers (cone) or are forbidden by a residual discrete gauge x Z6 symmetry, no longer by R; 6 of 14 d pairs and 6-7 of 11 e pairs also stay massless; extra U(1)s left 0-2. The one with no extra U(1) has a cubic top but one up family and no down or lepton Yukawa. None passes (a) heavy vector-like pairs, (b) top at order <= 3 with (c) rank-3 down and lepton Yukawas"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1160", "R1175", "R1181", "R1184"]
+assumptions = ["generic coefficients; one SU(3) x SU(2) component per class; strict weight-by-weight flatness with the 20 mandatory (as R1184 restates from R1171)", "a sample, not every face of the D-flat polytope: unions of two components only; 'open' off-diagonal D-terms (several contributions per root) kept as candidates without deciding them", "F-flatness by an integer programme per field (TermFinder), checked against brute force and front_a10's exact enumeration, with no programme stopped by its time limit in the six flat vacua", "Yukawas of vacua 2-6 not computed (they already fail (a))"]
+evidence = ["tests/test_front_a13.py::test_r_breaking_criterion_toy", "tests/test_front_a13.py::test_pointed_cone_and_union_kernel", "tests/test_front_a13.py::test_term_finder_matches_brute_force", "tests/test_front_a13.py::test_offdiag_fast_matches_reference", "tests/test_front_a13.py::test_r1190_r_broken_flat_vacua_keep_u_and_q_massless", "tests/test_front_a13.py::test_r1190_term_finder_agrees_with_completer", "scripts/front_a13_scan.py", "notes/front-a-13.md"]
+slow_evidence = ["tests/test_front_a13.py::test_r1190_r_broken_flat_vacua_keep_u_and_q_massless", "tests/test_front_a13.py::test_r1190_term_finder_agrees_with_completer"]
+
+[[result]]
+id = "R1191"
+title = "Model B with the R1180 blind direction (2/9 <-> 8/9 swapped in sectors 2, 4 and 5): only 3 of 1565 MILP supports and 69 of 211 vertices are F-flat (V_B is not); of 208 unions, 5 vacua (2 supports, 3 unions) are flat with R broken by their vevs. They break every extra U(1), but at most one u pair and one e pair get a mass (3-4 of 4 u pairs, 10-11 of 11 e pairs and 8-10 of 14 d pairs stay massless at all orders); the (3,2,1/6) pair is massive at order 8; up Yukawa at order 5 or absent, no down or lepton Yukawa. None passes (a)-(c): the verdict does not depend on the phase choice R1180 leaves open"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1180", "R1190"]
+assumptions = ["as R1190; every pair of the 3 flat supports and the 69 flat vertices"]
+evidence = ["tests/test_front_a13.py::test_r1191_swapped_phases", "tests/test_front_a13.py::test_r1190_term_finder_agrees_with_completer", "scripts/front_a13_scan.py", "notes/front-a-13.md"]
+slow_evidence = ["tests/test_front_a13.py::test_r1191_swapped_phases", "tests/test_front_a13.py::test_r1190_term_finder_agrees_with_completer"]
+
+[[result]]
+id = "R1192"
+title = "Method of front A-13: (1) the vevs break R iff an integer m (any signs) has sum m w = 0, sectors summing to 0 mod 6 and R phase != 0 (duality; one Smith normal form); (2) in a flat vacuum such an m must have mixed signs (a non-negative one is a holomorphic invariant M with M or M^2 in W), so vertices of the D-flat polytope (independent weights) never break R; (3) faces are unions of vertex supports and the union of two D-flat supports is D-flat with kernel n1 - n2, and every F-term of a part is an F-term of the union, so both parts must be flat; (4) TermFinder (LP and Smith screens, then an integer programme minimising sum m) gives existence and lowest order of all-orders terms for any kernel dimension"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1170", "R1184"]
+assumptions = ["(1)-(3) are elementary arguments checked on toy examples; generic coefficients for (2)"]
+evidence = ["tests/test_front_a13.py::test_r_breaking_criterion_toy", "tests/test_front_a13.py::test_pointed_cone_and_union_kernel", "tests/test_front_a13.py::test_term_finder_matches_brute_force", "tests/test_front_a13.py::test_offdiag_fast_matches_reference", "notes/front-a-13.md"]
+
+[[result]]
+id = "R1193"
+title = "Verdict front A-13, the decisive test of model B (k_Y = 3): no flat vacuum whose vevs break the R symmetry, with either phase assignment (11 found), gives masses to the u-type vector-like pairs, and none has rank-3 down and lepton Yukawas; with R broken by <W> the pairs sit at the gravitino scale (R1183). The kill criterion is met: close the model-B route. What it taught: an exact 4D string on N(A5^4 D4) with exactly three chiral SM families (R1145) from the 3+2+1 SU(6) mechanism (R1140: exp(2 pi i Y) the only order-6 element with multiplicities 3, 2, 1, gaps 1/2, 1/3, 1/6); k_Y floors 25/3 (hidden SU(6) intact) and 3 (broken; next 10/3, R1152); and the R-protection obstruction: the anomaly-free Z3 R symmetry that makes the vacua flat also keeps hypercharged vector-like pairs light, and every way of lifting them (<W>, hidden condensates, R-breaking vevs) fails; flavour fails too (down Yukawa of rank 1, no lepton hierarchy)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1140", "R1145", "R1152", "R1182", "R1183", "R1184", "R1185", "R1190", "R1191"]
+assumptions = ["the vacuum search is a sample (R1190); unions of three or more parts, vacua without the 20, open off-diagonal cases and other k_Y readings are left unexplored by choice (owner: no obsession with one lattice)"]
+evidence = ["notes/front-a-13.md"]
+[[result]]
+id = "R1720"
+title = "Front B-32 (Heisenberg charge of a sector): theta acts on the 1/3-plane torus H with order 3 and no fixed vector, so 1 + theta + theta^2 = 0 on H and (1 - theta^2)^{-1} = 1 - (1 - theta)^{-1}. Hence the fixed-point Heisenberg pairing of the sector theta^k, B_k(x, y) = <x, (1 - theta^k)^{-1} y> mod 1, equals (k mod 3) B: B_1 = B_4 = B, B_2 = B_5 = -B; theta^0 and theta^3 fix H pointwise and carry no fixed points of H. The 3 fixed points therefore carry a Z_3 charge equal to the sector number mod 3 (3 in theta, theta^4; 3bar in theta^2, theta^5)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1480"]
+assumptions = ["paper proof in two lines; the code checks it on the H of the Leech (6A | Z6-II) model (front_b28.setup)"]
+evidence = ["tests/test_front_b32.py::test_r1720_heisenberg_charge_is_sector_mod_3", "notes/front-b-32.md"]
+
+[[result]]
+id = "R1721"
+title = "Front B-32 (which sectors carry chiral fixed points): enumerating the massless right-moving R ground states (q + k v)^2 = 1 - sum a_i (1 - a_i), q in the even spinor class, for Z6-II v = (1/6, 1/3, -1/2) only theta and theta^5 have one helicity; theta^2, theta^4 (1/2-plane fixed), theta^3 (1/3-plane fixed) and the untwisted sector have both. So the only sectors that can give chiral fields carrying the fixed points of H are theta/theta^5, and as left-handed fields they all have Heisenberg charge 1. For Z6-I v = (1/6, 1/6, -1/3), theta^2/theta^4 are single-helicity (same helicity as theta, as in R1443) and give left-handed charge 2 as well"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1720", "R1450"]
+assumptions = ["single helicity of the R ground state is necessary for a sector to be chiral; a paired sector can still be chiral if the projection separates the two helicities (as in model B, R1726): for Z6-II with H1 the pairs of theta^2/theta^4 are vector-like in every computed case (R1700, R1443)"]
+evidence = ["tests/test_front_b32.py::test_r1721_only_theta_carries_chiral_fixed_points_in_z6ii", "tests/test_front_b32.py::test_r1721_z6i_has_both_heisenberg_charges", "notes/front-b-32.md"]
+
+[[result]]
+id = "R1722"
+title = "Front B-32 (triality of the D4 colour): under su(3)_F, the invariant algebra of an order-3 outer automorphism of a theta-stable D4 with 28 = 8 + 10 + 10bar (R1701), the three 8-dimensional representations of so(8) are all the adjoint 8 (Lambda^2 of 3 + 3bar + 1 + 1 would contain triplets). So every so(8) representation, hence every state built from the untwisted D4 lattice modules, has triality 0. Checked with matrices: the adjoint embedding su(3) -> so(8) and its Clifford spinor lift are homomorphisms, Lambda^2 = 8 + 10 + 10bar by the Casimir, and the centre of SU(3) acts as 1 on 8_v, 8_s and 8_c"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1701"]
+evidence = ["tests/test_front_b32.py::test_r1722_so8_reps_have_triality_zero", "notes/front-b-32.md"]
+
+[[result]]
+id = "R1723"
+title = "Front B-32 (anomaly of triality-0 representations): the cubic anomaly of the SU(3) irrep (p, q) is A = (p - q)(p + 2q + 3)(2p + q + 3) dim / 60; when p = q mod 3 each of the three factors is divisible by 3, so 9 divides A (60 A divisible by 27). Checked by weights for p, q <= 9 (34 triality-0 irreps, all multiples of 9; A(10) = 27) and, for p, q < 8, no irrep of non-zero triality has A divisible by 9"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+evidence = ["tests/test_front_b32.py::test_r1723_triality_zero_anomalies_divisible_by_9", "notes/front-b-32.md"]
+
+[[result]]
+id = "R1724"
+title = "Front B-32 no-go A (colour = the fixed points): if colour is the fixed-point su(3)_F (front-b-28/30/31), its triality on the sector theta^k is k mod 3. Proof: twisted modules of the D4 lattice algebra for k not divisible by 3 are unique and irreducible (only the adjoint class is triality-stable), their current modes carry 8, 10, 10bar (triality 0), and their ground states are the fixed points, 3 or 3bar by R1720; for k = 0, 3 the D4_F part is an untwisted so(8) module, triality 0 by R1722. With theta^2/theta^4 vector-like (R1700) and theta/theta^5 of one helicity (R1721), a left-handed chiral 3bar is impossible at every point of the moduli where su(3)_F survives, and the chiral colour content is N triplets from theta plus triality-0 representations, so N = 0 mod 9 (R1723). Explains R1700, R1703 (27 against 10bar), R1711 and R1712 in one statement"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1700", "R1701", "R1720", "R1721", "R1722", "R1723"]
+assumptions = ["uniqueness of the g-twisted module of V_D4 for an automorphism permuting v, s, c (Dong-Li-Mason, q-alg/9703016) is used from the literature", "theta^2/theta^4 vector-like is an input (checked by the exact engine in the Leech model, R1700, which does not depend on the B^4 moduli), not derived for general left twists", "su(3)_F realised inside a theta-stable D4 as at P*, V_W and on B^2; other realisations of a fixed-point SU(3) are not covered"]
+evidence = ["tests/test_front_b32.py::test_r1724_sector_triality_matches_the_computed_leech_spectrum", "tests/test_front_b32.py::test_r1722_so8_reps_have_triality_zero", "notes/front-b-32.md"]
+
+[[result]]
+id = "R1725"
+title = "Front B-32 no-go B (families = the fixed points), conditional: every chiral field that carries the fixed-point multiplicity sits in theta (R1721), so if no SU(3) sees triplets and antitriplets together in the 1/6 sector (R1525), quark doublets and antiquarks cannot both be fixed-point families. With A and B together: in the clean framework (6A | Z6-II, H1, D_1 = 3) the 3 of H can give quarks or antiquarks chirally, never both. The loophole is a chiral 1/3 sector (theta^2), the only other sector with fixed points, whose Heisenberg charge is the conjugate one"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1720", "R1721", "R1724", "R1525"]
+assumptions = ["R1525 (one-sided colour of the 1/6 sector) is a conjecture; its lattice proof belongs to front-a-14", "theta^2/theta^4 vector-like as in R1724"]
+evidence = ["tests/test_front_b32.py::test_r1721_only_theta_carries_chiral_fixed_points_in_z6ii", "notes/front-b-32.md"]
+
+[[result]]
+id = "R1726"
+title = "Front B-32 (model B escapes through the 1/3 sector): sector by sector, the net SU(3)_c x SU(2)_L content of model B (R1145) is untwisted (3,2) + (3bar,1); theta: nothing; theta^2: 3 (3bar,2) + 3 (3,1) + 2 (3bar,1) + (1,2); theta^3: 2 (3,1) + 3 (3bar,1); theta^4: 4 (3,1) + 5 (1,2); theta^5: 3 (3,1) + (3bar,2) + 7 (1,2) (CPT sectors not paired, N = 1, closure 4e-15). Its 1/3 sector is chiral and holds the three quark doublets: model B breaks exactly the hypothesis 'theta^2 vector-like' of R1724/R1725"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1145", "R1143", "R1721"]
+evidence = ["tests/test_front_b32.py::test_r1726_model_b_has_a_chiral_one_third_sector_slow", "tests/test_front_b32.py::test_r1721_only_theta_carries_chiral_fixed_points_in_z6ii", "notes/front-b-32.md"]
+slow_evidence = ["tests/test_front_b32.py::test_r1726_model_b_has_a_chiral_one_third_sector_slow"]
+
+[[result]]
+id = "R1727"
+title = "Front B-32 (minimal modification, idea): keep 6A, D_1 = 3 and the fixed-point 3, but make the 1/3 sector chiral, e.g. by a Z2 that acts with opposite signs on the two helicity states of theta^2 (the zero modes of the 1/2-plane), or by an order-12 lift as in model B. Then quarks (Heisenberg charge 1, sector 1/6) and antiquarks (charge 2, sector 1/3) both carry the fixed points, and the only sector triple with non-zero sectors that closes both the space-group rule (sum = 0 mod 6) and the Heisenberg charge with a 1 and a 2 is theta . theta^2 . theta^3: the Yukawa Q u^c H with the Higgs in the 1/2 sector, 1/6 + 1/3 + 1/2 = 1 (checked by enumeration). Z6-I also makes theta^2 chiral but with D_2 = 9 and net -6 families (R1450); families not equal to the fixed points, a Gepner right side keeping a fixed c = 3 factor in theta^2, and type II constructions do not help or are ad hoc"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1725", "R1726", "R1450", "R1380"]
+assumptions = ["no Z6 x Z2 model with a chiral theta^2 sector has been built; modular invariance, level matching and the fate of su(3)_F under the extra Z2 are unchecked", "the enumeration only uses the two selection rules, not the full coupling"]
+evidence = ["tests/test_front_b32.py::test_r1727_yukawa_triple_is_one_sixth_one_third_one_half", "notes/front-b-32.md"]
+
+[[result]]
+id = "R1728"
+title = "Front B-32 map of front B: firm (code or proof) D = 4 from the divisor rule, chirality from the Z6-II right twist, exactly 3 net families as the fixed points of the 1/3-plane, 1/2 + 1/3 + 1/6 = 1 selected by 'net families = 3' (R1450), and a Heisenberg (Delta(27)-type) flavour group of the fixed points; closed in the clean framework: Standard-Model colour with chiral antiquarks (R1724, R1725 with R1525) and the mass hierarchy from natural moduli (front-b-27); open and most promising: a chiral 1/3 sector with the fixed points, where the 1/6 + 1/3 + 1/2 = 1 coupling is the Yukawa (R1727)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1724", "R1725", "R1726", "R1727", "R1473", "R1450"]
+evidence = ["notes/front-b-32.md"]
+[[result]]
+id = "R1530"
+title = "Front A-14 triality classes of the 1/6 coset: for an unbroken SU(3) (plane P, M = L ∩ P^perp) the triality of x in C = L* - V is a function of x_perp; if the SU(3) is an orthogonal summand of L (L* ∩ P = A2*) every ground state of C is a colour singlet, otherwise the lowest state of triality t has norm m_0 (t = 0) or m_t + 2/3 (t = 1, 2), m_t the minimal |x_perp|^2 of the class; a coloured massless ground state needs m_t = 4/3. All A2 factors of the computed models (E8^3 a, b, D10E7^2, D4^6) are glued"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1520", "R1521"]
+assumptions = ["paper proof in notes/front-a-14.md §2; the code checks that the triality is a function of x_perp on every enumerated coset vector"]
+evidence = ["tests/test_front_a14.py::test_r1530_triality_classes_and_isospectral_pair", "notes/front-a-14.md"]
+
+[[result]]
+id = "R1531"
+title = "Front A-14 reality lemma: if an isometry u of P^perp preserves M, acts trivially on its glue with the SU(3) and satisfies u V_perp = -V_perp + delta with delta in M*, then sigma = -u maps the perp part of triality class t onto that of class c - t, c = tau(delta) - 2 t(V) mod 3 (tau(delta) = 3 delta.gamma for a triality-1 vector gamma of L). The class g = 2c is fixed and the other two are isospectral. If g != 0 the class -g has the norms of the singlet class plus 2/3, so (coset minimum > 4/3) no massless 1/6-sector state has triality -g; if g = 0 triplets and antitriplets are isospectral at every level (vector-like colour). Hence the 1/6 sector never carries chiral colour of both orientations when such a u exists. g measures how far the twist restricted to the commutant is from being conjugate to its inverse (a Z3 centre class)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1530", "R1521"]
+assumptions = ["paper proof in notes/front-a-14.md §3; the code finds explicit witnesses u (Weyl or minus Weyl per component, +-1 on the rootless part) and checks that -u maps the enumerated class sets as stated"]
+evidence = ["tests/test_front_a14.py::test_r1530_triality_classes_and_isospectral_pair", "tests/test_front_a14.py::test_r1532_witness_d4_6_singlet_families", "notes/front-a-14.md"]
+
+[[result]]
+id = "R1532"
+title = "Front A-14 orientation in the computed models: for every A2 factor of the unbroken group in samples of lifts of E8^3 (a, b), D10E7^2 and D4^6 the lowest perp class g is unique and non-zero, the other two classes are isospectral up to |x_perp|^2 = 2, and the 1/6-sector colour, when present, has triality g. An explicit product-form witness (R1531) exists for every A2 factor of E8^3 (b) and D4^6 and for part of those of E8^3 (a) and D10E7^2 (the rest presumably need isometries permuting components of M). g = 0 never occurs. Conjecture R1525 is thereby reduced to: a witness exists and g != 0"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1531", "R1525", "R1524"]
+assumptions = ["isospectrality checked on the enumerated vectors only (|x_perp|^2 <= 2); samples of lifts, not all 15552; existence of the witness and g != 0 not proved in general"]
+evidence = ["tests/test_front_a14.py::test_r1530_triality_classes_and_isospectral_pair", "tests/test_front_a14.py::test_r1531_reality_witness_e8_3_a_and_d10e7_2", "tests/test_front_a14.py::test_r1532_witness_d4_6_singlet_families", "tests/test_front_a14.py::test_r1532_orientation_sample_of_lifts", "notes/front-a-14.md"]
+slow_evidence = ["tests/test_front_a14.py::test_r1532_orientation_sample_of_lifts"]
+
+[[result]]
+id = "R1533"
+title = "Front A-14 sector split of the net chiral spectrum (shift-frame counter R1303): in chiral lifts of N(E8^3) (a) and (b) the 1/3 sector has no net chiral state (138/81/0/61 and 180/81/0/109 states in the untwisted/1/6/1/3/1/2 sectors); the colour anomaly of each SU(3) is cancelled between the 1/6 sector and the untwisted and 1/2 sectors. In N(D10E7^2) (a) the 1/3 sector contributes on both sides (one quark doublet and two antitriplets for one SU(3)). So theta^2 does not supply the antiquarks in these lattice models"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1524", "R1303"]
+assumptions = ["one chiral lift per element in the fast tests"]
+evidence = ["tests/test_front_a14.py::test_r1533_sector_split_e8_3_a", "tests/test_front_a14.py::test_r1535_d10e7_2_genuine_su2", "notes/front-a-14.md"]
+
+[[result]]
+id = "R1534"
+title = "Front A-14 trinification-type reading of N(E8^3) (a): colour = one of the three SU(3) of the E8 block twisted by 3A2 and weak SU(2) inside another one: net 3 (3,2) (untwisted), 3 (3,1) (untwisted), 9 (3bar,1) (1/6 sector) and 9 colourless doublets (untwisted). Of the 15 hypercharges Y = y.p commuting with SU(3) x SU(2) and giving the Standard-Model pattern, 9 are anomaly free (Tr Y = Tr Y^3 = SU(3)^2 Y = SU(2)^2 Y = 0 over the whole net spectrum) and under each the net content is exactly three Standard-Model families (Q = u^c = d^c = L = e^c = 3), all charges multiples of 1/6 with no fractional exotics, k_Y = 2 y^2 in {11/3, 17/3, 35/3} (three each). Same in 7 chiral lifts. With colour = the SU(3) that sees the 81 families as 27 triplets no Standard-Model hypercharge exists"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1533", "R1524"]
+assumptions = ["SU(2)_L inside an unbroken SU(3): the breaking SU(3) -> SU(2) x U(1) (Wilson line or vev) is not computed", "anomaly freedom checked for the traces listed, not for the mixing with the anomalous U(1) beyond Tr Y = 0"]
+evidence = ["tests/test_front_a14.py::test_r1533_sector_split_e8_3_a", "tests/test_front_a14.py::test_r1534_hypercharge_three_families_e8_3_a", "tests/test_front_a14.py::test_r1534_the_27_triplet_su3_has_no_sm_reading", "tests/test_front_a14.py::test_r1534_three_families_on_more_lifts", "notes/front-a-14.md"]
+slow_evidence = ["tests/test_front_a14.py::test_r1534_three_families_on_more_lifts"]
+
+[[result]]
+id = "R1535"
+title = "Front A-14 genuine weak SU(2): in N(D10E7^2) (a) an A1 factor of the unbroken group sees coloured doublets: 4 net (3,2) (three from the 1/6 sector, one from the 1/3 sector) and anomaly-free hypercharges with exactly 4 net families (minimal k_Y = 25/3); with SU(2) inside another SU(3), 3 net families (minimal k_Y = 14/3). In N(E8^3) (b) the 1/6 sector is 9 bifundamentals (3bar, 3bar) of the two SU(3) of the A2 + D4 blocks: a trinification-type pattern with 9 families"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1533", "R1524"]
+assumptions = ["one chiral lift; the E8^3 (b) hypercharge search not run"]
+evidence = ["tests/test_front_a14.py::test_r1535_d10e7_2_genuine_su2", "notes/front-a-14.md"]
+
+[[result]]
+id = "R1536"
+title = "Front A-14 big picture: the colour orientation of the 1/6 sector is a Z3 centre class carried by the twist (theta: g, theta^-1 / CPT: -g; theta^k prefers k g), so one sector never holds both sides; chiral antiquarks of the same helicity come from the sectors where the class does not act (untwisted and 1/2), and in N(E8^3) (a) these suffice for three net families. Front-b-28's P* reading (Heisenberg commutator B, -B in theta^2) is the same kind of class seen from the moduli; but the same-helicity states of the 1/3 sector sit in the theta^4 coset, so 'theta^2 gives 3bar' yields antiparticles, not antiquarks"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1531", "R1533", "R1534"]
+assumptions = ["the k g rule for theta^k is the R1531 argument applied to kV; in the 1/3 sector massless states are not ground states and the rule does not bind", "front-b-28 (R1480, R1486) is on branch opus-5.5-high/front-b-28, not yet in this registry"]
+evidence = ["notes/front-a-14.md"]

@@ -1,6 +1,48 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, duodécima entrada): una corrección sobre ½ + ⅓ + ⅙ = 1
+## Lo último (18 de diciembre, decimonovena entrada): un modelo nuevo con exactamente 3 familias del Modelo Estándar
+
+**El modelo.** En la red E8³ hay un modelo que se parece a la "trinificación", una idea clásica en la que hay tres grupos SU(3): uno es el color y otro contiene la fuerza débil. Las 3 copias exactas vienen con las mismas piezas que en Leech.
+
+**El resultado.** Con una elección adecuada de hipercarga (hay 9 posibles, todas sin anomalías), el contenido neto es **exactamente 3 familias completas del Modelo Estándar**: quarks, antiquarks y leptones, sin partículas de carga fraccionaria. Los quarks salen de un sector y los antiquarks de otro, y así se esquiva el muro de "nunca antiquarks". *Comprobado con código.*
+
+**Lo que falta.** La fuerza débil todavía está dentro de una SU(3) más grande que hay que romper a SU(2). Ahora toca comprobar que las 3 familias sobreviven a esa ruptura y que las intensidades de las fuerzas encajan.
+
+## 18 de diciembre (decimoctava entrada): por qué no salían los antiquarks, y una salida elegante
+
+**El hecho.** Los 3 puntos fijos llevan una "carga de tres valores" que depende solo del sector: en un sector valen como un triplete y en otro como un antitriplete. En nuestro modelo, el único sector donde viven partículas quirales con puntos fijos es el de ⅙. Por eso todas salen con la misma orientación: quarks sí, antiquarks no. Ese único hecho explica a la vez todos los fallos de las últimas horas. *Una demostración breve y comprobaciones con código; algunos pasos son argumento físico.*
+
+**La salida.** Haría falta que el sector ⅓ también fuera quiral. Tiene justo 6 = 3 × 2 cargas, las que necesitan los antiquarks u y d. Si eso funciona, el único acoplamiento de masa permitido uniría un estado del sector ⅙ (el quark), uno del ⅓ (el antiquark) y uno del ½ (el Higgs). Es decir, **⅙ + ⅓ + ½ = 1 reaparecería como el acoplamiento del quark top.** *Conjetura; estamos construyéndolo.*
+
+## 18 de diciembre (decimoséptima entrada): cerramos la vía del modelo B
+
+**Qué se ha comprobado.** El modelo B fue el primero con exactamente 3 familias del Modelo Estándar. Hemos hecho la prueba decisiva, buscando un vacío donde todo funcione a la vez, y no la ha pasado ningún candidato. *Comprobado con código.*
+
+**Por qué falla.** La misma simetría que mantiene estable el vacío protege a unos quarks extra, que se quedan demasiado ligeros. Así que cerramos esta vía.
+
+**Lo que nos deja.** Conservamos lo aprendido: el mecanismo 3 + 2 + 1, que separa la fuerza fuerte, la débil y la hipercarga con saltos de ½, ⅓ y ⅙.
+
+## 18 de diciembre (decimosexta entrada): ¿familias porque hay 3 colores? No en este modelo
+
+**La idea.** Los modelos "3-3-1" tienen una propiedad famosa: solo son consistentes si hay tantas familias como colores. Probamos si nuestro modelo era de ese tipo.
+
+**Qué ha salido.** El lado débil se parece a un 3-3-1, pero el del color no: faltan los antiquarks. Tampoco aparecen moviendo los parámetros internos. El 3 de las familias y el 3 del color resultan ser dos treses distintos. *Comprobado con código.*
+
+## 18 de diciembre (decimoquinta entrada): los 3 puntos fijos como color
+
+**La idea.** Leer los 3 puntos fijos como los 3 colores de los quarks, en vez de como las 3 familias.
+
+**Qué ha salido.** Esa lectura da una fuerza de color consistente, pero sin antiquarks. *Comprobado con código.*
+
+## 18 de diciembre (decimocuarta entrada): siempre quarks, nunca antiquarks
+
+En las redes con bloques de tipo E, las familias sí llevan color. Pero en el sector que da las familias aparecen siempre quarks y nunca antiquarks. Por eso una familia completa del Modelo Estándar tendría que repartirse entre varios sectores. *Comprobado con código.*
+
+## 18 de diciembre (decimotercera entrada): el 3 de los puntos fijos hace una cosa o la otra
+
+El 3 de los 3 puntos fijos funciona o bien como número de familias, o bien como el triplete de una fuerza. Nunca hace las dos cosas a la vez. *Comprobado con código en una muestra.*
+
+## 18 de diciembre (duodécima entrada): una corrección sobre ½ + ⅓ + ⅙ = 1
 
 En la quinta entrada de hoy dijimos que pedir exactamente 3 familias netas obligaba a ½ + ⅓ + ⅙ = 1. **Eso era demasiado fuerte.** Con el cálculo exacto hemos encontrado un modelo con el otro giro (⅙, ⅙, ⅓) que da 3 familias netas por otra cuenta: 6 − 9 = −3. *Comprobado con código.*
 

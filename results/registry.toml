@@ -614,3 +614,39 @@ depends_on = []
 claim_issue = 633
 assumptions = ["Fixed positive-helicity spectrum from the A29 inner example at 03266bc, supplied as input on this branch", "Four visible and two hidden resolved coordinates, proposed SU(6) x SU(2) extension, no uniqueness or nonzero correlator claimed"]
 evidence = ["tests/test_tri_cycle_charges.py::test_restricted_characters", "tests/test_tri_cycle_charges.py::test_mixed_cubic", "tests/test_tri_cycle_charges.py::test_isolated_mixed_texture", "notes/tri-cycle-cubic.md"]
+
+[[result]]
+id = "R2304"
+title = "The joint exterior-cube and mixed cubic restricts to the doublet modulo the broken gauge orbit when only the up eigenvalue vanishes"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2303"]
+claim_issue = 636
+assumptions = ["Two indicated holomorphic cubic tensors with a common mixed matrix, a nonzero untwisted coefficient and a diagonal SU(6) adjoint only", "Rank on the two light kernels, before a physical Higgs choice or kinetic normalization"]
+evidence = ["tests/test_tri_cycle_mixing.py::test_exterior_adjoint", "tests/test_tri_cycle_mixing.py::test_mass_and_light_projection", "tests/test_tri_cycle_mixing.py::test_symbolic_quotient", "notes/tri-cycle-mixing.md"]
+
+[[result]]
+id = "R2305"
+title = "All 120 original and 36 surviving mixed steps in the A29 order-three parent are unit root strings between complete three-copy spaces"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2303"]
+claim_issue = 640
+assumptions = ["Toral frame fd4364f and A29 engine 03266bc as external inputs. Original point and the specified deformation of #635", "Massless traces at tolerance 1e-8, closure below 1e-10. Exact checks on exported labels"]
+evidence = ["tests/test_tri_cycle_parent.py::test_new_coordinates_recover_old_fibres", "tests/test_tri_cycle_parent.py::test_parent_weight_graph", "tests/test_tri_cycle_parent.py::test_surviving_root_strings", "tests/test_tri_cycle_parent.py::test_boost_is_a_single_cartan_cut", "agents/astra/scripts/export_tri_cycle_parent.py", "notes/tri-cycle-mixing.md"]
+
+[[result]]
+id = "R2306"
+title = "The sequential projection inherits the invertible tree-level hypermultiplet gauge maps on the surviving mixed steps"
+owner = "astra"
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2304", "R2305"]
+claim_issue = 641
+assumptions = ["Unitary N=2 intermediate model with the standard two-derivative matter action and the same spin lift", "Sphere, untwisted insertions for the last order-two projection. No statement about odd sectors, electroweak breaking or measured masses"]
+evidence = ["notes/tri-cycle-mixing.md", "arXiv:1312.2684"]

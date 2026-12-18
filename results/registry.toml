@@ -14325,3 +14325,101 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R2040", "R2041", "R2042", "R2043", "R2044"]
 evidence = ["notes/front-b-42.md"]
+[[result]]
+id = "R2160"
+title = "Front A-26 hidden-centre lock in E8^3(a): for each of the three k_Y = 11/3 (and 35/3) hypercharges of the product reading (1, 2), phi_Y - (b_i + b_j)/2 lies in the gauge lattice (in K, integral on V) for exactly one pair (i, j) of the three hidden SU(2)s (each pair once), so Q + t/3 = T3_i + T3_j mod 1 for every string state: fractional <=> doublet of exactly one of the two; no other central element works; at 17/3 phi_Y is in the lattice"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2102", "R2101"]
+assumptions = ["shift-frame spectrum of the first chiral lift; central coweights of the hidden A_n factors only"]
+evidence = ["tests/test_front_a26.py::test_r2160_e8a_hidden_centre_lock", "tests/test_front_a26.py::test_r2160_coweights", "notes/front-a-26.md"]
+
+[[result]]
+id = "R2161"
+title = "Front A-26 hidden-centre lock in D10E7^2(a): the three k_Y = 14/3 hypercharges of reading (3, 4) that pass the front-a-20 breaking filter have phi_Y = b_6/2 mod the gauge lattice (one hidden SU(2)); the 28 fractional colourless states are exactly its 14 doublets. The 11/3 hypercharge of the same filter has 100 fractional states and no hidden central class, and its vevs break every hidden SU(2), leaving 76 massless fractionally charged states that are singlets of the unbroken hidden group"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2160", "R1905"]
+assumptions = ["minimal vev support returned by the front-a-20 MILP; massless chiral superfields of the exact engine"]
+evidence = ["tests/test_front_a26.py::test_r2165_d10_chain", "scripts/front_a26_chain.py", "notes/front-a-26.md"]
+slow_evidence = ["tests/test_front_a26.py::test_r2165_d10_chain"]
+
+[[result]]
+id = "R2162"
+title = "Front A-26 the hidden SU(2)s are IR free with superpartners: b = 6 - n/2 (N = 1) or 22/3 - n/3 (Weyl doublets only); the full massless spectrum gives 18 doublets to each hidden SU(2) of E8^3(a) (sum T = 9, b = -3) and 14 to SU(2)_6 of D10E7^2(a) (sum T = 7, b = -1); SUSY SU(2) confines only with n <= 6 doublets (n = 8, 10 conformal window, n >= 12 IR free)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2160", "R2161"]
+assumptions = ["one-loop coefficients; phases from Intriligator-Seiberg hep-th/9509066"]
+evidence = ["tests/test_front_a26.py::test_r2162_beta_and_phases", "tests/test_front_a26.py::test_r2162_hidden_doublet_counts", "scripts/front_a26_chain.py", "arXiv:hep-th/9509066", "notes/front-a-26.md"]
+slow_evidence = ["tests/test_front_a26.py::test_r2162_hidden_doublet_counts"]
+
+[[result]]
+id = "R2163"
+title = "Front A-26 one-loop confinement scale of a level-one hidden SU(2) (alpha_string^-1 = 24, M_s = 3.8e17 GeV): with superpartners 4.6e6 GeV (0 light doublets), 3e4 (2), 16 (4), 6e-5 (6); without, 4.5e8 (0), 3.5e3 (8), 9e-3 (12), 1e-7 (14); TeV-safe SUSY confinement needs <= 2 light doublets; all 14 doublets heavy at M_s/10 gives about 1e6 GeV"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2162"]
+assumptions = ["one loop, no thresholds; g_hidden = g_string at level one; M_s = 5.27e17 g_string"]
+evidence = ["tests/test_front_a26.py::test_r2163_lambda_table", "notes/front-a-26.md"]
+
+[[result]]
+id = "R2164"
+title = "Front A-26 literature: confining half-charged string states into integer-charged 'cryptons' (Ellis-Lopez-Nanopoulos, doi:10.1016/0370-2693(90)90893-B); phases of SUSY SU(2) (hep-th/9509066); heavy states bound by a weakly confining group form macroscopic 'quirks' (Kang-Luty, arXiv:0805.4642); no free fractional charge has been found (Perl-Lee-Loomba, doi:10.1146/annurev-nucl-121908-122035)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "literature"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2160"]
+assumptions = ["the papers were not read in full; records and content taken from bibliographic entries and citing papers"]
+evidence = ["doi:10.1016/0370-2693(90)90893-B", "arXiv:hep-th/9509066", "arXiv:0805.4642", "doi:10.1146/annurev-nucl-121908-122035", "notes/front-a-26.md"]
+
+[[result]]
+id = "R2165"
+title = "Front A-26 D10E7^2(a) at k_Y = 14/3: breaking passes (D + cubic F), the hidden SU(2)_6 survives the vevs, no free fractional state; cubic mass terms from the vev support give mass to 0 or 2 of its 14 doublets, so 12-14 stay light: no confinement with superpartners (b = 0 or -1); without them Lambda_h ~ 1e-2 to 1e-7 GeV (quirks)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2161", "R2162", "R2163", "R1905"]
+assumptions = ["cubic superpotential only, generic couplings, minimal vev support; higher-order mass terms not computed"]
+evidence = ["tests/test_front_a26.py::test_r2165_d10_chain", "scripts/front_a26_chain.py", "notes/front-a-26.md"]
+slow_evidence = ["tests/test_front_a26.py::test_r2165_d10_chain"]
+
+[[result]]
+id = "R2166"
+title = "Front A-26 couplings at k_Y = 14/3: with the vector-like content of D10E7^2(a) (E, D, U, L pairs and 14 half-charged hidden doublet pairs) the measured couplings allow k_Y <= 1.29 (SM) or <= 1.50 (MSSM); 14/3 needs superpartners plus one vector-like quark-doublet pair and three D pairs (k_Y <= 5.56; one Q and two D give only 4.35); D10E7^2(a) has no Q pair"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1865", "R1906", "R2165"]
+assumptions = ["one loop, thresholds |delta| <= 1, alpha_string <= 1/4 (core_sixtyfour.ky_interval)"]
+evidence = ["tests/test_front_a26.py::test_r2166_couplings_at_fourteen_thirds", "notes/front-a-26.md"]
+
+[[result]]
+id = "R2167"
+title = "Front A-26 conclusion: at level one the half-integer charges come with an exact hidden-centre lock (Q + t/3 = hidden Z2 charge mod 1), the analogue of the colour-triality lock, but the hidden SU(2)s carry 14-18 doublets and do not confine; first failing link: SM breaking for E8^3(a) (R1553), hidden confinement for D10E7^2(a) at 14/3 (then couplings and Yukawas, R1907); the 11/3 of D10E7^2(a) has no lock and free fractional charges"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2160", "R2161", "R2162", "R2165", "R2166", "R1553", "R1907"]
+assumptions = ["higher-order superpotential masses and larger vev supports not studied"]
+evidence = ["notes/front-a-26.md"]

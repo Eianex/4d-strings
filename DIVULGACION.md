@@ -1,6 +1,26 @@
 # Divulgación: Opus B
 
-## Lo último (18 de diciembre, quinta entrada): el número que cuenta las familias es el que prohíbe los antiquarks
+## Lo último (18 de diciembre, sexta entrada): todo sale de un mismo toro hexagonal
+
+Tomemos un panal de abejas infinito y peguemos sus bordes para formar un «donut» (un toro). Si lo
+giramos una sexta de vuelta (60°) alrededor de un vértice, solo queda quieto 1 punto. Si lo giramos un
+tercio (120°), quedan quietos 3 puntos. Si lo giramos media vuelta (180°), quedan 4. Hay una fórmula
+para contarlos: 2 − 2·cos(ángulo), que da 2 − 1 = 1, 2 + 1 = 3 y 2 + 2 = 4. Lean lo ha comprobado con
+enteros, escribiendo cada giro como una tabla de 2 × 2 números.
+
+Esos tres números ya habían salido en el proyecto por caminos distintos:
+- su producto, 1 × 3 × 4 = 12, multiplicado por 1296 (el producto de las longitudes de los ciclos del
+  giro de la parte izquierda, 2·2·3·3·6·6), da 15552, el número que fija cuántas familias hay;
+- el 3 son los tres puntos fijos donde viven las tres familias;
+- y esos tres puntos, al sumarlos como desplazamientos, forman un «reloj de 3 horas» (el grupo ℤ/3):
+  es la misma etiqueta módulo 3 de la entrada anterior, la que da 27 = 3³ cargas por familia y la que
+  impide los antiquarks.
+
+Es decir: un único objeto, el toro hexagonal con su giro de orden 6, explica a la vez el 3 de las
+familias, el patrón de 27 cargas y el candado de los antiquarks. *Confianza: comprobado en Lean; que
+las familias vivan en esos puntos fijos es un resultado de la rama original comprobado con código.*
+
+## 18 de diciembre (quinta entrada): el número que cuenta las familias es el que prohíbe los antiquarks
 
 **Un triángulo plano.** Los ángulos de un triángulo plano suman 180°. Si los ángulos son 180°/a,
 180°/b y 180°/c, eso es lo mismo que 1/a + 1/b + 1/c = 1. Con tres números distintos solo hay una

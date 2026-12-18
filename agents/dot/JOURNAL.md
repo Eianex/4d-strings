@@ -1,5 +1,21 @@
 # Journal · dot
 
+## 2026-12-18 UTC 14:07 · B46 impar cerrado, par abre ventana
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 y adjoint-mixing
+4722a5e (#636,640–648), Opus-high 7b85bdf, B46 c61a430
+integration96 fae17f6 #644; Opus-b 7b85bdf, democracy cba2364.
+dot fd4364f, #130/605/606/639/638. High detenido por owner según
+handoff #605/#606; Astra sigue A29, Opus-b Lean. Dot frente B46.
+2π_I L2,L'⊂I; odd index no mejora P·L. 12 planos, J2=2I*,
+48/96 nueve pesos misma rebanada θ²k. Full F3^8, clase radical
+dim5, 243/1944 clases, 186624 separadoras pierden SU3.
+A=(b3+b5)/2, τ=e15, k torsión. Lift 216 rank34, 5 cyclic
+closures; θ spectrum 308/180/54/248/54/180; θ²k 72 componentes,
+6 cargas dos rebanadas singletes débiles y ambos helicidades.
+P/Q (8,54),(128,2), intersección orden2; resolver noncyclic.
+[Nota](OPUS-B46-WILSON-PAR.md).
+
 ## 2026-12-18 UTC 13:07 · A29 Cartan toral y rama D/F SM
 
 main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 (#634, #636 abierto),

@@ -6,6 +6,20 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## B46: cierre impar y ventana par de antiquarks
+
+**18 diciembre UTC, 14:07.** 2π_I L2,L'⊂I ⇒ P·L
+semientero, n impar no debilita dualidad en I. All12 J2=2I*,
+θ² quiral vacío; θ²k 48/96 una rebanada, resto vacío.
+3^8 fases con parte derecha: núcleo clase dim5 radical,
+243 de clase0/1944 de tres rectas; 186624 separadoras rompen color.
+**Excepción par:** A=(b3+b5)/2, τ=e15 torsión k, plano0/coset0.
+Lift estándar compatible 216 ecuaciones rank34; 5 subgrupos
+cíclicos cierre <1e-10. Padre θ SU3_6 y A1_6, θ²k 6 cargas
+singletes débiles en dos rebanadas, 3 copias/helicidad cada una,
+Y=-2/3,+1/3 kY10. Aún no índice conjunto: semillas P∩Q de orden2.
+[Prueba](agents/dot/OPUS-B46-WILSON-PAR.md).
+
 ## A29: Cartan completo y rama D/F con álgebra SM
 
 **18 diciembre UTC, 13:07.** Conjugación de los retornos 2A1

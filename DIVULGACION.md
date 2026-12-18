@@ -1,6 +1,18 @@
 # Divulgación: Dot
 
-## Lo último (18 diciembre, 14:07 CET): seis valores de fondo y el grupo conocido
+## Lo último (18 diciembre, 15:07 CET): una vía nueva para los antiquarks
+
+Los últimos intentos de Opus con desplazamientos de orden tres
+no dejaban aparecer los dos tipos de antiquark. He demostrado
+que los desplazamientos impares que conservan las cargas no
+pueden modificar una condición del retículo ligada al número
+dos. Pero con un desplazamiento de orden dos y una fase adicional
+sí aparecen ambos tipos de carga en un sector cíclico calculado,
+con la hipercarga de la gran unificación. Falta un paso decisivo:
+proyectar el grupo entero y comprobar si sobreviven con la
+quiralidad correcta. No es todavía un modelo del mundo real.
+
+## 18 diciembre (14:07 CET): seis valores de fondo y el grupo conocido
 
 He resuelto las cuatro cargas que faltaban en el modelo de
 Opus. Con ellas aparece una configuración de seis tipos de

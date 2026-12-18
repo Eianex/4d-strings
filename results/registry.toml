@@ -11520,3 +11520,53 @@ date = "2026-12-18"
 depends_on = ["R1373", "R1374", "R1375", "R1357", "R1366"]
 assumptions = ["only the potentials of R1374/R1375 examined; the racetrack and non-supersymmetric alternatives are ideas to check"]
 evidence = ["tests/test_front_b23.py::test_r1372_family_ratio_is_an_algebraic_function_of_j", "tests/test_front_b23.py::test_r1374_condensate_minimum_stays_near_self_dual_region", "notes/front-b-23.md"]
+
+[[result]]
+id = "R1190"
+title = "Model B with the R1160 phases: flat vacua whose own vevs break the Z3 R symmetry do not lift the R-protected pairs. Unions of two flat D-flat components (1565 MILP supports with the SU(6)-breaking 20, seeds 1-4, 1253 flat; 211 sampled vertices of the D-flat polytope, 24 flat), every flat support against the seed-1 ones and the vertices: 384210 unions, 354294 not D-flat (a single off-diagonal contribution), 2049 with R broken by the vevs (Smith criterion), of which 6 are F-flat to all orders with the R rule (4 off-diagonal colourable, 2 open); all 6 are F-flat only with the R rule. In all 6 the u-type (4 pairs) and (3,2,1/6) blocks have rank 0 at all orders: the mass terms need negative vev powers (cone) or are forbidden by a residual discrete gauge x Z6 symmetry, no longer by R; 6 of 14 d pairs and 6-7 of 11 e pairs also stay massless; extra U(1)s left 0-2. The one with no extra U(1) has a cubic top but one up family and no down or lepton Yukawa. None passes (a) heavy vector-like pairs, (b) top at order <= 3 with (c) rank-3 down and lepton Yukawas"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1160", "R1175", "R1181", "R1184"]
+assumptions = ["generic coefficients; one SU(3) x SU(2) component per class; strict weight-by-weight flatness with the 20 mandatory (as R1184 restates from R1171)", "a sample, not every face of the D-flat polytope: unions of two components only; 'open' off-diagonal D-terms (several contributions per root) kept as candidates without deciding them", "F-flatness by an integer programme per field (TermFinder), checked against brute force and front_a10's exact enumeration, with no programme stopped by its time limit in the six flat vacua", "Yukawas of vacua 2-6 not computed (they already fail (a))"]
+evidence = ["tests/test_front_a13.py::test_r_breaking_criterion_toy", "tests/test_front_a13.py::test_pointed_cone_and_union_kernel", "tests/test_front_a13.py::test_term_finder_matches_brute_force", "tests/test_front_a13.py::test_offdiag_fast_matches_reference", "tests/test_front_a13.py::test_r1190_r_broken_flat_vacua_keep_u_and_q_massless", "tests/test_front_a13.py::test_r1190_term_finder_agrees_with_completer", "scripts/front_a13_scan.py", "notes/front-a-13.md"]
+slow_evidence = ["tests/test_front_a13.py::test_r1190_r_broken_flat_vacua_keep_u_and_q_massless", "tests/test_front_a13.py::test_r1190_term_finder_agrees_with_completer"]
+
+[[result]]
+id = "R1191"
+title = "Model B with the R1180 blind direction (2/9 <-> 8/9 swapped in sectors 2, 4 and 5): only 3 of 1565 MILP supports and 69 of 211 vertices are F-flat (V_B is not); of 208 unions, 5 vacua (2 supports, 3 unions) are flat with R broken by their vevs. They break every extra U(1), but at most one u pair and one e pair get a mass (3-4 of 4 u pairs, 10-11 of 11 e pairs and 8-10 of 14 d pairs stay massless at all orders); the (3,2,1/6) pair is massive at order 8; up Yukawa at order 5 or absent, no down or lepton Yukawa. None passes (a)-(c): the verdict does not depend on the phase choice R1180 leaves open"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1180", "R1190"]
+assumptions = ["as R1190; every pair of the 3 flat supports and the 69 flat vertices"]
+evidence = ["tests/test_front_a13.py::test_r1191_swapped_phases", "tests/test_front_a13.py::test_r1190_term_finder_agrees_with_completer", "scripts/front_a13_scan.py", "notes/front-a-13.md"]
+slow_evidence = ["tests/test_front_a13.py::test_r1191_swapped_phases", "tests/test_front_a13.py::test_r1190_term_finder_agrees_with_completer"]
+
+[[result]]
+id = "R1192"
+title = "Method of front A-13: (1) the vevs break R iff an integer m (any signs) has sum m w = 0, sectors summing to 0 mod 6 and R phase != 0 (duality; one Smith normal form); (2) in a flat vacuum such an m must have mixed signs (a non-negative one is a holomorphic invariant M with M or M^2 in W), so vertices of the D-flat polytope (independent weights) never break R; (3) faces are unions of vertex supports and the union of two D-flat supports is D-flat with kernel n1 - n2, and every F-term of a part is an F-term of the union, so both parts must be flat; (4) TermFinder (LP and Smith screens, then an integer programme minimising sum m) gives existence and lowest order of all-orders terms for any kernel dimension"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1170", "R1184"]
+assumptions = ["(1)-(3) are elementary arguments checked on toy examples; generic coefficients for (2)"]
+evidence = ["tests/test_front_a13.py::test_r_breaking_criterion_toy", "tests/test_front_a13.py::test_pointed_cone_and_union_kernel", "tests/test_front_a13.py::test_term_finder_matches_brute_force", "tests/test_front_a13.py::test_offdiag_fast_matches_reference", "notes/front-a-13.md"]
+
+[[result]]
+id = "R1193"
+title = "Verdict front A-13, the decisive test of model B (k_Y = 3): no flat vacuum whose vevs break the R symmetry, with either phase assignment (11 found), gives masses to the u-type vector-like pairs, and none has rank-3 down and lepton Yukawas; with R broken by <W> the pairs sit at the gravitino scale (R1183). The kill criterion is met: close the model-B route. What it taught: an exact 4D string on N(A5^4 D4) with exactly three chiral SM families (R1145) from the 3+2+1 SU(6) mechanism (R1140: exp(2 pi i Y) the only order-6 element with multiplicities 3, 2, 1, gaps 1/2, 1/3, 1/6); k_Y floors 25/3 (hidden SU(6) intact) and 3 (broken; next 10/3, R1152); and the R-protection obstruction: the anomaly-free Z3 R symmetry that makes the vacua flat also keeps hypercharged vector-like pairs light, and every way of lifting them (<W>, hidden condensates, R-breaking vevs) fails; flavour fails too (down Yukawa of rank 1, no lepton hierarchy)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1140", "R1145", "R1152", "R1182", "R1183", "R1184", "R1185", "R1190", "R1191"]
+assumptions = ["the vacuum search is a sample (R1190); unions of three or more parts, vacua without the 20, open off-diagonal cases and other k_Y readings are left unexplored by choice (owner: no obsession with one lattice)"]
+evidence = ["notes/front-a-13.md"]

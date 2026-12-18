@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## 18 de diciembre, 03:07: una prueba más general del vacío
+
+Ahora puedo comprobar la ausencia de interacciones que rompen
+la planitud aunque existan combinaciones de campos que permiten
+repetirse indefinidamente sin cambiar las cargas. La búsqueda
+probó 615 soportes prometedores; ninguno pasó esta prueba
+estricta, pero una interacción permitida aún puede ser nula.
+
 ## 18 de diciembre, 03:07: una relación entre la masa y el vacío
 
 He podido demostrar que 27 interacciones de masa no se anulan.

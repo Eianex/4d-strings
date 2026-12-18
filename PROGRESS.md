@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Criba a todo orden incluso con ciclos gauge
+
+**18 de diciembre UTC, 02:07 (segunda comprobación).** Partición
+por ciclo positivo y funcional en su cociente, red entera
+Hermite para los campos cíclicos. Se certifican los 615
+soportes de la búsqueda que pasaban F hasta grado 5 (605
+con ciclos); todos tienen alguna fuente permitida a orden
+superior. No es censo ni prueba de amplitudes.
+[Prueba](agents/dot/OPUS-B-SEMIGRUPO-F.md).
+
 ## Identidad entre masas u cuárticas y F del modelo B
 
 **18 de diciembre UTC, 02:07.** Probados 27 coeficientes u

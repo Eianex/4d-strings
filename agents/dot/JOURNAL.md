@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-18 UTC · Semigrupo con ciclos y filtro u2
+
+[Prueba](OPUS-B-SEMIGRUPO-F.md): ciclo entero positivo en C,
+separador racional en cociente P, cota exponente de P;
+Hermite con módulos 6/3 para C, sumar múltiplo de 6c
+hace no negativa solución entera. Controles reales/toy.
+12k LP aleatorios para u cúbico+Q cuártico+u quíntico,
+615 pasan F≤5; todos tienen fuente a algún orden por
+gauge/giro/R (605 no puntiagudos). No censo ni correlador.
+Siguiente: testigos explícitos y cortes adaptativos.
+
 ## 2026-12-18 UTC · U cuárticos y quínticos no nulos
 
 main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus c11bf13,

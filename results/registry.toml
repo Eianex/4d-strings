@@ -11670,6 +11670,7 @@ date = "2026-12-18"
 depends_on = ["R1460", "R1461", "R1462", "R1463", "R1464", "R1465"]
 assumptions = ["physical argument resting on the code-checked group theory of R1462-R1464"]
 evidence = ["tests/test_front_b26.py::test_r1464_overlap_catalogue_and_data", "notes/front-b-26.md"]
+
 [[result]]
 id = "R1180"
 title = "Discrete R anomalies of model B: with the rho phases of R1160 (chiral fermions at boson phase - 1/3, gauginos at +1/3), A_G = sum q 2T(r) = 0 mod 3 for all six non-abelian factors (SU(3)_c, SU(2)_L, hidden SU(6), SU(3)_b3, SU(3)_b4, SU(3)_D4): the Z3 R symmetry is anomaly-free. Controls: phases without the ground-state term are not in thirds; moving theta by one unit breaks SU(3)_c, SU(2)_L, SU(3)_D4. Power: of the 729 CPT-consistent shifts (thirds) of the twisted ground phases of sectors 2/4/5, 81 keep every A_G (1/9); the 2/9 <-> 8/9 exchange in sectors 2 and 4 alone fails, the same exchange in sectors 2, 4 and 5 together passes (a blind direction, not a torsion: it adds -a k^2 / 3 in classes 1, 2)"
@@ -11758,3 +11759,98 @@ date = "2026-12-18"
 depends_on = ["R1180", "R1181", "R1182", "R1183", "R1184", "R1185"]
 evidence = ["notes/front-a-11.md"]
 
+[[result]]
+id = "R1470"
+title = "Front B-27 cross-check of R1460: the projected gauge algebra su(3)^2 + su(2)^3 + u(1)^5 on the Wilson-line-free sub-ball is confirmed. (a) The standard lift of theta on L = Gamma' ∩ W_R^perp, rebuilt independently (quadratic refinement of B + Th B Th^T, eta a character on I, torus twist fixed by triviality on I), has holonomy 1 on all 24 root orbits, and e(|O| h0.alpha) = 1 on all of them, so the physical lift keeps one current per orbit (the sign (-1)^{alpha.(1+theta+theta^2)alpha} of R1460 is always +1 because the lattice is even). (b) Partition-function count: (1/6) sum_j Tr(theta^j) over the 22 left oscillators and 120 roots, with the fixed-root phases e(j h0.p) that the twisted sectors (momenta I* + h) require, gives exactly 30 massless vectors. (c) No twisted sector k = 1..5 has a massless right-moving state of helicity +-1; the right-moving side is moduli independent, so the twisted sectors add no vectors anywhere on the moduli space, enhanced points included"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1460"]
+assumptions = ["physical lift = standard lift x e(h0.p) (the convention of all earlier twisted-sector computations); standard lifts are unique up to conjugation, and orbit holonomies are conjugation invariant", "generic T on the sub-ball; extra roots of H at special T (e.g. the SU(3) point of the torus) are not included"]
+evidence = ["tests/test_front_b27.py::test_r1470_standard_lift_rebuilt_independently", "tests/test_front_b27.py::test_r1470_trace_formula_and_twisted_vectors", "notes/front-b-27.md"]
+
+[[result]]
+id = "R1471"
+title = "Front B-27: untwisted charged matter on the sub-ball, exact (D4^5 Lie algebra with the physical automorphism, Casimirs of the five simple ideals). The theta-eigenspaces e(j/6) of the 140-dim weight-one space are: j = 0: the adjoint (30); j = 1, 5: 3 triplets of su(3)_A + 3 of su(3)_B; j = 2, 4: 1 + 3 (3_A) + 3 (3_B) + (2,2,2) of su(2)^3; j = 3: 4 singlets + 8_A + 8_B. Triplets are 3bar on e(1/6), e(2/3) and 3 on e(1/3), e(5/6). With the planes (1/6, 1/3, -1/2) the chiral multiplets are 3 x 3 + 3 x 3bar + 8 of each su(3), one (2,2,2) and singlets: anomaly-free for both su(3) by itself, and no untwisted state is charged under an su(3) and an su(2) at once. su(3)_A and su(3)_B sit diagonally in a swapped D4 pair (Kac-Moody level 2); the su(2)s are level 1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1460", "R1470"]
+assumptions = ["chiral multiplet of plane i = left states of theta-eigenvalue e(-v_i), v = (1/6, 1/3, -1/2); the conjugate convention swaps 3 and 3bar everywhere and changes nothing stated", "the levels are a standard argument (diagonal embedding in two level-1 D4), not computed"]
+evidence = ["tests/test_front_b27.py::test_r1471_untwisted_decomposition", "notes/front-b-27.md"]
+
+[[result]]
+id = "R1472"
+title = "Front B-27: the family (theta-twisted) sector on the sub-ball. Its massless states do not depend on T (momenta I* + h, norm 1/3), so the net count stays 3 families x 27, the 3 being the fixed points of the 1/3-plane torus H, on which no gauge current acts (Gamma = H ⊕ Gamma'): the gauge group is family-blind. Per family, the 27 I-charges contain no pair split by an su(2) root weight and no unit triangle of su(3)_A, so all 27 are singlets of su(2)^3 and su(3)_A (rigorous: a non-trivial irrep needs those weight patterns). 9 of the 27 lie on three unit triangles of su(3)_B (3bar orientation in the R1471 convention); I-charges alone cannot tell triplets from singlets with central charges. Projections on the F, A, B planes of I have norms 1/9 (27); 0 (9), 1/6 (18); 2/9 (9), 1/18 (18)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1460", "R1470", "R1471"]
+assumptions = ["a zero mode of the invariant current of orbit O shifts the I-charge of a twisted state by the I-weight of O (standard twisted-module structure); only full weight patterns are used, not single edges (see R1474)"]
+evidence = ["tests/test_front_b27.py::test_r1472_family_sector", "notes/front-b-27.md"]
+
+[[result]]
+id = "R1473"
+title = "Front B-27 (decisive, negative): no Standard-Model-like structure appears on the hierarchy sub-ball. In no sector (untwisted exactly; theta: 27 I-charges; theta^2: 6 I-charges, moduli independent; theta^3 on the sub-ball: 264 momenta of norm 1 in M* + 3h, M = L^{theta^3} of rank 12 and det 1024, plus p = 0) is there the weight pattern of a (3,2) of any su(3) x su(2) (a unit triangle all of whose points are also shifted by an su(2) root weight). So there are no quark doublets, the family sector carries no weak isospin, and no hypercharge with an SM spectrum (no k_Y) can be defined. The theta^2 sector is a singlet of every non-abelian factor; theta^3 has su(2) pairs, su(3)_A and su(3)_B triangles and su(3)_A x su(3)_B patterns. The non-abelian factors act as family-blind hidden or exotic groups"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1471", "R1472"]
+assumptions = ["the pattern test is a necessary condition: absence of the pattern excludes the representation; presence does not prove it", "generic T on the sub-ball (special T could add H-roots, which are family-carrying but act only on H)"]
+evidence = ["tests/test_front_b27.py::test_r1473_no_quark_doublet_pattern_in_any_twisted_sector", "tests/test_front_b27.py::test_r1472_family_sector", "notes/front-b-27.md"]
+
+[[result]]
+id = "R1474"
+title = "Front B-27 method lesson: in a rotation-twisted sector, an invariant-current weight that joins two massless weights does not imply a non-zero matrix element. In the family sector there are 18 such edges for su(3)_A where both intermediate weights are massive; a non-zero edge would make su(3)_A act on 2-element weight sets, which no su(3) representation allows, so these edges must vanish. The same happens in a toy (one D4 of pair A with psi = theta^2, standard lift): every non-trivial class has 2 minimal weights joined by an su(3) root and no third. Only full weight patterns (unit triangles, root pairs) are valid necessary conditions; the R1460 'reading' of a possibly visible SU(3) and SU(2) has to be judged with them"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1472"]
+assumptions = ["the toy uses the standard-lift twisted momenta pi(D4 + c) of each class; the representation-theoretic argument itself is exact"]
+evidence = ["tests/test_front_b27.py::test_r1474_edge_test_is_not_a_criterion", "notes/front-b-27.md"]
+
+[[result]]
+id = "R1475"
+title = "Front B-27: the theta^3 sector under so(8)_F (the theta-fixed D4 is theta^3-invariant, its roots act by lattice shifts in that sector). Of the 264 norm-1 momenta, exactly 24 have an so(8)_F component of norm 1 (8_v + 8_s + 8_c at zero complement); the other 240 are so(8)_F singlets; NSV degeneracy D_3 = sqrt(2^12 / 1024) = 2. In the <theta^3> sub-orbifold the N = 2 coefficient of so(8)_F is 2 C(so8) - sum_hyp T = 12 - (1/2) x 2 x 3 = 9 (untwisted theta^3-odd states are so(8)_F singlets), so the T-dependent threshold coefficient of each su(2)_i (index 1) is b'_i = 9 x 2/6 = 3, the same for all three"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1471", "R1473"]
+assumptions = ["b' = b^{N=2} |G_{N=2}| / |G| (Dixon-Kaplunovsky-Louis, without Green-Schwarz term); one R-sector ground state per helicity in the theta^3 sector (z6ii_chirality.right_massless_states)"]
+evidence = ["tests/test_front_b27.py::test_r1475_theta3_so8_content_and_n2_coefficient", "notes/front-b-27.md"]
+
+[[result]]
+id = "R1476"
+title = "Front B-27: N = 1 beta coefficients. b(su(2)_i) = 6 - 2 (untwisted (2,2,2)) - T_i(theta^3). theta acts on so(8)_F as the Kac element x = (1/2, 1/2, 1/6, 1/6) (labels (0,0,1,0,1), fixed su(2)^3 + u(1)); its eigenspaces on 8_v + 8_s + 8_c carry different su(2)_i content, so the theta-projection does not treat the three su(2) alike. Depending on the eigenvalues picked by the two degenerate theta^3 ground states, and keeping only choices with a universal mixed u(1)_F - su(2)_i^2 anomaly, b = (4,2,2), (2,2,2), (0,2,2), (7/2,7/2,7/2), (4,3,3) or (3,4,4). su(3)_A and su(3)_B (level 2) get T = 6 from the untwisted sector, so b <= 3 before theta^3; su(3)_B has b <= -3/2 if the family triangles are triplets. Which option is realised is not decided here"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1471", "R1472", "R1475"]
+assumptions = ["the overall theta phase on each degenerate theta^3 ground state is not computed (it needs the twisted traces on the sub-ball); the list enumerates the anomaly-universal choices", "b = 3 C(G) - sum over chiral multiplets T(R)"]
+evidence = ["tests/test_front_b27.py::test_r1476_su2_beta_options", "notes/front-b-27.md"]
+
+[[result]]
+id = "R1477"
+title = "Front B-27 (racetrack, R1461 narrowed): with W_a ∝ exp(-24 pi^2 k_a S / b_a) eta(T)^{6 b'_a / b_a} and log|eta| ≈ -pi Im T/12, two condensates balance at Im T* = 48 pi Re S (k1/b1 - k2/b2) / (b'1/b1 - b'2/b2). Between two su(2) (k = 1, b' = 3 for all, R1475) this is Im T* = 16 pi Re S ≈ 100 at Re S = 2, whatever b1 != b2: far outside the hierarchy window Im T ≈ 1.9-3.3 (|j| ≈ 1e5-1e9), which would need Re S ≈ 0.05 (strong coupling). An su(2)-su(3)_A racetrack lands in the window only if k1/b1 and k2/b2 nearly coincide; b and b' of su(3)_A are not determined here. Verdict: no natural racetrack among the computed factors; R1461 stays open only through su(3)_A"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1461", "R1475", "R1476"]
+assumptions = ["order-one prefactors, no Green-Schwarz term, |W_1| = |W_2| as a proxy for the true minimum of V (standard racetrack estimate)", "Re S ≈ 2 for g^2 ≈ 1/2 at level 1"]
+evidence = ["tests/test_front_b27.py::test_r1477_racetrack_height", "notes/front-b-27.md"]

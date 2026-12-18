@@ -4,6 +4,140 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (decimoctava entrada) · Frente B, parte 32: un solo hecho explica todos los fallos de color; la salida elegante es un sector ⅓ quiral, con ⅙+⅓+½=1 como acoplamiento
+
+**Qué salió.**
+- **R1720–R1721.** Los 3 puntos fijos del plano de ⅓ llevan una carga ℤ₃ igual al número de sector módulo 3: son un 3 en θ y θ⁴, y un 3̄ en θ² y θ⁵. En Z6-II, los únicos sectores con puntos fijos y una sola helicidad son θ y θ⁵. *Demostración de dos líneas, comprobada con código.*
+- **R1722–R1723.** Todos los estados de so(8) tienen trialidad 0. Las irreps de SU(3) con trialidad 0 tienen anomalía ≡ 0 mod 9. *Comprobado con código, con demostración.*
+- **R1724, no-go A.** Si el color son los puntos fijos, no hay ningún 3̄ quiral en ningún punto de los módulos. Esto cubre R1700, R1703 y R1711–R1712. *Argumento físico, que da por buenos la unicidad del módulo D₄ torcido y que θ² sea vectorial.*
+- **R1725, no-go B.** Si las familias son los puntos fijos (y R1525 es cierta), los quarks y los antiquarks no pueden ser a la vez familias de puntos fijos. *Argumento físico.*
+- **R1726.** El modelo B escapa porque su sector ⅓ es quiral y contiene los 3 dobletes de quarks. *Comprobado con código (test lento).*
+- **R1727, la salida mínima.** Hacer quiral el sector ⅓ con un ℤ₆ × ℤ₂ que separe sus dos helicidades. Ese sector tiene 6 = 3 × 2 cargas, justo las que necesitan u^c y d^c. El único Yukawa permitido sería entonces θ·θ²·θ³ = Q(⅙) u^c(⅓) H(½): **⅙ + ⅓ + ½ = 1 como acoplamiento.** *Conjetura.*
+- **R1728.** Mapa de una página del frente B (§8 de la nota).
+
+**Siguiente:** construir ese ℤ₆ × ℤ₂ con el motor exacto (front-b-33).
+
+**Registro:** R1720–R1728.
+
+## 18 de diciembre de 2026 (decimoséptima entrada) · Frente A, parte 13: prueba decisiva fallida; se cierra la vía del modelo B (A₅⁴D₄)
+
+**Qué salió.**
+- **R1190.** Con las fases R1160, de 384 210 uniones de piezas planas, 2049 rompen R por sus propios vevs y solo 6 son planas a todos los órdenes. En las 6, los 4 pares tipo u y el par (3,2,⅙) siguen sin masa a todos los órdenes. *Comprobado con código, por muestreo.*
+- **R1191.** Con las fases intercambiadas, 5 vacíos son planos y rompen R, pero quedan pares sin masa y no hay Yukawa down ni de leptones. *Comprobado con código.*
+- **R1192–R1193, veredicto.** Se cumple el criterio para cerrar la vía. La simetría R hace a la vez dos trabajos: mantener planos los vacíos y proteger los pares vectoriales con hipercarga. *Argumento físico.*
+
+**Lo que deja la vía.** Una cuerda exacta en 4D con exactamente 3 familias quirales del Modelo Estándar, construida sobre el reparto 3 + 2 + 1 de SU(6), con saltos ½, ⅓, ⅙. Suelos de k_Y: 25/3, 3, 10/3. Y el obstáculo R, que es la razón del cierre.
+
+**Registro:** R1190–R1193.
+
+## 18 de diciembre de 2026 (decimosexta entrada) · Frente B, parte 31: V_W es medio modelo 3-3-1; no hay antiquarks quirales y el índice no cambia con los módulos
+
+**Qué salió.**
+- **R1710–R1711.** El motor exacto funciona en todo B⁴. En V_W, θ³ es incoloro, el sector no torcido da el 10, y θ²/θ⁴ son vectoriales: no hay ningún (3̄,1) quiral. *Comprobado con código.*
+- **R1712.** El índice quiral por carga es el mismo en W_R, P* y V_W; como no cambia con los módulos, no hay antiquarks quirales en ningún punto. *Argumento físico, con un test lento.*
+- **R1713–R1715.** El lado débil tiene forma 3-3-1, con 3 (3,3) y 9 (1,3̄) (3 de ellos inferidos). No hay una hipercarga lineal en las cargas de I que funcione. *Código, con una parte inferida.*
+- **R1716–R1717.** Referencias verificadas: Pisano–Pleitez (hep-ph/9206242), Frampton (PRL 69, 2889) y Foot–Long–Tran (hep-ph/9402243). El 3 de las familias y el 3 del color son dos treses distintos. *Literatura y argumento físico.*
+
+**Registro:** R1710–R1717.
+
+## 18 de diciembre de 2026 (decimoquinta entrada) · Frente B, parte 30: los 3 puntos fijos como color dan un SU(3) consistente y quiral, pero sin antiquarks quirales
+
+**Qué salió.**
+- **R1700.** θ²/θ⁴ son vectoriales: 6 pares de Dirac. Esto refuta la mitad de R1486 que esperaba de ahí los antiquarks. *Comprobado con el motor exacto.*
+- **R1701–R1703.** La anomalía cúbica se cancela (27 − 27), y el contenido quiral de color es 27 × 3 + 10̄. *Comprobado con código; un signo se fija por consistencia.*
+- **R1704–R1706.** En P* no hay grupo débil. Cerca aparece su(3)_F ⊕ su(3)_W con 3 × (3,3). No hay una hipercarga lineal que funcione. Las 27 cargas son 3 × 3 × 3. *Comprobado con código (muestra).*
+- **R1707, veredicto.** Pista de tipo 3-3-1; R1486 queda sustituida. *Argumento físico.*
+
+**Registro:** R1700–R1707.
+
+## 18 de diciembre de 2026 (decimocuarta entrada) · Frente A, parte 12: con bloques E las familias sí llevan color, pero de una sola orientación; en el sector ⅙ nunca hay antiquarks
+
+**Qué salió.**
+- **R1520–R1521.** En el sector ⅙, una familia es 1, 3 o 3̄ bajo cualquier SU(3), y las familias quirales son los estados fundamentales de ese sector. *Demostración en papel y código.*
+- **R1522.** Segunda demostración de R1511 sin usar el presupuesto de color. *Comprobado con código.*
+- **R1523–R1524.** En E₆⁴ (D₁ = 18 y 6), las familias llevan color: 6 tripletes y 0 antitripletes. D₁ = 3 con H1 aparece en D₁₀E₇² y en E₈³, siempre con las piezas de Leech D₄²A₂⁴ (6 elementos en 5 redes), y con color de una sola orientación. *Comprobado con código, a veces por muestra.*
+- **R1525–R1526.** Conjetura: ninguna SU(3) ve a la vez 3 y 3̄ en el sector ⅙. Por eso una familia completa tiene que repartirse entre sectores, o hay que romper H1. R1515 es falsa con bloques E. *Conjetura y argumento físico.*
+
+**Registro:** R1520–R1526.
+
+## 18 de diciembre de 2026 (decimotercera entrada) · Frente B, parte 28: el 3 de los puntos fijos es o índice de familia o triplete gauge, nunca las dos cosas
+
+**Qué salió.**
+- **R1480.** Γ = H ⊕ Γ′ en todo el espacio de módulos. El grupo de las familias es H/(1−θ)H ≅ ℤ₃ × ℤ₃, y cada raíz gauge tiene una "clase de familia". *Comprobado con código, con estructura estándar de módulos torcidos.*
+- **R1481–R1482.** El no-go propuesto es falso: las sumas sobre órbitas sobreviven. En P*, una su(3) cuyos 8 generadores llevan las 8 clases no nulas convierte las 3 "familias" en un triplete gauge. *Comprobado con código.*
+- **R1483–R1485.** En ningún punto muestreado aparece un (3,2) replicado en las familias. El 3 de H es el índice de familia o un triplete gauge, nunca ambos. *Muestra de 40 puntos con código, más argumento.*
+- **R1486.** Conjetura de leer esa su(3) como color; refutada después por front-b-30.
+
+**Registro:** R1480–R1486.
+
+## 18 de diciembre de 2026 (duodécima entrada) · Frente B, parte 25: corrección: "3 familias netas" sola no obliga a ½+⅓+⅙=1; lo que obliga es "las 3 netas son los 3 puntos fijos"
+
+**Qué salió.**
+- **R1450.** El −6 de Z6-I con D₁ = 3 se confirma con el motor modular exacto en los 28 modelos × 8 cosets: untwisted 0, (θ,θ⁵) +3, (θ²,θ⁴) −9, θ³ 0. Ya no depende de ninguna suposición, y sustituye a R1443. *Comprobado con código (tests rápido y lento).*
+- **R1451.** Z6-II en N(D₄⁶) da exactamente 3 netas, todas del par (θ, θ⁵). *Comprobado con código.*
+- **R1452.** Z6-II sobre K = A₂ (plano con raíces) es consistente pero tiene D₁ = 6·D_L/i ≠ 3. *Código más argumento en papel.*
+- **R1453, corrección.** Un modelo Z6-I en E₆⁴ con D₁ = 6 da 6 − 9 = −3: tres familias netas sin ángulo ½. Por tanto, la afirmación de la quinta entrada ("exactamente 3 familias netas obliga a ½ + ⅓ + ⅙ = 1") es falsa tal como estaba escrita. R1445 queda sustituida. *Comprobado con código, en un barrido parcial: 94 de 233 modelos.*
+- **R1454, frase corregida.** El 6A, junto con "las 3 familias netas son los 3 puntos fijos del plano de ⅓" (D₁ = 3 = neto), obliga a Z6-II y, con él, a ½ + ⅓ + ⅙ = 1. *Argumento físico, apoyado en los cálculos.*
+
+**Siguiente:** el último plano con raíces, K = A₁ ⊕ ⟨6⟩, y el resto del censo Z6-I (front-b-29).
+
+**Registro:** R1450–R1454.
+
+## 18 de diciembre de 2026 (undécima entrada) · Frente B, parte 27: en la zona de la jerarquía aparecen SU(3)² × SU(2)³, pero no actúan como color ni isospín sobre las familias
+
+**Qué salió.**
+- **R1470.** Se confirma R1460: hay exactamente 30 vectores sin masa. Ningún sector torcido aporta vectores en ningún punto del espacio de módulos. *Comprobado con código.*
+- **R1471–R1472.** El sector no torcido es libre de anomalías por sí solo, y ningún estado tiene carga de una SU(3) y una SU(2) a la vez. Las familias siguen siendo 3 × 27, independientes de T. Su 3 son los 3 puntos fijos del toro H, que ninguna corriente gauge toca, así que el grupo gauge no distingue familias. *Comprobado con código.*
+- **R1473, el resultado decisivo, negativo.** No hay ningún patrón (3,2) en ningún sector, así que no hay dobletes de quarks ni hipercarga. *Comprobado con código (condición necesaria).*
+- **R1474, lección de método.** "Una raíz une dos estados sin masa, luego el grupo actúa entre ellos" no es un test válido; hay que usar patrones de pesos completos. *Comprobado con código.*
+- **R1475–R1477, racetrack.** b′ = 3 para cada SU(2). Con dos SU(2), el racetrack pone Im T ≈ 100, muy lejos de 2–3. Solo queda una posibilidad, con SU(3)_A y un ajuste fino. *Comprobado con código y argumento físico.*
+
+**Registro:** R1470–R1477.
+
+## 18 de diciembre de 2026 (décima entrada) · Frente A, parte 11: en el mejor vacío del modelo B, k_Y = 3 no encaja a ninguna escala de ruptura de SUSY
+
+**Qué salió.**
+- **R1180.** Con las fases de la regla R, la anomalía R discreta se anula para los 6 factores no abelianos. Solo pasan 81 de 729 asignaciones, así que el test tiene poder. Queda abierta una alternativa (2/9↔8/9 intercambiados en los sectores 2, 4 y 5). *Comprobado con código.*
+- **R1181–R1183.** Las masas prohibidas por R solo pueden llegar a unas 50·m₃/₂. Los condensados ocultos dan menos de 2·10¹⁴ GeV. Con todos los pares protegidos por R contados, k_Y = 3 no encaja a ninguna escala de SUSY entre 2 TeV y 10¹⁵ GeV. *Código más argumento físico.*
+- **R1184, corrección.** El Yukawa down en V_B tiene rango 1: el patrón "(3,3,3)" era un error de conteo. Sustituye a R1171. *Comprobado con código.*
+- **R1185.** El par de dobletes con μ más pequeño da leptones (5,5,5), pero el top cúbico usa los compañeros protegidos por R. *Comprobado con código.*
+- **R1186, veredicto.** V_B no es un vacío de sabor realista. Sigue la prueba decisiva (front-a-13). *Argumento físico.*
+
+**Registro:** R1180–R1186.
+
+## 18 de diciembre de 2026 (novena entrada) · Frente B, parte 26: Δ(54) con CP da una sola fase, la del campo B; ningún patrón residual da CKM ni PMNS
+
+**Qué salió.**
+- **R1460.** En la subbola de la jerarquía la red tiene 120 raíces, y el álgebra gauge en 4D es su(3)² ⊕ su(2)³ ⊕ u(1)⁵ (en Leech, solo U(1)⁶). *Comprobado con código.*
+- **R1462.** Δ(54) + CP fuerzan y = (y₀, y₁, y₁) con y₁/y₀ real. La única fase CP es 2π·Re T/3, así que el campo B es la fuente de la violación de CP, y J = 0 en Leech. *Comprobado con código.*
+- **R1463–R1464.** Las 12 direcciones naturales de Higgs dejan dos familias degeneradas. Una simetría residual por sector fija como mucho una entrada, |V_ij|² ∈ {0, ¼, ⅓, ½, 1}, y ninguna coincide con la CKM ni con la PMNS del PDG 2024. *Comprobado con código.*
+- **R1465–R1466.** El ángulo de Cabibbo mediría cuánto se rompe la paridad P. Los ángulos de mezcla no se predicen. *Argumento físico.*
+
+**Registro:** R1460–R1466.
+
+## 18 de diciembre de 2026 (octava entrada) · Frente B, parte 24: la variante sin supersimetría de compañeros no fija el toro; corrige R1505
+
+**Qué salió.**
+- **R1380, corrección de R1505.** Cambiar el signo del levantamiento espinorial de Z6-II mantiene N = 1. Para romper SUSY hace falta un generador extra: Z6 × Z2 con h = (−1)^F·e(p·δ). *Comprobado con código.*
+- **R1381.** Scherk–Schwarz sobre el toro del plano de ⅓ es imposible, porque det(1−θ) = 9 es impar. *Comprobado con código.*
+- **R1382–R1383.** De 63 clases de desplazamiento, 21 son consistentes y 11 no tienen taquiones. *Comprobado con código.*
+- **R1384–R1385.** Hay más bosones que fermiones sin masa (2816 o 4352 de diferencia), así que el modelo no es "super no-scale" y el potencial empuja el toro hacia tamaños grandes, sin mínimo en Im T ≈ 2–3. *Comprobado con código.*
+
+**Registro:** R1380–R1386.
+
+## 18 de diciembre de 2026 (séptima entrada) · Frente A, parte 9: "Leech con raíces" conserva el 3 pero no el color; presupuesto de color
+
+**Qué salió.**
+- **R1510, presupuesto de color.** Un estado de familia tiene x² = 2, y el vector de Kostant ya gasta 5/3 de eso. Un triplete necesita 2/3, así que solo cabe si las raíces de la SU(3) tocan piezas torcidas que valgan al menos 1/3 más. *Demostración en papel; un paso de red, comprobado con código.*
+- **R1511.** N(D₄⁶) con D₁ = 3 no tiene color visible en ninguno de sus 15 552 levantamientos ni en ninguno de sus 12 planos: o SU(3)³ con familias singletes, o SU(2)⁹ sin quiralidad. *Barrido completo más demostración.*
+- **R1512.** Las 3 copias de cada familia forman un triángulo en el A₂ perpendicular al plano del espacio-tiempo. Los 24 X se leen como el ε_abc de una SU(3) de familias rota a U(1)². *Conteos por código; la lectura es un argumento físico.*
+- **R1513–R1514.** Entre las redes hechas solo de bloques A y D, D₁ = 3 con H1 solo ocurre en D₄⁶, D₈³ y A₇²D₅², siempre con la receta de Leech. D₈³ tiene presupuesto suficiente (17/18), pero ningún levantamiento da color a las familias. *Barridos completos por código.*
+- **R1515.** "Leech con raíces" conserva el 3 pero no el color. *Conjetura.*
+
+**Siguiente:** demostrar el teorema general y estudiar las redes con bloques E (front-a-12).
+
+**Registro:** R1510–R1515.
+
 ## 18 de diciembre de 2026 (sexta entrada) · Frente A, parte 10: Yukawa down a orden bajo en el mejor vacío; la regla R pasa la prueba en los sectores 0 y 3; k_Y = 3 solo encaja con supersimetría y los quarks protegidos por R muy pesados
 
 **Qué salió.**
@@ -17,7 +151,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 **Registro:** R1170–R1176.
 
-## 18 de diciembre de 2026 (quinta entrada) · Frente B, parte 22: "exactamente 3 familias netas" obliga a ½+⅓+⅙=1; "¿por qué Leech?" solo tiene respuestas estéticas
+## 18 de diciembre de 2026 (quinta entrada) · Frente B, parte 22 (corregida en la duodécima entrada): "exactamente 3 familias netas" obliga a ½+⅓+⅙=1 (falso tal cual, véase R1453); "¿por qué Leech?" solo tiene respuestas estéticas
 
 **Qué salió.**
 - **R1440–R1442.** En Z6-I, el número de copias es D₁ = 3·D_L/i. Existen 28 modelos Z6-I consistentes con D₁ = 3 exacto: 24 en N(E₆⁴) y 4 en N(D₁₀E₇²). *Comprobado con código (test lento).*

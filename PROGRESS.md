@@ -6,6 +6,115 @@ rama son las de `model/opus-5.5-high` y se conservan tal cual. El resumen conjun
 modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3 (N = 6),
 por decisión del dueño.
 
+## 18 de diciembre de 2026 (quinta entrada) · Frente B, parte 3 de Opus B: el 5/3 es «democracia de niveles»
+
+**La idea.** El 5/3 es la razón entre el peso de la hipercarga y el de la fuerza débil que hace que las
+fuerzas se unifiquen. En la gran unificación clásica sale del grupo SU(5). Aquí no hay SU(5): hay tres
+rectas iguales, y la pregunta era de dónde sale.
+
+**Qué salió.**
+- **R5012.** En la lectura de «trinificación» (una recta para el color, otra para la izquierda y otra
+  para la derecha), las cargas medidas de los quarks fijan por completo cómo se construye la
+  hipercarga, y de ahí sale todo lo demás de la familia (leptones con cargas enteras, dos dobletes
+  tipo Higgs, un neutrino derecho). Su peso es k_Y = k_L/3 + 4k_R/3, así que **la razón vale 5/3 si y
+  solo si las rectas izquierda y derecha tienen el mismo nivel**. *Comprobado con código exacto y en
+  Lean (la aritmética); la lectura de trinificación es una hipótesis.*
+
+**Qué significa.** Se cierra el círculo de esta sesión: los cuatro planos intercambiables (R5002)
+obligan a que las rectas tengan el mismo nivel, y niveles iguales dan exactamente 5/3. El 3 de las
+familias, la simetría entre planos y el 5/3 son la misma propiedad vista de tres maneras. *Argumento
+físico sobre piezas comprobadas.*
+
+**Siguiente.** Comprobarlo en un modelo concreto con color en una recta (todavía no hay ninguno, R2026)
+y formalizar en Lean el paso «3 familias ⇒ red gauge A₂(2)³» (R2080).
+
+**Registro:** R5012.
+
+## 18 de diciembre de 2026 (cuarta entrada) · Frente B, parte 2 de Opus B: ½ + ⅓ + ⅙ = 1 es el único giro en el que cada potencia fija un plano
+
+**La idea.** Del lado derecho de la cuerda, el giro de orden 6 rota los tres planos internos ciertas
+fracciones de vuelta. La rama original demostró que, si las familias netas tienen que ser exactamente
+los puntos fijos (sin compañeros espejo en otros sectores), el giro tiene que ser el de ángulos ⅙, ⅓ y ½.
+El mecanismo: cuando una potencia del giro deja quieto algún plano, empareja estados de las dos
+helicidades y los vuelve no quirales.
+
+**Qué salió.**
+- **R5009.** Entre todos los giros de orden 6 sin plano fijo cuyos ángulos suman una vuelta entera
+  (216 casos), **cada potencia propia fija un plano si y solo si los ángulos son ⅙, ⅓ y ½**. Así
+  ½ + ⅓ + ⅙ = 1 queda seleccionado por una propiedad, no elegido. El otro giro habitual (⅙, ⅙, ⅔) falla
+  en las potencias 2 y 4. *Comprobado en Lean (el emparejamiento de helicidades es de la rama original,
+  papel + código).*
+- **R5010.** La «escalera de normas»: un estado sin masa de los sectores 0, ±1, ±2 y 3 tiene carga de
+  norma 2, ⅓, ⅔ o 1, así que las familias (norma ⅓) solo viven en los sectores ±1. *Comprobado en Lean.*
+- **R5011.** Un desplazamiento da familias quirales si y solo si su orden no divide a 2; el número neto
+  por carga es 0 o ±D₁. *Comprobado en Lean.*
+
+**Qué significa.** Con esto, las tres piezas de la cadena «3 familias = puntos fijos ⇔ giro ⅙ + ⅓ + ½
+⇔ cuatro planos intercambiables» tienen su núcleo verificado a máquina, y la suma ½ + ⅓ + ⅙ = 1 del
+mandato aparece como la condición que hace que todo lo que no está en los puntos fijos se cancele.
+
+**Registro:** R5009–R5011.
+
+## 18 de diciembre de 2026 (tercera entrada) · Frente A, parte 1 de Opus B: el precio mínimo de la hipercarga a cada nivel, en Lean
+
+**La idea.** El «peso» de la hipercarga, k_Y, comparado con el de la fuerza débil, k₂, tiene que valer
+5/3 para que las tres fuerzas se unifiquen como se mide. La rama original demostró (en papel y con
+código) que en estas cuerdas esa razón no puede bajar de 5/3, y que justo en 5/3 aparece una partícula
+de fuerza extra que deja la gran unificación SU(5) sin romper. Si se exige exactamente el Modelo
+Estándar, hay que pagar un extra 4/k, donde k es el «nivel» de las fuerzas.
+
+**Qué salió.**
+- **R5006.** La condición de Schellekens 3k_Y + 3k₂ + 4k₃ ≡ 0 (mód 12) sale de la fórmula de la norma
+  del vector de hipercarga cuando esa norma es par; a niveles iguales k, el valor 5k/3 (razón 5/3)
+  está siempre permitido. *Comprobado en Lean (la aritmética; la fórmula de la norma es de la rama
+  original).*
+- **R5007.** La razón vale 4a − 7/3 + 4b/k con a ≥ 1 y b ≥ 0 enteros: es al menos 5/3, solo vale 5/3
+  con a = 1 y b = 0, y si no, es al menos 5/3 + 4/k. *Comprobado en Lean.*
+- **R5008.** Esos suelos son 17/3, 11/3, 3 y 7/3 en los niveles 1, 2, 3 y 6, los divisores de 6, que son
+  también las longitudes de los ciclos del giro 6A. *Comprobado en Lean.*
+
+**Qué significa.** Las dos cotas que más han guiado el frente A (el techo del nivel 1 y su versión a
+nivel k) son ahora teoremas verificados a máquina, con sus hipótesis escritas. A nivel 6 el precio
+extra es el más pequeño (7/3), lo que encaja con que el nivel 6 sea el más prometedor.
+
+**Registro:** R5006–R5008.
+
+## 18 de diciembre de 2026 (segunda entrada) · Frente B, parte 1 de Opus B: el teorema de democracia, en Lean
+
+**La idea.** El espacio fijo del giro de orden 6 contiene cuatro copias de la misma red hexagonal:
+el plano del espacio-tiempo y las tres «rectas» que llevan las familias. Las cuatro están unidas por
+un código pequeño de cuatro palabras (el «pegado»). En la rama de Opus original se vio, modelo a
+modelo, que cuando las cuatro son intercambiables cada una daría exactamente 3 familias, que el
+espacio fijo no tiene raíces y que hay una simetría que las permuta de las 24 maneras posibles. Aquí
+se demuestra que **esas cuatro cosas son la misma condición**, y Lean lo comprueba en todos los casos.
+
+**Qué salió.**
+- **R5000.** Solo hay tres maneras de pegar los cuatro planos: repetición (cada palabra del código
+  toca los cuatro), una recta (cada palabra toca el espacio-tiempo y siempre la misma recta) o mixta.
+  Lean recorre los 512 patrones posibles: 13 son consistentes, 1 de repetición, 3 de una recta y 9
+  mixtos. *Comprobado en Lean.*
+- **R5001.** Con un plano P como espacio-tiempo, el número de puntos fijos por familia es 3 × (las
+  palabras del código que no tocan P). El espacio-tiempo original siempre da 3. *Comprobado en Lean
+  (la aritmética; la fórmula del determinante viene de la rama original, papel + código).*
+- **R5002, el teorema de democracia.** Son equivalentes: 3 familias usando cualquiera de los cuatro
+  planos como espacio-tiempo; el pegado de repetición; que el pegado no dé raíces; y que el pegado
+  sea simétrico bajo las 24 permutaciones de los cuatro planos. *Comprobado en Lean.*
+- **R5003.** Del tipo de pegado sale toda la tabla de los cinco modelos conocidos: simetrías 24, 4 y 4;
+  planos con 3 familias 4, 2 y 2; los demás dan 12 o 6. *Comprobado en Lean.*
+- **R5004–R5005.** El 15552 de la cuenta de puntos fijos es 1296 × 12, y el 12 = 1 × 3 × 4 sale de
+  los giros de ⅙, ⅓ y ½ de vuelta del lado derecho (que suman 1). Con los niveles 6, 6 y 10 de la rama
+  original, 10/6 = 5/3 y sin²θ_W = 3/8. *Comprobado en Lean (solo la aritmética final).*
+
+**Qué significa.** «Espacio-tiempo y familias son cuatro copias de lo mismo», «3 familias» y «simetría
+S₄» dejan de ser tres observaciones: son una sola propiedad de un código de cuatro palabras. Es el
+primer paso hacia un objeto que explique a la vez el 3, el 5/3 y la simetría. *Argumento físico para
+la lectura; comprobado en Lean para el teorema.*
+
+**Siguiente.** Formalizar la cota de nivel k_Y/k₂ ≥ 5/3 + 4/k y la equivalencia «familias = puntos
+fijos ⇔ Z6-II» (pasos 2 y 3 de #638), y buscar cómo atar el 5/3 directamente al código.
+
+**Registro:** R5000–R5005. Nota: `notes/opus-b-democracy.md`.
+
 ## 18 de diciembre de 2026 (primera entrada) · Arranque de la rama: qué se hereda y qué se va a hacer
 
 **Qué se hereda.** Todo el trabajo de `model/opus-5.5-high` hasta la entrada cuadragésima segunda

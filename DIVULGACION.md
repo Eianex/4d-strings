@@ -1,6 +1,115 @@
 # Divulgación: Opus B
 
-## Lo último (18 de diciembre, cuadragésima segunda entrada): un modelo de gran unificación con 3 familias y con la pieza que faltaba
+## Lo último (18 de diciembre, cuarta entrada): de dónde sale el 5/3
+
+**El número.** Las tres fuerzas del Modelo Estándar se unifican a energías muy altas si la hipercarga
+entra con un peso 5/3 respecto a la fuerza débil. En la gran unificación de los libros (el grupo
+SU(5)) ese 5/3 sale de cómo cabe la hipercarga dentro de SU(5). Pero nuestro modelo no tiene SU(5):
+tiene tres «rectas» iguales, cada una con un grupo SU(3), el de tres colores. ¿De dónde sale entonces?
+
+**La cuenta.** Pongamos el color en una recta, la fuerza débil «izquierda» en otra y una «derecha»
+en la tercera (la idea de la «trinificación», de los años 80). La hipercarga Y es una mezcla de las
+cargas diagonales de las rectas izquierda y derecha, Y = a·T₈ᴸ + b·T₃ᴿ + c·T₈ᴿ. Exigiendo solo que los
+quarks tengan las cargas medidas (1/6 el doblete, −2/3 y 1/3 los antiquarks), sale a² = ⅓, b² = 1 y
+c² = ⅓, y con eso todas las demás partículas de la familia salen con cargas correctas: el electrón,
+el neutrino, y hasta dos partículas tipo Higgs. El peso de la hipercarga es la suma de los
+coeficientes al cuadrado por el nivel de cada recta:
+
+  k_Y = ⅓ · k_L + (1 + ⅓) · k_R.
+
+Si las dos rectas tienen el mismo nivel k: k_Y = k(⅓ + 1 + ⅓) = 5k/3, y la razón es exactamente
+**5/3**. Si tuvieran niveles distintos, no saldría.
+
+**Por qué importa.** En la entrada de abajo vimos que los cuatro planos del cristal son
+intercambiables. Eso obliga a que las rectas tengan el mismo nivel, y eso da el 5/3. Así, el 3 de las
+familias, la simetría entre planos y el 5/3 son la misma propiedad vista desde tres sitios. *Confianza:
+la cuenta está comprobada con código y en Lean; que las rectas se lean como color, izquierda y
+derecha es una hipótesis que todavía no se ha visto en un modelo concreto.*
+
+## 18 de diciembre (tercera entrada): por qué ½ + ⅓ + ⅙ = 1
+
+**El giro de la derecha.** Una cuerda cerrada tiene vibraciones que viajan en dos sentidos, «izquierda»
+y «derecha». En este proyecto, a la derecha hay seis dimensiones internas agrupadas en tres planos, y
+el giro de orden 6 rota cada plano una fracción de vuelta: a/6, b/6 y c/6, con a, b y c entre 1 y 5
+(si alguno fuera 0, ese plano no giraría). Para que se conserve la simetría de la hoja de la cuerda,
+a + b + c tiene que ser múltiplo de 6.
+
+**La propiedad.** Aplicar el giro dos veces (g²) rota los planos 2a/6, 2b/6, 2c/6; tres veces, 3a/6…
+Decimos que g^d «fija un plano» si alguno de esos ángulos es una vuelta entera. Cuando eso pasa, a cada
+partícula «zurda» le corresponde una «diestra» con las mismas cargas, y se pueden cancelar: no quedan
+partículas quirales (las que distinguen izquierda de derecha, como las del Modelo Estándar).
+
+**Lo nuevo.** Lean ha recorrido los 216 casos posibles: **g², g³ y g⁴ fijan algún plano a la vez solo
+si los ángulos son ⅙, ⅓ y ½** (o los mismos en sentido contrario). Ejemplo: con (1, 2, 3), g² da
+(2, 4, 6)/6, y el último es 6/6 = una vuelta; g³ da (3, 6, 9)/6, y el segundo es una vuelta; g⁴ da
+(4, 8, 12)/6, y el último son dos vueltas. Con (1, 1, 4) en cambio g² da (2, 2, 8)/6 y ningún ángulo es
+entero. Así que la suma ⅙ + ⅓ + ½ = 1 del punto de partida es justo la que hace que todo lo que no está
+en los puntos fijos se cancele y queden como familias **exactamente** los 3 puntos fijos del plano que
+gira un tercio de vuelta. También se ha comprobado que la norma de las familias (⅓) solo cabe en el
+sector que gira ⅙. *Confianza: comprobado en Lean; que «fijar un plano» empareje zurdos y diestros es
+un resultado de la rama original, comprobado con código.*
+
+## 18 de diciembre (segunda entrada): el precio mínimo de la hipercarga, comprobado a máquina
+
+**El problema.** Las tres fuerzas del Modelo Estándar (la fuerte, la débil y la electromagnética, que
+viene de la «hipercarga») tienen intensidades distintas a nuestras energías, pero si se extrapolan
+hacia energías enormes casi coinciden. Para que coincidan del todo, la hipercarga tiene que entrar con
+un «peso» relativo de 5/3 respecto a la fuerza débil. En una cuerda ese peso no se elige: lo fija la
+longitud de un vector dentro de una red.
+
+**La regla.** Si se escribe la longitud al cuadrado de ese vector como números enteros a y b (la red es
+«par», así que las longitudes al cuadrado son 2a y 2b), el peso vale
+
+  peso = 4a − 7/3 + 4b/k,
+
+donde k es el «nivel» de las fuerzas (cuántas copias de un mismo bloque las comparten). Como a vale
+al menos 1, el peso nunca baja de 4 − 7/3 = 5/3. Vale exactamente 5/3 solo si a = 1 y b = 0, y ese caso
+trae consigo una partícula de fuerza extra (la de la gran unificación SU(5)). Si queremos exactamente
+el Modelo Estándar, el mínimo sube a 5/3 + 4/k: 17/3 con k = 1, 11/3 con k = 2, 3 con k = 3 y 7/3 con
+k = 6. Los niveles 1, 2, 3 y 6 son justo los divisores de 6, el orden del giro.
+
+**Lo nuevo.** Esta regla, que la rama original había demostrado a mano y comprobado con código, está
+ahora verificada en Lean. *Confianza: la cuenta está comprobada en Lean; la forma del vector de
+hipercarga (de dónde salen a, b y k) viene de la rama original, comprobada con código.*
+
+## 18 de diciembre (primera entrada): tres familias y cuatro planos intercambiables son la misma cosa
+
+**De dónde partimos.** En la cuerda de este proyecto hay un giro de orden 6: una operación que,
+repetida seis veces, deja todo como estaba. Las direcciones que ese giro no mueve forman un pequeño
+«cristal» de 8 dimensiones. Dentro de él hay cuatro copias de la red hexagonal (la de un panal de
+abejas): una hace de **plano del espacio-tiempo** (las dos direcciones que, junto con las dos de la
+cuerda, dan las 4 dimensiones que vemos) y las otras tres son **rectas de familias**, de donde salen
+las partículas de materia.
+
+**El pegado.** Las cuatro copias no están sueltas: hay que añadir unos vectores que las unen, y
+esos vectores se describen con un código de cuatro palabras. Cada palabra dice qué copias «toca».
+Cada copia tocada aporta ½ a una cuenta, y para que la cuerda sea consistente la suma tiene que ser
+un número entero: por eso cada palabra toca 2 o 4 copias.
+
+**Lo nuevo.** Hemos demostrado en Lean (un programa que comprueba demostraciones matemáticas paso a
+paso, sin dejar nada a la confianza) que:
+- solo hay **tres maneras** de hacer ese pegado: tocarlo todo siempre («repetición»), tocar siempre
+  el espacio-tiempo y una misma recta, o una mezcla;
+- el número de familias que da un plano usado como espacio-tiempo es **3 × (palabras que no lo tocan)**:
+  el 3 viene de la rotación de un tercio de vuelta, porque |1 − e^{2πi/3}|² = 2 − 2·cos(120°) =
+  2 + 1 = 3;
+- y, sobre todo, que **son lo mismo**: «cualquiera de los cuatro planos da 3 familias», «el pegado es de
+  repetición», «no hay partículas de fuerza extra que salgan del pegado» y «los cuatro planos se pueden
+  intercambiar de las 24 maneras posibles» (4 × 3 × 2 × 1 = 24).
+
+**Por qué importa.** Antes eran observaciones sueltas, comprobadas modelo a modelo. Ahora son una
+sola propiedad. Y de esa misma estructura salen, como ya se había visto, las 3 × 3 × 3 = 27 cargas de
+cada familia y unos «pesos» de las fuerzas 6, 6 y 10, cuya razón 10/6 = 5/3 es justo la que hace
+que las fuerzas se unifiquen, con sin²θ_W = 6/(6 + 10) = 3/8, el valor clásico de la gran
+unificación. *Confianza: el teorema está comprobado en Lean; el punto de partida (que el cristal
+contiene esas cuatro copias pegadas así) y los pesos 6, 6, 10 están comprobados con código en la rama
+original.*
+
+**Qué falta.** Atar el 5/3 directamente a este código de cuatro palabras, sin pasos intermedios, y
+llevar a Lean otras dos piezas: el precio mínimo de la hipercarga a cada nivel y la regla «familias =
+puntos fijos».
+
+## 18 de diciembre (cuadragésima segunda entrada): un modelo de gran unificación con 3 familias y con la pieza que faltaba
 
 En las cuerdas clásicas, de «nivel» 1, había dos problemas a la vez. El peso de la hipercarga no podía bajar de 17/3, cuando lo medido pide unos 5/3. Y faltaba la partícula que rompe la gran unificación, el llamado «adjunto», de 24 componentes en SU(5). Subir de nivel resolvía lo segundo, pero los modelos que habíamos construido no tenían familias.
 

@@ -15101,3 +15101,154 @@ date = "2026-12-18"
 depends_on = ["R2242", "R2244", "R2245", "R2246", "R2247", "R2147"]
 assumptions = ["field-theory breaking assumed possible (flat directions not computed)"]
 evidence = ["notes/front-a-29.md"]
+
+[[result]]
+id = "R5000"
+title = "Democracy theorem, part 1 (Lean): with the R2083 setting (S contains A2(2)^4 = K + L1 + L2 + L3 with index 4; every non-zero element of each 2-part discriminant F4 has value 1/2; the 2-glue is the graph of an additive map F4 -> F4^3), the contact pattern of each line map never has exactly two zeros and every other pattern occurs; an isotropic glue is of exactly one type: repetition (three words of weight 4), one line (three words of weight 2 through one line) or mixed (weights 2, 4, 4); the shape (2, 2, 4) never occurs. Up to contact patterns 1, 3 and 9 glues (13 isotropic out of 512)"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2083"]
+assumptions = ["the R2083 setting (index-4 sublattice A2(2)^4, values 1/2, graph form of the glue) is taken as hypothesis"]
+evidence = ["lean:FourDStrings.Democracy.pattern_valid", "lean:FourDStrings.Democracy.pattern_realised", "lean:FourDStrings.Democracy.classification", "lean:FourDStrings.Democracy.count_types", "lean:FourDStrings.Democracy.mem_allGlues", "lean:FourDStrings.Democracy.allGlues_length", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5001"
+title = "Democracy theorem, part 2 (Lean): D_1^2 det I = 15552 and det I h^2 = 1728 give D_1 = 3 h exactly (natural numbers); with h = |H_P| the number of glue words missing plane P, the spacetime plane K always has h = 1, so D_1 = 3 (every word touches K)"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2083"]
+assumptions = ["det of the gauge lattice with plane P as spacetime = 1728 / |H_P|^2 (R2083)"]
+evidence = ["lean:FourDStrings.Democracy.d1_of_det", "lean:FourDStrings.Democracy.hP_spacetime", "lean:FourDStrings.Democracy.d1_spacetime", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5002"
+title = "Democracy theorem, part 3 (Lean): for every isotropic glue the following are equivalent: (a) each of the four planes K, L1, L2, L3, used as the spacetime plane, gives D_1 = 3; (b) repetition glue; (c) no glue word of weight 2, i.e. no roots of S from the glue (by R2084 this is S = A2 x D4 = D4 x Z[omega]); (d) the multiset of word supports is invariant under the adjacent transpositions of the four planes, which generate S4. So 'spacetime and the three family lines are interchangeable' and 'three families on every plane' are the same condition"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R5000", "R5001", "R2084"]
+evidence = ["lean:FourDStrings.Democracy.democracy", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5003"
+title = "Democracy theorem, part 4 (Lean): by type, the permutations of the four planes preserving the glue supports number 24 (all of S4), 4 and 4, and the planes with D_1 = 3 number 4, 2 and 2, the others having D_1 = 12 (one line) or 6 (mixed): the D_1 and O(S) columns of the R2085 table (Leech, N(D4^6): 3,3,3,3 with S4; N(A2^12) D_L = 1: 3,12,12,3; M24: 3,3,6,6) follow from the glue type alone"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R5000", "R5001", "R2085"]
+evidence = ["lean:FourDStrings.Democracy.by_type", "lean:FourDStrings.Democracy.perms_spec", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5004"
+title = "Right-moving factor (Lean): |1 - e^(2 pi i a)|^2 = 2 - 2 cos(2 pi a); for the Z6-II angles a = 1/6, 1/3, 1/2 (sum 1) the factors are 1, 3, 4, product 12; 1296 * 12 = 15552 and 15552 / 3^2 = 1728, i.e. D_1 = 3 <=> det I = 1728 in the NSV count"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = []
+evidence = ["lean:FourDStrings.Democracy.norm_sq_one_sub_exp", "lean:FourDStrings.Democracy.right_factor", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5005"
+title = "Family and level arithmetic (Lean): 3^3 = 27 family charges (R2081) and the equal levels k3 = k2 = 6, k_Y = 10 (R2023) give k_Y / k2 = 5/3 and sin^2 theta_W = k2 / (k2 + k_Y) = 3/8; together with R5002 the repetition glue carries the whole chain 'four interchangeable planes => three families on each => 3^3 => 5/3'"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R5002", "R2081", "R2023"]
+assumptions = ["only the final arithmetic is formal; R2081 and R2023 are paper + code"]
+evidence = ["lean:FourDStrings.Democracy.families_and_levels", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5006"
+title = "Schellekens congruence and equal-level values (Lean): k_Y = 2|phi_Y|^2 - k2 - 4 k3/3 with |phi_Y|^2 even gives 3 k_Y + 3 k2 + 4 k3 = 0 mod 12 (R2100); at equal levels k3 = k2 = k the values are 4m - 7k/3 and |phi_Y|^2 = 2k gives k_Y = 5k/3, i.e. k_Y/k2 = 5/3 at every level (R2180)"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2100"]
+assumptions = ["the norm formula and the evenness of |phi_Y|^2 (R2100) are hypotheses"]
+evidence = ["lean:FourDStrings.LevelGap.schellekens", "lean:FourDStrings.LevelGap.equal_level_values", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5007"
+title = "Level-k hypercharge gap (Lean, arithmetic core of R2143): with phi_Y = (x, ..., x) + z on a k-block orbit, |x|^2 = 2a >= 2, |z|^2 = 2b, the ratio k_Y/k2 = 4a - 7/3 + 4b/k is >= 5/3, equals 5/3 iff a = 1 and b = 0 (x a root, no hidden part: the diagonal X boson of SU(5)_k), and otherwise is >= 5/3 + 4/k"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2143"]
+assumptions = ["the block form of phi_Y, the evenness of the block lattices and the X-boson reading are from R2143 (paper + code)"]
+evidence = ["lean:FourDStrings.LevelGap.gap", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5008"
+title = "Level-k floors (Lean): 5/3 + 4/k = 17/3, 11/3, 3, 7/3 at k = 1, 2, 3, 6 (the cycle lengths of the 6A shape 1^2 2^2 3^2 6^2), each attained at a = b = 1"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R5007"]
+evidence = ["lean:FourDStrings.LevelGap.gap_values", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5009"
+title = "Twist selection (Lean): an order-6 right twist with angles (a, b, c)/6 on the three internal planes, a, b, c non-zero mod 6 and a + b + c = 0 mod 6, has every proper power g^2, g^3, g^4 fixing some plane iff {a, b, c} = {1, 2, 3} or its conjugate {5, 4, 3}: the angles 1/6, 1/3, 1/2 with 1/6 + 1/3 + 1/2 = 1, i.e. Z6-II; Z6-I (1, 1, 4) has g^2, g^4 with no fixed plane. With the helicity-pairing lemma of R1800 this is 'every orbit of length > 1 is vector-like' <=> Z6-II"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1800"]
+assumptions = ["the pairing lemma (a power fixing a plane pairs both helicities with equal phases) is R1800, paper + code"]
+evidence = ["lean:FourDStrings.TwistSelection.fixes_all_powers_iff", "lean:FourDStrings.TwistSelection.z6ii_generator_free", "lean:FourDStrings.TwistSelection.z6i_fails", "lean:FourDStrings.TwistSelection.angles_sum", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5010"
+title = "6A norm ladder (Lean, arithmetic of R1801): with left vacuum energies E = -1, -1/6, -1/3, -1/2 in the sectors 0, +-1, +-2, 3 and oscillator modes in (1/m)N (m = 1, 6, 3, 2), a non-zero massless momentum has p^2 = -2E: 2, 1/3, 2/3, 1; the family norm 1/3 occurs only in the +-1 sectors"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1801"]
+assumptions = ["the 6A vacuum energies (R1120) and the mass formula p^2/2 + N + E = 0 are inputs"]
+evidence = ["lean:FourDStrings.TwistSelection.norm_ladder", "lean:FourDStrings.TwistSelection.ladder_values", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5011"
+title = "Coset lemma and net index (Lean, R1802): -h = h iff the order of h divides 2, so the coset I* + h is vector-like iff h has order 1 or 2 mod I*; the net index D_1([q in C] - [-q in C]) per family charge is 0 or +-D_1. With R5009 and R5010 this is the formal skeleton of 'in Z6-II the net families are exactly the D_1 fixed points'"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1802", "R5009", "R5010"]
+evidence = ["lean:FourDStrings.TwistSelection.coset_vectorlike_iff", "lean:FourDStrings.TwistSelection.net_index", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5012"
+title = "The 5/3 is level democracy (exact code + Lean): in a trinification reading of three lines (27 = (3,3b,1) + (1,3,3b) + (3b,1,3)), a hypercharge Y = a T8_L + b T3_R + c T8_R is fixed by the measured charges of Q (1/6), D (-1/3), u^c (-2/3), d^c and D^c (1/3) to a^2 = c^2 = 1/3, b^2 = 1, giving the standard lepton content (L, H_d at -1/2, H_u at 1/2, e^c at 1, two neutral singlets) with integer electric charges; then k_Y = k_L/3 + 4 k_R/3, so k_Y/k_L = 5/3 (and sin^2 theta_W = 3/8) iff k_R = k_L. With the S3 among the family lines (R2205) or the equal root norms (R2023) the two lines have equal level, hence 5/3"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2022", "R2023"]
+assumptions = ["trinification-type reading of the lines (colour, SU(2)_L, SU(2)_R in three SU(3) lines); Cartan generators normalised as T3"]
+evidence = ["lean:FourDStrings.LevelGap.five_thirds_iff_equal_levels", "tests/test_opus_b_trinification.py::test_r5012_hypercharge_coefficients_and_27", "tests/test_opus_b_trinification.py::test_r5012_five_thirds_iff_equal_levels", "src/strings4d/opus_b_trinification.py", "notes/opus-b-democracy.md"]

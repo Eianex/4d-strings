@@ -157,3 +157,38 @@ def test_r1963_third_sector_cubes_so10b():
     inv = h.all_cubic_invariants(md)
     assert h.w_rule_holds(inv)
     assert inv[((4, 4, 4), False, True)] == 12
+
+
+ROW_80 = {"lattice": "E8^3", "labels": [["A1", "A2", "A5"], ["A2", "A2"], ["D4"]], "det": 108,
+          "group": [["A1", 4], ["A2", 2], ["A5", 2]], "lift": [0, 2, 0, 0, 0, 2]}
+ROW_70 = {"lattice": "E8^3", "labels": [["A1", "A2", "A5"], ["A2", "A2"], ["D4"]], "det": 27,
+          "group": [["A1", 1], ["A2", 2], ["A5", 2]], "lift": [0, 1, 0, 0, 1, 2]}
+
+
+@SLOW
+def test_r1961_row80_leak_three_without_d_flat():
+    """Census row 80 (D_1 = 12): the SU(6) with 36 charged 1/3-sector fields has, besides GG, two
+    charge-clean hypercharges with leak 3 (k_Y = 11/3) and no D-flat breaking at all; the other
+    SU(6) (neutral 1/3 sector) has only GG."""
+    md = h.census_model(ROW_80)
+    rds = H.readings(md)
+    q0, q4 = (h.three_questions(md, rds[k]) for k in ("A5#0", "A5#4"))
+    assert q0["third"] == 0 and [(round(k * 3), lk) for k, lk, _s, _f in q0["q1"]] == [(5, 0.0)]
+    assert q4["third"] == 36
+    assert sorted((round(k * 3), round(lk), st, fr) for k, lk, st, fr in q4["q1"]) == [
+        (5, 0, 6, 0), (11, 3, 0, 0), (11, 3, 0, 0)]
+    assert not q4["q2"]
+
+
+@SLOW
+def test_r1962_row70_flipped_without_d_flat_breaking():
+    """Census row 70 (D_1 = 24): the flipped hypercharges (k_Y 8/3, leak 2) of the SU(6) with a
+    neutral 1/3 sector; stage A passes, but with each flipped Y there is no D-flat breaking."""
+    md = h.census_model(ROW_70)
+    rd = H.readings(md)["A5#0"]
+    q = h.three_questions(md, rd)
+    assert q["third"] == 0 and q["q2"] and q["q3"]
+    flipped = [y for y in q["ys"] if abs(y["kY"] - 8 / 3) < 1e-9]
+    assert len(flipped) == 12
+    for y in flipped:
+        assert not H.breaking_filter(md, rd, f_flat=False, yfam=(y["y0"], y["N"])).feasible

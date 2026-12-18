@@ -232,7 +232,8 @@ def three_questions(md, rd) -> dict:
     q1: three-family hypercharges as (k_Y, leak, stuck roots, fractional colourless states);
     q2: does 0 lie in the cone of the commutant charges of the SU(3) x SU(2) singlets (D-flat
     breaking without hypercharge, stage A); and the same without the 1/3 sector;
-    q3: stage A with cubic F-flatness."""
+    q3: stage A with cubic F-flatness; third: chiral superfields of theta^2, theta^4 charged
+    under the visible factors."""
     from strings4d import front_a20 as H
     ys = [h for h in H.hypercharges(md, rd) if h["families"]]
     q1 = sorted((round(h["kY"] * 6) / 6, round(H.leak(md, rd, h["y0"]) * 6) / 6,
@@ -241,8 +242,11 @@ def three_questions(md, rd) -> dict:
     a_d = H.breaking_filter(md, rd, f_flat=False)
     a_d3 = H.breaking_filter(md, rd, f_flat=False, exclude_sectors=(2, 4))
     a_df = H.breaking_filter(md, rd, f_flat=True)
+    prs = [md.grp.factors[i][2] for i in rd.visible]
+    third = sum(1 for k, _q, x in md.fields
+                if k in (2, 4) and any(np.linalg.norm(p @ x) > 1e-9 for p in prs))
     return {"q1": q1, "q2": a_d.feasible, "q2_without_third": a_d3.feasible,
-            "q3": a_df.feasible, "ys": ys}
+            "q3": a_df.feasible, "ys": ys, "third": third}
 
 
 # ================================================================ R1963: every invariant

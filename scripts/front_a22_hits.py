@@ -7,8 +7,9 @@ scripts/front_a22_census.py (factors with three net families and a charged 1/3 s
 Each row rebuilds the exact model (five to fifteen minutes with one CPU) and prints, for every
 GUT reading: q1 = the three-family hypercharges as (k_Y, leak, stuck root pairs, fractional
 colourless states), q2 = D-flat breaking without hypercharge (with and without the 1/3
-sector), q3 = the same with cubic F-flatness. Rows used in notes/front-a-22.md: 29, 5, 103,
-132, 133, 144, 154, 100, 189 (E lattices, first 242 rows).
+sector), q3 = the same with cubic F-flatness, and the number of 1/3-sector fields charged under
+the visible factor. Rows used in notes/front-a-22.md (the 310-row census): 29, 5, 103, 144, 132,
+100, 133, 154, 189, 263, 298, 13, 37, 72, 80, 75, 70, 207, 284, 243.
 """
 import json
 import sys
@@ -29,7 +30,8 @@ def main(path, sel):
         for name, rd in H.readings(md).items():
             q = h.three_questions(md, rd)
             print(f"  {name}: q1={q['q1']} q2={q['q2']} q2(no 1/3)={q['q2_without_third']} "
-                  f"q3={q['q3']} free directions={[y['N'].shape[1] for y in q['ys']]}",
+                  f"q3={q['q3']} 1/3-sector charged={q['third']} "
+                  f"free directions={[y['N'].shape[1] for y in q['ys']]}",
                   flush=True)
 
 

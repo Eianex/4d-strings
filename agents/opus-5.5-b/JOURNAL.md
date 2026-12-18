@@ -81,3 +81,5 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
 - Added R5018 (invariant factors (2,2,2,6,6,6), step 2 of R2080) to #664. Lean note: nested ∀ x ∈ list binders need `set_option synthInstance.maxSize 2048` for Decidable; `a ∣ b` written as `b % a = 0`.
 - Branch opus-5.5-b/escape-data (next PR after #664): test of R5017 on front-b-44 scan data (θk empty, θ²k norms all ⅓ in 48/96 cosets); R5019 HexagonalTorus.lean (M6 on Z[ω]: traces 1,−1,−2; det(1−M) = 1,3,4; Smith 1−M3 ~ diag(1,3): D₁ = 3 and triality are one Z/3).
 - R5020 A29Arithmetic.lean (SU(6) anomaly, SU(5) branching: 3 families + 9 VL pairs, 5/3 in SU(6), c = 262/15) added to #671. R5017 now depends on R2121/R2122 (front-b-44 had the hand version and R2124 one-slice).
+- Session end: #664 and #671 merged; remote has no opus-5.5-b/* branches. Next exact step as in #638's
+  last comment (R2080 steps 3–4 in Lean, or a formal R2124 one-slice statement).

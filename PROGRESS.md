@@ -4,6 +4,21 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (trigésima primera entrada) · Frente B, parte 41: sin²θ_W = 3/8, B−L forzada y cargas enteras son teoremas para todo modelo «familias = puntos fijos» con el patrón 3×3×3; la red de carga es A₂(2)³
+
+**Qué salió.**
+- **R2020.** Con el patrón 3³ y D₁ = 3, las raíces de una sola línea generan todo I*. Su determinante es (1/12)³ = 1/1728 = det I*, así que I ≅ A₂(2)³. Junto con el plano del espacio-tiempo, el espacio fijo contiene cuatro copias de A₂(2). *Demostración + código, en 5 modelos.*
+- **R2021.** La trialidad compartida es un teorema: todo estado del sector k, incluidos los masivos, tiene trialidad (k, k, k). *Comprobado con el motor exacto.*
+- **R2022.** B−L e Y están forzadas. Con la lectura leptónica, B−L = (t₂−t₁)/3 y todas las cargas son enteras. Con la lectura de color, B−L = −(t₁+t₂)/3 y Q ≡ 2k/3 mod 1, el patrón del Modelo Estándar. *Simbólico.*
+- **R2023.** Toda raíz que actúa sobre las familias tiene norma ⅓, de donde k₃ = k₂ = 6, k_Y = 10 y k_Y/k₂ = 5/3. *Simbólico.*
+- **R2024.** A un lazo, el MSSM da M_U = 2,0×10¹⁶ GeV y α_s = 0,117; sin SUSY, α_s = 0,071. El nivel 6 cuesta α_string ≈ 0,25 y una escala de cuerda ≈ 9,3×10¹⁷ GeV, √6 más lejos de M_U que a nivel 1. *Comprobado con código.*
+- **R2025.** En los modelos abelianos hay 54 marcos izquierda-derecha equivalentes, así que allí B−L no es una predicción. *Comprobado con código.*
+- **R2026–R2027.** Si una línea lleva color: los quarks están en los puntos fijos y los antiquarks solo en el sector ⅓, sin singletes de color con carga fraccionaria. Cada paso usa solo el patrón y D₁ = 3, sin H1 ni SUSY. *Argumento físico.*
+
+**Abierto:** derivar el patrón 3³ de D₁ = 3 (front-b-43).
+
+**Registro:** R2020–R2027.
+
 ## 18 de diciembre de 2026 (trigésima entrada) · Frente A, parte 21: una línea de Wilson ℤ₃ rompe SU(6) exactamente al Modelo Estándar con k_Y = 5/3, pero a nivel 1 eso obliga a cargas fraccionarias
 
 **Qué salió.**

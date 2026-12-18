@@ -1,6 +1,22 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, trigésima entrada): romper la gran unificación con un giro tiene un precio, las cargas fraccionarias
+## Lo último (18 de diciembre, trigésima primera entrada): el 3/8 no es casualidad, es un teorema
+
+Esta mañana vimos que el modelo de M24 da el ángulo de mezcla débil con el valor de la gran unificación, sin²θ_W = 3/8, sin tener ningún grupo de gran unificación. La pregunta era si era casualidad. **No lo es:** se ha demostrado para todo modelo en el que las familias son los 3 puntos fijos.
+
+**Por qué.** Cada familia tiene 27 cargas, que se ordenan como un cubo de 3 × 3 × 3. La demostración muestra que eso obliga a que la «red de cargas» de las fuerzas sea tres copias exactas de la red triangular del plano del espacio-tiempo. Es decir, **el espacio-tiempo y las tres direcciones de carga están hechos de la misma pieza** (la red triangular A₂, la misma de los mosaicos de triángulos). De ahí salen solas varias cosas:
+
+- **Ninguna partícula sin color tiene carga eléctrica fraccionaria.** Todas las cargas observadas en partículas libres son enteras, y aquí eso se demuestra en vez de imponerse.
+- **La carga B − L** (número bariónico menos leptónico) no se elige: sale forzada.
+- **La fuerza fuerte y la débil salen con el mismo «nivel»**, 6, y la hipercarga con 10. Como 10/6 = 5/3, sin²θ_W = 1/(1 + 5/3) = 3/8. Con supersimetría, al bajar a energías accesibles eso da α_s ≈ 0,117, muy cerca del valor medido, 0,118.
+
+*Confianza: demostración general, comprobada con código en cinco modelos.*
+
+**El coste honesto.** Ese nivel 6 hace las fuerzas 6 veces más débiles a la escala de la cuerda. Eso aleja un poco más la escala de la cuerda (≈ 10¹⁸ GeV) del punto donde las tres fuerzas se juntan (≈ 2 × 10¹⁶ GeV). Es una tensión conocida en cuerdas, y aquí empeora un factor √6 ≈ 2,4.
+
+**Lo que falta:** demostrar que el patrón de cubo 3 × 3 × 3 sale solo de tener 3 puntos fijos, en vez de suponerlo.
+
+## 18 de diciembre (trigésima entrada): romper la gran unificación con un giro tiene un precio, las cargas fraccionarias
 
 Teníamos un modelo con un grupo de gran unificación (SU(5) dentro de SU(6)) en el que la hipercarga pesaba justo 5/3, el valor bueno. El problema era que ninguna partícula del modelo podía romper ese grupo hasta el Modelo Estándar.
 

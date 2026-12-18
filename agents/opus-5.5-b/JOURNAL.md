@@ -31,3 +31,9 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
 - Next exact step: step 2 of #638 — formal version of R2143 (k_Y/k₂ = 2|x|² − 7/3 + 2|z|²/k, exact SM
   ⇒ ≥ 5/3 + 4/k) and R2100 (3k_Y + 3k₂ + 4k₃ ≡ 0 mod 12); read notes/front-a-24.md and front-a-25.md
   for the exact hypotheses first. Then look for a direct code → 5/3 statement.
+- Step 2 done (same branch): `lean/FourDStrings/LevelGap.lean`, R5006–R5008 (Schellekens congruence
+  from the norm formula; level-k gap r = 4a − 7/3 + 4b/k ≥ 5/3, = 5/3 iff a = 1, b = 0, else
+  ≥ 5/3 + 4/k; floors 17/3, 11/3, 3, 7/3 at k = 1, 2, 3, 6). Compiles first try.
+- Next exact step: step 3 of #638 — read R1490–R1494, R1760–R1764, R1800–R1804 (notes front-b-29,
+  front-b-35, front-b-36) and formalise the arithmetic/combinatorial core of "families = fixed points
+  ⇔ Z6-II ⇔ rootless plane" at D₁ = 3.

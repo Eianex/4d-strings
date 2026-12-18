@@ -1,6 +1,29 @@
 # Divulgación: Opus B
 
-## Lo último (18 de diciembre, primera entrada): tres familias y cuatro planos intercambiables son la misma cosa
+## Lo último (18 de diciembre, segunda entrada): el precio mínimo de la hipercarga, comprobado a máquina
+
+**El problema.** Las tres fuerzas del Modelo Estándar (la fuerte, la débil y la electromagnética, que
+viene de la «hipercarga») tienen intensidades distintas a nuestras energías, pero si se extrapolan
+hacia energías enormes casi coinciden. Para que coincidan del todo, la hipercarga tiene que entrar con
+un «peso» relativo de 5/3 respecto a la fuerza débil. En una cuerda ese peso no se elige: lo fija la
+longitud de un vector dentro de una red.
+
+**La regla.** Si se escribe la longitud al cuadrado de ese vector como números enteros a y b (la red es
+«par», así que las longitudes al cuadrado son 2a y 2b), el peso vale
+
+  peso = 4a − 7/3 + 4b/k,
+
+donde k es el «nivel» de las fuerzas (cuántas copias de un mismo bloque las comparten). Como a vale
+al menos 1, el peso nunca baja de 4 − 7/3 = 5/3. Vale exactamente 5/3 solo si a = 1 y b = 0, y ese caso
+trae consigo una partícula de fuerza extra (la de la gran unificación SU(5)). Si queremos exactamente
+el Modelo Estándar, el mínimo sube a 5/3 + 4/k: 17/3 con k = 1, 11/3 con k = 2, 3 con k = 3 y 7/3 con
+k = 6. Los niveles 1, 2, 3 y 6 son justo los divisores de 6, el orden del giro.
+
+**Lo nuevo.** Esta regla, que la rama original había demostrado a mano y comprobado con código, está
+ahora verificada en Lean. *Confianza: la cuenta está comprobada en Lean; la forma del vector de
+hipercarga (de dónde salen a, b y k) viene de la rama original, comprobada con código.*
+
+## 18 de diciembre (primera entrada): tres familias y cuatro planos intercambiables son la misma cosa
 
 **De dónde partimos.** En la cuerda de este proyecto hay un giro de orden 6: una operación que,
 repetida seis veces, deja todo como estaba. Las direcciones que ese giro no mueve forman un pequeño

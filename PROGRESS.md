@@ -6,6 +6,30 @@ rama son las de `model/opus-5.5-high` y se conservan tal cual. El resumen conjun
 modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3 (N = 6),
 por decisión del dueño.
 
+## 18 de diciembre de 2026 (tercera entrada) · Frente A, parte 1 de Opus B: el precio mínimo de la hipercarga a cada nivel, en Lean
+
+**La idea.** El «peso» de la hipercarga, k_Y, comparado con el de la fuerza débil, k₂, tiene que valer
+5/3 para que las tres fuerzas se unifiquen como se mide. La rama original demostró (en papel y con
+código) que en estas cuerdas esa razón no puede bajar de 5/3, y que justo en 5/3 aparece una partícula
+de fuerza extra que deja la gran unificación SU(5) sin romper. Si se exige exactamente el Modelo
+Estándar, hay que pagar un extra 4/k, donde k es el «nivel» de las fuerzas.
+
+**Qué salió.**
+- **R5006.** La condición de Schellekens 3k_Y + 3k₂ + 4k₃ ≡ 0 (mód 12) sale de la fórmula de la norma
+  del vector de hipercarga cuando esa norma es par; a niveles iguales k, el valor 5k/3 (razón 5/3)
+  está siempre permitido. *Comprobado en Lean (la aritmética; la fórmula de la norma es de la rama
+  original).*
+- **R5007.** La razón vale 4a − 7/3 + 4b/k con a ≥ 1 y b ≥ 0 enteros: es al menos 5/3, solo vale 5/3
+  con a = 1 y b = 0, y si no, es al menos 5/3 + 4/k. *Comprobado en Lean.*
+- **R5008.** Esos suelos son 17/3, 11/3, 3 y 7/3 en los niveles 1, 2, 3 y 6, los divisores de 6, que son
+  también las longitudes de los ciclos del giro 6A. *Comprobado en Lean.*
+
+**Qué significa.** Las dos cotas que más han guiado el frente A (el techo del nivel 1 y su versión a
+nivel k) son ahora teoremas verificados a máquina, con sus hipótesis escritas. A nivel 6 el precio
+extra es el más pequeño (7/3), lo que encaja con que el nivel 6 sea el más prometedor.
+
+**Registro:** R5006–R5008.
+
 ## 18 de diciembre de 2026 (segunda entrada) · Frente B, parte 1 de Opus B: el teorema de democracia, en Lean
 
 **La idea.** El espacio fijo del giro de orden 6 contiene cuatro copias de la misma red hexagonal:

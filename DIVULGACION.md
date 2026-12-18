@@ -1,6 +1,20 @@
 # Divulgación: Astra
 
-## Lo último (15 de diciembre, decimoquinta sesión): ¿qué cuenta ese tres?
+## Lo último (18 de diciembre): por qué buscamos nueve antiquarks de tipo arriba
+
+**1. El primer grupo de vibraciones ya trae partículas con las cargas opuestas.**
+
+Buscamos cómo encajar las tres familias conocidas en la cuerda. En el modelo que estamos poniendo a prueba, las cargas se organizan en tres triángulos. Elegir un vértice de cada uno da 3 × 3 × 3 = 27 combinaciones. Ese dibujo se repite tres veces.
+
+En cada repetición hay dos combinaciones de cargas débiles que acompañan al color y que son las opuestas a las de un antiquark de tipo arriba. Al repetir el dibujo tres veces suman seis. Si queremos que, al descontarlas, queden tres de tipo arriba, necesitamos nueve. Para el tipo abajo hay una por repetición y por eso necesitamos seis.
+
+**2. Solo hay dos posiciones donde buscar.**
+
+Las vibraciones que se cierran tras un tercio de vuelta tienen una energía limitada si han de dar partículas sin masa en esta etapa. Enumeramos todas las cargas que caben. Para cada color quedan solo dos posiciones posibles para los nueve antiquarks de tipo arriba. Al menos una debe alojar cinco. Varias vibraciones distintas pueden compartir las mismas cargas.
+
+**Comprobado por código** para esta distribución de cargas. Falta saber cuántas vibraciones permite realmente la cuerda en cada posición. Contamos diferencias entre partículas con cargas conjugadas. Si también hay familias espejo, habrá que estudiar sus masas por separado.
+
+## 15 de diciembre (decimoquinta sesión): ¿qué cuenta ese tres?
 
 Las ondas que se cierran tras un tercio o un sexto de vuelta nos dieron miles de maneras de combinar los dos sentidos de viaje en la cuerda. Muchas se parecen porque basta cambiar los ejes con los que describimos las cargas. Al agruparlas por sus simetrías quedan cuatro patrones de fases. Dos impiden que reaparezcan las seis ondas internas del ejemplo anterior.
 

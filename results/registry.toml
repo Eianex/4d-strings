@@ -14705,3 +14705,399 @@ date = "2026-12-18"
 depends_on = ["R2143", "R2144", "R2145", "R2146", "R1864"]
 assumptions = ["the adjoint vev breaking is field-theoretic (flat direction not computed)"]
 evidence = ["notes/front-a-25.md"]
+[[result]]
+id = "R2120"
+title = "Front B-44 theta^2 scan: net chirality of the theta^2 / theta^4 pair at every charge, exact engine, every chiral coset. The 12 D_1 = 3 planes of omega.(2 3)(4 5) in N(D4^6) (R1982, 96 cosets): theta^2 and theta^4 have no massless states at all. The 9 det I = 432 (D_1 = 6) planes of the 1.2.3 element (R2040; 216 cosets): theta^2 is chiral (6 net charges per coset) but every net charge is a sextet corner of the line colour, never a (anti)triplet. The det I = 108 (D_1 = 12) plane (80 cosets, 18 net charges each): 72 cosets have no SU(3) at all; 8 have an index-3 SU(3) (roots c^2 = 2/3, not a line) under which theta (12 copies) and theta^2 (3 copies) both carry 3 + 3bar + 3 singlets of the same chirality (Standard-Model colour balance; the triality lock does not apply; one anomalous U(1)). With line colour, no coset has net 3bar antiquarks in theta^2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1982", "R1983", "R2040", "R2042", "R2043"]
+assumptions = ["the exact engine front_a3 (R1800) with trivial lift signs", "colour simple roots of the 1.2.3 planes = the A2 among the c^2 = 1/3 roots of the first coset"]
+evidence = ["tests/test_front_b44.py::test_r2120_d1_three_planes_theta2_empty", "tests/test_front_b44.py::test_r2120_d1_six_planes_no_antitriplets", "tests/test_front_b44.py::test_r2120_slow_rescan_one_plane", "scripts/front_b44_scan.py", "notes/front-b-44.md"]
+slow_evidence = ["tests/test_front_b44.py::test_r2120_slow_rescan_one_plane"]
+
+[[result]]
+id = "R2121"
+title = "Front B-44 triality lock for G = <theta> x <k>: with k of order 2 acting on the left movers only and fixing I, the charges of sector theta^j k^l lie in I* + (j + 3l) h, so the colour triality is j t_1 (triality is a homomorphism G -> Z/3; an element of order 2 maps to 0), and the helicities are those of theta^j (one helicity for j = 1, 5). Left-handed colour antitriplets can only sit in theta^2 and theta^2 k. The correct k = theta^3_L carries the shift 3h: on untwisted states it equals theta^3 and keeps colour (without the shift the engine finds no SU(3) in <theta k>)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2043"]
+assumptions = ["projection of any fixed sublattice of the unimodular Gamma onto I lies in I*", "k acts trivially on the right movers"]
+evidence = ["tests/test_front_b44.py::test_r2121_only_j2_sectors_hold_left_antitriplets", "notes/front-b-44.md"]
+
+[[result]]
+id = "R2122"
+title = "Front B-44 norm bound: the left vacuum energy -1 + sum phi(1 - phi)/2 of w^j (6A angles) gives maximal massless norms 2, 1/3, 2/3, 1, 2/3, 1/3 for j = 0..5. theta^2 k twists the left movers by w^5: its massless charges have norm exactly 1/3. In line coordinates (I* + j h = {n_i = j mod 3 on all three lines}, n = x1 + x2) the class j = 2 has exactly 27 vectors of norm <= 1/3, namely -S27 = (3bar, 2)_{-1/6} (18) + (3bar, 1)_{+1/3} (9) with the R1985 hypercharge Y = n/6 on the weak line; a u^c (3bar, SU(2)_L singlet, 6Y = -4) needs the weak component 2u^3 and norm >= 2/3, so it can only come from the pure theta^2 twist"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1985", "R2020", "R2121"]
+assumptions = ["I = A2(2)^3 with the 3^3 family pattern (R2020)", "massless states without oscillators (oscillators lower the norm and leave the class)"]
+evidence = ["tests/test_front_b44.py::test_r2122_vacuum_energies", "tests/test_front_b44.py::test_r2122_short_charges_of_the_antitriplet_class", "notes/front-b-44.md"]
+
+[[result]]
+id = "R2123"
+title = "Front B-44 engine on <theta^2 k> and <theta k> (k = theta^3_L with shift 3h) for the D_1 = 3 colour model, all 12 planes x 8 chiral cosets: the cyclic orbifold <theta^2 k> = (w^5, theta_R^2, 5h) is consistent (integral multiplicities, no tachyons, U(1) anomaly free, N = 2, SU(3) x SU(3) kept); its theta^2 and theta^4 sectors are empty and its theta^2 k sector is empty (48 cosets) or has exactly 9 charges x 3 copies in both helicities (48 cosets), the conjugates -(u_c + u_C + u_ab^{b0}) of one abelian slice of families (one (3bar, 3bar) of SU(3) x SU(3)). The theta k sector of <theta k> is empty. Since every sector of G = <theta> x <k> is a subspace of the same sector of a cyclic subgroup containing it, G has no theta^2 states and its theta^2 k states lie in that slice, whatever the Bakalov-Kac phases and the discrete torsion"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1983", "R2121", "R2122"]
+assumptions = ["the exact engine front_a3 accepts any cyclic element (left rotation, right rotation, shift); trivial lift signs", "subspace property: the G-projection of a sector refines the projection by any cyclic subgroup that contains the twist"]
+evidence = ["tests/test_front_b44.py::test_r2123_theta2k_sector_slice", "tests/test_front_b44.py::test_r2123_scan_all_planes", "tests/test_front_b44.py::test_r2124_theta_k_model", "scripts/front_b44_scan.py", "notes/front-b-44.md"]
+slow_evidence = ["tests/test_front_b44.py::test_r2124_theta_k_model"]
+
+[[result]]
+id = "R2124"
+title = "Front B-44 obstruction: every left-handed colour antitriplet of G = <theta> x <theta^3_L> on the D_1 = 3 colour model lies in one slice -(u_c + u_C + u_ab^{b0}). For any hypercharge commuting with SU(3)_c x SU(2)_L (SU(2)_L inside the second SU(3), the only way to get doublets at the fixed points), Y = beta n_C + gamma . x_ab, so all SU(2)_L-singlet antitriplets (u_C = u^3) have the same Y = 2 beta - gamma . u_ab^{b0}. u^c (-2/3) and d^c (+1/3) need two values: they cannot both be present. With the R1985 hypercharge the value is +1/3 (d^c type only), and each comes with a (3bar, 2)_{-1/6}"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1985", "R2121", "R2122", "R2123"]
+evidence = ["notes/front-b-44.md"]
+
+[[result]]
+id = "R2125"
+title = "Front B-44 no other involution: among the 2160 code automorphisms of N(D4^6) times a sign on each D4 (64 choices), the involutions that commute with omega.(2 3)(4 5), fix its fixed space pointwise (keep U(1)^6 and colour) and preserve N are exactly one, w^3 = theta^3_L. General Weyl-group elements are not scanned"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1983", "R2040"]
+evidence = ["tests/test_front_b44.py::test_r2125_theta3_left_is_the_only_involution", "scripts/front_b44_scan.py", "notes/front-b-44.md"]
+
+[[result]]
+id = "R2126"
+title = "Front B-44 verdict: in the D_1 = 3 colour model of N(D4^6), neither <theta> nor <theta> x <theta^3_L> can contain a complete Standard-Model family (Q, u^c, d^c, L, e^c) with the right chirality. Two pieces: the triality lock forces left-handed antiquarks into the 1/3 sectors (theta^2, theta^2 k); there those sectors hold at most conjugates of one abelian slice of the 3^3 families, so at most one kind of antiquark singlet. Root cause: the Standard-Model antiquarks are singlets of the second line, and the 3^3 pattern never gives a singlet of a line"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2120", "R2121", "R2122", "R2123", "R2124", "R2125"]
+evidence = ["notes/front-b-44.md"]
+
+[[result]]
+id = "R2127"
+title = "Front B-44 next step (idea to check): antiquarks outside the 3^3 pattern need 1/3-sector charges with zero weak-line component and -u on the colour line, i.e. a class with n = 0 on the weak line and n = 2 on the colour line. A single shift h moves the three lines together (n_i = j mod 3 on all lines), so this needs a second order-3 shift that distinguishes the lines (a discrete Wilson line on the weak line), the lattice analogue of how Z3 orbifolds with Wilson lines separate u^c, d^c from Q. Open lead: the D_1 = 12 plane of the 1.2.3 element has, in 8 of 80 cosets, an index-3 SU(3) under which every family carries 3 and 3bar of one chirality (R2120); read its full group (24 roots), hypercharge and any SU(2) on the same families"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2126"]
+evidence = ["notes/front-b-44.md"]
+[[result]]
+id = "R2200"
+title = "Front B-45 centraliser: C = C_{Co0}(w) of the 6A Leech element w (cycle shape 1^2 2^2 3^2 6^2) has order 41472 = 2^9 3^4 (PARI qfauto with the forms G and G w^T; three generators stored in src/strings4d/front_b45_leech.json, closure recomputed); only <w> (6 elements) acts trivially on S = Lambda^w, and C/<w> has order 6912 = |O(S)| (S = A2 x D4), so C -> O(S) is onto: every symmetry of the 6A fixed lattice extends to Leech commuting with w"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2084"]
+assumptions = ["the order 41472 is the PARI qfauto output for the pair of forms (G, G w^T), which characterises the automorphisms commuting with w; |O(S)| = 6912 also from qfauto (computed outside the tests)"]
+evidence = ["tests/test_front_b45.py::test_r2200_stored_centraliser_generators", "tests/test_front_b45.py::test_r2200_centraliser_order_and_s4", "tests/test_front_b45.py::test_r2200_kernel_on_s_is_w", "notes/front-b-45.md"]
+slow_evidence = ["tests/test_front_b45.py::test_r2200_centraliser_order_and_s4", "tests/test_front_b45.py::test_r2200_kernel_on_s_is_w"]
+
+[[result]]
+id = "R2201"
+title = "Front B-45 full S4 in Co0: C_{Co0}(w) induces all 24 permutations of the four planes {K, L1, L2, L3} of the Leech model (spacetime plane + three family lines); the frame stabiliser has 13824 elements, 576 per permutation. Explicit non-monomial generators (entries 0, +-1/4, +-1/2): t (involution, K <-> L1), f (order 4, K -> L1 -> L2 -> L3 -> K), s (order 3, L1 -> L2 -> L3), plus u (L2 <-> L3) and e (fixing every plane). This supplies the K <-> L1 and 3-cycle symmetries missing in R2086 (monomial subgroup only)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2200", "R2086"]
+evidence = ["tests/test_front_b45.py::test_r2201_explicit_s4_generators_in_co0", "tests/test_front_b45.py::test_r2200_centraliser_order_and_s4", "notes/front-b-45.md"]
+slow_evidence = ["tests/test_front_b45.py::test_r2200_centraliser_order_and_s4"]
+
+[[result]]
+id = "R2202"
+title = "Front B-45 complex Leech lattice: C_{Co0}(w) contains exactly four fixed-point-free elements of order 3 (trace -12) fixing each of the four planes; for the stored one, omega, w commutes with omega, so w lies in C_{Co0}(omega) = 6.Suz, the automorphism group of the complex Leech lattice (Lambda as a rank-12 Z[omega]-lattice); C cap C(omega) has 20736 elements and still induces all of S4, and t, f, s, u, e commute with omega. So the spacetime plane and the three family lines are four Z[omega]-lines (a D4 frame over Z[omega]) of the complex Leech lattice, permuted by Z[omega]-linear symmetries"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2200", "R2201", "R2084"]
+assumptions = ["literature: the centraliser in Co0 of a fixed-point-free element of order 3 is 6.Suz, the group of the complex Leech lattice (R. A. Wilson, J. Algebra 84 (1983) 151; SPLAG ch. 7)"]
+evidence = ["tests/test_front_b45.py::test_r2202_omega_is_a_complex_structure_commuting_with_everything", "tests/test_front_b45.py::test_r2201_explicit_s4_generators_in_co0", "tests/test_front_b45.py::test_r2200_centraliser_order_and_s4", "notes/front-b-45.md"]
+slow_evidence = ["tests/test_front_b45.py::test_r2200_centraliser_order_and_s4"]
+
+[[result]]
+id = "R2203"
+title = "Front B-45 spacetime <-> family-line exchange is a symmetry of the full string: t + rho_t and f + rho_f (rho in the 216-element centraliser of the Z6-II twist on the right lattice A2 + D4) map the even unimodular lattice Gamma_K of the Leech model onto Gamma_L1 (the model rebuilt with L1 as spacetime plane), commute with g = (w, Z6-II) and biject the 8 chiral shift cosets; hence (Gamma_K, g, h) and (Gamma_L1, g, sigma h) are the same orbifold. (Exploratory computation, not in the tests: every one of the 3456 elements of C with sigma K = P lifts, with 18 choices of rho, for each of the four planes P)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2201", "R2086"]
+evidence = ["tests/test_front_b45.py::test_r2203_spacetime_swap_is_a_symmetry_of_the_whole_string", "tests/test_front_b45.py::test_r2203_right_centraliser_order", "notes/front-b-45.md"]
+
+[[result]]
+id = "R2204"
+title = "Front B-45 chiral cosets: the K-fixing elements s, u, e lift to automorphisms of Gamma_K commuting with g and permute the 8 chiral shift cosets (+-1, +-1, +-1) (one sign per family line) as the 48 symmetries of a cube (S3 on the lines times sign flips; Hamming adjacency preserved), transitively: the 8 chiral cosets of the Leech model are one vacuum up to an exact symmetry"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2081", "R2201", "R2203"]
+evidence = ["tests/test_front_b45.py::test_r2204_k_stabiliser_acts_on_chiral_cosets_as_the_cube_group", "notes/front-b-45.md"]
+
+[[result]]
+id = "R2205"
+title = "Front B-45 family-line S3 in each vacuum: in the 48 pairs (plane permutation, coset permutation) generated by s, u, e, every chiral coset is fixed by elements inducing all 6 permutations of the three family lines, so each Leech vacuum (spacetime plane and chiral coset fixed) has an exact S3 permuting the three lines (and the 27 charges u1 + u2 + u3); with R2201-R2204, the 4 x 8 = 32 choices (spacetime plane, chiral coset) give a single theory"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2203", "R2204"]
+assumptions = ["'exact' = automorphism of (Gamma, g) fixing the shift modulo I*; the massless spectrum depends on h only modulo I* (z6ii_chirality.shift_cosets)"]
+evidence = ["tests/test_front_b45.py::test_r2205_each_vacuum_keeps_s3_on_the_family_lines", "notes/front-b-45.md"]
+
+[[result]]
+id = "R2206"
+title = "Front B-45 refutes the front-b-43 observation 'full S4 of the planes <=> abelian gauge group': N(D4^6) has all 24 plane permutations (R2086) and, in its first chiral coset, 40 massless vector bosons, 22 neutral (6 Cartan + 16 hidden) and 18 charged under U(1)^6, 6 on each family line (charge norm 4/3, hexagonal A2 pattern): non-abelian. The root projections of N are the same on all four planes in N(D4^6) (126 zero, 18 of norm 4/3) and also in M24 (32 zero, 12 of norm 1/3, 4 of norm 1), so M24's broken S4 comes from its mixed glue (R2085), not from roots. Correct statements: S4 <=> S rootless (R2084, lattice); a K- and coset-fixing S3 forces the three family lines to carry the same gauge content (democracy), which M24's SU(2)_L x SU(2)_R x (nothing on the flavour line) violates"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2084", "R2085", "R2086", "R2205"]
+assumptions = ["the democracy statement is a physical argument (symmetries fixing K and the coset map the charged bosons of one line to another); checked by code only as the 6 + 6 + 6 count in N(D4^6)"]
+evidence = ["tests/test_front_b45.py::test_r2206_root_profile_is_the_same_on_every_plane_in_d4_6", "tests/test_front_b45.py::test_r2206_d4_6_has_charged_vector_bosons_on_every_line", "tests/test_front_b45.py::test_r2206_root_profile_in_m24_is_also_uniform", "notes/front-b-45.md"]
+slow_evidence = ["tests/test_front_b45.py::test_r2206_d4_6_has_charged_vector_bosons_on_every_line", "tests/test_front_b45.py::test_r2206_root_profile_in_m24_is_also_uniform"]
+
+[[result]]
+id = "R2207"
+title = "Front B-45 assessment: which plane is spacetime is a label, not physical data. In the Leech model the four choices are one theory, related by explicit elements of Co0 (inside 6.Suz) plus a right rotation; this is a redundancy of the description (like choosing an axis), not a symmetry mixing spacetime and internal directions within one vacuum. One object: the complex Leech lattice contains four Z[omega]-lines (a D4 frame over Z[omega]) permuted in all ways; one is glued to the right-movers and becomes spacetime, the other three are the family lines, interchangeable in each vacuum by an exact S3. Open: how the S3 is broken to give unequal families, and the gauge group of N(D4^6)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2200", "R2201", "R2202", "R2203", "R2204", "R2205", "R2206"]
+evidence = ["notes/front-b-45.md"]
+[[result]]
+id = "R2220"
+title = "Front A-28 quark-size bound: every charged state of the 1/6 sector has U(1)^6 charge norm exactly 1/3 (R1801), and a Standard-Model state with SU(3), SU(2), U(1)_Y at levels (k3, k2, kY) and Cartan inside I has norm at least 2/(3 k3) [colour] + 1/(2 k2) [doublet] + 2 Y^2 / kY. At k2 = k3 = k, kY = 5k/3 this is 6/(5k) for Q, u^c, e^c (the 10 of SU(5)) and 4/(5k) for d^c, L (the 5bar). With the lock the 1/6 sector holds Q (or u^c, d^c in the mirror labelling), so 6/(5k) <= 1/3, k >= 18/5: of the lock-compatible levels 2, 3, 6 only level 6 survives (2/15 left for hidden charge), in Z6-I and Z6-II alike. Mixed levels such as (3, 6, 10) pass the bound (14/45) but fail the measured couplings (R2186)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1801", "R2183", "R2184", "R2186"]
+assumptions = ["the Standard-Model Cartan generators lie in I (x) R, the U(1)^6 of the w-invariant directions, as in R2100 and R2023"]
+evidence = ["tests/test_front_a28.py::test_r2220_sm_norms_and_minimal_level", "notes/front-a-28.md"]
+
+[[result]]
+id = "R2221"
+title = "Front A-28 lock and shift order: colour triality is a linear form mod 3 on the charges, 0 on I* and t1 = 1 on h, so with the lock h has order 3 or 6 modulo I* (triality is the order-3 part of h); the 1/6 sector then never holds both q and -q, so it is chiral and 3 divides D_1 (R1271)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2183", "R1271", "R1762"]
+assumptions = ["R1271 (3 | D_1 for an unpaired 1/6 sector) is proved for Z6-II; for Z6-I it is supported by the D_1 = 1 and D_1 = 2 models having no chiral coset (R2226, R1492)"]
+evidence = ["notes/front-a-28.md"]
+
+[[result]]
+id = "R2222"
+title = "Front A-28 D_2 rule for Z6-I: D_2^2 = 3^9 / det I_2 with det I_2 = det T i_2^2 / 3, the 3-part of det T equal to that of det S = 1296 / D_L^2 times 3^c_J (c_J <= 2 the 3-rank of disc J, 2-power glue of S + J in T) and i_2 = i (the A2 glue is 3-adic and inside S), so D_2 = 3^(2 + nu - c_J/2) with nu = v_3(D_1) and c_J in {0, 2}: v_3(D_2) > v_3(D_1) always. Census check on all 14 (lattice, D_L, i) types: D_2 = 9 for D_1 in {2, 3, 6, 12}, 27 for D_1 in {18, 36}, c_J = 2 except the non-chiral D_1 = 2 type (c_J = 0); the N(A2^12) model of R2226 (D_1 = 1) has D_2 = 3"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1440", "R1760", "R1763"]
+evidence = ["tests/test_front_a28.py::test_r2222_d2_exponent_rule", "tests/test_front_a28.py::test_r2222_d2_on_a_census_model", "tests/test_front_a28.py::test_r2226_a2_12_z6i_model", "notes/front-a-28.md"]
+slow_evidence = ["tests/test_front_a28.py::test_r2222_d2_on_a_census_model"]
+
+[[result]]
+id = "R2223"
+title = "Front A-28 one net per coset: in all 21520 chiral cosets of the 222 counted Z6-I census models (front-b-29 fast counter, per-coset output re-read), every family charge of a coset has the same net D_1 - D_2 k; the tally by D_1 equals R1492. Proved for D_1 = 3 (J = A2(2)^2, one pair per value-1/2 class, R1760). Consequence: Q and the conjugate of u^c cannot both come from 1/6-sector charges with the right chiralities; the antiquarks must be theta^2 states that are not partners of 1/6-sector charges"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1492", "R1760", "R1762"]
+assumptions = ["the front_b22 fast counter (validated against the exact engine in 218 of 218 models, R1492)"]
+evidence = ["tests/test_front_a28.py::test_r2223_every_census_coset_has_one_net", "scripts/front_a28_uniformity.py", "notes/front-a-28.md"]
+
+[[result]]
+id = "R2224"
+title = "Front A-28 counting theorem for Z6-I with the lock: the coloured left-handed fields are triplets in theta^1 (D_1 copies per weight) and antitriplets in theta^2 (partners -q + y, D_2 per pair; unpaired states, D_2 per pair or, for w-fixed momenta of charge norm 2/3, multiples of D_2/3 by the engine); theta^0 and theta^3 are colourless. So the 1/6-sector species S (Q, or u^c and d^c in the mirror labelling) has net sum_p (D_1 - D_2 k(p)) - r with r >= 0. (1) Net 3 with no cancellation (all k = 0, r = 0) needs D_1 = 3 with one weight, but D_1 = 3 forces k = 1 (R1760, R1761): S is never just fixed points, for every D_1 (generalises R1763). (2) D_1 = 3 is dead (-6 per weight). (3) nu = v_3(D_1) >= 2 is dead (all nets multiples of 9). (4) The window left is nu = 1, D_1 in {6, 12, 15, ...} with balances such as 3 = 6 - 3 or 3 = 12 - 9: families as a balance between theta^1 and theta^2, never as the fixed points. Engine: E6^4 D_1 = 3 (0, 3, -9, 0) and unpaired theta^2 nets 3; E6^4 D_1 = 6 order-6 coset 6, theta^2 9, 3, 6; D10E7^2 D_1 = 18 (0, 18, -54, 0), theta^2 9"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2220", "R2221", "R2222", "R2223", "R1760", "R1761", "R1762", "R1763", "R2184"]
+assumptions = ["the Standard-Model Cartan lies in I (x) R", "the D_2/3 unit of w-fixed theta^2 momenta is an engine observation on three models, used only in (3)", "lock with t1 = 1 and the mirror labelling (3 <-> 3bar, Y -> -Y) counted as the same Standard Model"]
+evidence = ["tests/test_front_a28.py::test_r2224_theta1_species_never_pure_fixed_points", "tests/test_front_a28.py::test_r2224_engine_nets_are_multiples_of_d2_over_three", "notes/front-a-28.md"]
+slow_evidence = ["tests/test_front_a28.py::test_r2224_engine_nets_are_multiples_of_d2_over_three"]
+
+[[result]]
+id = "R2225"
+title = "Front A-28 no level-6 colour in the Z6-I census: for each of the 233 consistent Z6-I models (E6^4: 204, D10E7^2: 29) the untwisted gauge-boson candidates are the w-orbit averages c of roots orthogonal to K (R1840), checked before the shift projection, hence for every coset. No A2 of norm-1/3 charges (an SU(3) at level 6) occurs anywhere; norm-1/3 charges appear only in D10E7^2 (0, 4, 8 or 16: SU(2)_6 factors), E6^4 has none. The roots that do occur have norm 2/3 (level 3), 1 (level 2) or more, excluded as colour by R2220; level 1 admits no lock (R2183). So no Z6-I census model has the lock with the Standard Model. Detector control: A2^6 with the cyclic permutation gives one SU(3)_6"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1492", "R1840", "R2220", "R2183"]
+assumptions = ["the census of front-b-22/29 (Weyl elements, no component permutations; E7/E8 classes sampled, not proven complete)", "colour = an SU(3) acting with Cartan in I"]
+evidence = ["tests/test_front_a28.py::test_r2225_detector_on_a_six_cycle_of_a2", "tests/test_front_a28.py::test_r2225_no_level6_su3_in_the_z6i_census", "notes/front-a-28.md"]
+slow_evidence = ["tests/test_front_a28.py::test_r2225_no_level6_su3_in_the_z6i_census"]
+
+[[result]]
+id = "R2226"
+title = "Front A-28 colour from a twist orbit in Z6-I: N(A2^12) with the M12 element of cycle type 1.2.3.6 (niemeier_a2.PERM_6B, 6A shape) and the spacetime plane on its fixed A2 component (K = A2, right lattice E6, Z6-I) is consistent (Gamma even unimodular and preserved, H1, spin quantisation) with orbit gauge content SU(3)_6 (6-cycle) x SU(3)_3 (3-cycle) x SU(3)_2 (2-cycle), the level-6 colour R2220 asks for, but D = (D_1, D_2, D_3) = (1, 3, 2) and no shift coset is chiral (3 does not divide D_1). Any non-trivial holonomy along a cycle breaks the 6A shape and the fixed component must stay fixed, so this permutation offers no other choice: dead end"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2220", "R2221", "R1271", "R1840"]
+evidence = ["tests/test_front_a28.py::test_r2226_a2_12_z6i_model", "notes/front-a-28.md"]
+
+[[result]]
+id = "R2227"
+title = "Front A-28 the Z6-I / Z6-II tension as a theorem: with the lock, a 6A shape, a 1/3-plane and the Standard-Model Cartan in I, level 6 is forced (R2220); in Z6-I the antiquarks are chiral for free (R2184) but the 1/6-sector species is never just fixed points, its net 3 is always a balance between theta^1 and theta^2 and needs v_3(D_1) = 1 with D_1 >= 6 (R2224); in Z6-II theta^1 nets exactly D_1 with no partners (R1802) and D_1 = 3 makes the families the three fixed points (R1804), but the antiquarks come only from theta^2, which has a fixed torus (R2184). Hence 'every chiral Standard-Model species is the fixed points of one sector, with no cancellation between sectors' can hold only in Z6-II with a chiral theta^2 in antitriplets (front-b-44); Z6-I always violates it for the 1/6-sector species. In the known Z6-I constructions (Weyl census, N(A2^12) 1.2.3.6) no locked Standard Model exists at all (R2225, R2226)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2220", "R2224", "R2225", "R2226", "R2184", "R2185", "R1802", "R1804"]
+assumptions = ["logical combination of the listed results and their assumptions; the D_2/3 rule enters only the nu >= 2 case"]
+evidence = ["notes/front-a-28.md"]
+[[result]]
+id = "R2240"
+title = "Front A-29 the 6A-shaped 3-cycle of E6 blocks in N(E6^4): g = (x1, x2, x3, x4) -> (x3 u3, x1 u1, x2 u2, x4 w4) preserves the tetracode only for glue signs eps = (1, -1, -1, 1) ('inner': return map c = u1 u2 u3 in W(E6) with charpoly (x-1)^4 (x+1)^2, 270 elements, class 2A1, c-fixed roots A3) or (-1, 1, 1, -1) ('outer': c = -w(4A1), 45 elements, c-fixed roots D4); with w4 of the same shape fixing an A2(2) = F in block 4 both elements have exactly the 6A characteristic polynomial and left angles, order 6"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2141"]
+assumptions = ["u1 = eps1, u2 = eps2, u3 = eps1 eps2 c (any other choice is conjugate by block isometries)", "first w4 found (other w4 / F choices not scanned)"]
+evidence = ["tests/test_front_a29.py::test_r2240_tetracode_signs_and_shapes", "tests/test_front_a29.py::test_r2240_element_has_the_6a_shape", "notes/front-a-29.md"]
+
+[[result]]
+id = "R2241"
+title = "Front A-29 the R2144 colour-glue test passes for the E6 3-cycle: for every colour A2 of c-fixed roots on the level-3 diagonal, in both the inner and outer case, the colour plane is not an orthogonal summand of the invariant lattice I and (A1 + 2 A2)/3 lies in the projection of I (index 1/9), so integral colourless charges are not excluded (unlike the E8 swap, R2144); I has det 432 (inner, A1 + A1 hidden) and 972 (outer, A2 + D4(3))"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2240", "R2144"]
+assumptions = ["colour from c-fixed roots on the diagonal (a, a u1, a u1 u2, 0)"]
+evidence = ["tests/test_front_a29.py::test_r2241_colour_is_glued", "notes/front-a-29.md"]
+
+[[result]]
+id = "R2242"
+title = "Front A-29 the outer E6 3-cycle (c = -w(4A1)) | Z6-II of N(E6^4) without shift is consistent (exact engine closure 1.4e-12, N = 1, no tachyons) with gauge group F4 at level 3 (24 long roots of norm 2/3, 24 short of norm 1/3) x SU(3)_1 hidden, vector-like; dead end for an equal-level SM: in F4 no long (or short) A1 is orthogonal to a long (or short) A2 (none in D4), so colour and SU(2) would sit at levels 3 and 6"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2240", "R1120"]
+assumptions = ["standard lift (p . g^3 p even on Gamma, checked)", "no shift for the engine run; the level argument holds for any shift that keeps F4"]
+evidence = ["tests/test_front_a29.py::test_r2242_lepowsky_obstruction", "tests/test_front_a29.py::test_r2242_outer_is_f4_level_3", "scripts/front_a29_models.py", "notes/front-a-29.md"]
+slow_evidence = ["tests/test_front_a29.py::test_r2242_outer_is_f4_level_3"]
+
+[[result]]
+id = "R2243"
+title = "Front A-29 the inner E6 3-cycle has a Lepowsky obstruction (p . g^3 p odd for some p in Gamma: the standard lift has order 12, engine closure 31). Exact lift characters from an explicit cocycle (eps(a, b) = (-1)^(a E b), eta from D = A E A^T + E, standard on I): s_1 = s_3 = 0, s_2 != 0, s_6 = p . g^3 p (Lepowsky check exact); the engine takes them as Orbifold.lift_z. Compensating shift h = lam'/12 + mu/6 (lam' in I the unique class with lam' . p = p . g^3 p mod 2, mu in I); T^(6/d) level matching holds in its linear part for all 46656 classes mu in I/6I and in its vacuum part for 11664; engine closure 0 on the tested passing classes, non-zero on failing ones"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2240", "R1120"]
+assumptions = ["lift characters only on lattice states (oscillator part unchanged)", "level matching read from Z(d, 0) momenta Lambda_d* + nu_d"]
+evidence = ["tests/test_front_a29.py::test_r2242_lepowsky_obstruction", "tests/test_front_a29.py::test_r2243_level_matching_scan", "scripts/front_a29_models.py", "notes/front-a-29.md"]
+
+[[result]]
+id = "R2244"
+title = "Front A-29 the inner shifted model (mu = (0, 1, 0, 0, 1, 0)) is a consistent chiral string: exact engine closure < 1e-9, integral projections, N = 1, no tachyons; 42 gauge bosons (6 Cartan, 4 neutral with pL^2/2 = 1, 32 charged); visible algebra of dimension 38 and rank 6 = the fixed algebra of an inner involution of E6 with 32 roots = SU(6) x SU(2) at level 3; hidden U(1)^4; all visible U(1) anomalies cancel, one hidden U(1) anomalous (trace -24, Green-Schwarz type); sectors (fermions, net chiral): (175, 1), (0, 0), (45, 45), (40, 8), (36, 36), (72, 72)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2243"]
+assumptions = ["lift characters of R2243", "algebra identified from dimension, rank and root count (regular rank-6 subalgebras of E6)"]
+evidence = ["tests/test_front_a29.py::test_r2244_inner_shifted_model", "scripts/front_a29_models.py", "notes/front-a-29.md"]
+slow_evidence = ["tests/test_front_a29.py::test_r2244_inner_shifted_model"]
+
+[[result]]
+id = "R2245"
+title = "Front A-29 three net SU(5) families at level 3: in the inner model the net chiral spectrum read through restricted weights of the E6 27 = (15, 1) + (6bar, 2) is 3 x 15bar (theta^2) + 3 x (6bar, 2) (theta^4) + 12 x 6 (theta^5, a (6, 2) subset of the 27bar shifted by a doublet weight) + SU(2)' doublets/quartets with hidden charges (theta^3) + one singlet; SU(6) cubic anomaly 3(-2) + 6(-1) + 12 = 0 (independent check); under SU(5) x U(1) < SU(6): net 3 x 10bar and 12 - 3 - 6 = 3 x 5, i.e. three families 10 + 5bar (opposite helicity)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2244"]
+assumptions = ["net chirality removes (q, -q) pairs within each sector", "6 vs 6bar fixed by the restricted-weight match and confirmed by SU(6) anomaly cancellation"]
+evidence = ["tests/test_front_a29.py::test_r2245_three_net_families", "scripts/front_a29_models.py", "notes/front-a-29.md"]
+slow_evidence = ["tests/test_front_a29.py::test_r2245_three_net_families"]
+
+[[result]]
+id = "R2246"
+title = "Front A-29 the level-3 GUT has its adjoint: in the untwisted sector of the inner model one right-moving plane carries 38 non-gaugino chiral states with root or zero charges = (35, 1) + (1, 3) (the sigma = omega eigenspace of the cyclic shift on e6 + e6 + e6 with sigma^3 = c-hat is isomorphic to the fixed algebra itself); so SU(5)_3 < SU(6)_3 can be broken to the SM in field theory with k_Y/k_2 = 5/3 exact (k_Y = 5, k_2 = k_3 = 3) and integral colourless charges for every string state (all in SU(6) x SU(2) x U(1)^4 representations, SM = (SU(3) x SU(2) x U(1))/Z6 in SU(5)) -- the route of R2147 realised"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2244", "R2245", "R2143", "R2147"]
+assumptions = ["field-theory breaking by <35> ~ diag(2,2,2,-3,-3,0) plus singlet/doublet vevs for U(1)' and SU(2)'; D- and F-flatness not computed"]
+evidence = ["tests/test_front_a29.py::test_r2246_untwisted_adjoint", "scripts/front_a29_models.py", "notes/front-a-29.md"]
+slow_evidence = ["tests/test_front_a29.py::test_r2246_untwisted_adjoint"]
+
+[[result]]
+id = "R2247"
+title = "Front A-29 shift sample: of 20 level-matched shift classes mu (random order, seed 7, exact engine, N = 1 in all), 18 give exactly the three-family SU(6) x SU(2) model of R2244/R2245 (same sector table, same 42 gauge bosons) and 2 give a vector-like model with the same visible SU(6) x SU(2) and 8 extra hidden roots of norm 1 (50 gauge bosons); the three-family model is the generic one; one-loop: 5/3 meets at 2.0e16 GeV (MSSM content), alpha_U^-1 = 24.3, and level 3 gives g_string = 1.25, Kaplunovsky M_string = 6.6e17 GeV (0.72 and 3.8e17 at level 1)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2243", "R2244", "R2146"]
+assumptions = ["sample, not a census modulo symmetries", "one-loop running with the measured couplings of R2024"]
+evidence = ["tests/test_front_a29.py::test_r2247_second_shift_class_is_vector_like", "scripts/front_a29_models.py", "notes/front-a-29.md"]
+slow_evidence = ["tests/test_front_a29.py::test_r2247_second_shift_class_is_vector_like"]
+
+[[result]]
+id = "R2248"
+title = "Front A-29 big picture: the level-3 GUT route is open in the Niemeier/6A framework. The 6A-shaped 3-cycle of E6 blocks in N(E6^4) (inner case) gives a modular, N = 1, tachyon-free string with glued colour, SU(6)_3 x SU(2)_3, three net SU(5) families and an adjoint chiral multiplet, so both halves missing at level one (R2061 cap, R1864 no adjoint) and at level 2 in N(E8^3) (R2144, R2145) are present together; the outer case (F4_3) is a dead end for equal levels. Open: D/F-flat breaking to the exact SM, Higgs and Yukawas, masses of the nine extra 5 + 5bar pairs"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2242", "R2244", "R2245", "R2246", "R2247", "R2147"]
+assumptions = ["field-theory breaking assumed possible (flat directions not computed)"]
+evidence = ["notes/front-a-29.md"]

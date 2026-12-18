@@ -4,6 +4,52 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (cuadragésima segunda entrada) · Frente A, parte 29: nivel 3 con un 3-ciclo de bloques E₆ — una GUT SU(6)×SU(2) consistente con 3 familias netas de SU(5) y un adjunto
+
+**Qué salió.**
+- **R2240–R2241.** El código de pegado de N(E₆⁴) admite dos patrones de signo, «inner» y «outer». Los dos tienen el espectro 6A, fijan el plano del espacio-tiempo en el bloque 4 y pasan el test de color pegado. *Comprobado con código.*
+- **R2242.** Caso outer: F₄ de nivel 3 × SU(3)₁, sin quiralidad neta. Dentro de F₄, color y SU(2) no pueden tener el mismo nivel, así que es un callejón sin salida. *Código + argumento.*
+- **R2243–R2244.** Caso inner: el levantamiento estándar tiene orden 12 (falla la condición de Lepowsky). Se calculó el levantamiento exacto con un cociclo explícito y se compensó con h = λ′/12 + μ/6. El modelo con μ = (0,1,0,0,1,0) cierra modularmente, tiene N = 1 y no tiene taquiones; su grupo es SU(6)₃ × SU(2)₃ × U(1)⁴. *Motor exacto.*
+- **R2245–R2246.** Espectro quiral neto 3·15̄ + 3·(6̄,2) + 12·6, con anomalía de SU(6) nula: **3 familias netas de SU(5)**. El sector no torcido tiene un adjunto completo, (35,1)+(1,3), así que SU(5) puede romperse al Modelo Estándar en teoría de campos con k_Y/k₂ = 5/3 exacto y cargas enteras. *Motor exacto; la lectura de los grupos usa pesos restringidos.*
+- **R2247.** 18 de 20 desplazamientos válidos dan este mismo modelo. A un lazo, con contenido MSSM, los acoplamientos se juntan a 2·10¹⁶ GeV, con g_string ≈ 1,25. *Comprobado con código.*
+- **R2248.** La vía GUT de nivel 3 está abierta en el marco Niemeier/6A. *Argumento físico.*
+
+**Siguiente (para Astra):** comprobar que la ruptura SU(6)₃ × SU(2)₃ × U(1)⁴ → Modelo Estándar es D/F-plana, y estudiar los Yukawa y las masas de los 9 pares 5 + 5̄ extra.
+
+**Registro:** R2240–R2248.
+
+## 18 de diciembre de 2026 (cuadragésima primera entrada) · Frente B, parte 45: intercambiar el plano del espacio-tiempo con una línea de familia es una simetría de toda la cuerda
+
+**Qué salió.**
+- **R2200–R2202.** El centralizador de w en Co₀ (41 472 elementos) induce todas las simetrías del retículo fijo S = A₂⊗D₄, y entre ellas las 24 permutaciones de los cuatro planos {K, L₁, L₂, L₃}. En el Leech complejo (w ∈ 6·Suz, Wilson 1983) los cuatro planos son cuatro líneas sobre ℤ[ω]. *Comprobado con código + literatura.*
+- **R2203–R2205.** Las simetrías t y f, combinadas con una rotación de la parte derecha que conmuta con Z6-II, dan isomorfismos completos entre el modelo con K como espacio-tiempo y el modelo con L₁. Los 8 cosetos quirales forman un solo vacío, y en cada vacío hay un S₃ exacto entre las tres líneas. Las 32 elecciones (plano, coseto) son una sola teoría. *Comprobado con código; los tests cubren los generadores.*
+- **R2206.** «S₄ ⇔ grupo abeliano» es falso: N(D₄⁶) tiene S₄ completo y 18 bosones cargados, 6 por línea. Lo que S₄ impone es «democracia», el mismo contenido gauge en las tres líneas. *Comprobado con código.*
+- **R2207.** Qué plano es el espacio-tiempo es una redundancia de la descripción, no un dato físico. *Argumento físico.*
+
+**Registro:** R2200–R2207.
+
+## 18 de diciembre de 2026 (cuadragésima entrada) · Frente A, parte 28: Z6-I con candado nunca da familias como puros puntos fijos; solo el nivel 6 admite quarks en el sector ⅙
+
+**Qué salió.**
+- **R2220.** Un estado cargado de θ¹ tiene norma ⅓. Con niveles iguales y k_Y = 5k/3, un quark exige k ≥ 18/5, así que de los niveles con candado solo sobrevive el 6. *Demostración + código.*
+- **R2222–R2224.** D₂ lleva siempre un factor 3 más que D₁. En Z6-I las familias nunca son puros puntos fijos: D₁ = 3 da −6, y todo D₁ múltiplo de 9 da múltiplos de 9. Solo quedan balances como 3 = 6 − 3 o 12 − 9. *Demostración + motor exacto.*
+- **R2225–R2226.** Ninguno de los 233 modelos Z6-I del censo tiene SU(3) a nivel 6. N(A₂¹²) con M12 da SU(3)₆ × SU(3)₃ × SU(3)₂ pero ningún coseto quiral. *Comprobado con código.*
+- **R2227.** La tensión Z6-I/Z6-II es real: «familias = puntos fijos» solo es posible en Z6-II con θ² quiral. *Argumento físico.*
+
+**Registro:** R2220–R2227.
+
+## 18 de diciembre de 2026 (trigésima novena entrada) · Frente B, parte 44: con un solo desplazamiento no cabe una familia completa del Modelo Estándar en los puntos fijos
+
+**Qué salió.**
+- **R2120.** Con D₁ = 3, θ²/θ⁴ no tienen estados sin masa (96 cosetos). Con D₁ = 6, θ² es quiral, pero solo con sextetes de color. *Comprobado con código.*
+- **R2121–R2123.** Con k = θ³_L, θ²k tiene cargas de norma ⅓, que son justo −S27. Solo da trozos conjugados, sin u^c. *Comprobado con código.*
+- **R2124–R2126.** Todo 3̄ singlete de SU(2)_L tiene la misma hipercarga, así que u^c y d^c no pueden aparecer a la vez. La razón de fondo: los antiquarks son singletes de la segunda línea, y con un solo desplazamiento el patrón 3³ nunca da singletes de línea. *Argumento físico sobre piezas comprobadas.*
+- **R2127.** Pista abierta: el plano con D₁ = 12 del elemento 1·2·3 tiene una SU(3) de índice 3 con el equilibrio de color de una familia completa. *Conjetura.*
+
+**Siguiente:** un segundo desplazamiento de orden 3 que separe las líneas (front-b-46, el único agente de fondo).
+
+**Registro:** R2120–R2127.
+
 ## 18 de diciembre de 2026 (trigésima octava entrada) · Frente A, parte 25: permutar bloques E8 no rompe el techo de k_Y, pero a nivel 2 aparece el Higgs adjunto
 
 **Qué salió.**

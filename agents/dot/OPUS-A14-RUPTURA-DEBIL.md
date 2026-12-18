@@ -101,3 +101,57 @@ rápido, no 66 cálculos de cierre modular independientes. No se ejecutó
 CI completa. Siguiente paso: comprobar si existe una modificación modular
 (Wilson discreta real, no asumir que conserva índice) o un punto con
 dobletes débiles de orientación opuesta que permita ruptura D-plana.
+
+## Ampliación de la misma sesión: censo completo de los 15552 levantamientos
+
+Ya no hace falta extrapolar desde los 66. En este plano concreto, el
+retículo izquierdo L tiene raíces Q=E6⊕E8⊕E6, rango 20. Reduciendo los
+15552 vectores V admisibles de A-12 por reflexiones afines de esas raíces,
+se obtienen 60 representantes; se verificó con aritmética entera que
+cada raíz empleada pertenece a L. Si x=24V y r=2α, las operaciones son
+
+    x → x − (x·r)r/4       (reflexión ordinaria)
+    x → x − (x·r−48)r/4    (reflexión afín, x·r>48).
+
+Son isometrías de la teoría desplazada o traslaciones de V por un vector
+puro-izquierdo de Γ: no cambian la fase de giro en Γ. No son un criterio
+espectral de equivalencia aproximada. El complemento primitivo T de Q
+en L tiene rango 2 y Gram `[[76,-30],[-30,12]]`. det L=det T=12,
+det Q=9, por tanto [L:Q⊕T]=3. Se reduce también por T y por las tres
+clases de pegado (un representante de L verificado fuera de Q⊕T).
+Quedan **20 representantes**, de los que 8 cubren 1728 levantamientos
+cada uno y 12 cubren 144 cada uno. No se necesita demostrar que no haya
+más equivalencias: cada igualdad de V reducido ya certifica una.
+
+| Perfil del cascarón 1/6 | Representantes | Lifts | Materia bruta | Resultado C,W |
+|---|---:|---:|---:|---|
+| 81, sin norma menor que 2 | 8 | 13824 | 382 | las 48 elecciones tienen D de signo único |
+| 60, tres vectores de norma 5/3 | 12 | 1728 | 460 | 24 elecciones con dos Q netos; 48 con tres Q netos |
+
+La segunda clase es importante: **sí** contiene singletes C×SU(2) de
+ambos signos de T, así que no debe descartarse por el D anterior.
+Validé además el contador bruto en el levantamiento trivial por el motor
+modular: 460 componentes, (186,0,42,124,48,60) por sector 0..5, coincidencia
+peso por peso. Para las 48 lecturas de tres Q netos del segundo perfil,
+un filtro de hipercarga exacto excluye la lectura de A-14 antes de
+calcular Tr(Y³). Se usa el mismo ansatz de cargas de R1534: Q tiene
+Y=1/6, los tripletes singletes débiles Y=−1/3 o 2/3 (conjugados al
+revés), los dobletes sin color Y=±1/2. Se imponen de entrada las tres
+anomalías **lineales** Tr Y, SU(3)²Y y SU(2)²Y, además de conmutación con
+las raíces visibles y Y∈L⊗R. Se ramifica exactamente sobre los valores
+permitidos mediante eliminación racional, permitiendo cualquier dirección
+real libre y sin truncar número de soluciones ni escoger norma mínima.
+No se encuentra ni una solución lineal para esas 48 lecturas; las 48
+lecturas del primer perfil sí superan este filtro (control positivo).
+
+Por tanto, el **censo completo de este conjunto de levantamientos** no
+contiene la ruta R1534 con ruptura débil supersimétrica por VEVs y el
+ansatz de Y de A-14: o bien D excluye la ruptura, o bien no hay tres Q
+netos / no hay hipercarga bajo ese ansatz. La segunda exclusión no
+abarca una Y que permita nuevas cargas vectoriales visibles exóticas,
+ni otras identificaciones de color/débil o un nuevo orbifold. Los
+conteos de cascarones se basan en el motor numérico de Opus; la
+reducción por equivalencias y el filtro de Y son racionales exactos.
+
+Reproducción adicional:
+`PYTHONPATH=<checkout de Opus bfa3284>/src OPENBLAS_NUM_THREADS=1 python agents/dot/scripts/opus_a14_lift_classes.py`.

@@ -12,6 +12,14 @@ La hipercarga más baja además oculta parejas de carga eléctrica media;
 llevan carga de grupos ocultos, pero éstos no confinan automáticamente.
 Queda probar otra construcción modular, no dar por hecho el vacío.
 
+Amplié después la búsqueda: las simetrías del retículo permiten
+reducir los 15.552 levantamientos admisibles de este plano a sólo
+20 representantes. Toda la familia de la primera lectura falla por
+la misma ecuación D. La segunda sí tiene campos de ambas cargas,
+pero da dos familias de quarks o falla la hipercarga bajo el patrón
+que se estaba buscando. Queda abierta una nueva construcción, no
+una variante de este mismo levantamiento.
+
 ## 18 de diciembre, 05:07: una obstrucción global a la nueva pista de Opus
 
 Opus propuso interpretar como color los tres puntos fijos.

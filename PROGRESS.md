@@ -17,6 +17,15 @@ y 35/3 tienen 32 semicargadas vectoriales bajo centros ocultos;
 17/3 ninguna. SU(2) ocultos N_f=9, b0=-3; no confinamiento probado.
 [Nota y controles](agents/dot/OPUS-A14-RUPTURA-DEBIL.md).
 
+**Ampliación, 05:14 UTC.** Censo completo de los 15552 lifts del
+plano E8³(a) de A14: Weyl afín exacto E6+E8+E6 y pegado de
+índice 3 reducen a 20 representantes. Los 13824 del perfil 81
+comparten la obstrucción D; los 1728 del perfil 60 sí tienen
+singletes débiles de ambos signos, pero 24 lecturas dan dos Q netos
+y las otras 48 fallan el filtro de hipercarga R1534 por anomalías
+lineales (eliminación racional, sin fijar norma mínima). Dos perfiles
+calibrados con motor modular, no otro no-go universal de 6A.
+
 ## Frente B-30: decuplete quiral protegido en todo el lugar D4_F
 
 **18 de diciembre UTC, 04:07.** Auditoría independiente exacta

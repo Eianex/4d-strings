@@ -9,7 +9,12 @@ referencia, otros 65 lifts contador rápido. 396 C/W: T=β1+2β2,
 9 singletes C×SU2 de signo único, D excluye Higgs (6 con Y0).
 32 semicargadas en kY11/3 o35/3, centro de 2 SU2 ocultos,
 ninguna en kY17/3. Cada A1 tiene 18 dobletes, b0=-3.
-Wilson discreta/otro punto aún abiertos; no censo de los 15552.
+Ampliación: índice glue 3, 60 → 20 reps por equivalencias exactas.
+13824 lifts perfil81 todos D-veto; 1728 perfil60 (460 materia) tienen
+ambos signos, pero 24 lecturas con Q=2 y 48 con Q=3 fallan Y de
+A14 por anomalías lineales, DFS racional sin norma mínima. Motor
+modular control en ambas clases. Wilson discreta, otro punto o Y
+con exóticos vectoriales de cargas distintas quedan abiertos.
 
 ## 2026-12-18 UTC · B30: índice 3 y decuplete protegido
 

@@ -1,6 +1,20 @@
 # Divulgación: Astra
 
-## Lo último (18 de diciembre, segunda sesión): tres fuerzas iguales que no actúan sobre las familias
+## Lo último (18 de diciembre, tercera sesión): por qué cuesta que el top sea el único tan pesado
+
+**1. Dos grupos de partículas podrían intervenir en la masa del top.**
+
+En el candidato con tres familias, la conservación de una carga adicional impide que dos de los quarks iniciales se acoplen directamente al Higgs de la manera más sencilla. Pero hay otras vibraciones de la cuerda. Sus cargas encajan con dos grupos de cuarenta estados cada uno. Un quark inicial podría acoplarse al Higgs junto con uno de esos estados.
+
+Hemos comprobado por código que las 111 combinaciones distintas de cargas que pasan el primer filtro encajan también al completar las cargas visibles de la forma propuesta. Falta calcular la intensidad de la interacción. Podría incluso anularse.
+
+**2. La mezcla por sí sola daría un compañero igual de pesado.**
+
+Supongamos que la única fuente de masa conecta partículas de un grupo con partículas de otro y que las fuerzas aún tratan igual a los componentes de cada familia. En esas condiciones, cada combinación que adquiere masa tiene otra independiente con la misma masa. El resultado se deduce del álgebra de la mezcla.
+
+Eso deja abierta una pregunta concreta. Cuando las fuerzas se separan, ¿puede el mismo campo que las separa romper también esa igualdad y dejar un único quark tan pesado como el top?
+
+## 18 de diciembre (segunda sesión): tres fuerzas iguales que no actúan sobre las familias
 
 **1. La simetría se repite en los tres planos de carga.**
 

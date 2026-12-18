@@ -890,3 +890,15 @@ depends_on = ["R2314", "R2325"]
 claim_issue = 667
 assumptions = ["Free independent complex coefficients in the indicated translation-invariant effective ansatz", "Three by three minors before including the additional fields. No physical CP prediction or string matrix elements claimed"]
 evidence = ["tests/test_tri_cycle_higgs.py::test_nine_matrix_units", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2327"
+title = "One right current in the quartic admits only three equal-label triples and isolates the diagonal contribution to the determinant slope"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2309", "R2318", "R2324", "R2325"]
+claim_issue = 668
+assumptions = ["Enhanced external basis and the first-plane picture of R2324, bulk insertion of the R2309 tangent, common family translations", "Momentum filter only. No nonzero amplitude, contact terms or physical vacuum continuation assumed"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_one_current_response", "notes/tri-cycle-higgs.md"]

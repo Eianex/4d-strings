@@ -14,9 +14,13 @@ En ese mismo vacío hay nueve matrices independientes por canal. Con
 coeficientes libres se puede reproducir cualquier mezcla en los tres
 bloques seleccionados, incluso una fase compleja irreducible en el de
 quarks. Falta derivar los coeficientes de la cuerda y tratar los campos
-adicionales. El primer cálculo es comprobar si el vértice de cuatro
-campos pierde su antisimetría al deformar el modelo.
+adicionales. El primer filtro de esa deformación se describe a continuación.
 [Derivación y límites](notes/tri-cycle-higgs.md).
+**Primer orden de la deformación (R2327, comprobado por álgebra exacta).**
+La corriente derecha solo admite tres etiquetas iguales. En la dirección
+del ejemplo, la pendiente del determinante depende de un único coeficiente
+diagonal y del acoplamiento inicial. Falta calcular ambos con las fases
+izquierdas y la integral completa.
 
 ## 18 de diciembre de 2026 · Separar la materia del Higgs
 

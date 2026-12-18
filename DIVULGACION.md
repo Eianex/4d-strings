@@ -19,6 +19,12 @@ Una fase así podría distinguir procesos de materia y antimateria.
 Todavía tenemos que calcular qué interacciones produce la cuerda y cómo
 intervienen las partículas adicionales. De momento no podemos predecir
 el tamaño de esa diferencia.
+**Una pista para calcular esas intensidades.** Al cambiar ligeramente
+la geometría, las vibraciones deben seguir conservando el momento.
+Hemos comprobado con código que, en la primera corrección estudiada,
+solo pueden participar juntas tres vibraciones con la misma etiqueta
+de familia. Ahora podemos concentrar el cálculo en una combinación.
+Todavía podría anularse por interferencia.
 
 ## 18 de diciembre (sexta sesión): distinguir el Higgs de los leptones
 

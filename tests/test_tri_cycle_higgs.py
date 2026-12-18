@@ -1,4 +1,4 @@
-"""R2324–26. Exact witnesses at the level of the effective selection rules."""
+"""R2324–27. Exact witnesses at the level of the effective selection rules."""
 import json
 from itertools import product
 from pathlib import Path
@@ -125,3 +125,38 @@ def test_nine_matrix_units():
         assert sum((w*m for w, m in zip(weights, terms, strict=True)), sp.zeros(3)) == target
     a, d = yu*yu.H, yd*yd.H
     assert (a*d-d*a).det() == 240*sp.I
+
+
+def test_one_current_response():
+    base, enhanced = load("boost"), load("enhanced")
+    # Fourier conjugation of the two traceless Cartan eigenvectors.
+    z = sp.Symbol("z")
+    fourier = sp.Matrix(3, 3, lambda i, j: z**(i*j))
+    dual = sp.Matrix(3, 3, lambda i, j: z**((-i*j) % 3))/3
+    units = sp.eye(3)
+    roots = set()
+    for sign in (-1, 1):
+        diagonal = sp.diag(*(z**((sign*j) % 3) for j in range(3)))
+        current = (fourier*diagonal*dual).applyfunc(
+            lambda t: sp.rem(sp.expand(t), z*z+z+1, z))
+        assert current == sp.Matrix(3, 3, lambda i, j, s=sign: int((i+s-j) % 3 == 0))
+        roots.update(tuple(6*(units.col(i)-units.col(j))) for i, j in product(range(3), repeat=2)
+                     if current[i, j])
+    assert len(roots) == 6 and (0, 0, 0) not in roots
+    legs = [sorted(tuple(r[-1][4:]) for r in enhanced if r[:4] == base[j][:4])
+            for j in (101, 61, 105, 49)]
+    allowed = {}
+    for labels in product(range(3), repeat=3):
+        q = tuple(-sum(values) for values in zip(*(leg[i] for leg, i in
+                  zip(legs, (*labels, 0), strict=True)), strict=True))
+        if q in roots:
+            allowed[labels] = q
+    assert allowed == {(i, i, i): tuple(-3*t for t in legs[0][i]) for i in range(3)}
+
+    x = sp.Matrix(sp.symbols("x:3"))
+    t, a, d = sp.symbols("t a d")
+    matrix = mass_pencil(x, t*d, a, -a)
+    slope = sp.diff(matrix.det(), t).subs(t, 0)
+    assert sp.expand(slope - a**2*d*sum(w**3 for w in x)) == 0
+    assert slope.subs(dict(zip(x, (1, 2, 3), strict=True))) == 36*a**2*d
+    assert matrix.subs(t, 0).adjugate() == a**2*x*x.T

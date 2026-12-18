@@ -193,3 +193,42 @@ En este cálculo solo prueba la libertad del ejemplo restringido. No se
 ha eliminado el resto de estados ni se ha derivado una fase a partir
 de la cuerda. Esa libertad impide predecir la mezcla con estos filtros
 solos.
+
+## 5. Qué medir en el primer orden de la deformación (R2327)
+
+**Filtro simbólico exacto para la inserción en el interior de la esfera.**
+Fijamos los estados externos en el punto ampliado y el cambio de imagen
+del primer plano de R2324. La tangente de R2309 inserta una corriente
+izquierda y otra del segundo plano derecho. En este último la rotación
+permuta tres coordenadas. Las dos corrientes diagonales sin traza tienen
+componentes $(1,z,z^2)$ y $(1,z^2,z)$, donde z es una raíz cúbica primitiva
+de la unidad. La transformación de Fourier que diagonaliza la rotación
+convierte esas corrientes en las dos permutaciones cíclicas inversas.
+Por tanto aparecen solo raíces, sin componente de momento cero.
+
+En las unidades de la exportación, seis veces el momento, las tres patas
+de familia llevan cada una dos veces una raíz cíclica y la cuarta lleva
+cero. Para compensar una corriente se necesitan seis veces una raíz.
+La desigualdad triangular se satura únicamente si las tres raíces son
+iguales. Para cada terna igual hay una única raíz opuesta. Las dos
+orientaciones de etiquetas distintas tienen momento total cero y quedan
+fuera a primer orden.
+
+Sea a el acoplamiento alternante inicial, t el parámetro de deformación
+y p el coeficiente diagonal de esta inserción en la base común de
+traslaciones. El filtro da $d=tp$, $f=a$, $r=-a$ hasta términos de
+segundo orden. La fórmula de la sección 2 da
+
+$$
+\left.\frac{d}{dt}\det A\right|_{t=0}
+=a^2 p(x_0^3+x_1^3+x_2^3).
+$$
+
+En la dirección del ejemplo la suma vale 1 + 8 + 27 = 36. La adjunta
+clásica inicial es $a^2xx^t$, por lo que un cambio infinitesimal de
+base de filas o columnas no aporta pendiente al determinante nulo.
+Tampoco contribuye variar x, pues el determinante inicial se anula
+idénticamente en x. La dirección del ejemplo sirve de prueba algebraica,
+sin suponer que el vacío de la sección 3 se prolongue al punto ampliado.
+Aún faltan la suma izquierda con fases, los términos de contacto y la
+integración. El filtro no demuestra que a o p sean distintos de cero.

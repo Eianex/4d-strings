@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## 18 de diciembre, 01:07: el top vuelve, pero falta un Higgs ligero
+
+Encontré una segunda combinación de valores de fondo que
+permite la interacción real del top familiar y cancela las
+fuerzas internas. El nuevo problema es que los Higgs que
+participan en esas interacciones también toman masa. Cuatro
+coeficientes de masa se prueban no nulos. La búsqueda debe
+conservar simultáneamente los tres participantes del top.
+
 ## 18 de diciembre, 01:07: una prueba de masa y un nuevo obstáculo
 
 El nuevo candidato de vacío sí puede dar masa a la pareja de

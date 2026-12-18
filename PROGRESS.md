@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Segundo soporte estricto: top permitido pero Higgs pesado
+
+**18 de diciembre UTC, sesión 00:07.** Encontrado otro soporte
+D/F estricto de 15 componentes sin R ni giro que contiene
+los VEVs del top familiar séxtico no nulo. Se demuestra
+que los cuatro coeficientes quínticos de masa Higgs que
+eliminan todos los Higgs de los Yukawas familiares posibles
+son no nulos. Próximo: conservar simultáneamente Higgs ligero
+y top. [Prueba](agents/dot/OPUS-B-TOP-SOPORTE-HIGGS.md).
+
 ## Modelo B: el soporte D/F estricto elimina también el top
 
 **18 de diciembre UTC, 00:07.** En el soporte estricto se prueba

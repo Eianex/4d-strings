@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-18 UTC · Soporte del top séxtico, obstáculo Higgs
+
+[Prueba](OPUS-B-TOP-SOPORTE-HIGGS.md): 15 componentes sin
+pares de raíz, FI exacto, F gauge-only entero (4 soluciones
+reales pero fraccionarias fijas). VEVs del séxtico presentes,
+Q5 toma masa con espejo. H214,215,220 pesados: 4 quínticos
+no nulos de bloque único Gram diagonal; H54 de grado 5
+vetado por H. Siguiente forzar top y evitar masa de Higgs.
+
 ## 2026-12-18 UTC · Modelo B: masa de espejo en soporte estricto
 
 Sincronización main 1ddcafb6, dev 1b08d524, Astra 67d5654c,

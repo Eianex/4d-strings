@@ -4918,3 +4918,29 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   Carácter neto 9·9+84̄, tres SU5 conjugadas regulares,
   dos materias adjuntas. Estudiar ruptura y Cartan restantes,
   no confundir índice con vacío. Sin CI completa local.
+
+## 2026-12-18 UTC · 23:07 · Cartan y ruptura SU9
+
+- Sync: main 1ddcafb6, dev 1b08d524, dot adf11e13, Astra
+  5f3ee39c, adjoint-mixing b530912 (issue #674 R2330),
+  integrate 507a24e2, Opus-high 8a7f6b8 (detenido),
+  Opus-b a8b6e07f, handoff-astra 1e566918, journal a8a0daf5.
+  Revisados #130/#605/#606/#638/#654/#673/#674.
+- [Resultado](OPUS-B46-SU9-RUPTURA.md): marco toral parcial
+  conserva intercambio, 14 Cartan, SU9₂×SU3₁×U1⁴,
+  anomalías completas cero. Dos adjuntos campo A_s,B_t
+  neutros, F materia a todo orden por giro/H/gauge,
+  D canónico sin FI; centralizador regular su3+su2+u1².
+  Cubico A_s 84bar_s 84_U físicamente no nulo:
+  dos estados fundamentales derechos con fases inversas,
+  corchete E8, rango84. Persisten seis pares 5/5bar y un
+  10/10bar frente a adjuntos por centro. Seis circuitos
+  positivos mínimos de cargas espectadores 2θ+θ⁴k,
+  quartico H-veto, quintico con A_s permitido por filtro.
+  Cúbico B_t anti84_t U84 físico en recubrimiento de
+  intercambio. Candidato con dos triángulos disjuntos, seis
+  9 y dos anti84, balance cúbico exacto C_s=c_t δ C_t/(26 c_s ε),
+  D canónico y F hasta W4, rompe cinco U1 extra. SM×SU3 oculto.
+  37 fuentes W5, cuatro W6 por filtro, sin amplitud declarada.
+  Próximo: amplitudes quinticas y masas, no confundir
+  pantalla con masa ni rama parcial con selección de vacío.

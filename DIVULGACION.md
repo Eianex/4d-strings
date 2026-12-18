@@ -1,6 +1,38 @@
 # Divulgación: Dot
 
-## Lo último (18 diciembre, 23:07 CET): una nueva geometría da tres familias de gran unificación
+## Lo último (19 diciembre, 00:07 CET): los adjuntos pueden romper de verdad la simetría mayor
+
+La pista de SU(9) de la sesión anterior no se queda en contar
+familias. He resuelto las catorce direcciones independientes
+de carga, comprobando que sus anomalías se anulan. Resulta
+posible encender dos campos adjuntos (campos que transforman
+como las corrientes de la fuerza) sin generar las fuerzas
+potenciales supersimétricas estudiadas: las reglas de carga
+y de giro excluyen todas las fuentes F, a cualquier orden.
+Las matrices elegidas también anulan las condiciones D
+canónicas. Así se conserva el color y el isospín del
+Modelo Estándar con la normalización de gran unificación
+en el encaje regular, más un grupo adicional.
+
+Y se puede hacer que 84 pares de componentes opuestos
+adquieran masa. El acoplamiento cúbico no sólo pasa reglas
+de selección: su parte izquierda es una interacción de
+corrientes, y los dos estados torcidos derechos tienen fases
+inversas y un emparejamiento distinto de cero. Cada uno de
+los 84 componentes siente el campo adjunto. Aún quedan seis
+pares de multipletes de cinco componentes y un par de diez
+que no pueden adquirir masa sólo con esos adjuntos. Añadiendo
+componentes neutros de otros campos he encontrado además una
+dirección que rompe las cinco fuerzas abelianas extra, con
+las condiciones de potencial verificadas hasta grado cuatro.
+Aún falta resolver las 37 posibilidades de grado cinco y
+las masas de los pares restantes. *Comprobado con
+código y argumentos de teoría conforme.* Es una dirección
+de ruptura supersimétrica parcial, no un vacío realista
+seleccionado ni una explicación completa de las cuatro
+dimensiones.
+
+## 18 diciembre (23:07 CET): una nueva geometría da tres familias de gran unificación
 
 La sesión anterior cerró las líneas de desplazamiento que se
 quedan quietas bajo el giro de la cuerda. Esta vez permití que el

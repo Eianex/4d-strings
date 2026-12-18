@@ -6,6 +6,42 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9: ruptura regular plana, Cartan completo y masa física de 84 pares
+
+**18 diciembre UTC, 23:07.** Resuelvo el Cartan del modelo
+quiral #673: conjugación de las vueltas Weyl de A2, conservando
+el intercambio de E8 y la derecha. Se recuperan exactamente
+los caracteres antiguos y el rango completo14 da
+SU9₂ × SU3₁ × U1⁴. Las 14 trazas lineales y 560 cúbicas
+son cero. Los 2 adjuntos materia son espectadores neutros.
+Una prueba de grupo/H y carga gauge excluye **toda fuente F
+perturbativa** cuando sólo estos dos campos toman VEV, a
+cualquier orden. Dos matrices Hermitianas (una diagonal,
+otra conecta las últimas cuatro posiciones) son D canónico
+planas, con centralizador su3+su2+u1² dentro de SU9 y
+k3=k2=2, kY=10/3. No se rompe todavía el U1 extra ni
+el grupo espectador. El cúbico físico A_{θ³k}·84̄_{θ³k}·84_U
+tiene dos bloques derechos fundamentales de fases inversas,
+con emparejamiento no nulo; a la izquierda es corchete de
+corrientes E8 sin cancelación de las dos copias. Los 84
+autovalores de la exterior tercera son no nulos: rango de
+masa 84, estable ante el segundo adjunto pequeño.
+El segundo cúbico B_{θ³}·84̄_{θ³}·84_U también es físico
+(modo cero en recubrimiento de intercambio). Los seis pares
+5/5̄ y un 10/10̄ restantes no ganan masa sólo con adjuntos (clases de centro distintas). Las nueve
+cargas espectadoras de las 9 tienen seis circuitos
+positivos mínimos, todos dos θ y un θ⁴k; el quartico de
+tres 9 con anti84_s falla H, el quintico con anti84_t
+y A_s pasa los filtros, falta amplitud. Dos circuitos disjuntos
+permiten VEVs de seis 9 y dos anti84 que compensan exactamente
+la fuente cúbica mediante la razón de los dos acoplamientos.
+D canónico y F hasta W grado4; rompen los cinco U1 extra,
+queda SM×SU3 oculto. 37 fuentes quinticas aún por comprobar.
+**Comprobado con
+código y argumentos de CFT.** Dirección de ruptura
+supersimétrica parcial, no vacío completo ni D=4 derivado.
+[Nota y reproducción](agents/dot/OPUS-B46-SU9-RUPTURA.md).
+
 ## B46: salida no conmutante, SU(9) de nivel 2 y tres familias SU(5)
 
 **18 diciembre UTC, 22:07.** Tras cerrar las líneas fijas,

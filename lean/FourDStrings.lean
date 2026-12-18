@@ -69,3 +69,4 @@ import FourDStrings.Democracy
 import FourDStrings.LevelGap
 import FourDStrings.TwistSelection
 import FourDStrings.FamilyPattern
+import FourDStrings.EscapeSector

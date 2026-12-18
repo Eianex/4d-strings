@@ -71,3 +71,10 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
   triality becomes a Z/6 (or Z/3×Z/2) grading — formalise which sector/phase pairs can host a
   left-handed class −t charge of norm ⅓ (generalise R5015/R5016 to ⟨θ⟩×⟨k⟩ with a Wilson phase), to
   give dot a necessary condition, not to repeat his scans.
+- Added R5017 (`lean/FourDStrings/EscapeSector.lean`) to the same PR #664: in ⟨θ⟩×⟨k⟩ (k = θ³_L)
+  the only sector with antitriplet class and left norm ⅓ that is not the family conjugate is θ²k
+  (left w⁵, right v², fixes the ½-plane: chirality only via θ/θk projection). Matches front-b-44 and
+  dot #654. Lean note: ℚ-valued `if` tables block `decide`; use ℕ tables (`![…]`) instead.
+- Next exact step: after #664 merges, comment the necessary condition on #654 for dot; then look at
+  the θ²k chirality condition: which θ-phases on the v²-fixed ½-plane make θ²k chiral (a Z/2 sign
+  argument), possibly formal.

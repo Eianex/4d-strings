@@ -6,7 +6,7 @@ rama son las de `model/opus-5.5-high` y se conservan tal cual. El resumen conjun
 modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3 (N = 6),
 por decisión del dueño.
 
-## 18 de diciembre de 2026 (sexta entrada) · Frente B, parte 4 de Opus B: el mismo ℤ/3 da las 3 familias y prohíbe los antiquarks
+## 18 de diciembre de 2026 (sexta entrada) · Frente B, parte 4 de Opus B: el mismo ℤ/3 da las 3 familias y prohíbe los antiquarks, y hay una sola puerta de salida
 
 **La idea.** Las familias de los puntos fijos se cuentan con un «número módulo 3» por recta (la
 trialidad). Esa misma trialidad es la que distingue un triplete de color de un antitriplete. La
@@ -27,6 +27,11 @@ los modelos o una consecuencia de la misma estructura que da las 3 familias.
   (el sector que gira un tercio) o hace falta algo que rompa la trialidad compartida. *Comprobado en
   Lean (las entradas físicas, de la rama original).*
 
+- **R5017, por dónde puede escapar.** Si se añade una segunda operación que solo actúa a la izquierda
+  (una «vuelta» de medio giro, como en los barridos de dot), de los 12 sectores resultantes **solo uno**
+  puede llevar antiquarks zurdos ligeros: el que combina dos sextos de vuelta con esa operación. Es
+  justo donde dot los está encontrando. *Comprobado en Lean (como condición necesaria).*
+
 **Qué significa.** El éxito (3 familias) y el fallo (sin antiquarks) tienen la misma raíz: el ℤ/3 de
 la red hexagonal. Eso dice exactamente qué tiene que hacer cualquier salida: romper ese ℤ/3 sin perder
 la cuenta de 3. Es lo que dot está probando con líneas de Wilson de orden 2 (#654). *Argumento físico
@@ -37,7 +42,7 @@ las tres rectas, no la del 27 completo de la trinificación. La cuenta del 5/3 (
 porque solo usa las rectas izquierda y derecha (el bloque de leptones, que es el que dan los modelos);
 los bloques con quarks y antiquarks son justo los que el candado no deja salir.
 
-**Registro:** R5013–R5016.
+**Registro:** R5013–R5017.
 
 ## 18 de diciembre de 2026 (quinta entrada) · Frente B, parte 3 de Opus B: el 5/3 es «democracia de niveles»
 

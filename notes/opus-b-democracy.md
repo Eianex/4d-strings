@@ -185,6 +185,22 @@ generadores de las rectas izquierda y derecha, así que su aritmética (k_Y = k_
 la lectura de leptones de R2022 (el bloque (1, 3, 3̄)), que es la que tienen los modelos. Los bloques
 con quarks y antiquarks del 27 son justo los que el candado R5016 no deja salir de los puntos fijos.
 
+## 11. R5017: el único sector por el que puede escapar el candado
+
+Archivo [`lean/FourDStrings/EscapeSector.lean`](../lean/FourDStrings/EscapeSector.lean).
+
+Se añade al giro θ una involución k = θ³ que actúa solo a la izquierda (front-b-44; el marco de dot en
+#654). El sector θᵃkᵇ tiene giro izquierdo w^{a+3b}, giro derecho v^a y clase a·t (k lleva un
+desplazamiento de clase 3t = 0, y una fase de Wilson de orden 2 no cambia ninguna clase de ℤ/3).
+Recorriendo los 12 sectores: **los que tienen clase de antitriplete y admiten norma ⅓ a la izquierda
+son exactamente θ⁵ y θ²k.** θ⁵ es el conjugado del sector de las familias, así que no aporta
+antitripletes zurdos; θ²k (izquierda w⁵, derecha v²) es el único candidato, y su conjugado θ⁴k tiene
+la clase de las familias. Como v² fija el plano ½, la quiralidad de θ²k solo puede venir de la
+proyección por θ o θk. Sin k el único candidato es θ⁵: el candado R5016.
+
+Es una condición necesaria, no una construcción: dice dónde mirar (y dónde no hace falta mirar) en los
+barridos de líneas de Wilson de #654, que encuentran justamente las rebanadas de antiquarks en θ²k.
+
 ## Qué significa
 
 Antes había cuatro afirmaciones comprobadas por separado en cinco modelos: que el espacio-tiempo y

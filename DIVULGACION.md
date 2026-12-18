@@ -26,8 +26,11 @@ fijos no puede salir ningún antiquark zurdo**, que es lo que el Modelo Estánda
 **Por qué importa.** El mismo número módulo 3 que hace que haya exactamente 3 familias impide que dentro
 de ellas haya antiquarks. No es mala suerte de un modelo concreto: es la misma estructura. Por eso la
 salida tiene que romper ese «módulo 3» sin estropear la cuenta de 3, que es lo que se está probando
-ahora con «líneas de Wilson» (vueltas extra alrededor de direcciones internas). *Confianza: comprobado
-en Lean, tomando de la rama original (comprobado con código) que la red de las fuerzas es tres copias
+ahora con «líneas de Wilson» (vueltas extra alrededor de direcciones internas). Además, Lean ha
+comprobado que, si se añade una de esas operaciones extra de medio giro que solo actúa sobre la parte
+izquierda de la cuerda, de los 12 «sectores» posibles hay exactamente **uno** donde pueden aparecer
+antiquarks zurdos ligeros. Es la puerta por la que hay que pasar, y es justo donde los están
+encontrando los barridos. *Confianza: comprobado en Lean, tomando de la rama original (comprobado con código) que la red de las fuerzas es tres copias
 de la red hexagonal.*
 
 **Una precisión sobre la entrada anterior.** Allí se habló de poner el color en una recta. Las familias

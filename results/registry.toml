@@ -722,3 +722,87 @@ depends_on = ["R2310", "R2311"]
 claim_issue = 648
 assumptions = ["Analytic perturbative superpotential of massless matter with the multidegrees fixed by R2311, no linear or bare bilinear terms and canonical D terms", "Existence for arbitrary coefficients. Does not determine the Yukawa on the zero set or stabilization beyond this effective description"]
 evidence = ["tests/test_tri_cycle_vacua.py::test_seven_field_intersection", "notes/tri-cycle-vacua.md", "arXiv:math/0312083"]
+
+[[result]]
+id = "R2313"
+title = "The A29 translation component group has two order-three factors and a rank-two sector-graded commutator on the degree-seven legs"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2309", "R2311"]
+claim_issue = 649
+assumptions = ["Integral toral action and lattice zero-mode convention. The application to projected operators assumes compatible lifts"]
+evidence = ["tests/test_tri_cycle_family.py::test_family_component_group", "tests/test_tri_cycle_family.py::test_triplicate_legs", "notes/tri-cycle-family.md", "arXiv:math/0402315"]
+
+[[result]]
+id = "R2314"
+title = "The family translation pair allows 54 tensors per total character and spans all up matrices for generic Higgs direction"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2311", "R2312", "R2313"]
+claim_issue = 650
+assumptions = ["Weyl action on the six triplet legs, two identical V insertions, nonzero C,V,S and unrestricted coefficients before other string rules"]
+evidence = ["tests/test_tri_cycle_family.py::test_weyl_characters_and_basis", "tests/test_tri_cycle_family.py::test_matrix_units_in_every_character", "notes/tri-cycle-family.md"]
+
+[[result]]
+id = "R2315"
+title = "Resolving the right D4 rotation as a torus shift recovers all 83 positive matter rows of the mixed point"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2309"]
+claim_issue = 651
+assumptions = ["R2309 inputs and prescribed spin lift. All 36 massless traces at tolerance 1e-8, closure below 1e-10"]
+evidence = ["tests/test_tri_cycle_right.py::test_signed_rotation_to_shift", "tests/test_tri_cycle_right.py::test_refined_spectrum_and_energy", "notes/tri-cycle-right.md", "agents/astra/scripts/export_tri_cycle_right.py", "arXiv:hep-th/9704113"]
+
+[[result]]
+id = "R2316"
+title = "The right D4 momentum screen leaves at most two of eight sources and retains all 64 minimal up candidates"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2311", "R2312", "R2315"]
+claim_issue = 652
+assumptions = ["Zero-momentum sphere superpotential prescription. All possible third-plane root components retained as an upper bound"]
+evidence = ["tests/test_tri_cycle_right.py::test_source_veto_and_free_directions", "tests/test_tri_cycle_right.py::test_all_minimal_candidates", "notes/tri-cycle-right.md"]
+
+[[result]]
+id = "R2317"
+title = "The two allowed first-plane current orders give nonproportional factors for the chosen seven legs"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2315", "R2316"]
+claim_issue = 653
+assumptions = ["Normal conjugate current and the indicated right exponential fields at distinct positions. Only a chiral subfactor"]
+evidence = ["tests/test_tri_cycle_right.py::test_first_plane_current_and_cross_ratio", "notes/tri-cycle-right.md"]
+
+[[result]]
+id = "R2318"
+title = "Before deformation the second plane resolves each relevant triplet into three cyclic momenta and selects 54 component monomials"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2305", "R2315"]
+claim_issue = 657
+assumptions = ["Zero boost only. Same spin lift and trace tolerances as R2315, with exact integer current sums"]
+evidence = ["tests/test_tri_cycle_block.py::test_all_right_momenta", "tests/test_tri_cycle_block.py::test_picture_charges_and_assignments", "notes/tri-cycle-right.md", "agents/astra/scripts/export_tri_cycle_enhanced.py"]
+
+[[result]]
+id = "R2319"
+title = "The four-current determinant has a nonzero exact witness for every one of the 54 enhanced-point component assignments"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2317", "R2318"]
+claim_issue = 658
+assumptions = ["Mutually local even picture changes with the specified right charges. Chiral factor only, before left blocks, integration, factorization or deformation"]
+evidence = ["tests/test_tri_cycle_block.py::test_picture_charges_and_assignments", "tests/test_tri_cycle_block.py::test_all_four_current_determinants", "notes/tri-cycle-right.md", "arXiv:hep-th/9704113"]

@@ -205,6 +205,24 @@ proyección por θ o θk. Sin k el único candidato es θ⁵: el candado R5016.
 Es una condición necesaria, no una construcción: dice dónde mirar (y dónde no hace falta mirar) en los
 barridos de líneas de Wilson de #654, que encuentran justamente las rebanadas de antiquarks en θ²k.
 
+## 12. R5019: un solo toro hexagonal
+
+Archivo [`lean/FourDStrings/HexagonalTorus.lean`](../lean/FourDStrings/HexagonalTorus.lean).
+
+En la red hexagonal ℤ[ω], con base (1, ω), multiplicar por ζ = 1 + ω (una sexta de vuelta) es la
+matriz M₆ = [[1, −1], [1, 0]]; su cuadrado es multiplicar por ω (un tercio) y su cubo, por −1 (media
+vuelta). Lean comprueba:
+
+* las trazas 1, −1, −2 = 2cos(2πa) dan los ángulos ⅙, ⅓, ½ de Z6-II;
+* det(1 − M) = 1, 3, 4: los puntos fijos de cada giro en el toro ℂ/ℤ[ω] (Lefschetz). Su producto es el
+  12 de R5004, ahora con enteros, y con el 1296 = 2·2·3·3·6·6 de los ciclos de 6A da 15552;
+* 1 − M₃ = P⁻¹ · diag(1, 3) · Q⁻¹ con P, Q de determinante 1, así que los 3 puntos fijos de la rotación de
+  ⅓ forman el grupo cíclico ℤ/3.
+
+**Lectura.** El 3 de las familias (D₁, los puntos fijos del plano de ⅓), la trialidad que da el patrón
+3³ (R5014) y la que bloquea los antiquarks (R5016) son el mismo ℤ/3, el de los puntos fijos de ω en el
+toro hexagonal. *Comprobado en Lean (la identificación de D₁ con esos puntos fijos es de R1260).*
+
 ## Qué significa
 
 Antes había cuatro afirmaciones comprobadas por separado en cinco modelos: que el espacio-tiempo y

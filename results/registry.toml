@@ -15321,3 +15321,15 @@ date = "2026-12-18"
 depends_on = ["R5001"]
 assumptions = ["6 I* in I and det I = 1728 (R2080 step 1 and R5001); the remaining steps of R2080 (I = I'(2) even, genus of A2^3) stay paper + code"]
 evidence = ["lean:FourDStrings.FamilyPattern.invariant_factors", "lean:FourDStrings.FamilyPattern.divSix_spec", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5019"
+title = "One hexagonal torus, three numbers (Lean): on Z[omega] = A2 in the basis (1, omega), multiplication by zeta = 1 + omega (M6), omega (M3 = M6^2) and -1 (M2 = M6^3) have traces 1, -1, -2 (angles 1/6, 1/3, 1/2) and det(1 - M) = 1, 3, 4 (fixed points on C/Z[omega], Lefschetz), product 12; with the 6A moving cycles 2.2.3.3.6.6 = 1296 this gives 15552; and 1 - M3 has Smith form diag(1, 3) with unimodular P, Q, so the three fixed points of the 1/3 rotation form Z/3: the family count D_1 = 3 and the weight triality of R5014 are the same group"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R5004", "R5014"]
+assumptions = ["fixed points of a linear torus map = |det(1 - M)| (Lefschetz, standard) and the identification of the D_1 fixed points with those of the 1/3-plane (R1260)"]
+evidence = ["lean:FourDStrings.HexagonalTorus.orders", "lean:FourDStrings.HexagonalTorus.traces", "lean:FourDStrings.HexagonalTorus.fixed_points", "lean:FourDStrings.HexagonalTorus.triality_group", "notes/opus-b-democracy.md"]

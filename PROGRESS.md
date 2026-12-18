@@ -4,6 +4,48 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (undécima entrada) · Frente B, parte 27: en la zona de la jerarquía aparecen SU(3)² × SU(2)³, pero no actúan como color ni isospín sobre las familias
+
+**Qué salió.**
+- **R1470.** Se confirma R1460: hay exactamente 30 vectores sin masa. Ningún sector torcido aporta vectores en ningún punto del espacio de módulos. *Comprobado con código.*
+- **R1471–R1472.** El sector no torcido es libre de anomalías por sí solo, y ningún estado tiene carga de una SU(3) y una SU(2) a la vez. Las familias siguen siendo 3 × 27, independientes de T. Su 3 son los 3 puntos fijos del toro H, que ninguna corriente gauge toca, así que el grupo gauge no distingue familias. *Comprobado con código.*
+- **R1473, el resultado decisivo, negativo.** No hay ningún patrón (3,2) en ningún sector, así que no hay dobletes de quarks ni hipercarga. *Comprobado con código (condición necesaria).*
+- **R1474, lección de método.** "Una raíz une dos estados sin masa, luego el grupo actúa entre ellos" no es un test válido; hay que usar patrones de pesos completos. *Comprobado con código.*
+- **R1475–R1477, racetrack.** b′ = 3 para cada SU(2). Con dos SU(2), el racetrack pone Im T ≈ 100, muy lejos de 2–3. Solo queda una posibilidad, con SU(3)_A y un ajuste fino. *Comprobado con código y argumento físico.*
+
+**Registro:** R1470–R1477.
+
+## 18 de diciembre de 2026 (décima entrada) · Frente A, parte 11: en el mejor vacío del modelo B, k_Y = 3 no encaja a ninguna escala de ruptura de SUSY
+
+**Qué salió.**
+- **R1180.** Con las fases de la regla R, la anomalía R discreta se anula para los 6 factores no abelianos. Solo pasan 81 de 729 asignaciones, así que el test tiene poder. Queda abierta una alternativa (2/9↔8/9 intercambiados en los sectores 2, 4 y 5). *Comprobado con código.*
+- **R1181–R1183.** Las masas prohibidas por R solo pueden llegar a unas 50·m₃/₂. Los condensados ocultos dan menos de 2·10¹⁴ GeV. Con todos los pares protegidos por R contados, k_Y = 3 no encaja a ninguna escala de SUSY entre 2 TeV y 10¹⁵ GeV. *Código más argumento físico.*
+- **R1184, corrección.** El Yukawa down en V_B tiene rango 1: el patrón "(3,3,3)" era un error de conteo. Sustituye a R1171. *Comprobado con código.*
+- **R1185.** El par de dobletes con μ más pequeño da leptones (5,5,5), pero el top cúbico usa los compañeros protegidos por R. *Comprobado con código.*
+- **R1186, veredicto.** V_B no es un vacío de sabor realista. Sigue la prueba decisiva (front-a-13). *Argumento físico.*
+
+**Registro:** R1180–R1186.
+
+## 18 de diciembre de 2026 (novena entrada) · Frente B, parte 26: Δ(54) con CP da una sola fase, la del campo B; ningún patrón residual da CKM ni PMNS
+
+**Qué salió.**
+- **R1460.** En la subbola de la jerarquía la red tiene 120 raíces, y el álgebra gauge en 4D es su(3)² ⊕ su(2)³ ⊕ u(1)⁵ (en Leech, solo U(1)⁶). *Comprobado con código.*
+- **R1462.** Δ(54) + CP fuerzan y = (y₀, y₁, y₁) con y₁/y₀ real. La única fase CP es 2π·Re T/3, así que el campo B es la fuente de la violación de CP, y J = 0 en Leech. *Comprobado con código.*
+- **R1463–R1464.** Las 12 direcciones naturales de Higgs dejan dos familias degeneradas. Una simetría residual por sector fija como mucho una entrada, |V_ij|² ∈ {0, ¼, ⅓, ½, 1}, y ninguna coincide con la CKM ni con la PMNS del PDG 2024. *Comprobado con código.*
+- **R1465–R1466.** El ángulo de Cabibbo mediría cuánto se rompe la paridad P. Los ángulos de mezcla no se predicen. *Argumento físico.*
+
+**Registro:** R1460–R1466.
+
+## 18 de diciembre de 2026 (octava entrada) · Frente B, parte 24: la variante sin supersimetría de compañeros no fija el toro; corrige R1505
+
+**Qué salió.**
+- **R1380, corrección de R1505.** Cambiar el signo del levantamiento espinorial de Z6-II mantiene N = 1. Para romper SUSY hace falta un generador extra: Z6 × Z2 con h = (−1)^F·e(p·δ). *Comprobado con código.*
+- **R1381.** Scherk–Schwarz sobre el toro del plano de ⅓ es imposible, porque det(1−θ) = 9 es impar. *Comprobado con código.*
+- **R1382–R1383.** De 63 clases de desplazamiento, 21 son consistentes y 11 no tienen taquiones. *Comprobado con código.*
+- **R1384–R1385.** Hay más bosones que fermiones sin masa (2816 o 4352 de diferencia), así que el modelo no es "super no-scale" y el potencial empuja el toro hacia tamaños grandes, sin mínimo en Im T ≈ 2–3. *Comprobado con código.*
+
+**Registro:** R1380–R1386.
+
 ## 18 de diciembre de 2026 (séptima entrada) · Frente A, parte 9: "Leech con raíces" conserva el 3 pero no el color; presupuesto de color
 
 **Qué salió.**

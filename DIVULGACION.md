@@ -1,6 +1,28 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, séptima entrada): el 3 de Leech y el color no conviven
+## Lo último (18 de diciembre, undécima entrada): fuerzas nuevas, pero no son las nuestras
+
+**Qué esperábamos.** En la zona del espacio de formas donde las familias tienen masas distintas aparecen fuerzas nuevas del mismo tipo que el color y la fuerza débil, SU(3) y SU(2). Esperábamos que fueran las del Modelo Estándar.
+
+**Qué ha salido.** No lo son. Ninguna partícula siente a la vez una de esas SU(3) y una de esas SU(2), así que no hay quarks (que sienten las dos). Además, ninguna de esas fuerzas distingue entre las 3 familias. Son fuerzas "ocultas". *Comprobado con código.*
+
+**Qué deja abierto.** Una fuerza que sí actúe sobre las familias tendría que tocar el toro de los 3 puntos fijos. El siguiente paso es buscar fuerzas así, saliendo un poco de esta zona.
+
+## 18 de diciembre (décima entrada): el modelo B, en apuros
+
+En el mejor vacío del modelo B, unos quarks extra quedan protegidos por una simetría (la "regla R") y no pueden ganar suficiente masa. Por eso las intensidades de las fuerzas no encajan, con supersimetría de compañeros o sin ella. *Comprobado con código, con una parte de argumento físico.* Ahora se está haciendo una prueba decisiva. Si falla, se cerrará esta vía y se resumirá lo aprendido.
+
+## 18 de diciembre (novena entrada): de dónde vendría la violación de CP
+
+La violación de CP es la diferencia entre materia y antimateria. En este modelo tiene una sola fuente: un campo interno del toro, el "campo B". En el punto más simétrico es cero. *Comprobado con código.*
+
+La simetría de sabor por sí sola no da las mezclas medidas entre familias. Hay que romperla, y los ángulos no salen predichos. *Comprobado con código.*
+
+## 18 de diciembre (octava entrada): sin supersimetría, el toro tampoco se fija
+
+Hemos construido versiones del modelo de Leech sin supersimetría de compañeros, y algunas son consistentes. Pero en todas el toro tiende a hacerse cada vez más grande, sin pararse en el tamaño que darían las masas medidas. *Comprobado con código.*
+
+## 18 de diciembre (séptima entrada): el 3 de Leech y el color no conviven
 
 **Qué hemos buscado.** Redes que, como Leech, dan exactamente 3 copias y además tienen fuerzas no abelianas. Queríamos ver si alguna de esas fuerzas puede ser el color de los quarks.
 

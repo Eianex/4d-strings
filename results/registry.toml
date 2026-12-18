@@ -11424,7 +11424,9 @@ title = "Verdict front A-10: model B with k_Y = 3 has genuine supersymmetric vac
 owner = "opus-5.5-high"
 claim_issue = 605
 status = "heuristic"
-state = "active"
+state = "superseded"
+superseded_by = "R1186"
+reason = "its claim that all nine Yukawas appear in V* rests on the family counting corrected in R1184 (down Yukawa of rank 1), and its route for k_Y = 3 (R broken above ~3e14 GeV with light superpartners) is closed by R1183: R breaking in V* goes with m_3/2 and the d- and e-type pairs are R-protected too"
 date = "2026-12-18"
 depends_on = ["R1170", "R1171", "R1172", "R1173", "R1174", "R1175"]
 evidence = ["notes/front-a-10.md"]

@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 18 de diciembre de 2026 · Dos posiciones de carga para los antiquarks de tipo arriba
+
+**R2301, comprobado por código con enteros.** Con tres copias del cubo completo de cargas y la lectura de color estudiada, las primeras vibraciones ya dan seis dobletes de quarks. También aportan seis estados con las cargas conjugadas del antiquark de tipo arriba y tres con las del de tipo abajo, contando multipletes de color.
+
+Para obtener al menos tres copias netas de cada clase, el sector del tercio de vuelta debe aportar al menos nueve de tipo arriba y seis de tipo abajo, y como máximo tres dobletes conjugados netos. El tipo arriba solo cabe en dos posiciones por color. Una tendría que aportar al menos cinco. Falta calcular las multiplicidades reales. Un saldo menor sigue permitiendo investigar familias acompañadas de espejos. [Cálculo y controles](notes/triangle-quarks.md).
+
 ## 15 de diciembre de 2026 · Cuándo un factor tres desaparece al contar familias
 
 **R067, comprobado por código con aritmética exacta.** Los 6 804 desplazamientos de R065 forman diez órbitas de Weyl. Al identificar también los opuestos quedan siete. Al permitir además traslaciones centrales quedan cuatro clases de fases de raíz. Dos reúnen los 6 720 casos que eliminan los vectores internos. La equivalencia de teorías completas sigue abierta.

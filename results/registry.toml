@@ -578,3 +578,15 @@ depends_on = ["R065"]
 claim_issue = 179
 assumptions = ["E6 root translations modulo six, central quotient only for classifying root phases", "Left squared norm two paired with right spinor squared norm one at 000240, both gluings and lifts, no oscillators or extra phases. Diagnostic outside the symmetric massless shell"]
 evidence = ["tests/test_orbit_twist.py::test_shift_orbits", "tests/test_orbit_twist.py::test_order_three_weight_index", "notes/shift-orbits.md"]
+
+[[result]]
+id = "R2301"
+title = "Three signed quark copies in the full triangular colour reading require at least nine anti-up and six anti-down units from sector two, with one of two anti-up positions contributing at least five"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = []
+claim_issue = 627
+assumptions = ["Three net copies of the full 27 weights in sector one, shared triality, colour reading 6Y=-x-y+2a-4b as in R2022 taken as input", "Sector two minus conjugate four, left squared projected length at most 2/3, Weyl complete signed characters. Net target only, no exclusion of mirrors or spectrum claim"]
+evidence = ["tests/test_triangle_quarks.py::test_quark_balance", "tests/test_triangle_quarks.py::test_anti_up_and_higgs", "tests/test_triangle_quarks.py::test_nine_is_a_net_requirement", "notes/triangle-quarks.md"]

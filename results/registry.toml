@@ -12788,3 +12788,202 @@ date = "2026-12-18"
 depends_on = ["R1860", "R1861", "R1862", "R1863", "R1864", "R1865", "R1782", "R1554"]
 assumptions = ["physical reading of code results; the Wilson-line model is not built"]
 evidence = ["notes/front-a-19.md"]
+[[result]]
+id = "R1540"
+title = "Front A-15 method: under a simple factor of the unbroken group a massless charged state (x^2 = 2) has a weight of norm <= 2, so the only multiplets that can be massless are the minuscule irreps (one Weyl orbit) and the adjoint; net multiplets = net states of a dominant-weight orbit / orbit size (exact division in every case computed). SU(5) (10, 5bar) inside SU(n+1) from the exterior powers, SO(10) 16 inside SO(2n) (#s - #c for n = 5, vector-like for n >= 6)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+assumptions = ["the shift-frame spectrum of front_a9.ShiftEngine (massless charged states are norm-2 vectors)"]
+evidence = ["tests/test_front_a15.py::test_r1540_dynkin_order_and_minuscule_names", "notes/front-a-15.md"]
+
+[[result]]
+id = "R1541"
+title = "Front A-15: of the six 6A elements with a D_1 = 3, H1 plane class (D4^6, D8^3, A7^2D5^2, D10E7^2, E8^3/a = 3A2 | A2+D4 | D4, E8^3/b = A2+D4 | A2+D4 | 2A2), only the two of N(E8^3) leave a GUT-type factor unbroken, in every admissible lift: E8^3/a SU(6) x SU(3)^4 x SU(2)^3 in the 13824 chiral lifts and SU(7) x SU(3)^5 in the 1728 others; E8^3/b SU(6)^2 x SU(3)^3 and SU(7)^2 x SU(2)^3. D4^6, D8^3, D10E7^2 stop at SU(4), A7^2D5^2 at SU(2). No SO(10) or E6 with the exact 3 and H1"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1513", "R1524", "R1540"]
+assumptions = ["one plane per D_1 = 3, H1 plane type, as in R1513 / R1524", "the W(E7), W(E8) class list of R1524 (completeness not proved)"]
+evidence = ["tests/test_front_a15.py::test_r1541_ad_and_d10e7_leech_recipes_have_no_gut_factor_in_any_lift", "tests/test_front_a15.py::test_r1541_e8_3_leech_recipes_keep_su6_or_su7_in_every_lift", "tests/test_front_a9.py::test_r1513_a7_2_d5_2_keeps_no_su3_in_any_lift", "notes/front-a-15.md"]
+
+[[result]]
+id = "R1542"
+title = "Front A-15: three exact SU(5) families with D_1 = 3 and H1. In the chiral lifts of both N(E8^3) elements every SU(6) carries 3 x (15 + 6bar + 6bar) + 2 x 20 (up to conjugation of the factor): 3 x (15 + 6bar) + 20 from the untwisted sector, 3 x 6bar + 20 from the 1/2 sector; the 1/6 (81 states) and 1/3 (0 net) sectors are SU(6) singlets. SU(6) anomaly 3 - 3 = 0 needs both sectors. Under SU(5) in SU(6): net 3 x (10 + 5bar), the 10s untwisted and the 5bars from the 1/2 sector, plus vector-like 5 + 5bar pairs. The SU(7) lifts also give net 3 SU(5) families"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1540", "R1541"]
+evidence = ["tests/test_front_a15.py::test_r1542_e8_3_chiral_lift_three_su5_families_outside_the_sixth_sector", "tests/test_front_a15.py::test_r1542_e8_3_nonchiral_lift_su7_also_three_su5_families", "tests/test_front_a15.py::test_r1542_every_root_set_of_the_e8_3_elements", "notes/front-a-15.md"]
+slow_evidence = ["tests/test_front_a15.py::test_r1542_every_root_set_of_the_e8_3_elements"]
+
+[[result]]
+id = "R1543"
+title = "Front A-15: the 3 of the E8^3 SU(6) families is a flavour triplet, not the fixed points. All family multiplets are (3bar_F, 15) + 2 (3bar_F, 6bar) of one gauge SU(3)_F that lives in the same E8 block as the SU(6) (the block twisted by A2 + D4: E8 > SU(3) x E6 > SU(3) x SU(6) x SU(2), SU(2) broken). The 1/6 sector cancels the SU(3)_F anomaly: families -27, 1/6 sector +27 (E8^3/b: 9 x (3_F, 3_F')). The D_1 = 3 copies of each invariant 1/6-sector charge have the same weight under every non-abelian factor, so they are not the flavour triplet"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1542", "R1525"]
+evidence = ["tests/test_front_a15.py::test_r1543_families_are_a_triplet_of_a_gauge_su3_cancelled_by_the_sixth_sector", "tests/test_front_a15.py::test_r1543_fixed_point_copies_are_not_the_flavour_triplet", "notes/front-a-15.md"]
+
+[[result]]
+id = "R1544"
+title = "Front A-15: no Pati-Salam families in the D_1 = 3, H1 models with SU(4) and SU(2)s (D8^3, D10E7^2): for every SU(4) and ordered pair of SU(2)s, (net (4,2,1), net (4bar,1,2)) summed over the sectors is (k, 0) or (0, k), never (n, n) with n != 0 (one lift per gauge group)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1540", "R1541"]
+evidence = ["tests/test_front_a15.py::test_r1544_no_pati_salam_family_in_d8_3_and_d10e7_2", "notes/front-a-15.md"]
+
+[[result]]
+id = "R1545"
+title = "Front A-15 census, Z6-II, lattices with E blocks (E8^3, D16E8, A17E7, D10E7^2, A11D7E6, E6^4; 309 elements, 213 with V_K of Coxeter type), plane classes with 3 | D_1 and H1: 169 elements have a 3 | D_1 class, 39 with H1, 33 keep a GUT factor (447 factor rows). With D_1 = 3 only the two E8^3 elements (SU(6)/SU(7), 3 families). Otherwise SO(10) with net 3 x 16 (D_1 = 6: 4 untwisted - 1 from the 1/2 sector; D_1 = 36: 4 from the 1/2 sector - 1 untwisted, with SU(9) carrying 84 + net 9 x 9bar, 12 of them from the 1/6 sector), E6 with net 3 x 27 all untwisted (D_1 = 12, 36), and SU(5) family numbers 0-6 and 9 (3 in 171 of 363 SU(n) rows) at D_1 from 3 to 72: the family number does not follow D_1. In all 447 rows the 1/6 sector gives no net 10 of SU(5), 16 of SO(10), 27 of E6 or SO(12)/SO(14) spinor: only 5bar pieces (in 6bar of SU(6), 9bar of SU(9))"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1540", "R1524"]
+assumptions = ["H1 tested on one plane per plane type; one lift per gauge group for the spectra", "elements whose V_K is not of Coxeter type (96 of 309) are not covered; nor Z6-I, nor the A/D lattices with D_1 > 3", "the W(E7), W(E8) class list of R1524 (completeness not proved)"]
+evidence = ["tests/test_front_a15.py::test_r1545_so10_three_sixteens_and_su9_84_plus_nine_9bar", "tests/test_front_a15.py::test_r1545_e6_three_27s_all_untwisted_at_d1_twelve", "scripts/front_a15_census.py", "notes/front-a-15.md"]
+
+[[result]]
+id = "R1546"
+title = "Front A-15 verdict: complete GUT families and 'exact 3 + H1' are compatible (N(E8^3), SU(6) > SU(5), 3 net families), but the families come from the untwisted and 1/2 sectors of the E8 block twisted by A2 + D4, not from the 1/6 sector, and their 3 is the triplet of a gauge SU(3)_F (E8 > SU(3) x E6), not the 3 fixed points; the 1/6 sector, with its D_1 = 3 copies, is the partner that cancels the SU(3)_F anomaly. Across the E-lattice census the 1/6 sector never carries the 10 / 16 / 27 half of a family, only 5bar pieces (R1525 seen from unification), and the family number does not follow D_1 (SO(10) and E6 with 3 families need D_1 >= 6). Lost from the front-B picture: 'families = fixed points' and the discrete fixed-point flavour group (replaced by a continuous gauge SU(3)_F); kept: D = 4, chirality, D_1 = 3, H1, R1525. Open: breaking SU(6) to the Standard Model without adjoints"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1541", "R1542", "R1543", "R1544", "R1545", "R1525"]
+evidence = ["notes/front-a-15.md"]
+
+[[result]]
+id = "R1820"
+title = "Front A-18 identity: front-a-15's N(E8^3)/a and front-a-16's E8^3(a) are the same model (the engine front_a12.leech_recipe_engine('E8^3/a'), the same chiral lifts and gauge group SU(3)^3 (3A2 block) x SU(6) x SU(3)' (A2 + D4 block) x SU(2)^3 x U(1)^6). The flavour SU(3)_F of front-a-15 is the SU(3)' of front-a-16, and the net SU(6) content (15, 3bar') + 2 (6bar, 3bar') + 2 x 20 is front-a-15's 3 x (15 + 6bar + 6bar) + 2 x 20. The two readings embed the Standard Model differently: trinification (front-a-16) puts colour in the 3A2 block and SU(2)_L in another SU(3) of that block, with Y blind to SU(6); the SU(6) reading (front-a-15, this note) puts colour and SU(2)_L inside SU(6) (6 = (3,1) + (1,2) + (1,1)), with Y blind to the whole 3A2 block, which becomes hidden together with the 1/6 sector"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1541", "R1542", "R1543", "R1550", "R1552"]
+assumptions = ["one chiral lift (a = (4,1,2,4,5,2)); front-a-15 and front-a-16 checked the other chiral lifts give the same group and content"]
+evidence = ["tests/test_front_a18.py::test_r1820_same_model_two_embeddings", "notes/front-a-18.md"]
+
+[[result]]
+id = "R1821"
+title = "Front A-18 full SU(6) x SU(3)' spectrum (every chiral superfield, not only the net index), by sector and internal plane: untwisted plane 1: 20 and (6bar, 3bar') with U(1) charges -q, +q; plane 2: (15, 3bar') with no U(1) charge; plane 3: (6, 3') + (6bar, 3bar') with +q, -q (a vector-like pair); theta^3: 20 (-p), (6, 3') (+p), (6bar, 3bar') (+p and -p); the 1/6 pair (theta^5) is SU(6) singlet. q and p are orthogonal with |q|^2 = |p|^2 = 1/2. So the vector-like 6 + 6bar pairs needed for SU(6) -> SU(5) exist although the net spectrum has no 6"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1820", "R1550"]
+assumptions = ["planes read from the bosonic H-momenta q_b = r_f + (1/2, 1/2, 1/2) of the exact engine"]
+evidence = ["tests/test_front_a18.py::test_r1821_full_su6_spectrum", "notes/front-a-18.md"]
+
+[[result]]
+id = "R1822"
+title = "Front A-18 hypercharges of the SU(6) reading: with SU(3)', the 3A2 block and the SU(2)^3 unbroken, Y = (1 - 12t/5) Y5 + (t/5) X + y_U (Y5, X the two SU(6) generators commuting with SU(3) x SU(2), y_U in the U(1) space; the (3,2) of the 15 has Y = 1/6 automatically). On the grid t, c_u = y_U.q, c_h = y_U.p in steps of 1/6 in [-1, 1] (fast) and 1/12 in [-2, 2] (slow) exactly three give the net spectrum of three Standard-Model families with no chiral exotic anywhere: Georgi-Glashow Y = Y5 (k_Y = 5/3) and two flipped ones (t = 1/2, c_u = -c_h = -+1/2, k_Y = 8/3; 15 = Q + d^c + nu^c + (D, L'), the untwisted net 6bar = u^c + L + n, the theta^3 net 6bar = D^c + H + e^c)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1821"]
+assumptions = ["Y blind to SU(3)' (needed for family-independent charges) and to the hidden factors; extra U(1) directions orthogonal to q and p only change SU(6)-singlet charges and are set to zero; grid scan, with the per-family algebra of notes/front-a-18.md §3 showing the same three solutions analytically"]
+evidence = ["tests/test_front_a18.py::test_r1822_hypercharges_su6_reading", "tests/test_front_a18.py::test_r1822_hypercharges_finer_grid", "notes/front-a-18.md"]
+slow_evidence = ["tests/test_front_a18.py::test_r1822_hypercharges_finer_grid"]
+
+[[result]]
+id = "R1823"
+title = "Front A-18 the Georgi-Glashow reading (Y = Y5, k_Y = 5/3, all charges Standard-Model-like) is dead: among the 207 Standard-Model-singlet Y = 0 weights of the full massless spectrum none breaks SU(5) (the massless SU(6) irreps are 6, 15, 20 and their conjugates, whose SM singlets with Y5 = 0 are SU(5) singlets), so no vev, D-flat or not, breaks SU(5) -> SU(3) x SU(2) x U(1). This is the level-1 'no adjoint' obstruction (Font, Ibanez, Quevedo, Nucl. Phys. B345 (1990) 389); no lift breaks it either (R1554)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1822", "R1554"]
+evidence = ["tests/test_front_a18.py::test_r1823_georgi_glashow_reading_cannot_break_su5", "notes/front-a-18.md"]
+
+[[result]]
+id = "R1824"
+title = "Front A-18 flipped reading, charges: the net spectrum is exactly three Standard-Model families, but the full spectrum has 52 colourless states with half-integer electric charge (26 vector-like pairs with Y = +-1/2, untwisted and theta^3), all doublets of the hidden SU(2)^3; the same pattern as R1552. Q + t/3 is not integral on the whole spectrum"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1822", "R1552"]
+assumptions = ["y_U in the span of q and p (the other U(1) directions could shift the singlet charges; not explored); if the hidden SU(2)s confine, their bound states have integer charge (not computed)"]
+evidence = ["tests/test_front_a18.py::test_r1824_flipped_fractional_charges_are_hidden_doublets", "notes/front-a-18.md"]
+
+[[result]]
+id = "R1825"
+title = "Front A-18 flipped reading, breaking: Cartan-level D-flat vevs on Standard-Model-singlet Y = 0 weights that leave exactly SU(3) x SU(2) inside SU(6) exist (with the Fayet-Iliopoulos term of U(1)_A of either sign), but the minimal one is the holomorphic invariant 15 . 20 . 6 (theta^3 20 and 6 for one flipped Y, the untwisted ones for the other), which is itself a cubic superpotential term: its own F-terms lift it. Requiring that no two vevs form a cubic F-term (stringent cubic F-flatness, exact at cubic order here because F_15, F_20, F_6 receive no other cubic contribution) makes the breaking MILP infeasible for both flipped hypercharges and both FI signs. So SU(6) cannot be broken to the Standard Model supersymmetrically at cubic order"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1822", "R1821", "R1551"]
+assumptions = ["superpotential selection rules: gauge invariance, sectors add to 0 mod 6, bosonic H-momenta add to (1,1,1) (necessary conditions); higher-order terms not included (they could only cancel the cubic F-terms by tuning, M_string-suppressed)", "Cartan-level D-flatness (necessary); SU(3)', hidden groups and extra U(1)s may break"]
+evidence = ["tests/test_front_a18.py::test_r1825_flipped_dflat_breaking_is_its_own_superpotential_term", "notes/front-a-18.md"]
+
+[[result]]
+id = "R1826"
+title = "Front A-18 the general lesson ('only one orientation' lemma, cone form): vevs that keep a subgroup H are D-flat at the Cartan level iff 0 is a non-trivial non-negative combination of the commutant charges c(H) of the available H-singlet components (standard: D-flat directions are holomorphic invariants, Luty-Taylor hep-th/9506098). R1553 is the case c(H) = T8 with all charges of one sign (only triplets). Here, for the flipped Y: the only SU(5)-breaking candidate with negative Y5 is the 20 that sits in W = 15 . 20 . 6, so Y5-balance forces it; F-flatness then removes the 15 and the 6 it couples to, and the remaining SU(5)-preserving candidates (6bar's) all have X = +5. After F-flatness every surviving charge lies in the half-plane Y5 >= 0 (X > 0 on its edge): the same one-orientation mechanism, now in the two-dimensional commutant of SU(3) x SU(2) in SU(6). The escape routes are both orientations in the full spectrum (vector-like 6 + 6bar, the self-conjugate 20), which exist here, but the superpotential removes exactly the partners that close the cone"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1553", "R1825"]
+assumptions = ["the equivalence D-flat <-> holomorphic invariant is literature (Luty-Taylor); the cone data and the F-term pairs are computed; cubic order"]
+evidence = ["tests/test_front_a18.py::test_r1826_cone_obstruction", "notes/front-a-18.md"]
+
+[[result]]
+id = "R1827"
+title = "Front A-18 cubic superpotential of the SU(6) sector (selection rules: gauge, sector sum 0 mod 6, H-momenta (1,1,1)): exactly four terms, two untwisted (one field per plane) 15 . 6bar(+q) . 6bar(-q) and 15 . 20(-q) . 6(+q), and two theta^3 theta^3 U2: 15 . 6bar(+p) . 6bar(-p) and 15 . 20(-p) . 6(+p) (the E6 structure 27^3 and 27 . 78 . 27bar split by SU(6) x SU(2)). With all fields in 3bar' of the family SU(3)', the 15 . 6bar . 6bar coupling has the unique invariant eps_ijk: in the flipped reading the up-quark Yukawa Q u^c H_u is M_ij = eps_ijk h^k, antisymmetric, with singular values (|h|, |h|, 0) for any Higgs direction h: one massless up quark and two degenerate ones at tree level (the same for the charged leptons, L e^c L'). No cubic term contains two 15s, so the flipped down-type Yukawa (15 . 15 . H_d) and the Georgi-Glashow up-type one vanish at cubic order: down masses are higher order (suppressed)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1821", "R1822"]
+assumptions = ["selection rules are necessary conditions: 'forbidden' statements are firm, 'allowed' ones assume a non-zero coefficient (the untwisted ones are the E8 structure constants, standard); the theta^3 fixed-point (space-group) rule of the right-moving 1/2 plane is not imposed"]
+evidence = ["tests/test_front_a18.py::test_r1827_cubic_superpotential_and_yukawas", "notes/front-a-18.md"]
+
+[[result]]
+id = "R1828"
+title = "Front A-18 running of the flipped reading (k_Y = 8/3, core-64 one-loop method as R1555): with the model's own Standard-Model-charged vector-like states (1 Q, 4 U, 7 D, 9 L, 8 E pairs and one (3,2)_{5/6}, masses free in [2 TeV, M_string]) the measured couplings allow k_Y <= 1.56 without superpartners (8/3 does not fit) and <= 5.56 with them (8/3 fits). Georgi-Glashow k_Y = 5/3 fits in both cases but is dead by R1823"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1822", "R1555"]
+assumptions = ["one loop with |delta| <= 1 and alpha_string <= 1/4; the 26 hidden-doublet pairs with Y = 1/2 included or not (no effect on the upper bound); SU(6) broken at the string scale"]
+evidence = ["tests/test_front_a18.py::test_r1828_running", "notes/front-a-18.md"]
+
+[[result]]
+id = "R1829"
+title = "Front A-18 verdict and next idea: N(E8^3)(a) has three Standard-Model families in two readings, and both fail at the breaking step by the same mechanism family: trinification (R1553: only triplets of SU(3)_L), Georgi-Glashow (R1823: no SU(5)-breaking singlet at all), flipped (R1825-R1826: the breaking invariant is a superpotential term). The 3 is a gauged family SU(3)' whose cubic Yukawa is eps_ijk (rank 2, degenerate pair), so a hierarchy cannot come from the Higgs direction alone; it would need flavour-dependent mixing of the untwisted and theta^3 6bar's (both couple to the 15) or higher-order terms (idea to check). Lesson for the search: require, before any hypercharge fit, that the full spectrum supplies both orientations for every commutant direction to be broken AND that the breaking invariant is not itself in the superpotential"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1553", "R1823", "R1825", "R1826", "R1827", "R1828"]
+assumptions = ["physical argument on top of the numerical results; supersymmetry breaking at a scale M_S (allowed by the owner) could relax the D- and F-term conditions near M_S, not computed"]
+evidence = ["notes/front-a-18.md"]

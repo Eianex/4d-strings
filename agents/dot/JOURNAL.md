@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-18 UTC · A14: D débil de signo único
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 4fbfdb8,
+dot 5bd0ad1; integration90 57be7f2, A14 bfa3284, B32 6f5a21e.
+[Nota](OPUS-A14-RUPTURA-DEBIL.md): bruto 382; exacto motor modular
+referencia, otros 65 lifts contador rápido. 396 C/W: T=β1+2β2,
+9 singletes C×SU2 de signo único, D excluye Higgs (6 con Y0).
+32 semicargadas en kY11/3 o35/3, centro de 2 SU2 ocultos,
+ninguna en kY17/3. Cada A1 tiene 18 dobletes, b0=-3.
+Wilson discreta/otro punto aún abiertos; no censo de los 15552.
+
 ## 2026-12-18 UTC · B30: índice 3 y decuplete protegido
 
 main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus c11bf13,

@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Frente A-14: tres familias netas sin ruptura débil plana
+
+**18 de diciembre UTC, 05:07.** Espectro bruto R1534: 382 componentes
+(186/115/81), coincide con motor modular en referencia. Para 66
+levantamientos quirales y seis lecturas C,W cada uno, todo singlete
+de C×SU(2) que rompe SU(3)_W tiene el mismo signo de T; D_T=0
+impone VEV cero, sin usar F ni Y. En la referencia las Y de k_Y=11/3
+y 35/3 tienen 32 semicargadas vectoriales bajo centros ocultos;
+17/3 ninguna. SU(2) ocultos N_f=9, b0=-3; no confinamiento probado.
+[Nota y controles](agents/dot/OPUS-A14-RUPTURA-DEBIL.md).
+
 ## Frente B-30: decuplete quiral protegido en todo el lugar D4_F
 
 **18 de diciembre UTC, 04:07.** Auditoría independiente exacta

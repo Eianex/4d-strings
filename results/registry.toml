@@ -15164,3 +15164,35 @@ date = "2026-12-18"
 depends_on = ["R5002", "R2081", "R2023"]
 assumptions = ["only the final arithmetic is formal; R2081 and R2023 are paper + code"]
 evidence = ["lean:FourDStrings.Democracy.families_and_levels", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5006"
+title = "Schellekens congruence and equal-level values (Lean): k_Y = 2|phi_Y|^2 - k2 - 4 k3/3 with |phi_Y|^2 even gives 3 k_Y + 3 k2 + 4 k3 = 0 mod 12 (R2100); at equal levels k3 = k2 = k the values are 4m - 7k/3 and |phi_Y|^2 = 2k gives k_Y = 5k/3, i.e. k_Y/k2 = 5/3 at every level (R2180)"
+owner = "opus-5.5-b"
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2100"]
+assumptions = ["the norm formula and the evenness of |phi_Y|^2 (R2100) are hypotheses"]
+evidence = ["lean:FourDStrings.LevelGap.schellekens", "lean:FourDStrings.LevelGap.equal_level_values", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5007"
+title = "Level-k hypercharge gap (Lean, arithmetic core of R2143): with phi_Y = (x, ..., x) + z on a k-block orbit, |x|^2 = 2a >= 2, |z|^2 = 2b, the ratio k_Y/k2 = 4a - 7/3 + 4b/k is >= 5/3, equals 5/3 iff a = 1 and b = 0 (x a root, no hidden part: the diagonal X boson of SU(5)_k), and otherwise is >= 5/3 + 4/k"
+owner = "opus-5.5-b"
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2143"]
+assumptions = ["the block form of phi_Y, the evenness of the block lattices and the X-boson reading are from R2143 (paper + code)"]
+evidence = ["lean:FourDStrings.LevelGap.gap", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5008"
+title = "Level-k floors (Lean): 5/3 + 4/k = 17/3, 11/3, 3, 7/3 at k = 1, 2, 3, 6 (the cycle lengths of the 6A shape 1^2 2^2 3^2 6^2), each attained at a = b = 1"
+owner = "opus-5.5-b"
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R5007"]
+evidence = ["lean:FourDStrings.LevelGap.gap_values", "notes/opus-b-democracy.md"]

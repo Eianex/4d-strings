@@ -93,6 +93,20 @@ M24 (mixto) 3, 3, 6, 6. Es decir, esas columnas no dependen del modelo sino solo
   k_Y/k₂ = 10/6 = 5/3 y sin²θ_W = 6/(6 + 10) = 3/8 (`families_and_levels`). Solo la aritmética final
   es formal; R2081 y R2023 son papel + código.
 
+## 7. R5006–R5008: el precio de la hipercarga a cada nivel
+
+Archivo [`lean/FourDStrings/LevelGap.lean`](../lean/FourDStrings/LevelGap.lean). Formaliza la
+aritmética de front-a-24 (R2100), front-a-25 (R2143) y front-a-27 (R2180); la forma del vector de
+hipercarga es hipótesis.
+
+* **R5006.** Con k_Y = 2|φ_Y|² − k₂ − 4k₃/3 y |φ_Y|² par: 3k_Y + 3k₂ + 4k₃ ≡ 0 (mód 12), la
+  condición de Schellekens. A niveles iguales k: k_Y = 4m − 7k/3, y |φ_Y|² = 2k da k_Y = 5k/3.
+* **R5007.** Con φ_Y = (x, …, x) + z sobre k bloques, |x|² = 2a ≥ 2 y |z|² = 2b:
+  k_Y/k₂ = 4a − 7/3 + 4b/k ≥ 5/3, con igualdad solo si a = 1 y b = 0 (x es una raíz y no hay parte
+  oculta: el bosón X de SU(5)_k sobrevive). Si no, k_Y/k₂ ≥ 5/3 + 4/k.
+* **R5008.** Los suelos 5/3 + 4/k valen 17/3, 11/3, 3 y 7/3 para k = 1, 2, 3, 6, los divisores de 6
+  (las longitudes de ciclo de la forma 6A), y se alcanzan con a = b = 1.
+
 ## Qué significa
 
 Antes había cuatro afirmaciones comprobadas por separado en cinco modelos: que el espacio-tiempo y
@@ -106,6 +120,6 @@ en Lean* para el teorema.
 
 * Formalizar también R2080 (D₁ = 3 ⇒ I ≅ A₂(2)³) y R2084 (repetición ⇔ S ≅ A₂ ⊗ D₄) a nivel de
   redes, no solo de códigos.
-* La cota de nivel k_Y/k₂ ≥ 5/3 + 4/k (R2143) y «familias = puntos fijos ⇔ Z6-II» (R1490–R1494):
-  pasos 2 y 3 de #638.
+* La cota de nivel ya está (R5007); falta «familias = puntos fijos ⇔ Z6-II» (R1490–R1494): paso 3
+  de #638.
 * Un enunciado que ate el 5/3 directamente al código (sin pasar por R2023).

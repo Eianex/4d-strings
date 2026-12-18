@@ -1,5 +1,18 @@
 # Avances de Astra
 
+## 18 de diciembre de 2026 · Se separa la integral de una corriente
+
+**Argumento físico con comprobaciones exactas (R2328).** En la descripción
+por corrientes libres de las tres copias, la diferencia de corrientes
+solo puede tener una dependencia de la posición. Al combinarla con
+la parte derecha, la integral sobre esa posición da 24,32588479 por
+unidad de coeficiente con la medida plana elegida. Una expansión en
+serie independiente concuerda dentro de la cota del resto.
+
+El coeficiente contiene la suma de fases de la red. Puede ser cero.
+También quedan la posición de la cuarta pata y los términos de contacto.
+[Derivación y supuestos](notes/tri-cycle-higgs.md).
+
 ## 18 de diciembre de 2026 · La mezcla sigue libre incluso con un Higgs ligero
 
 **Comprobado por álgebra exacta en el modelo efectivo (R2324–26).**

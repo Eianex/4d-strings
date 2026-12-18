@@ -232,3 +232,68 @@ idénticamente en x. La dirección del ejemplo sirve de prueba algebraica,
 sin suponer que el vacío de la sección 3 se prolongue al punto ampliado.
 Aún faltan la suma izquierda con fases, los términos de contacto y la
 integración. El filtro no demuestra que a o p sean distintos de cero.
+
+## 6. Integral de una inserción en el interior de la esfera (R2328)
+
+**Argumento físico condicionado al bloque de corrientes libres.** Momentos,
+órdenes y factores de la integral comprobados por código. Fijamos las tres
+patas 101, 61 y 105 en 0, 1 e infinito. Dejamos fija la posición de 49.
+Separamos la dependencia de la posición z de la corriente de R2327. La
+normalización usa la medida plana usual, sin dividir por pi. Se trata de
+un bloque con etiquetas externas fijas y sin términos de contacto.
+
+Las tres patas tienen el mismo giro cíclico izquierdo, pues sus sectores
+5, 2 y 5 dejan resto dos al dividir por tres. Las normas izquierdas
+proyectadas son 2/3 en las tres y 2 en la pata 49. Agotan la energía
+disponible después del vacío torcido. La fila 49 carece de carga en las
+seis direcciones diagonales y no tiene momento móvil. Por tanto no produce
+polo en la corriente de diferencias de R2309. En la derecha, cada pata
+de familia tiene momento p de norma cuadrada 2/9 y la raíz que se inserta
+es $-3p$. El producto escalar vale $-2/3$. La parte derecha aporta así
+$[\bar z(\bar z-1)]^{-2/3}$ salvo un factor independiente de z.
+
+**Por qué queda una sola constante.** Suponemos la descripción de
+corrientes de Cartan permutadas sobre una cubierta, como en el
+[método de cubiertas para permutaciones](https://arxiv.org/abs/hep-th/0006196).
+La aplicación al bloque asimétrico aquí es condicional. La cubierta
+$y^3=z(z-1)$ tiene tres ramificaciones triples. Cerca de cada una,
+el posible residuo de carga es igual en las tres hojas y desaparece en
+la diferencia. Sin excitaciones adicionales la corriente levantada es
+holomorfa. Para $z^n dz/y^j$, con j entre cero y dos, el orden en cero
+es $3n+2-j$, en uno es $2-j$ y en infinito $2j-4-3n$. Los dos primeros
+impiden polos de la función racional multiplicadora en cero y uno.
+Sin otros polos finitos, basta ensayar polinomios. Solo queda n cero y
+j dos. Bajo una vuelta alrededor de cero, y adquiere una raíz cúbica
+primitiva y $dz/y^2$ adquiere esa misma fase. La derecha tiene la fase
+inversa. Esta compatibilidad admite un coeficiente P, posiblemente nulo.
+P incluye la suma de bloques izquierdos y depende de la normalización
+de la diferencial. No se ha calculado su valor.
+
+**Integral por unidad de P.** El producto de los dos factores da
+
+$$
+I=\int_{\mathbb C}\frac{d^2z}{|z|^{4/3}|1-z|^{4/3}}
+=\pi\left[\frac{\Gamma(1/3)}{\Gamma(2/3)}\right]^3
+\simeq 24.32588479 .
+$$
+
+En cada punto finito singular queda una integral radial de potencia
+−1/3 y en infinito de potencia −5/3. Para derivarla, escribimos cada
+potencia inversa de una distancia cuadrada como integral exponencial
+con parámetro positivo y exponente $a=2/3$. Al integrar z, los parámetros
+s y t dan $\pi\exp[-st/(s+t)]/(s+t)$. Cambiamos a la suma y la fracción
+$s/(s+t)$. La suma da $\Gamma(2a-1)$ y la fracción una beta de argumentos
+$1-a,1-a$. Dividiendo por las dos normalizaciones $\Gamma(a)$ resulta
+la expresión anterior.
+
+Como contraste, la inversión intercambia el exterior y el interior del
+disco unidad. La expansión angular da $I/(4\pi)=\sum_{n\ge0}c_n^2/(2n+2/3)$,
+con $c_0=1$ y $c_{n+1}/c_n=(n+2/3)/(n+1)$. Con los
+factores del producto, tomando
+logaritmos y usando $\log(1-u)\le -u$, se obtiene
+$c_n\le(n+1)^{-1/3}$. La cola desde N queda acotada por
+$3(N-1)^{-2/3}/4$ al comparar con una integral. La prueba usa 12 000 términos.
+
+El resultado separa la integral en z del problema de interferencia.
+Ni la suma de fases, ni la integración sobre la otra posición, ni los
+contactos quedan determinados por este factor positivo.

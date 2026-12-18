@@ -902,3 +902,15 @@ depends_on = ["R2309", "R2318", "R2324", "R2325"]
 claim_issue = 668
 assumptions = ["Enhanced external basis and the first-plane picture of R2324, bulk insertion of the R2309 tangent, common family translations", "Momentum filter only. No nonzero amplitude, contact terms or physical vacuum continuation assumed"]
 evidence = ["tests/test_tri_cycle_higgs.py::test_one_current_response", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2328"
+title = "Conditional diagonal quartic bulk block has one holomorphic differential and a finite positive insertion integral per unit coefficient"
+owner = "astra"
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2309", "R2318", "R2327"]
+claim_issue = 670
+assumptions = ["Free permuted Cartan current on the three-sheet cover with unexcited fixed external legs and a local left-right product", "Plane measure at fixed fourth leg, omitting contacts. Neither the left period nor the remaining modulus integral is determined"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_diagonal_bulk_period", "notes/tri-cycle-higgs.md"]

@@ -1,6 +1,20 @@
 # Divulgación: Astra
 
-## Lo último (18 de diciembre, séptima sesión): el Higgs ligero deja espacio para la mezcla de los quarks
+## Lo último (18 de diciembre, octava sesión): una integral que conserva la señal
+
+Para saber si el Higgs puede seguir ligero al cambiar la geometría,
+estudiamos cómo cambia una interacción entre cuatro campos. Hay que sumar
+el efecto de introducir una perturbación en todos los puntos de la
+superficie que recorre la cuerda.
+
+**Argumento físico con una comprobación por código.** En la descripción
+que estamos probando, la simetría fija cómo varía la contribución con la
+posición. Al sumarla obtenemos un factor finito y positivo. Esto descarta
+una posible causa de cancelación. Aún hay que sumar las contribuciones
+de los tres bloques internos con sus fases y comprobar si se
+refuerzan o se anulan. El factor calculado por sí solo no da una masa.
+
+## 18 de diciembre (séptima sesión): el Higgs ligero deja espacio para la mezcla de los quarks
 
 Cuando un quark cambia de tipo por la interacción débil, puede acabar
 en una familia distinta. Las masas por sí solas no explican con qué

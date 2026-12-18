@@ -160,3 +160,39 @@ def test_one_current_response():
     assert sp.expand(slope - a**2*d*sum(w**3 for w in x)) == 0
     assert slope.subs(dict(zip(x, (1, 2, 3), strict=True))) == 36*a**2*d
     assert matrix.subs(t, 0).adjugate() == a**2*x*x.T
+
+
+def test_diagonal_bulk_period():
+    raw, base = load("lattice"), load("boost")
+    g, fixed = [sp.Matrix(raw[k][1])/raw[k][0] for k in ("gram", "fixed")]
+    metric = fixed*g*fixed.T
+    assert metric[:4, 4:].is_zero_matrix
+    legs = [base[j] for j in (101, 61, 105, 49)]
+    assert [r[0] % 3 for r in legs] == [2, 2, 2, 0]
+    assert legs[-1][1][4:] == [0]*6
+    for _, q, _, energy, _ in legs:
+        p = sp.Matrix(q)/6
+        assert p.dot(metric.inv()*p) == sp.Rational(energy, 3)
+    enhanced = load("enhanced")
+    for leg in legs[:3]:
+        momenta = [sp.Matrix(r[-1][4:])/6 for r in enhanced if r[:4] == leg[:4]]
+        assert len(momenta) == 3
+        assert all((-3*p).dot(p) == -sp.Rational(2, 3) for p in momenta)
+    # z = w^3 at 0,1. At infinity z = w^(-3). Orders of z^n dz/y^j.
+    modes = []
+    for j in range(3):
+        if 2-j >= 0:
+            modes.extend((j, n) for n in range((2*j-4)//3+1))
+    assert modes == [(2, 0)]
+    a = sp.Rational(2, 3)
+    # Schwinger parameters. Check the exponents and the beta integral.
+    assert 2*a-1 == 1-a == sp.Rational(1, 3)
+    integral = sp.pi*sp.gamma(2*a-1)*sp.gamma(1-a)**2/(sp.gamma(a)**2*sp.gamma(2-2*a))
+    assert integral == sp.pi*(sp.gamma(1-a)/sp.gamma(a))**3
+    # Independent angular expansion inside the unit disc and its inversion.
+    coeff, partial, stop = 1., 0., 12000
+    for n in range(stop):
+        partial += coeff**2/(2*n+2/3)
+        coeff *= (n+2/3)/(n+1)
+    remainder = float(integral/(4*sp.pi))-partial
+    assert 0 < remainder < 0.75*(stop-1)**(-2/3)

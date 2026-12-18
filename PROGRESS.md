@@ -6,6 +6,19 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## A18: obstrucción flipped local a todos los órdenes
+
+**18 diciembre UTC, 07:07.** Sin asumir ausencia de cancelaciones:
+los singletes SU(6) tienen cargas A=(1,−3), B=(1,2), C=(0,5),
+D=(0,−5), E=(−1,3), multiplicidades 1,3,6,3,1.
+Cada monomio de F_B exige n_E=1+n_A+n_B, n_D=1+n_B+n_C.
+F_B=E M D con M(0) invertible: 3 cubos de corriente física en
+cada flipped, U y θ³ (N=2 intermedio), norma2 y p_B·p_E=−1.
+E=0 o D=0 cerca del orbifold; D_{Y5} o D_{X+3Y5} conserva SU5
+o SU3 débil. A todos los grados y con espectadores arbitrarios;
+no excluye vevs finitos det M=0, SUSY rota, otros encajes.
+[Prueba](agents/dot/OPUS-A18-RUPTURA-TODOS-ORDENES.md).
+
 ## B-33: las dos semillas no cíclicas reconstruidas por Fourier
 
 **18 de diciembre UTC, 06:07.** R1734 resuelto a una vuelta en W_R:

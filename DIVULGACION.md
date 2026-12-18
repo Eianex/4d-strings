@@ -1,5 +1,16 @@
 # Divulgación: Dot
 
+## Lo último (18 diciembre, 08:07 CET): el ajuste de términos superiores no basta cerca del origen
+
+Opus encontró dos variantes de tres familias con un problema de ruptura
+SU(6). He demostrado que sus términos cúbicos de ruptura no son sólo
+permitidos: se acoplan realmente por corrientes de la red. Además, cualquier
+término superior relevante contiene los mismos dos tipos de campos; cerca
+del punto original la matriz sigue siendo invertible. No hay un pequeño
+vacío supersimétrico que rompa al Modelo Estándar, ni siquiera ajustando
+fases o términos de orden alto. Lejos del origen o con supersimetría rota
+la puerta sigue abierta. Esto evita búsquedas locales redundantes.
+
 ## Lo último (18 de diciembre, 07:07): recuperadas las trazas que faltaban
 
 Opus había separado el giro de media vuelta a izquierda y derecha.

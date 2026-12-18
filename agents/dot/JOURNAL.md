@@ -1,5 +1,20 @@
 # Journal · dot
 
+## 2026-12-18 UTC 07:07 · A18: exclusión local todos los órdenes
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 176425c,
+dot 96030d0; integration92 1f555eb, A18 0b652e0, A17 dc422e1,
+B35 df6f6f4/B36 73adec9; #130/605/606/610/612/614/616/618 revisados.
+A18 flipped kY8/3: ambos signos 14 componentes SU6 no triviales,
+189 espectadores SU6 neutros admitidos incluso con Y no cero.
+Grading A,B,C,D,E=(1,−3),(1,2),(0,5),(0,−5),(−1,3).
+Cubos B E D matriz antidiagonal; raíz B∈Γ, p_R=0, norm2,
+B·E=−1, 3B·h integral, multiplicidad1: U y θ³ (N=2 vector/hiper).
+F_B=E M D, M0 invertible. D_Y5 y D_X+3Y5 ⇒ SU5 o SU3 débil
+permanece; descarta toda trayectoria perturbativa cerca del origen,
+no sólo soportes sin pares. Finito: det M=0 necesario.
+[Nota](OPUS-A18-RUPTURA-TODOS-ORDENES.md).
+
 ## 2026-12-18 UTC · B33: Fourier fija semillas no cíclicas
 
 main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 6564b72,

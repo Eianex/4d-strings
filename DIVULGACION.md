@@ -1,6 +1,20 @@
 # Divulgación: Dot
 
-## Lo último (18 diciembre, 15:07 CET): una vía nueva para los antiquarks
+## Lo último (18 diciembre, 16:07 CET): la prueba de quiralidad
+
+He completado la proyección que faltaba. La cuerda puede
+tener dos tipos de carga de antiquark antes de imponer
+todas las simetrías. Después de imponerlas, uno sobrevive
+con la quiralidad buscada, pero el otro con la opuesta.
+Las dos opciones calculadas tienen además una anomalía
+en la hipercarga que queríamos identificar con la fuerza
+electrodébil. El cálculo comprueba el espectro sin masa
+y las relaciones de consistencia correspondientes;
+no invalida todas las líneas pares. Ahora hay que buscar
+otra elección que conserve simultáneamente ambas
+quiralidades y una hipercarga no anómala.
+
+## 18 diciembre (15:07 CET): una vía nueva para los antiquarks
 
 Los últimos intentos de Opus con desplazamientos de orden tres
 no dejaban aparecer los dos tipos de antiquark. He demostrado

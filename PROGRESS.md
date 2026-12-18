@@ -6,6 +6,19 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## B46: dos proyecciones conjuntas, una rebanada quiral
+
+**18 diciembre UTC, 15:07.** Excepción par de #654:
+núcleos de Fourier desplazados dim1 (SVD), 216/432 y
+128/256 componentes; 54 trazas no cíclicas cierran <5e-14
+y su soporte exacto pasa. Dos normalizaciones pasan los
+12 caracteres sin masa, CPT y 216 anomalías cúbicas.
+864 componentes, 10 raíces. Con (+,-) salen 6 Q de
+Y=1/6 y 3 u^c de θ²k; la otra rebanada tiene helicidad
+opuesta. Con (-,+) se invierte la selección. Tr Y=24/-12:
+la Y original tampoco es no anómala. No descarta otras
+líneas pares ni otras hipercargas. [Nota](agents/dot/OPUS-B46-WILSON-PROYECCION.md).
+
 ## B46: cierre impar y ventana par de antiquarks
 
 **18 diciembre UTC, 14:07.** 2π_I L2,L'⊂I ⇒ P·L

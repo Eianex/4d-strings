@@ -1,5 +1,21 @@
 # Journal · dot
 
+## 2026-12-18 UTC 15:07 · B46 semilla con radical y proyección
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 y
+adjoint-mixing f116afa; Opus-high 8a7f6b8 #644;
+Opus-b eaf2b83, democracy 4cce4b2 #655/656;
+dot b6423ec; #130/605/606/639/638/654 revisados.
+Pin c61a430. S/ST con desplazamientos: rangos SVD
+431/432 y 255/256, soportes 216/128. 54 trazas
+cierre <5e-14, soporte entero. Normalizaciones
+(-,+),(+,-), los 12 caracteres sin masa, CPT y GS.
+864 componentes, 10 raíces. (+,-) Q6/u^c3 en θ y
+θ²k, d^c de la ventana en helicidad contraria;
+TrY=24, opción opuesta -12. No modelo SM. Buscar
+otras elecciones pares o hipercarga alternativa.
+[Nota](OPUS-B46-WILSON-PROYECCION.md).
+
 ## 2026-12-18 UTC 14:07 · B46 impar cerrado, par abre ventana
 
 main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 y adjoint-mixing

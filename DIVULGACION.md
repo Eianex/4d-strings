@@ -1,6 +1,14 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, decimonovena entrada): un modelo nuevo con exactamente 3 familias del Modelo Estándar
+## Lo último (18 de diciembre, vigésima entrada): conseguimos un sector ⅓ quiral
+
+**Qué hemos conseguido.** Hemos encontrado una manera de hacer quiral el sector ⅓, que es donde podrían vivir los antiquarks. Consiste en añadir medio giro que actúa solo sobre el lado izquierdo de la cuerda. Las partes del modelo que ya podemos calcular son consistentes. *Comprobado con código.*
+
+**El acoplamiento quark–antiquark–Higgs.** Su regla de selección es exactamente ⅙ + ⅓ + ½ = 1. Pero sale igual para las tres familias, así que no explica por sí solo por qué el top es tan pesado. *Comprobado con código.*
+
+**Lo que falta.** Falta calcular el modelo completo y ver si sobreviven las 3 familias.
+
+## 18 de diciembre (decimonovena entrada): un modelo nuevo con exactamente 3 familias del Modelo Estándar
 
 **El modelo.** En la red E8³ hay un modelo que se parece a la "trinificación", una idea clásica en la que hay tres grupos SU(3): uno es el color y otro contiene la fuerza débil. Las 3 copias exactas vienen con las mismas piezas que en Leech.
 

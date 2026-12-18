@@ -11917,3 +11917,88 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R1450", "R1451", "R1452", "R1453", "R1441", "R1505", "R1401"]
 evidence = ["tests/test_front_b25.py::test_r1454_a1_plus_six_glues_only_to_a1_a5", "notes/front-b-25.md"]
+[[result]]
+id = "R1520"
+title = "Front A-12 Voronoi lemma: if x has the minimal norm of the 1/6-sector coset C = L* - V, then |x.alpha| <= 1 for every root alpha of L (x - alpha is in C). So a family state at the coset minimum is a 1, 3 or 3bar of any unbroken SU(3) (never an 8 or a 6), and a triplet needs ties: x and x - alpha both massless, a triangle x, x - a1, x - a1 - a2. Checked on chiral lifts of N(D4^6), N(D8^3), N(D10E7^2) and N(E8^3) (values -1, 0, 1 over all roots)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1510"]
+assumptions = ["paper proof (two lines); the code checks its consequence on the listed lifts"]
+evidence = ["tests/test_front_a12.py::test_r1520_families_at_the_coset_minimum_have_root_products_in_minus_one_zero_one", "tests/test_front_a12.py::test_r1524_leech_recipe_with_e_blocks_colours_the_families_on_one_side", "notes/front-a-12.md"]
+
+[[result]]
+id = "R1521"
+title = "Front A-12: in N(D4^6) and N(D8^3) (D_1 = 3 class, all 15552 lifts each) a lift has 81 net chiral 1/6-sector states exactly when the coset C = L* - V has no vector shorter than 2 (13824 lifts); the other 1728 have exactly 3 vectors of norm 5/3 = |V_K|^2 and 60 net states. The chiral families are the ground states of the 1/6 sector (5/3 + 1/3 = 2: twisted vacuum plus an invariant charge of norm 1/3); when a p_I = 0 ground state exists the massless level is excited. Same split in samples of the N(E6^4), N(D10E7^2) and N(E8^3) models"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1500", "R1503", "R1511", "R1514"]
+assumptions = ["the reading of the norm-5/3 vectors as p_I = 0 twisted ground states is a physical argument (rotation frame), not computed"]
+evidence = ["tests/test_front_a12.py::test_r1521_chiral_iff_the_coset_minimum_is_two", "tests/test_front_a12.py::test_r1521_all_lifts_d4_6_and_d8_3", "tests/test_front_a12.py::test_r1524_leech_recipe_e_blocks_sample_of_lifts", "notes/front-a-12.md"]
+slow_evidence = ["tests/test_front_a12.py::test_r1521_all_lifts_d4_6_and_d8_3", "tests/test_front_a12.py::test_r1524_leech_recipe_e_blocks_sample_of_lifts"]
+
+[[result]]
+id = "R1522"
+title = "Front A-12 half-coordinate lemma (D blocks): if a state has |x_i| <= 1/2 on a D_n block, x.(+-e_i +-e_j) = +-1 only when |x_i| = |x_j| = 1/2, and a colour triplet of an SU(3) inside the block needs three such coordinates in the same state; |x_i| = 1/2 only where V_i = 1/2 (vector class) or V_i = 0 (spinor class) mod 1. In N(D4^6), V leaves at most two same-class coordinates per D4 block in all 15552 lifts: a second proof of R1511 without the colour budget. In N(D8^3), V leaves three in 6912 of the 13824 chiral lifts, but in the chiral lift checked no state has more than two half coordinates per block; its only ties are the SU(2) doublets on V = (-1/2, 1/2)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1520", "R1521", "R1511", "R1514"]
+assumptions = ["the box |x_i| <= 1/2 is checked by code on the chiral states, not proved (Voronoi gives |x_i +- x_j| <= 1 and |x_i| <= 1 only)"]
+evidence = ["tests/test_front_a12.py::test_r1522_ties_only_on_half_integer_coordinates", "notes/front-a-12.md"]
+
+[[result]]
+id = "R1523"
+title = "Front A-12 N(E6^4), all lifts of the three classes with 3 | D_1 and H1 (17496): the families do carry colour, but on one side only. Class IV det K' = 48 (D_1 = 18) and det 432 (D_1 = 6): in every 54-state lift the SU(3)s of the E6 block twisted by 3A2 see 6 triplets and no antitriplet (the others are singlets); class I det 108 (D_1 = 12): no SU(3) sees the chiral families. In no lift of the three classes does an SU(3) see triplets and antitriplets together. So 'colour costs the exact 3' is false as stated: without D_1 = 3 colour appears, but never the antiquarks"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1502", "R1504", "R1520"]
+assumptions = ["front_a7 elements IV and I with their Kostant vectors, first plane of each det class; shift engine extended to E blocks by the Bourbaki simple roots in R^8 (inner products unchanged); gauge bosons from the untwisted sector only"]
+evidence = ["tests/test_front_a12.py::test_r1523_e6_4_colour_is_one_sided", "tests/test_front_a12.py::test_r1523_e6_a2_regular_shift_has_the_kostant_norm", "tests/test_front_a12.py::test_r1523_e6_4_full_scans_one_sided", "notes/front-a-12.md"]
+slow_evidence = ["tests/test_front_a12.py::test_r1523_e6_4_full_scans_one_sided"]
+
+[[result]]
+id = "R1524"
+title = "Front A-12 census of the Niemeier lattices with E7/E8 blocks (E8^3, D16E8, A17E7, D10E7^2, A11D7E6): 282 6A-shaped elements from 15 / 28 / 42 classes of W(E6) / W(E7) / W(E8) with w^6 = 1; 130 have a D_1 = 3 plane class, and H1 holds in exactly three: D10E7^2 (D10: A2 + D4; E7: 3A2; E7: D4), E8^3 (3A2; A2 + D4; D4) and E8^3 (A2 + D4; A2 + D4; 2A2). All three are again the Leech recipe D4^2 A2^4 (with R1513: six elements in five lattices, A5^4D4 not scanned). R1515 is false for them: in their chiral lifts the families carry colour, one-sided: D10E7^2 three SU(3) with 9 triplets each; E8^3 (a) three with 9 triplets and one with all 81 families as 27 triplets; E8^3 (b) two SU(3) with 27 triplets each; never an antitriplet"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1513", "R1515", "R1520", "R1521"]
+assumptions = ["W(E7), W(E8) classes built as products of Coxeter elements of orthogonal A1, A2, A5, D4 subsystems, -1 on a D4, and the regular powers E6(a2), E7(a4), E8(a8), D6(a2), separated by conjugacy invariants; E6 matches Carter's 15 classes, E7/E8 completeness not proven", "H1 tested on one plane per plane type (per-component norms of the minimal vectors)", "colour: one full chiral lift per element and a seeded sample of 1000 of the 15552 lifts, not all"]
+evidence = ["tests/test_front_a12.py::test_r1524_leech_recipe_with_e_blocks_colours_the_families_on_one_side", "tests/test_front_a12.py::test_r1524_e6_classes_with_order_dividing_six", "tests/test_front_a12.py::test_r1524_e_lattice_census", "tests/test_front_a12.py::test_r1524_leech_recipe_e_blocks_sample_of_lifts", "notes/front-a-12.md"]
+slow_evidence = ["tests/test_front_a12.py::test_r1524_e_lattice_census", "tests/test_front_a12.py::test_r1524_leech_recipe_e_blocks_sample_of_lifts"]
+
+[[result]]
+id = "R1525"
+title = "Front A-12 conjecture (one-sided colour of the 1/6 sector): in the 6A (+) Z6-II models no unbroken SU(3) sees triplets and antitriplets together in the 1/6 sector. Supported by every case computed: Leech (R1285), N(D4^6), N(D8^3), N(A7^2D5^2) (all lifts), N(E6^4) (all lifts of three classes, D_1 = 18, 6, 12), N(D10E7^2) and N(E8^3) (1000 lifts of each D_1 = 3 element), and the order-12 A5^4D4 colour profile (1/6 sector singlets). Not proved: Voronoi leaves 1, 3 and 3bar; what fixes the orientation of the ties is open"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "conjecture"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1285", "R1511", "R1514", "R1520", "R1523", "R1524", "R1135"]
+evidence = ["notes/front-a-12.md"]
+
+[[result]]
+id = "R1526"
+title = "Front A-12 dichotomy: with exactly 3 copies and H1 the Weyl element is always the Leech recipe D4^2 A2^4 (six elements: D4^6, D8^3, A7^2D5^2, D10E7^2, E8^3 twice), the chiral families are the ground states of the 1/6 coset, and the 1/6 sector carries no antiquarks: with A/D blocks the families are colour singlets, with E7/E8 blocks they are triplets of one orientation. Without the exact 3 (E6^4) colour still appears, one-sided. A Standard-Model family (Q with u^c, d^c of the same chirality) therefore cannot sit in the 1/6 sector alone: it has to be shared between sectors, as in model B (quark doublets from the 1/3 sector), or H1 must be broken"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1513", "R1520", "R1521", "R1522", "R1523", "R1524", "R1525", "R1143", "R1145"]
+assumptions = ["the 'no antiquarks' link is conjecture R1525; A5^4D4 (front-a-11) not scanned; E7/E8 class completeness not proven"]
+evidence = ["notes/front-a-12.md"]

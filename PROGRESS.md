@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (trigésima entrada) · Frente A, parte 21: una línea de Wilson ℤ₃ rompe SU(6) exactamente al Modelo Estándar con k_Y = 5/3, pero a nivel 1 eso obliga a cargas fraccionarias
+
+**Qué salió.**
+- **R1920.** Un elemento de orden 2 de SU(6) solo tiene dos autovalores, así que no puede romper al Modelo Estándar en un paso: hace falta orden 3. 54 clases ℤ₃ llegan al Modelo Estándar y ninguna ℤ₂. *Demostración + código.*
+- **R1921.** Un Z6×Zn cuyo segundo generador actúa solo a la izquierda es un orbifold cíclico Z6 de una red modificada Γ_A. Es consistente si y solo si nA² es par y 6A·V es entero. El motor exacto lo confirma en 14 casos. *Comprobado con código.*
+- **R1922–R1923.** Las líneas confinadas en el E8 visible nunca dan el Modelo Estándar. Con una componente oculta larga sale exactamente SU(3)×SU(2)×U(1)_Y con k_Y = 5/3. El modelo MODEL_A tiene N = 1, no tiene taquiones y cancela sus anomalías por Green–Schwarz. *Motor exacto.*
+- **R1924, teorema.** φ = Y + T3 + t/3 = (a1+a2) − r_X, con r_X la raíz del bosón X. Quitar los bosones X equivale a que todo estado de los sectores torcidos por g tenga carga fraccionaria. *Prueba de una línea + 273 clases comprobadas.*
+- **R1925.** Las familias no sobreviven: en la parte con cargas enteras queda como mucho un doblete de quarks neto. *4 modelos exactos + argumento físico.*
+- **R1926.** Las dos ramas de front-a-19 pasan a ser tres: GUT sin romper, pared de k_Y, o GUT rota por Wilson con cargas fraccionarias. El ℤ₂ del frente B no rompe ningún grupo gauge, así que no es esta línea. *Argumento físico.*
+
+**Siguiente:** añadir a Y una pieza oculta que devuelva cargas enteras, y ver si k_Y = 5/3 + 2|y_h|² queda entre 5/3 y 11/3 (front-a-23).
+
+**Registro:** R1920–R1926.
+
 ## 18 de diciembre de 2026 (vigésima novena entrada) · Frente B, parte 39: aparece el color sobre las familias de los puntos fijos; en N(D4⁶) cada familia es (3,2)+(3,1), y el grupo máximo posible es SU(3)³
 
 **Qué salió.**

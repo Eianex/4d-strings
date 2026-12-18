@@ -1,6 +1,16 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, vigésima novena entrada): aparece el color, y con él los dobletes de quarks
+## Lo último (18 de diciembre, trigésima entrada): romper la gran unificación con un giro tiene un precio, las cargas fraccionarias
+
+Teníamos un modelo con un grupo de gran unificación (SU(5) dentro de SU(6)) en el que la hipercarga pesaba justo 5/3, el valor bueno. El problema era que ninguna partícula del modelo podía romper ese grupo hasta el Modelo Estándar.
+
+**La salida clásica.** En otras construcciones de cuerdas, el grupo grande se rompe con un segundo giro de las dimensiones extra, sin necesidad de ninguna partícula especial. Lo hemos probado aquí. El segundo giro tiene que ser de orden 3: un giro de orden 2 solo puede separar el grupo en dos bloques, y el Modelo Estándar necesita tres (color, débil, hipercarga). Con un giro de orden 3 bien elegido, el grupo queda **exactamente** SU(3) × SU(2) × U(1) y la hipercarga sigue pesando 5/3. *Confianza: comprobado con código.*
+
+**El precio.** Se ha demostrado que, a la vez que el giro elimina los bosones «X» de la gran unificación (los que convertirían quarks en leptones), todas las partículas nuevas que aparece ese giro tienen carga eléctrica fraccionaria, de ±⅓. Y las 3 familias no sobreviven: entre las partículas con cargas normales queda como mucho un doblete de quarks. *Confianza: demostración de una línea, comprobada en 273 casos.*
+
+**Siguiente:** la hipercarga puede tomar un pequeño trozo de las fuerzas ocultas del modelo, y eso podría devolver las cargas enteras. Ese trozo encarece el peso de la hipercarga. La pregunta es si se queda entre 5/3 y 11/3. Si es así, sería la primera vez que tenemos el grupo exacto del Modelo Estándar, cargas normales y un peso de la hipercarga por debajo del muro de 11/3.
+
+## 18 de diciembre (vigésima novena entrada): aparece el color, y con él los dobletes de quarks
 
 Esta mañana teníamos familias en los puntos fijos que sentían una fuerza como la débil, pero ninguna sentía el color, la SU(3) de la fuerza fuerte. Sin color no hay quarks.
 

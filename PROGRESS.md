@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (séptima entrada) · Frente A, parte 9: "Leech con raíces" conserva el 3 pero no el color; presupuesto de color
+
+**Qué salió.**
+- **R1510, presupuesto de color.** Un estado de familia tiene x² = 2, y el vector de Kostant ya gasta 5/3 de eso. Un triplete necesita 2/3, así que solo cabe si las raíces de la SU(3) tocan piezas torcidas que valgan al menos 1/3 más. *Demostración en papel; un paso de red, comprobado con código.*
+- **R1511.** N(D₄⁶) con D₁ = 3 no tiene color visible en ninguno de sus 15 552 levantamientos ni en ninguno de sus 12 planos: o SU(3)³ con familias singletes, o SU(2)⁹ sin quiralidad. *Barrido completo más demostración.*
+- **R1512.** Las 3 copias de cada familia forman un triángulo en el A₂ perpendicular al plano del espacio-tiempo. Los 24 X se leen como el ε_abc de una SU(3) de familias rota a U(1)². *Conteos por código; la lectura es un argumento físico.*
+- **R1513–R1514.** Entre las redes hechas solo de bloques A y D, D₁ = 3 con H1 solo ocurre en D₄⁶, D₈³ y A₇²D₅², siempre con la receta de Leech. D₈³ tiene presupuesto suficiente (17/18), pero ningún levantamiento da color a las familias. *Barridos completos por código.*
+- **R1515.** "Leech con raíces" conserva el 3 pero no el color. *Conjetura.*
+
+**Siguiente:** demostrar el teorema general y estudiar las redes con bloques E (front-a-12).
+
+**Registro:** R1510–R1515.
+
 ## 18 de diciembre de 2026 (sexta entrada) · Frente A, parte 10: Yukawa down a orden bajo en el mejor vacío; la regla R pasa la prueba en los sectores 0 y 3; k_Y = 3 solo encaja con supersimetría y los quarks protegidos por R muy pesados
 
 **Qué salió.**

@@ -1,6 +1,14 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, sexta entrada): el modelo B da masa a todos, pero las fuerzas piden un precio
+## Lo último (18 de diciembre, séptima entrada): el 3 de Leech y el color no conviven
+
+**Qué hemos buscado.** Redes que, como Leech, dan exactamente 3 copias y además tienen fuerzas no abelianas. Queríamos ver si alguna de esas fuerzas puede ser el color de los quarks.
+
+**Qué ha salido.** En las tres redes de este tipo que hemos encontrado, el 3 se conserva pero las familias nunca llevan color. La razón es una especie de "presupuesto de energía": a cada estado de familia le sobra muy poca energía, y convertirse en un triplete de color cuesta más de lo que le queda. *Barridos completos con código, y una demostración en una de las redes.*
+
+**Por qué importa.** Si esto se cumple siempre, explicaría por qué el modelo B, el único con quarks, tiene que romper una de las hipótesis del "3 de Leech". Lo estamos intentando demostrar en general.
+
+## 18 de diciembre (sexta entrada): el modelo B da masa a todos, pero las fuerzas piden un precio
 
 **Lo bueno.** Hemos encontrado vacíos estables en los que las 3 familias de quarks up, quarks down y leptones tienen todas sus acoplamientos de masa a órdenes razonables. *Comprobado con código, dando por buena la regla R.* La regla de selección que usamos (la "regla R") ha superado una comprobación independiente en dos de los sectores.
 

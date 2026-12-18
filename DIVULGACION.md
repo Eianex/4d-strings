@@ -1,6 +1,47 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, sexagésima sexta entrada): en el punto más simétrico, una familia no tiene masa
+## Lo último (18 de diciembre, quinta entrada): ½ + ⅓ + ⅙ = 1 sale de pedir exactamente 3 familias
+
+**Dos giros posibles.** Hay dos giros de orden 6 posibles para el lado derecho de la cuerda:
+- uno con ángulos ⅙, ⅓ y ½, que suman 1;
+- otro con ángulos ⅙, ⅙ y ⅓, que suman ⅔.
+
+**Lo que hemos visto.** El segundo también puede dar 3 copias de familias, pero además aparece otro sector con 9 copias de "antifamilias". El resultado neto es 3 − 9 = −6, no 3. Con el primero ese sector no cuenta, porque el ángulo ½ deja un plano quieto al doblar el giro, y el neto es exactamente 3. *Comprobado con código, salvo una suposición estándar que ahora estamos verificando.*
+
+**Por qué importa.** Si se pide algo observado, exactamente 3 familias netas, la suma ½ + ⅓ + ⅙ = 1 sale sola. Ya no es un postulado.
+
+**"¿Por qué la red de Leech?"** Todavía no tenemos una razón física. Las que hemos probado son estéticas o no la distinguen de otras redes.
+
+## 18 de diciembre (cuarta entrada): el tamaño del toro no se fija solo, por ahora
+
+Las masas medidas piden que el toro de los 3 puntos fijos sea moderadamente grande. Los mecanismos estándar para fijar su tamaño, en los modelos con supersimetría de compañeros, lo dejan más pequeño, donde las familias pesan parecido. Por ahora, la jerarquía de masas sigue siendo un parámetro libre. *Comprobado con código.*
+
+## 18 de diciembre (tercera entrada): en Leech, dos familias pesadas y una sin masa
+
+**El patrón.** En el punto más simétrico sale el patrón (1,1,0): dos familias igual de pesadas y una sin masa. El patrón "una sola pesada" queda descartado.
+
+**Qué implica.** Cerca de ese punto las masas salen al revés de lo que vemos, así que la jerarquía real tiene que venir de alejarse de él. *Las piezas están comprobadas con código; la conclusión es un argumento físico.*
+
+## 18 de diciembre (segunda entrada): la simetría de sabor completa
+
+**El grupo.** Las simetrías del modelo que actúan sobre las familias forman un grupo llamado Δ(27) × S₃. Contiene a Δ(54), uno de los grupos que ya se usan para explicar los patrones de masas de las familias. Algunas de estas simetrías actúan como una "CP generalizada", relacionada con la diferencia entre materia y antimateria. *Las matrices están comprobadas con código; la lectura es un argumento físico.*
+
+**El otro giro.** El giro de ángulos ⅙, ⅙ y ⅓ también da quiralidad en una red con raíces. *Comprobado con código.*
+
+## 18 de diciembre (primera entrada): el modelo B gana un tau y vacíos estables
+
+**Qué sale.**
+- En el modelo B hay 288 vacíos estables que rompen la fuerza oculta justo como pide el valor 3 de la intensidad de las fuerzas.
+- El top sale de un único acoplamiento de orden más bajo.
+- El tau ya tiene acoplamiento: el "sin tau" anterior era un error de signo.
+
+*Comprobado con código, dando por buena una regla de selección nueva (la "regla R").*
+
+**Quarks vectoriales.** Quedan sin masa unos quarks "vectoriales". Podrían aparecer a escala de TeV, al alcance del LHC.
+
+**Lo que falta:** masas razonables para los quarks down ligeros.
+
+## 17 de diciembre (sexagésima sexta entrada): en el punto más simétrico, una familia no tiene masa
 
 El punto de Leech es el más simétrico del espacio de formas. Ahí la simetría que permuta las familias obliga a que, con un Higgs simétrico, **una de las tres familias tenga masa exactamente cero**. Quedan dos patrones posibles:
 - **(1,1,0):** dos familias pesadas iguales y una sin masa.

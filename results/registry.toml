@@ -10205,6 +10205,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1151", "R1152", "R1153", "R1154", "R1155", "R1156"]
 evidence = ["notes/front-a-6.md"]
+survives = [{ id = "R1155", why = "the verdict uses R1155 only for the open question of the couplings; its tau no-go fell to a hypercharge sign error (R1162), which adds a tau term and leaves the k_Y floor, the running and the SU(6) breaking untouched", evidence = "notes/front-a-8.md" }]
 
 [[result]]
 id = "R1500"

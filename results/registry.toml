@@ -10072,12 +10072,14 @@ title = "Model B has D- and F-flat vacua that cancel the FI term, keep SU(3)_c x
 owner = "opus-5.5-high"
 claim_issue = 605
 status = "numerical"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R1154", "R1160"]
 assumptions = ["stringent flatness weight by weight (sufficient, not necessary); non-holomorphic and SUSY-breaking effects ignored", "the 400 directions are LP vertices from random objectives, not all of them", "the R rule of R1160 for A and B; vacuum C needs only gauge invariance and the sector rule"]
 evidence = ["tests/test_front_a8.py::test_r1163_vacua", "tests/test_front_a8.py::test_r1163_r_rule_decides_flatness", "notes/front-a-8.md"]
 slow_evidence = ["tests/test_front_a8.py::test_r1163_vacua", "tests/test_front_a8.py::test_r1163_r_rule_decides_flatness"]
+superseded_by = "R1171"
+reason = "vacua B and C and most LP vertex directions violate off-diagonal D-flatness (two components of one multiplet differing by a root, R1170); the full count with that condition is R1171. Vacuum A is off-diagonal safe and its properties stand"
 
 [[result]]
 id = "R1164"
@@ -10091,6 +10093,7 @@ depends_on = ["R1163"]
 assumptions = ["single-weight vevs; a genuinely non-abelian D-flat configuration was not searched"]
 evidence = ["tests/test_front_a8.py::test_r1163_vacua", "notes/front-a-8.md"]
 slow_evidence = ["tests/test_front_a8.py::test_r1163_vacua"]
+survives = [{ id = "R1163", why = "this result uses vacuum A (and directions like it), which is off-diagonal D-flat; the fall of R1163 concerns vacua B and C and the 288 count (R1170)", evidence = "tests/test_front_a10.py::test_r1170_vacua_b_and_c_not_d_flat" }]
 
 [[result]]
 id = "R1165"
@@ -10104,6 +10107,7 @@ depends_on = ["R1163"]
 assumptions = ["generic (structural) rank: coefficients not computed", "the R rule of R1160"]
 evidence = ["tests/test_front_a8.py::test_r1164_masses_and_top", "notes/front-a-8.md"]
 slow_evidence = ["tests/test_front_a8.py::test_r1164_masses_and_top"]
+survives = [{ id = "R1163", why = "this result uses vacuum A (and directions like it), which is off-diagonal D-flat; the fall of R1163 concerns vacua B and C and the 288 count (R1170)", evidence = "tests/test_front_a10.py::test_r1170_vacua_b_and_c_not_d_flat" }]
 
 [[result]]
 id = "R1166"
@@ -10128,6 +10132,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1163", "R1165", "R1166"]
 evidence = ["notes/front-a-8.md"]
+survives = [{ id = "R1163", why = "this result uses vacuum A (and directions like it), which is off-diagonal D-flat; the fall of R1163 concerns vacua B and C and the 288 count (R1170)", evidence = "tests/test_front_a10.py::test_r1170_vacua_b_and_c_not_d_flat" }]
 
 [[result]]
 id = "R1400"
@@ -10996,3 +11001,91 @@ date = "2026-12-17"
 depends_on = ["R1342", "R1350", "R1355", "R1356"]
 assumptions = ["moduli of B^4 unlifted (R1323); the -1 symmetry is the central -1 of Gamma combined with a Lorentz pi rotation; 'natural' = fixed by a nontrivial finite subgroup of U(L_omega)"]
 evidence = ["notes/front-b-20.md"]
+
+[[result]]
+id = "R1170"
+title = "Off-diagonal D-flatness in model B: vacua B and C of R1163 are not D-flat. Each puts vevs on two components of one multiplicity-one multiplet (same sector and fermion momenta) whose weights differ by a root of the hidden SU(6) (B, C) or of SU(3)_b4 (B, C), so D_alpha = phi*_(w+alpha) phi_w != 0 and no other vev cancels it; vacuum A is off-diagonal safe. Among the 75 neutral singlets there are 96 such conflicting pairs, and only 30 of 400 LP vertex directions (the method of R1163, seed 1) avoid them, so the 288 count of R1163 is not a count of vacua"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+assumptions = ["two weights of one sector and fermion momenta that differ by a root belong to one multiplet when each appears once (small SU(6) and SU(3) irreps have distinct N-alities); with k copies the vevs may be shared among the copies (graph colouring)"]
+evidence = ["tests/test_front_a10.py::test_r1170_vacua_b_and_c_not_d_flat", "notes/front-a-10.md"]
+slow_evidence = ["tests/test_front_a10.py::test_r1170_vacua_b_and_c_not_d_flat"]
+
+[[result]]
+id = "R1171"
+title = "Vacua of model B with full D-flatness (MILP: diagonal D-terms with the FI term, binary exclusion of the 96 conflicting pairs, the SU(6)-breaking 20 forced; 400 random objectives, seed 1): 327 directions are F-flat to all orders under the gauge, sector and R rules (exact for any kernel dimension: bounded-polytope enumeration), 41 are not, 32 have a gauge-invariant vev monomial (excluded). Among the 327, with generic coefficients and tropical singular values among light fields: three up-type families in 317 (top cubic in 217), some down-type Yukawa in 35, three down-type families in 10, three lepton families in 306, all nine Yukawas in 8. The best vacuum V* (13 vevs) is off-diagonal safe, needs the R rule (4 dangerous terms without it), breaks the hidden SU(6) to one SU(3), keeps SU(3)_b3, breaks SU(3)_F and SU(3)_b4, keeps the 54 fractional charges confinable, rank 12; Yukawa orders u (3,6,6) with H_u from sector 4 (or (5,5,5) from sector 2), d (3,3,3) with H_d from sector 0 or (3,6,6) from sector 3, e (5,5,5) or (8,8,8)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1160", "R1162", "R1170"]
+assumptions = ["the R rule of R1160", "stringent flatness weight by weight; vertex directions from random objectives, not all of them", "generic coefficients; light fields = support of the generic massless combinations (Dulmage-Mendelsohn); effects of integrating out heavy fields, Kahler and SUSY-breaking terms ignored", "one SU(3) x SU(2) component per class; the physical Higgs is a combination of light doublets (not computed)"]
+evidence = ["tests/test_front_a10.py::test_completer_matches_brute_force_kernel_dim_two", "tests/test_front_a10.py::test_tropical_singular_values", "tests/test_front_a10.py::test_light_sets_dulmage_mendelsohn", "tests/test_front_a10.py::test_r1171_best_vacuum", "scripts/front_a10_scan.py", "notes/front-a-10.md"]
+slow_evidence = ["tests/test_front_a10.py::test_r1171_best_vacuum"]
+
+[[result]]
+id = "R1172"
+title = "Why light down-type Yukawas are rare in model B: in vacuum A, of the 220 light Q d H_d triples (one component) 215 are forbidden to all orders by an unbroken discrete symmetry of the vacuum (no integer solution of gauge + sector mod 6 + R mod 3, Smith normal form), 3 only by positivity of the vev powers and 2 are allowed; with all 75 neutral singlets as vevs none is lattice-forbidden, so the obstruction comes from the choice of vevs, not from the model (V* of R1171 avoids it)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1160", "R1171"]
+assumptions = ["the R rule of R1160", "light fields as in R1171"]
+evidence = ["tests/test_front_a10.py::test_r1172_down_yukawas_discrete_obstruction", "notes/front-a-10.md"]
+slow_evidence = ["tests/test_front_a10.py::test_r1172_down_yukawas_discrete_obstruction"]
+
+[[result]]
+id = "R1173"
+title = "Independent check of the R rule of R1160 where the cyclic engine reaches: <g^a, rho> is cyclic for a = 0, 3, and Tr_{g^a}(g^b rho) for b = 0..5 follows from three cyclic orbifolds (u = g rho, g rho^2, g^3 rho, each with u^3 = g^3). All 236 physical scalars of sector 3 (all with q_2 = 0) have rho phase 0: the twisted ground-state phase is 0 as R1160 predicts (uniform 1/3 and 2/3 excluded). All 44 untwisted scalars match R1160 up to the global orientation rho <-> rho^-1, which flips every phase and the target 2/3 -> 1/3 and so gives the same selection rule (U1 U2 U3 confirms it). Discrete torsion of Z6 x Z3 shifts the g^a-sector phase by omega^(m a), trivial for a = 3 and cancelled by the sector rule in any term. Not tested: the class-dependent (quadratic) phases of sectors 1, 2, 4, 5"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1160"]
+assumptions = ["rho' acts on the right A2 lattice as the Coxeter rotation and on the 1/3-plane fermions by -2/3 (= 1/3 on bosons, rho'^3 = 1 on spinors)", "the discrete-torsion argument (Vafa, Nucl. Phys. B 273 (1986) 592) is a physical argument, not computed"]
+evidence = ["tests/test_front_a10.py::test_r1173_r_rule_sectors_0_and_3", "notes/front-a-10.md"]
+slow_evidence = ["tests/test_front_a10.py::test_r1173_r_rule_sectors_0_and_3"]
+
+[[result]]
+id = "R1174"
+title = "One-loop gauge-coupling fit (core-64 method, k_Y = 3) with the real light content of V*: three SM families plus massless vector-like pairs 4 (3,1,2/3) and 1 (3,2,1/6) (R-protected), 8 (3,1,1/3), 8 (1,1,1), 5 (1,2,1/2) (one is the Higgs pair), 18 (1,1,1/3) and 9 (1,1,2/3) (hidden-confinable). With every extra below 10^10 GeV there is no fit for any k_Y >= 1, with or without superpartners. With superpartners at 2 TeV and every non-protected pair free up to M_string, k_Y = 3 needs the R-protected pairs above about 3 x 10^14 GeV (not at 10^14, yes at 10^15); the four u-type pairs alone below 10^16 GeV cap k_Y at 2.0. Without superpartners there is no fit at any masses (k_Y <= 2.46 with a light gluino and wino). So TeV-scale R-protected vector-like quarks (R1165) and k_Y = 3 are incompatible"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1171", "R1153", "R1165"]
+assumptions = ["one loop; Kaplunovsky string scale (arXiv:hep-th/9205070); thresholds and two loops inside |delta| <= 1 in alpha^-1; alpha_string <= 1/4", "each extra copy has its own mass in the stated window; masses of the massless states come from SUSY or R breaking (not computed)", "light content of V* at all orders with generic coefficients (R1171)"]
+evidence = ["tests/test_front_a10.py::test_r1174_running_with_the_real_light_content", "tests/test_front_a10.py::test_r1174_light_content", "notes/front-a-10.md"]
+slow_evidence = ["tests/test_front_a10.py::test_r1174_light_content"]
+
+[[result]]
+id = "R1175"
+title = "R-protection of the vector-like u-type and (3,2,1/6) pairs (R1165) holds in the genuine vacua: in all 327 flat vacua of R1171 the u-type (7 x 4) and extra quark-doublet (4 x 1) mass matrices have generic rank 0 to all orders with the R rule, while with the gauge and sector rules only the u-type rank is 3 in all 327. Their mass is set by R breaking, which R1174 requires above about 3 x 10^14 GeV for k_Y = 3"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1160", "R1171"]
+assumptions = ["the R rule of R1160", "generic rank (structural), one SU(3) x SU(2) component"]
+evidence = ["tests/test_front_a10.py::test_r1175_r_protection", "scripts/front_a10_scan.py", "notes/front-a-10.md"]
+slow_evidence = ["tests/test_front_a10.py::test_r1175_r_protection"]
+
+[[result]]
+id = "R1176"
+title = "Verdict front A-10: model B with k_Y = 3 has genuine supersymmetric vacua (full D-flatness, F-flat to all orders) where all nine Yukawas appear at low order (top and down-type cubic, leptons at order 5), and the R rule passes the only independent check the cyclic engine allows (sectors 0 and 3). But the vacua of front A-8 were partly wrong (B, C not D-flat), the down-type hierarchy in the best vacuum depends on which light doublet is the Higgs, and the one-loop fit with the real light content excludes TeV-scale R-protected vector-like quarks: k_Y = 3 needs superpartners and R broken above about 3 x 10^14 GeV; without superpartners it does not fit. Open: the scale of R breaking (hidden condensates), the Higgs combination of V*, the class-dependent R phases of sectors 1, 2, 4, 5"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1170", "R1171", "R1172", "R1173", "R1174", "R1175"]
+evidence = ["notes/front-a-10.md"]

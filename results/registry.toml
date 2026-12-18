@@ -11856,3 +11856,89 @@ date = "2026-12-18"
 depends_on = ["R1461", "R1475", "R1476"]
 assumptions = ["order-one prefactors, no Green-Schwarz term, |W_1| = |W_2| as a proxy for the true minimum of V (standard racetrack estimate)", "Re S ≈ 2 for g^2 ≈ 1/2 at level 1"]
 evidence = ["tests/test_front_b27.py::test_r1477_racetrack_height", "notes/front-b-27.md"]
+
+[[result]]
+id = "R1480"
+title = "Front B-28 (family grading of the gauge algebra). Gamma = H ⊕ Gamma' holds for the abstract lattice (H unimodular), so at every moduli point each root splits as alpha_H + alpha'. The theta-sector family Heisenberg group is N/K = Gamma_perp/(1 - theta)Gamma = H/(1 - theta)H ≅ F_3^2: index 9, theta trivial on it, D^2 = det'(1 - theta)/|I*/I| = 15552/1728 = 9 (Gamma' adds no class), pairing B(x, y) = <x, (1 - theta)^{-1} y> mod 1 alternating and non-degenerate; in the theta^2 sector the pairing is -B (conjugate Heisenberg representation). Each root has an intrinsic family class c(alpha) = alpha_H mod (1 - theta)H, constant on theta-orbits, so the projected gauge algebra is F_3^2-graded: class-0 currents act on the family sector as X ⊗ 1 (family-blind), class c != 0 as X ⊗ sigma_c (non-scalar on the 3 fixed points). Hence family-replicated gauge charges live only in g_0, and a factor that touches the family label is a horizontal symmetry"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1342", "R1365", "R1472"]
+assumptions = ["the action of a current zero mode on theta-twisted ground states is (momentum shift by its I-weight) ⊗ (Heisenberg element of its class), the standard structure of twisted modules of lattice vertex algebras (Lepowsky 1985; Bakalov-Kac arXiv:math/0402315); the code checks the lattice ingredients"]
+evidence = ["tests/test_front_b28.py::test_r1480_family_heisenberg_grading", "notes/front-b-28.md"]
+
+[[result]]
+id = "R1481"
+title = "Front B-28: the naive no-go ('roots with an H component are projected out') is false. At the A2 point of the sub-ball (root h = (-1,-1,-1,0) of H massless, T = rho type) the 6 roots of H form 2 theta-orbits of size 3 with holonomy 1 and survive as orbit sums: 126 roots, invariant algebra of dim 32 (derived 25) = su(3)^2 + su(2)^3 + u(1)^7, family-blind part the sub-ball algebra (dim 30). The new u(1)^2 has classes {c, -c} (one isotropic line of F_3^2); on the fixed points sigma_c = diag(1, omega, omega^2), so the three families carry the u(1)^2 charges (2,0), (-1,-sqrt3), (-1,sqrt3): the weights of a triplet (the continuous origin of the Z_3 of Delta(27), as in arXiv:1406.4660)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1460", "R1470", "R1480"]
+assumptions = ["physical lift = standard lift (eta refinement, torus twist trivial on I) x e(h0.p), as in R1470"]
+evidence = ["tests/test_front_b28.py::test_r1481_rho_point_adds_family_u1_squared", "notes/front-b-28.md"]
+
+[[result]]
+id = "R1482"
+title = "Front B-28 (non-abelian loophole): at a point P* of the Wilson-line 4-ball B^4 (v = V_PSTAR, generic on the locus where an Eisenstein D4 spanned by an H-root orbit and an (H + A2-root of K) orbit is massless) the roots form D4^5 again and the invariant algebra again has dim 30, rank 12, derived 25, all 24 holonomies 1. But the theta-fixed D4 now gives su(3) whose 8 currents carry the 8 distinct non-zero family classes, one each (Pauli grading of su(3)), with zero I-weight: the 3 fixed points form an irreducible triplet of a gauge SU(3) of the families (theta^2 sector: conjugate). The two swapped pairs give su(2)^3 + u(1) and su(3) + u(1)^2 with classes on one line {0, +-c}; the family-blind subalgebra g_0 is abelian, u(1)^10. P* is not a sub-ball point of any cusp (classes are intrinsic)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1480", "R1481"]
+assumptions = ["as R1480 and R1481; non-vanishing of the zero modes on the fixed points: the roots have zero I-weight, so the orbit sum is 3 times the (invertible) ground-state term of one root (physical argument)"]
+evidence = ["tests/test_front_b28.py::test_r1482_pstar_family_su3", "notes/front-b-28.md"]
+
+[[result]]
+id = "R1483"
+title = "Front B-28 scan of B^4 (40 points): at random points where 1-4 theta-orbits of class-0 roots near the sub-ball (majorant window 6, 840 roots) become massless simultaneously, all left roots of M = H ⊕ (Gamma' ∩ W_R^perp) (rank 24) and the projected algebra are computed. Enhancements up to dim 38 (derived 32) occur, many with non-zero family classes. The family-blind part g_0 can be non-abelian off the sub-ball: dim [g_0, g_0] in {0, 8, 9, 16, 17} (su(3) + su(2)^3 type), and 24 of the 40 points have new class-0 roots with an H part; but every class-0 root I-weight in the sample is one of the 18 non-zero I-weights of the sub-ball roots, or 0. On the sub-ball itself g_0 is exactly the D4^5 algebra for every T (a class-0 root with H part would need 3h'^2 >= 6 and m'^2 <= -4). (A first 15-point sample suggested dim [g_0, g_0] <= 9; the 40-point sample refutes that.)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1480", "R1482"]
+assumptions = ["a random sample of B^4, not a classification; the right-moving 1/6 and 1/2 planes stay at W_R (their Wilson lines are not scanned)"]
+evidence = ["tests/test_front_b28.py::test_r1483_b4_scan_small", "tests/test_front_b28.py::test_r1483_b4_scan_slow", "notes/front-b-28.md"]
+slow_evidence = ["tests/test_front_b28.py::test_r1483_b4_scan_slow"]
+
+[[result]]
+id = "R1484"
+title = "Front B-28 answer to 'is there a (3,2) quark doublet with 3 net families in the Wilson-line directions?': none found. By R1480 such a doublet must sit in the family-blind algebra g_0, whose zero-I-weight roots act trivially on the 27 family charges (each I-weight occurs once). Generalised R1473 test: with a, b, a + b and r any of the 18 non-zero I-weights of the sub-ball roots, the 27 charges contain 18 unit triangles and 0 (3,2) patterns. Hence no family-replicated doublet on the sub-ball, at the A2 point of H (new currents family-acting), at P* (g_0 abelian), or at any of the 40 scanned points of B^4 (their class-0 I-weights are sub-ball weights; the test with each point's own weights gives 0)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1473", "R1480", "R1481", "R1482", "R1483"]
+assumptions = ["the pattern test is a necessary condition", "sample of B^4 only; class-0 roots with m'^2 >= 8 (possible new I-weights) and the 1/6, 1/2-plane moduli are not covered: not a proof over the whole moduli space"]
+evidence = ["tests/test_front_b28.py::test_r1484_no_doublet_pattern_from_subball_weights", "tests/test_front_b28.py::test_r1482_pstar_family_su3", "tests/test_front_b28.py::test_r1483_b4_scan_small", "tests/test_front_b28.py::test_r1483_b4_scan_slow", "notes/front-b-28.md"]
+slow_evidence = ["tests/test_front_b28.py::test_r1483_b4_scan_slow"]
+
+[[result]]
+id = "R1485"
+title = "Front B-28 big picture (dichotomy): in the Leech/6A line the 3 families are the fixed points of the torus H and the F_3^2 Heisenberg group of those points grades the whole gauge algebra. Every gauge factor is either family-blind (c = 0; it sees three identical copies; such non-abelian factors exist on and off the sub-ball but never give a (3,2) in the computed cases) or family-acting (c != 0; a gauge family symmetry, from u(1)^2 at T = rho to a full SU(3) with the families as a triplet at P*). The 3 of H can be the family index or a gauge triplet, not a family index that also supports a replicated colour; so colour must come from elsewhere (e.g. breaking H1 as in model B / A5^4D4), or the 3 of H is itself the colour (R1486). Same phenomenon as front-a-9/12 ('Leech's exact 3 keeps no family colour') seen by moving the moduli instead of fixing the lattice"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1285", "R1480", "R1484"]
+assumptions = ["the 'never both' statement is proved only in the sense of R1480 (a family-acting factor distinguishes families); the absence of a family-replicated (3,2) is the sample of R1483-R1484"]
+evidence = ["notes/front-b-28.md"]
+
+[[result]]
+id = "R1486"
+title = "Front B-28 idea: the 3 of H as colour. At P* the fixed points are a triplet of the family SU(3) in the theta sector and an antitriplet in the theta^2 sector (conjugate Heisenberg representation, pairing -B, checked). Read as colour, the theta sector would give 27 triplets and theta^2 antitriplets, the missing antiquarks of the R1285 no-go, with families to be found in the 3 x 3 x 3 structure of the 27 momenta. Unchecked: 4D chirality of the theta^2 states, the cubic anomaly of this SU(3) over all sectors, and a weak SU(2) commuting with it"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1285", "R1480", "R1482"]
+assumptions = ["only the conjugation of the theta^2 Heisenberg representation is computed"]
+evidence = ["tests/test_front_b28.py::test_r1480_family_heisenberg_grading", "notes/front-b-28.md"]

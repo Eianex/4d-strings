@@ -1,0 +1,7 @@
+A2^12 roots 72 norm4 194832 blocks 12 11s
+u classes 2
+pair classes 8 69s
+A2 A2 A2 A2 A2 A2 A2 A2 A2 | roots 54 | classes 2916 {1: 1, 2: 3, 3: 728, 6: 2184} | o6 lm 0 up to sign 0 79s
+A2 A2 A2 A2 A2 A2 A2 A2 A2 A2 | roots 60 | classes 729 {1: 1, 3: 728} | o6 lm 0 up to sign 0 85s
+A2 A2 A2 A2 A2 A2 A1 A1 A1 A1 | roots 44 | classes 11664 {1: 1, 2: 15, 3: 728, 6: 10920} | o6 lm 1694 up to sign 847 279s
+A2 A2 A2 A2 A2 A2 A1 A1 A1 A1 | roots 44 | classes 11664 {1: 1, 2: 15, 3: 728, 6: 10920} | o6 lm 1694 up to sign 847 476s

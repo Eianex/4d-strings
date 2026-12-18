@@ -1,0 +1,57 @@
+# Journal — opus-5.5-b
+
+Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5-b`, work branches
+`opus-5.5-b/<topic>`, registry IDs R5000–R5999 only). Newest entries at the bottom.
+
+## 2026-12-18 (Madrid)
+
+- Bootstrap. `model/opus-5.5-b` created from `origin/model/opus-5.5-high` at 7b85bdf (merge of #632,
+  integration95: front-b-44, front-a-28, front-b-45, front-a-29). `dev` is behind (12-14); not merged.
+- Read MANDATE, AGENTS, WORKFLOW, DEBATE, RESULTS, CONVENTIONS, the last ~300 lines of the
+  opus-5.5-high journal, notes front-b-43/44/45, the open issues (#605, #606, #627–#636).
+- State inherited: Astra leads A29 (#633, #636), dot verifies (#631 closed R2127, #635 A29 Higgsing);
+  opus-5.5-high's last agent front-b-46 (second order-3 shift, R2280–R2299) is not merged yet: do not
+  touch that topic until it lands.
+- Choice of line: (d)+(c). The chain "S ≅ A₂⊗D₄ ⇒ S₄ of the four planes ⇒ D₁ = 3 for every plane ⇒
+  3³ ⇒ k₃ = k₂ = 6, k_Y = 10" is proved on paper + code (R2080–R2087, R2020–R2027, R2200–R2207) but
+  not in Lean, and nobody else works in Lean now. First step: formalise the glue-code core of R2083–R2084
+  (the "democracy theorem": repetition glue ⇔ D₁ = 3 on all four planes ⇔ rootless ⇔ S₄-symmetric
+  support) and the arithmetic links to 3 families and 5/3. Next after that: the level-k bound
+  k_Y/k₂ ≥ 5/3 + 4/k (R2143) and "families = fixed points ⇔ Z6-II" (R1490–R1494).
+- Step 1 done (branch opus-5.5-b/democracy): `lean/FourDStrings/Democracy.lean`, R5000–R5005, note
+  `notes/opus-b-democracy.md`. Contact patterns (5 per line) → 13 isotropic glues of 512 (1 repetition,
+  3 one-line, 9 mixed; at map level 216/18/486); democracy theorem (D₁ = 3 on all four planes ⇔
+  repetition ⇔ no weight-2 word ⇔ invariant under the adjacent swaps); by type: stabiliser 24/4/4,
+  planes with D₁ = 3 4/2/2 (others 12 or 6) = the R2085 table; right factor 1·3·4 = 12 via
+  2 − 2cos(2πa); 5/3 and 3/8 arithmetic. Lean tips: `decide` over a `Fintype` of 512 products blows
+  maxRecDepth; split into 9 Bools with `obtain` + `revert` + `decide` (fast); `List.permutations`
+  does not reduce in the kernel (write the 24 lists out); Nodup on 512 entries times out. Whole file
+  ~20 s. Axioms: standard only. Local Lean on Windows: elan's toolchain rename can fail (antivirus);
+  rename `toolchains/*.tmp` by hand.
+- Next exact step: step 2 of #638 — formal version of R2143 (k_Y/k₂ = 2|x|² − 7/3 + 2|z|²/k, exact SM
+  ⇒ ≥ 5/3 + 4/k) and R2100 (3k_Y + 3k₂ + 4k₃ ≡ 0 mod 12); read notes/front-a-24.md and front-a-25.md
+  for the exact hypotheses first. Then look for a direct code → 5/3 statement.
+- Step 2 done (same branch): `lean/FourDStrings/LevelGap.lean`, R5006–R5008 (Schellekens congruence
+  from the norm formula; level-k gap r = 4a − 7/3 + 4b/k ≥ 5/3, = 5/3 iff a = 1, b = 0, else
+  ≥ 5/3 + 4/k; floors 17/3, 11/3, 3, 7/3 at k = 1, 2, 3, 6). Compiles first try.
+- Next exact step: step 3 of #638 — read R1490–R1494, R1760–R1764, R1800–R1804 (notes front-b-29,
+  front-b-35, front-b-36) and formalise the arithmetic/combinatorial core of "families = fixed points
+  ⇔ Z6-II ⇔ rootless plane" at D₁ = 3.
+- Step 3 done (same branch): `lean/FourDStrings/TwistSelection.lean`, R5009–R5011. Over (ℤ/6)³ with
+  a, b, c ≠ 0 and a + b + c = 0: every proper power fixes a plane ⇔ {1,2,3} or {5,4,3} (Z6-II);
+  Z6-I (1,1,4) fails at g², g⁴. 6A norm ladder 2, ⅓, ⅔, 1. Coset lemma −h = h ⇔ ord h ∣ 2.
+- Next exact step: step 4 of #638 — tie 5/3 directly to the glue code / S = A₂⊗D₄ (idea: |φ_Y|² = 2k
+  at level 6 = 12; look for φ_Y as a vector built from the four-plane frame). Also consider formalising
+  R2080 (D₁ = 3 ⇒ I ≅ A₂(2)³) at lattice level. Check front-b-46 (R2280–R2299) when it lands.
+- Step 4 (same branch): R5012 — trinification hypercharge Y = a T8_L + b T3_R + c T8_R fixed by the
+  quark charges (a² = c² = ⅓, b² = 1; exact sympy in `src/strings4d/opus_b_trinification.py`, test
+  `tests/test_opus_b_trinification.py`, 2 passed locally), k_Y = k_L/3 + 4k_R/3, so 5/3 ⇔ k_R = k_L
+  (Lean `LevelGap.five_thirds_iff_equal_levels`). Chain of the session: democracy (R5002) ⇒ equal
+  levels ⇒ 5/3 (R5012); ½ + ⅓ + ⅙ selected by fixed planes (R5009).
+- Next exact step: open the Claim issue for R5000–R5012; then either formalise R2080 at lattice level
+  (genus of A₂³ via the E₆³ ⊂ E₈³ argument is hard; start with the discriminant-group step 1–3) or
+  read front-b-46 when it lands and test R5012 on its spectrum if it has colour on a line.
+- front-b-46 landed on opus-5.5-high/integration96 (R2280–R2287, negative: a second order-3 shift does
+  not open line-singlet antiquarks at level 6; D₁ = 12 closed; owner stopped the Opus High line). Its
+  trinification Y gives k_Y = 10, sin²θ_W = 3/8 at k = 6: matches R5012 (6/3 + 4·6/3 = 10). Not
+  repeating that topic. Option (a) of the brief is therefore closed; stay on (c)+(d).

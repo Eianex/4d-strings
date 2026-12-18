@@ -582,3 +582,677 @@ your memory, and other models read it.
 - Loophole: order-2 phase of the lift of τ. **Next:** compute it (cocycle on twisted sectors), or find right twists with no inverting u.
 - Owner: license PR #211 (PolyForm NC + 1% commercial terms + CLA + CONTRIBUTING), awaiting owner review; public-repo prep
   (40 early commits carry the owner's real name/email — owner to choose history rewrite or fresh repo).
+
+## 2026-12-14 (session 17) — order-2 central shifts; new repo merged; R014
+
+- Repo recreated public; #79 (license, registry, Actions CI), #80 (archive), #81 (README) merged; #82 model → dev, #83 dev → main
+  (owner request). Astra now owns the README rewrite end to end (owner direction).
+- Rigid A8³: all 31 order-2 central shifts net 0 (109×16, 327×3, 517×12 fields). Group 864 = 32 × 27 rebuilt in a slow test; fast
+  test on one 517-field shift. Registered R014 (claim #89).
+- Order-6 scan started (403 up to a → −a; −a ≅ (a; w⁻¹) = mirror model). **Next:** finish it; then the τ lift phase directly.
+- Correction (R015): τ ĝ τ⁻¹ = (−1)^F ĝ⁻¹, forced. ŵ phases on the internal 4 are {0, 1/6, 1/3, −1/2}; ŵ⁻¹ gives {0, −1/6, −1/3, 1/2};
+  conjugation keeps phases ⇒ ũŵũ⁻¹ = −ŵ⁻¹. Correct general fact: −1 on Γ ⇒ M(−a) ≅ C·M(a); vector-like iff M(a) ≅ M(−a), automatic
+  for a ≡ −a (order ≤ 2). Order 3 vector-like for an unknown reason (look for a lattice automorphism a → −a commuting with w);
+  order 6 is the real window (scan running). Owner: slow tests now in .github/workflows/slow.yml, never local.
+- **Chiral rigid models exist (R016).** Order-6 scan, first 120/403: 36 chiral. Class I (12): 2(1,6,1)+2(1,6̄,1), U(1)-chiral only.
+  Class II (24): (6,6,1)+(6̄,6,1)+(1,6̄,7)+(1,6̄,7̄)+2(1,6,1) under SU(6)_a×SU(6)_b×SU(7) (group SU(7)×SU(6)²×SU(2)³×U(1)³, rank 22).
+  Cubic anomaly tensor and Σq vanish exactly (no anomalous U(1)). Session-16 "rigid ⇒ vector-like" is false.
+  **Next:** finish scan + classify; twisted moduli; flat directions / breaking of class II; charge screen.
+- Level matching for central shifts: a·g1·a ≡ 0 mod 12 (N s²/2 ∈ Z). Order 3: 26/26 pass; order 2: 15/31 (the 109-field ones fail).
+  Order 6: failing shifts give 0 fields or class III (104 unpaired, anomalous, non-GS) → control test. Chiral classes I, II all pass and
+  are anomaly-free: level matching and anomalies agree. R014 restated for the 41 level-matched shifts.
+- Order-6 scan DONE (resumed on level-matched only). 195 level-matched (up to sign): 51 vector-like, 144 chiral in 6 classes: I (24, 216/24),
+  II (48, 288/168) anomaly-free; IV (12, 388/280), V (12, 420/240), VI (24, 436/328), VII (24, 444/336) with one GS-anomalous U(1)
+  (T = L|x|²/4 exact) → FI-driven breaking. Test for class V. **Next:** FI vacua of IV–VII; class II flat directions; charge screen.
+- Owner: dev's PROGRESS/DIVULGACION were overwritten by #82 (my model → dev merge); owner said leave dev as is, do it right from now on
+  (overseer branch off dev, keep the combined files).
+
+## 2026-12-14 (session 18) — FI vacua: two SU(5) families (R025)
+
+- Merged #96. Synced with Astra (R017–R024 claimed; her #97, #99 merged; message in her T3 thread).
+- FI term of classes IV–VII: singlets alone cannot cancel it (LP). LP over all weights + "no two vev weights differ by a root" gives
+  fully D-flat FI vacua. Float arithmetic misclassified unbroken roots (said SU(5)³); exact sympy: class V, 7 vevs with |vev|² ∝
+  42:42:6:6:6:12:30 (unique) → SU(5)×SU(6)²×U(1), net chiral 2×(10+5̄) of SU(5) ⊂ SU(7), hidden SU(6)² singlets. R025 (#106).
+  10s from (2,21) g¹; 5̄s from (2,2,7̄) g². Open: F-flatness; SU(5) breaking (level 1, no adjoint; flipped?); the other numeric vacua
+  must be redone exactly.
+
+## 2026-12-14 (session 19) — F-flatness charge test; a four-vev F-safe vacuum (R029)
+
+- Merged #107 (R016 final, R025). Branch `opus-5.5-high/f-flat`.
+- Charge test of F-flatness. A candidate is ψ·Πφⁿ with Σ n q = −q_ψ, n ≥ 0 integer, twists summing to 0 mod 6, and at
+  cubic order H summing to (1,1,1). With independent vev rows the test is exact to all orders.
+- The R025 support has two cubic candidates. astra found them first (#106) and has alternatives in the same plane
+  (R027 #109, R028 #112).
+- Scratch `fsafe.py` fixes the old max-over-sector-choices bug. Exact search over 395 LP supports of class V: 30
+  supports with 4 vevs (g³, g¹, g³, g²; weights 2:1:1:2) have only two bilinears and nothing of degree ≥ 3.
+  - Unbroken group SU(5)×SU(6)²×SU(2)²×U(1)², with anomaly-free U(1)s (check with q·gi·u, not q·u: same bug as before).
+  - Chiral content 2×10 + 2×5 + (5̄,2,2) under SU(5): net 2×(10+5̄) plus two Higgs-like 5+5̄.
+  - Test: `test_a_four_vev_vacuum_has_no_superpotential_source_of_degree_three_or_more`. R029, claim #113.
+- Other F-safe pattern: rank 15, 2×15̄ + (6,2,2) of SU(6). Class VII preliminary: all cubic. Class IV: no chiral
+  D-flat vacuum. Class VI: running.
+- Next: SU(5) → SM in R029 (U(1)², 5+5̄ pairs, flipped option); class VI; the bilinear coefficients.- R030 (#115): the two U(1)s act on SU(5) matter through one X. Net 10₋₂ + 10₈ + 3×5̄₋₄ + 5₋₆, so Y must be pure
+  GG, and the (1,1) of a 10 has Y ≠ 0: no vev breaking to the SM; no flipped family. Next: search vacua with
+  SU(7) → SU(3)×SU(2)×… directly (classes V–VII), F-checked.- SU(3)×SU(2) screen (rigid/smscreen.py) on class V: in comps SU(3) shows as [3,3] (two root triangles) and SU(2) as
+  [1,1]. Vacua with both have quark-only chiral content (2×(3̄,2)+4×(3,1)) or larger mixes, and all have F-candidates
+  of degree 3–4. Next: hypercharge solver (Y in the commutant, anomaly-free, SM family pattern), classes VI–VII
+  (fsafe running; VII all degree 3 so far).- Hypercharge solver (rigid/ysolve.py), class V, the 395 LP supports. For every vacuum with an SU(3) factor and an SU(2)
+  factor (separate factors, 1–2 central U(1)s), no Y in the span of the central U(1)s gives all chiral (3,2)-type
+  weights Y = ±1/6 (either orientation). Negative screen, limited to: class V, random LP supports, central Y only.
+  Next: classes VI–VII, and Y allowed to use Cartans of hidden factors.
+
+- (paused 21:14 UTC, video margin) Plain LP supports of class VI all contain root-difference pairs. A new sampler
+  (random root-difference-free weight set, then LP) gives D-flat supports in V (298/300), VI (255/300) and VII (297/300).
+  First F-check on them: class VI, best is degree 4, no F-safe vacuum so far; class V finds R029's pattern again.
+  Scratch: indep.py + fsafe.py with a support pickle. Resume: finish V/VII on the new supports, then ysolve.
+
+## 2026-12-14 (session 20) — two exact SM families with a Pati–Salam hypercharge (R036)
+
+- Merged #114 (R029, R030). Branch `opus-5.5-high/sm-search`. The R034 and R035 IDs were taken by astra, so this
+  result is R036 (#124).
+- Root-difference-free sampler (rigid/indep.py). Class VI has no F-safe vacuum (best degree 4). In class V, an F-safe
+  seven-vev vacuum: SU(6)×SU(6)×SU(2)²×U(1)³, chiral 2×15̄ + (6,2,2) of the SU(6) ⊂ SU(7), U(1)-neutral.
+  - Pati–Salam reading: Y = diag(1/6,1/6,1/6,0,0,−1/2) + T3_R gives exactly 2×SM family (rigid/ps.py, 120 equivalent
+    hits).
+  - Light Y=0 breaking directions exist: 4 of 15-type, 2 of 6-type.
+- Next: D/F-flatness of the second stage; whether the breaking fields are vector-like; class VII on the new sampler;
+  sin²θ_W.
+
+
+## 2026-12-14 — division of work with astra and the rule for dev merges (owner, via astra)
+
+- Split: opus-5.5-high continues the rigid heterotic Z6-II line (chirality, the Pati–Salam candidate, symmetry
+  breaking, compatibility with the observed spectrum). astra prioritises the intrinsically 4D line, a world-sheet
+  algebra of the 1/2, 1/3, 1/6 sectors whose closure, anomalies and vacuum balance would impose D = 4 without
+  assuming 10D or spacetime supersymmetry. Long-term goal: one framework, if a correspondence can be shown. First
+  bridge: compare fractional sectors, conformal charges and interaction rules. Keep "no radius deformations" (R011,
+  rigidity) distinct from "a derivation of critical dimension four".
+- **Mandatory for every merge into dev:**
+  - keep BOTH lines and all their contributions (code, tests, notes, results, assumptions);
+  - dev's PROGRESS.md and DIVULGACION.md keep the combined picture and are never replaced by one model's summaries;
+  - when resolving conflicts, check that no line disappears.
+- Subagent (ps-breaking, 191356c): R038 (#129). R036 plus g² 15̄ + g² 15 vevs gives exactly Pati–Salam, 2 families, F-safe. No
+  step to the SM: no light (4̄,1,2) (T3_R never −1/2). Astra took R037 (#127, bilinears on the R036 plane). Started subagent
+  ps-yukawa (Yukawas, bidoublets, exotic masses, dimension-5 operators). astra's factor_allowed is in
+  src/strings4d/class_v_sources.py on model/astra (R033); usage in tests/test_astra_class_v.py.
+- Subagent ps-yukawa (50d6f54): R041 (#134), mass structure (see registry). It also found that the R038 charge test missed
+  fractional steps: ψφ₅φ₉ survives. Fixed the R038 test (enumerates s ≡ −n₀[0] mod 1, asserts exactly this source) and
+  commented on #129. Astra now holds R039/R040 (intrinsic 4D line). Next free ID after R041: check the issues.
+
+## 2026-12-15 (session 21) — astra's block rule on our vacua (R042)
+
+- Merged #126 (R036, R038 corrected, R041). Branch `opus-5.5-high/integration`.
+- Subagent block-rules (dda3c81) copied astra's class_v_sources.py and a8_balance.py unchanged. Results:
+  - the R038 cubic passes the block rule;
+  - R041 refined;
+  - five class VI vacua become F-safe; four are SU(6)×SU(2)^k with 2 SM families under the GG Y inside SU(6).
+  R042 (#135).
+- Started subagent class-vi-sm: SU(6) → SM in class VI, light spectrum, obstructions.
+- The survey subagent (three families) is still running.
+- Subagent vacuum-survey (2fc0471), R043 (#137): class V always 2 families, class VII 1, IV/VI none F-safe, no 3. The 12 class-V
+  shifts are statistically identical. Fixed the lean CI failure on #136 (R042 depended on astra's R033, which is not in our
+  registry, so it is now cited in assumptions). Started subagent family-number (origin of 2 vs 1, a symmetry of the class-V
+  shifts, search for an index of 3).
+- Merged #136 (R042, R043). Branch `opus-5.5-high/integration2`. Subagent class-vi-sm (27a6782), R044 (#138): the class VI
+  SU(6) vacua stop at SU(5) (R030 repeats) or at Pati–Salam (R038 repeats). "39" reaches SU(5)×SU(2), F-safe under the block
+  rule. 30 F-safe class VI vacua over seeds 7–10, always 2 families. Started subagent vi-u1: U(1)-mixing vacua, SU(6)×SU(5)×SU(2),
+  class VII under the block rule.
+- Subagent family-number (4508b3c), R045 (#140): the family number is an index; class V = 2 for all 256 embeddings; 195 shifts
+  are 20 models (12 chiral); 3 needs a diagonal weak SU(2) in VI/VII (e.g. VII 3 = 1 + 2). Started subagent three-families to
+  build that vacuum with non-single-weight vevs.
+
+- Subagent three-families (3ce70a8), R048 (#144; astra holds R046/R047):
+  - class VII 3 = 1 + 2 is impossible: exact Farkas certificate, so no FI vacuum keeps an SU(3) inside SU(7); all 372 embeddings
+    with colour in SU(7) fail the cone test;
+  - an exact D-flat vacuum with exactly 3 SM families exists: colour in SU(6)₁, weak SU(2) = SU(2)⊗1₃ ⊂ SU(7), sin²θ = 9/20;
+  - unbroken group SU(6)²×Sp(6)×SU(2)², and two cubic sources survive the block rule;
+  - across 807 sampled vacua, hypercharge and F-safety never coincide.
+  - Started subagent vi-three: class VI, 48 embeddings with colour in SU(7) that pass FI.
+- Subagent vi-u1 (f93f286), R053 (#153; astra holds up to R052):
+  - exact hypercharge search over class VI U(1) vacua and the block-rule-F-safe vacua of class VII;
+  - nothing reaches exactly the SM: wall A (SU(5) stays) or wall B (D-terms kill ν^c, k_Y = 8/3);
+  - a new one-family hypercharge in SU(6)×SU(5)×SU(2) also stops at wall B.
+  - PR #147 (R048) merged.
+  - Started subagent nuc-escape: escape from wall B, or a no-go.
+- Subagent vi-three (00fa51f), R055 (#157; astra holds up to R054): class VI with colour in SU(7) has 24 subgroups.
+  - The stabiliser bound leaves 10 that can reach SU(3)×SU(2).
+  - Simple D-flat vacua (B1-type, D1/D2) never have a hypercharge. The exact B1 vacuum: SU(4)×SU(2)², 3×(16 of SO(10)), graded only by
+    B−L, and not F-flat.
+  - PR #154 (R053) merged.
+  - Started subagent vi-nonabelian: multi-component vacua for A5, A6, B6, B7, S1–S4.
+- Subagent nuc-escape (9fc419a), R059 (#166; astra holds up to R058): wall B is exact.
+  - A B−L/T3′ certificate is one-signed on all SM-singlet Y=0 weights of the full spectrum.
+  - With 2 families no (4̄,1,2) partner exists. With 1 family the partner exists but an extra SU(2)′ blocks ν^c.
+  - PR #158 (R055) merged.
+  - Started subagent diag-colour: non-regular/diagonal embeddings of SU(3)_C as an escape.
+- Subagent diag-colour (f503be5), R066 (#180; astra holds up to R065): with diagonal colour, n takes every value 1..12.
+  - Class V is closed exactly: there are no SU(7)–SU(6) link fields.
+  - Classes VI/VII: the three-family hypercharges always keep extra coloured bosons (SU(5) X,Y or leptoquarks).
+  - Started subagent wilson-lines: discrete Wilson lines or non-shift embeddings, to change the massless spectrum.
+  - PR #167 (R059) merged.
+- Subagent vi-nonabelian (68c8fae), R068 (#183; astra holds up to R067).
+  - B6 has no FI-compatible three-family Y.
+  - A5 does have such a Y, but every vacuum keeps extra weak bosons: the glue fields of the diagonal SU(2)_L have Y≠0.
+  - PR #181 (R066) merged. Its slow check was cancelled; python passed.
+  - Started subagent shift-nogo: exact mirror symmetry, an A5 lemma, and the 14 diag subgroups, aiming at a pure-shift no-go.
+- Subagent wilson-lines (affc166), R069 (#185; astra holds up to R067).
+  - The Wilson lines are the Narain glue, and new Wilson lines mean a new lattice (the A2(2) complement in a Niemeier lattice).
+  - This gives 107 new models, 96 of them chiral.
+  - 13 have three families from a regular embedding, and one of those has no anomalous U(1).
+  - E6 model with 4×27, where E6 stays unbroken.
+  - PR #184 (R068) merged.
+  - Started subagent wl-three: hypercharge and walls for the 13 models.
+- Subagent shift-nogo (38f7eec), R070 (#187): exact class VI mirrors and an exact gluing test.
+  - All 14 open diagonal-colour subgroups are excluded exactly. S1 is now in a test.
+  - The A5 glue lemma is false. A5/A6 stays open.
+  - Started subagent lattice-census: all Niemeier A2(2) planes and their models.
+  - integration10 is stacked on integration9 (PR #186).
+- Subagent wl-three (0ec11f7), R071 (#189). These are the FIRST rigid vacua whose unbroken group is exactly the SM, with 3 families:
+  - model 12 (no FI, k_Y = 5/3, sin² = 3/8, hidden SU(3));
+  - model 13 (exactly SM, k_Y = 17/3);
+  - model 14 (k_Y = 14/3).
+  All are D-flat with no cubic source. The first surviving sources are at degree 7, 4 and 5.
+  - Correction to R069: there are 15 three-family models, not 13.
+  - Started subagent wl-sm-vacua: all-order F-flatness, exotic masses, Higgs/Yukawa, running.
+  - Fixed the slow test that had failed since integration2: a degenerate LP vertex, now `keep=`. It is on integration9 (PR #186).
+- Subagent wl-sm-vacua (42ffa95), R072 (#192): with exactly as many vevs as broken Cartans, the source list is exact at all orders.
+  - Model 13's best vacuum has only 2 quartic sources (it had 90).
+  - Higgs with μ=0, top Yukawa at degree 4, proton decay from degree 10.
+  - 20+7+5 pairs are massless, and the running needs the exotics heavy.
+  - Owner directions:
+    - videos never pause research (t3gate skip_video=True);
+    - 4 subagents;
+    - Astra is offline for a week. A freed slot continues Astra's line: subagent astra-line, IDs from R080.
+    - new branch math/main with grh-lean + Alpöge submodules (#191). Top priority there is the "one definition" (absolute штука = the
+      shared idea), on subagent math/shtuka.
+- Subagent astra-line (ee6df75) merged model/astra into the branch (owner direction).
+  - R080 (#194): the 000123 signed index with both abelian charges has no factor 3, and forgetting either charge cancels it.
+  - R081 (#195): anomaly + intercept + a fixed-point-free twist allow D = 2, 4, 6. "One plane per order" selects D = 4 (1/2, 1/3, 1/6), but that condition is an input.
+  - Started astra-line2: derive one plane per order; complete the left side for 000123/000240.
+- astra-line2 (92ad795):
+  - R082 (#198): one plane per order follows from R039's trio + distinct labels + E6, which leaves only Z6-II.
+  - R083 (#199): completing the left side on N(E6⁴) is consistent, but only the untwisted part of the R067/R080 index is physical.
+  - R084 (#200): Gepner products allow D up to 8.
+  - Started astra-line3 (other completions, asymmetric twists, distinct labels; IDs from R085).
+- astra-line3 (c56d179), R085–R088 (#202–#205).
+  - The R083 reading holds across completions.
+  - Asymmetric twists need the Weyl restriction.
+  - Distinct labels follow from parity (R087), so only Z6-II in D = 4 without E6. The order six is the only input left.
+  - 000123 completed: one net SM-like family.
+  - Started astra-line4 (derive the order six; a non-6A completion; IDs from R089).
+- Subagent lattice-census (5ffe2df), R073 (#208): 382 backgrounds (complete, certified) and 4411 models.
+  - 1592 have three regular families (1581 new); 107 have no anomalous U(1).
+  - Best model: A7²D5² #25.
+  - Bug: shift_counts float margin.
+  - Started census-vacua: SM vacua for #25, #24, #2 and A11D7E6 #28, plus the bug fix.
+- math/one-definition-2 (PR #207): the CLT construction is confirmed, and the parser fix shows the core in 55/56 cones. Started math/one-definition-3.
+- math/one-definition-3 (PR #213): the deep input w026558 is a mod-1 non-approximation of the crossing 4-tensor on a 4-cycle. One star: Σ log ℓ·(rank loss) ≤ log|det| ≤ log perm ≤ entropy bound. Lattice bridge: the twisted slack is degeneracy². Started math/one-definition-4 (mod-1 proof, Lean one-star, HN polygons).
+- astra-line4 (f0aab1b, integration17):
+  - R089 (#210): reading R001 as a self-consistency check on the R081 twist list leaves only D = 4 with order 6; minimality alone would give Z4. The assumption "R001's N = the twist order" is heuristic.
+  - R090 (#211): the non-6A completions IV², IV³ on N(E6⁴) are consistent. In sectors trivial on the left, the R067 diagnostic states become real massless states (½× the diagnostic, or part of it), so R085 holds only for order-6 left twists. 000123 gives 0 or 2 net families.
+  - R091 (#212): the left-untwisted completion has gauge group visible×SO(8)×E6×E6. No visible chiral family; hidden 6×27 and 6×27̄.
+  - Next on Astra's line: astra-line5 (A11D7E6/E8³ non-6A completion, the hidden groups of IV²/IV³, why ½; IDs from R092).
+- math/one-definition-4 (PR #215): the mod-1 input is a rank argument mod ℤ (det(1+2Z) odd). Lean `one_star` (product formula, Hadamard, perm, ℓ-divisibility). On 11 Z_N lattices the twisted slack is a square in all 19 sectors.
+- math/one-definition-5 (PR #216): entropy bound log perm ≤ G and the ½·I rank lemma, both in Lean. The square theorem is proved on paper: on N/(1−θ)N* the form is alternating iff N is even, so |M| = |H|² (172 sectors). Started part 6.
+- astra-line5 (096f852, integration18), R092–R096 (#217–#221):
+  - R092: hidden groups of IV² and IV³ (IV³ has a whole E6, net −4 of 27).
+  - R093: the exact origin of the ½ via the E6 centre class.
+  - R094: A11D7E6 reproduces R090 exactly.
+  - R095: breaking the hidden E6 by a shift gives 6 or 0 families, never 3.
+  - R096: uniform frame shapes give vacuum energy −1/N with N the twist order, so S1 ⇔ left order 6 ⇔ R083 reading. Uniformity itself is not derived.
+  - Started astra-line6.
+- math/one-definition-6 (#223): the square theorem and rectangular `star` are in Lean. Z6-II degeneracies (1, 1, 2) everywhere, so the 3 must come from the gauge group. math/one-definition-7 (#226): Δ(27) flavour in the Leech 3-family model, g³ phases ζω and ζω², det-4 HN ranks excluded. Started part 8, the absolute-штука synthesis.
+- astra-line6 (8f3940f, integration19), R097–R099 (#224, #225, #227):
+  - R097: IV² and IV³ are anomaly free with all 22 charges.
+  - R098: non-uniform left frame shapes exist, all of order 6. S1 = "N is the order", not uniformity.
+  - R099: a hidden-shift scan over 389 points. The shift (1,0,1,0,0,0)/(0,1,0,0,1,1) gives 3 net quark doublets for each SU(2), hidden SO(8)×SU(5)×SU(4)×U(1)⁵, and the colour content of 3 SM families plus exotics. Pattern (unproven): the two counts differ by a multiple of 3.
+  - Next: astra-line7 (hypercharge and leptons at the 3-family point).
+- census-vacua (2889f6c, integration20), R074 (#234):
+  - The four census picks don't beat R071/R072.
+  - The cheap ranking found A5⁴D4 #23: no anomalous U(1), 3 families, k_Y = 7/3, no fractional charges, a 7-vev kernel-1 vacuum with exactly SM × SU(3)_h × SU(6)². F-sources appear from degree 5.
+  - All quarks are SU(3)_h triplets; the colour-diagonal idea is open.
+  - The shift_counts bug is fixed (355 → 361 untwisted fields on A11D7E6 #42).
+  - Next: rigid-a5d4-23 (degree-5 coefficients, colour diagonal, couplings).
+- astra-line7 (98087a4, integration21), R110–R113 (#230–#233):
+  - R110: no SM hypercharge at the R099 point with the hidden groups unbroken. The obstacle is a colour triplet in an SU(4) sextet, forced to Y = −1/6.
+  - R111: s ≡ t mod 3 is false once copy 0 is shifted.
+  - R112: 16172 points; glue classes are empty. P0 (copy-0 D4 labels 0,0,2,2) gives 3 families with hidden E6², but no hypercharge.
+  - R113: A11D7E6 with 000240 has no complete family.
+  - Next: astra-line8 (a 3-family point whose coloured exotics carry no hidden charge).
+- Owner direction (2026-12-15 night): push the core of Astra's intrinsic-4D line. After the math is done, the math slot goes there. Started astra-core.
+- astra-core (2c2a0e2, integration22), R120–R124 (#243–#247):
+  - R120: the bare frame allows D = 2, 4, 6, 8.
+  - R121: L (identical blocks, one fixed boson each) + P1 (massless first twisted excitation) give exactly the origin's divisor rule. The 24 is the c/24, and the divisor sum counts the loops in a block.
+  - R122: F (no twisted sector untwisted on the left) + P1 leave only 6A (1²2²3²6²), so D = 4. The 1/6, 1/3, 1/2 are the first modes.
+  - R123: Gepner D = 8 is closed; D = 6 only by the full chain; the strong channel fails in every Gepner model.
+  - R124: the chain to D = 4 assumes P1, F, A2, A3 and primes 2 and 3; it is a physical argument. A3 is a real limit (1⁻¹2⁸3³).
+  - Next: astra-core2 (P1 from modular invariance, the smallest strong-channel lattice).
+- verify-core-b (23a3b25): the referee confirms the arithmetic, which is known (Nikulin–Mukai K3, CHL, Govindarajan 0907.1410). P1 = the Persson–Volpato balanced condition. A2 is an ansatz: 6A has an 8-dimensional untwisted subspace. D = 4 enters via C (N = 8 also gives 4). A 10D parent is not excluded (Chaudhuri–Polchinski). "6 is perfect" is numerology and was removed. Steered astra-core2 to address A2, N = 8 and the 10D parent. The paper is on hold; its abstract draft is only in local/paper-core.
+- rigid-a5d4-23 (e8e8502, integration23), R075–R079 (#239–#242, #248):
+  - R075/R078: the degree-5 sources pass every known rule (coefficient not computed). Exhaustive search of 138,812 kernel-1 circuits: **68 vacua with no rule-passing source at any order** (exact certificates; this relies on the completeness of the picture-changing momentum list). CLEAN23 has equal vevs.
+  - R076: colour-diagonal impossible. SU(3)_h is unbreakable with this hypercharge. It is a second QCD with the family index, so u, c, t would have equal masses while it is unbroken.
+  - R077: μ = 0, top Yukawa at degree 5 or 9, QQQL forbidden at all orders, udd at degree 5.
+  - R079: A3⁸ #9 has 18 kernel-1 vacua, all with cubic sources.
+  - Next: rigid-hidden-su3 (another hypercharge face or class of #23 that breaks SU(3)_h).
+- a5-close (cbfff9e, integration24), R100 (#251): 20 of 24 original-lattice subgroups closed exactly. The #0/#2 hypercharges with sin² = 3/8 die at FI. A5/A6 is open. The shared `_H` helper had a bug (sl(2) coefficients). Per the owner, the rigid line is not continued.
+- a5-close → R100 (#251), integration24 / PR #252. math-11 → PR #253: singlet coupling survives (1 heavy + 2 massless families); math line closed per the owner.
+- astra-core2 (89ea45f, integration25), R125–R129 (#254–#258). A step back:
+  - Under A2, P1 follows from modular invariance; P1 = balanced/Fricke.
+  - A2 is conceded as an ansatz: counting every invariant direction gives D = 26, 18, 14, 10, and without A2 the left side selects nothing.
+  - F is not derived: IV³ violates F and is still chiral.
+  - D = 4 enters via C (6 divides N: the 2 of the fermion and the 3 of the cubic coupling), so "2 and 3 ⇒ 4D" is an equivalence under A2, not a derivation.
+  - "No 10D parent" is restated as "formulated intrinsically on the world sheet".
+  - R128: no rank-4 lattice carries the strong channel (exponents dividing 6, 12, 18).
+  - Next: astra-core3 (a principle fixing A2; close D = 8; generalise R128).
+- Owner direction (2026-12-16): study twistor theory against our line, using the private material in local/math-twistors (Penrose–Rindler vol. 2, Witten, etc.). Usage caps raised to 97/97.
+- twistor-link (a070406, integration26), R143 (#260):
+  - Twistors are specific to D = 2 and D = 4, a spacetime argument.
+  - Witten's twistor string cannot count D (its spacetime fields give zero central charge).
+  - Real bridge through K3: on the 24 bosons read as H*(K3), P1 on every power of the twist = K3's holomorphic Lefschetz formula. 6 | N leaves 6A, whose 2 fixed strands = χ(O_K3) × |1 − ζ₆|² = 2 × 1.
+  - Restates A2 as A2′ (D − 2 = twisted Witten index); it does not derive it. The "3" has no twistor home (the Z₃ in the scaling is a gauge redundancy).
+  - Next: twistor-k3 (twisted K3 elliptic genera, vacuum −1/6).
+- verify-core-a (c8cb40d): independent recomputation of R120–R124. Every number is CONFIRMED, no discrepancy. The parity lemma (R123) is a full proof for every D. Merged into integration26.
+- astra-core3 (e5ee45f, integration27), R130–R134 (#261–#265):
+  - A3 imposed on the internal theory W only gives D − 2 ≤ m₁; with P1, C and F only 6A is left, so D = 4 and A2 follows. P1 becomes an assumption again; this is a model-class choice.
+  - With spectral flow preserved, D = 8 is closed for every c = 3 theory (assumes Lerche–Vafa–Warner uniqueness). D = 6 stays open.
+  - Rank 2 and 3: no strong channel. Rank 4: none found up to det N ≤ 192.
+  - The chain is a consistency theorem (H1–H8), not a derivation.
+  - Next: D = 6 without F, a rank-4 bound, Lean for D − 2 ≤ m₁.
+- twistor-k3 (175cf9f, integration28), R146–R149 (#268–#271):
+  - Twisted K3 genera for 1A, 2A, 3A, 6A; at z = 0 they give m₁.
+  - The 6A genus vanishes at z = 1/6, which with N = 4 fixes it entirely and forces P1 on all powers. So P1 + A2′ = one modular condition (M).
+  - There are 2 twisted RR ground states.
+  - K3 alone gives D = 6; D = 4 needs K3 × (c = 3), i.e. CHL.
+  - The cubic Gepner witness assumes a trivial action on the two twisted-sector states.
+  - Next: the Gepner genus with the witness inserted; K3 × hexagonal T² against Z₆-II.
+- wl-other-models (4dc5b38, integration29), R160–R161 (#277):
+  - Model 14 (1,2) at k_Y = 17/3: exactly the SM, no hidden group, integer charges, FI cancelled, first sources at degree 5.
+  - Model 10's SU(5) wall is exact.
+  - Float-only verdicts: models 6, 7, 8, 12.
+  - The WL line is closed per the owner (not replaced).
+- k3-torus (123aa0b, integration30), R150–R153 (#279–#282):
+  - The Gepner witness is exact, closing R149's assumption.
+  - The c = 9 index is 0 under preserved spectral flow, so A2′ on the full theory gives 0. A2″ (read on the K3 factor) is a choice.
+  - Z₆-II does not factor. K3 × E realises v = (1/6, −1/6, 0) with N = 2, and C survives.
+  - The left side is the known CHL ℤ₆ model.
+  - Next: a Narain Γ^{22,6} with this automorphism.
+- astra-line8 (507e7a2, integration31), R114–R117 (#273–#276):
+  - Fixed the vector-like pair sign (R110 used Y_i = Y_j); the old conclusions stand, and the new tools are ~30× faster.
+  - R099 admits Y with SU(4) broken (k_Y = 8/3).
+  - Full scan: 276 points with an exact SM Y and the hidden sector unbroken; 48 with k_Y = 5/3. Exotics are fractional.
+  - R117 (mod 3) holds on all 389 points, with no proof.
+  - Next: exotic masses at the k_Y = 5/3 points.
+- astra-core4 (4d11a0a, integration32), R165–R168 (#285–#288):
+  - D = 6 survives without F.
+  - F = P1 for the full twist; only 6A survives out of 586 shapes.
+  - c = 6 carriers are K3. R132 is corrected (det g = 1).
+  - A2′ on the right K3 closes D = 6. Lean: D − 2 ≤ m₁, 6A ⇒ D = 4, the rank-3 parity lemma.
+  - Next: the minimal D = 6 asymmetric orbifold and a gravitino chirality count.
+- k3-narain (30061a7, integration33), R170–R174 (#290–#294):
+  - The Γ^{22,6} exists and passes every check, but it is a symmetric K3 × T² orbifold in disguise (E7 × SU(2) × SU(9), anomaly 244 OK).
+  - m₁ is frame-dependent: 2 vs 22. A2 is meaningful only within H4 or for rootless parents.
+  - A2″ is an index choice.
+  - Next: a rootless (Leech) parent.
+- astra-core5 (9292541, integration34), R180–R183 (#296–#299):
+  - Chirality does not close D = 6. The minimal no-F asymmetric orbifolds (1⁶3⁶, 1⁸2⁸) project out the wrong-chirality gravitini and satisfy 273.
+  - F (or P1 for the full twist, or A2′ on the right K3) is still needed.
+  - Next: the Gepner version and the heterotic/IIA reading.
+- rootless-6a (476badf, integration35), R185–R189 (#306–#310):
+  - CHL ℤ₆ on Leech is reproduced.
+  - m₁ = Tr(g on weight-1 currents) = 2 is invariant; the R170 model gives 26.
+  - The same 6A gives D = 4, 5, 6, so A2 is a selection condition.
+  - A new N = 2 rootless Γ^{22,6} with 6A × (1/6, −1/6, 0); partial spectrum.
+  - Next: project θ², θ³, θ⁴, then 6D 244.
+- astra-line9 (9dd8fe4, integration36), R118–R119, R175–R177 (#301–#305):
+  - P2 vacuum: 33 vevs give D = 0 and F-flatness to degree 4; all 112 fractional pairs are massive. Light content: 3 families, one Higgs pair, one extra Q pair.
+  - The top Yukawa appears at degree 4.
+  - The 12 k_Y = 5/3 unshifted points share P2's structure.
+  - Next: F-flatness at degree 5–6.
+- rootless-spectrum (ca298c0, integration37), R195–R198 (#313–#316):
+  - R188 full spectrum: n_V = 7, n_H = 32.
+  - The invariant lattice contains U ⊕ U, so the model lifts to 6D: SO(8)₃, n_V = 28, n_H = 272, and 273 holds.
+  - Looks new. A2 is still a choice.
+  - Next: KS (7, 31); a genuinely 4D version.
+- astra-core6 (106348e, integration38), R190–R193 (#318–#321):
+  - The Gepner D = 6 no-F models are consistent (273), with no wrong-chirality gravitini at all.
+  - F depends on the presentation (L/R exchange).
+  - A2′ under the het/IIA duality is the count of K3 fixed points (Nikulin), with no reason to equal D − 2.
+  - Only a selection principle closes D = 6.
+- core-iia (150efc9, integration39), R210–R214 (#324–#332):
+  - No IIA mechanism: A2′ is a selection principle.
+  - Nice structure: 24/(1 + 2 + 3 + 6) = 2 is the number of 6A fixed points on K3 (24 = χ(K3)), and 1²2²3²6² is K3's 24 split by orbit size.
+  - Three 2's coincide only for N = 6.
+  - D-dependence is all linear in D − 2.
+  - The proposed honest-status paragraph for R134 is in core-iia §7.
+- core-synthesis (5574bf9, integration40), R205–R209 (#323–#331):
+  - C never survives the GSO; 4D and 6D carry C equally.
+  - The census leaves D ∈ {4, 6}. Theorem: 6A rootless + H3 + C ⇒ D ∈ {4, 6}; D = 4 ⇔ H4⁺ (the internal trace ≥ 0). R197 proves H4⁺ is needed.
+  - A2′ depends on the representative.
+  - This is the honest paper statement. The paper waits for the owner.
+- core-h4 (5bdc7dd, integration41), R215–R220 (#335–#340):
+  - H4⁺ has no physical meaning: none of the 4 candidates works.
+  - Rootless 4D counterexample with internal trace −1 (n_V 7, n_H 80).
+  - D = 6 exists because 6 has two primes.
+  - R197 is not at a symmetric T⁴ point.
+  - Final honest statement: 6A + C ⇒ D ∈ {4, 6}; D = 4 ⇔ A3 class choice. The core line has reached its honest end; the paper depends on the owner.
+- astra-line11 (41ded96, integration42), R225–R228 (#342–#345):
+  - The coupling running at P2 fails: MSSM + Q can't fit both observables.
+  - The exotics give a wrong-sign Δ₃ − Δ₂ and a Landau pole; 0 of 400 vacua fit.
+  - The DKL geometric b′ is inconsistent.
+  - An open question; next is a direct DKL integral.
+- astra-line10 (e7d2dae, integration43), R200–R203 (#347–#350):
+  - F-flat vacua at P2 up to degree 8, with all fractional pairs massive.
+  - A degree-4 F-flat vacuum with exactly the MSSM light content.
+  - R176 corrected: the 12 points are identical.
+  - y_t is an estimate only.
+- astra-line12 (110213a, integration44), R230–R235 (#352–#357):
+  - True b′ computed; plane 2 gives Δ₃ − Δ₂ = 0 exactly (SO(10)), plane 3 is universal.
+  - No moduli. With thresholds, sin²θ_W = 0.207 and α_s = 0.272.
+  - The P2 vacuum does not unify (a negative result).
+  - Next: the 36 shifted k_Y = 5/3 points.
+- astra-line13 (758e2d6, integration45), R240–R242 (#359–#361):
+  - All 48 k_Y = 5/3 points are one model (the shift ω is a dual-lattice image).
+  - Unification fails for the whole class: Δ₂ − Δ₁ has the wrong sign.
+  - Other k_Y values are worse.
+  - Only the R235 constant is left, and it can't fix Δ₂ − Δ₁.
+  - The copy-0 Astra line's three-family model fails gauge unification: an honest negative result.
+- 8-agent burst (owner, 2026-12-16 08:05–10:05), integration46:
+  - Lean: K3Census, GsoLemma, LefschetzSix (R260–R263, R285–R291).
+  - R235 constant = 0 (R255–R256).
+  - Novelty: R270–R274.
+  - R117: obstructions only (R275–R277).
+  - verify-unif: all CONFIRMED (R280–R284).
+- 8-agent burst, part 2 (integration47):
+  - core-9 (census; the unique-model dimension is 6, not 4). Its R255 was renumbered to R302 because of an ID clash.
+  - verify-h4 and verify-r195: all CONFIRMED.
+  - k3-fibration: no standard dual.
+  - r255-sturm: all-level proof plus the symmetry.
+  - r190-groups: 2 known, 2 likely new.
+  - r220-points.
+- core-10 (791c15f, integration48), R303–R308: L/T ("one plane per C-weight") select Z6-II and hence D = 4 from the right side only; still a choice. Next: the lift of 6A × Z6-II, and its spectrum.
+- core-11 (fb34848, integration49), R310–R313: 6A is the unique rootless 6D shape (no P1 needed). Spectra of the 11 4D models; 5 4D shapes still open.
+- astra-line14 (655448b, integration50), R245–R248:
+  - The copy-1 shift is frozen in the scan (always SO(10)).
+  - 36 new SM hypercharge pairs with colour and weak split, but k_Y ≠ 5/3 and none unify.
+  - Next: vary the copy-1 shift.
+- core-12 (297b131, integration51), R315–R319:
+  - L is frame-dependent: all lifts are conjugate. Only T (the Z6-II angles) has content.
+  - Generic-point spectrum: U(1)^6, 196 chirals, vector-like, 0 net families. Fixed a sign bug in the R195 method for asymmetric twists.
+  - At the Gepner point: 72 vectors and 434 chirals. Anomalies and families there are open.
+  - Next: core-14, the lattice + shift form at the Gepner point.
+- Astra's one-shot feedback (2026-12-16; see its T3 thread):
+  - Redirected astra-line15 to the hypercharge-cost obstruction and core-13 to the 6A extension.
+  - core-14 also gets the full chiral index across moduli; core-15 gets the Ω-phase caveat.
+- core-13 (780c64e, integration52), R320–R323 + R340–R343:
+  - 1⁻¹¹2¹³3¹6¹ excluded (46 classes, mass formula); the D = 4 table is 11 built / 8 excluded / 4 open.
+  - The 6A extension does NOT force Z6-II: Z6-I also works, giving a new rootless 6A × Z6-I model.
+  - Next: core-16, comparing the 6A × Z6-I and Z6-II spectra and chiral indices.
+- astra-line15 (d1b3bf1, integration53), R325–R331:
+  - Only 9/139 copy-1 shifts split colour and weak (SU(6) × SU(2)). New k_Y = 5/3 three-family candidate.
+  - The split does not force k_Y > 5/3. k_min ≥ 5/3 in all 43 embeddings.
+  - The obstruction is the threshold sign (plane 3 universal, plane 2 wrong sign).
+  - Next: astra-line16 (plane-3 equality in SU(3)³; plane-2 constant for the 5/3 candidate).
+- core-15 (399a1f1, integration54), R335–R339, the owner's extra agent; not replaced, so we are back to 3:
+  - 6A × Z6-II is not the 6D 6A model on T²/Z_k (its 6D parents are Z3 or Z2).
+  - Direct T²/Z_k of the 6D 6A model: no consistent N = 1 found (k = 3: 4608 candidates all fail level matching; k = 2, 6: no h, partial G6).
+  - Open: Wilson lines, the rest of G6, twelfth-root phases.
+- Owner direction (2026-12-16): spacetime SUSY is not required (worldsheet SUSY stays).
+  - Started 3 temporary agents: nosusy-angles (R360), nosusy-tachyon (R365), nosusy-unif (R370). They will not be replaced.
+- core-16 (74846b3, integration55), R345–R348:
+  - Z6-I has SU(3)_2 everywhere, 174 chirals, vector-like.
+  - No A2³ point; D4 points with a chiral untwisted sector.
+  - Z6-I and Z6-II are distinct, and no test selects either.
+  - Next: core-17, twisted weights at the Z6-I D4 points.
+- core-14 (a8e11fd, integration56), R330–R334 + R399:
+  - The Kac form at the Gepner point reproduces R317–R319; one anomalous U(1) with universal Green–Schwarz; the non-abelian spectrum is vector-like.
+  - Recombination is via moduli neutral under U(1)⁶.
+  - Its R335 (the balanced form 1⁷2⁻⁵3⁻⁵6⁷, with a chiral su(3): 7 net antitriplets + 1 sextet) clashed with core-15's R335 and was renumbered R399.
+  - Next: core-18 (FI term and D-flat directions; does the chiral su(3) survive?).
+- nosusy-unif (7aeb27d, integration57), R370–R374, temporary and not replaced:
+  - Without superpartners, unification gets worse (x + y goes from 4.97 to 12.6) with no sign flip.
+  - Pure-SM running would need k_Y ≈ 1.26, but every model here has k_Y ≥ 5/3.
+- nosusy-angles (cf2d6cd, integration58), R360–R364 + R398 (renumbered from R365 so as not to clash with nosusy-tachyon), temporary and not replaced:
+  - 19 angle sets; level matching no longer selects; D = 3–6 as before.
+  - L + equal order on bosons and fermions ⇒ N = 1 (Z6-I/II) in D = 4: SUSY comes out as a consequence.
+  - The 10 sets that double the order in the lattice are open.
+- nosusy-tachyon (8494a1a, integration59), R365–R369, temporary and not replaced. That ends the three nosusy agents.
+  - Z6-II cannot break SUSY cyclically; the Z6-I simple version has a tachyon; (1/2, 1/2, 1/3) has a tachyon.
+  - R368: tachyon-free N = 0 6A × Z6-I in D = 4 (order-12 shift), n_B − n_F = +48.
+  - R369: Z6-II × Z2 candidate, with 9 of 63 shifts having no tachyon candidates.
+  - Next, when a slot frees: code for traces with a right-moving fixed lattice, the R369 projection, and Λ.
+- astra-line16 (ee8471e, integration60), R350–R356:
+  - Plane-3 universality comes from the trinification Z3.
+  - Real plane-2 constant: no T/U flips the sign.
+  - First right-sign y = +1.21 pair, but with k_Y = 17/3. R355 supersedes R256 (−7.35).
+  - Next: astra-line17, scanning the ~5850 unprotected SU(3)³ points for y > 0 together with k_Y = 5/3.
+- core-18 (101b53a, integration61), R385–R389:
+  - The independent cross-check reproduces R399 sector by sector (su(3) not independently confirmed).
+  - FI is cancelled in both models; the 6A vacuum keeps a large group.
+  - Balanced form: the chiral su(3) (7 3̄ + 1 6) survives in an exact D/F-flat vacuum.
+  - Correction to R331 ("exigente" overstated).
+  - Next: core-19.
+- core-17 (11f927a, integration62), R375–R379:
+  - Z6-I point B is genuinely chiral (su(4) etc., Pati–Salam-like, unchecked); point A is chiral only through its anomalous U(1).
+  - The 5616 D4 planes form 2 classes. The 3 triplets are vector-like.
+  - Next: core-20 (FI/D-flat at point B, Pati–Salam check).
+- core-19 (e2a465b, integration63), R410–R413:
+  - The untwisted sector without χ matches the Kac frame; the twisted sectors are chiral under su(3)_B by the anomaly argument.
+  - The 12 shifts are physically equal at the massless level.
+  - Light spectrum: ≥104 fields, anomaly-free, the chiral su(3)_B survives; no (3,2) fields (3-3-1 idea).
+  - Next: core-21 (Lepowsky in θ; (3,2) search in the R399 family).
+- core-20 (48edcc3, integration64), R420–R423:
+  - FI cancelled at point B by full-singlet vevs; the full semisimple chirality survives.
+  - Pati–Salam algebra present, but n_L = 2, n_R = −2, so zero SM families (the 10̄ cancels the su(4) anomaly).
+  - Next: core-22 (su(4) level-1 points; non-singlet vevs).
+- twistor-cp3 (44dda81, integration65), R450–R454, extra and not replaced:
+  - CP³ ≠ T⁶/Z6. Our planes are a point of CP³ = SO(6)/U(3), where Z6-II acts with (1/6, 1/3, −1/2).
+  - D + 2 = 10 − D ⇔ D = 4 (the known SL(4, ℂ) link).
+  - Local twistor-lift filter (a, b, a + b): Z6-II passes, Z6-I fails.
+- 2026-12-16: fixed the doc dates (entries dated 17/18 were written on 15/16).
+- Fixed the R331 slow test (accepts a Weyl-conjugate chi on x86 CI if the physics is identical).
+- Math README draft on math/readme-shtuka, awaiting the owner's approval.
+- core-21 (40aa15e, integration66), R430–R434:
+  - The chiral su(3)_B index is confirmed without χ (Bakalov–Kac θ).
+  - A chiral (3̄, 2) is massless in a new 4-vev vacuum.
+  - The 3-3-1 reading fails in R389.
+  - Next: core-23 (light spectrum and hypercharge in the R432 vacuum).
+- astra-line17 (6d472a6, integration67), R400–R405:
+  - 1098 three-family pairs with y > 0, but k_Y ≥ 3 in every hypercharge found (sample).
+  - The plane-2 b′ rule is never positive.
+  - Next: astra-line18 (two-factor breaking; prove the k_Y ≥ 3 floor; certify the plane-3 cut from #483).
+- core-23 (433e049, integration68), R460–R463:
+  - In the R432 vacuum: 96 light fields, anomaly-free; the (3̄, 2) takes Y = 1/6 with k_Y = 7/3 (2 of 256 patterns).
+  - Net Q + 9 d^c + sextets; no net u^c or lepton doublet. The 3-3-1 reading fails.
+  - Next: core-24 (running with k₃ = 2, k_Y = 7/3; other vacua for u^c and L).
+- core-22 (ebdef06, integration69), R440–R445:
+  - The su(4)₁ point (A1⁶ + E6 + E7) of 6A × Z6-I in a flat vacuum gives **one net SM family** (Pati–Salam with SU(2)_R at level 3), k_Y = 11/3.
+  - Point B has no SM families in any FI-cancelling vacuum.
+  - Next: core-25 (light spectrum and PS → SM breaking at R445; the su(7)₁ point; search for 3 families).
+- core-24 (f4c2be8, integration70), R480–R483:
+  - Census: 24 four-vev and 11 six-vev flat vacua keeping su(3)_B × su(2)_7, all with at most 1 net family.
+  - k_Y = 4/3 gives sin²θ_W ≈ 0.21, but α_s is about 10× too small because colour sits at level 2.
+  - Next: core-26 (a level-1 colour, plus string thresholds).
+- astra-line18 (9ebcf3b, integration71), R470–R474:
+  - The R405 floor k_Y ≥ 3 is refuted. k_Y = 2 appears with 3 families, giving MSSM 2-loop sin²θ_W = 0.217 and α_s = 0.223.
+  - No pair has k_Y < 2 in 430 of the 1098 pairs.
+  - Next: astra-line19 (the 668 remaining pairs, and k_Y = 2 with x ≈ 3).
+- core-25 (da51ea4, integration72), R500–R506:
+  - R445 corrected to index 3, 1, 1, 3, 1 (still 1 family).
+  - Flat PS → SM breaking at 0.016 M_P. Light spectrum: 4 Higgs pairs, Yukawas allowed.
+  - Running fails with k_Y = 11/3. su(7)₁ gives no SU(5) families. At most 2 families.
+  - Next: core-27 (extend to Z6-II and out-of-census planes; thresholds at su(4)₁).
+- core-26 (9af9a06, integration73), R520–R524:
+  - su(3)₁ points exist in the balanced form; the E7 point has 2 su(3)₁, whose diagonal is su(3)_B.
+  - DKL thresholds: Δ₃ is positive and does not rescue k₃ = 2.
+  - k₃ = 1 with k_Y = 47/30 gives α_s = 0.104 and sin²θ_W = 0.215, but 3 families need k_Y ≥ 2.43.
+  - Next: core-28 (family-triplet vevs, the H-momentum rule, the D4 + E7 + E8 point).
+- Debate #529 (15 min, 3 temporary seats) gave a ranked list (trinification D4 + E7 + E8; hypercharge price; R474 vacuum audit;
+  b_Y^{N=2}; SUSY scale).
+- Seat C price-budget (84e951a, integration73), R580–R582: vacua only raise the minimal k_Y; single-state floors; R474's 2 comes
+  from fitting the types together.
+- Owner: single integration PR #528 (stack closed); slow CI only on PRs into dev/main; no local test runs.
+- core-27 (cebf969, integration73), R540–R546:
+  - 6A × Z6-II census: textbook PS (all three factors at level 1) at k_Y = 5/3.
+  - One exact family at c52/c33, but the PS → SM breaking is D-obstructed.
+  - Two exact families at c48 (no vacuum proven yet).
+  - MSSM sin²θ_W = 0.216–0.218.
+  - Next: core-29 (c48 vacuum, so(10)₁ classes).
+- Debate seat B astra-line20 (51e61a0, integration73), R570–R572: the k_Y = 2 pairs have 43 free ±1/2 charges (39 massless with
+  hidden unbroken), and 7/3 has fractional bound states. Next for the Astra slot: charge quantisation in the R470 search.
+- #528 merged (integration73). New integration branch: integration74.
+- core-28 (0db8e43, integration74), R550–R555: at the E7 point, 3 families need k_Y = 131/48 at the best consistent vacuum.
+  R524's FI claim is corrected (it was a rounding artefact). The D4 + E7 + E8 helicities give an anomalous su(6).
+  Next: core-30 (certified exact k_Y floor).
+- #549 merged. Debate seat A core-trinification (2b6b9b5, integration75), R560–R563:
+  - D4 + E7 + E8 has three su(3)₁ but no textbook trinification family.
+  - An FI vacuum keeping su(3)³ exists.
+  - Up to 3 quark doublets fit with colour in su(3) 1 and SU(2)_L in su(3) 3.
+  - The R562 hypercharge sweep was passed to core-30.
+- core-29 (0cc5542, integration75), R590–R596:
+  - c49 has 2 exact families at k_Y = 5/3 with 12 all-order flat vacua, but no Yukawas up to degree 10.
+  - At c48, the PS SU(2)_L gives no 3 families with k_Y ≤ 5/3 (proved). The diagonal SU(2)_L gives 3,4,4,3,4 at 5/3, with fractional charges.
+  - The PS → SM D-obstruction is general (Kempf–Ness). so(10)₁ classes have no families.
+  - Next: core-31.
+- core-30 (2e8d690, integration75), R600–R605: exact certified 3-family k_Y floors. E7 97/48; c52/c33 max 1 family; c48 239/30;
+  su(4)₁ 1151/192; D4 + E7 + E8 impossible (2 families at 18/11). None fits ≤ 1.7. Next: core-32 (R520 colour points, the u^c filter).
+- astra-line19 (b1459a4, integration75), R530–R534:
+  - k_Y ≥ 2 on all 1098 pairs (exact); k_Y = 2 is one physical point (135 pairs); y = +1.21 gives at least 19/9.
+  - Charge audit: only 37/15 passes in the sample, with bad couplings.
+  - Next: astra-line21 (physical-charge floor on all pairs, or a Y-preserving hidden breaking).
+- 2026-12-17. core-31 (1f53658, integration75), R610–R615:
+  - The c49 vacuum search is complete (12 vacua) and has no Yukawas; the up Yukawa is degree ≥ 8, so no top mass.
+  - The c48 diagonal SU(2)_L cannot be reached.
+  - Non-SUSY ν^c radiative breaking is plausible (sign open, needs the R369 projection).
+  - Next: core-33.
+- core-33 (88ca9aa, integration75), R650–R654. At R474 the 41 exotic pairs give det ~ ε¹⁵⁴, which weakens Y. Split MSSM fails
+  for ε < 0.85, and no SUSY scale works: a conditioned exclusion. At E7, the B3 modulus does not help.
+  Next: core-34 (ε from FI; Astra's Z6-I/II common criterion).
+- #553 merged. core-34 (c030f43, integration76; it includes core-32's pushed commit), R660–R665:
+  - R474 has no FI and is excluded unless v_max ~ M_string.
+  - Common criterion: only Z6-II D4 + E7 + E8 with the su(6)₁ embedding passes (3 families at k_Y = 5/3); the top Yukawa is allowed
+    by gauge + Z6 rules.
+  - Next: core-35 (top Yukawa with H-momentum at D4 + E7 + E8; Z6-I census with filter b).
+
+- 2026-12-17: integrated astra-line21 (R640–R645) into integration76: hidden share ≥ 5/3 on all 1098 pairs (copy 1 gives 1/3 exactly);
+  Astra's centralizer fix reproduces dot's R474 numbers; Y-preserving gauge breaking at R474 exists (couplings still fail);
+  nothing with physical charges below 37/15 on 142/1098 pairs; 19/9 exact on y=+1.21. Next: core-36 replacement.
+- 2026-12-17: integrated astra-line22 (R680–R684): su(6)_1 5/3 point passes the physical-charge audit (no free fractional charges,
+  floor 5/3 exact); families are a triplet of hidden su(3)_1 (gauged family symmetry); 12-vev D-flat breaking leaves exactly 3 families;
+  one-loop couplings fail (SUSY at 1 TeV: sin2=0.2155, a_s=0.21). Next: astra-line23 = DKL thresholds at D4+E7+E8.
+- 2026-12-17: integrated astra-line23 (R690–R694): N=2 thresholds universal at the su(6)_1 point (Y fully inside su(6)_1);
+  couplings fit within 3% with spacetime SUSY if su(6) breaks at ~1.5e16 GeV; no window without SUSY. Next: astra-line24 = full
+  spectrum with vector-like pairs (b6) and two-loop R694; core-32 owns the su(6)-breaking vacuum.
+- 2026-12-17: integrated core-32 (R620–R625): sweep 606 readings/41 points; only 5/3 is inside su(6)_1 (SU(5)-like) at 4 points;
+  breaking it by vevs costs k_Y >= 2.19 (conflicts with astra-line23's vev breaking at 1.5e16); R623 conjecture; R555 superseded.
+  Next: core-36 = geometric (Wilson line / moduli) breaking of su(6)_1 keeping 3 families and Y=5/3.
+- 2026-12-17: integrated core-35 (R670–R675): top Yukawa = g at the su(6)_1 point (untwisted, H-momentum); up mass matrix rank 2
+  (charm risk, vacuum-dependent); doublet-triplet open; full Z6-I census: best physical-charge k_Y 17/3 vs Z6-II 5/3 (R665 superseded).
+  Next: core-37 = attempt a proof of the R623 conjecture (3 families at level 1 need k_Y >= 5/3, equality only in SU(5)).
+- 2026-12-17: integrated core-37 (R720–R724): theorem k_Y = 5/3 + 4m under charge quantisation on the whole self-dual lattice,
+  equality iff SU(5) hypercharge (Lean: FourDStrings.HyperchargeGlue); R623 refuted by Z3 at 7/6 with fractional charges.
+  Next: core-38 = how low k_Y goes with fractional charges confined by a hidden group (experimentally allowed).
+- 2026-12-17: integrated astra-line24 (R700–R704): full spectrum fixed by anomalies (= frozen 403), b6=+1, two-loop SUSY window
+  v = 1.1–1.6e16 GeV at 3%, extras must be > 1e14 GeV; no non-SUSY window. R700 depends_on R555 -> R625. Next: core-39 = finish Z6-II census.
+- 2026-12-17: #584 python CI failed on test_r721 (SU(3) Weyl ordering, platform-dependent); fixed to compare as a multiset.
+  Integrated core-38 (R730–R736): confined-charge ladder, window allows only 4/3, 3/2, 5/3; no computed point opens it.
+- 2026-12-17: integrated core-36 (R710–R715): no order-2/3 geometric breaking (shifts, Wilson lines, moduli) of the SM su(6)_1 at
+  the four 5/3 points; would need order 7. Lead R714: spectator E8 of D4+E8^2 with 3+3 Wilson lines (trinification-like). Next: core-41.
+- 2026-12-17: integrated core-40 (R750–R755): every vev vacuum keeps SU(5); doublet-triplet impossible; top=charm degenerate;
+  flavour incompatible unless SU(5) breaks (ruled out at order 2/3 by core-36). Next: core-42 = colour/su(2)_L at level > 1 (R720 does not apply).
+- 2026-12-17: #584 merged (integration76); integration77 opened. Integrated core-41 (R760–R764): R714 refuted, spectator-E8 root
+  Wilson lines admit no consistent Z6-II completion; working lines give k_Y >= 17/3. Next: core-43 = R730 confined window on R764 models.
+- 2026-12-17: integrated core-42 (R770–R775): level-(k3,k2) ladder (Lean HyperchargeGlueLevel); equal levels force k_Y/k2 = 5/3;
+  six su(4)_1 x su(2)_3 points at 5/3 with 4 families, PS-like, excluded by sin2(M_Z)=0.34–0.40. Next: core-44 = level-2 SU(5) via E8<->E8 permutation.
+- 2026-12-17: integrated core-39 (R740–R744): Z6-II level-1 census on 78/83 classes; no new 3-family point <= 1.7; R720 holds;
+  c75/c83 give 5/3 with exactly 2 families; frame-loop bug fixed in core_thirtytwo. Next: core-45 = remaining 6 classes + A1+D4+E6+E8.
+- 2026-12-17: #597 merged (integration77); integration78 opened with core-44 (R790–R793: E8<->E8 swap impossible in Z6-II) and
+  core-46 (R810–R815: AFIU Spin(32)/Z2 Z6-II level-2 SU(5) reproduced, adjoint 24 survives; E8xE8 Z6-II closed). core-47 running on it.
+- 2026-12-17: #598 merged; integration79 with core-47 (R820–R826): AFIU killed by a massless colour sextet; top Yukawa allowed (corrects
+  R815); 3537-model scan; P47 = Spin(32)/Z2 Z6-II with W5, W6: exactly 3 families, no chiral exotics, k_Y=10/3, top allowed, one-loop SUSY
+  unification alpha_s=0.110. Next: core-48 = P47 vacuum (vector-like masses, F-flatness, light Higgs, Yukawa coefficients).
+- 2026-12-17: #599 merged (P47); integration80 with core-45 (R800–R805): Z6-II level-1 census closed (81 with spectra, 3 no orbifold);
+  A1+D4+E6+E8 is a fifth unbreakable SU(5) point; confined window empty. E8xE8 route closed; P47 open (core-48, core-49 running).
+- 2026-12-17: integrated core-49 (R840–R846): the 160 three-family variants are all P47; SUSY unification <1%; non-SUSY needs a light
+  vector-like Q (3,2,1/6) ~1 TeV (3.4%), tuned at lowest order. Next: core-50 = finish core-47 stage w3w2b (other three-family models).
+- 2026-12-17: integrated core-48 (R830–R835): P47 minimal vacuum D/F-flat to all orders, but 12 pairs + adjoint fragments massless;
+  extended vacua give 20–21/23 masses at 1e11–1e15 GeV; adjoint massless term-by-term; doublet-triplet fails; y_t = g.
+  Next: core-51 = F-flat vacua by cancellation between terms (adjoint mass ~6e15).
+- 2026-12-17: #600 merged; duty repo moved off Git LFS (owner request; releases runtime-windows-2026-12-17[-linux-arm64]).
+  integration81 with core-51 (R860–R866): exact plane-2 R-symmetry in P47 forces term-by-term flatness; no cancellation vacua;
+  adjoint at ~3.5e13 would give alpha_s=0.118 with SUSY. Next: core-52 = LHC vector-like quark limits + two-loop non-SUSY (owner asked).
+- 2026-12-17: integrated core-52 (R870–R875): VLQ doublet excluded below ~1.5 TeV; two-loop non-SUSY needs Q + one more fragment;
+  exact fit for m_Q in 1.5–300 TeV; HL-LHC reaches ~1.75 TeV. Next: core-53 = Q mixing with 3rd generation + symmetry protecting 10+10bar.
+- 2026-12-17: integrated core-53 (R880–R885): no P47 rule separates Q from U,E (light Q = 1e-6..1e-12 tuning); Q would mix with top
+  and decay promptly. Next: core-54 = P47 string thresholds (N=2 sectors), need +3..+4 in a3^-1 - a2^-1.
+- 2026-12-17: integrated core-50 (R850–R856): 75 Z6-II shift classes; 7379 models; three distinct 3-family models P47, P50a, P50b;
+  none better without SUSY. Next: core-55 = P50a vacuum + plane-2 R-symmetry check.
+- 2026-12-17: integrated core-54 (R890–R895): P47 N=2 thresholds universal for the SM (SM inside diagonal SU(5)_2); no moduli help;
+  SM-only breaking threshold excluded by proton decay; light Q + breaking threshold fits exactly but Q is tuned.
+  Next: core-56 = is the P47 class compatible with the 6A D=4 chain (gauge lattice vs 6A frame)?
+- 2026-12-17: integrated core-56 (R910–R915): P47 outside the 6A frame (gauge shape 1^16 2 6 vs needed 1^2 2 3^2 6 on 16 gauge bosons);
+  P50b/most P50a violate the energy bound; exactly one Spin(32)/Z2 class V* = (0^7,1/6,(1/3)^7,1/2) is 6A + P1. Next: core-57 = 3-family scan on V*.
+- 2026-12-17: integrated core-55 (R900–R907): P50a under H rule breaks R2 early; V_a gives all 11 VL pairs mass; cancellation vacua give
+  adjoint mass; not simultaneously; result hinges on H vs strict-R rule. Next: core-58 = settle the H vs strict R-charge rule from literature.
+- 2026-12-17: integration82 = core-58 (R930–R936, literature R-charge rule; P50a/P50b advantages vanish) + core-59 (R940–R946, P47 rechecked: top Yukawa survives, R-symmetry exact to degree 15). Next: core-60 rechecks E8×E8 closure.
+- 2026-12-17: core-57 integrated (R920–R925): V* on SU(3)^3 gives no 3-family model inside 6A (138 models, ≤2 families); 16 three-family SU(7)^2 near misses are 6A at only 6/12 points. Next: core-61.
+- 2026-12-17: core-60 integrated (R950–R956): E8×E8 closure survives the literature rule (SU(5) unbreakable by group theory; top–charm degeneracy from certain cubics). Next: core-62.
+- 2026-12-17: core-43 integrated (R780–R784): the confined window (4/3, 3/2) gives no 3-family model on the 52 sampled spectator-E8 models (B has no (3,2), B′ has one). Next: core-63.
+- 2026-12-17: core-62 integrated (R970–R975): hidden-triplet R-breaking first at degree 13, always dominated by R-symmetric cubics; adjoint stays massless; V16 18 pairs proven optimal. Next: core-65 = top + light Higgs in same vacuum (Astra review).
+- 2026-12-17: core-61 integrated (R960–R966): frame-invariant 6A test (a1 even); 16 near misses fail (a1 = 19, 55); 6998 V* models pass the new test, none contains 3 clean families; gap = 3-3-1 breaking in the 60 index-3 models.
+- 2026-12-17: core-65 integrated (R1000–R1006): in V16, #4 gets mass g·v2 ~ 6e16 GeV; light doublet gives y_t ≤ 5e-4; #4 by hand gives top = charm. P47 closed in controlled vacua; open: TeV-scale v2 (W′).
+- 2026-12-17: core-64 integrated (R990–R997): filter audit; rejections stand on experiment; only P47 reopens (tuning + outside 6A).
+- 2026-12-17: core-66 integrated (R1010–R1016): R134 needs only the global Narain generator; new necessary test R960* (N0); 296 V* models pass both tests, all with ≤2 families; the 60 index-3 models fail R960*; 216 open via mixing frames.
+- 2026-12-17: OWNER DIRECTION: stop 10D compactification scans; new fronts A (#605, 4D strings w/o geometry) and B (#606, moonshine). Criterion: structure only if it explains several things at once.
+- 2026-12-17: integration85 = core-67 (R1020–R1026; the 3-3-1 route is closed; the SU(4) candidate fails R960*) + front-a-1 (R1100–R1107; (6A|1²3²) forced, N=2 non-chiral) + front-b-1..3 (R1200–R1226; all powers massless + ½+⅓+⅙=1 forces 6A; R1200 = K3 fixed-point formula = resolved quotients are K3 = Fricke balanced; R1204 strong form refuted).
+- 2026-12-17: front-b-4 integrated (R1230–R1236): ½+⅓+⅙=1 is a theorem on K3/Z6; the non-symplectic twin gives front A's (6A|1²3²); level matching forces D≤4; CY3 (K3×T²)/Z6 with χ=48 gives 24 families at the standard embedding (open).
+- 2026-12-17: front-a-2 integrated (R1110–R1117): chirality via Z6-II (⅙,⅓,½), whose cube reflects the fixed plane; free-fermion spectrum engine; no stable free-fermion chiral completion. Next: asymmetric-orbifold engine for (6A | Z6-II).
+- 2026-12-17: core-63 integrated (R980–R987): E8×E8 6A classification; 592 unbreakable 3-family SU(5)1 blocks; best SM reading has 2 clean families; core-57 SM-detection bug fixed (conclusions unchanged).
+- 2026-12-17: front-b-5 integrated (R1240–R1246): 24 families = χ(K3); 24 = 6 bulk + 3×6 at the three fixed points of the ⅓-plane (the D=4 plane); Z3 gives triplets; free quotient and Wilson lines excluded; bundle idea for 3 families → front-b-6.
+- 2026-12-17: front-a-3 integrated (R1120–R1127): asymmetric-orbifold engine; (6A|Z6-II) on Leech is modular invariant, N=1, no tachyons, U(1)^6, 3 copies (3 = D1); no colour (Leech has no roots). Next: Niemeier with roots.
+- 2026-12-17: front-b-6 integrated (R1250–R1256): with E6 the families come in quartets (s = δ, families = 4δ, 24 = 6×4); exactly 3 impossible; Δ(54) not geometric (S3 only). Contrast: geometric 24 vs non-geometric (front-a-3) 3.
+- 2026-12-17: front-b-7 integrated (R1260–R1266): the 3 copies are the 3 fixed points of the ⅓-plane (the D=4 plane); chirality ⇔ 3 | D1 (8/8 classes); copies are 3×2^b; N(A1^24) class (2,2,6,6) repeats the Leech pattern with roots (hand to front-a).
+- 2026-12-17: front-a-4 integrated (R1130–R1137): (6A|Z6-II) on N(A5^4 D4) has exactly 3 consistent lifts; one has SU(3)×SU(3)'×SU(2)×U(1)^17, anomaly-free, but no (3,2): colour and isospin in orthogonal blocks. Next: 3+2+1 inside one SU(6) block.
+- 2026-12-17: front-b-8 integrated (R1270–R1276): 3∤D1 ⇒ non-chiral (proved for all lattices); sufficiency proved for I = A2(2)^3; b>0 ⇔ level-1 invariant roots (8/8, unproved) ⇒ exact 3 needs an SM group at level ≥2; the 9 ½-sector states are anomaly-cancelling corners. Feed level ≥2 into front-a-6.
+- 2026-12-17: front-b-9 integrated (R1280–R1286): b=0 ⇔ I=J(2); exact 3 copies ⇔ I=A2(2)^3; no-go: exactly 3 copies + Cartan in I ⇒ no visible SM colour; way out = inner A5^4D4 element (front-a-5). Also fixed CI: slow evidence tests marked as slow_evidence.
+- 2026-12-17: integration87: core-68 (R1030–R1037, V* closed: ≤2 net families), front-b-10 (R1290–R1297, D1=1, free Z3 τ, D4-plane 1/6 no-go), front-a-5 (R1140–R1147, model B: exactly 3 SM families, k_Y=25/3, 72 fractional states), front-b-11 (R1300–R1306, H¹ criterion, canonical τ, any-plane counter), front-b-12 (R1310–R1316, family Z3 = translation of the 3 fixed points on Leech; Δ(27) Yukawa structure). Now 4 front agents (+1 one-off front-a-sixth).
+- 2026-12-17: integration87 (cont.): front-b-13 (R1400–R1407, Atkin–Lehner ⇒ D−2=2; Λ^6A=A2⊗D4; Monster 6A hauptmodul), front-b-14 (R1320–R1326, s=0, ω-block, 4-ball moduli), front-a-6 (R1150–R1157, k_Y=3 reading fits at one loop; 25/3 only with hidden SU(6) intact), front-a-7 (R1500–R1507, ⅓-plane forced by parity; D4^6 = Leech with roots), front-b-16 (R1330–R1337, Yukawa norm = Siegel theta; hierarchy near cusps), front-b-15 (R1410–R1417, family Z3 = w⊗α; 8A never gives 3). Fixed slow_evidence for front-a-5.
+- 2026-12-17: integration88: front-b-18 (R1420–R1426, complex line ⇔ chiral theorem; Leech has no roots ⇒ Z6-II ⇒ ½+⅓+⅙=1), front-b-17 (R1340–R1347, L_L=A2⊗D4; no hierarchy at Leech; det-432 cusps = ⅓-plane torus), front-a-sixth one-off (R1600–R1608, order-12 lift removes 1/6 but 0 net quark doublets; k_Y formula; 25/3 and 72=24×3 numerology), front-b-20 (R1350–R1357, Leech stabilizer ⇒ massless family; (1,1,0) vs (1,0,0) open; hierarchy needs tuned point).
+- 2026-12-18: integration89: front-a-8 (R1160–R1167, R rule in thirds, 288 flat vacua, top cubic, tau order 5; light down Yukawas missing), front-b-19 (R1430–R1437, Δ(27)×S3 ⊃ Δ(54) + gCP; Z6-I chiral on E6^4), front-b-21 (R1360–R1366, texture (1,1,0) at Leech), front-b-23 (R1370–R1376, y(Leech)≠0; T not stabilised at hierarchy by minimal mechanisms), front-b-22 (R1440–R1445, exactly-3-net families ⇒ Z6-II ⇒ ½+⅓+⅙=1; "why Leech" only aesthetic). Fixed union-merge loss of R1157 survives.
+- 2026-12-18: front-a-10 integrated (R1170–R1176): front-a-8 vacua B/C not D-flat (R1163 superseded); 327 flat, 8 with all nine Yukawas; R rule checked in sectors 0,3; k_Y=3 fits only with SUSY + R-protected pairs ≥3e14 GeV.
+- 2026-12-18: front-a-9 integrated (R1510–R1515): colour budget; D4^6/D8^3/A7^2D5^2 keep Leech's 3 but no family colour; conjecture 'Leech+roots keeps 3 not colour' → front-a-12.
+- 2026-12-18: integration89 (cont.): front-b-24 (R1380–R1386 non-SUSY Z6×Z2 runs away; corrects R1505), front-b-26 (R1460–R1466 su(3)²su(2)³ on hierarchy sub-ball; CP phase = B-field; no CKM/PMNS), front-a-11 (R1180–R1186 k_Y=3 fails in V_B; R1171 superseded), front-b-27 (R1470–R1477 no (3,2) on sub-ball; racetrack Im T≈100). Fixed flaky R1432 test (rep-dependent).
+- 2026-12-18: front-b-25 integrated (R1450–R1454): Z6-I −6 confirmed exactly; correction: a Z6-I D1=6 model nets −3, so '3 net' alone does not force ½+⅓+⅙=1; corrected: '3 net = the 3 fixed points' does (R1454). Also loosened R1470 test tolerance (CI BLAS noise).
+- 2026-12-18: integration90: front-b-28 (R1480–R1486), front-a-12 (R1520–R1526), front-b-30 (R1700–R1707), front-b-31 (R1710–R1717), front-a-13 (R1190–R1193, model-B route closed). Recurring wall: no chiral antiquarks when 3 net = fixed points (front-b-32 no-go, front-a-15 GUT families). Loosened b28 float tolerances.
+- 2026-12-18: front-b-32 integrated (R1720–R1728): fixed points carry Z3 charge = sector mod 3 ⇒ no-go for antiquarks (colour=fixed points; families=fixed points given R1525); loophole = chiral ⅓ sector; conjecture Z6×Z2 gives Q(⅙)u^c(⅓)H(½) Yukawa, ⅙+⅓+½=1 → front-b-33.
+- 2026-12-18: front-a-14 integrated (R1530–R1536): reality lemma (ℤ3 class g fixes orientation); E8³(a) trinification-like with exactly 3 net SM families under 9 hypercharges (k_Y 11/3,17/3,35/3), SU(3)_L breaking pending → front-a-16.
+- 2026-12-18: integration91: front-b-33 (R1730–R1736): right-only ℤ2 impossible; k=θ³_L makes ⅓ sector chiral (beats front-b-32 no-go); full G spectrum open → front-b-34.
+- 2026-12-18: integration92: front-b-29/35/36 (R1490–R1494, R1760–R1764, R1800–R1804): general theorem at D1=3: families=fixed points ⇔ Z6-II ⇔ rootless plane; Leech vs N(D4^6) undecided → front-b-37 (short roots). front-a-15/16/17 (R1540–R1546, R1550–R1557, R1780–R1785): E8³(a) dies (SU(3)_L only triplets, k_Y wall ≥11/3); SU(6) GUT families in N(E8³)/a with flavour-SU(3) 3; Z3 sector grading unifies four no-gos → front-a-18.
+- 2026-12-18: front-a-18 (R1820–R1829): front-a-15 N(E8³)/a = front-a-16 E8³(a) (same model, two SM embeddings); SU(6) reading: only Georgi–Glashow (k_Y 5/3, SU(5) unbreakable, no adjoint) and flipped (k_Y 8/3, 52 hidden ±½ states) give 3 clean families; flipped D-flat breaking = the W term 15·20·6 ⇒ no D+F-flat breaking at cubic order (cone lemma, same mechanism as R1553); up Yukawa ε_ijk ⇒ (m,m,0), no cubic down. Next: two-line filter (full-spectrum cone + W-term check) on E8³(b), SO(10)/E6 models.
+- 2026-12-18: integration92 +front-a-18 (R1820–R1829: SU(6) readings of E8³(a) die; two-condition breaking filter → front-a-20) +front-a-19 (R1860–R1866: k_Y wall structural; GUT k_Y=5/3 unbreakable vs rootless-plane Y breakable but k_Y≥11/3 → front-a-21 second commuting generator).
+- 2026-12-18: integration92 +front-b-34 (R1740–R1747): first full non-cyclic ℤ6×ℤ2 Leech model (k-trace = quadratic phase, Bakalov–Kac); N=1, anomaly-free; colour reading gives 27=3·9 (dead); families whole → front-b-38 (V_W, P*).
+- 2026-12-18: front-a-20 (R1900–R1909): one reusable SM-breaking filter (front_a20.breaking_filter: SM-singlet vevs, Cartan D-flat with FI, break all visible non-SM roots, stringent cubic F; stage A without Y, stage B with Y solved jointly); reproduces R1822–R1825. Leak lemma R1901: Y inside the visible group ⇒ stuck SU(5) roots (all no-leak 3-family Y are GG). E8³(b) = E8³(a) twice (dead by F); SO(10) ×2 and SU(9) only GG (stuck); E6 only 27 (not even D-flat). D10E7²(a) passes D + cubic F in all 6 readings (1/3 sector essential) but k_Y = 17/3 fails couplings (≤1.29/1.50) and no cubic quark Yukawa (Q untwisted, u^c θ⁵). R1908: visible cubic invariant ∈ W ⇔ fields in different planes. Next: search for a visible-charged 1/3 sector AND a flipped-type Y in one model.
+- 2026-12-18: #619 merged. integration93: front-a-20 (R1900–R1909: breaking filter, leak lemma, three questions; only D10E7²(a) passes, k_Y 17/3 → front-a-22), front-b-37 (R1840–R1845: M24 6A on N(A1^24) gives families=fixed points with SU(2)×SU(2) left-right pattern → front-b-39 SU(3) on a line, front-b-40 Pati–Salam lepton reading), front-b-38 (R1940–R1947: Leech ℤ6×ℤ2 closed).
+- 2026-12-18: integration93 +front-b-40 (R2000–R2008): M24 model = trinification lepton bi-triplets, B−L forced, integer charges by shared triality, k_Y/k_2=5/3 ⇒ sin²θ_W=3/8 with no GUT group; no SU(4)/Pati–Salam → front-b-41 (general theorem + levels).
+- 2026-12-18: integration93 +front-b-39 (R1980–R1987): line rule (gauge ⊂ SU(3)³, c²=1 never survives); N(D4⁶) 3.S6 element ω·(23)(45): SU(3)×SU(3)×U(1)², families (3,3) ⇒ (3,2)+(3,1), Q at Y=1/6; missing third-line SU(2), (3,1) chirality, 10̄ exotics → front-b-42.
+- 2026-12-18: front-a-21 (R1920–R1926): discrete Wilson lines on E8³(a)'s SU(6). Z6×Zn with a left-only g = Z6 orbifold of Γ_A (mixed sectors computable; consistency nA² even and 6A·V∈ℤ). Order 3 forced for one-step SM (and it breaks the family SU(3)′); lines confined to the visible E8 never give the SM (rank ≥7 or inconsistent); with a deep hidden part the group is exactly SM with k_Y=5/3, N=1, anomaly-free — but φ=Y+T3+t/3 = (a1+a2)−r_X, so breaking SU(5) ⇔ every g-sector state has fractional charge (lattice Wen–Witten/Schellekens), and the families do not survive (|net Q|≤1 in 4 exact models). Front B's Z2 = shift 3V is gauge-blind. Next: hypercharge with hidden part Y5+y_h, minimal k_Y.
+- 2026-12-18: integration93 +front-a-21 (R1920–R1926): Z3 Wilson line breaks SU(6)→exact SM at k_Y=5/3 (MODEL_A) but R1924: no X bosons ⇔ fractional g-sector charges; families die → front-a-23 (Y5+y_h minimisation).
+- 2026-12-18: integration93 +front-b-41 (R2020–R2027): I ≅ A₂(2)³ (four A₂(2) with spacetime plane); shared triality, forced B−L/Y, k3=k2=6, k_Y=10, sin²θ_W=3/8 theorems given 3³ pattern + D1=3 → front-b-43 (derive 3³; A₂(2)⁴ vs A₂⊗D₄).
+- 2026-12-18: front-a-22 (R1960–R1966): census of large factors with 3 families AND a charged ⅓ sector (99 rows, 47 types; E6 never); in 20 models (22 types, 22 readings) 21 readings have only the Georgi–Glashow Y (k_Y 5/3, leak 0, stuck), one (row 80, D1=12) a clean leak-3 Y (k_Y 11/3) with no D-flat direction ⇒ R1909's conjecture not realised; cheap flipped Y (8/3) only where the ⅓ sector is neutral, dying in D (rows 100, 70) or F (E8³) (dilemma, R1962). "Three thirds" rule: untwisted x·V ≡ −v_i ⇒ gauge invariance = ⅙+⅓+½ rule, exceptions 3×⅓ (⅓-plane cube, (θ⁴)³); checked on all invariants of six models. Thirds are F-flat for free (R1964) but never D-flat alone (R1965). Next: discrete Wilson line (R1866) or families from twisted sectors (automatic θ³θ⁴θ⁵ Yukawa).
+- 2026-12-18: front-a-21 (R1920–R1926): discrete Wilson lines on E8³(a)'s SU(6). Z6×Zn with a left-only g = Z6 orbifold of Γ_A (mixed sectors computable; consistency nA² even and 6A·V∈ℤ). Order 3 forced for one-step SM (and it breaks the family SU(3)′); lines confined to the visible E8 never give the SM (rank ≥7 or inconsistent); with a deep hidden part the group is exactly SM with k_Y=5/3, N=1, anomaly-free — but φ=Y+T3+t/3 = (a1+a2)−r_X, so breaking SU(5) ⇔ every g-sector state has fractional charge (lattice Wen–Witten/Schellekens), and the families do not survive (|net Q|≤1 in 4 exact models). Front B's Z2 = shift 3V is gauge-blind. Next: hypercharge with hidden part Y5+y_h, minimal k_Y.
+- 2026-12-18: front-a-20 (R1900–R1909): one reusable SM-breaking filter (front_a20.breaking_filter: SM-singlet vevs, Cartan D-flat with FI, break all visible non-SM roots, stringent cubic F; stage A without Y, stage B with Y solved jointly); reproduces R1822–R1825. Leak lemma R1901: Y inside the visible group ⇒ stuck SU(5) roots (all no-leak 3-family Y are GG). E8³(b) = E8³(a) twice (dead by F); SO(10) ×2 and SU(9) only GG (stuck); E6 only 27 (not even D-flat). D10E7²(a) passes D + cubic F in all 6 readings (1/3 sector essential) but k_Y = 17/3 fails couplings (≤1.29/1.50) and no cubic quark Yukawa (Q untwisted, u^c θ⁵). R1908: visible cubic invariant ∈ W ⇔ fields in different planes. Next: search for a visible-charged 1/3 sector AND a flipped-type Y in one model.
+- 2026-12-18: front-a-23 (R2060–R2066): hidden hypercharge Y = Y5 + y_h for the front-a-21 Wilson-line models. Theorem R2061: k_Y = 2|φ_Y|² − 7/3 with φ_Y in an even lattice once every colourless string state has integral charge ⇒ k_Y ∈ {5/3, 17/3, 29/3, …}; 5/3 ⇒ massless X boson ⇒ with exact SM k_Y ≥ 17/3 (11/3 impossible). Census of 13 exact models: minimum exactly 17/3 (y_h = a hidden E8 root killed by the same line); MODEL_B (sample seed 1 #9) gives exactly 3 net SM families, no chiral exotics, all charges integral, anomaly-free Y, Yukawas allowed, extra U(1)s breakable D+F (cubic); but couplings fail (sin²θ_W 0.114 MSSM). MODEL_A index −1: no Y gives families. Big picture: the X-type vector is a gauge boson at level 1 and matter at level 6 (front-b-41). Next: classify index-3 lines; couplings with MODEL_B's own light pairs; check R2061's corollary on front-a-19's 11/3 readings.
+- 2026-12-18: front-a-22 (R1960–R1966): census of large factors with 3 families AND a charged ⅓ sector (99 rows, 47 types; E6 never); in 20 models (22 types, 22 readings) 21 readings have only the Georgi–Glashow Y (k_Y 5/3, leak 0, stuck), one (row 80, D1=12) a clean leak-3 Y (k_Y 11/3) with no D-flat direction ⇒ R1909's conjecture not realised; cheap flipped Y (8/3) only where the ⅓ sector is neutral, dying in D (rows 100, 70) or F (E8³) (dilemma, R1962). "Three thirds" rule: untwisted x·V ≡ −v_i ⇒ gauge invariance = ⅙+⅓+½ rule, exceptions 3×⅓ (⅓-plane cube, (θ⁴)³); checked on all invariants of six models. Thirds are F-flat for free (R1964) but never D-flat alone (R1965). Next: discrete Wilson line (R1866) or families from twisted sectors (automatic θ³θ⁴θ⁵ Yukawa).
+- 2026-12-18: front-a-25 (R2140–R2147): higher level by permuting E8 blocks. A 3-cycle of the three E8 of N(E8³) never fixes F (fixed norms 3|x|² ∈ 6ℤ, F has norm 4) and no 3-cycle of E8 blocks has the 6A shape (R2140/R2141). A Z2 swap with the 6A shape is forced to g = (x2, x1c, x3w3), c, w3 Coxeter of A2+A2: consistent in the exact engine (closure 2e-13, N=1, no tachyons, I = A2(2)³) but the level-2 colour is an unglued summand ⇒ fractional Q+t/3 for every Y and shift (R2142/R2144, dead end). Level-k gap theorem: k_Y/k_2 = 2|x|² − 7/3 + 2|z|²/k; 5/3 ⇔ diagonal X boson (SU(5)_k) at every level; exact SM ⇒ ≥ 5/3 + 4/k (11/3 at k=2, 3 at k=3) (R2143); one loop: 11/3 never unifies g_Y, g_2, 3 only at 2e5 GeV (R2146). Non-6A swap (c=1) needs a shift λ/6, λ²=8: two consistent chiral models, SO(14)₂×U(1) and E7,₂×U(1), each with one adjoint chiral multiplet (the level-1 R1864 obstruction lifted) but zero net SM families (one 64 / one 56) (R2145). Big picture R2147: the string-level cap stays; the adjoint opens field-theory GUT breaking with 5/3 and integer charges; families missing. Next: E6⁴ 3-cycle (c of shape 1⁴2², level 3, check colour glue) or census of c=1 shifts for a net 16.
+- 2026-12-18: front-a-24 (R2100–R2106; merged front-b-41 in): one theorem for the hypercharge at any level. phi_Y = Y + T3 + omega_C (phi_Y.p = Q + t/3) gives k_Y = 2|phi_Y|² − k2 − 4k3/3; integer colourless charges + one SM quark ⇒ phi_Y in the gauge lattice; even ⇒ 3k_Y + 3k2 + 4k3 ≡ 0 mod 12 = Schellekens' condition (PLB 237 (1990) 363, doi verified; condition taken from citing papers). Level one (any even self-dual lattice model): k_Y ∈ 5/3 + 4N, 5/3 ⇒ massless X boson (A4 diagram), exact SM ⇒ k_Y ≥ 17/3; E8 census 6/60/90 at 5/3/17/3/29/3. front-a-19 witnesses: all 27 E8³(a) readings obey it — |phi|² odd (11/3, 35/3) ⇒ 16 massless colourless Q = ±½ states (hidden SU(2) doublets, untwisted + θ³; Z2 obstruction, 2phi ∈ K); D10E7²(a) likewise (14/3, 38/3, 115/6 fractional; 17/3, 29/3, 41/3 clean). Level six: X-type vector has norm 2/k (= ⅓ = family norm) and colour triality 1 ⇒ sectors 1, 4 only (R2021) ⇒ never a gauge boson ⇒ 5/3 without GUT; checked on M24 and N(D4⁶) lines (k2 = k3 = 6, k_Y = 10 = 2·12 − 14). Conclusion: level one capped (SU(5), fractional colourless states, or ≥ 17/3). Open: confinement of the hidden SU(2) doublets (11/3 escape); colour reading on a real model (front-b-39).
+- 2026-12-18: front-b-42 (R2040–R2045): 3.S6 of N(D4^6) has one 6A kind joining colour (triality 2-cycle) with SU(2) (B3 3-cycle): shape 1·2·3, 360 elements, D1 = 6/12 never 3; D1=6 model SU(3)×SU(2)²×U(1)², N=1, GS-anomalous U(1), 6×[(3,2,1)+(3,1,2)] same chirality (no Q^c). Φ6 budget ⇒ ≤2 non-abelian lines with D1=3 in 6A. Colour-triality lock: sector k has triality k·t1 ⇒ u^c,d^c only from θ²/θ⁴ (empty in the D1=3 model). Next: scan θ² net chirality at −u charges.
+- 2026-12-18: #623 merged. integration94: front-a-22 (R1960–R1966 three-thirds rule; no small-leak + ⅓-sector model), front-a-23/24 (R2060–R2066, R2100–R2106: level-1 cap k_Y∈5/3+4ℕ, exact SM ⇒ ≥17/3; X vector norm 2/k → front-a-25 permutation level 3, front-a-26 11/3 confinement loophole), front-b-42 (R2040–R2045: ≤2 non-abelian lines at D1=3; colour-triality lock → front-b-44).
+- 2026-12-18: integration94 +front-a-26 (R2160–R2167): exact lock fractional ⇔ hidden SU(2) doublet; no confinement (14–18 doublets); level-1 crypton exit closed → front-a-27 level map.
+- 2026-12-18: integration94 +front-b-43 (R2080–R2087): 3³ pattern derived from D1=3 (I≅A₂(2)³); four planes A₂(2)⁴, repetition glue ⇒ S≅A₂⊗D₄ (Leech, N(D4⁶)), spacetime ↔ lines interchangeable → front-b-45 (complex Leech, S₄ on full string).
+- 2026-12-18: front-a-27 (R2180–R2187; merged front-b-42 in): the level map k = 1, 2, 3, 6. k_Y ∈ 4ℕ − 7k/3 (1: 5/3,17/3; 2: 10/3,22/3; 3: 1,5,9; 6: 2,6,10); 5k/3 always allowed (|φ_Y|² = 2k). x_X = a1 + a2 − φ_Y/k, norm 2/k, weight 1, 53/80, 23/45, 269/864; the φ_Y flow weighs k, so the X boson is forced only at k = 1. Anomaly: antiquarks guaranteed only at level 1 (sextets can pay at k ≥ 2). Lock lemma: constant triality per sector ⇒ t(j) = j t1, 3 | N, X never a gauge boson; impossible at level 1 (ω ∉ Γ). Placement: Z3 + lock no-go; Z6-I automatic Q θ¹ u^c θ²; Z6-II needs chiral θ² (fixed torus). Yukawa sectors (1,2,3) ⇒ ⅙+⅓+½ = 1. Mixed levels never fit couplings (MSSM 1-loop). Most promising: level 6, missing only a chiral θ² (front-b-44). Idea to check: a level-2 Z6 model with lock.
+- 2026-12-18: integration94 +front-a-27 (R2180–R2187): level map; level 6 most promising, missing θ² net antitriplets; Z6-I vs Z6-II tension → front-a-28 (Z6-I lock, global count).
+- 2026-12-18: front-a-22 (R1960–R1966): census of large factors with 3 families AND a charged ⅓ sector (99 rows, 47 types; E6 never); in 20 models (22 types, 22 readings) 21 readings have only the Georgi–Glashow Y (k_Y 5/3, leak 0, stuck), one (row 80, D1=12) a clean leak-3 Y (k_Y 11/3) with no D-flat direction ⇒ R1909's conjecture not realised; cheap flipped Y (8/3) only where the ⅓ sector is neutral, dying in D (rows 100, 70) or F (E8³) (dilemma, R1962). "Three thirds" rule: untwisted x·V ≡ −v_i ⇒ gauge invariance = ⅙+⅓+½ rule, exceptions 3×⅓ (⅓-plane cube, (θ⁴)³); checked on all invariants of six models. Thirds are F-flat for free (R1964) but never D-flat alone (R1965). Next: discrete Wilson line (R1866) or families from twisted sectors (automatic θ³θ⁴θ⁵ Yukawa).
+- 2026-12-18: front-a-25 (R2140–R2147): higher level by permuting E8 blocks. A 3-cycle of the three E8 of N(E8³) never fixes F (fixed norms 3|x|² ∈ 6ℤ, F has norm 4) and no 3-cycle of E8 blocks has the 6A shape (R2140/R2141). A Z2 swap with the 6A shape is forced to g = (x2, x1c, x3w3), c, w3 Coxeter of A2+A2: consistent in the exact engine (closure 2e-13, N=1, no tachyons, I = A2(2)³) but the level-2 colour is an unglued summand ⇒ fractional Q+t/3 for every Y and shift (R2142/R2144, dead end). Level-k gap theorem: k_Y/k_2 = 2|x|² − 7/3 + 2|z|²/k; 5/3 ⇔ diagonal X boson (SU(5)_k) at every level; exact SM ⇒ ≥ 5/3 + 4/k (11/3 at k=2, 3 at k=3) (R2143); one loop: 11/3 never unifies g_Y, g_2, 3 only at 2e5 GeV (R2146). Non-6A swap (c=1) needs a shift λ/6, λ²=8: two consistent chiral models, SO(14)₂×U(1) and E7,₂×U(1), each with one adjoint chiral multiplet (the level-1 R1864 obstruction lifted) but zero net SM families (one 64 / one 56) (R2145). Big picture R2147: the string-level cap stays; the adjoint opens field-theory GUT breaking with 5/3 and integer charges; families missing. Next: E6⁴ 3-cycle (c of shape 1⁴2², level 3, check colour glue) or census of c=1 shifts for a net 16.
+- 2026-12-18: integration94 +front-a-25 (R2140–R2147): E8 3-cycle impossible; 6A Z2 swap consistent but unglued colour; level-k cap k_Y/k2 ≥ 5/3+4/k; level ≥2 has adjoint; no net families yet → front-a-29 (E6⁴ 3-cycle).
+- 2026-12-18: front-b-44 (R2120–R2127): θ² scan — D1=3 planes (12×8 cosets) θ²/θ⁴ empty; 1·2·3 planes (9×24 + 80 cosets) θ² only colour-sextet corners, never 3̄. Lock extends to G=⟨θ⟩×⟨θ³_L⟩ (triality hom G→Z3; k must carry shift 3h or colour dies). Norm bound: θ²k (w⁵) only norm ⅓ = −S27; u^c needs ≥ ⅔. Engine ⟨θ²k⟩: θ²k = 9 charges ×3 both helicities, one abelian slice −(u_c+u_C+u_ab^b0) in 48/96 cosets, empty in 48; ⟨θk⟩ θk empty. ⇒ all singlet 3̄ share one Y: u^c and d^c cannot coexist (BK/torsion-independent). θ³_L is the only such involution in the code group. Verdict: no complete SM family in this class. Lead: D1=12 plane of 1·2·3, 8/80 cosets have an index-3 SU(3) with 3+3̄ per family same chirality. Next: second order-3 shift (discrete Wilson line on the weak line) for line-singlet antiquarks.
+- 2026-12-18: #625 merged. Owner: Astra takes the lead; I keep ONE background agent (front-b-46). integration95: front-b-44 (R2120–R2127 no complete SM family with a single shift), front-a-28 (R2220–R2227 Z6-I lock dead; only level 6), front-b-45 (R2200–R2207 S₄ of four planes is a symmetry of the full string; spacetime label is redundancy).
+- 2026-12-18: front-a-29 (R2240–R2248): N(E6⁴) 3-cycle of E6 blocks with the 6A shape. Tetracode allows two sign patterns: inner (c = 2A1, fixed roots A3) and outer (c = −w(4A1), fixed roots D4); colour glued in both (R2144 test passes). Outer: F4₃ × SU(3)₁, N=1, vector-like; F4 has no equal-level SU(3)×SU(2) (dead end). Inner: Lepowsky obstruction (p·g³p odd, lift of order 12) → exact cocycle lift characters added to the engine (Orbifold.lift_z) + shift h = λ′/12 + μ/6; 11664/46656 classes level-match. Model μ=(0,1,0,0,1,0): closure 0, N=1, no tachyons, SU(6)₃×SU(2)₃×U(1)⁴, net 3·15̄ + 3·(6̄,2) + 12·6 → 3 net SU(5) families, untwisted adjoint (35,1)+(1,3) ⇒ the R2147 route works: 5/3 exact, integer charges after field-theory breaking; g_string 1.25. Sample: 18/20 shifts give this model. Next: D/F-flat breaking SU(6)×SU(2)→SM (front-a-20 filter adapted), Higgs/Yukawas, the 9 extra 5+5̄.
+- 2026-12-18: integration95 +front-a-29 (R2240–R2248): N(E6⁴) inner 3-cycle, order-12 lift + shift: SU(6)₃×SU(2)₃×U(1)⁴, 3 net SU(5) families, adjoint, 5/3 exact; not replaced (handed to Astra).

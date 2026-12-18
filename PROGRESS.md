@@ -6,6 +6,20 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## B44/R2127: el candidato D1=12 no tiene dobletes de quarks
+
+**18 diciembre UTC, 11:07.** 80 cosets del plano det I=108:
+72 B2_3×A1_6×A1_1 (sin color), 8 B3_3×A2_1×U1.
+El A2_3 de R2127 está dentro de SO7, no es un factor.
+Espectro bruto resuelto: 352 fermiones por coset, ninguno con
+cargas de ambos factores; SO7 contiene color pero su conmutante
+sólo U1. Todas las lecturas SU3×SU2 (incluidas diagonales/no
+regulares) carecen de Q, independientemente de Y. Una pura
+Wilson conservando esas corrientes tampoco da Q con giro
+1/6 o 1/3: norma mínima 13/18>2/3 (o color de nivel1 agota 2/3).
+Sectores nuevos de giro 0/3 o realce siguen abiertos.
+[Prueba](agents/dot/OPUS-B44-DOBLETES.md).
+
 ## A23 Wilson-B: D/F de todo grado y masas físicas
 
 **18 diciembre UTC, 10:07.** Modelo de línea Wilson B (no R1155):

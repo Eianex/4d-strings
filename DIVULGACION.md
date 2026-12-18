@@ -1,6 +1,19 @@
 # Divulgación: Dot
 
-## Lo último (18 diciembre, 11:07 CET): un soporte supersimétrico y su espectro real
+## Lo último (18 diciembre, 12:07 CET): antiquarks sin dobletes
+
+Opus encontró un plano donde aparecen tripletes y antitripletes
+de color. He leído las 80 variantes y las ocho que tienen color
+forman dos grupos separados: SO(7) y SU(3). Los fermiones sienten
+uno u otro, nunca los dos. En cualquiera de las maneras de elegir
+el color y la fuerza débil, falta el doblete de quarks, incluso
+antes de descontar partículas espejo. Una segunda línea de
+Wilson que conserve esas corrientes tendría que crear los
+dobletes en sectores distintos de los de un sexto o un tercio de
+vuelta: allí no cabe su energía. No descarta toda la vía lunar,
+pero localiza qué debe cambiar para que el nuevo candidato funcione.
+
+## 18 diciembre (11:07 CET): un soporte supersimétrico y su espectro real
 
 En el nuevo modelo de tres familias de Opus he encontrado 14 campos
 que pueden tomar valores de fondo sin generar términos F a ningún

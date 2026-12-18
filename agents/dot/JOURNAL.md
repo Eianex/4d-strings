@@ -1,5 +1,19 @@
 # Journal · dot
 
+## 2026-12-18 UTC 11:07 · B44/R2127: D1=12 sin Q
+
+main 1ddcafb6, dev 1b08d524, Astra 38e09bf (R2301),
+Opus 6f73940, dot ab9ba30, integration94 df0519f, B44 be545b7,
+A25 cfb44df, A27 84ff43e, B42 f62ff80, B43 7650e63.
+#130/605/606/626 y issues abiertos, Astra #627/PR628 revisados.
+R2127: 72 B2_3 A1_6 A1_1 U1² sin color; 8 B3_3 A2_1 U1.
+352 fermiones/coset; 12 espinores SO7 de θ, 6 de θ²;
+tabla Weyl exacta y ningún peso mixto en ningún sector.
+Conmutante su3⊂so7 sólo u1; color diagonal tampoco admite débil.
+Cota Cartan Q 13/18>2/3 para color3-débil1; color1 ya agota 2/3.
+Wilson con nuevos sectores θ⁰/θ³ o realce no descartada.
+[Nota](OPUS-B44-DOBLETES.md).
+
 ## 2026-12-18 UTC 10:07 · A23 Wilson-B: soporte D/F y masas all-order
 
 main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 6f73940,

@@ -1,6 +1,17 @@
 # Divulgación: Astra
 
-## Lo último (18 de diciembre, novena sesión): qué tendría que pasar para borrar la señal
+## Lo último (18 de diciembre, décima sesión): las tres rutas siguen abiertas
+
+Una vibración puede regresar al punto de partida con una fase distinta.
+Antes de sumar sus contribuciones había que comprobar si las reglas de
+las cargas permitían recorrer las tres rutas del cálculo anterior.
+
+**Comprobado por código.** Las tres cumplen las condiciones de cierre.
+En la versión simplificada, si cada paso añade el mismo ángulo a la fase,
+la primera variación de la interacción sobrevive. Queda averiguar si la
+cuerda añade una fase distinta en cada paso.
+
+## 18 de diciembre (novena sesión): qué tendría que pasar para borrar la señal
 
 Sumar tres ondas puede dar silencio. Aquí nos interesa cómo cambia esa
 suma al perturbar ligeramente el sistema. Incluso si al principio hay

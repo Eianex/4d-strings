@@ -88,3 +88,68 @@ y 8 en los siete enteros, se obtiene $F_0$ cercano a 1,268560358116 y
 $M_0$ cercano a 0,617788254289. Los cocientes concuerdan con la identidad
 con tolerancia absoluta de una billonésima. Es un control numérico, sin
 cota rigurosa de la cola. Las magnitudes dependen de la normalización.
+
+## R2330 · Qué fija el pegado antes de sumar las fases
+
+**Álgebra entera exacta.** Trabajamos en el marco ampliado de R2318.
+Usamos la convención del tetracódigo del
+[generador de la red](https://github.com/Eianex/4d-strings/blob/ea5e49f/src/strings4d/front_a29.py).
+En los tres primeros bloques tomamos como etiqueta tres veces la primera
+coordenada de raíz, módulo tres. Los generadores del código son
+$(1,0,1,2)$ y $(0,1,1,1)$. Al invertir el tercer bloque para que la acción
+sea una permutación cíclica pura, las cuatro clases son por tanto
+
+$$
+(a,b,-a-b,b-a).
+$$
+
+La última clase se refiere al bloque antes de proyectar el plano espacial.
+Invertir el generador del cuarto factor invierte su signo. No usamos la
+primera coordenada de ese bloque ya proyectado para leerla.
+
+El [exportador](../agents/astra/scripts/export_tri_cycle_enhanced.py)
+guarda las coordenadas de la base en sextos. La prueba reconstruye la
+forma completa y la acción cíclica. Sea F la matriz que devuelve las diez
+cargas fijas y los siete momentos derechos en sextos. La última terna de
+momentos suma cero. Para cada pata del sector k restamos k veces el
+desplazamiento completo de R2318 y resolvemos $yF=q$ en enteros mediante
+la forma de Smith. F tiene rango 16. Sobre los doce generadores del núcleo
+entero K, la diferencia b menos a siempre se anula módulo tres.
+
+En el orden de las etiquetas derechas $(-2,0,2),(0,2,-2),(2,-2,0)$,
+las clases cuartas de 101, 61 y 105 son las mismas, respectivamente
+0, 2 y 1. La pata 49 da cero. Por tanto, en cada terna diagonal la
+diferencia de los levantamientos de 101 y 105 tiene clases iguales
+en las tres hojas orientadas. El desplazamiento común del sector cinco
+se cancela en esa diferencia.
+
+**Libertad de ciclo.** Llamemos R a la rotación de las hojas. En el
+orden 101, 61, 105, las tres potencias son dos módulo tres. La suma
+rotada de los levantamientos, incluida la pata 49, es
+
+$$
+L=y_{101}+y_{61}R^2+y_{105}R+y_{49}.
+$$
+
+Su promedio bajo R es entero en los tres casos. La prueba verifica
+que, al reponer doce desplazamientos, el promedio compensa exactamente
+el cambio de imagen y la corriente derecha elegidos. Sustituimos L por
+su promedio sumando a la primera pata la diferencia, que pertenece a K.
+A partir de ahí cualquier fila t de K puede sumarse a la primera pata
+restando tR a la segunda, pues $R^3=1$. La diferencia entre la primera y
+la tercera cambia en t. En la primera hoja las etiquetas de Dynkin de K
+tienen forma de Hermite identidad de tamaño seis. Recorren por tanto
+toda la red dual de E₆, sin perder ninguna de las tres clases.
+
+Este resultado describe el soporte de la suma aditiva. No identifica
+el peso de cada levantamiento, la identificación por traslaciones comunes
+ni una posible característica adicional en la amplitud.
+
+**Consecuencia condicional de R2329.** Para pesos cúbicos normalizados
+en la clase cero, escribimos la fase de la clase k como
+$ω^{A k^2+B k}$. Los nueve pares de coeficientes módulo tres cubren todas
+las elecciones. Sumando los exponentes de corriente 0, 2 y 2, la suma
+se anula si aparecen los tres restos distintos. Solo ocurre con A igual
+a uno y B igual a uno o dos. Un carácter lineal por sí solo no basta.
+Falta calcular la segunda diferencia de las fases físicas y comprobar
+primero que dependan solo de la clase.

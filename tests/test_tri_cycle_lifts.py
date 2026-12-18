@@ -1,0 +1,86 @@
+"""R2330. Integral lifts, no choice of vertex cocycles."""
+import json
+from pathlib import Path
+
+import sympy as sp
+from sympy.matrices.normalforms import hermite_normal_form, smith_normal_decomp
+
+from strings4d.niemeier_e6 import E6_CARTAN, LEFT_FORM
+
+
+def load(name):
+    return json.loads((Path(__file__).parent / "data" / f"tri_cycle_{name}.json").read_text())
+
+
+def test_cycle_lifts():
+    raw = load("lattice")
+    g, a, b, h, r = (sp.Matrix(raw[k][1])/raw[k][0]
+                     for k in ("gram", "action", "fixed", "shift", "right"))
+    m = sp.Matrix(load("coords"))/6
+    second = m[:, 24:26]*sp.Matrix([[1, -1, 0], [0, 1, -1]])
+    assert r == m[:, 26:]*sp.Matrix([[1, -1, 0, 0], [0, 1, -1, 0],
+                                    [0, 0, 1, -1], [0, 0, 1, 1]])
+    assert m[:, :24]*LEFT_FORM*m[:, :24].T-r*r.T-second*second.T == g
+    right = r.row_join(second)
+    proj = -right*right.T*g.inv()
+    rot = a*(sp.eye(28)-proj)+proj
+    assert rot**3 == sp.eye(28) and all(t.is_Integer for t in rot)
+    assert rot*m[:, :6] == -m[:, 12:18] and rot*m[:, 6:12] == m[:, :6]
+    assert rot*m[:, 12:18] == -m[:, 6:12]
+    classes = 3*m[:, [0, 6, 12]]
+    assert all(t.is_Integer for t in classes)
+    assert (classes[:, 0]+classes[:, 1]-classes[:, 2]) % 3 == sp.zeros(28, 1)
+    fourth = classes[:, 1]-classes[:, 0]
+    f = (g*b.T).row_join(right)*6
+    assert rot*f == f
+    d, u, v = smith_normal_decomp(f, domain=sp.ZZ)
+    assert d.rank() == 16
+    kernel = u[16:, :]
+    assert kernel*f == sp.zeros(12, 17)
+    assert (kernel*fourth) % 3 == sp.zeros(12, 1)
+    # First-sheet Dynkin labels generate the entire integral weight lattice.
+    weights = m[:, :6]*E6_CARTAN
+    assert all(t.is_Integer for t in weights)
+    assert hermite_normal_form(sp.Matrix((kernel*weights).T.tolist())) == sp.eye(6)
+    assert kernel+(-kernel*rot)*rot**2 == sp.zeros(12, 28)
+    shift = (h*g*b.T*6).row_join(sp.Matrix([[0, 1, 2, 3, 2, 0, -2]]))
+    base, enhanced = load("boost"), load("enhanced")
+
+    def lifts(index):
+        for row in sorted(enhanced):
+            if row[:4] != base[index][:4]:
+                continue
+            target = sp.Matrix([row[1]+row[-1]])-row[0]*shift
+            w = target*v
+            y = sp.Matrix([[w[i]/d[i, i] for i in range(16)]]).row_join(sp.zeros(1, 12))*u
+            assert y*f == target and all(t.is_Integer for t in y)
+            yield y
+
+    neutral, = lifts(49)
+    assert (neutral*fourth)[0] % 3 == 0
+    triples = list(zip(*(lifts(j) for j in (101, 61, 105)), strict=True))
+    assert len(triples) == 3
+    for i, triple in enumerate(triples):
+        assert [(y*fourth)[0] % 3 for y in triple] == [(-i) % 3]*3
+        first, middle, last = triple
+        # The compensator includes the picture root, the current and twelve shifts.
+        total = first+middle*rot**2+last*rot+neutral
+        fixed = total*(sp.eye(28)+rot+rot**2)/3
+        assert all(t.is_Integer for t in fixed)
+        family = [[-6, 0, 6], [0, 6, -6], [6, -6, 0]][i]
+        assert fixed*f+12*shift == sp.Matrix([[0]*10+[0, 0, -6, 6]+family])
+        correction = fixed-total
+        assert correction*f == sp.zeros(1, 17)
+        assert first+correction+middle*rot**2+last*rot+neutral == fixed
+
+
+def test_quadratic_glue_phases():
+    # R2329 current weights (1, omega^2, omega^2).
+    zeros = []
+    for quadratic in range(3):
+        for linear in range(3):
+            powers = [(quadratic*k*k+linear*k+offset) % 3
+                      for k, offset in enumerate((0, 2, 2))]
+            if sorted(powers) == [0, 1, 2]:
+                zeros.append((quadratic, linear))
+    assert zeros == [(1, 1), (1, 2)]

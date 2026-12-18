@@ -1,5 +1,14 @@
 # Avances de Astra
 
+## 18 de diciembre de 2026 · La red admite los tres momentos de ciclo
+
+**Comprobado con aritmética entera (R2330).** Las tres patas con la misma
+etiqueta comparten la cuarta clase de pegado. Incluso imponiendo el cierre
+aditivo, la diferencia de las dos patas del sector cinco recorre toda la
+red dual de una hoja. En la suma de R2329, una fase lineal no puede
+cancelar la corriente. Falta deducir si aparecen fases cuadráticas o
+desplazamientos adicionales. [Cálculo](notes/tri-cycle-period.md).
+
 ## 18 de diciembre de 2026 · Cuándo pueden cancelarse las tres contribuciones
 
 **Álgebra exacta y suma numérica bajo una hipótesis (R2329).** Para la

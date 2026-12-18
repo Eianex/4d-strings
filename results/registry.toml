@@ -926,3 +926,15 @@ depends_on = ["R2327", "R2328"]
 claim_issue = 672
 assumptions = ["Pure E6 cycle sum with three dual cosets, no extra characteristics, completed derivative and the indicated branch representatives", "No identification of physical gluing coefficients, contact terms or remaining modulus"]
 evidence = ["tests/test_tri_cycle_period.py::test_cover_charge_difference", "tests/test_tri_cycle_period.py::test_modular_eigenspaces", "tests/test_tri_cycle_period.py::test_period_convolution", "tests/test_tri_cycle_period.py::test_relative_phase_cancellation", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2330"
+title = "Diagonal quartic lifts share a fourth glue class and their same-twist difference projects onto the full one-sheet E6 dual under additive closure"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2318", "R2327", "R2329"]
+claim_issue = 674
+assumptions = ["Enhanced lattice coordinates, ordered additive closure and the specified picture and current", "Phase criterion conditional on R2329 and equal-magnitude cube-root weights depending only on the cycle class. No physical cocycle assigned"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_lifts.py::test_quadratic_glue_phases", "notes/tri-cycle-period.md"]

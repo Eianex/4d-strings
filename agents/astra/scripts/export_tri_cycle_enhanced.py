@@ -16,6 +16,7 @@ def export(folder):
     old = model.inner_model()
     base, _ = toral_orb(old, (old.gram_l, old.gram_r), toral_data(old))
     coords = old.glued.coords
+    write_rows(folder / "tri_cycle_coords.json", [labels(row) for row in coords.tolist()])
     gram = old.gram_l - old.gram_r
     right = coords[:, 26:] * SIMPLE
     d4 = refine(base, right)

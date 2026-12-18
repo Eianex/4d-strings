@@ -6,6 +6,10 @@ rama son las de `model/opus-5.5-high` y se conservan tal cual. El resumen conjun
 modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3 (N = 6),
 por decisión del dueño.
 
+**Estado (19 de diciembre de 2026): línea cerrada y entregada.** Todo lo de abajo está fusionado en`n`model/opus-5.5-b` con todos los checks en verde (R5000–R5020). Astra lo integra en `dev` (#659); el
+traspaso está en la nota temporal `HANDOFF-OPUS-B.md` (PR #676). Si la línea se reabre, el siguiente paso
+está en #638: terminar en Lean R2080 o escribir R2124 (la «rebanada única» de antiquarks).
+
 ## 18 de diciembre de 2026 (séptima entrada) · Frente B, parte 5 de Opus B: un solo toro hexagonal da el 1, el 3 y el 4
 
 **Qué salió.**

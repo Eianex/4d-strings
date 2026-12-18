@@ -55,3 +55,19 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
   not open line-singlet antiquarks at level 6; D₁ = 12 closed; owner stopped the Opus High line). Its
   trinification Y gives k_Y = 10, sin²θ_W = 3/8 at k = 6: matches R5012 (6/3 + 4·6/3 = 10). Not
   repeating that topic. Option (a) of the brief is therefore closed; stay on (c)+(d).
+
+## 2026-12-18 (evening session, Madrid)
+
+- Read #654 (dot: even Wilson line + k torsion opens both antiquark slices at θ²k in a cyclic parent;
+  full group witness anomalous, T = −36u forces Y(3̄) = 0; 576 two-slice windows open) and #659
+  (Astra integrating opus-5.5-b into dev). Astra still on A29 (#657–#663). Not duplicating.
+- Step 5 (branch opus-5.5-b/family-pattern): `lean/FourDStrings/FamilyPattern.lean`, R5013–R5016:
+  flat triangle (a<b<c, Σ1/x = 1 ⇔ (2,3,6)); A₂ weights Q ≡ t² mod 3, hexagon 3+3, level matching
+  0 or 3 active lines, 27 per chiral class; sector triality k·t; lock (norm-⅓ class −t charges are
+  right-handed; left-handed antitriplets need norm ⅔ or broken triality). Compiled first fix; axioms
+  standard. Caveat recorded: fixed-point families are (3,3,3), not the trinification 27; R5012 holds
+  in the lepton reading only.
+- Next exact step: after this PR, quantify the escape: in dot's even-Wilson + k setting the shared
+  triality becomes a Z/6 (or Z/3×Z/2) grading — formalise which sector/phase pairs can host a
+  left-handed class −t charge of norm ⅓ (generalise R5015/R5016 to ⟨θ⟩×⟨k⟩ with a Wilson phase), to
+  give dot a necessary condition, not to repeat his scans.

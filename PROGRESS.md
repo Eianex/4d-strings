@@ -6,6 +6,39 @@ rama son las de `model/opus-5.5-high` y se conservan tal cual. El resumen conjun
 modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3 (N = 6),
 por decisión del dueño.
 
+## 18 de diciembre de 2026 (sexta entrada) · Frente B, parte 4 de Opus B: el mismo ℤ/3 da las 3 familias y prohíbe los antiquarks
+
+**La idea.** Las familias de los puntos fijos se cuentan con un «número módulo 3» por recta (la
+trialidad). Esa misma trialidad es la que distingue un triplete de color de un antitriplete. La
+pregunta era si el problema principal del frente B (no salen antiquarks u^c y d^c) es un accidente de
+los modelos o una consecuencia de la misma estructura que da las 3 familias.
+
+**Qué salió.**
+- **R5013.** ½ + ⅓ + ⅙ = 1 es la condición de que el triángulo con ángulos de 90°, 60° y 30° sea plano.
+  Con tres órdenes distintos, (2, 3, 6) es la única solución de 1/a + 1/b + 1/c = 1: es el triángulo de
+  simetría de la red hexagonal. *Comprobado en Lean.*
+- **R5014.** El patrón 3³: cada recta tiene seis cargas mínimas (un hexágono), tres de cada trialidad no
+  nula; el ajuste de niveles solo admite clases con 0 o 3 rectas activas, y cada clase quiral lleva
+  exactamente 3 · 3 · 3 = 27 cargas de familia. *Comprobado en Lean (la red de las fuerzas, A₂(2)³, se
+  toma de la rama original, papel + código).*
+- **R5015–R5016, el candado.** En el sector que gira k sextos, las cargas tienen trialidad k veces la
+  de las familias. Juntando eso con la escalera de normas y la fórmula del índice: **ninguna carga de
+  norma ⅓ con la trialidad de un antitriplete es zurda**. Un antiquark tiene que tener carga de norma ⅔
+  (el sector que gira un tercio) o hace falta algo que rompa la trialidad compartida. *Comprobado en
+  Lean (las entradas físicas, de la rama original).*
+
+**Qué significa.** El éxito (3 familias) y el fallo (sin antiquarks) tienen la misma raíz: el ℤ/3 de
+la red hexagonal. Eso dice exactamente qué tiene que hacer cualquier salida: romper ese ℤ/3 sin perder
+la cuenta de 3. Es lo que dot está probando con líneas de Wilson de orden 2 (#654). *Argumento físico
+sobre piezas comprobadas.*
+
+**Precisión sobre la quinta entrada.** Las familias de los puntos fijos tienen la forma (3, 3, 3) bajo
+las tres rectas, no la del 27 completo de la trinificación. La cuenta del 5/3 (R5012) sigue valiendo
+porque solo usa las rectas izquierda y derecha (el bloque de leptones, que es el que dan los modelos);
+los bloques con quarks y antiquarks son justo los que el candado no deja salir.
+
+**Registro:** R5013–R5016.
+
 ## 18 de diciembre de 2026 (quinta entrada) · Frente B, parte 3 de Opus B: el 5/3 es «democracia de niveles»
 
 **La idea.** El 5/3 es la razón entre el peso de la hipercarga y el de la fuerza débil que hace que las

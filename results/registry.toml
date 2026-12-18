@@ -12702,3 +12702,89 @@ date = "2026-12-18"
 depends_on = ["R1783", "R1782", "R1553", "R1531", "R1720", "R1724", "R1725", "R1727", "R1784"]
 assumptions = ["physical reading of code results; why the 1/3 sector of the E8 blocks is empty is not proven"]
 evidence = ["notes/front-a-17.md"]
+
+[[result]]
+id = "R1860"
+title = "Front A-19 split of the hypercharge in the product readings (paper proof, numerical checks): when colour and SU(2)_L sit in two A2 factors of a 3A2-twisted E block and Q is the untwisted tri-fundamental (3, 3bar, 3_F) (E8^3(a), D10E7^2(a)), the weight of Q has norm 2 = 3 x 2/3, so its rootless projection vanishes and Y(Q) = 1/6 comes from the weak SU(3) alone; this fixes 2|y_W|^2 = 1/3 and k_Y = 1/3 + 2|y_U|^2 + 2|y_H|^2 (U: the rootless plane, H: other non-abelian factors). Checked on all 3-family anomaly-free hypercharges of E8^3(a) (three readings, y_H = 0) and D10E7^2(a)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1552", "R1782", "R1784"]
+assumptions = ["one chiral lift per element", "massless charged states have |p|^2 = 2 in the shift frame (as in front_a9)"]
+evidence = ["tests/test_front_a19.py::test_r1860_split_e8a", "tests/test_front_a19.py::test_r1860_split_d10", "notes/front-a-19.md"]
+slow_evidence = ["tests/test_front_a19.py::test_r1860_split_d10"]
+
+[[result]]
+id = "R1861"
+title = "Front A-19 Cauchy-Schwarz bounds: every SM field needs |y_U|^2 >= c_U^2 / |p_U|^2 (c_U its hypercharge minus the weak piece), so k_Y >= 1/3 + 2 c_U^2 / |p_U|^2. The 1/6-sector SM fields of E8^3(a) are bifundamentals with rootless norm 2 - 2/3 - 2/3 = 2/3; u^c alone gives k_Y >= 5/3 (the SU(5) value is a floor for product readings). Three copies of one type with |q_i - q_j|^2 = Delta and charges (-2/3, 1/3, 1/3) give k_Y >= 1/3 + 8/(3 Delta): 29/15 for Delta = 5/3 (R1556), 5/3 only if Delta = 2"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1860", "R1556"]
+assumptions = ["one chiral lift; the reading (colour, W) = (1, 2) of the front_a16 factor order"]
+evidence = ["tests/test_front_a19.py::test_r1861_field_norms_and_bounds", "notes/front-a-19.md"]
+
+[[result]]
+id = "R1862"
+title = "Front A-19 the family Gram of N(E8^3)(a): the rootless projections of the 1/6-sector states are 3 types (colour antitriplets q_i, W-triplets l_i, F-triplets f_i) x 3 copies, all of norm 2/3, same-type product -1/6, q_i, l_i, f_i mutually orthogonal, and q_i.l_{i+d} = (0, 1/2, -1/6)_d: a Z3-circulant Gram with sum q = sum l. The six vectors q_i, l_i alone reproduce the nine anomaly-free 3-family hypercharges of the exhaustive search, with the closed form k_Y = 1/3 + (8/3)(lam + Re(mu w^-d))/(lam^2 - |mu|^2), lam = 5/6, mu = w/2 - w^2/6, d the offset between the u^c and e^c copies: 17/3, 35/3, 11/3 for d = 0, 1, 2. 11/3 is the minimum because the most opposite placement the lattice offers has q.l = -1/6 instead of the aligned -2/3"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1861", "R1552", "R1556"]
+assumptions = ["one chiral lift; the origin of the cyclic symmetry of the copies is not proven (conjecture: the Z3 sector grading of R1783)"]
+evidence = ["tests/test_front_a19.py::test_r1862_circulant_gram_reproduces_the_nine", "notes/front-a-19.md"]
+
+[[result]]
+id = "R1863"
+title = "Front A-19 GUT-like readings evade the wall: with colour (two adjacent simple roots of an A_n factor) and SU(2) (any orthogonal root) both inside the SU(6) of N(E8^3)(a) (12 readings) or N(E8^3)(b) (24), there are exactly three net SM families, a single anomaly-free 3-family hypercharge, k_Y = 5/3 with y entirely inside SU(6) (Y = Y_5 of SU(5) in SU(6)), and every net state on the SM charge lattice. No mixed readings (colour in SU(6), SU(2) elsewhere) give 3 families; E8^3(a)'s product readings keep minimum 11/3"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1860", "R1781"]
+assumptions = ["one chiral lift; shift-frame net spectrum; the SU(6) families are those of front-a-15 (R1542, on branch opus-5.5-high/front-a-15, not in this registry)", "SU(6) unbroken in the string vacuum: see R1864"]
+evidence = ["tests/test_front_a19.py::test_r1863_su6_readings", "notes/front-a-19.md"]
+
+[[result]]
+id = "R1864"
+title = "Front A-19 level-one obstruction for the GUT readings (paper proof, checked by enumeration): in Lambda^k 6 (the only SU(6) representations at level one), every weight vector that is a singlet of SU(3)_C x SU(2)_L and neutral under Y = Y_5 + a X is SU(5)-invariant, for any a. So no vev that keeps the Standard Model breaks SU(5) in SU(6); with R1554 (no lift breaks SU(6)) the k_Y = 5/3 readings of R1863 need a second generator (a discrete Wilson line commuting with theta): a new model"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1863", "R1554"]
+assumptions = ["level-one matter only (no adjoints), as in all models of the project; literature: Font, Ibanez, Quevedo, Nucl. Phys. B345 (1990) 389 (from memory)"]
+evidence = ["tests/test_front_a19.py::test_r1864_level_one_cannot_break_su5", "notes/front-a-19.md"]
+
+[[result]]
+id = "R1865"
+title = "Front A-19 honest running statement: sin^2 theta_W(M_s) = 1/(1 + k_Y) = 3/14 for k_Y = 11/3, already below the measured 0.231, and SM-like running lowers it further. At one loop (core-64 LP) k_Y = 11/3 needs thresholds |delta| of about 6 (MSSM + own D, L, E pairs; the models are N = 1 so superpartners are their own), 14 (MSSM), 19 (SM + own pairs), 26 (SM) in alpha^-1 units; with superpartners ONE vector-like Q pair plus two D and one L pairs fits it with |delta| <= 1 (k_Y up to 4.34), 17/3 needs two Q pairs. Neither E8^3(a) nor D10E7^2(a) has any vector-like quark doublet (exact engine: the only coloured W-doublets are the 9 untwisted Q). So 11/3 is excluded with the models' own light spectrum and |delta| < 6, not in general"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1784", "R1555", "R991", "R1553"]
+assumptions = ["one loop with the core-64 assumptions (masses of extra states free in [2 TeV, M_s], alpha_string <= 1/4, M_s = 5.27e17 g_s GeV); the size of the actual string thresholds is not computed (no untwisted moduli, R1553, so no large-modulus enhancement is evident)", "the SU(3)_W, family and hidden groups are assumed broken or decoupled at M_s"]
+evidence = ["tests/test_front_a19.py::test_r1865_tree_and_one_loop_sin2", "tests/test_front_a19.py::test_r1865_what_fits_11_3", "tests/test_front_a19.py::test_r1865_no_vector_like_quark_doublets", "tests/test_front_a19.py::test_r1865_threshold_table", "notes/front-a-19.md"]
+slow_evidence = ["tests/test_front_a19.py::test_r1865_no_vector_like_quark_doublets", "tests/test_front_a19.py::test_r1865_threshold_table"]
+
+[[result]]
+id = "R1866"
+title = "Front A-19 big picture: one object, where the hypercharge vector y lives, explains the k_Y wall. In the roots of one simple factor (SU(5) in SU(6)): k_Y = 5/3 and three exact families, but the factor cannot be broken to the SM at level one (R1864) nor by a lift (R1554). In the rootless plane (product readings): the weak SU(3) can be broken (R1782), but the twisted SM fields are short there (norm 2/3) and the family copies misaligned (circulant Gram), so k_Y >= 5/3 whenever u^c is a 1/6-sector bifundamental, and 11/3 (E8^3(a)) or 14/3 (D10E7^2(a)) in practice (R1861, R1862). The two obstructions are complementary; the classical way out is a Wilson line that breaks SU(6) while keeping Y in its roots"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1860", "R1861", "R1862", "R1863", "R1864", "R1865", "R1782", "R1554"]
+assumptions = ["physical reading of code results; the Wilson-line model is not built"]
+evidence = ["notes/front-a-19.md"]

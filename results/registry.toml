@@ -13817,3 +13817,90 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R1980", "R1981", "R1982", "R1983", "R1984", "R1985", "R1986"]
 evidence = ["notes/front-b-39.md"]
+[[result]]
+id = "R1920"
+title = "Front A-21 order of the Wilson line: an element of SU(6) commuting with SU(3)_C x SU(2)_L x U(1)_Y5 of adjoint order 2 has two eigenvalues, so it breaks SU(6) at most to SU(5) x U(1), SU(4) x SU(2) x U(1) or SU(3) x SU(3) x U(1), never to the SM; order 3 with phases (0, 1/3, 2/3) gives SU(3) x SU(2) x U(1)^2. Within the A5 root lattice / 3 that pattern is impossible (3x + 2y + z = 0 forces z = y mod 3), and in E8 > SU(6) x SU(3)' x SU(2) the needed A5 class 2 is glued to SU(3)' class 1, so the line also breaks the family SU(3)' (to SU(2)' x U(1)). In E8^3(a): 54 of the 6560 classes of E8_1/3, and none of E8_1/2, break by projection to exactly SU(3)_C x SU(2)_L x SU(2)' x U(1)^4 with Y5 commuting"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1863", "R1864"]
+assumptions = ["inner (shift) Wilson lines; outer automorphisms of SU(6) not considered", "Y = Y5 kept inside SU(6) (k_Y = 5/3)"]
+evidence = ["tests/test_front_a21.py::test_r1920_order_two_has_two_blocks_only", "tests/test_front_a21.py::test_r1920_z3_breaking_also_breaks_the_family_su3", "notes/front-a-21.md"]
+
+[[result]]
+id = "R1921"
+title = "Front A-21 engine for the mixed sectors: a second generator g = exp(2 pi i A.p_L) acting only on the left commutes with theta (identity on the left in the shift frame) and the Z6 x Zn orbifold equals the cyclic Z6 orbifold of Gamma_A = {lam + m A : A.lam + m A^2/2 in Z} (even self-dual iff n A^2 even), so the exact SL(2, Z) engine of front-a-3 computes every mixed sector theta^k g^m. Consistency: n A^2 even and 6 A.V integral (representative-independent); the textbook gcd(6, n) A.V in Z depends on the representative and is not the right test. Exact engine: 3 lines with 6A.V not integral rejected (non-integral projections), 11 with 6A.V integral accepted (N = 1, no tachyons, closure < 1e-14), one of them with 2A.V = -5/3. Discrete torsion = V -> V + tau, tau in Gamma, A.tau = j/n. If A lies in a unimodular summand (the visible E8), Gamma_A is isometric to Gamma and the line is just another shift of the same cyclic model"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1554"]
+assumptions = ["g acts only on the left (no right-moving action, N = 1 untouched)", "consistency read from the exact engine's closure and integrality checks on 14 lines, plus the order-6 argument"]
+evidence = ["tests/test_front_a21.py::test_r1921_gamma_a_is_even_self_dual", "tests/test_front_a21.py::test_r1921_consistency_rule_is_class_invariant", "tests/test_front_a21.py::test_r1921_exact_engine_confirms_the_rule", "notes/front-a-21.md"]
+slow_evidence = ["tests/test_front_a21.py::test_r1921_exact_engine_confirms_the_rule"]
+
+[[result]]
+id = "R1922"
+title = "Front A-21 census of Wilson lines confined to the visible E8 of E8^3(a) (every class of E8_1/n with n A^2 even, every torsion): the consistent ones leave a block group of rank >= 7, SU(6) x SU(3), SU(7) x SU(2), SO(12) x SU(2), E6 or E7 (the A-coset adds roots); none gives SU(3) x SU(2) x U(1)_Y5. The 36 (class, torsion) of order 3 that would give the SM have 6A.V not integral. The order-2 Pati-Salam line A = (-1/2, -1/2, -1/2, 1, 1, -1/2) is consistent but enlarges the block to SU(7) x SU(2)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1920", "R1921"]
+assumptions = ["one chiral lift (a = (4,1,2,4,5,2)); block group from the norm-2 vectors of E8_A with V.x integral (checked against the exact engine on 4 lines)"]
+evidence = ["tests/test_front_a21.py::test_r1922_z2_lines_confined_to_e8_1", "tests/test_front_a21.py::test_r1922_z3_lines_confined_to_e8_1", "notes/front-a-21.md"]
+slow_evidence = ["tests/test_front_a21.py::test_r1922_z3_lines_confined_to_e8_1"]
+
+[[result]]
+id = "R1923"
+title = "Front A-21 a Z3 Wilson line with a long hidden component (A_r in a deep class of K_rest/3, so the A-coset adds no root touching the visible block) gives exactly SU(3)_C x SU(2)_L x U(1)_Y5 with k_Y = 5/3: 915 of 54 x 40 random (class, hidden part) samples, the most symmetric with SU(3)^4 x SU(2)^4 x U(1)^6. Showcase MODEL_A (|A|^2 = 8/3, visible SU(6) coefficients (1,1,1,4,-5,-2)/9): exact engine closure 3e-15, N = 1, no tachyons, cubic anomalies zero, one anomalous U(1) with universal Green-Schwarz ratios. Short hidden parts glue colour to hidden roots (SU(4), SU(5), SU(6)' across blocks)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1920", "R1921", "R1922"]
+assumptions = ["one chiral lift; hidden parts sampled at random (seed 1), not classified"]
+evidence = ["tests/test_front_a21.py::test_r1923_showcase_line_gives_exactly_the_sm", "tests/test_front_a21.py::test_r1923_exact_model", "notes/front-a-21.md"]
+slow_evidence = ["tests/test_front_a21.py::test_r1923_exact_model"]
+
+[[result]]
+id = "R1924"
+title = "Front A-21 charge-quantisation theorem for Wilson lines: the charge vector phi = y5 + b/2 + (a1 + 2 a2)/3 (phi.p = Q + t/3) equals (a1 + a2) - r_X with r_X the (3, 2, -5/6) leptoquark root of SU(5), so phi.A = -r_X.A mod 1 for every A respecting colour. Breaking SU(5) to the SM by the line (r_X.A not integral) is the same as phi.A not integral, and since phi is a lattice vector every state of the g-twisted cosets (m != 0) has fractional Q + t/3 (+-1/3 for order 3, 1/2 for order 2), whatever the order and the hidden part. Checked on all 31 + 242 classes of E8_1/2 and E8_1/3 commuting with SU(3) x SU(2). Lattice form of the Wen-Witten / Schellekens charge-quantisation results"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1921"]
+assumptions = ["Y = Y5 (k_Y = 5/3); a hypercharge with hidden components (k_Y > 5/3) can re-integralise the g-twisted charges and is not covered", "the theorem says the cosets are fractional, not that their states are massless"]
+evidence = ["tests/test_front_a21.py::test_r1924_charge_vector_is_minus_the_leptoquark_mod_colour", "tests/test_front_a21.py::test_r1924_breaking_su5_means_fractional_charge", "notes/front-a-21.md"]
+
+[[result]]
+id = "R1925"
+title = "Front A-21 the three families do not survive the Wilson line: in 4 exact Z6 x Z3 models with the exact SM group and k_Y = 5/3 (3 torsions of one class, one other class) the integrally charged chiral part has |net Q| <= 1 and there are massless chiral colourless states with fractional charge ((1,2)_{1/6}: Q = 2/3, -1/3; (1,1)_{1/3}). Argument: the integral states are the g-projection of the old spectrum, where Q and u^c of one 10 get phases differing by exp(2 pi i r_X.A) != 1 and the broken SU(3)' splits the family triplet 2 + 1; the pieces that would complete them live in the fractional g-cosets (R1924)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1923", "R1924", "R1542"]
+assumptions = ["4 models, not a classification; the general statement is the heuristic argument", "net counts with Y = Y5"]
+evidence = ["tests/test_front_a21.py::test_r1923_exact_model", "notes/front-a-21.md"]
+slow_evidence = ["tests/test_front_a21.py::test_r1923_exact_model"]
+
+[[result]]
+id = "R1926"
+title = "Front A-21 big picture: the front-a-19 dichotomy becomes a trichotomy: Y in an unbroken simple factor (k_Y = 5/3, 3 families, no level-one breaking, R1864); Y in the rootless plane (breakable, k_Y wall 11/3, R1862); Y in a factor broken by a Wilson line (exact SM group, k_Y = 5/3, but fractional charges in the g-sectors and broken families, R1924-R1925). Order 3 is forced for a one-step breaking; the fractional charge is exactly 1/n. Front B's Z2 (theta^3 on the left, front-b-33) is the shift A = 3V, gauge-blind (3V.r integral on every unbroken root) and charge-safe (phi.3V integral): it cannot be the line that breaks SU(6). Next: a hypercharge Y5 + y_h with a hidden part fixing the g-sector charges, and its minimal k_Y"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1866", "R1920", "R1921", "R1922", "R1923", "R1924", "R1925"]
+assumptions = ["physical reading of the results above; the hidden-hypercharge exit is not computed"]
+evidence = ["tests/test_front_a21.py::test_r1926_front_b_z2_is_gauge_blind", "notes/front-a-21.md"]

@@ -12598,3 +12598,62 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R1730", "R1731", "R1732", "R1733", "R1734", "R1735"]
 evidence = ["notes/front-b-33.md"]
+[[result]]
+id = "R1490"
+title = "Front B-29 (the last rooted plane, answers R1454): Z6-II on a spacetime plane with roots never has D_1 = 3 in a level-matched model, for any rank-24 even unimodular N and any isometry with the 6A frame shape (not only Weyl elements). The only rooted planes are A2 (right lattice E6) and A1 + <6> (right lattice A1 + A5, theta_R = Coxeter(A5) x (-1)): the rank-6 root systems with Z6-II elements are E6, A1 + A5, A2 + D4. D_1^2 det I = 15552 and det N^w = 1296 / D_L^2 with D_L^2 = [N_w : (1 - w) N] an integer. A1 + <6>: D_1 = 12 D_L / i, i = |image of N^w in Z2 x Z6 under x -> (x.r mod 2, x.s mod 6)|, so D_1 = 3 needs i = 4 D_L (i in {4, 12}), which glues r/2; level matching of the 1/6 sector needs x'^2 = x^2 - (3 a^2 + b^2)/6 in Z/3 for x' in I*, i.e. a = b mod 2, and no shift repairs it (6h in I), so i | 6 and D_1 in {12, 6, 4, 2} D_L. A2: D_1 = 6 D_L / i with i | 3. Weyl census check: 1707 6A-shaped products on the 22 Niemeier lattices with roots (A5^4 D4 excluded), 1229 plane types A1 + <6> with D_1 = 3 (D_L = 1, i = 4 or D_L = 3, i = 12), none level matched; explicit N(A12^2) plane with i = 4: Gamma even unimodular and preserved, NSV (D_1, D_2, D_3) = (3, 3, 1), spin quantisation of the 1/6 sector fails. Hence D_1 = 3 with Z6-II iff D_1 = 3 with a rootless plane (with R1441)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1441", "R1416", "R1452", "R1505"]
+assumptions = ["order-6 lift (H1) and level matching of the g-sector as in front_b19 / leech_plane.spin_quantised (Vafa, Narain-Sarmadi-Vafa)", "gluing lemma R1416/R1441: theta_R lies in W(R_M) with R_M of full rank 6", "census part: Weyl elements only, per-component representatives (A_n, D_n by signed cycle type; E_n as front_b22, E7/E8 partly sampled), one plane kept per (i, level matched) and product"]
+slow_evidence = ["tests/test_front_b29.py::test_r1490_full_a1_six_census"]
+evidence = ["tests/test_front_b29.py::test_r1490_d1_three_needs_i_divisible_by_four", "tests/test_front_b29.py::test_r1490_small_lattices_no_level_matched_d1_three", "tests/test_front_b29.py::test_r1490_full_a1_six_census", "tests/test_front_b29.py::test_r1490_only_three_right_lattices_and_two_rooted_planes", "tests/test_front_b29.py::test_r1490_a12_planes_and_d1_formula", "tests/test_front_b29.py::test_r1490_d1_three_plane_is_not_level_matched", "tests/test_front_b29.py::test_r1490_census_summary", "scripts/front_b29_a1_six_census.py", "notes/front-b-29.md"]
+
+[[result]]
+id = "R1491"
+title = "Front B-29: Z6-II on the rooted plane K = A1 + <6> exists and nets D_1: in N(D16E8) with w = (D16 [3,3,2,2,2,2,1,1], E8 class with (Phi1, Phi2, Phi3, Phi6) multiplicities (0, 0, 2, 2)), det N^w = 144 (D_L = 3) and a plane with i = 6, the model glued to (A1 + A5)(-1) is consistent (Gamma even unimodular and preserved, H1, spin quantisation in sectors 1, 2, 3), (D_1, D_2, D_3) = (6, 9, 4), 24 chiral shift cosets; in the first the exact engine (modular closure 2e-13) gives (0) 0, (1, 5) +6, (2, 4) 0, (3) 0, net +6 for each of 15 family charges, one anomalous U(1) of universal Green-Schwarz form (Tr Q / alpha = 12). Third plane type, after A2(2) (R1451) and A2 (R1452), where Z6-II nets exactly D_1 with no cancellation between sectors. Consistent D_1 = 2 models of the same lattice have no chiral coset"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1490", "R1450", "R1451", "R1452", "R1120"]
+assumptions = ["one chiral coset computed", "E8 block taken from front_b22's seeded representatives (stored in tests/data/front_b29_d16e8_model.json)"]
+evidence = ["tests/test_front_b29.py::test_r1491_consistent_z6ii_model_on_a1_six", "tests/test_front_b29.py::test_r1491_z6ii_on_a1_six_nets_d1_from_the_engine", "notes/front-b-29.md"]
+
+[[result]]
+id = "R1492"
+title = "Front B-29 (completes R1453): the complete Z6-I census of front-b-22 (233 consistent models: E6^4 24/144/24/12 with D_1 = 3/6/12/36, D10E7^2 4/4/18/3 with D_1 = 2/3/6/18). Exact engine on one chiral coset of each: (0) and (3) never carry family charge, (1, 5) gives D_1, (2, 4) gives 0, -9, -18 or -54; nets -6 (28), -3 (56), +6 (95), -12 (11), +12 (24), +18 (1), -36 (2), +36 (12), D_1 = 2: no chiral coset (4). Fast theta^2 counter (front_b22.net_chirality_theta2, validated by the engine on the same coset in 218 of 218 comparable models and on both coset types of element VIII) on every chiral coset of 222 models (21520 cosets; the 11 other D_1 = 36 models, 2160 cosets each, skipped: 36 - 9k is never +-3): net = D_1 - 9k always; per coset -6: 224, +6: 11824, -3: 576 (72 of the 144 E6^4 D_1 = 6 models, 8 of their 80 cosets), -12: 112, +12: 5184, +18: 1200, -36: 240, +36: 2160. Net +3 never occurs (no D_1 = 12 coset has 12 - 9)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1442", "R1450", "R1453", "R1120"]
+assumptions = ["Weyl census scope of R1442 (E7 classes partly sampled)", "fast counter: theta^2 trivial on its own level-matched sector, checked against the engine as stated"]
+evidence = ["tests/test_front_b29.py::test_r1492_viii_cosets_by_the_fast_counter", "tests/test_front_b29.py::test_r1492_engine_agrees_with_the_fast_counter", "tests/test_front_b29.py::test_r1492_census_summary", "scripts/front_b29_z6i_census.py", "notes/front-b-29.md"]
+
+[[result]]
+id = "R1493"
+title = "Front B-29 (answers 'are the three net families the three fixed points in Z6-I?'): no. In the whole Z6-I census a net of absolute value 3 arises only as 6 - 9 = -3: 6 left-handed states at the fixed points of the 1/6 sector against 9 right-handed states of the same charge in the theta^2 sector, i.e. 3 net families living in the theta^2 sector (opposite chirality to the 1/6 sector) plus 6 vector-like pairs. In Z6-II with D_1 = 3 (Leech, N(D4^6)) each family charge has exactly 3 chiral states, one per fixed point of the 1/3 plane, and no other sector carries it. So 'three net families' and 'the three families are the three fixed points' are physically different statements; only the second selects Z6-II"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1492", "R1451", "R1453"]
+assumptions = ["the 6 vector-like pairs are counted as states; whether they become massive is not computed"]
+evidence = ["tests/test_front_b29.py::test_r1492_census_summary", "tests/test_front_b29.py::test_r1492_engine_agrees_with_the_fast_counter", "notes/front-b-29.md"]
+
+[[result]]
+id = "R1494"
+title = "Front B-29 final sentence (supersedes R1454): D = 4 picks the 6A shape; chirality needs a 1/3-rotated plane with its 3 fixed points; if the three net families are exactly those three fixed points (D_1 = 3 = net, no mirror partners in other sectors), the right twist is Z6-II, with 1/2 + 1/3 + 1/6 = 1, and the spacetime plane is rootless; Leech is the lattice where every 6A plane is rootless. New: for D_1 = 3, 'the twist has a 1/2' and 'the plane has no roots' are the same condition (R1441 + R1490, general). Weakest link: 'Z6-I with D_1 = 3 never nets 3' is a Weyl-census result (R1450, R1492), not a theorem; 'why Leech rather than another lattice with a rootless plane (N(D4^6))' remains aesthetic"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1401", "R1505", "R1421", "R1450", "R1490", "R1441", "R1451", "R1452", "R1491", "R1492", "R1493"]
+evidence = ["notes/front-b-29.md"]

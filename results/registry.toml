@@ -13526,3 +13526,99 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R1841", "R1842", "R1843", "R1844", "R1803"]
 evidence = ["notes/front-b-37.md"]
+[[result]]
+id = "R1940"
+title = "Front B-38: the Z6 x Z2 model G = <theta> x <theta^3_L> of front-b-34 is consistent at the enhanced points V_W and P* of the Wilson-line ball B^4. k fixes v and theta v (so the right 1/3-plane) at both points; the Bakalov-Kac data (refinements EPS1, EPS3 and the constants (c1, c3) = (omega, 1), (-omega, -1)) are moduli-independent: the orbit support tests of (theta, k) (48 pairs) and (theta^3, k) (6 pairs) leave 0 states outside with closure 1.2e-13 and 1.8e-14, and all twelve sectors project to non-negative integers for both torsions at both points"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1740", "R1741", "R1742", "R1710"]
+evidence = ["tests/test_front_b38.py::test_r1940_k_fixes_vw_and_pstar", "tests/test_front_b38.py::test_r1940_phases_are_moduli_independent_slow", "scripts/front_b38_report.py", "notes/front-b-38.md"]
+slow_evidence = ["tests/test_front_b38.py::test_r1940_phases_are_moduli_independent_slow"]
+
+[[result]]
+id = "R1941"
+title = "Front B-38 (V_W, torsion +): massless spectrum (left = helicity -1/2, L/R/charges): untwisted 42/42/7 with 22 vectors, theta 51/0/17, theta k 30/0/10, theta^2 6/12/6, theta^2 k 12/6/6, theta^3 13/13/14, theta^3 k 42/42/23, k 22/22/7 (no vectors). The gauge algebra is su(3)_F + su(3)_W + u(1)^6 as for <theta> (k removes no root; charged weights = the su(3)_W hexagon, norm 2/3). U(1)^6 cubic and linear anomalies vanish. su(3)_F: the 10 untwisted root fermions at phase 2/3 (the colour 10 of R1711) survive k while the 2 + 2 D4_W ones (phases 5/6, 1/2) are projected, so the 27 fixed-point triplets (17 + 10) are still balanced by the untwisted 10bar"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1940", "R1711", "R1743"]
+assumptions = ["the identification of the untwisted 10 with the phase-2/3 root states is R1701/R1711"]
+evidence = ["tests/test_front_b38.py::test_r1941_vw_spectrum_torsion_plus_slow", "scripts/front_b38_report.py", "notes/front-b-38.md"]
+slow_evidence = ["tests/test_front_b38.py::test_r1941_vw_spectrum_torsion_plus_slow"]
+
+[[result]]
+id = "R1942"
+title = "Front B-38 (P*, torsion +): k relocates roots into the k-twisted sector. The untwisted sector of G keeps 22 vectors (18 neutral, 4 charged); the k-twisted sector has 8 massless vectors carrying exactly the other 8 charged I-weights (norm 2/3); together they equal, charge by charge, the 30 vectors of <theta> at P*. U(1)^6 anomalies vanish. theta^3 85/85/34 and theta^3 k 82/82/33 (L/R/charges); the 1/6 and 1/3 sectors are as at the base point"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1940", "R1704"]
+evidence = ["tests/test_front_b38.py::test_r1942_pstar_k_relocates_roots_slow", "scripts/front_b38_report.py", "notes/front-b-38.md"]
+slow_evidence = ["tests/test_front_b38.py::test_r1942_pstar_k_relocates_roots_slow"]
+
+[[result]]
+id = "R1943"
+title = "Front B-38 (families = the 3 fixed points, torsion +): the 17 theta and 10 theta k charges are disjoint and together are exactly the 27 theta charges of <theta>, each with multiplicity 3 (= 3 families). At V_W, per family: theta has 3 su(3)_W antitriplet triangles + 8 singlets, theta k 10 singlets. At P*: theta alone has no triangle, theta + theta k has 3 (joined by the k-twisted vectors), 18 pairs. With all charged vectors of each point, no sector at either point has a (3,2) weight pattern, and the left-handed 1/3 states (theta^2, theta^4, theta^2 k, theta^4 k) form no triangle (V_W: no pair either; P*: 6 isolated pairs): no quark doublet and no chiral (3bar, 1) antiquark from the 1/3 sector"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1941", "R1942", "R1473", "R1714"]
+assumptions = ["the pattern test is necessary only: absence excludes the representation (R1473); multiplets read from I-charge shifts by root I-weights (R1714)"]
+evidence = ["tests/test_front_b38.py::test_patterns_detect_a_toy_quark_doublet", "tests/test_front_b38.py::test_r1943_no_quark_doublet_no_antitriplet_slow", "scripts/front_b38_report.py", "notes/front-b-38.md"]
+slow_evidence = ["tests/test_front_b38.py::test_r1943_no_quark_doublet_no_antitriplet_slow"]
+
+[[result]]
+id = "R1944"
+title = "Front B-38 (torsion - at the points): integral at V_W and P*; the k-twisted sector carries 12 massless vectors (V_W: 6 neutral + 6 with the su(3)_W hexagon weights, duplicating them; P*: 8 neutral + 4 duplicating the 4 untwisted charged weights), 34 vectors in all. The U(1)^6 anomaly keeps the Green-Schwarz form of one anomalous U(1) with kappa = 1/4 (as R1745). The 1/6 charges (10 in theta, contained in the 13 of theta k) and the 1/3 charges form no triangle and no (3,2) pattern"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1940", "R1745"]
+evidence = ["tests/test_front_b38.py::test_r1944_torsion_minus_at_the_points_slow", "scripts/front_b38_report.py", "notes/front-b-38.md"]
+slow_evidence = ["tests/test_front_b38.py::test_r1944_torsion_minus_at_the_points_slow"]
+
+[[result]]
+id = "R1945"
+title = "Front B-38 (Yukawa 1/6 + 1/3 + 1/2 = 1 at the points): with left-handed Q, u^c and scalar H and U(1)^6 conservation (as R1746) the channels per triple (theta.theta^2.theta^3, theta.theta^2k.theta^3k, thetak.theta^2.theta^3k, thetak.theta^2k.theta^3) are (0, 8, 6, 4) = 18 at V_W and (12, 22, 6, 14) = 54 at P* (42 at the base point); torsion -: 24 at both. At V_W no Q in an su(3)_W triangle couples as a whole triangle to one u^c (0 of 6): no su(3)_W-invariant Q u^c H with Q a W-triplet"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1746", "R1943"]
+evidence = ["tests/test_front_b38.py::test_r1945_yukawa_at_the_points_slow", "scripts/front_b38_report.py", "notes/front-b-38.md"]
+slow_evidence = ["tests/test_front_b38.py::test_r1945_yukawa_at_the_points_slow"]
+
+[[result]]
+id = "R1946"
+title = "Front B-38 (why neither point works): with families = fixed points, a family-replicated (3,2) needs family-blind (class-0) roots acting on the 1/6 charges and forming su(3) + su(2). The short-root bound (a root of charge c maps a family charge to another only if c^2 <= 4/3) is not the obstruction here: every charged root at V_W and P* has c^2 = 2/3. The obstruction is the root content: the class-0 algebra is su(3)_W at V_W and abelian at P* (R1704), class-0 charged weights come in full hexagons in the B^2 scan, and k = theta^3_L, which fixes L_omega, leaves the charged root weights of <theta> unchanged (kept, or relocated to the k-twisted sector with the same charge, torsion +) while the 1/6 charges stay the same 27. So the 1/6 multiplet structure of G equals that of <theta>, and R1481 (no family-replicated doublet on B^4) carries over"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1943", "R1942", "R1704", "R1481"]
+assumptions = ["'same charged root weights as <theta>' is computed at V_W and P* only; on the rest of B^4 it is a physical argument (k fixes L_omega)", "the short-root bound is front-b-36 R1803 (not on this branch)"]
+evidence = ["notes/front-b-38.md"]
+
+[[result]]
+id = "R1947"
+title = "Front B-38 verdict: <theta> x <theta^3_L> on Leech is consistent at V_W and P* (both torsions), but under 'families = fixed points' it gives no (3,2), no chiral antiquark from the 1/3 sector and no su(3)_W-invariant Q u^c H. With R1747 (colour = fixed points: 27 net triplets) both readings of the fixed-point 3 are closed on Leech for any Z2 fixing L_omega: dead end for the Standard Model on the Leech Z6 x Z2 line. Most promising next step: leave Leech for a rootless-plane (D_1 = 3, Z6-II) lattice with class-0 roots of c^2 < 4/3 forming su(3) + su(2), the case R1803 leaves open"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1946", "R1747", "R1944", "R1945"]
+evidence = ["notes/front-b-38.md"]

@@ -1,6 +1,14 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, trigésima séptima entrada): el mapa de niveles señala el nivel 6
+## Lo último (18 de diciembre, trigésima octava entrada): subir de nivel desbloquea la ruptura de la gran unificación
+
+A nivel 1 había dos problemas. El peso de la hipercarga no podía bajar de 17/3, y no existía la partícula «adjunta» (de 24 componentes en SU(5)) que rompe la gran unificación. Hemos probado a subir de nivel intercambiando bloques idénticos de la red: un intercambio de dos bloques da fuerzas a nivel 2.
+
+**Lo que mejora.** A nivel 2 la partícula adjunta sí existe, así que una gran unificación podría romperse como en los libros de texto, conservando el peso 5/3 y las cargas enteras. *Confianza: comprobado con código.*
+
+**Lo que no sale todavía.** Los modelos de este tipo que hemos podido construir son consistentes pero no tienen familias netas. Además, el que tiene exactamente la forma de nuestra simetría de orden 6 deja el color «suelto», y eso produce cargas fraccionarias. El siguiente intento es nivel 3, con un ciclo de tres bloques de tipo E6.
+
+## 18 de diciembre (trigésima séptima entrada): el mapa de niveles señala el nivel 6
 
 En cuerdas, cada fuerza lleva un número entero, su «nivel» k. Hemos comparado k = 1, 2, 3 y 6 en cuatro aspectos: qué pesos puede tener la hipercarga, si hace falta mantener la gran unificación, dónde tienen que estar los antiquarks y cuánto cuesta en las intensidades de las fuerzas.
 

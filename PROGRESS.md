@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (trigésima octava entrada) · Frente A, parte 25: permutar bloques E8 no rompe el techo de k_Y, pero a nivel 2 aparece el Higgs adjunto
+
+**Qué salió.**
+- **R2140–R2141.** Un 3-ciclo de los tres bloques E8 nunca fija el plano de norma 4 del espacio-tiempo. La forma 6A obliga a usar un intercambio ℤ₂, g = (x2, x1·c, x3·w3). *Demostración + código.*
+- **R2142, R2144.** Ese intercambio es una cuerda consistente: cierre 2·10⁻¹³, N = 1, sin taquiones y SU(3)×SU(3) a nivel 2. Pero el color de nivel 2 es un sumando ortogonal sin pegar, así que quedan cargas fraccionarias para cualquier Y. *Motor exacto.*
+- **R2143.** Versión a nivel k: con el grupo exacto del Modelo Estándar, k_Y/k₂ ≥ 5/3 + 4/k, es decir 17/3, 11/3, 3 y 7/3 para k = 1, 2, 3 y 6. El valor 5/3 equivale a SU(5)_k sin romper. *Demostración + código.*
+- **R2145.** Los intercambios con desplazamiento dan SO(14) y E7 a nivel 2, con un adjunto, pero 0 familias netas. *Motor exacto.*
+- **R2146–R2147.** g_string = 0,72 / 1,02 / 1,25 / 1,76 para k = 1, 2, 3, 6. A nivel ≥ 2 desaparece la obstrucción «sin adjunto», así que una GUT de nivel 2 o 3 puede romperse en teoría de campos con 5/3 exacto y cargas enteras. Falta la quiralidad de las familias. *Código + argumento físico.*
+
+**Siguiente:** nivel 3 con un 3-ciclo de bloques E6 en N(E6⁴) (front-a-29).
+
+**Registro:** R2140–R2147.
+
 ## 18 de diciembre de 2026 (trigésima séptima entrada) · Frente A, parte 27: el mapa de niveles — el nivel 6 es el más prometedor y solo le falta un sector θ² con antitripletes quirales netos
 
 **Qué salió.**

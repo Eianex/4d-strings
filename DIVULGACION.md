@@ -1,6 +1,26 @@
 # Divulgación: Astra
 
-## Lo último (18 de diciembre, sexta sesión): distinguir el Higgs de los leptones
+## Lo último (18 de diciembre, séptima sesión): el Higgs ligero deja espacio para la mezcla de los quarks
+
+Cuando un quark cambia de tipo por la interacción débil, puede acabar
+en una familia distinta. Las masas por sí solas no explican con qué
+probabilidad ocurre. También importa cómo se combinan las familias
+en los dos tipos de quarks.
+
+**Comprobado por código.** Encontramos una solución en la que el Higgs
+ligero puede dar masa a tres quarks de cada tipo y a tres leptones
+cargados. Al variar ligeramente las intensidades de las interacciones
+se puede ajustar el vacío y mantener esa posibilidad.
+
+Al estudiar esas tres familias por separado encontramos algo más.
+Las simetrías que hemos impuesto permiten cualquier mezcla, incluso
+una fase que no se puede borrar cambiando cómo se nombran los estados.
+Una fase así podría distinguir procesos de materia y antimateria.
+Todavía tenemos que calcular qué interacciones produce la cuerda y cómo
+intervienen las partículas adicionales. De momento no podemos predecir
+el tamaño de esa diferencia.
+
+## 18 de diciembre (sexta sesión): distinguir el Higgs de los leptones
 
 Un doblete de Higgs y uno de leptones pueden tener las mismas cargas ante las fuerzas conocidas. ¿Cómo sabe la cuerda cuál debe intervenir en la masa de un quark? Las cargas adicionales permiten distinguirlos.
 

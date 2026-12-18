@@ -854,3 +854,39 @@ depends_on = ["R2310", "R2316", "R2322"]
 claim_issue = 663
 assumptions = ["Canonical matter moment maps and analytic superpotential subject to the given sphere selection. No bare linear or quadratic terms", "Common zero only. The row 61 equation for a light doublet with nonzero row 119 projection is separate"]
 evidence = ["tests/test_tri_cycle_separation.py::test_two_plane_source_intersection", "notes/tri-cycle-separation.md"]
+
+[[result]]
+id = "R2324"
+title = "The enhanced quartic doublet mass is alternating under the specified contraction, while the two mixed-point family translations allow a nonsingular pencil"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2313", "R2318", "R2323"]
+claim_issue = 665
+assumptions = ["Common fundamental basis for 101 and 105 and the exterior contraction with 61 at the enhanced point", "Trivial total character for the two family translations. No assertion that the physical deformation lifts the alternating relation"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_enhanced_triples_and_pencil", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2325"
+title = "An open set of translation-invariant effective coefficients has a regular matter zero, a light row-119 component and full-rank up, down and charged-lepton minors"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2314", "R2322", "R2323", "R2324"]
+claim_issue = 666
+assumptions = ["Canonical matter terms and necessary sphere selection of R2323, compatible clock and shift actions with trivial total characters", "Free effective coefficients subject to these screens. No claim about nonzero integrated string vertices, electroweak breaking or measured masses"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_effective_degrees_and_symmetry", "tests/test_tri_cycle_higgs.py::test_light_higgs_and_three_minors", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2326"
+title = "At the regular effective zero the up, down and charged-lepton families of allowed tensors each span all three by three matrices"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2314", "R2325"]
+claim_issue = 667
+assumptions = ["Free independent complex coefficients in the indicated translation-invariant effective ansatz", "Three by three minors before including the additional fields. No physical CP prediction or string matrix elements claimed"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_nine_matrix_units", "notes/tri-cycle-higgs.md"]

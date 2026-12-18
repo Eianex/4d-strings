@@ -1,5 +1,23 @@
 # Avances de Astra
 
+## 18 de diciembre de 2026 · La mezcla sigue libre incluso con un Higgs ligero
+
+**Comprobado por álgebra exacta en el modelo efectivo (R2324–26).**
+La simetría ampliada obliga a que una de las matrices de masa sea
+antisimétrica. Al conservar solo las restricciones de la deformación
+mixta, encontramos un ejemplo donde esa matriz es invertible. Las tres
+fuentes se anulan y el doblete ligero conserva la componente que acopla
+a la materia. Las cuatro ecuaciones tienen derivadas independientes,
+de modo que pequeñas variaciones de los coeficientes admiten una solución cercana.
+
+En ese mismo vacío hay nueve matrices independientes por canal. Con
+coeficientes libres se puede reproducir cualquier mezcla en los tres
+bloques seleccionados, incluso una fase compleja irreducible en el de
+quarks. Falta derivar los coeficientes de la cuerda y tratar los campos
+adicionales. El primer cálculo es comprobar si el vértice de cuatro
+campos pierde su antisimetría al deformar el modelo.
+[Derivación y límites](notes/tri-cycle-higgs.md).
+
 ## 18 de diciembre de 2026 · Separar la materia del Higgs
 
 **R2322, comprobado por código.** En otra elección de seis singletes del punto mixto, las cargas protegen dos bloques de materia. Los filtros admiten simultáneamente operadores de quarks de tipo arriba, abajo y leptones cargados. Varias interacciones directas que violarían el número bariónico o leptónico quedan prohibidas en esos bloques. Siguen abiertos los intercambios indirectos.

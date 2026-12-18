@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (vigésima entrada) · Frente B, parte 33: con un ℤ₂ sobre la parte izquierda (θ³_L), el sector ⅓ se vuelve quiral; ⅙+⅓+½=1 es la regla de selección de Q u^c H, pero con rango 3
+
+**Qué salió.**
+- **R1730.** El ℤ₂ que pedía R1727, actuando solo sobre la parte derecha, no existe. De los 2048 patrones de signo, 32 conservan la red, y en todos ellos el plano ½ y el plano ⅙ cambian juntos. El nuevo ℤ₂ tiene que actuar sobre la parte izquierda. *Comprobado con código; no se han estudiado las involuciones que intercambian piezas.*
+- **R1731.** El candidato mínimo es k = θ³_L. G = ⟨θ⟩ × ⟨k⟩ conserva N = 1 y todo el bloque del plano ⅓, y ⟨θk⟩ y ⟨θ²k⟩ pasan la invariancia modular (error < 10⁻¹²). *Comprobado con código.*
+- **R1732–R1733.** θ² se vuelve quiral: 6 cargas × 3 puntos fijos, cada una con una sola helicidad. Esto esquiva el no-go de front-b-32. *Comprobado con código; lo del no-go es un argumento físico.*
+- **R1734, abierto.** Los sectores mixtos no son accesibles con el motor cíclico, y k no actúa como una constante sobre los estados fundamentales torcidos. Siguen sin conocerse la supervivencia de las familias y las anomalías. *Comprobado con código (resultado negativo).*
+- **R1735–R1736.** ⅙ + ⅓ + ½ = 1 es la regla de selección derecha de Q u^c H, pero la estructura Δ(27) le da rango 3, no un top de rango 1. *Código y argumento físico.*
+
+**Siguiente:** la acción de θ³_L sobre los estados torcidos, con el cociclo, y el espectro completo (front-b-34).
+
+**Registro:** R1730–R1736.
+
 ## 18 de diciembre de 2026 (decimonovena entrada) · Frente A, parte 14: la orientación del color la fija una clase ℤ₃; E8³(a), de tipo trinificación, da exactamente 3 familias del Modelo Estándar netas
 
 **Qué salió.**

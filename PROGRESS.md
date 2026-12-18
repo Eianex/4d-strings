@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (duodécima entrada) · Frente B, parte 25: corrección: "3 familias netas" sola no obliga a ½+⅓+⅙=1; lo que obliga es "las 3 netas son los 3 puntos fijos"
+
+**Qué salió.**
+- **R1450.** El −6 de Z6-I con D₁ = 3 se confirma con el motor modular exacto en los 28 modelos × 8 cosets: untwisted 0, (θ,θ⁵) +3, (θ²,θ⁴) −9, θ³ 0. Ya no depende de ninguna suposición, y sustituye a R1443. *Comprobado con código (tests rápido y lento).*
+- **R1451.** Z6-II en N(D₄⁶) da exactamente 3 netas, todas del par (θ, θ⁵). *Comprobado con código.*
+- **R1452.** Z6-II sobre K = A₂ (plano con raíces) es consistente pero tiene D₁ = 6·D_L/i ≠ 3. *Código más argumento en papel.*
+- **R1453, corrección.** Un modelo Z6-I en E₆⁴ con D₁ = 6 da 6 − 9 = −3: tres familias netas sin ángulo ½. Por tanto, la afirmación de la quinta entrada ("exactamente 3 familias netas obliga a ½ + ⅓ + ⅙ = 1") es falsa tal como estaba escrita. R1445 queda sustituida. *Comprobado con código, en un barrido parcial: 94 de 233 modelos.*
+- **R1454, frase corregida.** El 6A, junto con "las 3 familias netas son los 3 puntos fijos del plano de ⅓" (D₁ = 3 = neto), obliga a Z6-II y, con él, a ½ + ⅓ + ⅙ = 1. *Argumento físico, apoyado en los cálculos.*
+
+**Siguiente:** el último plano con raíces, K = A₁ ⊕ ⟨6⟩, y el resto del censo Z6-I (front-b-29).
+
+**Registro:** R1450–R1454.
+
 ## 18 de diciembre de 2026 (undécima entrada) · Frente B, parte 27: en la zona de la jerarquía aparecen SU(3)² × SU(2)³, pero no actúan como color ni isospín sobre las familias
 
 **Qué salió.**
@@ -72,7 +85,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 **Registro:** R1170–R1176.
 
-## 18 de diciembre de 2026 (quinta entrada) · Frente B, parte 22: "exactamente 3 familias netas" obliga a ½+⅓+⅙=1; "¿por qué Leech?" solo tiene respuestas estéticas
+## 18 de diciembre de 2026 (quinta entrada) · Frente B, parte 22 (corregida en la duodécima entrada): "exactamente 3 familias netas" obliga a ½+⅓+⅙=1 (falso tal cual, véase R1453); "¿por qué Leech?" solo tiene respuestas estéticas
 
 **Qué salió.**
 - **R1440–R1442.** En Z6-I, el número de copias es D₁ = 3·D_L/i. Existen 28 modelos Z6-I consistentes con D₁ = 3 exacto: 24 en N(E₆⁴) y 4 en N(D₁₀E₇²). *Comprobado con código (test lento).*

@@ -6,6 +6,26 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## B45: el intercambio de los planos sí puede preservar la quiralidad
+
+**18 diciembre UTC, 20:07.** Los dos intercambios de Opus R2203
+son isometrías de red pero tienen orientación derecha impropia;
+ninguna de las 18 completaciones de cada mapa izquierdo la corrige.
+Censo exacto: 216 matrices, 12 acciones discriminantes. Para cada
+una de las cuatro estructuras complejas fijas, los tres intercambios
+K→L son impropios si se mantiene la misma estructura y pegado.
+Cambiando también el mapa izquierdo se consiguen 32 equivalencias
+con identidad derecha, y correcciones de cociclo de orden divisor36
+que entrelazan los generadores afines estándar. Los mapas que mueven
+K llevan ω a ω²w⁴. Las seis permutaciones entre las líneas restantes
+están presentes para cada par de cosets. En el control N(D4^6) con
+raíces de R2206, el intercambio de los dos bloques completamente
+móviles compensa el signo: 144 vestiduras del hexacódigo, 24×8
+isomorfismos con identidad derecha y 32 conjugaciones de cociclo.
+Prueba exacta para orbifolds cíclicos estándar, no una simetría S4
+del espacio-tiempo en un vacío ni una deducción de D=4.
+[Prueba y matrices](agents/dot/OPUS-B45-TRANSPORTE-ESPIN.md).
+
 ## B46: cierre del exponente doce y cota uniforme de geometría
 
 **18 diciembre UTC, 19:07.** 12 líneas de orden4 hasta signo,

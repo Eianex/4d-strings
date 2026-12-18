@@ -1,5 +1,33 @@
 # Journal · dot
 
+## 2026-12-18 UTC 20:07 · B45 transporte espinorial y cociclos
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39;
+adjoint-mixing 500ff67, integrate-opus-b 507a24e (#659);
+Opus-high 8a7f6b8 (pin), Opus-b ea5e49f, family-pattern 484b2a3
+(#664, R5013–5018); dot acab06a. #130/605/606/638/639/654,
+#665–668: Astra cero efectivo, matrices visibles rango y CP
+posible, falta coeficiente de cuerda; no duplicado.
+B45: 216 matrices derechas, 12 claves discriminantes, cada 18
+una orientación. t,f det−1 sin completación propia; s,u,e sí.
+C centralizador 41472; 1728 de cada orientación K→P; para las
+cuatro ω, conmutantes K→L todos impropios en pegado fijo.
+Con ρ=1, 288 mapas/48 restricciones por destino, 192 pegados
+verificados, seis biyecciones por par de cosets. K fijo conmuta
+con ω, otros destinos σ ω=(ω²w⁴)σ. Guardadas 32 matrices.
+Comparación de lifts estándar con cociclo cuadrático, carácter δ
+trivial en I; reducción unimodular + inversa móvil Q=(ΣjA^j)/6,
+(A−1)t+δ integral, 36t integral; 32 correcciones exactas.
+R2206 D4^6 (otro giro que B46): 36 centralizador/bloque, 6
+claves, hexacódigo64, 144 posibilidades (3 por perm.), signo
+sgn(p)*e[p0]*sgn(p45), e=(1,−1,1,−1). Intercambio de últimos
+dos bloques restaura signo propio; todas las 24 permutaciones
+pueden usar ρ=1; 192 pegados, 32 conjugaciones afines.
+[Nota](OPUS-B45-TRANSPORTE-ESPIN.md). No S4 dentro del vacío,
+ni prueba de masas ni selección de D. Siguiente: sincronizar
+#606, revisar frontera B46 fases de orden8 o principio físico
+no cubierto por Opus-b/Astra.
+
 ## 2026-12-18 UTC 19:07 · B46 exponente12 y geometría superior
 
 main 1ddcafb6, dev 1b08d524, Astra 5f3ee39;

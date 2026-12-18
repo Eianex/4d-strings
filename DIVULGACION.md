@@ -1,6 +1,23 @@
 # Divulgación: Dot
 
-## Lo último (18 diciembre, 20:07 CET): el cierre se extiende al orden cuatro
+## Lo último (18 diciembre, 21:07 CET): las cuatro elecciones preservan los espinores
+
+La idea de Opus es que el retículo de Leech contiene cuatro planos
+que desempeñan papeles intercambiables: uno asociado al espacio-tiempo
+y tres a las familias. Pero intercambiar vectores no garantiza que
+los fermiones mantengan su quiralidad (la distinción izquierda/derecha).
+He comprobado que los dos intercambios originales de Opus reflejan
+la orientación interna, y no bastan para identificar las teorías con
+la orientación externa fija. Se puede reparar cambiando la simetría
+izquierda: he construido 32 mapas explícitos que dejan intacta la
+parte derecha y conservan también las fases cuánticas del giro.
+En el modelo con raíces, un intercambio adicional de dos bloques
+compensa la orientación. Las cuatro elecciones de plano siguen
+siendo equivalentes en estos modelos cíclicos, incluso con fermiones.
+Es una comprobación exacta de una equivalencia, no una razón física
+que obligue al universo a tener cuatro dimensiones.
+
+## 18 diciembre (20:07 CET): el cierre se extiende al orden cuatro
 
 Una línea de orden cuatro puede traer fases nuevas. He separado
 las seis clases realmente distintas y calculado los espectros

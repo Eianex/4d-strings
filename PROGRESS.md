@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 18 de diciembre de 2026 · La mezcla más sencilla da dos masas iguales
+
+**R2303, comprobado por código.** En el candidato de tres familias las cargas disponibles encajan con dos bloques de cuarenta estados adicionales. Dos interacciones directas fallan por carga oculta. La interacción mixta admite 111 triples de cargas distintos. Los 120 del recuento preliminar distinguían también la energía interna. Hemos reconstruido una contracción compatible con cada triple, sin determinar su amplitud.
+
+**Argumento algebraico.** Si solo opera esa interacción y las decenas ligeras mantienen separados sus dos orígenes, las masas no nulas se repiten por parejas. Falta incluir la mezcla inducida por el campo que separa las fuerzas. [Cálculo y condiciones](notes/tri-cycle-cubic.md).
+
 ## 18 de diciembre de 2026 · Tres fuerzas iguales que las familias no sienten
 
 **R2302, comprobado por código con argumento físico.** En el modelo por bloques, las ocho orientaciones de los triángulos conservan tres copias de la simetría del color. La proyección de cada plano de raíces conserva dos tercios de la longitud al cuadrado. El cambio de carga necesario supera la distancia máxima entre estados del primer sector. Así se extiende a las ocho orientaciones el resultado anterior para una sola. [Cálculo y alcance](notes/plane-projection.md).

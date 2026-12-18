@@ -12326,3 +12326,106 @@ date = "2026-12-18"
 depends_on = ["R1140", "R1145", "R1152", "R1182", "R1183", "R1184", "R1185", "R1190", "R1191"]
 assumptions = ["the vacuum search is a sample (R1190); unions of three or more parts, vacua without the 20, open off-diagonal cases and other k_Y readings are left unexplored by choice (owner: no obsession with one lattice)"]
 evidence = ["notes/front-a-13.md"]
+[[result]]
+id = "R1720"
+title = "Front B-32 (Heisenberg charge of a sector): theta acts on the 1/3-plane torus H with order 3 and no fixed vector, so 1 + theta + theta^2 = 0 on H and (1 - theta^2)^{-1} = 1 - (1 - theta)^{-1}. Hence the fixed-point Heisenberg pairing of the sector theta^k, B_k(x, y) = <x, (1 - theta^k)^{-1} y> mod 1, equals (k mod 3) B: B_1 = B_4 = B, B_2 = B_5 = -B; theta^0 and theta^3 fix H pointwise and carry no fixed points of H. The 3 fixed points therefore carry a Z_3 charge equal to the sector number mod 3 (3 in theta, theta^4; 3bar in theta^2, theta^5)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1480"]
+assumptions = ["paper proof in two lines; the code checks it on the H of the Leech (6A | Z6-II) model (front_b28.setup)"]
+evidence = ["tests/test_front_b32.py::test_r1720_heisenberg_charge_is_sector_mod_3", "notes/front-b-32.md"]
+
+[[result]]
+id = "R1721"
+title = "Front B-32 (which sectors carry chiral fixed points): enumerating the massless right-moving R ground states (q + k v)^2 = 1 - sum a_i (1 - a_i), q in the even spinor class, for Z6-II v = (1/6, 1/3, -1/2) only theta and theta^5 have one helicity; theta^2, theta^4 (1/2-plane fixed), theta^3 (1/3-plane fixed) and the untwisted sector have both. So the only sectors that can give chiral fields carrying the fixed points of H are theta/theta^5, and as left-handed fields they all have Heisenberg charge 1. For Z6-I v = (1/6, 1/6, -1/3), theta^2/theta^4 are single-helicity (same helicity as theta, as in R1443) and give left-handed charge 2 as well"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1720", "R1450"]
+assumptions = ["single helicity of the R ground state is necessary for a sector to be chiral; a paired sector can still be chiral if the projection separates the two helicities (as in model B, R1726): for Z6-II with H1 the pairs of theta^2/theta^4 are vector-like in every computed case (R1700, R1443)"]
+evidence = ["tests/test_front_b32.py::test_r1721_only_theta_carries_chiral_fixed_points_in_z6ii", "tests/test_front_b32.py::test_r1721_z6i_has_both_heisenberg_charges", "notes/front-b-32.md"]
+
+[[result]]
+id = "R1722"
+title = "Front B-32 (triality of the D4 colour): under su(3)_F, the invariant algebra of an order-3 outer automorphism of a theta-stable D4 with 28 = 8 + 10 + 10bar (R1701), the three 8-dimensional representations of so(8) are all the adjoint 8 (Lambda^2 of 3 + 3bar + 1 + 1 would contain triplets). So every so(8) representation, hence every state built from the untwisted D4 lattice modules, has triality 0. Checked with matrices: the adjoint embedding su(3) -> so(8) and its Clifford spinor lift are homomorphisms, Lambda^2 = 8 + 10 + 10bar by the Casimir, and the centre of SU(3) acts as 1 on 8_v, 8_s and 8_c"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1701"]
+evidence = ["tests/test_front_b32.py::test_r1722_so8_reps_have_triality_zero", "notes/front-b-32.md"]
+
+[[result]]
+id = "R1723"
+title = "Front B-32 (anomaly of triality-0 representations): the cubic anomaly of the SU(3) irrep (p, q) is A = (p - q)(p + 2q + 3)(2p + q + 3) dim / 60; when p = q mod 3 each of the three factors is divisible by 3, so 9 divides A (60 A divisible by 27). Checked by weights for p, q <= 9 (34 triality-0 irreps, all multiples of 9; A(10) = 27) and, for p, q < 8, no irrep of non-zero triality has A divisible by 9"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+evidence = ["tests/test_front_b32.py::test_r1723_triality_zero_anomalies_divisible_by_9", "notes/front-b-32.md"]
+
+[[result]]
+id = "R1724"
+title = "Front B-32 no-go A (colour = the fixed points): if colour is the fixed-point su(3)_F (front-b-28/30/31), its triality on the sector theta^k is k mod 3. Proof: twisted modules of the D4 lattice algebra for k not divisible by 3 are unique and irreducible (only the adjoint class is triality-stable), their current modes carry 8, 10, 10bar (triality 0), and their ground states are the fixed points, 3 or 3bar by R1720; for k = 0, 3 the D4_F part is an untwisted so(8) module, triality 0 by R1722. With theta^2/theta^4 vector-like (R1700) and theta/theta^5 of one helicity (R1721), a left-handed chiral 3bar is impossible at every point of the moduli where su(3)_F survives, and the chiral colour content is N triplets from theta plus triality-0 representations, so N = 0 mod 9 (R1723). Explains R1700, R1703 (27 against 10bar), R1711 and R1712 in one statement"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1700", "R1701", "R1720", "R1721", "R1722", "R1723"]
+assumptions = ["uniqueness of the g-twisted module of V_D4 for an automorphism permuting v, s, c (Dong-Li-Mason, q-alg/9703016) is used from the literature", "theta^2/theta^4 vector-like is an input (checked by the exact engine in the Leech model, R1700, which does not depend on the B^4 moduli), not derived for general left twists", "su(3)_F realised inside a theta-stable D4 as at P*, V_W and on B^2; other realisations of a fixed-point SU(3) are not covered"]
+evidence = ["tests/test_front_b32.py::test_r1724_sector_triality_matches_the_computed_leech_spectrum", "tests/test_front_b32.py::test_r1722_so8_reps_have_triality_zero", "notes/front-b-32.md"]
+
+[[result]]
+id = "R1725"
+title = "Front B-32 no-go B (families = the fixed points), conditional: every chiral field that carries the fixed-point multiplicity sits in theta (R1721), so if no SU(3) sees triplets and antitriplets together in the 1/6 sector (R1525), quark doublets and antiquarks cannot both be fixed-point families. With A and B together: in the clean framework (6A | Z6-II, H1, D_1 = 3) the 3 of H can give quarks or antiquarks chirally, never both. The loophole is a chiral 1/3 sector (theta^2), the only other sector with fixed points, whose Heisenberg charge is the conjugate one"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1720", "R1721", "R1724", "R1525"]
+assumptions = ["R1525 (one-sided colour of the 1/6 sector) is a conjecture; its lattice proof belongs to front-a-14", "theta^2/theta^4 vector-like as in R1724"]
+evidence = ["tests/test_front_b32.py::test_r1721_only_theta_carries_chiral_fixed_points_in_z6ii", "notes/front-b-32.md"]
+
+[[result]]
+id = "R1726"
+title = "Front B-32 (model B escapes through the 1/3 sector): sector by sector, the net SU(3)_c x SU(2)_L content of model B (R1145) is untwisted (3,2) + (3bar,1); theta: nothing; theta^2: 3 (3bar,2) + 3 (3,1) + 2 (3bar,1) + (1,2); theta^3: 2 (3,1) + 3 (3bar,1); theta^4: 4 (3,1) + 5 (1,2); theta^5: 3 (3,1) + (3bar,2) + 7 (1,2) (CPT sectors not paired, N = 1, closure 4e-15). Its 1/3 sector is chiral and holds the three quark doublets: model B breaks exactly the hypothesis 'theta^2 vector-like' of R1724/R1725"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1145", "R1143", "R1721"]
+evidence = ["tests/test_front_b32.py::test_r1726_model_b_has_a_chiral_one_third_sector_slow", "tests/test_front_b32.py::test_r1721_only_theta_carries_chiral_fixed_points_in_z6ii", "notes/front-b-32.md"]
+slow_evidence = ["tests/test_front_b32.py::test_r1726_model_b_has_a_chiral_one_third_sector_slow"]
+
+[[result]]
+id = "R1727"
+title = "Front B-32 (minimal modification, idea): keep 6A, D_1 = 3 and the fixed-point 3, but make the 1/3 sector chiral, e.g. by a Z2 that acts with opposite signs on the two helicity states of theta^2 (the zero modes of the 1/2-plane), or by an order-12 lift as in model B. Then quarks (Heisenberg charge 1, sector 1/6) and antiquarks (charge 2, sector 1/3) both carry the fixed points, and the only sector triple with non-zero sectors that closes both the space-group rule (sum = 0 mod 6) and the Heisenberg charge with a 1 and a 2 is theta . theta^2 . theta^3: the Yukawa Q u^c H with the Higgs in the 1/2 sector, 1/6 + 1/3 + 1/2 = 1 (checked by enumeration). Z6-I also makes theta^2 chiral but with D_2 = 9 and net -6 families (R1450); families not equal to the fixed points, a Gepner right side keeping a fixed c = 3 factor in theta^2, and type II constructions do not help or are ad hoc"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1725", "R1726", "R1450", "R1380"]
+assumptions = ["no Z6 x Z2 model with a chiral theta^2 sector has been built; modular invariance, level matching and the fate of su(3)_F under the extra Z2 are unchecked", "the enumeration only uses the two selection rules, not the full coupling"]
+evidence = ["tests/test_front_b32.py::test_r1727_yukawa_triple_is_one_sixth_one_third_one_half", "notes/front-b-32.md"]
+
+[[result]]
+id = "R1728"
+title = "Front B-32 map of front B: firm (code or proof) D = 4 from the divisor rule, chirality from the Z6-II right twist, exactly 3 net families as the fixed points of the 1/3-plane, 1/2 + 1/3 + 1/6 = 1 selected by 'net families = 3' (R1450), and a Heisenberg (Delta(27)-type) flavour group of the fixed points; closed in the clean framework: Standard-Model colour with chiral antiquarks (R1724, R1725 with R1525) and the mass hierarchy from natural moduli (front-b-27); open and most promising: a chiral 1/3 sector with the fixed points, where the 1/6 + 1/3 + 1/2 = 1 coupling is the Yukawa (R1727)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1724", "R1725", "R1726", "R1727", "R1473", "R1450"]
+evidence = ["notes/front-b-32.md"]

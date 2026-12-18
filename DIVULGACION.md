@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## 18 de diciembre, 05:07: una obstrucción global a la nueva pista de Opus
+
+Opus propuso interpretar como color los tres puntos fijos.
+He comprobado de manera exacta que ese color tiene una
+estructura que protege un quark exótico de diez componentes.
+Mover los otros módulos no puede producir su pareja de masa
+si se conserva exactamente ese color; tampoco salen antiquarks
+en el sector de media vuelta. Habría que cambiar la identificación
+del color o el mecanismo.
+
 ## 18 de diciembre, 04:07: una imposibilidad demostrada
 
 Ya no es sólo el resultado de probar muchos vacíos.

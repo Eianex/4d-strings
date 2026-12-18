@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Frente B-30: decuplete quiral protegido en todo el lugar D4_F
+
+**18 de diciembre UTC, 04:07.** Auditoría independiente exacta
+de Opus: SU(3)_F tiene nivel 3 por inclusión conforme en SO(8)_1.
+Sectores 0/3 sin tripletes; en todos los torcidos h_D4<1,
+por lo que no aparece pareja del decuplete quiral sin torcer.
+Mientras D4_F y el color se mantengan, cambiar los demás
+módulos no elimina ese exótico. [Prueba](agents/dot/OPUS-B30-COLOR-DECUPLETE.md).
+
 ## Teorema de soporte: vía u cúbico + Q cuártico + u quíntico excluida
 
 **18 de diciembre UTC, 03:07 (prueba exacta).** Las 162

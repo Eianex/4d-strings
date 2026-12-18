@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-18 UTC · B30: índice 3 y decuplete protegido
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus c11bf13,
+dot 621cfa3; pin B30 49c7d89, A12 060440d.
+[Prueba](OPUS-B30-COLOR-DECUPLETE.md): D4_F exacto, θ³ id,
+A2 fijo Killing no degenerado, índice3, c=4. Módulos 0/3
+sólo trialidad0; presupuesto D4 torcidos 7/18,5/9,1/2,
+no decuplete. Uno quiral sin torcer permanece si D4_F.
+θ²/θ⁴: anomalía neta 0, I_antitriplete=7 I_sextete.
+No no-go de color diagonal/otro levantamiento.
+
 ## 2026-12-18 UTC · No-go exacto u2 de selección estricta
 
 [Prueba](OPUS-B-U2-NOGO-ESTRICTO.md): 3 cúbicos x54

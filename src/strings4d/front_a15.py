@@ -21,8 +21,13 @@ Pieces:
 * ``gauge_profile``: {gauge group: number of lifts} over the lifts of an engine (vectorised).
 * ``gut_scan``: for every distinct unbroken root set of an engine, its GUT-type factors and, on
   one lift per root set, the net multiplets of every sector under them.
-* ``max_group_over_lifts`` (``plane_gut_bound``): the largest simple factors that any mu in
-  K'/6 leaves unbroken (no admissibility condition): an upper bound valid for either right side.
+* ``joint_counts`` / ``ps_families``: multiplets under products of factors; the Pati-Salam index.
+* ``z6ii_gut_rows`` (R1545, scripts/front_a15_census.py): the census of the lattices with E
+  blocks, Z6-II planes with 3 | D_1 and H1, with the exact GUT families of one lift per group.
+  ``gut_engine`` / ``so10_engine``: the SO(10) and E6 examples of the census.
+* ``e_census_rows`` / ``plane_gut_bound`` / ``max_group_over_lifts``: gauge groups over every mu
+  in K'/6 (no admissibility condition), for A2(2) and A2 root planes: an upper bound valid for
+  either right side (not run in full).
 """
 
 from __future__ import annotations
@@ -469,13 +474,14 @@ def ps_families(net: dict, roots: np.ndarray) -> dict:
 
 def family_totals(content: dict) -> list[tuple]:
     """[(factor type, net GUT families summed over the sectors, per-sector values)] from
-    sector_content: SU(5) (10, 5bar) for A_n (n >= 4), SO(10) 16 for D5, E6 27."""
+    sector_content: SU(5) (10, 5bar) for A_n (n >= 4), SO(10) 16 for D5 (for D_n, n >= 6, the
+    net spinor number #s - #c of SO(2n), which is vector-like under SO(10)), E6 27."""
     out = []
     for row in gut_families(content):
         per = {k: v for k, v in row.items() if k != "type"}
         if row["type"][0] == "A":
             tot = (sum(v[0] for v in per.values()), sum(v[1] for v in per.values()))
-        elif row["type"] == "D5":
+        elif row["type"][0] == "D":          # D5: net 16; D_n (n >= 6): net s - c of SO(2n)
             tot = sum(v[0] - v[1] for v in per.values())
         else:
             tot = sum(per.values())
@@ -483,7 +489,7 @@ def family_totals(content: dict) -> list[tuple]:
     return out
 
 
-def z6ii_gut_rows(names=CENSUS_LATTICES, reps=None, log=None):
+def z6ii_gut_rows(names=CENSUS_LATTICES, reps=None, log=None, progress=None):
     """R1545. For every element of six_a_combinations with V_K of Coxeter type and every
     A2(2) plane type (det K', per-component norms) with D_1 = sqrt(15552 / det K') a multiple of
     3 and H1: the gauge groups over the admissible lifts and, for every group with a GUT factor,
@@ -493,9 +499,12 @@ def z6ii_gut_rows(names=CENSUS_LATTICES, reps=None, log=None):
     from strings4d import front_a12 as a12
     reps = reps or a12.e_reps_default()
     for name in names:
-        for combo in a12.six_a_combinations(name, reps):
+        combos = a12.six_a_combinations(name, reps)
+        for i, combo in enumerate(combos):
             labels = [[str(t) for t in x[0] if not str(t).startswith("#")] for x in combo]
             vk = a12.combo_kostant(combo)
+            if progress:
+                progress(name, i, len(combos), labels, vk is not None)
             if vk is None:
                 continue
             w = sp.diag(*[x[1] for x in combo])
@@ -543,19 +552,30 @@ def e8_element(pieces) -> tuple:
 
 
 SO10_ELEMENT = (("A2", "A2", "A2", "A2"), ("D4",), ("D4",))
+E6_ELEMENT = (("A2", "D4"), ("A2", "D4"), ("A2", "A2"))
+
+
+def gut_engine(pieces, det: int, factor: tuple):
+    """(GenericEngine, GaugeEngine, lift) on N(E8^3) with the given Coxeter pieces: the first
+    plane type (sorted) of the det K' class on which H1 holds and some admissible lift keeps the
+    gauge factor `factor` (e.g. ("D5", 1)); the lift is the first such one."""
+    from strings4d import front_a12 as a12
+    name = "E8^3"
+    w, vk = e8_element(pieces)
+    types: dict = {}
+    for u, v in a12.plane_classes_fast(name, w)[det]:
+        types.setdefault(a12._plane_type(name, u, v), (u, v))
+    for key in sorted(types, key=str):
+        u, v = types[key]
+        ge = GaugeEngine(name, w, u, v, vk)
+        prof = gauge_profile(ge)
+        hit = [gr for gr in prof if factor in gr]
+        if hit and a12._h1(name, u, v, w):
+            return a12.GenericEngine(name, w, u, v, vk), ge, prof[hit[0]][1]
+    raise ValueError("no such plane")
 
 
 def so10_engine():
-    """GenericEngine of the R1545 SO(10) example: N(E8^3) with 4A2 | D4 | D4, the plane type of
-    the det K' = 12 class (D_1 = 36) on which some lift keeps SO(10) and H1 holds."""
-    from strings4d import front_a12 as a12
-    name = "E8^3"
-    w, vk = e8_element(SO10_ELEMENT)
-    types: dict = {}
-    for u, v in a12.plane_classes_fast(name, w)[12]:
-        types.setdefault(a12._plane_type(name, u, v), (u, v))
-    for u, v in sorted(types.values(), key=lambda p: str(a12._plane_type(name, *p))):
-        ge = GaugeEngine(name, w, u, v, vk)
-        if any(("D5", 1) in gr for gr in gauge_profile(ge)) and a12._h1(name, u, v, w):
-            return a12.GenericEngine(name, w, u, v, vk), ge
-    raise ValueError("no SO(10) plane")
+    """The R1545 SO(10) example: N(E8^3) with 4A2 | D4 | D4, det K' = 12 (D_1 = 36)."""
+    e, ge, _ = gut_engine(SO10_ELEMENT, 12, ("D5", 1))
+    return e, ge

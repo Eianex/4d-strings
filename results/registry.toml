@@ -11789,19 +11789,19 @@ evidence = ["tests/test_front_a15.py::test_r1544_no_pati_salam_family_in_d8_3_an
 
 [[result]]
 id = "R1545"
-title = "Front A-15 census, Z6-II with E blocks, 3 | D_1 and H1 (partial): N(E8^3) with 4A2 | D4 | D4 (E8 > SU(9)) gives, at D_1 = 36, SU(9) x SO(10) x SU(2) with net 3 x 16 of SO(10) (4 from the 1/2 sector minus 1 net untwisted; 1/6 sector SO(10) singlet) and SU(9) with 84 + net 9 x 9bar (12 9bar from the 1/6 sector), i.e. 3 SU(5) families; also E6 with net 6 x 27, and SU(9) with net 2 or 3 SU(5) families at D_1 = 9, 18, 36. Net family numbers range over 1-6: the family number does not follow D_1"
+title = "Front A-15 census, Z6-II, lattices with E blocks (E8^3, D16E8, A17E7, D10E7^2, A11D7E6, E6^4; 309 elements, 213 with V_K of Coxeter type), plane classes with 3 | D_1 and H1: 169 elements have a 3 | D_1 class, 39 with H1, 33 keep a GUT factor (447 factor rows). With D_1 = 3 only the two E8^3 elements (SU(6)/SU(7), 3 families). Otherwise SO(10) with net 3 x 16 (D_1 = 6: 4 untwisted - 1 from the 1/2 sector; D_1 = 36: 4 from the 1/2 sector - 1 untwisted, with SU(9) carrying 84 + net 9 x 9bar, 12 of them from the 1/6 sector), E6 with net 3 x 27 all untwisted (D_1 = 12, 36), and SU(5) family numbers 0-6 and 9 (3 in 171 of 363 SU(n) rows) at D_1 from 3 to 72: the family number does not follow D_1. In all 447 rows the 1/6 sector gives no net 10 of SU(5), 16 of SO(10), 27 of E6 or SO(12)/SO(14) spinor: only 5bar pieces (in 6bar of SU(6), 9bar of SU(9))"
 owner = "opus-5.5-high"
 claim_issue = 605
 status = "numerical"
 state = "active"
 date = "2026-12-18"
 depends_on = ["R1540", "R1524"]
-assumptions = ["only the elements reached by scripts/front_a15_census.py in this session (see the note); H1 tested on one plane per plane type", "one lift per gauge group for the spectra"]
-evidence = ["tests/test_front_a15.py::test_r1545_so10_three_sixteens_and_su9_84_plus_nine_9bar", "scripts/front_a15_census.py", "notes/front-a-15.md"]
+assumptions = ["H1 tested on one plane per plane type; one lift per gauge group for the spectra", "elements whose V_K is not of Coxeter type (96 of 309) are not covered; nor Z6-I, nor the A/D lattices with D_1 > 3", "the W(E7), W(E8) class list of R1524 (completeness not proved)"]
+evidence = ["tests/test_front_a15.py::test_r1545_so10_three_sixteens_and_su9_84_plus_nine_9bar", "tests/test_front_a15.py::test_r1545_e6_three_27s_all_untwisted_at_d1_twelve", "scripts/front_a15_census.py", "notes/front-a-15.md"]
 
 [[result]]
 id = "R1546"
-title = "Front A-15 verdict: complete GUT families and 'exact 3 + H1' are compatible (N(E8^3), SU(6) > SU(5), 3 net families), but the families come from the untwisted and 1/2 sectors of the E8 block twisted by A2 + D4, not from the 1/6 sector, and their 3 is the triplet of a gauge SU(3)_F (E8 > SU(3) x E6), not the 3 fixed points; the 1/6 sector, with its D_1 = 3 copies, is the partner that cancels the SU(3)_F anomaly. Lost from the front-B picture: 'families = fixed points' and the discrete fixed-point flavour group (replaced by a continuous gauge SU(3)_F); kept: D = 4, chirality, D_1 = 3, H1, R1525. Open: breaking SU(6) to the Standard Model without adjoints"
+title = "Front A-15 verdict: complete GUT families and 'exact 3 + H1' are compatible (N(E8^3), SU(6) > SU(5), 3 net families), but the families come from the untwisted and 1/2 sectors of the E8 block twisted by A2 + D4, not from the 1/6 sector, and their 3 is the triplet of a gauge SU(3)_F (E8 > SU(3) x E6), not the 3 fixed points; the 1/6 sector, with its D_1 = 3 copies, is the partner that cancels the SU(3)_F anomaly. Across the E-lattice census the 1/6 sector never carries the 10 / 16 / 27 half of a family, only 5bar pieces (R1525 seen from unification), and the family number does not follow D_1 (SO(10) and E6 with 3 families need D_1 >= 6). Lost from the front-B picture: 'families = fixed points' and the discrete fixed-point flavour group (replaced by a continuous gauge SU(3)_F); kept: D = 4, chirality, D_1 = 3, H1, R1525. Open: breaking SU(6) to the Standard Model without adjoints"
 owner = "opus-5.5-high"
 claim_issue = 605
 status = "heuristic"

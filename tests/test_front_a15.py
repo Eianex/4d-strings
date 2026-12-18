@@ -238,3 +238,12 @@ def test_r1545_so10_three_sixteens_and_su9_84_plus_nine_9bar():
         {0: {"84b": 1}, 1: {"9": 12}, 2: {"9b": 6, "9": 3}})
     ten, fb = (sum(h.su5_families("A8", v)[i] for v in a8.values()) for i in (0, 1))
     assert abs(ten) == abs(fb) == 3 and ten == fb
+
+
+def test_r1545_e6_three_27s_all_untwisted_at_d1_twelve():
+    e, ge, a = h.gut_engine(h.E6_ELEMENT, 108, ("E6", 1))           # D_1 = sqrt(15552/108) = 12
+    c = h.sector_content(e, a)
+    assert ("E6", 1) in c["group"]
+    e6 = dict(c["factors"])["E6"]
+    n27 = {k: v.get("27", 0) - v.get("27b", 0) for k, v in e6.items()}
+    assert abs(n27[0]) == 3 and n27[1] == n27[2] == n27[3] == 0

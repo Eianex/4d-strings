@@ -29,10 +29,12 @@ unos 20 min cada uno). Censo: [`scripts/front_a15_census.py`](../scripts/front_a
    mismo peso bajo todos los factores no abelianos: **no forman el triplete de sabor**. El sector ⅙
    hace otra cosa: son 27 tripletes del SU(3) de sabor, justo los que **cancelan la anomalía de
    sabor** de las familias (−27 + 27 = 0). *(Código: R1543.)*
-6. **Fuera del 3 exacto hay más.** El censo de las redes con bloques E (Z6-II, 3 | D₁, H1) da
-   SO(10) con **3 dieciséis netos** (D₁ = 36), un SU(9) con 84 + 9 × 9̄ (3 familias de SU(5)) y E₆
-   con 27 netos. El número de familias sale 3 a menudo, pero también 1, 2, 4, 5 o 6, y D₁ vale 9, 18
-   o 36: **el 3 de las familias no está atado a D₁**. *(Código: R1545; censo parcial, ver §7.)*
+6. **Fuera del 3 exacto hay más.** El censo completo de las redes con bloques E (Z6-II, 3 | D₁,
+   H1; 309 elementos) da 33 elementos con gran unificación: **SO(10) con 3 dieciséis netos** (desde
+   D₁ = 6), **E₆ con 3 veintisietes netos** (D₁ = 12 y 36, todos del sector sin girar) y SU(9) con
+   84 + 9 × 9̄. El número de familias sale 3 en la mitad de los casos, pero también 0, 1, 2, 4, 5, 6
+   o 9, con D₁ entre 3 y 72: **el 3 de las familias no está atado a D₁**. Y en las 447 filas con un
+   factor GUT, **el sector ⅙ no aporta ni un 10, ni un 16, ni un 27 netos**. *(Código: R1545.)*
 7. **Veredicto (R1546).** Familias completas de gran unificación y «3 exacto + H1» **son
    compatibles** (E₈³, SU(6)). Pero se pierde la frase «familias = puntos fijos»: las familias no son
    estados del sector ⅙, y su 3 es el triplete de un SU(3) de sabor gauge, no los 3 puntos fijos. El
@@ -46,7 +48,7 @@ unos 20 min cada uno). Censo: [`scripts/front_a15_census.py`](../scripts/front_a
 | R1542 | E₈³/a, b: 3 × (15 + 6̄ + 6̄) de SU(6) = 3 familias de SU(5); sin girar + sector ½; ⅙ y ⅓ singletes | comprobado con código |
 | R1543 | El 3 es un 3̄ de un SU(3) gauge del mismo E₈; el sector ⅙ cancela su anomalía; las copias D₁ no son el triplete | comprobado con código |
 | R1544 | Sin familias de Pati–Salam en D₈³ y D₁₀E₇² | comprobado con código (un levantamiento por grupo gauge) |
-| R1545 | Censo Z6-II con bloques E: SO(10) con 3 × 16 (D₁ = 36), SU(9) con 84 + 9 × 9̄, E₆; el número de familias no sigue a D₁ | código (censo parcial) |
+| R1545 | Censo Z6-II con bloques E (completo): 33 elementos con GUT; SO(10) con 3 × 16, E₆ con 3 × 27, SU(9) con 84 + 9 × 9̄; el número de familias no sigue a D₁; el sector ⅙ nunca da 10, 16 ni 27 | código (censo completo; un levantamiento por grupo gauge) |
 | R1546 | Veredicto: GUT y 3 exacto compatibles; el 3 de las familias es sabor, no puntos fijos; el sector ⅙ es el compañero de anomalía | argumento físico sobre resultados de código |
 
 ## 1. Lo básico
@@ -179,25 +181,49 @@ raíces de D₈³ dieron lo mismo.)*
 
 ## 7. R1545: el censo de las redes con bloques E (Z6-II)
 
-**Qué recorre** (`z6ii_gut_rows`). Todos los elementos con forma de 6A de E₈³, D₁₆E₈, A₁₇E₇,
-D₁₀E₇², A₁₁D₇E₆ y E₆⁴ (los de front-a-12, con V_K de tipo Coxeter); sus planos A₂(2) agrupados por
-det K′ y por tipo; solo las clases con **3 | D₁ y H1**. Para cada una, el grupo gauge de todos los
-levantamientos admisibles y, para cada grupo con un factor GUT (A_n con n ≥ 4, D_n con n ≥ 5, E_n),
-el espectro exacto de un levantamiento.
+**Qué recorre** (`z6ii_gut_rows`, [`scripts/front_a15_census.py`](../scripts/front_a15_census.py),
+22 min con una CPU). Todos los elementos con forma de 6A de E₈³, D₁₆E₈, A₁₇E₇, D₁₀E₇², A₁₁D₇E₆ y E₆⁴
+de front-a-12 (**309**; 213 con V_K de tipo Coxeter, los únicos que el motor sabe tratar); sus planos
+A₂(2) agrupados por det K′ y por tipo; solo las clases con **3 | D₁ y H1** (H1 probado en un plano de
+cada tipo). Para cada una, el grupo gauge de todos los levantamientos admisibles y, para cada grupo
+con un factor GUT (A_n con n ≥ 4, D_n con n ≥ 5, E_n), el espectro exacto de **un** levantamiento.
 
-**Qué sale (parcial; el censo es de horas y lo que sigue es lo recorrido hasta el cierre de esta
-sesión, ver §9).** El primer elemento de E₈³ (4A₂ ∣ D₄ ∣ D₄, el 4A₂ deja **SU(9)**, E₈ ⊃ SU(9)) ya
-lo tiene casi todo:
+**Recuento** *(código)*:
 
-| D₁ | grupo GUT de ejemplo | familias netas | de dónde |
-|---|---|---|---|
-| 36 | SU(9) × **SO(10)** × SU(2) | **3 × 16** de SO(10); 3 de SU(5) ⊂ SU(9) | 16: 4 del sector ½ menos 1 neto del sin girar |
-| 36 | SU(9) × **E₆** × SU(3) | 6 × 27 (o 27̄); 2 de SU(5) ⊂ SU(9) | |
-| 36 | SU(9) × SU(6) × SU(3)² | 3 de SU(9), 3 de SU(6) | |
-| 18 | SU(9) × SU(4) × SU(2)⁴ × SU(3) | 3 de SU(5) ⊂ SU(9) | |
-| 9 | SU(9) × SU(2)⁶ | 3 de SU(5) ⊂ SU(9) | |
+| paso | número |
+|---|---|
+| elementos | 309 (E₈³ 62, D₁₆E₈ 48, A₁₇E₇ 14, D₁₀E₇² 95, A₁₁D₇E₆ 63, E₆⁴ 27) |
+| con alguna clase 3 \| D₁ | 169 |
+| con alguna clase 3 \| D₁ y H1 | 39 |
+| con un grupo GUT en esa clase | **33** |
+| filas (factor GUT, grupo gauge, plano) | 447 |
 
-**El modelo SO(10) en detalle** (`so10_engine`, D₁ = 36, H1): grupo SU(9) × SO(10) × SU(2) × U(1)s.
+**Familias netas por tipo** (número de filas):
+
+| factor | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 9 |
+|---|---|---|---|---|---|---|---|---|
+| SU(n) ⊃ SU(5) (10 + 5̄) | 35 | 46 | 51 | **171** | 33 | 12 | 9 | 6 |
+| SO(10) (16) | 20 | — | 4 | **5** | 5 | — | 11 | — |
+| E₆ (27) | 5 | — | 2 | **9** | 5 | — | 3 | — |
+
+(En SO(2n) con n ≥ 6 los espinores son vectoriales bajo SO(10), y E₇ no da 27 quirales.)
+
+**Con D₁ = 3** solo aparecen los dos elementos de E₈³ de §3–§5: SU(6) o SU(7), siempre con 3
+familias. **Con D₁ más grande** aparecen los demás grupos:
+
+| grupo | familias netas | D₁ | ejemplo | de qué sectores |
+|---|---|---|---|---|
+| SO(10) | 3 × 16 | 6 | E₈³: 3A₂ ∣ A₁+A₅ ∣ D₄, SU(3)⁵ × SU(2)² × SO(10) | 4 sin girar − 1 del ½ |
+| SO(10) | 3 × 16 | 36 | E₈³: 4A₂ ∣ D₄ ∣ D₄, SU(9) × SO(10) × SU(2) | 4 del ½ − 1 sin girar |
+| E₆ | 3 × 27 | 12 | E₈³: A₂+D₄ ∣ A₂+D₄ ∣ 2A₂, SU(3)² × SU(6) × E₆ | todas sin girar |
+| E₆ | 3 × 27 | 12, 36 | D₁₆E₈, E₈³ (varios) | todas sin girar |
+| SU(9) | 3 de SU(5) (84 + 9 × 9̄) | 9, 18, 36 | E₈³: 4A₂ ∣ D₄ ∣ D₄ | 84 sin girar; 9̄ del ⅙ y del ⅓ |
+
+El E₆ con 3 × 27 del sector sin girar es el mecanismo de E₈ ⊃ SU(3) × E₆ en estado puro (el (3, 27)
+de E₈); el de D₁ = 12 vive en el mismo elemento que el modelo SU(6) de D₁ = 3, en otra clase de
+planos.
+
+**El modelo SO(10) de D₁ = 36 en detalle** (`so10_engine`, H1): grupo SU(9) × SO(10) × SU(2) × U(1).
 
 | sector | SO(10) | SU(9) |
 |---|---|---|
@@ -206,21 +232,28 @@ lo tiene casi todo:
 | ⅓ | singletes | (9, 2) × 3 + 3 × 9̄ |
 | ½ | **4 × 16** + 4 × (10, 2) | singletes |
 
-Netos: **3 × 16** de SO(10) (4 − 2 + 1). El SU(9) lleva 84 + 9 × 9̄ (12 + 3 − 6 = 9): es el
-contenido del modelo de SU(9) de «unificación del sabor» de Frampton *(referencia a confirmar; no
-la registro)*, y da 3 familias de SU(5). Aquí **el sector ⅙ sí aporta piezas de familia**: los 9̄
-de SU(9) contienen 5̄ de SU(5) (d^c y L), de un solo lado, como pide R1525. *(Código: R1545.)*
+Netos: **3 × 16** de SO(10) (4 − 2 + 1). El SU(9) lleva 84 + 9 × 9̄ (12 + 3 − 6 = 9), que da 3
+familias de SU(5) (es el contenido de un modelo de SU(9) de «unificación del sabor» de Frampton;
+*referencia a confirmar, no la registro*).
 
-**Lo que enseña.** El número neto de familias toma valores 1 a 6 según el modelo, y D₁ vale 9, 18 o
-36 con 3 familias netas. **El 3 de las familias no sigue a D₁**: viene del bloque E₈ que lleva la
-gran unificación (SU(3) × E₆, SU(9) con su Λ³, …).
+**El sector ⅙ en todo el censo.** En las 447 filas, el sector ⅙ aporta **cero** dieces netos de
+SU(5), cero dieciséis de SO(10), cero veintisiete de E₆ y cero espinores de SO(12) o SO(14). Solo
+aporta 5̄ (dentro de 9̄ de SU(9) o de 6̄ de SU(6)): los 5̄ contienen d^c (3̄ de color) y L, nunca el 3 de
+color, de nuevo de un solo lado. Es R1525 visto desde la gran unificación: **el sector ⅙ puede llevar
+la mitad 5̄ de una familia, nunca la mitad 10**. *(Código, todas las filas del censo.)*
+
+**Lo que enseña.** El número neto de familias toma valores de 0 a 9 según el modelo, y 3 familias
+netas aparecen con D₁ = 3, 6, 9, 12, 18, 24, 36 y 72. **El 3 de las familias no sigue a D₁**: viene
+del bloque E₈ que lleva la gran unificación (SU(3) × E₆, SU(9) con su Λ³, …). Que el 3 sea el valor
+más frecuente es lo esperable de E₈ ⊃ SU(3) × E₆.
 
 ## 8. R1546: el cuadro grande
 
 **Respuesta a la pregunta 1 (dónde).** Con D₁ = 3 y H1, las familias de gran unificación viven
 solo en N(E₈³), en el bloque E₈ girado por **A₂ + D₄**: SU(6) con 3 × (15 + 6̄ + 6̄), del sector sin
 girar y del sector ½. Con 3 | D₁ más grande aparecen SO(10), E₆ y SU(9). En ningún caso calculado
-hay un multiplete de familia completo (16, 27, 10 + 5̄) en el sector ⅙.
+hay un multiplete de familia completo (16, 27, 10 + 5̄) en el sector ⅙: en 447 filas del censo, el
+sector ⅙ nunca aporta un 10, un 16 ni un 27 netos.
 
 **Respuesta a la pregunta 2 (¿familias = puntos fijos?).** En los dos modelos con D₁ = 3 el número
 neto es **3**, pero **no son los puntos fijos**: es el 3̄ de un SU(3)_F gauge del mismo E₈. Qué se
@@ -257,10 +290,14 @@ no impide familias GUT, solo las empuja a los sectores sin girar y ½.
   singlete de SO(10), E₆ y SU(6), o lleva solo 9̄ de SU(9) (de un solo lado).
 * **Callejón:** Pati–Salam en D₈³ y D₁₀E₇² (R1544).
 * **Callejón:** «familias = puntos fijos» en los modelos GUT (R1543).
-* **Cobertura del censo.** Solo Z6-II (planos A₂(2)), solo clases con 3 | D₁ y H1 (probado en un plano
-  de cada tipo), y un levantamiento por grupo gauge. Z6-I (planos A₂ de raíces) no tiene espectros
-  en este motor: `e_census_rows` da solo la cota del grupo gauge (sin recorrer entero). Cuántos
-  elementos cubrió el censo de esta sesión se dice en el registro R1545.
+* **Cobertura del censo.** Completo para Z6-II (planos A₂(2)) en las seis redes con bloques E, pero
+  solo clases con 3 | D₁ y H1 (probado en un plano de cada tipo), solo elementos con V_K de tipo
+  Coxeter (213 de 309) y un levantamiento por grupo gauge. Las redes solo A/D salen sin GUT con
+  D₁ = 3 (R1541), pero con D₁ = 6 o 12 no las he recorrido.
+* **Z6-I no cubierto.** El motor del marco del desplazamiento solo sabe Z6-II. Para Z6-I (planos A₂
+  de raíces) `e_census_rows` da una cota del grupo gauge sobre todos los μ, sin espectros, y no lo
+  he recorrido entero (una prueba en E₈³ mostró SO(10) y SU(6) posibles también en planos A₂).
+  *Abierto.*
 
 ## Referencias
 

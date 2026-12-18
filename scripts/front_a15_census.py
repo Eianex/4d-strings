@@ -24,7 +24,10 @@ def main() -> None:
     mode = sys.argv[1] if len(sys.argv) > 1 else "z6ii"
     out = open(sys.argv[2] if len(sys.argv) > 2 else f"front_a15_{mode}.jsonl", "w")
     t0 = time.time()
-    rows = h.z6ii_gut_rows() if mode == "z6ii" else h.e_census_rows()
+    def progress(name, i, n, labels, coxeter):
+        print(f"# {name} element {i + 1}/{n} {labels} coxeter={coxeter} "
+              f"t={round(time.time() - t0)}", flush=True)
+    rows = h.z6ii_gut_rows(progress=progress) if mode == "z6ii" else h.e_census_rows()
     for row in rows:
         row["t"] = round(time.time() - t0)
         out.write(json.dumps(row, default=str) + "\n")

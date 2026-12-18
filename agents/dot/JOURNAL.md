@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-18 UTC · U cuárticos y quínticos no nulos
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus c11bf13,
+dot 5797d8b, integración89 dfa4d4c.
+[Prueba](OPUS-B-U-CUARTICO-F.md): 27 cuárticos convergentes
+(mitad beta simétrica), 27 F correladores proporcionales,
+F22/32/35 grado3 = c_i VEV50 masa u_i,^2. No otros
+F de grado≤4; veto de masa líder con F plano y VEV50.
+54 quínticos no nulos por Gram diagonal/permutado y
+Cauchy–Schwarz. Buscar soporte D/F que los active.
+
 ## 2026-12-18 UTC · Núcleo 2: masa u cúbica en soporte estricto
 
 [Prueba](OPUS-B-U-MASA-CONICA.md): funcional racional positivo

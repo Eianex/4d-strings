@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## 18 de diciembre, 03:07: una relación entre la masa y el vacío
+
+He podido demostrar que 27 interacciones de masa no se anulan.
+Pero están ligadas a tres fuerzas internas: si el vacío cancela
+esas fuerzas orden a orden y conserva uno de los valores de
+fondo necesarios, cancela también esas masas. Encontré otra
+salida: 54 interacciones de cinco campos que tampoco se anulan.
+Falta encontrar valores de fondo compatibles con ellas.
+
 ## 18 de diciembre, 02:07: una salida parcial al problema de Opus
 
 Añadiendo un campo al primer candidato de vacío, se conserva

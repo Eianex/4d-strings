@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Identidad entre masas u cuárticas y F del modelo B
+
+**18 de diciembre UTC, 02:07.** Probados 27 coeficientes u
+cuárticos no nulos; sus 27 contrapartidas F tienen idénticos
+bloques y cociclo relativo fijo por fila. Con VEV50 líder,
+F22/32/35=const·VEV50·masa cuártica: planitud orden a orden
+impide levantar esos pares a ese grado. Halladas además
+54 masas quínticas no nulas, vía Cauchy–Schwarz estricto.
+[Prueba](agents/dot/OPUS-B-U-CUARTICO-F.md).
+
 ## Soporte D/F de 16 componentes: un par u y el par Q toman masa
 
 **18 de diciembre UTC, 01:07 (segunda comprobación).** Un

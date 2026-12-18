@@ -11223,7 +11223,9 @@ title = "Front B-22: in all 28 consistent D_1 = 3 Z6-I models of R1442 the net c
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
-state = "active"
+state = "superseded"
+reason = "front-b-25: the -6 is confirmed by the exact modular engine without the projection hypothesis (R1450), but the conclusion 'exactly three net families excludes Z6-I and selects 1/2 + 1/3 + 1/6 = 1' is false: a Z6-I model with D_1 = 6 has net 6 - 9 = -3 (R1453)"
+superseded_by = "R1450"
 date = "2026-12-17"
 depends_on = ["R1442", "R1441", "R1436"]
 assumptions = ["theta^2 acts trivially on level-matched theta^2-twisted states (T-transformation), so a theta-orbit of length 2 of momenta keeps D_2 invariant states; not checked against the full partition function", "census scope of R1442"]
@@ -11247,7 +11249,9 @@ title = "Front B-22 one-sentence synthesis: 6A (chosen by D = 4 and the 3) plus 
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
-state = "active"
+state = "superseded"
+reason = "front-b-25: the link 'three net families forces a half-turn' is false (R1453: Z6-I with D_1 = 6 gives net -3); corrected sentence in R1454"
+superseded_by = "R1454"
 date = "2026-12-17"
 depends_on = ["R1441", "R1442", "R1443", "R1444", "R1401", "R1505", "R1421"]
 evidence = ["notes/front-b-22.md"]
@@ -11856,3 +11860,60 @@ date = "2026-12-18"
 depends_on = ["R1461", "R1475", "R1476"]
 assumptions = ["order-one prefactors, no Green-Schwarz term, |W_1| = |W_2| as a proxy for the true minimum of V (standard racetrack estimate)", "Re S ≈ 2 for g^2 ≈ 1/2 at level 1"]
 evidence = ["tests/test_front_b27.py::test_r1477_racetrack_height", "notes/front-b-27.md"]
+[[result]]
+id = "R1450"
+title = "Front B-25 (supersedes R1443, same numbers, no hypothesis): the exact SL(2, Z) engine (front_a3.Orbifold: every Z(a, b) from the untwisted traces by T and S, projection (1/6) sum_b Z(a, b), integrality asserted) gives, in every consistent D_1 = 3 Z6-I model of the Weyl census (24 in N(E6^4), 4 in N(D10E7^2)) and in every chiral shift coset, for each of the 9 family charges q the net index chi(q) = #left - #right per CPT sector pair: (0) 0, (1, 5) +3, (2, 4) -9, (3) 0, net -6. Modular closure of all 36 Z(a, b) to 1e-13 (E6^4 VI and a D10E7^2 model). U(1)^6 anomalies: none in E6^4; in D10E7^2 a single anomalous U(1) of universal Green-Schwarz form C_ijk = alpha (t_i G_jk + t_j G_ik + t_k G_ij), Tr Q_i = 12 alpha t_i (hep-th/9612066)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1442", "R1120"]
+assumptions = ["Weyl census scope of R1442", "engine input: standard lift of the Weyl element (order 6 by H1), eigen-angles 6A on the 22 internal left directions and (1/6, 1/6, 1/3) with fermion twist (0, 1/6, 1/6, -1/3) on the right"]
+evidence = ["tests/test_front_b25.py::test_r1450_z6i_net_minus_six_from_the_engine", "tests/test_front_b25.py::test_r1450_engine_input_is_modular_invariant", "tests/test_front_b25.py::test_r1450_all_d1_three_z6i_models_net_minus_six", "notes/front-b-25.md"]
+slow_evidence = ["tests/test_front_b25.py::test_r1450_all_d1_three_z6i_models_net_minus_six"]
+
+[[result]]
+id = "R1451"
+title = "Front B-25: the (6A | Z6-II) model on N(D4^6) of R1501 (plane class det K' = 1728, D = (3, 3, 8)) has, from the exact engine, net index +3 for each of its 27 family charges in each of its 8 chiral shift cosets, all from the 1/6 sector pair: (0) 0, (1, 5) +3, (2, 4) 0, (3) 0. The theta^2 and theta^3 sectors (fixed planes) and the untwisted sector carry no net family charge. No U(1) anomaly; modular closure 2e-13"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1501", "R1120", "R1441"]
+evidence = ["tests/test_front_b25.py::test_r1451_d4_6_z6ii_net_three", "notes/front-b-25.md"]
+
+[[result]]
+id = "R1452"
+title = "Front B-25: Z6-II on a spacetime plane with roots, K = A2 (right lattice E6, Weyl class A5 x A1, det'(1 - theta) = 12): D_1^2 = 1296 * 12 / det K' with 3 det K' = det N^w i^2 gives D_1 = 6 D_L / i, i in {1, 3}, so D_1 = 3 never occurs. Over the 1539 Weyl-census elements of E6^4 and D10E7^2 the formula holds; the consistent ones have D_1 in {4, 6, 12, 24, 36, 72} (D_1 = 2 never passes). Exact engine: E6^4 element VI (D_L = i = 3) is consistent with D_1 = 6, modular closure 2e-13, no anomaly, net +6 per family charge from the 1/6 pair only; D10E7^2 with D_L = i = 1: net 6 with one Green-Schwarz U(1); D_1 = 4: no chiral coset"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1440", "R1441", "R1442", "R1120"]
+assumptions = ["Weyl census scope of R1442"]
+evidence = ["tests/test_front_b25.py::test_r1452_z6ii_on_a2_is_consistent_with_d1_six", "tests/test_front_b25.py::test_r1452_z6ii_on_a2_family_count", "tests/test_front_b25.py::test_r1452_d1_formula_never_three", "notes/front-b-25.md"]
+
+[[result]]
+id = "R1453"
+title = "Front B-25 correction (dead end reported early): 'exactly three net families' does not select Z6-II. In N(E6^4) the Z6-I element VIII (host E6[4,0,1,0] fixing the A2, then E6[2,2,0,1], E6[0,2,1,1], E6[2,0,2,0]; D_L = 2, i = 1, D_1 = 6, 80 chiral cosets) is consistent and its first chiral coset gives, from the exact engine, (0) 0, (1, 5) +6, (2, 4) -9, (3) 0: net -3 per family charge, three net families with no half-turn. Partial scan by the engine (first chiral coset of the first 94 of the 233 consistent Z6-I census models, all in E6^4): D_1 = 3: 12 models, net -6; D_1 = 6: 19 models net -3 and 48 net +6; D_1 = 12: 9, net +12; D_1 = 36: 6, net +36; the theta^2 pair subtracts 9 or nothing; sectors 0 and 3 carry no family charge"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1442", "R1120"]
+evidence = ["tests/test_front_b25.py::test_r1453_z6i_with_d1_six_gives_three_net_families", "notes/front-b-25.md"]
+
+[[result]]
+id = "R1454"
+title = "Front B-25 corrected synthesis (supersedes R1445): 6A plus 'the three net families are the three fixed points of the 1/3 plane' (D_1 = 3 = net, no cancellation between sectors) forces Z6-II, hence 1/2 + 1/3 + 1/6 = 1: Z6-I with D_1 = 3 gives -6 (R1450) and Z6-II on a plane with roots A2 never has D_1 = 3 (R1452); Z6-II gives net D_1 in every computed model (R1451, R1452). 'Exactly three net families' alone does not (R1453). In the Weyl census the only plane with roots left for D_1 = 3 = net is K = A1 + <6> (det 12; its discriminant form glues only to A1 + A5, not to A2 + D4; D_1 = 12 D_L / i, so D_1 = 3 needs i = 4 D_L), not yet built; a rootless plane (Leech, N(D4^6)) works"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1450", "R1451", "R1452", "R1453", "R1441", "R1505", "R1401"]
+evidence = ["tests/test_front_b25.py::test_r1454_a1_plus_six_glues_only_to_a1_a5", "notes/front-b-25.md"]

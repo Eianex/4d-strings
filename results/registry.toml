@@ -15300,7 +15300,7 @@ evidence = ["lean:FourDStrings.FamilyPattern.lock", "notes/opus-b-democracy.md"]
 
 [[result]]
 id = "R5017"
-title = "Escape sector (Lean): in G = <theta> x <k> with k = theta^3_L a left-only involution (shift of class 3t = 0), the sector theta^a k^b has left twist w^(a+3b), right twist v^a and class a t; the sectors with antitriplet class -t and the left 6A ladder allowing norm 1/3 are exactly theta^5 (conjugate of the family sector, no left-handed class -t states by R5011) and theta^2 k (left w^5, right v^2, conjugate theta^4 k of class t). So theta^2 k is the unique sector that can host a left-handed norm-1/3 antitriplet; its right twist fixes the 1/2-plane, so its chirality must come from the projection by theta or theta k. Without k the only candidate is theta^5 (the lock R5016). Order-2 Wilson phases do not change Z/3 classes. Consistent with front-b-44 (theta^2 k slice) and dot #654 (antiquark slices at theta^2 k)"
+title = "Escape sector (Lean + scan data): in G = <theta> x <k> with k = theta^3_L a left-only involution (shift of class 3t = 0), the sector theta^a k^b has left twist w^(a+3b), right twist v^a and class a t; the sectors with antitriplet class -t and the left 6A ladder allowing norm 1/3 are exactly theta^5 (conjugate of the family sector, no left-handed class -t states by R5011) and theta^2 k (left w^5, right v^2, conjugate theta^4 k of class t). So theta^2 k is the unique sector that can host a left-handed norm-1/3 antitriplet; its right twist fixes the 1/2-plane, so its chirality must come from the projection by theta or theta k. Without k the only candidate is theta^5 (the lock R5016). Order-2 Wilson phases do not change Z/3 classes. Consistent with front-b-44 (theta^2 k slice) and dot #654 (antiquark slices at theta^2 k)"
 owner = "opus-5.5-b"
 claim_issue = 655
 status = "formal"
@@ -15308,7 +15308,7 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R5010", "R5011", "R5015", "R5016"]
 assumptions = ["k acts on the left as w^3 and carries a shift of trivial Z/3 class (front-b-44)"]
-evidence = ["lean:FourDStrings.EscapeSector.escape_sectors", "lean:FourDStrings.EscapeSector.no_escape_without_k", "notes/opus-b-democracy.md"]
+evidence = ["lean:FourDStrings.EscapeSector.escape_sectors", "lean:FourDStrings.EscapeSector.no_escape_without_k", "tests/test_opus_b_escape.py::test_r5017_escape_sector_matches_front_b44_scan", "notes/opus-b-democracy.md"]
 
 [[result]]
 id = "R5018"

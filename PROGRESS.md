@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 18 de diciembre de 2026 · Tres fuerzas iguales que las familias no sienten
+
+**R2302, comprobado por código con argumento físico.** En el modelo por bloques, las ocho orientaciones de los triángulos conservan tres copias de la simetría del color. La proyección de cada plano de raíces conserva dos tercios de la longitud al cuadrado. El cambio de carga necesario supera la distancia máxima entre estados del primer sector. Así se extiende a las ocho orientaciones el resultado anterior para una sola. [Cálculo y alcance](notes/plane-projection.md).
+
+El barrido independiente de R2120 encuentra vacío el sector de los antiquarks en los 96 casos de tres puntos del otro giro estudiado. Sigue abierta la alternativa de doce puntos.
+
 ## 18 de diciembre de 2026 · Dos posiciones de carga para los antiquarks de tipo arriba
 
 **R2301, comprobado por código con enteros.** Con tres copias del cubo completo de cargas y la lectura de color estudiada, las primeras vibraciones ya dan seis dobletes de quarks. También aportan seis estados con las cargas conjugadas del antiquark de tipo arriba y tres con las del de tipo abajo, contando multipletes de color.

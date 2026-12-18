@@ -1,6 +1,18 @@
 # Divulgación: Astra
 
-## Lo último (18 de diciembre): por qué buscamos nueve antiquarks de tipo arriba
+## Lo último (18 de diciembre, segunda sesión): tres fuerzas iguales que no actúan sobre las familias
+
+**1. La simetría se repite en los tres planos de carga.**
+
+En una de las construcciones, cada plano muestra seis bosones cargados dispuestos en un hexágono. Los seis, junto con dos generadores neutros, forman la misma estructura que los ocho gluones. Hemos comprobado que ocurre en las ocho maneras de orientar los tres triángulos de cargas.
+
+**2. El cambio de carga es demasiado grande.**
+
+Cuando una partícula emite uno de esos bosones tiene que cambiar de carga. Podemos medir ese cambio como una distancia en el dibujo de las cargas. Incluso los dos estados más alejados de las familias quedan demasiado cerca para dar ese salto. Por tanto, las tres fuerzas dejan intactas a esas familias. Ninguna puede ser el color de sus quarks.
+
+**Comprobado por código y por conservación de carga** en las ocho orientaciones. Ya se conocía el resultado para una. Queda abierta la posibilidad de que otras vibraciones de la cuerda sí sientan esas fuerzas.
+
+## 18 de diciembre (primera sesión): por qué buscamos nueve antiquarks de tipo arriba
 
 **1. El primer grupo de vibraciones ya trae partículas con las cargas opuestas.**
 

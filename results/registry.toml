@@ -590,3 +590,15 @@ depends_on = []
 claim_issue = 627
 assumptions = ["Three net copies of the full 27 weights in sector one, shared triality, colour reading 6Y=-x-y+2a-4b as in R2022 taken as input", "Sector two minus conjugate four, left squared projected length at most 2/3, Weyl complete signed characters. Net target only, no exclusion of mirrors or spectrum claim"]
 evidence = ["tests/test_triangle_quarks.py::test_quark_balance", "tests/test_triangle_quarks.py::test_anti_up_and_higgs", "tests/test_triangle_quarks.py::test_nine_is_a_net_requirement", "notes/triangle-quarks.md"]
+
+[[result]]
+id = "R2302"
+title = "In the block D4^6 shift frame all eight triangular sign choices retain three A2 root systems whose fixed-plane projection scales the metric by 2/3 and cannot connect first-sector family weights"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = []
+claim_issue = 629
+assumptions = ["Block shifts and fixed planes as specified in the note, 22 Cartan currents and no additional twisted vectors for the full algebra statement", "First-sector projected squared norm at most 1/3 and a triangular class in each charge block. Algebra only, not the global group"]
+evidence = ["tests/test_plane_projection.py::test_two_signs_and_all_dual_translations", "tests/test_plane_projection.py::test_no_projected_root_step", "notes/plane-projection.md"]

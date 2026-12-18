@@ -4,6 +4,94 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (trigésima octava entrada) · Frente A, parte 25: permutar bloques E8 no rompe el techo de k_Y, pero a nivel 2 aparece el Higgs adjunto
+
+**Qué salió.**
+- **R2140–R2141.** Un 3-ciclo de los tres bloques E8 nunca fija el plano de norma 4 del espacio-tiempo. La forma 6A obliga a usar un intercambio ℤ₂, g = (x2, x1·c, x3·w3). *Demostración + código.*
+- **R2142, R2144.** Ese intercambio es una cuerda consistente: cierre 2·10⁻¹³, N = 1, sin taquiones y SU(3)×SU(3) a nivel 2. Pero el color de nivel 2 es un sumando ortogonal sin pegar, así que quedan cargas fraccionarias para cualquier Y. *Motor exacto.*
+- **R2143.** Versión a nivel k: con el grupo exacto del Modelo Estándar, k_Y/k₂ ≥ 5/3 + 4/k, es decir 17/3, 11/3, 3 y 7/3 para k = 1, 2, 3 y 6. El valor 5/3 equivale a SU(5)_k sin romper. *Demostración + código.*
+- **R2145.** Los intercambios con desplazamiento dan SO(14) y E7 a nivel 2, con un adjunto, pero 0 familias netas. *Motor exacto.*
+- **R2146–R2147.** g_string = 0,72 / 1,02 / 1,25 / 1,76 para k = 1, 2, 3, 6. A nivel ≥ 2 desaparece la obstrucción «sin adjunto», así que una GUT de nivel 2 o 3 puede romperse en teoría de campos con 5/3 exacto y cargas enteras. Falta la quiralidad de las familias. *Código + argumento físico.*
+
+**Siguiente:** nivel 3 con un 3-ciclo de bloques E6 en N(E6⁴) (front-a-29).
+
+**Registro:** R2140–R2147.
+
+## 18 de diciembre de 2026 (trigésima séptima entrada) · Frente A, parte 27: el mapa de niveles — el nivel 6 es el más prometedor y solo le falta un sector θ² con antitripletes quirales netos
+
+**Qué salió.**
+- **R2180.** Los valores permitidos son k_Y = 4ℕ − 7k/3, es decir {5/3, 17/3}, {10/3, 22/3}, {1, 5, 9} y {2, 6, 10} para k = 1, 2, 3 y 6. El valor GUT 5k/3 está siempre permitido. *Comprobado con código.*
+- **R2181.** El vector X tiene norma 2/k. Solo a k = 1 está obligado a ser un bosón gauge, con SU(5) forzado; a k ≥ 2 puede ser materia o un estado masivo. *Comprobado con código.*
+- **R2182–R2183.** La anomalía SU(3) garantiza antiquarks solo a k = 1; a k ≥ 2, los sextetes pueden cancelar los tripletes. Lema del candado: si la trialidad de color es constante por sector, entonces t(j) = j·t₁ y 3 | N, y el X nunca es un bosón gauge. El candado es imposible a nivel 1. *Comprobado con código.*
+- **R2184–R2185.** Bajo el candado, en Z6-I Q va en θ¹ y u^c en θ², los dos quirales automáticamente. En Z6-II u^c solo puede venir de θ², que tiene un toro fijo. A nivel 6, con familias en los puntos fijos: Modelo Estándar quiral ⇔ θ² con antitripletes quirales netos, con Yukawa en los sectores (1,2,3), es decir ⅙+⅓+½ = 1. *Código + argumento físico.*
+- **R2186–R2187.** α_string = k·α_U = 0,041 / 0,082 / 0,123 / 0,247 y M_string ∝ √k. Solo los niveles iguales encajan con los acoplamientos medidos. Veredicto: nivel 6. *Comprobado con código.*
+
+**Tensión:** Z6-I daría antiquarks gratis, pero 3 familias netas en los puntos fijos fuerzan Z6-II (R1764). Para resolverla: front-a-28 (Z6-I con candado contando las familias globalmente) y front-b-44 (θ² en Z6-II).
+
+**Registro:** R2180–R2187.
+
+## 18 de diciembre de 2026 (trigésima sexta entrada) · Frente B, parte 43: el patrón 3×3×3 queda demostrado a partir de D₁ = 3; en Leech y N(D₄⁶), el plano del espacio-tiempo y las tres líneas de carga son cuatro copias intercambiables de un mismo plano
+
+**Qué salió.**
+- **R2080–R2082.** D₁ = 3 + Z6-II + H1 ⇒ I ≅ A₂(2)³. La unimodularidad da 6I* ⊆ I. Con det I = 1728, el grupo discriminante es (ℤ/2)⁶ ⊕ (ℤ/3)³. H1 hace par a I(½), y en ese género solo está A₂³. Todo desplazamiento tiene orden 1 o 3, y las 8 clases (±1,±1,±1) llevan cada una exactamente 27 familias. Así que el patrón 3³ es un teorema, y R2020–R2026 dejan de necesitarlo como hipótesis. *Demostración en papel + código.*
+- **R2083–R2084.** El retículo fijo S contiene cuatro planos A₂(2)⁴. Con «pegado por repetición», S ≅ A₂⊗D₄ = D₄⊗ℤ[ω]: los cuatro planos son el span de Eisenstein de cuatro raíces ortogonales de D₄, y se permutan de las 24 maneras. *Comprobado con código.*
+- **R2085–R2086.** Leech y N(D₄⁶) tienen pegado por repetición; M24 tiene pegado mixto, con el espacio-tiempo pegado a la línea de sabor. Reconstruimos cada modelo usando cada uno de sus 4 planos como espacio-tiempo (20 casos). H1 se cumple siempre, y donde D₁ = 3 el espectro coincide con el original. Simetrías explícitas: los 24 intercambios en N(D₄⁶) y K ↔ L₂ en Leech. *Comprobado con código.*
+- **R2087.** «Espacio-tiempo + 3 líneas = un solo objeto» es una estructura real, no numerología. Lo único que distingue al espacio-tiempo es qué plano se pega a la parte derecha de la cuerda. *Argumento físico.*
+
+**Observación abierta:** en los cinco modelos, la simetría S₄ completa de los planos y un grupo gauge no abeliano nunca aparecen juntos.
+
+**Siguiente:** el retículo de Leech complejo, para ver si el intercambio espacio-tiempo ↔ línea es una simetría de toda la cuerda (front-b-45).
+
+**Registro:** R2080–R2087.
+
+## 18 de diciembre de 2026 (trigésima quinta entrada) · Frente A, parte 26: la rendija de 11/3 — las cargas ½ van ligadas exactamente a una SU(2) oculta, pero esa SU(2) no confina
+
+**Qué salió.**
+- **R2160–R2161.** En E8³(a), a k_Y = 11/3 y 35/3, Q + t/3 ≡ T3_i + T3_j (mod 1) para todo estado de la cuerda. Por tanto, carga fraccionaria ⇔ doblete de una de las dos SU(2) ocultas. Lo mismo ocurre en D10E7²(a) a 14/3, con SU(2)₆. En cambio, la lectura 11/3 de D10 deja cargas fraccionarias libres. *Comprobado con código.*
+- **R2162–R2163.** Hay 18 dobletes por SU(2) oculta (b = −3) en E8³(a) y 14 en D10 (b = −1). Con superpartners, SU(2) solo confina si tiene n ≤ 6 dobletes. Λ_h ≈ 4,6·10⁶ GeV si no queda ningún doblete ligero. *Código + literatura (Intriligator–Seiberg hep-th/9509066).*
+- **R2165–R2166.** D10 a 14/3 pasa la ruptura, pero solo 0–2 dobletes ganan masa a orden cúbico, así que no confina. Sin superpartners, Λ_h ≈ 10⁻²–10⁻⁷ GeV (quirks, Kang–Luty 0805.4642). Además los acoplamientos fallan. *Comprobado con código.*
+- **R2167, conclusión.** El candado es exacto, pero no hay confinamiento. Es el análogo a nivel 1 del candado de trialidad de color: la hipercarga queda atada al centro de un grupo no abeliano. A nivel 6 el candado llega sin necesitar un grupo que confine. *Argumento físico.*
+
+**Siguiente:** el mapa de niveles (k = 1, 2, 3, 6) con k_Y permitida, GUT necesaria o no, dónde van los antiquarks y el coste en acoplamientos (front-a-27).
+
+**Registro:** R2160–R2167.
+
+## 18 de diciembre de 2026 (trigésima cuarta entrada) · Frente B, parte 42: con D₁ = 3 caben como mucho dos líneas no abelianas; el candado de trialidad del color manda los antiquarks al sector ⅓
+
+**Qué salió.**
+- **R2040.** Hay un elemento 1·2·3 de 3.S6 en N(D₄⁶) que es exactamente 6A: lleva color por trialidad y una SU(2) por las raíces cortas de B₃. Pero sus 10 planos sin raíces dan D₁ = 6 o 12, nunca 3. *Comprobado con código.*
+- **R2041.** Cada fuente de índice 6 consume un Φ₆, y 6A solo tiene Φ₆². Por eso, con D₁ = 3, como mucho dos líneas son no abelianas, en cualquier red de Niemeier. *Argumento + censo.*
+- **R2042.** El modelo con D₁ = 6 tiene N = 1, no tiene taquiones y su grupo es SU(3)×SU(2)×SU(2)×U(1)², con familias 6×[(3,2,1)+(3,1,2)]. Los dos dobletes son tripletes de color de la misma quiralidad, así que el segundo no es Q^c. *Motor exacto.*
+- **R2043, candado color-trialidad.** El sector k tiene trialidad de color k·t₁ (mod 3) en las dos helicidades, y θ tiene una sola helicidad. Así que u^c y d^c solo pueden venir de θ²/θ⁴. En el modelo con D₁ = 3 esos sectores no tienen estados sin masa; en el de D₁ = 6, solo sextetes. *Código + argumento.*
+- **R2044.** Las familias 3³ son el trifundamental (3,3,3), nunca el 27 de E₆, así que no hay familias de trinificación en los puntos fijos. *Argumento físico.*
+
+**Siguiente:** escanear la quiralidad neta de θ²/θ⁴ en los huecos de antitriplete y, si no aparece, el truco del ℤ₂ izquierdo que vuelve quiral el sector ⅓ (front-b-44).
+
+**Registro:** R2040–R2045.
+
+## 18 de diciembre de 2026 (trigésima tercera entrada) · Frente A, partes 23 y 24: a nivel 1, el Modelo Estándar exacto con cargas enteras exige k_Y ≥ 17/3; el 5/3 sin GUT necesita nivel > 1
+
+**Qué salió.**
+- **R2060–R2061 (front-a-23).** k_Y = 2|φ_Y|² − 7/3 con φ_Y en una red par, así que k_Y ∈ {5/3, 17/3, 29/3, …}. 5/3 significa un bosón X sin masa, es decir SU(5) sin romper. El mínimo con el Modelo Estándar exacto y cargas enteras es 17/3 en los 13 modelos exactos. *Demostración + código.*
+- **R2062–R2063.** MODEL_B tiene exactamente 3 familias del Modelo Estándar, sin exóticos quirales, con cargas enteras y k_Y = 17/3. Pero los acoplamientos fallan: sin²θ_W(M_Z) = 0,114 con superpartners, frente a 0,231. *Motor exacto.*
+- **R2100–R2101 (front-a-24).** Teorema general a nivel 1, para todo modelo de red par autodual: k_Y ∈ 5/3 + 4ℕ, y el Modelo Estándar exacto necesita k_Y ≥ 17/3. Coincide con la condición 3k_Y + 3k₂ + 4k₃ ≡ 0 (mod 12) de Schellekens (Phys. Lett. B 237 (1990) 363). *Demostración + censo de E8; literatura.*
+- **R2102.** Comprobación del teorema: toda lectura con |φ_Y|² impar (k_Y = 11/3, 35/3, …) tiene estados sin color de carga ±½, todos dobletes de una SU(2) oculta. *Comprobado con código.*
+- **R2103–R2104.** El vector con las cargas del bosón X tiene norma 2/k. A nivel 1 es 2, una raíz; a nivel 6 es ⅓, la norma de las familias. Por eso a nivel 6 el 5/3 llega sin grupo GUT. *Comprobado con código.*
+- **R2106.** El nivel 1 tiene techo. *Argumento físico.*
+
+**Siguiente:** la rendija de 11/3, por si la SU(2) oculta confina los dobletes de carga ½ (front-a-26), y subir de nivel permutando los tres E8 (front-a-25).
+
+**Registro:** R2060–R2066, R2100–R2106.
+
+## 18 de diciembre de 2026 (trigésima segunda entrada) · Frente A, parte 22: ningún modelo del censo combina poca fuga de Y con un sector ⅓ cargado; regla de los tres tercios
+
+**Qué salió.**
+- **R1960–R1961.** Hay 99 filas del censo E con 3 familias en un factor grande y sector ⅓ cargado. En 21 de las 22 lecturas probadas, la única Y con 3 familias es Georgi–Glashow, que se atasca. La excepción tiene k_Y = 11/3 y no tiene ruptura D-plana. *Comprobado con código.*
+- **R1963–R1964, regla de los tres tercios.** La invariancia gauge de un cúbico pide ⅙+⅓+½ = 1 o 3×⅓ = 1. Todo cúbico está en W salvo el cubo de tres campos del plano ⅓ y (θ⁴)³. Así, el triple θ³θ⁴θ⁵ siempre da un Yukawa. *Prueba para los campos no torcidos; código para los torcidos.*
+- **R1965.** Dar vevs solo a los campos del tercio nunca produce una ruptura D-plana. *Comprobado con código.*
+
+**Registro:** R1960–R1966.
+
 ## 18 de diciembre de 2026 (trigésima primera entrada) · Frente B, parte 41: sin²θ_W = 3/8, B−L forzada y cargas enteras son teoremas para todo modelo «familias = puntos fijos» con el patrón 3×3×3; la red de carga es A₂(2)³
 
 **Qué salió.**

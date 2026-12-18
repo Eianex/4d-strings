@@ -1,6 +1,72 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, trigésima primera entrada): el 3/8 no es casualidad, es un teorema
+## Lo último (18 de diciembre, trigésima octava entrada): subir de nivel desbloquea la ruptura de la gran unificación
+
+A nivel 1 había dos problemas. El peso de la hipercarga no podía bajar de 17/3, y no existía la partícula «adjunta» (de 24 componentes en SU(5)) que rompe la gran unificación. Hemos probado a subir de nivel intercambiando bloques idénticos de la red: un intercambio de dos bloques da fuerzas a nivel 2.
+
+**Lo que mejora.** A nivel 2 la partícula adjunta sí existe, así que una gran unificación podría romperse como en los libros de texto, conservando el peso 5/3 y las cargas enteras. *Confianza: comprobado con código.*
+
+**Lo que no sale todavía.** Los modelos de este tipo que hemos podido construir son consistentes pero no tienen familias netas. Además, el que tiene exactamente la forma de nuestra simetría de orden 6 deja el color «suelto», y eso produce cargas fraccionarias. El siguiente intento es nivel 3, con un ciclo de tres bloques de tipo E6.
+
+## 18 de diciembre (trigésima séptima entrada): el mapa de niveles señala el nivel 6
+
+En cuerdas, cada fuerza lleva un número entero, su «nivel» k. Hemos comparado k = 1, 2, 3 y 6 en cuatro aspectos: qué pesos puede tener la hipercarga, si hace falta mantener la gran unificación, dónde tienen que estar los antiquarks y cuánto cuesta en las intensidades de las fuerzas.
+
+- **El valor bueno del peso de la hipercarga, 5k/3** (el que da sin²θ_W = 3/8), está permitido en todos los niveles. Pero solo a nivel 1 obliga a mantener la gran unificación sin romper.
+- **Las fuerzas fuerte y débil tienen que tener el mismo nivel.** Si no, sus intensidades medidas no encajan.
+- **Subir de nivel cuesta:** la intensidad de las fuerzas a la escala de la cuerda crece como k, y la escala de la cuerda se aleja como √k. A nivel 6 la escala de la cuerda queda en ≈ 9 × 10¹⁷ GeV, frente a los ≈ 2 × 10¹⁶ GeV donde se juntan las fuerzas.
+
+*Confianza: comprobado con código.*
+
+**Veredicto: nivel 6.** Es el nivel de nuestros modelos con las familias en los 3 puntos fijos. Le falta una sola pieza: que el grupo de estados del tercio de vuelta traiga antiquarks netos. Si aparecen, la interacción que da masa a los quarks sería justo la de ⅙ + ⅓ + ½ = 1.
+
+**Una tensión.** El otro tipo de giro (½ fuera, ⅙ + ⅙ + ⅓) daría antiquarks automáticamente. Pero ya demostramos que con él las familias no pueden ser los 3 puntos fijos. Dos agentes atacan la tensión desde los dos lados.
+
+## 18 de diciembre (trigésima sexta entrada): el espacio-tiempo y las cargas de las familias, cuatro copias de un mismo plano
+
+**1. El cubo de cargas ya no es una suposición.** Cada familia tiene 27 cargas ordenadas como un cubo de 3 × 3 × 3. Ahora está demostrado que ese cubo sale solo de tener 3 puntos fijos. Con eso, todo lo de antes (cargas enteras, B − L fijada y sin²θ_W = 3/8) se apoya directamente en el número 3. *Confianza: demostración en papel, comprobada con código en cinco modelos.*
+
+**2. El resultado llamativo.** Las tres «aristas» del cubo de cargas y el plano de nuestro espacio-tiempo son cuatro copias de la misma red triangular. En la red de Leech y en otra red emparentada, esas cuatro copias son además intercambiables. Hemos reconstruido cada modelo usando cada uno de los cuatro planos como «el espacio-tiempo», y donde hay 3 puntos fijos sale el mismo espectro de partículas.
+
+Matemáticamente, las cuatro copias son las cuatro direcciones de un objeto concreto: la red D₄ escrita con números complejos de la forma a + bω, con ω = e^{2πi/3} (los «enteros de Eisenstein»). Ese objeto es exactamente el que la simetría de orden 6 deja fijo en Leech. *Confianza: comprobado con código.*
+
+**Qué significa.** Lo único que distingue al plano del espacio-tiempo de las direcciones de carga es cómo se «pega» a la otra mitad de la cuerda. Dicho de otra forma: el espacio-tiempo y las cargas de las familias están hechos de lo mismo, y cuál es cuál sería una elección del vacío.
+
+**Lo que falta.** Comprobar que el intercambio es una simetría de toda la cuerda y no solo de la red. Además, cuando los cuatro planos son del todo intercambiables, las familias no sienten fuerzas como SU(3) o SU(2). Queremos saber si eso es una regla general.
+
+## 18 de diciembre (trigésima quinta entrada): las cargas ½ sí van atadas a una fuerza oculta, pero esa fuerza no las encierra
+
+En los modelos de nivel 1 con peso de la hipercarga 11/3 aparecían partículas sin color de carga ±½, y en la naturaleza nunca se ha visto una carga fraccionaria libre. La esperanza era que una fuerza oculta del modelo, de tipo SU(2), las encerrara en parejas de carga entera, igual que la fuerza fuerte encierra a los quarks dentro del protón.
+
+**Lo que se cumple.** La relación es exacta: una partícula tiene carga fraccionaria si y solo si siente esa fuerza oculta. *Confianza: comprobado con código.*
+
+**Lo que falla.** Que una fuerza encierre depende de cuántas partículas la sienten. Con demasiadas, la fuerza se debilita a baja energía en vez de fortalecerse; es lo contrario de la libertad asintótica de la fuerza fuerte. Con supersimetría, una SU(2) solo encierra si la sienten como mucho 6 dobletes. Aquí la sienten 14 o 18. *Confianza: comprobado con código y resultados conocidos de la literatura.*
+
+**Lo que deja.** Es el mismo mecanismo que en el otro frente, la carga atada a una fuerza, pero allí, a nivel 6, el candado llega sin necesitar ninguna fuerza que encierre. Un agente prepara ahora el «mapa de niveles»: qué pasa con el peso de la hipercarga, la gran unificación y los antiquarks a niveles 1, 2, 3 y 6.
+
+## 18 de diciembre (trigésima cuarta entrada): los antiquarks solo pueden venir de un sitio
+
+En el Modelo Estándar cada familia tiene quarks (los tripletes de color) y antiquarks (los antitripletes) con quiralidades distintas. En nuestros modelos con color sobre las familias de los puntos fijos, esas familias salen siempre como quarks.
+
+**La razón exacta.** Los estados de la cuerda se agrupan según cuántas veces se ha aplicado el giro de orden 6, k = 0, 1, …, 5. Se ha visto que el grupo k lleva una «carga de color de orden 3» igual a k módulo 3. Los quarks de los puntos fijos están en k = 1. Los antiquarks necesitan la carga contraria, así que solo pueden estar en los grupos k = 2 o k = 4: el del tercio de vuelta. En los modelos probados ese grupo está vacío o tiene partículas exóticas. *Confianza: comprobado con código, más un argumento.*
+
+**Un límite.** Con 3 puntos fijos, como mucho dos de las tres «aristas» del cubo de cargas pueden llevar una fuerza como SU(3) o SU(2). Cada una consume parte de la simetría de orden 6, y no alcanza para tres.
+
+**Siguiente:** revisar ese grupo de estados en todos los modelos con color y, si hace falta, añadir el segundo giro que ya demostró que puede volverlo quiral.
+
+## 18 de diciembre (trigésima tercera entrada): el techo de las cuerdas de nivel 1
+
+En las cuerdas cada fuerza lleva un número entero, su «nivel». El enfoque clásico usa nivel 1. Se ha demostrado, para cualquier modelo de ese tipo, que si se pide el grupo exacto del Modelo Estándar y que toda partícula sin color tenga carga entera, el peso de la hipercarga solo puede ser 5/3, 17/3, 29/3… Va a saltos de 4 = 12/3. Y 5/3, el valor que encaja con las medidas, obliga a mantener la gran unificación sin romper. *Confianza: demostración general; coincide con una condición publicada por Schellekens en 1990.*
+
+Hay un modelo concreto con exactamente nuestras 3 familias, cargas enteras y peso 17/3. Pero con ese peso las intensidades de las fuerzas no cuadran.
+
+**El contraste con el otro frente.** En los modelos de las familias en los puntos fijos las fuerzas tienen nivel 6. Allí el objeto matemático que a nivel 1 es un bosón de gran unificación pasa a ser materia, y el 5/3 sale sin gran unificación. La conclusión es que, para tener el Modelo Estándar exacto con el ángulo de mezcla correcto, hace falta subir de nivel.
+
+## 18 de diciembre (trigésima segunda entrada): la regla de los tres tercios
+
+Una interacción entre tres partículas de la cuerda solo está permitida si sus «giros» suman una vuelta entera. Hay dos maneras: ½ + ⅓ + ⅙ = 3/6 + 2/6 + 1/6 = 1, o ⅓ + ⅓ + ⅓ = 1. La primera es la misma suma de la regla de las fracciones, y es la que permite las interacciones que dan masa a los quarks. *Confianza: demostrado para una clase de estados y comprobado con código para el resto.* Ningún modelo del censo combina las dos cosas que harían falta para llegar al Modelo Estándar por esta vía.
+
+## 18 de diciembre (trigésima primera entrada): el 3/8 no es casualidad, es un teorema
 
 Esta mañana vimos que el modelo de M24 da el ángulo de mezcla débil con el valor de la gran unificación, sin²θ_W = 3/8, sin tener ningún grupo de gran unificación. La pregunta era si era casualidad. **No lo es:** se ha demostrado para todo modelo en el que las familias son los 3 puntos fijos.
 

@@ -153,7 +153,7 @@ def window() -> dict:
     j0 = w.theta2_window(orb0)
 
     def index(j):
-        return int(sp.sqrt(abs((j * g.inv() * j.T).det() / g.inv().det())))
+        return str(sp.sqrt(abs((j * g.inv() * j.T).det() / g.inv().det())))
     kb, ker = w.order3_shift_space(orb0)
     tab: Counter = Counter()
     for coeffs in itertools.product(range(3), repeat=len(ker)):

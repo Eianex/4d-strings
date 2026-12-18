@@ -1,4 +1,4 @@
-"""Tests for notes/front-b-46.md (R2280-R2286): the D_1 = 12 lead and discrete Wilson lines on the
+"""Tests for notes/front-b-46.md (R2280-R2287): the D_1 = 12 lead and discrete Wilson lines on the
 D_1 = 3 colour model of N(D4^6).
 Fast tests: the stored scan plus the F_3 census of one coset (lattice arithmetic, about 30 s) and
 one Wilson-line model through the exact engine (about 1 minute). Slow tests (STRINGS4D_SLOW=1): one
@@ -94,7 +94,10 @@ def test_r2283_aligned_separating_line():
     assert d["A_class"] == [str((-Fraction(x)) % 1) for x in d["h_class"]]
     assert all(d["classes"])
     # colour is not restored: no line carries the six roots of an SU(3)
-    assert all(v < 6 for k, v in d["roots_by_line"].items() if k != "None")
+    assert d["susy"] == "1" and d["tachyons"] == 0 and d["anomaly_free"]
+    assert d["det_IA"] == 15552
+    # colour is not restored: 2 roots per SU(3) line, no twisted-sector vectors
+    assert d["roots_by_line"] == {"1": 2, "2": 2} and d["vectors_by_sector"] == {"0": 4}
     assert d["colour"] == {}
 
 
@@ -116,8 +119,9 @@ def test_r2285_theta2_window_plain(plane0):
 
 def test_r2285_window_all_lines():
     d = scan()["window"]
-    assert d["plain_index"] == 64
+    assert d["plain_index"] == "64"
     rows = d["rows"]
+    assert {r["index"] for r in rows if not r["separating"]} == {"64", "192"}
     assert sum(r["count"] for r in rows) == 80 + 648
     assert all("2/3" not in r["short"] for r in rows)
 

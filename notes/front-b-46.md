@@ -1,6 +1,6 @@
 # Frente B-46 · ¿Abre una línea de Wilson discreta la puerta de los antiquarks?
 
-Registros R2280–R2286 (issue #606). Autor `opus-5.5-high`, 18 de diciembre de 2026. Código:
+Registros R2280–R2287 (issue #606). Autor `opus-5.5-high`, 18 de diciembre de 2026. Código:
 [`src/strings4d/front_b46.py`](../src/strings4d/front_b46.py); pruebas:
 [`tests/test_front_b46.py`](../tests/test_front_b46.py) (las rápidas, unos dos minutos; las lentas,
 `STRINGS4D_SLOW=1`); barridos: [`scripts/front_b46_scan.py`](../scripts/front_b46_scan.py) →
@@ -39,7 +39,7 @@ esa clase nunca salen a la vez u^c y d^c. Dejó dos pistas:
 4. **Las que separan rompen el color (R2283).** Las 648 que desplazan las tres líneas dejan **2 de las 6
    raíces** de cada SU(3): SU(3)_color → SU(2) × U(1). La parte nueva de Γ_A no puede devolverlas
    (tiene la clase desplazada en las otras dos líneas). Solo en la clase alineada con −h un sector torcido
-   tiene clase (0, 0, 0); el motor exacto en ese caso: [RESULTADO ALINEADO].
+   tiene clase (0, 0, 0); el motor exacto en ese caso confirma: modelo consistente, pero solo 4 raíces (SU(2) × SU(2)) y ningún vector torcido. **El color no vuelve.**
 5. **Las que no separan no cambian el candado (R2284).** Si A no desplaza ninguna línea, Γ_A proyecta
    sobre el mismo I*: cada sector θʲgᵐ tiene cargas con n ≡ j en las tres líneas. El motor exacto en las
    22 que conservan algún SU(3) (plano 0, coset 0): todos consistentes (N = 1, sin taquiones, sin
@@ -63,6 +63,7 @@ esa clase nunca salen a la vez u^c y d^c. Dejó dos pistas:
 | R2284 | las que no separan: candado intacto; 22 modelos exactos sin θ², 27 tripletes y 0 antitripletes | código (motor, 22 modelos) |
 | R2285 | ventana de θ²: J = 2I*, J + 2h sin norma ⅔; igual con las 728 líneas | código (aritmética exacta) |
 | R2286 | hipercarga de trinificación: cargas exactas, k_Y = 10, sin²θ_W = 3/8; faltan −S27 zurdos en dos rebanadas | código (aritmética exacta) |
+| R2287 | veredicto: ninguna línea de Wilson izquierda de orden 2, 3 o 6 abre la puerta; siguiente paso | argumento sobre piezas comprobadas |
 
 ## 1. Lo básico (recordatorio)
 
@@ -148,8 +149,10 @@ Las 648 líneas que desplazan las tres líneas sí separan los sectores: θʲg�
 * **Nada lo devuelve desde Γ_A.** Una raíz de SU(3)_color tiene carga en el plano de color, clase
   (0, 0, 0). La parte nueva de Γ_A (m ≠ 0) tiene clase m·ε ≠ 0 en las otras líneas. Un sector torcido
   θʲgᵐ solo tiene clase (0, 0, 0) si j ≡ −mεᵢ en las tres líneas, es decir, si ε es proporcional a la
-  clase de h: **la clase alineada A ≡ −h**. El motor exacto en esa línea (det I_A = 15552, unos 45
-  minutos): [RESULTADO ALINEADO].
+  clase de h: **la clase alineada A ≡ −h**. El motor exacto en esa línea (det I_A = 15552, unos 20–45
+  minutos, 7 GB): consistente (N = 1, sin taquiones, sin anomalías U(1)), **solo 4 raíces (2 por línea,
+  SU(2) × SU(2)) y ningún vector en los sectores torcidos**. El color no vuelve. (Curiosidad con mente
+  abierta: en ese modelo θ² y θ⁴ sí tienen estados, 60 cada uno; pero ya no hay SU(3) de color.)
 
 ## 5. R2284: las que no separan dejan el candado como estaba
 
@@ -204,7 +207,7 @@ las 27 cargas de las familias da (3, 2)_{1/6} en las rebanadas 1 y 2, (3, 2)_{�
 abelianas distintas** (una con g = ⅓ para u^c, otra con g = −⅔ para d^c), en un sector con helicidad
 zurda. Con ⟨θ⟩ y con ⟨θ⟩ × ⟨θ³_L⟩ solo hay una rebanada (R2123); con líneas de Wilson de orden 3, ninguna.
 
-## 8. Veredicto y siguiente paso
+## 8. R2287: veredicto y siguiente paso
 
 **Veredicto.** En el modelo de color con D₁ = 3 de N(D₄⁶), **ninguna línea de Wilson discreta de
 orden 3 que actúe solo a la izquierda y conmute con el giro abre la puerta de los antiquarks manteniendo

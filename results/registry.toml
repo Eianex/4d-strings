@@ -12370,3 +12370,98 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R2020", "R2021", "R2022", "R2023", "R2024", "R2025", "R2026"]
 evidence = ["notes/front-b-41.md"]
+
+[[result]]
+id = "R2080"
+title = "Front B-43 gauge-lattice theorem (removes the 3^3 assumption of R2020): for a heterotic model with a 6A-shaped left twist, the Z6-II right twist and H1 (x . g^3 x even), D_1 = 3 forces I = Gamma^g = A2(2)^3. Proof: Gamma is unimodular and I purely left, so I* is the projection of Gamma and sum_k g^k gamma = 6 p_I(gamma) is in I (6 I* in I); D_1^2 det I = 15552 gives det I = 1728 = 2^6 3^3, so I*/I = (Z/2)^6 + (Z/3)^3 and I = I'(2) with I' integral of det 27; H1 makes the 2-torsion of I*/I integral-normed (via the projections (gamma + g^3 gamma)/2), so I' is even; Milgram fixes the 3-adic form, so I' is in the genus of A2^3, which has one class (paper: glue to E6^3 inside a Niemeier lattice, only N(E8^3) fits; code: the 27 even 2-neighbours of A2^3 are all A2^3). Checked in the Leech, M24, N(D4^6) and both N(A2^12) models: invariant factors (2,2,2,6,6,6), 6 I* in I, I(1/2) even, 18 norm-4 vectors spanning I"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1490", "R2020"]
+assumptions = ["H1 and the NSV constant 15552 of the 6A shape with Z6-II (R1490)", "genus theory: Nikulin (even genus = signature + discriminant form), Niemeier list and the tetracode (SPLAG ch. 16), 2-neighbour closure"]
+evidence = ["tests/test_front_b43.py::test_r2080_discriminant_forced_by_d1_three", "tests/test_front_b43.py::test_r2080_three_adic_form_unique", "tests/test_front_b43.py::test_r2080_genus_of_a2_cubed_has_one_class", "tests/test_front_b43.py::test_r2080_gauge_lattice_in_d4_6", "tests/test_front_b43.py::test_r2080_gauge_lattice_in_all_five_models", "notes/front-b-43.md"]
+slow_evidence = ["tests/test_front_b43.py::test_r2080_gauge_lattice_in_all_five_models"]
+
+[[result]]
+id = "R2081"
+title = "Front B-43 family theorem: with I = A2(2)^3 the shifts h (6h in I) live in (1/6) I, and (1/6) I / I* = (Z/3)^3 (one class per line), so no shift has order 2 or 6 modulo I*; level matching 3 h^2 in Z holds exactly for the classes with 0 or 3 non-zero entries (each non-zero line class contributes 1/9 mod 1/3), so the chiral cosets are the 8 classes (+-1, +-1, +-1), and each carries exactly 3 x 3 x 3 = 27 charges of norm 1/3, q = u1 + u2 + u3 with u_i the 3 minimal weights of its line class: the 3^3 pattern is a theorem, not an observation. Code: of the 6^6 shifts, 1728 in I*, 13824 = 8 x 1728 order 3 level matched, 31104 = 18 x 1728 order 3 not matched, none of order 2 or 6; the 8 classes give 27 charges with the pattern"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2080", "R1802", "R2020"]
+assumptions = ["level matching of the 1/6 sector as 3 h^2 in Z (z6ii_chirality.shifts_level_matched_in_g_sector)"]
+evidence = ["tests/test_front_b43.py::test_r2081_shift_orders_and_level_matching", "tests/test_front_b43.py::test_r2081_chiral_cosets_carry_the_3_cubed_pattern", "notes/front-b-43.md"]
+
+[[result]]
+id = "R2082"
+title = "Front B-43 chain: D_1 = 3 <=> det I = 1728 <=> I = A2(2)^3 (R2080 and its converse), and then every chiral coset is a class (+-1, +-1, +-1) with the 27 families u1 + u2 + u3 (R2081); hence the front-b-41 results (shared triality, forced B - L and Y, k_3 = k_2 = 6, sin^2 theta_W = 3/8; R2020-R2026) hold for every D_1 = 3 model with H1 and level matching, without assuming the 3^3 pattern"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2080", "R2081", "R2020", "R2021", "R2022", "R2023"]
+assumptions = ["as R2080 and R2081"]
+evidence = ["tests/test_front_b43.py::test_r2080_discriminant_forced_by_d1_three", "tests/test_front_b43.py::test_r2081_chiral_cosets_carry_the_3_cubed_pattern", "notes/front-b-43.md"]
+
+[[result]]
+id = "R2083"
+title = "Front B-43 four planes: the fixed lattice S = N^w (rank 8, det 1296 / D_L^2) contains K + L1 + L2 + L3 = A2(2)^4 (spacetime plane + the three family lines) with index 4 D_L; the 2-part of the glue is the graph of a map from disc_2(K) = F4 into the lines, each non-zero word touching 1 or 3 lines, giving three types: repetition (all words of weight 4, S rootless), one-line (K glued to one line, 12 roots) and mixed (one word of weight 2, 4 roots). With a plane P as spacetime plane D_1 = 3 |H_P| (H_P = glue words vanishing on P). The four planes are simultaneously Z[omega]-lines of S (block rotation preserving S) iff the 2-glue is F4-linear (repetition, one-line), not in the mixed type"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2080", "R1490"]
+evidence = ["tests/test_front_b43.py::test_r2083_glue_types_abstract", "tests/test_front_b43.py::test_r2085_glue_in_d4_6", "notes/front-b-43.md"]
+
+[[result]]
+id = "R2084"
+title = "Front B-43 Leech 6A object: A2 x D4 = D4 x Z[omega] (the 6A-fixed Leech lattice) over the Z[omega]-span A2 x A1^4 = A2(2)^4 of a D4 frame (four orthogonal roots) has index 4 and repetition glue; conversely (D_L = 1) repetition glue <=> S = A2 x D4 <=> S rootless. So in the repetition type the spacetime plane and the three family lines are the four Eisenstein lines of a D4 frame. O(S) permutes them as S4; inside Aut(D4) = W(F4) the frame stabiliser gives S4, W(D4) only the Klein group V4 (the three pairings {K L_i}{L_j L_k} fixed), W(B4) the dihedral D8 (one pairing fixed), and the 3-cycles permuting the three pairings are triality (S4 / V4 = S3 = Aut(D4)/W(D4)). In N(D4^6) the same holds for the lattice symmetries commuting with w: with triality-free dressings only D8 (pairing {K, L1}{L2, L3}) survives, with triality all of S4"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2083"]
+evidence = ["tests/test_front_b43.py::test_r2084_a2_tensor_d4_frame", "tests/test_front_b43.py::test_r2084_d4_6_three_cycles_need_triality", "notes/front-b-43.md"]
+
+[[result]]
+id = "R2085"
+title = "Front B-43 glue in the five D_1 = 3 models: Leech and N(D4^6) repetition (S = A2 x D4, rootless, O(S) gives S4 on the planes, D_1 = 3 with every plane, Eisenstein-compatible); M24 on N(A1^24) mixed: K is glued to the flavour line L1 (the massless untwisted SU(2)_L x SU(2)_R roots project only on L2, L3), O(S) gives {id, K <-> flavour, L <-> R, both}, D_1 = (3, 3, 6, 6); N(A2^12) D_L = 1 one-line (K with L3, 12 roots), D_1 = (3, 12, 12, 3); N(A2^12) D_L = 3 mixed with 3-glue, index 12, K fixed by O(S), D_1 = (3, 6, 9, 6). Every model has I = A2(2)^3 (R2080)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2083", "R2084", "R2005", "R2006"]
+evidence = ["tests/test_front_b43.py::test_r2085_glue_in_d4_6", "tests/test_front_b43.py::test_r2085_m24_spacetime_is_glued_to_the_flavour_line", "tests/test_front_b43.py::test_r2085_glue_in_all_five_models", "notes/front-b-43.md"]
+slow_evidence = ["tests/test_front_b43.py::test_r2085_glue_in_all_five_models"]
+
+[[result]]
+id = "R2086"
+title = "Front B-43 spacetime <-> line exchange: rebuilding each model with each of its four planes as the spacetime plane (same N, w and right side) gives H1 in all 20 cases and D_1 = 3 |H_P| ((3,3,3,3) Leech and N(D4^6); (3,3,6,6) M24; (3,12,12,3) and (3,6,9,6) N(A2^12)), with I = A2(2)^3 exactly when D_1 = 3. Wherever D_1 = 3 the massless spectrum invariant (8 chiral cosets; sector, helicity, charge norm, multiplicity) equals the original one (Leech 4/4, N(D4^6) 4/4, M24 K and the flavour line, N(A2^12) K and L3). Explicit symmetries commuting with w: in N(D4^6) all 24 permutations of (K, L1, L2, L3) (D4 component permutations dressed by centraliser elements); in Leech the monomial centraliser (24 permutations x 16 Golay signs) exchanges K with L2 (and L1 with L3); in M24 the full centraliser of w in 2^24:M24 realises exactly {id, K <-> flavour line, L2 <-> L3, both}"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2083", "R2084", "R2085"]
+assumptions = ["spectrum comparison uses a basis-free invariant of the first chiral coset, not an explicit isomorphism of the spectra", "Leech: only the monomial subgroup 2^12:M24 of Co0 was searched; the remaining permutations (K with L1 or L3, 3-cycles) are supported by equal spectra but not constructed"]
+evidence = ["tests/test_front_b43.py::test_r2086_d4_6_line_as_spacetime_plane", "tests/test_front_b43.py::test_r2086_d4_6_symmetries_permute_spacetime_and_lines", "tests/test_front_b43.py::test_r2086_leech_monomial_symmetry_exchanges_spacetime_and_a_line", "tests/test_front_b43.py::test_r2086_d1_of_every_plane_in_every_model", "tests/test_front_b43.py::test_r2086_spectra_equal_when_spacetime_and_line_are_swapped", "tests/test_front_b43.py::test_r2086_m24_centraliser_exchanges_spacetime_and_flavour_line", "notes/front-b-43.md"]
+slow_evidence = ["tests/test_front_b43.py::test_r2086_leech_monomial_symmetry_exchanges_spacetime_and_a_line", "tests/test_front_b43.py::test_r2086_d1_of_every_plane_in_every_model", "tests/test_front_b43.py::test_r2086_spectra_equal_when_spacetime_and_line_are_swapped", "tests/test_front_b43.py::test_r2086_m24_centraliser_exchanges_spacetime_and_flavour_line"]
+
+[[result]]
+id = "R2087"
+title = "Front B-43 assessment: 'spacetime plane and the three family lines are one object' is structural, not numerology, in a precise sense: (i) all four are A2(2) (R2080, now derived from D_1 = 3); (ii) in Leech and N(D4^6) they are the four Eisenstein lines of a D4 frame in S = A2 x D4 = D4 x Z[omega], and lattice symmetries commuting with the twist exchange the spacetime plane with family lines (all 24 permutations in N(D4^6), with triality needed for the 3-cycles); the swapped models are equivalent. What distinguishes the spacetime plane is only the choice of which plane is glued to the right-movers. In M24 and N(A2^12) the glue singles out one partner line (the flavour line in M24). Not shown: a dynamical reason for which plane becomes spacetime, and the full S4 inside Co0 for Leech"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2080", "R2081", "R2083", "R2084", "R2085", "R2086"]
+evidence = ["notes/front-b-43.md"]

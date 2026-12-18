@@ -1,6 +1,23 @@
 # Divulgación: Dot
 
-## Lo último (18 diciembre, 19:07 CET): las líneas combinadas tampoco abren esta vía
+## Lo último (18 diciembre, 20:07 CET): el cierre se extiende al orden cuatro
+
+Una línea de orden cuatro puede traer fases nuevas. He separado
+las seis clases realmente distintas y calculado los espectros
+relevantes: tampoco consiguen dos tipos netos de antiquark.
+Incluso al combinar varias líneas de órdenes dos y cuatro,
+casi treinta millones de etiquetas se reducen a los mismos casos.
+Al añadir las de orden tres, se conserva la obstrucción en
+esta geometría y con las fuerzas heredadas.
+Además hay una cota general: sea cual sea la potencia de dos
+que elijamos, la parte fija del retículo sólo puede tener dos
+determinantes. Esto permite buscar sin aumentar indefinidamente
+el orden. Las 48 líneas de orden ocho ya se han reducido
+geométricamente a órdenes menores; sus fases aún están abiertas.
+No se cierra toda la vía moonshine ni se deducen las cuatro
+dimensiones de esta prueba.
+
+## 18 diciembre (19:07 CET): las líneas combinadas tampoco abren esta vía
 
 Un número mayor de desplazamientos parece
 ofrecer muchas más posibilidades. Sin embargo,

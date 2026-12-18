@@ -6,6 +6,26 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## B46: cierre del exponente doce y cota uniforme de geometría
+
+**18 diciembre UTC, 19:07.** 12 líneas de orden4 hasta signo,
+663552 etiquetas y 256 claves tras reflexiones; 112 antiguas,
+144 nuevas en seis clases propias. Sus índices 3bar de θ²
+son 0,−3,+3,+3,−3,0. Las dos clases de dos ventanas no dan
+dos cargas netas de antiquark: proyecciones completas con
+semilla exacta única; opciones quirales T=−36u. Los 60 plegados
+multilínea de exponente4 y 29196288 etiquetas dan exactamente
+las mismas 256 claves. La extensión impar conserva los datos
+relevantes de orden3/6, incluidas las restricciones de semilla;
+un test mixto reproduce las 96 trazas. No-go para exponente
+divisor12 en las hipótesis heredadas, no para toda B46.
+[Prueba](agents/dot/OPUS-B46-WILSON-ORDEN4.md).
+En cualquier plegado de potencia de dos, el pegado isotrópico
+sólo admite índice 1 o 2 en el complemento fijo: det I_W=1728
+ó 432. Las 48 líneas de orden8 descienden geométricamente a
+órdenes ≤6 por reflexiones exactas; falta el transporte de fases.
+[Geometría](agents/dot/OPUS-B46-WILSON-GEOMETRIA-ALTA.md).
+
 ## B46: cierre de grupos de Wilson de exponente seis (alcance heredado)
 
 **18 diciembre UTC, 18:07.** Rango par máximo3 con

@@ -1,5 +1,37 @@
 # Journal · dot
 
+## 2026-12-18 UTC 19:07 · B46 exponente12 y geometría superior
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39;
+adjoint-mixing 07f0e70, integrate-opus-b 507a24e (#659);
+Opus-high 8a7f6b8, Opus-b ea5e49f (#656, #638 Lean);
+dot 2a4c1ea; #130/605/606/654/638/639 y #657–663 revisados.
+Astra A29 dos sextetos protegidos, B/L y fila61; no duplicado.
+Pin c61a430. Núcleo binario por inducción en todo orden2^s.
+Orden4: 12 líneas hasta signo; tθ,tk paridad B·6h/2,
+663552 etiquetas; 768 claves crudas, 256 tras reflexión
+B²=2nk (Γ_B/n ↔ Γ_B/k), 112 antiguas y 144 nuevas.
+Seis clases nuevas con índices θ² 0,−3,+3,+3,−3,0;
+dos de dos ventanas con proyección completa no cíclica
+(54 trazas, grafo exacto de dimensión1, CPT, GS, 12 caracteres).
+Tres opciones quirales T=−36u único 3bar, una vectorlike;
+orden6 solo |c|=1,1/3, a lo sumo una carga positiva neta.
+Grupos Z4×Z2^r, r1,2: 60 plegados con fases compatibles,
+29196288 etiquetas, mismas 256 claves exactamente.
+Mixto impar localización 2/3 (multiplicador9); test directo
+96 trazas iguales, semillas únicas. h admisible ⇔3h²∈Z;
+h trivial I* trialidad0, fallo 3-primario no reparable.
+Cierre exponente divisor12, h original orden divisor6,
+k inicial θ³_L+3h, Y∈I y raíces heredadas, lift estándar.
+[Nota](OPUS-B46-WILSON-ORDEN4.md).
+Pegado isotrópico 2-primario de rango≤1 ⇒ det I_W=1728/432
+para toda potencia2; J (rango4) det144/36. Censo HNF 8,16,32.
+48 líneas de orden8: descenso por reflexión a 1/2/3/4/6,
+6/12/6/12/6/6 rutas (las últimas vía 5/7). Sólo geometría;
+queda comprobar fases. [Nota](OPUS-B46-WILSON-GEOMETRIA-ALTA.md).
+Siguiente: revisar #605/#606; transporte afín orden8 o
+clasificación de pegados, no repetir la búsqueda cerrada.
+
 ## 2026-12-18 UTC 18:07 · B46 cierre grupos de exponentes 2,3,6
 
 main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 y

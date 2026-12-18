@@ -1,6 +1,20 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, cuadragésima segunda entrada): un modelo de gran unificación con 3 familias y con la pieza que faltaba
+## Lo último (18 de diciembre, cuadragésima tercera entrada): una segunda «llave» de orden 3 tampoco deja entrar a los antiquarks
+
+En el modelo del Leech, cada familia vive en los puntos fijos del giro, y sus cargas se reparten en tres «líneas» que juntas dan el patrón 3 × 3 × 3 = 27. Ayer vimos que, con un solo desplazamiento de la parte izquierda de la cuerda, los antiquarks de tipo up y de tipo down no pueden aparecer a la vez: los dos necesitan ser neutros bajo una de las líneas, y el patrón 27 nunca da estados así.
+
+La idea natural era añadir un segundo desplazamiento de orden 3 (un desplazamiento que, repetido tres veces, vuelve al punto de partida) que trate distinto a las tres líneas y las separe. Se han revisado todas las opciones posibles y el resultado es negativo, con una razón limpia:
+
+- La consistencia de la cuerda exige que el desplazamiento mueva o ninguna de las tres líneas o las tres a la vez, nunca solo una o dos. El motivo es aritmético: −1 no es el cuadrado de ningún número cuando se cuenta de 3 en 3 (los cuadrados de 0, 1 y 2 dan restos 0, 1 y 1, nunca 2). *Comprobado con código.*
+- Si mueve las tres líneas de forma distinta, se rompe la fuerza de color: de los 6 «bosones» de cada grupo de color solo sobreviven 2. *Comprobado con código.*
+- Si no las separa, todo queda como estaba: 27 tripletes de color y ningún antitriplete. *Comprobado con código.*
+
+Una buena noticia en medio: la hipercarga no es el problema. Se puede escribir de forma que dé exactamente las cargas de los quarks y antiquarks del Modelo Estándar, con la relación 3/8 entre fuerzas típica de la unificación. *Comprobado con código.* También queda cerrada la pista del plano con 12 puntos fijos, que no da dobletes de quarks (dot llegó a lo mismo por su cuenta).
+
+**Qué falta.** Faltan antitripletes de color de mano izquierda en dos rebanadas distintas de carga. La siguiente apuesta es combinar el desplazamiento con un tercio de vuelta solo de la parte izquierda, o usar desplazamientos que también muevan la parte derecha de la cuerda.
+
+## 18 de diciembre (cuadragésima segunda entrada): un modelo de gran unificación con 3 familias y con la pieza que faltaba
 
 En las cuerdas clásicas, de «nivel» 1, había dos problemas a la vez. El peso de la hipercarga no podía bajar de 17/3, cuando lo medido pide unos 5/3. Y faltaba la partícula que rompe la gran unificación, el llamado «adjunto», de 24 componentes en SU(5). Subir de nivel resolvía lo segundo, pero los modelos que habíamos construido no tenían familias.
 

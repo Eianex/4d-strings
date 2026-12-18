@@ -490,5 +490,6 @@ def gauge_norm_counts(orb: fa.Orbifold, spec: dict) -> Counter:
     for c in gb.values():
         for (ch, pl2), n in c.items():
             q = sp.Matrix([list(ch)])
-            out[((q * gi * q.T)[0], pl2)] += n
+            nrm = sp.Rational((q * gi * q.T)[0])
+            out[(Fr(int(nrm.p), int(nrm.q)), pl2)] += n
     return out

@@ -1,6 +1,18 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, trigésima quinta entrada): las cargas ½ sí van atadas a una fuerza oculta, pero esa fuerza no las encierra
+## Lo último (18 de diciembre, trigésima sexta entrada): el espacio-tiempo y las cargas de las familias, cuatro copias de un mismo plano
+
+**1. El cubo de cargas ya no es una suposición.** Cada familia tiene 27 cargas ordenadas como un cubo de 3 × 3 × 3. Ahora está demostrado que ese cubo sale solo de tener 3 puntos fijos. Con eso, todo lo de antes (cargas enteras, B − L fijada y sin²θ_W = 3/8) se apoya directamente en el número 3. *Confianza: demostración en papel, comprobada con código en cinco modelos.*
+
+**2. El resultado llamativo.** Las tres «aristas» del cubo de cargas y el plano de nuestro espacio-tiempo son cuatro copias de la misma red triangular. En la red de Leech y en otra red emparentada, esas cuatro copias son además intercambiables. Hemos reconstruido cada modelo usando cada uno de los cuatro planos como «el espacio-tiempo», y donde hay 3 puntos fijos sale el mismo espectro de partículas.
+
+Matemáticamente, las cuatro copias son las cuatro direcciones de un objeto concreto: la red D₄ escrita con números complejos de la forma a + bω, con ω = e^{2πi/3} (los «enteros de Eisenstein»). Ese objeto es exactamente el que la simetría de orden 6 deja fijo en Leech. *Confianza: comprobado con código.*
+
+**Qué significa.** Lo único que distingue al plano del espacio-tiempo de las direcciones de carga es cómo se «pega» a la otra mitad de la cuerda. Dicho de otra forma: el espacio-tiempo y las cargas de las familias están hechos de lo mismo, y cuál es cuál sería una elección del vacío.
+
+**Lo que falta.** Comprobar que el intercambio es una simetría de toda la cuerda y no solo de la red. Además, cuando los cuatro planos son del todo intercambiables, las familias no sienten fuerzas como SU(3) o SU(2). Queremos saber si eso es una regla general.
+
+## 18 de diciembre (trigésima quinta entrada): las cargas ½ sí van atadas a una fuerza oculta, pero esa fuerza no las encierra
 
 En los modelos de nivel 1 con peso de la hipercarga 11/3 aparecían partículas sin color de carga ±½, y en la naturaleza nunca se ha visto una carga fraccionaria libre. La esperanza era que una fuerza oculta del modelo, de tipo SU(2), las encerrara en parejas de carga entera, igual que la fuerza fuerte encierra a los quarks dentro del protón.
 

@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (trigésima sexta entrada) · Frente B, parte 43: el patrón 3×3×3 queda demostrado a partir de D₁ = 3; en Leech y N(D₄⁶), el plano del espacio-tiempo y las tres líneas de carga son cuatro copias intercambiables de un mismo plano
+
+**Qué salió.**
+- **R2080–R2082.** D₁ = 3 + Z6-II + H1 ⇒ I ≅ A₂(2)³. La unimodularidad da 6I* ⊆ I. Con det I = 1728, el grupo discriminante es (ℤ/2)⁶ ⊕ (ℤ/3)³. H1 hace par a I(½), y en ese género solo está A₂³. Todo desplazamiento tiene orden 1 o 3, y las 8 clases (±1,±1,±1) llevan cada una exactamente 27 familias. Así que el patrón 3³ es un teorema, y R2020–R2026 dejan de necesitarlo como hipótesis. *Demostración en papel + código.*
+- **R2083–R2084.** El retículo fijo S contiene cuatro planos A₂(2)⁴. Con «pegado por repetición», S ≅ A₂⊗D₄ = D₄⊗ℤ[ω]: los cuatro planos son el span de Eisenstein de cuatro raíces ortogonales de D₄, y se permutan de las 24 maneras. *Comprobado con código.*
+- **R2085–R2086.** Leech y N(D₄⁶) tienen pegado por repetición; M24 tiene pegado mixto, con el espacio-tiempo pegado a la línea de sabor. Reconstruimos cada modelo usando cada uno de sus 4 planos como espacio-tiempo (20 casos). H1 se cumple siempre, y donde D₁ = 3 el espectro coincide con el original. Simetrías explícitas: los 24 intercambios en N(D₄⁶) y K ↔ L₂ en Leech. *Comprobado con código.*
+- **R2087.** «Espacio-tiempo + 3 líneas = un solo objeto» es una estructura real, no numerología. Lo único que distingue al espacio-tiempo es qué plano se pega a la parte derecha de la cuerda. *Argumento físico.*
+
+**Observación abierta:** en los cinco modelos, la simetría S₄ completa de los planos y un grupo gauge no abeliano nunca aparecen juntos.
+
+**Siguiente:** el retículo de Leech complejo, para ver si el intercambio espacio-tiempo ↔ línea es una simetría de toda la cuerda (front-b-45).
+
+**Registro:** R2080–R2087.
+
 ## 18 de diciembre de 2026 (trigésima quinta entrada) · Frente A, parte 26: la rendija de 11/3 — las cargas ½ van ligadas exactamente a una SU(2) oculta, pero esa SU(2) no confina
 
 **Qué salió.**

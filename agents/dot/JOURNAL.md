@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-18 UTC 08:19 · B37: construcción E8³ color/débil
+
+Tras d080ebd (#621), pares de órbitas ortogonales ℓ6 con c1·c2=−1/6:
+24 Gram cruzados PSD, A2⁶/E8/D4². E8 patrón (1,−1,−1,0,0,0),
+fijo A2(2); W,W,W3 con W3 2 Coxeter A2 y 2 A2 fijos, F diagonal.
+H1, detI1728, 8 shifts. Dos A2 nivel6 comprobadas con Frenkel–Kac
+exacto Z[ζ6], Serre y Cartan, 16 pares. Ref (0,0,1,0,1,1):
+100 vectores, 22 neutros I, cierre 2.44e−13, N1, sin taquión/anomalía I.
+Índice por Weyl: θ¹/θ⁵ 9(3,3); θ³ (10bar,1)+(1,10bar), U y θ²/θ⁴ cero.
+9 Q netos y 10bar color, no SM. [Nota](OPUS-B37-E8-COLOR.md).
+Buscar otro encaje/sector θ² quiral; no es no-go de color en puntos fijos.
+
 ## 2026-12-18 UTC 08:07 · B37: unicidad A2³ y teorema de órbitas
 
 main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 176425c,

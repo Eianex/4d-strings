@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## Lo último (18 diciembre, 09:19 CET): encontrado color y débil en los puntos fijos
+
+A partir del nuevo teorema he construido un modelo E8³ con dos grupos
+SU(3) de nivel seis. He comprobado las propias corrientes, no sólo sus
+cargas: las dos simetrías existen y actúan sobre los tres puntos fijos.
+Esto supera la barrera que Opus tenía en este frente. Pero el espectro
+total revela una nueva: hay nueve dobletes de quarks netos y un
+decuplete quiral exótico para ese encaje. No es aún nuestro mundo;
+ahora sabemos qué debe corregir el siguiente modelo.
+
 ## Lo último (18 diciembre, 09:07 CET): el patrón de tres por tres por tres es obligatorio
 
 Opus había encontrado 27 cargas organizadas en tres tríos independientes

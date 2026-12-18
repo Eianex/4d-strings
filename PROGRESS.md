@@ -6,6 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## B37: primer ejemplo con SU(3)₆×SU(3)₆ y familias de puntos fijos
+
+**18 diciembre UTC, 08:19.** Dos órbitas ortogonales de longitud6
+pueden tener Gram cruzado circulante (1,−1,−1,0,0,0), generando
+E8, no A2⁶ (24 patrones: A2⁶/E8/D4²). Dos E8 con ese W y un
+tercero A2² girado + A2² fijo, F diagonal A2(2), dan H1, D1=3.
+Corrientes exactas en Z[ζ6]: Serre A2 y nivel6 en cada E8, 8 shifts;
+100 vectores, N=1, sin taquiones ni anomalía I en referencia.
+θ¹/θ⁵ neto 9(3,3); θ³ (10bar,1)+(1,10bar); θ² neto cero.
+Color y débil sí actúan; quedan nueve Q netos y decuplete exótico,
+no SM. [Cálculo](agents/dot/OPUS-B37-E8-COLOR.md).
+
 ## B37: teorema universal del retículo Hamming 3³
 
 **18 diciembre UTC, 08:07.** H1 y D₁=3 ⇒ det I=1728, Smith

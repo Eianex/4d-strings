@@ -1,6 +1,21 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, vigésima tercera entrada): la gran unificación tampoco salva a E8³(a)
+## Lo último (18 de diciembre, vigésima cuarta entrada): una balanza con dos platos
+
+El número k_Y mide cuánto «pesa» la hipercarga Y, la carga de la fuerza U(1) del Modelo Estándar, en comparación con las otras fuerzas. Para que las tres intensidades medidas encajen tiene que salir cerca de 5/3 ≈ 1,67. Ese es justo el valor de la gran unificación SU(5).
+
+Hoy entendimos por qué nuestros modelos daban siempre k_Y ≥ 11/3 ≈ 3,67. La hipercarga tiene que «vivir» en algún sitio de la red, y hay dos opciones:
+
+1. **Dentro de un grupo grande** (una SU(6) que contiene SU(5)). Entonces k_Y = 5/3 exacto, con 3 familias limpias. El problema: en estas cuerdas no hay ninguna partícula capaz de romper ese grupo hasta el Modelo Estándar.
+2. **En las direcciones «sueltas» de la red** (el plano sin raíces). Entonces la fuerza débil sí se puede romper. Pero las tres copias de cada partícula están «torcidas» unas respecto a otras, y eso obliga a k_Y ≥ 11/3.
+
+Es como una balanza: lo que ganas en un plato lo pierdes en el otro. *Confianza: demostración en papel y comprobación con código.*
+
+**Una matización honesta.** k_Y ≈ 11/3 no está prohibido en todas partes. Con superpartners y unas pocas partículas extra de cierto tipo, las intensidades también encajarían. Lo que pasa es que estos modelos concretos no tienen esas partículas.
+
+**Siguiente:** en otras construcciones, los grupos grandes se rompen sin ninguna partícula especial, con un segundo giro de la geometría. Vamos a probarlo aquí y a contar cuántas de las 3 familias sobreviven.
+
+## 18 de diciembre (vigésima tercera entrada): la gran unificación tampoco salva a E8³(a)
 
 El modelo E8³(a) tiene 3 familias, pero no conseguía la fuerza débil del Modelo Estándar. Probamos otra forma de leerlo. Dentro de él hay un grupo SU(6) que contiene SU(5), el grupo de la «gran unificación» de Georgi y Glashow (1974): en él los quarks y los leptones de una familia caben en solo dos bloques, un 10 y un 5̄. Además, con esta lectura el número de las intensidades de las fuerzas sale k_Y = 5/3, justo el valor clásico.
 

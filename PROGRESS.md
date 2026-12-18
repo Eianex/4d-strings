@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (vigésima cuarta entrada) · Frente A, parte 19: la pared de k_Y tiene causa estructural; o k_Y = 5/3 con una SU(6) irrompible, o k_Y grande con la fuerza débil rompible
+
+**Qué salió.**
+- **R1860.** Q es el triplete no torcido de tres SU(3), así que su hipercarga 1/6 sale entera de la SU(3) débil W. Eso fija k_Y = 1/3 + 2|y_U|² + 2|y_H|², donde U es el plano sin raíces y H los demás factores no abelianos. *Demostración en papel + código.*
+- **R1861–R1862.** En E8³(a), los campos del sector ⅙ tienen norma ⅔ en el plano sin raíces, y las tres copias están desalineadas. Una fórmula cerrada reproduce las nueve hipercargas (11/3, 17/3, 35/3). 11/3 es el mínimo porque las copias de u^c y e^c solo llegan a un producto −1/6, donde alinearse del todo pediría −2/3. *Comprobado con código.*
+- **R1863–R1864.** Las lecturas tipo GUT (color y SU(2) dentro de la SU(6) de E8³(a) o (b)) dan exactamente 3 familias, k_Y = 5/3 y cargas limpias. Pero a nivel 1 ningún campo rompe SU(5) hacia el Modelo Estándar. *Demostración + enumeración.*
+- **R1865.** k_Y ≈ 11/3 no está excluido en general, solo con el espectro ligero propio de estos modelos. Con superpartners y unos pocos pares vectoriales (un par de dobletes de quark, dos D, un L), 11/3 encaja con umbrales ≤ 1. Estos modelos no tienen esos dobletes de quark vectoriales. *Comprobado con código (un lazo).*
+- **R1866, imagen general.** Dos obstrucciones complementarias: Y dentro de un factor GUT da k_Y = 5/3 pero no se puede romper; Y en el plano sin raíces deja romper la fuerza débil pero da k_Y grande. *Argumento físico.*
+
+**Siguiente:** un segundo generador que conmute con el giro y rompa SU(6) como en los orbifolds-GUT, sin adjunto, contando cuántas familias sobreviven con k_Y = 5/3 (front-a-21).
+
+**Registro:** R1860–R1866.
+
 ## 18 de diciembre de 2026 (vigésima tercera entrada) · Frente A, parte 18: la lectura SU(6) de E8³(a) tampoco llega al Modelo Estándar; nace un filtro de dos condiciones
 
 **Qué salió.**

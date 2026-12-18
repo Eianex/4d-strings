@@ -11652,12 +11652,115 @@ title = "Front A-14 trinification-type reading of N(E8^3) (a): colour = one of t
 owner = "opus-5.5-high"
 claim_issue = 605
 status = "numerical"
-state = "active"
+state = "superseded"
+superseded_by = "R1552"
+reason = "front-a-16 (R1552): the 9 colourless doublets come from the 1/6 sector, not the untwisted one, and for k_Y = 11/3 and 35/3 there are colourless states with electric charge +-1/2 (only k_Y = 17/3 is free of fractional charges)"
 date = "2026-12-18"
 depends_on = ["R1533", "R1524"]
 assumptions = ["SU(2)_L inside an unbroken SU(3): the breaking SU(3) -> SU(2) x U(1) (Wilson line or vev) is not computed", "anomaly freedom checked for the traces listed, not for the mixing with the anomalous U(1) beyond Tr Y = 0"]
 evidence = ["tests/test_front_a14.py::test_r1533_sector_split_e8_3_a", "tests/test_front_a14.py::test_r1534_hypercharge_three_families_e8_3_a", "tests/test_front_a14.py::test_r1534_the_27_triplet_su3_has_no_sm_reading", "tests/test_front_a14.py::test_r1534_three_families_on_more_lifts", "notes/front-a-14.md"]
 slow_evidence = ["tests/test_front_a14.py::test_r1534_three_families_on_more_lifts"]
+
+[[result]]
+id = "R1550"
+title = "Front A-16 exact spectrum of N(E8^3) (a): the exact modular engine (front_a3.Orbifold: every twisted sector, T and S closure < 1e-6, projection) reproduces the shift-frame net chiral index sector by sector. N = 1 spacetime SUSY, no tachyons, the 1/3 sectors (theta^2, theta^4) have no massless state at all. Gauge group SU(3)_C x SU(3)_L x SU(3)_F (3A2 block) x SU(6) x SU(3)' (A2 + D4 block) x SU(2)^3 (D4 block) x U(1)^6. Net chiral content: (3, 3bar, 3) untwisted (quarks Q + D, a triplet of SU(3)_F) and, from the 1/6 sector, three copies (different U(1) charges) of (3bar,1,1;3') + (1,3,1;3') + (1,1,3bar;3') (81 states), plus a hidden sector (15,3bar'), 2 x 20, 2 x (6bar,3bar'), SU(2)^3 doublets and singlets"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1533", "R1534", "R1303"]
+survives = [{ id = "R1534", why = "only the net counts of R1534 (3 Q, 9 antitriplets, 9 anomaly-free hypercharges with k_Y in {11/3, 17/3, 35/3} and three net families) are used, and they are recomputed here with the exact engine", evidence = "tests/test_front_a16.py::test_r1552_hypercharges_family_groups_and_charges" }]
+assumptions = ["one chiral lift in the fast test, six more in the slow one", "representations read by Weyl orbits: only minuscule weights and roots occur (checked by the code)"]
+evidence = ["tests/test_front_a16.py::test_r1550_exact_engine_sector_by_sector", "tests/test_front_a16.py::test_r1550_r1553_more_chiral_lifts", "notes/front-a-16.md"]
+slow_evidence = ["tests/test_front_a16.py::test_r1550_r1553_more_chiral_lifts"]
+
+[[result]]
+id = "R1551"
+title = "Front A-16 anomalies of N(E8^3) (a): every non-abelian cubic anomaly cancels; exactly one anomalous U(1)_A, with universal Green-Schwarz ratios (Tr Q_A/24 = Tr Q_A^3/(3 k_A) = Tr Q_A T_f^2 for all eight factors = Tr Q_A Q_B^2 / 2 for the five other U(1)s = 3/2, no Q_A^2 Q_B terms). u_A has no component along any non-abelian factor, and all 9 hypercharges of R1534 are orthogonal to it"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1550"]
+assumptions = ["one chiral lift; normalisation: fundamental index 1/2, k_A = 2 |u_A|^2"]
+evidence = ["tests/test_front_a16.py::test_r1551_anomalies_and_green_schwarz", "notes/front-a-16.md"]
+
+[[result]]
+id = "R1552"
+title = "Front A-16 (correction and refinement of R1534): with colour = SU(3)_C and SU(2)_L inside SU(3)_L, the 9 anomaly-free hypercharges commute with every non-abelian factor except SU(3)_L, where they are the U(1) commuting with SU(2) (|P_L y|^2 = 1/6). Under them Q = (3,2;3_F) is a triplet of the unbroken SU(3)_F (untwisted) and u^c, d^c, D^c, L, e^c are triplets of SU(3)' (1/6 sector: the 9 colourless doublets come from the 1/6 sector, not the untwisted one as R1534 said); Y splits the three 1/6-sector copies into 1 (u^c) + 2 (d^c, D^c). Correction: for k_Y = 11/3 and 35/3 there are 16 net (32 in all) colourless states with electric charge +-1/2, all doublets of the hidden SU(2)s; only the three k_Y = 17/3 hypercharges respect the Standard-Model charge lattice (Q + t/3 integral) on the whole spectrum"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1550", "R1551", "R1534"]
+survives = [{ id = "R1534", why = "only the net counts of R1534 (3 Q, 9 antitriplets, 9 anomaly-free hypercharges with k_Y in {11/3, 17/3, 35/3} and three net families) are used, and they are recomputed here with the exact engine", evidence = "tests/test_front_a16.py::test_r1552_hypercharges_family_groups_and_charges" }]
+assumptions = ["one chiral lift; the half-charged states may be confined by the hidden SU(2)s (not computed)"]
+evidence = ["tests/test_front_a16.py::test_r1552_hypercharges_family_groups_and_charges", "notes/front-a-16.md"]
+
+[[result]]
+id = "R1553"
+title = "Front A-16 no-go for the Higgs route in N(E8^3) (a): no D-flat vev of colourless fields breaks SU(3)_L -> SU(2) x U(1). Lemma (paper proof): if every colourless field charged under an SU(3) is a triplet (or every one an antitriplet), D-flatness forces M = sum phi phi^dag = c 1, while an unbroken SU(2) inside it makes M of rank <= 1, so all vevs vanish. The massless spectrum (all 382 chiral superfields, every sector) has 3 colourless SU(3)_L multiplets, all (1,3;3') from the 1/6 sector, and no antitriplet; the same holds for SU(3)_F (only antitriplets). Independently, the Cartan-level LP with the FI term of U(1)_A (either sign) finds no D-flat combination of Y = 0, colourless, SU(2)-singlet weights that touches SU(3)_L, for all 9 hypercharges. The anomalous U(1) cannot help (u_A is orthogonal to SU(3)_L). Since the untwisted sector has no neutral moduli (Z6-II leaves no right-moving direction fixed), a continuous modulus is a charged vev and falls under the same no-go"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1550", "R1551", "R1552"]
+assumptions = ["spacetime SUSY unbroken (the D-terms are exact); with SUSY broken at M_S the breaking could only happen at a scale tied to M_S (not computed)", "colour and an SU(2) inside SU(3)_L (or SU(3)_F) required unbroken"]
+evidence = ["tests/test_front_a16.py::test_r1553_no_dflat_su3l_breaking", "tests/test_front_a16.py::test_r1553_lemma_numerically", "tests/test_front_a16.py::test_r1550_r1553_more_chiral_lifts", "notes/front-a-16.md"]
+slow_evidence = ["tests/test_front_a16.py::test_r1550_r1553_more_chiral_lifts"]
+
+[[result]]
+id = "R1554"
+title = "Front A-16 no discrete Wilson line: the 15552 admissible lifts mu = a.K'/6 of the E8^3 (a) element (the discrete Wilson lines of the shift frame) give only two gauge groups, SU(3)^4 x SU(6) x SU(2)^3 (13824 lifts) and SU(3)^5 x SU(7) (1728); no lift breaks the SU(3)s of the 3A2 block, and no genuine SU(2) factor (the A1s of the D4 block) sees a coloured doublet in any lift"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1550"]
+assumptions = ["only the lifts of this Weyl element and plane; a second generator (Z6 x Z_n) is a new model, not scanned"]
+evidence = ["tests/test_front_a16.py::test_r1554_lifts_give_two_groups_only", "tests/test_front_a16.py::test_r1554_no_genuine_su2_quark_doublets_any_lift", "notes/front-a-16.md"]
+slow_evidence = ["tests/test_front_a16.py::test_r1554_no_genuine_su2_quark_doublets_any_lift"]
+
+[[result]]
+id = "R1555"
+title = "Front A-16 running: at one loop (core-64 method, thresholds |delta| <= 1, alpha_string <= 1/4) the measured couplings allow k_Y <= 1.29 (SM + the model's own vector-like D, L, E pairs) and <= 1.50 (MSSM + the same pairs); the hypercharges of E8^3 (a) have k_Y >= 11/3 and do not fit. Even arbitrary extra vector-like Q, U, D, L, E (<= 3 each, >= 2 TeV) only reach 3.08 without and 7.28 with superpartners"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1552", "R991"]
+assumptions = ["one loop with the core-64 delta band; SU(3)_L, SU(3)_F, SU(3)' and the hidden groups assumed broken or decoupled at the string scale; the Y-charged hidden doublets would lower the window further"]
+evidence = ["tests/test_front_a16.py::test_r1555_running_windows", "notes/front-a-16.md"]
+
+[[result]]
+id = "R1556"
+title = "Front A-16 the three 1/6-sector copies of N(E8^3) (a) carry different U(1) charges; their pairwise differences have norm 5/3, lie in L* but not L (nor does 3 times them), and they are not a Z3 progression modulo L: the copies are not related by a lattice translation in the shift frame"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1550"]
+assumptions = ["one chiral lift; the Heisenberg (fixed-point) action in the shift frame was not constructed"]
+evidence = ["tests/test_front_a16.py::test_r1556_three_copies_not_a_translation", "notes/front-a-16.md"]
+
+[[result]]
+id = "R1557"
+title = "Front A-16 big picture of N(E8^3) (a): D = 4 and chirality (Z6-II, N = 1) hold; the net 3 of every Standard-Model field is the dimension of a fundamental of a gauged family group (SU(3)_F for Q, untwisted, from E8 roots; SU(3)' for u^c, d^c, L, e^c, 1/6 sector), not the D_1 = 3 fixed points, which is how it evades front-b-32's no-go B (Q does not come from fixed points). But the model is not the Standard Model: SU(3)_L cannot be broken D-flatly (R1553), no lift does it (R1554), and k_Y >= 11/3 contradicts the measured couplings at one loop (R1555). It is a trinification-like dead end in its present form; the 1/2 + 1/3 + 1/6 = 1 coupling rule is not used (the 1/3 sectors are empty)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1550", "R1552", "R1553", "R1554", "R1555", "R1556", "R1725"]
+assumptions = ["physical reading of code results; whether a SUSY-breaking-scale breaking of SU(3)_L could save it is not computed"]
+evidence = ["notes/front-a-16.md"]
 
 [[result]]
 id = "R1535"
@@ -11680,6 +11783,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-18"
 depends_on = ["R1531", "R1533", "R1534"]
+survives = [{ id = "R1534", why = "R1536 uses only the net three families and the sector split (quark doublets untwisted, antitriplets from the 1/6 sector); both are confirmed by the exact engine in R1550 and R1552, which correct other parts of R1534 (doublet sector, fractional charges)", evidence = "tests/test_front_a16.py::test_r1552_hypercharges_family_groups_and_charges" }]
 assumptions = ["the k g rule for theta^k is the R1531 argument applied to kV; in the 1/3 sector massless states are not ground states and the rule does not bind", "front-b-28 (R1480, R1486) is on branch opus-5.5-high/front-b-28, not yet in this registry"]
 evidence = ["notes/front-a-14.md"]
 

@@ -1,6 +1,76 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, sexta entrada): el modelo B da masa a todos, pero las fuerzas piden un precio
+## Lo último (18 de diciembre, decimoctava entrada): por qué no salían los antiquarks, y una salida elegante
+
+**El hecho.** Los 3 puntos fijos llevan una "carga de tres valores" que depende solo del sector: en un sector valen como un triplete y en otro como un antitriplete. En nuestro modelo, el único sector donde viven partículas quirales con puntos fijos es el de ⅙. Por eso todas salen con la misma orientación: quarks sí, antiquarks no. Ese único hecho explica a la vez todos los fallos de las últimas horas. *Una demostración breve y comprobaciones con código; algunos pasos son argumento físico.*
+
+**La salida.** Haría falta que el sector ⅓ también fuera quiral. Tiene justo 6 = 3 × 2 cargas, las que necesitan los antiquarks u y d. Si eso funciona, el único acoplamiento de masa permitido uniría un estado del sector ⅙ (el quark), uno del ⅓ (el antiquark) y uno del ½ (el Higgs). Es decir, **⅙ + ⅓ + ½ = 1 reaparecería como el acoplamiento del quark top.** *Conjetura; estamos construyéndolo.*
+
+## 18 de diciembre (decimoséptima entrada): cerramos la vía del modelo B
+
+**Qué se ha comprobado.** El modelo B fue el primero con exactamente 3 familias del Modelo Estándar. Hemos hecho la prueba decisiva, buscando un vacío donde todo funcione a la vez, y no la ha pasado ningún candidato. *Comprobado con código.*
+
+**Por qué falla.** La misma simetría que mantiene estable el vacío protege a unos quarks extra, que se quedan demasiado ligeros. Así que cerramos esta vía.
+
+**Lo que nos deja.** Conservamos lo aprendido: el mecanismo 3 + 2 + 1, que separa la fuerza fuerte, la débil y la hipercarga con saltos de ½, ⅓ y ⅙.
+
+## 18 de diciembre (decimosexta entrada): ¿familias porque hay 3 colores? No en este modelo
+
+**La idea.** Los modelos "3-3-1" tienen una propiedad famosa: solo son consistentes si hay tantas familias como colores. Probamos si nuestro modelo era de ese tipo.
+
+**Qué ha salido.** El lado débil se parece a un 3-3-1, pero el del color no: faltan los antiquarks. Tampoco aparecen moviendo los parámetros internos. El 3 de las familias y el 3 del color resultan ser dos treses distintos. *Comprobado con código.*
+
+## 18 de diciembre (decimoquinta entrada): los 3 puntos fijos como color
+
+**La idea.** Leer los 3 puntos fijos como los 3 colores de los quarks, en vez de como las 3 familias.
+
+**Qué ha salido.** Esa lectura da una fuerza de color consistente, pero sin antiquarks. *Comprobado con código.*
+
+## 18 de diciembre (decimocuarta entrada): siempre quarks, nunca antiquarks
+
+En las redes con bloques de tipo E, las familias sí llevan color. Pero en el sector que da las familias aparecen siempre quarks y nunca antiquarks. Por eso una familia completa del Modelo Estándar tendría que repartirse entre varios sectores. *Comprobado con código.*
+
+## 18 de diciembre (decimotercera entrada): el 3 de los puntos fijos hace una cosa o la otra
+
+El 3 de los 3 puntos fijos funciona o bien como número de familias, o bien como el triplete de una fuerza. Nunca hace las dos cosas a la vez. *Comprobado con código en una muestra.*
+
+## 18 de diciembre (duodécima entrada): una corrección sobre ½ + ⅓ + ⅙ = 1
+
+En la quinta entrada de hoy dijimos que pedir exactamente 3 familias netas obligaba a ½ + ⅓ + ⅙ = 1. **Eso era demasiado fuerte.** Con el cálculo exacto hemos encontrado un modelo con el otro giro (⅙, ⅙, ⅓) que da 3 familias netas por otra cuenta: 6 − 9 = −3. *Comprobado con código.*
+
+**Lo que sí se cumple.** Si se pide que las 3 familias sean justo los 3 puntos fijos del plano que gira ⅓ (un origen geométrico, no una resta entre sectores), entonces sale ½ + ⅓ + ⅙ = 1. *Argumento físico, apoyado en los cálculos.* Ahora estamos comprobando el último caso que podría estropearlo.
+
+## 18 de diciembre (undécima entrada): fuerzas nuevas, pero no son las nuestras
+
+**Qué esperábamos.** En la zona del espacio de formas donde las familias tienen masas distintas aparecen fuerzas nuevas del mismo tipo que el color y la fuerza débil, SU(3) y SU(2). Esperábamos que fueran las del Modelo Estándar.
+
+**Qué ha salido.** No lo son. Ninguna partícula siente a la vez una de esas SU(3) y una de esas SU(2), así que no hay quarks (que sienten las dos). Además, ninguna de esas fuerzas distingue entre las 3 familias. Son fuerzas "ocultas". *Comprobado con código.*
+
+**Qué deja abierto.** Una fuerza que sí actúe sobre las familias tendría que tocar el toro de los 3 puntos fijos. El siguiente paso es buscar fuerzas así, saliendo un poco de esta zona.
+
+## 18 de diciembre (décima entrada): el modelo B, en apuros
+
+En el mejor vacío del modelo B, unos quarks extra quedan protegidos por una simetría (la "regla R") y no pueden ganar suficiente masa. Por eso las intensidades de las fuerzas no encajan, con supersimetría de compañeros o sin ella. *Comprobado con código, con una parte de argumento físico.* Ahora se está haciendo una prueba decisiva. Si falla, se cerrará esta vía y se resumirá lo aprendido.
+
+## 18 de diciembre (novena entrada): de dónde vendría la violación de CP
+
+La violación de CP es la diferencia entre materia y antimateria. En este modelo tiene una sola fuente: un campo interno del toro, el "campo B". En el punto más simétrico es cero. *Comprobado con código.*
+
+La simetría de sabor por sí sola no da las mezclas medidas entre familias. Hay que romperla, y los ángulos no salen predichos. *Comprobado con código.*
+
+## 18 de diciembre (octava entrada): sin supersimetría, el toro tampoco se fija
+
+Hemos construido versiones del modelo de Leech sin supersimetría de compañeros, y algunas son consistentes. Pero en todas el toro tiende a hacerse cada vez más grande, sin pararse en el tamaño que darían las masas medidas. *Comprobado con código.*
+
+## 18 de diciembre (séptima entrada): el 3 de Leech y el color no conviven
+
+**Qué hemos buscado.** Redes que, como Leech, dan exactamente 3 copias y además tienen fuerzas no abelianas. Queríamos ver si alguna de esas fuerzas puede ser el color de los quarks.
+
+**Qué ha salido.** En las tres redes de este tipo que hemos encontrado, el 3 se conserva pero las familias nunca llevan color. La razón es una especie de "presupuesto de energía": a cada estado de familia le sobra muy poca energía, y convertirse en un triplete de color cuesta más de lo que le queda. *Barridos completos con código, y una demostración en una de las redes.*
+
+**Por qué importa.** Si esto se cumple siempre, explicaría por qué el modelo B, el único con quarks, tiene que romper una de las hipótesis del "3 de Leech". Lo estamos intentando demostrar en general.
+
+## 18 de diciembre (sexta entrada): el modelo B da masa a todos, pero las fuerzas piden un precio
 
 **Lo bueno.** Hemos encontrado vacíos estables en los que las 3 familias de quarks up, quarks down y leptones tienen todas sus acoplamientos de masa a órdenes razonables. *Comprobado con código, dando por buena la regla R.* La regla de selección que usamos (la "regla R") ha superado una comprobación independiente en dos de los sectores.
 
@@ -10,7 +80,7 @@
 
 Sin supersimetría no encaja, así que no se verían quarks extra en el LHC. *Comprobado con código.* Ahora toca ver qué mecanismo podría dar a esos quarks una masa tan grande.
 
-## 18 de diciembre (quinta entrada): ½ + ⅓ + ⅙ = 1 sale de pedir exactamente 3 familias
+## 18 de diciembre (quinta entrada): ½ + ⅓ + ⅙ = 1 sale de pedir exactamente 3 familias (corregido en la duodécima entrada)
 
 **Dos giros posibles.** Hay dos giros de orden 6 posibles para el lado derecho de la cuerda:
 - uno con ángulos ⅙, ⅓ y ½, que suman 1;

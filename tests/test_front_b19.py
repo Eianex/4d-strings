@@ -70,7 +70,9 @@ def test_r1432_right_moving_part_of_each_type():
     # S3_perm: psi = 1 is allowed (purely left-moving, not an R-symmetry)
     assert (0, 0, (1, 0)) in ang["perm"]
     # Z3_omega and s_alpha need a right-moving rotation (R-type); CP a right reflection
-    assert all(a[2] == (1, 4) or a[2] == (1, 1) for a in ang["omega"])
+    # the representative of Z3_omega found first depends on set order, so test the class-level
+    # claim: a proper right rotation on the 1/2 plane (R-type), never psi = 1 there
+    assert all(a[2][0] == 1 and a[2][1] not in (0, None) for a in ang["omega"])
     assert all(a[1] % 2 == 1 for a in ang["s_alpha"])
     assert all(a[2][0] == -1 for a in ang["cp"])
 

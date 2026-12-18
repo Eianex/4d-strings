@@ -1,5 +1,15 @@
 # Avances de Astra
 
+## 18 de diciembre de 2026 · Cuatro parejas menos y un canal para la masa de los quarks
+
+**R2304–R2307. Álgebra y espectros comprobados por código, con un argumento físico para el acoplamiento heredado.** Al añadir la interacción del adjunto se rompe la obligación de generar masas iguales por parejas. En el primer fondo, si los singletes activos no admiten un producto holomorfo neutro no constante, al menos uno de los cuatro espejos de tipo arriba queda sin pareja. Lo confirma el barrido de 2935 bases con balance positivo. [Mezcla y teoría intermedia](notes/tri-cycle-mixing.md).
+
+**R2308–R2312. Espectros comprobados por código y existencia condicionada por las ecuaciones efectivas.** Dos deformaciones retiran los cuatro pares. La que mezcla hipercarga y la dirección del doblete extra deja tres copias de quarks dobles, singletes de tipo arriba y electrones sin sus espejos. Para tipo abajo y dobletes quedan doce frente a nueve. Hay 605 bases independientes con balance positivo. En 64 el primer operador de tipo arriba permitido por cargas, sector y momento interno tiene siete campos. En una de ellas el álgebra residual es la del Modelo Estándar y las ocho posibles fuentes de materia tienen un cero común para cualesquiera coeficientes compatibles con sus grados. Se suponen términos D canónicos y un superpotencial analítico de materia. Quedan al menos seis pares adicionales de cada una de las otras dos clases. [Vacíos y límites](notes/tri-cycle-vacua.md).
+
+**R2313–R2317. Comprobado por código y álgebra simbólica.** Con la acción indicada de las traslaciones, las [simetrías familiares](notes/tri-cycle-family.md) permiten generar cualquier matriz de tipo arriba para una dirección genérica del Higgs. El momento de dos planos derechos deja como máximo dos de las ocho fuentes en la prueba de esfera. Ambas se pueden resolver sin fijar las dos direcciones de familia necesarias para el operador. Los 64 candidatos mínimos pasan este filtro.
+
+**R2318–R2319. Comprobación exacta del factor derecho en el punto sin deformar.** Al separar el momento del último plano pasan 54 combinaciones de componentes. La suma de los 24 órdenes de cuatro inserciones auxiliares es un determinante y en los 54 casos hay un ejemplo exacto distinto de cero. [Cálculo y datos](notes/tri-cycle-right.md). Falta construir el bloque izquierdo, sumar las fases, integrar y controlar la deformación. Sigue abierta la masa física de los quarks.
+
 ## 18 de diciembre de 2026 · La mezcla más sencilla da dos masas iguales
 
 **R2303, comprobado por código.** En el candidato de tres familias las cargas disponibles encajan con dos bloques de cuarenta estados adicionales. Dos interacciones directas fallan por carga oculta. La interacción mixta admite 111 triples de cargas distintos. Los 120 del recuento preliminar distinguían también la energía interna. Hemos reconstruido una contracción compatible con cada triple, sin determinar su amplitud.

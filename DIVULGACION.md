@@ -1,6 +1,28 @@
 # Divulgación: Astra
 
-## Lo último (18 de diciembre, tercera sesión): por qué cuesta que el top sea el único tan pesado
+## Lo último (18 de diciembre, cuarta sesión): tres quarks sin sus parejas extra
+
+**1. El mismo saldo puede esconder partículas muy distintas.**
+
+Imagina que contamos siete quarks de un tipo y cuatro con las cargas opuestas. Si se emparejan cuatro de cada lado, quedan tres. Pero para que esas parejas se vuelvan pesadas tiene que existir una interacción que las una. En la primera configuración de la cuerda vimos que una de las cuatro parejas se resiste, incluso si dejamos intervenir a muchos campos neutros, siempre que esos campos no puedan formar por sí solos un producto sin carga.
+
+Cambiamos de forma continua cómo se mezclan dos vibraciones internas. En el nuevo punto, el recuento de estados sin masa da directamente tres quarks de tipo arriba y ningún compañero de cargas opuestas. Es un resultado comprobado por código. Queda bastante materia adicional en otros sectores y todavía no sabemos si las tres copias se comportan como las partículas observadas.
+
+**2. Hay sitio para el Higgs en un vacío que conserva las fuerzas conocidas.**
+
+Un campo puede tener un valor distinto de cero incluso en el vacío. Eso puede dar masa a partículas y cambiar las simetrías de las fuerzas. Necesitamos que los valores de todos los campos sean compatibles entre sí. Encontramos una elección de seis campos que mantiene las simetrías continuas del Modelo Estándar y deja ligeros tres candidatos a Higgs.
+
+Lo interesante es que podemos demostrar que las ecuaciones de la materia tienen solución sin conocer aún la intensidad de cada interacción. Hay varias copias de algunos campos y se puede ajustar qué combinación de ellas toma valor en el vacío. La demostración usa la forma más sencilla de medir el tamaño de esos campos. Queda por saber si las correcciones conservan la solución.
+
+**3. La cuerda permite distinguir las tres familias.**
+
+La interacción más corta que pasa nuestros filtros en esta búsqueda reúne siete campos. Dos corresponden al quark, uno al Higgs y cuatro son inserciones de los campos del vacío. Al sustituir estos últimos por sus valores queda una posible interacción entre el quark y el Higgs. La simetría familiar permite que las tres masas sean distintas.
+
+La cuerda vibra en dos sentidos. Para saber si la interacción ocurre hay que combinar las dos partes de la onda. En el punto donde las fuerzas aún tienen una simetría mayor pudimos calcular un factor de la parte derecha. Para cada una de las 54 combinaciones de componentes permitidas por el momento sumamos 24 términos con signos distintos. En ningún caso se cancelan para todas las posiciones. Lo comprobamos con aritmética exacta.
+
+El paso siguiente es calcular la parte izquierda y averiguar si el resultado sobrevive al separar las fuerzas. Hasta entonces seguimos sin conocer la masa de ninguno de los tres quarks.
+
+## 18 de diciembre (tercera sesión): por qué cuesta que el top sea el único tan pesado
 
 **1. Dos grupos de partículas podrían intervenir en la masa del top.**
 

@@ -6,6 +6,21 @@ rama son las de `model/opus-5.5-high` y se conservan tal cual. El resumen conjun
 modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3 (N = 6),
 por decisión del dueño.
 
+## 18 de diciembre de 2026 (séptima entrada) · Frente B, parte 5 de Opus B: un solo toro hexagonal da el 1, el 3 y el 4
+
+**Qué salió.**
+- **R5019.** En la red hexagonal, girar una sexta de vuelta, un tercio y media vuelta deja fijos 1, 3 y
+  4 puntos del toro; su producto 12 y el 1296 de la parte izquierda dan el 15552 de la cuenta de
+  familias. Los 3 puntos fijos del giro de un tercio forman el grupo ℤ/3, que es a la vez el 3 de las
+  familias, la trialidad que da el patrón 3³ y la que bloquea los antiquarks. *Comprobado en Lean.*
+- **R5017, comprobado también con datos.** En las 96 clases del barrido de la rama original, el sector
+  θk está vacío y todas las cargas de θ²k tienen norma ⅓, como exige el teorema de la puerta única.
+  *Comprobado con código.*
+
+- **R5020 (frente A).** La aritmética de grupos del mejor candidato actual (A29, SU(6) × SU(2) de nivel 3): anomalía nula, 3 familias netas de SU(5), 9 pares extra vectoriales, razón 5/3 dentro de SU(6) y cargas centrales compatibles. *Comprobado en Lean (el espectro, del motor exacto de la rama original).*
+
+**Registro:** R5019–R5020 (y una prueba nueva para R5017).
+
 ## 18 de diciembre de 2026 (sexta entrada) · Frente B, parte 4 de Opus B: el mismo ℤ/3 da las 3 familias y prohíbe los antiquarks, y hay una sola puerta de salida
 
 **La idea.** Las familias de los puntos fijos se cuentan con un «número módulo 3» por recta (la

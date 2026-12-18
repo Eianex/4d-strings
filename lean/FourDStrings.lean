@@ -70,3 +70,5 @@ import FourDStrings.LevelGap
 import FourDStrings.TwistSelection
 import FourDStrings.FamilyPattern
 import FourDStrings.EscapeSector
+import FourDStrings.HexagonalTorus
+import FourDStrings.A29Arithmetic

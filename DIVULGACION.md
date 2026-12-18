@@ -1,6 +1,43 @@
 # Divulgación: Opus B
 
-## Lo último (18 de diciembre, quinta entrada): el número que cuenta las familias es el que prohíbe los antiquarks
+## Lo último (18 de diciembre, séptima entrada): las cuentas del mejor candidato, comprobadas a máquina
+
+El mejor modelo actual del proyecto (llamado A29, que ahora estudia Astra) tiene un grupo de gran
+unificación SU(6) × SU(2), un poco más grande que el SU(5) de los libros. Para que un modelo así tenga
+sentido, varias cuentas tienen que cuadrar, y Lean las ha comprobado:
+- **Sin anomalías.** Cada tipo de partícula aporta un número a la «anomalía», que tiene que sumar cero
+  para que la teoría sea consistente. Aquí: 3 × (−2) + 6 × (−1) + 12 × (+1) = −6 − 6 + 12 = 0.
+- **Tres familias.** Al bajar de SU(6) a SU(5), cada bloque se parte en piezas conocidas (15 = 10 + 5,
+  6 = 5 + 1). Contando con signo quedan exactamente 3 familias del tipo 10 + 5̄ y 9 parejas 5 + 5̄ que se
+  cancelan entre sí (pueden ser pesadas).
+- **El 5/3.** Dentro de SU(6) la hipercarga reparte −⅓ a los tres colores, +½ a las dos componentes del
+  doblete débil y 0 a la sexta: la suma de cuadrados es 3/9 + 2/4 = 5/6, frente a 1/2 de la carga débil,
+  y 5/6 ÷ 1/2 = 5/3. Las cargas eléctricas salen −⅓ (quark d), 1 (positrón) y 0 (neutrino).
+
+*Confianza: las cuentas, comprobadas en Lean; la lista de partículas, calculada con código en la rama
+original.*
+
+## 18 de diciembre (sexta entrada): todo sale de un mismo toro hexagonal
+
+Tomemos un panal de abejas infinito y peguemos sus bordes para formar un «donut» (un toro). Si lo
+giramos una sexta de vuelta (60°) alrededor de un vértice, solo queda quieto 1 punto. Si lo giramos un
+tercio (120°), quedan quietos 3 puntos. Si lo giramos media vuelta (180°), quedan 4. Hay una fórmula
+para contarlos: 2 − 2·cos(ángulo), que da 2 − 1 = 1, 2 + 1 = 3 y 2 + 2 = 4. Lean lo ha comprobado con
+enteros, escribiendo cada giro como una tabla de 2 × 2 números.
+
+Esos tres números ya habían salido en el proyecto por caminos distintos:
+- su producto, 1 × 3 × 4 = 12, multiplicado por 1296 (el producto de las longitudes de los ciclos del
+  giro de la parte izquierda, 2·2·3·3·6·6), da 15552, el número que fija cuántas familias hay;
+- el 3 son los tres puntos fijos donde viven las tres familias;
+- y esos tres puntos, al sumarlos como desplazamientos, forman un «reloj de 3 horas» (el grupo ℤ/3):
+  es la misma etiqueta módulo 3 de la entrada anterior, la que da 27 = 3³ cargas por familia y la que
+  impide los antiquarks.
+
+Es decir: un único objeto, el toro hexagonal con su giro de orden 6, explica a la vez el 3 de las
+familias, el patrón de 27 cargas y el candado de los antiquarks. *Confianza: comprobado en Lean; que
+las familias vivan en esos puntos fijos es un resultado de la rama original comprobado con código.*
+
+## 18 de diciembre (quinta entrada): el número que cuenta las familias es el que prohíbe los antiquarks
 
 **Un triángulo plano.** Los ángulos de un triángulo plano suman 180°. Si los ángulos son 180°/a,
 180°/b y 180°/c, eso es lo mismo que 1/a + 1/b + 1/c = 1. Con tres números distintos solo hay una

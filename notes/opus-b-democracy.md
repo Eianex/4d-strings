@@ -202,8 +202,30 @@ antitripletes zurdos; θ²k (izquierda w⁵, derecha v²) es el único candidato
 la clase de las familias. Como v² fija el plano ½, la quiralidad de θ²k solo puede venir de la
 proyección por θ o θk. Sin k el único candidato es θ⁵: el candado R5016.
 
-Es una condición necesaria, no una construcción: dice dónde mirar (y dónde no hace falta mirar) en los
+Es la versión formal de R2121–R2122 de front-b-44 (allí en papel + código, junto con la «rebanada única» R2124). Es una condición necesaria, no una construcción: dice dónde mirar (y dónde no hace falta mirar) en los
 barridos de líneas de Wilson de #654, que encuentran justamente las rebanadas de antiquarks en θ²k.
+
+## 12. R5019: un solo toro hexagonal
+
+Archivo [`lean/FourDStrings/HexagonalTorus.lean`](../lean/FourDStrings/HexagonalTorus.lean).
+
+En la red hexagonal ℤ[ω], con base (1, ω), multiplicar por ζ = 1 + ω (una sexta de vuelta) es la
+matriz M₆ = [[1, −1], [1, 0]]; su cuadrado es multiplicar por ω (un tercio) y su cubo, por −1 (media
+vuelta). Lean comprueba:
+
+* las trazas 1, −1, −2 = 2cos(2πa) dan los ángulos ⅙, ⅓, ½ de Z6-II;
+* det(1 − M) = 1, 3, 4: los puntos fijos de cada giro en el toro ℂ/ℤ[ω] (Lefschetz). Su producto es el
+  12 de R5004, ahora con enteros, y con el 1296 = 2·2·3·3·6·6 de los ciclos de 6A da 15552;
+* 1 − M₃ = P⁻¹ · diag(1, 3) · Q⁻¹ con P, Q de determinante 1, así que los 3 puntos fijos de la rotación de
+  ⅓ forman el grupo cíclico ℤ/3.
+
+**Lectura.** El 3 de las familias (D₁, los puntos fijos del plano de ⅓), la trialidad que da el patrón
+3³ (R5014) y la que bloquea los antiquarks (R5016) son el mismo ℤ/3, el de los puntos fijos de ω en el
+toro hexagonal. *Comprobado en Lean (la identificación de D₁ con esos puntos fijos es de R1260).*
+
+## 13. R5020: la aritmética del candidato A29 (frente A)
+
+Archivo [`lean/FourDStrings/A29Arithmetic.lean`](../lean/FourDStrings/A29Arithmetic.lean). Para el espectro neto 3·15̄ + 3·(6̄, 2) + 12·6 de SU(6)₃ × SU(2)₃ (R2245, motor exacto), Lean comprueba: la anomalía cúbica de SU(6) se anula (3·(−2) + 6·(−1) + 12 = 0); bajo SU(5) quedan 3 familias netas, sin anomalía, y 9 pares 5 + 5̄ vectoriales; 27 = 15 + 6·2; la adjunta tiene 35 + 3 = 38 estados; dentro de SU(6) la hipercarga tiene tr Y²/tr T₃² = (5/6)/(1/2) = 5/3 y cargas −⅓, 1, 0; y las cargas centrales visibles suman 262/15 < 22. Solo la aritmética es formal; el espectro es del motor.
 
 ## Qué significa
 

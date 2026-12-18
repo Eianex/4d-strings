@@ -12042,3 +12042,61 @@ date = "2026-12-18"
 depends_on = ["R1401", "R1505", "R1490", "R1441", "R1763", "R1444"]
 assumptions = ["H1, level matching and the theta^2-projection hypothesis (Vafa) as in R1762", "the Leech sentence is an assessment, not a claim"]
 evidence = ["tests/test_front_b35.py::test_r1763_general_formula_matches_the_front_b29_census", "tests/test_front_b35.py::test_r1761_lemmas_hold_on_every_d1_three_type", "notes/front-b-35.md"]
+
+[[result]]
+id = "R1800"
+title = "Front B-36 lemma (fixed planes): in the Z6-II right twist v = (1/6, 1/3, 1/2) every non-trivial proper power fixes a plane (g^2 the 1/2-plane, g^3 the 1/3-plane), so on the massless right-moving R states of every sector g^2 and g^3 have the same phases on both helicities (flipping the helicity and the fixed-plane H-momentum is a phase-preserving bijection). Every g-orbit of momenta of length > 1 is vector-like; chirality only comes from g-fixed momenta. In Z6-I, g^2 = (1/3, 1/3, 2/3) fixes no plane, and length-2 orbits can be chiral in sectors 0, 2, 4 (where the -q + y of R1762 live)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1505", "R1762"]
+assumptions = ["g^d acts on a right-moving state r by exp(2 pi i d r.v) times a helicity-blind factor (engine convention; Vafa)"]
+evidence = ["tests/test_front_b36.py::test_r1800_z6ii_chirality_only_from_fixed_momenta", "tests/test_front_b36.py::test_r1800_z6i_g_squared_fixes_no_plane", "notes/front-b-36.md"]
+
+[[result]]
+id = "R1801"
+title = "Front B-36 norm ladder: the right twist fixes no vector, so a g-fixed momentum is purely left in I (x) R and its U(1)^6 charge is the momentum itself; masslessness p^2 = -2 E_k - 2 N with the 6A left vacua E_k = -1, -1/6, -1/3, -1/2 and oscillator modes in (1/ord w^k) Z gives non-zero charge norms 2, 1/3, 2/3, 1 in the sectors 0, +-1, +-2, 3 (p^2 = 2 (1, 1/6, 1/3, 1/2)). The family norm 1/3 fits only the 1/6 sector pair"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1120", "R1800"]
+evidence = ["tests/test_front_b36.py::test_r1801_norm_ladder_of_the_6a_shape", "notes/front-b-36.md"]
+
+[[result]]
+id = "R1802"
+title = "Front B-36 theorem (converse of R1763, general): for any rank-24 even unimodular N, any 6A-shaped isometry, any spacetime plane and any level-matched shift h, the Z6-II model has net index D_1 ([q in C] - [-q in C]) per family charge q (q^2 = 1/3, C the 1/6-sector charges in I* + h): exactly D_1 when h has order 3 or 6 modulo I*, 0 (vector-like coset) when it has order 1 or 2. The untwisted, theta^2 and theta^3 sectors never carry a chiral fermion of norm-1/3 charge (R1800 + R1801). No 2- or 3-adic input is needed. Exact-engine cross-check: in Z6-II on N(D4^6) (rootless plane, D_1 = 3) and on N(E6^4) element VI (K = A2, D_1 = 6) every chiral charge has the ladder norm of its sector (theta^2 chiral charges have norm 2/3, theta^3 norm 1); the Z6-I twin breaks the ladder exactly where g^2 fixes no plane (norm 1 in sector 0, norm 1/3 in theta^2). In N(D4^6) (8), E6^4 VI and N(D16E8) on A1 + <6> (24) the chiral cosets are exactly the order-3 and order-6 shifts"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1800", "R1801", "R1451", "R1452", "R1491", "R1120"]
+assumptions = ["consistent model (Gamma even unimodular and preserved, H1, level matching)", "helicity-blind action of g^d on the right movers up to exp(2 pi i d r.v) (R1800)"]
+evidence = ["tests/test_front_b36.py::test_r1802_d4_6_engine_obeys_the_ladder", "tests/test_front_b36.py::test_r1802_rooted_plane_z6ii_obeys_the_ladder_and_z6i_breaks_it", "tests/test_front_b36.py::test_r1802_chiral_cosets_are_the_order_three_and_six_shifts", "notes/front-b-36.md"]
+
+[[result]]
+id = "R1803"
+title = "Front B-36 gauge bound: a massless vector of U(1)^6 charge c maps a family charge q (q^2 = 1/3) to another one only if q.c = -c^2/2, so c^2 <= 4/3 by Cauchy-Schwarz, with equality only for c = -2q, which lands in I* - h (another coset when the coset is chiral): only roots with c^2 < 4/3 can act on families, and roots with Cartan in I (c^2 = 2) never do (the H2 no-go R1285 seen from the ladder). In the rootless-plane D_1 = 3 Z6-II model on N(D4^6) the engine gives SU(3)^3 x U(1)^16 (rank 22, as R1507) with all 18 roots at c^2 = 4/3: the 27 family charges are singlets. SU(3)^3 contains SU(3) x SU(2) x U(1) as a subgroup (trinification pattern), but the families do not feel it; Leech gives only U(1)^6. Whether a rootless-plane model has roots with c^2 < 4/3 is open"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1802", "R1507", "R1285"]
+evidence = ["tests/test_front_b36.py::test_r1803_d4_6_families_are_blind_to_su3_cubed", "notes/front-b-36.md"]
+
+[[result]]
+id = "R1804"
+title = "Front B-36 equivalence: for a heterotic string with a 6A-shaped left twist on any rank-24 even unimodular lattice and an order-6 right twist with a 1/3-plane (Z6-I or Z6-II), consistent (H1, level matching) and with D_1 = 3: the net families are exactly the 3 fixed points of the 1/3-plane, with no partners in other sectors, if and only if the twist is Z6-II (<= R1802, => R1763), and for D_1 = 3 this is equivalent to a rootless spacetime plane (R1490 + R1441). Without D_1 = 3 the equivalence fails: Z6-I with order-6 shifts also nets D_1 (11 824 cosets with D_1 = 6 net +6, 5184 with D_1 = 12 net +12, R1492); what singles out Z6-II for every D_1 is that the norm ladder holds for every shift. The chain of R1764 is now a theorem in both directions at D_1 = 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1802", "R1763", "R1490", "R1441", "R1492", "R1764"]
+assumptions = ["H1, level matching and the helicity-blind right-moving action (R1800, R1762)"]
+evidence = ["tests/test_front_b36.py::test_r1804_equivalence_needs_d1_three", "tests/test_front_b36.py::test_r1802_d4_6_engine_obeys_the_ladder", "notes/front-b-36.md"]

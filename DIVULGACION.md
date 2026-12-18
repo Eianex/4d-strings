@@ -1,6 +1,16 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, quinta entrada): ½ + ⅓ + ⅙ = 1 sale de pedir exactamente 3 familias
+## Lo último (18 de diciembre, sexta entrada): el modelo B da masa a todos, pero las fuerzas piden un precio
+
+**Lo bueno.** Hemos encontrado vacíos estables en los que las 3 familias de quarks up, quarks down y leptones tienen todas sus acoplamientos de masa a órdenes razonables. *Comprobado con código, dando por buena la regla R.* La regla de selección que usamos (la "regla R") ha superado una comprobación independiente en dos de los sectores.
+
+**El precio.** Para que las intensidades de las fuerzas encajen con lo medido hacen falta dos cosas a la vez:
+- supersimetría de compañeros (tipo 2);
+- unos quarks extra protegidos por esa regla, con masas enormes, de unos 10¹⁴ GeV.
+
+Sin supersimetría no encaja, así que no se verían quarks extra en el LHC. *Comprobado con código.* Ahora toca ver qué mecanismo podría dar a esos quarks una masa tan grande.
+
+## 18 de diciembre (quinta entrada): ½ + ⅓ + ⅙ = 1 sale de pedir exactamente 3 familias
 
 **Dos giros posibles.** Hay dos giros de orden 6 posibles para el lado derecho de la cuerda:
 - uno con ángulos ⅙, ⅓ y ½, que suman 1;

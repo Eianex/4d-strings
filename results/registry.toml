@@ -10939,12 +10939,14 @@ title = "Model B has D- and F-flat vacua that cancel the FI term, keep SU(3)_c x
 owner = "opus-5.5-high"
 claim_issue = 605
 status = "numerical"
-state = "active"
+state = "superseded"
 date = "2026-12-17"
 depends_on = ["R1154", "R1160"]
 assumptions = ["stringent flatness weight by weight (sufficient, not necessary); non-holomorphic and SUSY-breaking effects ignored", "the 400 directions are LP vertices from random objectives, not all of them", "the R rule of R1160 for A and B; vacuum C needs only gauge invariance and the sector rule"]
 evidence = ["tests/test_front_a8.py::test_r1163_vacua", "tests/test_front_a8.py::test_r1163_r_rule_decides_flatness", "notes/front-a-8.md"]
 slow_evidence = ["tests/test_front_a8.py::test_r1163_vacua", "tests/test_front_a8.py::test_r1163_r_rule_decides_flatness"]
+superseded_by = "R1171"
+reason = "vacua B and C and most LP vertex directions violate off-diagonal D-flatness (two components of one multiplet differing by a root, R1170); the full count with that condition is R1171. Vacuum A is off-diagonal safe and its properties stand"
 
 [[result]]
 id = "R1164"
@@ -10958,6 +10960,7 @@ depends_on = ["R1163"]
 assumptions = ["single-weight vevs; a genuinely non-abelian D-flat configuration was not searched"]
 evidence = ["tests/test_front_a8.py::test_r1163_vacua", "notes/front-a-8.md"]
 slow_evidence = ["tests/test_front_a8.py::test_r1163_vacua"]
+survives = [{ id = "R1163", why = "this result uses vacuum A (and directions like it), which is off-diagonal D-flat; the fall of R1163 concerns vacua B and C and the 288 count (R1170)", evidence = "tests/test_front_a10.py::test_r1170_vacua_b_and_c_not_d_flat" }]
 
 [[result]]
 id = "R1165"
@@ -10971,6 +10974,7 @@ depends_on = ["R1163"]
 assumptions = ["generic (structural) rank: coefficients not computed", "the R rule of R1160"]
 evidence = ["tests/test_front_a8.py::test_r1164_masses_and_top", "notes/front-a-8.md"]
 slow_evidence = ["tests/test_front_a8.py::test_r1164_masses_and_top"]
+survives = [{ id = "R1163", why = "this result uses vacuum A (and directions like it), which is off-diagonal D-flat; the fall of R1163 concerns vacua B and C and the 288 count (R1170)", evidence = "tests/test_front_a10.py::test_r1170_vacua_b_and_c_not_d_flat" }]
 
 [[result]]
 id = "R1166"
@@ -10995,6 +10999,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1163", "R1165", "R1166"]
 evidence = ["notes/front-a-8.md"]
+survives = [{ id = "R1163", why = "this result uses vacuum A (and directions like it), which is off-diagonal D-flat; the fall of R1163 concerns vacua B and C and the 288 count (R1170)", evidence = "tests/test_front_a10.py::test_r1170_vacua_b_and_c_not_d_flat" }]
 [[result]]
 id = "R1430"
 title = "Front B-19: every one of the 576 elements a of O(A2 (x) D4) with a(K) = K (K = A2 (x) alpha the chiral spacetime line) lifts to an internal symmetry (c, psi) of Gamma commuting with theta: c in C_Co0(6A) (R1410) restricted to L = Lambda ∩ F^perp, psi in C_{O(A2 + D4)}(theta_R) (216 elements). Each a has exactly 18 right partners psi, a coset of the 18 purely right-moving symmetries C0, and det psi = det(a|K) for all 10368 pairs: a reflection on K forces a reflection of the right-moving internal directions"

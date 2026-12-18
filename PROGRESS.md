@@ -4,6 +4,19 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (sexta entrada) · Frente A, parte 10: Yukawa down a orden bajo en el mejor vacío; la regla R pasa la prueba en los sectores 0 y 3; k_Y = 3 solo encaja con supersimetría y los quarks protegidos por R muy pesados
+
+**Qué salió.**
+- **R1170, corrección.** Los vacíos B y C de front-a-8 no son D-planos, así que R1163 queda sustituido. El vacío A sí es válido. *Comprobado con código.*
+- **R1171.** 327 de 400 direcciones son planas a todos los órdenes, y 8 dan los nueve Yukawa. En el mejor vacío (13 vevs), los órdenes por familia son: up (3,6,6); down (3,3,3) o (3,6,6) según cuál sea H_d; leptones (5,5,5) u (8,8,8). *Comprobado con código, dando por buena la regla R.*
+- **R1172.** Los Yukawa down escaseaban por una simetría discreta que el vacío A deja sin romper, no por el modelo. *Comprobado con código.*
+- **R1173.** La regla R se comprueba de forma independiente en los sectores 0 y 3. Las fases de los sectores 1, 2, 4 y 5 siguen apoyándose solo en el argumento de Kac. *Comprobado con código.*
+- **R1174–R1175, punto débil.** Con todos los estados ligeros reales, k_Y = 3 solo encaja con supersimetría de compañeros y con los pares protegidos por R por encima de unos 3·10¹⁴ GeV. Sin supersimetría no encaja a ninguna masa. Los "quarks vectoriales a escala de TeV" y k_Y = 3 no pueden darse a la vez. *Comprobado con código.*
+
+**Siguiente:** qué rompe la simetría R y a qué escala; el H_d físico (front-a-11).
+
+**Registro:** R1170–R1176.
+
 ## 18 de diciembre de 2026 (quinta entrada) · Frente B, parte 22: "exactamente 3 familias netas" obliga a ½+⅓+⅙=1; "¿por qué Leech?" solo tiene respuestas estéticas
 
 **Qué salió.**

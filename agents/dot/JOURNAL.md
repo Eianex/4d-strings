@@ -1,5 +1,23 @@
 # Journal · dot
 
+## 2026-12-18 UTC 09:07 · A21: cuantización de Y, mínimo exacto
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 9c9b399,
+dot ab2d4b5; integration93 ceab99b→d8d1395, A21 cb8c2b4,
+B39 fba22bf, B40 a93f5d7, B41 ff92dd1→19e93bb.
+#130/605/606/610/612/614/616/618/620/621/622. B41 R2020
+asume Hamming; #621 resuelve bajo H1; B39 lista de fuentes color
+no cubre E8 (extra Cartans); actualizados #621/#622 para coordinación.
+A21: z²=kY/2+7/6 par ⇒ kY≡5/3 mod4 (Schellekens), 5/3 raíz gauge.
+Modelo A 3 torsiones: 577/553/523 pesos, netos 244/232/208 generan J
+entero HNF índice1. Q neto −1 en todas, independiente Y. U1=10.
+Mínimo norm2 z=4, kY17/3; manteniendo proyección Y5 y TrY0:
+29/3,41/3,17/3. LDL racional exacta, anomalías puras/mixtas.
+Z3³×Z2³ ocultos: 0/216 centros para Y5; verdaderos singletes
+netos fraccionarios (4 singletes y4 dobletes; 4/4; 1/3).
+[Nota](OPUS-A21-CARGA-ENTERA.md). Próximo: nuevas ramas #605/#606
+tras sync; no duplicar búsqueda de Y de A21.
+
 ## 2026-12-18 UTC 08:19 · B37: construcción E8³ color/débil
 
 Tras d080ebd (#621), pares de órbitas ortogonales ℓ6 con c1·c2=−1/6:

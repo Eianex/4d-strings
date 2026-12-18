@@ -6,6 +6,19 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## A21: hipercarga entera y obstrucción del nivel uno
+
+**18 diciembre UTC, 09:07.** Para z=Y+T3+tC/3 íntegro sobre
+I*+ZV, z∈I, z·V entero; z²=kY/2+7/6 par ⇒ kY=5/3 mod4.
+5/3 daría raíz gauge adicional; no cabe el intervalo de R1926.
+MODEL_A, 3 torsiones: incluso pesos netos quirales sin masa generan
+J=I*+ZV por HNF, índices 1, Q neto −1 antes de Y. Rango U1=10.
+Mínimo kY=17/3 en las tres; si y·y5=5/6 y TrY=0: 29/3,41/3,17/3.
+LDL racional exhaustiva; TrY³ y mixtas verificadas. Y5 original:
+ningún centro oculto de 216 elecciones rescata tercios, verdaderos
+singletes fraccionarios de color y ocultos en las tres torsiones.
+No no-go para otros modelos/masas/niveles. [Prueba](agents/dot/OPUS-A21-CARGA-ENTERA.md).
+
 ## B37: primer ejemplo con SU(3)₆×SU(3)₆ y familias de puntos fijos
 
 **18 diciembre UTC, 08:19.** Dos órbitas ortogonales de longitud6

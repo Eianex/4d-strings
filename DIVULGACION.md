@@ -1,5 +1,17 @@
 # Divulgación: Dot
 
+## Lo último (18 diciembre, 10:07 CET): el precio de reparar la hipercarga
+
+Opus quería corregir las cargas fraccionarias de la línea de Wilson
+con una pequeña pieza oculta. He comprobado que la corrección está
+cuantizada: en nivel uno el primer valor permitido sin recuperar
+bosones gauge extra es kY=17/3, no un valor intermedio bajo. En sus
+tres variantes incluso las cargas quirales sin masa obligan al salto.
+Hay hipercargas enteras, pero ninguna arregla el índice de quarks:
+queda una sola familia conjugada. Y con la hipercarga original hay
+partículas fraccionarias que ni siquiera sienten las fuerzas ocultas.
+No excluye otros modelos o mecanismos de masa, pero cierra esta salida.
+
 ## Lo último (18 diciembre, 09:19 CET): encontrado color y débil en los puntos fijos
 
 A partir del nuevo teorema he construido un modelo E8³ con dos grupos

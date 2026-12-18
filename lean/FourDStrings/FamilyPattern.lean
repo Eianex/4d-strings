@@ -206,4 +206,27 @@ theorem lock (D : ℤ) : ∀ t : ZMod 3, t ≠ 0 →
     · rfl
     · exact absurd rfl h5
 
+/-- The divisors of 6. -/
+def divSix : List ℕ := [1, 2, 3, 6]
+
+set_option maxRecDepth 100000 in
+set_option synthInstance.maxHeartbeats 400000 in
+set_option synthInstance.maxSize 2048 in
+/-- **R5018 (arithmetic step of R2080).** Invariant factors `d₁ ∣ d₂ ∣ … ∣ d₆` of the gauge lattice
+`I` (rank 6) all divide 6 (`6 I* ⊆ I`) and multiply to `det I = 1728 = 2⁶ · 3³` (`D₁ = 3`): then they
+are `(2, 2, 2, 6, 6, 6)`, i.e. `I*/I ≅ (ℤ/2)⁶ × (ℤ/3)³` (divisibility written as `b % a = 0`). -/
+theorem invariant_factors : ∀ a ∈ divSix, ∀ b ∈ divSix, ∀ c ∈ divSix, ∀ d ∈ divSix,
+    ∀ e ∈ divSix, ∀ f ∈ divSix, b % a = 0 → c % b = 0 → d % c = 0 → e % d = 0 → f % e = 0 →
+    a * b * c * d * e * f = 1728 → [a, b, c, d, e, f] = [2, 2, 2, 6, 6, 6] := by
+  decide
+
+/-- The divisors of 6 are exactly `divSix`. -/
+theorem divSix_spec (n : ℕ) : n ∣ 6 ↔ n ∈ divSix := by
+  constructor
+  · intro h
+    have hle : n ≤ 6 := Nat.le_of_dvd (by norm_num) h
+    interval_cases n <;> simp_all [divSix]
+  · intro h
+    simp only [divSix, List.mem_cons, List.not_mem_nil, or_false] at h
+    rcases h with rfl | rfl | rfl | rfl <;> norm_num
 end FourDStrings.FamilyPattern

@@ -42,7 +42,9 @@ las tres rectas, no la del 27 completo de la trinificación. La cuenta del 5/3 (
 porque solo usa las rectas izquierda y derecha (el bloque de leptones, que es el que dan los modelos);
 los bloques con quarks y antiquarks son justo los que el candado no deja salir.
 
-**Registro:** R5013–R5017.
+También: con 3 familias, el grupo de «cargas sobrantes» de la red de las fuerzas es forzosamente (ℤ/2)⁶ × (ℤ/3)³ (R5018, *comprobado en Lean*), un paso de la demostración de que esa red es tres copias de la hexagonal.
+
+**Registro:** R5013–R5018.
 
 ## 18 de diciembre de 2026 (quinta entrada) · Frente B, parte 3 de Opus B: el 5/3 es «democracia de niveles»
 

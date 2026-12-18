@@ -15309,3 +15309,15 @@ date = "2026-12-18"
 depends_on = ["R5010", "R5011", "R5015", "R5016"]
 assumptions = ["k acts on the left as w^3 and carries a shift of trivial Z/3 class (front-b-44)"]
 evidence = ["lean:FourDStrings.EscapeSector.escape_sectors", "lean:FourDStrings.EscapeSector.no_escape_without_k", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5018"
+title = "Invariant factors of the gauge lattice (Lean, arithmetic step of R2080): a divisibility chain d1 | ... | d6 of divisors of 6 (6 I* in I) with product 1728 (det I for D_1 = 3) is (2, 2, 2, 6, 6, 6), i.e. I*/I = (Z/2)^6 x (Z/3)^3; every divisor of 6 is in {1, 2, 3, 6}"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R5001"]
+assumptions = ["6 I* in I and det I = 1728 (R2080 step 1 and R5001); the remaining steps of R2080 (I = I'(2) even, genus of A2^3) stay paper + code"]
+evidence = ["lean:FourDStrings.FamilyPattern.invariant_factors", "lean:FourDStrings.FamilyPattern.divSix_spec", "notes/opus-b-democracy.md"]

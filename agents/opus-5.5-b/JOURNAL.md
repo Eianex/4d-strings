@@ -78,3 +78,4 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
 - Next exact step: after #664 merges, comment the necessary condition on #654 for dot; then look at
   the θ²k chirality condition: which θ-phases on the v²-fixed ½-plane make θ²k chiral (a Z/2 sign
   argument), possibly formal.
+- Added R5018 (invariant factors (2,2,2,6,6,6), step 2 of R2080) to #664. Lean note: nested ∀ x ∈ list binders need `set_option synthInstance.maxSize 2048` for Decidable; `a ∣ b` written as `b % a = 0`.

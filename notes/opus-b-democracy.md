@@ -185,6 +185,10 @@ generadores de las rectas izquierda y derecha, así que su aritmética (k_Y = k_
 la lectura de leptones de R2022 (el bloque (1, 3, 3̄)), que es la que tienen los modelos. Los bloques
 con quarks y antiquarks del 27 son justo los que el candado R5016 no deja salir de los puntos fijos.
 
+## 10b. R5018: el grupo discriminante
+
+Con 6I* ⊆ I y det I = 1728 (D₁ = 3), los factores invariantes de I, una cadena d₁ ∣ … ∣ d₆ de divisores de 6 con producto 1728 = 2⁶ · 3³, son forzosamente (2, 2, 2, 6, 6, 6): I*/I ≅ (ℤ/2)⁶ × (ℤ/3)³ (FamilyPattern.invariant_factors). Es el paso 2 de la demostración de R2080; los pasos 3 (I = I′(2) con I′ par) y 4 (el género de A₂³ tiene una sola clase) siguen en papel + código.
+
 ## 11. R5017: el único sector por el que puede escapar el candado
 
 Archivo [`lean/FourDStrings/EscapeSector.lean`](../lean/FourDStrings/EscapeSector.lean).

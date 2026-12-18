@@ -12171,3 +12171,107 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R1841", "R1842", "R1843", "R1844", "R1803"]
 evidence = ["notes/front-b-37.md"]
+
+[[result]]
+id = "R2000"
+title = "Front B-40 complete spectrum of the M24 model (N(A1^24), M24 6A, rootless A2(2) plane, D_1 = 3, Z6-II): in every one of the 8 chiral shift cosets and for all 4 D_1 = 3 planes, 182 chiral superfields (26 untwisted, 81 in the 1/6 sector, 12 + 12 in the 1/3 and 2/3 sectors, 51 in the 1/2 sector), every chiral fermion with its scalar (r_b = r_f + (1/2)(1, -1, -1, -1)). Under SU(2)_L x SU(2)_R with B - L: untwisted 3 (3,1)_0 + 3 (1,3)_0 + 4 (1,1)_0 + 2 (1,1)_{+2} + 2 (1,1)_{-2}; 1/6 sector 9 x [(2,1)_{-1} + (1,2)_{+1} + (2,2)_0 + (1,1)_0]; 1/3 and 2/3 sectors exactly conjugate doublets; 1/2 sector 17 singlets, (1,1)_{+-2}, triplets, extra doublets and two quartets (4,1)_{+1}, (1,4)_{-1}. 24 vector-like pairs; net content 10 (2,1)_{-1} + 10 (1,2)_{+1} + 9 (2,2)_0 + 12 (1,1)_0 + (4,1)_{+1} + (1,4)_{-1} + (1,1)_{+2} + (1,1)_{-2}; no hidden non-abelian group (hidden charges: X = t1 + t2 and the two line-3 U(1))"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1843"]
+assumptions = ["the exact engine front_a3 (standard lift, helicity-blind right-moving action, R1800)"]
+evidence = ["tests/test_front_b40.py::test_r2000_chiral_superfields_by_sector", "tests/test_front_b40.py::test_r2000_lr_multiplets_vector_like_and_net", "tests/test_front_b40.py::test_r2007_all_cosets_and_planes_same_lr_content", "notes/front-b-40.md"]
+slow_evidence = ["tests/test_front_b40.py::test_r2007_all_cosets_and_planes_same_lr_content"]
+
+[[result]]
+id = "R2001"
+title = "Front B-40 anomalies of the M24 model: U(1)^6 cubic and mixed-gravitational, SU(2)_L^2 x Z and SU(2)_R^2 x Z (Z = B - L, X, Y, the line-3 charges) all vanish (automatic, since both SU(2) Cartans lie in I), and Witten's global SU(2) anomaly is absent (36 effective doublets for each SU(2)): no anomalous U(1), no Fayet-Iliopoulos term, no Green-Schwarz mechanism needed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2000"]
+evidence = ["tests/test_front_b40.py::test_r2001_nonabelian_and_global_anomalies_vanish", "tests/test_front_b40.py::test_r2000_chiral_superfields_by_sector", "notes/front-b-40.md"]
+
+[[result]]
+id = "R2002"
+title = "Front B-40 left-right lepton reading: the only linear charge commuting with SU(2)_L x SU(2)_R that is -1 on every family (2,1), +1 on every (1,2) and 0 on every (2,2) is B - L = (t2 - t1)/3 (t_i the lambda_8 of line i: +1 on its doublet, -2 on its singlet). Y = T3_R + (B - L)/2 gives exactly L = (nu, e) with Q = 0, -1, L^c = (e^c, nu^c) with Q = +1, 0, the bidoublet as two Higgs doublets (Q = +1, 0, 0, -1) and a neutral singlet: each family is the lepton bi-triplet (3, 3bar) of SU(3)_L x SU(3)_R of trinification, broken to SU(2) x U(1) on each side"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2000", "R1422"]
+evidence = ["tests/test_front_b40.py::test_r2002_bl_is_forced_and_hypercharge_gives_lepton_charges", "notes/front-b-40.md"]
+
+[[result]]
+id = "R2003"
+title = "Front B-40 no fractional charges: B - L and Q are integral on the whole charge lattice (I*, engine coordinates Z^6) and on the family coset, hence in every sector of every shift; the 182 superfields have Q in {0 (96), +-1 (42 + 42), +-2 (1 + 1, inside the quartets)}. Cause: diagonal triality, the centre Z3 of the three line SU(3)'s acts as (k, k, k) mod 3 in sector k (checked for the left-handed superfields of sectors 0 to 4), so t2 - t1 = 0 mod 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2002"]
+evidence = ["tests/test_front_b40.py::test_r2003_no_fractional_charge_anywhere", "notes/front-b-40.md"]
+
+[[result]]
+id = "R2004"
+title = "Front B-40 levels of the M24 model: k = 2|y|^2 gives k = 6 for T3_L and T3_R (diagonal su(2) of six copies), k_{B-L} = 16, k_Y = 6 + 4 = 10, so k_Y / k_2 = 5/3 (the SU(5)/SO(10) normalisation) and sin^2 theta_W = k_2 / (k_2 + k_Y) = 3/8 at the string scale, without a grand-unified group; it follows from the equal A2 line structure (each t_i is the lambda_8 of a level-6 SU(3), k(t_i) = 72). Physical consequence (heuristic): 1/alpha_2 = 6 / alpha_string, so alpha_2 ~ 1/25 needs alpha_string ~ 0.24"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2002", "R1840"]
+assumptions = ["tree-level gauge kinetic function 1/g_a^2 = k_a / g_string^2 (Ginsparg, Phys. Lett. B 197 (1987) 139)"]
+evidence = ["tests/test_front_b40.py::test_r2004_levels_give_sin2_three_eighths", "notes/front-b-40.md"]
+
+[[result]]
+id = "R2005"
+title = "Front B-40 breaking SU(2)_R x U(1)_{B-L} -> U(1)_Y in the M24 model with SU(2)_L intact: D-flat directions exist (no FI term; e.g. a 1/6-sector nu^c with its exact conjugate from the 1/3 sector, or the vector-like nu^c pair of the 1/2 sector); the stringent cubic F-flatness test (no two vevs in one cubic term allowed by charge, sector sum 0 mod 6 and H-momentum sum (-1, -1, -1)) fails, every D-flat pair feeding the F-term of a neutral singlet; the weak (necessary-for-cancellation) F test passes with two 1/2-sector vector-like pairs (nu^c, nu^c-bar) and (S, S-bar) feeding the same neutral modulus"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2000", "R2001", "R2002"]
+assumptions = ["selection rules are necessary conditions only (allowed couplings may vanish); fields treated by type (copies at different fixed points not distinguished); cubic order only"]
+evidence = ["tests/test_front_b40.py::test_r2005_breaking_d_flat_stringent_f_fails_weak_f_passes", "notes/front-b-40.md"]
+
+[[result]]
+id = "R2006"
+title = "Front B-40 family-symmetry ceiling: on the 3^3 configuration of 27 family charges (u1 + u2 + u3, A2 weights of norm 1/9 per line) a difference c has 2 q.c / c^2 integral for all 27 q only if it changes one line (18 such: the A2 roots of the three lines); two- and three-line differences give weights 1/2 or 2/3 on some family. Hence any gauge algebra acting on the fixed-point families is inside su(3) + su(3) + su(3) with 27 = (3, 3, 3): no SU(4) (Pati-Salam), SU(5) or SO(10) can act on them"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1422", "R1841"]
+evidence = ["tests/test_front_b40.py::test_r2006_only_one_line_roots_act_on_the_27", "notes/front-b-40.md"]
+
+[[result]]
+id = "R2007"
+title = "Front B-40 no Pati-Salam from the M24 lines: (1) the roots of N(A1^24) are 24 mutually orthogonal A1 pairs, so the invariant gauge algebra of any automorphism is a sum of diagonal su(2)'s and u(1)'s (Z6-II twisted sectors carry no vectors): no SU(3), no SU(4) in any lift, plane or shift; all 4 D_1 = 3 planes have the same root orbits and all 8 shifts and 4 planes give the same spectrum table; (2) by R2006 no SU(4) acts on the families of any lattice; (3) triality: B - L is integral on every state (no B - L = 1/3 quark), and since sector k has the same triality k on every line, a colour SU(3) on a line would make all families of one sector colour triplets: quarks and leptons never share a sector, so quarks cannot be the 'other three colours' of the same lines"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2003", "R2006", "R1842", "R1843"]
+evidence = ["tests/test_front_b40.py::test_r2007_all_four_d1_three_planes_have_the_same_root_orbits", "tests/test_front_b40.py::test_r2007_all_cosets_and_planes_same_lr_content", "tests/test_front_b40.py::test_r2003_no_fractional_charge_anywhere", "notes/front-b-40.md"]
+slow_evidence = ["tests/test_front_b40.py::test_r2007_all_cosets_and_planes_same_lr_content"]
+
+[[result]]
+id = "R2008"
+title = "Front B-40 synthesis: the M24 model realises the lepton half of trinification (SU(3)_L x SU(3)_R broken on each line to SU(2) x U(1)) with grand-unified normalisation (sin^2 theta_W = 3/8), integral charges and no anomalies, all from the three lines of the 3^3 pattern; 9 lepton generations (3 fixed points x 3 values of the flavour-like line 3) are an open question, not a flaw. Quarks need a colour SU(3) on a line (A2 blocks in a 6-cycle: another Niemeier lattice); by diagonal triality left-handed superfields of sector k have triality k mod 3 (checked: 0, 1, 2, 0, 1 for k = 0..4), so quarks would sit in the 1/6 and 2/3 sectors (triplets) and the 1/3 sector (antitriplets) and leptons in the 0 and 1/2 sectors (idea to check)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2002", "R2003", "R2004", "R2006", "R2007"]
+evidence = ["notes/front-b-40.md"]

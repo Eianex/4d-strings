@@ -11580,3 +11580,89 @@ date = "2026-12-18"
 depends_on = ["R1513", "R1520", "R1521", "R1522", "R1523", "R1524", "R1525", "R1143", "R1145"]
 assumptions = ["the 'no antiquarks' link is conjecture R1525; A5^4D4 (front-a-11) not scanned; E7/E8 class completeness not proven"]
 evidence = ["notes/front-a-12.md"]
+
+[[result]]
+id = "R1530"
+title = "Front A-14 triality classes of the 1/6 coset: for an unbroken SU(3) (plane P, M = L ∩ P^perp) the triality of x in C = L* - V is a function of x_perp; if the SU(3) is an orthogonal summand of L (L* ∩ P = A2*) every ground state of C is a colour singlet, otherwise the lowest state of triality t has norm m_0 (t = 0) or m_t + 2/3 (t = 1, 2), m_t the minimal |x_perp|^2 of the class; a coloured massless ground state needs m_t = 4/3. All A2 factors of the computed models (E8^3 a, b, D10E7^2, D4^6) are glued"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1520", "R1521"]
+assumptions = ["paper proof in notes/front-a-14.md §2; the code checks that the triality is a function of x_perp on every enumerated coset vector"]
+evidence = ["tests/test_front_a14.py::test_r1530_triality_classes_and_isospectral_pair", "notes/front-a-14.md"]
+
+[[result]]
+id = "R1531"
+title = "Front A-14 reality lemma: if an isometry u of P^perp preserves M, acts trivially on its glue with the SU(3) and satisfies u V_perp = -V_perp + delta with delta in M*, then sigma = -u maps the perp part of triality class t onto that of class c - t, c = tau(delta) - 2 t(V) mod 3 (tau(delta) = 3 delta.gamma for a triality-1 vector gamma of L). The class g = 2c is fixed and the other two are isospectral. If g != 0 the class -g has the norms of the singlet class plus 2/3, so (coset minimum > 4/3) no massless 1/6-sector state has triality -g; if g = 0 triplets and antitriplets are isospectral at every level (vector-like colour). Hence the 1/6 sector never carries chiral colour of both orientations when such a u exists. g measures how far the twist restricted to the commutant is from being conjugate to its inverse (a Z3 centre class)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1530", "R1521"]
+assumptions = ["paper proof in notes/front-a-14.md §3; the code finds explicit witnesses u (Weyl or minus Weyl per component, +-1 on the rootless part) and checks that -u maps the enumerated class sets as stated"]
+evidence = ["tests/test_front_a14.py::test_r1530_triality_classes_and_isospectral_pair", "tests/test_front_a14.py::test_r1532_witness_d4_6_singlet_families", "notes/front-a-14.md"]
+
+[[result]]
+id = "R1532"
+title = "Front A-14 orientation in the computed models: for every A2 factor of the unbroken group in samples of lifts of E8^3 (a, b), D10E7^2 and D4^6 the lowest perp class g is unique and non-zero, the other two classes are isospectral up to |x_perp|^2 = 2, and the 1/6-sector colour, when present, has triality g. An explicit product-form witness (R1531) exists for every A2 factor of E8^3 (b) and D4^6 and for part of those of E8^3 (a) and D10E7^2 (the rest presumably need isometries permuting components of M). g = 0 never occurs. Conjecture R1525 is thereby reduced to: a witness exists and g != 0"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1531", "R1525", "R1524"]
+assumptions = ["isospectrality checked on the enumerated vectors only (|x_perp|^2 <= 2); samples of lifts, not all 15552; existence of the witness and g != 0 not proved in general"]
+evidence = ["tests/test_front_a14.py::test_r1530_triality_classes_and_isospectral_pair", "tests/test_front_a14.py::test_r1531_reality_witness_e8_3_a_and_d10e7_2", "tests/test_front_a14.py::test_r1532_witness_d4_6_singlet_families", "tests/test_front_a14.py::test_r1532_orientation_sample_of_lifts", "notes/front-a-14.md"]
+slow_evidence = ["tests/test_front_a14.py::test_r1532_orientation_sample_of_lifts"]
+
+[[result]]
+id = "R1533"
+title = "Front A-14 sector split of the net chiral spectrum (shift-frame counter R1303): in chiral lifts of N(E8^3) (a) and (b) the 1/3 sector has no net chiral state (138/81/0/61 and 180/81/0/109 states in the untwisted/1/6/1/3/1/2 sectors); the colour anomaly of each SU(3) is cancelled between the 1/6 sector and the untwisted and 1/2 sectors. In N(D10E7^2) (a) the 1/3 sector contributes on both sides (one quark doublet and two antitriplets for one SU(3)). So theta^2 does not supply the antiquarks in these lattice models"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1524", "R1303"]
+assumptions = ["one chiral lift per element in the fast tests"]
+evidence = ["tests/test_front_a14.py::test_r1533_sector_split_e8_3_a", "tests/test_front_a14.py::test_r1535_d10e7_2_genuine_su2", "notes/front-a-14.md"]
+
+[[result]]
+id = "R1534"
+title = "Front A-14 trinification-type reading of N(E8^3) (a): colour = one of the three SU(3) of the E8 block twisted by 3A2 and weak SU(2) inside another one: net 3 (3,2) (untwisted), 3 (3,1) (untwisted), 9 (3bar,1) (1/6 sector) and 9 colourless doublets (untwisted). Of the 15 hypercharges Y = y.p commuting with SU(3) x SU(2) and giving the Standard-Model pattern, 9 are anomaly free (Tr Y = Tr Y^3 = SU(3)^2 Y = SU(2)^2 Y = 0 over the whole net spectrum) and under each the net content is exactly three Standard-Model families (Q = u^c = d^c = L = e^c = 3), all charges multiples of 1/6 with no fractional exotics, k_Y = 2 y^2 in {11/3, 17/3, 35/3} (three each). Same in 7 chiral lifts. With colour = the SU(3) that sees the 81 families as 27 triplets no Standard-Model hypercharge exists"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1533", "R1524"]
+assumptions = ["SU(2)_L inside an unbroken SU(3): the breaking SU(3) -> SU(2) x U(1) (Wilson line or vev) is not computed", "anomaly freedom checked for the traces listed, not for the mixing with the anomalous U(1) beyond Tr Y = 0"]
+evidence = ["tests/test_front_a14.py::test_r1533_sector_split_e8_3_a", "tests/test_front_a14.py::test_r1534_hypercharge_three_families_e8_3_a", "tests/test_front_a14.py::test_r1534_the_27_triplet_su3_has_no_sm_reading", "tests/test_front_a14.py::test_r1534_three_families_on_more_lifts", "notes/front-a-14.md"]
+slow_evidence = ["tests/test_front_a14.py::test_r1534_three_families_on_more_lifts"]
+
+[[result]]
+id = "R1535"
+title = "Front A-14 genuine weak SU(2): in N(D10E7^2) (a) an A1 factor of the unbroken group sees coloured doublets: 4 net (3,2) (three from the 1/6 sector, one from the 1/3 sector) and anomaly-free hypercharges with exactly 4 net families (minimal k_Y = 25/3); with SU(2) inside another SU(3), 3 net families (minimal k_Y = 14/3). In N(E8^3) (b) the 1/6 sector is 9 bifundamentals (3bar, 3bar) of the two SU(3) of the A2 + D4 blocks: a trinification-type pattern with 9 families"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1533", "R1524"]
+assumptions = ["one chiral lift; the E8^3 (b) hypercharge search not run"]
+evidence = ["tests/test_front_a14.py::test_r1535_d10e7_2_genuine_su2", "notes/front-a-14.md"]
+
+[[result]]
+id = "R1536"
+title = "Front A-14 big picture: the colour orientation of the 1/6 sector is a Z3 centre class carried by the twist (theta: g, theta^-1 / CPT: -g; theta^k prefers k g), so one sector never holds both sides; chiral antiquarks of the same helicity come from the sectors where the class does not act (untwisted and 1/2), and in N(E8^3) (a) these suffice for three net families. Front-b-28's P* reading (Heisenberg commutator B, -B in theta^2) is the same kind of class seen from the moduli; but the same-helicity states of the 1/3 sector sit in the theta^4 coset, so 'theta^2 gives 3bar' yields antiparticles, not antiquarks"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1531", "R1533", "R1534"]
+assumptions = ["the k g rule for theta^k is the R1531 argument applied to kV; in the 1/3 sector massless states are not ground states and the rule does not bind", "front-b-28 (R1480, R1486) is on branch opus-5.5-high/front-b-28, not yet in this registry"]
+evidence = ["notes/front-a-14.md"]

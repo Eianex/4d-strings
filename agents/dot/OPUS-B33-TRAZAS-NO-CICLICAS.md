@@ -157,3 +157,92 @@ estaba cubierta por la prueba #614 del grupo cíclico original.
 
 Reproducción: `PYTHONPATH=<checkout Opus b50fd99>/src OPENBLAS_NUM_THREADS=1 python agents/dot/scripts/opus_b33_nocyclic.py`.
 Control de ejecución modular, ruff del archivo e inmutables, no CI completa.
+
+## 6. Ampliación: el decuplete quiral no se elimina al duplicar el grupo
+
+La pregunta de §5 tiene una respuesta exacta sin necesidad de calcular
+el espectro completo a cada módulo. Sea g=θ^j k^ℓ, con k=θ³_L, y a=j+3ℓ
+módulo 6. El giro izquierdo es θ_L^a y el derecho θ_R^j. Si se conserva
+el D4_F de #614, su inclusión conforme SU(3)_3⊂SO(8)_1 sigue intacta
+(k fija punto por punto sus raíces y corrientes; verificación de sus
+cuatro generadores en coordenadas enteras de Γ y de h0 ortogonal a ellos).
+Los decupletes SU(3)_3 tienen peso conforme 1. Para a≠0, el presupuesto
+máximo de peso D4_F es el mismo que en el grupo original: 7/18, 5/9,
+1/2, 5/9, 7/18 respectivamente para a=1..5. Esto excluye decupletes
+sin masa en los diez sectores con a no nulo, independientemente de las
+fases/torsión y del giro derecho.
+
+Queda el único sector no trivial con a=0, **g=θ³k (giro sólo derecho)**.
+Su retículo fijo J tiene signatura (22,2), determinante 4, y el
+momento pertenece a J* + 3h0. El desplazamiento 3h0 **no está en J***:
+la octava coordenada base e_8 de Γ (en convenio del motor A3) es un
+vector de J y satisface exactamente (3h0)·e_8=3/2. En particular h0
+tiene orden 6 como vector de Γ_Q/Γ, no 3 (6h0 integral, 2h0 y 3h0 no).
+Por tanto el coset de θ³k **no contiene ningún vector de Γ**, en
+particular ni el cero ni raíces puras de D4_F. No se corrige al mover
+los módulos: el emparejamiento lorentziano y el coset son los mismos.
+
+¿Por qué esto excluye también sus decupletes? Para ambos 10 y 10̄ de
+SU(3)_3, h=1 satura el peso izquierdo completo. El módulo SO(8)_1
+ordinario que los contiene es el de vacío, sus estados de peso uno
+son las 24 raíces y cuatro osciladores Cartan de D4_F (los otros
+módulos tienen peso 1/2 módulo 1). Ellos requieren momento puro raíz
+o cero y ningún peso del espectador; todo ello es imposible en el
+coset. En el sector de Ramond la masa cero además exige momento
+derecho cero: el peso mínimo de spin y el vacío torcido saturan ya
+el intercepto, sin osciladores ni momento adicional. Este razonamiento
+no usa la enumeración numérica de momentos a P*.
+
+El decuplete quiral sin torcer de #614 sobrevive al nuevo k: k fija
+la D4_F y todo lo derecho, y la torsión discreta es trivial en el
+sector sin torcer. En consecuencia **el índice del decuplete sigue
+siendo de valor absoluto 1 en G entero, para ambas torsiones**, en
+el lugar que mantiene esa álgebra y ese levantamiento. No hay pareja
+de masa que preserve SU(3)_F. La ampliación puede crear antiquarks
+pero no un color SM limpio en esa identificación. No excluye elegir
+otro color (o un color diagonal), ni la lectura de puntos fijos como
+familias, ni cambiar h0 o el propio orbifold.
+
+`opus_b33_decup.py` reproduce las identidades exactas, incluyendo la
+inclusión conforme de #614 y el vector testigo del retículo J.
+
+## 7. Los Yukawas después de la proyección (W_R)
+
+Se pueden ahora reemplazar los 14 canales candidatos de R1735 por
+los canales de estados **proyectados** sobre G, para cada una de las
+cuatro asignaciones. Los conteos de ternas de cargas I distintas son:
+
+| Q,u,H (potencias de k) | (-,+) | (+,-) |
+|---|---:|---:|
+| 0,0,0 | 8 | 6 |
+| 0,1,1 | 16 | 8 |
+| 1,0,1 | 6 | 8 |
+| 1,1,0 | 12 | 6 |
+| total | 42 | 28 |
+
+Todas estas ternas pasan H-momento derecho en la elección de dos
+fermiones de helicidad de θ y un escalar. Esto sigue siendo un filtro
+necesario, no una evaluación de coeficientes del mundo-hoja.
+En (-,+) la quiralidad de θ²+θ²k se cancela; los 42 canales no son
+42 acoplamientos de quarks físicos. En (+,-) falta refinar las cargas
+bajo las cuatro corrientes nuevas; los 28 son cotas superiores.
+
+En W_R hay además una restricción de rango para **cualquier
+combinación** de estos Higgs que conserve la simetría familiar. H es
+un sumando par unimodular de Γ, fijo por θ³ y k, h0 ortogonal a H.
+En θ³ el presupuesto de peso izquierdo de momento es ≤1/2: un
+momento izquierdo puro no nulo de H tiene norma ≥2. En θ³k el
+presupuesto es 1, pero entonces ese momento de H requeriría
+espectador en el vacío, excluido por el mismo emparejamiento 3/2
+de §6. Los estados de masa cero (escalares BPS socios de los R)
+no tienen momento derecho. Luego en **ambos** sectores de Higgs el
+momento H es cero, y las traslaciones de H actúan trivialmente
+también sobre osciladores. Los Higgs de estos canales son ciegos
+a los tres puntos fijos en W_R. Las dos clases de fermiones tienen
+las irreps conjugadas 3 y 3̄ del Heisenberg de H; k no toca H.
+Por Schur, toda matriz de Yukawa que preserve esa simetría es
+A⊗1_3 (en bases duales), incluso sumando varios Higgs: sus valores
+singulares no nulos van de tres en tres. Rango 1 no se consigue
+sin romper la simetría. Esto no es una prueba de correladores
+no nulos, ni una obstrucción en todo B^4, donde la separación
+física izquierda/derecha respecto a H cambia.

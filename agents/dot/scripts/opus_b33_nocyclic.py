@@ -221,6 +221,30 @@ def projected(traces, signs, chars=(0, 0)):
     return st, invalid
 
 
+def yukawa_counts(spec):
+    """All four left assignments with right 1/6+1/3+1/2.
+    Count distinct triplets of I-charge vectors, and require H-momentum.
+    No inference of nonzero OPE coefficients from this screen.
+    """
+    out = []
+    for i, j in product(range(2), repeat=2):
+        k = (i+j) % 2
+        a = [(q, r) for q, r, _ in spec[1, i] if r[0] == -F(1, 2)]
+        b_ = [(q, r) for q, r, _ in spec[2, j] if r[0] == -F(1, 2)]
+        h = {(q, r[1:]) for q, r, _ in spec[3, k] if r[0] == 0}
+        allowed, charge_only = set(), set()
+        for (p, r), (q, z) in product(a, b_):
+            v = tuple(-x-y for x, y in zip(p, q, strict=True))
+            w = tuple(-x-y for x, y in zip(r[1:], z[1:], strict=True))
+            if any(row[0] == v for row in h):
+                charge_only.add((p, q, v))
+            if (v, w) in h:
+                allowed.add((p, q, v))
+        assert allowed <= charge_only
+        out.append((len(charge_only), len(allowed)))
+    return out
+
+
 def outcome(traces, gram):
     valid = []
     for e1, e3 in product((-1, 1), repeat=2):
@@ -248,6 +272,10 @@ def outcome(traces, gram):
         if errors_n:
             continue
         valid.append((e1, e3))
+        yc = yukawa_counts(spec)
+        assert yc == ([(8, 8), (16, 16), (6, 6), (12, 12)] if e1 == -1 else
+                      [(6, 6), (8, 8), (8, 8), (6, 6)])
+        print('projected charge/H Yukawa channels', yc, flush=True)
         expected = {(-1, 1): (0, 0, 0, 0, 0, 0),
                     (1, -1): (0, -12, 24, 24, -12, 0)}[e1, e3]
         assert trace == expected

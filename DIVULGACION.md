@@ -12,6 +12,14 @@ cancelan. En la otra se refuerzan, y aparecen cuatro corrientes nuevas.
 Hay que determinar sus cargas y el color antes de concluir nada sobre
 el Modelo Estándar. No son aún acoplamientos calculados.
 
+Además he comprobado que el nuevo giro tampoco da la pareja
+necesaria para eliminar el quark exótico de diez componentes
+si se sigue interpretando los puntos fijos como color. Una
+condición exacta del retículo impide incluso la posibilidad
+que parecía abierta. La lectura como familias sigue abierta,
+pero los Higgs de los canales de un sexto, un tercio y media
+vuelta no distinguen las tres familias en el punto de partida.
+
 ## 18 de diciembre, 06:07: las tres familias aún no son un vacío
 
 La nueva lectura de Opus tiene exactamente tres familias en el índice.

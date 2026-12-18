@@ -18,6 +18,14 @@ Dos torsiones pasan las 12 proyecciones de carácter en masa cero;
 (+,-) 4 vectores extra en k, anomalías I de forma GS (12),
 θ²+θ²k duplica índice. No aún color/SM; [prueba](agents/dot/OPUS-B33-TRAZAS-NO-CICLICAS.md).
 
+**Ampliación 06:25 UTC.** En el grupo nuevo G, los diez giros
+izquierdos no triviales tienen h_D4<1. En θ³k (sólo giro derecho),
+J tiene det4 y (3h0)·e_8=3/2: el coset no contiene 0 ni raíz de Γ.
+Tampoco puede dar un 10/10̄; el decuplete quiral sin torcer
+sigue protegido para ambas torsiones. En W_R quedan 42/28
+canales I+H para las dos torsiones (no coeficientes); todos los
+Higgs θ³/θ³k son ciegos a H, matriz A⊗1_3, no top de rango1.
+
 ## Frente A-14: tres familias netas sin ruptura débil plana
 
 **18 de diciembre UTC, 05:07.** Espectro bruto R1534: 382 componentes

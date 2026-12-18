@@ -10,7 +10,13 @@ Frenkel-Kac θ,k conmutan, fases retículos fijos=1. Normalizar
 a1 por e(−1/6), a3=1. Cierre 54 soportes, 12 caracteres de G
 enteros sólo signos(-,+)/(+,-). W_R 736 componentes cada uno.
 (-,+) I sin anomalía, θ²+kθ² cancelan índice; (+,-) 4 U1 extra
-k, GS I ratio12, θ²+kθ² duplican. P* y color todavía abiertos.
+k, GS I ratio12, θ²+kθ² duplican. Ampliación: θ³k único sector
+extra con izquierda identidad; J det4, (3h0)·e8=3/2, excluye
+momento 0/raíz pura D4; demás h_D4<1. Decuplete quiral protegido
+en ambas torsiones, cualquier módulo D4_F. 42/28 canales I+H
+proyectados. Higgs H-momento0 en W_R por misma obstrucción.
+Rango múltiplo3 por Heisenberg aun con múltiples Higgs.
+Lectura familiar/otros colores y cuatro nuevas corrientes abiertos.
 
 ## 2026-12-18 UTC · A14: D débil de signo único
 

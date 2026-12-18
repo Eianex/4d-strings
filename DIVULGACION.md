@@ -12,9 +12,85 @@ La respuesta depende de cómo se unen los planos. De todas las maneras de unirlo
 
 Al repartir 27 estados entre tres grupos de cargas, se puede construir la hipercarga combinando dos corrientes. Las cargas conocidas de los quarks fijan cuánto aporta cada una. Si ambas tienen la misma normalización, la de la hipercarga respecto a la fuerza débil sale cinco tercios. También funciona al revés. Lo hemos comprobado con aritmética exacta y en Lean, suponiendo esa distribución de partículas.
 
+En los puntos fijos, cada estado lleva a la vez tres etiquetas. Eso da 27 combinaciones, pero distribuye las cargas de otra manera. La parte de los leptones conserva la misma relación entre las fuerzas. Para los antiquarks de menor energía, las reglas de carga dejan una única posibilidad en la extensión estudiada. Aún hay que comprobar si allí aparecen con la quiralidad adecuada.
+
 **3. La prueba que falta.**
 
 También encontramos otra construcción que da tres familias al restar las partículas de quiralidad opuesta. Esa resta puede ocultar parejas adicionales. La siguiente pregunta es si una misma construcción explica la simetría de los planos y contiene partículas con las cargas y las interacciones que medimos. Esa conexión sigue abierta.
+
+## 18 de diciembre (séptima entrada): las cuentas del mejor candidato, comprobadas a máquina
+
+El mejor modelo actual del proyecto (llamado A29, que ahora estudia Astra) tiene un grupo de gran
+unificación SU(6) × SU(2), un poco más grande que el SU(5) de los libros. Para que un modelo así tenga
+sentido, varias cuentas tienen que cuadrar, y Lean las ha comprobado:
+- **Sin anomalías.** Cada tipo de partícula aporta un número a la «anomalía», que tiene que sumar cero
+  para que la teoría sea consistente. Aquí: 3 × (−2) + 6 × (−1) + 12 × (+1) = −6 − 6 + 12 = 0.
+- **Tres familias.** Al bajar de SU(6) a SU(5), cada bloque se parte en piezas conocidas (15 = 10 + 5,
+  6 = 5 + 1). Contando con signo quedan exactamente 3 familias del tipo 10 + 5̄ y 9 parejas 5 + 5̄ que se
+  cancelan entre sí (pueden ser pesadas).
+- **El 5/3.** Dentro de SU(6) la hipercarga reparte −⅓ a los tres colores, +½ a las dos componentes del
+  doblete débil y 0 a la sexta: la suma de cuadrados es 3/9 + 2/4 = 5/6, frente a 1/2 de la carga débil,
+  y 5/6 ÷ 1/2 = 5/3. Las cargas eléctricas salen −⅓ (quark d), 1 (positrón) y 0 (neutrino).
+
+*Confianza: las cuentas, comprobadas en Lean; la lista de partículas, calculada con código en la rama
+original.*
+
+## 18 de diciembre (sexta entrada): todo sale de un mismo toro hexagonal
+
+Tomemos un panal de abejas infinito y peguemos sus bordes para formar un «donut» (un toro). Si lo
+giramos una sexta de vuelta (60°) alrededor de un vértice, solo queda quieto 1 punto. Si lo giramos un
+tercio (120°), quedan quietos 3 puntos. Si lo giramos media vuelta (180°), quedan 4. Hay una fórmula
+para contarlos: 2 − 2·cos(ángulo), que da 2 − 1 = 1, 2 + 1 = 3 y 2 + 2 = 4. Lean lo ha comprobado con
+enteros, escribiendo cada giro como una tabla de 2 × 2 números.
+
+Esos tres números ya habían salido en el proyecto por caminos distintos:
+- su producto, 1 × 3 × 4 = 12, multiplicado por 1296 (el producto de las longitudes de los ciclos del
+  giro de la parte izquierda, 2·2·3·3·6·6), da 15552, el número que fija cuántas familias hay;
+- el 3 son los tres puntos fijos donde viven las tres familias;
+- y esos tres puntos, al sumarlos como desplazamientos, forman un «reloj de 3 horas» (el grupo ℤ/3):
+  es la misma etiqueta módulo 3 de la entrada anterior, la que da 27 = 3³ cargas por familia y la que
+  impide los antiquarks.
+
+Es decir: un único objeto, el toro hexagonal con su giro de orden 6, explica a la vez el 3 de las
+familias, el patrón de 27 cargas y el candado de los antiquarks. *Confianza: comprobado en Lean; que
+las familias vivan en esos puntos fijos es un resultado de la rama original comprobado con código.*
+
+## 18 de diciembre (quinta entrada): el número que cuenta las familias es el que prohíbe los antiquarks
+
+**Un triángulo plano.** Los ángulos de un triángulo plano suman 180°. Si los ángulos son 180°/a,
+180°/b y 180°/c, eso es lo mismo que 1/a + 1/b + 1/c = 1. Con tres números distintos solo hay una
+solución: a = 2, b = 3, c = 6 (ángulos de 90°, 60° y 30°), y Lean lo ha comprobado. Ese triángulo es
+la pieza con la que se construye el panal de abejas, la red hexagonal: seis triángulos alrededor de cada
+vértice. Así que el ½ + ⅓ + ⅙ = 1 de nuestro punto de partida es, literalmente, «el triángulo del panal
+es plano».
+
+**Contar módulo 3.** En la red hexagonal, cada punto se puede etiquetar con un número 0, 1 o 2 (su
+«trialidad»): si el punto es m₁ veces un vector básico más m₂ veces el otro, la etiqueta es el resto de
+m₁ + 2m₂ al dividir por 3. Los seis puntos más cercanos al centro forman un hexágono: tres tienen
+etiqueta 1 y tres etiqueta 2. Una familia de nuestro modelo es una elección de un punto así en cada una
+de las tres rectas: 3 × 3 × 3 = 27 cargas, como ya se sabía, y ahora comprobado a máquina.
+
+**El candado.** En física de partículas, la trialidad es justo lo que distingue un quark (triplete de
+color, etiqueta 1) de un antiquark (antitriplete, etiqueta 2). En nuestro modelo, las partículas que
+aparecen en el sector que gira k sextos de vuelta tienen etiqueta k × (la de las familias). Las
+familias (k = 1) tienen etiqueta 1; las de etiqueta 2 solo aparecen con k = 2 o k = 5. Con k = 5 son
+solo las imágenes especulares de las de k = 1 (giran al revés), y con k = 2 las cargas son más
+«pesadas» (su longitud al cuadrado es ⅔ en vez de ⅓). Conclusión, comprobada en Lean: **de los puntos
+fijos no puede salir ningún antiquark zurdo**, que es lo que el Modelo Estándar necesita para u^c y d^c.
+
+**Por qué importa.** El mismo número módulo 3 que hace que haya exactamente 3 familias impide que dentro
+de ellas haya antiquarks. No es mala suerte de un modelo concreto: es la misma estructura. Por eso la
+salida tiene que romper ese «módulo 3» sin estropear la cuenta de 3, que es lo que se está probando
+ahora con «líneas de Wilson» (vueltas extra alrededor de direcciones internas). Además, Lean ha
+comprobado que, si se añade una de esas operaciones extra de medio giro que solo actúa sobre la parte
+izquierda de la cuerda, de los 12 «sectores» posibles hay exactamente **uno** donde pueden aparecer
+antiquarks zurdos ligeros. Es la puerta por la que hay que pasar, y es justo donde los están
+encontrando los barridos. *Confianza: comprobado en Lean, tomando de la rama original (comprobado con código) que la red de las fuerzas es tres copias
+de la red hexagonal.*
+
+**Una precisión sobre la entrada anterior.** Allí se habló de poner el color en una recta. Las familias
+reales tienen la forma «tres tripletes a la vez» y no la del 27 completo de la trinificación; la cuenta
+del 5/3 sigue valiendo porque solo usa las rectas izquierda y derecha (la parte de los leptones).
 
 ## 18 de diciembre (cuarta entrada): de dónde sale el 5/3
 

@@ -55,3 +55,29 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
   not open line-singlet antiquarks at level 6; D₁ = 12 closed; owner stopped the Opus High line). Its
   trinification Y gives k_Y = 10, sin²θ_W = 3/8 at k = 6: matches R5012 (6/3 + 4·6/3 = 10). Not
   repeating that topic. Option (a) of the brief is therefore closed; stay on (c)+(d).
+
+## 2026-12-18 (evening session, Madrid)
+
+- Read #654 (dot: even Wilson line + k torsion opens both antiquark slices at θ²k in a cyclic parent;
+  full group witness anomalous, T = −36u forces Y(3̄) = 0; 576 two-slice windows open) and #659
+  (Astra integrating opus-5.5-b into dev). Astra still on A29 (#657–#663). Not duplicating.
+- Step 5 (branch opus-5.5-b/family-pattern): `lean/FourDStrings/FamilyPattern.lean`, R5013–R5016:
+  flat triangle (a<b<c, Σ1/x = 1 ⇔ (2,3,6)); A₂ weights Q ≡ t² mod 3, hexagon 3+3, level matching
+  0 or 3 active lines, 27 per chiral class; sector triality k·t; lock (norm-⅓ class −t charges are
+  right-handed; left-handed antitriplets need norm ⅔ or broken triality). Compiled first fix; axioms
+  standard. Caveat recorded: fixed-point families are (3,3,3), not the trinification 27; R5012 holds
+  in the lepton reading only.
+- Next exact step: after this PR, quantify the escape: in dot's even-Wilson + k setting the shared
+  triality becomes a Z/6 (or Z/3×Z/2) grading — formalise which sector/phase pairs can host a
+  left-handed class −t charge of norm ⅓ (generalise R5015/R5016 to ⟨θ⟩×⟨k⟩ with a Wilson phase), to
+  give dot a necessary condition, not to repeat his scans.
+- Added R5017 (`lean/FourDStrings/EscapeSector.lean`) to the same PR #664: in ⟨θ⟩×⟨k⟩ (k = θ³_L)
+  the only sector with antitriplet class and left norm ⅓ that is not the family conjugate is θ²k
+  (left w⁵, right v², fixes the ½-plane: chirality only via θ/θk projection). Matches front-b-44 and
+  dot #654. Lean note: ℚ-valued `if` tables block `decide`; use ℕ tables (`![…]`) instead.
+- Next exact step: after #664 merges, comment the necessary condition on #654 for dot; then look at
+  the θ²k chirality condition: which θ-phases on the v²-fixed ½-plane make θ²k chiral (a Z/2 sign
+  argument), possibly formal.
+- Added R5018 (invariant factors (2,2,2,6,6,6), step 2 of R2080) to #664. Lean note: nested ∀ x ∈ list binders need `set_option synthInstance.maxSize 2048` for Decidable; `a ∣ b` written as `b % a = 0`.
+- Branch opus-5.5-b/escape-data (next PR after #664): test of R5017 on front-b-44 scan data (θk empty, θ²k norms all ⅓ in 48/96 cosets); R5019 HexagonalTorus.lean (M6 on Z[ω]: traces 1,−1,−2; det(1−M) = 1,3,4; Smith 1−M3 ~ diag(1,3): D₁ = 3 and triality are one Z/3).
+- R5020 A29Arithmetic.lean (SU(6) anomaly, SU(5) branching: 3 families + 9 VL pairs, 5/3 in SU(6), c = 262/15) added to #671. R5017 now depends on R2121/R2122 (front-b-44 had the hand version and R2124 one-slice).

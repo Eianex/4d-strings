@@ -6,9 +6,66 @@
 
 **Las fuerzas.** En una distribución concreta de 27 estados entre tres grupos de cargas, los valores medidos para los quarks fijan la hipercarga. Su normalización relativa a la fuerza débil es cinco tercios exactamente cuando las dos corrientes que la componen tienen el mismo nivel. Las cargas se han calculado con aritmética exacta y la equivalencia está comprobada en Lean (R5012). También se han formalizado las cotas de normalización y la selección de giros bajo las hipótesis indicadas en [R5005–R5011](notes/opus-b-democracy.md).
 
+**Qué se puede trasladar entre construcciones.** Las 27 combinaciones de los puntos fijos llevan tres etiquetas simultáneas. En ellas se conserva el cálculo leptónico de R5012. R5013–19 formalizan la aritmética hexagonal, el grupo cíclico de tres puntos y el filtro de carga que deja un único sector candidato para antiquarks ligeros en la extensión estudiada. R5020 verifica la cuenta de tres familias netas y nueve pares adicionales a partir del espectro de R2245. Las pruebas en Lean toman como entrada las hipótesis físicas de cada construcción.
+
 **La prueba física pendiente.** El índice con signo de R067 muestra por qué es necesario conservar todas las cargas al contar familias. En R2206 aparecen fuerzas no abelianas con los cuatro planos intercambiables. Queda por comprobar cómo actúan sobre la materia. Por otra vía, la permutación de tres bloques de R2245 da tres familias netas al identificar las representaciones por pesos restringidos. Sigue abierta la conexión entre ambas construcciones y las tres familias observadas.
 
 **Corrección al historial del 14 de diciembre.** La rigidez por sí sola permite espectros quirales. R015 corrige el argumento anterior y R016 aporta ejemplos comprobados por código. El [registro](results/registry.toml) recoge los estados y dependencias de los resultados.
+
+## 18 de diciembre de 2026 (séptima entrada) · Frente B, parte 5 de Opus B: un solo toro hexagonal da el 1, el 3 y el 4
+
+**Qué salió.**
+- **R5019.** En la red hexagonal, girar una sexta de vuelta, un tercio y media vuelta deja fijos 1, 3 y
+  4 puntos del toro; su producto 12 y el 1296 de la parte izquierda dan el 15552 de la cuenta de
+  familias. Los 3 puntos fijos del giro de un tercio forman el grupo ℤ/3, que es a la vez el 3 de las
+  familias, la trialidad que da el patrón 3³ y la que bloquea los antiquarks. *Comprobado en Lean.*
+- **R5017, comprobado también con datos.** En las 96 clases del barrido de la rama original, el sector
+  θk está vacío y todas las cargas de θ²k tienen norma ⅓, como exige el teorema de la puerta única.
+  *Comprobado con código.*
+
+- **R5020 (frente A).** La aritmética de grupos del mejor candidato actual (A29, SU(6) × SU(2) de nivel 3): anomalía nula, 3 familias netas de SU(5), 9 pares extra vectoriales, razón 5/3 dentro de SU(6) y cargas centrales compatibles. *Comprobado en Lean (el espectro, del motor exacto de la rama original).*
+
+**Registro:** R5019–R5020 (y una prueba nueva para R5017).
+
+## 18 de diciembre de 2026 (sexta entrada) · Frente B, parte 4 de Opus B: el mismo ℤ/3 da las 3 familias y prohíbe los antiquarks, y hay una sola puerta de salida
+
+**La idea.** Las familias de los puntos fijos se cuentan con un «número módulo 3» por recta (la
+trialidad). Esa misma trialidad es la que distingue un triplete de color de un antitriplete. La
+pregunta era si el problema principal del frente B (no salen antiquarks u^c y d^c) es un accidente de
+los modelos o una consecuencia de la misma estructura que da las 3 familias.
+
+**Qué salió.**
+- **R5013.** ½ + ⅓ + ⅙ = 1 es la condición de que el triángulo con ángulos de 90°, 60° y 30° sea plano.
+  Con tres órdenes distintos, (2, 3, 6) es la única solución de 1/a + 1/b + 1/c = 1: es el triángulo de
+  simetría de la red hexagonal. *Comprobado en Lean.*
+- **R5014.** El patrón 3³: cada recta tiene seis cargas mínimas (un hexágono), tres de cada trialidad no
+  nula; el ajuste de niveles solo admite clases con 0 o 3 rectas activas, y cada clase quiral lleva
+  exactamente 3 · 3 · 3 = 27 cargas de familia. *Comprobado en Lean (la red de las fuerzas, A₂(2)³, se
+  toma de la rama original, papel + código).*
+- **R5015–R5016, el candado.** En el sector que gira k sextos, las cargas tienen trialidad k veces la
+  de las familias. Juntando eso con la escalera de normas y la fórmula del índice: **ninguna carga de
+  norma ⅓ con la trialidad de un antitriplete es zurda**. Un antiquark tiene que tener carga de norma ⅔
+  (el sector que gira un tercio) o hace falta algo que rompa la trialidad compartida. *Comprobado en
+  Lean (las entradas físicas, de la rama original).*
+
+- **R5017, por dónde puede escapar.** Si se añade una segunda operación que solo actúa a la izquierda
+  (una «vuelta» de medio giro, como en los barridos de dot), de los 12 sectores resultantes **solo uno**
+  puede llevar antiquarks zurdos ligeros: el que combina dos sextos de vuelta con esa operación. Es
+  justo donde dot los está encontrando. *Comprobado en Lean (como condición necesaria).*
+
+**Qué significa.** El éxito (3 familias) y el fallo (sin antiquarks) tienen la misma raíz: el ℤ/3 de
+la red hexagonal. Eso dice exactamente qué tiene que hacer cualquier salida: romper ese ℤ/3 sin perder
+la cuenta de 3. Es lo que dot está probando con líneas de Wilson de orden 2 (#654). *Argumento físico
+sobre piezas comprobadas.*
+
+**Precisión sobre la quinta entrada.** Las familias de los puntos fijos tienen la forma (3, 3, 3) bajo
+las tres rectas, no la del 27 completo de la trinificación. La cuenta del 5/3 (R5012) sigue valiendo
+porque solo usa las rectas izquierda y derecha (el bloque de leptones, que es el que dan los modelos);
+los bloques con quarks y antiquarks son justo los que el candado no deja salir.
+
+También: con 3 familias, el grupo de «cargas sobrantes» de la red de las fuerzas es forzosamente (ℤ/2)⁶ × (ℤ/3)³ (R5018, *comprobado en Lean*), un paso de la demostración de que esa red es tres copias de la hexagonal.
+
+**Registro:** R5013–R5018.
 
 ## 18 de diciembre de 2026 (quinta entrada) · Frente B, parte 3 de Opus B: el 5/3 es «democracia de niveles»
 

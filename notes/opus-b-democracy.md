@@ -151,6 +151,82 @@ Código: [`src/strings4d/opus_b_trinification.py`](../src/strings4d/opus_b_trini
   planos ⇒ niveles iguales ⇒ 5/3. *Comprobado con código y en Lean (la aritmética); la lectura de
   trinificación es hipótesis.*
 
+## 10. R5013–R5016: el triángulo plano, el patrón 3³ y el candado de trialidad
+
+Archivo [`lean/FourDStrings/FamilyPattern.lean`](../lean/FourDStrings/FamilyPattern.lean).
+
+* **R5013, el triángulo plano.** Un triángulo con ángulos π/a, π/b, π/c es plano (sus ángulos suman
+  π) si y solo si 1/a + 1/b + 1/c = 1. Con órdenes distintos la única solución es (2, 3, 6); con
+  órdenes que dividen a 6 solo hay además (3, 3, 3). El giro derecho (⅙, ⅓, ½) que selecciona R5009 es
+  el triángulo de simetría de la red hexagonal A₂: ½ + ⅓ + ⅙ = 1 es «el triángulo es plano».
+* **R5014, el patrón 3³.** Un peso de una recta, m₁ω₁ + m₂ω₂, tiene norma Q/9 con
+  Q = m₁² + m₁m₂ + m₂², y trialidad t = m₁ + 2m₂ (mód 3). Se cumple Q ≡ t² (mód 3), así que trialidad
+  no nula obliga a Q ≥ 1. Con Q = 1 hay seis pesos (un hexágono), tres de cada trialidad no nula. El
+  ajuste de niveles (Σ tᵢ² ≡ 0 mód 3) vale si y solo si 0 o 3 rectas tienen clase no nula, y en una
+  clase quiral una carga de norma ⅓ es mínima en cada recta: 3 · 3 · 3 = 27 cargas.
+* **R5015, trialidad por sectores.** En el sector θᵏ las cargas tienen clase k·t. La clase −t sale
+  solo en los sectores 2 y 5.
+* **R5016, el candado.** Con la fórmula del índice (R5011), toda carga de norma ⅓ y clase −t tiene
+  índice neto −D₁: es diestra. Con la escalera de normas (R5010), una carga zurda de clase −t tendría
+  que venir del sector 2 (norma ⅔) o del 5, que solo contiene los conjugados del sector 1. **Ningún
+  antitriplete zurdo sale de los puntos fijos**; un antiquark necesita norma ⅔ (sector θ²) o un
+  mecanismo que rompa la trialidad compartida (como las líneas de Wilson pares con torsión k que
+  estudia dot en #654).
+
+**Lectura conjunta (argumento físico).** El mismo ℤ/3 hace las dos cosas: cuenta las familias (los 3
+puntos fijos de la rotación de ⅓ son las tres clases de A₂*/A₂, y 27 = 3³ sale de tres pesos por
+recta) y, como trialidad de color, prohíbe que entre ellas haya antiquarks. El éxito (3 familias) y
+el problema principal del frente B (faltan u^c y d^c) tienen la misma raíz, así que cualquier salida
+tiene que romper ese ℤ/3 sin perder la cuenta de 3.
+
+**Precisión sobre R5012.** Las familias de los puntos fijos tienen la forma (3, 3, 3) bajo las tres
+rectas, no la del 27 de la trinificación, (3, 3̄, 1) + (1, 3, 3̄) + (3̄, 1, 3). R5012 solo usa los
+generadores de las rectas izquierda y derecha, así que su aritmética (k_Y = k_L/3 + 4k_R/3) vale en
+la lectura de leptones de R2022 (el bloque (1, 3, 3̄)), que es la que tienen los modelos. Los bloques
+con quarks y antiquarks del 27 son justo los que el candado R5016 no deja salir de los puntos fijos.
+
+## 10b. R5018: el grupo discriminante
+
+Con 6I* ⊆ I y det I = 1728 (D₁ = 3), los factores invariantes de I, una cadena d₁ ∣ … ∣ d₆ de divisores de 6 con producto 1728 = 2⁶ · 3³, son forzosamente (2, 2, 2, 6, 6, 6): I*/I ≅ (ℤ/2)⁶ × (ℤ/3)³ (FamilyPattern.invariant_factors). Es el paso 2 de la demostración de R2080; los pasos 3 (I = I′(2) con I′ par) y 4 (el género de A₂³ tiene una sola clase) siguen en papel + código.
+
+## 11. R5017: el único sector por el que puede escapar el candado
+
+Archivo [`lean/FourDStrings/EscapeSector.lean`](../lean/FourDStrings/EscapeSector.lean).
+
+Se añade al giro θ una involución k = θ³ que actúa solo a la izquierda (front-b-44; el marco de dot en
+#654). El sector θᵃkᵇ tiene giro izquierdo w^{a+3b}, giro derecho v^a y clase a·t (k lleva un
+desplazamiento de clase 3t = 0, y una fase de Wilson de orden 2 no cambia ninguna clase de ℤ/3).
+Recorriendo los 12 sectores: **los que tienen clase de antitriplete y admiten norma ⅓ a la izquierda
+son exactamente θ⁵ y θ²k.** θ⁵ es el conjugado del sector de las familias, así que no aporta
+antitripletes zurdos; θ²k (izquierda w⁵, derecha v²) es el único candidato, y su conjugado θ⁴k tiene
+la clase de las familias. Como v² fija el plano ½, la quiralidad de θ²k solo puede venir de la
+proyección por θ o θk. Sin k el único candidato es θ⁵: el candado R5016.
+
+Es la versión formal de R2121–R2122 de front-b-44 (allí en papel + código, junto con la «rebanada única» R2124). Es una condición necesaria, no una construcción: dice dónde mirar (y dónde no hace falta mirar) en los
+barridos de líneas de Wilson de #654, que encuentran justamente las rebanadas de antiquarks en θ²k.
+
+## 12. R5019: un solo toro hexagonal
+
+Archivo [`lean/FourDStrings/HexagonalTorus.lean`](../lean/FourDStrings/HexagonalTorus.lean).
+
+En la red hexagonal ℤ[ω], con base (1, ω), multiplicar por ζ = 1 + ω (una sexta de vuelta) es la
+matriz M₆ = [[1, −1], [1, 0]]; su cuadrado es multiplicar por ω (un tercio) y su cubo, por −1 (media
+vuelta). Lean comprueba:
+
+* las trazas 1, −1, −2 = 2cos(2πa) dan los ángulos ⅙, ⅓, ½ de Z6-II;
+* det(1 − M) = 1, 3, 4: los puntos fijos de cada giro en el toro ℂ/ℤ[ω] (Lefschetz). Su producto es el
+  12 de R5004, ahora con enteros, y con el 1296 = 2·2·3·3·6·6 de los ciclos de 6A da 15552;
+* 1 − M₃ = P⁻¹ · diag(1, 3) · Q⁻¹ con P, Q de determinante 1, así que los 3 puntos fijos de la rotación de
+  ⅓ forman el grupo cíclico ℤ/3.
+
+**Lectura.** El 3 de las familias (D₁, los puntos fijos del plano de ⅓), la trialidad que da el patrón
+3³ (R5014) y la que bloquea los antiquarks (R5016) son el mismo ℤ/3, el de los puntos fijos de ω en el
+toro hexagonal. *Comprobado en Lean (la identificación de D₁ con esos puntos fijos es de R1260).*
+
+## 13. R5020: la aritmética del candidato A29 (frente A)
+
+Archivo [`lean/FourDStrings/A29Arithmetic.lean`](../lean/FourDStrings/A29Arithmetic.lean). Para el espectro neto 3·15̄ + 3·(6̄, 2) + 12·6 de SU(6)₃ × SU(2)₃ (R2245, motor exacto), Lean comprueba: la anomalía cúbica de SU(6) se anula (3·(−2) + 6·(−1) + 12 = 0); bajo SU(5) quedan 3 familias netas, sin anomalía, y 9 pares 5 + 5̄ vectoriales; 27 = 15 + 6·2; la adjunta tiene 35 + 3 = 38 estados; dentro de SU(6) la hipercarga tiene tr Y²/tr T₃² = (5/6)/(1/2) = 5/3 y cargas −⅓, 1, 0; y las cargas centrales visibles suman 262/15 < 22. Solo la aritmética es formal; el espectro es del motor.
+
 ## Qué significa
 
 Antes había cuatro afirmaciones comprobadas por separado en cinco modelos: que el espacio-tiempo y

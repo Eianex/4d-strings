@@ -10154,7 +10154,9 @@ title = "Yukawas of model B with Y3 under exact gauge invariance (all 28 Cartan 
 owner = "opus-5.5-high"
 claim_issue = 605
 status = "numerical"
-state = "active"
+state = "superseded"
+superseded_by = "R1162"
+reason = "the tau check used H_d with y = -1/2 (charges summed to -1, so the empty result was automatic); with y = +1/2 a cubic tau-type term exists; the R rule (R1160) is now imposed"
 date = "2026-12-17"
 depends_on = ["R1152"]
 assumptions = ["necessary rules only: a term listed may still vanish by the H-momentum rule of this asymmetric orbifold, which needs the twisted ground-state phases under the separate A2 and D4 Coxeter rotations (not derived)"]
@@ -10866,3 +10868,103 @@ date = "2026-12-17"
 depends_on = ["R1342", "R1350", "R1355", "R1356"]
 assumptions = ["moduli of B^4 unlifted (R1323); the -1 symmetry is the central -1 of Gamma combined with a Lorentz pi rotation; 'natural' = fixed by a nontrivial finite subgroup of U(L_omega)"]
 evidence = ["notes/front-b-20.md"]
+[[result]]
+id = "R1160"
+title = "R-symmetry of model B with exact twisted ground-state phases: rho = Coxeter(A2) on the right lattice (with the 1/3-plane fermions rotated alike) commutes with g but is not a power of it, and <g^a, rho> is not cyclic for 3 not dividing ord(g^a), so modular invariance alone cannot give its action on twisted states. Conjugating by an inner automorphism of the right-moving SU(3)_1 (Gamma contains 0 + A2) turns the Coxeter lift into the principal shift exp(2 pi i delta.P), delta = Weyl vector / 3 (Kac). Then rho = exp(2 pi i (delta.P - q_2/3)) with P the unique least-norm vector of A2 + c + a delta (c the glue class of p_L - aV). delta.P is 2/9, 8/9 (a = 1, 4) and 7/9, 1/9 (a = 2, 5) for c = 0, c != 0: it cancels the ninths of front A-6 (every phase in thirds) and is quadratic in c, so it is not implied by gauge invariance. Rule: the scalar phases of a superpotential term add to 2/3 mod 1 (= -2 s_2/3, s the gaugino weight)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1145", "R1152"]
+assumptions = ["Kac's theorem that the lift of the Coxeter element of A2 is conjugate to the principal shift (V. G. Kac, Infinite dimensional Lie algebras, ch. 8)", "relative sign of the boson and fermion rotation fixed by the engine's twisted H-momenta (q_2 = -a/3 mod 1) and confirmed by the phases landing in thirds", "not cross-checked by an independent twined partition function (impossible with the cyclic engine for these sectors)"]
+evidence = ["tests/test_front_a8.py::test_r1160_ground_phases_cancel_the_ninths", "tests/test_front_a8.py::test_r1160_phases_model_b", "notes/front-a-8.md"]
+slow_evidence = ["tests/test_front_a8.py::test_r1160_phases_model_b"]
+
+[[result]]
+id = "R1161"
+title = "No further R-symmetry: the automorphisms of D4 commuting with theta_D4, trivial on D4*/D4 and orientation preserving on both eigenplanes are exactly the six powers of theta_D4, which lie in <g, rho>; so rho (Z3) is the only R-symmetry beyond the orbifold group (lattice rotations of A2 + D4 that extend to the Narain lattice with the identity on the left)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1160"]
+evidence = ["tests/test_front_a8.py::test_r1161_no_other_r_symmetry", "notes/front-a-8.md"]
+slow_evidence = ["tests/test_front_a8.py::test_r1161_no_other_r_symmetry"]
+
+[[result]]
+id = "R1162"
+title = "Yukawas of model B redone with the R rule (Y3): the cubic top term Q_5 u^c H_u (sectors 5, 3, 4) survives; the quartic family-triplet top term (2, 2, 4, 4) is killed; the cubic bottom terms (2, 4, 0) and (5, 4, 3) survive; correcting front A-6's hypercharge sign error, a cubic tau-type term L e^c H_d exists (sectors 3, 5, 4 and 4, 5, 3) and passes the R rule"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1160", "R1152"]
+assumptions = ["the R rule of R1160", "weight-level gauge invariance (necessary for an invariant)"]
+evidence = ["tests/test_front_a8.py::test_r1162_yukawas_with_r_rule", "notes/front-a-8.md"]
+slow_evidence = ["tests/test_front_a8.py::test_r1162_yukawas_with_r_rule"]
+
+[[result]]
+id = "R1163"
+title = "Model B has D- and F-flat vacua that cancel the FI term, keep SU(3)_c x SU(2)_L x U(1)_Y3 and break the hidden SU(6): of 400 D-flat vertex directions (Y3-neutral SM singlets, one weight per field, exact rational D-flat point) containing the 20-component that breaks SU(6) to SU(3) x SU(3), 288 are F-flat to all orders under the gauge, sector and R rules (exact: the vev weights have a one-dimensional kernel with mixed signs, so every invariant (vevs)^m X is an integer point of a bounded segment); without the R rule only 4 are. In every flat direction the hidden SU(6) ends as one SU(3), SU(3)_F and SU(3)_b4 are broken, SU(3)_b3 is unbroken (no Y-neutral singlet carries its charge), all 54 colourless fractionally charged states stay charged under an unbroken hidden SU(3) (confinable), and every SM field is a hidden singlet. Reference vacua A (13 vevs, two extra U(1)s), B and C (15 vevs, no extra U(1)); C is flat to all orders even without the R rule"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1154", "R1160"]
+assumptions = ["stringent flatness weight by weight (sufficient, not necessary); non-holomorphic and SUSY-breaking effects ignored", "the 400 directions are LP vertices from random objectives, not all of them", "the R rule of R1160 for A and B; vacuum C needs only gauge invariance and the sector rule"]
+evidence = ["tests/test_front_a8.py::test_r1163_vacua", "tests/test_front_a8.py::test_r1163_r_rule_decides_flatness", "notes/front-a-8.md"]
+slow_evidence = ["tests/test_front_a8.py::test_r1163_vacua", "tests/test_front_a8.py::test_r1163_r_rule_decides_flatness"]
+
+[[result]]
+id = "R1164"
+title = "With Y-neutral SM-singlet vevs the hidden SU(6) cannot stop at SU(3) x SU(3): the only such fields with block-2 charge are the SU(3)xSU(3)-singlet component of the sector-4 20 (which alone breaks exactly the 18 roots k_Y = 3 needs) and nine sector-3 antitriplets of the second SU(3); cancelling the 20's D-term needs three different antitriplet components, which break the second SU(3) completely. k_Y = 3 is unaffected (Y3 stays unbroken)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1163"]
+assumptions = ["single-weight vevs; a genuinely non-abelian D-flat configuration was not searched"]
+evidence = ["tests/test_front_a8.py::test_r1163_vacua", "notes/front-a-8.md"]
+slow_evidence = ["tests/test_front_a8.py::test_r1163_vacua"]
+
+[[result]]
+id = "R1165"
+title = "Vector-like masses in the flat vacua (generic rank of the mass matrix, one SU(3) x SU(2) component, all orders in vacuum A): d-type 7 of 14 pairs, e-type 5 of 11, doublets 5 of 7 get masses; the 4 u-type pairs and the extra quark-doublet pair never do (their gauge- and sector-allowed mass terms all violate the R rule: R-protected, natural TeV-scale vector-like quarks once R breaks), and the fractional pairs are gauge-blocked (confinable, R1163). In all 288 flat directions (up to six vevs) the u-type, extra-doublet and fractional pairs stay massless; the d-type (5-8 of 14), e-type (3-5) and doublet (2-5) ranks vary"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1163"]
+assumptions = ["generic (structural) rank: coefficients not computed", "the R rule of R1160"]
+evidence = ["tests/test_front_a8.py::test_r1164_masses_and_top", "notes/front-a-8.md"]
+slow_evidence = ["tests/test_front_a8.py::test_r1164_masses_and_top"]
+
+[[result]]
+id = "R1166"
+title = "Top: in vacua A, B and C the only cubic up-type Yukawa among light fields is Q_5 u^c H_u with Q_5 the SU(3)_F-singlet doublet of the 1/6 sector (rank one at leading order); the family triplet gets up-type Yukawas at order 5 or 6 (two or three vevs). The extra doublet pair stays light (R1165), so there is no mixing into a heavy family; the top is simply the 1/6-sector doublet. Down and tau: the d^c and the doublet in the cubic bottom and tau terms are heavy in every mass matching; among light fields the tau Yukawa appears at order 5 (two vevs) in all three vacua, the down-type at order 7 in A and at no order in B and C"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1162", "R1165"]
+assumptions = ["light = not matched in every maximum matching of the generic mass matrix (Dulmage-Mendelsohn)", "the R rule of R1160 (vacuum C's flatness does not need it, its Yukawas do)"]
+evidence = ["tests/test_front_a8.py::test_r1164_masses_and_top", "notes/front-a-8.md"]
+slow_evidence = ["tests/test_front_a8.py::test_r1164_masses_and_top"]
+
+[[result]]
+id = "R1167"
+title = "Verdict front A-8: model B with k_Y = 3 has consistent supersymmetric vacua (FI cancelled, F-flat to all orders, one of them without needing the R rule) in which the hidden SU(6) breaks, fractional charges stay confinable, SU(3)_F breaks and the top is the 1/6-sector doublet with a cubic Yukawa. Open: light down-quark masses (absent at any order in two of three reference vacua), the R-protected vector-like u-type and Q pairs (testable or a problem), the surviving hidden SU(3) x SU(3)_b3 confinement scales, and an independent check of the R rule"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-17"
+depends_on = ["R1163", "R1165", "R1166"]
+evidence = ["notes/front-a-8.md"]

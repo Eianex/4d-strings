@@ -12101,3 +12101,96 @@ date = "2026-12-18"
 depends_on = ["R1285", "R1700", "R1701", "R1702", "R1703", "R1704", "R1705", "R1706"]
 assumptions = ["the anomaly sign as in R1703; sample of B^2 as in R1704"]
 evidence = ["notes/front-b-30.md"]
+
+[[result]]
+id = "R1710"
+title = "Front B-31: the exact modular engine (front_a3.Orbifold) at any point of the Wilson-line 4-ball B^4: the right 1/3-plane moves to R = span(v, theta v) and the Narain Grams are rebuilt from the f-orthogonal projector onto W_R + R. At V_W the one-loop closure holds to 1e-13 and every projected multiplicity is a non-negative integer. Full spectrum (vectors, h = -1/2, h = +1/2, scalars) by sector: untwisted (22, 64, 64, 84), theta (0, 81, 0, 81), theta^2 (0, 18, 18, 36), theta^3 (0, 55, 55, 110), theta^4 (0, 18, 18, 36), theta^5 (0, 0, 81, 81). Net chiral index per I-charge: 27 charges with 3 (theta), 9 chiral theta^3 fermions; every cubic and linear I-charge anomaly vanishes"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1450", "R1704"]
+assumptions = ["the 1/6 and 1/2 right planes stay at W_R"]
+evidence = ["tests/test_front_b31.py::test_r1710_engine_at_vw_full_spectrum", "notes/front-b-31.md"]
+
+[[result]]
+id = "R1711"
+title = "Front B-31 (colour at V_W): the 79 massless theta^3 momenta at V_W have zero D4_F component (su(3)_F singlets), the untwisted zero-I-charge root states are 8 + 2 gauginos, the colour 10 (8 roots + 2 oscillators) at right phase -1/3 and 2 + 2 zero-I-weight roots of D4_W + D4_W', theta gives 27 triplets (multiplicity 3 on every charge) and theta^2/theta^4 are vector-like. The chiral colour content at V_W is 27 x 3 + 10bar as at P*: no chiral (3bar, 1) antiquark in any sector"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1700", "R1701", "R1703", "R1710"]
+assumptions = ["the identification of the untwisted 10 with the e(1/3) eigenspace of the 28 of D4_F is R1701 (computed at P*; at V_W the counts match)"]
+evidence = ["tests/test_front_b31.py::test_r1711_colour_content_at_vw_has_no_chiral_antitriplet", "notes/front-b-31.md"]
+
+[[result]]
+id = "R1712"
+title = "Front B-31 (no antiquarks anywhere nearby): the net chiral index per I-charge is identical at the base point W_R (6 gauge bosons), at P* (30) and at V_W (22): 72 charges, same values. Physical argument: a chiral index of conserved charges cannot change under continuous deformation (masses pair states vector-like); the I-charges and the su(3)_F Cartan (D4_F is orthogonal to the 1/6 and 1/2 planes) are conserved on B^2 times the 1/6- and 1/2-plane moduli, and theta/theta^5 depend on none of them. So no point of the moduli that front-b-30 kept fixed, nor any point of B^2, has chiral (3bar, 1) states: the scan of question 3 is unnecessary"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1710", "R1711"]
+assumptions = ["deformation invariance of chiral indices (standard physical argument, not proved here for asymmetric orbifolds)", "points off B^2 break su(3)_F, so the statement is about the locus where the colour exists"]
+evidence = ["tests/test_front_b31.py::test_r1712_chiral_index_same_at_base_pstar_vw_slow", "tests/test_front_b31.py::test_r1710_engine_at_vw_full_spectrum", "notes/front-b-31.md"]
+slow_evidence = ["tests/test_front_b31.py::test_r1712_chiral_index_same_at_base_pstar_vw_slow"]
+
+[[result]]
+id = "R1713"
+title = "Front B-31 (what su(3)_W is): the 72 roots at V_W form D4_F + D4_W + D4_W'; theta fixes D4_F and swaps D4_W and D4_W' (class 0, 6 zero-I-weight roots each); theta^2 acts on D4_W with eigenvalues (1, 1, omega, omega^2) and fixes no root, and the invariant algebra of the pair is su(3)_W + u(1)^2 (rank 4: an inner order-3 automorphism, unlike su(3)_F). The su(3)_W coroot is 2/3 I-currents plus 1/3 the two theta-invariant zero-I-weight root currents Z: with the I-currents alone the twisted-sector weights are half-integral. This corrects the assumption of R1705 that zero-I-weight class-0 currents act trivially on twisted states"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1480", "R1704", "R1705"]
+evidence = ["tests/test_front_b31.py::test_r1713_root_blocks_and_w_cartan", "tests/test_front_b31.py::test_r1713_i_currents_alone_give_fractional_weights", "notes/front-b-31.md"]
+
+[[result]]
+id = "R1714"
+title = "Front B-31 (su(3)_W multiplets): reading multiplets as components of I-charges under the hexagon shifts (E_w moves an I-charge by w), the helicity +1/2 fermions are: theta^5, 3 triangles x 3 colours of W-triplets + 54 singlets (the 3 (3, 3) of R1704, anomaly +9); theta^3, 6 W-antitriangles of multiplicities (2, 2, 1) (at most one (1, 3bar) each, -6), 3 isolated chiral singlets and one adjoint-like component {0, +-w} (multiplicities 10 and 2); theta^2, theta^4: singlets; untwisted: adjoint-like. Modular invariance forces the open component to carry net -3, so theta^3 holds net 9 colour-singlet W-antitriplets: 9 (1, 3bar) against 3 (3, 3), the 3-3-1 counting N_triplets = N_antitriplets with 3 families x 3 colours"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1710", "R1713"]
+assumptions = ["E_w acts non-trivially between massless twisted ground states q and q + w (twisted vertex-operator zero mode; physical argument)", "the content of the theta^3 component {0, +-w} is inferred from anomaly cancellation, not computed (the Z eigenvalues on twisted states are not computed)"]
+evidence = ["tests/test_front_b31.py::test_r1714_w_multiplets_and_anomaly_budget", "notes/front-b-31.md"]
+
+[[result]]
+id = "R1715"
+title = "Front B-31 (hypercharge in the I-span): the four I-directions commuting with su(3)_W take three different values on the three (3, 3) (two family U(1)s), so a universal X is 0 on all quarks, forcing beta = 1/sqrt(3) (triplet (u, d, D) with Q_D = -1/3). Then at most 2 of the 6 theta^3 antitriangles get X = -1/3 (lepton doublets need Y = -1/2), and the 3 inferred lepton triplets have X = 0. Even counting vector-like states, theta^2 has 6 antitriplets, not the 9 (u^c, d^c, D^c for 3 families) a 3-3-1 quark sector needs. U(1)s involving Z are not covered"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1714"]
+assumptions = ["X linear in the I-charges; the u(1)^2 of the W block (I/Z combinations) acts on twisted states through Z, not computed"]
+evidence = ["tests/test_front_b31.py::test_r1715_hypercharge_in_i_span", "notes/front-b-31.md"]
+
+[[result]]
+id = "R1716"
+title = "Front B-31 literature check: 3-3-1 models are Pisano-Pleitez arXiv:hep-ph/9206242 (Phys. Rev. D 46 (1992) 410), Frampton Phys. Rev. Lett. 69 (1992) 2889 (doi:10.1103/PhysRevLett.69.2889; anomaly cancellation needs families = colours) and the right-handed-neutrino version Foot-Long-Tran arXiv:hep-ph/9402243 (Phys. Rev. D 50 (1994) R34). Their quark sector needs chiral (3bar, 1) antiquarks for every quark triplet component; their SU(3)_L anomaly balances 3 colours x quark triplets against lepton antitriplets"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "literature"
+state = "active"
+date = "2026-12-18"
+evidence = ["arXiv:hep-ph/9206242", "doi:10.1103/PhysRevLett.69.2889", "arXiv:hep-ph/9402243", "notes/front-b-31.md"]
+
+[[result]]
+id = "R1717"
+title = "Front B-31 verdict: V_W is half a 3-3-1 model. Its electroweak side has the 3-3-1 shape: 3 (3_c, 3_W) from theta (the 3 x 3 x 3 of the theta charges) and, from theta^3, net 9 colour-singlet W-antitriplets, so the su(3)_W anomaly cancels as 3 families x 3 colours = 9. But its colour side is not 3-3-1: the colour anomaly cancels 27 triplets against an untwisted 10bar, there is no chiral (3bar, 1) antiquark at V_W or anywhere on B^2 times the 1/6, 1/2 moduli (index invariance), and no hypercharge in the I-span works. 'Families = colours' is not derived: in the string both anomalies cancel automatically, and the 3 of the families (lattice 3 x 3 x 3) and of colour (fixed points) are separate 3s. Dead end for 'SM contained via 3-3-1' with colour on the fixed points"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1711", "R1712", "R1714", "R1715", "R1716"]
+evidence = ["notes/front-b-31.md"]

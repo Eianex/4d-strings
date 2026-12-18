@@ -14893,3 +14893,99 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R2200", "R2201", "R2202", "R2203", "R2204", "R2205", "R2206"]
 evidence = ["notes/front-b-45.md"]
+[[result]]
+id = "R2220"
+title = "Front A-28 quark-size bound: every charged state of the 1/6 sector has U(1)^6 charge norm exactly 1/3 (R1801), and a Standard-Model state with SU(3), SU(2), U(1)_Y at levels (k3, k2, kY) and Cartan inside I has norm at least 2/(3 k3) [colour] + 1/(2 k2) [doublet] + 2 Y^2 / kY. At k2 = k3 = k, kY = 5k/3 this is 6/(5k) for Q, u^c, e^c (the 10 of SU(5)) and 4/(5k) for d^c, L (the 5bar). With the lock the 1/6 sector holds Q (or u^c, d^c in the mirror labelling), so 6/(5k) <= 1/3, k >= 18/5: of the lock-compatible levels 2, 3, 6 only level 6 survives (2/15 left for hidden charge), in Z6-I and Z6-II alike. Mixed levels such as (3, 6, 10) pass the bound (14/45) but fail the measured couplings (R2186)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1801", "R2183", "R2184", "R2186"]
+assumptions = ["the Standard-Model Cartan generators lie in I (x) R, the U(1)^6 of the w-invariant directions, as in R2100 and R2023"]
+evidence = ["tests/test_front_a28.py::test_r2220_sm_norms_and_minimal_level", "notes/front-a-28.md"]
+
+[[result]]
+id = "R2221"
+title = "Front A-28 lock and shift order: colour triality is a linear form mod 3 on the charges, 0 on I* and t1 = 1 on h, so with the lock h has order 3 or 6 modulo I* (triality is the order-3 part of h); the 1/6 sector then never holds both q and -q, so it is chiral and 3 divides D_1 (R1271)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2183", "R1271", "R1762"]
+assumptions = ["R1271 (3 | D_1 for an unpaired 1/6 sector) is proved for Z6-II; for Z6-I it is supported by the D_1 = 1 and D_1 = 2 models having no chiral coset (R2226, R1492)"]
+evidence = ["notes/front-a-28.md"]
+
+[[result]]
+id = "R2222"
+title = "Front A-28 D_2 rule for Z6-I: D_2^2 = 3^9 / det I_2 with det I_2 = det T i_2^2 / 3, the 3-part of det T equal to that of det S = 1296 / D_L^2 times 3^c_J (c_J <= 2 the 3-rank of disc J, 2-power glue of S + J in T) and i_2 = i (the A2 glue is 3-adic and inside S), so D_2 = 3^(2 + nu - c_J/2) with nu = v_3(D_1) and c_J in {0, 2}: v_3(D_2) > v_3(D_1) always. Census check on all 14 (lattice, D_L, i) types: D_2 = 9 for D_1 in {2, 3, 6, 12}, 27 for D_1 in {18, 36}, c_J = 2 except the non-chiral D_1 = 2 type (c_J = 0); the N(A2^12) model of R2226 (D_1 = 1) has D_2 = 3"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1440", "R1760", "R1763"]
+evidence = ["tests/test_front_a28.py::test_r2222_d2_exponent_rule", "tests/test_front_a28.py::test_r2222_d2_on_a_census_model", "tests/test_front_a28.py::test_r2226_a2_12_z6i_model", "notes/front-a-28.md"]
+slow_evidence = ["tests/test_front_a28.py::test_r2222_d2_on_a_census_model"]
+
+[[result]]
+id = "R2223"
+title = "Front A-28 one net per coset: in all 21520 chiral cosets of the 222 counted Z6-I census models (front-b-29 fast counter, per-coset output re-read), every family charge of a coset has the same net D_1 - D_2 k; the tally by D_1 equals R1492. Proved for D_1 = 3 (J = A2(2)^2, one pair per value-1/2 class, R1760). Consequence: Q and the conjugate of u^c cannot both come from 1/6-sector charges with the right chiralities; the antiquarks must be theta^2 states that are not partners of 1/6-sector charges"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1492", "R1760", "R1762"]
+assumptions = ["the front_b22 fast counter (validated against the exact engine in 218 of 218 models, R1492)"]
+evidence = ["tests/test_front_a28.py::test_r2223_every_census_coset_has_one_net", "scripts/front_a28_uniformity.py", "notes/front-a-28.md"]
+
+[[result]]
+id = "R2224"
+title = "Front A-28 counting theorem for Z6-I with the lock: the coloured left-handed fields are triplets in theta^1 (D_1 copies per weight) and antitriplets in theta^2 (partners -q + y, D_2 per pair; unpaired states, D_2 per pair or, for w-fixed momenta of charge norm 2/3, multiples of D_2/3 by the engine); theta^0 and theta^3 are colourless. So the 1/6-sector species S (Q, or u^c and d^c in the mirror labelling) has net sum_p (D_1 - D_2 k(p)) - r with r >= 0. (1) Net 3 with no cancellation (all k = 0, r = 0) needs D_1 = 3 with one weight, but D_1 = 3 forces k = 1 (R1760, R1761): S is never just fixed points, for every D_1 (generalises R1763). (2) D_1 = 3 is dead (-6 per weight). (3) nu = v_3(D_1) >= 2 is dead (all nets multiples of 9). (4) The window left is nu = 1, D_1 in {6, 12, 15, ...} with balances such as 3 = 6 - 3 or 3 = 12 - 9: families as a balance between theta^1 and theta^2, never as the fixed points. Engine: E6^4 D_1 = 3 (0, 3, -9, 0) and unpaired theta^2 nets 3; E6^4 D_1 = 6 order-6 coset 6, theta^2 9, 3, 6; D10E7^2 D_1 = 18 (0, 18, -54, 0), theta^2 9"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2220", "R2221", "R2222", "R2223", "R1760", "R1761", "R1762", "R1763", "R2184"]
+assumptions = ["the Standard-Model Cartan lies in I (x) R", "the D_2/3 unit of w-fixed theta^2 momenta is an engine observation on three models, used only in (3)", "lock with t1 = 1 and the mirror labelling (3 <-> 3bar, Y -> -Y) counted as the same Standard Model"]
+evidence = ["tests/test_front_a28.py::test_r2224_theta1_species_never_pure_fixed_points", "tests/test_front_a28.py::test_r2224_engine_nets_are_multiples_of_d2_over_three", "notes/front-a-28.md"]
+slow_evidence = ["tests/test_front_a28.py::test_r2224_engine_nets_are_multiples_of_d2_over_three"]
+
+[[result]]
+id = "R2225"
+title = "Front A-28 no level-6 colour in the Z6-I census: for each of the 233 consistent Z6-I models (E6^4: 204, D10E7^2: 29) the untwisted gauge-boson candidates are the w-orbit averages c of roots orthogonal to K (R1840), checked before the shift projection, hence for every coset. No A2 of norm-1/3 charges (an SU(3) at level 6) occurs anywhere; norm-1/3 charges appear only in D10E7^2 (0, 4, 8 or 16: SU(2)_6 factors), E6^4 has none. The roots that do occur have norm 2/3 (level 3), 1 (level 2) or more, excluded as colour by R2220; level 1 admits no lock (R2183). So no Z6-I census model has the lock with the Standard Model. Detector control: A2^6 with the cyclic permutation gives one SU(3)_6"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1492", "R1840", "R2220", "R2183"]
+assumptions = ["the census of front-b-22/29 (Weyl elements, no component permutations; E7/E8 classes sampled, not proven complete)", "colour = an SU(3) acting with Cartan in I"]
+evidence = ["tests/test_front_a28.py::test_r2225_detector_on_a_six_cycle_of_a2", "tests/test_front_a28.py::test_r2225_no_level6_su3_in_the_z6i_census", "notes/front-a-28.md"]
+slow_evidence = ["tests/test_front_a28.py::test_r2225_no_level6_su3_in_the_z6i_census"]
+
+[[result]]
+id = "R2226"
+title = "Front A-28 colour from a twist orbit in Z6-I: N(A2^12) with the M12 element of cycle type 1.2.3.6 (niemeier_a2.PERM_6B, 6A shape) and the spacetime plane on its fixed A2 component (K = A2, right lattice E6, Z6-I) is consistent (Gamma even unimodular and preserved, H1, spin quantisation) with orbit gauge content SU(3)_6 (6-cycle) x SU(3)_3 (3-cycle) x SU(3)_2 (2-cycle), the level-6 colour R2220 asks for, but D = (D_1, D_2, D_3) = (1, 3, 2) and no shift coset is chiral (3 does not divide D_1). Any non-trivial holonomy along a cycle breaks the 6A shape and the fixed component must stay fixed, so this permutation offers no other choice: dead end"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2220", "R2221", "R1271", "R1840"]
+evidence = ["tests/test_front_a28.py::test_r2226_a2_12_z6i_model", "notes/front-a-28.md"]
+
+[[result]]
+id = "R2227"
+title = "Front A-28 the Z6-I / Z6-II tension as a theorem: with the lock, a 6A shape, a 1/3-plane and the Standard-Model Cartan in I, level 6 is forced (R2220); in Z6-I the antiquarks are chiral for free (R2184) but the 1/6-sector species is never just fixed points, its net 3 is always a balance between theta^1 and theta^2 and needs v_3(D_1) = 1 with D_1 >= 6 (R2224); in Z6-II theta^1 nets exactly D_1 with no partners (R1802) and D_1 = 3 makes the families the three fixed points (R1804), but the antiquarks come only from theta^2, which has a fixed torus (R2184). Hence 'every chiral Standard-Model species is the fixed points of one sector, with no cancellation between sectors' can hold only in Z6-II with a chiral theta^2 in antitriplets (front-b-44); Z6-I always violates it for the 1/6-sector species. In the known Z6-I constructions (Weyl census, N(A2^12) 1.2.3.6) no locked Standard Model exists at all (R2225, R2226)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2220", "R2224", "R2225", "R2226", "R2184", "R2185", "R1802", "R1804"]
+assumptions = ["logical combination of the listed results and their assumptions; the D_2/3 rule enters only the nu >= 2 case"]
+evidence = ["notes/front-a-28.md"]

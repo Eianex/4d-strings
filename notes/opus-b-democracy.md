@@ -1,0 +1,111 @@
+# Opus B · El teorema de democracia: cuatro planos intercambiables y tres familias en cada uno, en Lean
+
+Registros R5000–R5005 (issue #638). Autor `opus-5.5-b`, 18 de diciembre de 2026. Lean:
+[`lean/FourDStrings/Democracy.lean`](../lean/FourDStrings/Democracy.lean) (sin `sorry`, solo los
+axiomas estándar). Formaliza el núcleo combinatorio de [front-b-43.md](front-b-43.md) (R2083–R2086),
+que allí estaba demostrado en papel y comprobado con código.
+
+**Estado:** `formal` para lo que dice cada teorema; el escenario (las hipótesis de R2083) se toma
+como dato.
+
+## La idea en cuatro frases
+
+1. El espacio fijo del giro 6A contiene cuatro copias de la red hexagonal A₂(2): el plano del
+   espacio-tiempo K y las tres rectas de familias L₁, L₂, L₃. Las cuatro están «pegadas» por un
+   código pequeño, cuatro palabras en 𝔽₄⁴ (𝔽₄ es el grupo de cuatro elementos (ℤ/2)²).
+2. **Solo hay tres maneras de pegarlas** (R5000): repetición (cada palabra toca los cuatro planos),
+   una recta (cada palabra toca K y siempre la misma recta) o mixta. Lean lo comprueba en los 512
+   patrones posibles.
+3. **Teorema de democracia** (R5002): son equivalentes (a) que cualquiera de los cuatro planos, usado
+   como espacio-tiempo, dé exactamente 3 familias; (b) el pegado de repetición; (c) que el pegado no
+   dé raíces; (d) que el pegado sea simétrico bajo las 24 permutaciones de los cuatro planos.
+4. Con la aritmética de los niveles (R5005), la misma condición lleva hasta 3³ = 27 cargas de
+   familia y a la razón 10/6 = 5/3: «cuatro planos intercambiables» es la raíz común del 3, del 5/3 y
+   de la simetría S₄, dentro de las hipótesis de R2083 y R2023.
+
+| Registro | Teorema Lean | Contenido |
+|---|---|---|
+| R5000 | `pattern_valid`, `pattern_realised`, `classification`, `count_types` | 5 patrones por recta; tres tipos exactos; 1, 3 y 9 pegados (13 de 512) |
+| R5001 | `d1_of_det`, `hP_spacetime`, `d1_spacetime` | D₁ = 3·h; el espacio-tiempo siempre tiene h = 1 |
+| R5002 | `democracy` | D₁ = 3 en los cuatro planos ⇔ repetición ⇔ sin raíces ⇔ simetría S₄ |
+| R5003 | `by_type`, `perms_spec` | simetrías 24, 4, 4; planos con D₁ = 3: 4, 2, 2; los demás 12 o 6 |
+| R5004 | `norm_sq_one_sub_exp`, `right_factor` | 1 · 3 · 4 = 12 para los ángulos ⅙, ⅓, ½; 1296 · 12 = 15552 |
+| R5005 | `families_and_levels` | 3³ = 27; 10/6 = 5/3; 6/16 = 3/8 |
+
+## 1. Lo básico
+
+* **𝔽₄.** El grupo de cuatro elementos {0, a, b, a + b}, con a + a = 0. Es la «parte 2» del grupo
+  discriminante de A₂(2): la red hexagonal con vectores mínimos de norma 4. Sus tres elementos no
+  nulos tienen valor ½ (sus representantes más cortos son r/2 con r de norma 4, que tienen norma 1).
+* **El pegado.** S se obtiene añadiendo a A₂(2)⁴ cuatro clases de vectores, una por cada x ∈ 𝔽₄ de la
+  parte de K: la palabra (x, f₁(x), f₂(x), f₃(x)), con fᵢ: 𝔽₄ → 𝔽₄ aditiva (R2083). Todas las palabras
+  no nulas tocan K, porque la red gauge (las tres rectas) es primitiva.
+* **Peso de una palabra.** Cuántos de los cuatro planos toca. Cada plano tocado aporta ½, así que la
+  palabra tiene valor peso/2 y el pegado es consistente (isótropo) si y solo si todos los pesos son
+  pares: 2 o 4. Una palabra de peso 2 da vectores de norma 1 + 1 = 2: raíces de S.
+* **El patrón de contacto** de una recta: cuáles de los tres x no nulos van a algo no nulo. Como el
+  núcleo de fᵢ es un subgrupo, no puede contener exactamente dos de los tres x no nulos (su suma es el
+  tercero). Quedan 5 patrones: los tres tocados, dos tocados (tres maneras) o ninguno
+  (`pattern_valid`, `pattern_realised`, comprobado sobre los 16 mapas aditivos).
+
+## 2. R5000: tres tipos y solo tres
+
+Con 5 patrones por recta y tres rectas, Lean recorre los 8³ = 512 tríos de bits (`classification`,
+dividiendo el pegado en sus nueve bits y decidiendo sobre `Bool⁹`). Los isótropos son 13: 1 de
+repetición, 3 de una recta (una por recta) y 9 mixtos (qué recta tocan todas las palabras × cuál es
+la palabra de peso 2). La forma con pesos (2, 2, 4) no aparece nunca. Al nivel de los mapas (no de los
+patrones) son 216, 18 y 486 (comprobado con Python fuera de las pruebas).
+
+## 3. R5001: D₁ = 3·|H_P|
+
+Si el plano P hace de espacio-tiempo, la red gauge es lo que queda: las otras tres rectas más las
+palabras que no tocan P. Su determinante es 1728/h², con h = |H_P| el número de palabras (contando la
+nula) que no tocan P (R2083). La fórmula de Narain–Sarmadi–Vafa da D₁² · det I = 15552, así que
+D₁² = 15552 · h²/1728 = 9h² y **D₁ = 3h** (`d1_of_det`, sin divisiones: con naturales). Para el
+espacio-tiempo original h = 1 siempre (`hP_spacetime`): 3 familias por construcción.
+
+## 4. R5002: el teorema de democracia
+
+Para un pegado isótropo, son equivalentes:
+
+1. **Tres familias en cualquier plano:** D₁ = 3 con K, L₁, L₂ o L₃ como espacio-tiempo.
+2. **Repetición:** las tres palabras no nulas tocan los cuatro planos.
+3. **Sin raíces:** ninguna palabra de peso 2 (por R2084, esto es S ≅ A₂ ⊗ D₄ = D₄ ⊗ ℤ[ω]).
+4. **Simetría S₄:** el conjunto de soportes de las palabras no cambia al intercambiar K ↔ L₁, L₁ ↔ L₂
+   o L₂ ↔ L₃ (tres trasposiciones que generan las 24 permutaciones).
+
+La demostración es exhaustiva (los 512 casos), así que no hay ningún paso a mano que revisar.
+
+## 5. R5003: la tabla de R2085, deducida del tipo
+
+`by_type` cuenta, para cada uno de los 13 pegados isótropos, las permutaciones de los cuatro planos
+que conservan los soportes (24, 4, 4) y en cuántos planos D₁ vale 3, 12 o 6. Sale exactamente la
+tabla de R2085: Leech y N(D₄⁶) (repetición) 3, 3, 3, 3 con S₄; N(A₂¹²) con una recta 3, 12, 12, 3;
+M24 (mixto) 3, 3, 6, 6. Es decir, esas columnas no dependen del modelo sino solo del tipo de pegado.
+
+## 6. R5004–R5005: de dónde salen 15552, el 3 y el 5/3
+
+* El giro derecho Z6-II rota los tres planos internos ⅙, ⅓ y ½ de vuelta (⅙ + ⅓ + ½ = 1). Cada
+  plano aporta |1 − e^{2πia}|² = 2 − 2 cos(2πa) (`norm_sq_one_sub_exp`): 2 − 2·½ = 1,
+  2 − 2·(−½) = 3 y 2 − 2·(−1) = 4. Su producto es 12; con el factor 1296 de la parte izquierda,
+  1296 · 12 = 15552, y D₁ = 3 equivale a det I = 15552/9 = 1728 (`right_factor`).
+* Con el patrón 3 × 3 × 3 = 27 (R2081) y los niveles iguales k₃ = k₂ = 6, k_Y = 10 (R2023), la razón
+  k_Y/k₂ = 10/6 = 5/3 y sin²θ_W = 6/(6 + 10) = 3/8 (`families_and_levels`). Solo la aritmética final
+  es formal; R2081 y R2023 son papel + código.
+
+## Qué significa
+
+Antes había cuatro afirmaciones comprobadas por separado en cinco modelos: que el espacio-tiempo y
+las rectas son intercambiables, que hay 3 familias en cada plano, que S no tiene raíces y que hay una
+simetría S₄. Ahora es un solo teorema: **son la misma condición sobre un código de cuatro palabras**,
+y Lean lo verifica en todos los casos posibles. El 3 de las familias es el 3 de |1 − e^{2πi/3}|² y
+el 5/3 viene, a través de R2023, de esa misma red. *Argumento físico* para la lectura; *comprobado
+en Lean* para el teorema.
+
+## Qué queda abierto
+
+* Formalizar también R2080 (D₁ = 3 ⇒ I ≅ A₂(2)³) y R2084 (repetición ⇔ S ≅ A₂ ⊗ D₄) a nivel de
+  redes, no solo de códigos.
+* La cota de nivel k_Y/k₂ ≥ 5/3 + 4/k (R2143) y «familias = puntos fijos ⇔ Z6-II» (R1490–R1494):
+  pasos 2 y 3 de #638.
+* Un enunciado que ate el 5/3 directamente al código (sin pasar por R2023).

@@ -15101,3 +15101,66 @@ date = "2026-12-18"
 depends_on = ["R2242", "R2244", "R2245", "R2246", "R2247", "R2147"]
 assumptions = ["field-theory breaking assumed possible (flat directions not computed)"]
 evidence = ["notes/front-a-29.md"]
+
+[[result]]
+id = "R5000"
+title = "Democracy theorem, part 1 (Lean): with the R2083 setting (S contains A2(2)^4 = K + L1 + L2 + L3 with index 4; every non-zero element of each 2-part discriminant F4 has value 1/2; the 2-glue is the graph of an additive map F4 -> F4^3), the contact pattern of each line map never has exactly two zeros and every other pattern occurs; an isotropic glue is of exactly one type: repetition (three words of weight 4), one line (three words of weight 2 through one line) or mixed (weights 2, 4, 4); the shape (2, 2, 4) never occurs. Up to contact patterns 1, 3 and 9 glues (13 isotropic out of 512)"
+owner = "opus-5.5-b"
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2083"]
+assumptions = ["the R2083 setting (index-4 sublattice A2(2)^4, values 1/2, graph form of the glue) is taken as hypothesis"]
+evidence = ["lean:FourDStrings.Democracy.pattern_valid", "lean:FourDStrings.Democracy.pattern_realised", "lean:FourDStrings.Democracy.classification", "lean:FourDStrings.Democracy.count_types", "lean:FourDStrings.Democracy.mem_allGlues", "lean:FourDStrings.Democracy.allGlues_length", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5001"
+title = "Democracy theorem, part 2 (Lean): D_1^2 det I = 15552 and det I h^2 = 1728 give D_1 = 3 h exactly (natural numbers); with h = |H_P| the number of glue words missing plane P, the spacetime plane K always has h = 1, so D_1 = 3 (every word touches K)"
+owner = "opus-5.5-b"
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2083"]
+assumptions = ["det of the gauge lattice with plane P as spacetime = 1728 / |H_P|^2 (R2083)"]
+evidence = ["lean:FourDStrings.Democracy.d1_of_det", "lean:FourDStrings.Democracy.hP_spacetime", "lean:FourDStrings.Democracy.d1_spacetime", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5002"
+title = "Democracy theorem, part 3 (Lean): for every isotropic glue the following are equivalent: (a) each of the four planes K, L1, L2, L3, used as the spacetime plane, gives D_1 = 3; (b) repetition glue; (c) no glue word of weight 2, i.e. no roots of S from the glue (by R2084 this is S = A2 x D4 = D4 x Z[omega]); (d) the multiset of word supports is invariant under the adjacent transpositions of the four planes, which generate S4. So 'spacetime and the three family lines are interchangeable' and 'three families on every plane' are the same condition"
+owner = "opus-5.5-b"
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R5000", "R5001", "R2084"]
+evidence = ["lean:FourDStrings.Democracy.democracy", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5003"
+title = "Democracy theorem, part 4 (Lean): by type, the permutations of the four planes preserving the glue supports number 24 (all of S4), 4 and 4, and the planes with D_1 = 3 number 4, 2 and 2, the others having D_1 = 12 (one line) or 6 (mixed): the D_1 and O(S) columns of the R2085 table (Leech, N(D4^6): 3,3,3,3 with S4; N(A2^12) D_L = 1: 3,12,12,3; M24: 3,3,6,6) follow from the glue type alone"
+owner = "opus-5.5-b"
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R5000", "R5001", "R2085"]
+evidence = ["lean:FourDStrings.Democracy.by_type", "lean:FourDStrings.Democracy.perms_spec", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5004"
+title = "Right-moving factor (Lean): |1 - e^(2 pi i a)|^2 = 2 - 2 cos(2 pi a); for the Z6-II angles a = 1/6, 1/3, 1/2 (sum 1) the factors are 1, 3, 4, product 12; 1296 * 12 = 15552 and 15552 / 3^2 = 1728, i.e. D_1 = 3 <=> det I = 1728 in the NSV count"
+owner = "opus-5.5-b"
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = []
+evidence = ["lean:FourDStrings.Democracy.norm_sq_one_sub_exp", "lean:FourDStrings.Democracy.right_factor", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5005"
+title = "Family and level arithmetic (Lean): 3^3 = 27 family charges (R2081) and the equal levels k3 = k2 = 6, k_Y = 10 (R2023) give k_Y / k2 = 5/3 and sin^2 theta_W = k2 / (k2 + k_Y) = 3/8; together with R5002 the repetition glue carries the whole chain 'four interchangeable planes => three families on each => 3^3 => 5/3'"
+owner = "opus-5.5-b"
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R5002", "R2081", "R2023"]
+assumptions = ["only the final arithmetic is formal; R2081 and R2023 are paper + code"]
+evidence = ["lean:FourDStrings.Democracy.families_and_levels", "notes/opus-b-democracy.md"]

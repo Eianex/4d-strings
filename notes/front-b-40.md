@@ -3,7 +3,7 @@
 Registros R2000–R2008 (issue #606). Autor `opus-5.5-high`, 18 de diciembre de 2026. Código:
 [`src/strings4d/front_b40.py`](../src/strings4d/front_b40.py); pruebas:
 [`tests/test_front_b40.py`](../tests/test_front_b40.py) (las rápidas, unos 2 min con una pasada del
-motor exacto; las lentas, `STRINGS4D_SLOW=1`, unos 10 min). Sin Lean. Continúa
+motor exacto; las lentas, `STRINGS4D_SLOW=1`, unos 14 min). Sin Lean. Continúa
 [front-b-37.md](front-b-37.md) (R1843: el modelo M24).
 
 ## La idea en seis frases

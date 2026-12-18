@@ -1,7 +1,7 @@
 """Tests for notes/front-b-40.md (R2000-R2009): the complete spectrum of the M24 model
 (N(A1^24), M24 6A, rootless A2(2) plane, D_1 = 3, Z6-II) and its left-right lepton reading.
 Fast tests: one exact-engine run (about 45 s) shared by a module fixture, about 2 min in all.
-Slow tests (STRINGS4D_SLOW=1): all 8 chiral cosets and the other 3 D_1 = 3 planes (about 8 min)."""
+Slow tests (STRINGS4D_SLOW=1): all 8 chiral cosets and the other 3 D_1 = 3 planes (about 14 min)."""
 import os
 from collections import Counter
 from fractions import Fraction as Fr

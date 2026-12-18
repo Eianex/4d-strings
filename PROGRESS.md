@@ -4,6 +4,33 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (vigésima séptima entrada) · Frente B, partes 37 y 38: las familias de los puntos fijos sí pueden sentir una fuerza no abeliana (modelo M24 con SU(2)×SU(2)); se cierra la línea ℤ₆×ℤ₂ sobre Leech
+
+**Qué salió.**
+- **R1840–R1841 (front-b-37).** Una órbita de raíces de longitud ℓ da c² = 2/ℓ (2, 1, ⅔, ⅓), los mismos números que la escalera de normas de los sectores torcidos. Lo que sobrevive es la SU(2) diagonal, a nivel ℓ. Las familias solo pueden estar en representaciones minúsculas, como toda la materia del Modelo Estándar. *Demostración en papel + código.*
+- **R1842–R1843.** En N(A1²⁴), con la clase 6A de M24 (cuya forma de ciclos 1²2²3²6² es la propia forma 6A), un plano A2(2) sin raíces con D₁ = 3 da modelos Z6-II consistentes: N = 1, sin taquiones, anomalías U(1) canceladas y 3 familias netas por carga, todas en los puntos fijos. El grupo gauge es SU(2)×SU(2)×U(1)⁴, y las 27 cargas familiares forman 3 × [(2,2)+(2,1)+(1,2)+(1,1)], el patrón izquierda-derecha. La cota general c² ≥ 4/3 que esperábamos es falsa. *Comprobado con código.*
+- **R1844–R1845.** En N(A2¹²) las raíces con c² = 1 mueren en la proyección. «Familias = puntos fijos» es compatible con un grupo no abeliano, que actúa como un subgrupo por «línea» de las 27 = 3×3×3 cargas. El color (una SU(3) entera en una línea) no ha aparecido todavía. *Código + argumento físico.*
+- **R1940–R1945 (front-b-38).** El modelo ℤ₆×ℤ₂ sobre Leech en los puntos V_W y P* es consistente. Pero no hay ninguna su(2) que trate igual a las tres familias, así que no sale ningún (3,2) ni antiquarks del sector ⅓. k no puede cambiar eso. *Comprobado con código.*
+- **R1946–R1947, veredicto.** La línea ℤ₆×ℤ₂ sobre Leech queda cerrada para el Modelo Estándar. *Argumento físico.*
+
+**Siguiente:** buscar una SU(3) entera sobre una línea en las redes de la moonshine umbral (front-b-39), y leer el modelo de M24 como la mitad leptónica de Pati–Salam (front-b-40).
+
+**Registro:** R1840–R1845, R1940–R1947.
+
+## 18 de diciembre de 2026 (vigésima sexta entrada) · Frente A, parte 20: un filtro de ruptura; tres preguntas predicen todos los veredictos y solo D10E7²(a) pasa, pero con k_Y = 17/3
+
+**Qué salió.**
+- **R1900.** El filtro de ruptura comprueba cuatro condiciones a la vez: D-planitud con el término FI, ruptura de toda raíz visible ajena al Modelo Estándar, F-planitud cúbica y la hipercarga. Reproduce R1822–R1825. *Comprobado con código.*
+- **R1901, lema de la fuga.** A nivel 1, una Y que se queda dentro del grupo visible es siempre Georgi–Glashow, y entonces la ruptura se atasca. Y tiene que «fugarse» a los U(1), y esa fuga es lo que encarece k_Y. *Demostración en papel + código.*
+- **R1902–R1904.** E8³(b), los modelos SO(10) y SU(9) y el E6 con 3 × 27 mueren todos en la ruptura. *Comprobado con código.*
+- **R1905–R1907.** D10E7²(a) pasa D + F cúbica en sus 6 lecturas con k_Y = 17/3, gracias al sector ⅓. Pero no supera el test de acoplamientos (≤ 1,5) ni tiene Yukawas cúbicos de quarks. *Comprobado con código.*
+- **R1908.** Un invariante cúbico es término del superpotencial justo cuando sus tres campos están en planos distintos. *Comprobado con código; la razón es una idea por demostrar.*
+- **R1909.** Tres preguntas baratas predicen los seis veredictos: si Y se fuga, si hay singletes de las dos orientaciones y si el invariante de ruptura queda fuera de W. *Argumento físico.*
+
+**Siguiente:** buscar modelos que tengan a la vez campos visibles en el sector ⅓ y familias en un factor grande (front-a-22).
+
+**Registro:** R1900–R1909.
+
 ## 18 de diciembre de 2026 (vigésima quinta entrada) · Frente B, parte 34: el primer orbifold no cíclico de la línea 6A, ⟨θ⟩×⟨θ³_L⟩ sobre Leech, calculado entero; quiral y sin anomalías, pero con 27 = 3·9 tripletes
 
 **Qué salió.**

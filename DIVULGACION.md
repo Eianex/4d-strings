@@ -1,6 +1,28 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, vigésima quinta entrada): el primer modelo con dos giros, calculado entero
+## Lo último (18 de diciembre, vigésima séptima entrada): las familias de los puntos fijos ya sienten una fuerza como la débil
+
+Hasta ahora, en los modelos donde las 3 familias son los 3 puntos fijos, las familias solo tenían cargas de tipo electromagnético (grupos U(1)). Ninguna fuerza «no abeliana», como la fuerte SU(3) o la débil SU(2), actuaba sobre ellas. Temíamos que fuera una prohibición general.
+
+**No lo es.** Ha salido un modelo consistente, estable y sin anomalías, con exactamente 3 familias netas, todas en los puntos fijos, sobre el que actúan dos fuerzas del tipo SU(2). Dentro de cada familia, las partículas forman dobletes de una SU(2), de la otra o de las dos a la vez. Es el esquema de los modelos «izquierda-derecha», una extensión clásica del Modelo Estándar con una SU(2) para cada quiralidad. *Confianza: comprobado con código.*
+
+Lo llamativo es de dónde sale. La estructura de fondo es la asociada al grupo M24, uno de los protagonistas de la «locura lunar». La simetría de orden 6 que usamos tiene en M24 justo la forma 1²2²3²6² que da nuestra regla del 4: 2 hebras fijas, 2 + 2 = 4 dimensiones. El mismo objeto da a la vez las 4 dimensiones, las 3 familias y una fuerza no abeliana sobre ellas.
+
+**Lo que falta:** el color, es decir, una SU(3) completa actuando sobre las familias, que haría aparecer los quarks.
+
+**Una vía cerrada.** El modelo con dos giros sobre la red de Leech no da dobletes de quarks en ninguno de sus puntos especiales, porque en Leech no existe una SU(2) que trate igual a las tres familias.
+
+## 18 de diciembre (vigésima sexta entrada): tres preguntas para saber si un modelo puede llegar al Modelo Estándar
+
+Antes había que analizar cada modelo entero para saber si su simetría grande podía romperse hasta SU(3)×SU(2)×U(1). Ahora tres preguntas rápidas lo deciden, y aciertan en los seis modelos que teníamos:
+
+1. ¿La hipercarga sale en parte de fuera del grupo de gran unificación? Si sale entera de dentro, la simetría no se puede romper.
+2. ¿Hay partículas con las dos orientaciones, tripletes y antitripletes? La ruptura necesita las dos.
+3. ¿La combinación que rompe la simetría queda libre? Si es a la vez un término de la energía del modelo, ese término la anula.
+
+Solo un modelo pasa las tres, gracias al grupo de estados del tercio de vuelta. Aun así cae después: el peso de su hipercarga sale 17/3 cuando lo medido pide unos 5/3, y no da masa directa a los quarks. *Confianza: comprobado con código.*
+
+## 18 de diciembre (vigésima quinta entrada): el primer modelo con dos giros, calculado entero
 
 Hasta ahora todos nuestros modelos usaban un solo giro de orden 6. Llamamos θ a ese giro: aplicarlo 6 veces es lo mismo que no hacer nada. Ayer añadimos un segundo giro, k, de orden 2 (dos veces k es no hacer nada). k actúa solo sobre la mitad «izquierda» de la cuerda. En una cuerda cerrada las ondas que corren en un sentido y en el otro son independientes, y aquí se pueden girar por separado.
 

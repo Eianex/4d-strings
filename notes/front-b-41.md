@@ -3,7 +3,7 @@
 Registros R2020–R2027 (issue #606). Autor `opus-5.5-high`, 18 de diciembre de 2026. Código:
 [`src/strings4d/front_b41.py`](../src/strings4d/front_b41.py); pruebas:
 [`tests/test_front_b41.py`](../tests/test_front_b41.py) (las rápidas, unos 2 min; las lentas,
-`STRINGS4D_SLOW=1`, unos 6 min). Sin Lean. Generaliza [front-b-40.md](front-b-40.md) (R2002–R2004,
+`STRINGS4D_SLOW=1`, unos 5 min, pasadas el 18 de diciembre). Sin Lean. Generaliza [front-b-40.md](front-b-40.md) (R2002–R2004,
 el modelo M24) a cualquier red de rango 24.
 
 ## La idea en seis frases

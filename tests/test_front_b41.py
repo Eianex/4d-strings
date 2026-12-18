@@ -3,7 +3,7 @@ levels from the 3^3 pattern alone, checked on the abstract configuration and on 
 models (Leech, M24 on N(A1^24), N(D4^6), N(A2^12) in both classes).
 Fast tests: about 2 min (lattice level for all five models, one engine run on N(D4^6)).
 Slow tests (STRINGS4D_SLOW=1): all 8 chiral cosets of every model at lattice level and the engine
-on the M24, N(A2^12) and Leech models (about 6 min)."""
+on the M24, N(A2^12) and Leech models (about 5 min; passed 2026-12-18)."""
 import os
 from collections import Counter
 from fractions import Fraction as Fr

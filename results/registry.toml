@@ -13456,3 +13456,73 @@ date = "2026-12-18"
 depends_on = ["R1900", "R1901", "R1902", "R1903", "R1904", "R1905", "R1906", "R1907", "R1908", "R1783", "R1785"]
 assumptions = ["physical reading of the numerical results; six models, one lift each; SUSY breaking at a scale M_S (allowed by the owner) could relax D and F near M_S, not computed"]
 evidence = ["notes/front-a-20.md"]
+[[result]]
+id = "R1840"
+title = "Front B-37 orbit-norm ladder: a w-orbit of l pairwise orthogonal roots of N (perpendicular to the spacetime plane F) has U(1)^6 charge c = (1/l) sum_j w^j alpha of norm c^2 = 2/l = 2, 1, 2/3, 1/3 for l = 1, 2, 3, 6, the same numbers as the norm ladder of the twisted sectors (R1801); its invariant combination generates the diagonal su(2) of l copies (level l). With R1803 only l >= 2 can act on families. In N(D4^6) the orbits are not orthogonal and c^2 = 1 + 1/3 = 4/3; in N(A1^24) with M24 6A the 24 roots of the 6-cycles have c^2 = 1/3 and the 8 of the 2-cycles c^2 = 1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1801", "R1803"]
+evidence = ["tests/test_front_b37.py::test_r1840_orbit_norm_ladder_matches_the_twisted_norm_ladder", "tests/test_front_b37.py::test_r1840_roots_of_the_m24_model_have_c2_two_over_l", "notes/front-b-37.md"]
+
+[[result]]
+id = "R1841"
+title = "Front B-37 minuscule lemma: in a chiral coset (h of order 3 or 6 mod I*) every 1/6-sector family charge q (q^2 = 1/3) has weight 2 q.c / c^2 in {-1, 0, 1} under every gauge root c whose su(2) Cartan lies along c (weight >= 2 forces c^2 <= 1/3 and q = +-c in I*, contradicting q in I* + h): fixed-point families can only sit in minuscule representations (fundamentals of SU(n), spinors, the 27 of E6; never adjoints, the 6 of SU(3) or SU(2) triplets), as all Standard Model matter does. With the 3^3 charge pattern (R1422; checked in the N(A1^24) and N(A2^12) models) a root that moves families has c^2 = 1/3, 2/3 or 1 and changes 1, 2 or 3 lines; for orthogonal orbits that is l = 6, 3, 2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1803", "R1802", "R1422", "R1840"]
+assumptions = ["the su(2) of each gauge root has its Cartan along c (true when the gauge rank is 6, as in the N(A1^24) model; models with extra neutral vectors, like N(D4^6), need more care)"]
+evidence = ["tests/test_front_b37.py::test_r1841_weight_two_needs_c2_one_third", "tests/test_front_b37.py::test_r1841_hamming_differences_have_the_ladder_norms", "tests/test_front_b37.py::test_r1841_families_of_both_umbral_models_are_hamming_333", "notes/front-b-37.md"]
+
+[[result]]
+id = "R1842"
+title = "Front B-37 umbral classification: in O(N(A1^24)) = 2^24:M24 the only signed-permutation classes with the 6A frame shape are M24 6A (unsigned; cycle shape 1^2 2^2 3^2 6^2 is the frame shape itself) and M24 3A (1^6 3^6) with 2 fixed points and 2 three-cycles negated; only M24 6A has rootless A2(2) planes with D_1 = 3 and H1 (det S = 1296, 4 planes, all with H1); 3A signed gives det S = 324 (no D_1 = 3) when the negated set is an octad (15 choices) and D_1 = 3 planes without H1 otherwise (210). In O(N(A2^12)) = W(A2)^12:2.M12 the 6A frame shape admits 27 cycle-shape/monodromy combinations (shapes 1^12, 1^3 3^3, 1^4 2^4, 1.2.3.6); realised with the actual 2.M12 lifts (46 elements), only 1^4 2^4 with monodromies (1, 1, r, r) on fixed blocks and 2-cycles has D_1 = 3 planes, all with H1: 24 elements with det S = 1296 (12 planes each) and 12 with det S = 144 (D_L = 3, 384 planes each); 1^3 3^3 (9) and M12 6A (1.2.3.6) have no D_1 = 3 plane"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1490", "R1441", "R1760"]
+assumptions = ["cycle shapes of M24 and M12 from the ATLAS; one permutation representative per M12 cycle shape (conjugacy classes with the same shape are not distinguished)"]
+evidence = ["tests/test_front_b37.py::test_r1842_m24_elements_and_frame_solutions", "tests/test_front_b37.py::test_r1842_m24_6a_has_four_d1_three_planes_all_with_h1", "tests/test_front_b37.py::test_r1842_a2_element_has_twelve_d1_three_planes", "tests/test_front_b37.py::test_r1842_census_summary", "scripts/front_b37_umbral_census.py", "notes/front-b-37.md"]
+
+[[result]]
+id = "R1843"
+title = "Front B-37 M24 model (counterexample to 'c^2 >= 4/3 for every surviving root'): N(A1^24), w = M24 6A, rootless A2(2) plane with D_1 = 3, H1, Z6-II. All 8 chiral shift cosets give N = 1, no tachyons, cancelled U(1)^6 cubic and mixed-gravitational anomalies, net 3 per family charge all at the fixed points of the 1/6 sector, and gauge group SU(2) x SU(2) x U(1)^4 with the two SU(2) the diagonals of the two 6-cycles (level 6, roots of norm 1/3; the c^2 = 1 roots of the 2-cycles never survive). The 27 family charges form 3 x (2 + 1) x (2 + 1) = 3 x [(2,2) + (2,1) + (1,2) + (1,1)]: fixed-point families are SU(2) doublets, each SU(2) the su(2) of one line of the 3^3 pattern"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1840", "R1841", "R1842", "R1802", "R1803"]
+assumptions = ["the exact engine front_a3 (standard lift, helicity-blind right-moving action, R1800)"]
+evidence = ["tests/test_front_b37.py::test_r1843_m24_model_families_are_su2_doublets", "tests/test_front_b37.py::test_r1843_all_eight_chiral_cosets", "notes/front-b-37.md"]
+slow_evidence = ["tests/test_front_b37.py::test_r1843_all_eight_chiral_cosets"]
+
+[[result]]
+id = "R1844"
+title = "Front B-37 N(A2^12): in the only D_1 = 3 class (1^4 2^4, R1842), both in its D_L = 1 and D_L = 3 types, the c^2 = 1 roots of the untwisted 2-cycles (a level-2 diagonal SU(3) would fit the bound) do not survive the projection: 14 neutral vectors, no charged root, families singlets (27 x net 3 at the fixed points, 3^3 pattern, N = 1, anomaly free)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1842", "R1840"]
+evidence = ["tests/test_front_b37.py::test_r1844_a2_model_is_abelian", "tests/test_front_b37.py::test_r1844_a2_dl3_model_is_abelian", "tests/test_front_b37.py::test_r1844_a2_dl3_class_keeps_c2_one_roots_before_projection", "tests/test_front_b37.py::test_r1842_a2_element_has_twelve_d1_three_planes", "notes/front-b-37.md"]
+slow_evidence = ["tests/test_front_b37.py::test_r1844_a2_model_is_abelian", "tests/test_front_b37.py::test_r1844_a2_dl3_model_is_abelian"]
+
+[[result]]
+id = "R1845"
+title = "Front B-37 synthesis: 'fixed-point families are always gauge singlets' is false, so 'families = the 3 fixed points' is compatible with non-abelian gauge charge; what is general is the shape of the representation (minuscule, R1841). The gauge group acts on the 27 = 3^3 charges as subgroups of one SU(3) per line (M24: SU(2) on two lines, left-right pattern (2,1) + (1,2) + (2,2) + (1,1)); the 3 families stay the fixed-point multiplicity, not a gauge triplet, so Front A's gauge flavour SU(3) and Front B's fixed points are not exclusive. A Standard-Model-like action (full SU(3) on one line, SU(2) on another: 3 x [(3,2) + (3,1)]) needs an A2 orbit on a 6-cycle with all three roots surviving; none of Leech, N(D4^6), N(A1^24), N(A2^12) gives it (M12 6A, the natural candidate, has no D_1 = 3 plane)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1841", "R1842", "R1843", "R1844", "R1803"]
+evidence = ["notes/front-b-37.md"]

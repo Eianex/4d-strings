@@ -13725,3 +13725,95 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R2002", "R2003", "R2004", "R2006", "R2007"]
 evidence = ["notes/front-b-40.md"]
+[[result]]
+id = "R1980"
+title = "Front B-39 line rule: in a Z6-II model with D_1 = 3 whose norm-1/3 charges with non-zero net chirality are exactly the 27 of the 3^3 pattern (q = u1 + u2 + u3, net 3 each), every gauge root c whose su(2) Cartan lies in the U(1)^6 is a line root u_i^a - u_i^b (c^2 = 1/3, one line). Proof: the net chirality is a virtual character, so the Weyl reflection s_c preserves the 27; the isometries of R^6 preserving them are the Hamming automorphisms S3 wr S3 (order 1296) and exactly 9 of them are reflections, the transpositions inside one line. Hence the visible gauge algebra is a root subsystem of A2 + A2 + A2 (each line: nothing, SU(2) or SU(3)); no SU(n >= 4) on a line; roots moving 2 or 3 lines (c^2 = 2/3, 1) never act; the maximum is SU(3)^3 with families in (3,3,3)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1841", "R1802", "R1422"]
+assumptions = ["the su(2) of the root has its Cartan in the U(1)^6 (automatic for orbits of pairwise orthogonal roots, R1986; can fail with extra neutral vectors, e.g. the N(D4^6) Weyl model of R1803)", "the norm-1/3 charges with non-zero net chirality are exactly the 27 of the 3^3 pattern (checked in the N(D4^6) model R1984; R1802, R1422)"]
+evidence = ["tests/test_front_b39.py::test_r1980_symmetries_of_s27_and_their_reflections", "tests/test_front_b39.py::test_r1980_only_line_roots_reflect_s27", "notes/front-b-39.md"]
+
+[[result]]
+id = "R1981"
+title = "Front B-39 index rule: a line root (c^2 = 1/3 = 2/6) has embedding index 6. If it comes from an l-cycle of equal components X with monodromy mu, the index is l k' with k' the index of a fixed-point subalgebra of a finite-order automorphism of X (1 inner, 2 short roots of an outer involution, 3 D4 triality, 4 for A_2n), so (l, k') = (6, 1), (3, 2) or (2, 3). With the 6A budget (Phi6^2) an index-6 SU(3) needs: a 6-cycle of A2 blocks with trivial monodromy (only N(A2^12), M12 6A), a 3-cycle of E6 or A5 with the diagram involution (short A2 of F4 or C3; N(E6^4), N(A5^4 D4)), or a 2-cycle of D4 blocks with order-3 outer monodromy (index-3 su(3) of so(8); N(D4^6)). Under triality the 24 D4 roots project to 18 of norm 2/3 and 6 of norm 2 (G2), i.e. 1/3 and 1 in a 2-cycle"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1980", "R1840", "R1842"]
+assumptions = ["Kac's table of indices of fixed-point subalgebras (V. G. Kac, Infinite dimensional Lie algebras, ch. 8), quoted from memory", "the root's su(2) lies in the fixed algebra of one cycle of components with its Cartan in the w-fixed Cartan"]
+evidence = ["tests/test_front_b39.py::test_r1981_index_six_splittings", "tests/test_front_b39.py::test_r1981_d4_triality_two_cycle_roots_have_norm_one_third", "notes/front-b-39.md"]
+
+[[result]]
+id = "R1982"
+title = "Front B-39 colour census: every code automorphism (component permutation times diagram automorphisms preserving the glue code) of N(E6^4) and N(A5^4 D4) with a 3-cycle (16 each), and of N(D4^6) with a 2-cycle of order-3 outer monodromy (90, all of shape 1^2 2^2), times every W-conjugacy class of the cycle monodromies giving the 6A frame shape, with all rootless A2(2) planes of N^w: E6^4 has no D_1 = 3 plane (outer 3-cycle: det I = 972, D_1 = 4; inner: 432); A5^4 D4 with the outer 3-cycle has D_1 = 2 or 4 only, and its inner-3-cycle D_1 = 3 planes all fail H1; N(D4^6) has 12 planes with D_1 = 3, all with H1. So of the three index-6 sources of colour (R1981) only N(D4^6) survives"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1981", "R1842"]
+evidence = ["scripts/front_b39_colour_census.py", "tests/test_front_b39.py::test_r1982_census_summary", "tests/test_front_b39.py::test_r1982_d4_element_is_an_umbral_code_automorphism", "notes/front-b-39.md"]
+
+[[result]]
+id = "R1983"
+title = "Front B-39 D4^6 colour model: N(D4^6) with w = omega . (2 3)(4 5), the order-6 element of the umbral group 3.S6 that multiplies the hexacode by omega (triality on every D4) and swaps two pairs of components (no Weyl factor), the rootless A2(2) plane u = -(sum of simple roots of D4 #0) + (same of #1), v = -alpha_1(#0) + alpha_1(#1) in the two fixed D4's (det N^w = 1296, det I = 1728, D_1 = 3, H1, I = A2(2)^3), Z6-II. In all 8 chiral cosets: N = 1, no tachyons, U(1)^6 anomalies cancel (hence the non-abelian ones), 18 vectors = SU(3) x SU(3) x U(1)^2, each SU(3) the index-6 su(3) of one 2-cycle (72 roots in orbits of 6 with c^2 = 1/3 survive; the 24 c^2 = 1 roots die), net 3 per family charge all at the fixed points, and the 27 family charges = sum over the abelian line of (3,3): fixed-point families are colour triplets"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1980", "R1982", "R1802", "R1843"]
+assumptions = ["the exact engine front_a3 (standard lift, helicity-blind right-moving action, R1800)"]
+evidence = ["tests/test_front_b39.py::test_r1983_roots_survive_in_every_chiral_coset", "tests/test_front_b39.py::test_r1983_d4_model_is_su3_su3", "tests/test_front_b39.py::test_r1983_all_eight_chiral_cosets", "notes/front-b-39.md"]
+slow_evidence = ["tests/test_front_b39.py::test_r1983_all_eight_chiral_cosets"]
+
+[[result]]
+id = "R1984"
+title = "Front B-39 net chiral spectrum of the D4^6 colour model: 27 charges of norm 1/3 with net 3 (9 x (3,3) over the 3 fixed points) and 9 charges of norm 1 with net 1 from the Z2 sector, each on one line at -3 times a weight of that line: (10bar - 8 + 1, 1) + (1, 10bar - 8 + 1) + 3 abelian singlets; the SU(3) cubic anomaly of the 27 triplets (27) is cancelled by the 10bar (-27)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1983"]
+evidence = ["tests/test_front_b39.py::test_r1984_net_chiral_spectrum", "notes/front-b-39.md"]
+
+[[result]]
+id = "R1985"
+title = "Front B-39 hypercharge in the D4^6 colour model: with SU(3)_c one SU(3) and SU(2)_L inside the other, Y is unique (no component on the abelian line, 1/6, 1/6, -1/3 on the weak line): net spectrum 9 (3,2)_{1/6} (Q) + 9 (3,1)_{-1/3} (left-handed d-type quark, the mirror of d_R) + (1,1)_{+1} (e^c) + (1,4)_{-1/2} - (1,2)_{-1/2} + (10bar - 8 + 1, 1)_0 + 3 (1,1)_0; Y and Y^3 anomalies vanish, electric charges in Z/3, colour-neutral weights integral. A 3-3-1-like structure: u^c, d^c and lepton doublets are not net chiral"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1984"]
+evidence = ["tests/test_front_b39.py::test_r1985_hypercharge", "notes/front-b-39.md"]
+
+[[result]]
+id = "R1986"
+title = "Front B-39 short orbits never survive: for a w-orbit of l pairwise orthogonal roots the diagonal su(2) has Cartan sum_j w^j alpha = l c (orthogonal roots never differ by a root), so the line rule R1980 applies without extra assumption and forces c^2 = 2/l = 1/3, l = 6: orbits of 1, 2 or 3 orthogonal roots (c^2 = 2, 1, 2/3) never survive. Proves front-b-37's observation that the c^2 = 1 roots of 2-cycles die (M24: 8, N(A2^12): 24, N(D4^6): 24; there 2 h.c = +-1/3 mod 1 in every chiral coset)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1980", "R1840", "R1843", "R1844"]
+assumptions = ["the norm-1/3 net chirality is exactly 3 on the 27 charges of the 3^3 pattern (as in R1980)"]
+evidence = ["tests/test_front_b39.py::test_r1980_only_line_roots_reflect_s27", "tests/test_front_b39.py::test_r1983_roots_survive_in_every_chiral_coset", "notes/front-b-39.md"]
+
+[[result]]
+id = "R1987"
+title = "Front B-39 synthesis: colour exists in the picture 'families = fixed points'. The visible gauge group always acts on the 27 charges inside SU(3)^3 (one SU(3) per line, R1980); an index-6 SU(3) can only come from three umbral configurations (R1981), and only N(D4^6) with omega . (2 3)(4 5) in 3.S6 realises it with D_1 = 3 and H1 (R1982), giving SU(3) x SU(3) on two lines and families (3,3) = (3,2) + (3,1) under SU(3)_c x SU(2)_L: the quark doublets Q with Y = 1/6 (R1985). Open: the Z2-sector 10bar exotics, the missing u^c, d^c, L, and an SU(2) on the third line"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1980", "R1981", "R1982", "R1983", "R1984", "R1985", "R1986"]
+evidence = ["notes/front-b-39.md"]

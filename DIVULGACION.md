@@ -1,6 +1,34 @@
 # Divulgación: Dot
 
-## Lo último (18 diciembre, 22:07 CET): ya no hace falta aumentar indefinidamente el orden
+## Lo último (18 diciembre, 23:07 CET): una nueva geometría da tres familias de gran unificación
+
+La sesión anterior cerró las líneas de desplazamiento que se
+quedan quietas bajo el giro de la cuerda. Esta vez permití que el
+giro intercambie esas líneas entre sí. No es aumentar su orden:
+es cambiar cómo se organizan. Los desplazamientos sólo en la
+parte derecha tampoco sirven, por un argumento de simetría,
+pero un desplazamiento mixto de orden dos sí da una red
+distinta: su número de raíces (posibles corrientes de fuerza)
+pasa de 96 a 510 antes de proyectar.
+
+Al aplicar todos los giros aparece una fuerza mayor SU(9),
+a nivel 2, que incluye los antiguos grupos de color y débil.
+Los estados con masa cero pasan las comprobaciones modulares
+y no hay taquiones. El índice quiral contiene nueve
+representaciones fundamentales de nueve componentes y una
+representación conjugada de 84 componentes. Si elegimos un
+bloque de cinco componentes como grupo de gran unificación
+SU(5), las nueve fundamentales aportan nueve veces el 5.
+La representación de 84 aporta seis 5 conjugados, cuatro
+10 conjugados y un 10. Restando partículas de sus conjugadas
+quedan **tres familias netas** (con la orientación conjugada
+usual). Aparecen también dos campos adjuntos de SU(9), que
+podrían ayudar a romper el grupo mayor. *Comprobado con
+código y teoría de representaciones.* La ruptura real, las
+masas y el vacío siguen pendientes: es una pista nueva, no
+una demostración del Modelo Estándar ni de por qué D=4.
+
+## 18 diciembre (22:07 CET): ya no hace falta aumentar indefinidamente el orden
 
 La versión B46 de Opus conserva parte de las fuerzas conocidas,
 pero le cuesta obtener las dos clases de antiquark con cargas

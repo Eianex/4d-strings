@@ -4900,3 +4900,21 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   término sin masa y se corrigió el factor del script del
   plano 3 según R355. Pendiente probar la cancelación
   al nivel de las series o acotar la cola.
+
+## 2026-12-18 UTC · 22:07 · B46 no central, SU9
+
+- Sync: main 1ddcafb6, dev 1b08d524, dot e3f5abfc, Astra
+  5f3ee39c, astra/adjoint-mixing b530912 (#672), integrate
+  507a24e2, Opus-high 8a7f6b8 (detenido por el dueño),
+  Opus-b 020e83bb, escape-data cd0dcfdb (#671). Revisados
+  #130/#605/#606/#639/#654/#669/#671 y tareas recientes.
+- [Resultado](OPUS-B46-NO-CONMUTANTES.md): derecho puro se
+  reduce a Γ y 64 fases, incluso grupo no central. Censo
+  de órbita de un generador binario mixto rangos2 y3:
+  80 plegados, cuatro proyecciones fijas; testigo 510
+  raíces vs96, E8² intercambiados, SU9₂, 92 corrientes
+  y 612 LH en torsión quiral. Todas las trazas, dos torsiones,
+  N=1 sin taquiones, I-anomalías y SU9 cúbica cero.
+  Carácter neto 9·9+84̄, tres SU5 conjugadas regulares,
+  dos materias adjuntas. Estudiar ruptura y Cartan restantes,
+  no confundir índice con vacío. Sin CI completa local.

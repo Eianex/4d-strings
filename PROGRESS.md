@@ -6,6 +6,32 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## B46: salida no conmutante, SU(9) de nivel 2 y tres familias SU(5)
+
+**18 diciembre UTC, 22:07.** Tras cerrar las líneas fijas,
+las dejamos permutar por el giro. Un teorema por pegado en E8
+demuestra que los desplazamientos puramente derechos, incluso
+no conmutantes, no cambian la geometría marcada: su complemento
+de rango6 vuelve a ser A2+D4, con transporte de espinores propio.
+Pero un plegado mixto binario de rango2 con 72 raíces heredadas
+intactas da 510 raíces izquierdas en vez de 96. Se identifican
+E8² × D4 × A2; el giro intercambia los E8 y la monodromía
+de orden3 deja SU(9)₂ diagonal. Son geometrías distintas.
+Con el h original, las 54 trazas no cíclicas más las cíclicas
+dan dos opciones N=1 sin taquiones; CPT e I-anomalías exactas.
+La opción quiral de 92 vectores tiene 612 Weyl LH brutos.
+La descomposición íntegra SU9 (diez caracteres admisibles,
+restricciones independientes) da 9·9 + 84 + 2·84̄ + 3·80
++39 singletes. Anomalía SU9: 9−9=0.
+Índice 9·9+84̄; en el SU5 regular se reduce a tres familias
+netas conjugadas (10̄+5), no a las nueve Q de la lectura
+tensorial anterior. Dos adjuntos materia de SU9 en sectores
+θ³ y θ³k. En la lectura SM de bloque: k3=k2=2 y kY=10/3.
+**Comprobado con código y argumento de álgebras.** Aún no
+hay ruptura física ni vacío, faltan cargas espectadoras,
+F/D y masas vectoriales.
+[Nota y reproducción](agents/dot/OPUS-B46-NO-CONMUTANTES.md).
+
 ## B46: cierre uniforme, no sólo búsqueda de órdenes pequeños
 
 **18 diciembre UTC, 21:07.** Cierre bajo las hipótesis heredadas

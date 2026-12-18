@@ -14705,3 +14705,96 @@ date = "2026-12-18"
 depends_on = ["R2143", "R2144", "R2145", "R2146", "R1864"]
 assumptions = ["the adjoint vev breaking is field-theoretic (flat direction not computed)"]
 evidence = ["notes/front-a-25.md"]
+[[result]]
+id = "R2120"
+title = "Front B-44 theta^2 scan: net chirality of the theta^2 / theta^4 pair at every charge, exact engine, every chiral coset. The 12 D_1 = 3 planes of omega.(2 3)(4 5) in N(D4^6) (R1982, 96 cosets): theta^2 and theta^4 have no massless states at all. The 9 det I = 432 (D_1 = 6) planes of the 1.2.3 element (R2040; 216 cosets): theta^2 is chiral (6 net charges per coset) but every net charge is a sextet corner of the line colour, never a (anti)triplet. The det I = 108 (D_1 = 12) plane (80 cosets, 18 net charges each): 72 cosets have no SU(3) at all; 8 have an index-3 SU(3) (roots c^2 = 2/3, not a line) under which theta (12 copies) and theta^2 (3 copies) both carry 3 + 3bar + 3 singlets of the same chirality (Standard-Model colour balance; the triality lock does not apply; one anomalous U(1)). With line colour, no coset has net 3bar antiquarks in theta^2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1982", "R1983", "R2040", "R2042", "R2043"]
+assumptions = ["the exact engine front_a3 (R1800) with trivial lift signs", "colour simple roots of the 1.2.3 planes = the A2 among the c^2 = 1/3 roots of the first coset"]
+evidence = ["tests/test_front_b44.py::test_r2120_d1_three_planes_theta2_empty", "tests/test_front_b44.py::test_r2120_d1_six_planes_no_antitriplets", "tests/test_front_b44.py::test_r2120_slow_rescan_one_plane", "scripts/front_b44_scan.py", "notes/front-b-44.md"]
+slow_evidence = ["tests/test_front_b44.py::test_r2120_slow_rescan_one_plane"]
+
+[[result]]
+id = "R2121"
+title = "Front B-44 triality lock for G = <theta> x <k>: with k of order 2 acting on the left movers only and fixing I, the charges of sector theta^j k^l lie in I* + (j + 3l) h, so the colour triality is j t_1 (triality is a homomorphism G -> Z/3; an element of order 2 maps to 0), and the helicities are those of theta^j (one helicity for j = 1, 5). Left-handed colour antitriplets can only sit in theta^2 and theta^2 k. The correct k = theta^3_L carries the shift 3h: on untwisted states it equals theta^3 and keeps colour (without the shift the engine finds no SU(3) in <theta k>)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2043"]
+assumptions = ["projection of any fixed sublattice of the unimodular Gamma onto I lies in I*", "k acts trivially on the right movers"]
+evidence = ["tests/test_front_b44.py::test_r2121_only_j2_sectors_hold_left_antitriplets", "notes/front-b-44.md"]
+
+[[result]]
+id = "R2122"
+title = "Front B-44 norm bound: the left vacuum energy -1 + sum phi(1 - phi)/2 of w^j (6A angles) gives maximal massless norms 2, 1/3, 2/3, 1, 2/3, 1/3 for j = 0..5. theta^2 k twists the left movers by w^5: its massless charges have norm exactly 1/3. In line coordinates (I* + j h = {n_i = j mod 3 on all three lines}, n = x1 + x2) the class j = 2 has exactly 27 vectors of norm <= 1/3, namely -S27 = (3bar, 2)_{-1/6} (18) + (3bar, 1)_{+1/3} (9) with the R1985 hypercharge Y = n/6 on the weak line; a u^c (3bar, SU(2)_L singlet, 6Y = -4) needs the weak component 2u^3 and norm >= 2/3, so it can only come from the pure theta^2 twist"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1985", "R2020", "R2121"]
+assumptions = ["I = A2(2)^3 with the 3^3 family pattern (R2020)", "massless states without oscillators (oscillators lower the norm and leave the class)"]
+evidence = ["tests/test_front_b44.py::test_r2122_vacuum_energies", "tests/test_front_b44.py::test_r2122_short_charges_of_the_antitriplet_class", "notes/front-b-44.md"]
+
+[[result]]
+id = "R2123"
+title = "Front B-44 engine on <theta^2 k> and <theta k> (k = theta^3_L with shift 3h) for the D_1 = 3 colour model, all 12 planes x 8 chiral cosets: the cyclic orbifold <theta^2 k> = (w^5, theta_R^2, 5h) is consistent (integral multiplicities, no tachyons, U(1) anomaly free, N = 2, SU(3) x SU(3) kept); its theta^2 and theta^4 sectors are empty and its theta^2 k sector is empty (48 cosets) or has exactly 9 charges x 3 copies in both helicities (48 cosets), the conjugates -(u_c + u_C + u_ab^{b0}) of one abelian slice of families (one (3bar, 3bar) of SU(3) x SU(3)). The theta k sector of <theta k> is empty. Since every sector of G = <theta> x <k> is a subspace of the same sector of a cyclic subgroup containing it, G has no theta^2 states and its theta^2 k states lie in that slice, whatever the Bakalov-Kac phases and the discrete torsion"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1983", "R2121", "R2122"]
+assumptions = ["the exact engine front_a3 accepts any cyclic element (left rotation, right rotation, shift); trivial lift signs", "subspace property: the G-projection of a sector refines the projection by any cyclic subgroup that contains the twist"]
+evidence = ["tests/test_front_b44.py::test_r2123_theta2k_sector_slice", "tests/test_front_b44.py::test_r2123_scan_all_planes", "tests/test_front_b44.py::test_r2124_theta_k_model", "scripts/front_b44_scan.py", "notes/front-b-44.md"]
+slow_evidence = ["tests/test_front_b44.py::test_r2124_theta_k_model"]
+
+[[result]]
+id = "R2124"
+title = "Front B-44 obstruction: every left-handed colour antitriplet of G = <theta> x <theta^3_L> on the D_1 = 3 colour model lies in one slice -(u_c + u_C + u_ab^{b0}). For any hypercharge commuting with SU(3)_c x SU(2)_L (SU(2)_L inside the second SU(3), the only way to get doublets at the fixed points), Y = beta n_C + gamma . x_ab, so all SU(2)_L-singlet antitriplets (u_C = u^3) have the same Y = 2 beta - gamma . u_ab^{b0}. u^c (-2/3) and d^c (+1/3) need two values: they cannot both be present. With the R1985 hypercharge the value is +1/3 (d^c type only), and each comes with a (3bar, 2)_{-1/6}"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1985", "R2121", "R2122", "R2123"]
+evidence = ["notes/front-b-44.md"]
+
+[[result]]
+id = "R2125"
+title = "Front B-44 no other involution: among the 2160 code automorphisms of N(D4^6) times a sign on each D4 (64 choices), the involutions that commute with omega.(2 3)(4 5), fix its fixed space pointwise (keep U(1)^6 and colour) and preserve N are exactly one, w^3 = theta^3_L. General Weyl-group elements are not scanned"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1983", "R2040"]
+evidence = ["tests/test_front_b44.py::test_r2125_theta3_left_is_the_only_involution", "scripts/front_b44_scan.py", "notes/front-b-44.md"]
+
+[[result]]
+id = "R2126"
+title = "Front B-44 verdict: in the D_1 = 3 colour model of N(D4^6), neither <theta> nor <theta> x <theta^3_L> can contain a complete Standard-Model family (Q, u^c, d^c, L, e^c) with the right chirality. Two pieces: the triality lock forces left-handed antiquarks into the 1/3 sectors (theta^2, theta^2 k); there those sectors hold at most conjugates of one abelian slice of the 3^3 families, so at most one kind of antiquark singlet. Root cause: the Standard-Model antiquarks are singlets of the second line, and the 3^3 pattern never gives a singlet of a line"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2120", "R2121", "R2122", "R2123", "R2124", "R2125"]
+evidence = ["notes/front-b-44.md"]
+
+[[result]]
+id = "R2127"
+title = "Front B-44 next step (idea to check): antiquarks outside the 3^3 pattern need 1/3-sector charges with zero weak-line component and -u on the colour line, i.e. a class with n = 0 on the weak line and n = 2 on the colour line. A single shift h moves the three lines together (n_i = j mod 3 on all lines), so this needs a second order-3 shift that distinguishes the lines (a discrete Wilson line on the weak line), the lattice analogue of how Z3 orbifolds with Wilson lines separate u^c, d^c from Q. Open lead: the D_1 = 12 plane of the 1.2.3 element has, in 8 of 80 cosets, an index-3 SU(3) under which every family carries 3 and 3bar of one chirality (R2120); read its full group (24 roots), hypercharge and any SU(2) on the same families"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "conjecture"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2126"]
+evidence = ["notes/front-b-44.md"]

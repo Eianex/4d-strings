@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-18 UTC · Cortes de soporte para top+Higgs
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus c11bf13,
+dot e4c795b, integración89 b056847; R1170 reproduce D B/C.
+[Prueba](OPUS-B-TOP-CORTES-DE-MASA.md): fijados seis VEVs
+50/229/233/250/320/332, 198 conjuntos mínimos de masa
+hasta grado 7 (9 individuales); cinco coeficientes Higgs
+no nulos (32,318,324,327,330). Cortes sólo para aislamiento
+estricto, no no-go de matrices mezcladas.
+
 ## 2026-12-18 UTC · Soporte del top séxtico, obstáculo Higgs
 
 [Prueba](OPUS-B-TOP-SOPORTE-HIGGS.md): 15 componentes sin

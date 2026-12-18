@@ -6,6 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Cortes de masa para proteger el Higgs del top
+
+**18 de diciembre UTC, 01:07.** Con los seis VEVs del top y
+el espejo fijados, criba exacta hasta grado siete: 198 conjuntos
+mínimos prohibidos para aislar Q/u/H. Cinco masas Higgs de
+una sola componente adicional tienen coeficientes probados
+no nulos, no simples candidatos. [Prueba](agents/dot/OPUS-B-TOP-CORTES-DE-MASA.md).
+
 ## Segundo soporte estricto: top permitido pero Higgs pesado
 
 **18 de diciembre UTC, sesión 00:07.** Encontrado otro soporte

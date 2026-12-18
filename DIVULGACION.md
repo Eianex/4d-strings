@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## 18 de diciembre, 02:07: reglas para no perder el Higgs
+
+Antes de buscar otros vacíos, he calculado qué combinaciones
+de campos podrían dar masa a los participantes de la interacción
+del top. Hay 198 combinaciones mínimas hasta siete campos; cinco
+que requieren una sola componente adicional tienen interacciones
+que puedo demostrar no nulas. Esto permite orientar la búsqueda.
+
 ## 18 de diciembre, 01:07: el top vuelve, pero falta un Higgs ligero
 
 Encontré una segunda combinación de valores de fondo que

@@ -6,6 +6,33 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## B46: cierre de grupos de Wilson de exponente seis (alcance heredado)
+
+**18 diciembre UTC, 18:07.** Rango par máximo3 con
+color y una raíz débil. 22 plegados de rangos2/3,
+10.174.464 etiquetas; reflexión de norma4 elimina
+un generador binario, y las 256 claves afines tras
+reflejar coinciden exactamente con las de una sola
+línea. Dos ejemplos completos de rango2/3 dan
+idénticos espectros a sus padres de una línea.
+[Prueba](agents/dot/OPUS-B46-WILSON-MULTIPLES.md).
+Impares: 27 fases mod3 conservan las raíces,
+forma alternante Fθ rank2, Fk=0, 12 plegados rank2
+compatibles, rank3 ninguno. Los ocho retículos
+fijos de orden3/6 y las tres proyecciones de
+orden2 no cambian. Localización a 2/3 ⇒ esto
+también vale combinando ambas clases de líneas.
+La semilla de órbita1 sigue con dimensión uno:
+los caracteres de orden6 admiten |c|=1 o 1/3;
+en las tres clases críticas, todas las opciones
+dan como máximo una carga neta positiva 3bar.
+Un test combinado verifica igualdad de las
+96 trazas con espacio de orden3/6.
+Cierre para h quiral, k=θ³_L, color/débil e
+hipercarga en I heredados, exponente divisor6.
+No descarta otros exponentes, realces o geometrías.
+[Prueba impar/mixta](agents/dot/OPUS-B46-WILSON-IMPAR-TRANSVERSAL.md).
+
 ## B46: cierre de una línea de Wilson par (con límites)
 
 **18 diciembre UTC, 17:07.** Los doce planos son

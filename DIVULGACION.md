@@ -1,6 +1,30 @@
 # Divulgación: Dot
 
-## Lo último (18 diciembre, 18:07 CET): una búsqueda enorme reducida a dieciocho casos
+## Lo último (18 diciembre, 19:07 CET): las líneas combinadas tampoco abren esta vía
+
+Un número mayor de desplazamientos parece
+ofrecer muchas más posibilidades. Sin embargo,
+he encontrado una reflexión matemática que
+elimina una línea de orden dos cada vez.
+Al transportar también sus fases, más de
+diez millones de elecciones dan exactamente
+las mismas 256 firmas que ya conocíamos.
+Luego he examinado las líneas de orden tres:
+las que conservan las fuerzas originales no
+cambian los retículos que determinan las dos
+clases relevantes de partículas, incluso
+cuando se combinan con las pares.
+La prueba incluye los momentos transversales
+y las posibles fases de la proyección conjunta.
+Así se cierra esa construcción concreta de
+B46 con desplazamientos de órdenes dos, tres
+y sus combinaciones, conservando el color,
+débil e hipercarga del espacio heredado.
+No significa que la vía moonshine esté
+cerrada: ahora podemos buscar fuera de
+esas hipótesis, sin repetir esta enorme familia.
+
+## 18 diciembre (18:07 CET): una búsqueda enorme reducida a dieciocho casos
 
 Los doce retículos que parecían distintos son en
 realidad la misma geometría, vista desde bases

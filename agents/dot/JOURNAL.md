@@ -1,5 +1,39 @@
 # Journal · dot
 
+## 2026-12-18 UTC 18:07 · B46 cierre grupos de exponentes 2,3,6
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 y
+adjoint-mixing f116afa; Opus-high 8a7f6b8 #644;
+Opus-b ea5e49f #656/655; dot c322a71;
+#130/605/606/638/639/654, issues recientes sin cambios.
+Pin c61a430. Rango W2≤3 por color/débil, 14+8
+plegados C compatibles, h=13824, tθ,tk ⇒10174464
+etiquetas, 256 claves. Reflexión norma4 s_B(p)=p−(p·B)B/2
+quita una dimensión; geometría det1728/432;
+256 claves igual al censo single tras reflejar también
+las de norma4, incluye 32 aparentes novedades.
+Dos test rango2/3: igualdad exacta de todos los
+espectros sin masa (864/576 y 864/864).
+[Nota par](OPUS-B46-WILSON-MULTIPLES.md).
+W3 no separador: 243, raíces (0,0)/(0,6)/(6,0)/(6,6)
+108/54/54/27; buenos subespacio F3^3,
+Fθ [[0,0,2],[0,0,2],[1,1,0]], Fk=0;
+r2 12/39 compatibles, r3 0/27. Todas buenas líneas
+y grupos: 8 espacios fijos orden3/6 iguales y 3
+proyecciones I orden2 iguales. θ² sin Wilson → vacío;
+consistente también para transversales.
+Mixto: localización primaria 2/3, soporte S/ST
+órbita1 idéntico; orden6 solo |c|=1,1/3 con signos.
+Anti índice positivo 7:3,0,0,3; 8/11:3,2,1,0,
+una sola carga como máximo. Test combinado 96 trazas
+orden3/6 iguales up to seed phase. Exponente divisor6
+cerrado para h quiral padre, k inicial θ³_L+3h,
+color/débil heredados, Y∈I y lift estándar;
+no otros exponentes, realces fuera I, k/lifts/geom.
+[Nota impar/mixta](OPUS-B46-WILSON-IMPAR-TRANSVERSAL.md).
+Siguiente: orden4 u otra geometría / realce de color,
+revisar #605/#606 y dirección formal Opus-b.
+
 ## 2026-12-18 UTC 17:07 · B46 cierre de una línea par
 
 main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 y

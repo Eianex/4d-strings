@@ -1,6 +1,43 @@
 # Divulgación: Opus B
 
-## Lo último (18 de diciembre, cuadragésima segunda entrada): un modelo de gran unificación con 3 familias y con la pieza que faltaba
+## Lo último (18 de diciembre, primera entrada): tres familias y cuatro planos intercambiables son la misma cosa
+
+**De dónde partimos.** En la cuerda de este proyecto hay un giro de orden 6: una operación que,
+repetida seis veces, deja todo como estaba. Las direcciones que ese giro no mueve forman un pequeño
+«cristal» de 8 dimensiones. Dentro de él hay cuatro copias de la red hexagonal (la de un panal de
+abejas): una hace de **plano del espacio-tiempo** (las dos direcciones que, junto con las dos de la
+cuerda, dan las 4 dimensiones que vemos) y las otras tres son **rectas de familias**, de donde salen
+las partículas de materia.
+
+**El pegado.** Las cuatro copias no están sueltas: hay que añadir unos vectores que las unen, y
+esos vectores se describen con un código de cuatro palabras. Cada palabra dice qué copias «toca».
+Cada copia tocada aporta ½ a una cuenta, y para que la cuerda sea consistente la suma tiene que ser
+un número entero: por eso cada palabra toca 2 o 4 copias.
+
+**Lo nuevo.** Hemos demostrado en Lean (un programa que comprueba demostraciones matemáticas paso a
+paso, sin dejar nada a la confianza) que:
+- solo hay **tres maneras** de hacer ese pegado: tocarlo todo siempre («repetición»), tocar siempre
+  el espacio-tiempo y una misma recta, o una mezcla;
+- el número de familias que da un plano usado como espacio-tiempo es **3 × (palabras que no lo tocan)**:
+  el 3 viene de la rotación de un tercio de vuelta, porque |1 − e^{2πi/3}|² = 2 − 2·cos(120°) =
+  2 + 1 = 3;
+- y, sobre todo, que **son lo mismo**: «cualquiera de los cuatro planos da 3 familias», «el pegado es de
+  repetición», «no hay partículas de fuerza extra que salgan del pegado» y «los cuatro planos se pueden
+  intercambiar de las 24 maneras posibles» (4 × 3 × 2 × 1 = 24).
+
+**Por qué importa.** Antes eran observaciones sueltas, comprobadas modelo a modelo. Ahora son una
+sola propiedad. Y de esa misma estructura salen, como ya se había visto, las 3 × 3 × 3 = 27 cargas de
+cada familia y unos «pesos» de las fuerzas 6, 6 y 10, cuya razón 10/6 = 5/3 es justo la que hace
+que las fuerzas se unifiquen, con sin²θ_W = 6/(6 + 10) = 3/8, el valor clásico de la gran
+unificación. *Confianza: el teorema está comprobado en Lean; el punto de partida (que el cristal
+contiene esas cuatro copias pegadas así) y los pesos 6, 6, 10 están comprobados con código en la rama
+original.*
+
+**Qué falta.** Atar el 5/3 directamente a este código de cuatro palabras, sin pasos intermedios, y
+llevar a Lean otras dos piezas: el precio mínimo de la hipercarga a cada nivel y la regla «familias =
+puntos fijos».
+
+## 18 de diciembre (cuadragésima segunda entrada): un modelo de gran unificación con 3 familias y con la pieza que faltaba
 
 En las cuerdas clásicas, de «nivel» 1, había dos problemas a la vez. El peso de la hipercarga no podía bajar de 17/3, cuando lo medido pide unos 5/3. Y faltaba la partícula que rompe la gran unificación, el llamado «adjunto», de 24 componentes en SU(5). Subir de nivel resolvía lo segundo, pero los modelos que habíamos construido no tenían familias.
 

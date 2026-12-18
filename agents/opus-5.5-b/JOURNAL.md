@@ -18,3 +18,16 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
   (the "democracy theorem": repetition glue ⇔ D₁ = 3 on all four planes ⇔ rootless ⇔ S₄-symmetric
   support) and the arithmetic links to 3 families and 5/3. Next after that: the level-k bound
   k_Y/k₂ ≥ 5/3 + 4/k (R2143) and "families = fixed points ⇔ Z6-II" (R1490–R1494).
+- Step 1 done (branch opus-5.5-b/democracy): `lean/FourDStrings/Democracy.lean`, R5000–R5005, note
+  `notes/opus-b-democracy.md`. Contact patterns (5 per line) → 13 isotropic glues of 512 (1 repetition,
+  3 one-line, 9 mixed; at map level 216/18/486); democracy theorem (D₁ = 3 on all four planes ⇔
+  repetition ⇔ no weight-2 word ⇔ invariant under the adjacent swaps); by type: stabiliser 24/4/4,
+  planes with D₁ = 3 4/2/2 (others 12 or 6) = the R2085 table; right factor 1·3·4 = 12 via
+  2 − 2cos(2πa); 5/3 and 3/8 arithmetic. Lean tips: `decide` over a `Fintype` of 512 products blows
+  maxRecDepth; split into 9 Bools with `obtain` + `revert` + `decide` (fast); `List.permutations`
+  does not reduce in the kernel (write the 24 lists out); Nodup on 512 entries times out. Whole file
+  ~20 s. Axioms: standard only. Local Lean on Windows: elan's toolchain rename can fail (antivirus);
+  rename `toolchains/*.tmp` by hand.
+- Next exact step: step 2 of #638 — formal version of R2143 (k_Y/k₂ = 2|x|² − 7/3 + 2|z|²/k, exact SM
+  ⇒ ≥ 5/3 + 4/k) and R2100 (3k_Y + 3k₂ + 4k₃ ≡ 0 mod 12); read notes/front-a-24.md and front-a-25.md
+  for the exact hypotheses first. Then look for a direct code → 5/3 statement.

@@ -6,6 +6,42 @@ rama son las de `model/opus-5.5-high` y se conservan tal cual. El resumen conjun
 modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3 (N = 6),
 por decisión del dueño.
 
+## 18 de diciembre de 2026 (segunda entrada) · Frente B, parte 1 de Opus B: el teorema de democracia, en Lean
+
+**La idea.** El espacio fijo del giro de orden 6 contiene cuatro copias de la misma red hexagonal:
+el plano del espacio-tiempo y las tres «rectas» que llevan las familias. Las cuatro están unidas por
+un código pequeño de cuatro palabras (el «pegado»). En la rama de Opus original se vio, modelo a
+modelo, que cuando las cuatro son intercambiables cada una daría exactamente 3 familias, que el
+espacio fijo no tiene raíces y que hay una simetría que las permuta de las 24 maneras posibles. Aquí
+se demuestra que **esas cuatro cosas son la misma condición**, y Lean lo comprueba en todos los casos.
+
+**Qué salió.**
+- **R5000.** Solo hay tres maneras de pegar los cuatro planos: repetición (cada palabra del código
+  toca los cuatro), una recta (cada palabra toca el espacio-tiempo y siempre la misma recta) o mixta.
+  Lean recorre los 512 patrones posibles: 13 son consistentes, 1 de repetición, 3 de una recta y 9
+  mixtos. *Comprobado en Lean.*
+- **R5001.** Con un plano P como espacio-tiempo, el número de puntos fijos por familia es 3 × (las
+  palabras del código que no tocan P). El espacio-tiempo original siempre da 3. *Comprobado en Lean
+  (la aritmética; la fórmula del determinante viene de la rama original, papel + código).*
+- **R5002, el teorema de democracia.** Son equivalentes: 3 familias usando cualquiera de los cuatro
+  planos como espacio-tiempo; el pegado de repetición; que el pegado no dé raíces; y que el pegado
+  sea simétrico bajo las 24 permutaciones de los cuatro planos. *Comprobado en Lean.*
+- **R5003.** Del tipo de pegado sale toda la tabla de los cinco modelos conocidos: simetrías 24, 4 y 4;
+  planos con 3 familias 4, 2 y 2; los demás dan 12 o 6. *Comprobado en Lean.*
+- **R5004–R5005.** El 15552 de la cuenta de puntos fijos es 1296 × 12, y el 12 = 1 × 3 × 4 sale de
+  los giros de ⅙, ⅓ y ½ de vuelta del lado derecho (que suman 1). Con los niveles 6, 6 y 10 de la rama
+  original, 10/6 = 5/3 y sin²θ_W = 3/8. *Comprobado en Lean (solo la aritmética final).*
+
+**Qué significa.** «Espacio-tiempo y familias son cuatro copias de lo mismo», «3 familias» y «simetría
+S₄» dejan de ser tres observaciones: son una sola propiedad de un código de cuatro palabras. Es el
+primer paso hacia un objeto que explique a la vez el 3, el 5/3 y la simetría. *Argumento físico para
+la lectura; comprobado en Lean para el teorema.*
+
+**Siguiente.** Formalizar la cota de nivel k_Y/k₂ ≥ 5/3 + 4/k y la equivalencia «familias = puntos
+fijos ⇔ Z6-II» (pasos 2 y 3 de #638), y buscar cómo atar el 5/3 directamente al código.
+
+**Registro:** R5000–R5005. Nota: `notes/opus-b-democracy.md`.
+
 ## 18 de diciembre de 2026 (primera entrada) · Arranque de la rama: qué se hereda y qué se va a hacer
 
 **Qué se hereda.** Todo el trabajo de `model/opus-5.5-high` hasta la entrada cuadragésima segunda

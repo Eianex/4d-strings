@@ -15252,3 +15252,48 @@ date = "2026-12-18"
 depends_on = ["R2022", "R2023"]
 assumptions = ["trinification-type reading of the lines (colour, SU(2)_L, SU(2)_R in three SU(3) lines); Cartan generators normalised as T3"]
 evidence = ["lean:FourDStrings.LevelGap.five_thirds_iff_equal_levels", "tests/test_opus_b_trinification.py::test_r5012_hypercharge_coefficients_and_27", "tests/test_opus_b_trinification.py::test_r5012_five_thirds_iff_equal_levels", "src/strings4d/opus_b_trinification.py", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5013"
+title = "Flat triangle (Lean): for positive integers a < b < c, 1/a + 1/b + 1/c = 1 iff (a, b, c) = (2, 3, 6); with repeats and orders dividing 6 the flat triangles are (2, 3, 6) and (3, 3, 3). The Z6-II right angles (1/6, 1/3, 1/2) of R5009 are the angles pi/6, pi/3, pi/2 of the unique flat triangle with distinct orders, the symmetry triangle of the hexagonal lattice A2"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R5009"]
+evidence = ["lean:FourDStrings.FamilyPattern.egyptian", "lean:FourDStrings.FamilyPattern.flat_triangles_dividing_six", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5014"
+title = "The 3^3 pattern (Lean, arithmetic of R2081): a line weight m1 w1 + m2 w2 has norm Q/9 (Q = m1^2 + m1 m2 + m2^2) and triality t = m1 + 2 m2 mod 3 with Q = t^2 mod 3; non-zero triality forces Q >= 1; Q = 1 gives six weights, three per non-zero triality; level matching (sum t_i^2 = 0 mod 3) holds iff 0 or 3 lines have non-zero class; in a chiral class a norm-1/3 charge is minimal on every line, so each chiral class carries exactly 3 x 3 x 3 = 27 family charges"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2080", "R2081"]
+assumptions = ["I = A2(2)^3 (R2080, paper + code) and charges of sector 1 in I* + h"]
+evidence = ["lean:FourDStrings.FamilyPattern.Q_mod_three", "lean:FourDStrings.FamilyPattern.Q_pos_of_tri", "lean:FourDStrings.FamilyPattern.Q_eq_one_bound", "lean:FourDStrings.FamilyPattern.min_weights", "lean:FourDStrings.FamilyPattern.mem_box_of_Q", "lean:FourDStrings.FamilyPattern.level_matching", "lean:FourDStrings.FamilyPattern.family_norms", "lean:FourDStrings.FamilyPattern.count_27", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5015"
+title = "Sector triality (Lean, R2021): with charges of sector theta^k in class k t (t != 0 in Z/3), the class -t (an antitriplet if a line carried colour) occurs exactly in sectors 2 and 5, the class t in 1 and 4, the class 0 in 0 and 3"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2021"]
+evidence = ["lean:FourDStrings.FamilyPattern.sector_triality", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5016"
+title = "Triality lock (Lean, formal skeleton of R1720/R2042/R2122): with the index formula net(q) = D1([q in C] - [-q in C]) (C in class t != 0) every norm-1/3 charge of class -t has net index -D1 (right-handed); by sector triality (R5015) and the norm ladder (R5010) a left-handed charge of class -t needs sector 2 or 5, and norm 1/3 occurs there only in sector 5 (conjugates of sector 1). So no left-handed antitriplet comes from the fixed points: any antiquark needs a charge of norm 2/3 (sector theta^2) or a mechanism that breaks the shared triality (e.g. the even Wilson lines with k torsion of dot #654)"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R5010", "R5011", "R5015"]
+evidence = ["lean:FourDStrings.FamilyPattern.lock", "notes/opus-b-democracy.md"]

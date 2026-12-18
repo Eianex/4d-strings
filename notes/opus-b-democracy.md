@@ -151,6 +151,40 @@ Código: [`src/strings4d/opus_b_trinification.py`](../src/strings4d/opus_b_trini
   planos ⇒ niveles iguales ⇒ 5/3. *Comprobado con código y en Lean (la aritmética); la lectura de
   trinificación es hipótesis.*
 
+## 10. R5013–R5016: el triángulo plano, el patrón 3³ y el candado de trialidad
+
+Archivo [`lean/FourDStrings/FamilyPattern.lean`](../lean/FourDStrings/FamilyPattern.lean).
+
+* **R5013, el triángulo plano.** Un triángulo con ángulos π/a, π/b, π/c es plano (sus ángulos suman
+  π) si y solo si 1/a + 1/b + 1/c = 1. Con órdenes distintos la única solución es (2, 3, 6); con
+  órdenes que dividen a 6 solo hay además (3, 3, 3). El giro derecho (⅙, ⅓, ½) que selecciona R5009 es
+  el triángulo de simetría de la red hexagonal A₂: ½ + ⅓ + ⅙ = 1 es «el triángulo es plano».
+* **R5014, el patrón 3³.** Un peso de una recta, m₁ω₁ + m₂ω₂, tiene norma Q/9 con
+  Q = m₁² + m₁m₂ + m₂², y trialidad t = m₁ + 2m₂ (mód 3). Se cumple Q ≡ t² (mód 3), así que trialidad
+  no nula obliga a Q ≥ 1. Con Q = 1 hay seis pesos (un hexágono), tres de cada trialidad no nula. El
+  ajuste de niveles (Σ tᵢ² ≡ 0 mód 3) vale si y solo si 0 o 3 rectas tienen clase no nula, y en una
+  clase quiral una carga de norma ⅓ es mínima en cada recta: 3 · 3 · 3 = 27 cargas.
+* **R5015, trialidad por sectores.** En el sector θᵏ las cargas tienen clase k·t. La clase −t sale
+  solo en los sectores 2 y 5.
+* **R5016, el candado.** Con la fórmula del índice (R5011), toda carga de norma ⅓ y clase −t tiene
+  índice neto −D₁: es diestra. Con la escalera de normas (R5010), una carga zurda de clase −t tendría
+  que venir del sector 2 (norma ⅔) o del 5, que solo contiene los conjugados del sector 1. **Ningún
+  antitriplete zurdo sale de los puntos fijos**; un antiquark necesita norma ⅔ (sector θ²) o un
+  mecanismo que rompa la trialidad compartida (como las líneas de Wilson pares con torsión k que
+  estudia dot en #654).
+
+**Lectura conjunta (argumento físico).** El mismo ℤ/3 hace las dos cosas: cuenta las familias (los 3
+puntos fijos de la rotación de ⅓ son las tres clases de A₂*/A₂, y 27 = 3³ sale de tres pesos por
+recta) y, como trialidad de color, prohíbe que entre ellas haya antiquarks. El éxito (3 familias) y
+el problema principal del frente B (faltan u^c y d^c) tienen la misma raíz, así que cualquier salida
+tiene que romper ese ℤ/3 sin perder la cuenta de 3.
+
+**Precisión sobre R5012.** Las familias de los puntos fijos tienen la forma (3, 3, 3) bajo las tres
+rectas, no la del 27 de la trinificación, (3, 3̄, 1) + (1, 3, 3̄) + (3̄, 1, 3). R5012 solo usa los
+generadores de las rectas izquierda y derecha, así que su aritmética (k_Y = k_L/3 + 4k_R/3) vale en
+la lectura de leptones de R2022 (el bloque (1, 3, 3̄)), que es la que tienen los modelos. Los bloques
+con quarks y antiquarks del 27 son justo los que el candado R5016 no deja salir de los puntos fijos.
+
 ## Qué significa
 
 Antes había cuatro afirmaciones comprobadas por separado en cinco modelos: que el espacio-tiempo y

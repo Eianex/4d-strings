@@ -14989,3 +14989,115 @@ date = "2026-12-18"
 depends_on = ["R2220", "R2224", "R2225", "R2226", "R2184", "R2185", "R1802", "R1804"]
 assumptions = ["logical combination of the listed results and their assumptions; the D_2/3 rule enters only the nu >= 2 case"]
 evidence = ["notes/front-a-28.md"]
+[[result]]
+id = "R2240"
+title = "Front A-29 the 6A-shaped 3-cycle of E6 blocks in N(E6^4): g = (x1, x2, x3, x4) -> (x3 u3, x1 u1, x2 u2, x4 w4) preserves the tetracode only for glue signs eps = (1, -1, -1, 1) ('inner': return map c = u1 u2 u3 in W(E6) with charpoly (x-1)^4 (x+1)^2, 270 elements, class 2A1, c-fixed roots A3) or (-1, 1, 1, -1) ('outer': c = -w(4A1), 45 elements, c-fixed roots D4); with w4 of the same shape fixing an A2(2) = F in block 4 both elements have exactly the 6A characteristic polynomial and left angles, order 6"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2141"]
+assumptions = ["u1 = eps1, u2 = eps2, u3 = eps1 eps2 c (any other choice is conjugate by block isometries)", "first w4 found (other w4 / F choices not scanned)"]
+evidence = ["tests/test_front_a29.py::test_r2240_tetracode_signs_and_shapes", "tests/test_front_a29.py::test_r2240_element_has_the_6a_shape", "notes/front-a-29.md"]
+
+[[result]]
+id = "R2241"
+title = "Front A-29 the R2144 colour-glue test passes for the E6 3-cycle: for every colour A2 of c-fixed roots on the level-3 diagonal, in both the inner and outer case, the colour plane is not an orthogonal summand of the invariant lattice I and (A1 + 2 A2)/3 lies in the projection of I (index 1/9), so integral colourless charges are not excluded (unlike the E8 swap, R2144); I has det 432 (inner, A1 + A1 hidden) and 972 (outer, A2 + D4(3))"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2240", "R2144"]
+assumptions = ["colour from c-fixed roots on the diagonal (a, a u1, a u1 u2, 0)"]
+evidence = ["tests/test_front_a29.py::test_r2241_colour_is_glued", "notes/front-a-29.md"]
+
+[[result]]
+id = "R2242"
+title = "Front A-29 the outer E6 3-cycle (c = -w(4A1)) | Z6-II of N(E6^4) without shift is consistent (exact engine closure 1.4e-12, N = 1, no tachyons) with gauge group F4 at level 3 (24 long roots of norm 2/3, 24 short of norm 1/3) x SU(3)_1 hidden, vector-like; dead end for an equal-level SM: in F4 no long (or short) A1 is orthogonal to a long (or short) A2 (none in D4), so colour and SU(2) would sit at levels 3 and 6"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2240", "R1120"]
+assumptions = ["standard lift (p . g^3 p even on Gamma, checked)", "no shift for the engine run; the level argument holds for any shift that keeps F4"]
+evidence = ["tests/test_front_a29.py::test_r2242_lepowsky_obstruction", "tests/test_front_a29.py::test_r2242_outer_is_f4_level_3", "scripts/front_a29_models.py", "notes/front-a-29.md"]
+slow_evidence = ["tests/test_front_a29.py::test_r2242_outer_is_f4_level_3"]
+
+[[result]]
+id = "R2243"
+title = "Front A-29 the inner E6 3-cycle has a Lepowsky obstruction (p . g^3 p odd for some p in Gamma: the standard lift has order 12, engine closure 31). Exact lift characters from an explicit cocycle (eps(a, b) = (-1)^(a E b), eta from D = A E A^T + E, standard on I): s_1 = s_3 = 0, s_2 != 0, s_6 = p . g^3 p (Lepowsky check exact); the engine takes them as Orbifold.lift_z. Compensating shift h = lam'/12 + mu/6 (lam' in I the unique class with lam' . p = p . g^3 p mod 2, mu in I); T^(6/d) level matching holds in its linear part for all 46656 classes mu in I/6I and in its vacuum part for 11664; engine closure 0 on the tested passing classes, non-zero on failing ones"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2240", "R1120"]
+assumptions = ["lift characters only on lattice states (oscillator part unchanged)", "level matching read from Z(d, 0) momenta Lambda_d* + nu_d"]
+evidence = ["tests/test_front_a29.py::test_r2242_lepowsky_obstruction", "tests/test_front_a29.py::test_r2243_level_matching_scan", "scripts/front_a29_models.py", "notes/front-a-29.md"]
+
+[[result]]
+id = "R2244"
+title = "Front A-29 the inner shifted model (mu = (0, 1, 0, 0, 1, 0)) is a consistent chiral string: exact engine closure < 1e-9, integral projections, N = 1, no tachyons; 42 gauge bosons (6 Cartan, 4 neutral with pL^2/2 = 1, 32 charged); visible algebra of dimension 38 and rank 6 = the fixed algebra of an inner involution of E6 with 32 roots = SU(6) x SU(2) at level 3; hidden U(1)^4; all visible U(1) anomalies cancel, one hidden U(1) anomalous (trace -24, Green-Schwarz type); sectors (fermions, net chiral): (175, 1), (0, 0), (45, 45), (40, 8), (36, 36), (72, 72)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2243"]
+assumptions = ["lift characters of R2243", "algebra identified from dimension, rank and root count (regular rank-6 subalgebras of E6)"]
+evidence = ["tests/test_front_a29.py::test_r2244_inner_shifted_model", "scripts/front_a29_models.py", "notes/front-a-29.md"]
+slow_evidence = ["tests/test_front_a29.py::test_r2244_inner_shifted_model"]
+
+[[result]]
+id = "R2245"
+title = "Front A-29 three net SU(5) families at level 3: in the inner model the net chiral spectrum read through restricted weights of the E6 27 = (15, 1) + (6bar, 2) is 3 x 15bar (theta^2) + 3 x (6bar, 2) (theta^4) + 12 x 6 (theta^5, a (6, 2) subset of the 27bar shifted by a doublet weight) + SU(2)' doublets/quartets with hidden charges (theta^3) + one singlet; SU(6) cubic anomaly 3(-2) + 6(-1) + 12 = 0 (independent check); under SU(5) x U(1) < SU(6): net 3 x 10bar and 12 - 3 - 6 = 3 x 5, i.e. three families 10 + 5bar (opposite helicity)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2244"]
+assumptions = ["net chirality removes (q, -q) pairs within each sector", "6 vs 6bar fixed by the restricted-weight match and confirmed by SU(6) anomaly cancellation"]
+evidence = ["tests/test_front_a29.py::test_r2245_three_net_families", "scripts/front_a29_models.py", "notes/front-a-29.md"]
+slow_evidence = ["tests/test_front_a29.py::test_r2245_three_net_families"]
+
+[[result]]
+id = "R2246"
+title = "Front A-29 the level-3 GUT has its adjoint: in the untwisted sector of the inner model one right-moving plane carries 38 non-gaugino chiral states with root or zero charges = (35, 1) + (1, 3) (the sigma = omega eigenspace of the cyclic shift on e6 + e6 + e6 with sigma^3 = c-hat is isomorphic to the fixed algebra itself); so SU(5)_3 < SU(6)_3 can be broken to the SM in field theory with k_Y/k_2 = 5/3 exact (k_Y = 5, k_2 = k_3 = 3) and integral colourless charges for every string state (all in SU(6) x SU(2) x U(1)^4 representations, SM = (SU(3) x SU(2) x U(1))/Z6 in SU(5)) -- the route of R2147 realised"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2244", "R2245", "R2143", "R2147"]
+assumptions = ["field-theory breaking by <35> ~ diag(2,2,2,-3,-3,0) plus singlet/doublet vevs for U(1)' and SU(2)'; D- and F-flatness not computed"]
+evidence = ["tests/test_front_a29.py::test_r2246_untwisted_adjoint", "scripts/front_a29_models.py", "notes/front-a-29.md"]
+slow_evidence = ["tests/test_front_a29.py::test_r2246_untwisted_adjoint"]
+
+[[result]]
+id = "R2247"
+title = "Front A-29 shift sample: of 20 level-matched shift classes mu (random order, seed 7, exact engine, N = 1 in all), 18 give exactly the three-family SU(6) x SU(2) model of R2244/R2245 (same sector table, same 42 gauge bosons) and 2 give a vector-like model with the same visible SU(6) x SU(2) and 8 extra hidden roots of norm 1 (50 gauge bosons); the three-family model is the generic one; one-loop: 5/3 meets at 2.0e16 GeV (MSSM content), alpha_U^-1 = 24.3, and level 3 gives g_string = 1.25, Kaplunovsky M_string = 6.6e17 GeV (0.72 and 3.8e17 at level 1)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2243", "R2244", "R2146"]
+assumptions = ["sample, not a census modulo symmetries", "one-loop running with the measured couplings of R2024"]
+evidence = ["tests/test_front_a29.py::test_r2247_second_shift_class_is_vector_like", "scripts/front_a29_models.py", "notes/front-a-29.md"]
+slow_evidence = ["tests/test_front_a29.py::test_r2247_second_shift_class_is_vector_like"]
+
+[[result]]
+id = "R2248"
+title = "Front A-29 big picture: the level-3 GUT route is open in the Niemeier/6A framework. The 6A-shaped 3-cycle of E6 blocks in N(E6^4) (inner case) gives a modular, N = 1, tachyon-free string with glued colour, SU(6)_3 x SU(2)_3, three net SU(5) families and an adjoint chiral multiplet, so both halves missing at level one (R2061 cap, R1864 no adjoint) and at level 2 in N(E8^3) (R2144, R2145) are present together; the outer case (F4_3) is a dead end for equal levels. Open: D/F-flat breaking to the exact SM, Higgs and Yukawas, masses of the nine extra 5 + 5bar pairs"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2242", "R2244", "R2245", "R2246", "R2247", "R2147"]
+assumptions = ["field-theory breaking assumed possible (flat directions not computed)"]
+evidence = ["notes/front-a-29.md"]

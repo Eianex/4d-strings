@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 18 de diciembre de 2026 · Las mismas cargas visibles admiten seis agrupaciones
+
+**R2320, comprobado por código.** En el espectro de 190 componentes hay seis maneras de seleccionar tres copias de las 27 cargas de R5012 usando el sector dos y dos bloques completos del sector cinco. Coinciden todos los pesos visibles y la razón de normalizaciones, cinco tercios. El resto incluye seis parejas de tripletes, seis de dobletes, los dos adjuntos y 38 singletes.
+
+**R2321, argumento algebraico con matrices exactas.** Ninguna de las seis elecciones admite un generador diagonal racional de nivel tres que deje neutro el primer bloque y dé cargas opuestas de un medio a los otros dos. [Prueba y supuestos](notes/tri-cycle-bridge.md). Queda abierta la posibilidad de distribuir de otra forma las partículas y comprobar qué combinaciones mantienen las interacciones.
+
 ## 18 de diciembre de 2026 · Cuatro parejas menos y un canal para la masa de los quarks
 
 **R2304–R2307. Álgebra y espectros comprobados por código, con un argumento físico para el acoplamiento heredado.** Al añadir la interacción del adjunto se rompe la obligación de generar masas iguales por parejas. En el primer fondo, si los singletes activos no admiten un producto holomorfo neutro no constante, al menos uno de los cuatro espejos de tipo arriba queda sin pareja. Lo confirma el barrido de 2935 bases con balance positivo. [Mezcla y teoría intermedia](notes/tri-cycle-mixing.md).

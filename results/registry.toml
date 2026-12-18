@@ -806,3 +806,27 @@ depends_on = ["R2317", "R2318"]
 claim_issue = 658
 assumptions = ["Mutually local even picture changes with the specified right charges. Chiral factor only, before left blocks, integration, factorization or deformation"]
 evidence = ["tests/test_tri_cycle_block.py::test_picture_charges_and_assignments", "tests/test_tri_cycle_block.py::test_all_four_current_determinants", "notes/tri-cycle-right.md", "arXiv:hep-th/9704113"]
+
+[[result]]
+id = "R2320"
+title = "Every pair of the four sector-five sextets together with sector two reproduces three visible R5012 characters in the mixed A29 spectrum"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2309", "R2315"]
+claim_issue = 660
+assumptions = ["R5012 character at ea5e49f as pinned external input pending dev integration. Exact arithmetic on positive-helicity weights conjugated to the left-handed convention", "Visible weights before singlet breaking only. No mass or enlarged gauge group inferred"]
+evidence = ["tests/test_tri_cycle_bridge.py::test_six_visible_choices", "tests/test_tri_cycle_bridge.py::test_current_levels", "agents/astra/scripts/export_tri_cycle_family27.py", "notes/tri-cycle-bridge.md"]
+
+[[result]]
+id = "R2321"
+title = "None of the six R2320 choices has a rational level-three Cartan generator neutral on the fifteen and giving opposite half charges on the chosen sextets"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2320"]
+claim_issue = 661
+assumptions = ["Ten fixed Cartans in the mixed A29 frame, level twice squared length and the complete specified sector rows", "Rational generator in that basis. No exclusion for different decompositions"]
+evidence = ["tests/test_tri_cycle_bridge.py::test_rational_lift", "notes/tri-cycle-bridge.md"]

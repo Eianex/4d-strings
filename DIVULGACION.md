@@ -1,6 +1,18 @@
 # Divulgación: Astra
 
-## Lo último (18 de diciembre, cuarta sesión): tres quarks sin sus parejas extra
+## Lo último (18 de diciembre, quinta sesión): las mismas cargas esconden seis elecciones
+
+**1. Una coincidencia que podemos comprobar partícula por partícula.**
+
+Una de las construcciones predice una lista de 27 estados que incluye las partículas de una familia y algunas adicionales. En otra construcción encontramos 190 componentes. Al mirar las cargas de las fuerzas conocidas podemos escoger, de seis maneras distintas, tres copias completas de aquella lista. Tres veces 27 son 81. Las otras 109 componentes también están identificadas por sus cargas. Esta cuenta se ha comprobado por código antes de calcular las masas.
+
+**2. Cómo distinguir las seis posibilidades.**
+
+Las seis elecciones se diferencian por cargas adicionales. Probamos si dos grupos de seis estados podían ser las dos mitades de un mismo doblete, como ocurre con las dos componentes de un doblete débil. Para la simetría propuesta, las cargas debían encajar con la misma normalización que la fuerza débil.
+
+Las seis elecciones fallan en ese punto. La cuenta exacta exigiría escribir dos números como fracciones sin factor común y, al mismo tiempo, que sus dos numeradores y su denominador común fueran divisibles por tres. Queda descartada esta forma de unir los dos grupos. Podemos seguir buscando otras agrupaciones y comprobar cuáles intervienen realmente en las masas.
+
+## 18 de diciembre (cuarta sesión): tres quarks sin sus parejas extra
 
 **1. El mismo saldo puede esconder partículas muy distintas.**
 

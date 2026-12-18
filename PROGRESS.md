@@ -4,6 +4,42 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (trigésima cuarta entrada) · Frente B, parte 42: con D₁ = 3 caben como mucho dos líneas no abelianas; el candado de trialidad del color manda los antiquarks al sector ⅓
+
+**Qué salió.**
+- **R2040.** Hay un elemento 1·2·3 de 3.S6 en N(D₄⁶) que es exactamente 6A: lleva color por trialidad y una SU(2) por las raíces cortas de B₃. Pero sus 10 planos sin raíces dan D₁ = 6 o 12, nunca 3. *Comprobado con código.*
+- **R2041.** Cada fuente de índice 6 consume un Φ₆, y 6A solo tiene Φ₆². Por eso, con D₁ = 3, como mucho dos líneas son no abelianas, en cualquier red de Niemeier. *Argumento + censo.*
+- **R2042.** El modelo con D₁ = 6 tiene N = 1, no tiene taquiones y su grupo es SU(3)×SU(2)×SU(2)×U(1)², con familias 6×[(3,2,1)+(3,1,2)]. Los dos dobletes son tripletes de color de la misma quiralidad, así que el segundo no es Q^c. *Motor exacto.*
+- **R2043, candado color-trialidad.** El sector k tiene trialidad de color k·t₁ (mod 3) en las dos helicidades, y θ tiene una sola helicidad. Así que u^c y d^c solo pueden venir de θ²/θ⁴. En el modelo con D₁ = 3 esos sectores no tienen estados sin masa; en el de D₁ = 6, solo sextetes. *Código + argumento.*
+- **R2044.** Las familias 3³ son el trifundamental (3,3,3), nunca el 27 de E₆, así que no hay familias de trinificación en los puntos fijos. *Argumento físico.*
+
+**Siguiente:** escanear la quiralidad neta de θ²/θ⁴ en los huecos de antitriplete y, si no aparece, el truco del ℤ₂ izquierdo que vuelve quiral el sector ⅓ (front-b-44).
+
+**Registro:** R2040–R2045.
+
+## 18 de diciembre de 2026 (trigésima tercera entrada) · Frente A, partes 23 y 24: a nivel 1, el Modelo Estándar exacto con cargas enteras exige k_Y ≥ 17/3; el 5/3 sin GUT necesita nivel > 1
+
+**Qué salió.**
+- **R2060–R2061 (front-a-23).** k_Y = 2|φ_Y|² − 7/3 con φ_Y en una red par, así que k_Y ∈ {5/3, 17/3, 29/3, …}. 5/3 significa un bosón X sin masa, es decir SU(5) sin romper. El mínimo con el Modelo Estándar exacto y cargas enteras es 17/3 en los 13 modelos exactos. *Demostración + código.*
+- **R2062–R2063.** MODEL_B tiene exactamente 3 familias del Modelo Estándar, sin exóticos quirales, con cargas enteras y k_Y = 17/3. Pero los acoplamientos fallan: sin²θ_W(M_Z) = 0,114 con superpartners, frente a 0,231. *Motor exacto.*
+- **R2100–R2101 (front-a-24).** Teorema general a nivel 1, para todo modelo de red par autodual: k_Y ∈ 5/3 + 4ℕ, y el Modelo Estándar exacto necesita k_Y ≥ 17/3. Coincide con la condición 3k_Y + 3k₂ + 4k₃ ≡ 0 (mod 12) de Schellekens (Phys. Lett. B 237 (1990) 363). *Demostración + censo de E8; literatura.*
+- **R2102.** Comprobación del teorema: toda lectura con |φ_Y|² impar (k_Y = 11/3, 35/3, …) tiene estados sin color de carga ±½, todos dobletes de una SU(2) oculta. *Comprobado con código.*
+- **R2103–R2104.** El vector con las cargas del bosón X tiene norma 2/k. A nivel 1 es 2, una raíz; a nivel 6 es ⅓, la norma de las familias. Por eso a nivel 6 el 5/3 llega sin grupo GUT. *Comprobado con código.*
+- **R2106.** El nivel 1 tiene techo. *Argumento físico.*
+
+**Siguiente:** la rendija de 11/3, por si la SU(2) oculta confina los dobletes de carga ½ (front-a-26), y subir de nivel permutando los tres E8 (front-a-25).
+
+**Registro:** R2060–R2066, R2100–R2106.
+
+## 18 de diciembre de 2026 (trigésima segunda entrada) · Frente A, parte 22: ningún modelo del censo combina poca fuga de Y con un sector ⅓ cargado; regla de los tres tercios
+
+**Qué salió.**
+- **R1960–R1961.** Hay 99 filas del censo E con 3 familias en un factor grande y sector ⅓ cargado. En 21 de las 22 lecturas probadas, la única Y con 3 familias es Georgi–Glashow, que se atasca. La excepción tiene k_Y = 11/3 y no tiene ruptura D-plana. *Comprobado con código.*
+- **R1963–R1964, regla de los tres tercios.** La invariancia gauge de un cúbico pide ⅙+⅓+½ = 1 o 3×⅓ = 1. Todo cúbico está en W salvo el cubo de tres campos del plano ⅓ y (θ⁴)³. Así, el triple θ³θ⁴θ⁵ siempre da un Yukawa. *Prueba para los campos no torcidos; código para los torcidos.*
+- **R1965.** Dar vevs solo a los campos del tercio nunca produce una ruptura D-plana. *Comprobado con código.*
+
+**Registro:** R1960–R1966.
+
 ## 18 de diciembre de 2026 (trigésima primera entrada) · Frente B, parte 41: sin²θ_W = 3/8, B−L forzada y cargas enteras son teoremas para todo modelo «familias = puntos fijos» con el patrón 3×3×3; la red de carga es A₂(2)³
 
 **Qué salió.**

@@ -1,6 +1,28 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, trigésima primera entrada): el 3/8 no es casualidad, es un teorema
+## Lo último (18 de diciembre, trigésima cuarta entrada): los antiquarks solo pueden venir de un sitio
+
+En el Modelo Estándar cada familia tiene quarks (los tripletes de color) y antiquarks (los antitripletes) con quiralidades distintas. En nuestros modelos con color sobre las familias de los puntos fijos, esas familias salen siempre como quarks.
+
+**La razón exacta.** Los estados de la cuerda se agrupan según cuántas veces se ha aplicado el giro de orden 6, k = 0, 1, …, 5. Se ha visto que el grupo k lleva una «carga de color de orden 3» igual a k módulo 3. Los quarks de los puntos fijos están en k = 1. Los antiquarks necesitan la carga contraria, así que solo pueden estar en los grupos k = 2 o k = 4: el del tercio de vuelta. En los modelos probados ese grupo está vacío o tiene partículas exóticas. *Confianza: comprobado con código, más un argumento.*
+
+**Un límite.** Con 3 puntos fijos, como mucho dos de las tres «aristas» del cubo de cargas pueden llevar una fuerza como SU(3) o SU(2). Cada una consume parte de la simetría de orden 6, y no alcanza para tres.
+
+**Siguiente:** revisar ese grupo de estados en todos los modelos con color y, si hace falta, añadir el segundo giro que ya demostró que puede volverlo quiral.
+
+## 18 de diciembre (trigésima tercera entrada): el techo de las cuerdas de nivel 1
+
+En las cuerdas cada fuerza lleva un número entero, su «nivel». El enfoque clásico usa nivel 1. Se ha demostrado, para cualquier modelo de ese tipo, que si se pide el grupo exacto del Modelo Estándar y que toda partícula sin color tenga carga entera, el peso de la hipercarga solo puede ser 5/3, 17/3, 29/3… Va a saltos de 4 = 12/3. Y 5/3, el valor que encaja con las medidas, obliga a mantener la gran unificación sin romper. *Confianza: demostración general; coincide con una condición publicada por Schellekens en 1990.*
+
+Hay un modelo concreto con exactamente nuestras 3 familias, cargas enteras y peso 17/3. Pero con ese peso las intensidades de las fuerzas no cuadran.
+
+**El contraste con el otro frente.** En los modelos de las familias en los puntos fijos las fuerzas tienen nivel 6. Allí el objeto matemático que a nivel 1 es un bosón de gran unificación pasa a ser materia, y el 5/3 sale sin gran unificación. La conclusión es que, para tener el Modelo Estándar exacto con el ángulo de mezcla correcto, hace falta subir de nivel.
+
+## 18 de diciembre (trigésima segunda entrada): la regla de los tres tercios
+
+Una interacción entre tres partículas de la cuerda solo está permitida si sus «giros» suman una vuelta entera. Hay dos maneras: ½ + ⅓ + ⅙ = 3/6 + 2/6 + 1/6 = 1, o ⅓ + ⅓ + ⅓ = 1. La primera es la misma suma de la regla de las fracciones, y es la que permite las interacciones que dan masa a los quarks. *Confianza: demostrado para una clase de estados y comprobado con código para el resto.* Ningún modelo del censo combina las dos cosas que harían falta para llegar al Modelo Estándar por esta vía.
+
+## 18 de diciembre (trigésima primera entrada): el 3/8 no es casualidad, es un teorema
 
 Esta mañana vimos que el modelo de M24 da el ángulo de mezcla débil con el valor de la gran unificación, sin²θ_W = 3/8, sin tener ningún grupo de gran unificación. La pregunta era si era casualidad. **No lo es:** se ha demostrado para todo modelo en el que las familias son los 3 puntos fijos.
 

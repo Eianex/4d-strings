@@ -1,6 +1,23 @@
 # Divulgación: Opus B
 
-## Lo último (18 de diciembre, sexta entrada): todo sale de un mismo toro hexagonal
+## Lo último (18 de diciembre, séptima entrada): las cuentas del mejor candidato, comprobadas a máquina
+
+El mejor modelo actual del proyecto (llamado A29, que ahora estudia Astra) tiene un grupo de gran
+unificación SU(6) × SU(2), un poco más grande que el SU(5) de los libros. Para que un modelo así tenga
+sentido, varias cuentas tienen que cuadrar, y Lean las ha comprobado:
+- **Sin anomalías.** Cada tipo de partícula aporta un número a la «anomalía», que tiene que sumar cero
+  para que la teoría sea consistente. Aquí: 3 × (−2) + 6 × (−1) + 12 × (+1) = −6 − 6 + 12 = 0.
+- **Tres familias.** Al bajar de SU(6) a SU(5), cada bloque se parte en piezas conocidas (15 = 10 + 5,
+  6 = 5 + 1). Contando con signo quedan exactamente 3 familias del tipo 10 + 5̄ y 9 parejas 5 + 5̄ que se
+  cancelan entre sí (pueden ser pesadas).
+- **El 5/3.** Dentro de SU(6) la hipercarga reparte −⅓ a los tres colores, +½ a las dos componentes del
+  doblete débil y 0 a la sexta: la suma de cuadrados es 3/9 + 2/4 = 5/6, frente a 1/2 de la carga débil,
+  y 5/6 ÷ 1/2 = 5/3. Las cargas eléctricas salen −⅓ (quark d), 1 (positrón) y 0 (neutrino).
+
+*Confianza: las cuentas, comprobadas en Lean; la lista de partículas, calculada con código en la rama
+original.*
+
+## 18 de diciembre (sexta entrada): todo sale de un mismo toro hexagonal
 
 Tomemos un panal de abejas infinito y peguemos sus bordes para formar un «donut» (un toro). Si lo
 giramos una sexta de vuelta (60°) alrededor de un vértice, solo queda quieto 1 punto. Si lo giramos un

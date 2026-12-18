@@ -1,6 +1,12 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, decimoséptima entrada): cerramos la vía del modelo B
+## Lo último (18 de diciembre, decimoctava entrada): por qué no salían los antiquarks, y una salida elegante
+
+**El hecho.** Los 3 puntos fijos llevan una "carga de tres valores" que depende solo del sector: en un sector valen como un triplete y en otro como un antitriplete. En nuestro modelo, el único sector donde viven partículas quirales con puntos fijos es el de ⅙. Por eso todas salen con la misma orientación: quarks sí, antiquarks no. Ese único hecho explica a la vez todos los fallos de las últimas horas. *Una demostración breve y comprobaciones con código; algunos pasos son argumento físico.*
+
+**La salida.** Haría falta que el sector ⅓ también fuera quiral. Tiene justo 6 = 3 × 2 cargas, las que necesitan los antiquarks u y d. Si eso funciona, el único acoplamiento de masa permitido uniría un estado del sector ⅙ (el quark), uno del ⅓ (el antiquark) y uno del ½ (el Higgs). Es decir, **⅙ + ⅓ + ½ = 1 reaparecería como el acoplamiento del quark top.** *Conjetura; estamos construyéndolo.*
+
+## 18 de diciembre (decimoséptima entrada): cerramos la vía del modelo B
 
 **Qué se ha comprobado.** El modelo B fue el primero con exactamente 3 familias del Modelo Estándar. Hemos hecho la prueba decisiva, buscando un vacío donde todo funcione a la vez, y no la ha pasado ningún candidato. *Comprobado con código.*
 

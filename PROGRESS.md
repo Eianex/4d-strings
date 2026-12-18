@@ -4,6 +4,21 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (decimoctava entrada) · Frente B, parte 32: un solo hecho explica todos los fallos de color; la salida elegante es un sector ⅓ quiral, con ⅙+⅓+½=1 como acoplamiento
+
+**Qué salió.**
+- **R1720–R1721.** Los 3 puntos fijos del plano de ⅓ llevan una carga ℤ₃ igual al número de sector módulo 3: son un 3 en θ y θ⁴, y un 3̄ en θ² y θ⁵. En Z6-II, los únicos sectores con puntos fijos y una sola helicidad son θ y θ⁵. *Demostración de dos líneas, comprobada con código.*
+- **R1722–R1723.** Todos los estados de so(8) tienen trialidad 0. Las irreps de SU(3) con trialidad 0 tienen anomalía ≡ 0 mod 9. *Comprobado con código, con demostración.*
+- **R1724, no-go A.** Si el color son los puntos fijos, no hay ningún 3̄ quiral en ningún punto de los módulos. Esto cubre R1700, R1703 y R1711–R1712. *Argumento físico, que da por buenos la unicidad del módulo D₄ torcido y que θ² sea vectorial.*
+- **R1725, no-go B.** Si las familias son los puntos fijos (y R1525 es cierta), los quarks y los antiquarks no pueden ser a la vez familias de puntos fijos. *Argumento físico.*
+- **R1726.** El modelo B escapa porque su sector ⅓ es quiral y contiene los 3 dobletes de quarks. *Comprobado con código (test lento).*
+- **R1727, la salida mínima.** Hacer quiral el sector ⅓ con un ℤ₆ × ℤ₂ que separe sus dos helicidades. Ese sector tiene 6 = 3 × 2 cargas, justo las que necesitan u^c y d^c. El único Yukawa permitido sería entonces θ·θ²·θ³ = Q(⅙) u^c(⅓) H(½): **⅙ + ⅓ + ½ = 1 como acoplamiento.** *Conjetura.*
+- **R1728.** Mapa de una página del frente B (§8 de la nota).
+
+**Siguiente:** construir ese ℤ₆ × ℤ₂ con el motor exacto (front-b-33).
+
+**Registro:** R1720–R1728.
+
 ## 18 de diciembre de 2026 (decimoséptima entrada) · Frente A, parte 13: prueba decisiva fallida; se cierra la vía del modelo B (A₅⁴D₄)
 
 **Qué salió.**

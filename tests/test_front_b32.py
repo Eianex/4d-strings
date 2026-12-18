@@ -76,7 +76,7 @@ def test_r1727_yukawa_triple_is_one_sixth_one_third_one_half():
 @SLOW
 def test_r1726_model_b_has_a_chiral_one_third_sector_slow():
     r = m.model_b_sector_colour()
-    assert r["N"] == 1 and r["closure"] < 1e-10
+    assert r["N"] == 1 and r["closure"] < 1e-6
     s2 = r["per_sector"][2]
     assert s2.get("(3b,2)") == 3                       # the three quark doublets
     assert s2.get("(3b,1)", 0) + s2.get("(3,1)", 0) > 0

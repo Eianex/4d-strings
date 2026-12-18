@@ -384,6 +384,10 @@ class Orbifold:
         self.gram_l, self.gram_r = sp.Matrix(gram_l), sp.Matrix(gram_r)
         self.A = sp.Matrix(action)
         self.h = [Fr(x) for x in h]
+        # Optional lift characters (front_a29, R2242): {d: dual coordinates z_j in {0, 1/2} on the
+        # basis of the g^d-invariant lattice}, the eigenvalue (-1)^(2 z . y) of the lifted g^d on
+        # the lattice states e^p (p = y . basis) when the lift is not trivial there. Empty: none.
+        self.lift_z: dict[int, list[Fr]] = {}
         self.phiL = [Fr(x) for x in left_angles]
         self.phiR = [Fr(x) for x in right_angles]
         self.v = [Fr(x) for x in v]
@@ -418,6 +422,8 @@ class Orbifold:
         lat, D = self.lats[d], self._D[d]
         y = lat.coords([b * x for x in self.h])
         z = [sum(y[i] * int(lat.G[i, j]) for i in range(lat.r)) for j in range(lat.r)]
+        if d in self.lift_z:
+            z = [x + s for x, s in zip(z, self.lift_z[d], strict=True)]
         assert all((x * D).denominator == 1 for x in z)
         nu = [int(x * D) for x in z]
         bl = [b * p for p in self.phiL if (b * p) % 1]

@@ -1,6 +1,25 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, vigésima octava entrada): el ángulo de mezcla débil sale con el valor de la gran unificación, sin gran unificación
+## Lo último (18 de diciembre, vigésima novena entrada): aparece el color, y con él los dobletes de quarks
+
+Esta mañana teníamos familias en los puntos fijos que sentían una fuerza como la débil, pero ninguna sentía el color, la SU(3) de la fuerza fuerte. Sin color no hay quarks.
+
+**Lo nuevo.** En otra de las redes emparentadas con la «locura lunar», ligada al grupo de simetría 3.S6, ha salido un modelo consistente en el que actúan sobre las familias dos fuerzas SU(3). Es estable, no tiene anomalías y tiene una supersimetría. Si una SU(3) es el color y la débil SU(2) vive dentro de la otra, cada familia contiene:
+- un **doblete de quarks (3,2)**, la partícula que siente a la vez la fuerza fuerte y la débil, con hipercarga exactamente 1/6, como en el Modelo Estándar;
+- un quark sin carga débil, con carga eléctrica −⅓ como el quark d.
+
+*Confianza: comprobado con código.*
+
+**Un límite general.** Las 27 cargas de cada familia se ordenan como un cubo de 3 × 3 × 3. Se ha demostrado que cualquier fuerza que actúe sobre las familias tiene que actuar sobre una sola «arista» del cubo. Por eso el grupo más grande posible son tres SU(3), una por arista: justo el modelo de «trinificación», en el que el color, la izquierda y la derecha tienen cada uno su SU(3). Este modelo ya tiene dos de las tres.
+
+**Lo que falta.**
+- La tercera arista no tiene todavía fuerza no abeliana.
+- El quark sin carga débil sale con la quiralidad contraria a la del Modelo Estándar.
+- Hay unas partículas exóticas de color, de 10 componentes, que habría que quitar.
+
+Buscamos ahora un elemento de la misma simetría que dé las tres SU(3) a la vez.
+
+## 18 de diciembre (vigésima octava entrada): el ángulo de mezcla débil sale con el valor de la gran unificación, sin gran unificación
 
 En el Modelo Estándar, la fuerza electromagnética es una mezcla de la débil SU(2) y de la hipercarga U(1). La proporción de la mezcla la fija el ángulo de Weinberg θ_W. A la energía del bosón Z se mide sin²θ_W ≈ 0,231. Las teorías de gran unificación, como SU(5), predicen que a energías enormes vale exactamente 3/8 = 0,375. Al bajar en energía, ese valor evoluciona hacia el medido. Es uno de los argumentos clásicos a favor de la gran unificación.
 

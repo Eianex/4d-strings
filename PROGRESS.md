@@ -4,6 +4,20 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (vigésima novena entrada) · Frente B, parte 39: aparece el color sobre las familias de los puntos fijos; en N(D4⁶) cada familia es (3,2)+(3,1), y el grupo máximo posible es SU(3)³
+
+**Qué salió.**
+- **R1980, regla de las líneas.** Las 27 cargas familiares tienen 1296 simetrías, y solo 9 son reflexiones, todas dentro de una línea. Por eso toda raíz que actúa sobre las familias tiene c² = ⅓ y mueve una sola línea. El grupo gauge cabe siempre dentro de SU(3)³, y SU(n ≥ 4) sobre una línea es imposible. *Demostración en papel + código.*
+- **R1981–R1982.** Una SU(3) de índice 6 solo puede venir de tres sitios: un 6-ciclo de bloques A2, un 3-ciclo de E6 o A5 con el giro del diagrama, o un 2-ciclo de bloques D4 con trialidad. De esas fuentes, solo N(D4⁶) da D₁ = 3 con H1 (12 planos). *Comprobado con código; la tabla de índices de Kac está citada de memoria.*
+- **R1983–R1984.** En N(D4⁶), el elemento ω·(2 3)(4 5) del grupo umbral 3.S6 da un modelo Z6-II con N = 1, sin taquiones y sin anomalías. Su grupo es SU(3)×SU(3)×U(1)² y las familias son (3,3), en los 8 cosetos quirales. El sector ℤ₂ cancela la anomalía cúbica con (10̄ − 8 + 1) por SU(3). *Comprobado con el motor exacto.*
+- **R1985.** Hay una sola hipercarga posible. Con ella aparecen Q = (3,2) con Y = 1/6, un quark de tipo d zurdo de carga −⅓, un e^c, un cuadruplete débil y un 10̄ de color. No hay anomalías y las cargas van en tercios: parece un modelo 3-3-1. *Comprobado con código.*
+- **R1986.** Las raíces con c² = 1 nunca sobreviven. *Demostración en papel + código.*
+- **R1987, síntesis.** El color existe en la imagen «familias = puntos fijos». Faltan tres cosas: una SU(2) en la tercera línea, la quiralidad correcta del (3,1) y quitar el 10̄ exótico. *Argumento físico.*
+
+**Siguiente:** combinar el color (2-ciclo con trialidad) con una SU(2) en otra línea dentro de 3.S6 (front-b-42).
+
+**Registro:** R1980–R1987.
+
 ## 18 de diciembre de 2026 (vigésima octava entrada) · Frente B, parte 40: el modelo de M24 da la mitad leptónica de la trinificación, con sin²θ_W = 3/8 sin grupo de gran unificación y sin cargas fraccionarias
 
 **Qué salió.**

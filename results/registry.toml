@@ -11941,7 +11941,9 @@ title = "Front B-28 idea: the 3 of H as colour. At P* the fixed points are a tri
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "conjecture"
-state = "active"
+state = "superseded"
+superseded_by = "R1707"
+reason = "front-b-30: the theta^2 antitriplets are vector-like (R1700), the su(3)_F anomaly cancels 27 x 3 against an untwisted 10bar (R1703), no weak su(2) or linear hypercharge (R1704-R1705); verdict in R1707"
 date = "2026-12-18"
 depends_on = ["R1285", "R1480", "R1482"]
 assumptions = ["only the conjugation of the theta^2 Heisenberg representation is computed"]
@@ -12004,3 +12006,98 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R1450", "R1451", "R1452", "R1453", "R1441", "R1505", "R1401"]
 evidence = ["tests/test_front_b25.py::test_r1454_a1_plus_six_glues_only_to_a1_a5", "notes/front-b-25.md"]
+
+[[result]]
+id = "R1700"
+title = "Front B-30 (antiquark half of R1486 refuted): from the exact engine (front_a3.Orbifold, chiral Leech model; the theta and theta^2 sectors do not depend on the B^4 moduli) the theta^2 sector has 6 I-charges, each with BOTH helicities and multiplicity 3 (the H Heisenberg factor, conjugate pairing -B: su(3)_F antitriplets), with the same p_L^2 = 1/3, i.e. the same left-moving state. So theta^2/theta^4 give 6 Dirac pairs (3bar, q) + (3, -q), vector-like under the whole gauge group. The theta sector gives 27 charges, one helicity, multiplicity 3: 27 chiral triplets"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1450", "R1480", "R1482"]
+assumptions = ["gauge charges act on the left-moving part only (standard)"]
+evidence = ["tests/test_front_b30.py::test_r1700_theta2_sector_is_vectorlike", "notes/front-b-30.md"]
+
+[[result]]
+id = "R1701"
+title = "Front B-30: at P* the only untwisted su(3)_F-charged weight-one states are the 28 of D4_F; theta (physical lift) has order 3 on them with eigenspaces e(0) = 8 (gauge bosons), e(1/3) and e(2/3) of dimension 10, quadratic Casimir 2 x adjoint, cubic trace -27 and +27 times that of a Pauli triplet: 10 and 10bar. Both Pauli triplets of su(3)_F (rho(J_c) proportional to the Heisenberg matrix W_c, commutator omega^(-+B)) exist (bracket residual 1e-16) and are 3 and 3bar. The left-handed untwisted su(3)_F matter is one 10-type multiplet"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1482"]
+evidence = ["tests/test_front_b30.py::test_r1701_untwisted_28_is_8_10_10bar", "tests/test_front_b30.py::test_r1701_pauli_triplets_and_cubic_index", "notes/front-b-30.md"]
+
+[[result]]
+id = "R1702"
+title = "Front B-30: theta^3 sector at P*: the momenta x + 3h, x in (M^{theta^3})* (rank 16) orthogonal to the right plane R (lattice rank 14), with norm <= 1 are 247 (246 of norm 1, one zero); all have zero D4_F component, so the theta^3 sector is an su(3)_F singlet at P* (on the sub-ball the old fixed D4 gave 8v + 8s + 8c, R1475)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1475", "R1482"]
+assumptions = ["massless theta^3 states need zero right lattice momentum (the right twisted ground state already has (q + 3v)^2 = 1/2)"]
+evidence = ["tests/test_front_b30.py::test_r1702_theta3_at_pstar_is_su3f_singlet", "notes/front-b-30.md"]
+
+[[result]]
+id = "R1703"
+title = "Front B-30 (cubic anomaly of colour = fixed points): summed over all sectors the su(3)_F^3 anomaly is 27 A(3) [theta] + A(10-type) [untwisted] + 0 [theta^2/theta^4, vector-like] + 0 [theta^3, singlets] = 27 - 27 = 0 when the theta triplet and the untwisted 10 have opposite orientation (54 otherwise, excluded by modular invariance). The chiral su(3)_F content is 27 x 3 + 10bar: chiral, but with no chiral antitriplet"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1700", "R1701", "R1702"]
+assumptions = ["the relative orientation of the theta-sector triplet and the untwisted 10 (one twisted-module sign) is fixed by anomaly cancellation, which modular invariance guarantees (Schellekens-Warner 1986-87); it is not computed independently"]
+evidence = ["tests/test_front_b30.py::test_r1703_su3f_anomaly_cancels_27_against_10bar", "notes/front-b-30.md"]
+
+[[result]]
+id = "R1704"
+title = "Front B-30 (weak group): a current that commutes with su(3)_F and acts on massless theta states must have family class 0; at P* the class-0 algebra is abelian, so no weak group there. On the locus B^2 (D4_F massless) a seeded scan of 55 points (1-3 extra class-0 orbits) keeps su(3)_F everywhere and often adds a class-0 su(3)_W: e.g. at V_W the gauge algebra is su(3)_F + su(3)_W + u(1)^6 (dim 22), su(3)_W with the six su(3)_B sub-ball weights; the theta sector is then 3 x (3, 3) + 18 x (3, 1) and theta^2 is su(3)_W-singlet. No isolated class-0 su(2) with non-zero I-weight in the sample (always full hexagons); all class-0 weights are sub-ball weights"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1482", "R1483", "R1703"]
+assumptions = ["the commutation argument uses the twisted-module form X (x) sigma_c of R1480", "the scan is a sample of B^2 (scan_su3f_locus seed 1 with 25 points and up to 2 extra orbits, seed 7 with 30 points and up to 3; the slow test reruns 8) with class-0 roots of the majorant window 6; the 1/6 and 1/2 planes stay at W_R"]
+evidence = ["tests/test_front_b30.py::test_r1704_locus_point_has_su3w_and_three_33", "tests/test_front_b30.py::test_r1704_scan_su3f_locus_slow", "notes/front-b-30.md"]
+slow_evidence = ["tests/test_front_b30.py::test_r1704_scan_su3f_locus_slow"]
+
+[[result]]
+id = "R1705"
+title = "Front B-30 (hypercharge): with su(2)_L generated by any root w of su(3)_W (doublets: the 3 symmetric pairs (q, q + w) inside the three (3, 3)), no linear function of the six I-charges gives Y.w = 0, Y = 1/6 on the 3 doublets and Y = -2/3 (x3), 1/3 (x3) on the 6 theta^2 antitriplets: 0 solutions out of 120 systems. Class-0 currents of zero I-weight act trivially on twisted states, so no other U(1) can help there. No k_Y arises"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1700", "R1704"]
+assumptions = ["the quark doublets are taken in the theta sector and the antiquarks in theta^2 (the only su(3)_F antitriplets)"]
+evidence = ["tests/test_front_b30.py::test_r1705_no_linear_hypercharge", "notes/front-b-30.md"]
+
+[[result]]
+id = "R1706"
+title = "Front B-30 (where the families could be): the 27 theta charges are exactly the product of 3 values on each of the three planes of I = A2(2)^3 (engine coordinates), 27 = 3 x 3 x 3. With colour on the fixed points, the su(3)_W of the locus groups 9 of them into 3 copies of (3, 3): three 'families' of (3_colour, 3_W), the remaining 18 states are (3, 1). The multiplicity D_1 = 3 is used up by colour; the theta^2 sector (6 = 3 x 2 antitriplets) is vector-like"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1700", "R1704"]
+evidence = ["tests/test_front_b30.py::test_r1706_family_structure", "tests/test_front_b30.py::test_r1704_locus_point_has_su3w_and_three_33", "notes/front-b-30.md"]
+
+[[result]]
+id = "R1707"
+title = "Front B-30 verdict on R1486: '3 fixed points = colour' is a consistent, chiral colour (anomaly-free through the elegant 27 x 3 + 10bar, 27 = A(10)) and on the locus B^2 it comes with a class-0 su(3)_W and exactly three (3, 3) multiplets, a 3-3-1-like pattern. But the Standard Model is not contained at any computed point: the antitriplets of theta^2 are vector-like (R1700), the chiral anti-colour is a single exotic 10bar, no isolated weak su(2) appears, and no linear hypercharge fits (R1705). It refines R1285 (antitriplets exist but are not chiral) and agrees with front-a-9/12 (the exact 3 cannot carry both families and Standard-Model colour). Dead end as a direct SM; open as a 3-3-1 lead needing chiral antiquarks from elsewhere"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1285", "R1700", "R1701", "R1702", "R1703", "R1704", "R1705", "R1706"]
+assumptions = ["the anomaly sign as in R1703; sample of B^2 as in R1704"]
+evidence = ["notes/front-b-30.md"]

@@ -4,6 +4,24 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (vigésima tercera entrada) · Frente A, parte 18: la lectura SU(6) de E8³(a) tampoco llega al Modelo Estándar; nace un filtro de dos condiciones
+
+**Qué salió.**
+- **R1820.** N(E8³)/a (front-a-15) y E8³(a) (front-a-16) son el mismo modelo, con dos formas distintas de meter el Modelo Estándar. En la trinificación el color vive en el bloque 3A2. En la lectura SU(6) color e isospín débil van dentro de SU(6), con 6 = (3,1)+(1,2)+(1,1). *Comprobado con código.*
+- **R1822.** Solo tres hipercargas dan 3 familias sin exóticos quirales: Georgi–Glashow (k_Y = 5/3) y dos «flipped» (k_Y = 8/3). *Comprobado con código.*
+- **R1823.** Georgi–Glashow muere: no hay ningún singlete sin masa que rompa SU(5). Es el conocido «sin adjunto a nivel 1». *Código + literatura.*
+- **R1824–R1825.** La lectura flipped deja 52 estados sin color de carga ±½ (vectoriales). Tiene una ruptura D-plana, pero el invariante que la produce, 15·20·6, es un término cúbico del superpotencial, así que sus propias F-términos la levantan. A orden cúbico no hay solución. *Comprobado con código.*
+- **R1826, lema general.** Una vev que conserva H es D-plana solo si 0 es combinación no negativa de las cargas de los singletes de H disponibles. R1553 era el caso de una dimensión. *Código + literatura.*
+- **R1827.** El Yukawa del quark up tiene estructura ε_ijk h^k, que da masas (m, m, 0) para cualquier Higgs. *Comprobado con código.*
+- **R1828.** Con superpartners, k_Y = 8/3 sí cabe en el corrimiento a un lazo (cota ≤ 5,56); sin ellos no (≤ 1,56). *Comprobado con código.*
+- **R1829, veredicto.** Las tres lecturas de E8³(a) fallan en el mismo paso: romper hacia el Modelo Estándar. *Argumento físico.*
+
+**Lección.** Antes de ajustar hipercargas hay que pedir al espectro completo dos cosas. Primera: cargas de los dos signos para cada dirección que se rompe. Segunda: que el invariante de ruptura no sea él mismo un término del superpotencial.
+
+**Siguiente:** aplicar ese filtro a E8³(b), a los modelos SO(10) y E6 con 3 familias y a D10E7²(a) (front-a-20).
+
+**Registro:** R1820–R1829.
+
 ## 18 de diciembre de 2026 (vigésima segunda entrada) · Frente B, partes 29, 35 y 36: ya es un teorema general que, con 3 puntos fijos, «familias = puntos fijos» ⇔ Z6-II (½+⅓+⅙=1) ⇔ plano del espacio-tiempo sin raíces
 
 **Qué salió.**

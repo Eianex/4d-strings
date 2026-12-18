@@ -1,6 +1,18 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, vigésima segunda entrada): las familias en los puntos fijos piden una red sin raíces, y ya está demostrado
+## Lo último (18 de diciembre, vigésima tercera entrada): la gran unificación tampoco salva a E8³(a)
+
+El modelo E8³(a) tiene 3 familias, pero no conseguía la fuerza débil del Modelo Estándar. Probamos otra forma de leerlo. Dentro de él hay un grupo SU(6) que contiene SU(5), el grupo de la «gran unificación» de Georgi y Glashow (1974): en él los quarks y los leptones de una familia caben en solo dos bloques, un 10 y un 5̄. Además, con esta lectura el número de las intensidades de las fuerzas sale k_Y = 5/3, justo el valor clásico.
+
+**Por qué falla.** Para pasar de SU(5) al Modelo Estándar hace falta una partícula muy concreta (un «adjunto», de 24 componentes) que tome un valor en el vacío. En estas cuerdas ese campo no existe; es un hecho conocido de los modelos «de nivel 1». Hay una variante, la SU(5) «flipped» (k_Y = 8/3 = 2,67). Esa sí tiene un camino, pero el mismo término que lo abriría está en la energía del modelo y lo vuelve a cerrar. Es como intentar abrir una puerta empujando el propio pomo. *Confianza: comprobado con código, más resultados conocidos de la literatura.*
+
+**Lo que aprendimos.** Todas las formas de leer E8³(a) fallan en el mismo paso. De ahí salen dos condiciones que un modelo tiene que cumplir antes de ilusionarse con él:
+1. Para cada dirección que hay que romper, el modelo necesita partículas con cargas de los dos signos, para poder equilibrarlas.
+2. La combinación que rompe no puede ser ella misma un término de la energía.
+
+Ahora aplicamos ese filtro de una vez a los otros candidatos.
+
+## 18 de diciembre (vigésima segunda entrada): las familias en los puntos fijos piden una red sin raíces, y ya está demostrado
 
 En nuestra construcción hay un plano interno girado un tercio de vuelta (120°). Ese giro deja **3 puntos fijos**, como el centro de un triángulo y sus dos «gemelos» en un mosaico de triángulos. La idea que perseguimos es que **las 3 familias de materia** (electrón, muon y tau con sus quarks) **sean esos 3 puntos**.
 

@@ -11096,6 +11096,7 @@ date = "2026-12-17"
 depends_on = ["R1423", "R1435", "R1436", "R1426"]
 assumptions = ["based on two Z6-I classes in one lattice; whether some Z6-I model has D_1 = 3 exactly (det I = 432) is open; 'physically needed' is read as consistency + chirality + 3 | D_1, the criteria of the earlier fronts"]
 evidence = ["notes/front-b-19.md"]
+
 [[result]]
 id = "R1360"
 title = "Front B-21: theta factorises into three commuting automorphisms of Gamma, theta = g_L r r_rest (6A on the Leech coordinates only; the Coxeter rotation of the A2 summand of N only, the 1/3-plane; the W(D4) element on the D4 summand only). On L_omega, r = (1 on L_L, omega on L_R) is an order-3 element of the Leech stabilizer acting on F_3^2 as an X-fixing transvection, and g_L gives the inverse transvection. The 144 internal elements of R1350 are g_L^c times a kernel acting trivially on F_3^2: their determinants on the zeta6- and omega-blocks of 6A on Leech are both +-omega^c and trivial on the -1 and fixed blocks. Since theta is gauged, the internal Z3 acts on physical couplings as r^-c r_rest^-c (times the kernel)"
@@ -11250,6 +11251,7 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1441", "R1442", "R1443", "R1444", "R1401", "R1505", "R1421"]
 evidence = ["notes/front-b-22.md"]
+
 [[result]]
 id = "R1370"
 title = "Front B-23 (Q1): the 8 order-3 elements of the 48-element kernel of Stab(Leech) (internal, trivial on F_3^2) come in 4 inverse pairs; each fixes a rank-6 lattice F_k of det 432 and signature (4, 2) containing L_R (a complex 2-dim sub-ball through the Leech point). In the window (majorant <= 20) its cusps are 6 of type det 3 with 72 roots (E6, family-blind) and 12 of type det 27 with 18 roots on the family lines X (9) and Z/other (3). At every det-27 cusp I of F_k: k fixes I pointwise, K = I^perp/I is exactly A2 ⊕ A2 ⊕ A2 with theta = omega on each copy, k permutes the three copies cyclically (fixing the diagonal A2), and <I, L_omega> = 2Z"
@@ -11352,7 +11354,9 @@ title = "Vacua of model B with full D-flatness (MILP: diagonal D-terms with the 
 owner = "opus-5.5-high"
 claim_issue = 605
 status = "numerical"
-state = "active"
+state = "superseded"
+superseded_by = "R1184"
+reason = "the family counting treated every state in the support of a massless combination as an independent light field; in V* (= V_B) the three sector-4 d^c of the (3,3,3) pattern share one massless combination, so the down Yukawa has rank 1 (R1184); the down-family counts of the scan (35 / 10 / 8) used the same shortcut and are not reliable. The 327 flat vacua, V*'s properties, the up (3,6,6) and lepton (5,5,5) / (8,8,8) orders stand (restated in R1184)"
 date = "2026-12-18"
 depends_on = ["R1160", "R1162", "R1170"]
 assumptions = ["the R rule of R1160", "stringent flatness weight by weight; vertex directions from random objectives, not all of them", "generic coefficients; light fields = support of the generic massless combinations (Dulmage-Mendelsohn); effects of integrating out heavy fields, Kahler and SUSY-breaking terms ignored", "one SU(3) x SU(2) component per class; the physical Higgs is a combination of light doublets (not computed)"]
@@ -11371,6 +11375,7 @@ depends_on = ["R1160", "R1171"]
 assumptions = ["the R rule of R1160", "light fields as in R1171"]
 evidence = ["tests/test_front_a10.py::test_r1172_down_yukawas_discrete_obstruction", "notes/front-a-10.md"]
 slow_evidence = ["tests/test_front_a10.py::test_r1172_down_yukawas_discrete_obstruction"]
+survives = [{ id = "R1171", why = "uses only the obstruction classes of vacuum A and lattice solvability, not the family counting that fell in R1171", evidence = "tests/test_front_a10.py::test_r1172_down_yukawas_discrete_obstruction" }]
 
 [[result]]
 id = "R1173"
@@ -11397,6 +11402,7 @@ depends_on = ["R1171", "R1153", "R1165"]
 assumptions = ["one loop; Kaplunovsky string scale (arXiv:hep-th/9205070); thresholds and two loops inside |delta| <= 1 in alpha^-1; alpha_string <= 1/4", "each extra copy has its own mass in the stated window; masses of the massless states come from SUSY or R breaking (not computed)", "light content of V* at all orders with generic coefficients (R1171)"]
 evidence = ["tests/test_front_a10.py::test_r1174_running_with_the_real_light_content", "tests/test_front_a10.py::test_r1174_light_content", "notes/front-a-10.md"]
 slow_evidence = ["tests/test_front_a10.py::test_r1174_light_content"]
+survives = [{ id = "R1171", why = "the light content is counted by generic ranks of the mass matrices (extras_menu), not by the support shortcut that fell in R1171; V* itself stands (R1184)", evidence = "tests/test_front_a11.py::test_r1181_protection" }]
 
 [[result]]
 id = "R1175"
@@ -11410,6 +11416,7 @@ depends_on = ["R1160", "R1171"]
 assumptions = ["the R rule of R1160", "generic rank (structural), one SU(3) x SU(2) component"]
 evidence = ["tests/test_front_a10.py::test_r1175_r_protection", "scripts/front_a10_scan.py", "notes/front-a-10.md"]
 slow_evidence = ["tests/test_front_a10.py::test_r1175_r_protection"]
+survives = [{ id = "R1171", why = "the R protection is a rank statement on the u-type and (3,2,1/6) mass matrices, unaffected by the family counting that fell in R1171", evidence = "tests/test_front_a11.py::test_r1181_protection" }]
 
 [[result]]
 id = "R1176"
@@ -11663,3 +11670,91 @@ date = "2026-12-18"
 depends_on = ["R1460", "R1461", "R1462", "R1463", "R1464", "R1465"]
 assumptions = ["physical argument resting on the code-checked group theory of R1462-R1464"]
 evidence = ["tests/test_front_b26.py::test_r1464_overlap_catalogue_and_data", "notes/front-b-26.md"]
+[[result]]
+id = "R1180"
+title = "Discrete R anomalies of model B: with the rho phases of R1160 (chiral fermions at boson phase - 1/3, gauginos at +1/3), A_G = sum q 2T(r) = 0 mod 3 for all six non-abelian factors (SU(3)_c, SU(2)_L, hidden SU(6), SU(3)_b3, SU(3)_b4, SU(3)_D4): the Z3 R symmetry is anomaly-free. Controls: phases without the ground-state term are not in thirds; moving theta by one unit breaks SU(3)_c, SU(2)_L, SU(3)_D4. Power: of the 729 CPT-consistent shifts (thirds) of the twisted ground phases of sectors 2/4/5, 81 keep every A_G (1/9); the 2/9 <-> 8/9 exchange in sectors 2 and 4 alone fails, the same exchange in sectors 2, 4 and 5 together passes (a blind direction, not a torsion: it adds -a k^2 / 3 in classes 1, 2)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1160", "R1173"]
+assumptions = ["the fermion R charge is the boson phase minus the theta phase 1/3 (superpotential phase 2/3 = 2 theta); gauginos at +1/3", "anomaly freedom (or universal Green-Schwarz) of a discrete symmetry of the string (Ibanez-Ross; arXiv:0805.0207)", "the abelian (hypercharge, U(1)) R anomalies are not used: they are not robust for discrete symmetries"]
+evidence = ["tests/test_front_a11.py::test_r1180_anomaly_power", "tests/test_front_a11.py::test_r1180_r_anomalies", "notes/front-a-11.md"]
+slow_evidence = ["tests/test_front_a11.py::test_r1180_r_anomalies"]
+
+[[result]]
+id = "R1181"
+title = "What protects the light vector-like pairs of V_B (= V* of R1171) and what lifts them: ranks (supersymmetric / without the R rule / with one unit of <W>, Giudice-Masiero Kaehler terms with integer vev powers of any sign) u-type 7x4 (0, 3, 4), (3,2,1/6) 4x1 (0, 1, 1), d-type 17x14 (6, 13, 14), e-type 14x11 (3, 4, 8), doublets 10x7 (2, 4, 4). Every R-forbidden mass term has R phase 0, so one unit of <W> lifts all u, Q and d pairs, 5 of 8 e pairs and 2 of 5 doublet pairs, at m_3/2 eps^n. The remaining 3 e and 3 doublet pairs are chiral under two extra unbroken U(1)s (the six sector-5 doublets, where the leptons sit, carry U(1)' charges; every Dbar is neutral). No meson of either hidden SU(3) gives a u-type or (3,2,1/6) mass term at any order. With all 75 neutral singlets the lattice allows every u-type mass: the protection is a property of the flat vacua (R1175), not of the model"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1160", "R1175", "R1184"]
+assumptions = ["generic coefficients; one SU(3) x SU(2) component per class", "R breaking only through <W> (Kaehler terms R-neutral, superpotential terms with W0 insertions); SUSY-breaking soft terms not modelled beyond m_3/2"]
+evidence = ["tests/test_front_a11.py::test_lattice_orders_l1_minimum_matches_brute_force", "tests/test_front_a11.py::test_r1181_protection", "notes/front-a-11.md"]
+slow_evidence = ["tests/test_front_a11.py::test_r1181_protection"]
+
+[[result]]
+id = "R1182"
+title = "Hidden sector of V_B: SU(3)_b3 with N_f = 3 flavours (3 with Y = -1/3, 3bar with Y = +1/3; b0 = 6, N_f = N_c: quantum-modified moduli space, meson vevs ~ Lambda^2 with <W> = 0) and the SU(3) left from SU(6) with N_f = 6 (Y = -1/3, 2/3 and conjugates; b0 = 3, inside the conformal window, no condensate while massless). Every hidden quark has fractional charge and is R-protected (lifted by one unit of <W>). Lambda = M_s exp(-2 pi alpha^-1 / b0): Lambda_b3 ~ 1e6-1e8 GeV at alpha^-1 = 20-25 and 1.4e16 GeV only at alpha^-1 = 4; every condensate-induced mass (Lambda_b3^2 / M_s, or pure SU(3) gaugino Lambda^3 / M_s^2) stays below about 2e14 GeV even there"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1181"]
+assumptions = ["one-loop scales, level-1 hidden factors with alpha_hidden = alpha_string at M_s = 5.27e17 g GeV (arXiv:hep-th/9205070)", "SQCD dynamics from Seiberg (arXiv:hep-th/9402044, hep-th/9411149)"]
+evidence = ["tests/test_front_a11.py::test_su3_flavour_count", "tests/test_front_a11.py::test_r1182_hidden_scales", "tests/test_front_a11.py::test_r1182_hidden_content", "notes/front-a-11.md"]
+slow_evidence = ["tests/test_front_a11.py::test_r1182_hidden_content"]
+
+[[result]]
+id = "R1183"
+title = "The R-breaking scale of V_B goes with the gravitino mass, and then k_Y = 3 does not fit. In a Minkowski vacuum |<W>| = m_3/2 M_P^2, so every R-protected mass (Giudice-Masiero or W0 / condensate insertion) is at most about (M_P / M_s)^2 m_3/2 < 50 m_3/2; mesons cannot lift the u and Q pairs (R1181). One-loop fit with the V_B pairs split by mechanism (R: 4 u, 1 Q, 8 d, 5 e, 1 doublet; U(1)': 3 e, 3 doublets; hidden: 27): with superpartners at 2 TeV k_Y = 3 needs the R-lifted pairs near the string scale (no fit at 1e15 or 1e16 GeV, a fit at 1e17 with alpha^-1 = 4-8); with R-lifted masses <= 50 m_3/2 and m_susy = m_3/2 (or <= 5000 m_susy) no fit at any SUSY scale from 2 TeV to 1e15 GeV. k_Y = 3 is in serious trouble in V_B; it needs superpartners (a cost) and even then fails"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1174", "R1181", "R1182"]
+assumptions = ["one-loop running with |d_a| <= 1 and alpha_string <= 1/4 (core_sixtyfour); extras below m_susy treated as full chiral pairs", "gravity-mediated soft masses ~ m_3/2 (anomaly-mediated: m_3/2 / 100 tested as the most favourable case)", "no R-breaking mechanism other than <W>, gaugino or meson condensates; vacua other than V_B not covered"]
+evidence = ["tests/test_front_a11.py::test_r1183_gravitino_requirement", "tests/test_front_a11.py::test_r1183_running_with_r_breaking_tied_to_susy_breaking", "notes/front-a-11.md"]
+
+[[result]]
+id = "R1184"
+title = "Correction to R1171: in V* (= V_B) the three sector-4 d^c of the down pattern (271, 283, 290) and 286 have supersymmetric masses of rank 3 with 231, 253, 255, so only one combination is light; with the genuinely light fields (null spaces of the full mass matrices, random O(1) coefficients, fixed seed) the down Yukawa has rank <= 1 for every one of the 10 H_d candidates: one down family at cubic order, two massless at all orders. Restated and kept from R1171: the 327 F-flat vacua, V*'s properties (off-diagonal safe, F-flat only with the R rule, SU(6) -> SU(3), rank 12), up (3,6,6) with H_u from sector 4 or (5,5,5) from sector 2, leptons (5,5,5) or (8,8,8)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1160", "R1162", "R1170"]
+assumptions = ["generic coefficients (random O(1), fixed seed; orders read as log_eps of singular values, eps = 0.1)", "one SU(3) x SU(2) component per class; Kaehler and SUSY-breaking terms ignored in the R-symmetric statement"]
+evidence = ["tests/test_front_a10.py::test_r1171_best_vacuum", "tests/test_front_a11.py::test_r1184_down_yukawa_rank_one", "scripts/front_a10_scan.py", "notes/front-a-11.md"]
+slow_evidence = ["tests/test_front_a10.py::test_r1171_best_vacuum", "tests/test_front_a11.py::test_r1184_down_yukawa_rank_one"]
+
+[[result]]
+id = "R1185"
+title = "The physical Higgs of V_B after R breaking by one unit of <W>: mu-matrix pairs (294, 94) at eps M_s and (417, 287) at eps^6 M_s (supersymmetric), (203, 189) at m_3/2 and the lightest, H_d = the untwisted doublet 4 with H_u on the sector-4 Dbar 273/275/291, at m_3/2 eps^8; three further pairs stay massless (U(1)'-chiral). Down: rank 1 (R1184). Leptons with H_d = 4: six doublets at order 5 (three families plus three extra), no hierarchy. Up: (3,6,6) while R is unbroken, but the cubic top term Q365 u157 H_u uses the R-protected vector-like partners (Q365 pairs with Qbar at eps^6, u157 with a ubar at eps^0): once they are heavier than the weak scale the up Yukawa with that H_u drops to order >= 12; with the sector-2 H_u, (5,5,5) in both regimes. If instead R breaking is near the TeV, the vector-like quarks are far lighter (the Q pair at m_3/2 eps^6)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1181", "R1184"]
+assumptions = ["generic random O(1) coefficients (fixed seeds), eps = 0.1, delta = m_3/2 / M_s = 1e-15 or 1e-8; mpmath SVD at 90 digits", "the physical Higgs pair = smallest nonzero mu (soft terms not modelled); U(1)'-charged doublets not taken as Higgs"]
+evidence = ["tests/test_front_a11.py::test_r1185_physical_higgs", "notes/front-a-11.md"]
+slow_evidence = ["tests/test_front_a11.py::test_r1185_physical_higgs"]
+
+[[result]]
+id = "R1186"
+title = "Verdict front A-11: the R rule of model B passes a new independent check (all non-abelian discrete R anomalies vanish), and R breaking in V_B is clean (every R-forbidden mass has phase 0, one unit of <W> lifts it: mu ~ m_3/2 naturally). But this ties the R-protected vector-like quarks to the gravitino scale, and k_Y = 3 does not fit with light or heavy superpartners; hidden condensates cannot help (mesons do not touch the u and Q pairs; scales too low). V_B also fails on flavour: down Yukawa of rank 1 (correcting R1171), no lepton hierarchy, the top coupling lost when the R-protected pairs become heavy, two unbroken extra U(1)s acting on the lepton doublets. Open: vacua where the u and Q pairs are massive in the supersymmetric vacuum, breaking the extra U(1)s, the global 2/9 <-> 8/9 blind direction, other k_Y"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1180", "R1181", "R1182", "R1183", "R1184", "R1185"]
+evidence = ["notes/front-a-11.md"]
+

@@ -1,6 +1,22 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, trigésima octava entrada): subir de nivel desbloquea la ruptura de la gran unificación
+## Lo último (18 de diciembre, cuadragésima primera entrada): cuál de los cuatro planos es «el espacio» es solo una etiqueta
+
+Vimos que el plano de nuestro espacio y los tres planos de cargas de las familias son cuatro copias del mismo mosaico triangular. Ahora se ha comprobado que intercambiarlos es una simetría de **toda la cuerda**, no solo de la malla. Las simetrías de la red de Leech permiten las 24 reordenaciones posibles de los cuatro planos. Con cualquiera de ellos haciendo de espacio sale exactamente la misma teoría: mismas partículas y mismas interacciones. *Confianza: comprobado con código.*
+
+**Qué significa.** Decir cuál de los cuatro es el espacio es como elegir dónde poner el origen de coordenadas: no cambia la física. El espacio que vemos y las tres direcciones de carga son cuatro caras intercambiables de un mismo objeto.
+
+**Una sospecha descartada.** Pensábamos que con esta simetría completa las familias solo podían sentir fuerzas de tipo electromagnético. Es falso: hay un modelo con la simetría completa donde actúan también fuerzas como la fuerte o la débil. Lo que sí impone la simetría es una «democracia»: las tres direcciones de carga llevan el mismo tipo de fuerzas.
+
+## 18 de diciembre (cuadragésima entrada): el otro tipo de giro queda descartado para las familias
+
+Hay dos tipos de giro de orden 6 compatibles con lo que sabemos. Uno tiene ángulos ½, ⅓ y ⅙ (3/6 + 2/6 + 1/6 = 1); el otro, ⅙, ⅙ y ⅓. El segundo daría los antiquarks automáticamente. Pero ahora está demostrado que con él las familias nunca son solo los puntos fijos: siempre hay una cancelación entre grupos de estados. Además, para que un quark tenga la carga correcta, el color y la fuerza débil tienen que salir con «nivel» 6, y ninguno de los 233 modelos de ese tipo lo cumple. *Confianza: demostración y código.* La única vía que queda es la del primer giro.
+
+## 18 de diciembre (trigésima novena entrada): los antiquarks no caben con un solo desplazamiento
+
+Cada familia tiene 27 cargas ordenadas como un cubo de 3 × 3 × 3. La cuerda las mueve con un único «desplazamiento» que arrastra a la vez las tres aristas del cubo. Los antiquarks u y d tendrían que ser partículas que no sienten la fuerza débil. Con un solo desplazamiento, todas las candidatas tienen la misma hipercarga, así que no pueden aparecer a la vez el antiquark u (−2/3) y el d (+1/3). *Confianza: demostrado para toda esta clase de modelos.* La salida natural es un segundo desplazamiento que mueva solo la dirección de la fuerza débil.
+
+## 18 de diciembre (trigésima octava entrada): subir de nivel desbloquea la ruptura de la gran unificación
 
 A nivel 1 había dos problemas. El peso de la hipercarga no podía bajar de 17/3, y no existía la partícula «adjunta» (de 24 componentes en SU(5)) que rompe la gran unificación. Hemos probado a subir de nivel intercambiando bloques idénticos de la red: un intercambio de dos bloques da fuerzas a nivel 2.
 

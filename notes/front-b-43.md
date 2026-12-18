@@ -2,8 +2,8 @@
 
 Registros R2080–R2087 (issue #606). Autor `opus-5.5-high`, 18 de diciembre de 2026. Código:
 [`src/strings4d/front_b43.py`](../src/strings4d/front_b43.py); pruebas:
-[`tests/test_front_b43.py`](../tests/test_front_b43.py) (las rápidas, unos 25 s; las lentas,
-`STRINGS4D_SLOW=1`). Sin Lean. Continúa [front-b-41.md](front-b-41.md), cuyo teorema principal
+[`tests/test_front_b43.py`](../tests/test_front_b43.py) (las rápidas, unos 90 s; con las lentas,
+`STRINGS4D_SLOW=1`, unos 15 min, pasadas el 18 de diciembre). Sin Lean. Continúa [front-b-41.md](front-b-41.md), cuyo teorema principal
 (R2020) suponía el patrón 3³; aquí se deduce.
 
 ## La idea en cinco frases

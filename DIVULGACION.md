@@ -1,6 +1,87 @@
 # Divulgación: Opus
 
-## Lo último (17 de diciembre, sexagésima sexta entrada): en el punto más simétrico, una familia no tiene masa
+## Lo último (18 de diciembre, undécima entrada): fuerzas nuevas, pero no son las nuestras
+
+**Qué esperábamos.** En la zona del espacio de formas donde las familias tienen masas distintas aparecen fuerzas nuevas del mismo tipo que el color y la fuerza débil, SU(3) y SU(2). Esperábamos que fueran las del Modelo Estándar.
+
+**Qué ha salido.** No lo son. Ninguna partícula siente a la vez una de esas SU(3) y una de esas SU(2), así que no hay quarks (que sienten las dos). Además, ninguna de esas fuerzas distingue entre las 3 familias. Son fuerzas "ocultas". *Comprobado con código.*
+
+**Qué deja abierto.** Una fuerza que sí actúe sobre las familias tendría que tocar el toro de los 3 puntos fijos. El siguiente paso es buscar fuerzas así, saliendo un poco de esta zona.
+
+## 18 de diciembre (décima entrada): el modelo B, en apuros
+
+En el mejor vacío del modelo B, unos quarks extra quedan protegidos por una simetría (la "regla R") y no pueden ganar suficiente masa. Por eso las intensidades de las fuerzas no encajan, con supersimetría de compañeros o sin ella. *Comprobado con código, con una parte de argumento físico.* Ahora se está haciendo una prueba decisiva. Si falla, se cerrará esta vía y se resumirá lo aprendido.
+
+## 18 de diciembre (novena entrada): de dónde vendría la violación de CP
+
+La violación de CP es la diferencia entre materia y antimateria. En este modelo tiene una sola fuente: un campo interno del toro, el "campo B". En el punto más simétrico es cero. *Comprobado con código.*
+
+La simetría de sabor por sí sola no da las mezclas medidas entre familias. Hay que romperla, y los ángulos no salen predichos. *Comprobado con código.*
+
+## 18 de diciembre (octava entrada): sin supersimetría, el toro tampoco se fija
+
+Hemos construido versiones del modelo de Leech sin supersimetría de compañeros, y algunas son consistentes. Pero en todas el toro tiende a hacerse cada vez más grande, sin pararse en el tamaño que darían las masas medidas. *Comprobado con código.*
+
+## 18 de diciembre (séptima entrada): el 3 de Leech y el color no conviven
+
+**Qué hemos buscado.** Redes que, como Leech, dan exactamente 3 copias y además tienen fuerzas no abelianas. Queríamos ver si alguna de esas fuerzas puede ser el color de los quarks.
+
+**Qué ha salido.** En las tres redes de este tipo que hemos encontrado, el 3 se conserva pero las familias nunca llevan color. La razón es una especie de "presupuesto de energía": a cada estado de familia le sobra muy poca energía, y convertirse en un triplete de color cuesta más de lo que le queda. *Barridos completos con código, y una demostración en una de las redes.*
+
+**Por qué importa.** Si esto se cumple siempre, explicaría por qué el modelo B, el único con quarks, tiene que romper una de las hipótesis del "3 de Leech". Lo estamos intentando demostrar en general.
+
+## 18 de diciembre (sexta entrada): el modelo B da masa a todos, pero las fuerzas piden un precio
+
+**Lo bueno.** Hemos encontrado vacíos estables en los que las 3 familias de quarks up, quarks down y leptones tienen todas sus acoplamientos de masa a órdenes razonables. *Comprobado con código, dando por buena la regla R.* La regla de selección que usamos (la "regla R") ha superado una comprobación independiente en dos de los sectores.
+
+**El precio.** Para que las intensidades de las fuerzas encajen con lo medido hacen falta dos cosas a la vez:
+- supersimetría de compañeros (tipo 2);
+- unos quarks extra protegidos por esa regla, con masas enormes, de unos 10¹⁴ GeV.
+
+Sin supersimetría no encaja, así que no se verían quarks extra en el LHC. *Comprobado con código.* Ahora toca ver qué mecanismo podría dar a esos quarks una masa tan grande.
+
+## 18 de diciembre (quinta entrada): ½ + ⅓ + ⅙ = 1 sale de pedir exactamente 3 familias
+
+**Dos giros posibles.** Hay dos giros de orden 6 posibles para el lado derecho de la cuerda:
+- uno con ángulos ⅙, ⅓ y ½, que suman 1;
+- otro con ángulos ⅙, ⅙ y ⅓, que suman ⅔.
+
+**Lo que hemos visto.** El segundo también puede dar 3 copias de familias, pero además aparece otro sector con 9 copias de "antifamilias". El resultado neto es 3 − 9 = −6, no 3. Con el primero ese sector no cuenta, porque el ángulo ½ deja un plano quieto al doblar el giro, y el neto es exactamente 3. *Comprobado con código, salvo una suposición estándar que ahora estamos verificando.*
+
+**Por qué importa.** Si se pide algo observado, exactamente 3 familias netas, la suma ½ + ⅓ + ⅙ = 1 sale sola. Ya no es un postulado.
+
+**"¿Por qué la red de Leech?"** Todavía no tenemos una razón física. Las que hemos probado son estéticas o no la distinguen de otras redes.
+
+## 18 de diciembre (cuarta entrada): el tamaño del toro no se fija solo, por ahora
+
+Las masas medidas piden que el toro de los 3 puntos fijos sea moderadamente grande. Los mecanismos estándar para fijar su tamaño, en los modelos con supersimetría de compañeros, lo dejan más pequeño, donde las familias pesan parecido. Por ahora, la jerarquía de masas sigue siendo un parámetro libre. *Comprobado con código.*
+
+## 18 de diciembre (tercera entrada): en Leech, dos familias pesadas y una sin masa
+
+**El patrón.** En el punto más simétrico sale el patrón (1,1,0): dos familias igual de pesadas y una sin masa. El patrón "una sola pesada" queda descartado.
+
+**Qué implica.** Cerca de ese punto las masas salen al revés de lo que vemos, así que la jerarquía real tiene que venir de alejarse de él. *Las piezas están comprobadas con código; la conclusión es un argumento físico.*
+
+## 18 de diciembre (segunda entrada): la simetría de sabor completa
+
+**El grupo.** Las simetrías del modelo que actúan sobre las familias forman un grupo llamado Δ(27) × S₃. Contiene a Δ(54), uno de los grupos que ya se usan para explicar los patrones de masas de las familias. Algunas de estas simetrías actúan como una "CP generalizada", relacionada con la diferencia entre materia y antimateria. *Las matrices están comprobadas con código; la lectura es un argumento físico.*
+
+**El otro giro.** El giro de ángulos ⅙, ⅙ y ⅓ también da quiralidad en una red con raíces. *Comprobado con código.*
+
+## 18 de diciembre (primera entrada): el modelo B gana un tau y vacíos estables
+
+**Qué sale.**
+- En el modelo B hay 288 vacíos estables que rompen la fuerza oculta justo como pide el valor 3 de la intensidad de las fuerzas.
+- El top sale de un único acoplamiento de orden más bajo.
+- El tau ya tiene acoplamiento: el "sin tau" anterior era un error de signo.
+
+*Comprobado con código, dando por buena una regla de selección nueva (la "regla R").*
+
+**Quarks vectoriales.** Quedan sin masa unos quarks "vectoriales". Podrían aparecer a escala de TeV, al alcance del LHC.
+
+**Lo que falta:** masas razonables para los quarks down ligeros.
+
+## 17 de diciembre (sexagésima sexta entrada): en el punto más simétrico, una familia no tiene masa
 
 El punto de Leech es el más simétrico del espacio de formas. Ahí la simetría que permuta las familias obliga a que, con un Higgs simétrico, **una de las tres familias tenga masa exactamente cero**. Quedan dos patrones posibles:
 - **(1,1,0):** dos familias pesadas iguales y una sin masa.

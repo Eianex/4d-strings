@@ -12465,3 +12465,99 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R2080", "R2081", "R2083", "R2084", "R2085", "R2086"]
 evidence = ["notes/front-b-43.md"]
+
+[[result]]
+id = "R2200"
+title = "Front B-45 centraliser: C = C_{Co0}(w) of the 6A Leech element w (cycle shape 1^2 2^2 3^2 6^2) has order 41472 = 2^9 3^4 (PARI qfauto with the forms G and G w^T; three generators stored in src/strings4d/front_b45_leech.json, closure recomputed); only <w> (6 elements) acts trivially on S = Lambda^w, and C/<w> has order 6912 = |O(S)| (S = A2 x D4), so C -> O(S) is onto: every symmetry of the 6A fixed lattice extends to Leech commuting with w"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2084"]
+assumptions = ["the order 41472 is the PARI qfauto output for the pair of forms (G, G w^T), which characterises the automorphisms commuting with w; |O(S)| = 6912 also from qfauto (computed outside the tests)"]
+evidence = ["tests/test_front_b45.py::test_r2200_stored_centraliser_generators", "tests/test_front_b45.py::test_r2200_centraliser_order_and_s4", "tests/test_front_b45.py::test_r2200_kernel_on_s_is_w", "notes/front-b-45.md"]
+slow_evidence = ["tests/test_front_b45.py::test_r2200_centraliser_order_and_s4", "tests/test_front_b45.py::test_r2200_kernel_on_s_is_w"]
+
+[[result]]
+id = "R2201"
+title = "Front B-45 full S4 in Co0: C_{Co0}(w) induces all 24 permutations of the four planes {K, L1, L2, L3} of the Leech model (spacetime plane + three family lines); the frame stabiliser has 13824 elements, 576 per permutation. Explicit non-monomial generators (entries 0, +-1/4, +-1/2): t (involution, K <-> L1), f (order 4, K -> L1 -> L2 -> L3 -> K), s (order 3, L1 -> L2 -> L3), plus u (L2 <-> L3) and e (fixing every plane). This supplies the K <-> L1 and 3-cycle symmetries missing in R2086 (monomial subgroup only)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2200", "R2086"]
+evidence = ["tests/test_front_b45.py::test_r2201_explicit_s4_generators_in_co0", "tests/test_front_b45.py::test_r2200_centraliser_order_and_s4", "notes/front-b-45.md"]
+slow_evidence = ["tests/test_front_b45.py::test_r2200_centraliser_order_and_s4"]
+
+[[result]]
+id = "R2202"
+title = "Front B-45 complex Leech lattice: C_{Co0}(w) contains exactly four fixed-point-free elements of order 3 (trace -12) fixing each of the four planes; for the stored one, omega, w commutes with omega, so w lies in C_{Co0}(omega) = 6.Suz, the automorphism group of the complex Leech lattice (Lambda as a rank-12 Z[omega]-lattice); C cap C(omega) has 20736 elements and still induces all of S4, and t, f, s, u, e commute with omega. So the spacetime plane and the three family lines are four Z[omega]-lines (a D4 frame over Z[omega]) of the complex Leech lattice, permuted by Z[omega]-linear symmetries"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2200", "R2201", "R2084"]
+assumptions = ["literature: the centraliser in Co0 of a fixed-point-free element of order 3 is 6.Suz, the group of the complex Leech lattice (R. A. Wilson, J. Algebra 84 (1983) 151; SPLAG ch. 7)"]
+evidence = ["tests/test_front_b45.py::test_r2202_omega_is_a_complex_structure_commuting_with_everything", "tests/test_front_b45.py::test_r2201_explicit_s4_generators_in_co0", "tests/test_front_b45.py::test_r2200_centraliser_order_and_s4", "notes/front-b-45.md"]
+slow_evidence = ["tests/test_front_b45.py::test_r2200_centraliser_order_and_s4"]
+
+[[result]]
+id = "R2203"
+title = "Front B-45 spacetime <-> family-line exchange is a symmetry of the full string: t + rho_t and f + rho_f (rho in the 216-element centraliser of the Z6-II twist on the right lattice A2 + D4) map the even unimodular lattice Gamma_K of the Leech model onto Gamma_L1 (the model rebuilt with L1 as spacetime plane), commute with g = (w, Z6-II) and biject the 8 chiral shift cosets; hence (Gamma_K, g, h) and (Gamma_L1, g, sigma h) are the same orbifold. (Exploratory computation, not in the tests: every one of the 3456 elements of C with sigma K = P lifts, with 18 choices of rho, for each of the four planes P)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2201", "R2086"]
+evidence = ["tests/test_front_b45.py::test_r2203_spacetime_swap_is_a_symmetry_of_the_whole_string", "tests/test_front_b45.py::test_r2203_right_centraliser_order", "notes/front-b-45.md"]
+
+[[result]]
+id = "R2204"
+title = "Front B-45 chiral cosets: the K-fixing elements s, u, e lift to automorphisms of Gamma_K commuting with g and permute the 8 chiral shift cosets (+-1, +-1, +-1) (one sign per family line) as the 48 symmetries of a cube (S3 on the lines times sign flips; Hamming adjacency preserved), transitively: the 8 chiral cosets of the Leech model are one vacuum up to an exact symmetry"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2081", "R2201", "R2203"]
+evidence = ["tests/test_front_b45.py::test_r2204_k_stabiliser_acts_on_chiral_cosets_as_the_cube_group", "notes/front-b-45.md"]
+
+[[result]]
+id = "R2205"
+title = "Front B-45 family-line S3 in each vacuum: in the 48 pairs (plane permutation, coset permutation) generated by s, u, e, every chiral coset is fixed by elements inducing all 6 permutations of the three family lines, so each Leech vacuum (spacetime plane and chiral coset fixed) has an exact S3 permuting the three lines (and the 27 charges u1 + u2 + u3); with R2201-R2204, the 4 x 8 = 32 choices (spacetime plane, chiral coset) give a single theory"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2203", "R2204"]
+assumptions = ["'exact' = automorphism of (Gamma, g) fixing the shift modulo I*; the massless spectrum depends on h only modulo I* (z6ii_chirality.shift_cosets)"]
+evidence = ["tests/test_front_b45.py::test_r2205_each_vacuum_keeps_s3_on_the_family_lines", "notes/front-b-45.md"]
+
+[[result]]
+id = "R2206"
+title = "Front B-45 refutes the front-b-43 observation 'full S4 of the planes <=> abelian gauge group': N(D4^6) has all 24 plane permutations (R2086) and, in its first chiral coset, 40 massless vector bosons, 22 neutral (6 Cartan + 16 hidden) and 18 charged under U(1)^6, 6 on each family line (charge norm 4/3, hexagonal A2 pattern): non-abelian. The root projections of N are the same on all four planes in N(D4^6) (126 zero, 18 of norm 4/3) and also in M24 (32 zero, 12 of norm 1/3, 4 of norm 1), so M24's broken S4 comes from its mixed glue (R2085), not from roots. Correct statements: S4 <=> S rootless (R2084, lattice); a K- and coset-fixing S3 forces the three family lines to carry the same gauge content (democracy), which M24's SU(2)_L x SU(2)_R x (nothing on the flavour line) violates"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2084", "R2085", "R2086", "R2205"]
+assumptions = ["the democracy statement is a physical argument (symmetries fixing K and the coset map the charged bosons of one line to another); checked by code only as the 6 + 6 + 6 count in N(D4^6)"]
+evidence = ["tests/test_front_b45.py::test_r2206_root_profile_is_the_same_on_every_plane_in_d4_6", "tests/test_front_b45.py::test_r2206_d4_6_has_charged_vector_bosons_on_every_line", "tests/test_front_b45.py::test_r2206_root_profile_in_m24_is_also_uniform", "notes/front-b-45.md"]
+slow_evidence = ["tests/test_front_b45.py::test_r2206_d4_6_has_charged_vector_bosons_on_every_line", "tests/test_front_b45.py::test_r2206_root_profile_in_m24_is_also_uniform"]
+
+[[result]]
+id = "R2207"
+title = "Front B-45 assessment: which plane is spacetime is a label, not physical data. In the Leech model the four choices are one theory, related by explicit elements of Co0 (inside 6.Suz) plus a right rotation; this is a redundancy of the description (like choosing an axis), not a symmetry mixing spacetime and internal directions within one vacuum. One object: the complex Leech lattice contains four Z[omega]-lines (a D4 frame over Z[omega]) permuted in all ways; one is glued to the right-movers and becomes spacetime, the other three are the family lines, interchangeable in each vacuum by an exact S3. Open: how the S3 is broken to give unequal families, and the gauge group of N(D4^6)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2200", "R2201", "R2202", "R2203", "R2204", "R2205", "R2206"]
+evidence = ["notes/front-b-45.md"]

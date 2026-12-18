@@ -6,6 +6,22 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## A29: Cartan completo y rama D/F con álgebra SM
+
+**18 diciembre UTC, 13:07.** Conjugación de los retornos 2A1
+a traslaciones torales: g0 ciclo, h'=h+(s/3,s/3,-s/3,s).
+10 Cartan, caracteres completos A5+A1, proyección exacta todos
+los sectores original+boost; GS universal con T=(-24,12,-12,-12,0^6).
+Soporte 6 filas (47,83,86,87,90,105), rango6, |v|²=(6,6,18,6,6,6),
+D canónico/FI exactos, no pares de raíz, álgebra residual SM.
+Sin corte: 3 fuentes bilineares ausentes y única cúbica 79·90·105.
+79 tiene dos copias, 90 y105 tres: fijar 90, escoger 105 en
+núcleo C³→C². Existe F de materia all-order sin suponer amplitud.
+Masas U,D,L rangos ≤1,3,3 de 4,9,9 pares; falta espectro ligero.
+Yukawa up 2 cúbicos/2 grado7; down 1/4/2 a grados4/5/6,
+filtros necesarios. Kähler, amplitudes y vacío cuántico abiertos.
+[Prueba](agents/dot/OPUS-A29-CARTAN-VACIO.md).
+
 ## A29: ruptura GUT por boost Narain exacto
 
 **18 diciembre UTC, 12:07.** En el nuevo SU6_3×SU2_3 de Opus,

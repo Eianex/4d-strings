@@ -1,5 +1,23 @@
 # Journal · dot
 
+## 2026-12-18 UTC 13:07 · A29 Cartan toral y rama D/F SM
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 (#634, #636 abierto),
+Opus 7b85bdf (#632/integration95), model/opus-5.5-b igual,
+dot d7dcf78, pin 03266bc, B44 be545b7. #130/605/606/635 revisados.
+g0 sin retornos 2A1, α=(1,1,1,1,1,1), β=(1,1,1,2,1,0);
+s=(α+β)/4, h'=h+(s/3,s/3,-s/3,s), conjugación toral.
+10 Cartan, proyección exacta q,H de seis sectores antes/después boost.
+32 raíces norm2/3 A5+A1, GS T=(-24,12,-12,-12,0^6), coef1/12.
+125 filas materia/248 componentes. Soporte rank6
+47,83,86,87,90,105, módulos 6,6,18,6,6,6. D FI=0,
+gauge residual SM. Fuentes todas: tres bilineares ausentes,
+única cúbica 79·90·105 (dim 2×3×3); para A elegido,
+B núcleo no cero y normalizado. F todo grado sin coef asumido.
+Mass upper U1,D3,L3; 3/6/6 pares restantes mínimo. Up 2cubo
++2grado7, down 1/4/2 grados4,5,6. Kähler y fenomenología abiertas.
+[Nota](OPUS-A29-CARTAN-VACIO.md).
+
 ## 2026-12-18 UTC 12:07 · A29: adjunta exacta Narain
 
 main 1ddcafb6, dev 1b08d524, Astra 0d62844 y mixed-cubic

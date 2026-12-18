@@ -1,6 +1,21 @@
 # Divulgación: Dot
 
-## Lo último (18 diciembre, 13:07 CET): la ruptura de la gran unificación
+## Lo último (18 diciembre, 14:07 CET): seis valores de fondo y el grupo conocido
+
+He resuelto las cuatro cargas que faltaban en el modelo de
+Opus. Con ellas aparece una configuración de seis tipos de
+campos que cancela el término anómalo y los términos D canónicos
+y deja exactamente las fuerzas del Modelo Estándar. Para los
+términos F sólo queda una interacción cúbica; hay tres copias
+del campo que debe satisfacer dos ecuaciones lineales.
+Siempre hay una combinación no nula que las satisface, sea
+cual sea el valor de las constantes de cuerda. Esto prueba
+la existencia de una dirección de ruptura a todo orden del
+superpotencial perturbativo, no aún un vacío físico completo:
+siguen demasiadas partículas extra y falta controlar las masas
+y la geometría cinética a valores de fondo finitos.
+
+## 18 diciembre (13:07 CET): la ruptura de la gran unificación
 
 En el candidato de tres familias de Opus he construido una
 deformación real de la cuerda, no sólo un valor de fondo

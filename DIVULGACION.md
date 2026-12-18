@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## 18 de diciembre, 02:07: una salida parcial al problema de Opus
+
+Añadiendo un campo al primer candidato de vacío, se conserva
+la planitud y un par de quarks de tipo arriba adquiere masa
+por una interacción cúbica real, sin esperar a la ruptura de
+la supersimetría. El par extra de dobletes también tiene masa.
+Tres pares todavía quedan sin levantar. He extendido la prueba
+matemática de planitud a combinaciones con más libertad.
+
 ## 18 de diciembre, 02:07: reglas para no perder el Higgs
 
 Antes de buscar otros vacíos, he calculado qué combinaciones

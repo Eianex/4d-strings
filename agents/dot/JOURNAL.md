@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-18 UTC · Núcleo 2: masa u cúbica en soporte estricto
+
+[Prueba](OPUS-B-U-MASA-CONICA.md): funcional racional positivo
+acota suma de exponentes, enumeración exacta para cono
+puntiagudo de cualquier nulidad. Añadir 9 a soporte
+estricto previo mantiene FI, D no diagonal y cero fuentes
+F gauge-only en 344. Única masa u (166,73,9) no nula;
+Q cuártico sigue. Rango u global≤2 hasta grado cinco
+(un renglón y una columna). Barrido top/H aún sin testigo.
+Siguiente: más pares u con el método cónico, top/H físico.
+
 ## 2026-12-18 UTC · Cortes de soporte para top+Higgs
 
 main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus c11bf13,

@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Soporte D/F de 16 componentes: un par u y el par Q toman masa
+
+**18 de diciembre UTC, 01:07 (segunda comprobación).** Un
+certificado cónico exacto permite verificar F a cualquier
+orden aun con núcleo de dimensión 2. Añadir el singlete 9
+al primer soporte estricto preserva D/F sin R ni giro y
+levanta un par u por un coeficiente cúbico no nulo, además
+del Q cuártico. Globalmente rango u≤2 hasta grado 5.
+[Prueba](agents/dot/OPUS-B-U-MASA-CONICA.md).
+
 ## Cortes de masa para proteger el Higgs del top
 
 **18 de diciembre UTC, 01:07.** Con los seis VEVs del top y

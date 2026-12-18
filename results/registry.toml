@@ -5667,7 +5667,6 @@ depends_on = ["R600", "R601", "R520", "R541"]
 assumptions = ["chi-free spectra (core-21 method; Z6-II: first core-17 frame with integer counts, central t_A and no cubic anomaly)", "colour and su(2)_L are long-root subalgebras of level-1 factors; one A2 per factor and one root per other factor (Weyl equivalence)", "floors are float branch-and-bound with exact verification of the optimum (core-30)"]
 evidence = ["notes/core-32.md", "tests/data/core32_sweep.json", "tests/test_core_thirtytwo.py::test_r620_reducers_reproduce_core30", "tests/test_core_thirtytwo.py::test_r620_gen_point_c48"]
 
-
 [[result]]
 id = "R621"
 title = "D4+E7+E8 point with colour and su(2)_L inside su(6)_1 (SU(5)-like), CP-conjugate reading: exact 3-family floor k_Y = 5/3 (attained, index 3,3,3,3,3); at that Y the net SM content is exactly three families and nothing else, free colour singlets have integer charge, Y lies in the su(6) Cartan; the chi-free spectrum is anomaly-free (Tr q1q2q3 = 0 for every Cartan U(1) with Tr q = 0). Same 3 families at 5/3 (direct reading) at A2+D4+E6+E8 and A2^2+D4+E6+E8, and (conjugate reading, colour and su(2)_L in the second su(6)_1) at D4+E8^2; their spectra also pass Tr q1q2q3 = 0"
@@ -12704,6 +12703,129 @@ assumptions = ["physical reading of code results; why the 1/3 sector of the E8 b
 evidence = ["notes/front-a-17.md"]
 
 [[result]]
+id = "R1900"
+title = "Front A-20 Standard-Model breaking filter: one MILP (front_a20.breaking_filter) for vevs on SU(3)_C x SU(2)_L singlets of the full chiral spectrum that are D-flat at the Cartan level (sum n_i x_i = lam u_A, FI term either sign), break every root of the visible factors outside SU(3) x SU(2), and are F-flat at cubic order in the stringent form (no two vevs, equal or not, in one cubic term allowed by the selection rules; this contains the case where the breaking invariant is itself a W-term). Stage A leaves Y free (a necessary test no hypercharge can rescue); stage B solves Y = y0 + N t (three-family hypercharge families) together with the vevs. On E8^3(a)'s SU(6) reading it reproduces R1822-R1825 exactly (GG k_Y 5/3: no D-flat breaking; two flipped 8/3: D-flat with 3 vevs (15.20.6), none F-flat; 52 colourless half-charged states) and adds: stage A is D+F-feasible with 4 vevs, so the SU(6) death is hypercharge-dependent"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1822", "R1823", "R1824", "R1825", "R1826", "R1780"]
+assumptions = ["spacetime SUSY unbroken (D and F exact); Cartan-level D-flatness (equivalent to the existence of a holomorphic invariant, Luty-Taylor); cubic selection rules are necessary conditions, so allowed couplings are assumed non-zero; higher-order F-terms not checked; hypercharges restricted to the commutant of SU(3) x SU(2) in the visible factors plus the U(1) charges of visible-charged fields (no loss of SM solutions), commuting with the hidden factors"]
+evidence = ["tests/test_front_a20.py::test_r1900_filter_reproduces_r1822_r1825", "tests/test_front_a20.py::test_r1900_independent_check_of_a_support", "tests/test_front_a20.py::test_r1900_cone_lemma_examples", "scripts/front_a20_filter.py", "notes/front-a-20.md"]
+
+[[result]]
+id = "R1901"
+title = "Front A-20 hypercharge leak lemma (paper proof, numerical checks): every root of the visible factors lying in span(roots of SU(3)_C x SU(2)_L, Y) survives every vev of SM-singlet, Y = 0 components (such weights are orthogonal to the whole span); with no adjoints (level 1) these roots can never be broken. If Y has a component outside the Cartan of the visible factors (U(1)s or hidden factors) no visible root outside H lies in the span. In every model computed (E8^3(a), E8^3(b), the R1545 SO(10), SU(9) and E6 models) each three-family Y without leak is the Georgi-Glashow Y5 of an SU(5) (k_Y = 5/3) with exactly 6 stuck root pairs (the X, Y bosons); every Y with leak has none. The leak 2|Y - P_vis Y|^2 is the part of k_Y paid outside: 2 for the flipped SU(6) hypercharges (8/3 = 2/3 + 2), 10/3 to 16/3 in D10E7^2(a). This generalises R1823 to any group and is the common origin of the k_Y wall (R1784)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1823", "R1784", "R1900"]
+assumptions = ["level-1 spectra: every massless charged component has a non-zero weight (no adjoint zero weights)"]
+evidence = ["tests/test_front_a20.py::test_r1901_leak_lemma", "scripts/front_a20_filter.py", "notes/front-a-20.md"]
+
+[[result]]
+id = "R1902"
+title = "Front A-20 E8^3(b) (D_1 = 3, SU(6)^2 x SU(3)^3): both SU(6) readings behave exactly like E8^3(a): stage A D-flat with 3 vevs and D+F with 4; three-family hypercharges GG (k_Y 5/3, 6 stuck root pairs, no D-flat breaking) and two flipped (8/3, D-flat with 3 vevs, no cubic-F-flat breaking); the flipped readings have 148 colourless states with charge +-1/2. Dead at the breaking step"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1542", "R1781", "R1900", "R1901"]
+assumptions = ["one chiral lift (front_a16.chiral_lifts first); same assumptions as R1900"]
+evidence = ["tests/test_front_a20.py::test_r1902_e83b_both_su6", "scripts/front_a20_filter.py", "notes/front-a-20.md"]
+slow_evidence = ["tests/test_front_a20.py::test_r1902_e83b_both_su6"]
+
+[[result]]
+id = "R1903"
+title = "Front A-20 the SO(10) models of R1545 (N(E8^3) 4A2|D4|D4 with D_1 = 36, group SU(9) x SO(10) x SU(2); 3A2|A1+A5|D4 with D_1 = 6): in the SO(10) readings and in the SU(9) reading every three-family hypercharge is Georgi-Glashow (k_Y 5/3) with 6 stuck root pairs (R1901), although stage A passes (16 + 16bar, 9 + 9bar exist in the full spectrum). No Standard-Model breaking"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1545", "R1900", "R1901"]
+assumptions = ["one lift per model (front_a15.gut_engine); hypercharges as in R1900; SU(3) x SU(2) inside one A4 chain of the factor (all such embeddings Weyl-equivalent in SO(10), SU(9))"]
+evidence = ["tests/test_front_a20.py::test_r1903_so10_models_only_georgi_glashow", "scripts/front_a20_filter.py", "notes/front-a-20.md"]
+slow_evidence = ["tests/test_front_a20.py::test_r1903_so10_models_only_georgi_glashow"]
+
+[[result]]
+id = "R1904"
+title = "Front A-20 the E6 model of R1545 (N(E8^3) A2+D4|A2+D4|2A2, D_1 = 12, SU(3) x SU(6) x E6 x SU(3)): every E6-charged chiral superfield is one (27, 3bar) of the untwisted plane 2, with no 27bar; the SU(3) x SU(2) singlets of the 27 project on the commutant as three linearly independent vectors (three copies each), so 0 is not in their cone: not even D-flat breaking exists (stage A fails, the E6 analogue of R1553). Its three-family Y are GG (stuck). The SU(6) reading of the same model: stage A passes, only GG Y (stuck)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1545", "R1553", "R1900", "R1901"]
+assumptions = ["one lift (front_a15.gut_engine); same assumptions as R1900"]
+evidence = ["tests/test_front_a20.py::test_r1904_e6_one_orientation", "tests/test_front_a20.py::test_r1904_e6_model_su6_reading", "notes/front-a-20.md"]
+
+[[result]]
+id = "R1905"
+title = "Front A-20 N(D10E7^2)(a) passes the whole breaking filter: in all six readings (colour and weak SU(3) in the 3A2 block of the twisted E7) stage A is D-flat with 3 vevs and D + cubic-F-flat with 6; without the 1/3-sector candidates (theta^2, theta^4) not even D-flat breaking exists. Three-family hypercharges: k_Y 11/3 (100 colourless fractional states), 14/3 (28) and 17/3 (charge-clean); with a charge-clean Y there is D + cubic-F-flat breaking to SU(3) x SU(2) x U(1)_Y in every reading (6-8 vevs, always a 1/3-sector field; e.g. theta^2, theta^3, theta^4 and three theta^5 fields), checked independently (no extra unbroken visible root, no F-term pair, Y = 0 on the support). First three-family model of front A to pass both D- and cubic F-flatness"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1782", "R1783", "R1900"]
+assumptions = ["one chiral lift; same assumptions as R1900 (cubic order only, stringent F-flatness, SUSY exact)"]
+evidence = ["tests/test_front_a20.py::test_r1905_d10_passes_d_and_cubic_f", "tests/test_front_a20.py::test_r1905_d10_all_six_readings", "scripts/front_a20_filter.py", "notes/front-a-20.md"]
+slow_evidence = ["tests/test_front_a20.py::test_r1905_d10_all_six_readings"]
+
+[[result]]
+id = "R1906"
+title = "Front A-20 the D10E7^2(a) survivor fails the measured couplings: with the charge-clean Y (k_Y = 17/3) of the reading colour = A2#3, weak = A2#4 the model's own SM-charged vector-like pairs are 21 E, 5 D and 4 L (no Q, no U); the core-64 one-loop windows are k_Y <= 1.29 (SM + these pairs) and <= 1.50 (MSSM + these pairs). 17/3 fits neither"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1905", "R1784", "R1555"]
+assumptions = ["one loop, |delta| <= 1, alpha_string <= 1/4, masses free in [2 TeV, M_string] (core_sixtyfour.ky_interval)"]
+evidence = ["tests/test_front_a20.py::test_r1906_d10_couplings", "notes/front-a-20.md"]
+
+[[result]]
+id = "R1907"
+title = "Front A-20 D10E7^2(a) has no cubic quark Yukawa: for every three-family hypercharge of the reading colour = A2#3, weak = A2#4, the three Q come from the untwisted sector and u^c from theta^5 (or theta^2), and the selection rules allow no Q u^c H_u and no Q d^c H_d term (Q.u^c.H with u^c in theta^5 needs H in theta^1, and the chiral superfields of the 1/6 pair are all in theta^5). The eps_ijk (m, m, 0) question of R1827 does not arise; quark masses (the top included) would come from higher orders"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1905", "R1827"]
+assumptions = ["cubic selection rules (sectors, H-momenta, weights) as necessary conditions; higher orders not computed"]
+evidence = ["tests/test_front_a20.py::test_r1907_d10_no_cubic_quark_yukawa", "notes/front-a-20.md"]
+
+[[result]]
+id = "R1908"
+title = "Front A-20 invariants versus superpotential: in E8^3(a) (SU(6)), D10E7^2(a) (colour x weak SU(3)) and the E6 model (E6) (also E8^3(b) and the SO(10) model, scratch run), a gauge-invariant cubic monomial of visible-charged chiral superfields obeys the cubic W selection rules exactly when its three fields are not all in one plane (q_b). In the E8-block models such invariants come from (0,0,0) and (0,3,3) sectors and most are W-terms; in D10E7^2(a) and E6 all visible cubic invariants are one-plane ones and none is a W-term. Suggested reason (idea to check): the Z6 projection ties x.V of an untwisted field to its plane (1/6, 1/3, 1/2 of a turn) and gauge invariance makes sum x.V integral; one field per plane gives 1/6 + 1/3 + 1/2 = 1, which is the H-momentum rule"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1825", "R1900"]
+assumptions = ["one lift per model; distinct (sector, q_b, weight) counted once; the suggested reason is not proven"]
+evidence = ["tests/test_front_a20.py::test_r1908_cubic_invariants_versus_w", "notes/front-a-20.md"]
+
+[[result]]
+id = "R1909"
+title = "Front A-20 big picture: three cheap questions predict the filter's verdict on all six models without the MILP: (1) leak: does a three-family Y have a component outside the visible factors? (no -> stuck SU(5), R1901: kills GG in SU(6), SO(10), SU(9), E6); (2) orientations: do the commutant charges of the available singlets surround 0? (the Z3 grading R1783: theta^0, theta^3 ungraded, theta^2/theta^4 opposite, theta^5 one-sided; kills E6 with only 27s and E8^3(a) trinification); (3) is the closing invariant outside W (one plane or 1/3 sector, R1908)? (kills the flipped SU(6) readings of E8^3). Only D10E7^2(a) answers yes three times, thanks to its 1/3 sector, and dies on the price of the leak (k_Y >= 17/3 clean, R1906) and on the missing cubic quark Yukawas (R1907). Conjecture: passing the filter with k_Y <~ 3 needs both a visible-charged 1/3 sector and families in a large factor with a flipped-type Y; none of the six models has both, so the next search should ask for both at once"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1900", "R1901", "R1902", "R1903", "R1904", "R1905", "R1906", "R1907", "R1908", "R1783", "R1785"]
+assumptions = ["physical reading of the numerical results; six models, one lift each; SUSY breaking at a scale M_S (allowed by the owner) could relax D and F near M_S, not computed"]
+evidence = ["notes/front-a-20.md"]
+
+[[result]]
 id = "R1860"
 title = "Front A-19 split of the hypercharge in the product readings (paper proof, numerical checks): when colour and SU(2)_L sit in two A2 factors of a 3A2-twisted E block and Q is the untwisted tri-fundamental (3, 3bar, 3_F) (E8^3(a), D10E7^2(a)), the weight of Q has norm 2 = 3 x 2/3, so its rootless projection vanishes and Y(Q) = 1/6 comes from the weak SU(3) alone; this fixes 2|y_W|^2 = 1/3 and k_Y = 1/3 + 2|y_U|^2 + 2|y_H|^2 (U: the rootless plane, H: other non-abelian factors). Checked on all 3-family anomaly-free hypercharges of E8^3(a) (three readings, y_H = 0) and D10E7^2(a)"
 owner = "opus-5.5-high"
@@ -12788,6 +12910,7 @@ date = "2026-12-18"
 depends_on = ["R1860", "R1861", "R1862", "R1863", "R1864", "R1865", "R1782", "R1554"]
 assumptions = ["physical reading of code results; the Wilson-line model is not built"]
 evidence = ["notes/front-a-19.md"]
+
 [[result]]
 id = "R1540"
 title = "Front A-15 method: under a simple factor of the unbroken group a massless charged state (x^2 = 2) has a weight of norm <= 2, so the only multiplets that can be massless are the minuscule irreps (one Weyl orbit) and the adjoint; net multiplets = net states of a dominant-weight orbit / orbit size (exact division in every case computed). SU(5) (10, 5bar) inside SU(n+1) from the exterior powers, SO(10) 16 inside SO(2n) (#s - #c for n = 5, vector-like for n >= 6)"

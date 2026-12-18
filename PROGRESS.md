@@ -4,6 +4,57 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (decimoséptima entrada) · Frente A, parte 13: prueba decisiva fallida; se cierra la vía del modelo B (A₅⁴D₄)
+
+**Qué salió.**
+- **R1190.** Con las fases R1160, de 384 210 uniones de piezas planas, 2049 rompen R por sus propios vevs y solo 6 son planas a todos los órdenes. En las 6, los 4 pares tipo u y el par (3,2,⅙) siguen sin masa a todos los órdenes. *Comprobado con código, por muestreo.*
+- **R1191.** Con las fases intercambiadas, 5 vacíos son planos y rompen R, pero quedan pares sin masa y no hay Yukawa down ni de leptones. *Comprobado con código.*
+- **R1192–R1193, veredicto.** Se cumple el criterio para cerrar la vía. La simetría R hace a la vez dos trabajos: mantener planos los vacíos y proteger los pares vectoriales con hipercarga. *Argumento físico.*
+
+**Lo que deja la vía.** Una cuerda exacta en 4D con exactamente 3 familias quirales del Modelo Estándar, construida sobre el reparto 3 + 2 + 1 de SU(6), con saltos ½, ⅓, ⅙. Suelos de k_Y: 25/3, 3, 10/3. Y el obstáculo R, que es la razón del cierre.
+
+**Registro:** R1190–R1193.
+
+## 18 de diciembre de 2026 (decimosexta entrada) · Frente B, parte 31: V_W es medio modelo 3-3-1; no hay antiquarks quirales y el índice no cambia con los módulos
+
+**Qué salió.**
+- **R1710–R1711.** El motor exacto funciona en todo B⁴. En V_W, θ³ es incoloro, el sector no torcido da el 10, y θ²/θ⁴ son vectoriales: no hay ningún (3̄,1) quiral. *Comprobado con código.*
+- **R1712.** El índice quiral por carga es el mismo en W_R, P* y V_W; como no cambia con los módulos, no hay antiquarks quirales en ningún punto. *Argumento físico, con un test lento.*
+- **R1713–R1715.** El lado débil tiene forma 3-3-1, con 3 (3,3) y 9 (1,3̄) (3 de ellos inferidos). No hay una hipercarga lineal en las cargas de I que funcione. *Código, con una parte inferida.*
+- **R1716–R1717.** Referencias verificadas: Pisano–Pleitez (hep-ph/9206242), Frampton (PRL 69, 2889) y Foot–Long–Tran (hep-ph/9402243). El 3 de las familias y el 3 del color son dos treses distintos. *Literatura y argumento físico.*
+
+**Registro:** R1710–R1717.
+
+## 18 de diciembre de 2026 (decimoquinta entrada) · Frente B, parte 30: los 3 puntos fijos como color dan un SU(3) consistente y quiral, pero sin antiquarks quirales
+
+**Qué salió.**
+- **R1700.** θ²/θ⁴ son vectoriales: 6 pares de Dirac. Esto refuta la mitad de R1486 que esperaba de ahí los antiquarks. *Comprobado con el motor exacto.*
+- **R1701–R1703.** La anomalía cúbica se cancela (27 − 27), y el contenido quiral de color es 27 × 3 + 10̄. *Comprobado con código; un signo se fija por consistencia.*
+- **R1704–R1706.** En P* no hay grupo débil. Cerca aparece su(3)_F ⊕ su(3)_W con 3 × (3,3). No hay una hipercarga lineal que funcione. Las 27 cargas son 3 × 3 × 3. *Comprobado con código (muestra).*
+- **R1707, veredicto.** Pista de tipo 3-3-1; R1486 queda sustituida. *Argumento físico.*
+
+**Registro:** R1700–R1707.
+
+## 18 de diciembre de 2026 (decimocuarta entrada) · Frente A, parte 12: con bloques E las familias sí llevan color, pero de una sola orientación; en el sector ⅙ nunca hay antiquarks
+
+**Qué salió.**
+- **R1520–R1521.** En el sector ⅙, una familia es 1, 3 o 3̄ bajo cualquier SU(3), y las familias quirales son los estados fundamentales de ese sector. *Demostración en papel y código.*
+- **R1522.** Segunda demostración de R1511 sin usar el presupuesto de color. *Comprobado con código.*
+- **R1523–R1524.** En E₆⁴ (D₁ = 18 y 6), las familias llevan color: 6 tripletes y 0 antitripletes. D₁ = 3 con H1 aparece en D₁₀E₇² y en E₈³, siempre con las piezas de Leech D₄²A₂⁴ (6 elementos en 5 redes), y con color de una sola orientación. *Comprobado con código, a veces por muestra.*
+- **R1525–R1526.** Conjetura: ninguna SU(3) ve a la vez 3 y 3̄ en el sector ⅙. Por eso una familia completa tiene que repartirse entre sectores, o hay que romper H1. R1515 es falsa con bloques E. *Conjetura y argumento físico.*
+
+**Registro:** R1520–R1526.
+
+## 18 de diciembre de 2026 (decimotercera entrada) · Frente B, parte 28: el 3 de los puntos fijos es o índice de familia o triplete gauge, nunca las dos cosas
+
+**Qué salió.**
+- **R1480.** Γ = H ⊕ Γ′ en todo el espacio de módulos. El grupo de las familias es H/(1−θ)H ≅ ℤ₃ × ℤ₃, y cada raíz gauge tiene una "clase de familia". *Comprobado con código, con estructura estándar de módulos torcidos.*
+- **R1481–R1482.** El no-go propuesto es falso: las sumas sobre órbitas sobreviven. En P*, una su(3) cuyos 8 generadores llevan las 8 clases no nulas convierte las 3 "familias" en un triplete gauge. *Comprobado con código.*
+- **R1483–R1485.** En ningún punto muestreado aparece un (3,2) replicado en las familias. El 3 de H es el índice de familia o un triplete gauge, nunca ambos. *Muestra de 40 puntos con código, más argumento.*
+- **R1486.** Conjetura de leer esa su(3) como color; refutada después por front-b-30.
+
+**Registro:** R1480–R1486.
+
 ## 18 de diciembre de 2026 (duodécima entrada) · Frente B, parte 25: corrección: "3 familias netas" sola no obliga a ½+⅓+⅙=1; lo que obliga es "las 3 netas son los 3 puntos fijos"
 
 **Qué salió.**

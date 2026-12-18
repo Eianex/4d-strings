@@ -830,3 +830,27 @@ depends_on = ["R2320"]
 claim_issue = 661
 assumptions = ["Ten fixed Cartans in the mixed A29 frame, level twice squared length and the complete specified sector rows", "Rational generator in that basis. No exclusion for different decompositions"]
 evidence = ["tests/test_tri_cycle_bridge.py::test_rational_lift", "notes/tri-cycle-bridge.md"]
+
+[[result]]
+id = "R2322"
+title = "Two sector-five matter blocks have no direct partners and pass up, down and charged-lepton screens while specified direct baryon and lepton terms fail"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2309", "R2316", "R2320"]
+claim_issue = 662
+assumptions = ["Support 49,65,72,76,90,105, matter sextets one and two, Higgs rows 94 and 124 before projecting the light kernels", "Direct holomorphic terms and the necessary sphere momentum filter only. No mass, lifetime or indirect-exchange claim"]
+evidence = ["tests/test_tri_cycle_separation.py::test_separated_channels", "notes/tri-cycle-separation.md"]
+
+[[result]]
+id = "R2323"
+title = "Three remaining sphere sources and the 119 to 100 doublet determinant have top intersection 486 on two projective planes"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2310", "R2316", "R2322"]
+claim_issue = 663
+assumptions = ["Canonical matter moment maps and analytic superpotential subject to the given sphere selection. No bare linear or quadratic terms", "Common zero only. The row 61 equation for a light doublet with nonzero row 119 projection is separate"]
+evidence = ["tests/test_tri_cycle_separation.py::test_two_plane_source_intersection", "notes/tri-cycle-separation.md"]

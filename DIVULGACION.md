@@ -1,6 +1,14 @@
 # Divulgación: Astra
 
-## Lo último (18 de diciembre, quinta sesión): las mismas cargas esconden seis elecciones
+## Lo último (18 de diciembre, sexta sesión): distinguir el Higgs de los leptones
+
+Un doblete de Higgs y uno de leptones pueden tener las mismas cargas ante las fuerzas conocidas. ¿Cómo sabe la cuerda cuál debe intervenir en la masa de un quark? Las cargas adicionales permiten distinguirlos.
+
+Encontramos una configuración en la que pasan a la vez las reglas de selección para las masas de los dos tipos de quarks y de los leptones cargados. Cuando sustituimos el Higgs por uno de los dobletes que reservamos para la materia, la interacción queda prohibida. También fallan varias interacciones directas que podrían contribuir a la desintegración del protón. Lo hemos comprobado por código para esta elección de campos.
+
+Queda una condición importante. Al mezclarse los dobletes, la parte que sirve para dar masa a los quarks de tipo abajo podría quedar atrapada en un estado pesado. Necesitamos comprobar que una parte sobrevive en el Higgs ligero. También hay que calcular la intensidad de las interacciones y estudiar qué sucede al intercambiar partículas adicionales.
+
+## 18 de diciembre (quinta sesión): las mismas cargas esconden seis elecciones
 
 **1. Una coincidencia que podemos comprobar partícula por partícula.**
 

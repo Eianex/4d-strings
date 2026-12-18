@@ -1,5 +1,11 @@
 # Avances de Astra
 
+## 18 de diciembre de 2026 · Separar la materia del Higgs
+
+**R2322, comprobado por código.** En otra elección de seis singletes del punto mixto, las cargas protegen dos bloques de materia. Los filtros admiten simultáneamente operadores de quarks de tipo arriba, abajo y leptones cargados. Varias interacciones directas que violarían el número bariónico o leptónico quedan prohibidas en esos bloques. Siguen abiertos los intercambios indirectos.
+
+**R2323, argumento algebraico condicionado.** Con la selección de esfera se pueden anular las tres fuentes de materia restantes y un determinante de masa. Falta resolver la mezcla con otro doblete para que el Higgs ligero tenga la componente necesaria. [Cálculo y condiciones](notes/tri-cycle-separation.md).
+
 ## 18 de diciembre de 2026 · Las mismas cargas visibles admiten seis agrupaciones
 
 **R2320, comprobado por código.** En el espectro de 190 componentes hay seis maneras de seleccionar tres copias de las 27 cargas de R5012 usando el sector dos y dos bloques completos del sector cinco. Coinciden todos los pesos visibles y la razón de normalizaciones, cinco tercios. El resto incluye seis parejas de tripletes, seis de dobletes, los dos adjuntos y 38 singletes.

@@ -14517,3 +14517,94 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R2080", "R2081", "R2083", "R2084", "R2085", "R2086"]
 evidence = ["notes/front-b-43.md"]
+[[result]]
+id = "R2180"
+title = "Front A-27 allowed k_Y per level: with SU(3) and SU(2) at level k (k2 = k3 = k) an even gauge lattice gives k_Y in 4N - 7k/3: k = 1 {5/3, 17/3, 29/3}, k = 2 {10/3, 22/3, 34/3}, k = 3 {1, 5, 9}, k = 6 {2, 6, 10}; the GUT value 5k/3 is allowed at every level (|phi_Y|^2 = 2k, 3(5k/3) + 7k = 12k), 1st, 1st, 2nd and 3rd in the list; mixed levels follow 3 k_Y + 3 k2 + 4 k3 = 0 mod 12 (e.g. (1, 3): {3, 7, 11}; (3, 2): {7/3, 19/3})"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2100"]
+assumptions = ["the gauge lattice (dual of the charge lattice of every sector) is even, as in R2100"]
+evidence = ["tests/test_front_a27.py::test_r2180_allowed_ky_per_level", "notes/front-a-27.md"]
+
+[[result]]
+id = "R2181"
+title = "Front A-27 the X-type vector at level k: x_X = a1 + a2 - phi_Y/k (k_Y = 5k/3) has Cartan norm 2/k and minimal conformal weight h_X = h(3) + h(2) + Y^2/k_Y = 1, 53/80, 23/45, 269/864 at k = 1, 2, 3, 6; the spectral flow e^{i phi_Y.X} put in the theory by integral charges has weight |phi_Y|^2/2 = k, a current (the X boson, SU(5) forced, R2101) only at k = 1; at k >= 2 it is the extremal state of k X's and forces nothing: X is a gauge boson only if the model has SU(5)_k, and can be massive or massless matter (h_X < 1)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2100", "R2101", "R2103"]
+evidence = ["tests/test_front_a27.py::test_r2181_x_vector_norm_weight_and_flow", "notes/front-a-27.md"]
+
+[[result]]
+id = "R2182"
+title = "Front A-27 massless reps and the cubic anomaly per level: SU(3)_k reps with a + b <= k and h <= 1 are {1, 3} (k = 1), + {6, 8} (k = 2), + {10, 15} (k = 3), + {24, 27} (k = 6); SU(2) up to isospin k/2; anomalies A(3, 6, 10, 15, 24) = 1, 7, 27, 14, 64. Only at level one does SU(3)^3 anomaly freedom force net #3bar = net #3 (antiquarks guaranteed by quarks); at k >= 2 sextets (and decuplets, 15s, 24s) can cancel the family triplets instead"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2024"]
+evidence = ["tests/test_front_a27.py::test_r2182_massless_reps_and_anomaly", "notes/front-a-27.md"]
+
+[[result]]
+id = "R2183"
+title = "Front A-27 triality lock lemma at any level: in a Z_N orbifold with all gauge bosons untwisted, if colour triality is constant on each sector (all states) it is additive under fusion, so t(j) = j t1 mod 3 and 3 | N when t1 != 0; then no gauge boson is a colour triplet (the X-type vector is never a gauge boson, so 5k/3 needs no SU(5) at any level) and the point-group rule j1 + j2 + j3 = 0 mod N implies triality conservation. At level one (R2101 hypotheses) the lock is impossible: omega = (a1 + 2 a2)/3 has norm 2/3, is not in the self-dual lattice, and untwisted massive states fill it (E8 vectors of norm <= 2: 79/81/81 in trialities 0/1/2; D10E7^2(a) has Q untwisted, R1907)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2021", "R2043", "R2101", "R1907"]
+assumptions = ["every nontrivial sector twists the right-moving internal space (no twisted vectors), true for Z3, Z6-I, Z6-II"]
+evidence = ["tests/test_front_a27.py::test_r2183_lock_homomorphism_and_level_one", "notes/front-a-27.md"]
+
+[[result]]
+id = "R2184"
+title = "Front A-27 placement under the lock (t1 = 1): Q in sectors with j = 1 mod 3, u^c and d^c in j = 2 mod 3, L, e^c, H in j = 0 mod 3. Z3 (1,1,-2)/3: only theta^1 has left-chiral coloured fields, so never Q and u^c together (no-go at any level); Z6-I (1,1,-2)/6: Q in theta^1 and u^c in theta^2 both chiral automatically (isolated fixed points), Yukawa sectors (1,2,3) only; Z6-II (1,2,-3)/6: Q in theta^1 (or theta^4), u^c only in theta^2, which has a fixed torus so its chirality is not automatic; Yukawa sectors (1,2,3) and (4,2,0)"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2183"]
+assumptions = ["N = 1 helicity rule: a sector with only fixed points gives one helicity (left for j < N/2), a sector with a fixed torus can give both"]
+evidence = ["tests/test_front_a27.py::test_r2184_placement_z3_z6", "notes/front-a-27.md"]
+
+[[result]]
+id = "R2185"
+title = "Front A-27 clean statement at level six: with families on the fixed points (theta^1 of Z6-II, forced by 3 net = 3 fixed points, R1764) and the lock, the chiral Standard Model exists iff theta^2 has net chirality in antitriplets (otherwise sextets pay the family anomaly, as in the D1 = 6 model of front-b-42); then up and down Yukawas sit in sectors (theta^1, theta^2, theta^3): 1/6 + 1/3 + 1/2 = 1 as a selection rule. Tension: Z6-I would give chiral antiquarks for free but not 3 net fixed-point families"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2182", "R2183", "R2184", "R1764", "R2042", "R2043"]
+evidence = ["notes/front-a-27.md"]
+
+[[result]]
+id = "R2186"
+title = "Front A-27 coupling cost per level: MSSM one loop alpha_U^-1 = 24.3 at M_U = 2.0e16 GeV; alpha_string = k alpha_U = 0.041, 0.082, 0.123, 0.247 and Kaplunovsky M_string = 3.8, 5.4, 6.6, 9.3 x 10^17 GeV (factor sqrt k; M_string/M_U = 19, 27, 33, 46) at k = 1, 2, 3, 6. Mixed levels: of (k2, k3) in {1,2,3,6}^2 only k2 = k3 fits the measured couplings (scale in [1e15 GeV, M_Planck] and k_Y within 5% of an allowed value; then k_Y = 5k/3); with SM content none fits"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2024", "R2180"]
+evidence = ["tests/test_front_a27.py::test_r2186_coupling_cost_and_mixed_levels", "notes/front-a-27.md"]
+
+[[result]]
+id = "R2187"
+title = "Front A-27 level map k = 1, 2, 3, 6: k = 1 capped (5/3 forces the X boson; antiquarks guaranteed; no lock), k = 2 (10/3 first allowed, X free, sextets, no lock in known constructions), k = 3 (5 second allowed; the E8^3/Z3 permutation route has no lock; Z3 + lock is a no-go), k = 6 (10 third allowed, lock present in fixed-point models, X is family matter of norm 1/3, antiquarks only from theta^2). Checked against E8^3(a)/MODEL_B (k = 1: 5/3, 17/3; 11/3 not allowed) and M24, N(D4^6) (k = 6: k2 = k3 = 6, k_Y = 10, X-type norm 1/3). Most promising: level 6, missing only a chiral theta^2"
+owner = "opus-5.5-high"
+claim_issue = 605
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2180", "R2181", "R2182", "R2183", "R2184", "R2185", "R2186", "R2062", "R2104"]
+evidence = ["tests/test_front_a27.py::test_r2187_level_map", "tests/test_front_a27.py::test_r2187_level_six_row_on_models", "notes/front-a-27.md"]
+slow_evidence = ["tests/test_front_a27.py::test_r2187_level_six_row_on_models"]

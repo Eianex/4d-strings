@@ -11173,6 +11173,7 @@ date = "2026-12-17"
 depends_on = ["R1363", "R1365", "R1357", "R1356"]
 assumptions = ["relies on R1363 for the texture; PDG ratios as in R1356"]
 evidence = ["tests/test_front_b21.py::test_r1366_circulant_masses_at_the_leech_point", "notes/front-b-21.md"]
+
 [[result]]
 id = "R1440"
 title = "Front B-22: in a Z6-I model (K = N ∩ F = A2, right lattice E6) the number of 1/6-sector copies is D_1 = 3 D_L / i, with D_L^2 = 1296 / det N^w = product of the nonzero elementary divisors of w - 1 on N, and i = [N^w : K + K'] in {1, 3}; D_1 = 3 exactly iff D_L = i. For a Weyl element det N^w = prod_j det(Q_j^{w_j}) / |G_w|^2 (G_w the glue words whose cosets all contain fixed vectors). Checked on front-b-19's elements I (D_L = 4, i = 1, D_1 = 12) and IV (6, 3, 6) and on all ten (D_L, i) types of N(E6^4)"
@@ -11243,3 +11244,86 @@ state = "active"
 date = "2026-12-17"
 depends_on = ["R1441", "R1442", "R1443", "R1444", "R1401", "R1505", "R1421"]
 evidence = ["notes/front-b-22.md"]
+[[result]]
+id = "R1370"
+title = "Front B-23 (Q1): the 8 order-3 elements of the 48-element kernel of Stab(Leech) (internal, trivial on F_3^2) come in 4 inverse pairs; each fixes a rank-6 lattice F_k of det 432 and signature (4, 2) containing L_R (a complex 2-dim sub-ball through the Leech point). In the window (majorant <= 20) its cusps are 6 of type det 3 with 72 roots (E6, family-blind) and 12 of type det 27 with 18 roots on the family lines X (9) and Z/other (3). At every det-27 cusp I of F_k: k fixes I pointwise, K = I^perp/I is exactly A2 ⊕ A2 ⊕ A2 with theta = omega on each copy, k permutes the three copies cyclically (fixing the diagonal A2), and <I, L_omega> = 2Z"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1364", "R1360", "R1350"]
+assumptions = ["cusp census in the window of Leech-point majorant <= 20 restricted to F_k (as in front_b20.fixed_disc_cusps)"]
+evidence = ["tests/test_front_b23.py::test_r1370_kernel_order_three_elements_fix_a_two_dim_sub_ball", "tests/test_front_b23.py::test_r1370_fixed_sub_ball_reaches_family_cusps_of_type_a2_cubed", "notes/front-b-23.md"]
+
+[[result]]
+id = "R1371"
+title = "Front B-23 (Q1): moving inside F_k ⊗ C from the Leech point towards a det-27 cusp, the family norms of R1343 (Siegel theta of L_omega at tau = rho split by the family translation along I) satisfy N_1 = N_2, N_0/Im T -> (2/sqrt3) Theta_{A2}(rho)^3 = 1.066952 (the product of three identical A2 factors, to 1e-6) and sqrt(N_1/N_0) -> kappa' 3 e^{-2 pi Im T/3} with kappa' = 0.60845 in the X and Z/other frames (close to, but not exactly, 1/(sqrt3 Theta_{A2}(rho)^2)). The Leech point has height 0.0722 (X frames) or 0.2165 (Z/other frames). So F_k is a symmetric locus, of complex dimension 2, that does reach family cusps with the exponential hierarchy (it refines R1355/R1357, which only looked at the transvection fixed loci and the Wilson-line-free sub-ball)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1370", "R1343", "R1354"]
+assumptions = ["N_j read as |y_j|^2 only in the geometric limit, as in R1343/R1347; double-precision floor reached for Im T > ~5"]
+evidence = ["tests/test_front_b23.py::test_r1371_leading_coefficient_at_det27_cusps_is_a2_cubed", "tests/test_front_b23.py::test_r1371_leech_point_in_the_det27_frames", "notes/front-b-23.md"]
+
+[[result]]
+id = "R1372"
+title = "Front B-23 (Q1 answer): the kernel Z3 does not force y(Leech) = 0. Near a det-27 cusp of F_k the leading coupling factorises into the torus part (on which k acts trivially) and three identical chiral A2 factors that k permutes cyclically; the canonical lift of a permutation of identical factors gives the factorised three-point coupling no phase, any other consistent lift differs by quantum-symmetry characters that cancel on allowed couplings (R1364), and the phase is a discrete invariant constant on the connected sub-ball F_k. Hence k acts trivially on the Yukawa channel at the Leech point too, and with R1363 y(Leech) is proportional to (2, -1, -1) and not forced to vanish (its Siegel norm is 0.961, R1344). Not checked: the contribution of the zeta6 and -1 blocks of 6A to the phase, and a direct computation of the twisted three-point function"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1370", "R1371", "R1363", "R1364"]
+assumptions = ["chiral factorisation of the coupling near the cusp (as in R1363); canonical permutation lift on the A2^3 twisted ground states; the other 6A blocks contribute no extra phase (not checked)"]
+evidence = ["tests/test_front_b23.py::test_r1370_fixed_sub_ball_reaches_family_cusps_of_type_a2_cubed", "tests/test_front_b23.py::test_r1371_leading_coefficient_at_det27_cusps_is_a2_cubed", "notes/front-b-23.md"]
+
+[[result]]
+id = "R1373"
+title = "Front B-23 (Q2): on the Wilson-line-free sub-ball the family ratio is an algebraic function of the j-invariant of the 1/3-plane torus: j(T) = 27 (1 + 8x)^3 / (x (1 - x)^3) with x = (y1/y0)^3 = (Theta_{A2+w}/Theta_{A2})^3 (Borwein cubic identity, checked to 1e-8 relative), so |y1/y0| ≈ 3 |j|^{-1/3} for large Im T. The PDG heights of R1356 mean |j| ≈ 1.3e5 (m_mu/m_tau alone), 1.0e6 (lepton fit, Im T = 2.20), 6.7e7 (m_c/m_t) and 5.4e8 (up-quark fit, Im T = 3.20). The T-duality group of the sub-ball contains SL(2, Z)_T: the B-shift and the inversion are integer isometries of Gamma^{2,2} commuting with the torus rotation that realise T -> T + 1 and T -> -1/T, and they extend to Gamma by R1365"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1356", "R1365", "R1330"]
+assumptions = ["J. M. Borwein, P. B. Borwein, Trans. AMS 323 (1991) 691 for the cubic theta functions (the identity itself is checked numerically here)"]
+evidence = ["tests/test_front_b23.py::test_r1372_family_ratio_is_an_algebraic_function_of_j", "tests/test_front_b23.py::test_r1373_sl2z_acts_on_the_wilson_line_free_sub_ball", "notes/front-b-23.md"]
+
+[[result]]
+id = "R1374"
+title = "Front B-23 (Q2): the T-dependence of the one-loop gauge thresholds of the sector that leaves the 1/3 plane untwisted (theta^3), -log(Im T |eta(T)|^4) (Dixon-Kaplunovsky-Louis), is stationary in the fundamental domain only where E2_hat = E2 - 3/(pi Im T) vanishes: at T = i (saddle) and T = rho (global minimum, 1.0335 vs 1.0547 at i). T = rho is SL(2, Z)-equivalent to the SU(3) point T0 = rho - 1, where y ∝ (2, -1, -1) (R1362): the threshold prefers the same 'two heavy + one massless' texture as the Leech point"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1373", "R1362"]
+assumptions = ["the theta^3 sector is the only one in which the 1/3 plane is untwisted, so it is the only source of T-dependent thresholds (orbifold argument, not a computation of the beta coefficient)"]
+evidence = ["tests/test_front_b23.py::test_r1373_dkl_threshold_extrema_only_at_self_dual_points", "notes/front-b-23.md"]
+
+[[result]]
+id = "R1375"
+title = "Front B-23 (Q2): with N = 1 spacetime supersymmetry (Z6-II right twist) the one-loop vacuum energy vanishes and T is flat in perturbation theory; with gaugino condensation and the modular-invariant threshold, W = h(S) eta(T)^{-2k}, K = -k log(2 Im T), the potential V = (2 Im T |eta|^4)^{-k}[(k pi^2 Im T^2/9)|E2_hat|^2 - 3 + Lambda_S] has its minimum at Im T = 1.234 (k = 3, the Font-Ibanez-Lust-Quevedo value, reproduced) or 1.309 (k = 1), Re T = 0, and at the self-dual points i, rho once the dilaton F-term Lambda_S >= 1. There |y1/y0| = 0.19-0.23 (0.37 at i, 0.5 at rho), far from 0.06 and 0.007: no natural minimum at Im T ≈ 2-3.5"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1373", "R1374", "R305"]
+assumptions = ["the Leech model keeps N = 1 (Z6-II with 1/6 + 1/3 = 1/2, R305); single-condensate ansatz with H(j) = 1; standard supergravity formula; minimum searched on a grid of the fundamental domain with Im T <= 4"]
+evidence = ["tests/test_front_b23.py::test_r1374_condensate_minimum_stays_near_self_dual_region", "notes/front-b-23.md"]
+
+[[result]]
+id = "R1376"
+title = "Front B-23 (Q3, bigger picture, honest): the statement 'the torus whose three fixed points give D = 4, chirality and the 3 also fixes its own size, and that size sets the mass hierarchy' is NOT supported. Every natural T-potential found (DKL threshold, single gaugino condensate) sits in the self-dual region Im T ≈ 0.87-1.3, where |j| ≲ 5e3 and the families are O(1) apart. The hierarchy needs |j(T)| ≈ 1e5-1e9; in the modular-invariant class W = eta^{-2k} H(j) a minimum there requires a parameter of the same size in H (for example a zero at j_* ≈ 1e6), so the hierarchy is an input, not an output. Extra ingredient needed: a mechanism that makes |j| large naturally (two condensates with a racetrack in T, or a non-supersymmetric one-loop potential whose leading boson-fermion term cancels so that e^{-2 pi Im T/3} terms compete); not computed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R1373", "R1374", "R1375", "R1357", "R1366"]
+assumptions = ["only the potentials of R1374/R1375 examined; the racetrack and non-supersymmetric alternatives are ideas to check"]
+evidence = ["tests/test_front_b23.py::test_r1372_family_ratio_is_an_algebraic_function_of_j", "tests/test_front_b23.py::test_r1374_condensate_minimum_stays_near_self_dual_region", "notes/front-b-23.md"]

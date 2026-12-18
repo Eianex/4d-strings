@@ -1,6 +1,16 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, trigésima cuarta entrada): los antiquarks solo pueden venir de un sitio
+## Lo último (18 de diciembre, trigésima quinta entrada): las cargas ½ sí van atadas a una fuerza oculta, pero esa fuerza no las encierra
+
+En los modelos de nivel 1 con peso de la hipercarga 11/3 aparecían partículas sin color de carga ±½, y en la naturaleza nunca se ha visto una carga fraccionaria libre. La esperanza era que una fuerza oculta del modelo, de tipo SU(2), las encerrara en parejas de carga entera, igual que la fuerza fuerte encierra a los quarks dentro del protón.
+
+**Lo que se cumple.** La relación es exacta: una partícula tiene carga fraccionaria si y solo si siente esa fuerza oculta. *Confianza: comprobado con código.*
+
+**Lo que falla.** Que una fuerza encierre depende de cuántas partículas la sienten. Con demasiadas, la fuerza se debilita a baja energía en vez de fortalecerse; es lo contrario de la libertad asintótica de la fuerza fuerte. Con supersimetría, una SU(2) solo encierra si la sienten como mucho 6 dobletes. Aquí la sienten 14 o 18. *Confianza: comprobado con código y resultados conocidos de la literatura.*
+
+**Lo que deja.** Es el mismo mecanismo que en el otro frente, la carga atada a una fuerza, pero allí, a nivel 6, el candado llega sin necesitar ninguna fuerza que encierre. Un agente prepara ahora el «mapa de niveles»: qué pasa con el peso de la hipercarga, la gran unificación y los antiquarks a niveles 1, 2, 3 y 6.
+
+## 18 de diciembre (trigésima cuarta entrada): los antiquarks solo pueden venir de un sitio
 
 En el Modelo Estándar cada familia tiene quarks (los tripletes de color) y antiquarks (los antitripletes) con quiralidades distintas. En nuestros modelos con color sobre las familias de los puntos fijos, esas familias salen siempre como quarks.
 

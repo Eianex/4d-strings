@@ -4,6 +4,18 @@
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 18 de diciembre de 2026 (trigésima quinta entrada) · Frente A, parte 26: la rendija de 11/3 — las cargas ½ van ligadas exactamente a una SU(2) oculta, pero esa SU(2) no confina
+
+**Qué salió.**
+- **R2160–R2161.** En E8³(a), a k_Y = 11/3 y 35/3, Q + t/3 ≡ T3_i + T3_j (mod 1) para todo estado de la cuerda. Por tanto, carga fraccionaria ⇔ doblete de una de las dos SU(2) ocultas. Lo mismo ocurre en D10E7²(a) a 14/3, con SU(2)₆. En cambio, la lectura 11/3 de D10 deja cargas fraccionarias libres. *Comprobado con código.*
+- **R2162–R2163.** Hay 18 dobletes por SU(2) oculta (b = −3) en E8³(a) y 14 en D10 (b = −1). Con superpartners, SU(2) solo confina si tiene n ≤ 6 dobletes. Λ_h ≈ 4,6·10⁶ GeV si no queda ningún doblete ligero. *Código + literatura (Intriligator–Seiberg hep-th/9509066).*
+- **R2165–R2166.** D10 a 14/3 pasa la ruptura, pero solo 0–2 dobletes ganan masa a orden cúbico, así que no confina. Sin superpartners, Λ_h ≈ 10⁻²–10⁻⁷ GeV (quirks, Kang–Luty 0805.4642). Además los acoplamientos fallan. *Comprobado con código.*
+- **R2167, conclusión.** El candado es exacto, pero no hay confinamiento. Es el análogo a nivel 1 del candado de trialidad de color: la hipercarga queda atada al centro de un grupo no abeliano. A nivel 6 el candado llega sin necesitar un grupo que confine. *Argumento físico.*
+
+**Siguiente:** el mapa de niveles (k = 1, 2, 3, 6) con k_Y permitida, GUT necesaria o no, dónde van los antiquarks y el coste en acoplamientos (front-a-27).
+
+**Registro:** R2160–R2167.
+
 ## 18 de diciembre de 2026 (trigésima cuarta entrada) · Frente B, parte 42: con D₁ = 3 caben como mucho dos líneas no abelianas; el candado de trialidad del color manda los antiquarks al sector ⅓
 
 **Qué salió.**

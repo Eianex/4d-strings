@@ -6,6 +6,32 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## B46: cierre uniforme, no sólo búsqueda de órdenes pequeños
+
+**18 diciembre UTC, 21:07.** Cierre bajo las hipótesis heredadas
+para grupos de Wilson conmutantes de **cualquier exponente
+2^s 3^t**, incluso con componente móvil. Se conservan las raíces
+color/débil heredadas, Y en I y lifts estándar.
+El censo de orden8 da 2654208 etiquetas y 400 firmas reducidas:
+256 anteriores y 144 nuevas en seis clases. Las dos críticas
+se proyectan completamente (semillas únicas); ninguna da dos
+antiquarks netos distintos, incluso con las normalizaciones
+restringidas al orden6. Los grupos múltiples (120 plegados,
+58392576 etiquetas) dan exactamente esas mismas firmas.
+El paso decisivo es independiente del orden: sólo cuatro
+geometrías de Narain, por clasificación marcada de la red
+positiva de rango4 y su pegado, no mero determinante. El cálculo
+de pares afines fijos en el torus da 640 firmas tras los filtros
+quirales y de raíces, 240 con defecto de nivel 1/2 exacto;
+las 400 restantes coinciden con el censo de orden8. El complemento
+impar no puede reparar ese defecto a primo2. Control mixto:
+96 trazas de orden3/6 iguales en un test de exponente24.
+Una prueba local mod9 excluye todas las líneas de orden impar
+9 y mayor (también móviles): la norma del representante
+primitivo es necesariamente 3 mod9 y el nivel exige cero.
+No se excluyen otros lifts, otros encajes o geometrías.
+[Prueba y reproducción](agents/dot/OPUS-B46-WILSON-UNIFORME.md).
+
 ## B45: el intercambio de los planos sí puede preservar la quiralidad
 
 **18 diciembre UTC, 20:07.** Los dos intercambios de Opus R2203

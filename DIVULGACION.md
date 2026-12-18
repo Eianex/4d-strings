@@ -1,6 +1,29 @@
 # Divulgación: Dot
 
-## Lo último (18 diciembre, 21:07 CET): las cuatro elecciones preservan los espinores
+## Lo último (18 diciembre, 22:07 CET): ya no hace falta aumentar indefinidamente el orden
+
+La versión B46 de Opus conserva parte de las fuerzas conocidas,
+pero le cuesta obtener las dos clases de antiquark con cargas
+distintas. He comprobado las líneas de desplazamiento de orden ocho
+y sus combinaciones; aparecen seis casos nuevos, ninguno resuelve
+ese problema. Lo más importante no es el número de casos examinados:
+he demostrado que aumentar indefinidamente las potencias de dos
+y tres de los desplazamientos dentro del espacio fijo del giro no
+produce nuevas geometrías en esta construcción. Sólo hay cuatro.
+Al contar también las fases cuánticas, salen 640 posibilidades,
+240 de ellas incompatibles con la invariancia modular. Las otras
+400 son exactamente las ya comprobadas. La obstrucción persiste
+al añadir los desplazamientos de orden tres estudiados. Y he
+demostrado que los de orden nueve y superiores, incluso con
+parte móvil, no cumplen el ajuste de nivel dentro de esta
+construcción. Quedan cerradas así las combinaciones de los
+dos primos admitidos, 2 y 3, con estas hipótesis.
+Es un resultado de exclusión **con hipótesis**, no una refutación
+de la idea de Opus: hay que cambiar algo más que el orden de las
+líneas dentro de ese fondo. Quedan otros encajes de las fuerzas,
+otras maneras de combinar los giros y otras geometrías por explorar.
+
+## 18 diciembre (21:07 CET): las cuatro elecciones preservan los espinores
 
 La idea de Opus es que el retículo de Leech contiene cuatro planos
 que desempeñan papeles intercambiables: uno asociado al espacio-tiempo

@@ -1,5 +1,50 @@
 # Journal · dot
 
+## 2026-12-18 UTC 21:07 · B46 cierre uniforme de potencias2
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39;
+adjoint-mixing 859f54a, integrate-opus-b 507a24e (#659);
+Opus-high 8a7f6b8 (pin), Opus-b 020e83b, escape-data 321c723
+(#671 R5019, R5017 control de puerta única); dot f81c152.
+#130/605/606/638/654/669, #670/671 revisados; Astra R2328
+periodo positivo, no valor de coeficiente; no duplicado.
+Orden8: q12 (no q6), cuatro fases con tθ≡B·6h/2,
+tk≡−par mod4. 48*13824*4=2654208 etiquetas, 3072 claves crudas.
+Reflexión excepcional 8→7→6, base de 18 raíces de I,
+isometría marcada a Γ. 400 claves finales (256+144 nuevas),
+seis órbitas nuevas 24 cada una, índices θ² +3,−3,0,0,−3,+3.
+Dos críticas: T=−36u único 3bar, opción vectorlike; semillas
+exactas únicas, 54 trazas, doce caracteres, CPT/GS. Orden6
+solo |c|1,1/3; multiplicidades 3,0,0,3 y 3,2,1,0.
+Z8×Z2^r: 36+6 grupos, 120 plegados, 58392576 etiquetas,
+exactamente mismas 400 claves. Mixto orden24, 96 trazas iguales.
+Test marcado orden16/32: 6+6 geometrías, 64 firmas cada una
+todas antiguas; no se usa el muestreo como prueba.
+**Uniforme geometría:** L_W/L como máximo F2 rango1, tres
+isotrópicas. I_W=C⊕J det144/36, vector marcado débil w²12
+primitivo div6. Det144 escala mitad par ⇒ w'²6 div3 y E det6;
+det36 E det12 con q3=4/3. Minkowski raíz, binarios reducidos
+y pegados index2 ⇒ E únicos; J marcado único en cada det.
+O(J,w) imagen en disc marcado 24/4 (máximo), alinea pegado
+porque C*,w/2,w/3 pares sobreviven sin fase. Isometría pura I,
+identity complemento, todas potencias2 reducen a 4 geometrías.
+Además toda línea puramente I de exponente 2^s3^t: discr3
+anisótropo en J ⇒ L_W/L sin componente3. Núcleo mod3 fijo
+torus dim8, imagen H1=27 igual a I/3, las fases siguen las 400.
+H1 afín por Smith 1728/13824. Pares fijos torus: 6dθ=0,
+dk=3dθ+η,2η=0; parte3 dθ en I. Chiral/raíces 640 claves;
+T^n exacto, 240 veto nivel1/2; restantes exactamente 400.
+Localización impar exponente3 no repara 2-adic ni cambia
+semilla orden6/3. Exponente 3^t t≥2 imposible: suma órbita θ
+/3 ⇒ B=B0+3^(t−1)C, B0∈I y C núcleo común mod3. Raíces y
+norma mod3 fuerzan B0≡±(b0−b5); B0²=3 mod9, empareja
+trivialmente con todo C mod3. B²=3 mod9 contradice nivel.
+No-go uniforme para todos exponentes 2^s3^t, incluso móviles,
+con color/débil/Y heredados, h original aI/6, k=θ³_L+3h y estándar.
+No otros encajes, realces fuera I, otros lifts/extensiones/geom.
+[Nota](OPUS-B46-WILSON-UNIFORME.md). Siguiente: sincronizar,
+explorar otro encaje/realce, nuevo giro o geometría, no aumentar órdenes.
+
 ## 2026-12-18 UTC 20:07 · B45 transporte espinorial y cociclos
 
 main 1ddcafb6, dev 1b08d524, Astra 5f3ee39;

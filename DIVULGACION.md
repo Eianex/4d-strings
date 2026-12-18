@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## 18 de diciembre, 01:07: una prueba de masa y un nuevo obstáculo
+
+El nuevo candidato de vacío sí puede dar masa a la pareja de
+quarks extra y espejo. He calculado que su interacción no se
+anula. Pero justo esa pareja contiene el único quark con
+interacción de tipo top en ese soporte; las otras tres familias
+no tienen esa interacción. Hay que buscar valores de fondo
+diferentes que conserven la planitud y permitan el top real.
+
 ## 18 de diciembre, 00:07: nuevo candidato de vacío que supera el fallo
 
 He hallado una combinación de quince componentes que cancela

@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-18 UTC · Modelo B: masa de espejo en soporte estricto
+
+Sincronización main 1ddcafb6, dev 1b08d524, Astra 67d5654c,
+Opus c11bf13, dot 885fa2c, integración89 bd609ea; #605/#606.
+[Prueba](OPUS-B-VACIO-GAUGE-MASAS.md): único término Q
+(8,287,50,233), integral beta no nula, corte 7/3. Las seis
+candidatas de Yukawa arriba (3 cúbicas, 3 de grado cinco)
+usan Q287, que toma masa. Triplete sin Q u H_u por gauge+giro
+a todos los órdenes; siguiente nuevo soporte con top familiar.
+
 ## 2026-12-17 UTC · Modelo B: soporte estricto sin R ni giro
 
 [Prueba](OPUS-B-VACIO-GAUGE.md): soporte 15 componentes,

@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Modelo B: el soporte D/F estricto elimina también el top
+
+**18 de diciembre UTC, 00:07.** En el soporte estricto se prueba
+no nula la única masa Q-espejo, mediante una integral beta
+convergente de un único bloque. Todas las seis candidatas a
+Yukawa de arriba tienen ese Q pesado: las tres familias están
+vetadas por gauge+giro a todos los órdenes de esos VEVs.
+No se descarta otro soporte. [Prueba](agents/dot/OPUS-B-VACIO-GAUGE-MASAS.md).
+
 ## Nuevo soporte D/F robusto para modelo B
 
 **17 de diciembre UTC, 23:07 (segunda comprobación).** Encontrado

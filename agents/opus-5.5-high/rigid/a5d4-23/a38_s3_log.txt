@@ -1,0 +1,32 @@
+U [np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(3), np.int64(2), np.int64(1), np.int64(0), np.int64(0), np.int64(0), np.int64(2), np.int64(4), np.int64(2), np.int64(1), np.int64(2), np.int64(3), np.int64(1), np.int64(2), np.int64(3), np.int64(1), np.int64(2), np.int64(3)]
+W [np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(-2), np.int64(0), np.int64(2), np.int64(2), np.int64(4), np.int64(2), np.int64(-2), np.int64(-4), np.int64(-2), np.int64(0), np.int64(0), np.int64(0), np.int64(2), np.int64(0), np.int64(-2), np.int64(0), np.int64(0), np.int64(0)]
+fields 336 distinct 336 anomalous False 53s
+charges with vertices 336 all fields covered True vertex counts Counter({1: 336}) 66s
+E [['0', '5', '0', '1', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '-2', '1', '0', '-30', '1', '0', '-18', '0'], ['0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '1', '0', '1', '-2', '0', '0', '0', '0', '0', '0'], ['0', '-3', '1', '-1', '-1', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '0', '18', '-1', '0', '12', '0']]
+Y ['0', '-8/3', '0', '-1/3', '1/2', '0', '0', '-3/2', '0', '0', '0', '1', '1/3', '0', '0', '0', '0', '16', '-5/6', '0', '10', '0']
+kY 11/3
+net True
+fractional multiplets 0
+support 0: 17 vevs, |n0| = 34, stabiliser (6, 2, 1, (2, 2, 2, 6)), I: ('dead', None), towers 100: {'dead': 63, 'pass': 19, 'alive': 18}, lowest passing [3, 3, 3, 3, 3, 3, 5, 5]  83s
+support 1: 17 vevs, |n0| = 43, stabiliser (6, 2, 1, (2, 2, 2, 6)), I: ('alive', [0, 3]), towers 100: {'alive': 82, 'pass': 18}, lowest passing [3, 3, 3, 3, 5, 5, 5, 5]  93s
+support 2: 17 vevs, |n0| = 42, stabiliser (6, 2, 1, (2, 2, 2, 6)), I: ('alive', [1, 4]), towers 100: {'alive': 78, 'pass': 22}, lowest passing [3, 3, 3, 5, 7, 7, 11, 11]  99s
+support 3: 17 vevs, |n0| = 34, stabiliser (6, 2, 1, (2, 2, 2, 6)), I: ('dead', None), towers 100: {'dead': 63, 'pass': 27, 'alive': 10}, lowest passing [3, 3, 3, 3, 5, 5, 7, 9]  106s
+support 4: 17 vevs, |n0| = 56, stabiliser (6, 2, 1, (2, 2, 2, 6)), I: ('alive', [0, 3]), towers 100: {'pass': 13, 'alive': 87}, lowest passing [3, 3, 3, 13, 13, 14, 15, 16]  116s
+support 5: 17 vevs, |n0| = 48, stabiliser (6, 2, 1, (2, 2, 2, 6)), I: ('dead', None), towers 100: {'alive': 15, 'pass': 16, 'dead': 69}, lowest passing [3, 3, 3, 5, 7, 11, 22, 24]  130s
+support 6: 17 vevs, |n0| = 42, stabiliser (6, 2, 1, (2, 2, 2, 6)), I: ('alive', [1, 4]), towers 100: {'alive': 78, 'pass': 22}, lowest passing [3, 3, 3, 3, 3, 14, 14, 14]  145s
+support 7: 17 vevs, |n0| = 48, stabiliser (6, 2, 1, (2, 2, 2, 6)), I: ('dead', None), towers 100: {'dead': 66, 'alive': 24, 'pass': 10}, lowest passing [3, 3, 12, 15, 27, 29, 29, 29]  159s
+support 8: 17 vevs, |n0| = 56, stabiliser (6, 2, 1, (2, 2, 2, 6)), I: ('alive', [0, 3]), towers 100: {'alive': 87, 'pass': 13}, lowest passing [3, 3, 3, 3, 3, 3, 5, 6]  172s
+support 9: 17 vevs, |n0| = 53, stabiliser (6, 2, 1, (2, 2, 2, 6)), I: ('dead', None), towers 100: {'alive': 23, 'dead': 64, 'pass': 13}, lowest passing [3, 3, 3, 5, 7, 7, 7, 9]  187s
+support 10: 17 vevs, |n0| = 56, stabiliser (6, 2, 1, (2, 2, 2, 6)), I: ('dead', None), towers 100: {'dead': 62, 'pass': 17, 'alive': 21}, lowest passing [3, 3, 3, 12, 14, 14, 14, 16]  204s
+support 11: 17 vevs, |n0| = 28, stabiliser (6, 2, 1, (2, 2, 2, 6)), I: ('alive', [1, 4]), towers 100: {'alive': 84, 'pass': 16}, lowest passing [3, 3, 3, 12, 18, 23, 25, 25]  215s
+unbroken factor sizes [6, 2, 2, 2] hidden [2, 2]
+   ('1', 'd', Fraction(-1, 2), (0, 0)) 30
+   ('1', 'd', Fraction(1, 2), (0, 0)) 24
+   ('1', 's', Fraction(-1, 1), (0, 0)) 18
+   ('1', 's', Fraction(0, 1), (0, 0)) 117
+   ('1', 's', Fraction(1, 1), (0, 0)) 21
+   ('c', 'd', Fraction(1, 6), (0, 0)) 18
+   ('c', 's', Fraction(-1, 3), (0, 0)) 36
+   ('c', 's', Fraction(-2, 3), (0, 0)) 18
+   ('c', 's', Fraction(1, 3), (0, 0)) 45
+   ('c', 's', Fraction(2, 3), (0, 0)) 9

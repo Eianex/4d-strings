@@ -1,0 +1,45 @@
+== A38_9 record 0 k_Y 11/3 alive 117 target (6, 2, 1, (2, 2, 2, 6)) rank 16
+  17: support 17, kernel 1, fields with sources 94, lowest degrees [3, 3, 3, 3, 3, 3, 4, 5] 19s
+  38: support 17, kernel 1, fields with sources 95, lowest degrees [3, 3, 3, 4, 5, 7, 10, 11] 23s
+  68: support 20, kernel 4, fields with sources 90, lowest degrees [3, 3, 3, 3, 3, 5, 5, 7] 32s
+  88: support 18, kernel 2, fields with sources 95, lowest degrees [3, 3, 3, 3, 3, 3, 4, 4] 39s
+  100: support 19, kernel 3, fields with sources 92, lowest degrees [3, 3, 4, 5, 5, 5, 5, 7] 46s
+  105: support 17, kernel 1, fields with sources 97, lowest degrees [3, 3, 3, 4, 5, 7, 7, 7] 50s
+  107: support 18, kernel 2, fields with sources 94, lowest degrees [3, 3, 3, 3, 3, 3, 3, 4] 56s
+  109: support 17, kernel 1, fields with sources 94, lowest degrees [3, 3, 3, 3, 4, 5, 5, 5] 60s
+  114: support 18, kernel 2, fields with sources 95, lowest degrees [3, 3, 3, 3, 3, 3, 3, 5] 68s
+  119: support 20, kernel 4, fields with sources 91, lowest degrees [3, 3, 3, 3, 3, 3, 4, 4] 75s
+  120: support 19, kernel 3, fields with sources 93, lowest degrees [3, 3, 3, 3, 4, 5, 5, 7] 82s
+  124: support 19, kernel 3, fields with sources 94, lowest degrees [3, 3, 3, 3, 4, 4, 5, 7] 90s
+  150: support 19, kernel 3, fields with sources 93, lowest degrees [3, 3, 3, 3, 3, 4, 4, 4] 97s
+  161: support 17, kernel 1, fields with sources 97, lowest degrees [3, 3, 3, 3, 4, 12, 12, 13] 101s
+  163: support 18, kernel 2, fields with sources 94, lowest degrees [3, 5, 8, 8, 8, 8, 8, 8] 106s
+  172: support 18, kernel 2, fields with sources 92, lowest degrees [3, 3, 3, 3, 3, 3, 3, 4] 113s
+  175: support 18, kernel 2, fields with sources 93, lowest degrees [3, 3, 3, 3, 3, 3, 4, 4] 119s
+  177: support 17, kernel 1, fields with sources 96, lowest degrees [3, 3, 3, 3, 3, 4, 5, 8] 125s
+  179: support 18, kernel 2, fields with sources 93, lowest degrees [3, 3, 4, 5, 5, 8, 10, 10] 133s
+  199: support 18, kernel 2, fields with sources 94, lowest degrees [3, 3, 3, 3, 3, 3, 3, 4] 138s
+  203: support 19, kernel 3, fields with sources 92, lowest degrees [3, 3, 3, 4, 4, 4, 4, 5] 145s
+  204: support 18, kernel 2, fields with sources 95, lowest degrees [3, 3, 3, 3, 3, 3, 4, 4] 148s
+  213: support 17, kernel 1, fields with sources 96, lowest degrees [3, 3, 3, 3, 5, 11, 12, 14] 152s
+  214: support 18, kernel 2, fields with sources 96, lowest degrees [3, 3, 3, 3, 3, 3, 3, 3] 159s
+  230: support 18, kernel 2, fields with sources 94, lowest degrees [3, 3, 3, 3, 5, 12, 12, 13] 166s
+  243: support 17, kernel 1, fields with sources 94, lowest degrees [3, 3, 3, 4, 4, 4, 4, 5] 173s
+  244: support 18, kernel 2, fields with sources 94, lowest degrees [3, 3, 3, 3, 3, 3, 4, 5] 181s
+  250: support 18, kernel 2, fields with sources 92, lowest degrees [3, 3, 3, 4, 4, 4, 4, 4] 191s
+  263: support 19, kernel 3, fields with sources 93, lowest degrees [3, 3, 3, 3, 3, 3, 4, 4] 198s
+  272: support 18, kernel 2, fields with sources 93, lowest degrees [3, 3, 4, 5, 5, 5, 5, 6] 203s
+  273: support 17, kernel 1, fields with sources 94, lowest degrees [3, 3, 3, 3, 5, 5, 7, 9] 207s
+  281: support 18, kernel 2, fields with sources 95, lowest degrees [3, 3, 3, 3, 4, 4, 4, 4] 213s
+  290: support 18, kernel 2, fields with sources 94, lowest degrees [3, 3, 3, 3, 3, 3, 3, 3] 221s
+  306: support 20, kernel 4, fields with sources 92, lowest degrees [3, 3, 3, 3, 3, 3, 3, 3] 232s
+  309: support 17, kernel 1, fields with sources 97, lowest degrees [3, 3, 3, 4, 9, 9, 11, 11] 238s
+  345: support 18, kernel 2, fields with sources 96, lowest degrees [3, 3, 3, 3, 4, 4, 4, 5] 253s
+  346: support 18, kernel 2, fields with sources 93, lowest degrees [3, 3, 3, 3, 3, 4, 4, 4] 261s
+  362: support 19, kernel 3, fields with sources 93, lowest degrees [3, 3, 3, 3, 3, 3, 4, 5] 270s
+  379: support 18, kernel 2, fields with sources 93, lowest degrees [3, 3, 3, 3, 5, 5, 5, 5] 278s
+  380: support 17, kernel 1, fields with sources 94, lowest degrees [3, 3, 3, 11, 13, 13, 13, 14] 284s
+  399: support 17, kernel 1, fields with sources 96, lowest degrees [3, 3, 3, 3, 3, 3, 4, 5] 294s
+attempts {'start': 359, True: 41}
+best (kernel, towers, lowest degree): [(1, 94, 3), (1, 94, 3), (1, 94, 3), (1, 94, 3), (1, 94, 3), (1, 95, 3), (1, 96, 3), (1, 96, 3), (1, 96, 3), (1, 97, 3)]
+done 294s

@@ -1,0 +1,3348 @@
+{
+ "probe": {
+  "key": "(2/3, 1/3, 2/3, 2/3, 2/3, 1/3)",
+  "lines": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "plain_colour": {
+   "1": {
+    "3": 81,
+    "1": 6,
+    "other": 3
+   },
+   "2": {
+    "3": 81,
+    "1": 6,
+    "other": 3
+   }
+  },
+  "rows": [
+   {
+    "coeffs": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1
+    ],
+    "kept_by_projection": {
+     "1": 6,
+     "2": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 304,
+     "1": 162,
+     "2": 0,
+     "3": 204,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "2": 6,
+     "1": 6
+    },
+    "vectors_by_sector": {
+     "0": 12
+    },
+    "neutral_vectors": 0,
+    "colour": {
+     "1": {
+      "3": 81,
+      "other": 3,
+      "1": 6
+     },
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 39
+   },
+   {
+    "coeffs": [
+     0,
+     0,
+     1,
+     2,
+     0,
+     0,
+     0
+    ],
+    "kept_by_projection": {
+     "2": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 496,
+     "1": 162,
+     "2": 0,
+     "3": 236,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "2": 18
+    },
+    "vectors_by_sector": {
+     "0": 18
+    },
+    "neutral_vectors": 8,
+    "colour": {
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 38
+   },
+   {
+    "coeffs": [
+     0,
+     0,
+     1,
+     2,
+     0,
+     2,
+     0
+    ],
+    "kept_by_projection": {
+     "1": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 304,
+     "1": 162,
+     "2": 0,
+     "3": 204,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "1": 6,
+     "2": 6
+    },
+    "vectors_by_sector": {
+     "0": 12
+    },
+    "neutral_vectors": 0,
+    "colour": {
+     "1": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     },
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 39
+   },
+   {
+    "coeffs": [
+     0,
+     0,
+     1,
+     2,
+     1,
+     0,
+     1
+    ],
+    "kept_by_projection": {
+     "2": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 304,
+     "1": 162,
+     "2": 0,
+     "3": 204,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "1": 6,
+     "2": 6
+    },
+    "vectors_by_sector": {
+     "0": 12
+    },
+    "neutral_vectors": 0,
+    "colour": {
+     "1": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     },
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 40
+   },
+   {
+    "coeffs": [
+     0,
+     0,
+     1,
+     2,
+     1,
+     2,
+     1
+    ],
+    "kept_by_projection": {
+     "1": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 304,
+     "1": 162,
+     "2": 0,
+     "3": 204,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "1": 6,
+     "2": 6
+    },
+    "vectors_by_sector": {
+     "0": 12
+    },
+    "neutral_vectors": 0,
+    "colour": {
+     "1": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     },
+     "2": {
+      "3": 81,
+      "other": 3,
+      "1": 6
+     }
+    },
+    "seconds": 40
+   },
+   {
+    "coeffs": [
+     0,
+     0,
+     1,
+     2,
+     2,
+     0,
+     2
+    ],
+    "kept_by_projection": {
+     "2": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 496,
+     "1": 162,
+     "2": 0,
+     "3": 236,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "2": 18
+    },
+    "vectors_by_sector": {
+     "0": 18
+    },
+    "neutral_vectors": 8,
+    "colour": {
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 38
+   },
+   {
+    "coeffs": [
+     0,
+     0,
+     1,
+     2,
+     2,
+     2,
+     2
+    ],
+    "kept_by_projection": {
+     "1": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 304,
+     "1": 162,
+     "2": 0,
+     "3": 204,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "1": 6,
+     "2": 6
+    },
+    "vectors_by_sector": {
+     "0": 12
+    },
+    "neutral_vectors": 0,
+    "colour": {
+     "1": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     },
+     "2": {
+      "3": 81,
+      "other": 3,
+      "1": 6
+     }
+    },
+    "seconds": 39
+   },
+   {
+    "coeffs": [
+     1,
+     1,
+     0,
+     2,
+     0,
+     2,
+     0
+    ],
+    "kept_by_projection": {
+     "1": 6,
+     "2": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 304,
+     "1": 162,
+     "2": 0,
+     "3": 204,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "1": 6,
+     "2": 6
+    },
+    "vectors_by_sector": {
+     "0": 12
+    },
+    "neutral_vectors": 0,
+    "colour": {
+     "1": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     },
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 39
+   },
+   {
+    "coeffs": [
+     1,
+     1,
+     0,
+     2,
+     1,
+     2,
+     1
+    ],
+    "kept_by_projection": {
+     "1": 6,
+     "2": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 304,
+     "1": 162,
+     "2": 0,
+     "3": 204,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "1": 6,
+     "2": 6
+    },
+    "vectors_by_sector": {
+     "0": 12
+    },
+    "neutral_vectors": 0,
+    "colour": {
+     "1": {
+      "3": 81,
+      "other": 3,
+      "1": 6
+     },
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 39
+   },
+   {
+    "coeffs": [
+     1,
+     1,
+     0,
+     2,
+     2,
+     2,
+     2
+    ],
+    "kept_by_projection": {
+     "1": 6,
+     "2": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 304,
+     "1": 162,
+     "2": 0,
+     "3": 204,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "1": 6,
+     "2": 6
+    },
+    "vectors_by_sector": {
+     "0": 12
+    },
+    "neutral_vectors": 0,
+    "colour": {
+     "1": {
+      "3": 81,
+      "other": 3,
+      "1": 6
+     },
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 40
+   },
+   {
+    "coeffs": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     0
+    ],
+    "kept_by_projection": {
+     "1": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 496,
+     "1": 162,
+     "2": 0,
+     "3": 236,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "1": 18
+    },
+    "vectors_by_sector": {
+     "0": 18
+    },
+    "neutral_vectors": 8,
+    "colour": {
+     "1": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 40
+   },
+   {
+    "coeffs": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     2,
+     0
+    ],
+    "kept_by_projection": {
+     "2": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 304,
+     "1": 162,
+     "2": 0,
+     "3": 204,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "2": 6,
+     "1": 6
+    },
+    "vectors_by_sector": {
+     "0": 12
+    },
+    "neutral_vectors": 0,
+    "colour": {
+     "1": {
+      "3": 81,
+      "other": 3,
+      "1": 6
+     },
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 40
+   },
+   {
+    "coeffs": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "kept_by_projection": {
+     "1": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 496,
+     "1": 162,
+     "2": 0,
+     "3": 236,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "1": 18
+    },
+    "vectors_by_sector": {
+     "0": 18
+    },
+    "neutral_vectors": 8,
+    "colour": {
+     "1": {
+      "3": 81,
+      "other": 3,
+      "1": 6
+     }
+    },
+    "seconds": 41
+   },
+   {
+    "coeffs": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     1
+    ],
+    "kept_by_projection": {
+     "2": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 304,
+     "1": 162,
+     "2": 0,
+     "3": 204,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "2": 6,
+     "1": 6
+    },
+    "vectors_by_sector": {
+     "0": 12
+    },
+    "neutral_vectors": 0,
+    "colour": {
+     "1": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     },
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 41
+   },
+   {
+    "coeffs": [
+     1,
+     1,
+     1,
+     1,
+     2,
+     1,
+     2
+    ],
+    "kept_by_projection": {
+     "1": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 304,
+     "1": 162,
+     "2": 0,
+     "3": 204,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "1": 6,
+     "2": 6
+    },
+    "vectors_by_sector": {
+     "0": 12
+    },
+    "neutral_vectors": 0,
+    "colour": {
+     "1": {
+      "3": 81,
+      "other": 3,
+      "1": 6
+     },
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 39
+   },
+   {
+    "coeffs": [
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2
+    ],
+    "kept_by_projection": {
+     "2": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 304,
+     "1": 162,
+     "2": 0,
+     "3": 204,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "1": 6,
+     "2": 6
+    },
+    "vectors_by_sector": {
+     "0": 12
+    },
+    "neutral_vectors": 0,
+    "colour": {
+     "1": {
+      "3": 81,
+      "other": 3,
+      "1": 6
+     },
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 40
+   },
+   {
+    "coeffs": [
+     1,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "kept_by_projection": {
+     "1": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 496,
+     "1": 162,
+     "2": 0,
+     "3": 236,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "1": 18
+    },
+    "vectors_by_sector": {
+     "0": 18
+    },
+    "neutral_vectors": 8,
+    "colour": {
+     "1": {
+      "3": 81,
+      "other": 3,
+      "1": 6
+     }
+    },
+    "seconds": 39
+   },
+   {
+    "coeffs": [
+     1,
+     1,
+     2,
+     0,
+     0,
+     2,
+     0
+    ],
+    "kept_by_projection": {
+     "2": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 496,
+     "1": 162,
+     "2": 0,
+     "3": 236,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "2": 18
+    },
+    "vectors_by_sector": {
+     "0": 18
+    },
+    "neutral_vectors": 8,
+    "colour": {
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 40
+   },
+   {
+    "coeffs": [
+     1,
+     1,
+     2,
+     0,
+     1,
+     0,
+     1
+    ],
+    "kept_by_projection": {
+     "1": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 496,
+     "1": 162,
+     "2": 0,
+     "3": 236,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "1": 18
+    },
+    "vectors_by_sector": {
+     "0": 18
+    },
+    "neutral_vectors": 8,
+    "colour": {
+     "1": {
+      "3": 81,
+      "other": 3,
+      "1": 6
+     }
+    },
+    "seconds": 40
+   },
+   {
+    "coeffs": [
+     1,
+     1,
+     2,
+     0,
+     1,
+     2,
+     1
+    ],
+    "kept_by_projection": {
+     "2": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 304,
+     "1": 162,
+     "2": 0,
+     "3": 204,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "2": 6,
+     "1": 6
+    },
+    "vectors_by_sector": {
+     "0": 12
+    },
+    "neutral_vectors": 0,
+    "colour": {
+     "1": {
+      "3": 81,
+      "other": 3,
+      "1": 6
+     },
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 40
+   },
+   {
+    "coeffs": [
+     1,
+     1,
+     2,
+     0,
+     2,
+     0,
+     2
+    ],
+    "kept_by_projection": {
+     "1": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 304,
+     "1": 162,
+     "2": 0,
+     "3": 204,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "1": 6,
+     "2": 6
+    },
+    "vectors_by_sector": {
+     "0": 12
+    },
+    "neutral_vectors": 0,
+    "colour": {
+     "1": {
+      "3": 81,
+      "other": 3,
+      "1": 6
+     },
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 42
+   },
+   {
+    "coeffs": [
+     1,
+     1,
+     2,
+     0,
+     2,
+     2,
+     2
+    ],
+    "kept_by_projection": {
+     "2": 6
+    },
+    "classes": [
+     false,
+     false,
+     false
+    ],
+    "det_IA": 1728,
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": true,
+    "states": {
+     "0": 496,
+     "1": 162,
+     "2": 0,
+     "3": 236,
+     "4": 0,
+     "5": 162
+    },
+    "roots_by_line": {
+     "2": 18
+    },
+    "vectors_by_sector": {
+     "0": 18
+    },
+    "neutral_vectors": 8,
+    "colour": {
+     "2": {
+      "3": 81,
+      "1": 6,
+      "other": 3
+     }
+    },
+    "seconds": 39
+   }
+  ]
+ },
+ "census": {
+  "(0, (2/3, 1/3, 2/3, 2/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(0, (2/3, 0, 2/3, 1/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(0, (2/3, 2/3, 2/3, 2/3, 1/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(0, (2/3, 2/3, 2/3, 1/3, 2/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(0, (1/3, 0, 1/3, 2/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(0, (1/3, 2/3, 1/3, 1/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(0, (1/3, 1/3, 1/3, 2/3, 1/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(0, (1/3, 1/3, 1/3, 1/3, 2/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(1, (0, 2/3, 1/3, 1/3, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(1, (2/3, 2/3, 1/3, 1/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(1, (0, 2/3, 1/3, 0, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(1, (2/3, 2/3, 1/3, 0, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(1, (1/3, 1/3, 2/3, 2/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(1, (0, 1/3, 2/3, 2/3, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(1, (1/3, 1/3, 2/3, 0, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(1, (0, 1/3, 2/3, 0, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(2, (2/3, 1/3, 2/3, 2/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(2, (2/3, 0, 2/3, 1/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(2, (2/3, 2/3, 2/3, 2/3, 1/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(2, (2/3, 2/3, 2/3, 1/3, 2/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(2, (1/3, 0, 1/3, 2/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(2, (1/3, 2/3, 1/3, 1/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(2, (1/3, 1/3, 1/3, 2/3, 1/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(2, (1/3, 1/3, 1/3, 1/3, 2/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(3, (0, 2/3, 1/3, 1/3, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(3, (2/3, 2/3, 1/3, 1/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(3, (0, 2/3, 1/3, 0, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(3, (2/3, 2/3, 1/3, 0, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(3, (1/3, 1/3, 2/3, 2/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(3, (0, 1/3, 2/3, 2/3, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(3, (1/3, 1/3, 2/3, 0, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(3, (0, 1/3, 2/3, 0, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(4, (0, 2/3, 1/3, 1/3, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(4, (2/3, 2/3, 1/3, 1/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(4, (0, 2/3, 1/3, 0, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(4, (2/3, 2/3, 1/3, 0, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(4, (1/3, 1/3, 2/3, 2/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(4, (0, 1/3, 2/3, 2/3, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(4, (1/3, 1/3, 2/3, 0, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(4, (0, 1/3, 2/3, 0, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(5, (0, 2/3, 1/3, 1/3, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(5, (2/3, 2/3, 1/3, 1/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(5, (0, 2/3, 1/3, 0, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(5, (2/3, 2/3, 1/3, 0, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(5, (1/3, 1/3, 2/3, 2/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(5, (0, 1/3, 2/3, 2/3, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(5, (1/3, 1/3, 2/3, 0, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(5, (0, 1/3, 2/3, 0, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(6, (2/3, 2/3, 1/3, 1/3, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(6, (1/3, 2/3, 1/3, 1/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(6, (2/3, 2/3, 1/3, 0, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(6, (1/3, 2/3, 1/3, 0, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(6, (2/3, 1/3, 2/3, 2/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(6, (1/3, 1/3, 2/3, 2/3, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(6, (2/3, 1/3, 2/3, 0, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(6, (1/3, 1/3, 2/3, 0, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(7, (2/3, 2/3, 1/3, 1/3, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(7, (1/3, 2/3, 1/3, 1/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(7, (2/3, 2/3, 1/3, 0, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(7, (1/3, 2/3, 1/3, 0, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(7, (2/3, 1/3, 2/3, 2/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(7, (1/3, 1/3, 2/3, 2/3, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(7, (2/3, 1/3, 2/3, 0, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(7, (1/3, 1/3, 2/3, 0, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(8, (2/3, 2/3, 1/3, 1/3, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(8, (1/3, 2/3, 1/3, 1/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(8, (2/3, 2/3, 1/3, 0, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(8, (1/3, 2/3, 1/3, 0, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(8, (2/3, 1/3, 2/3, 2/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(8, (1/3, 1/3, 2/3, 2/3, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(8, (2/3, 1/3, 2/3, 0, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(8, (1/3, 1/3, 2/3, 0, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(9, (2/3, 2/3, 1/3, 1/3, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(9, (1/3, 2/3, 1/3, 1/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(9, (2/3, 2/3, 1/3, 0, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(9, (1/3, 2/3, 1/3, 0, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(9, (2/3, 1/3, 2/3, 2/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(9, (1/3, 1/3, 2/3, 2/3, 1/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(9, (2/3, 1/3, 2/3, 0, 2/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(9, (1/3, 1/3, 2/3, 0, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((1, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((1, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((1, 2), (2, 2)))": 648
+   }
+  },
+  "(10, (2/3, 2/3, 2/3, 2/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  },
+  "(10, (1/3, 0, 2/3, 1/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  },
+  "(10, (2/3, 1/3, 2/3, 0, 1/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  },
+  "(10, (1/3, 1/3, 2/3, 0, 2/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  },
+  "(10, (2/3, 0, 1/3, 2/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  },
+  "(10, (1/3, 1/3, 1/3, 1/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  },
+  "(10, (2/3, 2/3, 1/3, 0, 1/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  },
+  "(10, (1/3, 2/3, 1/3, 0, 2/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  },
+  "(11, (2/3, 2/3, 2/3, 2/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  },
+  "(11, (1/3, 0, 2/3, 1/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  },
+  "(11, (2/3, 1/3, 2/3, 0, 1/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  },
+  "(11, (1/3, 1/3, 2/3, 0, 2/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  },
+  "(11, (2/3, 0, 1/3, 2/3, 2/3, 1/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  },
+  "(11, (1/3, 1/3, 1/3, 1/3, 1/3, 2/3))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  },
+  "(11, (2/3, 2/3, 1/3, 0, 1/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  },
+  "(11, (1/3, 2/3, 1/3, 0, 2/3, 0))": {
+   "dim": 7,
+   "table": {
+    "((False, False, False), True, ((0, 6), (2, 6)))": 8,
+    "((False, False, False), True, ((0, 6),))": 18,
+    "((False, False, False), True, ((2, 6),))": 18,
+    "((False, False, False), True, ())": 36,
+    "((False, False, True), False, None)": 162,
+    "((False, True, False), False, None)": 162,
+    "((False, True, True), False, None)": 324,
+    "((True, False, False), False, None)": 162,
+    "((True, False, True), False, None)": 324,
+    "((True, True, False), False, None)": 324,
+    "((True, True, True), True, ((0, 2), (2, 2)))": 648
+   }
+  }
+ },
+ "d1_twelve": {
+  "cosets": 80,
+  "rows": [
+   {
+    "key": "(1/3, 0, 1/3, 2/3, 0, 0)",
+    "roots": 24,
+    "group": {
+     "B3/C3(c2=1/3/2/3)": 1,
+     "A2(c2=2)": 1
+    },
+    "root_norms": {
+     "2/3": 12,
+     "1/3": 6,
+     "2": 6
+    },
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": false,
+    "net_by_sector": {
+     "0": 0,
+     "1": 108,
+     "2": 27,
+     "3": 0,
+     "4": -27,
+     "5": -108
+    },
+    "charges_by_sector": {
+     "0": 6,
+     "1": 9,
+     "2": 9,
+     "3": 6,
+     "4": 9,
+     "5": 9
+    },
+    "mixed_charges": 0
+   },
+   {
+    "key": "(0, 1/3, 2/3, 1/3, 0, 0)",
+    "roots": 24,
+    "group": {
+     "B3/C3(c2=1/3/2/3)": 1,
+     "A2(c2=2)": 1
+    },
+    "root_norms": {
+     "2/3": 12,
+     "1/3": 6,
+     "2": 6
+    },
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": false,
+    "net_by_sector": {
+     "0": 0,
+     "1": 108,
+     "2": 27,
+     "3": 0,
+     "4": -27,
+     "5": -108
+    },
+    "charges_by_sector": {
+     "0": 6,
+     "1": 9,
+     "2": 9,
+     "3": 6,
+     "4": 9,
+     "5": 9
+    },
+    "mixed_charges": 0
+   },
+   {
+    "key": "(5/6, 1/2, 5/6, 1/6, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(5/6, 0, 5/6, 1/6, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(5/6, 1/2, 1/3, 2/3, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 5/6, 1/6, 5/6, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 1/3, 1/6, 5/6, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 5/6, 2/3, 1/3, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(2/3, 0, 2/3, 1/3, 0, 0)",
+    "roots": 24,
+    "group": {
+     "B3/C3(c2=1/3/2/3)": 1,
+     "A2(c2=2)": 1
+    },
+    "root_norms": {
+     "2/3": 12,
+     "1/3": 6,
+     "2": 6
+    },
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": false,
+    "net_by_sector": {
+     "0": 0,
+     "1": 108,
+     "2": 27,
+     "3": 0,
+     "4": -27,
+     "5": -108
+    },
+    "charges_by_sector": {
+     "0": 6,
+     "1": 9,
+     "2": 9,
+     "3": 6,
+     "4": 9,
+     "5": 9
+    },
+    "mixed_charges": 0
+   },
+   {
+    "key": "(1/2, 1/6, 1/3, 2/3, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 1/6, 5/6, 1/6, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 2/3, 5/6, 1/6, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/6, 1/2, 2/3, 1/3, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(1/6, 1/2, 1/6, 5/6, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/6, 0, 1/6, 5/6, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(0, 2/3, 1/3, 2/3, 0, 0)",
+    "roots": 24,
+    "group": {
+     "B3/C3(c2=1/3/2/3)": 1,
+     "A2(c2=2)": 1
+    },
+    "root_norms": {
+     "2/3": 12,
+     "1/3": 6,
+     "2": 6
+    },
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": false,
+    "net_by_sector": {
+     "0": 0,
+     "1": 108,
+     "2": 27,
+     "3": 0,
+     "4": -27,
+     "5": -108
+    },
+    "charges_by_sector": {
+     "0": 6,
+     "1": 9,
+     "2": 9,
+     "3": 6,
+     "4": 9,
+     "5": 9
+    },
+    "mixed_charges": 0
+   },
+   {
+    "key": "(0, 1/6, 1/2, 1/2, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(0, 2/3, 0, 0, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(0, 1/6, 0, 0, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 1/6, 1/2, 1/2, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 1/6, 0, 0, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 2/3, 0, 0, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(2/3, 1/3, 0, 0, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(2/3, 5/6, 0, 0, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(2/3, 5/6, 1/2, 1/2, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(1/6, 5/6, 0, 0, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/6, 1/3, 0, 0, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/6, 5/6, 1/2, 1/2, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 5/6, 0, 0, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 5/6, 1/2, 1/2, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 1/3, 1/2, 1/2, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(0, 1/3, 0, 0, 0, 0)",
+    "roots": 24,
+    "group": {
+     "B3/C3(c2=1/3/2/3)": 1,
+     "A2(c2=2)": 1
+    },
+    "root_norms": {
+     "2/3": 12,
+     "1/3": 6,
+     "2": 6
+    },
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": false,
+    "net_by_sector": {
+     "0": 0,
+     "1": 108,
+     "2": 27,
+     "3": 0,
+     "4": -27,
+     "5": -108
+    },
+    "charges_by_sector": {
+     "0": 6,
+     "1": 9,
+     "2": 9,
+     "3": 6,
+     "4": 9,
+     "5": 9
+    },
+    "mixed_charges": 0
+   },
+   {
+    "key": "(1/3, 2/3, 0, 0, 0, 0)",
+    "roots": 24,
+    "group": {
+     "B3/C3(c2=1/3/2/3)": 1,
+     "A2(c2=2)": 1
+    },
+    "root_norms": {
+     "2/3": 12,
+     "1/3": 6,
+     "2": 6
+    },
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": false,
+    "net_by_sector": {
+     "0": 0,
+     "1": 108,
+     "2": 27,
+     "3": 0,
+     "4": -27,
+     "5": -108
+    },
+    "charges_by_sector": {
+     "0": 6,
+     "1": 9,
+     "2": 9,
+     "3": 6,
+     "4": 9,
+     "5": 9
+    },
+    "mixed_charges": 0
+   },
+   {
+    "key": "(5/6, 1/6, 0, 0, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(5/6, 1/6, 1/2, 1/2, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(5/6, 2/3, 1/2, 1/2, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/3, 0, 1/3, 2/3, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/3, 1/2, 1/3, 2/3, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/3, 1/2, 5/6, 1/6, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(0, 1/3, 2/3, 1/3, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(0, 5/6, 2/3, 1/3, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(0, 5/6, 1/6, 5/6, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(5/6, 1/2, 1/3, 2/3, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(5/6, 0, 1/3, 2/3, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(5/6, 1/2, 5/6, 1/6, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 5/6, 2/3, 1/3, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 1/3, 2/3, 1/3, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 5/6, 1/6, 5/6, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(2/3, 1/2, 1/6, 5/6, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(2/3, 0, 2/3, 1/3, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(2/3, 1/2, 2/3, 1/3, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 1/6, 5/6, 1/6, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 1/6, 1/3, 2/3, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 2/3, 1/3, 2/3, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/6, 1/2, 1/6, 5/6, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(1/6, 1/2, 2/3, 1/3, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/6, 0, 2/3, 1/3, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(0, 1/6, 5/6, 1/6, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(0, 2/3, 1/3, 2/3, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(0, 1/6, 1/3, 2/3, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(0, 2/3, 0, 0, 0, 0)",
+    "roots": 24,
+    "group": {
+     "B3/C3(c2=1/3/2/3)": 1,
+     "A2(c2=2)": 1
+    },
+    "root_norms": {
+     "2/3": 12,
+     "1/3": 6,
+     "2": 6
+    },
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": false,
+    "net_by_sector": {
+     "0": 0,
+     "1": 108,
+     "2": 27,
+     "3": 0,
+     "4": -27,
+     "5": -108
+    },
+    "charges_by_sector": {
+     "0": 6,
+     "1": 9,
+     "2": 9,
+     "3": 6,
+     "4": 9,
+     "5": 9
+    },
+    "mixed_charges": 0
+   },
+   {
+    "key": "(1/2, 1/6, 0, 0, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 1/6, 1/2, 1/2, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 2/3, 1/2, 1/2, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(2/3, 1/3, 0, 0, 0, 0)",
+    "roots": 24,
+    "group": {
+     "B3/C3(c2=1/3/2/3)": 1,
+     "A2(c2=2)": 1
+    },
+    "root_norms": {
+     "2/3": 12,
+     "1/3": 6,
+     "2": 6
+    },
+    "susy": "1",
+    "tachyons": 0,
+    "anomaly_free": false,
+    "net_by_sector": {
+     "0": 0,
+     "1": 108,
+     "2": 27,
+     "3": 0,
+     "4": -27,
+     "5": -108
+    },
+    "charges_by_sector": {
+     "0": 6,
+     "1": 9,
+     "2": 9,
+     "3": 6,
+     "4": 9,
+     "5": 9
+    },
+    "mixed_charges": 0
+   },
+   {
+    "key": "(1/6, 5/6, 1/2, 1/2, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/6, 1/3, 1/2, 1/2, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/6, 5/6, 0, 0, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 5/6, 1/2, 1/2, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 5/6, 0, 0, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/2, 1/3, 0, 0, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(0, 5/6, 1/2, 1/2, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(0, 1/3, 0, 0, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(0, 5/6, 0, 0, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/3, 1/6, 1/2, 1/2, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(1/3, 2/3, 0, 0, 0, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(1/3, 1/6, 0, 0, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(5/6, 1/6, 1/2, 1/2, 1/2, 0)",
+    "roots": 12
+   },
+   {
+    "key": "(5/6, 1/6, 0, 0, 1/2, 1/2)",
+    "roots": 12
+   },
+   {
+    "key": "(5/6, 2/3, 0, 0, 0, 1/2)",
+    "roots": 12
+   }
+  ]
+ },
+ "aligned": {
+  "h_class": [
+   "2/3",
+   "2/3",
+   "2/3",
+   "2/3",
+   "1/3",
+   "2/3"
+  ],
+  "A_class": [
+   "1/3",
+   "1/3",
+   "1/3",
+   "1/3",
+   "2/3",
+   "1/3"
+  ],
+  "coeffs": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   1
+  ],
+  "kept_by_projection": {
+   "1": 2,
+   "2": 2
+  },
+  "classes": [
+   true,
+   true,
+   true
+  ],
+  "det_IA": 15552,
+  "susy": "1",
+  "tachyons": 0,
+  "anomaly_free": true,
+  "states": {
+   "0": 128,
+   "1": 148,
+   "2": 60,
+   "3": 216,
+   "4": 60,
+   "5": 148
+  },
+  "roots_by_line": {
+   "1": 2,
+   "2": 2
+  },
+  "vectors_by_sector": {
+   "0": 4
+  },
+  "colour": {},
+  "seconds": 1291
+ },
+ "window": {
+  "plain_index": "64",
+  "rows": [
+   {
+    "separating": false,
+    "index": "192",
+    "short": {},
+    "count": 8
+   },
+   {
+    "separating": false,
+    "index": "64",
+    "short": {},
+    "count": 72
+   },
+   {
+    "separating": true,
+    "index": "64",
+    "short": {
+     "0": 1
+    },
+    "count": 12
+   },
+   {
+    "separating": true,
+    "index": "64",
+    "short": {
+     "4/9": 1
+    },
+    "count": 36
+   },
+   {
+    "separating": true,
+    "index": "64",
+    "short": {
+     "4/9": 2
+    },
+    "count": 54
+   },
+   {
+    "separating": true,
+    "index": "64",
+    "short": {},
+    "count": 114
+   },
+   {
+    "separating": true,
+    "index": "64/3",
+    "short": {
+     "0": 1
+    },
+    "count": 108
+   },
+   {
+    "separating": true,
+    "index": "64/3",
+    "short": {
+     "4/9": 3
+    },
+    "count": 324
+   }
+  ]
+ }
+}

@@ -1,0 +1,297 @@
+"""R2330. Integral lifts, no choice of vertex cocycles."""
+import json
+from pathlib import Path
+
+import sympy as sp
+from sympy.matrices.normalforms import hermite_normal_form, smith_normal_decomp
+
+from strings4d.niemeier_e6 import E6_CARTAN, LEFT_FORM
+
+
+def load(name):
+    return json.loads((Path(__file__).parent / "data" / f"tri_cycle_{name}.json").read_text())
+
+
+def reflect(g, m, root):
+    inverse = g.inv()
+    exchange = sp.eye(28)
+    for start in (0, 6, 12):
+        pairing = m[:, start:start+6]*E6_CARTAN*root.T
+        exchange *= sp.eye(28)-pairing*pairing.T*inverse
+    return exchange
+
+
+def half_turn(triple, rot, exchange):
+    # With product (x,r)(y,r) = (x+y*r,r^2), the positive exchange
+    # sends (x,y) to (y, y+(x-y)*r^-1), here r=rot^2.
+    x, y, z = triple
+    return (z*exchange, (z+(y-z)*rot)*exchange,
+            (z+(y-z)*rot+(x-y)*rot**2)*exchange)
+
+
+def test_marked_cover():
+    w = sp.Symbol("w")
+    t = (2+w)/3
+    # The affine lifts have translations 1, 0, -w in product order.
+    for relation in (1-w**3, (1-w)*t-1, -w*t-(1-t)):
+        assert sp.rem(relation, w**2+w+1, w) == 0
+
+
+def test_cycle_lifts():
+    raw = load("lattice")
+    g, a, b, h, r = (sp.Matrix(raw[k][1])/raw[k][0]
+                     for k in ("gram", "action", "fixed", "shift", "right"))
+    m = sp.Matrix(load("coords"))/6
+    second = m[:, 24:26]*sp.Matrix([[1, -1, 0], [0, 1, -1]])
+    assert r == m[:, 26:]*sp.Matrix([[1, -1, 0, 0], [0, 1, -1, 0],
+                                    [0, 0, 1, -1], [0, 0, 1, 1]])
+    assert m[:, :24]*LEFT_FORM*m[:, :24].T-r*r.T-second*second.T == g
+    right = r.row_join(second)
+    proj = -right*right.T*g.inv()
+    rot = a*(sp.eye(28)-proj)+proj
+    assert rot**3 == sp.eye(28) and all(t.is_Integer for t in rot)
+    assert rot*m[:, :6] == -m[:, 12:18] and rot*m[:, 6:12] == m[:, :6]
+    assert rot*m[:, 12:18] == -m[:, 6:12]
+    classes = 3*m[:, [0, 6, 12]]
+    assert all(t.is_Integer for t in classes)
+    assert (classes[:, 0]+classes[:, 1]-classes[:, 2]) % 3 == sp.zeros(28, 1)
+    fourth = classes[:, 1]-classes[:, 0]
+    f = (g*b.T).row_join(right)*6
+    assert rot*f == f
+    d, u, v = smith_normal_decomp(f, domain=sp.ZZ)
+    assert d.rank() == 16
+    kernel = u[16:, :]
+    assert kernel*f == sp.zeros(12, 17)
+    assert (kernel*fourth) % 3 == sp.zeros(12, 1)
+    # R2334. At the enhanced point every moving lift is a rotation difference.
+    image = sp.Matrix((sp.eye(28)-rot).T.tolist())
+    assert hermite_normal_form(image) == hermite_normal_form(sp.Matrix(kernel.T.tolist()))
+    for turn in (rot, rot**2):
+        numerator = 2*sp.eye(28)+turn
+        assert kernel*numerator*(sp.eye(28)-turn) == 3*kernel
+        assert (kernel*numerator*g*kernel.T) % 3 == sp.zeros(12)
+    # First-sheet Dynkin labels generate the entire integral weight lattice.
+    weights = m[:, :6]*E6_CARTAN
+    assert all(t.is_Integer for t in weights)
+    assert hermite_normal_form(sp.Matrix((kernel*weights).T.tolist())) == sp.eye(6)
+    assert kernel+(-kernel*rot)*rot**2 == sp.zeros(12, 28)
+    shift = (h*g*b.T*6).row_join(sp.Matrix([[0, 1, 2, 3, 2, 0, -2]]))
+    base, enhanced = load("boost"), load("enhanced")
+
+    def lifts(index):
+        for row in sorted(enhanced):
+            if row[:4] != base[index][:4]:
+                continue
+            target = sp.Matrix([row[1]+row[-1]])-row[0]*shift
+            w = target*v
+            y = sp.Matrix([[w[i]/d[i, i] for i in range(16)]]).row_join(sp.zeros(1, 12))*u
+            assert y*f == target and all(t.is_Integer for t in y)
+            yield y
+
+    exchange = reflect(g, m, sp.Matrix([[0, 0, 0, 0, -1, -1]]))
+    assert exchange*rot == rot*exchange
+    # R2335. In oriented sheet coordinates the two momentum labels have
+    # index three in the product of the two weight lattices.
+    pair = (kernel*weights).row_join(kernel*rot*weights)
+    assert abs(pair.det()) == 3
+    assert (kernel*(sp.eye(28)-rot)*classes[:, 0]) % 3 == sp.zeros(12, 1)
+    beta = sp.Matrix([0, 0, 0, 0, -1, -1])
+    difference = kernel*(sp.eye(28)-rot)*weights*beta
+    # First momentum zero, second momentum the fifth simple root.
+    witness = sp.zeros(1, 6).row_join(E6_CARTAN[4, :])*pair.inv()
+    assert all(t.is_Integer for t in witness)
+    assert witness*kernel*weights == sp.zeros(1, 6)
+    assert (witness*difference)[0] % 3 == 1
+    assert kernel*proj == sp.zeros(12, 28) and kernel*g*h.T == sp.zeros(12, 1)
+    def phase(momentum):
+        return momentum*(sp.eye(28)-rot)*weights*beta % 3
+
+    assert phase(kernel*rot) == phase(kernel)
+    assert phase(-kernel*exchange) == phase(kernel)
+    for t, s in ((kernel, sp.zeros(12, 28)), (sp.zeros(12, 28), kernel)):
+        legs = t, s-t*rot, -s*rot
+        assert legs[0]-legs[1] == (legs[0]-legs[2])*(sp.eye(28)+rot)
+        turned = half_turn(legs, rot, exchange)
+        assert turned[0]-turned[2] == -(legs[0]-legs[2])*exchange
+        assert half_turn(tuple(leg*rot for leg in legs), rot, exchange) == tuple(
+            leg*rot for leg in turned)
+    # R2336. Mark the first cycle by x/y and the second by its deck image.
+    cycle = kernel*(sp.eye(28)+rot)
+    period_a = cycle*weights
+    period_b = cycle*rot**2*weights
+    assert period_b == -kernel*rot*weights
+    assert (2*period_a+period_b)*beta+difference == 3*kernel*weights*beta
+
+    # Moving the last insertion by one period sees the shifted charge.
+    charge = 3*(sp.Matrix([base[105][1]])/6*(b*g*b.T).inv()*b*m)[:, :6]
+    assert base[105][0] == 5
+    assert 6*charge == sp.Matrix([[1, -3, -1, -3, 1, 2]])
+    assert all(x.is_Integer for x in charge-15*(h*m)[:, :6])
+    correction = period_a*charge.T
+    assert all(x.is_Integer for x in 6*correction)
+    assert all(x.is_Integer for x in 2*charge*E6_CARTAN)
+    for desired, fraction in ((sp.eye(6)[0, :], sp.Rational(1, 6)),
+                              (E6_CARTAN[0, :], sp.Rational(1, 2))):
+        witness = (2*desired).row_join(-desired)*pair.inv()
+        assert all(x.is_Integer for x in witness)
+        assert witness*period_a == witness*period_b == desired
+        assert (witness*correction)[0] % 1 == fraction
+    neutral, = lifts(49)
+    assert (neutral*fourth)[0] % 3 == 0
+    triples = list(zip(*(lifts(j) for j in (101, 61, 105)), strict=True))
+    assert len(triples) == 3
+    for i, triple in enumerate(triples):
+        assert [(y*fourth)[0] % 3 for y in triple] == [(-i) % 3]*3
+        rows = sp.Matrix.vstack(*triple)
+        for turn, sign in ((rot, 1), (rot**2, -1)):
+            pairing = (2*sp.eye(28)+turn)*g*rows.T
+            chars = kernel*pairing
+            assert (chars*sp.ones(3, 1)) % 3 == sp.zeros(12, 1)
+            assert (kernel*rot*pairing-chars) % 3 == sp.zeros(12, 3)
+            for j in (0, 1):
+                assert (chars[:, j]-chars[:, j+1]-sign*difference) % 3 == sp.zeros(12, 1)
+            # Independent closure changes (t,-tR,0), (0,s,-sR).
+            assert (chars[:, 0]-kernel*rot*pairing[:, 1]-sign*difference) % 3 == sp.zeros(12, 1)
+            assert (chars[:, 1]-kernel*rot*pairing[:, 2]-sign*difference) % 3 == sp.zeros(12, 1)
+        first, middle, last = triple
+        # The compensator includes the picture root, the current and twelve shifts.
+        total = first+middle*rot**2+last*rot+neutral
+        fixed = total*(sp.eye(28)+rot+rot**2)/3
+        assert all(t.is_Integer for t in fixed)
+        family = [[-6, 0, 6], [0, 6, -6], [6, -6, 0]][i]
+        assert fixed*f+12*shift == sp.Matrix([[0]*10+[0, 0, -6, 6]+family])
+        correction = fixed-total
+        assert correction*f == sp.zeros(1, 17)
+        assert first+correction+middle*rot**2+last*rot+neutral == fixed
+        # The neutral lift need not itself be fixed. Absorb its moving part.
+        neutral_fixed = neutral*(sp.eye(28)+rot+rot**2)/3
+        assert all(t.is_Integer for t in neutral_fixed)
+        x = first+correction+neutral-neutral_fixed
+        assert x*f == first*f
+        closed = (x, middle, last)
+        # On the affine fibre the relative character is constant for each
+        # operation, but the origin itself can pick up a phase.
+        turned = half_turn(closed, rot, exchange)
+        cycle = x-last
+        assert turned[0]-turned[2] == -cycle*exchange
+        assert cycle*(sp.eye(28)+rot+rot**2)*m[:, :6] == beta.T
+        for index, move in enumerate((turned[0]-turned[2]-cycle, cycle*rot-cycle)):
+            assert move*f == sp.zeros(1, 17)
+            assert phase(move)[0] == index
+        total = fixed-neutral_fixed
+        assert total*rot == total*exchange == total
+        # Two free kernel variations span the whole fibre of closed triples.
+        zero = sp.zeros(12, 28)
+        for changes in [(zero, zero, zero), (kernel, -kernel*rot, zero),
+                        (zero, kernel, -kernel*rot)]:
+            reps = sp.ones(12, 1)
+            legs = tuple(reps*row+delta for row, delta in zip(closed, changes, strict=True))
+            transformed = half_turn(legs, rot, exchange)
+            assert half_turn(transformed, rot, exchange) == legs
+            u0, u1, u2 = transformed
+            assert u0+u1*rot**2+u2*rot == reps*total
+            for before, after in zip(legs, transformed, strict=True):
+                assert before*f == after*f
+            assert ((u0-u2+legs[0]-legs[2])*classes) % 3 == sp.zeros(12, 3)
+
+
+def test_quadratic_glue_phases():
+    # R2329 current weights (1, omega^2, omega^2).
+    zeros = []
+    for quadratic in range(3):
+        for linear in range(3):
+            powers = [(quadratic*k*k+linear*k+offset) % 3
+                      for k, offset in enumerate((0, 2, 2))]
+            if sorted(powers) == [0, 1, 2]:
+                zeros.append((quadratic, linear))
+    assert zeros == [(1, 1), (1, 2)]
+
+
+def test_enhanced_exchange():
+    """R2332. Exchange the weights, keeping the three sheet classes fixed."""
+    raw, rows = load("lattice"), load("boost")
+    g, a, b, h, r = (sp.Matrix(raw[k][1])/raw[k][0]
+                     for k in ("gram", "action", "fixed", "shift", "right"))
+    m = sp.Matrix(load("coords"))/6
+    dual = (b*g*b.T).inv()*b
+    p, q, other, neutral = [sp.Matrix([rows[j][1]])*dual/6 for j in (101, 105, 61, 49)]
+    root = 3*((p-q)*m)[:, :6]
+    assert root == sp.Matrix([[0, 0, 0, 0, -1, -1]])
+    assert root*E6_CARTAN*root.T == sp.Matrix([[2]])
+    exchange = reflect(g, m, root)
+    assert all(t.is_Integer for t in exchange)
+    assert exchange**2 == sp.eye(28) and exchange*g*exchange.T == g
+    assert exchange*a == a*exchange and h*exchange == h
+    assert exchange*r == r and exchange*m[:, 18:] == m[:, 18:]
+    assert p*exchange == q and q*exchange == p
+    assert other*exchange == other and neutral*exchange == neutral
+    assert all(t.is_Integer for t in (exchange-sp.eye(28))*m[:, :18])
+    direction = sp.Matrix([[0, 0, 0, 0, 4, 9, 1, 3, -3, -3]])*b
+    odd = (direction-direction*exchange)/2
+    even = direction-odd
+    assert odd == -sp.Rational(9, 2)*(p-q)
+    assert odd*g*even.T == sp.zeros(1)
+    assert [(t*g*t.T)[0]/3 for t in (direction, odd, even)] == [
+        38, sp.Rational(9, 2), sp.Rational(67, 2)]
+
+
+def test_commuting_sign_extension():
+    from strings4d.tri_cycle_transport import sign_lifts
+
+    raw = load("lattice")
+    g, a, r = (sp.Matrix(raw[k][1])/raw[k][0] for k in ("gram", "action", "right"))
+    m = sp.Matrix(load("coords"))/6
+    second = m[:, 24:26]*sp.Matrix([[1, -1, 0], [0, 1, -1]])
+    right = r.row_join(second)
+    proj = -right*right.T*g.inv()
+    rot = a*(sp.eye(28)-proj)+proj
+    w = reflect(g, m, sp.Matrix([[0, 0, 0, 0, -1, -1]]))
+    assert w*rot == rot*w and rot**3 == w**2 == sp.eye(28)
+    e, q = sign_lifts(g, rot, w)
+    assert (e+e.T-g) % 2 == sp.zeros(28)
+    assert (e.diagonal()-g.diagonal()/2) % 2 == sp.zeros(1, 28)
+    assert (rot*e*rot.T-e) % 2 == sp.zeros(28)
+    assert (q+q.T-w*e*w.T+e) % 2 == sp.zeros(28)
+    # Zero as quadratic functions on all integer rows, not just basis vectors.
+    for delta in (rot*q*rot.T-q, w*q*w.T+q):
+        assert (delta+delta.T) % 2 == sp.zeros(28)
+        assert delta.diagonal() % 2 == sp.zeros(1, 28)
+
+
+def test_period_sign_dual():
+    """R2337. Discriminant of the sign kernel and its Fourier support."""
+    raw = load("lattice")
+    g, b, h = (sp.Matrix(raw[k][1])/raw[k][0] for k in ("gram", "fixed", "shift"))
+    m = sp.Matrix(load("coords"))/6
+    row = sp.Matrix([load("boost")[105][1]])/6
+    charge = 3*(row*(b*g*b.T).inv()*b*m)[:, :6]
+    shift = 3*(h*m)[:, :6]
+    form = E6_CARTAN
+    parity = 2*charge*form
+    basis = sp.eye(6)
+    basis[0, 0] = 2
+    for j in range(1, 6):
+        basis[j, 0] = parity[j] % 2
+    assert parity[0] == 1 and basis.det() == 2
+    assert basis*parity.T % 2 == sp.zeros(6, 1)
+    assert (basis*form*basis.T).det() == 12
+    assert (charge*form*charge.T)[0] == sp.Rational(5, 6)
+
+    def inside(x):
+        return all(v.is_Integer for v in x*basis.inv())
+
+    root = sp.eye(6)[0, :]
+    assert inside(6*charge) and inside(2*root)
+    assert inside(5*shift-charge) and inside(shift+charge)
+    assert inside(sp.Matrix([[0, 0, 0, 0, -1, -1]]))
+    reps = [j*charge+i*root for j in range(6) for i in range(2)]
+    for index, x in enumerate(reps):
+        j, i = divmod(index, 2)
+        assert not any(inside(x-y) for y in reps[:index])
+        assert all(v.is_Integer for v in x*form*basis.T)
+        assert all(v.is_Integer for v in x*form) == (j % 2 == 0)
+        # T exponent in twelfths, negative S exponent in sixths.
+        assert (6*x*form*x.T)[0] % 12 == (5*j*j+6*i*j) % 12
+        for other, y in enumerate(reps):
+            k, bit = divmod(other, 2)
+            assert (6*x*form*y.T)[0] % 6 == (5*j*k+3*(i*k+j*bit)) % 6

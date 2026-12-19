@@ -68,8 +68,10 @@ Required evidence while a result is active:
   - add a `survives` entry with the fallen `id`, a `why`, and verifiable `evidence` (a test, a Lean declaration or a
     note section) showing that it still holds.
 - With `--junit`, a cited test that failed, was skipped (in any parametrised case) or was not collected is an
-  **error**. The one exception: a slow test listed in `slow_evidence` that was skipped is a warning. Run it with
-  `STRINGS4D_SLOW=1` whenever you change it or what it tests.
+  **error**. The one exception: a slow test listed in `slow_evidence` that was skipped is a warning. The
+  "Slow tests" workflow on GitHub Actions runs every slow test with `STRINGS4D_SLOW=1` on each pull request,
+  beside CI; never run them on your own machine. Merging waits only for CI; a red slow run is fixed in a
+  follow-up PR.
 - With `--lean`, every cited Lean declaration must be known to Lean and free of `sorry` and non-standard axioms.
 
 Nothing is recomputed: the GitHub Actions run already executes every test and every Lean proof once. The registry

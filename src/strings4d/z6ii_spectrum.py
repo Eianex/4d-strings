@@ -274,7 +274,7 @@ def left_handed(sectors: dict[int, dict]) -> Counter:
     return lh
 
 
-def fi_singlet_direction(sectors: dict[int, dict], su2, xa, g1):
+def fi_singlet_direction(sectors: dict[int, dict], su2, xa, g1, keep=()):
     """A D-flat direction made only of SU(2)-singlet left-handed fields that absorbs the
     Fayet-Iliopoulos term of U(1)_A (Q_A = q . xa).
 
@@ -283,13 +283,17 @@ def fi_singlet_direction(sectors: dict[int, dict], su2, xa, g1):
     orthogonal to Q_A has zero D-term, and D_A can be set to zero by the overall scale. The SU(2)
     D-terms vanish because only singlets are used. Found by a linear program (vertex solution,
     minimal support) and certified exactly (unique positive solution on the support).
+    `keep` lists U(1) directions x that must stay unbroken: only fields with q . x = 0 are used.
+    The linear program is degenerate, so without `keep` the vertex found may depend on the solver
+    version.
     Returns (Tr Q_A, {q: exact weight} or None)."""
     from scipy.optimize import linprog
 
     lh = left_handed(sectors)
     tr = sum(n * (sp.Matrix([q]) * xa)[0] for q, n in lh.items())
     sing = [q for q, n in lh.items() if n > 0 and any(q)
-            and all((sp.Matrix([q]) * x)[0] == 0 for _, x in su2)]
+            and all((sp.Matrix([q]) * x)[0] == 0 for _, x in su2)
+            and all((sp.Matrix([q]) * x)[0] == 0 for x in keep)]
     target = -sp.sign(tr) * (g1 * xa)
     a = np.array([[float(q[j]) for q in sing] for j in range(6)])
     b = np.array([float(x) for x in target])

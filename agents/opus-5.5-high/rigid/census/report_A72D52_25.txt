@@ -1,0 +1,20 @@
+A7^2D5^2 background 25 roots of I: A7 A5 A2^2 A1^3 + U(1)^3 |O(I)| = 66886041600
+shift a = (0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 3, 3, 0, 2, 0, 0, 0, 0, 0, 1, 0) | fields 582 | chiral 382 | GS True | anomalous U(1): False
+regular family numbers {1: 43, 2: 8, 3: 4, 4: 15, 10: 1} | diagonal-weak {1: 425, 2: 447, 3: 600, 4: 48, 6: 3, 10: 3, 11: 28}
+factors: [28, 15, 3, 3, 1, 1, 1] (positive roots per factor)
+three-family regular embeddings: 4
+colour in factor 1 (positive roots 15) | weak root in factor 1
+
+all left-handed fields P under SU(3)c x SU(2)w:
+   (3,2) 4
+   (3b,2) 7
+   (3,1) 25
+   (1,2) 33
+   (3b,1) 19
+   (1,1) 318
+  twist label t = 1 : coloured {'(3,1)': 12, '(3b,1)': 8, '(3,2)': 2, '(3b,2)': 2}
+  twist label t = 2 : coloured {'(3b,2)': 3, '(3,1)': 3, '(3b,1)': 3}
+  twist label t = 3 : coloured {'(3b,2)': 2, '(3b,1)': 8, '(3,2)': 2, '(3,1)': 8}
+  twist label t = 4 : coloured {'(3,1)': 2}
+net coloured content N: {'(3b,1)': -6, '(3,1)': 6, '(3b,2)': 3, '(3,2)': -3}
+wall flags: {'gg': True, 'su5_breakers': 11, 'ps': [(0, 0), (1, 0), (1, 4), (4, 4)]}

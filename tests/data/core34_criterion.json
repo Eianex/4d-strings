@@ -1,0 +1,2350 @@
+[
+{
+"twist": "Z6-I",
+"point": "su4-Z6I",
+"emb": [
+1,
+0
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-I",
+"point": "su4-Z6I",
+"emb": [
+1,
+0
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-I",
+"point": "su4-Z6I",
+"emb": [
+1,
+2
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-I",
+"point": "su4-Z6I",
+"emb": [
+1,
+2
+],
+"conj": true,
+"Q": "71/381",
+"Qu": "1289/579",
+"full": "1151/192",
+"full_index": {
+"Q": 3,
+"u": 3,
+"d": 3,
+"L": 8,
+"e": 6
+},
+"capped": [],
+"Qu_index": {
+"Q": 3,
+"u": 3,
+"d": -2,
+"L": -1,
+"e": 3
+},
+"Qu_at_min": {
+"Q": 3,
+"u": 3,
+"d": -2,
+"L": -1,
+"e": 3
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 18,
+"n_u": 9,
+"n_Hu": 2,
+"triples": 12,
+"sectors": [
+[
+0,
+0,
+0
+]
+]
+},
+"seconds": 71.8,
+"h_rule": true
+},
+{
+"twist": "Z6-I",
+"point": "su4-Z6I",
+"emb": [
+1,
+4
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-I",
+"point": "su4-Z6I",
+"emb": [
+1,
+4
+],
+"conj": true,
+"Q": "41/228",
+"Qu": "1843/762",
+"full": null,
+"full_index": null,
+"capped": [],
+"Qu_index": {
+"Q": 3,
+"u": 3,
+"d": -2,
+"L": 0,
+"e": 0
+},
+"Qu_at_min": {
+"Q": 3,
+"u": 3,
+"d": -2,
+"L": 0,
+"e": 0
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 18,
+"n_u": 9,
+"n_Hu": 0,
+"triples": 0,
+"sectors": []
+},
+"seconds": 404.5,
+"h_rule": true
+},
+{
+"twist": "Z6-I",
+"point": "su7-Z6I",
+"emb": [
+0,
+0
+],
+"conj": false,
+"Q": "635/561",
+"Qu": "401/192",
+"full": null,
+"full_index": null,
+"capped": [],
+"Qu_index": {
+"Q": 3,
+"u": 3,
+"d": -2,
+"L": -1,
+"e": 3
+},
+"Qu_at_min": {
+"Q": 3,
+"u": 3,
+"d": -2,
+"L": -1,
+"e": 3
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 18,
+"n_u": 9,
+"n_Hu": 2,
+"triples": 12,
+"sectors": [
+[
+0,
+0,
+0
+]
+]
+},
+"seconds": 0.6,
+"h_rule": true
+},
+{
+"twist": "Z6-I",
+"point": "su7-Z6I",
+"emb": [
+0,
+0
+],
+"conj": true,
+"Q": "178/195",
+"Qu": "131/12",
+"full": null,
+"full_index": null,
+"capped": [],
+"Qu_index": {
+"Q": 3,
+"u": 3,
+"d": -4,
+"L": -2,
+"e": 9
+},
+"Qu_at_min": {
+"Q": 3,
+"u": 3,
+"d": -4,
+"L": -2,
+"e": 9
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 18,
+"n_u": 12,
+"n_Hu": 4,
+"triples": 24,
+"sectors": [
+[
+0,
+0,
+0
+]
+]
+},
+"seconds": 0.6,
+"h_rule": true
+},
+{
+"twist": "Z6-I",
+"point": "B-Z6I",
+"emb": null,
+"conj": null,
+"Q": null,
+"Qu": null,
+"full": null,
+"note": "no level-1 colour",
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+0,
+1
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+0,
+1
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+0,
+2
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+0,
+2
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+0,
+3
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+0,
+3
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+0,
+4
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+0,
+4
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+0,
+5
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+0,
+5
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+3,
+0
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+3,
+0
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+3,
+1
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+3,
+1
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+3,
+2
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+3,
+2
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+3,
+4
+],
+"conj": false,
+"Q": "17/30",
+"Qu": "445/159",
+"full": "47/12",
+"full_index": {
+"Q": 3,
+"u": 4,
+"d": 4,
+"L": 4,
+"e": 8
+},
+"capped": [],
+"Qu_index": {
+"Q": 3,
+"u": 4,
+"d": -1,
+"L": 1,
+"e": 8
+},
+"Qu_at_min": {
+"Q": 3,
+"u": 4,
+"d": -1,
+"L": 1,
+"e": 8
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 18,
+"n_u": 12,
+"n_Hu": 0,
+"triples": 0,
+"sectors": []
+},
+"seconds": 24.8,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+3,
+4
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+3,
+5
+],
+"conj": false,
+"Q": "5/21",
+"Qu": "20/9",
+"full": null,
+"full_index": null,
+"capped": [
+"full"
+],
+"Qu_index": {
+"Q": 3,
+"u": 3,
+"d": -1,
+"L": 0,
+"e": 0
+},
+"Qu_at_min": {
+"Q": 3,
+"u": 3,
+"d": 7,
+"L": 0,
+"e": -2
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 18,
+"n_u": 9,
+"n_Hu": 2,
+"triples": 18,
+"sectors": [
+[
+0,
+0,
+0
+],
+[
+4,
+2,
+0
+]
+]
+},
+"seconds": 168.9,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "gepner",
+"emb": [
+3,
+5
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c52",
+"emb": [
+0,
+1
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c52",
+"emb": [
+0,
+1
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c52",
+"emb": [
+0,
+2
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c52",
+"emb": [
+0,
+2
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c52",
+"emb": [
+0,
+3
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c52",
+"emb": [
+0,
+3
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c52",
+"emb": [
+0,
+4
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c52",
+"emb": [
+0,
+4
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c52",
+"emb": [
+1,
+0
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c52",
+"emb": [
+1,
+0
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c52",
+"emb": [
+1,
+2
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c52",
+"emb": [
+1,
+2
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c52",
+"emb": [
+1,
+3
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c52",
+"emb": [
+1,
+3
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.3,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c33",
+"emb": [
+0,
+1
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c33",
+"emb": [
+0,
+1
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c33",
+"emb": [
+0,
+2
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c33",
+"emb": [
+0,
+2
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c33",
+"emb": [
+0,
+3
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c33",
+"emb": [
+0,
+3
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c33",
+"emb": [
+0,
+5
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c33",
+"emb": [
+0,
+5
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c33",
+"emb": [
+0,
+6
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c33",
+"emb": [
+0,
+6
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c33",
+"emb": [
+0,
+7
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c33",
+"emb": [
+0,
+7
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c48",
+"emb": [
+2,
+1
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c48",
+"emb": [
+2,
+1
+],
+"conj": true,
+"Q": "139/123",
+"Qu": "41/12",
+"full": null,
+"full_index": null,
+"capped": [
+"full"
+],
+"Qu_index": {
+"Q": 3,
+"u": 3,
+"d": -1,
+"L": 1,
+"e": 6
+},
+"Qu_at_min": {
+"Q": 3,
+"u": 3,
+"d": -1,
+"L": 5,
+"e": 6
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 18,
+"n_u": 9,
+"n_Hu": 0,
+"triples": 0,
+"sectors": []
+},
+"seconds": 76.8,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c48",
+"emb": [
+2,
+3
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c48",
+"emb": [
+2,
+3
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c48",
+"emb": [
+2,
+5
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c48",
+"emb": [
+2,
+5
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c48",
+"emb": [
+2,
+6
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c48",
+"emb": [
+2,
+6
+],
+"conj": true,
+"Q": "31/153",
+"Qu": "13724/6537",
+"full": "53/24",
+"full_index": {
+"Q": 4,
+"u": 3,
+"d": 3,
+"L": 3,
+"e": 3
+},
+"capped": [],
+"Qu_index": {
+"Q": 3,
+"u": 3,
+"d": 1,
+"L": 2,
+"e": 0
+},
+"Qu_at_min": {
+"Q": 3,
+"u": 3,
+"d": 1,
+"L": 2,
+"e": 0
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 18,
+"n_u": 9,
+"n_Hu": 0,
+"triples": 0,
+"sectors": []
+},
+"seconds": 87.8,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c48",
+"emb": [
+2,
+7
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c48",
+"emb": [
+2,
+7
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c49",
+"emb": [
+0,
+2
+],
+"conj": false,
+"Q": "275/237",
+"Qu": "25/6",
+"full": "719/30",
+"full_index": {
+"Q": 3,
+"u": 3,
+"d": 3,
+"L": 3,
+"e": 6
+},
+"capped": [],
+"Qu_index": {
+"Q": 3,
+"u": 3,
+"d": -1,
+"L": 1,
+"e": 5
+},
+"Qu_at_min": {
+"Q": 3,
+"u": 3,
+"d": -1,
+"L": 1,
+"e": 6
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 18,
+"n_u": 9,
+"n_Hu": 0,
+"triples": 0,
+"sectors": []
+},
+"seconds": 54.1,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c49",
+"emb": [
+0,
+2
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c49",
+"emb": [
+0,
+3
+],
+"conj": false,
+"Q": "131/597",
+"Qu": "301/141",
+"full": null,
+"full_index": null,
+"capped": [
+"full"
+],
+"Qu_index": {
+"Q": 3,
+"u": 3,
+"d": 1,
+"L": 1,
+"e": 0
+},
+"Qu_at_min": {
+"Q": 3,
+"u": 3,
+"d": 1,
+"L": 1,
+"e": 0
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 18,
+"n_u": 9,
+"n_Hu": 0,
+"triples": 0,
+"sectors": []
+},
+"seconds": 92.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c49",
+"emb": [
+0,
+3
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c49",
+"emb": [
+0,
+4
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "c49",
+"emb": [
+0,
+4
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": true
+},
+{
+"twist": "Z6-II",
+"point": "E7",
+"emb": [
+[
+1,
+0
+],
+[
+0,
+0
+]
+],
+"conj": false,
+"h_rule": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0
+},
+{
+"twist": "Z6-II",
+"point": "E7",
+"emb": [
+[
+1,
+0
+],
+[
+0,
+0
+]
+],
+"conj": true,
+"h_rule": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0
+},
+{
+"twist": "Z6-II",
+"point": "E7",
+"emb": [
+[
+1,
+0
+],
+[
+2,
+0
+]
+],
+"conj": false,
+"h_rule": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.2
+},
+{
+"twist": "Z6-II",
+"point": "E7",
+"emb": [
+[
+1,
+0
+],
+[
+2,
+0
+]
+],
+"conj": true,
+"h_rule": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1
+},
+{
+"twist": "Z6-II",
+"point": "E7",
+"emb": [
+[
+1,
+0
+],
+[
+4,
+0
+]
+],
+"conj": false,
+"h_rule": true,
+"Q": "11/30",
+"Qu": "83/48",
+"full": "97/48",
+"full_index": {
+"Q": 4,
+"u": 3,
+"d": 3,
+"L": 5,
+"e": 3
+},
+"capped": [],
+"Qu_index": {
+"Q": 4,
+"u": 3,
+"d": 3,
+"L": 3,
+"e": 0
+},
+"Qu_at_min": {
+"Q": 4,
+"u": 3,
+"d": 3,
+"L": 3,
+"e": 0
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 24,
+"n_u": 9,
+"n_Hu": 2,
+"triples": 6,
+"sectors": [
+[
+0,
+0,
+0
+]
+]
+},
+"seconds": 22.2
+},
+{
+"twist": "Z6-II",
+"point": "E7",
+"emb": [
+[
+1,
+0
+],
+[
+4,
+0
+]
+],
+"conj": true,
+"h_rule": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0
+},
+{
+"twist": "Z6-II",
+"point": "E7",
+"emb": [
+[
+2,
+0
+],
+[
+0,
+0
+]
+],
+"conj": false,
+"h_rule": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0
+},
+{
+"twist": "Z6-II",
+"point": "E7",
+"emb": [
+[
+2,
+0
+],
+[
+0,
+0
+]
+],
+"conj": true,
+"h_rule": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0
+},
+{
+"twist": "Z6-II",
+"point": "E7",
+"emb": [
+[
+2,
+0
+],
+[
+1,
+0
+]
+],
+"conj": false,
+"h_rule": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1
+},
+{
+"twist": "Z6-II",
+"point": "E7",
+"emb": [
+[
+2,
+0
+],
+[
+1,
+0
+]
+],
+"conj": true,
+"h_rule": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.2
+},
+{
+"twist": "Z6-II",
+"point": "E7",
+"emb": [
+[
+2,
+0
+],
+[
+4,
+0
+]
+],
+"conj": false,
+"h_rule": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0
+},
+{
+"twist": "Z6-II",
+"point": "E7",
+"emb": [
+[
+2,
+0
+],
+[
+4,
+0
+]
+],
+"conj": true,
+"h_rule": true,
+"Q": "11/30",
+"Qu": "83/48",
+"full": "97/48",
+"full_index": {
+"Q": 4,
+"u": 3,
+"d": 3,
+"L": 5,
+"e": 3
+},
+"capped": [],
+"Qu_index": {
+"Q": 4,
+"u": 3,
+"d": 3,
+"L": 3,
+"e": 0
+},
+"Qu_at_min": {
+"Q": 4,
+"u": 3,
+"d": 3,
+"L": 3,
+"e": 0
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 24,
+"n_u": 9,
+"n_Hu": 2,
+"triples": 6,
+"sectors": [
+[
+0,
+0,
+0
+]
+]
+},
+"seconds": 21.9
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+0,
+0
+],
+[
+0,
+3
+]
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+0,
+0
+],
+[
+0,
+3
+]
+],
+"conj": true,
+"Q": "1/3",
+"Qu": "5/3",
+"full": "5/3",
+"full_index": {
+"Q": 3,
+"u": 3,
+"d": 3,
+"L": 3,
+"e": 3
+},
+"capped": [],
+"Qu_index": {
+"Q": 3,
+"u": 3,
+"d": 1,
+"L": 1,
+"e": 3
+},
+"Qu_at_min": {
+"Q": 3,
+"u": 3,
+"d": 3,
+"L": 3,
+"e": 3
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 24,
+"n_u": 12,
+"n_Hu": 20,
+"triples": 72,
+"sectors": [
+[
+0,
+0,
+0
+]
+]
+},
+"seconds": 2.7,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+0,
+0
+],
+[
+1,
+0
+]
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.2,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+0,
+0
+],
+[
+1,
+0
+]
+],
+"conj": true,
+"Q": "1/3",
+"Qu": "97/51",
+"full": null,
+"full_index": null,
+"capped": [
+"full"
+],
+"Qu_index": {
+"Q": 3,
+"u": 3,
+"d": -2,
+"L": 0,
+"e": 0
+},
+"Qu_at_min": {
+"Q": 3,
+"u": 3,
+"d": -2,
+"L": 0,
+"e": 0
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 18,
+"n_u": 9,
+"n_Hu": 6,
+"triples": 36,
+"sectors": [
+[
+0,
+0,
+0
+]
+]
+},
+"seconds": 148.9,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+0,
+0
+],
+[
+2,
+0
+]
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+0,
+0
+],
+[
+2,
+0
+]
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+0,
+0
+],
+[
+4,
+0
+]
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+0,
+0
+],
+[
+4,
+0
+]
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+1,
+0
+],
+[
+0,
+0
+]
+],
+"conj": false,
+"Q": "1/3",
+"Qu": "111/61",
+"full": null,
+"full_index": null,
+"capped": [
+"full"
+],
+"Qu_index": {
+"Q": 3,
+"u": 3,
+"d": -3,
+"L": 0,
+"e": 0
+},
+"Qu_at_min": {
+"Q": 3,
+"u": 3,
+"d": -3,
+"L": 0,
+"e": 0
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 18,
+"n_u": 9,
+"n_Hu": 0,
+"triples": 0,
+"sectors": []
+},
+"seconds": 209.0,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+1,
+0
+],
+[
+0,
+0
+]
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+1,
+0
+],
+[
+2,
+0
+]
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+1,
+0
+],
+[
+2,
+0
+]
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+1,
+0
+],
+[
+4,
+0
+]
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+1,
+0
+],
+[
+4,
+0
+]
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+2,
+0
+],
+[
+0,
+0
+]
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+2,
+0
+],
+[
+0,
+0
+]
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+2,
+0
+],
+[
+1,
+0
+]
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+2,
+0
+],
+[
+1,
+0
+]
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+2,
+0
+],
+[
+3,
+0
+]
+],
+"conj": false,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.2,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+2,
+0
+],
+[
+3,
+0
+]
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.1,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+2,
+0
+],
+[
+4,
+0
+]
+],
+"conj": false,
+"Q": "11/30",
+"Qu": "23/12",
+"full": "55/24",
+"full_index": {
+"Q": 4,
+"u": 3,
+"d": 3,
+"L": 3,
+"e": 3
+},
+"capped": [],
+"Qu_index": {
+"Q": 4,
+"u": 3,
+"d": 3,
+"L": 3,
+"e": 0
+},
+"Qu_at_min": {
+"Q": 4,
+"u": 3,
+"d": 3,
+"L": 3,
+"e": 2
+},
+"Qu_attained": true,
+"cubic": {
+"n_Q": 24,
+"n_u": 9,
+"n_Hu": 2,
+"triples": 6,
+"sectors": [
+[
+0,
+0,
+0
+]
+]
+},
+"seconds": 73.4,
+"h_rule": false
+},
+{
+"twist": "Z6-II",
+"point": "D4+E7+E8",
+"emb": [
+[
+2,
+0
+],
+[
+4,
+0
+]
+],
+"conj": true,
+"Q": null,
+"Qu": null,
+"full": null,
+"full_index": null,
+"capped": [],
+"seconds": 0.0,
+"h_rule": false
+}
+]

@@ -1,0 +1,14 @@
+centraliser roots 32 simple 10 [(0, 3, 0), (0, 1, 2), (0, 2, 3), (1, 0, 1), (1, 1, 2), (1, 2, 3), (2, 0, 3), (3, 0, 1), (4, 1, 0), (5, 0, 1)] 106
+1 D 15 neff 150 min|Gamma| 2
+246 {'nodes': 2000, 'dead_fam': 268, 'pruned': 1324, 'dead_hit': 3}
+382 {'nodes': 4000, 'dead_fam': 602, 'pruned': 2548, 'dead_hit': 21}
+511 {'nodes': 6000, 'dead_fam': 945, 'pruned': 3788, 'dead_hit': 33}
+623 {'nodes': 8000, 'dead_fam': 1316, 'pruned': 5118, 'dead_hit': 33}
+766 {'nodes': 10000, 'dead_fam': 1618, 'pruned': 6412, 'dead_hit': 34}
+890 {'nodes': 12000, 'dead_fam': 1855, 'pruned': 7801, 'dead_hit': 34}
+1003 {'nodes': 14000, 'dead_fam': 2035, 'pruned': 9220, 'dead_hit': 34}
+1117 {'nodes': 16000, 'dead_fam': 2268, 'pruned': 10628, 'dead_hit': 38}
+1219 {'nodes': 18000, 'dead_fam': 2543, 'pruned': 12025, 'dead_hit': 39}
+1346 {'nodes': 20000, 'dead_fam': 2837, 'pruned': 13313, 'dead_hit': 43}
+1537 {'nodes': 22000, 'dead_fam': 3182, 'pruned': 14509, 'dead_hit': 50}
+RESULT 1 {'nodes': 22199, 'dead_fam': 3222, 'pruned': 14618, 'dead_hit': 52} solutions 0 1556.9

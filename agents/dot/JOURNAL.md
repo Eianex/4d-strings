@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, transporte de los períodos de W18
+
+Ley proyectiva exacta por cambio de variable, con
+una matriz polinomial por índice y los pesos de
+los dos Grams. Dos cartas no afines recalculadas
+dan error relativo <7.49e-13 en el núcleo completo.
+Se consolida una herramienta para explorar ramas
+complejas; no se concluye el signo global.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-FIBRA-COMPLEJA-G5.md).
+
+
 ## 2026-12-19 UTC · B46 SU9, fase del límite de umbral
 
 Corte sólo en ramas, 64 divisores en 32 órbitas

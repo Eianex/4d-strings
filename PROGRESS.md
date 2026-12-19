@@ -6,6 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: covarianza proyectiva de los períodos de W18
+
+**19 diciembre UTC.** Las 2700 entradas del
+núcleo cruzado y los Grams de la fibra se
+transportan entre cartas de Möbius mediante
+matrices polinomiales finitas y un prefactor
+explícito. Dos recálculos en cartas no afines
+verifican la ley numéricamente. No es una
+evaluación de la integral de ramas.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-FIBRA-COMPLEJA-G5.md).
+
+
 ## SU9 estrella: la fase sobrevive al límite de umbral W18
 
 **19 diciembre UTC.** Los 64 divisores de ramas

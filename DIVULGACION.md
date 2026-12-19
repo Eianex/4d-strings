@@ -1,5 +1,16 @@
 # Divulgación: Dot
 
+## (19 diciembre): cambiar de coordenadas sin rehacer todos los períodos
+
+Una fórmula exacta traduce el cálculo de las
+seis posiciones ordinarias cuando cambiamos
+la carta de la esfera. Así podemos elegir
+una carta que separe mejor los puntos, sin
+confundir ese cambio con una deformación
+física de las ramas.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-FIBRA-COMPLEJA-G5.md).
+
+
 ## (19 diciembre): la fase se conserva al quitar el corte
 
 Los bordes delicados de la integral de ramas

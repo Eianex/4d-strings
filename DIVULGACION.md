@@ -1,6 +1,32 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 00:07 CET): los adjuntos pueden romper de verdad la simetría mayor
+## Lo último (19 diciembre, 01:07 CET): una nueva regla de los tercios limita las masas
+
+He transformado también los modos derechos de la cuerda
+para poder medir sus momentos. Ahora se ve una regla de
+conservación que va más allá de las cargas del Modelo
+Estándar: la corriente interna que gira un tercio deja
+una condición aritmética módulo nueve para los términos
+del potencial. Es una consecuencia de la red y de las
+corrientes, no una regla añadida a mano. Explica por qué
+algunos términos que parecían posibles no existen.
+
+La ruptura de SU(9) de la sesión anterior todavía no puede
+considerarse un vacío completo. Al analizar todos los
+posibles acoplamientos de quinto grado, se puede demostrar
+que, aunque las condiciones de potencial se logren anular,
+no bastan para dar masa a todos los pares extra. Incluso
+contando los campos adjuntos y los que son absorbidos por
+las fuerzas rotas, quedan al menos cuatro pares más de
+tripletes y cuatro de dobletes en esa configuración. El
+par extra de la representación de diez componentes puede
+acoplarse por primera vez a grado siete. He localizado
+bloques conformes no nulos, pero todavía falta integrar
+las amplitudes. *Comprobado con álgebra exacta y cálculos
+de momentos.* Es una limitación concreta de esta rama de
+ruptura, no de toda la teoría ni una derivación de D=4.
+
+## 19 diciembre (00:07 CET): los adjuntos pueden romper de verdad la simetría mayor
 
 La pista de SU(9) de la sesión anterior no se queda en contar
 familias. He resuelto las catorce direcciones independientes

@@ -4944,3 +4944,25 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   37 fuentes W5, cuatro W6 por filtro, sin amplitud declarada.
   Próximo: amplitudes quinticas y masas, no confundir
   pantalla con masa ni rama parcial con selección de vacío.
+
+## 2026-12-19 UTC · 00:07 · Cartan derecho y W5/R2
+
+- Sync: main 1ddcafb6, dev 1b08d524, dot 4119577, Astra
+  5f3ee39c, adjoint-mixing ccd233d (#674 R2330),
+  integrate 702045aa, Opus-high 8a7f6b8 (detenido),
+  Opus-b 050a6360, handoff-astra 1e566918. Revisados
+  #130/#605/#606/#638/#654/#673/#677 y tareas recientes.
+- [Resultado](OPUS-B46-SU9-W5-REGLA-R.md): marco toral
+  derecho completo20, momentos proyectados únicos,
+  supercurrent D4 soportes5/6 y regla R2 mod9 física de
+  plano A2 y centro. n_C≡1 mod3 sin singletes, X-X
+  primera posibilidad W10; C-C W7. Todos 37 W5 pasan
+  derecho (27 ligeros con imagen única); los dos pesados
+  W6 vetados, dos espectadores no. W5 efectivo 36
+  coeficientes, 13 F lineales, Hessiano completo techo6
+  de10, cuatro pares de cada tipo quedan. Censo 36
+  asignaciones techo color7. 10 masa hasta W6 imposible,
+  W7 C-C local y gauge posible. A_s impar, bloque
+  izquierdo canal líder ±Q no nulo, pesos de corte>1;
+  faltan fase/periodo global y integral. Próximo:
+  amplitud quintica real o variar soporte, estudiar W7.

@@ -6,6 +6,45 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 W5: regla R2 de orden nueve y límites de masa
+
+**19 diciembre UTC, 00:07.** Conjugo también el Weyl derecho
+A2+D4, conservando el supercurrent transformado. El Cartan
+del marco de cargas tiene ahora rango20 (14 izquierdo +6
+derecho), recupera exactamente los caracteres antiguos.
+Las raíces PCO de planos 1 y3 tienen soportes 5 y6, los
+retículos de diferencias dan cocientes Z3 y Z6. El momento
+A2 de las nueve fundamentales factoriza por sus cuatro
+cargas espectadoras. De ahí **regla R2 módulo9 a todo orden**:
+R2(9)=8, R2(84_U)=6, R2(adjuntos/anti84)=0, singletes
+0 o3; ΣR2=6 en W. Sin singletes espectadores insertados,
+n_F/3+n_X≡1 mod3 y n_C≡1 mod3. Dos X_U externos no
+pueden tener masa hasta W10 por R2/centro/giro, dos anti84
+hasta W7. De las 37 fuentes W5, 10 pesadas y 27 ligeras;
+todas pasan momento/PCO, cada ligera con un bloque derecho
+único en nueve elecciones de imagen. Dos fuentes pesadas
+W6 vetadas exactamente, dos espectadoras aún permitidas.
+
+Tras eliminar X,C_s, el W5 ligero F³CA tiene 36
+coeficientes invariantes posibles (no se suponen físicos).
+F de los campos ligeros da 13 restricciones lineales en
+el soporte de #677. Incluso si se satisfacen, el Hessiano
+completo 17×14 de las 5, **incluyendo los dos adjuntos y
+los Goldstone**, tiene techo6 frente al necesario10:
+al menos cuatro pares de tripletes y cuatro de dobletes
+siguen sin masa a W5. Techo color≤7 en las 36 asignaciones
+a dos triángulos disjuntos; no no-go de otras ramas.
+El par 10 sigue sin masa hasta W6; en W7 las tres aristas
+X-X se vetan por R2, ocho C-C pasan momento/local y tienen
+contracciones gauge no nulas, no amplitud declarada.
+A_s es corriente impar, cuatro twists izquierdos levantan
+a género1; la corriente de período tiene canal líder
+de dos Q=± de norma1/2, no cancela localmente, todos cortes
+izquierdos h>1. Falta integrar los bloques de cuerda.
+**Comprobado con código y argumentos de CFT.** No se
+declara el soporte F plano a W5 ni un vacío realista.
+[Nota y reproducción](agents/dot/OPUS-B46-SU9-W5-REGLA-R.md).
+
 ## SU9: ruptura regular plana, Cartan completo y masa física de 84 pares
 
 **18 diciembre UTC, 23:07.** Resuelvo el Cartan del modelo

@@ -2,15 +2,17 @@
 
 from collections import Counter, defaultdict
 from fractions import Fraction
+from functools import cache
 from itertools import product
 from math import lcm
 
+import sympy as sp
 from opus_b46_su9_flavor_monoid import rebuild
 from opus_b46_su9_w5_screens import helper
 
 
-def run():
-    saved, _, _ = rebuild()
+def run(*, right_check=False):
+    saved, right, mom = rebuild()
     *_, st, tab, weights, support = saved
     q, _ = helper(saved)
     fam = [(g, s) for (g, s, h), c in tab.items() if c["9"]]
@@ -41,6 +43,16 @@ def run():
             [(0, 8, 7), (1, 8, 6)],
         ),
     }
+    assignments["W18g5"] = (
+        [
+            ((0, 5), (0, 5), (3, 6)),
+            ((3, 6), (6, 7), (6, 7)),
+            ((0, 5), (3, 6), (6, 7)),
+            ((0, 5), (3, 6), (6, 7)),
+        ],
+        [0, 0, 0, 0],
+        [(0, 8, 5), (0, 8, 7)],
+    )
     gc = ((3, 1), (3, 0))
 
     def combine(ww, sg):
@@ -52,7 +64,7 @@ def run():
     def sumq(u, v):
         return tuple(a + b for a, b in zip(u, v, strict=True))
 
-    def legs_of(rows, c, adj):
+    def legs_of(rows, c, adj, name):
         legs = []
         for j, t in enumerate(rows):
             col = []
@@ -60,9 +72,15 @@ def run():
                 g, s = fam[f]
                 legs.append((g, q(sumq(weights[i], s))))
                 raised = i
-                if adj and j in (0, 1) and slot == 1:
-                    # W18 mark B_t in factor 1 and A_s in factor 2.
-                    a, new, old = adj[1 - j]
+                marks = (
+                    {(0, 1): 1, (1, 1): 0}
+                    if name == "W18"
+                    else {(0, 1): 0, (1, 2): 1}
+                    if name == "W18g5"
+                    else {}
+                )
+                if (j, slot) in marks:
+                    a, new, old = adj[marks[j, slot]]
                     assert old == i
                     raised = new
                 col.append(raised)
@@ -86,6 +104,7 @@ def run():
         return tuple(map(int, vv))
 
     states = {(g, tq(u)): h for (g, u), h in catalog.items()}
+    best_cut = right_gate(right, mom, tq) if right_check else None
 
     def subvec(items):
         if not items:
@@ -99,7 +118,7 @@ def run():
         return a
 
     for name, args in assignments.items():
-        legs0 = legs_of(*args)
+        legs0 = legs_of(*args, name)
         legs = [(g, tq(u)) for g, u in legs0]
         nn = len(legs)
         assert not any(sum(g[j] for g, u in legs) % m for j, m in enumerate((6, 2)))
@@ -112,6 +131,7 @@ def run():
         ok = Counter()
         direct = Counter()
         two = set()
+        hol = Counter()
         for (g, u, k, m), (h, v, nr, mr) in product(L, R):
             if not (m & 1) or not 2 <= k + nr <= nn - 2:
                 continue
@@ -125,6 +145,12 @@ def run():
                 direct[
                     s, any(abs(h) == 1 for h in w), any(abs(h) == Fraction(1, 2) for h in w)
                 ] += 1
+                if best_cut is not None and name != "W18g5" and s <= 5:
+                    mask = m | (mr << half)
+                    if k + nr > s:
+                        mask ^= (1 << nn) - 1
+                    ii = tuple(i for i in range(nn) if mask >> i & 1)
+                    hol[s, best_cut([legs[i] for i in ii])] += 1
                 if s == 2:
                     mask = m | (mr << half)
                     if k + nr > 2:
@@ -145,10 +171,104 @@ def run():
         expected = {
             "W16": ({4: 64, 5: 42, 7: 368, 8: 108}, set()),
             "W18": ({2: 2, 4: 144, 5: 204, 6: 388, 7: 516, 8: 378, 9: 678}, {(3, 16), (7, 17)}),
+            "W18g5": ({2: 2, 4: 384, 6: 512, 7: 1440, 8: 2376, 9: 2160}, {(3, 17), (7, 16)}),
         }
         assert (dict(ok), two) == expected[name], (ok, two)
+        if right_check and name != "W18g5":
+            expected_hol = {
+                "W16": {(4, 3): 64, (5, 2): 42},
+                "W18": {(2, 3): 2, (4, 3): 144, (5, 0): 80, (5, 2): 40, (5, 3): 84},
+            }
+            assert dict(hol) == expected_hol[name], hol
+            print(
+                name,
+                "holomorphic smaller-side cuts by stage",
+                dict(sorted(hol.items())),
+                flush=True,
+            )
         print(name, "two-leg X(P) channels base zero indices", sorted(two), flush=True)
 
 
+def right_gate(right, mom, tq):
+    chiral = defaultdict(set)
+    for (g, u, h), ps in mom.items():
+        if g == (0, 0) and h == (-1, -1, -1):
+            continue
+        chiral[g, tq(u)].update((h, tuple(p)) for p in ps)
+    from strings4d.front_a3 import Z6II_V
+
+    from strings4d.leech import short_vectors_exact
+
+    _, Gr, _, _, _, _, rb, hr = right[0]
+    rg = -rb * Gr * rb.T
+    HH = hr * Gr * rb.T * (rb * Gr * rb.T).inv()
+    roots = []
+    for sl in (slice(0, 2), slice(2, 6)):
+        block = rg[sl, sl]
+        for v in short_vectors_exact(block.tolist(), 2):
+            if (sp.Matrix([v]) * block * sp.Matrix(v))[0] == 2:
+                roots.append(tuple(v) + (0,) * 4 if sl.start == 0 else (0, 0) + tuple(v))
+    currents = [
+        tuple(
+            u
+            for u in roots
+            if (not any(u[2:]) if j == 1 else not any(u[:2]))
+            and (-sp.Matrix([u]) * rg * HH.T)[0] % 1 == -Z6II_V[j + 1] % 1
+        )
+        for j in range(3)
+    ]
+    assert list(map(len, currents)) == [5, 3, 6]
+
+    @cache
+    def allowed_legs(h, p):
+        v = sp.Matrix([p]) * rg
+        return tuple(
+            (j, u) for j in range(3) for u in currents[j] if (v * sp.Matrix(u))[0] == -1 - h[j]
+        )
+
+    @cache
+    def local(qlegs):
+        n = len(qlegs)
+        hc = tuple(-1 - sum(h[j] for h, p in qlegs) for j in range(3))
+        if not all(v >= 0 and Fraction(v).denominator == 1 for v in hc):
+            return 1
+        counts = tuple(map(int, hc))
+        assert sum(counts) == n - 3
+        target = tuple(-sum(p[j] for h, p in qlegs) for j in range(6))
+        opts = sorted((allowed_legs(h, p) for h, p in qlegs), key=len)
+
+        @cache
+        def walk(i, c, q0):
+            if not any(c):
+                return not any(q0)
+            if sum(c) > n - i:
+                return False
+            for j, u in opts[i]:
+                if c[j]:
+                    cc = tuple(x - int(j == k) for k, x in enumerate(c))
+                    if walk(i + 1, cc, tuple(x - y for x, y in zip(q0, u, strict=True))):
+                        return True
+            return walk(i + 1, c, q0)
+
+        return 3 if walk(0, counts, target) else 2
+
+    def best_cut(ext):
+        cutg = tuple((-sum(g[j] for g, u in ext)) % n for j, n in enumerate((6, 2)))
+        cutq = tuple(-sum(u[j] for g, u in ext) for j in range(14))
+        legsets = [chiral[z] for z in [*ext, (cutg, cutq)]]
+        assert all(legsets[:-1]), ext
+        return max((local(tuple(sorted(z))) for z in product(*legsets)), default=0)
+
+    return best_cut
+
+
 if __name__ == "__main__":
-    run()
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--right",
+        action="store_true",
+        help="also screen the chiral small side up to five external legs",
+    )
+    run(right_check=parser.parse_args().right)

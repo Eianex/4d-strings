@@ -14,6 +14,8 @@ tiene un representante W18 de género 5. Lo permiten
 del representante W18 de género 7 hay dos cortes
 cortos compatibles con X(P); la componente W16
 comparada no tiene cortes de dos o tres.
+La componente de género 5 también tiene sólo dos
+cortes de dos piernas, cruzados por X(P).
 [Canal](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CANAL-AISLADO-G5.md) ·
 [Cortes](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CORTES-NEUTROS.md).
 

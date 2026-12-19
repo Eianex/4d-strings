@@ -28,16 +28,18 @@ tabla usa el tamaño del lado menor, con un mínimo
 de dos piernas. Son canales con **compatibilidad
 necesaria**, no polos ya calculados.
 
-| Piernas en el lado menor | W16 examinados | W16 compatibles | W18 examinados | W18 compatibles |
-| --- | ---: | ---: | ---: | ---: |
-| 2 | 120 | 0 | 153 | 2 |
-| 3 | 560 | 0 | 816 | 0 |
-| 4 | 1820 | 64 | 3060 | 144 |
-| 5 | 4368 | 42 | 8568 | 204 |
-| 6 | 8008 | 0 | 18564 | 388 |
-| 7 | 11440 | 368 | 31824 | 516 |
-| 8 | 6435 | 108 | 43758 | 378 |
-| 9 | — | — | 24310 | 678 |
+| Piernas en el lado menor | W16 g6 | W18 g7 | W18 g5 |
+| --- | ---: | ---: | ---: |
+| 2 | 0 / 120 | 2 / 153 | 2 / 153 |
+| 3 | 0 / 560 | 0 / 816 | 0 / 816 |
+| 4 | 64 / 1820 | 144 / 3060 | 384 / 3060 |
+| 5 | 42 / 4368 | 204 / 8568 | 0 / 8568 |
+| 6 | 0 / 8008 | 388 / 18564 | 512 / 18564 |
+| 7 | 368 / 11440 | 516 / 31824 | 1440 / 31824 |
+| 8 | 108 / 6435 | 378 / 43758 | 2376 / 43758 |
+| 9 | — | 678 / 24310 | 2160 / 24310 |
+
+Cada entrada es compatibles/examinados.
 
 ## Los dos subcúbicos W18
 
@@ -56,7 +58,34 @@ factorizada. En W16 hay ventanas de cuatro piernas
 en adelante: la ausencia de subcúbicos de dos piernas
 no excluye toda sustracción de umbrales.
 
+## Componente del canal aislado de género cinco
+
+En el [nuevo representante](OPUS-B46-SU9-ESTRELLA-F19-CANAL-AISLADO-G5.md)
+se usan A_s:P₀→K y A_s:P₂→K, y C_s no axiales con
+índices (P₀,P₁,K) y (P₁,P₂,K). También hay exactamente
+dos cortes de dos piernas, sin cortes de tres ni de
+cinco. Los dos son **cruzados**: la A_s de cada terna
+se empareja con la C_s de la otra. Ambos canales
+tienen el subcúbico conocido con X(P). La reducción
+de género no elimina la necesidad de comprobar el
+otro lado del corte.
+
+## Control derecho del subcanal holomorfo corto
+
+Para W16-g6 y W18-g7, además se exige un intermedio
+quiral y se prueba H, momento derecho y PCO distintos
+en el **lado menor**, para tamaños hasta cinco.
+En W16 pasan los 64 lados de cuatro piernas; ninguno
+de los 42 de cinco completa el cribado. En W18-g7
+pasan los dos cúbicos y los 144 lados de cuatro;
+de los 204 de cinco pasan 84 (80 sin candidato
+quiral; 40 no completan el cribado derecho).
+No se afirma que estos posibles subcanales sean
+no nulos: falta la otra mitad, sus fases y la
+prescripción al integrar.
+
 Reproducción:
 `PYTHONPATH=<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts`,
 `OPENBLAS_NUM_THREADS=1`; ejecutar
-`opus_b46_su9_neutral_factorization_cuts.py`.
+`opus_b46_su9_neutral_factorization_cuts.py`
+(añadir `--right` para el lado menor holomorfo).

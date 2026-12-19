@@ -39,7 +39,11 @@ las trazas cuadráticas desaparecen. Dos inserciones
 en piernas de la misma terna repiten K y también se
 anulan. Quedan inserciones repartidas. Esto ayuda a
 aislar el tensor en un cálculo del correlador, pero
-no reemplaza proyectar el tensor físico completo.
+no reemplaza proyectar el tensor físico completo. En
+esa componente los dos cortes cortos son
+[los subcúbicos cruzados por X(P)](OPUS-B46-SU9-ESTRELLA-F19-CORTES-NEUTROS.md);
+no hay un corte de tres piernas ni de cinco
+compatible con intercambio sin masa.
 
 ## Soporte exacto de etiquetas externas
 

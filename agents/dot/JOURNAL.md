@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-19 UTC 17:51 · B46 SU9, cortes del canal g5
+
+Polarización nilpotente A_s:P₀,P₂→K: dos cortes
+cruzados de dos piernas, ambos por X(P); ninguno
+de tres ni cinco. En g7 el lado menor pasa PCO para
+2 de 2 cúbicos y 144 de 144 lados de cuatro; W16
+g6, 64 de 64 de cuatro. No es el residuo completo.
+[Cribado](OPUS-B46-SU9-ESTRELLA-F19-CORTES-NEUTROS.md).
+
 ## 2026-12-19 UTC 17:47 · B46 SU9, canal aislado y cortes
 
 Separador W18 que mata W16 no nulo para (0,3,6)⁴

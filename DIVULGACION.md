@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): dos testigos formales hasta F21
+
+La corrección conserva los dos puntos del potencial
+formal fijado en los canales comprobados.
+Se verifican también los canales cortos y largos. Las amplitudes
+físicas no están calculadas.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F21-FIJO.md).
+
 ## (19 diciembre): una ruta más pequeña para calcular W18
 
 La condición que sólo aparece en W18 ya se ve en

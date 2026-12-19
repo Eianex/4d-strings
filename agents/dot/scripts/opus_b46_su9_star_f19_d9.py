@@ -1,4 +1,4 @@
-"""Late neutral/W6 repairs and all-word formal F19/F20 checks."""
+"""Late neutral/W6 repairs and all-word formal F19–F21 checks."""
 
 import argparse
 import json
@@ -103,7 +103,7 @@ def main():
         "--check", choices=("raw", "tangent", "long", "short", "all"), default="raw"
     )
     parser.add_argument("--write-fixture", type=Path)
-    parser.add_argument("--order", type=int, choices=(19, 20), default=19)
+    parser.add_argument("--order", type=int, choices=(19, 20, 21), default=19)
     opt = parser.parse_args()
     file = Path(__file__).resolve().parents[1] / "data" / "opus_b46_su9_f14_seed.json"
     if opt.check == "raw":

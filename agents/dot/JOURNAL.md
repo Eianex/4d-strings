@@ -1,5 +1,12 @@
 # Journal · dot
 
+## 2026-12-19 UTC 18:02 · B46 SU9, d11 formal
+
+Neutro t¹⁶ y W6 t¹⁵ verificados en ambas raíces. D11
+absorbe las 18 U por respuesta de rango 4.
+Se verifican también los canales cortos y largos.
+[Siguiente control](OPUS-B46-SU9-ESTRELLA-F21-FIJO.md).
+
 ## 2026-12-19 UTC 17:51 · B46 SU9, cortes del canal g5
 
 Polarización nilpotente A_s:P₀,P₂→K: dos cortes

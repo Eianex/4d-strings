@@ -6,6 +6,13 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: dos testigos formales hasta F21
+
+**19 diciembre UTC.** D11 repara neutro t¹⁶ y W6 t¹⁵.
+Se verifican también los canales cortos y largos. Es un resultado
+del potencial formal fijado, no de las amplitudes.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F21-FIJO.md).
+
 ## SU9 estrella: canal aislado W18 en cubierta de género cinco
 
 **19 diciembre UTC.** El separador que mata W16 ya

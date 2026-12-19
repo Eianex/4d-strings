@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: dos entradas complejas certificadas sin corte
+
+**19 diciembre UTC.** Arb encierra dos entradas
+completas para la misma curva de doce ramas complejas.
+El recinto incluye proyección, primitivas y
+cuadratura, sin extrapolación. Las dos entradas no
+son cero; sigue abierta la contracción física y
+la integración sobre las ramas.
+[Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-RECINTO-CAUCHY-G5.md).
+
 ## SU9 estrella: núcleo W18 sin corte en la carta compleja
 
 **19 diciembre UTC.** La separación de bancos y la

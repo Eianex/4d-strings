@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, recinto completo complejo
+
+Arb, 48 paneles, Taylor 60, CC 88. B1000 y
+B0100 no nulos, recintos que incluyen todas
+las colas de cuadratura y el error de proyección.
+Caso fijo con doce ramas complejas distintas;
+falta contracción W18 y control de colisiones.
+[Recinto](OPUS-B46-SU9-ESTRELLA-F19-RECINTO-CAUCHY-G5.md).
+
 ## 2026-12-19 UTC · B46 SU9, límite complejo sin corte
 
 Fases de banco en poligonal monótona, saltos

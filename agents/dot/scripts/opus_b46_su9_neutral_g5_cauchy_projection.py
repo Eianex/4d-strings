@@ -131,7 +131,7 @@ def project(branch, degrees, N=64, *, coefficients=False):
     branch uses exact complex pairs (or acb intervals). Its projection must
     already be monotonically ordered; changing the direction is optional.
     """
-    branch = tuple(map(as_ball, branch))
+    branch = tuple(z if isinstance(z, acb) else as_ball(z) for z in branch)
     assert len(branch) == 12 and all(
         a.real < b.real for a, b in zip(branch[:-1], branch[1:], strict=True)
     )

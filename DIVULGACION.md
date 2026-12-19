@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## (19 diciembre): dos valores completos con error certificado
+
+El cálculo por el borde ya encierra dos valores del
+núcleo sin extrapolar. En esa configuración compleja
+ninguno puede ser cero. Aún no sabemos si al combinar
+todos los bloques e integrar sobre las ramas se
+anula la amplitud W18.
+[Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-RECINTO-CAUCHY-G5.md).
+
 ## (19 diciembre): quitar el corte también funciona en ramas complejas
 
 La misma cuenta da el núcleo aunque las ramas ya no

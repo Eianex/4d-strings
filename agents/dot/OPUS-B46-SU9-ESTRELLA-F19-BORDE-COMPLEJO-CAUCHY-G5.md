@@ -5,7 +5,8 @@ La [identidad de borde sin regulador](OPUS-B46-SU9-ESTRELLA-F19-BORDE-CAUCHY-G5.
 se puede evaluar en configuraciones complejas no colineales. Se
 obtiene un límite numérico directo, no una extrapolación de tubos.
 Se añaden un control exacto no colineal y cotas de bolas
-para la proyección de Cauchy, no todavía para la cuadratura entera.
+para la proyección de Cauchy. La [cuadratura completa certificada](OPUS-B46-SU9-ESTRELLA-F19-RECINTO-CAUCHY-G5.md)
+se obtiene después para una curva concreta.
 Esto evalúa un núcleo universal de dos ordinarios, no el
 coeficiente físico W18.
 
@@ -104,7 +105,7 @@ $6.94\cdot10^{-35}$ en el transformado A y
 $1.04\cdot10^{-22}$ en $B_{1,0;0,0}$ suponiendo exactas
 las restantes operaciones. Se certifican los coeficientes
 por cuadraturas de los períodos de banco. Falta certificar
-la cuadratura final y el resto de la suma; no se atribuyen
+la cuadratura final y el resto de la suma en este script; no se atribuyen
 esos errores de proyección al resultado numérico completo.
 
 ```sh

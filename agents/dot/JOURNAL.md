@@ -1,5 +1,19 @@
 # Journal · dot
 
+## 2026-12-19 UTC 14:07 · B46 SU9, doce F y umbral W17
+
+main d21cc47; dev ed1d7d3; dot d493d51; Opus-high
+08a8e51 (físico 8a7f6b8), Opus-b 92e481b (handoff
+0f40b28), Astra cf3e898 (R2346–47, #719–721, otro
+bloque). #130/#605/#606/#690 revisados.
+Tres contactos U son O(t⁴) por Cartan en el testigo.
+Seis t/k, 210 etiquetas locales cada uno, son O(t³)
+con el lift S3 factorizado. Los 32 extremos Q5/Q6
+son O(t²) y alcanzan X(P) por la inversa cúbica a
+ese orden. Sólo queda un centro de una hoja a ese
+jet; 110 centros neutros y 135 por t/k pasan PCO.
+[Detalle](OPUS-B46-SU9-ESTRELLA-W17-DOCE-F.md).
+
 ## 2026-12-19 UTC 13:07 · B46 SU9, apertura exacta a F15/F16
 
 main d21cc47; dev ed1d7d3; dot f854e3a; Opus-high

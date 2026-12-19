@@ -1,6 +1,16 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre): dos soluciones formales hasta F16
+## (19 diciembre): qué queda del primer término con doce fundamentales
+
+Los nueve espectadores no plantean el mismo problema.
+Tres se descartan por el reparto de cargas. Los otros
+seis pasan las reglas locales, pero sus contribuciones
+se cancelan en los primeros órdenes al sumarlas con
+la simetría. Queda un árbol de un solo tipo en el
+siguiente umbral, aún sin amplitud física calculada.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-W17-DOCE-F.md).
+
+## (19 diciembre): dos soluciones formales hasta F16
 
 El límite anterior era del ajuste, no del
 modelo. Al liberar cuatro direcciones nuevas

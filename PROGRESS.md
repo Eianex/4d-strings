@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: separar el contacto W17 de los árboles de doce F
+
+**19 diciembre UTC.** En las tres U, el contacto directo
+queda vetado por Cartan y no entra en el testigo antes
+de t⁴. En las seis t/k, 210 etiquetas por fibra pasan
+el cribado local, pero el lift factorizado elimina
+el valor de fondo y los dos primeros jets. Los
+árboles con hojas empiezan en t²; a ese orden sólo
+queda un tipo de árbol, con centro X(P).
+[Prueba y cribado](agents/dot/OPUS-B46-SU9-ESTRELLA-W17-DOCE-F.md).
+
 ## SU9 estrella: abrir d5 y d6 lleva los dos testigos a F16 formal
 
 **19 diciembre UTC.** El residuo W6 de todo el

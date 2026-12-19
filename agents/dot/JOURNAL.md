@@ -5016,3 +5016,45 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   seis perfiles t módulo igual (1,1,1,−1,1,1) globales
   y 18 coeficientes s todos no nulos. No son las amplitudes
   físicas calculadas; próximo resolver s, F6, Hessianos.
+
+### 2026-12-19 02:07 UTC · s/t conjugados, no-go hermítico y ciclo normal
+
+- Sync main 1ddcafb6/dev 1b08d524/Astra 799ff9b5 (R2333),
+  astra/cycle-transport 84aaf1e5 R2334, integración a20f20b4,
+  Opus-b 050a6360 cerrado, Opus-high 8a7f6b8a, dot c2fb3c34.
+  Issues #130/#605/#606 y últimos, también PRs. Sin merges.
+- [Prueba](OPUS-B46-SU9-QUINTICO-S-NORMAL.md): el s-quintico
+  tiene p_Cs=−p_As, p_Bt=−p_Ct, mismo Gram que t y tres
+  pares de raíces distintos. Conmutadores de componentes
+  SO8 en canal común fijan fase relativa; PCO suma ambos
+  órdenes. 24 bloques, doce comparaciones t/s conjugadas.
+- 18 cortes B–F con Q²=1 (16 mínimos) hL=3/2; F–F
+  Q²=1/2 (2 mínimos) hL=7/6. C_s+F peso7/6 y fase1/6;
+  C_s+B_t hL≥3/2 compatible por monodromía impar.
+  P_s forma lineal en x, independiente w tras factor.
+  Tras C_s+F, 18 características impares (a media raíz,
+  b y a+b isótropas); 56 raíces estabilizadoras rango7
+  fijan gradiente en diferencia de otros dos pesos.
+  Tres cortes y P(1)=P(0)+[x]P fijan dirección P_s=P_t.
+  Perfiles integrados (1,ω,ω²) y conjugado **condicionales**
+  a identificar cubierta física estándar. No normalizaciones.
+- Para planos paralelos F_A traza0 fuerza T2=−T1, Y=0;
+  bases alineadas; F_B suma s cero. Con perfiles opuestos,
+  F_F interior da B_ij/A_ij=(u/v)ω^(i+j) real si hermítico,
+  a lo sumo una arista; cúbica B_iK=−c A_iK y F_F t_i=c s_i
+  sólo una arista K. Queda U1 extra compensable por espectador.
+  No-go de dos ternas ortogonales hermíticas, no de normalidad.
+- Normal no hermítico A_H=−7I+P/2 B_H=7I+P diag(ω,1,−1,−1)/2,
+  visible diag(4,4,4,8,8), opuesto B. C_s=C_t triple567,
+  dos ternas 567. A3 rango84, D, F3, W4, SM×SU3; F5 en
+  Q(ω) 6 parámetros, ambas especies t=(1,1,1,−1,1,1)
+  y s mismos globales, perfiles conjugados. Hipótesis física
+  de fases globales sigue abierta. Hessiano 5 rango3 de 10
+  para ambos componentes, 7 pares restantes al orden.
+  W6 cuatro fuentes espectadoras de dos estados (k,t), dos
+  X veto; 10 X-X W7 vetados, 12 C-C locales/4 aristas.
+  Próximo: amplitudes W6 espectadoras y normalizaciones W5,
+  correcciones ligeras y Hessianos W7, no repetir no-go.
+- Reproducción completa del espectro con 54 trazas, 612 estados,
+  4 nuevos scripts exactos y toda la batería específica pasada.
+  Ruff de los tocados, inmutables y diff check. No CI completa local.

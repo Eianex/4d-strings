@@ -6,6 +6,43 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9: quinticos conjugados y una salida con adjuntos normales
+
+**19 diciembre UTC, 02:07.** Cálculo exacto de ambos órdenes
+PCO para las dos especies W5. Tienen el mismo Gram externo
+derecho, pero raíces distintas: los conmutadores SO8 fijan
+los cocientes de sus polinomios residuales a 1+ωx y 1+ω²x
+(o ambos conjugados según el modo). Se verifica para las
+seis ternas neutras. En la cubierta izquierda s, las 18
+fusiones C_s+F dejan theta E8 impares: una clase de media
+raíz y dos isótropas, estabilizadores de 56 raíces/rango7.
+Su gradiente está exactamente en la diferencia de los
+otros dos pesos. Por localidad y pesos de corte, el bloque
+izquierdo tiene la misma forma polinómica lineal que t.
+**Condicional al trazado afín físico de #683**, ambos perfiles
+W5 resultan conjugados, no iguales. No se conocen aún
+las normalizaciones físicas entre ternas o especies.
+
+Con esta condición, y los supuestos de dos ternas completas
+ortogonales y planos comunes, F5 y hermiticidad permiten a
+lo sumo dos aristas en el grafo oculto de cuatro posiciones.
+Queda un U(1) adicional: descartada ruptura SM exacta de
+la clase hermítica. Pero D adjunta sólo exige normalidad.
+Construyo A_H=−7I+P/2 y B_H=7I+P diag(ω,1,−1,−1)/2,
+con P el ciclo unitario de cuatro posiciones. Las matrices
+son normales no hermíticas, el grafo conexo; A3 rango84,
+D canónica, F3 y W4, grupo regular SM×SU3. Testigo algebraico
+F5 **con AMBOS perfiles conjugados** y las 12 normalizaciones
+no nulas, todas módulo uno. No son las amplitudes físicas.
+Hessiano 5 efectivo exacto sobre Q(ω), rango3 de 10 necesarios
+para todo el espacio de seis parámetros: quedan siete pares
+extra de cada clase visible a W5. La F6 espectadora tiene
+cuatro monomios locales de dos fuentes (k,t); 10 candidatos
+X-X W7 vetados por momento, 12 C-C locales en cuatro aristas
+crudas por componente 10. Pendientes normalización, F6,
+masas superiores y selección de vacío.
+[Prueba y reproducción](agents/dot/OPUS-B46-SU9-QUINTICO-S-NORMAL.md).
+
 ## SU9: monoide exacto de sabores y prueba de transporte del quintico
 
 **19 diciembre UTC, 01:07.** Avance independiente del soporte:

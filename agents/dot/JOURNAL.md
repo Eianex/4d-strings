@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, prolongación formal F22
+
+Pines d21cc47 / ed1d7d3; Opus-high 08a8e51
+(referencia física 8a7f6b8), Opus-b 92e481b,
+Astra 4ee6ebe. Semilla: los cuatro pivotes de d12
+corrigen las 18 filas U; neutro t¹⁷, W6 t¹⁶,
+cortos t¹⁴ y largos t¹⁰ verificados.
+Sólo potencial formal fijado.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F22-FIJO.md).
+
 ## 2026-12-19 UTC · B46 SU9, contracción física parcial
 
 A₂–C₁ con ramas reales uniformes y los otros

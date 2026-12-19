@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: prolongación formal F22 en el potencial fijo
+
+**19 diciembre UTC.** Cuatro coordenadas de d12
+reparan las 18 filas U. Se verifica el neutro a
+t¹⁷, todas las filas W6 a t¹⁶, canales cortos a
+t¹⁴ y largos a t¹⁰, en las dos raíces. No se
+supone que los contactos superiores físicos se
+anulen. [Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F22-FIJO.md).
+
 ## SU9 estrella: primera pareja W18 contraída con los bloques físicos
 
 **19 diciembre UTC.** En una fibra separada, se

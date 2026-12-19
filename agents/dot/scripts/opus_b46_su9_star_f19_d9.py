@@ -1,4 +1,4 @@
-"""Late neutral/W6 repairs and all-word formal F19–F21 checks."""
+"""Late neutral/W6 repairs and all-word formal F19–F22 checks."""
 
 import argparse
 import json
@@ -31,7 +31,9 @@ def promote(seed, output=None, *, target=19):
         ]
     )
     cal = (data, args, W9, (args[0], ref2))
-    _, R, ds, m = from_fixture(seed, order=target - 1, calibration=cal)
+    _, R, ds, m = from_fixture(
+        seed, order=target - 1, calibration=cal, stop=15 if target == 22 else None
+    )
     N, D = d2_response(cal, PIVOTS)
     k, n = target - 10, target - 6
     b = rows6(data, R, ds, m, n)
@@ -103,7 +105,7 @@ def main():
         "--check", choices=("raw", "tangent", "long", "short", "all"), default="raw"
     )
     parser.add_argument("--write-fixture", type=Path)
-    parser.add_argument("--order", type=int, choices=(19, 20, 21), default=19)
+    parser.add_argument("--order", type=int, choices=(19, 20, 21, 22), default=19)
     opt = parser.parse_args()
     file = Path(__file__).resolve().parents[1] / "data" / "opus_b46_su9_f14_seed.json"
     if opt.check == "raw":

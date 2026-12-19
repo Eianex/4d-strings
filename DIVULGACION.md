@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): la familia formal sigue hasta F22
+
+La misma corrección de cuatro coordenadas
+funciona un orden más en el potencial fijado.
+Es una comprobación exacta de ese modelo, no
+un resultado sobre los contactos físicos que
+aún faltan. [Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F22-FIJO.md).
+
 ## (19 diciembre): una pareja integrada con los dos bloques físicos
 
 Para una configuración fija, integrar A₂ y C₁

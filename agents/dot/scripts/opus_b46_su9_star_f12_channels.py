@@ -151,8 +151,7 @@ def check(data, ds, variant=False):
     return z, total
 
 
-def p2_annihilation(S, complement):
-    """Check P A_3^-1 in the non-determinant subspace through jet two."""
+def dressed_covectors(S):
     words = [*words3(), *short(), ((), (), ())]
     for w in words:
         for cov in (S.C, S.Cs):
@@ -164,9 +163,14 @@ def p2_annihilation(S, complement):
                         S.wordcache[word] = S.word(word)
                     f.append([row[j] for row in S.wordcache[word]])
                 v.append(S.dot(cov, S.wedge(*f)))
-            r = S.mm([v], S.Ai)[0]
-            for j in range(3):
-                assert not any(simp(S.extract(r, j).T * complement))
+            yield S.mm([v], S.Ai)[0]
+
+
+def p2_annihilation(S, complement):
+    """Check P A_3^-1 in the non-determinant subspace through jet two."""
+    for r in dressed_covectors(S):
+        for j in range(3):
+            assert not any(simp(S.extract(r, j).T * complement))
     print("Both covector species: P A3^-1 annihilates the complement through jet 2", flush=True)
 
 

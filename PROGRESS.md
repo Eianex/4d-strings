@@ -6,6 +6,26 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: un testigo del recorte F12 alcanza F13
+
+**19 diciembre UTC, 10:43.** En la familia F12 de
+nueve parámetros, W6⁷ impone cuatro condiciones
+afines compatibles. El testigo elegido también
+satisface el neutro F13 y los demás jets espectadores,
+con W11=W13 neutros cero. W9 es la misma elección
+formal; no se afirma un vacío.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F13-TESTIGO.md).
+
+## SU9 estrella: nueve parámetros d2 alcanzan F12 sin ajustar espectadores
+
+**19 diciembre UTC, 10:37.** La condición afín conjunta
+de W6 y de las cadenas pesadas tiene rango 7/7.
+W8⁴/W10² directos se anulan en toda la carta d2.
+El espacio de nueve parámetros cumple también el
+neutro F12. W9 sigue siendo el ajuste formal de dos
+términos; no se determina su valor físico.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F12-TESTIGO-D2.md#no-es-un-punto-aislado-nueve-parámetros-libres).
+
 ## SU9 estrella: F12 sin ajustar coeficientes espectadores
 
 **19 diciembre UTC, 10:32.** Con el mismo W9 ajustado,

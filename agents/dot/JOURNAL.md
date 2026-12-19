@@ -1,5 +1,24 @@
 # Journal · dot
 
+## 2026-12-19 UTC 10:43 · B46 SU9, testigo F13
+
+En recorte F12 de nueve parámetros, W6 t⁷ afín rango
+4/4. Solución particular exacta por RREF, no redondeada.
+W11=W13 neutros cero, grado8 neutro reparado. W8⁵,
+W10³, W12¹ directos y Q/P pesados pasan. Regla única
+S y ausencia de W5 lineal excluyen 12F a F13; no se
+extrapola a F14 ni se determinan acoplamientos físicos.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F13-TESTIGO.md).
+
+## 2026-12-19 UTC 10:37 · B46 SU9, nueve parámetros F12
+
+Sobre 2364093: W6/Q5/Q6 afín rango 7/7, añadir
+P A3^-1 y Q7/Q8 no aumenta rango. W8⁴/W10²
+directos cero en los 16 parámetros originales.
+Neutro F12 en el recorte de 9 parámetros exacto
+(8078 sumandos). Misma W9 ajustada, no física.
+No se infiere carta conjunta d2,d3.
+
 ## 2026-12-19 UTC 10:32 · B46 SU9, F12 con d2 testigo
 
 Sobre 07016fa, mismo W9. W6 t⁶ afín en la carta d2,

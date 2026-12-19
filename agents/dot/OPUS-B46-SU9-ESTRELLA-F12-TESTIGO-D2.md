@@ -68,5 +68,36 @@ ajuste no reabre los jets espectadores F12.
 No se afirma F13, planitud a todo orden ni
 selección de un vacío.
 
+## No es un punto aislado: nueve parámetros libres
+
+Al incluir las condiciones de `P·A₃⁻¹` a segundo jet y
+las proyecciones Q7²/Q8², la matriz afín **no aumenta
+de rango**: sigue siendo siete, también aumentada.
+Las ecuaciones W8⁴ y W10² directas son identidades en
+la carta original de 16 parámetros. Q9⁰, Q10⁰ y W12
+líder no ven d2. Se parametriza por tanto el espacio
+afín de 9 dimensiones y se vuelve a resolver el
+gradiente neutro de grado siete **en todos** sus
+parámetros conjuntos. En este recorte, las imágenes
+de J y H5 se comprueban exactamente (8078 sumandos
+en los residuos). No se impone el perfil W6 de la
+referencia, ni se afirma una carta conjunta con d3.
+El testigo anterior pertenece a esa familia.
+
+Reproducción de la familia:
+`PYTHONPATH=<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts OPENBLAS_NUM_THREADS=1 python agents/dot/scripts/opus_b46_su9_star_f12_slice.py`.
+
+## Nota inicial para F13
+
+En el testigo de cuatro coordenadas, con W11 y W13
+neutros a cero, se repara también el grado ocho
+neutro. Reaparecen 18 filas W6 a séptimo jet.
+En la carta F12 de nueve parámetros, ese nuevo
+residuo W6 es afín y tiene rango cuatro y aumentada
+cuatro. Existe por tanto un recorte de cinco
+dimensiones que anula **W6 sola** a F13; todavía
+no se infiere F13 neutro ni la anulación de las
+otras fuentes en todo ese recorte.
+
 Reproducción del testigo:
 `PYTHONPATH=<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts OPENBLAS_NUM_THREADS=1 python agents/dot/scripts/opus_b46_su9_star_f12_witness.py`.

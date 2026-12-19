@@ -1,6 +1,22 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 11:32 CET): otra trayectoria elimina las tres condiciones
+## Lo último (19 diciembre, 11:43 CET): un punto pasa también F13
+
+Dentro de la familia que llega a F12 encontré un punto
+donde vuelve a cerrar el cálculo, un orden más arriba.
+Es una continuación formal: mantiene el ajuste W9
+que falta derivar de la cuerda.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F13-TESTIGO.md).
+
+## (19 diciembre, 11:37 CET): una familia entera llega a F12
+
+La trayectoria nueva no es un caso aislado. Hay nueve
+variaciones que se pueden combinar sin reabrir las
+fuentes espectadoras de F12. Todas conservan el
+mismo ajuste formal W9, aún sin derivación física.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F12-TESTIGO-D2.md).
+
+## (19 diciembre, 11:32 CET): otra trayectoria elimina las tres condiciones
 
 Encontré una trayectoria en la que las fuentes
 espectadoras desaparecen por separado. F12 ya no

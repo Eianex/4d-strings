@@ -1,0 +1,11 @@
+== A72D52_25 fields 582 anom False embs 2
+  class (colour factor, weak factor) (1, 6)
+  emb 1: H-rank 15; singlets 226, Y-independent D-flat stab (6, 2, 0, (2, 6, 6))
+    k<=0: subspaces 0, Y points 0, capped 0 11s
+    k<=1: subspaces 0, Y points 0, capped 0 23s
+    k<=2: subspaces 0, Y points 0, capped 23 1318s
+Traceback (most recent call last):
+  File "/home/ubuntu/.t3/worktrees/4d-strings/t3-4a3105fd-253220a6b5fb1eae/agents/opus-5.5-high/rigid/census/vacua/hyp.py", line 91, in <module>
+    pickle.dump(records, open(HERE / f'hyp_{tag}_K{K}' + (('_e' + sys.argv[4].replace(',', '')) if len(sys.argv) > 4 else '') + '.pkl', 'wb'))
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+TypeError: unsupported operand type(s) for +: 'PosixPath' and 'str'

@@ -74,13 +74,7 @@ def massless_trace(fl, ff, fb, g):
     before the right-moving factors are multiplied: in the g^2-twisted sector the boson factor
     starts at -1/36, so cutting the fermion factor at 1/12 would drop the massless states."""
     zl = fl.at(g, MASSLESS)
-    zf = ff.at(g, MASSLESS + 1)
-    zb = fb.at(g, MASSLESS + 1)
-    zr: dict = {}
-    for (e1, c1), v1 in zf.items():
-        for (e2, _), v2 in zb.items():
-            if e1 + e2 == MASSLESS:
-                zr[c1] = zr.get(c1, 0) + v1 * v2
+    zr = _right_massless(ff, fb, tuple(g))
     out = {}
     for (el, cl), vl in zl.items():
         if el != MASSLESS:
@@ -90,11 +84,33 @@ def massless_trace(fl, ff, fb, g):
     return out, fl.last_labels
 
 
+_RIGHT: dict = {}
+
+
+def _right_massless(ff, fb, g) -> dict:
+    """Massless part of the right-moving product F_F F_B at gamma = g, keyed by the H-charge.
+    Cached by g when ff and fb are the standard factors (they do not depend on the model)."""
+    std = getattr(ff, "_standard", False) and getattr(fb, "_standard", False)
+    if std and g in _RIGHT:
+        return _RIGHT[g]
+    zf = ff.at(g, MASSLESS + 1)
+    zb = fb.at(g, MASSLESS + 1)
+    zr: dict = {}
+    for (e1, c1), v1 in zf.items():
+        for (e2, _), v2 in zb.items():
+            if e1 + e2 == MASSLESS:
+                zr[c1] = zr.get(c1, 0) + v1 * v2
+    if std:
+        _RIGHT[g] = zr
+    return zr
+
+
 def sector_traces(m, a, x: int, ys, left=None) -> dict[int, dict]:
     """{y: {(q, r): Tr g^y / sign}} on massless states of the g^x sector (labels mod 6), with
     sign = -1 for spacetime fermions (so the values count states). left: optional replacement
     for z6ii_g3.left_factor (e.g. the shift picture of strings4d.niemeier_e6_shift)."""
     fl, ff, fb = (left or left_factor)(m, a), fermion_factor(), boson_factor()
+    ff._standard = fb._standard = True
     out = {}
     for y in ys:
         if y % 6 == 0 and x % 6 == 0:

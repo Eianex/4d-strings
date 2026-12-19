@@ -1,0 +1,38 @@
+seed 7 distinct supports 262
+2 F-SAFE [2, 2, 30] rank 7 chiral 102 srcs [(4, False), (10, False), (10, False)]
+20 F-SAFE [2, 2, 30] rank 7 chiral 102 srcs [(4, False), (10, False)]
+25 F-SAFE [2, 2, 2, 30] rank 8 chiral 102 srcs [(4, False), (4, False), (4, False), (4, False), (10, False), (10, False)]
+83 F-SAFE [2, 30] rank 6 chiral 102 srcs [(4, False), (4, False), (4, False), (4, False), (6, False), (12, False)]
+116 F-SAFE [30, 30] rank 10 chiral 114 srcs [(4, False), (4, False), (4, False), (6, False)]
+done 5 127.18691992759705
+seed 8 distinct supports 272
+20 F-SAFE [2, 30, 30] rank 11 chiral 138 srcs [(4, False), (4, False), (4, False), (6, False)]
+52 F-SAFE [2, 2, 2, 30] rank 8 chiral 102 srcs [(4, False), (4, False), (4, False), (4, False), (10, False), (10, False)]
+87 F-SAFE [2, 30] rank 6 chiral 102 srcs [(4, False), (4, False), (4, False), (4, False), (4, False), (6, False)]
+95 F-SAFE [2, 30] rank 6 chiral 102 srcs [(4, False), (4, False), (4, False), (4, False), (4, False), (4, False), (4, False), (4, False), (4, False), (6, False), (6, False), (6, False), (6, False), (8, False), (8, False), (16, False), (16, False), (20, False), (20, False)]
+113 F-SAFE [2, 30, 30] rank 11 chiral 138 srcs [(4, False), (4, False), (4, False), (6, False)]
+114 F-SAFE [2, 30, 30] rank 11 chiral 138 srcs [(4, False), (4, False), (4, False), (6, False)]
+156 F-SAFE [2, 2, 30] rank 7 chiral 102 srcs [(4, False), (10, False), (10, False)]
+227 F-SAFE [2, 30, 30] rank 11 chiral 138 srcs [(4, False), (4, False), (4, False), (6, False)]
+238 F-SAFE [2, 30, 30] rank 11 chiral 138 srcs [(4, False), (4, False), (4, False), (6, False)]
+243 F-SAFE [2, 20, 30] rank 10 chiral 100 srcs [(4, False), (4, False)]
+249 F-SAFE [2, 20, 30] rank 10 chiral 100 srcs [(4, False), (4, False)]
+done 11 157.84897017478943
+seed 9 distinct supports 260
+7 F-SAFE [2, 30, 30] rank 11 chiral 138 srcs [(4, False), (4, False), (4, False), (6, False)]
+12 F-SAFE [2, 30, 30] rank 11 chiral 138 srcs [(4, False), (4, False), (4, False), (6, False)]
+17 F-SAFE [2, 2, 2, 30] rank 8 chiral 102 srcs [(4, False), (4, False), (4, False), (4, False), (4, False), (12, False), (12, False)]
+102 F-SAFE [2, 20, 30] rank 10 chiral 100 srcs [(4, False), (4, False)]
+110 F-SAFE [2, 30] rank 8 chiral 138 srcs [(4, False), (4, False), (4, False), (6, False), (8, False)]
+150 F-SAFE [2, 30] rank 8 chiral 138 srcs [(4, False), (4, False), (8, False)]
+169 F-SAFE [2, 2, 30] rank 7 chiral 102 srcs [(4, False), (10, False)]
+237 F-SAFE [2, 20, 30] rank 10 chiral 100 srcs [(4, False), (4, False)]
+done 8 136.30527591705322
+seed 10 distinct supports 259
+42 F-SAFE [2, 2, 30] rank 7 chiral 102 srcs [(4, False), (12, False)]
+61 F-SAFE [2, 30] rank 6 chiral 102 srcs [(4, False), (4, False), (4, False), (4, False), (4, False), (6, False)]
+67 F-SAFE [2, 20, 30] rank 10 chiral 100 srcs [(4, False), (4, False)]
+101 F-SAFE [2, 30] rank 6 chiral 102 srcs [(4, False), (4, False), (4, False), (4, False), (4, False), (6, False)]
+142 F-SAFE [2, 2] rank 5 chiral 72 srcs [(4, False), (4, False), (8, False), (21, False), (21, False)]
+213 F-SAFE [2, 30, 30] rank 11 chiral 138 srcs [(4, False), (4, False), (4, False), (6, False)]
+done 6 107.6701328754425

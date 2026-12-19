@@ -1,0 +1,15 @@
+(3,3)_-1/3 x (3b,3b)_1/3: 4x5 rank 3 (with undecided entries 3); entries {'dead': 8, 'pass': 4, 'none': 8}; lowest [3, 3, 7, 14]; never-massive rows [] cols [2, 3]
+(3,3)_2/3 x (3b,3b)_-2/3: 1x2 rank 1 (with undecided entries 1); entries {'pass': 1, 'dead': 1}; lowest [8]; never-massive rows [] cols [1]
+Y=-1/2 x Y=+1/2 doublets: 18x15 rank 13 (with undecided entries 13); entries {'dead': 125, 'none': 72, 'pass': 71, 'alive': 2}; lowest [3, 3, 3, 3, 3, 3]; never-massive rows [5] cols [4, 13]
+(1,1)_-1 x (1,1)_+1: 8x11 rank 6 (with undecided entries 6); entries {'none': 50, 'pass': 15, 'dead': 22, 'alive': 1}; lowest [3, 3, 12, 12, 12, 12]; never-massive rows [] cols [0, 2, 5]
+never-massive: Hu [4, 13] Hd/L [5] d^c [2, 3] u^c [1] 82s
+  top Q u^c H_u[4]: [('dead', None), ('pass', 9)]
+  top Q u^c H_u[13]: [('dead', None), ('pass', 20)]
+  top with any H_u, light u^c: Counter({9: 1, 20: 1})
+  bottom/QLd Q d^c H_d[5] with light d^c: [('none', None), ('none', None)]
+  Q d^c (H_d or L) with light d^c, any doublet: Counter({('pass', 21): 2, ('pass', 14): 2, ('pass', 12): 1, ('pass', 5): 1, ('pass', 30): 1, ('pass', 23): 1})
+  u^c d^c d^c, light u^c and d^c: [(1, 2, 2, ('pass', 5)), (1, 2, 3, ('pass', 14)), (1, 3, 3, ('pass', 23))]
+  QQQL any doublet: Counter({'none': 16, 'dead': 2})
+  u^c u^c d^c e^c light u^c, d^c, any e^c: Counter({('none', None): 14, ('dead', None): 8})
+  L L e^c lowest, any: [3, 3, 3, 3, 3]
+done 198s

@@ -1,0 +1,5 @@
+PARI stack size set to 6000000000 bytes, maximum size set to 6000001024
+minimal vectors 196560 partners of u with u.w = -2: 4600 None 10s
+|O(Leech)| = 8315553613086720000 27s
+det I 12 roots of I 0
+|O(I)| = 110361968640  |O(L)|/|O(I)| = 75348000  N2/12 = 75348000 CERTIFIED 130s

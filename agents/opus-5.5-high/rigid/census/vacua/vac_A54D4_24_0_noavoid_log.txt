@@ -1,0 +1,4 @@
+== A54D4_24 record 0 emb 1 k_Y 5/3 alive 177 target stab (6, 2, 1, (2, 6, 6))
+cubic-bad pairs 0 conflicts 454
+MILP status 1 308s
+no support

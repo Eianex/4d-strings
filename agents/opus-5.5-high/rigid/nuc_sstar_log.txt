@@ -1,0 +1,375 @@
+V 420 factors SU(n): [2, 2, 2, 6, 6, 7]
+  c3-L3w               |W|=296 |S*|=296 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L0                |W|=276 |S*|=276 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L1                |W|=276 |S*|=276 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L2                |W|=172 |S*|=172 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L4                |W|=272 |S*|=272 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L5                |W|=252 |S*|=252 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L3w+0             |W|=248 |S*|=248 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c3-L3w+1             |W|=248 |S*|=248 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c3-L3w+2             |W|=144 |S*|=144 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c3-L3w+4             |W|=256 |S*|=256 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L3w+5             |W|=224 |S*|=224 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c3-L0+1              |W|=288 |S*|=288 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L0+2              |W|=148 |S*|=148 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L0+4              |W|=224 |S*|=224 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c3-L0+5              |W|=216 |S*|=216 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L1+2              |W|=148 |S*|=148 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L1+4              |W|=224 |S*|=224 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c3-L1+5              |W|=216 |S*|=216 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L2+4              |W|=156 |S*|=156 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L2+5              |W|=148 |S*|=148 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L4+5              |W|=200 |S*|=200 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c3-L3w+0+1           |W|=260 |S*|=260 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c3-L3w+0+2           |W|=120 |S*|=120 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c3-L3w+0+4           |W|=208 |S*|=208 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c3-L3w+0+5           |W|=188 |S*|=188 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c3-L3w+1+2           |W|=120 |S*|=120 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c3-L3w+1+4           |W|=208 |S*|=208 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c3-L3w+1+5           |W|=188 |S*|=188 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c3-L3w+2+4           |W|=140 |S*|=140 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L3w+2+5           |W|=120 |S*|=120 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c3-L3w+4+5           |W|=184 |S*|=184 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c3-L0+1+2            |W|=164 |S*|=164 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L0+1+4            |W|=236 |S*|=236 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c3-L0+1+5            |W|=220 |S*|=220 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c3-L0+2+4            |W|=132 |S*|=132 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L0+2+5            |W|=136 |S*|=136 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L0+4+5            |W|=164 |S*|=164 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c3-L1+2+4            |W|=132 |S*|=132 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L1+2+5            |W|=136 |S*|=136 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L1+4+5            |W|=164 |S*|=164 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c3-L2+4+5            |W|=132 |S*|=132 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L4w               |W|=296 |S*|=296 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L0                |W|=276 |S*|=276 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L1                |W|=276 |S*|=276 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L2                |W|=172 |S*|=172 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L3                |W|=272 |S*|=272 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L5                |W|=252 |S*|=252 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L4w+0             |W|=248 |S*|=248 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c4-L4w+1             |W|=248 |S*|=248 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c4-L4w+2             |W|=144 |S*|=144 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c4-L4w+3             |W|=256 |S*|=256 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L4w+5             |W|=224 |S*|=224 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c4-L0+1              |W|=288 |S*|=288 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L0+2              |W|=148 |S*|=148 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L0+3              |W|=224 |S*|=224 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c4-L0+5              |W|=216 |S*|=216 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L1+2              |W|=148 |S*|=148 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L1+3              |W|=224 |S*|=224 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c4-L1+5              |W|=216 |S*|=216 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L2+3              |W|=156 |S*|=156 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L2+5              |W|=148 |S*|=148 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L3+5              |W|=200 |S*|=200 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c4-L4w+0+1           |W|=260 |S*|=260 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c4-L4w+0+2           |W|=120 |S*|=120 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c4-L4w+0+3           |W|=208 |S*|=208 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c4-L4w+0+5           |W|=188 |S*|=188 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c4-L4w+1+2           |W|=120 |S*|=120 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c4-L4w+1+3           |W|=208 |S*|=208 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c4-L4w+1+5           |W|=188 |S*|=188 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c4-L4w+2+3           |W|=140 |S*|=140 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L4w+2+5           |W|=120 |S*|=120 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c4-L4w+3+5           |W|=184 |S*|=184 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c4-L0+1+2            |W|=164 |S*|=164 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L0+1+3            |W|=236 |S*|=236 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c4-L0+1+5            |W|=220 |S*|=220 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c4-L0+2+3            |W|=132 |S*|=132 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L0+2+5            |W|=136 |S*|=136 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L0+3+5            |W|=164 |S*|=164 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c4-L1+2+3            |W|=132 |S*|=132 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L1+2+5            |W|=136 |S*|=136 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L1+3+5            |W|=164 |S*|=164 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c4-L2+3+5            |W|=132 |S*|=132 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L5w               |W|=276 |S*|=276 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c5-L0                |W|=276 |S*|=276 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c5-L1                |W|=276 |S*|=276 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c5-L2                |W|=172 |S*|=172 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c5-L3                |W|=248 |S*|=248 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c5-L4                |W|=248 |S*|=248 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c5-L5w+0             |W|=252 |S*|=252 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c5-L5w+1             |W|=252 |S*|=252 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c5-L5w+2             |W|=166 |S*|=166 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c5-L5w+3             |W|=212 |S*|=212 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c5-L5w+4             |W|=212 |S*|=212 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c5-L0+1              |W|=282 |S*|=282 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c5-L0+2              |W|=160 |S*|=160 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c5-L0+3              |W|=212 |S*|=212 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c5-L0+4              |W|=212 |S*|=212 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c5-L1+2              |W|=160 |S*|=160 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c5-L1+3              |W|=212 |S*|=212 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c5-L1+4              |W|=212 |S*|=212 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c5-L2+3              |W|=144 |S*|=144 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c5-L2+4              |W|=144 |S*|=144 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c5-L3+4              |W|=196 |S*|=196 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c5-L5w+0+1           |W|=250 |S*|=250 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c5-L5w+0+2           |W|=166 |S*|=166 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L5w+0+3           |W|=188 |S*|=188 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c5-L5w+0+4           |W|=188 |S*|=188 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c5-L5w+1+2           |W|=166 |S*|=166 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L5w+1+3           |W|=188 |S*|=188 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c5-L5w+1+4           |W|=188 |S*|=188 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c5-L5w+2+3           |W|=138 |S*|=138 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L5w+2+4           |W|=138 |S*|=138 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L5w+3+4           |W|=160 |S*|=160 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c5-L0+1+2            |W|=170 |S*|=170 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L0+1+3            |W|=218 |S*|=218 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c5-L0+1+4            |W|=218 |S*|=218 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c5-L0+2+3            |W|=132 |S*|=132 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L0+2+4            |W|=132 |S*|=132 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L0+3+4            |W|=160 |S*|=160 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c5-L1+2+3            |W|=132 |S*|=132 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L1+2+4            |W|=132 |S*|=132 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L1+3+4            |W|=160 |S*|=160 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c5-L2+3+4            |W|=128 |S*|=128 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+V done 59 s
+VI 436 factors SU(n): [2, 2, 2, 6, 6, 7]
+  c3-L3w               |W|=330 |S*|=330 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L0                |W|=158 FI infeasible
+  c3-L1                |W|=318 |S*|=318 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L2                |W|=318 |S*|=318 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L4                |W|=312 |S*|=312 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L5                |W|=260 |S*|=260 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L3w+0             |W|=130 FI infeasible
+  c3-L3w+1             |W|=290 |S*|=290 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c3-L3w+2             |W|=290 |S*|=290 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c3-L3w+4             |W|=290 |S*|=290 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L3w+5             |W|=238 |S*|=238 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L0+1              |W|=172 |S*|=172 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [2, 6] rank 4
+  c3-L0+2              |W|=172 |S*|=172 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [2, 6] rank 4
+  c3-L0+4              |W|=148 FI infeasible
+  c3-L0+5              |W|=132 |S*|=132 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L1+2              |W|=284 |S*|=284 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L1+4              |W|=272 |S*|=272 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c3-L1+5              |W|=232 |S*|=232 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L2+4              |W|=272 |S*|=272 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c3-L2+5              |W|=232 |S*|=232 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L4+5              |W|=220 |S*|=220 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L3w+0+1           |W|=144 |S*|=144 colour-factor roots= 20 weak-root factors=[20, 0, 0] unbroken [2, 20] rank 6
+  c3-L3w+0+2           |W|=144 |S*|=144 colour-factor roots= 20 weak-root factors=[20, 0, 0] unbroken [2, 20] rank 6
+  c3-L3w+0+4           |W|=126 FI infeasible
+  c3-L3w+0+5           |W|=110 |S*|=108 colour-factor roots= 20 weak-root factors=[20, 0, 0] unbroken [20] rank 5
+  c3-L3w+1+2           |W|=256 |S*|=256 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c3-L3w+1+4           |W|=250 |S*|=250 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c3-L3w+1+5           |W|=210 |S*|=210 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L3w+2+4           |W|=250 |S*|=250 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c3-L3w+2+5           |W|=210 |S*|=210 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L3w+4+5           |W|=204 |S*|=204 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L0+1+2            |W|=192 |S*|=192 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L0+1+4            |W|=162 FI infeasible
+  c3-L0+1+5            |W|=138 |S*|=138 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L0+2+4            |W|=162 FI infeasible
+  c3-L0+2+5            |W|=138 |S*|=138 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L0+4+5            |W|=128 FI infeasible
+  c3-L1+2+4            |W|=238 |S*|=238 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c3-L1+2+5            |W|=210 |S*|=210 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L1+4+5            |W|=192 |S*|=192 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L2+4+5            |W|=192 |S*|=192 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L4w               |W|=330 |S*|=330 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L0                |W|=158 FI infeasible
+  c4-L1                |W|=318 |S*|=318 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L2                |W|=318 |S*|=318 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L3                |W|=312 |S*|=312 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L5                |W|=260 |S*|=260 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L4w+0             |W|=130 FI infeasible
+  c4-L4w+1             |W|=290 |S*|=290 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c4-L4w+2             |W|=290 |S*|=290 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c4-L4w+3             |W|=290 |S*|=290 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L4w+5             |W|=238 |S*|=238 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L0+1              |W|=172 |S*|=172 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [2, 6] rank 4
+  c4-L0+2              |W|=172 |S*|=172 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [2, 6] rank 4
+  c4-L0+3              |W|=148 FI infeasible
+  c4-L0+5              |W|=132 |S*|=132 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L1+2              |W|=284 |S*|=284 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L1+3              |W|=272 |S*|=272 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c4-L1+5              |W|=232 |S*|=232 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L2+3              |W|=272 |S*|=272 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c4-L2+5              |W|=232 |S*|=232 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L3+5              |W|=220 |S*|=220 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L4w+0+1           |W|=144 |S*|=144 colour-factor roots= 20 weak-root factors=[20, 0, 0] unbroken [2, 20] rank 6
+  c4-L4w+0+2           |W|=144 |S*|=144 colour-factor roots= 20 weak-root factors=[20, 0, 0] unbroken [2, 20] rank 6
+  c4-L4w+0+3           |W|=126 FI infeasible
+  c4-L4w+0+5           |W|=110 |S*|=108 colour-factor roots= 20 weak-root factors=[20, 0, 0] unbroken [20] rank 5
+  c4-L4w+1+2           |W|=256 |S*|=256 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c4-L4w+1+3           |W|=250 |S*|=250 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c4-L4w+1+5           |W|=210 |S*|=210 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L4w+2+3           |W|=250 |S*|=250 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c4-L4w+2+5           |W|=210 |S*|=210 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L4w+3+5           |W|=204 |S*|=204 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L0+1+2            |W|=192 |S*|=192 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L0+1+3            |W|=162 FI infeasible
+  c4-L0+1+5            |W|=138 |S*|=138 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L0+2+3            |W|=162 FI infeasible
+  c4-L0+2+5            |W|=138 |S*|=138 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L0+3+5            |W|=128 FI infeasible
+  c4-L1+2+3            |W|=238 |S*|=238 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c4-L1+2+5            |W|=210 |S*|=210 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L1+3+5            |W|=192 |S*|=192 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L2+3+5            |W|=192 |S*|=192 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L5w               |W|=212 |S*|=212 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c5-L0                |W|=116 FI infeasible
+  c5-L1                |W|=252 |S*|=252 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c5-L2                |W|=252 |S*|=252 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c5-L3                |W|=234 |S*|=234 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c5-L4                |W|=234 |S*|=234 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c5-L5w+0             |W|=102 FI infeasible
+  c5-L5w+1             |W|=196 |S*|=196 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c5-L5w+2             |W|=196 |S*|=196 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c5-L5w+3             |W|=172 |S*|=172 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c5-L5w+4             |W|=172 |S*|=172 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c5-L0+1              |W|=124 |S*|=124 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [2, 6] rank 4
+  c5-L0+2              |W|=124 |S*|=124 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [2, 6] rank 4
+  c5-L0+3              |W|=106 FI infeasible
+  c5-L0+4              |W|=106 FI infeasible
+  c5-L1+2              |W|=230 |S*|=230 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c5-L1+3              |W|=206 |S*|=206 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c5-L1+4              |W|=206 |S*|=206 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c5-L2+3              |W|=206 |S*|=206 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c5-L2+4              |W|=206 |S*|=206 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c5-L3+4              |W|=194 |S*|=194 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c5-L5w+0+1           |W|=102 |S*|=102 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L5w+0+2           |W|=102 |S*|=102 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L5w+0+3           |W|= 98 FI infeasible
+  c5-L5w+0+4           |W|= 98 FI infeasible
+  c5-L5w+1+2           |W|=186 |S*|=186 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L5w+1+3           |W|=156 |S*|=156 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L5w+1+4           |W|=156 |S*|=156 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L5w+2+3           |W|=156 |S*|=156 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L5w+2+4           |W|=156 |S*|=156 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L5w+3+4           |W|=138 |S*|=138 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L0+1+2            |W|=138 |S*|=138 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L0+1+3            |W|=114 |S*|=114 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [2, 6] rank 4
+  c5-L0+1+4            |W|=114 |S*|=114 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [2, 6] rank 4
+  c5-L0+2+3            |W|=114 |S*|=114 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [2, 6] rank 4
+  c5-L0+2+4            |W|=114 |S*|=114 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [2, 6] rank 4
+  c5-L0+3+4            |W|=102 FI infeasible
+  c5-L1+2+3            |W|=184 |S*|=184 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c5-L1+2+4            |W|=184 |S*|=184 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c5-L1+3+4            |W|=166 |S*|=166 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c5-L2+3+4            |W|=166 |S*|=166 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+VI done 35 s
+VII 444 factors SU(n): [2, 2, 2, 6, 6, 7]
+  c3-L3w               |W|=320 |S*|=320 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L0                |W|=184 FI infeasible
+  c3-L1                |W|=284 |S*|=284 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L2                |W|=284 |S*|=284 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L4                |W|=290 |S*|=290 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L5                |W|=270 |S*|=270 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c3-L3w+0             |W|=156 FI infeasible
+  c3-L3w+1             |W|=256 |S*|=256 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c3-L3w+2             |W|=256 |S*|=256 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c3-L3w+4             |W|=268 |S*|=268 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L3w+5             |W|=248 |S*|=248 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L0+1              |W|=174 FI infeasible
+  c3-L0+2              |W|=174 FI infeasible
+  c3-L0+4              |W|=162 FI infeasible
+  c3-L0+5              |W|=154 |S*|=154 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L1+2              |W|=274 |S*|=274 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L1+4              |W|=226 |S*|=226 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c3-L1+5              |W|=230 |S*|=230 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L2+4              |W|=226 |S*|=226 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c3-L2+5              |W|=230 |S*|=230 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L4+5              |W|=218 |S*|=218 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c3-L3w+0+1           |W|=146 FI infeasible
+  c3-L3w+0+2           |W|=146 FI infeasible
+  c3-L3w+0+4           |W|=140 FI infeasible
+  c3-L3w+0+5           |W|=132 |S*|=132 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L3w+1+2           |W|=246 |S*|=246 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c3-L3w+1+4           |W|=204 |S*|=204 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c3-L3w+1+5           |W|=208 |S*|=208 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L3w+2+4           |W|=204 |S*|=204 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c3-L3w+2+5           |W|=208 |S*|=208 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L3w+4+5           |W|=202 |S*|=202 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L0+1+2            |W|=198 FI infeasible
+  c3-L0+1+4            |W|=152 FI infeasible
+  c3-L0+1+5            |W|=148 |S*|=148 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L0+2+4            |W|=152 FI infeasible
+  c3-L0+2+5            |W|=148 |S*|=148 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L0+4+5            |W|=138 |S*|=138 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L1+2+4            |W|=216 |S*|=216 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c3-L1+2+5            |W|=224 |S*|=224 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L1+4+5            |W|=178 |S*|=178 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c3-L2+4+5            |W|=178 |S*|=178 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L4w               |W|=320 |S*|=320 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L0                |W|=184 FI infeasible
+  c4-L1                |W|=284 |S*|=284 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L2                |W|=284 |S*|=284 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L3                |W|=290 |S*|=290 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L5                |W|=270 |S*|=270 colour-factor roots=  6 weak-root factors=[2] unbroken [2, 6] rank 3
+  c4-L4w+0             |W|=156 FI infeasible
+  c4-L4w+1             |W|=256 |S*|=256 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c4-L4w+2             |W|=256 |S*|=256 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c4-L4w+3             |W|=268 |S*|=268 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L4w+5             |W|=248 |S*|=248 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L0+1              |W|=174 FI infeasible
+  c4-L0+2              |W|=174 FI infeasible
+  c4-L0+3              |W|=162 FI infeasible
+  c4-L0+5              |W|=154 |S*|=154 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L1+2              |W|=274 |S*|=274 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L1+3              |W|=226 |S*|=226 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c4-L1+5              |W|=230 |S*|=230 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L2+3              |W|=226 |S*|=226 colour-factor roots=  6 weak-root factors=[2, 2] unbroken [2, 2, 6] rank 4
+  c4-L2+5              |W|=230 |S*|=230 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L3+5              |W|=218 |S*|=218 colour-factor roots=  6 weak-root factors=[0, 0] unbroken [6] rank 3
+  c4-L4w+0+1           |W|=146 FI infeasible
+  c4-L4w+0+2           |W|=146 FI infeasible
+  c4-L4w+0+3           |W|=140 FI infeasible
+  c4-L4w+0+5           |W|=132 |S*|=132 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L4w+1+2           |W|=246 |S*|=246 colour-factor roots=  6 weak-root factors=[2, 0, 0] unbroken [2, 6] rank 4
+  c4-L4w+1+3           |W|=204 |S*|=204 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c4-L4w+1+5           |W|=208 |S*|=208 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L4w+2+3           |W|=204 |S*|=204 colour-factor roots=  6 weak-root factors=[0, 2, 0] unbroken [2, 6] rank 4
+  c4-L4w+2+5           |W|=208 |S*|=208 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L4w+3+5           |W|=202 |S*|=202 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L0+1+2            |W|=198 FI infeasible
+  c4-L0+1+3            |W|=152 FI infeasible
+  c4-L0+1+5            |W|=148 |S*|=148 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L0+2+3            |W|=152 FI infeasible
+  c4-L0+2+5            |W|=148 |S*|=148 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L0+3+5            |W|=138 |S*|=138 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L1+2+3            |W|=216 |S*|=216 colour-factor roots=  6 weak-root factors=[0, 0, 2] unbroken [2, 6] rank 4
+  c4-L1+2+5            |W|=224 |S*|=224 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L1+3+5            |W|=178 |S*|=178 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c4-L2+3+5            |W|=178 |S*|=178 colour-factor roots=  6 weak-root factors=[0, 0, 0] unbroken [6] rank 3
+  c5-L5w               |W|=246 FI infeasible
+  c5-L0                |W|=166 FI infeasible
+  c5-L1                |W|=278 FI infeasible
+  c5-L2                |W|=278 FI infeasible
+  c5-L3                |W|=260 FI infeasible
+  c5-L4                |W|=260 FI infeasible
+  c5-L5w+0             |W|=142 FI infeasible
+  c5-L5w+1             |W|=230 FI infeasible
+  c5-L5w+2             |W|=230 FI infeasible
+  c5-L5w+3             |W|=194 FI infeasible
+  c5-L5w+4             |W|=194 FI infeasible
+  c5-L0+1              |W|=162 FI infeasible
+  c5-L0+2              |W|=162 FI infeasible
+  c5-L0+3              |W|=144 FI infeasible
+  c5-L0+4              |W|=144 FI infeasible
+  c5-L1+2              |W|=274 FI infeasible
+  c5-L1+3              |W|=220 FI infeasible
+  c5-L1+4              |W|=220 FI infeasible
+  c5-L2+3              |W|=220 FI infeasible
+  c5-L2+4              |W|=220 FI infeasible
+  c5-L3+4              |W|=208 FI infeasible
+  c5-L5w+0+1           |W|=142 FI infeasible
+  c5-L5w+0+2           |W|=142 FI infeasible
+  c5-L5w+0+3           |W|=126 FI infeasible
+  c5-L5w+0+4           |W|=126 FI infeasible
+  c5-L5w+1+2           |W|=230 FI infeasible
+  c5-L5w+1+3           |W|=178 FI infeasible
+  c5-L5w+1+4           |W|=178 FI infeasible
+  c5-L5w+2+3           |W|=178 FI infeasible
+  c5-L5w+2+4           |W|=178 FI infeasible
+  c5-L5w+3+4           |W|=148 FI infeasible
+  c5-L0+1+2            |W|=174 FI infeasible
+  c5-L0+1+3            |W|=140 FI infeasible
+  c5-L0+1+4            |W|=140 FI infeasible
+  c5-L0+2+3            |W|=140 FI infeasible
+  c5-L0+2+4            |W|=140 FI infeasible
+  c5-L0+3+4            |W|=128 FI infeasible
+  c5-L1+2+3            |W|=216 FI infeasible
+  c5-L1+2+4            |W|=216 FI infeasible
+  c5-L1+3+4            |W|=168 FI infeasible
+  c5-L2+3+4            |W|=168 FI infeasible
+VII done 32 s

@@ -1,0 +1,15 @@
+s5a c1-L2
+  stage-one Y: 48 Counter({(12, 2, np.int64(6), (2, 2, 2, 12), 1): 48})
+  drop 0: timeout after 150 s
+  drop 1: 0 new Y, 124 s {}
+  drop 2: timeout after 150 s
+  drop 3: 0 new Y, 73 s {}
+  drop 4: 0 new Y, 74 s {}
+  drop 5: timeout after 150 s
+  drop 6: 0 new Y, 115 s {}
+  drop 7: 0 new Y, 73 s {}
+  drop 8: 0 new Y, 109 s {}
+  drop 9: timeout after 150 s
+  drop 10: timeout after 150 s
+  drop 11: timeout after 150 s
+TOTAL {'timeout': 6}

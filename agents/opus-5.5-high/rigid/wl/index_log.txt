@@ -1,0 +1,108 @@
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3, 0, 4, 2, 0, 0, 2, 0, 0, 0) chiral 24 GS True anom False | family-type regular |n|: {}
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 1, 2, 0, 3, 4, 5, 0, 0, 2, 0, 0, 0) chiral 168 GS True anom False | family-type regular |n|: {2: 36}
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 2, 4, 3, 3, 2, 1, 0, 0, 1, 0, 0, 0) chiral 168 GS True anom False | family-type regular |n|: {2: 36}
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 0, 1, 0, 3, 0, 0, 0, 0, 0, 1, 0, 0, 0) chiral 328 GS True anom True | family-type regular |n|: {1: 102, 2: 8, 6: 1}
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 0, 3, 4, 3, 0, 2, 4, 0, 0, 2, 0, 0, 0) chiral 336 GS True anom True | family-type regular |n|: {1: 102, 4: 3}
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 0, 5, 2, 3, 0, 4, 2, 0, 0, 0, 0, 0, 0) chiral 168 GS True anom False | family-type regular |n|: {2: 36}
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 3, 0, 4, 3, 3, 2, 1, 0, 0, 2, 0, 0, 0) chiral 280 GS True anom True | family-type regular |n|: {}
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 3, 1, 0, 0, 3, 0, 3, 0, 0, 1, 0, 0, 0) chiral 328 GS True anom True | family-type regular |n|: {1: 102, 2: 8, 6: 1}
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 3, 2, 2, 3, 3, 4, 5, 0, 0, 0, 0, 0, 0) chiral 168 GS True anom False | family-type regular |n|: {2: 36}
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 3, 3, 4, 0, 3, 2, 1, 0, 0, 2, 0, 0, 0) chiral 336 GS True anom True | family-type regular |n|: {1: 102, 4: 3}
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 3, 4, 0, 3, 3, 0, 3, 0, 0, 1, 0, 0, 0) chiral 240 GS True anom True | family-type regular |n|: {2: 9}
+A8^3 A6 A5 A5 A1 A1 A1 (0, 0, 0, 2, 0, 0, 4, 2, 0, 3, 5, 2, 0, 3, 4, 5, 0, 0, 0, 0, 0, 0) chiral 24 GS True anom False | family-type regular |n|: {}
+A8^3 A6 A6 A3 A3 (0, 0, 0, 1, 0, 2, 4, 0, 2, 4, 4, 2, 0, 0, 0, 0, 2, 0, 4, 0, 0, 4) chiral 366 GS True anom True | family-type regular |n|: {1: 162}
+A8^3 A6 A6 A3 A3 (0, 0, 1, 0, 2, 4, 2, 0, 4, 2, 2, 3, 4, 0, 0, 0, 4, 0, 2, 0, 0, 2) chiral 378 GS True anom True | family-type regular |n|: {1: 54, 2: 33, 4: 6}
+A8^3 A6 A6 A3 A3 (0, 0, 1, 1, 2, 2, 4, 0, 2, 4, 4, 1, 4, 0, 0, 0, 2, 0, 4, 0, 0, 4) chiral 440 GS True anom True | family-type regular |n|: {1: 96, 2: 6, 3: 12}
+A8^3 A6 A6 A3 A3 (0, 0, 1, 1, 2, 4, 2, 0, 4, 2, 2, 3, 4, 0, 0, 0, 4, 0, 2, 0, 0, 2) chiral 378 GS True anom True | family-type regular |n|: {1: 54, 2: 33, 4: 6}
+A8^3 A6 A6 A3 A3 (0, 0, 1, 3, 2, 4, 2, 0, 4, 2, 2, 3, 4, 0, 0, 0, 4, 0, 2, 0, 0, 2) chiral 378 GS True anom True | family-type regular |n|: {1: 54, 2: 33, 4: 6}
+A8^3 A6 A6 A3 A3 (0, 0, 1, 4, 2, 2, 4, 0, 2, 4, 4, 1, 4, 0, 0, 0, 2, 0, 4, 0, 0, 4) chiral 440 GS True anom True | family-type regular |n|: {1: 96, 2: 6, 3: 12}
+A8^3 A6 A6 A3 A3 (0, 0, 1, 4, 2, 4, 2, 0, 4, 2, 2, 3, 4, 0, 0, 0, 4, 0, 2, 0, 0, 2) chiral 378 GS True anom True | family-type regular |n|: {1: 54, 2: 33, 4: 6}
+A8^3 A6 A6 A3 A3 (0, 0, 2, 3, 4, 2, 4, 0, 2, 4, 4, 0, 2, 0, 0, 0, 2, 0, 4, 0, 0, 4) chiral 366 GS True anom True | family-type regular |n|: {1: 162, 4: 12}
+A8^3 A6 A6 A3 A3 (0, 0, 2, 5, 4, 2, 4, 0, 2, 4, 4, 0, 2, 0, 0, 0, 2, 0, 4, 0, 0, 4) chiral 366 GS True anom True | family-type regular |n|: {1: 162, 4: 12}
+A8^3 A6 A6 A3 A3 (0, 0, 2, 5, 4, 4, 2, 0, 4, 2, 2, 2, 2, 0, 0, 0, 4, 0, 2, 0, 0, 2) chiral 366 GS True anom True | family-type regular |n|: {1: 162}
+A8^3 A6 A6 A3 A3 (0, 0, 3, 1, 0, 2, 4, 0, 2, 4, 4, 5, 0, 0, 0, 0, 2, 0, 4, 0, 0, 4) chiral 440 GS True anom True | family-type regular |n|: {1: 96, 2: 6, 3: 12}
+A8^3 A6 A6 A3 A3 (0, 0, 3, 2, 0, 4, 2, 0, 4, 2, 2, 1, 0, 0, 0, 0, 4, 0, 2, 0, 0, 2) chiral 440 GS True anom True | family-type regular |n|: {1: 96, 2: 6, 3: 12}
+A8^3 A6 A6 A4 A1 A1 (0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 1, 2, 3, 3, 3, 3, 0, 0, 0, 0, 2, 0) chiral 398 GS True anom True | family-type regular |n|: {1: 81, 2: 27, 3: 3}
+A8^3 A6 A6 A4 A1 A1 (0, 0, 2, 2, 4, 0, 0, 0, 0, 0, 3, 4, 3, 3, 5, 5, 0, 0, 0, 0, 2, 0) chiral 398 GS True anom True | family-type regular |n|: {1: 81, 2: 27, 3: 3}
+A8^3 A6 A6 A4 A1 A1 (2, 4, 2, 2, 2, 2, 4, 0, 2, 4, 3, 2, 1, 1, 5, 3, 0, 0, 2, 4, 1, 0) chiral 306 GS True anom True | family-type regular |n|: {1: 16, 2: 3}
+A8^3 A6 A6 A4 A1 A1 (2, 4, 4, 2, 0, 2, 4, 0, 2, 4, 5, 4, 1, 1, 1, 5, 0, 0, 2, 4, 1, 0) chiral 166 GS True anom True | family-type regular |n|: {}
+A8^3 A6 A6 A5 A1 (0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 1, 2, 3, 0, 4, 5, 0, 0, 0, 0, 0, 0) chiral 336 GS True anom False | family-type regular |n|: {4: 42}
+A8^3 A6 A6 A6 (0, 0, 3, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 3, 0, 2, 0, 0, 0, 0, 2, 0) chiral 420 GS True anom True | family-type regular |n|: {}
+A8^3 A6 A6 A6 (0, 0, 3, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 3, 0, 5, 0, 0, 0, 0, 2, 0) chiral 420 GS True anom True | family-type regular |n|: {}
+A8^3 A6 A6 A6 (2, 4, 1, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 2, 0, 0, 0, 2, 4, 2, 0) chiral 252 GS True anom True | family-type regular |n|: {}
+A8^3 A6 A6 A6 (2, 4, 1, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 1, 2, 3, 0, 0, 2, 4, 2, 0) chiral 252 GS True anom True | family-type regular |n|: {}
+A8^3 A6 A6 A6 (2, 4, 3, 2, 4, 2, 0, 4, 4, 0, 2, 4, 2, 5, 2, 1, 0, 0, 2, 4, 2, 0) chiral 252 GS True anom True | family-type regular |n|: {}
+A8^3 A6 A6 A6 (2, 4, 3, 2, 4, 2, 0, 4, 4, 0, 2, 4, 2, 5, 2, 4, 0, 0, 2, 4, 2, 0) chiral 252 GS True anom True | family-type regular |n|: {}
+A8^3 A6 A6 A6 (2, 4, 5, 4, 2, 4, 0, 2, 2, 2, 4, 2, 4, 3, 2, 0, 0, 0, 2, 4, 0, 0) chiral 252 GS True anom True | family-type regular |n|: {}
+A8^3 A6 A6 A6 (2, 4, 5, 4, 2, 4, 0, 2, 2, 2, 4, 2, 4, 3, 2, 3, 0, 0, 2, 4, 0, 0) chiral 252 GS True anom True | family-type regular |n|: {}
+A8^3 A7 A4 A4 A2 A2 (0, 0, 3, 1, 3, 3, 2, 1, 0, 0, 0, 2, 0, 0, 4, 4, 0, 0, 1, 0, 0, 0) chiral 192 GS True anom False | family-type regular |n|: {4: 6}
+A8^3 A7 A4 A4 A2 A2 (0, 0, 3, 1, 3, 3, 2, 1, 0, 0, 2, 0, 4, 4, 4, 2, 0, 0, 2, 0, 0, 0) chiral 394 GS True anom True | family-type regular |n|: {2: 57, 4: 2}
+A8^3 A7 A4 A4 A2 A2 (0, 0, 3, 1, 3, 3, 2, 1, 0, 0, 4, 4, 2, 2, 4, 0, 0, 0, 0, 0, 0, 0) chiral 294 GS True anom False | family-type regular |n|: {2: 102}
+A8^3 A7 A4 A4 A2 A2 (0, 0, 3, 3, 3, 3, 0, 3, 0, 0, 2, 4, 4, 4, 0, 4, 0, 0, 1, 0, 0, 0) chiral 394 GS True anom True | family-type regular |n|: {2: 57, 4: 2}
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 4, 3, 3, 5, 5, 0, 0, 2, 0, 0, 0) chiral 120 GS True anom False | family-type regular |n|: {}
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 0, 0, 3, 0, 3, 0, 0, 1, 4, 3, 3, 5, 5, 0, 0, 2, 0, 0, 0) chiral 192 GS True anom False | family-type regular |n|: {2: 28, 4: 6}
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 0, 0, 3, 0, 3, 0, 0, 2, 2, 0, 0, 4, 4, 0, 0, 1, 0, 0, 0) chiral 264 GS True anom False | family-type regular |n|: {2: 28, 4: 6}
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 0, 2, 4, 2, 0, 1, 2, 1, 1, 5, 3, 0, 0, 0, 0, 0, 0) chiral 320 GS True anom True | family-type regular |n|: {2: 15, 4: 14, 8: 1}
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 0, 2, 4, 2, 0, 3, 4, 1, 1, 3, 1, 0, 0, 1, 0, 0, 0) chiral 254 GS True anom True | family-type regular |n|: {1: 45, 2: 38, 3: 4, 4: 3, 8: 1}
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 0, 2, 4, 2, 0, 5, 0, 1, 1, 1, 5, 0, 0, 2, 0, 0, 0) chiral 334 GS True anom True | family-type regular |n|: {1: 48, 2: 23, 5: 1}
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 3, 2, 1, 2, 0, 0, 4, 4, 4, 0, 4, 0, 0, 1, 0, 0, 0) chiral 398 GS True anom True | family-type regular |n|: {1: 42, 2: 50, 3: 4, 4: 15, 6: 3, 10: 1}
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 3, 2, 1, 2, 0, 1, 2, 1, 1, 5, 3, 0, 0, 0, 0, 0, 0) chiral 278 GS True anom True | family-type regular |n|: {1: 76, 2: 14, 4: 15}
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 3, 2, 1, 2, 0, 2, 0, 4, 4, 4, 2, 0, 0, 2, 0, 0, 0) chiral 438 GS True anom True | family-type regular |n|: {1: 57, 2: 9, 3: 2, 5: 1}
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 3, 2, 1, 2, 0, 3, 4, 1, 1, 3, 1, 0, 0, 1, 0, 0, 0) chiral 358 GS True anom True | family-type regular |n|: {1: 65, 2: 34, 4: 18}
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 3, 2, 1, 2, 0, 4, 2, 4, 4, 2, 0, 0, 0, 0, 0, 0, 0) chiral 424 GS True anom True | family-type regular |n|: {1: 76, 2: 7, 4: 23, 10: 1}
+A8^3 A7 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 3, 2, 1, 2, 0, 5, 0, 1, 1, 1, 5, 0, 0, 2, 0, 0, 0) chiral 370 GS True anom True | family-type regular |n|: {1: 79, 2: 38}
+A8^3 A7 A5 A5 (0, 0, 0, 3, 0, 3, 0, 3, 0, 3, 2, 4, 0, 0, 2, 4, 0, 0, 0, 0, 0, 0) chiral 222 GS True anom False | family-type regular |n|: {2: 46}
+A8^3 A7 A5 A5 (0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3, 0, 4, 5, 0, 0, 0, 0, 3, 3) chiral 156 GS True anom False | family-type regular |n|: {2: 15, 4: 3}
+A8^3 A7 A5 A5 (0, 3, 0, 3, 0, 3, 0, 3, 0, 3, 1, 2, 3, 0, 4, 5, 0, 0, 0, 0, 3, 3) chiral 294 GS True anom False | family-type regular |n|: {2: 31, 4: 15}
+A8^3 A7 A5 A5 (2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3, 0, 4, 5, 0, 4, 0, 0, 5, 3) chiral 416 GS True anom True | family-type regular |n|: {}
+A8^3 A7 A5 A5 (2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 3, 0, 0, 3, 0, 4, 0, 0, 5, 3) chiral 156 GS True anom False | family-type regular |n|: {2: 15, 4: 3}
+A8^3 A7 A5 A5 (2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 5, 4, 3, 0, 2, 1, 0, 4, 0, 0, 5, 3) chiral 392 GS True anom True | family-type regular |n|: {2: 10}
+A8^3 A7 A5 A5 (2, 1, 0, 3, 0, 3, 0, 3, 0, 3, 1, 2, 3, 0, 4, 5, 0, 4, 0, 0, 5, 3) chiral 408 GS True anom True | family-type regular |n|: {}
+A8^3 A7 A5 A5 (2, 1, 0, 3, 0, 3, 0, 3, 0, 3, 3, 0, 3, 0, 0, 3, 0, 4, 0, 0, 5, 3) chiral 294 GS True anom False | family-type regular |n|: {2: 31, 4: 15}
+A8^3 A7 A5 A5 (2, 1, 0, 3, 0, 3, 0, 3, 0, 3, 5, 4, 3, 0, 2, 1, 0, 4, 0, 0, 5, 3) chiral 240 GS True anom True | family-type regular |n|: {}
+A8^3 A7 A5 A5 (2, 4, 0, 3, 0, 3, 0, 3, 0, 3, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 2, 0) chiral 222 GS True anom False | family-type regular |n|: {2: 46}
+A8^3 A7 A5 A5 (2, 4, 0, 3, 0, 3, 0, 3, 0, 3, 2, 4, 0, 0, 2, 4, 0, 4, 0, 0, 2, 0) chiral 398 GS True anom True | family-type regular |n|: {2: 10}
+A8^3 A7 A5 A5 (2, 4, 0, 3, 0, 3, 0, 3, 0, 3, 4, 2, 0, 0, 4, 2, 0, 4, 0, 0, 2, 0) chiral 54 GS True anom False | family-type regular |n|: {}
+A8^3 A7 A6 A3 A2 (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 3, 0, 0, 3, 0, 0, 0, 0, 0, 0) chiral 478 GS True anom True | family-type regular |n|: {1: 38, 2: 9, 3: 27}
+A8^3 A7 A6 A3 A2 (0, 0, 3, 0, 3, 0, 0, 0, 0, 0, 1, 1, 0, 3, 0, 3, 0, 0, 0, 0, 0, 0) chiral 522 GS True anom True | family-type regular |n|: {2: 64, 4: 3}
+A8^3 A7 A6 A3 A2 (0, 0, 3, 0, 3, 0, 0, 0, 0, 0, 1, 1, 3, 3, 0, 0, 0, 0, 0, 0, 0, 0) chiral 414 GS True anom True | family-type regular |n|: {1: 59, 2: 9, 3: 6}
+A8^3 A7 A7 A2 A1 A1 A1 (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 2, 0, 4, 3, 0, 0, 0, 0, 0, 0) chiral 488 GS True anom True | family-type regular |n|: {1: 6, 2: 20}
+A8^3 A7 A7 A2 A1 A1 A1 (0, 0, 3, 0, 3, 0, 0, 0, 0, 0, 0, 3, 2, 0, 1, 3, 0, 0, 0, 0, 0, 0) chiral 434 GS True anom True | family-type regular |n|: {1: 58, 2: 26, 5: 1}
+A8^3 A7 A7 A2 A1 A1 A1 (0, 0, 3, 0, 3, 0, 0, 0, 0, 0, 3, 3, 2, 0, 1, 0, 0, 0, 0, 0, 0, 0) chiral 434 GS True anom True | family-type regular |n|: {1: 58, 2: 26, 5: 1}
+A8^3 A8 A4 A4 A1 A1 (0, 1, 2, 4, 2, 0, 0, 0, 0, 0, 1, 4, 3, 1, 5, 2, 0, 0, 2, 4, 2, 0) chiral 422 GS True anom True | family-type regular |n|: {1: 131, 2: 2, 4: 2}
+A8^3 A8 A4 A4 A1 A1 (0, 1, 2, 4, 2, 0, 0, 0, 0, 0, 3, 4, 5, 1, 5, 0, 0, 0, 2, 4, 0, 0) chiral 240 GS True anom True | family-type regular |n|: {2: 17}
+A8^3 A8 A4 A4 A1 A1 (0, 1, 2, 4, 2, 0, 0, 0, 0, 0, 5, 4, 1, 1, 5, 4, 0, 0, 2, 4, 1, 0) chiral 254 GS True anom True | family-type regular |n|: {}
+A8^3 A8 A4 A4 A1 A1 (0, 1, 4, 2, 4, 0, 0, 0, 0, 0, 1, 2, 5, 5, 1, 2, 0, 0, 2, 4, 1, 0) chiral 240 GS True anom True | family-type regular |n|: {2: 17}
+A8^3 A8 A4 A4 A1 A1 (0, 1, 4, 2, 4, 0, 0, 0, 0, 0, 3, 2, 1, 5, 1, 0, 0, 0, 2, 4, 2, 0) chiral 422 GS True anom True | family-type regular |n|: {1: 131, 2: 2, 4: 2}
+A8^3 A8 A4 A4 A1 A1 (0, 1, 4, 2, 4, 0, 0, 0, 0, 0, 5, 2, 3, 5, 1, 4, 0, 0, 2, 4, 0, 0) chiral 254 GS True anom True | family-type regular |n|: {}
+A8^3 A8 A4 A4 A1 A1 (0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 3, 3, 2, 0, 0, 0, 0, 2, 0) chiral 512 GS True anom True | family-type regular |n|: {1: 116, 2: 2, 4: 2, 5: 15}
+A8^3 A8 A5 A3 A2 A1 A1 (0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 2, 4, 5, 2, 0, 0, 0, 0, 0, 0) chiral 378 GS True anom True | family-type regular |n|: {1: 39, 2: 51, 3: 20, 6: 5}
+A8^3 A8 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 0, 2, 4, 0, 0, 0, 1, 2, 2, 3, 4, 0, 0, 0, 0, 0, 0) chiral 216 GS True anom False | family-type regular |n|: {2: 36, 4: 6}
+A8^3 A8 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 0, 2, 4, 0, 0, 2, 5, 4, 0, 5, 0, 0, 0, 0, 0, 0, 0) chiral 438 GS True anom False | family-type regular |n|: {1: 66, 2: 6, 3: 7, 4: 6}
+A8^3 A8 A5 A3 A2 A1 A1 (0, 0, 0, 2, 0, 0, 2, 4, 0, 0, 4, 3, 0, 4, 1, 2, 0, 0, 0, 0, 0, 0) chiral 456 GS True anom True | family-type regular |n|: {1: 92, 4: 6, 6: 10}
+A8^3 A8 A5 A5 (0, 0, 0, 3, 0, 3, 0, 3, 0, 3, 0, 0, 0, 0, 3, 1, 0, 0, 1, 0, 3, 0) chiral 432 GS True anom False | family-type regular |n|: {}
+A8^3 A8 A5 A5 (0, 0, 0, 3, 0, 3, 0, 3, 0, 3, 2, 4, 0, 2, 1, 1, 0, 0, 1, 0, 3, 0) chiral 540 GS True anom True | family-type regular |n|: {2: 102, 3: 30, 4: 15}
+A8^3 A8 A5 A5 (0, 0, 0, 3, 0, 3, 0, 3, 0, 3, 2, 4, 0, 2, 1, 5, 0, 0, 2, 0, 3, 0) chiral 604 GS True anom True | family-type regular |n|: {2: 102, 3: 30, 6: 15}
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 2, 0, 0, 0, 4, 1, 5, 3, 0, 3, 0, 0, 0, 0, 0, 0) chiral 96 GS True anom False | family-type regular |n|: {}
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 2, 0, 3, 0, 1, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0) chiral 108 GS True anom False | family-type regular |n|: {}
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 2, 2, 1, 2, 5, 4, 0, 0, 2, 4, 0, 0, 0, 0, 0, 0) chiral 108 GS True anom False | family-type regular |n|: {}
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 2, 2, 4, 2, 2, 1, 3, 3, 2, 1, 0, 0, 0, 0, 0, 0) chiral 96 GS True anom False | family-type regular |n|: {}
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 0, 0, 3, 1, 1, 5, 3, 0, 3, 0, 0, 0, 0, 0, 0) chiral 96 GS True anom False | family-type regular |n|: {}
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 0, 0, 3, 1, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0) chiral 108 GS True anom False | family-type regular |n|: {}
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 0, 3, 3, 4, 1, 5, 3, 0, 3, 0, 0, 0, 0, 0, 0) chiral 96 GS True anom False | family-type regular |n|: {}
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 0, 3, 3, 4, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0) chiral 108 GS True anom False | family-type regular |n|: {}
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 2, 1, 5, 2, 1, 3, 3, 2, 1, 0, 0, 0, 0, 0, 0) chiral 96 GS True anom False | family-type regular |n|: {}
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 2, 1, 5, 2, 4, 0, 0, 2, 4, 0, 0, 0, 0, 0, 0) chiral 108 GS True anom False | family-type regular |n|: {}
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 2, 4, 5, 5, 1, 3, 3, 2, 1, 0, 0, 0, 0, 0, 0) chiral 96 GS True anom False | family-type regular |n|: {}
+E6^4 D5 D5 D5 D4 (2, 0, 2, 0, 4, 2, 5, 2, 4, 5, 5, 4, 0, 0, 2, 4, 0, 0, 0, 0, 0, 0) chiral 108 GS True anom False | family-type regular |n|: {}
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 1, 2, 2, 3, 1, 2, 2, 4, 4, 2, 0, 0, 0, 0, 2, 0) chiral 108 GS True anom False | family-type regular |n|: {}
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 1, 2, 2, 3, 1, 2, 5, 4, 4, 2, 0, 0, 0, 0, 2, 0) chiral 108 GS True anom False | family-type regular |n|: {}
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 1, 2, 5, 3, 4, 2, 2, 4, 4, 2, 0, 0, 0, 0, 2, 0) chiral 108 GS True anom False | family-type regular |n|: {}
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 1, 2, 5, 3, 4, 2, 5, 1, 4, 5, 0, 0, 0, 0, 2, 0) chiral 108 GS True anom False | family-type regular |n|: {}
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 2, 4, 1, 0, 5, 4, 4, 2, 2, 4, 0, 0, 0, 0, 1, 0) chiral 108 GS True anom False | family-type regular |n|: {}
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 2, 4, 1, 0, 5, 4, 4, 5, 2, 1, 0, 0, 0, 0, 1, 0) chiral 108 GS True anom False | family-type regular |n|: {}
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 2, 4, 4, 0, 2, 4, 1, 2, 2, 4, 0, 0, 0, 0, 1, 0) chiral 108 GS True anom False | family-type regular |n|: {}
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 2, 4, 4, 0, 2, 4, 1, 5, 2, 1, 0, 0, 0, 0, 1, 0) chiral 108 GS True anom False | family-type regular |n|: {}
+E6^4 E6 D4 D4 D4 (0, 0, 0, 0, 0, 0, 2, 4, 4, 0, 2, 4, 4, 5, 2, 1, 0, 0, 0, 0, 1, 0) chiral 108 GS True anom False | family-type regular |n|: {}
+E6^4 E6 D5 A4 A4 (0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 4, 0, 0, 4, 2, 0, 0, 0, 0, 0, 0) chiral 108 GS True anom False | family-type regular |n|: {4: 6}
+E6^4 E6 D5 D5 D4 (0, 0, 0, 0, 0, 0, 2, 4, 0, 0, 4, 2, 1, 1, 5, 3, 0, 0, 0, 0, 0, 0) chiral 108 GS True anom False | family-type regular |n|: {}

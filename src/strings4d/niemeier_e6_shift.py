@@ -30,7 +30,7 @@ from functools import cache
 import numpy as np
 import sympy as sp
 
-from strings4d.leech import short_vectors
+from strings4d.leech import short_vectors, short_vectors_exact
 from strings4d.niemeier_e6 import (
     E6_CARTAN,
     LEFT_FORM,
@@ -200,11 +200,42 @@ def equivalent_shifts(name: str = "IV") -> list[tuple]:
     return out
 
 
+def _solve_exact(mat, rhs) -> list[Fraction]:
+    """x with mat x = rhs (square, invertible; Fractions), by Gauss-Jordan."""
+    n = len(rhs)
+    a = [[Fraction(int(mat[i][j])) for j in range(n)] + [Fraction(rhs[i])] for i in range(n)]
+    for c in range(n):
+        p = next(k for k in range(c, n) if a[k][c])
+        a[c], a[p] = a[p], a[c]
+        a[c] = [x / a[c][c] for x in a[c]]
+        for k in range(n):
+            if k != c and a[k][c]:
+                f = a[k][c]
+                a[k] = [x - f * y for x, y in zip(a[k], a[c], strict=True)]
+    return [row[n] for row in a]
+
+
 class _CappedFactor(Factor):
-    """Left factor of the shift picture: only |p|^2 <= 2 can be massless (1/eta^22)."""
+    """Left factor of the shift picture: only |p|^2 <= 2 can be massless (1/eta^22).
+
+    The lattice points are enumerated exactly (rational centre and bound, exact LDL
+    Fincke-Pohst): the inherited float search with a 1e-9 margin missed vectors on some
+    backgrounds (first case: A11D7E6 #42, notes/rigid-lattice-census.md section 8)."""
 
     def _vectors(self, xs, bound):
-        return super()._vectors(xs, min(bound, 2.0 + 1e-9))
+        r = self.r
+        cut = Fraction(2) if bound >= 2 else Fraction(str(bound))
+        gx = [sum(self.gq[i][j] * xs[j] for j in range(r)) for i in range(r)]
+        tdt = [[int(self.dual_t[k][i]) for k in range(r)] for i in range(r)]   # dual_t^T
+        z0 = [-x for x in _solve_exact(tdt, gx)]
+        out = []
+        for z in short_vectors_exact(self.dual_gram, cut, center=z0):
+            y = [sum(int(z[k]) * int(self.dual_t[k][i]) for k in range(r)) for i in range(r)]
+            mu = [sum(self.giq[i][j] * y[j] for j in range(r)) for i in range(r)]
+            w = [m + t for m, t in zip(mu, xs, strict=True)]
+            assert self.bil(w, w) <= cut
+            out.append((self.index[tuple(t % 1 for t in mu)], w))
+        return out
 
 
 def left_factor_shift(m, a) -> Factor:
@@ -288,7 +319,7 @@ def nsv_shift(m, k: int) -> int:
 def twisted_momenta_shift(m, a, k: int) -> list[tuple[tuple, object]]:
     """[(q, p^2)] for p in (Gamma^{g^k})* - k S with p_R = 0 and p^2 in {0, 2}."""
     from strings4d.leech import _int_row_reduce
-    from strings4d.z6ii_chirality import shifted_vectors
+    from strings4d.z6ii_chirality import _reduced
 
     b1, _ = invariant_basis(m, 1)
     h = -k * sp.Matrix([a]) * b1 / 6
@@ -303,7 +334,12 @@ def twisted_momenta_shift(m, a, k: int) -> list[tuple[tuple, object]]:
     c0 = (h * m.form * left.T) * gl.inv()
     assert (c0 * left - h).is_zero_matrix
     out = []
-    for c, nn in shifted_vectors(gl, c0, 2):
+    # exact enumeration of c in c0 + Z^n with c gl c^T <= 2 (reduced basis, rational centre)
+    tm, gr = _reduced(gl)
+    cen = c0 * tm.inv()
+    for v in short_vectors_exact(gr.tolist(), 2, center=[-Fraction(str(x)) for x in cen]):
+        c = (sp.Matrix([v]) + cen) * tm
+        nn = (c * gl * c.T)[0]
         if nn == 2:
             p = c * left
             out.append((tuple(sp.nsimplify(x) for x in b1 * m.form * p.T), nn))

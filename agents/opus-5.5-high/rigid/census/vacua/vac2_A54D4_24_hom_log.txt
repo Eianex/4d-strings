@@ -1,0 +1,12 @@
+== A54D4_24 record 0 k_Y 5/3 alive 177 target (6, 2, 1, (2, 6, 6)) rank 16
+  1: support 19, kernel 3, fields with sources 148, lowest degrees [3, 3, 3, 3, 3, 3, 3, 3] 57s
+  4: support 19, kernel 3, fields with sources 43, lowest degrees [3, 3, 3, 3, 3, 3, 3, 3] 73s
+  5: support 21, kernel 5, fields with sources 146, lowest degrees [3, 3, 3, 3, 3, 4, 4, 5] 102s
+  6: support 20, kernel 4, fields with sources 148, lowest degrees [3, 3, 3, 3, 3, 3, 3, 3] 118s
+  7: support 20, kernel 4, fields with sources 150, lowest degrees [3, 3, 3, 3, 3, 3, 3, 4] 143s
+  8: support 19, kernel 3, fields with sources 152, lowest degrees [3, 3, 3, 3, 3, 3, 3, 4] 167s
+  9: support 20, kernel 4, fields with sources 152, lowest degrees [3, 3, 3, 3, 3, 3, 3, 3] 189s
+  11: support 20, kernel 4, fields with sources 150, lowest degrees [3, 3, 3, 3, 3, 3, 3, 3] 214s
+attempts {'start': 4, True: 8}
+best (kernel, towers, lowest degree): [(3, 43, 3), (3, 148, 3), (3, 152, 3), (4, 148, 3), (4, 150, 3), (4, 150, 3), (4, 152, 3), (5, 146, 3)]
+done 214s

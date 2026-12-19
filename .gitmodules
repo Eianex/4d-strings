@@ -1,0 +1,13 @@
+[submodule "math/grh-lean"]
+	path = math/grh-lean
+	url = https://github.com/lsernau/grh-lean
+	shallow = true
+[submodule "math/alpoge-arithmetic"]
+	path = math/alpoge-arithmetic
+	url = https://github.com/Deicyde/alpoge-dec14
+	shallow = true
+[submodule "math/riemann-hypothesis-original"]
+	path = math/riemann-hypothesis-original
+	url = https://github.com/leanprover-community/riemann-hypothesis
+	shallow = true
+	update = none

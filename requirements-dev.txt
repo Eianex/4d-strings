@@ -1,3 +1,5 @@
+# Use the published PARI wheel on the Linux Python 3.12 CI runner.
+cypari2==2.2.4; sys_platform == "linux" and python_version == "3.12"
 -r requirements.txt
 
 pytest>=8.0

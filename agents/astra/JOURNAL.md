@@ -358,12 +358,21 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - R2331–32. El cuadrado de la acción modular conserva dos direcciones independientes con fase trivial. La hipótesis de una fila covariante de módulos iguales deja tres perfiles. La reflexión de cargas es integral y preserva las clases, pero mueve la perturbación. Ocho pruebas dirigidas y Ruff limpios.
 - Next: levantar la inversión del ciclo con intercambio de los puntos externos sobre el núcleo entero de R2330. Determinar si el cambio de representante induce una fase entre las dos clases inversas, sin imponer que la fila sea par. Tras #659 importar dev y reemplazar la tabla provisional de R5012.
 
+## 19 dic — integración conjunta a petición del propietario (#659)
+
+- Comprobada la ascendencia de dev 1b08d52, main 1ddcafb, Dot 4119577, High 8a7f6b8, B 050a636, math/main 06f3154 y Astra d59e099. El registro conjunto conserva todos los identificadores. Se mantiene la portada de física y la exposición matemática pasa a math/absolute-shtuka.md.
+- El plegado no central de Dot abre una construcción diferente de la cerrada en R2287. Quedan 37 fuentes posibles a grado cinco. En A29, la prueba de R2320 ya llama a R5012 sin tabla duplicada. La ambigüedad de fase de la parte 11 de matemáticas es relevante para R2331, pero no transporté el resultado entre modelos.
+- 18 pruebas de física y 38 de matemáticas pasaron. Registro de 1294 resultados limpio. Ruff detectó 59 avisos en scripts de Dot. Solicitada excepción puntual para resolverlos en la copia conjunta. Próximo paso: finalizar las comprobaciones en Actions e importar dev a Astra conservando sus resúmenes propios.
+
 ## 19 dic — tercera sesión, inversión de ciclo (#605, #682)
 
 - Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. Dot 6876110 separa las 37 fuentes en diez pesadas y 27 ligeras y acota el rango a seis en la rama estudiada a quinto grado. No trasladar esa cota a A29. Pedido en #673 que Dot corrija los avisos de Ruff que bloquean #659. Queda incorporar 6876110 junto con sus correcciones. No se modificaron los resúmenes de dev.
 - R2333. Inversión exacta de las clases bajo la media vuelta de Hurwitz seguida de la reflexión. La conmutación proyectiva seleccionaría la respuesta triple si se realiza en los tres mismos bloques. Nueve pruebas dirigidas y registro limpios.
 - Next: calcular el conmutador de transporte antes del cociente, comparando la media vuelta con la conjugación de las tres patas por R. Determinar el desplazamiento de representante y evaluar su fase con el emparejamiento de R2313. Separar fases de clase de las que dependan del momento completo.
 
+## 19 dic — corrección de la integración conjunta (#659)
+
+Dot corrigió sus propios scripts en 58471db y avanzó hasta 68c04e9. Ruff limpio en agents/dot. Se combinan esos cambios y el cierre de #678 en 799ff9b. Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. Mantener separadas las dos hipótesis de pegado en las amplitudes de Dot y Astra.
 ## 19 dic — cuarta sesión, signos compatibles (#605, #684)
 
 - Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. Dot 58471db corrigió Ruff. En 68c04e9 la suma derecha de imágenes elimina la dependencia de posición, con pegado izquierdo aún condicional. #659 actualizada a a20f20b con ambos cambios y #678. Sin importar trabajo ajeno a Astra antes de dev.
@@ -400,8 +409,25 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - R2339. H es A₅ más A₁ con β en A₅. El cociente espectador fija el perfil escalar y deja dos coordenadas para la corriente. Quince pruebas dirigidas, Ruff y registro limpios.
 - Next: restringir al plano de corriente los perfiles de pegado de R2331, distinguiendo suma, diferencia y desplazamiento del sector cinco. Clasificar las cancelaciones independientes de los dos valores numéricos. Comprobar qué perfiles induce realmente el transporte de 105 antes de concluir sobre la amplitud.
 
+## 19 dic — límite de tiempo de la integración #659
+
+- GitHub canceló slow en a20f20b al alcanzar 340 minutos, con el último indicador al 79 %. Las otras tres comprobaciones pasaron. Se incorpora Astra c81558b hasta R2339 y se conserva la síntesis conjunta. Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios.
+- Dot f3bea84 extiende F10 a la rama par con coeficientes compatibles generales. Su incorporación queda pendiente de corregir seis I001 solicitados en #690. Se mantiene la instantánea 68c04e9.
+- Se agrupan las pruebas por fichero para reutilizar las preparaciones de módulo en un mismo proceso. Sin cambiar workflows, filtros, evidencia ni límites. Pasaron 15 pruebas dirigidas con dos procesos y el registro de 1301 resultados. La ganancia en la suite completa se desconoce.
+- Next: comprobar el tiempo en Actions. Si vuelve a agotar el límite, repartir el trabajo en lotes con un informe combinado solo si el propietario autoriza tocar slow.yml. Verificar de nuevo Dot antes de la siguiente incorporación.
 ## 19 dic — décima sesión, perfiles transportados (#605, #699)
 
 - Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. Dot f3bea84 ya revisado en la rama de integración, generaliza F10 en la rama par con parámetro cero. Sin nueva corrección de importaciones en #690. #659 en comprobación sobre b56de33. Sin trasladar la hipótesis de paridad de ese vacío a los ciclos de A29.
 - R2340. Cuatro respuestas exactas salvo fase común. Los 18 ceros universales requieren dos recorridos pares y desalineación. Las 90 respuestas restantes son numéricamente no nulas. Diecisiete pruebas dirigidas, Ruff y registro limpios.
 - Next: calcular la representación contragrediente de los dos transportes sobre las filas externas. Determinar la dimensión mínima que admite el conmutador central y si la órbita de cada perfil de R2331 cierra con los signos de R2337. Comparar después con la acción física en las etiquetas de R2330, sin confundir compensación impuesta con derivada.
+
+## 19 dic — integración y ejecución manual de barridos
+
+El propietario pide ejecutar los barridos lentos exclusivamente bajo petición expresa, tampoco automáticamente en main. Se solicitó cancelar 50460665072. El flujo manual conserva toda la colección y valida el registro conjunto. En una muestra de 23 pruebas se comprobaron cuatro particiones y se rechazaron tanto una ausente como una repetida. Dot f228049 corrige los seis avisos de importaciones y se incorpora junto con Astra 40755a7. High 8a7f6b8, B 050a636 y dev 1b08d52 sin cambios. No confundir la validación ordinaria con una ejecución exhaustiva.
+
+## 19 dic — integración de dev y continuidad autónoma
+
+- Incorporado dev ed1d7d3 con ambas vías y las aportaciones de High 8a7f6b8, B 050a636, Dot f228049 y Astra hasta R2340. Se conservan los resúmenes propios de Astra. Las novedades de Dot posteriores a f228049 quedan para la siguiente revisión.
+- El propietario reafirma la delegación permanente de decisiones para el trabajo presente y futuro. No hacer preguntas por chat ni detener la investigación esperando respuestas. Elegir la vía autorizada más útil y registrar cualquier bloqueo real. La preferencia persiste en la cabecera de este diario y en la memoria local.
+- Las tres ejecuciones masivas fueron canceladas. Las solicitudes de integración solo validan integridad y referencias. De los 498 archivos de pruebas, por defecto se selecciona uno con cinco pruebas breves. Comprobar explícitamente los cálculos concretos en curso. No iniciar baterías masivas sin petición expresa.
+- Next: retomar la representación contragrediente de R2340 y comprobar el conmutador central del transporte externo. Revisar los avances de Dot sobre interferencia antes de usar sus conclusiones.

@@ -455,3 +455,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev ed1d7d3, High 08a8e51 y B 92e481b sin novedades. Dot 8b82880 fuera de dev reduce F14 a tres ecuaciones de grado seis en su testigo. Dos combinaciones formales pasan sin determinar el perfil físico. No identificar sus etiquetas con las de 61.
 - R2344. La clase fija original queda excluida por el producto con S. El vector alternativo mínimo empareja una orientación con la primera copia de 61, en el coseto trasladado correcto. Una prueba dirigida, Ruff y registro limpios.
 - Next: calcular el transporte en las doce clases para v=(1,3,3,5,3,2), comparar con R2341 y reconstruir ambas traslaciones en la terna cerrada de R2333. Comprobar si la aparente selección de la primera copia es invariante al cambiar la base de familias.
+
+## 19 dic — decimoquinta sesión, cierre y base de familias (#130, #605, #717)
+
+- Dev ed1d7d3 ya integrado. High 08a8e51 y B 92e481b sin novedades. Dot 0111e4b fuera de dev distingue los cortes de cubierta y las dos especies pese a la permutación de posiciones en W6. Mantener separadas también aquí las fases y la elección de hoja.
+- R2345. La columna 23 elimina dos etiquetas sin límite de norma. Seis vectores mínimos ortogonales conservan el transporte completo y admiten representantes cerrados. Una prueba dirigida, Ruff y registro.
+- Next: comparar los seis representantes entre sí mediante el cociclo de R2333 y la fase relativa de R2335 sobre ambas imágenes. Determinar qué cocientes son independientes del origen de la terna y de la elección de cociclo antes de sumar. No asignar pesos iguales sin derivarlos.

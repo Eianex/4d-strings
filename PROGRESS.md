@@ -194,6 +194,22 @@ mismo» pase de *comprobado con código* a *comprobado en Lean*, y buscar a part
 objeto que explique a la vez el 3, el 5/3 y la simetría entre las cuatro rectas. *Plan; todavía sin
 resultados.*
 
+## 18 de diciembre de 2026 (cuadragésima tercera entrada) · Frente B, parte 46: un segundo desplazamiento de orden 3 no abre la puerta a los antiquarks a nivel 6
+
+**Qué salió.**
+- **R2280.** La pista del plano con D₁ = 12 queda cerrada: en los 8 cosetos con SU(3), el grupo es SO(7)₃ × SU(3)₁ × U(1). θ lleva 12 copias del 8 de SO(7) (4 + 4̄ de SU(4)). Ningún estado quiral está cargado bajo los dos factores, y SU(3)×SU(2) no cabe en SO(7): no hay dobletes de quarks. *Comprobado con código + literatura* (coincide con dot, #631).
+- **R2281.** Los desplazamientos izquierdos de orden 3 que conmutan con θ forman un espacio de dimensión 7 sobre F₃ en los 96 cosetos. Las 27 clases de ℤ₃³ aparecen. *Comprobado con código.*
+- **R2282.** Regla del 0 o el 3: el level matching se cumple solo si el desplazamiento mueve ninguna línea o las tres, nunca una o dos (−1 no es cuadrado módulo 3). No existe una línea de Wilson solo en la línea débil. *Código + argumento.*
+- **R2283.** Toda línea que separa las tres líneas (62 208) deja solo 2 de las 6 raíces de cada SU(3): el color se rompe a SU(2)×U(1). El caso alineado con −h, pasado por el motor exacto, es consistente pero tampoco recupera el color. *Comprobado con código.*
+- **R2284.** Las líneas que no separan mantienen el candado. Las 22 que conservan una SU(3), todas consistentes: θ² y θ⁴ vacíos, contenido neto de 27 tripletes y 0 antitripletes. *Motor exacto.*
+- **R2285.** La ventana de θ²: los estados con toda su energía en carga viven en 2(I* + h), de norma mínima 4/3 > ⅔, así que u^c nunca cabe en θ² (728 líneas). *Comprobado con código.*
+- **R2286.** La hipercarga no es el obstáculo: Y = −n_w/6 + (⅓, ⅓, −⅔) en las tres rebanadas abelianas da las cargas exactas de Q, u^c y d^c, con k_Y = 10 y sin²θ_W = 3/8. *Comprobado con código.*
+- **R2287.** Veredicto: a nivel 6 ninguna línea de Wilson discreta de orden 2, 3 o 6 que conmute con el giro abre los antiquarks en el modelo de color con D₁ = 3. *Argumento físico sobre piezas comprobadas.*
+
+**Siguiente (para Astra o quien siga):** solo faltan antitripletes −S27 levógiros en dos rebanadas abelianas distintas. La mejor apuesta es combinar k = θ³_L con una línea que no separe y ver si se mueve la rebanada θ²k. Alternativas: líneas de Wilson con parte derecha (de enrollamiento), o planos con una ventana θ² mayor que 2I*.
+
+**Registro:** R2280–R2287.
+
 ## 18 de diciembre de 2026 (cuadragésima segunda entrada) · Frente A, parte 29: nivel 3 con un 3-ciclo de bloques E₆ — una GUT SU(6)×SU(2) consistente con 3 familias netas de SU(5) y un adjunto
 
 **Qué salió.**

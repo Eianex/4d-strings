@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-19 UTC 15:33 · B46 SU9, contacto W18 neutro
+
+Punto de partida 129e3c6. Sólo sobrevive al cribado
+del diferencial la colocación de dos adjuntos en
+la misma pierna. 4354128 etiquetas par–par, proyección
+impar y conúcleo J nulos exactamente: CRT 94 bits
+frente a cota 82. Árboles W18 aún pendientes.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W18-NEUTRO-DIRECTO.md).
+
 ## 2026-12-19 UTC 15:27 · B46 SU9, contacto W16 neutro
 
 Punto de partida 26f0054. Enumerados 904 pares de

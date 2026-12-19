@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: el contacto neutro W18 también pasa
+
+**19 diciembre UTC.** En doce F, sólo queda el
+contacto con ambos adjuntos en la misma pierna.
+Sus 4354128 etiquetas par–par dan proyección
+líder cero al conúcleo J, con un certificado CRT
+exacto de cuatro primos. Los nuevos árboles
+neutros W18 siguen aparte.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-W18-NEUTRO-DIRECTO.md).
+
 ## SU9 estrella: control completo de W16 neutro a F18
 
 **19 diciembre UTC.** El contacto directo de doce F

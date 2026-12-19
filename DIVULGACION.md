@@ -1,5 +1,12 @@
 # Divulgación: Dot
 
+## (19 diciembre): otro contacto neutro superado
+
+A F18, los términos directos de doce fundamentales
+con dos adjuntos no añaden una obstrucción. Quedan
+por examinar los árboles nuevos de ese mismo grado.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-W18-NEUTRO-DIRECTO.md).
+
 ## (19 diciembre): también pasa el contacto neutro W16
 
 El cribado exacto cubre ahora tanto el término neutro

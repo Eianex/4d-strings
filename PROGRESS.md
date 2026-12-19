@@ -6,6 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: dos testigos formales hasta F20
+
+**19 diciembre UTC.** El neutro pasa hasta t¹⁵ y las
+30 filas W6 hasta t¹⁴. Los controles cortos y largos
+cierran F20 en ambas raíces del potencial fijado.
+No se incluyen coeficientes neutros altos arbitrarios.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F20-CERRADO.md).
+
 ## SU9 estrella: el neutro F19 ya depende de W18
 
 **19 diciembre UTC.** Un contacto neutro W18

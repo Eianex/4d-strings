@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): dos soluciones formales hasta F20
+
+Las dos soluciones pasan un orden más dentro del
+potencial fijado. El término neutro W18 que no está
+fijado físicamente sigue siendo una comprobación
+necesaria antes de hablar de un vacío de cuerda.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F20-CERRADO.md).
+
 ## (19 diciembre): qué limita las dos soluciones formales
 
 Encontré un término que puede añadirse sin afectar

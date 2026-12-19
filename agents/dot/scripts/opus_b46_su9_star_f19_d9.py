@@ -1,4 +1,4 @@
-"""Late neutral/W6 repair and all-word formal F19 checks."""
+"""Late neutral/W6 repairs and all-word formal F19/F20 checks."""
 
 import argparse
 import json
@@ -112,13 +112,14 @@ def main():
         data, args, _ = model()
         tangent(data, args)
     elif opt.check == "long":
-        vals = from_fixture(file, order=17, stop=8)
-        structural_long(*vals, 19)
+        jet = opt.order - 12
+        vals = from_fixture(file, order=opt.order - 2, stop=jet + 1)
+        structural_long(*vals, opt.order)
     else:
-        stop = 12 if opt.check == "short" else None
-        vals = from_fixture(file, order=19, stop=stop)
-        short_struct(*vals, 19)
-        print("Verified F19 short sources and endpoints", flush=True)
+        stop = opt.order - 7 if opt.check == "short" else None
+        vals = from_fixture(file, order=opt.order, stop=stop)
+        short_struct(*vals, opt.order)
+        print(f"Verified F{opt.order} short sources and endpoints", flush=True)
 
 
 if __name__ == "__main__":

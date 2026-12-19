@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-19 UTC 16:57 · B46 SU9, F20 certificado
+
+Las cuatro posiciones libres de d10 reparan las 18 U:
+neutro t¹⁵ y todas las W6 t¹⁴. Reconstrucción t¹³
+para corto, t⁹ para largo; ambas raíces, control
+exacto de palabras y extremos. F20 en el potencial
+formal fijado, no F20 físico independiente de W18.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F20-CERRADO.md).
+
 ## 2026-12-19 UTC 16:42 · B46 SU9, PCO de los siete representantes
 
 W18 neutro: 15 PCO distintos, (6,3,6), cubierta g=5.

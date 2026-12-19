@@ -1,6 +1,16 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 07:12 CET): la trayectoria de referencia continúa a F9
+## Lo último (19 diciembre, 07:29 CET): F9 ya no depende de la elección de W7
+
+La planitud formal hasta F9 se puede mantener con
+cualquier acoplamiento W7 o W9 compatible con las
+hipótesis del cálculo, sin elegirlos a mano. También
+se resuelve el caso donde desaparece la primera
+fuente de corrección: el ajuste pasa de d1 a d2.
+Eso todavía no prueba un vacío ni planitud a F10.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F9-GENERAL.md).
+
+## (19 diciembre, 07:12 CET): la trayectoria de referencia continúa a F9
 
 La trayectoria corregida sí puede satisfacer las ecuaciones
 de planitud al siguiente orden. Para hacerlo no hay que

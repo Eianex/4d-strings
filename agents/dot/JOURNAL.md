@@ -5437,3 +5437,17 @@ Los ocho jets corregidos conservan GL(Z) y no tienen
 el tipo antisimétrico T0…T4. Veto ε¹⁰, sin resolver F10.
 Falta W7 neutro general o el siguiente orden; no es un resultado de
 amplitudes Wilsonianas de cuerda.
+
+## 2026-12-19 UTC 06:29 · W7 arbitrario en F9 #690
+
+dot 4dc4b76. Coeficiente F9 normalizado cuadrático
+en W7. Directos: 100 columnas lineales, 5 direcciones
+d2, 15 monomios cuadráticos exactos, todos cero en
+cokernel J y Cartan visibles. Pesados: R0,R1 viven
+en det(Z)^-1; 46 formas P5 y R1 independiente,
+cruces en las mismas 5 direcciones. D2 física rango5
+y preserve control S F9. λ=0: d1=d3=0, proyección
+Q^T cuadrática sólo g0, elegir d2=u+σd* para cancelar
+junto a W9 (el cruce es la ecuación F8 variada).
+Masa 10 ε⁹ en familia general, ε¹⁰ en trayectoria
+par λ=0 y referencia W7 previa. Falta F10 y amplitudes.

@@ -144,7 +144,9 @@ y el siguiente grado impar aún no entra a ε¹⁰.
 El ajuste de d3 elegido absorbe F9 y preserva el
 veto; no se presume la existencia de d5 o planitud F10.
 
-**Queda abierto:** W7 neutro arbitrario, F10/F11,
+**Continuación:** el [certificado de W7 general](OPUS-B46-SU9-ESTRELLA-F9-GENERAL.md) elimina la elección representativa para F9.
+
+**Queda abierto en esta nota:** W7 neutro arbitrario, F10/F11,
 el valor de los coeficientes de cuerda y el
 cálculo físico de las masas a orden superior.
 Reproducción:

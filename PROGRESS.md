@@ -6,6 +6,21 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella desigual: F9 con W7 y W9 compatibles arbitrarios
+
+**19 diciembre UTC, 06:29.** Se elimina la condición
+de W7 neutro representativo. A λ≠0, la fuente F9 es un
+polinomio cuadrático en W7: 100 columnas directas y
+46 formas pesadas más R1 libre, todas sin obstrucción
+fuera de J. Las correcciones d2 físicas ocupan cinco
+direcciones; también vetan las fuentes S de F9.
+A λ=0, con d1=d3=0, en el cokernel H5 el residuo
+cuadrático ocupa sólo la recta g0: añadir σ d* a d2
+la cancela junto a W9. La masa 10 se veta hasta ε⁹
+en la familia general y hasta ε¹⁰ en la rama par λ=0
+(y en la referencia anterior). No se demuestra F10.
+[Prueba y certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F9-GENERAL.md).
+
 ## SU9 estrella desigual: continuación F9 con W9 arbitrario
 
 **19 diciembre UTC, 06:12.** La trayectoria con W7 neutro

@@ -1,16 +1,40 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre): dónde estaban las tres parejas que faltaban
+## Lo último (19 de diciembre): qué esconden dos recuentos de 27 estados
 
-Un cálculo daba nueve parejas adicionales de partículas y otro dejaba
-seis. La diferencia estaba en qué habíamos apartado antes de contar.
-Separamos tres bloques de 27 estados y cada uno llevaba ya una pareja
-dentro. Al sumar esas tres a las seis restantes recuperamos las nueve.
+**1. Las nueve parejas adicionales aparecen en los dos cálculos**
 
-**Comprobado por código.** Coinciden las cargas visibles en ambos
-recuentos. Aún falta saber qué masas reciben esas partículas. También
-hay otra construcción con 27 estados que reparte las cargas de forma
-distinta. Contar hasta 27 no basta para saber si aparecen los antiquarks.
+Para contar las familias podemos empezar emparejando estados de cargas
+opuestas y ver cuáles quedan sin pareja. Esa diferencia da tres familias
+netas. Al hacer la resta perdemos de vista nueve parejas que también
+formaban parte del espectro.
+
+En el segundo cálculo separamos primero tres bloques de 27 estados.
+Cada bloque ya incluye una de esas parejas. Por eso quedan seis fuera.
+**Comprobado por código.** Al reunir las tres de dentro con las seis de
+fuera coinciden las cargas visibles, una por una. Qué partículas serían
+lo bastante ligeras para observarlas depende de sus masas.
+
+**2. La misma cantidad de estados permite repartos de carga distintos**
+
+En la construcción de los puntos fijos cada estado lleva tres etiquetas
+de carga. Cada etiqueta tiene tres valores posibles. Al combinarlos
+salen 3 × 3 × 3 = 27 estados. En la otra distribución hay tres grupos de
+nueve. Cada grupo lleva carga bajo dos de las tres simetrías internas.
+
+**Comprobado para las asignaciones estudiadas.** Ambas permiten la misma
+relación entre las intensidades de las fuerzas en la parte que describe
+a los leptones. La diferencia se ve al buscar los antiquarks. En la
+primera construcción, con las restricciones estudiadas, los dos tipos
+necesarios no caben juntos. La segunda reproduce sus cargas visibles.
+
+**3. Qué falta para explicar las masas**
+
+En la segunda construcción encontramos una interacción que podría
+permitir que el Higgs ligero diera masa a las tres familias. Recibe
+tres contribuciones. Como ocurre con las ondas, aunque cada una sea
+distinta de cero, la suma puede anularse. **Pregunta abierta.** ¿Qué
+fases impone la cuerda al conectar los tres bloques internos?
 
 ## 18 de diciembre (décima sesión): las tres rutas siguen abiertas
 

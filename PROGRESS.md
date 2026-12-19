@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: diagnóstico separado en F19
+
+**19 diciembre UTC.** El residuo W6 a t¹³ cae en
+las mismas cuatro columnas. Las cuatro direcciones
+de d9 conservan el control W10 a t⁹; las palabras
+largas sólo ven jets anteriores. Quedan el nuevo
+neutro y los canales cortos.
+[Diagnóstico](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-DIAGNOSTICO.md).
+
 ## SU9 estrella: dos testigos formales hasta F18
 
 **19 diciembre UTC.** d8 vuelve a reparar las 30

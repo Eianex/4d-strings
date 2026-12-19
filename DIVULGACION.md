@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): qué falta en F19
+
+El siguiente residuo conserva la misma reparación
+de cuatro direcciones. El cuello de botella queda
+en los nuevos jets neutros y cortos, no en las
+palabras largas. F19 completo sigue sin certificar.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-DIAGNOSTICO.md).
+
 ## (19 diciembre): dos soluciones formales hasta F18
 
 Los dos testigos pasan un orden más. Los términos

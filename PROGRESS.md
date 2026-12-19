@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: control numérico de W18 en ramas no reales
+
+**19 diciembre UTC.** En una nueva fibra
+compleja, el bloque derecho completo está
+en bolas y tres cuadraturas ordinarias
+sugieren signo opuesto al de la fibra
+real certificada. El signo complejo
+sigue pendiente del recinto conjunto.
+[Control](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-FIBRA-COMPLEJA-G5.md).
+
+
 ## SU9 estrella: 288 cámaras equivalentes para las ramas W18
 
 **19 diciembre UTC.** En la carta 0,1,∞,

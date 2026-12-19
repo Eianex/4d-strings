@@ -87,7 +87,7 @@ def _skew(M, pool):
 
 
 class LeftAxialBall:
-    def __init__(self, axial):
+    def __init__(self, axial, branches=None):
         self.ax = tuple(axial)
         # Only the combinatorial skeleton is imported from LeftAxial.
         mid = [complex(float(x.real.mid()), float(x.imag.mid())) for x in axial]
@@ -96,7 +96,9 @@ class LeftAxialBall:
         self.T = template.T
         self.recipes = template.recipes
         self.n = len(axial)
-        self.B = np.array([acb(rat(F(2 * j - 11, 20))) for j in range(12)], dtype=object)
+        if branches is None:
+            branches = [acb(rat(F(2 * j - 11, 20))) for j in range(12)]
+        self.B = np.array(branches, dtype=object)
         ib = np.empty((12, 12), dtype=object)
         for i, j in np.ndindex(ib.shape):
             ib[i, j] = acb(0) if i == j else 1 / (self.B[i] - self.B[j])

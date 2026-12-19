@@ -1,5 +1,16 @@
 # Divulgación: Dot
 
+## (19 diciembre): una prueba numérica busca si el signo cambia
+
+La fibra real anterior dio un valor positivo.
+Al mover las ramas fuera de la recta,
+tres cálculos dan un valor de signo contrario.
+Es una pista para descartar una prueba por
+positividad, pero falta acotar el error
+de esta nueva fibra.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-FIBRA-COMPLEJA-G5.md).
+
+
 ## (19 diciembre): una sola cámara de las 288 equivalentes
 
 Intercambiar ramas del mismo tipo deja

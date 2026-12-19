@@ -17,8 +17,12 @@ BRANCHES = tuple(F(2 * j - 11, 20) for j in range(12))
 SHAPE = (6, 10, 5, 9)
 
 
-def keys():
-    return [(t, p, q) for t, p, q in product(range(15), range(5), range(9)) if (t + p + q) % 2]
+def keys(*, symmetry=True):
+    return [
+        (t, p, q)
+        for t, p, q in product(range(15), range(5), range(9))
+        if not symmetry or (t + p + q) % 2
+    ]
 
 
 def _init(bits):
@@ -54,12 +58,12 @@ def read(path):
     return out
 
 
-def reconstruct(seed, A, C):
+def reconstruct(seed, A, C, *, symmetry=True):
     out = np.empty(SHAPE, dtype=object)
     for t, p, q in product(range(15), range(5), range(9)):
         m = max(0, t - 9)
         n = t - m
-        if not (t + p + q) % 2:
+        if symmetry and not (t + p + q) % 2:
             z = acb(0)
             for i in range(m, min(5, t) + 1):
                 out[i, t - i, p, q] = z

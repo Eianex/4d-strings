@@ -9,7 +9,7 @@ from pathlib import Path
 from time import perf_counter
 
 import numpy as np
-from flint import acb, acb_mat, ctx, fmpq, fmpq_poly
+from flint import acb, acb_mat, acb_poly, ctx, fmpq, fmpq_poly
 from opus_b46_su9_neutral_g5_cauchy_ball import rat
 from opus_b46_su9_neutral_g5_right_interpolate_ball import exchange_dft
 from opus_b46_su9_neutral_g5_right_pair_ball import _phase, serialize
@@ -32,30 +32,35 @@ def missing_node_dft(radius):
     )
 
 
-def triple_data(masks, r):
+def triple_data(masks, r, branches=None):
     scaler = []
     out = []
     c0 = fmpq(r.numerator, r.denominator)
     for mask in masks:
-        y = fmpq_poly([1])
+        y = fmpq_poly([1]) if branches is None else acb_poly([1])
         for j in range(12):
             if (mask >> j) & 1:
-                y *= fmpq_poly([fmpq(11 - 2 * j, 20), 1])
+                y *= (
+                    fmpq_poly([fmpq(11 - 2 * j, 20), 1])
+                    if branches is None
+                    else acb_poly([-branches[j], 1])
+                )
         a = y.coeffs()
-        assert len(a) == 9 and a[-1] == 1 and y(c0) != 0
-        scaler.append(acb(1 / y(c0)))
+        z = acb(y(c0) if branches is None else y(acb(c0)))
+        assert len(a) == 9 and a[-1] == 1 and not z.contains(0)
+        scaler.append(1 / z)
         out.extend(acb(a[i] * a[j] * a[k]) for i, j, k in TRIPLES)
     return scaler, acb_mat(len(masks), len(TRIPLES), out)
 
 
-def interpolate(rows, radii):
+def interpolate(rows, radii, branches=None):
     now = perf_counter()
     if len(rows) == 675:
         rows = [rows[a * 45 + i] for a in range(15) for i, (j, k) in enumerate(C_PAIRS) if j == 0]
     assert len(rows) == 135
     masks = sorted(rows[0])
     assert len(masks) == 492 and all(sorted(row) == masks for row in rows)
-    inv, H = triple_data(masks, radii[1])
+    inv, H = triple_data(masks, radii[1], branches)
     V = acb_mat(
         135, len(masks), [row[k] * c for row in rows for k, c in zip(masks, inv, strict=True)]
     )

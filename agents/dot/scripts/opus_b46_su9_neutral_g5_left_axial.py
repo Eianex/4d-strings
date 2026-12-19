@@ -52,11 +52,15 @@ def _minors(mat):
 
 
 class LeftAxial:
-    def __init__(self, axial):
+    def __init__(self, axial, branches=None):
         self.ax = np.asarray(axial, dtype=np.result_type(np.asarray(axial).dtype, complex))
         use_extended = self.ax.dtype != np.dtype(complex)
         dtype = np.longdouble if use_extended else float
-        self.branch = np.arange(-11, 12, 2, dtype=dtype) / 20
+        self.branch = (
+            np.arange(-11, 12, 2, dtype=dtype) / 20
+            if branches is None
+            else np.asarray(branches, dtype=self.ax.dtype)
+        )
         self.det = eliminate if use_extended else np.linalg.det
         branch = self.branch
         E = np.array(integral_frame((*LROOTS, *OROOTS)))
@@ -283,16 +287,16 @@ def check():
 _WORKER = None
 
 
-def _init(axis):
+def _init(axis, branches=None):
     global _WORKER
-    _WORKER = LeftAxial(axis)
+    _WORKER = LeftAxial(axis, branches)
 
 
 def _job(x):
     return _WORKER.normalized(x)
 
 
-def full(rr, workers, *, extended=False, offsets=(0,) * 6):
+def full(rr, workers, *, extended=False, offsets=(0,) * 6, branches=None):
     assert rr[4] == rr[5] and offsets[4] == offsets[5]
     shape = (6, 10, 6, 10, 9, 9)
     pts = product(
@@ -302,7 +306,9 @@ def full(rr, workers, *, extended=False, offsets=(0,) * 6):
         ]
     )
     axis = grid(rr[4], 9, offsets[4], extended=extended)
-    with ProcessPoolExecutor(max_workers=workers, initializer=_init, initargs=(axis,)) as pool:
+    with ProcessPoolExecutor(
+        max_workers=workers, initializer=_init, initargs=(axis, branches)
+    ) as pool:
         vals = []
         for j, W in enumerate(pool.map(_job, pts, chunksize=8), 1):
             vals.append(W)
@@ -314,7 +320,7 @@ def full(rr, workers, *, extended=False, offsets=(0,) * 6):
     )
     T = _scale(spectrum, rr)
     ax = [(-1.24 + 0.03j) * rr[4] / 1.19, (1.22 - 0.08j) * rr[5] / 1.19]
-    check_axis = LeftAxial(np.asarray(ax, dtype=axis.dtype))
+    check_axis = LeftAxial(np.asarray(ax, dtype=axis.dtype), branches)
     for x in CTL:
         x = tuple(u * r / 0.92 if max(rr) < 0.6 else u for u, r in zip(x, rr[:4], strict=True))
         ref = check_axis.normalized(x)[0, 1]

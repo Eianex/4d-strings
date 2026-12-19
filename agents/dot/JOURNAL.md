@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, primera fibra no real W18
+
+Cabeceras del perfil y diferencias dinámicas
+usan la misma geometría. Las 164 025 bolas
+derechas respetan la fase. Tres cuadraturas y
+dos verificaciones izquierdas fuera de malla
+dan J≈−3.9183312533e−6; es un indicio sin
+recinto conjunto en este punto.
+[Control](OPUS-B46-SU9-ESTRELLA-F19-FIBRA-COMPLEJA-G5.md).
+
+
 ## 2026-12-19 UTC · B46 SU9, cámara ordenada de W18
 
 En 0,1,∞ el estabilizador S₂×S₄×S₃ se

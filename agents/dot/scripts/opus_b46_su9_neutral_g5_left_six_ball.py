@@ -12,6 +12,7 @@ from time import perf_counter
 import numpy as np
 from flint import acb, ctx
 from opus_b46_su9_neutral_g5_cauchy_ball import rat
+from opus_b46_su9_neutral_g5_fibre_fixture import branches
 from opus_b46_su9_neutral_g5_left_axial import exact_collision_mask
 from opus_b46_su9_neutral_g5_left_axial_ball import LeftAxialBall
 from opus_b46_su9_neutral_g5_left_four_ball import SHAPE, transform
@@ -23,10 +24,12 @@ FIBRE = (6, 10, 6, 10, 9, 9)
 _S = _G = None
 
 
-def _init(bits):
+def _init(bits, complex_fibre=False):
     global _S, _G
     ctx.prec = bits
-    _S = LeftAxialBall([rat(RADII[-1]) * _phase(j, 9) for j in range(9)])
+    _S = LeftAxialBall(
+        [rat(RADII[-1]) * _phase(j, 9) for j in range(9)], branches() if complex_fibre else None
+    )
     _G = [[rat(r) * _phase(i, n) for i in range(n)] for r, n in zip(RADII[:4], SHAPE, strict=True)]
 
 
@@ -47,22 +50,23 @@ def rows(path):
         return {tuple(key): v for key, v in map(json.loads, f)}
 
 
-def interpolate(samples):
-    assert len(samples) == 1808
+def interpolate(samples, *, real=True):
+    assert len(samples) == (1808 if real else 3600)
     Y = np.empty(FIBRE, dtype=object)
     for k, data in samples.items():
         z = deserialize([data])[0]
         for (i, j), v in zip(AX, z, strict=True):
             Y[k][i, j] = Y[k][j, i] = v
         kk = _conj(k)
-        if kk != k:
+        if real and kk != k:
             for i, j in AX:
                 vv = Y[k][(-i) % 9, (-j) % 9].conjugate()
                 Y[kk][i, j] = Y[kk][j, i] = vv
     assert all(z is not None for z in Y.ravel())
     T = transform(Y, RADII)
-    assert all(v.imag.contains(0) for v in T.ravel())
-    T = np.vectorize(lambda v: acb(v.real))(T)
+    if real:
+        assert all(v.imag.contains(0) for v in T.ravel())
+        T = np.vectorize(lambda v: acb(v.real))(T)
     mask = exact_collision_mask()
     assert all(v.contains(0) for v in T[mask])
     T[mask] = acb(0)
@@ -89,17 +93,24 @@ def main():
     parser.add_argument("--workers", type=int, default=5)
     parser.add_argument("--bits", type=int, default=144)
     parser.add_argument("--limit", type=int)
+    parser.add_argument("--complex-fibre", action="store_true")
     args = parser.parse_args()
+    if args.complex_fibre and args.left_four:
+        parser.error("--left-four refers to the uniform real fixture")
     ctx.prec = args.bits
     present = rows(args.samples)
-    keys = [key for key in np.ndindex(*SHAPE) if key <= _conj(key) and key not in present][
-        : args.limit
-    ]
+    keys = [
+        key
+        for key in np.ndindex(*SHAPE)
+        if (args.complex_fibre or key <= _conj(key)) and key not in present
+    ][: args.limit]
     t = perf_counter()
     if keys:
         with (
             ProcessPoolExecutor(
-                max_workers=args.workers, initializer=_init, initargs=(args.bits,)
+                max_workers=args.workers,
+                initializer=_init,
+                initargs=(args.bits, args.complex_fibre),
             ) as pool,
             gzip.open(args.samples, "at") as f,
         ):
@@ -118,12 +129,12 @@ def main():
                         flush=True,
                     )
     if args.out:
-        T = interpolate(rows(args.samples))
+        T = interpolate(rows(args.samples), real=not args.complex_fibre)
         if args.left_four:
             validate(T, args.left_four)
         print(
             "Left six coefficient radius",
-            max(float(v.real.rad()) for v in T.ravel()),
+            max(float(v.real.rad().max(v.imag.rad())) for v in T.ravel()),
             "seconds",
             perf_counter() - t,
             flush=True,

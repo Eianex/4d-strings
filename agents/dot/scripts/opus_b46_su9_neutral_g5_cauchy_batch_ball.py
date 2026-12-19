@@ -14,17 +14,21 @@ from opus_b46_su9_neutral_g5_cauchy_ball_tube import cc_rule, radius
 from opus_b46_su9_neutral_g5_cauchy_fast_ball import Evaluation, gram_matrix
 from opus_b46_su9_neutral_g5_cauchy_projection import _edge, _smooth_bound, project
 from opus_b46_su9_neutral_g5_cauchy_table_ball import BRANCHES, keys, read, reconstruct
+from opus_b46_su9_neutral_g5_fibre_fixture import coordinates as complex_coordinates
 from opus_b46_su9_neutral_g5_right_pair_ball import serialize
 
 
-def compute(p, requested, count, K, N, nquad, bits, report=True, checkpoint=None):
+def compute(
+    p, requested, count, K, N, nquad, bits, report=True, *, checkpoint=None, complex_fibre=False
+):
     """Reuse the A projection, moments and primitive atlases in every p block."""
     import opus_b46_su9_neutral_g5_cauchy_boundary_ball as b
 
     ctx.prec = bits
     ctx.cap = K + 12
     start = perf_counter()
-    branches = tuple(map(as_ball, BRANCHES))
+    coords = complex_coordinates() if complex_fibre else BRANCHES
+    branches = tuple(map(as_ball, coords))
     edges = tuple(_edge(branches, i) for i in range(11))
     R0 = arb(5) / 2
     rho = arb(2)
@@ -64,7 +68,7 @@ def compute(p, requested, count, K, N, nquad, bits, report=True, checkpoint=None
                 continue
             nlist = sorted({t - m for t, q in active})
             qs = sorted({q for t, q in active})
-            coeffs, _, projA, _ = project(BRANCHES, (m, 0, p, 0), N, coefficients=True)
+            coeffs, _, projA, _ = project(coords, (m, 0, p, 0), N, coefficients=True)
             near = b._build_context(branches, edges, Ab, coeffs, m)
             table = acb_mat(len(nlist), len(qs))
             err = [[arb(0) for _ in qs] for _ in nlist]
@@ -168,8 +172,10 @@ def compute(p, requested, count, K, N, nquad, bits, report=True, checkpoint=None
             for t, q in active:
                 nidx, qidx = nlist.index(t - m), qs.index(q)
                 z = table[nidx, qidx] + radius(err[nidx][qidx] + proj[nidx][qidx])
-                assert z.imag.contains(0), (t, p, q, z)
-                out[t, p, q] = acb(z.real)
+                if not complex_fibre:
+                    assert z.imag.contains(0), (t, p, q, z)
+                    z = acb(z.real)
+                out[t, p, q] = z
             if checkpoint is not None:
                 with checkpoint.open("a") as f:
                     for t, q in active:
@@ -195,9 +201,12 @@ def compute(p, requested, count, K, N, nquad, bits, report=True, checkpoint=None
 
 
 def _job(item):
-    *args, checkpoint = item
-    result = compute(*args, checkpoint=checkpoint)
-    return [(k, serialize([[v]])[0][0], float(v.real.rad())) for k, v in result.items()]
+    *args, checkpoint, complex_fibre = item
+    result = compute(*args, checkpoint=checkpoint, complex_fibre=complex_fibre)
+    return [
+        (k, serialize([[v]])[0][0], float(v.real.rad().max(v.imag.rad())))
+        for k, v in result.items()
+    ]
 
 
 def main():
@@ -211,6 +220,7 @@ def main():
     parser.add_argument("--quadrature", type=int, default=112)
     parser.add_argument("--bits", type=int, default=256)
     parser.add_argument("--workers", type=int, default=5)
+    parser.add_argument("--complex-fibre", action="store_true")
     args = parser.parse_args()
     ctx.prec = args.bits
     shards = {p: args.seeds.with_name(args.seeds.name + f".p{p}") for p in range(5)}
@@ -220,13 +230,18 @@ def main():
     want = [
         (
             p,
-            [(t, q) for t, i, q in keys() if i == p and (t, p, q) not in existing],
+            [
+                (t, q)
+                for t, i, q in keys(symmetry=not args.complex_fibre)
+                if i == p and (t, p, q) not in existing
+            ],
             args.count,
             args.taylor,
             args.projection,
             args.quadrature,
             args.bits,
             shards[p],
+            args.complex_fibre,
         )
         for p in args.p
     ]
@@ -238,12 +253,13 @@ def main():
                 print("Seed", key, "radius", rad, flush=True)
             f.flush()
     if args.out:
-        A = gram_matrix(BRANCHES, F(1, 2), 5)
-        C = gram_matrix(BRANCHES, F(5, 6), 9)
+        branches = complex_coordinates() if args.complex_fibre else BRANCHES
+        A = gram_matrix(branches, F(1, 2), 5)
+        C = gram_matrix(branches, F(5, 6), 9)
         merged = read(args.seeds)
         for shard in shards.values():
             merged.update(read(shard))
-        K = reconstruct(merged, A, C)
+        K = reconstruct(merged, A, C, symmetry=not args.complex_fibre)
         if all(z is not None for z in K.ravel()):
             args.out.write_text(
                 json.dumps(

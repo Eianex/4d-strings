@@ -30,11 +30,13 @@ AXIAL = (11, 15)
 PICS = (*AXIAL, 3)
 
 
-def geometry(info, point):
+def geometry(info, point, branches=None):
     a, c, b, d = point
     z = [None] * 18
-    for j, i in enumerate(info["branch_indices"]):
-        z[i] = acb(rat(F(2 * j - 11, 20)))
+    if branches is None:
+        branches = [acb(rat(F(2 * j - 11, 20))) for j in range(12)]
+    for i, t in zip(info["branch_indices"], branches, strict=True):
+        z[i] = t
     for i, t in zip(
         info["ordinary_indices"],
         (c, a, d, b, acb(rat(F(-13, 10))), acb(rat(F(-8, 5)))),
@@ -108,7 +110,7 @@ def check_spectator_factor(opts, K, info):
     return True
 
 
-def profile_input(dat, info, masked):
+def profile_input(dat, info, masked, branches=None):
     _, legs, pp, G, roots = dat
     eps, co = opt_coeff(G)
     opts, C, K = factors(legs, pp, G, roots, PICS, eps, co[0])
@@ -140,7 +142,7 @@ def profile_input(dat, info, masked):
             lines.append(
                 " ".join(map(str, rr)) + " " + _encode(_decomp_exact(C[i, a])) + " " + str(bit)
             )
-    fixed = geometry(info, [acb(0)] * 4)
+    fixed = geometry(info, [acb(0)] * 4, branches)
     sample_pairs = []
     legacy = []
     for jj, kk in combinations(perm, 2):
@@ -163,10 +165,10 @@ def profile_input(dat, info, masked):
     return "\n".join(lines) + "\n", sample_pairs, legacy
 
 
-def evaluate(engine, points, *, masked, workers):
+def evaluate(engine, points, *, masked, workers, branches=None):
     dat, info = inputs()
-    header, pairs, _ = profile_input(dat, info, masked)
-    positions = [geometry(info, p) for p in points]
+    header, pairs, _ = profile_input(dat, info, masked, branches)
+    positions = [geometry(info, p, branches) for p in points]
     print("Exact vertex profiles prepared", flush=True)
     t = perf_counter()
     blocks = [

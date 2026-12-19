@@ -158,7 +158,7 @@ def spectator_stabilizers(saved, right, mom, shift, Rlight, Hlight):
 
     # isort: split
     from strings4d.front_a3 import Z6II_V
-
+    # isort: split
     from strings4d.leech import short_vectors_exact
 
     sing, _, fam = spectrum(saved, right, mom)

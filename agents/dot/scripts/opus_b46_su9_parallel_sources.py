@@ -17,6 +17,7 @@ from opus_b46_su9_w5_screens import helper
 # isort: split
 from strings4d.front_a3 import Z6II_V
 
+# isort: split
 from strings4d.leech import short_vectors_exact
 
 

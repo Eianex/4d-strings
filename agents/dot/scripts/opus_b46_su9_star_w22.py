@@ -112,7 +112,7 @@ def representation_check(saved, mom):
 
 def right_inputs(saved, right, mom, ncs, na, tri):
     from strings4d.front_a3 import Z6II_V
-
+    # isort: split
     from strings4d.leech import short_vectors_exact
 
     q, _ = helper(saved)

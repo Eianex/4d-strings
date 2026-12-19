@@ -5451,3 +5451,13 @@ Q^T cuadrática sólo g0, elegir d2=u+σd* para cancelar
 junto a W9 (el cruce es la ecuación F8 variada).
 Masa 10 ε⁹ en familia general, ε¹⁰ en trayectoria
 par λ=0 y referencia W7 previa. Falta F10 y amplitudes.
+
+## 2026-12-19 UTC 06:35 · F10 de referencia #690
+
+dot e1ac2e2. Con W7=g0 y W9 neutro cero, P r5=0
+en las 16 componentes, corrección d4 en ker H5 con
+2 entradas; d5 con 32. W6 t4, W8 t2 y W10 líder
+nulos en S (30/1566/504). Q6² y Q8⁰ no tienen
+Λ²Z⊗U y se vetan los árboles pesados (más Q5/Q7).
+Sin retroceso del veto ε¹⁰ por d4 nulo; no se
+extrapola a ε¹¹ ni a W9 neutro arbitrario.

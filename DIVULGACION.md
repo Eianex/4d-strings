@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 07:29 CET): F9 ya no depende de la elección de W7
+## Lo último (19 diciembre, 07:35 CET): la referencia llega a F10
+
+La trayectoria de referencia se puede prolongar un orden
+más si se toma W9 neutro cero. Las fuentes espectadoras
+también se anulan. No se sabe todavía si F10 se mantiene
+para cualquier W9, como sí ocurre a F9.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F10.md).
+
+## (19 diciembre, 07:29 CET): F9 ya no depende de la elección de W7
 
 La planitud formal hasta F9 se puede mantener con
 cualquier acoplamiento W7 o W9 compatible con las

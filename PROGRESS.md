@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella desigual: F10 de referencia (W9 neutro cero)
+
+**19 diciembre UTC, 06:35.** La referencia con W7=g0 y W9
+neutro cero se prolonga a F10. La nueva fuente cae en Im J:
+se ajusta d4 en ker H5 y se resuelven las 72 F mediante d5.
+En S pasan 30 cuartos jets W6, 1566 segundos jets W8 y
+504 repartos W10 líderes. También Q6 y Q8 se vetan en las
+proyecciones de los árboles pesados. Se mantiene el veto de
+masa a ε¹⁰. No se generaliza F10 a W9 neutro arbitrario.
+[Prueba y certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F10.md).
+
 ## SU9 estrella desigual: F9 con W7 y W9 compatibles arbitrarios
 
 **19 diciembre UTC, 06:29.** Se elimina la condición

@@ -15822,3 +15822,15 @@ depends_on = ["R2309", "R2324", "R2330", "R2331"]
 claim_issue = 680
 assumptions = ["Enhanced lattice coordinates of R2330, simultaneous reflection and the specific mixed direction of R2309", "No action on external vertex phases inferred from this lattice involution"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_enhanced_exchange", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2333"
+title = "Hurwitz reversal and enhanced reflection invert the cycle class on every closed diagonal lift, with a conditional commuting-phase test"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2330", "R2331", "R2332"]
+claim_issue = 682
+assumptions = ["Additive closure and enhanced coordinates of R2330, Hurwitz reversal 12-23-12 followed by the simultaneous Weyl exchange", "Phase test assumes one invariant covector and a monomial involution on the same three blocks. Physical commutation and cocycles remain open"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_period.py::test_cycle_inversion_lifts", "notes/tri-cycle-period.md"]

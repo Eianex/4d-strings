@@ -17,6 +17,13 @@ del Modelo Estándar y una fuerza oculta. La compensación se ha comprobado
 hasta grado cuatro. Quedan 37 fuentes posibles de grado cinco. Pasar los
 filtros de selección no determina sus coeficientes.
 
+**Avance de quinto grado.** De las 37 fuentes, diez son pesadas y 27
+ligeras. En la rama estudiada, el [límite de rango](agents/dot/OPUS-B46-SU9-W5-REGLA-R.md)
+deja al menos cuatro pares de tripletes y cuatro de dobletes sin masa a
+ese orden. La [suma de las dos ordenaciones](agents/dot/OPUS-B46-SU9-MONOIDE-PERIODO.md)
+elimina la dependencia de las posiciones auxiliares. La exclusión de este
+vacío aún depende del pegado del bloque izquierdo.
+
 **La permutación de tres bloques.** La [cuenta formal de R5020](lean/FourDStrings/A29Arithmetic.lean)
 usa como entrada el espectro de R2245. Las nueve parejas adicionales
 coinciden con el [recuento de R2320](notes/tri-cycle-bridge.md). Tres
@@ -25,7 +32,7 @@ directamente el espectro de R5012. **Comprobado por código.** En el
 [modelo efectivo](notes/tri-cycle-higgs.md) hay soluciones con un doblete
 ligero y mezcla libre. La [rotación de las tres hojas](notes/tri-cycle-period.md)
 deja tres perfiles bajo las hipótesis de R2331. La reflexión de R2332
-no decide cuál realiza la cuerda. Falta derivar las fases de los operadores.
+no decide cuál realiza la cuerda. R2333 invierte las clases de ciclo. Falta derivar las fases de los operadores.
 
 **Qué conecta a las líneas.** El [resultado de cuatro planos](notes/opus-b-democracy.md)
 clasifica el pegado de los planos bajo hipótesis concretas. El recuento
@@ -35,7 +42,7 @@ La [línea matemática](math/absolute-shtuka.md) incluye herramientas y
 Su preferencia por una familia pesada es un argumento condicionado.
 No se ha trasladado esa fase a las dos construcciones anteriores.
 
-**Prioridades.** Evaluar las 37 fuentes en la primera construcción y
+**Prioridades.** Comprobar el pegado de quinto grado en la primera construcción y
 transportar las fases al invertir el ciclo en la segunda. En ambas hay que
 determinar qué estados quedan ligeros antes de identificar tres familias
 observables. Los recuentos se refieren a modelos distintos y no se suman.

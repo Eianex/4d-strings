@@ -27,7 +27,10 @@ Al permitir que otros campos adquieran un valor en el vacío, quedan las
 fuerzas del Modelo Estándar y una fuerza oculta. **Comprobado hasta el
 cuarto orden.** El cálculo se organiza por el número de campos que
 intervienen juntos. Al pasar de cuatro a cinco aparecen 37 formas de
-alterar el equilibrio. Aún no sabemos cuáles contribuyen ni si se cancelan.
+alterar el equilibrio. El cálculo de quinto orden ya impone un límite.
+Incluso si el equilibrio se conserva, quedan al menos cuatro parejas de
+tripletes y cuatro de dobletes sin masa en esta solución y a este orden.
+Pueden intervenir interacciones de orden superior.
 
 **3. En el otro camino la incógnita es una interferencia**
 
@@ -46,7 +49,7 @@ que decirnos qué fases aparecen.
 
 **4. Qué tenemos que comprobar ahora**
 
-El primer camino nos pide calcular las interacciones de cinco campos.
+El primer camino nos pide comprobar cómo se combinan las dos partes de la cuerda en las interacciones de cinco campos.
 El segundo nos pide seguir la fase de una onda al recorrer un ciclo en
 sentido contrario. La pregunta física es la misma. ¿Qué partículas
 seguirían siendo ligeras y con qué fuerzas interactuarían?

@@ -246,3 +246,69 @@ tiene norma cuadrada 67/2. Juntas recuperan 38. Por tanto el intercambio
 es una simetría de los datos de red en el punto ampliado y mueve la
 dirección concreta de la perturbación. No permite imponer por sí solo
 que las dos fases externas sean iguales.
+
+## R2333 · La inversión sobre los levantamientos enteros
+
+**Álgebra exacta en la fibra de R2330.** R2332 intercambiaba las cargas
+sin desplazar los puntos de inserción. Ahora trenzamos también las tres
+patas torcidas. El resultado invierte la clase de ciclo. El cálculo
+distingue esta permutación de las fases de los operadores.
+
+Escribamos R para la rotación de hojas de R2330 y W para la reflexión
+de R2332. Los tres giros son $r=R^2$, con inverso R. En la convención
+de filas el producto de dos levantamientos es
+$(x,r)(y,r)=(x+yr,r^2)$. El intercambio de Hurwitz que conserva el
+producto lleva las dos traslaciones a $y,y+(x-y)R$. Aplicamos los
+intercambios de posiciones 12, 23 y 12 y después W. La acción es
+
+$$
+(x,y,z)\longmapsto
+\left(z,\ z+(y-z)R,\ z+(y-z)R+(x-y)R^2\right)W .
+$$
+
+La posición central lleva la pata 61. Los extremos llevan 101 y 105.
+Los desplazamientos fijos de los extremos son iguales y los fijos de la
+pata central siguen en su posición. Podemos calcular con las traslaciones
+enteras sin sumar esos desplazamientos. Tomamos para 49 su promedio
+bajo R, que en este caso es entero, y absorbemos la diferencia en x.
+
+Para cada una de las tres etiquetas derechas verificamos que el giro
+compuesto restaura las cargas y el cierre y que su cuadrado es la
+identidad. Se comprueba un origen y una base de variaciones de la fibra.
+En efecto, si K es el núcleo de R2330, toda variación cerrada se escribe
+
+$$
+(t,-tR,0)+(0,s,-sR),\qquad t,s\in K .
+$$
+
+La primera y la última coordenadas determinan t y s, y el cierre fija
+la central. Las diferencias entre patas tienen la cuarta clase cero.
+Por tanto sus tres clases orientadas son iguales y R actúa trivialmente
+sobre ellas. W tampoco cambia las clases. La diferencia entre los nuevos
+extremos es así congruente a $z-x$, como se comprueba sobre la fibra
+completa. Esto demuestra la inversión de la etiqueta, sin calcular aún
+la fase de transporte del estado.
+
+### Una condición que distingue los tres perfiles
+
+**Resultado condicionado al espacio de tres bloques de R2331.** Supongamos
+que la inversión actúa ahí mediante una permutación con fases. Tras
+normalizar la clase cero, una involución así envía el estado de clase uno
+al de clase dos con fase λ y el de clase dos al de clase uno con la inversa.
+Para conservar la fila externa $(1,b,c)$ debe cumplirse $λ=b/c$. Los tres
+perfiles de R2331 requieren respectivamente 1, ω y su conjugada. Por tanto
+la inversión entera por sí sola permite los tres.
+
+Si además la inversión y el giro de las hojas conmutan sobre estos mismos
+bloques, solo queda la primera opción. El giro tiene una única dirección
+propia de multiplicidad uno, m. Una inversión que conmuta debe preservar
+esa dirección, y la primera componente fija la escala. Como las otras dos
+componentes de m coinciden y no se anulan, esto exige λ igual a uno.
+Incluso la conmutación salvo fase bastaría, pues multiplicar el giro por
+una fase debe conservar su único valor propio de multiplicidad dos.
+
+Esta última condición **no está demostrada para la cuerda**. El trenzado
+puede transportar los estados externos a otro espacio de bloques, o
+introducir una fase dependiente del momento y no solo de la clase. Lo que
+queda por medir es el conmutador de los dos transportes en los operadores,
+manteniendo los cociclos y la elección de hoja.

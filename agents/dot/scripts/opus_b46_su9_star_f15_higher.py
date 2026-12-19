@@ -124,24 +124,37 @@ def graded_pool(S, m):
 
     # A-polynomial blocks divide by m(A); assigning one defect to either
     # m(A) or (A+B) A^j spans every word through the chosen total defect order.
-    pool = [[S.I, S.A, a2]]
-    for _ in range(1, S.n + 1):
-        prev = pool[-1]
-        pool.append(
-            [S.mm(a, g) for a in prev] + [S.mm(S.mm(a, h), b) for a, b in product(prev, pool[0])]
-        )
+    base = [S.I, S.A, a2]
     q = sp.Symbol("q")
     p = sum(K.to_sympy(c) * q ** k[0] for k, c in m.items())
     E = MonogenicFiniteExtension(sp.Poly(p, q, domain=K))
 
+    @cache
     def encode(v):
         return sum((E.convert(c, K) * E.generator ** k[0] for k, c in v.rem(m).items()), E.zero)
 
+    def select(words):
+        xx = [[encode(v) for j in range(S.n + 1) for r in W for v in coeff(S, r, j)] for W in words]
+        M = DomainMatrix(xx, (len(xx), len(xx[0])), E).to_dense()
+        return M.transpose().rref()[1]
+
+    # Operations W -> W g and W -> W h A^k are linear on the full
+    # truncated ring over E; a per-grade spanning set can be pruned
+    # before extending it without losing any term in the next grade.
+    pool = [base]
+    for _ in range(1, S.n + 1):
+        prev = pool[-1]
+        cand = [S.mm(a, g) for a in prev]
+        for a in prev:
+            ah = S.mm(a, h)
+            cand.extend(S.mm(ah, b) for b in base)
+        pool.append([cand[k] for k in select(cand)] if cand else [])
+
     flat = [(i, W) for i in range(S.n, -1, -1) for W in pool[i]]
-    xx = [[encode(v) for j in range(S.n + 1) for r in W for v in coeff(S, r, j)] for _, W in flat]
-    M = DomainMatrix(xx, (len(xx), len(xx[0])), E).to_dense()
-    _, sel = M.transpose().rref()
-    P = [[flat[k][1] for k in sel if flat[k][0] == i] for i in range(S.n + 1)]
+    P = [[] for _ in pool]
+    for k in select([w for _, w in flat]):
+        i, w = flat[k]
+        P[i].append(w)
     print("Filtered word ranks", list(map(len, P)), flush=True)
     return P
 
@@ -150,6 +163,55 @@ def word_assignments(F):
     for k in product(range(len(F)), repeat=3):
         if sum(k) < len(F):
             yield from product(*(F[i] for i in k))
+
+
+def structural_long(data, R, ds, m, order=17):
+    """Check all direct words via U invariance and two-slot Z antisymmetry.
+
+    Words preserve U and act as scalars on H/U. To survive quotienting
+    Lambda³H by Lambda²U wedge H, a contraction must place two of its
+    inputs in Z, and pair them alternately. The remaining input is
+    unrestricted (including a Z vector that a word maps into U).
+    """
+    A, B, fs = data[:3]
+    H, L = exterior_frame(A)
+    n = order - 12
+    T = reducer(R, m)(A, B, fs, ds[:n], n, parameters=R)
+    h, hi = T.mat(H), T.mat(H.inv())
+
+    def iszero(v):
+        return not any(x.rem(m) for x in v.values())
+
+    for M in (T.A, T.B):
+        M = T.mm(T.mm(hi, M), h)
+        assert all(iszero(M[i][j]) for i, j in product((2, 3), (0, 1)))
+        assert all(iszero(v) for v in (M[2][3], M[3][2], M[2][2] - M[3][3]))
+    for C in (T.C, T.Cs):
+        assert all(iszero(v) for v in T.mm([C], T.mat(L[:, :2]))[0])
+
+    f = [T.mv(hi, v) for v in T.fs]
+    for i, t0 in [(0, None), *FIBRES.items()]:
+        if t0 is None:
+            ts = orders()
+        else:
+            mono = i in (2, 5, 8)
+            ts = spectator_triads(i, t0)
+            if not mono:
+                ts = [*ts, *[(t[1], t[0], t[2]) for t in ts]]
+        for k, u in product(range(3), range(4)):
+            i0, j = [a for a in range(3) if a != k]
+            x = sum(
+                (
+                    T.mul(
+                        f[t[k]][u],
+                        T.mul(f[t[i0]][2], f[t[j]][3]) - T.mul(f[t[i0]][3], f[t[j]][2]),
+                    )
+                    for t in ts
+                ),
+                T.R.zero,
+            )
+            assert iszero(x), (i, k, u)
+        print(f"F{order} structural all-word direct fibre", i, "passed", flush=True)
 
 
 def long_direct(data, R, ds, m, order=15):

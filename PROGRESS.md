@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: dos testigos F17 en el lift factorizado
+
+**19 diciembre UTC.** Abrir d7 anula las 30 filas W6
+hasta t¹¹ en ambas raíces y repara el neutro hasta
+t¹². Pasan las nueve fibras cortas, las palabras
+largas por una prueba de dos ranuras alternantes y
+los mapas internos por 11800 asignaciones.
+Las fuentes espectadoras de doce F no reaparecen
+hasta después de F19 en el inventario estudiado.
+[Certificado F17](agents/dot/OPUS-B46-SU9-ESTRELLA-F17-D7.md).
+
 ## SU9 estrella: separar el contacto W17 de los árboles de doce F
 
 **19 diciembre UTC.** En las tres U, el contacto directo

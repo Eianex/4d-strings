@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC 14:49 · B46 SU9, dos testigos F17
+
+Punto de partida d493d51 y cribados 6790c0b/8ba0b13.
+Se abre d7 en columnas 1,2,7,9; W6 pasa hasta t¹¹,
+neutro hasta t¹², cortos las nueve fibras.
+Prueba estructural de directos largos a t⁵:
+U invariante, H/U escalar, 120 tensores alternantes
+nulos. Mapas largos y terminales pasan 11800
+asignaciones; doce F resuelto bajo el lift
+factorizado. Sigue F18, d8 y tres F.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F17-D7.md).
+
 ## 2026-12-19 UTC 14:07 · B46 SU9, doce F y umbral W17
 
 main d21cc47; dev ed1d7d3; dot d493d51; Opus-high

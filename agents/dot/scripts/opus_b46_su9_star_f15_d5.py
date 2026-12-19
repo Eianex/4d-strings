@@ -11,11 +11,13 @@ from opus_b46_su9_star_f14_conic import chart, conic, quotient_lift, ring_for, w
 from opus_b46_su9_star_quadratic import dm
 
 
-def d2_response():
+def d2_response(calibration=None, columns=None):
     """Compute the translation-invariant W6 response on the whole affine d2 chart."""
-    data, args, W9, ref = point()
+    data, args, W9, ref = point() if calibration is None else calibration
     Q, J = args[-2:]
     N = simp(Q * dm(J).nullspace().to_Matrix().T)
+    if columns is not None:
+        N = N[:, list(columns)]
     R, *p = ring_for("u", N.cols)
     ds = [
         [R(K.from_sympy(a)) for a in ref[0]],
@@ -80,9 +82,9 @@ def verify_w6(data, R, jets, mod, last=9):
         assert not any(v.rem(mod) for v in coeff(S, w, k)), k
 
 
-def from_fixture(path, *, order=15):
+def from_fixture(path, *, order=15, calibration=None):
     """Regenerate the two-root witness from d2 and the compact free-jet coordinates."""
-    data, args, W9, ref = point()
+    data, args, W9, ref = point() if calibration is None else calibration
     payload = json.loads(path.read_text())
     R, _ = ring("q", K)
 

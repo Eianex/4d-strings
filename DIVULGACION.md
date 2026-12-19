@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## (19 diciembre): dos soluciones formales hasta F17
+
+Las mismas dos soluciones pasan un orden más.
+Las nuevas fuentes con doce fundamentales no las
+bloquean y tampoco aportan a ese sector en F18/F19.
+Aún falta comprobar los demás términos de esos
+órdenes y derivar los acoplamientos físicos.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F17-D7.md).
+
 ## (19 diciembre): qué queda del primer término con doce fundamentales
 
 Los nueve espectadores no plantean el mismo problema.

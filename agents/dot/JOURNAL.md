@@ -5058,3 +5058,40 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
 - Reproducción completa del espectro con 54 trazas, 612 estados,
   4 nuevos scripts exactos y toda la batería específica pasada.
   Ruff de los tocados, inmutables y diff check. No CI completa local.
+
+- Extensión 02:40 UTC del mismo despertar, [F6 y reflexiones](OPUS-B46-SU9-F6-REFLEXIONES.md):
+  21 fibras de F³ de nueve espectadores R2=0: las 42
+  elecciones SCF³ W5 fallan sector globalmente, 42 W6
+  de 84 pasan momento y PCO local. X pesado O(ε³), W4 con
+  S sólo posible X C S²; correcciones o(ε) preservando
+  SU3 oculto no pueden cancelar F_S de W6 O(ε⁵). S15
+  (0,1,6) y S18 (0,3,5) exigen Δa+ωΔb=0 y Δa+Δb=0.
+  No prueba coeficientes físicos no nulos.
+- R01,R35 exactas integrales, conservan hθ,hk modΓ,
+  permutan nueve F, fijan S15/F6 y S18/F0 respectivamente,
+  orden2 y producto orden3. Lift de signos red rango50/56
+  con E8,D4 fijos y J2 impar, fermión2 compensación.
+  Red toral Γ_T det1 rango12, extendida M índice12,
+  local Λ0=M*, Smith 1^8,2,2,2,18. Fijan todas 144
+  clases M/Λ0; diferencias F intercambiadas locales nulas
+  ortogonales. 2v para v=3h+k local con 2v·v=29; no
+  sirve cociclo bilineal alternante global de cargas M.
+  Argumento de asociador normalizado para δ local prueba
+  ε(p,q)=ε(q,p). Con lift físico estándar (condicional)
+  las fuentes W6 tienen perfiles antisimétricos; sólo
+  falta razón s/t entre géneros 1/2 y 2, además de gluing.
+- S3 libre transitivo en las seis TRI W5; suma toral de
+  adj/C t P_D clase orden2, s=−P_D, 2P_D D4 fijo.
+  Si intertwiners físicos realizan simetría, razón v/u
+  común en seis ternas. C_s=c C_t, B=c B₀, c²=u/v,
+  normas r₀²+r₃²=1+|c|² y |u₀|r₀³=|u₃|r₃³;
+  fase de terna para cancelación. Familia normal F5 para
+  toda razón común no nula. Control c=2ω, v/u=ω/4,
+  r₀=1,r₃=2, t0=8,t3=−1, 72 F exactas. F6 sigue como
+  cuello de botella independiente de reescala. Próximo
+  identificar intertwiners proyectados, amplitudes W6
+  géneros1/2 y correcciones de masas superiores.
+  Revisión de coordinación 02:40 UTC: Astra `81ccaa99` ya
+  integra R2334 (#684/#685), #130 confirma siguiente paso
+  cargas trasladadas. Nuestra simetría S3 es del distinto
+  modelo B46/SU9; sin duplicar A29. Dev/main/Opus sin cambios.

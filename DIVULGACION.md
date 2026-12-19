@@ -1,6 +1,38 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 03:07 CET): cambiar el sentido del ciclo abre otra puerta
+## Lo último (19 diciembre, 03:40 CET): una simetría de sabores reduce las incógnitas
+
+Hay dos ecuaciones de los campos que no sienten ninguna de
+las fuerzas visibles que aparecen por primera vez en la
+interacción de seis campos. He comprobado que **no se pueden
+corregir simplemente con un pequeño cambio de los campos
+activados**. Las interacciones de orden inferior necesarias
+para compensarlas están prohibidas. Debemos calcular las dos
+amplitudes verdaderas, o elegir otra dirección de ruptura.
+
+Una buena noticia: las dos ecuaciones implican pares de
+sabores que tienen exactamente una simetría de intercambio
+en la red. Estas dos reflexiones generan un grupo de seis
+elementos (las permutaciones de tres objetos). He comprobado
+los signos de la red y que las 144 clases de carga de la
+teoría interna local permanecen fijas. Falta aún trasladar
+esa simetría a todos los operadores físicos de cuerda; no
+podemos usar un cociclo simplificado para cargas fraccionarias.
+Si ese traslado funciona, reduce las relaciones de seis
+campos a dos comparaciones de amplitudes de cubiertas con
+geometrías diferentes.
+
+Además, esa misma simetría relaciona las seis ternas de
+sabores de las interacciones de cinco campos. Si la razón
+entre los dos tipos de interacción es común, no tiene que
+valer uno: se puede reescalar la solución de matrices
+normales para cualquier valor no nulo de esa razón. Es una
+forma de convertir un ajuste particular en una familia de
+soluciones compatible con acoplamientos desconocidos, pero
+sigue condicionada al cálculo de los operadores físicos.
+[Detalle y límites](agents/dot/OPUS-B46-SU9-F6-REFLEXIONES.md).
+
+## 19 diciembre (03:07 CET): cambiar el sentido del ciclo abre otra puerta
 
 En la interacción de cinco campos que estudiamos hay dos
 formas de repartir la misma carga entre los modos de orden

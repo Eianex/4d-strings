@@ -114,6 +114,40 @@ def masses(T, Q, target):
         )
 
 
+def arbitrary_ratio_control(T):
+    """Different physical normalizations can be absorbed in normal VEVs.
+
+    This checks the multilinear rescaling argument at a point with
+    c=2*omega, F moduli 1 and 2, t globals 8 and -1 on the two
+    active triangles. The full proof does not assume these values.
+    """
+    A, B, _, _ = normal_background(4)
+    F = fm(A[1:, 1:], B[1:, 1:], {f: j - 1 for f, j in ASS.items()}, parallel=True)
+    scales = {f: sp.S.One for f in range(9)}
+    for f in TRI[3]:
+        scales[f] = 2
+    for row in range(F.rows):
+        for col, (tri, _leg, _g) in enumerate(TERMS):
+            # F rows differentiate once in this flavor; the other
+            # rows retain all three fundamental insertions.
+            f = row // 4 if row < 36 else None
+            F[row, col] *= sp.prod(scales[j] for j in tri if j != f)
+    u = sp.Matrix([8, 2, 3, -1, 4, 5])
+    c = 2 * OM
+    v = u / c**2
+    # With B=c*B_base and Cs=c*Cs_base every effective s term
+    # acquires c^2. The substitution is invertible, so vanishing
+    # gradients in rescaled variables are equivalent.
+    coefficients = T * (u.col_join(c**2 * v))
+    assert not any((F * coefficients).applyfunc(sp.simplify))
+    assert sp.simplify(1 + c * sp.conjugate(c)) == 1 + 4
+    assert u[0] * scales[TRI[0][0]] ** 3 + u[3] * scales[TRI[3][0]] ** 3 == 0
+    print(
+        "unequal-normalization rescaling control: c=2*omega, s/t=omega/4, F norms 1,2", flush=True
+    )
+
+
 if __name__ == "__main__":
     args = certificate()
     masses(*args)
+    arbitrary_ratio_control(args[0])

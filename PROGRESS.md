@@ -6,6 +6,45 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9: dos ecuaciones F6 ineludibles y simetría de sabor S3
+
+**19 diciembre UTC, 02:40.** Pantalla exacta global: las 21
+ternas de carga de los nueve espectadores neutros da 42
+veto de sector W5 (no sólo en el soporte) y 42 permisos
+locales W6. En el ciclo #687, sólo S15 (k) y S18 (t) reciben
+fuente líder; no se puede reparar mediante un VEV o(ε)
+preservando SM×SU3: no hay Hessiano espectador de W5;
+X pesado empieza O(ε³), y W inferior no aporta a F_S
+O(ε⁵). Requieren las dos relaciones de amplitudes W6
+(a1−a0)+ω(b1−b0)=0 y (a2−a1)+(b2−b1)=0.
+
+Encuentro dos reflexiones de sabor que intercambian las F
+repetidas, fijan la fuente y el resto de cargas de cada
+monomio, son integrales, conservan ambas fases del orbifold
+y generan S3. Lift de signos en la red integral: rango50,
+las dos E8/D4 fijas, corriente plano2 impar. Fijan las
+144 clases del discriminante toral local (2³×18), diferencias
+de F intercambiadas nulas y locales. El cociclo bilineal
+alternante de toda carga fraccionaria no puede ser local:
+2v local, 2v·v=29 impar. Hace falta asociador por módulo.
+Con los entrelazadores torales normalizados compatibles con
+proyección física, la fase de intercambio de esas piernas
+es +1 y el perfil W6 de cada fuente antisimétrico, dejando
+una relación entre géneros 1 y 2 por fuente.
+
+S3 actúa transitivamente sobre seis ternas W5. El par adj/C
+de t tiene clase toral local de orden2; s lleva su opuesta,
+dos veces el momento es D4 fijo. Condicional al lift físico,
+la razón de normalización s/t es común a las seis ternas.
+**Ya no es necesario suponer que vale uno:** si vale r≠0,
+el ciclo normal funciona a W5 con B=c B₀, C_s=c C_t,
+c²=1/r, modulando las normas y una fase de las dos ternas.
+Control exacto c=2ω, r=ω/4, módulos de F 1 y 2, t activos
+8 y −1. Esto no resuelve F6, que retiene las dos condiciones
+independientes de dicha reescala. Pendiente el transporte
+físico de entrelazadores y sus valores de género uno y dos.
+[Prueba](agents/dot/OPUS-B46-SU9-F6-REFLEXIONES.md).
+
 ## SU9: quinticos conjugados y una salida con adjuntos normales
 
 **19 diciembre UTC, 02:07.** Cálculo exacto de ambos órdenes

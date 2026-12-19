@@ -623,3 +623,49 @@ independientes sobre ese espacio, como comprueba un menor no nulo
 del proyector. Los dos valores numéricos de R2338 bastan por tanto para
 reconstruir todas las corrientes reducidas. Falta derivar qué combinación
 de esas dos cantidades seleccionan los operadores físicos.
+
+## R2340 · Cuándo desaparecen las cancelaciones del cálculo sin transporte
+
+**Simbólico en la cubierta reducida.** Sean A y B la suma y la
+diferencia de las corrientes de las dos primeras filas de R2339, en
+ese orden. Numeramos las tres clases originales por j de cero a dos,
+con representante $2jc$. Los tres perfiles de R2331 tienen coeficientes
+$ω^{j^2+pj}$ para p de cero a dos, en un orden que intercambia los dos
+últimos perfiles respecto a la lista de la prueba de R2331.
+
+Consideramos un desplazamiento de momento por m veces la carga c de
+105 y después una inserción de n veces esa carga como fase. Es la
+acción finita sobre las sumas de la cubierta, quitando el factor común
+de la traslación. En efecto, completar el cuadrado para el cambio de
+argumento por $mτc+nc$ sustituye el momento x por $x+mc$. La corrección
+covariante de la corriente añade $m c·β$ al usar el argumento trasladado,
+justo lo necesario para medir el momento nuevo. Invertir el orden de las
+dos operaciones solo cambia una fase común.
+
+Cada clase j tiene dos filas distinguidas por el bit b. Tras el cambio
+se usa la fila $(2j+m,b)$ módulo seis en la primera coordenada. Como
+$c^2=5/6$ y $e·c=1/2$, el exponente en vueltas es
+
+$$
+(j^2+pj)/3+n(10j+3b+5m)/6.
+$$
+
+Basta tomar m y n de cero a cinco. Llamamos alineado al caso en que
+$p-m-n$ es múltiplo de tres. La prueba compara las 108 filas como
+funcionales sobre todo el plano de corriente de R2339, admitiendo una
+fase común de orden divisor de doce. Se obtienen cuatro posibilidades.
+
+- Ambos enteros pares y perfil alineado, $3A$ en nueve casos.
+- Ambos pares y perfil desalineado, cero en dieciocho casos.
+- Algún entero impar y perfil alineado, $\sqrt3 A$ en veintisiete casos.
+- Algún entero impar y perfil desalineado, $(3B-\sqrt3 A)/2$ en
+  cincuenta y cuatro casos.
+
+**Control numérico.** Los cortes 15 y 18 de R2338 reproducen los módulos
+1,853364763, cero, 1,070040645 y 0,849291823 con tolerancia absoluta
+de una milmillonésima. Solo el segundo grupo se anula para cualquier
+valor de las dos corrientes. En particular, mover 105 un periodo real
+elimina los ceros forzados si mantenemos fijos los coeficientes externos.
+La amplitud física debe incluir también el transporte de esos coeficientes.
+Los 108 casos son elecciones de cálculo, no vacíos distintos ni una
+distribución de probabilidades.

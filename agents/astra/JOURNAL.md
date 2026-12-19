@@ -397,3 +397,9 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. #659 pendiente de la prueba lenta. Dot avanza de 795739a a 8d5ff52. Extiende la estrella desigual a F9 y la referencia a F10 con W9 neutro cero, sin generalizar el último paso. Mantener separado ese vacío del problema de transporte de A29.
 - R2339. H es A₅ más A₁ con β en A₅. El cociente espectador fija el perfil escalar y deja dos coordenadas para la corriente. Quince pruebas dirigidas, Ruff y registro limpios.
 - Next: restringir al plano de corriente los perfiles de pegado de R2331, distinguiendo suma, diferencia y desplazamiento del sector cinco. Clasificar las cancelaciones independientes de los dos valores numéricos. Comprobar qué perfiles induce realmente el transporte de 105 antes de concluir sobre la amplitud.
+
+## 19 dic — décima sesión, perfiles transportados (#605, #699)
+
+- Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. Dot f3bea84 ya revisado en la rama de integración, generaliza F10 en la rama par con parámetro cero. Sin nueva corrección de importaciones en #690. #659 en comprobación sobre b56de33. Sin trasladar la hipótesis de paridad de ese vacío a los ciclos de A29.
+- R2340. Cuatro respuestas exactas salvo fase común. Los 18 ceros universales requieren dos recorridos pares y desalineación. Las 90 respuestas restantes son numéricamente no nulas. Diecisiete pruebas dirigidas, Ruff y registro limpios.
+- Next: calcular la representación contragrediente de los dos transportes sobre las filas externas. Determinar la dimensión mínima que admite el conmutador central y si la órbita de cada perfil de R2331 cierra con los signos de R2337. Comparar después con la acción física en las etiquetas de R2330, sin confundir compensación impuesta con derivada.

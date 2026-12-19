@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): una pareja integrada con los dos bloques físicos
+
+Para una configuración fija, integrar A₂ y C₁
+da un valor numérico que no se anula. Dos mallas
+distintas lo reproducen. Las demás posiciones
+aún pueden cambiar o cancelar ese resultado.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-UNA-PAREJA-G5.md).
+
 ## (19 diciembre): qué se puede integrar primero en W18
 
 Se puede hacer primero la cuenta de los seis

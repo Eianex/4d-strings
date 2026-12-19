@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: primera pareja W18 contraída con los bloques físicos
+
+**19 diciembre UTC.** En una fibra separada, se
+integran A₂ y C₁ usando el izquierdo exacto y el
+derecho reconstruido numéricamente. Dos mallas
+dan el mismo valor parcial no nulo a aproximadamente
+`1.4 × 10^-9` relativo. Quedan los otros ordinarios
+y la integral de ramas; no es W18 completo.
+[Contracción](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-UNA-PAREJA-G5.md).
+
 ## SU9 estrella: orden de integración y numerador izquierdo exacto
 
 **19 diciembre UTC.** Los 128 divisores marginales

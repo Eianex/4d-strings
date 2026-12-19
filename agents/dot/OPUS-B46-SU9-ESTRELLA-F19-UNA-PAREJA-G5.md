@@ -53,13 +53,54 @@ en norma de Frobenius. El primer valor corresponde
 al **polinomio derecho de prueba igual a uno**:
 Arb lo encierra en `[-529.8719886 ± 7.99e-8] + [± 3.84e-8] i`
 con la reducción de Hermite para cada fila del
-polinomio C. No es el correlador derecho físico. Éste debe
-reconstruirse antes de afirmar el valor de la
-integración parcial completa. La asamblea de la
+polinomio C. No es el correlador derecho físico; sirve de
+control independiente para obtener el funcional.
+
+## Primera contracción con los dos bloques físicos
+
+Se ha reconstruido numéricamente el derecho de esta
+misma pareja, en el primer marco de corrientes D4 y
+las pictures fijas $(11,15,3)$. A cada posición se
+suman las **3 110 400** asignaciones del PCO que
+conservan las cargas. Se retiran los factores A–C
+conocidos antes de interpolar. En las dos mallas
+independientes (7×11, 6×10) los modos por encima
+del bigrado $(≤4,≤8)$ quedan por debajo de
+$1.1\cdot10^{-13}$ de la escala de sus coeficientes,
+y los dos puntos fuera de malla se reproducen
+a $5.5\cdot10^{-12}$ relativo o mejor.
+Las matrices de coeficientes de las dos mallas
+discrepan a $4.6\cdot10^{-13}$ relativo.
+
+Al contraer con **el izquierdo exacto anterior**
+y la tabla sin corte de la pareja en esta curva,
+observamos, en esta normalización,
+
+    I(A₂,C₁ | demás piernas fijas) ≈ 0.000175586054 − 0.000420829538 i.
+
+Las dos reconstrucciones reproducen la integral
+a aproximadamente $1.4\cdot10^{-9}$ relativo;
+la suma de módulos de los términos es 0.425.
+El acuerdo es numérico, no un recinto conjunto
+para el bloque derecho. Es el primer valor aquí
+con las dos piernas integradas y **ambos bloques
+físicos**; aún faltan los otros ordinarios y
+las ramas. No determina el signo ni si la
+amplitud W18 total se anula.
+
+La asamblea de la
 amplitud admite [integrar después las
 ramas con un corte de base](OPUS-B46-SU9-ESTRELLA-F19-ORDEN-INTEGRACION-G5.md).
 
 ```sh
 PYTHONPATH="<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts" OPENBLAS_NUM_THREADS=1 \
   python agents/dot/scripts/opus_b46_su9_neutral_g5_left_pair.py --certify-constant
+```
+
+La prueba numérica compila el motor C++, usa la
+cinemática racional del pin y repite ambas mallas:
+
+```sh
+PYTHONPATH="<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts" OPENBLAS_NUM_THREADS=1 \
+  python agents/dot/scripts/opus_b46_su9_neutral_g5_right_pair.py
 ```

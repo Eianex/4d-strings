@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, contracción física parcial
+
+A₂–C₁ con ramas reales uniformes y los otros
+ordinarios fijos: derecho de 3 110 400 asignaciones
+reconstruido en mallas 7×11 y 6×10; controles fuera
+de malla. Izquierdo exacto y B sin corte: parcial
+aprox. 0.000175586054−0.000420829538 i.
+No certificado conjunto ni W18 integrado.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-UNA-PAREJA-G5.md).
+
 ## 2026-12-19 UTC · B46 SU9, orden de integración y pareja
 
 128 divisores marginales visibles en 64 divisores

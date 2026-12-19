@@ -9,9 +9,9 @@ bloque). #130/#605/#606/#690 revisados.
 Tres contactos U son O(t⁴) por Cartan en el testigo.
 Seis t/k, 210 etiquetas locales cada uno, son O(t³)
 con el lift S3 factorizado. Los 32 extremos Q5/Q6
-son O(t²) y alcanzan X(P) por la inversa cúbica a
-ese orden. Sólo queda un centro de una hoja a ese
-jet; 110 centros neutros y 135 por t/k pasan PCO.
+son O(t²) y **no** alcanzan X(P) por la inversa
+cúbica a ese orden con la estrella desigual. El
+cribado PCO de los centros no cambia.
 [Detalle](OPUS-B46-SU9-ESTRELLA-W17-DOCE-F.md).
 
 ## 2026-12-19 UTC 13:07 · B46 SU9, apertura exacta a F15/F16

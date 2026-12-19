@@ -6,8 +6,8 @@ Los nueve espectadores no plantean el mismo problema.
 Tres se descartan por el reparto de cargas. Los otros
 seis pasan las reglas locales, pero sus contribuciones
 se cancelan en los primeros órdenes al sumarlas con
-la simetría. Queda un árbol de un solo tipo en el
-siguiente umbral, aún sin amplitud física calculada.
+la simetría. También se descarta el árbol de una hoja en F19
+al usar la inversa de la estrella desigual.
 [Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-W17-DOCE-F.md).
 
 ## (19 diciembre): dos soluciones formales hasta F16

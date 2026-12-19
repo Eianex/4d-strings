@@ -104,8 +104,9 @@ def threshold_leaf_jets(data, R, ds, modulus=None):
     if modulus is not None:
         # A balanced nine-F hub can only source X(P); check the actual
         # component of the massive cubic inverse, not Q alone.
-        assert all(coeff(S, S.mv(S.Ai, v), 2)[0].rem(modulus) for v in vectors)
-        print("All 32 leaf rows can reach X(P) at order t²", flush=True)
+        rows = [i for i, v in enumerate(vectors) if coeff(S, S.mv(S.Ai, v), 2)[0].rem(modulus)]
+        assert not rows
+        print("No leaf reaches X(P) at order t² on the unequal star", flush=True)
 
 
 def witness_order(data, R, ds):
@@ -217,8 +218,9 @@ def local_screen(saved, right, mom, sing, fam):
         a2 = {v[:2] for v in sums(1, counts[1])}
         return target[:2] in a2 and target[2:] in pair(counts[0], counts[2])
 
-    def local_options(legs, counts, target):
-        options = sorted([opts(h, p) for _, h, p in legs], key=len)
+    def local_options(legs, counts, target, *, proof=False):
+        indexed = sorted(enumerate(opts(h, p) for _, h, p in legs), key=lambda x: len(x[1]))
+        options = [v for _, v in indexed]
         nn = len(options)
         avail = [
             tuple(sum(any(i == j for i, v in row) for row in options[k:]) for j in range(3))
@@ -242,7 +244,27 @@ def local_screen(saved, right, mom, sing, fam):
                         return True
             return n < nn - k and visit(k + 1, counts, target)
 
-        return visit(0, counts, target)
+        possible = visit(0, counts, target)
+        if not proof:
+            return possible
+        assert possible
+        proof_rows = []
+        for k, (leg, row) in enumerate(indexed):
+            if not any(counts):
+                break
+            for i, v in row:
+                if not counts[i]:
+                    continue
+                count = tuple(x - int(i == j) for j, x in enumerate(counts))
+                vec = tuple(x - y for x, y in zip(target, v, strict=True))
+                if visit(k + 1, count, vec):
+                    proof_rows.append((leg, i + 1, tuple(Fraction(x, L) for x in v)))
+                    counts, target = count, vec
+                    break
+            else:
+                assert visit(k + 1, counts, target)
+        assert not any(counts) and not any(target) and len(proof_rows) == nn - 3
+        return sorted(proof_rows)
 
     def count_cases(ns, extra, feasible):
         count = Counter()
@@ -277,6 +299,13 @@ def local_screen(saved, right, mom, sing, fam):
                     allowed.add((n, a, hc, target))
         return count, allowed
 
+    def genus(a, nf, extra):
+        branches = nf + sum((g[0] + 3 * g[1]) % 2 for g, _, _ in extra) + a
+        assert branches % 2 == 0
+        return branches // 2 - 1
+
+    assert all((g[0] + 3 * g[1]) % 2 == 1 for g, _, _ in fs)
+    assert [(g[0] + 3 * g[1]) % 2 for g, _, _ in Cs] == [1, 0]
     result = {}
     for i, ns in formal.items():
         feasible = i not in (2, 5, 8)
@@ -290,6 +319,9 @@ def local_screen(saved, right, mom, sing, fam):
             assert all((tuple(n[j] for j in perm), a) in orbit for n, a in orbit for perm in PERMS)
         if allowed:
             result[i] = min(allowed)
+            gen = Counter(genus(a, 12, [S[i]]) for _, a, _, _ in allowed)
+            assert gen == {6: 105, 7: 105}
+            print("W17 direct affine-cover genera", i, dict(gen), flush=True)
         print("W17 direct", i, dict(row), flush=True)
     print("first locally allowed W17 direct labels", result, flush=True)
 
@@ -317,21 +349,57 @@ def local_screen(saved, right, mom, sing, fam):
         nlocal = 110 if i == -1 else (135 if feasible else 0)
         assert row["distinct PCO at background"] == nlocal
         assert row["H"] == row["twist"] == (nlocal if feasible else 66)
+        if feasible:
+            extra = [X] if i == -1 else [X, S[i]]
+            if i == -1:
+                n, a, hc, vec = min(allowed)
+                legs = [
+                    X,
+                    *[v for k, v in enumerate(fs) for _ in range(n[k])],
+                    *([Cs[0]] * a + [Cs[1]] * (4 - a)),
+                ]
+                cert = local_options(legs, hc, vec, proof=True)
+                print("Neutral W14 example PCO, (leg index, plane, root):", cert, flush=True)
+            gen = Counter(genus(a, 9, extra) for _, a, _, _ in allowed)
+            assert gen == ({4: 55, 5: 55} if i == -1 else {4: 45, 5: 45, 6: 45})
+            print("one-leaf hub affine-cover genera", i, dict(gen), flush=True)
         print(
             "one-leaf hub", i, dict(row), "example", min(allowed) if allowed else None, flush=True
         )
     return result
 
 
+def next_leaf_background(data, R):
+    """At effective degree 19 a single upgraded leaf is the only new case."""
+    from opus_b46_su9_star_f9 import spectator_triads
+    from opus_b46_su9_star_f10_d2 import coeff
+    from opus_b46_su9_star_f12_channels import Series, dressed_wedge, orders, sumw
+
+    T = Series(*data[:3], [], 0, parameters=R)
+    # A=-B, minimal polynomial A^3+28A^2-14A=0.
+    A, B = data[:2]
+    assert B == -A and not any(A**3 + 28 * A**2 - 14 * A)
+    labels = [orders()]
+    for i, t0 in FIBRES.items():
+        mono = i in (2, 5, 8)
+        ts = spectator_triads(i, t0)
+        labels.append(ts if mono else [*ts, *[(t[1], t[0], t[2]) for t in ts]])
+    for ts, powers in product(labels, product(range(3), repeat=3)):
+        words = tuple((0,) * k for k in powers)
+        v = sumw([dressed_wedge(T, t, words) for t in ts])
+        assert not coeff(T, [T.dot(T.Ai[0], v)], 0)[0], (ts, powers)
+    print("All 270 upgraded-leaf background probes vanish on X(P)", flush=True)
+
+
 def check_fixture_leaves():
     import json
     from pathlib import Path
 
-    from opus_b46_su9_star_all_flavors import background
+    from opus_b46_su9_star_asymmetric import bg
     from opus_b46_su9_star_f10_d2 import K, ring
     from opus_b46_su9_star_quadratic import explicit_witness
 
-    A, B, _, fs = background(4)
+    A, B, _, fs = bg(4)
     data = A[1:, 1:], B[1:, 1:], [f[1:, :] for f in fs]
     file = Path(__file__).resolve().parents[1] / "data" / "opus_b46_su9_f14_seed.json"
     payload = json.loads(file.read_text())
@@ -345,6 +413,7 @@ def check_fixture_leaves():
     ds = [[R(K.from_sympy(x)) for x in explicit_witness()], [decode(x) for x in payload["d2"]]]
     threshold_leaf_jets(data, R, ds, decode(payload["modulus"]))
     witness_order(data, R, ds)
+    next_leaf_background(data, R)
 
 
 if __name__ == "__main__":

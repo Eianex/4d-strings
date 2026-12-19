@@ -16,6 +16,15 @@ operadores físicos usan ese recubrimiento. Hay además un
 canal que puede corresponder al intercambio de una partícula
 sin masa, que habrá que separar de la interacción genuina.
 [Detalle](agents/dot/OPUS-B46-SU9-W6-CUBIERTA-G2.md).
+He completado además el cálculo de las tres inserciones
+necesarias del lado derecho de la cuerda. Todas sus
+singularidades artificiales desaparecen al sumar las
+imágenes. Las dos fuentes tienen exactamente la misma
+función de las posiciones de los vértices, aunque sus
+sectores sean distintos. Esto reduce la comparación a
+dos integrales de las superficies de una y dos asas,
+y las constantes de normalización que aún hay que fijar.
+[Detalle](agents/dot/OPUS-B46-SU9-W6-DERECHA.md).
 
 ## 19 diciembre (03:40 CET): una simetría de sabores reduce las incógnitas
 

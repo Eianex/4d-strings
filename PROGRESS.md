@@ -27,6 +27,23 @@ no extender sin más la convergencia W5. Próximo:
 comparar normalizaciones y suma de imágenes W6.
 [Prueba](agents/dot/OPUS-B46-SU9-W6-CUBIERTA-G2.md).
 
+**Extensión 02:56 UTC:** cálculo completo derecho de los
+W6 fuente. 12 tríos ordenados de raíces PCO (6 sin
+orden de las dos de plano3), signos por conmutadores
+anidados, suma de los tres lugares de plano1. Ocho
+bloques exactos: división polinómica elimina todos los
+polos y posiciones PCO. Reordenando las dos F repetidas,
+S15/S18 y s/t tienen el MISMO Gram y polinomio residual
+x+a, salvo constantes. La izquierda espectadora tiene
+idéntico Gram, las semillas E8 coinciden y la etiqueta
+afín de una F cambia 6 (6V pertenece a 2E8).
+Condicional a la cubierta estándar, basta calcular dos
+integrales maestras (género1 y género2) para comparar
+los cuatro acoplamientos, más constantes externas de
+cada sector y sustracción de intercambio. No deducimos
+igualdad de amplitudes de la igualdad de las funciones.
+[Prueba](agents/dot/OPUS-B46-SU9-W6-DERECHA.md).
+
 ## SU9: dos ecuaciones F6 ineludibles y simetría de sabor S3
 
 **19 diciembre UTC, 02:40.** Pantalla exacta global: las 21

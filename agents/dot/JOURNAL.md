@@ -5108,3 +5108,22 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   OPE estándar); otros trece pares por fuente h>1. No
   inferir convergencia W6 ni amplitud integrada; resolver
   intercambios reducibles y gluing. Tests específicos pasaron.
+
+- Extensión 02:56 UTC: [W6 derecho completo](OPUS-B46-SU9-W6-DERECHA.md).
+  Ambos S: doce tríos de raíces (6 no ordenados), patrones
+  (−1,−1,0)×6 y (±1,∓1,−2)×3 cada uno. Coeficientes
+  vía conmutador anidado [[J1α,J3β],J3γ], si αβ=+1
+  intercambiar βγ (producto par). PCO planos1,3,3.
+  Tres posiciones plano1, ambos órdenes plano3; división
+  exacta en Q(√−3)[y,z,u,x,a,b] cancela denominador
+  (y−z)^2(y−u)^2(z−u)^2. Ocho bloques no nulos, todos
+  polinomio x+a up to scalar al ordenar F repetidas x,a,
+  otra infinito. Gram externo idéntico s/t y S15/S18.
+  Gram espectador L igual, semillas E8 iguales, etiqueta
+  F_c=7 o1 cambia 6V∈2E8. Dependencia moduli estandarizada
+  a dos integrales maestras condicionales, género1 y2;
+  constantes y fase externas pueden cambiar por sector,
+  no se asegura cancelación F6. Próximo extraer amplitudes
+  físicas con sustracción de B+C/A+C y transporte de
+  intertwiners, no repetir pantalla derecha. Todos los
+  checks específicos, Ruff e inmutables verificados.

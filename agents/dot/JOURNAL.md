@@ -5127,3 +5127,44 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   físicas con sustracción de B+C/A+C y transporte de
   intertwiners, no repetir pantalla derecha. Todos los
   checks específicos, Ruff e inmutables verificados.
+
+### 2026-12-19 03:07 UTC · estrella de nueve F, W6 cero robusto, W9 ventana 10
+
+- Sync main 1ddcafb6/dev 1b08d524/Opus-high 8a7f6b8/Opus-b
+  050a6360/Astra 81ccaa99/externa 4743e73f R2335 #688/#689/
+  integración a20f20b4/dot 2db90009. #130,605,606,687 revisados.
+  Sin merges. No duplico A29. Rebuild 612 estados y 54 trazas.
+- [Estrella](OPUS-B46-SU9-ESTRELLA-NUEVE.md): dos ternas
+  alineadas con razón conjugada común, las 12 parejas disjuntas
+  exigen las seis aristas dirigidas cero para W6 robusta;
+  combinado con normalidad y K una entrada no conecta.
+- Todos 9 F active agrupados por p_A2: (0,2,8), (1,3,7),
+  (4,5,6) posiciones567. A oculto P diag0, K−28,
+  estrella 1 hacia/desde K; B=−A, visible diag(4,4,4,8,8).
+  A3 rango84, D exacto con F²=2/3 y C_s=C_t triple567,
+  F3 y W4, grupo SM×SU3. F5 rank5/kernel1 t,s globales
+  (-1,-1,-1,-1,1,1) equivale igual en orden clases.
+  S3 fase producto filas/columnas condicional a lift físico:
+  todas 3 parejas intercambiadas por cada R tienen δ local
+  nulo ortogonal; 9 cargas+3 pares adj/C/PCO suman0. Fases F
+  se ajustan si producto filas/columnas igual, incidencia
+  primitiva (menor1). Arbitrario cociente común r≠0 vía
+  c²=1/r, B=cB0, Cs=cCt, F²=(1+|c|²)/3.
+- W6 individualmente cero 42 polinomios: 21 ternas S son
+  3 monocromáticas,18 distintas sin diagonal A/B; no depende
+  de valores de amplitudes W6. Raw screen 36 local (6 S),
+  6 X veto de momento. F6 ligero posible sin elegir constantes.
+  F5 y simetría lift siguen condicionales. No vacío físico.
+- H5 rank5/10 (ambas componentes), 5 pares extra. W7 raw
+  C-C 36/4 aristas pero C_s,C_t proporcionales en TODO bloque
+  efectivo C con A/B fijos: C⁴F³ invariantes (3,0,0,0)
+  y (2,1,0,0) cuña idéntica cero, (1,1,1,0) Hessiano
+  10 C+ sin contracción, dos 2-formas de P se anulan.
+  4608 tests. W7 heavy correction lineal C, no cambia.
+  W8 ligero sin S veto sector. W9 C4F3 adj² contracción
+  de dos C decoradas no cero ±20/±16/±12 en 9 ejemplos,
+  15 multisets PCO en todos, 15 locales. No amplitud física.
+- Próximo: F7 del nuevo soporte, Hessianos superiores y
+  pruebas de intertwiners físicos; no hace falta el W6
+  de dos ternas para el candidato estrella. Tests dirigidos,
+  Ruff e inmutables verificados. No CI completa local.

@@ -6,6 +6,50 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9: nueve sabores y una estrella que evita las fuentes W6
+
+**19 diciembre UTC, 03:07.** Cambio de soporte para no depender
+de las dos cancelaciones sexticas del ciclo anterior. Los 12
+pares ordenados de ternas disjuntas alineadas por clase
+requieren evitar las seis aristas interiores para que cada
+fuente W6 sea cero; con adjuntos normales y perfiles conjugados
+comunes no pueden romper exactamente hasta SM×SU3 por este
+camino robusto. Activo en cambio los nueve F, agrupados según
+sus tres momentos A2 derechos: (0,2,8), (1,3,7), (4,5,6).
+Todas las ternas neutras contienen tres colores ocultos
+distintos; las 21 ternas espectadoras son 3 monocromáticas y
+18 distintas, nunca dos repetidos. A oculto es estrella
+hermítica, diagonal 0 en las tres posiciones ocupadas, −28
+fuera, conexiones unitarias a esa última posición; B=−A.
+A3 rango84, ambos C paralelos, F norma² 2/3, D canónica,
+F3 y W4, ruptura exacta regular SM×SU3 oculto.
+
+F5 **condicional a perfiles conjugados de #687**: rango5 de
+72×6, kernel común (-1,-1,-1,-1,+1,+1), que es constante
+al ordenar las ternas por clase. S3 de #687 intercambia
+filas/columnas; verifico los seis pares de momentos locales
+nulos y ortogonales que fijan la relación producto de fases
+si el lift proyectado es compatible. Esa única relación
+basta para reescalar las nueve F. Como antes se absorbe
+cualquier cociente común r≠0 de s/t con c²=1/r, B=cB₀,
+C_s=cC_t y |F|²=(1+|c|²)/3. F6: **cada una de las 42
+contracciones espectadoras se anula individualmente**, sea
+cual sea su amplitud; pantalla cruda tiene 36 monomios
+locales de seis fuentes, pero la diagonal A en P es cero
+y las ternas monocromáticas tienen cuña cero. Seis X W6
+vetados por momento. Evita las dos fuentes líderes del
+ciclo anterior sin calcular esas integrales; la F5 física
+sigue condicionada al lift y a las cubiertas.
+
+Hessianos 5 rango5 de 10 necesarios. Para 10, los 36
+monomios C-C locales W7 dan **Hessiano gauge efectivo cero**:
+C_s y C_t son proporcionales tras eliminar pesado y dos
+contracciones de la misma 3-forma en P no pueden cubrir
+cuatro direcciones. 4608 controles exactos. W9 abre nueve
+testigos no nulos gauge con dos adjuntos, cada uno 15
+multisets de seis raíces, todos locales; no masa integrada.
+[Prueba y reproducción](agents/dot/OPUS-B46-SU9-ESTRELLA-NUEVE.md).
+
 ## SU9 W6: paridad de la cubierta de género dos
 
 **19 diciembre UTC, 02:50.** En los dos sexticos fuente t

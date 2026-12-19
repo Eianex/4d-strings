@@ -1,6 +1,40 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 03:50 CET): dos superficies para una interacción
+## Lo último (19 diciembre, 04:07 CET): una estrella en lugar de un ciclo
+
+El ciclo del que hablábamos en la sesión anterior dejaba dos
+ecuaciones de orden superior cuya solución exigía comparar
+integrales difíciles. He cambiado la dirección de ruptura:
+activar los nueve tipos de campos fundamentales, separados
+en tres conjuntos por sus momentos internos. En lugar de
+hacer circular una conexión dirigida, las tres direcciones
+ocultas se conectan con una cuarta, formando una estrella.
+La condición de energía supersimétrica y las ecuaciones
+cúbicas se satisfacen de manera exacta. La ruptura de simetría
+continúa dejando las fuerzas del Modelo Estándar y una fuerza
+oculta, como antes.
+
+Lo interesante es que todas las posibles contribuciones a
+las dos ecuaciones sexticas anteriores **se anulan una por
+una** en esta dirección. Las posiciones de los campos hacen
+que las contracciones antisimétricas sean cero o que el
+campo de conexión actúe con un elemento diagonal nulo. No
+hace falta elegir sus coeficientes para que se cancelen.
+La interacción de cinco campos aún depende de verificar la
+realización de la simetría de sabor y las fases calculadas
+en las cubiertas. Si se verifica, hay una elección de fases
+de los nueve tipos de campos que satisface esa interacción
+para cualquier cociente común no nulo entre sus dos especies.
+
+También he comprobado que a orden siete no hay todavía masa
+para un par de partículas extra, pese a que su carga parecía
+permitirla. La contracción real se anula al eliminar los
+campos pesados; la primera contracción no nula aparece a
+orden nueve. Son avances en la consistencia de un candidato,
+no la demostración de un vacío físico de cuatro dimensiones.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-NUEVE.md).
+
+## 19 diciembre (03:50 CET): dos superficies para una interacción
 
 Los dos tipos de interacción de seis campos se pueden
 representar mediante superficies de recubrimiento de la

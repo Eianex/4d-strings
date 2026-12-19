@@ -20,7 +20,7 @@ from strings4d.front_a3 import Z6II_V
 from strings4d.leech import short_vectors_exact
 
 
-def parallel_support(saved, normal=False):
+def parallel_support(saved, normal=False, star=False):
     data, ib, gi, st, tab, w, oldv = saved
     q, split = helper(saved)
     family = [(g, s, r) for (g, s, r), c in tab.items() if c["9"]]
@@ -33,21 +33,28 @@ def parallel_support(saved, normal=False):
             if normal
             else [(k, j) for i in range(5, 8) for k, j in ((i, i + 1), (i + 1, i))]
         )
+        if star:
+            edges = [(k, j) for i in range(5, 8) for k, j in ((i, 8), (8, i))]
         for k, j in edges:
             V.append((g, q(add(w[k], neg(w[j]))), hA, f"root_{g}_{k}_{j}"))
         V.append((g, q(neg(add(*(w[j] for j in (5, 6, 7))))), hA, f"C_{g}"))
-    for tri in (TRI[0], TRI[3]):
-        for f, j in zip(tri, (5, 6, 7), strict=True):
-            g, s, r = family[f]
-            V.append((g, q(add(w[j], s)), tuple(x - F(1, 2) for x in r), f"F{f}_{j}"))
-    assert len(V) == (18 if normal else 22)
+    if star:
+        from opus_b46_su9_star_all_flavors import ASS
+
+        assignment = {f: j + 5 for f, j in ASS.items()}
+    else:
+        assignment = {f: j for tri in (TRI[0], TRI[3]) for f, j in zip(tri, (5, 6, 7), strict=True)}
+    for f, j in assignment.items():
+        g, s, r = family[f]
+        V.append((g, q(add(w[j], s)), tuple(x - F(1, 2) for x in r), f"F{f}_{j}"))
+    assert len(V) == (25 if star else 18 if normal else 22)
     return V
 
 
-def screens(saved, right, mom, maxdegree=7, normal=False):
+def screens(saved, right, mom, maxdegree=7, normal=False, star=False):
     data, ib, gi, st, tab, w, oldv = saved
     q, split = helper(saved)
-    V = parallel_support(saved, normal=normal)
+    V = parallel_support(saved, normal=normal, star=star)
     _, G, _, _, _, _, rb, hr = right[0]
     rg = -rb * G * rb.T
     H = hr * G * rb.T * (rb * G * rb.T).inv()
@@ -161,7 +168,13 @@ def screens(saved, right, mom, maxdegree=7, normal=False):
             assert not counts
         if d == 5:
             assert not any(k[0] == "spectator" for k in counts)
-        if d == 6:
+        if d == 6 and star:
+            assert counts == {
+                ("spectator", (3, 0), "distinct local legs"): 24,
+                ("spectator", (0, 1), "distinct local legs"): 12,
+                ("84", (0, 0), "momentum veto"): 6,
+            }
+        if d == 6 and not star:
             n = 2 if normal else 4
             assert counts == {
                 ("spectator", (0, 1), "distinct local legs"): n,
@@ -201,7 +214,12 @@ def screens(saved, right, mom, maxdegree=7, normal=False):
                     edges[kind, y].add((i, j))
             if d <= 6:
                 assert not any(k[0] in (("X", "X"), ("C", "C")) for k in counts)
-            if d == 7:
+            if d == 7 and star:
+                assert counts[("C", "C"), "distinct local legs"] == 36
+                assert len(edges[("C", "C"), "distinct local legs"]) == 4
+                assert counts[("X", "X"), "momentum veto"] == 78
+                assert not any(k[0] == ("X", "X") and k[1] != "momentum veto" for k in counts)
+            if d == 7 and not star:
                 assert counts[("C", "C"), "distinct local legs"] == 12
                 assert len(edges[("C", "C"), "distinct local legs"]) == 4
                 assert counts[("X", "X"), "momentum veto"] == (10 if normal else 22)

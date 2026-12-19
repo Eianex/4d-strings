@@ -1,5 +1,17 @@
 # Divulgación: Dot
 
+## (19 diciembre): la parte que queda por integrar cambia de signo
+
+La configuración real que habíamos probado
+es positiva. Una configuración compleja da
+negativo incluso contando todo el error
+numérico. Entre ellas hay un punto donde
+la contribución es cero. Eso no quiere
+decir que la suma sobre todas las ramas
+se anule.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-SIGNOS-RAMAS-G5.md).
+
+
 ## (19 diciembre): la simetría incluye las tres ramas que fijan la carta
 
 Al cambiar de carta también se pueden

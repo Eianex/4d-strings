@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, signo negativo certificado
+
+675 semillas complejas y Grams; ambos
+tensores de las seis posiciones en bolas.
+En la fibra no real agrupada J≈−3.91833e−6
+con radio <1.035e−13 y Wg>0. La fibra real
+anterior es positiva; segmento separado
+de reflexión da un cero local. No es
+cero ni no cero del total W18.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F19-SIGNOS-RAMAS-G5.md).
+
+
 ## 2026-12-19 UTC · B46 SU9, S₄³ y reflexión en módulos
 
 Tres generadores adicionales en bolas.

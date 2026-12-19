@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np
 from flint import acb, arb, ctx
 from opus_b46_su9_neutral_g5_branch_reflection import branch_g
-from opus_b46_su9_neutral_g5_fibre_fixture import branches
+from opus_b46_su9_neutral_g5_fibre_fixture import branches, coordinates
 from opus_b46_su9_neutral_g5_joint_ball import mul_error, tensor
 from opus_b46_su9_neutral_g5_right_pair_ball import deserialize, serialize
 
@@ -78,7 +78,16 @@ def main():
     print("Normalized phase-removed fibre", j, "density sign proxy", sign * j, flush=True)
     if args.save:
         args.save.write_text(
-            json.dumps({"I_over_g_phase_removed": serialize([[acb(j)]])[0][0], "orientation": sign})
+            json.dumps(
+                {
+                    "source_physical": "8a7f6b8",
+                    "branches": [[str(x), str(y)] for x, y in coordinates(args.interleaved)],
+                    "I_over_g_phase_removed": serialize([[acb(j)]])[0][0],
+                    "orientation": sign,
+                    "scope": "Fixed-branch ordinary integral, not branch-integrated.",
+                },
+                indent=2,
+            )
             + "\n"
         )
 

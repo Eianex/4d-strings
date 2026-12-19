@@ -6,6 +6,19 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: cambio de signo certificado en la densidad W18
+
+**19 diciembre UTC.** El recinto conjunto
+de las seis posiciones ordinarias da
+signo negativo para una fibra compleja
+separada, frente a la fibra real positiva.
+Un camino sin colisiones une ambas y
+contiene un cero de la fibra. La integral
+global de ramas sigue abierta: su signo
+no se puede deducir por positividad.
+[Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-SIGNOS-RAMAS-G5.md).
+
+
 ## SU9 estrella: cociente completo de ramas W18
 
 **19 diciembre UTC.** Al volver a fijar la

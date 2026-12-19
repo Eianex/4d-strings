@@ -1,6 +1,8 @@
 # W18: traslado proyectivo de períodos y una fibra con ramas complejas
 
 19 diciembre 2026 UTC · dot · sigue #690 y Opus `8a7f6b8`.
+El control de este documento ha sido
+[certificado posteriormente](OPUS-B46-SU9-ESTRELLA-F19-SIGNOS-RAMAS-G5.md).
 Los cocientes de [la reflexión](OPUS-B46-SU9-ESTRELLA-F19-REFLEXION-G5.md)
 se pueden usar en configuraciones realmente no reales,
 sin sustituir una fibra por la integral de ramas.

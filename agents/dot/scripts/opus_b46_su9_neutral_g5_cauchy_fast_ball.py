@@ -93,7 +93,10 @@ def gram_matrix(branch, lam, n):
         [sum(t * x * k for t, x, k in zip(phase, P[i], jump[j], strict=True)) for j in range(n)]
         for i in range(n)
     ]
-    symmetric = all(a == -z for a, z in zip(branch, reversed(branch), strict=True))
+    coords = tuple(tuple(z) if isinstance(z, (tuple, list)) else (z, 0) for z in branch)
+    symmetric = all(
+        a == -z and y == w == 0 for (a, y), (z, w) in zip(coords, coords[::-1], strict=True)
+    )
     for i in range(n):
         assert g[i][i].real > 0
         for j in range(n):

@@ -82,12 +82,47 @@ def test_cycle_lifts():
 
     exchange = reflect(g, m, sp.Matrix([[0, 0, 0, 0, -1, -1]]))
     assert exchange*rot == rot*exchange
+    # R2335. In oriented sheet coordinates the two momentum labels have
+    # index three in the product of the two weight lattices.
+    pair = (kernel*weights).row_join(kernel*rot*weights)
+    assert abs(pair.det()) == 3
+    assert (kernel*(sp.eye(28)-rot)*classes[:, 0]) % 3 == sp.zeros(12, 1)
+    beta = sp.Matrix([0, 0, 0, 0, -1, -1])
+    difference = kernel*(sp.eye(28)-rot)*weights*beta
+    # First momentum zero, second momentum the fifth simple root.
+    witness = sp.zeros(1, 6).row_join(E6_CARTAN[4, :])*pair.inv()
+    assert all(t.is_Integer for t in witness)
+    assert witness*kernel*weights == sp.zeros(1, 6)
+    assert (witness*difference)[0] % 3 == 1
+    assert kernel*proj == sp.zeros(12, 28) and kernel*g*h.T == sp.zeros(12, 1)
+    def phase(momentum):
+        return momentum*(sp.eye(28)-rot)*weights*beta % 3
+
+    assert phase(kernel*rot) == phase(kernel)
+    assert phase(-kernel*exchange) == phase(kernel)
+    for t, s in ((kernel, sp.zeros(12, 28)), (sp.zeros(12, 28), kernel)):
+        legs = t, s-t*rot, -s*rot
+        turned = half_turn(legs, rot, exchange)
+        assert turned[0]-turned[2] == -(legs[0]-legs[2])*exchange
+        assert half_turn(tuple(leg*rot for leg in legs), rot, exchange) == tuple(
+            leg*rot for leg in turned)
     neutral, = lifts(49)
     assert (neutral*fourth)[0] % 3 == 0
     triples = list(zip(*(lifts(j) for j in (101, 61, 105)), strict=True))
     assert len(triples) == 3
     for i, triple in enumerate(triples):
         assert [(y*fourth)[0] % 3 for y in triple] == [(-i) % 3]*3
+        rows = sp.Matrix.vstack(*triple)
+        for turn, sign in ((rot, 1), (rot**2, -1)):
+            pairing = (2*sp.eye(28)+turn)*g*rows.T
+            chars = kernel*pairing
+            assert (chars*sp.ones(3, 1)) % 3 == sp.zeros(12, 1)
+            assert (kernel*rot*pairing-chars) % 3 == sp.zeros(12, 3)
+            for j in (0, 1):
+                assert (chars[:, j]-chars[:, j+1]-sign*difference) % 3 == sp.zeros(12, 1)
+            # Independent closure changes (t,-tR,0), (0,s,-sR).
+            assert (chars[:, 0]-kernel*rot*pairing[:, 1]-sign*difference) % 3 == sp.zeros(12, 1)
+            assert (chars[:, 1]-kernel*rot*pairing[:, 2]-sign*difference) % 3 == sp.zeros(12, 1)
         first, middle, last = triple
         # The compensator includes the picture root, the current and twelve shifts.
         total = first+middle*rot**2+last*rot+neutral
@@ -104,6 +139,15 @@ def test_cycle_lifts():
         x = first+correction+neutral-neutral_fixed
         assert x*f == first*f
         closed = (x, middle, last)
+        # On the affine fibre the relative character is constant for each
+        # operation, but the origin itself can pick up a phase.
+        turned = half_turn(closed, rot, exchange)
+        cycle = x-last
+        assert turned[0]-turned[2] == -cycle*exchange
+        assert cycle*(sp.eye(28)+rot+rot**2)*m[:, :6] == beta.T
+        for index, move in enumerate((turned[0]-turned[2]-cycle, cycle*rot-cycle)):
+            assert move*f == sp.zeros(1, 17)
+            assert phase(move)[0] == index
         total = fixed-neutral_fixed
         assert total*rot == total*exchange == total
         # Two free kernel variations span the whole fibre of closed triples.

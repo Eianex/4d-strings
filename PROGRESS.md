@@ -1,5 +1,16 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · La fase depende de dos hojas
+
+**Comprobado por álgebra entera (R2335).** En los levantamientos de las
+tres patas externas, el emparejamiento móvil se cancela para un cambio
+común. Para cambios que solo conservan el cierre, puede variar incluso
+con el primer momento fijo. Sin embargo, su incremento al girar es
+siempre un tercio de vuelta y al invertir es cero en la orientación
+elegida. Este factor conserva la fase relativa entre los dos órdenes.
+Falta identificarlo en la suma de periodos sin contarlo dos veces.
+[Derivación](notes/tri-cycle-period.md).
+
 ## 19 de diciembre de 2026 · Los signos de la red permiten los dos órdenes
 
 **Cálculo simbólico exacto (R2334).** En el punto ampliado, el núcleo

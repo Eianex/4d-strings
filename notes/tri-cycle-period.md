@@ -371,3 +371,69 @@ de conmutador en este nivel.
 en los operadores que enlazan sectores torcidos. Quedan las fases de las
 cargas trasladadas y la identificación de los bloques externos tras el
 transporte. No concluimos que la masa sea distinta de cero.
+
+## R2335 · El emparejamiento externo necesita dos hojas
+
+**Cálculo entero en el marco ampliado.** Usamos el emparejamiento de
+R2334 con un cambio móvil t y una pata externa y. Definimos el exponente
+en tercios de vuelta por
+
+$$
+c_y(t)=t(2+R)G y^t\pmod 3 .
+$$
+
+La orientación opuesta, con R al cuadrado, cambia el signo. La pata y
+es el levantamiento entero de R2330 después de restar su desplazamiento.
+La parte fija del desplazamiento y la parte derecha son ortogonales al
+núcleo móvil. Cambiar y por otro levantamiento no afecta al resultado
+por la integralidad de R2334. El cálculo concierne a este emparejamiento,
+sin suponer que sea la fase total de los operadores torcidos.
+
+### La suma y las diferencias
+
+Llamamos x, y, z a las patas 101, 61, 105, respectivamente. Para cada
+terna diagonal los tres exponentes suman cero sobre un cambio común.
+Por separado, sus diferencias sucesivas son idénticas:
+
+$$
+c_x(t)-c_y(t)=c_y(t)-c_z(t)=L(t),\qquad
+L(t)=(p(t)-p(tR))\cdot β\pmod 3 .
+$$
+
+Aquí p extrae la primera hoja en coordenadas de raíz y β es la raíz de
+R2332. La prueba evalúa estas igualdades en una base entera del núcleo,
+en ambas orientaciones y en las tres etiquetas externas. Cada carácter
+es invariante al rotar t. Para la variación cerrada de R2333
+$(t,s-tR,-sR)$ se obtiene por tanto $L(t)+L(s)=L(t+sR)$.
+El argumento es precisamente la variación de la diferencia de extremos.
+
+La proyección a las dos hojas orientadas, en coordenadas de pesos,
+tiene determinante de módulo tres. Las dos clases coinciden, lo que
+ya impone índice tres. Se alcanzan así todas las parejas de pesos de
+igual clase. En particular existe un cambio con momento cero en la
+primera hoja y la quinta raíz simple en la segunda. Su exponente vale
+uno. Ni la clase ni el momento completo de la primera hoja determinan
+por sí solos este factor. No se debe multiplicar la suma de R2329 por
+una fase arbitraria antes de identificar los ciclos con los argumentos
+de esa suma.
+
+### El giro y la inversión
+
+Para una terna cerrada sea $D=x-z$. La suma de sus tres hojas orientadas
+es β. Aunque D no es móvil, $DR-D$ sí lo es. El exponente correspondiente es
+
+$$
+L(DR-D) = p(D[3R-(1+R+R^2)])\cdot β
+          = -β^2 = 1\pmod 3 .
+$$
+
+En el primer paso usamos $(R-1)(1-R)=3R-(1+R+R^2)$. El término con tres
+desaparece porque los pesos tienen producto entero con una raíz.
+Para la inversión, al sustituir el cierre en la fórmula de R2333, D pasa
+exactamente a $-DW$. La reflexión W invierte β, de modo que
+$L(-DW-D)=0$. Ambos resultados son independientes del representante,
+pues para cambios móviles se cumple $L(tR)=L(-tW)=L(t)$.
+Así el giro aporta un mismo tercio de vuelta y la inversión ninguno en
+esta convención. Este factor no crea por sí solo un desfase entre los dos
+órdenes. Queda derivar cómo se combina con los periodos de la cubierta
+y los factores de transporte de los operadores externos.

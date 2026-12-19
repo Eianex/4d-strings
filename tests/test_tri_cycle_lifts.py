@@ -136,6 +136,34 @@ def test_cycle_lifts():
         assert all(x.is_Integer for x in witness)
         assert witness*period_a == witness*period_b == desired
         assert (witness*correction)[0] % 1 == fraction
+    # R2342. Three sign characters on oriented sheets, before projection.
+    spectator = sp.Matrix([1, 1, 1, 1, 1, 0])
+    first_sign = weights*spectator
+    signs = first_sign.row_join(rot*first_sign).row_join(rot**2*first_sign)
+    assert all(v.is_Integer for v in signs)
+    assert exchange*signs == signs
+    assert kernel*signs*sp.ones(3, 1) == sp.zeros(12, 1)
+    pairs = sp.Matrix((kernel*signs[:, :2]).tolist())
+    # All four parity pairs occur, even at fixed external labels.
+    assert hermite_normal_form(pairs.T.row_join(2*sp.eye(2))) == sp.eye(2)
+    # Cubing the sixth-root phase isolates its sign on arbitrary weights.
+    assert (6*weights*charge.T-first_sign) % 2 == sp.zeros(28, 1)
+    assert (cycle*signs[:, 0]-kernel*signs[:, 2]) % 2 == sp.zeros(12, 1)
+
+    # Convert the sheet functionals to lattice rows using the full metric.
+    roots = signs.T*g.inv()
+    assert all(v.is_Integer for v in roots)
+    assert roots*g*roots.T == 2*sp.eye(3)
+    diffs = sp.Matrix([[0, 1, -1], [-1, 0, 1], [1, -1, 0]])*roots
+    assert diffs*f == sp.zeros(3, 17)
+    assert diffs[0, :]*weights == sp.zeros(1, 6)
+    assert diffs.T*sp.ones(3, 1) == sp.zeros(28, 1)
+    assert diffs*signs % 2 == sp.zeros(3)
+    assert diffs*exchange == diffs
+    assert diffs*rot == diffs[[2, 0, 1], :]
+    assert diffs*g*diffs.T == 6*sp.eye(3)-2*sp.ones(3)
+    assert (kernel*signs-kernel*g*diffs.T) % 2 == sp.zeros(12, 3)
+    assert all(any(v % 2 for v in row) for row in diffs.tolist())
     neutral, = lifts(49)
     assert (neutral*fourth)[0] % 3 == 0
     triples = list(zip(*(lifts(j) for j in (101, 61, 105)), strict=True))
@@ -175,6 +203,9 @@ def test_cycle_lifts():
         cycle = x-last
         assert turned[0]-turned[2] == -cycle*exchange
         assert cycle*(sp.eye(28)+rot+rot**2)*m[:, :6] == beta.T
+        assert cycle*signs*sp.ones(3, 1) == sp.zeros(1, 1)
+        assert ((turned[0]-turned[2]-cycle)*signs) % 2 == sp.zeros(1, 3)
+        assert (cycle*signs-cycle*g*diffs.T) % 2 == sp.zeros(1, 3)
         for index, move in enumerate((turned[0]-turned[2]-cycle, cycle*rot-cycle)):
             assert move*f == sp.zeros(1, 17)
             assert phase(move)[0] == index
@@ -295,3 +326,31 @@ def test_period_sign_dual():
         for other, y in enumerate(reps):
             k, bit = divmod(other, 2)
             assert (6*x*form*y.T)[0] % 6 == (5*j*k+3*(i*k+j*bit)) % 6
+
+
+def test_complementary_sign_action():
+    """R2342. Half-difference classes 1, 2, 3 add by XOR and pair off-diagonally."""
+    identity = sp.eye(4)
+    turn = identity[:, [0, 3, 1, 2]]
+    assert turn**3 == identity
+
+    def shift(a):
+        return identity[:, [a ^ b for b in range(4)]]
+
+    def clock(a):
+        return sp.diag(*(1 if b in (0, a) else -1 for b in range(4)))
+
+    for a in (1, 2, 3):
+        image = {1: 3, 2: 1, 3: 2}[a]
+        assert turn*shift(a) == shift(image)*turn
+        assert turn*clock(a) == clock(image)*turn
+        for b in (1, 2, 3):
+            sign = 1 if a == b else -1
+            assert clock(a)*shift(b) == sign*shift(b)*clock(a)
+            # Compare both orders on the product basis in sixths of a turn.
+            if a != b:
+                for j in range(6):
+                    for k in range(4):
+                        before = 5*j + 3*int(clock(a)[k, k] == -1)
+                        after = 5*((j+1) % 6) + 3*int(clock(a)[k ^ b, k ^ b] == -1)
+                        assert (after-before) % 6 == 2

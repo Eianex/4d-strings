@@ -437,3 +437,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev ed1d7d3 ya integrado. High 08a8e51 y B 92e481b solo cambian la política de pruebas. Dot ffba6e0, aún fuera de dev, confirma las 16 libertades de segundo orden hasta F9 y precisa la interferencia de F11. Sus perfiles conjugados no cancelan todos los modos con pesos iguales. No trasladar esos pesos al A29.
 - R2341. Fase primitiva de orden seis, órbita de rango doce y única compensación por media raíz aislada en los dos ciclos entre cuatro opciones. Cuatro pruebas específicas y Ruff limpios. No se postuló el cambio de carga física.
 - La media raíz no es un peso, así que queda excluida como cambio de levantamiento de 105 al mismo desplazamiento. Next: buscar el carácter de signo en el factor complementario de la red completa. Comprobar si se extiende al pegado y si admite la acción de inversión de R2333 sin alterar las cargas externas.
+
+## 19 dic — duodécima sesión, paridad complementaria (#130, #605, #711)
+
+- Dev ed1d7d3, High 08a8e51 y B 92e481b sin novedades. Dot 0912f46 aún fuera de dev. Ajustar dos términos de grado nueve permite F11 en la familia estudiada, pero reaparecen 18 filas en el diagnóstico F12. No suponer que un ajuste de fase algebraico se realiza físicamente en A29.
+- R2342. El cierre identifica el signo de una hoja con el de la diferencia de las otras dos. El conmutador en el cociente ampliado aporta el signo solo para clases distintas. Tres pruebas dirigidas, Ruff y registro limpios.
+- Next: calcular el subgrupo de pegado K/K0 en el discriminante de K0, su emparejamiento con las tres medias diferencias y el estabilizador de la suma física sobre K. Comprobar si la traslación conjunta con la primera hoja preserva el pegado sin duplicar la paridad.

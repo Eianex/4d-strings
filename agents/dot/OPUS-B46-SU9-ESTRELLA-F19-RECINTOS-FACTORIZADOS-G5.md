@@ -96,3 +96,39 @@ regla con la DFT de bolas como una matriz fija.
 Un control con polinomio disperso complejo
 recupera las 2 025 entradas exactas sin usar
 comparaciones en coma flotante para cerrar radios.
+
+## Reducir el núcleo de Cauchy a recintos semilla
+
+Para el núcleo $K_{mnpq}$ se conserva la identidad exacta
+
+    K_(m+1,n,p,q) − K_(m,n+1,p,q) = Gram_A(m,p) · Gram_C(n,q).
+
+Se obtiene multiplicando por $a-c$ antes de integrar; las
+entradas implicadas son absolutamente integrables. La reflexión
+$z\mapsto-z$ anula las entradas de suma par de grados.
+Así las 2 700 entradas se recuperan de 337 semillas
+(más los dos Gram) en vez de calcular cada una mediante
+un recinto de borde independiente. El banco Gram comparte
+los períodos entre las entradas: radios máximos observados
+$1.92\cdot10^{-18}$ para A y $8.83\cdot10^{-16}$ para C.
+
+La cuadratura de borde agrupa ahora por grado derecho p
+y grado izquierdo m de A. Cada grupo comparte la proyección
+de A, las primitivas y los atlas; varían los grados n y q de C.
+En cada nodo, los términos son sumas de productos exteriores.
+En los rectángulos de cobertura se acotan esos factores
+por separado y todos se mantienen holomorfos en el
+dominio requerido por la cota de Clenshaw–Curtis. No se
+deduce un error de la diferencia entre mallas. Al convertir
+Chebyshev para acelerar la evaluación, las incertidumbres
+se mantienen en la base original y sólo se convierten
+los centros. Dos semillas de control solapan con la
+cuadratura en bolas evaluada entrada por entrada.
+
+Para la contracción, el programa admite tanto propagación
+directa de bolas como una expansión centrada: la derivada
+de los factores de Cauchy/Gram repetidos se agrupa antes
+de inflar por su error; las contribuciones de grado dos
+o mayor se acotan por un producto de matrices positivas.
+Estos son pasos de certificación en una fibra separada,
+no una integral sobre toda la modulación de ramas.

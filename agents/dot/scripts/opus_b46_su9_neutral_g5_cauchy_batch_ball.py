@@ -1,0 +1,257 @@
+# ruff: noqa: B023 -- Each panel closure is exhausted synchronously in its loop.
+"""Interval seed batches for the unregulated real-branch Cauchy moment bank."""
+
+import argparse
+import json
+from concurrent.futures import ProcessPoolExecutor, as_completed
+from fractions import Fraction as F
+from pathlib import Path
+from time import perf_counter
+
+from flint import acb, acb_mat, acb_poly, arb, ctx
+from opus_b46_su9_neutral_g5_cauchy_ball import as_ball, rat
+from opus_b46_su9_neutral_g5_cauchy_ball_tube import cc_rule, radius
+from opus_b46_su9_neutral_g5_cauchy_fast_ball import Evaluation, gram_matrix
+from opus_b46_su9_neutral_g5_cauchy_projection import _edge, _smooth_bound, project
+from opus_b46_su9_neutral_g5_cauchy_table_ball import BRANCHES, keys, read, reconstruct
+from opus_b46_su9_neutral_g5_right_pair_ball import serialize
+
+
+def compute(p, requested, count, K, N, nquad, bits, report=True, checkpoint=None):
+    """Reuse the A projection, moments and primitive atlases in every p block."""
+    import opus_b46_su9_neutral_g5_cauchy_boundary_ball as b
+
+    ctx.prec = bits
+    ctx.cap = K + 12
+    start = perf_counter()
+    branches = tuple(map(as_ball, BRANCHES))
+    edges = tuple(_edge(branches, i) for i in range(11))
+    R0 = arb(5) / 2
+    rho = arb(2)
+    rex, rim = (rho + 1 / rho) / 2, (rho - 1 / rho) / 2
+    rr = (rex**2 + rim**2).sqrt().upper()
+    xx, ww = cc_rule(nquad)
+    beta = rat(F(1, 6)).gamma() ** 2 / rat(F(1, 3)).gamma()
+
+    def taylor(r, p, q):
+        return tuple(b.atlas(edge, r, p, q, count, K, R0) for edge in edges)
+
+    zero = acb_poly()
+    h, u = b._horner, b._uval
+    runner = Evaluation(h)
+    out = {}
+    try:
+        b._horner, b._uval = runner.horner, runner.uval
+        A = taylor(zero, p, 0)
+        Ab = b.banks(A)
+        qkeys = sorted({q for t, q in requested})
+        tkeys = sorted({t for t, q in requested})
+        C = {q: taylor(zero, 0, q) for q in qkeys}
+        Cb = {q: b.banks(C[q]) for q in qkeys}
+        H = {}
+        Hb = {}
+        S = {}
+        for t in tkeys:
+            S[t], R = b.hermite(branches, acb_poly([0] * t + [1]))
+            H[t] = taylor(R, 0, 0)
+            Hb[t] = b.banks(H[t])
+        if report:
+            print("Shared atlas built for p", p, "seconds", perf_counter() - start, flush=True)
+
+        groups = {m: [(t, q) for t, q in requested if max(0, t - 9) == m] for m in range(6)}
+        for m, active in groups.items():
+            if not active:
+                continue
+            nlist = sorted({t - m for t, q in active})
+            qs = sorted({q for t, q in active})
+            coeffs, _, projA, _ = project(BRANCHES, (m, 0, p, 0), N, coefficients=True)
+            near = b._build_context(branches, edges, Ab, coeffs, m)
+            table = acb_mat(len(nlist), len(qs))
+            err = [[arb(0) for _ in qs] for _ in nlist]
+            proj = [[arb(0) for _ in qs] for _ in nlist]
+            for i, edge in enumerate(edges):
+                ap, am, cp, cm, gp, gm = (
+                    getattr(Ab[i], k) for k in ("Ap", "Am", "Cp", "Cm", "Gp", "Gm")
+                )
+                J = [
+                    -cm * (Cb[q][i].cr[1] - cm / cp * Cb[q][i].cr[0]).conjugate() / acb(0, 2)
+                    for q in qs
+                ]
+                for ni, n in enumerate(nlist):
+                    ub = _smooth_bound(edge, n, F(5, 6), arb(1))
+                    assert ub is not None
+                    for qi, jump in enumerate(J):
+                        proj[ni][qi] += projA * beta * jump.abs_upper() * ub
+                for j, panel in enumerate(A[i][0]):
+                    cpane = [C[q][i][0][j] for q in qs]
+                    hpane = [H[m + n][i][0][j] for n in nlist]
+                    weightsA = (A[i][1][0], m, ap)
+                    nearA = near[i][0 if panel.side < 0 else 1]
+                    half = panel.half
+
+                    def value(x, rad, check=False):
+                        t = panel._coord(x)
+                        dat = b._form(edge, t, check)
+                        bdat = b._form(edge, t.conjugate(), check)
+                        z, _, _, D, lq, _ = dat
+                        cz = bdat[0].conjugate()
+                        Ac = (bdat[0] ** p * b._weight(edge, bdat, F(1, 2))).conjugate()
+                        mixed = (
+                            6
+                            * (
+                                -rat(F(2, 3)) * edge[1].log() - lq / 3 - bdat[4].conjugate() / 2
+                            ).exp()
+                            * D**8
+                        )
+                        T = b._ta(
+                            edges, coeffs, nearA, i, dat, panel, x, rad, weightsA, check=check
+                        )
+                        U = half * b._weight(edge, dat, F(5, 6)) * T
+                        Vp = []
+                        Vm = []
+                        for q, c in zip(qs, cpane, strict=True):
+                            ca = (c.CC + c.C.val(x.conjugate(), rad) - C[q][i][1][1]).conjugate()
+                            vp, vm = Cb[q][i].cr
+                            Vp.append(vp.conjugate() + cp.conjugate() * ca)
+                            Vm.append(vm.conjugate() + cm.conjugate() * ca)
+                        P = []
+                        M = []
+                        factor = -arb.pi() * half / acb(0, 2)
+                        for n, Ht in zip(nlist, hpane, strict=True):
+                            d = m + n
+                            ha = Ht.HH + Ht.H.val(x, rad) - H[d][i][1][2]
+                            xp, xm = Hb[d][i].gr
+                            SS = S[d](z) * cz**p * mixed
+                            P.append(factor * ap.conjugate() * (Ac * (xp + gp * ha) + gp * SS))
+                            M.append(factor * am.conjugate() * (Ac * (xm + gm * ha) + gm * SS))
+                        return [U * z**n for n in nlist], P, M, Vp, Vm
+
+                    def cover(cx, cy, dx, dy, depth=0):
+                        vals = value(acb(arb(cx, dx.upper()), arb(cy, dy.upper())), rr, True)
+                        mag = [[a.abs_upper() for a in v] for v in vals]
+                        if all(a.is_finite() for v in mag for a in v) and (
+                            max(float(a) for v in mag for a in v) < 1e24 or depth >= 3
+                        ):
+                            return mag
+                        if depth >= 6:
+                            raise ArithmeticError(("analytic cover failed", p, m, i, j))
+                        wx, wy = dx / 2, dy / 2
+                        subs = [
+                            cover(cx + sx * wx, cy + sy * wy, wx, wy, depth + 1)
+                            for sx in (-1, 1)
+                            for sy in (-1, 1)
+                        ]
+                        return [
+                            [max(group) for group in zip(*(part[k] for part in subs), strict=True)]
+                            for k in range(5)
+                        ]
+
+                    Ub, Pb, Mb, Vpb, Vmb = cover(arb(0), arb(0), rex, rim)
+                    fac = 8 * rho ** (-nquad) / (rho - 1)
+                    for ni in range(len(nlist)):
+                        for qi in range(len(qs)):
+                            err[ni][qi] += (
+                                fac
+                                * (Ub[ni] * J[qi].abs_upper() + Pb[ni] * Vpb[qi] + Mb[ni] * Vmb[qi])
+                            ).upper()
+                    Uacc = [acb(0) for _ in nlist]
+                    left = []
+                    right = []
+                    for x, w in zip(xx, ww, strict=True):
+                        U, P, M, Vp, Vm = value(acb(x), arb(1))
+                        Uacc = [a + w * b for a, b in zip(Uacc, U, strict=True)]
+                        left.append([w * a for a in P])
+                        left.append([-w * a for a in M])
+                        right.extend((Vp, Vm))
+                    table += acb_mat(left).transpose() * acb_mat(right)
+                    table += acb_mat(len(nlist), len(qs), [a * b for a in Uacc for b in J])
+            for t, q in active:
+                nidx, qidx = nlist.index(t - m), qs.index(q)
+                z = table[nidx, qidx] + radius(err[nidx][qidx] + proj[nidx][qidx])
+                assert z.imag.contains(0), (t, p, q, z)
+                out[t, p, q] = acb(z.real)
+            if checkpoint is not None:
+                with checkpoint.open("a") as f:
+                    for t, q in active:
+                        key = t, p, q
+                        f.write(
+                            json.dumps([key, serialize([[out[key]]])[0][0]], separators=(",", ":"))
+                            + "\n"
+                        )
+            if report:
+                print(
+                    "Cauchy p,m",
+                    p,
+                    m,
+                    "seeds",
+                    len(active),
+                    "seconds",
+                    perf_counter() - start,
+                    flush=True,
+                )
+    finally:
+        b._horner, b._uval = h, u
+    return out
+
+
+def _job(item):
+    *args, checkpoint = item
+    result = compute(*args, checkpoint=checkpoint)
+    return [(k, serialize([[v]])[0][0], float(v.real.rad())) for k, v in result.items()]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--seeds", type=Path, required=True)
+    parser.add_argument("--out", type=Path)
+    parser.add_argument("--p", nargs="*", type=int, default=list(range(5)))
+    parser.add_argument("--count", type=int, default=32)
+    parser.add_argument("--taylor", type=int, default=104)
+    parser.add_argument("--projection", type=int, default=96)
+    parser.add_argument("--quadrature", type=int, default=112)
+    parser.add_argument("--bits", type=int, default=256)
+    parser.add_argument("--workers", type=int, default=5)
+    args = parser.parse_args()
+    ctx.prec = args.bits
+    shards = {p: args.seeds.with_name(args.seeds.name + f".p{p}") for p in range(5)}
+    existing = read(args.seeds)
+    for shard in shards.values():
+        existing.update(read(shard))
+    want = [
+        (
+            p,
+            [(t, q) for t, i, q in keys() if i == p and (t, p, q) not in existing],
+            args.count,
+            args.taylor,
+            args.projection,
+            args.quadrature,
+            args.bits,
+            shards[p],
+        )
+        for p in args.p
+    ]
+    with ProcessPoolExecutor(max_workers=args.workers) as pool, args.seeds.open("a") as f:
+        jobs = [pool.submit(_job, w) for w in want if w[1]]
+        for complete in as_completed(jobs):
+            for key, data, rad in complete.result():
+                f.write(json.dumps([key, data], separators=(",", ":")) + "\n")
+                print("Seed", key, "radius", rad, flush=True)
+            f.flush()
+    if args.out:
+        A = gram_matrix(BRANCHES, F(1, 2), 5)
+        C = gram_matrix(BRANCHES, F(5, 6), 9)
+        merged = read(args.seeds)
+        for shard in shards.values():
+            merged.update(read(shard))
+        K = reconstruct(merged, A, C)
+        if all(z is not None for z in K.ravel()):
+            args.out.write_text(
+                json.dumps(
+                    {"K": serialize([K.ravel().tolist()]), "A": serialize(A), "C": serialize(C)}
+                )
+                + "\n"
+            )
+
+
+if __name__ == "__main__":
+    main()

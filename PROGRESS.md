@@ -1,5 +1,14 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · El desplazamiento del sector explica las clases duales
+
+**R2337, comprobado con aritmética exacta.** Separar por signo las tres
+clases originales da seis. Al intercambiar los ciclos, sus diferencias
+se apoyan en otras seis que ya genera el desplazamiento del sector cinco.
+El conjunto forma seis pares. Se descartó la hipótesis de un único ciclo
+de doce. Queda calcular qué combinación admite el pegado de la cuerda.
+[Derivación](notes/tri-cycle-period.md#r2337--el-desplazamiento-ya-genera-el-lado-dual-del-signo).
+
 ## 19 de diciembre de 2026 · La elección del recorrido afecta al signo
 
 **R2336, comprobado con aritmética exacta.** Con los ciclos marcados por

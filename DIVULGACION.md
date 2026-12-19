@@ -1,6 +1,27 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, sexta sesión): una vuelta puede cambiar el signo
+## Lo último (19 de diciembre, séptima sesión): el modelo ya contiene los recorridos que faltaban
+
+**1. Una prueba de consistencia**
+
+Sobre un toro podemos dar una vuelta alrededor del agujero o rodear
+el tubo. Si describimos la misma interacción intercambiando esos dos
+recorridos, tenemos que poder reconstruir la información que antes
+guardábamos en los signos.
+
+Al separar las contribuciones de signo opuesto y cambiar de recorrido,
+aparecen seis clases que faltaban en la suma inicial. Las seis se obtienen
+aplicando el mismo desplazamiento a las seis que ya teníamos. Y ese
+desplazamiento lo fija la carga de una de las partículas que intervienen.
+
+**2. Qué hemos ganado**
+
+Ahora podemos seguir el signo en las dos descripciones sin añadir ningún
+parámetro. Está **comprobado por código** para esta parte del cálculo.
+Falta determinar con qué intensidad contribuye cada clase a la interacción
+completa antes de saber si las contribuciones se refuerzan o se anulan.
+
+## 19 de diciembre (sexta sesión): una vuelta puede cambiar el signo
 
 **1. Dos fases que se deshacen entre sí**
 

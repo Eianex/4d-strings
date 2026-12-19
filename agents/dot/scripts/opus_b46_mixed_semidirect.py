@@ -9,10 +9,13 @@ from opus_b46_even_equivalence import setup
 from opus_b46_multi_even import fold, phase_matrices, right_inverse_mod2
 from opus_b46_right_semidirect import basis2, bits, mask, span2
 from opus_b46_wilson_odd_even import _int_row_reduce, fixed
-from strings4d.niemeier_completion import massless_untwisted_roots
 from sympy.matrices.normalforms import hermite_normal_form as hnf
 
+# isort: split
 from strings4d import front_b46 as b46
+
+# isort: split
+from strings4d.niemeier_completion import massless_untwisted_roots
 
 
 def data():
@@ -175,8 +178,9 @@ def witness():
 
 def root_profile(P, o, G, T):
     """Exact norm-two enumeration with unimodular LLL preconditioning."""
+    # isort: split
     from strings4d.front_a3 import _lll
-
+    # isort: split
     from strings4d.leech import short_vectors_exact
 
     gr = P * o.gram_r * P.T
@@ -238,6 +242,7 @@ def root_certificate():
 
 def current_certificate():
     """Identify the enhanced untwisted current algebra in the witness."""
+    # isort: split
     from strings4d.niemeier_completion import component_roots
 
     o, G, T, K, P, _, _ = witness()

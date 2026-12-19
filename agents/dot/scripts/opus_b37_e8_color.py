@@ -10,14 +10,27 @@ from fractions import Fraction
 from itertools import product
 
 import sympy as sp
-from strings4d.niemeier_completion import GluedModelNiemeier
-from strings4d.rigid_wilson_lines import cartan
 
+# isort: split
 from strings4d import front_a3 as fa
+
+# isort: split
 from strings4d import front_b25 as b25
+
+# isort: split
 from strings4d import front_b37 as b37
+
+# isort: split
 from strings4d import z6ii_chirality as zc
+
+# isort: split
 from strings4d.leech import _int_row_reduce
+
+# isort: split
+from strings4d.niemeier_completion import GluedModelNiemeier
+
+# isort: split
+from strings4d.rigid_wilson_lines import cartan
 
 W = sp.Matrix(
     [

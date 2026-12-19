@@ -13,10 +13,15 @@ import sympy as sp
 from opus_a23_wilson_b_vac import SCALE, Witness, integer
 from opus_model_b_higher import Search, current_norms
 from opus_model_b_yukawa import ANGLES, S, add, dot, right
-from strings4d.niemeier_completion import GluedModelNiemeier
 
+# isort: split
 from strings4d import front_a23 as a
+
+# isort: split
 from strings4d.leech import _int_row_reduce
+
+# isort: split
+from strings4d.niemeier_completion import GluedModelNiemeier
 
 
 def cartan_data(wm, e, lift):

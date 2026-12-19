@@ -9,13 +9,24 @@ from itertools import permutations, product
 
 import numpy as np
 import sympy as sp
-from strings4d.niemeier_completion import GluedModelNiemeier
 
+# isort: split
 from strings4d import front_a3 as fa
+
+# isort: split
 from strings4d import front_a9 as f
+
+# isort: split
 from strings4d import front_a12 as g
+
+# isort: split
 from strings4d import front_a14 as h
+
+# isort: split
 from strings4d import front_b11 as b
+
+# isort: split
+from strings4d.niemeier_completion import GluedModelNiemeier
 
 SCALE = 144
 REF = (4, 1, 2, 4, 5, 2)

@@ -9,13 +9,24 @@ from itertools import permutations, product
 import numpy as np
 import sympy as sp
 from opus_b45_spin_transport import cosets, image, torus_correction
-from strings4d.niemeier_completion import simple_roots_orthonormal
-from strings4d.niemeier_glue import niemeier
 
+# isort: split
 from strings4d import front_a7 as a7
+
+# isort: split
 from strings4d import front_b25 as b25
+
+# isort: split
 from strings4d import front_b43 as b43
+
+# isort: split
 from strings4d import front_b45 as b45
+
+# isort: split
+from strings4d.niemeier_completion import simple_roots_orthonormal
+
+# isort: split
+from strings4d.niemeier_glue import niemeier
 
 
 def glue_code(basis, r):

@@ -1,20 +1,31 @@
 """Exact root centralizer and genuine confining-singlet chiral index of the R474 fit."""
+
 from collections import Counter
 from fractions import Fraction as F
 from functools import cache
 
 from astra_line20_audit import A, cases, coweights
+
+# isort: split
 from strings4d import three_family_point as T
+
+# isort: split
 from strings4d.hidden_neutral_scan import (
-    UntwistedData, chiral_weights_fast, net_spectrum_fast, weight_matrix,
+    UntwistedData,
+    chiral_weights_fast,
+    net_spectrum_fast,
+    weight_matrix,
 )
+
+# isort: split
 from strings4d.hidden_shift_scan import shift_coordinates
 
 
 def components(fac, y):
     """Filter ALL roots first, then split the orthogonal components."""
-    roots = {tuple(int(v)//T.SCALE for v in r) for a in fac.pos
-             for r in (a, -a) if T.charge(r, y) == 0}
+    roots = {
+        tuple(int(v) // T.SCALE for v in r) for a in fac.pos for r in (a, -a) if T.charge(r, y) == 0
+    }
     out = []
     while roots:
         component = [min(roots)]
@@ -28,7 +39,7 @@ def components(fac, y):
 
 
 def describe(factors):
-    return [(f.copy, f.rank, 2*len(f.pos)) for f in factors]
+    return [(f.copy, f.rank, 2 * len(f.pos)) for f in factors]
 
 
 def singlet_evaluator(fac):
@@ -38,11 +49,11 @@ def singlet_evaluator(fac):
 
     @cache
     def coefficient(labs):
-        u = [1-v for v in labs]  # rho's Dynkin labels are all one.
+        u = [1 - v for v in labs]  # rho's Dynkin labels are all one.
         parity = 1
         while min(u) < 0:
             i = next(i for i, x in enumerate(u) if x < 0)
-            u = [x-u[i]*g for x, g in zip(u, cartan[i], strict=True)]
+            u = [x - u[i] * g for x, g in zip(u, cartan[i], strict=True)]
             parity = -parity
         return parity if all(x == 1 for x in u) else 0
 
@@ -50,9 +61,10 @@ def singlet_evaluator(fac):
 
 
 def audit():
-    p = [[0, 1, 2, 0], [0, 2, 0, 0, 0, 0], [0]*6]
-    case, = [r for r in cases() if r["p"] == p and r["pair"] == [4, 2]
-             and r["s1"] == [0, 0, 0, 1, 0, 0]]
+    p = [[0, 1, 2, 0], [0, 2, 0, 0, 0, 0], [0] * 6]
+    (case,) = [
+        r for r in cases() if r["p"] == p and r["pair"] == [4, 2] and r["s1"] == [0, 0, 0, 1, 0, 0]
+    ]
     mo = A._model()
     _, b1, g1, _ = mo
     ts, facs = A.setup_point(tuple(case["s1"]), tuple(tuple(t) for t in case["p"]))
@@ -91,7 +103,7 @@ def audit():
         for f in [*conf, facs[w]]:
             for k, value in wts.items():
                 for r, label in zip(f.simple, f.labels(k), strict=True):
-                    reflected = tuple(int(a-label*b) for a, b in zip(k, r, strict=True))
+                    reflected = tuple(int(a - label * b) for a, b in zip(k, r, strict=True))
                     assert wts[reflected] == value
         invariant = Counter()
         for k, value in wts.items():
@@ -99,11 +111,13 @@ def audit():
         central = []
         for k in left:
             hy, ww = labels(k)
-            if (hy+F(ww, 2)).denominator != 1 and all(
-                    T.charge(k, om).denominator == 1 for om in centre):
+            if (hy + F(ww, 2)).denominator != 1 and all(
+                T.charge(k, om).denominator == 1 for om in centre
+            ):
                 central.append(k)
-        nonzero = sum(invariant[(*labels(k), *(T.charge(k, r) for r in basis))] != 0
-                      for k in central)
+        nonzero = sum(
+            invariant[(*labels(k), *(T.charge(k, r) for r in basis))] != 0 for k in central
+        )
         assert (len(central), nonzero) == counts
         print("centre-null labels and nonzero projected indices:", len(central), nonzero)
 
@@ -116,8 +130,11 @@ def audit():
                     break
             if value:
                 singlets[labels(k)] += value
-        half = {key: n for key, n in sorted(singlets.items())
-                if n and (key[0]+F(key[1], 2)).denominator != 1}
+        half = {
+            key: n
+            for key, n in sorted(singlets.items())
+            if n and (key[0] + F(key[1], 2)).denominator != 1
+        }
         assert half == {(-F(1, 2), 0): -multiplicity, (F(1, 2), 0): multiplicity}
         print("true confining-singlet fractional index by (Y, 2*T3):", half)
 

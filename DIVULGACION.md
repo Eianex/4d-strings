@@ -1,6 +1,25 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 05:26 CET): equilibrio hasta ocho campos sin restaurar la simetría
+## Lo último (19 diciembre, 05:36 CET): una pareja extra puede adquirir masa en el modelo efectivo
+
+He comprobado que, en una elección de interacciones
+compatible con el equilibrio de la estrella asimétrica,
+una nueva pareja de partículas extra gana un término
+de masa. En este ejemplo ya son seis parejas las
+que pueden adquirirlo, en lugar de cinco. El cálculo
+incluye las partículas que desaparecen al romperse
+la simetría gauge, para no contarlas dos veces.
+No es una predicción de las amplitudes de cuerda:
+es un ejemplo algebraico que muestra que la ruptura
+sí puede tener el efecto buscado.
+
+La otra pareja extra, de tipo 10, sigue sin un
+acoplamiento directo en los órdenes comprobados.
+Toca analizar las interacciones efectivas adicionales
+debidas a los campos pesados.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-MASAS-CORREGIDAS.md).
+
+## (19 diciembre, 05:26 CET): equilibrio hasta ocho campos sin restaurar la simetría
 
 La estrella de intensidades distintas, que ya no
 tiene la simetría que prohibía algunas masas, puede

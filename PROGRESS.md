@@ -6,6 +6,28 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella corregida: rango efectivo 5→6 de 10 en un test W7
+
+**19 diciembre UTC, 04:36.** Pin c7e2e20. Sobre el fondo
+desigual con d1 y d2 de la reparación F8 representativa
+(C_s(I,A,AB) coeficiente1, resto W7/pesado cero), calculo
+Hessiana cargada W5 + W7 con compensador C_s, incluyendo
+series de A3⁻¹ y Cartan visibles. M0 17×14 rango5; L M1 N=0
+en color/débil; M0 X=−M1N y Schur S2=L(M2N+M1X) rank1
+en ambos, cuatro Goldstone por orientación en núcleo.
+Rango efectivo6 de10 a ε⁵, queda al menos4 pares 5.
+Es un test del ansatz de coeficientes compatibles, no
+amplitud física calculada. La 10/anti10 directa W7
+sumada por seis ternas permanece cero hasta ε⁷ en ese
+fondo, a ε⁶ también para √λ d*. W9 directo C4F3 adj²
+veto para toda estrella líder por carga y carácter signo:
+sólo una arista+Cartan si k∈P, o dos Cartan/par de
+raíces opuestas si k=K, cada monomio fijo por transposición
+impar que fija el componente. 32 decoraciones y 5
+asignaciones módulo formas, todos cero. No cubre
+correcciones pesadas W9 ni otros d2, ni es no-go de
+10 a todo orden. [Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-MASAS-CORREGIDAS.md).
+
 ## SU9 estrella desigual: cierre F8 neutral para cualquier coeficiente W7 compatible
 
 **19 diciembre UTC, 04:26.** Pin e1ff722. Se resuelve F8

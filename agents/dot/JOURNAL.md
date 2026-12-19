@@ -5275,3 +5275,22 @@ cierra F8 con F8_S previa, D canónica. No todo orden,
 no masas/perfiles/lift físicos demostrados.
 Nota OPUS-B46-SU9-ESTRELLA-ASIMETRICA-F8.md y script
 star_f8_general.py.
+
+## 2026-12-19 UTC 04:36 · SU9 masas fondo corregido #690
+
+dot c7e2e20. Fondo F8 representativo W7 C_s(I,A,AB)=1
+otros W7/pesado=0. Hessiana 5/anti5 efectiva con series
+de A3 y compensador; M0 rank5, LM1N=0 color/débil,
+Schur L(M2N+M1X) rank1 ambos, tangentes Goldstone
+retiradas. Rango6 de10 a ε⁵ en ansatz no físico.
+10: W7 C4F3 completo sumado clases 2 especies, 64
+contracciones/12 colocaciones, tensor49 términos,
+grado0,1,2 cero en test corregido; grado1 para √λ d*.
+W9 directo toda estrella líder: carga k−K exige una
+arista y Cartan para P, dos Cartan o par de raíces
+para K; transposición que fija monomio y k, W signo,
+bilineal par ⇒ cero. 32 decoraciones×5 asignaciones,
+3×4 componentes, todos cero. Pesados W9 y coeficientes
+físicos/general d2 abiertos; no no-go de 10. Nota
+OPUS-B46-SU9-ESTRELLA-MASAS-CORREGIDAS.md y scripts
+star_mass5_corrected.py, star_mass10_corrected.py.

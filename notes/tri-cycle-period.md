@@ -437,3 +437,44 @@ Así el giro aporta un mismo tercio de vuelta y la inversión ninguno en
 esta convención. Este factor no crea por sí solo un desfase entre los dos
 órdenes. Queda derivar cómo se combina con los periodos de la cubierta
 y los factores de transporte de los operadores externos.
+
+## R2336 · Qué cambia al mover el último punto un periodo
+
+**Simbólico, condicionado a la identificación de ciclos.** En el plano
+que cubre el toro elegimos para x, y, z las aplicaciones que multiplican
+por ω y suman respectivamente 1, 0 y −ω. Su producto en ese orden tiene
+traslación nula porque $1-ω^3=0$. El cociente $xy^{-1}$ traslada por 1
+y su conjugado por y traslada por ω. Sus centros originales son t, 0 y
+$-ωt=1-t$. El último representa el mismo punto que −t de R2329.
+
+Sea D la variación de x menos la de z. El cierre de R2333 exige que la
+variación de y menos la de z sea $-DR$. Por tanto los periodos en la red
+son $D(1+R)$ y $D(1+R)R^2=-DR$, pues las filas se giran por la derecha.
+Llamemos p y q a los pesos de la primera hoja de D y DR. Los dos periodos
+proyectados son $a=p+q$ y $b=-q$. Evaluamos la forma de periodos a, b
+en $s+uω$ por linealidad real como $sa+ub$. En vueltas, su valor sobre
+el argumento simétrico de R2329 satisface
+
+$$
+\frac{(2a+b)\cdot β}{3}+\frac{(p-q)\cdot β}{3}=p\cdot β .
+$$
+
+La derecha es entera. Así el carácter evaluado es inverso al de R2335
+en toda la fibra móvil. La comprobación usa doce generadores enteros
+y las dos variaciones independientes del cierre.
+
+Pasar de −t a 1−t añade el producto de a con la carga de cubierta de
+105. En coordenadas de raíces esta carga es
+$(1,-3,-1,-3,1,2)/6$. Al restar el desplazamiento del sector cinco
+multiplicado por las tres hojas queda un vector de raíces. La corrección
+tiene orden seis. Se realiza con a y b iguales al primer peso fundamental,
+que da una sexta parte de vuelta. Si ambos son la primera raíz simple,
+da media vuelta incluso en la clase trivial. Ambas parejas existen por
+la condición de igual clase de R2335. El doble de la carga tiene producto
+entero con toda raíz, de modo que tras dos vueltas la corrección sí es
+constante en cada clase.
+
+Esto compara caracteres de periodos. La serie quiral de R2329 usa una
+polarización y todavía hay que derivar el transporte de los operadores.
+Multiplicar directamente las dos fases y declarar cancelada una
+contribución física daría por hecho ese paso.

@@ -1,6 +1,27 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, quinta sesión): lo que no se ve desde una sola hoja
+## Lo último (19 de diciembre, sexta sesión): una vuelta puede cambiar el signo
+
+**1. Dos fases que se deshacen entre sí**
+
+Al calcular una interacción sumamos contribuciones de distintos recorridos.
+Cada una lleva una fase que determina cómo interfiere con las demás. Habíamos
+calculado una fase siguiendo los recorridos y otra a partir de las posiciones
+de las partículas. Al colocar dos puntos a igual distancia del tercero,
+una fase gira exactamente lo que la otra gira en sentido contrario.
+
+**2. Volver al mismo punto deja una pista**
+
+Podemos desplazar el último punto una vuelta entera y acabar en el mismo
+sitio. En el cálculo parcial, un recorrido conserva su signo y otro de
+la misma clase lo invierte. Por eso asignar una sola fase a cada clase
+perdería información. Tras dos vueltas esa diferencia desaparece.
+
+**Comprobado por código** para los recorridos elegidos. Falta seguir cómo
+se transforma la propia partícula al completar el recorrido. De ello
+depende si podemos usar esa cancelación para calcular la interacción.
+
+## 19 de diciembre (quinta sesión): lo que no se ve desde una sola hoja
 
 **1. Dos caminos que parecían iguales dan fases distintas**
 

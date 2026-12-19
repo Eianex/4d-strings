@@ -1,5 +1,16 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · La elección del recorrido afecta al signo
+
+**R2336, comprobado con aritmética exacta.** Con los ciclos marcados por
+la diferencia de las dos primeras patas y su imagen girada, la evaluación
+simétrica de R2329 invierte el carácter móvil de R2335. Mover el último
+punto un periodo añade una fase de orden seis debida al desplazamiento
+del sector. Dentro de una clase puede cambiar el signo. Dos periodos
+bastan para que la fase dependa solo de la clase. Falta derivar el
+transporte de los operadores antes de aplicar esta identidad a la suma
+quiral. [Cálculo y límites](notes/tri-cycle-period.md#r2336--qué-cambia-al-mover-el-último-punto-un-periodo).
+
 ## 19 de diciembre de 2026 · La fase depende de dos hojas
 
 **Comprobado por álgebra entera (R2335).** En los levantamientos de las

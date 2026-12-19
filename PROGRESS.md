@@ -1,5 +1,13 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · Los ceros forzados requieren dos recorridos pares
+
+**R2340, comprobado por álgebra exacta.** Con los tres perfiles externos
+fijos, las 108 combinaciones se reducen a cuatro respuestas salvo fase
+común. Solo 18 se anulan en todo el plano de corriente. Las demás dan
+tres módulos no nulos en dos cortes numéricos. Queda transportar también
+los coeficientes externos. [Cálculo](notes/tri-cycle-period.md#r2340--cuándo-desaparecen-las-cancelaciones-del-cálculo-sin-transporte).
+
 ## 19 de diciembre de 2026 · La factorización fija el perfil escalar
 
 **R2339, comprobado por álgebra exacta.** La red que conserva el signo

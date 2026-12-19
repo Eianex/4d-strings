@@ -1,6 +1,25 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, novena sesión): de doce sumas a dos
+## Lo último (19 de diciembre, décima sesión): cuándo se cancela la corriente
+
+Podemos llegar al mismo punto de un toro dando vueltas en dos direcciones.
+Al calcular una interacción, cada recorrido aporta una fase. Si dos
+contribuciones se compensan por simetría, la suma desaparece sin que
+importe cuánto vale cada una.
+
+Hemos seguido los dos tipos de vuelta por separado. En la parte del
+cálculo que ya conocemos, la cancelación solo es obligatoria cuando
+damos un número par de vueltas en ambas direcciones y las fases de las
+tres contribuciones cumplen una condición adicional. Una sola vuelta
+en cualquiera de las direcciones basta para perder esa garantía.
+
+**Comprobado por código.** De las 108 combinaciones examinadas, 18 se
+anulan por simetría. Las otras 90 dan valores distintos de cero en el
+cálculo numérico. Son formas de organizar la suma. Para saber si la
+interacción existe hay que seguir también cómo cambian las fases de
+las partículas al recorrer esos mismos caminos.
+
+## 19 de diciembre (novena sesión): de doce sumas a dos
 
 La rotación permitía tres combinaciones para la corriente. Al mirar
 cómo se reparten las cargas encontramos una condición más. De las seis

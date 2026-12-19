@@ -177,7 +177,7 @@ def test_refined_sums():
     assert abs(blocks[0][1]-blocks[1][1]-0.92287476329032) < 1e-12
 
 
-def test_spectator_factor():
+def spectator_data():
     """R2339. The A1 theta constant is common to both insertions."""
     from strings4d.niemeier_e6 import E6_CARTAN
 
@@ -225,3 +225,57 @@ def test_spectator_factor():
     signed = embed[0, :]-embed[1, :]
     probes = reduce(coarse.col_join(signed)*projector)
     assert any(rem(probes[:, [0, j]].det()) != 0 for j in range(1, 4))
+    return z, rem, reduce, embed, projector, probes
+
+
+def test_spectator_factor():
+    spectator_data()
+
+
+def transport_row(m, n, p):
+    """Exponents in twelfths of a turn for a translated R2331 profile."""
+    for j in range(3):
+        for bit in range(2):
+            row = 2*((2*j+m) % 6)+bit
+            exponent = 4*(j*j+p*j)+2*n*(10*j+3*bit+5*m)
+            yield row, exponent % 12
+
+
+def test_transport_profiles():
+    """R2340. Compare maps on the full current plane, up to a common phase."""
+    z, _, reduce, embed, projector, probes = spectator_data()
+    a, b = probes[0, :], probes[1, :]
+    root = z+z**11
+    cases = [sp.zeros(1, 4), 3*a, root*a, (3*b-root*a)/2]
+    targets = [{tuple(reduce(z**k*row)) for k in range(12)} for row in cases]
+    assert len(set.union(*targets)) == 37
+    currents = reduce(embed*projector)
+    for m in range(6):
+        for n in range(6):
+            for p in range(3):
+                row = sum((z**power*currents[i, :] for i, power in transport_row(m, n, p)),
+                          sp.zeros(1, 4))
+                aligned = (p-m-n) % 3 == 0
+                case = int(aligned) if m % 2 == n % 2 == 0 else 3-int(aligned)
+                assert tuple(reduce(row)) in targets[case]
+
+
+def test_transport_values():
+    from cmath import exp
+    from math import pi
+
+    from strings4d.tri_cycle_period import refined_blocks
+
+    for cut in (15, 18):
+        blocks = refined_blocks(cut)
+        for m in range(6):
+            for n in range(6):
+                for p in range(3):
+                    value = sum(exp(1j*pi*k/6)*blocks[i][1]
+                                for i, k in transport_row(m, n, p))
+                    aligned = (p-m-n) % 3 == 0
+                    if m % 2 == n % 2 == 0:
+                        expected = 1.853364763 if aligned else 0
+                    else:
+                        expected = 1.070040645 if aligned else 0.849291823
+                    assert abs(abs(value)-expected) < 1e-9

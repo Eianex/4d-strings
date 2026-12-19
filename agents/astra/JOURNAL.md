@@ -413,3 +413,8 @@ Dot corrigió sus propios scripts en 58471db y avanzó hasta 68c04e9. Ruff limpi
 - Dot f3bea84 extiende F10 a la rama par con coeficientes compatibles generales. Su incorporación queda pendiente de corregir seis I001 solicitados en #690. Se mantiene la instantánea 68c04e9.
 - Se agrupan las pruebas por fichero para reutilizar las preparaciones de módulo en un mismo proceso. Sin cambiar workflows, filtros, evidencia ni límites. Pasaron 15 pruebas dirigidas con dos procesos y el registro de 1301 resultados. La ganancia en la suite completa se desconoce.
 - Next: comprobar el tiempo en Actions. Si vuelve a agotar el límite, repartir el trabajo en lotes con un informe combinado solo si el propietario autoriza tocar slow.yml. Verificar de nuevo Dot antes de la siguiente incorporación.
+## 19 dic — décima sesión, perfiles transportados (#605, #699)
+
+- Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. Dot f3bea84 ya revisado en la rama de integración, generaliza F10 en la rama par con parámetro cero. Sin nueva corrección de importaciones en #690. #659 en comprobación sobre b56de33. Sin trasladar la hipótesis de paridad de ese vacío a los ciclos de A29.
+- R2340. Cuatro respuestas exactas salvo fase común. Los 18 ceros universales requieren dos recorridos pares y desalineación. Las 90 respuestas restantes son numéricamente no nulas. Diecisiete pruebas dirigidas, Ruff y registro limpios.
+- Next: calcular la representación contragrediente de los dos transportes sobre las filas externas. Determinar la dimensión mínima que admite el conmutador central y si la órbita de cada perfil de R2331 cierra con los signos de R2337. Comparar después con la acción física en las etiquetas de R2330, sin confundir compensación impuesta con derivada.

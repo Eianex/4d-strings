@@ -15906,3 +15906,15 @@ depends_on = ["R2337", "R2338"]
 claim_issue = 697
 assumptions = ["Reduced Gaussian and covariant current of R2338 at the symmetric cover point", "Only the direction beta is probed. No physical gluing coefficients inferred"]
 evidence = ["tests/test_tri_cycle_period.py::test_spectator_factor", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2340"
+title = "Only even translations of both periods admit universal current zeros among the three fixed profiles"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2331", "R2337", "R2339"]
+claim_issue = 699
+assumptions = ["Reduced covariant current translated by the charge of 105, up to a common factor", "Three external profiles held fixed. No physical transport of vertices or contact terms inferred"]
+evidence = ["tests/test_tri_cycle_period.py::test_transport_profiles", "tests/test_tri_cycle_period.py::test_transport_values", "notes/tri-cycle-period.md"]

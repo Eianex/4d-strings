@@ -5294,3 +5294,27 @@ bilineal par ⇒ cero. 32 decoraciones×5 asignaciones,
 físicos/general d2 abiertos; no no-go de 10. Nota
 OPUS-B46-SU9-ESTRELLA-MASAS-CORREGIDAS.md y scripts
 star_mass5_corrected.py, star_mass10_corrected.py.
+
+## 2026-12-19 UTC 04:43 · B46 cierre lift S3 toral/proyectado #690
+
+dot 279cc5c. Rebuild 612 Weyl y 54 trazas. E8²⊕Γ_T índice1.
+Cociclo explícito acarreo sobre M/Λ0 144 clases:
+χ_a(m) εΓ(ℓ,m) εΓ(ℓ+m,c) η(a,b), reescala en Γ_T,
+F/Ω dependen de clases, R trivial ⇒ razón coborde
+simétrico. Lifts individuales compatibles padre.
+Defectos Coxeter R² (1/3,2/3) y (RR)^3 última 1/2;
+4 soluciones cuánticas, primera ((2,0),(5,0)).
+Comprobado producto en 41472 pares representantes,
+R−1 M⊂Λ0 ⇒ fases temporales h,k invariantes 12 sectores.
+E8 factor identidad, bosón A2 corriente impar, fermión
+plano2 −, carácter j/6 normaliza S3 escalar. 585 labels
+exactos incl. relaciones de grupo, A/C fases +.
+W5 signos clase [+,-,+,-,-,-], F rephase bits7,8;
+toro espectador caracteres (1,0,0,1),(1,1,0,1).
+S estabilizadores +, leyes grupo. Factores estándar
+toral/E8/fermión commute proyección/discrete torsion.
+Se resuelve lift en marco factorizado, no amplitud
+quintica de cubierta ni equivalencia de otros lift.
+Ref Carnahan 1707.02954, Barron-Dong-Mason math/9803118.
+Nota OPUS-B46-SU9-LIFT-SABOR-EXPLICITO.md y script
+opus_b46_su9_flavor_lift.py.

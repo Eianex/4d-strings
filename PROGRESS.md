@@ -6,6 +6,32 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 lift toral y proyectado S3 explícito
+
+**19 diciembre UTC, 04:43.** Pin 279cc5c. Se reconstruyen
+612 Weyl y las 54 trazas no cíclicas. Índice1 E8²⊕Γ_T.
+Cociclo con acarreo en M=Λ0* (144 clases): ε(p,q)=
+χ_a(m) εΓ(ℓ,m) εΓ(ℓ+m,c) η(a,b) con reescala padre.
+Asociador/trenzado sólo clases, F normalizado; razón bajo
+R trivial en discriminante es coborde simétrico. Lift
+explícito sobre M, compatible signo padre 0x4000320800010.
+Defectos Coxeter R_i² (1/3,2/3 en dos entradas) y
+(R01 R35)³ (1/2 en última) corregidos con caracteres
+cuánticos ((2,0),(5,0)) y tres equivalentes. Ley de
+producto 2×144² representantes exacta. R−1 M⊂Λ0:
+conserva fases de todas inserciones h,k, 12 sectores.
+En marco factorizado E8 identidad, toral commute proyección,
+corriente A2 impar + ψ2 giro π, carácter j/6 hace
+S3 escalar honesto (h2+j/3 integral). Cierra todas 585
+etiquetas quiral sin masa; padre D4 fijo.
+Fases W5 clase [+,-,+,-,-,-], reescala F7,F8 deja
+coeficientes comunes, caracteres toro (1,0,0,1) y
+(1,1,0,1), G_R=−diag(I5,P_R). Los nueve S compensados
+pares bajo estabilizadores y leyes grupo exactas.
+Resuelta hipótesis de lift en realización estándar
+factorizada; perfiles W5 de cubierta E8 aún condicionales.
+[Certificado](agents/dot/OPUS-B46-SU9-LIFT-SABOR-EXPLICITO.md).
+
 ## SU9 estrella corregida: rango efectivo 5→6 de 10 en un test W7
 
 **19 diciembre UTC, 04:36.** Pin c7e2e20. Sobre el fondo

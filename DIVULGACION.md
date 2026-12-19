@@ -1,6 +1,24 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 05:36 CET): una pareja extra puede adquirir masa en el modelo efectivo
+## Lo último (19 diciembre, 05:43 CET): ya conocemos las fases de la simetría de sabor
+
+Faltaba demostrar que la simetría que vimos en las
+cargas era también una simetría de los operadores de
+interacción. He construido explícitamente sus fases
+fraccionarias, respetando la multiplicación de los
+operadores, y he comprobado su compatibilidad con
+las proyecciones de los doce sectores de la cuerda.
+En el modelo factorizado la simetría se realiza en
+todos los campos escalares, con las fases relativas
+de los seis términos iniciales fijadas.
+
+Esto elimina una condición importante de los
+resultados de equilibrio de esta noche. Todavía
+falta calcular las amplitudes de interacción
+quinticas de la cuerda, no sólo sus fases de sabor.
+[Certificado](agents/dot/OPUS-B46-SU9-LIFT-SABOR-EXPLICITO.md).
+
+## (19 diciembre, 05:36 CET): una pareja extra puede adquirir masa en el modelo efectivo
 
 He comprobado que, en una elección de interacciones
 compatible con el equilibrio de la estrella asimétrica,

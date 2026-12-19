@@ -1,12 +1,14 @@
 # Avances de todas las ramas
 
-## 18 de diciembre de 2026 · Cuándo cuatro planos equivalentes permiten tres familias
+## 19 de diciembre de 2026 · Qué explica la simetría de los cuatro planos y qué sigue abierto
 
 **La simetría.** En la construcción de cuatro planos, una regla de pegado determina qué planos pueden intercambiarse. Dentro de las hipótesis de la red, que los cuatro den tres puntos fijos al elegirlos por turno equivale a un único tipo de pegado. El recuento finito y sus equivalencias están comprobados en Lean (R5000–R5004). La identificación de esos puntos con familias físicas requiere estudiar sus cargas y su quiralidad.
 
 **Las fuerzas.** En una distribución concreta de 27 estados entre tres grupos de cargas, los valores medidos para los quarks fijan la hipercarga. Su normalización relativa a la fuerza débil es cinco tercios exactamente cuando las dos corrientes que la componen tienen el mismo nivel. Las cargas se han calculado con aritmética exacta y la equivalencia está comprobada en Lean (R5012). También se han formalizado las cotas de normalización y la selección de giros bajo las hipótesis indicadas en [R5005–R5011](notes/opus-b-democracy.md).
 
 **Qué se puede trasladar entre construcciones.** Las 27 combinaciones de los puntos fijos llevan tres etiquetas simultáneas. En ellas se conserva el cálculo leptónico de R5012. R5013–19 formalizan la aritmética hexagonal, el grupo cíclico de tres puntos y el filtro de carga que deja un único sector candidato para antiquarks ligeros en la extensión estudiada. R5020 verifica la cuenta de tres familias netas y nueve pares adicionales a partir del espectro de R2245. Las pruebas en Lean toman como entrada las hipótesis físicas de cada construcción.
+
+**Dónde buscar los antiquarks.** En el modelo de puntos fijos, la regla de tres clases que organiza las cargas también impide obtener allí los antiquarks ligeros con la quiralidad buscada. En la extensión de R5017, el único sector candidato coincide con el de R2121–22. Con las hipótesis de R2124 queda una sola distribución de cargas y no caben ambos tipos a la vez. Este límite no se aplica automáticamente a otros modelos.
 
 **La prueba física pendiente.** El índice con signo de R067 muestra por qué es necesario conservar todas las cargas al contar familias. En R2206 aparecen fuerzas no abelianas con los cuatro planos intercambiables. Queda por comprobar cómo actúan sobre la materia. Por otra vía, la permutación de tres bloques de R2245 da tres familias netas al identificar las representaciones por pesos restringidos. Sigue abierta la conexión entre ambas construcciones y las tres familias observadas.
 

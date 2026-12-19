@@ -1,6 +1,6 @@
 # Divulgación: todas las ramas
 
-## Lo último (18 de diciembre, síntesis): ¿qué une las tres familias y las fuerzas?
+## Lo último (19 de diciembre, síntesis): ¿qué une las tres familias y las fuerzas?
 
 **1. Cuatro maneras de hacer la misma cuenta.**
 
@@ -12,11 +12,11 @@ La respuesta depende de cómo se unen los planos. De todas las maneras de unirlo
 
 Al repartir 27 estados entre tres grupos de cargas, se puede construir la hipercarga combinando dos corrientes. Las cargas conocidas de los quarks fijan cuánto aporta cada una. Si ambas tienen la misma normalización, la de la hipercarga respecto a la fuerza débil sale cinco tercios. También funciona al revés. Lo hemos comprobado con aritmética exacta y en Lean, suponiendo esa distribución de partículas.
 
-En los puntos fijos, cada estado lleva a la vez tres etiquetas. Eso da 27 combinaciones, pero distribuye las cargas de otra manera. La parte de los leptones conserva la misma relación entre las fuerzas. Para los antiquarks de menor energía, las reglas de carga dejan una única posibilidad en la extensión estudiada. Aún hay que comprobar si allí aparecen con la quiralidad adecuada.
+En los puntos fijos, cada estado lleva a la vez tres etiquetas. Eso da 27 combinaciones, pero distribuye las cargas de otra manera. La parte de los leptones conserva la misma relación entre las fuerzas. Para los antiquarks de menor energía, las reglas de carga dejan una única posibilidad en la extensión estudiada. Con las restricciones estudiadas, esa posibilidad admite una sola distribución de cargas. Los dos tipos de antiquark que necesitamos no caben juntos. Es una limitación de esta construcción concreta.
 
 **3. La prueba que falta.**
 
-También encontramos otra construcción que da tres familias al restar las partículas de quiralidad opuesta. Esa resta puede ocultar parejas adicionales. La siguiente pregunta es si una misma construcción explica la simetría de los planos y contiene partículas con las cargas y las interacciones que medimos. Esa conexión sigue abierta.
+También encontramos otra construcción que da tres familias al restar las partículas de quiralidad opuesta. En el espectro estudiado, esa resta oculta nueve parejas adicionales. La cuenta se ha comprobado en Lean a partir del espectro calculado por código. La siguiente pregunta es si una misma construcción explica la simetría de los planos y contiene partículas con las cargas y las interacciones que medimos. Esa conexión sigue abierta.
 
 ## 18 de diciembre (séptima entrada): las cuentas del mejor candidato, comprobadas a máquina
 

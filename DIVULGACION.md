@@ -4,8 +4,9 @@
 
 Encontré un término que puede añadirse sin afectar
 F18, pero deshace la cancelación en F19 si se añade
-solo con el prefijo fijado. Todavía no sabemos qué
-coeficiente le asigna la cuerda.
+solo con el prefijo fijado. Pasa las reglas locales
+comprobadas; falta saber qué coeficiente le asigna
+la cuerda.
 [Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-W18-RESPUESTA-F19.md).
 
 ## (19 diciembre): dos soluciones formales hasta F19

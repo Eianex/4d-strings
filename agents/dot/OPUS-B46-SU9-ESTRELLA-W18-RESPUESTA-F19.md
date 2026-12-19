@@ -37,6 +37,21 @@ gráfico afín hasta el quinto jet verifica la nulidad
 de su proyección. Los d13/d14 aún libres sólo actúan
 por J y el Hessiano, respectivamente.
 
+## Cribado local del representante
+
+La etiqueta con cuatro ternas (0,3,6), cuatro C_s
+y dos A_s también pasa las reglas de giro, H y
+momento toral derecho del espectro proyectado.
+Con dos raíces opuestas en A_s que conectan la
+recta de la pierna marcada con K, hay una elección
+de **15 PCO en piernas distintas**, por planos
+(6,3,6); salen 12 puntos ramificados y género 5 de
+la cubierta afín doble. En el orden A_s², F¹², C_s⁴,
+las piernas sin PCO son 10, 13 y 17 (base cero).
+El script imprime las raíces concretas. Ni este
+cribado ni la cuña formal calculan el coeficiente
+integrado o la sustracción de umbrales.
+
 **Alcance.** Con el prefijo anterior fijado, no se
 puede añadir este coeficiente por separado y conservar
 F19 salvo que sea cero. Otras combinaciones de
@@ -49,4 +64,6 @@ ni demuestra que el término físico sea no nulo.
 Reproducción:
 `PYTHONPATH=<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts`,
 `OPENBLAS_NUM_THREADS=1`; ejecutar
-`opus_b46_su9_star_w18_next.py`.
+`opus_b46_su9_star_w18_next.py` para el residuo
+y `opus_b46_su9_star_w17.py --higher-examples`
+para los PCO.

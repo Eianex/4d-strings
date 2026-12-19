@@ -124,7 +124,7 @@ def witness_order(data, R, ds):
     print("Both missing minority weights cost >=2 each in the witness", flush=True)
 
 
-def local_screen(saved, right, mom, sing, fam):
+def local_screen(saved, right, mom, sing, fam, *, higher=False):
     from opus_b46_su9_w5_screens import helper
     from strings4d.front_a3 import Z6II_V
 
@@ -183,7 +183,18 @@ def local_screen(saved, right, mom, sing, fam):
     xq = q(tuple(sum(weights[i][j] for i in (5, 6, 7)) for j in range(len(weights[0]))))
     (xp,) = mom[xg, xq, xh]
     X = (xg, xh, xp)
-    L = lcm(*(x.denominator for _, _, p in fs + Cs + list(S.values()) + [X] for x in p))
+    adj = []
+    if higher:
+        g, h = (3, 1), (Fraction(-1, 2), 0, Fraction(-1, 2))
+        moment = set()
+        for i in (5, 6, 7):
+            for j, k in ((i, 8), (8, i)):
+                v = q(tuple(a - b for a, b in zip(weights[j], weights[k], strict=True)))
+                (p,) = mom[g, v, h]
+                moment.add(tuple(p))
+        (p,) = moment
+        adj = [(g, h, p)] * 2
+    L = lcm(*(x.denominator for _, _, p in fs + Cs + list(S.values()) + [X] + adj for x in p))
 
     @cache
     def opts(h, p):
@@ -306,6 +317,30 @@ def local_screen(saved, right, mom, sing, fam):
 
     assert all((g[0] + 3 * g[1]) % 2 == 1 for g, _, _ in fs)
     assert [(g[0] + 3 * g[1]) % 2 for g, _, _ in Cs] == [1, 0]
+    if higher:
+        from opus_b46_su9_star_w7_flat import orders
+
+        # A_s^2 may use the two opposite roots between K and the row
+        # of the marked F. The six weights have the same right momentum.
+        t = orders()[0]
+        labels = [(-1, adj, 0, [t] * 4)]
+        labels += [
+            (i, [S[i], *adj], 3, [FIBRES[i][0], *[(0, 3, 6)] * 3]) for i in (12, 15, 18, 21, 23, 26)
+        ]
+        for idx, extra, a, tt in labels:
+            legs = [*extra, *[fs[i] for u in tt for i in u], *[Cs[0]] * a, *[Cs[1]] * (4 - a)]
+            twist = [sum(g[j] for g, _, _ in legs) % m for j, m in enumerate((6, 2))]
+            hc = tuple(-1 - sum(h[j] for _, h, _ in legs) for j in range(3))
+            target = tuple(-int(L * sum(p[j] for _, _, p in legs)) for j in range(6))
+            expected = (6, 3, 6) if idx == -1 else ((7, 3, 6) if idx in (23, 26) else (6, 3, 7))
+            assert not any(twist) and hc == expected
+            g = genus(a, 12, extra)
+            assert g == (5 if idx == -1 else 7)
+            counts = tuple(map(int, hc))
+            proof = local_options(legs, counts, target, proof=True)
+            print("higher label", idx, tt, "H", hc, "target", target, "genus", g, flush=True)
+            print("higher PCO", idx, proof, flush=True)
+        return
     result = {}
     for i, ns in formal.items():
         feasible = i not in (2, 5, 8)
@@ -426,4 +461,4 @@ if __name__ == "__main__":
     else:
         saved, right, mom = rebuild()
         sing, _, fam = spectrum(saved, right, mom)
-        local_screen(saved, right, mom, sing, fam)
+        local_screen(saved, right, mom, sing, fam, higher="--higher-examples" in sys.argv)

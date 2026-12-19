@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-19 UTC 16:42 · B46 SU9, PCO de los siete representantes
+
+W18 neutro: 15 PCO distintos, (6,3,6), cubierta g=5.
+W19²: seis testigos retienen 16 PCO distintos y g=7.
+Se eliminan vetos locales, no se evalúan integrales.
+[Neutro](OPUS-B46-SU9-ESTRELLA-W18-RESPUESTA-F19.md) ·
+[Espectadores](OPUS-B46-SU9-ESTRELLA-W21-U.md).
+
 ## 2026-12-19 UTC 16:36 · B46 SU9, contraejemplo neutro al siguiente jet
 
 Un contacto impar W18 de cuatro ternas, todas con C_s,

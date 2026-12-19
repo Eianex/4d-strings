@@ -12,7 +12,8 @@ que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 entra libremente en F18, pero deja un residuo
 exacto en siete filas F19 con el prefijo fijado.
 Ni las 16 libertades tardías de d12 lo cambian.
-No es una evaluación de su coeficiente físico.
+La etiqueta permite 15 PCO locales, con cubierta
+de género 5, pero falta su coeficiente físico.
 [Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-W18-RESPUESTA-F19.md).
 
 ## SU9 estrella: dos testigos formales hasta F19

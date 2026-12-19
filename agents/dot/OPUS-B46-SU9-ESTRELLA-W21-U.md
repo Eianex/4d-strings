@@ -101,9 +101,18 @@ los testigos no nulos formales de W17⁴;
 también se obtienen directamente testigos
 W19² al vestir dos veces la primera pierna
 de la terna corta en esos ejemplos.
-No se calculan sus integrales de cuerda.
+Los seis representantes W19² también pasan
+giro, H, momento derecho y un emparejamiento
+de 16 PCO en piernas distintas: (6,3,7) para
+12/15/18/21 y (7,3,6) para 23/26. Cada cubierta
+afín doble tiene género 7. Las dos A_s no añaden
+ramificaciones. No se calculan sus integrales
+de cuerda.
 
 Reproducción:
 `PYTHONPATH=<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts`,
 `OPENBLAS_NUM_THREADS=1`; ejecutar
-`opus_b46_su9_star_w21_u.py`.
+`opus_b46_su9_star_w21_u.py` para U,
+`opus_b46_su9_star_w21_witness.py` para los seis
+valores formales y `opus_b46_su9_star_w17.py --higher-examples`
+para el cribado de PCO.

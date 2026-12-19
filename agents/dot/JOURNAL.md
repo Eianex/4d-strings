@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, continuación escalar W18
+
+El Fourier angular mejora la cota de a+b−2
+a 2 max(a,b)−2. En 131 053 cortes se obtiene
+|Re(s)|<1/12, con 4 pares responsables en
+cada extremo. El corte racional explícito
+tiene el mismo límite. Germen del bloque
+de umbral, no una amplitud física a momento
+finito ni un signo integrado.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-FRANJA-G5.md).
+
+
 ## 2026-12-19 UTC · B46 SU9, norma del corte de ramas
 
 Dos anclas y 16 cuartetos por divisor. El

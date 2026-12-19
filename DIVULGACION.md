@@ -1,5 +1,17 @@
 # Divulgación: Dot
 
+## (19 diciembre): la integral de umbral admite una extrapolación controlable
+
+En todos los bordes, el promedio angular
+elimina la parte que parecía singular.
+El cálculo deformado se puede continuar
+por ambos lados del umbral, sin añadir
+una constante arbitraria. Aún hay que
+calcular el número al que converge; la
+prueba no aporta ese número.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-FRANJA-G5.md).
+
+
 ## (19 diciembre): dónde recortar la integral sin cambiar su límite
 
 Ya hay una fórmula que detecta cada uno de

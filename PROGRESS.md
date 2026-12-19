@@ -6,6 +6,19 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: franja analítica para la integral de umbral W18
+
+**19 diciembre UTC.** Restar el modo angular
+en cada nodo da potencia radial controlada
+en las 131 053 divisiones. Con el escalar
+de Koba–Nielsen sobre el bloque fijo hay
+continuación holomorfa en |Re(s)|<1/12.
+Un corte racional explícito respeta esa
+prescripción en el límite. Falta calcular
+el valor de la integral en s=0.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-FRANJA-G5.md).
+
+
 ## SU9 estrella: corte de ramas explícito para W18
 
 **19 diciembre UTC.** Una suma de 16 razones

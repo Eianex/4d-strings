@@ -1,9 +1,11 @@
 """Minimum radial degree of each marked partition in a fixed g5 picture."""
 
+import argparse
 from collections import Counter
 from fractions import Fraction as F
 from functools import cache
 from itertools import combinations
+from math import ceil
 
 import sympy as sp
 from opus_b46_su9_flavor_monoid import rebuild
@@ -13,8 +15,8 @@ from opus_b46_su9_toral import projector
 from strings4d.leech import short_vectors_exact
 
 
-def run(saved, right, mom, shift):
-    dat = data(saved, right, mom)
+def run(saved, right, mom, shift, *, external=None):
+    dat = data(saved, right, mom) if external is None else external
     omit = (3, 11, 15)
     names, legs, mm, G, roots = dat
     d, ib, gi, st, tab, w, support = saved
@@ -132,6 +134,9 @@ def run(saved, right, mom, shift):
     gap = []
     marginal = []
     kmax = 0
+    bounds = {}
+    raw_bounds = {}
+    counts_by_slope = Counter()
     all0 = set(range(18))
     # Coefficients of the three future null momenta n,u,v in a mostly-plus metric.
     ray = tuple(
@@ -150,6 +155,50 @@ def run(saved, right, mom, shift):
     )
     assert tuple(map(sum, zip(*ray, strict=True))) == (0, 0, 0)
 
+    # All right PCO exponents differ from the unraised reference by
+    # integers. The physical left has the same fraction by monodromy.
+    ref = {}
+    for i, j in combinations(range(18), 2):
+        spin_i = int(i in (11, 15))
+        spin_j = int(j in (11, 15))
+        u = sum(
+            x * y * m
+            for x, row in zip(M[i], G, strict=True)
+            for y, m in zip(M[j], row, strict=True)
+        )
+        u += sum(x * y for x, y in zip(H[i], H[j], strict=True))
+        u -= (6 - 3 * spin_i) * (6 - 3 * spin_j)
+        u -= 18 * spin_i * spin_j
+        ref[i, j] = u
+
+    def record_one(table, S, K2, delta, why):
+        # s = alpha' t**2; the radial exponent is delta + s K2/2.
+        if not K2:
+            assert delta > 0
+            return
+        sign = 1 if K2 > 0 else -1
+        ratio = 2 * delta / abs(K2)
+        row = tuple(S), K2, delta, why
+        if sign not in table or ratio < table[sign][0]:
+            table[sign] = (ratio, [row])
+        elif ratio == table[sign][0]:
+            table[sign][1].append(row)
+
+    def record(S, K2, hl, hr, why, *, marginal=False):
+        counts_by_slope[K2] += 1
+        frac = F(sum(ref[i, j] for i, j in combinations(S, 2)), 36) % 1
+        if hr:
+            assert (hr - frac).denominator == 1, (S, hr, frac)
+        a = frac + ceil(hl - frac)
+        b = frac + ceil(hr - frac)
+        assert a >= hl and b >= hr
+        raw = hl + hr - 2
+        if not marginal:
+            record_one(raw_bounds, S, K2, raw, why)
+        else:
+            assert (a, b) == (F(1, 2), F(3, 2))
+        record_one(bounds, S, K2, 2 * max(a, b) - 2, why)
+
     for k in range(2, 10):
         for S in combinations(range(18), k):
             if k == 9 and 0 not in S:
@@ -162,6 +211,7 @@ def run(saved, right, mom, shift):
             if hl > 2:
                 stats[k, "left-only"] += 1
                 gap.append(hl - 2)
+                record(S, K2, hl, F(0), "left-only")
                 continue
             ts = set(S)
             n = int(11 in ts) + int(15 in ts)
@@ -178,6 +228,7 @@ def run(saved, right, mom, shift):
             stats[k, total > 2] += 1
             if total > 2:
                 gap.append(total - 2)
+                record(S, K2, hl, hr, "fixed picture")
             else:
                 bad[k, hl, hr, sig, n, int(omit[0] in ts)] += 1
                 rows = {}
@@ -198,8 +249,10 @@ def run(saved, right, mom, shift):
                     residual[sig0] += 1
                     assert (hl, best, K2) == (F(1, 2), F(3, 2), 2)
                     marginal.append(set(S))
+                    record(S, K2, hl, best, "formerly marginal", marginal=True)
                 else:
                     gap.append(hl + best - 2)
+                    record(S, K2, hl, best, "adapted picture")
         print(
             "degree",
             k,
@@ -236,8 +289,42 @@ def run(saved, right, mom, shift):
         flush=True,
     )
     print("Strict nonmarginal gap", min(gap), "maximum |K^2|", kmax, flush=True)
+    assert sum(counts_by_slope.values()) == 131053
+    assert raw_bounds[-1][0] == F(1, 48) and raw_bounds[1][0] == F(1, 30)
+    assert bounds[-1][0] == bounds[1][0] == F(1, 12)
+    for sign, axial in ((-1, 11), (1, 15)):
+        assert {S for S, _, _, _ in bounds[sign][1]} == {
+            tuple(sorted((i, axial))) for i, name in enumerate(names) if name == "F6"
+        }
+    for label, table in (("original strict cuts", raw_bounds), ("averaged cuts", bounds)):
+        for sign, (ratio, examples) in sorted(table.items()):
+            print(label, "boundary direction", sign, "ratio", ratio, "ties", len(examples))
+            print("Representative legs", examples[:2])
     return stats, bad, hmins, adaptive, residual, min(gap)
 
 
+def pinned_job():
+    """Recover the lattice frame without rebuilding unrelated massless states."""
+    from opus_b46_su9_neutral_g5_algebraic import monodromy
+    from opus_b46_su9_neutral_g5_left import charges
+    from opus_b46_su9_neutral_g5_right_pair_ball import inputs
+    from opus_b46_su9_right_frame import right_engines
+
+    external, info = inputs()
+    frame, models, old, _ = right_engines()
+    G, rb = frame[1], frame[6]
+    assert -rb * G * rb.T == external[3]
+    saved = frame[:6], old[0].I.basis, old[0].I.Ginv, None, None, None, None
+    shift = sp.Matrix([models[0].h])
+    _, R = monodromy(saved, external, charges(saved, external, shift))
+    assert all(R[i, j] == F(info["right_base"][i][j]) for i, j in combinations(range(18), 2))
+    return run(saved, None, None, shift, external=external)
+
+
 if __name__ == "__main__":
-    run(*rebuild(with_shift=True))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--rebuild", action="store_true", help="rebuild the full pinned spectrum")
+    if parser.parse_args().rebuild:
+        run(*rebuild(with_shift=True))
+    else:
+        pinned_job()

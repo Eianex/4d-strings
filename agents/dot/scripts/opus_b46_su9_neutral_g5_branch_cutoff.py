@@ -1,6 +1,7 @@
 """Projective cutoff norms for the 64 marginal divisors of the W18 branch base."""
 
 from itertools import combinations, product
+from math import prod
 
 
 def reflect(S):
@@ -52,6 +53,13 @@ def norms_sq(points):
     return {S: sum(term(*q) for q in rows) for S, rows in blocks()}
 
 
+def smooth_weight(points, epsilon, power=1):
+    """Projective rational threshold cutoff (square norms, no square roots)."""
+    assert epsilon > 0 and power >= 1 and isinstance(power, int)
+    delta = epsilon ** (2 * power)
+    return prod(h**power / (h**power + delta) for h in norms_sq(points).values())
+
+
 def check():
     from fractions import Fraction as F
 
@@ -61,6 +69,7 @@ def check():
     assert norms_sq(B) == norms_sq(U)
     J = [(-x, y) for x, y in B[::-1]]
     assert norms_sq(J) == {reflect(S): z for S, z in norms_sq(B).items()}
+    assert 0 < smooth_weight(B, F(1, 100)) == smooth_weight(J, F(1, 100)) < 1
 
     C = [(complex(x, (i % 5 - 2) / 30), complex(y)) for i, (x, y) in enumerate(B)]
     C1 = [(-z.conjugate(), w.conjugate()) for z, w in C[::-1]]

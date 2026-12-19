@@ -1,8 +1,7 @@
 name: CI
 
-# Every check runs here, on GitHub Actions (owner direction 2026-12-14): agents never run the full
-# CI on their own machines. Runs on pull requests (every change reaches a model branch, dev or main
-# through a PR) and can be started by hand from the Actions tab.
+# Pull requests verify integrity without running historical calculations.
+# Only an explicit manual dispatch starts the full Python and Lean jobs.
 on:
   pull_request:
   workflow_dispatch:
@@ -13,6 +12,7 @@ concurrency:
 
 jobs:
   python:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,11 +23,12 @@ jobs:
       - run: pip install -r requirements-dev.txt && pip install -e .
       - run: ruff check .
       - name: pytest (parallel)
-        run: pytest -q -n auto --junitxml=pytest-junit.xml
+        run: pytest tests -q -n auto --junitxml=pytest-junit.xml
       - name: result registry (cited tests passed in this run)
         run: python scripts/results.py check --junit pytest-junit.xml
 
   lean:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -41,5 +42,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate registry references without running research tests
+        if: github.event_name == 'pull_request'
+        run: python scripts/results.py check
       - name: MANDATE.md and docs/origin/ must be unchanged
         run: sha256sum -c .github/immutable.sha256

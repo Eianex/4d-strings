@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: doce F espectadoras descartadas también en F20
+
+**19 diciembre UTC.** El tercer jet de W17 y el
+primer jet de W19 no dan fuente espectadora en el
+lift factorizado. Los contactos se vetan por Cartan
+y estabilizadores; las hojas mínimas siguen en
+N hasta t³ y las subidas hasta t¹. Sigue abierto el
+resto de F20. [Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-W20-DOCE-F.md).
+
 ## SU9 estrella: diagnóstico separado en F19
 
 **19 diciembre UTC.** El residuo W6 a t¹³ cae en

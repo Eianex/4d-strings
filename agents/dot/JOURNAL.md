@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC 16:07 · B46 SU9, doce F espectadoras F20
+
+main d21cc47; dev ed1d7d3; dot 03a1c4f;
+Opus-high 08a8e51 (físico 8a7f6b8), Opus-b 92e481b
+(handoff 0f40b28), Astra 4ee6ebe (R2348 #722/#723,
+otro bloque). #130/#605/#606/#690 revisados.
+W17 t³ y W19 t¹ se anulan por estabilizadores,
+paridad y Cartan, y por Q5/Q6 en N hasta t³
+y hojas superiores en N a t¹. Sector doce F/S
+cerrado a F20, no el neutro ni tres F.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W20-DOCE-F.md).
+
 ## 2026-12-19 UTC 15:54 · B46 SU9, diagnóstico F19
 
 Punto de partida 7fc7774. Residuo bruto W6 a t¹³:

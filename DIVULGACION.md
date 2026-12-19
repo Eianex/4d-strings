@@ -1,5 +1,12 @@
 # Divulgación: Dot
 
+## (19 diciembre): las doce fundamentales no bloquean F20
+
+Los términos espectadores de ese sector siguen
+sin dar una fuente en F20. Es una restricción
+del modelo formal, no aún una solución de todos
+los términos de F20. [Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-W20-DOCE-F.md).
+
 ## (19 diciembre): qué falta en F19
 
 El siguiente residuo conserva la misma reparación

@@ -5376,3 +5376,24 @@ W20 adjunto único vetado por transposición. Directo
 W22 primera ventana no excluida, sin testigo.
 No extrapolar a VEVs corregidos ni a denominadores
 de contribuciones efectivas con 12F.
+
+## 2026-12-19 UTC 05:18 · testigo gauge W22 y cota pesada #690
+
+dot ee35f5d. C7 F12 A_s³, cuatro copias de una TRI,
+proyección alternante por S3; 7 formas con 12 contracciones
+y dos acciones exteriores de A, más una A sobre F.
+Fila 10 para tres componentes SM: [x₁(x₃y₃−x₂y₂),
+cíclico, 0]. (5,−16,9,0) en estrella desigual.
+Árboles de X/Y f=3+9m, n_C=4+3m ⇒ d≥7+11m.
+Cinco tipos W18 tras Q5, todos con hoja P5_C4 o Q7.
+Trece W20 tras filtro de hojas; vetos de peso visible y
+restricción a P dejan tres tipos con P14=X F⁹ C⁴.
+Jet P14 en 10/anti10: fondo volumen P, mapa diagonal
+escalar en P por permutación compensada, 2ª derivada
+cero (cinco índices visibles). GL2 del vértice F3 vuelve
+a vetar esos árboles. W22 primera ventana gauge fija
+también tras pesado, no predicción de masa física ni
+veto para VEVs corregidos. Proyección 612: transporte
+exacto de etiqueta derecha en el bloque C y adj; 6 TRI
+×16 repartos compatibles, los 96 con 19 PCO en patas
+distintas. Filtro local, no suma de bloques ni integral.

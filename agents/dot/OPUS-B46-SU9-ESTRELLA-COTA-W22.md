@@ -25,7 +25,7 @@ todos los adjuntos preservan la separación visible–oculta.
 Por invariancia SU9, una expresión homogénea con f F y n
 anti84 (incluidos C₊, C₋), y cualquier número de adjuntos, es
 GL9-semiinvariante: bajo g multiplica por
-(det(g)^{(f-3n)/9}). Se obtiene separando g en un escalar
+det(g)^((f−3n)/9). Se obtiene separando g en un escalar
 central y un elemento SL9. Esto vale también coeficiente a
 coeficiente para la eliminación pesada formal, que es gauge
 equivariante y puede introducir inversas del adjunto; el argumento

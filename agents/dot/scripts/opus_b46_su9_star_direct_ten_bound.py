@@ -3,7 +3,6 @@
 from itertools import permutations
 
 import sympy as sp
-
 from opus_b46_su9_flavor_monoid import GRID
 from opus_b46_su9_star_all_flavors import ASS
 from opus_b46_su9_star_w7_flat import orders

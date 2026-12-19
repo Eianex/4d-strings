@@ -6,6 +6,29 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella líder: testigo gauge W22 y cota efectiva W22
+
+**19 diciembre UTC, 05:18.** En el fondo fijo de B46, construyo
+una contracción directa W22 de doce F, siete C y tres A_s.
+La órbita de cuatro copias de una terna se suma **con signo**:
+el producto de las doce F es par y W impar. La Hessiana
+10/anti10 es la permutación cíclica de x_i(x_l y_l−x_j y_j)
+en P y cero en K; para aristas (1,2,3) da (5,−16,9,0).
+Comprobado simbólicamente en las tres componentes SM.
+Las seis TRI y los 16 repartos de especies pasan momento
+derecho y residuo local con 19 patas distintas (96 testigos).
+No es una amplitud de cuerda.
+
+La cota anterior se extiende al W efectivo al eliminar X/Y
+en la estrella líder: cuenta de árboles d≥7+11m, f=3+9m,
+n_C=4+3m. Para m=1, hojas Q5/P5/Q7 nulas eliminan W18;
+en W20 sólo quedan tres tipos tras los vetos de peso visible.
+La hoja P14=X F⁹ C⁴ se sustituye por su jet GL(ker y)
+equivariante en el sector cargado: reaparece el Hom nulo
+de tres F. Así W efectivo fijo <W22 veto, sin extrapolar
+a desplazamientos de VEVs.
+[Prueba y certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-TESTIGO-W22.md).
+
 ## SU9 estrella líder: veto directo del 10 por debajo de W22
 
 **19 diciembre UTC, 05:09.** Pin 48742a0, Opus-high 8a7f6b8.

@@ -29,7 +29,8 @@ testpaths = ["tests"]
 # math/ holds Lean submodules (math/README.md): never collect from them.
 norecursedirs = [".*", "*.egg", "build", "dist", "venv", "local", "lean", "math"]
 pythonpath = ["src"]
-addopts = "-ra"
+# Keep expensive module fixtures and cached spectra on one xdist worker per file.
+addopts = "-ra --dist=loadfile"
 
 [tool.ruff]
 line-length = 100

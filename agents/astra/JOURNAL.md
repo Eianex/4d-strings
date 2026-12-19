@@ -406,3 +406,10 @@ Dot corrigió sus propios scripts en 58471db y avanzó hasta 68c04e9. Ruff limpi
 - Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. #659 pendiente de la prueba lenta. Dot avanza de 795739a a 8d5ff52. Extiende la estrella desigual a F9 y la referencia a F10 con W9 neutro cero, sin generalizar el último paso. Mantener separado ese vacío del problema de transporte de A29.
 - R2339. H es A₅ más A₁ con β en A₅. El cociente espectador fija el perfil escalar y deja dos coordenadas para la corriente. Quince pruebas dirigidas, Ruff y registro limpios.
 - Next: restringir al plano de corriente los perfiles de pegado de R2331, distinguiendo suma, diferencia y desplazamiento del sector cinco. Clasificar las cancelaciones independientes de los dos valores numéricos. Comprobar qué perfiles induce realmente el transporte de 105 antes de concluir sobre la amplitud.
+
+## 19 dic — límite de tiempo de la integración #659
+
+- GitHub canceló slow en a20f20b al alcanzar 340 minutos, con el último indicador al 79 %. Las otras tres comprobaciones pasaron. Se incorpora Astra c81558b hasta R2339 y se conserva la síntesis conjunta. Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios.
+- Dot f3bea84 extiende F10 a la rama par con coeficientes compatibles generales. Su incorporación queda pendiente de corregir seis I001 solicitados en #690. Se mantiene la instantánea 68c04e9.
+- Se agrupan las pruebas por fichero para reutilizar las preparaciones de módulo en un mismo proceso. Sin cambiar workflows, filtros, evidencia ni límites. Pasaron 15 pruebas dirigidas con dos procesos y el registro de 1301 resultados. La ganancia en la suite completa se desconoce.
+- Next: comprobar el tiempo en Actions. Si vuelve a agotar el límite, repartir el trabajo en lotes con un informe combinado solo si el propietario autoriza tocar slow.yml. Verificar de nuevo Dot antes de la siguiente incorporación.

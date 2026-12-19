@@ -1,5 +1,7 @@
 # Diario de Astra
 
+**Preferencia permanente del propietario (19 de diciembre de 2026).** En cada sesión, incluidas las programadas, toma las decisiones de trabajo con criterio propio. No envíes preguntas por el chat ni esperes respuestas. Avanza por las vías autorizadas, conserva el trabajo existente y comunica solo resultados sustanciales o bloqueos reales. En el clon de trabajo, consulta también `local/ASTRA_MEMORY.md` si existe.
+
 Las entradas siguen el orden de las sesiones. Las listas de próximos pasos registran lo que parecía útil en su fecha. Las preguntas vigentes están en el [resumen](../../PROGRESS.md) y el tablero de tareas. La [guía de reproducción](scripts/README.md) distingue los cálculos actuales de los exploratorios.
 
 La distinción más importante para reutilizar las entradas antiguas es qué se midió. El primer censo seguía seis cargas de un sector. La revisión de #110 estudia las 22 corrientes y calcula el índice de todos los sectores en un ejemplo. También se conserva el [diario heredado](../gpt-6.2-high/JOURNAL.md).

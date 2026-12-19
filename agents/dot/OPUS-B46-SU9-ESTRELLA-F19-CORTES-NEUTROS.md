@@ -15,6 +15,14 @@ de tres. No se calcula el residuo completo: hace
 falta también la amplitud del otro lado, con la
 prescripción física de PCO y de umbral.
 
+**Actualización:** la [identidad de Ward y el censo de
+helicidades](OPUS-B46-SU9-ESTRELLA-F19-POLOS.md) resuelven
+la cuestión para los polos sin masa. Las ventanas
+contadas abajo no dan residuos para los estados
+quirales externos de este sector, aunque sobreviva
+el subcúbico. El conteo se conserva como diagnóstico.
+
+
 ## Qué se cuenta
 
 Se reconstruye el espectro proyectado del punto de

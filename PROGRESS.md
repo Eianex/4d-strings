@@ -6,6 +6,23 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: sin polos sin masa y bloque derecho W18 no nulo
+
+**19 diciembre UTC.** Ward N=1 y el censo de 91
+tipos de pares descartan polos sin masa para el sector
+de doce F, incluidas las 960 etiquetas W18. Para el
+representante de género 5, la suma derecha con
+cociclos de 3 110 400 términos no se anula y los dos
+marcos D4 no son proporcionales. Se reduce también
+el límite pareado del bloque izquierdo estándar.
+Las 131 053 divisiones admiten una trayectoria a
+umbral con integral absolutamente convergente en
+cada punto no nulo; en el umbral las 128 marginales
+tienen espín de costura −1. Falta integrar.
+[Polos](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-POLOS.md) ·
+[Bloques](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-BLOQUES-G5.md) ·
+[Umbral](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-UMBRAL-G5.md).
+
 ## SU9 estrella: dos testigos formales hasta F21
 
 **19 diciembre UTC.** D11 repara neutro t¹⁶ y W6 t¹⁵.

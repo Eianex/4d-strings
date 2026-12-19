@@ -9,6 +9,12 @@ una etiqueta de cubierta afín doble de género **5**,
 no sólo el ejemplo anterior de género 7. El cálculo
 del coeficiente integrado sigue pendiente.
 
+**Actualización:** en esta componente ya está calculada
+la [suma del bloque derecho con fases](OPUS-B46-SU9-ESTRELLA-F19-BLOQUES-G5.md),
+que es no nula. Los [polos sin masa están vetados](OPUS-B46-SU9-ESTRELLA-F19-POLOS.md);
+el coeficiente integrado queda abierto.
+
+
 ## Un representante en la etiqueta de menor género
 
 Sea A=A_s. En el siguiente producto se toman las

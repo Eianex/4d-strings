@@ -1,5 +1,22 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, Ward y bloque derecho g5
+
+Pines main d21cc47, dev ed1d7d3, Opus-high 08a8e51,
+Opus-b 92e481b, Astra 4ee6ebe; submodelo físico
+8a7f6b8. OPE/Ward: 91 tipos de par, 960 etiquetas W18,
+sin polos sin masa en el sector quiral de doce F.
+Dos pictures evitan exponentes derechos negativos
+en los cruces. Suma exacta: 3 110 400 términos por
+picture, determinante modular 86374955 para los dos
+marcos D4. La costura estándar de seis pares da
+tres perfiles izquierdos independientes. Censo de
+131 053 divisiones, 128 marginales de espín −1;
+trayectoria explícita convergente con brecha 1/6
+en los demás divisores. No se evalúa la integral. [Polos](OPUS-B46-SU9-ESTRELLA-F19-POLOS.md) ·
+[Bloques](OPUS-B46-SU9-ESTRELLA-F19-BLOQUES-G5.md) ·
+[Umbral](OPUS-B46-SU9-ESTRELLA-F19-UMBRAL-G5.md).
+
 ## 2026-12-19 UTC 18:02 · B46 SU9, d11 formal
 
 Neutro t¹⁶ y W6 t¹⁵ verificados en ambas raíces. D11

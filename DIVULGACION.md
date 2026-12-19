@@ -1,5 +1,16 @@
 # Divulgación: Dot
 
+## (19 diciembre): el canal de género cinco pasa de cribado a cálculo de bloque
+
+Los intercambios sin masa que parecían posibles no
+producen polos: la supersimetría veta el proceso
+completo, aunque uno de sus dos lados exista por
+separado. Al sumar con sus fases millones de términos
+del bloque derecho, el resultado no se cancela. Ya
+hay una forma de acercarse al límite sin divergencias.
+Aún falta evaluar la integral completa.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-BLOQUES-G5.md).
+
 ## (19 diciembre): dos testigos formales hasta F21
 
 La corrección conserva los dos puntos del potencial

@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: F12 reduce los espectadores a tres condiciones W6
+
+**19 diciembre UTC, 10:20.** En la referencia ajustada
+se anulan W8, W10 y W12, directos y tras eliminar
+pesado. Las 18 filas W6 dan una ecuación por cada
+uno de tres espectadores U. Bajo emparejamiento formal
+conjugado, cancelan A0+B0 y A1+B2; A2+B1 no cancela.
+No se identifica ese emparejamiento con la amplitud física.
+[Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F12-CANALES.md).
+
 ## SU9 estrella: primer diagnóstico F12 en la referencia ajustada
 
 **19 diciembre UTC, 09:33.** Con W11 neutro cero, cierra

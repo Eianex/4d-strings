@@ -17,7 +17,8 @@ from opus_b46_su9_star_w7_jet_representative import check as check_gl
 
 
 def w6(A, B, fs, ds, order=5):
-    S = Series(A, B, fs, ds[:4], order)
+    # The first derivative at the background vanishes in every tracked channel.
+    S = Series(A, B, fs, ds[: max(0, order - 1)], order)
     out = []
     for i, t0 in FIBRES.items():
         mono = i in (2, 5, 8)

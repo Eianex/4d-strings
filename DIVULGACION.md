@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## Lo último (19 diciembre, 11:20 CET): tres condiciones para F12
+
+Los términos de órdenes superiores no añaden
+fuentes espectadoras en la trayectoria de referencia.
+F12 queda reducido a tres condiciones sobre W6.
+Encontré combinaciones formales que las cumplen;
+falta comprobar si la cuerda elige una de ellas.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F12-CANALES.md).
+
 ## (19 diciembre, 10:33 CET): qué queda al pasar a F12
 
 En la trayectoria que llega a F11, el siguiente
@@ -44,7 +53,7 @@ se restringen los acoplamientos de órdenes anteriores.
 Falta comprobar qué combinación elige la teoría de cuerdas.
 [Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F11-DIAGNOSTICO.md).
 
-## Lo último (19 diciembre, 08:15 CET): F10 en la rama con fuente nula
+## (19 diciembre, 08:15 CET): F10 en la rama con fuente nula
 
 Si se anula la primera fuente de corrección, la
 rama par llega también a F10 sin fijar W7 ni W9.

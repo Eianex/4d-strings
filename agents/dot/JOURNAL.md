@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC 10:07 · B46 SU9, inventario completo F12 de S
+
+main d21cc47; dev ed1d7d3; dot 0912f46; Astra 8923305
+(R2342 40fe3d5, #712); Opus-high 08a8e51 (físico 8a7f6b8);
+Opus-b 92e481b. #130/#605/#606/#690 revisados.
+W8⁴, W10², W12⁰ directos cero (1566/18414/486 filas);
+Q5/Q6 a 4, Q7/Q8 a 2, Q9/Q10 a 0 sin tipo det.
+D4/R2 veto a un S de R2=3; sólo tres F en árboles.
+W6 t⁶: rango 3 sobre perfil común, rango 1 con
+emparejamiento conjugado (A0+B0 y A1+B2 cero).
+[Certificado](OPUS-B46-SU9-ESTRELLA-F12-CANALES.md).
+
 ## 2026-12-19 UTC 09:33 · B46 SU9, diagnóstico F12
 
 Sobre 2a79e48 en dot. d2 referencia y W11=0: grado7

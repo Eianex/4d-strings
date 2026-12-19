@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: los árboles neutros W16 no bloquean F18
+
+**19 diciembre UTC.** En el segundo jet de los árboles
+de doce F, sólo queda la topología de una hoja. Sus
+dos respuestas independientes se absorben en d11–d13
+en ambas raíces sin cambiar las filas W6 a t¹².
+No se afirma aquí lo mismo para el contacto directo.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-W16-NEUTRO-SEGUNDO.md).
+
 ## SU9 estrella: W16 neutro de doce F compatible con F17
 
 **19 diciembre UTC.** El centro neutro y una hoja Q5

@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-19 UTC 15:25 · B46 SU9, segundo jet de W16 neutro
+
+Punto de partida e0ed42e. Los árboles con dos hojas
+vuelven a anularse por X(P). Dos representantes
+del centro de una hoja abarcan la respuesta; el
+neutro pasa J y H5 a t¹³ en ambos, y la polarización
+W6 con d11 vale cero para cada uno. Directo pendiente.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W16-NEUTRO-SEGUNDO.md).
+
 ## 2026-12-19 UTC 15:07 · B46 SU9, W16 neutro
 
 main d21cc47; dev ed1d7d3; dot aa4a0d7;

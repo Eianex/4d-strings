@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): los árboles de doce fundamentales tampoco bloquean F18
+
+Las posibles correcciones de los términos neutros con
+propagador se reducen a dos y ambas se pueden absorber.
+Es una comprobación de ese sector, no aún de todos los
+términos de F18 ni de un vacío físico.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-W16-NEUTRO-SEGUNDO.md).
+
 ## (19 diciembre): se relaja un supuesto de F17
 
 El primer término neutro de doce fundamentales no

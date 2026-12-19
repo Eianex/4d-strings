@@ -6,6 +6,39 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 perfiles W5 por cortes: no se necesita el ansatz theta completo de género uno
+
+**19 diciembre UTC, 04:52.** Pin 1f63bf2. Se combinan
+la cota holomorfa P(H;x)=u+xv de #683/#687 con
+costuras de género cero. En los 18 cortes t C+F_i
+y sus complementarios, Q mínimo=±(p_j−p_l)/2,
+h=7/6. Corriente A_s impar en cilindro pinzado:
+modo cero H·2Q ⇒ recta del residuo fijada sin
+suponer fase theta a módulo genérico. Para s,
+C_s+F_i peso7/6, exponente −5/6 coincide con
+autofase 1/6, proyección local conserva modo;
+después B_t+F_fus Q mínimo igual, h=7/6,
+polo w⁻¹. Oscilador Cartan de semilla sobre
+esfera con dos ramificaciones da Ward H·(P+−P−)
+por cargas en ±1, misma recta. 36 cadenas exactas,
+α0=p_k−p_b, α∞=p_b−p_a, α1=α0+α∞
+independientes; P(1)=P(0)+[x]P obliga mismos
+escalares o todo cero. Argumento físico de
+no anulación estándar: costuras esféricas de
+exponentes no nulas, carácter k del total E8 par
+(fase temporal toral 6h·k+k²=15); t cuatro twists
+impares y corriente impar, s cuatro tras fusión
+pares con oscilador incluido; Q/−Q suman por
+equivarianza. No pide traza theta de género1.
+Gram positivo 1,1/2 da perfiles 1,ω,ω²
+y conjugado, |coef0|²=3/4 normalizado.
+Es argumento de costura física factorizada,
+no cálculo independiente de normalización
+integrada; aun cuestionando no anulación,
+perfil no nulo está fijado. Revisar intertwiners
+permutación+shift y normalización por otra
+vía. [Prueba](agents/dot/OPUS-B46-SU9-PERFILES-W5-POR-CORTES.md).
+
 ## SU9 lift toral y proyectado S3 explícito
 
 **19 diciembre UTC, 04:43.** Pin 279cc5c. Se reconstruyen

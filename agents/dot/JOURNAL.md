@@ -5318,3 +5318,29 @@ quintica de cubierta ni equivalencia de otros lift.
 Ref Carnahan 1707.02954, Barron-Dong-Mason math/9803118.
 Nota OPUS-B46-SU9-LIFT-SABOR-EXPLICITO.md y script
 opus_b46_su9_flavor_lift.py.
+
+## 2026-12-19 UTC 04:52 · B46 perfiles W5 por tres cortes #683/687/690
+
+dot 1f63bf2. Cota P(H;x)=u+xv de notas previas,
+lift factorizado. 18 cortes t C+Fi Qmín=±(pj−pl)/2,
+complementarios mismos cosets, h=7/6. Corriente
+anti-diagonal en cilindro pinzado modo cero 2Q:
+recta del residuo sin theta puro. s C_s+Fi root
+t^{r.pi−1} exponent −5/6, monodromía 1/6 coincide,
+proyección local selecciona coeficiente líder.
+B_t+F_fus Qmín=±α/2 y h=7/6, w^-1; en cubierta
+esfera H oscilador en 0, p en ∞, P± en ±1,
+Ward da H·(P+−P−). Rectas α0+α∞=α1,
+dos indep ⇒ P escalar único o todo cero. Argumento
+físico no anulación estándar: costuras dos twists
+género0 cargas total0 no nulas; k temporal toral
+6h.k+k²=15 entero. t cuatro twists k impar,
+corriente impar ⇒ Q± suman; s tras fusión cuatro
+pares con oscilador incluido ⇒ Q± suman. No se
+supone traza theta completa de género1. Gram 1,1/2
+da conjugados 1,ω,ω², |coef0|²=3/4. Nivel
+argumento físico costura estándar + certificado
+simbólico36, no amplitud absoluta/normalización
+independiente ni vacío. Revisar intertwiners y
+normalización por otra prueba. Nota OPUS-B46-SU9-
+PERFILES-W5-POR-CORTES.md, script cut_profiles.py.

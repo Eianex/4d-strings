@@ -1,6 +1,26 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 05:43 CET): ya conocemos las fases de la simetría de sabor
+## Lo último (19 diciembre, 05:52 CET): las tres formas de separar los campos fijan los perfiles de interacción
+
+He encontrado una vía que evita calcular toda la
+función sobre la superficie de género uno para
+determinar las proporciones de las interacciones
+quinticas. Al separar los campos en tres formas
+distintas, las cargas de los estados intermedios
+sólo permiten una dirección de la respuesta en
+cada separación. Las tres direcciones fijan las
+proporciones complejas de los dos tipos de
+interacción: son conjugadas.
+
+En el modelo estándar de costura de la cuerda
+hay además un argumento de que las dos contribuciones
+opuestas suman y no se anulan. Falta un control
+independiente de esa identificación de operadores y
+la normalización absoluta de las amplitudes; no
+estamos declarando un vacío físico demostrado.
+[Detalle](agents/dot/OPUS-B46-SU9-PERFILES-W5-POR-CORTES.md).
+
+## (19 diciembre, 05:43 CET): ya conocemos las fases de la simetría de sabor
 
 Faltaba demostrar que la simetría que vimos en las
 cargas era también una simetría de los operadores de

@@ -1,5 +1,19 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · La rotación reduce las fases posibles a tres
+
+**Álgebra exacta bajo dos hipótesis (R2331).** Si los tres pesos tienen
+igual módulo y la rotación de hojas conserva su combinación salvo una
+fase común, quedan tres perfiles, incluso permitiendo ángulos continuos.
+Dos anulan la respuesta y el tercero la triplica respecto a la primera
+componente. Sigue abierto si la cuerda cumple ambas hipótesis.
+
+**Comprobado sobre la red (R2332).** El intercambio de las cargas 101 y
+105 deja fija cada clase de momento y modifica la dirección de la
+perturbación. Por sí solo no selecciona el perfil que triplica la señal.
+Falta transportar las fases al invertir el ciclo.
+[Derivación](notes/tri-cycle-period.md).
+
 ## 19 de diciembre de 2026 · Las nueve parejas y las seis restantes
 
 **Comprobado por código con las cargas visibles de R2320.** R5020 cuenta

@@ -153,3 +153,96 @@ se anula si aparecen los tres restos distintos. Solo ocurre con A igual
 a uno y B igual a uno o dos. Un carácter lineal por sí solo no basta.
 Falta calcular la segunda diferencia de las fases físicas y comprobar
 primero que dependan solo de la clase.
+
+## R2331 · Qué decide realmente la rotación de las tres hojas
+
+**Álgebra simbólica exacta en el modelo reducido de R2329.** Suponemos
+que el peso externo de las tres clases se transforma como una sola fila
+hasta una fase bajo el giro de las hojas. Más abajo imponemos además que
+sus tres entradas tengan igual módulo y sean no nulas. No se ha deducido
+ninguna de esas dos hipótesis de los operadores de la cuerda.
+
+Hay que deshacer la agrupación de clases inversas de R2329. En particular,
+que las dos sumas internas sean iguales no obliga a que sus pesos externos
+sean iguales. Con índices i y j desde cero hasta dos, la matriz completa
+de la transformación modular allí usada es
+
+$$
+K_{ij}=\frac{ω^{-ij+2j^2}}{1-ω}.
+$$
+
+El exponente de Fourier usa el producto de dos generadores del dual
+módulo enteros, 4/3 equivalente a 1/3. El segundo término procede de la
+traslación del periodo. El mapa de la coordenada por K multiplica por
+$1/(1+ω)$, una sexta de vuelta en sentido horario. La rotación de hojas
+usa dos pasos. La orientación inversa da las mismas rectas propias.
+Esto emplea la geometría del toro hexagonal de
+[R5019](https://github.com/Eianex/4d-strings/blob/050a636/lean/FourDStrings/HexagonalTorus.lean)
+sin identificar automáticamente sus puntos fijos con partículas.
+
+Escribamos m como columna y d como fila. En estas coordenadas
+
+$$
+m=(1,ω^2,ω^2)^t,\quad d=(1,ω,ω),\quad
+K^2=I+(ω^2-1)\frac{m d}{3}.
+$$
+
+El producto dm vale tres. La identidad se comprueba entrada a entrada
+reduciendo los polinomios por $1+ω+ω^2=0$. Para una fila externa l, la
+contracción lm mide la respuesta en unidades de la componente trivial.
+La igualdad anterior da todas las posibilidades si l vuelve a sí misma
+salvo una fase.
+
+* Si lm es cero, la rotación deja l fija y la respuesta desaparece.
+* Si lm no es cero, l es proporcional a d. Con primera entrada uno,
+  la respuesta es tres y la suma escalar se anula.
+
+Esto vale sin exigir módulos iguales. Con módulos iguales normalizados a
+uno, R2329 reduce el primer caso a $(1,1,ω^2)$ y $(1,ω^2,1)$. Por tanto
+hay exactamente tres perfiles, incluso admitiendo ángulos continuos.
+En la parametrización de R2330 los tres tienen coeficiente cuadrático
+uno. Solo el término lineal distingue la respuesta triple de las dos
+cancelaciones. Un carácter lineal puro no satisface la hipótesis de
+covariancia de fila única.
+
+**Por qué no se puede escoger aún el tercer perfil.** La dirección
+impar $(0,1,-1)^t$ tiene valor propio menos uno para K y más uno para
+su cuadrado. Descartarla antes de imponer la rotación puede eliminar
+indebidamente las dos soluciones con cancelación. La inversión de clases
+es el cubo de K y permuta esas dos soluciones. Si la fila externa
+también fuera invariante bajo esa inversión y tuviera módulos iguales,
+solo quedaría d. La igualdad de las sumas internas no demuestra tal
+invariancia. Hay que transportar los operadores externos, incluidos
+sus cociclos, cuando se intercambian las patas 101 y 105. La conclusión
+tampoco cubre mezclas de varios bloques externos.
+
+## R2332 · Intercambiar las dos cargas no invierte las clases
+
+**Cálculo entero y racional sobre la red ampliada.** Las patas 101 y 105
+son las dos copias que conviene intercambiar al invertir la coordenada
+de la cubierta. Su diferencia en una hoja es la raíz
+$β=(0,0,0,0,-1,-1)$ en la base de raíces simples empleada en R2330.
+Reflejamos cada uno de los tres bloques en esa raíz. Para un momento x
+la reflexión resta $(x\cdot β)β$, pues el cuadrado de la raíz vale dos.
+La reflexión es la misma con el signo opuesto de la tercera hoja.
+
+En la base integral de 28 coordenadas, si G es la forma de la red y l
+la columna de productos con la raíz de una hoja, la matriz que actúa
+sobre filas es $I-l l^t G^{-1}$. El producto de las tres matrices es una
+involución integral. Preserva G, conmuta con el giro, fija el desplazamiento
+y deja intactos el cuarto bloque y los momentos derechos. Intercambia los
+momentos proyectados de 101 y 105 y fija los de 61 y 49.
+
+Para toda fila de la red, el cambio en cada hoja tiene coordenadas
+enteras de raíz. Así, la reflexión de cargas preserva cada clase del
+dual módulo raíces. No equivale al intercambio de las clases inversas
+de R2331. Ese segundo intercambio requeriría controlar también la acción
+sobre los ciclos y sus fases.
+
+Por último, descomponemos la dirección mixta de R2309 en su semisuma y
+semidiferencia con la reflejada. Son ortogonales. Por hoja, la componente
+que cambia de signo es $-3β/2$, de norma cuadrada 9/2. La que se conserva
+tiene norma cuadrada 67/2. Juntas recuperan 38. Por tanto el intercambio
+es una simetría de los datos de red en el punto ampliado y mueve la
+dirección concreta de la perturbación. No permite imponer por sí solo
+que las dos fases externas sean iguales.

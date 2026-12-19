@@ -84,3 +84,35 @@ def test_quadratic_glue_phases():
             if sorted(powers) == [0, 1, 2]:
                 zeros.append((quadratic, linear))
     assert zeros == [(1, 1), (1, 2)]
+
+
+def test_enhanced_exchange():
+    """R2332. Exchange the weights, keeping the three sheet classes fixed."""
+    raw, rows = load("lattice"), load("boost")
+    g, a, b, h, r = (sp.Matrix(raw[k][1])/raw[k][0]
+                     for k in ("gram", "action", "fixed", "shift", "right"))
+    m = sp.Matrix(load("coords"))/6
+    dual = (b*g*b.T).inv()*b
+    p, q, other, neutral = [sp.Matrix([rows[j][1]])*dual/6 for j in (101, 105, 61, 49)]
+    root = 3*((p-q)*m)[:, :6]
+    assert root == sp.Matrix([[0, 0, 0, 0, -1, -1]])
+    assert root*E6_CARTAN*root.T == sp.Matrix([[2]])
+    inverse = g.inv()
+    exchange = sp.eye(28)
+    for start in (0, 6, 12):
+        pairing = m[:, start:start+6]*E6_CARTAN*root.T
+        exchange *= sp.eye(28)-pairing*pairing.T*inverse
+    assert all(t.is_Integer for t in exchange)
+    assert exchange**2 == sp.eye(28) and exchange*g*exchange.T == g
+    assert exchange*a == a*exchange and h*exchange == h
+    assert exchange*r == r and exchange*m[:, 18:] == m[:, 18:]
+    assert p*exchange == q and q*exchange == p
+    assert other*exchange == other and neutral*exchange == neutral
+    assert all(t.is_Integer for t in (exchange-sp.eye(28))*m[:, :18])
+    direction = sp.Matrix([[0, 0, 0, 0, 4, 9, 1, 3, -3, -3]])*b
+    odd = (direction-direction*exchange)/2
+    even = direction-odd
+    assert odd == -sp.Rational(9, 2)*(p-q)
+    assert odd*g*even.T == sp.zeros(1)
+    assert [(t*g*t.T)[0]/3 for t in (direction, odd, even)] == [
+        38, sp.Rational(9, 2), sp.Rational(67, 2)]

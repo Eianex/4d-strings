@@ -53,3 +53,38 @@ def test_relative_phase_cancellation():
     zeros = [(b, c) for b in phases for c in phases
              if sp.rem(1+w**2*(b+c), w*w+w+1, w) == 0]
     assert zeros == [(1, w**2), (w**2, 1)]
+
+
+def test_deck_covariance():
+    """R2331. Keep the odd coset direction when squaring the modular action."""
+    w = sp.Symbol("w")
+
+    def reduce(matrix):
+        return matrix.applyfunc(lambda x: sp.rem(sp.expand(x), w*w+w+1, w))
+
+    # Unfold the two dual cosets. 1/(1-w) = (2+w)/3.
+    fourier = sp.Matrix(3, 3, lambda i, j: w**((-i*j) % 3))
+    k = reduce((2+w)/3*fourier*sp.diag(1, w**2, w**2))
+    rotation = reduce(k*k)
+    identity = sp.eye(3)
+    inversion = sp.Matrix([[1, 0, 0], [0, 0, 1], [0, 1, 0]])
+    scalar = sp.Matrix([1, -w**2/2, -w**2/2])
+    current = sp.Matrix([1, w**2, w**2])
+    odd = sp.Matrix([0, 1, -1])
+    dual = sp.Matrix([[1, w, w]])
+    assert reduce(k*scalar-scalar).is_zero_matrix
+    assert reduce(k*current-w*current).is_zero_matrix
+    assert reduce(k*odd+odd).is_zero_matrix
+    assert reduce(k**3-inversion).is_zero_matrix
+    assert reduce(rotation-identity-(w**2-1)*current*dual/3).is_zero_matrix
+    assert reduce(dual*scalar).is_zero_matrix
+    assert reduce(dual*current) == sp.Matrix([[3]])
+    phases = [1, w, w**2, -1, -w, -w**2]
+    allowed = []
+    for b in phases:
+        for c in phases:
+            row = sp.Matrix([[1, b, c]])
+            image = reduce(row*rotation)
+            if reduce(image-image[0]*row).is_zero_matrix:
+                allowed.append((b, c, image[0], reduce(row*current)[0]))
+    assert allowed == [(1, w**2, 1, 0), (w, w, -w-1, 3), (w**2, 1, 1, 0)]

@@ -938,3 +938,27 @@ depends_on = ["R2318", "R2327", "R2329"]
 claim_issue = 674
 assumptions = ["Enhanced lattice coordinates, ordered additive closure and the specified picture and current", "Phase criterion conditional on R2329 and equal-magnitude cube-root weights depending only on the cycle class. No physical cocycle assigned"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_lifts.py::test_quadratic_glue_phases", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2331"
+title = "The order-three pure-cover action has a rank-one current projector and three equal-modulus covariant phase profiles"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2329", "R2330"]
+claim_issue = 679
+assumptions = ["Pure E6 modular action of R2329, one external covector preserved up to phase by the order-three deck action", "Three profiles require equal nonzero magnitudes. Neither external inversion invariance nor physical cocycles are assumed proven"]
+evidence = ["tests/test_tri_cycle_period.py::test_deck_covariance", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2332"
+title = "Simultaneous Weyl exchange of 101 and 105 fixes the enhanced shift and the sheet classes but moves the mixed tangent"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2309", "R2324", "R2330", "R2331"]
+claim_issue = 680
+assumptions = ["Enhanced lattice coordinates of R2330, simultaneous reflection and the specific mixed direction of R2309", "No action on external vertex phases inferred from this lattice involution"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_enhanced_exchange", "notes/tri-cycle-period.md"]

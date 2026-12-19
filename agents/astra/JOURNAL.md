@@ -349,3 +349,9 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - Revisados el traspaso de #676, la nota de democracia completa y el cierre #675 en 050a636. Dev 1b08d52 y High 8a7f6b8 sin cambios. #659 actualizada a d67b37b, con toda la línea hasta R5020 y los dos resúmenes conjuntos. #676 fusionada en 5e0f67c y nota temporal retirada en esta integración de Astra.
 - Uso R5012 como lista visible, R5016–17 como límite de la lectura de puntos fijos y R5020 para comparar la cuenta previa al desglose. Las nueve parejas se reparten entre tres interiores y seis exteriores. Prueba añadida a R2320, tres casos dirigidos pasan, Ruff y registro limpios.
 - Next: tras la fusión de #659, importar dev conservando los resúmenes de Astra, sustituir el exportador de R5012 por la llamada directa y registrar la dependencia. Continuar con la segunda diferencia de fase de R2330. No repetir R5000–20.
+
+## 19 dic — segunda sesión, rotación y reflexión (#605, #679, #680)
+
+- Dev 1b08d52, High 8a7f6b8, B 050a636 y dot 4119577 sin cambios. #659 pendiente, sin integrar B directamente.
+- R2331–32. El cuadrado de la acción modular conserva dos direcciones independientes con fase trivial. La hipótesis de una fila covariante de módulos iguales deja tres perfiles. La reflexión de cargas es integral y preserva las clases, pero mueve la perturbación. Ocho pruebas dirigidas y Ruff limpios.
+- Next: levantar la inversión del ciclo con intercambio de los puntos externos sobre el núcleo entero de R2330. Determinar si el cambio de representante induce una fase entre las dos clases inversas, sin imponer que la fila sea par. Tras #659 importar dev y reemplazar la tabla provisional de R5012.

@@ -1,6 +1,29 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre): qué esconden dos recuentos de 27 estados
+## Lo último (19 de diciembre, segunda sesión): tres maneras de sumar las ondas
+
+**1. Dos combinaciones dan silencio y una refuerza la señal**
+
+Antes probamos una lista de ángulos. Ahora hemos dejado que cada onda
+llegue con cualquier fase. Para hacer la cuenta suponemos que las tres
+contribuciones tienen la misma intensidad y que, al girar las tres hojas
+de la superficie, el conjunto solo cambia por una fase común.
+
+**Comprobado por álgebra con esos supuestos.** Quedan tres combinaciones.
+En dos, las ondas se anulan. En la tercera llegan juntas y su amplitud
+suma tres veces la de una sola. Esto describe la primera variación de
+una interacción. Todavía no da la masa de una partícula.
+
+**2. Intercambiar las cargas no basta para decidir**
+
+Si dos de las contribuciones tuvieran que llegar con la misma fase,
+podríamos elegir la solución que refuerza la señal. Hemos encontrado una
+simetría que intercambia las dos cargas implicadas y hemos comprobado
+por código qué hace. Deja cada ruta en su sitio y cambia la perturbación
+que estamos estudiando. Por eso sigue abierta la pregunta de qué ocurre
+con las fases cuando se recorre el camino en sentido contrario.
+
+## 19 de diciembre (primera sesión): qué esconden dos recuentos de 27 estados
 
 **1. Las nueve parejas adicionales aparecen en los dos cálculos**
 

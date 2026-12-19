@@ -4,7 +4,16 @@ import sympy as sp
 from opus_b46_su9_star_asymmetric import unequal_hessian
 from opus_b46_su9_star_f8_general import representative
 from opus_b46_su9_star_f9 import W7_REP, word_gradient_basis
-from opus_b46_su9_star_f10_d2 import K, chart, coeff, matrix_map, ring, spectator_higher
+from opus_b46_su9_star_f10_d2 import (
+    K,
+    chart,
+    coeff,
+    extend,
+    matrix_map,
+    ring,
+    screens,
+    spectator_higher,
+)
 from opus_b46_su9_star_f10_d2 import w6 as w6_symbolic
 from opus_b46_su9_star_f11_reference import w6
 from opus_b46_su9_star_quadratic import certificate, dm, simp, solve
@@ -106,13 +115,23 @@ def check_spectators(data, ds):
     print("All changed spectator channels vanish through F11", flush=True)
 
 
+def check_family(data, args, R, ds, tuned, W9):
+    # F9 depends on the W9 first jet and on B(d1, δd3); both
+    # responses are fixed as d2 varies. Lift the same changes to the chart.
+    for i in (2, 3):
+        ds[i] = [v - v.const() + R(K.from_sympy(w)) for v, w in zip(ds[i], tuned[i], strict=True)]
+    extend(data, args, R, ds, 6, W9)
+    a, b, others = screens(data, R, ds)
+    assert not any(a) and not any(b)
+    assert others == spectator_higher(data, R, ds, 3) == (0, 0, 0, 0)
+    print("F11 neutral and spectator sources vanish across all sixteen d2 parameters", flush=True)
+
+
 if __name__ == "__main__":
     data = unequal_hessian()
     args = certificate(*data)
     D2, _ = representative(*data, *args)
     R, _, ds, _ = chart(data, args, D2, stop=4)
     d0 = [sp.Matrix([K.to_sympy(v.get((0,) * R.ngens, K.zero)) for v in u]) for u in ds]
-    ds, W9 = check(data, args, d0)
-    ds, p = neutral(data, args, ds, W9)
-    assert len(ds) == 6 and not any(p)
-    check_spectators(data, ds)
+    tuned, W9 = check(data, args, d0)
+    check_family(data, args, R, ds, tuned, W9)

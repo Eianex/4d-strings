@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-19 UTC 09:31 · B46 SU9, F11 ajustado en toda la familia
+
+Sobre 92c53a4, mismo W9 directo de dos términos para todas
+las d2. Cálculo simbólico a grado seis (41718 sumandos en
+los residuos de 72 componentes). Imágenes H5/J verificadas;
+W6 t⁵ es cero en las 30 filas, W8/Q5/Q6/Q8 son cero en
+jets 2 y 3 pertinentes. W11 neutro compatible se puede
+absorber al aportar sólo su primer jet. Sigue sin haber
+determinación física de los coeficientes W9.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F11-W9-AJUSTADO.md).
+
 ## 2026-12-19 UTC 09:23 · B46 SU9, ajuste directo W9
 
 Tras f3f5008 se prueba rango 2 (aumentada 2) de la

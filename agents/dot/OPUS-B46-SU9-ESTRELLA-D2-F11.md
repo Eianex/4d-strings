@@ -85,5 +85,10 @@ anterior sigue siendo posible; los ceros de los jets
 no la autorizan ni la descartan. No se identifica
 un vacío ni se deriva el número de dimensiones.
 
+**Continuación.** El
+[ajuste directo de W9](OPUS-B46-SU9-ESTRELLA-F11-W9-AJUSTADO.md)
+sí cancela W6 y satisface F11 en esta familia. No
+contradice el resultado anterior, que fija W9 neutro cero.
+
 Reproducción:
 `PYTHONPATH=<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts OPENBLAS_NUM_THREADS=1 python agents/dot/scripts/opus_b46_su9_star_f10_d2.py`.

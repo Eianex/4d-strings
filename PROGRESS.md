@@ -8,11 +8,11 @@ que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
 ## SU9 estrella: F11 no par con dos términos directos W9
 
-**19 diciembre UTC, 09:23.** El mapa de W9 al residuo
+**19 diciembre UTC, 09:31.** El mapa de W9 al residuo
 W6 tiene rango 2; dos palabras W9 directas realizan
-la cancelación exacta de las 30 filas. En la referencia
-con esos coeficientes también cierra F11 neutro y
-pasan las fuentes superiores. No se afirma que la
+la cancelación exacta de las 30 filas. Con los mismos
+coeficientes cierran F11 neutro y espectadores en la
+familia conjunta de 16 parámetros d2. No se afirma que la
 cuerda elija esos coeficientes.
 [Testigo y prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F11-W9-AJUSTADO.md).
 

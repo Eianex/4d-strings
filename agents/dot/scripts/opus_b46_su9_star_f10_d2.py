@@ -79,7 +79,7 @@ def chart(data, args, D2, stop=5):
     return R, p, ds, raw
 
 
-def extend(data, args, R, ds, stop):
+def extend(data, args, R, ds, stop, W9=()):
     A, B, fs, H, _ = data
     d = args[0]
     G, Q, J = args[-3:]
@@ -105,6 +105,10 @@ def extend(data, args, R, ds, stop):
         u = coeff(S, S.gradient(terms5()), n)
         v = coeff(S, S.gradient(W7_REP), n - 2)
         b = [a + c for a, c in zip(u, v, strict=True)]
+        if W9 and n >= 4:
+            # Only the shorter jet of the later potential enters.
+            T = Series(A, B, fs, ds[: n - 4], n - 4, parameters=R)
+            b = [a + c for a, c in zip(b, coeff(T, T.gradient(W9), n - 4), strict=True)]
         assert not any(ward(b))
         jcoord = jsolve([-x for x in qT(b)])
         delta = qmap(jcoord)

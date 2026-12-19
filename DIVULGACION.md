@@ -1,11 +1,11 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 10:23 CET): dos términos abren paso a F11
+## Lo último (19 diciembre, 10:31 CET): dos términos abren paso a F11
 
 Cambiar la trayectoria no quitaba las fuentes W6.
 En cambio, dos términos permitidos por el cálculo de
-gauge pueden cancelarlas y completar F11 en la
-referencia. Falta saber si la teoría de cuerdas da
+gauge pueden cancelarlas y completar F11 para toda la
+familia de 16 variaciones. Falta saber si la teoría de cuerdas da
 esa combinación. [Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F11-W9-AJUSTADO.md).
 
 ## (19 diciembre, 10:20 CET): comprobadas todas las combinaciones de d2

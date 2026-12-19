@@ -1,4 +1,4 @@
-# SU(9)₂ estrella: F11 no par con dos términos W9 ajustados
+# SU(9)₂ estrella: F11 en la familia no par con dos términos W9 ajustados
 
 19 diciembre 2026 UTC · dot · sigue #690. Pines del
 [certificado anterior](OPUS-B46-SU9-ESTRELLA-D2-F11.md),
@@ -10,7 +10,7 @@ parámetros del potencial formal, no amplitudes medidas.
 de referencia, el residuo W6 de F11 se puede cancelar
 con dos operadores directos de W9. La reparación
 neutra F11 también se verifica para esta elección
-de W9. Esto no afirma la continuación con W9 arbitrario,
+de W9, en toda la familia conjunta de 16 parámetros d2. Esto no afirma la continuación con W9 arbitrario,
 ni que la cuerda suministre los valores encontrados.
 
 ## Dos operadores bastan
@@ -40,21 +40,26 @@ El cruce de este ajuste con las 16 variaciones de d2
 se comprueba nulo como polinomio: Hess(W6) entre N
 y las siete respuestas de d3 no aporta. Por eso las
 filas W6 se cancelan en toda esa familia, antes de
-imponer las otras ecuaciones de F11. No se afirma
-la reparación neutra F11 en todo el gráfico.
+imponer las otras ecuaciones de F11, que se certifican abajo.
 
-## La reparación completa en la referencia
+## La reparación completa en toda la familia d2
 
 Se vuelve a expandir el gradiente de
 `W5+t²W7+t⁴W9`, con las dos palabras y sus
-coeficientes, hasta grado seis inclusive.
+coeficientes, hasta grado seis inclusive. Se conservan
+las 16 variables simbólicas y se trunca exclusivamente
+en t. La parte de W9 de grado cinco y seis usa su jet
+de orden uno y dos respectivamente, incluidos ambos
+operadores directos. Las correcciones de d5,d6 se
+obtienen coeficiente a coeficiente sobre Q(√−3).
 Tanto a grado cinco como a grado seis se anula la
 proyección sobre el cokernel J. Esto permite corregir
 en el núcleo H5 el jet anterior, y resolver H5
 para los 72 componentes en el nuevo jet. W6 sigue
 en cero. El tercer jet directo W8 y las proyecciones
 Q5³, Q6³ y Q8¹ se vuelven a verificar con este W9.
-El primer jet W10 no cambia porque sólo mira d1.
+Las 30 filas W6 y los cuatro controles W8/Q5/Q6/Q8
+son identidades en las 16 variables. El primer jet W10 no cambia porque sólo mira d1.
 Los árboles pesados se controlan por los mismos
 tipos del [diagnóstico de referencia](OPUS-B46-SU9-ESTRELLA-F11-DIAGNOSTICO.md).
 

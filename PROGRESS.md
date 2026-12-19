@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: los árboles W18 no alteran F19
+
+**19 diciembre UTC.** En el sector neutro de doce F,
+ningún árbol W18 añade residuo al contacto con el
+prefijo fijo. Se controlan las hojas mínimas, las
+80 hojas Q7 y la sustitución X–C. No se excluyen
+contribuciones de otros grados, como W16.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-W18-ARBOLES-F19.md).
+
 ## SU9 estrella: dos testigos formales hasta F20
 
 **19 diciembre UTC.** El neutro pasa hasta t¹⁵ y las

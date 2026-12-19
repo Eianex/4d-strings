@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC 17:20 · B46 SU9, árboles W18 a F19
+
+Sync main d21cc47, dev ed1d7d3, dot e6f08a0,
+Opus-high 08a8e51 (físico 8a7f6b8), Opus-b 92e481b,
+Astra 4ee6ebe / R2348 / #723. #130, #605, #606, #690 revisados.
+Mapa exacto Πg1+B g0. Q5 anula las cuatro respuestas;
+Q7: 160 controles, centro mínimo reducido por Cartan
+y cizalla a dos representantes. Sustitución X–C con
+contacto W16 nula por estabilizador. No se cierra W16
+a su tercer jet.
+[Prueba](OPUS-B46-SU9-ESTRELLA-W18-ARBOLES-F19.md).
+
 ## 2026-12-19 UTC 17:00 · B46 SU9, dos direcciones neutras W18
 
 C_s⁴ y C_s²C_t² con la misma terna (0,3,6)⁴ y A_s²

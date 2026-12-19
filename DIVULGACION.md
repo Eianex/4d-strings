@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): qué no cancela el residuo en F19
+
+Los árboles de doce fundamentales a W18 no cambian
+el residuo que dejan los contactos de ese grado.
+Eso no decide la suma física, que puede incluir
+contribuciones de otros grados.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-W18-ARBOLES-F19.md).
+
 ## (19 diciembre): dos soluciones formales hasta F20
 
 Las dos soluciones pasan un orden más dentro del

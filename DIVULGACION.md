@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 11:58 CET): F14 con condiciones precisas
+## Lo último (19 diciembre, 12:22 CET): qué distingue las dos fuentes W6
+
+Las dos fuentes tienen el mismo tipo de cubierta,
+pero sus cortes izquierdos contienen pesos distintos.
+El cálculo derecho sí se reduce a dos expresiones
+conjugadas. Eso acota dónde buscar la diferencia:
+no autoriza a igualar las amplitudes integradas.
+[Detalle](agents/dot/OPUS-B46-SU9-W6-U-DERECHA.md).
+
+## (19 diciembre, 11:58 CET): F14 con condiciones precisas
 
 En el punto que llegaba a F13, los términos
 espectadores de órdenes superiores vuelven a

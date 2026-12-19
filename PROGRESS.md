@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: bloque derecho W6 y cortes de los tres U
+
+**19 diciembre UTC, 11:22.** S3 relaciona las posiciones
+de las tres fibras, sin intercambiar las dos especies.
+El bloque derecho completo es b(b−1)(x−ζa), con ζ y
+su conjugado en las dos especies cruzadas. Las cubiertas
+tienen mismo género, pero los semicosets de los cortes
+cerrados tienen mínimos distintos (1/2,1/2,1/2 frente
+a 1/2,1,1). No se fijan las amplitudes físicas W6.
+[Prueba](agents/dot/OPUS-B46-SU9-W6-U-DERECHA.md).
+
 ## SU9 estrella: F14 reduce el espectador a tres ecuaciones W6
 
 **19 diciembre UTC, 10:58.** En el testigo de F13,

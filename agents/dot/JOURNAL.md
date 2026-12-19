@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-19 UTC 11:07 · B46 SU9, bloque físico parcial de W6-U
+
+main d21cc47; dev ed1d7d3; dot 8b82880; Astra fea8f70
+(R2343 2126025, #714); Opus-high 08a8e51 (físico 8a7f6b8);
+Opus-b 92e481b. #130/#605/#606/#690 revisados.
+Tres U, especies cruzadas: Gram derecho común, un PCO por
+plano, 3 pares D4 y una raíz A2. Polinomio derecho
+b(b-1)(x-ζa), ζ conjugada entre especies. Grupo S3
+transporta posiciones pero no especies. 18 cortes afines
+cerrados: mínimos (1/2,1/2,1/2) vs (1/2,1,1), ambos
+impares. Sin afirmación de integral física.
+[Detalle](OPUS-B46-SU9-W6-U-DERECHA.md).
+
 ## 2026-12-19 UTC 10:58 · B46 SU9, inventario F14
 
 Sobre b0e0c36. W8 t⁶, W10 t⁴, W12 t² y W14 líder

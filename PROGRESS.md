@@ -1,5 +1,14 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · La compensación deja un desplazamiento de orden tres
+
+**R2343, comprobado por álgebra exacta.** Solo 16 de las 256 parejas de
+fase y traslación binarias preservan la suma uniforme de las cuatro
+clases. Ninguna aporta el signo independiente buscado. Las correcciones
+de igual índice tienen fase trivial en la red móvil, pero trasladan a
+una clase de orden tres. Falta contrastarla con las cargas externas.
+[Derivación](notes/tri-cycle-period.md#r2343--qué-sobrevive-al-pegado-entero).
+
 ## 19 de diciembre de 2026 · La paridad complementaria sobre recorridos cerrados
 
 **R2342, álgebra exacta.** Las otras dos hojas reproducen el signo de la

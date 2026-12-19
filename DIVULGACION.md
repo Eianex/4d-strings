@@ -1,6 +1,24 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, duodécima sesión): el signo de una hoja se lee en las otras dos
+## Lo último (19 de diciembre, decimotercera sesión): el signo desaparece, pero cambia el estado
+
+Habíamos encontrado dos maneras de leer un signo de la interacción.
+Una usaba la primera hoja y otra las dos restantes. Al juntar las tres
+hojas con el mismo peso para cada clase de paridad, hemos comprobado
+que ambas lecturas dan la misma información. Contarlas como dos
+contribuciones independientes introduciría una libertad artificial.
+
+La diferencia entre cambiar una fase y cambiar un estado resulta
+decisiva. Al combinar las dos correcciones se cancela el signo, pero
+el momento pasa a otra clase. Hacen falta tres pasos para regresar
+a la clase inicial. Ese tres mide la repetición de la operación.
+Por sí solo no dice cuántas familias de partículas hay.
+
+**Comprobado con aritmética exacta** para esta suma. Ahora hay que
+buscar si las cargas de las partículas que intervienen aportan el
+desplazamiento opuesto.
+
+## 19 de diciembre (duodécima sesión): el signo de una hoja se lee en las otras dos
 
 En el cálculo de la interacción usamos tres hojas conectadas. A cada
 una le corresponde un número entero que mide una componente de la carga.

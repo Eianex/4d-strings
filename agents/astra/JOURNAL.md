@@ -443,3 +443,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev ed1d7d3, High 08a8e51 y B 92e481b sin novedades. Dot 0912f46 aún fuera de dev. Ajustar dos términos de grado nueve permite F11 en la familia estudiada, pero reaparecen 18 filas en el diagnóstico F12. No suponer que un ajuste de fase algebraico se realiza físicamente en A29.
 - R2342. El cierre identifica el signo de una hoja con el de la diferencia de las otras dos. El conmutador en el cociente ampliado aporta el signo solo para clases distintas. Tres pruebas dirigidas, Ruff y registro limpios.
 - Next: calcular el subgrupo de pegado K/K0 en el discriminante de K0, su emparejamiento con las tres medias diferencias y el estabilizador de la suma física sobre K. Comprobar si la traslación conjunta con la primera hoja preserva el pegado sin duplicar la paridad.
+
+## 19 dic — decimotercera sesión, estabilizador del pegado (#130, #605, #713)
+
+- Dev ed1d7d3, High 08a8e51 y B 92e481b sin novedades. Dot b0e0c36 sigue fuera de dev. Alcanza F13 en un testigo ajustado, sin término neutro de grado once. En F14 reaparecen 18 filas y quedan fuentes por inventariar. La exclusión de árboles con doce campos antes de grado dieciséis no resuelve el pegado de A29.
+- R2343. El estabilizador binario no contiene la anticonmutación. Las correcciones emparejadas dejan la misma clase de orden tres. Dos pruebas dirigidas, Ruff y registro limpios.
+- Next: reconstruir en la red completa el compañero fijo de S/3 menos una raíz. Contrastar la clase de −S/3 con las proyecciones fijas de 101, 61, 105 y 49 tras restar el desplazamiento del sector. Verificar las tres etiquetas externas antes de identificar un transporte permitido.

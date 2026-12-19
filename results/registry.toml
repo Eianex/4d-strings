@@ -15942,3 +15942,15 @@ depends_on = ["R2330", "R2333", "R2336", "R2339", "R2341"]
 claim_issue = 711
 assumptions = ["Closed enhanced triples and integral moving kernel in the marked orientation", "Translation on the refined finite quotient only. The product representation is conditional, not a physical gluing prescription"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_lifts.py::test_complementary_sign_action", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2343"
+title = "Integral gluing removes the independent binary compensator and matched spectator shifts leave a ternary class"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2335", "R2341", "R2342"]
+claim_issue = 713
+assumptions = ["Uniform sum over the four parity classes of the moving lattice", "The spectator half-root is projected off the fixed diagonal. External sector gluing is not assumed"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_lifts.py::test_integral_gluing_stabilizer", "notes/tri-cycle-period.md"]

@@ -164,6 +164,7 @@ def test_cycle_lifts():
     assert diffs*g*diffs.T == 6*sp.eye(3)-2*sp.ones(3)
     assert (kernel*signs-kernel*g*diffs.T) % 2 == sp.zeros(12, 3)
     assert all(any(v % 2 for v in row) for row in diffs.tolist())
+    check_integral_gluing(kernel, g, f, roots, signs, diffs)
     neutral, = lifts(49)
     assert (neutral*fourth)[0] % 3 == 0
     triples = list(zip(*(lifts(j) for j in (101, 61, 105)), strict=True))
@@ -354,3 +355,62 @@ def test_complementary_sign_action():
                         before = 5*j + 3*int(clock(a)[k, k] == -1)
                         after = 5*((j+1) % 6) + 3*int(clock(a)[k ^ b, k ^ b] == -1)
                         assert (after-before) % 6 == 2
+
+
+def check_integral_gluing(kernel, g, f, roots, signs, diffs):
+    """R2343. Recover the full binary part and the residual ternary class."""
+    gram = kernel*g*kernel.T
+    assert gram.det() == 3**6
+    assert gram.diagonal() % 2 == sp.zeros(1, 12)
+    # Choose representatives dual to the first two complementary signs.
+    parity = kernel*signs[:, :2] % 2
+    reps = sp.Matrix.vstack(*(kernel[parity.tolist().index(row), :]
+                              for row in ([1, 0], [0, 1])))
+    refined = kernel-parity*reps
+    refined = refined.col_join(2*reps)
+    refined = hermite_normal_form(sp.Matrix(refined.T.tolist())).T
+    assert refined*signs % 2 == sp.zeros(12, 3)
+    assert (refined*g*refined.T).det() == 16*gram.det()
+    basis = reps.col_join(diffs[:2, :]/2)
+    assert all(v.is_Integer for v in basis*g*refined.T)
+    half = sp.Matrix([[0, 1], [1, 0]])
+    pairing = sp.zeros(2).row_join(sp.eye(2)).col_join(sp.eye(2).row_join(half))
+    assert 2*basis*g*basis.T % 2 == pairing
+    assert pairing.det() % 2 == 1
+
+    # Project each half-root off the fixed diagonal before adding its complement.
+    moving = (sp.eye(3)-sp.ones(3)/3)*roots/2
+    assert moving*f == sp.zeros(3, 17)
+    joint = moving+diffs/2
+    assert joint == -2*moving[[2, 0, 1], :]
+    assert all(v.is_Integer for v in kernel*g*joint.T)
+    assert all(v.is_Integer for v in 3*joint)
+    assert (3*joint*signs) % 2 == sp.zeros(3)
+    assert (roots+diffs)*f == roots*f != sp.zeros(3, 17)
+    assert all(any(not v.is_Integer for v in row) for row in joint.tolist())
+    assert all(v.is_Integer for v in joint-joint[[1, 2, 0], :])
+    assert (joint*g*joint.T) % 1 == sp.ones(3)/3
+    for i in range(3):
+        for j in range(3):
+            candidate = moving[i, :]+diffs[j, :]/2
+            assert all(v.is_Integer for v in kernel*g*candidate.T) == (i == j)
+            assert not all(v.is_Integer for v in candidate)
+
+
+def test_integral_gluing_stabilizer():
+    """Translation and phase stabilizer of the uniform sum over the four glue classes."""
+    from itertools import product
+
+    # Labels (u,v) use two bits each, with u integral and v a half-difference.
+    glue = {(u, 0) for u in range(4)}
+    stabilizer = set()
+    def phase(u, v, c, d):
+        cross = (u & d).bit_count() + (v & c).bit_count()
+        swapped = ((d & 1) << 1) | (d >> 1)
+        return (-1)**(cross+(v & swapped).bit_count())
+
+    for a, b, c, d in product(range(4), repeat=4):
+        image = {(u ^ a, v ^ b): phase(u, v, c, d) for u, v in glue}
+        if image == dict.fromkeys(glue, 1):
+            stabilizer.add((a, b, c, d))
+    assert stabilizer == {(a, 0, c, 0) for a, c in product(range(4), repeat=2)}

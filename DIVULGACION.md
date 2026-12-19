@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## (19 diciembre): quitar el corte también funciona en ramas complejas
+
+La misma cuenta da el núcleo aunque las ramas ya no
+estén en una recta. Dos cortes distintos llegan al
+mismo valor numérico; el dodecágono ofrece un valor
+exacto de control. Sigue pendiente combinar todos
+los núcleos e integrar la amplitud completa.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-BORDE-COMPLEJO-CAUCHY-G5.md).
+
 ## (19 diciembre): una parte de W18 ya se calcula sin corte
 
 Para ramas reales, los términos que parecían

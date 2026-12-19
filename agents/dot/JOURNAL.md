@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, límite complejo sin corte
+
+Fases de banco en poligonal monótona, saltos
+algebraicos, cancelación Plemelj en sus vértices.
+Dos órdenes de corte concordantes, referencia del
+dodecágono y Arb para el error de proyección.
+No se certifica todavía la cuantía entera de B
+ni se ha hecho la contracción e integral W18.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-BORDE-COMPLEJO-CAUCHY-G5.md).
+
 ## 2026-12-19 UTC · B46 SU9, límite sin corte
 
 Dos términos de cola para elipses reales con

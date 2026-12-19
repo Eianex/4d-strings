@@ -129,8 +129,8 @@ PYTHONPATH=agents/dot/scripts OPENBLAS_NUM_THREADS=1 \
   python agents/dot/scripts/opus_b46_su9_neutral_g5_cauchy_real.py --refine
 ```
 
-Para la carta compleja queda implementar el cálculo de las
-dos trazas de banco y las restas en los quiebros. Para
+La [carta compleja](OPUS-B46-SU9-ESTRELLA-F19-BORDE-COMPLEJO-CAUCHY-G5.md)
+implementa las dos trazas y las restas en los quiebros. Para
 obtener la amplitud física falta además contraer los
 bloques y sumar la integración sobre las ramas, incluyendo
 sus degeneraciones.

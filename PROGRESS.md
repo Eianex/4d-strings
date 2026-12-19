@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: núcleo W18 sin corte en la carta compleja
+
+**19 diciembre UTC.** La separación de bancos y la
+resta de extremo permiten evaluar el núcleo sin
+regulador para ramas complejas separadas. Un orden
+distinto de la poligonal reproduce la entrada
+principal, y el dodecágono satisface el control beta
+exacto. Se certifica la proyección, todavía no toda
+la cuadratura final. W18 integrado sigue abierto.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-BORDE-COMPLEJO-CAUCHY-G5.md).
+
 ## SU9 estrella: núcleo W18 sin corte para ramas reales
 
 **19 diciembre UTC.** Una identidad de borde y una

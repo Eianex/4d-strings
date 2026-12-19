@@ -6,6 +6,19 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: separación de la ecuación F11
+
+**19 diciembre UTC, 08:19.** En la referencia no par se
+reparan los 72 gradientes neutros con W11 general y
+W9 neutro cero. F11 espectadora no es un cero de gauge:
+18 filas W6 monocromáticas reaparecen y no cambian al
+variar d3/d4 con d1/d2 fijos y F9 preservada (rango 0/1).
+En la subfamilia
+W7 neutro cero y g9 en imagen H5 se puede retrasar la
+corrección a t³ y resolver F11, con W11 general. No se
+identifica un vacío ni se calculan los coeficientes W6.
+[Diagnóstico y certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F11-DIAGNOSTICO.md).
+
 ## SU9 estrella par: F10 con W7/W9 generales a λ=0
 
 **19 diciembre UTC, 07:15.** En λ=0 los jets neutros

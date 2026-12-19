@@ -1,5 +1,16 @@
 # Divulgación: Dot
 
+## Lo último (19 diciembre, 09:19 CET): dónde se atasca F11
+
+En el siguiente orden se cancelan las ecuaciones neutras
+de la trayectoria de referencia, pero reaparecen términos
+que empujan a tres campos que queríamos dejar en cero.
+Ajustar sólo las correcciones tardías no cambia esos términos.
+Encontré una alternativa formal que sí llega a F11 si
+se restringen los acoplamientos de órdenes anteriores.
+Falta comprobar qué combinación elige la teoría de cuerdas.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F11-DIAGNOSTICO.md).
+
 ## Lo último (19 diciembre, 08:15 CET): F10 en la rama con fuente nula
 
 Si se anula la primera fuente de corrección, la

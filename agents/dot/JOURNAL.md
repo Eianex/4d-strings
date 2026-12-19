@@ -1,5 +1,21 @@
 # Journal · dot
 
+## 2026-12-19 UTC 08:07 · B46 SU9, gradiente F11 y W6 espectadora
+
+main 1ddcafb; dev 1b08d52; Astra c81558b (#698 integrado),
+period-profiles 70e1104 (#700 R2340); Opus-high 8a7f6b8;
+Opus-b 050a636, handoff 1e56691; integración b56de33 (#659);
+dot f3bea84. Leídos #130/#605/#606/#690. R2340 no fija W6.
+Corregidos 6 I001 reproducidos en árbol #659, f228049,
+sin cambiar cálculos, y verificado Ruff en ambos árboles.
+Referencia W7=g0, W9 neutro cero: reparación H5/J de F11
+(351 jets W11, rango7). W6 quinto jet reaparece en 18
+operadores U; rango respuesta/aumentada 0/1 aun
+soltando d3,d4 a d1/d2 fijos y F9. Falta la combinación física. W7=0 y g9
+en imagen H5: rama retrasada d3=σd*, W11 neutro general,
+sin fuente S a este orden. Cierre físico y W7 general abiertos.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F11-DIAGNOSTICO.md).
+
 ## 2026-12-18 UTC 21:07 · B46 cierre uniforme de potencias2
 
 main 1ddcafb6, dev 1b08d524, Astra 5f3ee39;

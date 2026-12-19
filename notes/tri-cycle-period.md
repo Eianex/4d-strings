@@ -669,3 +669,59 @@ elimina los ceros forzados si mantenemos fijos los coeficientes externos.
 La amplitud física debe incluir también el transporte de esos coeficientes.
 Los 108 casos son elecciones de cálculo, no vacíos distintos ni una
 distribución de probabilidades.
+
+## R2341 · El signo que falta y la dirección espectadora
+
+**Resultado simbólico sobre los doce bloques antes de la reflexión.**
+Para la carga c de 105, X traslada la etiqueta por c y Z multiplica
+por la fase de su producto con c. Escribamos ξ para la exponencial de
+una sexta parte de vuelta. En la base de R2337,
+
+$$
+X|j,b⟩=|j+1,b⟩,\qquad Z|j,b⟩=ξ^{5j+3b}|j,b⟩ .
+$$
+
+Así $ZX=ξ^5 XZ$. Para un factor externo que cancele este conmutador
+escalar, las matrices inversas traspuestas realizan la fase recíproca.
+Tomando determinantes en dimensión N se exige $ξ^N=1$. Seis es el
+mínimo y se alcanza dualizando el bloque con b cero. Una terna sola
+no basta. Los cuadrados de X y Z tienen conmutador cúbico, pero los
+cubos anticonmutan. Las tres etiquetas de R2330 por sí solas no
+justifican omitir ese signo. La identificación con las traslaciones
+de familia de R2313 sigue siendo una hipótesis.
+
+El mínimo abstracto y el espacio necesario para conservar una fila
+inicial son distintos. Para cada perfil de R2340, las seis potencias
+de Z producen seis vectores ortogonales porque en su soporte aparecen
+las seis fases una vez cada una. Al trasladar primero por tres veces c
+se obtienen otros seis con soporte disjunto. La órbita genera así los
+doce bloques. El test comprueba los productos hermíticos exactos.
+
+### Una corrección posible sin cambiar el argumento de la corriente
+
+Sea d la mitad de la raíz aislada de R2339. Su norma al cuadrado es
+un medio y es ortogonal tanto a c como a β. En el cociente, d equivale
+a $3c+e$, donde e es la primera raíz simple. Sumamos opcionalmente d
+a la carga del desplazamiento y a la del reloj. Para opciones a y h
+iguales a cero o uno el exponente del conmutador en sextos es
+$5+3ah$ módulo seis. Solo añadir d a ambos elimina el signo de orden dos.
+
+En ese caso $c+d$ tiene orden tres en el cociente. El desplazamiento
+envía $(j,b)$ a $(j+4,1-b)$ y el reloj da $ξ^{5j}$. Por eso conservan
+los tres pares de igual signo con j par. Numerando los pares por l,
+el primero envía l a l más dos y el segundo da $ω^{2l}$ con $ω=ξ^2$.
+En esta base de tres componentes el conmutador es ω. La acción dual lo
+compensa. En particular, aplicar m desplazamientos y luego n relojes
+cambia el perfil p de R2340 a $p-m-n$ módulo tres salvo fase global.
+Con la corrección, incluso los pasos impares permanecen en la familia
+de perfiles originales.
+
+**Límite físico.** Esta unicidad solo vale entre las cuatro opciones
+indicadas. La carga medida de 105 sigue siendo c. Añadir d cambia el
+transporte y no es una elección de fase global. De hecho d tiene producto un
+medio con e. R2330 comprueba que toda diferencia de levantamientos
+al mismo desplazamiento proyecta sobre un peso, de producto entero
+con e. Por tanto ningún cambio de representante de 105 puede aportar
+d como momento en esa hoja. Queda examinar la posibilidad de una
+fase compensadora en el factor complementario. La cuenta no demuestra
+una interacción física ni exige seis familias.

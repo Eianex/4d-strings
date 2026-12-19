@@ -15918,3 +15918,15 @@ depends_on = ["R2331", "R2337", "R2339"]
 claim_issue = 699
 assumptions = ["Reduced covariant current translated by the charge of 105, up to a common factor", "Three external profiles held fixed. No physical transport of vertices or contact terms inferred"]
 evidence = ["tests/test_tri_cycle_period.py::test_transport_profiles", "tests/test_tri_cycle_period.py::test_transport_values", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2341"
+title = "The bare period commutator needs six dimensions and the double spectator correction restores the three-profile action"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2313", "R2330", "R2337", "R2339", "R2340"]
+claim_issue = 709
+assumptions = ["Finite transport on the unfolded cover before projecting the current", "Each cycle may independently add half the isolated root. Physical realization of that correction is open"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_period.py::test_external_period_compensation", "tests/test_tri_cycle_period.py::test_spectator_factor", "notes/tri-cycle-period.md"]

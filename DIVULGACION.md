@@ -1,6 +1,24 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, décima sesión): cuándo se cancela la corriente
+## Lo último (19 de diciembre, undécima sesión): la dirección que parecía secundaria puede compensar el signo
+
+Al recorrer las dos vueltas de un toro en orden inverso, la contribución
+que estudiamos cambia de fase. Para que el resultado físico sea coherente,
+el resto de la interacción tiene que compensarla. Con las fases que
+habíamos calculado, tres etiquetas no bastan. El mínimo es seis.
+Son componentes de la cuenta, no seis familias de partículas.
+
+La dirección interna que habíamos separado de las otras cinco ofrece
+una posibilidad. Podemos añadir medio paso en esa dirección al describir
+cada vuelta. Probamos las cuatro opciones. Solo al añadirlo en ambas
+vueltas desaparece el signo que sobraba y vuelven a bastar tres etiquetas.
+
+**Comprobado con aritmética exacta** en el cálculo reducido. También
+comprobamos que cambiar de representante de la misma partícula no
+puede proporcionar ese medio paso. Queda buscar una fase equivalente
+en las demás partes de la interacción.
+
+## 19 de diciembre (décima sesión): cuándo se cancela la corriente
 
 Podemos llegar al mismo punto de un toro dando vueltas en dos direcciones.
 Al calcular una interacción, cada recorrido aporta una fase. Si dos

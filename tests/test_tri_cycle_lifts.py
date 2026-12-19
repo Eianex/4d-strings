@@ -12,6 +12,23 @@ def load(name):
     return json.loads((Path(__file__).parent / "data" / f"tri_cycle_{name}.json").read_text())
 
 
+def reflect(g, m, root):
+    inverse = g.inv()
+    exchange = sp.eye(28)
+    for start in (0, 6, 12):
+        pairing = m[:, start:start+6]*E6_CARTAN*root.T
+        exchange *= sp.eye(28)-pairing*pairing.T*inverse
+    return exchange
+
+
+def half_turn(triple, rot, exchange):
+    # With product (x,r)(y,r) = (x+y*r,r^2), the positive exchange
+    # sends (x,y) to (y, y+(x-y)*r^-1), here r=rot^2.
+    x, y, z = triple
+    return (z*exchange, (z+(y-z)*rot)*exchange,
+            (z+(y-z)*rot+(x-y)*rot**2)*exchange)
+
+
 def test_cycle_lifts():
     raw = load("lattice")
     g, a, b, h, r = (sp.Matrix(raw[k][1])/raw[k][0]
@@ -56,6 +73,8 @@ def test_cycle_lifts():
             assert y*f == target and all(t.is_Integer for t in y)
             yield y
 
+    exchange = reflect(g, m, sp.Matrix([[0, 0, 0, 0, -1, -1]]))
+    assert exchange*rot == rot*exchange
     neutral, = lifts(49)
     assert (neutral*fourth)[0] % 3 == 0
     triples = list(zip(*(lifts(j) for j in (101, 61, 105)), strict=True))
@@ -72,6 +91,27 @@ def test_cycle_lifts():
         correction = fixed-total
         assert correction*f == sp.zeros(1, 17)
         assert first+correction+middle*rot**2+last*rot+neutral == fixed
+        # The neutral lift need not itself be fixed. Absorb its moving part.
+        neutral_fixed = neutral*(sp.eye(28)+rot+rot**2)/3
+        assert all(t.is_Integer for t in neutral_fixed)
+        x = first+correction+neutral-neutral_fixed
+        assert x*f == first*f
+        closed = (x, middle, last)
+        total = fixed-neutral_fixed
+        assert total*rot == total*exchange == total
+        # Two free kernel variations span the whole fibre of closed triples.
+        zero = sp.zeros(12, 28)
+        for changes in [(zero, zero, zero), (kernel, -kernel*rot, zero),
+                        (zero, kernel, -kernel*rot)]:
+            reps = sp.ones(12, 1)
+            legs = tuple(reps*row+delta for row, delta in zip(closed, changes, strict=True))
+            transformed = half_turn(legs, rot, exchange)
+            assert half_turn(transformed, rot, exchange) == legs
+            u0, u1, u2 = transformed
+            assert u0+u1*rot**2+u2*rot == reps*total
+            for before, after in zip(legs, transformed, strict=True):
+                assert before*f == after*f
+            assert ((u0-u2+legs[0]-legs[2])*classes) % 3 == sp.zeros(12, 3)
 
 
 def test_quadratic_glue_phases():
@@ -97,11 +137,7 @@ def test_enhanced_exchange():
     root = 3*((p-q)*m)[:, :6]
     assert root == sp.Matrix([[0, 0, 0, 0, -1, -1]])
     assert root*E6_CARTAN*root.T == sp.Matrix([[2]])
-    inverse = g.inv()
-    exchange = sp.eye(28)
-    for start in (0, 6, 12):
-        pairing = m[:, start:start+6]*E6_CARTAN*root.T
-        exchange *= sp.eye(28)-pairing*pairing.T*inverse
+    exchange = reflect(g, m, root)
     assert all(t.is_Integer for t in exchange)
     assert exchange**2 == sp.eye(28) and exchange*g*exchange.T == g
     assert exchange*a == a*exchange and h*exchange == h

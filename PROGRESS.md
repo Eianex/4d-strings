@@ -1,5 +1,14 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · La inversión intercambia las clases de ciclo
+
+**Cálculo entero y simbólico (R2333).** Al intercambiar también los
+puntos de inserción, la reflexión de R2332 se convierte en una inversión
+de la clase de ciclo en toda la fibra de R2330. Si la inversión y el giro
+actúan sobre los mismos tres bloques y conmutan salvo una fase común,
+solo queda el perfil que triplica la respuesta. Esta condición aún no
+se ha verificado en los operadores físicos. [Detalle](notes/tri-cycle-period.md).
+
 ## 19 de diciembre de 2026 · La rotación reduce las fases posibles a tres
 
 **Álgebra exacta bajo dos hipótesis (R2331).** Si los tres pesos tienen

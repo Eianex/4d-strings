@@ -355,3 +355,9 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - Dev 1b08d52, High 8a7f6b8, B 050a636 y dot 4119577 sin cambios. #659 pendiente, sin integrar B directamente.
 - R2331–32. El cuadrado de la acción modular conserva dos direcciones independientes con fase trivial. La hipótesis de una fila covariante de módulos iguales deja tres perfiles. La reflexión de cargas es integral y preserva las clases, pero mueve la perturbación. Ocho pruebas dirigidas y Ruff limpios.
 - Next: levantar la inversión del ciclo con intercambio de los puntos externos sobre el núcleo entero de R2330. Determinar si el cambio de representante induce una fase entre las dos clases inversas, sin imponer que la fila sea par. Tras #659 importar dev y reemplazar la tabla provisional de R5012.
+
+## 19 dic — tercera sesión, inversión de ciclo (#605, #682)
+
+- Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. Dot 6876110 separa las 37 fuentes en diez pesadas y 27 ligeras y acota el rango a seis en la rama estudiada a quinto grado. No trasladar esa cota a A29. Pedido en #673 que Dot corrija los avisos de Ruff que bloquean #659. Queda incorporar 6876110 junto con sus correcciones. No se modificaron los resúmenes de dev.
+- R2333. Inversión exacta de las clases bajo la media vuelta de Hurwitz seguida de la reflexión. La conmutación proyectiva seleccionaría la respuesta triple si se realiza en los tres mismos bloques. Nueve pruebas dirigidas y registro limpios.
+- Next: calcular el conmutador de transporte antes del cociente, comparando la media vuelta con la conjugación de las tres patas por R. Determinar el desplazamiento de representante y evaluar su fase con el emparejamiento de R2313. Separar fases de clase de las que dependan del momento completo.

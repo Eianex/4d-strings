@@ -1,6 +1,28 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, segunda sesión): tres maneras de sumar las ondas
+## Lo último (19 de diciembre, tercera sesión): importa en qué orden hacemos dos movimientos
+
+**1. Ya sabemos cómo invertir el recorrido**
+
+Habíamos intercambiado las cargas de dos vibraciones. Faltaba intercambiar
+también los puntos donde se introducen en la superficie. Al hacer ambas
+cosas, una de las tres rutas vuelve a sí misma y las otras dos se
+intercambian. **Comprobado por código** para todas las soluciones de
+las ecuaciones de cierre que estamos estudiando.
+
+**2. Una prueba puede decidir si las ondas se refuerzan**
+
+Podemos girar las hojas de la superficie y después invertir el recorrido,
+o hacer los dos movimientos en orden contrario. Si en ambos casos
+seguimos las mismas tres ondas y obtenemos las mismas fases relativas,
+solo queda la solución en que se refuerzan.
+
+**Resultado condicionado.** Las cargas nos permiten seguir las rutas,
+pero todavía no conocemos la fase que adquiere cada onda al recorrerlas.
+Hay que calcularla en ambos órdenes antes de concluir que la interacción
+sobrevive.
+
+## 19 de diciembre (segunda sesión): tres maneras de sumar las ondas
 
 **1. Dos combinaciones dan silencio y una refuerza la señal**
 

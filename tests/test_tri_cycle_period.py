@@ -88,3 +88,23 @@ def test_deck_covariance():
             if reduce(image-image[0]*row).is_zero_matrix:
                 allowed.append((b, c, image[0], reduce(row*current)[0]))
     assert allowed == [(1, w**2, 1, 0), (w, w, -w-1, 3), (w**2, 1, 1, 0)]
+
+
+def test_cycle_inversion_lifts():
+    """R2333. Monomial inversion on the same three blocks as R2331."""
+    w = sp.Symbol("w")
+
+    def reduce(matrix):
+        return matrix.applyfunc(lambda x: sp.rem(sp.expand(x), w*w+w+1, w))
+
+    current = sp.Matrix([1, w**2, w**2])
+    dual = sp.Matrix([[1, w, w]])
+    rotation = reduce(sp.eye(3)+(w**2-1)*current*dual/3)
+    profiles = [dual, sp.Matrix([[1, 1, w**2]]), sp.Matrix([[1, w**2, 1]])]
+    for j in range(3):
+        lift = sp.Matrix([[1, 0, 0], [0, 0, w**((-j) % 3)], [0, w**j, 0]])
+        assert reduce(lift**2) == sp.eye(3)
+        fixed = [row for row in profiles if reduce(row*lift-row).is_zero_matrix]
+        assert fixed == [profiles[j]]
+        assert reduce(fixed[0]*current)[0] == (3 if j == 0 else 0)
+        assert bool(reduce(lift*rotation-rotation*lift).is_zero_matrix) == (j == 0)

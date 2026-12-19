@@ -373,3 +373,9 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - Dev 1b08d52, High 8a7f6b8 y B 050a636 siguen iguales. #659 en comprobación. Dot avanza de 68c04e9 a 1076d71. Las reflexiones de sabor y los cortes de género dos corresponden a otra construcción. No trasladar sus signos al modelo A29. Pendiente recoger estas novedades en la siguiente integración.
 - R2335. La pareja de momentos ocupa todo el subgrupo de igual clase. El factor externo requiere dos hojas y da incrementos constantes de un tercio y cero al girar e invertir. Diez pruebas dirigidas, Ruff y registro limpios.
 - Next: expresar el carácter de dos hojas como un punto del toro dual de periodos y comparar su transformación con el argumento de R2329. Distinguir una característica adicional de la fase que ya incorpora el argumento, manteniendo explícita la orientación.
+
+## 19 dic — sexta sesión, ciclos marcados (#605, #691)
+
+- Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. #659 sigue en la prueba lenta. Dot avanza de 1076d71 a c49b022. Su rama formal plana a todo orden bajo simetría de tres objetos protege al menos tres pares de cincos y uno de dieces, condicionada a los perfiles físicos de grado cinco y a la acción sobre operadores proyectados. No trasladar esas fases a A29.
+- R2336. La evaluación simétrica invierte el carácter móvil. Trasladar 105 un periodo introduce una corrección de orden seis con signo dentro de cada clase. Once pruebas dirigidas, Ruff y registro limpios.
+- Next: separar cada clase en dos según el signo bajo transporte de 105, calcular la transformación de las sumas quirales con esa inserción al intercambiar periodos y comprobar si el desplazamiento del sector ya proporciona la característica dual. Mantener aparte los términos de contacto.

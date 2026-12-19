@@ -29,6 +29,14 @@ def half_turn(triple, rot, exchange):
             (z+(y-z)*rot+(x-y)*rot**2)*exchange)
 
 
+def test_marked_cover():
+    w = sp.Symbol("w")
+    t = (2+w)/3
+    # The affine lifts have translations 1, 0, -w in product order.
+    for relation in (1-w**3, (1-w)*t-1, -w*t-(1-t)):
+        assert sp.rem(relation, w**2+w+1, w) == 0
+
+
 def test_cycle_lifts():
     raw = load("lattice")
     g, a, b, h, r = (sp.Matrix(raw[k][1])/raw[k][0]
@@ -102,10 +110,32 @@ def test_cycle_lifts():
     assert phase(-kernel*exchange) == phase(kernel)
     for t, s in ((kernel, sp.zeros(12, 28)), (sp.zeros(12, 28), kernel)):
         legs = t, s-t*rot, -s*rot
+        assert legs[0]-legs[1] == (legs[0]-legs[2])*(sp.eye(28)+rot)
         turned = half_turn(legs, rot, exchange)
         assert turned[0]-turned[2] == -(legs[0]-legs[2])*exchange
         assert half_turn(tuple(leg*rot for leg in legs), rot, exchange) == tuple(
             leg*rot for leg in turned)
+    # R2336. Mark the first cycle by x/y and the second by its deck image.
+    cycle = kernel*(sp.eye(28)+rot)
+    period_a = cycle*weights
+    period_b = cycle*rot**2*weights
+    assert period_b == -kernel*rot*weights
+    assert (2*period_a+period_b)*beta+difference == 3*kernel*weights*beta
+
+    # Moving the last insertion by one period sees the shifted charge.
+    charge = 3*(sp.Matrix([base[105][1]])/6*(b*g*b.T).inv()*b*m)[:, :6]
+    assert base[105][0] == 5
+    assert 6*charge == sp.Matrix([[1, -3, -1, -3, 1, 2]])
+    assert all(x.is_Integer for x in charge-15*(h*m)[:, :6])
+    correction = period_a*charge.T
+    assert all(x.is_Integer for x in 6*correction)
+    assert all(x.is_Integer for x in 2*charge*E6_CARTAN)
+    for desired, fraction in ((sp.eye(6)[0, :], sp.Rational(1, 6)),
+                              (E6_CARTAN[0, :], sp.Rational(1, 2))):
+        witness = (2*desired).row_join(-desired)*pair.inv()
+        assert all(x.is_Integer for x in witness)
+        assert witness*period_a == witness*period_b == desired
+        assert (witness*correction)[0] % 1 == fraction
     neutral, = lifts(49)
     assert (neutral*fourth)[0] % 3 == 0
     triples = list(zip(*(lifts(j) for j in (101, 61, 105)), strict=True))

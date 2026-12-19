@@ -998,3 +998,15 @@ depends_on = ["R2330", "R2332", "R2333", "R2334"]
 claim_issue = 688
 assumptions = ["Enhanced integral lifts of the three diagonal triples and the specified orientation of the moving pairing", "Only the additive pairing factor is computed. No identification with a full twisted transport phase"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2336"
+title = "Marked symmetric period evaluation inverts the moving character and the last affine displacement has order six"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2329", "R2330", "R2335"]
+claim_issue = 691
+assumptions = ["Cycles marked by x/y and its deck conjugate, with real-linear evaluation on the symmetric argument", "Enhanced diagonal lifts and shifted charge of 105. No identification with a full chiral vertex amplitude"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_marked_cover", "tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]

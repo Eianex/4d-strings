@@ -310,3 +310,27 @@ python opus_b46_su9_neutral_g5_right_axial.py --workers 6 --alternate --right Ri
 python opus_b46_su9_neutral_g5_right_axial.py --left L.npy --right R.npy
 python opus_b46_su9_neutral_g5_right_axial.py --left Lrot.npy --right Rin.npy
 ```
+
+## Primer control con recinto de una muestra izquierda
+
+En una muestra de los círculos izquierdos pequeños
+(índices 1,2,2,4,0,4 de los nodos de órdenes
+6,10,6,10,9,9), el determinante de intervalos
+ordinario puede dar un recinto muy ancho al
+encontrar un pivote singular. Subir de 192 a
+384 bits no mejoraba ese recinto. Al entrar
+cero en el recinto no exacto del determinante,
+se usa en su lugar el coeficiente constante
+del polinomio característico con su signo.
+
+La muestra izquierda normalizada queda cerca de
+−2.762894183291507×10⁻²² + 4.103053669900426×10⁻²² i.
+Con el centro completo que emite el programa,
+el recinto de 160 bits tiene radios menores que
+6×10⁻⁶¹ por componente y solapa el de 192 bits.
+Es **una muestra**, no un recinto de la
+interpolación ni de la integral de seis.
+
+```sh
+python opus_b46_su9_neutral_g5_left_point_ball.py
+```

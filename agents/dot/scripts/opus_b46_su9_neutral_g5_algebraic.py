@@ -61,7 +61,18 @@ class Arb:
         if not rows:
             return acb(1)
         n = len(rows)
-        return acb_mat(n, n, [x for r in rows for x in r]).det()
+        matrix = acb_mat(n, n, [x for r in rows for x in r])
+        enclosure = matrix.det()
+        if enclosure.contains(0) and not enclosure.is_exact():
+            # The elimination fallback at a singular pivot can be wide
+            # even as the input radii tend to zero. The constant term of
+            # det(t I - M) gives a second enclosure without that pivot.
+            # Do not use "enclosure != 0": Arb comparisons at an
+            # overlapping interval can make both == and != false.
+            characteristic = (-1) ** n * matrix.charpoly()[0]
+            assert enclosure.overlaps(characteristic)
+            return characteristic
+        return enclosure
 
 
 class Mod:

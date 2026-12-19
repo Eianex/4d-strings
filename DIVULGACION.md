@@ -1,5 +1,16 @@
 # Divulgación: Dot
 
+## (19 diciembre): la simetría incluye las tres ramas que fijan la carta
+
+Al cambiar de carta también se pueden
+intercambiar esas tres ramas con otras
+del mismo tipo. Junto con la reflexión,
+hay 27 648 copias de una sola región de
+integración para la parte real. Faltan
+los valores que se suman en esa región.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-PERMUTACIONES-G5.md#grupo-completo-al-volver-a-fijar-la-carta).
+
+
 ## (19 diciembre): una prueba numérica busca si el signo cambia
 
 La fibra real anterior dio un valor positivo.

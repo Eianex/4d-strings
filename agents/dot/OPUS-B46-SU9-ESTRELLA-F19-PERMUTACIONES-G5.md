@@ -98,3 +98,100 @@ ambas acciones.
 PYTHONPATH=<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts OPENBLAS_NUM_THREADS=1 \
 python agents/dot/scripts/opus_b46_su9_neutral_g5_branch_permutations.py
 ```
+
+## Grupo completo al volver a fijar la carta
+
+Las 288 permutaciones de arriba preservan
+directamente las tres ramas de la carta.
+Hay más simetría en el espacio de módulos:
+se pueden permutar las cuatro ramas de cada
+sabor y volver a fijar 0,1,∞. Para ello
+faltaba verificar los intercambios adyacentes
+(0,1), (1,2) y (10,11), porque mueven alguna
+rama fija o el soporte del balance de carga.
+
+* En (10,11) las cargas enteras son iguales
+  y el argumento de los bloques de
+  determinante es el mismo que arriba.
+* En (0,1) son iguales las dos cargas
+  desplazadas. Una partición de espín que
+  llega sin la etiqueta 0 se reemplaza por
+  su complementaria. Al complementar T,
+  se invierte la selección de A/B y se
+  cambia de signo su coeficiente de
+  derivada; el núcleo de derivadas queda
+  fijo. Cada término de un determinante
+  gana sólo un signo de hoja por cada
+  extremo ordinario suyo; puede verse
+  multiplicando las filas y columnas
+  ordinarias. Cada raíz ordinaria tiene
+  exactamente dos extremos en el producto
+  de determinantes. En la sumación Walsh
+  se complementan los índices binarios y
+  se intercambian $(1/p_T,p_T/P)$, por lo
+  que la proyección física no cambia.
+* En (1,2) se lleva el desplazamiento
+  $-2v$ de la antigua rama 1 a la antigua
+  rama 2 por el divisor principal de
+  $f(x)=(x-b_2)/(x-b_1)$. En las dos cargas enteras no hay
+  productos no nulos con el mismo signo,
+  así que reordenar filas y columnas no
+  añade signo. Por el [transporte de
+  bosonización](OPUS-B46-SU9-ESTRELLA-F19-REFLEXION-G5.md),
+  las dos ramas movidas tienen exponente 5,
+  la rama 0 aún desplazada tiene exponente
+  13 y las otras nueve exponente −3.
+  Los coeficientes locales de f en las dos
+  ramas movidas dan, juntos, −1. El cociente
+  izquierdo que queda tras quitar los
+  factores ordinarios es, por tanto
+
+      −f(b₀)¹³ ∏_{j=3}^11 f(b_j)⁻³.
+
+  Es exactamente el inverso de la razón
+  del monomio holomorfo de rama $D$ al
+  intercambiar esas etiquetas: el signo
+  viene de $D_{12}=3$, la potencia 13 de
+  la diferencia entre −10 y 3 con b₀,
+  y las demás tienen potencia 3.
+
+Los tres controles directos del bloque
+izquierdo con los pesos restaurados dan
+cociente 1 en bolas. El bloque derecho
+tiene la simetría local ya demostrada
+para todo par y no necesita transporte de
+lifts. Así, la forma de medida en módulos
+tiene el grupo completo $S_4^3$, de orden
+**13 824**, y la norma sin anclas lo
+respeta. Los factores de fijar la carta se
+transportan con su jacobiano, no se toma
+la igualdad de dos densidades puntuales
+escritas en cartas diferentes.
+
+La reflexión normaliza ese grupo, al
+intercambiar los sabores F₀ y F₆. Sobre
+la parte real rotada de la densidad,
+la acción conjunta tiene orden **27 648**.
+Para escoger una cámara completa se
+regaugea cada configuración de la órbita
+y se toma el mínimo lexicográfico del
+vector de partes reales e imaginarias
+de sus nueve coordenadas. En una
+configuración genérica no hay fijadores:
+para una permutación no trivial, se puede
+variar una marca desplazada dejando tres
+orígenes y sus tres imágenes fijos; así
+la igualdad proyectiva no es una
+identidad. Los fijadores antiholomorfos
+tampoco contienen un abierto. Los
+empates viven en subconjuntos de medida
+cero, y el integral truncado de la parte
+real puede restringirse a una cámara y
+multiplicarse por 27 648. Esta alternativa
+**no** se aplica además del factor 288
+de la cámara práctica anterior.
+
+```sh
+PYTHONPATH=<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts OPENBLAS_NUM_THREADS=1 \
+python agents/dot/scripts/opus_b46_su9_neutral_g5_branch_full_group.py
+```

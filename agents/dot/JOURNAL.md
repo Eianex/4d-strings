@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, S₄³ y reflexión en módulos
+
+Tres generadores adicionales en bolas.
+En (1,2), el cociente de divisor principal
+−f(b₀)¹³∏f(b_j)⁻³ compensa las potencias
+de ramas restauradas. S₄³ tiene 13 824
+elementos, 27 648 al añadir reflexión de
+la densidad real. No se multiplican
+por la reducción previa de 288.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-PERMUTACIONES-G5.md#grupo-completo-al-volver-a-fijar-la-carta).
+
+
 ## 2026-12-19 UTC · B46 SU9, primera fibra no real W18
 
 Cabeceras del perfil y diferencias dinámicas

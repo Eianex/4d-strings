@@ -6,6 +6,19 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: cociente completo de ramas W18
+
+**19 diciembre UTC.** Al volver a fijar la
+carta, también se permutan las ramas que
+eran fijas. El divisor principal y las
+potencias físicas cancelan el único
+transporte extra. Con la reflexión se
+obtienen 27 648 sectores equivalentes de
+la parte real rotada; la cámara ordenada
+de 288 es una alternativa más simple.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-PERMUTACIONES-G5.md#grupo-completo-al-volver-a-fijar-la-carta).
+
+
 ## SU9 estrella: control numérico de W18 en ramas no reales
 
 **19 diciembre UTC.** En una nueva fibra

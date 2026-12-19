@@ -6,6 +6,20 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella líder: veto directo del 10 por debajo de W22
+
+**19 diciembre UTC, 05:09.** Pin 48742a0, Opus-high 8a7f6b8.
+Teorema simbólico: escalar los cinco índices visibles exige
+3 n_C=n_F+9 para esta Hessiana. Con tres F la suma TRI
+da tensor simétrico. El GL2 de ker(y) en P conmuta con A,B
+y exige Hom(Sym² Z,det) o Hom(Sym³ Z⊗Z*,det), ambos cero.
+Elimina toda clase C4F3 a cualquier grado adjunto en el
+fondo líder, también efectiva regular. Con 12 F/7 C,
+hasta W21 sólo queda una arista o Cartan: transposición
+impar la veta. Primera ventana directa no descartada W22;
+no acoplamiento demostrado. No extiende la cota de masa
+en VEVs corregidos. [Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-COTA-W22.md).
+
 ## SU9 10/anti10: veto inducido W9 en la familia corregida
 
 **19 diciembre UTC, 04:57.** Pin 611865e. Complemento de

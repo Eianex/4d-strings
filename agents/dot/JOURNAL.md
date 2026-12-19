@@ -5362,3 +5362,17 @@ no contribuye. Directo W9 veto ya probado.
 10 masa cero hasta ε⁷ en familia d1=√λ d*, no
 no-go W11/otras ramas. Adenda nota MASAS-CORREGIDAS
 y script star_mass10_first_variation.py.
+
+## 2026-12-19 UTC 05:09 · veto directo W<22 de la estrella líder #690
+
+Sync main 1ddcafb6/dev 1b08d524; Opus-high 8a7f6b8,
+Opus-b 050a6360, Astra e19ad924 (R2337 #693 en
+period-dual a931841), dot 48742a0. GL9 semiinvariante,
+escala visible ⇒ 3nC=nF+9. Tres F simétricas al
+sumar TRI. Z=ker(y) y GL2 residual del adjunto
+⇒ Hom(Sym² Z,det)=Hom(Sym³ Z⊗Z*,det)=0.
+Veto todo C4F3 fijo incluso efectiva regular. 12F/7C
+W20 adjunto único vetado por transposición. Directo
+W22 primera ventana no excluida, sin testigo.
+No extrapolar a VEVs corregidos ni a denominadores
+de contribuciones efectivas con 12F.

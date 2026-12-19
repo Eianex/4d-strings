@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, recintos factorizados de W18
+
+Pines d21cc47 / ed1d7d3; Opus-high 08a8e51,
+físico 8a7f6b8; Opus-b 92e481b; Astra 4ee6ebe.
+Izquierdo de cuatro ordinarios: 1 808 muestras
+independientes, 3 600 bolas, radio máximo 1.541e−38.
+Derecho: perfiles 492 / 182 532 por C/A,
+3 110 400 hojas conservadas y controles frente
+al enumerador anterior. Izquierdo axial por
+menores: tres recintos además solapan el
+evaluador directo. Sin contracción conjunta aún.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-RECINTOS-FACTORIZADOS-G5.md).
+
 ## 2026-12-19 UTC · B46 SU9, fibra de los seis ordinarios
 
 Con las doce ramas fijas y reales, ambas parejas

@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## (19 diciembre): primer bloque entero encerrado con cuatro posiciones libres
+
+La cuenta ya controla el error de todos los
+coeficientes izquierdos con cuatro posiciones
+libres y vuelve a dar el caso exacto de una pareja.
+También se repiten menos productos en el otro
+bloque sin descartar contribuciones. Esto prepara,
+pero no reemplaza, la integración certificada.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-RECINTOS-FACTORIZADOS-G5.md).
+
 ## (19 diciembre): seis posiciones integradas en una configuración fija
 
 La cuenta numérica ya integra las otras cuatro

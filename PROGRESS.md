@@ -6,6 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: recintos de bloques para continuar W18
+
+**19 diciembre UTC.** En ramas fijas y dos axiales
+fijas se certifican los 3 600 coeficientes del
+izquierdo (radio ≤1.541×10⁻³⁸). La restricción a
+una pareja contiene el tensor racional previo.
+El derecho reutiliza perfiles diádicos sin
+agrupar las hojas etiquetadas; tres muestras
+solapan el enumerador anterior. Falta aún la
+contracción certificada de la fibra de seis.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-RECINTOS-FACTORIZADOS-G5.md).
+
 ## SU9 estrella: seis ordinarios integrados en una configuración de ramas
 
 **19 diciembre UTC.** En las doce ramas reales

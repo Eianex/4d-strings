@@ -519,3 +519,52 @@ por el desplazamiento del sector cinco, incluso con la identificación
 de signos fijada. La raíz β también pertenece a H. El modelo ya aporta
 la característica dual necesaria. Esto no determina los coeficientes
 del pegado ni el transporte físico de los operadores.
+
+## R2338 · Las dos direcciones nuevas de la corriente
+
+**Simbólico en la cubierta reducida.** Conservamos el orden de índices
+$(j,i)$ de R2337. Sea ζ la raíz de la unidad de ángulo positivo de
+treinta grados. El operador de R2329 sobre las doce clases tiene entrada
+de fila $(k,b)$ y columna $(j,i)$
+
+$$
+K_{kb,ji}=\frac{ζ^{5j^2+6ij-2(5jk+3ik+3jb)}}{2(1-ω)} .
+$$
+
+El exponente viene de la media norma menos el producto de R2337, en
+doceavos de vuelta. El factor dos adicional en el denominador viene
+de duplicar el volumen de la celda. La raíz β pertenece a H, luego su
+reflexión preserva cada clase del dual y trasladar por β no añade fase.
+Por reflexión e inversión coinciden j y su opuesto, también para la
+derivada covariante evaluada en t. Quedan ocho coordenadas.
+
+Para cada j sumamos o restamos las dos entradas de signo. Las sumas
+pares recuperan el bloque anterior de dimensión dos. Los otros tres
+bloques de dimensión dos se permutan en este orden bajo K:
+
+1. Diferencias pares.
+2. Sumas impares.
+3. Diferencias impares.
+
+La prueba reduce las entradas módulo $ζ^4-ζ^2+1$, comprueba las
+tres aplicaciones invertibles y que el cubo es identidad. Por tanto
+para cada raíz cúbica de la unidad basta escoger dos coordenadas en
+el primer bloque del ciclo. Las otras cuatro quedan determinadas.
+El bloque antiguo tiene traza $1+ω$ y aporta una dirección para cada
+uno de esos dos valores propios. En total quedan tres direcciones
+para el escalar y tres para la corriente. Son dimensiones permitidas
+por la rotación, no multiplicidades de partículas ni parámetros libres
+de la teoría completa.
+
+**Comprobación numérica independiente.** Para el momento p se acota
+la norma cuadrada de $p+β/3$, completando el cuadrado en la parte
+real del exponente. Se enumeran las seis clases trasladadas, separando
+el signo dentro de cada una. La descomposición triangular de la forma
+de la red permite cortes enteros exactos después de multiplicar las
+coordenadas por seis y la forma por 120. Las exponenciales se evalúan
+en doble precisión. Con cortes 15 y 18 las doce parejas coinciden
+dentro de 0,000000000001, reproducen las sumas originales al agrupar
+y satisfacen ambas ecuaciones propias. La diferencia de corrientes
+para j cero vale aproximadamente 0,92287476329. Es una prueba de
+estabilidad, sin cota rigurosa de la cola. Aún falta determinar qué
+combinación selecciona el pegado de los operadores.

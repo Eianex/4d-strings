@@ -1,6 +1,24 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, séptima sesión): el modelo ya contiene los recorridos que faltaban
+## Lo último (19 de diciembre, octava sesión): dos contribuciones que se perdían al sumar
+
+En una interacción cuántica importa tanto la magnitud de cada contribución
+como su signo. Si solo conocemos la suma de dos contribuciones, hemos
+perdido su diferencia. Y esa diferencia puede ser justo lo que necesitamos
+cuando uno de los recorridos cambia de signo.
+
+Hemos calculado por separado las doce clases de recorridos. Al agruparlas,
+recuperamos el cálculo anterior. Al mantenerlas separadas, la simetría
+permite dos combinaciones independientes más para la corriente que
+interviene en la interacción. En una de ellas hemos comprobado que la
+diferencia sobrevive a la suma de recorridos.
+
+**Comprobado por código.** El recuento es exacto dentro del modelo reducido.
+El valor de la diferencia es numérico. Falta averiguar qué combinación
+elige la cuerda completa. Solo entonces sabremos si esa contribución
+llega a la interacción física.
+
+## 19 de diciembre (séptima sesión): el modelo ya contiene los recorridos que faltaban
 
 **1. Una prueba de consistencia**
 

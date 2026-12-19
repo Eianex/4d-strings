@@ -108,3 +108,67 @@ def test_cycle_inversion_lifts():
         assert fixed == [profiles[j]]
         assert reduce(fixed[0]*current)[0] == (3 if j == 0 else 0)
         assert bool(reduce(lift*rotation-rotation*lift).is_zero_matrix) == (j == 0)
+
+
+def test_refined_orbits():
+    # Coordinates are (j,i) in R2337. Fold j and -j by reflection in beta.
+    z = sp.Symbol("z")
+    def reduce_entry(x):
+        return sp.rem(sp.expand(x), z**4-z**2+1, z)
+
+    def column(j, sign):
+        return sp.eye(12)[:, 2*j]+sign*sp.eye(12)[:, 2*j+1]
+
+    def channel(j, sign):
+        return sp.Matrix.hstack(column(j, sign), column(j+2, sign)+column(j+4, sign))
+
+    old = channel(0, 1)
+    signed = channel(0, -1)
+    shifted = sp.Matrix.hstack(column(3, 1), column(1, 1)+column(5, 1))
+    mixed = sp.Matrix.hstack(column(3, -1), column(1, -1)+column(5, -1))
+    basis = old.row_join(signed).row_join(shifted).row_join(mixed)
+    assert basis.rank() == 8
+
+    def entry(row, col):
+        k, bit = divmod(int(row), 2)
+        j, i = divmod(int(col), 2)
+        power = 5*j*j+6*i*j-2*(5*j*k+3*(i*k+j*bit))
+        return reduce_entry((2+z**4)*z**(power % 12)/6)
+
+    rotation = sp.Matrix(12, 12, entry)
+    image = (rotation*basis).applyfunc(reduce_entry)
+    action = (basis.T*basis).inv()*basis.T*image
+    assert basis*action == image
+    for i, target in enumerate((0, 2, 3, 1)):
+        for j in range(4):
+            block = action[2*j:2*j+2, 2*i:2*i+2]
+            if j == target:
+                assert reduce_entry(block.det()) != 0
+            else:
+                assert block == sp.zeros(2)
+    assert (action**3-sp.eye(8)).applyfunc(reduce_entry) == sp.zeros(8)
+    assert reduce_entry(action[:2, :2].trace()-1-z**4) == 0
+
+
+def test_refined_sums():
+    from cmath import exp
+    from math import pi
+
+    from strings4d.tri_cycle_period import refined_blocks
+
+    blocks = refined_blocks(18)
+    coarse = cycle_blocks()
+    for x, y in zip(blocks, refined_blocks(15), strict=True):
+        assert max(abs(a-b) for a, b in zip(x, y, strict=True)) < 1e-12
+    for n, eigen in enumerate((1, OMEGA)):
+        for j in range(3):
+            assert abs(blocks[4*j][n]+blocks[4*j+1][n]-coarse[j][n]) < 1e-12
+        for row in range(12):
+            k, bit = divmod(row, 2)
+            total = 0j
+            for col in range(12):
+                j, i = divmod(col, 2)
+                power = 5*j*j+6*i*j-2*(5*j*k+3*(i*k+j*bit))
+                total += exp(1j*pi*(power % 12)/6)*blocks[col][n]
+            assert abs(total/(2*(1-OMEGA))-eigen*blocks[row][n]) < 1e-12
+    assert abs(blocks[0][1]-blocks[1][1]-0.92287476329032) < 1e-12

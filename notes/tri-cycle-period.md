@@ -776,3 +776,63 @@ red entera. Además la paridad complementaria ya está correlacionada
 con la primera hoja. Tratar esos factores como independientes podría
 contar dos veces el mismo signo. Falta derivar qué clases transmite
 el pegado físico de los dos ciclos y con qué fases.
+
+## R2343 · Qué sobrevive al pegado entero
+
+**Simbólico sobre la red móvil.** R2342 construía un signo en las
+otras dos hojas. Para saber si puede aportar un factor independiente
+hay que restituir las cuatro clases de paridad de la red original K.
+Usamos la suma uniforme de esas clases. Un operador físico que las
+pondere de otro modo requiere un cálculo adicional.
+
+### El estabilizador de la suma
+
+La matriz de productos de K tiene determinante 729, que es impar.
+La subred de paridades nulas K₀ tiene índice cuatro. Su determinante
+es por tanto dieciséis veces 729. Elegimos dos filas de K cuyas
+paridades en las dos primeras hojas son respectivamente (1,0) y
+(0,1). Sus clases generan el subgrupo de pegado U. Completamos con
+las dos primeras medias diferencias de R2342, que generan V.
+En esta base el doble del producto módulo dos es
+
+$$
+\begin{pmatrix}0&I\\ I&J\end{pmatrix},
+\qquad J=\begin{pmatrix}0&1\\1&0\end{pmatrix},
+$$
+
+donde I es la identidad de dos filas. El determinante es impar, así
+que las cuatro clases independientes de orden dos agotan la parte
+binaria del discriminante de K₀. En particular U es su propio
+ortogonal dentro de esa parte.
+
+Una traslación preserva el soporte de la suma sobre U solo si pertenece
+a U. Una fase es constante en ese soporte solo si su etiqueta es
+ortogonal a U. De las 256 parejas de traslación y fase quedan dieciséis,
+las de U por U. Ninguna lleva la anticonmutación de R2342. El test
+comprueba las 256 directamente sobre las cuatro componentes.
+
+### La corrección conjunta deja una clase de orden tres
+
+Escribimos $s_i$ para las tres raíces aisladas, con índices cíclicos,
+y $S=s_0+s_1+s_2$. La media raíz de una hoja cambia las etiquetas
+fijas. Al quitar su proyección diagonal queda $w_i=s_i/2-S/6$.
+La corrección de las otras hojas es $v_i=(s_{i+1}-s_{i+2})/2$.
+En las nueve parejas posibles solo las de igual índice tienen producto
+entero con todo K. Para ellas,
+
+$$
+q_i=w_i+v_i=S/3-s_{i+2}.
+$$
+
+Así la fase conjunta es trivial en K. En cambio trasladar por esa
+misma cantidad cambia el conjunto de momentos. Los tres representantes
+difieren en elementos de K y ninguno pertenece a K. Su triple sí
+pertenece a K₀. Sus productos mutuos valen un tercio módulo uno,
+incluido el producto de cada uno consigo mismo. Queda una clase
+no nula de orden tres en el dual de K módulo K.
+
+Esto excluye usar las otras hojas como un segundo signo libre sobre
+la suma uniforme. Tampoco basta la cancelación de fases para garantizar
+que la traslación preserve el sector. Falta comprobar si los sectores
+externos de la interacción suministran la clase opuesta en el pegado
+de la red completa. El orden tres no cuenta familias físicas.

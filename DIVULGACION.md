@@ -1,6 +1,38 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 01:07 CET): una nueva regla de los tercios limita las masas
+## Lo último (19 diciembre, 02:07 CET): cuándo dos cálculos de cuerda deben coincidir
+
+La regla de conservación de los tercios también protege el
+sector de fuerzas ocultas del candidato. Hay tres parejas
+de partículas que sienten esa fuerza pero no el color ni
+el isospín de nuestro Modelo Estándar. Para darles una masa
+directa activando los campos de ruptura estudiados, la
+conservación exige al menos nueve inserciones de un tipo
+de campo y tres de otro: doce factores además de las dos
+partículas. En la configuración concreta, incluso catorce
+factores totales son insuficientes. Los primeros términos
+que pasan todas las comprobaciones locales contienen quince;
+a ese nivel no pueden levantar las tres parejas. Son
+posibilidades de interacción, aún no masas calculadas.
+*Comprobado con cargas y momentos exactos.*
+
+Por otro lado, la amplitud de una cuerda debe ser independiente
+de cómo representemos matemáticamente una misma interacción.
+Al cambiar los puntos de inserción de dos corrientes,
+una parte aislada del cálculo daba seis veces el valor
+de otra. He encontrado por qué: había que sumar los dos
+órdenes en los que esas corrientes pueden actuar. Al hacerlo,
+las dependencias incorrectas se cancelan exactamente y
+aparecen las tres fases de un giro de un tercio.
+Con la fórmula de la cubierta de la otra mitad de la cuerda,
+la integral no se anula y el soporte anterior no podría
+ser un vacío supersimétrico. Falta justificar que esa
+cubierta representa exactamente los operadores físicos,
+así que el resultado de la integral es todavía condicional.
+Lo que sí queda comprobado es la combinación de las
+corrientes y el criterio concreto para cerrar la interacción.
+
+## 19 diciembre (01:07 CET): una nueva regla de los tercios limita las masas
 
 He transformado también los modos derechos de la cuerda
 para poder medir sus momentos. Ahora se ve una regla de

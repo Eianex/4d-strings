@@ -29,6 +29,14 @@ de las constantes quinticas de cuerda.
 La rama SM × SU3 espectador sigue verificada
 hasta W4, **W5 no está resuelto físicamente**.
 
+**Seguimiento:** [suma completa de imágenes](OPUS-B46-SU9-MONOIDE-PERIODO.md#6-resolución-del-transporte-derecho-sumar-los-dos-órdenes).
+Una elección única del par de raíces de §3 está ordenada por
+planos; una imagen física contiene también el orden invertido.
+Para el t quintico el cálculo posterior suma las dos contribuciones,
+cancela el polo y la dependencia de posición, obtiene fases cúbicas
+y una integral no nula en el ansatz de cubierta izquierda afín.
+Falta justificar ese ansatz para los operadores físicos.
+
 ## 1. Marco toral derecho exacto
 
 El marco de rango14 de #677 sólo rotaba los dos E8

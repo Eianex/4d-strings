@@ -4966,3 +4966,39 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   izquierdo canal líder ±Q no nulo, pesos de corte>1;
   faltan fase/periodo global y integral. Próximo:
   amplitud quintica real o variar soporte, estudiar W7.
+
+## 2026-12-19 UTC · 01:07 · Monoide, SU3 oculto y transporte de imagen
+
+- Sync: main 1ddcafb6, dev 1b08d524, dot 6876110, Astra
+  5e0f67c, adjoint-mixing 72f0c51 (#682 R2333),
+  integrate d366388, Opus-high 8a7f6b8 (detenido),
+  Opus-b 050a636, handoff 1e566918. #130/#605/#606,
+  #638/#673/#677/#681/#682 y PRs recientes.
+- Corregido lint histórico en agents/dot/scripts; commit
+  58471db verificado. Ruff limpio tanto en dot como en
+  árbol d366388 actualizado con scripts dot. Sin CI
+  completa local ni cambios en ramas ajenas.
+- [Resultado](OPUS-B46-SU9-MONOIDE-PERIODO.md):
+  F3/D canónica excluye X líder en SM regular. Monoide
+  3×3 de filas y columnas, fibras finitas sin cutoff.
+  Con A₃ invertible, adjuntos hermíticos y sin espectadores,
+  no existe F≠0 que anule separadamente todos los
+  invariantes t W5; prueba de rango y norma de proyección,
+  no excluye cancelaciones físicas. 3 pares SU3 oculto,
+  R2+generador T exige nF≥9,nC≥3 en masas directas.
+  Soporte #677: W14 sin aristas, W15 18 monomios
+  gauge y local, techo 2 sabores hasta W16; W17 159
+  candidatos gauge y local, techo3. Sin amplitudes.
+- Cáscaras de cubierta fijan A2 de medias raíces, theta
+  impar gradiente exacto η⁶θ₃⁴[−(1−λ)α+λβ].
+  Fase única por Fourier si un theta afín con soporte
+  de costura; 18 imágenes derechas ordenadas. Dos órdenes
+  se deben sumar: los tres productos de igual módulo y
+  el conmutador de Cartan cero fijan fases cúbicas.
+  Bloque derecho −c1−c3x independiente de posición PCO.
+  Gram positivo [[1,1/2],[1/2,1]], cubierta pura
+  condicional integral módulo √387 I|c1|/2 y perfil
+  (1,ω,ω²) o conjugado. Si se verifica gluing física
+  excluye el soporte F5. Siguiente paso: transporte de
+  los intertwiners de cubierta izquierda, normalización,
+  soporte alternativo; no declarar vacío seleccionado.

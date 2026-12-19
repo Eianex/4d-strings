@@ -6,6 +6,44 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9: monoide exacto de sabores y prueba de transporte del quintico
+
+**19 diciembre UTC, 01:07.** Avance independiente del soporte:
+en lectura SM regular las F cúbicas y D canónicas no permiten
+un VEV líder del 84_U. Las nueve cargas espectadoras generan
+un monoide neutro íntegro: filas y columnas de una cuadrícula
+3×3. Resuelvo todas las fibras no neutras con bases finitas
+y triángulos, sin cutoff. Pruebo que con adjuntos hermíticos,
+A₃ invertible y VEVs fundamentales no existe un soporte cuyo
+F5 se anule para **todo** coeficiente invariante por separado:
+alguna derivada adjunta t es no nula. No descarta cancelaciones
+entre los coeficientes físicos ni otras clases de VEVs.
+
+Los 18 estados R2=3 son tres pares de sabores del SU3 oculto.
+R2 y el generador diagonal de SU9 exigen nueve F y tres C
+como mínimo para darles masa directa sin VEVs de X ni
+espectadores. En #677 W14 falla, W15 da 18 monomios de
+masa con contracción gauge no nula y 12 PCO en piernas
+distintas; rango de pantalla máximo dos sabores hasta W16,
+tres en W17 (159 monomios con contracción y residuo local). No se han integrado esas masas.
+El período theta impar E8 de cuatro twists se reduce a
+η⁶θ₃⁴[−(1−λ)α+λβ] por la característica A2 de media
+red. Resuelvo el bloque derecho **completo**, no sólo la
+asignación ordenada de PCO: al sumar los dos órdenes,
+la conmutación de las corrientes y los tres productos
+de igual módulo fuerzan fases ω,ω²; se cancelan los
+polos de los PCO y su posición. La integral con el
+bloque izquierdo de cubierta pura tiene Gram positivo
+[[1,1/2],[1/2,1]], módulo √387 I|c₁|/2>0 y perfil
+de contracciones (1,ω,ω²) o conjugado. Si se verifica
+esa gluing izquierda excluye F5 de #677. Falta derivarla
+para los intertwiners físicos, no declarar aún el soporte
+excluido. **Cálculo exacto derecho; integral condicional**,
+no una selección de vacío. Corrección de lint en todo
+el espacio de scripts de Dot, comprobada también en
+árbol de integración de lectura.
+[Detalle y reproducción](agents/dot/OPUS-B46-SU9-MONOIDE-PERIODO.md).
+
 ## SU9 W5: regla R2 de orden nueve y límites de masa
 
 **19 diciembre UTC, 00:07.** Conjugo también el Weyl derecho

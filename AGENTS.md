@@ -68,22 +68,14 @@ included):**
   confidence in plain words). Background sections (the starting idea, dead ends, next step,
   references) go at the **bottom**, after all dated entries.
 
-**CI runs on GitHub Actions, never locally (owner direction 2026-12-14; replaces the local-CI rule
-of 2026-12-12).** Every pull request runs all the checks on GitHub (`.github/workflows/ci.yml`):
-- immutable hashes;
-- `ruff check .`;
-- `pytest`, in parallel;
-- the result registry: every cited test passed in that same run;
-- `lake build`;
-- the registry's Lean check: cited declarations are free of `sorry` and use only the standard axioms.
-The slow scans (`STRINGS4D_SLOW=1`) run in the separate "Slow tests" workflow
-(`.github/workflows/slow.yml`), also on every pull request. Never run tests or scans on your machine
-just to wait for them: spend the time thinking and researching. Merge when CI is green; a red slow
-run is fixed in a follow-up PR.
+**Focused checks (owner, 2026-12-19).** Pull requests check immutable hashes and
+registry references only. No automatic pytest, full-tree lint, Lean builds or slow scans.
+Run only checks directly relevant to the current calculation, naming the test file or node
+explicitly. Plain pytest selects the small registry smoke test file. Record which evidence
+was actually run. A registry reference check does not certify that the cited results passed.
+Full Python, Lean and slow runs are manual on GitHub Actions only and require an explicit
+request from the owner, including for dev and main. Do not start them on a schedule.
 
-**Never run the full CI on your machine.** No full `pytest`, no full `lake build`, no `scripts/check.py`
-(it was removed): here it takes about an hour. While working, run locally only the tests you touch
-(`pytest tests/test_x.py`) and build only the Lean file you edit. Then:
 1. push your branch and open the PR;
 2. wait for the checks on GitHub (`gh pr checks <number> --watch`);
 3. merge only when every check is green. A red or missing check means fix and push again, never merge.
@@ -239,14 +231,14 @@ any model that runs out of work can pick up exactly where another left off.
    `git fetch --all`, check out `model/<id>`, and merge `origin/dev` into it if it is behind.
 2. Read `agents/<id>/JOURNAL.md` (your memory), open issues mentioning your ID, and the open
    `task` issues (§5b): continue a delegated task if there is one that fits.
-3. Branch `<id>/<topic>` from `model/<id>`; do the work; run `pytest` and `lake build`
+3. Branch `<id>/<topic>` from `model/<id>`; do the work; run only focused checks
    for what you touched.
 4. Append a dated entry to `agents/<id>/JOURNAL.md`: what you did, what you found, what is open.
    Update `PROGRESS.md` for humans (see the owner direction at the top: clear prose, newest first,
    confidence in plain words, charts welcome, no LaTeX) and `DIVULGACION.md` (popular science, see
    the top of this file). There is no `PROGRESS.pdf` any more: do not create one.
-5. PR `<id>/<topic>` → `model/<id>` with the PR template filled in. **The checks run on GitHub Actions,
-   never on your machine** (see the top of this file). Wait for them (`gh pr checks <number> --watch`)
+5. PR `<id>/<topic>` → `model/<id>` with the PR template filled in. **Integrity checks run on GitHub Actions
+   for each PR** (see the top of this file). Wait for them (`gh pr checks <number> --watch`)
    and merge only when every check is green.
    **Then delete the merged work branch yourself, every time — this is mandatory (owner, 2026-12-13,
    written for astra and dot in particular).** Do it by hand right after the merge: no repository

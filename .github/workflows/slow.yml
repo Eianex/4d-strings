@@ -1,24 +1,27 @@
 name: Slow tests
 
-# The slow scans (tests skipped unless STRINGS4D_SLOW=1) run here, on GitHub Actions, never on an
-# agent's machine (owner direction 2026-12-14). Owner direction 2026-12-16: fewer Python runs, so it
-# runs only on pull requests into dev or main (and by hand from the Actions tab), not on every PR
-# into a model branch. A red run here is fixed before the result counts as established.
+# Historical scans are opt-in only, including for dev and main.
 on:
-  pull_request:
-    branches: [dev, main]
   workflow_dispatch:
 
 concurrency:
-  group: slow-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: true
+  group: slow-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  STRINGS4D_SLOW: "1"
 
 jobs:
-  slow:
+  partition:
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3]
     env:
-      STRINGS4D_SLOW: "1"
+      PART: ${{ matrix.part }}
+      PARTS: ${{ strategy.job-total }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,7 +29,83 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements-dev.txt && pip install -e .
-      - name: pytest, slow tests included (parallel)
-        run: pytest -q -n auto --junitxml=pytest-junit.xml
-      - name: result registry (every cited test passed, slow ones included)
-        run: python scripts/results.py check --junit pytest-junit.xml
+      - name: Run one partition and record the full collection
+        run: |
+          cat > "$RUNNER_TEMP/slow_partition.py" <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          import pytest
+
+          # Each xdist worker sees the same collection. Keep module fixtures together.
+          @pytest.hookimpl(trylast=True)
+          def pytest_collection_modifyitems(config, items):
+              files = sorted({item.path for item in items})
+              chosen = set(files[int(os.environ["PART"])::int(os.environ["PARTS"])])
+              if os.environ.get("PYTEST_XDIST_WORKER", "gw0") == "gw0":
+                  Path("all.json").write_text(json.dumps([item.nodeid for item in items]))
+              items[:] = [item for item in items if item.path in chosen]
+
+          # Only the controller writes the reports received from all workers.
+          executed = []
+
+          def pytest_runtest_logreport(report):
+              if report.when == "setup":
+                  executed.append(report.nodeid)
+
+          def pytest_sessionfinish(session):
+              if not hasattr(session.config, "workerinput"):
+                  Path("executed.json").write_text(json.dumps(executed))
+          PY
+          PYTHONPATH="$RUNNER_TEMP" pytest -p slow_partition tests -q -n auto --junitxml=report.xml
+      - uses: actions/upload-artifact@v4
+        with:
+          name: slow-${{ matrix.part }}
+          overwrite: true
+          if-no-files-found: error
+          path: |
+            all.json
+            executed.json
+            report.xml
+
+  slow:
+    needs: partition
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: slow-*
+          path: reports
+      - name: Verify complete coverage and combine JUnit reports
+        run: |
+          python - <<'PY'
+          import json
+          import xml.etree.ElementTree as ET
+          from collections import Counter
+          from pathlib import Path
+
+          suites = ET.Element("testsuites")
+          expected = None
+          executed = Counter()
+          for folder in sorted(Path("reports").glob("slow-*")):
+              collected = Counter(json.loads((folder / "all.json").read_text()))
+              if expected is None:
+                  expected = collected
+              if not expected or collected != expected:
+                  raise SystemExit(f"Inconsistent test collection in {folder}")
+              executed.update(json.loads((folder / "executed.json").read_text()))
+              report = ET.parse(folder / "report.xml").getroot()
+              if report.tag != "testsuites" or not report.findall("testsuite"):
+                  raise SystemExit(f"Invalid JUnit report in {folder}")
+              suites.extend(report.findall("testsuite"))
+          if not expected or executed != expected:
+              raise SystemExit("Missing or repeated tests across partitions")
+          print(f"Verified {executed.total()} test executions")
+          ET.ElementTree(suites).write("pytest-junit.xml", encoding="utf-8")
+          PY
+          python scripts/results.py check --junit pytest-junit.xml

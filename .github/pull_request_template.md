@@ -9,7 +9,7 @@
 
 ## Checks (GitHub Actions; never run the full CI locally)
 
-- [ ] Every GitHub Actions check is green on the last commit (immutable hashes, `ruff`, `pytest`, `lake build`, result registry)
+- [ ] Integrity checks are green. List only the focused tests actually run for this change.
 - [ ] New or changed results registered in `results/registry.toml` (docs/RESULTS.md); for a fallen result, `scripts/results.py impact` run and every dependent handled
 - [ ] No unmarked `sorry` in `lean/`
 - [ ] `agents/<id>/JOURNAL.md` updated

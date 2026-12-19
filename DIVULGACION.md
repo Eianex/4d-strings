@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): se cubre también la parte con propagadores
+
+Los términos neutros con doce fundamentales ya
+no presentan una obstrucción en F18 en el modelo
+formal, sean directos o con propagadores. Eso no
+reemplaza el cálculo de las amplitudes físicas.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-W18-NEUTRO-ARBOLES.md).
+
 ## (19 diciembre): otro contacto neutro superado
 
 A F18, los términos directos de doce fundamentales

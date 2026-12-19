@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-19 UTC 15:36 · B46 SU9, árboles W18 neutros
+
+Punto de partida 6b21739. Q5 tras la inversa:
+las cuatro filas gradientales pasan el conúcleo J.
+Los 80 repartos de Q7 con los dos centros mínimos
+dan la misma proyección nula. Caso X–C reducido
+al Hessiano W16 que anula variaciones de C o a Q5.
+Sector neutro de doce F W16/W18 compatible a F18;
+los demás sectores siguen su comprobación.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W18-NEUTRO-ARBOLES.md).
+
 ## 2026-12-19 UTC 15:33 · B46 SU9, contacto W18 neutro
 
 Punto de partida 129e3c6. Sólo sobrevive al cribado

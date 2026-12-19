@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: sector neutro de doce F completo en F18
+
+**19 diciembre UTC.** Los árboles W18 también pasan
+el conúcleo. Q5 lo hace en las cuatro componentes
+tras la inversa cúbica, no sólo X(P); las 80
+hojas Q7 con los dos centros mínimos pasan.
+No se fijan coeficientes neutros W16/W18 de doce F.
+La compatibilidad de los otros sectores se comprueba
+aparte. [Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-W18-NEUTRO-ARBOLES.md).
+
 ## SU9 estrella: el contacto neutro W18 también pasa
 
 **19 diciembre UTC.** En doce F, sólo queda el

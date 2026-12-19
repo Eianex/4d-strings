@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC 17:47 · B46 SU9, canal aislado y cortes
+
+Separador W18 que mata W16 no nulo para (0,3,6)⁴
+con A_s repartidos, cubierta g=5. Soporte de 960
+etiquetas / 184 órbitas; pasan 15 PCO, histogramas
+g5/g6/g7/g8=120/360/360/120. Para las componentes
+elegidas W16-g6 y W18-g7, cortes cortos: 0/0 y 2/0
+(dos/tres piernas). Los dos subcúbicos llevan X(P),
+no se calcula la segunda mitad de sus residuos.
+[Canal](OPUS-B46-SU9-ESTRELLA-F19-CANAL-AISLADO-G5.md) ·
+[Cortes](OPUS-B46-SU9-ESTRELLA-F19-CORTES-NEUTROS.md).
+
 ## 2026-12-19 UTC 17:35 · B46 SU9, imagen conjunta W16/W18
 
 W16 directo al tercer jet transferido: rango 3, q

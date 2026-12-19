@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): una ruta más pequeña para calcular W18
+
+La condición que sólo aparece en W18 ya se ve en
+una cubierta de género 5, en vez de necesitar el
+ejemplo de género 7. El cálculo local confirma la
+etiqueta, no la amplitud integrada.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CANAL-AISLADO-G5.md).
+
 ## (19 diciembre): qué habría que cancelar físicamente en F19
 
 En el sector de doce fundamentales hay cuatro

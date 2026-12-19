@@ -124,7 +124,7 @@ def witness_order(data, R, ds):
     print("Both missing minority weights cost >=2 each in the witness", flush=True)
 
 
-def local_screen(saved, right, mom, sing, fam, *, higher=False, w16_jet=False):
+def local_screen(saved, right, mom, sing, fam, *, higher=False, w16_jet=False, isolated=False):
     from opus_b46_su9_w5_screens import helper
     from strings4d.front_a3 import Z6II_V
 
@@ -184,7 +184,7 @@ def local_screen(saved, right, mom, sing, fam, *, higher=False, w16_jet=False):
     (xp,) = mom[xg, xq, xh]
     X = (xg, xh, xp)
     adj = []
-    if higher or w16_jet:
+    if higher or w16_jet or isolated:
         h = (Fraction(-1, 2), 0, Fraction(-1, 2))
         for g in ((3, 1), (3, 0)):
             moment = set()
@@ -318,6 +318,30 @@ def local_screen(saved, right, mom, sing, fam, *, higher=False, w16_jet=False):
 
     assert all((g[0] + 3 * g[1]) % 2 == 1 for g, _, _ in fs)
     assert [(g[0] + 3 * g[1]) % 2 for g, _, _ in Cs] == [1, 0]
+    if isolated:
+        from opus_b46_su9_star_w18_isolated_support import expected_labels
+
+        counts_by_genus = Counter()
+        for n, c, a in sorted(expected_labels()):
+            extra = [adj[0]] * a + [adj[1]] * (2 - a)
+            legs = [
+                *extra,
+                *[f for k, f in enumerate(fs) for _ in range(n[k])],
+                *[Cs[0]] * c,
+                *[Cs[1]] * (4 - c),
+            ]
+            assert not any(sum(g[j] for g, _, _ in legs) % m for j, m in enumerate((6, 2)))
+            hc = tuple(-1 - sum(h[j] for _, h, _ in legs) for j in range(3))
+            assert all(j >= 0 and Fraction(j).denominator == 1 for j in hc)
+            counts = tuple(map(int, hc))
+            target = tuple(-int(L * sum(p[j] for _, _, p in legs)) for j in range(6))
+            assert local_options(legs, counts, target), (n, c, a)
+            counts_by_genus[genus(c, 12, extra)] += 1
+        assert counts_by_genus == {5: 120, 6: 360, 7: 360, 8: 120}
+        print(
+            "Isolated W18: all labels pass local PCO. Covering genera:", counts_by_genus, flush=True
+        )
+        return
     if higher or w16_jet:
         from opus_b46_su9_star_w7_flat import orders
 
@@ -482,4 +506,5 @@ if __name__ == "__main__":
             fam,
             higher="--higher-examples" in sys.argv,
             w16_jet="--w16-jet" in sys.argv,
+            isolated="--isolated-w18" in sys.argv,
         )

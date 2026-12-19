@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: canal aislado W18 en cubierta de género cinco
+
+**19 diciembre UTC.** El separador que mata W16 ya
+tiene un representante W18 de género 5. Lo permiten
+960 etiquetas del cribado local. Para una componente
+del representante W18 de género 7 hay dos cortes
+cortos compatibles con X(P); la componente W16
+comparada no tiene cortes de dos o tres.
+[Canal](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CANAL-AISLADO-G5.md) ·
+[Cortes](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CORTES-NEUTROS.md).
+
 ## SU9 estrella: rango cuatro de doce F neutras en F19
 
 **19 diciembre UTC.** El tercer jet de contacto W16

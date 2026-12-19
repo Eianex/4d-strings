@@ -120,3 +120,68 @@ contracción **sin** prescripción, ni usar cotas de
 cada entrada de Cauchy en lugar de las del bloque
 físico combinado. Establece el orden válido de
 operaciones para una futura evaluación.
+
+## Corte explícito e invariante en la carta de ramas
+
+No hace falta localizar las cartas de costura
+para evaluar el corte. Para una terna marginal
+$S$, se fija un ancla $i_0$ dentro de S y otra
+$k_0$ fuera. Para los dos $j\in S-\{i_0\}$ y
+los ocho $\ell\notin S\cup\{k_0\}$ se usa la
+razón doble
+`x=[i₀ j][k₀ ℓ]/([i₀ k₀][j ℓ])`, donde $[ab]$
+es el determinante de los puntos homogéneos.
+Se define
+
+    H_S² = Σ_(j,ℓ) |x|²/(1+|x|²).
+
+Son **16** cocientes por divisor; la expresión
+admite una rama en infinito. Cada sumando se
+extiende suavemente por el mapa que olvida
+todas las otras marcas hasta $\overline M_{0,4}$.
+Su cero corresponde a separar $i_0,j$ de $k_0,\ell$.
+
+En el árbol de una curva estable se orienta el
+camino de $i_0$ a $k_0$. El cuarteto tiene esa
+separación si y sólo si el vértice de conexión
+de j está estrictamente antes que el de ℓ en
+ese camino. Por tanto todos los cuartetos se
+anulan si y sólo si hay una arista entre **el
+último** vértice de S y **el primero** del otro
+lado. Esa arista induce exactamente $S|S^c$.
+Si dos conexiones se hacen al mismo vértice,
+no dan la separación pedida: el cuarteto tiene
+una estrella, o un corte con los dos puntos
+no ancla juntos. Esto cubre las intersecciones
+de divisores y no sólo un colapso en la carta afín.
+
+Alrededor de un punto de ese divisor cada
+razón doble tiene como factor $Q_S$. En cada
+extremo de la arista se puede elegir j o ℓ
+en una dirección distinta del ancla, por
+estabilidad. Las cuatro marcas elegidas hacen
+sobrevivir los dos vértices inmediatamente
+adyacentes; por tanto ese cociente tiene sólo
+el factor $Q_S$ por una unidad. La suma de los
+cuadrados da $H_S=|Q_S|h_S$ con $h_S$ liso y
+estrictamente positivo. Así es una norma
+hermítica global admisible en el argumento del
+promedio, no un corte distinto basado en
+distancias euclídeas entre puntos.
+
+Se eligen las dos anclas sólo en un representante
+de cada uno de los 32 pares de divisores y se
+transportan al otro por inversión de etiquetas.
+Las razones dobles se conjugan cuando se refleja
+la configuración. El producto de los 64 cortes
+en $H_S$ es entonces invariante exactamente,
+incluida la carta 0,1,∞. La rutina comprueba
+la degeneración normal y transversal
+(tres familias, tres escalas y comparación con
+los otros divisores), y las leyes proyectiva y
+de reflexión en aritmética racional. No evalúa
+la densidad de la amplitud.
+
+```sh
+python agents/dot/scripts/opus_b46_su9_neutral_g5_branch_cutoff.py
+```

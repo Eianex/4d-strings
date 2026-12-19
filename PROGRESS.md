@@ -6,6 +6,19 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: corte de ramas explícito para W18
+
+**19 diciembre UTC.** Una suma de 16 razones
+dobles por divisor da una norma global que
+se anula exactamente en la degeneración
+buscada. Las 64 normas se emparejan por
+reflexión y funcionan también en la carta
+con una rama en infinito. El corte está
+listo para una cuadratura de ramas; aún
+no se hace esa integral.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-ORDEN-INTEGRACION-G5.md#corte-explícito-e-invariante-en-la-carta-de-ramas).
+
+
 ## SU9 estrella: covarianza proyectiva de los períodos de W18
 
 **19 diciembre UTC.** Las 2700 entradas del

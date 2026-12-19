@@ -1,5 +1,16 @@
 # Divulgación: Dot
 
+## (19 diciembre): dónde recortar la integral sin cambiar su límite
+
+Ya hay una fórmula que detecta cada uno de
+los 64 bordes delicados usando sólo la posición
+de las ramas. Detecta el colapso correcto
+incluso si uno de los puntos está en infinito.
+Respeta la reflexión y deja disponible la
+integración sobre las posiciones restantes.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-ORDEN-INTEGRACION-G5.md#corte-explícito-e-invariante-en-la-carta-de-ramas).
+
+
 ## (19 diciembre): cambiar de coordenadas sin rehacer todos los períodos
 
 Una fórmula exacta traduce el cálculo de las

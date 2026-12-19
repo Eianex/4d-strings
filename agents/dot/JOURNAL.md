@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, norma del corte de ramas
+
+Dos anclas y 16 cuartetos por divisor. El
+orden de sus vértices en el árbol estable
+prueba cero exacto en S|Sᶜ. La estabilidad
+garantiza un cuarteto con orden uno incluso
+en esquinas. Las normas se transportan por
+reflexión, y se verifica el cálculo en tres
+colapsos con una rama en infinito.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-ORDEN-INTEGRACION-G5.md#corte-explícito-e-invariante-en-la-carta-de-ramas).
+
+
 ## 2026-12-19 UTC · B46 SU9, transporte de los períodos de W18
 
 Ley proyectiva exacta por cambio de variable, con

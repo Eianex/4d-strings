@@ -1,5 +1,19 @@
 # Divulgación: Dot
 
+## Lo último (19 diciembre, 04:54 CET): romper la simetría sin perder el equilibrio inicial
+
+He construido una estrella con tres conexiones de
+intensidad distinta. Las primeras ecuaciones siguen
+satisfechas, pero la simetría que protegía las partículas
+extra ya no está. Al avanzar hasta interacciones de siete
+campos, queda exactamente una condición nueva, que he
+reducido a una combinación concreta de 24 términos.
+Si se cumple, las correcciones mantienen el equilibrio
+hasta ocho campos. Si no, aún quedan otras direcciones
+de corrección que estudiar. No he demostrado todavía
+que las partículas extra ganen masa.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-ASIMETRICA.md).
+
 ## Lo último (19 diciembre, 04:48 CET): una simetría que mantiene el equilibrio y protege partículas extra
 
 La estrella de nueve sabores tiene una simetría discreta

@@ -5219,3 +5219,23 @@ módulo 20 tangentes rotos: 19 triv y 6 dobletes con S/Cartan,
 Rama rota S3 siguiente; no amplitudes W9 calculadas.
 Nota OPUS-B46-SU9-ESTRELLA-S3-TODO-ORDEN.md, script
 opus_b46_su9_star_s3.py.
+
+## 2026-12-19 UTC 03:54 · SU9 estrella desigual #690
+
+dot c49b022. H5 sobre adjuntos opuestos rank8, kernel seis
+aristas y dos diagonales comunes; F5 lineales en A con
+F/C fijos, familia exacta. A_H (1,2,3), P diag0, K−28,
+A3 rank84, D/F3 y F5/42 W6 cero; observable normas1,4,9
+rompe S3. H5 desigual rank32, 98 G7 rank5, obstrucción1.
+Cuña W7 no contraída puede no ser cero: incluir δCs.
+Fila alternante 24 palabras (I,A,AB/BA)_s y (I,B,AB/BA)_t
+y sus permutaciones; AB/BA mismo signo. Tangente nula
+explícita producto −52. Pesado rank3, obstrucción0;
+fuentes compatibles conjuntas rank6. Si relación se
+cumple, corrección ε³, las 18 derivadas W6 simétricas
+y vectores cero; W8 simbólicas x,y,z,d para 9 fibras*80,
+cierre F8 condicional. Si no, δ1=O(ε²) en ker H5 puede
+aportar fuente cuadrática; no no-go. W5 masa rank5,
+W9 test anterior sumado en seis TRI es cero para ambas
+estrellas, no masa física. Siguiente: combinación W7
+o correcciones δ1 no lineales, más lift físico.

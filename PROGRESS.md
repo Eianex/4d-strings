@@ -6,6 +6,31 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella asimétrica: una única condición W7 para la reparación
+
+**19 diciembre UTC, 03:54.** Pin dot c49b022. La ruptura
+de S3 puede hacerse ya a orden líder: H5 sobre A/B opuestos
+con F/C fijos tiene núcleo8 (seis aristas P↔K, dos
+diagonales comunes); las F5 son lineales en A sobre la
+familia B=−A. Tomo A_H con aristas hermíticas (1,2,3),
+diagonal P=0, K=−28, A3 rank84, D/ F3 exactas,
+observable F†A†AF/||F||² =1,4,9 prueba ruptura no gauge.
+Las 42 W6 robustas siguen cero. Hessiano desigual rank32;
+98 gradientes W7 rank5, **obstrucción rank1**, no se
+puede omitir δCs por cuña no contraída. Fila exacta
+alternante de 24 palabras, permutaciones de (I,A,AB/BA)
+para s y (I,B,AB/BA) para t, AB y BA mismo signo.
+Tangente explícita H5 t=0 con producto −52 para pivote.
+Pesado rank3, obstrucción0; fuentes compatibles rank6.
+Si combinación física alternante=0, corrección ε³
+resuelve F7; W6 derivadas simétricas=0 en punto,
+W8 directas S simbólicas para x,y,z,d libres, también
+cierre F8. Si no, posible corrección ε² en ker H5
+y contribución cuadrática: no no-go. W5 masas rank5,
+polinomio W9 anterior sumado por seis ternas se anula
+también para (1,2,3), no veto de todos W9.
+[Resultado y certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-ASIMETRICA.md).
+
 ## SU9 estrella: teorema formal condicional a todo orden y masas protegidas
 
 **19 diciembre UTC, 03:48.** Pin Opus 8a7f6b8, dot 6e7f4ad.

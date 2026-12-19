@@ -1,0 +1,81 @@
+"""Enhanced-point family weights and the four picture changes."""
+import json
+from collections import Counter
+from itertools import combinations, permutations
+from math import prod
+from pathlib import Path
+
+import sympy as sp
+
+from strings4d.tri_cycle_block import ALPHA, channels, coefficients, zeros
+
+DATA = Path(__file__).parent / "data"
+LEGS = (51, 60, 105, 94, 90, 90, 80)
+
+
+def load(name):
+    return json.loads((DATA / f"tri_cycle_{name}.json").read_text())
+
+
+def test_all_right_momenta():
+    rows = load("enhanced")
+    counts = Counter()
+    for k, q, h, en, n, p in rows:
+        counts[k, tuple(q), tuple(h), en] += n
+        assert sum(x*x for x in p) == sum((a % 6)*(6-a % 6) for a in (k, 2*k, 3*k))
+    assert counts == Counter({(k, tuple(q), tuple(h), en): n for k, q, h, en, n in load("full")})
+    base = load("boost")
+    for j, i in enumerate(LEGS):
+        matches = [r for r in rows if r[:4] == base[i][:4]]
+        assert all(r[4] == 1 for r in matches)
+        assert len(matches) == len({tuple(r[5][4:]) for r in matches}) == base[i][4]
+        assert {tuple(r[5][:4]) for r in matches} == {
+            tuple(next(r for r in load("right") if r[:5] == base[i])[5])}
+        sign = 1 if j < 3 else -1
+        want = {tuple(sign*2*x for x in a) for a in ALPHA} if j < 6 else {(0, 0, 0)}
+        assert {tuple(r[5][4:]) for r in matches} == want
+
+
+def test_picture_charges_and_assignments():
+    base = load("boost")
+    p = [next(r for r in load("right") if r[:5] == base[i])[5] for i in LEGS]
+    h = [base[i][2] for i in LEGS]
+    pairs = list(channels())
+    assert len({legs for legs, _ in pairs}) == len(pairs) == 54
+    assert Counter(pair for _, pair in pairs) == {(0, 1): 18, (0, 2): 18, (1, 2): 18}
+    assert [i for i in range(3) if (ALPHA[i][0]-ALPHA[i][2]) % 3 == 1] == [0, 1, 2]
+    for legs, pair in pairs:
+        right = [list(row) for row in p]
+        for j, i in enumerate(legs):
+            right[j] += [(2 if j < 3 else -2)*x for x in ALPHA[i]]
+        right[6] += [0]*3
+        currents = [[0, 0, 1, -1, 0, 0, 0], [0, 1, -1, 0, 0, 0, 0]]
+        currents += [[0]*4 + [-x for x in ALPHA[i]] for i in pair]
+        total = sp.ones(1, 7)*sp.Matrix(right) + 6*sp.ones(1, 4)*sp.Matrix(currents)
+        assert total == sp.zeros(1, 7)
+        for i, j in combinations(range(4), 2):
+            assert sp.Matrix(currents[i]).dot(currents[j]) + int(i//2 == j//2) - 1 == -1
+        for i, root in enumerate(currents):
+            exponents = [3-h[j][i//2] + sum(x*y for x, y in zip(root, row, strict=True))
+                         for j, row in enumerate(right)]
+            assert set(exponents) == {0, 6}
+            assert tuple(j for j, x in enumerate(exponents) if x) == zeros(legs, pair)[i]
+
+
+def test_all_four_current_determinants():
+    points = tuple(range(7))
+    insertions = (7, 8, 9, 10)
+    vandermonde = prod(b-a for a, b in combinations(insertions, 2))
+    values = []
+    for legs, pair in channels():
+        groups = zeros(legs, pair)
+        determinant = coefficients(groups, points).det()
+        values.append(abs(determinant))
+        # Sum over the 24 orders directly, with no polynomial determinant trick.
+        total = 0
+        for perm in permutations(range(4)):
+            parity = sum(a > b for a, b in combinations(perm, 2))
+            total += (-1)**parity * prod(insertions[i]-points[j]
+                                       for i, k in enumerate(perm) for j in groups[k])
+        assert total == vandermonde * determinant
+    assert (len(values), min(values), max(values)) == (54, 180, 2736)

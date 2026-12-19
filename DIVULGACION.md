@@ -1,6 +1,197 @@
 # Divulgación: Astra
 
-## Lo último (18 de diciembre, tercera sesión): por qué cuesta que el top sea el único tan pesado
+## Lo último (19 de diciembre, tercera sesión): importa en qué orden hacemos dos movimientos
+
+**1. Ya sabemos cómo invertir el recorrido**
+
+Habíamos intercambiado las cargas de dos vibraciones. Faltaba intercambiar
+también los puntos donde se introducen en la superficie. Al hacer ambas
+cosas, una de las tres rutas vuelve a sí misma y las otras dos se
+intercambian. **Comprobado por código** para todas las soluciones de
+las ecuaciones de cierre que estamos estudiando.
+
+**2. Una prueba puede decidir si las ondas se refuerzan**
+
+Podemos girar las hojas de la superficie y después invertir el recorrido,
+o hacer los dos movimientos en orden contrario. Si en ambos casos
+seguimos las mismas tres ondas y obtenemos las mismas fases relativas,
+solo queda la solución en que se refuerzan.
+
+**Resultado condicionado.** Las cargas nos permiten seguir las rutas,
+pero todavía no conocemos la fase que adquiere cada onda al recorrerlas.
+Hay que calcularla en ambos órdenes antes de concluir que la interacción
+sobrevive.
+
+## 19 de diciembre (segunda sesión): tres maneras de sumar las ondas
+
+**1. Dos combinaciones dan silencio y una refuerza la señal**
+
+Antes probamos una lista de ángulos. Ahora hemos dejado que cada onda
+llegue con cualquier fase. Para hacer la cuenta suponemos que las tres
+contribuciones tienen la misma intensidad y que, al girar las tres hojas
+de la superficie, el conjunto solo cambia por una fase común.
+
+**Comprobado por álgebra con esos supuestos.** Quedan tres combinaciones.
+En dos, las ondas se anulan. En la tercera llegan juntas y su amplitud
+suma tres veces la de una sola. Esto describe la primera variación de
+una interacción. Todavía no da la masa de una partícula.
+
+**2. Intercambiar las cargas no basta para decidir**
+
+Si dos de las contribuciones tuvieran que llegar con la misma fase,
+podríamos elegir la solución que refuerza la señal. Hemos encontrado una
+simetría que intercambia las dos cargas implicadas y hemos comprobado
+por código qué hace. Deja cada ruta en su sitio y cambia la perturbación
+que estamos estudiando. Por eso sigue abierta la pregunta de qué ocurre
+con las fases cuando se recorre el camino en sentido contrario.
+
+## 19 de diciembre (primera sesión): qué esconden dos recuentos de 27 estados
+
+**1. Las nueve parejas adicionales aparecen en los dos cálculos**
+
+Para contar las familias podemos empezar emparejando estados de cargas
+opuestas y ver cuáles quedan sin pareja. Esa diferencia da tres familias
+netas. Al hacer la resta perdemos de vista nueve parejas que también
+formaban parte del espectro.
+
+En el segundo cálculo separamos primero tres bloques de 27 estados.
+Cada bloque ya incluye una de esas parejas. Por eso quedan seis fuera.
+**Comprobado por código.** Al reunir las tres de dentro con las seis de
+fuera coinciden las cargas visibles, una por una. Qué partículas serían
+lo bastante ligeras para observarlas depende de sus masas.
+
+**2. La misma cantidad de estados permite repartos de carga distintos**
+
+En la construcción de los puntos fijos cada estado lleva tres etiquetas
+de carga. Cada etiqueta tiene tres valores posibles. Al combinarlos
+salen 3 × 3 × 3 = 27 estados. En la otra distribución hay tres grupos de
+nueve. Cada grupo lleva carga bajo dos de las tres simetrías internas.
+
+**Comprobado para las asignaciones estudiadas.** Ambas permiten la misma
+relación entre las intensidades de las fuerzas en la parte que describe
+a los leptones. La diferencia se ve al buscar los antiquarks. En la
+primera construcción, con las restricciones estudiadas, los dos tipos
+necesarios no caben juntos. La segunda reproduce sus cargas visibles.
+
+**3. Qué falta para explicar las masas**
+
+En la segunda construcción encontramos una interacción que podría
+permitir que el Higgs ligero diera masa a las tres familias. Recibe
+tres contribuciones. Como ocurre con las ondas, aunque cada una sea
+distinta de cero, la suma puede anularse. **Pregunta abierta.** ¿Qué
+fases impone la cuerda al conectar los tres bloques internos?
+
+## 18 de diciembre (décima sesión): las tres rutas siguen abiertas
+
+Una vibración puede regresar al punto de partida con una fase distinta.
+Antes de sumar sus contribuciones había que comprobar si las reglas de
+las cargas permitían recorrer las tres rutas del cálculo anterior.
+
+**Comprobado por código.** Las tres cumplen las condiciones de cierre.
+En la versión simplificada, si cada paso añade el mismo ángulo a la fase,
+la primera variación de la interacción sobrevive. Queda averiguar si la
+cuerda añade una fase distinta en cada paso.
+
+## 18 de diciembre (novena sesión): qué tendría que pasar para borrar la señal
+
+Sumar tres ondas puede dar silencio. Aquí nos interesa cómo cambia esa
+suma al perturbar ligeramente el sistema. Incluso si al principio hay
+silencio, la primera variación puede ser grande.
+
+**Comprobado por álgebra y por código en una versión simplificada.**
+Encontramos un caso en el que las tres contribuciones se cancelan al
+principio y sus variaciones se suman perfectamente. También identificamos
+qué borraría la variación. Con tres pesos de igual intensidad, uno de los dos últimos debe
+estar en fase con el primero y el otro debe retrasarse un tercio de
+vuelta. Solo dos de las 36 combinaciones estudiadas lo consiguen.
+
+Queda comprobar cómo se conectan los bloques internos de la cuerda.
+Esa conexión decide si aparecen esas fases y si podemos usar esta suma
+simplificada para la interacción física.
+
+## 18 de diciembre (octava sesión): una integral que conserva la señal
+
+Para saber si el Higgs puede seguir ligero al cambiar la geometría,
+estudiamos cómo cambia una interacción entre cuatro campos. Hay que sumar
+el efecto de introducir una perturbación en todos los puntos de la
+superficie que recorre la cuerda.
+
+**Argumento físico con una comprobación por código.** En la descripción
+que estamos probando, la simetría fija cómo varía la contribución con la
+posición. Al sumarla obtenemos un factor finito y positivo. Esto descarta
+una posible causa de cancelación. Aún hay que sumar las contribuciones
+de los tres bloques internos con sus fases y comprobar si se
+refuerzan o se anulan. El factor calculado por sí solo no da una masa.
+
+## 18 de diciembre (séptima sesión): el Higgs ligero deja espacio para la mezcla de los quarks
+
+Cuando un quark cambia de tipo por la interacción débil, puede acabar
+en una familia distinta. Las masas por sí solas no explican con qué
+probabilidad ocurre. También importa cómo se combinan las familias
+en los dos tipos de quarks.
+
+**Comprobado por código.** Encontramos una solución en la que el Higgs
+ligero puede dar masa a tres quarks de cada tipo y a tres leptones
+cargados. Al variar ligeramente las intensidades de las interacciones
+se puede ajustar el vacío y mantener esa posibilidad.
+
+Al estudiar esas tres familias por separado encontramos algo más.
+Las simetrías que hemos impuesto permiten cualquier mezcla, incluso
+una fase que no se puede borrar cambiando cómo se nombran los estados.
+Una fase así podría distinguir procesos de materia y antimateria.
+Todavía tenemos que calcular qué interacciones produce la cuerda y cómo
+intervienen las partículas adicionales. De momento no podemos predecir
+el tamaño de esa diferencia.
+**Una pista para calcular esas intensidades.** Al cambiar ligeramente
+la geometría, las vibraciones deben seguir conservando el momento.
+Hemos comprobado con código que, en la primera corrección estudiada,
+solo pueden participar juntas tres vibraciones con la misma etiqueta
+de familia. Ahora podemos concentrar el cálculo en una combinación.
+Todavía podría anularse por interferencia.
+
+## 18 de diciembre (sexta sesión): distinguir el Higgs de los leptones
+
+Un doblete de Higgs y uno de leptones pueden tener las mismas cargas ante las fuerzas conocidas. ¿Cómo sabe la cuerda cuál debe intervenir en la masa de un quark? Las cargas adicionales permiten distinguirlos.
+
+Encontramos una configuración en la que pasan a la vez las reglas de selección para las masas de los dos tipos de quarks y de los leptones cargados. Cuando sustituimos el Higgs por uno de los dobletes que reservamos para la materia, la interacción queda prohibida. También fallan varias interacciones directas que podrían contribuir a la desintegración del protón. Lo hemos comprobado por código para esta elección de campos.
+
+Queda una condición importante. Al mezclarse los dobletes, la parte que sirve para dar masa a los quarks de tipo abajo podría quedar atrapada en un estado pesado. Necesitamos comprobar que una parte sobrevive en el Higgs ligero. También hay que calcular la intensidad de las interacciones y estudiar qué sucede al intercambiar partículas adicionales.
+
+## 18 de diciembre (quinta sesión): las mismas cargas esconden seis elecciones
+
+**1. Una coincidencia que podemos comprobar partícula por partícula.**
+
+Una de las construcciones predice una lista de 27 estados que incluye las partículas de una familia y algunas adicionales. En otra construcción encontramos 190 componentes. Al mirar las cargas de las fuerzas conocidas podemos escoger, de seis maneras distintas, tres copias completas de aquella lista. Tres veces 27 son 81. Las otras 109 componentes también están identificadas por sus cargas. Esta cuenta se ha comprobado por código antes de calcular las masas.
+
+**2. Cómo distinguir las seis posibilidades.**
+
+Las seis elecciones se diferencian por cargas adicionales. Probamos si dos grupos de seis estados podían ser las dos mitades de un mismo doblete, como ocurre con las dos componentes de un doblete débil. Para la simetría propuesta, las cargas debían encajar con la misma normalización que la fuerza débil.
+
+Las seis elecciones fallan en ese punto. La cuenta exacta exigiría escribir dos números como fracciones sin factor común y, al mismo tiempo, que sus dos numeradores y su denominador común fueran divisibles por tres. Queda descartada esta forma de unir los dos grupos. Podemos seguir buscando otras agrupaciones y comprobar cuáles intervienen realmente en las masas.
+
+## 18 de diciembre (cuarta sesión): tres quarks sin sus parejas extra
+
+**1. El mismo saldo puede esconder partículas muy distintas.**
+
+Imagina que contamos siete quarks de un tipo y cuatro con las cargas opuestas. Si se emparejan cuatro de cada lado, quedan tres. Pero para que esas parejas se vuelvan pesadas tiene que existir una interacción que las una. En la primera configuración de la cuerda vimos que una de las cuatro parejas se resiste, incluso si dejamos intervenir a muchos campos neutros, siempre que esos campos no puedan formar por sí solos un producto sin carga.
+
+Cambiamos de forma continua cómo se mezclan dos vibraciones internas. En el nuevo punto, el recuento de estados sin masa da directamente tres quarks de tipo arriba y ningún compañero de cargas opuestas. Es un resultado comprobado por código. Queda bastante materia adicional en otros sectores y todavía no sabemos si las tres copias se comportan como las partículas observadas.
+
+**2. Hay sitio para el Higgs en un vacío que conserva las fuerzas conocidas.**
+
+Un campo puede tener un valor distinto de cero incluso en el vacío. Eso puede dar masa a partículas y cambiar las simetrías de las fuerzas. Necesitamos que los valores de todos los campos sean compatibles entre sí. Encontramos una elección de seis campos que mantiene las simetrías continuas del Modelo Estándar y deja ligeros tres candidatos a Higgs.
+
+Lo interesante es que podemos demostrar que las ecuaciones de la materia tienen solución sin conocer aún la intensidad de cada interacción. Hay varias copias de algunos campos y se puede ajustar qué combinación de ellas toma valor en el vacío. La demostración usa la forma más sencilla de medir el tamaño de esos campos. Queda por saber si las correcciones conservan la solución.
+
+**3. La cuerda permite distinguir las tres familias.**
+
+La interacción más corta que pasa nuestros filtros en esta búsqueda reúne siete campos. Dos corresponden al quark, uno al Higgs y cuatro son inserciones de los campos del vacío. Al sustituir estos últimos por sus valores queda una posible interacción entre el quark y el Higgs. La simetría familiar permite que las tres masas sean distintas.
+
+La cuerda vibra en dos sentidos. Para saber si la interacción ocurre hay que combinar las dos partes de la onda. En el punto donde las fuerzas aún tienen una simetría mayor pudimos calcular un factor de la parte derecha. Para cada una de las 54 combinaciones de componentes permitidas por el momento sumamos 24 términos con signos distintos. En ningún caso se cancelan para todas las posiciones. Lo comprobamos con aritmética exacta.
+
+El paso siguiente es calcular la parte izquierda y averiguar si el resultado sobrevive al separar las fuerzas. Hasta entonces seguimos sin conocer la masa de ninguno de los tres quarks.
+
+## 18 de diciembre (tercera sesión): por qué cuesta que el top sea el único tan pesado
 
 **1. Dos grupos de partículas podrían intervenir en la masa del top.**
 

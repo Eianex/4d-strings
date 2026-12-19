@@ -1,5 +1,114 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · La inversión intercambia las clases de ciclo
+
+**Cálculo entero y simbólico (R2333).** Al intercambiar también los
+puntos de inserción, la reflexión de R2332 se convierte en una inversión
+de la clase de ciclo en toda la fibra de R2330. Si la inversión y el giro
+actúan sobre los mismos tres bloques y conmutan salvo una fase común,
+solo queda el perfil que triplica la respuesta. Esta condición aún no
+se ha verificado en los operadores físicos. [Detalle](notes/tri-cycle-period.md).
+
+## 19 de diciembre de 2026 · La rotación reduce las fases posibles a tres
+
+**Álgebra exacta bajo dos hipótesis (R2331).** Si los tres pesos tienen
+igual módulo y la rotación de hojas conserva su combinación salvo una
+fase común, quedan tres perfiles, incluso permitiendo ángulos continuos.
+Dos anulan la respuesta y el tercero la triplica respecto a la primera
+componente. Sigue abierto si la cuerda cumple ambas hipótesis.
+
+**Comprobado sobre la red (R2332).** El intercambio de las cargas 101 y
+105 deja fija cada clase de momento y modifica la dirección de la
+perturbación. Por sí solo no selecciona el perfil que triplica la señal.
+Falta transportar las fases al invertir el ciclo.
+[Derivación](notes/tri-cycle-period.md).
+
+## 19 de diciembre de 2026 · Las nueve parejas y las seis restantes
+
+**Comprobado por código con las cargas visibles de R2320.** R5020 cuenta
+nueve parejas adicionales antes de separar tres bloques de 27 estados.
+Cada bloque ya contiene una pareja, así que quedan seis fuera. El recuento
+coincide peso a peso. Esta comparación usa la distribución de R5012,
+distinta del producto de tres ternas de los puntos fijos de R5014.
+No se infieren masas de esa coincidencia. [Detalle](notes/tri-cycle-bridge.md).
+
+## 18 de diciembre de 2026 · La red admite los tres momentos de ciclo
+
+**Comprobado con aritmética entera (R2330).** Las tres patas con la misma
+etiqueta comparten la cuarta clase de pegado. Incluso imponiendo el cierre
+aditivo, la diferencia de las dos patas del sector cinco recorre toda la
+red dual de una hoja. En la suma de R2329, una fase lineal no puede
+cancelar la corriente. Falta deducir si aparecen fases cuadráticas o
+desplazamientos adicionales. [Cálculo](notes/tri-cycle-period.md).
+
+## 18 de diciembre de 2026 · Cuándo pueden cancelarse las tres contribuciones
+
+**Álgebra exacta y suma numérica bajo una hipótesis (R2329).** Para la
+suma de momentos más sencilla de la cubierta, la simetría fija la proporción
+entre las tres contribuciones. Con el primer peso fijado a uno,
+solo dos de los 36 pares de fases sextas cancelan la corriente si su
+primera componente es no nula. Dos cortes dan para ella 0,617788.
+Falta deducir
+los pesos del pegado de la red y comprobar si aparecen desplazamientos
+en la suma. [Cálculo](notes/tri-cycle-period.md).
+
+## 18 de diciembre de 2026 · Se separa la integral de una corriente
+
+**Argumento físico con comprobaciones exactas (R2328).** En la descripción
+por corrientes libres de las tres copias, la diferencia de corrientes
+solo puede tener una dependencia de la posición. Al combinarla con
+la parte derecha, la integral sobre esa posición da 24,32588479 por
+unidad de coeficiente con la medida plana elegida. Una expansión en
+serie independiente concuerda dentro de la cota del resto.
+
+El coeficiente contiene la suma de fases de la red. Puede ser cero.
+También quedan la posición de la cuarta pata y los términos de contacto.
+[Derivación y supuestos](notes/tri-cycle-higgs.md).
+
+## 18 de diciembre de 2026 · La mezcla sigue libre incluso con un Higgs ligero
+
+**Comprobado por álgebra exacta en el modelo efectivo (R2324–26).**
+La simetría ampliada obliga a que una de las matrices de masa sea
+antisimétrica. Al conservar solo las restricciones de la deformación
+mixta, encontramos un ejemplo donde esa matriz es invertible. Las tres
+fuentes se anulan y el doblete ligero conserva la componente que acopla
+a la materia. Las cuatro ecuaciones tienen derivadas independientes,
+de modo que pequeñas variaciones de los coeficientes admiten una solución cercana.
+
+En ese mismo vacío hay nueve matrices independientes por canal. Con
+coeficientes libres se puede reproducir cualquier mezcla en los tres
+bloques seleccionados, incluso una fase compleja irreducible en el de
+quarks. Falta derivar los coeficientes de la cuerda y tratar los campos
+adicionales. El primer filtro de esa deformación se describe a continuación.
+[Derivación y límites](notes/tri-cycle-higgs.md).
+**Primer orden de la deformación (R2327, comprobado por álgebra exacta).**
+La corriente derecha solo admite tres etiquetas iguales. En la dirección
+del ejemplo, la pendiente del determinante depende de un único coeficiente
+diagonal y del acoplamiento inicial. Falta calcular ambos con las fases
+izquierdas y la integral completa.
+
+## 18 de diciembre de 2026 · Separar la materia del Higgs
+
+**R2322, comprobado por código.** En otra elección de seis singletes del punto mixto, las cargas protegen dos bloques de materia. Los filtros admiten simultáneamente operadores de quarks de tipo arriba, abajo y leptones cargados. Varias interacciones directas que violarían el número bariónico o leptónico quedan prohibidas en esos bloques. Siguen abiertos los intercambios indirectos.
+
+**R2323, argumento algebraico condicionado.** Con la selección de esfera se pueden anular las tres fuentes de materia restantes y un determinante de masa. Falta resolver la mezcla con otro doblete para que el Higgs ligero tenga la componente necesaria. [Cálculo y condiciones](notes/tri-cycle-separation.md).
+
+## 18 de diciembre de 2026 · Las mismas cargas visibles admiten seis agrupaciones
+
+**R2320, comprobado por código.** En el espectro de 190 componentes hay seis maneras de seleccionar tres copias de las 27 cargas de R5012 usando el sector dos y dos bloques completos del sector cinco. Coinciden todos los pesos visibles y la razón de normalizaciones, cinco tercios. El resto incluye seis parejas de tripletes, seis de dobletes, los dos adjuntos y 38 singletes.
+
+**R2321, argumento algebraico con matrices exactas.** Ninguna de las seis elecciones admite un generador diagonal racional de nivel tres que deje neutro el primer bloque y dé cargas opuestas de un medio a los otros dos. [Prueba y supuestos](notes/tri-cycle-bridge.md). Queda abierta la posibilidad de distribuir de otra forma las partículas y comprobar qué combinaciones mantienen las interacciones.
+
+## 18 de diciembre de 2026 · Cuatro parejas menos y un canal para la masa de los quarks
+
+**R2304–R2307. Álgebra y espectros comprobados por código, con un argumento físico para el acoplamiento heredado.** Al añadir la interacción del adjunto se rompe la obligación de generar masas iguales por parejas. En el primer fondo, si los singletes activos no admiten un producto holomorfo neutro no constante, al menos uno de los cuatro espejos de tipo arriba queda sin pareja. Lo confirma el barrido de 2935 bases con balance positivo. [Mezcla y teoría intermedia](notes/tri-cycle-mixing.md).
+
+**R2308–R2312. Espectros comprobados por código y existencia condicionada por las ecuaciones efectivas.** Dos deformaciones retiran los cuatro pares. La que mezcla hipercarga y la dirección del doblete extra deja tres copias de quarks dobles, singletes de tipo arriba y electrones sin sus espejos. Para tipo abajo y dobletes quedan doce frente a nueve. Hay 605 bases independientes con balance positivo. En 64 el primer operador de tipo arriba permitido por cargas, sector y momento interno tiene siete campos. En una de ellas el álgebra residual es la del Modelo Estándar y las ocho posibles fuentes de materia tienen un cero común para cualesquiera coeficientes compatibles con sus grados. Se suponen términos D canónicos y un superpotencial analítico de materia. Quedan al menos seis pares adicionales de cada una de las otras dos clases. [Vacíos y límites](notes/tri-cycle-vacua.md).
+
+**R2313–R2317. Comprobado por código y álgebra simbólica.** Con la acción indicada de las traslaciones, las [simetrías familiares](notes/tri-cycle-family.md) permiten generar cualquier matriz de tipo arriba para una dirección genérica del Higgs. El momento de dos planos derechos deja como máximo dos de las ocho fuentes en la prueba de esfera. Ambas se pueden resolver sin fijar las dos direcciones de familia necesarias para el operador. Los 64 candidatos mínimos pasan este filtro.
+
+**R2318–R2319. Comprobación exacta del factor derecho en el punto sin deformar.** Al separar el momento del último plano pasan 54 combinaciones de componentes. La suma de los 24 órdenes de cuatro inserciones auxiliares es un determinante y en los 54 casos hay un ejemplo exacto distinto de cero. [Cálculo y datos](notes/tri-cycle-right.md). Falta construir el bloque izquierdo, sumar las fases, integrar y controlar la deformación. Sigue abierta la masa física de los quarks.
+
 ## 18 de diciembre de 2026 · La mezcla más sencilla da dos masas iguales
 
 **R2303, comprobado por código.** En el candidato de tres familias las cargas disponibles encajan con dos bloques de cuarenta estados adicionales. Dos interacciones directas fallan por carga oculta. La interacción mixta admite 111 triples de cargas distintos. Los 120 del recuento preliminar distinguían también la energía interna. Hemos reconstruido una contracción compatible con cada triple, sin determinar su amplitud.

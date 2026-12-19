@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC 13:07 · B46 SU9, apertura exacta a F15/F16
+
+main d21cc47; dev ed1d7d3; dot f854e3a; Opus-high
+08a8e51 (físico 8a7f6b8), Opus-b 92e481b, Astra b489b33
+(R2345, #717/#718, otro bloque). #130/#605/#606/#690 revisados.
+d5 convierte el bloqueo W6 en una reparación de rango
+cuatro en toda la cónica. d6 repara W6 a F16 en las dos
+raíces. Neutros 10/11, terminales y cadenas con bases
+de 2512/5941 asignaciones por fibra. Umbral doce F:
+toda estrella con hojas queda nula en el fondo.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F15-D5.md).
+
 ## 2026-12-19 UTC 12:07 · B46 SU9, cónica W6 a F14
 
 main d21cc47; dev ed1d7d3; dot 0111e4b;

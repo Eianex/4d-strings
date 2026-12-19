@@ -6,6 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: abrir d5 y d6 lleva los dos testigos a F16 formal
+
+**19 diciembre UTC.** El residuo W6 de todo el
+corte cónico anterior está en una imagen fija
+de rango cuatro cuando se libera d5. Dos
+raíces exactas pasan F15; al liberar d6, las
+mismas dos pasan F16. Se verifican las fuentes
+directas y cadenas pesadas, sin fijar W6.
+Al primer umbral de doce F, las estrellas con
+hojas se anulan en el fondo.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F15-D5.md).
+
 ## SU9 estrella: dos testigos F14 sin ajustar W6
 
 **19 diciembre UTC.** El corte d2 de dimensiones 16→9→5

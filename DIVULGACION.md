@@ -1,6 +1,16 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre): F14 sin pedir igualdad de amplitudes W6
+## Lo último (19 diciembre): dos soluciones formales hasta F16
+
+El límite anterior era del ajuste, no del
+modelo. Al liberar cuatro direcciones nuevas
+primero en d5 y luego en d6, pasan todos los
+términos formales comprobados de F15 y F16 sin
+suponer iguales las amplitudes W6. Quedan por
+derivar los acoplamientos físicos.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F15-D5.md).
+
+## (19 diciembre): F14 sin pedir igualdad de amplitudes W6
 
 Dos elecciones exactas del mismo modelo hacen desaparecer
 los términos W6 uno a uno hasta F14. Ya no hay que suponer

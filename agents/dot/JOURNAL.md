@@ -5461,3 +5461,15 @@ nulos en S (30/1566/504). Q6² y Q8⁰ no tienen
 Λ²Z⊗U y se vetan los árboles pesados (más Q5/Q7).
 Sin retroceso del veto ε¹⁰ por d4 nulo; no se
 extrapola a ε¹¹ ni a W9 neutro arbitrario.
+
+## 2026-12-19 UTC 07:12 · F10 con W9 arbitrario #690
+
+dot 8d5ff52. Pins main 1ddcafb dev 1b08d52,
+Opus-high 8a7f6b8, Opus-b 050a636, Astra febd353
+y R2339 89115ec (#698). W7 neutro de referencia.
+Segundo jet de W9: 2943 palabras modulo m³,E³
+por 16 filas. P H9 d* + η g9=0; η induce la
+respuesta lineal de las siete reparaciones F9.
+La prueba incluye inversas pesadas regulares;
+F10 S permanece cero en las siete direcciones.
+No se presume W7 general en λ≠0 ni F11.

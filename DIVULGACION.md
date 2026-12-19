@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 07:35 CET): la referencia llega a F10
+## Lo último (19 diciembre, 08:12 CET): F10 ya no exige W9 cero
+
+En la trayectoria de referencia, F10 se mantiene sin
+tener que fijar los acoplamientos W9. La condición que
+queda es la elección de W7. Es un resultado de la
+expansión formal, no una confirmación de un vacío.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F10-W9.md).
+
+## (19 diciembre, 07:35 CET): la referencia llega a F10
 
 La trayectoria de referencia se puede prolongar un orden
 más si se toma W9 neutro cero. Las fuentes espectadoras

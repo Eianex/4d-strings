@@ -6,6 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella desigual: F10 para W9 neutro arbitrario
+
+**19 diciembre UTC, 07:12.** Con W7 neutro fijo a la
+referencia, F10 no requiere W9=0. Los 2943 patrones de
+palabras hasta segundo jet dan 47088 contracciones mixtas
+exactas: el primer jet del gradiente W9 cancela la
+respuesta del ajuste F9 en el cokernel J. Esto cubre
+las inversas regulares del pesado. Las siete direcciones
+de W9 no reabren las fuentes espectadoras. No se
+generaliza todavía a W7 neutro arbitrario.
+[Prueba y certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F10-W9.md).
+
 ## SU9 estrella desigual: F10 de referencia (W9 neutro cero)
 
 **19 diciembre UTC, 06:35.** La referencia con W7=g0 y W9

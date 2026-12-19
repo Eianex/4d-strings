@@ -1,5 +1,19 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, fase del recinto W18
+
+En la fibra real: divisor principal de la
+cubierta y reflexión intercambiando cruces
+dejan sólo la paridad izquierda par. Isometría
+derecha de rango diez, magnitudes conservadas y
+3 110 400 residuos iguales a 10 mod 12. I₆ tiene
+fase π/6 en esta normalización; factor real
+positivo 93.52892078772 ±1.50×10⁻⁷. Malla
+derecha (.23,.37) de 135 nodos reproduce todas
+las bolas de la primera. Queda transportar
+prefactores y estudiar ramas no simétricas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-REFLEXION-G5.md).
+
 ## 2026-12-19 UTC · B46 SU9, recinto conjunto de seis ordinarios
 
 Ramas uniformes fijas. I4 ≈−0.07655414620960−0.05497111290708i

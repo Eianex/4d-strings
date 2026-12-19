@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: fase exacta de la fibra W18 certificada
+
+**19 diciembre UTC.** En la curva real simétrica,
+I₆=exp(iπ/6)·J; J=93.52892078772 ±1.50×10⁻⁷.
+La reflexión derecha se verifica exactamente en
+3 110 400 hojas; un divisor principal controla la
+paridad izquierda. Una segunda malla derecha de
+135 nodos reproduce las 164 025 bolas. La fase
+de la integral de ramas sigue abierta.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-REFLEXION-G5.md).
+
 ## SU9 estrella: recinto W18 de los seis ordinarios
 
 **19 diciembre UTC.** En las doce ramas reales

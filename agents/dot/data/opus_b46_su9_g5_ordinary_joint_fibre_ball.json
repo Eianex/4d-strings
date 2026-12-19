@@ -58,5 +58,50 @@
     ]
   ],
   "encoding": "Each complex ball is a real interval and an imaginary interval. Interval endpoints are pairs [mantissa,exponent] denoting mantissa*2**exponent.",
-  "scope": "Ordinary-position integral on these fixed branches, with external branch-only factors omitted. Does not enclose the branch integral."
+  "scope": "Ordinary-position integral on these fixed branches, with external branch-only factors omitted. Does not enclose the branch integral.",
+  "six_independent_135": [
+    [
+      [
+        508435330514312801753662581319915703592041948546826125385689,
+        -192
+      ],
+      [
+        508435332436094221003311161855062283159785744757011291774937,
+        -192
+      ]
+    ],
+    [
+      [
+        587090549063669285867475215445539049170425686398757937558579,
+        -193
+      ],
+      [
+        587090552907232124366772376515832208305913278819128270337075,
+        -193
+      ]
+    ]
+  ],
+  "six_exact_phase": "exp(i*pi/6)",
+  "six_real_factor": [
+    [
+      [
+        1231218121214076532260661062556388304767156761855869680904257396609,
+        -213
+      ],
+      [
+        1231218125146403302014911743540117054056990103128542517512490704769,
+        -213
+      ]
+    ],
+    [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  ]
 }

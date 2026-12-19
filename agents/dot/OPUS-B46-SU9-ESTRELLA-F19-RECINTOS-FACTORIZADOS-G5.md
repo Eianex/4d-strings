@@ -219,6 +219,12 @@ de ramas. Por continuidad se mantiene no nulo en un
 entorno complejo de esta curva separada; no se excluye
 cancelación al integrar sobre las ramas.
 
+La [prueba de reflexión](OPUS-B46-SU9-ESTRELLA-F19-REFLEXION-G5.md)
+establece además la fase exacta $\exp(i\pi/6)$ para esta
+fibra. Una malla independiente de 135 nodos para el
+derecho solapa el recinto de seis y reduce el radio a
+menos de $1.54\cdot10^{-7}$ por componente.
+
 ### Productos y controles
 
 * Izquierdo: 1 808 fibras independientes de cuatro

@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## (19 diciembre): la simetría fija también la fase del resultado
+
+En la configuración simétrica probada no sólo
+se controla el error: la reflexión fija el
+ángulo del valor complejo. Una segunda malla
+más pequeña reproduce el resultado. Todavía
+no se conoce la fase de la integral sobre
+todas las ramas.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-REFLEXION-G5.md).
+
 ## (19 diciembre): la integral de los seis ordinarios no se anula en la fibra probada
 
 Ya no depende sólo de que dos aproximaciones

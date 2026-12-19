@@ -124,7 +124,7 @@ def witness_order(data, R, ds):
     print("Both missing minority weights cost >=2 each in the witness", flush=True)
 
 
-def local_screen(saved, right, mom, sing, fam, *, higher=False):
+def local_screen(saved, right, mom, sing, fam, *, higher=False, w16_jet=False):
     from opus_b46_su9_w5_screens import helper
     from strings4d.front_a3 import Z6II_V
 
@@ -184,7 +184,7 @@ def local_screen(saved, right, mom, sing, fam, *, higher=False):
     (xp,) = mom[xg, xq, xh]
     X = (xg, xh, xp)
     adj = []
-    if higher:
+    if higher or w16_jet:
         h = (Fraction(-1, 2), 0, Fraction(-1, 2))
         for g in ((3, 1), (3, 0)):
             moment = set()
@@ -318,7 +318,7 @@ def local_screen(saved, right, mom, sing, fam, *, higher=False):
 
     assert all((g[0] + 3 * g[1]) % 2 == 1 for g, _, _ in fs)
     assert [(g[0] + 3 * g[1]) % 2 for g, _, _ in Cs] == [1, 0]
-    if higher:
+    if higher or w16_jet:
         from opus_b46_su9_star_w7_flat import orders
 
         # The six opposite root choices between K and the marked rows
@@ -333,6 +333,11 @@ def local_screen(saved, right, mom, sing, fam, *, higher=False):
                 (i, [S[i], *twice_s], 3, [FIBRES[i][0], *[(0, 3, 6)] * 3])
                 for i in (12, 15, 18, 21, 23, 26)
             ]
+        if w16_jet:
+            labels += [
+                (-4, [], 2, ((2, 3, 5), (5, 6, 7), (0, 1, 4), (0, 7, 8))),
+                (-5, [], 2, ((2, 3, 5), (5, 6, 7), (0, 1, 8), (0, 1, 6))),
+            ]
         for idx, extra, a, tt in labels:
             legs = [*extra, *[fs[i] for u in tt for i in u], *[Cs[0]] * a, *[Cs[1]] * (4 - a)]
             twist = [sum(g[j] for g, _, _ in legs) % m for j, m in enumerate((6, 2))]
@@ -343,7 +348,7 @@ def local_screen(saved, right, mom, sing, fam, *, higher=False):
                 expected = (6, 3, 6) if idx < 0 else ((7, 3, 6) if idx in (23, 26) else (6, 3, 7))
                 assert hc == expected
             g = genus(a, 12, extra)
-            assert g == {-1: 5, -2: 6}.get(idx, 7)
+            assert g == {-1: 5, -2: 6, -4: 6, -5: 6}.get(idx, 7)
             counts = tuple(map(int, hc))
             proof = local_options(legs, counts, target, proof=True)
             print("higher label", idx, tt, "H", hc, "target", target, "genus", g, flush=True)
@@ -476,4 +481,5 @@ if __name__ == "__main__":
             sing,
             fam,
             higher="--higher-examples" in sys.argv,
+            w16_jet="--w16-jet" in sys.argv,
         )

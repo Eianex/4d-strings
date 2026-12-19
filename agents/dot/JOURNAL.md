@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-19 UTC 17:35 · B46 SU9, imagen conjunta W16/W18
+
+W16 directo al tercer jet transferido: rango 3, q
+independiente (62 primos CRT, 1648 bits frente a 1635).
+Intersección W18 de dimensión 2; rango 4 con pivotes
+0,1,2,9. Dos separadores exactos. W16 árboles: ambas
+hojas Q5 y ambos centros verificados, más reducción
+por cizalla y soporte N; no aportan F19. Dos etiquetas
+externas W16 pasan 13 PCO, cubierta g=6.
+[Prueba](OPUS-B46-SU9-ESTRELLA-W16-TERCER-JET-F19.md).
+
 ## 2026-12-19 UTC 17:27 · B46 SU9, rango W18 completo
 
 Inventario 27 050 058 etiquetas par–par; 14 primos,

@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: rango cuatro de doce F neutras en F19
+
+**19 diciembre UTC.** El tercer jet de contacto W16
+tiene rango 3, con 2 direcciones en común con W18.
+Los árboles de ambos grados no añaden residuo.
+La única dirección propia de W18 surge al repartir
+los adjuntos entre ternas distintas. Las condiciones
+son del modelo formal; faltan las amplitudes.
+[Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-W16-TERCER-JET-F19.md).
+
 ## SU9 estrella: los contactos W18 dejan exactamente tres condiciones F19
 
 **19 diciembre UTC.** En el sector neutro de doce F

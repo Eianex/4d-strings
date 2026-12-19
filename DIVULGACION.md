@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## (19 diciembre): qué habría que cancelar físicamente en F19
+
+En el sector de doce fundamentales hay cuatro
+restricciones independientes, no tres: los contactos
+W16 y W18 comparten dos y cada grado aporta otra.
+Ninguna se resuelve sumando los árboles de esos
+grados. Los ejemplos pasan un cribado local, pero no
+sabemos si se anulan al sumar las amplitudes.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-W16-TERCER-JET-F19.md).
+
 ## (19 diciembre): tres condiciones de contacto en F19
 
 El inventario completo de doce fundamentales a W18

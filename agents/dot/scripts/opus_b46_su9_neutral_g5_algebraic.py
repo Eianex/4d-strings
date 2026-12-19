@@ -114,7 +114,37 @@ class Mod:
         return d % p
 
 
-def run(branch, ordinary, q, X, Fld, *, physical=False, odd=(1, 3), quiet=False):
+def _walsh(vals, add, neg):
+    """Unnormalized Walsh transform of a polynomial multilinear in signs."""
+    step = 1
+    while step < len(vals):
+        for k in range(0, len(vals), 2 * step):
+            for j in range(k, k + step):
+                a, b = vals[j], vals[j + step]
+                vals[j], vals[j + step] = add(a, b), add(a, neg(b))
+        step *= 2
+    return vals
+
+
+def _sheet_recipes(uses, n, odd):
+    """Endpoint bits in each charge-coordinate determinant, one bit per root."""
+    incident = tuple(tuple(ch for ch, u in enumerate(uses) if i in u) for i in range(n))
+    assert all(len(j) == 2 for j in incident)
+    recipes = []
+    for bits in product((0, 1), repeat=n):
+        masks = []
+        for ch, around in enumerate(uses):
+            m = 0
+            for i in around:
+                # Odd legs retain equal local exponents; even legs the complement.
+                local = bits[i] ^ int(i not in odd and ch == incident[i][1])
+                m = 2 * m + local
+            masks.append(m)
+        recipes.append((tuple(masks), tuple(bits[i] for i in odd)))
+    return tuple(recipes)
+
+
+def run(branch, ordinary, q, X, Fld, *, physical=False, odd=(1, 3), quiet=False, parity=True):
     """Output each sheet placement, normalized by a reference placement."""
     add, mul, div, neg = Fld.add, Fld.mul, Fld.div, Fld.neg
     c = Fld.c
@@ -156,8 +186,12 @@ def run(branch, ordinary, q, X, Fld, *, physical=False, odd=(1, 3), quiet=False)
         if i != j
     }
     tot = tuple(sum0(ib[i, j] for j in range(n) if i != j) for i in range(n))
-    all_signs = tuple(
-        product(*((1, -1, 2, -2) if physical and j in odd else (1, -1) for j in range(len(Z))))
+    all_signs = (
+        ()
+        if physical and parity
+        else tuple(
+            product(*((1, -1, 2, -2) if physical and j in odd else (1, -1) for j in range(len(Z))))
+        )
     )
     sheet = {s: c(0) for s in all_signs}
     phys = c(0)
@@ -167,6 +201,11 @@ def run(branch, ordinary, q, X, Fld, *, physical=False, odd=(1, 3), quiet=False)
         neg0 = tuple((i, k) for i, v in enumerate(E) if v[ch] < 0 for k in range(-v[ch]))
         assert len(pos) == len(neg0)
         PQ.append((pos, neg0))
+    uses = [tuple(sorted({i - n for i, k in (*P, *N) if i >= n})) for P, N in PQ]
+    if physical and parity:
+        recipes = _sheet_recipes(uses, len(Z), odd)
+        signgrids = [tuple(product((1, -1), repeat=len(around))) for around in uses]
+        scale = div(c(1), c(2 ** len(Z)))
     executed = 0
     pruned = 0
     time0 = time.monotonic()
@@ -203,7 +242,7 @@ def run(branch, ordinary, q, X, Fld, *, physical=False, odd=(1, 3), quiet=False)
             return c(s) if physical else mul(c(s), u[i])
 
         weighs = {}
-        if physical:
+        if physical and not parity:
             for i in odd:
                 ai = div(c(1), pT[i])
                 bi = div(pT[i], curve[i])
@@ -249,7 +288,23 @@ def run(branch, ordinary, q, X, Fld, *, physical=False, odd=(1, 3), quiet=False)
                 [[matelt(i, ell, j, k, sd.get(i, 0), sd.get(j, 0)) for j, k in N] for i, ell in P]
             )
 
-        uses = [tuple(sorted({i - n for i, k in (*P, *N) if i >= n})) for P, N in PQ]
+        if physical and parity:
+            table = [
+                _walsh(
+                    [
+                        determinant(ch, tuple((n + i, x) for i, x in zip(around, ss, strict=True)))
+                        for ss in grid
+                    ],
+                    add,
+                    neg,
+                )
+                for ch, (around, grid) in enumerate(zip(uses, signgrids, strict=True))
+            ]
+            factors = [(div(c(1), pT[i]), div(pT[i], curve[i])) for i in odd]
+            for masks, bits in recipes:
+                z = prod0(v[j] for v, j in zip(table, masks, strict=True))
+                z = mul(z, prod0(w[b] for w, b in zip(factors, bits, strict=True)))
+                phys = add(phys, z)
         for s in all_signs:
             yterm = div(c(1), prod0(U(i, t) for i, t in enumerate(s)))
             for ch, around in enumerate(uses):
@@ -273,8 +328,8 @@ def run(branch, ordinary, q, X, Fld, *, physical=False, odd=(1, 3), quiet=False)
         )
     if physical:
         if not quiet:
-            print("physical rational value", phys, flush=True)
-        return phys
+            print("physical rational value", mul(phys, scale) if parity else phys, flush=True)
+        return mul(phys, scale) if parity else phys
     ref = sheet[(1, 1, 1, 1, -1, -1)]
     assert ref != 0, ref
     out = {s: div(x, ref) for s, x in sheet.items()}

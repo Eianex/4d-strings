@@ -6,6 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: tabla de 2700 núcleos reutilizables
+
+**19 diciembre UTC.** El borde complejo da la
+tabla sin corte en segundos, reutilizando 30
+transformados A y 15 primitivas de Hermite.
+Queda implementada la contracción de las seis
+piernas para tensores de coeficientes dados.
+Una proyección de Walsh reduce el coste del
+bloque izquierdo. Falta generar y contraer sus
+tensores físicos e integrar las ramas.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-TABLA-CAUCHY-G5.md).
+
 ## SU9 estrella: dos entradas complejas certificadas sin corte
 
 **19 diciembre UTC.** Arb encierra dos entradas

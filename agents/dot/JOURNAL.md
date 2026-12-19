@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, tabla y proyector de hojas
+
+30 transformados A, 90 saltos C, 15 primitivas
+de Hermite. 2700 entradas por curva en ~2 s;
+recurrencia completa, control dodecágono y
+contracción de seis piernas con test sintético.
+Walsh reproduce cuatro residuos modulares
+de bloques de 18/17/16 puntos. Queda el tensor
+físico, no aplicado aquí.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-TABLA-CAUCHY-G5.md).
+
 ## 2026-12-19 UTC · B46 SU9, recinto completo complejo
 
 Arb, 48 paneles, Taylor 60, CC 88. B1000 y

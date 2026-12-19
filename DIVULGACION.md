@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): la tabla no se recalcula entrada por entrada
+
+Ahora las 2700 combinaciones del núcleo salen
+del mismo cálculo de borde. Está preparada la
+pieza que combina la tabla con los bloques,
+en cuanto se obtengan sus coeficientes físicos.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-TABLA-CAUCHY-G5.md).
+
 ## (19 diciembre): dos valores completos con error certificado
 
 El cálculo por el borde ya encierra dos valores del

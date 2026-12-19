@@ -126,9 +126,35 @@ def residues(ordinary):
     return s1, s2, both
 
 
+def parity_regression():
+    field = Mod(PRIME)
+    q = tuple(map(unfold, BALANCED))
+    X = tuple(map(unfold, ORDINARY))
+    R = unfold(VER)
+    eps = F(1, 10000)
+    branch = tuple(F(m, 10) + s * eps for m in (-8, -5, -2, 1, 4, 7) for s in (-1, 1))
+    profiles = (
+        ((32, 27, 19, 16, 12, 10), X, (1, 3), 95419122),
+        ((37, 28, 21, 17, 14, 9), X, (1, 3), 5441741),
+        ((37, 21, 17, 14, 9), (R, X[2], X[3], R, R), (0, 2), 77625914),
+        ((37, 21, 14, 9), (R,) * 4, (0, 1), 79608149),
+    )
+    for coords, roots, odd, target in profiles:
+        pts = tuple(F(j, 10) for j in coords)
+        for parity in (True, False):
+            value = run(
+                branch, pts, q, roots, field, physical=True, odd=odd, quiet=True, parity=parity
+            )
+            assert value == target, (coords, parity, value)
+        print("Walsh projection agrees with direct sheet sum", target, flush=True)
+
+
 if __name__ == "__main__":
     import sys
 
+    if "--parity-only" in sys.argv:
+        parity_regression()
+        raise SystemExit(0)
     if "--check-frame" in sys.argv:
         test_frame()
     out = []

@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-19 UTC 10:32 · B46 SU9, F12 con d2 testigo
+
+Sobre 07016fa, mismo W9. W6 t⁶ afín en la carta d2,
+rango 4 y aumentada 4; con Q5/Q6 t⁴, 7 y 7.
+Testigo x1,x2,x7,x9 (0-based) en Q(sqrt(-3)); grado7
+neutro pasa. Directos W6/W8/W10/W12 cero. No se
+supone GL(Z) completo: P A3^-1 hasta segundo jet
+aniquila el complemento de tipo det en ambas
+especies; proyecciones Q exactas. F12 formal, W9
+físico abierto. [Certificado](OPUS-B46-SU9-ESTRELLA-F12-TESTIGO-D2.md).
+
 ## 2026-12-19 UTC 10:25 · B46 SU9, F12 en la carta d3
 
 Sobre 2f7da59, d1,d2 fijos y W9 ajustado. Se incluye

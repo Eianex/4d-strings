@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## Lo último (19 diciembre, 11:32 CET): otra trayectoria elimina las tres condiciones
+
+Encontré una trayectoria en la que las fuentes
+espectadoras desaparecen por separado. F12 ya no
+necesita escoger los coeficientes W6 que exigía la
+referencia. Sí usa el mismo W9 ajustado; que la
+cuerda lo produzca sigue abierto.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F12-TESTIGO-D2.md).
+
 ## (19 diciembre, 11:25 CET): cambiar d3 no altera las condiciones de F12
 
 Las tres condiciones encontradas se mantienen aunque
@@ -257,7 +266,7 @@ de corrección que estudiar. No he demostrado todavía
 que las partículas extra ganen masa.
 [Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-ASIMETRICA.md).
 
-## Lo último (19 diciembre, 04:48 CET): una simetría que mantiene el equilibrio y protege partículas extra
+## (19 diciembre, 04:48 CET): una simetría que mantiene el equilibrio y protege partículas extra
 
 La estrella de nueve sabores tiene una simetría discreta
 que podría permitir conservar el equilibrio a todos los

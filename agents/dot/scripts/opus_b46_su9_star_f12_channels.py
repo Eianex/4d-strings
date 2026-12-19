@@ -15,12 +15,20 @@ from opus_b46_su9_star_quadratic import certificate, dm, simp
 from opus_b46_su9_star_series import Series, terms5, terms7
 from opus_b46_su9_star_w7_flat import orders, words3
 from opus_b46_su9_star_w9_w6 import COEFFICIENTS, WORDS, representative, unequal_hessian
+from opus_b46_su9_w5_matched_triangles import EXT
 
 
-def point():
+def point(d2_offsets=None):
     data = unequal_hessian()
     args = certificate(*data)
     D2, _ = representative(*data, *args)
+    if d2_offsets is not None:
+        Q, J = args[-2:]
+        N = simp(Q * dm(J).nullspace().to_Matrix().T)
+        d = sp.zeros(N.cols, 1)
+        for i, v in d2_offsets.items():
+            d[i] = v
+        D2 = simp(D2 + N * d)
     R, _ = ring("q", K)
     ds = [[R(K.from_sympy(x)) for x in v] for v in (args[0], D2)]
     W9 = [
@@ -67,7 +75,7 @@ def q6(S, mono, ts):
             )
 
 
-def check(data, ds):
+def check(data, ds, variant=False):
     A, B, fs = data[:3]
     _, L = exterior_frame(A)
     P = simp(L.inv()[2:, :])
@@ -75,7 +83,9 @@ def check(data, ds):
     V = Series(A, B, fs, ds[:2], 2)
     T = Series(A, B, fs, [], 0)
     assert B == -A and not any(A**3 + 28 * A**2 - 14 * A)
-    check_gl(A, fs, ds[:2], verbose=False)
+    check_gl(A, fs, ds[: 1 if variant else 2], verbose=False)
+    if variant:
+        p2_annihilation(V, L[:, :2])
     Q5 = sumw(
         [[U.cv(c) * v for v in dressed_wedge(U, t, w)] for t, w, s, c in terms5() if s == "s"]
     )
@@ -128,12 +138,36 @@ def check(data, ds):
         print(i, row, "W8 example", first8, flush=True)
     print("Totals W8/W10/W12, Q6/Q8/Q10:", tuple(map(sum, zip(*total, strict=True))), flush=True)
     S = Series(A, B, fs, ds[:5], 6)
-    z = S.extract(w6_rows(S), 6)
+    rs = w6_rows(S)
+    z = S.extract(rs, 6)
     assert total == [(0,) * 6] * 9
+    if variant:
+        assert not any(z)
+        assert not any(v for n in range(6) for v in S.extract(rs, n))
+        return z, total
     assert all(z[:18]) and not any(z[18:])
     first = sp.Rational(8385516435800, 30769209) + sp.Rational(1819280105720, 3418801) * sp.sqrt(-3)
     assert z[0] == first
     return z, total
+
+
+def p2_annihilation(S, complement):
+    """Check P A_3^-1 in the non-determinant subspace through jet two."""
+    words = [*words3(), *short(), ((), (), ())]
+    for w in words:
+        for cov in (S.C, S.Cs):
+            v = []
+            for triple in EXT:
+                f = []
+                for word, j in zip(w, triple, strict=True):
+                    if word not in S.wordcache:
+                        S.wordcache[word] = S.word(word)
+                    f.append([row[j] for row in S.wordcache[word]])
+                v.append(S.dot(cov, S.wedge(*f)))
+            r = S.mm([v], S.Ai)[0]
+            for j in range(3):
+                assert not any(simp(S.extract(r, j).T * complement))
+    print("Both covector species: P A3^-1 annihilates the complement through jet 2", flush=True)
 
 
 def fourier(z):

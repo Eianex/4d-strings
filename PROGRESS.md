@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: F12 sin ajustar coeficientes espectadores
+
+**19 diciembre UTC, 10:32.** Con el mismo W9 ajustado,
+un d2 distinto anula por separado W6/W8/W10/W12.
+Hay testigo exacto con cuatro coordenadas en Q·ker J;
+el neutro también cierra. La prueba pesada usa
+P·A₃⁻¹ hasta segundo jet, sin imponer GL(Z) completo.
+Sigue pendiente justificar físicamente W9.
+[Testigo](agents/dot/OPUS-B46-SU9-ESTRELLA-F12-TESTIGO-D2.md).
+
 ## SU9 estrella: F12 conserva la libertad conjunta de d3
 
 **19 diciembre UTC, 10:25.** A d2 fijo, las 16

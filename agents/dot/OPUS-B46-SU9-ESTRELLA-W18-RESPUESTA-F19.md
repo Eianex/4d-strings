@@ -52,6 +52,24 @@ El script imprime las raíces concretas. Ni este
 cribado ni la cuña formal calculan el coeficiente
 integrado o la sustracción de umbrales.
 
+## Dos direcciones independientes
+
+Con los mismos sabores y la misma pierna vestida,
+cambie dos de las tres C no vestidas a C_t. También
+pasa F18, pero en F19 su fila 0 coincide con la del
+primer representante y su fila 1 difiere por
+
+    (-5757516826850880 - 3444251569012800 sqrt(-3)) / 271818611107.
+
+El menor (filas 0 y 1) es no nulo para las dos raíces.
+Luego el mapa de contactos W18 directos al conúcleo
+F19 tiene **rango al menos 2** en el gráfico fijado.
+La segunda etiqueta también permite 15 PCO con
+(6,3,6); sus dos C_t adicionales ramifican y llevan la
+cubierta afín doble a género 6. No se afirma que el
+rango global sea 2 ni que las dos amplitudes sean no
+nulas.
+
 **Alcance.** Con el prefijo anterior fijado, no se
 puede añadir este coeficiente por separado y conservar
 F19 salvo que sea cero. Otras combinaciones de

@@ -20,8 +20,10 @@ No se incluyen coeficientes neutros altos arbitrarios.
 entra libremente en F18, pero deja un residuo
 exacto en siete filas F19 con el prefijo fijado.
 Ni las 16 libertades tardías de d12 lo cambian.
-La etiqueta permite 15 PCO locales, con cubierta
-de género 5, pero falta su coeficiente físico.
+Una segunda especie de C da un residuo
+independiente. Las dos etiquetas permiten 15 PCO
+locales, cubiertas de género 5 y 6; faltan sus
+coeficientes físicos.
 [Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-W18-RESPUESTA-F19.md).
 
 ## SU9 estrella: dos testigos formales hasta F19

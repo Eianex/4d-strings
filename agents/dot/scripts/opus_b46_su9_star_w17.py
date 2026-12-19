@@ -323,7 +323,7 @@ def local_screen(saved, right, mom, sing, fam, *, higher=False):
         # A_s^2 may use the two opposite roots between K and the row
         # of the marked F. The six weights have the same right momentum.
         t = orders()[0]
-        labels = [(-1, adj, 0, [t] * 4)]
+        labels = [(-1, adj, 0, [t] * 4), (-2, adj, 2, [t] * 4)]
         labels += [
             (i, [S[i], *adj], 3, [FIBRES[i][0], *[(0, 3, 6)] * 3]) for i in (12, 15, 18, 21, 23, 26)
         ]
@@ -332,10 +332,10 @@ def local_screen(saved, right, mom, sing, fam, *, higher=False):
             twist = [sum(g[j] for g, _, _ in legs) % m for j, m in enumerate((6, 2))]
             hc = tuple(-1 - sum(h[j] for _, h, _ in legs) for j in range(3))
             target = tuple(-int(L * sum(p[j] for _, _, p in legs)) for j in range(6))
-            expected = (6, 3, 6) if idx == -1 else ((7, 3, 6) if idx in (23, 26) else (6, 3, 7))
+            expected = (6, 3, 6) if idx < 0 else ((7, 3, 6) if idx in (23, 26) else (6, 3, 7))
             assert not any(twist) and hc == expected
             g = genus(a, 12, extra)
-            assert g == (5 if idx == -1 else 7)
+            assert g == {-1: 5, -2: 6}.get(idx, 7)
             counts = tuple(map(int, hc))
             proof = local_options(legs, counts, target, proof=True)
             print("higher label", idx, tt, "H", hc, "target", target, "genus", g, flush=True)

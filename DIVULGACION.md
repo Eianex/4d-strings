@@ -10,11 +10,11 @@ necesaria antes de hablar de un vacío de cuerda.
 
 ## (19 diciembre): qué limita las dos soluciones formales
 
-Encontré un término que puede añadirse sin afectar
-F18, pero deshace la cancelación en F19 si se añade
-solo con el prefijo fijado. Pasa las reglas locales
-comprobadas; falta saber qué coeficiente le asigna
-la cuerda.
+Dos términos pueden añadirse sin afectar F18,
+pero deshacen la cancelación en F19 de dos
+maneras independientes al fijar el prefijo.
+Pasan las reglas locales comprobadas; faltan
+sus coeficientes de cuerda.
 [Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-W18-RESPUESTA-F19.md).
 
 ## (19 diciembre): dos soluciones formales hasta F19

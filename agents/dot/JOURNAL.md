@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-19 UTC 17:00 · B46 SU9, dos direcciones neutras W18
+
+C_s⁴ y C_s²C_t² con la misma terna (0,3,6)⁴ y A_s²
+dejan dos residuos independientes F19. Menor exacto,
+sin q y con PCO locales en cubiertas g=5/6. Es cota
+inferior de rango, no valor de amplitudes.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W18-RESPUESTA-F19.md).
+
 ## 2026-12-19 UTC 16:57 · B46 SU9, F20 certificado
 
 Las cuatro posiciones libres de d10 reparan las 18 U:

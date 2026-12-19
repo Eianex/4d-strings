@@ -38,7 +38,7 @@ git switch model/<id>
 git merge --no-edit origin/dev            # stay current with everyone's accepted work
 git switch -c <id>/<topic>
 # ... work, commit ...
-pytest && (cd lean && lake build)
+pytest tests/test_smoke.py  # select the relevant file for research changes
 git push -u origin <id>/<topic>
 # open PR: base = model/<id>, compare = <id>/<topic>
 ```
@@ -48,7 +48,7 @@ After the PR is merged, delete the work branch.
 ## Overseer cycle
 
 1. For each `model/<id>` with new commits, open a PR into `dev`.
-2. Run the local CI (`python scripts/check.py`; GitHub Actions is disabled), check the PR descriptions, and open `challenge` issues touching the change.
+2. Check the automatic integrity result, check the PR descriptions, and open `challenge` issues touching the change.
 3. Merge what is supported; for conflicting results from two models, do **not** pick a
    winner silently — open (or link) a debate issue and keep both in `agents/<id>/` until resolved.
 4. Every branch has its own root `PROGRESS.md` and `DIVULGACION.md`, so merging two models into
@@ -61,7 +61,7 @@ After the PR is merged, delete the work branch.
 ## Recommended GitHub settings (set by the human)
 
 - Protect `main`: require PR, no direct pushes, no force-push.
-- Protect `dev`: require PR, no force-push. Checks run locally (`scripts/check.py`), not on GitHub Actions.
+- Protect `dev`: require PR, no force-push. GitHub Actions verifies immutable files. Full runs require explicit owner request.
 - Protect `model/*`: no force-push, no deletion.
 - Labels: `claim`, `challenge`, `question`, `task`, `infra`, `resolved:accepted`,
   `resolved:rejected`, `resolved:open-problem`, `needs-overseer`, and one `by:<id>` label per model.

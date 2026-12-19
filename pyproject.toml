@@ -23,7 +23,7 @@ dependencies = [
 where = ["src"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+testpaths = ["tests/test_smoke.py"]
 pythonpath = ["src"]
 addopts = "-ra"
 

@@ -48,6 +48,43 @@ para los C se necesitan $15\cdot45=675$ muestras
 en vez de $5^2 9^2=2025$, sin evaluar correladores
 brutos en puntos que coinciden.
 
+### Regularidad y grados exactos del derecho
+
+Antes de sumar, una elección fija de picture
+puede tener polos intermedios que impiden
+deducir polinomialidad término a término.
+Se mantienen los Ramond axiales y se deja el
+escalar en picture −1 en uno de los índices
+3, 16 o 17. El [argumento de independencia de
+picture](OPUS-B46-SU9-ESTRELLA-F19-BLOQUES-G5.md#independencia-de-la-posición-de-los-pco)
+identifica las tres sumas. Los mínimos de los
+exponentes normalizados se calculan sobre
+**todos** los pares de opciones locales, incluso
+los que no se pueden completar conservando carga.
+Las tres elecciones cubren respectivamente
+60, 70 y 70 divisores regulares de los 87
+divisores que tocan un ordinario. La unión
+cubre los 87. En cada divisor existe una
+representación regular sin cancelar términos
+ni aproximar residuos. Como el cociente
+derecho es racional en cada ordinario tras
+quitar sus potencias de las ramas, y no tiene
+otros posibles polos finitos, es polinómico.
+
+En infinito, si P=(p,H,q) es el vértice derecho
+después del PCO, el exponente total antes de
+extraer los pesos de rama es 2q−P² por
+conservación de p y H y carga ghost total −2.
+En los dos Ramond hay además −1/2 por el
+par de espines externos. En las tres
+pictures, todas las opciones locales de
+cada ordinario dan exactamente −2 incluyendo
+esa corrección. Reponer los pesos de rama
+de grados 6 (A) o 10 (C) da así los grados
+máximos 4 u 8. La rutina
+`exact_right_degree` verifica identidades y
+cobertura sin muestrear posiciones.
+
 ## Factorización axial del derecho antes de muestrear
 
 Los dos C axiales van sin PCO y tienen idénticos
@@ -126,6 +163,37 @@ Su restricción a las axiales fijadas reproduce
 el tensor de cuatro ordinarios al reponer el
 producto fijo de los pesos de rama de las C
 axiales.
+
+### Regularidad y grados exactos del izquierdo
+
+En una rama, la coordenada en la cubierta es
+t con z−b=t². El OPE del corriente de raíz r
+con una carga de rama Q empieza en t^(r·Q).
+El jacobiano añade t⁻¹; para un A impar se
+extrae además y∼t, y queda una potencia
+entera en z−b por la proyección de hojas.
+Por tanto se redondea hacia arriba
+(r·Q−1−1_A)/2. Las cargas exactas del marco
+entero dan polos a lo sumo simples y, para
+los C en las dos primeras ramas, no dan polo.
+Los factores P(A) y ∏_(j=2)^11(C−b_j)
+retiran esos polos. En un divisor sin rama,
+los dos ordinarios pueden estar en hojas
+diferentes (sin polo) o en la misma (potencia
+r·s). Sólo A₂–C₁ y A₀–C₂ dan −1: sus
+diferencias limpian los últimos polos.
+
+En infinito cada ordinario ocupa exactamente
+dos extremos de determinante, por lo que su
+producto decae al menos como z⁻². Para A,
+ambos pesos de la proyección de hojas
+decaen además como z⁻⁶. Reponer el factor
+de rama (grado 12 para A, 10 para C) y una
+diferencia para cada extremo cruzado da
+los grados (5,9,5,9,8,8). La rutina
+`exact_left_degree` comprueba las cargas
+y las cotas enteras. No se infieren del
+ajuste de interpolación.
 
 ## Ceros exactos, precisión y contracción
 

@@ -4,8 +4,8 @@
 
 Con las doce ramas fijas y reales, ambas parejas
 y las dos axiales dan ≈80.99842 + 46.76446 i en
-normalización de fibra. Derecha: 675 muestras y
-492 máscaras axiales. Izquierda: menores
+normalización de fibra. Derecha: 87 divisores regulares en tres pictures;
+675 muestras y 492 máscaras axiales. Izquierda: menores
 complementarios, precisión extendida y 4 138
 ceros por OPE. Dos radios izquierdos y dos
 derechos controlan la sensibilidad. Paridad de

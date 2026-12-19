@@ -22,6 +22,13 @@ restantes y las doce ramas siguen fijadas.
 
 ## El polinomio derecho, ahora por recintos
 
+La [prueba de regularidad y grados](OPUS-B46-SU9-ESTRELLA-F19-SEIS-ORDINARIOS-G5.md#regularidad-y-grados-exactos-del-derecho)
+cubre los 87 divisores con al menos un ordinario.
+La [cota izquierda de los grados](OPUS-B46-SU9-ESTRELLA-F19-SEIS-ORDINARIOS-G5.md#regularidad-y-grados-exactos-del-izquierdo)
+se deduce de los OPE y de los determinantes.
+Así los grados de interpolación no proceden
+sólo del control numérico fuera de malla.
+
 Las coordenadas de las 47 evaluaciones se construyen en Arb
 con raíces de unidad y radios racionales (73/100 y 1).
 Cuarenta y cinco forman la malla 5×9; las dos últimas

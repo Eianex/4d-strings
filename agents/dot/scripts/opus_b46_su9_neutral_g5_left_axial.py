@@ -201,6 +201,30 @@ class LeftAxial:
         return self.raw(a, c, b, d) * prefactor * ax[:, None] * ax[None, :]
 
 
+def exact_left_degree():
+    """Verify the charge bounds controlling all finite divisor powers."""
+    E = np.array(integral_frame((*LROOTS, *OROOTS)))
+    branches, ordinary = E[:12], E[12:][[1, 0, 3, 2, 4, 5]]
+    assert np.all(np.sum(ordinary * ordinary, axis=1) == 2)
+    odd = np.array([1, 0, 1, 0, 0, 0])
+    # The Jacobian dz_cover/dz gives t^-1 and extracting y gives
+    # another t^-1 for A. The surviving powers in z-b=t^2 are integral.
+    allowed_branch_power = ((ordinary @ branches.T) - odd[:, None]) // 2
+    degree_clear = np.array([12, 10, 12, 10, 10, 10])
+    for i, row in enumerate(allowed_branch_power):
+        assert np.min(row) >= -1
+        if not odd[i]:
+            assert np.min(row[:2]) >= 0
+    gram = ordinary @ ordinary.T
+    simple = tuple((i, j) for i, j in combinations(range(6), 2) if gram[i, j] < 0)
+    assert simple == ((0, 1), (2, 3)) and all(gram[i, j] == -1 for i, j in simple)
+    # Two determinant endpoints decay as z^-2. Each odd sheet weight
+    # supplies z^-6. Clearing the two crossing poles adds one per endpoint.
+    degree = degree_clear - 2 - 6 * odd + np.array([1, 1, 1, 1, 0, 0])
+    assert tuple(degree) == (5, 9, 5, 9, 8, 8)
+    return tuple(int(k) for k in degree)
+
+
 def collision_orders():
     """Forbidden numerator coefficients at the unramified origin.
 
@@ -234,6 +258,7 @@ def exact_collision_mask():
 
 
 def check():
+    print("Exact left ordinary degrees", exact_left_degree(), flush=True)
     axis = _points(1.19, 9)
     S = LeftAxial(axis)
     for x in CTL:

@@ -12,9 +12,9 @@ que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 uniformes, la contracción de los dos bloques
 físicos da ≈80.99842 + 46.76446 i. Dos cartas
 izquierdas extendidas y dos mallas derechas
-coinciden; 29 cotas de colisión, 4 138 ceros
-izquierdos exactos y paridad del núcleo guían
-la cuenta. Resultado numérico condicional:
+coinciden; 87 divisores dan el grado derecho
+exacto, 4 138 ceros izquierdos y paridad del
+núcleo guían la cuenta. Resultado numérico condicional:
 faltan el recinto y la integración de ramas.
 [Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-SEIS-ORDINARIOS-G5.md).
 

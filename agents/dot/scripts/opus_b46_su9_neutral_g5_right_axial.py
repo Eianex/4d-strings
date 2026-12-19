@@ -2,12 +2,14 @@
 
 import argparse
 import subprocess
+from fractions import Fraction as F
 from itertools import combinations, product
 from math import lcm
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import numpy as np
+import sympy as sp
 from opus_b46_su9_neutral_g5_cauchy_table import contract_six, table
 from opus_b46_su9_neutral_g5_four_leg_pair import (
     CTL,
@@ -73,10 +75,69 @@ def check_mask_witnesses(dat, f):
     return True
 
 
+def exact_right_degree(dat, info):
+    """Cover every possible finite pole by a regular picture; check infinity exactly."""
+    _, legs, pp, gram, roots = dat
+    branches, ordinary = set(info["branch_indices"]), tuple(info["ordinary_indices"])
+    axial = (11, 15)
+    lam = {j: F(1, 2) if i in (1, 3) else F(5, 6) for i, j in enumerate(ordinary)}
+    base = info["right_base"]
+    n = len(legs)
+    gh = tuple(F(-1, 2) if i in axial else F(-1) for i in range(n))
+    hra = tuple(
+        tuple(h + (F(1, 2) if i in axial else 0) for h in leg[2]) for i, leg in enumerate(legs)
+    )
+    pairs = tuple(combinations(range(n), 2))
+    active = {(i, j) for i, j in pairs if i in ordinary or j in ordinary}
+
+    def dot(p, q):
+        return (sp.Matrix([p]) * gram * sp.Matrix(q))[0]
+
+    for i, j in pairs:
+        spun = F(-1, 2) if (i, j) == axial else F(0)
+        e = dot(pp[i], pp[j]) + sum(a * b for a, b in zip(hra[i], hra[j], strict=True))
+        assert F(base[i][j]) == e - gh[i] * gh[j] + spun
+
+    union = set()
+    sizes = []
+    for scalar in (3, 16, 17):
+        omit = (*axial, scalar)
+        opts, _, K = factors(legs, pp, gram, roots, omit, lambda a, b: 1, {})
+        regular = set()
+        for i, j in active:
+            wt = -lam[i] if j in branches else -lam[j] if i in branches else F(0)
+            fixed = F(base[i][j]) - wt
+            assert fixed.denominator == 1
+            if all(
+                fixed + K[i, j, a, b][1] >= 0
+                for a, b in product(range(len(opts[i])), range(len(opts[j])))
+            ):
+                regular.add((i, j))
+        union.update(regular)
+        sizes.append(len(regular))
+
+        # Constraint-enumerated terms conserve the right momentum and H.
+        assert sum(gh) + n - len(omit) == -2
+        counts = tuple(-1 - sum(leg[2][k] for leg in legs) for k in range(3))
+        assert all(sum(h[k] for h in hra) + counts[k] == 0 for k in range(3))
+        for i in ordinary:
+            for j, r in opts[i]:
+                q = gh[i] + int(j >= 0)
+                p = tuple(u + v for u, v in zip(pp[i], r, strict=True))
+                h = tuple(v + int(j == k) for k, v in enumerate(hra[i]))
+                norm = dot(p, p) + sum(v * v for v in h) - q * q
+                infinity = 2 * q - norm - (F(1, 2) if i in axial else 0)
+                assert infinity == -2
+                assert infinity + len(branches) * lam[i] == (4 if i in (16, 17) else 8)
+    assert union == active and (len(union), sizes) == (87, [60, 70, 70])
+    return len(union), tuple(sizes)
+
+
 def build(engine, workers=2, *, alternate=False, radii=None, large_circles=False):
     dat, info = inputs()
     f, o = info["branch_indices"], info["ordinary_indices"]
     assert check_mask_witnesses(dat, f)
+    print("Exact collision coverage and picture counts:", exact_right_degree(dat, info), flush=True)
     ra, rc = (
         ((0.73, 0.99) if alternate else (0.77, 1.04))
         if large_circles

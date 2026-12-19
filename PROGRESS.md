@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: carta compleja y residuos de los núcleos
+
+**19 diciembre UTC.** En el bloque izquierdo, cada
+residuo cruzado es el bloque de la raíz fusionada
+con el factor de normalización −2; el doble da +4.
+La carta compleja de tubos tiene control de fases
+por rama, cuadratura cercana por interpolación de
+Cauchy y certificados de bolas de una entrada
+regulada. Falta retirar el regulador en general.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CONTORNOS-COMPLEJOS-G5.md).
+
 ## SU9 estrella: cuatro posiciones W18 integrables por períodos
 
 **19 diciembre UTC.** El polinomio derecho de grado

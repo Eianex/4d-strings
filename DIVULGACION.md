@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## (19 diciembre): núcleos W18 fuera de la recta real
+
+Ya se pueden calcular los núcleos con ramas complejas:
+una entrada a contorno finito queda encerrada con
+error certificado. Los residuos izquierdos se
+reproducen fusionando dos vértices. Queda el límite
+sin regulador y la integral completa.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CONTORNOS-COMPLEJOS-G5.md).
+
 ## (19 diciembre): las dos mitades de W18 no se anulan en el mismo punto
 
 El lado izquierdo ya se puede evaluar sin las

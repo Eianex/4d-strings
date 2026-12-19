@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, contornos complejos
+
+Pines d21cc47 / ed1d7d3, Opus-high 08a8e51,
+Opus-b 92e481b, Astra 4ee6ebe; submodelo 8a7f6b8.
+Proyección de Cauchy por pesos baricéntricos en
+la carta compleja; elipse coincide con FFT.
+Recintos B1000 a tubo y elipse finitos. Dos residuos
+izquierdos no nulos, normalización −2 por fusión y
++4 doble, confirmadas modularmente en dos puntos.
+No se afirma nuevo polo físico ni límite general.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-CONTORNOS-COMPLEJOS-G5.md).
+
 ## 2026-12-19 UTC · B46 SU9, cuatro integraciones por períodos
 
 Control exacto de las 816 ternas de picture: grado

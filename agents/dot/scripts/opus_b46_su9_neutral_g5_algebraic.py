@@ -114,7 +114,7 @@ class Mod:
         return d % p
 
 
-def run(branch, ordinary, q, X, Fld, *, physical=False):
+def run(branch, ordinary, q, X, Fld, *, physical=False, odd=(1, 3), quiet=False):
     """Output each sheet placement, normalized by a reference placement."""
     add, mul, div, neg = Fld.add, Fld.mul, Fld.div, Fld.neg
     c = Fld.c
@@ -135,7 +135,9 @@ def run(branch, ordinary, q, X, Fld, *, physical=False):
     Z = tuple(map(c, ordinary))
     g = len(B) // 2 - 1
     n = len(B)
-    assert n == 12 and len(Z) == 6
+    assert n == 12 and len(X) == len(Z)
+    assert len(set(odd)) == len(odd) and all(0 <= j < len(Z) for j in odd)
+    assert physical or len(Z) == 6
     x = B + Z
     E = integral_frame((*q, *X))
     assert all(not sum(r[j] for r in E) for j in range(8))
@@ -154,9 +156,8 @@ def run(branch, ordinary, q, X, Fld, *, physical=False):
         if i != j
     }
     tot = tuple(sum0(ib[i, j] for j in range(n) if i != j) for i in range(n))
-    odd = {1, 3}
     all_signs = tuple(
-        product(*((1, -1, 2, -2) if physical and j in odd else (1, -1) for j in range(6)))
+        product(*((1, -1, 2, -2) if physical and j in odd else (1, -1) for j in range(len(Z))))
     )
     sheet = {s: c(0) for s in all_signs}
     phys = c(0)
@@ -258,18 +259,21 @@ def run(branch, ordinary, q, X, Fld, *, physical=False):
             else:
                 sheet[s] = add(sheet[s], yterm)
     assert executed + pruned == 462
-    assert (executed, pruned) == (210, 252)
-    print(
-        "spin structures",
-        executed,
-        "pruned",
-        pruned,
-        "elapsed",
-        time.monotonic() - time0,
-        flush=True,
-    )
+    if len(Z) == 6:
+        assert (executed, pruned) == (210, 252)
+    if not quiet:
+        print(
+            "spin structures",
+            executed,
+            "pruned",
+            pruned,
+            "elapsed",
+            time.monotonic() - time0,
+            flush=True,
+        )
     if physical:
-        print("physical rational value", phys, flush=True)
+        if not quiet:
+            print("physical rational value", phys, flush=True)
         return phys
     ref = sheet[(1, 1, 1, 1, -1, -1)]
     assert ref != 0, ref

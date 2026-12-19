@@ -1,5 +1,14 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · Los signos de la red permiten los dos órdenes
+
+**Cálculo simbólico exacto (R2334).** En el punto ampliado, el núcleo
+móvil coincide con las diferencias de rotación. Sus emparejamientos
+mutuos dan vueltas enteras. Hay una elección explícita de signos que
+hace conmutar la rotación con el intercambio de R2333. Falta determinar
+si las cargas trasladadas y los operadores que conectan sectores
+conservan esa propiedad. [Prueba y alcance](notes/tri-cycle-period.md).
+
 ## 19 de diciembre de 2026 · La inversión intercambia las clases de ciclo
 
 **Cálculo entero y simbólico (R2333).** Al intercambiar también los

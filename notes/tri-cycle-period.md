@@ -312,3 +312,62 @@ puede transportar los estados externos a otro espacio de bloques, o
 introducir una fase dependiente del momento y no solo de la clase. Lo que
 queda por medir es el conmutador de los dos transportes en los operadores,
 manteniendo los cociclos y la elección de hoja.
+
+## R2334 · El signo de la red permite que los transportes conmuten
+
+**Cálculo simbólico en el punto ampliado.** Trabajamos con filas enteras
+de la red Γ de R2330, la forma G, la rotación R y la reflexión W de
+R2332. Aquí R tiene orden tres después de conjugar las corrientes
+derechas. No es la matriz de orden seis usada directamente en R2313.
+
+### Cambios de representante
+
+La forma de Hermite da la igualdad exacta del núcleo móvil de R2330 con
+$K=Γ(1-R)$. Por tanto, en K el cambio de representante siempre es una
+diferencia de rotación. Para T igual a R o a su cuadrado, la inversa de
+$1-T$ en el espacio móvil es $(2+T)/3$. La matriz de emparejamientos
+
+$$
+K(2+T)G K^t/3
+$$
+
+tiene entradas enteras, usando ahora K para una base de filas. La
+exponencial del emparejamiento en vueltas, en la convención de
+[R2313](tri-cycle-family.md), es uno para dos cambios móviles. Esto
+no controla el emparejamiento con una carga externa trasladada.
+
+### Una elección explícita de signos
+
+Para el producto de dos operadores de red usamos el signo de exponente
+$xEy^t$ módulo dos. La matriz inicial lleva la parte triangular inferior
+estricta de G y media diagonal. Sumamos sus transformadas por las tres
+potencias de R. El número impar de sumandos conserva el conmutador
+$E+E^t=G$ y la diagonal $xEx^t=xGx^t/2$ módulo dos. La nueva matriz es
+invariante por R, por lo que la rotación actúa sin signo adicional.
+
+Para la reflexión buscamos un signo de exponente $q(x)=xQx^t$. La
+compatibilidad con el producto requiere
+
+$$
+Q+Q^t=WEW^t-E \pmod 2 .
+$$
+
+Tomamos primero la parte triangular superior estricta del miembro derecho.
+El defecto $q(xW)+q(x)$ es lineal, pues su polarización se anula. Para
+cancelarlo se resuelve el sistema binario de matriz $1+W$ con ese defecto
+en los vectores de base. La solución se añade a la diagonal de Q. Por
+último se suman otra vez las tres transformadas por R. Como W conmuta con
+R y el segundo miembro es invariante, se conserva la ecuación y la
+involución. El código comprueba diagonal y polarización de los defectos
+de cuadrado y conmutación, lo que cubre todas las filas.
+
+El intercambio de Hurwitz usa productos e inversas. Por ello un
+automorfismo simultáneo en las tres patas conmuta con el intercambio.
+En la extensión por signos construida aquí R conmuta también con W, y
+por tanto con la operación compuesta de R2333. No se necesita un signo
+de conmutador en este nivel.
+
+**Límite.** Exhibir una elevación compatible no identifica la que actúa
+en los operadores que enlazan sectores torcidos. Quedan las fases de las
+cargas trasladadas y la identificación de los bloques externos tras el
+transporte. No concluimos que la masa sea distinta de cero.

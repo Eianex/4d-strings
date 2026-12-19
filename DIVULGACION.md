@@ -1,6 +1,22 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, tercera sesión): importa en qué orden hacemos dos movimientos
+## Lo último (19 de diciembre, cuarta sesión): los signos permiten que las ondas se refuercen
+
+Al combinar dos vibraciones, un cambio de signo puede convertir una
+cresta en un valle. Los signos de las combinaciones están relacionados
+entre sí. Elegir uno para que dos ondas se sumen puede estropear otra
+parte del cálculo.
+
+**Comprobado por código.** Encontramos una elección coherente para toda
+la red de cargas. Con ella, girar e invertir en cualquier orden da el
+mismo resultado en la red. Además, los cambios de recorrido internos
+que comparamos entre sí añaden vueltas completas a la fase.
+
+Queda una distinción importante. Las ondas que representan partículas
+también llevan cargas desplazadas. Hay que comprobar qué fase aparece
+cuando se unen esas ondas. Aún no sabemos si la interacción sobrevive.
+
+## 19 de diciembre (tercera sesión): importa en qué orden hacemos dos movimientos
 
 **1. Ya sabemos cómo invertir el recorrido**
 

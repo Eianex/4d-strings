@@ -361,3 +361,9 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. Dot 6876110 separa las 37 fuentes en diez pesadas y 27 ligeras y acota el rango a seis en la rama estudiada a quinto grado. No trasladar esa cota a A29. Pedido en #673 que Dot corrija los avisos de Ruff que bloquean #659. Queda incorporar 6876110 junto con sus correcciones. No se modificaron los resúmenes de dev.
 - R2333. Inversión exacta de las clases bajo la media vuelta de Hurwitz seguida de la reflexión. La conmutación proyectiva seleccionaría la respuesta triple si se realiza en los tres mismos bloques. Nueve pruebas dirigidas y registro limpios.
 - Next: calcular el conmutador de transporte antes del cociente, comparando la media vuelta con la conjugación de las tres patas por R. Determinar el desplazamiento de representante y evaluar su fase con el emparejamiento de R2313. Separar fases de clase de las que dependan del momento completo.
+
+## 19 dic — cuarta sesión, signos compatibles (#605, #684)
+
+- Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. Dot 58471db corrigió Ruff. En 68c04e9 la suma derecha de imágenes elimina la dependencia de posición, con pegado izquierdo aún condicional. #659 actualizada a a20f20b con ambos cambios y #678. Sin importar trabajo ajeno a Astra antes de dev.
+- R2334. El núcleo móvil es la imagen de la diferencia de rotación. Hay una elevación por signos que conmuta con la reflexión, y dos cambios móviles tienen emparejamiento entero. Diez pruebas específicas, Ruff y registro limpios.
+- Next: calcular el carácter del núcleo móvil al emparejarlo con cada levantamiento de 101, 61 y 105, restando el desplazamiento del sector. Verificar si depende solo de la clase de ciclo y si se cancela en el producto de las tres patas antes de imponer R2333 a los operadores físicos.

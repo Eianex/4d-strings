@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: tasa de corte y franja cinemática mejoradas
+
+El corte en ramas sólo paga 4096 levantamientos de
+las ternas; tres tasas mínimas compatibles dan error
+O(ε(1+log(1/ε))²) sin constante numérica. Escalar n
+por 1/24 amplía la franja del bloque escalar a
+−1/4<Re(s)<5/13 y la zona absoluta a 0<Re(s)<1/25.
+[Tasa de corte](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-TASA-CORTE-G5.md) · [Franja](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-RAYOS-G5.md).
+
+
 ## SU9 estrella: integrar W18 sin extrapolar un corte
 
 Una media local de hasta 16 semigiros en ramas

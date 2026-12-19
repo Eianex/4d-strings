@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, tasa de corte y optimización de rayos
+
+64×64 levantamientos de la base; 17 brechas mínimas
+por terna, cadena máxima de tres. Cota de la cola
+exponencial da ε log², mejora η<1/3. 183 pendientes de
+los 131 053 cortes; λ=1/24 da franja −1/4 a 5/13 y
+región positiva cruda hasta 1/25. Sin valor global.
+[Tasa de corte](OPUS-B46-SU9-ESTRELLA-F19-TASA-CORTE-G5.md) · [Franja](OPUS-B46-SU9-ESTRELLA-F19-RAYOS-G5.md).
+
+
 ## 2026-12-19 UTC · B46 SU9, semigiros en la base W18
 
 Se absorbe la unidad de costura en un nodo por cadena

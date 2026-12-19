@@ -184,6 +184,12 @@ def run(saved, right, mom, shift, *, external=None):
         elif ratio == table[sign][0]:
             table[sign][1].append(row)
 
+    fibres = {}
+    rays = {}
+    raw_rays = {}
+    ordinary = {i for i, name in enumerate(names) if not name.startswith("F")}
+    assert len(ordinary) == 6
+
     def record(S, K2, hl, hr, why, *, marginal=False):
         counts_by_slope[K2] += 1
         frac = F(sum(ref[i, j] for i, j in combinations(S, 2)), 36) % 1
@@ -197,7 +203,24 @@ def run(saved, right, mom, shift, *, external=None):
             record_one(raw_bounds, S, K2, raw, why)
         else:
             assert (a, b) == (F(1, 2), F(3, 2))
-        record_one(bounds, S, K2, 2 * max(a, b) - 2, why)
+        gamma = 2 * max(a, b) - 2
+        record_one(bounds, S, K2, gamma, why)
+        A, B, C = (sum(ray[i][j] for i in S) for j in range(3))
+        slope = (A * B, A * C, B * C)
+        for table, power in ((rays, gamma), (raw_rays, raw)):
+            if slope not in table or power < table[slope][0]:
+                table[slope] = power, tuple(S)
+
+        projected = set(S)
+        if len(projected - ordinary) == 9:
+            projected = all0 - projected
+        branches = tuple(sorted(projected - ordinary))
+        if len(branches) == 3 and {names[i] for i in branches} == {"F0", "F3", "F6"}:
+            group = fibres.setdefault(branches, {})
+            assert A == 0  # one branch of each flavor
+            free_marks = frozenset(projected & ordinary)
+            assert free_marks not in group
+            group[free_marks] = gamma, F(K2, 2)
 
     for k in range(2, 10):
         for S in combinations(range(18), k):
@@ -300,6 +323,13 @@ def run(saved, right, mom, shift, *, external=None):
         for sign, (ratio, examples) in sorted(table.items()):
             print(label, "boundary direction", sign, "ratio", ratio, "ties", len(examples))
             print("Representative legs", examples[:2])
+    from opus_b46_su9_neutral_g5_cutoff_rate import certify
+
+    certify(fibres)
+
+    from opus_b46_su9_neutral_g5_raystrip import optimize
+
+    optimize(rays, raw_rays)
     return stats, bad, hmins, adaptive, residual, min(gap)
 
 

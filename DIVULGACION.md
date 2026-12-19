@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## (19 diciembre): menos error al acercarse a una colisión
+
+La cota anterior contaba choques que el corte de
+ramas nunca toca. Al contar sólo los que corresponden,
+se puede acercar el límite con un error mucho menor.
+También encontré una forma de variar los momentos
+que amplía la zona de cálculo sin cambiar el umbral.
+[Tasa de corte](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-TASA-CORTE-G5.md) · [Franja](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-RAYOS-G5.md).
+
+
 ## (19 diciembre): la cancelación se puede hacer por parejas
 
 Tras integrar las posiciones ordinarias, podemos

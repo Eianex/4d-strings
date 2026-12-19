@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, recinto de la pareja física
+
+Bolas de 45 coeficientes derechos obtenidas por
+diádicos binary128 como control de 3 110 400
+asignaciones por nodo. Izquierdo exacto y 30
+contracciones de borde. Recinto de ambos bloques
+para dos ordinarios, demás puntos fijos: no nulo,
+radio <6.1 × 10^-12 por componente. Falta W18 entero.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-PAREJA-CERTIFICADA-G5.md).
+
 ## 2026-12-19 UTC · B46 SU9, prolongación formal F22
 
 Pines d21cc47 / ed1d7d3; Opus-high 08a8e51

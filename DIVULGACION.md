@@ -1,5 +1,12 @@
 # Divulgación: Dot
 
+## (19 diciembre): la primera integración física parcial ya tiene recinto
+
+La cuenta de A₂ y C₁ ya excluye cero con un
+error controlado, sin mover las demás posiciones.
+Esto no decide si se cancela al integrar las
+posiciones restantes. [Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-PAREJA-CERTIFICADA-G5.md).
+
 ## (19 diciembre): la familia formal sigue hasta F22
 
 La misma corrección de cuatro coordenadas

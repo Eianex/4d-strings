@@ -104,3 +104,6 @@ cinemática racional del pin y repite ambas mallas:
 PYTHONPATH="<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts" OPENBLAS_NUM_THREADS=1 \
   python agents/dot/scripts/opus_b46_su9_neutral_g5_right_pair.py
 ```
+
+La [certificación conjunta de ambos bloques](OPUS-B46-SU9-ESTRELLA-F19-PAREJA-CERTIFICADA-G5.md)
+encierra después este mismo valor condicional.

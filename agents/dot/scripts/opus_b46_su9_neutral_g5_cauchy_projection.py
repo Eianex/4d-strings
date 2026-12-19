@@ -35,7 +35,7 @@ def _smooth(edge, s, d, lam, *, analytic=False):
     return z**d * (rat(1 - 2 * lam) * h.log() - rat(lam) * log).exp()
 
 
-def _period(edge, d, lam):
+def _period(edge, d, lam, *, poly=None):
     a, h, ends = edge
     q = rat(lam)
     const = 6 * (rat(1 - 2 * lam) * h.log()).exp()
@@ -47,7 +47,7 @@ def _period(edge, d, lam):
         logs = sum(((x * Y + y * X).log(analytic=analytic) for x, y in ends), acb(0))
         return (
             const
-            * z**d
+            * (z**d if poly is None else poly(z))
             * (t * (1 - t)) ** int(5 - 6 * lam)
             * D ** int(12 * lam - 2)
             * (-q * logs).exp()
@@ -77,14 +77,14 @@ def _coefficients(values, N):
     return tuple(out)
 
 
-def _jump_constants(edges, d, lam):
+def _jump_constants(edges, d, lam, *, poly=None):
     plus, minus = acb(0), acb(0)
     out = []
     for j in reversed(range(len(edges))):
         phase = _phase(j, lam)
         mu = 1 / phase**2
         out.append(-mu * (minus - mu * plus).conjugate() / acb(0, 2))
-        period = _period(edges[j], d, lam)
+        period = _period(edges[j], d, lam, poly=poly)
         plus -= phase * period
         minus -= period / phase
     return tuple(reversed(out))
@@ -125,7 +125,7 @@ def _deriv_tail(bound, rho, degree):
     ).upper()
 
 
-def project(branch, degrees, N=64, *, coefficients=False):
+def project(branch, degrees, N=64, *, coefficients=False, c_bar_poly=None):
     """Return rigorous jump bounds and induced errors with exact remaining operations.
 
     branch uses exact complex pairs (or acb intervals). Its projection must
@@ -138,7 +138,8 @@ def project(branch, degrees, N=64, *, coefficients=False):
     m, n, p, q = degrees
     edges = tuple(_edge(branch, j) for j in range(11))
     A, C = F(1, 2), F(5, 6)
-    KA, KC = _jump_constants(edges, p, A), _jump_constants(edges, q, C)
+    KA = _jump_constants(edges, p, A)
+    KC = _jump_constants(edges, q, C, poly=c_bar_poly)
     beta = (rat(1 - C).gamma()) ** 2 / rat(2 - 2 * C).gamma()
     scale = arb(0)
     polynomials = []

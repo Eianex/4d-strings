@@ -105,7 +105,7 @@ class Panel:
         return self.center + self.half * x
 
 
-def atlas(edge, Rpoly, p, q, count, K, R0):
+def atlas(edge, Rpoly, p, q, count, K, R0, c_bar_poly=None):
     panels = []
     A0, C0, H0 = acb(0), acb(0), acb(0)
     unit = acb_series([0, 1], prec=K + 2)
@@ -121,7 +121,8 @@ def atlas(edge, Rpoly, p, q, count, K, R0):
             Rz = _horner(Rpoly.coeffs(), z)
             return (
                 z**p * _weight(edge, data, F(1, 2)),
-                z**q * _weight(edge, data, F(5, 6)),
+                (z**q if c_bar_poly is None else _horner(c_bar_poly.coeffs(), z))
+                * _weight(edge, data, F(5, 6)),
                 Rz * _weight(edge, data, F(1, 3)),
             )
 
@@ -322,24 +323,40 @@ def _ta(edges, coeffs, near, i, data, panel, x, rr, totalA, check=False):
 
 
 def certify(
-    branch, degrees, *, count=48, K=60, N=64, nquad=88, rho=F(2), verbose=False, c_poly=None
+    branch,
+    degrees,
+    *,
+    count=48,
+    K=60,
+    N=64,
+    nquad=88,
+    rho=F(2),
+    verbose=False,
+    c_poly=None,
+    c_bar_poly=None,
 ):
+    """Integrate monomials or supplied C numerators (right coefficients unconjugated)."""
     m, n, p, q = degrees
+    cbar = None if c_bar_poly is None else acb_poly(c_bar_poly)
     b = tuple(map(as_ball, branch))
     edges = tuple(_edge(b, j) for j in range(11))
     if c_poly is None:
         cnum = acb_poly([0] * n + [1])
-        coeffs, _, _, projection_error = project(branch, degrees, N, coefficients=True)
+        coeffs, _, _, projection_error = project(
+            branch, degrees, N, coefficients=True, c_bar_poly=cbar
+        )
     else:
         # Bound the C numerator on this straight cut to transport the
         # constant-C projection certificate to a polynomial-C input.
         cnum = acb_poly(c_poly)
-        coeffs, _, _, projection_error = project(branch, (m, 0, p, q), N, coefficients=True)
+        coeffs, _, _, projection_error = project(
+            branch, (m, 0, p, q), N, coefficients=True, c_bar_poly=cbar
+        )
         ar = sum(z.abs_upper() ** 24 for z in b).root(24)
         projection_error *= sum(v.abs_upper() * ar**k for k, v in enumerate(cnum.coeffs()))
     S, R = hermite(b, acb_poly([0] * m + [1]) * cnum)
     R0 = arb(5) / 2
-    atlases = tuple(atlas(edge, R, p, q, count, K, R0) for edge in edges)
+    atlases = tuple(atlas(edge, R, p, q, count, K, R0, cbar) for edge in edges)
     bk = banks(atlases)
     near = _build_context(b, edges, bk, coeffs, m)
     rho = rat(rho)

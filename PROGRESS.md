@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: primera pareja física W18 certificada
+
+**19 diciembre UTC.** Con las demás posiciones
+fijas, se encierra el valor de integrar A₂ y C₁
+con los dos bloques físicos. El recinto complejo
+tiene radio menor de 6.1 × 10⁻¹² por componente
+y no contiene cero. Falta integrar los otros
+ordinarios y las ramas; no es la amplitud W18.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-PAREJA-CERTIFICADA-G5.md).
+
 ## SU9 estrella: prolongación formal F22 en el potencial fijo
 
 **19 diciembre UTC.** Cuatro coordenadas de d12

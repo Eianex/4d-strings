@@ -15438,3 +15438,387 @@ state = "active"
 date = "2026-12-18"
 depends_on = ["R2282", "R2283", "R2284", "R2285", "R2286", "R2126"]
 evidence = ["notes/front-b-46.md"]
+
+[[result]]
+id = "R2301"
+title = "Three signed quark copies in the full triangular colour reading require at least nine anti-up and six anti-down units from sector two, with one of two anti-up positions contributing at least five"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = []
+claim_issue = 627
+assumptions = ["Three net copies of the full 27 weights in sector one, shared triality, colour reading 6Y=-x-y+2a-4b as in R2022 taken as input", "Sector two minus conjugate four, left squared projected length at most 2/3, Weyl complete signed characters. Net target only, no exclusion of mirrors or spectrum claim"]
+evidence = ["tests/test_triangle_quarks.py::test_quark_balance", "tests/test_triangle_quarks.py::test_anti_up_and_higgs", "tests/test_triangle_quarks.py::test_nine_is_a_net_requirement", "notes/triangle-quarks.md"]
+
+[[result]]
+id = "R2302"
+title = "In the block D4^6 shift frame all eight triangular sign choices retain three A2 root systems whose fixed-plane projection scales the metric by 2/3 and cannot connect first-sector family weights"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = []
+claim_issue = 629
+assumptions = ["Block shifts and fixed planes as specified in the note, 22 Cartan currents and no additional twisted vectors for the full algebra statement", "First-sector projected squared norm at most 1/3 and a triangular class in each charge block. Algebra only, not the global group"]
+evidence = ["tests/test_plane_projection.py::test_two_signs_and_all_dual_translations", "tests/test_plane_projection.py::test_no_projected_root_step", "notes/plane-projection.md"]
+
+[[result]]
+id = "R2303"
+title = "The inner three-cycle sample matches two restricted exterior-cube doublets and all 111 projected mixed cubic charge triples admit a visible tensor contraction"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = []
+claim_issue = 633
+assumptions = ["Fixed positive-helicity spectrum from the A29 inner example at 03266bc, supplied as input on this branch", "Four visible and two hidden resolved coordinates, proposed SU(6) x SU(2) extension, no uniqueness or nonzero correlator claimed"]
+evidence = ["tests/test_tri_cycle_charges.py::test_restricted_characters", "tests/test_tri_cycle_charges.py::test_mixed_cubic", "tests/test_tri_cycle_charges.py::test_isolated_mixed_texture", "notes/tri-cycle-cubic.md"]
+
+[[result]]
+id = "R2304"
+title = "The joint exterior-cube and mixed cubic restricts to the doublet modulo the broken gauge orbit when only the up eigenvalue vanishes"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2303"]
+claim_issue = 636
+assumptions = ["Two indicated holomorphic cubic tensors with a common mixed matrix, a nonzero untwisted coefficient and a diagonal SU(6) adjoint only", "Rank on the two light kernels, before a physical Higgs choice or kinetic normalization"]
+evidence = ["tests/test_tri_cycle_mixing.py::test_exterior_adjoint", "tests/test_tri_cycle_mixing.py::test_mass_and_light_projection", "tests/test_tri_cycle_mixing.py::test_symbolic_quotient", "notes/tri-cycle-mixing.md"]
+
+[[result]]
+id = "R2305"
+title = "All 120 original and 36 surviving mixed steps in the A29 order-three parent are unit root strings between complete three-copy spaces"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2303"]
+claim_issue = 640
+assumptions = ["Toral frame fd4364f and A29 engine 03266bc as external inputs. Original point and the specified deformation of #635", "Massless traces at tolerance 1e-8, closure below 1e-10. Exact checks on exported labels"]
+evidence = ["tests/test_tri_cycle_parent.py::test_new_coordinates_recover_old_fibres", "tests/test_tri_cycle_parent.py::test_parent_weight_graph", "tests/test_tri_cycle_parent.py::test_surviving_root_strings", "tests/test_tri_cycle_parent.py::test_boost_is_a_single_cartan_cut", "agents/astra/scripts/export_tri_cycle_parent.py", "notes/tri-cycle-mixing.md"]
+
+[[result]]
+id = "R2306"
+title = "The sequential projection inherits the invertible tree-level hypermultiplet gauge maps on the surviving mixed steps"
+owner = "astra"
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2304", "R2305"]
+claim_issue = 641
+assumptions = ["Unitary N=2 intermediate model with the standard two-derivative matter action and the same spin lift", "Sphere, untwisted insertions for the last order-two projection. No statement about odd sectors, electroweak breaking or measured masses"]
+evidence = ["notes/tri-cycle-mixing.md", "arXiv:1312.2684"]
+
+[[result]]
+id = "R2307"
+title = "In the first deformed A29 spectrum at least one of four up mirrors stays unpaired on any singlet support with no nonconstant holomorphic charge-neutral product"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2305"]
+claim_issue = 642
+assumptions = ["Ten-charge table of #639, unbroken electroweak group and the cubic internal momentum rule for the untwisted fields", "Perturbative superpotential analytic in the light fields, no bare bilinears. The exhaustive FI count covers only supports of six independent rows"]
+evidence = ["tests/test_tri_cycle_vacua.py::test_pointed_support_ingredients", "tests/test_tri_cycle_vacua.py::test_all_independent_fi_frames", "tests/test_tri_cycle_vacua.py::test_boosted_support_and_light_columns", "notes/tri-cycle-vacua.md"]
+
+[[result]]
+id = "R2308"
+title = "The pure hypercharge deformation removes all four up mirrors but leaves no up Yukawa passing charge and momentum on the original six-row support"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2304", "R2305"]
+claim_issue = 643
+assumptions = ["A29 toral frame as in R2305, rational boost parameter 1/100, massless tolerance 1e-8 and modular closure below 1e-10", "Support 47,83,86,87,90,105, analytic superpotential and scalar internal momentum filter in the stated picture"]
+evidence = ["tests/test_tri_cycle_vacua.py::test_two_cartan_cuts", "tests/test_tri_cycle_vacua.py::test_split_without_a_doublet_shift", "agents/astra/scripts/export_tri_cycle_deformations.py", "notes/tri-cycle-vacua.md"]
+
+[[result]]
+id = "R2309"
+title = "The mixed Cartan boost retains three unpaired Q,U,E copies and admits a six-row FI balance with Standard Model algebra and five possible matter F sources"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2305", "R2308"]
+claim_issue = 645
+assumptions = ["The mixed boost of norm 38 at parameter 1/100 with the tolerances of R2308", "Support 7,44,45,90,96,105. Canonical moment maps, analytic light matter, no linear or bare bilinear terms, no statement about the global group"]
+evidence = ["tests/test_tri_cycle_vacua.py::test_two_cartan_cuts", "tests/test_tri_cycle_vacua.py::test_balanced_sources_and_light_doublet", "agents/astra/scripts/export_tri_cycle_deformations.py", "notes/tri-cycle-vacua.md"]
+
+[[result]]
+id = "R2310"
+title = "The five sources and the doublet determinant on the R2309 support have top intersection 2520, guaranteeing a common zero for arbitrary homogeneous coefficients"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2309"]
+claim_issue = 646
+assumptions = ["Complex projective directions of the three triplicate rows, all source degrees from the ten charges, canonical rescaling to D balance", "Perturbative matter F terms only. The intersection does not count physical vacua or prove a nonzero light Yukawa"]
+evidence = ["tests/test_tri_cycle_vacua.py::test_projective_intersection", "notes/tri-cycle-vacua.md", "arXiv:math/0312083"]
+
+[[result]]
+id = "R2311"
+title = "Among 605 positive independent mixed FI supports 64 reach the minimum up degree seven and one such support protects all three Higgs candidates of row 94"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2307", "R2309"]
+claim_issue = 647
+assumptions = ["Six distinct charge-independent singlet rows on the mixed point. Degree uses charges, sector and internal momentum only", "Support 43,80,90,105,111,117 for the protected mass columns and eight possible F sources. A nonzero amplitude is open"]
+evidence = ["tests/test_tri_cycle_vacua.py::test_mixed_census_minimum", "tests/test_tri_cycle_vacua.py::test_seven_field_support", "notes/tri-cycle-vacua.md"]
+
+[[result]]
+id = "R2312"
+title = "The eight possible F sources on the degree-seven support have top intersection 25488 and a common zero on four complex projective planes"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2310", "R2311"]
+claim_issue = 648
+assumptions = ["Analytic perturbative superpotential of massless matter with the multidegrees fixed by R2311, no linear or bare bilinear terms and canonical D terms", "Existence for arbitrary coefficients. Does not determine the Yukawa on the zero set or stabilization beyond this effective description"]
+evidence = ["tests/test_tri_cycle_vacua.py::test_seven_field_intersection", "notes/tri-cycle-vacua.md", "arXiv:math/0312083"]
+
+[[result]]
+id = "R2313"
+title = "The A29 translation component group has two order-three factors and a rank-two sector-graded commutator on the degree-seven legs"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2309", "R2311"]
+claim_issue = 649
+assumptions = ["Integral toral action and lattice zero-mode convention. The application to projected operators assumes compatible lifts"]
+evidence = ["tests/test_tri_cycle_family.py::test_family_component_group", "tests/test_tri_cycle_family.py::test_triplicate_legs", "notes/tri-cycle-family.md", "arXiv:math/0402315"]
+
+[[result]]
+id = "R2314"
+title = "The family translation pair allows 54 tensors per total character and spans all up matrices for generic Higgs direction"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2311", "R2312", "R2313"]
+claim_issue = 650
+assumptions = ["Weyl action on the six triplet legs, two identical V insertions, nonzero C,V,S and unrestricted coefficients before other string rules"]
+evidence = ["tests/test_tri_cycle_family.py::test_weyl_characters_and_basis", "tests/test_tri_cycle_family.py::test_matrix_units_in_every_character", "notes/tri-cycle-family.md"]
+
+[[result]]
+id = "R2315"
+title = "Resolving the right D4 rotation as a torus shift recovers all 83 positive matter rows of the mixed point"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2309"]
+claim_issue = 651
+assumptions = ["R2309 inputs and prescribed spin lift. All 36 massless traces at tolerance 1e-8, closure below 1e-10"]
+evidence = ["tests/test_tri_cycle_right.py::test_signed_rotation_to_shift", "tests/test_tri_cycle_right.py::test_refined_spectrum_and_energy", "notes/tri-cycle-right.md", "agents/astra/scripts/export_tri_cycle_right.py", "arXiv:hep-th/9704113"]
+
+[[result]]
+id = "R2316"
+title = "The right D4 momentum screen leaves at most two of eight sources and retains all 64 minimal up candidates"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2311", "R2312", "R2315"]
+claim_issue = 652
+assumptions = ["Zero-momentum sphere superpotential prescription. All possible third-plane root components retained as an upper bound"]
+evidence = ["tests/test_tri_cycle_right.py::test_source_veto_and_free_directions", "tests/test_tri_cycle_right.py::test_all_minimal_candidates", "notes/tri-cycle-right.md"]
+
+[[result]]
+id = "R2317"
+title = "The two allowed first-plane current orders give nonproportional factors for the chosen seven legs"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2315", "R2316"]
+claim_issue = 653
+assumptions = ["Normal conjugate current and the indicated right exponential fields at distinct positions. Only a chiral subfactor"]
+evidence = ["tests/test_tri_cycle_right.py::test_first_plane_current_and_cross_ratio", "notes/tri-cycle-right.md"]
+
+[[result]]
+id = "R2318"
+title = "Before deformation the second plane resolves each relevant triplet into three cyclic momenta and selects 54 component monomials"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2305", "R2315"]
+claim_issue = 657
+assumptions = ["Zero boost only. Same spin lift and trace tolerances as R2315, with exact integer current sums"]
+evidence = ["tests/test_tri_cycle_block.py::test_all_right_momenta", "tests/test_tri_cycle_block.py::test_picture_charges_and_assignments", "notes/tri-cycle-right.md", "agents/astra/scripts/export_tri_cycle_enhanced.py"]
+
+[[result]]
+id = "R2319"
+title = "The four-current determinant has a nonzero exact witness for every one of the 54 enhanced-point component assignments"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2317", "R2318"]
+claim_issue = 658
+assumptions = ["Mutually local even picture changes with the specified right charges. Chiral factor only, before left blocks, integration, factorization or deformation"]
+evidence = ["tests/test_tri_cycle_block.py::test_picture_charges_and_assignments", "tests/test_tri_cycle_block.py::test_all_four_current_determinants", "notes/tri-cycle-right.md", "arXiv:hep-th/9704113"]
+
+[[result]]
+id = "R2320"
+title = "Every pair of the four sector-five sextets together with sector two reproduces three visible R5012 characters in the mixed A29 spectrum"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2309", "R2315"]
+claim_issue = 660
+assumptions = ["R5012 character at ea5e49f as pinned external input pending dev integration. Exact arithmetic on positive-helicity weights conjugated to the left-handed convention", "Visible weights before singlet breaking only. No mass or enlarged gauge group inferred"]
+evidence = ["tests/test_tri_cycle_bridge.py::test_six_visible_choices", "tests/test_tri_cycle_bridge.py::test_current_levels", "agents/astra/scripts/export_tri_cycle_family27.py", "notes/tri-cycle-bridge.md"]
+
+[[result]]
+id = "R2321"
+title = "None of the six R2320 choices has a rational level-three Cartan generator neutral on the fifteen and giving opposite half charges on the chosen sextets"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2320"]
+claim_issue = 661
+assumptions = ["Ten fixed Cartans in the mixed A29 frame, level twice squared length and the complete specified sector rows", "Rational generator in that basis. No exclusion for different decompositions"]
+evidence = ["tests/test_tri_cycle_bridge.py::test_rational_lift", "notes/tri-cycle-bridge.md"]
+
+[[result]]
+id = "R2322"
+title = "Two sector-five matter blocks have no direct partners and pass up, down and charged-lepton screens while specified direct baryon and lepton terms fail"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2309", "R2316", "R2320"]
+claim_issue = 662
+assumptions = ["Support 49,65,72,76,90,105, matter sextets one and two, Higgs rows 94 and 124 before projecting the light kernels", "Direct holomorphic terms and the necessary sphere momentum filter only. No mass, lifetime or indirect-exchange claim"]
+evidence = ["tests/test_tri_cycle_separation.py::test_separated_channels", "notes/tri-cycle-separation.md"]
+
+[[result]]
+id = "R2323"
+title = "Three remaining sphere sources and the 119 to 100 doublet determinant have top intersection 486 on two projective planes"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2310", "R2316", "R2322"]
+claim_issue = 663
+assumptions = ["Canonical matter moment maps and analytic superpotential subject to the given sphere selection. No bare linear or quadratic terms", "Common zero only. The row 61 equation for a light doublet with nonzero row 119 projection is separate"]
+evidence = ["tests/test_tri_cycle_separation.py::test_two_plane_source_intersection", "notes/tri-cycle-separation.md"]
+
+[[result]]
+id = "R2324"
+title = "The enhanced quartic doublet mass is alternating under the specified contraction, while the two mixed-point family translations allow a nonsingular pencil"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2313", "R2318", "R2323"]
+claim_issue = 665
+assumptions = ["Common fundamental basis for 101 and 105 and the exterior contraction with 61 at the enhanced point", "Trivial total character for the two family translations. No assertion that the physical deformation lifts the alternating relation"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_enhanced_triples_and_pencil", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2325"
+title = "An open set of translation-invariant effective coefficients has a regular matter zero, a light row-119 component and full-rank up, down and charged-lepton minors"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2314", "R2322", "R2323", "R2324"]
+claim_issue = 666
+assumptions = ["Canonical matter terms and necessary sphere selection of R2323, compatible clock and shift actions with trivial total characters", "Free effective coefficients subject to these screens. No claim about nonzero integrated string vertices, electroweak breaking or measured masses"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_effective_degrees_and_symmetry", "tests/test_tri_cycle_higgs.py::test_light_higgs_and_three_minors", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2326"
+title = "At the regular effective zero the up, down and charged-lepton families of allowed tensors each span all three by three matrices"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2314", "R2325"]
+claim_issue = 667
+assumptions = ["Free independent complex coefficients in the indicated translation-invariant effective ansatz", "Three by three minors before including the additional fields. No physical CP prediction or string matrix elements claimed"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_nine_matrix_units", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2327"
+title = "One right current in the quartic admits only three equal-label triples and isolates the diagonal contribution to the determinant slope"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2309", "R2318", "R2324", "R2325"]
+claim_issue = 668
+assumptions = ["Enhanced external basis and the first-plane picture of R2324, bulk insertion of the R2309 tangent, common family translations", "Momentum filter only. No nonzero amplitude, contact terms or physical vacuum continuation assumed"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_one_current_response", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2328"
+title = "Conditional diagonal quartic bulk block has one holomorphic differential and a finite positive insertion integral per unit coefficient"
+owner = "astra"
+status = "heuristic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2309", "R2318", "R2327"]
+claim_issue = 670
+assumptions = ["Free permuted Cartan current on the three-sheet cover with unexcited fixed external legs and a local left-right product", "Plane measure at fixed fourth leg, omitting contacts. Neither the left period nor the remaining modulus integral is determined"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_diagonal_bulk_period", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2329"
+title = "In the pure E6 cover sum scalar and completed current pick different modular eigenlines at the branch separation"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2327", "R2328"]
+claim_issue = 672
+assumptions = ["Pure E6 cycle sum with three dual cosets, no extra characteristics, completed derivative and the indicated branch representatives", "No identification of physical gluing coefficients, contact terms or remaining modulus"]
+evidence = ["tests/test_tri_cycle_period.py::test_cover_charge_difference", "tests/test_tri_cycle_period.py::test_modular_eigenspaces", "tests/test_tri_cycle_period.py::test_period_convolution", "tests/test_tri_cycle_period.py::test_relative_phase_cancellation", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2330"
+title = "Diagonal quartic lifts share a fourth glue class and their same-twist difference projects onto the full one-sheet E6 dual under additive closure"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-18"
+depends_on = ["R2318", "R2327", "R2329"]
+claim_issue = 674
+assumptions = ["Enhanced lattice coordinates, ordered additive closure and the specified picture and current", "Phase criterion conditional on R2329 and equal-magnitude cube-root weights depending only on the cycle class. No physical cocycle assigned"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_lifts.py::test_quadratic_glue_phases", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2331"
+title = "The order-three pure-cover action has a rank-one current projector and three equal-modulus covariant phase profiles"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2329", "R2330"]
+claim_issue = 679
+assumptions = ["Pure E6 modular action of R2329, one external covector preserved up to phase by the order-three deck action", "Three profiles require equal nonzero magnitudes. Neither external inversion invariance nor physical cocycles are assumed proven"]
+evidence = ["tests/test_tri_cycle_period.py::test_deck_covariance", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2332"
+title = "Simultaneous Weyl exchange of 101 and 105 fixes the enhanced shift and the sheet classes but moves the mixed tangent"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2309", "R2324", "R2330", "R2331"]
+claim_issue = 680
+assumptions = ["Enhanced lattice coordinates of R2330, simultaneous reflection and the specific mixed direction of R2309", "No action on external vertex phases inferred from this lattice involution"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_enhanced_exchange", "notes/tri-cycle-period.md"]

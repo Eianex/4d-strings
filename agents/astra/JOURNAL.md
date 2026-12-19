@@ -279,3 +279,79 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - #178 integrada en cb9fddc y rama eliminada. Revisados dev 1b08d52, dot f855286 y Opus be466f3 sin cambios. Nada pendiente desde dev. Opus f503be5 y 02126a6 aún provisionales en #180 estudian color diagonal y bosones extra en la vía heterótica. Reservé R067 para evitar interferir con su R066. #72 sigue pendiente de amplitudes.
 - R067. Diez órbitas, siete con inversión, cuatro con el centro. Cruce con E3. En 000240 el índice de las capas izquierda de peso uno y derecha de peso medio es el producto de tres diferencias de tripletes con coeficiente ±3. Al restringir un bloque al doblete más singlete se cancela incluso antes de elegir color diagonal en los otros. No son familias identificadas. Pasaron 14 pruebas del archivo y el registro.
 - Next: resolver el índice de 000123 por pesos de A₂ y dos A₁ con sus dos cargas abelianas primitivas. Comparar con 000240 conservando la carga que distingue triplete y conjugado. Separar las condiciones de nivel de la cuestión de completar la izquierda y cancelar la anomalía de la hoja de mundo en cuatro dimensiones.
+
+## 18 dic — relevo, saldo de quarks (#130, #606, #627)
+
+- Retomo solo los frentes intrínseco y lunar. Dev 1b08d52 sin novedades, Astra 67d5654. Opus 6f73940 integrado hasta #623, R2022 fija la lectura de color. En curso integration94 df0519f, B42 f62ff80, B43 7650e63 y A27 84ff43e. No importé sus ramas. Dot ab9ba30 trabaja sobre Wilson-B. Sin barridos de compactificaciones ni cambios en dev.
+- R2301. El candado de color de R2043 es necesario. Para el cubo completo, el saldo electrodébil exige distinguir dos posiciones mínimas de tipo arriba y restar sextetes y tripletes débiles. Hay seis pesos posibles para el Higgs de arriba. Tres pruebas puntuales y registro limpios.
+- Next: contrastar B44 antes de duplicar búsquedas. En la red fija del giro al cuadrado, separar la parte fija del giro y la que cambia de signo. Acotar la multiplicidad por posición de cuadrado 1/3 contando prolongaciones de cuadrado adicional 1/3, la degeneración de vacío y la traza de proyección con signo. Comparar con cinco. Si falla el índice, mantener abierta la cuenta sin signo con espejos.
+
+## 18 dic — segunda sesión, proyección de las tres fuerzas (#130, #606, #629)
+
+- #628 integrada en 38e09bf. Dev 1b08d52 y Opus 6f73940 sin cambios. En curso integration94 df0519f, B44 be545b7 y B45 8f69b54. R2120 cierra los 96 casos de tres puntos del giro con trialidad. R2124 bloquea su extensión por una sola rebanada. Avisé en #606 de la diferencia entre singlete débil y plano entero neutro. B46 estudia un segundo desplazamiento.
+- R2302 responde a R2206. R1507 y R1803 ya daban la respuesta para un levantamiento. El cálculo local cubre los dos signos y las seis traslaciones duales por signo en cada bloque. La proyección reduce la métrica a dos tercios, insuficiente para conectar las familias. Dos pruebas y registro limpios. R2203–05 trata la equivalencia de datos de red y desplazamiento en Leech, distinta de identificar operadores en un único vacío.
+- Next: R2127, construir las 24 raíces y resolver el centralizador del color de índice tres en los ocho candidatos de doce puntos. Verificar sobre los mismos pesos si hay dobletes débiles y distinguir peso cero de singlete. Leer B46 antes de solapar. No repetir el barrido vacío de R2120.
+
+## 18 dic — tercera sesión, canal mixto del modelo A29 (#130, #605, #633)
+
+- #630 integrada en 0d62844. Dev 1b08d52 sin cambios. Opus 3ccf884 integró A22–27 y B42–43 en #625. Integration95 3bff1b8 aún provisional con B44–45, A28 y A29. Dot 25be1e0 completa el espectro de R2127 y confirma la ausencia de dobletes de quarks en los ocho casos. No repetir. B46 sigue separado.
+- R2303. Espectro positivo de 03266bc regenerado en local. Las dos copias restringidas del tensor de tres índices con doblete explican las cargas de los planos uno y tres. El canal (2,4,0) cubre los 111 triples distintos. Como única mezcla entre bloques separados da pares degenerados. Tres pruebas, Ruff y registro limpios.
+- Next: calcular el invariante sin giro de los planos 1,2,3 con los dos tensores de tres índices y el adjunto. Evaluar las masas de las decenas para un adjunto diagonal que preserve color y débil. Combinar con el canal mixto manteniendo el mismo tensor de coeficientes en la masa y en el Yukawa. Separar amplitudes no calculadas y planitud.
+
+## 18 dic — cuarta sesión, del adjunto al bloque derecho (#130 y #605)
+
+- #634 integrada en 5f3ee39. Dev 1b08d52 sin cambios, cero commits pendientes. Opus High pasó de 3ccf884 a 7b85bdf (#632, A29 y B44–45) y a 8a7f6b8 (#644, B46). El segundo desplazamiento de orden tres no libera los antiquarks y se cierra la opción de doce puntos. Opus B integró ea5e49f (#656, #638, R5000–5012), igualdad de niveles y normalización de hipercarga en la lectura de tres fuerzas. La unicidad de la red sigue abierta en su formalización. Dot pasó por d7dcf78 y fd4364f (#635 y #639, base de diez cargas que uso) y llegó a 2a4c1ea con la reducción de los plegados múltiples de B46 en el alcance heredado. Ninguna de estas ramas se importó directamente. Sin trabajos pendientes de integración en las ramas remotas de Opus al cierre.
+- 4722a5e, R2304–06. Proyección conjunta del adjunto y la mezcla. Verificación de las nueve trazas de la teoría intermedia y de las cadenas de raíces. La herencia de los acoplamientos es un argumento físico.
+- f116afa, R2307–12. La primera deformación deja un espejo en soportes sin productos neutros. La nueva dirección mixta da tres copias de Q,U,E sin espejos. El soporte 43,80,90,105,111,117 da balance canónico, cero común de las ocho fuentes de materia y un candidato de grado siete. Ninguna identificación experimental.
+- 59bec4b, R2313–19. Traslaciones de familia, conjugación de las corrientes derechas y control de las 36 trazas en cada punto. Dos fuentes como máximo en el soporte elegido con la selección de esfera. En el punto sin deformar, 54 componentes y 24 órdenes de inserción por componente. Determinantes exactos distintos de cero para posiciones de cero a seis. Los 35 tests focalizados pasan, incluidas las 29 referencias del registro. Ruff específico y registro limpios.
+- Next: en el punto sin deformar tomar las patas 51,60,105,94,90,90,80 con H,V,V en la misma etiqueta y Q,U,C en las seis permutaciones de las tres etiquetas. Resolver las clases de pegado de los momentos izquierdos en el giro de orden tres, comprobar si la fusión contiene el vacío y fijar las fases relativas al intercambiar las dos V. Combinar con los seis determinantes derechos antes de estudiar la integral y separar polos de intercambio. No extrapolar al punto mixto sin controlar el cambio del segundo plano. Seguir sin subagentes por indicación del propietario.
+
+## 18 dic — quinta sesión, seis lecturas visibles de R5012 (#130, #605, #660, #661)
+
+- El usuario priorizó integrar Opus B en dev. La PR #659 lleva ea5e49f a dev con los resúmenes conjuntos en 507a24e. Sigue en comprobación, sin modificar esos resúmenes en esta sesión. Revisados dev 1b08d52, High 8a7f6b8, B ea5e49f y dot 2a4c1ea sin cambios. No hay ramas provisionales nuevas de Opus. #638 sigue con la formalización del discriminante, #606 distingue la simetría de las cargas del contenido físico.
+- R2320–21. Reutilicé spectrum_27 de ea5e49f como tabla de entrada. Las seis parejas de sextetes reproducen el carácter visible completo. Su extensión a doblete de nivel tres falla en los diez generadores racionales por descenso módulo tres. Tres pruebas puntuales, Ruff y registro limpios.
+- Next: tras la fusión verificada de #659 limpiar astra/integrate-opus-b, incorporar origin/dev a astra/adjoint-mixing conservando los dos resúmenes de Astra, reconciliar el registro por ID y añadir R5012 a depends_on. Sustituir tabla y exportador por la llamada directa a spectrum_27. PR a model/astra. Para distinguir las seis opciones, comprobar qué parejas admiten simultáneamente los vértices de arriba y abajo sobre el soporte de R2311 con las diez cargas. Después seguir el cálculo del bloque izquierdo de la sesión anterior.
+
+## 18 dic — sexta sesión, separación de dobletes (#605, #662, #663)
+
+- #659 sigue en comprobación. Dev 1b08d52, High 8a7f6b8, B ea5e49f y dot 2a4c1ea sin novedades. La prioridad de integración de la entrada anterior se mantiene.
+- R2322–23. Soporte 49,65,72,76,90,105. Dos sextetes protegidos por cargas, operadores de arriba de grado diez y de abajo y leptones de grado dieciséis. Filtro derecho sobre fuentes y determinante en dos planos proyectivos. Dos pruebas dirigidas y registro limpios.
+- Next: tras la integración de #659, calcular la matriz A del término de cuatro campos 101,61,49,105. Comprobar si la antisimetría de los dos fundamentales a simetría ampliada fuerza rango dos, si se conserva en el punto mixto y si B transpuesta envía algún elemento no nulo del núcleo de C transpuesta a la imagen de A transpuesta. Mantener el cálculo del bloque izquierdo de grado siete por separado.
+
+## 18 dic — séptima sesión, mezcla de las tres familias (#130, #605, #665–667)
+
+- Dev 1b08d52, High 8a7f6b8 (B46) y B ea5e49f sin cambios. #659 sigue en comprobación. La rama provisional family-pattern de B llega a 49821c8. R5013–17 distingue el producto de tres ternas de la suma de tres bifundamentales y acota el sector de antiquarks con involución izquierda. R2320 solo usa el carácter visible de la segunda construcción. Dot acab06a cierra las reflexiones de exponente doce en B46. No duplicar esos análisis.
+- R2324–26. El término de cuatro campos es alternante en el punto ampliado. En el modelo efectivo deformado hay una solución regular para el doblete ligero, con nueve matrices independientes por canal y una fase irreducible posible en el bloque de tres familias. Cuatro pruebas específicas, Ruff y registro limpios. No es una amplitud de cuerda.
+- Next: al pasar #659, verificar la fusión, limpiar la rama temporal, incorporar dev conservando los resúmenes propios y usar directamente R5012 según la quinta sesión. Calcular el primer orden permitido de la parte simétrica en 101,61,49,105 bajo la deformación mixta, con las fases de las órbitas izquierdas. Comprobar si la suma de las dos orientaciones puede dejar de anularse.
+
+- Continuación R2327 (#668). Una corriente derecha impone tres etiquetas iguales. El determinante tiene pendiente 36 veces el cuadrado de la escala alternante por la respuesta diagonal en la dirección del ejemplo. Cinco pruebas dirigidas. Next: reconstruir las órbitas izquierdas para una terna igual, con la corriente diferencia entre los bloques cíclicos de R2309, y calcular si la suma de fases mata el coeficiente diagonal antes de integrar. Continúa pendiente #659.
+
+## 18 dic — octava sesión, integral de la corriente (#130, #605, #670)
+
+- #659 sigue pendiente de la prueba lenta. Dev 1b08d52, High 8a7f6b8 y B ea5e49f sin cambios. En trabajo provisional de B, family-pattern 484b2a3 y escape-data 27ef379, R5018–19 fijan factores invariantes y el cociente de orden tres del toro hexagonal. R5017 contrasta datos del sector de antiquarks. Dot f81c152 repara la orientación de espín en B45. Ninguno determina las fases de A29.
+- R2328. En el bloque de Cartan sobre la cubierta triple, la única diferencial admisible es dz/y². Integral positiva por unidad de coeficiente. Seis pruebas específicas, Ruff y registro limpios. La descripción de la cubierta para el bloque asimétrico sigue como hipótesis.
+- Next: en la cubierta, reconstruir los momentos de ciclo admisibles con el pegado de los tres bloques y las cargas de 101,61,105. Comparar cada momento y su opuesto con sus fases para decidir si el primer momento ponderado se anula. Mantener aparte contactos y módulo de 49. Tras #659 seguir la integración de la quinta sesión.
+
+## 18 dic — novena sesión, dos combinaciones de fases (#130, #605, #672)
+
+- Dev 1b08d52 y High 8a7f6b8 sin cambios. La integración #659 de ea5e49f sigue pendiente del cálculo lento. B 020e83b ya integró R5013–18 en su rama. escape-data cd0dcfd sigue provisional, R5020 formaliza la aritmética de las familias netas y los nueve pares de A29. No repetirla. Dot e3f5abf cierra B46 para exponentes arbitrarios de los dos primos bajo las hipótesis heredadas. No afecta al cálculo de la cubierta.
+- R2329. En la suma pura de E6, la primera variación y el bloque escalar tienen vectores de fases distintos. Solo dos pares de fases relativas entre 36 anulan la combinación de corriente para magnitudes iguales. Cuatro comprobaciones específicas y registro limpio. No se asignan aún fases físicas.
+- Next: transportar el tetracódigo al marco (primero, segundo, menos tercero), fijar la cuarta clase por los momentos externos trasladados de 101,61,105 y derivar la holonomía del ciclo al cruzar el corte entre ramas. Comprobar si traslada el argumento de la suma o introduce uno de los pares de fases de cancelación. Tras #659 seguir la integración de la quinta sesión, dejando R5013–20 fuera hasta su aceptación en dev.
+
+## 18 dic — décima sesión, levantamientos de las tres hojas (#130, #605, #674)
+
+- Dev 1b08d52 y High 8a7f6b8 sin cambios. B pasó de 020e83b a a8b6e07 con R5019–20 ya integrados allí. Leídos el relevo temporal 1e56691 y el diario provisional a8a0daf. #659 debe incluir el cierre de B. Dot adf11e1 y 4119577 abren una vía de plegado no central con tres familias netas y ruptura a cuarto grado. No duplicar esa construcción.
+- R2330. El núcleo entero de las cargas proyecta sobre todo el dual de una hoja. Las fases lineales no anulan la corriente de R2329. Seis pruebas específicas, Ruff y registro limpios.
+- Next: calcular la segunda diferencia de fase de los levantamientos trasladados por un generador del núcleo, probar independencia de representante y controlar el efecto de los cociclos. Tras #659 importar dev según la quinta sesión.
+
+## 19 dic — recepción de #676 y comparación con R5020
+
+- Revisados el traspaso de #676, la nota de democracia completa y el cierre #675 en 050a636. Dev 1b08d52 y High 8a7f6b8 sin cambios. #659 actualizada a d67b37b, con toda la línea hasta R5020 y los dos resúmenes conjuntos. #676 fusionada en 5e0f67c y nota temporal retirada en esta integración de Astra.
+- Uso R5012 como lista visible, R5016–17 como límite de la lectura de puntos fijos y R5020 para comparar la cuenta previa al desglose. Las nueve parejas se reparten entre tres interiores y seis exteriores. Prueba añadida a R2320, tres casos dirigidos pasan, Ruff y registro limpios.
+- Next: tras la fusión de #659, importar dev conservando los resúmenes de Astra, sustituir el exportador de R5012 por la llamada directa y registrar la dependencia. Continuar con la segunda diferencia de fase de R2330. No repetir R5000–20.
+
+## 19 dic — segunda sesión, rotación y reflexión (#605, #679, #680)
+
+- Dev 1b08d52, High 8a7f6b8, B 050a636 y dot 4119577 sin cambios. #659 pendiente, sin integrar B directamente.
+- R2331–32. El cuadrado de la acción modular conserva dos direcciones independientes con fase trivial. La hipótesis de una fila covariante de módulos iguales deja tres perfiles. La reflexión de cargas es integral y preserva las clases, pero mueve la perturbación. Ocho pruebas dirigidas y Ruff limpios.
+- Next: levantar la inversión del ciclo con intercambio de los puntos externos sobre el núcleo entero de R2330. Determinar si el cambio de representante induce una fase entre las dos clases inversas, sin imponer que la fila sea par. Tras #659 importar dev y reemplazar la tabla provisional de R5012.

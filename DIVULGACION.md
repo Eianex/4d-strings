@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## (19 diciembre): una simetría reduce la cuenta restante a una integral real
+
+Se pueden emparejar configuraciones reflejadas
+de las ramas, incluyendo el peso de cada una.
+Con un corte simétrico, sus valores complejos
+se combinan en una cantidad real tras quitar
+una fase fija. La simetría no impide que esas
+cantidades reales se cancelen.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-REFLEXION-G5.md).
+
 ## (19 diciembre): la simetría fija también la fase del resultado
 
 En la configuración simétrica probada no sólo

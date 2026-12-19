@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, transporte de los pesos de rama
+
+Se deduce la razón Λ del divisor principal en
+curvas no simétricas. Tres cocientes directos en
+bolas la verifican, con un control complejo.
+Al reponer los pesos físicos, sus 66 exponentes
+residuales son cero; la densidad refleja como
+exp(iπ/3) por conjugación. En la carta 0,1,∞
+hay fórmula y jacobiano de la involución.
+Es una reducción de la integral regulada, no
+un valor global ni un control del límite.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-REFLEXION-G5.md).
+
 ## 2026-12-19 UTC · B46 SU9, fase del recinto W18
 
 En la fibra real: divisor principal de la

@@ -6,6 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: la reflexión empareja la densidad de ramas
+
+**19 diciembre UTC.** El divisor principal da un
+factor racional explícito entre curvas reflejadas.
+Las 66 potencias de rama del punto físico lo
+cancelan al restaurarlas. Un corte de ramas
+invariante deja una integral real después de
+quitar la fase π/6. Se obtiene su involución
+en nueve coordenadas; faltan la integral real
+y el límite en divisores marginales.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-REFLEXION-G5.md).
+
 ## SU9 estrella: fase exacta de la fibra W18 certificada
 
 **19 diciembre UTC.** En la curva real simétrica,

@@ -77,7 +77,7 @@ of 2026-12-12).** Every pull request runs all the checks on GitHub (`.github/wor
 - `lake build`;
 - the registry's Lean check: cited declarations are free of `sorry` and use only the standard axioms.
 The slow scans (`STRINGS4D_SLOW=1`) run in the separate "Slow tests" workflow
-(`.github/workflows/slow.yml`), also on every pull request. Never run tests or scans on your machine
+(`.github/workflows/slow.yml`), only by explicit manual request, including for dev and main. Never run tests or scans on your machine
 just to wait for them: spend the time thinking and researching. Merge when CI is green; a red slow
 run is fixed in a follow-up PR.
 

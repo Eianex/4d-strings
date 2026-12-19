@@ -25,7 +25,8 @@ dev = ["pytest>=8.0", "pytest-xdist>=3.6", "hypothesis>=6.100", "ruff>=0.6"]
 where = ["src"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests"]
+# Only registry smoke tests by default. Select current research by explicit path.
+testpaths = ["tests/test_results_registry.py"]
 # math/ holds Lean submodules (math/README.md): never collect from them.
 norecursedirs = [".*", "*.egg", "build", "dist", "venv", "local", "lean", "math"]
 pythonpath = ["src"]

@@ -58,7 +58,7 @@ jobs:
               if not hasattr(session.config, "workerinput"):
                   Path("executed.json").write_text(json.dumps(executed))
           PY
-          PYTHONPATH="$RUNNER_TEMP" pytest -p slow_partition -q -n auto --junitxml=report.xml
+          PYTHONPATH="$RUNNER_TEMP" pytest -p slow_partition tests -q -n auto --junitxml=report.xml
       - uses: actions/upload-artifact@v4
         with:
           name: slow-${{ matrix.part }}

@@ -1,5 +1,15 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · La fase de orden seis y la corrección espectadora
+
+**R2341, comprobado por álgebra exacta.** Antes de proyectar, cada perfil
+genera las doce componentes. Compensar solo la fase del conmutador exige
+un mínimo de seis. Entre las cuatro opciones de añadir media raíz
+espectadora, solo corregir ambos ciclos recupera una acción cerrada en
+tres perfiles. No se obtiene cambiando el representante
+de 105 a desplazamiento fijo. Queda buscar la fase complementaria.
+[Prueba y alcance](notes/tri-cycle-period.md#r2341--el-signo-que-falta-y-la-dirección-espectadora).
+
 ## 19 de diciembre de 2026 · Los ceros forzados requieren dos recorridos pares
 
 **R2340, comprobado por álgebra exacta.** Con los tres perfiles externos

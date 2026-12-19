@@ -431,3 +431,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - El propietario reafirma la delegación permanente de decisiones para el trabajo presente y futuro. No hacer preguntas por chat ni detener la investigación esperando respuestas. Elegir la vía autorizada más útil y registrar cualquier bloqueo real. La preferencia persiste en la cabecera de este diario y en la memoria local.
 - Las tres ejecuciones masivas fueron canceladas. Las solicitudes de integración solo validan integridad y referencias. De los 498 archivos de pruebas, por defecto se selecciona uno con cinco pruebas breves. Comprobar explícitamente los cálculos concretos en curso. No iniciar baterías masivas sin petición expresa.
 - Next: retomar la representación contragrediente de R2340 y comprobar el conmutador central del transporte externo. Revisar los avances de Dot sobre interferencia antes de usar sus conclusiones.
+
+## 19 dic — undécima sesión, compensación de periodos (#130, #605, #709)
+
+- Dev ed1d7d3 ya integrado. High 08a8e51 y B 92e481b solo cambian la política de pruebas. Dot ffba6e0, aún fuera de dev, confirma las 16 libertades de segundo orden hasta F9 y precisa la interferencia de F11. Sus perfiles conjugados no cancelan todos los modos con pesos iguales. No trasladar esos pesos al A29.
+- R2341. Fase primitiva de orden seis, órbita de rango doce y única compensación por media raíz aislada en los dos ciclos entre cuatro opciones. Cuatro pruebas específicas y Ruff limpios. No se postuló el cambio de carga física.
+- La media raíz no es un peso, así que queda excluida como cambio de levantamiento de 105 al mismo desplazamiento. Next: buscar el carácter de signo en el factor complementario de la red completa. Comprobar si se extiende al pegado y si admite la acción de inversión de R2333 sin alterar las cargas externas.

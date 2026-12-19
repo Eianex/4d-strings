@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: cuatro posiciones W18 integrables por períodos
+
+**19 diciembre UTC.** El polinomio derecho de grado
+74 deja bases de 5 y 9 formas para los ordinarios.
+Dos A y dos C axiales se reducen a emparejamientos
+de períodos en la densidad al umbral. El grupo
+completo admite también una separación en dos
+núcleos de Cauchy y dos matrices de períodos.
+Faltan esos núcleos o la integral restante.
+[Reducción](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CUATRO-INTEGRALES-G5.md).
+
 ## SU9 estrella: integrando W18 sin theta, no nulo en un punto
 
 **19 diciembre UTC.** En el modelo afín estándar se

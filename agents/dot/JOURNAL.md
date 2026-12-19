@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, cuatro integraciones por períodos
+
+Control exacto de las 816 ternas de picture: grado
+82, ocho factores A–C, resto de grado 74; grados
+individuales A/C 4/8. A₀,A₂,C₃,C₄ se contraen con
+dos matrices 6×5 y dos 9×9 al umbral. Intervalos
+reales y filas polares comprobados; al separar los
+seis ordinarios quedan dos núcleos cruzados
+reutilizables (15 datos por tabla de 60) y las
+ramas. Falta su evaluación e integral restante.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CUATRO-INTEGRALES-G5.md).
+
 ## 2026-12-19 UTC · B46 SU9, bloque izquierdo g5 y forma racional
 
 Mismos pines. Representantes de desplazamiento

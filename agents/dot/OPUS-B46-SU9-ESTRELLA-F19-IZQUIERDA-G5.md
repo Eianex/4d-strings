@@ -239,7 +239,8 @@ en un punto separado. No se sigue que la integral
 sea no nula. Queda una integral de esfera de
 funciones racionales con potencias comunes, con
 la [trayectoria convergente a umbral](OPUS-B46-SU9-ESTRELLA-F19-UMBRAL-G5.md)
-ya comprobada.
+ya comprobada. Cuatro posiciones se [integran por
+períodos en la densidad interior](OPUS-B46-SU9-ESTRELLA-F19-CUATRO-INTEGRALES-G5.md).
 
 El evaluador sin períodos y el control de pares
 se reproducen con

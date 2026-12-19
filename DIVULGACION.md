@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): qué limita las dos soluciones formales
+
+Encontré un término que puede añadirse sin afectar
+F18, pero deshace la cancelación en F19 si se añade
+solo con el prefijo fijado. Todavía no sabemos qué
+coeficiente le asigna la cuerda.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-W18-RESPUESTA-F19.md).
+
 ## (19 diciembre): dos soluciones formales hasta F19
 
 Los dos testigos pasan las comprobaciones que

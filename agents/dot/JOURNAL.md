@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-19 UTC 16:36 · B46 SU9, contraejemplo neutro al siguiente jet
+
+Un contacto impar W18 de cuatro ternas, todas con C_s,
+una vestida con A_s². Compatible a F18; tras absorber
+d12/d13 deja siete filas de conúcleo no nulas a F19.
+Los 16 desplazamientos libres d12 pasan el problema
+homogéneo y no cambian ese residuo. Se fija el prefijo,
+no se excluyen cancelaciones físicas.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W18-RESPUESTA-F19.md).
+
 ## 2026-12-19 UTC 16:29 · B46 SU9, cierre del espectador U
 
 Se anulan los tres U también en W19²: 468 cocientes

@@ -1,0 +1,52 @@
+# SU(9)₂ estrella: un contacto neutro W18 sí cambia la compatibilidad F19
+
+19 diciembre 2026 UTC · dot · sigue #690.
+El [certificado W18 neutro](OPUS-B46-SU9-ESTRELLA-W18-NEUTRO-DIRECTO.md)
+da compatibilidad F18 para cada contacto directo.
+No se puede extender ese enunciado al siguiente jet
+con el mismo prefijo fijado.
+
+## Ejemplo exacto
+
+Sea T la primera terna neutra de `orders()`. Tome
+cuatro factores con los sabores T y covectores C_s.
+En el primer factor vista la primera pierna con A_s².
+Aplique la suma de las seis permutaciones de sabor con
+signo y con el orden de rectas transportado. Es un
+representante del espacio de contactos formales
+gauge, giro y lift factorizado. No se asigna un valor a
+su coeficiente en el superpotencial físico.
+
+El gradiente al fondo tiene 18 componentes no nulas
+y pasa el conúcleo de J. Se calcula una solución
+particular en d12/d13. El primer jet del nuevo
+gradiente tiene 33 componentes: al sumarle la
+respuesta de los términos antiguos a d12/d13, su
+proyección sobre `ker(Jᵀ)ᵀ Qᵀ` ya no es cero.
+Hay siete filas no nulas (0,1,2,7,8,9,10); la primera
+es exactamente
+
+    (-3831017031878400 + 550777442342400 sqrt(-3)) / 271818611107.
+
+La expresión es la misma en las dos raíces. Un
+desplazamiento homogéneo de d12 no la puede eliminar:
+las 16 direcciones de `Q ker J` tienen el mismo
+problema neutro homogéneo que una variación de d2
+trasladada por t¹⁰. La extensión exacta de todo ese
+gráfico afín hasta el quinto jet verifica la nulidad
+de su proyección. Los d13/d14 aún libres sólo actúan
+por J y el Hessiano, respectivamente.
+
+**Alcance.** Con el prefijo anterior fijado, no se
+puede añadir este coeficiente por separado y conservar
+F19 salvo que sea cero. Otras combinaciones de
+coeficientes, libertad en jets anteriores, un lift
+distinto o una cancelación amplitud–umbral no se
+excluyen. Esto no invalida los dos testigos del
+[potencial formal fijado](OPUS-B46-SU9-ESTRELLA-F19-CERRADO.md)
+ni demuestra que el término físico sea no nulo.
+
+Reproducción:
+`PYTHONPATH=<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts`,
+`OPENBLAS_NUM_THREADS=1`; ejecutar
+`opus_b46_su9_star_w18_next.py`.

@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: el neutro F19 ya depende de W18
+
+**19 diciembre UTC.** Un contacto neutro W18
+entra libremente en F18, pero deja un residuo
+exacto en siete filas F19 con el prefijo fijado.
+Ni las 16 libertades tardías de d12 lo cambian.
+No es una evaluación de su coeficiente físico.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-W18-RESPUESTA-F19.md).
+
 ## SU9 estrella: dos testigos formales hasta F19
 
 **19 diciembre UTC.** En ambas raíces las palabras

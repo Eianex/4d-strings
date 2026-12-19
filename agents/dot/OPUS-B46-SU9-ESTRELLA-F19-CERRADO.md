@@ -37,7 +37,8 @@ formal fijado, con el lift factorizado. La prueba
 que permitía coeficientes neutros W16/W18 de
 doce F arbitrarios se hizo hasta F18. Su nuevo
 jet neutro no se supone inocuo en esta extensión;
-los coeficientes altos no verificados permanecen
+[un contacto W18 aislado deja de hecho un residuo](OPUS-B46-SU9-ESTRELLA-W18-RESPUESTA-F19.md)
+si se añade sin variar el prefijo. Los coeficientes altos no verificados permanecen
 como en el potencial formal anterior. Tampoco
 se calculan las normalizaciones integradas
 W5/W7/W9, el Kähler ni un vacío físico.

@@ -1,5 +1,15 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · La clase fija distingue una copia de la pata central
+
+**R2344, álgebra exacta.** Ninguna combinación entera de las patas
+suministra la clase fija original. Conservando la paridad y la
+ortogonalidad a la corriente, hasta norma cuadrada seis solo queda
+una pareja opuesta. Una orientación encaja con la primera copia de
+61 al descontar el desplazamiento. Cambia la clase refinada. Queda
+verificar los dos transportes y el cierre.
+[Derivación](notes/tri-cycle-period.md#r2344--qué-carga-fija-puede-acompañar-a-la-traslación).
+
 ## 19 de diciembre de 2026 · La compensación deja un desplazamiento de orden tres
 
 **R2343, comprobado por álgebra exacta.** Solo 16 de las 256 parejas de

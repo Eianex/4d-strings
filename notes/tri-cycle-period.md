@@ -836,3 +836,52 @@ la suma uniforme. Tampoco basta la cancelación de fases para garantizar
 que la traslación preserve el sector. Falta comprobar si los sectores
 externos de la interacción suministran la clase opuesta en el pegado
 de la red completa. El orden tres no cuenta familias físicas.
+
+## R2344 · Qué carga fija puede acompañar a la traslación
+
+**Simbólico sobre los levantamientos de R2330.** Escribimos T para
+la suma de la identidad, el giro y su cuadrado. La parte fija de una
+fila x es $xT/3$. La traslación móvil de R2343 vale $S/3-s_i$, por
+lo que necesita la clase fija de $-S/3$ para dar una fila entera.
+Cualquier otra solución fija difiere de esta por una fila fija entera.
+
+### Una obstrucción para todas las combinaciones de las patas
+
+El producto de S con cualquier fila fija entera es múltiplo de tres,
+pues sus productos con las tres raíces son enteros iguales. Pero el
+producto de S con $-S/3$ vale −2. En cambio es cero para las tres
+copias de cada una de las patas 101, 61 y 105, para la pata 49 y
+para el desplazamiento h. Esta diferencia módulo tres descarta incluso
+combinaciones enteras arbitrarias y persiste al reponer los desplazamientos.
+
+### Qué cambia al conservar solo el signo
+
+En la primera hoja sea s la raíz aislada de R2339. Sustituirla por
+$v=s+2r$, con r en la red de raíces, conserva el signo sobre todos los
+pesos. Exigimos además que v sea perpendicular a β. Esto relaja la
+condición de ser la propia raíz aislada. Para cada v, la suma de sus
+tres copias es $S_v$. Comparamos $-S_v$ módulo tres con los numeradores
+$xT$ de las patas sin desplazamiento. Tres de ellos generan 27 clases
+distintas y contienen a todos los demás.
+
+En norma cuadrada hasta seis hay una sola pareja de soluciones opuestas,
+con representante $(1,3,3,5,3,2)$ en coordenadas de raíces. La búsqueda
+es exhaustiva en ese intervalo porque el cuadrado de cada coordenada
+está acotado por seis veces la entrada diagonal correspondiente de la
+inversa de la matriz de productos. Es la desigualdad de Cauchy y Schwarz
+aplicada al peso dual. La norma cuadrada de v es seis.
+
+Para el signo elegido, la fila móvil $S_v/3-v_0$, donde el subíndice
+indica la primera hoja, se completa con la proyección fija de la primera
+copia de 61. Es la única coincidencia individual entre las diez filas
+en el orden de R2330. Al reponer el desplazamiento del sector dos se
+obtiene una fila de la red trasladada por $2h$, fuera de la red sin
+trasladar. El numerador $6h$ no pertenece a las 27 clases anteriores.
+La pertenencia al sector trasladado es compatible con la etiqueta de
+61. No establece por sí sola el cierre de la interacción.
+
+**Límite.** La diferencia $(v-s)/2$ es una raíz o combinación entera
+de raíces de paridad impar respecto a s. Así que el signo se conserva
+pero cambia la clase refinada. No se puede transferir la fórmula de
+transporte de R2341 sin comprobar el nuevo representante y el cierre
+simultáneo de los dos ciclos.

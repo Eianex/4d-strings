@@ -169,6 +169,7 @@ def test_cycle_lifts():
     assert (neutral*fourth)[0] % 3 == 0
     triples = list(zip(*(lifts(j) for j in (101, 61, 105)), strict=True))
     assert len(triples) == 3
+    check_fixed_companions(triples, neutral, weights, rot, g, h, spectator, beta)
     for i, triple in enumerate(triples):
         assert [(y*fourth)[0] % 3 for y in triple] == [(-i) % 3]*3
         rows = sp.Matrix.vstack(*triple)
@@ -414,3 +415,61 @@ def test_integral_gluing_stabilizer():
         if image == dict.fromkeys(glue, 1):
             stabilizer.add((a, b, c, d))
     assert stabilizer == {(a, 0, c, 0) for a, c in product(range(4), repeat=2)}
+
+
+def check_fixed_companions(triples, neutral, weights, rot, g, h, spectator, beta):
+    """R2344. Compare fixed projections modulo integral rows before identifying labels."""
+    from itertools import product
+    from math import isqrt
+
+    trace = sp.eye(28)+rot+rot**2
+    legs = sp.Matrix.vstack(*(leg for triple in triples for leg in triple), neutral)
+    single = weights.T*g.inv()
+    assert all(t.is_Integer for t in single)
+    diagonal = single*trace
+    total = spectator.T*diagonal
+    assert total*rot == total
+    assert (total*g*total.T)[0] == 6
+    assert legs*g*total.T == sp.zeros(10, 1)
+    assert h*g*total.T == sp.zeros(1, 1)
+    assert h*trace == 3*h
+
+    def label(row):
+        return tuple(int(t) % 3 for t in row)
+
+    projected = legs*trace
+    generators = projected[[0, 1, 3], :]
+    span = {label(sp.Matrix([a])*generators) for a in product(range(3), repeat=3)}
+    assert len(span) == 27 and all(label(row) in span for row in projected.tolist())
+    assert label(-total) not in span
+
+    # Cauchy-Schwarz in the root metric bounds each coordinate at norm squared <= 6.
+    bounds = [isqrt(int(6*x)) for x in E6_CARTAN.inv().diagonal()]
+    ranges = [range(-u+(u+int(t)) % 2, u+1, 2)
+              for u, t in zip(bounds, spectator, strict=True)]
+    matches = []
+    for coords in product(*ranges):
+        v = sp.Matrix(coords)
+        if (v.T*E6_CARTAN*beta)[0] or (v.T*E6_CARTAN*v)[0] > 6:
+            continue
+        if label(-v.T*diagonal) in span:
+            matches.append(v)
+    candidate = sp.Matrix([1, 3, 3, 5, 3, 2])
+    assert matches == [-candidate, candidate]
+    assert (candidate.T*E6_CARTAN*candidate)[0] == 6
+    fixed = candidate.T*diagonal/3
+    moving = fixed-candidate.T*single
+    assert moving*trace == sp.zeros(1, 28)
+    assert any(not x.is_Integer for x in moving)
+    assert [i for i in range(10) if all(x.is_Integer for x in moving+projected[i, :]/3)] == [1]
+    assert all(x.is_Integer for x in 6*h) and label(6*h) not in span
+    sectors = [load("boost")[i][0] for i in (101, 61, 105)]*3+[load("boost")[49][0]]
+    assert sectors == [5, 2, 5]*3+[0]
+    for i, sector in enumerate(sectors):
+        combined = moving+projected[i, :]/3+sector*h
+        assert not all(x.is_Integer for x in combined)
+        assert all(x.is_Integer for x in combined-sector*h) == (i == 1)
+    # Same sign on weights, different refined class: the difference flips the parity bit.
+    delta = (candidate-spectator)/2
+    assert all(x.is_Integer for x in delta)
+    assert (delta.T*E6_CARTAN*spectator)[0] % 2 == 1

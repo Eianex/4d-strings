@@ -1,4 +1,4 @@
-"""GL(2) support of the representative F8 trajectory through its third jet."""
+"""GL(2) support of a finite neutral trajectory jet."""
 
 from itertools import product
 
@@ -10,7 +10,7 @@ from opus_b46_su9_star_w7_flat import orders
 from opus_b46_su9_w5_matched_triangles import EXT
 
 
-def check(A, fs, jets):
+def check(A, fs, jets, verbose=True):
     # U = span(x,K), Z = ker(y) inside P.
     x = A[:3, 3].col_join(sp.zeros(1, 1))
     R = sp.Matrix.hstack(
@@ -28,7 +28,7 @@ def check(A, fs, jets):
         assert not any(simp((d[36:40, :].T * L)[:, :2]))
         vf.append([simp(RI * d[4 * i : 4 * i + 4, :]) for i in range(9)])
 
-    for m in range(4):
+    for m in range(len(vf)):
         T = {}
         for ix in product(range(4), repeat=3):
             T[ix] = sum(
@@ -47,7 +47,8 @@ def check(A, fs, jets):
             jx[i], jx[j] = 3, 2
             dif.append(T[tuple(ix)] - T[tuple(jx)])
         assert not any(simp(sp.Matrix(dif)))
-        print("GL(Z) mass type absent from flavor jet", m, flush=True)
+        if verbose:
+            print("GL(Z) mass type absent from flavor jet", m, flush=True)
 
 
 if __name__ == "__main__":

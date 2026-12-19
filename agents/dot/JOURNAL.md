@@ -5421,3 +5421,19 @@ En W7 al cuarto jet T4 multiplica C_s=C_t, d4 en C
 multiplica T0 simétrico. Árbol P5 Q5: Q5≤3 tiene peso Z≤1;
 Q5⁴ multiplica Hessiana P5 líder nula. ε⁹ representativo
 vetado independientemente de d4, sin resolver F9.
+
+## 2026-12-19 UTC 06:12 · continuación F9 de referencia #690
+
+Pins 1ddcafb main, 1b08d52 dev, 795739a dot, 8a7f6b8
+Opus-high, 050a636 Opus-b, 7d11944 Astra y f1e9422
+R2338/PR #696. W7 neutro g0 fijo. F9 residual y W9
+arbitrario en imagen J módulo H5. Polinomio m(A) y
+E=A+B reducen todos los jets (incluidas las inversas)
+a 351 columnas, rango7; la proyección H5 sólo añade
+la recta g0. Ocho reparaciones lineales (residuo + 7);
+F6…F9 exactas. F9 S: 30 W6 cúbicos, 30 Q6 de primer
+orden y 1440 W8 palabras nulos; control de trazas.
+Los ocho jets corregidos conservan GL(Z) y no tienen
+el tipo antisimétrico T0…T4. Veto ε¹⁰, sin resolver F10.
+Falta W7 neutro general o el siguiente orden; no es un resultado de
+amplitudes Wilsonianas de cuerda.

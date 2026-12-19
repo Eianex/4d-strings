@@ -6,6 +6,20 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella desigual: continuación F9 con W9 arbitrario
+
+**19 diciembre UTC, 06:12.** La trayectoria con W7 neutro
+representativo sí se corrige a F9. Una reducción de palabras
+en A,B por m(A)=A³+28A²−14A cubre también las inversas del
+par pesado: 351 primeros jets, rango 7. El W9 no aporta un
+nuevo cokernel (misma recta que g0, absorbida por J).
+Reparadas las 72 F mediante d3 en ker H5 y d4. También se
+anulan 30 fuentes W6 cúbicas, los jets Q6 y 1440 de W8
+espectador. Los ocho jets corregidos conservan el veto GL(Z)
+de la pareja 10 hasta ε¹⁰ en esta continuación. No se generaliza a todo W7 neutro ni a un
+vacío de cuerda.
+[Prueba y certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F9.md).
+
 ## SU9 estrella corregida: veto 10 universal hasta ε⁷ y hasta ε⁸ en d*
 
 **19 diciembre UTC, 05:30.** El jet W7 de masa no depende

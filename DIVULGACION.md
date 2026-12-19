@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 06:30 CET): el veto de masa resiste al corregir el fondo
+## Lo último (19 diciembre, 07:12 CET): la trayectoria de referencia continúa a F9
+
+La trayectoria corregida sí puede satisfacer las ecuaciones
+de planitud al siguiente orden. Para hacerlo no hay que
+fijar los acoplamientos de orden nueve en este caso, y el
+par 10 sigue sin masa hasta ε¹⁰ en la expansión. Queda por saber si ocurre
+para otras elecciones de los acoplamientos de orden siete.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F9.md).
+
+## (19 diciembre, 06:30 CET): el veto de masa resiste al corregir el fondo
 
 La pareja 10 sigue sin masa hasta orden ε⁷ para cualquier
 corrección neutra que cumpla las ecuaciones iniciales del

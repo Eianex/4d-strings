@@ -5095,3 +5095,16 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   integra R2334 (#684/#685), #130 confirma siguiente paso
   cargas trasladadas. Nuestra simetría S3 es del distinto
   modelo B46/SU9; sin duplicar A29. Dev/main/Opus sin cambios.
+
+- Extensión 02:50 UTC: [diagnóstico de cubierta género2](OPUS-B46-SU9-W6-CUBIERTA-G2.md).
+  t W6 seis ramas B,C,S,F³, λ suma par. Carácter candidato
+  estándar impar, 32 raíces estabilizadoras rango6, gradientes
+  en diferencias de pesos F. De diez separaciones de 3+3,
+  tres con B impar (B+dos F), gradiente media raíz no nulo,
+  complemento par theta escalar líder ±2. hL intermedio
+  7/6 o 5/3. Seis fusiones C_s+F en especie s también impares.
+  30 cáscaras t: B+C h1 permite cúbico conocido; B+S h1/2
+  sólo carga con Cartan oscilador (vacío no permitido en
+  OPE estándar); otros trece pares por fuente h>1. No
+  inferir convergencia W6 ni amplitud integrada; resolver
+  intercambios reducibles y gluing. Tests específicos pasaron.

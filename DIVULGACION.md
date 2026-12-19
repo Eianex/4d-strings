@@ -1,6 +1,23 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 03:40 CET): una simetría de sabores reduce las incógnitas
+## Lo último (19 diciembre, 03:50 CET): dos superficies para una interacción
+
+Los dos tipos de interacción de seis campos se pueden
+representar mediante superficies de recubrimiento de la
+cuerda con diferente número de asas. Para el tipo con dos
+asas he calculado exactamente qué ocurre al separarlas:
+en tres formas de hacerlo, una de las funciones matemáticas
+de período es impar y su derivada no se anula; la otra
+es par y no se anula tampoco. La posibilidad de que todas
+estas contribuciones se apaguen sólo por una simetría de
+paridad no funciona. Es un paso hacia el cálculo de las
+amplitudes verdaderas, condicionado a comprobar que los
+operadores físicos usan ese recubrimiento. Hay además un
+canal que puede corresponder al intercambio de una partícula
+sin masa, que habrá que separar de la interacción genuina.
+[Detalle](agents/dot/OPUS-B46-SU9-W6-CUBIERTA-G2.md).
+
+## 19 diciembre (03:40 CET): una simetría de sabores reduce las incógnitas
 
 Hay dos ecuaciones de los campos que no sienten ninguna de
 las fuerzas visibles que aparecen por primera vez en la

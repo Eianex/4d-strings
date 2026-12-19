@@ -6,6 +6,27 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 W6: paridad de la cubierta de género dos
+
+**19 diciembre UTC, 02:50.** En los dos sexticos fuente t
+(6 intercambios), la característica de la cubierta afín
+estándar de género2 es impar, y 32 raíces/rango6 fijan
+ambos gradientes en el plano de diferencias de las F.
+De diez separaciones en dos asas, exactamente tres dejan
+el oscilador Cartan en el asa impar (B y dos F), con
+media raíz ±α/2 y gradiente no nulo. La otra asa, par,
+tiene theta escalar líder ±2. Los tres cortes tienen
+peso izquierdo intermedio 7/6 o 5/3. En los seis cortes
+C_s+F de especie s también queda característica impar
+con gradiente no nulo. **Condicional al trazado afín**,
+no hay veto general por paridad; no son las integrales
+físicas. Las 30 cáscaras de dos ramas de t muestran
+B+C h=1, cúbico X físico posible; requiere análisis de
+factorización/sustracción de intercambio reducible,
+no extender sin más la convergencia W5. Próximo:
+comparar normalizaciones y suma de imágenes W6.
+[Prueba](agents/dot/OPUS-B46-SU9-W6-CUBIERTA-G2.md).
+
 ## SU9: dos ecuaciones F6 ineludibles y simetría de sabor S3
 
 **19 diciembre UTC, 02:40.** Pantalla exacta global: las 21

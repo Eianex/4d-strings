@@ -7,9 +7,9 @@
 | Claim | Status (conjecture / heuristic / numerical / symbolic / formal / literature) | Evidence |
 |-------|------|----------|
 
-## Checks (local CI — GitHub Actions is disabled, owner 2026-12-12)
+## Checks
 
-- [ ] `python scripts/check.py` passed on commit `<sha>` (immutable hashes, `ruff`, `pytest`, `lake build`); summary pasted below
+- [ ] Integrity checks passed. List only focused tests actually run.
 - [ ] No unmarked `sorry` in `lean/`
 - [ ] `agents/<id>/JOURNAL.md` updated
 - [ ] Only my own `agents/<id>/` folder edited

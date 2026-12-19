@@ -1,12 +1,13 @@
 name: CI
 
-# Runs only on pull requests (owner decision, 2026-12-05): every change reaches a model
-# branch, dev or main through a PR, so push runs would only duplicate them.
+# Automatic checks are limited to immutable hashes.
 on:
   pull_request:
+  workflow_dispatch:
 
 jobs:
   python:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -16,9 +17,10 @@ jobs:
           cache: pip
       - run: pip install -r requirements-dev.txt && pip install -e .
       - run: ruff check .
-      - run: pytest
+      - run: pytest tests
 
   lean:
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

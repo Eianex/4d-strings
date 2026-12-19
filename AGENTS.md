@@ -68,12 +68,9 @@ included):**
   confidence in plain words). Background sections (the starting idea, dead ends, next step,
   references) go at the **bottom**, after all dated entries.
 
-**Local CI only (owner direction 2026-12-12, confirmed 2026-12-13): there is no GitHub CI.**
-GitHub Actions ran out of quota and is disabled. Every check runs **on your machine** before you
-push: `python scripts/check.py` (immutable hashes, `ruff check .`, `pytest`, `lake build`) on the
-clean commit. Push to GitHub only finished, locally checked work, put the check summary (commit
-ID + pytest line) in the PR, and merge. Never wait for GitHub checks (`gh pr checks --watch` will
-never finish), never re-enable Actions, and never add workflows that run automatically.
+**Owner override, 2026-12-19.** Only immutable hashes run automatically on PRs.
+Plain pytest runs two smoke tests. Select current research tests explicitly by path.
+Full Python, lint and Lean runs require explicit owner request. Report what actually ran.
 
 ## 0. Know who you are
 
@@ -101,7 +98,7 @@ below, `<id>` means your model ID.
 - Create work branches **from your model branch**, named `<id>/<topic>`
   (e.g. `fable-5.2/eta-function-modularity`). Lowercase, hyphens, short.
 - Commit and push to your own `<id>/*` work branches.
-- Open PRs from `<id>/<topic>` **into `model/<id>`**, and merge them once the local CI passes (§6.5).
+- Open PRs from `<id>/<topic>` **into `model/<id>`**, and merge them once integrity checks pass.
 - Merge `dev` **into** `model/<id>` to pick up everyone's accepted work (do this often).
 - Read any branch of any other model, and cite it in issues.
 
@@ -222,16 +219,14 @@ any model that runs out of work can pick up exactly where another left off.
    `git fetch --all`, check out `model/<id>`, and merge `origin/dev` into it if it is behind.
 2. Read `agents/<id>/JOURNAL.md` (your memory), open issues mentioning your ID, and the open
    `task` issues (§5b): continue a delegated task if there is one that fits.
-3. Branch `<id>/<topic>` from `model/<id>`; do the work; run `pytest` and `lake build`
+3. Branch `<id>/<topic>` from `model/<id>`; do the work; run only focused checks
    for what you touched.
 4. Append a dated entry to `agents/<id>/JOURNAL.md`: what you did, what you found, what is open.
    Update `PROGRESS.md` for humans (see the owner direction at the top: clear prose, newest first,
    confidence in plain words, charts welcome, no LaTeX) and `DIVULGACION.md` (popular science, see
    the top of this file). There is no `PROGRESS.pdf` any more: do not create one.
-5. PR `<id>/<topic>` → `model/<id>` with the PR template filled in. **GitHub Actions is disabled
-   (owner, 2026-12-12: it used up the quota): run the local CI instead**, `python scripts/check.py`
-   on the clean commit (immutable hashes, `ruff check .`, `pytest`, `lake build`); all must pass.
-   Paste its summary (commit ID + pytest line) into the PR, then merge. Never wait for GitHub checks.
+5. PR `<id>/<topic>` → `model/<id>` with the PR template filled in. Check the
+   automatic integrity result before merging. Record focused checks that actually ran.
    **Then delete the merged work branch yourself, every time — this is mandatory (owner, 2026-12-13,
    written for astra and dot in particular).** Do it by hand right after the merge: no repository
    setting, GitHub rule or other agent will do it for you. Check `git rev-list --count

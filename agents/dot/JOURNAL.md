@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-19 UTC 08:31 · B46 SU9, familia d2 a F9
+
+Misma sincronización que a 08:07; dot 5de9939 (#708 sólo CI y flujo).
+Cúbico normal restringido a Q·ker J (16 parámetros) cero;
+F9 lineal/cokernel y W6 t³ pasan en todas las columnas.
+F9 válido con W7 referencia y W9 neutro general; F10
+no generalizado. Control F11 con todas las 36 direcciones
+de d3, incluidas las 20 de G: rango 0, aumentada 1.
+[Certificado d2](OPUS-B46-SU9-ESTRELLA-D2-F9.md).
+
 ## 2026-12-19 UTC 08:07 · B46 SU9, gradiente F11 y W6 espectadora
 
 main 1ddcafb; dev 1b08d52; Astra c81558b (#698 integrado),

@@ -16,8 +16,8 @@ from opus_b46_su9_star_w7_flat import rank, words3
 from opus_b46_su9_star_w7_jet_representative import check as check_gl
 
 
-def w6(A, B, fs, ds):
-    S = Series(A, B, fs, ds[:4], 5)
+def w6(A, B, fs, ds, order=5):
+    S = Series(A, B, fs, ds[:4], order)
     out = []
     for i, t0 in FIBRES.items():
         mono = i in (2, 5, 8)
@@ -35,7 +35,7 @@ def w6(A, B, fs, ds):
                     b = dressed_wedge(S, t, ((), (k,), ()))
                     vv.append([x - y for x, y in zip(a, b, strict=True)])
                 out.append(S.dot(cov, sumw(vv)))
-    return S.extract(out, 5)
+    return S.extract(out, order)
 
 
 def other_direct(A, B, fs, ds):
@@ -108,12 +108,20 @@ def linear_screen(data, args, ds):
         return w6(*data[:3], [ds[0], ds[1], ds[2] + d3, ds[3] + d4]) - z
 
     zero = sp.zeros(72, 1)
-    basic = full_neutral(data, ds[:4], 4)
+
+    # t^4 response to δd3 is the polarization of the quadratic
+    # coefficient of grad W5 between d1 and δd3; W7 cannot see δd3 here.
+    def quadratic(v):
+        T = Series(*data[:3], [v], 2)
+        return T.extract(T.gradient(terms5()), 2)
+
+    q1 = quadratic(ds[0])
     C = []
-    for v in (N[:, i] for i in range(N.cols)):
-        L = simp(full_neutral(data, [ds[0], ds[1], ds[2] + v, ds[3]], 4) - basic)
+    for v in [*G.columnspace(), *N.columnspace()]:
+        L = simp(quadratic(ds[0] + v) - quadratic(v) - q1)
         b = solve(H, -L)
         C.append(residual(v, b))
+    assert len(C) == 36
     D = Q.row_join(G)
     M = simp(sp.Matrix.hstack(*(residual(zero, D[:, j]) for j in range(D.cols)), *C))
     observed = (

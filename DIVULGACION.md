@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 09:19 CET): dónde se atasca F11
+## Lo último (19 diciembre, 09:31 CET): margen para cambiar la trayectoria
+
+Encontré 16 cambios independientes en la segunda
+corrección que conservan las ecuaciones hasta F9,
+incluso combinados. Este espacio permite buscar
+otra trayectoria; falta saber si alguna elimina
+también el problema de F11.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-D2-F9.md).
+
+## (19 diciembre, 09:19 CET): dónde se atasca F11
 
 En el siguiente orden se cancelan las ecuaciones neutras
 de la trayectoria de referencia, pero reaparecen términos

@@ -46,15 +46,13 @@ por qué escoger ese emparejamiento: no se fija
 ningún valor de un acoplamiento W6.
 
 Para estudiar reparaciones sin mover d1 ni d2, sea
-`N=Q·ker J`, de dimensión 16. Tras fijar la gauge
-tangente de d3, conservar F8 exige δd3 en el núcleo de
-H5, y conservar F9 proyectada exige δd3 en N. La gauge
-a orden tres sólo arrastra d4 y los siguientes; no
-mueve d1/d2. Una reescala de sabores del núcleo de
-las ternas actúa con el mismo peso en todos los sumandos
-de cada fibra, por lo que tampoco puede cambiar el
-primer coeficiente espectador no nulo.
-Para cada columna de N se resuelve
+`N=Q·ker J`, de dimensión 16. Conservar F8 exige
+δd3 en el núcleo de H5; conservar F9 proyectada
+restringe δd3 a N más las 20 direcciones del
+espacio G. Se incluyen explícitamente las 36
+direcciones en el certificado, sin tener que fijar
+una sección de gauge para d3.
+Para cada una de esas direcciones se resuelve
 `H5·δd4 = −L(d1)·δd3`. Se añade a d4 todo
 `ker H5` (Q más gauge). En el orden estudiado la
 respuesta W6 es afín en esos cambios: dos cambios

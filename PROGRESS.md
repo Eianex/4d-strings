@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: 16 direcciones d2 libres hasta F9
+
+**19 diciembre UTC, 08:31.** Con d1 fijo y W7 de
+referencia, toda la familia conjunta d2_ref + Q·ker J
+conserva F9; el cúbico restringido es cero y se
+prueban 16 términos lineales. Las 30 fuentes W6
+siguen nulas en este orden. No se generaliza F10.
+[Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-D2-F9.md).
+
 ## SU9 estrella: separación de la ecuación F11
 
 **19 diciembre UTC, 08:19.** En la referencia no par se

@@ -11,8 +11,8 @@ físico ni selecciona un vacío.
 ## (19 diciembre): dónde reaparecen las doce fundamentales
 
 A F21 hay términos formales no nulos en seis canales
-espectadores, aunque los otros tres siguen descartados
-para ese contacto. Ahora hay ejemplos concretos para
+espectadores. Los otros tres quedan descartados
+en todo este sector hasta F21. Ahora hay ejemplos concretos para
 distinguir un término permitido de una amplitud física.
 [Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-W21-CUARTO-JET.md).
 

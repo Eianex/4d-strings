@@ -46,7 +46,7 @@ def leading_geometry(A):
     print("All W21 leading direct arm patterns have an odd stabilizer", flush=True)
 
 
-def twisted(T, R, m):
+def twisted(T, R, m, *, adjoints=0):
     p, q = PERMS
 
     def compose(a, b):
@@ -66,16 +66,18 @@ def twisted(T, R, m):
         val = T.R.zero
         for g, eps in zip(group, sign, strict=True):
             block = T.cv(eps)
-            for c, t in zip(species, labels, strict=True):
+            for j, (c, t) in enumerate(zip(species, labels, strict=True)):
                 rot = tuple(g[f] for f in t)
-                wedge = dressed_wedge(T, rot, ((), (), ()))
+                words = ((0,) * adjoints, (), ()) if j == 0 else ((), (), ())
+                wedge = dressed_wedge(T, rot, words)
                 block = T.mul(block, T.dot(xs[c], wedge))
             val += block
-        assert not any(val.get((j,), R.zero).rem(m) for j in range(4)), i
-        z = val.get((4,), R.zero).rem(m)
+        jet = 4 if not adjoints else 2
+        assert not any(val.get((j,), R.zero).rem(m) for j in range(jet)), i
+        z = val.get((jet,), R.zero).rem(m)
         assert z and set(z) == {(0,)}, i
         result[i] = K.to_sympy(z.const())
-        print(i, "fourth-jet coefficient", result[i], flush=True)
+        print(i, f"W{17 + adjoints} t^{jet} coefficient", result[i], flush=True)
     return result
 
 
@@ -96,6 +98,7 @@ def run():
     T = Series(*data[:3], ds[:4], 4, parameters=R, modulus=m)
     leading_geometry(data[0])
     twisted(T, R, m)
+    twisted(T, R, m, adjoints=2)
 
 
 if __name__ == "__main__":

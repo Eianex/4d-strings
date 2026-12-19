@@ -17,12 +17,13 @@ potencial formal usado, no las amplitudes físicas.
 
 ## SU9 estrella: primer testigo formal de doce F espectadoras a F21
 
-**19 diciembre UTC.** W17 a cuarto jet sigue siendo
-cero para las tres U (CRT exacto), pero hay un testigo
-no nulo para cada S t/k. Los contactos y árboles W21
-líderes no contribuyen: queda aislar la suma de W17
-a cuarto jet y W19 a segundo. No se integra una amplitud.
-[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-W21-CUARTO-JET.md).
+**19 diciembre UTC.** Los tres U siguen nulos
+en todo el sector espectador de doce F hasta F21.
+En cada uno de los seis t/k hay contactos formales
+no nulos en W17⁴ y W19²; W21 líder no contribuye.
+No se integra una amplitud.
+[W17 y líder](agents/dot/OPUS-B46-SU9-ESTRELLA-W21-CUARTO-JET.md) ·
+[W19 y cierre U](agents/dot/OPUS-B46-SU9-ESTRELLA-W21-U.md).
 
 ## SU9 estrella: doce F espectadoras descartadas también en F20
 

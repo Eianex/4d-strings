@@ -129,6 +129,8 @@ los jets inferiores **W17⁴ y W19²**, no en
 W21 líder. El ejemplo formal t/k de W17
 no impide que una suma física se anule;
 sólo elimina el veto universal usado a F20.
+El [cierre U y los testigos W19²](OPUS-B46-SU9-ESTRELLA-W21-U.md)
+completan el cribado en ese sector.
 
 Reproducción:
 `PYTHONPATH=<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts`,

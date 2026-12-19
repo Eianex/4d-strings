@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-19 UTC 16:29 · B46 SU9, cierre del espectador U
+
+Se anulan los tres U también en W19²: 468 cocientes
+exactos para el contacto y Cartan/anulador en árboles.
+W17⁴ y W21 líder ya nulos, por lo que queda cerrado
+U con doce F espectadoras hasta F21. Seis testigos
+formales W19² en t/k, sin amplitud física.
+[Prueba](OPUS-B46-SU9-ESTRELLA-W21-U.md).
+
 ## 2026-12-19 UTC 16:20 · B46 SU9, F19 certificado
 
 Punto de partida 03a1c4f. Prefijo neutral t¹²

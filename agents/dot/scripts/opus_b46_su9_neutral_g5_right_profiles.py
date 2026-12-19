@@ -87,6 +87,27 @@ def check_axial_factors(opts, K, info):
     assert K[AXIAL[0], AXIAL[1], 0, 0] == (1, 0)
 
 
+def check_spectator_factor(opts, K, info):
+    """The picture -1 scalar has the same oriented branch profile as each axial."""
+    c = 3
+    assert len(opts[c]) == 1
+    branches = info["branch_indices"]
+    for i, oo in enumerate(opts):
+        if i == c:
+            continue
+        for a in range(len(oo)):
+            sg, e = K[c, i, 0, a] if c < i else K[i, c, a, 0]
+            orient = sg * (-1) ** (e if i < c else 0)
+            if i in branches:
+                ax = AXIAL[0]
+                s_ax, e_ax = K[ax, i, 0, a] if ax < i else K[i, ax, a, 0]
+                assert e == e_ax and orient == s_ax * (-1) ** (e_ax if i < ax else 0) == (-1) ** e
+            else:
+                assert e == int(i in (16, 17)) and orient == (-1) ** e
+                assert F(info["right_base"][min(c, i)][max(c, i)]) == -e
+    return True
+
+
 def profile_input(dat, info, masked):
     _, legs, pp, G, roots = dat
     eps, co = opt_coeff(G)
@@ -95,6 +116,7 @@ def profile_input(dat, info, masked):
     active = set(o[:4])
     if masked:
         check_axial_factors(opts, K, info)
+        assert check_spectator_factor(opts, K, info)
     perm = sorted(range(18), key=lambda j: (len(opts[j]), j))
     sc = lcm(*(x.denominator for p in pp for x in p))
     target = tuple(int(-sum(p[j] for p in pp) * sc) for j in range(6))
@@ -221,6 +243,12 @@ def grid(ra, rc):
     return [(a, c, b, d) for (a, b), (c, d) in product(combinations(A, 2), combinations(C, 2))]
 
 
+def spectator_grid(ra, rc):
+    A = [rat(ra) * _phase(i, 6) for i in range(6)]
+    C = [rat(rc) * _phase(i, 10) for i in range(10)]
+    return [(a, C[0], b, d) for (a, b), d in product(combinations(A, 2), C[1:])]
+
+
 def save(path, values):
     masks = sorted(values[0])
     assert all(sorted(v) == masks for v in values)
@@ -242,12 +270,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--save", type=Path, required=True)
     parser.add_argument("--masked", action="store_true")
+    parser.add_argument("--spectator", action="store_true")
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--limit", type=int)
     parser.add_argument("--radii", nargs=2, default=(".30", ".42"))
     args = parser.parse_args()
     ctx.prec = 200
-    points = grid(*(F(t) for t in args.radii))[: args.limit]
+    if args.spectator and not args.masked:
+        parser.error("--spectator requires --masked")
+    points = (spectator_grid if args.spectator else grid)(*(F(t) for t in args.radii))[: args.limit]
     with TemporaryDirectory() as d:
         engine = Path(d) / "profiles"
         src = Path(__file__).with_suffix(".cpp")

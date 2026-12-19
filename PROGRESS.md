@@ -6,6 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: recinto W18 de los seis ordinarios
+
+**19 diciembre UTC.** En las doce ramas reales
+fijas, (80.9984213907 + 46.7644603939 i) con radio
+≤2.07×10⁻⁷ por componente. Ya se encierran ambos
+tensores y las 2 700 entradas del núcleo; la
+contracción agrupada controla la cancelación.
+Por continuidad es no nulo en un entorno de
+ramas separadas. Falta integrar las ramas:
+no es aún W18 completo.
+[Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-RECINTOS-FACTORIZADOS-G5.md).
+
 ## SU9 estrella: recintos de bloques para continuar W18
 
 **19 diciembre UTC.** En ramas fijas y dos axiales

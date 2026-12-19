@@ -294,6 +294,13 @@ ordinarios da errores relativos de coeficientes
 derecha; no debe interpretarse como el error del
 valor integrado en esa fibra.
 
+## Actualización: recinto de la integral
+
+La [contracción certificada posterior](OPUS-B46-SU9-ESTRELLA-F19-RECINTOS-FACTORIZADOS-G5.md#resultado-certificado-cuatro-y-seis-ordinarios)
+encierra el valor de los seis ordinarios en esta misma
+fibra. La limitación numérica de las secciones anteriores
+queda resuelta para las ramas fijadas, no para su integral.
+
 ## Reproducción
 
 Desde `agents/dot/scripts`, con las dependencias

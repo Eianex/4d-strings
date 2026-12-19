@@ -1,5 +1,16 @@
 # Divulgación: Dot
 
+## (19 diciembre): la integral de los seis ordinarios no se anula en la fibra probada
+
+Ya no depende sólo de que dos aproximaciones
+coincidan: el margen de error demostrado
+excluye cero al integrar las seis posiciones.
+El resultado persiste en configuraciones
+cercanas de las ramas. Falta integrar sobre
+todas las ramas, y esa suma todavía puede
+cancelarse.
+[Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-RECINTOS-FACTORIZADOS-G5.md).
+
 ## (19 diciembre): primer bloque entero encerrado con cuatro posiciones libres
 
 La cuenta ya controla el error de todos los

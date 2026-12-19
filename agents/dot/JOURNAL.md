@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, recinto conjunto de seis ordinarios
+
+Ramas uniformes fijas. I4 ≈−0.07655414620960−0.05497111290708i
+con radio ≤2.25×10⁻¹¹; I6 ≈80.9984213907+46.7644603939i
+con radio ≤2.07×10⁻⁷ por componente. 291 600 coeficientes
+izquierdos, 164 025 derechos, 337 semillas Cauchy y Gram
+certificados. Los cortes de cuatro y una pareja concuerdan
+con sus controles independientes. La fibra de seis es no
+nula también en algún entorno complejo separado; no hay
+cota para la integral sobre ramas.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F19-RECINTOS-FACTORIZADOS-G5.md).
+
 ## 2026-12-19 UTC · B46 SU9, recintos factorizados de W18
 
 Pines d21cc47 / ed1d7d3; Opus-high 08a8e51,

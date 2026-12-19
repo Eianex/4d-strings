@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## (19 diciembre): la fase se conserva al quitar el corte
+
+Los bordes delicados de la integral de ramas
+se agrupan en 32 pares. Se puede aplicar el
+mismo corte a cada par, y la fase se conserva
+al retirarlo. Esto no dice si el número real
+que queda es positivo, negativo o cero.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-REFLEXION-G5.md#la-reflexión-es-compatible-con-el-límite-de-umbral).
+
 ## (19 diciembre): una simetría reduce la cuenta restante a una integral real
 
 Se pueden emparejar configuraciones reflejadas

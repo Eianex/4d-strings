@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: la fase sobrevive al límite de umbral W18
+
+**19 diciembre UTC.** Los 64 divisores de ramas
+del corte angular forman 32 pares reflejados.
+Se escoge un corte invariante dentro de la
+prescripción ya probada. Todos los truncados
+y su límite quedan sobre exp(iπ/6)·ℝ para la
+componente estudiada. Falta su valor real y
+decidir si se anula.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-REFLEXION-G5.md#la-reflexión-es-compatible-con-el-límite-de-umbral).
+
 ## SU9 estrella: la reflexión empareja la densidad de ramas
 
 **19 diciembre UTC.** El divisor principal da un

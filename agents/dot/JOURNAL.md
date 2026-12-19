@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, fase del límite de umbral
+
+Corte sólo en ramas, 64 divisores en 32 órbitas
+de reflexión. Normas pareadas dan regulador
+invariante compatible con el promedio angular
+anterior. La componente W18 de umbral está
+sobre exp(iπ/6)·ℝ. La contribución localizada
+alrededor del punto probado es positiva tras
+rotar; la integral completa puede cancelarse.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-REFLEXION-G5.md#la-reflexión-es-compatible-con-el-límite-de-umbral).
+
 ## 2026-12-19 UTC · B46 SU9, transporte de los pesos de rama
 
 Se deduce la razón Λ del divisor principal en

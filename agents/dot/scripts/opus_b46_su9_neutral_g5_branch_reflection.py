@@ -2,7 +2,7 @@
 
 import argparse
 from fractions import Fraction as F
-from itertools import combinations
+from itertools import combinations, product
 from math import prod
 
 from flint import acb, ctx
@@ -97,6 +97,19 @@ def fix_three_check():
     return D
 
 
+def cutoff_orbits():
+    """Reflection orbits of the projected, three-flavour marginal divisors."""
+    cuts = {frozenset(x) for x in product(range(4), range(4, 8), range(8, 12))}
+
+    def moved(x):
+        return frozenset(11 - i for i in x)
+
+    orbits = {frozenset((T, moved(T))) for T in cuts}
+    assert all(moved(T) in cuts and moved(T) != T for T in cuts)
+    assert (len(cuts), len(orbits)) == (64, 32)
+    return len(cuts), len(orbits)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--weights", action="store_true")
@@ -140,6 +153,7 @@ def main():
         )
 
     print("Fixed-three holomorphic Jacobian:", fix_three_check(), flush=True)
+    print("Marginal divisors and reflection orbits:", cutoff_orbits(), flush=True)
     if args.weights:
         residual = physical_weights()
         print(

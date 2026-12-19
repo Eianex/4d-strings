@@ -284,3 +284,41 @@ región de ramas con su imagen reflejada. Para
 integrar en esta carta se debe transportar también
 el factor de la medida al fijar tres puntos; no se
 trata el jacobiano como uno en estas coordenadas.
+
+## La reflexión es compatible con el límite de umbral
+
+El [censo y la prueba de corte en ramas](OPUS-B46-SU9-ESTRELLA-F19-ORDEN-INTEGRACION-G5.md)
+identifican 64 divisores marginales en la base: cada uno
+separa una terna con una F₀, una F₃ y una F₆. La reflexión
+revierte los doce índices, intercambia los sabores F₀
+y F₆ y conserva la lista de ternas. No fija ninguna
+terna: una permutación sin puntos fijos no puede
+conservar un conjunto de tres elementos. Hay **32 pares
+de divisores**, comprobados exactamente por `cutoff_orbits`.
+
+Se puede escoger la norma hermítica de un divisor
+de cada par y transportar esa norma al otro por la
+involución. El producto de los 64 cortes suaves de ramas
+es entonces invariante para cada ε. Es un corte de la
+clase admitida por la prueba anterior de intercambio
+de integración y promedio angular (las unidades suaves
+de costura siguen admitidas). La densidad restaurada
+se transforma por conjugación con fase $\exp(i\pi/3)$,
+por lo que cada integral truncada pertenece a
+$\exp(i\pi/6)\mathbf R$. Esa recta es cerrada y el
+límite de la prescripción de umbral conserva la misma
+restricción. No se usa un paso de convergencia absoluta
+sin corte.
+
+Así, para **este componente** de W18 y esa prescripción,
+el coeficiente de umbral completo, **si es no nulo**,
+tiene fase π/6 módulo π en la convención fijada.
+El cálculo que falta es su **valor real con signo**:
+la identidad no decide si se anula. En la carta
+uniforme probada, W es positivo (los veinte factores
+de exponente 3 tienen producto positivo), y el factor
+de fase quitada también es positivo en algún entorno.
+Por eso un corte no negativo, reflejado y localizado
+dentro de ese entorno da una contribución estrictamente
+positiva; tal corte local no representa la integral
+sobre todas las ramas.

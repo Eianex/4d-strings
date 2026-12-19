@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC 10:47 · B46 SU9, cota de los árboles
+
+Sobre ef50a15. Para m extra bloques de nueve F y
+s=0/1, D≥5+11m+s. ∑c=v+3m; r altos≤m;
+f_H+v−r≥1+3m. Doce F no contribuyen antes de
+W16 neutro/W17 espectador. F13 permite W13
+neutro general por primeros jets, W11 fijo a cero.
+F14: grado9 neutro reparado, W6 t⁸ 18 filas; faltan
+W8/W10/W12 y sus cadenas a esos jets. W14 líder
+se reduce al mismo conjunto de palabras de fondo.
+[Demostración](OPUS-B46-SU9-ESTRELLA-COTA-ARBOLES.md).
+
 ## 2026-12-19 UTC 10:43 · B46 SU9, testigo F13
 
 En recorte F12 de nueve parámetros, W6 t⁷ afín rango

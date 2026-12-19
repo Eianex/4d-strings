@@ -96,7 +96,7 @@ def reparametrize(M, ds):
     R, *y = ring(",".join(f"y{i}" for i in range(N.cols)), K)
     x = [R(K.from_sympy(a)) + v for a, v in zip(x0, matrix_map(N, R)(y), strict=True)]
     degree = max(sum(m) for v in ds for s in v for m in s)
-    powers = [[u**k for k in range(degree + 1)] for u in x]
+    powers = [[R.one, *(u**k for k in range(1, degree + 1))] for u in x]
 
     def evaluate(v):
         out = R.zero
@@ -138,6 +138,15 @@ def f13_point(data, args, W9, points, x):
     extend(data, args, R, ds, 8, W9)
     check_f13(data, [sp.Matrix([K.to_sympy(v.const()) for v in d]) for d in ds])
     print("F13 point passes with W11 and W13 neutral zero", flush=True)
+    return R, ds
+
+
+def f14_diagnostic(data, args, W9, R, ds):
+    S = Series(*data[:3], ds[:7], 8, parameters=R)
+    r = coeff(S, w6_rows(S), 8)
+    assert all(r[:18]) and not any(r[18:])
+    extend(data, args, R, ds, 9, W9)
+    print("F14 neutral closes at the F13 point; the W6 eighth jet has 18 rows", flush=True)
 
 
 def run():
@@ -156,8 +165,10 @@ def run():
     )
 
     x = next_w6(data, S, points)
-    if "--f13" in sys.argv:
-        f13_point(data, args, W9, points, x)
+    if "--f13" in sys.argv or "--f14-diagnostic" in sys.argv:
+        R, ds = f13_point(data, args, W9, points, x)
+        if "--f14-diagnostic" in sys.argv:
+            f14_diagnostic(data, args, W9, R, ds)
 
 
 if __name__ == "__main__":

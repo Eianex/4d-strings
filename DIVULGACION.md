@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 11:43 CET): un punto pasa también F13
+## (19 diciembre, 11:47 CET): hasta dónde vale el inventario actual
+
+La cuenta de campos y propagadores descarta una
+familia nueva de términos con doce F en los
+próximos órdenes. Esto permite también relajar W13
+en el testigo sin reabrir las fuentes.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-COTA-ARBOLES.md).
+
+## (19 diciembre, 11:43 CET): un punto pasa también F13
 
 Dentro de la familia que llega a F12 encontré un punto
 donde vuelve a cerrar el cálculo, un orden más arriba.

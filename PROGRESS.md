@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: cota de grados para árboles con más F
+
+**19 diciembre UTC, 10:47.** Con 3+9m F externas y
+s=0/1 inserciones S de R2=0, D≥5+11m+s. Doce F
+no entran antes de W16 neutro ni W17 espectador.
+El testigo F13 admite W13 neutro compatible sin
+reabrir las fuentes. En F14 cierra el neutro en el
+testigo, pero W6⁸ tiene 18 filas no nulas; falta el
+inventario de las otras fuentes. W11 sigue fijo a cero.
+[Demostración](agents/dot/OPUS-B46-SU9-ESTRELLA-COTA-ARBOLES.md).
+
 ## SU9 estrella: un testigo del recorte F12 alcanza F13
 
 **19 diciembre UTC, 10:43.** En la familia F12 de

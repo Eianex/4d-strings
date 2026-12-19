@@ -70,5 +70,12 @@ tercer jet y W12 a primer jet quedan cubiertas
 por los mismos ceros bajos. Esto no es una
 evaluación de amplitudes de cuerda.
 
+**Extensión del neutro.** El certificado usa W13=0,
+pero la [cota de árboles](OPUS-B46-SU9-ESTRELLA-COTA-ARBOLES.md)
+demuestra que se puede permitir cualquier W13 neutro
+compatible sin reabrir los espectadores. W11 neutro
+se mantiene a cero. La misma cota descarta doce F
+con una sola S hasta W16 inclusive.
+
 Reproducción desde las ecuaciones afines F12:
 `PYTHONPATH=<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts OPENBLAS_NUM_THREADS=1 python agents/dot/scripts/opus_b46_su9_star_f12_slice.py --f13`.

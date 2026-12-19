@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-19 UTC 16:20 · B46 SU9, F19 certificado
+
+Punto de partida 03a1c4f. Prefijo neutral t¹²
+rehecho, estructura U,Z y 120 tensores verificados
+a t¹¹, Q5/Q6 y covectores cortos pasan. Con
+neutro t¹⁴ y W6 t¹³ queda F19 en ambas raíces
+del modelo formal. Sigue d10/F20.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F19-CERRADO.md).
+
 ## 2026-12-19 UTC 16:18 · B46 SU9, frontera espectadora F21
 
 W17 a t⁴: tres U siguen nulas (132 primos CRT,

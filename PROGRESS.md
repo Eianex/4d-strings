@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: dos testigos formales hasta F19
+
+**19 diciembre UTC.** En ambas raíces las palabras
+preservan U, son escalares en H/U y los tensores de
+dos ranuras Z se anulan a t¹¹. Pasan W8, W10 y
+los extremos que faltaban. Esto cierra F19 en el
+potencial formal usado, no las amplitudes físicas.
+[Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CERRADO.md).
+
 ## SU9 estrella: primer testigo formal de doce F espectadoras a F21
 
 **19 diciembre UTC.** W17 a cuarto jet sigue siendo

@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): dos soluciones formales hasta F19
+
+Los dos testigos pasan las comprobaciones que
+faltaban de F19. El resultado es del modelo
+formal; no calcula todavía el superpotencial
+físico ni selecciona un vacío.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CERRADO.md).
+
 ## (19 diciembre): dónde reaparecen las doce fundamentales
 
 A F21 hay términos formales no nulos en seis canales

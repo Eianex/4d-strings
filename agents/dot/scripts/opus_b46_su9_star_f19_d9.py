@@ -1,4 +1,4 @@
-"""Partial F19 check: late W6, the neutral jet, and the W10 tangent."""
+"""Late neutral/W6 repair and all-word formal F19 checks."""
 
 import argparse
 import json
@@ -11,7 +11,7 @@ from opus_b46_su9_star_f9 import spectator_triads
 from opus_b46_su9_star_f10_d2 import K, coeff, extend, matrix_map, ring, solver
 from opus_b46_su9_star_f12_channels import model
 from opus_b46_su9_star_f15_d5 import d2_response, from_fixture
-from opus_b46_su9_star_f15_higher import exterior_frame, structural_long
+from opus_b46_su9_star_f15_higher import exterior_frame, short_struct, structural_long
 from opus_b46_su9_star_f17_d7 import PIVOTS
 from opus_b46_su9_star_f18_d8 import encode, rows6
 from opus_b46_su9_star_quadratic import dm, simp
@@ -19,7 +19,7 @@ from opus_b46_su9_star_series import Series
 from opus_b46_su9_star_w7_flat import orders
 
 
-def promote(seed, output=None):
+def promote(seed, output=None, *, target=19):
     data, args, W9 = model()
     js = json.loads(seed.read_text())
     # The affine d2 response is constant; use the reference at q=0
@@ -31,20 +31,20 @@ def promote(seed, output=None):
         ]
     )
     cal = (data, args, W9, (args[0], ref2))
-    _, R, ds, m = from_fixture(seed, order=18, calibration=cal)
+    _, R, ds, m = from_fixture(seed, order=target - 1, calibration=cal)
     N, D = d2_response(cal, PIVOTS)
-    k, n = 9, 13
+    k, n = target - 10, target - 6
     b = rows6(data, R, ds, m, n)
     assert not any(v for r in b[:-1] for v in r)
     assert [i for i, v in enumerate(b[-1]) if v] == list(range(18))
     y = solver(D, R)([-x for x in b[-1]])
-    print("The 18 unrepaired U rows are in the same rank-four d9 image", flush=True)
-    js["free_d9"] = {str(i): encode(x) for i, x in zip(PIVOTS, y, strict=True) if x}
+    print(f"The 18 unrepaired U rows are in the same rank-four d{k} image", flush=True)
+    js[f"free_d{k}"] = {str(i): encode(x) for i, x in zip(PIVOTS, y, strict=True) if x}
     ds = ds[:k]
     ds[-1] = [a + b for a, b in zip(ds[-1], matrix_map(N, R)(y), strict=True)]
     extend(data, args, R, ds, k + 5, W9, modulus=m)
     assert not any(v for r in rows6(data, R, ds, m, n) for v in r)
-    print("Neutral t^14 and all W6 through t^13 verified", flush=True)
+    print(f"Neutral t^{k + 5} and all W6 through t^{n} verified", flush=True)
     if output is not None:
         output.write_text(json.dumps(js, separators=(",", ":")) + chr(10))
     return data, R, ds, m
@@ -99,18 +99,26 @@ def tangent(data, args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check", choices=("raw", "tangent", "long"), default="raw")
+    parser.add_argument(
+        "--check", choices=("raw", "tangent", "long", "short", "all"), default="raw"
+    )
     parser.add_argument("--write-fixture", type=Path)
+    parser.add_argument("--order", type=int, choices=(19, 20), default=19)
     opt = parser.parse_args()
     file = Path(__file__).resolve().parents[1] / "data" / "opus_b46_su9_f14_seed.json"
     if opt.check == "raw":
-        promote(file, opt.write_fixture)
+        promote(file, opt.write_fixture, target=opt.order)
     elif opt.check == "tangent":
         data, args, _ = model()
         tangent(data, args)
-    else:
+    elif opt.check == "long":
         vals = from_fixture(file, order=17, stop=8)
         structural_long(*vals, 19)
+    else:
+        stop = 12 if opt.check == "short" else None
+        vals = from_fixture(file, order=19, stop=stop)
+        short_struct(*vals, 19)
+        print("Verified F19 short sources and endpoints", flush=True)
 
 
 if __name__ == "__main__":

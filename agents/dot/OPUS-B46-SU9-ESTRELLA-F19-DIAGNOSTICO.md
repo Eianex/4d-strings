@@ -17,6 +17,9 @@ incluye los cuatro coeficientes libres d9.
 Todavía no es un certificado F19: faltan
 los extremos y directos cortos a los nuevos jets.
 
+Actualización: los extremos que faltaban pasan en la
+[certificación F19 completa](OPUS-B46-SU9-ESTRELLA-F19-CERRADO.md).
+
 ## Lo que ya se puede separar
 
 El control estructural de F18 hasta t¹⁰

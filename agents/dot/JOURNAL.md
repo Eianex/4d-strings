@@ -5397,3 +5397,17 @@ veto para VEVs corregidos. Proyección 612: transporte
 exacto de etiqueta derecha en el bloque C y adj; 6 TRI
 ×16 repartos compatibles, los 96 con 19 PCO en patas
 distintas. Filtro local, no suma de bloques ni integral.
+
+## 2026-12-19 UTC 05:30 · jets de masa 10 corregida #690
+
+dot e4d271e. W7 directo a ε² es δT(d1) por un mapa
+transversal de especie; 6912 filas nulas en 40 vectores
+H5 (324 contrastes fuera). Q5'=0 en H5 hace nulo W7
+inducido a ese orden. Con W9 líder: ε⁷ no depende de d1.
+Para d*=dirección canónica, dA,dB conservan GL(ker y),
+dC lleva det⁻¹ y T1 no contiene tipo antisym en dos Z.
+Así W9' directo e inducido se veta. W7 cúbico directo:
+δT(d2)×ΔC(d1)=0 en la reparación y 6 variaciones F7.
+Q5² ocupa una recta de Λ²U⊗Z: W7 cúbico pesado
+tampoco da masa. ε⁸ vetado para d1=√λ d*, con W7
+compatibles generales. ε⁹ u otros d1 no cubiertos.

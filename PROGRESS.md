@@ -6,6 +6,24 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella corregida: veto 10 universal hasta ε⁷ y hasta ε⁸ en d*
+
+**19 diciembre UTC, 05:30.** El jet W7 de masa no depende
+a segundo orden de elegir una reparación F8 concreta:
+las 6912 filas de (δT × ΔC) se anulan en todo ker H5.
+La fuente pesada Q5 tampoco tiene primer jet en ese núcleo;
+la Hessiana inducida queda vetada, así como la W9 líder.
+Vale hasta ε⁷ para toda reparación neutral SM sin S.
+
+Para d1=√λ d*, los primeros jets adjuntos conservan GL(Z)
+y T1 no tiene la representación requerida para un W9 de
+masa. A grado cúbico en W7 el único producto no excluido
+de entrada es δT(d2) × ΔC(d1); su prueba en las siete
+columnas de la reparación F7 da cero. La fuente Q5²
+vive en Λ²U⊗Z, insuficiente para el peso de la masa.
+Así ε⁸ también queda vetado en esta familia, no ε⁹.
+[Prueba y certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-JET-UNIVERSAL.md).
+
 ## SU9 estrella líder: testigo gauge W22 y cota efectiva W22
 
 **19 diciembre UTC, 05:18.** En el fondo fijo de B46, construyo

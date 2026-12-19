@@ -1,8 +1,10 @@
 """Full equal-flavour permutations and reflection on the W18 branch moduli."""
 
+import json
 from fractions import Fraction as F
 from itertools import combinations, permutations, product
 from math import prod
+from pathlib import Path
 
 from flint import ctx
 from opus_b46_su9_neutral_g5_algebraic import integral_frame
@@ -13,6 +15,19 @@ from opus_b46_su9_neutral_g5_fibre_fixture import branches
 from opus_b46_su9_neutral_g5_four_leg_pair import LROOTS, OROOTS
 
 GROUPS = (tuple(range(4)), tuple(range(4, 8)), tuple(range(8, 12)))
+
+
+def colourings():
+    """Representatives of all assignments of four branches to each F flavour."""
+    pool = set(range(12))
+    for f0 in combinations(range(12), 4):
+        remaining = pool - set(f0)
+        for f3 in combinations(sorted(remaining), 4):
+            yield f0, f3, tuple(sorted(remaining - set(f3)))
+
+
+def reverse_colouring(colouring):
+    return tuple(tuple(sorted(11 - i for i in group)) for group in colouring[::-1])
 
 
 def gauge(B):
@@ -80,6 +95,17 @@ def check():
     b1 = b[2], b[1], b[0], *b[3:]
     assert chamber(b) == chamber(b1)
     print("Gauged orbit constructor: 13824 flavour relabelings, 27648 with reflection.")
+    A = set(colourings())
+    assert len(A) == 34650
+    path = Path(__file__).resolve().parents[1] / "data/opus_b46_su9_g5_pair_kinematics.json"
+    d = json.loads(path.read_text())
+    for i, j in combinations(d["branch_indices"], 2):
+        expected = F(0) if d["names"][i] == d["names"][j] else F(-5, 6)
+        assert F(d["right_base"][i][j]) == expected
+    assert {reverse_colouring(c) for c in A} == A
+    fixed = sum(c == reverse_colouring(c) for c in A)
+    assert fixed == 240
+    print("Colourings: 34650, with 240 fixed under reflected flavour reversal.")
 
 
 if __name__ == "__main__":

@@ -1,5 +1,17 @@
 # Divulgación: Dot
 
+## (19 diciembre): cambiar los sabores basta para invertir el signo
+
+Sin mover ninguno de los doce puntos,
+cambié qué tipo de rama ocupa cada uno.
+El resultado pasó de negativo a positivo
+y ambos signos se sostienen incluso al
+contar el error. La cuenta total tiene
+que combinar contribuciones de los dos
+signos.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-SIGNOS-RAMAS-G5.md#mismas-posiciones-otra-asignación-de-sabores).
+
+
 ## (19 diciembre): la parte que queda por integrar cambia de signo
 
 La configuración real que habíamos probado

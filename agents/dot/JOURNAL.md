@@ -1,5 +1,19 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, signo positivo en el etiquetado entrelazado
+
+Misma forma no marcada y mismo banco
+Cauchy-Gram que la fibra negativa. La
+malla compleja izquierda baja a 1830
+órbitas con reflexión exacta y dos
+controles independientes. J<0 con
+radio <3.578e−15, pero Wg<0: densidad
+física rotada **positiva**. La suma
+sobre las 34 650 asignaciones reutiliza
+los períodos, no los bloques.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F19-SIGNOS-RAMAS-G5.md#mismas-posiciones-otra-asignación-de-sabores).
+
+
 ## 2026-12-19 UTC · B46 SU9, signo negativo certificado
 
 675 semillas complejas y Grams; ambos

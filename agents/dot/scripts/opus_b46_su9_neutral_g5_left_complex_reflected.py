@@ -10,8 +10,8 @@ from time import perf_counter
 
 import numpy as np
 from flint import acb, acb_mat, ctx
-from opus_b46_su9_neutral_g5_branch_reflection import branch_g
-from opus_b46_su9_neutral_g5_cauchy_ball import rat
+from opus_b46_su9_neutral_g5_branch_reflection import branch_g, left
+from opus_b46_su9_neutral_g5_cauchy_ball import as_ball, rat
 from opus_b46_su9_neutral_g5_fibre_fixture import branches
 from opus_b46_su9_neutral_g5_left_axial import exact_collision_mask
 from opus_b46_su9_neutral_g5_left_axial_ball import LeftAxialBall
@@ -92,6 +92,20 @@ def fit(data, interleaved):
     return Y
 
 
+def validate(T, interleaved):
+    from opus_b46_su9_neutral_g5_right_interpolate_ball import evaluate
+
+    for raw in (
+        ((F(1, 3), F(1, 7)), F(2, 5), F(-1, 4), F(-2, 5), F(31, 100), F(-31, 100)),
+        ((F(11, 20), F(-1, 5)), F(1, 7), F(-4, 9), F(-1, 3), F(1, 6), F(-3, 10)),
+    ):
+        x = tuple(map(as_ball, raw))
+        z = evaluate(T, x)
+        y = left(branches(interleaved), x)
+        assert not y.contains(0) and z.overlaps(y), (x, z, y)
+    print("Both independent off-grid left determinant checks pass.", flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--interleaved", action="store_true")
@@ -126,6 +140,7 @@ def main():
                     )
     if args.out:
         T = fit(rows(args.samples), args.interleaved)
+        validate(T, args.interleaved)
         print(
             "Left max radius",
             max(float(v.real.rad().max(v.imag.rad())) for v in T.ravel()),

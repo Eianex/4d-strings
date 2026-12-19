@@ -6,6 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: signos opuestos con las mismas doce posiciones W18
+
+**19 diciembre UTC.** Una asignación
+entrelazada en la misma geometría compleja
+da densidad positiva en bolas. Se reutilizan
+los momentos ordinarios y se recalculan
+ambos bloques; lo que invierte el signo es
+el etiquetado de sabores. La suma completa
+de sabores y ramas sigue abierta.
+[Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-SIGNOS-RAMAS-G5.md#mismas-posiciones-otra-asignación-de-sabores).
+
+
 ## SU9 estrella: cambio de signo certificado en la densidad W18
 
 **19 diciembre UTC.** El recinto conjunto

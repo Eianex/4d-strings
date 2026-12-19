@@ -1,7 +1,7 @@
 # R2320–R2321 · Seis lecturas de las mismas cargas y un límite al ampliar la simetría
 
 **Aritmética exacta sobre el espectro numérico de R2309.** Se usa el
-[carácter de R5012](https://github.com/Eianex/4d-strings/blob/ea5e49f/src/strings4d/opus_b_trinification.py)
+[carácter de R5012](../src/strings4d/opus_b_trinification.py)
 como dato independiente. Un carácter aquí es una lista de pesos con
 multiplicidades. La comparación conserva las dos coordenadas diagonales
 del color, dos veces la tercera componente débil y seis veces la hipercarga.
@@ -10,14 +10,14 @@ convención de mano izquierda.
 
 ## Dos listas de 27 y dos maneras de contar las parejas
 
-La [precisión de R5012 y R5016](https://github.com/Eianex/4d-strings/blob/050a636/notes/opus-b-democracy.md)
+La [precisión de R5012 y R5016](opus-b-democracy.md)
 distingue el producto de tres ternas en los puntos fijos de la suma de
 tres bloques de nueve en esta comparación. R2320 usa la segunda lista.
 La coincidencia del número 27 no transporta los antiquarks de una lista
 a la otra. El filtro R5017 ya identifica el único sector candidato bajo
 sus hipótesis y no se aplica sin más a esta permutación de tres bloques.
 
-La [cuenta formal de R5020](https://github.com/Eianex/4d-strings/blob/050a636/lean/FourDStrings/A29Arithmetic.lean)
+La [cuenta formal de R5020](../lean/FourDStrings/A29Arithmetic.lean)
 parte del espectro de R2245 y da nueve parejas de cincos. Aquí separamos
 primero tres listas completas de 27. Cada una incluye ya una pareja de
 cinco y conjugado al restringir las cargas visibles. Por eso quedan seis
@@ -98,13 +98,9 @@ abandona esta identificación de los dos bloques.
 
 ## Reproducción
 
-La tabla de referencia se exporta sin reimplementar R5012. Desde la
-raíz del clon, tras activar el entorno del proyecto, ejecutar
+La prueba consume directamente el espectro de R5012. Desde la raíz
+del clon, tras activar el entorno del proyecto, ejecutar
 
 ~~~bash
-mkdir -p local/b-reference
-git archive ea5e49f src/strings4d/opus_b_trinification.py | tar -x -C local/b-reference
-PYTHONPATH="$PWD/local/b-reference/src" python agents/astra/scripts/export_tri_cycle_family27.py local/b-reference/family.json
-cmp local/b-reference/family.json tests/data/tri_cycle_family27.json
-python -m pytest -q tests/test_tri_cycle_bridge.py
+python -m pytest -q tests/test_opus_b_trinification.py tests/test_tri_cycle_bridge.py
 ~~~

@@ -1,0 +1,569 @@
+{
+ "cases": [
+  {
+   "name": "R474",
+   "ky": "2",
+   "factors": 7,
+   "hidden_unbroken": [
+    1,
+    1,
+    2,
+    6
+   ],
+   "hidden_broken": [
+    5
+   ],
+   "left_weights": 356,
+   "fractional_weights": 272,
+   "free_fractional_weights": 43,
+   "quantisation_violations_min": 160,
+   "chiral_fractional_weights": 236,
+   "chiral_free_fractional": 39,
+   "free_fractional_charges": [
+    "-1/2",
+    "1/2"
+   ],
+   "fi": {
+    "anomalous": false
+   },
+   "s1": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "p": [
+    [
+     0,
+     1,
+     2,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "pair": [
+    4,
+    2
+   ]
+  },
+  {
+   "name": "R474",
+   "ky": "2",
+   "factors": 7,
+   "hidden_unbroken": [
+    1,
+    1,
+    2,
+    6
+   ],
+   "hidden_broken": [
+    5
+   ],
+   "left_weights": 356,
+   "fractional_weights": 272,
+   "free_fractional_weights": 43,
+   "quantisation_violations_min": 160,
+   "chiral_fractional_weights": 236,
+   "chiral_free_fractional": 39,
+   "free_fractional_charges": [
+    "-1/2",
+    "1/2"
+   ],
+   "fi": {
+    "anomalous": false
+   },
+   "s1": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "p": [
+    [
+     0,
+     1,
+     0,
+     2
+    ],
+    [
+     6,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "pair": [
+    3,
+    2
+   ]
+  },
+  {
+   "name": "R474",
+   "ky": "2",
+   "factors": 7,
+   "hidden_unbroken": [
+    1,
+    1,
+    2,
+    6
+   ],
+   "hidden_broken": [
+    5
+   ],
+   "left_weights": 356,
+   "fractional_weights": 272,
+   "free_fractional_weights": 43,
+   "quantisation_violations_min": 160,
+   "chiral_fractional_weights": 236,
+   "chiral_free_fractional": 39,
+   "free_fractional_charges": [
+    "-1/2",
+    "1/2"
+   ],
+   "fi": {
+    "anomalous": false
+   },
+   "s1": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    3
+   ],
+   "p": [
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "pair": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "R474",
+   "ky": "2",
+   "factors": 7,
+   "hidden_unbroken": [
+    1,
+    1,
+    2,
+    6
+   ],
+   "hidden_broken": [
+    5
+   ],
+   "left_weights": 356,
+   "fractional_weights": 272,
+   "free_fractional_weights": 43,
+   "quantisation_violations_min": 160,
+   "chiral_fractional_weights": 236,
+   "chiral_free_fractional": 39,
+   "free_fractional_charges": [
+    "-1/2",
+    "1/2"
+   ],
+   "fi": {
+    "anomalous": false
+   },
+   "s1": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "p": [
+    [
+     2,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "pair": [
+    3,
+    2
+   ]
+  },
+  {
+   "name": "R474",
+   "ky": "2",
+   "factors": 7,
+   "hidden_unbroken": [
+    1,
+    1,
+    2,
+    6
+   ],
+   "hidden_broken": [
+    5
+   ],
+   "left_weights": 356,
+   "fractional_weights": 272,
+   "free_fractional_weights": 43,
+   "quantisation_violations_min": 160,
+   "chiral_fractional_weights": 236,
+   "chiral_free_fractional": 39,
+   "free_fractional_charges": [
+    "-1/2",
+    "1/2"
+   ],
+   "fi": {
+    "anomalous": false
+   },
+   "s1": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "p": [
+    [
+     2,
+     1,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     2,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     6
+    ]
+   ],
+   "pair": [
+    3,
+    2
+   ]
+  },
+  {
+   "name": "R474",
+   "ky": "2",
+   "factors": 7,
+   "hidden_unbroken": [
+    1,
+    1,
+    2,
+    6
+   ],
+   "hidden_broken": [
+    5
+   ],
+   "left_weights": 356,
+   "fractional_weights": 272,
+   "free_fractional_weights": 43,
+   "quantisation_violations_min": 160,
+   "chiral_fractional_weights": 236,
+   "chiral_free_fractional": 39,
+   "free_fractional_charges": [
+    "-1/2",
+    "1/2"
+   ],
+   "fi": {
+    "anomalous": false
+   },
+   "s1": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "p": [
+    [
+     0,
+     1,
+     2,
+     0
+    ],
+    [
+     6,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     2,
+     0,
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "pair": [
+    4,
+    2
+   ]
+  },
+  {
+   "name": "R474",
+   "ky": "2",
+   "factors": 7,
+   "hidden_unbroken": [
+    1,
+    1,
+    2,
+    6
+   ],
+   "hidden_broken": [
+    5
+   ],
+   "left_weights": 356,
+   "fractional_weights": 272,
+   "free_fractional_weights": 43,
+   "quantisation_violations_min": 160,
+   "chiral_fractional_weights": 236,
+   "chiral_free_fractional": 39,
+   "free_fractional_charges": [
+    "-1/2",
+    "1/2"
+   ],
+   "fi": {
+    "anomalous": false
+   },
+   "s1": [
+    3,
+    0,
+    0,
+    1,
+    0,
+    0
+   ],
+   "p": [
+    [
+     0,
+     1,
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     2,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "pair": [
+    3,
+    2
+   ]
+  },
+  {
+   "name": "R474",
+   "ky": "2",
+   "factors": 7,
+   "hidden_unbroken": [
+    1,
+    1,
+    2,
+    6
+   ],
+   "hidden_broken": [
+    5
+   ],
+   "left_weights": 356,
+   "fractional_weights": 272,
+   "free_fractional_weights": 43,
+   "quantisation_violations_min": 160,
+   "chiral_fractional_weights": 236,
+   "chiral_free_fractional": 39,
+   "free_fractional_charges": [
+    "-1/2",
+    "1/2"
+   ],
+   "fi": {
+    "anomalous": false
+   },
+   "s1": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    3
+   ],
+   "p": [
+    [
+     0,
+     1,
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     2,
+     2
+    ]
+   ],
+   "pair": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "R471",
+   "ky": "7/3",
+   "factors": 5,
+   "hidden_unbroken": [
+    2,
+    4,
+    4
+   ],
+   "hidden_broken": [],
+   "left_weights": 288,
+   "fractional_weights": 196,
+   "free_fractional_weights": 0,
+   "quantisation_violations_min": 160,
+   "chiral_fractional_weights": 136,
+   "chiral_free_fractional": 0,
+   "free_fractional_charges": [],
+   "fi": {
+    "anomalous": true,
+    "trace_sign": 1,
+    "candidates": 31,
+    "u1s": 9,
+    "feasible": false
+   },
+   "s1": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    3
+   ],
+   "p": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     1,
+     0,
+     1,
+     0,
+     0,
+     3
+    ],
+    [
+     3,
+     1,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "pair": [
+    2,
+    1
+   ]
+  }
+ ]
+}

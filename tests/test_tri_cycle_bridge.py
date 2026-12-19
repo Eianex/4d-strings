@@ -6,6 +6,7 @@ from pathlib import Path
 
 import sympy as sp
 
+from strings4d.opus_b_trinification import k_y, spectrum_27
 from strings4d.tri_cycle_vacua import FUNDAMENTAL, Spectrum
 
 DATA = Path(__file__).parent / "data"
@@ -47,7 +48,12 @@ def test_six_visible_choices():
     family = Counter()
     # The source already repeats colour three times. Distribute those
     # copies over the three weights, keeping the weak and Y labels fixed.
-    for (block, t, y), count in Counter(map(tuple, load("family27"))).items():
+    states = Counter()
+    for block, y, t in spectrum_27():
+        assert int(6*y) == 6*y and int(2*t) == 2*t
+        states[block, int(2*t), int(6*y)] += 1
+    assert k_y(3, 3) == 5
+    for (block, t, y), count in states.items():
         colours = {"(3,3b,1)": COLOUR, "(3b,1,3)": tuple(map(negative, COLOUR)),
                    "(1,3,3b)": ((0, 0),)}[block]
         assert count % len(colours) == 0

@@ -162,9 +162,9 @@ def test_12_state_coset_keeps_a_chiral_su2_u1_after_fi(nie):
     traces = {ha: fi_singlet_direction(secs, su2, x, g1)[0] for ha, x in strands}
     assert traces == {sp.Rational(-1, 2): 0, sp.Rational(1, 6): 24}
     xa = dict(strands)[sp.Rational(1, 6)]
-    tr, w = fi_singlet_direction(secs, su2, xa, g1)
-    assert tr == 24 and w
     xb = sp.Matrix([0, 0, 0, 1, 0, 0])
+    tr, w = fi_singlet_direction(secs, su2, xa, g1, keep=[xb])
+    assert tr == 24 and w
     q = sp.Matrix([list(k) for k in w])
     assert (q * xb).is_zero_matrix and (q * xa).rank() == 1
     unbroken = q.col_join(su2[0][1].T * g1).nullspace()

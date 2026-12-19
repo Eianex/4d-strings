@@ -1,0 +1,20 @@
+hidden factors (roots): [30, 30, 6]
+  ('(1,1)', Fraction(-1, 1), (0, 0, 0)) 8
+  ('(1,1)', Fraction(1, 1), (0, 0, 0)) 11
+  ('(1,2)', Fraction(-1, 2), (0, 0, 0)) 18
+  ('(1,2)', Fraction(1, 2), (0, 0, 0)) 15
+  ('(3,1)', Fraction(-1, 3), (0, 0, 1)) 12
+  ('(3,1)', Fraction(2, 3), (0, 0, 1)) 3
+  ('(3,2)', Fraction(1, 6), (0, 0, 1)) 3
+  ('(3b,1)', Fraction(-2, 3), (0, 0, 1)) 6
+  ('(3b,1)', Fraction(1, 3), (0, 0, 1)) 15
+SM multiplets by hidden-multiplet size (weights):
+  ('(1,1)', Fraction(-1, 1), 1) 8
+  ('(1,1)', Fraction(1, 1), 1) 11
+  ('(1,2)', Fraction(-1, 2), 1) 18
+  ('(1,2)', Fraction(1, 2), 1) 15
+  ('(3,1)', Fraction(-1, 3), 3) 4
+  ('(3,1)', Fraction(2, 3), 3) 1
+  ('(3,2)', Fraction(1, 6), 3) 1
+  ('(3b,1)', Fraction(-2, 3), 3) 2
+  ('(3b,1)', Fraction(1, 3), 3) 5

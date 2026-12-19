@@ -1,0 +1,17 @@
+== A54D4_24 fields 654 anom False embs 3
+  class (colour factor, weak factor) (3, 0)
+  emb 0: H-rank 14; singlets 276, Y-independent D-flat stab (6, 2, 0, (2, 6, 6))
+    k<=0: subspaces 0, Y points 0, capped 0 12s
+    k<=1: subspaces 0, Y points 0, capped 0 13s
+  class (colour factor, weak factor) (0, 3)
+  emb 1: H-rank 13; singlets 338, Y-independent D-flat stab (6, 2, 0, (2, 6, 6))
+    k<=0: subspaces 0, Y points 0, capped 0 15s
+    SM-compatible: free (0,) k_Y 5/3 cand 177 alive 177 D (6, 2, 1, (2, 6, 6))
+    k<=1: subspaces 1, Y points 1, capped 0 41s
+  class (colour factor, weak factor) (1, 1)
+  emb 2: H-rank 13; singlets 378, Y-independent D-flat stab (6, 2, 0, (2, 6, 6))
+    k<=0: subspaces 1, Y points 1, capped 0 44s
+    k<=1: subspaces 14, Y points 1, capped 0 97s
+   (1, Fraction(5, 3), True, (6, 2, 1)) 1
+   (2, Fraction(5, 3), False, (20, 20, 0)) 1
+done 97s

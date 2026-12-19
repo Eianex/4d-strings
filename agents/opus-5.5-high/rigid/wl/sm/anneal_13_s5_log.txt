@@ -1,0 +1,13 @@
+  best 41 start 1 it 46 47s
+  best 40 start 1 it 248 47s
+  best 29 start 1 it 1933 47s
+  best 19 start 1 it 1949 47s
+  best 17 start 1 it 2957 47s
+  best 15 start 1 it 3316 47s
+  best 8 start 1 it 4506 47s
+  best 6 start 1 it 5801 47s
+  best 5 start 1 it 6219 47s
+  best 3 start 1 it 16038 48s
+  best 2 start 1 it 27463 48s
+starts 20 best 2
+pool 14

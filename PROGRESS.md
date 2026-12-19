@@ -1,5 +1,15 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · Seis levantamientos forman una órbita
+
+**R2346 y R2347, álgebra exacta.** Tres reflexiones generan las
+permutaciones de un prisma triangular con las proyecciones externas
+fijas. Una elección entera de la última pata permite cerrar toda la
+órbita. A orientación fija coinciden el signo bilineal y el carácter
+de orden tres. Entre orientaciones se realizan los cuatro patrones
+relativos por cambios de convención. Falta el transporte de los
+operadores torcidos para decidir la suma física.
+
 ## 19 de diciembre de 2026 · Seis compensaciones recuperan los doce bloques
 
 **R2345, álgebra exacta.** Una coordenada módulo tres excluye dos

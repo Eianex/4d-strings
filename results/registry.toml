@@ -15978,3 +15978,27 @@ depends_on = ["R2330", "R2333", "R2335", "R2337", "R2341", "R2344"]
 claim_issue = 717
 assumptions = ["Integral diagonal vectors in the marked three-sheet frame with sector shifts separated", "Minimum with spectator parity and exact orthogonality to c and beta", "Rank concerns the compatibility projector only"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2346"
+title = "Six completions agree in bilinear sign at fixed orientation but cyclic rephasing realizes all relative sign patterns"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2333", "R2334", "R2335", "R2345"]
+claim_issue = 719
+assumptions = ["Integral ordered products in the marked frame before twisted vertex factors", "Common closing origin for the comparison of orientations"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2347"
+title = "Simultaneous sheet reflections act transitively on a triangular prism of six closed lifts at fixed projected charges"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2330", "R2333", "R2345"]
+claim_issue = 720
+assumptions = ["First middle label with invariant last lift chosen by integral rotation differences", "Lattice action only, without twisted intertwiners"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]

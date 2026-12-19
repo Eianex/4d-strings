@@ -537,3 +537,87 @@ def check_fixed_companions(triples, neutral, weights, rot, g, h, spectator, beta
     mixed = fourier_row.T*fourier_row
     assert mixed**2 == mixed and mixed.rank() == selector.rank() == 1
     assert mixed.diagonal() == sp.ones(1, 3)/3
+
+    pair_sum = closed_first+middle*rot**2
+    images = [middle*trace/3*rot**2+w.T*(diagonal/3-single)*rot**j
+              for w in solutions for j in range(3)]
+    check_relative_signs(images, pair_sum, g, rot, weights, beta)
+    check_prism(solutions, weights, rot, g, h, projected, last, total, images)
+
+
+def check_relative_signs(images, pair_sum, g, rot, weights, beta):
+    """R2346. Integral products only, before twisted vertex factors."""
+    from itertools import product
+
+    from strings4d.tri_cycle_transport import sign_lifts
+
+    identity = sp.eye(28)
+    exchange = identity
+    for j in range(3):
+        p = rot**j*weights*beta
+        exchange = exchange*(identity-p*p.T*g.inv())
+    sign, _ = sign_lifts(g, rot, exchange)
+    assert len({tuple(y) for y in images}) == 18
+    for i, y in enumerate(images):
+        assert all(t.is_Integer for t in y)
+        assert (y-images[i % 3]) % 2 == sp.zeros(1, 28)
+        assert (y-images[0])*(identity-rot)*weights*beta == sp.zeros(1)
+        assert ((pair_sum-y)*g*y.T)[0] % 2 == 1
+
+    def relative(form, offset):
+        powers = []
+        for y in images[:3]:
+            row = y+offset
+            powers.append(((pair_sum-row)*form*row.T)[0] % 2)
+        return tuple((v-powers[0]) % 2 for v in powers[1:])
+
+    # The polar forms of two cyclically averaged quadratic rephasings.
+    def polar(i, j):
+        seed = sp.zeros(28)
+        seed[i, j] = seed[j, i] = 1
+        return sum((rot**k*seed*(rot.T)**k for k in range(3)), sp.zeros(28)) % 2
+
+    zero = sp.zeros(1, 28)
+    assert relative(sign, zero) == (1, 0)
+    patterns, offsets = set(), set()
+    for a, b in product(range(2), repeat=2):
+        form = sign+a*polar(1, 0)+b*polar(6, 1)
+        assert (rot*form*rot.T-form) % 2 == sp.zeros(28)
+        assert (form+form.T-g) % 2 == sp.zeros(28)
+        assert (form-sign).diagonal() % 2 == sp.zeros(1, 28)
+        patterns.add(relative(form, zero))
+        offset = sp.Matrix([[a, b]+[0]*26])*(identity-rot)
+        offsets.add(relative(sign, offset))
+    assert patterns == offsets == set(product(range(2), repeat=2))
+
+
+def check_prism(solutions, weights, rot, g, h, projected, last, total, images):
+    """R2347. Simultaneous reflections and an equivariant choice of last lift."""
+    roots = sp.Matrix.hstack(*[(solutions[0]-solutions[j])/6 for j in (1, 2, 3)])
+    assert all(x.is_Integer for x in roots)
+    assert roots.T*E6_CARTAN*roots == sp.Matrix([[2, 1, 0], [1, 2, 0], [0, 0, 2]])
+    identity = sp.eye(28)
+    p = weights*roots
+    assert projected*p == sp.zeros(10, 3) and h*p == sp.zeros(1, 3)
+    columns = p.row_join(rot*p)
+    d, u, v = smith_normal_decomp((identity-rot)*columns, domain=sp.ZZ)
+    assert abs(d[:6, :].det()) == 1
+    coeff = -last*columns*v*d[:6, :].inv()*u[:6, :]
+    z = last+coeff*(identity-rot)
+    assert all(t.is_Integer for t in z) and z*columns == sp.zeros(1, 6)
+    assert z*rot**2*p == sp.zeros(1, 3)
+    fixed = total*(identity+rot+rot**2)/3
+    inverse = g.inv()
+    for j, permutation in enumerate(((1, 0, 2, 4, 3, 5), (2, 1, 0, 5, 4, 3),
+                                     (3, 4, 5, 0, 1, 2))):
+        action = identity
+        for k in range(3):
+            col = rot**k*p[:, j]
+            action = action*(identity-col*col.T*inverse)
+        assert all(t.is_Integer for t in action)
+        assert action*g*action.T == g and action*rot == rot*action
+        assert z*action == z and fixed*action == fixed
+        for i, y in enumerate(images):
+            target = images[3*permutation[i//3]+i % 3]
+            assert y*action == target
+            assert (fixed-y-z*rot)*action == fixed-target-z*rot

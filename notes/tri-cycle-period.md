@@ -933,3 +933,56 @@ con todas las entradas iguales a un tercio. El rango uno se conserva
 al transformar también el operador. La etiqueta «primera» depende de
 la base. No se ha calculado el rango de la matriz de masas ni se ha
 demostrado que la suma de amplitudes de esa dirección sea distinta de cero.
+
+## R2346 · Qué signos sobreviven al cambio de convención
+
+**Álgebra exacta de red.** Corregimos la atribución del diario anterior.
+El cierre es R2333 y el cociclo bilineal es R2334. Para la primera
+etiqueta de 61, escribimos y para la pata central ya multiplicada por
+el giro al cuadrado. Las dos primeras patas del producto son A−y e y,
+con suma A fija. El tercer factor depende de A y de la última pata,
+así que se cancela en el cociente. Contamos las tres imágenes, incluida
+la de referencia, de los seis vectores de R2345.
+
+A igual orientación, dos vectores difieren en seis veces una fila
+entera. Al aplicar la proyección móvil, con denominador tres, sus
+imágenes difieren en una fila par. Luego cualquier signo bilineal
+sobre filas módulo dos coincide para los seis. El carácter de R2335
+también coincide en las 18 imágenes, por ortogonalidad a β.
+
+En el origen entero del test, el exponente del signo es
+$(A-y)Ey^t$ con E de R2334. Los dos exponentes relativos respecto a
+la imagen de referencia son (1,0). Reasignemos al operador de fila x
+el signo de exponente $x_i x_j$ sumado sobre los tres giros de x.
+Su polarización añade a E una forma simétrica de diagonal nula
+invariante por el giro. Con los pares de coordenadas (2,1) y (7,2),
+numeradas desde uno, las cuatro combinaciones dan los cuatro patrones.
+Son cambios de base de los operadores, que requieren cambiar también
+los factores externos. El conmutador para las 18 parejas sigue siendo
+−1. Por separado, trasladar todas las y por las dos primeras filas de
+la identidad menos el giro, compensando en la primera pata, también
+realiza los cuatro patrones. Esto último cambia los levantamientos.
+
+## R2347 · Una órbita de seis ternas cerradas por orientación
+
+**Simbólico.** Ordenamos lexicográficamente los seis vectores. Restar
+al primero el segundo, tercero o cuarto y dividir por seis da tres
+raíces de norma cuadrada dos. Las dos primeras tienen producto uno,
+la tercera es ortogonal a ambas. Reflejamos en cada raíz a la vez en
+las tres hojas. Las matrices enteras preservan la métrica, conmutan con
+el giro y fijan las proyecciones externas y el desplazamiento. Actúan
+por (12)(45), (13)(46) y (14)(25)(36). Son las permutaciones de un
+triángulo en ambas caras y el intercambio de caras de un prisma recto.
+Las aristas tienen longitud cuadrada 72 en la métrica de raíces.
+
+Para que la acción respete también el cierre hace falta fijar la última
+pata z. Sus seis productos con las raíces de las dos primeras hojas
+pueden anularse sumando una diferencia de giro. La matriz de esos seis
+productos sobre las diferencias tiene seis divisores de Smith iguales
+a uno. En la tercera hoja se anulan entonces por la proyección fija.
+El test construye z y comprueba la permutación simultánea de la pata
+central y de la primera, obtenida por cierre, en las tres orientaciones.
+
+Esto relaciona seis levantamientos sin identificarlos como seis estados
+físicos independientes. Falta levantar las reflexiones a los operadores
+torcidos y calcular la acción del estabilizador sobre el vértice.

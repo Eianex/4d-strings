@@ -55,6 +55,13 @@ def test_cycle_lifts():
     kernel = u[16:, :]
     assert kernel*f == sp.zeros(12, 17)
     assert (kernel*fourth) % 3 == sp.zeros(12, 1)
+    # R2334. At the enhanced point every moving lift is a rotation difference.
+    image = sp.Matrix((sp.eye(28)-rot).T.tolist())
+    assert hermite_normal_form(image) == hermite_normal_form(sp.Matrix(kernel.T.tolist()))
+    for turn in (rot, rot**2):
+        numerator = 2*sp.eye(28)+turn
+        assert kernel*numerator*(sp.eye(28)-turn) == 3*kernel
+        assert (kernel*numerator*g*kernel.T) % 3 == sp.zeros(12)
     # First-sheet Dynkin labels generate the entire integral weight lattice.
     weights = m[:, :6]*E6_CARTAN
     assert all(t.is_Integer for t in weights)
@@ -152,3 +159,26 @@ def test_enhanced_exchange():
     assert odd*g*even.T == sp.zeros(1)
     assert [(t*g*t.T)[0]/3 for t in (direction, odd, even)] == [
         38, sp.Rational(9, 2), sp.Rational(67, 2)]
+
+
+def test_commuting_sign_extension():
+    from strings4d.tri_cycle_transport import sign_lifts
+
+    raw = load("lattice")
+    g, a, r = (sp.Matrix(raw[k][1])/raw[k][0] for k in ("gram", "action", "right"))
+    m = sp.Matrix(load("coords"))/6
+    second = m[:, 24:26]*sp.Matrix([[1, -1, 0], [0, 1, -1]])
+    right = r.row_join(second)
+    proj = -right*right.T*g.inv()
+    rot = a*(sp.eye(28)-proj)+proj
+    w = reflect(g, m, sp.Matrix([[0, 0, 0, 0, -1, -1]]))
+    assert w*rot == rot*w and rot**3 == w**2 == sp.eye(28)
+    e, q = sign_lifts(g, rot, w)
+    assert (e+e.T-g) % 2 == sp.zeros(28)
+    assert (e.diagonal()-g.diagonal()/2) % 2 == sp.zeros(1, 28)
+    assert (rot*e*rot.T-e) % 2 == sp.zeros(28)
+    assert (q+q.T-w*e*w.T+e) % 2 == sp.zeros(28)
+    # Zero as quadratic functions on all integer rows, not just basis vectors.
+    for delta in (rot*q*rot.T-q, w*q*w.T+q):
+        assert (delta+delta.T) % 2 == sp.zeros(28)
+        assert delta.diagonal() % 2 == sp.zeros(1, 28)

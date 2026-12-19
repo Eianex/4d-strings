@@ -15954,3 +15954,15 @@ depends_on = ["R2335", "R2341", "R2342"]
 claim_issue = 713
 assumptions = ["Uniform sum over the four parity classes of the moving lattice", "The spectator half-root is projected off the fixed diagonal. External sector gluing is not assumed"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_lifts.py::test_integral_gluing_stabilizer", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2344"
+title = "External legs exclude the isolated-root companion but a minimal parity-equivalent vector matches one sector-two lift"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2330", "R2339", "R2341", "R2343"]
+claim_issue = 715
+assumptions = ["Fixed projections of all ten external lifts with sector shifts explicitly separated", "Alternatives preserve the sign and beta orthogonality up to squared norm six, not necessarily the refined class or physical transport"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]

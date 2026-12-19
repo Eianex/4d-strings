@@ -1,6 +1,25 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, decimotercera sesión): el signo desaparece, pero cambia el estado
+## Lo último (19 de diciembre, decimocuarta sesión): una de las tres copias encaja con el signo
+
+Al unir las hojas de la cuerda quedó un desplazamiento que necesitaba
+una carga complementaria. Para la primera propuesta encontramos una
+razón exacta por la que falla. En la dirección relevante, las cuatro
+partículas aportan cero. La compensación requiere una cantidad que
+difiere de cero incluso después de descontar grupos de tres unidades.
+
+Después preguntamos si otra distribución de cargas podía producir el
+mismo signo. La alternativa más corta que cumple las condiciones encaja
+con una sola de las tres copias de la partícula central para la orientación
+elegida. Al incluir el desplazamiento propio de esa partícula, el resultado
+queda en su sector desplazado.
+
+**Comprobado por código.** Esto identifica una posibilidad para una
+parte del recorrido. Para demostrar que funciona en la interacción
+completa hay que verificar los dos recorridos a la vez. Conservar el
+signo no garantiza que todas las demás fases se conserven.
+
+## 19 de diciembre (decimotercera sesión): el signo desaparece, pero cambia el estado
 
 Habíamos encontrado dos maneras de leer un signo de la interacción.
 Una usaba la primera hoja y otra las dos restantes. Al juntar las tres

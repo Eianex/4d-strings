@@ -5411,3 +5411,13 @@ Así W9' directo e inducido se veta. W7 cúbico directo:
 Q5² ocupa una recta de Λ²U⊗Z: W7 cúbico pesado
 tampoco da masa. ε⁸ vetado para d1=√λ d*, con W7
 compatibles generales. ε⁹ u otros d1 no cubiertos.
+
+## 2026-12-19 UTC 05:34 · control representativo ε⁹ #690
+
+dot 2af3202. Con D2,D3 de la reparación F8 representativa
+los jets neutros conservan GL(Z); T0…T3 no tienen anti
+en dos ranuras Z. W9 al segundo jet y W11 líder vetados.
+En W7 al cuarto jet T4 multiplica C_s=C_t, d4 en C
+multiplica T0 simétrico. Árbol P5 Q5: Q5≤3 tiene peso Z≤1;
+Q5⁴ multiplica Hessiana P5 líder nula. ε⁹ representativo
+vetado independientemente de d4, sin resolver F9.

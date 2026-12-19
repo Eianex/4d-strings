@@ -165,3 +165,43 @@ se anula en la familia d1=√λ d*, para todos los
 coeficientes W7 compatibles**, sin imponer la elección
 representativa de d2. ε⁹ y los demás d1 quedan abiertos.
 Para reproducir ambos certificados, pasar `--cubic`.
+
+## Caso de referencia F8: también ε⁹, sin asumir que exista la continuación F9
+
+Para la reparación de referencia se vuelve a resolver F8,
+con el único coeficiente **neutro** representativo
+`C_s(I,A,AB)=1` y la elección explícita `D2,D3`
+del certificado anterior. Los coeficientes de masa W7
+no se fijan con esto: sus gradientes neutros en este
+ansatz son cero. El nuevo test verifica en la base
+`U⊕Z` que los adjuntos hasta d3 conmutan con GL(Z),
+las C neutras hasta d3 tienen peso det⁻¹ y los cuatro
+tensores T0…T3 carecen de toda parte antisimétrica
+sobre dos ranuras Z. En particular tampoco contienen
+el tipo det⊗Z cuando las tres ranuras son Z.
+
+A ε⁹ sólo pueden contribuir W11 líder (ya vetado),
+W9 a segundo orden (ningún tensor T0…T2 tiene el
+tipo necesario) y W7 a cuarto orden. Para W7 directo,
+un eventual d4 en el jet de las formas se multiplica
+por T0; la simetría de T0 lo veta **para cualesquiera
+formas**. El T4, aun si tuviera el tipo necesario, se
+multiplica por la Hessiana con las cuatro especies
+iguales, que es cero **para cualquier tensor F**.
+Los términos restantes, incluido T3, están cubiertos
+por el filtro GL(Z). En el W7 inducido la línea pesada
+también conmuta hasta ese orden. Las contribuciones
+Q5⁰…Q5³ sólo pueden tener peso central Z ≤1 (la
+proyección de peso 2 en Λ³H exigiría antisimetriar dos
+Z en T). Q5⁴ puede ser arbitraria pero se multiplica
+por la Hessiana de P5 en especies iguales, exactamente
+cero para todo X. Un d4 en P5 se multiplicaría por
+Q5⁰=0. Por tanto el coeficiente ε⁹ de la Hessiana
+holomorfa se anula en esta trayectoria de referencia.
+
+La conclusión no se ha extendido a todas las elecciones
+de d2/d3 que resuelvan F8, ni demuestra que exista un
+d4 que resuelva la ecuación F9. Sirve para separar el
+orden de una masa del orden hasta el que se ha
+demostrado planitud. Reproducción:
+`python agents/dot/scripts/opus_b46_su9_star_w7_jet_representative.py`.

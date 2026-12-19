@@ -6,8 +6,9 @@ La pareja 10 sigue sin masa hasta orden ε⁷ para cualquier
 corrección neutra que cumpla las ecuaciones iniciales del
 modelo. En la familia asimétrica que ya pudimos reparar,
 el veto llega un orden más, a ε⁸, sin elegir a mano los
-acoplamientos de orden siete. El resultado no excluye una
-masa a órdenes superiores.
+acoplamientos de orden siete. En la trayectoria de
+referencia el veto llega a ε⁹, aunque todavía no está
+demostrado que esa trayectoria siga siendo plana ahí.
 [Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-JET-UNIVERSAL.md).
 
 ## (19 diciembre, 06:18 CET): primera contracción de masa en la configuración inicial

@@ -21,7 +21,10 @@ masa. A grado cúbico en W7 el único producto no excluido
 de entrada es δT(d2) × ΔC(d1); su prueba en las siete
 columnas de la reparación F7 da cero. La fuente Q5²
 vive en Λ²U⊗Z, insuficiente para el peso de la masa.
-Así ε⁸ también queda vetado en esta familia, no ε⁹.
+Así ε⁸ queda vetado en la familia. En la reparación
+de referencia, T0…T3 y los jets neutros conservan el
+veto GL(Z), lo que descarta además ε⁹, independientemente
+de d4. Esto no resuelve F9 ni generaliza ε⁹.
 [Prueba y certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-JET-UNIVERSAL.md).
 
 ## SU9 estrella líder: testigo gauge W22 y cota efectiva W22

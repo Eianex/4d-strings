@@ -467,3 +467,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev ed1d7d3 ya integrado. High 08a8e51 y B 92e481b sin novedades. Dot f854e3a fuera de dev obtiene dos testigos F14 anulando cada fuente y excluye esa vía a F15 en la misma cónica. Aquí separar también lo que vale término a término de una posible cancelación ponderada.
 - R2346 y R2347. El signo bilineal de R2334 coincide en cada orientación. Los cocientes entre orientaciones dependen de la convención. Tres reflexiones generan un prisma de ternas cerradas con última pata común. Prueba dirigida test_cycle_lifts, Ruff del fichero y registro limpios.
 - Next: levantar las tres reflexiones con el signo de R2334. Comprobar simultáneamente cuadrados, relación de trenza y conmutación con el giro. Evaluar la reflexión que fija el primer vértice sobre la terna con z invariante y separar la libertad de caracteres de la fase física torcida.
+
+## 19 dic — decimoséptima sesión, signos simultáneos (#130, #605, #722)
+
+- Dev ed1d7d3 ya integrado. High 08a8e51 y B 92e481b sin novedades. Dot aa4a0d7 fuera de dev abre d5–d7 hasta F17 formal y corrige la proyección de estrella desigual en doce F. Su levantamiento factorizado es otro supuesto, sin trasladarlo al prisma.
+- R2348. Rangos binarios 56, 58 y 62. Hay soluciones simultáneas positivas en las 18 ternas. El estabilizador mantiene cuatro patrones si solo fijamos el total. Test dirigido test_cycle_lifts, Ruff y registro limpios.
+- Next: reemplazar la conmutación con el giro de tres hojas por compatibilidad adicional con el generador físico de orden seis y su levantamiento de orden doce. Separar el desplazamiento h de la parte cuadrática. Ver qué patrones sobreviven sin elegir signos positivos a mano.

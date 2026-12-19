@@ -986,3 +986,52 @@ central y de la primera, obtenida por cierre, en las tres orientaciones.
 Esto relaciona seis levantamientos sin identificarlos como seis estados
 físicos independientes. Falta levantar las reflexiones a los operadores
 torcidos y calcular la acción del estabilizador sobre el vértice.
+
+## R2348 · Las tres reflexiones admiten signos simultáneos
+
+**Simbólico sobre la red entera de R2334.** Fijamos el cociclo bilineal
+E, el giro R de orden tres sin signo adicional y las tres reflexiones de
+R2347. Para cada reflexión A, el exponente del signo de una fila x es
+
+$$
+q_A(x)=xQ_Ax^t+x\ell_A\pmod 2 .
+$$
+
+La matriz Q de partida de cada reflexión satisface
+$Q_A+Q_A^t=AEA^t-E$ módulo dos. La diferencia entre dos soluciones
+es aditiva y queda parametrizada por los 28 bits de la columna ℓ.
+Así se cubren todos los signos binarios en esta convención.
+
+Para una palabra de reflexiones sumamos cada exponente evaluado en la
+fila ya transformada por los pasos anteriores. Imponemos los tres
+cuadrados, el cubo del producto de las dos primeras, los cuadrados de
+los dos productos con la tercera y la conmutación de cada una con R.
+En cada relación la acción sobre filas es la identidad y la polarización
+de la suma es cero. Basta igualar a cero la diagonal, incluido el término
+lineal. La reducción módulo dos da rango 56 en 84 incógnitas sin
+contradicción. Quedan 28 elecciones binarias independientes.
+
+### La reflexión que fija el primer vértice
+
+Aplicamos la primera reflexión, luego la segunda y otra vez la primera.
+Esta palabra fija por separado las tres filas del producto cerrado y
+su suma. Los exponentes sobre los tres factores tienen rango afín tres
+y el de la suma es su suma módulo dos. El resultado coincide en las tres
+orientaciones. Para cada generador, incluso cuando permuta los vértices,
+el producto de signos coincide con el signo de la suma en las 18 ternas.
+Se comprueba como identidad afín en los caracteres, antes de elegirlos.
+
+Pedir signo positivo sobre la suma para los tres generadores aumenta el
+rango a 58. En el estabilizador quedan los cuatro patrones con un número
+par de signos negativos. Cambiar la base mediante un carácter binario
+invariante por R da tres direcciones de cambio en los levantamientos y
+ninguna cambia esos signos del estabilizador. Para enumerar los caracteres
+basta aplicar la suma de las tres potencias del giro, que sobre los
+invariantes multiplica por tres, igual a uno módulo dos.
+
+Incluso exigir signo positivo en cada factor de las 18 ternas para los
+tres generadores es compatible. El rango sube a 62. El test recupera
+una solución poniendo a cero las variables libres y comprueba todas las
+ecuaciones originales. Esta elección adicional no está impuesta por la
+red. El cálculo deja abiertos el levantamiento del giro físico completo
+y los factores de los operadores torcidos. No determina una amplitud.

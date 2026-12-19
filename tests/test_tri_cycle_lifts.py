@@ -608,6 +608,7 @@ def check_prism(solutions, weights, rot, g, h, projected, last, total, images):
     assert z*rot**2*p == sp.zeros(1, 3)
     fixed = total*(identity+rot+rot**2)/3
     inverse = g.inv()
+    actions = []
     for j, permutation in enumerate(((1, 0, 2, 4, 3, 5), (2, 1, 0, 5, 4, 3),
                                      (3, 4, 5, 0, 1, 2))):
         action = identity
@@ -621,3 +622,99 @@ def check_prism(solutions, weights, rot, g, h, projected, last, total, images):
             target = images[3*permutation[i//3]+i % 3]
             assert y*action == target
             assert (fixed-y-z*rot)*action == fixed-target-z*rot
+        actions.append(action)
+    check_prism_signs(g, rot, actions, fixed, z*rot, images)
+
+
+def check_prism_signs(g, rot, actions, fixed, last, images):
+    """R2348. Solve for every character modification of the three lifts."""
+    from sympy.polys.matrices import DomainMatrix
+
+    from strings4d.tri_cycle_transport import sign_lifts
+
+    n = g.rows
+    identity = sp.eye(n)
+    forms = [sign_lifts(g, rot, a) for a in actions]
+    for a, (e, q) in zip(actions, forms, strict=True):
+        assert e == forms[0][0]
+        assert (q+q.T-a*e*a.T+e) % 2 == sp.zeros(n)
+    actions = [*actions, rot]
+    forms = [q for _, q in forms]+[sp.zeros(n)]
+
+    def word(indices):
+        motion = identity
+        phase = sp.zeros(n)
+        linear = [sp.zeros(n) for _ in range(3)]
+        for i in indices:
+            phase += motion*forms[i]*motion.T
+            if i < 3:
+                linear[i] += motion
+            motion = motion*actions[i]
+        return motion, phase % 2, sp.Matrix.hstack(*linear) % 2
+
+    relations = [(i, i) for i in range(3)] + [(0, 1)*3, (0, 2)*2, (1, 2)*2]
+    relations += [(i, 3, i, 3, 3) for i in range(3)]
+    rows = []
+    for relation in relations:
+        motion, phase, linear = word(relation)
+        assert motion == identity
+        assert (phase+phase.T) % 2 == sp.zeros(n)
+        rows.append(linear.row_join(phase.diagonal().T))
+
+    def reduce_binary(matrix):
+        reduced, pivots = DomainMatrix.from_Matrix(matrix).convert_to(sp.GF(2)).rref()
+        assert matrix.cols-1 not in pivots
+        return reduced.to_Matrix()[:len(pivots), :] % 2, pivots
+
+    equations, pivots = reduce_binary(sp.Matrix.vstack(*rows))
+    # The conjugate reflection fixes vertex one. Record signs on the
+    # individual factors and on their ordered sum in the same convention.
+    stabilizer, q, linear = word((0, 1, 0))
+    def signs(y):
+        legs = sp.Matrix.vstack(fixed-y-last, y, last, fixed)
+        assert legs*stabilizer == legs
+        affine = (legs*linear).row_join((legs*q*legs.T).diagonal().T)
+        return (affine-affine[:, list(pivots)]*equations) % 2
+
+    data = signs(images[0])
+    def rank(matrix):
+        return DomainMatrix.from_Matrix(matrix).convert_to(sp.GF(2)).rank()
+
+    assert len(pivots) == 56 and rank(data[:, :-1]) == 3
+    assert (sp.ones(1, 4)*data) % 2 == sp.zeros(1, 3*n+1)
+    assert all(signs(y) == data for y in images[1:3])
+
+    # Require each generator to have positive sign on the total.
+    constraints, extra = [], []
+    for i in range(3):
+        motion, phase, lin = word((i,))
+        assert fixed*motion == fixed
+        constraint = (fixed*lin).row_join(fixed*phase*fixed.T)
+        constraints.append(constraint)
+        for y in images:
+            legs = sp.Matrix.vstack(fixed-y-last, y, last)
+            values = (legs*lin).row_join((legs*phase*legs.T).diagonal().T)
+            assert (sp.ones(1, 3)*values-constraint) % 2 == sp.zeros(1, 3*n+1)
+            extra.append(values)
+    equations, pivots = reduce_binary(sp.Matrix.vstack(equations, *constraints))
+    normalized = signs(images[0])
+    assert len(pivots) == 58 and rank(normalized[:, :-1]) == 2
+    assert normalized[3, :] == sp.zeros(1, 3*n+1)
+    assert (sp.ones(1, 3)*normalized[:3, :]) % 2 == sp.zeros(1, 3*n+1)
+
+    # Rephase by a rotation-invariant binary character. The trace projects
+    # onto all such characters in characteristic two.
+    trace = identity+rot+rot**2
+    changes = sp.Matrix.vstack(*[(a-identity)*trace for a in actions[:3]]) % 2
+    assert rank(changes) == 3
+    assert equations[:, :-1]*changes % 2 == sp.zeros(len(pivots), n)
+    assert data[:, :-1]*changes % 2 == sp.zeros(4, n)
+
+    # Stronger, optional choice: every leg maps with positive sign.
+    system = sp.Matrix.vstack(*rows, *constraints, *extra)
+    reduced, pivots = reduce_binary(system)
+    assert len(pivots) == 62
+    witness = sp.zeros(3*n, 1)
+    for i, pivot in enumerate(pivots):
+        witness[pivot] = reduced[i, -1]
+    assert (system[:, :-1]*witness+system[:, -1]) % 2 == sp.zeros(system.rows, 1)

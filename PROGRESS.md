@@ -1,5 +1,14 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · La paridad complementaria sobre recorridos cerrados
+
+**R2342, álgebra exacta.** Las otras dos hojas reproducen el signo de la
+primera en toda la fibra cerrada. La inversión lo conserva. Las medias
+diferencias generan cuatro clases y dos clases distintas dan el signo
+necesario en el conmutador de fase y traslación. La traslación aún
+requiere el cociente ampliado. Falta comprobar la correlación que impone
+el pegado. [Cálculo](notes/tri-cycle-period.md#r2342--el-signo-visto-desde-las-otras-dos-hojas).
+
 ## 19 de diciembre de 2026 · La fase de orden seis y la corrección espectadora
 
 **R2341, comprobado por álgebra exacta.** Antes de proyectar, cada perfil

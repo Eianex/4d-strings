@@ -725,3 +725,54 @@ con e. Por tanto ningún cambio de representante de 105 puede aportar
 d como momento en esa hoja. Queda examinar la posibilidad de una
 fase compensadora en el factor complementario. La cuenta no demuestra
 una interacción física ni exige seis familias.
+
+## R2342 · El signo visto desde las otras dos hojas
+
+**Álgebra exacta de las cargas.** Sea s la raíz aislada de R2339 y
+sean $s_0,s_1,s_2$ sus tres copias orientadas. El test las reconstruye
+como filas de la red completa usando la inversa de su métrica. Son
+enteras, ortogonales dos a dos y cada una tiene norma cuadrada dos.
+Para una fila x denotamos por $a_i$ su producto con $s_i$.
+
+En el núcleo móvil K de R2330, la suma de los tres enteros es cero.
+También lo es para la diferencia D de los extremos de cada terna cerrada.
+En efecto, la suma de las tres hojas de D es β y β es perpendicular a s.
+El signo del primer bloque es entonces
+
+$$
+(-1)^{a_0}=(-1)^{a_1-a_2}=\exp(2πi\,x·v_0),
+\qquad v_0=(s_1-s_2)/2.
+$$
+
+La igualdad de la izquierda se comprueba sobre las tres ternas y una
+base entera de K. Para el argumento de R2336, el cubo de la fase de
+105 aísla este signo porque seis veces c y s difieren en el doble de
+una raíz o combinación de raíces. La igualdad entre hojas usa el cierre.
+En particular $v_0$ tiene proyección nula en la primera hoja y en las
+etiquetas externas. La inversión de R2333 envía D a su opuesto reflejado
+en β, así que los tres signos se conservan. El giro los permuta.
+
+### Cuatro clases y una condición para cancelar el signo
+
+Las dos primeras paridades toman las cuatro combinaciones sobre K.
+Sea $K_0$ el subgrupo en que ambas son pares. Las tres medias diferencias
+cíclicas $v_i$ pertenecen al dual de $K_0$, pues la paridad de la tercera
+hoja también se anula. Sus dobles pertenecen a $K_0$. Ninguna media
+diferencia es entera y las tres suman cero. Por tanto, junto con cero,
+dan un subgrupo de cuatro clases en el dual módulo $K_0$.
+
+Sus normas cuadradas son uno y el producto entre dos distintas es
+menos un medio. En ese subgrupo, trasladar una etiqueta por una clase
+y multiplicar por la fase de otra da un signo menos al cambiar el orden
+si y solo si las dos clases son distintas. Al combinar formalmente
+ese par con R2341, el exponente pasa de cinco sextos a ocho sextos,
+equivalentes a un tercio de vuelta. El test comprueba el conmutador
+en la base producto y la permutación cíclica de las operaciones.
+Elegir la misma clase para los dos ciclos deja el problema intacto.
+
+**Límite físico.** La fase existe en la red original. La traslación se
+ha construido en un cociente ampliado y no preserva por sí sola la
+red entera. Además la paridad complementaria ya está correlacionada
+con la primera hoja. Tratar esos factores como independientes podría
+contar dos veces el mismo signo. Falta derivar qué clases transmite
+el pegado físico de los dos ciclos y con qué fases.

@@ -1,6 +1,23 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, undécima sesión): la dirección que parecía secundaria puede compensar el signo
+## Lo último (19 de diciembre, duodécima sesión): el signo de una hoja se lee en las otras dos
+
+En el cálculo de la interacción usamos tres hojas conectadas. A cada
+una le corresponde un número entero que mide una componente de la carga.
+Cuando el recorrido se cierra, los tres números suman cero. Por eso
+podemos saber si el primero es par o impar mirando la diferencia entre
+los otros dos. Esa paridad determina precisamente el signo que buscábamos.
+
+**Comprobado por código.** Al invertir el recorrido se conserva el signo.
+También hemos encontrado dos operaciones que, realizadas en orden inverso,
+aportan el signo necesario para compensar el desfase anterior.
+
+Hay una condición importante. Una operación cambia la fase y la otra
+cambia el estado. Sabemos realizar las dos en una descripción matemática
+ampliada. Falta demostrar que la cuerda permite el cambio de estado y
+que al combinar las hojas no contamos dos veces el mismo signo.
+
+## 19 de diciembre (undécima sesión): la dirección que parecía secundaria puede compensar el signo
 
 Al recorrer las dos vueltas de un toro en orden inverso, la contribución
 que estudiamos cambia de fase. Para que el resultado físico sea coherente,

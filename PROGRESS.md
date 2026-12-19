@@ -6,6 +6,19 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: orden de integración y numerador izquierdo exacto
+
+**19 diciembre UTC.** Los 128 divisores marginales
+sobreviven al olvidar los ordinarios: un corte
+suave sólo de ramas permite hacer las seis
+integraciones primero sin cambiar el límite de
+umbral. El numerador físico izquierdo de una
+pareja cruzada se calculó exactamente y
+tiene rango genérico seis. Falta su contracción
+con los coeficientes del derecho físico.
+[Orden](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-ORDEN-INTEGRACION-G5.md) ·
+[Pareja](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-UNA-PAREJA-G5.md).
+
 ## SU9 estrella: tabla de 2700 núcleos reutilizables
 
 **19 diciembre UTC.** El borde complejo da la

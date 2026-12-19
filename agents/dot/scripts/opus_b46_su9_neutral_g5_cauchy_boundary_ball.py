@@ -33,7 +33,7 @@ def ln(z, check=False):
     return z.log(analytic=check)
 
 
-def hermite(branch, degree):
+def hermite(branch, numerator):
     P = acb_poly([1])
     ff = [acb_poly([-z, 1]) for z in branch]
     for f in ff:
@@ -42,10 +42,8 @@ def hermite(branch, degree):
     for z, f in zip(branch, ff, strict=True):
         base, rem = divmod(P, f)
         assert all(c.contains(0) for c in rem.coeffs())
-        S += (-3 * z**degree / (base(z) ** 2)) * base
-    R, rem = divmod(
-        acb_poly([0] * degree + [1]) - S.derivative() * P + S * P.derivative() * (acb(1) / 3), P
-    )
+        S += (-3 * numerator(z) / (base(z) ** 2)) * base
+    R, rem = divmod(numerator - S.derivative() * P + S * P.derivative() * (acb(1) / 3), P)
     assert all(c.contains(0) for c in rem.coeffs())
     return S, R
 
@@ -323,12 +321,23 @@ def _ta(edges, coeffs, near, i, data, panel, x, rr, totalA, check=False):
     return check_result - arb.pi() * base * z**m / sqQ * wbar * phase.conjugate()
 
 
-def certify(branch, degrees, *, count=48, K=60, N=64, nquad=88, rho=F(2), verbose=False):
+def certify(
+    branch, degrees, *, count=48, K=60, N=64, nquad=88, rho=F(2), verbose=False, c_poly=None
+):
     m, n, p, q = degrees
     b = tuple(map(as_ball, branch))
     edges = tuple(_edge(b, j) for j in range(11))
-    coeffs, _, _, projection_error = project(branch, degrees, N, coefficients=True)
-    S, R = hermite(b, m + n)
+    if c_poly is None:
+        cnum = acb_poly([0] * n + [1])
+        coeffs, _, _, projection_error = project(branch, degrees, N, coefficients=True)
+    else:
+        # Bound the C numerator on this straight cut to transport the
+        # constant-C projection certificate to a polynomial-C input.
+        cnum = acb_poly(c_poly)
+        coeffs, _, _, projection_error = project(branch, (m, 0, p, q), N, coefficients=True)
+        ar = sum(z.abs_upper() ** 24 for z in b).root(24)
+        projection_error *= sum(v.abs_upper() * ar**k for k, v in enumerate(cnum.coeffs()))
+    S, R = hermite(b, acb_poly([0] * m + [1]) * cnum)
     R0 = arb(5) / 2
     atlases = tuple(atlas(edge, R, p, q, count, K, R0) for edge in edges)
     bk = banks(atlases)
@@ -387,7 +396,7 @@ def certify(branch, degrees, *, count=48, K=60, N=64, nquad=88, rho=F(2), verbos
                     (tot[0], m, ap),
                     check=check,
                 )
-                return panel.half * (kc * cp * z**n * _weight(edge, dat, F(5, 6)) * T + L)
+                return panel.half * (kc * cp * cnum(z) * _weight(edge, dat, F(5, 6)) * T + L)
 
             def cover(cx, cy, dx, dy, depth=0, i=i, j=j, value=value):
                 test = acb(arb(cx, dx.upper()), arb(cy, dy.upper()))

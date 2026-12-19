@@ -1,12 +1,24 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, orden de integración y pareja
+
+128 divisores marginales visibles en 64 divisores
+de ramas, como máximo dos por carta. El corte sólo
+en ramas coincide con el límite de costura tras
+restar espín −1. Una pareja A–C: 60 coeficientes
+izquierdos exactos, menor 26500826 módulo 100000081.
+El funcional integrado se prueba con un derecho
+constante, no con el físico.
+[Orden](OPUS-B46-SU9-ESTRELLA-F19-ORDEN-INTEGRACION-G5.md) ·
+[Pareja](OPUS-B46-SU9-ESTRELLA-F19-UNA-PAREJA-G5.md).
+
 ## 2026-12-19 UTC · B46 SU9, tabla y proyector de hojas
 
 30 transformados A, 90 saltos C, 15 primitivas
 de Hermite. 2700 entradas por curva en ~2 s;
 recurrencia completa, control dodecágono y
 contracción de seis piernas con test sintético.
-Walsh reproduce cuatro residuos modulares
+Walsh reproduce cuatro evaluaciones modulares
 de bloques de 18/17/16 puntos. Queda el tensor
 físico, no aplicado aquí.
 [Detalle](OPUS-B46-SU9-ESTRELLA-F19-TABLA-CAUCHY-G5.md).

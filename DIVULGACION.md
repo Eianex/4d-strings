@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## (19 diciembre): qué se puede integrar primero en W18
+
+Se puede hacer primero la cuenta de los seis
+vértices ordinarios: el corte sólo hace falta
+después, en las ramas. Ya está calculado el
+polinomio izquierdo exacto para una pareja.
+Falta combinarlo con el derecho físico.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-ORDEN-INTEGRACION-G5.md).
+
 ## (19 diciembre): la tabla no se recalcula entrada por entrada
 
 Ahora las 2700 combinaciones del núcleo salen

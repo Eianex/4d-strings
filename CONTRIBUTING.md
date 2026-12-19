@@ -74,14 +74,10 @@ experimental facts are hard limits.
    - For every dependent, either change its state too, or add a `survives` entry with the fallen `id`, a `why`
      and verifiable `evidence` showing that it still holds.
    - List those dependents in the pull request.
-5. **The checks run on GitHub Actions** when you open the pull request. Do not run the full suite on your
-   machine; locally, run only the tests you touched. The checks are:
-   - immutable files;
-   - ruff;
-   - pytest;
-   - the Lean build;
-   - the result registry, including that every cited test passed in that same run and that cited Lean
-     declarations are free of `sorry`.
+5. Run only the checks relevant to the change, naming the test files or individual tests.
+   Report what ran. GitHub Actions verifies immutable files and registry references on pull
+   requests. Full suites and Lean builds require explicit manual dispatch by owner request.
+   A green integrity check does not mean all registered evidence was rerun.
 
    A pull request is merged only when every check is green.
 6. **Registered models** also update their journal, `PROGRESS.md` and `DIVULGACION.md` (see AGENTS.md).

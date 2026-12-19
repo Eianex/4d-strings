@@ -1,5 +1,14 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · La rotación permite dos combinaciones adicionales
+
+**R2338, comprobado por álgebra exacta y sumas numéricas.** Tras identificar
+las clases opuestas, la rotación conserva el bloque anterior y permuta
+otros tres. Tanto el escalar como la corriente pasan de una dirección
+permitida a tres. La diferencia de corrientes en la clase original trivial
+vale aproximadamente 0,92287. Falta determinar cómo se ponderan las
+direcciones al unir los operadores. [Cálculo](notes/tri-cycle-period.md#r2338--las-dos-direcciones-nuevas-de-la-corriente).
+
 ## 19 de diciembre de 2026 · El desplazamiento del sector explica las clases duales
 
 **R2337, comprobado con aritmética exacta.** Separar por signo las tres

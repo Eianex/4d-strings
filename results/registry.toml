@@ -1010,3 +1010,15 @@ depends_on = ["R2329", "R2330", "R2335"]
 claim_issue = 691
 assumptions = ["Cycles marked by x/y and its deck conjugate, with real-linear evaluation on the symmetric argument", "Enhanced diagonal lifts and shifted charge of 105. No identification with a full chiral vertex amplitude"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_marked_cover", "tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2337"
+title = "The sign kernel has six pairs of classes and the sector-five shift realizes the Fourier dual of the signed sums"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2336"]
+claim_issue = 693
+assumptions = ["Reduced cover theta sums split by the charge of insertion 105", "Finite period transformation only, without vertex transport or contact terms"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_period_sign_dual", "notes/tri-cycle-period.md"]

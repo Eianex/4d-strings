@@ -256,3 +256,42 @@ def test_commuting_sign_extension():
     for delta in (rot*q*rot.T-q, w*q*w.T+q):
         assert (delta+delta.T) % 2 == sp.zeros(28)
         assert delta.diagonal() % 2 == sp.zeros(1, 28)
+
+
+def test_period_sign_dual():
+    """R2337. Discriminant of the sign kernel and its Fourier support."""
+    raw = load("lattice")
+    g, b, h = (sp.Matrix(raw[k][1])/raw[k][0] for k in ("gram", "fixed", "shift"))
+    m = sp.Matrix(load("coords"))/6
+    row = sp.Matrix([load("boost")[105][1]])/6
+    charge = 3*(row*(b*g*b.T).inv()*b*m)[:, :6]
+    shift = 3*(h*m)[:, :6]
+    form = E6_CARTAN
+    parity = 2*charge*form
+    basis = sp.eye(6)
+    basis[0, 0] = 2
+    for j in range(1, 6):
+        basis[j, 0] = parity[j] % 2
+    assert parity[0] == 1 and basis.det() == 2
+    assert basis*parity.T % 2 == sp.zeros(6, 1)
+    assert (basis*form*basis.T).det() == 12
+    assert (charge*form*charge.T)[0] == sp.Rational(5, 6)
+
+    def inside(x):
+        return all(v.is_Integer for v in x*basis.inv())
+
+    root = sp.eye(6)[0, :]
+    assert inside(6*charge) and inside(2*root)
+    assert inside(5*shift-charge) and inside(shift+charge)
+    assert inside(sp.Matrix([[0, 0, 0, 0, -1, -1]]))
+    reps = [j*charge+i*root for j in range(6) for i in range(2)]
+    for index, x in enumerate(reps):
+        j, i = divmod(index, 2)
+        assert not any(inside(x-y) for y in reps[:index])
+        assert all(v.is_Integer for v in x*form*basis.T)
+        assert all(v.is_Integer for v in x*form) == (j % 2 == 0)
+        # T exponent in twelfths, negative S exponent in sixths.
+        assert (6*x*form*x.T)[0] % 12 == (5*j*j+6*i*j) % 12
+        for other, y in enumerate(reps):
+            k, bit = divmod(other, 2)
+            assert (6*x*form*y.T)[0] % 6 == (5*j*k+3*(i*k+j*bit)) % 6

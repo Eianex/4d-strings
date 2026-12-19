@@ -478,3 +478,44 @@ Esto compara caracteres de periodos. La serie quiral de R2329 usa una
 polarización y todavía hay que derivar el transporte de los operadores.
 Multiplicar directamente las dos fases y declarar cancelada una
 contribución física daría por hecho ese paso.
+
+## R2337 · El desplazamiento ya genera el lado dual del signo
+
+**Simbólico en la cubierta reducida.** Sea L la red de raíces, c la
+carga de 105 de R2336 y H la parte de L cuyo producto con c es entero.
+La primera raíz simple e tiene producto 1/2 con c. Una base de H se
+obtiene duplicando e y sumando e a las demás raíces con producto
+semientero. El índice es dos, luego el determinante pasa de tres a
+$3·2^2=12$. El test reconstruye c a partir de los datos de la terna.
+
+En el dual de H módulo H hay doce clases. La conjetura inicial de un
+ciclo de doce falla porque $c^2=5/6$ y $6c$ pertenece a L y tiene
+producto cinco con c. Los representantes son $jc+ie$, con j de cero
+a cinco e i de cero a uno. La prueba comprueba que son distintos.
+Los j pares dan el dual de L módulo H. Cada clase antigua corresponde
+a dos valores de i, con fases opuestas al insertar c.
+
+Para el intercambio de ciclos por suma de Poisson, el núcleo finito
+es la exponencial de menos una vuelta por el producto de los dos
+representantes, dividida por la raíz de doce. Para el cambio de periodo
+por una unidad se usa media norma cuadrada en vueltas. Omitiendo los
+factores comunes de la gaussiana, las cantidades respectivas módulo uno son
+
+$$
+(jc+ie)·(kc+be)=5jk/6+(ik+jb)/2,\qquad
+(jc+ie)^2/2=5j^2/12+ij/2.
+$$
+
+Al restar las dos filas para i cero y uno queda el factor
+$1-(-1)^k$. Solo sobreviven los k impares. Para j par los dos valores
+de b reciben el mismo coeficiente. Cambiar después el periodo por una
+unidad invierte su signo relativo, como indica el segundo término de la
+media norma. La prueba verifica todos los productos y normas.
+
+Sea s el desplazamiento de una unidad de sector proyectado en la primera
+hoja y multiplicado por tres. Se verifica que $s+c$ y $5s-c$ pertenecen
+a H. Por tanto los k impares son precisamente el dual de L trasladado
+por el desplazamiento del sector cinco, incluso con la identificación
+de signos fijada. La raíz β también pertenece a H. El modelo ya aporta
+la característica dual necesaria. Esto no determina los coeficientes
+del pegado ni el transporte físico de los operadores.

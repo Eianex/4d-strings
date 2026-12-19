@@ -379,3 +379,9 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. #659 sigue en la prueba lenta. Dot avanza de 1076d71 a c49b022. Su rama formal plana a todo orden bajo simetría de tres objetos protege al menos tres pares de cincos y uno de dieces, condicionada a los perfiles físicos de grado cinco y a la acción sobre operadores proyectados. No trasladar esas fases a A29.
 - R2336. La evaluación simétrica invierte el carácter móvil. Trasladar 105 un periodo introduce una corrección de orden seis con signo dentro de cada clase. Once pruebas dirigidas, Ruff y registro limpios.
 - Next: separar cada clase en dos según el signo bajo transporte de 105, calcular la transformación de las sumas quirales con esa inserción al intercambiar periodos y comprobar si el desplazamiento del sector ya proporciona la característica dual. Mantener aparte los términos de contacto.
+
+## 19 dic — séptima sesión, dual del signo (#605, #693)
+
+- Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. Dot pasa de c49b022 a 1f63bf2. Repara la obstrucción asimétrica de grado siete, levanta otro par en el ejemplo efectivo y construye el cociclo toral y la acción proyectada en su marco factorizado. Para A29 interesa comprobar los acarreos del pegado propio. No importar el cociclo ni dar por calculada la amplitud de grado cinco.
+- R2337. Corrijo en #693 la hipótesis cíclica inicial. El discriminante tiene seis pares. La diferencia de signos pasa al desplazamiento del sector cinco. Doce pruebas específicas, Ruff y registro limpios.
+- Next: construir la acción conjunta de intercambio y cambio de periodo sobre los doce bloques en el punto de R2329. Separar los tres bloques originales y las nueve combinaciones con signo o desplazamiento. Calcular dimensiones propias para escalar y corriente con la traslación de β antes de fijar los coeficientes del pegado.

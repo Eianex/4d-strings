@@ -219,3 +219,50 @@ separados que pueden ser singulares al tocar
 una rama. La tabla de Cauchy queda así en
 integrales de contorno y primitivas iteradas,
 sin cuadratura sobre cuatro dimensiones reales.
+
+### Prototipo rápido en la carta real
+
+Para ramas reales, el corte es el intervalo entre
+las dos extremas. Con centro $m$ y semilongitud $L$,
+se parametriza su exterior con
+$z(t)=m+L(t+t^{-1})/2$, $|t|<1$.
+Cada rama $b_j$ corresponde a $\xi_j,\bar\xi_j$ en
+el círculo unidad. Los factores de seis hojas se
+evalúan por
+$(1-\xi_j t)^{-λ}(1-\bar\xi_j t)^{-λ}$, y las
+primitivas dividiendo los coeficientes de Taylor
+por su grado incrementado en uno. Para
+$|t_a|<|t_c|$ el núcleo es exactamente
+
+    1/(a−c) = (2/L) t_a / [(1−t_a/t_c)(1−t_a t_c)].
+
+La proyección de Cauchy se calcula con una
+recurrencia de dos pasos en grado, sin formar una
+matriz densa de dos contornos. El término sin
+primitiva en el contorno interior se reduce a su
+residuo. El prototipo
+<code>opus_b46_su9_neutral_g5_cauchy_fft.py</code>
+evalúa las 2700 entradas a radios **fijos**
+($6·10·5·9$); en la carta uniforme probada,
+la recurrencia de Cauchy tiene error relativo
+de Frobenius menor que $2·10^{-15}$. También se
+compara una entrada con la doble cuadratura
+directa al mismo regulador.
+
+Esto no certifica el límite numérico de los
+radios. Para ramas fijas y distintas, el trozo
+excluido por elipse de grosor $ε$ tiene cota
+$O(ε^{1/3}(1+|\log ε|))$ en cada entrada:
+la convolución de $|a-c|^{-1}$ con el peso C
+crece a lo sumo como $|a-b_j|^{-2/3}$ cerca
+de una rama; con el peso A, a lo sumo como
+$1+|\log|c-b_j||$. Se obtiene separando la
+distancia al polo y la distancia a la rama
+en dos discos de radio comparable y su
+exterior. Multiplicando por el otro peso
+queda como máximo $r^{-5/3}(1+|\log r|)$.
+Integrar esto en una franja de grosor $ε$
+da la cota. Las constantes dependen de la
+separación de ramas; aún hacen falta cotas
+cuantitativas para certificar el valor al
+límite, y otra carta para ramas complejas.

@@ -1,6 +1,24 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 05:21 CET): corregir antes evita la condición sobre las amplitudes
+## Lo último (19 diciembre, 05:26 CET): equilibrio hasta ocho campos sin restaurar la simetría
+
+La estrella de intensidades distintas, que ya no
+tiene la simetría que prohibía algunas masas, puede
+mantenerse en equilibrio hasta el siguiente orden
+también. He comprobado las 72 ecuaciones neutras
+y 104 formas de contribución independiente de
+las interacciones de siete campos: todas pueden
+compensarse. No ha hecho falta conocer ni ajustar
+los valores físicos de esas amplitudes.
+
+Esto sigue condicionado a la identificación física
+de las interacciones iniciales y su simetría de
+sabores. El siguiente paso es comprobar si el
+fondo corregido permite que las partículas extra
+ganen masa, y si este equilibrio continúa.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-ASIMETRICA-F8.md).
+
+## (19 diciembre, 05:21 CET): corregir antes evita la condición sobre las amplitudes
 
 En la estrella de tres conexiones desiguales quedaba
 una condición nueva al llegar a interacciones de siete

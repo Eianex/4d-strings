@@ -5258,3 +5258,20 @@ reabre. F8 neutral siguiente. D canónica por gauge.
 Perfil/lift físicos condicionados; no vacío/masas.
 Nota OPUS-B46-SU9-ESTRELLA-CORRECCION-CUADRATICA.md
 y scripts star_quadratic.py, star_series.py.
+
+## 2026-12-19 UTC 04:26 · B46 cierre F8 general desigual #690
+
+dot e1ff722. J Hessiano cúbica reducida 20 rank4;
+representante g0 con corrección d2 por dos coords
+ker H5, d3 exacto22 entradas. 104 W7 fuentes
+(80 cadenas,18 traza2,2 traza3,4 pesado), rank7,
+compatibles rank6; Q5=0 y Q5'(d*)=0, P5'
+desconocido sólo contribuye en imagen H5. L1 traza2
+cero, incluidas Cartan visibles. F8 variaciones
+neutras G^T=0, proyección rank3, contenida en
+J de rank4, obstrucción0. Correcciones exactas n_j.
+Por escala √λ y linealidad cualquier W7 bajo lift
+cierra F8 con F8_S previa, D canónica. No todo orden,
+no masas/perfiles/lift físicos demostrados.
+Nota OPUS-B46-SU9-ESTRELLA-ASIMETRICA-F8.md y script
+star_f8_general.py.

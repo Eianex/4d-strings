@@ -6,6 +6,29 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella desigual: cierre F8 neutral para cualquier coeficiente W7 compatible
+
+**19 diciembre UTC, 04:26.** Pin e1ff722. Se resuelve F8
+neutral tras la corrección cuadrática F7, no sólo las
+fuentes espectadoras. Cúbica reducida J rank4 en d*;
+fuente representativa C_s(I,A,AB) en imagen J.
+Ajuste de d2 en ker H5 con dos coordenadas, d3 exacto
+22 entradas resuelve 72 ecuaciones. Después se prueban
+104 variaciones W7 (80 cadenas,18 traza2,2 traza3,
+4 pesado) en Q(ω); gradientes rango7, compatibles
+rango6. Q5 pesado y su derivada dQ5(d*) son cero,
+lo que controla cualquier derivada desconocida de P5.
+Derivadas de valor de inserciones traza2 en d* cero,
+incluidas fuentes Cartan visibles. Las 104 fuentes F8
+variantes anulan tangentes gauge; proyectadas al cociente
+tienen rango3 íntegramente dentro de imagen J (rank4).
+Soluciones n_j exactas; por linealidad y escala √λ
+cierre F8 para cualquier W7 con transporte compatible.
+F8_S cero por resultados anteriores, D canónica por gauge.
+No es teorema todo orden de estrella rota ni masa física:
+quedan W9 y espectro corregido, lift/perfiles físicos.
+[Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-ASIMETRICA-F8.md).
+
 ## SU9 estrella desigual: desaparece la obstrucción W7 con corrección cuadrática
 
 **19 diciembre UTC, 04:21.** Sync principal 1ddcafb6/dev 1b08d524,

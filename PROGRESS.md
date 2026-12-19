@@ -6,6 +6,30 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella desigual: desaparece la obstrucción W7 con corrección cuadrática
+
+**19 diciembre UTC, 04:21.** Sync principal 1ddcafb6/dev 1b08d524,
+Opus-high 8a7f6b8 (B46), Opus-b 050a6360, Astra e19ad924
+(R2336 #691/#692, A29), integración a20f20b4, dot 53c177e.
+En la estrella (1,2,3) la corrección ε³ sola tenía obstrucción
+W7 rank1. Admitiendo ε² d1 con H5 d1=0, la tercera derivada
+de W5 cancela exactamente dicha proyección. Núcleo40,
+gauge20, cúbica en cociente20 con 105 monomios; sólo
+ocho combinaciones activas (seis F, dos C/adj).
+Solución Q(ω) explícita de 19 entradas; en las 72 variables
+ker H5ᵀ(Q2(d*)+g0)=0, g0=C_s(I,A,AB)
+y d2 exacto de 22 entradas. Dos cálculos independientes
+del gradiente cuadrático coinciden componente a componente.
+Para cualquier combinación obstructora λ de las 24
+contracciones, d1=√λ d* cancela la proyección; d2 lineal
+absorbe resto incluido pesado. No se fija λ.
+Las 30 variaciones espectadoras W6 de orden ε²
+(individuales U, simetrizadas t/k) son todas cero.
+Cierre F7 y de fuentes espectadoras F8 bajo perfiles W5
+y lift físico, no todavía F8 neutral general ni
+masas calculadas. D canónica restaurable por gauge.
+[Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-CORRECCION-CUADRATICA.md).
+
 ## SU9 estrella asimétrica: una única condición W7 para la reparación
 
 **19 diciembre UTC, 03:54.** Pin dot c49b022. La ruptura

@@ -5239,3 +5239,22 @@ aportar fuente cuadrática; no no-go. W5 masa rank5,
 W9 test anterior sumado en seis TRI es cero para ambas
 estrellas, no masa física. Siguiente: combinación W7
 o correcciones δ1 no lineales, más lift físico.
+
+## 2026-12-19 UTC 04:21 · B46 SU9 corrección cuadrática #690
+
+Sync main 1ddcafb6, dev 1b08d524, Opus-high 8a7f6b8,
+Opus-b 050a6360, Astra e19ad924 (R2336 #691/692),
+integración a20f20b4, math/main 06f3154, dot 53c177e.
+#130/#605/#606 y task/PR revisadas. H5 asimetría rank32,
+kernel40, gauge20; cociente 14 C/adj y 6 F, cúbica105
+monomios en 8 combinaciones, raíz Q(ω) exacta Hessiano rank4.
+d*=19 entradas, H d*=0, kerHᵀ(Q2(d*)+g0)=0 con g0
+C_s(I,A,AB), d2 22 entradas. Gradiente Taylor completo
+coincide con extracción s²t de cúbica por 72 coordenadas.
+λ arbitrario proyección W7 rank1, d1=√λ d* repara
+sin fijar λ; resto lineal con pesado. Las 30 fuentes
+W6 espectadoras variación cuadrática cero; F8_S no
+reabre. F8 neutral siguiente. D canónica por gauge.
+Perfil/lift físicos condicionados; no vacío/masas.
+Nota OPUS-B46-SU9-ESTRELLA-CORRECCION-CUADRATICA.md
+y scripts star_quadratic.py, star_series.py.

@@ -1,5 +1,14 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · Las reflexiones admiten signos simultáneos
+
+**R2348, álgebra exacta.** Con el giro de orden tres fijado, las
+relaciones del prisma dejan 28 parámetros binarios. Al exigir signo
+positivo para la suma de las cargas quedan 26 y el estabilizador
+permite cuatro patrones. Incluso exigir signo positivo en cada factor
+de las 18 ternas deja 22 parámetros. Falta contrastar estas soluciones
+con la acción física de orden seis antes de sumar amplitudes.
+
 ## 19 de diciembre de 2026 · Seis levantamientos forman una órbita
 
 **R2346 y R2347, álgebra exacta.** Tres reflexiones generan las

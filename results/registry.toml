@@ -16002,3 +16002,15 @@ depends_on = ["R2330", "R2333", "R2345"]
 claim_issue = 720
 assumptions = ["First middle label with invariant last lift chosen by integral rotation differences", "Lattice action only, without twisted intertwiners"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2348"
+title = "Simultaneous binary prism lifts admit positive transport on all 18 triples but leave stabilizer signs undetermined"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2334", "R2347"]
+claim_issue = 722
+assumptions = ["Integral lattice with fixed bilinear cocycle and unsigned order-three rotation", "Invariant last lift and closed triples of R2347, before twisted vertex phases"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]

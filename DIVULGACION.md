@@ -1,6 +1,22 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, decimosexta sesión): seis soluciones en un prisma triangular
+## Lo último (19 de diciembre, decimoséptima sesión): el prisma admite una elección común de signos
+
+Una reflexión puede dejar una carga en su sitio y aun así cambiar el
+signo del estado cuántico. Si dos recorridos llevan a la misma carga
+con signos opuestos, sus contribuciones podrían cancelarse.
+
+Hemos exigido que las tres reflexiones del prisma funcionen juntas.
+Hay seis vértices y tres orientaciones, así que hemos comprobado
+6 × 3 = 18 configuraciones. Existe una misma elección que conserva el
+signo de cada factor en todas ellas.
+
+**Comprobado por código en la red de cargas.** Incluso si fijamos el
+signo total, la reflexión que deja quieto un vértice permite conservar
+los tres signos o invertir dos de ellos. Falta averiguar qué elección
+realizan los estados de la cuerda y si la interacción sobrevive.
+
+## 19 de diciembre (decimosexta sesión): seis soluciones en un prisma triangular
 
 Antes de sumar seis posibles contribuciones a una interacción, conviene
 averiguar qué relación tienen entre sí. Las seis soluciones que encontramos

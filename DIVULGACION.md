@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## (19 diciembre): seis posiciones integradas en una configuración fija
+
+La cuenta numérica ya integra las otras cuatro
+posiciones ordinarias junto con la pareja inicial.
+En una configuración de ramas, dos cálculos
+independientes dan prácticamente el mismo valor
+complejo. Aún hay que certificar el error y sumar
+sobre las configuraciones de ramas.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-SEIS-ORDINARIOS-G5.md).
+
 ## (19 diciembre): la primera integración física parcial ya tiene recinto
 
 La cuenta de A₂ y C₁ ya excluye cero con un

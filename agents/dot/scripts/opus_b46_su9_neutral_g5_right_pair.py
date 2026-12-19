@@ -6,7 +6,9 @@ The fixture is the projected kinematics of the checked physical 8a7f6b8 pin.
 """
 
 import subprocess
+from concurrent.futures import ThreadPoolExecutor
 from fractions import Fraction as F
+from functools import lru_cache
 from itertools import combinations, product
 from json import loads
 from math import lcm
@@ -24,15 +26,25 @@ def _cv(x):
     return complex(x.evalf(30) if hasattr(x, "evalf") else x)
 
 
-def right_values(dat, positions, engine, mode=0):
+@lru_cache(maxsize=2)
+def _frames(G):
+    return opt_coeff(G)
+
+
+def right_values(dat, positions, engine, mode=0, omit=(11, 15, 3), *, axial=None, workers=1):
     import subprocess
 
     _, legs, pp, G, roots = dat
-    eps, cs = opt_coeff(G)
-    # Use the same positions and pictures as the checked production frame.
-    omit = (11, 15, 3)
+    eps, cs = _frames(sp.ImmutableMatrix(G))
     opts, C, K = factors(legs, pp, G, roots, omit, eps, cs[mode])
     n = len(legs)
+    if axial is not None:
+        assert omit[:2] == (11, 15)
+        assert len(axial) == 12 and len(set(axial)) == 12
+
+        def slot_exp(i, a, c):
+            return K[i, c, a, 0][1] if i < c else K[c, i, 0, a][1]
+
     sc = lcm(*(x.denominator for p in pp for x in p))
     target = tuple(int(-sum(p[j] for p in pp) * sc) for j in range(6))
     counts = tuple(int(-1 - sum(h[j] for g, u, h in legs)) for j in range(3))
@@ -46,7 +58,18 @@ def right_values(dat, positions, engine, mode=0):
         lines.append(str(len(opts[i])))
         for a, (j, r) in enumerate(opts[i]):
             inr = tuple(int(j == k) for k in range(3)) + tuple(int(sc * x) for x in r)
-            lines.append(" ".join(map(str, inr)) + " " + zstr(_cv(C[i, a])))
+            line = " ".join(map(str, inr)) + " " + zstr(_cv(C[i, a]))
+            if axial is not None:
+                bit = 0
+                if i not in (11, 15):
+                    e = slot_exp(i, a, 11)
+                    assert e == slot_exp(i, a, 15) and e in (0, 1)
+                    if i in axial:
+                        bit = e * (1 << axial.index(i))
+                    else:
+                        assert e == int(i in (16, 17))
+                line += " " + str(bit)
+            lines.append(line)
     ei = []
     for i, j in combinations(perm, 2):
         for a, b in product(range(len(opts[i])), range(len(opts[j]))):
@@ -56,14 +79,44 @@ def right_values(dat, positions, engine, mode=0):
             else:
                 s, e = K[j, i, b, a]
                 ei.append((j, i, s, e))
-    lines.append(str(len(positions)))
-    for pos in positions:
-        lines.extend(zstr(s * (pos[i] - pos[j]) ** e) for i, j, s, e in ei)
-    raw = subprocess.run(
-        [str(engine)], input="\n".join(lines) + "\n", text=True, capture_output=True, check=True
-    ).stdout
-    rows = [line.split() for line in raw.splitlines()]
-    assert len(rows) == len(positions) and all(int(row[0]) == 3110400 for row in rows)
+    if axial is not None:
+        assert K[11, 15, 0, 0] == (1, 0)
+        ei = [(i, j, 1, 0) if i in (11, 15) or j in (11, 15) else (i, j, s, e) for i, j, s, e in ei]
+    header = "\n".join(lines) + "\n"
+    blocks = ["\n".join(zstr(s * (pos[i] - pos[j]) ** e) for i, j, s, e in ei) for pos in positions]
+
+    def evaluate(group):
+        raw = subprocess.run(
+            [str(engine)] + (["--axial"] if axial is not None else []),
+            input=header + str(len(group)) + "\n" + "\n".join(group) + "\n",
+            text=True,
+            capture_output=True,
+            check=True,
+        ).stdout
+        return [line.split() for line in raw.splitlines()]
+
+    assert workers >= 1 and blocks
+    size = (len(blocks) + workers - 1) // workers
+    groups = [blocks[i : i + size] for i in range(0, len(blocks), size)]
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        rows = [row for block in pool.map(evaluate, groups) for row in block]
+    assert len(rows) == len(positions) and all(int(row[0]) == int(rows[0][0]) for row in rows)
+    if omit == (11, 15, 3):
+        assert int(rows[0][0]) == 3110400
+    if axial is not None:
+        out = []
+        for row in rows:
+            assert len(row) == 2 + 4 * int(row[1])
+            values = {}
+            count = 0
+            for mask, n, re, im in zip(*(iter(row[2:]),) * 4, strict=True):
+                key = int(mask)
+                assert key.bit_count() == 8 and key not in values
+                values[key] = complex(float(re), float(im))
+                count += int(n)
+            assert count == int(row[0])
+            out.append(values)
+        return out
     return np.array([complex(float(re), float(im)) for _, re, im in rows])
 
 

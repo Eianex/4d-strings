@@ -104,13 +104,14 @@ def extend(data, args, R, ds, stop, W9=(), *, modulus=None):
     )
     raw = {}
     for n in range(len(ds) + 1, stop + 1):
-        S = Series(A, B, fs, ds, n, parameters=R)
+        S = Series(A, B, fs, ds, n, parameters=R, modulus=modulus)
         u = coeff(S, S.gradient(terms5()), n)
-        v = coeff(S, S.gradient(W7_REP), n - 2)
+        T7 = Series(A, B, fs, ds[: n - 2], n - 2, parameters=R, modulus=modulus)
+        v = coeff(T7, T7.gradient(W7_REP), n - 2)
         b = [a + c for a, c in zip(u, v, strict=True)]
         if W9 and n >= 4:
             # Only the shorter jet of the later potential enters.
-            T = Series(A, B, fs, ds[: n - 4], n - 4, parameters=R)
+            T = Series(A, B, fs, ds[: n - 4], n - 4, parameters=R, modulus=modulus)
             b = [a + c for a, c in zip(b, coeff(T, T.gradient(W9), n - 4), strict=True)]
         if modulus is not None:
             b = [v.rem(modulus) for v in b]

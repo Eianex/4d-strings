@@ -6,7 +6,7 @@ from pathlib import Path
 
 import sympy as sp
 from opus_b46_su9_star_f10_d2 import K, coeff, extend, matrix_map, ring, solver
-from opus_b46_su9_star_f12_channels import Series, point, simp, w6_rows
+from opus_b46_su9_star_f12_channels import Series, model, point, simp, w6_rows
 from opus_b46_su9_star_f14_conic import chart, conic, quotient_lift, ring_for, w6co
 from opus_b46_su9_star_quadratic import dm
 
@@ -76,15 +76,19 @@ def at_two_roots(data, args, W9, ds, m, stop=10):
 
 
 def verify_w6(data, R, jets, mod, last=9):
-    S = Series(*data[:3], jets[: last - 1], last, parameters=R)
+    S = Series(*data[:3], jets[: last - 1], last, parameters=R, modulus=mod)
     w = w6_rows(S)
     for k in range(last + 1):
         assert not any(v.rem(mod) for v in coeff(S, w, k)), k
 
 
-def from_fixture(path, *, order=15, calibration=None):
+def from_fixture(path, *, order=15, calibration=None, stop=None):
     """Regenerate the two-root witness from d2 and the compact free-jet coordinates."""
-    data, args, W9, ref = point() if calibration is None else calibration
+    if calibration is None:
+        data, args, W9 = model()
+        ref = (args[0],)
+    else:
+        data, args, W9, ref = calibration
     payload = json.loads(path.read_text())
     R, _ = ring("q", K)
 
@@ -105,9 +109,14 @@ def from_fixture(path, *, order=15, calibration=None):
         x = [decode(payload[f"free_d{k}"].get(str(j), {})) for j in range(N.cols)]
         jets[-1] = [a + b for a, b in zip(jets[-1], delta(x), strict=True)]
         extend(data, args, R, jets, k + 1, W9, modulus=m)
-    extend(data, args, R, jets, order - 5, W9, modulus=m)
-    verify_w6(data, R, jets, m, last=order - 6)
-    print(f"Exact fixture: neutral F{order} and every W6 jet pass", flush=True)
+    target = order - 5 if stop is None else stop
+    assert target >= len(jets)
+    extend(data, args, R, jets, target, W9, modulus=m)
+    if stop is None:
+        verify_w6(data, R, jets, m, last=order - 6)
+        print(f"Exact fixture: neutral F{order} and every W6 jet pass", flush=True)
+    else:
+        print(f"Exact fixture: neutral prefix through t^{target}", flush=True)
     return data, R, jets, m
 
 

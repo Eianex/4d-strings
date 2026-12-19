@@ -11,8 +11,9 @@ from sympy.polys.rings import ring
 
 
 class Series:
-    def __init__(self, A, B, fs, directions, n, parameters=None):
+    def __init__(self, A, B, fs, directions, n, parameters=None, *, modulus=None):
         self.n = n
+        self.modulus = modulus
         self.coefficients = K if parameters is None else parameters.to_domain()
         self.R, self.e = ring("e", self.coefficients)
         e = self.e
@@ -81,6 +82,8 @@ class Series:
                 if i + j <= self.n:
                     k = (i + j,)
                     out[k] = out.get(k, z) + x * y
+        if self.modulus is not None:
+            out = {k: v.rem(self.modulus) for k, v in out.items()}
         return self.R.from_dict({k: v for k, v in out.items() if v})
 
     def dot(self, a, b):

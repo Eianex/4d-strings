@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): dos soluciones formales hasta F18
+
+Los dos testigos pasan un orden más. Los términos
+neutros de doce fundamentales de W16 y W18 ya
+no tienen que ponerse a cero. Esto no sustituye
+el cálculo del superpotencial físico.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F18-D8.md).
+
 ## (19 diciembre): se cubre también la parte con propagadores
 
 Los términos neutros con doce fundamentales ya

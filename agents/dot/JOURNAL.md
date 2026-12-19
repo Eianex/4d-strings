@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC 15:43 · B46 SU9, certificado F18
+
+d8 usa las cuatro columnas fijas y elimina W6 a
+t¹²; neutro verificado a t¹³. La semilla guarda
+d7/d8 exactos. El certificado de U invariante,
+H/U escalar y dos ranuras alternantes pasa en
+t⁶ y t¹⁰; extremos cortos verificados y mapas
+largos por producto exterior mixto. W16 y W18
+neutros de doce F admisibles, sector espectador
+sin fuentes de doce F hasta F19. Sigue el resto F19.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F18-D8.md).
+
 ## 2026-12-19 UTC 15:36 · B46 SU9, árboles W18 neutros
 
 Punto de partida 6b21739. Q5 tras la inversa:

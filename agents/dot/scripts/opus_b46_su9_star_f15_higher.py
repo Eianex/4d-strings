@@ -61,7 +61,7 @@ def fast_wedge(S):
     return three
 
 
-def short_rows(data, R, ds, m, order=15):
+def short_rows(data, R, ds, m, order=15, *, skip_w10=False):
     """Direct W8, W10 and the short heavy endpoints, including full F14 preservation."""
     A, B, fs = data[:3]
     _, L = exterior_frame(A)
@@ -101,10 +101,49 @@ def short_rows(data, R, ds, m, order=15):
             r = [U.dot(c, a) for c in (U.C, U.Cs)]
             for k in (ku - 1, ku):
                 z(coeff(U, r, k))
-        for w in words_up_to(5):
-            b = sumw([fv(w, t) for t in triples])
-            z(coeff(V, [V.dot(c, b) for c in (V.C, V.Cs)], kv))
+        if not skip_w10:
+            for w in words_up_to(5):
+                b = sumw([fv(w, t) for t in triples])
+                z(coeff(V, [V.dot(c, b) for c in (V.C, V.Cs)], kv))
         print(f"F{order} short spectator fibre", i, "passed", flush=True)
+
+
+def short_struct(data, R, ds, m, order):
+    """Use all-word tensor control at the short jets, or enumerate."""
+    ku, kv = order - 8, order - 10
+    try:
+        # This also covers the Q7/Q8 projections and W10 direct:
+        # their identical neutral/twisted flavour sums need fewer jets.
+        structural_long(data, R, ds, m, order, jet=ku)
+    except AssertionError as exc:
+        print(f"F{order} W8 tensor criterion unavailable: {exc}", flush=True)
+        try:
+            structural_long(data, R, ds, m, order, jet=kv)
+        except AssertionError as inner:
+            print(f"F{order} W10 tensor criterion unavailable: {inner}; enumerate", flush=True)
+            return short_rows(data, R, ds, m, order)
+        return short_rows(data, R, ds, m, order, skip_w10=True)
+    A, B, fs = data[:3]
+    _, L = exterior_frame(A)
+    P = matrix_map(L.inv()[2:, :], R)
+    N = matrix_map(L[:, :2].T, R)
+    S = reducer(R, m)
+    U = S(A, B, fs, ds[:ku], ku, parameters=R)
+    V = S(A, B, fs, ds[:kv], kv, parameters=R)
+    for r in dressed_covectors(V):
+        for k in (kv - 1, kv):
+            assert not any(v.rem(m) for v in N(coeff(V, r, k)))
+    q5 = sumw(
+        [[U.cv(c) * val for val in dressed_wedge(U, t, w)] for t, w, s, c in terms5() if s == "s"]
+    )
+    for k in (ku - 1, ku):
+        assert not any(v.rem(m) for v in P(coeff(U, q5, k)))
+    for i, t0 in FIBRES.items():
+        mono = i in (2, 5, 8)
+        for v in q6(U, mono, spectator_triads(i, t0)):
+            for k in (ku - 1, ku):
+                assert not any(x.rem(m) for x in P(coeff(U, v, k)))
+    print(f"F{order} short endpoints and all direct channels verified", flush=True)
 
 
 def graded_pool(S, m):
@@ -165,31 +204,35 @@ def word_assignments(F):
             yield from product(*(F[i] for i in k))
 
 
-def structural_long(data, R, ds, m, order=17):
-    """Check all direct words via U invariance and two-slot Z antisymmetry.
-
-    Words preserve U and act as scalars on H/U. To survive quotienting
-    Lambda³H by Lambda²U wedge H, a contraction must place two of its
-    inputs in Z, and pair them alternately. The remaining input is
-    unrestricted (including a Z vector that a word maps into U).
-    """
+def structural_long(data, R, ds, m, order=17, *, jet=None):
+    """Check all direct words via U invariance and the two-slot Z tensor."""
     A, B, fs = data[:3]
     H, L = exterior_frame(A)
-    n = order - 12
+    n = order - 12 if jet is None else jet
     T = reducer(R, m)(A, B, fs, ds[:n], n, parameters=R)
     h, hi = T.mat(H), T.mat(H.inv())
 
     def iszero(v):
         return not any(x.rem(m) for x in v.values())
 
-    for M in (T.A, T.B):
+    for name, M in zip(("A", "B"), (T.A, T.B), strict=True):
         M = T.mm(T.mm(hi, M), h)
-        assert all(iszero(M[i][j]) for i, j in product((2, 3), (0, 1)))
-        assert all(iszero(v) for v in (M[2][3], M[3][2], M[2][2] - M[3][3]))
+        assert all(iszero(M[i][j]) for i, j in product((2, 3), (0, 1))), (name, "U")
+        assert all(iszero(v) for v in (M[2][3], M[3][2], M[2][2] - M[3][3])), (
+            name,
+            "H/U",
+        )
     for C in (T.C, T.Cs):
-        assert all(iszero(v) for v in T.mm([C], T.mat(L[:, :2]))[0])
+        assert all(iszero(v) for v in T.mm([C], T.mat(L[:, :2]))[0]), "terminal"
 
+    # For any word W, choose its scalar s(W) on H/U and replace
+    # W = s(W) I + defective word. A defect has image in U.
+    # A term with >=2 defects has two inputs in U: it is in N.
+    # The terms with one defect use only the antisymmetrization
+    # tensor on the two other slots, and the zero-defect term is
+    # the projection of the identity assignment.
     f = [T.mv(hi, v) for v in T.fs]
+    defect_pool = None
     for i, t0 in [(0, None), *FIBRES.items()]:
         if t0 is None:
             ts = orders()
@@ -198,6 +241,7 @@ def structural_long(data, R, ds, m, order=17):
             ts = spectator_triads(i, t0)
             if not mono:
                 ts = [*ts, *[(t[1], t[0], t[2]) for t in ts]]
+        tensors = [[], [], []]
         for k, u in product(range(3), range(4)):
             i0, j = [a for a in range(3) if a != k]
             x = sum(
@@ -210,8 +254,27 @@ def structural_long(data, R, ds, m, order=17):
                 ),
                 T.R.zero,
             )
-            assert iszero(x), (i, k, u)
-        print(f"F{order} structural all-word direct fibre", i, "passed", flush=True)
+            tensors[k].append(T.tr(x))
+        if not all(iszero(x) for v in tensors for x in v):
+            ident = [
+                sum(((-1) ** k * v[u] for k, v in enumerate(tensors)), T.R.zero) for u in range(2)
+            ]
+            assert all(iszero(p) for p in ident), (i, "identity")
+            if defect_pool is None:
+                defect_pool = []
+                for group in graded_pool(T, m):
+                    for word in group:
+                        W = T.mm(T.mm(hi, word), h)
+                        defect_pool.append(
+                            [
+                                [W[a][b] - (W[2][2] if a == b else 0) for b in range(4)]
+                                for a in range(2)
+                            ]
+                        )
+            for k, v in enumerate(tensors):
+                for j, W in enumerate(defect_pool):
+                    assert all(iszero(x) for x in T.mv(W, v)), (i, k, j, "defect")
+        print(f"F{order} structural all-word direct fibre", i, "jet", n, "passed", flush=True)
 
 
 def long_direct(data, R, ds, m, order=15):

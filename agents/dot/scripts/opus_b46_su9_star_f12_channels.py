@@ -18,9 +18,19 @@ from opus_b46_su9_star_w9_w6 import COEFFICIENTS, WORDS, representative, unequal
 from opus_b46_su9_w5_matched_triangles import EXT
 
 
-def point(d2_offsets=None):
+def model():
     data = unequal_hessian()
     args = certificate(*data)
+    W9 = [
+        (t, w, s, coef * c)
+        for (ww, ss), c in zip(WORDS, COEFFICIENTS, strict=True)
+        for t, w, s, coef in terms7(ww, ss)
+    ]
+    return data, args, W9
+
+
+def point(d2_offsets=None):
+    data, args, W9 = model()
     D2, _ = representative(*data, *args)
     if d2_offsets is not None:
         Q, J = args[-2:]
@@ -31,11 +41,6 @@ def point(d2_offsets=None):
         D2 = simp(D2 + N * d)
     R, _ = ring("q", K)
     ds = [[R(K.from_sympy(x)) for x in v] for v in (args[0], D2)]
-    W9 = [
-        (t, w, s, coef * c)
-        for (ww, ss), c in zip(WORDS, COEFFICIENTS, strict=True)
-        for t, w, s, coef in terms7(ww, ss)
-    ]
     extend(data, args, R, ds, 7, W9)
     point0 = [sp.Matrix([K.to_sympy(v.const()) for v in d]) for d in ds]
     return data, args, W9, point0

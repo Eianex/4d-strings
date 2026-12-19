@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: dos testigos formales hasta F18
+
+**19 diciembre UTC.** d8 vuelve a reparar las 30
+filas W6 y el neutro pasa t¹³ en las dos raíces.
+Los canales de tres F pasan con la estructura
+de U,Z a décimo y sexto jet, más los extremos
+cortos. El certificado admite simultáneamente
+los términos neutros de doce F W16 y W18.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F18-D8.md).
+
 ## SU9 estrella: sector neutro de doce F completo en F18
 
 **19 diciembre UTC.** Los árboles W18 también pasan

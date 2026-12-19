@@ -79,7 +79,10 @@ def chart(data, args, D2, stop=5):
     return R, p, ds, raw
 
 
-def extend(data, args, R, ds, stop, W9=()):
+def extend(data, args, R, ds, stop, W9=(), *, modulus=None):
+    """Repair neutral jets, optionally modulo a monic polynomial in R."""
+    if modulus is not None:
+        assert modulus.ring == R and modulus.LC == K.one
     A, B, fs, H, _ = data
     d = args[0]
     G, Q, J = args[-3:]
@@ -109,6 +112,8 @@ def extend(data, args, R, ds, stop, W9=()):
             # Only the shorter jet of the later potential enters.
             T = Series(A, B, fs, ds[: n - 4], n - 4, parameters=R)
             b = [a + c for a, c in zip(b, coeff(T, T.gradient(W9), n - 4), strict=True)]
+        if modulus is not None:
+            b = [v.rem(modulus) for v in b]
         assert not any(ward(b))
         jcoord = jsolve([-x for x in qT(b)])
         delta = qmap(jcoord)

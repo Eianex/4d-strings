@@ -19,9 +19,9 @@ al mismo estado sólo difieren por su estabilizador.
 
 Las ternas ordenadas (0,2,8), (4,5,6), (1,3,7),
 respectivamente, se transportan **sin permutar las
-tres posiciones de una contracción**: R01 intercambia
-la primera y la tercera y fija la segunda; R35
-intercambia la segunda y la tercera y fija la primera.
+tres posiciones de una contracción**. R01 intercambia
+las ternas primera y tercera y fija la segunda; R35
+intercambia las ternas segunda y tercera y fija la primera.
 Ambos mapas fijan A, B y las dos especies de C.
 Los signos − de los tres F compensan el carácter
 del superpotencial. Por tanto, si el lift físico

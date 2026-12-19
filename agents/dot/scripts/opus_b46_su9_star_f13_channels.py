@@ -48,52 +48,56 @@ def wedges_onejet(S, triples, pool):
             )
 
 
-def check_f13(data, ds):
+def check_f13(data, ds, *, series=Series, simplify=simp):
     A, B, fs = data[:3]
     _, L = exterior_frame(A)
-    P = simp(L.inv()[2:, :])
-    U = Series(A, B, fs, ds[:5], 5)
-    V = Series(A, B, fs, ds[:3], 3)
-    T = Series(A, B, fs, ds[:1], 1)
-    S = Series(A, B, fs, ds[:6], 7)
+    P = simplify(L.inv()[2:, :])
+    U = series(A, B, fs, ds[:5], 5)
+    V = series(A, B, fs, ds[:3], 3)
+    T = series(A, B, fs, ds[:1], 1)
+    S = series(A, B, fs, ds[:6], 7)
     assert not any(S.extract(w6_rows(S), 7))
     for r in dressed_covectors(V):
         for j in range(4):
-            assert not any(simp(V.extract(r, j).T * L[:, :2]))
+            assert not any(simplify(V.extract(r, j).T * L[:, :2]))
     Q5 = sumw(
         [[U.cv(c) * v for v in dressed_wedge(U, t, w)] for t, w, s, c in terms5() if s == "s"]
     )
     for j in range(6):
-        assert not any(simp(P * U.extract(Q5, j)))
+        assert not any(simplify(P * U.extract(Q5, j)))
     split = [*words3(), *short(), ((), (), ())]
     for w in split:
         q7 = sumw([dressed_wedge(V, t, w) for t in orders()])
         for j in range(4):
-            assert not any(simp(P * V.extract(q7, j)))
+            assert not any(simplify(P * V.extract(q7, j)))
     pool = onejet_pool(T)
     for v in wedges_onejet(T, orders(), pool):
         for j in (0, 1):
-            assert not any(simp(P * T.extract(v, j)))
+            assert not any(simplify(P * T.extract(v, j)))
     for i, t0 in FIBRES.items():
         mono = i in (2, 5, 8)
         ts = spectator_triads(i, t0)
         for v in q6(U, mono, ts):
             for j in range(6):
-                assert not any(simp(P * U.extract(v, j)))
+                assert not any(simplify(P * U.extract(v, j)))
         for w in split:
             v = source(U, ts, w, mono)
             u = source(V, ts, w, mono)
-            assert not any(U.extract([U.dot(c, v) for c in (U.C, U.Cs)], 5))
+            g = [U.dot(c, v) for c in (U.C, U.Cs)]
+            for j in range(6):
+                assert not any(U.extract(g, j))
             for j in range(4):
-                assert not any(simp(P * V.extract(u, j)))
+                assert not any(simplify(P * V.extract(u, j)))
         for w in words_up_to(5):
             v = source(V, ts, w, mono)
-            assert not any(V.extract([V.dot(c, v) for c in (V.C, V.Cs)], 3))
+            g = [V.dot(c, v) for c in (V.C, V.Cs)]
+            for j in range(4):
+                assert not any(V.extract(g, j))
         count = 0
         triples = ts if mono else [*ts, *[(t[1], t[0], t[2]) for t in ts]]
         for v in wedges_onejet(T, triples, pool):
             for j in (0, 1):
-                assert not any(simp(P * T.extract(v, j)))
+                assert not any(simplify(P * T.extract(v, j)))
             assert not any(T.extract([T.dot(c, v) for c in (T.C, T.Cs)], 1))
             count += 1
         assert count == 351

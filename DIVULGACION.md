@@ -1,6 +1,15 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 12:22 CET): qué distingue las dos fuentes W6
+## Lo último (19 diciembre): F14 sin pedir igualdad de amplitudes W6
+
+Dos elecciones exactas del mismo modelo hacen desaparecer
+los términos W6 uno a uno hasta F14. Ya no hay que suponer
+que sus amplitudes sean iguales. En el siguiente orden
+la misma familia ya no puede anularlos uno a uno.
+No es aún un vacío físico.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F14-CONICA.md).
+
+## (19 diciembre, 12:22 CET): qué distingue las dos fuentes W6
 
 Las dos fuentes tienen el mismo tipo de cubierta,
 pero sus cortes izquierdos contienen pesos distintos.

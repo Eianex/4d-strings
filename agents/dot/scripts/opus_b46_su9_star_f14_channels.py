@@ -51,8 +51,8 @@ def second_wedges(S, F, triples):
             yield sumw([S.wedge(*(w[f] for w, f in zip(W, t, strict=True))) for t in triples])
 
 
-def check_internal(S, L):
-    P = simp(L.inv()[2:, :])
+def check_internal(S, L, simplify=simp):
+    P = simplify(L.inv()[2:, :])
     N = L[:, :2]
     for w in words_up_to(5):
         cols = []
@@ -65,49 +65,49 @@ def check_internal(S, L):
             cols.append(S.wedge(*ff))
         v = S.mm([list(row) for row in zip(*cols, strict=True)], S.Ai)
         M = sp.Matrix.vstack(*(S.extract(row, 2).T for row in v))
-        assert not any(simp(P * M * N))
+        assert not any(simplify(P * M * N))
 
 
-def check_f14_higher(data, ds):
+def check_f14_higher(data, ds, *, series=Series, simplify=simp):
     A, B, fs = data[:3]
     _, L = exterior_frame(A)
-    P = simp(L.inv()[2:, :])
-    U = Series(A, B, fs, ds[:6], 6)
-    V = Series(A, B, fs, ds[:4], 4)
-    T = Series(A, B, fs, ds[:2], 2)
+    P = simplify(L.inv()[2:, :])
+    U = series(A, B, fs, ds[:6], 6)
+    V = series(A, B, fs, ds[:4], 4)
+    T = series(A, B, fs, ds[:2], 2)
     for r in dressed_covectors(V):
-        assert not any(simp(V.extract(r, 4).T * L[:, :2]))
-    check_internal(T, L)
+        assert not any(simplify(V.extract(r, 4).T * L[:, :2]))
+    check_internal(T, L, simplify)
     for r in dressed_covectors(T, words_up_to(5)):
-        assert not any(simp(T.extract(r, 2).T * L[:, :2]))
+        assert not any(simplify(T.extract(r, 2).T * L[:, :2]))
     Q5 = sumw(
         [[U.cv(c) * v for v in dressed_wedge(U, t, w)] for t, w, s, c in terms5() if s == "s"]
     )
-    assert not any(simp(P * U.extract(Q5, 6)))
+    assert not any(simplify(P * U.extract(Q5, 6)))
     ws = [*words3(), *short(), ((), (), ())]
     for w in ws:
         q7 = sumw([dressed_wedge(V, t, w) for t in orders()])
-        assert not any(simp(P * V.extract(q7, 4)))
+        assert not any(simplify(P * V.extract(q7, 4)))
     pool = second_pool(T)
     for v in second_wedges(T, pool, orders()):
-        assert not any(simp(P * T.extract(v, 2)))
+        assert not any(simplify(P * T.extract(v, 2)))
     for i, t0 in FIBRES.items():
         mono = i in (2, 5, 8)
         ts = spectator_triads(i, t0)
         for v in q6(U, mono, ts):
-            assert not any(simp(P * U.extract(v, 6)))
+            assert not any(simplify(P * U.extract(v, 6)))
         for w in ws:
             u = source(U, ts, w, mono)
             v = source(V, ts, w, mono)
             assert not any(U.extract([U.dot(c, u) for c in (U.C, U.Cs)], 6))
-            assert not any(simp(P * V.extract(v, 4)))
+            assert not any(simplify(P * V.extract(v, 4)))
         for w in words_up_to(5):
             v = source(V, ts, w, mono)
             assert not any(V.extract([V.dot(c, v) for c in (V.C, V.Cs)], 4))
         triples = ts if mono else [*ts, *[(t[1], t[0], t[2]) for t in ts]]
         count = 0
         for v in second_wedges(T, pool, triples):
-            assert not any(simp(P * T.extract(v, 2)))
+            assert not any(simplify(P * T.extract(v, 2)))
             assert not any(T.extract([T.dot(c, v) for c in (T.C, T.Cs)], 2))
             count += 1
         assert count == 2943

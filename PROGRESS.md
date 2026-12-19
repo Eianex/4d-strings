@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: dos testigos F14 sin ajustar W6
+
+**19 diciembre UTC.** El corte d2 de dimensiones 16→9→5
+reduce W6 a rango cuatro y una cónica lisa. Dos puntos
+de su sección cuadrática pasan los jets neutros 8/9
+y los canales espectadores de F14 con las 30 fuentes
+W6 nulas por separado. Dos resultantes coprimos excluyen
+la misma cancelación de F15 en toda esa cónica fijada.
+W9 sigue siendo la elección formal anterior.
+[Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F14-CONICA.md).
+
 ## SU9 estrella: bloque derecho W6 y cortes de los tres U
 
 **19 diciembre UTC, 11:22.** S3 relaciona las posiciones

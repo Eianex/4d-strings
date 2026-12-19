@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-19 UTC 12:07 · B46 SU9, cónica W6 a F14
+
+main d21cc47; dev ed1d7d3; dot 0111e4b;
+Opus-high 08a8e51 (físico 8a7f6b8), Opus-b 92e481b,
+Astra 3bb62d4 (R2344, #715/#716). El transporte refinado
+de Astra es otro bloque. #130/#605/#606/#690 revisados.
+Rangos 7, 4 y 4 en las sucesivas restricciones sobre d2.
+Dos puntos de grado dos sobre Q(√−3), con W9 previo
+y W11/W13 neutros cero. Jets neutros 8/9 y espectadores
+F14 certificados; el cruce a F15 en la misma cónica
+falla fuente por fuente (dos resultantes coprimos).
+[Detalle](OPUS-B46-SU9-ESTRELLA-F14-CONICA.md).
+
 ## 2026-12-19 UTC 11:07 · B46 SU9, bloque físico parcial de W6-U
 
 main d21cc47; dev ed1d7d3; dot 8b82880; Astra fea8f70

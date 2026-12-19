@@ -10,10 +10,12 @@ F18, el residuo W6 a t¹³ tiene las mismas 18
 filas U no nulas y está en la imagen de rango
 cuatro de las columnas 1,2,7,9. Se obtiene una
 corrección d9 en el cociente cuadrático exacto.
-Esto no es por sí solo un certificado F19:
-hay que reconstruir el neutro hasta t¹⁴,
-verificar nuevamente W6 y pasar los extremos
-y directos cortos a los nuevos jets.
+También se ha reconstruido y verificado
+el neutro hasta t¹⁴ y las 30 filas W6 hasta
+t¹³ en las dos raíces. La semilla compartida
+incluye los cuatro coeficientes libres d9.
+Todavía no es un certificado F19: faltan
+los extremos y directos cortos a los nuevos jets.
 
 ## Lo que ya se puede separar
 
@@ -44,9 +46,8 @@ diferencial. Se usa el subespacio correcto
 de cuatro columnas, no un argumento sólo
 por conteo de dimensiones.
 
-Queda comprobar, en particular, W8 hasta
-t¹¹ y las nuevas proyecciones y covectores
-cortos. El cribado de doce F espectadoras
+Queda comprobar W8 hasta t¹¹ y las nuevas
+proyecciones y covectores cortos. El cribado de doce F espectadoras
 [ya cubre F19](OPUS-B46-SU9-ESTRELLA-W17-DOCE-F.md),
 pero no la totalidad del neutro F19 con
 coeficientes arbitrarios ni los perfiles

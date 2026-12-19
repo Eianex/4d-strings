@@ -11,8 +11,8 @@ que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 **19 diciembre UTC.** El residuo W6 a t¹³ cae en
 las mismas cuatro columnas. Las cuatro direcciones
 de d9 conservan el control W10 a t⁹; las palabras
-largas sólo ven jets anteriores. Quedan el nuevo
-neutro y los canales cortos.
+largas sólo ven jets anteriores. El neutro pasa t¹⁴ y W6 t¹³ en las dos raíces.
+Quedan los canales cortos.
 [Diagnóstico](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-DIAGNOSTICO.md).
 
 ## SU9 estrella: dos testigos formales hasta F18

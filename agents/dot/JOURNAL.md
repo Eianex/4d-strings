@@ -6,8 +6,8 @@ Punto de partida 7fc7774. Residuo bruto W6 a t¹³:
 18 filas U, en la imagen de rango cuatro existente.
 Las cuatro tangentes d9 preservan el subespacio,
 los dos covectores y los 120 tensores alternantes;
-W10 a t⁹ y el largo quedan controlados. Quedan
-el neutro a t¹⁴ y W8/extremos cortos.
+W10 a t⁹ y el largo quedan controlados. Neutro
+a t¹⁴ y W6 a t¹³ verificados; queda W8/extremos cortos.
 [Diagnóstico](OPUS-B46-SU9-ESTRELLA-F19-DIAGNOSTICO.md).
 
 ## 2026-12-19 UTC 15:43 · B46 SU9, certificado F18

@@ -185,15 +185,16 @@ def local_screen(saved, right, mom, sing, fam, *, higher=False):
     X = (xg, xh, xp)
     adj = []
     if higher:
-        g, h = (3, 1), (Fraction(-1, 2), 0, Fraction(-1, 2))
-        moment = set()
-        for i in (5, 6, 7):
-            for j, k in ((i, 8), (8, i)):
-                v = q(tuple(a - b for a, b in zip(weights[j], weights[k], strict=True)))
-                (p,) = mom[g, v, h]
-                moment.add(tuple(p))
-        (p,) = moment
-        adj = [(g, h, p)] * 2
+        h = (Fraction(-1, 2), 0, Fraction(-1, 2))
+        for g in ((3, 1), (3, 0)):
+            moment = set()
+            for i in (5, 6, 7):
+                for j, k in ((i, 8), (8, i)):
+                    v = q(tuple(a - b for a, b in zip(weights[j], weights[k], strict=True)))
+                    (p,) = mom[g, v, h]
+                    moment.add(tuple(p))
+            (p,) = moment
+            adj.append((g, h, p))
     L = lcm(*(x.denominator for _, _, p in fs + Cs + list(S.values()) + [X] + adj for x in p))
 
     @cache
@@ -320,20 +321,27 @@ def local_screen(saved, right, mom, sing, fam, *, higher=False):
     if higher:
         from opus_b46_su9_star_w7_flat import orders
 
-        # A_s^2 may use the two opposite roots between K and the row
-        # of the marked F. The six weights have the same right momentum.
+        # The six opposite root choices between K and the marked rows
+        # of A_s or B_t have the same right momentum within each species.
+        twice_s = [adj[0]] * 2
         t = orders()[0]
-        labels = [(-1, adj, 0, [t] * 4), (-2, adj, 2, [t] * 4)]
-        labels += [
-            (i, [S[i], *adj], 3, [FIBRES[i][0], *[(0, 3, 6)] * 3]) for i in (12, 15, 18, 21, 23, 26)
-        ]
+        labels = []
+        if higher:
+            labels += [(-1, twice_s, 0, [t] * 4), (-2, twice_s, 2, [t] * 4)]
+            labels += [(-3, adj, 3, ((2, 3, 7), (2, 4, 5), (0, 4, 7), (0, 6, 7)))]
+            labels += [
+                (i, [S[i], *twice_s], 3, [FIBRES[i][0], *[(0, 3, 6)] * 3])
+                for i in (12, 15, 18, 21, 23, 26)
+            ]
         for idx, extra, a, tt in labels:
             legs = [*extra, *[fs[i] for u in tt for i in u], *[Cs[0]] * a, *[Cs[1]] * (4 - a)]
             twist = [sum(g[j] for g, _, _ in legs) % m for j, m in enumerate((6, 2))]
             hc = tuple(-1 - sum(h[j] for _, h, _ in legs) for j in range(3))
             target = tuple(-int(L * sum(p[j] for _, _, p in legs)) for j in range(6))
-            expected = (6, 3, 6) if idx < 0 else ((7, 3, 6) if idx in (23, 26) else (6, 3, 7))
-            assert not any(twist) and hc == expected
+            assert not any(twist) and all(j >= 0 and Fraction(j).denominator == 1 for j in hc)
+            if idx >= -3:
+                expected = (6, 3, 6) if idx < 0 else ((7, 3, 6) if idx in (23, 26) else (6, 3, 7))
+                assert hc == expected
             g = genus(a, 12, extra)
             assert g == {-1: 5, -2: 6}.get(idx, 7)
             counts = tuple(map(int, hc))
@@ -461,4 +469,11 @@ if __name__ == "__main__":
     else:
         saved, right, mom = rebuild()
         sing, _, fam = spectrum(saved, right, mom)
-        local_screen(saved, right, mom, sing, fam, higher="--higher-examples" in sys.argv)
+        local_screen(
+            saved,
+            right,
+            mom,
+            sing,
+            fam,
+            higher="--higher-examples" in sys.argv,
+        )

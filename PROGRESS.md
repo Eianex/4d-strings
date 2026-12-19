@@ -6,6 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: los contactos W18 dejan exactamente tres condiciones F19
+
+**19 diciembre UTC.** En el sector neutro de doce F
+el mapa tiene rango 3, independiente de q. Sin
+adjuntos en dos ternas distintas baja a 2. El tercer
+representante pasa 15 PCO, con cubierta de género 7.
+[Prueba completa](agents/dot/OPUS-B46-SU9-ESTRELLA-W18-RANGO-F19.md).
+
 ## SU9 estrella: los árboles W18 no alteran F19
 
 **19 diciembre UTC.** En el sector neutro de doce F,

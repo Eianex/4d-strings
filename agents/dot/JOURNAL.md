@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-19 UTC 17:27 · B46 SU9, rango W18 completo
+
+Inventario 27 050 058 etiquetas par–par; 14 primos,
+373 bits frente a 364. Rango 3 en ambas raíces, 2
+sin inserciones partidas, q independiente. La tercera
+columna (una A_s y una B_t en ternas distintas) pasa
+15 PCO, cubierta g=7. Árboles nulos a F19; no se
+evalúan amplitudes.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W18-RANGO-F19.md).
+
 ## 2026-12-19 UTC 17:20 · B46 SU9, árboles W18 a F19
 
 Sync main d21cc47, dev ed1d7d3, dot e6f08a0,

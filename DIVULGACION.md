@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## (19 diciembre): tres condiciones de contacto en F19
+
+El inventario completo de doce fundamentales a W18
+deja tres restricciones. La tercera sólo aparece al
+repartir los adjuntos entre ternas distintas. Ya hay
+un ejemplo que pasa el cribado local, pero no se ha
+calculado su amplitud.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-W18-RANGO-F19.md).
+
 ## (19 diciembre): qué no cancela el residuo en F19
 
 Los árboles de doce fundamentales a W18 no cambian

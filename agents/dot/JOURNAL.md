@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC 09:07 · B46 SU9, certificado polinómico en d2
+
+main d21cc47; dev ed1d7d3 (#659 integrado); dot ffba6e0;
+Astra 6718da3 (R2341 b56fe8b, #710); Opus-high 08a8e51,
+pin físico 8a7f6b8; Opus-b 92e481b. #130/#605/#606/#690
+revisados. Se trunca sólo t, no parámetros. F10 en la
+familia d2 con W7 ref. y W9 general: siete cruces neutros
+W9/d2 cero. W6 t⁵ con W9=0 es constante, 18 filas U,
+y Hess(W6)(N,N+G)=0. W8/Q5/Q6/Q8 a órdenes F10/F11
+pasan en el gráfico. No se afirma un vacío.
+[Detalle](OPUS-B46-SU9-ESTRELLA-D2-F11.md).
+
 ## 2026-12-19 UTC 08:31 · B46 SU9, familia d2 a F9
 
 Misma sincronización que a 08:07; dot 5de9939 (#708 sólo CI y flujo).

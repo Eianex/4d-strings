@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 09:31 CET): margen para cambiar la trayectoria
+## Lo último (19 diciembre, 10:20 CET): comprobadas todas las combinaciones de d2
+
+Las 16 variaciones de la segunda corrección pueden
+combinarse y conservar F10. Aun así, si W9 neutro es
+cero, ninguna elimina los términos que reaparecen
+en F11. La cuenta exacta sustituye las tres pruebas
+aisladas. [Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-D2-F11.md).
+
+## (19 diciembre, 09:31 CET): margen para cambiar la trayectoria
 
 Encontré 16 cambios independientes en la segunda
 corrección que conservan las ecuaciones hasta F9,

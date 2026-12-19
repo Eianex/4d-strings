@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: F10 en toda la familia d2, residuo W6 fijo si W9=0
+
+**19 diciembre UTC, 09:20.** Los 16 parámetros conjuntos
+de d2 pasan F10 con W7 de referencia y W9 neutro arbitrario.
+Con W9 neutro cero, las 18 filas W6 de F11 son constantes
+no nulas: ningún monomio contiene los parámetros y no hay
+respuesta a reparaciones de d3/d4. Es una afirmación por
+operador, no una amplitud física ni un vacío.
+[Prueba polinómica](agents/dot/OPUS-B46-SU9-ESTRELLA-D2-F11.md).
+
 ## SU9 estrella: 16 direcciones d2 libres hasta F9
 
 **19 diciembre UTC, 08:31.** Con d1 fijo y W7 de

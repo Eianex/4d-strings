@@ -11,9 +11,10 @@ from sympy.polys.rings import ring
 
 
 class Series:
-    def __init__(self, A, B, fs, directions, n):
+    def __init__(self, A, B, fs, directions, n, parameters=None):
         self.n = n
-        self.R, self.e = ring("e", K)
+        self.coefficients = K if parameters is None else parameters.to_domain()
+        self.R, self.e = ring("e", self.coefficients)
         e = self.e
         cv = self.cv
         self.I = [[cv(int(i == j)) for j in range(4)] for i in range(4)]
@@ -58,7 +59,11 @@ class Series:
             self.unit.append((D, self.mat(exterior(tuple(sp.eye(4)[:, i] * sp.eye(4)[j, :])))))
 
     def cv(self, a):
-        return self.R.ground_new(K.from_sympy(sp.sympify(a)))
+        if self.coefficients == K:
+            return self.R.ground_new(K.from_sympy(sp.sympify(a)))
+        if self.coefficients.of_type(a):
+            return self.R.ground_new(a)
+        return self.R.ground_new(self.coefficients.convert(K.from_sympy(sp.sympify(a)), K))
 
     def tr(self, p):
         return self.R.from_dict({a: c for a, c in p.items() if a[0] <= self.n})
@@ -66,8 +71,22 @@ class Series:
     def mat(self, M):
         return [[self.cv(M[i, j]) for j in range(M.cols)] for i in range(M.rows)]
 
+    def mul(self, a, b):
+        if self.coefficients == K:
+            return a * b
+        out = {}
+        z = self.coefficients.zero
+        for (i,), x in a.items():
+            for (j,), y in b.items():
+                if i + j <= self.n:
+                    k = (i + j,)
+                    out[k] = out.get(k, z) + x * y
+        return self.R.from_dict({k: v for k, v in out.items() if v})
+
     def dot(self, a, b):
-        return self.tr(sum((x * y for x, y in zip(a, b, strict=True) if x and y), self.R.zero))
+        return self.tr(
+            sum((self.mul(x, y) for x, y in zip(a, b, strict=True) if x and y), self.R.zero)
+        )
 
     def mm(self, A, B):
         return [[self.dot(row, col) for col in zip(*B, strict=True)] for row in A]
@@ -86,9 +105,9 @@ class Series:
             for pp in permutations(range(3)):
                 x, y, w = (rows[i][t[pp[i]]] for i in range(3))
                 if x and y and w:
-                    p += (
-                        (-1) ** sum(pp[i] > pp[j] for i, j in combinations(range(3), 2)) * x * y * w
-                    )
+                    p += (-1) ** sum(
+                        pp[i] > pp[j] for i, j in combinations(range(3), 2)
+                    ) * self.mul(self.mul(x, y), w)
             out.append(self.tr(p))
         return out
 

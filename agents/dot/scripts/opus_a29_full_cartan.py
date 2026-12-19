@@ -13,10 +13,15 @@ import sympy as sp
 from opus_a29_adjoint_boost import deformation
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import maximum_bipartite_matching
-from strings4d.front_a25 import left_angles
 
+# isort: split
 from strings4d import front_a3 as fa
+
+# isort: split
 from strings4d import front_a29 as a29
+
+# isort: split
+from strings4d.front_a25 import left_angles
 
 
 def toral_data(old):

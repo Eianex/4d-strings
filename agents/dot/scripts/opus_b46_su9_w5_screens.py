@@ -154,8 +154,9 @@ def mass10_right(saved, right, moments):
     _, G, _, _, _, _, rb, hr = rrdata
     rg = -rb * G * rb.T
     H = hr * G * rb.T * (rb * G * rb.T).inv()
+    # isort: split
     from strings4d.front_a3 import Z6II_V
-
+    # isort: split
     from strings4d.leech import short_vectors_exact
 
     roots = [

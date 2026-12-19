@@ -7,12 +7,21 @@ from collections import Counter
 from fractions import Fraction as F
 
 import sympy as sp
-from strings4d.niemeier_completion import even_orbit_signs_trivial, massless_untwisted_roots
 
+# isort: split
 from strings4d import front_a3 as fa
+
+# isort: split
 from strings4d import front_b25 as b25
+
+# isort: split
 from strings4d import front_b42 as b42
+
+# isort: split
 from strings4d import z6ii_chirality as zc
+
+# isort: split
+from strings4d.niemeier_completion import even_orbit_signs_trivial, massless_untwisted_roots
 
 B3 = (18, 3, ((F(1, 3), 6), (F(2, 3), 12)))
 A2 = (6, 2, ((F(2), 6),))

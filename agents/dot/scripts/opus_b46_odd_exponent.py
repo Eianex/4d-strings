@@ -4,6 +4,8 @@ from itertools import product
 import sympy as sp
 from opus_b46_even_equivalence import setup
 from opus_b46_wilson_odd_even import b46
+
+# isort: split
 from strings4d.niemeier_completion import massless_untwisted_roots
 
 

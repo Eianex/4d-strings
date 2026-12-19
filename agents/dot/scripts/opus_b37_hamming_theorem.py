@@ -9,13 +9,20 @@ from collections import Counter
 from itertools import combinations, product
 
 import sympy as sp
-from strings4d.niemeier_completion import massless_untwisted_roots
 from sympy.matrices.normalforms import smith_normal_form
 from sympy.polys.domains import ZZ
 
+# isort: split
 from strings4d import front_b25 as b25
+
+# isort: split
 from strings4d import front_b37 as b37
+
+# isort: split
 from strings4d import z6ii_chirality as zc
+
+# isort: split
+from strings4d.niemeier_completion import massless_untwisted_roots
 
 A2 = sp.Matrix([[2, -1], [-1, 2]])
 G = sp.diag(A2, A2, A2)

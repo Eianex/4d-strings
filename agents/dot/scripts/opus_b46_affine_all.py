@@ -13,8 +13,10 @@ from opus_b46_even_full_inventory import ints
 from opus_b46_multi_even import symmetries
 from opus_b46_order8 import geo
 from opus_b46_wilson_odd_even import _int_row_reduce, b46, fixed
-from strings4d.niemeier_completion import massless_untwisted_roots
 from sympy.matrices.normalforms import hermite_normal_form, smith_normal_form
+
+# isort: split
+from strings4d.niemeier_completion import massless_untwisted_roots
 
 ZEDS=((0,0,0,0,0,0),(1,0,0,1,0,1),(1,0,0,1,0,0),(0,0,0,1,0,1))
 
@@ -154,6 +156,7 @@ def even_oscillator_certificate():
     from fractions import Fraction as Fr
     from math import gcd, lcm
 
+    # isort: split
     from strings4d import front_a3 as fa
     for z in ZEDS:
         P,T,K,gram=frame(z)

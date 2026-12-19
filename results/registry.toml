@@ -986,3 +986,15 @@ depends_on = ["R2313", "R2330", "R2332", "R2333"]
 claim_issue = 684
 assumptions = ["Enhanced order-three rotation and simultaneous Weyl exchange on the integral lattice", "Existence of a compatible binary sign convention only. No identification of twisted intertwiners or shifted external phases"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_lifts.py::test_commuting_sign_extension", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2335"
+title = "The external moving pairing needs two oriented sheets but its affine rotation and reversal increments are constant"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2330", "R2332", "R2333", "R2334"]
+claim_issue = 688
+assumptions = ["Enhanced integral lifts of the three diagonal triples and the specified orientation of the moving pairing", "Only the additive pairing factor is computed. No identification with a full twisted transport phase"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]

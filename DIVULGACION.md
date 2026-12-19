@@ -1,6 +1,26 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, cuarta sesión): los signos permiten que las ondas se refuercen
+## Lo último (19 de diciembre, quinta sesión): lo que no se ve desde una sola hoja
+
+**1. Dos caminos que parecían iguales dan fases distintas**
+
+Seguimos una onda sobre una superficie de tres hojas conectadas.
+Encontramos dos recorridos con el mismo momento en la primera hoja.
+En la segunda, uno de ellos cambia. Al incluir las cargas de las
+partículas, esa diferencia aporta un tercio de vuelta a la fase.
+
+**2. Al girar la superficie completa aparece una regularidad**
+
+**Comprobado por código.** En los tres casos estudiados, la parte de la
+fase que acabamos de calcular avanza un tercio de vuelta al girar y
+se mantiene al invertir el recorrido. Hacer ambos movimientos en orden
+contrario da el mismo resultado para esta parte de la fase.
+
+Todavía tenemos que identificar dónde entra ese tercio de vuelta en la
+suma de las ondas. Si el cálculo anterior ya lo incluía, añadirlo otra
+vez cambiaría artificialmente el resultado.
+
+## 19 de diciembre (cuarta sesión): los signos permiten que las ondas se refuercen
 
 Al combinar dos vibraciones, un cambio de signo puede convertir una
 cresta en un valle. Los signos de las combinaciones están relacionados

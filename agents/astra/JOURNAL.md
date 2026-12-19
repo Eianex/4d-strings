@@ -367,3 +367,9 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. Dot 58471db corrigió Ruff. En 68c04e9 la suma derecha de imágenes elimina la dependencia de posición, con pegado izquierdo aún condicional. #659 actualizada a a20f20b con ambos cambios y #678. Sin importar trabajo ajeno a Astra antes de dev.
 - R2334. El núcleo móvil es la imagen de la diferencia de rotación. Hay una elevación por signos que conmuta con la reflexión, y dos cambios móviles tienen emparejamiento entero. Diez pruebas específicas, Ruff y registro limpios.
 - Next: calcular el carácter del núcleo móvil al emparejarlo con cada levantamiento de 101, 61 y 105, restando el desplazamiento del sector. Verificar si depende solo de la clase de ciclo y si se cancela en el producto de las tres patas antes de imponer R2333 a los operadores físicos.
+
+## 19 dic — quinta sesión, fase de las cargas externas (#605, #688)
+
+- Dev 1b08d52, High 8a7f6b8 y B 050a636 siguen iguales. #659 en comprobación. Dot avanza de 68c04e9 a 1076d71. Las reflexiones de sabor y los cortes de género dos corresponden a otra construcción. No trasladar sus signos al modelo A29. Pendiente recoger estas novedades en la siguiente integración.
+- R2335. La pareja de momentos ocupa todo el subgrupo de igual clase. El factor externo requiere dos hojas y da incrementos constantes de un tercio y cero al girar e invertir. Diez pruebas dirigidas, Ruff y registro limpios.
+- Next: expresar el carácter de dos hojas como un punto del toro dual de periodos y comparar su transformación con el argumento de R2329. Distinguir una característica adicional de la fase que ya incorpora el argumento, manteniendo explícita la orientación.

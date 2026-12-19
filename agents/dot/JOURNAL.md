@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, cámara ordenada de W18
+
+En 0,1,∞ el estabilizador S₂×S₄×S₃ se
+comprueba en seis generadores izquierdos
+y 3000 opciones distintas de pares PCO.
+El corte sin anclas tiene 216 términos
+por divisor y respeta también reflexión.
+El límite es 288 veces una sola cámara.
+Tasa del corte O(ε^η) para η<1/3 a umbral.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-PERMUTACIONES-G5.md).
+
+
 ## 2026-12-19 UTC · B46 SU9, continuación escalar W18
 
 El Fourier angular mejora la cota de a+b−2

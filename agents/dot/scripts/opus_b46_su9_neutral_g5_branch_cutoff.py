@@ -30,11 +30,26 @@ def blocks():
         yield S1, tuple(tuple(11 - x for x in w) for w in q)
 
 
+def symmetric_blocks():
+    """Unanchored blocks, invariant also under equal-flavour permutations."""
+    for S in product(range(4), range(4, 8), range(8, 12)):
+        T = sorted(set(range(12)) - set(S))
+        yield (
+            S,
+            tuple(
+                r
+                for i, j in combinations(S, 2)
+                for k, ell in combinations(T, 2)
+                for r in ((i, j, k, ell), (i, j, ell, k))
+            ),
+        )
+
+
 def brackets(x, y):
     return x[0] * y[1] - x[1] * y[0]
 
 
-def norms_sq(points):
+def norms_sq(points, *, symmetric=False):
     """Return all H_D². Each point is given as a homogeneous pair (u,v)."""
     assert len(points) == 12
     pair = {(i, j): brackets(points[i], points[j]) for i, j in combinations(range(12), 2)}
@@ -50,14 +65,19 @@ def norms_sq(points):
         d = weights[min(i, k), max(i, k)] * weights[min(j, ell), max(j, ell)]
         return n / (n + d)
 
-    return {S: sum(term(*q) for q in rows) for S, rows in blocks()}
+    return {
+        S: sum(term(*q) for q in rows)
+        for S, rows in (symmetric_blocks() if symmetric else blocks())
+    }
 
 
-def smooth_weight(points, epsilon, power=1):
+def smooth_weight(points, epsilon, power=1, *, symmetric=False):
     """Projective rational threshold cutoff (square norms, no square roots)."""
     assert epsilon > 0 and power >= 1 and isinstance(power, int)
     delta = epsilon ** (2 * power)
-    return prod(h**power / (h**power + delta) for h in norms_sq(points).values())
+    return prod(
+        h**power / (h**power + delta) for h in norms_sq(points, symmetric=symmetric).values()
+    )
 
 
 def check():

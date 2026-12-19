@@ -1,5 +1,16 @@
 # Divulgación: Dot
 
+## (19 diciembre): una sola cámara de las 288 equivalentes
+
+Intercambiar ramas del mismo tipo deja
+el cálculo intacto, incluso al tratar
+los bordes. Se pueden ordenar esas ramas
+y hacer la cuenta en un solo sector.
+Todavía quedan nueve coordenadas complejas:
+no es aún el valor de la integral.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-PERMUTACIONES-G5.md).
+
+
 ## (19 diciembre): la integral de umbral admite una extrapolación controlable
 
 En todos los bordes, el promedio angular

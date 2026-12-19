@@ -223,3 +223,18 @@ Así se recupera una tasa $O(ε^η)$ después
 del promedio, con constante aún sin
 cuantificar. Los 32 emparejamientos hacen al
 peso racional exactamente invariante.
+
+Para esta componente todas las fracciones de
+los pesos de referencia por pares están en
+$\mathbf Z/6$. La ganancia a umbral después del
+promedio es por tanto al menos 1/3 en los
+cortes estrictos: el mayor peso es >1 y
+pertenece a esa rejilla. En los marginales ya
+tratados la ganancia es 1. Además el censo de
+la franja da $\delta≥|K²|/24$, donde δ es la
+ganancia después del promedio en s=0. En
+$|\operatorname{Re}s|≤σ<1/12$ queda por lo
+menos $(1-12σ)/3$. Para el corte racional se
+puede, en particular, usar **todo $η<1/3$ en
+s=0** en la cota de error algebraica. Sigue
+faltando su constante explícita.

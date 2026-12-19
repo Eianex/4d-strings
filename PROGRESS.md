@@ -6,6 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: 288 cámaras equivalentes para las ramas W18
+
+**19 diciembre UTC.** En la carta 0,1,∞,
+las ramas libres del mismo sabor permutan
+sin fase residual (S₂×S₄×S₃). El corte
+simetrizado respeta este grupo y la
+reflexión. Basta integrar una cámara
+ordenada y multiplicar por 288; el
+valor firmado aún está abierto.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-PERMUTACIONES-G5.md).
+
+
 ## SU9 estrella: franja analítica para la integral de umbral W18
 
 **19 diciembre UTC.** Restar el modo angular

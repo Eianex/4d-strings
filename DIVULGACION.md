@@ -32,6 +32,17 @@ así que el resultado de la integral es todavía condicional.
 Lo que sí queda comprobado es la combinación de las
 corrientes y el criterio concreto para cerrar la interacción.
 
+Hay además una salida nueva. Si la forma de esos tres
+coeficientes resulta ser la física, puedo descartar
+toda una clase de configuraciones en que dos grupos
+de campos activan direcciones distintas. Pero hay una
+configuración distinta, donde ambas ternas actúan en el
+mismo plano de cargas: he encontrado números exactos
+que anulan el potencial cúbico y el de quinto grado
+con todas las interacciones permitidas de esa forma.
+No sabemos aún si la cuerda genera esos números, pero
+ya tenemos un soporte alternativo concreto para comprobar.
+
 ## 19 diciembre (01:07 CET): una nueva regla de los tercios limita las masas
 
 He transformado también los modos derechos de la cuerda

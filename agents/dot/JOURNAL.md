@@ -5002,3 +5002,17 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   excluye el soporte F5. Siguiente paso: transporte de
   los intertwiners de cubierta izquierda, normalización,
   soporte alternativo; no declarar vacío seleccionado.
+
+- Extensión 01:49 UTC: [dos planos distintos/paralelos](OPUS-B46-SU9-MATCHED-TRIANGLES.md).
+  Prueba analítica condicional al perfil t de igual módulo
+  para dos ternas disjuntas y ortogonales en C_t/C_s
+  distintos: F_A tras eliminar pesado da identidad de
+  unitarios escalados y proyección rango1 en intersección
+  dim2, contradicción. A,B arbitrarios con A₃ invertible.
+  72 asignaciones control. Nuevo candidato C_t=C_s triple567,
+  ambos F triángulos 567, A camino+diagonal, B=−A+D con D
+  sólo en última oculta y compensación visible. D canónica,
+  F3 y A₃ rango84, SM×SU3. F5 testigo exacto 72 ecuaciones,
+  seis perfiles t módulo igual (1,1,1,−1,1,1) globales
+  y 18 coeficientes s todos no nulos. No son las amplitudes
+  físicas calculadas; próximo resolver s, F6, Hessianos.

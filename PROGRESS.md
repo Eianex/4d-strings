@@ -44,6 +44,22 @@ el espacio de scripts de Dot, comprobada también en
 árbol de integración de lectura.
 [Detalle y reproducción](agents/dot/OPUS-B46-SU9-MONOIDE-PERIODO.md).
 
+**Extensión de la sesión:** el perfil t de igual módulo
+no nulo (condicional a la cubierta de #683) excluye **toda**
+la clase de dos triángulos disjuntos de F que forman
+bases ortogonales de dos planos anti84 distintos:
+la derivada adjunta efectiva se reduce a una identidad
+de dos unitarios escalados, restricción en un plano
+común de dimensión2 y una corrección de rango1, incompatible
+con F_A=0. Válida para rotaciones y adjuntos arbitrarios
+con A₃ invertible; 72 controles exactos. En cambio encuentro
+una rama de ambos anti84 **paralelos**: D canónica y F3,
+A₃ rango84, SM×SU3 oculto, F5 efectivo anulable por un
+testigo racional en Q(ω). Los seis perfiles t tienen
+igual módulo no nulo y los 18 coeficientes s no nulos;
+aún no se calculan los s físicos ni F6 o masas de esta
+rama. [Prueba y nuevo soporte](agents/dot/OPUS-B46-SU9-MATCHED-TRIANGLES.md).
+
 ## SU9 W5: regla R2 de orden nueve y límites de masa
 
 **19 diciembre UTC, 00:07.** Conjugo también el Weyl derecho

@@ -1,5 +1,14 @@
 # Journal · dot
 
+## 2026-12-19 UTC 10:25 · B46 SU9, F12 en la carta d3
+
+Sobre 2f7da59, d1,d2 fijos y W9 ajustado. Se incluye
+Q·ker J en d3 y se corrige d4 para F9. Grados 5,6,7
+neutros pasan exactos (913,4072,7033 sumandos).
+W6 t⁶ idéntico, W8/Q5/Q6 t⁴ cero. Las tres condiciones
+F12 se conservan en 16 parámetros simultáneos d3.
+No se afirma la carta conjunta d2,d3.
+
 ## 2026-12-19 UTC 10:07 · B46 SU9, inventario completo F12 de S
 
 main d21cc47; dev ed1d7d3; dot 0912f46; Astra 8923305

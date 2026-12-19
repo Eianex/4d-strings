@@ -1,6 +1,13 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 11:20 CET): tres condiciones para F12
+## (19 diciembre, 11:25 CET): cambiar d3 no altera las condiciones de F12
+
+Las tres condiciones encontradas se mantienen aunque
+se combinen las 16 variaciones de la tercera
+corrección, manteniendo fija la segunda.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F12-CANALES.md#la-tercera-corrección-d3-se-puede-variar-conjuntamente).
+
+## (19 diciembre, 11:20 CET): tres condiciones para F12
 
 Los términos de órdenes superiores no añaden
 fuentes espectadoras en la trayectoria de referencia.

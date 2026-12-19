@@ -6,6 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: F12 conserva la libertad conjunta de d3
+
+**19 diciembre UTC, 10:25.** A d2 fijo, las 16
+direcciones d3 conservan F12 neutro y las mismas
+tres condiciones W6. W8 y sus fuentes pesadas siguen
+nulas. No se infiere un resultado d2/d3 conjunto.
+[Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F12-CANALES.md#la-tercera-corrección-d3-se-puede-variar-conjuntamente).
+
 ## SU9 estrella: F12 reduce los espectadores a tres condiciones W6
 
 **19 diciembre UTC, 10:20.** En la referencia ajustada

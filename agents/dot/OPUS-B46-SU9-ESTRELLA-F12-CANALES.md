@@ -92,5 +92,33 @@ no está garantizada: la condición debe verificarse
 en los valores de sus amplitudes. Sin ese paso
 no se identifica un vacío ni se deriva D=4.
 
+## La tercera corrección d3 se puede variar conjuntamente
+
+Fijando d1, d2 y el W9 ajustado, se hizo una segunda
+certificación con d3=d3_ref+v, v∈Q·ker J, **16
+parámetros independientes y simultáneos**. El cambio
+particular de d4 se obtiene primero con
+`H5·δd4=−B(d1,v)` para no romper F9. Luego se reparan
+los tres grados siguientes por J y H5. Las tres
+imágenes se certifican sobre polinomios completos;
+no se prueban sólo ejes ni puntos.
+
+Todas las filas W6 hasta el sexto jet se conservan
+exactamente, incluidas las 18 no nulas. Las fuentes
+W8 a cuarto jet y las proyecciones Q5/Q6 a cuarto jet,
+que sí podían depender de d3,d4, se vuelven a anular
+en toda la familia. W10² y W12 líder no ven d3.
+El neutro F12 también cierra. Por tanto las mismas
+tres condiciones W6 y las dos parejas de Fourier
+se aplican a toda esta carta d3 con d2 fijo.
+La variación conjunta de ambas correcciones d2,d3
+no se infiere de estas dos pruebas separadas.
+El neutro W11 compatible no cambia esta conclusión:
+su primer y segundo jet y la reparación desplazada
+sólo dependen de d1,d2, que se mantuvieron fijos.
+
+Certificado d3:
+`PYTHONPATH=<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts OPENBLAS_NUM_THREADS=1 python agents/dot/scripts/opus_b46_su9_star_f12_d3.py`.
+
 Reproducción:
 `PYTHONPATH=<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts OPENBLAS_NUM_THREADS=1 python agents/dot/scripts/opus_b46_su9_star_f12_channels.py`.

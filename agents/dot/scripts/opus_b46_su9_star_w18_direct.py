@@ -17,7 +17,13 @@ from opus_b46_su9_star_series import Series
 
 TS = list(cmb(range(9), 3))
 BARE = [(c, t, -1, ()) for c, t in product(range(2), TS)]
-MARK = [(c, t, j, w) for c, t, j, w in product(range(2), TS, range(3), product((0, 1), repeat=2))]
+# Only the two undressed slots must have distinct flavours. Move the
+# twice-dressed leg to slot 0 by wedge antisymmetry, keeping its flavour
+# independent of the two bare legs.
+MARK = [
+    (c, (f, *tail), 0, w)
+    for c, f, tail, w in product(range(2), range(9), cmb(range(9), 2), product((0, 1), repeat=2))
+]
 KEYS = BARE + MARK
 IDX = {x: i for i, x in enumerate(KEYS)}
 
@@ -88,9 +94,15 @@ def setup(V):
     for i, (c, t, j, w) in enumerate(KEYS):
         for g, perm in enumerate(group):
             v = [perm[f] for f in t]
-            vs = tuple(sorted(v))
-            f_orb[i, g] = IDX[c, vs, -1 if j < 0 else vs.index(v[j]), w]
-            f_sgn[i, g] = (-1) ** sum(v[k] > v[jj] for k, jj in cmb(range(3), 2))
+            if j < 0:
+                vs = tuple(sorted(v))
+                signs_here = sum(v[k] > v[jj] for k, jj in cmb(range(3), 2))
+            else:
+                assert j == 0
+                vs = (v[0], *sorted(v[1:]))
+                signs_here = int(v[1] > v[2])
+            f_orb[i, g] = IDX[c, vs, j, w]
+            f_sgn[i, g] = (-1) ** signs_here
     buckets = []
     both = []
     for pairs in (lb, rb):
@@ -166,8 +178,8 @@ def main():
     L, R, both, cases, signs = setup(V)
     V, G = scale(V), scale(G)
     bound = 6 * 4 * 16 * 9 * max(map(abs, G.flat)) * max(map(abs, V.flat)) ** 3
-    assert (len(L), len(R), len(cases)) == (281232, 7641, 304)
-    assert sum(len(a) * len(b) for a, b in cases) == 4354128
+    assert (len(L), len(R), len(cases)) == (361584, 7641, 304)
+    assert sum(len(a) * len(b) for a, b in cases) == 5325264
     print(
         "Pair sets",
         len(L),

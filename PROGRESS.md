@@ -66,7 +66,7 @@ aparte. [Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-W18-NEUTRO-ARBOLES.md).
 
 **19 diciembre UTC.** En doce F, sólo queda el
 contacto con ambos adjuntos en la misma pierna.
-Sus 4354128 etiquetas par–par dan proyección
+Sus 5325264 etiquetas par–par dan proyección
 líder cero al conúcleo J, con un certificado CRT
 exacto de cuatro primos. Los nuevos árboles
 neutros W18 siguen aparte.

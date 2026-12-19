@@ -68,7 +68,7 @@ los demás sectores siguen su comprobación.
 
 Punto de partida 129e3c6. Sólo sobrevive al cribado
 del diferencial la colocación de dos adjuntos en
-la misma pierna. 4354128 etiquetas par–par, proyección
+la misma pierna. 5325264 etiquetas par–par, proyección
 impar y conúcleo J nulos exactamente: CRT 94 bits
 frente a cota 82. Árboles W18 aún pendientes.
 [Certificado](OPUS-B46-SU9-ESTRELLA-W18-NEUTRO-DIRECTO.md).

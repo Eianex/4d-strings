@@ -36,9 +36,13 @@ gradiente se anula.
 
 Sólo queda aplicar las dos inserciones,
 ordenadas, a una misma pierna de un factor.
-Enumeramos los 2016 factores marcados, los
-168 ordinarios y los pares para el encuentro
-de cargas. Si quedan dos factores de valor cero,
+Se lleva la pierna marcada al primer slot
+por alternancia; las dos piernas desnudas
+son distintas, pero **la marcada puede
+repetir el sabor de una desnuda**. La auditoría
+amplía las 2016 etiquetas anteriores a 2592;
+los 168 factores ordinarios no cambian.
+Se emparejan por carga como antes. Si quedan dos factores de valor cero,
 se descarta el producto antes de proyectar.
 Se conserva el giro par conjunto de las C y
 los adjuntos. Esto agranda el inventario al
@@ -52,9 +56,9 @@ de `Π=ker(Jᵀ)ᵀ Qᵀ`. La proyección impar
 se hace con las seis permutaciones de sabor,
 transportando también la posición de la
 pierna marcada al reordenar una terna.
-Se examinan 281232 pares marcado–ordinario
+Se examinan 361584 pares marcado–ordinario
 y 7641 pares ordinario–ordinario. Los 304
-encuentros de cubos de carga producen 4354128
+encuentros de cubos de carga producen 5325264
 etiquetas par–par.
 
 Este cálculo no depende de q: es el primer
@@ -64,7 +68,7 @@ prueban dos raíces de √−3 en cada primo.
 Los cuatro primos dan residuo cero. Su
 producto tiene 94 bits y supera el doble de
 la cota por numerador (82 bits), por lo que
-la proyección es exactamente cero, no un
+la proyección sigue siendo exactamente cero, no un
 cribado probabilístico.
 
 Es un resultado para el contacto directo.

@@ -15834,3 +15834,75 @@ depends_on = ["R2330", "R2331", "R2332"]
 claim_issue = 682
 assumptions = ["Additive closure and enhanced coordinates of R2330, Hurwitz reversal 12-23-12 followed by the simultaneous Weyl exchange", "Phase test assumes one invariant covector and a monomial involution on the same three blocks. Physical commutation and cocycles remain open"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_period.py::test_cycle_inversion_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2334"
+title = "Enhanced moving differences have integral mutual pairing and the lattice sign algebra admits commuting rotation and exchange lifts"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2313", "R2330", "R2332", "R2333"]
+claim_issue = 684
+assumptions = ["Enhanced order-three rotation and simultaneous Weyl exchange on the integral lattice", "Existence of a compatible binary sign convention only. No identification of twisted intertwiners or shifted external phases"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_lifts.py::test_commuting_sign_extension", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2335"
+title = "The external moving pairing needs two oriented sheets but its affine rotation and reversal increments are constant"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2330", "R2332", "R2333", "R2334"]
+claim_issue = 688
+assumptions = ["Enhanced integral lifts of the three diagonal triples and the specified orientation of the moving pairing", "Only the additive pairing factor is computed. No identification with a full twisted transport phase"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2336"
+title = "Marked symmetric period evaluation inverts the moving character and the last affine displacement has order six"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2329", "R2330", "R2335"]
+claim_issue = 691
+assumptions = ["Cycles marked by x/y and its deck conjugate, with real-linear evaluation on the symmetric argument", "Enhanced diagonal lifts and shifted charge of 105. No identification with a full chiral vertex amplitude"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_marked_cover", "tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2337"
+title = "The sign kernel has six pairs of classes and the sector-five shift realizes the Fourier dual of the signed sums"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2336"]
+claim_issue = 693
+assumptions = ["Reduced cover theta sums split by the charge of insertion 105", "Finite period transformation only, without vertex transport or contact terms"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_period_sign_dual", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2338"
+title = "The folded period rotation adds two allowed scalar and two current directions to the coarse blocks"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2329", "R2337"]
+claim_issue = 695
+assumptions = ["Reduced theta model with the R2337 sign kernel, beta reflection and covariant derivative at the symmetric point", "Rotation eigenspaces only. Direct sums are numerical cross-checks, not physical amplitudes"]
+evidence = ["tests/test_tri_cycle_period.py::test_refined_orbits", "tests/test_tri_cycle_period.py::test_refined_sums", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2339"
+title = "Spectator factorization fixes the scalar profile and leaves two independent current probes"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2337", "R2338"]
+claim_issue = 697
+assumptions = ["Reduced Gaussian and covariant current of R2338 at the symmetric cover point", "Only the direction beta is probed. No physical gluing coefficients inferred"]
+evidence = ["tests/test_tri_cycle_period.py::test_spectator_factor", "notes/tri-cycle-period.md"]

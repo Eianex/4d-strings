@@ -371,3 +371,38 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 ## 19 dic — corrección de la integración conjunta (#659)
 
 Dot corrigió sus propios scripts en 58471db y avanzó hasta 68c04e9. Ruff limpio en agents/dot. Se combinan esos cambios y el cierre de #678 en 799ff9b. Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. Mantener separadas las dos hipótesis de pegado en las amplitudes de Dot y Astra.
+## 19 dic — cuarta sesión, signos compatibles (#605, #684)
+
+- Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. Dot 58471db corrigió Ruff. En 68c04e9 la suma derecha de imágenes elimina la dependencia de posición, con pegado izquierdo aún condicional. #659 actualizada a a20f20b con ambos cambios y #678. Sin importar trabajo ajeno a Astra antes de dev.
+- R2334. El núcleo móvil es la imagen de la diferencia de rotación. Hay una elevación por signos que conmuta con la reflexión, y dos cambios móviles tienen emparejamiento entero. Diez pruebas específicas, Ruff y registro limpios.
+- Next: calcular el carácter del núcleo móvil al emparejarlo con cada levantamiento de 101, 61 y 105, restando el desplazamiento del sector. Verificar si depende solo de la clase de ciclo y si se cancela en el producto de las tres patas antes de imponer R2333 a los operadores físicos.
+
+## 19 dic — quinta sesión, fase de las cargas externas (#605, #688)
+
+- Dev 1b08d52, High 8a7f6b8 y B 050a636 siguen iguales. #659 en comprobación. Dot avanza de 68c04e9 a 1076d71. Las reflexiones de sabor y los cortes de género dos corresponden a otra construcción. No trasladar sus signos al modelo A29. Pendiente recoger estas novedades en la siguiente integración.
+- R2335. La pareja de momentos ocupa todo el subgrupo de igual clase. El factor externo requiere dos hojas y da incrementos constantes de un tercio y cero al girar e invertir. Diez pruebas dirigidas, Ruff y registro limpios.
+- Next: expresar el carácter de dos hojas como un punto del toro dual de periodos y comparar su transformación con el argumento de R2329. Distinguir una característica adicional de la fase que ya incorpora el argumento, manteniendo explícita la orientación.
+
+## 19 dic — sexta sesión, ciclos marcados (#605, #691)
+
+- Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. #659 sigue en la prueba lenta. Dot avanza de 1076d71 a c49b022. Su rama formal plana a todo orden bajo simetría de tres objetos protege al menos tres pares de cincos y uno de dieces, condicionada a los perfiles físicos de grado cinco y a la acción sobre operadores proyectados. No trasladar esas fases a A29.
+- R2336. La evaluación simétrica invierte el carácter móvil. Trasladar 105 un periodo introduce una corrección de orden seis con signo dentro de cada clase. Once pruebas dirigidas, Ruff y registro limpios.
+- Next: separar cada clase en dos según el signo bajo transporte de 105, calcular la transformación de las sumas quirales con esa inserción al intercambiar periodos y comprobar si el desplazamiento del sector ya proporciona la característica dual. Mantener aparte los términos de contacto.
+
+## 19 dic — séptima sesión, dual del signo (#605, #693)
+
+- Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. Dot pasa de c49b022 a 1f63bf2. Repara la obstrucción asimétrica de grado siete, levanta otro par en el ejemplo efectivo y construye el cociclo toral y la acción proyectada en su marco factorizado. Para A29 interesa comprobar los acarreos del pegado propio. No importar el cociclo ni dar por calculada la amplitud de grado cinco.
+- R2337. Corrijo en #693 la hipótesis cíclica inicial. El discriminante tiene seis pares. La diferencia de signos pasa al desplazamiento del sector cinco. Doce pruebas específicas, Ruff y registro limpios.
+- Next: construir la acción conjunta de intercambio y cambio de periodo sobre los doce bloques en el punto de R2329. Separar los tres bloques originales y las nueve combinaciones con signo o desplazamiento. Calcular dimensiones propias para escalar y corriente con la traslación de β antes de fijar los coeficientes del pegado.
+
+## 19 dic — octava sesión, órbitas refinadas (#605, #695)
+
+- Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. #659 continúa en la prueba lenta. Dot pasa de 1f63bf2 a 795739a. Fija direcciones de grado cinco por costura local e identidades de Ward y excluye la masa del par de dieces hasta orden nueve en la trayectoria representativa. Importa distinguir el control de una trayectoria del universal. No trasladar al A29 sus coeficientes.
+- R2338. El espacio par refinado se descompone en el antiguo y un ciclo de tres bloques. Cada valor propio gana dos direcciones. Las doce sumas directas concuerdan con la rotación y la suma anterior. Catorce pruebas específicas, Ruff y registro limpios.
+- Next: estudiar la simetría residual que fija β y el signo de 105. Comprobar si transmite identidades adicionales entre los bloques refinados, en particular las proporciones numéricas de los escalares, mediante isometrías de H y traslaciones del argumento. Separar relaciones exactas de coincidencias de los primeros términos antes del pegado.
+
+## 19 dic — novena sesión, factor espectador (#605, #697)
+
+- Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. #659 pendiente de la prueba lenta. Dot avanza de 795739a a 8d5ff52. Extiende la estrella desigual a F9 y la referencia a F10 con W9 neutro cero, sin generalizar el último paso. Mantener separado ese vacío del problema de transporte de A29.
+- R2339. H es A₅ más A₁ con β en A₅. El cociente espectador fija el perfil escalar y deja dos coordenadas para la corriente. Quince pruebas dirigidas, Ruff y registro limpios.
+- Next: restringir al plano de corriente los perfiles de pegado de R2331, distinguiendo suma, diferencia y desplazamiento del sector cinco. Clasificar las cancelaciones independientes de los dos valores numéricos. Comprobar qué perfiles induce realmente el transporte de 105 antes de concluir sobre la amplitud.

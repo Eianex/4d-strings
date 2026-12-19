@@ -312,3 +312,314 @@ puede transportar los estados externos a otro espacio de bloques, o
 introducir una fase dependiente del momento y no solo de la clase. Lo que
 queda por medir es el conmutador de los dos transportes en los operadores,
 manteniendo los cociclos y la elección de hoja.
+
+## R2334 · El signo de la red permite que los transportes conmuten
+
+**Cálculo simbólico en el punto ampliado.** Trabajamos con filas enteras
+de la red Γ de R2330, la forma G, la rotación R y la reflexión W de
+R2332. Aquí R tiene orden tres después de conjugar las corrientes
+derechas. No es la matriz de orden seis usada directamente en R2313.
+
+### Cambios de representante
+
+La forma de Hermite da la igualdad exacta del núcleo móvil de R2330 con
+$K=Γ(1-R)$. Por tanto, en K el cambio de representante siempre es una
+diferencia de rotación. Para T igual a R o a su cuadrado, la inversa de
+$1-T$ en el espacio móvil es $(2+T)/3$. La matriz de emparejamientos
+
+$$
+K(2+T)G K^t/3
+$$
+
+tiene entradas enteras, usando ahora K para una base de filas. La
+exponencial del emparejamiento en vueltas, en la convención de
+[R2313](tri-cycle-family.md), es uno para dos cambios móviles. Esto
+no controla el emparejamiento con una carga externa trasladada.
+
+### Una elección explícita de signos
+
+Para el producto de dos operadores de red usamos el signo de exponente
+$xEy^t$ módulo dos. La matriz inicial lleva la parte triangular inferior
+estricta de G y media diagonal. Sumamos sus transformadas por las tres
+potencias de R. El número impar de sumandos conserva el conmutador
+$E+E^t=G$ y la diagonal $xEx^t=xGx^t/2$ módulo dos. La nueva matriz es
+invariante por R, por lo que la rotación actúa sin signo adicional.
+
+Para la reflexión buscamos un signo de exponente $q(x)=xQx^t$. La
+compatibilidad con el producto requiere
+
+$$
+Q+Q^t=WEW^t-E \pmod 2 .
+$$
+
+Tomamos primero la parte triangular superior estricta del miembro derecho.
+El defecto $q(xW)+q(x)$ es lineal, pues su polarización se anula. Para
+cancelarlo se resuelve el sistema binario de matriz $1+W$ con ese defecto
+en los vectores de base. La solución se añade a la diagonal de Q. Por
+último se suman otra vez las tres transformadas por R. Como W conmuta con
+R y el segundo miembro es invariante, se conserva la ecuación y la
+involución. El código comprueba diagonal y polarización de los defectos
+de cuadrado y conmutación, lo que cubre todas las filas.
+
+El intercambio de Hurwitz usa productos e inversas. Por ello un
+automorfismo simultáneo en las tres patas conmuta con el intercambio.
+En la extensión por signos construida aquí R conmuta también con W, y
+por tanto con la operación compuesta de R2333. No se necesita un signo
+de conmutador en este nivel.
+
+**Límite.** Exhibir una elevación compatible no identifica la que actúa
+en los operadores que enlazan sectores torcidos. Quedan las fases de las
+cargas trasladadas y la identificación de los bloques externos tras el
+transporte. No concluimos que la masa sea distinta de cero.
+
+## R2335 · El emparejamiento externo necesita dos hojas
+
+**Cálculo entero en el marco ampliado.** Usamos el emparejamiento de
+R2334 con un cambio móvil t y una pata externa y. Definimos el exponente
+en tercios de vuelta por
+
+$$
+c_y(t)=t(2+R)G y^t\pmod 3 .
+$$
+
+La orientación opuesta, con R al cuadrado, cambia el signo. La pata y
+es el levantamiento entero de R2330 después de restar su desplazamiento.
+La parte fija del desplazamiento y la parte derecha son ortogonales al
+núcleo móvil. Cambiar y por otro levantamiento no afecta al resultado
+por la integralidad de R2334. El cálculo concierne a este emparejamiento,
+sin suponer que sea la fase total de los operadores torcidos.
+
+### La suma y las diferencias
+
+Llamamos x, y, z a las patas 101, 61, 105, respectivamente. Para cada
+terna diagonal los tres exponentes suman cero sobre un cambio común.
+Por separado, sus diferencias sucesivas son idénticas:
+
+$$
+c_x(t)-c_y(t)=c_y(t)-c_z(t)=L(t),\qquad
+L(t)=(p(t)-p(tR))\cdot β\pmod 3 .
+$$
+
+Aquí p extrae la primera hoja en coordenadas de raíz y β es la raíz de
+R2332. La prueba evalúa estas igualdades en una base entera del núcleo,
+en ambas orientaciones y en las tres etiquetas externas. Cada carácter
+es invariante al rotar t. Para la variación cerrada de R2333
+$(t,s-tR,-sR)$ se obtiene por tanto $L(t)+L(s)=L(t+sR)$.
+El argumento es precisamente la variación de la diferencia de extremos.
+
+La proyección a las dos hojas orientadas, en coordenadas de pesos,
+tiene determinante de módulo tres. Las dos clases coinciden, lo que
+ya impone índice tres. Se alcanzan así todas las parejas de pesos de
+igual clase. En particular existe un cambio con momento cero en la
+primera hoja y la quinta raíz simple en la segunda. Su exponente vale
+uno. Ni la clase ni el momento completo de la primera hoja determinan
+por sí solos este factor. No se debe multiplicar la suma de R2329 por
+una fase arbitraria antes de identificar los ciclos con los argumentos
+de esa suma.
+
+### El giro y la inversión
+
+Para una terna cerrada sea $D=x-z$. La suma de sus tres hojas orientadas
+es β. Aunque D no es móvil, $DR-D$ sí lo es. El exponente correspondiente es
+
+$$
+L(DR-D) = p(D[3R-(1+R+R^2)])\cdot β
+          = -β^2 = 1\pmod 3 .
+$$
+
+En el primer paso usamos $(R-1)(1-R)=3R-(1+R+R^2)$. El término con tres
+desaparece porque los pesos tienen producto entero con una raíz.
+Para la inversión, al sustituir el cierre en la fórmula de R2333, D pasa
+exactamente a $-DW$. La reflexión W invierte β, de modo que
+$L(-DW-D)=0$. Ambos resultados son independientes del representante,
+pues para cambios móviles se cumple $L(tR)=L(-tW)=L(t)$.
+Así el giro aporta un mismo tercio de vuelta y la inversión ninguno en
+esta convención. Este factor no crea por sí solo un desfase entre los dos
+órdenes. Queda derivar cómo se combina con los periodos de la cubierta
+y los factores de transporte de los operadores externos.
+
+## R2336 · Qué cambia al mover el último punto un periodo
+
+**Simbólico, condicionado a la identificación de ciclos.** En el plano
+que cubre el toro elegimos para x, y, z las aplicaciones que multiplican
+por ω y suman respectivamente 1, 0 y −ω. Su producto en ese orden tiene
+traslación nula porque $1-ω^3=0$. El cociente $xy^{-1}$ traslada por 1
+y su conjugado por y traslada por ω. Sus centros originales son t, 0 y
+$-ωt=1-t$. El último representa el mismo punto que −t de R2329.
+
+Sea D la variación de x menos la de z. El cierre de R2333 exige que la
+variación de y menos la de z sea $-DR$. Por tanto los periodos en la red
+son $D(1+R)$ y $D(1+R)R^2=-DR$, pues las filas se giran por la derecha.
+Llamemos p y q a los pesos de la primera hoja de D y DR. Los dos periodos
+proyectados son $a=p+q$ y $b=-q$. Evaluamos la forma de periodos a, b
+en $s+uω$ por linealidad real como $sa+ub$. En vueltas, su valor sobre
+el argumento simétrico de R2329 satisface
+
+$$
+\frac{(2a+b)\cdot β}{3}+\frac{(p-q)\cdot β}{3}=p\cdot β .
+$$
+
+La derecha es entera. Así el carácter evaluado es inverso al de R2335
+en toda la fibra móvil. La comprobación usa doce generadores enteros
+y las dos variaciones independientes del cierre.
+
+Pasar de −t a 1−t añade el producto de a con la carga de cubierta de
+105. En coordenadas de raíces esta carga es
+$(1,-3,-1,-3,1,2)/6$. Al restar el desplazamiento del sector cinco
+multiplicado por las tres hojas queda un vector de raíces. La corrección
+tiene orden seis. Se realiza con a y b iguales al primer peso fundamental,
+que da una sexta parte de vuelta. Si ambos son la primera raíz simple,
+da media vuelta incluso en la clase trivial. Ambas parejas existen por
+la condición de igual clase de R2335. El doble de la carga tiene producto
+entero con toda raíz, de modo que tras dos vueltas la corrección sí es
+constante en cada clase.
+
+Esto compara caracteres de periodos. La serie quiral de R2329 usa una
+polarización y todavía hay que derivar el transporte de los operadores.
+Multiplicar directamente las dos fases y declarar cancelada una
+contribución física daría por hecho ese paso.
+
+## R2337 · El desplazamiento ya genera el lado dual del signo
+
+**Simbólico en la cubierta reducida.** Sea L la red de raíces, c la
+carga de 105 de R2336 y H la parte de L cuyo producto con c es entero.
+La primera raíz simple e tiene producto 1/2 con c. Una base de H se
+obtiene duplicando e y sumando e a las demás raíces con producto
+semientero. El índice es dos, luego el determinante pasa de tres a
+$3·2^2=12$. El test reconstruye c a partir de los datos de la terna.
+
+En el dual de H módulo H hay doce clases. La conjetura inicial de un
+ciclo de doce falla porque $c^2=5/6$ y $6c$ pertenece a L y tiene
+producto cinco con c. Los representantes son $jc+ie$, con j de cero
+a cinco e i de cero a uno. La prueba comprueba que son distintos.
+Los j pares dan el dual de L módulo H. Cada clase antigua corresponde
+a dos valores de i, con fases opuestas al insertar c.
+
+Para el intercambio de ciclos por suma de Poisson, el núcleo finito
+es la exponencial de menos una vuelta por el producto de los dos
+representantes, dividida por la raíz de doce. Para el cambio de periodo
+por una unidad se usa media norma cuadrada en vueltas. Omitiendo los
+factores comunes de la gaussiana, las cantidades respectivas módulo uno son
+
+$$
+(jc+ie)·(kc+be)=5jk/6+(ik+jb)/2,\qquad
+(jc+ie)^2/2=5j^2/12+ij/2.
+$$
+
+Al restar las dos filas para i cero y uno queda el factor
+$1-(-1)^k$. Solo sobreviven los k impares. Para j par los dos valores
+de b reciben el mismo coeficiente. Cambiar después el periodo por una
+unidad invierte su signo relativo, como indica el segundo término de la
+media norma. La prueba verifica todos los productos y normas.
+
+Sea s el desplazamiento de una unidad de sector proyectado en la primera
+hoja y multiplicado por tres. Se verifica que $s+c$ y $5s-c$ pertenecen
+a H. Por tanto los k impares son precisamente el dual de L trasladado
+por el desplazamiento del sector cinco, incluso con la identificación
+de signos fijada. La raíz β también pertenece a H. El modelo ya aporta
+la característica dual necesaria. Esto no determina los coeficientes
+del pegado ni el transporte físico de los operadores.
+
+## R2338 · Las dos direcciones nuevas de la corriente
+
+**Simbólico en la cubierta reducida.** Conservamos el orden de índices
+$(j,i)$ de R2337. Sea ζ la raíz de la unidad de ángulo positivo de
+treinta grados. El operador de R2329 sobre las doce clases tiene entrada
+de fila $(k,b)$ y columna $(j,i)$
+
+$$
+K_{kb,ji}=\frac{ζ^{5j^2+6ij-2(5jk+3ik+3jb)}}{2(1-ω)} .
+$$
+
+El exponente viene de la media norma menos el producto de R2337, en
+doceavos de vuelta. El factor dos adicional en el denominador viene
+de duplicar el volumen de la celda. La raíz β pertenece a H, luego su
+reflexión preserva cada clase del dual y trasladar por β no añade fase.
+Por reflexión e inversión coinciden j y su opuesto, también para la
+derivada covariante evaluada en t. Quedan ocho coordenadas.
+
+Para cada j sumamos o restamos las dos entradas de signo. Las sumas
+pares recuperan el bloque anterior de dimensión dos. Los otros tres
+bloques de dimensión dos se permutan en este orden bajo K:
+
+1. Diferencias pares.
+2. Sumas impares.
+3. Diferencias impares.
+
+La prueba reduce las entradas módulo $ζ^4-ζ^2+1$, comprueba las
+tres aplicaciones invertibles y que el cubo es identidad. Por tanto
+para cada raíz cúbica de la unidad basta escoger dos coordenadas en
+el primer bloque del ciclo. Las otras cuatro quedan determinadas.
+El bloque antiguo tiene traza $1+ω$ y aporta una dirección para cada
+uno de esos dos valores propios. En total quedan tres direcciones
+para el escalar y tres para la corriente. Son dimensiones permitidas
+por la rotación, no multiplicidades de partículas ni parámetros libres
+de la teoría completa.
+
+**Comprobación numérica independiente.** Para el momento p se acota
+la norma cuadrada de $p+β/3$, completando el cuadrado en la parte
+real del exponente. Se enumeran las seis clases trasladadas, separando
+el signo dentro de cada una. La descomposición triangular de la forma
+de la red permite cortes enteros exactos después de multiplicar las
+coordenadas por seis y la forma por 120. Las exponenciales se evalúan
+en doble precisión. Con cortes 15 y 18 las doce parejas coinciden
+dentro de 0,000000000001, reproducen las sumas originales al agrupar
+y satisfacen ambas ecuaciones propias. La diferencia de corrientes
+para j cero vale aproximadamente 0,92287476329. Es una prueba de
+estabilidad, sin cota rigurosa de la cola. Aún falta determinar qué
+combinación selecciona el pegado de los operadores.
+
+## R2339 · Una dirección espectadora fija las proporciones escalares
+
+**Simbólico bajo las hipótesis de R2338.** En la base de raíces de E₆
+tomamos las filas 101100, 000011, 010100, 001000, 000110 y 111110.
+Cada dígito es un coeficiente. Su determinante tiene módulo dos y todas
+tienen producto entero con c, así que generan H. La matriz de productos
+es la de una cadena A₅ y una raíz A₁ ortogonal. La segunda fila es −β.
+A diferencia de la descomposición usada para sumar en R2329, aquí β
+está en la cadena de cinco. La sexta dirección no recibe argumento
+ni derivada.
+
+La carga c está en el espacio de la cadena y tiene orden seis módulo H.
+La raíz e de R2337 equivale a tres veces c más media raíz espectadora.
+Así la clase $(j,i)$ se separa en la clase $j+3i$ módulo seis de la
+cadena y la clase i de la espectadora. Esto da una factorización exacta
+de la suma gaussiana y de la corriente.
+
+### El cociente espectador
+
+Sean X e Y las sumas de la dirección aislada para múltiplos enteros y
+semienteros de su raíz. En el punto ω de R2329, cambiar el periodo por
+una unidad da fases 1 e i (aquí i es la unidad imaginaria). El intercambio
+de ciclos da la matriz de suma y diferencia dividida por la raíz de dos,
+con prefactor $(-iu)^{1/2}$ y $u=1+ω$. La rama continua desde el eje
+imaginario positivo da $d=\sqrt2\exp(iπ/12)$. Por tanto
+
+$$
+dX=X+iY,\qquad dY=X-iY,\qquad
+Y=rX,\quad r=(\sqrt3-1)(1-i)/2.
+$$
+
+Para cada una de las dos inserciones absorbemos X en cuatro coordenadas
+de la cadena, identificando clases opuestas. La fila $(j,b)$ toma la
+coordenada de $j+3b$ módulo seis, multiplicada por $r^b$. El test
+comprueba que K preserva esta imagen, que su restricción tiene cubo
+identidad y traza ω. Las multiplicidades de $1,ω,ω^2$ suman cuatro.
+Como $1+ω+ω^2=0$, la traza obliga a que sean uno, dos y uno.
+
+### Consecuencia para la interacción
+
+En el orden de clases de cadena cero, uno, dos y tres, el perfil
+escalar es proporcional a
+
+$$
+(1, (\sqrt3-2+i)/4, (1+i\sqrt3)/4, ir).
+$$
+
+Esto explica por qué la parte real de la tercera coordenada era la
+cuarta parte de la primera en R2338. Para la corriente quedan dos
+direcciones. La suma y la diferencia de las dos filas con j cero son
+independientes sobre ese espacio, como comprueba un menor no nulo
+del proyector. Los dos valores numéricos de R2338 bastan por tanto para
+reconstruir todas las corrientes reducidas. Falta derivar qué combinación
+de esas dos cantidades seleccionan los operadores físicos.

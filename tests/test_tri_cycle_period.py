@@ -108,3 +108,120 @@ def test_cycle_inversion_lifts():
         assert fixed == [profiles[j]]
         assert reduce(fixed[0]*current)[0] == (3 if j == 0 else 0)
         assert bool(reduce(lift*rotation-rotation*lift).is_zero_matrix) == (j == 0)
+
+
+def refined_rotation(z, reduce_entry):
+    def entry(row, col):
+        k, bit = divmod(int(row), 2)
+        j, i = divmod(int(col), 2)
+        power = 5*j*j+6*i*j-2*(5*j*k+3*(i*k+j*bit))
+        return reduce_entry((2+z**4)*z**(power % 12)/6)
+
+    return sp.Matrix(12, 12, entry)
+
+def test_refined_orbits():
+    # Coordinates are (j,i) in R2337. Fold j and -j by reflection in beta.
+    z = sp.Symbol("z")
+    def reduce_entry(x):
+        return sp.rem(sp.expand(x), z**4-z**2+1, z)
+
+    def column(j, sign):
+        return sp.eye(12)[:, 2*j]+sign*sp.eye(12)[:, 2*j+1]
+
+    def channel(j, sign):
+        return sp.Matrix.hstack(column(j, sign), column(j+2, sign)+column(j+4, sign))
+
+    old = channel(0, 1)
+    signed = channel(0, -1)
+    shifted = sp.Matrix.hstack(column(3, 1), column(1, 1)+column(5, 1))
+    mixed = sp.Matrix.hstack(column(3, -1), column(1, -1)+column(5, -1))
+    basis = old.row_join(signed).row_join(shifted).row_join(mixed)
+    assert basis.rank() == 8
+
+    rotation = refined_rotation(z, reduce_entry)
+    image = (rotation*basis).applyfunc(reduce_entry)
+    action = (basis.T*basis).inv()*basis.T*image
+    assert basis*action == image
+    for i, target in enumerate((0, 2, 3, 1)):
+        for j in range(4):
+            block = action[2*j:2*j+2, 2*i:2*i+2]
+            if j == target:
+                assert reduce_entry(block.det()) != 0
+            else:
+                assert block == sp.zeros(2)
+    assert (action**3-sp.eye(8)).applyfunc(reduce_entry) == sp.zeros(8)
+    assert reduce_entry(action[:2, :2].trace()-1-z**4) == 0
+
+
+def test_refined_sums():
+    from cmath import exp
+    from math import pi
+
+    from strings4d.tri_cycle_period import refined_blocks
+
+    blocks = refined_blocks(18)
+    coarse = cycle_blocks()
+    for x, y in zip(blocks, refined_blocks(15), strict=True):
+        assert max(abs(a-b) for a, b in zip(x, y, strict=True)) < 1e-12
+    for n, eigen in enumerate((1, OMEGA)):
+        for j in range(3):
+            assert abs(blocks[4*j][n]+blocks[4*j+1][n]-coarse[j][n]) < 1e-12
+        for row in range(12):
+            k, bit = divmod(row, 2)
+            total = 0j
+            for col in range(12):
+                j, i = divmod(col, 2)
+                power = 5*j*j+6*i*j-2*(5*j*k+3*(i*k+j*bit))
+                total += exp(1j*pi*(power % 12)/6)*blocks[col][n]
+            assert abs(total/(2*(1-OMEGA))-eigen*blocks[row][n]) < 1e-12
+    assert abs(blocks[0][1]-blocks[1][1]-0.92287476329032) < 1e-12
+
+
+def test_spectator_factor():
+    """R2339. The A1 theta constant is common to both insertions."""
+    from strings4d.niemeier_e6 import E6_CARTAN
+
+    roots = sp.Matrix([[int(x) for x in row] for row in
+                       ("101100", "000011", "010100", "001000", "000110", "111110")])
+    chain = sp.Matrix(5, 5, lambda i, j: 2 if i == j else -int(abs(i-j) == 1))
+    assert roots*E6_CARTAN*roots.T == sp.diag(chain, 2)
+    assert abs(roots.det()) == 2
+    charge = sp.Matrix([[1, -3, -1, -3, 1, 2]])/6
+    assert all(t.is_Integer for t in roots*E6_CARTAN*charge.T)
+    assert roots[1, :] == sp.Matrix([[0, 0, 0, 0, 1, 1]])
+    assert (charge*roots.inv())[0, 5] == 0
+    assert all(t.is_Integer for t in (sp.eye(6)[0, :]-3*charge-roots[5, :]/2)*roots.inv())
+
+    z = sp.Symbol("z")
+
+    def rem(x):
+        return sp.rem(sp.expand(x), z**4-z**2+1, z)
+
+    def reduce(matrix):
+        return matrix.applyfunc(rem)
+
+    # z = exp(pi i/6), d = sqrt(2) exp(pi i/12).
+    sqrt_three = z+z**11
+    ratio = rem((sqrt_three-1)*(1-z**3)/2)
+    d = 1+z**3*ratio
+    assert rem(d*d-2*z) == 0
+    assert rem(d*ratio-1+z**3*ratio) == 0
+    embed = sp.zeros(12, 4)
+    for row in range(12):
+        j, bit = divmod(row, 2)
+        a = (j+3*bit) % 6
+        embed[row, min(a, 6-a)] = ratio**bit
+    image = reduce(refined_rotation(z, rem)*embed)
+    action = image[::2, :][:4, :]
+    assert reduce(embed*action-image) == sp.zeros(12, 4)
+    assert reduce(action**3-sp.eye(4)) == sp.zeros(4)
+    assert rem(action.trace()-z**4) == 0
+    scalar = sp.Matrix([1, (z+z**11-2+z**3)/4, z**2/2, ratio*z**3])
+    assert reduce(action*scalar-scalar) == sp.zeros(4, 1)
+    # The coarse trivial class sees only one of the two current directions.
+    projector = reduce((sp.eye(4)+z**8*action+z**4*action**2)/3)
+    coarse = embed[0, :]+embed[1, :]
+    assert reduce(coarse*projector) != sp.zeros(1, 4)
+    signed = embed[0, :]-embed[1, :]
+    probes = reduce(coarse.col_join(signed)*projector)
+    assert any(rem(probes[:, [0, j]].det()) != 0 for j in range(1, 4))

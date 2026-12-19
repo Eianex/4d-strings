@@ -1,6 +1,24 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, octava sesión): dos contribuciones que se perdían al sumar
+## Lo último (19 de diciembre, novena sesión): de doce sumas a dos
+
+La rotación permitía tres combinaciones para la corriente. Al mirar
+cómo se reparten las cargas encontramos una condición más. De las seis
+direcciones internas que usamos para describirlas, cinco están conectadas
+entre sí y una queda perpendicular a todas las demás. La corriente que
+estudiamos solo actúa en las cinco primeras.
+
+Podemos sumar por separado la contribución de la sexta dirección.
+El resultado fija la proporción entre recorridos que antes parecían
+independientes. Para la suma sin corriente basta conocer un solo valor.
+Para la corriente bastan dos. Podemos elegir precisamente la suma y la
+diferencia que ya habíamos calculado para el primer par de recorridos.
+
+**Comprobado con aritmética exacta** en esta parte de la interacción.
+Queda determinar cuánto pesa cada una de esas dos cantidades cuando
+incluimos el resto de la cuerda.
+
+## 19 de diciembre (octava sesión): dos contribuciones que se perdían al sumar
 
 En una interacción cuántica importa tanto la magnitud de cada contribución
 como su signo. Si solo conocemos la suma de dos contribuciones, hemos

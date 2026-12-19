@@ -1,5 +1,15 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · La factorización fija el perfil escalar
+
+**R2339, comprobado por álgebra exacta.** La red que conserva el signo
+se separa en una cadena de cinco raíces y una raíz perpendicular.
+La corriente actúa en la cadena. El cociente de las dos sumas de la
+raíz aislada reduce las tres direcciones de R2338 a una para el escalar
+y dos para la corriente. La suma y la diferencia del primer par son
+coordenadas independientes para esta última. Falta calcular los pesos
+físicos. [Derivación](notes/tri-cycle-period.md#r2339--una-dirección-espectadora-fija-las-proporciones-escalares).
+
 ## 19 de diciembre de 2026 · La rotación permite dos combinaciones adicionales
 
 **R2338, comprobado por álgebra exacta y sumas numéricas.** Tras identificar

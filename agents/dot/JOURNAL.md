@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-19 UTC 09:23 · B46 SU9, ajuste directo W9
+
+Tras f3f5008 se prueba rango 2 (aumentada 2) de la
+respuesta W6 a W9 y se anula el cruce con N.
+Palabras directas C_t(1,A²,A³) y C_s(1,A²,BA²) con
+coeficientes exactos certificados. F11 neutro cierra
+en la referencia ajustada; W6, W8 y W10 directos
+y proyecciones pesadas pasan. W9 físico abierto.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F11-W9-AJUSTADO.md).
+
 ## 2026-12-19 UTC 09:07 · B46 SU9, certificado polinómico en d2
 
 main d21cc47; dev ed1d7d3 (#659 integrado); dot ffba6e0;

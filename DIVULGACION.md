@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 10:20 CET): comprobadas todas las combinaciones de d2
+## Lo último (19 diciembre, 10:23 CET): dos términos abren paso a F11
+
+Cambiar la trayectoria no quitaba las fuentes W6.
+En cambio, dos términos permitidos por el cálculo de
+gauge pueden cancelarlas y completar F11 en la
+referencia. Falta saber si la teoría de cuerdas da
+esa combinación. [Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F11-W9-AJUSTADO.md).
+
+## (19 diciembre, 10:20 CET): comprobadas todas las combinaciones de d2
 
 Las 16 variaciones de la segunda corrección pueden
 combinarse y conservar F10. Aun así, si W9 neutro es

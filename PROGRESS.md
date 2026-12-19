@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: F11 no par con dos términos directos W9
+
+**19 diciembre UTC, 09:23.** El mapa de W9 al residuo
+W6 tiene rango 2; dos palabras W9 directas realizan
+la cancelación exacta de las 30 filas. En la referencia
+con esos coeficientes también cierra F11 neutro y
+pasan las fuentes superiores. No se afirma que la
+cuerda elija esos coeficientes.
+[Testigo y prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F11-W9-AJUSTADO.md).
+
 ## SU9 estrella: F10 en toda la familia d2, residuo W6 fijo si W9=0
 
 **19 diciembre UTC, 09:20.** Los 16 parámetros conjuntos

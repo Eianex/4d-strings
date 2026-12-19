@@ -1,6 +1,24 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, decimocuarta sesión): una de las tres copias encaja con el signo
+## Lo último (19 de diciembre, decimoquinta sesión): una dirección entre tres copias
+
+Al cambiar la manera de combinar tres estados, lo que antes llamábamos
+la primera copia puede aparecer repartido por igual entre los tres.
+¿Cómo distinguir entonces una propiedad física de una simple etiqueta?
+
+Hemos buscado qué combinaciones permiten cerrar los dos recorridos de
+la cuerda manteniendo las cargas. En la descripción original, dos copias
+dejan restos distintos de cero al dividir una componente de la carga
+entre tres. Ningún ajuste del tipo estudiado puede cambiar esos restos,
+por grande que sea. Para la otra copia encontramos seis ajustes mínimos
+que conservan además las fases del cálculo original.
+
+**Comprobado por código.** Al cambiar de base sigue habiendo una sola
+dirección compatible, aunque cambie su nombre. Queda por sumar las
+contribuciones con sus fases. Si se cancelan, ni siquiera esa dirección
+producirá una interacción. Todavía no sabemos qué familia tendría masa.
+
+## 19 de diciembre (decimocuarta sesión): una de las tres copias encaja con el signo
 
 Al unir las hojas de la cuerda quedó un desplazamiento que necesitaba
 una carga complementaria. Para la primera propuesta encontramos una

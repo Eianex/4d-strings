@@ -1,5 +1,15 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · Seis compensaciones recuperan los doce bloques
+
+**R2345, álgebra exacta.** Una coordenada módulo tres excluye dos
+etiquetas de 61 para cualquier vector diagonal entero. En la restante
+la ortogonalidad a la carga y al intercambio eleva la norma cuadrada
+mínima de seis a 42. Las seis soluciones mínimas recuperan la acción
+de R2341. Las dos imágenes giradas admiten cierre compensado. El rango
+uno del filtro se conserva al cambiar la base. Falta derivar las fases
+de los vértices y comprobar la suma, antes de inferir un acoplamiento.
+
 ## 19 de diciembre de 2026 · La clase fija distingue una copia de la pata central
 
 **R2344, álgebra exacta.** Ninguna combinación entera de las patas

@@ -15966,3 +15966,15 @@ depends_on = ["R2330", "R2339", "R2341", "R2343"]
 claim_issue = 715
 assumptions = ["Fixed projections of all ten external lifts with sector shifts explicitly separated", "Alternatives preserve the sign and beta orthogonality up to squared norm six, not necessarily the refined class or physical transport"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2345"
+title = "Diagonal completion selects one middle lift without a norm bound and recovers the refined transport at squared norm 42"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2330", "R2333", "R2335", "R2337", "R2341", "R2344"]
+claim_issue = 717
+assumptions = ["Integral diagonal vectors in the marked three-sheet frame with sector shifts separated", "Minimum with spectator parity and exact orthogonality to c and beta", "Rank concerns the compatibility projector only"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]

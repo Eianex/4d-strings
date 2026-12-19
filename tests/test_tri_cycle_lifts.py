@@ -473,3 +473,67 @@ def check_fixed_companions(triples, neutral, weights, rot, g, h, spectator, beta
     delta = (candidate-spectator)/2
     assert all(x.is_Integer for x in delta)
     assert (delta.T*E6_CARTAN*spectator)[0] % 2 == 1
+
+    # R2345. The 23rd coordinate annihilates the entire diagonal modulo three.
+    assert diagonal[:, 22] % 3 == sp.zeros(6, 1)
+    assert projected[[1, 4, 7], 22] % 3 == sp.Matrix([0, 1, 2])
+    c = sp.Matrix([1, -3, -1, -3, 1, 2])/6
+    form = E6_CARTAN
+    assert 2*form*c == sp.Matrix([1, -1, 0, -1, 1, 1])
+    residues = [a for a in product(range(3), repeat=6)
+                if not any((sp.Matrix([a])*diagonal+projected[1, :]) % 3)
+                and not (sp.Matrix([a])*form*2*c)[0] % 3]
+    assert residues == [(0, 0, 1, 2, 2, 0)]
+    bounds = [isqrt(int(42*x)) for x in form.inv().diagonal()]
+    ranges = [range(-u+(r+u) % 6, u+1, 6)
+              for u, r in zip(bounds, (3, 3, 1, 5, 5, 0), strict=True)]
+    solutions = []
+    for coords in product(*ranges):
+        if coords[0] != coords[1] or coords[3] != coords[4]+coords[5]:
+            continue
+        w = sp.Matrix(coords)
+        norm = (w.T*form*w)[0]
+        if norm <= 42:
+            assert norm == 42 and w.T*form*c == w.T*form*beta == sp.zeros(1)
+            assert (w-spectator) % 2 == sp.zeros(6, 1)
+            solutions.append(w)
+    assert len(solutions) == 6
+
+    def in_even_lattice(t):
+        return all(x.is_Integer for x in t) and (t.T*form*2*c)[0] % 2 == 0
+
+    first, middle, last = triples[0]
+    total = first+middle*rot**2+last*rot
+    closed_first = first+total*trace/3-total
+    assert all(t.is_Integer for t in closed_first)
+    for w in [candidate, *solutions]:
+        bit = int(w != candidate)
+        step = c+w/2
+        assert in_even_lattice(step-4*c-bit*sp.eye(6)[:, 0])
+        for j, b in product(range(6), range(2)):
+            row = j*c+b*sp.eye(6)[:, 0]
+            target = ((j+4) % 6)*c+((b+bit) % 2)*sp.eye(6)[:, 0]
+            assert in_even_lattice(row+step-target)
+            assert (6*row.T*form*step)[0] % 6 == ((2+3*bit)*j) % 6
+        assert (6*step.T*form*step)[0] % 6 == 2
+        moving = w.T*(diagonal/3-single)
+        for turn in (rot, rot**2):
+            new_middle = middle*trace/3+moving*turn
+            change = new_middle-middle
+            assert all(x.is_Integer for x in change)
+            assert change*trace == sp.zeros(1, 28)
+            left = closed_first-change*rot**2
+            assert left+new_middle*rot**2+last*rot == total*trace/3
+            assert left*trace == first*trace
+        # Superpose the two closed changes. The relative character of their
+        # difference is trivial because the moving vector is beta-orthogonal.
+        gap = moving*(rot-rot**2)
+        assert all(t.is_Integer for t in gap)
+        assert gap*(sp.eye(28)-rot)*weights*beta == sp.zeros(1)
+
+    # A passive unitary basis change preserves rank but not component support.
+    selector = sp.diag(1, 0, 0)
+    fourier_row = sp.ones(1, 3)/sp.sqrt(3)
+    mixed = fourier_row.T*fourier_row
+    assert mixed**2 == mixed and mixed.rank() == selector.rank() == 1
+    assert mixed.diagonal() == sp.ones(1, 3)/3

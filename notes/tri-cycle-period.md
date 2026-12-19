@@ -885,3 +885,51 @@ de raíces de paridad impar respecto a s. Así que el signo se conserva
 pero cambia la clase refinada. No se puede transferir la fórmula de
 transporte de R2341 sin comprobar el nuevo representante y el cierre
 simultáneo de los dos ciclos.
+
+## R2345 · Una dirección compatible y dos acciones distintas
+
+**Simbólico, en el marco de hojas de R2344.** Sea D la matriz cuyas
+filas suman las tres imágenes de cada raíz simple. Para completar la
+copia x de 61 con el vector entero w se exige que $w^tD+xT$ se anule
+módulo tres. La columna 23 (contando desde uno) de D es nula módulo
+tres. En esa columna las tres filas xT dan respectivamente 0, 1 y 2.
+La exclusión de las dos últimas vale sin cota de norma, incluso antes
+de exigir paridad. Se mantienen separados los desplazamientos de sector.
+
+### Recuperar el transporte de R2341
+
+Sea c la carga de 105 y C la matriz de productos. Exigimos además
+ortogonalidad a c y a la raíz de intercambio β. Al imponer la primera
+condición mediante el vector entero 2Cc, solo queda el residuo
+(0,0,1,2,2,0) módulo tres entre las soluciones para la primera copia.
+La paridad de la raíz aislada lo eleva a (3,3,1,5,5,0) módulo seis.
+Las dos ortogonalidades equivalen juntas a igualar las dos primeras
+coordenadas y hacer la cuarta igual a la suma de las dos últimas.
+Las cotas de R2344 con norma cuadrada máxima 42 dan seis soluciones,
+todas de norma cuadrada 42. Una es (3,3,1,−1,−1,0).
+
+En las doce clases de R2337, el paso $c+w/2$ aumenta j en cuatro
+módulo seis. Para el mínimo de R2344 conserva el bit y el reloj
+da 2j sextos de vuelta. Para las seis soluciones nuevas invierte el
+bit y da 5j sextos, exactamente como en R2341. Ambos pares de operadores
+tienen el mismo conmutador de un tercio de vuelta. Sobre los pares
+simétricos con j par las acciones coinciden. El conmutador solo no
+distingue las extensiones a los doce bloques.
+
+### Cierre y límite de la interpretación
+
+Sea R el giro y m la parte móvil de R2344 para w. Para cada i igual
+a uno o dos tomamos como pata central $xT/3+mR^i$. Su diferencia δ
+con x es entera y de proyección fija cero. Restar $δR^2$ a la primera
+pata de la terna cerrada de R2333 conserva la suma de cierre y todas
+las proyecciones fijas. Esta compensación es lineal. La diferencia
+entre las dos elecciones tiene carácter relativo trivial en R2335.
+Esto verifica representantes cerrados, sin identificar aún el transporte
+de los vértices físicos con esos cambios de representante.
+
+La condición de compatibilidad en la base de cargas define el proyector
+diagonal (1,0,0). Al pasar a la base de Fourier se convierte en la matriz
+con todas las entradas iguales a un tercio. El rango uno se conserva
+al transformar también el operador. La etiqueta «primera» depende de
+la base. No se ha calculado el rango de la matriz de masas ni se ha
+demostrado que la suma de amplitudes de esa dirección sea distinta de cero.

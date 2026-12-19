@@ -6,6 +6,21 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: núcleo W18 sin corte para ramas reales
+
+**19 diciembre UTC.** Una identidad de borde y una
+reducción de Hermite eliminan el regulador del
+núcleo. Contraste exacto en curvas recíprocas
+(real y dodecágono); la carta real uniforme da
+`B1000 ≈ 5.30303 × 10^17` sin
+extrapolar. Los términos de corte de órdenes
+`ε^(1/3)` y `ε log(1/ε)`
+quedan determinados por partes finitas de períodos.
+Faltan la evaluación general compleja y la
+integración física de las ramas.
+[Reducción](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-BORDE-CAUCHY-G5.md) ·
+[Control exacto](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-LIMITE-CAUCHY-G5.md).
+
 ## SU9 estrella: carta compleja y residuos de los núcleos
 
 **19 diciembre UTC.** En el bloque izquierdo, cada

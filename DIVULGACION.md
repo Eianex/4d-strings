@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## (19 diciembre): una parte de W18 ya se calcula sin corte
+
+Para ramas reales, los términos que parecían
+divergir se cancelan en la propia fórmula. Así
+se evalúa el núcleo sin acercar dos contornos
+ni extrapolar. Dos curvas simétricas dan un
+control exacto independiente. Quedan las ramas
+complejas generales y la integral completa.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-BORDE-CAUCHY-G5.md).
+
 ## (19 diciembre): núcleos W18 fuera de la recta real
 
 Ya se pueden calcular los núcleos con ramas complejas:

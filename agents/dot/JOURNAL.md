@@ -1,5 +1,19 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, límite sin corte
+
+Dos términos de cola para elipses reales con
+focos exteriores: potencias `ε^(1/3)` y
+`ε log(1/ε)` certificadas como coeficientes.
+Inversión fija la antidiagonal central en curvas
+recíprocas y da una beta cerrada para el dodecágono.
+La identidad exacta de borde funciona con ramas
+separadas; prototipo real sin corte, prueba de
+recurrencia `3.4 × 10^-15`, no certificado
+para ramas uniformes. No W18 integrado.
+[Borde](OPUS-B46-SU9-ESTRELLA-F19-BORDE-CAUCHY-G5.md) ·
+[Cola](OPUS-B46-SU9-ESTRELLA-F19-LIMITE-CAUCHY-G5.md).
+
 ## 2026-12-19 UTC · B46 SU9, contornos complejos
 
 Pines d21cc47 / ed1d7d3, Opus-high 08a8e51,

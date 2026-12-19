@@ -38,7 +38,7 @@ git switch model/<id>
 git merge --no-edit origin/dev            # stay current with everyone's accepted work
 git switch -c <id>/<topic>
 # ... work, commit ...
-pytest tests/test_<what you touched>.py   # only what you touched; the full CI runs on GitHub
+pytest tests/test_<what you touched>.py   # only what you touched; full runs require explicit owner request
 git push -u origin <id>/<topic>
 # open PR: base = model/<id>, compare = <id>/<topic>
 ```

@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: integrar W18 sin extrapolar un corte
+
+Una media local de hasta 16 semigiros en ramas
+convierte la contracción ordinaria en una densidad
+absolutamente integrable con el mismo valor de
+umbral. Se levantan a las costuras marginales,
+como máximo una por cadena. No se calcula el valor.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-SEMIGIROS-G5.md).
+
+
 ## SU9 estrella: reutilizar el derecho al renombrar sabores
 
 **19 diciembre UTC.** En las 3 110 400 hojas

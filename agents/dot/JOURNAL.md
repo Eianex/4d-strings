@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, semigiros en la base W18
+
+Se absorbe la unidad de costura en un nodo por cadena
+y se levantan allí los semigiros de la base. El marginal
+es único por cadena y tiene espín −1. Media absoluta
+con ≤16 evaluaciones, esquina explícita de cuatro ternas,
+y límite igual al corte racional; no valor integrado.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-SEMIGIROS-G5.md).
+
+
 ## 2026-12-19 UTC · B46 SU9, S₃ de fases del bloque derecho W18
 
 Isometrías extendidas de rango diez,

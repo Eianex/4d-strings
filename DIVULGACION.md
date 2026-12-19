@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## (19 diciembre): la cancelación se puede hacer por parejas
+
+Tras integrar las posiciones ordinarias, podemos
+emparejar ramas con un medio giro cerca de sus
+choques. La pareja quita la singularidad que antes
+obligaba a quitar el corte por extrapolación. Aún
+falta sumar todas las contribuciones.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-SEMIGIROS-G5.md).
+
+
 ## (19 diciembre): una parte del cálculo se puede compartir entre sabores
 
 Cambiar cíclicamente los tres sabores sólo

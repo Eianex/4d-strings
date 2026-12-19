@@ -461,3 +461,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev ed1d7d3 ya integrado. High 08a8e51 y B 92e481b sin novedades. Dot 0111e4b fuera de dev distingue los cortes de cubierta y las dos especies pese a la permutación de posiciones en W6. Mantener separadas también aquí las fases y la elección de hoja.
 - R2345. La columna 23 elimina dos etiquetas sin límite de norma. Seis vectores mínimos ortogonales conservan el transporte completo y admiten representantes cerrados. Una prueba dirigida, Ruff y registro.
 - Next: comparar los seis representantes entre sí mediante el cociclo de R2333 y la fase relativa de R2335 sobre ambas imágenes. Determinar qué cocientes son independientes del origen de la terna y de la elección de cociclo antes de sumar. No asignar pesos iguales sin derivarlos.
+
+## 19 dic — decimosexta sesión, signos y prisma (#130, #605, #719, #720)
+
+- Dev ed1d7d3 ya integrado. High 08a8e51 y B 92e481b sin novedades. Dot f854e3a fuera de dev obtiene dos testigos F14 anulando cada fuente y excluye esa vía a F15 en la misma cónica. Aquí separar también lo que vale término a término de una posible cancelación ponderada.
+- R2346 y R2347. El signo bilineal de R2334 coincide en cada orientación. Los cocientes entre orientaciones dependen de la convención. Tres reflexiones generan un prisma de ternas cerradas con última pata común. Prueba dirigida test_cycle_lifts, Ruff del fichero y registro limpios.
+- Next: levantar las tres reflexiones con el signo de R2334. Comprobar simultáneamente cuadrados, relación de trenza y conmutación con el giro. Evaluar la reflexión que fija el primer vértice sobre la terna con z invariante y separar la libertad de caracteres de la fase física torcida.

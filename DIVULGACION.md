@@ -1,6 +1,24 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, decimoquinta sesión): una dirección entre tres copias
+## Lo último (19 de diciembre, decimosexta sesión): seis soluciones en un prisma triangular
+
+Antes de sumar seis posibles contribuciones a una interacción, conviene
+averiguar qué relación tienen entre sí. Las seis soluciones que encontramos
+se distribuyen como los vértices de dos triángulos paralelos. Podemos
+permutar sus esquinas y cambiar de cara sin alterar las cargas externas.
+Hemos comprobado que los recorridos siguen cerrando después de cada cambio.
+
+En una misma orientación, las seis dan el mismo signo en la parte del
+cálculo que ya conocemos. Entre orientaciones podemos cambiar los signos
+simplemente redefiniendo los estados de partida. Para comparar amplitudes
+hay que incluir también cómo cambian los estados que intervienen en la
+interacción.
+
+**Comprobado por código.** La simetría permite estudiar un solo vértice
+del prisma y preguntar qué ocurre al reflejarlo sin moverlo. Falta saber
+si el estado físico conserva su signo bajo esa operación.
+
+## 19 de diciembre (decimoquinta sesión): una dirección entre tres copias
 
 Al cambiar la manera de combinar tres estados, lo que antes llamábamos
 la primera copia puede aparecer repartido por igual entre los tres.

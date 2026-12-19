@@ -15674,10 +15674,10 @@ owner = "astra"
 status = "numerical"
 state = "active"
 date = "2026-12-18"
-depends_on = ["R2309", "R2315"]
+depends_on = ["R2309", "R2315", "R5012"]
 claim_issue = 660
-assumptions = ["R5012 character at ea5e49f as pinned external input pending dev integration. Exact arithmetic on positive-helicity weights conjugated to the left-handed convention", "Visible weights before singlet breaking only. No mass or enlarged gauge group inferred"]
-evidence = ["tests/test_tri_cycle_bridge.py::test_six_visible_choices", "tests/test_tri_cycle_bridge.py::test_current_levels", "agents/astra/scripts/export_tri_cycle_family27.py", "notes/tri-cycle-bridge.md"]
+assumptions = ["Exact arithmetic on positive-helicity weights conjugated to the left-handed convention", "Visible weights before singlet breaking only. No mass or enlarged gauge group inferred"]
+evidence = ["tests/test_tri_cycle_bridge.py::test_six_visible_choices", "tests/test_tri_cycle_bridge.py::test_current_levels", "notes/tri-cycle-bridge.md"]
 
 [[result]]
 id = "R2321"

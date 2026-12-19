@@ -1,6 +1,57 @@
 # Divulgación: todas las ramas
 
-## Lo último (19 de diciembre, síntesis): ¿qué une las tres familias y las fuerzas?
+## Lo último (19 de diciembre, panorama conjunto): dos caminos dan tres familias, pero ¿qué partículas quedan ligeras?
+
+**1. Una forma distinta de unir las piezas permite avanzar**
+
+Habíamos exigido que ciertas operaciones internas de la cuerda dieran
+el mismo resultado en cualquier orden. En los casos estudiados, esa
+exigencia impedía reunir los dos tipos de antiquark que necesitábamos.
+¿Qué ocurre si una operación intercambia las piezas sobre las que actúa
+la otra?
+
+Al permitir ese intercambio aparece una construcción con tres familias
+netas. Para entender qué significa «netas», imaginemos que apartamos las
+parejas de estados con cargas opuestas que podrían adquirir masa juntas.
+Queda el patrón de tres familias. Hay que averiguar cuáles de esas
+parejas adquieren masa de verdad.
+
+**2. Una interacción puede dar masa a 84 parejas de componentes**
+
+En esa misma construcción encontramos una interacción capaz de dar masa
+a las 84 parejas de componentes de dos conjuntos de partículas. Esa
+cuenta se apoya en cálculos de cargas y en un argumento físico sobre la
+interacción. No significa que todas las partículas adicionales sean pesadas.
+
+Al permitir que otros campos adquieran un valor en el vacío, quedan las
+fuerzas del Modelo Estándar y una fuerza oculta. **Comprobado hasta el
+cuarto orden.** El cálculo se organiza por el número de campos que
+intervienen juntos. Al pasar de cuatro a cinco aparecen 37 formas de
+alterar el equilibrio. Aún no sabemos cuáles contribuyen ni si se cancelan.
+
+**3. En el otro camino la incógnita es una interferencia**
+
+Al permutar tres bloques internos también obtenemos tres familias netas.
+Aquí hay nueve parejas adicionales según el recuento de cargas. Tres
+estaban dentro de los bloques que habíamos apartado y seis fuera.
+**Comprobado por código.** Son cuentas de otro modelo. No hay que sumar
+esas nueve parejas a las 84 del caso anterior.
+
+Para saber si el Higgs puede dar masa a las tres familias estudiamos
+tres contribuciones que se suman como ondas. Si llegan con la misma
+intensidad y el giro conserva su combinación salvo una fase común,
+quedan tres posibilidades. En dos la suma se anula y en una se refuerza.
+**Resultado matemático bajo esos supuestos.** La cuerda todavía tiene
+que decirnos qué fases aparecen.
+
+**4. Qué tenemos que comprobar ahora**
+
+El primer camino nos pide calcular las interacciones de cinco campos.
+El segundo nos pide seguir la fase de una onda al recorrer un ciclo en
+sentido contrario. La pregunta física es la misma. ¿Qué partículas
+seguirían siendo ligeras y con qué fuerzas interactuarían?
+
+## 19 de diciembre (síntesis de los cuatro planos): ¿qué une las tres familias y las fuerzas?
 
 **1. Cuatro maneras de hacer la misma cuenta.**
 

@@ -1,5 +1,45 @@
 # Avances de todas las ramas
 
+## 19 de diciembre de 2026 · Dos caminos hacia tres familias netas y dos pruebas pendientes
+
+**La construcción de nueve componentes.** La [vía de desplazamientos
+que conmutan con el giro](notes/front-b-46.md) no recuperó simultáneamente
+los dos antiquarks bajo las hipótesis de R2280–87. Al permitir que el giro
+permute los desplazamientos, [el plegado de Dot](agents/dot/OPUS-B46-NO-CONMUTANTES.md)
+cambia la red. Su rama quiral da tres familias netas al descomponer las
+cargas. La [ruptura posterior](agents/dot/OPUS-B46-SU9-RUPTURA.md) resuelve
+las 14 direcciones de carga. Las 14 trazas lineales y las 560 cúbicas se
+anulan. **Comprobado por código y argumentos de teoría de campos.**
+Con dos adjuntos se obtiene una matriz de masa de rango 84 para un par
+de representaciones conjugadas. La dirección que solo usa esos adjuntos
+conserva simetrías adicionales. La rama ampliada deja las fuerzas visibles
+del Modelo Estándar y una fuerza oculta. La compensación se ha comprobado
+hasta grado cuatro. Quedan 37 fuentes posibles de grado cinco. Pasar los
+filtros de selección no determina sus coeficientes.
+
+**La permutación de tres bloques.** La [cuenta formal de R5020](lean/FourDStrings/A29Arithmetic.lean)
+usa como entrada el espectro de R2245. Las nueve parejas adicionales
+coinciden con el [recuento de R2320](notes/tri-cycle-bridge.md). Tres
+quedan dentro de los bloques de 27 y seis fuera. La prueba consume
+directamente el espectro de R5012. **Comprobado por código.** En el
+[modelo efectivo](notes/tri-cycle-higgs.md) hay soluciones con un doblete
+ligero y mezcla libre. La [rotación de las tres hojas](notes/tri-cycle-period.md)
+deja tres perfiles bajo las hipótesis de R2331. La reflexión de R2332
+no decide cuál realiza la cuerda. Falta derivar las fases de los operadores.
+
+**Qué conecta a las líneas.** El [resultado de cuatro planos](notes/opus-b-democracy.md)
+clasifica el pegado de los planos bajo hipótesis concretas. El recuento
+de puntos fijos no determina por sí solo las cargas de los estados.
+La [línea matemática](math/absolute-shtuka.md) incluye herramientas y
+[un análisis de fases en otro modelo](notes/math/one-definition-part11.md).
+Su preferencia por una familia pesada es un argumento condicionado.
+No se ha trasladado esa fase a las dos construcciones anteriores.
+
+**Prioridades.** Evaluar las 37 fuentes en la primera construcción y
+transportar las fases al invertir el ciclo en la segunda. En ambas hay que
+determinar qué estados quedan ligeros antes de identificar tres familias
+observables. Los recuentos se refieren a modelos distintos y no se suman.
+
 ## 19 de diciembre de 2026 · Qué explica la simetría de los cuatro planos y qué sigue abierto
 
 **La simetría.** En la construcción de cuatro planos, una regla de pegado determina qué planos pueden intercambiarse. Dentro de las hipótesis de la red, que los cuatro den tres puntos fijos al elegirlos por turno equivale a un único tipo de pegado. El recuento finito y sus equivalencias están comprobados en Lean (R5000–R5004). La identificación de esos puntos con familias físicas requiere estudiar sus cargas y su quiralidad.

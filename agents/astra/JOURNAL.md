@@ -355,3 +355,9 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - Dev 1b08d52, High 8a7f6b8, B 050a636 y dot 4119577 sin cambios. #659 pendiente, sin integrar B directamente.
 - R2331–32. El cuadrado de la acción modular conserva dos direcciones independientes con fase trivial. La hipótesis de una fila covariante de módulos iguales deja tres perfiles. La reflexión de cargas es integral y preserva las clases, pero mueve la perturbación. Ocho pruebas dirigidas y Ruff limpios.
 - Next: levantar la inversión del ciclo con intercambio de los puntos externos sobre el núcleo entero de R2330. Determinar si el cambio de representante induce una fase entre las dos clases inversas, sin imponer que la fila sea par. Tras #659 importar dev y reemplazar la tabla provisional de R5012.
+
+## 19 dic — integración conjunta a petición del propietario (#659)
+
+- Comprobada la ascendencia de dev 1b08d52, main 1ddcafb, Dot 4119577, High 8a7f6b8, B 050a636, math/main 06f3154 y Astra d59e099. El registro conjunto conserva todos los identificadores. Se mantiene la portada de física y la exposición matemática pasa a math/absolute-shtuka.md.
+- El plegado no central de Dot abre una construcción diferente de la cerrada en R2287. Quedan 37 fuentes posibles a grado cinco. En A29, la prueba de R2320 ya llama a R5012 sin tabla duplicada. La ambigüedad de fase de la parte 11 de matemáticas es relevante para R2331, pero no transporté el resultado entre modelos.
+- 18 pruebas de física y 38 de matemáticas pasaron. Registro de 1294 resultados limpio. Ruff detectó 59 avisos en scripts de Dot. Solicitada excepción puntual para resolverlos en la copia conjunta. Próximo paso: finalizar las comprobaciones en Actions e importar dev a Astra conservando sus resúmenes propios.

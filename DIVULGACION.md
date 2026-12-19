@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): se relaja un supuesto de F17
+
+El primer término neutro de doce fundamentales no
+tiene por qué fijarse a cero. Aunque puede producir
+una fuerza en el modelo, un ajuste de orden superior
+la cancela sin afectar a los espectadores hasta F17.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-W16-NEUTRO.md).
+
 ## (19 diciembre): dos soluciones formales hasta F17
 
 Las mismas dos soluciones pasan un orden más.

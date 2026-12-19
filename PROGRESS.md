@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: W16 neutro de doce F compatible con F17
+
+**19 diciembre UTC.** El centro neutro y una hoja Q5
+producen un gradiente líder no nulo, en imagen de H5.
+Tras la corrección d11, el primer residuo tiene rango
+aumentado 4, igual a J; d12 lo absorbe. Las fuentes
+espectadoras de F17 no cambian. Esto permite el
+sector W16 neutro, sin determinar sus coeficientes.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-W16-NEUTRO.md).
+
 ## SU9 estrella: dos testigos F17 en el lift factorizado
 
 **19 diciembre UTC.** Abrir d7 anula las 30 filas W6

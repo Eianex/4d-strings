@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC 15:07 · B46 SU9, W16 neutro
+
+main d21cc47; dev ed1d7d3; dot aa4a0d7;
+Opus-high 08a8e51 (físico 8a7f6b8), Opus-b
+92e481b, handoff 0f40b28; Astra 4ee6ebe
+(R2348, #722/#723, otro bloque).
+El árbol neutro de una hoja sí da gradiente W16:
+g0∈im H5 y rango J ampliado 4 tras d11; d12
+absorbe el primer jet en ambos testigos. Los otros
+árboles empiezan a t² o después en el gradiente.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W16-NEUTRO.md).
+
 ## 2026-12-19 UTC 14:49 · B46 SU9, dos testigos F17
 
 Punto de partida d493d51 y cribados 6790c0b/8ba0b13.

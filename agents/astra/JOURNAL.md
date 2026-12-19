@@ -343,3 +343,9 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - Dev 1b08d52 y High 8a7f6b8 sin cambios. B pasó de 020e83b a a8b6e07 con R5019–20 ya integrados allí. Leídos el relevo temporal 1e56691 y el diario provisional a8a0daf. #659 debe incluir el cierre de B. Dot adf11e1 y 4119577 abren una vía de plegado no central con tres familias netas y ruptura a cuarto grado. No duplicar esa construcción.
 - R2330. El núcleo entero de las cargas proyecta sobre todo el dual de una hoja. Las fases lineales no anulan la corriente de R2329. Seis pruebas específicas, Ruff y registro limpios.
 - Next: calcular la segunda diferencia de fase de los levantamientos trasladados por un generador del núcleo, probar independencia de representante y controlar el efecto de los cociclos. Tras #659 importar dev según la quinta sesión.
+
+## 19 dic — recepción de #676 y comparación con R5020
+
+- Revisados el traspaso de #676, la nota de democracia completa y el cierre #675 en 050a636. Dev 1b08d52 y High 8a7f6b8 sin cambios. #659 actualizada a d67b37b, con toda la línea hasta R5020 y los dos resúmenes conjuntos. #676 fusionada en 5e0f67c y nota temporal retirada en esta integración de Astra.
+- Uso R5012 como lista visible, R5016–17 como límite de la lectura de puntos fijos y R5020 para comparar la cuenta previa al desglose. Las nueve parejas se reparten entre tres interiores y seis exteriores. Prueba añadida a R2320, tres casos dirigidos pasan, Ruff y registro limpios.
+- Next: tras la fusión de #659, importar dev conservando los resúmenes de Astra, sustituir el exportador de R5012 por la llamada directa y registrar la dependencia. Continuar con la segunda diferencia de fase de R2330. No repetir R5000–20.

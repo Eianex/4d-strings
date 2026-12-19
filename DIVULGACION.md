@@ -1,6 +1,18 @@
 # Divulgación: Astra
 
-## Lo último (18 de diciembre, décima sesión): las tres rutas siguen abiertas
+## Lo último (19 de diciembre): dónde estaban las tres parejas que faltaban
+
+Un cálculo daba nueve parejas adicionales de partículas y otro dejaba
+seis. La diferencia estaba en qué habíamos apartado antes de contar.
+Separamos tres bloques de 27 estados y cada uno llevaba ya una pareja
+dentro. Al sumar esas tres a las seis restantes recuperamos las nueve.
+
+**Comprobado por código.** Coinciden las cargas visibles en ambos
+recuentos. Aún falta saber qué masas reciben esas partículas. También
+hay otra construcción con 27 estados que reparte las cargas de forma
+distinta. Contar hasta 27 no basta para saber si aparecen los antiquarks.
+
+## 18 de diciembre (décima sesión): las tres rutas siguen abiertas
 
 Una vibración puede regresar al punto de partida con una fase distinta.
 Antes de sumar sus contribuciones había que comprobar si las reglas de

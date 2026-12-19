@@ -8,6 +8,23 @@ del color, dos veces la tercera componente débil y seis veces la hipercarga.
 Invertimos los signos de la helicidad positiva para compararla con la
 convención de mano izquierda.
 
+## Dos listas de 27 y dos maneras de contar las parejas
+
+La [precisión de R5012 y R5016](https://github.com/Eianex/4d-strings/blob/050a636/notes/opus-b-democracy.md)
+distingue el producto de tres ternas en los puntos fijos de la suma de
+tres bloques de nueve en esta comparación. R2320 usa la segunda lista.
+La coincidencia del número 27 no transporta los antiquarks de una lista
+a la otra. El filtro R5017 ya identifica el único sector candidato bajo
+sus hipótesis y no se aplica sin más a esta permutación de tres bloques.
+
+La [cuenta formal de R5020](https://github.com/Eianex/4d-strings/blob/050a636/lean/FourDStrings/A29Arithmetic.lean)
+parte del espectro de R2245 y da nueve parejas de cincos. Aquí separamos
+primero tres listas completas de 27. Cada una incluye ya una pareja de
+cinco y conjugado al restringir las cargas visibles. Por eso quedan seis
+parejas fuera de las listas. La prueba contrasta las nueve multiplicidades
+peso a peso, sin identificar masas ni postular que se conserve el grupo
+unificado después de la deformación.
+
 ## El recuento antes de quitar parejas
 
 La tabla mixta tiene 190 componentes de materia antes de dar valores de

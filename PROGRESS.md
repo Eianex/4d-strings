@@ -1,5 +1,14 @@
 # Avances de Astra
 
+## 19 de diciembre de 2026 · Las nueve parejas y las seis restantes
+
+**Comprobado por código con las cargas visibles de R2320.** R5020 cuenta
+nueve parejas adicionales antes de separar tres bloques de 27 estados.
+Cada bloque ya contiene una pareja, así que quedan seis fuera. El recuento
+coincide peso a peso. Esta comparación usa la distribución de R5012,
+distinta del producto de tres ternas de los puntos fijos de R5014.
+No se infieren masas de esa coincidencia. [Detalle](notes/tri-cycle-bridge.md).
+
 ## 18 de diciembre de 2026 · La red admite los tres momentos de ciclo
 
 **Comprobado con aritmética entera (R2330).** Las tres patas con la misma

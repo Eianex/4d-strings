@@ -66,8 +66,12 @@ def test_six_visible_choices():
     for v in (-2, 2):
         remainder[0, 0, v, 0] += 1
     for w in [(*c, 0, -2) for c in COLOUR] + [(0, 0, t, 3) for t in (-1, 1)]:
+        # R5020 counts before splitting off three full 27s. Each contains
+        # one paired five in addition to its net family.
+        assert min(family[w], family[negative(w)]) == 1
         remainder[w] += 6
         remainder[negative(w)] += 6
+        assert min(target[u] + remainder[u] for u in (w, negative(w))) == 9
     assert visible(s, s.active) == target + remainder
 
 

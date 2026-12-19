@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: control completo de W16 neutro a F18
+
+**19 diciembre UTC.** El contacto directo de doce F
+no añade obstrucción en el conúcleo de J. Se probaron
+392571 etiquetas par–par mediante CRT exacto, con
+producto de 1465 bits contra una cota de 1454.
+Junto al control de los árboles, permite ese sector
+de W16 sin fijar sus coeficientes. No cubre W18 neutro.
+[Certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-W16-NEUTRO-DIRECTO.md).
+
 ## SU9 estrella: los árboles neutros W16 no bloquean F18
 
 **19 diciembre UTC.** En el segundo jet de los árboles

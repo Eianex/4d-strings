@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): también pasa el contacto neutro W16
+
+El cribado exacto cubre ahora tanto el término neutro
+directo como sus árboles de doce fundamentales. No
+hace falta fijar sus coeficientes para ese sector a F18.
+Los nuevos términos neutros de grado W18 siguen aparte.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-W16-NEUTRO-DIRECTO.md).
+
 ## (19 diciembre): los árboles de doce fundamentales tampoco bloquean F18
 
 Las posibles correcciones de los términos neutros con

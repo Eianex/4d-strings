@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-19 UTC 15:27 · B46 SU9, contacto W16 neutro
+
+Punto de partida 26f0054. Enumerados 904 pares de
+cubos de carga, 392571 etiquetas par–par. Proyección
+al signo de S3 y al conúcleo J por seis imágenes,
+tres jets y 16 direcciones. 63 primos CRT dan cero:
+producto de 1465 bits supera cota de 1454.
+d12/d13 absorben el contacto a F18. Junto al
+control arbóreo, ningún W16 neutro de doce F
+requiere fijar coeficientes en el gráfico.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W16-NEUTRO-DIRECTO.md).
+
 ## 2026-12-19 UTC 15:25 · B46 SU9, segundo jet de W16 neutro
 
 Punto de partida e0ed42e. Los árboles con dos hojas

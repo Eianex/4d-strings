@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, núcleos locales en una terna
+
+Límites cúbicos para los Grams y 30 entradas cruzadas
+de doble región, resto O(r log²). Censo 2409 máximos
+únicos, 269 aristas empatadas y 22 triángulos: la fase
+deja 5 logaritmos líderes de coeficientes ±1 o −1/3.
+Forma diagonal renormalizada acota la condición C;
+el control numérico no certifica el signo de W18.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-NUCLEOS-TERNA-G5.md).
+
+
 ## 2026-12-19 UTC · B46 SU9, tasa de corte y optimización de rayos
 
 64×64 levantamientos de la base; 17 brechas mínimas

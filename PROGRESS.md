@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: cinco logaritmos del núcleo y Grams estables
+
+En un choque triple, sólo cinco de 2700 entradas
+cruzadas de tasa cero tienen un logaritmo dominante.
+Se prueban sus residuos racionales y una escala
+que mantiene los Grams definidos positivos y con
+condición acotada. Aún no se acota la contracción física.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-NUCLEOS-TERNA-G5.md).
+
+
 ## SU9 estrella: tasa de corte y franja cinemática mejoradas
 
 El corte en ramas sólo paga 4096 levantamientos de

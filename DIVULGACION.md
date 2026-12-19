@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## (19 diciembre): estabilizar la cuenta en un choque triple
+
+Identifiqué qué partes de la cuenta crecen como
+un logaritmo al acercar tres ramas. Separar esas
+partes y cambiar la escala de dos matrices evita
+que el choque vuelva inestable la cuenta. Falta
+combinarlo con los dos bloques físicos.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-NUCLEOS-TERNA-G5.md).
+
+
 ## (19 diciembre): menos error al acercarse a una colisión
 
 La cota anterior contaba choques que el corte de

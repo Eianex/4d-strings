@@ -36,9 +36,13 @@ esas fuentes es idénticamente nula.
 F11 mira el quinto jet de W6. En la trayectoria
 de referencia no se anula operador a operador: 18 de
 las 30 filas son no nulas, todas U monocromáticas.
-Las dos especies correspondientes dan valores
-opuestos por pierna en esta normalización; contar filas no equivale a contar
-restricciones físicas independientes. No se fija
+Las dos especies no dan valores opuestos por pierna.
+En cada fibra, los tres perfiles de Fourier son no
+nulos en cada especie por separado. Si se emparejan
+formalmente los perfiles conjugados de A y B con el
+mismo coeficiente, se cancelan los modos A0+B0 y
+A1+B2, pero no A2+B1. La proyección física no tiene
+por qué escoger ese emparejamiento: no se fija
 ningún valor de un acoplamiento W6.
 
 Para estudiar reparaciones sin mover d1 ni d2, sea

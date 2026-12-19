@@ -3,6 +3,7 @@
 from itertools import product
 
 import sympy as sp
+from opus_b46_su9_normal_parallel import OM
 from opus_b46_su9_star_all_flavors import FIBRES
 from opus_b46_su9_star_asymmetric import unequal_hessian
 from opus_b46_su9_star_f8_general import representative
@@ -85,6 +86,15 @@ def other_direct(A, B, fs, ds):
     print("Other direct rows (both species tested):", n8, n10, flush=True)
 
 
+def fourier_rows(z):
+    F = sp.Matrix([[OM ** (j * k) for j in range(3)] for k in range(3)])
+    for i in range(0, 18, 6):
+        a, b = [simp(F * z[i + k : i + k + 3, :]) for k in (0, 3)]
+        assert all(a) and all(b)
+        pair = simp(a + b[[0, 2, 1], :])
+        assert not any(pair[:2]) and pair[2]
+
+
 def linear_screen(data, args, ds):
     _, _, _, H, _ = data
     _, _, _, _, G, Q, J = args
@@ -92,8 +102,7 @@ def linear_screen(data, args, ds):
     assert N.cols == 16
     z = w6(*data[:3], ds)
     assert all(z[:18]) and not any(z[18:])
-    for i in range(0, 18, 6):
-        assert not any(simp(z[i : i + 3, :] + z[i + 3 : i + 6, :]))
+    fourier_rows(z)
 
     def residual(d3, d4):
         return w6(*data[:3], [ds[0], ds[1], ds[2] + d3, ds[3] + d4]) - z

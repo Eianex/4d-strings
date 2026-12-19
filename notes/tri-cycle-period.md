@@ -568,3 +568,58 @@ y satisfacen ambas ecuaciones propias. La diferencia de corrientes
 para j cero vale aproximadamente 0,92287476329. Es una prueba de
 estabilidad, sin cota rigurosa de la cola. Aún falta determinar qué
 combinación selecciona el pegado de los operadores.
+
+## R2339 · Una dirección espectadora fija las proporciones escalares
+
+**Simbólico bajo las hipótesis de R2338.** En la base de raíces de E₆
+tomamos las filas 101100, 000011, 010100, 001000, 000110 y 111110.
+Cada dígito es un coeficiente. Su determinante tiene módulo dos y todas
+tienen producto entero con c, así que generan H. La matriz de productos
+es la de una cadena A₅ y una raíz A₁ ortogonal. La segunda fila es −β.
+A diferencia de la descomposición usada para sumar en R2329, aquí β
+está en la cadena de cinco. La sexta dirección no recibe argumento
+ni derivada.
+
+La carga c está en el espacio de la cadena y tiene orden seis módulo H.
+La raíz e de R2337 equivale a tres veces c más media raíz espectadora.
+Así la clase $(j,i)$ se separa en la clase $j+3i$ módulo seis de la
+cadena y la clase i de la espectadora. Esto da una factorización exacta
+de la suma gaussiana y de la corriente.
+
+### El cociente espectador
+
+Sean X e Y las sumas de la dirección aislada para múltiplos enteros y
+semienteros de su raíz. En el punto ω de R2329, cambiar el periodo por
+una unidad da fases 1 e i (aquí i es la unidad imaginaria). El intercambio
+de ciclos da la matriz de suma y diferencia dividida por la raíz de dos,
+con prefactor $(-iu)^{1/2}$ y $u=1+ω$. La rama continua desde el eje
+imaginario positivo da $d=\sqrt2\exp(iπ/12)$. Por tanto
+
+$$
+dX=X+iY,\qquad dY=X-iY,\qquad
+Y=rX,\quad r=(\sqrt3-1)(1-i)/2.
+$$
+
+Para cada una de las dos inserciones absorbemos X en cuatro coordenadas
+de la cadena, identificando clases opuestas. La fila $(j,b)$ toma la
+coordenada de $j+3b$ módulo seis, multiplicada por $r^b$. El test
+comprueba que K preserva esta imagen, que su restricción tiene cubo
+identidad y traza ω. Las multiplicidades de $1,ω,ω^2$ suman cuatro.
+Como $1+ω+ω^2=0$, la traza obliga a que sean uno, dos y uno.
+
+### Consecuencia para la interacción
+
+En el orden de clases de cadena cero, uno, dos y tres, el perfil
+escalar es proporcional a
+
+$$
+(1, (\sqrt3-2+i)/4, (1+i\sqrt3)/4, ir).
+$$
+
+Esto explica por qué la parte real de la tercera coordenada era la
+cuarta parte de la primera en R2338. Para la corriente quedan dos
+direcciones. La suma y la diferencia de las dos filas con j cero son
+independientes sobre ese espacio, como comprueba un menor no nulo
+del proyector. Los dos valores numéricos de R2338 bastan por tanto para
+reconstruir todas las corrientes reducidas. Falta derivar qué combinación
+de esas dos cantidades seleccionan los operadores físicos.

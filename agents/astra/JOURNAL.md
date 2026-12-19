@@ -391,3 +391,9 @@ La distinción más importante para reutilizar las entradas antiguas es qué se 
 - Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. #659 continúa en la prueba lenta. Dot pasa de 1f63bf2 a 795739a. Fija direcciones de grado cinco por costura local e identidades de Ward y excluye la masa del par de dieces hasta orden nueve en la trayectoria representativa. Importa distinguir el control de una trayectoria del universal. No trasladar al A29 sus coeficientes.
 - R2338. El espacio par refinado se descompone en el antiguo y un ciclo de tres bloques. Cada valor propio gana dos direcciones. Las doce sumas directas concuerdan con la rotación y la suma anterior. Catorce pruebas específicas, Ruff y registro limpios.
 - Next: estudiar la simetría residual que fija β y el signo de 105. Comprobar si transmite identidades adicionales entre los bloques refinados, en particular las proporciones numéricas de los escalares, mediante isometrías de H y traslaciones del argumento. Separar relaciones exactas de coincidencias de los primeros términos antes del pegado.
+
+## 19 dic — novena sesión, factor espectador (#605, #697)
+
+- Dev 1b08d52, High 8a7f6b8 y B 050a636 sin cambios. #659 pendiente de la prueba lenta. Dot avanza de 795739a a 8d5ff52. Extiende la estrella desigual a F9 y la referencia a F10 con W9 neutro cero, sin generalizar el último paso. Mantener separado ese vacío del problema de transporte de A29.
+- R2339. H es A₅ más A₁ con β en A₅. El cociente espectador fija el perfil escalar y deja dos coordenadas para la corriente. Quince pruebas dirigidas, Ruff y registro limpios.
+- Next: restringir al plano de corriente los perfiles de pegado de R2331, distinguiendo suma, diferencia y desplazamiento del sector cinco. Clasificar las cancelaciones independientes de los dos valores numéricos. Comprobar qué perfiles induce realmente el transporte de 105 antes de concluir sobre la amplitud.

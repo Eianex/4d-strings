@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-19 UTC 16:18 · B46 SU9, frontera espectadora F21
+
+W17 a t⁴: tres U siguen nulas (132 primos CRT,
+3070 bits frente a 3052); seis t/k dan testigos
+exactos, con etiquetas de género 6 y 7. El líder
+W21 se elimina por estabilizadores y mapas en N,
+incluidos los árboles subidos. Quedan W17⁴ y W19²;
+todavía no se deducen amplitudes físicas.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W21-CUARTO-JET.md).
+
 ## 2026-12-19 UTC 16:07 · B46 SU9, doce F espectadoras F20
 
 main d21cc47; dev ed1d7d3; dot 03a1c4f;

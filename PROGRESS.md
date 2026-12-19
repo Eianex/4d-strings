@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: primer testigo formal de doce F espectadoras a F21
+
+**19 diciembre UTC.** W17 a cuarto jet sigue siendo
+cero para las tres U (CRT exacto), pero hay un testigo
+no nulo para cada S t/k. Los contactos y árboles W21
+líderes no contribuyen: queda aislar la suma de W17
+a cuarto jet y W19 a segundo. No se integra una amplitud.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-W21-CUARTO-JET.md).
+
 ## SU9 estrella: doce F espectadoras descartadas también en F20
 
 **19 diciembre UTC.** El tercer jet de W17 y el

@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## (19 diciembre): dónde reaparecen las doce fundamentales
+
+A F21 hay términos formales no nulos en seis canales
+espectadores, aunque los otros tres siguen descartados
+para ese contacto. Ahora hay ejemplos concretos para
+distinguir un término permitido de una amplitud física.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-W21-CUARTO-JET.md).
+
 ## (19 diciembre): las doce fundamentales no bloquean F20
 
 Los términos espectadores de ese sector siguen

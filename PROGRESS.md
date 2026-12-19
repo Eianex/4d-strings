@@ -6,6 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: reutilizar el derecho al renombrar sabores
+
+**19 diciembre UTC.** En las 3 110 400 hojas
+del bloque derecho, un ciclo de los tres
+sabores da la fase uniforme exp(2πi/3).
+Dos transposiciones necesitan conjugación
+de coeficientes. El ciclo deja 11 550
+clases derechas por forma de ramas, no una
+identificación de los bloques izquierdos.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-SABORES-DERECHA-G5.md).
+
+
 ## SU9 estrella: signos opuestos con las mismas doce posiciones W18
 
 **19 diciembre UTC.** Una asignación

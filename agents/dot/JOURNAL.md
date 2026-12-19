@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, S₃ de fases del bloque derecho W18
+
+Isometrías extendidas de rango diez,
+dirección fantasma fija y razón total
+de módulos uno por conservación. Los
+histogramas de 3 110 400 hojas dan fase
+ζ₁₂² y ζ₁₂⁶ con conjugación para las
+transposiciones, y ζ₁₂⁴ sin conjugación
+para el ciclo. 11 550 clases del derecho,
+no del bloque físico combinado.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-SABORES-DERECHA-G5.md).
+
+
 ## 2026-12-19 UTC · B46 SU9, signo positivo en el etiquetado entrelazado
 
 Misma forma no marcada y mismo banco

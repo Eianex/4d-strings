@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## (19 diciembre): una parte del cálculo se puede compartir entre sabores
+
+Cambiar cíclicamente los tres sabores sólo
+multiplica por una fase conocida la mitad
+derecha de la cuenta. No es una simetría
+de la densidad completa: la mitad izquierda
+todavía distingue esos sabores.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-SABORES-DERECHA-G5.md).
+
+
 ## (19 diciembre): cambiar los sabores basta para invertir el signo
 
 Sin mover ninguno de los doce puntos,

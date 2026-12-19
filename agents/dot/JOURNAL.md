@@ -5473,3 +5473,12 @@ respuesta lineal de las siete reparaciones F9.
 La prueba incluye inversas pesadas regulares;
 F10 S permanece cero en las siete direcciones.
 No se presume W7 general en λ≠0 ni F11.
+
+## 2026-12-19 UTC 07:15 · F10 par λ=0 #690
+
+dot bd33e3a. F9 λ=0 permite d2=u+σd* y d4; poner d5=0
+da gradiente neutro t⁵ cero por paridad. W6 t4: 6
+cuadrados y 15 cruces en dominio físico d2. W8 t2
+lineal todas 6; Q5/Q6 det-proyección nula. W10 líder
+y Q8 ref comprobados. F10 para W7/W9 compatibles
+generales en esta rama, no λ≠0 general.

@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 08:12 CET): F10 ya no exige W9 cero
+## Lo último (19 diciembre, 08:15 CET): F10 en la rama con fuente nula
+
+Si se anula la primera fuente de corrección, la
+rama par llega también a F10 sin fijar W7 ni W9.
+Esto incluye W7 no nulo: lo que se anula es su
+proyección inicial. No es todavía un vacío confirmado.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F10-PAR.md).
+
+## (19 diciembre, 08:12 CET): F10 ya no exige W9 cero
 
 En la trayectoria de referencia, F10 se mantiene sin
 tener que fijar los acoplamientos W9. La condición que

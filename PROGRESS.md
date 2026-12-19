@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella par: F10 con W7/W9 generales a λ=0
+
+**19 diciembre UTC, 07:15.** En λ=0 los jets neutros
+pares d1=d3=d5=0 resuelven F10 sin restringir W7/W9.
+Las seis direcciones físicas de d2 pasan el cálculo
+espectador: 21 controles cuadráticos W6 y W8 lineal,
+con Q5/Q6 sin el tipo que necesitarían los árboles.
+El W10 líder no cambia. Conserva el veto ε¹⁰.
+λ≠0 con W7 general sigue abierto en F10.
+[Prueba y certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-F10-PAR.md).
+
 ## SU9 estrella desigual: F10 para W9 neutro arbitrario
 
 **19 diciembre UTC, 07:12.** Con W7 neutro fijo a la

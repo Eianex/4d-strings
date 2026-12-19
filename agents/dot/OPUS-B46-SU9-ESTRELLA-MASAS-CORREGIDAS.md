@@ -222,3 +222,97 @@ la ganancia de rango1; `opus_b46_su9_star_mass10_corrected.py`
 para los controles de gauge W7 corregido y W9 directo.
 Los scripts reconstruyen d1,d2 representativos;
 las comprobaciones de rango se hacen sobre Q(ω).
+
+## 6. Cierre adicional del inducido pesado W9 y del d2 general (04:57 UTC)
+
+**Actualización simbólica exacta.** Se elimina la salvedad
+respecto a la variación lineal de C_s inducida por el pesado,
+y a la elección de d2 en el certificado 10 del §3, para
+la familia corregida con d1=√λ d*. No se excluyen otros
+d1, soportes, VEVs espectadores ni órdenes mayores.
+
+En la configuración líder, C_s=C_t=C. Para cualquier
+C oculto de dimensión4 (toda 3-forma no nula es
+descomponible) y F ocultas, la Hessiana 10 de C⁴F³
+con las cuatro formas idénticas es cero:
+si tres F se contraen en una forma o en dos,
+quedan por lo menos dos 3-formas iguales sin
+contraer y su producto exterior es cero. Si hay
+tres formas contraídas por separado, el C con
+tres índices visibles debe quedar sin contraer,
+el de dos visibles y uno oculto se contrae, y las
+dos formas de fondo contraídas viven en Λ² de
+un espacio de dimensión3: su cuña es cero.
+Por tanto se anulan todas las primeras derivadas
+**tangentes a C_s=C_t** (incluida la variación de F
+y de la orientación común C).
+
+Para las variaciones transversales permito un mapa
+lineal arbitrario de C_t a C_s respetando SM:
+en la forma de fondo sus cuatro componentes
+ocultas independientes, en 10 la única componente
+del bloque, en anti10 las cuatro independientes.
+Para cada una de las 12 componentes de la matriz
+se evalúan las nueve variaciones, dos patrones de
+especies y las 64 asignaciones de F a C, sumadas
+sobre las seis TRI y las colocaciones de ambas
+variaciones cargadas. Las **13824 primeras
+variaciones** son exactamente cero.
+Esto permite incluso mapas independientes en
+los tres bloques, más generales que el
+compensador real. A diferencia del control W9
+de §4, aquí no se reduce a cinco asignaciones
+porque hay una especie C_s distinguida.
+
+Así la **primera derivada completa** de la Hessiana
+W7 10/anti10 en v0 es cero. Su coeficiente de
+ε² sólo depende cuadráticamente de d1, no de d2.
+El control del §3 de grado2 en el representante
+es, por ello, válido para todo √λ d* y todo
+d2 neutro compatible de la familia F8.
+
+Falta considerar el inducido pesado W9. Hasta
+ese grado el W efectivo se obtiene de la
+cúbica X A3 Y y los términos lineales/ cuadráticos
+W5,W6,W7 en X/Y. Sin S (y con F neutros) las
+reglas de R2, centro y giro excluyen W4,W6,
+así como W5 con dos X o dos Y sin X.
+En W5 las únicas clases que pueden ser
+lineales en X son X C adj³ y X C⁴, mientras
+Q5 (fuente Y) es independiente de C.
+A F, A/B de fondo, Q5=0 identicamente incluso
+cuando se varían los C cargados: X2=−A3⁻¹Q5
+no contribuye a una Hessiana C-C. Los términos
+efectivos W9 que contienen Q5, incluidos los
+correspondientes a W5 cuadrático en X/Y,
+desaparecen. El término −P5 A3⁻¹ Q7 es el que
+potencialmente queda.
+
+La parte de P5 que es lineal en C induce
+exactamente un mapa SM-invariante lineal de
+C_t a C_s en el W7: su primera variación de
+masa acaba de probarse cero en v0. Si Q7
+proviene del CF³adj³ lineal en C, el producto
+es lineal en C, tampoco da Hessiana C-C.
+Si P5 procede de X C⁴, P5 y su primera
+derivada cargada valen cero por falta de
+cinco índices visibles para el epsilon,
+cualquiera sea X. En la posible segunda
+variación 10/anti10, Q7(v0) fuerza X neutro
+oculto. Sus tres índices se contraen como
+las tres piernas ocultas en el argumento
+de formas idénticas anterior; también se
+anula la segunda variación de X C⁴.
+Esto cubre el inducido pesado W9 sin conocer
+los coeficientes X C.
+
+Con el veto directo W9 del §4 y la Hessiana
+directa W7 a segundo orden, la pareja 10
+**no adquiere masa perturbativa hasta ε⁷**
+en la familia corregida d1=√λ d*, sin
+espectadores y bajo los perfiles/lift del
+modelo. No es un veto a W11 efectivo ni
+a otras direcciones del núcleo, ni una
+afirmación de masas físicas a todo orden.
+Reproducción de las 13824 identidades:
+`opus_b46_su9_star_mass10_first_variation.py`.

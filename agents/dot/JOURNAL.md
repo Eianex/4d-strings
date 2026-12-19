@@ -5344,3 +5344,21 @@ simbólico36, no amplitud absoluta/normalización
 independiente ni vacío. Revisar intertwiners y
 normalización por otra prueba. Nota OPUS-B46-SU9-
 PERFILES-W5-POR-CORTES.md, script cut_profiles.py.
+
+## 2026-12-19 UTC 04:57 · veto pesado W9 del 10 en familia corregida #690
+
+dot 611865e. W7 C4F3 Hessiana CC identitaria cero
+alineada Cs=Ct para C oculta descomponible, F ocultas.
+Primera variación arbitraria mapa Cs→Ct: 3×4 cargas,
+9 variaciones bloque,2 especies,64 asignaciones,
+13824 sumas TRI exactas cero. Grado2 W7 depende
+sólo d1², anterior cero para √λ d*. Pesado W9:
+Q5 independiente C, 0 en fondo; W4/W6 sin S,
+W5 Y² sin X vetados. P5 lineal C induce mapa
+arbitrario anterior; X C4 valor/gradiente cargado
+cero por falta de índices epsilon, segunda CC con
+X oculto cero por cuñas idénticas. Corrección P5Q7
+no contribuye. Directo W9 veto ya probado.
+10 masa cero hasta ε⁷ en familia d1=√λ d*, no
+no-go W11/otras ramas. Adenda nota MASAS-CORREGIDAS
+y script star_mass10_first_variation.py.

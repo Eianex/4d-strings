@@ -6,6 +6,27 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 10/anti10: veto inducido W9 en la familia corregida
+
+**19 diciembre UTC, 04:57.** Pin 611865e. Complemento de
+la nota de masas: primera variación de la Hessiana
+W7 C4F3 a v0 es cero, incluso para mapa arbitrario
+C_s(C_t) que conserve SM. Alineadas C_s=C_t, Hessiana
+cero identitaria con C oculta descomponible y F
+ocultas; variación transversal verificada 13824
+contracciones sumadas sobre TRI (9 componentes del
+mapa,2 especies,64 asignaciones,12 cargas).
+No depende d2 en orden ε⁷; grado2 de W7 corregido
+sólo d1², cero para √λ d*. Pesado W9: Q5 independiente
+de C y cero; W4/W6 sin S y W5 Y² sin X vetados.
+P5 lineal en C induce justo mapa anterior; P5_X C4
+tiene valor/1ª derivada cargada cero por epsilon,
+2ª CC con X oculto cero por formas idénticas.
+−P5Q7/A3 no aporta. Junto al veto W9 directo,
+10/anti10 sin masa hasta ε⁷ **en esta familia
+d1=√λ d***, no otras ramas ni orden W11.
+[Adenda](agents/dot/OPUS-B46-SU9-ESTRELLA-MASAS-CORREGIDAS.md#6-cierre-adicional-del-inducido-pesado-w9-y-del-d2-general-0457-utc).
+
 ## SU9 perfiles W5 por cortes: no se necesita el ansatz theta completo de género uno
 
 **19 diciembre UTC, 04:52.** Pin 1f63bf2. Se combinan

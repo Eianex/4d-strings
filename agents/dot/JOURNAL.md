@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-19 UTC 09:33 · B46 SU9, diagnóstico F12
+
+Sobre 2a79e48 en dot. d2 referencia y W11=0: grado7
+neutro reparado con d6/d7; W6 sexto jet 18 filas U,
+respuesta d4/d5/d6 de rango cero a jets menores fijos,
+por desplazamiento de la identidad F11. W8/W10/W12
+espectadores F12 y coeficientes físicos siguen abiertos.
+
 ## 2026-12-19 UTC 09:31 · B46 SU9, F11 ajustado en toda la familia
 
 Sobre 92c53a4, mismo W9 directo de dos términos para todas

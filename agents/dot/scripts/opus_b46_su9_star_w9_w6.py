@@ -127,6 +127,22 @@ def check_family(data, args, R, ds, tuned, W9):
     print("F11 neutral and spectator sources vanish across all sixteen d2 parameters", flush=True)
 
 
+def reference_f12(data, args, ds, W9):
+    """Diagnostic at d2_ref and zero neutral W11; not a full F12 test."""
+    name, _ = ring("q", K)
+    point = [[name(v.const()) for v in u] for u in ds]
+    extend(data, args, name, point, 7, W9)
+    A, B, fs = data[:3]
+    S = Series(A, B, fs, point[:5], 6, parameters=name)
+    rows = w6_symbolic(S)
+    assert not any(v for n in range(6) for v in coeff(S, rows, n))
+    sixth = coeff(S, rows, 6)
+    assert all(sixth[:18]) and not any(sixth[18:])
+    first = sp.Rational(8385516435800, 30769209) + sp.Rational(1819280105720, 3418801) * sp.sqrt(-3)
+    assert sixth[0] == name(K.from_sympy(first))
+    print("F12 diagnostic: neutral reference repaired, 18 W6 sixth-jet rows nonzero", flush=True)
+
+
 if __name__ == "__main__":
     data = unequal_hessian()
     args = certificate(*data)
@@ -135,3 +151,4 @@ if __name__ == "__main__":
     d0 = [sp.Matrix([K.to_sympy(v.get((0,) * R.ngens, K.zero)) for v in u]) for u in ds]
     tuned, W9 = check(data, args, d0)
     check_family(data, args, R, ds, tuned, W9)
+    reference_f12(data, args, ds, W9)

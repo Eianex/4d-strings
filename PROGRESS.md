@@ -6,6 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: primer diagnóstico F12 en la referencia ajustada
+
+**19 diciembre UTC, 09:33.** Con W11 neutro cero, cierra
+el grado siete del gradiente neutro. Reaparecen 18 filas
+W6 a sexto jet, invariantes al cambiar sólo d4,d5,d6
+preservando F10 con los jets inferiores fijos.
+[Alcance](agents/dot/OPUS-B46-SU9-ESTRELLA-F11-W9-AJUSTADO.md#primer-diagnóstico-de-f12).
+
 ## SU9 estrella: F11 no par con dos términos directos W9
 
 **19 diciembre UTC, 09:31.** El mapa de W9 al residuo

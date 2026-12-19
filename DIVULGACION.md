@@ -1,6 +1,14 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 10:31 CET): dos términos abren paso a F11
+## (19 diciembre, 10:33 CET): qué queda al pasar a F12
+
+En la trayectoria que llega a F11, el siguiente
+cálculo neutro también cierra. Vuelven a aparecer
+fuentes W6; aún no sabemos si las demás contribuciones
+las cancelan.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F11-W9-AJUSTADO.md#primer-diagnóstico-de-f12).
+
+## (19 diciembre, 10:31 CET): dos términos abren paso a F11
 
 Cambiar la trayectoria no quitaba las fuentes W6.
 En cambio, dos términos permitidos por el cálculo de

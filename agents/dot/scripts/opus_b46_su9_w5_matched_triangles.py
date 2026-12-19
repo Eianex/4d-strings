@@ -39,7 +39,7 @@ def exterior(a):
 TERMS = [(t, i, g) for t in TRI for i in range(3) for g in ("t", "s")]
 
 
-def fm(A, B, ass, parallel=False):
+def fm(A, B, ass, parallel=False, vectors=None):
     A3 = exterior(tuple(A))
     B3 = exterior(tuple(B))
     Ai = A3.inv()
@@ -47,7 +47,12 @@ def fm(A, B, ass, parallel=False):
     C = sp.eye(4).row(EX[0, 1, 2])
     Cs = C * M
     assert Cs == sp.eye(4).row(EX[0, 1, 2] if parallel else EX[0, 1, 3])
-    fs = [IDENTITY[:, ass[i]] if i in ass else zero for i in range(9)]
+    fs = (
+        [IDENTITY[:, ass[i]] if i in ass else zero for i in range(9)]
+        if vectors is None
+        else vectors
+    )
+    assert len(fs) == 9
     vs = []
     for t, i, g in TERMS:
         v = [fs[k] for k in t]

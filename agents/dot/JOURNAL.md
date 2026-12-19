@@ -5168,3 +5168,33 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   pruebas de intertwiners físicos; no hace falta el W6
   de dos ternas para el candidato estrella. Tests dirigidos,
   Ruff e inmutables verificados. No CI completa local.
+
+- Extensión 03:35 UTC: [reparación F7/F8](OPUS-B46-SU9-ESTRELLA-F7-F8.md).
+  W7 especie adj/C difiere de W5 por 2p_A o 2p_B integral
+  D4, fijo por lift, H2 total0. Condicional lift físico
+  S3, coeficientes comunes en orden de clases por cada
+  tipo/word, arbitrarios entre tipos. H5 neutro 72×72
+  exacto (F-only diferencias multilineales, bloque no-F
+  cero), rango32/núcleo40. 98 gradientes directos W7
+  (80 C F³ palabras adj³,18 tr adj²+inserción; tr³ CF³
+  cero, C⁴F³ epsilon oculto cero) span4, todos imagen H5.
+  Heavy −P5 A3^-1 Q5 con Q5=0 valor, δQ5 span3, toda
+  imagen H5, sin conocer P5. Combinado span6 y 6 soluciones
+  δ explícitas verificadas; F-only resuelve directas,
+  C/adj resuelve pesado. D canónica restaurable por
+  órbita gauge compleja orden ε³. Condicional F7 formal.
+- S3 fija las seis S t/k; cada transposición fija una
+  terna de sus tres e intercambia las dos F de clase D4
+  repetida. Tras fases W5 uniformes la fase producto de F
+  es misma en toda fibra por núcleo entero (6 circuitos).
+  δ local null de cada par ⇒ fase +1 condicional; W8
+  adj/C difiere de W6 por D4 integral fijo. 18 sumas W6
+  de especie/S con perfil antisimétrico derivada cero y
+  cuña vectorial cero. Crudas (126) rank41 conjunto H5,
+  obstrucción2; simetría necesaria, no ocultar. 1680 W8
+  valores directos cero por intercambio de posiciones
+  en C o rango2 de proyección Krylov para terna mono.
+  Heavy W8 S: ∂S Q6 vector0, Q5 y ∂S Q5 cero, sin
+  fuentes. Corrección ε³ no reabre F6 a ε⁷; F8 formal
+  condicional a perfil+lift, canonical D no Kähler real.
+  Siguiente Hessianos 5 corregidos, F9 y lift físico.

@@ -1,6 +1,29 @@
 # Divulgación: Dot
 
-## Lo último (19 diciembre, 04:07 CET): una estrella en lugar de un ciclo
+## Lo último (19 diciembre, 04:35 CET): una corrección que no vuelve a estropear lo anterior
+
+Al avanzar en el número de campos que pueden interaccionar,
+pueden aparecer nuevas fuerzas que desplacen el estado que
+habíamos construido. En la estrella de nueve sabores he
+calculado las ecuaciones de siete campos y la matriz que
+mide cómo cambian al mover un poco los campos. Hay 72
+variables neutras; la matriz tiene 32 direcciones de respuesta.
+Las 98 formas permitidas de interacción que entran a este
+orden generan sólo cuatro direcciones nuevas de fuerza, y
+**todas pueden compensarse con pequeñas correcciones**.
+
+He comprobado además que esas correcciones no vuelven a
+activar las fuentes sexticas a orden ocho, si se conserva
+la simetría de sabor que hemos obtenido al nivel de la red.
+Con los perfiles de interacción y esa simetría realizados
+por la cuerda física, existiría una familia perturbativa que
+mantiene el equilibrio de los campos hasta ese orden. Es un
+resultado condicional, no el cálculo físico terminado ni la
+estabilidad a todo orden. Las masas y las amplitudes reales
+siguen siendo las siguientes pruebas.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F7-F8.md).
+
+## 19 diciembre (04:07 CET): una estrella en lugar de un ciclo
 
 El ciclo del que hablábamos en la sesión anterior dejaba dos
 ecuaciones de orden superior cuya solución exigía comparar

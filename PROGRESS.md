@@ -6,6 +6,40 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: reparación perturbativa F7 y cierre F8 bajo simetría
+
+**19 diciembre UTC, 03:35.** La estrella de nueve F permite
+ir más allá del W6 robusto. Con el mismo lift físico de sabor
+(condicional) que iguala las seis ternas en W5, la fase toral
+adicional en cada especie W7 es 2p_A o 2p_B, D4 integral fijo.
+Los coeficientes pueden variar entre todas las contracciones,
+pero deben transportarse comúnmente por S3 dentro de cada tipo.
+Hessiano ligero neutro W5 72×72, rango32 y núcleo40 exactos.
+98 gradientes gauge W7 de C F³ adj³ (80 palabras, 18 trazas),
+espacio de fuentes rango4, **todos dentro de imagen H5**.
+El término efectivo pesado −P5 A3⁻¹ Q5 tiene Q5=0 a fondo;
+su derivada tiene rango3 y también es de imagen para P5
+arbitrario en cuatro componentes. Se obtienen 6 vectores de
+reparación exactos de O(ε³), F7 resuelve para todo coeficiente
+compatible con simetría. D canónica restaurable por la órbita
+gauge compleja (argumento), sin cambiar F.
+
+W8: comprobar que la reparación no reabre F6 es crucial.
+Las 18 sumas espectadoras W6 compatibles con el lift S3
+(2 especies × 9 estados) tienen derivada completa cero y
+cuña vectorial cero, aunque las 126 derivadas crudas por
+separado no sean cero. Las fuentes W8 directas también se
+anulan: 1680 controles por permutación de dos sabores iguales
+de clase D4 (cambia signo de C y la superposición simétrica
+lo cancela), o rango de cuña monocromática. Los términos
+C⁴F³S con epsilon no pueden tener valor neutro, y eliminar
+pesado no aporta F8 porque Q5 y ∂_S Q5 cero, ∂_S Q6 cero
+por esa suma W6. Así **existe una rama formal D/F canónica
+hasta W8** bajo las condiciones de perfiles y simetría
+físicos de #687/#690, sin ajustar las amplitudes W7/W8.
+No se afirma su identificación física ni vacío a todo orden.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F7-F8.md).
+
 ## SU9: nueve sabores y una estrella que evita las fuentes W6
 
 **19 diciembre UTC, 03:07.** Cambio de soporte para no depender

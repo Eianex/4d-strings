@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: integrando W18 sin theta, no nulo en un punto
+
+**19 diciembre UTC.** En el modelo afín estándar se
+sumaron las 64 colocaciones del bloque izquierdo.
+Su expresión algebraica usa 210 estructuras de
+espín, con el determinante de períodos cancelado.
+La monodromía fija C par y A impar. Ambos bloques
+son no nulos en la misma configuración; la integral
+puede todavía cancelarse.
+[Prueba y código](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-IZQUIERDA-G5.md).
+
 ## SU9 estrella: sin polos sin masa y bloque derecho W18 no nulo
 
 **19 diciembre UTC.** Ward N=1 y el censo de 91

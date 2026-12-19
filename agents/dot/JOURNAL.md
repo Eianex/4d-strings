@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-19 UTC · B46 SU9, bloque izquierdo g5 y forma racional
+
+Mismos pines. Representantes de desplazamiento
+balanceados, 64 hojas con dos elecciones de
+representante. Ambas partes no nulas en un
+mismo punto (izquierda racional 95419122 mod
+100000081). Una reflexión de E8 quita 3
+coordenadas de carga; quedan 210 estructuras de
+espín tras descartar 252. Thomae y el oscilador
+cancelan los períodos; los signos únicos por
+monodromía en 153 pares son C par y A impar.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-IZQUIERDA-G5.md).
+
 ## 2026-12-19 UTC · B46 SU9, Ward y bloque derecho g5
 
 Pines main d21cc47, dev ed1d7d3, Opus-high 08a8e51,

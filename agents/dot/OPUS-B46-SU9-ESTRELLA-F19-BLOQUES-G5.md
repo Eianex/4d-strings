@@ -13,6 +13,11 @@ realización afín estándar tiene un término principal
 de costura explícito. El [control de umbral](OPUS-B46-SU9-ESTRELLA-F19-UMBRAL-G5.md)
 da una trayectoria convergente; no se calcula la integral.
 
+**Actualización:** la [suma izquierda completa en
+la realización afín estándar](OPUS-B46-SU9-ESTRELLA-F19-IZQUIERDA-G5.md)
+ya se evaluó en una configuración separada, y
+se reduce a determinantes algebraicos.
+
 ## Una elección de picture regular término a término en ambos cortes cruzados
 
 Índices desde cero. El orden de piernas se fija como

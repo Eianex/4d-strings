@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## (19 diciembre): las dos mitades de W18 no se anulan en el mismo punto
+
+El lado izquierdo ya se puede evaluar sin las
+funciones theta de género cinco. El cálculo fija
+cuáles son los signos físicos y comprueba que las
+dos mitades del integrando sobreviven a la vez.
+Queda integrar sobre las posiciones: un punto no
+basta para saber si hay cancelaciones.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-IZQUIERDA-G5.md).
+
 ## (19 diciembre): el canal de género cinco pasa de cribado a cálculo de bloque
 
 Los intercambios sin masa que parecían posibles no

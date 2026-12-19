@@ -297,6 +297,26 @@ def run(saved, right, mom, *, control=True):
     positions = [
         tuple(range(18, 0, -1)),
         (141, 120, 105, 90, 88, 65, 57, 51, 43, 38, 27, 17, 14, 9, 7, 5, 4, 0),
+        (
+            -8001,
+            -7999,
+            -2001,
+            32000,
+            -1999,
+            3999,
+            4001,
+            19000,
+            -5001,
+            999,
+            6999,
+            12000,
+            -4999,
+            1001,
+            7001,
+            10000,
+            16000,
+            27000,
+        ),
     ]
     with TemporaryDirectory() as path:
         engine = Path(path) / "pcosum"
@@ -314,7 +334,7 @@ def run(saved, right, mom, *, control=True):
                 assert a == b and a[0] == 3110400
                 vals.append(a[1])
             profiles.append(vals)
-    assert profiles == [[38920673, 30313517], [18226999, 14350873]]
+    assert profiles == [[38920673, 30313517, 66085117], [18226999, 14350873, 81935377]]
     det = (profiles[0][0] * profiles[1][1] - profiles[1][0] * profiles[0][1]) % 100000081
     assert det == 86374955
     print("Nonzero and nonproportional right blocks, modular determinant", det, flush=True)

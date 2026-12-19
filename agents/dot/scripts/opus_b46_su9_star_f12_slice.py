@@ -10,6 +10,7 @@ from opus_b46_su9_star_f12_channels import (
     dressed_covectors,
     dressed_wedge,
     exterior_frame,
+    fourier,
     orders,
     point,
     q6,
@@ -24,6 +25,7 @@ from opus_b46_su9_star_f12_channels import (
     words_up_to,
 )
 from opus_b46_su9_star_f13_channels import check_f13
+from opus_b46_su9_star_f14_channels import check_f14_higher
 from opus_b46_su9_star_quadratic import dm, solve
 
 
@@ -147,6 +149,9 @@ def f14_diagnostic(data, args, W9, R, ds):
     assert all(r[:18]) and not any(r[18:])
     extend(data, args, R, ds, 9, W9)
     print("F14 neutral closes at the F13 point; the W6 eighth jet has 18 rows", flush=True)
+    fourier(sp.Matrix([K.to_sympy(v.const()) for v in r]))
+    check_f14_higher(data, [sp.Matrix([K.to_sympy(v.const()) for v in d]) for d in ds])
+    print("Only the three linear W6 coefficient equations remain at F14", flush=True)
 
 
 def run():

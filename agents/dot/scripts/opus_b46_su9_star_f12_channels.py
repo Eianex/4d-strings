@@ -151,8 +151,9 @@ def check(data, ds, variant=False):
     return z, total
 
 
-def dressed_covectors(S):
-    words = [*words3(), *short(), ((), (), ())]
+def dressed_covectors(S, words=None):
+    if words is None:
+        words = [*words3(), *short(), ((), (), ())]
     for w in words:
         for cov in (S.C, S.Cs):
             v = []

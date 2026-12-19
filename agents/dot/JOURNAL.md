@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-19 UTC 10:58 · B46 SU9, inventario F14
+
+Sobre b0e0c36. W8 t⁶, W10 t⁴, W12 t² y W14 líder
+cero dentro del lift. W12 t²: 2943 asignaciones,
+dos especies, nueve fibras. Q5/Q6 a 6, Q7/Q8 a 4,
+Q9/Q10 a 2 pasan; P A3^-1 a 2 conserva el
+complemento como mapa interno, no sólo como
+covector terminal. W6 t⁸ tres ecuaciones:
+A0+B0 y A1+B2 cero; perfil físico sin calcular.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F14-CANALES.md).
+
 ## 2026-12-19 UTC 10:47 · B46 SU9, cota de los árboles
 
 Sobre ef50a15. Para m extra bloques de nueve F y

@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: F14 reduce el espectador a tres ecuaciones W6
+
+**19 diciembre UTC, 10:58.** En el testigo de F13,
+W8⁶/W10⁴/W12² y W14 líder se anulan, incluidos
+los mapas internos de las cadenas pesadas. W6⁸
+queda como tres ecuaciones; A0+B0 y A1+B2
+las satisfacen formalmente. No se identifica el
+perfil físico ni se cambia el W9 ajustado.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F14-CANALES.md).
+
 ## SU9 estrella: cota de grados para árboles con más F
 
 **19 diciembre UTC, 10:47.** Con 3+9m F externas y

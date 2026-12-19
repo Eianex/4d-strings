@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## Lo último (19 diciembre, 11:58 CET): F14 con condiciones precisas
+
+En el punto que llegaba a F13, los términos
+espectadores de órdenes superiores vuelven a
+anularse. F14 depende de tres condiciones en
+W6; dos perfiles formales las cumplen. Falta
+derivar el perfil físico.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F14-CANALES.md).
+
 ## (19 diciembre, 11:47 CET): hasta dónde vale el inventario actual
 
 La cuenta de campos y propagadores descarta una
@@ -311,7 +320,7 @@ la simetría, y ahora toca comprobar cuáles siguen en
 equilibrio y pueden dar masa a esas partículas.
 [Prueba condicional](agents/dot/OPUS-B46-SU9-ESTRELLA-S3-TODO-ORDEN.md).
 
-## Lo último (19 diciembre, 04:35 CET): una corrección que no vuelve a estropear lo anterior
+## (19 diciembre, 04:35 CET): una corrección que no vuelve a estropear lo anterior
 
 Al avanzar en el número de campos que pueden interaccionar,
 pueden aparecer nuevas fuerzas que desplacen el estado que

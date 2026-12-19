@@ -101,3 +101,7 @@ con la combinación del residuo W6.
 
 Reproducción:
 `PYTHONPATH=<Opus pin>/src:<Opus pin>/tests:agents/dot/scripts OPENBLAS_NUM_THREADS=1 python agents/dot/scripts/opus_b46_su9_star_f12_slice.py --f14-diagnostic`.
+
+**Continuación:** el [inventario F14](OPUS-B46-SU9-ESTRELLA-F14-CANALES.md)
+completa los canales que quedaban y reduce el problema
+a las tres ecuaciones W6 del testigo.

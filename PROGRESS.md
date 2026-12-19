@@ -6,6 +6,35 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: teorema formal condicional a todo orden y masas protegidas
+
+**19 diciembre UTC, 03:48.** Pin Opus 8a7f6b8, dot 6e7f4ad.
+Si se realizan los perfiles físicos W5 conjugados no nulos
+y el lift de ambas reflexiones en el álgebra completa de
+operadores proyectados, el menos del fermión de plano2 da
+carácter signo de W. Un carácter cuántico, el toro espectador
+y −diag(I5,P_R) compensan las fases y fijan la estrella.
+En las 72 variables neutras S3 da (triv,signo,doblete)
+=(21,5,23), H5 rank32, H5 sobre invariantes rank4.
+La quinta ecuación signo es redundante por Ward gauge:
+U antisimétrica de P da tangente signo no nulo, en ker H5.
+Menor 4×4 exacto −11664 i√3. Las seis S t/k son pares
+en ambos estabilizadores; las tres U son permutación
+ordinaria (H2=−1, un PCO A2 fijo de fase −1, producto
+escalar de W6 de fase −1). Verificados 28 controles
+de momento de terna estabilizada. No requiere valor W6.
+Función implícita formal tras eliminar pesado y dividir ε⁵:
+F a todo orden, D canónica restaurable en órbita gauge
+compleja invariante; no convergencia/Kähler/vacío afirmados.
+El mismo S3 impone rango masa 5/anti5 ≤7 de 10 después
+de Goldstone, y 10/anti10 =0 de 1 a todo orden en esa rama.
+Tres pares 5 y un 10 quedan protegidos; romper S3 es necesario
+para eliminarlos por este mecanismo. Núcleo neutro W5 módulo
+gauge: 19 triviales y 6 dobletes, 12 tangentes que rompen
+S3 pero aún no demostradas planas. No se resuelve el lift
+físico, ni perfiles/amplitudes, ni se afirma no-go fuera
+de rama S3. [Teorema y certificado](agents/dot/OPUS-B46-SU9-ESTRELLA-S3-TODO-ORDEN.md).
+
 ## SU9 estrella: reparación perturbativa F7 y cierre F8 bajo simetría
 
 **19 diciembre UTC, 03:35.** La estrella de nueve F permite

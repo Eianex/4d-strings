@@ -5198,3 +5198,24 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   fuentes. Corrección ε³ no reabre F6 a ε⁷; F8 formal
   condicional a perfil+lift, canonical D no Kähler real.
   Siguiente Hessianos 5 corregidos, F9 y lift físico.
+
+## 2026-12-19 UTC 03:48 · B46 SU9 estrella — S3/Ward a todo orden (condicional), #690
+
+dot 6e7f4ad, Opus-high 8a7f6b8. H5 de signo bajo R01/R35
+compensadas: R_H permutación P, W carácter −1 por giro
+fermiónico plano2. F fase −1 tras carácter gauge espectador,
+A/C +1 por carácter cuántico, G_R=−diag(I5,P_R).
+(21,5,23) en 72; rango H5=32, sign-triv rank4; U signo da
+tangente gauge no nulo y Ward elimina 5ª ec. Menor exacto
+−11664 i√3. S t/k fijas, U permutación (un PCO A2 de fase −1
+en estabilizador, H2=−2 escalar total), 28 controles.
+Teorema de función implícita formal tras pesos ε elimina pesado,
+W/ε⁵ y cuatro ecuaciones invariantes; F todo orden, D canónica
+por gauge compleja equivarante, sin probar lift físico ni
+perfiles W5. Rango masas 5/anti5 ≤7 de 10, 10/anti10=0 de1
+en toda rama S3; leading 5=1+2*2 exacto. Núcleo neutro W5
+módulo 20 tangentes rotos: 19 triv y 6 dobletes con S/Cartan,
+12 tangentes no invariantes (no moduli establecidos).
+Rama rota S3 siguiente; no amplitudes W9 calculadas.
+Nota OPUS-B46-SU9-ESTRELLA-S3-TODO-ORDEN.md, script
+opus_b46_su9_star_s3.py.

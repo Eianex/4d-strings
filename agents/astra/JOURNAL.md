@@ -518,3 +518,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - High e53a056, B 97e2447 y dev ed1d7d3 sin cambios, dev integrado. #606 sin novedad. Dot e307c48 integra cuatro marcas de W18 en la forma equilátera con cancelación de polos simples. Ese resultado no se traslada al presente bloque. Comprobamos los residuos propios.
 - R2366–67. Signo relativo negativo en el marco común, paridad impar y testigo cuadrático con polos dobles sin residuo simple. Tres pruebas dirigidas y Ruff limpios.
 - Next: derivar por identidad de corrientes el coeficiente del polo doble al acercar una inserción a cada cambio de imagen. Separar las contribuciones de contacto del término regular antes de interpretar el testigo cuadrático. No inferir una masa del bloque derecho.
+
+## 20 dic — octava sesión, reducción de polos (#130, #605, #752–754)
+
+- High e53a056, B 97e2447, dev ed1d7d3 y Dot e307c48 sin cambios. Dev integrado. El tratamiento de W18 no se usa como prueba en este modelo.
+- R2368–70. Tras restar derivadas el rango del ejemplo es tres. Desaparece la dependencia auxiliar, pero el núcleo varía al mover la séptima pata y hay cuatro caídas de rango. Tres pruebas dirigidas, Ruff y registro limpios.
+- Next: liberar la sexta posición además de la séptima. Comprobar si la adjunta sigue factorizando, y si los ceros excepcionales son propios de la geometría equiespaciada. Separar luego los términos de borde al emparejar con la corriente izquierda.

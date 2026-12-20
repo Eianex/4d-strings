@@ -482,3 +482,116 @@ los cuatro polos auxiliares son dobles sin residuo simple, como cabe
 esperar de las corrientes de Cartan. Los polos dobles obligan a tratar
 el contacto antes de interpretar una integral. No se deduce una
 corrección física de segundo orden.
+
+## R2368 · Qué sobrevive al quitar los polos auxiliares
+
+**Cálculo racional exacto en el testigo de R2367.** Se consideran las
+dos variables w e y por separado. Sean A y B los cúbicos de R2365,
+con ceros en 3,4,5 y 0,1,2 respectivamente. Cada variable z lleva el
+factor multivaluado F=(A/B) elevado a un tercio. Su derivada logarítmica
+L tiene residuos rᵢ de −1/3 en los ceros de B y 1/3 en los de A.
+Sumar Dg=g′+Lg al factor racional equivale a sumar la derivada de Fg
+a la forma completa. Aquí tomamos el cociente por esas derivadas en
+cada variable. Es una operación algebraica sobre el bloque separado.
+No supone que los bordes de la integral física desaparezcan.
+
+En cada posición auxiliar p el modo polar racional que usamos es
+
+    1/(z−p)² − L(p) [1/(z−p) − 1/(z−5)].
+
+Tras multiplicar por F no hay residuo simple en p. Completamos los
+cuatro modos con 1/(z−i) − 1/(z−5) para i igual a 3 y 4. La matriz
+de coeficientes en estas seis funciones se obtiene por evaluación.
+El test comprueba la igualdad en una cuadrícula de once por once
+puntos distintos entre ambos ejes. Al multiplicar por w−y y por
+A(z) y los cuatro factores (z−p)² en cada variable, ambos lados
+son polinomios de grado a lo sumo diez en cada una. La igualdad
+es por tanto racional, no una comparación aproximada.
+
+A cada modo polar sumamos D aplicado a 1/(z−p). Quedan solo residuos
+externos rᵢ/(i−p), ajustando el de 5 para que sumen cero. Quitamos
+la dirección de L, que es D aplicado a uno, anulando la coordenada 5.
+No quedan más derivadas racionales en este espacio. Un polo de g
+generaría uno de orden mayor, incluso en los puntos externos por
+tener residuos no enteros. Un polinomio no constante violaría la caída
+como mínimo cuadrática en el infinito.
+
+La matriz inicial tiene rango cinco. La reducida, antes de dividir
+por Vandermonde, tiene rango tres y menor principal de tamaño tres
+igual a −76321751040. El bloque no es una suma de tales derivadas.
+El rango cuenta direcciones de formas, sin interpretación como familias.
+No se ha emparejado con la parte izquierda ni elegido ciclos físicos.
+
+## R2369 · Por qué desaparecen las posiciones auxiliares
+
+**Argumento algebraico y dos controles exactos.** Denotemos por c,d
+las posiciones del segundo plano, por a,b las otras dos y por s la de
+la séptima pata. Suprimimos el signo de la permutación y el factor
+A(a)B(b)−A(b)B(a). Para una etiqueta j definimos
+
+    P₀(d) = (d−s) A(d),    P₁(d) = P₂(d) = (d−s) B(d),
+    E₀(y) = B(y)/A(y),     E₁(y) = E₂(y) = 1.
+
+El coeficiente del polo doble en w=c del bloque racional de R2367 es
+
+    3 (c−d)(c−s) B(c) Σⱼ Pⱼ(d) Eⱼ(y)/(d−y)².
+
+En efecto solo contribuye la raíz en w opuesta a la de c. Al poner
+w=c, Pᵢ(c)Eᵢ(c)=(c−s)B(c) para las tres etiquetas i. Para i=j
+las potencias de c−d dan tres menos dos, y para i distinto de j
+el signo del cociclo compensa el cambio de d−c a c−d. Los factores
+en c−y se cancelan. La derivada logarítmica del término regularizado,
+repuesto F, promedia cero sobre i. Las tres raíces suman cero, tanto
+en su producto con las patas como con las corrientes restantes.
+El polo en w=y para etiquetas distintas se cancela al intercambiar
+las dos positivas. En w=c e y=d el coeficiente doble simultáneo es
+
+    9 (c−d)(c−s)(d−s) B(c) B(d).
+
+No hay polo doble simultáneo de ambas variables en la misma posición.
+El test comprueba todos los coeficientes dobles simultáneos para dos
+conjuntos de posiciones.
+
+Para ver la independencia elegimos una primitiva racional equivalente
+para la resta en c, a saber 1/(w−c)+1/c, anclada en el cero 0 de B.
+Al multiplicarla por el coeficiente del polo doble, B(c) elimina el
+denominador c. La primitiva cae como c elevado a −2 y el coeficiente
+crece a lo sumo como c elevado a cinco. La corrección crece por tanto
+a lo sumo como c al cubo, igual que el término original. La resta en
+d también respeta esa cota en c, pues el factor Pᵢ(c) de grado cuatro
+se divide por (c−y)² y se multiplica por d−c. Al reducir la segunda
+variable se añade la corrección cruzada con el coeficiente doble
+simultáneo escrito arriba, con la misma cota. Las restas eliminan los
+polos móviles. Solo quedan denominadores externos en w e y.
+
+El numerador reducido es así alternante y polinómico de grado a lo
+sumo tres en cada posición auxiliar. Es divisible por el producto de
+las seis diferencias, que ya tiene ese grado en cada posición. Tras
+dividirlo no queda dependencia auxiliar. Cambiar la constante de la
+primitiva solo añade un múltiplo de L. El test compara las matrices
+normalizadas para (7,8,9,10) y (−1,7,9,12). Esto no asegura independencia
+de la amplitud integrada frente a prescripciones de contacto.
+
+## R2370 · Al mover la séptima pata cambia el núcleo
+
+**Simbólico con las primeras seis patas en 0 a 5.** Ahora s es la
+posición externa de la séptima pata, distinta de las seis anteriores.
+En cada término hay exactamente dos factores lineales en s. La reducción
+de R2368 no depende de s. Por tanto basta interpolar a partir de −2, −1
+y 6. El test divide por el Vandermonde auxiliar, que vale 12.
+
+Los cinco residuos restantes suman cero. Usamos sus cuatro primeras
+coordenadas en ambas variables y llamamos M a la matriz resultante.
+El vector columna v de entradas 58−26s, 27s−45, −s−15 y s−5 verifica
+Mv=0. La adjunta clásica de M es el producto de −155520, la matriz
+vvᵀ y el polinomio
+
+    P(s) = 15s⁴ − 150s³ + 399s² − 120s − 400.
+
+Así el rango es tres salvo en cuatro raíces simples. En ellas es dos,
+pues el primer menor de orden dos es coprimo con P. Ninguna coincide
+con una de las seis posiciones fijas. Los núcleos para −2 y −1 no
+comparten ningún vector distinto de cero. La dirección que desaparece
+depende de la geometría externa. No es una regla común para toda
+la integral. El cálculo concierne al factor reducido sin prefactores
+comunes, no a una matriz de masas ni a un recuento de partículas.

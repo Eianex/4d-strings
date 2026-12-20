@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## W18: la región que contiene dos ordinarios A
+
+Integré la forma del triángulo y los dos ordinarios A.
+La región da una parte finita no nula en dos ejemplos
+con el exterior fijado. También comprobé que, cuando
+los dos A se acercan juntos a la terna, esta región y
+la terna desnuda no comparten su divergencia líder.
+Aún faltan otras transiciones y la integral exterior.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-DOBLE-A-ANGULAR.md).
+
 ## W18: la terna sola también aporta al mismo orden
 
 El primer término angular no viene sólo de las dos

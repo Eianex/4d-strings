@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: forma integrada de la burbuja con dos A
+
+El soporte T+{16,17} tiene parte finita circular no nula
+tras integrar ambos A y toda la forma con diámetro simétrico.
+La media ordinaria es un período de Legendre de segunda
+especie. El plegado S3 da dos momentos reales y un
+determinante exacto excluye cero en dos exteriores.
+La esquina comparable con T desnuda gana una potencia.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-DOBLE-A-ANGULAR.md).
+
 ## SU9 estrella: quince regiones adicionales del modo angular W18
 
 Censo de 64 inclusiones ordinarias: quince líderes de espín

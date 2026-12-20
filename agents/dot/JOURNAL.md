@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, doble A del modo angular W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe, Opus-high
+08a8e51, Opus-b 92e481b, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y PRs hasta #723 sin duplicación.
+T+{16,17}: L lineal ordinario, R cuadrático en t
+sin ordinarios (478 818 hojas). Primer momento Legendre
+de segunda especie y plegado S3, J₂=2J₁, J₀+J₁<0.
+Determinante proyectado 983/710 módulo 1009 verifica
+no anulación de las partes finitas en dos exteriores.
+Solapamiento comparable T⊂T+AA gana una potencia.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-DOBLE-A-ANGULAR.md).
+
 ## 2026-12-20 UTC · B46 SU9, sectores del modo angular W18
 
 Main d21cc47, dev ed1d7d3, Astra 4ee6ebe, Opus-high

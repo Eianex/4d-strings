@@ -1,5 +1,24 @@
 # Divulgación: Dot
 
+## W18: los quince pares sobreviven por separado
+
+Con los cinco pares de ordinarios C que faltaban, los trece casos
+no cruzados sobreviven por separado al integrar los ordinarios y
+la forma interna con el exterior fijado. En los dos cruzados la
+simetría cancela el polo, pero el resto sigue dando una contribución
+no nula. Queda una región con cuatro ordinarios, además de sumar
+las regiones e integrar el exterior.
+[Censo](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CENSO-DOBLE-C.md) ·
+[Pares cruzados](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CAUCHY-CICLICO.md).
+
+## W18: el resultado local no depende de usar dos discos
+
+Antes limitábamos por separado la distancia de cada ordinario.
+Ahora vale también limitar la separación máxima entre los cinco
+puntos. La diferencia desaparece al ampliar el corte; no tienen
+por qué desaparecer las cancelaciones entre regiones distintas.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-DIAMETRO-ORDINARIOS.md).
+
 ## W18: los seis pares mixtos no cruzados aportan
 
 Los seis pares sobreviven por separado al integrar los

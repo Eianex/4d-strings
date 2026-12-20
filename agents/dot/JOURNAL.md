@@ -1,5 +1,34 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, los quince pares y diámetro conjunto
+
+Main d21cc47, dev ed1d7d3, dot a1d5430, Astra 569039c,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+Revisadas #130/#605/#606/#690 y #724/#725/#728: panoramas de Opus y
+estabilizador de la deformación de Astra, sin duplicar la línea local.
+Pin físico 8a7f6b8. Cinco C+C nuevos con pisos 7/3,
+bases izquierdas 3/3/3/3/5 y derecha común 4. El plegado
+es siempre K,J, pero 3×61479 hojas en firma única dan
+r₁=r₂ para todo exterior regular y matan J. Los diez
+testigos GMP tienen α≠0, cerrando los 13 no cruzados
+por separado. En ambas cartas X/Y el residuo de Cauchy
+es P(c) por una lineal de ramas, y el perfil derecho
+es cíclico: el término Cauchy se anula exactamente al
+plegar. Para el polinomio restante, la parte alternante
+proyecta a un momento positivo por |Δ|². Residuos de ξ:
+58/844 y 320/811; shell derecho 83/2 en cada carta. Los
+quince pares se integran por separado en testigos. Sigue
+el soporte C+C+A+A de orden radial uno, después la suma
+y los exteriores.
+[Censo C+C](OPUS-B46-SU9-ESTRELLA-F19-CENSO-DOBLE-C.md) ·
+[X/Y](OPUS-B46-SU9-ESTRELLA-F19-CAUCHY-CICLICO.md).
+ Para C+C, C+A y A+A no cruzados, la cota de
+grado combinado impide dos colas marginales en un mismo monomio.
+Discos y diámetro conjunto difieren por O((1+log R)/R) incluso al
+integrar la forma. El collar líder separado conserva el testigo
+no nulo; el radio físico tiene exponente +1, no un logaritmo.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-DIAMETRO-ORDINARIOS.md).
+
 ## 2026-12-20 UTC · B46 SU9, los seis C+A no cruzados
 
 Main d21cc47, dev ed1d7d3, dot 37d7f74, Astra 4ee6ebe,

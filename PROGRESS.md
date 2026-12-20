@@ -6,6 +6,29 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: integración interna de los quince pares
+
+Los cinco C+C restantes no se anulan al integrar ambos ordinarios
+y la forma en dos exteriores por par. Los seis C+C comparten
+un perfil derecho que elimina el momento proporcional al determinante.
+Se completan los trece pares no cruzados en ese sentido.
+En X/Y, el polo de Cauchy del primer jet se cancela al plegar
+la forma por ciclos de ramas. El alternante del jet polinómico
+prueba que tampoco se anulan estos dos pares, en dos exteriores
+por carta. Del mismo orden queda el soporte de cuatro ordinarios;
+no se ha hecho la suma de regiones ni la integral exterior.
+[Censo C+C](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CENSO-DOBLE-C.md) ·
+[X/Y](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CAUCHY-CICLICO.md).
+
+## SU9 estrella: corte conjunto de diámetro para pares no cruzados
+
+Los discos ordinarios pueden sustituirse por un límite al diámetro
+de los cinco insertos. La diferencia integrada en la forma es
+\(O((1+\log R)/R)\). El collar separado conserva la no anulación
+del término líder donde la integral interna es no nula.
+No se infiere que todo el collar ni W18 sean no nulos.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-DIAMETRO-ORDINARIOS.md).
+
 ## SU9 estrella: los seis pares C+A no cruzados
 
 Bases exactas 3×4 en los seis soportes; todos se pliegan al

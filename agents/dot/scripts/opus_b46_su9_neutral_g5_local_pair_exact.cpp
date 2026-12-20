@@ -16,13 +16,15 @@ cpp_int total_re, total_im;
 std::array<cpp_int, 4096> grouped_re, grouped_im;
 std::array<unsigned, 4096> grouped_count{};
 bool grouped = false;
+int wanted_degree = 4;
+uint64_t wanted_count = 163296;
 uint64_t total = 0, selected = 0;
 
 void visit(const AssignmentDAG& g, unsigned n, AssignmentDAG::Id id, int degree) {
     if (n == 18) {
-        assert(id == 1 && degree >= 4);
+        assert(id == 1 && degree >= wanted_degree);
         ++total;
-        if (degree != 4) return;
+        if (degree != wanted_degree) return;
         ++selected;
         cpp_int factor = 1, re = 1, im = 0;
         unsigned mask = 0;
@@ -56,8 +58,14 @@ void visit(const AssignmentDAG& g, unsigned n, AssignmentDAG::Id id, int degree)
     }
 }
 
-int main(int argc, char**) {
-    grouped = argc > 1;
+int main(int argc, char** argv) {
+    for (int i = 1; i < argc; ++i) {
+        const std::string flag(argv[i]);
+        if (flag == "--group") grouped = true;
+        else if (flag == "--degree" && i+1 < argc) wanted_degree = std::stoi(argv[++i]);
+        else if (flag == "--count" && i+1 < argc) wanted_count = std::stoull(argv[++i]);
+        else return 2;
+    }
     Key t{};
     for (auto& x : t.a) std::cin >> x;
     for (int i = 0; i < 18; ++i) {
@@ -82,7 +90,7 @@ int main(int argc, char**) {
     assert(std::cin.good());
     AssignmentDAG g(opts,t);
     visit(g,0,g.start(),0);
-    assert(total == g.paths() && total == 3110400 && selected == 163296);
+    assert(total == g.paths() && total == 3110400 && selected == wanted_count);
     if (!grouped) {
         std::cout << total_re << ' ' << total_im << '\n';
     } else {

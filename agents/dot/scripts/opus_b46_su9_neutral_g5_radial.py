@@ -15,7 +15,7 @@ from opus_b46_su9_toral import projector
 from strings4d.leech import short_vectors_exact
 
 
-def run(saved, right, mom, shift, *, external=None, observe=None, probe=()):
+def run(saved, right, mom, shift, *, external=None, observe=None, probe=(), all_pictures=False):
     dat = data(saved, right, mom) if external is None else external
     omit = (3, 11, 15)
     names, legs, mm, G, roots = dat
@@ -240,6 +240,21 @@ def run(saved, right, mom, shift, *, external=None, observe=None, probe=()):
             hl = hleft(tuple(sorted(typL[i] for i in S)))
             frac = F(sum(ref[i, j] for i, j in combinations(S, 2)), 36) % 1
             assert (hr - frac).denominator == 1
+            if all_pictures:
+                candidates = {}
+                for z in range(18):
+                    if z in (11, 15):
+                        continue
+                    key = (z in ts, typ[z])
+                    if key not in candidates:
+                        iz = {11, 15, z}
+                        U = tuple(sorted(typ[j] for j in S if j not in iz))
+                        Vz = tuple(sorted(typ[j] for j in all0 - ts if j not in iz))
+                        qz = -F(n, 2) - int(z in ts)
+                        gz = int(-36 * qz * (qz + 2))
+                        candidates[key] = HR(n, gz, U, Vz, srcp, srch)
+                hr = max(candidates.values())
+                assert (hr - frac).denominator == 1
             result[S] = frac + ceil(hl - frac), hr
         return result
 

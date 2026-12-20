@@ -9,8 +9,7 @@ import sympy as sp
 from opus_b46_su9_neutral_g5_local_pair import bubbles, geometry
 
 
-def right_exact(engine, data, info, right, s, uv, original, *, group=False):
-    xyz = geometry(s, uv, original)
+def right_raw(engine, data, info, right, s, xyz, *, group=False, degree=4, count=163296):
     _, legs, pp, _, _ = data
     opts, C, K = right
     counts = tuple(int(-1 - sum(h[j] for _, _, h in legs)) for j in range(3))
@@ -58,13 +57,31 @@ def right_exact(engine, data, info, right, s, uv, original, *, group=False):
             line = f"{e if internal else 0} {value}"
             lines.append(f"{line} {bit}" if group else line)
     got = subprocess.run(
-        [str(engine), *(["--group"] if group else [])],
+        [
+            str(engine),
+            "--degree",
+            str(degree),
+            "--count",
+            str(count),
+            *(["--group"] if group else []),
+        ],
         input="\n".join(lines) + "\n",
         check=True,
         text=True,
         capture_output=True,
     )
     norm = F(1, denom)
+    if group:
+        rows = [tuple(map(int, row.split())) for row in got.stdout.splitlines()]
+        assert sum(k for _, k, _, _ in rows) == count
+        return {m: (norm * a, norm * b) for m, _, a, b in rows}
+    return tuple(norm * int(a) for a in got.stdout.split())
+
+
+def right_exact(engine, data, info, right, s, uv, original, *, group=False):
+    xyz = geometry(s, uv, original)
+    value = right_raw(engine, data, info, right, s, xyz, group=group)
+    norm = F(1)
     cc, aa = bubbles(s)
     for i, j in combinations(sorted(s), 2):
         if not {cc, aa}.intersection((i, j)):
@@ -78,11 +95,9 @@ def right_exact(engine, data, info, right, s, uv, original, *, group=False):
         factor = F(xyz[i] - xyz[j]) ** int(v)
         norm *= factor
     if group:
-        rows = [tuple(map(int, row.split())) for row in got.stdout.splitlines()]
-        assert sum(k for _, k, _, _ in rows) == 163296
-        assert all(m.bit_count() == 8 for m, _, _, _ in rows)
-        return {m: (norm * a, norm * b) for m, _, a, b in rows}
-    return tuple(norm * int(a) for a in got.stdout.split())
+        assert all(m.bit_count() == 8 for m in value)
+        return {m: tuple(norm * x for x in v) for m, v in value.items()}
+    return tuple(norm * x for x in value)
 
 
 def exterior_normalization(info, s, original):

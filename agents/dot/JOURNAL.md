@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, sectores del modo angular W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe, Opus-high
+08a8e51, Opus-b 92e481b, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y PRs hasta #723 sin duplicación.
+64 soportes, 35 pisos de suma ≤3 en picture fijo; quince
+líderes (3/2,3/2) no nulos en dos primos, y dos jets X/Y.
+Terna desnuda: nueve claves derechas, 676 296 hojas,
+rango de forma dos en ambos lados. Plegado S3 con
+diámetro: matriz J·[[2,1],[1,2]], J>0, no anulación en
+dos exteriores. Emparejamiento ordinario aún abierto.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-REGIONES-MODO-ANGULAR.md).
+
 ## 2026-12-20 UTC · B46 SU9, primer modo angular W18
 
 Main d21cc47, dev ed1d7d3, Astra 4ee6ebe, Opus-high

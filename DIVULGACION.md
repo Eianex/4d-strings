@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## W18: la terna sola también aporta al mismo orden
+
+El primer término angular no viene sólo de las dos
+burbujas cruzadas. Quince configuraciones más lo pueden
+alimentar y tienen un término líder no nulo. Para la
+terna que colapsa sin ordinarios dentro, recorrí todas
+las formas del triángulo y probé que el resultado local
+no se cancela. Falta combinar las regiones.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-REGIONES-MODO-ANGULAR.md).
+
 ## El primer término de W18 que no mata el ángulo
 
 El término anterior desaparecía al promediar el ángulo

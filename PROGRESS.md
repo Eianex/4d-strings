@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: quince regiones adicionales del modo angular W18
+
+Censo de 64 inclusiones ordinarias: quince líderes de espín
+cero se verifican en ambos bloques, además de los dos jets
+cruzados. Para la terna desnuda se integra toda la forma
+con un collar de diámetro simétrico: matriz exacta
+J·[[2,1],[1,2]], J positivo, con contracción no nula.
+No se han emparejado las regiones ni integrado los exteriores.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-REGIONES-MODO-ANGULAR.md).
+
 ## SU9 estrella: primer modo angular de W18
 
 El primer modo cero de la costura recupera el polo

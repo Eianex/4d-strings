@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, primer modo angular W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe, Opus-high
+08a8e51, Opus-b 92e481b, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y PRs hasta #723 sin duplicación.
+Jet izquierdo q⁻⁸ más derivada cruzada de monodromía.
+Ocho interpolaciones Q y 24 controles fusionados.
+N₁(c,c)=K P₃(c); K y términos de escape no nulos.
+Parte finita circular por dos restas; rotación equilátera
+reduce a V(o,o), no nulo por el primo separado 1009.
+Faltan forma general, caras de escape y exteriores.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-PRIMER-MODO-ANGULAR.md).
+
 ## 2026-12-20 UTC · B46 SU9, certificado de las formas W18
 
 Main d21cc47, dev ed1d7d3, Astra 4ee6ebe, Opus-high

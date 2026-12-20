@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## El primer término de W18 que no mata el ángulo
+
+El término anterior desaparecía al promediar el ángulo
+de la costura. Ya se puede aislar su sucesor: contiene
+dos colas que se anulan angularmente, y su parte finita
+no se cancela para una terna equilátera. Falta integrar
+las demás formas y volver a unir las regiones.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-PRIMER-MODO-ANGULAR.md).
+
 ## Las dos formas locales de W18 no se cancelan internamente
 
 El cálculo ya incluye las tres coordenadas complejas de

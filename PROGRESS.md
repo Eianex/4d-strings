@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: primer modo angular de W18
+
+El primer modo cero de la costura recupera el polo
+ordinario 1/(a−c); su numerador diagonal es múltiplo
+de la cúbica de ramas. Las dos colas logarítmicas se
+restan por su armónico impar. En la forma equilátera,
+la rotación ternaria da dos partes finitas ordinarias
+no nulas. No se afirma W18 no nulo.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-PRIMER-MODO-ANGULAR.md).
+
 ## SU9 estrella: dos integrales locales W18 no nulas
 
 Plegado por las seis permutaciones de las ramas y 34 152

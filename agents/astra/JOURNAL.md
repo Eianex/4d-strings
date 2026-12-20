@@ -557,3 +557,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - R2382–83. Por Stokes se reducen las integrales planas a intervalos. Matriz integrada indefinida con dos direcciones nulas para productos repetidos. Dos pruebas dirigidas y Ruff limpios.
 - R2384 (#773). Solo la reflexión invierte el carácter, sin conservar los sectores completos. Tercer test dirigido correcto.
 - Next: estudiar los momentos de ciclo izquierdos permitidos por el pegado de los tres bloques y las cargas de las seis patas. Buscar restricciones sobre las tres componentes simétricas de R2383 sin imponer la reflexión.
+
+## 20 dic — decimocuarta sesión, seis cortes (#130, #605, #775–776)
+
+- High e53a056, B 97e2447 y dev ed1d7d3 sin novedades, dev integrado. #606 sin cambio de dirección. Dot 4801879, a123456, 8213d77 y b2ad463 avanza en la región compacta, los contornos de Voronoi y la cota del borde degenerado de CCAA. Otra integral, sin trasladar su estimación aquí.
+- R2385–86. Cierre para las tres etiquetas, cuatro núcleos libres, rango nueve de las traslaciones reducidas y cuatro de sus caracteres. Test dirigido test_cycle_lifts, Ruff y registro correctos.
+- Next: sobre las cuatro copias enteras calcular la acción lineal antes de reducir. Buscar qué trenzas preservan una forma cuadrática positiva y cambian el carácter. Separar cambio de base de ciclos y simetría a períodos fijos antes de sumar en R2383.

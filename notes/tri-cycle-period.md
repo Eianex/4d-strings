@@ -1414,3 +1414,54 @@ módulo del determinante dividido por el producto de los otros dos. Por
 continuidad, hereda el orden indicado con normalización regular. No es
 una predicción para las masas físicas. Otros operadores, las direcciones
 del vacío o una correlación de coeficientes pueden cambiarlo.
+
+## R2385 · Seis ramificaciones con las cargas del operador axial
+
+**Simbólico.** Usamos el marco ampliado de R2330 y la rotación pura R
+de las tres hojas. Ordenamos las filas 51, 60, 105, 94, 90, 90. Los
+exponentes de R son a = (2,2,2,1,1,1). Tomamos una etiqueta común
+en las tres primeras y la opuesta en las tres últimas. Para la fila 80
+usamos el promedio de su levantamiento sobre las tres hojas, que es
+entero y conserva la carga. No variamos esta séptima fila.
+
+Cada levantamiento y se transporta por R elevado a la suma de exponentes
+anteriores. Para las tres elecciones de etiqueta la suma transportada,
+incluida 80, tiene promedio entero. Tras devolver los 24 desplazamientos
+queda únicamente el vector derecho (0,−6,0,6,0,0,0) en sextos. Restar
+a la primera fila la parte móvil de la suma cierra exactamente el producto
+sobre el compensador fijo sin alterar ninguna carga externa.
+
+Sea K el núcleo entero de las cargas, de rango doce. Las diferencias
+transportadas suman cero y cada una recorre K. Cambiar el origen por x
+añade a cada fila x(1−Rᵃ) antes del transporte. La suma telescópica
+desaparece. La primera diferencia así obtenida recorre K por Hermite
+y su núcleo es el espacio fijo, que no cambia ninguna otra fila.
+Fijamos por tanto la primera diferencia a cero y la sexta por cierre.
+Quedan cuatro copias libres de K, de rango total 48. Cada par de pesos
+de hoja tiene índice tres por R2335. En total el índice es 3⁴ = 81.
+Es un índice entre redes de diferencias, no un número de estados físicos.
+
+## R2386 · Qué cambia al rodear otra inserción
+
+**Simbólico en el mismo problema integral.** Reducimos K módulo K(1−R).
+Smith deja seis coordenadas ternarias por copia. Para una fila x escribimos
+w(x) = x(1−R) en ese cociente. Es independiente del levantamiento.
+Intercambiar (x,a) con (y,b) deja primero (y,b) y después
+((x+y(Rᵃ−1))R⁻ᵇ,a), por conservación del producto ordenado.
+La fila x gana b w(x) − a w(y) al reducir la diferencia, porque R actúa
+trivialmente en el cociente. El segundo intercambio cambia y en la
+cantidad opuesta. Para pares no contiguos se transporta el par y se
+deshace el transporte. Las diferencias solo se permutan en el cociente,
+por lo que los términos del transporte se cancelan.
+
+Calculamos los quince generadores de trenzas puras. Para volver a fijar
+la primera fila se resta a cada incremento el primero multiplicado por
+2a, pues dos es su propio inverso módulo tres. Sobre las 24 coordenadas
+libres, las traslaciones tienen rango nueve para cada etiqueta.
+El carácter de R2335, que evalúa la diferencia de hojas contra la raíz
+β módulo tres, desciende al cociente y la imagen en las cuatro copias
+tiene rango cuatro. Cada órbita reducida recorre las 81 combinaciones
+del carácter con la misma multiplicidad, 3⁵ = 243. Una suma uniforme
+anularía todo carácter no trivial por la suma de las tres raíces cúbicas
+de la unidad. Falta calcular la transformación de los pesos de período
+y de los cociclos antes de aplicar esa cancelación a R2383.

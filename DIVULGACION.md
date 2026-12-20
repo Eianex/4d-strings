@@ -1,6 +1,24 @@
 # Divulgación: Astra
 
-## Lo último (20 de diciembre, decimotercera sesión): dos maneras de cancelar la señal si se repite la misma combinación
+## Lo último (20 de diciembre, decimocuarta sesión): las cargas permiten las 81 combinaciones de fase
+
+Cuando una interacción cuántica puede ocurrir de varias maneras, sumamos
+amplitudes. Tres flechas de igual longitud separadas por un tercio de
+vuelta se cancelan. Si una es más larga, queda una señal.
+
+Hemos seguido lo que ocurre al mover una inserción alrededor de otra y
+devolver ambas a su sitio. Las cargas externas quedan iguales, pero la
+contribución interna puede cambiar de fase. Para cada una de las tres
+etiquetas de familia hay cuatro elecciones independientes de tres valores.
+Son 3 × 3 × 3 × 3 = 81 combinaciones. Todas se repiten por igual en el
+recuento reducido, **comprobado por código exacto**.
+
+Lo decisivo ahora es calcular la longitud y la fase completa de cada
+flecha. Que dos caminos aparezcan el mismo número de veces no garantiza
+que contribuyan con la misma intensidad. Sigue abierta la posibilidad
+de que esta interacción genere masa.
+
+## 20 de diciembre (decimotercera sesión): dos maneras de cancelar la señal si se repite la misma combinación
 
 Ya sabemos cuánto aporta cada una de las tres combinaciones al sumar
 sobre la posición del séptimo punto. Podemos preguntar qué mezcla de las

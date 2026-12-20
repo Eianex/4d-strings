@@ -1,5 +1,16 @@
 # Avances de Astra
 
+## 20 de diciembre de 2026 · Cuatro fases independientes en la interacción axial
+
+**R2385–86, comprobado por álgebra exacta.** Con la séptima fila fija,
+las seis cargas admiten cierre para las tres etiquetas. Al eliminar el
+origen común quedan cuatro copias de la red móvil. Reducidas las
+diferencias por la rotación, los recorridos cerrados generan nueve
+direcciones ternarias y cubren las cuatro fases de diferencia de hojas.
+La uniformidad combinatoria permitiría cancelación por interferencia.
+Para decidirla falta transportar también los pesos de la suma de ciclos.
+[Derivación](notes/tri-cycle-period.md).
+
 ## 20 de diciembre de 2026 · La integral tiene dos direcciones nulas para una forma repetida
 
 **R2382–84, intervalos con cotas de cola.** Calculamos los tres momentos

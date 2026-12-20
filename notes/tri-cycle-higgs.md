@@ -674,3 +674,119 @@ cada valor, el máximo común divisor mónico de P y ambos menores
 en t es respectivamente t y t−1. Ambas opciones son colisiones.
 Por tanto en esta sección de cinco marcas fijas, el rango reducido
 es exactamente dos sobre la curva admisible y tres fuera de ella.
+
+## R2374 · La corriente izquierda y sus dos formas regulares
+
+**Comprobación de red y argumento condicionado a la cubierta de
+permutación.** Las filas 51,60,105,94,90,90,80 tienen sectores
+2,2,5,4,4,4,3. Módulo tres dan −1,−1,−1,1,1,1,0. Escribimos a para
+la acción en filas y ω para una raíz cúbica primitiva. Si u es la
+diferencia de las dos primeras hojas de R2350, la combinación
+
+    J = u + ω² ua + ω ua²
+
+satisface Ja=ωJ. El test verifica en la métrica de la red que J es
+no nula, tiene producto bilineal cero consigo misma y es ortogonal a
+los siete momentos proyectados. La séptima pata sí tiene carga diagonal,
+pero su norma proyectada dos agota el presupuesto y no queda momento
+de diferencia. Las seis primeras tienen norma cuadrada 2/3 y agotan
+también sus presupuestos, como en la prueba de R2314.
+
+Con la convención de continuación por a, la corriente izquierda en
+cada sector tiene la misma fase que F=(A/B) elevado a un tercio,
+antes de conjugar la derecha. La fase del producto es trivial.
+Adoptamos la hipótesis de R2328 de que en la cubierta de tres hojas
+no hay excitaciones ni polos adicionales. Las seis ramificaciones
+triples dan género cuatro por 2g−2 = −6 + 6·2. La componente de
+carácter F se escribe como F por una función racional por dz. En
+coordenada local cúbica, dz tiene orden dos y F tiene orden uno en A
+y menos uno en B. Se permite un polo simple racional en A y ninguno
+en B. En infinito F es regular y no nula. Quedan exactamente
+
+    η₀ = F dz / A,     η₁ = z F dz / A.
+
+La corriente de Cartan no tiene polo doble consigo misma por J·J=0
+ni polo simple por conmutatividad. Si el bloque levantado de dos
+corrientes es regular, pertenece al cuadrado simétrico de este espacio.
+No se han calculado sus tres coeficientes.
+
+## R2375 · Un plano fijo no puede anular toda la familia
+
+**Álgebra exacta.** Fijamos las primeras seis marcas y variamos s.
+Sea M(s) la matriz simétrica de R2371 y U cualquier matriz de dos
+filas independientes y cuatro columnas, fija respecto de s. Si
+U M(s) Uᵀ es cero en un punto de rango tres, el plano de filas de U
+contiene la recta nula v(s). En efecto, sin esa recta se proyectaría
+a un plano totalmente isótropo en un espacio no degenerado de dimensión
+tres. Su ortogonal tendría dimensión uno y no podría contenerlo.
+
+Las rectas nulas de dos puntos distintos de rango tres son diferentes
+porque las últimas dos entradas de v son 4−s y 3−s. Si el plano
+contuviera ambas, contendría la derivada v′, constante en s. Pero
+
+    (v′)ᵀ M(s) v′ = −288 t(t−1)(t−2)
+
+es distinta de cero para marcas separadas. A lo sumo en un punto de
+rango tres se anula la matriz proyectada completa. La misma conclusión
+vale para la matriz conjugada conjugando también el plano. Como las
+entradas proyectadas son cuadráticas en s y alguna no es idénticamente
+cero, hay a lo sumo dos ceros comunes finitos contando también los
+puntos de rango dos. No se afirma que exista ninguno.
+
+## R2376 · Emparejamiento con exclusión circular
+
+**Argumento analítico bajo una prescripción explícita.** Emparejamos
+cada η con el conjugado de una forma derecha mediante la medida plana
+en cada inserción. Quitamos discos circulares y tomamos el límite por
+variable a posiciones externas separadas. En B los peores exponentes
+locales izquierdo y derecho son −1/3 y −4/3. En A ambos son −2/3.
+Con el factor radial de la medida hay convergencia absoluta después
+de la reducción. En infinito cada coeficiente decae al menos como
+el inverso del cuadrado.
+
+Para justificar la resta de R2368 en este emparejamiento concreto,
+la diferencia es un término de borde de la forma η por el conjugado
+de Fg, con g constante o un polo simple auxiliar. En las seis marcas
+el exponente radial del borde es 1/3 en B y 2/3 en A. En infinito
+el borde decae al menos como el inverso del radio. En el punto auxiliar
+p, escribiendo z−p=ρ exp(iθ), el único término de orden cero en ρ
+es proporcional a exp(2iθ) dθ. Su integral circular es cero. Los
+demás términos se anulan en el límite. La reconstrucción separable
+de R2368 permite aplicar esto por variable. No se ha supuesto
+convergencia absoluta en los polos dobles originales.
+
+La matriz U de estos dos emparejamientos tiene rango dos. En efecto,
+las propias η están entre las formas derechas reducidas. En las
+coordenadas de R2371 las dos primeras entradas son cero y las dos
+últimas forman las filas (−1,−3) y (1,4) al escribir las formas
+por columnas. La restricción del emparejamiento a ellas es una matriz
+de Gram positiva definida por independencia y convergencia. U no
+depende de s porque esa pata no ramifica la cubierta. R2375 se aplica
+a la matriz de integrales antes de contraer con los coeficientes
+izquierdos. Esos coeficientes pueden depender de s, anularse o cancelar
+la contracción. Siguen abiertos los contactos de la prescripción física
+y la integración de las marcas externas.
+
+## R2377 · La séptima fibra no mueve localmente el argumento de periodos
+
+**Red exacta, aplicación condicional a la cubierta libre.** La fila 80
+tiene signo opuesto en el tercer bloque de las coordenadas exportadas.
+Sea X la matriz de las primeras seis columnas de coordenadas. Las
+columnas aX son el negativo del tercer bloque, las de a²X son el
+segundo y a³X=X. Al transportar a un marco común se obtiene en cada
+hoja la misma fila (−1,−1,−1,−1,−1,0)/2.
+
+En una carta sin colisiones, al mover la posición s se mueven las tres
+preimágenes de la séptima pata. La derivada de la suma de integrales
+de una diferencial holomorfa ponderadas por esas cargas es cero. En
+efecto, para cada carácter no trivial las tres evaluaciones arrastran
+las tres potencias distintas de una raíz cúbica de la unidad y se
+cancelan. No falta una diferencial invariante porque descendería a la
+esfera. Las dos formas de R2374 y las dos del carácter opuesto agotan
+el género cuatro.
+
+Así, en una suma de momentos de ciclo cuyo único argumento móvil sea
+esa suma de integrales, la séptima pata no varía los pesos relativos
+por este mecanismo. Tampoco produce una contracción directa con J.
+Esto no fija los pesos ni controla fases de transporte global, pegado,
+otras partes del correlador o integración sobre s.

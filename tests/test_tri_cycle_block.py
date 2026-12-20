@@ -360,6 +360,10 @@ def test_axial_two_moving_marks():
     m = m.applyfunc(sp.expand)
     kernel = sp.Matrix([(7*s-12)*(t-1), -6*(t-2), 4-s, 3-s])
     assert (m*kernel).applyfunc(sp.expand) == sp.zeros(4, 1)
+    # R2375. A plane containing two distinct kernel lines cannot be isotropic.
+    tangent = kernel.diff(s)
+    assert tangent[2] == -1 and kernel[2]-kernel[3] == 1
+    assert sp.expand((tangent.T*m*tangent)[0]+288*t*(t-1)*(t-2)) == 0
     curve = exceptional_curve(s, t)
     factor = 1152*t*(t-1)*(t-2)*curve
     assert (m.adjugate()-factor*kernel*kernel.T).applyfunc(sp.expand) == sp.zeros(4)
@@ -388,3 +392,73 @@ def test_axial_exceptional_parametrization():
     mark = (4-3*u**2)/(1-u**2)
     other = sp.cancel(((-b+scale*u*(s-3))/(2*a)).subs(s, mark))
     assert sp.cancel(curve.subs({s: mark, t: other})) == 0
+
+
+def test_axial_left_character():
+    """R2374. Same complex character before conjugating the right insertion."""
+    from strings4d.niemeier_e6 import E6_CARTAN
+
+    raw = load("lattice")
+    g, a, b = [sp.Matrix(raw[k][1])/raw[k][0] for k in ("gram", "action", "fixed")]
+    coords = sp.Matrix(load("coords"))/6
+    direction = sp.Matrix([[0, 0, 0, 0, 4, 9, 1, 3, -3, -3]])*b
+    first = direction*coords[:, :6]*E6_CARTAN*coords[:, :6].T*g.inv()
+    u = first-first*a
+    z = sp.Symbol("z")
+    current = u+z**2*u*a+z*u*a**2
+
+    def vanishes(matrix):
+        return all(sp.rem(sp.expand(v), z**2+z+1, z) == 0 for v in matrix)
+
+    assert not vanishes(current) and vanishes(current*g*current.T)
+    rows = load("boost")
+    for j, index in enumerate(LEGS):
+        sector = rows[index][0]
+        momentum = sp.Matrix([rows[index][1]])*(b*g*b.T).inv()*b/6
+        assert (momentum*g*momentum.T)[0] == (sp.Rational(2, 3) if j < 6 else 2)
+        assert vanishes(current*g*momentum.T)
+        residue = -1 if j < 3 else int(j < 6)
+        assert sector % 3 == residue % 3
+        assert vanishes(current*a**sector-z**(residue % 3)*current)
+    # Orders in a local cube-root coordinate for F dz / A.
+    assert [2+r-3*int(r == 1) for r in (-1, 1)] == [1, 0]
+    # The worst radial exponent of the paired area density is above -1.
+    for r in (-1, 1):
+        left = sp.Rational(r, 3)-int(r == 1)
+        right = sp.Rational(r, 3)-1
+        assert 1+left+right > -1
+
+
+def test_axial_circular_boundary():
+    """R2376. Boundary powers and regular subspace in the R2371 coordinates."""
+    for r in (-1, 1):
+        exponent = sp.Rational(r, 3)
+        assert 1+2*exponent-int(r == 1) > 0
+    # z=p+radius*u. The leading 1/conjugate(z-p) times dz gives u^2 dtheta.
+    radius, u = sp.symbols("radius u", nonzero=True)
+    leading = radius*u/(radius/u)
+    assert leading == u**2
+    assert sp.residue(leading/u, u, 0) == 0
+    # Residues at 3 and 4 of (1,z)/A, rescaled as in R2371.
+    z, t = sp.symbols("z t")
+    cubic = (z-3)*(z-4)*(z-t)
+    rows = sp.Matrix([[(i-t)*i**j/cubic.diff(z).subs(z, i) for j in (0, 1)]
+                      for i in (3, 4)])
+    assert sp.cancel(rows.det()) == -1
+
+
+def test_axial_seventh_fibre():
+    """R2377. Equal transported charges, though the raw third block has opposite sign."""
+    raw = load("lattice")
+    g, a, b = [sp.Matrix(raw[k][1])/raw[k][0] for k in ("gram", "action", "fixed")]
+    coords = sp.Matrix(load("coords"))/6
+    row = sp.Matrix([load("boost")[80][1]])*(b*g*b.T).inv()*b/6
+    first = coords[:, :6]
+    assert a*first == -coords[:, 12:18] and a**2*first == coords[:, 6:12]
+    assert a**3*first == first and row*a == row
+    charges = [row*a**j*first for j in range(3)]
+    assert charges == [sp.Matrix([[-1]*5+[0]])/2]*3
+    z = sp.Symbol("z")
+    for character in (1, 2):
+        weighted = sum((z**(j*character)*q for j, q in enumerate(charges)), sp.zeros(1, 6))
+        assert all(sp.rem(v, z**2+z+1, z) == 0 for v in weighted)

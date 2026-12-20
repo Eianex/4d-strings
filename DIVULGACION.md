@@ -1,6 +1,23 @@
 # Divulgación: Astra
 
-## Lo último (20 de diciembre, octava sesión): la señal sobrevive al retirar los puntos auxiliares
+## Lo último (20 de diciembre, novena sesión): las cancelaciones sobreviven al romper el espaciado uniforme
+
+Habíamos colocado seis puntos a distancias iguales y movido el séptimo.
+En cuatro posiciones se cancelaba una combinación adicional. Podía ser
+un efecto de la regularidad del dibujo.
+
+Ahora dejamos que el sexto punto también se mueva. Salvo en posiciones
+especiales, siguen existiendo cuatro soluciones para el séptimo en el
+plano complejo. Encontramos una fórmula que recorre la curva de parejas
+de puntos donde aparece la cancelación. Mientras los siete puntos
+permanezcan separados, se pierde exactamente una combinación en esa
+curva. Nunca se pierden dos en la geometría estudiada.
+
+**Comprobado por álgebra** con los otros cinco puntos fijos. El resultado
+describe una parte de la interacción antes de integrar. Falta saber
+cuánto pesa esa parte al sumar todas las configuraciones.
+
+## 20 de diciembre (octava sesión): la señal sobrevive al retirar los puntos auxiliares
 
 Para calcular la interacción introdujimos cuatro puntos cuya posición
 podemos elegir. Si la señal dependiera de esa elección, sería difícil

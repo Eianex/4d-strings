@@ -16278,3 +16278,39 @@ depends_on = ["R2368", "R2369"]
 claim_issue = 754
 assumptions = ["First six marks fixed at integers zero through five, stripped right factor modulo twisted rational derivatives", "Finite seventh coordinate away from the first six, no inference about physical mass ranks"]
 evidence = ["tests/test_tri_cycle_block.py::test_axial_moving_seventh", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2371"
+title = "Moving two external marks gives a bidegree (4,2) rank-drop curve in the reduced axial right block"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2368", "R2369", "R2370"]
+claim_issue = 756
+assumptions = ["First five marks fixed at integers zero through four, separated right factor modulo twisted derivatives", "Degree bound by residue counting, generic rank on the curve"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_two_moving_marks", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2372"
+title = "The axial two-mark exceptional curve has a rational chart and generically four distinct seventh positions"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2371"]
+claim_issue = 757
+assumptions = ["Complex finite coordinates away from chart poles, collisions and exceptional parameter values"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_exceptional_parametrization", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2373"
+title = "Separated finite marks on the two-position slice admit only ranks two and three"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2371"]
+claim_issue = 758
+assumptions = ["First five marks fixed at integers zero through four, finite distinct marks and reduced right class only"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_two_moving_marks", "notes/tri-cycle-higgs.md"]

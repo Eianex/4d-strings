@@ -1,5 +1,19 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, exterior del marginal W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),
+Opus-high 08a8e51, Opus-b 92e481b. #130/#605/#606,
+#690 y PRs hasta #723 sin duplicación del cálculo.
+Los cuatro exteriores tienen exponente nodal −1/2
+en ambos bloques. En carta de género 4 se obtienen
+tres ceros C, jets de grado |V|−1 y una contracción
+absoluta con dos Grams y 224 anclas de Cauchy por
+carta (308 comunes sin el cúbico). Grams Arb en
+la geometría racional; falta evaluar las anclas
+y montar la contracción física y la integral de ramas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-EXTERIOR-TERNA-G4.md).
+
 ## 2026-12-20 UTC · B46 SU9, contracción marginal de la burbuja W18
 
 Pesos anidados acotan L (1,2), total 2; R (0,1).

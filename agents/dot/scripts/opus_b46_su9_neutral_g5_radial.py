@@ -15,7 +15,7 @@ from opus_b46_su9_toral import projector
 from strings4d.leech import short_vectors_exact
 
 
-def run(saved, right, mom, shift, *, external=None, observe=None):
+def run(saved, right, mom, shift, *, external=None, observe=None, probe=()):
     dat = data(saved, right, mom) if external is None else external
     omit = (3, 11, 15)
     names, legs, mm, G, roots = dat
@@ -224,6 +224,25 @@ def run(saved, right, mom, shift, *, external=None, observe=None):
             assert free_marks not in group
             group[free_marks] = gamma, F(K2, 2)
 
+    if probe:
+        result = {}
+        for S in probe:
+            S = tuple(sorted(S))
+            ts = set(S)
+            n = len(ts & {11, 15})
+            q = -F(n, 2) - int(omit[0] in ts)
+            gh = int(-36 * q * (q + 2))
+            T = tuple(sorted(typR[j] for j in S if typR[j] is not None))
+            rem = tuple(sorted(typR[j] for j in all0 - ts if typR[j] is not None))
+            srcp = tuple(sum(M[j][i] for j in S) for i in range(6))
+            srch = tuple(sum(H[j][i] for j in S) for i in range(3))
+            hr = HR(n, gh, T, rem, srcp, srch)
+            hl = hleft(tuple(sorted(typL[i] for i in S)))
+            frac = F(sum(ref[i, j] for i, j in combinations(S, 2)), 36) % 1
+            assert (hr - frac).denominator == 1
+            result[S] = frac + ceil(hl - frac), hr
+        return result
+
     for k in range(2, 10):
         for S in combinations(range(18), k):
             if k == 9 and 0 not in S:
@@ -335,7 +354,7 @@ def run(saved, right, mom, shift, *, external=None, observe=None):
     return stats, bad, hmins, adaptive, residual, min(gap)
 
 
-def pinned_job(observe=None):
+def pinned_job(observe=None, *, probe=()):
     """Recover the lattice frame without rebuilding unrelated massless states."""
     from opus_b46_su9_neutral_g5_algebraic import monodromy
     from opus_b46_su9_neutral_g5_left import charges
@@ -350,7 +369,7 @@ def pinned_job(observe=None):
     shift = sp.Matrix([models[0].h])
     _, R = monodromy(saved, external, charges(saved, external, shift))
     assert all(R[i, j] == F(info["right_base"][i][j]) for i, j in combinations(range(18), 2))
-    return run(saved, None, None, shift, external=external, observe=observe)
+    return run(saved, None, None, shift, external=external, observe=observe, probe=probe)
 
 
 if __name__ == "__main__":

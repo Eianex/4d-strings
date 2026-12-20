@@ -1,4 +1,4 @@
-"""Rigorous C-bubble Gram from four real intervals, including both tails."""
+"""Rigorous scalar Gram on real branch points, including both tails."""
 
 from fractions import Fraction as F
 
@@ -13,24 +13,25 @@ def rat(q):
 def piece(branch, i, lam, degree):
     """Primitive interval of x**degree / |prod(x-b)|**lam."""
 
+    N = len(branch)
+
     def weight(u, analytic):
-        if i in (0, 3):
-            s = 1 if i == 3 else -1
-            near = branch[-1] if i == 3 else branch[0]
-            others = branch[:-1] if i == 3 else branch[1:]
+        if i in (0, N):
+            s = 1 if i == N else -1
+            near = branch[-1] if i == N else branch[0]
+            others = branch[:-1] if i == N else branch[1:]
             k = 1 - u
             x = near * k + s * u
             units = [(s * (near - b)) * k + u for b in others]
             width = 1
         else:
             lo, hi = branch[i - 1 : i + 1]
-            z = branch[2] if i == 1 else branch[0]
             x = lo + (hi - lo) * u
-            units = [z - x if i == 1 else x - z]
+            units = [x - z for z in branch[: i - 1]] + [z - x for z in branch[i + 1 :]]
             width = (hi - lo) ** (1 - 2 * rat(lam))
         return x**degree * width * (-rat(lam) * sum(a.log(analytic=analytic) for a in units)).exp()
 
-    powers = (-lam, 3 * lam - degree - 2) if i in (0, 3) else (-lam, -lam)
+    powers = (-lam, N * lam - degree - 2) if i in (0, N) else (-lam, -lam)
     assert all(v > -1 and (6 * v).denominator == 1 for v in powers)
 
     def half(j):
@@ -55,17 +56,18 @@ def piece(branch, i, lam, degree):
 
 
 def gram(nodes, lam, degree):
-    assert len(nodes) == 3 and list(nodes) == sorted(set(nodes))
-    assert degree + 1 < 3 * lam
+    N = len(nodes)
+    assert N >= 2 and list(nodes) == sorted(set(nodes))
+    assert degree + 1 < N * lam
     branch = list(map(rat, nodes))
-    parts = [[piece(branch, i, lam, m) for i in range(4)] for m in range(degree + 1)]
-    phases = [(arb.pi() * rat(lam * k)).sin() for k in (1, 2, 3)]
+    parts = [[piece(branch, i, lam, m) for i in range(N + 1)] for m in range(degree + 1)]
+    phases = [(arb.pi() * rat(lam * k)).sin() for k in range(1, N + 1)]
     result = [
         [
             sum(
                 phases[j - i - 1] * parts[m][i] * parts[n][j]
-                for i in range(4)
-                for j in range(i + 1, 4)
+                for i in range(N + 1)
+                for j in range(i + 1, N + 1)
             )
             for n in range(degree + 1)
         ]

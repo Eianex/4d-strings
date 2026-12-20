@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: momentos exteriores del marginal W18
+
+Las cuatro posiciones exteriores tienen media potencia
+holomorfa en el nodo. En género cuatro, dos Grams axiales
+y una tabla de Cauchy absolutamente convergente reemplazan
+la integral directa; el cúbico izquierdo y la recurrencia
+dejan 224 anclas por carta. Los Grams del testigo están
+certificados; las anclas y la contracción física no.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-EXTERIOR-TERNA-G4.md).
+
 ## SU9 estrella: se integra el par local del marginal W18
 
 La izquierda líder factoriza λ(a−c)(c−b*); la derecha

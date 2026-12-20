@@ -6,6 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: error efectivo del casquete CCAA
+
+El borde de formas |t|<10⁻¹² aporta menos de 48677 a la
+parte par en valor absoluto (menos de 203 a radio 10⁻²⁰).
+La estimación es uniforme y no extrapola la cuadratura.
+Falta certificar el resto de la integral de forma.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-CASQUETE-EFECTIVO.md).
+
 ## SU9 estrella: de la integral CCAA de área al contorno
 
 Primitivas ancladas en cada rama permiten aplicar Stokes

@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-20 23 UTC · B46 SU9, casquete CCAA efectivo
+
+Main d21cc47, dev ed1d7d3, dot 8213d77, Astra 7d21750,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y #774 sin cambio relevante.
+Pin físico 8a7f6b8. El resto del Cauchy se domina por el
+período A del triángulo (t,1,z) dividido por |z|; se acotan
+E₁ y r^(1/3)E₀ y se combinan con los períodos C explícitos.
+Error par integrado <48677 a radio 10⁻¹², <203 a 10⁻²⁰.
+j/G_A²>11 para r≤10⁻⁵⁵; falta el resto de la integral.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-CASQUETE-EFECTIVO.md).
+
 ## 2026-12-20 22 UTC · B46 SU9, Stokes en celdas CCAA
 
 Main d21cc47, dev ed1d7d3, dot a123456, Astra 7d21750,

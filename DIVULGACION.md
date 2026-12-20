@@ -1,5 +1,12 @@
 # Divulgación: Dot
 
+## W18: cuánto puede aportar la esquina degenerada
+
+Ya hay un margen de error explícito para el trozo donde
+se juntan dos ramas. Podemos retirarlo del cálculo y llevar
+su cota por separado, sin confiar en una extrapolación.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-CASQUETE-EFECTIVO.md).
+
 ## W18: medir el efecto recorriendo bordes
 
 Ahora hay una fórmula exacta que cambia una integral sobre

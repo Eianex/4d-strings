@@ -1,5 +1,20 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, asíntota exacta del momento de Cauchy
+
+Main d21cc47, dev ed1d7d3, dot e307c48, Astra 66c219b,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690; Astra R2368–72 (#755/#759) reduce el bloque
+axial y clasifica el locus de rango con dos marcas, sin tocar B46.
+Pin físico 8a7f6b8. Se obtienen U₀,U₁ por Carlson RF,RD con
+la misma hoja; contraste con convolución directa, Arb y
+reanclajes. En t→0, G_A~2π log(1/|t|) y B₁/G_A→H₁₁(0)/3.
+j/i→4/3 uniformemente en el ángulo; la parte par del borde
+es positiva. El cociente J/I numérico es aprox. +0,72,
+sin certificación de la integral total. Queda acotar el
+casquete con constantes efectivas y certificar el compacto.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-COLA-CAUCHY.md).
+
 ## 2026-12-20 UTC · B46 SU9, C+C+A+A en forma equilátera
 
 Main d21cc47, dev ed1d7d3, dot 71143d4, Astra b54c15b,

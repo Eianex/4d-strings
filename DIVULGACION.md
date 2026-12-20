@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## W18: otro trozo de la forma aporta con signo fijo
+
+Además del entorno equilátero, la región en que dos ramas
+se acercan aporta con signo positivo a la parte par.
+La primera integración numérica de toda la forma apunta
+en el mismo sentido, pero aún no es una prueba.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-COLA-CAUCHY.md).
+
 ## W18: la región de cuatro ordinarios aporta en la forma simétrica
 
 La simetría cancela los polos en el caso equilátero, pero el resto

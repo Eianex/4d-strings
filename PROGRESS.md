@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: borde positivo del Cauchy con cuatro ordinarios
+
+Las primitivas del transformado A se escriben en funciones de
+Carlson con una hoja común. En la forma degenerada, los cocientes
+del momento de Cauchy y la norma cumplen j/i → 4/3 exactamente:
+la contribución par del casquete es positiva. La cuadratura
+exploratoria de toda la forma da J/I ≈ 0,72, frente a −4/3
+para una cancelación, pero todavía no tiene error certificado.
+[Prueba del borde y código](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-COLA-CAUCHY.md).
+
 ## SU9 estrella: cuatro ordinarios integrados en la forma equilátera
 
 En C+C+A+A los espacios quirales son 12×8. La derecha tiene un

@@ -531,3 +531,10 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - R2371–72. Cuatro posiciones excepcionales para sexta marca genérica y parametrización racional de la curva. Cinco pruebas dirigidas y Ruff limpios.
 - R2373 (#758). Resultante y dos máximos comunes divisores excluyen rango uno sin colisiones.
 - Next: identificar los ciclos izquierdos que pueden emparejarse con las cuatro coordenadas reducidas de R2371. Comprobar la monodromía local en cada una de las seis patas antes de integrar.
+
+## 20 dic — décima sesión, dos modos izquierdos (#130, #605, #760–762)
+
+- High e53a056, B 97e2447, dev ed1d7d3 y Dot e307c48 sin cambios. Dev integrado. #606 sin novedades.
+- R2374–76. Carácter izquierdo compatible en seis patas. En la cubierta regular, el emparejamiento con exclusión circular tiene rango dos. Una proyección fija completa no puede matar dos posiciones de rango tres. Tres pruebas dirigidas y Ruff limpios.
+- R2377 (#763). El tercer bloque cambia de signo al transportarlo. Cuarta prueba dirigida correcta. La séptima fibra no mueve el argumento local de periodos.
+- Next: estudiar el espacio generado por los tres coeficientes de la matriz proyectada cuadrática en s. Comprobar si una contracción izquierda fija no nula puede anularlos simultáneamente y distinguirlo de los pesos con pegado.

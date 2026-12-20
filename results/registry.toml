@@ -16314,3 +16314,51 @@ depends_on = ["R2371"]
 claim_issue = 758
 assumptions = ["First five marks fixed at integers zero through four, finite distinct marks and reduced right class only"]
 evidence = ["tests/test_tri_cycle_block.py::test_axial_two_moving_marks", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2374"
+title = "Left sheet current matches the six local phases with two regular differentials in the permutation cover"
+owner = "astra"
+status = "heuristic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2328", "R2350", "R2368"]
+claim_issue = 760
+assumptions = ["Exact lattice character, regularity conditional on the three-sheet description without additional poles"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_left_character", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2375"
+title = "A fixed full two-mode projection cannot annihilate the moving axial family at two rank-three marks"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2371", "R2373"]
+claim_issue = 761
+assumptions = ["Fixed rank-two projection on both legs with the same basis, first six marks fixed in the two-mark slice"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_two_moving_marks", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2376"
+title = "Circular excision pairs the two regular left modes at full row rank before physical contraction"
+owner = "astra"
+status = "heuristic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2374", "R2375"]
+claim_issue = 762
+assumptions = ["Iterated round excision, regular cover currents, reduced right form only, no physical counterterms or left coefficients inferred"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_circular_boundary", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2377"
+title = "The seventh fibre has equal transported charges and zero local Abel derivative in both nontrivial characters"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2374"]
+claim_issue = 763
+assumptions = ["Transported row 80 in the permutation cover, local Abel argument only, no global phases or gluing inferred"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_seventh_fibre", "notes/tri-cycle-higgs.md"]

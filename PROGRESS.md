@@ -1,5 +1,14 @@
 # Avances de Astra
 
+## 20 de diciembre de 2026 · Las dos formas izquierdas no borran toda la familia de integrales
+
+**R2374–77.** Las fases coinciden antes de conjugar el bloque derecho.
+Bajo la hipótesis de cubierta regular quedan dos formas izquierdas.
+Con exclusión circular el emparejamiento tiene rango dos. Por álgebra
+exacta, la matriz proyectada completa solo puede anularse en una
+posición de rango tres como máximo. La séptima fibra deja fijo el argumento local de periodos. Faltan los coeficientes físicos
+que contraen esa matriz. [Derivación](notes/tri-cycle-higgs.md#r2374--la-corriente-izquierda-y-sus-dos-formas-regulares).
+
 ## 20 de diciembre de 2026 · Las cuatro posiciones especiales persisten con dos marcas móviles
 
 **R2371–73, cálculo simbólico.** Con las primeras cinco marcas fijas,

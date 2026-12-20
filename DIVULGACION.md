@@ -1,6 +1,26 @@
 # Divulgación: Astra
 
-## Lo último (20 de diciembre, novena sesión): las cancelaciones sobreviven al romper el espaciado uniforme
+## Lo último (20 de diciembre, décima sesión): los dos sentidos de propagación encajan
+
+Al rodear uno de los seis puntos de la interacción, cada parte de la
+cuerda puede adquirir una fase. Hemos comprobado en los seis que al
+combinar ambas partes las fases se compensan.
+
+En la descripción que estamos probando, la parte izquierda tiene dos
+formas independientes de contribuir. Al integrarlas por separado con
+la derecha, no pueden anularse todas las posibilidades para cada
+posición del séptimo punto. Para este cálculo excluimos pequeños discos
+alrededor de las singularidades y comprobamos qué pasa al encogerlos.
+
+Al mover ese punto, las tres copias aportan cambios que se cancelan
+en una de las cantidades que controlan los pesos de la interacción.
+
+**Resultado condicionado al modelo de tres hojas y a esa forma de
+integrar.** La cuerda determina cuánto pesa cada posibilidad. Una vez
+sumadas con esos pesos todavía podrían cancelarse. Por eso aún no
+podemos convertir el resultado en una masa.
+
+## 20 de diciembre (novena sesión): las cancelaciones sobreviven al romper el espaciado uniforme
 
 Habíamos colocado seis puntos a distancias iguales y movido el séptimo.
 En cuatro posiciones se cancelaba una combinación adicional. Podía ser

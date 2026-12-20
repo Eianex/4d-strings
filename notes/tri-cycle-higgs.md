@@ -297,3 +297,105 @@ $3(N-1)^{-2/3}/4$ al comparar con una integral. La prueba usa 12 000 términos.
 El resultado separa la integral en z del problema de interferencia.
 Ni la suma de fases, ni la integración sobre la otra posición, ni los
 contactos quedan determinados por este factor positivo.
+
+## R2362 · Qué dirección controla la matriz de dobletes
+
+**Ejemplo simbólico en el modelo efectivo mixto.** En la notación de
+[R2361](tri-cycle-period.md), C es aquí x, V es b y H es h. La matriz
+C de esta nota es un bloque de masa distinto. La fila 94, que contiene h,
+queda libre en R2323. Las ecuaciones de núcleo restringen el Higgs de
+abajo. Por tanto no fuerzan h paralelo a x.
+
+Tomamos x=(1,0,0), b=(1,t,t), con t complejo no nulo. Definimos
+pᵢ=bᵢxᵢ y Tⱼ como la suma de bᵢ₊ⱼ³ xᵢ³, con índices cíclicos.
+Elegimos como fuentes T₁−t³T₀, T₂−t³T₀ y la suma de pᵢ²pᵢ₊₁.
+El bloque C es diagonal con entradas pᵢ+pᵢ₊₁. Los tres términos
+fuente y el determinante se anulan. Su jacobiano en b₁,b₂,x₁,x₂
+tiene determinante 9t⁶, manteniendo fijos los coeficientes. Cada t
+define un ejemplo distinto. La regularidad no proporciona un módulo
+continuo de una teoría fija. El reescalado de R2325 sigue siendo posible.
+
+C tiene diagonal (1,0,1), luego v=(0,1,0). Con d=f=r=1 en R2324,
+A tiene determinante −1 y admite solución u para cualquier B.
+Con la forma alternante del punto ampliado la primera columna de A es
+cero y las otras dos son independientes. En estas coordenadas haría
+falta además B[1,0]=0, contando desde cero. El ejemplo mixto no prueba
+que ese punto ampliado realice la misma solución.
+
+## R2363 · Cuánto alineamiento necesita el término de cuarto orden
+
+**Álgebra condicional.** Para la selección de momentos de R2361 tomamos
+x y b como arriba y h=(1,s,s). La entrada 00 es cero. Las otras entradas
+de la primera fila y columna combinan t² y st. Cada término del
+determinante contiene dos de estas entradas. Con el testigo de R2361,
+a s fijo no nulo el término inicial es 3843 s²t². Si s es igual a kt,
+con k fijo, el coeficiente de t⁴ es 3843 k² + 7472 k + 3625. Por tanto
+una desviación del Higgs del mismo orden que la del vacío es compatible
+con la ley cuártica salvo cancelaciones. Esta prueba usa una trayectoria
+simétrica y coeficientes libres.
+
+Hay un límite importante. La interacción efectiva de arriba de R2325
+añade solo a 00 el término δ(1+2st²), donde δ es su coeficiente. Con el
+mismo testigo el determinante en t=0 pasa a −165δ. Si δ es independiente
+y constante, el cero desaparece. Para mantener una contribución de orden
+cuatro o menor en magnitud a lo largo de s=kt, sin compensaciones, δ
+debe ser como máximo del orden de t⁴. Esta adición prueba sensibilidad
+al relajar el filtro de momentos. No calcula δ ni afirma que los otros
+coeficientes se conserven al deformar el punto ampliado.
+
+## R2364 · Dos condiciones para mantener x exactamente sobre el eje
+
+**Álgebra simbólica con carácter trivial y coeficientes complejos.**
+En x=(1,0,0), el reloj permite solo cuatro monomios de grado tres en b.
+Escribimos la columna m=(b₀³,b₁³,b₂³,b₀b₁b₂). Cada fuente restringida
+es una fila por m, igual que el determinante de C, pues este es invariante.
+Sean L las tres filas fuente y D la fila del determinante.
+
+Si L tiene rango tres, su núcleo está generado por la columna n de menores
+máximos con signos alternantes. Hay solución proyectiva para esas cuatro
+ecuaciones exactamente cuando
+
+    n₃³ = n₀ n₁ n₂    y    D n = 0.
+
+La primera condición es suficiente para reconstruir b. Tomamos raíces
+cúbicas de las tres primeras entradas. Si ninguna se anula, ajustamos
+una fase cúbica para obtener el producto indicado. Si hay un cero el
+producto ya coincide. Para rangos menores hay que buscar una columna
+en todo el núcleo. El ejemplo original de R2362 tiene rango dos sobre
+el eje, aunque su jacobiano completo sea invertible.
+
+Para comprobar independencia local añadimos a la tercera fuente de R2362
+el producto b₀b₁b₂ por la suma de los cubos de x, menos (t²+α)T₀.
+Sumamos βpᵢ₊₂ a cada diagonal de C. Sobre el eje resulta
+n=(1,t³,t³,t²+α) y D=(β,0,0,0). En α=β=0 las dos condiciones tienen
+jacobiano de determinante 3t⁴ respecto a esos dos coeficientes. Son dos
+restricciones independientes en este ejemplo. No sabemos si las
+amplitudes físicas las relacionan. Estas condiciones no fijan h.
+
+## R2365 · Una inserción ya permite dos canales en la entrada axial
+
+**Filtro simbólico del interior, con las convenciones de R2319 y R2327.**
+Fijamos una etiqueta común para las seis patas triplicadas. Sus tres
+momentos positivos y tres negativos suman cero. Las dos corrientes del
+segundo plano aportan −αᵢ y −αⱼ. Con una inserción de raíz en w, repetir
+índice exigiría una raíz doble. Para índices distintos la raíz necesaria
+es −αₖ, donde k es el índice restante, pues las tres α suman cero.
+Sin inserción ningún par sirve. Cada corriente del segundo plano tiene
+producto −1 con la inserción y aporta un polo simple.
+
+Sean A y B los cúbicos mónicos de las dos primeras columnas de R2319,
+con raíces en H,V,V y Q,U,C respectivamente, y s la posición de S.
+Multiplicamos cada fila de evaluación en z por z−w para quitar los polos.
+Las dos primeras columnas son (z−w)A y (z−w)B. Si la etiqueta común
+no pertenece al par, las otras dos columnas coinciden y el determinante
+se anula. En los otros dos pares se obtienen (z−s)A y (z−s)B, salvo
+orden. Son cuatro polinomios independientes para s distinto de w y
+patas separadas. En efecto, una relación daría un múltiplo lineal de
+A igual a otro de B, imposible al ser cúbicos coprimos. La evaluación
+en cuatro posiciones genéricas conserva el rango, con un testigo exacto
+en las posiciones auxiliares 7 a 10, s=6, w=11 y las seis patas en 0 a 5.
+
+Por tanto dos canales individuales sobreviven a la suma alternada de
+órdenes. No se han sumado entre sí. Quedan sus coeficientes de corriente,
+cociclos, bloque izquierdo, contactos e integración. Esta cuenta no
+demuestra que δ tenga una derivada física distinta de cero.

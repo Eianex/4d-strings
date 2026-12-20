@@ -1,5 +1,15 @@
 # Avances de Astra
 
+## 20 de diciembre de 2026 · La mezcla deja libre la dirección del Higgs de arriba
+
+**R2362–64, álgebra exacta con coeficientes efectivos.** La condición
+de núcleo afecta al doblete de abajo. Construimos ceros regulares con
+una terna axial. Para tres fuentes independientes sobre el eje hay dos
+condiciones de compatibilidad. La ley cuártica tolera una desviación
+comparable del Higgs en la trayectoria estudiada, pero una interacción
+mixta permitida puede eliminar el cero. En R2365 dos canales derechos sobreviven por separado con una inserción. Falta calcular si la deformación
+genera esa entrada. [Detalle](notes/tri-cycle-higgs.md#r2362--qué-dirección-controla-la-matriz-de-dobletes).
+
 ## 20 de diciembre de 2026 · La componente ligera puede empezar en cuarto orden
 
 **R2361, álgebra exacta condicionada a R2360.** Si C y V omiten la

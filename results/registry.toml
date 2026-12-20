@@ -16062,3 +16062,51 @@ depends_on = ["R2309", "R2350", "R2351"]
 claim_issue = 730
 assumptions = ["Unnormalized binary lift comparison on the 72 first-block roots", "Momentum contribution only on the regular mixed boost branch through zero, away from zero"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2353"
+title = "The surviving prism reflection fixes a primitive family translation pair in sector two"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2313", "R2350", "R2351"]
+claim_issue = 732
+assumptions = ["Integral translation pairing only, scalar action conditional on compatible twisted operators and a fixed triplicate charge"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_family.py::test_family_component_group", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2354"
+title = "The residual prism involution is a colour Weyl reflection on the ten charges and permutes two quark contractions"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2320", "R2350", "R2353"]
+claim_issue = 733
+assumptions = ["Mixed spectrum, integral sheet actions and charge labels, not equality of twisted lifts"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2355"
+title = "All residual binary lifts extend to the colour permutations with a separate ternary affine correction"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2349", "R2351", "R2354"]
+claim_issue = 734
+assumptions = ["Untwisted lattice operators, fixed toral lift and unsigned sheet rotation", "Discrete relations only, no assumption of a continuous current realization"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2356"
+title = "Trivial action on the common fixed lattice selects the positive spectator sign and fixes the integral triples' phase pattern"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2351", "R2355"]
+claim_issue = 735
+assumptions = ["Positive binary action on every common fixed lattice row, beyond the discrete relations", "Individual signs apply to integral representatives only, before sector shifts"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]

@@ -1,5 +1,16 @@
 # Avances de Astra
 
+## 20 de diciembre de 2026 · La reflexión residual intercambia colores y conserva el par de familia
+
+**R2353–R2356, álgebra exacta.** Las seis permutaciones de color
+preservan un par de traslaciones con emparejamiento no degenerado.
+Una necesita una compensación afín de orden tres. Las relaciones
+discretas admiten los dos signos espectadores. Imponer acción trivial
+sobre las 22 direcciones fijas comunes selecciona el positivo.
+Los signos individuales de las ternas enteras no son aún los signos
+de los campos físicos. La acción escalar sobre tres copias de una
+carga fija requiere que sobrevivan las traslaciones en el sector.
+
 ## 20 de diciembre de 2026 · La raíz espectadora detecta la extensión al prisma
 
 **R2351, álgebra exacta.** Con el generador toral fijo, la reflexión

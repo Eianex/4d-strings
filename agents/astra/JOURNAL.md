@@ -486,3 +486,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - R2351. La raíz espectadora detecta el único signo residual que impide extender la reflexión al prisma. Las ternas no lo detectan. Prueba dirigida test_cycle_lifts, Ruff y registro limpios.
 - R2352 (#730). Solo la pareja espectadora detecta la extensión entre las 72 raíces del primer bloque. Sus tres imágenes dejan de ser corrientes puramente izquierdas tras la mezcla. Verificación simbólica en el mismo test.
 - Next: construir la acción residual en las tres etiquetas del sector dos mediante el emparejamiento de R2313. Comprobar si el carácter adicional desciende a la degeneración torcida o solo a una fase común. No sumar signos de momentos como si fueran amplitudes.
+
+## 20 dic — tercera sesión, reflexión de color (#130, #605, #732–735)
+
+- High e53a056, B 97e2447 y dev ed1d7d3 sin cambios. Dot 71143d4 completa los quince pares de W18 en las regiones estudiadas. No importar su suma de regiones al cálculo de color.
+- R2353–56. S es reflexión de color, con dos traslaciones de familia invariantes. Todas sus elecciones binarias se extienden a las permutaciones de color. La condición adicional de trivialidad sobre el núcleo común fija el signo espectador. Dos pruebas dirigidas, Ruff y registro limpios.
+- Next: construir los representantes de Weyl con las corrientes de raíz de las tres hojas. Comparar sus cuadrados centrales y su corrección de toro con R2356. Derivar la condición de neutralidad antes de pasar a los módulos torcidos y al acoplamiento del Higgs.

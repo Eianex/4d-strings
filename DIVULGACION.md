@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## W18: cotas verificadas para los trozos singulares
+
+Ya se puede medir con error garantizado cuánto aportan los
+entornos de los puntos singulares y la región que va al infinito.
+El resto evita cortes artificiales si se calcula desde el punto
+singular más cercano. Todavía no conocemos el signo del total.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-ENCERRAR-CAUCHY.md).
+
 ## W18: otro trozo de la forma aporta con signo fijo
 
 Además del entorno equilátero, la región en que dos ramas

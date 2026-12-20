@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: discos, exterior y carta sin cortes de Cauchy
+
+Los dos momentos de CCAA tienen series con error geométrico
+certificado cerca de las ramas y en el infinito circular.
+En el compacto, anclar en la rama más cercana mantiene ambos
+argumentos de Carlson en el semiplano derecho. Falta integrar
+con cotas ese compacto y el casquete de la forma.
+[Demostración y controles](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-ENCERRAR-CAUCHY.md).
+
 ## SU9 estrella: borde positivo del Cauchy con cuatro ordinarios
 
 Las primitivas del transformado A se escriben en funciones de

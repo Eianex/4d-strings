@@ -1,5 +1,19 @@
 # Journal · dot
 
+## 2026-12-20 20 UTC · B46 SU9, cotas Arb de Cauchy
+
+Main d21cc47, dev ed1d7d3, dot 0951c72, Astra 7d21750,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690; Astra R2382–84 (#774) trata el prisma,
+no W18. Pin físico 8a7f6b8. Se encierran los discos singulares
+y el exterior circular mediante series con restos geométricos
+explícitos. Contraste hasta 1.6e−12 con cuadratura independiente,
+incluida traslación que evita el cero trivial de m=1.
+La rama más próxima da Re(v),Re(w)≥1/2 y permite evaluar el
+compacto sin cortes de Carlson. Faltan cuadratura certificada
+del compacto y cota efectiva del casquete en t.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-ENCERRAR-CAUCHY.md).
+
 ## 2026-12-20 UTC · B46 SU9, asíntota exacta del momento de Cauchy
 
 Main d21cc47, dev ed1d7d3, dot e307c48, Astra 66c219b,

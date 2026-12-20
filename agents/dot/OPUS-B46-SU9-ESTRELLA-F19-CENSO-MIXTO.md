@@ -94,6 +94,37 @@ par. Esta igualdad se verifica como igualdad de
 polinomios en los momentos C, G y M, con la fila
 C de segundo grado ya reducida.
 
+## El plano derecho vale para cualquier exterior regular
+
+La relación derecha puede comprobarse antes de fijar
+las marcas exteriores. Se enumeran las asignaciones
+locales del nivel exacto y se agrupan por la suma de
+momento/PCO y por la firma cruzada. Esta firma registra
+el exponente y el signo del factor entre el bloque
+colapsado y cada opción de cada marca exterior. Se
+cuentan los complementos con las cargas totales
+exactas y se descartan las opciones sin complemento.
+En cada uno de los seis pares hay un único grupo:
+21 asignaciones locales con 7 776 complementos
+exteriores por asignación. Así, al nivel líder,
+toda la dependencia exterior derecha multiplica
+a **un solo polinomio local**.
+
+La suma exacta de las 21 opciones, quitadas las
+potencias universales, está en el plano
+\[
+r_2=-r_0,\qquad r_3=r_0-r_1 .
+\]
+Equivalentemente los perfiles derechos se generan por
+\(x^2y-a(x^2-xy+y^2)\) y \(xy(y-x)\).
+La fase y escala del multiplicador exterior pueden
+variar: no se identifican sus partes real e imaginaria
+entre exteriores. Tampoco se prueba que ese
+multiplicador no se anule para alguna configuración.
+El plano basta para reducir la proyección a dos
+momentos para cualquier exterior regular, no para
+resolver el signo de su integral exterior.
+
 ## Resultado: ningún par no cruzado se anula en los testigos
 
 Se reconstruyen los cinco pares restantes en dos
@@ -135,4 +166,6 @@ los otros tipos de soporte y W18 completo.
 ```sh
 PYTHONPATH=<pin>/src:<pin>/tests:agents/dot/scripts OPENBLAS_NUM_THREADS=1 \
   python agents/dot/scripts/opus_b46_su9_neutral_g5_mixed_census.py
+PYTHONPATH=<pin>/src:<pin>/tests:agents/dot/scripts OPENBLAS_NUM_THREADS=1 \
+  python agents/dot/scripts/opus_b46_su9_neutral_g5_mixed_profiles.py
 ```

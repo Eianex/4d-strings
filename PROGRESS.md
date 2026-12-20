@@ -9,7 +9,9 @@ que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 ## SU9 estrella: los seis pares C+A no cruzados
 
 Bases exactas 3×4 en los seis soportes; todos se pliegan al
-mismo espacio formal de cuatro momentos. En dos exteriores
+mismo espacio formal de cuatro momentos. El bloque derecho
+tiene un solo perfil local por par para todo exterior regular.
+En dos exteriores
 fijos, cada par retiene sólo dos momentos reales y no se anula
 al integrar ordinarios y forma. Se verifica la reflexión de
 los dos pares escalares sin identificar sus bloques exteriores.

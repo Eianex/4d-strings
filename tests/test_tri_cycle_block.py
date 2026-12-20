@@ -200,12 +200,12 @@ def test_axial_fourier_and_parity():
         assert sign((i, j, j, i)) == 1
 
 
-def axial_quadratic(positions, w, y):
+def axial_quadratic(positions, w, y, seventh=6):
     """Two positive roots. Strip the common fractional powers and Vandermonde."""
     from itertools import product
 
     def column(z, group):
-        return prod(z-j for j in group)
+        return prod(z-(seventh if j == 6 else j) for j in group)
 
     def external(z, i):
         # Relative to a positive insertion with label different from zero.
@@ -257,3 +257,78 @@ def test_axial_two_insertions():
         regular = sp.cancel((z-point)**2*reduced)
         assert regular.subs(z, point).is_finite and regular.subs(z, point) != 0
         assert (regular.diff(z)+log_derivative*regular).subs(z, point) == 0
+
+
+def axial_reduction(positions, seventh=6):
+    """Expand the stripped two-variable form in four pole and two regular modes."""
+    # Multiplication by the common denominators leaves degree <=10
+    # per variable, so the grid certifies the rational identity.
+    left = list(map(sp.Integer, range(13, 24)))
+    right = list(map(sp.Integer, range(24, 35)))
+    residues = [sp.Rational(-1 if i < 3 else 1, 3) for i in range(6)]
+
+    def basis(z):
+        poles = []
+        for p in positions:
+            slope = sum(r/(p-i) for i, r in enumerate(residues))
+            poles.append(1/(z-p)**2-slope*(1/(z-p)-1/(z-5)))
+        return poles+[1/(z-i)-1/(z-5) for i in (3, 4)]
+
+    values = sp.Matrix([[axial_quadratic(positions, w, y, seventh) for y in right] for w in left])
+    a, b = [sp.Matrix([basis(z) for z in samples]) for samples in (left, right)]
+    matrix = a[:6, :].inv()*values[:6, :6]*b[:6, :].inv().T
+    assert matrix == matrix.T and a*matrix*b.T == values
+    # Add the twisted derivative of 1/(z-p). Only six external
+    # residues remain. Quotient by the derivative of a constant.
+    project = sp.zeros(6, 6)
+    for j, p in enumerate(positions):
+        for i, r in enumerate(residues):
+            project[i, j] = r/(i-p)
+        project[5, j] -= sum(project[:, j])
+    for i in (3, 4):
+        project[i, i+1] = 1
+        project[5, i+1] = -1
+    quotient = project[:5, :]-sp.Matrix(residues[:5])*project[5, :]/residues[5]
+    return matrix, quotient*matrix*quotient.T
+
+
+def test_axial_contact_reduction():
+    positions = tuple(map(sp.Integer, range(7, 11)))
+    m, q = axial_reduction(positions)
+    assert m.rank() == 5
+    assert q.rank() == 3 and q[:3, :3].det() == -76321751040
+    assert q*sp.ones(5, 1) == sp.zeros(5, 1)
+
+    def vandermonde(points):
+        return prod(b-a for a, b in combinations(points, 2))
+
+    moved = tuple(map(sp.Integer, (-1, 7, 9, 12)))
+    other, reduced = axial_reduction(moved)
+    assert reduced/vandermonde(moved) == q/vandermonde(positions)
+    for points, block in ((positions, m), (moved, other)):
+        assert block[:4, :4].diagonal() == sp.zeros(1, 4)
+        for i, j in combinations(range(4), 2):
+            a, b = [v for k, v in enumerate(points) if k not in (i, j)]
+            c, d = points[i], points[j]
+            first = prod((a-k)*(b-k+3) for k in (3, 4, 5))
+            first -= prod((b-k)*(a-k+3) for k in (3, 4, 5))
+            pair = 9*(c-d)*(c-6)*(d-6)*prod((c-k)*(d-k) for k in range(3))
+            assert block[i, j] == (-1)**(i+j+1)*first*pair
+
+
+def test_axial_moving_seventh():
+    """R2370. Quadratic dependence, moving kernel and exceptional rank drops."""
+    positions = tuple(map(sp.Integer, range(7, 11)))
+    samples = [axial_reduction(positions, i)[1]/12 for i in (-2, -1, 6)]
+    assert all(m*sp.ones(5, 1) == sp.zeros(5, 1) for m in samples)
+    a, b, c = [m[:4, :4] for m in samples]
+    assert a.col_join(b).rank() == 4
+    s = sp.Symbol("s")
+    m = (a*(s+1)*(s-6)/8-b*(s+2)*(s-6)/7+c*(s+2)*(s+1)/56).applyfunc(sp.expand)
+    kernel = sp.Matrix([58-26*s, 27*s-45, -s-15, s-5])
+    assert (m*kernel).applyfunc(sp.expand) == sp.zeros(4, 1)
+    exceptional = 15*s**4-150*s**3+399*s**2-120*s-400
+    assert (m.adjugate()+155520*exceptional*kernel*kernel.T).applyfunc(sp.expand) == sp.zeros(4)
+    assert sp.gcd(exceptional, exceptional.diff(s)) == 1
+    assert sp.gcd(exceptional, m[:2, :2].det()) == 1
+    assert all(exceptional.subs(s, i) != 0 for i in range(6))

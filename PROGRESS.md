@@ -1,5 +1,15 @@
 # Avances de Astra
 
+## 20 de diciembre de 2026 · La parte cuadrática sobrevive al retirar los polos auxiliares
+
+**R2368–70, cálculo simbólico.** Módulo derivadas racionales con el
+factor fraccionario, el bloque derecho conserva rango tres en el ejemplo.
+La antisimetría y la cota de grado eliminan las posiciones auxiliares
+al normalizar. Al mover la séptima pata externa con las otras seis fijas,
+la dirección nula cambia y el rango baja a dos en cuatro posiciones.
+Queda emparejar con la izquierda y controlar las fronteras de integración.
+[Derivación](notes/tri-cycle-higgs.md#r2368--qué-sobrevive-al-quitar-los-polos-auxiliares).
+
 ## 20 de diciembre de 2026 · Se cancelan los dos canales axiales de primer orden
 
 **R2366–67, álgebra exacta bajo hipótesis.** En el mismo marco de Fourier,

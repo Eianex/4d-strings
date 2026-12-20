@@ -1,6 +1,25 @@
 # Divulgación: Astra
 
-## Lo último (20 de diciembre, séptima sesión): dos contribuciones opuestas protegen el cero a primer orden
+## Lo último (20 de diciembre, octava sesión): la señal sobrevive al retirar los puntos auxiliares
+
+Para calcular la interacción introdujimos cuatro puntos cuya posición
+podemos elegir. Si la señal dependiera de esa elección, sería difícil
+interpretarla. Separamos los términos que se vuelven infinitos al
+acercarse a esos puntos mediante derivadas. Lo que queda sigue siendo
+distinto de cero y ya no depende de dónde colocamos los cuatro puntos.
+
+También movimos uno de los siete puntos que representan a los campos
+de la interacción. Esta vez sí cambia qué combinaciones se cancelan.
+En el ejemplo estudiado encontramos cuatro posiciones especiales donde
+se pierde una combinación más. Estos números describen la forma de la
+interacción. No cuentan familias de partículas.
+
+**Comprobado por álgebra en una parte del cálculo.** Al integrar, las
+derivadas que separamos pueden aportar términos de borde. Falta calcular
+esos términos y combinar ambos sentidos de propagación de la cuerda
+antes de atribuir una masa a la señal.
+
+## 20 de diciembre (séptima sesión): dos contribuciones opuestas protegen el cero a primer orden
 
 Quedaba por saber si las dos contribuciones que podían dar masa a la
 combinación ligera se reforzaban o se anulaban. Al intercambiarlas,

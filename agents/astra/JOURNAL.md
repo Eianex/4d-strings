@@ -544,3 +544,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - High e53a056, B 97e2447 y dev ed1d7d3 sin cambios. Dev integrado. Dot 0951c72 obtiene el borde positivo del momento de Cauchy en CCAA y aún no acota la integral total. Es un modelo distinto. Aquí usamos cotas de series para los periodos en una geometría fija.
 - R2378–79. Proyección por cuatro periodos, quinto de control. Tres matrices simétricas independientes con intervalos. Ningún peso fijo no nulo las mata todas. Prueba dirigida, Ruff y registro limpios.
 - Next: separar el operador de la fila 80 en corriente diagonal y sector restante. Comprobar si su transporte sobre las seis ramas da un único factor común o cambia los pesos entre bloques por el pegado. No deducir una masa de la independencia.
+
+## 20 dic — duodécima sesión, integral de la séptima marca (#130, #605, #768–769)
+
+- High e53a056, B 97e2447, dev ed1d7d3 y Dot 0951c72 sin cambios. Dev integrado.
+- R2380–81. El peso de 80 se satura en una corriente fija. Su identidad de Ward y los exponentes derechos dan una integral convergente no nula en el espacio libre. Dos pruebas dirigidas, Ruff y registro limpios.
+- Next: calcular con cotas los tres momentos de W contra s(s−1) y las potencias conjugadas de 0 a 2. Reconstruir la condición lineal en los pesos izquierdos, manteniendo separada la matriz de Gram.

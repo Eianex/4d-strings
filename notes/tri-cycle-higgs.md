@@ -861,3 +861,67 @@ la independencia persiste en un entorno sin colisiones. R2377 solo
 controla un posible origen de la dependencia de los pesos. No prueba
 que los pesos físicos sean constantes ni distintos de cero. Tampoco
 se ha integrado sobre las marcas externas.
+
+## R2380 · Una identidad local fija el factor izquierdo de la séptima pata
+
+**Argumento físico condicionado al sector interno unitario y a bloques
+que respetan la corriente abeliana.** Sea p el momento izquierdo fijo
+de 80. Su norma cuadrada es dos. La corriente de Cartan en su dirección
+tiene nivel dos y mide carga dos en esa pata. Su contribución al peso
+es el cuadrado de la carga dividido por dos veces el nivel, es decir uno.
+Agota el peso interno. La acción cúbica del giro no es trivial en toda
+la red, pero deja intactos los primeros 24 componentes exportados.
+
+En la descomposición respecto de esta corriente, el resto tiene peso
+cero. Para un primario unitario la derivada de ese resto es nula porque
+su norma cuadrada es dos veces el peso. En consecuencia la derivada
+de la pata respecto a s solo inserta el modo de corriente de índice
+menos uno, con coeficiente carga sobre nivel igual a uno. Deformando
+el contorno hasta las otras patas obtenemos para cada bloque izquierdo
+la ecuación
+
+    ∂ₛ B = [Σⱼ qⱼ/(s−j)] B,
+    (q₀,…,q₅) = (1,1,−2,−4,−4,−4)/6.
+
+Son los productos con p calculados en la red. Las dos corrientes de
+diferencia son ortogonales a p, por lo que no añaden polos. La suma
+de las seis cargas es −2, como requiere la inserción de peso uno.
+Cada solución local es un coeficiente independiente de s multiplicado
+por el mismo producto de (s−j) elevado a qⱼ. El pegado puede cambiar
+las constantes, incluso anularlas. La identidad se aplica al bloque
+completo que respeta la corriente, no a cada término de una expansión
+arbitraria. Se excluyen contactos y momentos externos de espacio-tiempo.
+
+## R2381 · Integrar la séptima marca deja un funcional no nulo
+
+**Argumento condicionado a R2376, R2379 y R2380.** Fijamos tres marcas
+distintas de s para eliminar la libertad proyectiva. El momento de la
+séptima pata en el segundo plano es cero. En los otros planos el
+producto escalar de momentos, más el producto de cargas fermiónicas
+escalares y menos uno por el superfantasma, da los exponentes derechos
+
+    (r₀,…,r₅) = (−5,−5,−2,−4,−4,−4)/6.
+
+Para las dos patas fermiónicas la resta de media unidad en las cargas
+se compensa con la del superfantasma. El resto de la dependencia de s
+de los cambios de imagen ya está en la matriz cuadrática de R2371.
+La diferencia q−r es (1,1,0,0,0,0), de modo que no queda fase multivaluada
+en esta variable. Salvo constantes comunes, la integral toma la forma
+
+    ∫ d²s W(s) s(s−1) conjugado[P(s)],
+    W(s) = ∏ⱼ |s−j| elevado a 2rⱼ.
+
+Aquí P es el polinomio de grado a lo sumo dos de la contracción, no el
+polinomio excepcional de R2371. Los exponentes de W son mayores que −2.
+En infinito W cae como la octava potencia inversa y el numerador crece
+a lo sumo como la cuarta potencia. Hay convergencia absoluta para las
+seis posiciones fijas.
+
+Por R2379, al variar libremente los tres pesos simétricos se alcanzan
+todos los polinomios de grado a lo sumo dos. En particular P=s(s−1)
+da una integral estrictamente positiva, pues W es positiva y el módulo
+al cuadrado solo se anula en dos puntos. La integración deja por tanto
+una condición lineal compleja de cancelación, con núcleo de dimensión
+dos en el espacio de pesos libres. Esto **no** demuestra que el vector
+físico esté fuera del núcleo. Faltan los coeficientes del pegado,
+contactos y la integral sobre las restantes posiciones.

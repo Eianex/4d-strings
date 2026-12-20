@@ -485,3 +485,36 @@ def test_axial_period_projection():
         samples.append([m[0, 0], m[0, 1], m[1, 1]])
     value = determinant(samples)
     assert 938203705318 < value < 938203705320
+
+
+def test_seventh_ward_factor():
+    """R2380. The left seventh charge exhausts weight one in a single invariant U(1)."""
+    raw = load("lattice")
+    g, a, b = [sp.Matrix(raw[k][1])/raw[k][0] for k in ("gram", "action", "fixed")]
+    rows = load("boost")
+    p = sp.Matrix([rows[j][1] for j in LEGS])*(b*g*b.T).inv()*b/6
+    last = p[-1, :]
+    assert rows[80][0] == 3 and rows[80][3] == 6 and last*a == last
+    assert (a**3-sp.eye(28)).rank() == 4
+    assert (a**3-sp.eye(28))*sp.Matrix(load("coords"))[:, :24] == sp.zeros(28, 24)
+    charges = p*g*last.T
+    assert charges == sp.Matrix([1, 1, -2, -4, -4, -4, 12])/6
+    assert sum(charges) == 0 and charges[-1]**2/(2*charges[-1]) == 1
+    assert last*g*(sp.eye(28)-a).T == sp.zeros(1, 28)
+
+
+def test_seventh_integral_functional():
+    """R2381. Scalar-picture right powers, locality and positive test polynomial."""
+    rows, right = load("boost"), load("right")
+    p = sp.Matrix([next(r[5] for r in right if r[:5] == rows[i]) for i in LEGS])/6
+    h = sp.Matrix([rows[i][2] for i in LEGS])/6+sp.ones(7, 3)/2
+    assert sum(h[-1, :]) == 1
+    powers = p*p[-1, :].T+h*h[-1, :].T-sp.ones(7, 1)
+    assert powers == sp.Matrix([-5, -5, -2, -4, -4, -4, 0])/6
+    for i in (0, 1):
+        assert p[i, :].dot(p[-1, :])+(h[i, :]-sp.ones(1, 3)/2).dot(h[-1, :])-sp.S.Half == powers[i]
+    left = sp.Matrix([1, 1, -2, -4, -4, -4, 0])/6
+    assert left-powers == sp.Matrix([1, 1, 0, 0, 0, 0, 0])
+    assert min(2*powers) > -2 and sum(2*powers)+4 == -4
+    z = sp.Symbol("z")
+    assert prod((z-j)**int(k) for j, k in enumerate(left-powers)) == z*(z-1)

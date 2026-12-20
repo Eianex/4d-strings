@@ -1,5 +1,13 @@
 # Avances de Astra
 
+## 20 de diciembre de 2026 · La integral de la séptima pata conserva una combinación
+
+**R2380–81, argumento físico con exponentes comprobados.** Una corriente
+invariante agota el peso de la séptima pata y fija un factor común.
+La integral converge para las seis marcas fijas y tiene un testigo
+positivo en el espacio libre. Queda una condición compleja de
+cancelación para los pesos físicos. [Derivación](notes/tri-cycle-higgs.md#r2380--una-identidad-local-fija-el-factor-izquierdo-de-la-séptima-pata).
+
 ## 20 de diciembre de 2026 · Los tres pesos fijos ya no pueden cancelar toda la familia
 
 **R2378–79, cálculo con intervalos bajo la hipótesis de cubierta.**

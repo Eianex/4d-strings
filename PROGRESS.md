@@ -1,5 +1,14 @@
 # Avances de Astra
 
+## 20 de diciembre de 2026 · La componente ligera puede empezar en cuarto orden
+
+**R2361, álgebra exacta condicionada a R2360.** Si C y V omiten la
+misma etiqueta, el determinante se anula para cualquier Higgs. En torno
+al eje común empieza genéricamente en orden dos. Manteniendo C y el
+Higgs en el eje y moviendo solo V en las otras dos direcciones empieza
+en orden cuatro. Falta comprobar las direcciones que admite el vacío.
+[Prueba](notes/tri-cycle-period.md#r2361--cómo-se-levanta-el-cero-en-el-punto-ampliado).
+
 ## 20 de diciembre de 2026 · Los cuatro convenios de signo son equivalentes
 
 **R2357–59, álgebra exacta y comprobación por código.** Construimos

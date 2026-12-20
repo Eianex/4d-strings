@@ -1,6 +1,25 @@
 # Divulgación: Astra
 
-## Lo último (20 de diciembre, cuarta sesión): el color deja intactos a los candidatos a Higgs
+## Lo último (20 de diciembre, quinta sesión): una masa que crece muy despacio
+
+Imagina que dos campos del vacío apuntan en la misma dirección entre
+las tres familias. Esta interacción deja una combinación de quarks sin
+masa. Descubrimos que, si ambos campos siguen evitando la misma tercera
+componente, pueden desviarse mucho y esa masa seguirá siendo cero.
+
+Si entran las dos componentes restantes, la masa suele crecer con el
+cuadrado de la desviación. Hay un caso aún más sensible. Si el Higgs y
+uno de los campos permanecen en el eje y solo se mueve el otro, reducir
+a la mitad una desviación pequeña divide la masa aproximadamente por
+dieciséis. La mitad multiplicada por sí misma cuatro veces da un
+dieciseisavo.
+
+**Cálculo algebraico condicionado.** Suponemos que las otras dos masas
+ya son distintas de cero, que los acoplamientos permitidos no se cancelan
+y que vale la identificación de familias del punto de mayor simetría.
+Queda comprobar si el vacío físico admite esa configuración.
+
+## 20 de diciembre (cuarta sesión): el color deja intactos a los candidatos a Higgs
 
 En un átomo, un estado con proyección angular cero puede tener momento
 angular total distinto de cero. Para distinguirlo podemos intentar subir

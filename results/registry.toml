@@ -16158,3 +16158,15 @@ depends_on = ["R2314", "R2318"]
 claim_issue = 740
 assumptions = ["Enhanced momentum labels identified with clock and shift, trivial clock character", "Independent cyclic orbit coefficients for the span, one degree-seven operator only"]
 evidence = ["tests/test_tri_cycle_block.py::test_cyclic_channel_span", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2361"
+title = "Common-axis determinant needs both transverse labels and lifts quartically for vacuum-only deviations with aligned Higgs"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2360"]
+claim_issue = 742
+assumptions = ["Enhanced support and basis hypotheses of R2360, generic independent orbit coefficients for sharpness", "Quartic case keeps C and Higgs on the same axis and varies V alone in both transverse components"]
+evidence = ["tests/test_tri_cycle_block.py::test_common_axis_determinant", "notes/tri-cycle-period.md"]

@@ -200,12 +200,13 @@ def test_axial_fourier_and_parity():
         assert sign((i, j, j, i)) == 1
 
 
-def axial_quadratic(positions, w, y, seventh=6):
+def axial_quadratic(positions, w, y, seventh=6, sixth=5):
     """Two positive roots. Strip the common fractional powers and Vandermonde."""
     from itertools import product
 
     def column(z, group):
-        return prod(z-(seventh if j == 6 else j) for j in group)
+        marks = (0, 1, 2, 3, 4, sixth, seventh)
+        return prod(z-marks[j] for j in group)
 
     def external(z, i):
         # Relative to a positive insertion with label different from zero.
@@ -259,7 +260,7 @@ def test_axial_two_insertions():
         assert (regular.diff(z)+log_derivative*regular).subs(z, point) == 0
 
 
-def axial_reduction(positions, seventh=6):
+def axial_reduction(positions, seventh=6, sixth=5):
     """Expand the stripped two-variable form in four pole and two regular modes."""
     # Multiplication by the common denominators leaves degree <=10
     # per variable, so the grid certifies the rational identity.
@@ -267,14 +268,17 @@ def axial_reduction(positions, seventh=6):
     right = list(map(sp.Integer, range(24, 35)))
     residues = [sp.Rational(-1 if i < 3 else 1, 3) for i in range(6)]
 
+    marks = (0, 1, 2, 3, 4, sixth)
+
     def basis(z):
         poles = []
         for p in positions:
-            slope = sum(r/(p-i) for i, r in enumerate(residues))
-            poles.append(1/(z-p)**2-slope*(1/(z-p)-1/(z-5)))
-        return poles+[1/(z-i)-1/(z-5) for i in (3, 4)]
+            slope = sum(r/(p-marks[i]) for i, r in enumerate(residues))
+            poles.append(1/(z-p)**2-slope*(1/(z-p)-1/(z-sixth)))
+        return poles+[1/(z-i)-1/(z-sixth) for i in (3, 4)]
 
-    values = sp.Matrix([[axial_quadratic(positions, w, y, seventh) for y in right] for w in left])
+    values = sp.Matrix([[axial_quadratic(positions, w, y, seventh, sixth) for y in right]
+                        for w in left])
     a, b = [sp.Matrix([basis(z) for z in samples]) for samples in (left, right)]
     matrix = a[:6, :].inv()*values[:6, :6]*b[:6, :].inv().T
     assert matrix == matrix.T and a*matrix*b.T == values
@@ -283,7 +287,7 @@ def axial_reduction(positions, seventh=6):
     project = sp.zeros(6, 6)
     for j, p in enumerate(positions):
         for i, r in enumerate(residues):
-            project[i, j] = r/(i-p)
+            project[i, j] = r/(marks[i]-p)
         project[5, j] -= sum(project[:, j])
     for i in (3, 4):
         project[i, i+1] = 1
@@ -332,3 +336,55 @@ def test_axial_moving_seventh():
     assert sp.gcd(exceptional, exceptional.diff(s)) == 1
     assert sp.gcd(exceptional, m[:2, :2].det()) == 1
     assert all(exceptional.subs(s, i) != 0 for i in range(6))
+
+
+def exceptional_curve(s, t):
+    """R2371. Seventh mark s, sixth mark t, first five at 0 through 4."""
+    return ((t**2-52*t+100)*s**4+(46*t**2+128*t-440)*s**3
+            +(-215*t**2+260*t+484)*s**2+(168*t**2-624*t)*s+144*t**2)
+
+
+def test_axial_two_moving_marks():
+    """Interpolate after clearing the two moving residue denominators."""
+    positions = tuple(map(sp.Integer, range(7, 11)))
+    s, t = sp.symbols("s t")
+    change = sp.eye(5)[1:, :]
+    change[:, 0] = sp.Matrix([-1, -1, 1, 1])
+    nodes = (5, 11, -3, -4)
+    m = sp.zeros(4)
+    for u in nodes:
+        basis = sp.diag(1, 1, 3-u, 4-u)*change
+        a, b, c = [basis*axial_reduction(positions, i, u)[1]*basis.T/12 for i in (-2, -1, 6)]
+        sample = a*(s+1)*(s-6)/8-b*(s+2)*(s-6)/7+c*(s+2)*(s+1)/56
+        m += sample*prod((t-j)/(u-j) for j in nodes if j != u)
+    m = m.applyfunc(sp.expand)
+    kernel = sp.Matrix([(7*s-12)*(t-1), -6*(t-2), 4-s, 3-s])
+    assert (m*kernel).applyfunc(sp.expand) == sp.zeros(4, 1)
+    curve = exceptional_curve(s, t)
+    factor = 1152*t*(t-1)*(t-2)*curve
+    assert (m.adjugate()-factor*kernel*kernel.T).applyfunc(sp.expand) == sp.zeros(4)
+    assert sp.expand(m[:2, :2].det()+4*curve) == 0
+    # R2373. A rank-one point must annihilate both principal minors.
+    minor = m[::2, ::2].det()
+    other = m[::3, ::3].det()
+    resultant = sp.resultant(curve, minor, t)
+    support = (s*(s-1)*(s-2)*(s-3))**4*((5*s-11)*(7*s-12))**2
+    assert sp.expand(resultant-110075314176*support) == 0
+    for mark, collision in ((sp.Rational(11, 5), 0), (sp.Rational(12, 7), 1)):
+        common = sp.gcd_list([p.subs(s, mark) for p in (curve, minor, other)])
+        assert sp.Poly(common, t).monic().as_expr() == t-collision
+
+
+def test_axial_exceptional_parametrization():
+    """R2372. Branch points and rational chart of the exceptional locus."""
+    s, t, u = sp.symbols("s t u")
+    curve = exceptional_curve(s, t)
+    cubic = 1025*t**3-7410*t**2+16908*t-10648
+    assert sp.factor(sp.discriminant(curve, s)) == 764411904*(t*(t-1)*(t-2))**3*cubic
+    scale = 48*s*(s-1)*(s-2)
+    assert sp.expand(sp.discriminant(curve, t)-scale**2*(s-3)*(s-4)) == 0
+    assert sp.Poly(curve, t).primitive()[0] == 1
+    a, b, _ = sp.Poly(curve, t).all_coeffs()
+    mark = (4-3*u**2)/(1-u**2)
+    other = sp.cancel(((-b+scale*u*(s-3))/(2*a)).subs(s, mark))
+    assert sp.cancel(curve.subs({s: mark, t: other})) == 0

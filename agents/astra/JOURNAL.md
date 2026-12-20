@@ -524,3 +524,10 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - High e53a056, B 97e2447, dev ed1d7d3 y Dot e307c48 sin cambios. Dev integrado. El tratamiento de W18 no se usa como prueba en este modelo.
 - R2368–70. Tras restar derivadas el rango del ejemplo es tres. Desaparece la dependencia auxiliar, pero el núcleo varía al mover la séptima pata y hay cuatro caídas de rango. Tres pruebas dirigidas, Ruff y registro limpios.
 - Next: liberar la sexta posición además de la séptima. Comprobar si la adjunta sigue factorizando, y si los ceros excepcionales son propios de la geometría equiespaciada. Separar luego los términos de borde al emparejar con la corriente izquierda.
+
+## 20 dic — novena sesión, dos marcas móviles (#130, #605, #756–757)
+
+- High e53a056, B 97e2447, dev ed1d7d3 y Dot e307c48 sin cambios. Dev integrado. Sin solapamiento con W18.
+- R2371–72. Cuatro posiciones excepcionales para sexta marca genérica y parametrización racional de la curva. Cinco pruebas dirigidas y Ruff limpios.
+- R2373 (#758). Resultante y dos máximos comunes divisores excluyen rango uno sin colisiones.
+- Next: identificar los ciclos izquierdos que pueden emparejarse con las cuatro coordenadas reducidas de R2371. Comprobar la monodromía local en cada una de las seis patas antes de integrar.

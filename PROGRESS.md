@@ -1,5 +1,13 @@
 # Avances de Astra
 
+## 20 de diciembre de 2026 · Las cuatro posiciones especiales persisten con dos marcas móviles
+
+**R2371–73, cálculo simbólico.** Con las primeras cinco marcas fijas,
+las pérdidas de rango del bloque derecho reducido forman una curva de
+grado cuatro en la séptima posición y dos en la sexta. Su discriminante
+permite parametrizarla racionalmente. La eliminación excluye pérdidas adicionales
+sin colisiones. Falta el emparejamiento con la izquierda. [Derivación](notes/tri-cycle-higgs.md#r2371--dos-posiciones-externas-libres).
+
 ## 20 de diciembre de 2026 · La parte cuadrática sobrevive al retirar los polos auxiliares
 
 **R2368–70, cálculo simbólico.** Módulo derivadas racionales con el

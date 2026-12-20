@@ -595,3 +595,82 @@ comparten ningún vector distinto de cero. La dirección que desaparece
 depende de la geometría externa. No es una regla común para toda
 la integral. El cálculo concierne al factor reducido sin prefactores
 comunes, no a una matriz de masas ni a un recuento de partículas.
+
+## R2371 · Dos posiciones externas libres
+
+**Álgebra exacta en el cociente de R2368.** Fijamos las cinco primeras
+posiciones en 0,1,2,3,4. Llamamos t a la sexta y s a la séptima. No
+permitimos colisiones. El cúbico A tiene ahora ceros en 3,4,t. Para
+evitar evaluar residuos en el punto móvil, anulamos el residuo en 0
+restando un múltiplo de L. Conservamos los residuos en 1,2,3,4 y
+multiplicamos los dos últimos por 3−t y 4−t respectivamente, en ambas
+variables. El cambio es invertible para las posiciones admitidas.
+
+La matriz M normalizada por Vandermonde tiene grado a lo sumo dos en
+s y tres en t en estas coordenadas. Detalle de la segunda cota:
+
+- En la suma original hay un factor A del primer plano y a lo sumo dos
+  de las columnas del segundo. Un residuo externo en 3 o 4 puede
+  introducir un denominador lineal en t por B/A. La escala elegida lo
+  elimina. Si ambas variables llegan al mismo punto externo, el polo
+  aparente en su diferencia produce el cociente de diferencias de
+  un polo simple. El residuo doble usa entonces solo un denominador
+  lineal, pero esa pareja de etiquetas distintas lleva a lo sumo un A
+  del segundo plano. La escala sobrante aumenta el grado en uno.
+- En la corrección por un polo auxiliar queda como máximo un A del
+  segundo plano según R2369. El residuo de la derivada en una marca
+  fija no depende de t. La escala de esa variable añade como máximo
+  un grado. Al corregir dos polos no queda ningún A del segundo plano
+  y se pueden añadir dos grados. Los residuos originales en 0,1,2
+  son nulos, de modo que usar el residuo reducido en 0 para cambiar
+  de representante respeta las mismas cotas.
+
+Interpolamos en t=5,11,−3,−4 y s=−2,−1,6. La matriz tiene núcleo
+que contiene la columna v de entradas (7s−12)(t−1), −6(t−2),
+4−s y 3−s. Su adjunta clásica es 1152 t(t−1)(t−2) P vvᵀ, con
+
+    P = (t²−52t+100)s⁴ + (46t²+128t−440)s³
+        + (−215t²+260t+484)s² + (168t²−624t)s + 144t².
+
+El primer menor principal de tamaño dos es −4P. El menor en los
+índices 0 y 2 es coprimo con P como polinomio en dos variables.
+Así el rango es tres fuera de la curva y dos genéricamente en ella.
+No se excluyen caídas adicionales en puntos aislados. Para t=5
+se recupera −9 veces el polinomio de R2370.
+
+## R2372 · La curva excepcional admite un parámetro racional
+
+El discriminante respecto de s es
+
+    764411904 [t(t−1)(t−2)]³ (1025t³−7410t²+16908t−10648).
+
+En particular las cuatro posiciones son distintas para t genérico.
+Hay que excluir además los ceros del coeficiente principal si se
+quieren cuatro raíces finitas. Para descartar colisiones basta observar
+que en t=5 ninguna raíz coincide con las otras marcas, de modo que
+ninguna de las ecuaciones de colisión se cumple idénticamente.
+
+Al leer P como cuadrática en t, su discriminante es
+
+    [48s(s−1)(s−2)]² (s−3)(s−4).
+
+Quitado el cuadrado queda una cónica. Si u es el cociente de su raíz
+cuadrada por s−3, resulta s=(4−3u²)/(1−u²). Escribiendo P=a t²+b t+c,
+se obtiene t=[−b+48s(s−1)(s−2)u(s−3)]/(2a). El test sustituye ambas
+expresiones y da cero idénticamente. Se excluyen denominadores nulos
+y colisiones. Es una parametrización de las pérdidas de rango del
+bloque derecho reducido. No identifica ceros de la amplitud integrada.
+
+## R2373 · No hay rango uno con las siete marcas separadas en esta sección
+
+**Eliminación exacta.** Si el rango bajara a uno o cero sobre P=0,
+se anularían los menores principales de índices (0,2) y (0,3). El
+resultante en t de P y el primero es
+
+    110075314176 [s(s−1)(s−2)(s−3)]⁴ [(5s−11)(7s−12)]².
+
+Descartadas las coincidencias, solo quedan s=11/5 y s=12/7. Para
+cada valor, el máximo común divisor mónico de P y ambos menores
+en t es respectivamente t y t−1. Ambas opciones son colisiones.
+Por tanto en esta sección de cinco marcas fijas, el rango reducido
+es exactamente dos sobre la curva admisible y tres fuera de ella.

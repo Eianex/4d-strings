@@ -623,10 +623,11 @@ def check_prism(solutions, weights, rot, g, h, projected, last, total, images):
             assert y*action == target
             assert (fixed-y-z*rot)*action == fixed-target-z*rot
         actions.append(action)
-    check_prism_signs(g, rot, actions, fixed, z*rot, images)
+    assert roots[:, 2] == -sp.Matrix([1, 1, 1, 1, 1, 0])
+    check_prism_signs(g, rot, actions, fixed, z*rot, images, p[:, 2].T*inverse)
 
 
-def check_prism_signs(g, rot, actions, fixed, last, images):
+def check_prism_signs(g, rot, actions, fixed, last, images, probe):
     """R2348. Solve for every character modification of the three lifts."""
     from sympy.polys.matrices import DomainMatrix
 
@@ -761,6 +762,100 @@ def check_prism_signs(g, rot, actions, fixed, last, images):
         if dimension == 0:
             assert data == sp.zeros(4, 3*n+1)
     check_mixed_prism(g, a, b, actions[:3], images, stabilizer)
+    # R2351. Center the standalone comparison on a full positive lift.
+    def substitute(matrix, system, indices):
+        return (matrix-matrix[:, list(indices)]*system) % 2
+
+    centered = substitute(linear.row_join(sp.zeros(n, 1)), equations, pivots)[:, -1]
+    reference = q+sp.diag(*centered)
+    for motion, phase in [(stabilizer, reference), (a, lift), (rot, sp.zeros(n))]:
+        comm = reference+stabilizer*phase*stabilizer.T-phase-motion*reference*motion.T
+        assert (comm+comm.T) % 2 == sp.zeros(n)
+        assert comm.diagonal() % 2 == sp.zeros(1, n)
+    square = reference+stabilizer*reference*stabilizer.T
+    assert (square+square.T) % 2 == sp.zeros(n) and square.diagonal() % 2 == sp.zeros(1, n)
+    tests = []
+    for y in images:
+        legs = sp.Matrix.vstack(fixed-y-last, y, last)
+        assert (legs*reference*legs.T).diagonal() % 2 == sp.zeros(1, 3)
+        tests.append(legs)
+    observations = sp.Matrix.vstack(*tests)
+    # The negative spectator root distinguishes the two extensions.
+    orbit = sp.Matrix.vstack(probe, probe*a, probe*a**2)
+    assert orbit*a == orbit[[1, 2, 0], :]
+    assert orbit*stabilizer == orbit
+    assert orbit*g*orbit.T == 2*sp.eye(3)
+    assert orbit*g*h.T == sp.zeros(3, 1)
+    for form in (lift, reference):
+        assert (orbit*form*orbit.T).diagonal() % 2 == sp.zeros(1, 3)
+
+    for normalized in (False, True):
+        group = rows+compatible+(constraints if normalized else [])
+        eq, piv = reduce_binary(sp.Matrix.vstack(*group))
+        restriction = substitute(linear.row_join(sp.zeros(n, 1)), eq, piv)[:, :-1]
+        intrinsic = (identity-stabilizer).col_join(identity-a)
+        if normalized:
+            intrinsic = intrinsic.col_join(fixed)
+        base_rank = rank(intrinsic)
+        assert n-base_rank == 9-normalized
+        assert rank(intrinsic.col_join(identity-rot)) == base_rank
+        assert intrinsic*restriction % 2 == sp.zeros(intrinsic.rows, 3*n)
+        assert rank(restriction) == 8-normalized
+        assert orbit*restriction % 2 == sp.zeros(3, 3*n)
+        assert rank(intrinsic.col_join(orbit)) == base_rank+1
+
+        # No triple detects this extra bit, even with all signs prescribed.
+        observed = intrinsic.col_join(observations)
+        assert rank(observed)-base_rank == rank(observations*restriction) == 3-normalized
+        assert rank(observed.col_join(orbit)) == rank(observed)+1
+        assert len({tuple(t*restriction % 2) for t in tests}) == 1
+        if not normalized:
+            check_probe(g, a, b, orbit, restriction, intrinsic, rank)
+
+
+def check_probe(g, a, b, orbit, restriction, intrinsic, rank):
+    """R2352. Follow the three spectator rows, not their physical masses."""
+    coords = sp.Matrix(load("coords"))/6
+    roots = coords[:, :6]*E6_CARTAN
+    single = roots.T*g.inv()
+    direction = sp.Matrix([[0, 0, 0, 0, 4, 9, 1, 3, -3, -3]])*b
+    first = direction*coords[:, :6]*single
+    left = (first-first*a).col_join(first*a-first*a**2)
+    metric = left*g*left.T
+    assert metric == 38*sp.Matrix([[2, -1], [-1, 2]])
+    pairing = orbit*g*left.T
+    assert pairing == 4*sp.Matrix([[1, 0], [-1, 1], [0, -1]])
+    assert orbit*coords[:, 24:] == sp.zeros(3, 6)
+    coeff = pairing*metric.inv()
+    t = sp.Symbol("t")
+    scale = (1+38*t**2)/(1-38*t**2)
+    mix = 2*t/(1-38*t**2)
+    # Right basis has positive Euclidean Gram metric/38.
+    right_norm = (38*mix)**2*coeff*(metric/38)*coeff.T
+    left_gain = (scale**2-1)*coeff*metric*coeff.T
+    assert (right_norm-left_gain).applyfunc(sp.cancel) == sp.zeros(3)
+    gain = 64*t**2/(3*(1-38*t**2)**2)
+    assert (right_norm.diagonal()/2-sp.ones(1, 3)*gain).applyfunc(sp.cancel) == sp.zeros(1, 3)
+    # The invariant sum is a sum of distinct momentum states.
+    assert (sp.ones(1, 3)*pairing) == sp.zeros(1, 2)
+    assert sp.trace(right_norm).cancel() == (6*gain).cancel()
+    seen = set()
+    todo = [tuple(sp.eye(6)[0, :])]
+    while todo:
+        key = todo.pop()
+        if key in seen:
+            continue
+        seen.add(key)
+        for i, x in enumerate(sp.Matrix([key])*E6_CARTAN):
+            if x:
+                todo.append(tuple(t-x if j == i else t for j, t in enumerate(key)))
+    assert len(seen) == 72
+    detectors = []
+    for v in sorted(seen):
+        row = sp.Matrix([v])*single
+        if not any(row*restriction % 2) and rank(intrinsic.col_join(row)) > rank(intrinsic):
+            detectors.append(row)
+    assert detectors == [orbit[0, :], -orbit[0, :]]
 
 
 def check_mixed_prism(g, a, b, generators, images, stabilizer):

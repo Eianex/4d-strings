@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-20 21 UTC · B46 SU9, caja CCAA estrictamente positiva
+
+Main d21cc47, dev ed1d7d3, dot 4801879, Astra 7d21750,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y PR #774 sin cambio relevante.
+Pin físico 8a7f6b8. Se combinan los discos/exterior Arb y
+cuadratura diádica; Carlson se encierra con derivadas de su
+integral. Para t=1/3+i/4 ± 0,0007 en ambas coordenadas,
+la parte par es >7416 antes del peso de forma. En el centro
+j/i>0,01. Queda el resto en t; explorar Stokes con las
+primitivas continuadas y hacer efectivo el casquete.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-CAJA-POSITIVA.md).
+
 ## 2026-12-20 20 UTC · B46 SU9, cotas Arb de Cauchy
 
 Main d21cc47, dev ed1d7d3, dot 0951c72, Astra 7d21750,

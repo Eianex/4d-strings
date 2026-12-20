@@ -6,6 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: una caja interior CCAA de signo certificado
+
+Alrededor de t=1/3+i/4, con semiancho 0,0007, se integra
+toda la coordenada ordinaria con intervalos y se certifica
+2i/9+j/6 > 7416 antes del peso positivo de la forma.
+En el centro también j>0. Falta el resto de la integral en t.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-CAJA-POSITIVA.md).
+
 ## SU9 estrella: discos, exterior y carta sin cortes de Cauchy
 
 Los dos momentos de CCAA tienen series con error geométrico

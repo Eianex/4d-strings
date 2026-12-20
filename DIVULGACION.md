@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## W18: otro entorno donde no hay cancelación
+
+En un entorno concreto, lejos de la forma simétrica y del
+borde, ya se integraron las coordenadas ordinarias con
+error garantizado. El resultado tiene signo positivo ahí;
+el signo de la integral sobre todas las formas sigue abierto.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-CAJA-POSITIVA.md).
+
 ## W18: cotas verificadas para los trozos singulares
 
 Ya se puede medir con error garantizado cuánto aportan los

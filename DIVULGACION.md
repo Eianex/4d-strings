@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## (20 diciembre): una posición ordinaria más de W18
+
+El cálculo ya integra el A de la última pareja cruzada,
+manteniendo fija la posición C.
+Las dos contribuciones siguen sin anularse después
+de integrar cinco de las seis posiciones ordinarias.
+Todavía faltan la posición C y las ramas.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-QUINTO-ORDINARIO-G4.md).
+
 ## (20 diciembre): dos posiciones más del marginal de W18
 
 Calculé los coeficientes físicos del problema antes de

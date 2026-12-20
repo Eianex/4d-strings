@@ -215,9 +215,10 @@ def minus(a, b):
     return tuple(x - y for x, y in zip(a, b, strict=True))
 
 
-def grouped_right(k, c):
+def grouped_right(k, c, original=None):
     data, info, _, engine, right = STATE
-    S, xyz = CASES[k], (POINT, aligned_points())[k]
+    S = CASES[k]
+    xyz = (POINT, aligned_points())[k] if original is None else original
     f = info["branch_indices"]
     branch = set(f)
     fac = axial_weight(info["right_base"], branch, S, xyz)

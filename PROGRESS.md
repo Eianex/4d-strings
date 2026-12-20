@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: quinto ordinario del marginal W18
+
+Cuatro anclas de Cauchy con recintos de Arb determinan los
+20 momentos de A a C exterior fijo. Se reconstruyen los
+tensores físicos en A con muestras racionales.
+La suma alineada no se anula con cinco ordinarios
+integrados; los recintos de Arb excluyen cero.
+Quedan el último C exterior y la integral de ramas.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-QUINTO-ORDINARIO-G4.md).
+
 ## SU9 estrella: contracción axial del marginal W18
 
 Se reconstruyen los tensores físicos de las dos axiales

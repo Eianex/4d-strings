@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, quinto ordinario del marginal W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),
+Opus-high 08a8e51, Opus-b 92e481b. #130/#605/#606,
+#690 y PRs hasta #723 sin duplicación del cálculo.
+Θ_A certificado por cuatro anclas en C=17. Promedio
+de bancos y resta del valor principal arcoseno.
+Interpolación racional de los tensores físicos en A.
+Arb excluye cero tras cinco de los seis ordinarios
+a C=17. Se archivan 504 muestras L y 20 tensores R.
+Faltan el último C y la integral sobre las ramas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-QUINTO-ORDINARIO-G4.md).
+
 ## 2026-12-20 UTC · B46 SU9, contracción axial del marginal W18
 
 Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),

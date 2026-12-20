@@ -19,7 +19,18 @@ from opus_b46_su9_neutral_g5_right_pair_ball import serialize
 
 
 def compute(
-    p, requested, count, K, N, nquad, bits, report=True, *, checkpoint=None, complex_fibre=False
+    p,
+    requested,
+    count,
+    K,
+    N,
+    nquad,
+    bits,
+    report=True,
+    *,
+    checkpoint=None,
+    complex_fibre=False,
+    mixed_fibre=False,
 ):
     """Reuse the A projection, moments and primitive atlases in every p block."""
     import opus_b46_su9_neutral_g5_cauchy_boundary_ball as b
@@ -27,9 +38,11 @@ def compute(
     ctx.prec = bits
     ctx.cap = K + 12
     start = perf_counter()
-    coords = complex_coordinates() if complex_fibre else BRANCHES
+    assert not (complex_fibre and mixed_fibre)
+    mixed = tuple(F(x, 64) for x in (0, 3, 7, 11, 19, 29, 37, 43, 47, 53))
+    coords = mixed if mixed_fibre else complex_coordinates() if complex_fibre else BRANCHES
     branches = tuple(map(as_ball, coords))
-    edges = tuple(_edge(branches, i) for i in range(11))
+    edges = tuple(_edge(branches, i) for i in range(len(branches) - 1))
     R0 = arb(5) / 2
     rho = arb(2)
     rex, rim = (rho + 1 / rho) / 2, (rho - 1 / rho) / 2
@@ -37,8 +50,32 @@ def compute(
     xx, ww = cc_rule(nquad)
     beta = rat(F(1, 6)).gamma() ** 2 / rat(F(1, 3)).gamma()
 
+    cap = 7 if mixed_fibre else 9
+    ap0 = (F(1, 2),) * len(branches)
+    cp0 = (F(1, 2),) + (F(5, 6),) * (len(branches) - 1)
+    gp0 = (F(0),) + (F(1, 3),) * (len(branches) - 1)
+    profiles = (ap0, cp0, gp0) if mixed_fibre else None
+    mix_prof = tuple(x + y for x, y in zip(ap0, gp0, strict=True))
+
     def taylor(r, p, q):
-        return tuple(b.atlas(edge, r, p, q, count, K, R0) for edge in edges)
+        return tuple(
+            b.atlas(
+                edge, r, p, q, count, K, R0, profiles=None if profiles is None else (i, cp0, gp0)
+            )
+            for i, edge in enumerate(edges)
+        )
+
+    def c_bound(edge, i, n):
+        if not mixed_fibre:
+            return beta * _smooth_bound(edge, n, F(5, 6), arb(1))
+        a, h, ends = edge
+        ea, eb = cp0[i : i + 2]
+        rest = (*cp0[:i], *cp0[i + 2 :])
+        B = rat(1 - ea).gamma() * rat(1 - eb).gamma() / rat(2 - ea - eb).gamma()
+        value = h.abs_lower() ** rat(1 - ea - eb) * max(a.abs_upper(), (a + h).abs_upper()) ** n
+        for lam, (x, y) in zip(rest, ends, strict=True):
+            value *= min(x.real.lower(), y.real.lower()) ** (-rat(lam))
+        return value * B
 
     zero = acb_poly()
     h, u = b._horner, b._uval
@@ -47,28 +84,37 @@ def compute(
     try:
         b._horner, b._uval = runner.horner, runner.uval
         A = taylor(zero, p, 0)
-        Ab = b.banks(A)
+        Ab = b.banks(A, profiles)
         qkeys = sorted({q for t, q in requested})
         tkeys = sorted({t for t, q in requested})
         C = {q: taylor(zero, 0, q) for q in qkeys}
-        Cb = {q: b.banks(C[q]) for q in qkeys}
+        Cb = {q: b.banks(C[q], profiles) for q in qkeys}
         H = {}
         Hb = {}
         S = {}
         for t in tkeys:
-            S[t], R = b.hermite(branches, acb_poly([0] * t + [1]))
+            S[t], R = b.hermite(
+                branches[1:] if mixed_fibre else branches,
+                acb_poly([0] * (t - int(mixed_fibre)) + [1]),
+            )
             H[t] = taylor(R, 0, 0)
-            Hb[t] = b.banks(H[t])
+            Hb[t] = b.banks(H[t], profiles)
         if report:
             print("Shared atlas built for p", p, "seconds", perf_counter() - start, flush=True)
 
-        groups = {m: [(t, q) for t, q in requested if max(0, t - 9) == m] for m in range(6)}
+        groups = {
+            m: [(t, q) for t, q in requested if max(0, t - cap) == m]
+            for m in range(5 if mixed_fibre else 6)
+        }
         for m, active in groups.items():
             if not active:
                 continue
             nlist = sorted({t - m for t, q in active})
             qs = sorted({q for t, q in active})
-            coeffs, _, projA, _ = project(coords, (m, 0, p, 0), N, coefficients=True)
+            if mixed_fibre:
+                coeffs, projA = b.mixed_project(edges, (m, 0, p, 0), N, cp0, Ab, return_ta=True)
+            else:
+                coeffs, _, projA, _ = project(coords, (m, 0, p, 0), N, coefficients=True)
             near = b._build_context(branches, edges, Ab, coeffs, m)
             table = acb_mat(len(nlist), len(qs))
             err = [[arb(0) for _ in qs] for _ in nlist]
@@ -82,10 +128,10 @@ def compute(
                     for q in qs
                 ]
                 for ni, n in enumerate(nlist):
-                    ub = _smooth_bound(edge, n, F(5, 6), arb(1))
+                    ub = c_bound(edge, i, n)
                     assert ub is not None
                     for qi, jump in enumerate(J):
-                        proj[ni][qi] += projA * beta * jump.abs_upper() * ub
+                        proj[ni][qi] += projA * jump.abs_upper() * ub
                 for j, panel in enumerate(A[i][0]):
                     cpane = [C[q][i][0][j] for q in qs]
                     hpane = [H[m + n][i][0][j] for n in nlist]
@@ -107,10 +153,20 @@ def compute(
                             ).exp()
                             * D**8
                         )
+                        if mixed_fibre:
+                            mixed = b.profile_weight(edge, dat, i, mix_prof, check)
                         T = b._ta(
                             edges, coeffs, nearA, i, dat, panel, x, rad, weightsA, check=check
                         )
-                        U = half * b._weight(edge, dat, F(5, 6)) * T
+                        U = (
+                            half
+                            * (
+                                b.profile_weight(edge, dat, i, cp0, check)
+                                if mixed_fibre
+                                else b._weight(edge, dat, F(5, 6))
+                            )
+                            * T
+                        )
                         Vp = []
                         Vm = []
                         for q, c in zip(qs, cpane, strict=True):

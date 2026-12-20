@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## (20 diciembre): la última posición ordinaria de W18
+
+Integré las seis posiciones ordinarias del término
+marginal y certifiqué que las dos contribuciones
+no se anulan en el ejemplo.
+Las ramas se mantuvieron fijas: su integral sigue abierta
+y el resultado no es el valor completo de W18.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-SEIS-MARGINAL-G4.md).
+
 ## (20 diciembre): una posición ordinaria más de W18
 
 El cálculo ya integra el A de la última pareja cruzada,

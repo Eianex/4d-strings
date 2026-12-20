@@ -28,7 +28,7 @@ def pos(k, a):
     return p
 
 
-def a_factor(base, branches, S, idx, point, left):
+def a_factor(base, branches, S, idx, point, left, crossed_c=C_FIXED):
     """Add factors involving exterior A not already cleared with the axials."""
     assert idx not in S and idx not in branches
     v = F(point[idx])
@@ -42,7 +42,7 @@ def a_factor(base, branches, S, idx, point, left):
         assert exp.denominator == 1
         out *= F(point[i] - point[j]) ** int(exp)
     if left:
-        out *= v - C_FIXED
+        out *= v - crossed_c
     return out
 
 

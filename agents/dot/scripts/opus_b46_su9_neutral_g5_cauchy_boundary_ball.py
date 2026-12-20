@@ -13,10 +13,14 @@ from flint import acb, acb_poly, acb_series, arb, ctx
 from opus_b46_su9_neutral_g5_cauchy_ball import as_ball, rat
 from opus_b46_su9_neutral_g5_cauchy_ball_tube import cc_rule, radius
 from opus_b46_su9_neutral_g5_cauchy_projection import (
+    _coefficients,
+    _deriv_tail,
     _edge,
     _jump_constants,
     _period,
     _phase,
+    _smooth,
+    _smooth_bound,
     project,
 )
 
@@ -69,8 +73,80 @@ def _weight(edge, data, lam, *, normal=0):
         * (rat(1 - 2 * lam) * h.log() - rat(lam) * lq).exp()
         * t**left
         * (1 - t) ** right
-        * D ** int(12 * lam - 2)
+        * D ** int((len(edge[2]) + 2) * lam - 2)
     )
+
+
+def profile_weight(edge, data, i, profile, check=False):
+    """Sextic-parameter pullback of a real cut with branch-specific weights."""
+    _, h, ends = edge
+    _, _, _, D, _, t = data
+    X, Y = t**6, (1 - t) ** 6
+    le, re = profile[i : i + 2]
+    rest = (*profile[:i], *profile[i + 2 :])
+    logs = sum(
+        (
+            rat(lam) * ln(lo * Y + hi * X, check)
+            for lam, (lo, hi) in zip(rest, ends, strict=True)
+            if lam
+        ),
+        acb(0),
+    )
+    return (
+        6
+        * (rat(1 - le - re) * h.log() - logs).exp()
+        * t ** int(5 - 6 * le)
+        * (1 - t) ** int(5 - 6 * re)
+        * D ** int(sum(profile) - 2)
+    )
+
+
+def profile_phase(i, profile):
+    return acb(0, -arb.pi() * rat(sum(profile[i + 1 :]))).exp()
+
+
+def mixed_project(edges, degrees, N, c_profile, bk, *, return_ta=False):
+    m, n, p, q = degrees
+    polynomials = []
+    errors = []
+    scale = arb(0)
+    for i, (edge, bank) in enumerate(zip(edges, bk, strict=True)):
+        kc = (
+            -bank.Cm
+            / bank.Cp
+            * (bank.cr[1] - bank.Cm / bank.Cp * bank.cr[0]).conjugate()
+            / acb(0, 2)
+        )
+        ka = (
+            -bank.Am
+            / bank.Ap
+            * (bank.ar[1] - bank.Am / bank.Ap * bank.ar[0]).conjugate()
+            / acb(0, 2)
+        )
+        A = F(1, 2)
+        errors.append(
+            min(
+                _deriv_tail(ka.abs_upper() * v, rho, N)
+                for k in range(5, 33)
+                if (rho := arb(k) / 4)
+                if (v := _smooth_bound(edge, m, A, rho)) is not None
+            )
+        )
+        a, h, ends = edge
+        ea, eb = c_profile[i : i + 2]
+        rest = (*c_profile[:i], *c_profile[i + 2 :])
+        beta = rat(1 - ea).gamma() * rat(1 - eb).gamma() / rat(2 - ea - eb).gamma()
+        bound = h.abs_lower() ** rat(1 - ea - eb) * max(a.abs_upper(), (a + h).abs_upper()) ** n
+        for lam, (x, y) in zip(rest, ends, strict=True):
+            bound *= min(x.real.lower(), y.real.lower()) ** (-rat(lam))
+        scale += kc.abs_upper() * bound * beta
+        vs = [
+            ka * bank.Ap * _smooth(edge, (1 + (arb.pi() * k / N).cos()) / 2, m, A)
+            for k in range(N + 1)
+        ]
+        polynomials.append(_coefficients(vs, N))
+    err = sum(arb.pi() * e / edge[1].real.lower() for e, edge in zip(errors, edges, strict=True))
+    return tuple(polynomials), (err if return_ta else err * scale).upper()
 
 
 @dataclass
@@ -105,7 +181,7 @@ class Panel:
         return self.center + self.half * x
 
 
-def atlas(edge, Rpoly, p, q, count, K, R0, c_bar_poly=None):
+def atlas(edge, Rpoly, p, q, count, K, R0, c_bar_poly=None, profiles=None):
     panels = []
     A0, C0, H0 = acb(0), acb(0), acb(0)
     unit = acb_series([0, 1], prec=K + 2)
@@ -119,11 +195,20 @@ def atlas(edge, Rpoly, p, q, count, K, R0, c_bar_poly=None):
             data = _form(edge, s, check)
             z = data[0]
             Rz = _horner(Rpoly.coeffs(), z)
+            cw = (
+                _weight(edge, data, F(5, 6))
+                if profiles is None
+                else profile_weight(edge, data, profiles[0], profiles[1], check)
+            )
+            hw = (
+                _weight(edge, data, F(1, 3))
+                if profiles is None
+                else profile_weight(edge, data, profiles[0], profiles[2], check)
+            )
             return (
                 z**p * _weight(edge, data, F(1, 2)),
-                (z**q if c_bar_poly is None else _horner(c_bar_poly.coeffs(), z))
-                * _weight(edge, data, F(5, 6)),
-                Rz * _weight(edge, data, F(1, 3)),
+                (z**q if c_bar_poly is None else _horner(c_bar_poly.coeffs(), z)) * cw,
+                Rz * hw,
             )
 
         coeff = payload(mid + step * unit)
@@ -215,13 +300,17 @@ class Bank:
     gr: tuple
 
 
-def banks(atlases):
+def banks(atlases, profiles=None):
     A = [acb(0), acb(0)]
     C = [acb(0), acb(0)]
     H = [acb(0), acb(0)]
     out = []
     for i, (_, periods) in reversed(list(enumerate(atlases))):
-        Ap, Cp, Gp = (_phase(i, lam) for lam in (F(1, 2), F(5, 6), F(1, 3)))
+        Ap, Cp, Gp = (
+            tuple(_phase(i, lam) for lam in (F(1, 2), F(5, 6), F(1, 3)))
+            if profiles is None
+            else tuple(profile_phase(i, ls) for ls in profiles)
+        )
         ar, cr, gr = tuple(A), tuple(C), tuple(H)
         for bank, phase, period in zip((A, C, H), (Ap, Cp, Gp), periods, strict=True):
             bank[0] -= phase * period
@@ -334,13 +423,26 @@ def certify(
     verbose=False,
     c_poly=None,
     c_bar_poly=None,
+    mixed_node=None,
 ):
     """Integrate monomials or supplied C numerators (right coefficients unconjugated)."""
     m, n, p, q = degrees
     cbar = None if c_bar_poly is None else acb_poly(c_bar_poly)
     b = tuple(map(as_ball, branch))
-    edges = tuple(_edge(b, j) for j in range(11))
-    if c_poly is None:
+    edges = tuple(_edge(b, j) for j in range(len(b) - 1))
+    profiles = None
+    if mixed_node is not None:
+        assert len(b) == 10 and b[mixed_node].is_zero() and m + n > 0
+        assert c_poly is None and c_bar_poly is None and all(z.imag.is_zero() for z in b)
+        ap = tuple(F(1, 2) for _ in b)
+        cp = tuple(F(1, 2) if i == mixed_node else F(5, 6) for i in range(len(b)))
+        gp = tuple(F(0) if i == mixed_node else F(1, 3) for i in range(len(b)))
+        profiles = (ap, cp, gp)
+        cnum = acb_poly([0] * n + [1])
+        S, R = hermite(
+            tuple(z for i, z in enumerate(b) if i != mixed_node), acb_poly([0] * (m + n - 1) + [1])
+        )
+    elif c_poly is None:
         cnum = acb_poly([0] * n + [1])
         coeffs, _, _, projection_error = project(
             branch, degrees, N, coefficients=True, c_bar_poly=cbar
@@ -354,10 +456,26 @@ def certify(
         )
         ar = sum(z.abs_upper() ** 24 for z in b).root(24)
         projection_error *= sum(v.abs_upper() * ar**k for k, v in enumerate(cnum.coeffs()))
-    S, R = hermite(b, acb_poly([0] * m + [1]) * cnum)
+    if profiles is None:
+        S, R = hermite(b, acb_poly([0] * m + [1]) * cnum)
     R0 = arb(5) / 2
-    atlases = tuple(atlas(edge, R, p, q, count, K, R0, cbar) for edge in edges)
-    bk = banks(atlases)
+    atlases = tuple(
+        atlas(
+            edge,
+            R,
+            p,
+            q,
+            count,
+            K,
+            R0,
+            cbar,
+            None if profiles is None else (i, profiles[1], profiles[2]),
+        )
+        for i, edge in enumerate(edges)
+    )
+    bk = banks(atlases, profiles)
+    if profiles is not None:
+        coeffs, projection_error = mixed_project(edges, degrees, N, profiles[1], bk)
     near = _build_context(b, edges, bk, coeffs, m)
     rho = rat(rho)
     rex = (rho + 1 / rho) / 2
@@ -397,6 +515,14 @@ def certify(
                     * (-rat(F(2, 3)) * edge[1].log() - lq / 3 - bdat[4].conjugate() / 2).exp()
                     * D**8
                 )
+                if profiles is not None:
+                    mixed = profile_weight(
+                        edge,
+                        dat,
+                        i,
+                        tuple(a + g for a, g in zip(profiles[0], profiles[2], strict=True)),
+                        check,
+                    )
                 SS = S(z) * cz**p * mixed
                 va = gg[0] * ap.conjugate() * Ac + gp * ap.conjugate() * SS
                 vb = gg[1] * am.conjugate() * Ac + gm * am.conjugate() * SS
@@ -413,7 +539,12 @@ def certify(
                     (tot[0], m, ap),
                     check=check,
                 )
-                return panel.half * (kc * cp * cnum(z) * _weight(edge, dat, F(5, 6)) * T + L)
+                wc = (
+                    _weight(edge, dat, F(5, 6))
+                    if profiles is None
+                    else profile_weight(edge, dat, i, profiles[1], check)
+                )
+                return panel.half * (kc * cp * cnum(z) * wc * T + L)
 
             def cover(cx, cy, dx, dy, depth=0, i=i, j=j, value=value):
                 test = acb(arb(cx, dx.upper()), arb(cy, dy.upper()))

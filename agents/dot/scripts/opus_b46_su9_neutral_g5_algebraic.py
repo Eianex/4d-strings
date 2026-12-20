@@ -155,7 +155,58 @@ def _sheet_recipes(uses, n, odd):
     return tuple(recipes)
 
 
-def run(branch, ordinary, q, X, Fld, *, physical=False, odd=(1, 3), quiet=False, parity=True):
+def _coefficient_walsh(P, N, n, around, branch_bit, matelt, Fld):
+    """Fixed sign coefficients split into two opposite-bit blocks.
+
+    Each sign belongs to a single row or column of this determinant, so
+    multilinearity extracts it by selecting its bit in the corresponding
+    endpoint. The unnormalized Walsh table retains the factor 2**len(around).
+    """
+
+    def inversion(bits, first):
+        return sum(a != first and b == first for j, a in enumerate(bits) for b in bits[j + 1 :])
+
+    out = []
+    norm = Fld.c(2 ** len(around))
+    core = []
+    for i, ell in P:
+        row = []
+        for j, k in N:
+            # One selected factor at an ordinary–ordinary edge.
+            row.append(matelt(i, ell, j, k, int(i >= n), int(j >= n and i < n)))
+        core.append(row)
+    for bits in product((0, 1), repeat=len(around)):
+        o = dict(zip(around, bits, strict=True))
+        bp = tuple(int(branch_bit(i, k)) if i < n else o[i - n] for i, k in P)
+        bn = tuple(int(branch_bit(i, k)) if i < n else o[i - n] for i, k in N)
+        if sum(bp) + sum(bn) != len(P):
+            out.append(Fld.c(0))
+            continue
+        z = norm
+        for bit in (0, 1):
+            rows = [r for r, t in enumerate(bp) if t == bit]
+            cols = [j for j, t in enumerate(bn) if t != bit]
+            if rows:
+                z = Fld.mul(z, Fld.det([[core[r][j] for j in cols] for r in rows]))
+        if (inversion(bp, 0) + inversion(bn, 1)) % 2:
+            z = Fld.neg(z)
+        out.append(z)
+    return out
+
+
+def run(
+    branch,
+    ordinary,
+    q,
+    X,
+    Fld,
+    *,
+    physical=False,
+    odd=(1, 3),
+    quiet=False,
+    parity=True,
+    direct_walsh=False,
+):
     """Output each sheet placement, normalized by a reference placement."""
     add, mul, div, neg = Fld.add, Fld.mul, Fld.div, Fld.neg
     c = Fld.c
@@ -300,17 +351,25 @@ def run(branch, ordinary, q, X, Fld, *, physical=False, odd=(1, 3), quiet=False,
             )
 
         if physical and parity:
-            table = [
-                _walsh(
-                    [
-                        determinant(ch, tuple((n + i, x) for i, x in zip(around, ss, strict=True)))
-                        for ss in grid
-                    ],
-                    add,
-                    neg,
-                )
-                for ch, (around, grid) in enumerate(zip(uses, signgrids, strict=True))
-            ]
+            if direct_walsh:
+                table = [
+                    _coefficient_walsh(P, N, n, around, Abranch, matelt, Fld)
+                    for (P, N), around in zip(PQ, uses, strict=True)
+                ]
+            else:
+                table = [
+                    _walsh(
+                        [
+                            determinant(
+                                ch, tuple((n + i, x) for i, x in zip(around, ss, strict=True))
+                            )
+                            for ss in grid
+                        ],
+                        add,
+                        neg,
+                    )
+                    for ch, (around, grid) in enumerate(zip(uses, signgrids, strict=True))
+                ]
             factors = [(div(c(1), pT[i]), div(pT[i], curve[i])) for i in odd]
             for masks, bits in recipes:
                 z = prod0(v[j] for v, j in zip(table, masks, strict=True))

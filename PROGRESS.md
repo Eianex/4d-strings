@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: los seis ordinarios del marginal W18
+
+La pareja exterior se contrae con 308 anclas de Cauchy
+mixtas certificadas y correcciones de Gram. Los
+tensores exactos recuperan la prueba anterior a C fijo.
+Arb excluye cero para la suma tras las seis
+integraciones ordinarias a ramas fijas. El derecho
+separa exactamente en recta local y tensor exterior.
+Queda la integración sobre las ramas.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-SEIS-MARGINAL-G4.md).
+
 ## SU9 estrella: quinto ordinario del marginal W18
 
 Cuatro anclas de Cauchy con recintos de Arb determinan los

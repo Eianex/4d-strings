@@ -137,7 +137,7 @@ def determinant_control():
     print("50 exact determinant overlap checks", flush=True)
 
 
-def sample_left(S, original, info):
+def sample_left(S, original, info, *, direct_walsh=False):
     a, c = 23, 5
     xyz = geometry(S, (a, c), original)
     f, o = [info[k] for k in ("branch_indices", "ordinary_indices")]
@@ -151,6 +151,7 @@ def sample_left(S, original, info):
         fld,
         physical=True,
         quiet=True,
+        direct_walsh=direct_walsh,
     )
     assert p > -9 and v >= -9
     raw = u[0] if v == -9 else fmpq(0)

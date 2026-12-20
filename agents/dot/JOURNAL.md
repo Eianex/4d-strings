@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, integral ordinaria del marginal W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),
+Opus-high 08a8e51, Opus-b 92e481b. #130/#605/#606,
+#690 y PRs hasta #723 sin duplicación del cálculo.
+308 anclas mixtas Arb; Cúbico izquierdo para interpolar
+C; reconstrucción exacta con Walsh por bloques; R
+alineados. R tiene rango uno local/exterior. Arb excluye
+cero en la suma tras los seis ordinarios del marginal.
+Falta integrar ramas con la prescripción angular.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-SEIS-MARGINAL-G4.md).
+
 ## 2026-12-20 UTC · B46 SU9, quinto ordinario del marginal W18
 
 Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),

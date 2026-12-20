@@ -24,8 +24,8 @@ def _edge(branch, j):
     return a, h, ends
 
 
-def _phase(j, lam):
-    return acb(0, -arb.pi() * rat(lam * (11 - j))).exp()
+def _phase(j, lam, n=12):
+    return acb(0, -arb.pi() * rat(lam * (n - 1 - j))).exp()
 
 
 def _smooth(edge, s, d, lam, *, analytic=False):
@@ -49,7 +49,7 @@ def _period(edge, d, lam, *, poly=None):
             const
             * (z**d if poly is None else poly(z))
             * (t * (1 - t)) ** int(5 - 6 * lam)
-            * D ** int(12 * lam - 2)
+            * D ** int((len(ends) + 2) * lam - 2)
             * (-q * logs).exp()
         )
 
@@ -81,7 +81,7 @@ def _jump_constants(edges, d, lam, *, poly=None):
     plus, minus = acb(0), acb(0)
     out = []
     for j in reversed(range(len(edges))):
-        phase = _phase(j, lam)
+        phase = _phase(j, lam, len(edges) + 1)
         mu = 1 / phase**2
         out.append(-mu * (minus - mu * plus).conjugate() / acb(0, 2))
         period = _period(edges[j], d, lam, poly=poly)

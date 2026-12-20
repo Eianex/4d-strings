@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, forma móvil de la terna W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),
+Opus-high 08a8e51, Opus-b 92e481b. #130/#605/#606,
+#690 y PRs hasta #723 sin duplicación del cálculo.
+Un perfil derecho, 21×7776 hojas, fase de nodo
+verificada. Forma izquierda exacta t⁻³ y (t−1)t⁻³
+por seis cuaternas anidadas. Grams complejos Arb
+con control beta equilátero. Integral absoluta de
+forma aislada, no valor W18 de ramas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CANAL-DERECHO-TERNA.md).
+
 ## 2026-12-20 UTC · B46 SU9, integral ordinaria del marginal W18
 
 Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),

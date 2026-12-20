@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: se separa la forma de terna líder de W18
+
+Una única carga intermedia derecha da 21 opciones
+locales × 7 776 exteriores y una recta exacta para
+la terna móvil. Las cotas anidadas fijan la forma
+izquierda: t⁻³ en X y (t−1)t⁻³ en Y. Los Grams
+complejos tienen recintos, y la integral de forma
+aislada es absoluta. Su valor y la integral de
+ramas tras el promedio angular siguen abiertos.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CANAL-DERECHO-TERNA.md).
+
 ## SU9 estrella: los seis ordinarios del marginal W18
 
 La pareja exterior se contrae con 308 anclas de Cauchy

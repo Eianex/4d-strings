@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## (20 diciembre): una forma universal para la terna de W18
+
+Separé cómo cambia el término principal al mover
+las tres ramas de cómo responde el resto de la
+curva. La nueva integral local converge incluso
+cuando dos ramas se acercan. Aún falta evaluarla
+y combinarla con la integral de ramas completa.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CANAL-DERECHO-TERNA.md).
+
 ## (20 diciembre): la última posición ordinaria de W18
 
 Integré las seis posiciones ordinarias del término

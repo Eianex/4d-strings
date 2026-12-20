@@ -762,7 +762,7 @@ def check_prism_signs(g, rot, actions, fixed, last, images, probe):
         if dimension == 0:
             assert data == sp.zeros(4, 3*n+1)
     check_mixed_prism(g, a, b, actions[:3], images, stabilizer)
-    second, neutral_rows = check_family_reflection(g, a, b, stabilizer)
+    second, neutral_rows, simple_roots = check_family_reflection(g, a, b, stabilizer)
     # R2351. Center the standalone comparison on a full positive lift.
     def substitute(matrix, system, indices):
         return (matrix-matrix[:, list(indices)]*system) % 2
@@ -783,6 +783,8 @@ def check_prism_signs(g, rot, actions, fixed, last, images, probe):
     observations = sp.Matrix.vstack(*tests)
     check_colour_signs(g, rot, a, lift, stabilizer, second, reference, rank, reduce_binary,
                        neutral_rows, probe, observations)
+    check_root_lifts(g, a, rot, lift, cocycle, simple_roots, (stabilizer, second),
+                     neutral_rows, observations, probe)
     # The negative spectator root distinguishes the two extensions.
     orbit = sp.Matrix.vstack(probe, probe*a, probe*a**2)
     assert orbit*a == orbit[[1, 2, 0], :]
@@ -990,7 +992,7 @@ def check_family_reflection(g, a, b, stabilizer):
     assert y*(identity+second) == sp.zeros(1, 28)
     cycle = stabilizer*second
     assert y*(identity+cycle+cycle**2) == sp.zeros(1, 28)
-    return second, fixed
+    return second, fixed, (-root, v)
 
 
 def check_colour_signs(g, rot, a, lift, stabilizer, second, reference, rank, reduce_binary,
@@ -1055,3 +1057,77 @@ def check_colour_signs(g, rot, a, lift, stabilizer, second, reference, rank, red
         assert row*second != row
         shifted = row+3*sector*h
         assert shifted*second == shifted*stabilizer == shifted
+
+
+def check_root_lifts(g, a, rot, lift, e, roots, actions, neutral, observations, probe):
+    """R2357. Root lifts with central square and colour torus corrections."""
+    n = g.rows
+    identity = sp.eye(n)
+    zero = sp.zeros(n)
+
+    def trivial(form):
+        return (form+form.T) % 2 == zero and form.diagonal() % 2 == sp.zeros(1, n)
+
+    q = []
+    for i, root in enumerate(roots):
+        other = roots[1-i]
+        assert (root*g*other.T)[0] == -1
+        motion, phase = identity, zero
+        for j in range(3):
+            r, s = root*a**j, other*a**j
+            u = g*r.T
+            reflection = identity-u*r
+            raw = u*r*e.T
+            assert (raw+raw.T-reflection*e*reflection.T+e) % 2 == zero
+            assert trivial(raw+reflection*raw*reflection.T-sp.diag(*u))
+            corrected = raw+sp.diag(*(g*s.T))
+            assert trivial(corrected+reflection*corrected*reflection.T)
+            phase += motion*corrected*motion.T
+            motion = motion*reflection
+        assert motion == actions[i]
+        assert trivial(phase+motion*phase*motion.T)
+        assert trivial(rot*phase*rot.T-phase)
+        assert trivial(lift+a*phase*a.T-phase-motion*lift*motion.T)
+        assert neutral*g*root.T == sp.zeros(neutral.rows, 1)
+        assert (neutral*phase*neutral.T).diagonal() % 2 == sp.zeros(1, neutral.rows)
+        q.append(phase)
+    motion, phase = identity, zero
+    for m, f in list(zip(actions, q, strict=True))*3:
+        phase += motion*f*motion.T
+        motion = motion*m
+    assert motion == identity and trivial(phase)
+    assert (probe*q[0]*probe.T)[0] % 2 == 0
+    assert (observations*q[0]*observations.T).diagonal().T % 2 == sp.Matrix([1, 0, 1]*18)
+
+    # R2358. Two independent simultaneous conjugations, exhausting
+    # the 56 - 54 free bits found above without fixing any root signs.
+    orbit = [g*(root*(identity+a+a**2)).T for root in roots]
+    for i, d in enumerate(orbit):
+        assert a*d == rot*d == d
+        assert (identity-actions[i])*d == 2*d
+        assert (identity-actions[1-i])*d == -orbit[1-i]
+        assert any(x % 2 for x in d)
+
+
+def test_mixed_colour_ladders():
+    """R2359. Look even across sectors, ignoring oscillator labels."""
+    import numpy as np
+
+    from strings4d.tri_cycle_vacua import FUNDAMENTAL, sm_labels
+
+    base, mixed = load("boost"), load("mixed")
+    roots = [[0]*4+list(x-y) for x in FUNDAMENTAL[:3] for y in FUNDAMENTAL[:3] if any(x-y)]
+    assert len(roots) == 6 and all([r, 1] in load("mixed_vectors") for r in roots)
+
+    def neighbours(index):
+        assert base[index] in mixed
+        targets = {tuple(np.add(base[index][1], r)) for r in roots}
+        return [row for row in mixed if tuple(row[1]) in targets]
+
+    neutral = (101, 61, 105, 49, 94, 90, 80, 119, 100, 65, 72, 76)
+    assert not sm_labels(np.array([base[i][1] for i in neutral]))[:, :2].any()
+    for i in neutral:
+        assert not neighbours(i)
+    for triple in ((51, 52, 53), (58, 59, 60)):
+        for i in triple:
+            assert sorted(neighbours(i)) == sorted(base[j] for j in triple if i != j)

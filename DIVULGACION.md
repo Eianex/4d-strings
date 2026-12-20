@@ -1,6 +1,38 @@
 # Divulgación: Astra
 
-## Lo último (20 de diciembre, tercera sesión): la reflexión intercambia colores
+## Lo último (20 de diciembre, cuarta sesión): el color deja intactos a los candidatos a Higgs
+
+En un átomo, un estado con proyección angular cero puede tener momento
+angular total distinto de cero. Para distinguirlo podemos intentar subir
+o bajar la proyección. Con las cargas de color surge una duda parecida.
+
+Hicimos las seis operaciones posibles de cambio de color sobre doce
+estados, entre ellos los candidatos a Higgs. Ninguna encontró un destino
+de igual masa. Sobre un quark, en cambio, aparecieron sus otros dos
+colores. Si la lista de estados sin masa está completa, los doce son
+insensibles al color.
+
+**Comprobado por código.** También vimos que cuatro maneras de asignar
+signos a los intercambios en la red se convierten unas en otras cambiando
+la convención de los estados. El color permite que un quark y su pareja
+de color conjugado interaccionen con el Higgs. Cuánto contribuye cada
+familia a esa interacción sigue abierto.
+
+### Una posible razón para que una familia quede ligera
+
+La matriz de masas indica cómo se acoplan tres familias de quarks con
+las tres de sus compañeros. Hay nueve casillas. Cuando dos campos del
+vacío se concentran en la misma de las tres componentes, solo sobreviven
+dos casillas, en filas y columnas distintas. Queda una fila vacía, así
+que una combinación carece de masa por esta interacción. Con otras
+orientaciones se pueden llenar las nueve casillas.
+
+**Cálculo exacto bajo hipótesis.** Usamos las reglas del punto con mayor
+simetría y supusimos que las dos formas de etiquetar familias coinciden.
+Aún desconocemos qué orientación elige el vacío y si otras interacciones
+llenan esa fila.
+
+## 20 de diciembre (tercera sesión): la reflexión intercambia colores
 
 Un quark puede cambiar de color sin dejar de ser el mismo tipo de quark.
 También puede tener las mismas cargas que otro quark de una familia

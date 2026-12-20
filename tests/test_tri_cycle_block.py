@@ -79,3 +79,22 @@ def test_all_four_current_determinants():
                                        for i, k in enumerate(perm) for j in groups[k])
         assert total == vandermonde * determinant
     assert (len(values), min(values), max(values)) == (54, 180, 2736)
+
+
+def test_cyclic_channel_span():
+    """R2360. Conditional family support, with independent orbit coefficients."""
+    support = {legs for legs, _ in channels()}
+    reps = [legs for legs in support if legs[0] == 0]
+    assert len(reps) == 18
+    assert {tuple((x+i) % 3 for x in (q, u, c, h))+tuple(sorted(((v+i) % 3, (w+i) % 3)))
+            for q, u, c, h, v, w in reps for i in range(3)} == support
+    assert all((q+u+c-h-v-w) % 3 == 0 for q, u, c, h, v, w in support)
+    # Each cyclic character just rescales the three columns by nonzero phases.
+    source, higgs, vacuum = (1, 2, 3), (2, 3, 1), (3, 1, 2)
+    for offset in range(3):
+        rows = [[source[(c+i) % 3]*higgs[(h+i) % 3]*vacuum[(v+i) % 3]*vacuum[(w+i) % 3]
+                 for i in range(3)] for _, u, c, h, v, w in reps if u == offset]
+        assert sp.Matrix(rows).rank() == 3
+    # Alignment of C and both V's along one label, for arbitrary Higgs.
+    assert {(q, u, h) for q, u, c, h, v, w in support if c == v == w == 0} == {
+        (1, 2, 0), (2, 1, 0)}

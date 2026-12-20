@@ -16110,3 +16110,51 @@ depends_on = ["R2351", "R2355"]
 claim_issue = 735
 assumptions = ["Positive binary action on every common fixed lattice row, beyond the discrete relations", "Individual signs apply to integral representatives only, before sector shifts"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2357"
+title = "Sheet-root reflections with torus corrections realize neutral binary colour lifts"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2355", "R2356"]
+claim_issue = 737
+assumptions = ["Integral lattice with fixed cocycle and frames, separate affine correction"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2358"
+title = "The four neutral binary lift pairs form one orbit under simultaneous colour rephasing"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2356", "R2357"]
+claim_issue = 738
+assumptions = ["Binary equivalence only on untwisted lattice operators"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2359"
+title = "Twelve mixed rows have zero colour weights and no massless colour ladder neighbours"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2320", "R2354"]
+claim_issue = 739
+assumptions = ["Supplied mixed massless spectrum, singlet inference assumes completeness and unbroken colour currents"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_mixed_colour_ladders", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2360"
+title = "Enhanced cyclic support spans all family matrices generically but has rank at most two on a common component axis"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2314", "R2318"]
+claim_issue = 740
+assumptions = ["Enhanced momentum labels identified with clock and shift, trivial clock character", "Independent cyclic orbit coefficients for the span, one degree-seven operator only"]
+evidence = ["tests/test_tri_cycle_block.py::test_cyclic_channel_span", "notes/tri-cycle-period.md"]

@@ -1,5 +1,19 @@
 # Avances de Astra
 
+## 20 de diciembre de 2026 · Los cuatro convenios de signo son equivalentes
+
+**R2357–59, álgebra exacta y comprobación por código.** Construimos
+las reflexiones de las tres hojas con una corrección que cancela el
+signo del cuadrado. Dos cambios de base agotan las cuatro soluciones
+neutras. Independientemente, los doce estados estudiados carecen de
+vecinos por las seis raíces de color en el espectro sin masa. Con
+espectro completo son singletes. En el punto ampliado, **R2360**
+cruza R2314 y R2318 bajo identificación de bases. Las 18 órbitas permiten
+generar las nueve entradas en direcciones genéricas. Con C y V en un
+mismo eje solo quedan dos entradas. Falta determinar si el vacío admite
+ese eje y cómo se transporta el resultado al deformar el modelo.
+[Derivación](notes/tri-cycle-period.md#r2359--prueba-independiente-sobre-los-estados-sin-masa).
+
 ## 20 de diciembre de 2026 · La reflexión residual intercambia colores y conserva el par de familia
 
 **R2353–R2356, álgebra exacta.** Las seis permutaciones de color

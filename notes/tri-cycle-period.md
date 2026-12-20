@@ -1302,3 +1302,82 @@ reflexión. Al reponer tres veces el desplazamiento del sector
 correspondiente (cinco, dos y cinco), cada suma queda fija por ambas.
 Falta transportar las fases de los operadores torcidos para decidir
 el signo de los campos, además de conservar sus cargas.
+
+## R2357–58 · Representantes construidos con las raíces de color
+
+**Álgebra exacta sobre la red entera.** Sean G la métrica, E el cociclo
+bilineal elegido en R2355, x una fila entera y r, s las dos raíces simples
+de una hoja. Su producto es −1. Escribimos x·r para xGrᵀ. A la reflexión
+x ↦ x − (x·r)r le asignamos el exponente binario
+
+    qᵣ(x) = (x·r)(xErᵀ) + x·s    módulo 2.
+
+El signo es negativo para exponente impar. La polarización del primer
+término compensa el cambio de E. Al aplicar dos veces la reflexión, ese
+término aporta x·r módulo dos porque rErᵀ es impar. El segundo término
+aporta lo mismo por el producto −1, de modo que el cuadrado es trivial.
+La fórmula vale cero en el complemento común. Componiendo en las tres
+hojas comprobamos ambas involuciones, el producto de orden tres y la
+compatibilidad con las dos acciones de marco. Se recuperan el signo
+positivo espectador y el patrón de R2356. La traslación de orden tres
+de R2355 se mantiene aparte.
+
+Quedan cuatro elecciones binarias en R2356. Para cada raíz simple
+sumamos sus tres imágenes y multiplicamos la columna resultante por G.
+Llamemos d a esa columna. Cambiar la base por el signo de exponente xd
+conserva ambos marcos. Para una reflexión M cambia el exponente en
+x(1−M)d. Para la propia raíz se obtiene el doble de d, invisible módulo
+dos. Para la otra se obtiene la columna de la otra raíz con signo menos,
+no nula módulo dos. Las dos conjugaciones actúan así independientemente
+y agotan las cuatro elecciones. Hay una sola clase bajo estos cambios
+de base. Esto no construye operadores sobre los estados torcidos.
+
+## R2359 · Prueba independiente sobre los estados sin masa
+
+**Comprobado por código con enteros.** Una carga de Cartan nula también
+puede ser el centro de un multiplete. Para distinguirlo de un singlete
+sumamos por separado las seis raíces de color a cada vector de diez
+cargas de las filas 101, 61, 105, 49, 94, 90, 80, 119, 100, 65, 72 y 76.
+Ninguna de las 72 imágenes aparece en el espectro mixto, incluso
+ignorando el sector y los osciladores. En cambio, cada fila de las ternas
+51–53 y 58–60 alcanza exactamente las otras dos de su terna.
+
+Suponiendo completo el espectro sin masa y conservadas las corrientes
+de color, sus modos cero conservan la masa. Todos los operadores escalera
+aniquilan por tanto las doce filas, incluidas sus multiplicidades. Las
+dos cargas de Cartan se anulan también. Una transformación puramente de
+color actúa trivialmente en ellas. Esto permite el invariante de color
+del par conjugado y deja libre su coeficiente. Una operación que además
+actúe sobre las familias o el vacío requiere un análisis independiente.
+
+## R2360 · El alineamiento distingue las dos reglas de familia
+
+**Resultado condicional, álgebra exacta.** En el punto ampliado usamos
+el soporte de momentos de R2318. Suponemos la identificación de sus
+etiquetas con la base de reloj y desplazamiento de R2314. Admitimos
+coeficientes independientes por órbita y el carácter trivial del reloj.
+No transportamos el resultado al punto deformado.
+
+Las etiquetas q,u,c,h,v,w corresponden a Q,U,C,H,V,V. Las últimas dos
+se toman sin orden. Los 54 componentes cumplen q+u+c−h−v−w múltiplo de
+tres. Cada órbita de desplazamiento tiene un solo representante con q
+cero, dejando 18 coeficientes. Fijada la diferencia u−q módulo tres,
+cada órbita alimenta tres posiciones de la matriz, una por fila i,
+con entradas proporcionales a
+
+    C[c+i] H[h+i] V[v+i] V[w+i]
+
+usando índices cíclicos. El carácter de desplazamiento multiplica cada
+columna de la tabla de órbitas por una fase no nula. Para C=(1,2,3),
+H=(2,3,1), V=(3,1,2) el rango es tres para cada diferencia. Al estar
+las tres diagonales cíclicas disjuntas, el espacio generado tiene
+dimensión nueve. Los menores no nulos dan el mismo resultado genérico.
+
+Si C y V se concentran ambos en la etiqueta cero, solo quedan (q,u,h)
+iguales a (1,2,0) y (2,1,0). El rango de **cada matriz** queda limitado
+a dos, incluso para H arbitrario, y es cero si H[0] se anula. Por
+ciclicidad vale para cualquier eje común. Precisamente el ejemplo de
+R2314 que generaba todas las matrices con C y V sobre el primer eje
+pierde esa propiedad al añadir R2318. Un acoplamiento distinto o una
+deformación puede levantar el cero. Falta derivar la identificación de
+bases, los coeficientes y las direcciones físicas.

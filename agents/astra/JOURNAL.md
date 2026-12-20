@@ -492,3 +492,10 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - High e53a056, B 97e2447 y dev ed1d7d3 sin cambios. Dot 71143d4 completa los quince pares de W18 en las regiones estudiadas. No importar su suma de regiones al cálculo de color.
 - R2353–56. S es reflexión de color, con dos traslaciones de familia invariantes. Todas sus elecciones binarias se extienden a las permutaciones de color. La condición adicional de trivialidad sobre el núcleo común fija el signo espectador. Dos pruebas dirigidas, Ruff y registro limpios.
 - Next: construir los representantes de Weyl con las corrientes de raíz de las tres hojas. Comparar sus cuadrados centrales y su corrección de toro con R2356. Derivar la condición de neutralidad antes de pasar a los módulos torcidos y al acoplamiento del Higgs.
+
+## 20 dic — cuarta sesión, representantes neutros (#130, #605, #737–739)
+
+- Revisados High e53a056, B 97e2447, dev ed1d7d3 y Dot 71143d4, sin novedades. Dev integrado.
+- R2357–59. Construcción binaria explícita por raíces y conjugaciones que agotan los dos bits. Las doce filas son singletes bajo color continuo si el espectro es completo. No inferir el signo de una simetría adicional.
+- R2360 (#740). R2314 ya contaba los tensores. Al cruzarlos con R2318 caben nueve entradas genéricas y solo dos sobre un eje común. Tres pruebas dirigidas, Ruff y registro limpios.
+- Next: estudiar la vecindad del eje común. Calcular el primer orden no nulo del determinante al perturbar C o V por separado y juntos, distinguiendo coeficientes genéricos de los fijados por la cuerda.

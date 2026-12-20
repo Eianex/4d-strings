@@ -639,6 +639,7 @@ def check_prism_signs(g, rot, actions, fixed, last, images):
         assert e == forms[0][0]
         assert (q+q.T-a*e*a.T+e) % 2 == sp.zeros(n)
     actions = [*actions, rot]
+    cocycle = forms[0][0]
     forms = [q for _, q in forms]+[sp.zeros(n)]
 
     def word(indices):
@@ -718,3 +719,73 @@ def check_prism_signs(g, rot, actions, fixed, last, images):
     for i, pivot in enumerate(pivots):
         witness[pivot] = reduced[i, -1]
     assert (system[:, :-1]*witness+system[:, -1]) % 2 == sp.zeros(system.rows, 1)
+
+    # R2349. Compare the order-six action in the toral export with the
+    # order-three sheet rotation, keeping the shift as a separate phase.
+    from strings4d.tri_cycle_transport import binary_solution
+
+    raw = load("lattice")
+    a, b, h = (sp.Matrix(raw[k][1])/raw[k][0] for k in ("action", "fixed", "shift"))
+    assert a**6 == identity and a**3 != identity and a**2 != identity
+    assert a*rot == rot*a and a*g*a.T == g and b*a == b
+    assert h*a == h and all(t.is_Integer for t in 6*h)
+    assert (a**3*g).diagonal() % 2 == sp.zeros(1, n)
+    assert rank(b) == b.rows == n-(a-identity).rank()
+    polar = (a*cocycle*a.T-cocycle) % 2
+    seed = sp.Matrix(n, n, lambda i, j: polar[i, j] if i < j else 0)
+    correction = binary_solution(b, (b*seed*b.T).diagonal().T % 2)
+    seed += sp.diag(*correction)
+    lift = sum((rot**j*seed*(rot.T)**j for j in range(3)), sp.zeros(n)) % 2
+    assert (rot*lift*rot.T-lift) % 2 == sp.zeros(n)
+    assert (lift+lift.T-polar) % 2 == sp.zeros(n)
+    assert (b*lift*b.T).diagonal() % 2 == sp.zeros(1, b.rows)
+    sixth = sum((a**j*lift*(a.T)**j for j in range(6)), sp.zeros(n))
+    assert (sixth+sixth.T) % 2 == sp.zeros(n)
+    assert sixth.diagonal() % 2 == sp.zeros(1, n)
+    compatible = []
+    for i in range(3):
+        motion, phase, lin = word((i,))
+        assert motion*a == a*motion and h*motion == h
+        assert (motion-identity)*trace*(a-identity) == sp.zeros(n)
+        delta = phase+motion*lift*motion.T-lift-a*phase*a.T
+        assert (delta+delta.T) % 2 == sp.zeros(n)
+        compatible.append(((identity-a)*lin).row_join(delta.diagonal().T))
+    cases = [(rows, 68, 3), (rows+constraints, 70, 2), (rows+constraints+extra, 74, 0)]
+    for group, expected, dimension in cases:
+        equations, pivots = reduce_binary(sp.Matrix.vstack(*group, *compatible))
+        data = signs(images[0])
+        assert len(pivots) == expected and rank(data[:, :-1]) == dimension
+        assert (sp.ones(1, 4)*data) % 2 == sp.zeros(1, 3*n+1)
+        if dimension < 3:
+            assert data[3, :] == sp.zeros(1, 3*n+1)
+        if dimension == 0:
+            assert data == sp.zeros(4, 3*n+1)
+    check_mixed_prism(g, a, b, actions[:3], images, stabilizer)
+
+
+def check_mixed_prism(g, a, b, generators, images, stabilizer):
+    """R2350. The left plane of the R2309 boost, without any right rotation."""
+    from itertools import product
+
+    coords = sp.Matrix(load("coords"))/6
+    direction = sp.Matrix([[0, 0, 0, 0, 4, 9, 1, 3, -3, -3]])*b
+    first = direction*coords[:, :6]*E6_CARTAN*coords[:, :6].T*g.inv()
+    assert first*(sp.eye(28)+a+a**2) == direction
+    left = (first-first*a).col_join(first*a-first*a**2)
+    metric = left*g*left.T
+    assert metric == 38*sp.Matrix([[2, -1], [-1, 2]])
+    r, s, t = generators
+    motions = [(r*s)**i*r**j*t**k for i, j, k in product(range(3), range(2), range(2))]
+    assert len({tuple(m) for m in motions}) == 12
+    assert all(m*coords[:, 24:] == coords[:, 24:] for m in motions)
+    assert [m for m in motions if left*m == left] == [sp.eye(28), stabilizer]
+    projector = g*left.T*metric.inv()*left
+    assert [m for m in motions if left*m*projector == left*m] == [sp.eye(28), stabilizer]
+    # Compare norms of projections, not masses. Rotating a sheet preserves them.
+    for i, y in enumerate(images):
+        vertex, orientation = divmod(i, 3)
+        target = (0, 2, 1, 3, 5, 4)[vertex]
+        assert y*stabilizer == images[3*target+orientation]
+        pairing = y*g*left.T
+        overlap = (pairing*metric.inv()*pairing.T)[0]
+        assert 57*overlap == (32, 2, 2, 8, 22, 22)[vertex]**2

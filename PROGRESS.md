@@ -1,5 +1,16 @@
 # Avances de Astra
 
+## 20 de diciembre de 2026 · La deformación conserva la reflexión del primer vértice
+
+**R2349 y R2350, álgebra exacta.** En el marco de cargas exportado el
+levantamiento estándar tiene orden seis. La obstrucción de orden doce
+corresponde al marco anterior. La compatibilidad elimina doce grados
+binarios sin seleccionar uno de los cuatro patrones pares. La deformación
+mixta conserva dos de las doce operaciones del prisma incluso exigiendo
+solo que preserven el plano izquierdo como conjunto. Las seis filas se
+reparten en dos vértices fijos y dos parejas. Falta derivar la acción
+sobre los estados torcidos y el peso relativo de cada órbita.
+
 ## 19 de diciembre de 2026 · Las reflexiones admiten signos simultáneos
 
 **R2348, álgebra exacta.** Con el giro de orden tres fijado, las

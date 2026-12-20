@@ -98,3 +98,42 @@ def test_cyclic_channel_span():
     # Alignment of C and both V's along one label, for arbitrary Higgs.
     assert {(q, u, h) for q, u, c, h, v, w in support if c == v == w == 0} == {
         (1, 2, 0), (2, 1, 0)}
+
+
+def test_common_axis_determinant():
+    """R2361. Independent orbit coefficients, common clock basis as in R2360."""
+    x, y, z, t = sp.symbols("x y z t")
+    source, vacuum = (1, x, y), (1, z, t)
+    higgs = sp.symbols("h:3")
+    matrix = sp.zeros(3)
+    for j, ((q, u, c, h, v, w), _) in enumerate(channels()):
+        if q:
+            continue
+        # A nontrivial shift character multiplies each row i by omega**(b*i).
+        # Their product is one, so this determinant works for all three.
+        for i in range(3):
+            matrix[i, (u+i) % 3] += (sp.Symbol(f"a{j}")*source[(c+i) % 3]*higgs[(h+i) % 3]
+                                     *vacuum[(v+i) % 3]*vacuum[(w+i) % 3])
+    for missing, pair in [({x: 0, z: 0}, [0, 2]), ({y: 0, t: 0}, [0, 1])]:
+        assert matrix.subs(missing).extract(pair, pair) == sp.zeros(2)
+    # Exact witness for the four possible quadratic terms and their independence.
+    values = {a: int(a.name[1:])+1 for a in matrix.free_symbols if a.name.startswith("a")}
+    values.update(zip(higgs, (1, 2, 3), strict=True))
+    example = matrix.subs(values)
+    origin = dict.fromkeys((x, y, z, t), 0)
+    assert example.subs(origin).rank() == 2
+    det = example.det().expand()
+    cross = sp.Matrix([det.coeff(a).coeff(b).subs(origin)
+                       for a in (x, z) for b in (y, t)]).reshape(2, 2)
+    assert all(cross) and cross.det() != 0
+
+    # Aligned Higgs: source deviations cost two powers, vacuum deviations one.
+    aligned = matrix.subs(dict(zip(higgs, (1, 0, 0), strict=True)))
+    def cost(entry):
+        return min(2*(i+j)+k+d for i, j, k, d in sp.Poly(entry, x, y, z, t).monoms())
+
+    assert min(sum(cost(aligned[i, j]) for i, j in enumerate(p))
+               for p in permutations(range(3))) == 4
+    aligned_det = sp.Poly(aligned.subs(values).det(), x, y, z, t)
+    leading = {m for m, _ in aligned_det.terms() if 2*sum(m[:2])+sum(m[2:]) == 4}
+    assert leading == {(1, 1, 0, 0), (1, 0, 0, 2), (0, 1, 2, 0), (0, 0, 2, 2)}

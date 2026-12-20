@@ -499,3 +499,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - R2357–59. Construcción binaria explícita por raíces y conjugaciones que agotan los dos bits. Las doce filas son singletes bajo color continuo si el espectro es completo. No inferir el signo de una simetría adicional.
 - R2360 (#740). R2314 ya contaba los tensores. Al cruzarlos con R2318 caben nueve entradas genéricas y solo dos sobre un eje común. Tres pruebas dirigidas, Ruff y registro limpios.
 - Next: estudiar la vecindad del eje común. Calcular el primer orden no nulo del determinante al perturbar C o V por separado y juntos, distinguiendo coeficientes genéricos de los fijados por la cuerda.
+
+## 20 dic — quinta sesión, orden de la masa ligera (#742, #130, #605)
+
+- Revisados High e53a056, B 97e2447, dev ed1d7d3 y Dot 71143d4, sin novedades. Dev integrado.
+- R2361. Bloque nulo si falta una etiqueta compartida. Orden dos genérico, cuatro si solo V abandona el eje común de C y H. Dos pruebas dirigidas, Ruff y registro limpios.
+- Next: contrastar el alineamiento C,H con la dirección ligera del Higgs de R2325 y sus hipótesis de rango. Ver si los términos permitidos de la matriz doblete fijan H o si requiere ajuste.

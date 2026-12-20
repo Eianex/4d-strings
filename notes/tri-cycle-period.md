@@ -1381,3 +1381,36 @@ R2314 que generaba todas las matrices con C y V sobre el primer eje
 pierde esa propiedad al añadir R2318. Un acoplamiento distinto o una
 deformación puede levantar el cero. Falta derivar la identificación de
 bases, los coeficientes y las direcciones físicas.
+
+## R2361 · Cómo se levanta el cero en el punto ampliado
+
+**Simbólico bajo las hipótesis de R2360.** Normalizamos los dos campos
+a C=(1,x,y), V=(1,z,t). Los cuatro parámetros son desviaciones complejas.
+El carácter de desplazamiento da a las tres filas fases cuyo producto es
+uno. Cada conclusión sobre el determinante vale para los tres caracteres.
+
+Si x=z=0, el bloque de filas y columnas 0 y 2 es nulo. Si y=t=0, lo
+mismo ocurre con 0 y 1. Dos filas solo pueden ocupar una columna.
+Esto vale con H arbitrario y a cualquier amplitud de esas desviaciones
+dentro del operador estudiado. Por tanto cada monomio del determinante
+necesita un factor de (x,z) y otro de (y,t). No hay término lineal.
+
+El término cuadrático es bilineal entre esos dos pares. En el orden
+indicado, con H=(1,2,3) y coeficientes iguales al ordinal de cada
+representante en la enumeración de canales empezando por uno, su matriz
+tiene filas (4350,11700) y (6504,23058). Su determinante no nulo prueba
+que la forma es genéricamente no degenerada. No excluye direcciones
+de cancelación. Los números son un testigo algebraico sin unidades.
+
+Con H=(1,0,0), asignamos peso dos a x,y y uno a z,t. Sumando el coste
+mínimo de las entradas de cada permutación en el determinante, el mínimo
+global es cuatro. El mismo testigo de coeficientes da términos no nulos
+xy, xt², yz² y z²t². Así, con C fijo sobre el eje, al variar solo V la
+primera contribución genérica es de cuarto orden. Al variar solo C con
+V fijo es de segundo orden.
+
+Si en el origen hay dos valores singulares no nulos, el tercero es el
+módulo del determinante dividido por el producto de los otros dos. Por
+continuidad, hereda el orden indicado con normalización regular. No es
+una predicción para las masas físicas. Otros operadores, las direcciones
+del vacío o una correlación de coeficientes pueden cambiarlo.

@@ -6,6 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: cuatro ordinarios integrados en la forma equilátera
+
+En C+C+A+A los espacios quirales son 12×8. La derecha tiene un
+perfil único (30×3240). En toda forma, el polo doble se cancela
+cíclicamente; en la equilátera tampoco sobreviven los polos simples,
+y la integral ordinaria no se anula en dos exteriores testigo.
+La proyección par móvil se reduce a una norma positiva y a un único
+momento de Cauchy, que admite una representación por primitivas
+elípticas. Los dos testigos tienen el mismo peso relativo 1/6:
+no se excluye aún cancelación al integrar toda la forma.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CUATRO-ORDINARIOS.md).
+
 ## SU9 estrella: integración interna de los quince pares
 
 Los cinco C+C restantes no se anulan al integrar ambos ordinarios

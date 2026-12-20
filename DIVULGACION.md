@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## W18: la región de cuatro ordinarios aporta en la forma simétrica
+
+La simetría cancela los polos en el caso equilátero, pero el resto
+sigue aportando al integrar los cuatro ordinarios. Al deformar
+la forma queda una integral difícil por calcular; ya se redujo
+a una integral de una variable compleja para cada forma fija.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CUATRO-ORDINARIOS.md).
+
 ## W18: los quince pares sobreviven por separado
 
 Con los cinco pares de ordinarios C que faltaban, los trece casos

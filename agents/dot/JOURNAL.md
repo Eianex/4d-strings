@@ -1,5 +1,25 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, C+C+A+A en forma equilátera
+
+Main d21cc47, dev ed1d7d3, dot 71143d4, Astra b54c15b,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690; Astra R2357–61 (#741/#743) estudia el eje
+de familia y el levantamiento del cero, sin duplicar la línea local.
+Pin físico 8a7f6b8. Espacios de grado 7/5 y dimensión 12/8;
+derecha una firma, 30×3240, polinomio cíclico simétrico en C.
+El promedio cíclico mata el doble Cauchy. Tras simetrizar las
+parejas, a izquierda la parte par regular se reduce a (2p/9)R_e
+por Stokes. La parte de polos simples es un solo momento de
+forma con coeficiente q. En los dos exteriores q/p=1/6 exacto;
+no se puede usar un determinante entre testigos. Los momentos
+circulares proyectados existen en la forma móvil. En la forma
+equilátera, los polos simples también se anulan por orden tres;
+los coeficientes sin polos dan residuos (237,168) y (799,168),
+shell derecho 429/665, no anulación en ambos. El momento Cauchy
+pendiente se separa por una EDO de F_A en primitivas elípticas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CUATRO-ORDINARIOS.md).
+
 ## 2026-12-20 UTC · B46 SU9, los quince pares y diámetro conjunto
 
 Main d21cc47, dev ed1d7d3, dot a1d5430, Astra 569039c,

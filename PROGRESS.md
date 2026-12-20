@@ -6,6 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: de la integral CCAA de área al contorno
+
+Primitivas ancladas en cada rama permiten aplicar Stokes
+sin empalmar hojas. Sólo quedan bordes de Voronoi, arcos
+y el exterior circular. La cuadratura de Gauss de orden 11
+certifica 0,115 < j/i < 0,124 en t=1/3+i/4.
+[Prueba y controles](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-STOKES.md).
+
 ## SU9 estrella: una caja interior CCAA de signo certificado
 
 Alrededor de t=1/3+i/4, con semiancho 0,0007, se integra

@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-20 22 UTC · B46 SU9, Stokes en celdas CCAA
+
+Main d21cc47, dev ed1d7d3, dot a123456, Astra 7d21750,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y #774 sin cambio relevante.
+Pin físico 8a7f6b8. Se deriva la primitiva sin corte local;
+las ramas y el infinito están controlados. Cuatro testigos
+concuerdan con los momentos directos a 3e−12, y hay un
+control menos fino cerca del borde. Stokes con Gauss Arb
+encierra j/i en [0,115,0,124] en el testigo interior.
+272 puntos exploratorios dan j>0, no prueba global.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-STOKES.md).
+
 ## 2026-12-20 21 UTC · B46 SU9, caja CCAA estrictamente positiva
 
 Main d21cc47, dev ed1d7d3, dot 4801879, Astra 7d21750,

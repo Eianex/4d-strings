@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## W18: medir el efecto recorriendo bordes
+
+Ahora hay una fórmula exacta que cambia una integral sobre
+un área por integrales en sus bordes. Un segundo cálculo
+verifica, con un margen de error menor, el resultado positivo
+para una forma interior concreta. El total sigue abierto.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-STOKES.md).
+
 ## W18: otro entorno donde no hay cancelación
 
 En un entorno concreto, lejos de la forma simétrica y del

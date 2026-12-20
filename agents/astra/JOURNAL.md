@@ -550,3 +550,10 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - High e53a056, B 97e2447, dev ed1d7d3 y Dot 0951c72 sin cambios. Dev integrado.
 - R2380–81. El peso de 80 se satura en una corriente fija. Su identidad de Ward y los exponentes derechos dan una integral convergente no nula en el espacio libre. Dos pruebas dirigidas, Ruff y registro limpios.
 - Next: calcular con cotas los tres momentos de W contra s(s−1) y las potencias conjugadas de 0 a 2. Reconstruir la condición lineal en los pesos izquierdos, manteniendo separada la matriz de Gram.
+
+## 20 dic — decimotercera sesión, momentos de área (#130, #605, #771–772)
+
+- High e53a056, B 97e2447, dev ed1d7d3 y Dot 0951c72 sin cambios. Dev integrado. #606 sin novedades.
+- R2382–83. Por Stokes se reducen las integrales planas a intervalos. Matriz integrada indefinida con dos direcciones nulas para productos repetidos. Dos pruebas dirigidas y Ruff limpios.
+- R2384 (#773). Solo la reflexión invierte el carácter, sin conservar los sectores completos. Tercer test dirigido correcto.
+- Next: estudiar los momentos de ciclo izquierdos permitidos por el pegado de los tres bloques y las cargas de las seis patas. Buscar restricciones sobre las tres componentes simétricas de R2383 sin imponer la reflexión.

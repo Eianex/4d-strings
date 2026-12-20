@@ -518,3 +518,70 @@ def test_seventh_integral_functional():
     assert min(2*powers) > -2 and sum(2*powers)+4 == -4
     z = sp.Symbol("z")
     assert prod((z-j)**int(k) for j, k in enumerate(left-powers)) == z*(z-1)
+
+
+def test_integrated_seventh_matrix():
+    """R2382–83. Plane moments and the fixed six-mark matrix in the eta basis."""
+    from strings4d.tri_cycle_periods import area_gram, period_projection
+
+    iv, projection = period_projection()
+    gram = area_gram(iv, (2, 2, 2, 4, 4, 4), 1)
+    plane = area_gram(iv, (5, 5, 2, 4, 4, 4), 2)
+    for matrix in (gram, plane):
+        for i, j in combinations(range(matrix.rows), 2):
+            assert 0 in matrix[i, j]-matrix[j, i]
+    moments = plane[2, :]-plane[1, :]
+    for i, lower in enumerate((2139609278093135, 7980353348158311, 30493062140720802)):
+        assert lower < 10**15*moments[0, i] < lower+1
+    positions = tuple(map(sp.Integer, range(7, 11)))
+    change = sp.eye(5)[1:, :]
+    change[:, 0] = sp.Matrix([-1, -1, 1, 1])
+    basis = sp.diag(1, 1, -2, -1)*change
+    m0, m1, m2 = (moments[0, i] for i in range(3))
+    weights = ((m2-5*m1-6*m0)/8, (-m2+4*m1+12*m0)/7, (m2+3*m1+2*m0)/56)
+    integrated = iv.matrix(4)
+    for mark, weight in zip((-2, -1, 6), weights, strict=True):
+        rational = basis*axial_reduction(positions, mark)[1]*basis.T/12
+        integrated += iv.matrix([[iv.mpf(int(c.p))/int(c.q) for c in row]
+                                 for row in rational.tolist()])*weight
+    pairing = gram*projection
+    result = pairing*integrated*pairing.T
+    assert 0 in result[0, 1]-result[1, 0]
+    a, b, c = result[0, 0], result[0, 1], result[1, 1]
+    for entry, lower in zip((a, b, c), (-145090215, -662992584, -2452025181), strict=True):
+        assert lower < 1000*entry < lower+1
+    assert -83794305173 < a*c-b**2 < -83794305172
+
+    # A repeated left mode (z-r) eta_0 has exactly two null directions.
+    def repeated(r):
+        return a*r**2-2*b*r+c
+
+    for j in (2574399, 6564640):
+        assert repeated(iv.mpf(j)/10**6)*repeated(iv.mpf(j+1)/10**6) < 0
+
+
+def test_six_mark_reflection():
+    """R2384. Projective base stabilizer and Gram matrix of the opposite character."""
+    from mpmath.ctx_iv import MPIntervalContext
+
+    from strings4d.tri_cycle_periods import area_gram
+
+    marks = tuple(range(6))
+    actions = set()
+    for images in permutations(marks, 3):
+        equations = sp.Matrix([[i, 1, -i*j, -j] for i, j in enumerate(images)])
+        a, b, c, d = equations.nullspace()[0]
+        if all(c*i+d != 0 for i in marks):
+            action = tuple((a*i+b)/(c*i+d) for i in marks)
+            if set(action) == set(marks):
+                actions.add(action)
+    assert actions == {marks, marks[::-1]}
+    sectors = [load("boost")[j][0] for j in LEGS[:6]]
+    assert all((i+j) % 3 == 0 for i, j in zip(sectors, sectors[::-1], strict=True))
+    assert sorted(sectors) != sorted((-i) % 6 for i in sectors)
+    iv = MPIntervalContext()
+    iv.dps = 44
+    change = iv.matrix([[1, 0], [5, -1]])
+    gram = area_gram(iv, (2, 2, 2, 4, 4, 4), 1)
+    dual = area_gram(iv, (4, 4, 4, 2, 2, 2), 1)
+    assert all(0 in entry for entry in dual-change*gram*change.T)

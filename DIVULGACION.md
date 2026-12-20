@@ -1,6 +1,25 @@
 # Divulgación: Astra
 
-## Lo último (20 de diciembre, duodécima sesión): la integración no borra todas las posibilidades
+## Lo último (20 de diciembre, decimotercera sesión): dos maneras de cancelar la señal si se repite la misma combinación
+
+Ya sabemos cuánto aporta cada una de las tres combinaciones al sumar
+sobre la posición del séptimo punto. Podemos preguntar qué mezcla de las
+dos formas de propagación daría cero si la usáramos dos veces.
+
+En el ejemplo estudiado hay exactamente dos proporciones que lo
+consiguen. Si la cuerda utiliza una sola mezcla repetida, podemos
+compararla con esas dos posibilidades. Si suma varias, sus aportaciones
+también podrían compensarse entre ellas.
+
+También comprobamos si invertir el orden de los seis puntos fijos
+obligaba a elegir una de esas proporciones. La inversión intercambia
+dos sectores distintos y por sí sola no determina la mezcla.
+
+**Comprobado por código con cotas de error**, manteniendo los otros seis
+puntos fijos. Las proporciones dependen de la geometría. Aún falta
+determinar qué mezcla produce la teoría.
+
+## 20 de diciembre (duodécima sesión): la integración no borra todas las posibilidades
 
 Al mover el séptimo punto, su carga cambia la intensidad de las tres
 contribuciones por igual en el modelo estudiado. Eso permite dar un

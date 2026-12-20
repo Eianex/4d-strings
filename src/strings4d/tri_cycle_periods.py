@@ -22,7 +22,7 @@ def representatives():
         yield sp.Poly(sp.cancel(A*row), X)
 
 
-def half_moments(iv, endpoint, direction, powers, degree, cutoff=132):
+def half_moments(iv, endpoint, direction, powers, degree, cutoff=132, order=3):
     """Integrate powers of the half-interval coordinate against the positive weight."""
     # The analytic factor f is normalized to f(0)=1 and D f'=N f.
     d, n, denom = sp.S.One, sp.S.Zero, 1
@@ -32,23 +32,23 @@ def half_moments(iv, endpoint, direction, powers, degree, cutoff=132):
         denom *= abs(endpoint-i)**power
         slope = sp.Rational(direction, 2*(endpoint-i))
         factor = 1+slope*X
-        n = sp.expand(n*factor-d*slope*power/3)
+        n = sp.expand(n*factor-d*slope*power/order)
         d = sp.expand(d*factor)
     d, n = [sp.Poly(p, X) for p in (d, n)]
     coeff = [sp.S.One]
     for k in range(cutoff):
         coeff.append(sum((n.nth(j)-(k-j)*d.nth(j+1))*coeff[k-j]
                          for j in range(min(k+1, 5)))/(k+1))
-    # Bound the positive cube root using an integer floor, no floating powers.
+    # Bound the positive root using an integer floor, no floating powers.
     scale = 10**32
     a = powers[endpoint]
-    root = int(sp.integer_nthroot((2**a*scale**3)//denom, 3)[0])
+    root = int(sp.integer_nthroot((2**a*scale**order)//denom, order)[0])
     prefactor = iv.mpf([root, root+1])/(2*scale)
     # On |v|=3/2 each of five factors is bounded by 4.
-    tail = 9*4**5*(iv.mpf(2)/3)**(cutoff+1)
+    tail = 3*order*4**5*(iv.mpf(2)/3)**(cutoff+1)
     result = []
     for j in range(degree+1):
-        value = sum(3*c/(3*(k+j+1)-a) for k, c in enumerate(coeff))
+        value = sum(order*c/(order*(k+j+1)-a) for k, c in enumerate(coeff))
         result.append(prefactor*(iv.mpf(int(value.p))/int(value.q)+iv.mpf([-1, 1])*tail))
     return result
 
@@ -95,3 +95,30 @@ def period_projection():
     for j in range(4):
         assert rows[4][4+j] in sum(rows[4][k]*solution[k, j] for k in range(4))
     return iv, solution[:2, :]
+
+
+def area_gram(iv, powers, degree):
+    """Plane integrals for monomials with weight prod |z-i|^(-powers[i]/3)."""
+    if len(powers) != 6 or not all(0 < a < 6 for a in powers) or not 0 <= degree <= 2:
+        raise ValueError("Expected six integrable exponents and degree zero through two")
+    if sum(powers) % 6 or sum(powers)//6 < degree+2:
+        raise ValueError("This formula requires integral decay at least quadratic")
+    periods = []
+    for i in range(5):
+        row = iv.matrix(degree+1, 1)
+        for endpoint, direction in ((i, 1), (i+1, -1)):
+            moments = half_moments(iv, endpoint, direction, powers, degree, order=6)
+            for k in range(degree+1):
+                for j in range(k+1):
+                    row[k] += (int(sp.binomial(k, j))*endpoint**(k-j)*direction**j
+                               *moments[j]/2**j)
+        periods.append(row)
+    half = iv.mpf(1)/2
+    third = iv.sqrt(3)/2
+    sine = (0, half, third, 1, third, half, 0, -half, -third, -1, -third, -half)
+    result = iv.matrix(degree+1)
+    for i, j in combinations(range(5), 2):
+        result += periods[i]*periods[j].T*sine[sum(powers[i+1:j+1]) % 12]
+    for i in range(degree+1):
+        assert 0 in sum(row[i]*sine[sum(powers[k+1:]) % 12] for k, row in enumerate(periods))
+    return result

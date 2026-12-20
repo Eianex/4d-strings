@@ -16410,3 +16410,39 @@ depends_on = ["R2376", "R2379", "R2380"]
 claim_issue = 769
 assumptions = ["Fixed six-mark witness, free symmetric weights, round excision and no additional contact terms"]
 evidence = ["tests/test_tri_cycle_block.py::test_seventh_integral_functional", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2382"
+title = "Three seventh-mark moments enclosed by real interval periods"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2378", "R2381"]
+claim_issue = 771
+assumptions = ["Six real marks at 0 through 5, flat area, rational series to degree 132 and 44-digit intervals"]
+evidence = ["tests/test_tri_cycle_block.py::test_integrated_seventh_matrix", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2383"
+title = "The integrated axial two-mode form is indefinite with two real repeated-mode null directions"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2379", "R2382"]
+claim_issue = 772
+assumptions = ["Regular cover with round excision, free symmetric coefficients, fixed external geometry and suppressed common factors"]
+evidence = ["tests/test_tri_cycle_block.py::test_integrated_seventh_matrix", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2384"
+title = "The only nonidentity projective symmetry of the six marks exchanges the two cover characters"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2374", "R2382"]
+claim_issue = 773
+assumptions = ["Six marks zero through five, holomorphic base maps only, opposite Gram check by intervals"]
+evidence = ["tests/test_tri_cycle_block.py::test_six_mark_reflection", "notes/tri-cycle-higgs.md"]

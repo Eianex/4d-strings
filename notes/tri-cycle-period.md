@@ -1200,3 +1200,105 @@ incorrectamente. Las filas de pesos iniciales (1,0) dejan por ello
 de ser corrientes puramente izquierdas para t distinto de cero. Esto
 no da la masa de una familia ni determina una amplitud de sectores
 torcidos.
+
+## R2353 · La reflexión conserva un par de traslaciones de familia
+
+**Simbólico sobre la red de R2313.** Sean A el giro exportado y S la
+reflexión de R2350. Tomamos las doce filas de caracteres de R2313 y
+multiplicamos a la derecha por $(1+S)(1+A^3)$. Las nuevas filas son
+fijas por S y por el cubo de A. Módulo tres tienen rango once. Junto
+con las diez filas de la red fija alcanzan rango doce. Elegimos dos
+cuyo emparejamiento en el sector dos vale uno. Sigue siendo no degenerado
+en los sectores uno, cuatro y cinco.
+
+**Interpretación condicionada.** En una carga fija con tres copias,
+supongamos que los operadores de traslación actúan como en R2313 y que
+la reflexión se realiza en el sector torcido, con cuadrado escalar.
+Si los operadores se conservan salvo fases, cada fase tiene cubo uno
+porque el cubo de la traslación es escalar. También tiene cuadrado uno
+por la reflexión. Por tanto ambas son uno. Una matriz que conmuta con
+el reloj es diagonal y, al conmutar con el desplazamiento cíclico,
+sus tres entradas son iguales. Esta reflexión no selecciona una copia
+en ese espacio. El argumento requiere preservar la carga, y no determina
+la fase común. Tampoco convierte en simetría todo filtro de R2345.
+
+## R2354 · El intercambio que queda es un cambio de color
+
+**Álgebra exacta sobre las diez cargas.** La reflexión intercambia las
+dos últimas coordenadas sin modificar las otras ocho. Es precisamente
+la reflexión en la diferencia entre el segundo y el tercer peso de
+color de R2320. La raíz tiene longitud cuadrada dos tercios y aparece
+en la tabla de vectores sin masa. Reconstruir las tres reflexiones de
+hoja con la tercera raíz simple del primer bloque reproduce la matriz
+entera de 28 dimensiones de R2350.
+
+Las filas 101, 61, 105 y 49 quedan fijas, al igual que los singletes
+del soporte de R2324 y los dobletes 94, 119 y 100. En cambio, en el
+operador de siete campos de R2313 los pares de pesos (51,60) y (52,59)
+se intercambian y (53,58) queda fijo. Cada par, con 105, 94, 90 dos
+veces y 80, suma cero en las diez cargas. Una segunda reflexión de
+color, ajena al prisma residual, completa las seis permutaciones de
+los colores y conecta esos tres pares. Todas conservan la deformación
+mixta. No se han encontrado tres familias nuevas por este recuento.
+
+El núcleo entero común de las dos reflexiones se calcula por Smith.
+Dentro de él resolvemos la invariancia por A módulo tres. Las diez
+filas obtenidas alcanzan rango doce al añadir las direcciones fijas
+de A. Su emparejamiento del sector dos sigue teniendo rango dos.
+Así se puede escoger el mismo par de traslaciones para los tres colores.
+
+## R2355 · La extensión a color no decide el signo espectador
+
+**Simbólico sobre los operadores de red antes de imponer los sectores
+torcidos.** La segunda reflexión B mantiene la parte lineal A pero
+no el desplazamiento h. Sea v la raíz de la primera hoja usada en B.
+El producto de h con v vale menos un tercio. Sobre el toro de fases,
+completamos B mediante una traslación $y=-v(A+2A^2)/3$. Con filas y
+acción por la derecha se verifica
+
+$$
+y(1-A)+hB-h=v,\qquad y(1+B)=0,\qquad
+y(1+SB+(SB)^2)=0.
+$$
+
+La primera diferencia es integral y por tanto invisible en las fases
+de filas enteras. Las otras dos identidades preservan el cuadrado y
+la relación de las dos reflexiones. Este ajuste es de orden divisor
+de tres. No se presupone que una fila integral actúe trivialmente en
+un módulo torcido.
+
+Por separado resolvemos los signos de ambas reflexiones, manteniendo
+el cociclo, el giro de hojas y el levantamiento de A de R2349.
+Los dos cuadrados, las conmutaciones y el cubo del producto dan rango
+46 en 56 incógnitas binarias. Las soluciones proyectan con rango nueve
+sobre la primera reflexión y cumplen sus ecuaciones intrínsecas de
+R2351. Como ese espacio tiene dimensión nueve, todas las posibilidades
+se extienden, incluidas las dos elecciones sobre la raíz espectadora.
+Esto prueba compatibilidad con las relaciones discretas, sin imponer
+todavía el representante de color generado por las corrientes continuas.
+
+## R2356 · Una condición adicional distingue el signo espectador
+
+**Simbólico bajo una condición explícita.** Exigimos a los dos
+generadores de color que actúen con signo positivo sobre las filas
+enteras ortogonales a todas sus raíces de hoja. Esta condición modela
+una acción puramente de color en esos estados. No se deduce solo de
+las relaciones discretas de R2355.
+
+El núcleo común tiene rango 22. En él las polarizaciones de los signos
+se anulan, así que basta imponer la condición en una base entera. La
+corrección afín de R2355 también es ortogonal al núcleo. El rango del
+sistema binario sube de 46 a 54. Quedan dos parámetros, uno visible
+en la primera reflexión. La raíz espectadora está en el núcleo común.
+Su signo necesariamente positivo permite extender la primera reflexión
+al prisma en el sentido de R2351.
+
+En las 18 ternas elegidas los exponentes de la primera reflexión son
+siempre (1,0,1), con producto positivo. Esta afirmación se refiere a
+filas enteras. Hay una comprobación decisiva de por qué no se deben
+leer esos signos directamente en el Higgs. Las sumas de imágenes por
+las tres hojas de cada una de esas filas cambian bajo la segunda
+reflexión. Al reponer tres veces el desplazamiento del sector
+correspondiente (cinco, dos y cinco), cada suma queda fija por ambas.
+Falta transportar las fases de los operadores torcidos para decidir
+el signo de los campos, además de conservar sus cargas.

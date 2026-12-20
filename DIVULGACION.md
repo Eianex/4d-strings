@@ -1,6 +1,27 @@
 # Divulgación: Astra
 
-## Lo último (20 de diciembre, segunda sesión): la dirección espectadora distingue dos posibilidades
+## Lo último (20 de diciembre, tercera sesión): la reflexión intercambia colores
+
+Un quark puede cambiar de color sin dejar de ser el mismo tipo de quark.
+También puede tener las mismas cargas que otro quark de una familia
+diferente. Para entender las masas importa distinguir esas dos cosas.
+
+La reflexión que sobrevivía en el prisma intercambia dos colores del
+quark y los correspondientes del antiquark. Deja quieta la tercera
+combinación. Al mismo tiempo hemos encontrado dos operaciones que
+conectan las tres copias de una carga y que la reflexión respeta.
+
+**Comprobado por código en la red.** Si esas operaciones actúan en los
+estados físicos como suponemos, la reflexión por sí sola no distingue
+las tres familias de una carga fija. La dirección que antes destacaba
+en el cálculo sigue siendo una condición sobre las cargas auxiliares.
+
+Al exigir que los cambios de color dejen intactos todos los estados de
+la red perpendiculares a sus raíces, se fija el signo de la dirección
+espectadora. Esta condición es adicional. Todavía debemos derivarla
+de las interacciones y comprobar los signos de los campos físicos.
+
+## 20 de diciembre (segunda sesión): la dirección espectadora distingue dos posibilidades
 
 Al separar las fuerzas, el prisma conserva una reflexión. Hay dos
 maneras de estudiar sus signos cuánticos. Podemos partir de la simetría

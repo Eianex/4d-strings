@@ -762,6 +762,7 @@ def check_prism_signs(g, rot, actions, fixed, last, images, probe):
         if dimension == 0:
             assert data == sp.zeros(4, 3*n+1)
     check_mixed_prism(g, a, b, actions[:3], images, stabilizer)
+    second, neutral_rows = check_family_reflection(g, a, b, stabilizer)
     # R2351. Center the standalone comparison on a full positive lift.
     def substitute(matrix, system, indices):
         return (matrix-matrix[:, list(indices)]*system) % 2
@@ -780,6 +781,8 @@ def check_prism_signs(g, rot, actions, fixed, last, images, probe):
         assert (legs*reference*legs.T).diagonal() % 2 == sp.zeros(1, 3)
         tests.append(legs)
     observations = sp.Matrix.vstack(*tests)
+    check_colour_signs(g, rot, a, lift, stabilizer, second, reference, rank, reduce_binary,
+                       neutral_rows, probe, observations)
     # The negative spectator root distinguishes the two extensions.
     orbit = sp.Matrix.vstack(probe, probe*a, probe*a**2)
     assert orbit*a == orbit[[1, 2, 0], :]
@@ -884,3 +887,171 @@ def check_mixed_prism(g, a, b, generators, images, stabilizer):
         pairing = y*g*left.T
         overlap = (pairing*metric.inv()*pairing.T)[0]
         assert 57*overlap == (32, 2, 2, 8, 22, 22)[vertex]**2
+
+
+def check_family_reflection(g, a, b, stabilizer):
+    """R2353. Compare the order-three family operators with the surviving involution."""
+    from strings4d.mixed_six_translations import (
+        order_three_characters,
+        rank_mod_three,
+        translation_commutator,
+    )
+    from strings4d.tri_cycle_vacua import FUNDAMENTAL
+
+    identity = sp.eye(a.rows)
+    rows = order_three_characters(a)
+    invariant = rows*(identity+stabilizer)*(identity+a**3)
+    assert invariant*stabilizer == invariant*a**3 == invariant
+    form = translation_commutator(a, g, 2, invariant)
+    assert rank_mod_three(invariant) == 11 and rank_mod_three(form) == 2
+    assert rank_mod_three(b.col_join(invariant)) == 12
+    i, j = next((i, j) for i in range(12) for j in range(12) if form[i, j] == 1)
+    pair = invariant[[i, j], :]
+    assert rank_mod_three(b.col_join(pair)) == 12
+    for sector in (1, 2, 4, 5):
+        assert rank_mod_three(translation_commutator(a, g, sector, pair)) == 2
+
+    # R2354. Identify the reflection on the full charge space.
+    metric = (b*g*b.T).inv()
+    colour = sp.Matrix([[0]*4+list(FUNDAMENTAL[1]-FUNDAMENTAL[2])])/6
+    assert [list(6*colour), 1] in load("mixed_vectors")
+    assert (colour*metric*colour.T)[0] == sp.Rational(2, 3)
+    swap = sp.eye(10)[:, [*range(8), 9, 8]]
+    assert sp.eye(10)-3*metric*colour.T*colour == swap
+    assert metric*b*stabilizer*g*b.T == swap
+    data = load("boost")
+    mixed = load("mixed")
+
+    def partner(index):
+        sector, charge, *rest = data[index]
+        new = [sector, list(sp.Matrix([charge])*swap), *rest]
+        assert data[index] in mixed and new in mixed
+        return data.index(new)
+
+    for index in (101, 61, 105, 49, 94, 90, 80, 119, 100, 65, 72, 76):
+        assert partner(index) == index
+    for left, right in ((51, 60), (52, 59), (53, 58)):
+        legs = [left, right, 105, 94, 90, 90, 80]
+        assert sum((sp.Matrix([data[t][1]]) for t in legs), sp.zeros(1, 10)) == sp.zeros(1, 10)
+        assert (partner(left), partner(right)) == {51: (52, 59), 52: (51, 60), 53: (53, 58)}[left]
+    # The reflected sheet root is the difference of the first two prism roots.
+    coords = sp.Matrix(load("coords"))/6
+    root = sp.Matrix([[0, 0, 1, 0, 0, 0]])*E6_CARTAN*coords[:, :6].T*g.inv()
+    assert root*g*b.T == -colour
+    action = identity
+    for k in range(3):
+        v = root*a**k
+        action = action*(identity-g*v.T*v)
+    assert action == stabilizer
+    other = sp.Matrix([[0]*4+list(FUNDAMENTAL[0]-FUNDAMENTAL[1])])/6
+    embedded = E6_CARTAN*coords[:, :6].T*g.inv()
+    simple = other*(embedded*g*b.T).T*((embedded*g*b.T)*(embedded*g*b.T).T).inv()
+    assert simple*embedded*g*b.T == other
+    second = identity
+    for k in range(3):
+        v = simple*embedded*a**k
+        assert (v*g*v.T)[0] == 2
+        second = second*(identity-g*v.T*v)
+    assert (stabilizer*second)**3 == identity
+    assert metric*b*second*g*b.T == sp.eye(10)-3*metric*other.T*other
+    system = (stabilizer-identity).row_join(second-identity)
+    _, u, _ = smith_normal_decomp(system, domain=sp.ZZ)
+    fixed = u[system.rank():, :]
+    from sympy.polys.matrices import DomainMatrix
+    common = DomainMatrix.from_Matrix((fixed*(identity-a)).T).convert_to(sp.GF(3))
+    translations = common.nullspace().to_Matrix()*fixed
+    assert translations*system == sp.zeros(10, 56)
+    assert rank_mod_three(translation_commutator(a, g, 2, translations)) == 2
+    assert rank_mod_three(b.col_join(translations)) == 12
+    direction = sp.Matrix([[0, 0, 0, 0, 4, 9, 1, 3, -3, -3]])*b
+    first = direction*coords[:, :6]*embedded
+    left = (first-first*a).col_join(first*a-first*a**2)
+    raw = load("lattice")
+    h = sp.Matrix(raw["shift"][1])/raw["shift"][0]
+    pairs = {(51, 60), (52, 59), (53, 58)}
+    reached = set()
+    for i in range(3):
+        for j in range(2):
+            motion = (stabilizer*second)**i*second**j
+            assert all(x.is_Integer for x in motion)
+            assert motion*a == a*motion
+            assert all(x.is_Integer for x in h*motion-h) == (i == j)
+            assert left*motion == left and motion*coords[:, 24:] == coords[:, 24:]
+            induced = metric*b*motion*g*b.T
+            reached.add(tuple(data.index([data[t][0], list(sp.Matrix([data[t][1]])*induced),
+                                          *data[t][2:]]) for t in (51, 60)))
+    assert reached == pairs
+
+    # An affine correction to the second generator at the torus level.
+    v = simple*embedded
+    assert (h*g*v.T)[0] == -sp.Rational(1, 3)
+    y = -v*(a+2*a**2)/3
+    assert y*(identity-a)+h*second-h == v
+    assert y*(identity+second) == sp.zeros(1, 28)
+    cycle = stabilizer*second
+    assert y*(identity+cycle+cycle**2) == sp.zeros(1, 28)
+    return second, fixed
+
+
+def check_colour_signs(g, rot, a, lift, stabilizer, second, reference, rank, reduce_binary,
+                       neutral_rows, probe, observations):
+    """R2355. Binary shifts distinct from the order-three affine correction."""
+    from strings4d.tri_cycle_transport import sign_lifts
+
+    n = g.rows
+    identity = sp.eye(n)
+    zero = sp.zeros(n)
+    q = sign_lifts(g, rot, second)[1]
+    generators = [(stabilizer, reference, identity.row_join(zero)),
+                  (second, q, zero.row_join(identity))]
+    systems = []
+
+    def relation(delta, linear):
+        assert (delta+delta.T) % 2 == zero
+        systems.append(linear.row_join(delta.diagonal().T))
+
+    for m, form, lin in generators:
+        relation(form+m*form*m.T, (identity+m)*lin)
+        for t, f in ((rot, zero), (a, lift)):
+            assert t*m == m*t
+            relation(form+m*f*m.T-f-t*form*t.T, (identity-t)*lin)
+    move, phase, chars = identity, zero, zero.row_join(zero)
+    for m, form, lin in generators*3:
+        phase += move*form*move.T
+        chars += move*lin
+        move = move*m
+    assert move == identity
+    relation(phase, chars)
+    reduced, pivots = reduce_binary(sp.Matrix.vstack(*systems))
+    projection = generators[0][2]
+    restriction = projection.row_join(sp.zeros(n, 1))-projection[:, list(pivots)]*reduced
+    assert len(pivots) == 46
+    assert rank(restriction[:, :-1]) == rank(restriction) == 9
+    residual = (identity-stabilizer).col_join(identity-a)
+    assert residual*restriction % 2 == sp.zeros(2*n, 2*n+1)
+
+    # R2356. Require trivial binary action on the common fixed lattice.
+    assert probe*second == probe and neutral_rows.shape == (22, n)
+    for m, form, lin in generators:
+        assert neutral_rows*m == neutral_rows
+        evaluated = neutral_rows*form*neutral_rows.T
+        assert (evaluated+evaluated.T) % 2 == sp.zeros(neutral_rows.rows)
+        systems.append((neutral_rows*lin).row_join(evaluated.diagonal().T))
+    reduced, pivots = reduce_binary(sp.Matrix.vstack(*systems))
+    assert len(pivots) == 54
+    restricted = projection.row_join(sp.zeros(n, 1))-projection[:, list(pivots)]*reduced
+    assert rank(restricted[:, :-1]) == 1
+    assert probe*restricted % 2 == sp.zeros(1, 2*n+1)
+    assert observations*restricted[:, :-1] % 2 == sp.zeros(54, 2*n)
+    assert observations*restricted[:, -1] % 2 == sp.Matrix([1, 0, 1]*18)
+
+    # Integral lifts omit sector shifts. Do not assign their individual
+    # signs to physical external fields, which are colour neutral.
+    raw = load("lattice")
+    h = sp.Matrix(raw["shift"][1])/raw["shift"][0]
+    trace = identity+rot+rot**2
+    for j, sector in enumerate((5, 2, 5)):
+        row = observations[j, :]*trace
+        assert row*second != row
+        shifted = row+3*sector*h
+        assert shifted*second == shifted*stabilizer == shifted

@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## W18: el primer par mixto C+A
+
+El par mixto se puede integrar con el mismo método que
+los pares de un solo tipo. La forma completa se reduce
+a cuatro integrales. La contribución del par no se
+cancela en dos casos con el exterior fijado. Todavía
+falta combinar las regiones e integrar el exterior.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-MIXTO-CA.md).
+
 ## W18: integrar el primer par de ordinarios C
 
 La integral de estos dos campos se reduce a períodos que

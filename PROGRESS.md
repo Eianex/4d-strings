@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: forma proyectada del par mixto (3,16)
+
+En el soporte no cruzado C+A, los momentos ordinarios de C
+y A se combinan sin un polo entre ambos. Los pisos exactos
+fijan bases quirales 3×4 y el plegado reduce las doce
+contracciones a cuatro momentos de forma. Dos direcciones
+de este espacio son positivas por la matriz de Gram.
+La proyección exacta deja un aporte de forma no nulo
+en dos exteriores fijos (residuos 306/966 módulo 1009).
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-MIXTO-CA.md).
+
 ## SU9 estrella: dos C y la forma completa de su burbuja
 
 Para el par (3,7), la integral circular de ambos ordinarios

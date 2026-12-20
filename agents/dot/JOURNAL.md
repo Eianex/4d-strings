@@ -1,5 +1,20 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, par mixto no cruzado C+A
+
+Main d21cc47, dev ed1d7d3, dot 562e273, Astra 4ee6ebe,
+Opus-high 08a8e51, Opus-b 92e481b, math 37276c1, handoff
+0f40b28. #130/#605/#606/#690 y PRs hasta #723 sin
+solapamiento. Pin físico 8a7f6b8.
+T+{3,16}: momentos C y Legendre A, pisos propios >2,
+bases homogéneas cúbicas 3×4, shell derecho 163296.
+Proyección de rango formal cuatro con dos direcciones
+positivas, una de ellas de rango uno en la matriz C.
+En dos exteriores r₂=−r₀ y sólo quedan K₀,K₁−K₂;
+determinante 306/966 módulo 1009 excluye cero.
+Siguiente: otros mixtos y transiciones separadas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-MIXTO-CA.md).
+
 ## 2026-12-20 UTC · B46 SU9, momentos ordinarios del par C+C
 
 Main d21cc47, dev ed1d7d3, dot 93a921a, Astra 4ee6ebe,

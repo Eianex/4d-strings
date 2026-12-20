@@ -462,3 +462,26 @@ def test_axial_seventh_fibre():
     for character in (1, 2):
         weighted = sum((z**(j*character)*q for j, q in enumerate(charges)), sp.zeros(1, 6))
         assert all(sp.rem(v, z**2+z+1, z) == 0 for v in weighted)
+
+
+def test_axial_period_projection():
+    """R2378–79. Independence on three seventh-mark samples before Gram congruence."""
+    from strings4d.tri_cycle_periods import determinant, period_projection
+
+    iv, projection = period_projection()
+    for i, row in enumerate(((-4, -3), (1, 1))):
+        for j, exact in enumerate(row):
+            assert exact in projection[i, j+2]
+    positions = tuple(map(sp.Integer, range(7, 11)))
+    change = sp.eye(5)[1:, :]
+    change[:, 0] = sp.Matrix([-1, -1, 1, 1])
+    basis = sp.diag(1, 1, -2, -1)*change
+    samples = []
+    for mark in (-2, -1, 6):
+        rational = basis*axial_reduction(positions, mark)[1]*basis.T/12
+        matrix = iv.matrix([[iv.mpf(int(c.p))/int(c.q) for c in row]
+                            for row in rational.tolist()])
+        m = projection*matrix*projection.T
+        samples.append([m[0, 0], m[0, 1], m[1, 1]])
+    value = determinant(samples)
+    assert 938203705318 < value < 938203705320

@@ -538,3 +538,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - R2374–76. Carácter izquierdo compatible en seis patas. En la cubierta regular, el emparejamiento con exclusión circular tiene rango dos. Una proyección fija completa no puede matar dos posiciones de rango tres. Tres pruebas dirigidas y Ruff limpios.
 - R2377 (#763). El tercer bloque cambia de signo al transportarlo. Cuarta prueba dirigida correcta. La séptima fibra no mueve el argumento local de periodos.
 - Next: estudiar el espacio generado por los tres coeficientes de la matriz proyectada cuadrática en s. Comprobar si una contracción izquierda fija no nula puede anularlos simultáneamente y distinguirlo de los pesos con pegado.
+
+## 20 dic — undécima sesión, contracción fija (#130, #605, #765–766)
+
+- High e53a056, B 97e2447 y dev ed1d7d3 sin cambios. Dev integrado. Dot 0951c72 obtiene el borde positivo del momento de Cauchy en CCAA y aún no acota la integral total. Es un modelo distinto. Aquí usamos cotas de series para los periodos en una geometría fija.
+- R2378–79. Proyección por cuatro periodos, quinto de control. Tres matrices simétricas independientes con intervalos. Ningún peso fijo no nulo las mata todas. Prueba dirigida, Ruff y registro limpios.
+- Next: separar el operador de la fila 80 en corriente diagonal y sector restante. Comprobar si su transporte sobre las seis ramas da un único factor común o cambia los pesos entre bloques por el pegado. No deducir una masa de la independencia.

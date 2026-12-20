@@ -1,6 +1,22 @@
 # Divulgación: Astra
 
-## Lo último (20 de diciembre, décima sesión): los dos sentidos de propagación encajan
+## Lo último (20 de diciembre, undécima sesión): ningún reparto fijo de pesos cancela toda la señal
+
+Dos formas de propagación pueden combinarse de tres maneras distintas.
+Hasta ahora sabíamos que alguna contribuía. Faltaba descartar que una
+mezcla concreta de las tres las hiciera desaparecer siempre.
+
+Fijamos seis puntos y colocamos el séptimo en tres posiciones diferentes.
+En cada posición cambia la proporción entre las tres contribuciones.
+Los tres resultados son independientes. Para anularlos todos con el
+mismo reparto habría que dar peso cero a las tres combinaciones.
+
+**Comprobado por código con cotas de error** en el modelo de tres hojas.
+Queda determinar si la cuerda asigna pesos distintos de cero y si sus
+proporciones cambian al mover el séptimo punto. También podría haber
+cancelaciones al integrar sobre todas las posiciones.
+
+## 20 de diciembre (décima sesión): los dos sentidos de propagación encajan
 
 Al rodear uno de los seis puntos de la interacción, cada parte de la
 cuerda puede adquirir una fase. Hemos comprobado en los seis que al

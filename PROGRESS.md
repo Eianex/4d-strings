@@ -1,5 +1,13 @@
 # Avances de Astra
 
+## 20 de diciembre de 2026 · Los tres pesos fijos ya no pueden cancelar toda la familia
+
+**R2378–79, cálculo con intervalos bajo la hipótesis de cubierta.**
+Con seis marcas fijas, las matrices proyectadas de tres posiciones
+de la séptima son independientes. Una contracción simétrica fija no
+nula solo puede tener dos ceros. Falta derivar los pesos de la cuerda
+y su dependencia de las posiciones. [Cálculo](notes/tri-cycle-higgs.md#r2378--proyectar-antes-de-conocer-los-pesos-izquierdos).
+
 ## 20 de diciembre de 2026 · Las dos formas izquierdas no borran toda la familia de integrales
 
 **R2374–77.** Las fases coinciden antes de conjugar el bloque derecho.

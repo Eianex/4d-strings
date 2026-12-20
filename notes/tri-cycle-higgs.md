@@ -790,3 +790,74 @@ esa suma de integrales, la séptima pata no varía los pesos relativos
 por este mecanismo. Tampoco produce una contracción directa con J.
 Esto no fija los pesos ni controla fases de transporte global, pegado,
 otras partes del correlador o integración sobre s.
+
+## R2378 · Proyectar antes de conocer los pesos izquierdos
+
+**Periodos numéricos con cotas, bajo R2376.** Fijamos las seis primeras
+marcas en 0 a 5 y usamos la base de R2371 con t=5. Las cuatro formas
+derechas, antes de conjugar, son F Rᵢ dz para i de 1 a 4, donde
+
+    Rᵢ = [1/(z−i) − 1/(z−5)] / dᵢ,    d = (1,1,−2,−1).
+
+En la cubierta compacta, el carácter de F tiene las dos formas regulares
+η de R2374 y las conjugadas de las dos formas regulares del carácter
+opuesto, dz/(FB) y z dz/(FB). Buscamos la matriz U de las dos primeras
+componentes de las cuatro clases en esta base. El emparejamiento de
+R2376 es, salvo conjugación, U multiplicada por la matriz de Gram
+invertible de las η. En efecto las componentes antiholomorfas no
+contribuyen por tipo. Las formas originales de segunda especie tienen
+a lo sumo un polo doble sin residuo en la coordenada cúbica, en los
+ceros de B. La primitiva singular local tiene polo simple y las η
+se anulan allí, por lo que la integración por partes contra las η
+no añade borde. Esta última afirmación se aplica a las formas
+originales, no a las representantes auxiliares usadas para los ciclos.
+
+Levantamos cada intervalo entre marcas consecutivas y volvemos por
+otra hoja. Para cada carácter común la diferencia de hojas aporta un
+factor no nulo común. Dividimos también por la fase constante de F en
+el intervalo. Con x real los cuatro integrandos de referencia son
+|F|/A, x|F|/A, 1/(|F|B) y x/(|F|B). Para integrar las dos formas con
+polo en B añadimos Dg de R2368 donde g es el polinomio cuadrático
+que vale tres en i y cero en los otros dos ceros de B. Se cancela el
+polo racional. Esta operación es solo para periodos cerrados desplazados
+fuera de los polos, donde la integral de d(Fg) es cero. Las nuevas
+formas permiten llevar los ciclos hasta los extremos finitos. El
+posible polo en infinito queda fuera de estos caminos.
+
+**Control de error.** En cada mitad de intervalo escribimos x=e±v/2
+desde el extremo e, con v entre cero y uno. Las magnitudes base son
+productos de distancias a las marcas elevadas a −1/3 o −2/3.
+Extraemos la constante positiva y la potencia singular de v. Cada
+factor restante es (1+cv) elevado a una de esas potencias, con |c|
+a lo sumo 1/2. En el círculo de radio 3/2 el producto de los cinco
+factores está acotado por 4⁵. Generamos los coeficientes racionales
+hasta grado 132 por derivada logarítmica. Para cada momento con una
+potencia adicional de v no negativa, el error antes de la constante
+es a lo sumo 9·4⁵·(2/3)¹³³ por Cauchy, suma geométrica e integral
+del peor peso. Se encierra la raíz cúbica positiva por suelo entero
+a escala 10³² y se opera con intervalos a 44 cifras decimales.
+
+Las cuatro primeras filas de periodos dan determinante separado de
+cero, de modo que determinan las componentes. La quinta comprueba la
+reconstrucción. Las filas de U empiezan aproximadamente por
+(4.192829, 9.447702) y (−1.168293, −2.447919). Las otras dos columnas
+son exactamente (−4,1) y (−3,1) porque corresponden a los polinomios
+x−4 y x−3 multiplicados por F/A.
+
+## R2379 · Ninguna contracción simétrica fija no nula borra la familia
+
+Para s igual a −2, −1 y 6, formamos U M(s) Uᵀ. Aplanamos cada matriz
+simétrica en el orden 00, 01, 11. El determinante de las tres filas
+queda entre 938203705318 y 938203705320 en la normalización de R2371.
+El tamaño depende de las bases. Lo relevante es la exclusión del cero.
+La congruencia por la matriz de Gram es invertible, por lo que también
+las tres matrices de integrales generan todo el espacio simétrico.
+
+Por tanto, para estas seis marcas y cualquier contracción simétrica
+fija no nula, queda un polinomio no idénticamente nulo de grado a lo
+sumo dos en la séptima posición conjugada, retirados los factores
+comunes. Puede anularse en dos posiciones como máximo. Por continuidad
+la independencia persiste en un entorno sin colisiones. R2377 solo
+controla un posible origen de la dependencia de los pesos. No prueba
+que los pesos físicos sean constantes ni distintos de cero. Tampoco
+se ha integrado sobre las marcas externas.

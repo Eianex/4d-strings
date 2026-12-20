@@ -1,5 +1,16 @@
 # Avances de Astra
 
+## 20 de diciembre de 2026 · La raíz espectadora detecta la extensión al prisma
+
+**R2351, álgebra exacta.** Con el generador toral fijo, la reflexión
+aislada tiene nueve parámetros binarios frente a ocho heredados del
+prisma. Exigir signo positivo sobre la raíz espectadora es necesario
+y suficiente para la extensión. Las 54 evaluaciones sobre factores
+de las ternas no detectan la diferencia. R2352 identifica el único par
+detector entre las 72 raíces del primer bloque antes de normalizar.
+La mezcla da incrementos positivos iguales de peso en ambos lados.
+La combinación invariante deja de ser una corriente puramente izquierda.
+
 ## 20 de diciembre de 2026 · La deformación conserva la reflexión del primer vértice
 
 **R2349 y R2350, álgebra exacta.** En el marco de cargas exportado el

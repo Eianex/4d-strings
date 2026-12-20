@@ -16038,3 +16038,27 @@ depends_on = ["R2309", "R2347", "R2348"]
 claim_issue = 727
 assumptions = ["Nonzero regular mixed boost with the right coordinates held pointwise fixed by the prism", "Projection norms concern the chosen central lifts, not physical masses"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2351"
+title = "The spectator root detects exactly the extra residual binary sign invisible on all eighteen prism triples"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2339", "R2347", "R2349", "R2350"]
+claim_issue = 729
+assumptions = ["Fixed toral lattice lift and cocycle of R2349, binary modifications of the surviving reflection", "Extension to the original prism algebra, without inferring the twisted vertex action"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2352"
+title = "The unique first-block root pair testing extension acquires equal positive left and right weight increments under the mixed boost"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2309", "R2350", "R2351"]
+claim_issue = 730
+assumptions = ["Unnormalized binary lift comparison on the 72 first-block roots", "Momentum contribution only on the regular mixed boost branch through zero, away from zero"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]

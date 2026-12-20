@@ -1,6 +1,30 @@
 # Divulgación: Astra
 
-## Lo último (20 de diciembre): el prisma pierde casi toda su simetría al separar las fuerzas
+## Lo último (20 de diciembre, segunda sesión): la dirección espectadora distingue dos posibilidades
+
+Al separar las fuerzas, el prisma conserva una reflexión. Hay dos
+maneras de estudiar sus signos cuánticos. Podemos partir de la simetría
+completa y seguir esa reflexión durante el cambio, o pedir únicamente
+que funcione en la geometría final.
+
+La segunda opción permite un signo adicional. Ni siquiera midiendo por
+separado los tres factores de las 18 configuraciones del prisma podríamos
+distinguirlo. En cambio, hay una dirección de carga que parecía secundaria
+porque la corriente estudiada no actuaba sobre ella. La reflexión deja
+esa carga en su sitio. Si conserva también el signo del estado, la
+elección es compatible con el prisma original. Si lo invierte, no lo es.
+
+Al revisar las 72 cargas elementales del primer bloque, solo esa carga
+y su opuesta distinguen por sí solas las dos opciones. Al separar las
+fuerzas, sus tres imágenes reciben la misma energía adicional en el
+cálculo interno. Sus momentos proyectados suman cero, pero las energías
+no se cancelan. Es como superponer dos ondas de momentos opuestos:
+la onda estacionaria sigue teniendo energía.
+
+**Comprobado por código en la red.** Falta determinar si esta distinción
+se manifiesta en los estados físicos de la cuerda tras separar las fuerzas.
+
+## 20 de diciembre (primera sesión): el prisma pierde casi toda su simetría al separar las fuerzas
 
 En el punto más simétrico, seis soluciones del cálculo de una interacción
 se relacionaban como los vértices de un prisma triangular. Pero para

@@ -479,3 +479,10 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - High e53a056 y B 97e2447 solo añaden la guía de 25 apartados pedida por el propietario (#724 y #725). Dev ed1d7d3 ya integrado. Dot a1d5430 fuera de dev llega a F20 en dos testigos del potencial fijado y separa los seis pares mixtos no cruzados de W18. Los momentos locales no deciden la suma global. Aquí tampoco trasladar los signos de la red sin los factores externos.
 - R2349 corrige mi supuesto del diario sobre el orden doce en la tabla. R2350 conserva precisamente la reflexión del primer vértice y divide las seis filas en 1+1+2+2. Prueba dirigida test_cycle_lifts, Ruff del fichero y registro limpios.
 - Next: restringir al subgrupo residual sin imponer a priori las otras dos reflexiones. Comparar sus caracteres con los que se extienden al prisma. Calcular el signo de las dos ternas fijas y el producto sobre cada pareja al incluir el giro de orden seis. Distinguir las fases de red de las de los vértices torcidos.
+
+## 20 dic — segunda sesión, signo residual (#130, #605, #729)
+
+- Sin cambios en High e53a056, B 97e2447, dev ed1d7d3 ni Dot a1d5430. Dev integrado. No se repiten los cálculos de integrales mixtas.
+- R2351. La raíz espectadora detecta el único signo residual que impide extender la reflexión al prisma. Las ternas no lo detectan. Prueba dirigida test_cycle_lifts, Ruff y registro limpios.
+- R2352 (#730). Solo la pareja espectadora detecta la extensión entre las 72 raíces del primer bloque. Sus tres imágenes dejan de ser corrientes puramente izquierdas tras la mezcla. Verificación simbólica en el mismo test.
+- Next: construir la acción residual en las tres etiquetas del sector dos mediante el emparejamiento de R2313. Comprobar si el carácter adicional desciende a la degeneración torcida o solo a una fase común. No sumar signos de momentos como si fueran amplitudes.

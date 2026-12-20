@@ -1112,3 +1112,91 @@ como conjunto. Ninguna rotación puramente derecha puede recuperar
 los otros diez manteniendo su acción izquierda y exigiendo conmutación
 con la misma deformación. No se clasifica aquí el grupo completo de
 simetrías de la teoría ni se suma sobre todos los representantes.
+
+## R2351 · La raíz espectadora distingue qué signos se extienden
+
+**Simbólico sobre las filas enteras de R2350.** Sea S la reflexión
+que sobrevive y A el generador de R2349. Como origen elegimos una
+solución del sistema de rango 74, con signo positivo sobre cada factor.
+Se obtiene anulando las variables libres y evaluando la palabra que
+representa S. Comprobamos de nuevo el cuadrado, la conmutación y los
+54 signos de esta solución.
+
+Cualquier otro levantamiento binario de S para el mismo cociclo difiere
+por un carácter, con exponente $xv$ sobre la fila x. Para que S al
+cuadrado dé la identidad y conmute con el mismo levantamiento de A,
+la columna v debe satisfacer, módulo dos,
+
+$$
+(1-S)v=0,\qquad (1-A)v=0.
+$$
+
+El signo menos equivale al más módulo dos. La conmutación con el giro
+de hojas no añade ninguna ecuación independiente. Quedan nueve parámetros
+binarios. Restringir los levantamientos simultáneos de las tres reflexiones
+da un subespacio de dimensión ocho. Si normalizamos a positivo el signo
+sobre la suma de las tres filas, las dimensiones son ocho y siete.
+
+### Una prueba necesaria y suficiente
+
+Sea p la tercera raíz de R2347 en la primera hoja. Es exactamente la
+opuesta de la raíz aislada de R2339. Las filas p, pA y pA² son ortogonales,
+de norma cuadrada dos. A las permuta cíclicamente, el desplazamiento
+tiene producto cero con ellas y S las fija una a una. En la convención
+del test, el levantamiento de A las permuta sin signos y el origen
+elegido para S tiene signo positivo sobre las tres.
+
+En la imagen de las restricciones siempre se cumple $pv=0$. En el
+sistema de S sola esta condición tiene rango uno adicional. Por igualdad
+de dimensiones, **el signo positivo en p equivale a poder extender
+el levantamiento al prisma** bajo las condiciones anteriores. Las otras
+dos filas dan el mismo criterio por conmutación. Como S fija p, cambiar
+la fase de ese estado de base no cambia su signo bajo S.
+
+### Lo que las ternas pueden medir
+
+Las 54 evaluaciones de caracteres sobre los tres factores de las 18
+ternas tienen rango tres en ambos espacios, o dos con la normalización.
+Los perfiles son idénticos en todas las ternas para cada elección. En
+particular, las dos ternas fijas tienen el mismo signo total y en cada
+pareja el producto de los signos de ida y vuelta es positivo. Fijar
+todos esos valores todavía deja libre el signo de p en el sistema
+residual, comprobado añadiendo su fila a las 54 evaluaciones.
+
+La extensión se refiere al punto simétrico. No restituye las operaciones
+que dejan de conservar la deformación. Falta averiguar si las dos
+opciones se distinguen en un operador físico del punto deformado y
+si el transporte desde el punto simétrico impone continuidad.
+
+## R2352 · El detector de raíz se aparta del sector de corrientes ligeras
+
+**Álgebra exacta para los momentos de la red.** En el primer bloque
+generamos las 72 raíces por reflexiones simples. Para que una fila
+detecte por sí sola el bit de extensión exigimos que anule todas las
+variaciones heredadas del prisma y que sea independiente de las
+ecuaciones de la reflexión aislada. Antes de normalizar el signo total
+solo pasan p y su opuesta. Por la permutación cíclica esto cubre también
+los dos bloques siguientes. No es una búsqueda en todos los sectores.
+
+En el orden de R2351 los productos de las tres filas con las dos bases
+izquierdas de R2350 son (4,0), (−4,4) y (0,−4). Aunque suman cero, cada
+proyección tiene norma cuadrada 16/57. El generador permuta los tres
+estados sin signos ni fases de desplazamiento, así que en el espacio de
+momentos su suma normalizada por la raíz de tres es invariante.
+
+Sea t el parámetro de la mezcla de R2309 en la componente conectada a
+cero, con $38t^2<1$. El coeficiente de mezcla es $2t/(1-38t^2)$.
+Multiplicando su cuadrado por 38 y por la norma proyectada, y dividiendo
+por dos para pasar de norma a peso, obtenemos en cada lado el incremento
+
+$$
+\Delta h = \frac{64t^2}{3(1-38t^2)^2}.
+$$
+
+La igualdad de los incrementos conserva la diferencia de pesos.
+Una suma de tres estados propios de igual peso conserva ese peso.
+Sumar primero los tres momentos y elevar al cuadrado habría dado cero
+incorrectamente. Las filas de pesos iniciales (1,0) dejan por ello
+de ser corrientes puramente izquierdas para t distinto de cero. Esto
+no da la masa de una familia ni determina una amplitud de sectores
+torcidos.

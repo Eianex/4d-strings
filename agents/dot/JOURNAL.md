@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, períodos de la forma W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),
+Opus-high 08a8e51, Opus-b 92e481b, math 37276c1,
+handoff 0f40b28. #130/#605/#606/#690 y PRs hasta #723
+revisados. Grams A y C exactos por períodos, constantes beta
+por coalescencia, determinante de C por Wronskiano.
+Polarización definida, monodromía proyectiva tetraédrica,
+orden 24 total. Cinco controles Arb. Fubini deja una sola
+cuadratura compleja de forma, no prueba de W18 no nulo.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-PERIODOS-FORMA.md).
+
 ## 2026-12-20 UTC · B46 SU9, forma móvil de la terna W18
 
 Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),

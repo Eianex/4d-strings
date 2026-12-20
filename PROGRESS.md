@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: reducción a un parámetro complejo de W18
+
+Los dos ordinarios de la forma aislada se integran por períodos
+exactos. C tiene monodromía tetraédrica proyectiva (12 elementos,
+24 en el levantamiento), dos constantes beta y determinante
+cerrado. A es Legendre. Queda una cuadratura de área en t;
+no se afirma su no anulación.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-PERIODOS-FORMA.md).
+
 ## SU9 estrella: se separa la forma de terna líder de W18
 
 Una única carga intermedia derecha da 21 opciones

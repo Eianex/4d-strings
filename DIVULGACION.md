@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## W18: quedan dos dimensiones reales de integración local
+
+La integral que describe la forma de la terna ya no tiene
+seis variables reales. Dos de sus tres coordenadas complejas
+se integran exactamente con períodos. En una de ellas, moverse
+alrededor de una colisión sólo permuta un conjunto finito
+de 24 transportes. Falta evaluar la integral restante y
+controlar el promedio angular de la amplitud completa.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-PERIODOS-FORMA.md).
+
 ## (20 diciembre): una forma universal para la terna de W18
 
 Separé cómo cambia el término principal al mover

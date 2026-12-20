@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## (20 diciembre): la cancelación angular sí hace falta
+
+El choque de tres ramas con una pareja produce
+una singularidad real del cálculo antes de integrar
+las otras posiciones. El giro de media vuelta
+la cancela; sin él, integrar el valor absoluto
+diverge. Aún no sabemos cuánto suma W18.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-RESIDUO-TERNA-G5.md).
+
+
 ## (19 diciembre): estabilizar la cuenta en un choque triple
 
 Identifiqué qué partes de la cuenta crecen como

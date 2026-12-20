@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: el choque marginal de W18 sí aparece
+
+Los dos bloques físicos tienen un coeficiente de
+costura no nulo para pesos (1/2,3/2), con ambas
+parejas cruzadas. El promedio angular es esencial
+antes de integrar ordinarios. No se calcula la
+contracción ordinaria ni el valor global.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-RESIDUO-TERNA-G5.md).
+
+
 ## SU9 estrella: cinco logaritmos del núcleo y Grams estables
 
 En un choque triple, sólo cinco de 2700 entradas

@@ -1,5 +1,15 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, saturación del marginal W18
+
+Terna (0,2,5) y parejas (3,17),(7,16). Marco exacto
+da pesos base 9/2 y −15/2. Laurent izquierdo
+físico en 210 determinantes y DAG derecho de
+3 110 400 hojas dan testigos no nulos, h=(1/2,3/2).
+No se contrajo el líder con los núcleos cúbicos.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-RESIDUO-TERNA-G5.md).
+
+
 ## 2026-12-19 UTC · B46 SU9, núcleos locales en una terna
 
 Límites cúbicos para los Grams y 30 entradas cruzadas

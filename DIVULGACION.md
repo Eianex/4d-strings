@@ -1,5 +1,16 @@
 # Divulgación: Dot
 
+## (20 diciembre): integrado el par que colapsa en W18
+
+La singularidad entre los dos puntos que caen con
+las tres ramas desaparece del término principal:
+los factores se cancelan antes de integrar.
+Calculé ese par y comprobé que los dos aportes
+locales no se anulan en una misma configuración.
+Falta integrar las otras posiciones.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CONTRACCION-TERNA-G5.md).
+
+
 ## (20 diciembre): la cancelación angular sí hace falta
 
 El choque de tres ramas con una pareja produce

@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: se integra el par local del marginal W18
+
+La izquierda líder factoriza λ(a−c)(c−b*); la derecha
+es lineal en c, sin A. El polo de Cauchy desaparece
+en ese orden por cuatro patrones de determinantes.
+Se contrae el par con dos Grams y hay un testigo
+exacto en que la suma de las dos burbujas no se
+anula. Quedan los cuatro ordinarios exteriores.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CONTRACCION-TERNA-G5.md).
+
+
 ## SU9 estrella: el choque marginal de W18 sí aparece
 
 Los dos bloques físicos tienen un coeficiente de

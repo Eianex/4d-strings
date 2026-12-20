@@ -15,7 +15,7 @@ from opus_b46_su9_toral import projector
 from strings4d.leech import short_vectors_exact
 
 
-def run(saved, right, mom, shift, *, external=None):
+def run(saved, right, mom, shift, *, external=None, observe=None):
     dat = data(saved, right, mom) if external is None else external
     omit = (3, 11, 15)
     names, legs, mm, G, roots = dat
@@ -198,6 +198,8 @@ def run(saved, right, mom, shift, *, external=None):
         a = frac + ceil(hl - frac)
         b = frac + ceil(hr - frac)
         assert a >= hl and b >= hr
+        if observe is not None:
+            observe(S, a, b)
         raw = hl + hr - 2
         if not marginal:
             record_one(raw_bounds, S, K2, raw, why)
@@ -333,7 +335,7 @@ def run(saved, right, mom, shift, *, external=None):
     return stats, bad, hmins, adaptive, residual, min(gap)
 
 
-def pinned_job():
+def pinned_job(observe=None):
     """Recover the lattice frame without rebuilding unrelated massless states."""
     from opus_b46_su9_neutral_g5_algebraic import monodromy
     from opus_b46_su9_neutral_g5_left import charges
@@ -348,7 +350,7 @@ def pinned_job():
     shift = sp.Matrix([models[0].h])
     _, R = monodromy(saved, external, charges(saved, external, shift))
     assert all(R[i, j] == F(info["right_base"][i][j]) for i, j in combinations(range(18), 2))
-    return run(saved, None, None, shift, external=external)
+    return run(saved, None, None, shift, external=external, observe=observe)
 
 
 if __name__ == "__main__":

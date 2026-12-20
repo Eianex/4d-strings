@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, contracción marginal de la burbuja W18
+
+Pesos anidados acotan L (1,2), total 2; R (0,1).
+Monodromía fuerza cero C–F6/F0. El fusionado impar
+pierde el q^−8 en las 216 recetas posibles por el
+determinante de la coordenada 1. L=λ(a−c)(c−b*).
+R raíz (−193−270√−3)/61 en la carta racional.
+Grams cúbicos en 4 intervalos y suma alineada no
+nula; no se integran cuatro exteriores ni ramas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CONTRACCION-TERNA-G5.md).
+
+
 ## 2026-12-20 UTC · B46 SU9, saturación del marginal W18
 
 Terna (0,2,5) y parejas (3,17),(7,16). Marco exacto

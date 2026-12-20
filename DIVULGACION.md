@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## W18: cuando los ordinarios se acercan juntos
+
+Comprobé que ninguna de las regiones de dos o cuatro
+ordinarios comparte un logaritmo con la terna desnuda
+si los ordinarios se acercan a distancias comparables.
+En dos casos cruzados, el término sólo desaparece al
+promediar el giro completo. Faltan las transiciones
+en que las distancias se separan y la integral global.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-SOLAPAMIENTO-COMPARABLE.md).
+
 ## W18: la región que contiene dos ordinarios A
 
 Integré la forma del triángulo y los dos ordinarios A.

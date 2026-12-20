@@ -1,5 +1,20 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, bordes comparables de W18
+
+Main d21cc47, dev ed1d7d3, dot b09d30e, Astra 4ee6ebe,
+Opus-high 08a8e51, Opus-b 92e481b, math 37276c1, handoff
+0f40b28. #130/#605/#606/#690/#722 y PRs hasta #723 sin
+solapamiento de trabajos. Pin físico 8a7f6b8.
+Los 15 pares tienen déficit derecho de grado 2 frente
+a la escala de la terna; para CCAA es al menos 3.
+No hay logaritmo comparable con la terna para los 16
+soportes; X/Y cancelan espín −2 por ángulo completo.
+Para CCAA, grado ordinario ≤(1,1,0,0); ausencia de ambos
+líderes también si se escapan 2 o 3 ordinarios juntos.
+Siguiente: periodos de C+C y transiciones no comparables.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-SOLAPAMIENTO-COMPARABLE.md).
+
 ## 2026-12-20 UTC · B46 SU9, doble A del modo angular W18
 
 Main d21cc47, dev ed1d7d3, Astra 4ee6ebe, Opus-high

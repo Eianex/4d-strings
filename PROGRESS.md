@@ -6,6 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: bordes comparables del modo angular W18
+
+Cota exacta de grados del bloque derecho para los 15 pares y
+el soporte de cuatro ordinarios. No hay logaritmo compartido
+con la terna desnuda cuando todos llegan juntos: los dos
+pares cruzados requieren la vuelta angular completa.
+Para cuatro ordinarios, el numerador sólo depende de los dos
+C, con grado a lo sumo uno en cada uno. También se excluye
+el solapamiento de los líderes con dos o tres llegadas
+comparables dentro de ese soporte.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-SOLAPAMIENTO-COMPARABLE.md).
+
 ## SU9 estrella: forma integrada de la burbuja con dos A
 
 El soporte T+{16,17} tiene parte finita circular no nula

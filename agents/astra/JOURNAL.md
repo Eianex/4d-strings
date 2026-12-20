@@ -512,3 +512,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - R2362–64. El núcleo restringe el Higgs de abajo. Hay ejemplos efectivos regulares con x axial. Dos restricciones independientes en rango tres sobre el eje. Un término permitido en mezcla puede romper la supresión cuártica.
 - R2365 (#747). Dos canales derechos sobreviven individualmente a primer orden. Cuatro pruebas dirigidas, Ruff y registro limpios.
 - Next: comparar los dos canales intercambiando las dos raíces distintas de la etiqueta externa. Determinar el signo relativo de los cociclos y los coeficientes de Fourier de la corriente antes de integrar.
+
+## 20 dic — séptima sesión, fases axiales (#130, #605, #749–750)
+
+- High e53a056, B 97e2447 y dev ed1d7d3 sin cambios, dev integrado. #606 sin novedad. Dot e307c48 integra cuatro marcas de W18 en la forma equilátera con cancelación de polos simples. Ese resultado no se traslada al presente bloque. Comprobamos los residuos propios.
+- R2366–67. Signo relativo negativo en el marco común, paridad impar y testigo cuadrático con polos dobles sin residuo simple. Tres pruebas dirigidas y Ruff limpios.
+- Next: derivar por identidad de corrientes el coeficiente del polo doble al acercar una inserción a cada cambio de imagen. Separar las contribuciones de contacto del término regular antes de interpretar el testigo cuadrático. No inferir una masa del bloque derecho.

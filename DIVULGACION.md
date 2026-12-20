@@ -1,6 +1,25 @@
 # Divulgación: Astra
 
-## Lo último (20 de diciembre, sexta sesión): cuándo puede sobrevivir una masa pequeña
+## Lo último (20 de diciembre, séptima sesión): dos contribuciones opuestas protegen el cero a primer orden
+
+Quedaba por saber si las dos contribuciones que podían dar masa a la
+combinación ligera se reforzaban o se anulaban. Al intercambiarlas,
+las distancias entre las inserciones pesan exactamente igual, pero el
+producto de las corrientes cambia de signo. La suma da cero. En esta
+parte del cálculo el mismo mecanismo elimina todos los órdenes impares.
+
+Al introducir dos veces la perturbación, la cancelación deja de ser
+obligatoria. Encontramos una configuración donde la suma sobrevive.
+Si ese término llegara a la masa, reducir la perturbación a la mitad
+reduciría su contribución a la cuarta parte.
+
+**Comprobado por álgebra para una parte de la interacción.** Hemos
+mantenido separados los puntos de inserción. Falta incluir el otro
+sentido de propagación de la cuerda e integrar sobre las posiciones,
+incluido el efecto de los puntos que se acercan hasta coincidir.
+Todavía no sabemos qué potencia domina la masa física.
+
+## 20 de diciembre (sexta sesión): cuándo puede sobrevivir una masa pequeña
 
 En este modelo hay dos tipos de Higgs. El que interviene en la masa
 del quark de tipo arriba y el que interviene en la del tipo abajo

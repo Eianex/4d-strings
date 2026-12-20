@@ -1,5 +1,15 @@
 # Avances de Astra
 
+## 20 de diciembre de 2026 · Se cancelan los dos canales axiales de primer orden
+
+**R2366–67, álgebra exacta bajo hipótesis.** En el mismo marco de Fourier,
+intercambiar las dos etiquetas ajenas a las patas externas conserva las
+potencias de posición e invierte el signo de las dos contribuciones.
+La paridad elimina los órdenes impares de estas inserciones separadas.
+A segundo orden la suma derecha es no nula en un testigo racional.
+Quedan los contactos en los polos dobles, la izquierda y la integral.
+[Derivación](notes/tri-cycle-higgs.md#r2366--signo-relativo-con-una-inserción).
+
 ## 20 de diciembre de 2026 · La mezcla deja libre la dirección del Higgs de arriba
 
 **R2362–64, álgebra exacta con coeficientes efectivos.** La condición

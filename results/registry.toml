@@ -16218,3 +16218,27 @@ depends_on = ["R2319", "R2327", "R2363"]
 claim_issue = 747
 assumptions = ["Separated interior right insertions, alternating locality prescription and enhanced momentum basis", "Individual channels before relative phases, left block, contacts and integration"]
 evidence = ["tests/test_tri_cycle_block.py::test_axial_first_insertion", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2366"
+title = "The two separated first-order axial right channels cancel in a common Cartan Fourier frame"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2365", "R2327"]
+claim_issue = 749
+assumptions = ["Common Fourier basis and bimultiplicative root cocycle, all external family labels equal", "Right interior factor only with identical spectator factors, no contacts or external transport"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_fourier_and_parity", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2367"
+title = "Axial root-word parity removes odd insertion orders and a separated quadratic right sum is nonzero"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2366", "R2319"]
+claim_issue = 750
+assumptions = ["Repeated separated Cartan currents only, alternating picture prescription and common family label", "Exact rational witness before left factor, integration, contact terms and state transport"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_fourier_and_parity", "tests/test_tri_cycle_block.py::test_axial_two_insertions", "notes/tri-cycle-higgs.md"]

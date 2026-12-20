@@ -16014,3 +16014,27 @@ depends_on = ["R2334", "R2347"]
 claim_issue = 722
 assumptions = ["Integral lattice with fixed bilinear cocycle and unsigned order-three rotation", "Invariant last lift and closed triples of R2347, before twisted vertex phases"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2349"
+title = "The exported order-six lattice lift removes twelve binary freedoms but preserves all four normalized vertex patterns"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2243", "R2315", "R2334", "R2348"]
+claim_issue = 726
+assumptions = ["Toral frame before right refinement, standard binary lift commuting with the unsigned sheet rotation", "Integral lattice products only, fixed shift separated from the quadratic sign"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2350"
+title = "The mixed boost retains exactly one nonidentity pure prism symmetry with two fixed vertices and two pairs"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2309", "R2347", "R2348"]
+claim_issue = 727
+assumptions = ["Nonzero regular mixed boost with the right coordinates held pointwise fixed by the prism", "Projection norms concern the chosen central lifts, not physical masses"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]

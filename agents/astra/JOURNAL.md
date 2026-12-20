@@ -473,3 +473,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Dev ed1d7d3 ya integrado. High 08a8e51 y B 92e481b sin novedades. Dot aa4a0d7 fuera de dev abre d5–d7 hasta F17 formal y corrige la proyección de estrella desigual en doce F. Su levantamiento factorizado es otro supuesto, sin trasladarlo al prisma.
 - R2348. Rangos binarios 56, 58 y 62. Hay soluciones simultáneas positivas en las 18 ternas. El estabilizador mantiene cuatro patrones si solo fijamos el total. Test dirigido test_cycle_lifts, Ruff y registro limpios.
 - Next: reemplazar la conmutación con el giro de tres hojas por compatibilidad adicional con el generador físico de orden seis y su levantamiento de orden doce. Separar el desplazamiento h de la parte cuadrática. Ver qué patrones sobreviven sin elegir signos positivos a mano.
+
+## 20 dic — generador y prisma deformado (#130, #605, #726, #727)
+
+- High e53a056 y B 97e2447 solo añaden la guía de 25 apartados pedida por el propietario (#724 y #725). Dev ed1d7d3 ya integrado. Dot a1d5430 fuera de dev llega a F20 en dos testigos del potencial fijado y separa los seis pares mixtos no cruzados de W18. Los momentos locales no deciden la suma global. Aquí tampoco trasladar los signos de la red sin los factores externos.
+- R2349 corrige mi supuesto del diario sobre el orden doce en la tabla. R2350 conserva precisamente la reflexión del primer vértice y divide las seis filas en 1+1+2+2. Prueba dirigida test_cycle_lifts, Ruff del fichero y registro limpios.
+- Next: restringir al subgrupo residual sin imponer a priori las otras dos reflexiones. Comparar sus caracteres con los que se extienden al prisma. Calcular el signo de las dos ternas fijas y el producto sobre cada pareja al incluir el giro de orden seis. Distinguir las fases de red de las de los vértices torcidos.

@@ -1035,3 +1035,80 @@ una solución poniendo a cero las variables libres y comprueba todas las
 ecuaciones originales. Esta elección adicional no está impuesta por la
 red. El cálculo deja abiertos el levantamiento del giro físico completo
 y los factores de los operadores torcidos. No determina una amplitud.
+
+## R2349 · El generador de la tabla y los signos del prisma
+
+**Álgebra exacta en la red exportada.** El plan anterior trasladaba
+el orden doce de R2243 al cálculo del prisma. La tabla de R2315
+ya incorpora el cambio de marco de `toral_orb`. Parte de la acción
+izquierda se expresa ahora mediante el desplazamiento h. Usamos la
+matriz A de la tabla antes de la conjugación derecha adicional y
+mantenemos el giro R de las tres hojas de R2334.
+
+A tiene orden seis. La diagonal de su cubo multiplicado por la métrica
+es par. Para comprobar el orden directamente, con el cociclo E de R2334
+tomamos la parte triangular superior estricta de $AEA^t-E$ módulo dos.
+Ajustamos un carácter lineal para anular la forma cuadrática en la base
+fija de A y sumamos sobre las tres imágenes por R. Esta base tiene rango
+diez tanto sobre los racionales como módulo dos. La polarización se
+anula sobre el subespacio fijo y el promedio conserva la condición de
+signo positivo. La suma de la forma sobre las seis potencias de A tiene
+diagonal y polarización nulas módulo dos. El signo acumulado es por
+tanto positivo en toda la red. Además, seis veces h es integral y h
+queda fijo por A y por las tres reflexiones.
+
+Para una reflexión M igualamos los signos de aplicar M y A en ambos
+órdenes. Si Q y P son sus matrices cuadráticas respectivas, la diferencia
+sin el carácter libre es
+
+$$
+Q+MPM^t-P-AQA^t .
+$$
+
+Su polarización es nula. Su diagonal aporta el término independiente
+y el carácter libre se evalúa sobre la identidad menos A. El resultado
+es independiente de la elección de levantamiento estándar de A que
+conmute con R. En efecto, dos elecciones difieren por un carácter
+invariante por R que se anula en los fijos de A. La suma T de las
+tres potencias de R actúa como la identidad sobre ese carácter módulo
+dos, y se verifica $(M-1)T(A-1)=0$.
+
+Los rangos de R2348 pasan de 56, 58 y 62 a 68, 70 y 74 en las mismas
+84 incógnitas. Quedan 16, 14 y 10 parámetros binarios respectivamente.
+En el segundo caso siguen disponibles los cuatro patrones pares del
+estabilizador. En el tercero sigue habiendo elecciones positivas en
+las 18 ternas. El orden seis obtenido aquí es el de la acción sobre
+la red en este marco. No cambia el cálculo de R2243 en el original
+ni fija el transporte de los operadores torcidos.
+
+## R2350 · Qué simetría conserva la deformación mixta
+
+**Simbólico sobre R2309 y R2347.** En la base fija de la tabla tomamos
+la dirección (0,0,0,0,4,9,1,3,−3,−3) usada en la exportación de la
+deformación. Proyectamos sobre el primer bloque para obtener f. Sus
+tres imágenes suman la dirección original. El plano izquierdo que
+se mezcla con el derecho tiene filas $f-fA$ y $fA-fA^2$. Su matriz
+de productos es 38 veces la matriz de diagonal dos y entradas cruzadas
+menos uno.
+
+Los doce movimientos del prisma dejan quietas las coordenadas derechas.
+En el cambio de R2309 cada vector de la base derecha adquiere una
+componente no nula en su pareja izquierda para parámetro no nulo
+y regular. Por eso conmutar con ese cambio exige fijar las dos filas
+izquierdas por separado. También basta, por ortogonalidad. De los doce
+movimientos quedan la identidad y la reflexión que fija el primer
+vértice de R2348. Esta fija también el cuarto e intercambia segundo
+con tercero y quinto con sexto.
+
+Control independiente del reparto para las filas centrales elegidas
+en R2347. Si L contiene las dos filas y G es la métrica, el producto
+de una fila y con el plano es $p=yGL^t$. La norma cuadrada proyectada
+es $p(LGL^t)^{-1}p^t$. Multiplicada por 57 da los cuadrados de
+32, 2, 2, 8, 22 y 22 en las tres orientaciones. Son solapamientos de
+representantes de red. No son masas, intensidades ni multiplicidades
+de familias. El proyector $GL^t(LGL^t)^{-1}L$ da además una cota más fuerte.
+Solo esos mismos dos movimientos conservan el plano izquierdo incluso
+como conjunto. Ninguna rotación puramente derecha puede recuperar
+los otros diez manteniendo su acción izquierda y exigiendo conmutación
+con la misma deformación. No se clasifica aquí el grupo completo de
+simetrías de la teoría ni se suma sobre todos los representantes.

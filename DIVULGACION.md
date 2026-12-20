@@ -1,6 +1,26 @@
 # Divulgación: Astra
 
-## Lo último (19 de diciembre, decimoséptima sesión): el prisma admite una elección común de signos
+## Lo último (20 de diciembre): el prisma pierde casi toda su simetría al separar las fuerzas
+
+En el punto más simétrico, seis soluciones del cálculo de una interacción
+se relacionaban como los vértices de un prisma triangular. Pero para
+distinguir las fuerzas que observamos cambiamos la manera en que se
+mezclan dos direcciones de carga con las vibraciones de la cuerda.
+¿Qué queda del prisma después de ese cambio?
+
+**Comprobado por código.** De sus doce operaciones, solo quedan dejar
+todo en su sitio y una reflexión. Esta deja quietos dos vértices e
+intercambia los otros cuatro por parejas. Al medir cuánto se proyecta
+cada solución sobre el plano que cambia encontramos exactamente el mismo
+reparto. El cálculo distingue así cuatro grupos de contribuciones. No
+son cuatro familias de partículas.
+
+También hemos comprobado que el giro completo de la red permite todavía
+cuatro repartos de signos cuando fijamos el signo total. El siguiente
+paso es averiguar cómo combina la cuerda las contribuciones de cada
+pareja. De eso depende que se refuercen o se cancelen.
+
+## 19 de diciembre (decimoséptima sesión): el prisma admite una elección común de signos
 
 Una reflexión puede dejar una carga en su sitio y aun así cambiar el
 signo del estado cuántico. Si dos recorridos llevan a la misma carga

@@ -16446,3 +16446,27 @@ depends_on = ["R2374", "R2382"]
 claim_issue = 773
 assumptions = ["Six marks zero through five, holomorphic base maps only, opposite Gram check by intervals"]
 evidence = ["tests/test_tri_cycle_block.py::test_six_mark_reflection", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2385"
+title = "All three axial labels close with fixed row 80 and four independent moving kernels of total index 81 in sheet weights"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2330", "R2334", "R2335", "R2377"]
+claim_issue = 775
+assumptions = ["Enhanced sheet frame, ordered axial legs, fixed average of 80, simultaneous integral conjugation"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2386"
+title = "Pure exchanges translate nine ternary directions and span all four sheet difference characters"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2385", "R2335"]
+claim_issue = 776
+assumptions = ["Moving differences modulo rotation differences, no assertion of equal physical weights"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]

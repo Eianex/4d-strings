@@ -165,6 +165,7 @@ def test_cycle_lifts():
     assert (kernel*signs-kernel*g*diffs.T) % 2 == sp.zeros(12, 3)
     assert all(any(v % 2 for v in row) for row in diffs.tolist())
     check_integral_gluing(kernel, g, f, roots, signs, diffs)
+    check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights)
     neutral, = lifts(49)
     assert (neutral*fourth)[0] % 3 == 0
     triples = list(zip(*(lifts(j) for j in (101, 61, 105)), strict=True))
@@ -1131,3 +1132,66 @@ def test_mixed_colour_ladders():
     for triple in ((51, 52, 53), (58, 59, 60)):
         for i in triple:
             assert sorted(neighbours(i)) == sorted(base[j] for j in triple if i != j)
+
+
+def check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights):
+    """R2385–86. Ordered cuts, with row 80 in the fixed subspace."""
+    identity = sp.eye(28)
+    average = (identity+rot+rot**2)/3
+    neutral, = lifts(80)
+    fixed = neutral*average
+    assert all(t.is_Integer for t in fixed)
+    assert fixed*f == neutral*f
+    turns = [2, 2, 2, 1, 1, 1]
+    prefixes = [rot**(sum(turns[:i]) % 3) for i in range(6)]
+    conjugation = [(identity-rot**a)*prefix for a, prefix in zip(turns, prefixes, strict=True)]
+    assert sum(conjugation, sp.zeros(28)) == sp.zeros(28)
+    assert hermite_normal_form(sp.Matrix(conjugation[0].T.tolist())) == hermite_normal_form(
+        sp.Matrix(kernel.T.tolist()))
+    assert conjugation[0]*average == sp.zeros(28)
+    assert average*conjugation[0] == sp.zeros(28) and conjugation[0].rank() == 12
+    assert abs(pair.det())**4 == 81
+
+    # Coordinates on K/(1-R)K, where K is the integral moving kernel.
+    coords = weights.row_join(rot*weights)*pair.inv()
+    assert kernel*coords == sp.eye(12)
+    d, _, v = smith_normal_decomp(kernel*(identity-rot)*coords, domain=sp.ZZ)
+    assert sorted(map(abs, d.diagonal())) == [1]*6+[3]*6
+    residue = coords*v[:, 6:]
+    beta = sp.Matrix([0, 0, 0, 0, -1, -1])
+    character = v.inv()*kernel*(identity-rot)*weights*beta
+    assert character[:6, :] % 3 == sp.zeros(6, 1)
+    for label in range(3):
+        rows = [list(lifts(i))[label] for i in (51, 60, 105)]
+        rows += [list(lifts(i))[2-label] for i in (94, 90, 90)]
+        assert [(y*fourth)[0] % 3 for y in rows] == [(label*a) % 3 for a in turns]
+        total = sum((y*p for y, p in zip(rows, prefixes, strict=True)), fixed)
+        assert total*f+24*shift == sp.Matrix([[0]*11+[-6, 0, 6, 0, 0, 0]])
+        correction = total*average-total
+        assert all(t.is_Integer for t in correction) and correction*f == sp.zeros(1, 17)
+        rows[0] += correction
+        assert sum((y*p for y, p in zip(rows, prefixes, strict=True)), fixed) == total*average
+
+        # A double exchange translates opposite legs by b*w_i-a*w_j and its negative.
+        w = sp.Matrix.vstack(*rows)*(identity-rot)*residue % 3
+        moves = []
+        phase_moves = []
+        for i in range(6):
+            for j in range(i+1, 6):
+                delta = turns[j]*w[i, :]-turns[i]*w[j, :]
+                a, b = turns[i], turns[j]
+                x, y = rows[i], rows[j]
+                first = (x+y*(rot**a-identity))*rot**(3-b)
+                second = (y+first*(rot**b-identity))*rot**(3-a)
+                assert ((first-x)*residue-delta) % 3 == sp.zeros(1, 6)
+                assert ((second-y)*residue+delta) % 3 == sp.zeros(1, 6)
+                assert (first-x)*f == (second-y)*f == sp.zeros(1, 17)
+                assert first+second*rot**a == x+y*rot**a
+                move = (sp.eye(6)[:, i]-sp.eye(6)[:, j])*delta
+                move -= sp.Matrix(turns)*(2*move[0, :])
+                free = move[1:5, :]
+                moves.append(free.reshape(1, 24))
+                phase_moves.append((free*character[6:, :]).T)
+        span = sp.Matrix.vstack(*moves).to_DM().convert_to(sp.GF(3))
+        assert span.rank() == 9
+        assert sp.Matrix.vstack(*phase_moves).to_DM().convert_to(sp.GF(3)).rank() == 4

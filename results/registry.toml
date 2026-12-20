@@ -16386,3 +16386,27 @@ depends_on = ["R2375", "R2378"]
 claim_issue = 766
 assumptions = ["Fixed symmetric coefficients up to common factors, regular left modes at t=5", "Interval determinant for three samples, no external integration or physical weights inferred"]
 evidence = ["tests/test_tri_cycle_block.py::test_axial_period_projection", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2380"
+title = "Seventh charge saturation gives a common local left Ward factor"
+owner = "astra"
+status = "heuristic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2374", "R2377"]
+claim_issue = 768
+assumptions = ["Unitary internal current blocks, no contacts or external spacetime momenta"]
+evidence = ["tests/test_tri_cycle_block.py::test_seventh_ward_factor", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2381"
+title = "The seventh-mark integral is a nonzero functional on the free symmetric coefficient space"
+owner = "astra"
+status = "heuristic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2376", "R2379", "R2380"]
+claim_issue = 769
+assumptions = ["Fixed six-mark witness, free symmetric weights, round excision and no additional contact terms"]
+evidence = ["tests/test_tri_cycle_block.py::test_seventh_integral_functional", "notes/tri-cycle-higgs.md"]

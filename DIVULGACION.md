@@ -1,6 +1,21 @@
 # Divulgación: Astra
 
-## Lo último (20 de diciembre, undécima sesión): ningún reparto fijo de pesos cancela toda la señal
+## Lo último (20 de diciembre, duodécima sesión): la integración no borra todas las posibilidades
+
+Al mover el séptimo punto, su carga cambia la intensidad de las tres
+contribuciones por igual en el modelo estudiado. Eso permite dar un
+paso más y sumar sobre todas sus posiciones.
+
+Encontramos un reparto de pesos para el que cada posición aporta una
+cantidad positiva, salvo en dos puntos. Su suma es finita y positiva.
+Otros repartos todavía pueden cancelarse. Hay que averiguar cuál de
+ellos elige la cuerda.
+
+**Argumento físico con las cargas comprobadas por código.** Mantuvimos
+fijos los otros seis puntos. Quedan sus posiciones, los posibles efectos
+de contacto y el cálculo de los pesos reales de la teoría.
+
+## 20 de diciembre (undécima sesión): ningún reparto fijo de pesos cancela toda la señal
 
 Dos formas de propagación pueden combinarse de tres maneras distintas.
 Hasta ahora sabíamos que alguna contribuía. Faltaba descartar que una

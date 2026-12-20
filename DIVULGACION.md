@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## Las dos formas locales de W18 no se cancelan internamente
+
+El cálculo ya incluye las tres coordenadas complejas de
+cada forma local. Los dos recintos excluyen cero incluso
+después de incluir los bordes singulares. Que cada pieza
+sobreviva su propia integración no garantiza que sobreviva
+la amplitud completa al volver a unir las piezas.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-FORMA-CERTIFICADA.md).
+
 ## W18: quedan dos dimensiones reales de integración local
 
 La integral que describe la forma de la terna ya no tiene

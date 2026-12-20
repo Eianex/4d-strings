@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, certificado de las formas W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe, Opus-high
+08a8e51, Opus-b 92e481b, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y PRs hasta #723 sin duplicación.
+Plegado S3, fase exacta X, contraste Arb de 48 imágenes,
+34 152 celdas Gauss–Legendre y cota de colas 6.219.
+X en [−588,−572]+i[997,1013], Y en [−285,−269]+i[−838,−822].
+Ambos no nulos, sólo formas locales. Falta coser y promediar.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-FORMA-CERTIFICADA.md).
+
 ## 2026-12-20 UTC · B46 SU9, períodos de la forma W18
 
 Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),

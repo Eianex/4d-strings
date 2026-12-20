@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: dos integrales locales W18 no nulas
+
+Plegado por las seis permutaciones de las ramas y 34 152
+celdas certifican enteramente las formas X e Y. Las dos
+excluyen cero; X tiene además su fase fijada por simetría.
+Faltan la variable normal, la geometría exterior y el
+promedio angular para la amplitud W18.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-FORMA-CERTIFICADA.md).
+
 ## SU9 estrella: reducción a un parámetro complejo de W18
 
 Los dos ordinarios de la forma aislada se integran por períodos

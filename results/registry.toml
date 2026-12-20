@@ -16170,3 +16170,51 @@ depends_on = ["R2360"]
 claim_issue = 742
 assumptions = ["Enhanced support and basis hypotheses of R2360, generic independent orbit coefficients for sharpness", "Quartic case keeps C and Higgs on the same axis and varies V alone in both transverse components"]
 evidence = ["tests/test_tri_cycle_block.py::test_common_axis_determinant", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2362"
+title = "Regular mixed doublet zeros exist on the axial source slice without fixing the up Higgs"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2323", "R2324", "R2325", "R2361"]
+claim_issue = 744
+assumptions = ["Free effective tensors, distinct coefficients for each nonzero tilt"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_axial_doublet_zero", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2363"
+title = "A comparable Higgs tilt preserves quartic order generically while an allowed mixed term can fill the zero"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2361", "R2325"]
+claim_issue = 745
+assumptions = ["Symmetric tilt path and enhanced cyclic support with one optional effective perturbation, no amplitude inferred"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_higgs_tilt", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2364"
+title = "Two locally independent conditions characterize axial source and determinant zeros at restricted source rank three"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2362"]
+claim_issue = 746
+assumptions = ["Complex effective coefficients and trivial clock character, prior to solving the remaining doublet equation"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_axial_compatibility", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2365"
+title = "Two interior right channels survive the alternating sum for a single root insertion on equal labels"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2319", "R2327", "R2363"]
+claim_issue = 747
+assumptions = ["Separated interior right insertions, alternating locality prescription and enhanced momentum basis", "Individual channels before relative phases, left block, contacts and integration"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_first_insertion", "notes/tri-cycle-higgs.md"]

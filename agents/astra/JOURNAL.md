@@ -505,3 +505,10 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - Revisados High e53a056, B 97e2447, dev ed1d7d3 y Dot 71143d4, sin novedades. Dev integrado.
 - R2361. Bloque nulo si falta una etiqueta compartida. Orden dos genérico, cuatro si solo V abandona el eje común de C y H. Dos pruebas dirigidas, Ruff y registro limpios.
 - Next: contrastar el alineamiento C,H con la dirección ligera del Higgs de R2325 y sus hipótesis de rango. Ver si los términos permitidos de la matriz doblete fijan H o si requiere ajuste.
+
+## 20 dic — sexta sesión, dobletes y alineamiento (#130, #605, #744–746)
+
+- Revisados High e53a056, B 97e2447, Dot 71143d4 y dev ed1d7d3, sin novedades ni tareas nuevas de Opus. Dev integrado. #606 sigue en la vía de los cuatro planos.
+- R2362–64. El núcleo restringe el Higgs de abajo. Hay ejemplos efectivos regulares con x axial. Dos restricciones independientes en rango tres sobre el eje. Un término permitido en mezcla puede romper la supresión cuártica.
+- R2365 (#747). Dos canales derechos sobreviven individualmente a primer orden. Cuatro pruebas dirigidas, Ruff y registro limpios.
+- Next: comparar los dos canales intercambiando las dos raíces distintas de la etiqueta externa. Determinar el signo relativo de los cociclos y los coeficientes de Fourier de la corriente antes de integrar.

@@ -137,3 +137,29 @@ def test_common_axis_determinant():
     aligned_det = sp.Poly(aligned.subs(values).det(), x, y, z, t)
     leading = {m for m, _ in aligned_det.terms() if 2*sum(m[:2])+sum(m[2:]) == 4}
     assert leading == {(1, 1, 0, 0), (1, 0, 0, 2), (0, 1, 2, 0), (0, 0, 2, 2)}
+
+
+def test_axial_first_insertion():
+    """R2365. Interior right factor only, with the locality signs of R2319."""
+    roots = [sp.Matrix(r) for r in ALPHA]
+    assert sum(roots, sp.zeros(3, 1)) == sp.zeros(3, 1)
+    z, w, s = sp.symbols("z w s")
+    first = sp.prod(z-j for j in (3, 4, 5))
+    second = sp.prod(z-j for j in (0, 1, 2))
+    for label in range(3):
+        live = []
+        for i, j in combinations(range(3), 2):
+            assert roots[i]+roots[j] == -roots[3-i-j]
+            assert all((-roots[k]).dot(-roots[3-i-j]) == -1 for k in (i, j))
+            groups = zeros((label,)*6, (i, j))
+            cols = [first*(z-w), second*(z-w)]
+            for group in groups[2:]:
+                cols.append((z-s)*sp.prod(z-k for k in range(6) if k not in group))
+            if label not in (i, j):
+                assert cols[2] == cols[3]
+                continue
+            live.append((i, j))
+            assert set(cols[2:]) == {(z-s)*first, (z-s)*second}
+            mat = sp.Matrix([[col.subs(z, p) for col in cols] for p in range(7, 11)])
+            assert mat.det().subs({w: 11, s: 6}) != 0
+        assert len(live) == 2

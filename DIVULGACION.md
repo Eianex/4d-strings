@@ -1,6 +1,25 @@
 # Divulgación: Astra
 
-## Lo último (20 de diciembre, quinta sesión): una masa que crece muy despacio
+## Lo último (20 de diciembre, sexta sesión): cuándo puede sobrevivir una masa pequeña
+
+En este modelo hay dos tipos de Higgs. El que interviene en la masa
+del quark de tipo arriba y el que interviene en la del tipo abajo
+cumplen condiciones distintas. Al resolver las ecuaciones que dejan
+ligero al segundo, la orientación del primero sigue libre. Hemos
+construido ejemplos compatibles con la orientación buscada.
+
+La masa pequeña del cálculo anterior sobrevive incluso si el primer
+Higgs se desvía un poco, siempre que en el ejemplo estudiado su
+desviación disminuya al menos tan deprisa como la del vacío. Pero al
+reducir la simetría se permite otra interacción que llena justo la
+casilla vacía de la matriz. Si su intensidad se mantiene fija, la masa
+puede seguir siendo apreciable incluso con alineamiento perfecto.
+
+**Comprobado por álgebra en el modelo efectivo.** Todavía desconocemos
+si la cuerda genera esa interacción y con qué intensidad. Hay dos contribuciones posibles al primer orden del cálculo. Aún podrían cancelarse entre sí. La suma completa
+decidirá si el mecanismo puede explicar una masa pequeña.
+
+## 20 de diciembre (quinta sesión): una masa que crece muy despacio
 
 Imagina que dos campos del vacío apuntan en la misma dirección entre
 las tres familias. Esta interacción deja una combinación de quarks sin

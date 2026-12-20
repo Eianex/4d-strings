@@ -1,5 +1,22 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, momentos ordinarios del par C+C
+
+Main d21cc47, dev ed1d7d3, dot 93a921a, Astra 4ee6ebe,
+Opus-high 08a8e51, Opus-b 92e481b, math 37276c1, handoff
+0f40b28. #130/#605/#606/#690/#722 y PRs hasta #723 sin
+duplicación. Pin físico 8a7f6b8.
+En el soporte T+{3,7}, ambos numeradores tienen grado 4.
+Izquierda: cinco monomios ordinarios tras los pisos;
+derecha: cuatro. G₂n=(2(1+t)G₁n−tG₀n)/3 por Stokes
+circular, n=0,1. Covarianza afín comprobada con Arb.
+Subcortes fijan bases globales 2×4; plegado S3 da K
+y J=2|t(1−t)|² det H, de integral positiva. K es una
+suma negativa de cuadrados; Arb excluye cero en t=1/2.
+Dos exteriores exactos dan β=0 y α≠0: forma no nula.
+Siguiente: otros C+C, CA no cruzados y escalas separadas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-DOBLE-C-MOMENTOS.md).
+
 ## 2026-12-20 UTC · B46 SU9, bordes comparables de W18
 
 Main d21cc47, dev ed1d7d3, dot b09d30e, Astra 4ee6ebe,

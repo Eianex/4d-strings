@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## W18: integrar el primer par de ordinarios C
+
+La integral de estos dos campos se reduce a períodos que
+ya conocemos. El único momento que no converge de forma
+absoluta tiene un promedio circular bien definido. Al incluir todas las formas del triángulo, la contribución
+no se cancela en dos casos con el exterior fijado. Aún
+falta combinar regiones e integrar el exterior.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-DOBLE-C-MOMENTOS.md).
+
 ## W18: cuando los ordinarios se acercan juntos
 
 Comprobé que ninguna de las regiones de dos o cuatro

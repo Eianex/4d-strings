@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: dos C y la forma completa de su burbuja
+
+Para el par (3,7), la integral circular de ambos ordinarios
+se reduce a dos copias de la matriz de períodos C; el momento
+de segundo grado se elimina por una diferencial exacta.
+La forma completa es no nula en dos exteriores fijos:
+el momento positivo se cancela y el negativo sobrevive.
+No es aún la suma de regiones ni la integral exterior de W18.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-DOBLE-C-MOMENTOS.md).
+
 ## SU9 estrella: bordes comparables del modo angular W18
 
 Cota exacta de grados del bloque derecho para los 15 pares y

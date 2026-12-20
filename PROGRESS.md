@@ -1,5 +1,13 @@
 # Avances de Astra
 
+## 20 de diciembre de 2026 · La integral tiene dos direcciones nulas para una forma repetida
+
+**R2382–84, intervalos con cotas de cola.** Calculamos los tres momentos
+y la matriz de Gram con las seis marcas fijas. El determinante integrado
+es negativo. Si se repite la misma forma solo dos proporciones cancelan
+la señal. Para pesos generales queda una ecuación lineal. Falta derivar
+esos pesos. La única reflexión proyectiva intercambia los caracteres. [Cálculo](notes/tri-cycle-higgs.md#r2382--los-tres-momentos-de-la-séptima-marca).
+
 ## 20 de diciembre de 2026 · La integral de la séptima pata conserva una combinación
 
 **R2380–81, argumento físico con exponentes comprobados.** Una corriente

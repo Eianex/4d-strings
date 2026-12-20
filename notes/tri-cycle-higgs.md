@@ -925,3 +925,94 @@ una condición lineal compleja de cancelación, con núcleo de dimensión
 dos en el espacio de pesos libres. Esto **no** demuestra que el vector
 físico esté fuera del núcleo. Faltan los coeficientes del pegado,
 contactos y la integral sobre las restantes posiciones.
+
+## R2382 · Los tres momentos de la séptima marca
+
+**Cotas numéricas en la geometría de R2381.** Usamos medida plana
+sin dividir por π. Para una lista de seis enteros aⱼ escribimos
+
+    f(z) = ∏ⱼ (z−j) elevado a −aⱼ/6,
+    Gₘₙ = ∫ zᵐ conjugado(zⁿ) |f(z)|² d²z.
+
+Usamos a=(5,5,2,4,4,4) hasta grado dos para la séptima marca y
+a=(2,2,2,4,4,4) hasta grado uno para la matriz de Gram de R2376.
+En ambos casos cada exponente singular de f es menor que uno en
+magnitud y cada forma decae al menos cuadráticamente en infinito.
+
+Tomamos las ramas desde el semiplano superior. Sea Iᵢₘ la integral de
+xᵐ |f(x)| entre i e i+1, para i de cero a cuatro. Entonces
+
+    Gₘₙ = Σᵢ<ⱼ Iᵢₘ Iⱼₙ sen[π(aᵢ₊₁ + … + aⱼ)/6].
+
+Para verlo, tomamos una primitiva de zᵐf que empieza en el infinito
+negativo. Por Stokes, el área superior es i/2 veces la integral de la
+primitiva contra la forma conjugada sobre la recta orientada hacia la
+derecha. La letra i aquí es la unidad imaginaria. El área inferior es
+la conjugada. Por tanto se toma la parte imaginaria con signo menos.
+Dentro de cada intervalo los dos factores tienen fases opuestas y la
+parte local es real. De los intervalos anteriores solo importa la fase
+relativa, que da el seno indicado. Los dos intervalos exteriores tienen
+fase real porque la suma de exponentes es entera. La primitiva vuelve
+a cero al cerrar por infinito, así que las contribuciones que involucran
+un extremo exterior desaparecen al sumar. Los arcos en las marcas se
+anulan por integrabilidad. Comprobamos la suma imaginaria nula y la
+simetría de ambas matrices como controles.
+
+Las integrales reales usan el desarrollo de R2378 con denominador seis.
+La cota de cola antes de la constante pasa a 18·4⁵·(2/3)¹³³ porque el
+peor peso tiene integral seis. La raíz sexta se encierra por suelo
+entero a escala 10³². Usamos intervalos de 44 cifras decimales.
+
+Los tres momentos de W(s) s(s−1) contra 1, la conjugada de s y su
+cuadrado son G₂ₙ−G₁ₙ. Los extremos inferiores siguientes tienen
+anchura de intervalo 10 elevado a −15:
+
+    2.139609278093135
+    7.980353348158311
+    30.493062140720802
+
+## R2383 · La condición que deben cumplir los pesos
+
+**Cálculo con intervalos, condicionado a R2376–81.** Interpolamos M
+en −2, −1 y 6 como en R2370, ahora en las coordenadas de R2371.
+Sustituimos las potencias de la variable conjugada por los tres
+momentos anteriores. Multiplicamos por la proyección U de R2378 y
+por la matriz de Gram de las dos formas regulares, en ese orden en
+ambas patas. Todas las matrices de esta evaluación son reales.
+La matriz simétrica resultante K, en la normalización sin factores
+comunes, tiene entradas aproximadas
+
+    K₀₀ = −145090.215
+    K₀₁ = −662992.583
+    K₁₁ = −2452025.181
+
+Su determinante está entre −83794305173 y −83794305172. La forma
+real es indefinida. Para coeficientes simétricos C en la base η₀,η₁,
+la cancelación exige C₀₀ K₀₀ + 2 C₀₁ K₀₁ + C₁₁ K₁₁ = 0. No hay
+suposición de positividad de C. Si ambas inserciones aportan la
+misma forma (z−r)η₀, se pide K₀₀ r²−2 K₀₁ r+K₁₁ = 0. Hay exactamente
+dos raíces, una entre 2.574399 y 2.574400 y otra entre 6.564640 y
+6.564641. La dirección η₀ tampoco anula la forma.
+
+Estos números dependen de la base y las posiciones. Las raíces son
+razones de coeficientes de una forma repetida, no puntos de integración
+ni masas. Una suma de productos de formas diferentes puede cancelarse
+sin satisfacer ninguna de esas dos razones. No se han determinado los
+pesos de la cuerda ni la integral sobre las seis marcas restantes.
+
+## R2384 · La reflexión cambia el carácter
+
+**Enumeración exacta y contraste por intervalos.** Las imágenes de
+0,1,2 determinan una transformación de Möbius. De las 120 ternas
+ordenadas distintas entre las seis marcas solo la identidad y z ↦ 5−z
+conservan el conjunto completo. La segunda intercambia A y B con un
+signo común. Lleva F a su inversa salvo fase y pasa las dos formas η
+a las del carácter opuesto. La matriz sobre los polinomios 1,z tiene
+filas (1,0) y (5,−1). La congruencia correspondiente reproduce por
+intervalos la matriz de Gram opuesta calculada independientemente.
+
+La permutación invierte los sectores módulo tres. Pero los sectores
+completos 2,2,5,4,4,4 ni siquiera tienen el mismo multiconjunto que
+sus negativos módulo seis. La reflexión sola no identifica los dos
+bloques físicos ni impone una proporción nula de R2383. No se han
+clasificado simetrías internas adicionales ni mapas antiholomorfos.

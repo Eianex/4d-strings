@@ -399,3 +399,86 @@ Por tanto dos canales individuales sobreviven a la suma alternada de
 órdenes. No se han sumado entre sí. Quedan sus coeficientes de corriente,
 cociclos, bloque izquierdo, contactos e integración. Esta cuenta no
 demuestra que δ tenga una derivada física distinta de cero.
+
+## R2366 · Signo relativo con una inserción
+
+**Álgebra exacta en el bloque derecho separado.** Usamos R2365, el
+cociclo bilineal de la red de raíces y un mismo marco de Fourier para
+la corriente bosónica del cambio de imagen y la deformación de R2327.
+Colocamos juntas las corrientes en el orden de operadores, antes de
+las patas externas. Su momento total en este plano es cero. Así, en
+una extensión bimultiplicativa, sus fases cruzadas con las patas
+externas se cancelan. No estamos reconstruyendo los cociclos del
+operador torcido completo.
+
+Llamamos α₀, α₁, α₂ a las raíces cíclicas de R2318, con suma cero.
+En coordenadas de las dos primeras, el cociclo de dos raíces r y s
+tiene signo de exponente rᵀEs, con filas de E iguales a (1,0) y
+(−1,1). La suma de E y su traspuesta es la métrica. Intercambiar
+dos raíces distintas cambia el signo porque su producto es −1.
+
+En la base de Fourier, las dos diagonales de R2327 pasan a las matrices
+de los ciclos inversos. En particular la corriente de deformación con
+raíces negativas es proporcional a la corriente bosónica negativa
+de cambio de imagen. Esta proporcionalidad también se sigue de que
+la dirección propia correspondiente en el Cartan original es única.
+Aunque se redefina la fase de cada raíz, cada término de primer orden
+contiene las tres negativas una vez y lleva el mismo producto.
+
+Fijamos la etiqueta externa cero por ciclicidad. Para cada orden de
+posiciones, cambiar las etiquetas 1 y 2 conserva todos los exponentes
+de posición, incluidos los de las patas externas. No se intercambian
+las posiciones ni sus factores de fermiones. La palabra de tres raíces
+cambia de signo. Por tanto **los dos canales de R2365 se cancelan**
+si comparten los factores restantes. La otra orientación de la
+deformación no conserva el momento en este orden.
+
+## R2367 · Paridad de la suma y testigo de segundo orden
+
+**Simbólico para productos separados de las mismas corrientes.** Sean
+m y p las cantidades de inserciones negativas y positivas, sin contar
+los dos cambios de imagen negativos. Por conservación de momento, el
+exceso de negativas sobre positivas en cada etiqueta es el mismo
+entero T, con 3T = 2+m−p. Los coeficientes de raíz se pueden tomar
+iguales en el marco de Fourier, con signos de base absorbidos en los
+operadores. En otra normalización unitaria, los factores conjugados
+se compensan por parejas y queda la misma potencia T del producto
+de las tres fases.
+
+La reflexión 1 ↔ 2 invierte el signo del cociclo por cada par de
+etiquetas distintas, cualquiera que sea la orientación. Si nᵢ cuenta
+ambos signos en la etiqueta i, el exponente es
+n₀n₁+n₀n₂+n₁n₂. Cada nᵢ tiene la paridad de T. Por ello la suma
+se anula para T impar, en particular para todo orden impar en estas
+inserciones. Esto no incluye contactos, cambios de estados ni otros
+vértices de deformación.
+
+A orden dos solo caben dos positivas. Si los cambios de imagen usan
+i y j, las inserciones en w e y reciben ese mismo par en cualquier
+orden, incluyendo etiquetas repetidas. Para reproducir la suma:
+
+- Se eligen dos de las cuatro posiciones auxiliares para el segundo
+  plano. Se alternan las otras dos como en R2319 y se incluye el signo
+  de la permutación que separa planos.
+- Quitamos el denominador común de Vandermonde. Para i=j queda el cubo
+  de la diferencia de las dos posiciones del segundo plano, porque su
+  exponente pasa de −1 a 2. Para i distinto de j el signo del cociclo
+  es negativo si las positivas siguen el mismo orden y positivo si
+  lo invierten. Para i=j es positivo.
+- Los exponentes entre corrientes negativas y positivas son −2 si
+  coinciden las etiquetas y 1 si difieren. Entre positivas son 2 o −1.
+  Con los cúbicos A y B de R2365 se retira de cada positiva el factor
+  común (A/B) elevado a un tercio. La etiqueta cero conserva B/A.
+
+Con las patas en 0 a 6 y posiciones auxiliares 7 a 10, w=11 e y=12,
+la suma reducida es 172167052633/49. Es un testigo de no anulación,
+sin significado de masa. Como control, para y fijo el denominador
+común en w es A(w)(w−y) por el cuadrado del producto de las cuatro
+diferencias con las posiciones auxiliares. Tiene grado doce y cada
+término cae al menos como el inverso del cuadrado. Reconstruimos el
+numerador por once evaluaciones racionales y comprobamos otra fuera
+de la muestra. El polo en w=y desaparece. Al reponer la potencia común
+los cuatro polos auxiliares son dobles sin residuo simple, como cabe
+esperar de las corrientes de Cartan. Los polos dobles obligan a tratar
+el contacto antes de interpretar una integral. No se deduce una
+corrección física de segundo orden.

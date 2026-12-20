@@ -163,3 +163,97 @@ def test_axial_first_insertion():
             mat = sp.Matrix([[col.subs(z, p) for col in cols] for p in range(7, 11)])
             assert mat.det().subs({w: 11, s: 6}) != 0
         assert len(live) == 2
+
+
+def test_axial_fourier_and_parity():
+    """R2366–67. Shared Fourier frame and root cocycle before integration."""
+    from itertools import product
+
+    z = sp.Symbol("z")
+    fourier = sp.Matrix(3, 3, lambda i, j: z**(i*j))
+    dual = sp.Matrix(3, 3, lambda i, j: z**((-i*j) % 3))/3
+    for k in (1, 2):
+        current = dual*sp.diag(1, z**k, z**(2*k))*fourier
+        shift = sp.Matrix(3, 3, lambda i, j, k=k: int((i-j) % 3 == k))
+        assert all(sp.rem(sp.expand(v), z**2+z+1, z) == 0 for v in current-shift)
+
+    # In simple root coordinates alpha_2 = -alpha_0-alpha_1.
+    e = sp.Matrix([[1, 0], [-1, 1]])
+    roots = [sp.Matrix(r) for r in ((1, 0), (0, 1), (-1, -1))]
+    assert sp.Matrix(ALPHA)*sp.Matrix(ALPHA).T == sp.Matrix(
+        3, 3, lambda i, j: roots[i].dot((e+e.T)*roots[j]))
+
+    def sign(word):
+        return (-1)**sum(roots[i].dot(e*roots[j]) for i, j in combinations(word, 2))
+
+    for word in permutations(range(3)):
+        for fixed in range(3):
+            swap = tuple((2*fixed-i) % 3 for i in word)
+            assert sign(word) == -sign(swap)
+    # Any word reduces to three multiplicity parities after sorting.
+    for counts in product(range(2), repeat=3):
+        word = tuple(i for i, n in enumerate(counts) for _ in range(n))
+        swap = tuple((-i) % 3 for i in word)
+        assert sign(word)*sign(swap) == (-1)**sum(i*j for i, j in combinations(counts, 2))
+    for i, j in product(range(3), repeat=2):
+        assert sign((i, j, i, j)) == (-1 if i != j else 1)
+        assert sign((i, j, j, i)) == 1
+
+
+def axial_quadratic(positions, w, y):
+    """Two positive roots. Strip the common fractional powers and Vandermonde."""
+    from itertools import product
+
+    def column(z, group):
+        return prod(z-j for j in group)
+
+    def external(z, i):
+        # Relative to a positive insertion with label different from zero.
+        return column(z, range(3))/column(z, range(3, 6)) if i == 0 else 1
+
+    total = 0
+    for p, q in combinations(range(4), 2):
+        a, b = [positions[j] for j in range(4) if j not in (p, q)]
+        c, d = positions[p], positions[q]
+        first = column(a, (3, 4, 5))*column(b, (0, 1, 2))
+        first -= column(b, (3, 4, 5))*column(a, (0, 1, 2))
+        for i, j in product(range(3), repeat=2):
+            groups = zeros((0,)*6, (i, j))
+            base = (-1)**(p+q+1)*first*column(c, groups[2])*column(d, groups[3])
+            if i == j:
+                base *= (c-d)**3
+            for k, l_idx in {(i, j), (j, i)}:
+                term = base*external(w, k)*external(y, l_idx)
+                term *= (w-y)**(2 if i == j else -1)
+                for pos, index in ((c, i), (d, j)):
+                    for point, label in ((w, k), (y, l_idx)):
+                        term *= (pos-point)**(-2 if index == label else 1)
+                total += -term if i != j and i == k else term
+    return total
+
+
+def test_axial_two_insertions():
+    """R2367. Full relative sum at a separated witness."""
+    positions = tuple(map(sp.Integer, range(7, 11)))
+    w, y = sp.Integer(11), sp.Integer(12)
+    total = axial_quadratic(positions, w, y)
+    assert total == sp.Rational(172167052633, 49)
+    assert total != 0 and total == axial_quadratic(positions, y, w)
+    assert total == -axial_quadratic(positions[1::-1]+positions[2:], w, y)
+    # Equal-chirality Cartan currents have no pole with one another.
+    z = sp.Symbol("z")
+    # Common denominator of degree 12, every term is O(z^-2).
+    # Eleven regular samples reconstruct the numerator exactly.
+    denominator = (z-y)*prod(z-i for i in range(3, 6))*prod((z-i)**2 for i in positions)
+    samples = [(i, denominator.subs(z, i)*axial_quadratic(positions, i, y))
+               for i in map(sp.Integer, range(13, 24))]
+    reduced = sp.cancel(sp.interpolate(samples, z)/denominator)
+    assert reduced.subs(z, w) == total
+    assert reduced.subs(z, y).is_finite
+    # Restore the common fractional factor (A/B)^(1/3) before testing
+    # that the simple residues at picture positions vanish.
+    log_derivative = sum(1/(z-i) for i in range(3, 6))/3-sum(1/(z-i) for i in range(3))/3
+    for point in positions:
+        regular = sp.cancel((z-point)**2*reduced)
+        assert regular.subs(z, point).is_finite and regular.subs(z, point) != 0
+        assert (regular.diff(z)+log_derivative*regular).subs(z, point) == 0

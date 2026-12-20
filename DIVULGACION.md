@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## W18: los seis pares mixtos no cruzados aportan
+
+Los seis pares sobreviven por separado al integrar los
+ordinarios y toda la forma interna, en dos configuraciones
+exteriores. Esto incluye los cuatro pares con un fermión.
+No descarta que las regiones se cancelen al sumarlas.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CENSO-MIXTO.md).
+
 ## W18: el primer par mixto C+A
 
 El par mixto se puede integrar con el mismo método que

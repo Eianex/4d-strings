@@ -1,5 +1,20 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, los seis C+A no cruzados
+
+Main d21cc47, dev ed1d7d3, dot 37d7f74, Astra 4ee6ebe,
+Opus-high 08a8e51, Opus-b 92e481b, math 37276c1, handoff
+0f40b28. #130/#605/#606/#690 y PRs hasta #723 sin
+solapamiento. Pin físico 8a7f6b8.
+Los seis tienen bases 3×4, mínimo combinado propio 7/3
+y cuatro momentos formales comunes. Reflexión de los
+dos escalares validada en todos los subcortes y bases.
+En testigos, r₂=−r₀ y r₁+r₃=r₀; plano de dos momentos.
+Residuos de los cinco nuevos: 527/257, 583/852,
+584/229, 746/655, 910/124 (mod 1009). Todos no nulos.
+Nuevo control: |∫(K₁−K₂)W|<2∫K₀W por espectro (0,4).
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CENSO-MIXTO.md).
+
 ## 2026-12-20 UTC · B46 SU9, par mixto no cruzado C+A
 
 Main d21cc47, dev ed1d7d3, dot 562e273, Astra 4ee6ebe,

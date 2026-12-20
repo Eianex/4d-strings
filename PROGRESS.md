@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: los seis pares C+A no cruzados
+
+Bases exactas 3×4 en los seis soportes; todos se pliegan al
+mismo espacio formal de cuatro momentos. En dos exteriores
+fijos, cada par retiene sólo dos momentos reales y no se anula
+al integrar ordinarios y forma. Se verifica la reflexión de
+los dos pares escalares sin identificar sus bloques exteriores.
+No se afirma que la suma de regiones de W18 sea no nula.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CENSO-MIXTO.md).
+
 ## SU9 estrella: forma proyectada del par mixto (3,16)
 
 En el soporte no cruzado C+A, los momentos ordinarios de C

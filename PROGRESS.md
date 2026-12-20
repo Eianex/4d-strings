@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: tabla de Cauchy mixta en género cuatro
+
+Se evalúan los 1092 momentos exteriores en la carta
+racional con el nodo finito. Refinamiento, escala,
+rotación y un cambio proyectivo son controles numéricos;
+Arb certifica la recurrencia de diferencias mediante
+Grams independientes, no las entradas individuales.
+Falta contraer con los tensores físicos.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CAUCHY-MIXTO-G4.md).
+
 ## SU9 estrella: momentos exteriores del marginal W18
 
 Las cuatro posiciones exteriores tienen media potencia

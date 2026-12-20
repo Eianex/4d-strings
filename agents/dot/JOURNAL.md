@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, tabla numérica exterior W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),
+Opus-high 08a8e51, Opus-b 92e481b. #130/#605/#606,
+#690 y PRs hasta #723 sin duplicación del cálculo.
+Carta de diez raíces con nodo de peso 1/2 también
+para C. El jet m+n≥1 retira el polo nodal de
+la primitiva de Hermite. 1092 entradas numéricas;
+error relativo proyectivo máximo 1.5e−8 por entrada.
+Diferencias con recintos independientes de Grams Arb;
+sin recintos individuales ni contracción física.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CAUCHY-MIXTO-G4.md).
+
 ## 2026-12-20 UTC · B46 SU9, exterior del marginal W18
 
 Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),

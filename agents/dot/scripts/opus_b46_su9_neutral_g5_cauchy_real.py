@@ -16,9 +16,12 @@ from opus_b46_su9_neutral_g5_cauchy_complex import rule
 from opus_b46_su9_neutral_g5_cauchy_tail import real_gram
 
 
-def _hermite(branch, d):
+def _hermite(branch, d, center=0):
     """S,P,R with z^d=(S' + R)P-S P'/3; work exactly over Q."""
     b = tuple(fmpq(Fraction(z).numerator, Fraction(z).denominator) for z in branch)
+    c = fmpq(Fraction(center).numerator, Fraction(center).denominator)
+    b = tuple(r - c for r in b)
+    monomial = fmpq_poly([c, 1]) ** d
     factors = tuple(fmpq_poly([-r, 1]) for r in b)
     P = fmpq_poly([1])
     for fac in factors:
@@ -27,8 +30,8 @@ def _hermite(branch, d):
     for a, fac in zip(b, factors, strict=True):
         base, rem = divmod(P, fac)
         assert not rem
-        S += (-3 * (a**d) / (base(a) ** 2)) * base
-    R, rem = divmod(fmpq_poly([0] * d + [1]) + S * P.derivative() / 3 - S.derivative() * P, P)
+        S += (-3 * monomial(a) / (base(a) ** 2)) * base
+    R, rem = divmod(monomial + S * P.derivative() / 3 - S.derivative() * P, P)
     assert not rem
 
     def double(poly):

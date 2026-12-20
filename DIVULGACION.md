@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## (20 diciembre): evaluada la tabla del exterior de W18
+
+Calculé la tabla en el ejemplo racional y comprobé que
+distintas coordenadas devuelven los mismos valores
+numéricos. Algunas diferencias entre entradas quedan
+certificadas por separado. Falta combinar la tabla
+con los coeficientes físicos de las dos burbujas.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CAUCHY-MIXTO-G4.md).
+
 ## (20 diciembre): una integral de cuatro posiciones se vuelve una suma finita
 
 Encontré el peso que deja el punto donde colapsan las

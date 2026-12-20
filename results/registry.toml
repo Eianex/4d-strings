@@ -16362,3 +16362,27 @@ depends_on = ["R2374"]
 claim_issue = 763
 assumptions = ["Transported row 80 in the permutation cover, local Abel argument only, no global phases or gluing inferred"]
 evidence = ["tests/test_tri_cycle_block.py::test_axial_seventh_fibre", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2378"
+title = "Consecutive lifted periods enclose the holomorphic projection of four reduced axial classes"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2371", "R2374", "R2376"]
+claim_issue = 765
+assumptions = ["Six marks at 0 through 5, regular permutation cover and round excision", "Rational series through degree 132 with Cauchy tails and 44-digit interval arithmetic"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_period_projection", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2379"
+title = "No fixed nonzero symmetric contraction kills the projected quadratic family at the six-mark witness"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2375", "R2378"]
+claim_issue = 766
+assumptions = ["Fixed symmetric coefficients up to common factors, regular left modes at t=5", "Interval determinant for three samples, no external integration or physical weights inferred"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_period_projection", "notes/tri-cycle-higgs.md"]

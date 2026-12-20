@@ -9,7 +9,7 @@ import sympy as sp
 from opus_b46_su9_neutral_g5_local_pair import bubbles, geometry
 
 
-def right_exact(engine, data, info, right, s, uv, original):
+def right_exact(engine, data, info, right, s, uv, original, *, group=False):
     xyz = geometry(s, uv, original)
     _, legs, pp, _, _ = data
     opts, C, K = right
@@ -30,6 +30,7 @@ def right_exact(engine, data, info, right, s, uv, original):
         for (j, r), (u, v) in zip(opts[i], cs, strict=True):
             key = tuple(int(j == k) for k in range(3)) + tuple(int(sc * x) for x in r)
             lines.append(" ".join(map(str, (*key, int(scale * u), int(scale * v)))))
+    f = info["branch_indices"]
     for i, j in combinations(order, 2):
         lo, r = sorted((i, j))
         internal = lo in s and r in s
@@ -48,12 +49,22 @@ def right_exact(engine, data, info, right, s, uv, original):
         for t, e in P:
             sign = -1 if delta < 0 and e % 2 else 1
             value = t * sign * abs(delta) ** (e - e_min)
-            lines.append(f"{e if internal else 0} {value}")
+            bit = 0
+            if group and 11 in (lo, r):
+                b = r if lo == 11 else lo
+                if b in f:
+                    assert e in (0, 1)
+                    bit = e << f.index(b)
+            line = f"{e if internal else 0} {value}"
+            lines.append(f"{line} {bit}" if group else line)
     got = subprocess.run(
-        [str(engine)], input="\n".join(lines) + "\n", check=True, text=True, capture_output=True
+        [str(engine), *(["--group"] if group else [])],
+        input="\n".join(lines) + "\n",
+        check=True,
+        text=True,
+        capture_output=True,
     )
-    a, b = map(int, got.stdout.split())
-    x, y = F(a, denom), F(b, denom)
+    norm = F(1, denom)
     cc, aa = bubbles(s)
     for i, j in combinations(sorted(s), 2):
         if not {cc, aa}.intersection((i, j)):
@@ -65,17 +76,20 @@ def right_exact(engine, data, info, right, s, uv, original):
             v += F(5, 6)
         assert v.denominator == 1
         factor = F(xyz[i] - xyz[j]) ** int(v)
-        x *= factor
-        y *= factor
-    return x, y
+        norm *= factor
+    if group:
+        rows = [tuple(map(int, row.split())) for row in got.stdout.splitlines()]
+        assert sum(k for _, k, _, _ in rows) == 163296
+        assert all(m.bit_count() == 8 for m, _, _, _ in rows)
+        return {m: (norm * a, norm * b) for m, _, a, b in rows}
+    return tuple(norm * int(a) for a in got.stdout.split())
 
 
 def exterior_normalization(info, s, original):
     """Remaining ordinary factors at q=0 in the unmasked right polynomial."""
     active = set(info["ordinary_indices"][:4])
     branch = set(info["branch_indices"])
-    la = dict(zip(info["ordinary_indices"], (F(5, 6), F(1, 2)) * 2 + (F(5, 6),) * 2,
-                  strict=True))
+    la = dict(zip(info["ordinary_indices"], (F(5, 6), F(1, 2)) * 2 + (F(5, 6),) * 2, strict=True))
     out = F(1)
     for i, j in combinations(range(18), 2):
         if not active.intersection((i, j)) or (i in s and j in s):

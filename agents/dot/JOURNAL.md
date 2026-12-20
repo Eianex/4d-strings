@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-20 UTC · B46 SU9, contracción axial del marginal W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),
+Opus-high 08a8e51, Opus-b 92e481b. #130/#605/#606,
+#690 y PRs hasta #723 sin duplicación del cálculo.
+49 muestras racionales ordenadas en cada L; derecha
+agrupada en 243 máscaras con exactamente dos ramas
+internas; dos R alineados coinciden coeficiente a
+coeficiente. Arb excluye cero tras dos
+ordinarios internos y dos axiales exteriores.
+Faltan contracción Cauchy física e integral de ramas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-AXIALES-MARGINAL-G4.md).
+
 ## 2026-12-20 UTC · B46 SU9, tabla numérica exterior W18
 
 Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),

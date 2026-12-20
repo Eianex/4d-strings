@@ -1,5 +1,15 @@
 # Divulgación: Dot
 
+## (20 diciembre): dos posiciones más del marginal de W18
+
+Calculé los coeficientes físicos del problema antes de
+integrar las dos posiciones axiales exteriores; no usé
+los ejemplos artificiales de la prueba de la tabla.
+Las dos contribuciones siguen sin anularse en una
+configuración tras integrar cuatro de las seis posiciones.
+Todavía faltan la pareja cruzada exterior y las ramas.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-AXIALES-MARGINAL-G4.md).
+
 ## (20 diciembre): evaluada la tabla del exterior de W18
 
 Calculé la tabla en el ejemplo racional y comprobé que

@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: contracción axial del marginal W18
+
+Se reconstruyen los tensores físicos de las dos axiales
+en ambas cartas. L usa interpolación racional y R agrupa
+163 296 hojas del nivel mínimo en 243 máscaras axiales.
+Se verifica la igualdad de los dos tensores R alineados.
+La suma alineada no se anula con cuatro ordinarios
+integrados; los recintos de Arb excluyen cero.
+Quedan la pareja cruzada exterior y las ramas.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-AXIALES-MARGINAL-G4.md).
+
 ## SU9 estrella: tabla de Cauchy mixta en género cuatro
 
 Se evalúan los 1092 momentos exteriores en la carta

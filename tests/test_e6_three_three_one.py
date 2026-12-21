@@ -174,3 +174,24 @@ def test_r6011_weak_neutral_direction_is_never_d_flat(tables):
                     if d2 == 1 and m.dot(q, y) + yw == 0:
                         seen.add((abs(rep[w]) == 3, m.dot(q, y)))
             assert seen == {(False, Fr(0)), (True, Fr(-1, 3))}
+
+
+def test_r6012_flat_direction_with_one_extra_u1():
+    """Canonical shift: D-flat (complete) and F-flat to degree 5 for any coefficients."""
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"))
+    import e6_flat_directions as fd
+    model = fd.build()
+    v = ("A0_1 A0_2 A3_1 A3_2 M_0 M_1 S3_1 S3_2 S3_3 S3_4 S3_7 U2_1 U2_6 "
+         "X2_0 X2_2 X2_3 X2_6 X2_7 X2_8").split()
+    names = [x for vs in model.vev_categories().values() for x in vs] + [
+        f.name for f in model.fs if f.name[0] in "TU"]
+    assert not any(c <= set(v) for c in fd.f_conditions(model, dict.fromkeys(names)))
+    vals, sub = fd.full_d_flat(model, set(v))
+    assert set(vals) == {n for n in v if n[0] != "A"} and all(x > 0 for _, x in vals.values())
+    for k in range(12):                             # the 12 abelian charges, exactly
+        assert sum(vals[s[0].split("[")[0]][1] * s[2][k] for s in sub) == 0
+    norms = [sum(x for d, x in vals.values() if d == g) for g in range(3)]
+    assert norms[0] == norms[1] == norms[2] > 0     # sum F F^dagger proportional to 1
+    assert fd.unbroken(sub) == 1                    # only q.y, which R6011 says cannot break

@@ -16602,3 +16602,126 @@ depends_on = ["R2396", "R2334"]
 claim_issue = 791
 assumptions = ["Exported massless spectrum at the enhanced point, fixed right spin and sector"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_axial_sheet_stabilizer", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R5021"
+title = "A29 glue is a democratic tetracode (Lean + exhaustive code): four E6 blocks glued over F3 (E6*/E6 = Z3, each touched block contributes 4/3 mod 2) are unimodular iff the 2-dim glue code has all weights 0 mod 3; of the 130 two-dimensional ternary codes of length 4 exactly 8 are isotropic, all tetracodes: every non-zero word has weight 3, exactly 3 words miss each block, and each of the 24 block permutations is realised by exactly two sign vectors (48 signed permutations, all of S4). Unlike the 2-adic glue of the four planes (13 isotropic glues, only the repetition one democratic, R5000-R5002), every 3-adic gluing of four E6 blocks is democratic"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2240", "R5000", "R5002"]
+evidence = ["lean:FourDStrings.TwoCodes.tetra_linear", "lean:FourDStrings.TwoCodes.tetra_weights", "lean:FourDStrings.TwoCodes.tetra_hP", "lean:FourDStrings.TwoCodes.tetra_S4", "lean:FourDStrings.TwoCodes.isotropy_values", "tests/test_opus_b_two_codes.py::test_r5021_every_unimodular_e6_glue_is_a_democratic_tetracode", "tests/test_opus_b_two_codes.py::test_r5023_binary_versus_ternary_democracy", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5022"
+title = "The A29 twist is a family permutation (Lean): the 3-cycle 1 -> 2 -> 3 -> 1 of E6 blocks fixing block 4 (the spacetime block, R2240) preserves the tetracode exactly for the target-indexed signs +-(1, -1, 1, -1), i.e. the source-indexed +-(1, -1, -1, 1) of front-a-29 glue_signs. So the A29 left twist lies in the stabiliser S3 of the spacetime piece inside the S4 of the four pieces: the same S3 that permutes the three family lines of the four-plane construction (R2205), here used as part of the orbifold (giving the diagonal level 3)"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5021", "R2240", "R2205"]
+evidence = ["lean:FourDStrings.TwoCodes.cycle_signs", "tests/test_opus_b_two_codes.py::test_r5022_cycle_signs_match_front_a29", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5023"
+title = "The four planes glued in the primes 2 and 3 (exact code + Lean arithmetic): K + L1 + L2 + L3 = A2(2)^4 (det 12^4) glued at 2 by the repetition code is A2 x D4 (det 1296, rootless; construction 1); glued at 3 by the A29 tetracode it is E8(2) (det 256, half of it even unimodular, rootless); glued at both it is D4 + D4 (det 16, 48 roots in two orthogonal 24-root components spanning rank 8). Block sign changes preserve the 2-glue, so the doubly glued lattice keeps the signed S4 of R5021"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2084", "R5021"]
+evidence = ["tests/test_opus_b_two_codes.py::test_r5023_two_primes_glue_the_four_planes", "lean:FourDStrings.TwoCodes.two_primes_dets", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5024"
+title = "Reading (heuristic): the four-plane construction (front B) and the three-permuted-blocks construction (A29, front A) are the 2-adic and 3-adic halves of one skeleton: four pieces, one carrying spacetime, glued by a length-4 code with S4 symmetry, the family symmetry being the S3 stabiliser of the spacetime piece. Front B keeps that S3 as a vacuum symmetry and glues only at 2 (rootless, democratic abelian families, triality lock R5016); A29 puts its A3 into the twist and glues at 3 (diagonal level 3, SU(6)_3 GUT with adjoint, 5/3, three SU(5) families). Gluing the planes at both primes produces roots (D4 + D4): rootless democracy and the 3-adic glue exclude each other on the four planes. Answers the question of notes/panorama-4d.md section 25 at the level of glue codes; no single model with both halves is constructed"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "heuristic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5021", "R5022", "R5023", "R5025", "R5002", "R5016", "R5020"]
+evidence = ["notes/opus-b-democracy.md", "notes/panorama-4d.md"]
+
+[[result]]
+id = "R5025"
+title = "A29 sits on the 3-adic side (exact code): for both A29 elements on N(E6^4) (inner and outer, R2240) the fixed lattice S = N^w has det 1296 (D_L = 1, as for Leech and N(D4^6)) but has roots (one A3, 12 roots / one D4, 24 roots), so S is not A2 x D4 and the four-plane democracy of R5002 fails; the complement of the spacetime plane K = A2(2) in S has det 432 / 972, i.e. D_1 = 6 / 4 by D_1^2 det I = 15552 (matching front-a-29's invariant lattices). So the three net SU(5) families of A29 are not the fixed points of the 1/3-plane (D_1 != 3; cf. R1804), consistent with the reading R5024"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2240", "R2084", "R5002", "R1490"]
+assumptions = ["I = complement of K in S (I purely left, as in R2080)"]
+evidence = ["tests/test_opus_b_two_codes.py::test_r5025_a29_fixed_lattice_is_not_the_democratic_one", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5026"
+title = "The 3-adic glue can enter a 6A fixed lattice only partially (Lean + exact code): det S = 1296/D_L^2 with D_L in {1, 3} (R1490, R2083) leaves room for at most one Z/3 of 3-adic glue among the four planes; the full tetracode (order 9) would give det 16 (with the 2-adic glue) or 256 (without) and needs D_L = 9, impossible. Of the five D_1 = 3 models only N(A2^12) with D_L = 3 has 3-adic glue (index 12 = 4 x 3: two words of order 3, six of order 6), and it is the non-democratic mixed type with 12 roots and D_1 = (3, 6, 9, 6); the other four are purely 2-adic (index 4). So the hybrid of R5024 cannot live inside the four planes of a 6A fixed lattice: the 3-adic half has to glue S to its complement, as the tetracode does across the E6 blocks of A29"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R1490", "R2083", "R2085", "R5023", "R5024"]
+assumptions = ["det S = 1296/D_L^2 and D_L in {1, 3} (R1490, paper + code)"]
+evidence = ["lean:FourDStrings.TwoCodes.partial_three_glue", "tests/test_opus_b_two_codes.py::test_r5026_three_adic_glue_in_the_five_d1_three_models", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5027"
+title = "The family shifts of front B are tetracode words (Lean + exhaustive code): the 3-adic part of the four planes K, L1, L2, L3 (= that of A2(2)^4, since S/A2(2)^4 is a 2-group) is F3^4 with value 4/3 per non-zero coordinate; a line class t in F3^3 is level-matched and non-zero (sum t_i^2 = 0, R5014) iff (0, t) is a non-zero isotropic vector (weight 3), iff it lies in a tetracode, and then in exactly two of the eight. So the 8 chiral shift classes (+-1, +-1, +-1) of R2081 are exactly the K-avoiding non-zero words of the eight tetracodes (each tetracode has one +- pair avoiding K): front B carries the 3-adic half of R5024 in the order-3 shift, not in the lattice (consistent with R5026)"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5014", "R5021", "R2081", "R5026"]
+evidence = ["lean:FourDStrings.TwoCodes.shifts_are_tetracode_words", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5028"
+title = "R2080 step 2 -> 3, matrix form (Lean): if G = P diag(d) Q with every d_k even (as for the invariant factors (2,2,2,6,6,6) of R5018), every entry of G is even, so I = I'(2) with I' integral"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5018"]
+evidence = ["lean:FourDStrings.FamilyPattern.even_gram_of_even_factors", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5029"
+title = "Z6-II models with D_1 = 3 on N(E6^4) exist, and none is democratic (exact code): over the 32 code automorphisms of N(E6^4) that are not 3-cycles (identity 2, transpositions 12, double transpositions 6, 4-cycles 12) times the W-classes giving the 6A frame shape (582 elements: 534 componentwise, 48 with a transposition; double transpositions and 4-cycles admit no 6A element), 96 elements have rootless A2(2) planes with D_1 = 3 and H1 (identity and transpositions only); their fixed lattices are one-line (det 1296, 12 roots; det 144, 30 roots) or mixed (det 144, 12 roots), never the rootless repetition type. The models checked with the exact engine (identity and transposition, det S = 1296) are N = 1, anomaly-free, tachyon-free, with 8 chiral cosets and 27 family charges of net index 3 (D_1 = 3, 12, 12, 3 over the four planes). Extends R1982 (3-cycles: no D_1 = 3) and front-a-15 (27 E6^4 elements) and supports R5024: with the tetracode in the lattice, three families at the fixed points survive but the four-plane democracy does not"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R1982", "R1541", "R5021", "R5024", "R1802"]
+evidence = ["scripts/opus_b_e6_scan.py", "tests/test_opus_b_two_codes.py::test_r5029_scan_data", "tests/test_opus_b_two_codes.py::test_r5029_r5030_e6_fourth_d1_three_models", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5030"
+title = "Families that feel a non-abelian force in a D_1 = 3 model (exact engine): in the N(E6^4) Z6-II D_1 = 3 model with a transposition of two E6 blocks (det S = 1296), the 18 charged massless vectors (U(1)^6 charge norm 2/3) move the 27 family charges among themselves (54 moves) into 9 orbits of 3, in each of the 8 chiral cosets; 32 massless vectors in all, 14 neutral. In the N(D4^6) model the family charges are singlets (R1803, R2302) and in the componentwise E6^4 model the 12 charged vectors (norm 1) do not move them. Identification of the non-abelian group (part of its Cartan lies outside U(1)^6) and the SM reading are open"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5029", "R1803"]
+evidence = ["tests/test_opus_b_two_codes.py::test_r5029_r5030_e6_fourth_d1_three_models", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5031"
+title = "Three SU(3) at level 3 act on the fixed-point families (exact engine): in the N(E6^4) Z6-II D_1 = 3 transposition model (R5030) the 18 family-moving roots split into three sets of six, each an A2 root system (charge norm 2/3, mutual products +-1/3, +-2/3, rank 2; norm 2/k with k = 3), all supported on the same two of the three lines of I; each SU(3) acts on three of the nine family orbits as triplets, so 27 = 3 SU(3) x 3 triplets x 3. Each family charge is charged under exactly one of the three SU(3) (not the trinification pattern, where each state sees two). The remaining 8 dimensions of the 32-dim gauge algebra and the triplet/antitriplet orientation are not identified; a colour reading (one SU(3) = colour, 9 colour-triplet charges per chiral class) is an idea to check"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5030"]
+evidence = ["tests/test_opus_b_two_codes.py::test_r5031_three_su3_act_on_the_families", "notes/opus-b-democracy.md"]

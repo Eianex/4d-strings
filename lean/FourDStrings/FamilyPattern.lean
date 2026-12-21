@@ -229,4 +229,16 @@ theorem divSix_spec (n : ℕ) : n ∣ 6 ↔ n ∈ divSix := by
   · intro h
     simp only [divSix, List.mem_cons, List.not_mem_nil, or_false] at h
     rcases h with rfl | rfl | rfl | rfl <;> norm_num
+/-- **R5028 (step 2 → 3 of R2080, matrix form).** If `G = P · diagonal d · Q` (Smith form, any
+`P`, `Q`) and every invariant factor `d k` is even — as for `(2, 2, 2, 6, 6, 6)` (R5018) — then every
+entry of the Gram matrix is even: `I = I′(2)` with `I′` integral. -/
+theorem even_gram_of_even_factors {n : ℕ} (P Q : Matrix (Fin n) (Fin n) ℤ) (d : Fin n → ℤ)
+    (hd : ∀ k, 2 ∣ d k) : ∀ i j, 2 ∣ (P * Matrix.diagonal d * Q) i j := by
+  intro i j
+  rw [Matrix.mul_apply]
+  apply Finset.dvd_sum
+  intro k _
+  rw [Matrix.mul_diagonal]
+  exact Dvd.dvd.mul_right (Dvd.dvd.mul_left (hd k) _) _
+
 end FourDStrings.FamilyPattern

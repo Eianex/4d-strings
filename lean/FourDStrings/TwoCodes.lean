@@ -121,4 +121,22 @@ theorem two_primes_dets :
       (1296 : ℕ) = 3 ^ 4 * 4 ^ 2 ∧ (256 : ℕ) = 2 ^ 8 ∧ (16 : ℕ) = 4 * 4 := by
   norm_num
 
+/-- **R5026.** In a 6A fixed lattice `det S = 1296 / D_L²` with `D_L ∈ {1, 3}` (R1490, R2083), so
+`det S ∈ {1296, 144}`: the extra (3-adic) glue among the four planes has order `D_L ≤ 3`, at most one
+`ℤ/3`. The full tetracode (order 9) would give `det S = 16` (with the 2-adic glue) or `256` (without):
+neither is a 6A fixed lattice. -/
+theorem partial_three_glue : ∀ D ∈ ({1, 3} : Finset ℕ),
+    (20736 / (4 * D) ^ 2 = 1296 / D ^ 2) ∧ 1296 / D ^ 2 ≠ 16 ∧ 1296 / D ^ 2 ≠ 256 ∧
+      (∀ d : ℕ, 1296 = 16 * d ^ 2 → d = 9) := by
+  intro D hD
+  simp only [Finset.mem_insert, Finset.mem_singleton] at hD
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · rcases hD with rfl | rfl <;> norm_num
+  · rcases hD with rfl | rfl <;> norm_num
+  · rcases hD with rfl | rfl <;> norm_num
+  · intro d hd
+    have h81 : d ^ 2 = 81 := by omega
+    have hle : d ≤ 9 := by nlinarith
+    interval_cases d <;> omega
+
 end FourDStrings.TwoCodes

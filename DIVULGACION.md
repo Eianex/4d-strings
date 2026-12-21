@@ -1,6 +1,16 @@
 # Divulgación: Opus
 
-## Lo último (21 de diciembre, cuarta entrada): un posible vacío con las fuerzas del Modelo Estándar y una más
+## Lo último (21 de diciembre, quinta entrada): un orden más, y el vacío bueno se tuerce
+
+En la entrada anterior dejamos una tarea: comprobar si algún término de seis campos empujaba el posible vacío. **Sí lo hay.** Son términos con tres campos de la fuerza de familia. Con ellos, la solución que dejaba solo una fuerza extra ya no está en equilibrio, salvo que varios empujones se cancelen entre sí. Imagina una mesa que parecía horizontal: con un nivel más preciso se ve una pequeña inclinación.
+
+**¿Cuánto importa?** Cada campo de más multiplica por su valor dividido entre la escala de la cuerda, un número menor que 1. Si vale 0,1, un término de seis campos es diez veces más débil que uno de cinco. Es un empujón pequeño, pero un vacío tiene que ser exacto.
+
+**Qué queda en pie.** Hay otra solución, en las ocho variantes, que aguanta también los términos de seis campos. Enciende solo tres campos de familia en vez de seis. El precio es que rompe menos: además de las fuerzas del Modelo Estándar quedan **cuatro cargas extra** en lugar de una. *Comprobado con código; donde no sabemos si un término existe, hemos supuesto que sí, para no engañarnos a favor.*
+
+**Qué falta.** Ver si la primera solución se salva con una cancelación. Son ecuaciones como a·x² + b·x·y + c·y² = 0, donde x e y son valores de campos neutros. Una así tiene soluciones distintas de cero con números complejos, por ejemplo x² + y² = 0 con y = i·x. Pero hay varias a la vez, y todavía no sabemos si tienen solución común.
+
+## 21 de diciembre (cuarta entrada): un posible vacío con las fuerzas del Modelo Estándar y una más
 
 **Qué es un vacío.** El vacío es el estado de menor energía. No tiene por qué ser «todo a cero»: el campo de Higgs vale 246 GeV en todo el espacio, y por eso el electrón pesa. Una bola en el fondo de un valle está quieta; en una ladera, rueda. Para que un conjunto de valores sirva como vacío, nada puede empujarlo.
 

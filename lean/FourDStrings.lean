@@ -80,3 +80,4 @@ import FourDStrings.Math.RectangularStar
 import FourDStrings.Math.LowRankStar
 import FourDStrings.Math.NonsingularMinor
 import FourDStrings.Math.FiniteShtuka
+import FourDStrings.TwoCodes

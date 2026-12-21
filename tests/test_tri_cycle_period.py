@@ -279,3 +279,59 @@ def test_transport_values():
                     else:
                         expected = 1.070040645 if aligned else 0.849291823
                     assert abs(abs(value)-expected) < 1e-9
+
+
+def test_external_period_compensation():
+    """R2341. Full period orbit and the unique spectator correction in each cycle."""
+    from strings4d.niemeier_e6 import E6_CARTAN
+
+    c = sp.Matrix([[1, -3, -1, -3, 1, 2]])/6
+    spectator = sp.Matrix([[1, 1, 1, 1, 1, 0]])/2
+    beta = sp.Matrix([[0, 0, 0, 0, -1, -1]])
+    assert (spectator*E6_CARTAN*spectator.T)[0] == sp.Rational(1, 2)
+    assert (spectator*E6_CARTAN*c.T)[0] == 0
+    assert (spectator*E6_CARTAN*beta.T)[0] == 0
+    # R2330: every change of lift at fixed shift projects to a weight.
+    assert (spectator*E6_CARTAN)[0, 0] == sp.Rational(1, 2)
+    # Basis |j,b> = j*c + b*e. Store phases in sixths of a turn.
+    def shift(row, extra):
+        j, bit = divmod(row, 2)
+        return 2*((j+1+3*extra) % 6)+(bit ^ extra)
+
+    def clock(row, extra):
+        j, bit = divmod(row, 2)
+        return (5*j+3*bit+3*extra*bit) % 6
+
+    for a in range(2):
+        for b in range(2):
+            comm = {(clock(shift(i, a), b)-clock(i, b)) % 6 for i in range(12)}
+            assert comm == {(5+3*a*b) % 6}
+            assert all(shift(i, a)//2 % 2 == 0 for i in (0, 4, 8)) == bool(a)
+            assert all(clock(i, b) == clock(i+1, b) for i in (0, 4, 8)) == bool(b)
+
+    for j in range(3):
+        assert {shift(4*j+i, 1) for i in (0, 1)} == {4*((j+2) % 3)+i for i in (0, 1)}
+        assert clock(4*j, 1) == 4*j % 6
+
+    # Each original profile generates twelve orthogonal vectors before folding.
+    z = sp.Symbol("z")
+    for p in range(3):
+        rows = []
+        for m in (0, 3):
+            for n in range(6):
+                rows.append(dict(transport_row(m, n, p)))
+        for i, x in enumerate(rows):
+            assert len(x) == 6
+            for y in rows[:i]:
+                pairing = sum((z**((x[k]-y[k]) % 12) for k in x.keys() & y.keys()), sp.S.Zero)
+                assert sp.rem(pairing, z**4-z**2+1, z) == 0
+
+        # Correcting both cycles keeps the coarse profile family closed.
+        for m in range(3):
+            for n in range(3):
+                phases = set()
+                for j in range(3):
+                    k = (j+2*m) % 3
+                    phase = (j*j+p*j+2*n*k-k*k-(p-m-n)*k) % 3
+                    phases.add(phase)
+                assert len(phases) == 1

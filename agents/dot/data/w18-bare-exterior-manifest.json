@@ -1,0 +1,42 @@
+{
+  "physical_pin": "8a7f6b8a50a0c65222358f1f04afc103e0ec07a9",
+  "branch_fixture": [
+    3,
+    7,
+    11,
+    19,
+    29,
+    37,
+    43,
+    47,
+    53
+  ],
+  "support": [
+    0,
+    2,
+    5
+  ],
+  "outside_order": [
+    16,
+    7,
+    17,
+    3,
+    11,
+    15
+  ],
+  "off_grid_check_count": 3,
+  "grids": {
+    "left.jsonl": {
+      "rows": 104979,
+      "sha256": "5a9ccc0219b09d57d5fd8e63f3b9016eb04ca01ba6112bcf4f94bce3d6807219"
+    },
+    "right-sym.jsonl": {
+      "rows": 7843,
+      "sha256": "35323245ca0750176eb2fd01baed83a5d3dd0d9c98bfa5abc08a32102282440b"
+    },
+    "right-rev.jsonl": {
+      "rows": 5880,
+      "sha256": "220d1a14ef8096c92b5d1017fcd621858e9706732008c1abf96f8979d9a9e056"
+    }
+  }
+}

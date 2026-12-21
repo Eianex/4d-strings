@@ -15918,3 +15918,813 @@ depends_on = ["R2331", "R2337", "R2339"]
 claim_issue = 699
 assumptions = ["Reduced covariant current translated by the charge of 105, up to a common factor", "Three external profiles held fixed. No physical transport of vertices or contact terms inferred"]
 evidence = ["tests/test_tri_cycle_period.py::test_transport_profiles", "tests/test_tri_cycle_period.py::test_transport_values", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2341"
+title = "The bare period commutator needs six dimensions and the double spectator correction restores the three-profile action"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2313", "R2330", "R2337", "R2339", "R2340"]
+claim_issue = 709
+assumptions = ["Finite transport on the unfolded cover before projecting the current", "Each cycle may independently add half the isolated root. Physical realization of that correction is open"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_period.py::test_external_period_compensation", "tests/test_tri_cycle_period.py::test_spectator_factor", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2342"
+title = "Closed lifts realize the first-sheet sign on the other sheets and distinct half-difference classes anticommute"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2330", "R2333", "R2336", "R2339", "R2341"]
+claim_issue = 711
+assumptions = ["Closed enhanced triples and integral moving kernel in the marked orientation", "Translation on the refined finite quotient only. The product representation is conditional, not a physical gluing prescription"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_lifts.py::test_complementary_sign_action", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2343"
+title = "Integral gluing removes the independent binary compensator and matched spectator shifts leave a ternary class"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2335", "R2341", "R2342"]
+claim_issue = 713
+assumptions = ["Uniform sum over the four parity classes of the moving lattice", "The spectator half-root is projected off the fixed diagonal. External sector gluing is not assumed"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_lifts.py::test_integral_gluing_stabilizer", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2344"
+title = "External legs exclude the isolated-root companion but a minimal parity-equivalent vector matches one sector-two lift"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2330", "R2339", "R2341", "R2343"]
+claim_issue = 715
+assumptions = ["Fixed projections of all ten external lifts with sector shifts explicitly separated", "Alternatives preserve the sign and beta orthogonality up to squared norm six, not necessarily the refined class or physical transport"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2345"
+title = "Diagonal completion selects one middle lift without a norm bound and recovers the refined transport at squared norm 42"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2330", "R2333", "R2335", "R2337", "R2341", "R2344"]
+claim_issue = 717
+assumptions = ["Integral diagonal vectors in the marked three-sheet frame with sector shifts separated", "Minimum with spectator parity and exact orthogonality to c and beta", "Rank concerns the compatibility projector only"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2346"
+title = "Six completions agree in bilinear sign at fixed orientation but cyclic rephasing realizes all relative sign patterns"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2333", "R2334", "R2335", "R2345"]
+claim_issue = 719
+assumptions = ["Integral ordered products in the marked frame before twisted vertex factors", "Common closing origin for the comparison of orientations"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2347"
+title = "Simultaneous sheet reflections act transitively on a triangular prism of six closed lifts at fixed projected charges"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2330", "R2333", "R2345"]
+claim_issue = 720
+assumptions = ["First middle label with invariant last lift chosen by integral rotation differences", "Lattice action only, without twisted intertwiners"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2348"
+title = "Simultaneous binary prism lifts admit positive transport on all 18 triples but leave stabilizer signs undetermined"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-19"
+depends_on = ["R2334", "R2347"]
+claim_issue = 722
+assumptions = ["Integral lattice with fixed bilinear cocycle and unsigned order-three rotation", "Invariant last lift and closed triples of R2347, before twisted vertex phases"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2349"
+title = "The exported order-six lattice lift removes twelve binary freedoms but preserves all four normalized vertex patterns"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2243", "R2315", "R2334", "R2348"]
+claim_issue = 726
+assumptions = ["Toral frame before right refinement, standard binary lift commuting with the unsigned sheet rotation", "Integral lattice products only, fixed shift separated from the quadratic sign"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2350"
+title = "The mixed boost retains exactly one nonidentity pure prism symmetry with two fixed vertices and two pairs"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2309", "R2347", "R2348"]
+claim_issue = 727
+assumptions = ["Nonzero regular mixed boost with the right coordinates held pointwise fixed by the prism", "Projection norms concern the chosen central lifts, not physical masses"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2351"
+title = "The spectator root detects exactly the extra residual binary sign invisible on all eighteen prism triples"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2339", "R2347", "R2349", "R2350"]
+claim_issue = 729
+assumptions = ["Fixed toral lattice lift and cocycle of R2349, binary modifications of the surviving reflection", "Extension to the original prism algebra, without inferring the twisted vertex action"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2352"
+title = "The unique first-block root pair testing extension acquires equal positive left and right weight increments under the mixed boost"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2309", "R2350", "R2351"]
+claim_issue = 730
+assumptions = ["Unnormalized binary lift comparison on the 72 first-block roots", "Momentum contribution only on the regular mixed boost branch through zero, away from zero"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2353"
+title = "The surviving prism reflection fixes a primitive family translation pair in sector two"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2313", "R2350", "R2351"]
+claim_issue = 732
+assumptions = ["Integral translation pairing only, scalar action conditional on compatible twisted operators and a fixed triplicate charge"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_family.py::test_family_component_group", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2354"
+title = "The residual prism involution is a colour Weyl reflection on the ten charges and permutes two quark contractions"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2320", "R2350", "R2353"]
+claim_issue = 733
+assumptions = ["Mixed spectrum, integral sheet actions and charge labels, not equality of twisted lifts"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2355"
+title = "All residual binary lifts extend to the colour permutations with a separate ternary affine correction"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2349", "R2351", "R2354"]
+claim_issue = 734
+assumptions = ["Untwisted lattice operators, fixed toral lift and unsigned sheet rotation", "Discrete relations only, no assumption of a continuous current realization"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2356"
+title = "Trivial action on the common fixed lattice selects the positive spectator sign and fixes the integral triples' phase pattern"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2351", "R2355"]
+claim_issue = 735
+assumptions = ["Positive binary action on every common fixed lattice row, beyond the discrete relations", "Individual signs apply to integral representatives only, before sector shifts"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2357"
+title = "Sheet-root reflections with torus corrections realize neutral binary colour lifts"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2355", "R2356"]
+claim_issue = 737
+assumptions = ["Integral lattice with fixed cocycle and frames, separate affine correction"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2358"
+title = "The four neutral binary lift pairs form one orbit under simultaneous colour rephasing"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2356", "R2357"]
+claim_issue = 738
+assumptions = ["Binary equivalence only on untwisted lattice operators"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2359"
+title = "Twelve mixed rows have zero colour weights and no massless colour ladder neighbours"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2320", "R2354"]
+claim_issue = 739
+assumptions = ["Supplied mixed massless spectrum, singlet inference assumes completeness and unbroken colour currents"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_mixed_colour_ladders", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2360"
+title = "Enhanced cyclic support spans all family matrices generically but has rank at most two on a common component axis"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2314", "R2318"]
+claim_issue = 740
+assumptions = ["Enhanced momentum labels identified with clock and shift, trivial clock character", "Independent cyclic orbit coefficients for the span, one degree-seven operator only"]
+evidence = ["tests/test_tri_cycle_block.py::test_cyclic_channel_span", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2361"
+title = "Common-axis determinant needs both transverse labels and lifts quartically for vacuum-only deviations with aligned Higgs"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2360"]
+claim_issue = 742
+assumptions = ["Enhanced support and basis hypotheses of R2360, generic independent orbit coefficients for sharpness", "Quartic case keeps C and Higgs on the same axis and varies V alone in both transverse components"]
+evidence = ["tests/test_tri_cycle_block.py::test_common_axis_determinant", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2362"
+title = "Regular mixed doublet zeros exist on the axial source slice without fixing the up Higgs"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2323", "R2324", "R2325", "R2361"]
+claim_issue = 744
+assumptions = ["Free effective tensors, distinct coefficients for each nonzero tilt"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_axial_doublet_zero", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2363"
+title = "A comparable Higgs tilt preserves quartic order generically while an allowed mixed term can fill the zero"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2361", "R2325"]
+claim_issue = 745
+assumptions = ["Symmetric tilt path and enhanced cyclic support with one optional effective perturbation, no amplitude inferred"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_higgs_tilt", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2364"
+title = "Two locally independent conditions characterize axial source and determinant zeros at restricted source rank three"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2362"]
+claim_issue = 746
+assumptions = ["Complex effective coefficients and trivial clock character, prior to solving the remaining doublet equation"]
+evidence = ["tests/test_tri_cycle_higgs.py::test_axial_compatibility", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2365"
+title = "Two interior right channels survive the alternating sum for a single root insertion on equal labels"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2319", "R2327", "R2363"]
+claim_issue = 747
+assumptions = ["Separated interior right insertions, alternating locality prescription and enhanced momentum basis", "Individual channels before relative phases, left block, contacts and integration"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_first_insertion", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2366"
+title = "The two separated first-order axial right channels cancel in a common Cartan Fourier frame"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2365", "R2327"]
+claim_issue = 749
+assumptions = ["Common Fourier basis and bimultiplicative root cocycle, all external family labels equal", "Right interior factor only with identical spectator factors, no contacts or external transport"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_fourier_and_parity", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2367"
+title = "Axial root-word parity removes odd insertion orders and a separated quadratic right sum is nonzero"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2366", "R2319"]
+claim_issue = 750
+assumptions = ["Repeated separated Cartan currents only, alternating picture prescription and common family label", "Exact rational witness before left factor, integration, contact terms and state transport"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_fourier_and_parity", "tests/test_tri_cycle_block.py::test_axial_two_insertions", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2368"
+title = "The axial quadratic right witness retains rank three modulo separate twisted rational derivatives"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2367"]
+claim_issue = 752
+assumptions = ["Fixed external positions 0 through 6, separated right factor only", "Rational derivatives in each insertion with the specified fractional factor, no physical boundary cancellation assumed"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_contact_reduction", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2369"
+title = "Double-pole subtraction leaves the normalized axial right class independent of auxiliary positions"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2367", "R2368"]
+claim_issue = 753
+assumptions = ["R2367 right root sum and alternating prescription at distinct positions", "Anchored rational subtraction modulo twisted derivatives, analytic degree argument with two exact configurations"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_contact_reduction", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2370"
+title = "Moving the seventh external mark rotates the reduced kernel and gives four exceptional rank-two positions"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2368", "R2369"]
+claim_issue = 754
+assumptions = ["First six marks fixed at integers zero through five, stripped right factor modulo twisted rational derivatives", "Finite seventh coordinate away from the first six, no inference about physical mass ranks"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_moving_seventh", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2371"
+title = "Moving two external marks gives a bidegree (4,2) rank-drop curve in the reduced axial right block"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2368", "R2369", "R2370"]
+claim_issue = 756
+assumptions = ["First five marks fixed at integers zero through four, separated right factor modulo twisted derivatives", "Degree bound by residue counting, generic rank on the curve"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_two_moving_marks", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2372"
+title = "The axial two-mark exceptional curve has a rational chart and generically four distinct seventh positions"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2371"]
+claim_issue = 757
+assumptions = ["Complex finite coordinates away from chart poles, collisions and exceptional parameter values"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_exceptional_parametrization", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2373"
+title = "Separated finite marks on the two-position slice admit only ranks two and three"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2371"]
+claim_issue = 758
+assumptions = ["First five marks fixed at integers zero through four, finite distinct marks and reduced right class only"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_two_moving_marks", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2374"
+title = "Left sheet current matches the six local phases with two regular differentials in the permutation cover"
+owner = "astra"
+status = "heuristic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2328", "R2350", "R2368"]
+claim_issue = 760
+assumptions = ["Exact lattice character, regularity conditional on the three-sheet description without additional poles"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_left_character", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2375"
+title = "A fixed full two-mode projection cannot annihilate the moving axial family at two rank-three marks"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2371", "R2373"]
+claim_issue = 761
+assumptions = ["Fixed rank-two projection on both legs with the same basis, first six marks fixed in the two-mark slice"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_two_moving_marks", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2376"
+title = "Circular excision pairs the two regular left modes at full row rank before physical contraction"
+owner = "astra"
+status = "heuristic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2374", "R2375"]
+claim_issue = 762
+assumptions = ["Iterated round excision, regular cover currents, reduced right form only, no physical counterterms or left coefficients inferred"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_circular_boundary", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2377"
+title = "The seventh fibre has equal transported charges and zero local Abel derivative in both nontrivial characters"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2374"]
+claim_issue = 763
+assumptions = ["Transported row 80 in the permutation cover, local Abel argument only, no global phases or gluing inferred"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_seventh_fibre", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2378"
+title = "Consecutive lifted periods enclose the holomorphic projection of four reduced axial classes"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2371", "R2374", "R2376"]
+claim_issue = 765
+assumptions = ["Six marks at 0 through 5, regular permutation cover and round excision", "Rational series through degree 132 with Cauchy tails and 44-digit interval arithmetic"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_period_projection", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2379"
+title = "No fixed nonzero symmetric contraction kills the projected quadratic family at the six-mark witness"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2375", "R2378"]
+claim_issue = 766
+assumptions = ["Fixed symmetric coefficients up to common factors, regular left modes at t=5", "Interval determinant for three samples, no external integration or physical weights inferred"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_period_projection", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2380"
+title = "Seventh charge saturation gives a common local left Ward factor"
+owner = "astra"
+status = "heuristic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2374", "R2377"]
+claim_issue = 768
+assumptions = ["Unitary internal current blocks, no contacts or external spacetime momenta"]
+evidence = ["tests/test_tri_cycle_block.py::test_seventh_ward_factor", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2381"
+title = "The seventh-mark integral is a nonzero functional on the free symmetric coefficient space"
+owner = "astra"
+status = "heuristic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2376", "R2379", "R2380"]
+claim_issue = 769
+assumptions = ["Fixed six-mark witness, free symmetric weights, round excision and no additional contact terms"]
+evidence = ["tests/test_tri_cycle_block.py::test_seventh_integral_functional", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2382"
+title = "Three seventh-mark moments enclosed by real interval periods"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2378", "R2381"]
+claim_issue = 771
+assumptions = ["Six real marks at 0 through 5, flat area, rational series to degree 132 and 44-digit intervals"]
+evidence = ["tests/test_tri_cycle_block.py::test_integrated_seventh_matrix", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2383"
+title = "The integrated axial two-mode form is indefinite with two real repeated-mode null directions"
+owner = "astra"
+status = "numerical"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2379", "R2382"]
+claim_issue = 772
+assumptions = ["Regular cover with round excision, free symmetric coefficients, fixed external geometry and suppressed common factors"]
+evidence = ["tests/test_tri_cycle_block.py::test_integrated_seventh_matrix", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2384"
+title = "The only nonidentity projective symmetry of the six marks exchanges the two cover characters"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2374", "R2382"]
+claim_issue = 773
+assumptions = ["Six marks zero through five, holomorphic base maps only, opposite Gram check by intervals"]
+evidence = ["tests/test_tri_cycle_block.py::test_six_mark_reflection", "notes/tri-cycle-higgs.md"]
+
+[[result]]
+id = "R2385"
+title = "All three axial labels close with fixed row 80 and four independent moving kernels of total index 81 in sheet weights"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2330", "R2334", "R2335", "R2377"]
+claim_issue = 775
+assumptions = ["Enhanced sheet frame, ordered axial legs, fixed average of 80, simultaneous integral conjugation"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2386"
+title = "Pure exchanges translate nine ternary directions and span all four sheet difference characters"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-20"
+depends_on = ["R2385", "R2335"]
+claim_issue = 776
+assumptions = ["Moving differences modulo rotation differences, no assertion of equal physical weights"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2387"
+title = "Opposite axial turns give nonzero square-zero increments and span all four reduced phases, equal turns span three"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2386"]
+claim_issue = 778
+assumptions = ["Ordered six-leg pure exchanges on moving differences, fixed positive definite metric when testing isometry"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_lifts.py::test_axial_double_exchange", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2388"
+title = "At the six reference marks the polarized deck centralizer bounds pure phase orbits by three under compatible cycle identification"
+owner = "astra"
+status = "heuristic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2384", "R2386"]
+claim_issue = 779
+assumptions = ["Compatible integral homology or dual action, fixed principal polarization and complex structure, no internal mixing or vertex phases"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2389"
+title = "The compact six-branch lift has a saturated eight-coordinate cohomology section after fixing the first loop"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2385", "R2386"]
+claim_issue = 780
+assumptions = ["Cellular three-sheet cover with six branch caps, common vertex gauge, integral cochains"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_axial_cover_cochains", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2390"
+title = "Two fixed axial probes acquire one third of a turn under active sheet rotation"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2374", "R2389"]
+claim_issue = 782
+assumptions = ["Bilinear moving momentum term at fixed basis and fixed projections"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_left_character", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2391"
+title = "The oriented six-leg pairing supplies the compensating two thirds in every axial label"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2335", "R2385", "R2390"]
+claim_issue = 783
+assumptions = ["Positive local pairing convention only, no claim of the full twisted vertex phase"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2392"
+title = "The external pairing increases the pure transport phase rank from four to five"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2386", "R2391"]
+claim_issue = 784
+assumptions = ["Reduced ordered pure transports, no assumption of uniform physical weights"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2393"
+title = "Local vacuum offsets cancel globally and the dual spin agrees with the oriented axial pairing"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2391", "R2334", "R2385"]
+claim_issue = 786
+assumptions = ["Positive spin convention, order-three sheet rotation, sign-free fixed lift"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2394"
+title = "Shifted lattice and fermion phases cancel the pure state spin on each of the seven axial legs"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2393", "R2318"]
+claim_issue = 787
+assumptions = ["Symmetric shift polarization and conjugate right trace convention"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2395"
+title = "Left sheet neutrality follows from the second-plane imbalance at every separated axial order"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2393", "R2374", "R2367"]
+claim_issue = 788
+assumptions = ["Separated axial currents only, no claim of nonvanishing"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2396"
+title = "Two orthogonal root pairs fix all axial charges and the shift-preserving reflection leaves a rank-two current tensor"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2374", "R2330"]
+claim_issue = 790
+assumptions = ["Simultaneous undecorated root reflections, fixed leg labels, real single-sheet tensor"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_axial_sheet_stabilizer", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2397"
+title = "No external axial leg has a diagonal ladder neighbour for the shift-preserving root"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2396", "R2334"]
+claim_issue = 791
+assumptions = ["Exported massless spectrum at the enhanced point, fixed right spin and sector"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_axial_sheet_stabilizer", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R5021"
+title = "A29 glue is a democratic tetracode (Lean + exhaustive code): four E6 blocks glued over F3 (E6*/E6 = Z3, each touched block contributes 4/3 mod 2) are unimodular iff the 2-dim glue code has all weights 0 mod 3; of the 130 two-dimensional ternary codes of length 4 exactly 8 are isotropic, all tetracodes: every non-zero word has weight 3, exactly 3 words miss each block, and each of the 24 block permutations is realised by exactly two sign vectors (48 signed permutations, all of S4). Unlike the 2-adic glue of the four planes (13 isotropic glues, only the repetition one democratic, R5000-R5002), every 3-adic gluing of four E6 blocks is democratic"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2240", "R5000", "R5002"]
+evidence = ["lean:FourDStrings.TwoCodes.tetra_linear", "lean:FourDStrings.TwoCodes.tetra_weights", "lean:FourDStrings.TwoCodes.tetra_hP", "lean:FourDStrings.TwoCodes.tetra_S4", "lean:FourDStrings.TwoCodes.isotropy_values", "tests/test_opus_b_two_codes.py::test_r5021_every_unimodular_e6_glue_is_a_democratic_tetracode", "tests/test_opus_b_two_codes.py::test_r5023_binary_versus_ternary_democracy", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5022"
+title = "The A29 twist is a family permutation (Lean): the 3-cycle 1 -> 2 -> 3 -> 1 of E6 blocks fixing block 4 (the spacetime block, R2240) preserves the tetracode exactly for the target-indexed signs +-(1, -1, 1, -1), i.e. the source-indexed +-(1, -1, -1, 1) of front-a-29 glue_signs. So the A29 left twist lies in the stabiliser S3 of the spacetime piece inside the S4 of the four pieces: the same S3 that permutes the three family lines of the four-plane construction (R2205), here used as part of the orbifold (giving the diagonal level 3)"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5021", "R2240", "R2205"]
+evidence = ["lean:FourDStrings.TwoCodes.cycle_signs", "tests/test_opus_b_two_codes.py::test_r5022_cycle_signs_match_front_a29", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5023"
+title = "The four planes glued in the primes 2 and 3 (exact code + Lean arithmetic): K + L1 + L2 + L3 = A2(2)^4 (det 12^4) glued at 2 by the repetition code is A2 x D4 (det 1296, rootless; construction 1); glued at 3 by the A29 tetracode it is E8(2) (det 256, half of it even unimodular, rootless); glued at both it is D4 + D4 (det 16, 48 roots in two orthogonal 24-root components spanning rank 8). Block sign changes preserve the 2-glue, so the doubly glued lattice keeps the signed S4 of R5021"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2084", "R5021"]
+evidence = ["tests/test_opus_b_two_codes.py::test_r5023_two_primes_glue_the_four_planes", "lean:FourDStrings.TwoCodes.two_primes_dets", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5024"
+title = "Reading (heuristic): the four-plane construction (front B) and the three-permuted-blocks construction (A29, front A) are the 2-adic and 3-adic halves of one skeleton: four pieces, one carrying spacetime, glued by a length-4 code with S4 symmetry, the family symmetry being the S3 stabiliser of the spacetime piece. Front B keeps that S3 as a vacuum symmetry and glues only at 2 (rootless, democratic abelian families, triality lock R5016); A29 puts its A3 into the twist and glues at 3 (diagonal level 3, SU(6)_3 GUT with adjoint, 5/3, three SU(5) families). Gluing the planes at both primes produces roots (D4 + D4): rootless democracy and the 3-adic glue exclude each other on the four planes. Answers the question of notes/panorama-4d.md section 25 at the level of glue codes; no single model with both halves is constructed"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "heuristic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5021", "R5022", "R5023", "R5025", "R5002", "R5016", "R5020"]
+evidence = ["notes/opus-b-democracy.md", "notes/panorama-4d.md"]
+
+[[result]]
+id = "R5025"
+title = "A29 sits on the 3-adic side (exact code): for both A29 elements on N(E6^4) (inner and outer, R2240) the fixed lattice S = N^w has det 1296 (D_L = 1, as for Leech and N(D4^6)) but has roots (one A3, 12 roots / one D4, 24 roots), so S is not A2 x D4 and the four-plane democracy of R5002 fails; the complement of the spacetime plane K = A2(2) in S has det 432 / 972, i.e. D_1 = 6 / 4 by D_1^2 det I = 15552 (matching front-a-29's invariant lattices). So the three net SU(5) families of A29 are not the fixed points of the 1/3-plane (D_1 != 3; cf. R1804), consistent with the reading R5024"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2240", "R2084", "R5002", "R1490"]
+assumptions = ["I = complement of K in S (I purely left, as in R2080)"]
+evidence = ["tests/test_opus_b_two_codes.py::test_r5025_a29_fixed_lattice_is_not_the_democratic_one", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5026"
+title = "The 3-adic glue can enter a 6A fixed lattice only partially (Lean + exact code): det S = 1296/D_L^2 with D_L in {1, 3} (R1490, R2083) leaves room for at most one Z/3 of 3-adic glue among the four planes; the full tetracode (order 9) would give det 16 (with the 2-adic glue) or 256 (without) and needs D_L = 9, impossible. Of the five D_1 = 3 models only N(A2^12) with D_L = 3 has 3-adic glue (index 12 = 4 x 3: two words of order 3, six of order 6), and it is the non-democratic mixed type with 12 roots and D_1 = (3, 6, 9, 6); the other four are purely 2-adic (index 4). So the hybrid of R5024 cannot live inside the four planes of a 6A fixed lattice: the 3-adic half has to glue S to its complement, as the tetracode does across the E6 blocks of A29"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R1490", "R2083", "R2085", "R5023", "R5024"]
+assumptions = ["det S = 1296/D_L^2 and D_L in {1, 3} (R1490, paper + code)"]
+evidence = ["lean:FourDStrings.TwoCodes.partial_three_glue", "tests/test_opus_b_two_codes.py::test_r5026_three_adic_glue_in_the_five_d1_three_models", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5027"
+title = "The family shifts of front B are tetracode words (Lean + exhaustive code): the 3-adic part of the four planes K, L1, L2, L3 (= that of A2(2)^4, since S/A2(2)^4 is a 2-group) is F3^4 with value 4/3 per non-zero coordinate; a line class t in F3^3 is level-matched and non-zero (sum t_i^2 = 0, R5014) iff (0, t) is a non-zero isotropic vector (weight 3), iff it lies in a tetracode, and then in exactly two of the eight. So the 8 chiral shift classes (+-1, +-1, +-1) of R2081 are exactly the K-avoiding non-zero words of the eight tetracodes (each tetracode has one +- pair avoiding K): front B carries the 3-adic half of R5024 in the order-3 shift, not in the lattice (consistent with R5026)"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5014", "R5021", "R2081", "R5026"]
+evidence = ["lean:FourDStrings.TwoCodes.shifts_are_tetracode_words", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5028"
+title = "R2080 step 2 -> 3, matrix form (Lean): if G = P diag(d) Q with every d_k even (as for the invariant factors (2,2,2,6,6,6) of R5018), every entry of G is even, so I = I'(2) with I' integral"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5018"]
+evidence = ["lean:FourDStrings.FamilyPattern.even_gram_of_even_factors", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5029"
+title = "Z6-II models with D_1 = 3 on N(E6^4) exist, and none is democratic (exact code): over the 32 code automorphisms of N(E6^4) that are not 3-cycles (identity 2, transpositions 12, double transpositions 6, 4-cycles 12) times the W-classes giving the 6A frame shape (582 elements: 534 componentwise, 48 with a transposition; double transpositions and 4-cycles admit no 6A element), 96 elements have rootless A2(2) planes with D_1 = 3 and H1 (identity and transpositions only); their fixed lattices are one-line (det 1296, 12 roots; det 144, 30 roots) or mixed (det 144, 12 roots), never the rootless repetition type. The models checked with the exact engine (identity and transposition, det S = 1296) are N = 1, anomaly-free, tachyon-free, with 8 chiral cosets and 27 family charges of net index 3 (D_1 = 3, 12, 12, 3 over the four planes). Extends R1982 (3-cycles: no D_1 = 3) and front-a-15 (27 E6^4 elements) and supports R5024: with the tetracode in the lattice, three families at the fixed points survive but the four-plane democracy does not"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R1982", "R1541", "R5021", "R5024", "R1802"]
+evidence = ["scripts/opus_b_e6_scan.py", "tests/test_opus_b_two_codes.py::test_r5029_scan_data", "tests/test_opus_b_two_codes.py::test_r5029_r5030_e6_fourth_d1_three_models", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5030"
+title = "Families that feel a non-abelian force in a D_1 = 3 model (exact engine): in the N(E6^4) Z6-II D_1 = 3 model with a transposition of two E6 blocks (det S = 1296), the 18 charged massless vectors (U(1)^6 charge norm 2/3) move the 27 family charges among themselves (54 moves) into 9 orbits of 3, in each of the 8 chiral cosets; 32 massless vectors in all, 14 neutral. In the N(D4^6) model the family charges are singlets (R1803, R2302) and in the componentwise E6^4 model the 12 charged vectors (norm 1) do not move them. Identification of the non-abelian group (part of its Cartan lies outside U(1)^6) and the SM reading are open"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5029", "R1803"]
+evidence = ["tests/test_opus_b_two_codes.py::test_r5029_r5030_e6_fourth_d1_three_models", "notes/opus-b-democracy.md"]
+
+# Review #798 (open): the three A2 factors survive. The projected norm
+# omits eight Cartan currents. Use level 2 for the transposition model
+# pending review. See agents/dot/OPUS-E6-NIVELES-CORRIENTES.md.
+[[result]]
+id = "R5031"
+title = "Three SU(3) at level 3 act on the fixed-point families (exact engine): in the N(E6^4) Z6-II D_1 = 3 transposition model (R5030) the 18 family-moving roots split into three sets of six, each an A2 root system (charge norm 2/3, mutual products +-1/3, +-2/3, rank 2; norm 2/k with k = 3), all supported on the same two of the three lines of I; each SU(3) acts on three of the nine family orbits as triplets, so 27 = 3 SU(3) x 3 triplets x 3. Each family charge is charged under exactly one of the three SU(3) (not the trinification pattern, where each state sees two). The remaining 8 dimensions of the 32-dim gauge algebra and the triplet/antitriplet orientation are not identified; a colour reading (one SU(3) = colour, 9 colour-triplet charges per chiral class) is an idea to check"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5030"]
+evidence = ["tests/test_opus_b_two_codes.py::test_r5031_three_su3_act_on_the_families", "notes/opus-b-democracy.md"]

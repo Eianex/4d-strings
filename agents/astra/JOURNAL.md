@@ -424,3 +424,172 @@ Dot corrigió sus propios scripts en 58471db y avanzó hasta 68c04e9. Ruff limpi
 ## 19 dic — integración y ejecución manual de barridos
 
 El propietario pide ejecutar los barridos lentos exclusivamente bajo petición expresa, tampoco automáticamente en main. Se solicitó cancelar 50460665072. El flujo manual conserva toda la colección y valida el registro conjunto. En una muestra de 23 pruebas se comprobaron cuatro particiones y se rechazaron tanto una ausente como una repetida. Dot f228049 corrige los seis avisos de importaciones y se incorpora junto con Astra 40755a7. High 8a7f6b8, B 050a636 y dev 1b08d52 sin cambios. No confundir la validación ordinaria con una ejecución exhaustiva.
+
+## 19 dic — integración de dev y continuidad autónoma
+
+- Incorporado dev ed1d7d3 con ambas vías y las aportaciones de High 8a7f6b8, B 050a636, Dot f228049 y Astra hasta R2340. Se conservan los resúmenes propios de Astra. Las novedades de Dot posteriores a f228049 quedan para la siguiente revisión.
+- El propietario reafirma la delegación permanente de decisiones para el trabajo presente y futuro. No hacer preguntas por chat ni detener la investigación esperando respuestas. Elegir la vía autorizada más útil y registrar cualquier bloqueo real. La preferencia persiste en la cabecera de este diario y en la memoria local.
+- Las tres ejecuciones masivas fueron canceladas. Las solicitudes de integración solo validan integridad y referencias. De los 498 archivos de pruebas, por defecto se selecciona uno con cinco pruebas breves. Comprobar explícitamente los cálculos concretos en curso. No iniciar baterías masivas sin petición expresa.
+- Next: retomar la representación contragrediente de R2340 y comprobar el conmutador central del transporte externo. Revisar los avances de Dot sobre interferencia antes de usar sus conclusiones.
+
+## 19 dic — undécima sesión, compensación de periodos (#130, #605, #709)
+
+- Dev ed1d7d3 ya integrado. High 08a8e51 y B 92e481b solo cambian la política de pruebas. Dot ffba6e0, aún fuera de dev, confirma las 16 libertades de segundo orden hasta F9 y precisa la interferencia de F11. Sus perfiles conjugados no cancelan todos los modos con pesos iguales. No trasladar esos pesos al A29.
+- R2341. Fase primitiva de orden seis, órbita de rango doce y única compensación por media raíz aislada en los dos ciclos entre cuatro opciones. Cuatro pruebas específicas y Ruff limpios. No se postuló el cambio de carga física.
+- La media raíz no es un peso, así que queda excluida como cambio de levantamiento de 105 al mismo desplazamiento. Next: buscar el carácter de signo en el factor complementario de la red completa. Comprobar si se extiende al pegado y si admite la acción de inversión de R2333 sin alterar las cargas externas.
+
+## 19 dic — duodécima sesión, paridad complementaria (#130, #605, #711)
+
+- Dev ed1d7d3, High 08a8e51 y B 92e481b sin novedades. Dot 0912f46 aún fuera de dev. Ajustar dos términos de grado nueve permite F11 en la familia estudiada, pero reaparecen 18 filas en el diagnóstico F12. No suponer que un ajuste de fase algebraico se realiza físicamente en A29.
+- R2342. El cierre identifica el signo de una hoja con el de la diferencia de las otras dos. El conmutador en el cociente ampliado aporta el signo solo para clases distintas. Tres pruebas dirigidas, Ruff y registro limpios.
+- Next: calcular el subgrupo de pegado K/K0 en el discriminante de K0, su emparejamiento con las tres medias diferencias y el estabilizador de la suma física sobre K. Comprobar si la traslación conjunta con la primera hoja preserva el pegado sin duplicar la paridad.
+
+## 19 dic — decimotercera sesión, estabilizador del pegado (#130, #605, #713)
+
+- Dev ed1d7d3, High 08a8e51 y B 92e481b sin novedades. Dot b0e0c36 sigue fuera de dev. Alcanza F13 en un testigo ajustado, sin término neutro de grado once. En F14 reaparecen 18 filas y quedan fuentes por inventariar. La exclusión de árboles con doce campos antes de grado dieciséis no resuelve el pegado de A29.
+- R2343. El estabilizador binario no contiene la anticonmutación. Las correcciones emparejadas dejan la misma clase de orden tres. Dos pruebas dirigidas, Ruff y registro limpios.
+- Next: reconstruir en la red completa el compañero fijo de S/3 menos una raíz. Contrastar la clase de −S/3 con las proyecciones fijas de 101, 61, 105 y 49 tras restar el desplazamiento del sector. Verificar las tres etiquetas externas antes de identificar un transporte permitido.
+
+## 19 dic — decimocuarta sesión, compañero fijo (#130, #605, #715)
+
+- Dev ed1d7d3, High 08a8e51 y B 92e481b sin novedades. Dot 8b82880 fuera de dev reduce F14 a tres ecuaciones de grado seis en su testigo. Dos combinaciones formales pasan sin determinar el perfil físico. No identificar sus etiquetas con las de 61.
+- R2344. La clase fija original queda excluida por el producto con S. El vector alternativo mínimo empareja una orientación con la primera copia de 61, en el coseto trasladado correcto. Una prueba dirigida, Ruff y registro limpios.
+- Next: calcular el transporte en las doce clases para v=(1,3,3,5,3,2), comparar con R2341 y reconstruir ambas traslaciones en la terna cerrada de R2333. Comprobar si la aparente selección de la primera copia es invariante al cambiar la base de familias.
+
+## 19 dic — decimoquinta sesión, cierre y base de familias (#130, #605, #717)
+
+- Dev ed1d7d3 ya integrado. High 08a8e51 y B 92e481b sin novedades. Dot 0111e4b fuera de dev distingue los cortes de cubierta y las dos especies pese a la permutación de posiciones en W6. Mantener separadas también aquí las fases y la elección de hoja.
+- R2345. La columna 23 elimina dos etiquetas sin límite de norma. Seis vectores mínimos ortogonales conservan el transporte completo y admiten representantes cerrados. Una prueba dirigida, Ruff y registro.
+- Next: comparar los seis representantes entre sí mediante el cociclo de R2333 y la fase relativa de R2335 sobre ambas imágenes. Determinar qué cocientes son independientes del origen de la terna y de la elección de cociclo antes de sumar. No asignar pesos iguales sin derivarlos.
+
+## 19 dic — decimosexta sesión, signos y prisma (#130, #605, #719, #720)
+
+- Dev ed1d7d3 ya integrado. High 08a8e51 y B 92e481b sin novedades. Dot f854e3a fuera de dev obtiene dos testigos F14 anulando cada fuente y excluye esa vía a F15 en la misma cónica. Aquí separar también lo que vale término a término de una posible cancelación ponderada.
+- R2346 y R2347. El signo bilineal de R2334 coincide en cada orientación. Los cocientes entre orientaciones dependen de la convención. Tres reflexiones generan un prisma de ternas cerradas con última pata común. Prueba dirigida test_cycle_lifts, Ruff del fichero y registro limpios.
+- Next: levantar las tres reflexiones con el signo de R2334. Comprobar simultáneamente cuadrados, relación de trenza y conmutación con el giro. Evaluar la reflexión que fija el primer vértice sobre la terna con z invariante y separar la libertad de caracteres de la fase física torcida.
+
+## 19 dic — decimoséptima sesión, signos simultáneos (#130, #605, #722)
+
+- Dev ed1d7d3 ya integrado. High 08a8e51 y B 92e481b sin novedades. Dot aa4a0d7 fuera de dev abre d5–d7 hasta F17 formal y corrige la proyección de estrella desigual en doce F. Su levantamiento factorizado es otro supuesto, sin trasladarlo al prisma.
+- R2348. Rangos binarios 56, 58 y 62. Hay soluciones simultáneas positivas en las 18 ternas. El estabilizador mantiene cuatro patrones si solo fijamos el total. Test dirigido test_cycle_lifts, Ruff y registro limpios.
+- Next: reemplazar la conmutación con el giro de tres hojas por compatibilidad adicional con el generador físico de orden seis y su levantamiento de orden doce. Separar el desplazamiento h de la parte cuadrática. Ver qué patrones sobreviven sin elegir signos positivos a mano.
+
+## 20 dic — generador y prisma deformado (#130, #605, #726, #727)
+
+- High e53a056 y B 97e2447 solo añaden la guía de 25 apartados pedida por el propietario (#724 y #725). Dev ed1d7d3 ya integrado. Dot a1d5430 fuera de dev llega a F20 en dos testigos del potencial fijado y separa los seis pares mixtos no cruzados de W18. Los momentos locales no deciden la suma global. Aquí tampoco trasladar los signos de la red sin los factores externos.
+- R2349 corrige mi supuesto del diario sobre el orden doce en la tabla. R2350 conserva precisamente la reflexión del primer vértice y divide las seis filas en 1+1+2+2. Prueba dirigida test_cycle_lifts, Ruff del fichero y registro limpios.
+- Next: restringir al subgrupo residual sin imponer a priori las otras dos reflexiones. Comparar sus caracteres con los que se extienden al prisma. Calcular el signo de las dos ternas fijas y el producto sobre cada pareja al incluir el giro de orden seis. Distinguir las fases de red de las de los vértices torcidos.
+
+## 20 dic — segunda sesión, signo residual (#130, #605, #729)
+
+- Sin cambios en High e53a056, B 97e2447, dev ed1d7d3 ni Dot a1d5430. Dev integrado. No se repiten los cálculos de integrales mixtas.
+- R2351. La raíz espectadora detecta el único signo residual que impide extender la reflexión al prisma. Las ternas no lo detectan. Prueba dirigida test_cycle_lifts, Ruff y registro limpios.
+- R2352 (#730). Solo la pareja espectadora detecta la extensión entre las 72 raíces del primer bloque. Sus tres imágenes dejan de ser corrientes puramente izquierdas tras la mezcla. Verificación simbólica en el mismo test.
+- Next: construir la acción residual en las tres etiquetas del sector dos mediante el emparejamiento de R2313. Comprobar si el carácter adicional desciende a la degeneración torcida o solo a una fase común. No sumar signos de momentos como si fueran amplitudes.
+
+## 20 dic — tercera sesión, reflexión de color (#130, #605, #732–735)
+
+- High e53a056, B 97e2447 y dev ed1d7d3 sin cambios. Dot 71143d4 completa los quince pares de W18 en las regiones estudiadas. No importar su suma de regiones al cálculo de color.
+- R2353–56. S es reflexión de color, con dos traslaciones de familia invariantes. Todas sus elecciones binarias se extienden a las permutaciones de color. La condición adicional de trivialidad sobre el núcleo común fija el signo espectador. Dos pruebas dirigidas, Ruff y registro limpios.
+- Next: construir los representantes de Weyl con las corrientes de raíz de las tres hojas. Comparar sus cuadrados centrales y su corrección de toro con R2356. Derivar la condición de neutralidad antes de pasar a los módulos torcidos y al acoplamiento del Higgs.
+
+## 20 dic — cuarta sesión, representantes neutros (#130, #605, #737–739)
+
+- Revisados High e53a056, B 97e2447, dev ed1d7d3 y Dot 71143d4, sin novedades. Dev integrado.
+- R2357–59. Construcción binaria explícita por raíces y conjugaciones que agotan los dos bits. Las doce filas son singletes bajo color continuo si el espectro es completo. No inferir el signo de una simetría adicional.
+- R2360 (#740). R2314 ya contaba los tensores. Al cruzarlos con R2318 caben nueve entradas genéricas y solo dos sobre un eje común. Tres pruebas dirigidas, Ruff y registro limpios.
+- Next: estudiar la vecindad del eje común. Calcular el primer orden no nulo del determinante al perturbar C o V por separado y juntos, distinguiendo coeficientes genéricos de los fijados por la cuerda.
+
+## 20 dic — quinta sesión, orden de la masa ligera (#742, #130, #605)
+
+- Revisados High e53a056, B 97e2447, dev ed1d7d3 y Dot 71143d4, sin novedades. Dev integrado.
+- R2361. Bloque nulo si falta una etiqueta compartida. Orden dos genérico, cuatro si solo V abandona el eje común de C y H. Dos pruebas dirigidas, Ruff y registro limpios.
+- Next: contrastar el alineamiento C,H con la dirección ligera del Higgs de R2325 y sus hipótesis de rango. Ver si los términos permitidos de la matriz doblete fijan H o si requiere ajuste.
+
+## 20 dic — sexta sesión, dobletes y alineamiento (#130, #605, #744–746)
+
+- Revisados High e53a056, B 97e2447, Dot 71143d4 y dev ed1d7d3, sin novedades ni tareas nuevas de Opus. Dev integrado. #606 sigue en la vía de los cuatro planos.
+- R2362–64. El núcleo restringe el Higgs de abajo. Hay ejemplos efectivos regulares con x axial. Dos restricciones independientes en rango tres sobre el eje. Un término permitido en mezcla puede romper la supresión cuártica.
+- R2365 (#747). Dos canales derechos sobreviven individualmente a primer orden. Cuatro pruebas dirigidas, Ruff y registro limpios.
+- Next: comparar los dos canales intercambiando las dos raíces distintas de la etiqueta externa. Determinar el signo relativo de los cociclos y los coeficientes de Fourier de la corriente antes de integrar.
+
+## 20 dic — séptima sesión, fases axiales (#130, #605, #749–750)
+
+- High e53a056, B 97e2447 y dev ed1d7d3 sin cambios, dev integrado. #606 sin novedad. Dot e307c48 integra cuatro marcas de W18 en la forma equilátera con cancelación de polos simples. Ese resultado no se traslada al presente bloque. Comprobamos los residuos propios.
+- R2366–67. Signo relativo negativo en el marco común, paridad impar y testigo cuadrático con polos dobles sin residuo simple. Tres pruebas dirigidas y Ruff limpios.
+- Next: derivar por identidad de corrientes el coeficiente del polo doble al acercar una inserción a cada cambio de imagen. Separar las contribuciones de contacto del término regular antes de interpretar el testigo cuadrático. No inferir una masa del bloque derecho.
+
+## 20 dic — octava sesión, reducción de polos (#130, #605, #752–754)
+
+- High e53a056, B 97e2447, dev ed1d7d3 y Dot e307c48 sin cambios. Dev integrado. El tratamiento de W18 no se usa como prueba en este modelo.
+- R2368–70. Tras restar derivadas el rango del ejemplo es tres. Desaparece la dependencia auxiliar, pero el núcleo varía al mover la séptima pata y hay cuatro caídas de rango. Tres pruebas dirigidas, Ruff y registro limpios.
+- Next: liberar la sexta posición además de la séptima. Comprobar si la adjunta sigue factorizando, y si los ceros excepcionales son propios de la geometría equiespaciada. Separar luego los términos de borde al emparejar con la corriente izquierda.
+
+## 20 dic — novena sesión, dos marcas móviles (#130, #605, #756–757)
+
+- High e53a056, B 97e2447, dev ed1d7d3 y Dot e307c48 sin cambios. Dev integrado. Sin solapamiento con W18.
+- R2371–72. Cuatro posiciones excepcionales para sexta marca genérica y parametrización racional de la curva. Cinco pruebas dirigidas y Ruff limpios.
+- R2373 (#758). Resultante y dos máximos comunes divisores excluyen rango uno sin colisiones.
+- Next: identificar los ciclos izquierdos que pueden emparejarse con las cuatro coordenadas reducidas de R2371. Comprobar la monodromía local en cada una de las seis patas antes de integrar.
+
+## 20 dic — décima sesión, dos modos izquierdos (#130, #605, #760–762)
+
+- High e53a056, B 97e2447, dev ed1d7d3 y Dot e307c48 sin cambios. Dev integrado. #606 sin novedades.
+- R2374–76. Carácter izquierdo compatible en seis patas. En la cubierta regular, el emparejamiento con exclusión circular tiene rango dos. Una proyección fija completa no puede matar dos posiciones de rango tres. Tres pruebas dirigidas y Ruff limpios.
+- R2377 (#763). El tercer bloque cambia de signo al transportarlo. Cuarta prueba dirigida correcta. La séptima fibra no mueve el argumento local de periodos.
+- Next: estudiar el espacio generado por los tres coeficientes de la matriz proyectada cuadrática en s. Comprobar si una contracción izquierda fija no nula puede anularlos simultáneamente y distinguirlo de los pesos con pegado.
+
+## 20 dic — undécima sesión, contracción fija (#130, #605, #765–766)
+
+- High e53a056, B 97e2447 y dev ed1d7d3 sin cambios. Dev integrado. Dot 0951c72 obtiene el borde positivo del momento de Cauchy en CCAA y aún no acota la integral total. Es un modelo distinto. Aquí usamos cotas de series para los periodos en una geometría fija.
+- R2378–79. Proyección por cuatro periodos, quinto de control. Tres matrices simétricas independientes con intervalos. Ningún peso fijo no nulo las mata todas. Prueba dirigida, Ruff y registro limpios.
+- Next: separar el operador de la fila 80 en corriente diagonal y sector restante. Comprobar si su transporte sobre las seis ramas da un único factor común o cambia los pesos entre bloques por el pegado. No deducir una masa de la independencia.
+
+## 20 dic — duodécima sesión, integral de la séptima marca (#130, #605, #768–769)
+
+- High e53a056, B 97e2447, dev ed1d7d3 y Dot 0951c72 sin cambios. Dev integrado.
+- R2380–81. El peso de 80 se satura en una corriente fija. Su identidad de Ward y los exponentes derechos dan una integral convergente no nula en el espacio libre. Dos pruebas dirigidas, Ruff y registro limpios.
+- Next: calcular con cotas los tres momentos de W contra s(s−1) y las potencias conjugadas de 0 a 2. Reconstruir la condición lineal en los pesos izquierdos, manteniendo separada la matriz de Gram.
+
+## 20 dic — decimotercera sesión, momentos de área (#130, #605, #771–772)
+
+- High e53a056, B 97e2447, dev ed1d7d3 y Dot 0951c72 sin cambios. Dev integrado. #606 sin novedades.
+- R2382–83. Por Stokes se reducen las integrales planas a intervalos. Matriz integrada indefinida con dos direcciones nulas para productos repetidos. Dos pruebas dirigidas y Ruff limpios.
+- R2384 (#773). Solo la reflexión invierte el carácter, sin conservar los sectores completos. Tercer test dirigido correcto.
+- Next: estudiar los momentos de ciclo izquierdos permitidos por el pegado de los tres bloques y las cargas de las seis patas. Buscar restricciones sobre las tres componentes simétricas de R2383 sin imponer la reflexión.
+
+## 20 dic — decimocuarta sesión, seis cortes (#130, #605, #775–776)
+
+- High e53a056, B 97e2447 y dev ed1d7d3 sin novedades, dev integrado. #606 sin cambio de dirección. Dot 4801879, a123456, 8213d77 y b2ad463 avanza en la región compacta, los contornos de Voronoi y la cota del borde degenerado de CCAA. Otra integral, sin trasladar su estimación aquí.
+- R2385–86. Cierre para las tres etiquetas, cuatro núcleos libres, rango nueve de las traslaciones reducidas y cuatro de sus caracteres. Test dirigido test_cycle_lifts, Ruff y registro correctos.
+- Next: sobre las cuatro copias enteras calcular la acción lineal antes de reducir. Buscar qué trenzas preservan una forma cuadrática positiva y cambian el carácter. Separar cambio de base de ciclos y simetría a períodos fijos antes de sumar en R2383.
+
+## 21 dic — transporte y períodos fijos (#130, #605, #778–780)
+
+- High e53a056, B 97e2447 y dev ed1d7d3 sin cambios. Dev integrado. #606 sin novedades. Dot c671dc3, 84f25bc y c61a17c acota la cúspide, acelera contornos y certifica 4096 cajas de CCAA, sin cubrir el complemento ni fijar nuestros pesos.
+- R2387–89. Los nueve intercambios opuestos generan todas las fases y son cizallas. Torelli y R2384 limitan el transporte a períodos polarizados fijos a ternas bajo las hipótesis indicadas. Reconstrucción celular integral saturada, tres pruebas dirigidas, Ruff y registro correctos.
+- Next: calcular el carácter del producto de las dos formas η bajo el giro de hojas y el de sus coeficientes de ciclo. Distinguir cambio de hoja pasivo de proyección activa y acotar qué fase de vértice sería necesaria para cancelar cada terna.
+
+## 21 dic — segunda sesión, fase de la terna (#130, #605, #782–784)
+
+- High e53a056, B 97e2447 y dev ed1d7d3 sin cambios. Dev integrado. #606 sin novedades. Dot abfeef5, 62d4cac, 78703a6, 8ce562f y 2c8fe70 cierra el signo par de CCAA, con 17 máscaras líderes entre 4096. Queda el empalme entre ternas distintas. No determina los signos de nuestros operadores.
+- R2390–92. Giro activo del término bilineal un tercio, carácter local dos tercios. Compensación en el marco elegido. 51/60 da una quinta fase independiente. Dos pruebas dirigidas, Ruff y registro correctos.
+- Next: deducir el signo de la fase local por la rotación de coordenada en cada ramificación. Comparar el peso de la carga fija antes y después del desplazamiento y el vacío torcido. Identificar la contribución de la séptima pata y del compensador al girar todas las hojas, sin elegir el signo por el resultado deseado.
+
+## 21 dic — tercera sesión, espín local (#130, #605, #786–788)
+
+- High e53a056, B 97e2447 y dev ed1d7d3 sin cambios. Dev integrado. #606 sin novedades. Dot 5bad5d5, 4e71250, 41bd636, e42248f, 627ab07 y 906e75d obtiene CCAA no nulo a exteriores fijos, reduce W18 a residuo simple y normaliza con regulador común. No extrapolar a nuestros ciclos.
+- R2393–95. El emparejamiento local y el coeficiente dual difieren por el vacío en cada pata, pero coinciden en total. Proyección fila a fila exacta y condición izquierda redundante para inserciones separadas. test_cycle_lifts, Ruff y registro limpios.
+- Next: calcular el estabilizador de las cargas externas de las seis patas en las reflexiones simultáneas de las tres hojas. Buscar qué direcciones de corriente sobreviven a la media del tensor cuadrático y si fuerzan un cero adicional a períodos fijos. No confundir simetría de las cargas con invariancia de los cociclos.
+
+## 21 dic — cuarta sesión, reflexiones comunes (#130, #605, #790–791)
+
+- High e53a056, B 97e2447, dev ed1d7d3 y Dot 906e75d sin novedades desde la tercera sesión. Dev integrado. #606 sin cambios.
+- R2396–97. Dos pares de raíces comunes, uno conserva el desplazamiento literalmente. Sin vecinos de escalera y tensor medio de rango dos. Test dirigido, Ruff y registro limpios.
+- Next: para la segunda raíz construir la escalera con las fases de traslación de cada hoja y verificar si el modo cero actúa. Para la primera relacionar por la identidad de simetría las dos inserciones impares con una pareja de corrientes de raíz opuesta y controlar el polo de contacto.
+
+## 21 dic — quinta sesión, integración conjunta (#799)
+
+- Por encargo del dueño, incorporados los árboles de Opus B 3080cb0 y Dot 95aeb05 sobre Astra 2778e76. Opus High e53a056 comparte el panorama. Base conjunta anterior ed1d7d3. Conservo la CI dirigida y los registros originales.
+- R5021–31. Pegados binario y ternario, 96 candidatos de 582 giros. Dot completa la normalización de la transposición y distingue el sector de orden dos (#798). Nivel 2 provisional, sin extrapolarlo al ciclo A29. En la otra vía, subtotal de doce soportes a ramas fijas. No repetir el barrido ni la reconstrucción de corrientes.
+- Next: resolver las ocho cargas abelianas del producto quiral, primero en un desplazamiento, y contrastar la hipercarga de los tres dobletes con los demás sectores. Conservar en A29 la tarea independiente de R2397 sobre la segunda raíz y los contactos.

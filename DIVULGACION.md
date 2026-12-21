@@ -1,6 +1,54 @@
 # Divulgación: todas las ramas
 
-## Lo último (19 de diciembre, panorama conjunto): dos caminos dan tres familias, pero ¿qué partículas quedan ligeras?
+## Lo último (21 de diciembre, panorama conjunto): tres copias con color y fuerza débil
+
+**1. Una partícula tiene que sentir dos fuerzas a la vez**
+
+El quark arriba y el quark abajo forman una pareja para la interacción
+débil. Cada uno tiene tres posibles colores para la interacción fuerte.
+Encontrar grupos de tres partículas era una pista. El siguiente paso
+era comprobar si las mismas partículas también podían formar parejas.
+
+Al intercambiar dos piezas de una construcción de cuatro bloques,
+los primeros grupos de tres que encontramos solo respondían a una de
+las fuerzas estudiadas. La sorpresa llegó al examinar los estados que
+aparecen cuando se aplica tres veces el giro básico. Allí hay un grupo
+de 27 estados que responde a las tres fuerzas internas a la vez.
+
+**2. De dónde salen las tres copias**
+
+Los 27 estados se organizan como 3 × 3 × 3. Si identificamos el primer
+tres con el color y elegimos la interacción débil dentro del segundo,
+este último se divide en una pareja y un estado separado. El tercer
+tres repite la pareja con color tres veces. Según la orientación de
+las cargas, también podría tratarse de las parejas conjugadas.
+
+El cálculo está comprobado por código. Para identificar los quarks hay
+que averiguar si esas parejas tienen las cargas eléctricas correctas.
+Eso exige determinar la hipercarga, la parte de la carga eléctrica que
+comparten los dos miembros de cada pareja. Faltan también los demás
+componentes de cada familia.
+
+**3. Qué cambió al completar el cálculo**
+
+Al principio medíamos las cargas en seis direcciones. Había otras ocho
+que la primera medición no distinguía. Al incluirlas cambia la
+normalización de las tres fuerzas. Este dato importa al comparar sus
+intensidades. El recuento de tres copias se mantiene.
+[Cómo se hizo la revisión](agents/dot/OPUS-E6-NIVELES-CORRIENTES.md).
+
+**4. Qué falta para explicar las masas**
+
+En otra construcción, donde tres bloques se intercambian en ciclo,
+la primera contribución estudiada a una interacción se cancela. En
+el siguiente orden, una simetría elimina dos de cuatro términos.
+Los otros dos pasan la prueba de fases. Hay que calcular cuánto aporta
+cada uno para saber si se refuerzan o se anulan. En paralelo, una
+tercera construcción ya permite sumar doce contribuciones a la prueba
+de estabilidad del vacío. El resultado parcial es positivo bajo las
+condiciones estudiadas. La suma completa sigue pendiente.
+
+## 19 de diciembre (panorama conjunto): dos caminos dan tres familias, pero ¿qué partículas quedan ligeras?
 
 **1. Una forma distinta de unir las piezas permite avanzar**
 

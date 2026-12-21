@@ -196,3 +196,89 @@ def test_diagonal_bulk_period():
         coeff *= (n+2/3)/(n+1)
     remainder = float(integral/(4*sp.pi))-partial
     assert 0 < remainder < 0.75*(stop-1)**(-2/3)
+
+
+def test_axial_doublet_zero():
+    """R2362. A family of effective coefficient choices, not a modulus."""
+    t, z = sp.symbols("t z")
+    b1, b2, x1, x2 = variables = sp.symbols("b1 b2 x1 x2")
+    b, x = sp.Matrix([1, b1, b2]), sp.Matrix([1, x1, x2])
+
+    def tensors(b, x):
+        products = [b[i]*x[i] for i in range(3)]
+        c = sp.diag(*(products[i]+products[(i+1) % 3] for i in range(3)))
+        sums = [sum(b[(i+j) % 3]**3*x[i]**3 for i in range(3)) for j in range(3)]
+        third = sum(products[i]**2*products[(i+1) % 3] for i in range(3))
+        return sp.Matrix([sums[1]-t**3*sums[0], sums[2]-t**3*sums[0], third]), c
+
+    sources, c = tensors(b, x)
+    cycle = sp.eye(3)[:, [1, 2, 0]]
+    for p, n in [(cycle, cycle), (sp.diag(1, z, z**2), sp.diag(1, z**2, z))]:
+        shifted, moved = tensors(n*b, p*x)
+        for diff in (shifted-sources, p.T*moved*n-c):
+            assert all(sp.rem(sp.expand(v), z**2+z+1, z) == 0 for v in diff)
+
+    point = {b1: t, b2: t, x1: 0, x2: 0}
+    equations = sources.col_join(sp.Matrix([c.det()]))
+    assert equations.subs(point) == sp.zeros(4, 1)
+    assert equations.jacobian(variables).subs(point).det() == 9*t**6
+    assert c.subs(point) == sp.diag(1, 0, 1)
+    v = sp.eye(3)[:, 1]
+    a = mass_pencil(x.subs(point), 1, 1, 1)
+    assert a.det() == -1
+    other = sp.Matrix(3, 3, sp.symbols("m:9"))
+    u = -a.T.inv()*other.T*v
+    assert a.T*u+other.T*v == c.subs(point).T*v == sp.zeros(3, 1)
+    enhanced = mass_pencil(x.subs(point), 0, 1, -1)
+    assert enhanced.rank() == 2 and enhanced[:, 0] == sp.zeros(3, 1)
+    assert (other.T*v)[0] == other[1, 0]
+
+
+def test_higgs_tilt():
+    """R2363. Weight of a Higgs tilt and a symmetry-allowed mixed correction."""
+    from strings4d.tri_cycle_block import channels
+
+    t, h, delta = sp.symbols("t h delta")
+    b, x, direction = sp.Matrix([1, t, t]), sp.Matrix([1, 0, 0]), sp.Matrix([1, h, h])
+    matrix = sp.zeros(3)
+    values = {}
+    for j, ((q, u, c, k, v, w), _) in enumerate(channels()):
+        if q:
+            continue
+        a = sp.Symbol(f"a{j}")
+        values[a] = j+1
+        for i in range(3):
+            matrix[i, (u+i) % 3] += a*x[(c+i) % 3]*direction[(k+i) % 3]*b[(v+i) % 3]*b[(w+i) % 3]
+    assert matrix[0, 0] == 0
+    for i in (1, 2):
+        for entry in (matrix[0, i], matrix[i, 0]):
+            assert set(sp.Poly(entry, t, h).monoms()) == {(2, 0), (1, 1)}
+    mixed = up_example(b, x, direction)
+    assert mixed == sp.diag(1+2*h*t**2, 0, 0)
+    det = (matrix.subs(values)+delta*mixed).det().expand()
+    assert det.subs(t, 0) == -165*delta
+    assert det.subs(delta, 0).coeff(t, 2) == 3843*h**2
+    assert det.subs({delta: 0, h: 0}) == 3625*t**4
+    slope = sp.Symbol("s")
+    assert det.subs({delta: 0, h: slope*t}).expand().coeff(t, 4) == 3843*slope**2+7472*slope+3625
+
+
+def test_axial_compatibility():
+    """R2364. Four clock-neutral cubic coordinates and two transverse controls."""
+    import itertools
+
+    allowed = {powers for powers in itertools.product(range(4), repeat=3)
+               if sum(powers) == 3 and (powers[1]+2*powers[2]) % 3 == 0}
+    assert allowed == {(3, 0, 0), (0, 3, 0), (0, 0, 3), (1, 1, 1)}
+    t, alpha, beta = sp.symbols("t alpha beta")
+    # Replace the third source of R2362 by itself plus prod(b)*sum(x_i^3)
+    # minus (t^2 + alpha)*S0. Add beta*b[i+2]*x[i+2] to each diagonal.
+    sources = sp.Matrix([[-t**3, 1, 0, 0], [-t**3, 0, 1, 0], [-t**2-alpha, 0, 0, 1]])
+    kernel = sp.Matrix([(-1)**j*sources[:, [i for i in range(4) if i != j]].det()
+                        for j in range(4)])
+    assert sources*kernel == sp.zeros(3, 1) and kernel[0] == 1
+    relation = kernel[3]**3-sp.prod(kernel[:3])
+    fourth = sp.Matrix([[beta, 0, 0, 0]])
+    conditions = sp.Matrix([relation, (fourth*kernel)[0]])
+    assert conditions.subs({alpha: 0, beta: 0}) == sp.zeros(2, 1)
+    assert conditions.jacobian([alpha, beta]).subs({alpha: 0, beta: 0}).det() == 3*t**4

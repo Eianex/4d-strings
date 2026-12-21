@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Cuatro CA axiales, subtotal de doce
+
+Pin 8a7f6b8, #690. Dos representantes (11,17),(11,16), 73 cortes cada uno, mallas 2240+3/1372+3. Las densidades de forma se reducen a A y B. Cada A₁₇ proyecta en (−1.46,−1.34)e91 y cada A₁₆ en (8.3,9.3)e90. Subtotal sin CCAA >9.5e91. Quedan CC(3,11), CC(7,11), CC(11,15) y la integración de ramas.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-CA-AXIALES-DOCE-SOPORTES.md).
+
 ## 2026-12-21 · Terna desnuda completa en ordinarios
 
 Pin 8a7f6b8, #690. Mallas 104976+3 y 13720+3, polos opuestos y contracción bifactorial Cauchy en el collar racional. T proyecta en (−1.79,−1.77)×10^92; subtotal de siete sin CCAA superior a 1.09×10^92. Simetría axial 11↔15 exacta, fase de orientación de paridad 6.

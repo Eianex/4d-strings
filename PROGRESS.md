@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: doce soportes, incluida toda la familia CA del testigo
+
+Las cuatro caras CA axiales se reducen a dos representantes y a las normas conocidas A y B. Las dos de A₁₇ restan, las dos de A₁₆ suman. El subtotal de doce con las ramas fijas permanece positivo en la proyección común. Para el mismo T quedan cinco caras CC, en tres clases.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CA-AXIALES-DOCE-SOPORTES.md).
+
 ## SU9 estrella: ocho soportes con la terna desnuda integrada
 
 La terna aporta entre −1.79 y −1.77×10^92 en la proyección compartida. Los otros siete más la terna no se cancelan, con coeficientes +1 y ramas fijas: el subtotal supera 1.09×10^92 antes del término positivo de CCAA. El intercambio axial exacto reduce los nueve pares restantes a cinco representantes.

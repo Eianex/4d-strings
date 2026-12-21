@@ -68,6 +68,8 @@ class Fibre:
 
     @property
     def exterior(self):
+        if self.c == 11:
+            return (16, 7, 3, 15) if self.a == 17 else (17, 3, 7, 15)
         return tuple(sorted({3, 7, 11, 15, 16, 17} - {self.c, self.a}))
 
     @property
@@ -79,6 +81,10 @@ class Fibre:
 
     @property
     def directory(self):
+        if self.c == 11:
+            return DATA.with_name(
+                "w18-ca-axial-exterior" if self.a == 17 else "w18-ca-axial-other-exterior"
+            )
         return DATA if self.c == 3 else DATA.with_name("w18-ca-partner-exterior")
 
 
@@ -91,6 +97,28 @@ PARTNER = Fibre(
     tuple(p.subs(_SWAP, simultaneous=True) for p in RB),
     ((1, 1), (5, -1), (-1, -1), (-4, 2)),
 )
+
+AXIAL_CA = Fibre(
+    11,
+    17,
+    (BA * Y * (X - AC), AC * (-AC * X + BA * X - BA * Y + X * Y), AC * X * (X - AC)),
+    RB,
+    PRIMARY.scalar,
+)
+AXIAL_OTHER = Fibre(
+    11,
+    16,
+    (AC * (AC - BA) * (X - Y), Y * (X - AC) * (Y - BA), X * (Y - AC) * (X - BA)),
+    RB,
+    PRIMARY.scalar,
+)
+AXIAL_GRID = (
+    (60, 61, 65, 67, 71),
+    (57, 62, 64, 68, 70, 72, 76, 80),
+    (83, 85, 91, 93, 95, 101, 103, 107),
+    (13, 23, 41, 49, 59, 73, 89),
+)
+AXIAL_OFF = ((151, 157, 163, 167), (173, 179, 181, 183), (189, 193, 195, 197))
 
 
 @cache
@@ -110,7 +138,7 @@ def normalization(z, R, fibre=PRIMARY):
     return prod(F(z[i] - z[j]) ** int(e) for (i, j), e in zip(PAIRS, exps, strict=True))
 
 
-def exterior_norm(B, xyz, branches, fibre=PRIMARY):
+def exterior_norm(B, xyz, branches, fibre=PRIMARY, *, left=False):
     S, ORD = fibre.support, fibre.exterior
     factor = F(1)
     for i in ORD:
@@ -126,6 +154,8 @@ def exterior_norm(B, xyz, branches, fibre=PRIMARY):
         e = B[i][j] + w
         assert e.denominator == 1
         factor *= F(xyz[i] - xyz[j]) ** int(e)
+    if fibre.c == 11 and left:
+        factor *= xyz[ORD[0]] - xyz[ORD[1]]
     return factor
 
 
@@ -268,8 +298,11 @@ def divide_first(x, y):
     return (x + 3 * y) / 4, (y - x) / 4
 
 
-def grid(order):
+def grid(order, fibre=PRIMARY):
     z = int(order == 5)
+    if fibre.c == 11:
+        a, c, d, e = AXIAL_GRID
+        return tuple(product(a[: 4 + z], c[: 7 + z], d[: 7 + z], e)) + AXIAL_OFF
     return (
         tuple(
             (g, c, d, a)
@@ -298,7 +331,11 @@ def left_plan(fibre=PRIMARY):
                 F(
                     p.subs(
                         dict(
-                            zip(sp.symbols("x y a b"), (9, 4, q[fibre.c], q[fibre.a]), strict=True)
+                            zip(
+                                sp.symbols("x y a b"),
+                                (9, 4, q[fibre.c], q[fibre.a]),
+                                strict=True,
+                            )
                         )
                     )
                 )
@@ -353,8 +390,10 @@ def left_plan(fibre=PRIMARY):
         assert v[3] == sum(a * b for a, b in zip(coef, A0[3], strict=True)), (key, v)
         if any(coef):
             out[key] = coef
-    assert census == {-8: 216, -7: 198, -6: 120, -5: 36, -3: 54}
-    assert len(out) == 216
+    if fibre.c == 11:
+        assert census == {-8: 198, -7: 198, -6: 126, -5: 66, -2: 36} and len(out) == 198
+    else:
+        assert census == {-8: 216, -7: 198, -6: 120, -5: 36, -3: 54} and len(out) == 216
     print("CA census", census, "patterns", len(out), flush=True)
     return out, labels, branches, L
 
@@ -374,11 +413,11 @@ def left_sample(outer, fibre=PRIMARY):
             w *= P[index]
         for i in range(3):
             acc[i] += w * v[i]
-    n = fq(exterior_norm(L, q, branches, fibre))
+    n = fq(exterior_norm(L, q, branches, fibre, left=True))
     return tuple(n * v for v in acc)
 
 
-def read(mode, directory):
+def read(mode, directory, fibre=PRIMARY):
     rows = {}
     for path in sorted(directory.glob(f"{mode}-*.jsonl.gz")):
         with gzip.open(path, "rt") as f:
@@ -387,7 +426,7 @@ def read(mode, directory):
                 assert pt not in rows
                 rows[pt] = tuple(map(F, value))
     order = 5 if mode == "left" else 4
-    assert rows.keys() == set(grid(order)), len(rows)
+    assert rows.keys() == set(grid(order, fibre)), len(rows)
     assert all(len(row) == (3 if mode == "left" else 2) for row in rows.values())
     return rows
 
@@ -509,7 +548,7 @@ def check_cuts(fibre=PRIMARY):
     inner = {q for k in range(2, 6) for q in combinations(S, k)}
     pairs = {q for q in combinations(sorted(set(range(18)) - set(S)), 2) if set(ORD) & set(q)}
     node = {i: tuple(sorted((*S, i))) for i in ORD}
-    joint = tuple(sorted((*S, ORD[0], ORD[3])))
+    joint = tuple(sorted((*S, *ORD[:2]))) if fibre.c == 11 else tuple(sorted((*S, ORD[0], ORD[3])))
     floors = run(
         saved,
         None,
@@ -536,14 +575,21 @@ def check_cuts(fibre=PRIMARY):
         assert len(aa) == len(bb) and ma == mb
     for q in pairs:
         i, j = q
+        if fibre.c == 11 and q == tuple(sorted(ORD[:2])):
+            assert floors[q] == (1, 2)
+            continue
         if set(q) & branches:
             k = j if i in branches else i
-            w = F(1, 2) if k == ORD[3] else F(5, 6)
+            w = F(1, 2) if k in (16, 17) else F(5, 6)
         else:
             w = F(0)
         assert all(h >= 2 - w for h in floors[q]), (q, floors[q])
-    assert [floors[node[i]] for i in ORD] == [(1, 2), (2, 2), (2, 2), (1, 2)]
-    assert floors[joint] == (F(3, 2), F(3, 2))
+    if fibre.c == 11:
+        assert [floors[node[i]] for i in ORD] == [(2, 2), (2, 2), (1, 2), (2, 2)]
+        assert floors[joint] == (F(5, 2), F(3, 2))
+    else:
+        assert [floors[node[i]] for i in ORD] == [(1, 2), (2, 2), (2, 2), (1, 2)]
+        assert floors[joint] == (F(3, 2), F(3, 2))
     print("CA adapted exterior and internal degrees certified", len(floors), flush=True)
 
 
@@ -556,8 +602,9 @@ def check_left(directory, fibre=PRIMARY):
     left_plan(fibre)
     info, bset, L, _ = ref.STATE
     base = {(i, j): L[i][j] for i, j in PAIRS}
-    archive = read("left", directory)
-    for p, (x, t, a, b) in zip(OFF[:2], ((11, 5, 21, 26), (8, 3, 23, 18)), strict=True):
+    archive = read("left", directory, fibre)
+    off = AXIAL_OFF if fibre.c == 11 else OFF
+    for p, (x, t, a, b) in zip(off[:2], ((11, 5, 21, 26), (8, 3, 23, 18)), strict=True):
         elt = tuple(map(F, left_record(p, fibre)[1]))
         assert elt == archive[p]
         z = fixture(p, t, a, b, fibre=fibre)
@@ -578,7 +625,7 @@ def check_left(directory, fibre=PRIMARY):
         direct = (
             F(str(c[-8 - h] if h <= -8 else 0))
             * normalization(z, base, fibre)
-            * exterior_norm(L, z, bset, fibre)
+            * exterior_norm(L, z, bset, fibre, left=True)
         )
         predicted = sum(
             v * F(p0.subs({X: x, Y: t, AC: a, BA: b})) for v, p0 in zip(elt, LB, strict=True)
@@ -657,14 +704,30 @@ def main():
     parser.add_argument("--archive-left", type=Path)
     parser.add_argument("--archive-right", type=Path)
     parser.add_argument("--directory", type=Path)
-    parser.add_argument("--partner", action="store_true")
+    which = parser.add_mutually_exclusive_group()
+    which.add_argument("--partner", action="store_true")
+    which.add_argument("--axial", action="store_true")
+    which.add_argument("--axial-other", action="store_true")
     opt = parser.parse_args()
-    fibre = PARTNER if opt.partner else PRIMARY
+    fibre = (
+        AXIAL_OTHER
+        if opt.axial_other
+        else AXIAL_CA
+        if opt.axial
+        else PARTNER
+        if opt.partner
+        else PRIMARY
+    )
     directory = fibre.directory if opt.directory is None else opt.directory
     if not (
         opt.check_shell or opt.check_cuts or opt.check_left or opt.archive_left or opt.archive_right
     ):
-        integrate(directory, fibre)
+        if fibre.c == 11:
+            from opus_b46_su9_neutral_g5_mixed_ca_axial_exterior import integrate_axial
+
+            integrate_axial(directory, fibre)
+        else:
+            integrate(directory, fibre)
         return
     if opt.check_cuts:
         check_cuts(fibre)
@@ -676,7 +739,7 @@ def main():
             ProcessPoolExecutor(max_workers=5) as pool,
             opt.archive_left.open("x") as f,
         ):
-            for row in pool.map(partial(left_record, fibre=fibre), grid(5)):
+            for row in pool.map(partial(left_record, fibre=fibre), grid(5, fibre)):
                 f.write(json.dumps(row) + "\n")
     if not (opt.check_shell or opt.archive_right):
         return
@@ -708,10 +771,10 @@ def main():
             )
         init(fibre)
         if opt.check_shell:
-            control = (60, 13, 23, 57)
+            control = (60, 57, 83, 13) if fibre.c == 11 else (60, 13, 23, 57)
             assert (
                 tuple(map(F, right_sample(control, check=True, fibre=fibre)[1]))
-                == read("right", directory)[control]
+                == read("right", directory, fibre)[control]
             )
             check_formal(fibre)
         if opt.archive_right:
@@ -719,7 +782,7 @@ def main():
                 ProcessPoolExecutor(max_workers=5, initializer=partial(init, fibre=fibre)) as pool,
                 opt.archive_right.open("x") as f,
             ):
-                for row in pool.map(partial(right_sample, fibre=fibre), grid(4)):
+                for row in pool.map(partial(right_sample, fibre=fibre), grid(4, fibre)):
                     f.write(json.dumps(row) + "\n")
 
 

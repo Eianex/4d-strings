@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: comparadas doce contribuciones con las ramas fijas
+
+Con las cuatro aportaciones mixtas axiales, una pareja resta y la otra suma. El subtotal aún no se cancela. Para ese testigo quedan por calcular tres clases de regiones con dos C, además del empalme y la integral de ramas.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CA-AXIALES-DOCE-SOPORTES.md).
+
 ## W18: la terna desnuda resta, pero tampoco cancela el subtotal
 
 Integré los seis ordinarios de la terna desnuda. Con las ramas fijas, su contribución resta y la suma parcial de ocho sigue sin anularse. Un intercambio de dos marcas reduce de nueve a cinco las regiones de pares que quedan por investigar en este testigo.

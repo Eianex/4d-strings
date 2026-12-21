@@ -112,6 +112,21 @@ The [divisor rule](lean/FourDStrings/DivisorRule.lean) follows from the proposed
 
 ## What have we found?
 
+**Two routes to three net families.** Counting particles left over after pairing
+opposite charges gives three families in two different constructions.
+[One cycles three blocks](notes/tri-cycle-bridge.md). Its nine additional
+pairs include three inside the chosen 27-state blocks. [The other combines
+two blocks](agents/dot/OPUS-B46-SU9-RUPTURA.md) and admits a candidate
+vacuum with the visible Standard Model forces and a hidden force through
+fourth order. The charge counts are checked by code. Whether the second
+vacuum survives the next order and which particles stay light remain open.
+
+[Why three fixed points matter](notes/opus-b-democracy.md) ·
+[How phases affect masses](notes/tri-cycle-period.md) ·
+[Mathematical background](math/absolute-shtuka.md)
+
+### An earlier example and its limits
+
 One model uses three copies of a lattice called $A_8$ to organise the allowed
 internal motions. We call it $A_8^3$. It gives two strikingly different answers
 depending on what we count.
@@ -133,7 +148,7 @@ of deformations, the only way to freeze them all is for the twist to leave every
 left-moving symmetry current unchanged **(R011, checked by code)**. Whether that
 can explain why exactly four dimensions stay large remains open.
 
-[Result registry](https://github.com/Eianex/4d-strings/blob/main/results/registry.toml) ·
+[Result registry](results/registry.toml) ·
 [Research updates in Spanish](PROGRESS.md) · [The story in Spanish](DIVULGACION.md)
 
 ## Collaborate

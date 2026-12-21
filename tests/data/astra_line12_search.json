@@ -1,0 +1,90 @@
+{
+ "seed": 1,
+ "restarts": 24,
+ "tolerance": [
+  0.002,
+  0.005
+ ],
+ "max_y_exotics": 0.0513,
+ "max_y_shift_a1_a2_a3": [
+  9.4958,
+  6.7018,
+  6.7531
+ ],
+ "needed_xy_one_loop_1tev": [
+  3.2154,
+  1.7082
+ ],
+ "dkl_symmetric_point": {
+  "no_perturbative_solution": 18,
+  "delta": [
+   50.922,
+   31.05,
+   31.05
+  ],
+  "best": {
+   "chi": 14.259,
+   "log10_mq": 8.21,
+   "u": 0.995,
+   "shift": 4.129,
+   "m_susy": 9571.4,
+   "sin2": 0.24678,
+   "alpha_s": 0.17774,
+   "alpha_u_inv": 14.601,
+   "exotic_shift_a1_a2_a3": [
+    1.809,
+    1.013,
+    1.496
+   ]
+  },
+  "fits": 0,
+  "y_range": [
+   -10.561,
+   0.483
+  ]
+ },
+ "no_string_thresholds": {
+  "no_perturbative_solution": 10,
+  "delta": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "best": {
+   "chi": 10.24,
+   "log10_mq": 11.56,
+   "u": 0.979,
+   "shift": 4.032,
+   "m_susy": 1000.0,
+   "sin2": 0.2412,
+   "alpha_s": 0.16269,
+   "alpha_u_inv": 18.546,
+   "exotic_shift_a1_a2_a3": [
+    2.311,
+    1.436,
+    1.837
+   ]
+  },
+  "fits": 0,
+  "y_range": [
+   -12.329,
+   0.401
+  ]
+ },
+ "fits": 0,
+ "best": {
+  "chi": 10.24,
+  "log10_mq": 11.56,
+  "u": 0.979,
+  "shift": 4.032,
+  "m_susy": 1000.0,
+  "sin2": 0.2412,
+  "alpha_s": 0.16269,
+  "alpha_u_inv": 18.546,
+  "exotic_shift_a1_a2_a3": [
+   2.311,
+   1.436,
+   1.837
+  ]
+ }
+}

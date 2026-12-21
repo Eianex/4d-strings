@@ -1,0 +1,3 @@
+alive 279 conflicts 1518 target (6, 2, 1, (2, 6)) pre-sources [((4, 'pass'), 5184)] cuts 5184 18s
+MILP status 2 The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None) 37s
+done 37s

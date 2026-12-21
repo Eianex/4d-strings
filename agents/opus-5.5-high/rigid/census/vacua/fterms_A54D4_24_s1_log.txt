@@ -1,0 +1,15 @@
+== support 0: 19 vevs, kernel 3; lowest rule-passing source degree (<= 6): 3  75s
+    ('psi', 3, 'H') 4
+    ('psi', 3, 'pass') 4
+    ('psi', 4, 'block') 3
+    ('psi', 5, 'pass') 5
+    ('psi', 6, 'block') 2
+    ('vev-only', 6, 'block') 1
+== support 1: 19 vevs, kernel 3; lowest rule-passing source degree (<= 6): 3  128s
+    ('psi', 3, 'H') 1
+    ('psi', 3, 'pass') 9
+    ('psi', 4, 'block') 4
+    ('psi', 5, 'block') 1
+    ('psi', 5, 'pass') 8
+    ('psi', 6, 'block') 7
+done 128s

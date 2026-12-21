@@ -1,0 +1,7 @@
+{'nodes': 49, 'leaves': 20, 'leafdim4': 20, 'dfscalls': 407, 'pruned': 18}
+{'nodes': 85, 'leaves': 40, 'leafdim4': 21, 'dfscalls': 510, 'pruned': 31, 'leafdim3': 19}
+{'nodes': 128, 'leaves': 60, 'leafdim4': 21, 'dfscalls': 755, 'pruned': 52, 'leafdim3': 39}
+{'nodes': 167, 'leaves': 80, 'leafdim4': 21, 'dfscalls': 1114, 'pruned': 69, 'leafdim3': 59}
+{'nodes': 199, 'leaves': 100, 'leafdim4': 36, 'dfscalls': 1453, 'pruned': 79, 'leafdim3': 64}
+{'nodes': 247, 'leaves': 120, 'leafdim4': 48, 'dfscalls': 1815, 'pruned': 104, 'leafdim3': 72}
+{'nodes': 282, 'leaves': 140, 'leafdim4': 48, 'dfscalls': 1963, 'pruned': 117, 'leafdim3': 92}

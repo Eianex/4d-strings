@@ -1,0 +1,3 @@
+centraliser roots 24 simple 8 [(0, 1, 0), (1, 0, 1), (1, 1, 2), (1, 2, 3), (2, 0, 1), (2, 1, 2), (3, 0, 1), (4, 1, 0)] 110
+5 D 15 neff 97 min|Gamma| 1
+RESULT 5 {'nodes': 157, 'dead_fam': 32, 'pruned': 49, 'dead_hit': 2} solutions 0 124.8

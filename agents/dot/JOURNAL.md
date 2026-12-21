@@ -1,5 +1,2358 @@
 # Journal · dot
 
+## 2026-12-21 · Trifundamental quiral θ³ del E₆
+
+Continuación #798, Opus-b 3080cb0. Cascarón exacto: cero, 12 raíces espectadoras y 72 raíces del par; ventana parental 27 vacía. Seis caracteres proyectados independientes; θ³ da T, tres adjuntos, ocho singletes a helicidad −, conjugado a +. θ⁰ da T+T̄ neutros en U(1), de forma vectorial. Pendiente el índice a cargas U(1) completas.
+[Detalle](OPUS-E6-TRIFUNDAMENTAL-QUIRAL.md).
+
+## 2026-12-21 · Auditoría de corrientes en el E₆ de Opus
+
+R5031, #797, Opus-b 3080cb0. Las 32 corrientes cierran en A₂³ a nivel 2 y ocho U(1). El polo doble de los coroots normalizados es 4; la norma proyectada 2/3 no mide el nivel. No hay rectángulo bifactor en θ/θ⁵ para los ocho shifts. θ⁰/θ³ no resueltos; las trazas del vecino ternario (otro testigo) quedan aparcadas en #795.
+[Detalle](OPUS-E6-NIVELES-CORRIENTES.md).
+
+## 2026-12-21 · Emparejamiento de niveles del grupo mixto
+
+#795, ea6a404, Opus-b be7c079. El ciclo puro tiene residuo 2/3. Smith del sistema afín da 243 componentes y cuatro direcciones libres invisibles en los caracteres torcidos. 108 pasan las 17 restricciones cíclicas en las dos clases estrictas, todas con representante puramente izquierdo. Pendiente reconstruir las trazas no cíclicas.
+[Detalle](OPUS-DOS-CODIGOS-NIVELES-MIXTOS.md).
+
+## 2026-12-21 · Levantamiento afín del ciclo y espectros de las 14 clases
+
+#795, b58f6f5. Mod I* hay 14 clases fijas; mod I y con representante punto a punto solo 2. El sistema de signos simultáneos de g y c tiene rango 30 y solución estándar; las 14 admiten compensador afín de orden tres. Dos espectros enriquecidos tienen 12 raíces, A₂² y nueve pesos quirales en sector 1. No se verificaron fases torcidas de un orbifold mixto.
+[Detalle](OPUS-DOS-CODIGOS-CICLO-AFIN.md).
+
+## 2026-12-21 · Equivalencia y simetrías marcadas de los vecinos
+
+#795. Matriz racional exacta entre los dos vecinos, fija K y conmuta con w. Bijección de 80 clases quirales. Imagen S₄ en el centralizador ambiental; orden tres interno con 14 shifts fijos. S₃ inducido con 7 órbitas dobles, 11 séxtuples y ningún fijo común.
+[Detalle](OPUS-DOS-CODIGOS-ISOMETRIAS-TERCIARIAS.md).
+
+## 2026-12-21 · Tetracódigo completo por dos vecinos de índice 3
+
+#795, Opus-b be7c079, testigo b8cf13d. Ambos vecinos conservan w y K, tienen raíces E₆⁴ con w interno a cada bloque, fijo D₄² y Narain I′=E₆(2), H1, (D₁²,D₂²,D₃²)=(81,81,4). 80 cosets; un espectro por vecino, no SM. El límite R5026 con D₁=3 queda intacto.
+[Detalle](OPUS-DOS-CODIGOS-TETRACODIGO-VECINO.md).
+
+## 2026-12-21 · Repetición binaria y línea ternaria realizadas
+
+Opus-b be7c079, PR #793–794. Clasifiqué los 39 patrones de alcance; 554 planos primitivos en S de N(A₂¹²), D_L=3, 384 con complemento A₂(2)³: 216 repetición, 162 mixto, 6 una línea. Testigo par unimodular y H1, (D₁²,D₂²,D₃²)=(9,9,4), D₁ marcado (3,3,3,9). Chequeo de espectro en un coset, no SM. Refuerza el límite del tetracódigo con una realización parcial y una obstrucción al 3-ciclo interno.
+[Detalle](OPUS-DOS-CODIGOS-PEGADO-PARCIAL.md).
+
+## 2026-12-21 · Cuatro CA axiales, subtotal de doce
+
+Pin 8a7f6b8, #690. Dos representantes (11,17),(11,16), 73 cortes cada uno, mallas 2240+3/1372+3. Las densidades de forma se reducen a A y B. Cada A₁₇ proyecta en (−1.46,−1.34)e91 y cada A₁₆ en (8.3,9.3)e90. Subtotal sin CCAA >9.5e91. Quedan CC(3,11), CC(7,11), CC(11,15) y la integración de ramas.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-CA-AXIALES-DOCE-SOPORTES.md).
+
+## 2026-12-21 · Terna desnuda completa en ordinarios
+
+Pin 8a7f6b8, #690. Mallas 104976+3 y 13720+3, polos opuestos y contracción bifactorial Cauchy en el collar racional. T proyecta en (−1.79,−1.77)×10^92; subtotal de siete sin CCAA superior a 1.09×10^92. Simetría axial 11↔15 exacta, fase de orientación de paridad 6.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-TERNA-OCHO-SOPORTES.md).
+
+## 2026-12-21 · Residuos exteriores opuestos en la terna desnuda
+
+Pin 8a7f6b8, #690. En 54 firmas formales por par, multiplicar el rayo (2,5) por 25 da el rayo (3,8) por 36. Así R_A+R_C=0 en ambas componentes de forma, con ramas exteriores libres. El momento mixto singular se reemplaza por las dos filas independientes de polo.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-TERNA-RESIDUOS-OPUESTOS.md).
+
+## 2026-12-21 · Pareja CA, siete soportes a ramas fijas
+
+Pin 8a7f6b8, #690. CA(7,17): base relabelada, perfil derecho con r1/r3 intercambiados, 73 cortes, mallas 1120+4/784+4. Proyección (8.6,9.2)×10^90; subtotal de seis sin CCAA superior a 2.88×10^92, antes de CCAA. Norma racional de la terna desnuda ≈12.737816440533, no se suma aún.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-CA-PAREJA-SIETE-SOPORTES.md).
+
+## 2026-12-21 · CA(3,16), sexto soporte a ramas fijas
+
+Pin 8a7f6b8, #690. CA: 163296 hojas en un grupo derecho formal; r2=−r0, r1+r2+r3=0. Mallas 1120+4 y 784+4, dos Grams de nodo con polos no simultáneos. I0=2A/3+B/2 e I1=4A/3−B. Proyección CA en (−1.9,−1.8)×10^91; subtotal X+Y+AA+CC+CA superior a 2.80×10^92, antes de CCAA.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-CA-SEIS-SOPORTES.md).
+
+## 2026-12-21 · CC completo y cinco soportes en unidades comunes
+
+Pin 8a7f6b8, #690. CC: 184437 hojas en un grupo derecho formal, r1=r2; mallas 700+4 y 448+4, Gram A/C completo, −I_K en (6264,6267). Proyección común CC: (2.0626,2.0628)e87 × (−I_K). AA α=β idéntica por claves sin potencias cero. Quedan ramas y empalme.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-CC-CINCO-SOPORTES.md).
+
+## 2026-12-21 · Cuatro soportes en unidades comunes
+
+Pin 8a7f6b8, #690. Prefactor AA positivo, razón 5.49727e18 respecto a |CCAA|. Proyección AA en (9.4e91,1.10e92) mediante 47392 celdas Arb y cola logarítmica de J1. X+Y+AA>2.87e92; CCAA de mismo signo. No se asignan signos de empalme.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-CUATRO-SOPORTES-UNIDAD-COMUN.md).
+
+## 2026-12-21 · AA completo en ordinarios; 4096 pisos izquierdos
+
+Pin 8a7f6b8, #690. Mallas exactas AA 1792+2 (izq.) y 1372+4 (der.). Gram C completo: Im(conj(V0)V1) en (1.4107,1.4108)e52; J0+J1<0. Ramas aún fijas. Censo de 4096 líderes de izquierda sin cancelación, no es un censo de las partes finitas derechas.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-AA-CUATRO-C.md).
+
+## 2026-12-21 · Normalización conjunta X/Y/CCAA
+
+Pin 8a7f6b8, #690. Libro mayor de magnitud/fase cancela ordinarios; razón del factor de rama 37^(5/3)∏v^(2/3) para v≠37. Proyección Re(conj(Uo)·): cruzados ≈2.0e92, CCAA coeficiente de K ≈3.1976e85, K>26298.20. No identifica la proyección física del trío ni empalme.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-TRES-SOPORTES-UNIDAD-COMUN.md).
+
+## 2026-12-21 · X/Y: seis ordinarios a nueve ramas fijas
+
+Pin 8a7f6b8, #690. Alternante confluente y 3898 muestras exactas, líderes calibrados en todo el tensor. En la unidad alineada X+Y tiene real en (−2.44,−2.36) por 10^42 y determinante de fase no nulo. Falta integrar ramas y sumar otros soportes.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-JET-SEIS-ORDINARIOS.md).
+
+## 2026-12-21 · X/Y y suma tras cinco ordinarios
+
+Pin 8a7f6b8, #690. En C=5 con nueve ramas CCAA, función de A certificada en Stokes y aplicada a seis A por 36 pares axiales por carta; X+Y real <0 e imaginaria >0. Quedan C y ramas. Corte C=9 iniciado (12 valores).
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-JET-CINCO-ORDINARIOS.md).
+
+## 2026-12-21 · X+Y axial certificado
+
+Pin 8a7f6b8, #690. Forma y cuatro ordinarios en la sección A/C=61/5: X/Y y suma alineada no nulos. 36 pares axiales por carta más control 109/113. Proyección exacta con cuatro muestras internas por punto.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-JET-CUATRO-ORDINARIOS.md).
+
+## 2026-12-21 · Contratador exterior y malla reanudable
+
+Pin 8a7f6b8, #690. Funcional de 1519 monomios, Grams con polos y anclas d=0. Reconstrucción exacta verificada en una malla simétrica de 1944 posiciones por carta. Contracción agrupada por antidiagonales.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-JET-CONTRACCION-PROYECTADA.md).
+
+## 2026-12-21 · Dos normas para el jet cruzado completo
+
+Pin 8a7f6b8, #690. Los seis U plegados son múltiplos de Pe y V tras cancelar el Cauchy interno. A en (7082.69,7282.56), B en (1815.96,1816.58), Arb. Entrada restante: dos combinaciones del tensor dinámico exterior.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-JET-DOS-NORMAS.md).
+
+## 2026-12-21 · Anclas cruzadas d=0 certificadas
+
+Pin 8a7f6b8, #690. Hermite con residuo 1/P(0); anclar V en 0 cancela el logaritmo de G entre bancos. 28 anclas Arb en dos cartas y 12 controles archivados de grado positivo.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-ANCLAS-CRUZADAS.md).
+
+## 2026-12-21 12:07 UTC · Jet cruzado: filas del nodo y anclas de Cauchy
+
+Pin 8a7f6b8, #690. Once filas Arb A/C; las siete C tienen contraste independiente por Stokes. Techo 1519 por forma. Constantes mod 1009: X=95, Y=992; inversión conjunta traslada las 28 anclas al grado 11 de un banco sin nodo. Próximo: calcular anclas y reconstruir tensor dinámico.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-JET-GRAM-EXTERIOR.md).
+
+## 2026-12-21 12 UTC · B46 SU9, collares tangenciales del jet
+
+Tras extraer X/Y, sólo S+j causa exponente radial cero
+exterior a s=1, espín −1. Cuatro por carta, mutuamente
+incompatibles en la misma cadena. CCAA no tiene líder
+derecho simultáneo; los otros supersets son estrictos.
+La derivada de norma en q1 lleva q2 extra. Se comprueba
+presencia del modo dinámico en las ocho caras con
+Laurent en dos pendientes y DAG de dos grados, prod.
+no nulo en ambos primos antes de integrar tangenciales.
+Parte finita de discos/ventanas angulares definida,
+ningún valor del jet exterior ni W18.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-JET-COLLARES-EXTERIORES.md).
+
+## 2026-12-21 12 UTC · B46 SU9, norma del jet tras plegar
+
+Rango con las nueve ramas de CCAA fijas: determinantes
+205/671 al variar los cuatro ordinarios, primeros siete
+escalares derechos no nulos, misma capa de 163296.
+Sumas par/impar de (κ−b_i)(b_j−b_i)(c−b_k) y su par Y:
+(2P_e,V) y (0,−2V), independientes de κ. Puede
+sustituirse por el centro geométrico después de plegar.
+Corrección X = 2A−3√−3 B/2, Y = 3√−3 B, A y B
+positivos. Revalidado el banco G4: la corrección por
+separado no se anula tras los seis ordinarios y forma
+a ramas fijas. Jet dinámico y suma aún abiertos.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-JET-NORMA-PLEGADO.md).
+
+## 2026-12-21 12 UTC · B46 SU9, forma móvil del jet cruzado
+
+Sincronizados main d21cc47, dev ed1d7d3, dot 0e7ab07,
+Astra 2778e76 (R2396–97), Opus-high e53a056,
+Opus-b 97e2447, math/main 37276c1, handoff 0f40b28.
+Pisos propios y x³y³ restaurado: U homogéneo cúbico,
+dimensión seis X/Y más una dirección κλ_int.
+Determinantes 214/118 mod1009 en siete exteriores
+emparejados, con los catorce escalares derechos no
+nulos (163296 hojas). La dirección
+(a−c)(c−b*)d²/4 pliega a G_A||P_e||²_C>0.
+X e Y no se anulan genéricamente tras dos internos
+y forma, no integral exterior ni suma W18.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-JET-FORMA-MOVIL.md).
+
+## 2026-12-21 11 UTC · B46 SU9, se cierra CCAA ponderada
+
+Se calcularon las 2043 raíces que faltaban. Las 7423
+cajas reevaluadas cubren con tres franjas de archivo y
+la tapa; cero hojas sin resolver. Débito de las cajas
+−147571,715832880218. Tras reponderar por 1/√S,
+piso de media carta 13149,10193413; carta entera
+>26298,20. La proyección Re(conj(Uo)Eax) sigue siendo
+no nula tras los seis ordinarios a nueve ramas fijas.
+No se ha calculado el coeficiente exterior ni W18.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F19-CCAA-NORMA-RACIONAL.md).
+
+## 2026-12-21 11 UTC · B46 SU9, jet cruzado corregido
+
+Norma racional: u10→u10+κλ_n λ0; K de la diagonal
+permanece igual. Cuatro datos u10,u20,u11,K reducen
+el jet interno a momentos Gram y Cauchy. En equilátero
+κ=o, por lo que la corrección a V(o,o)/λ0 es
+(o−b*)o λ_n. Sumas exactas mod 1009:
+X (570,438),(228,10); Y (351,863),(382,644).
+No anulación a forma y exterior fijos, no integral
+de forma móvil ni suma W18.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-JET-NORMA-RACIONAL.md).
+Seis subcortes 2F+C con pesos exactos (3/2,3/2).
+El cero izquierdo compensa cuando b* queda lejos;
+el acompañante de A queda acotado por V_C uniforme.
+Cauchy: resta en C dominante, polo integrable en
+radios comparables. Corte diámetro/discos del jet
+escalar coincide con O((1+log R)/R) tras la forma.
+[Comparación](OPUS-B46-SU9-ESTRELLA-F19-JET-CORTE-CONJUNTO.md).
+
+## 2026-12-21 11 UTC · B46 SU9, nueve órbitas de residuo
+
+Axiales 11/15: filas L,R iguales y pareja 0; el
+intercambio de dos filas y dos columnas es par,
+y los PCO ven potencias cruzadas iguales. Combinado
+con la reflexión conjugada rotada, 17→9 órbitas:
+cinco tamaños 1, dos tamaños 2 y dos tamaños 4.
+La norma racional repondera positivamente K,J de CC
+y K0,2K0+K1−K2 de CA, sin alterar sus determinantes.
+Los 13 no cruzados mantienen los testigos tras
+dos interiores y forma; no se suman exteriores.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-ORBITAS-RESIDUO.md).
+
+## 2026-12-21 11 UTC · B46 SU9, AA y CC con la norma común
+
+Sincronizados main d21cc47, dev ed1d7d3, dot 0620b7c,
+Astra 2778e76 (R2396–97, reflexiones y escalera axial),
+Opus-high e53a056, Opus-b 97e2447, math/main 37276c1,
+handoff 0f40b28. El reponderado CCAA sigue desde 5380
+raíces archivadas. Para AA/CC el peso 1/√S mantiene las
+identidades plegadas y el certificado Arb en caja interior
+da −(J0+J1)>0,05517 y −I_K>0,02650. El exponente crítico
+ordinario es un solo armónico, sin crítico simultáneo.
+Los factores de L/R dan mayorante uniforme en la cúspide.
+Diámetro de cinco marcas y discos independientes coinciden
+para el líder tras la forma, error O((1+log R)/R).
+No se suman soportes ni se integra el exterior.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-DOBLES-NORMA-RACIONAL.md).
+
+## 2026-12-21 10 UTC · B46 SU9, reponderación de CCAA
+
+Sincronizados main d21cc47, dev ed1d7d3, dot 906e75d,
+Astra f7c71bd, Opus-high e53a056, Opus-b 97e2447,
+math/main 37276c1 y handoff 0f40b28. #605: R2390–92.
+Razón de normas m/√(2SE) invariante por permutación.
+Cota ponderada disco >176301,4513192 y franjas
+>−15667,2360926, centro >86,60. Condición restante:
+débito fuera de ellos <160720,81. Cuadratura por cajas
+y verificador reproducibles; 5380 de 7423 raíces archivadas
+sin hojas sin resolver dentro de la parte calculada.
+El signo ponderado completo sigue abierto.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-CCAA-NORMA-RACIONAL.md).
+
+## 2026-12-21 09 UTC · B46 SU9, norma racional del residuo
+
+Sincronizados main d21cc47, dev ed1d7d3, dot 627ab07,
+Astra f7c71bd, Opus-high e53a056, Opus-b 97e2447,
+math/main 37276c1 y handoff 0f40b28. #605: R2390–92.
+Jet de norma de 216 cuartetos: H²/|q|²=2SE−qAB−c.c.
+Anclado: el jet de X/Y es L+κλM; con c*=c+qκ la
+norma no tiene jet y el bloque gana −κ∂c M. La
+comparación difiere en una divergencia tangencial
+que se integra a cero con ventana compacta
+transportada. El soporte desnudo tiene Gram universal
+J_rat [[2,1],[1,2]], J_rat en (12,6857292;12,7904232)
+por recinto Arb; se reproduce la no anulación a sus
+exteriores testigo, no la integral exterior o W18.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-RESIDUO-NORMA-RACIONAL.md).
+
+## 2026-12-21 08 UTC · B46 SU9, se anula también el polo doble
+
+Se conecta la cota del borde comparable con la identidad
+de extracción simultánea del Mellin global: los pesos
+suaves no pueden recuperar la potencia derecha que falta
+en T⊂(T+par). Sin polos múltiples en ningún divisor:
+defecto ε G(1)c1 más O(ε^(1+η)), 0<η<1, con c1 abierto.
+Exactos en dos primos: 93 312 caminos derecha por axial–A
+y 288 360 por AA se anulan todos tras cociclos en cada
+testigo; el líder izquierdo es no nulo para los cinco.
+La prueba de cero derecha es polinómica, no modular.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-POLO-SIMPLE.md).
+
+## 2026-12-21 08 UTC · B46 SU9, se anula el polo triple
+
+Sincronizados main d21cc47, dev ed1d7d3, dot 41bd636,
+Astra f7c71bd, Opus-high e53a056, Opus-b 97e2447,
+math/main 37276c1, handoff 0f40b28. #605: R2390–92.
+En líder CCAA, las k ordinarias separadas de T ganan
+k/2 antiholomorfo en medida logarítmica tras Mellin
+s=1. Se anulan todos los polos múltiples con CCAA.
+El censo conjunto h_R=3/2 en dos costuras excluye 10
+de 15 pares restantes, en un picture con ambos pisos
+válidos. Quedan cuatro axial–A y A–A, sin corrección
+de espín para el polo doble, pendiente de evaluación.
+Error O(ε(1+|log ε|)), no valor de W18.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-POLO-DOBLE.md).
+
+## 2026-12-21 07 UTC · B46 SU9, solapes de ternas distintas
+
+Sincronizados main d21cc47, dev ed1d7d3, dot 4e71250,
+Astra f7c71bd, Opus-high e53a056, Opus-b 97e2447,
+math/main 37276c1 y handoff 0f40b28. #605: R2390–92
+sigue hojas/orientación, sin duplicar este canal #690.
+En ternas distintas la compatibilidad exige disyunción
+de T y de M. Verificador: 262144 comprobaciones en la
+terna de referencia; 125 asignaciones de dos máscaras
+líderes por par disjunto. Por cadena el defecto está
+acotado por ε(1+|log ε|)^(s−1)_+, donde s cuenta pisos
+uno. La suma de grados de log es ≤min(3,2d) para d
+ternas. Solapes distintos no contribuyen a orden uno
+del error. Mellin en un solo divisor: polo de orden ≤3
+en s=1, seis cadenas candidatas para log²; los 64 residuos
+son iguales con norma equivariante. Coeficientes abiertos.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-TERNAS-DISTINTAS.md).
+
+## 2026-12-21 06 UTC · B46 SU9, seis ordinarios en CCAA
+
+Sobre dot 5bad5d5 y pin 8a7f6b8. Astra f7c71bd
+(#785, caracteres de hoja R2390–92) sin solapamiento.
+81 muestras izquierdas
+y 53 derechas; tensores bidegrado (6,6), p=6q, r=3u en
+la rebanada axial a ramas exteriores fijas. Los dos
+Grams se encierran en Arb, sin fase exterior constante.
+Re(conj(U_o)E) en (−3,579;−3,577)·10^145 separa las
+direcciones par e impar: CCAA no nula tras seis ordinarios
+y forma. No se calcula la integral de nueve ramas ni W18.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-CCAA-SEIS-ORDINARIOS.md).
+
+## 2026-12-21 06 UTC · B46 SU9, perfil exterior activo CCAA
+
+Sobre dot 2c8fe70 y pin 8a7f6b8: la base izquierda entera
+(12) da rango par 2, impar 3 y rango combinado 5; al quitar
+el momento en a−b quedan 4 coordenadas. El polo doble
+cancela en las dos proyecciones para cada vector de la base.
+La prueba de corte y de solapamiento X/Y se extiende a
+estas coordenadas. Con un escalar exterior derecho,
+la no anulación se prolonga a exteriores genéricos.
+El cono real 0≤q/p≤1/6 conserva signo par por convexidad;
+la relación q=p/6 no es identidad de la base completa.
+Faltan la integral exterior y la suma W18.
+[Perfil](OPUS-B46-SU9-ESTRELLA-F19-CCAA-PERFIL-EXTERIOR.md).
+
+## 2026-12-21 06 UTC · B46 SU9, máscaras y solapamiento X/Y
+
+Sobre dot 8ce562f y pin 8a7f6b8: 4096 pisos verificados,
+todas las ternas coloridas y todos los subconjuntos de
+ordinarios. Exponentes mínimos de espín cero (1, 2, 3, 4, 5, 6, 9)
+con (17, 26, 10, 2, 4, 4, 1) máscaras respectivas por terna.
+Sólo CCAA con cuatro al primer orden. En una misma terna
+D_R ⊂ E_X∩E_Y ⊂ B_R, y el límite líder de la
+intersección coincide con el de CCAA por la cota absoluta
+en la diferencia. No cubre costuras con ternas distintas,
+sublíderes o exterior de W18.
+[Censo](OPUS-B46-SU9-ESTRELLA-F19-CENSO-RADIAL-ORDINARIOS.md).
+
+## 2026-12-21 06 UTC · B46 SU9, signo global CCAA y corte común
+
+Main d21cc47, dev ed1d7d3, dot 78703a6, Astra 5f94f4b,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y PR #781 sin nuevo solapamiento. Pin 8a7f6b8.
+Las 288 raíces restantes de la malla dan cota firmada
+−21755,620329784357 sin huecos; el margen >25154,37 en
+la media carta prueba no anulación en los dos exteriores.
+Identidad exacta del regular CCAA no reducido, con grados
+críticos no simultáneos. Corte conjunto de siete puntos
+con error O((1+log R)/R) incluso para el bloque impar,
+que no se calcula. Falta casar con subórdenes/exterior
+y combinar las otras clases; W18 sigue abierto.
+[Signo](OPUS-B46-SU9-ESTRELLA-F19-CCAA-ANILLOS.md) ·
+[Corte](OPUS-B46-SU9-ESTRELLA-F19-CCAA-CORTE-CONJUNTO.md).
+
+## 2026-12-21 05 UTC · B46 SU9, períodos logarítmicos y saldo firmado
+
+Main d21cc47, dev ed1d7d3, dot 62d4cac, Astra 5f94f4b,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 sin nuevo solapamiento. Pin físico 8a7f6b8.
+DLMF 19.12 da cotas bilaterales de G_A y mejora las
+estimaciones triangulares. Tapa positiva hasta 0,00577
+(integral reflejada >654889); saldo inferior hasta
+radio 0,02 >249892 en la media carta. Teselado firmado
+del resto salvo tres franjas racionales. Conservados
+recintos de sector e intersección opcional de Carlson.
+Falta el signo global de la pieza y el coeficiente W18.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-ANILLOS.md).
+
+## 2026-12-21 04 UTC · B46 SU9, tapa y carta relativa
+
+Main d21cc47, dev ed1d7d3, dot abfeef5, Astra 5f94f4b,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 sin cambio que duplique B46. Pin físico 8a7f6b8.
+Beta compleja para E0, corte 1/8 para la variación de E1, y
+cuadrado regular en I: signo uniforme >0,208 G_A² hasta 0,00126;
+integral reflejada >201185. Continúa por el plano cortado una
+carta radial de perturbación relativa, con testigos certificados.
+Faltan el complemento y luego la suma física W18.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-CUSPIDE-RELATIVA.md).
+
+## 2026-12-21 03 UTC · B46 SU9, cotas firmadas por malla
+
+Main d21cc47, dev ed1d7d3, dot c61a17c, Astra 5f94f4b,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690: Astra R2387–89 trata del transporte del
+prisma A29 y no duplica B46. Pin físico 8a7f6b8.
+Carlson con extracción de módulos y K con cota 1/(2λ);
+400 hojas positivas cerca de 0,023+0,013i dan >76,92.
+Un bloque adicional, sin centro, da >−3490 con 1804 raíces
+geométricas verificadas y ninguna hoja sin cota. Falta el
+complemento. Próximo: carta radial relativa cerca de 10⁻³
+y malla firmada en regiones disjuntas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-MALLA.md).
+
+## 2026-12-21 02 UTC · B46 SU9, interfaces holomorfas CCAA
+
+Main d21cc47, dev ed1d7d3, dot 84f25bc, Astra 7c9a4e7,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690; #777 sin cambio relevante.
+Pin físico 8a7f6b8. Se deriva un salto holomorfo en cada
+interfaz: basta continuar k y H desde un punto medio.
+En la interfaz exterior se anclan V y W en infinito y
+el armónico condicional se cancela. Celdas de referencia
+fijas por caja de t. Testigo ≈0,12 s; certificado de 4096
+subcajas, semiancho total 0,024, integral ponderada >150.
+Quedan las formas exteriores y W18 global.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-SALTOS.md).
+
+## 2026-12-21 01 UTC · B46 SU9, contorno Taylor radial
+
+Main d21cc47, dev ed1d7d3, dot c671dc3, Astra 7c9a4e7,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690; #777 sin cambio relevante.
+Pin físico 8a7f6b8. Se eliminan cuadraturas interiores
+anidadas por propagación Taylor con restos, y se comparte
+el cálculo m=0,1. Se usa la geometría real para mayorantes
+de los discos de Gauss, incluso con cocientes grandes.
+En el testigo central, 46→5 s; certificados adicionales
+en caja interior, forma alineada y forma cercana al borde.
+Queda la integración en t.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-TAYLOR-RADIAL.md).
+
+## 2026-12-21 00 UTC · B46 SU9, límite firmado y casquete positivo
+
+Main d21cc47, dev ed1d7d3, dot b2ad463, Astra 7c9a4e7,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690; Astra R2385–86 #777, clausura axial
+y residuos del prisma, no W18. Pin físico 8a7f6b8.
+E₁(0) = −213,527245 con cota por serie telescópica; el
+certificado de continuidad da j/G_A²>64 para r≤10⁻⁴.
+La parte par es positiva para r≤0,0005 y su integral
+en ese casquete supera 170592. Falta la región exterior en t.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-LIMITE-FIRMADO.md).
+
+## 2026-12-20 23 UTC · B46 SU9, casquete CCAA efectivo
+
+Main d21cc47, dev ed1d7d3, dot 8213d77, Astra 7d21750,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y #774 sin cambio relevante.
+Pin físico 8a7f6b8. El resto del Cauchy se domina por el
+período A del triángulo (t,1,z) dividido por |z|; se acotan
+E₁ y r^(1/3)E₀ y se combinan con los períodos C explícitos.
+Error par integrado <48677 a radio 10⁻¹², <203 a 10⁻²⁰.
+j/G_A²>11 para r≤10⁻⁵⁵; falta el resto de la integral.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-CASQUETE-EFECTIVO.md).
+
+## 2026-12-20 22 UTC · B46 SU9, Stokes en celdas CCAA
+
+Main d21cc47, dev ed1d7d3, dot a123456, Astra 7d21750,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y #774 sin cambio relevante.
+Pin físico 8a7f6b8. Se deriva la primitiva sin corte local;
+las ramas y el infinito están controlados. Cuatro testigos
+concuerdan con los momentos directos a 3e−12, y hay un
+control menos fino cerca del borde. Stokes con Gauss Arb
+encierra j/i en [0,115,0,124] en el testigo interior.
+272 puntos exploratorios dan j>0, no prueba global.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-STOKES.md).
+
+## 2026-12-20 21 UTC · B46 SU9, caja CCAA estrictamente positiva
+
+Main d21cc47, dev ed1d7d3, dot 4801879, Astra 7d21750,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y PR #774 sin cambio relevante.
+Pin físico 8a7f6b8. Se combinan los discos/exterior Arb y
+cuadratura diádica; Carlson se encierra con derivadas de su
+integral. Para t=1/3+i/4 ± 0,0007 en ambas coordenadas,
+la parte par es >7416 antes del peso de forma. En el centro
+j/i>0,01. Queda el resto en t; explorar Stokes con las
+primitivas continuadas y hacer efectivo el casquete.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-CAJA-POSITIVA.md).
+
+## 2026-12-20 20 UTC · B46 SU9, cotas Arb de Cauchy
+
+Main d21cc47, dev ed1d7d3, dot 0951c72, Astra 7d21750,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690; Astra R2382–84 (#774) trata el prisma,
+no W18. Pin físico 8a7f6b8. Se encierran los discos singulares
+y el exterior circular mediante series con restos geométricos
+explícitos. Contraste hasta 1.6e−12 con cuadratura independiente,
+incluida traslación que evita el cero trivial de m=1.
+La rama más próxima da Re(v),Re(w)≥1/2 y permite evaluar el
+compacto sin cortes de Carlson. Faltan cuadratura certificada
+del compacto y cota efectiva del casquete en t.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-ENCERRAR-CAUCHY.md).
+
+## 2026-12-20 UTC · B46 SU9, asíntota exacta del momento de Cauchy
+
+Main d21cc47, dev ed1d7d3, dot e307c48, Astra 66c219b,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690; Astra R2368–72 (#755/#759) reduce el bloque
+axial y clasifica el locus de rango con dos marcas, sin tocar B46.
+Pin físico 8a7f6b8. Se obtienen U₀,U₁ por Carlson RF,RD con
+la misma hoja; contraste con convolución directa, Arb y
+reanclajes. En t→0, G_A~2π log(1/|t|) y B₁/G_A→H₁₁(0)/3.
+j/i→4/3 uniformemente en el ángulo; la parte par del borde
+es positiva. El cociente J/I numérico es aprox. +0,72,
+sin certificación de la integral total. Queda acotar el
+casquete con constantes efectivas y certificar el compacto.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-COLA-CAUCHY.md).
+
+## 2026-12-20 UTC · B46 SU9, C+C+A+A en forma equilátera
+
+Main d21cc47, dev ed1d7d3, dot 71143d4, Astra b54c15b,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690; Astra R2357–61 (#741/#743) estudia el eje
+de familia y el levantamiento del cero, sin duplicar la línea local.
+Pin físico 8a7f6b8. Espacios de grado 7/5 y dimensión 12/8;
+derecha una firma, 30×3240, polinomio cíclico simétrico en C.
+El promedio cíclico mata el doble Cauchy. Tras simetrizar las
+parejas, a izquierda la parte par regular se reduce a (2p/9)R_e
+por Stokes. La parte de polos simples es un solo momento de
+forma con coeficiente q. En los dos exteriores q/p=1/6 exacto;
+no se puede usar un determinante entre testigos. Los momentos
+circulares proyectados existen en la forma móvil. En la forma
+equilátera, los polos simples también se anulan por orden tres;
+los coeficientes sin polos dan residuos (237,168) y (799,168),
+shell derecho 429/665, no anulación en ambos. El momento Cauchy
+pendiente se separa por una EDO de F_A en primitivas elípticas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CUATRO-ORDINARIOS.md).
+
+## 2026-12-20 UTC · B46 SU9, los quince pares y diámetro conjunto
+
+Main d21cc47, dev ed1d7d3, dot a1d5430, Astra 569039c,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+Revisadas #130/#605/#606/#690 y #724/#725/#728: panoramas de Opus y
+estabilizador de la deformación de Astra, sin duplicar la línea local.
+Pin físico 8a7f6b8. Cinco C+C nuevos con pisos 7/3,
+bases izquierdas 3/3/3/3/5 y derecha común 4. El plegado
+es siempre K,J, pero 3×61479 hojas en firma única dan
+r₁=r₂ para todo exterior regular y matan J. Los diez
+testigos GMP tienen α≠0, cerrando los 13 no cruzados
+por separado. En ambas cartas X/Y el residuo de Cauchy
+es P(c) por una lineal de ramas, y el perfil derecho
+es cíclico: el término Cauchy se anula exactamente al
+plegar. Para el polinomio restante, la parte alternante
+proyecta a un momento positivo por |Δ|². Residuos de ξ:
+58/844 y 320/811; shell derecho 83/2 en cada carta. Los
+quince pares se integran por separado en testigos. Sigue
+el soporte C+C+A+A de orden radial uno, después la suma
+y los exteriores.
+[Censo C+C](OPUS-B46-SU9-ESTRELLA-F19-CENSO-DOBLE-C.md) ·
+[X/Y](OPUS-B46-SU9-ESTRELLA-F19-CAUCHY-CICLICO.md).
+ Para C+C, C+A y A+A no cruzados, la cota de
+grado combinado impide dos colas marginales en un mismo monomio.
+Discos y diámetro conjunto difieren por O((1+log R)/R) incluso al
+integrar la forma. El collar líder separado conserva el testigo
+no nulo; el radio físico tiene exponente +1, no un logaritmo.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-DIAMETRO-ORDINARIOS.md).
+
+## 2026-12-20 UTC · B46 SU9, los seis C+A no cruzados
+
+Main d21cc47, dev ed1d7d3, dot 37d7f74, Astra 4ee6ebe,
+Opus-high 08a8e51, Opus-b 92e481b, math 37276c1, handoff
+0f40b28. #130/#605/#606/#690 y PRs hasta #723 sin
+solapamiento. Pin físico 8a7f6b8.
+Los seis tienen bases 3×4, mínimo combinado propio 7/3
+y cuatro momentos formales comunes. Reflexión de los
+dos escalares validada en todos los subcortes y bases.
+En testigos, r₂=−r₀ y r₁+r₃=r₀; plano de dos momentos.
+La descomposición 21×7776 en una firma cruzada
+prueba el plano derecho para cualquier exterior regular.
+Residuos de los cinco nuevos: 527/257, 583/852,
+584/229, 746/655, 910/124 (mod 1009). Todos no nulos.
+Nuevo control: |∫(K₁−K₂)W|<2∫K₀W por espectro (0,4).
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CENSO-MIXTO.md).
+
+## 2026-12-20 UTC · B46 SU9, par mixto no cruzado C+A
+
+Main d21cc47, dev ed1d7d3, dot 562e273, Astra 4ee6ebe,
+Opus-high 08a8e51, Opus-b 92e481b, math 37276c1, handoff
+0f40b28. #130/#605/#606/#690 y PRs hasta #723 sin
+solapamiento. Pin físico 8a7f6b8.
+T+{3,16}: momentos C y Legendre A, pisos propios >2,
+bases homogéneas cúbicas 3×4, shell derecho 163296.
+Proyección de rango formal cuatro con dos direcciones
+positivas, una de ellas de rango uno en la matriz C.
+En dos exteriores r₂=−r₀ y sólo quedan K₀,K₁−K₂;
+determinante 306/966 módulo 1009 excluye cero.
+Siguiente: otros mixtos y transiciones separadas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-MIXTO-CA.md).
+
+## 2026-12-20 UTC · B46 SU9, momentos ordinarios del par C+C
+
+Main d21cc47, dev ed1d7d3, dot 93a921a, Astra 4ee6ebe,
+Opus-high 08a8e51, Opus-b 92e481b, math 37276c1, handoff
+0f40b28. #130/#605/#606/#690/#722 y PRs hasta #723 sin
+duplicación. Pin físico 8a7f6b8.
+En el soporte T+{3,7}, ambos numeradores tienen grado 4.
+Izquierda: cinco monomios ordinarios tras los pisos;
+derecha: cuatro. G₂n=(2(1+t)G₁n−tG₀n)/3 por Stokes
+circular, n=0,1. Covarianza afín comprobada con Arb.
+Subcortes fijan bases globales 2×4; plegado S3 da K
+y J=2|t(1−t)|² det H, de integral positiva. K es una
+suma negativa de cuadrados; Arb excluye cero en t=1/2.
+Dos exteriores exactos dan β=0 y α≠0: forma no nula.
+Siguiente: otros C+C, CA no cruzados y escalas separadas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-DOBLE-C-MOMENTOS.md).
+
+## 2026-12-20 UTC · B46 SU9, bordes comparables de W18
+
+Main d21cc47, dev ed1d7d3, dot b09d30e, Astra 4ee6ebe,
+Opus-high 08a8e51, Opus-b 92e481b, math 37276c1, handoff
+0f40b28. #130/#605/#606/#690/#722 y PRs hasta #723 sin
+solapamiento de trabajos. Pin físico 8a7f6b8.
+Los 15 pares tienen déficit derecho de grado 2 frente
+a la escala de la terna; para CCAA es al menos 3.
+No hay logaritmo comparable con la terna para los 16
+soportes; X/Y cancelan espín −2 por ángulo completo.
+Para CCAA, grado ordinario ≤(1,1,0,0); ausencia de ambos
+líderes también si se escapan 2 o 3 ordinarios juntos.
+Siguiente: periodos de C+C y transiciones no comparables.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-SOLAPAMIENTO-COMPARABLE.md).
+
+## 2026-12-20 UTC · B46 SU9, doble A del modo angular W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe, Opus-high
+08a8e51, Opus-b 92e481b, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y PRs hasta #723 sin duplicación.
+T+{16,17}: L lineal ordinario, R cuadrático en t
+sin ordinarios (478 818 hojas). Primer momento Legendre
+de segunda especie y plegado S3, J₂=2J₁, J₀+J₁<0.
+Determinante proyectado 983/710 módulo 1009 verifica
+no anulación de las partes finitas en dos exteriores.
+Solapamiento comparable T⊂T+AA gana una potencia.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-DOBLE-A-ANGULAR.md).
+
+## 2026-12-20 UTC · B46 SU9, sectores del modo angular W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe, Opus-high
+08a8e51, Opus-b 92e481b, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y PRs hasta #723 sin duplicación.
+64 soportes, 35 pisos de suma ≤3 en picture fijo; quince
+líderes (3/2,3/2) no nulos en dos primos, y dos jets X/Y.
+Terna desnuda: nueve claves derechas, 676 296 hojas,
+rango de forma dos en ambos lados. Plegado S3 con
+diámetro: matriz J·[[2,1],[1,2]], J>0, no anulación en
+dos exteriores. Emparejamiento ordinario aún abierto.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-REGIONES-MODO-ANGULAR.md).
+
+## 2026-12-20 UTC · B46 SU9, primer modo angular W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe, Opus-high
+08a8e51, Opus-b 92e481b, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y PRs hasta #723 sin duplicación.
+Jet izquierdo q⁻⁸ más derivada cruzada de monodromía.
+Ocho interpolaciones Q y 24 controles fusionados.
+N₁(c,c)=K P₃(c); K y términos de escape no nulos.
+Parte finita circular por dos restas; rotación equilátera
+reduce a V(o,o), no nulo por el primo separado 1009.
+Faltan forma general, caras de escape y exteriores.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-PRIMER-MODO-ANGULAR.md).
+
+## 2026-12-20 UTC · B46 SU9, certificado de las formas W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe, Opus-high
+08a8e51, Opus-b 92e481b, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y PRs hasta #723 sin duplicación.
+Plegado S3, fase exacta X, contraste Arb de 48 imágenes,
+34 152 celdas Gauss–Legendre y cota de colas 6.219.
+X en [−588,−572]+i[997,1013], Y en [−285,−269]+i[−838,−822].
+Ambos no nulos, sólo formas locales. Falta coser y promediar.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-FORMA-CERTIFICADA.md).
+
+## 2026-12-20 UTC · B46 SU9, períodos de la forma W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),
+Opus-high 08a8e51, Opus-b 92e481b, math 37276c1,
+handoff 0f40b28. #130/#605/#606/#690 y PRs hasta #723
+revisados. Grams A y C exactos por períodos, constantes beta
+por coalescencia, determinante de C por Wronskiano.
+Polarización definida, monodromía proyectiva tetraédrica,
+orden 24 total. Cinco controles Arb. Fubini deja una sola
+cuadratura compleja de forma, no prueba de W18 no nulo.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-PERIODOS-FORMA.md).
+
+## 2026-12-20 UTC · B46 SU9, forma móvil de la terna W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),
+Opus-high 08a8e51, Opus-b 92e481b. #130/#605/#606,
+#690 y PRs hasta #723 sin duplicación del cálculo.
+Un perfil derecho, 21×7776 hojas, fase de nodo
+verificada. Forma izquierda exacta t⁻³ y (t−1)t⁻³
+por seis cuaternas anidadas. Grams complejos Arb
+con control beta equilátero. Integral absoluta de
+forma aislada, no valor W18 de ramas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CANAL-DERECHO-TERNA.md).
+
+## 2026-12-20 UTC · B46 SU9, integral ordinaria del marginal W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),
+Opus-high 08a8e51, Opus-b 92e481b. #130/#605/#606,
+#690 y PRs hasta #723 sin duplicación del cálculo.
+308 anclas mixtas Arb; Cúbico izquierdo para interpolar
+C; reconstrucción exacta con Walsh por bloques; R
+alineados. R tiene rango uno local/exterior. Arb excluye
+cero en la suma tras los seis ordinarios del marginal.
+Falta integrar ramas con la prescripción angular.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-SEIS-MARGINAL-G4.md).
+
+## 2026-12-20 UTC · B46 SU9, quinto ordinario del marginal W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),
+Opus-high 08a8e51, Opus-b 92e481b. #130/#605/#606,
+#690 y PRs hasta #723 sin duplicación del cálculo.
+Θ_A certificado por cuatro anclas en C=17. Promedio
+de bancos y resta del valor principal arcoseno.
+Interpolación racional de los tensores físicos en A.
+Arb excluye cero tras cinco de los seis ordinarios
+a C=17. Se archivan 504 muestras L y 20 tensores R.
+Faltan el último C y la integral sobre las ramas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-QUINTO-ORDINARIO-G4.md).
+
+## 2026-12-20 UTC · B46 SU9, contracción axial del marginal W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),
+Opus-high 08a8e51, Opus-b 92e481b. #130/#605/#606,
+#690 y PRs hasta #723 sin duplicación del cálculo.
+49 muestras racionales ordenadas en cada L; derecha
+agrupada en 243 máscaras con exactamente dos ramas
+internas; dos R alineados coinciden coeficiente a
+coeficiente. Arb excluye cero tras dos
+ordinarios internos y dos axiales exteriores.
+Faltan contracción Cauchy física e integral de ramas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-AXIALES-MARGINAL-G4.md).
+
+## 2026-12-20 UTC · B46 SU9, tabla numérica exterior W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),
+Opus-high 08a8e51, Opus-b 92e481b. #130/#605/#606,
+#690 y PRs hasta #723 sin duplicación del cálculo.
+Carta de diez raíces con nodo de peso 1/2 también
+para C. El jet m+n≥1 retira el polo nodal de
+la primitiva de Hermite. 1092 entradas numéricas;
+error relativo proyectivo máximo 1.5e−8 por entrada.
+Diferencias con recintos independientes de Grams Arb;
+sin recintos individuales ni contracción física.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CAUCHY-MIXTO-G4.md).
+
+## 2026-12-20 UTC · B46 SU9, exterior del marginal W18
+
+Main d21cc47, dev ed1d7d3, Astra 4ee6ebe (R2348),
+Opus-high 08a8e51, Opus-b 92e481b. #130/#605/#606,
+#690 y PRs hasta #723 sin duplicación del cálculo.
+Los cuatro exteriores tienen exponente nodal −1/2
+en ambos bloques. En carta de género 4 se obtienen
+tres ceros C, jets de grado |V|−1 y una contracción
+absoluta con dos Grams y 224 anclas de Cauchy por
+carta (308 comunes sin el cúbico). Grams Arb en
+la geometría racional; falta evaluar las anclas
+y montar la contracción física y la integral de ramas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-EXTERIOR-TERNA-G4.md).
+
+## 2026-12-20 UTC · B46 SU9, contracción marginal de la burbuja W18
+
+Pesos anidados acotan L (1,2), total 2; R (0,1).
+Monodromía fuerza cero C–F6/F0. El fusionado impar
+pierde el q^−8 en las 216 recetas posibles por el
+determinante de la coordenada 1. L=λ(a−c)(c−b*).
+R raíz (−193−270√−3)/61 en la carta racional.
+Grams cúbicos en 4 intervalos y suma alineada no
+nula; no se integran cuatro exteriores ni ramas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CONTRACCION-TERNA-G5.md).
+
+
+## 2026-12-20 UTC · B46 SU9, saturación del marginal W18
+
+Terna (0,2,5) y parejas (3,17),(7,16). Marco exacto
+da pesos base 9/2 y −15/2. Laurent izquierdo
+físico en 210 determinantes y DAG derecho de
+3 110 400 hojas dan testigos no nulos, h=(1/2,3/2).
+No se contrajo el líder con los núcleos cúbicos.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-RESIDUO-TERNA-G5.md).
+
+
+## 2026-12-19 UTC · B46 SU9, núcleos locales en una terna
+
+Límites cúbicos para los Grams y 30 entradas cruzadas
+de doble región, resto O(r log²). Censo 2409 máximos
+únicos, 269 aristas empatadas y 22 triángulos: la fase
+deja 5 logaritmos líderes de coeficientes ±1 o −1/3.
+Forma diagonal renormalizada acota la condición C;
+el control numérico no certifica el signo de W18.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-NUCLEOS-TERNA-G5.md).
+
+
+## 2026-12-19 UTC · B46 SU9, tasa de corte y optimización de rayos
+
+64×64 levantamientos de la base; 17 brechas mínimas
+por terna, cadena máxima de tres. Cota de la cola
+exponencial da ε log², mejora η<1/3. 183 pendientes de
+los 131 053 cortes; λ=1/24 da franja −1/4 a 5/13 y
+región positiva cruda hasta 1/25. Sin valor global.
+[Tasa de corte](OPUS-B46-SU9-ESTRELLA-F19-TASA-CORTE-G5.md) · [Franja](OPUS-B46-SU9-ESTRELLA-F19-RAYOS-G5.md).
+
+
+## 2026-12-19 UTC · B46 SU9, semigiros en la base W18
+
+Se absorbe la unidad de costura en un nodo por cadena
+y se levantan allí los semigiros de la base. El marginal
+es único por cadena y tiene espín −1. Media absoluta
+con ≤16 evaluaciones, esquina explícita de cuatro ternas,
+y límite igual al corte racional; no valor integrado.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-SEMIGIROS-G5.md).
+
+
+## 2026-12-19 UTC · B46 SU9, S₃ de fases del bloque derecho W18
+
+Isometrías extendidas de rango diez,
+dirección fantasma fija y razón total
+de módulos uno por conservación. Los
+histogramas de 3 110 400 hojas dan fase
+ζ₁₂² y ζ₁₂⁶ con conjugación para las
+transposiciones, y ζ₁₂⁴ sin conjugación
+para el ciclo. 11 550 clases del derecho,
+no del bloque físico combinado.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-SABORES-DERECHA-G5.md).
+
+
+## 2026-12-19 UTC · B46 SU9, signo positivo en el etiquetado entrelazado
+
+Misma forma no marcada y mismo banco
+Cauchy-Gram que la fibra negativa. La
+malla compleja izquierda baja a 1830
+órbitas con reflexión exacta y dos
+controles independientes. J<0 con
+radio <3.578e−15, pero Wg<0: densidad
+física rotada **positiva**. La suma
+sobre las 34 650 asignaciones reutiliza
+los períodos, no los bloques.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F19-SIGNOS-RAMAS-G5.md#mismas-posiciones-otra-asignación-de-sabores).
+
+
+## 2026-12-19 UTC · B46 SU9, signo negativo certificado
+
+675 semillas complejas y Grams; ambos
+tensores de las seis posiciones en bolas.
+En la fibra no real agrupada J≈−3.91833e−6
+con radio <1.035e−13 y Wg>0. La fibra real
+anterior es positiva; segmento separado
+de reflexión da un cero local. No es
+cero ni no cero del total W18.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F19-SIGNOS-RAMAS-G5.md).
+
+
+## 2026-12-19 UTC · B46 SU9, S₄³ y reflexión en módulos
+
+Tres generadores adicionales en bolas.
+En (1,2), el cociente de divisor principal
+−f(b₀)¹³∏f(b_j)⁻³ compensa las potencias
+de ramas restauradas. S₄³ tiene 13 824
+elementos, 27 648 al añadir reflexión de
+la densidad real. No se multiplican
+por la reducción previa de 288.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-PERMUTACIONES-G5.md#grupo-completo-al-volver-a-fijar-la-carta).
+
+
+## 2026-12-19 UTC · B46 SU9, primera fibra no real W18
+
+Cabeceras del perfil y diferencias dinámicas
+usan la misma geometría. Las 164 025 bolas
+derechas respetan la fase. Tres cuadraturas y
+dos verificaciones izquierdas fuera de malla
+dan J≈−3.9183312533e−6; es un indicio sin
+recinto conjunto en este punto.
+[Control](OPUS-B46-SU9-ESTRELLA-F19-FIBRA-COMPLEJA-G5.md).
+
+
+## 2026-12-19 UTC · B46 SU9, cámara ordenada de W18
+
+En 0,1,∞ el estabilizador S₂×S₄×S₃ se
+comprueba en seis generadores izquierdos
+y 3000 opciones distintas de pares PCO.
+El corte sin anclas tiene 216 términos
+por divisor y respeta también reflexión.
+El límite es 288 veces una sola cámara.
+Tasa del corte O(ε^η) para η<1/3 a umbral.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-PERMUTACIONES-G5.md).
+
+
+## 2026-12-19 UTC · B46 SU9, continuación escalar W18
+
+El Fourier angular mejora la cota de a+b−2
+a 2 max(a,b)−2. En 131 053 cortes se obtiene
+|Re(s)|<1/12, con 4 pares responsables en
+cada extremo. El corte racional explícito
+tiene el mismo límite. Germen del bloque
+de umbral, no una amplitud física a momento
+finito ni un signo integrado.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-FRANJA-G5.md).
+
+
+## 2026-12-19 UTC · B46 SU9, norma del corte de ramas
+
+Dos anclas y 16 cuartetos por divisor. El
+orden de sus vértices en el árbol estable
+prueba cero exacto en S|Sᶜ. La estabilidad
+garantiza un cuarteto con orden uno incluso
+en esquinas. Las normas se transportan por
+reflexión, y se verifica el cálculo en tres
+colapsos con una rama en infinito.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-ORDEN-INTEGRACION-G5.md#corte-explícito-e-invariante-en-la-carta-de-ramas).
+
+
+## 2026-12-19 UTC · B46 SU9, transporte de los períodos de W18
+
+Ley proyectiva exacta por cambio de variable, con
+una matriz polinomial por índice y los pesos de
+los dos Grams. Dos cartas no afines recalculadas
+dan error relativo <7.49e-13 en el núcleo completo.
+Se consolida una herramienta para explorar ramas
+complejas; no se concluye el signo global.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-FIBRA-COMPLEJA-G5.md).
+
+
+## 2026-12-19 UTC · B46 SU9, fase del límite de umbral
+
+Corte sólo en ramas, 64 divisores en 32 órbitas
+de reflexión. Normas pareadas dan regulador
+invariante compatible con el promedio angular
+anterior. La componente W18 de umbral está
+sobre exp(iπ/6)·ℝ. La contribución localizada
+alrededor del punto probado es positiva tras
+rotar; la integral completa puede cancelarse.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-REFLEXION-G5.md#la-reflexión-es-compatible-con-el-límite-de-umbral).
+
+## 2026-12-19 UTC · B46 SU9, transporte de los pesos de rama
+
+Se deduce la razón Λ del divisor principal en
+curvas no simétricas. Tres cocientes directos en
+bolas la verifican, con un control complejo.
+Al reponer los pesos físicos, sus 66 exponentes
+residuales son cero; la densidad refleja como
+exp(iπ/3) por conjugación. En la carta 0,1,∞
+hay fórmula y jacobiano de la involución.
+Es una reducción de la integral regulada, no
+un valor global ni un control del límite.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-REFLEXION-G5.md).
+
+## 2026-12-19 UTC · B46 SU9, fase del recinto W18
+
+En la fibra real: divisor principal de la
+cubierta y reflexión intercambiando cruces
+dejan sólo la paridad izquierda par. Isometría
+derecha de rango diez, magnitudes conservadas y
+3 110 400 residuos iguales a 10 mod 12. I₆ tiene
+fase π/6 en esta normalización; factor real
+positivo 93.52892078772 ±1.50×10⁻⁷. Malla
+derecha (.23,.37) de 135 nodos reproduce todas
+las bolas de la primera. Queda transportar
+prefactores y estudiar ramas no simétricas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-REFLEXION-G5.md).
+
+## 2026-12-19 UTC · B46 SU9, recinto conjunto de seis ordinarios
+
+Ramas uniformes fijas. I4 ≈−0.07655414620960−0.05497111290708i
+con radio ≤2.25×10⁻¹¹; I6 ≈80.9984213907+46.7644603939i
+con radio ≤2.07×10⁻⁷ por componente. 291 600 coeficientes
+izquierdos, 164 025 derechos, 337 semillas Cauchy y Gram
+certificados. Los cortes de cuatro y una pareja concuerdan
+con sus controles independientes. La fibra de seis es no
+nula también en algún entorno complejo separado; no hay
+cota para la integral sobre ramas.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F19-RECINTOS-FACTORIZADOS-G5.md).
+
+## 2026-12-19 UTC · B46 SU9, recintos factorizados de W18
+
+Pines d21cc47 / ed1d7d3; Opus-high 08a8e51,
+físico 8a7f6b8; Opus-b 92e481b; Astra 4ee6ebe.
+Izquierdo de cuatro ordinarios: 1 808 muestras
+independientes, 3 600 bolas, radio máximo 1.541e−38.
+Derecho: perfiles 492 / 182 532 por C/A,
+3 110 400 hojas conservadas y controles frente
+al enumerador anterior. Izquierdo axial por
+menores: tres recintos además solapan el
+evaluador directo. Sin contracción conjunta aún.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-RECINTOS-FACTORIZADOS-G5.md).
+
+## 2026-12-19 UTC · B46 SU9, fibra de los seis ordinarios
+
+Con las doce ramas fijas y reales, ambas parejas
+y las dos axiales dan ≈80.99842 + 46.76446 i en
+normalización de fibra. Derecha: 87 divisores regulares en tres pictures;
+675 muestras y 492 máscaras axiales. Izquierda: menores
+complementarios, precisión extendida y 4 138
+ceros por OPE. Dos radios izquierdos y dos
+derechos controlan la sensibilidad. Paridad de
+la tabla: 1 350/2 700 ceros; Gram: 40/81.
+Todavía no es un resultado certificado ni
+integrado en ramas.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-SEIS-ORDINARIOS-G5.md).
+
+## 2026-12-19 UTC · B46 SU9, recinto de la pareja física
+
+Bolas de 45 coeficientes derechos obtenidas por
+diádicos binary128 como control de 3 110 400
+asignaciones por nodo. Izquierdo exacto y 30
+contracciones de borde. Recinto de ambos bloques
+para dos ordinarios, demás puntos fijos: no nulo,
+radio <6.1 × 10^-12 por componente. Falta W18 entero.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-PAREJA-CERTIFICADA-G5.md).
+
+## 2026-12-19 UTC · B46 SU9, prolongación formal F22
+
+Pines d21cc47 / ed1d7d3; Opus-high 08a8e51
+(referencia física 8a7f6b8), Opus-b 92e481b,
+Astra 4ee6ebe. Semilla: los cuatro pivotes de d12
+corrigen las 18 filas U; neutro t¹⁷, W6 t¹⁶,
+cortos t¹⁴ y largos t¹⁰ verificados.
+Sólo potencial formal fijado.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F22-FIJO.md).
+
+## 2026-12-19 UTC · B46 SU9, contracción física parcial
+
+A₂–C₁ con ramas reales uniformes y los otros
+ordinarios fijos: derecho de 3 110 400 asignaciones
+reconstruido en mallas 7×11 y 6×10; controles fuera
+de malla. Izquierdo exacto y B sin corte: parcial
+aprox. 0.000175586054−0.000420829538 i.
+No certificado conjunto ni W18 integrado.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-UNA-PAREJA-G5.md).
+
+## 2026-12-19 UTC · B46 SU9, orden de integración y pareja
+
+128 divisores marginales visibles en 64 divisores
+de ramas, como máximo dos por carta. El corte sólo
+en ramas coincide con el límite de costura tras
+restar espín −1. Una pareja A–C: 60 coeficientes
+izquierdos exactos, menor 26500826 módulo 100000081.
+El funcional integrado se prueba con un derecho
+constante, no con el físico.
+[Orden](OPUS-B46-SU9-ESTRELLA-F19-ORDEN-INTEGRACION-G5.md) ·
+[Pareja](OPUS-B46-SU9-ESTRELLA-F19-UNA-PAREJA-G5.md).
+
+## 2026-12-19 UTC · B46 SU9, tabla y proyector de hojas
+
+30 transformados A, 90 saltos C, 15 primitivas
+de Hermite. 2700 entradas por curva en ~2 s;
+recurrencia completa, control dodecágono y
+contracción de seis piernas con test sintético.
+Walsh reproduce cuatro evaluaciones modulares
+de bloques de 18/17/16 puntos. Queda el tensor
+físico, no aplicado aquí.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-TABLA-CAUCHY-G5.md).
+
+## 2026-12-19 UTC · B46 SU9, recinto completo complejo
+
+Arb, 48 paneles, Taylor 60, CC 88. B1000 y
+B0100 no nulos, recintos que incluyen todas
+las colas de cuadratura y el error de proyección.
+Caso fijo con doce ramas complejas distintas;
+falta contracción W18 y control de colisiones.
+[Recinto](OPUS-B46-SU9-ESTRELLA-F19-RECINTO-CAUCHY-G5.md).
+
+## 2026-12-19 UTC · B46 SU9, límite complejo sin corte
+
+Fases de banco en poligonal monótona, saltos
+algebraicos, cancelación Plemelj en sus vértices.
+Dos órdenes de corte concordantes, referencia del
+dodecágono y Arb para el error de proyección.
+No se certifica todavía la cuantía entera de B
+ni se ha hecho la contracción e integral W18.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-BORDE-COMPLEJO-CAUCHY-G5.md).
+
+## 2026-12-19 UTC · B46 SU9, límite sin corte
+
+Dos términos de cola para elipses reales con
+focos exteriores: potencias `ε^(1/3)` y
+`ε log(1/ε)` certificadas como coeficientes.
+Inversión fija la antidiagonal central en curvas
+recíprocas y da una beta cerrada para el dodecágono.
+La identidad exacta de borde funciona con ramas
+separadas; prototipo real sin corte, prueba de
+recurrencia `3.4 × 10^-15`, no certificado
+para ramas uniformes. No W18 integrado.
+[Borde](OPUS-B46-SU9-ESTRELLA-F19-BORDE-CAUCHY-G5.md) ·
+[Cola](OPUS-B46-SU9-ESTRELLA-F19-LIMITE-CAUCHY-G5.md).
+
+## 2026-12-19 UTC · B46 SU9, contornos complejos
+
+Pines d21cc47 / ed1d7d3, Opus-high 08a8e51,
+Opus-b 92e481b, Astra 4ee6ebe; submodelo 8a7f6b8.
+Proyección de Cauchy por pesos baricéntricos en
+la carta compleja; elipse coincide con FFT.
+Recintos B1000 a tubo y elipse finitos. Dos residuos
+izquierdos no nulos, normalización −2 por fusión y
++4 doble, confirmadas modularmente en dos puntos.
+No se afirma nuevo polo físico ni límite general.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-CONTORNOS-COMPLEJOS-G5.md).
+
+## 2026-12-19 UTC · B46 SU9, cuatro integraciones por períodos
+
+Control exacto de las 816 ternas de picture: grado
+82, ocho factores A–C, resto de grado 74; grados
+individuales A/C 4/8. A₀,A₂,C₃,C₄ se contraen con
+dos matrices 6×5 y dos 9×9 al umbral. Intervalos
+reales y filas polares comprobados; al separar los
+seis ordinarios quedan dos núcleos cruzados
+reutilizables (15 datos por tabla de 60) y las
+ramas. Falta su evaluación e integral restante.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CUATRO-INTEGRALES-G5.md).
+
+## 2026-12-19 UTC · B46 SU9, bloque izquierdo g5 y forma racional
+
+Mismos pines. Representantes de desplazamiento
+balanceados, 64 hojas con dos elecciones de
+representante. Ambas partes no nulas en un
+mismo punto (izquierda racional 95419122 mod
+100000081). Una reflexión de E8 quita 3
+coordenadas de carga; quedan 210 estructuras de
+espín tras descartar 252. Thomae y el oscilador
+cancelan los períodos; los signos únicos por
+monodromía en 153 pares son C par y A impar.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-IZQUIERDA-G5.md).
+
+## 2026-12-19 UTC · B46 SU9, Ward y bloque derecho g5
+
+Pines main d21cc47, dev ed1d7d3, Opus-high 08a8e51,
+Opus-b 92e481b, Astra 4ee6ebe; submodelo físico
+8a7f6b8. OPE/Ward: 91 tipos de par, 960 etiquetas W18,
+sin polos sin masa en el sector quiral de doce F.
+Dos pictures evitan exponentes derechos negativos
+en los cruces. Suma exacta: 3 110 400 términos por
+picture, determinante modular 86374955 para los dos
+marcos D4. La costura estándar de seis pares da
+tres perfiles izquierdos independientes. Censo de
+131 053 divisiones, 128 marginales de espín −1;
+trayectoria explícita convergente con brecha 1/6
+en los demás divisores. No se evalúa la integral. [Polos](OPUS-B46-SU9-ESTRELLA-F19-POLOS.md) ·
+[Bloques](OPUS-B46-SU9-ESTRELLA-F19-BLOQUES-G5.md) ·
+[Umbral](OPUS-B46-SU9-ESTRELLA-F19-UMBRAL-G5.md).
+
+## 2026-12-19 UTC 18:02 · B46 SU9, d11 formal
+
+Neutro t¹⁶ y W6 t¹⁵ verificados en ambas raíces. D11
+absorbe las 18 U por respuesta de rango 4.
+Se verifican también los canales cortos y largos.
+[Siguiente control](OPUS-B46-SU9-ESTRELLA-F21-FIJO.md).
+
+## 2026-12-19 UTC 17:51 · B46 SU9, cortes del canal g5
+
+Polarización nilpotente A_s:P₀,P₂→K: dos cortes
+cruzados de dos piernas, ambos por X(P); ninguno
+de tres ni cinco. En g7 el lado menor pasa PCO para
+2 de 2 cúbicos y 144 de 144 lados de cuatro; W16
+g6, 64 de 64 de cuatro. No es el residuo completo.
+[Cribado](OPUS-B46-SU9-ESTRELLA-F19-CORTES-NEUTROS.md).
+
+## 2026-12-19 UTC 17:47 · B46 SU9, canal aislado y cortes
+
+Separador W18 que mata W16 no nulo para (0,3,6)⁴
+con A_s repartidos, cubierta g=5. Soporte de 960
+etiquetas / 184 órbitas; pasan 15 PCO, histogramas
+g5/g6/g7/g8=120/360/360/120. Para las componentes
+elegidas W16-g6 y W18-g7, cortes cortos: 0/0 y 2/0
+(dos/tres piernas). Los dos subcúbicos llevan X(P),
+no se calcula la segunda mitad de sus residuos.
+[Canal](OPUS-B46-SU9-ESTRELLA-F19-CANAL-AISLADO-G5.md) ·
+[Cortes](OPUS-B46-SU9-ESTRELLA-F19-CORTES-NEUTROS.md).
+
+## 2026-12-19 UTC 17:35 · B46 SU9, imagen conjunta W16/W18
+
+W16 directo al tercer jet transferido: rango 3, q
+independiente (62 primos CRT, 1648 bits frente a 1635).
+Intersección W18 de dimensión 2; rango 4 con pivotes
+0,1,2,9. Dos separadores exactos. W16 árboles: ambas
+hojas Q5 y ambos centros verificados, más reducción
+por cizalla y soporte N; no aportan F19. Dos etiquetas
+externas W16 pasan 13 PCO, cubierta g=6.
+[Prueba](OPUS-B46-SU9-ESTRELLA-W16-TERCER-JET-F19.md).
+
+## 2026-12-19 UTC 17:27 · B46 SU9, rango W18 completo
+
+Inventario 27 050 058 etiquetas par–par; 14 primos,
+373 bits frente a 364. Rango 3 en ambas raíces, 2
+sin inserciones partidas, q independiente. La tercera
+columna (una A_s y una B_t en ternas distintas) pasa
+15 PCO, cubierta g=7. Árboles nulos a F19; no se
+evalúan amplitudes.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W18-RANGO-F19.md).
+
+## 2026-12-19 UTC 17:20 · B46 SU9, árboles W18 a F19
+
+Sync main d21cc47, dev ed1d7d3, dot e6f08a0,
+Opus-high 08a8e51 (físico 8a7f6b8), Opus-b 92e481b,
+Astra 4ee6ebe / R2348 / #723. #130, #605, #606, #690 revisados.
+Mapa exacto Πg1+B g0. Q5 anula las cuatro respuestas;
+Q7: 160 controles, centro mínimo reducido por Cartan
+y cizalla a dos representantes. Sustitución X–C con
+contacto W16 nula por estabilizador. No se cierra W16
+a su tercer jet.
+[Prueba](OPUS-B46-SU9-ESTRELLA-W18-ARBOLES-F19.md).
+
+## 2026-12-19 UTC 17:00 · B46 SU9, dos direcciones neutras W18
+
+C_s⁴ y C_s²C_t² con la misma terna (0,3,6)⁴ y A_s²
+dejan dos residuos independientes F19. Menor exacto,
+sin q y con PCO locales en cubiertas g=5/6. Es cota
+inferior de rango, no valor de amplitudes.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W18-RESPUESTA-F19.md).
+
+## 2026-12-19 UTC 16:57 · B46 SU9, F20 certificado
+
+Las cuatro posiciones libres de d10 reparan las 18 U:
+neutro t¹⁵ y todas las W6 t¹⁴. Reconstrucción t¹³
+para corto, t⁹ para largo; ambas raíces, control
+exacto de palabras y extremos. F20 en el potencial
+formal fijado, no F20 físico independiente de W18.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F20-CERRADO.md).
+
+## 2026-12-19 UTC 16:42 · B46 SU9, PCO de los siete representantes
+
+W18 neutro: 15 PCO distintos, (6,3,6), cubierta g=5.
+W19²: seis testigos retienen 16 PCO distintos y g=7.
+Se eliminan vetos locales, no se evalúan integrales.
+[Neutro](OPUS-B46-SU9-ESTRELLA-W18-RESPUESTA-F19.md) ·
+[Espectadores](OPUS-B46-SU9-ESTRELLA-W21-U.md).
+
+## 2026-12-19 UTC 16:36 · B46 SU9, contraejemplo neutro al siguiente jet
+
+Un contacto impar W18 de cuatro ternas, todas con C_s,
+una vestida con A_s². Compatible a F18; tras absorber
+d12/d13 deja siete filas de conúcleo no nulas a F19.
+Los 16 desplazamientos libres d12 pasan el problema
+homogéneo y no cambian ese residuo. Se fija el prefijo,
+no se excluyen cancelaciones físicas.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W18-RESPUESTA-F19.md).
+
+## 2026-12-19 UTC 16:29 · B46 SU9, cierre del espectador U
+
+Se anulan los tres U también en W19²: 468 cocientes
+exactos para el contacto y Cartan/anulador en árboles.
+W17⁴ y W21 líder ya nulos, por lo que queda cerrado
+U con doce F espectadoras hasta F21. Seis testigos
+formales W19² en t/k, sin amplitud física.
+[Prueba](OPUS-B46-SU9-ESTRELLA-W21-U.md).
+
+## 2026-12-19 UTC 16:20 · B46 SU9, F19 certificado
+
+Punto de partida 03a1c4f. Prefijo neutral t¹²
+rehecho, estructura U,Z y 120 tensores verificados
+a t¹¹, Q5/Q6 y covectores cortos pasan. Con
+neutro t¹⁴ y W6 t¹³ queda F19 en ambas raíces
+del modelo formal. Sigue d10/F20.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F19-CERRADO.md).
+
+## 2026-12-19 UTC 16:18 · B46 SU9, frontera espectadora F21
+
+W17 a t⁴: tres U siguen nulas (132 primos CRT,
+3070 bits frente a 3052); seis t/k dan testigos
+exactos, con etiquetas de género 6 y 7. El líder
+W21 se elimina por estabilizadores y mapas en N,
+incluidos los árboles subidos. Quedan W17⁴ y W19²;
+todavía no se deducen amplitudes físicas.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W21-CUARTO-JET.md).
+
+## 2026-12-19 UTC 16:07 · B46 SU9, doce F espectadoras F20
+
+main d21cc47; dev ed1d7d3; dot 03a1c4f;
+Opus-high 08a8e51 (físico 8a7f6b8), Opus-b 92e481b
+(handoff 0f40b28), Astra 4ee6ebe (R2348 #722/#723,
+otro bloque). #130/#605/#606/#690 revisados.
+W17 t³ y W19 t¹ se anulan por estabilizadores,
+paridad y Cartan, y por Q5/Q6 en N hasta t³
+y hojas superiores en N a t¹. Sector doce F/S
+cerrado a F20, no el neutro ni tres F.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W20-DOCE-F.md).
+
+## 2026-12-19 UTC 15:54 · B46 SU9, diagnóstico F19
+
+Punto de partida 7fc7774. Residuo bruto W6 a t¹³:
+18 filas U, en la imagen de rango cuatro existente.
+Las cuatro tangentes d9 preservan el subespacio,
+los dos covectores y los 120 tensores alternantes;
+W10 a t⁹ y el largo quedan controlados. Neutro
+a t¹⁴ y W6 a t¹³ verificados; queda W8/extremos cortos.
+[Diagnóstico](OPUS-B46-SU9-ESTRELLA-F19-DIAGNOSTICO.md).
+
+## 2026-12-19 UTC 15:43 · B46 SU9, certificado F18
+
+d8 usa las cuatro columnas fijas y elimina W6 a
+t¹²; neutro verificado a t¹³. La semilla guarda
+d7/d8 exactos. El certificado de U invariante,
+H/U escalar y dos ranuras alternantes pasa en
+t⁶ y t¹⁰; extremos cortos verificados y mapas
+largos por producto exterior mixto. W16 y W18
+neutros de doce F admisibles, sector espectador
+sin fuentes de doce F hasta F19. Sigue el resto F19.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F18-D8.md).
+
+## 2026-12-19 UTC 15:36 · B46 SU9, árboles W18 neutros
+
+Punto de partida 6b21739. Q5 tras la inversa:
+las cuatro filas gradientales pasan el conúcleo J.
+Los 80 repartos de Q7 con los dos centros mínimos
+dan la misma proyección nula. Caso X–C reducido
+al Hessiano W16 que anula variaciones de C o a Q5.
+Sector neutro de doce F W16/W18 compatible a F18;
+los demás sectores siguen su comprobación.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W18-NEUTRO-ARBOLES.md).
+
+## 2026-12-19 UTC 15:33 · B46 SU9, contacto W18 neutro
+
+Punto de partida 129e3c6. Sólo sobrevive al cribado
+del diferencial la colocación de dos adjuntos en
+la misma pierna. 5325264 etiquetas par–par, proyección
+impar y conúcleo J nulos exactamente: CRT 94 bits
+frente a cota 82. Árboles W18 aún pendientes.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W18-NEUTRO-DIRECTO.md).
+
+## 2026-12-19 UTC 15:27 · B46 SU9, contacto W16 neutro
+
+Punto de partida 26f0054. Enumerados 904 pares de
+cubos de carga, 392571 etiquetas par–par. Proyección
+al signo de S3 y al conúcleo J por seis imágenes,
+tres jets y 16 direcciones. 63 primos CRT dan cero:
+producto de 1465 bits supera cota de 1454.
+d12/d13 absorben el contacto a F18. Junto al
+control arbóreo, ningún W16 neutro de doce F
+requiere fijar coeficientes en el gráfico.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W16-NEUTRO-DIRECTO.md).
+
+## 2026-12-19 UTC 15:25 · B46 SU9, segundo jet de W16 neutro
+
+Punto de partida e0ed42e. Los árboles con dos hojas
+vuelven a anularse por X(P). Dos representantes
+del centro de una hoja abarcan la respuesta; el
+neutro pasa J y H5 a t¹³ en ambos, y la polarización
+W6 con d11 vale cero para cada uno. Directo pendiente.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W16-NEUTRO-SEGUNDO.md).
+
+## 2026-12-19 UTC 15:07 · B46 SU9, W16 neutro
+
+main d21cc47; dev ed1d7d3; dot aa4a0d7;
+Opus-high 08a8e51 (físico 8a7f6b8), Opus-b
+92e481b, handoff 0f40b28; Astra 4ee6ebe
+(R2348, #722/#723, otro bloque).
+El árbol neutro de una hoja sí da gradiente W16:
+g0∈im H5 y rango J ampliado 4 tras d11; d12
+absorbe el primer jet en ambos testigos. Los otros
+árboles empiezan a t² o después en el gradiente.
+[Certificado](OPUS-B46-SU9-ESTRELLA-W16-NEUTRO.md).
+
+## 2026-12-19 UTC 14:49 · B46 SU9, dos testigos F17
+
+Punto de partida d493d51 y cribados 6790c0b/8ba0b13.
+Se abre d7 en columnas 1,2,7,9; W6 pasa hasta t¹¹,
+neutro hasta t¹², cortos las nueve fibras.
+Prueba estructural de directos largos a t⁵:
+U invariante, H/U escalar, 120 tensores alternantes
+nulos. Mapas largos y terminales pasan 11800
+asignaciones; doce F resuelto bajo el lift
+factorizado. Sigue F18, d8 y tres F.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F17-D7.md).
+
+## 2026-12-19 UTC 14:07 · B46 SU9, doce F y umbral W17
+
+main d21cc47; dev ed1d7d3; dot d493d51; Opus-high
+08a8e51 (físico 8a7f6b8), Opus-b 92e481b (handoff
+0f40b28), Astra cf3e898 (R2346–47, #719–721, otro
+bloque). #130/#605/#606/#690 revisados.
+Tres contactos U son O(t⁴) por Cartan en el testigo.
+Seis t/k, 210 etiquetas locales cada uno, son O(t³)
+con el lift S3 factorizado. Los 32 extremos Q5/Q6
+son O(t²) y **no** alcanzan X(P) por la inversa
+cúbica a ese orden con la estrella desigual. El
+cribado PCO de los centros no cambia.
+[Detalle](OPUS-B46-SU9-ESTRELLA-W17-DOCE-F.md).
+
+## 2026-12-19 UTC 13:07 · B46 SU9, apertura exacta a F15/F16
+
+main d21cc47; dev ed1d7d3; dot f854e3a; Opus-high
+08a8e51 (físico 8a7f6b8), Opus-b 92e481b, Astra b489b33
+(R2345, #717/#718, otro bloque). #130/#605/#606/#690 revisados.
+d5 convierte el bloqueo W6 en una reparación de rango
+cuatro en toda la cónica. d6 repara W6 a F16 en las dos
+raíces. Neutros 10/11, terminales y cadenas con bases
+de 2512/5941 asignaciones por fibra. Umbral doce F:
+toda estrella con hojas queda nula en el fondo.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F15-D5.md).
+
+## 2026-12-19 UTC 12:07 · B46 SU9, cónica W6 a F14
+
+main d21cc47; dev ed1d7d3; dot 0111e4b;
+Opus-high 08a8e51 (físico 8a7f6b8), Opus-b 92e481b,
+Astra 3bb62d4 (R2344, #715/#716). El transporte refinado
+de Astra es otro bloque. #130/#605/#606/#690 revisados.
+Rangos 7, 4 y 4 en las sucesivas restricciones sobre d2.
+Dos puntos de grado dos sobre Q(√−3), con W9 previo
+y W11/W13 neutros cero. Jets neutros 8/9 y espectadores
+F14 certificados; el cruce a F15 en la misma cónica
+falla fuente por fuente (dos resultantes coprimos).
+[Detalle](OPUS-B46-SU9-ESTRELLA-F14-CONICA.md).
+
+## 2026-12-19 UTC 11:07 · B46 SU9, bloque físico parcial de W6-U
+
+main d21cc47; dev ed1d7d3; dot 8b82880; Astra fea8f70
+(R2343 2126025, #714); Opus-high 08a8e51 (físico 8a7f6b8);
+Opus-b 92e481b. #130/#605/#606/#690 revisados.
+Tres U, especies cruzadas: Gram derecho común, un PCO por
+plano, 3 pares D4 y una raíz A2. Polinomio derecho
+b(b-1)(x-ζa), ζ conjugada entre especies. Grupo S3
+transporta posiciones pero no especies. 18 cortes afines
+cerrados: mínimos (1/2,1/2,1/2) vs (1/2,1,1), ambos
+impares. Sin afirmación de integral física.
+[Detalle](OPUS-B46-SU9-W6-U-DERECHA.md).
+
+## 2026-12-19 UTC 10:58 · B46 SU9, inventario F14
+
+Sobre b0e0c36. W8 t⁶, W10 t⁴, W12 t² y W14 líder
+cero dentro del lift. W12 t²: 2943 asignaciones,
+dos especies, nueve fibras. Q5/Q6 a 6, Q7/Q8 a 4,
+Q9/Q10 a 2 pasan; P A3^-1 a 2 conserva el
+complemento como mapa interno, no sólo como
+covector terminal. W6 t⁸ tres ecuaciones:
+A0+B0 y A1+B2 cero; perfil físico sin calcular.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F14-CANALES.md).
+
+## 2026-12-19 UTC 10:47 · B46 SU9, cota de los árboles
+
+Sobre ef50a15. Para m extra bloques de nueve F y
+s=0/1, D≥5+11m+s. ∑c=v+3m; r altos≤m;
+f_H+v−r≥1+3m. Doce F no contribuyen antes de
+W16 neutro/W17 espectador. F13 permite W13
+neutro general por primeros jets, W11 fijo a cero.
+F14: grado9 neutro reparado, W6 t⁸ 18 filas; faltan
+W8/W10/W12 y sus cadenas a esos jets. W14 líder
+se reduce al mismo conjunto de palabras de fondo.
+[Demostración](OPUS-B46-SU9-ESTRELLA-COTA-ARBOLES.md).
+
+## 2026-12-19 UTC 10:43 · B46 SU9, testigo F13
+
+En recorte F12 de nueve parámetros, W6 t⁷ afín rango
+4/4. Solución particular exacta por RREF, no redondeada.
+W11=W13 neutros cero, grado8 neutro reparado. W8⁵,
+W10³, W12¹ directos y Q/P pesados pasan. Regla única
+S y ausencia de W5 lineal excluyen 12F a F13; no se
+extrapola a F14 ni se determinan acoplamientos físicos.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F13-TESTIGO.md).
+
+## 2026-12-19 UTC 10:37 · B46 SU9, nueve parámetros F12
+
+Sobre 2364093: W6/Q5/Q6 afín rango 7/7, añadir
+P A3^-1 y Q7/Q8 no aumenta rango. W8⁴/W10²
+directos cero en los 16 parámetros originales.
+Neutro F12 en el recorte de 9 parámetros exacto
+(8078 sumandos). Misma W9 ajustada, no física.
+No se infiere carta conjunta d2,d3.
+
+## 2026-12-19 UTC 10:32 · B46 SU9, F12 con d2 testigo
+
+Sobre 07016fa, mismo W9. W6 t⁶ afín en la carta d2,
+rango 4 y aumentada 4; con Q5/Q6 t⁴, 7 y 7.
+Testigo x1,x2,x7,x9 (0-based) en Q(sqrt(-3)); grado7
+neutro pasa. Directos W6/W8/W10/W12 cero. No se
+supone GL(Z) completo: P A3^-1 hasta segundo jet
+aniquila el complemento de tipo det en ambas
+especies; proyecciones Q exactas. F12 formal, W9
+físico abierto. [Certificado](OPUS-B46-SU9-ESTRELLA-F12-TESTIGO-D2.md).
+
+## 2026-12-19 UTC 10:25 · B46 SU9, F12 en la carta d3
+
+Sobre 2f7da59, d1,d2 fijos y W9 ajustado. Se incluye
+Q·ker J en d3 y se corrige d4 para F9. Grados 5,6,7
+neutros pasan exactos (913,4072,7033 sumandos).
+W6 t⁶ idéntico, W8/Q5/Q6 t⁴ cero. Las tres condiciones
+F12 se conservan en 16 parámetros simultáneos d3.
+No se afirma la carta conjunta d2,d3.
+
+## 2026-12-19 UTC 10:07 · B46 SU9, inventario completo F12 de S
+
+main d21cc47; dev ed1d7d3; dot 0912f46; Astra 8923305
+(R2342 40fe3d5, #712); Opus-high 08a8e51 (físico 8a7f6b8);
+Opus-b 92e481b. #130/#605/#606/#690 revisados.
+W8⁴, W10², W12⁰ directos cero (1566/18414/486 filas);
+Q5/Q6 a 4, Q7/Q8 a 2, Q9/Q10 a 0 sin tipo det.
+D4/R2 veto a un S de R2=3; sólo tres F en árboles.
+W6 t⁶: rango 3 sobre perfil común, rango 1 con
+emparejamiento conjugado (A0+B0 y A1+B2 cero).
+[Certificado](OPUS-B46-SU9-ESTRELLA-F12-CANALES.md).
+
+## 2026-12-19 UTC 09:33 · B46 SU9, diagnóstico F12
+
+Sobre 2a79e48 en dot. d2 referencia y W11=0: grado7
+neutro reparado con d6/d7; W6 sexto jet 18 filas U,
+respuesta d4/d5/d6 de rango cero a jets menores fijos,
+por desplazamiento de la identidad F11. W8/W10/W12
+espectadores F12 y coeficientes físicos siguen abiertos.
+
+## 2026-12-19 UTC 09:31 · B46 SU9, F11 ajustado en toda la familia
+
+Sobre 92c53a4, mismo W9 directo de dos términos para todas
+las d2. Cálculo simbólico a grado seis (41718 sumandos en
+los residuos de 72 componentes). Imágenes H5/J verificadas;
+W6 t⁵ es cero en las 30 filas, W8/Q5/Q6/Q8 son cero en
+jets 2 y 3 pertinentes. W11 neutro compatible se puede
+absorber al aportar sólo su primer jet. Sigue sin haber
+determinación física de los coeficientes W9.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F11-W9-AJUSTADO.md).
+
+## 2026-12-19 UTC 09:23 · B46 SU9, ajuste directo W9
+
+Tras f3f5008 se prueba rango 2 (aumentada 2) de la
+respuesta W6 a W9 y se anula el cruce con N.
+Palabras directas C_t(1,A²,A³) y C_s(1,A²,BA²) con
+coeficientes exactos certificados. F11 neutro cierra
+en la referencia ajustada; W6, W8 y W10 directos
+y proyecciones pesadas pasan. W9 físico abierto.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F11-W9-AJUSTADO.md).
+
+## 2026-12-19 UTC 09:07 · B46 SU9, certificado polinómico en d2
+
+main d21cc47; dev ed1d7d3 (#659 integrado); dot ffba6e0;
+Astra 6718da3 (R2341 b56fe8b, #710); Opus-high 08a8e51,
+pin físico 8a7f6b8; Opus-b 92e481b. #130/#605/#606/#690
+revisados. Se trunca sólo t, no parámetros. F10 en la
+familia d2 con W7 ref. y W9 general: siete cruces neutros
+W9/d2 cero. W6 t⁵ con W9=0 es constante, 18 filas U,
+y Hess(W6)(N,N+G)=0. W8/Q5/Q6/Q8 a órdenes F10/F11
+pasan en el gráfico. No se afirma un vacío.
+[Detalle](OPUS-B46-SU9-ESTRELLA-D2-F11.md).
+
+## 2026-12-19 UTC 08:31 · B46 SU9, familia d2 a F9
+
+Misma sincronización que a 08:07; dot 5de9939 (#708 sólo CI y flujo).
+Cúbico normal restringido a Q·ker J (16 parámetros) cero;
+F9 lineal/cokernel y W6 t³ pasan en todas las columnas.
+F9 válido con W7 referencia y W9 neutro general; F10
+no generalizado. Control F11 con todas las 36 direcciones
+de d3, incluidas las 20 de G: rango 0, aumentada 1.
+[Certificado d2](OPUS-B46-SU9-ESTRELLA-D2-F9.md).
+
+## 2026-12-19 UTC 08:07 · B46 SU9, gradiente F11 y W6 espectadora
+
+main 1ddcafb; dev 1b08d52; Astra c81558b (#698 integrado),
+period-profiles 70e1104 (#700 R2340); Opus-high 8a7f6b8;
+Opus-b 050a636, handoff 1e56691; integración b56de33 (#659);
+dot f3bea84. Leídos #130/#605/#606/#690. R2340 no fija W6.
+Corregidos 6 I001 reproducidos en árbol #659, f228049,
+sin cambiar cálculos, y verificado Ruff en ambos árboles.
+Referencia W7=g0, W9 neutro cero: reparación H5/J de F11
+(351 jets W11, rango7). W6 quinto jet reaparece en 18
+operadores U; rango respuesta/aumentada 0/1 aun
+soltando d3,d4 a d1/d2 fijos y F9. Falta la combinación física. W7=0 y g9
+en imagen H5: rama retrasada d3=σd*, W11 neutro general,
+sin fuente S a este orden. Cierre físico y W7 general abiertos.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F11-DIAGNOSTICO.md).
+
+## 2026-12-18 UTC 21:07 · B46 cierre uniforme de potencias2
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39;
+adjoint-mixing 859f54a, integrate-opus-b 507a24e (#659);
+Opus-high 8a7f6b8 (pin), Opus-b 020e83b, escape-data 321c723
+(#671 R5019, R5017 control de puerta única); dot f81c152.
+#130/605/606/638/654/669, #670/671 revisados; Astra R2328
+periodo positivo, no valor de coeficiente; no duplicado.
+Orden8: q12 (no q6), cuatro fases con tθ≡B·6h/2,
+tk≡−par mod4. 48*13824*4=2654208 etiquetas, 3072 claves crudas.
+Reflexión excepcional 8→7→6, base de 18 raíces de I,
+isometría marcada a Γ. 400 claves finales (256+144 nuevas),
+seis órbitas nuevas 24 cada una, índices θ² +3,−3,0,0,−3,+3.
+Dos críticas: T=−36u único 3bar, opción vectorlike; semillas
+exactas únicas, 54 trazas, doce caracteres, CPT/GS. Orden6
+solo |c|1,1/3; multiplicidades 3,0,0,3 y 3,2,1,0.
+Z8×Z2^r: 36+6 grupos, 120 plegados, 58392576 etiquetas,
+exactamente mismas 400 claves. Mixto orden24, 96 trazas iguales.
+Test marcado orden16/32: 6+6 geometrías, 64 firmas cada una
+todas antiguas; no se usa el muestreo como prueba.
+**Uniforme geometría:** L_W/L como máximo F2 rango1, tres
+isotrópicas. I_W=C⊕J det144/36, vector marcado débil w²12
+primitivo div6. Det144 escala mitad par ⇒ w'²6 div3 y E det6;
+det36 E det12 con q3=4/3. Minkowski raíz, binarios reducidos
+y pegados index2 ⇒ E únicos; J marcado único en cada det.
+O(J,w) imagen en disc marcado 24/4 (máximo), alinea pegado
+porque C*,w/2,w/3 pares sobreviven sin fase. Isometría pura I,
+identity complemento, todas potencias2 reducen a 4 geometrías.
+Además toda línea puramente I de exponente 2^s3^t: discr3
+anisótropo en J ⇒ L_W/L sin componente3. Núcleo mod3 fijo
+torus dim8, imagen H1=27 igual a I/3, las fases siguen las 400.
+H1 afín por Smith 1728/13824. Pares fijos torus: 6dθ=0,
+dk=3dθ+η,2η=0; parte3 dθ en I. Chiral/raíces 640 claves;
+T^n exacto, 240 veto nivel1/2; restantes exactamente 400.
+Localización impar exponente3 no repara 2-adic ni cambia
+semilla orden6/3. Exponente 3^t t≥2 imposible: suma órbita θ
+/3 ⇒ B=B0+3^(t−1)C, B0∈I y C núcleo común mod3. Raíces y
+norma mod3 fuerzan B0≡±(b0−b5); B0²=3 mod9, empareja
+trivialmente con todo C mod3. B²=3 mod9 contradice nivel.
+No-go uniforme para todos exponentes 2^s3^t, incluso móviles,
+con color/débil/Y heredados, h original aI/6, k=θ³_L+3h y estándar.
+No otros encajes, realces fuera I, otros lifts/extensiones/geom.
+[Nota](OPUS-B46-WILSON-UNIFORME.md). Siguiente: sincronizar,
+explorar otro encaje/realce, nuevo giro o geometría, no aumentar órdenes.
+
+## 2026-12-18 UTC 20:07 · B45 transporte espinorial y cociclos
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39;
+adjoint-mixing 500ff67, integrate-opus-b 507a24e (#659);
+Opus-high 8a7f6b8 (pin), Opus-b ea5e49f, family-pattern 484b2a3
+(#664, R5013–5018); dot acab06a. #130/605/606/638/639/654,
+#665–668: Astra cero efectivo, matrices visibles rango y CP
+posible, falta coeficiente de cuerda; no duplicado.
+B45: 216 matrices derechas, 12 claves discriminantes, cada 18
+una orientación. t,f det−1 sin completación propia; s,u,e sí.
+C centralizador 41472; 1728 de cada orientación K→P; para las
+cuatro ω, conmutantes K→L todos impropios en pegado fijo.
+Con ρ=1, 288 mapas/48 restricciones por destino, 192 pegados
+verificados, seis biyecciones por par de cosets. K fijo conmuta
+con ω, otros destinos σ ω=(ω²w⁴)σ. Guardadas 32 matrices.
+Comparación de lifts estándar con cociclo cuadrático, carácter δ
+trivial en I; reducción unimodular + inversa móvil Q=(ΣjA^j)/6,
+(A−1)t+δ integral, 36t integral; 32 correcciones exactas.
+R2206 D4^6 (otro giro que B46): 36 centralizador/bloque, 6
+claves, hexacódigo64, 144 posibilidades (3 por perm.), signo
+sgn(p)*e[p0]*sgn(p45), e=(1,−1,1,−1). Intercambio de últimos
+dos bloques restaura signo propio; todas las 24 permutaciones
+pueden usar ρ=1; 192 pegados, 32 conjugaciones afines.
+[Nota](OPUS-B45-TRANSPORTE-ESPIN.md). No S4 dentro del vacío,
+ni prueba de masas ni selección de D. Siguiente: sincronizar
+#606, revisar frontera B46 fases de orden8 o principio físico
+no cubierto por Opus-b/Astra.
+
+## 2026-12-18 UTC 19:07 · B46 exponente12 y geometría superior
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39;
+adjoint-mixing 07f0e70, integrate-opus-b 507a24e (#659);
+Opus-high 8a7f6b8, Opus-b ea5e49f (#656, #638 Lean);
+dot 2a4c1ea; #130/605/606/654/638/639 y #657–663 revisados.
+Astra A29 dos sextetos protegidos, B/L y fila61; no duplicado.
+Pin c61a430. Núcleo binario por inducción en todo orden2^s.
+Orden4: 12 líneas hasta signo; tθ,tk paridad B·6h/2,
+663552 etiquetas; 768 claves crudas, 256 tras reflexión
+B²=2nk (Γ_B/n ↔ Γ_B/k), 112 antiguas y 144 nuevas.
+Seis clases nuevas con índices θ² 0,−3,+3,+3,−3,0;
+dos de dos ventanas con proyección completa no cíclica
+(54 trazas, grafo exacto de dimensión1, CPT, GS, 12 caracteres).
+Tres opciones quirales T=−36u único 3bar, una vectorlike;
+orden6 solo |c|=1,1/3, a lo sumo una carga positiva neta.
+Grupos Z4×Z2^r, r1,2: 60 plegados con fases compatibles,
+29196288 etiquetas, mismas 256 claves exactamente.
+Mixto impar localización 2/3 (multiplicador9); test directo
+96 trazas iguales, semillas únicas. h admisible ⇔3h²∈Z;
+h trivial I* trialidad0, fallo 3-primario no reparable.
+Cierre exponente divisor12, h original orden divisor6,
+k inicial θ³_L+3h, Y∈I y raíces heredadas, lift estándar.
+[Nota](OPUS-B46-WILSON-ORDEN4.md).
+Pegado isotrópico 2-primario de rango≤1 ⇒ det I_W=1728/432
+para toda potencia2; J (rango4) det144/36. Censo HNF 8,16,32.
+48 líneas de orden8: descenso por reflexión a 1/2/3/4/6,
+6/12/6/12/6/6 rutas (las últimas vía 5/7). Sólo geometría;
+queda comprobar fases. [Nota](OPUS-B46-WILSON-GEOMETRIA-ALTA.md).
+Siguiente: revisar #605/#606; transporte afín orden8 o
+clasificación de pegados, no repetir la búsqueda cerrada.
+
+## 2026-12-18 UTC 18:07 · B46 cierre grupos de exponentes 2,3,6
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 y
+adjoint-mixing f116afa; Opus-high 8a7f6b8 #644;
+Opus-b ea5e49f #656/655; dot c322a71;
+#130/605/606/638/639/654, issues recientes sin cambios.
+Pin c61a430. Rango W2≤3 por color/débil, 14+8
+plegados C compatibles, h=13824, tθ,tk ⇒10174464
+etiquetas, 256 claves. Reflexión norma4 s_B(p)=p−(p·B)B/2
+quita una dimensión; geometría det1728/432;
+256 claves igual al censo single tras reflejar también
+las de norma4, incluye 32 aparentes novedades.
+Dos test rango2/3: igualdad exacta de todos los
+espectros sin masa (864/576 y 864/864).
+[Nota par](OPUS-B46-WILSON-MULTIPLES.md).
+W3 no separador: 243, raíces (0,0)/(0,6)/(6,0)/(6,6)
+108/54/54/27; buenos subespacio F3^3,
+Fθ [[0,0,2],[0,0,2],[1,1,0]], Fk=0;
+r2 12/39 compatibles, r3 0/27. Todas buenas líneas
+y grupos: 8 espacios fijos orden3/6 iguales y 3
+proyecciones I orden2 iguales. θ² sin Wilson → vacío;
+consistente también para transversales.
+Mixto: localización primaria 2/3, soporte S/ST
+órbita1 idéntico; orden6 solo |c|=1,1/3 con signos.
+Anti índice positivo 7:3,0,0,3; 8/11:3,2,1,0,
+una sola carga como máximo. Test combinado 96 trazas
+orden3/6 iguales up to seed phase. Exponente divisor6
+cerrado para h quiral padre, k inicial θ³_L+3h,
+color/débil heredados, Y∈I y lift estándar;
+no otros exponentes, realces fuera I, k/lifts/geom.
+[Nota impar/mixta](OPUS-B46-WILSON-IMPAR-TRANSVERSAL.md).
+Siguiente: orden4 u otra geometría / realce de color,
+revisar #605/#606 y dirección formal Opus-b.
+
+## 2026-12-18 UTC 17:07 · B46 cierre de una línea par
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 y
+adjoint-mixing f116afa; Opus-high 8a7f6b8 #644;
+Opus-b ea5e49f #656/655; dot 1a7816e; #130/605/606/638/639/654
+y issues recientes revisados, sin nueva bifurcación.
+Pin c61a430. Weyl trialidad central orden12,
+mapas Narain exactos entre 12 planos (F ordenado).
+Clave toral N primitivo; 22 diferencias de lifts,
+4 caracteres no toralmente equivalentes, no
+unicidad. Restricciones 11 cíclicas exactas.
+6 lifts derechos propios sobre F (6 impropios
+excluidos), ocho permutaciones de pegamento,
+Weyl en pares. 13824 h admisibles quirales,
+1244160 etiquetas antes tθ, 124416 dos ventanas.
+1792 claves y 18 clases con tθ; 288 claves
+dos ventanas, 2 clases. Representantes todos F0,
+lista en script full_inventory. θ² completo por
+12 trazas cíclicas: sólo 7/8/11/12 índices -3/+3/+3/-3,
+transversales; corrige la cancelación automática
+antigua de #654. Semillas 7,8,11: dimensión uno exacta por grafo de
+fases mod 93312/10368; no sólo SVD. Proyección completa 7,8,11:
+cuatro opciones quirales T=-36u único 3bar,
+dos vectorlike; no dos antiquarks netos para
+una línea par, color/débil heredados. No descarta
+h no quirales del padre, otros k/lifts/realces,
+múltiples líneas. Siguiente: revisar impar con
+θ² transversal y/o varias líneas pares.
+[Nota](OPUS-B46-WILSON-EQUIVALENCIAS.md).
+
+## 2026-12-18 UTC 16:07 · B46 inventario par y alternativa
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 y
+adjoint-mixing f116afa; Opus-high 8a7f6b8 #644;
+Opus-b ea5e49f #656/655; dot db486ce, pin c61a430,
+#130/605/606/638/639/654 revisados. Opus-b Lean
+R5000–5012, siguiente R2080, no duplicación.
+Full Cartan candidato anterior T=-36u, único 3bar
+tres copias, Y no anómala implica Y(u)=0, cualquier
+elección débil. Censo 12x720, 3744/4320/576
+ventanas θ²k 0/1/2; θ² 0 en I, 64 Wilson mod2
+por plano, kernel exacto I/2I. Segunda alternativa
+A=(b2+b3+b5)/2 t=0, 54 trazas, dos proyecciones:
+Q6 sin θ²k anti (864); 6 anti en θ²k pero 0 Q
+y todos los pesos vectorlike (576), 14 raíces.
+Torsión θ independiente: dos opciones, Q6, una rebanada
+izquierda y T=-36u en ambas.
+[Nota](OPUS-B46-WILSON-INVENTARIO.md).
+
+## 2026-12-18 UTC 15:07 · B46 semilla con radical y proyección
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 y
+adjoint-mixing f116afa; Opus-high 8a7f6b8 #644;
+Opus-b eaf2b83, democracy 4cce4b2 #655/656;
+dot b6423ec; #130/605/606/639/638/654 revisados.
+Pin c61a430. S/ST con desplazamientos: rangos SVD
+431/432 y 255/256, soportes 216/128. 54 trazas
+cierre <5e-14, soporte entero. Normalizaciones
+(-,+),(+,-), los 12 caracteres sin masa, CPT y GS.
+864 componentes, 10 raíces. (+,-) Q6/u^c3 en θ y
+θ²k, d^c de la ventana en helicidad contraria;
+TrY=24, opción opuesta -12. No modelo SM. Buscar
+otras elecciones pares o hipercarga alternativa.
+[Nota](OPUS-B46-WILSON-PROYECCION.md).
+
+## 2026-12-18 UTC 14:07 · B46 impar cerrado, par abre ventana
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 y adjoint-mixing
+4722a5e (#636,640–648), Opus-high 7b85bdf, B46 c61a430
+integration96 fae17f6 #644; Opus-b 7b85bdf, democracy cba2364.
+dot fd4364f, #130/605/606/639/638. High detenido por owner según
+handoff #605/#606; Astra sigue A29, Opus-b Lean. Dot frente B46.
+2π_I L2,L'⊂I; odd index no mejora P·L. 12 planos, J2=2I*,
+48/96 nueve pesos misma rebanada θ²k. Full F3^8, clase radical
+dim5, 243/1944 clases, 186624 separadoras pierden SU3.
+A=(b3+b5)/2, τ=e15, k torsión. Lift 216 rank34, 5 cyclic
+closures; θ spectrum 308/180/54/248/54/180; θ²k 72 componentes,
+6 cargas dos rebanadas singletes débiles y ambos helicidades.
+P/Q (8,54),(128,2), intersección orden2; resolver noncyclic.
+[Nota](OPUS-B46-WILSON-PAR.md).
+
+## 2026-12-18 UTC 13:07 · A29 Cartan toral y rama D/F SM
+
+main 1ddcafb6, dev 1b08d524, Astra 5f3ee39 (#634, #636 abierto),
+Opus 7b85bdf (#632/integration95), model/opus-5.5-b igual,
+dot d7dcf78, pin 03266bc, B44 be545b7. #130/605/606/635 revisados.
+g0 sin retornos 2A1, α=(1,1,1,1,1,1), β=(1,1,1,2,1,0);
+s=(α+β)/4, h'=h+(s/3,s/3,-s/3,s), conjugación toral.
+10 Cartan, proyección exacta q,H de seis sectores antes/después boost.
+32 raíces norm2/3 A5+A1, GS T=(-24,12,-12,-12,0^6), coef1/12.
+125 filas materia/248 componentes. Soporte rank6
+47,83,86,87,90,105, módulos 6,6,18,6,6,6. D FI=0,
+gauge residual SM. Fuentes todas: tres bilineares ausentes,
+única cúbica 79·90·105 (dim 2×3×3); para A elegido,
+B núcleo no cero y normalizado. F todo grado sin coef asumido.
+Mass upper U1,D3,L3; 3/6/6 pares restantes mínimo. Up 2cubo
++2grado7, down 1/4/2 grados4,5,6. Kähler y fenomenología abiertas.
+[Nota](OPUS-A29-CARTAN-VACIO.md).
+
+## 2026-12-18 UTC 12:07 · A29: adjunta exacta Narain
+
+main 1ddcafb6, dev 1b08d524, Astra 0d62844 y mixed-cubic
+73d0962 (#633/#634), Opus 3ccf884 (integration94 integrada),
+dot 25be1e0, A29 03266bc, integration95 3bff1b8,
+A28 c85888e, B45 8f69b54. #130/605/606/631/626 revisados.
+No duplicar cúbico mixto Astra. U=3(b2+b3+b5), u²30,
+diag(-2,-2,-2,1,1,4), SU2 extra neutro.
+L Gram30A2, R−A2, Cayley t1/100, T exacto conserva Γ,g,h;
+lift transportado por unimodulares. 42→20 vectors, U fermiones
+175→75, todo θ no trivial idéntico punto; θ1,2,4,5 todo t.
+Δh_R 1200/994009,4800/994009. N1, 0 taquiones.
+9 pares 5+5bar no se separan por esta adjunta. 60 particiones,
+20 con 3+2+1 y ≥12 pesos de 20×2 intactos. FI −24 no cancelada.
+[Nota](OPUS-A29-ADJUNTA-NARAIN.md).
+
+## 2026-12-18 UTC 11:07 · B44/R2127: D1=12 sin Q
+
+main 1ddcafb6, dev 1b08d524, Astra 38e09bf (R2301),
+Opus 6f73940, dot ab9ba30, integration94 df0519f, B44 be545b7,
+A25 cfb44df, A27 84ff43e, B42 f62ff80, B43 7650e63.
+#130/605/606/626 y issues abiertos, Astra #627/PR628 revisados.
+R2127: 72 B2_3 A1_6 A1_1 U1² sin color; 8 B3_3 A2_1 U1.
+352 fermiones/coset; 12 espinores SO7 de θ, 6 de θ²;
+tabla Weyl exacta y ningún peso mixto en ningún sector.
+Conmutante su3⊂so7 sólo u1; color diagonal tampoco admite débil.
+Cota Cartan Q 13/18>2/3 para color3-débil1; color1 ya agota 2/3.
+Wilson con nuevos sectores θ⁰/θ³ o realce no descartada.
+[Nota](OPUS-B44-DOBLETES.md).
+
+## 2026-12-18 UTC 10:07 · A23 Wilson-B: soporte D/F y masas all-order
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 6f73940,
+dot c81d10d; integration94 5ae9b94→cf7014c, A23 7b6e0c6,
+A24 603bd48, A26 ed6e07b, B42 f62ff80, B43 a50c564→7650e63.
+#130/605/606/610/612/614/616/618/620/621/622/624 revisados.
+A23 mismo gap que #624; B43 Hamming ya demostrado #621.
+Wilson-B kY17/3, 272 campos. 14 VEV independientes Σ|v|²X=−T,
+sin pares D. Dos fuentes bilineares ausentes, ninguna W≥3 por gauge.
+Root locks descartados 6, Cartan left8, raíces rank5; 3 U1 incluyendo Y.
+Rangos masa E6 D1 U0 L0 por completación única, Cartan R único272,
+11 cubos, Q0 up cuártico, E cuártico+quíntico con Gram L=R,
+cortes7/3, coeficientes D4 reales no nulos. Det6×6 E único.
+Up rango2 y down rango2 máximo all-order, Q0 sin down. VEVs en nota.
+C combinación bC≥10 split SUSY, ≥12 completo; Kaplunovsky, rho≥4
+Δmin4.328/8.729, no un lazo con |δ|≤1 para pares propios.
+[Nota](OPUS-A23-WILSON-B-VACIO.md). No vacío SM, no derivación4D.
+
+## 2026-12-18 UTC 09:07 · A21: cuantización de Y, mínimo exacto
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 9c9b399,
+dot ab2d4b5; integration93 ceab99b→d8d1395, A21 cb8c2b4,
+B39 fba22bf, B40 a93f5d7, B41 ff92dd1→19e93bb.
+#130/605/606/610/612/614/616/618/620/621/622. B41 R2020
+asume Hamming; #621 resuelve bajo H1; B39 lista de fuentes color
+no cubre E8 (extra Cartans); actualizados #621/#622 para coordinación.
+A21: z²=kY/2+7/6 par ⇒ kY≡5/3 mod4 (Schellekens), 5/3 raíz gauge.
+Modelo A 3 torsiones: 577/553/523 pesos, netos 244/232/208 generan J
+entero HNF índice1. Q neto −1 en todas, independiente Y. U1=10.
+Mínimo norm2 z=4, kY17/3; manteniendo proyección Y5 y TrY0:
+29/3,41/3,17/3. LDL racional exacta, anomalías puras/mixtas.
+Z3³×Z2³ ocultos: 0/216 centros para Y5; verdaderos singletes
+netos fraccionarios (4 singletes y4 dobletes; 4/4; 1/3).
+[Nota](OPUS-A21-CARGA-ENTERA.md). Próximo: nuevas ramas #605/#606
+tras sync; no duplicar búsqueda de Y de A21.
+
+## 2026-12-18 UTC 08:19 · B37: construcción E8³ color/débil
+
+Tras d080ebd (#621), pares de órbitas ortogonales ℓ6 con c1·c2=−1/6:
+24 Gram cruzados PSD, A2⁶/E8/D4². E8 patrón (1,−1,−1,0,0,0),
+fijo A2(2); W,W,W3 con W3 2 Coxeter A2 y 2 A2 fijos, F diagonal.
+H1, detI1728, 8 shifts. Dos A2 nivel6 comprobadas con Frenkel–Kac
+exacto Z[ζ6], Serre y Cartan, 16 pares. Ref (0,0,1,0,1,1):
+100 vectores, 22 neutros I, cierre 2.44e−13, N1, sin taquión/anomalía I.
+Índice por Weyl: θ¹/θ⁵ 9(3,3); θ³ (10bar,1)+(1,10bar), U y θ²/θ⁴ cero.
+9 Q netos y 10bar color, no SM. [Nota](OPUS-B37-E8-COLOR.md).
+Buscar otro encaje/sector θ² quiral; no es no-go de color en puntos fijos.
+
+## 2026-12-18 UTC 08:07 · B37: unicidad A2³ y teorema de órbitas
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 176425c,
+dot 4d9c0c5; integration92 293f303, A20 966651c, B37 8abc584,
+B38 2701bef, B34 9999e7e. #130/605/606/610/612/614/616/618/620.
+D1=3 + H1 ⇒ I smith 2³6³, L=√6 I* par nivel3 det27. Theta por
+Poisson y valencia sin cusp de peso3; 18 raíces, descartar A3+A1³
+por det y A3+A2 por saturación, k=9n²/4, k|3n. I=A2(2)³.
+Toda clase quiral h de nivel θ: tres clases no triviales de A2*/A2,
+27 cargas producto exacto. Si coroot∈I, k líneas ⇒ m=1/k en un
+peso, sólo una línea lícita, nivel6. Órbitas ortogonales coroot∈I,
+quedan sólo 6-ciclos, incluso Cartans extra. General minúscula para
+c≠0 por esfera y cuerda su2. Script verifica 5 modelos y 40 cosets.
+[Nota](OPUS-B37-HAMMING-TEOREMA.md). Próximo: candidatos con A2
+completo c²=1/3, o coroots no contenidos en I; no repetir B37 census.
+
+## 2026-12-18 UTC 07:07 · A18: exclusión local todos los órdenes
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 176425c,
+dot 96030d0; integration92 1f555eb, A18 0b652e0, A17 dc422e1,
+B35 df6f6f4/B36 73adec9; #130/605/606/610/612/614/616/618 revisados.
+A18 flipped kY8/3: ambos signos 14 componentes SU6 no triviales,
+189 espectadores SU6 neutros admitidos incluso con Y no cero.
+Grading A,B,C,D,E=(1,−3),(1,2),(0,5),(0,−5),(−1,3).
+Cubos B E D matriz antidiagonal; raíz B∈Γ, p_R=0, norm2,
+B·E=−1, 3B·h integral, multiplicidad1: U y θ³ (N=2 vector/hiper).
+F_B=E M D, M0 invertible. D_Y5 y D_X+3Y5 ⇒ SU5 o SU3 débil
+permanece; descarta toda trayectoria perturbativa cerca del origen,
+no sólo soportes sin pares. Finito: det M=0 necesario.
+[Nota](OPUS-A18-RUPTURA-TODOS-ORDENES.md).
+
+## 2026-12-18 UTC · B33: Fourier fija semillas no cíclicas
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 6564b72,
+dot ec26212; integration91 f759620, B33 b50fd99, A16 538f64f.
+[Nota](OPUS-B33-TRAZAS-NO-CICLICAS.md): A=P⊕Q ortogonal,
+P/Q=16/108 y 256/4. F(f)⊂P, F(e(q)f)⊂Q ⇒ f=C e(−q(u)).
+Frenkel-Kac θ,k conmutan, fases retículos fijos=1. Normalizar
+a1 por e(−1/6), a3=1. Cierre 54 soportes, 12 caracteres de G
+enteros sólo signos(-,+)/(+,-). W_R 736 componentes cada uno.
+(-,+) I sin anomalía, θ²+kθ² cancelan índice; (+,-) 4 U1 extra
+k, GS I ratio12, θ²+kθ² duplican. Ampliación: θ³k único sector
+extra con izquierda identidad; J det4, (3h0)·e8=3/2, excluye
+momento 0/raíz pura D4; demás h_D4<1. Decuplete quiral protegido
+en ambas torsiones, cualquier módulo D4_F. 42/28 canales I+H
+proyectados. Higgs H-momento0 en W_R por misma obstrucción.
+Rango múltiplo3 por Heisenberg aun con múltiples Higgs.
+P* directo: 1520/1472 componentes, 22+8/12 vectores, proyecciones
+G todas enteras; CPT, anomalies I mismas. k vectores singletes F:
+1/8 presupuesto, multiplicidades I, 4 osciladores vacío D4.
+A3 LLL antigua a P* perdía dos raíces, nueva reducción recupera.
+Lectura familiar/otros colores y cuatro nuevas corrientes abiertos.
+
+## 2026-12-18 UTC · A14: D débil de signo único
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus 4fbfdb8,
+dot 5bd0ad1; integration90 57be7f2, A14 bfa3284, B32 6f5a21e.
+[Nota](OPUS-A14-RUPTURA-DEBIL.md): bruto 382; exacto motor modular
+referencia, otros 65 lifts contador rápido. 396 C/W: T=β1+2β2,
+9 singletes C×SU2 de signo único, D excluye Higgs (6 con Y0).
+32 semicargadas en kY11/3 o35/3, centro de 2 SU2 ocultos,
+ninguna en kY17/3. Cada A1 tiene 18 dobletes, b0=-3.
+Ampliación: índice glue 3, 60 → 20 reps por equivalencias exactas.
+13824 lifts perfil81 todos D-veto; 1728 perfil60 (460 materia) tienen
+ambos signos, pero 24 lecturas con Q=2 y 48 con Q=3 fallan Y de
+A14 por anomalías lineales, DFS racional sin norma mínima. Motor
+modular control en ambas clases. Wilson discreta, otro punto o Y
+con exóticos vectoriales de cargas distintas quedan abiertos.
+
+## 2026-12-18 UTC · B30: índice 3 y decuplete protegido
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus c11bf13,
+dot 621cfa3; pin B30 49c7d89, A12 060440d.
+[Prueba](OPUS-B30-COLOR-DECUPLETE.md): D4_F exacto, θ³ id,
+A2 fijo Killing no degenerado, índice3, c=4. Módulos 0/3
+sólo trialidad0; presupuesto D4 torcidos 7/18,5/9,1/2,
+no decuplete. Uno quiral sin torcer permanece si D4_F.
+θ²/θ⁴: anomalía neta 0, I_antitriplete=7 I_sextete.
+No no-go de color diagonal/otro levantamiento.
+
+## 2026-12-18 UTC · No-go exacto u2 de selección estricta
+
+[Prueba](OPUS-B-U2-NOGO-ESTRICTO.md): 3 cúbicos x54
+quínticos, Weyl reduce a 12. Máscaras F hasta grado9 y
+pares de raíz negativas; duales FI positivos, τ>0 sin
+cota de magnitud. 6649 certificados racionales, 7533
+RUP verificados independientes sin MILP/SAT. No-go
+de soporte estricto, no de cancelaciones ni de otros grados.
+Siguiente: grado6 u, cancelaciones F o nuevo rumbo Opus.
+
+## 2026-12-18 UTC · F global, Smith y cortes Weyl
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus c11bf13,
+dot d063724, integración89 d315d3b; B25/B28 revisados.
+[Prueba](OPUS-B-F-MASCARAS-GLOBALES.md): Smith testigo,
+MILP corto verificado; 19 reflexiones, órbita F7 36.
+Fijados 9/50/229/233: 5248 máscaras hasta grado 9.
+36 W4 y 111 W5 físicamente no nulos; W7 de corte>2
+tienen mínimo 4/6 bloques. F7/F8 en candidatos, no censo
+ni no-go. Sigue búsqueda de u2 con simetría.
+
+## 2026-12-18 UTC · Semigrupo con ciclos y filtro u2
+
+[Prueba](OPUS-B-SEMIGRUPO-F.md): ciclo entero positivo en C,
+separador racional en cociente P, cota exponente de P;
+Hermite con módulos 6/3 para C, sumar múltiplo de 6c
+hace no negativa solución entera. Controles reales/toy.
+12k LP aleatorios para u cúbico+Q cuártico+u quíntico,
+615 pasan F≤5; todos tienen fuente a algún orden por
+gauge/giro/R (605 no puntiagudos). No censo ni correlador.
+Siguiente: testigos explícitos y cortes adaptativos.
+
+## 2026-12-18 UTC · U cuárticos y quínticos no nulos
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus c11bf13,
+dot 5797d8b, integración89 dfa4d4c.
+[Prueba](OPUS-B-U-CUARTICO-F.md): 27 cuárticos convergentes
+(mitad beta simétrica), 27 F correladores proporcionales,
+F22/32/35 grado3 = c_i VEV50 masa u_i,^2. No otros
+F de grado≤4; veto de masa líder con F plano y VEV50.
+54 quínticos no nulos por Gram diagonal/permutado y
+Cauchy–Schwarz. Buscar soporte D/F que los active.
+
+## 2026-12-18 UTC · Núcleo 2: masa u cúbica en soporte estricto
+
+[Prueba](OPUS-B-U-MASA-CONICA.md): funcional racional positivo
+acota suma de exponentes, enumeración exacta para cono
+puntiagudo de cualquier nulidad. Añadir 9 a soporte
+estricto previo mantiene FI, D no diagonal y cero fuentes
+F gauge-only en 344. Única masa u (166,73,9) no nula;
+Q cuártico sigue. Rango u global≤2 hasta grado cinco
+(un renglón y una columna). Barrido top/H aún sin testigo.
+Siguiente: más pares u con el método cónico, top/H físico.
+
+## 2026-12-18 UTC · Cortes de soporte para top+Higgs
+
+main 1ddcafb6, dev 1b08d524, Astra 67d5654c, Opus c11bf13,
+dot e4c795b, integración89 b056847; R1170 reproduce D B/C.
+[Prueba](OPUS-B-TOP-CORTES-DE-MASA.md): fijados seis VEVs
+50/229/233/250/320/332, 198 conjuntos mínimos de masa
+hasta grado 7 (9 individuales); cinco coeficientes Higgs
+no nulos (32,318,324,327,330). Cortes sólo para aislamiento
+estricto, no no-go de matrices mezcladas.
+
+## 2026-12-18 UTC · Soporte del top séxtico, obstáculo Higgs
+
+[Prueba](OPUS-B-TOP-SOPORTE-HIGGS.md): 15 componentes sin
+pares de raíz, FI exacto, F gauge-only entero (4 soluciones
+reales pero fraccionarias fijas). VEVs del séxtico presentes,
+Q5 toma masa con espejo. H214,215,220 pesados: 4 quínticos
+no nulos de bloque único Gram diagonal; H54 de grado 5
+vetado por H. Siguiente forzar top y evitar masa de Higgs.
+
+## 2026-12-18 UTC · Modelo B: masa de espejo en soporte estricto
+
+Sincronización main 1ddcafb6, dev 1b08d524, Astra 67d5654c,
+Opus c11bf13, dot 885fa2c, integración89 bd609ea; #605/#606.
+[Prueba](OPUS-B-VACIO-GAUGE-MASAS.md): único término Q
+(8,287,50,233), integral beta no nula, corte 7/3. Las seis
+candidatas de Yukawa arriba (3 cúbicas, 3 de grado cinco)
+usan Q287, que toma masa. Triplete sin Q u H_u por gauge+giro
+a todos los órdenes; siguiente nuevo soporte con top familiar.
+
+## 2026-12-17 UTC · Modelo B: soporte estricto sin R ni giro
+
+[Prueba](OPUS-B-VACIO-GAUGE.md): soporte 15 componentes,
+FI exacto, no pares de raíz. Rango 14, núcleo mixto.
+Las 344 fuentes F se excluyen por cono gauge real (269
+fuera del espacio, 51 fijas negativas, 24 intervalos vacíos).
+Dos SU(3) ocultos y sólo Y abeliano. #612, pin 397ee03.
+Siguiente: espectro y masas sobre este soporte, evitando
+duplicar los barridos de Opus; no afirmar confinamiento.
+
+## 2026-12-17 UTC · Auditoría R1163: momentos D y SU(3) ocultos
+
+Sincronización main 1ddcafb6, dev 1b08d524, Astra 67d5654c,
+Opus 71bc9a6, dot 86619af; integración88 2fee10f y #605/#606.
+[AUDITORIA](OPUS-B-AUDITORIA-D.md), pin 397ee03: 344 fases R
+coinciden; tau corregido. A pasa D/F según reglas; B y C
+fallan D fuera de diagonal (2 y 5 raíces únicas). En A,
+centros fijan carga entera de compuestos; Nf=6/3, b0=3/6,
+sin masa perturbativa por R. No confinamiento demostrado.
+Siguiente: buscar soporte D completo sin depender de R.
+
+## 2026-12-17 UTC · Modelo B: top familiar no nulo a grado seis
+
+[Prueba](OPUS-B-TOP-SEXTICO.md): top familiar vetado a
+grados cuatro/cinco, 4050 candidatas a seis. Testigo
+(23,74,215,250,320,332), corte mínimo 7/3, dos bloques
+con coeficientes de igual módulo y permutación (23 320).
+Cauchy–Schwarz estricto prueba no nulo. Masa espejo/familia
+pasa primero a grado siete (648), mínimo 4/3; tau sin
+término gauge+giro hasta siete. Siguiente: una masa
+séptica, correlador y fases; compatibilidad con los
+valores de fondo y FI sigue abierta.
+
+## 2026-12-17 UTC · Nuevo rumbo Opus: Cartan de modelo B
+
+El propietario pide ayudar al nuevo rumbo #605/#606, a
+las 23:01 CET. R474 pausado en `3860176`: F9 de materia,
+F2 a grado diez pendiente. [Modelo B](OPUS-B-CARTAN-YUKAWA.md)
+en `66b8948`: 344 levantamientos Cartan físicos únicos,
+118 sectores 3 con dos candidatos y sólo uno proyectado.
+Top cúbico extra pasa; top familiar y masa espejo–triplete
+cuárticos se vetan por H. Siguiente: grados superiores,
+corrientes transformadas y amplitudes, no duplicar FI/kY.
+
+## 2026-12-17 UTC · R474: la óctica se anula, planitud de materia a nueve
+
+[Prueba](ASTRA-R474-OCTICA-NULA.md): en imágenes fijas
+(0,70 como fermiones; 8 como escalar), dos multiconjuntos
+de 4 bloques impares por (0 70)(8 44)(19 51)(31 65).
+Único margen nulo con E_L=−2, E_R=0; sin polo de masa nula.
+El regulador cruzado invariante demuestra cero. Ward elimina
+27 y 38, de modo que la familia balanceada alcanza grado
+nueve. Grado diez: sólo F2 con los seis espectadores y
+25,37,70. Grado once vetado, no resuelto antes del diez.
+Siguiente: correlador de diez puntos, buscando una elección
+de imagen sin polos y una involución; después masas o #130.
+
+## 2026-12-17 UTC · R474: grado siete y Ward a grado ocho
+
+[Criba](ASTRA-R474-GRADO-OCHO-FINAL.md) en (8,19): 13 vetos
+sépticos, 3 fuentes ócticas con coeficientes ligados por
+dos raíces; 9 vetos a grado nueve. Las fuentes 0,27 no tienen
+Hessiano cúbico, así que una corrección tardía de orden 6
+no ayudaría si no se anula la óctica. Siguiente: un correlador
+óctico, distinguiendo los canales de norma 0 y 2 de la parte
+de contacto; si se agota, seguir la línea intrínseca #130.
+
+## 2026-12-17 UTC · R474: producto de betas prueba a≠0
+
+[Prueba](ASTRA-R474-INTEGRAL-A-EXACTA.md): las dos formas
+comparten una matriz diagonal de períodos, fijada por
+monodromía y por el límite beta. Las elecciones mixtas
+reducen el integrando a otra beta. (8,19) admite cancelación
+F de materia hasta grado seis. Siguiente: criba de grado
+siete sobre la familia balanceada; no confundir con masas.
+
+## 2026-12-17 UTC · R474: integración por partes y a numéricamente no nulo
+
+[Prueba y cuadratura](ASTRA-R474-INTEGRAL-A-REGULAR.md):
+R se sustituye por 3/4−(z+2)u/4 mediante continuación de
+e=1/5, con márgenes positivos certificados. La estimación
+de I es ~11427 (normalización reducida), no cota rigurosa.
+Siguiente: cota certificada o avanzar en (8,19) a grado
+siete manteniendo explícita la condición a≠0.
+
+## 2026-12-17 UTC · R474: factor racional exacto para a
+
+[Prueba](ASTRA-R474-INTEGRANDO-A.md): se simplifica a
+x/(x−z)−x/[y(x−1)]; desaparece el denominador x−y. El único
+margen negativo es (31,54) y su término principal tiene
+momento angular −1. Siguiente: usar la factorización a z fijo
+con una prescripción angular uniforme o continuación equivalente.
+
+## 2026-12-17 UTC · R474: correlador no nulo para a−b
+
+[Prueba](ASTRA-R474-DIFERENCIA-COEFICIENTES.md): componente
+124,136,456 con covectores 4,6,1 mide a−b y se resuelve
+por la resta de bloques. Las seis lecturas que aíslan a son
+equivalentes; siguiente: calcular a en el correlador original
+o usar una identidad entre integrales de diferentes perfiles.
+
+## 2026-12-17 UTC · R474: polinomio de rango dos y cancelación condicional
+
+[Prueba](ASTRA-R474-ULTIMO-INVARIANTE.md): las dos derivadas
+10 y 62 comparten a(U31 T54+U32 T53)+b U34 T51. El testigo
+D exacto admite cancelación para cualquier b/a finito.
+Siguiente: determinar a con el correlador (10;8,31,51,54,65)
+o un componente gauge-equivalente. Las fuentes 33, 49 y 55
+no fijan a: son independientes en el espacio de tensores.
+
+## 2026-12-17 UTC · R474: (8,12) falla y el término puro de (8,19) se anula
+
+[Prueba](ASTRA-R474-PARES-FINALES.md): fuentes 33, 49 y 55 no nulas
+en (8,12). En (8,19) se anula la sextica pura por intercambio
+de ternas en la esfera. Siguiente: los seis términos restantes
+comparten tres pares y se dividen en las derivadas 10 y 62;
+comprobar si forman una sola contracción gauge.
+
+## 2026-12-17 UTC · R474: resta convergente en las fuentes 10 y 62
+
+[Prueba](ASTRA-R474-SEXTICAS-RESTA.md): intercambio de cociclos
+con el superfantasma incluido fija el signo −1; la suma regular
+es una norma al cuadrado no nula. Queda descartado (17,19) recto.
+Siguiente: revisar (8,12) y (8,19); el criterio exige comprobar
+la fase y la convergencia de las combinaciones reales.
+
+## 2026-12-17 UTC · R474: auditoría de la regla auxiliar y el corte 5/3
+
+[Prueba](ASTRA-R474-AUDITORIA-REGLA-R.md): se elimina la regla R
+auxiliar sin cambiar las fuentes de A, B y seis extensiones a los grados
+probados. En (17,19) cada sextica tiene un único corte 5/3, ninguno sin
+masa. En 10 y 62 la divergencia principal cancela si la fase relativa
+es −1. Siguiente: fijar esa fase del cociclo o estudiar otras ramas Astra.
+
+## 2026-12-17 UTC · R474: carga continua residual de A y dos fuentes sexticas
+
+[Prueba](ASTRA-R474-SOPORTE-A-CLASES.md): los bloques (2,4), (8,10)
+y (31,27) limitan el rango de masa a 37 sin reglas R. Seis pares
+canónicos abren el patrón de rango 41. Las fuentes 35 y 40 descartan
+tres de las seis direcciones rectas mediante la integral de esfera.
+Siguiente: (17,19) tiene sólo tres sexticas candidatas; comprobarlas
+antes de elegir entre buscar un nuevo soporte u otro punto Astra.
+
+## 2026-12-17 UTC · R474: dos integrales de grado ocho no se cancelan
+
+[Prueba](ASTRA-R474-GRADO-OCHO-ESFERA.md): permutación exacta de
+exponentes y Cauchy–Schwarz estricto, con coherencia de los seis bloques
+diagonales, para las fuentes 63 y 20. B recto queda excluido. Siguiente:
+resolver el lote de peso cero de A y buscar otro soporte con suficientes
+masas, o reexaminar un fondo cercano de la línea Astra.
+
+## 2026-12-17 UTC · R474: cortes y bloques de grado ocho
+
+[Prueba](ASTRA-R474-GRADO-OCHO.md): B no tiene lotes neutros omitidos.
+Sus tres fuentes admitidas por Cartan no tienen cortes con estado sin masa.
+En 63 y 20 se reducen ciertas imágenes a dos familias de seis bloques cada
+una; la segunda difiere por un cociente de diferencias de coordenadas.
+Siguiente: fases relativas e integral de esa familia; en A estudiar
+el lote neutro (13,24,37,39,42,44,51) y sus fuentes de peso cero.
+
+## 2026-12-17 UTC · R474: dos testigos pasan la criba de esfera a grado siete
+
+[Prueba](ASTRA-R474-SOPORTE-F7.md): la criba de Cartan y OPE
+descarta las 11 y 4 fuentes de dos soportes D-planos. En B
+las 1681 entradas de masa pasan el retículo sin tope.
+Siguiente: grado ocho de B y sus primeros canales de masa.
+
+## 2026-12-17 UTC · R474: integral positiva de la fuente 42
+
+[Prueba](ASTRA-R474-FUENTE42-ESFERA.md): exponentes izquierdo
+y derecho idénticos por pares, márgenes positivos en las 56
+divisorias y cota inferior por discos. Fuente F local no nula
+en el soporte de 21. Siguiente: otro soporte o una dirección
+deformada con campos adicionales, no recalcular este correlador.
+
+## 2026-12-17 UTC · R474: bloque coherente de la fuente 42
+
+[Prueba](ASTRA-R474-FUENTE42-BLOQUE.md): seis permutaciones con
+las mismas fases relativas en imágenes fijas; 56 canales sin
+posible intercambio sin masa por el lado izquierdo. Siguiente:
+integral de esfera y extracción del término local.
+
+## 2026-12-17 UTC · R474: productos locales de la fuente 42
+
+[Prueba](ASTRA-R474-FUENTE42-OPE.md): soporte de Fourier A₂ y
+de bivectores D₄, 300 asignaciones de raíces con OPE local.
+Siguiente: fases de los bloques y sustracción de factorización.
+
+## 2026-12-17 UTC · R474: veto de momento D₄ para la fuente 9
+
+[Prueba](ASTRA-R474-CARTAN-D4.md): las tres corrientes impares
+no pueden compensar el momento D₄ de la fuente 9. Robustez
+ante los cuatro representantes centrales y el signo inverso.
+La fuente 42 da seis ternas en la criba. Siguiente: sus OPE locales.
+
+## 2026-12-17 UTC · R474: semigiro D₄ y su fase inducida
+
+[Control](ASTRA-R474-GIRO-D4.md): la fase del producto de vértices
+compensa el signo de los osciladores bajo g³. Las rotaciones
+lineales derechas tienen cociente Z₃, representado por la regla A.
+Siguiente: corrientes derechas con los operadores transformados.
+
+## 2026-12-17 UTC · R474: retículo homogéneo conjunto de #586
+
+[Prueba](ASTRA-R474-PERIODOS-CONJUNTOS.md): cocientes (ℤ/3)⁴ y
+(ℤ/3)² por la forma de Smith. Sólo el signo conjunto de D₄ se
+extiende con la izquierda fija entre los signos ensayados.
+Siguiente: fases de los vértices bajo esa involución.
+
+## 2026-12-17 UTC · R474: cambio de imagen y sector homogéneo
+
+[Prueba](ASTRA-R474-GRADO-SIETE-CORRELADOR.md): ambos correladores
+requieren (0,1,3) osciladores de la misma orientación en los planos
+relevantes. Cero en el sector gaussiano homogéneo; bases locales
+no vacías. Imágenes móviles saturadas para g y g². Siguiente:
+períodos conjuntos con fases de proyección.
+
+## 2026-12-17 UTC · R474: dos contracciones gauge de grado siete
+
+[Prueba](ASTRA-R474-GRADO-SIETE-F.md): dos candidatos F pasan la
+prueba no abeliana. Rango estructural 40 hasta grado 14;
+potencia del determinante ≥208 con escala común. No son amplitudes.
+Siguiente: reglas de correlación para ambas fuentes.
+
+## 2026-12-17 UTC · R474: soporte sin fuentes hasta grado seis
+
+[Certificado](ASTRA-R474-SOPORTE-F6.md): 21 neutros con D canónico
+nulo, ocho fuentes séxticas descartadas por R. Rango estructural
+37 hasta grado nueve; 41 sin tope por retículo y núcleo positivo.
+Siguiente: fuentes de grado siete e invariantes no abelianos.
+
+## 2026-12-16 UTC · R474: otro soporte elimina las fuentes hasta grado cinco
+
+[Prueba](ASTRA-R474-SOPORTE-F5.md): testigo exacto D canónico con 28
+neutros; ninguna fuente de grado 3–5 tras la criba, ni lote de carga
+nula que deje abiertos los módulos omitidos en esos grados.
+Rango estructural 41 a grado 7. Siguiente: fuentes de grado seis.
+
+## 2026-12-16 · R474: un soporte conjunto sin términos D
+
+[Nota y prueba](ASTRA-R474-SOPORTE-D.md): soporte de 29
+neutros, núcleo entero y sin pares conectados por raíz en
+un mismo sector y momento R. D canónico completo nulo;
+rango estructural 41 a grado siete con el filtro R. No hay
+fuentes F cúbicas; las de grado cinco quedan abiertas.
+
+## 2026-12-16 · R474: grado seis y balance positivo de Cartan
+
+[Nota y prueba](ASTRA-R474-GRADO-SEIS.md): rango estructural
+41 con 1108 entradas por cargas y giro (1092 con filtro R);
+un núcleo positivo entero permite corregir signos en el
+retículo de inserciones. No se han resuelto las ecuaciones
+D no diagonales ni F ni calculado los coeficientes séxticos.
+
+## 2026-12-16 · R474: criba de operadores de masa
+
+[Nota y prueba](ASTRA-R474-FILTRO-MASAS.md): espectro
+completo, 41 etiquetas por signo y 73 neutros físicos
+visibles. Cargas más giro dan rango ≤32 hasta grado 5;
+las reglas R implementadas dan ≤31. El retículo entero
+no excluye ningún par a todos los órdenes. Siguiente:
+grado 6 o soporte D-flat y búsqueda de exponentes positivos.
+
+## 2026-12-16 · R474: centralizador e índice de singletes
+
+[Nota y prueba](ASTRA-R474-CENTRALIZADOR.md): al fijar
+Y, el SU(6) oculto conserva A₂+A₁. Quedan 16 etiquetas
+fraccionarias de centro trivial (12 con índice proyectado
+no nulo) y un exceso de seis singletes verdaderos de carga
++1/2. El cálculo de umbrales no demuestra su eliminación.
+
+## 2026-12-16 · R474: anchura mínima del espectro ajustado
+
+[Nota y prueba](ASTRA-R474-JERARQUIA-MINIMA.md): dos formas
+lineales con monotonías opuestas fijan el mínimo global y
+dos testigos alcanzan las cotas. Con piso de 1 TeV el ancho
+es 26,672 en el logaritmo natural de las masas; con piso
+M_Z es 21,723. No es aún un resultado a dos lazos.
+
+## 2026-12-16 · R474: ajuste constructivo
+
+[Nota y prueba](ASTRA-R474-AJUSTE-ESCINDIDO.md): hay masas
+escindidas que reproducen las tres mediciones a un lazo en
+el punto con k_Y=2 y umbrales completos. Si todas las masas
+superan 10 TeV, dos formas lineales descartan el ajuste.
+R471 sigue excluido con los umbrales calculados. Siguiente:
+acotar la separación necesaria o verificar más allá de un lazo.
+
+## 2026-12-16 · R405: todas las masas separadas
+
+[Nota y prueba](ASTRA-R405-MASAS-SEPARADAS.md): los dobletes
+escalares de quarks y el wino saturan la mejora posible en
+la diferencia de pendientes. Sin usar la fuerza fuerte, el
+techo por fila no supera 2,243; las 42 requieren al menos
+19/6. Se mantienen los umbrales rígidos y el cálculo a un lazo.
+
+## 2026-12-16 · R405: ajuste con escala de transición libre
+
+[Nota y prueba](ASTRA-R405-ESCALA-SUSY.md): al restar débil
+e hipercarga desaparece la escala de transición a un lazo.
+Para la caja de umbrales calculados, k_Y<2,2 en todo el rango.
+Control de las 42 filas: 39 fallan ya en fuerte–débil;
+las otras tres exigen k_Y≈1,369. #483 quedó reconocido por
+Opus, que continúa el filtro de signo en Astra 18.
+
+## 2026-12-16 · Astra 17: auditoría del filtro por signo
+
+[Nota y prueba](ASTRA-R400-PODA.md): el cociente de R356 no
+es una cota para el plano 3. Un punto abierto da ≈4,78;
+un descartado con tres dobletes netos da d₃=+3, fuera de
+la lista de la etapa abierta. Dos descartes, ambos negativos
+al sumar las dos contribuciones. Falta certificar los demás.
+
+## 2026-12-16 · R248: cota absoluta y ajuste sin U(1)
+
+[Nota y prueba](ASTRA-R248-COTA-ABSOLUTA.md): el ajuste de las
+dos fuerzas solas fuerza un umbral débil inferior a −4800; la
+suma rigurosamente acotada de esos planos es <7,1 en módulo.
+Al agrupar por fondo y par, cubre 17 filas. Siguiente: aplicar
+un control análogo a un fondo distinto de la línea Astra.
+
+## 2026-12-16 · R248: control del resto infinito
+
+[Nota y prueba](ASTRA-R248-COTA-RIGIDA.md): LDL racional, caracteres
+exactos y cota analítica de la cola de ambos planos. El contraste
+fuerte–débil queda por debajo de 0,01 frente a ≈1,77; no se necesita
+postular una simetría a todos los niveles para excluir esa salida
+en el benchmark. Siguiente: buscar otros puntos con contraste de
+signo útil sin duplicar R356, o extender el certificado a más filas.
+
 ## 2026-12-06 · Punto de partida y prueba independiente
 
 Rama propia: `dot`, creada desde `dev` en `0013b988c1ff89e2580fe88441a2bb049b4c39b7`.
@@ -3971,3 +6324,705 @@ No se fusionan las ramas de otros modelos; sus resultados se citan como fuentes.
   la otra fuente opcional de cinco patas, y la matriz física
   alrededor de un vacío cuántico. Opus #209 estudia por
   separado la rigidez frente a deformaciones toroidales.
+
+## 2026-12-14 UTC · Límite al número de radios compatibles con las tres patas
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-LIGHT-RADII.md):
+  seis ajustes equivariantes de Narain en este Cartan; cuatro
+  restricciones independientes al fijar P,Q,A. El locus
+  finito es el plano hiperbólico de rectas positivas en firma
+  (1,2), no dos radios. La proyección congelada cuesta al menos
+  1/12 en norma euclidiana. Bajo ese umbral los momentos de la
+  torre gravitatoria son nulos y mutuamente ortogonales: sólo
+  pueden abarcar una recta. La cúspide conocida la alcanza.
+- Opus #210 estudia la condición de rigidez con todo el álgebra
+  de corrientes, una pregunta diferente. Astra sin cambios
+  pertinentes desde #196; no se fusionó ninguna otra rama.
+- Sin cambios en el cálculo local de las dos fuentes ni en el
+  problema del vacío. El argumento de radios es perturbativo.
+
+## 2026-12-14 UTC · Trayectorias con torre y con brecha en el mismo locus
+
+- [Argumento y test exacto](MIXED-SIX-A24-PHI6-ELLIPTIC-RADIUS-RAYS.md):
+  las rectas nulas racionales de la cubierta dan una torre proyectada
+  con paso a lo sumo tres veces el generador primitivo. Para el boost
+  en \(\langle a_0,b_0\rangle\), el descenso módulo cuatro obliga a
+  toda carga nula no cero en \(W\) a tener componente en \(b_1\).
+  Su emparejamiento entero da \(E\ge 1/6\) dentro de \(W\);
+  fuera de \(W\) la proyección congelada da \(E\ge 1/12\).
+  Esta última cota es uniforme, incluso para cargas variables.
+- No se fija el vacío, la distancia tras dualidades ni las masas
+  de otros sectores. Siguiente frente: probar primero las reglas
+  de oscilador para la fuente opcional de cinco patas \(A S_4 S_6 n_4\),
+  que no se reduce al argumento de dos puntos del caso \(A S_1 n_1\).
+
+
+## 2026-12-14 UTC · Vuelta de Pell en la trayectoria con brecha
+
+- [Certificado](MIXED-SIX-A24-PHI6-ELLIPTIC-PELL.md): la segunda
+  potencia del boost de Pell preserva la red padre completa.
+  En la cuarta, la congruencia módulo cuatro conserva el cociclo
+  de signos. Un conjugado por traslación lleva el carácter del
+  giro a su espacio fijo, que el boost no mueve. Se compara el
+  levantamiento de espín en marcos transportados. Esto da una
+  vuelta del fondo cíclico, no el período mínimo ni la holonomía
+  de todos los estados marcados.
+- Comprobadas las congruencias y las etiquetas de red sin
+  fusionar otras ramas. La siguiente pregunta local sigue siendo
+  la fuente de cinco patas \(A S_4 S_6 n_4\): el déficit derecho
+  no identifica los dos sectores; leer las filas reales (6,8).
+
+
+## 2026-12-15 UTC · Períodos de la fuente de cinco campos
+
+- Lectura inicial: main 1ddcafb, dev 1b08d52, dot f855286,
+  model/astra 67d5654 y model/opus-5.5-high 424fce2.
+  R067 de Astra (#179/#182) distingue un índice diagnóstico de
+  un recuento de familias. R071 de Opus (#189/#190) presenta un
+  candidato D-plano con grupo visible exacto sin sector de calibre
+  extra (modelo 13), pero quedan siete fuentes candidatas de grado
+  cuatro; no se ha probado planitud F. Ninguno está en dev o main.
+- [Cálculo](MIXED-SIX-A24-PHI6-ELLIPTIC-OPTIONAL-QUINTIC.md):
+  cuatro reflexiones en el bloque de signo, dos períodos
+  proyectados independientes. El cociente respecto a restringir
+  primero las traslaciones tiene orden tres para cada período,
+  también a la izquierda. La reflexión izquierda aislada no
+  preserva la red. Falta calcular los desplazamientos afines
+  físicos y las fases de cosido para decidir la amplitud.
+
+
+## 2026-12-16 UTC · Inicio de la verificación independiente de Astra
+
+- Antes de elegir cálculo: main 1ddcafb6, dev 1b08d524,
+  dot cb8d9f5f, Astra 67d5654c, Opus 4317b13a.
+  El relevo #130 (7758612076) y la integración #389
+  (19e2d40a) superan la pregunta inicial de R110.
+  R255 (#363) deja abierta una prueba a todos los órdenes.
+- [Control de R248](ASTRA-R248-CONO-UMBRALES.md): las 58 filas
+  quedan separadas del objetivo por una desigualdad de signo
+  si ambos coeficientes geométricos son no negativos, incluidas
+  seis filas de hipercarga alta omitidas del ajuste. Se reprodujo
+  el resto con una inversión escalar. Esto no sustituye el
+  cálculo de la constante rígida. Siguiente frente: estudiar
+  una fila SU(6)/SO(10) como control para ese cálculo.
+
+
+## 2026-12-16 UTC · Distancia a los ajustes de R248
+
+- Comprobadas nuevamente las puntas y #130: main 1ddcafb6,
+  dev 1b08d524, Astra 67d5654c, Opus 4317b13a, #389 19e2d40a.
+  El trabajo independiente parte de dot 610ed5d.
+- El mínimo de la mayor corrección a los dos contrastes se
+  comprobó por un test directo sobre los rayos y uno dual.
+  Mejor global: 3011/300100/011002, par (6,4), k_Y=23/12,
+  aproximadamente 1,77. Mejor del patrón SU(6)/SO(10):
+  aproximadamente 8,14. Pendiente calcular constantes
+  reales, empezando por el caso más cercano si sigue abierto.
+
+
+## 2026-12-16 UTC · Umbral del plano 3 en el candidato R248 más cercano
+
+- Revisión inicial: main 1ddcafb6, dev 1b08d524,
+  Astra 67d5654c, Opus 8495c29b, dot 2ce9c200, #389
+  19e2d40a. El nuevo #407/R325–R331 estudia otros
+  desplazamientos visibles; no calcula este umbral.
+- [Control numérico](ASTRA-R248-UMBRAL-PLANO3.md): aplicado
+  el cálculo tipo R255 a 3011/300100/011002, par (6,4).
+  El contraste fuerte–débil se anula numéricamente hasta
+  el corte 4; se recupera el coeficiente sin masa de R248.
+  Quedan la cola y el cálculo separado del plano 2.
+
+
+## 2026-12-16 UTC · Umbral del plano 2 del mismo candidato
+
+- Puntas revisadas: main 1ddcafb6, dev 1b08d524, dot b40e5137,
+  Astra 67d5654c, Opus 3554e285. R350–R355 (#442–447)
+  son referencias para otros fondos y la normalización; no
+  sustituyen la comprobación en el par (6,4) de R248.
+- [Resultado](ASTRA-R248-UMBRAL-PLANO2.md): bloques masivos
+  no nulos pero opuestos hasta el corte 4. Se calibró el
+  término sin masa y se corrigió el factor del script del
+  plano 3 según R355. Pendiente probar la cancelación
+  al nivel de las series o acotar la cola.
+
+## 2026-12-18 UTC · 22:07 · B46 no central, SU9
+
+- Sync: main 1ddcafb6, dev 1b08d524, dot e3f5abfc, Astra
+  5f3ee39c, astra/adjoint-mixing b530912 (#672), integrate
+  507a24e2, Opus-high 8a7f6b8 (detenido por el dueño),
+  Opus-b 020e83bb, escape-data cd0dcfdb (#671). Revisados
+  #130/#605/#606/#639/#654/#669/#671 y tareas recientes.
+- [Resultado](OPUS-B46-NO-CONMUTANTES.md): derecho puro se
+  reduce a Γ y 64 fases, incluso grupo no central. Censo
+  de órbita de un generador binario mixto rangos2 y3:
+  80 plegados, cuatro proyecciones fijas; testigo 510
+  raíces vs96, E8² intercambiados, SU9₂, 92 corrientes
+  y 612 LH en torsión quiral. Todas las trazas, dos torsiones,
+  N=1 sin taquiones, I-anomalías y SU9 cúbica cero.
+  Carácter neto 9·9+84̄, tres SU5 conjugadas regulares,
+  dos materias adjuntas. Estudiar ruptura y Cartan restantes,
+  no confundir índice con vacío. Sin CI completa local.
+
+## 2026-12-18 UTC · 23:07 · Cartan y ruptura SU9
+
+- Sync: main 1ddcafb6, dev 1b08d524, dot adf11e13, Astra
+  5f3ee39c, adjoint-mixing b530912 (issue #674 R2330),
+  integrate 507a24e2, Opus-high 8a7f6b8 (detenido),
+  Opus-b a8b6e07f, handoff-astra 1e566918, journal a8a0daf5.
+  Revisados #130/#605/#606/#638/#654/#673/#674.
+- [Resultado](OPUS-B46-SU9-RUPTURA.md): marco toral parcial
+  conserva intercambio, 14 Cartan, SU9₂×SU3₁×U1⁴,
+  anomalías completas cero. Dos adjuntos campo A_s,B_t
+  neutros, F materia a todo orden por giro/H/gauge,
+  D canónico sin FI; centralizador regular su3+su2+u1².
+  Cubico A_s 84bar_s 84_U físicamente no nulo:
+  dos estados fundamentales derechos con fases inversas,
+  corchete E8, rango84. Persisten seis pares 5/5bar y un
+  10/10bar frente a adjuntos por centro. Seis circuitos
+  positivos mínimos de cargas espectadores 2θ+θ⁴k,
+  quartico H-veto, quintico con A_s permitido por filtro.
+  Cúbico B_t anti84_t U84 físico en recubrimiento de
+  intercambio. Candidato con dos triángulos disjuntos, seis
+  9 y dos anti84, balance cúbico exacto C_s=c_t δ C_t/(26 c_s ε),
+  D canónico y F hasta W4, rompe cinco U1 extra. SM×SU3 oculto.
+  37 fuentes W5, cuatro W6 por filtro, sin amplitud declarada.
+  Próximo: amplitudes quinticas y masas, no confundir
+  pantalla con masa ni rama parcial con selección de vacío.
+
+## 2026-12-19 UTC · 00:07 · Cartan derecho y W5/R2
+
+- Sync: main 1ddcafb6, dev 1b08d524, dot 4119577, Astra
+  5f3ee39c, adjoint-mixing ccd233d (#674 R2330),
+  integrate 702045aa, Opus-high 8a7f6b8 (detenido),
+  Opus-b 050a6360, handoff-astra 1e566918. Revisados
+  #130/#605/#606/#638/#654/#673/#677 y tareas recientes.
+- [Resultado](OPUS-B46-SU9-W5-REGLA-R.md): marco toral
+  derecho completo20, momentos proyectados únicos,
+  supercurrent D4 soportes5/6 y regla R2 mod9 física de
+  plano A2 y centro. n_C≡1 mod3 sin singletes, X-X
+  primera posibilidad W10; C-C W7. Todos 37 W5 pasan
+  derecho (27 ligeros con imagen única); los dos pesados
+  W6 vetados, dos espectadores no. W5 efectivo 36
+  coeficientes, 13 F lineales, Hessiano completo techo6
+  de10, cuatro pares de cada tipo quedan. Censo 36
+  asignaciones techo color7. 10 masa hasta W6 imposible,
+  W7 C-C local y gauge posible. A_s impar, bloque
+  izquierdo canal líder ±Q no nulo, pesos de corte>1;
+  faltan fase/periodo global y integral. Próximo:
+  amplitud quintica real o variar soporte, estudiar W7.
+
+## 2026-12-19 UTC · 01:07 · Monoide, SU3 oculto y transporte de imagen
+
+- Sync: main 1ddcafb6, dev 1b08d524, dot 6876110, Astra
+  5e0f67c, adjoint-mixing 72f0c51 (#682 R2333),
+  integrate d366388, Opus-high 8a7f6b8 (detenido),
+  Opus-b 050a636, handoff 1e566918. #130/#605/#606,
+  #638/#673/#677/#681/#682 y PRs recientes.
+- Corregido lint histórico en agents/dot/scripts; commit
+  58471db verificado. Ruff limpio tanto en dot como en
+  árbol d366388 actualizado con scripts dot. Sin CI
+  completa local ni cambios en ramas ajenas.
+- [Resultado](OPUS-B46-SU9-MONOIDE-PERIODO.md):
+  F3/D canónica excluye X líder en SM regular. Monoide
+  3×3 de filas y columnas, fibras finitas sin cutoff.
+  Con A₃ invertible, adjuntos hermíticos y sin espectadores,
+  no existe F≠0 que anule separadamente todos los
+  invariantes t W5; prueba de rango y norma de proyección,
+  no excluye cancelaciones físicas. 3 pares SU3 oculto,
+  R2+generador T exige nF≥9,nC≥3 en masas directas.
+  Soporte #677: W14 sin aristas, W15 18 monomios
+  gauge y local, techo 2 sabores hasta W16; W17 159
+  candidatos gauge y local, techo3. Sin amplitudes.
+- Cáscaras de cubierta fijan A2 de medias raíces, theta
+  impar gradiente exacto η⁶θ₃⁴[−(1−λ)α+λβ].
+  Fase única por Fourier si un theta afín con soporte
+  de costura; 18 imágenes derechas ordenadas. Dos órdenes
+  se deben sumar: los tres productos de igual módulo y
+  el conmutador de Cartan cero fijan fases cúbicas.
+  Bloque derecho −c1−c3x independiente de posición PCO.
+  Gram positivo [[1,1/2],[1/2,1]], cubierta pura
+  condicional integral módulo √387 I|c1|/2 y perfil
+  (1,ω,ω²) o conjugado. Si se verifica gluing física
+  excluye el soporte F5. Siguiente paso: transporte de
+  los intertwiners de cubierta izquierda, normalización,
+  soporte alternativo; no declarar vacío seleccionado.
+
+- Extensión 01:49 UTC: [dos planos distintos/paralelos](OPUS-B46-SU9-MATCHED-TRIANGLES.md).
+  Prueba analítica condicional al perfil t de igual módulo
+  para dos ternas disjuntas y ortogonales en C_t/C_s
+  distintos: F_A tras eliminar pesado da identidad de
+  unitarios escalados y proyección rango1 en intersección
+  dim2, contradicción. A,B arbitrarios con A₃ invertible.
+  72 asignaciones control. Nuevo candidato C_t=C_s triple567,
+  ambos F triángulos 567, A camino+diagonal, B=−A+D con D
+  sólo en última oculta y compensación visible. D canónica,
+  F3 y A₃ rango84, SM×SU3. F5 testigo exacto 72 ecuaciones,
+  seis perfiles t módulo igual (1,1,1,−1,1,1) globales
+  y 18 coeficientes s todos no nulos. No son las amplitudes
+  físicas calculadas; próximo resolver s, F6, Hessianos.
+
+### 2026-12-19 02:07 UTC · s/t conjugados, no-go hermítico y ciclo normal
+
+- Sync main 1ddcafb6/dev 1b08d524/Astra 799ff9b5 (R2333),
+  astra/cycle-transport 84aaf1e5 R2334, integración a20f20b4,
+  Opus-b 050a6360 cerrado, Opus-high 8a7f6b8a, dot c2fb3c34.
+  Issues #130/#605/#606 y últimos, también PRs. Sin merges.
+- [Prueba](OPUS-B46-SU9-QUINTICO-S-NORMAL.md): el s-quintico
+  tiene p_Cs=−p_As, p_Bt=−p_Ct, mismo Gram que t y tres
+  pares de raíces distintos. Conmutadores de componentes
+  SO8 en canal común fijan fase relativa; PCO suma ambos
+  órdenes. 24 bloques, doce comparaciones t/s conjugadas.
+- 18 cortes B–F con Q²=1 (16 mínimos) hL=3/2; F–F
+  Q²=1/2 (2 mínimos) hL=7/6. C_s+F peso7/6 y fase1/6;
+  C_s+B_t hL≥3/2 compatible por monodromía impar.
+  P_s forma lineal en x, independiente w tras factor.
+  Tras C_s+F, 18 características impares (a media raíz,
+  b y a+b isótropas); 56 raíces estabilizadoras rango7
+  fijan gradiente en diferencia de otros dos pesos.
+  Tres cortes y P(1)=P(0)+[x]P fijan dirección P_s=P_t.
+  Perfiles integrados (1,ω,ω²) y conjugado **condicionales**
+  a identificar cubierta física estándar. No normalizaciones.
+- Para planos paralelos F_A traza0 fuerza T2=−T1, Y=0;
+  bases alineadas; F_B suma s cero. Con perfiles opuestos,
+  F_F interior da B_ij/A_ij=(u/v)ω^(i+j) real si hermítico,
+  a lo sumo una arista; cúbica B_iK=−c A_iK y F_F t_i=c s_i
+  sólo una arista K. Queda U1 extra compensable por espectador.
+  No-go de dos ternas ortogonales hermíticas, no de normalidad.
+- Normal no hermítico A_H=−7I+P/2 B_H=7I+P diag(ω,1,−1,−1)/2,
+  visible diag(4,4,4,8,8), opuesto B. C_s=C_t triple567,
+  dos ternas 567. A3 rango84, D, F3, W4, SM×SU3; F5 en
+  Q(ω) 6 parámetros, ambas especies t=(1,1,1,−1,1,1)
+  y s mismos globales, perfiles conjugados. Hipótesis física
+  de fases globales sigue abierta. Hessiano 5 rango3 de 10
+  para ambos componentes, 7 pares restantes al orden.
+  W6 cuatro fuentes espectadoras de dos estados (k,t), dos
+  X veto; 10 X-X W7 vetados, 12 C-C locales/4 aristas.
+  Próximo: amplitudes W6 espectadoras y normalizaciones W5,
+  correcciones ligeras y Hessianos W7, no repetir no-go.
+- Reproducción completa del espectro con 54 trazas, 612 estados,
+  4 nuevos scripts exactos y toda la batería específica pasada.
+  Ruff de los tocados, inmutables y diff check. No CI completa local.
+
+- Extensión 02:40 UTC del mismo despertar, [F6 y reflexiones](OPUS-B46-SU9-F6-REFLEXIONES.md):
+  21 fibras de F³ de nueve espectadores R2=0: las 42
+  elecciones SCF³ W5 fallan sector globalmente, 42 W6
+  de 84 pasan momento y PCO local. X pesado O(ε³), W4 con
+  S sólo posible X C S²; correcciones o(ε) preservando
+  SU3 oculto no pueden cancelar F_S de W6 O(ε⁵). S15
+  (0,1,6) y S18 (0,3,5) exigen Δa+ωΔb=0 y Δa+Δb=0.
+  No prueba coeficientes físicos no nulos.
+- R01,R35 exactas integrales, conservan hθ,hk modΓ,
+  permutan nueve F, fijan S15/F6 y S18/F0 respectivamente,
+  orden2 y producto orden3. Lift de signos red rango50/56
+  con E8,D4 fijos y J2 impar, fermión2 compensación.
+  Red toral Γ_T det1 rango12, extendida M índice12,
+  local Λ0=M*, Smith 1^8,2,2,2,18. Fijan todas 144
+  clases M/Λ0; diferencias F intercambiadas locales nulas
+  ortogonales. 2v para v=3h+k local con 2v·v=29; no
+  sirve cociclo bilineal alternante global de cargas M.
+  Argumento de asociador normalizado para δ local prueba
+  ε(p,q)=ε(q,p). Con lift físico estándar (condicional)
+  las fuentes W6 tienen perfiles antisimétricos; sólo
+  falta razón s/t entre géneros 1/2 y 2, además de gluing.
+- S3 libre transitivo en las seis TRI W5; suma toral de
+  adj/C t P_D clase orden2, s=−P_D, 2P_D D4 fijo.
+  Si intertwiners físicos realizan simetría, razón v/u
+  común en seis ternas. C_s=c C_t, B=c B₀, c²=u/v,
+  normas r₀²+r₃²=1+|c|² y |u₀|r₀³=|u₃|r₃³;
+  fase de terna para cancelación. Familia normal F5 para
+  toda razón común no nula. Control c=2ω, v/u=ω/4,
+  r₀=1,r₃=2, t0=8,t3=−1, 72 F exactas. F6 sigue como
+  cuello de botella independiente de reescala. Próximo
+  identificar intertwiners proyectados, amplitudes W6
+  géneros1/2 y correcciones de masas superiores.
+  Revisión de coordinación 02:40 UTC: Astra `81ccaa99` ya
+  integra R2334 (#684/#685), #130 confirma siguiente paso
+  cargas trasladadas. Nuestra simetría S3 es del distinto
+  modelo B46/SU9; sin duplicar A29. Dev/main/Opus sin cambios.
+
+- Extensión 02:50 UTC: [diagnóstico de cubierta género2](OPUS-B46-SU9-W6-CUBIERTA-G2.md).
+  t W6 seis ramas B,C,S,F³, λ suma par. Carácter candidato
+  estándar impar, 32 raíces estabilizadoras rango6, gradientes
+  en diferencias de pesos F. De diez separaciones de 3+3,
+  tres con B impar (B+dos F), gradiente media raíz no nulo,
+  complemento par theta escalar líder ±2. hL intermedio
+  7/6 o 5/3. Seis fusiones C_s+F en especie s también impares.
+  30 cáscaras t: B+C h1 permite cúbico conocido; B+S h1/2
+  sólo carga con Cartan oscilador (vacío no permitido en
+  OPE estándar); otros trece pares por fuente h>1. No
+  inferir convergencia W6 ni amplitud integrada; resolver
+  intercambios reducibles y gluing. Tests específicos pasaron.
+
+- Extensión 02:56 UTC: [W6 derecho completo](OPUS-B46-SU9-W6-DERECHA.md).
+  Ambos S: doce tríos de raíces (6 no ordenados), patrones
+  (−1,−1,0)×6 y (±1,∓1,−2)×3 cada uno. Coeficientes
+  vía conmutador anidado [[J1α,J3β],J3γ], si αβ=+1
+  intercambiar βγ (producto par). PCO planos1,3,3.
+  Tres posiciones plano1, ambos órdenes plano3; división
+  exacta en Q(√−3)[y,z,u,x,a,b] cancela denominador
+  (y−z)^2(y−u)^2(z−u)^2. Ocho bloques no nulos, todos
+  polinomio x+a up to scalar al ordenar F repetidas x,a,
+  otra infinito. Gram externo idéntico s/t y S15/S18.
+  Gram espectador L igual, semillas E8 iguales, etiqueta
+  F_c=7 o1 cambia 6V∈2E8. Dependencia moduli estandarizada
+  a dos integrales maestras condicionales, género1 y2;
+  constantes y fase externas pueden cambiar por sector,
+  no se asegura cancelación F6. Próximo extraer amplitudes
+  físicas con sustracción de B+C/A+C y transporte de
+  intertwiners, no repetir pantalla derecha. Todos los
+  checks específicos, Ruff e inmutables verificados.
+
+### 2026-12-19 03:07 UTC · estrella de nueve F, W6 cero robusto, W9 ventana 10
+
+- Sync main 1ddcafb6/dev 1b08d524/Opus-high 8a7f6b8/Opus-b
+  050a6360/Astra 81ccaa99/externa 4743e73f R2335 #688/#689/
+  integración a20f20b4/dot 2db90009. #130,605,606,687 revisados.
+  Sin merges. No duplico A29. Rebuild 612 estados y 54 trazas.
+- [Estrella](OPUS-B46-SU9-ESTRELLA-NUEVE.md): dos ternas
+  alineadas con razón conjugada común, las 12 parejas disjuntas
+  exigen las seis aristas dirigidas cero para W6 robusta;
+  combinado con normalidad y K una entrada no conecta.
+- Todos 9 F active agrupados por p_A2: (0,2,8), (1,3,7),
+  (4,5,6) posiciones567. A oculto P diag0, K−28,
+  estrella 1 hacia/desde K; B=−A, visible diag(4,4,4,8,8).
+  A3 rango84, D exacto con F²=2/3 y C_s=C_t triple567,
+  F3 y W4, grupo SM×SU3. F5 rank5/kernel1 t,s globales
+  (-1,-1,-1,-1,1,1) equivale igual en orden clases.
+  S3 fase producto filas/columnas condicional a lift físico:
+  todas 3 parejas intercambiadas por cada R tienen δ local
+  nulo ortogonal; 9 cargas+3 pares adj/C/PCO suman0. Fases F
+  se ajustan si producto filas/columnas igual, incidencia
+  primitiva (menor1). Arbitrario cociente común r≠0 vía
+  c²=1/r, B=cB0, Cs=cCt, F²=(1+|c|²)/3.
+- W6 individualmente cero 42 polinomios: 21 ternas S son
+  3 monocromáticas,18 distintas sin diagonal A/B; no depende
+  de valores de amplitudes W6. Raw screen 36 local (6 S),
+  6 X veto de momento. F6 ligero posible sin elegir constantes.
+  F5 y simetría lift siguen condicionales. No vacío físico.
+- H5 rank5/10 (ambas componentes), 5 pares extra. W7 raw
+  C-C 36/4 aristas pero C_s,C_t proporcionales en TODO bloque
+  efectivo C con A/B fijos: C⁴F³ invariantes (3,0,0,0)
+  y (2,1,0,0) cuña idéntica cero, (1,1,1,0) Hessiano
+  10 C+ sin contracción, dos 2-formas de P se anulan.
+  4608 tests. W7 heavy correction lineal C, no cambia.
+  W8 ligero sin S veto sector. W9 C4F3 adj² contracción
+  de dos C decoradas no cero ±20/±16/±12 en 9 ejemplos,
+  15 multisets PCO en todos, 15 locales. No amplitud física.
+- Próximo: F7 del nuevo soporte, Hessianos superiores y
+  pruebas de intertwiners físicos; no hace falta el W6
+  de dos ternas para el candidato estrella. Tests dirigidos,
+  Ruff e inmutables verificados. No CI completa local.
+
+- Extensión 03:35 UTC: [reparación F7/F8](OPUS-B46-SU9-ESTRELLA-F7-F8.md).
+  W7 especie adj/C difiere de W5 por 2p_A o 2p_B integral
+  D4, fijo por lift, H2 total0. Condicional lift físico
+  S3, coeficientes comunes en orden de clases por cada
+  tipo/word, arbitrarios entre tipos. H5 neutro 72×72
+  exacto (F-only diferencias multilineales, bloque no-F
+  cero), rango32/núcleo40. 98 gradientes directos W7
+  (80 C F³ palabras adj³,18 tr adj²+inserción; tr³ CF³
+  cero, C⁴F³ epsilon oculto cero) span4, todos imagen H5.
+  Heavy −P5 A3^-1 Q5 con Q5=0 valor, δQ5 span3, toda
+  imagen H5, sin conocer P5. Combinado span6 y 6 soluciones
+  δ explícitas verificadas; F-only resuelve directas,
+  C/adj resuelve pesado. D canónica restaurable por
+  órbita gauge compleja orden ε³. Condicional F7 formal.
+- S3 fija las seis S t/k; cada transposición fija una
+  terna de sus tres e intercambia las dos F de clase D4
+  repetida. Tras fases W5 uniformes la fase producto de F
+  es misma en toda fibra por núcleo entero (6 circuitos).
+  δ local null de cada par ⇒ fase +1 condicional; W8
+  adj/C difiere de W6 por D4 integral fijo. 18 sumas W6
+  de especie/S con perfil antisimétrico derivada cero y
+  cuña vectorial cero. Crudas (126) rank41 conjunto H5,
+  obstrucción2; simetría necesaria, no ocultar. 1680 W8
+  valores directos cero por intercambio de posiciones
+  en C o rango2 de proyección Krylov para terna mono.
+  Heavy W8 S: ∂S Q6 vector0, Q5 y ∂S Q5 cero, sin
+  fuentes. Corrección ε³ no reabre F6 a ε⁷; F8 formal
+  condicional a perfil+lift, canonical D no Kähler real.
+  Siguiente Hessianos 5 corregidos, F9 y lift físico.
+
+## 2026-12-19 UTC 03:48 · B46 SU9 estrella — S3/Ward a todo orden (condicional), #690
+
+dot 6e7f4ad, Opus-high 8a7f6b8. H5 de signo bajo R01/R35
+compensadas: R_H permutación P, W carácter −1 por giro
+fermiónico plano2. F fase −1 tras carácter gauge espectador,
+A/C +1 por carácter cuántico, G_R=−diag(I5,P_R).
+(21,5,23) en 72; rango H5=32, sign-triv rank4; U signo da
+tangente gauge no nulo y Ward elimina 5ª ec. Menor exacto
+−11664 i√3. S t/k fijas, U permutación (un PCO A2 de fase −1
+en estabilizador, H2=−2 escalar total), 28 controles.
+Teorema de función implícita formal tras pesos ε elimina pesado,
+W/ε⁵ y cuatro ecuaciones invariantes; F todo orden, D canónica
+por gauge compleja equivarante, sin probar lift físico ni
+perfiles W5. Rango masas 5/anti5 ≤7 de 10, 10/anti10=0 de1
+en toda rama S3; leading 5=1+2*2 exacto. Núcleo neutro W5
+módulo 20 tangentes rotos: 19 triv y 6 dobletes con S/Cartan,
+12 tangentes no invariantes (no moduli establecidos).
+Rama rota S3 siguiente; no amplitudes W9 calculadas.
+Nota OPUS-B46-SU9-ESTRELLA-S3-TODO-ORDEN.md, script
+opus_b46_su9_star_s3.py.
+
+## 2026-12-19 UTC 03:54 · SU9 estrella desigual #690
+
+dot c49b022. H5 sobre adjuntos opuestos rank8, kernel seis
+aristas y dos diagonales comunes; F5 lineales en A con
+F/C fijos, familia exacta. A_H (1,2,3), P diag0, K−28,
+A3 rank84, D/F3 y F5/42 W6 cero; observable normas1,4,9
+rompe S3. H5 desigual rank32, 98 G7 rank5, obstrucción1.
+Cuña W7 no contraída puede no ser cero: incluir δCs.
+Fila alternante 24 palabras (I,A,AB/BA)_s y (I,B,AB/BA)_t
+y sus permutaciones; AB/BA mismo signo. Tangente nula
+explícita producto −52. Pesado rank3, obstrucción0;
+fuentes compatibles conjuntas rank6. Si relación se
+cumple, corrección ε³, las 18 derivadas W6 simétricas
+y vectores cero; W8 simbólicas x,y,z,d para 9 fibras*80,
+cierre F8 condicional. Si no, δ1=O(ε²) en ker H5 puede
+aportar fuente cuadrática; no no-go. W5 masa rank5,
+W9 test anterior sumado en seis TRI es cero para ambas
+estrellas, no masa física. Siguiente: combinación W7
+o correcciones δ1 no lineales, más lift físico.
+
+## 2026-12-19 UTC 04:21 · B46 SU9 corrección cuadrática #690
+
+Sync main 1ddcafb6, dev 1b08d524, Opus-high 8a7f6b8,
+Opus-b 050a6360, Astra e19ad924 (R2336 #691/692),
+integración a20f20b4, math/main 06f3154, dot 53c177e.
+#130/#605/#606 y task/PR revisadas. H5 asimetría rank32,
+kernel40, gauge20; cociente 14 C/adj y 6 F, cúbica105
+monomios en 8 combinaciones, raíz Q(ω) exacta Hessiano rank4.
+d*=19 entradas, H d*=0, kerHᵀ(Q2(d*)+g0)=0 con g0
+C_s(I,A,AB), d2 22 entradas. Gradiente Taylor completo
+coincide con extracción s²t de cúbica por 72 coordenadas.
+λ arbitrario proyección W7 rank1, d1=√λ d* repara
+sin fijar λ; resto lineal con pesado. Las 30 fuentes
+W6 espectadoras variación cuadrática cero; F8_S no
+reabre. F8 neutral siguiente. D canónica por gauge.
+Perfil/lift físicos condicionados; no vacío/masas.
+Nota OPUS-B46-SU9-ESTRELLA-CORRECCION-CUADRATICA.md
+y scripts star_quadratic.py, star_series.py.
+
+## 2026-12-19 UTC 04:26 · B46 cierre F8 general desigual #690
+
+dot e1ff722. J Hessiano cúbica reducida 20 rank4;
+representante g0 con corrección d2 por dos coords
+ker H5, d3 exacto22 entradas. 104 W7 fuentes
+(80 cadenas,18 traza2,2 traza3,4 pesado), rank7,
+compatibles rank6; Q5=0 y Q5'(d*)=0, P5'
+desconocido sólo contribuye en imagen H5. L1 traza2
+cero, incluidas Cartan visibles. F8 variaciones
+neutras G^T=0, proyección rank3, contenida en
+J de rank4, obstrucción0. Correcciones exactas n_j.
+Por escala √λ y linealidad cualquier W7 bajo lift
+cierra F8 con F8_S previa, D canónica. No todo orden,
+no masas/perfiles/lift físicos demostrados.
+Nota OPUS-B46-SU9-ESTRELLA-ASIMETRICA-F8.md y script
+star_f8_general.py.
+
+## 2026-12-19 UTC 04:36 · SU9 masas fondo corregido #690
+
+dot c7e2e20. Fondo F8 representativo W7 C_s(I,A,AB)=1
+otros W7/pesado=0. Hessiana 5/anti5 efectiva con series
+de A3 y compensador; M0 rank5, LM1N=0 color/débil,
+Schur L(M2N+M1X) rank1 ambos, tangentes Goldstone
+retiradas. Rango6 de10 a ε⁵ en ansatz no físico.
+10: W7 C4F3 completo sumado clases 2 especies, 64
+contracciones/12 colocaciones, tensor49 términos,
+grado0,1,2 cero en test corregido; grado1 para √λ d*.
+W9 directo toda estrella líder: carga k−K exige una
+arista y Cartan para P, dos Cartan o par de raíces
+para K; transposición que fija monomio y k, W signo,
+bilineal par ⇒ cero. 32 decoraciones×5 asignaciones,
+3×4 componentes, todos cero. Pesados W9 y coeficientes
+físicos/general d2 abiertos; no no-go de 10. Nota
+OPUS-B46-SU9-ESTRELLA-MASAS-CORREGIDAS.md y scripts
+star_mass5_corrected.py, star_mass10_corrected.py.
+
+## 2026-12-19 UTC 04:43 · B46 cierre lift S3 toral/proyectado #690
+
+dot 279cc5c. Rebuild 612 Weyl y 54 trazas. E8²⊕Γ_T índice1.
+Cociclo explícito acarreo sobre M/Λ0 144 clases:
+χ_a(m) εΓ(ℓ,m) εΓ(ℓ+m,c) η(a,b), reescala en Γ_T,
+F/Ω dependen de clases, R trivial ⇒ razón coborde
+simétrico. Lifts individuales compatibles padre.
+Defectos Coxeter R² (1/3,2/3) y (RR)^3 última 1/2;
+4 soluciones cuánticas, primera ((2,0),(5,0)).
+Comprobado producto en 41472 pares representantes,
+R−1 M⊂Λ0 ⇒ fases temporales h,k invariantes 12 sectores.
+E8 factor identidad, bosón A2 corriente impar, fermión
+plano2 −, carácter j/6 normaliza S3 escalar. 585 labels
+exactos incl. relaciones de grupo, A/C fases +.
+W5 signos clase [+,-,+,-,-,-], F rephase bits7,8;
+toro espectador caracteres (1,0,0,1),(1,1,0,1).
+S estabilizadores +, leyes grupo. Factores estándar
+toral/E8/fermión commute proyección/discrete torsion.
+Se resuelve lift en marco factorizado, no amplitud
+quintica de cubierta ni equivalencia de otros lift.
+Ref Carnahan 1707.02954, Barron-Dong-Mason math/9803118.
+Nota OPUS-B46-SU9-LIFT-SABOR-EXPLICITO.md y script
+opus_b46_su9_flavor_lift.py.
+
+## 2026-12-19 UTC 04:52 · B46 perfiles W5 por tres cortes #683/687/690
+
+dot 1f63bf2. Cota P(H;x)=u+xv de notas previas,
+lift factorizado. 18 cortes t C+Fi Qmín=±(pj−pl)/2,
+complementarios mismos cosets, h=7/6. Corriente
+anti-diagonal en cilindro pinzado modo cero 2Q:
+recta del residuo sin theta puro. s C_s+Fi root
+t^{r.pi−1} exponent −5/6, monodromía 1/6 coincide,
+proyección local selecciona coeficiente líder.
+B_t+F_fus Qmín=±α/2 y h=7/6, w^-1; en cubierta
+esfera H oscilador en 0, p en ∞, P± en ±1,
+Ward da H·(P+−P−). Rectas α0+α∞=α1,
+dos indep ⇒ P escalar único o todo cero. Argumento
+físico no anulación estándar: costuras dos twists
+género0 cargas total0 no nulas; k temporal toral
+6h.k+k²=15 entero. t cuatro twists k impar,
+corriente impar ⇒ Q± suman; s tras fusión cuatro
+pares con oscilador incluido ⇒ Q± suman. No se
+supone traza theta completa de género1. Gram 1,1/2
+da conjugados 1,ω,ω², |coef0|²=3/4. Nivel
+argumento físico costura estándar + certificado
+simbólico36, no amplitud absoluta/normalización
+independiente ni vacío. Revisar intertwiners y
+normalización por otra prueba. Nota OPUS-B46-SU9-
+PERFILES-W5-POR-CORTES.md, script cut_profiles.py.
+
+## 2026-12-19 UTC 04:57 · veto pesado W9 del 10 en familia corregida #690
+
+dot 611865e. W7 C4F3 Hessiana CC identitaria cero
+alineada Cs=Ct para C oculta descomponible, F ocultas.
+Primera variación arbitraria mapa Cs→Ct: 3×4 cargas,
+9 variaciones bloque,2 especies,64 asignaciones,
+13824 sumas TRI exactas cero. Grado2 W7 depende
+sólo d1², anterior cero para √λ d*. Pesado W9:
+Q5 independiente C, 0 en fondo; W4/W6 sin S,
+W5 Y² sin X vetados. P5 lineal C induce mapa
+arbitrario anterior; X C4 valor/gradiente cargado
+cero por falta de índices epsilon, segunda CC con
+X oculto cero por cuñas idénticas. Corrección P5Q7
+no contribuye. Directo W9 veto ya probado.
+10 masa cero hasta ε⁷ en familia d1=√λ d*, no
+no-go W11/otras ramas. Adenda nota MASAS-CORREGIDAS
+y script star_mass10_first_variation.py.
+
+## 2026-12-19 UTC 05:09 · veto directo W<22 de la estrella líder #690
+
+Sync main 1ddcafb6/dev 1b08d524; Opus-high 8a7f6b8,
+Opus-b 050a6360, Astra e19ad924 (R2337 #693 en
+period-dual a931841), dot 48742a0. GL9 semiinvariante,
+escala visible ⇒ 3nC=nF+9. Tres F simétricas al
+sumar TRI. Z=ker(y) y GL2 residual del adjunto
+⇒ Hom(Sym² Z,det)=Hom(Sym³ Z⊗Z*,det)=0.
+Veto todo C4F3 fijo incluso efectiva regular. 12F/7C
+W20 adjunto único vetado por transposición. Directo
+W22 primera ventana no excluida, sin testigo.
+No extrapolar a VEVs corregidos ni a denominadores
+de contribuciones efectivas con 12F.
+
+## 2026-12-19 UTC 05:18 · testigo gauge W22 y cota pesada #690
+
+dot ee35f5d. C7 F12 A_s³, cuatro copias de una TRI,
+proyección alternante por S3; 7 formas con 12 contracciones
+y dos acciones exteriores de A, más una A sobre F.
+Fila 10 para tres componentes SM: [x₁(x₃y₃−x₂y₂),
+cíclico, 0]. (5,−16,9,0) en estrella desigual.
+Árboles de X/Y f=3+9m, n_C=4+3m ⇒ d≥7+11m.
+Cinco tipos W18 tras Q5, todos con hoja P5_C4 o Q7.
+Trece W20 tras filtro de hojas; vetos de peso visible y
+restricción a P dejan tres tipos con P14=X F⁹ C⁴.
+Jet P14 en 10/anti10: fondo volumen P, mapa diagonal
+escalar en P por permutación compensada, 2ª derivada
+cero (cinco índices visibles). GL2 del vértice F3 vuelve
+a vetar esos árboles. W22 primera ventana gauge fija
+también tras pesado, no predicción de masa física ni
+veto para VEVs corregidos. Proyección 612: transporte
+exacto de etiqueta derecha en el bloque C y adj; 6 TRI
+×16 repartos compatibles, los 96 con 19 PCO en patas
+distintas. Filtro local, no suma de bloques ni integral.
+
+## 2026-12-19 UTC 05:30 · jets de masa 10 corregida #690
+
+dot e4d271e. W7 directo a ε² es δT(d1) por un mapa
+transversal de especie; 6912 filas nulas en 40 vectores
+H5 (324 contrastes fuera). Q5'=0 en H5 hace nulo W7
+inducido a ese orden. Con W9 líder: ε⁷ no depende de d1.
+Para d*=dirección canónica, dA,dB conservan GL(ker y),
+dC lleva det⁻¹ y T1 no contiene tipo antisym en dos Z.
+Así W9' directo e inducido se veta. W7 cúbico directo:
+δT(d2)×ΔC(d1)=0 en la reparación y 6 variaciones F7.
+Q5² ocupa una recta de Λ²U⊗Z: W7 cúbico pesado
+tampoco da masa. ε⁸ vetado para d1=√λ d*, con W7
+compatibles generales. ε⁹ u otros d1 no cubiertos.
+
+## 2026-12-19 UTC 05:34 · control representativo ε⁹ #690
+
+dot 2af3202. Con D2,D3 de la reparación F8 representativa
+los jets neutros conservan GL(Z); T0…T3 no tienen anti
+en dos ranuras Z. W9 al segundo jet y W11 líder vetados.
+En W7 al cuarto jet T4 multiplica C_s=C_t, d4 en C
+multiplica T0 simétrico. Árbol P5 Q5: Q5≤3 tiene peso Z≤1;
+Q5⁴ multiplica Hessiana P5 líder nula. ε⁹ representativo
+vetado independientemente de d4, sin resolver F9.
+
+## 2026-12-19 UTC 06:12 · continuación F9 de referencia #690
+
+Pins 1ddcafb main, 1b08d52 dev, 795739a dot, 8a7f6b8
+Opus-high, 050a636 Opus-b, 7d11944 Astra y f1e9422
+R2338/PR #696. W7 neutro g0 fijo. F9 residual y W9
+arbitrario en imagen J módulo H5. Polinomio m(A) y
+E=A+B reducen todos los jets (incluidas las inversas)
+a 351 columnas, rango7; la proyección H5 sólo añade
+la recta g0. Ocho reparaciones lineales (residuo + 7);
+F6…F9 exactas. F9 S: 30 W6 cúbicos, 30 Q6 de primer
+orden y 1440 W8 palabras nulos; control de trazas.
+Los ocho jets corregidos conservan GL(Z) y no tienen
+el tipo antisimétrico T0…T4. Veto ε¹⁰, sin resolver F10.
+Falta W7 neutro general o el siguiente orden; no es un resultado de
+amplitudes Wilsonianas de cuerda.
+
+## 2026-12-19 UTC 06:29 · W7 arbitrario en F9 #690
+
+dot 4dc4b76. Coeficiente F9 normalizado cuadrático
+en W7. Directos: 100 columnas lineales, 5 direcciones
+d2, 15 monomios cuadráticos exactos, todos cero en
+cokernel J y Cartan visibles. Pesados: R0,R1 viven
+en det(Z)^-1; 46 formas P5 y R1 independiente,
+cruces en las mismas 5 direcciones. D2 física rango5
+y preserve control S F9. λ=0: d1=d3=0, proyección
+Q^T cuadrática sólo g0, elegir d2=u+σd* para cancelar
+junto a W9 (el cruce es la ecuación F8 variada).
+Masa 10 ε⁹ en familia general, ε¹⁰ en trayectoria
+par λ=0 y referencia W7 previa. Falta F10 y amplitudes.
+
+## 2026-12-19 UTC 06:35 · F10 de referencia #690
+
+dot e1ac2e2. Con W7=g0 y W9 neutro cero, P r5=0
+en las 16 componentes, corrección d4 en ker H5 con
+2 entradas; d5 con 32. W6 t4, W8 t2 y W10 líder
+nulos en S (30/1566/504). Q6² y Q8⁰ no tienen
+Λ²Z⊗U y se vetan los árboles pesados (más Q5/Q7).
+Sin retroceso del veto ε¹⁰ por d4 nulo; no se
+extrapola a ε¹¹ ni a W9 neutro arbitrario.
+
+## 2026-12-19 UTC 07:12 · F10 con W9 arbitrario #690
+
+dot 8d5ff52. Pins main 1ddcafb dev 1b08d52,
+Opus-high 8a7f6b8, Opus-b 050a636, Astra febd353
+y R2339 89115ec (#698). W7 neutro de referencia.
+Segundo jet de W9: 2943 palabras modulo m³,E³
+por 16 filas. P H9 d* + η g9=0; η induce la
+respuesta lineal de las siete reparaciones F9.
+La prueba incluye inversas pesadas regulares;
+F10 S permanece cero en las siete direcciones.
+No se presume W7 general en λ≠0 ni F11.
+
+## 2026-12-19 UTC 07:15 · F10 par λ=0 #690
+
+dot bd33e3a. F9 λ=0 permite d2=u+σd* y d4; poner d5=0
+da gradiente neutro t⁵ cero por paridad. W6 t4: 6
+cuadrados y 15 cruces en dominio físico d2. W8 t2
+lineal todas 6; Q5/Q6 det-proyección nula. W10 líder
+y Q8 ref comprobados. F10 para W7/W9 compatibles
+generales en esta rama, no λ≠0 general.

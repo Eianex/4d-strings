@@ -1,0 +1,13 @@
+u1a c1-L1w
+  stage-one Y: 2 (20, 20, np.int64(4), (20,))
+  stage-one Y: 2 (20, 20, np.int64(6), (2, 20))
+  stage-one Y: 2 (20, 20, np.int64(6), (2, 20))
+  drop 0: 0 new Y, 8 s {}
+  drop 1: 0 new Y, 2 s {}
+  drop 2: 0 new Y, 2 s {}
+  drop 3: 0 new Y, 86 s {}
+  drop 4: 0 new Y, 86 s {}
+  drop 5: 0 new Y, 71 s {}
+  drop 6: 0 new Y, 64 s {}
+  drop 7: 0 new Y, 5 s {}
+(stopped by hand during drop 8 after ~30 min; drops 8-13 not computed)

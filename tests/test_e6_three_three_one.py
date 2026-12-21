@@ -1,0 +1,104 @@
+"""R6000-R6004: full-spectrum reading of the E6 transposition witness (exact arithmetic on the
+charge table exported from dot's toral resolution, issue #798)."""
+
+from fractions import Fraction as Fr
+
+import pytest
+
+from strings4d import e6_three_three_one as m
+
+
+@pytest.fixture(scope="module")
+def tables():
+    return m.load()
+
+
+def test_r6000_multiplet_table_accounts_for_every_fermion(tables):
+    assert len(tables) == 8
+    for t in tables.values():
+        assert m.census_ok(t)
+        assert len(m.multiplets(t)) == 1 + 3 + 8 + 27 + 2 + 3 + 2 + 12
+        assert t["theta3_T"] == m.ZERO and not any(any(q) for q in t["theta3_adjoints"])
+
+
+def test_r6000_full_gauge_anomalies_cancel(tables):
+    for t in tables.values():
+        g = m.gauge_anomalies(t)
+        assert g["cubic"] == [0, 0, 0]
+        assert all(v == m.ZERO for v in g["mixed"]) and g["grav"] == m.ZERO
+        assert g["abelian_cubic_nonzero"] == 0
+
+
+def test_r6001_three_families_integer_charges_and_levels(tables):
+    for t in tables.values():
+        assert t["ky_counts"] == {Fr(10, 3): 18, Fr(22, 3): 144}
+        # R2180 level map at k = 2: k_Y in 4N - 14/3
+        assert all((k + Fr(14, 3)) % 4 == 0 for k in t["ky_counts"])
+        assert len(t["witnesses"]) == 18
+        for wit in t["witnesses"]:
+            c, w, y = wit
+            content = m.sm_content(t, wit)
+            assert m.chiral_index(content) == {k: 3 for k in m.ONE_FAMILY}
+            assert m.charges_integral(content)
+            an = m.sm_anomalies(content)
+            assert an.pop("doublets") % 2 == 0 and not any(an.values())
+            assert m.k_y(t, wit) == Fr(10, 3)
+            # the third factor is a pure family symmetry: its antitriplets have Y = 0
+            assert all(m.dot(q, y) == 0 for q in t["antitriplets"][3 - c - w])
+
+
+def test_r6001_canonical_content(tables):
+    t = tables[str(("2/3", "0", "2/3", "2/3", "2/3", "2/3"))]
+    content = m.sm_content(t, t["witnesses"][0])
+    assert dict(content) == {
+        (3, 2, Fr(1, 6)): 6, (-3, 2, Fr(-1, 6)): 3,
+        (3, 1, Fr(-1, 3)): 6, (-3, 1, Fr(1, 3)): 9, (-3, 1, Fr(-2, 3)): 3,
+        (1, 2, Fr(-1, 2)): 8, (1, 2, Fr(1, 2)): 5,
+        (1, 1, Fr(1)): 5, (1, 1, Fr(-1)): 2, (1, 1, Fr(0)): 69,
+        (1, 3, Fr(0)): 2, (8, 1, Fr(0)): 2,
+    }
+
+
+def test_r6002_quartic_texture(tables):
+    for t in tables.values():
+        for c, w, y in t["witnesses"]:
+            f = 3 - c - w
+            tr = m.neutral_triples(t, c, w)
+            bl = m.blocks(tr)
+            assert len(tr) == 18 and len(bl) == 3
+            assert all(m.is_latin_block(tr, b) for b in bl)
+            kinds = sorted(
+                tuple(tuple({m.dot(t["antitriplets"][s][i], y) for i in b[n]})
+                      for n, s in enumerate((c, w, f))) for b in bl)
+            up = ((Fr(-2, 3),), (Fr(2, 3),), (Fr(0),))
+            down = ((Fr(1, 3),), (Fr(-1, 3),), (Fr(0),))
+            assert kinds == sorted([up, down, down])
+
+
+def test_r6002_h_momentum():
+    assert m.h_momentum_ok([m.R_THETA3] + [m.R_THETA1] * 3)       # T.C.W.F, one step in plane 3
+    assert m.h_momentum_ok([m.R_THETA3, m.R_THETA3, m.R_PLANE[2]])  # T (theta^3) with conj T
+    assert not m.h_momentum_ok([m.R_THETA3, m.R_THETA3, m.R_PLANE[1]])
+    assert m.h_momentum_ok([m.R_PLANE[1], m.R_PLANE[2], m.R_PLANE[3]])
+    assert not m.h_momentum_ok([m.R_PLANE[1]] + [m.R_THETA1] * 3)
+
+
+def test_r6003_rank_of_the_texture():
+    assert [m.yukawa_rank(1, k) for k in (1, 2, 3)] == [1, 2, 2]
+    assert m.yukawa_rank(2) == 2 and m.yukawa_rank(3) == 3
+
+
+def test_r6004_lepton_terms(tables):
+    for t in tables.values():
+        for _c, w, y in t["witnesses"][:6]:
+            lep = m.lepton_triples(t, w)
+            assert sorted(len(v) for v in lep.values()) == [1] * 6 + [3]
+            assert len(lep[m.ZERO]) == 3
+            # with the neutral singlet each Y = 2/3 antitriplet (e^c, H_u) enters exactly once
+            plus = [i for tr in lep[m.ZERO] for i in tr
+                    if m.dot(t["antitriplets"][w][i], y) == Fr(2, 3)]
+            assert len(set(plus)) == 3
+            for trs in lep.values():
+                for tr in trs:
+                    ys = sorted(m.dot(t["antitriplets"][w][i], y) for i in tr)
+                    assert ys == [Fr(-1, 3), Fr(-1, 3), Fr(2, 3)]

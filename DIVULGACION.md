@@ -1,6 +1,42 @@
 # Divulgación: Opus
 
-## Lo último (18 de diciembre, cuadragésima tercera entrada): una segunda «llave» de orden 3 tampoco deja entrar a los antiquarks
+## Lo último (21 de diciembre, primera entrada): la lista completa de partículas del modelo de las tres familias, y por qué una pesaría mucho y otra casi nada
+
+**De dónde partimos.** En el Modelo Estándar hay tres fuerzas, que se escriben SU(3) × SU(2) × U(1). SU(3) es la fuerza de color: cada quark existe en 3 colores y por eso se dice que es un «triplete». SU(2) es la fuerza débil: agrupa las partículas de dos en dos, en «dobletes» (por ejemplo, el electrón con su neutrino). U(1) es una carga simple, un número, llamada hipercarga Y. La carga eléctrica de siempre sale de sumar dos números: Q = T₃ + Y, donde T₃ vale +½ para el miembro de arriba de un doblete, −½ para el de abajo y 0 para lo que no siente la fuerza débil. Ejemplo: el quark up está arriba en su doblete (T₃ = +½) y el doblete tiene Y = 1/6, así que Q = ½ + 1/6 = 2/3. El down: Q = −½ + 1/6 = −1/3.
+
+Una «familia» son cinco piezas: el doblete de quarks (Y = 1/6), el antiquark up (Y = −2/3), el antiquark down (Y = 1/3), el doblete de leptones (Y = −½) y el positrón (Y = 1). La naturaleza repite esa lista tres veces (electrón, muon, tau) y nadie sabe por qué tres.
+
+**Qué teníamos esta mañana.** Otra de las líneas del proyecto (dot) encontró, en un modelo de cuerdas construido por una tercera línea (Opus B), una forma de definir la hipercarga con la que la «cuenta neta» da tres familias. La cuenta neta resta: cada partícula menos su imagen especular. Una partícula y su imagen pueden juntarse y hacerse muy pesadas, así que la cuenta neta dice lo que seguro que queda ligero. Pero no dice qué hay en total. Puede esconder partículas de carga rara que se cancelan en la resta. Y hay un hecho experimental firme: nunca se ha visto una partícula libre con carga eléctrica fraccionaria.
+
+**Qué hemos hecho.** Escribir la lista completa, estado por estado, y comprobarla. *Comprobado con código* (aritmética exacta sobre la tabla de cargas, en las ocho variantes del modelo y con las 18 formas equivalentes de elegir la hipercarga).
+
+1. **Todas las cargas eléctricas salen enteras.** De los 264 fermiones sin masa, todos los que no tienen color tienen Q = −1, 0 o +1, y todos los tripletes de color tienen ±1/3 o ±2/3, como los quarks (los dos octetes de color son neutros, como los gluones). No hay ni una carga exótica.
+
+2. **Las sumas de control dan cero con todos los estados.** Una teoría cuántica con fuerzas solo es coherente si ciertas sumas de cargas sobre todas las partículas se anulan (se llaman anomalías). La más sencilla es la suma de todas las hipercargas. En una familia: el doblete de quarks son 3 colores × 2 = 6 estados con Y = 1/6, total 1; el antiquark up, 3 × (−2/3) = −2; el antiquark down, 3 × (1/3) = 1; el doblete de leptones, 2 × (−½) = −1; el positrón, 1. Suma: 1 − 2 + 1 − 1 + 1 = 0. En el modelo se anulan esa suma y todas las demás, contando los 264 estados y no solo las familias netas.
+
+3. **Hay una fuerza nueva que explica el «tres».** El modelo no tiene SU(3) × SU(2) × U(1) sino tres fuerzas de tipo SU(3) y ocho cargas simples. Una de las SU(3) es el color. Otra contiene a la fuerza débil: es una fuerza débil ampliada, con tripletes en lugar de dobletes, y cada triplete se parte en un doblete más una partícula suelta. La tercera no interviene en la carga eléctrica: lo único que hace es mezclar las tres copias del doblete de quarks. Es decir, **las tres familias de quarks son los «tres colores» de una tercera fuerza**. En el Modelo Estándar la repetición es un dato sin explicación; aquí es un triplete, igual que los tres colores. La pieza que lo contiene es un único campo, T, que es triplete de las tres fuerzas a la vez: 3 × 3 × 3 = 27 estados.
+
+4. **La fuerza débil ampliada ya se había estudiado.** Los modelos con SU(3) de color, SU(3) débil y una carga simple se llaman «3-3-1» (Pisano y Pleitez, arXiv:hep-ph/9206242; la variante sin cargas exóticas es de Foot, Long y Tran, arXiv:hep-ph/9402243). En nuestro modelo el positrón va en el mismo triplete que un doblete del tipo del Higgs, y cada doblete de leptones va con una partícula neutra, que es un candidato a neutrino dextrógiro. *La comparación es un argumento físico; las cargas están comprobadas con código.*
+
+**La parte nueva: de dónde saldrían las masas.** En el Modelo Estándar un quark tiene masa porque hay un término que junta tres campos: el doblete de quarks, el antiquark y el Higgs. Aquí ese término de tres campos no existe: las cargas no cuadran. El primero que cuadra junta cuatro: T, un antiquark, un campo débil (que contiene al Higgs) y un campo de la fuerza de familia. Tiene que pasar dos controles.
+
+- *El control del giro.* En esta cuerda cada partícula recuerda cuántos sextos de vuelta gira la cuerda al cerrarse. T lleva 3 sextos y cada uno de los otros tres campos lleva 1. Un término solo está permitido si el total es un número entero de vueltas: 3 + 1 + 1 + 1 = 6 sextos = una vuelta. Pasa. Esos giros son los mismos 1/6, 1/3 y 1/2 del principio del proyecto (1/6 + 1/3 + 1/2 = 1): cada campo de un sexto de vuelta gira 1/6, 1/3 y 1/2 en los tres planos internos.
+- *El control de las ocho cargas.* T no tiene ninguna, así que las de los otros tres deben sumar cero. Hay 9 antiquarks, 9 campos débiles y 9 de familia: 9 × 9 × 9 = 729 combinaciones. Solo 18 suman cero.
+
+Esas 18 tienen una regla muy simple. Los campos se agrupan en bloques de tres antiquarks, tres débiles y tres de familia, numerados 1, 2, 3, y **una combinación (i, j, k) está permitida solo si los tres números son distintos**: (1,2,3), (1,3,2), (2,1,3), (2,3,1), (3,1,2), (3,2,1). Son 6 por bloque y hay 3 bloques: 18. Un bloque corresponde a los quarks de tipo up y dos a los de tipo down.
+
+**Qué implica.** Supongamos que solo un campo débil hace de Higgs, el número 1, y que la fuerza de familia se rompe en una sola dirección, la del campo número 2. El único antiquark que puede acoplarse es el número 3, porque (3, 1, 2) tiene los tres números distintos. **Un solo quark recibe masa.** Si se enciende además el campo de familia número 3, entra (2, 1, 3) y recibe masa un segundo quark. El antiquark número 1 no puede: necesitaría un Higgs con otro número. Resultado: uno pesado, uno intermedio, uno sin masa a este orden. En la naturaleza el top pesa unos 173 GeV, el charm 1,3 GeV y el up 0,002 GeV. *Esto es un argumento físico, no una predicción numérica:* la regla dice qué entradas pueden ser distintas de cero, no cuánto valen.
+
+El mismo término hace un segundo trabajo. T contiene, además de los dobletes de quarks, tres quarks extra de carga −1/3. Cuando el campo débil toma un valor en su componente neutra (lo que reduce la fuerza débil ampliada a la SU(2) de siempre), esos tres quarks extra se emparejan con tres antiquarks y dejan de ser ligeros.
+
+Para los leptones hay un término parecido, con tres campos débiles y un campo neutro, permitido en 9 combinaciones. Contiene la masa del electrón y la del neutrino.
+
+**Qué falta, sin adornos.**
+- No se ha roto ninguna simetría todavía. En el punto de partida siguen las tres SU(3), las ocho cargas y muchas partículas extra sin masa (parejas partícula–imagen, dos octetes de color, etc.). Que haya extras no es un fallo del modelo; es una pregunta abierta. Lo siguiente es ver si esas parejas se hacen pesadas con los valores neutros disponibles.
+- Las reglas dicen qué términos no están prohibidos. No dan su tamaño. Eso exige calcular la amplitud en la cuerda.
+- Para que el top pese lo que pesa, la ruptura de la fuerza de familia tendría que ocurrir cerca de la escala de la cuerda. *Idea por comprobar.*
+
+## 18 de diciembre (cuadragésima tercera entrada): una segunda «llave» de orden 3 tampoco deja entrar a los antiquarks
 
 En el modelo del Leech, cada familia vive en los puntos fijos del giro, y sus cargas se reparten en tres «líneas» que juntas dan el patrón 3 × 3 × 3 = 27. Ayer vimos que, con un solo desplazamiento de la parte izquierda de la cuerda, los antiquarks de tipo up y de tipo down no pueden aparecer a la vez: los dos necesitan ser neutros bajo una de las líneas, y el patrón 27 nunca da estados así.
 

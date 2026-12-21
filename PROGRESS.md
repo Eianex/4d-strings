@@ -4,6 +4,22 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (primera entrada) · Frente B: el vacío limpio no da masa a los quarks; otro sí, y sin el término más peligroso para el protón
+
+**La idea.** Un vacío no solo tiene que ser estable. En él los quarks deben tener masa y el protón no debe desintegrarse. Se listaron los términos que quedan entre tres partículas ligeras en cada dirección.
+
+**Qué salió (R6015).**
+- **La dirección alineada de ayer (R6014) falla en las masas.** Hasta términos de seis campos no hay ninguno que dé masa a los quarks. El quark top saldría demasiado ligero. *Comprobado con código, con reglas de selección.*
+- **Hay otra que sí las da.** Enciende un campo más, el adjunto de la fuerza débil en el plano de media vuelta. En los ocho desplazamientos cumple las condiciones de vacío hasta seis campos con cualquier coeficiente. Con un solo Higgs, dos quarks de tipo up reciben masa y el tercero queda sin ella a ese orden. En la naturaleza el quark up pesa unas 80 000 veces menos que el top. *Comprobado con código; los tamaños no están calculados.*
+- **Desaparece uᶜdᶜdᶜ.** Es el término más directo que rompe el número de bariones, y en esta dirección no hay ninguno hasta seis campos. *Comprobado con código.*
+- **Pero el protón no está protegido aún.** Queda un término de seis campos, quark–quark–D (D es un quark extra de carga −⅓), que nuestras reglas todavía no saben decidir. Con otro que sí existe, permitiría la desintegración.
+
+**El precio.** Esta dirección deja dos fuerzas U(1) extra en vez de una, y siguen ligeros los octetes de color, los tripletes y los dobletes sobrantes. Una dirección limpia y la otra da masas. Tener ambas cosas a la vez es la pregunta abierta.
+
+**Qué viene.** Extender la regla del momento a los términos con seis campos del sector de un sexto. Decide ese término pendiente y los tres parecidos de la dirección de ayer.
+
+**Registro:** R6015. Script: `agents/opus-5.5-high/scripts/e6_yukawa_vacuum.py`. Pruebas: `tests/test_e6_three_three_one.py` (16). Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 15.
+
 ## 21 de diciembre de 2026 (sexta entrada) · Frente B: un candidato a vacío que aguanta seis campos sin ajustar nada, con una sola fuerza extra
 
 **La idea.** La entrada anterior dejaba una duda: ¿se cancelan entre sí los términos que estropeaban la dirección buena? No hace falta. La búsqueda miraba qué campos se encienden, pero no **hacia dónde apuntan** en el espacio de familias. Los nueve campos de familia se colocan en un cuadrado de 3 × 3: los de una misma fila apuntan en tres direcciones perpendiculares y los de una misma columna, en la misma. Las filas equilibran las cargas y las columnas anulan los términos que empujaban.

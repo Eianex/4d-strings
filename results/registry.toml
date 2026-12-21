@@ -16895,3 +16895,14 @@ state = "active"
 date = "2026-12-21"
 depends_on = ["R6008", "R6011", "R6013"]
 evidence = ["agents/opus-5.5-high/scripts/e6_aligned_vacuum.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6015"
+title = "E6 transposition witness: quark Yukawas against baryon-number violation on the flat directions. On the aligned direction R6014 there is no T.C.W coupling (no quark Yukawa, no QLd) up to degree 6, and three u d d terms at degree 6 that the momentum rule does not cover. With the weak adjoint A0_w of plane 3 on, in all 8 shifts there is a direction with six family antitriplets and four charged singlets, exactly D-flat (|vev|^2 in 1..4) and F-flat to degree 6 for any coefficients, leaving SM x U(1)' x U(1): the cubic T1.Tb.A0_w removes the plane-1 trifundamental, the three light Q sit in the theta^3 one, Q u H appears at degree 5 with rank 2 for one Higgs (one massless up quark at this order), Q d H at degrees 5 and 6, and there is no u d d up to degree 6 (a single A0_w enters it as a trace). Baryon number is NOT shown to be safe: one T.T.T.F.F.F term of degree 6, not covered by the momentum rule, contains Q Q D. Only 3 Q pairs and 3 D pairs are massive to degree 6. Selection rules only"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6008", "R6009", "R6014"]
+evidence = ["agents/opus-5.5-high/scripts/e6_yukawa_vacuum.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]

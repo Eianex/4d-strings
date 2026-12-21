@@ -108,7 +108,7 @@ def weight(field, k, fam_axis):
     return [float(3 * x) for x in field.q] + [e[0] - e[1], e[1] - e[2]]
 
 
-def first_degree(neu, frame, dirs, extra, cap=60):
+def first_degree(neu, frame, dirs, extra, cap=60, start=3):
     """Smallest degree of a monomial (switched-on fields)^k times the components in ``extra``."""
     mo = neu.model
     on = [(mo.fs[mo.name[s]], ()) for s, _ in frame]
@@ -131,7 +131,7 @@ def first_degree(neu, frame, dirs, extra, cap=60):
     rhs.append(3 - len(extra))
     rows.append([*[1] * nv, *[0] * 8])
     c = np.r_[np.ones(nv), np.zeros(8)]
-    lo, hi = np.array([*rhs, 3 - len(extra)]), np.array([*rhs, cap])
+    lo, hi = np.array([*rhs, start - len(extra)]), np.array([*rhs, cap])
     res = milp(c, constraints=LinearConstraint(np.array(rows, float), lo, hi),
                integrality=np.ones(nv + 8), bounds=Bounds(0, cap))
     return None if res.status else round(res.fun) + len(extra)

@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: ocho soportes con la terna desnuda integrada
+
+La terna aporta entre −1.79 y −1.77×10^92 en la proyección compartida. Los otros siete más la terna no se cancelan, con coeficientes +1 y ramas fijas: el subtotal supera 1.09×10^92 antes del término positivo de CCAA. El intercambio axial exacto reduce los nueve pares restantes a cinco representantes.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-TERNA-OCHO-SOPORTES.md).
+
 ## SU9 estrella: se reduce el nodo mixto de la terna desnuda
 
 Los residuos izquierdos de cada par cruzado exterior son opuestos, con las nueve ramas aún libres. Su combinación elimina el núcleo de Cauchy a orden crítico y se reduce al producto de dos partes finitas de un punto. Esto prepara la contracción de ordinarios; aún no añade la terna al subtotal.

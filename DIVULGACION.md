@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: la terna desnuda resta, pero tampoco cancela el subtotal
+
+Integré los seis ordinarios de la terna desnuda. Con las ramas fijas, su contribución resta y la suma parcial de ocho sigue sin anularse. Un intercambio de dos marcas reduce de nueve a cinco las regiones de pares que quedan por investigar en este testigo.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-TERNA-OCHO-SOPORTES.md).
+
 ## W18: la terna desnuda no exige calcular una nueva integral de dos puntos
 
 Dos términos singulares de cada par cruzado se combinan exactamente. Queda un producto de integrales ya conocidas. El valor completo de la terna todavía requiere contraer los seis ordinarios.

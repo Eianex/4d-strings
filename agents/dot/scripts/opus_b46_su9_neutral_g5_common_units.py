@@ -13,6 +13,7 @@ import opus_b46_su9_neutral_g5_four_shape as fo
 import sympy as sp
 from flint import acb, acb_mat, arb, ctx
 from opus_b46_su9_neutral_g5_angular_jet import CASES, POINT
+from opus_b46_su9_neutral_g5_bare_exterior_left import T as BARE_T
 from opus_b46_su9_neutral_g5_crossed_complete import add, physical
 from opus_b46_su9_neutral_g5_crossed_exterior_grid import interpolate_chart, read
 from opus_b46_su9_neutral_g5_crossed_exterior_moments import grouped, moments, right_slope
@@ -29,7 +30,7 @@ from opus_b46_su9_neutral_g5_outer_full import tensors
 A_SLOTS = (16, 17)
 U_SLOTS = {3, 7, 11, 15, 16, 17}
 MIXED = (PRIMARY, PARTNER)
-SUPPORT = (*CASES, fo.S, AA, CC_SUPPORT, *(fibre.support for fibre in MIXED))
+SUPPORT = (*CASES, fo.S, AA, CC_SUPPORT, *(fibre.support for fibre in MIXED), BARE_T)
 
 
 def weight(i):
@@ -96,6 +97,10 @@ def restoration(k, coordinates=POINT):
             right(i, j, R[i][j] + fo.WEIGHT[i, j][1])
         for a, c in ((17, 3), (16, 7)):
             add_factor(a, c, 1, 1)  # divide out the kernel 1/(a-c)
+    elif k == 7:
+        for i, j in combinations(sorted(S), 2):
+            left(i, j, L[i][j] + F(5, 6))
+            right(i, j, R[i][j] + F(5, 6))
     elif k in (5, 6):
         weights = MIXED[k - 5].weight
         for i, j in combinations(sorted(S), 2):
@@ -169,6 +174,15 @@ def numeric_restoration(k, variant):
             for i, j in combinations(sorted(S), 2)
         )
         poles = (u[17] - u[3]) * (u[16] - u[7])
+    elif k == 7:
+        import opus_b46_su9_neutral_g5_bare_exterior_left as bare_fibre
+
+        u = bare_fibre.fixture(
+            *(((60, 57, 83, 97, 13, 23), 4), ((79, 87, 101, 131, 89, 139), 7))[variant]
+        )
+        ml = bare_fibre.internal(L, u) * bare_fibre.external(L, u, branch, poles=True)
+        mr = bare_fibre.internal(R, u) * bare_fibre.external(R, u, branch)
+        poles = (u[16] - u[7]) * (u[17] - u[3])
     elif k in (5, 6):
         import opus_b46_su9_neutral_g5_mixed_ca_exterior as ca_fibre
 
@@ -221,7 +235,7 @@ def numeric_restoration(k, variant):
         ml *= a_factor(L, branch, S, oa, u, True, u[oc]) * c_factor(L, branch, S, oc, u)
         mr *= a_factor(R, branch, S, oa, u, False, u[oc]) * c_factor(R, branch, S, oc, u)
         poles = (a - c) * (u[oa] - u[oc])
-    if k not in (3, 4, 5, 6):
+    if k not in (3, 4, 5, 6, 7):
         ml *= axial_weight(L, branch, S, u)
         mr *= axial_weight(R, branch, S, u)
     ans = rat(F(poles, 1) / ml / mr)
@@ -269,6 +283,15 @@ def ccaa_axial(C):
     )
 
 
+def ledger_ratio(ledgers, i, j):
+    def difference(a, b):
+        return {
+            k: a.get(k, 0) - b.get(k, 0) for k in a.keys() | b.keys() if a.get(k, 0) != b.get(k, 0)
+        }
+
+    return tuple(difference(a, b) for a, b in zip(ledgers[i], ledgers[j], strict=True))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify-cross", action="store_true")
@@ -279,7 +302,9 @@ def main():
     parser.add_argument("--verify-cc", action="store_true")
     parser.add_argument("--verify-ca", action="store_true")
     parser.add_argument("--verify-ca-partner", action="store_true")
+    parser.add_argument("--bare-directory", type=Path)
     opt = parser.parse_args()
+    opt.verify_ca_partner = opt.verify_ca_partner or opt.bare_directory is not None
     opt.verify_ca = opt.verify_ca or opt.verify_ca_partner
     opt.verify_cc = opt.verify_cc or opt.verify_ca
     opt.verify_aa = opt.verify_aa or opt.verify_cc
@@ -289,7 +314,9 @@ def main():
     norms = []
     ledgers = []
     for k in range(
-        7
+        8
+        if opt.bare_directory is not None
+        else 7
         if opt.verify_ca_partner
         else 6
         if opt.verify_ca
@@ -379,10 +406,14 @@ def main():
         )
 
     if opt.verify_cc:
+        assert ledger_ratio(ledgers, 4, 2) == (
+            {},
+            {(i, i): F(-2) for i in ref.STATE[1] - set(BARE_T)},
+        )
         from opus_b46_su9_neutral_g5_double_c_exterior import integrate
 
         assert norms[4].overlaps(norms[2])
-        print("CC and CCAA exponent ledgers coincide", ledgers[4] == ledgers[2], flush=True)
+        print("CC/CCAA differ only by the common branch unit-phase product", flush=True)
         vv = -integrate() * norms[4] / abs(norms[2])
         cc_coeff = (U.conjugate() * vv).real
         assert arb("2.0626e87") < cc_coeff < arb("2.0628e87")
@@ -399,6 +430,9 @@ def main():
         )
 
     if opt.verify_ca:
+        assert ledgers[5] == ledgers[0]
+        if opt.verify_ca_partner:
+            assert ledgers[6] == ledgers[0]
         from opus_b46_su9_neutral_g5_mixed_ca_exterior import integrate
 
         def ca_project(k):
@@ -420,6 +454,26 @@ def main():
             assert arb("8.6e90") < partner < arb("9.2e90")
             assert subtotal + partner > arb("2.88e92")
             print("Seven-support lower bound > 2.88e92", flush=True)
+
+    if opt.bare_directory is not None:
+        from opus_b46_su9_neutral_g5_bare_exterior_contract import fibre
+
+        assert ledger_ratio(ledgers, 7, 3) == (
+            {},
+            {(i, i): F(-2) for i in ref.STATE[1] - set(BARE_T)},
+        )
+        first, _ = ledger_ratio(ledgers, 0, 2)
+        second, _ = ledger_ratio(ledgers, 7, 2)
+        assert second == {k: 2 * v for k, v in first.items()}
+        assert norms[7].overlaps(norms[3])
+        vbare = (U.conjugate() * fibre(opt.bare_directory)).real
+        bare = vbare * norms[7] / abs(norms[2])
+        full = b + aa + 6264 * cc_coeff + ca + partner + bare
+        assert arb("-1.79e92") < bare < arb("-1.77e92")
+        assert full > arb("1.09e92")
+        print(
+            "Bare in the common functional", bare, "eight-support lower bound > 1.09e92", flush=True
+        )
 
 
 def aa_projection(U, ratio, recompute):

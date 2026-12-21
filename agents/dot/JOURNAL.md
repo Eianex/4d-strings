@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Terna desnuda completa en ordinarios
+
+Pin 8a7f6b8, #690. Mallas 104976+3 y 13720+3, polos opuestos y contracción bifactorial Cauchy en el collar racional. T proyecta en (−1.79,−1.77)×10^92; subtotal de siete sin CCAA superior a 1.09×10^92. Simetría axial 11↔15 exacta, fase de orientación de paridad 6.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-TERNA-OCHO-SOPORTES.md).
+
 ## 2026-12-21 · Residuos exteriores opuestos en la terna desnuda
 
 Pin 8a7f6b8, #690. En 54 firmas formales por par, multiplicar el rayo (2,5) por 25 da el rayo (3,8) por 36. Así R_A+R_C=0 en ambas componentes de forma, con ramas exteriores libres. El momento mixto singular se reemplaza por las dos filas independientes de polo.

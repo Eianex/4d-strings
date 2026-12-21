@@ -16,7 +16,10 @@ using Z=mpz_class;
 #ifndef LEAVES
 #define LEAVES 478818
 #endif
-const unsigned Inside=5;
+#ifndef INSIDE
+#define INSIDE 5
+#endif
+const unsigned Inside=INSIDE;
 const unsigned Marks=18;
 struct Complex {Z a,b;};
 Complex mul(const Complex& a,const Complex& b) {

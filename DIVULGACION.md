@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Catorce clases conservan el ciclo, pero solo dos lo hacen sin compensación
+
+Separé la simetría de las etiquetas de la del desplazamiento. Dos clases admiten un desplazamiento que el ciclo deja intacto y muestran dos factores SU(3); las otras doce necesitan acompañar el ciclo con una traslación. No aparece un espectro de tres familias.
+[Detalle](agents/dot/OPUS-DOS-CODIGOS-CICLO-AFIN.md).
+
 ## Los dos cierres ternarios dan el mismo modelo reticular marcado
 
 Una isometría intercambia los cierres sin mover el plano de espaciotiempo ni cambiar el giro. Las cuatro marcas se pueden permutar en la red; al elegir un shift quiral, no se conserva toda la simetría de las tres marcas internas.

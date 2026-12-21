@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Levantamiento afín del ciclo y espectros de las 14 clases
+
+#795, b58f6f5. Mod I* hay 14 clases fijas; mod I y con representante punto a punto solo 2. El sistema de signos simultáneos de g y c tiene rango 30 y solución estándar; las 14 admiten compensador afín de orden tres. Dos espectros enriquecidos tienen 12 raíces, A₂² y nueve pesos quirales en sector 1. No se verificaron fases torcidas de un orbifold mixto.
+[Detalle](OPUS-DOS-CODIGOS-CICLO-AFIN.md).
+
 ## 2026-12-21 · Equivalencia y simetrías marcadas de los vecinos
 
 #795. Matriz racional exacta entre los dos vecinos, fija K y conmuta con w. Bijección de 80 clases quirales. Imagen S₄ en el centralizador ambiental; orden tres interno con 14 shifts fijos. S₃ inducido con 7 órbitas dobles, 11 séxtuples y ningún fijo común.

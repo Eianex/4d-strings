@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Dos códigos 6A: del ciclo de clases al ciclo afín
+
+Solo dos de las catorce clases quirales fijas admiten shift estrictamente fijo. Un levantamiento afín de orden tres existe en las catorce, con cociclo de red compatible. En los dos casos estrictos se ven dos SU(3) de nivel 2 y nueve pesos quirales, no tres familias del Modelo Estándar.
+[Detalle](agents/dot/OPUS-DOS-CODIGOS-CICLO-AFIN.md).
+
 ## Dos códigos 6A: isometría de los dos cierres y levantamiento de S₄
 
 Los vecinos con tetracódigo completo son isométricos con K y w marcados. Tres isometrías del centralizador realizan S₄ sobre las cuatro marcas. En las 80 clases quirales, el S₃ interno inducido da siete órbitas de tamaño 2 y once de tamaño 6.

@@ -52,6 +52,24 @@ def hermite(branch, numerator):
     return S, R
 
 
+def hermite_node_pole(branch):
+    """Primitive of z^-1 P^-4/3: algebraic S and period R+r/z."""
+    ff = [acb_poly([-z, 1]) for z in branch]
+    P = acb_poly([1])
+    for f in ff:
+        P *= f
+    S = acb_poly()
+    for z, f in zip(branch, ff, strict=True):
+        base, rem = divmod(P, f)
+        assert all(c.contains(0) for c in rem.coeffs())
+        S += (-3 / (z * base(z) ** 2)) * base
+    r = 1 / P(0)
+    Z = acb_poly([0, 1])
+    R, rem = divmod(1 - r * P - Z * (S.derivative() * P - S * P.derivative() * (acb(1) / 3)), Z * P)
+    assert all(c.contains(0) for c in rem.coeffs())
+    return S, R, r
+
+
 def _form(edge, t, check=False):
     a, h, ends = edge
     X, Y = t**6, (1 - t) ** 6
@@ -181,7 +199,7 @@ class Panel:
         return self.center + self.half * x
 
 
-def atlas(edge, Rpoly, p, q, count, K, R0, c_bar_poly=None, profiles=None):
+def atlas(edge, Rpoly, p, q, count, K, R0, c_bar_poly=None, profiles=None, residue=None):
     panels = []
     A0, C0, H0 = acb(0), acb(0), acb(0)
     unit = acb_series([0, 1], prec=K + 2)
@@ -195,6 +213,9 @@ def atlas(edge, Rpoly, p, q, count, K, R0, c_bar_poly=None, profiles=None):
             data = _form(edge, s, check)
             z = data[0]
             Rz = _horner(Rpoly.coeffs(), z)
+            if residue is not None:
+                a, h, _ = edge
+                Rz += residue * data[3] / (a * (1 - s) ** 6 + (a + h) * s**6)
             cw = (
                 _weight(edge, data, F(5, 6))
                 if profiles is None
@@ -214,7 +235,7 @@ def atlas(edge, Rpoly, p, q, count, K, R0, c_bar_poly=None, profiles=None):
         coeff = payload(mid + step * unit)
         M = payload(mid + step * disk, True)
         if not all(c.is_finite() for c in M):
-            raise ArithmeticError(("atlas analytic", k))
+            raise ArithmeticError(("atlas analytic", edge[:2], k, M))
         prim = []
         for f, b in zip(coeff, M, strict=True):
             pp = acb_poly([0] + [step * f[j] / (j + 1) for j in range(K)])

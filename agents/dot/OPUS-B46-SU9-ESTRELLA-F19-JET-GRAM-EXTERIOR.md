@@ -16,7 +16,7 @@ ordinarias: A, C y los dos axiales. Se fijan las
 nueve ramas exteriores y el nodo 0. Se extraen
 en cada quiralidad los factores con exponentes
 \(-1/2\) en el nodo, \(-1/2\) en rama–A y
-\(-5/6\) en rama–C. A la izquierda se extrae
+\(-5/6\) en rama–C y rama–axial (ambos son de tipo C). A la izquierda se extrae
 además \(1/(a-c)\), el polo cruzado **exterior**.
 Los pisos de pares rama–ordinario y entre
 ordinarios impiden otros polos. En particular

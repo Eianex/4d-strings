@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Anclas cruzadas d=0 certificadas
+
+Pin 8a7f6b8, #690. Hermite con residuo 1/P(0); anclar V en 0 cancela el logaritmo de G entre bancos. 28 anclas Arb en dos cartas y 12 controles archivados de grado positivo.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-ANCLAS-CRUZADAS.md).
+
 ## 2026-12-21 12:07 UTC · Jet cruzado: filas del nodo y anclas de Cauchy
 
 Pin 8a7f6b8, #690. Once filas Arb A/C; las siete C tienen contraste independiente por Stokes. Techo 1519 por forma. Constantes mod 1009: X=95, Y=992; inversión conjunta traslada las 28 anclas al grado 11 de un banco sin nodo. Próximo: calcular anclas y reconstruir tensor dinámico.

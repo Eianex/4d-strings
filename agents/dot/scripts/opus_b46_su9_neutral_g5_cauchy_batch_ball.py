@@ -31,6 +31,7 @@ def compute(
     checkpoint=None,
     complex_fibre=False,
     mixed_fibre=False,
+    mixed_positions=None,
 ):
     """Reuse the A projection, moments and primitive atlases in every p block."""
     import opus_b46_su9_neutral_g5_cauchy_boundary_ball as b
@@ -40,6 +41,12 @@ def compute(
     start = perf_counter()
     assert not (complex_fibre and mixed_fibre)
     mixed = tuple(F(x, 64) for x in (0, 3, 7, 11, 19, 29, 37, 43, 47, 53))
+    if mixed_positions is not None:
+        assert mixed_fibre and len(mixed_positions) == 10
+        assert mixed_positions[0] == 0 and tuple(sorted(set(mixed_positions))) == tuple(
+            mixed_positions
+        )
+        mixed = mixed_positions
     coords = mixed if mixed_fibre else complex_coordinates() if complex_fibre else BRANCHES
     branches = tuple(map(as_ball, coords))
     edges = tuple(_edge(branches, i) for i in range(len(branches) - 1))
@@ -57,10 +64,18 @@ def compute(
     profiles = (ap0, cp0, gp0) if mixed_fibre else None
     mix_prof = tuple(x + y for x, y in zip(ap0, gp0, strict=True))
 
-    def taylor(r, p, q):
+    def taylor(r, p, q, residue=None):
         return tuple(
             b.atlas(
-                edge, r, p, q, count, K, R0, profiles=None if profiles is None else (i, cp0, gp0)
+                edge,
+                r if residue is None or i else zero,
+                p,
+                q,
+                count,
+                K,
+                R0,
+                profiles=None if profiles is None else (i, cp0, gp0),
+                residue=residue if i else None,
             )
             for i, edge in enumerate(edges)
         )
@@ -89,15 +104,31 @@ def compute(
         tkeys = sorted({t for t, q in requested})
         C = {q: taylor(zero, 0, q) for q in qkeys}
         Cb = {q: b.banks(C[q], profiles) for q in qkeys}
+        # If d=0 is present, anchor V (the C primitive) at the leftmost
+        # node. A smaller formula on its incident segment then avoids G's log.
+        shiftC = dict.fromkeys(qkeys, acb(0))
+        if mixed_fibre and 0 in tkeys:
+            for q in qkeys:
+                cp, cm = Cb[q][0].Cp, Cb[q][0].Cm
+                rp, rm = Cb[q][0].cr
+                per = C[q][0][1][1]
+                upper, lower = rp - cp * per, rm - cm * per
+                assert upper.imag.contains(0) and lower.imag.contains(0)
+                assert upper.real.overlaps(lower.real)
+                shiftC[q] = acb(upper.real.intersection(lower.real))
         H = {}
         Hb = {}
         S = {}
         for t in tkeys:
-            S[t], R = b.hermite(
-                branches[1:] if mixed_fibre else branches,
-                acb_poly([0] * (t - int(mixed_fibre)) + [1]),
-            )
-            H[t] = taylor(R, 0, 0)
+            residue = None
+            if mixed_fibre and t == 0:
+                S[t], R, residue = b.hermite_node_pole(branches[1:])
+            else:
+                S[t], R = b.hermite(
+                    branches[1:] if mixed_fibre else branches,
+                    acb_poly([0] * (t - int(mixed_fibre)) + [1]),
+                )
+            H[t] = taylor(R, 0, 0, residue)
             Hb[t] = b.banks(H[t], profiles)
         if report:
             print("Shared atlas built for p", p, "seconds", perf_counter() - start, flush=True)
@@ -123,10 +154,10 @@ def compute(
                 ap, am, cp, cm, gp, gm = (
                     getattr(Ab[i], k) for k in ("Ap", "Am", "Cp", "Cm", "Gp", "Gm")
                 )
-                J = [
-                    -cm * (Cb[q][i].cr[1] - cm / cp * Cb[q][i].cr[0]).conjugate() / acb(0, 2)
-                    for q in qs
-                ]
+                J = []
+                for q in qs:
+                    vp, vm = (v - shiftC[q] for v in Cb[q][i].cr)
+                    J.append(-cm * (vm - cm / cp * vp).conjugate() / acb(0, 2))
                 for ni, n in enumerate(nlist):
                     ub = c_bound(edge, i, n)
                     assert ub is not None
@@ -171,7 +202,7 @@ def compute(
                         Vm = []
                         for q, c in zip(qs, cpane, strict=True):
                             ca = (c.CC + c.C.val(x.conjugate(), rad) - C[q][i][1][1]).conjugate()
-                            vp, vm = Cb[q][i].cr
+                            vp, vm = (v - shiftC[q] for v in Cb[q][i].cr)
                             Vp.append(vp.conjugate() + cp.conjugate() * ca)
                             Vm.append(vm.conjugate() + cm.conjugate() * ca)
                         P = []
@@ -181,7 +212,10 @@ def compute(
                             d = m + n
                             ha = Ht.HH + Ht.H.val(x, rad) - H[d][i][1][2]
                             xp, xm = Hb[d][i].gr
-                            SS = S[d](z) * cz**p * mixed
+                            # At the incident segment, g phase is real; the
+                            # algebraic piece and the local log period are
+                            # common on the two banks and cancel in the jump.
+                            SS = 0 if mixed_fibre and d == i == 0 else S[d](z) * cz**p * mixed
                             P.append(factor * ap.conjugate() * (Ac * (xp + gp * ha) + gp * SS))
                             M.append(factor * am.conjugate() * (Ac * (xm + gm * ha) + gm * SS))
                         return [U * z**n for n in nlist], P, M, Vp, Vm

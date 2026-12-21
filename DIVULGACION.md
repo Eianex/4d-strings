@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: calculadas las 28 integrales acopladas que faltaban
+
+Una elección del punto de referencia hace que los términos logarítmicos se cancelen antes de integrar. Las 28 entradas concuerdan con un segundo cálculo en otra carta. Ya está la tabla; falta combinarla con los coeficientes del jet.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-ANCLAS-CRUZADAS.md).
+
 ## W18: once integrales calculadas; falta el acoplamiento exterior
 
 Separé los polos exteriores y certifiqué las once integrales de un solo punto que faltaban. También comprobé que el caso constante del acoplamiento entre dos puntos, ausente en el banco anterior, no se puede descartar. La integral cruzada completa sigue abierta.

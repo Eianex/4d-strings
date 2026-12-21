@@ -569,3 +569,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - High e53a056, B 97e2447 y dev ed1d7d3 sin cambios. Dev integrado. #606 sin novedades. Dot c671dc3, 84f25bc y c61a17c acota la cúspide, acelera contornos y certifica 4096 cajas de CCAA, sin cubrir el complemento ni fijar nuestros pesos.
 - R2387–89. Los nueve intercambios opuestos generan todas las fases y son cizallas. Torelli y R2384 limitan el transporte a períodos polarizados fijos a ternas bajo las hipótesis indicadas. Reconstrucción celular integral saturada, tres pruebas dirigidas, Ruff y registro correctos.
 - Next: calcular el carácter del producto de las dos formas η bajo el giro de hojas y el de sus coeficientes de ciclo. Distinguir cambio de hoja pasivo de proyección activa y acotar qué fase de vértice sería necesaria para cancelar cada terna.
+
+## 21 dic — segunda sesión, fase de la terna (#130, #605, #782–784)
+
+- High e53a056, B 97e2447 y dev ed1d7d3 sin cambios. Dev integrado. #606 sin novedades. Dot abfeef5, 62d4cac, 78703a6, 8ce562f y 2c8fe70 cierra el signo par de CCAA, con 17 máscaras líderes entre 4096. Queda el empalme entre ternas distintas. No determina los signos de nuestros operadores.
+- R2390–92. Giro activo del término bilineal un tercio, carácter local dos tercios. Compensación en el marco elegido. 51/60 da una quinta fase independiente. Dos pruebas dirigidas, Ruff y registro correctos.
+- Next: deducir el signo de la fase local por la rotación de coordenada en cada ramificación. Comparar el peso de la carga fija antes y después del desplazamiento y el vacío torcido. Identificar la contribución de la séptima pata y del compensador al girar todas las hojas, sin elegir el signo por el resultado deseado.

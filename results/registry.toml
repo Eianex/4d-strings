@@ -16506,3 +16506,39 @@ depends_on = ["R2385", "R2386"]
 claim_issue = 780
 assumptions = ["Cellular three-sheet cover with six branch caps, common vertex gauge, integral cochains"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_axial_cover_cochains", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2390"
+title = "Two fixed axial probes acquire one third of a turn under active sheet rotation"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2374", "R2389"]
+claim_issue = 782
+assumptions = ["Bilinear moving momentum term at fixed basis and fixed projections"]
+evidence = ["tests/test_tri_cycle_block.py::test_axial_left_character", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2391"
+title = "The oriented six-leg pairing supplies the compensating two thirds in every axial label"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2335", "R2385", "R2390"]
+claim_issue = 783
+assumptions = ["Positive local pairing convention only, no claim of the full twisted vertex phase"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2392"
+title = "The external pairing increases the pure transport phase rank from four to five"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2386", "R2391"]
+claim_issue = 784
+assumptions = ["Reduced ordered pure transports, no assumption of uniform physical weights"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]

@@ -1568,3 +1568,75 @@ R2386. Esto identifica la acción sobre diferencias, sin fijar una
 base ortonormal de cargas. El índice 81 de R2385 se refería a pesos
 de hoja independientes, no a una falta de ciclos enteros. Sigue
 pendiente identificar qué pesos y cociclos usa el correlador físico.
+
+## R2390 · Girar los momentos manteniendo fijas las corrientes
+
+**Álgebra exacta, aplicación condicional al término de dos momentos.**
+Usamos ω cúbica primitiva, G la métrica, R el giro puro y J la corriente
+de R2374. Las dos formas η adquieren ω al cambiar de hoja, por lo que su
+producto adquiere ω². Un cambio pasivo de base se compensa con la fase
+inversa de los coeficientes. No se debe sumar tres veces una misma
+expresión por haberla escrito en tres bases.
+
+En cambio, a base fija, cambiamos cada momento móvil p por pR. La
+columna GJᵀ es propia de R con valor ω², comprobado en las 28 coordenadas.
+Por tanto cada contracción pGJᵀ adquiere ω². Dos contracciones adquieren
+ω⁴ = ω. Esto vale para cualquier combinación lineal fija de los ciclos
+en cada inserción. No incluye posibles términos independientes de los
+momentos. Si el resto del sumando cambia por ω elevado a e en cada paso,
+la suma relativa es 1 + ω^(1+e) + ω^(2+2e). Solo e = 2 módulo tres da
+tres. Los otros dos valores dan cero. No contamos además el cambio pasivo.
+
+## R2391 · El emparejamiento local da precisamente dos tercios
+
+**Simbólico para el carácter de R2335.** Para la fila entera y con
+exponente a igual a uno o dos evaluamos el cambio t = y(R−1) en
+
+    c(t) = t(2+Rᵃ)Gyᵀ módulo tres.
+
+La fila 80 es fija. El desplazamiento fijo no se acopla a t. Se usa
+la orientación positiva de R2335, sin introducir una fase ajustable.
+Si m es la parte móvil de y, el entero antes de reducir vale −3mGmᵀ/a.
+En efecto, para a=1 el producto (R−1)(2+R) es −3 en la parte móvil.
+Para a=2 es 3R y el producto de mR con m es menos la mitad de la norma
+cuadrada, por 1+R+R²=0 y ortogonalidad.
+
+Cambiar y por otra fila del mismo levantamiento añade un elemento de K.
+El cambio en el segundo argumento es invisible por R2334. El cambio
+del primero pertenece a K(R−1), sobre el que el carácter se anula
+por comprobación en una base entera. Un cambio simultáneo de origen
+añade a las diferencias x(1−Rᵃ). La suma de las seis columnas que
+multiplican x es cero módulo tres, verificado sin restringir x.
+Equivalentemente es tres veces G aplicado a la suma de las partes
+móviles transpuestas, entera por el cierre de R2385. El transporte por
+potencias de R no altera la reducción de diferencias.
+
+En el orden de R2385 obtenemos (0,1,1,1,1,1) para la primera etiqueta
+y (2,0,0,2,2,2) para cada una de las otras dos. Las sumas son 5 y 8,
+ambas con resto dos. El mismo incremento vale en cada paso de la terna
+por invariancia de G. Por ello el carácter local compensa el producto
+de corrientes de R2390. Si las demás contribuciones son invariantes,
+la suma sin normalizar triplica el término inicial, que podría ser cero.
+
+**Límite físico.** La elección de signos de R2334 es invariante ante R.
+Esto no deduce la acción sobre los operadores torcidos. Invertir solo
+el signo del emparejamiento anularía la suma, mientras invertir todo el
+recorrido conjuga ambos factores y conserva la compensación. Falta
+obtener la orientación relativa y las fases adicionales del correlador.
+No se infiere una masa ni un factor tres en una amplitud normalizada.
+
+## R2392 · Las cuatro fases no determinan el emparejamiento
+
+**Simbólico.** Para cada uno de los quince recorridos de R2386 sumamos
+c en los dos incrementos. Se puede usar la fórmula de patas contiguas
+porque el transporte de ida y vuelta deja los incrementos invariantes
+módulo K(R−1) tras restaurar el orden. Ya el doble intercambio de 51
+con 60 tiene incremento cero en las cuatro fases y dos en la nueva.
+Frente al camino constante es un contraejemplo en las tres etiquetas.
+
+Al añadir esta columna, el rango de las traslaciones completas sigue
+siendo nueve y el de las cuatro fases sube a cinco. Cada una de las 81
+combinaciones se reparte en tres valores igualmente frecuentes del
+emparejamiento, con 3⁴ = 81 residuos por valor dentro de una órbita.
+La igualdad de recuentos en estos recorridos no implica igualdad de
+pesos a períodos fijos, como muestra R2387.

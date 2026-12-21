@@ -165,7 +165,7 @@ def test_cycle_lifts():
     assert (kernel*signs-kernel*g*diffs.T) % 2 == sp.zeros(12, 3)
     assert all(any(v % 2 for v in row) for row in diffs.tolist())
     check_integral_gluing(kernel, g, f, roots, signs, diffs)
-    check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights)
+    check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights, g)
     neutral, = lifts(49)
     assert (neutral*fourth)[0] % 3 == 0
     triples = list(zip(*(lifts(j) for j in (101, 61, 105)), strict=True))
@@ -1134,7 +1134,7 @@ def test_mixed_colour_ladders():
             assert sorted(neighbours(i)) == sorted(base[j] for j in triple if i != j)
 
 
-def check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights):
+def check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights, g):
     """R2385–86. Ordered cuts, with row 80 in the fixed subspace."""
     identity = sp.eye(28)
     average = (identity+rot+rot**2)/3
@@ -1176,6 +1176,7 @@ def check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights):
         w = sp.Matrix.vstack(*rows)*(identity-rot)*residue % 3
         moves = []
         phase_moves = []
+        local_moves = []
         for i in range(6):
             for j in range(i+1, 6):
                 delta = turns[j]*w[i, :]-turns[i]*w[j, :]
@@ -1187,6 +1188,10 @@ def check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights):
                 assert ((second-y)*residue+delta) % 3 == sp.zeros(1, 6)
                 assert (first-x)*f == (second-y)*f == sp.zeros(1, 17)
                 assert first+second*rot**a == x+y*rot**a
+                # R2392. The oriented pairing descends through K(1-R).
+                exponent = (first-x)*(2*identity+rot**a)*g*x.T
+                exponent += (second-y)*(2*identity+rot**b)*g*y.T
+                local_moves.append(exponent[0] % 3)
                 move = (sp.eye(6)[:, i]-sp.eye(6)[:, j])*delta
                 move -= sp.Matrix(turns)*(2*move[0, :])
                 free = move[1:5, :]
@@ -1196,6 +1201,22 @@ def check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights):
         deck = sp.Matrix.vstack(*rows)*(rot-identity)
         assert deck*f == sp.zeros(6, 17)
         assert total*average*rot == total*average
+        # R2391. Local pairing for a common active rotation, in thirds.
+        origin = sp.zeros(28, 1)
+        exponents = []
+        for i, (y, turn) in enumerate(zip(rows, turns, strict=True)):
+            inverse = 2*identity+rot**turn
+            origin += (identity-rot**turn)*inverse*g*y.T
+            assert (kernel*inverse*g*kernel.T) % 3 == sp.zeros(12)
+            assert (kernel*(rot-identity)*inverse*g*y.T) % 3 == sp.zeros(12, 1)
+            exponent = (deck[i, :]*inverse*g*y.T)[0]
+            mobile = y*(identity-average)
+            norm = (mobile*g*mobile.T)[0]
+            assert exponent == -3*norm/turn
+            exponents.append(exponent % 3)
+        assert origin % 3 == sp.zeros(28, 1)
+        assert exponents == ([0, 1, 1, 1, 1, 1] if label == 0 else [2, 0, 0, 2, 2, 2])
+        assert sum(exponents) % 3 == 2
         phases = deck*residue*character[6:, :] % 3
         assert phases == sp.Matrix([0, 0, 1, 1, 2, 2])
         assert sum(phases) % 3 == 0
@@ -1205,6 +1226,10 @@ def check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights):
         assert span.rank() == 9
         phases_all = sp.Matrix.vstack(*phase_moves).to_DM().convert_to(sp.GF(3))
         assert phases_all.rank() == 4
+        assert phase_moves[0] % 3 == sp.zeros(1, 4) and local_moves[0] == 2
+        for array, rank in ((moves, 9), (phase_moves, 5)):
+            extended = sp.Matrix.vstack(*array).row_join(sp.Matrix(local_moves))
+            assert extended.to_DM().convert_to(sp.GF(3)).rank() == rank
         pairs = [(a, b) for i, a in enumerate(turns) for b in turns[i+1:]]
         for same, rank in ((True, 3), (False, 4)):
             indices = [i for i, (a, b) in enumerate(pairs) if (a == b) == same]

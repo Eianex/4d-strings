@@ -6,6 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: mayorantes elípticos y malla firmada CCAA
+
+Los recintos de Carlson aprovechan la magnitud de los factores
+complejos, no sólo su parte real. Se prueban 400 cajas cerca de
+la cúspide (integral >76,92) y se acota otro bloque por debajo
+por −3490, sin volver a contar el centro. Falta su complemento.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-MALLA.md).
+
 ## SU9 estrella: saltos holomorfos y caja CCAA ampliada
 
 El salto de la primitiva de Stokes en cada interfaz es

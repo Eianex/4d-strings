@@ -1,5 +1,12 @@
 # Divulgación: Dot
 
+## W18: otro bloque positivo y un límite a la posible cancelación
+
+El nuevo cálculo certifica un bloque positivo cerca de la
+esquina degenerada y acota cuánto podría restar una región
+intermedia. Todavía no sabemos el signo de la suma completa.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-MALLA.md).
+
 ## W18: de unas pocas formas a una región completa
 
 El nuevo cálculo certifica una región de formas más de mil

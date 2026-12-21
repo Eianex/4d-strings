@@ -15,12 +15,38 @@ def rf_rd(v, w):
         raise ValueError("outside the right half-plane chart")
     a, b = v.mid(), w.mid()
     rv, rw = abs(v - a).upper(), abs(w - b).upper()
-    # Keep separate lower bounds to avoid penalizing distant anchors.
-    # For RF, same lower bound lambda for all integral factors suffices.
-    r = lam.sqrt()
+
+    # For Re(v),Re(w)>0 and s>=0, |s+v| is both >=s+lambda and
+    # >=|v|. Extract zero, one half, or one power from the differentiated
+    # factor, and zero or one half from the other. The remaining majorant
+    # is exactly integrable. This matters when an anchor is distant in
+    # imaginary direction but close to a real Voronoi bisector.
+    def derivative_bounds(u, z):
+        x, y = max(lam, abs(u).lower()), max(lam, abs(z).lower())
+        x2, y2 = x.sqrt(), y.sqrt()
+        return (
+            min(
+                (1 / (6 * lam * lam.sqrt())).upper(),
+                (1 / (4 * x2 * lam)).upper(),
+                (1 / (4 * y2 * lam)).upper(),
+                (1 / (2 * x * lam.sqrt())).upper(),
+                (1 / (2 * x2 * y2 * lam.sqrt())).upper(),
+            ),
+            min(
+                (3 / (10 * lam**2 * lam.sqrt())).upper(),
+                (3 / (8 * x2 * lam**2)).upper(),
+                (3 / (8 * y2 * lam**2)).upper(),
+                (1 / (2 * x * lam * lam.sqrt())).upper(),
+                (1 / (2 * x2 * y2 * lam * lam.sqrt())).upper(),
+                (3 / (4 * x * y2 * lam)).upper(),
+            ),
+        )
+
+    fx, dx = derivative_bounds(v, w)
+    fy, dy = derivative_bounds(w, v)
     return (
-        inflate(acb.elliptic_rf(a, b, acb(1)), (rv + rw) / (6 * lam * r)),
-        inflate(acb.elliptic_rd(a, b, acb(1)), 3 * (rv + rw) / (10 * lam**2 * r)),
+        inflate(acb.elliptic_rf(a, b, acb(1)), rv * fx + rw * fy),
+        inflate(acb.elliptic_rd(a, b, acb(1)), rv * dx + rw * dy),
     )
 
 
@@ -49,7 +75,11 @@ def bounded_a_periods(t):
             raise ValueError("outside Legendre chart")
         delta = abs(z - c).upper()
         amp = delta * arb.pi() / (8 * lm.sqrt())
-        return inflate(c.elliptic_k(), amp / lm), inflate(c.elliptic_e(), amp)
+        # With u=cos(theta), sin^2(theta) dtheta has density sqrt(1-u^2)
+        # bounded by one. The resulting K derivative bound integrates
+        # (lm+(1-lm)u^2)^(-3/2) from zero to one, giving 1/lm.
+        dk = min((amp / lm).upper(), (delta / (2 * lm)).upper())
+        return inflate(c.elliptic_k(), dk), inflate(c.elliptic_e(), amp)
 
     k, e = pair(t)
     kp, ep = pair(1 - t)

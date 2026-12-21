@@ -1,5 +1,19 @@
 # Journal · dot
 
+## 2026-12-21 03 UTC · B46 SU9, cotas firmadas por malla
+
+Main d21cc47, dev ed1d7d3, dot c61a17c, Astra 5f94f4b,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690: Astra R2387–89 trata del transporte del
+prisma A29 y no duplica B46. Pin físico 8a7f6b8.
+Carlson con extracción de módulos y K con cota 1/(2λ);
+400 hojas positivas cerca de 0,023+0,013i dan >76,92.
+Un bloque adicional, sin centro, da >−3490 con 1804 raíces
+geométricas verificadas y ninguna hoja sin cota. Falta el
+complemento. Próximo: carta radial relativa cerca de 10⁻³
+y malla firmada en regiones disjuntas.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-MALLA.md).
+
 ## 2026-12-21 02 UTC · B46 SU9, interfaces holomorfas CCAA
 
 Main d21cc47, dev ed1d7d3, dot 84f25bc, Astra 7c9a4e7,

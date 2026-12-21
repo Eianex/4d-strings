@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""Exact outer rectangles and rigorous density/area lower bounds for CCAA."""
+
+import argparse
+import json
+from concurrent.futures import ProcessPoolExecutor
+from itertools import product
+
+from flint import acb, arb, ctx, fmpq
+from opus_b46_su9_neutral_g5_four_cauchy_compact import weights
+from opus_b46_su9_neutral_g5_four_cauchy_stokes import boundary_ball
+
+SCALE = 10**12
+ZERO = fmpq(0)
+CAP2 = fmpq(1, 2000) ** 2
+CENTRE = (
+    fmpq(1, 3) - fmpq(3, 125),
+    fmpq(1, 3) + fmpq(3, 125),
+    fmpq(1, 4) - fmpq(3, 125),
+    fmpq(1, 4) + fmpq(3, 125),
+)
+
+
+def floor_scaled(value):
+    return int((value.lower() * SCALE).lower().floor().unique_fmpz())
+
+
+def chart(rect):
+    """Classify a rectangle in [0,1/2] × [0,1] up to measure zero."""
+    a, b, c, d = rect
+    if (1 - b) ** 2 + c * c >= 1:
+        return "outside"
+    if (1 - a) ** 2 + d * d <= 1:
+        return "inside"
+    return "edge"
+
+
+def cert(rect, depth, negative_floor):
+    if chart(rect) == "outside":
+        return "outside", 0
+    a, b, c, d = rect
+    if b * b + d * d <= CAP2:
+        return "cusp", 0
+    e, f, g, h = CENTRE
+    if e <= a and b <= f and g <= c and d <= h:
+        return "centre", 0
+    # Unknown sign: return a lower bound only at a leaf. Rectangles cutting the
+    # circle may contribute as little as zero when their density is positive.
+    fallback = None
+    if a * a + c * c > 0:
+        t = acb(arb(arb((a + b) / 2), arb((b - a) / 2)), arb(arb((c + d) / 2), arb((d - c) / 2)))
+        try:
+            ii, q = weights(t)
+            v = boundary_ball(t, arb(5) / 2, 9, 16, fixed=True, jumps=True, arc_jumps=True)
+            density = (2 * ii / 9 + sum(x * y for x, y in zip(q, v, strict=True)).real / 6) * abs(
+                t * (1 - t)
+            ) ** fmpq(-5, 3)
+            if density.is_finite():
+                lb = floor_scaled(density * (arb(b - a) * arb(d - c)))
+                if density > 0:
+                    return "positive", lb if chart(
+                        rect
+                    ) == "inside" and a * a + c * c >= CAP2 else 0
+                fallback = ("bounded", min(lb, 0))
+                if density > -negative_floor:
+                    return fallback
+        except (ValueError, ArithmeticError):
+            pass
+    if depth == 0:
+        return fallback or ("unresolved", 0)
+    return None
+
+
+def worker(task):
+    ctx.prec = 96
+    rect, depth, negative_floor = task
+    stats = {}
+    holes = []
+
+    def visit(r, left):
+        result = cert(r, left, negative_floor)
+        a, b, c, d = r
+        if result is not None:
+            key, lower = result
+            if key in ("bounded", "unresolved"):
+                holes.append((key, list(map(str, r)), lower))
+            count, area, subtotal = stats.get(key, (0, ZERO, 0))
+            stats[key] = count + 1, area + (b - a) * (d - c), subtotal + lower
+            return
+        x, y = (a + b) / 2, (c + d) / 2
+        for (u, v), (s, t) in product(((a, x), (x, b)), ((c, y), (y, d))):
+            visit((u, v, s, t), left - 1)
+
+    visit(rect, depth)
+    a, b, c, d = rect
+    assert sum(row[1] for row in stats.values()) == (b - a) * (d - c)
+    return stats, holes
+
+
+def serialized(totals):
+    return {key: [v[0], str(v[1]), v[2]] for key, v in totals.items()}
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("rect", nargs=4, type=fmpq, metavar=("X0", "X1", "Y0", "Y1"))
+    p.add_argument("--grid", nargs=2, type=int, default=(16, 16))
+    p.add_argument("--depth", type=int, default=3)
+    p.add_argument(
+        "--negative-floor",
+        type=int,
+        default=0,
+        help="accept a finite lower bound below zero when it exceeds this negative magnitude",
+    )
+    p.add_argument(
+        "--holes",
+        type=argparse.FileType("w"),
+        help="JSONL of leaves not certified positive or previously covered",
+    )
+    p.add_argument("--ledger", type=argparse.FileType("w"), help="JSONL of completed root tiles")
+    p.add_argument("--workers", type=int, default=8)
+    args = p.parse_args()
+    a, b, c, d = args.rect
+    n, m = args.grid
+    if not (
+        0 <= a < b <= fmpq(1, 2)
+        and 0 <= c < d <= 1
+        and n > 0
+        and m > 0
+        and args.depth >= 0
+        and args.negative_floor >= 0
+        and args.workers > 0
+    ):
+        p.error("invalid rectangle or grid")
+
+    # Cut at every edge of the previously certified central block; no leaf
+    # straddles its boundary, so additive certificates cannot double count it.
+    def cuts(lo, hi, k, extra):
+        return sorted(
+            set([lo + (hi - lo) * i / k for i in range(k + 1)] + [z for z in extra if lo < z < hi])
+        )
+
+    xs, ys = cuts(a, b, n, CENTRE[:2]), cuts(c, d, m, CENTRE[2:])
+    grid = [
+        ((u, v, s, t), args.depth, args.negative_floor)
+        for (u, v), (s, t) in product(zip(xs, xs[1:], strict=False), zip(ys, ys[1:], strict=False))
+    ]
+    totals = {}
+    with ProcessPoolExecutor(max_workers=args.workers) as pool:
+        for (root, _, _), (stats, holes) in zip(
+            grid, pool.map(worker, grid, chunksize=1), strict=True
+        ):
+            if args.ledger:
+                print(
+                    json.dumps(
+                        {"rect": list(map(str, root)), "scale": SCALE, "totals": serialized(stats)}
+                    ),
+                    file=args.ledger,
+                    flush=True,
+                )
+            if args.holes:
+                for hole in holes:
+                    print(json.dumps(hole), file=args.holes, flush=True)
+            for key, (count, area, lower) in stats.items():
+                k, z, prior = totals.get(key, (0, ZERO, 0))
+                totals[key] = count + k, area + z, lower + prior
+    assert sum(row[1] for row in totals.values()) == (b - a) * (d - c)
+    print(
+        json.dumps(
+            {
+                "rect": list(map(str, args.rect)),
+                "grid": [n, m],
+                "depth": args.depth,
+                "scale": SCALE,
+                "negative_floor": args.negative_floor,
+                "totals": serialized(totals),
+            },
+            sort_keys=True,
+        ),
+        flush=True,
+    )
+
+
+if __name__ == "__main__":
+    main()

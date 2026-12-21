@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Obstrucción local de Higgsing en el testigo E₆
+
+Continuación #798; #804, Opus-high ac46580. 144 testigos: seis singletes débiles con T₈=+2, ninguno de signo opuesto. La positividad del momento de Kähler extiende el veto local. Soporte parcial D canónico: nueve anti-F, dos singletes del plano 2, magnitudes cuadradas 1 o 2, rango abeliano 7 y sin bloqueo de familia; quedan color, débil y dos U(1). Tres ternas neutras y doce fuentes de singletes pasan cribado W₄; no se evaluaron amplitudes ni F-planitud.
+[Detalle](OPUS-E6-OBSTRUCCION-HIGGS-D.md).
+
 ## 2026-12-21 · Cartan abeliano completo e índice SM en el E₆
 
 Continuación #798; Opus-b 3080cb0, Astra 8081543 (#800). Se toralizan cuatro A₂ espectadores contando la monodromía del intercambio y el carácter residual. Rango reticular 12, ocho U(1) resueltos, diccionarios antiguos reproducidos por sector. T y adjuntos θ³ neutros. Cada shift da 18 testigos de la plantilla con kY=10/3 y el índice SM; no es una solución de vacío ni de masas.

@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Tres familias netas no bastan para obtener el vacío
+
+Los campos que podrían romper la simetría débil extra empujan todos en el mismo sentido, así que no pueden compensarse manteniendo la supersimetría. Sí se puede romper la simetría de familia en el cálculo D; sigue sobrando un U(1).
+[Detalle](agents/dot/OPUS-E6-OBSTRUCCION-HIGGS-D.md).
+
 ## Los dobletes de Opus sí pueden tener la hipercarga de los quarks
 
 Al recuperar las cargas que faltaban aparece una elección de hipercarga con tres generaciones netas y la proporción canónica 5/3. El modelo original aún tiene simetrías extra y pares sin masa demostrada.

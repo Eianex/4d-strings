@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## E₆: el exceso de simetría débil no se rompe localmente
+
+Los 144 testigos canónicos conservan T₈ además de Y si D=0: todas las direcciones neutras que lo romperían tienen el mismo signo. Hay un soporte D-plano que sí rompe la simetría de familia y siete U(1) originales; quedan dos U(1) en total.
+[Detalle](agents/dot/OPUS-E6-OBSTRUCCION-HIGGS-D.md).
+
 ## E₆: tres generaciones netas con normalización canónica de hipercarga
 
 La conjugación toral recupera los ocho U(1). En los ocho shifts hay testigos con índice quiral SM, k₃=k₂=2, kY=10/3. Falta demostrar Higgsing, masas y selección de vacío.

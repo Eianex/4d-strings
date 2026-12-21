@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Los dos cierres ternarios dan el mismo modelo reticular marcado
+
+Una isometría intercambia los cierres sin mover el plano de espaciotiempo ni cambiar el giro. Las cuatro marcas se pueden permutar en la red; al elegir un shift quiral, no se conserva toda la simetría de las tres marcas internas.
+[Detalle](agents/dot/OPUS-DOS-CODIGOS-ISOMETRIAS-TERCIARIAS.md).
+
 ## Completar el tetracódigo sí es posible, pero cambia el tres por nueve
 
 Un cambio de red que conserva el giro permite completar el pegado. Los cuatro planos vuelven a tener la misma degeneración, pero ahora es nueve, no tres. Es una forma concreta de localizar el coste del pegado completo.

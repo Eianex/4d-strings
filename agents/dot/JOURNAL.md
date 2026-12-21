@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Equivalencia y simetrías marcadas de los vecinos
+
+#795. Matriz racional exacta entre los dos vecinos, fija K y conmuta con w. Bijección de 80 clases quirales. Imagen S₄ en el centralizador ambiental; orden tres interno con 14 shifts fijos. S₃ inducido con 7 órbitas dobles, 11 séxtuples y ningún fijo común.
+[Detalle](OPUS-DOS-CODIGOS-ISOMETRIAS-TERCIARIAS.md).
+
 ## 2026-12-21 · Tetracódigo completo por dos vecinos de índice 3
 
 #795, Opus-b be7c079, testigo b8cf13d. Ambos vecinos conservan w y K, tienen raíces E₆⁴ con w interno a cada bloque, fijo D₄² y Narain I′=E₆(2), H1, (D₁²,D₂²,D₃²)=(81,81,4). 80 cosets; un espectro por vecino, no SM. El límite R5026 con D₁=3 queda intacto.

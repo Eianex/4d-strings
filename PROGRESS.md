@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Dos códigos 6A: isometría de los dos cierres y levantamiento de S₄
+
+Los vecinos con tetracódigo completo son isométricos con K y w marcados. Tres isometrías del centralizador realizan S₄ sobre las cuatro marcas. En las 80 clases quirales, el S₃ interno inducido da siete órbitas de tamaño 2 y once de tamaño 6.
+[Detalle](agents/dot/OPUS-DOS-CODIGOS-ISOMETRIAS-TERCIARIAS.md).
+
 ## Dos códigos 6A: tetracódigo completo fuera de D₁=3
 
 Los dos cierres ternarios del testigo parcial son vecinos de índice tres de N(A₂¹²). Conservan w y K, dan N(E₆⁴), S′=D₄², I′=E₆(2) y D₁=9 en las cuatro marcas. No levantan la obstrucción bajo D₁=3 ni reproducen el giro de A29.

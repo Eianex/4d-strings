@@ -53,7 +53,8 @@ def glued_neighbor(model, B, form):
     return Neighbor()
 
 
-def run(spectrum=False):
+def neighbor_lattices():
+    """Yield the checked left neighbors and their common marked planes."""
     old, _, _ = g.build_and_check(f37.a2_dl3_model())
     P = sp.Matrix.vstack(*f43.planes(old))
     words = f43.model_glue(old)["words"]
@@ -71,7 +72,7 @@ def run(spectrum=False):
     NB, form, w = f43.ambient(old)
     s, _ = f43.fixed_lattice(old)
     print("H3", u, "choices", ts, flush=True)
-    found = {}
+    found = set()
     for t in ts:
         T = frozenset(
             tuple((i * x + j * y) % 3 for x, y in zip(u, t, strict=True))
@@ -107,6 +108,14 @@ def run(spectrum=False):
         V = sp.Matrix(s1 * B.inv())
         assert all(z.q == 1 for z in V) and S1.det() == 16
         assert tuple(abs(int(a)) for a in smith_normal_form(V, domain=sp.ZZ).diagonal()) == (1,) * 8
+        found.add(T)
+        yield t, old, P, B, form, w, G, S1
+
+    assert len(found) == 2
+
+
+def run(spectrum=False):
+    for t, old, _, B, form, w, G, S1 in neighbor_lattices():
         UU, red = lll_gram(G.tolist())
         for label, gg in [("S", S1), ("N", sp.Matrix(red))]:
             r = [tuple(a) for a in short_vectors_exact(gg.tolist(), 2) if any(a)]
@@ -188,8 +197,6 @@ def run(spectrum=False):
             expected = (42, {1: 4}) if t[-1] == -1 else (38, {})
             assert (out["vectors"][0], out["root_norms"]) == expected
             assert out["susy"] == 1 and out["tachyons"] == 0 and out["anomaly_free"]
-        found[T] = nn
-    assert len(found) == 2
 
 
 if __name__ == "__main__":

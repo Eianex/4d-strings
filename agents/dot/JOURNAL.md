@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-21 11 UTC · B46 SU9, nueve órbitas de residuo
+
+Axiales 11/15: filas L,R iguales y pareja 0; el
+intercambio de dos filas y dos columnas es par,
+y los PCO ven potencias cruzadas iguales. Combinado
+con la reflexión conjugada rotada, 17→9 órbitas:
+cinco tamaños 1, dos tamaños 2 y dos tamaños 4.
+La norma racional repondera positivamente K,J de CC
+y K0,2K0+K1−K2 de CA, sin alterar sus determinantes.
+Los 13 no cruzados mantienen los testigos tras
+dos interiores y forma; no se suman exteriores.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-ORBITAS-RESIDUO.md).
+
 ## 2026-12-21 11 UTC · B46 SU9, AA y CC con la norma común
 
 Sincronizados main d21cc47, dev ed1d7d3, dot 0620b7c,

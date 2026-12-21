@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## W18: de diecisiete contribuciones a nueve grupos
+
+Las simetrías permiten calcular nueve representantes
+y contar sus copias. Los trece pares no cruzados
+conservan su contribución en sus respectivos testigos
+con el corte común; eso no descarta que se cancelen
+tras sumar e integrar el exterior.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-ORBITAS-RESIDUO.md).
+
 ## W18: dos bloques más conservan su contribución con el corte común
 
 AA y CC no se anulan en sus testigos al integrar los

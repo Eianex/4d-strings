@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: nueve órbitas para el residuo lineal
+
+El intercambio axial y la reflexión de la componente
+saturada agrupan las 17 máscaras en nueve órbitas para
+la integral real rotada. En la norma de ramas común,
+los trece pares no cruzados conservan sus testigos
+locales. Falta integrar exteriores y sumar órbitas.
+[Órbitas](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-ORBITAS-RESIDUO.md).
+
 ## SU9 estrella: AA y CC en el mismo corte racional
 
 El plegado mantiene las identidades de signo de AA y CC

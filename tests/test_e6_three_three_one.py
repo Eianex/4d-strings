@@ -228,3 +228,28 @@ def test_r6014_aligned_direction_is_flat_to_degree_six():
     on = [model.fs[model.name[n]] for n in sq]
     w = np.array([av.weight(f, (dirs[f.name],) if f.name in dirs else (), model.f) for f in on])
     assert np.linalg.matrix_rank(w) == 9            # 10 Cartans of u(1)^8 + family, one unbroken
+
+
+def test_r6015_up_yukawas_without_baryon_violation():
+    """Canonical shift, a direction with the weak adjoint of plane 3 on: exactly D-flat, F-flat to
+    degree 6 for any coefficients, up-quark Yukawas of rank 2 and no u d d coupling."""
+    import sys
+    from pathlib import Path
+
+    import numpy as np
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"))
+    import e6_yukawa_vacuum as yv
+    prog = yv.Program()
+    on = [(n, None) for n in ("S3_0", "S3_5", "U2_1", "U2_6", "A0_1")] + [
+        (f"X2_{i}", g) for i, g in ((0, 1), (2, 1), (3, 1), (6, 2), (7, 2), (8, 0))]
+    idx = {prog.lab.index(x) for x in on}
+    assert not any(c <= idx for c in prog.conds)
+    sq, extra = prog.exact(on)
+    assert extra == 2 and len(sq) == 10 and min(sq.values()) >= 1
+    cpl = yv.couplings(prog, prog.vevs(on, sq, np.random.default_rng(2)))
+    assert ("C_d", "C_d", "C_u") not in cpl
+    qqd = cpl["T3", "T3", "T3"]                     # open: one term the momentum rule cannot judge
+    assert [(d, c) for d, c, _ in qqd.values()] == [(6, False)]
+    assert len(cpl["C_u", "T3", "W_u"]) == 6 and len(cpl["C_d", "T3", "W_d"]) == 12
+    y = yv.up_rank(prog, cpl, dict(zip(prog.model.kinds()["W_u"], (1., .7, -1.3), strict=True)))
+    assert np.linalg.matrix_rank(y["T3"]) == 2

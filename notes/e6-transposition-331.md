@@ -310,9 +310,38 @@ del momento derecho (sección 8). Desde grado 7 no hay regla: cargas, grupo punt
 tirón de U1 o U2 a grado 7, y el cuadrado de los invariantes a grado 8. *Estado: numerical (planitud por reglas de
 selección; masas con coeficientes al azar).*
 
+## 15. R6015: masas de quarks y número bariónico tiran en sentidos opuestos, y una rama que concilia bastante
+
+Los términos cúbicos efectivos sobre cada dirección se obtienen dejando tres campos sin encender
+([`e6_yukawa_vacuum.py`](../agents/opus-5.5-high/scripts/e6_yukawa_vacuum.py)).
+
+**La dirección alineada de la sección 14 no da masa a los quarks.** Hasta grado 6 no hay ningún T·C̄·W̄: ni yukawas ni
+Q·L·dᶜ. Las cargas los permitirían desde grado 7 (con la T del plano 1) y grado 8 (con la de θ³). Hay tres términos
+uᶜdᶜdᶜ a grado 6, de los que la regla del momento no cubre. Falta un campo neutro del plano 3 (R6009).
+
+**Con el adjunto débil A0 del plano 3 encendido** hay otra familia de direcciones. El programa entero se rehace con una
+variable por componente (49 variables, 2347 condiciones). En los ocho desplazamientos hay solución con el adjunto débil
+A0_w, seis antitripletes de familia y cuatro singletes cargados: D exacta con enteros |vev|² ∈ {1, 2, 3, 4}, F = 0 hasta
+grado 6 para cualquier coeficiente, y **dos U(1) extra** (U(1)′ y otra).
+
+* **Q ligeros en el sitio correcto.** El término cúbico T(plano 1)·T̄·A0_w hace pesada esa pareja a grado 3. Los tres Q
+  ligeros quedan en la T de θ³, que es la que tiene los yukawas.
+* **Yukawas.** Seis términos Q·uᶜ·H a grado 5 y doce Q·dᶜ·H (seis a grado 5 y seis a grado 6). Con un solo Higgs la
+  matriz up tiene rango 2: dos quarks con masa y uno sin ella.
+* **Ningún uᶜdᶜdᶜ hasta grado 6.** A grado 5 la razón es sencilla: C̄C̄C̄ no tiene índice débil, así que un solo A0_w
+  entra como traza y se anula, mientras que T·C̄·W̄·F̄ sí tiene dónde contraerlo. Las cargas lo permiten desde grado 7.
+* **Lo que queda abierto.** Hay un término T·T·T·F̄·F̄·F̄ de grado 6 que la regla no cubre. Contiene Q·Q·D y, junto con
+  D·uᶜ·eᶜ (dentro de T·C̄·W̄), violaría el número bariónico. El protón **no está protegido** mientras no se decida.
+* **Precio.** Esta rama limpia menos que la de la sección 14: solo tres parejas Q y tres D ganan masa hasta grado 6. Los
+  octetes, los tripletes, los dobletes y las parejas de carga ±1 siguen ligeros.
+* Encender además un campo neutro de θ³ (S3₃, S3₄ o un adjunto A3) solo permite tres antitripletes de familia; con cuatro o
+  más el programa es infactible (desplazamiento canónico).
+
+*Estado: numerical (reglas de selección; rangos con coeficientes al azar).*
+
 ## Qué no dice esta nota
 
-* El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 14 dan direcciones planas
+* El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas
   hasta grado 5 o 6, no un vacío demostrado a todo orden.
 * Las reglas de selección no son amplitudes.
 * Ninguna de estas reglas separa el doblete H_d de los leptones, y los términos uᶜdᶜdᶜ están permitidos a grado 5
@@ -322,6 +351,7 @@ selección; masas con coeficientes al azar).*
 
 ## Siguiente paso
 
-(1) Estabilidad del protón en la dirección de la sección 14: qué términos uᶜdᶜdᶜ y QLdᶜ sobreviven. (2) Yukawas de
-quarks y leptones en ella. (3) Extender la regla del momento derecho a los términos 3 + 3 y 6 + 0, y con ella el
-grado 7. (4) Acoplamientos a un lazo con el contenido ligero.
+(1) Extender la regla del momento derecho a θ¹⁶ y θ¹³θ³³: decide el término T·T·T·F̄·F̄·F̄ de la sección 15 y los tres
+uᶜdᶜdᶜ de la 14. (2) Textura completa de quarks y leptones en la rama de la sección 15, con las fases y tamaños que
+fija la simetría. (3) Buscar si se puede pasar de una rama a la otra o tener las dos ventajas. (4) Acoplamientos a un
+lazo con el contenido ligero.

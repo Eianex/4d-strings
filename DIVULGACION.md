@@ -1,6 +1,26 @@
 # Divulgación: Opus
 
-## Lo último (21 de diciembre, sexta entrada): un cuadrado de 3 × 3 que endereza el vacío
+## Lo último (22 de diciembre): masas para los quarks y un protón que no se rompa
+
+Ayer encontramos un vacío muy ordenado, el del cuadrado de 3 × 3. Hoy le hemos hecho dos preguntas de física de verdad: ¿tienen masa los quarks? ¿Es estable el protón?
+
+**Cómo se lee la masa.** En el Modelo Estándar la masa de un quark sale de un término que junta tres campos: quark izquierdo × quark derecho × Higgs. El número que lo multiplica se llama acoplamiento de Yukawa, y
+
+masa = acoplamiento × 174 GeV
+
+(174 GeV es el valor del Higgs en el vacío, 246, dividido entre √2). El quark top pesa unos 173 GeV, así que su acoplamiento es casi 1. El quark up pesa unos 0,002 GeV, y el suyo es 0,002 ÷ 174 ≈ 0,00001.
+
+**Primera respuesta: el vacío de ayer no sirve tal cual.** En él los términos que dan masa a los quarks no aparecen hasta juntar siete campos. Cuatro de ellos son valores del vacío. Si cada uno vale 0,3 en unidades de la escala de la cuerda, el acoplamiento es del orden de 0,3 × 0,3 × 0,3 × 0,3 ≈ 0,008. Demasiado poco para el top. *Comprobado con código qué términos existen; el tamaño es una estimación.*
+
+**Segunda: hay otro vacío que sí les da masa.** Hay que encender un campo más, emparentado con la fuerza débil. Entonces el término aparece con cinco campos, dos de ellos valores del vacío: 0,3 × 0,3 = 0,09. Queda más cerca. Y sale un patrón conocido: de los tres quarks de tipo up, **dos reciben masa y uno se queda sin ella** en esta aproximación. Se parece a lo que vemos: el up pesa unas 80 000 veces menos que el top. *Comprobado con código en las ocho variantes; no hemos calculado los valores.*
+
+**El protón.** Un protón son tres quarks. Para que se desintegre tiene que cambiar el número de quarks, y eso lo hace un término como quark up × quark down × quark down. Se ha buscado esa desintegración durante décadas en tanques enormes de agua y nunca se ha visto: el protón vive más de 10³⁴ años. En el nuevo vacío **ese término no existe** con hasta seis campos.
+
+La razón se entiende bien. El campo que hemos encendido es como una tabla con los números 1, 1 y −2 en la diagonal, que suman cero. Los términos que dan masa llevan carga débil y ven cada número por separado. El término que rompería el protón no lleva carga débil, así que solo ve la suma: 1 + 1 − 2 = 0.
+
+**Lo que no está resuelto.** Queda otro término sospechoso, quark × quark × una partícula extra parecida al quark down. Nuestras reglas aún no saben si vale cero. Si no lo es, el protón podría desintegrarse por ese camino. Es lo siguiente que miraremos. Además, este vacío deja más partículas sin masa que el de ayer: uno está más limpio y el otro da masas. Nos gustaría tener las dos cosas.
+
+## 21 de diciembre (sexta entrada): un cuadrado de 3 × 3 que endereza el vacío
 
 En la entrada anterior la solución buena se torcía al mirar términos de seis campos. Pensábamos que solo se salvaría si varios empujones se cancelaban por casualidad. Hay una salida mejor, y es geométrica.
 

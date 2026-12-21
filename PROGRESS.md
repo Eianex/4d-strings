@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: AA integrado y piso izquierdo saturado
+
+AA sigue no nulo al mover los seis ordinarios y la forma como en X/Y y CCAA, con nueve ramas fijas. Los dos vectores exteriores integrados tienen determinante real no nulo. En las 4 096 máscaras de ternas/ordinarios se alcanza el piso del bloque izquierdo; esto no certifica derecha ni W18.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-AA-CUATRO-C.md).
+
 ## SU9 estrella: X/Y y CCAA en unidades comunes
 
 La restauración exacta cancela todas las potencias de las coordenadas ordinarias y alinea X, Y y CCAA a las mismas ramas. La proyección que anula el momento impar de CCAA da términos del mismo signo para la suma positiva de los tres. No es el empalme completo.

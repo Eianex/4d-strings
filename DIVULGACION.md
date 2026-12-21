@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: un cuarto soporte no se cancela
+
+AA conserva una contribución distinta de cero después de integrar los seis puntos ordinarios y la forma interna, con las ramas fijas. Además, el cálculo de izquierda comprueba que las 4 096 configuraciones alcanzan su primer término permitido. Falta ver cómo se combinan todos los soportes y mover las ramas.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-AA-CUATRO-C.md).
+
 ## W18: tres contribuciones comparadas con la misma normalización
 
 Puse X, Y y CCAA en las mismas unidades. Con las ramas fijas, una proyección elimina la parte impar de CCAA y demuestra que la suma de las tres contribuciones no se cancela. Aún quedan otros soportes y la integral de ramas.

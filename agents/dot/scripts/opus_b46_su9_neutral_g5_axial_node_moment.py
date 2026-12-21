@@ -2,6 +2,7 @@
 
 from fractions import Fraction as F
 from functools import cache
+from itertools import product
 
 import numpy as np
 import sympy as sp
@@ -14,7 +15,7 @@ ALPHA = (F(1, 2),) + (F(5, 6),) * 9
 
 
 @cache
-def period(i, degree):
+def period(i, degree, digits=36):
     n = len(NODES)
     branch = tuple(map(rat, NODES))
     if i in (0, n):
@@ -65,21 +66,22 @@ def period(i, degree):
                 * smooth(u, analytic)
             )
 
-        return acb.integral(f, 0, 1, abs_tol=arb("1e-36"), rel_tol=arb("1e-36"))
+        tol = arb(10) ** (-digits)
+        return acb.integral(f, 0, 1, abs_tol=tol, rel_tol=tol)
 
     z = half(0) + half(1)
     assert z.is_finite() and z.imag.contains(0)
     return z.real
 
 
-def primitive_at_node(degree):
+def primitive_at_node(degree, digits=36):
     """The two seams incident to zero have no imaginary primitive contribution."""
     n = len(NODES)
     phase = [sum(ALPHA[i:]) for i in range(n + 1)]
-    tail = [period(i, -1) for i in range(2, n + 1)]
+    tail = [period(i, -1, digits) for i in range(2, n + 1)]
     vals = []
     for m in range(degree + 1):
-        intervals = {j: period(j, m) for j in range(1, n)}
+        intervals = {j: period(j, m, digits) for j in range(1, n)}
         vals.append(
             sum(
                 w
@@ -144,6 +146,32 @@ def both_rows(*, verbose=True):
             print("A node", k, v, "/G00", v / ga00, flush=True)
         assert not v.contains(0)
     return arow, crow
+
+
+def precise_c_gram(digits=84):
+    ctx.dps = digits + 30
+    phases = [sum(ALPHA[i:]) for i in range(len(NODES) + 1)]
+    n = len(NODES)
+    vals = {}
+    for m in range(7):
+        row = [period(i, m, digits) for i in range(n + 1)]
+        check = sum(acb(0, -arb.pi() * rat(a)).exp() * v for a, v in zip(phases, row, strict=True))
+        assert check.contains(0)
+        vals[m] = row
+    coeff = {
+        (p, i): sum(
+            (arb.pi() * rat(phases[i] - phases[j])).sin() * vals[p][j] for j in range(i + 1, n + 1)
+        )
+        for p in range(7)
+        for i in range(1, n)
+    }
+    out = {
+        (m, p): sum(vals[m][i] * coeff[p, i] for i in range(1, n))
+        for m, p in product(range(7), repeat=2)
+    }
+    assert all(v.overlaps(out[p, m]) for (m, p), v in out.items())
+    out.update({(-1, i): v for i, v in enumerate(primitive_at_node(6, digits))})
+    return out
 
 
 if __name__ == "__main__":

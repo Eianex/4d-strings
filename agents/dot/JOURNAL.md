@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · AA completo en ordinarios; 4096 pisos izquierdos
+
+Pin 8a7f6b8, #690. Mallas exactas AA 1792+2 (izq.) y 1372+4 (der.). Gram C completo: Im(conj(V0)V1) en (1.4107,1.4108)e52; J0+J1<0. Ramas aún fijas. Censo de 4096 líderes de izquierda sin cancelación, no es un censo de las partes finitas derechas.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-AA-CUATRO-C.md).
+
 ## 2026-12-21 · Normalización conjunta X/Y/CCAA
 
 Pin 8a7f6b8, #690. Libro mayor de magnitud/fase cancela ordinarios; razón del factor de rama 37^(5/3)∏v^(2/3) para v≠37. Proyección Re(conj(Uo)·): cruzados ≈2.0e92, CCAA coeficiente de K ≈3.1976e85, K>26298.20. No identifica la proyección física del trío ni empalme.

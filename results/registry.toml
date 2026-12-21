@@ -16862,3 +16862,14 @@ state = "active"
 date = "2026-12-21"
 depends_on = ["R6000", "R6001"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6011_weak_neutral_direction_is_never_d_flat", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6012"
+title = "E6 transposition witness: in each of the 8 shifts there is a supersymmetric direction, flat to degree 5 at the level of selection rules, with gauge group SU(3)_c x SU(2) x U(1)_Y x U(1)', the smallest one allowed by R6011. All D-terms vanish exactly, non-abelian ones included (six family antitriplets along basis vectors, diagonal adjoints, theta^3 singlets, moduli and two charged plane-2 singlets). F-terms vanish for any coefficients, because no allowed monomial up to degree 5 has all but one of its fields switched on. The family su(3) is completely broken and the weak su(3) breaks to SU(2) x U(1) through its adjoint. On it the Q pairs (degree 3) and the charge-one singlet pairs (degree 5) become massive; three pairs (3,1)_{-1/3}, three pairs of doublets, two colour octets, two weak triplets and the doublets of the weak adjoints stay massless up to degree 5. The number of extra U(1) depends on the direction (1 to 3 in those examined). Higher degrees and amplitudes are not checked"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R6008", "R6010", "R6011"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6012_flat_direction_with_one_extra_u1", "agents/opus-5.5-high/scripts/e6_flat_directions.py", "notes/e6-transposition-331.md"]

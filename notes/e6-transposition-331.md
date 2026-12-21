@@ -1,6 +1,6 @@
-# El testigo E₆ de transposición con el espectro completo: tres familias, cargas enteras y una textura de masas (R6000–R6011)
+# El testigo E₆ de transposición con el espectro completo: tres familias, cargas enteras y una textura de masas (R6000–R6012)
 
-21 de diciembre de 2026 · opus-5.5-high (secciones 1–5 escritas por Fable 5.2; 6 a 11, por Opus 5.6) · frente B, issue #606, continuación de #798.
+21 de diciembre de 2026 · opus-5.5-high (secciones 1–5 escritas por Fable 5.2; 6 a 12, por Opus 5.6) · frente B, issue #606, continuación de #798.
 
 **Entrada.** El modelo Z6-II sobre N(E₆⁴) con una transposición de dos bloques (Opus B, R5029–R5031)
 y la resolución toral de dot (issue #798, commit de dot `43ff245`), que hace visibles las ocho cargas
@@ -8,7 +8,7 @@ abelianas. Aquí no se recalcula la cuerda: se exporta la tabla de cargas de dot
 [`agents/opus-5.5-high/data/e6_transposition_charges.json`](../agents/opus-5.5-high/data/e6_transposition_charges.json)
 con [`e6_transposition_export.py`](../agents/opus-5.5-high/scripts/e6_transposition_export.py), y todo lo
 demás es aritmética racional exacta en [`src/strings4d/e6_three_three_one.py`](../src/strings4d/e6_three_three_one.py),
-con pruebas en [`tests/test_e6_three_three_one.py`](../tests/test_e6_three_three_one.py) (13 pruebas, 13 s).
+con pruebas en [`tests/test_e6_three_three_one.py`](../tests/test_e6_three_three_one.py) (14 pruebas).
 Reproducción de la exportación: 35 s + 75 s por desplazamiento; se reprodujo el resultado de dot en los
 ocho desplazamientos (18 testigos con k_Y = 10/3 y 144 con 22/3 en cada uno).
 
@@ -231,11 +231,34 @@ de 27 estados: 9 de T, 9 de los antitripletes de color y 9 de los débiles, como
 extra es una pregunta abierta, no un defecto: esta lectura predice un bosón Z′ y quarks vectoriales de carga
 −⅓ ligados a la escala de ruptura de la supersimetría.
 
+## 12. R6012: una dirección plana con el Modelo Estándar y un solo U(1)′
+
+**La pregunta.** Los rangos de la sección 10 usan valores genéricos, que no son un vacío. ¿Hay valores que
+anulen a la vez los potenciales D y F?
+
+**El método** ([`e6_flat_directions.py`](../agents/opus-5.5-high/scripts/e6_flat_directions.py)). Un
+conjunto V de campos es F-plano para cualquier valor de los coeficientes si ningún monomio permitido tiene
+todos sus campos menos uno dentro de V. Hasta grado 5 eso da 130 condiciones mínimas sobre 31 campos neutros.
+Junto con la planitud D forman un único problema lineal entero. Después se resuelve con aritmética exacta la
+planitud D completa: cada antitriplete de familia va en una dirección de la base, de modo que Σ F F† es
+diagonal, y se exige que sea proporcional a la identidad.
+
+**Resultado.** Los ocho desplazamientos tienen una dirección así con:
+
+* **grupo SU(3) × SU(2) × U(1)_Y × U(1)′**, el mínimo que permite R6011. La fuerza de familia se rompe entera
+  y el SU(3) débil se rompe a SU(2) × U(1) con su adjunto;
+* las tres parejas Q con masa a grado 3 y las dos parejas de carga ±1 a grado 5;
+* **sin masa hasta grado 5:** tres parejas de quarks de carga −⅓, tres de dobletes, dos octetes de color,
+  dos tripletes débiles y los dobletes de los adjuntos débiles (una de esas parejas la absorben los bosones
+  del SU(3) débil roto).
+
+El número de U(1) extra depende de la dirección: en las examinadas va de 1 a 3. *Estado: numerical* (reglas
+de selección hasta grado 5; planitud D exacta).
+
 ## Qué no dice esta nota
 
-* No se ha roto ninguna simetría: el grupo sigue siendo su(3)₂³ ⊕ u(1)⁸ y los pares vectoriales
-  tienen masa cero en el punto de partida. Las «tres familias» son un índice más unas reglas de
-  selección, no un vacío.
+* El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. La sección 12 da una dirección plana hasta grado 5,
+  no un vacío demostrado a todo orden.
 * Las reglas de selección no son amplitudes.
 * Ninguna de estas reglas separa el doblete H_d de los leptones, y los términos uᶜdᶜdᶜ están permitidos a grado 5
   (los de grado 4 se anulan, sección 8). El número bariónico no está protegido: que el protón sea estable
@@ -244,6 +267,7 @@ extra es una pregunta abierta, no un defecto: esta lectura predice un bosón Z�
 
 ## Siguiente paso
 
-(1) F-planitud de las direcciones D-planas (singletes de θ³, módulos, singletes no torcidos, campos de
-familia), filtrando antes por el momento derecho los términos sin campos θ¹. (2) Cargas de los estados
-ligeros bajo el U(1)′ y sus acoplamientos. (3) El Higgsing detallado lo lleva dot.
+(1) Grados 6 y 7 en la dirección de la sección 12: ¿siguen planos?, ¿ganan masa los octetes y tripletes?
+(2) Acoplamientos a un lazo con ese contenido ligero. (3) Estabilidad del protón: qué términos uᶜdᶜdᶜ y
+QLdᶜ sobreviven con esos valores. (4) Filtro del momento derecho para los términos sin campos θ¹ (solo puede
+quitar términos, así que no estropea la planitud, pero sí puede quitar masas).

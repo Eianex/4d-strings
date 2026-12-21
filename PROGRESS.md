@@ -4,6 +4,22 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 21 de diciembre de 2026 (cuarta entrada) · Frente B: una dirección plana que deja el Modelo Estándar y una sola fuerza extra
+
+**La idea.** Decir «si estos campos toman valor, sobra menos» no basta: esos valores tienen que ser un estado sin coste de energía. En una teoría supersimétrica eso son dos condiciones, D (las cargas encendidas se equilibran) y F (ningún término de interacción empuja). Se buscaron conjuntos de campos que cumplen las dos a la vez.
+
+**Qué salió.**
+- **R6012.** En los ocho desplazamientos existe una dirección que cumple las dos condiciones hasta términos de cinco campos, sea cual sea el valor de los coeficientes. Lo que queda de las fuerzas es **SU(3) × SU(2) × U(1) y una sola U(1) extra**, el mínimo que permitía R6011. La fuerza de familia se rompe del todo. *Comprobado con código: la condición D, con aritmética exacta; la F, por reglas de selección.*
+- **Partículas extra en esa dirección.** Ganan masa las tres parejas de dobletes de quarks y las dos de carga ±1. Siguen sin masa, hasta ese orden, tres parejas de quarks de carga −⅓, tres de dobletes, dos octetes de color y dos tripletes débiles.
+
+**Una lectura descartada.** Pareció que la fuerza sobrante era siempre la de una estructura E₆, con dos U(1) extra. No es así: su número depende de la dirección elegida (de 1 a 3).
+
+**Qué significa.** El modelo pasa de «un recuento de tres familias» a un candidato a vacío concreto con el grupo del Modelo Estándar más un U(1). No está demostrado a todo orden.
+
+**Qué viene.** (1) Los órdenes 6 y 7: si la dirección sigue siendo plana y si los octetes y tripletes ganan masa. (2) Evolución de las tres fuerzas con ese contenido. (3) Estabilidad del protón en esta dirección.
+
+**Registro:** R6012. Pruebas: `tests/test_e6_three_three_one.py` (14, pasan en local).
+
 ## 21 de diciembre de 2026 (tercera entrada) · Frente B: de dónde sale la regla de los tres números, una corrección, y qué pasa con las partículas extra
 
 **La idea.** Un giro de la cuerda se puede reescribir como un desplazamiento. En ese lenguaje cada estado del lado derecho tiene un momento definido, y en cualquier interacción los momentos deben sumar cero. Es una regla exacta y más fuerte que las usadas esta mañana. Detalle en [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 8–11.

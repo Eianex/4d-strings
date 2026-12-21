@@ -1,6 +1,23 @@
 # Divulgación: Opus
 
-## Lo último (21 de diciembre, tercera entrada): por qué «los tres números distintos», un término que resulta ser cero, y una posible fuerza nueva
+## Lo último (21 de diciembre, cuarta entrada): un posible vacío con las fuerzas del Modelo Estándar y una más
+
+**Qué es un vacío.** El vacío es el estado de menor energía. No tiene por qué ser «todo a cero»: el campo de Higgs vale 246 GeV en todo el espacio, y por eso el electrón pesa. Una bola en el fondo de un valle está quieta; en una ladera, rueda. Para que un conjunto de valores sirva como vacío, nada puede empujarlo.
+
+**Las dos condiciones.** En una teoría con supersimetría la energía es una suma de cuadrados, así que lo mínimo es cero, y para llegar a cero cada cuadrado tiene que anularse. Hay dos clases:
+
+1. *Equilibrio de cargas.* Para cada fuerza, la suma de (carga) × (valor)² tiene que dar cero. Ejemplo: un campo de carga +2 con valor² = 1 y otro de carga −1 con valor² = 2 se equilibran, porque 2 × 1 + (−1) × 2 = 0.
+2. *Nadie empuja.* Si existe un término que multiplica los campos A × B × C, y A y B están encendidos, ese término tira de C. Para evitarlo, a ningún término permitido pueden faltarle encendidos todos sus campos menos uno.
+
+**Qué hemos hecho.** De 31 campos neutros disponibles, buscamos qué grupos se pueden encender cumpliendo las dos cosas a la vez. La segunda condición se traduce en 130 prohibiciones del tipo «estos dos no pueden ir juntos». La primera son ecuaciones con fracciones, resueltas de forma exacta.
+
+**Resultado.** Hay solución en las ocho variantes del modelo. Partíamos de tres fuerzas SU(3) y ocho cargas simples. Con esos valores queda **SU(3) × SU(2) × U(1), las fuerzas del Modelo Estándar, más una sola carga extra**. Es el mínimo posible, porque en la entrada anterior vimos que esa carga extra no se puede romper mientras haya supersimetría. La fuerza de familia, la que explicaba por qué hay tres copias, desaparece a bajas energías, como tiene que ser: nadie la ha visto. *Comprobado con código, contando los términos de hasta cinco campos.*
+
+**Qué partículas quedan.** Las tres familias, y además algunas que nadie ha visto: tres quarks extra de carga −1/3 con sus parejas, dobletes parecidos al Higgs, dos copias de partículas con la carga de color del gluón y dos con la del W. Pueden ganar masa con términos de más campos o al romperse la supersimetría. Eso aún no está calculado, y es una pregunta abierta.
+
+**Qué falta.** Hemos mirado términos de hasta cinco campos. Uno de seis o de siete podría empujar y estropear el equilibrio. Es lo siguiente que hay que comprobar, junto con la estabilidad del protón.
+
+## 21 de diciembre (tercera entrada): por qué «los tres números distintos», un término que resulta ser cero, y una posible fuerza nueva
 
 **Un giro que se convierte en un empujón.** El lado derecho de la cuerda se mueve en tres planos que giran al cerrarse la cuerda: un sexto, un tercio y media vuelta. En estos planos concretos hay un truco matemático exacto: un giro equivale a un desplazamiento. Es parecido a lo que pasa con una rueda: mirada desde el eje, gira; desenrollada sobre el suelo, avanza. En la versión desplazada cada partícula tiene un **momento** bien definido. Y ahí vale la regla más conocida de la física: en una interacción, la suma de los momentos se conserva. Aquí, tiene que dar cero.
 

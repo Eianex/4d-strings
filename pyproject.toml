@@ -15,6 +15,7 @@ dependencies = [
   "mpmath>=1.3",
   "matplotlib>=3.9",
   "networkx>=3.3",
+  "cypari2>=2.2",
 ]
 
 [project.optional-dependencies]
@@ -26,13 +27,18 @@ where = ["src"]
 [tool.pytest.ini_options]
 # Only registry smoke tests by default. Select current research by explicit path.
 testpaths = ["tests/test_results_registry.py"]
+# math/ holds Lean submodules (math/README.md): never collect from them.
+norecursedirs = [".*", "*.egg", "build", "dist", "venv", "local", "lean", "math"]
 pythonpath = ["src"]
-addopts = "-ra"
+# Keep expensive module fixtures and cached spectra on one xdist worker per file.
+addopts = "-ra --dist=loadfile"
 
 [tool.ruff]
 line-length = 100
 target-version = "py311"
 src = ["src", "tests"]
+# math/ holds external Lean submodules (math/README.md): never lint them.
+extend-exclude = ["math"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "NPY"]

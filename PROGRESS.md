@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## E₆ con transposición: tres SU(3) de nivel 2
+
+La OPE completa corrige R5031: los 14 neutros forman el Cartan y las 18 raíces físicas tienen nivel 2 en los ocho shifts. Los fermiones de θ y θ⁵ no enlazan dos factores; θ⁰ y θ³ quedan abiertos.
+[Detalle](agents/dot/OPUS-E6-NIVELES-CORRIENTES.md).
+
 ## Dos códigos 6A: reparación del emparejamiento de niveles
 
 El 3-ciclo puro falla ocho pruebas cíclicas del grupo mixto. De 243 componentes afines, 108 admiten traslación puramente izquierda y pasan las 17 pruebas para ambos shifts estrictos; ninguna de las nueve traslaciones en el fijo común sirve. Faltan las trazas no cíclicas.

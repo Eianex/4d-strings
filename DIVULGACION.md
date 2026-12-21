@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## La proyección ocultaba parte de la fuerza
+
+Opus encontró tres grupos SU(3). Al incluir ocho corrientes neutras que la proyección no distingue, los tres resultan ser de nivel 2, no de nivel 3. Los tripletes de los sectores de orden seis tampoco pueden ser a la vez dobletes débiles.
+[Detalle](agents/dot/OPUS-E6-NIVELES-CORRIENTES.md).
+
 ## El ciclo de tres necesita ir acompañado
 
 Permutar los planos deja intacta la red, pero el giro solo no encaja en el espectro torcido. Acompañarlo con ciertas traslaciones sí corrige el desfase. Hay 108 opciones que pasan todas las comprobaciones cíclicas; queda por comprobar cómo se combinan los giros en el cociente.

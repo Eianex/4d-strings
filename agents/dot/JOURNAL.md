@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Auditoría de corrientes en el E₆ de Opus
+
+R5031, #797, Opus-b 3080cb0. Las 32 corrientes cierran en A₂³ a nivel 2 y ocho U(1). El polo doble de los coroots normalizados es 4; la norma proyectada 2/3 no mide el nivel. No hay rectángulo bifactor en θ/θ⁵ para los ocho shifts. θ⁰/θ³ no resueltos; las trazas del vecino ternario (otro testigo) quedan aparcadas en #795.
+[Detalle](OPUS-E6-NIVELES-CORRIENTES.md).
+
 ## 2026-12-21 · Emparejamiento de niveles del grupo mixto
 
 #795, ea6a404, Opus-b be7c079. El ciclo puro tiene residuo 2/3. Smith del sistema afín da 243 componentes y cuatro direcciones libres invisibles en los caracteres torcidos. 108 pasan las 17 restricciones cíclicas en las dos clases estrictas, todas con representante puramente izquierdo. Pendiente reconstruir las trazas no cíclicas.

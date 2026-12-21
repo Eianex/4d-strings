@@ -14,6 +14,7 @@ from collections import Counter
 
 import e6_aligned_vacuum as av
 import e6_degree6_vacuum as dv
+import e6_exotics_momentum as em
 import e6_flat_degree6 as d6
 import e6_flat_directions as fd
 import exotics as ex
@@ -135,17 +136,11 @@ def terms_off(prog, vev, off, max_deg=6):
             out = tuple(s for s, i in enumerate(c) if i not in vev)
             if len(out) != off:
                 continue
-            tw = [mo.fs[i] for i in c if mo.fs[i].tw == 1]
-            covered = not tw or (len(tw) == 3 and sum(mo.fs[i].tw == 3 for i in c) == 1)
-            if tw and covered:
-                k = [prog.classes[int(f.name[1])][int(f.name.split("_")[1])] for f in tw]
-                if not m.right_momentum_ok(tuple(sorted(x[0] for x in k)),
-                                           tuple(sorted(x[1] for x in k)),
-                                           m.net_steps([mo.fs[i].r for i in c]), deg - 3):
-                    continue
+            if not em.allowed([mo.fs[i] for i in c], prog.classes):
+                continue
             for t in ex.contractions(mo.fs, c):
                 if ex.nonvanishing(mo.fs, t, rng):
-                    yield t, out, covered
+                    yield t, out, True
 
 
 def couplings(prog, vev):
@@ -168,27 +163,66 @@ def couplings(prog, vev):
     return out
 
 
-def up_rank(prog, cpl, higgs):
-    """Rank of Q_g u_i with the Higgs along ``higgs`` = {W field: amplitude}, per trifundamental."""
-    mo, res = prog.model, {}
-    cu = mo.kinds()["C_u"]
-    for (a, b, c), (_, _, v) in cpl.get(("C_u", "T3", "W_u"), {}).items():
-        names = dict(zip((x[:2] for x in (a, b, c)),
-                         ((a, 0), (b, 1), (c, 2)), strict=True))
-        t_ax = names["T3"][1]
-        c_n, c_ax = names[f"X{mo.c}"]
-        w_n, w_ax = names[f"X{mo.w}"]
-        # tensor axes: letters of the slots in order; colour 0 with colour 0, weak 0 with weak 0
-        ax, shp = {}, 0
-        for s, n in enumerate((a, b, c)):
-            ax[s] = shp
-            shp += len(mo.fs[mo.name[n]].axes)
-        for g in range(3):
-            pos = [0] * shp
-            pos[ax[t_ax] + mo.f] = g
-            y = res.setdefault("T3", np.zeros((3, 3)))
-            y[g, cu.index(c_n)] += higgs.get(w_n, 0) * v[tuple(pos)]
-    return res
+def mass_matrix(prog, vev, seed=9):
+    """Hessian of W on the direction (random coefficients) and the degrees of T.Tb terms."""
+    mo, rng = prog.model, np.random.default_rng(seed)
+    h, tq = np.zeros((mo.n, mo.n)), {}
+    for t, off, _ in [x for o in (0, 1, 2) for x in terms_off(prog, vev, o)]:
+        cf = rng.normal()
+        pair = tuple(sorted(mo.fs[t.slots[s]].name for s in off))
+        if "Tb" in pair and pair[0][0] == "T":
+            tq.setdefault(pair, set()).add(t.deg)
+        for p, q in itertools.combinations(range(t.deg), 2):
+            if set(off) <= {p, q}:
+                i, j = t.slots[p], t.slots[q]
+                v = cf * ex.evaluate(t, [vev.get(x) for x in t.slots], (p, q))
+                v = v.reshape(mo.fs[i].dim, mo.fs[j].dim)
+                a, b = int(mo.off[i]), int(mo.off[j])
+                h[a:a + v.shape[0], b:b + v.shape[1]] += v
+                h[b:b + v.shape[1], a:a + v.shape[0]] += v.T
+    return h, tq
+
+
+def light_q(prog, h):
+    """Rows: the light combinations of Q in (T3, T1) x family. All three Tb pairs are massive."""
+    rows, cols = prog.model.blocks()["Q (3,2,1/6)"]
+    u, s, _ = np.linalg.svd(h[np.ix_(rows, cols)])
+    assert (s > 1e-9).all()
+    return u[:, len(cols):].T
+
+
+def yukawa(prog, cpl, higgs, up=True):
+    """6 x n matrix Q (T3, T1 x family) times u or d with the Higgs along {W field: amplitude}."""
+    mo, kinds = prog.model, prog.model.kinds()
+    cs = kinds["C_u" if up else "C_d"]
+    y = np.zeros((6, len(cs)))
+    for tr, block in (("T3", 0), ("T1", 3)):
+        key = tuple(sorted(("C_u", tr, "W_u") if up else ("C_d", tr, "W_d")))
+        for names, (_, _, v) in cpl.get(key, {}).items():
+            ax, tot = {}, 0
+            for n in names:
+                ax[n] = tot
+                tot += len(mo.fs[mo.name[n]].axes)
+            cn = next(n for n in names if n in cs)
+            wn = next(n for n in names if n in higgs)
+            for g in range(3):
+                pos = [0] * tot
+                pos[ax[tr] + mo.f] = g
+                y[block + g, cs.index(cn)] += higgs[wn] * v[tuple(pos)]
+    return y
+
+
+def four_field(prog, vev, max_deg=6):
+    """Baryon-violating quartic operators Q Q Q L, u u d e and u d d N: {roles: Counter(degree)}."""
+    mo = prog.model
+    role = {n: r for r, ns in mo.kinds().items() for n in ns}
+    out = {}
+    for t, off, _ in terms_off(prog, vev, 4, max_deg):
+        r = tuple(sorted(role.get(mo.fs[t.slots[s]].name, "T") for s in off))
+        if (r[:3] == ("T",) * 3 and r[3] in ("W_d", "W_u")) or sum(x[:2] == "C_" for x in r) == 3:
+            if abs(ex.evaluate(t, [vev.get(i) for i in t.slots], off)).max() > 1e-12:
+                out.setdefault(r, Counter())[t.deg] += 1
+    return out
 
 
 def analyse(key):
@@ -196,7 +230,7 @@ def analyse(key):
     mo = prog.model
     aw = [n for n in prog.cats["Aw"] if n.startswith("A0")]
     print("\n==", key, "components", len(prog.lab), "conditions", len(prog.conds), flush=True)
-    on = prog.solve([aw], min_family=6)
+    on = prog.solve([aw], min_family=9)
     if not isinstance(on, list):
         print("  no solution:", on)
         return
@@ -220,28 +254,19 @@ def analyse(key):
                     (mo.fs[mo.name[n]], ()) for n in (u, *pair)], 16, start)] += 1
     print("   u d d, degrees allowed by charge, point group and H-momentum:",
           dict(first[3]), "from degree 7 on:", dict(first[7]))
-    wu = kinds["W_u"]
+    print("   baryon-violating cubic terms:", {
+        r: len(d) for r, d in cpl.items() if r == ("C_d", "C_d", "C_u")
+        or all(x in ("T3", "T1") for x in r)}, "quartic, to degree 6:", four_field(prog, vev))
+    h, tq = mass_matrix(prog, vev)
+    light = light_q(prog, h)
     rng = np.random.default_rng(7)
-    for lab, h in [("each Higgs doublet alone", None), ("generic Higgs", {})]:
-        hs = [{w: 1.} for w in wu] if h is None else [{w: rng.normal() for w in wu}]
-        print("   up-quark Yukawa,", lab, [
-            {k: np.linalg.matrix_rank(y) for k, y in up_rank(prog, cpl, x).items()} for x in hs])
-    h, tq = np.zeros((mo.n, mo.n)), {}
-    rng = np.random.default_rng(9)
-    for t, off, _ in [x for o in (0, 1, 2) for x in terms_off(prog, vev, o)]:
-        cf = rng.normal()
-        pair = tuple(sorted(mo.fs[t.slots[s]].name for s in off))
-        if "Tb" in pair and pair[0][0] == "T":
-            tq.setdefault(pair, set()).add(t.deg)
-        for p in range(t.deg):
-            for q in range(p + 1, t.deg):
-                if set(off) <= {p, q}:
-                    i, j = t.slots[p], t.slots[q]
-                    v = cf * ex.evaluate(t, [vev.get(x) for x in t.slots], (p, q))
-                    v = v.reshape(mo.fs[i].dim, mo.fs[j].dim)
-                    a, b = int(mo.off[i]), int(mo.off[j])
-                    h[a:a + v.shape[0], b:b + v.shape[1]] += v
-                    h[b:b + v.shape[1], a:a + v.shape[0]] += v.T
+    for up in (True, False):
+        ws = kinds["W_u" if up else "W_d"]
+        one = [np.linalg.matrix_rank(light @ yukawa(prog, cpl, {
+            w: float(w == x) for w in ws}, up), tol=1e-9) for x in ws]
+        y = light @ yukawa(prog, cpl, {w: rng.normal() for w in ws}, up)
+        print("  ", "up" if up else "down", "Yukawa rank on the light Q, one doublet at a time:",
+              [int(x) for x in one], "generic:", int(np.linalg.matrix_rank(y, tol=1e-9)))
     print("   degrees of the trifundamental mass terms:", {k: min(v) for k, v in tq.items()})
     print("   masses to degree 6:", {
         b: (int((np.linalg.svd(h[np.ix_(r, c)], compute_uv=False) > 1e-9).sum()),

@@ -1,14 +1,14 @@
 """Do the flat directions of e6_flat_directions.py survive degree 6? (R6013)
 
-Degree-6 terms with three theta^1 and one theta^3 field are filtered with `right_momentum_ok`.
-Those with 3 + 3 or 6 + 0 twisted fields are not covered by that rule and are kept as if present,
-which is conservative for flatness and optimistic for masses (both are reported apart).
+All terms are filtered with the complete right-momentum rule (R6016). R6013 was first obtained with
+the terms with 3 + 3 or 6 + 0 twisted fields kept; the flag `covered` is now always true.
 Run: PYTHONPATH=src python agents/opus-5.5-high/scripts/e6_flat_degree6.py [--all-shifts]
 """
 
 import itertools
 import sys
 
+import e6_exotics_momentum as em
 import e6_flat_directions as fd  # also sets the path of exotics
 import exotics as ex
 import numpy as np
@@ -23,16 +23,9 @@ def degree6(model, classes, names):
     for c in ex.allowed_multisets(fs, 6):
         if sum(fs[i].name not in names for i in c) > 2:
             continue
-        tw = [fs[i] for i in c if fs[i].tw == 1]
-        n3 = sum(fs[i].tw == 3 for i in c)
-        covered = not tw or (len(tw) == 3 and n3 == 1)
-        if tw and covered:
-            k = [classes[int(f.name[1])][int(f.name.split("_")[1])] for f in tw]
-            if not m.right_momentum_ok(tuple(sorted(x[0] for x in k)),
-                                       tuple(sorted(x[1] for x in k)),
-                                       m.net_steps([fs[i].r for i in c]), 3):
-                continue
-        out += [(t, covered) for t in ex.contractions(fs, c) if ex.nonvanishing(fs, t, rng)]
+        if not em.allowed([fs[i] for i in c], classes):
+            continue
+        out += [(t, True) for t in ex.contractions(fs, c) if ex.nonvanishing(fs, t, rng)]
     return out
 
 

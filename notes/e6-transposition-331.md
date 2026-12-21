@@ -195,6 +195,11 @@ valor esperado más dividido por la escala de la cuerda. *Estado: heuristic.*
 
 ## 10. R6010: ¿se desacoplan los estados extra?
 
+> **Corrección (22-12, R6016).** La regla completa del momento anula todos los términos cuárticos y parte de los de
+> grado 5 sin campos θ¹, que aquí no se filtraron. Los rangos correctos a grado 5 son: con todos los valores neutros
+> Q 3, D 6, dobletes 5, **singletes ±1: 0**, octetes 2, tripletes 2; sin W₃: 3, 3, 2, **0**, 2, 2. A grado 4 no hay
+> ninguna masa nueva. Las dos parejas de carga ±1 no se desacoplan hasta grado 5. La tabla de abajo es la antigua.
+
 Se construyeron todos los términos de grado 3 a 5 permitidos (cargas, grupo puntual, momento H, invariantes
 de su(3)³) y se quitaron los que violan la sección 8: de 81 contracciones cuárticas con campos θ¹ no queda
 ninguna, y de 675 de grado 5 quedan 270. Con coeficientes y valores esperados genéricos, los rangos son
@@ -233,6 +238,8 @@ extra es una pregunta abierta, no un defecto: esta lectura predice un bosón Z�
 
 ## 12. R6012: una dirección plana con el Modelo Estándar y un solo U(1)′
 
+> **Corrección (22-12, R6016).** La planitud y el grupo se mantienen. Las parejas de carga ±1 **no** ganan masa a grado 5.
+
 **La pregunta.** Los rangos de la sección 10 usan valores genéricos, que no son un vacío. ¿Hay valores que
 anulen a la vez los potenciales D y F?
 
@@ -257,6 +264,8 @@ de selección hasta grado 5; planitud D exacta).
 
 ## 13. R6013: el grado 6 estropea esa dirección y deja otra más pobre
 
+> **Corrección (22-12, R6016).** Las parejas de carga ±1 tampoco ganan masa aquí. La sección 17 da una dirección mejor.
+
 En la dirección canónica de la sección 12 aparecen a grado 6 términos permitidos con tres campos de familia,
 por ejemplo S·F̄·F̄·F̄·M·M, que pasan la regla del momento derecho. Con coeficientes genéricos dan una fuerza F
 distinta de cero. Con las condiciones de grado 6 incluidas (277 en total) sigue habiendo una dirección plana
@@ -269,6 +278,11 @@ presentes, así que la planitud es una afirmación prudente. No se excluye que e
 los términos se cancelen entre sí para valores especiales. *Estado: numerical.*
 
 ## 14. R6014: una dirección alineada, plana a grado 6 sin cancelaciones, con un solo U(1)′
+
+> **Actualización (22-12, R6016).** Los términos s₁s₂s₇·ε(F̄F̄F̄) y los de seis F̄ se anulan, así que las columnas no
+> necesitan ser paralelas: valen las 36 orientaciones relativas. Los dos octetes, los dos tripletes y los dos dobletes
+> adjuntos ganan masa contando solo términos permitidos. De las 63 componentes neutras, 28 ganan masa y 20 quedan planas
+> (antes 43 y 5). Tampoco hay uᶜdᶜdᶜ.
 
 El programa entero de las secciones 12 y 13 decide campo a campo y no ve en qué dirección de familia apunta
 cada antitriplete. Con las direcciones aparece algo mejor
@@ -312,6 +326,9 @@ selección; masas con coeficientes al azar).*
 
 ## 15. R6015: masas de quarks y número bariónico tiran en sentidos opuestos, y una rama que concilia bastante
 
+> **Actualización (22-12, R6016).** El término T·T·T·F̄·F̄·F̄ que quedaba abierto es cero. La sección 17 da una dirección
+> mejor que la de aquí.
+
 Los términos cúbicos efectivos sobre cada dirección se obtienen dejando tres campos sin encender
 ([`e6_yukawa_vacuum.py`](../agents/opus-5.5-high/scripts/e6_yukawa_vacuum.py)).
 
@@ -339,19 +356,53 @@ grado 6 para cualquier coeficiente, y **dos U(1) extra** (U(1)′ y otra).
 
 *Estado: numerical (reglas de selección; rangos con coeficientes al azar).*
 
+## 16. R6016: la regla del momento derecho para cualquier término
+
+La sección 8 solo cubría tres θ¹ y un θ³. La misma suma de momentos vale para cualquier número de campos
+(`right_momentum_ok`, con el número de θ³ como argumento; de los θ³ se admite cualquier clase, así que la regla es
+necesaria, no suficiente).
+
+* **Sin campos θ¹.** Pasan los 22 términos cúbicos y **no pasa ningún cuártico**. Es lo que se espera por herencia: esos
+  correladores a nivel árbol son los de la teoría madre con más supersimetría, cuyo superpotencial es cúbico. Es una
+  comprobación independiente de la regla. A grado 5 y 6 todavía deja pasar algunos que esa herencia quitaría.
+* **Tres θ¹ y tres θ³ (grado 6).** Pasan si y solo si las tres clases de A₂ son distintas: otra vez los tres puntos
+  fijos de R6007. Quedan fuera los nueve T·T·T·C̄C̄C̄ / W̄W̄W̄ / F̄F̄F̄ y los uᶜdᶜdᶜ·s·s·s.
+* **Seis θ¹ (grado 6).** No pasa ninguno de los 99. Prueba: p·ρ ≡ −2/3 (mod 3) para los cuatro estados θ¹ de D₄, y
+  seis suman −4 ≡ 2 (mod 3). El momento H pide dos ∂X del plano 3, raíces de altura 3 ≡ 0 (mod 3). El total no
+  puede ser cero.
+
+*Estado: numerical* (el argumento es exacto a nivel árbol; comprobado en los ocho desplazamientos).
+
+## 17. R6017: todo a la vez: SM × U(1)′, yukawas y número bariónico conservado hasta grado 6
+
+Con la regla completa el programa entero por componentes baja de 2347 a 1249 condiciones y encuentra, en los ocho
+desplazamientos, una dirección con **los nueve antitripletes de familia (tres por dirección), los dos módulos, los
+adjuntos débil y de familia de θ³ y del plano 3, dos singletes neutros de θ³ y una pareja del plano 2**:
+
+* D exacta con |vev|² ∈ {1, 2} para los campos cargados; F = 0 hasta grado 6 para cualquier coeficiente;
+* grupo **SU(3) × SU(2) × U(1)_Y × U(1)′**, el mínimo de R6011;
+* **yukawas de quarks a grado 5**, proyectados sobre los tres Q ligeros (mezcla de las dos T): con un solo doblete de
+  Higgs la matriz up tiene rango 2 en los tres casos, y con una combinación genérica de los tres, rango 3. La down tiene rango 3;
+* **ningún término que viole el número bariónico hasta grado 6**: ni uᶜdᶜdᶜ ni Q·Q·D, ni los de cuatro campos ligeros QQQL y
+  uᶜuᶜdᶜeᶜ. Q·L·dᶜ sí existe, así que el número leptónico no se conserva. Las cargas permitirían uᶜdᶜdᶜ desde grado 7;
+* **precio:** solo ganan masa las tres parejas Q y tres D. Siguen ligeros tres parejas D, los dobletes, los octetes, los
+  tripletes y las parejas de carga ±1.
+
+Script: [`e6_yukawa_vacuum.py`](../agents/opus-5.5-high/scripts/e6_yukawa_vacuum.py). *Estado: numerical (reglas de
+selección; rangos con coeficientes al azar; no hay amplitudes calculadas).*
+
 ## Qué no dice esta nota
 
-* El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas
+* El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 17 dan direcciones planas
   hasta grado 5 o 6, no un vacío demostrado a todo orden.
 * Las reglas de selección no son amplitudes.
-* Ninguna de estas reglas separa el doblete H_d de los leptones, y los términos uᶜdᶜdᶜ están permitidos a grado 5
-  (los de grado 4 se anulan, sección 8). El número bariónico no está protegido: que el protón sea estable
-  tendría que salir del vacío. Es un punto abierto serio.
+* Ninguna de estas reglas separa el doblete H_d de los leptones. Los uᶜdᶜdᶜ se anulan a grado 4 y 6 en las direcciones de
+  las secciones 14, 15 y 17, pero con otros valores del vacío están permitidos a grado 5. Desde grado 7 nada los prohíbe:
+  la estabilidad del protón no está demostrada.
 * Solo se ha estudiado el representante de transposición de R5029 con sus ocho desplazamientos.
 
 ## Siguiente paso
 
-(1) Extender la regla del momento derecho a θ¹⁶ y θ¹³θ³³: decide el término T·T·T·F̄·F̄·F̄ de la sección 15 y los tres
-uᶜdᶜdᶜ de la 14. (2) Textura completa de quarks y leptones en la rama de la sección 15, con las fases y tamaños que
-fija la simetría. (3) Buscar si se puede pasar de una rama a la otra o tener las dos ventajas. (4) Acoplamientos a un
-lazo con el contenido ligero.
+(1) Grado 7 en la dirección de la sección 17 con la regla completa: planitud y uᶜdᶜdᶜ. (2) Octetes, tripletes y parejas de
+carga ±1: a qué grado ganan masa allí, y si una mezcla con la dirección de la sección 14 los quita. (3) Acoplamientos a un
+lazo con el contenido ligero de las dos. (4) Usar la herencia N = 4 / N = 2 como regla adicional para los términos sin θ¹.

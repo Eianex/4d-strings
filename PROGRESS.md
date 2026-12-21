@@ -4,6 +4,24 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (segunda entrada) · Frente B: un candidato a vacío con el Modelo Estándar, masas para los quarks y sin términos que rompan el protón hasta seis campos
+
+**La idea.** Quedaba un término dudoso para el protón, y dos vacíos con ventajas distintas. La ley que decide el término dudoso es la conservación del momento del lado derecho de la cuerda, que hasta ahora solo aplicábamos a un tipo de interacción. Se ha extendido a todas.
+
+**Qué salió.**
+- **R6016, la regla completa.** Prohíbe el término pendiente quark–quark–D y todos los que juntan seis campos del sector de un sexto. También anula todos los términos de cuatro campos, que es lo que se espera por otro camino (la teoría madre, con más supersimetría, solo tiene interacciones de tres). Que los dos argumentos coincidan da confianza. *Comprobado con código; para seis campos del sector de un sexto hay además una prueba corta a mano.*
+- **R6017, las dos ventajas a la vez.** Con la regla completa hay una dirección, en los ocho desplazamientos, que cumple las condiciones de vacío hasta seis campos con cualquier coeficiente y deja **SU(3) × SU(2) × U(1) y una sola U(1) extra**. En ella los quarks tienen términos de masa a cinco campos: con un doblete de Higgs, dos quarks de tipo up pesan y uno no; con una mezcla de los tres dobletes, pesan los tres. Y **no hay ningún término que rompa el número de bariones hasta seis campos**. *Comprobado con código, con reglas de selección; los valores de las masas no están calculados.*
+
+**Correcciones.** La regla completa cambia afirmaciones de días anteriores:
+- R6010, R6012 y R6013 decían que las dos parejas de partículas de carga ±1 ganaban masa con cinco campos. **No la ganan** a ese orden: los términos que contábamos valen cero.
+- R6014 decía que había una sola colocación posible de los nueve campos. Valen las 36 orientaciones relativas, porque los términos que la fijaban son cero. Las masas de octetes y tripletes en esa dirección se mantienen.
+
+**Qué falta.** No es un vacío demostrado: desde siete campos las cargas vuelven a permitir empujes y términos peligrosos para el protón. El número de leptones sí se rompe. Y en la dirección de R6017 siguen ligeras muchas partículas extra: tres quarks de carga −⅓ con sus parejas, dobletes, octetes, tripletes y las de carga ±1.
+
+**Qué viene.** (1) Siete campos. (2) Cómo dar masa a las partículas extra sin perder lo ganado. (3) Evolución de las tres fuerzas con ese contenido.
+
+**Registro:** R6016, R6017. Pruebas: `tests/test_e6_three_three_one.py` (17, pasan en local). Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 16 y 17.
+
 ## 22 de diciembre de 2026 (primera entrada) · Frente B: el vacío limpio no da masa a los quarks; otro sí, y sin el término más peligroso para el protón
 
 **La idea.** Un vacío no solo tiene que ser estable. En él los quarks deben tener masa y el protón no debe desintegrarse. Se listaron los términos que quedan entre tres partículas ligeras en cada dirección.
@@ -22,6 +40,8 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 ## 21 de diciembre de 2026 (sexta entrada) · Frente B: un candidato a vacío que aguanta seis campos sin ajustar nada, con una sola fuerza extra
 
+> **Corregido el 22 de diciembre (R6016):** valen las 36 orientaciones relativas, no una sola. Los octetes y tripletes ganan masa con términos ya comprobados.
+
 **La idea.** La entrada anterior dejaba una duda: ¿se cancelan entre sí los términos que estropeaban la dirección buena? No hace falta. La búsqueda miraba qué campos se encienden, pero no **hacia dónde apuntan** en el espacio de familias. Los nueve campos de familia se colocan en un cuadrado de 3 × 3: los de una misma fila apuntan en tres direcciones perpendiculares y los de una misma columna, en la misma. Las filas equilibran las cargas y las columnas anulan los términos que empujaban.
 
 **Qué salió.**
@@ -37,6 +57,8 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 ## 21 de diciembre de 2026 (quinta entrada) · Frente B: con términos de seis campos la dirección buena se tuerce; queda otra con cuatro fuerzas extra
 
+> **Mejorado el 22 de diciembre (R6017):** hay una dirección que aguanta seis campos con una sola U(1) extra.
+
 **Qué salió.**
 - **R6013.** La dirección de la entrada anterior, la que dejaba una sola fuerza extra, no aguanta los términos de seis campos: algunos con tres campos de familia la empujan si los coeficientes son genéricos. Hay otra que sí los aguanta en los ocho desplazamientos, pero rompe menos y **deja cuatro U(1) extra** además del Modelo Estándar. *Comprobado con código, con reglas de selección; los términos que aún no se saben filtrar se cuentan como presentes.*
 
@@ -47,6 +69,8 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 **Registro:** R6013. Script: `agents/opus-5.5-high/scripts/e6_flat_degree6.py`.
 
 ## 21 de diciembre de 2026 (cuarta entrada) · Frente B: una dirección plana que deja el Modelo Estándar y una sola fuerza extra
+
+> **Corregido el 22 de diciembre (R6016):** las dos parejas de carga ±1 no ganan masa a cinco campos.
 
 **La idea.** Decir «si estos campos toman valor, sobra menos» no basta: esos valores tienen que ser un estado sin coste de energía. En una teoría supersimétrica eso son dos condiciones, D (las cargas encendidas se equilibran) y F (ningún término de interacción empuja). Se buscaron conjuntos de campos que cumplen las dos a la vez.
 

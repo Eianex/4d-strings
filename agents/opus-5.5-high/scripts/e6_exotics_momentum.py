@@ -16,28 +16,24 @@ import exotics as ex  # noqa: E402
 from strings4d import e6_three_three_one as m  # noqa: E402
 
 
+def allowed(fs, classes):
+    """The exact right-momentum rule for one multiset of fields (R6008, extended in R6016)."""
+    cl = [classes[int(f.name[1])][int(f.name.split("_")[1])] for f in fs if f.tw == 1]
+    return m.right_momentum_ok(
+        tuple(sorted(c[0] for c in cl)), tuple(sorted(c[1] for c in cl)),
+        m.net_steps([f.r for f in fs]), len(fs) - 3, sum(f.tw == 3 for f in fs))
+
+
 def filter_terms(model, classes):
     seen = {}
     before, after = Counter(), Counter()
     for d, terms in model.terms.items():
-        keep = []
         for t in terms:
-            fs = [model.fs[i] for i in t.slots]
-            tw = [f for f in fs if f.tw == 1]
-            ok = True
-            if tw:
-                assert len(tw) == 3 and sum(f.tw == 3 for f in fs) == 1
-                if t.slots not in seen:
-                    cl = [classes[int(f.name[1])][int(f.name.split("_")[1])] for f in tw]
-                    seen[t.slots] = m.right_momentum_ok(
-                        tuple(sorted(c[0] for c in cl)), tuple(sorted(c[1] for c in cl)),
-                        m.net_steps([f.r for f in fs]), d - 3)
-                ok = seen[t.slots]
-                before[d] += 1
-                after[d] += ok
-            if ok:
-                keep.append(t)
-        model.terms[d] = keep
+            if t.slots not in seen:
+                seen[t.slots] = allowed([model.fs[i] for i in t.slots], classes)
+            before[d] += 1
+            after[d] += seen[t.slots]
+        model.terms[d] = [t for t in terms if seen[t.slots]]
     return before, after
 
 
@@ -47,7 +43,7 @@ def main(all_shifts=False):
         t = tab[key]
         model = ex.Model(t, t["witnesses"][0], 5)
         cats = model.vev_categories()
-        print(key, "terms with theta^1 fields (before, after):",
+        print(key, "terms by degree (before, after):",
               *filter_terms(model, m.right_classes(sym, t, sym["shifts"][key]["h"])))
         every = [x for v in cats.values() for x in v]
         flat = [x for x in every if x not in cats["W3"]]

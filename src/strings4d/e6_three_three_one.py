@@ -25,7 +25,7 @@ import json
 from collections import Counter
 from fractions import Fraction as Fr
 from functools import cache
-from itertools import product
+from itertools import combinations_with_replacement, product
 from pathlib import Path
 
 DATA = (Path(__file__).resolve().parents[2]
@@ -414,20 +414,29 @@ def _reach(targets: set, total: tuple, insertions: list[list[tuple]]) -> bool:
 
 
 @cache
-def right_momentum_ok(a2: tuple, d4: tuple, net: tuple, n_ins: int) -> bool:
-    """Momentum conservation for three theta^1 fields of classes ``a2`` (0..2) and ``d4`` (labels
-    0, v, s, c), one theta^3 field, untwisted fields, and ``n_ins`` picture changes whose net
-    H-steps are ``net``. Necessary condition only."""
+def _theta3_sums(n: int) -> frozenset:
+    """All sums of n shortest theta^3 vectors, of any class."""
+    out = {(Fr(0),) * 4}
+    for _ in range(n):
+        out = {_sum((p, v)) for p in out for _, vs in _d4_frame()["theta3"].values() for v in vs}
+    return frozenset(out)
+
+
+@cache
+def right_momentum_ok(a2: tuple, d4: tuple, net: tuple, n_ins: int, n3: int = 1) -> bool:
+    """Momentum conservation for theta^1 fields of classes ``a2`` (0..2) and ``d4`` (labels
+    0, v, s, c), ``n3`` theta^3 fields (any class), untwisted fields, and ``n_ins`` picture changes
+    whose net H-steps are ``net``. Necessary condition only."""
     fd, fa = _d4_frame(), _a2_frame()
-    pd = _sum([fd["theta1"][c][1][0] for c in d4])
-    pa = _sum([fa["theta1"][c] for c in a2])
-    t3 = {v for _, vs in fd["theta3"].values() for v in vs}
-    for steps in product([(i, s) for i in range(3) for s in (1, -1)], repeat=n_ins):
+    pd = _sum([(Fr(0),) * 4, *[fd["theta1"][c][1][0] for c in d4]])
+    pa = _sum([(Fr(0),) * 2, *[fa["theta1"][c] for c in a2]])
+    t3 = _theta3_sums(n3)                           # symmetric under v -> -v
+    for steps in combinations_with_replacement([(i, s) for i in range(3) for s in (1, -1)], n_ins):
         if tuple(sum(s for i, s in steps if i == j) for j in range(3)) != net:
             continue
         in_d = [fd["height"][3 if i == 2 else s % 6] for i, s in steps if i != 1]
         in_a = [fa["height"][s % 3] for i, s in steps if i == 1]
-        if _reach(t3, pd, in_d) and _reach({(Fr(0), Fr(0))}, pa, in_a):
+        if _reach({(Fr(0), Fr(0))}, pa, in_a) and _reach(t3, pd, in_d):
             return True
     return False
 

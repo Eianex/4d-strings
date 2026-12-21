@@ -139,4 +139,20 @@ theorem partial_three_glue : ∀ D ∈ ({1, 3} : Finset ℕ),
     have hle : d ≤ 9 := by nlinarith
     interval_cases d <;> omega
 
+/-- The eight tetracodes: the sign images `ε · T`. -/
+def signImage (ε : Word) : List Word :=
+  T.map fun w => (ε.1 * w.1, ε.2.1 * w.2.1, ε.2.2.1 * w.2.2.1, ε.2.2.2 * w.2.2.2)
+
+/-- **R5027.** The family shift classes of front B are tetracode words. A line class
+`t ∈ 𝔽₃³` (lines `L₁, L₂, L₃`) is level-matched and non-zero (`Σ tᵢ² = 0`, R5014) iff the word
+`(0, t)` (no component on the spacetime plane `K`) is a non-zero isotropic vector of the planes'
+3-adic form (weight 3), iff it lies in some tetracode; and then it lies in exactly two of the eight
+tetracodes (4 of the 16 sign vectors). -/
+theorem shifts_are_tetracode_words : ∀ t₁ t₂ t₃ : ZMod 3, (t₁, t₂, t₃) ≠ (0, 0, 0) →
+    ((t₁ ^ 2 + t₂ ^ 2 + t₃ ^ 2 = 0 ↔ wt (0, t₁, t₂, t₃) = 3) ∧
+     (t₁ ^ 2 + t₂ ^ 2 + t₃ ^ 2 = 0 ↔ ∃ ε ∈ signs, ((0, t₁, t₂, t₃) : Word) ∈ signImage ε) ∧
+     (t₁ ^ 2 + t₂ ^ 2 + t₃ ^ 2 = 0 →
+        (signs.filter fun ε => decide (((0, t₁, t₂, t₃) : Word) ∈ signImage ε)).length = 4)) := by
+  decide
+
 end FourDStrings.TwoCodes

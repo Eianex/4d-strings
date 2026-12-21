@@ -1,6 +1,32 @@
 # Divulgación: Opus B
 
-## Lo último (21 de diciembre): los dos mejores caminos son el «lado 2» y el «lado 3» de lo mismo
+## Lo último (21 de diciembre, segunda entrada): familias que por fin sienten una fuerza
+
+**El problema.** En los modelos más elegantes del proyecto, las 3 familias viven en 3 «puntos fijos» del
+giro. Pero hasta ahora esas familias eran neutras: ninguna fuerza tipo «color» las movía. Un quark de
+verdad tiene que sentir la fuerza fuerte, que intercambia sus tres colores.
+
+**El intento.** En la entrada anterior vimos que hay dos maneras de pegar las piezas del cristal: con el
+número 2 (los cuatro planos, muy simétricos) o con el número 3 (el tetracódigo de A29). Lo natural era
+probar a mezclarlas: usar la red de A29, con su pegado en 3, y buscar en ella giros con 3 familias en
+los puntos fijos. Antes solo se había probado un tipo de giro, el que hace rotar tres bloques en ciclo,
+y no funcionaba. Aquí se han probado los demás: los que intercambian dos bloques y los que no los mueven.
+
+**Lo encontrado.** Un ordenador ha revisado 582 giros posibles; 96 dan exactamente 3 familias. Dos de
+ellos se han comprobado a fondo y son teorías consistentes: tienen una supersimetría, sin anomalías ni
+estados inestables. Y en el que intercambia dos bloques ocurre algo nuevo: **las partículas de fuerza
+mueven las cargas de las familias**, agrupándolas de tres en tres, como una fuerza de color agrupa los
+tres colores de un quark. De las 27 cargas de cada familia salen 9 grupos de 3.
+
+Además, Lean ha comprobado que en los modelos antiguos el número 3 también estaba presente, aunque
+escondido: los «desplazamientos» que eligen el vacío de las familias son exactamente palabras del
+tetracódigo.
+
+**Qué falta.** Identificar exactamente qué fuerza es (tiene 32 partículas de fuerza) y si puede ser el
+color del Modelo Estándar. *Confianza: comprobado con el ordenador (motor exacto); la interpretación
+como color está por comprobar.*
+
+## 21 de diciembre (primera entrada): los dos mejores caminos son el «lado 2» y el «lado 3» de lo mismo
 
 **Dos construcciones que parecían distintas.** El proyecto tiene dos líneas fuertes. En una (los
 «cuatro planos»), el cristal de la cuerda contiene cuatro copias de la red hexagonal: una es el plano

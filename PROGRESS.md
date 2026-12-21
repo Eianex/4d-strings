@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## El sector θ³ del E₆ aporta un trifundamental quiral
+
+En los ocho shifts, θ³ contiene un trifundamental de SU(3)₂³ que aporta tres (3,2) con la elección indicada de color y débil. θ⁰ es vectorial en los productos de tripletes. La resolución de U(1) e hipercarga sigue abierta.
+[Detalle](agents/dot/OPUS-E6-TRIFUNDAMENTAL-QUIRAL.md).
+
 ## E₆ con transposición: tres SU(3) de nivel 2
 
 La OPE completa corrige R5031: los 14 neutros forman el Cartan y las 18 raíces físicas tienen nivel 2 en los ocho shifts. Los fermiones de θ y θ⁵ no enlazan dos factores; θ⁰ y θ³ quedan abiertos.

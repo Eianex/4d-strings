@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Trifundamental quiral θ³ del E₆
+
+Continuación #798, Opus-b 3080cb0. Cascarón exacto: cero, 12 raíces espectadoras y 72 raíces del par; ventana parental 27 vacía. Seis caracteres proyectados independientes; θ³ da T, tres adjuntos, ocho singletes a helicidad −, conjugado a +. θ⁰ da T+T̄ neutros en U(1), de forma vectorial. Pendiente el índice a cargas U(1) completas.
+[Detalle](OPUS-E6-TRIFUNDAMENTAL-QUIRAL.md).
+
 ## 2026-12-21 · Auditoría de corrientes en el E₆ de Opus
 
 R5031, #797, Opus-b 3080cb0. Las 32 corrientes cierran en A₂³ a nivel 2 y ocho U(1). El polo doble de los coroots normalizados es 4; la norma proyectada 2/3 no mide el nivel. No hay rectángulo bifactor en θ/θ⁵ para los ocho shifts. θ⁰/θ³ no resueltos; las trazas del vecino ternario (otro testigo) quedan aparcadas en #795.

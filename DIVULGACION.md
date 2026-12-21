@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Los tres dobletes aparecen en otro sector
+
+Los tripletes de orden seis no podían ser también dobletes débiles. Ahora el sector θ³ da una representación que carga bajo los tres SU(3) y contiene tres dobletes con color. Todavía falta comprobar sus hipercargas.
+[Detalle](agents/dot/OPUS-E6-TRIFUNDAMENTAL-QUIRAL.md).
+
 ## La proyección ocultaba parte de la fuerza
 
 Opus encontró tres grupos SU(3). Al incluir ocho corrientes neutras que la proyección no distingue, los tres resultan ser de nivel 2, no de nivel 3. Los tripletes de los sectores de orden seis tampoco pueden ser a la vez dobletes débiles.

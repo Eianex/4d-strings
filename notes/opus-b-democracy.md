@@ -227,6 +227,38 @@ toro hexagonal. *Comprobado en Lean (la identificación de D₁ con esos puntos 
 
 Archivo [`lean/FourDStrings/A29Arithmetic.lean`](../lean/FourDStrings/A29Arithmetic.lean). Para el espectro neto 3·15̄ + 3·(6̄, 2) + 12·6 de SU(6)₃ × SU(2)₃ (R2245, motor exacto), Lean comprueba: la anomalía cúbica de SU(6) se anula (3·(−2) + 6·(−1) + 12 = 0); bajo SU(5) quedan 3 familias netas, sin anomalía, y 9 pares 5 + 5̄ vectoriales; 27 = 15 + 6·2; la adjunta tiene 35 + 3 = 38 estados; dentro de SU(6) la hipercarga tiene tr Y²/tr T₃² = (5/6)/(1/2) = 5/3 y cargas −⅓, 1, 0; y las cargas centrales visibles suman 262/15 < 22. Solo la aritmética es formal; el espectro es del motor.
 
+## 14. R5021–R5024: las dos construcciones son las mitades 2 y 3 de un mismo esqueleto
+
+Archivo [`lean/FourDStrings/TwoCodes.lean`](../lean/FourDStrings/TwoCodes.lean); prueba
+[`tests/test_opus_b_two_codes.py`](../tests/test_opus_b_two_codes.py). Responde a la pregunta de
+[panorama-4d.md](panorama-4d.md) §24–25: cómo se relacionan los cuatro planos (frente B) y los tres
+bloques permutados de A29 (frente A).
+
+* **El esqueleto común.** Las dos son cuatro piezas pegadas por un código de longitud 4, con una pieza
+  para el espacio-tiempo. En el frente B, las piezas son cuatro A₂(2) y el pegado va sobre 𝔽₄ (la parte
+  2), con ½ por pieza tocada: el pegado democrático es el de repetición (R5000–R5002). En A29 las piezas
+  son cuatro E₆ y el pegado va sobre 𝔽₃ (E₆*/E₆ = ℤ₃), con 4/3 por bloque tocado: el tetracódigo.
+* **R5021.** De los 130 códigos ternarios de dimensión 2 y longitud 4, los consistentes (todos los pesos
+  múltiplos de 3) son exactamente 8, y todos son tetracódigos: cada palabra no nula toca 3 bloques, a
+  cada bloque le faltan exactamente 3 palabras, y las 24 permutaciones de los bloques se realizan con
+  signos (48 permutaciones con signo, el S₄ completo). Sobre 𝔽₃ **todo pegado es democrático**; sobre 𝔽₄
+  solo uno de 13.
+* **R5022.** El 3-ciclo de A29 (bloques 1 → 2 → 3, con el bloque 4 fijo como espacio-tiempo) conserva el
+  tetracódigo justo con los signos de R2240. Es un elemento del S₃ que fija la pieza del espacio-tiempo,
+  el mismo S₃ que en el frente B permuta las tres rectas de familias (R2205). En el frente B ese S₃ es
+  una simetría del vacío; en A29 su parte cíclica se mete en el giro, y por eso las fuerzas salen en la
+  diagonal de nivel 3.
+* **R5023.** Pegar los cuatro planos A₂(2)⁴ (det 12⁴) solo en el primo 2 da A₂ ⊗ D₄ (det 1296, sin
+  raíces); solo en el 3, con el tetracódigo, da E₈(2) (det 256, sin raíces); en los dos a la vez da
+  D₄ ⊕ D₄ (det 16, 48 raíces en dos componentes de 24). Como cambiar el signo de un bloque no altera el
+  pegado en 2, el resultado conserva el S₄ con signos. *Cálculo exacto (código) y aritmética en Lean.*
+* **R5024 (lectura, argumento físico).** El frente B es la mitad 2-ádica y A29 la mitad 3-ádica del
+  mismo esqueleto: los primos 2 y 3 del proyecto aparecen como los cuerpos de los dos códigos. La
+  democracia sin raíces (familias de puntos fijos, candado de trialidad) y el pegado en 3 (bosones gauge,
+  nivel 3, gran unificación con adjunta) se excluyen sobre los cuatro planos: pegar en los dos primos
+  crea raíces. Eso explica por qué cada construcción resuelve lo que a la otra le cuesta. No hay todavía
+  un modelo con las dos mitades a la vez.
+
 ## Qué significa
 
 Antes había cuatro afirmaciones comprobadas por separado en cinco modelos: que el espacio-tiempo y

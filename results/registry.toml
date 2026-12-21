@@ -15345,3 +15345,47 @@ date = "2026-12-18"
 depends_on = ["R2245", "R2246"]
 assumptions = ["the spectrum itself is the exact-engine result of R2245 (code); only the group-theory arithmetic is formal"]
 evidence = ["lean:FourDStrings.A29Arithmetic.su6_anomaly", "lean:FourDStrings.A29Arithmetic.su5_branching", "lean:FourDStrings.A29Arithmetic.e6_split", "lean:FourDStrings.A29Arithmetic.hypercharge_ratio", "lean:FourDStrings.A29Arithmetic.central_charges", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5021"
+title = "A29 glue is a democratic tetracode (Lean + exhaustive code): four E6 blocks glued over F3 (E6*/E6 = Z3, each touched block contributes 4/3 mod 2) are unimodular iff the 2-dim glue code has all weights 0 mod 3; of the 130 two-dimensional ternary codes of length 4 exactly 8 are isotropic, all tetracodes: every non-zero word has weight 3, exactly 3 words miss each block, and each of the 24 block permutations is realised by exactly two sign vectors (48 signed permutations, all of S4). Unlike the 2-adic glue of the four planes (13 isotropic glues, only the repetition one democratic, R5000-R5002), every 3-adic gluing of four E6 blocks is democratic"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2240", "R5000", "R5002"]
+evidence = ["lean:FourDStrings.TwoCodes.tetra_linear", "lean:FourDStrings.TwoCodes.tetra_weights", "lean:FourDStrings.TwoCodes.tetra_hP", "lean:FourDStrings.TwoCodes.tetra_S4", "lean:FourDStrings.TwoCodes.isotropy_values", "tests/test_opus_b_two_codes.py::test_r5021_every_unimodular_e6_glue_is_a_democratic_tetracode", "tests/test_opus_b_two_codes.py::test_r5023_binary_versus_ternary_democracy", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5022"
+title = "The A29 twist is a family permutation (Lean): the 3-cycle 1 -> 2 -> 3 -> 1 of E6 blocks fixing block 4 (the spacetime block, R2240) preserves the tetracode exactly for the target-indexed signs +-(1, -1, 1, -1), i.e. the source-indexed +-(1, -1, -1, 1) of front-a-29 glue_signs. So the A29 left twist lies in the stabiliser S3 of the spacetime piece inside the S4 of the four pieces: the same S3 that permutes the three family lines of the four-plane construction (R2205), here used as part of the orbifold (giving the diagonal level 3)"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5021", "R2240", "R2205"]
+evidence = ["lean:FourDStrings.TwoCodes.cycle_signs", "tests/test_opus_b_two_codes.py::test_r5022_cycle_signs_match_front_a29", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5023"
+title = "The four planes glued in the primes 2 and 3 (exact code + Lean arithmetic): K + L1 + L2 + L3 = A2(2)^4 (det 12^4) glued at 2 by the repetition code is A2 x D4 (det 1296, rootless; construction 1); glued at 3 by the A29 tetracode it is E8(2) (det 256, half of it even unimodular, rootless); glued at both it is D4 + D4 (det 16, 48 roots in two orthogonal 24-root components spanning rank 8). Block sign changes preserve the 2-glue, so the doubly glued lattice keeps the signed S4 of R5021"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2084", "R5021"]
+evidence = ["tests/test_opus_b_two_codes.py::test_r5023_two_primes_glue_the_four_planes", "lean:FourDStrings.TwoCodes.two_primes_dets", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5024"
+title = "Reading (heuristic): the four-plane construction (front B) and the three-permuted-blocks construction (A29, front A) are the 2-adic and 3-adic halves of one skeleton: four pieces, one carrying spacetime, glued by a length-4 code with S4 symmetry, the family symmetry being the S3 stabiliser of the spacetime piece. Front B keeps that S3 as a vacuum symmetry and glues only at 2 (rootless, democratic abelian families, triality lock R5016); A29 puts its A3 into the twist and glues at 3 (diagonal level 3, SU(6)_3 GUT with adjoint, 5/3, three SU(5) families). Gluing the planes at both primes produces roots (D4 + D4): rootless democracy and the 3-adic glue exclude each other on the four planes. Answers the question of notes/panorama-4d.md section 25 at the level of glue codes; no single model with both halves is constructed"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "heuristic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5021", "R5022", "R5023", "R5002", "R5016", "R5020"]
+evidence = ["notes/opus-b-democracy.md", "notes/panorama-4d.md"]

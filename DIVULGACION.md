@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: la forma interna se reduce a dos números
+
+Al sumar los seis órdenes de las ramas, se cancela el polo interior. Todo el cálculo de forma se reduce a dos normas positivas, ya acotadas. Esto no cancela ni resuelve la integral exterior.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-DOS-NORMAS.md).
+
 ## W18: calculadas las 28 integrales acopladas que faltaban
 
 Una elección del punto de referencia hace que los términos logarítmicos se cancelen antes de integrar. Las 28 entradas concuerdan con un segundo cálculo en otra carta. Ya está la tabla; falta combinarla con los coeficientes del jet.

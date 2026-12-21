@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Dos normas para el jet cruzado completo
+
+Pin 8a7f6b8, #690. Los seis U plegados son múltiplos de Pe y V tras cancelar el Cauchy interno. A en (7082.69,7282.56), B en (1815.96,1816.58), Arb. Entrada restante: dos combinaciones del tensor dinámico exterior.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-JET-DOS-NORMAS.md).
+
 ## 2026-12-21 · Anclas cruzadas d=0 certificadas
 
 Pin 8a7f6b8, #690. Hermite con residuo 1/P(0); anclar V en 0 cancela el logaritmo de G entre bancos. 28 anclas Arb en dos cartas y 12 controles archivados de grado positivo.

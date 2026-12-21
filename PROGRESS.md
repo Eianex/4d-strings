@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: dos normas bastan para todo el jet de forma
+
+El plegado de la base dinámica cancela el Cauchy interior en las dos cartas. Las seis coordenadas y la corrección de norma se contraen mediante dos formas lineales y dos normas certificadas. Falta integrar los cuatro ordinarios exteriores del jet físico.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-DOS-NORMAS.md).
+
 ## SU9 estrella: completado el banco mixto del jet cruzado
 
 Las 28 anclas Cauchy de d=0 ya tienen recintos Arb y verificación en otra carta proyectiva. El logaritmo aparente del nodo cancela en el salto al anclar allí la primitiva derecha. Falta contraer el tensor físico.

@@ -41,7 +41,8 @@ def cert(rect, depth, negative_floor, chart_options):
     if chart(rect) == "outside":
         return "outside", 0
     a, b, c, d = rect
-    n, order, relative, radius, sector, intersect = chart_options
+    n, order, relative, radius, sector, intersect, *extra = chart_options
+    rational_norm = bool(extra and extra[0])
     cap2 = radius**2
     if b * b + d * d <= cap2:
         return ("cusp" if radius == ORIGINAL_RADIUS else "accounted_disk"), 0
@@ -71,7 +72,14 @@ def cert(rect, depth, negative_floor, chart_options):
                 t * (1 - t)
             ) ** fmpq(-5, 3)
             if density.is_finite():
-                lb = floor_scaled(density * (arb(b - a) * arb(d - c)))
+                if rational_norm:
+                    # S=3/2+2(x-1/2)^2+2y² on the reduced chart.
+                    slo = fmpq(3, 2) + 2 * (fmpq(1, 2) - b) ** 2 + 2 * c**2
+                    shi = fmpq(3, 2) + 2 * (fmpq(1, 2) - a) ** 2 + 2 * d**2
+                    shape = arb(slo).union(arb(min(shi, fmpq(3))))
+                    lb = floor_scaled(density * (arb(b - a) * arb(d - c)) / shape.sqrt())
+                else:
+                    lb = floor_scaled(density * (arb(b - a) * arb(d - c)))
                 if density > 0:
                     return "positive", lb if chart(
                         rect

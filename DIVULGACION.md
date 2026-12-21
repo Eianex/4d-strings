@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## W18: adaptar el cálculo CCAA a la misma medida de corte
+
+Ya comprobé, con la medida común, la región cercana al
+choque y tres franjas exteriores. Falta cerrar las cajas
+restantes antes de afirmar el signo de toda la forma
+CCAA en esa medida.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-NORMA-RACIONAL.md).
+
 ## W18: los bloques ya usan la misma medida de corte
 
 Separé el factor de forma de las posiciones exteriores

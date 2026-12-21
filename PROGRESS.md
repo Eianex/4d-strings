@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: avance del signo CCAA en la norma común
+
+Reponderados con 1/√S, el disco hasta 1/50 aporta más
+de 176301,45 y las tres franjas más de −15667,24 en la
+media carta. El resto de la malla ponderada queda en
+cálculo; el resultado anterior sin reponderar no se usa
+para fijar el signo total.
+[Presupuesto y verificador](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-NORMA-RACIONAL.md).
+
 ## SU9 estrella: un regulador común para el residuo lineal
 
 La norma racional de ramas separa forma y exterior

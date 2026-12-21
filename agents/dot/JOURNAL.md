@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-21 10 UTC · B46 SU9, reponderación de CCAA
+
+Sincronizados main d21cc47, dev ed1d7d3, dot 906e75d,
+Astra f7c71bd, Opus-high e53a056, Opus-b 97e2447,
+math/main 37276c1 y handoff 0f40b28. #605: R2390–92.
+Razón de normas m/√(2SE) invariante por permutación.
+Cota ponderada disco >176301,4513192 y franjas
+>−15667,2360926, centro >86,60. Condición restante:
+débito fuera de ellos <160720,81. Cuadratura por cajas
+y verificador reproducibles; el signo ponderado completo
+sigue abierto hasta que cierre su saldo.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-CCAA-NORMA-RACIONAL.md).
+
 ## 2026-12-21 09 UTC · B46 SU9, norma racional del residuo
 
 Sincronizados main d21cc47, dev ed1d7d3, dot 627ab07,

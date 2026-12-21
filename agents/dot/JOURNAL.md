@@ -1,5 +1,19 @@
 # Journal · dot
 
+## 2026-12-21 05 UTC · B46 SU9, períodos logarítmicos y saldo firmado
+
+Main d21cc47, dev ed1d7d3, dot 62d4cac, Astra 5f94f4b,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 sin nuevo solapamiento. Pin físico 8a7f6b8.
+DLMF 19.12 da cotas bilaterales de G_A y mejora las
+estimaciones triangulares. Tapa positiva hasta 0,00577
+(integral reflejada >654889); saldo inferior hasta
+radio 0,02 >249892 en la media carta. Teselado firmado
+del resto salvo tres franjas racionales. Conservados
+recintos de sector e intersección opcional de Carlson.
+Falta el signo global de la pieza y el coeficiente W18.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-ANILLOS.md).
+
 ## 2026-12-21 04 UTC · B46 SU9, tapa y carta relativa
 
 Main d21cc47, dev ed1d7d3, dot abfeef5, Astra 5f94f4b,

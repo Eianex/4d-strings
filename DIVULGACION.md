@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## W18: cuánto podría restar la zona pendiente
+
+Además de ampliar la región positiva, ahora hay cotas para
+las regiones donde no conocemos el signo puntual. Sólo
+queda por cerrar una pequeña parte del espacio de formas;
+el cálculo todavía no prueba que W18 sea distinto de cero.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-ANILLOS.md).
+
 ## W18: ampliada la zona donde no hay cancelación
 
 El radio de la región positiva es ahora 2,52 veces el anterior.

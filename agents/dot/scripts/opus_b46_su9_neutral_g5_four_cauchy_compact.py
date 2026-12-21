@@ -13,7 +13,7 @@ def slit_ok(z):
     return z.real > 0 or z.imag > 0 or z.imag < 0
 
 
-def rf_rd(v, w):
+def rf_rd(v, w, *, intersect=False):
     """Enclose via point values and integral derivative bounds."""
     lam = min(v.real.lower(), w.real.lower(), arb(1))
     sector = arb(1)
@@ -55,9 +55,20 @@ def rf_rd(v, w):
 
     fx, dx = derivative_bounds(v, w)
     fy, dy = derivative_bounds(w, v)
-    return (
+    result = (
         inflate(acb.elliptic_rf(a, b, acb(1)), (rv * fx + rw * fy) / sector ** fmpq(5, 2)),
         inflate(acb.elliptic_rd(a, b, acb(1)), (rv * dx + rw * dy) / sector ** fmpq(7, 2)),
+    )
+    if not (intersect and v.real > 0 and w.real > 0):
+        return result
+
+    def overlap(a, b):
+        if not b.is_finite():
+            return a
+        return acb(a.real.intersection(b.real), a.imag.intersection(b.imag))
+
+    return overlap(result[0], acb.elliptic_rf(v, w, acb(1))), overlap(
+        result[1], acb.elliptic_rd(v, w, acb(1))
     )
 
 
@@ -77,7 +88,7 @@ def kernel(z, branches, g, moment):
     )
 
 
-def bounded_a_periods(t):
+def bounded_a_periods(t, *, sector=False):
     # Derivative bounds from the defining real angle integrals for K and E.
     def pair(z):
         c = z.mid()
@@ -90,6 +101,15 @@ def bounded_a_periods(t):
         # bounded by one. The resulting K derivative bound integrates
         # (lm+(1-lm)u^2)^(-3/2) from zero to one, giving 1/lm.
         dk = min((amp / lm).upper(), (delta / (2 * lm)).upper())
+        if sector:
+            v = 1 - z
+            # The segment from 1 to v, at angular distance arg(v), has
+            # modulus >=cos(arg(v)/2) times the radial interpolation.
+            cs = (v.arg() / 2).cos().lower()
+            lv = min(abs(v).lower(), arb(1))
+            if cs > 0 and lv > 0:
+                dk = min(dk, (delta / (2 * lv * cs ** fmpq(3, 2))).upper())
+                amp = min(amp.upper(), (delta * arb.pi() / (8 * (cs * lv).sqrt())).upper())
         return inflate(c.elliptic_k(), dk), inflate(c.elliptic_e(), amp)
 
     k, e = pair(t)
@@ -98,7 +118,7 @@ def bounded_a_periods(t):
     return 8 * (k * kc).real, 4 * ((k - e) * kc + ep * k.conjugate())
 
 
-def weights(t):
+def weights(t, *, sector_periods=False):
     """Return i and coefficients q for j=Re(sum q[m] B_m), without shape weight."""
     a = arb(1) / 6
 
@@ -136,7 +156,7 @@ def weights(t):
         [-(t - 4 * s + s * t) / 4, (2 - 3 * t - 3 * s + 2 * s * t) / 4],
     ]
     r = [-t * (1 + t) / 2, 1 - t + s]
-    g, _ = bounded_a_periods(t)
+    g, _ = bounded_a_periods(t, sector=sector_periods)
 
     def pairing(x, y):
         return sum(x[m] * w[m][n] * y[n] for m in range(2) for n in range(2))

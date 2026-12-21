@@ -3,7 +3,7 @@
 
 import argparse
 import json
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, as_completed
 from itertools import product
 
 from flint import acb, arb, ctx, fmpq
@@ -12,9 +12,9 @@ from opus_b46_su9_neutral_g5_four_cauchy_stokes import boundary_ball
 
 SCALE = 10**12
 ZERO = fmpq(0)
-# Keep the original cap for reproducibility and for independent overlap checks.
-# Do not add these tile sums on regions covered by a sharper analytic cap.
-CAP2 = fmpq(1, 2000) ** 2
+# Default kept for exact reproduction of the earlier local tests.
+ORIGINAL_RADIUS = fmpq(1, 2000)
+
 CENTRE = (
     fmpq(1, 3) - fmpq(3, 125),
     fmpq(1, 3) + fmpq(3, 125),
@@ -41,8 +41,10 @@ def cert(rect, depth, negative_floor, chart_options):
     if chart(rect) == "outside":
         return "outside", 0
     a, b, c, d = rect
-    if b * b + d * d <= CAP2:
-        return "cusp", 0
+    n, order, relative, radius, sector, intersect = chart_options
+    cap2 = radius**2
+    if b * b + d * d <= cap2:
+        return ("cusp" if radius == ORIGINAL_RADIUS else "accounted_disk"), 0
     e, f, g, h = CENTRE
     if e <= a and b <= f and g <= c and d <= h:
         return "centre", 0
@@ -52,10 +54,18 @@ def cert(rect, depth, negative_floor, chart_options):
     if a * a + c * c > 0:
         t = acb(arb(arb((a + b) / 2), arb((b - a) / 2)), arb(arb((c + d) / 2), arb((d - c) / 2)))
         try:
-            ii, q = weights(t)
-            n, order, relative = chart_options
+            ii, q = weights(t, sector_periods=sector)
             v = boundary_ball(
-                t, arb(5) / 2, n, order, fixed=True, jumps=True, arc_jumps=True, relative=relative
+                t,
+                arb(5) / 2,
+                n,
+                order,
+                fixed=True,
+                jumps=True,
+                arc_jumps=True,
+                relative=relative,
+                sector_periods=sector,
+                carlson_balls=intersect,
             )
             density = (2 * ii / 9 + sum(x * y for x, y in zip(q, v, strict=True)).real / 6) * abs(
                 t * (1 - t)
@@ -65,10 +75,10 @@ def cert(rect, depth, negative_floor, chart_options):
                 if density > 0:
                     return "positive", lb if chart(
                         rect
-                    ) == "inside" and a * a + c * c >= CAP2 else 0
-                fallback = ("bounded", min(lb, 0))
+                    ) == "inside" and a * a + c * c >= cap2 else 0
                 if density > -negative_floor:
-                    return fallback
+                    return "bounded", min(lb, 0)
+                fallback = ("below_floor" if negative_floor else "bounded", min(lb, 0))
         except (ValueError, ArithmeticError):
             pass
     if depth == 0:
@@ -87,7 +97,7 @@ def worker(task):
         a, b, c, d = r
         if result is not None:
             key, lower = result
-            if key in ("bounded", "unresolved"):
+            if key in ("bounded", "below_floor", "unresolved"):
                 holes.append((key, list(map(str, r)), lower))
             count, area, subtotal = stats.get(key, (0, ZERO, 0))
             stats[key] = count + 1, area + (b - a) * (d - c), subtotal + lower
@@ -112,6 +122,14 @@ def main():
     p.add_argument("--grid", nargs=2, type=int, default=(16, 16))
     p.add_argument("--depth", type=int, default=3)
     p.add_argument("--relative", action="store_true")
+    p.add_argument("--sector-periods", action="store_true")
+    p.add_argument("--carlson-balls", action="store_true")
+    p.add_argument(
+        "--accounted-radius",
+        type=fmpq,
+        default=ORIGINAL_RADIUS,
+        help="omit disk already accounted for analytically (up to 3/100)",
+    )
     p.add_argument("--orders", nargs=2, type=int, metavar=("GAUSS", "RADIAL"))
     p.add_argument(
         "--negative-floor",
@@ -131,7 +149,16 @@ def main():
     n_gauss, n_radial = args.orders or ((12, 24) if args.relative else (9, 16))
     if min(n_gauss, n_radial) < 1:
         p.error("quadrature orders must be positive")
-    chart_options = n_gauss, n_radial, args.relative
+    if not 0 <= args.accounted_radius <= fmpq(3, 100):
+        p.error("accounted radius must lie in [0,3/100]")
+    chart_options = (
+        n_gauss,
+        n_radial,
+        args.relative,
+        args.accounted_radius,
+        args.sector_periods,
+        args.carlson_balls,
+    )
     n, m = args.grid
     if not (
         0 <= a < b <= fmpq(1, 2)
@@ -158,13 +185,26 @@ def main():
     ]
     totals = {}
     with ProcessPoolExecutor(max_workers=args.workers) as pool:
-        for (root, _, _, _), (stats, holes) in zip(
-            grid, pool.map(worker, grid, chunksize=1), strict=True
-        ):
+        # Record completed roots promptly even if a different root sits
+        # on a chart edge. Exact integer sums do not depend on order.
+        pending = {pool.submit(worker, task): task[0] for task in grid}
+        for done in as_completed(pending):
+            root = pending.pop(done)
+            stats, holes = done.result()
             if args.ledger:
                 print(
                     json.dumps(
-                        {"rect": list(map(str, root)), "scale": SCALE, "totals": serialized(stats)}
+                        {
+                            "rect": list(map(str, root)),
+                            "scale": SCALE,
+                            "totals": serialized(stats),
+                            "accounted_radius": str(args.accounted_radius),
+                            "orders": [n_gauss, n_radial],
+                            "relative": args.relative,
+                            "sector_periods": args.sector_periods,
+                            "carlson_balls": args.carlson_balls,
+                            "negative_floor": args.negative_floor,
+                        }
                     ),
                     file=args.ledger,
                     flush=True,
@@ -186,6 +226,9 @@ def main():
                 "negative_floor": args.negative_floor,
                 "orders": [n_gauss, n_radial],
                 "relative": args.relative,
+                "sector_periods": args.sector_periods,
+                "carlson_balls": args.carlson_balls,
+                "accounted_radius": str(args.accounted_radius),
                 "totals": serialized(totals),
             },
             sort_keys=True,

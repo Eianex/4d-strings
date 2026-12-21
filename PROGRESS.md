@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: anillos firmados y reducción del complemento CCAA
+
+Las rectas logarítmicas de los períodos prueban signo positivo
+hasta |t|=0,00577. Con anillos de signo no supuesto, la media
+carta hasta |t|=0,02 aún aporta más de 249892. Se acota también
+casi todo el resto con una malla de cotas inferiores. Quedan
+unos rectángulos pequeños; no se concluye aún W18.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-ANILLOS.md).
+
 ## SU9 estrella: tapa CCAA hasta |t|=0,00126
 
 Las nuevas cotas de los momentos y la selección del cuadrado

@@ -225,12 +225,22 @@ def certified_gauss(f, bound, n):
 
 
 def boundary_ball(
-    t, radius, n, radial_order=22, *, fixed=False, jumps=False, arc_jumps=False, relative=False
+    t,
+    radius,
+    n,
+    radial_order=22,
+    *,
+    fixed=False,
+    jumps=False,
+    arc_jumps=False,
+    relative=False,
+    sector_periods=False,
+    carlson_balls=False,
 ):
     """Certified Stokes using geometric analytic-disk bounds."""
     if relative and not (fixed and jumps and arc_jumps):
         raise ValueError("relative chart requires a fixed contour and both jumps")
-    g, moment = bounded_a_periods(t)
+    g, moment = bounded_a_periods(t, sector=sector_periods)
     branches = [acb(0), acb(1), t]
     totals = (
         [acb(0), acb(0)]
@@ -311,7 +321,7 @@ def boundary_ball(
                 normal /= abs(normal)
                 pz, _ = args(arb(1) / 2)
                 jjumps, der, hmid, kabs = make_jump(
-                    pz, branches, k, j, normal, g, moment, radial_order
+                    pz, branches, k, j, normal, g, moment, radial_order, intersect=carlson_balls
                 )
             elif use_jump:
                 pz, _ = args(arb(1) / 2)
@@ -319,7 +329,9 @@ def boundary_ball(
                 normal /= abs(normal)
                 if not ((pz - b) / normal).real > radius * abs(step) / 2:
                     raise ValueError("arc cannot be kept on one logarithm chart")
-                inner = native(pz, b, d, e, normal, g, moment, radial_order)
+                inner = native(
+                    pz, b, d, e, normal, g, moment, radial_order, intersect=carlson_balls
+                )
                 outer = exterior_native(pz, branches, g, moment)
                 jjumps, der, hmid, kabs = match_native(inner, outer)
             else:
@@ -435,7 +447,7 @@ def boundary_ball(
                     kabs=kabs,
                 ):
                     z, dz = args(s)
-                    kk, hh, _ = native(z, b, d, e, normal, g, moment)
+                    kk, hh, _ = native(z, b, d, e, normal, g, moment, intersect=carlson_balls)
                     return tuple(
                         dz / (2 * jj) * kk / kabs * (x + y * (hh - hmid))
                         for x, y in zip(jjumps, der, strict=True)
@@ -448,7 +460,7 @@ def boundary_ball(
     return totals
 
 
-def native(z, b, d, e, normal, g, moment, order=None):
+def native(z, b, d, e, normal, g, moment, order=None, *, intersect=False):
     """Common analytic powers on the half-plane normal to a fixed interface."""
     u = z - b
     a, e1 = u / d, u / e
@@ -463,7 +475,7 @@ def native(z, b, d, e, normal, g, moment, order=None):
     lp = lu + ll + v.log() + w.log()
     k = (-lp / 3).exp()
     root = (lp / 2).exp()
-    f, rd = rf_rd(v, w)
+    f, rd = rf_rd(v, w, intersect=intersect)
     h = ((lu - ll) / 2).exp() * ((moment - b * g) * f - g * u * rd / 3)
     if order is None:
         return k, h, root
@@ -474,12 +486,13 @@ def native(z, b, d, e, normal, g, moment, order=None):
     return k, h, root, vv, psi
 
 
-def make_jump(z, branches, i, j, normal, g, moment, order):
+def make_jump(z, branches, i, j, normal, g, moment, order, *, intersect=False):
     b, c = branches[i], branches[j]
     d, e = (x - b for k, x in enumerate(branches) if k != i)
     f, h = (x - c for k, x in enumerate(branches) if k != j)
     return match_native(
-        native(z, b, d, e, normal, g, moment, order), native(z, c, f, h, -normal, g, moment, order)
+        native(z, b, d, e, normal, g, moment, order, intersect=intersect),
+        native(z, c, f, h, -normal, g, moment, order, intersect=intersect),
     )
 
 

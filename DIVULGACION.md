@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: tres contribuciones comparadas con la misma normalización
+
+Puse X, Y y CCAA en las mismas unidades. Con las ramas fijas, una proyección elimina la parte impar de CCAA y demuestra que la suma de las tres contribuciones no se cancela. Aún quedan otros soportes y la integral de ramas.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-TRES-SOPORTES-UNIDAD-COMUN.md).
+
 ## W18: integrados los seis ordinarios del jet cruzado
 
 Con las nueve ramas exteriores fijas, X, Y y su suma siguen sin cancelarse. Una fórmula de Cauchy redujo los determinantes a productos exactos y permitió cerrar toda la cuadrícula. Quedan la integral de las ramas y los demás soportes de W18.

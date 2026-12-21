@@ -1,0 +1,296 @@
+"""Restore physical branch prefactors to the crossed and CCAA residue fibres."""
+
+import argparse
+from collections import defaultdict
+from fractions import Fraction as F
+from itertools import combinations, product
+from math import prod
+from pathlib import Path
+
+import opus_b46_su9_neutral_g5_ccaa_axials as cc
+import opus_b46_su9_neutral_g5_crossed_exterior as ref
+import opus_b46_su9_neutral_g5_four_shape as fo
+import sympy as sp
+from flint import acb, acb_mat, arb, ctx
+from opus_b46_su9_neutral_g5_angular_jet import CASES, POINT
+from opus_b46_su9_neutral_g5_crossed_complete import add, physical
+from opus_b46_su9_neutral_g5_crossed_exterior_grid import interpolate_chart, read
+from opus_b46_su9_neutral_g5_crossed_exterior_moments import grouped, moments, right_slope
+from opus_b46_su9_neutral_g5_cubic_gram import rat
+from opus_b46_su9_neutral_g5_outer_full import tensors
+
+A_SLOTS = (16, 17)
+U_SLOTS = {3, 7, 11, 15, 16, 17}
+
+
+def weight(i):
+    assert i in U_SLOTS
+    return F(1, 2) if i in A_SLOTS else F(5, 6)
+
+
+def restoration(k, coordinates=POINT):
+    """Signed leading pure-branch factor, proved by exponent accounting.
+
+    A pair key is a sorted difference; a repeated key (j,j) denotes
+    the node difference v_j. Keep magnitude and phase exponents apart.
+    """
+    info, branch, L, exact = ref.STATE
+    assert exact
+    R = tuple(tuple(map(F, row)) for row in info["right_base"])
+    S = set(fo.S if k == 2 else CASES[k])
+    mag, phase = defaultdict(F), defaultdict(F)
+    sig = 1
+
+    def add_factor(i, j, m, d=0):
+        nonlocal sig
+        assert F(d).denominator == 1
+        if (i in S) != (j in S):
+            key = (j, j) if i in S else (i, i)
+            rev = i in S
+        else:
+            key = tuple(sorted((i, j)))
+            rev = i > j
+        if rev and int(d) % 2:
+            sig = -sig
+        mag[key] += m
+        phase[key] += d
+
+    def left(i, j, e):
+        add_factor(i, j, -e, -e)
+
+    def right(i, j, e):
+        add_factor(i, j, -e, e)
+
+    # Start with ∏ d^(L−R) |d|^(L+R).
+    for i, j in combinations(range(18), 2):
+        add_factor(i, j, L[i][j] + R[i][j], L[i][j] - R[i][j])
+        if i in branch and j in branch and i in S and j in S:
+            add_factor(i, j, F(5, 3))
+        elif (i in branch) != (j in branch) and (i in S) == (j in S):
+            add_factor(i, j, 2 * weight(j if i in branch else i))
+
+    outside = U_SLOTS - S
+    for v in outside:
+        add_factor(v, v, 1)
+        left(v, v, F(1, 2) + sum(L[v][i] for i in S))
+        right(v, v, F(1, 2) + sum(R[v][i] for i in S))
+    for i, j in combinations(sorted(set(range(18)) - S), 2):
+        if i not in outside and j not in outside:
+            continue
+        w = weight(j) if i in branch else weight(i) if j in branch else 0
+        left(i, j, L[i][j] + w)
+        right(i, j, R[i][j] + w)
+
+    if k == 2:
+        for i, j in combinations(sorted(S), 2):
+            left(i, j, L[i][j] + fo.WEIGHT[i, j][0])
+            right(i, j, R[i][j] + fo.WEIGHT[i, j][1])
+        for a, c in ((17, 3), (16, 7)):
+            add_factor(a, c, 1, 1)  # divide out the kernel 1/(a-c)
+    else:
+        oA, oC, *_ = ref.EXT[k]
+        iA, iC = next(i for i in S if i in A_SLOTS), next(i for i in S if i in (3, 7))
+        # The oriented integer factors used by crossed_exterior.value.
+        left(0, 2, 3)
+        left(0, 5, 3)
+        for j in branch & S:
+            left(iA, j, 1)
+        for j in info["branch_indices"][2:]:
+            if j in S:
+                left(iC, j, 1)
+        for a, c in ((iA, iC), (oA, oC)):
+            left(a, c, 1)
+            add_factor(a, c, 1, 1)
+        # right_exact uses the sorted orientations.
+        for i, j in combinations(sorted(S), 2):
+            if {i, j} & {iA, iC}:
+                w = weight(j) if i in branch else weight(i) if j in branch else 0
+                right(i, j, R[i][j] + w)
+            else:
+                assert R[i][j] == -F(5, 6)
+
+    M = {key: power for key, power in mag.items() if power}
+    P = {key: power for key, power in phase.items() if power}
+    assert all(set(key) <= branch - S for key in M.keys() | P.keys()), (k, M, P)
+    norm = arb(sig)
+    for (i, j), e in P.items():
+        v = coordinates[i] if i == j else coordinates[i] - coordinates[j]
+        if v < 0 and int(e) % 2:
+            norm = -norm
+    for (i, j), e in M.items():
+        v = coordinates[i] if i == j else coordinates[i] - coordinates[j]
+        norm *= arb(abs(v)) ** rat(e)
+    return norm, M, P
+
+
+def numeric_restoration(k, variant):
+    """Independent pointwise check using the original normalizers."""
+    from opus_b46_su9_neutral_g5_angular_jet import fixture
+    from opus_b46_su9_neutral_g5_outer_a import a_factor
+    from opus_b46_su9_neutral_g5_outer_axial import axial_weight
+    from opus_b46_su9_neutral_g5_outer_full import c_factor
+
+    info, branch, L, _ = ref.STATE
+    R = tuple(tuple(map(F, row)) for row in info["right_base"])
+    S = set(fo.S if k == 2 else CASES[k])
+    if k == 2:
+        u = cc.geometry(*((9, 4, 13, 23, 31, 41, 33, 59), (12, 5, 14, 24, 32, 42, 34, 67))[variant])
+        ml = prod(
+            F(u[i] - u[j]) ** int(L[i][j] + fo.WEIGHT[i, j][0])
+            for i, j in combinations(sorted(S), 2)
+        )
+        mr = prod(
+            F(u[i] - u[j]) ** int(R[i][j] + fo.WEIGHT[i, j][1])
+            for i, j in combinations(sorted(S), 2)
+        )
+        poles = (u[17] - u[3]) * (u[16] - u[7])
+    else:
+        t, a, c, z = ((4, 19, 5, (61, 17, 31, 59)), (7, 23, 11, (71, 25, 41, 97)))[variant]
+        u = list(fixture(k, t, a, c, 0))
+        for i, v in zip(ref.EXT[k], z, strict=True):
+            u[i] = v
+        oa, oc, *_ = ref.EXT[k]
+        ia = next(i for i in S if i in A_SLOTS)
+        ic = next(i for i in S if i in (3, 7))
+        ml = (
+            (a - c)
+            * 9**3
+            * t**3
+            * prod(a - u[i] for i in branch & S)
+            * prod(c - u[i] for i in info["branch_indices"][2:] if i in S)
+        )
+        mr = F(1)
+        for i, j in combinations(sorted(S), 2):
+            if {i, j} & {ia, ic}:
+                w = weight(j) if i in branch else weight(i) if j in branch else 0
+                e = R[i][j] + w
+                assert e.denominator == 1
+                mr *= F(u[i] - u[j]) ** int(e)
+        ml *= a_factor(L, branch, S, oa, u, True, u[oc]) * c_factor(L, branch, S, oc, u)
+        mr *= a_factor(R, branch, S, oa, u, False, u[oc]) * c_factor(R, branch, S, oc, u)
+        poles = (a - c) * (u[oa] - u[oc])
+    ml *= axial_weight(L, branch, S, u)
+    mr *= axial_weight(R, branch, S, u)
+    ans = rat(F(poles, 1) / ml / mr)
+    for i, j in combinations(range(18), 2):
+        v = u[i] - u[j] if (i in S) == (j in S) else -u[j] if i in S else u[i]
+        e = L[i][j] - R[i][j]
+        assert e.denominator == 1
+        if v < 0 and int(e) % 2:
+            ans = -ans
+        w = L[i][j] + R[i][j]
+        if i in branch and j in branch and i in S and j in S:
+            w += F(5, 3)
+        if (i in branch) != (j in branch) and (i in S) == (j in S):
+            w += 2 * weight(j if i in branch else i)
+        ans *= arb(abs(v)) ** rat(w)
+    return ans * prod(u[i] for i in U_SLOTS - S)
+
+
+def ccaa_axial(C):
+    """CCAA E_ax,U_o with the two unnormalized axial Grams."""
+    _, branches, L, _ = ref.STATE
+    ll = cc.read(cc.DATA / "opus_b46_su9_ccaa_left_axial.jsonl.gz", cc.LEFT_GRID)
+    rr = cc.read(cc.DATA / "opus_b46_su9_ccaa_right_axial.jsonl.gz", cc.RIGHT_GRID)
+    projection = sp.Matrix(fo.PROJECTION_ROWS)
+    raw = [{} for _ in range(5)]
+    for s, t, coeffs, p, q in ll:
+        xyz = list(cc.witness.sec.shape(4))
+        xyz[11], xyz[15] = s, t
+        scale = cc.axial_weight(L, branches, fo.S, xyz)
+        vals = projection * sp.Matrix([sp.Rational(v) for v in coeffs])
+        assert vals[0] == sp.Rational(p) and vals[1] == sp.Rational(q)
+        for k, v in enumerate(vals):
+            raw[k][s, t] = v * sp.Rational(scale)
+    lhs = [cc.polynomial(q) for q in raw]
+    assert lhs[0] == lhs[1] and lhs[2] == 3 * lhs[4]
+    rhs = [cc.polynomial({(s, t): sp.Rational(vals[h]) for s, t, *vals in rr}) for h in range(2)]
+    D = arb(3).sqrt()
+    R = acb_mat(
+        [[acb(rat(rhs[0][i, j]), -D * rat(rhs[1][i, j])) for j in range(7)] for i in range(7)]
+    )
+    G = acb_mat([[C[i, j] for j in range(7)] for i in range(7)])
+    K = G * R * G.transpose()
+    return tuple(
+        sum(rat(lhs[k][i, j]) * K[i, j] for i, j in product(range(7), repeat=2)) for k in (0, 4)
+    )
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--verify-cross", action="store_true")
+    parser.add_argument("--control-units", action="store_true")
+    parser.add_argument("--verify-trio", action="store_true")
+    opt = parser.parse_args()
+    ref.init(True)
+    ctx.dps = 100
+    norms = []
+    ledgers = []
+    for k in range(3):
+        q, M, P = restoration(k)
+        norms.append(q)
+        ledgers.append((M, P))
+        if opt.control_units:
+            assert all(q.overlaps(numeric_restoration(k, m)) for m in (0, 1))
+        print(k, "residual pure-branch powers", len(M), len(P), "factor", q, flush=True)
+    assert ledgers[0] == ledgers[1] and norms[0].overlaps(norms[1])
+    assert all(q < 0 or q > 0 for q in norms)
+    if opt.control_units:
+        print("Independent coordinate controls", 6, flush=True)
+    for name, i in (("magnitude", 0), ("phase", 1)):
+        p, q = ledgers[0][i], ledgers[2][i]
+        print(
+            "Crossed-to-CCAA",
+            name,
+            "exponents",
+            {
+                k: p.get(k, 0) - q.get(k, 0)
+                for k in sorted(p.keys() | q.keys())
+                if p.get(k, 0) != q.get(k, 0)
+            },
+            flush=True,
+        )
+    d = Path("agents/dot/data")
+    _, RR = tensors(d / "w18-outer-full")
+    R = right_slope(RR)
+    A, C, B = moments(d / "w18-mixed-bank", d / "w18-crossed-anchor-bank")
+    E, U = ccaa_axial(C)
+    eta = (U.conjugate() * E).real
+    print("CCAA E and U in unnormalized axial Gram units", E, U, flush=True)
+    print("CCAA functional coefficient of K", eta, flush=True)
+    rows = read(d / "w18-crossed-exterior")
+    pol = [
+        interpolate_chart({key[1:]: v for key, v in rows.items() if key[0] == k}) for k in (0, 1)
+    ]
+    parts = [physical(p, k) for k, p in enumerate(pol)]
+    poly = tuple(add(x, y, 1) for x, y in zip(*parts, strict=True))
+    P, Q = arb("7183 +/- 101"), arb("1816.27 +/- 0.32")
+    D = acb(0, arb(3).sqrt())
+
+    def evaluate(left):
+        v, _ = grouped(left[0], A, C, B, R)
+        u, _ = grouped(left[1], A, C, B, R)
+        return P * v - 3 * D * Q * u / 2
+
+    individual = []
+    for k, left in enumerate(parts):
+        cell = evaluate(left) * norms[k] / (61 * abs(norms[2]))
+        individual.append((U.conjugate() * cell).real)
+    print("Projected X and Y separately", *individual, flush=True)
+    # In the moving form the affine right slope at 0,9,4 is D=61.
+    cross = evaluate(poly) * norms[0] / (61 * abs(norms[2]))
+    rotated = (acb(arb(3).sqrt(), -1) * cross / 2).real
+    print("Crossed in common units", cross, "rotation", rotated, flush=True)
+    b = (U.conjugate() * cross).real
+    coeff = 6 * (1 if norms[2] > 0 else -1) * eta
+    low = b + arb("26298.20") * coeff
+    print("Combined functional", b, "+ K ×", coeff, "K>26298.20", flush=True)
+    print("Affine endpoint at K=26298.20", low, flush=True)
+    if opt.verify_cross:
+        assert not rotated.contains(0)
+    if opt.verify_trio:
+        assert (low > 0 and coeff > 0) or (low < 0 and coeff < 0)
+
+
+if __name__ == "__main__":
+    main()

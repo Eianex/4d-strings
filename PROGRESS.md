@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: X/Y y CCAA en unidades comunes
+
+La restauración exacta cancela todas las potencias de las coordenadas ordinarias y alinea X, Y y CCAA a las mismas ramas. La proyección que anula el momento impar de CCAA da términos del mismo signo para la suma positiva de los tres. No es el empalme completo.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-TRES-SOPORTES-UNIDAD-COMUN.md).
+
 ## SU9 estrella: X+Y no se anula tras los seis ordinarios
 
 Con nueve ramas CCAA fijas, la forma y los seis ordinarios dan X, Y y suma alineada no nulos. Alternante confluente exacto: 624 monomios, 378 en los órdenes del jet, 324 patrones exteriores. Cuadrícula completa y contracción Arb con las 28 anclas. Las ramas y los otros soportes aún no se integran.

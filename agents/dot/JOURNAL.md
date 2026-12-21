@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Normalización conjunta X/Y/CCAA
+
+Pin 8a7f6b8, #690. Libro mayor de magnitud/fase cancela ordinarios; razón del factor de rama 37^(5/3)∏v^(2/3) para v≠37. Proyección Re(conj(Uo)·): cruzados ≈2.0e92, CCAA coeficiente de K ≈3.1976e85, K>26298.20. No identifica la proyección física del trío ni empalme.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-TRES-SOPORTES-UNIDAD-COMUN.md).
+
 ## 2026-12-21 · X/Y: seis ordinarios a nueve ramas fijas
 
 Pin 8a7f6b8, #690. Alternante confluente y 3898 muestras exactas, líderes calibrados en todo el tensor. En la unidad alineada X+Y tiene real en (−2.44,−2.36) por 10^42 y determinante de fase no nulo. Falta integrar ramas y sumar otros soportes.

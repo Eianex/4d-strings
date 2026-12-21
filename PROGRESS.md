@@ -6,6 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: signo positivo del casquete CCAA
+
+El límite firmado del resto de Cauchy es una serie exacta.
+Su cota de continuidad certifica que toda forma reducida
+con 0<|t|≤0,0005 aporta con signo positivo; la contribución
+par integrada de esa región supera 170592.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-LIMITE-FIRMADO.md).
+
 ## SU9 estrella: error efectivo del casquete CCAA
 
 El borde de formas |t|<10⁻¹² aporta menos de 48677 a la

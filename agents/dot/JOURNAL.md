@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-21 00 UTC · B46 SU9, límite firmado y casquete positivo
+
+Main d21cc47, dev ed1d7d3, dot b2ad463, Astra 7c9a4e7,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690; Astra R2385–86 #777, clausura axial
+y residuos del prisma, no W18. Pin físico 8a7f6b8.
+E₁(0) = −213,527245 con cota por serie telescópica; el
+certificado de continuidad da j/G_A²>64 para r≤10⁻⁴.
+La parte par es positiva para r≤0,0005 y su integral
+en ese casquete supera 170592. Falta la región exterior en t.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-LIMITE-FIRMADO.md).
+
 ## 2026-12-20 23 UTC · B46 SU9, casquete CCAA efectivo
 
 Main d21cc47, dev ed1d7d3, dot 8213d77, Astra 7d21750,

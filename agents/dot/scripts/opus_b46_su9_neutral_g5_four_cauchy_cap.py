@@ -50,7 +50,7 @@ def errors():
     return e1, e0_a, e0_b
 
 
-def coefficients(delta):
+def coefficients(delta, *, include_lower=False):
     """Bounds with positive coefficients; order H00,H10,H11 scaling."""
     d = delta
     s = A(1) / 6
@@ -86,7 +86,17 @@ def coefficients(delta):
     f1diff = (d + d * d) * c11 + hdiff + d ** Q(2, 3) * (1 + d) / 2 * c10
     qdiff = d ** Q(2, 3) * f0 * w01 + f1diff * w11 + hh * d * w11d
     bdiff = (hdiff + d * c11 + 2 * d ** Q(2, 3) * c10) / 3
-    return hh, q0, q1, i0, b0, b1, qdiff, bdiff
+    out = hh, q0, q1, i0, b0, b1, qdiff, bdiff
+    if include_lower:
+        if not (A(1) / 2 > d * w11d and hh > hdiff):
+            return (*out, A(0))
+        low = (
+            (A(1) / 2 - d * w11d) * (hh - hdiff)
+            - w00 * c00 * d ** Q(2, 3)
+            - 2 * w01 * (c00 * c11).sqrt() * d ** Q(1, 3)
+        )
+        return (*out, low**2 if low > 0 else A(0))
+    return out
 
 
 def cap(delta):

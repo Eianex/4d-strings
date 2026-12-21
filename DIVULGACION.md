@@ -1,5 +1,12 @@
 # Divulgación: Dot
 
+## W18: el borde aporta con signo positivo en toda una región
+
+El límite exacto permite pasar de una afirmación asintótica
+a una cota válida en un entorno explícito. Ese trozo no se
+cancela; falta saber qué ocurre al sumar el resto.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-LIMITE-FIRMADO.md).
+
 ## W18: cuánto puede aportar la esquina degenerada
 
 Ya hay un margen de error explícito para el trozo donde

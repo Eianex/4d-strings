@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: X+Y sobrevive al integrar ambos axiales
+
+Con ramas CCAA y A/C exteriores en 61/5, X, Y y X+Y tienen recintos no nulos tras la forma y cuatro ordinarios. Archivo exacto de 72 valores y dos controles fuera de malla. Cuatro puntos de forma reemplazan seis por muestra.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-CUATRO-ORDINARIOS.md).
+
 ## SU9 estrella: listo el contratador exterior del jet
 
 Los 1519 monomios de cada proyección y sus polos simples tienen funcional de Cauchy/Gram. El control G4 reproduce recintos no nulos, y el interpolador racional recupera tensores de prueba; se empieza la malla física.

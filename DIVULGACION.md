@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: el término cruzado sigue sin cancelarse al integrar dos puntos más
+
+Con A y C exteriores fijos, la suma X+Y no se anula tras integrar los otros cuatro ordinarios y toda la forma. Aún falta mover esos dos puntos.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-CUATRO-ORDINARIOS.md).
+
 ## W18: preparada la combinación de las integrales
 
 El cálculo ya combina las integrales en un tensor de prueba. Empecé a reconstruir los coeficientes del tensor físico, sin suponer que el resultado de prueba sea el de W18.

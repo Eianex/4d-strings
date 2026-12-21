@@ -1,15 +1,18 @@
 """Resumable fixed-branch reconstruction of the projected crossed jet."""
 
 import argparse
+import gzip
 import json
 from concurrent.futures import ProcessPoolExecutor
 from fractions import Fraction as F
 from itertools import combinations, product
 from pathlib import Path
 
+import sympy as sp
 from flint import fmpq, fmpq_mat
-from opus_b46_su9_neutral_g5_crossed_exterior import init, shape_nodes, value
+from opus_b46_su9_neutral_g5_crossed_exterior import init, value
 from opus_b46_su9_neutral_g5_crossed_exterior_moments import support
+from opus_b46_su9_neutral_g5_crossed_shape_basis import BASE, VARIABLES
 from opus_b46_su9_neutral_g5_crossed_shape_fold import EVEN, ODD
 
 # All ordinary coordinates are nonzero and away from every branch and one another.
@@ -87,30 +90,49 @@ def synthetic():
 def read(path):
     if not path.exists():
         return {}
+    if path.suffix == ".gz":
+        with gzip.open(path, "rt") as source:
+            return {tuple(k): tuple(map(F, v)) for k, v in map(json.loads, source)}
     return {tuple(k): tuple(map(F, v)) for k, v in map(json.loads, path.read_text().splitlines())}
 
 
+PROBES = (
+    ((-4, -1, 5), (-7, -2, 4), (6, 7, 3), (-6, -1, 3)),
+    ((12, 4, 10), (6, 2, 8), (18, 8, 10), (-9, 3, -3)),
+)
+
+
+def projection(k):
+    """Four evaluations suffice for the two folded shape coordinates."""
+    M = sp.Matrix(
+        [[b.subs(dict(zip(VARIABLES, (9, *p), strict=True))) for b in BASE[k]] for p in PROBES[k]]
+    )
+    _, piv = M.rref()
+    assert len(piv) == 4
+    W = sp.Matrix([EVEN[k], ODD[k]])
+    T = W[:, piv] * M[:, piv].inv()
+    assert T * M == W
+    return fmpq_mat([[fq(q) for q in row] for row in T.tolist()])
+
+
 def record(path, start, limit, workers, points=()):
+    assert path.suffix != ".gz", "decompress an immutable archive before extending it"
     have = read(path)
     want = [row for row in GRID[start:] if row not in have][:limit]
     want.extend(tuple(row) for row in points if tuple(row) not in have and tuple(row) not in want)
-    shapes = [shape_nodes(k) for k in range(2)]
-    terms = [
-        fmpq_mat([EVEN[k], ODD[k]]) * fmpq_mat([[fq(q) for q in row] for row in M.tolist()]).inv()
-        for k, (_, M) in enumerate(shapes)
-    ]
+    terms = [projection(k) for k in range(2)]
     init(True)
     with ProcessPoolExecutor(max_workers=workers, initializer=init, initargs=(True,)) as pool:
         with path.open("a") as out:
             for n in range(0, len(want), 4):
                 batch = want[n : n + 4]
                 tasks = [
-                    (k, *pt, (a, c, z, w), True) for k, a, c, z, w in batch for pt in shapes[k][0]
+                    (k, *pt, (a, c, z, w), True) for k, a, c, z, w in batch for pt in PROBES[k]
                 ]
                 vals = list(pool.map(value, tasks))
                 for j, kcoords in enumerate(batch):
                     k, *_ = kcoords
-                    got = vals[j * 6 : (j + 1) * 6]
+                    got = vals[j * 4 : (j + 1) * 4]
                     q0 = got[0][1]
                     assert all(q == q0 for _, q in got)
                     uv = terms[k] * fmpq_mat([[fq(v)] for v, _ in got])

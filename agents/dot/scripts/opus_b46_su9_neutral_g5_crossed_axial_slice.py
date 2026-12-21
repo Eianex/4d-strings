@@ -5,7 +5,7 @@ from fractions import Fraction as F
 from itertools import combinations, product
 from pathlib import Path
 
-from flint import acb, acb_mat, arb, ctx
+from flint import acb, acb_mat, arb, ctx, fmpq_mat
 from opus_b46_su9_neutral_g5_axial_node_moment import NODES
 from opus_b46_su9_neutral_g5_crossed_exterior_grid import PAIRS, axial_transform, evaluate, fq, read
 from opus_b46_su9_neutral_g5_crossed_exterior_moments import moments, right_slope
@@ -22,7 +22,7 @@ def lambda_norm():
 
 def slice_rows(rows, k, a, c):
     inds, iz = axial_transform()
-    values = fmpq_mat_from_rows([[fq(v) * z * w for v in rows[k, a, c, z, w]] for z, w in PAIRS])
+    values = fmpq_mat([[fq(v) * z * w for v in rows[k, a, c, z, w]] for z, w in PAIRS])
     mats = iz * values
     out = []
     for col in range(3):
@@ -39,12 +39,6 @@ def slice_rows(rows, k, a, c):
                     == d
                 )
     return out
-
-
-def fmpq_mat_from_rows(values):
-    from flint import fmpq_mat
-
-    return fmpq_mat(values)
 
 
 def right_at(R, a, c):
@@ -99,18 +93,38 @@ def main():
     A = arb("7183 +/- 101")
     B = arb("1816.27 +/- 0.32")
     D = acb(0, arb(3).sqrt())
+    totals = []
     for k in opt.chart:
         even, odd, lead = slice_rows(data, k, a, c)
         scale = leader_scale(LL[k], lead, a, c)
         le, lo, l0 = [dot_axial(row, M) for row in (even, odd, lead)]
         eta = rat(lambda_norm()) * l0
-        nonzero = A * (le + NORM[k][0] * eta) - 3 * D * B * (lo + NORM[k][1] * eta) / 2
+        lhs = le + NORM[k][0] * eta
+        rhs = -3 * D * (lo + NORM[k][1] * eta) / 2
+        nonzero = A * lhs + B * rhs
         norm = A * NORM[k][0] * eta - 3 * D * B * NORM[k][1] * eta / 2
+        assert not l0.contains(0)
         print("XY", k, "left archive calibration", scale, flush=True)
         print(
             "XY", k, "even", le, "odd", lo, "norm contribution", norm, "full", nonzero, flush=True
         )
+        print(
+            "XY",
+            k,
+            "full divided by leader",
+            nonzero / l0,
+            "phase determinant",
+            (lhs.conjugate() * rhs).imag,
+            flush=True,
+        )
         assert not nonzero.contains(0)
+        totals.append((scale, nonzero))
+    if opt.chart == [0, 1]:
+        ell = F(62776645111370691, 65841694358376625)
+        calibrated = F(str(totals[1][0] / totals[0][0])) * F(-5, 9)
+        print("Legacy leader relative scale", calibrated, "archive", ell, flush=True)
+        if calibrated == ell:
+            print("Common-unit partial sum", totals[0][1] + totals[1][1], flush=True)
 
 
 if __name__ == "__main__":

@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: X+Y no se anula tras los seis ordinarios
+
+Con nueve ramas CCAA fijas, la forma y los seis ordinarios dan X, Y y suma alineada no nulos. Alternante confluente exacto: 624 monomios, 378 en los órdenes del jet, 324 patrones exteriores. Cuadrícula completa y contracción Arb con las 28 anclas. Las ramas y los otros soportes aún no se integran.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-SEIS-ORDINARIOS.md).
+
 ## SU9 estrella: X+Y sobrevive tras cinco ordinarios
 
 X, Y y su suma alineada siguen no nulos tras integrar A exterior, ambos axiales, el par interior y toda la forma, en C exterior fijo a 5 y nueve ramas CCAA fijas. El archivo conserva 432 posiciones exactas y cuatro controles. Falta integrar C y las ramas exteriores.

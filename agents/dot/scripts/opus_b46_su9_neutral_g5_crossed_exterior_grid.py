@@ -90,6 +90,16 @@ def synthetic():
 def read(path):
     if not path.exists():
         return {}
+    if path.is_dir():
+        result = {}
+        for file in sorted(path.iterdir()):
+            if file.suffix not in (".gz", ".jsonl"):
+                continue
+            for key, row in read(file).items():
+                if key in result:
+                    assert result[key] == row, (file, key)
+                result[key] = row
+        return result
     if path.suffix == ".gz":
         with gzip.open(path, "rt") as source:
             return {tuple(k): tuple(map(F, v)) for k, v in map(json.loads, source)}

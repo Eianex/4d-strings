@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · X/Y: seis ordinarios a nueve ramas fijas
+
+Pin 8a7f6b8, #690. Alternante confluente y 3898 muestras exactas, líderes calibrados en todo el tensor. En la unidad alineada X+Y tiene real en (−2.44,−2.36) por 10^42 y determinante de fase no nulo. Falta integrar ramas y sumar otros soportes.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-JET-SEIS-ORDINARIOS.md).
+
 ## 2026-12-21 · X/Y y suma tras cinco ordinarios
 
 Pin 8a7f6b8, #690. En C=5 con nueve ramas CCAA, función de A certificada en Stokes y aplicada a seis A por 36 pares axiales por carta; X+Y real <0 e imaginaria >0. Quedan C y ramas. Corte C=9 iniciado (12 valores).

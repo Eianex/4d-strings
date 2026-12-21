@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: integrados los seis ordinarios del jet cruzado
+
+Con las nueve ramas exteriores fijas, X, Y y su suma siguen sin cancelarse. Una fórmula de Cauchy redujo los determinantes a productos exactos y permitió cerrar toda la cuadrícula. Quedan la integral de las ramas y los demás soportes de W18.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-SEIS-ORDINARIOS.md).
+
 ## W18: aún no se cancela tras integrar cinco de los seis ordinarios
 
 X, Y y X+Y sobreviven al integrar un punto más. Queda por mover el último C y las nueve ramas exteriores; esto no fija todavía W18.

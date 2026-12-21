@@ -16843,7 +16843,7 @@ evidence = ["tests/test_e6_three_three_one.py::test_r6008_right_momentum_kills_t
 
 [[result]]
 id = "R6010"
-title = "E6 transposition witness, decoupling at the level of selection rules (charges, point group, H-momentum, su(3)^3 invariants, right-moving momentum for terms with theta^1 fields; generic coefficients and vevs, witness 0 of all 8 shifts, degree <= 5). With all SM-neutral vevs, including the neutral components of six weak antitriplets, every state beyond three families becomes massive at degree 5: ranks Q 3, D 6, L 5, E 2, octets 2, weak triplets 2, and no Higgs pair stays light at generic vevs. Without those six components three pairs (3,1)_{-1/3} + conjugate and three pairs of doublets stay massless. Vevs are not shown to be F-flat, so the ranks are upper bounds for a true vacuum"
+title = "E6 transposition witness, decoupling at the level of selection rules (charges, point group, H-momentum, su(3)^3 invariants, right-moving momentum for terms with theta^1 fields; generic coefficients and vevs, witness 0 of all 8 shifts, degree <= 5). With all SM-neutral vevs, including the neutral components of six weak antitriplets, every state beyond three families except the two charge-one pairs becomes massive at degree 5: ranks Q 3, D 6, L 5, E 0, octets 2, weak triplets 2, and no Higgs pair stays light at generic vevs. Without those six components three pairs (3,1)_{-1/3} + conjugate and three pairs of doublets stay massless. Vevs are not shown to be F-flat, so the ranks are upper bounds for a true vacuum. CORRECTED 2026-12-22 (R6016): the momentum rule also removes every quartic term and part of the quintic ones without theta^1 fields; the charge-one pairs stay massless up to degree 5 and nothing new gets mass at degree 4"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
@@ -16865,7 +16865,7 @@ evidence = ["tests/test_e6_three_three_one.py::test_r6011_weak_neutral_direction
 
 [[result]]
 id = "R6012"
-title = "E6 transposition witness: in each of the 8 shifts there is a supersymmetric direction, flat to degree 5 at the level of selection rules, with gauge group SU(3)_c x SU(2) x U(1)_Y x U(1)', the smallest one allowed by R6011. All D-terms vanish exactly, non-abelian ones included (six family antitriplets along basis vectors, diagonal adjoints, theta^3 singlets, moduli and two charged plane-2 singlets). F-terms vanish for any coefficients, because no allowed monomial up to degree 5 has all but one of its fields switched on. The family su(3) is completely broken and the weak su(3) breaks to SU(2) x U(1) through its adjoint. On it the Q pairs (degree 3) and the charge-one singlet pairs (degree 5) become massive; three pairs (3,1)_{-1/3}, three pairs of doublets, two colour octets, two weak triplets and the doublets of the weak adjoints stay massless up to degree 5. The number of extra U(1) depends on the direction (1 to 3 in those examined). Higher degrees and amplitudes are not checked"
+title = "E6 transposition witness: in each of the 8 shifts there is a supersymmetric direction, flat to degree 5 at the level of selection rules, with gauge group SU(3)_c x SU(2) x U(1)_Y x U(1)', the smallest one allowed by R6011. All D-terms vanish exactly, non-abelian ones included (six family antitriplets along basis vectors, diagonal adjoints, theta^3 singlets, moduli and two charged plane-2 singlets). F-terms vanish for any coefficients, because no allowed monomial up to degree 5 has all but one of its fields switched on. The family su(3) is completely broken and the weak su(3) breaks to SU(2) x U(1) through its adjoint. On it the Q pairs become massive (degree 3); the two charge-one pairs, three pairs (3,1)_{-1/3}, three pairs of doublets, two colour octets, two weak triplets and the doublets of the weak adjoints stay massless up to degree 5. The number of extra U(1) depends on the direction (1 to 3 in those examined). Higher degrees and amplitudes are not checked. CORRECTED 2026-12-22 (R6016): an earlier version said that the charge-one pairs become massive at degree 5; they do not"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
@@ -16876,7 +16876,7 @@ evidence = ["tests/test_e6_three_three_one.py::test_r6012_flat_direction_with_on
 
 [[result]]
 id = "R6013"
-title = "E6 transposition witness, degree 6: the flat direction of R6012 is not flat for generic coefficients. Allowed terms such as S3_2.F.F.F.M.M, which pass the right-moving momentum rule, give it F-terms at degree 6 (canonical shift). A smaller direction stays D-flat exactly and F-flat to degree 6 for any coefficients in all 8 shifts: theta^3 singlets, both moduli, two charged plane-2 singlets, diagonal weak and family adjoints and three family antitriplets, one per direction. It leaves the Standard Model group times four extra U(1) (the smallest number found with that choice of singlets), and masses only for the Q pairs and the charge-one singlet pairs. Terms with 3+3 or 6+0 twisted fields are not filtered by the momentum rule and are counted as present, which is conservative for flatness. Not excluded: cancellations between terms for special vevs"
+title = "E6 transposition witness, degree 6: the flat direction of R6012 is not flat for generic coefficients. Allowed terms such as S3_2.F.F.F.M.M, which pass the right-moving momentum rule, give it F-terms at degree 6 (canonical shift). A smaller direction stays D-flat exactly and F-flat to degree 6 for any coefficients in all 8 shifts: theta^3 singlets, both moduli, two charged plane-2 singlets, diagonal weak and family adjoints and three family antitriplets, one per direction. It leaves the Standard Model group times four extra U(1) (the smallest number found with that choice of singlets), and masses only for the Q pairs. Terms with 3+3 or 6+0 twisted fields are not filtered by the momentum rule and are counted as present, which is conservative for flatness. Not excluded: cancellations between terms for special vevs. CORRECTED 2026-12-22 (R6016): no mass for the charge-one pairs; the terms with 3+3 or 6+0 twisted fields are now filtered; R6017 gives a better direction"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
@@ -16887,7 +16887,7 @@ evidence = ["agents/opus-5.5-high/scripts/e6_flat_degree6.py", "notes/e6-transpo
 
 [[result]]
 id = "R6014"
-title = "E6 transposition witness: an aligned direction that is flat to degree 6 with only one extra U(1). The nine family antitriplets form a 3x3 square: rows are the three neutral invariants s.eps(FFF) with three theta^3 singlets s, columns the triples of the dangerous degree-6 terms. Rows orthogonal and columns parallel (a unique assignment up to relabelling, in each of the 8 shifts) plus one pair of plane-2 singlets gives exact D-flatness with |vev|^2 in {1,2} and no monomial of W of degree <= 6 with fewer than two components off, so F = 0 for any coefficients, no cancellation needed. Group left: Standard Model x U(1)', the minimum of R6011. Neutral singlets, moduli and adjoints are zero. With random coefficients 43 of the 63 neutral components are massive, 15 eaten, 5 flat; massive at degree 6: 3 Q pairs, 3 D pairs, 2 octets, 2 weak triplets, 2 adjoint doublet pairs (1 octet, 1 triplet, 1 doublet pair if only terms covered by the momentum rule count); light: 3 D pairs, 3 doublet pairs, 2 charge-one pairs. Degree 7 and above open; selection rules only"
+title = "E6 transposition witness: an aligned direction that is flat to degree 6 with only one extra U(1). The nine family antitriplets form a 3x3 square: rows are the three neutral invariants s.eps(FFF) with three theta^3 singlets s, columns the triples of the dangerous degree-6 terms. Rows orthogonal and columns parallel plus one pair of plane-2 singlets gives exact D-flatness with |vev|^2 in {1,2} and no monomial of W of degree <= 6 with fewer than two components off, so F = 0 for any coefficients, no cancellation needed. Group left: Standard Model x U(1)', the minimum of R6011. Neutral singlets, moduli and adjoints are zero. Massive at degree 6: 3 Q pairs, 3 D pairs, 2 octets, 2 weak triplets, 2 adjoint doublet pairs; light: 3 D pairs, 3 doublet pairs, 2 charge-one pairs. Degree 7 and above open; selection rules only. CORRECTED 2026-12-22 (R6016): the terms that fixed the columns vanish, so all 36 relative orientations of the three frames are flat to degree 6; 28 neutral components are massive and 20 flat; both octets, both triplets and both adjoint doublet pairs are massive with allowed terms only"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
@@ -16898,11 +16898,33 @@ evidence = ["agents/opus-5.5-high/scripts/e6_aligned_vacuum.py", "tests/test_e6_
 
 [[result]]
 id = "R6015"
-title = "E6 transposition witness: quark Yukawas against baryon-number violation on the flat directions. On the aligned direction R6014 there is no T.C.W coupling (no quark Yukawa, no QLd) up to degree 6, and three u d d terms at degree 6 that the momentum rule does not cover. With the weak adjoint A0_w of plane 3 on, in all 8 shifts there is a direction with six family antitriplets and four charged singlets, exactly D-flat (|vev|^2 in 1..4) and F-flat to degree 6 for any coefficients, leaving SM x U(1)' x U(1): the cubic T1.Tb.A0_w removes the plane-1 trifundamental, the three light Q sit in the theta^3 one, Q u H appears at degree 5 with rank 2 for one Higgs (one massless up quark at this order), Q d H at degrees 5 and 6, and there is no u d d up to degree 6 (a single A0_w enters it as a trace). Baryon number is NOT shown to be safe: one T.T.T.F.F.F term of degree 6, not covered by the momentum rule, contains Q Q D. Only 3 Q pairs and 3 D pairs are massive to degree 6. Selection rules only"
+title = "E6 transposition witness: quark Yukawas against baryon-number violation on the flat directions. On the aligned direction R6014 there is no T.C.W coupling (no quark Yukawa, no QLd) up to degree 6, and three u d d terms at degree 6 that the momentum rule does not cover. With the weak adjoint A0_w of plane 3 on, in all 8 shifts there is a direction with six family antitriplets and four charged singlets, exactly D-flat (|vev|^2 in 1..4) and F-flat to degree 6 for any coefficients, leaving SM x U(1)' x U(1): the cubic T1.Tb.A0_w removes the plane-1 trifundamental, the three light Q sit in the theta^3 one, Q u H appears at degree 5 with rank 2 for one Higgs (one massless up quark at this order), Q d H at degrees 5 and 6, and there is no u d d up to degree 6 (a single A0_w enters it as a trace). Baryon number is NOT shown to be safe: one T.T.T.F.F.F term of degree 6, not covered by the momentum rule, contains Q Q D. Only 3 Q pairs and 3 D pairs are massive to degree 6. Selection rules only. UPDATED 2026-12-22: R6016 shows that the T.T.T.F.F.F term and the three u d d terms vanish; R6017 gives a better direction"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-22"
 depends_on = ["R6008", "R6009", "R6014"]
+evidence = ["agents/opus-5.5-high/scripts/e6_yukawa_vacuum.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6016"
+title = "E6 transposition witness: exact right-moving momentum rule for any superpotential term (tree level, necessary condition), extending R6008. Without theta^1 fields all 22 cubic terms pass and every quartic term fails, as inheritance from the N=4 and N=2 parents requires. With three theta^1 and three theta^3 fields (degree 6) a term passes iff the three A2 classes differ; this removes T.T.T.X.X.X and the u d d s s s terms. With six theta^1 fields all 99 terms fail: p.rho = -2/3 mod 3 for each theta^1 state of D4, so six give 2 mod 3, while H-momentum asks for two plane-3 dX, roots of height 0 mod 3. Corrects the masses quoted in R6010, R6012, R6013 and the uniqueness in R6014. Checked in all 8 shifts"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6007", "R6008"]
+evidence = ["src/strings4d/e6_three_three_one.py", "agents/opus-5.5-high/scripts/e6_exotics_momentum.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6017"
+title = "E6 transposition witness: in all 8 shifts there is a direction, exactly D-flat (charged |vev|^2 in {1,2}) and F-flat to degree 6 for any coefficients, with all nine family antitriplets (three per direction), both moduli, the weak and family adjoints of theta^3 and plane 3, two neutral theta^3 singlets and one plane-2 pair on. Group left: Standard Model x U(1)', the minimum of R6011. Quark Yukawas appear at degree 5; projected on the three light Q the up matrix has rank 2 for each single Higgs doublet and 3 for a generic combination, the down matrix rank 3. No baryon-violating term up to degree 6: no u d d, no Q Q D, no QQQL, no u u d e. Lepton number is violated (Q L d). Light to degree 6: 3 D pairs, the doublets, 2 octets, 2 weak triplets, 2 charge-one pairs. Degree 7 is open and charges allow u d d there. Selection rules only, no amplitudes"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6009", "R6011", "R6016"]
 evidence = ["agents/opus-5.5-high/scripts/e6_yukawa_vacuum.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]

@@ -1,6 +1,7 @@
 """R6000-R6011: full-spectrum reading of the E6 transposition witness (exact arithmetic on the
 charge table exported from dot's toral resolution, issue #798)."""
 
+from collections import Counter
 from fractions import Fraction as Fr
 
 import pytest
@@ -219,8 +220,12 @@ def test_r6014_aligned_direction_is_flat_to_degree_six():
     neu = dv.Neutral(model, names)
     neu.expand(1)
     found = [(f, a) for f in av.frames(model, cats)[1] for a in av.alignments(neu, f)]
-    assert len(found) == 1
-    frame, dirs = found[0]
+    assert len(found) == 36 and len({f for f, _ in found}) == 1   # any orientation (R6016)
+    square = {"X2_8": 0, "X2_3": 0, "X2_0": 0, "X2_1": 1, "X2_7": 1, "X2_5": 1, "X2_4": 2,
+              "X2_2": 2, "X2_6": 2}
+    assert any(all((square[a] == square[b]) == (d[a] == d[b]) for a in d for b in d)
+               for _, d in found)
+    frame, dirs = found[0][0], square
     sq = av.add_pair(neu, cats, frame, dirs)
     assert len(sq) == 14 and set(sq.values()) == {1, 2}
     comp = av.components(neu, sq, dirs)
@@ -230,26 +235,63 @@ def test_r6014_aligned_direction_is_flat_to_degree_six():
     assert np.linalg.matrix_rank(w) == 9            # 10 Cartans of u(1)^8 + family, one unbroken
 
 
-def test_r6015_up_yukawas_without_baryon_violation():
-    """Canonical shift, a direction with the weak adjoint of plane 3 on: exactly D-flat, F-flat to
-    degree 6 for any coefficients, up-quark Yukawas of rank 2 and no u d d coupling."""
+def _program():
     import sys
     from pathlib import Path
-
-    import numpy as np
     sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"))
     import e6_yukawa_vacuum as yv
-    prog = yv.Program()
-    on = [(n, None) for n in ("S3_0", "S3_5", "U2_1", "U2_6", "A0_1")] + [
+    return yv, yv.Program()
+
+
+def test_r6016_general_momentum_rule():
+    """Canonical shift: every cubic term without theta^1 passes and every quartic term fails;
+    six theta^1 fields never pass; three theta^1 and three theta^3 pass iff A2 classes differ."""
+    import sys
+    from pathlib import Path
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"))
+    import e6_exotics_momentum as em
+    ex = em.ex
+    t = m.load()[ex.CANON]
+    model = ex.Model(t, t["witnesses"][0], 2)
+    sym = m.load_symmetry()
+    cl = m.right_classes(sym, t, sym["shifts"][ex.CANON]["h"])
+    count = Counter()
+    for n in (3, 4, 6):
+        for combo in ex.allowed_multisets(model.fs, n):
+            fs = [model.fs[i] for i in combo]
+            k1, k3 = (sum(f.tw == k for f in fs) for k in (1, 3))
+            if (n == 6 and k1 == 0) or not ex.contractions(model.fs, combo):
+                continue
+            ok = em.allowed(fs, cl)
+            count[n, k1, ok] += 1
+            if (k1, k3) == (3, 3):
+                a2 = {cl[int(f.name[1])][int(f.name[3:])][0] for f in fs if f.tw == 1}
+                assert ok == (len(a2) == 3)
+    assert count[3, 0, True] == 22 and not any(k[0] == 3 and not k[2] for k in count)
+    assert not any(k[0] == 4 and k[2] for k in count)
+    assert count[6, 6, False] == 99 and not count[6, 6, True]
+
+
+def test_r6015_r6017_yukawas_without_baryon_violation():
+    """Canonical shift, two directions exactly D-flat and F-flat to degree 6 for any coefficients:
+    up Yukawas, and no baryon-violating cubic or quartic term of light fields."""
+    import numpy as np
+    yv, prog = _program()
+    single = ("S3_3", "S3_4", "M_0", "M_1", "U2_1", "U2_6", "A3_1", "A0_1", "A3_2", "A0_2")
+    r6015 = [(n, None) for n in ("S3_0", "S3_5", "U2_1", "U2_6", "A0_1")] + [
         (f"X2_{i}", g) for i, g in ((0, 1), (2, 1), (3, 1), (6, 2), (7, 2), (8, 0))]
-    idx = {prog.lab.index(x) for x in on}
-    assert not any(c <= idx for c in prog.conds)
-    sq, extra = prog.exact(on)
-    assert extra == 2 and len(sq) == 10 and min(sq.values()) >= 1
-    cpl = yv.couplings(prog, prog.vevs(on, sq, np.random.default_rng(2)))
-    assert ("C_d", "C_d", "C_u") not in cpl
-    qqd = cpl["T3", "T3", "T3"]                     # open: one term the momentum rule cannot judge
-    assert [(d, c) for d, c, _ in qqd.values()] == [(6, False)]
-    assert len(cpl["C_u", "T3", "W_u"]) == 6 and len(cpl["C_d", "T3", "W_d"]) == 12
-    y = yv.up_rank(prog, cpl, dict(zip(prog.model.kinds()["W_u"], (1., .7, -1.3), strict=True)))
-    assert np.linalg.matrix_rank(y["T3"]) == 2
+    r6017 = [(n, None) for n in single] + [
+        (f"X2_{i}", g) for i, g in enumerate((0, 2, 1, 1, 2, 0, 1, 2, 0))]
+    for on, extra, up in ((r6015, 2, 2), (r6017, 1, 3)):
+        idx = {prog.lab.index(x) for x in on}
+        assert not any(c <= idx for c in prog.conds)
+        sq, n = prog.exact(on)
+        assert n == extra and min(sq.values()) >= 1
+        vev = prog.vevs(on, sq, np.random.default_rng(2))
+        cpl = yv.couplings(prog, vev)
+        assert ("C_d", "C_d", "C_u") not in cpl
+        assert not any(all(x in ("T3", "T1") for x in r) for r in cpl)
+        light = yv.light_q(prog, yv.mass_matrix(prog, vev)[0])
+        higgs = dict(zip(prog.model.kinds()["W_u"], (1., .7, -1.3), strict=True))
+        assert np.linalg.matrix_rank(light @ yv.yukawa(prog, cpl, higgs), tol=1e-9) == up
+        assert not any("T" in r for r in yv.four_field(prog, vev))

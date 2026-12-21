@@ -102,7 +102,7 @@ def weight(field, k, fam_axis):
     e = [0, 0, 0]
     if field.rep[fam_axis] == -3:
         e[k[0]] -= 1
-    elif field.rep[fam_axis] == 8:
+    elif field.rep[fam_axis] == 8 and k:        # k = () for a diagonal adjoint
         e[k[0]] += 1
         e[k[1]] -= 1
     return [float(3 * x) for x in field.q] + [e[0] - e[1], e[1] - e[2]]
@@ -152,7 +152,8 @@ def analyse(key, sym, tab, scale=(1., .8, 1.3)):
         print(" ", fr, "alignments:", len(al))
         if not al:
             continue
-        dirs = al[0]
+        # the first alignment that also takes the plane-2 pair
+        dirs = next((a for a in al if add_pair(neu, cats, fr, a)), al[0])
         print("   directions", [[n for n, k in dirs.items() if k == a] for a in range(3)])
         sq = add_pair(neu, cats, fr, dirs)
         print("   with one more pair, |vev|^2 =", sq)

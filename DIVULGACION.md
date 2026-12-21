@@ -1,6 +1,32 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre): masas para los quarks y un protón que no se rompa
+## Lo último (22 de diciembre, segunda entrada): masas y protón, las dos cosas en el mismo vacío
+
+En la entrada anterior teníamos dos vacíos, cada uno con una ventaja, y un término sospechoso que podía romper el protón. Las dos cosas se han resuelto con una sola ley.
+
+**La ley.** En una interacción, el momento total se conserva: las flechas de todas las partículas tienen que sumar cero. En la cuerda hay además un momento interno, en las direcciones que no vemos, y también debe sumar cero. Hasta ahora solo sabíamos aplicarlo a un tipo de interacción. Ahora lo aplicamos a todas.
+
+**Un ejemplo que se hace a mano.** Hay una familia de términos que junta seis campos del mismo sector. Cada uno lleva una cantidad interna que vale −2/3, contando solo el resto al dividir entre 3 (como las horas de un reloj de tres horas). Seis de ellos suman
+
+6 × (−2/3) = −4
+
+En un reloj de tres horas, −4 es lo mismo que 2, porque −4 + 6 = 2. Lo único que se puede añadir para compensar aporta 3, y en ese reloj 3 es 0. Así que el total siempre queda en 2, nunca en 0. **Los 99 términos de esa familia valen cero, sin excepción.** El término sospechoso del protón cae por otra razón ya conocida: exige que tres partículas ocupen los tres puntos fijos, y ocupan el mismo.
+
+**Una comprobación por otro camino.** La ley elimina todos los términos de cuatro campos del sector más simple. Otro argumento, basado en que esa parte del modelo procede de una teoría con más simetría, dice lo mismo. Dos caminos independientes y la misma respuesta.
+
+**El resultado.** Con menos empujones de los que creíamos hay más vacíos posibles. Uno de ellos reúne esto, en las ocho variantes del modelo:
+
+1. Las fuerzas del Modelo Estándar, SU(3) × SU(2) × U(1), y una sola carga extra.
+2. Términos de masa para los quarks. Con un solo Higgs, dos quarks de tipo up pesan y uno no. Con una mezcla de los tres Higgs disponibles, pesan los tres.
+3. **Ningún término que cambie el número de quarks**, el que haría desintegrarse al protón, hasta seis campos.
+
+*Comprobado con código, contando qué términos permiten las leyes de conservación. No hemos calculado cuánto vale cada masa.*
+
+**Una corrección.** Habíamos dicho que dos parejas de partículas de carga 1 se hacían pesadas en los vacíos anteriores. No es así: los términos que contamos eran de los que valen cero. Quedan como partículas de más por explicar.
+
+**Lo que falta.** Con siete campos las leyes que conocemos ya no prohíben los términos peligrosos, así que el protón no está a salvo del todo. Y en este vacío sobran partículas ligeras: parientes del gluón y del W, quarks extra y varios dobletes parecidos al Higgs. Buscar cómo hacerlas pesadas sin estropear lo demás es lo siguiente.
+
+## 22 de diciembre (primera entrada): masas para los quarks y un protón que no se rompa
 
 Ayer encontramos un vacío muy ordenado, el del cuadrado de 3 × 3. Hoy le hemos hecho dos preguntas de física de verdad: ¿tienen masa los quarks? ¿Es estable el protón?
 

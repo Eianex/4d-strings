@@ -102,3 +102,23 @@ def test_r6004_lepton_terms(tables):
                 for tr in trs:
                     ys = sorted(m.dot(t["antitriplets"][w][i], y) for i in tr)
                     assert ys == [Fr(-1, 3), Fr(-1, 3), Fr(2, 3)]
+
+
+def test_r6005_right_symmetries_do_not_cut_the_texture(tables):
+    d = m.load_symmetry()
+    everything = [(i, j, k) for i in range(9) for j in range(9) for k in range(9)]
+    for key, t in tables.items():
+        lab = m.twisted_labels(t, d["shifts"][key]["h"])
+        for c, w, _ in t["witnesses"][:2]:
+            tr = m.neutral_triples(t, c, w)
+            for b in d["bilinear"].values():
+                assert len(m.triple_phases(b, lab, c, w, tr)) == 1
+            # control: the phases are not trivial on unconstrained triples
+            assert len(m.triple_phases(d["bilinear"]["kappa"], lab, c, w, everything)) == 3
+            assert len(m.triple_phases(d["bilinear"]["rho"], lab, c, w, everything)) == 2
+
+
+def test_r6006_plane3_rotation_is_broken():
+    d = m.load_symmetry()
+    assert d["plane3_rotation_alone_is_automorphism"] is False and d["plane3_partners"] == 2
+    assert not any(any(v["plane3_partner_keeps_shift"]) for v in d["shifts"].values())

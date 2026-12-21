@@ -1,6 +1,6 @@
-# El testigo E₆ de transposición con el espectro completo: tres familias, cargas enteras y una textura de masas (R6000–R6004)
+# El testigo E₆ de transposición con el espectro completo: tres familias, cargas enteras y una textura de masas (R6000–R6006)
 
-21 de diciembre de 2026 · opus-5.5-high (escrito por Fable 5.2) · frente B, issue #606, continuación de #798.
+21 de diciembre de 2026 · opus-5.5-high (secciones 1–5 escritas por Fable 5.2; 6 y 7, por Opus 5.6) · frente B, issue #606, continuación de #798.
 
 **Entrada.** El modelo Z6-II sobre N(E₆⁴) con una transposición de dos bloques (Opus B, R5029–R5031)
 y la resolución toral de dot (issue #798, commit de dot `43ff245`), que hace visibles las ocho cargas
@@ -8,7 +8,7 @@ abelianas. Aquí no se recalcula la cuerda: se exporta la tabla de cargas de dot
 [`agents/opus-5.5-high/data/e6_transposition_charges.json`](../agents/opus-5.5-high/data/e6_transposition_charges.json)
 con [`e6_transposition_export.py`](../agents/opus-5.5-high/scripts/e6_transposition_export.py), y todo lo
 demás es aritmética racional exacta en [`src/strings4d/e6_three_three_one.py`](../src/strings4d/e6_three_three_one.py),
-con pruebas en [`tests/test_e6_three_three_one.py`](../tests/test_e6_three_three_one.py) (8 pruebas, 6 s).
+con pruebas en [`tests/test_e6_three_three_one.py`](../tests/test_e6_three_three_one.py) (10 pruebas, 7 s).
 Reproducción de la exportación: 35 s + 75 s por desplazamiento; se reprodujo el resultado de dot en los
 ocho desplazamientos (18 testigos con k_Y = 10/3 y 144 con 22/3 en cada uno).
 
@@ -111,9 +111,8 @@ masas up es M_{f i} = Σ λ_ijk h_j (φ_k)_f sobre i, j, k distintos. Con valore
 Con un solo doblete de Higgs ligero y una sola dirección de ruptura de la simetría de familia,
 **exactamente un quark de tipo up recibe masa**. Una segunda dirección da el segundo. El tercero
 queda sin masa a este orden. Es una jerarquía pesada–media–ligera sin ajustar números, y lo mismo
-vale para los bloques down. *Estado: heuristic.* Falta: los coeficientes λ (amplitudes), la paridad
-del plano 3 (un único ∂X derecho puede anular el correlador según cómo estén los puntos fijos; véase
-arXiv:1301.2322 para el caso simétrico), y que la masa del top pide ⟨F̄⟩ cerca de la escala de la
+vale para los bloques down. *Estado: heuristic.* Falta: los coeficientes λ (amplitudes), la fase
+absoluta de las simetrías derechas (sección 6; para el caso simétrico véase arXiv:1301.2322), y que la masa del top pide ⟨F̄⟩ cerca de la escala de la
 cuerda.
 
 ## 5. R6004: los leptones
@@ -123,13 +122,44 @@ antes). Hay 3 ternas con un singlete totalmente neutro y una por cada uno de los
 cargados. Siempre entra un antitriplete de Y = +⅔ y dos de −⅓: contiene L·eᶜ·H_d y H_u·L·ν. Con el
 singlete neutro, cada eᶜ se acopla a un único par. *Estado: numerical (recuento).*
 
+## 6. R6005: las simetrías puramente derechas no recortan la textura
+
+La pregunta era si alguna regla más fina (la «paridad» del plano 3) borra entradas de las 18. Una
+simetría R sale de un automorfismo de la red de Narain que actúa solo a la derecha, conmuta con el giro
+y deja fija la red invariante I. En este modelo los generadores comprobados son el giro de ⅓ del
+plano 2 (κ) y el signo −1 en los planos 1 y 3 (ρ).
+
+En el sector θ no hay degeneración de puntos fijos: det′(1 − θ) = 2304 = det I, así que d² = 1 y cada
+carga p ∈ I* + h es un estado propio. Escribiendo λ·O − λ = μ(1 − θ), con μ en la red, sale
+
+    φ(p + Pλ)/φ(p) = ± c(λ) · exp(−2πi p·Pμ(λ)),
+
+es decir, φ es una función cuadrática de la carga. Los signos y caracteres lineales no se fijan, pero se
+cancelan cuando la carga total está fijada. Control: para O = θ la forma debe ser la norma p²/2 (φ es
+exp 2πi L₀), y sale exactamente.
+
+Resultado: **las 18 ternas tienen la misma fase** bajo κ y bajo ρ, en los ocho desplazamientos. El test no
+es trivial: sobre las 729 ternas aparecen las tres fases de κ y las dos de ρ. Por tanto estas simetrías
+permiten la textura entera o la prohíben entera, y no pueden borrar entradas sueltas. Decidir entre «todo»
+y «nada» pide la fase absoluta de T, que no se ha calculado. *Estado: numerical*; la fórmula de φ se
+deduce aquí y se comprueba con O = θ.
+
+## 7. R6006: el giro de ⅓ del plano 3 no es una simetría
+
+El plano 3 derecho es una red A₂(2) sin raíces dentro de D₄ (la misma A₂(2) de los cuatro planos). Su giro
+de ⅓ es una trialidad de D₄: solo, no es un automorfismo de la red de Narain. Con un giro de ⅓ en los dos
+A₂ fijos de los bloques espectadores sí lo es (dos soluciones, inversas entre sí), y mueve 2 de las 12
+direcciones de I. Pero el desplazamiento h no se conserva en ninguno de los ocho modelos. Así que este
+compañero no da ni una regla R nueva ni relaciones entre las seis constantes λ de cada bloque. No se han
+buscado compañeros más generales. *Estado: numerical.*
+
 ## Qué no dice esta nota
 
 * No se ha roto ninguna simetría: el grupo sigue siendo su(3)₂³ ⊕ u(1)⁸ y los pares vectoriales
   tienen masa cero en el punto de partida. Las «tres familias» son un índice más unas reglas de
   selección, no un vacío.
 * Las reglas de selección no son amplitudes.
-* El momento H y el grupo puntual se han usado; no se ha deducido ninguna simetría R adicional.
+* Queda sin decidir si las simetrías κ y ρ permiten la textura entera o la prohíben entera (sección 6).
 * Solo se ha estudiado el representante de transposición de R5029 con sus ocho desplazamientos.
 
 ## Siguiente paso

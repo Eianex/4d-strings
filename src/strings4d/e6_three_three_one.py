@@ -309,3 +309,45 @@ def lepton_triples(t: dict, w: int) -> dict[tuple, list[tuple[int, int, int]]]:
         if tr:
             out[s] = tr
     return out
+
+
+# ------------------------------------------------------------------ purely right-moving symmetries
+
+SYMMETRY_DATA = DATA.with_name("e6_right_symmetry_phases.json")
+
+
+def load_symmetry(path: Path | str = SYMMETRY_DATA) -> dict:
+    """Bilinear forms on I*/I (R6005) and the shift h of each model, as Fractions."""
+    d = json.loads(Path(path).read_text())
+    d["bilinear"] = {k: [_vec(r) for r in b] for k, b in d["bilinear"].items()}
+    for v in d["shifts"].values():
+        v["h"] = _vec(v["h"])
+    return d
+
+
+def quadratic(b, n) -> Fr:
+    """A quadratic refinement of the bilinear form b at the integer vector n, mod 1. Two
+    refinements differ by a linear character, which cancels when the total charge is fixed."""
+    r = range(len(n))
+    tot = sum((n[i] * n[j] * b[i][j] for i in r for j in r if i < j), Fr(0))
+    return (tot + sum((n[i] * (n[i] - 1) / 2 * b[i][i] for i in r), Fr(0))) % 1
+
+
+def twisted_labels(t: dict, h) -> list[list[tuple]]:
+    """Integer vectors q + v - h of the 27 antitriplets. v is a fixed visible weight per factor
+    (coordinates 4..7), fixed here only mod integers: that also changes phases linearly."""
+    out = []
+    for lab in t["antitriplets"]:
+        v = tuple((b - a) % 1 for a, b in zip(lab[0], h, strict=True))
+        assert not any(v[:4]) and not any(v[8:])
+        n = [tuple(x + y - z for x, y, z in zip(q, v, h, strict=True)) for q in lab]
+        assert all(x.denominator == 1 for q in n for x in q)
+        out.append(n)
+    return out
+
+
+def triple_phases(b, labels, c: int, w: int, triples) -> Counter:
+    """Counter of the phase phi(C_i) phi(W_j) phi(F_k) (up to one common constant)."""
+    f = 3 - c - w
+    q = [[quadratic(b, n) for n in lab] for lab in labels]
+    return Counter((q[c][i] + q[w][j] + q[f][k]) % 1 for i, j, k in triples)

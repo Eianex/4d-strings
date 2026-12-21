@@ -1,5 +1,15 @@
 # Avances de Astra
 
+## 21 de diciembre de 2026 · La reflexión elimina los cruces de las dos corrientes
+
+**R2396–97.** Dos pares de raíces fijan las cargas externas. Una
+reflexión conserva también el desplazamiento sin corrección. La media
+del tensor cuadrático tiene rango dos, comprobado por código exacto.
+Ninguna de las siete filas tiene vecinos por las escaleras de esa raíz.
+En la realización diagonal esto elimina los términos mixtos por
+simetría. Faltan las dos funciones pares y su signo relativo.
+[Detalles](notes/tri-cycle-period.md).
+
 ## 21 de diciembre de 2026 · La condición del giro izquierdo ya se cumple por conservación derecha
 
 **R2393–95, comprobado con aritmética exacta en el marco elegido.**

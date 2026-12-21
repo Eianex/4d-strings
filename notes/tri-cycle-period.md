@@ -1714,3 +1714,48 @@ familia de términos, a cualquier orden. En particular p=2, m=0 pasa.
 La condición completa de momento derecho es más fuerte. Siguen siendo
 posibles cancelaciones como la de paridad de R2367, términos de
 contacto y ceros de la suma sobre ciclos.
+
+## R2396 · Reflexiones que fijan las cargas una por una
+
+**Álgebra exacta en las tres hojas.** Las cargas proyectadas en una
+hoja tienen rango cuatro. Entre las 72 raíces solo son ortogonales a
+todas las cargas las dos siguientes y sus opuestas, en coordenadas
+de raíces simples de R2330:
+
+    r = (0,0,0,1,1,0),    t = (1,1,1,2,1,1).
+
+Son perpendiculares. Aplicamos cada reflexión simultáneamente en las
+tres hojas. Ambas preservan la red completa y las siete cargas. Solo
+la de r conserva literalmente el desplazamiento. Para t la diferencia
+del desplazamiento emparejada con la red tiene denominador tres.
+La parte derecha no cambia. Esto no excluye representantes decorados
+por fases para t ni clasifica las simetrías que permutan las patas.
+
+La dirección de R2374 en una hoja es d = (−4,−1,−5,−6,−4,1).
+Su producto con t es cero y con r es −5. Por tanto su parte impar
+es −5r/2 y su parte par es el resto. Sus normas cuadradas reales en
+una hoja son 25/2 y 51/2 respectivamente. No son las normas bilineales
+de las corrientes complejas de R2374. La media del producto tensorial
+de dos copias de d bajo la reflexión es la suma de los cuadrados
+tensoriales de ambas partes, de rango dos. Desaparecen los dos cruces.
+
+## R2397 · Por qué la reflexión de r puede actuar sin signo externo
+
+**Comprobación de espectro y argumento de simetría.** La raíz de una
+hoja es entera de norma cuadrada dos y ortogonal al desplazamiento.
+Sus tres imágenes tienen una suma de corrientes invariante en el
+levantamiento de R2334. Con las raíces negativas y la corriente neutra
+generan el álgebra diagonal de espín. La raíz proyectada tiene norma
+cuadrada 2/3 y cambia las diez etiquetas en sextos por
+(0,0,0,0,6,−6,0,−6,−6,0).
+
+El modo cero de cada escalera conserva sector, peso y espín derecho.
+Ninguna de las siete filas tiene vecino en ninguno de los dos sentidos
+en el espectro exportado. Para las seis primeras se ve además por
+energía. El peso izquierdo 1/3 ya agota el presupuesto y sumar la
+raíz perpendicular lo aumentaría en 1/3. Para 80 el peso ya es uno.
+En consecuencia, en la realización diagonal indicada, ambas escaleras
+matan cada estado externo y la reflexión generada por ellas actúa
+trivialmente en los siete. La identidad de simetría elimina el cruce
+par-impar del correlador completo en el punto ampliado. No fija las
+dos funciones restantes ni obliga a que tengan el mismo signo.

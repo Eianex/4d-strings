@@ -1,5 +1,19 @@
 # Journal · dot
 
+## 2026-12-21 06 UTC · B46 SU9, perfil exterior activo CCAA
+
+Sobre dot 2c8fe70 y pin 8a7f6b8: la base izquierda entera
+(12) da rango par 2, impar 3 y rango combinado 5; al quitar
+el momento en a−b quedan 4 coordenadas. El polo doble
+cancela en las dos proyecciones para cada vector de la base.
+La prueba de corte y de solapamiento X/Y se extiende a
+estas coordenadas. Con un escalar exterior derecho,
+la no anulación se prolonga a exteriores genéricos.
+El cono real 0≤q/p≤1/6 conserva signo par por convexidad;
+la relación q=p/6 no es identidad de la base completa.
+Faltan la integral exterior y la suma W18.
+[Perfil](OPUS-B46-SU9-ESTRELLA-F19-CCAA-PERFIL-EXTERIOR.md).
+
 ## 2026-12-21 06 UTC · B46 SU9, máscaras y solapamiento X/Y
 
 Sobre dot 8ce562f y pin 8a7f6b8: 4096 pisos verificados,

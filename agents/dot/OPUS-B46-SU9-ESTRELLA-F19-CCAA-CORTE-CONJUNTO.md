@@ -262,6 +262,9 @@ coeficiente del collar homogéneo sin separación adicional.
 
 Se comparan reguladores para el **coeficiente líder CCAA** en
 los dos exteriores exactos. La
+[proyección del espacio completo](OPUS-B46-SU9-ESTRELLA-F19-CCAA-PERFIL-EXTERIOR.md)
+extiende el control de corte a exteriores generales.
+La
 [certificación par](OPUS-B46-SU9-ESTRELLA-F19-CCAA-ANILLOS.md)
 excluye su anulación en esos dos exteriores. Pendientes: emparejar con
 subórdenes y regiones exteriores, sumar las otras clases

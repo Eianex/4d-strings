@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: cuatro coeficientes exteriores de CCAA
+
+El plegado exacto de toda la base izquierda conserva dos
+direcciones pares y tres impares. Una impar se integra a
+cero, por lo que queda una contracción de cuatro perfiles
+con un solo escalar derecho. La no anulación en los
+testigos implica no anulación exterior genérica en la carta
+regular, no un signo ni un valor de su integral exterior.
+[Proyección](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-PERFIL-EXTERIOR.md).
+
 ## SU9 estrella: censo completo de máscaras en las ternas
 
 En 4096 cortes se comprueba que sólo 17 máscaras por terna

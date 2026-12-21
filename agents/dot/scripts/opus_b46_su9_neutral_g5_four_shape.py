@@ -248,6 +248,38 @@ def check_even_diameter(E, p):
     assert sp.expand(raw - expected) == 0
 
 
+# Coordinates of the two even and three odd profiles in the left basis.
+# The q row is stored with its denominator 6 removed.
+PROJECTION_ROWS = (
+    (0, 0, -1, 2, 1, 1, 0, 2, 0, 3, 0, 3),
+    (0, 0, 1, -2, -1, -1, 0, -2, 1, -2, 1, -2),
+    (0, 0, 1, 0, 3, 1, 2, 2, -1, 2, 1, 4),
+    (2, -2, -2, 0, 0, 0, 0, 2, 0, 0, 0, 0),
+    (0, 0, 1, 0, 3, 1, 2, 2, 0, 3, 0, 3),
+)
+
+
+def check_full_projection(lb):
+    """Fold all twelve left basis vectors, not just the two exterior fixtures."""
+    matrix = sp.Matrix(PROJECTION_ROWS)
+    assert matrix.rank() == 5 and matrix[:2, :].rank() == 2
+    assert matrix[2:, :].rank() == 3 and matrix[[0, 1, 2, 4], :].rank() == 4
+    a0 = {a: b, b: a, c: d, d: c}
+    for profile, (p, q6, r, s0, t0) in zip(lb, zip(*PROJECTION_ROWS, strict=True), strict=True):
+        z = centered(profile)
+        z = (z + z.xreplace(a0)) / 2
+        cyc, anti = average(z, EVEN), average(z, ODD)
+        E, C1, C2, double = split((cyc + anti) / 2)
+        assert not double and not ({a, b} & E.free_symbols)
+        check_even_diameter(E, p)
+        assert sp.expand(moment_reduce(E) - sp.Rational(2, 9) * p * RE) == 0
+        assert sp.expand(C1 - q6 * RP(c) / 6) == sp.expand(C2 - q6 * RP(d) / 6) == 0
+        odd, C1, C2, double = split((cyc - anti) / 2)
+        assert not double and sp.expand(C1 - r * delta / 12) == sp.expand(C2 - r * delta / 12) == 0
+        assert sp.expand(odd - delta * (c - d) * (s0 * (a - b) + t0 * (c - d)) / 12) == 0
+    print("full CCAA projection: even rank 2, odd rank 3; rank 4 without the odd zero moment")
+
+
 def check_projection(lb, rr):
     """Prove the two-even-moment reduction for the exact witness family."""
     assert sp.expand(centered(rr) - RE - s * RI) == 0
@@ -275,3 +307,8 @@ def check_projection(lb, rr):
         == 0
     )
     assert not double and sp.expand(P1 - delta * (U - 2 * W - Z) / 12) == 0 and P1 == P2
+
+
+if __name__ == "__main__":
+    _, _, _, h, _ = initialize()
+    check_full_projection(basis(h, 0))

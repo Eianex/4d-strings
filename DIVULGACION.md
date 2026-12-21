@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## W18: de los casos de prueba a exteriores genéricos
+
+Para CCAA, el efecto de las posiciones exteriores se reduce
+a cuatro coeficientes y un factor común. La contribución
+no se anula genéricamente antes de integrar esas posiciones.
+Todavía quedan posibles cancelaciones al hacer esa integral.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-PERFIL-EXTERIOR.md).
+
 ## W18: qué contribuciones pueden competir al mismo orden
 
 Se comprobaron las 64 formas de elegir ordinarios en cada

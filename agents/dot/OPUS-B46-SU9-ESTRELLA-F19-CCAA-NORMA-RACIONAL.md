@@ -82,7 +82,7 @@ estas cajas se calcula por separado; esos tres
 subtotales no prueban el signo global.
 
 El [registro parcial](data/opus_b46_su9_ccaa_rational_ledger.jsonl.gz)
-contiene **4765 de 7423** raíces sin duplicar, con
+contiene **5380 de 7423** raíces sin duplicar, con
 0 raíces que tienen alguna hoja sin resolver.
 El archivo permite continuar sin recalcular esas
 raíces. No se asigna cota al complemento pendiente.

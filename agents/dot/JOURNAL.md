@@ -9,8 +9,9 @@ Razón de normas m/√(2SE) invariante por permutación.
 Cota ponderada disco >176301,4513192 y franjas
 >−15667,2360926, centro >86,60. Condición restante:
 débito fuera de ellos <160720,81. Cuadratura por cajas
-y verificador reproducibles; el signo ponderado completo
-sigue abierto hasta que cierre su saldo.
+y verificador reproducibles; 5380 de 7423 raíces archivadas
+sin hojas sin resolver dentro de la parte calculada.
+El signo ponderado completo sigue abierto.
 [Nota](OPUS-B46-SU9-ESTRELLA-F19-CCAA-NORMA-RACIONAL.md).
 
 ## 2026-12-21 09 UTC · B46 SU9, norma racional del residuo

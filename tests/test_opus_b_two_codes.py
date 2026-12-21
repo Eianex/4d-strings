@@ -186,3 +186,23 @@ def test_r5025_a29_fixed_lattice_is_not_the_democratic_one():
         gc = comp * f * comp.T
         assert gc.det() == det_c
         assert sp.sqrt(sp.Rational(15552, det_c)) == d1
+
+
+def test_r5026_three_adic_glue_in_the_five_d1_three_models():
+    """Only N(A2^12) with D_L = 3 has 3-adic glue among the four planes (index 12 = 4 x 3: two words
+    of order 3, six of order 6), and it is the non-democratic mixed type with 12 roots; the other
+    four (Leech, N(D4^6), M24, N(A2^12) D_L = 1) have index 4, purely 2-adic."""
+    from collections import Counter
+
+    from strings4d import front_b41 as f41
+    from strings4d import front_b43 as fb
+
+    seen = {}
+    for name, m in f41.models().items():
+        g = fb.model_glue(m)
+        orders = Counter(max(c.denominator for c in w) for w in g["words"])
+        seen[name] = (g["det_S"], g["index"], g["type"], g["roots_S"], dict(orders))
+    for name in ("Leech", "N(D4^6)", "M24 on N(A1^24)", "N(A2^12) D_L = 1"):
+        det_s, index, _, _, orders = seen[name]
+        assert (det_s, index, orders) == (1296, 4, {1: 1, 2: 3})
+    assert seen["N(A2^12) D_L = 3"] == (144, 12, "mixed", 12, {1: 1, 2: 3, 3: 2, 6: 6})

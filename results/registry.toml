@@ -15401,3 +15401,15 @@ date = "2026-12-21"
 depends_on = ["R2240", "R2084", "R5002", "R1490"]
 assumptions = ["I = complement of K in S (I purely left, as in R2080)"]
 evidence = ["tests/test_opus_b_two_codes.py::test_r5025_a29_fixed_lattice_is_not_the_democratic_one", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5026"
+title = "The 3-adic glue can enter a 6A fixed lattice only partially (Lean + exact code): det S = 1296/D_L^2 with D_L in {1, 3} (R1490, R2083) leaves room for at most one Z/3 of 3-adic glue among the four planes; the full tetracode (order 9) would give det 16 (with the 2-adic glue) or 256 (without) and needs D_L = 9, impossible. Of the five D_1 = 3 models only N(A2^12) with D_L = 3 has 3-adic glue (index 12 = 4 x 3: two words of order 3, six of order 6), and it is the non-democratic mixed type with 12 roots and D_1 = (3, 6, 9, 6); the other four are purely 2-adic (index 4). So the hybrid of R5024 cannot live inside the four planes of a 6A fixed lattice: the 3-adic half has to glue S to its complement, as the tetracode does across the E6 blocks of A29"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R1490", "R2083", "R2085", "R5023", "R5024"]
+assumptions = ["det S = 1296/D_L^2 and D_L in {1, 3} (R1490, paper + code)"]
+evidence = ["lean:FourDStrings.TwoCodes.partial_three_glue", "tests/test_opus_b_two_codes.py::test_r5026_three_adic_glue_in_the_five_d1_three_models", "notes/opus-b-democracy.md"]

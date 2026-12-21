@@ -36,15 +36,19 @@ La diferencia es el número primo en el que se pegan.
 - **R5025, comprobación en A29.** En el modelo real, la red fija del giro de A29 tiene raíces y el plano del
   espacio-tiempo tiene 6 (o 4) puntos fijos por familia, no 3: sus 3 familias netas no son los puntos fijos.
   A29 está del lado «3», como predice la lectura. *Comprobado con cálculo exacto.*
+- **R5026, dónde puede vivir el híbrido.** Dentro del cristal fijo del giro, el pegado en 3 entre los cuatro
+  planos solo cabe a medias (un factor 3, no el 9 del tetracódigo), y en el único modelo donde aparece rompe
+  la democracia. El híbrido tiene que pegar ese cristal con lo que lo rodea, como hace A29 entre sus bloques.
+  *Comprobado en Lean (aritmética) y con código.*
 
 **Qué significa.** Los primos 2 y 3 del punto de partida aparecen aquí como los cuerpos de los dos
 códigos que pegan las cuatro piezas. La pregunta pasa a ser concreta: un modelo que use el pegado en 3
 para las fuerzas sin perder la cuenta de 3 familias del pegado en 2.
 
-**Siguiente.** Buscar ese modelo híbrido: piezas de tipo E₆ (pegado en 3) que contengan planos A₂(2)
-(pegado en 2) y comprobar qué sobrevive de las familias de puntos fijos.
+**Siguiente.** Buscar el híbrido donde R5026 lo permite: un giro cuyo cristal fijo sea A₂⊗D₄ (pegado en 2,
+democrático) y cuyo pegado en 3 con el complemento sea de tipo tetracódigo, y ver qué familias da.
 
-**Registro:** R5021–R5025.
+**Registro:** R5021–R5026.
 
 ## 18 de diciembre de 2026 (séptima entrada) · Frente B, parte 5 de Opus B: un solo toro hexagonal da el 1, el 3 y el 4
 

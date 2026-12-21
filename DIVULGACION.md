@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: cinco contribuciones del mismo signo en la proyección común
+
+CC se suma a X, Y, AA y CCAA. Integré los seis ordinarios y la forma, y comprobé que las cinco aportaciones positivas no se cancelan con las ramas fijas. El empalme con las regiones restantes y la integral de ramas siguen abiertos.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CC-CINCO-SOPORTES.md).
+
 ## W18: cuatro contribuciones en las mismas unidades
 
 Con las ramas fijas, la misma proyección demuestra que AA y las tres contribuciones anteriores suman sin cancelarse. Todavía no sabemos cómo se combinan todos los soportes del residuo completo.

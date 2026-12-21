@@ -1,4 +1,4 @@
-// Exact AA leading shell: contract each interior signature once across 3 shapes.
+// Exact grouped leading shell for AA or CC: reuse the external sum for every shape.
 #include "opus_b46_su9_neutral_g5_assignment_dag.hpp"
 #include <gmpxx.h>
 #include <array>
@@ -7,6 +7,15 @@
 using dot_w18::AssignmentDAG;
 using dot_w18::Key;
 using Z=mpz_class;
+#ifndef DEGREE
+#define DEGREE 2
+#endif
+#ifndef SHAPES
+#define SHAPES 3
+#endif
+#ifndef LEAVES
+#define LEAVES 478818
+#endif
 const unsigned Inside=5;
 const unsigned Marks=18;
 struct Complex {Z a,b;};
@@ -17,24 +26,24 @@ void add(Complex& a,const Complex& b,const Z& z) {
     a.a+=b.a*z; a.b+=b.b*z;
 }
 struct Opt {Key v; Z re,im;};
-struct Edge {int degree=0; std::array<Z,3> val;};
+struct Edge {int degree=0; std::array<Z,SHAPES> val;};
 Edge V[Marks][Marks][8][8]{};
 std::vector<std::vector<Opt>> opts;
 unsigned path[Marks]{};
 struct Group {
     AssignmentDAG::Id id;
     std::array<std::array<Z,8>,Marks-Inside> cross{};
-    std::array<Complex,3> coeff{};
+    std::array<Complex,SHAPES> coeff{};
     uint64_t multiplicity=0;
 };
 std::vector<Group> groups;
-std::array<Complex,3> total;
+std::array<Complex,SHAPES> total;
 uint64_t selected=0;
 
 void internal(const AssignmentDAG& g,unsigned n,AssignmentDAG::Id id,int d) {
     if(n==Inside) {
-        assert(d>=2);
-        if(d!=2)return;
+        assert(d>=DEGREE);
+        if(d!=DEGREE)return;
         Group a{};
         a.id=id;
         for(unsigned j=Inside;j<Marks;++j) for(unsigned m=0;m<opts[j].size();++m) {
@@ -49,13 +58,14 @@ void internal(const AssignmentDAG& g,unsigned n,AssignmentDAG::Id id,int d) {
             it=groups.end()-1;
         }
         Complex v{1,0};
-        std::array<Z,3> w{1,1,1};
+        std::array<Z,SHAPES> w;
+        w.fill(1);
         for(unsigned i=0;i<Inside;++i) {
             v=mul(v,{opts[i][path[i]].re,opts[i][path[i]].im});
-            for(unsigned j=0;j<i;++j)for(unsigned t=0;t<3;++t)
+            for(unsigned j=0;j<i;++j)for(unsigned t=0;t<SHAPES;++t)
                 w[t]*=V[j][i][path[j]][path[i]].val[t];
         }
-        for(unsigned t=0;t<3;++t)add(it->coeff[t],v,w[t]);
+        for(unsigned t=0;t<SHAPES;++t)add(it->coeff[t],v,w[t]);
         ++it->multiplicity;
         return;
     }
@@ -85,7 +95,7 @@ void external(const AssignmentDAG& g,const Group& group,unsigned n,AssignmentDAG
     }
 }
 
-int main() {
+int main(int argc,char**) {
     Key t{};
     for(auto& x:t.a)std::cin>>x;
     for(unsigned i=0;i<Marks;++i) {
@@ -101,7 +111,7 @@ int main() {
     for(unsigned i=0;i<Marks;++i)for(unsigned j=i+1;j<Marks;++j)
         for(unsigned a=0;a<opts[i].size();++a)for(unsigned b=0;b<opts[j].size();++b) {
             auto& e=V[i][j][a][b];std::cin>>e.degree;
-            for(unsigned s=0;s<(j<Inside?3:1);++s)std::cin>>e.val[s];
+            for(unsigned s=0;s<(j<Inside?SHAPES:1);++s)std::cin>>e.val[s];
         }
     assert(std::cin.good());
     AssignmentDAG dag(opts,t);
@@ -111,9 +121,15 @@ int main() {
         Complex sum{0,0};uint64_t count=0;
         external(dag,g,Inside,g.id,{1,0},1,sum,count);
         selected+=count*g.multiplicity;
-        for(unsigned j=0;j<3;++j)add(total[j],mul(g.coeff[j],sum),1);
+        for(unsigned j=0;j<SHAPES;++j)add(total[j],mul(g.coeff[j],sum),1);
     }
-    assert(selected==478818);
+    assert(selected==LEAVES);
+    if(argc>1) {
+        assert(groups.size()==1);
+        for(const auto& v:groups.front().coeff) std::cout << v.a << ' ' << v.b << ' ';
+        std::cout << '\n';
+        return 0;
+    }
     std::cout<<groups.size();
     for(const auto& v:total)std::cout<<' '<<v.a<<' '<<v.b;
     std::cout<<'\n';

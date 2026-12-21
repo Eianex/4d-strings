@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · CC completo y cinco soportes en unidades comunes
+
+Pin 8a7f6b8, #690. CC: 184437 hojas en un grupo derecho formal, r1=r2; mallas 700+4 y 448+4, Gram A/C completo, −I_K en (6264,6267). Proyección común CC: (2.0626,2.0628)e87 × (−I_K). AA α=β idéntica por claves sin potencias cero. Quedan ramas y empalme.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-CC-CINCO-SOPORTES.md).
+
 ## 2026-12-21 · Cuatro soportes en unidades comunes
 
 Pin 8a7f6b8, #690. Prefactor AA positivo, razón 5.49727e18 respecto a |CCAA|. Proyección AA en (9.4e91,1.10e92) mediante 47392 celdas Arb y cola logarítmica de J1. X+Y+AA>2.87e92; CCAA de mismo signo. No se asignan signos de empalme.

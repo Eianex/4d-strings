@@ -18,8 +18,11 @@ from opus_b46_su9_neutral_g5_crossed_exterior_grid import interpolate_chart, rea
 from opus_b46_su9_neutral_g5_crossed_exterior_moments import grouped, moments, right_slope
 from opus_b46_su9_neutral_g5_cubic_gram import rat
 from opus_b46_su9_neutral_g5_double_a_exterior_left import S as AA
-from opus_b46_su9_neutral_g5_double_a_exterior_left import exterior_norm, inside_norm
+from opus_b46_su9_neutral_g5_double_a_exterior_left import exterior_norm as aa_extnorm
 from opus_b46_su9_neutral_g5_double_a_exterior_left import fixture as aa_fixture
+from opus_b46_su9_neutral_g5_double_a_exterior_left import inside_norm
+from opus_b46_su9_neutral_g5_double_c import CC as C_PAIR
+from opus_b46_su9_neutral_g5_double_c import S as CC_SUPPORT
 from opus_b46_su9_neutral_g5_outer_full import tensors
 
 A_SLOTS = (16, 17)
@@ -40,7 +43,7 @@ def restoration(k, coordinates=POINT):
     info, branch, L, exact = ref.STATE
     assert exact
     R = tuple(tuple(map(F, row)) for row in info["right_base"])
-    S = set(AA if k == 3 else fo.S if k == 2 else CASES[k])
+    S = set(CC_SUPPORT if k == 4 else AA if k == 3 else fo.S if k == 2 else CASES[k])
     mag, phase = defaultdict(F), defaultdict(F)
     sig = 1
 
@@ -90,6 +93,11 @@ def restoration(k, coordinates=POINT):
             right(i, j, R[i][j] + fo.WEIGHT[i, j][1])
         for a, c in ((17, 3), (16, 7)):
             add_factor(a, c, 1, 1)  # divide out the kernel 1/(a-c)
+    elif k == 4:
+        for i, j in combinations(sorted(S), 2):
+            w = F(0) if (i, j) == C_PAIR else F(5, 6)
+            left(i, j, L[i][j] + w)
+            right(i, j, R[i][j] + w)
     elif k == 3:
         for i, j in combinations(sorted(S), 2):
             w = weight(j) if i in branch and j not in branch else F(5, 6) if j in branch else F(0)
@@ -140,7 +148,7 @@ def numeric_restoration(k, variant):
 
     info, branch, L, _ = ref.STATE
     R = tuple(tuple(map(F, row)) for row in info["right_base"])
-    S = set(AA if k == 3 else fo.S if k == 2 else CASES[k])
+    S = set(CC_SUPPORT if k == 4 else AA if k == 3 else fo.S if k == 2 else CASES[k])
     if k == 2:
         u = cc.geometry(*((9, 4, 13, 23, 31, 41, 33, 59), (12, 5, 14, 24, 32, 42, 34, 67))[variant])
         ml = prod(
@@ -152,10 +160,19 @@ def numeric_restoration(k, variant):
             for i, j in combinations(sorted(S), 2)
         )
         poles = (u[17] - u[3]) * (u[16] - u[7])
+    elif k == 4:
+        import opus_b46_su9_neutral_g5_double_c_exterior as cc_fibre
+
+        u = cc_fibre.fixture(
+            *(((13, 23, 61, 65), 4, 17, 23), ((89, 97, 103, 109), 7, 25, 31))[variant]
+        )
+        ml = cc_fibre.normalization(u, sp.Matrix(L)) * cc_fibre.exterior_norm(L, u, branch)
+        mr = cc_fibre.normalization(u, sp.Matrix(R)) * cc_fibre.exterior_norm(R, u, branch)
+        poles = 1
     elif k == 3:
         u = aa_fixture(*(((83, 80, 89, 97), 3, 18, 40), ((93, 101, 109, 113), 6, 20, 45))[variant])
-        ml = inside_norm(u, L) * exterior_norm(L, u, branch)
-        mr = inside_norm(u, R) * exterior_norm(R, u, branch)
+        ml = inside_norm(u, L) * aa_extnorm(L, u, branch)
+        mr = inside_norm(u, R) * aa_extnorm(R, u, branch)
         poles = 1
     else:
         t, a, c, z = ((4, 19, 5, (61, 17, 31, 59)), (7, 23, 11, (71, 25, 41, 97)))[variant]
@@ -182,7 +199,7 @@ def numeric_restoration(k, variant):
         ml *= a_factor(L, branch, S, oa, u, True, u[oc]) * c_factor(L, branch, S, oc, u)
         mr *= a_factor(R, branch, S, oa, u, False, u[oc]) * c_factor(R, branch, S, oc, u)
         poles = (a - c) * (u[oa] - u[oc])
-    if k != 3:
+    if k not in (3, 4):
         ml *= axial_weight(L, branch, S, u)
         mr *= axial_weight(R, branch, S, u)
     ans = rat(F(poles, 1) / ml / mr)
@@ -237,13 +254,15 @@ def main():
     parser.add_argument("--verify-trio", action="store_true")
     parser.add_argument("--verify-aa", action="store_true")
     parser.add_argument("--recompute-aa-shape", action="store_true")
+    parser.add_argument("--verify-cc", action="store_true")
     opt = parser.parse_args()
+    opt.verify_aa = opt.verify_aa or opt.verify_cc
     assert not opt.recompute_aa_shape or opt.verify_aa
     ref.init(True)
     ctx.dps = 100
     norms = []
     ledgers = []
-    for k in range(4 if opt.verify_aa else 3):
+    for k in range(5 if opt.verify_cc else 4 if opt.verify_aa else 3):
         q, M, P = restoration(k)
         norms.append(q)
         ledgers.append((M, P))
@@ -320,6 +339,26 @@ def main():
             "+ K ×",
             coeff,
             "K>26298.20",
+            flush=True,
+        )
+
+    if opt.verify_cc:
+        from opus_b46_su9_neutral_g5_double_c_exterior import integrate
+
+        assert norms[4].overlaps(norms[2])
+        print("CC and CCAA exponent ledgers coincide", ledgers[4] == ledgers[2], flush=True)
+        vv = -integrate() * norms[4] / abs(norms[2])
+        cc_coeff = (U.conjugate() * vv).real
+        assert arb("2.0626e87") < cc_coeff < arb("2.0628e87")
+        # The independent CC shape certificate excludes -I_K <= 6264.
+        assert b + aa + 6264 * cc_coeff > arb("2.99e92")
+        print(
+            "Five positive supports in the same functional",
+            b + aa,
+            "+ K_CCAA ×",
+            coeff,
+            "+ (-I_K_CC) ×",
+            cc_coeff,
             flush=True,
         )
 

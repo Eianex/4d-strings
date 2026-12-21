@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: cinco soportes alineados a ramas fijas
+
+CC sobrevive a los seis ordinarios y toda la forma. Su diferencia derecha r1−r2 y la diferencia izquierda α−β de AA son identidades con ramas libres. X+Y+AA+CC aportan más de 2.99e92 a la proyección que conserva el término positivo de CCAA. No se ha integrado el exterior de ramas ni sumado el residuo emparejado.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CC-CINCO-SOPORTES.md).
+
 ## SU9 estrella: cuatro soportes alineados a ramas fijas
 
 AA aporta en la misma proyección positiva que X, Y y CCAA. Forma certificada: Q en (43513,49011), J1 en (−2411,−2355). X+Y+AA aportan más de 2.87e92 y CCAA añade un término positivo. No es el empalme global.

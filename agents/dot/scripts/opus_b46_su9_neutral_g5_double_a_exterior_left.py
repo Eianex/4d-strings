@@ -60,12 +60,12 @@ def inside_norm(q, L):
 
 
 @cache
-def plan():
+def plan(full_exterior=False):
     ref.init(True)
     _, branches, L, _ = ref.STATE
     labels, _ = clusters()
     ss = {i for i, j in enumerate(labels) if j in S}
-    var = {labels.index(i) for i in ORD}
+    var = set(range(18)) - ss if full_exterior else {labels.index(i) for i in ORD}
     qs = [fixture((61, 65, 13, 23), a=a, b=b) for a, b in ((17, 23), (19, 23), (17, 25))]
     data = [tuple(q[i] for i in labels) for q in qs]
     norms = [fq(inside_norm(q, L)) for q in qs]
@@ -116,6 +116,19 @@ def plan():
     assert census == {-10: 216, -9: 144, -8: 120, -7: 144}
     print("AA confluent exterior patterns", len(out), flush=True)
     return out, labels, branches, L
+
+
+def check_global():
+    """Compare alpha/beta without specializing any exterior branch or mark."""
+    terms, _, _, _ = plan(True)
+    dc = Counter()
+    for pat, (a, b) in terms.items():
+        key = tuple((i, j, e) for i, j, e in pat if e)
+        dc[key] += a - b
+    assert len(terms) == 162
+    assert sum(a != b for a, b in terms.values()) == 108
+    assert not any(dc.values()), [(k, v) for k, v in dc.items() if v]
+    print("AA alpha=beta identically with all exterior variables free", flush=True)
 
 
 def sample(outer):
@@ -188,7 +201,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("archive", nargs="?", type=Path, default=DATA)
     parser.add_argument("--verify", action="store_true")
+    parser.add_argument("--verify-global", action="store_true")
     args = parser.parse_args()
+    if args.verify_global:
+        check_global()
+        if not args.verify:
+            return
     if not args.verify:
         with args.archive.open("x") as out:
             for i, p in enumerate((*GRID, *OFF), 1):

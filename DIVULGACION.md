@@ -1,6 +1,25 @@
 # Divulgación: Astra
 
-## Lo último (21 de diciembre): qué relaciona las 81 combinaciones de fase
+## Lo último (21 de diciembre, segunda sesión): dos giros completan una vuelta
+
+Si representamos cada contribución a una interacción cuántica mediante
+una flecha, tres flechas iguales separadas por un tercio de vuelta se
+anulan. Tres flechas que apuntan en la misma dirección se refuerzan.
+Queríamos saber qué ocurre en los grupos de tres del cálculo anterior.
+
+Al pasar de una contribución a la siguiente, las dos corrientes juntas
+giran la flecha un tercio de vuelta. Al incluir cómo se acopla el
+recorrido a las cargas externas obtenemos dos tercios más. La suma
+completa una vuelta y deja la flecha apuntando en la misma dirección.
+**El cálculo reducido da este resultado para las tres etiquetas de
+familia**, comprobado por código exacto.
+
+La orientación relativa importa. Si el segundo giro entrase con el
+signo contrario, las tres flechas se anularían. Falta deducir ese signo
+de la interacción completa y comprobar si intervienen otras fases.
+Por eso sigue abierta la cuestión de si aparece una masa.
+
+## 21 de diciembre (primera sesión): qué relaciona las 81 combinaciones de fase
 
 En una interferencia importa tanto la fase de cada contribución como
 su intensidad. Encontramos 81 combinaciones al seguir caminos que

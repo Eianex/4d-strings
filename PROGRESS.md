@@ -1,5 +1,18 @@
 # Avances de Astra
 
+## 21 de diciembre de 2026 · La fase local compensa el giro de las dos corrientes
+
+**R2390–92, comprobado por álgebra exacta.** Con las corrientes fijas,
+el término bilineal en los momentos gana un tercio de vuelta. El
+emparejamiento local orientado aporta dos tercios en las tres etiquetas.
+Así se preserva el término en la suma reducida. Además, el recorrido
+de las filas 51 y 60 distingue caminos idénticos en las cuatro fases
+anteriores. El rango reducido de las fases pasa de cuatro a cinco.
+
+**Por comprobar.** Derivar el signo relativo del emparejamiento a partir
+de los operadores de los sectores torcidos y buscar fases adicionales.
+[Derivación y límites](notes/tri-cycle-period.md).
+
 ## 21 de diciembre de 2026 · Cuándo cambia el peso al recorrer las fases
 
 **R2387, comprobado por álgebra exacta.** Los nueve pares de giros opuestos

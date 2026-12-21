@@ -411,6 +411,18 @@ def test_axial_left_character():
         return all(sp.rem(sp.expand(v), z**2+z+1, z) == 0 for v in matrix)
 
     assert not vanishes(current) and vanishes(current*g*current.T)
+    # R2390. Keep the two current probes fixed while turning the loop rows.
+    functional = g*current.T
+    right = sp.Matrix(raw["right"][1])/raw["right"][0]
+    second = coords[:, 24:26]*sp.Matrix([[1, -1, 0], [0, 1, -1]])
+    frame = right.row_join(second)
+    proj = -frame*frame.T*g.inv()
+    rot = a*(sp.eye(28)-proj)+proj
+    assert vanishes(rot*functional-z**2*functional)
+    assert vanishes(rot*functional*(rot*functional).T-z*functional*functional.T)
+    for vertex in range(3):
+        trace = sum(z**((1+vertex)*j) for j in range(3))
+        assert sp.rem(trace, z**2+z+1, z) == (3 if vertex == 2 else 0)
     rows = load("boost")
     for j, index in enumerate(LEGS):
         sector = rows[index][0]

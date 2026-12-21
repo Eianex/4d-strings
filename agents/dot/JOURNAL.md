@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-21 04 UTC · B46 SU9, tapa y carta relativa
+
+Main d21cc47, dev ed1d7d3, dot abfeef5, Astra 5f94f4b,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 sin cambio que duplique B46. Pin físico 8a7f6b8.
+Beta compleja para E0, corte 1/8 para la variación de E1, y
+cuadrado regular en I: signo uniforme >0,208 G_A² hasta 0,00126;
+integral reflejada >201185. Continúa por el plano cortado una
+carta radial de perturbación relativa, con testigos certificados.
+Faltan el complemento y luego la suma física W18.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-CUSPIDE-RELATIVA.md).
+
 ## 2026-12-21 03 UTC · B46 SU9, cotas firmadas por malla
 
 Main d21cc47, dev ed1d7d3, dot c61a17c, Astra 5f94f4b,

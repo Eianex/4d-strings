@@ -2,6 +2,7 @@
 
 from flint import acb, acb_poly, acb_series, arb, ctx, fmpq
 from opus_b46_su9_neutral_g5_four_cauchy_balls import inflate
+from opus_b46_su9_neutral_g5_four_cauchy_compact import slit_ok
 
 A = arb
 Q = fmpq
@@ -29,10 +30,10 @@ def integrate_jet(g, q, h, p, sup, n):
 
 
 def radial_periods(u, b, d, e, n=22, *, slopes=None):
-    """Return pairs of T0 and T1 for m=0,1. Continuation uses Re(1-u/d)>0."""
+    """Return pairs of T0 and T1 for m=0,1. Continuation uses the slit plane."""
     aa, bb = (u / d, u / e) if slopes is None else slopes
-    if not ((1 - aa).real > 0 and (1 - bb).real > 0):
-        raise ValueError("outside the radial half-plane chart")
+    if not (slit_ok(1 - aa) and slit_ok(1 - bb)):
+        raise ValueError("radial path reaches the principal cut")
     # ctx.cap truncates Acb series, not the proof's Cauchy remainder.
     old = ctx.cap
     ctx.cap = n

@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: tapa CCAA hasta |t|=0,00126
+
+Las nuevas cotas de los momentos y la selección del cuadrado
+regular prueban signo positivo en toda la tapa ampliada.
+La integral reflejada supera 201185, en lugar de la cota
+anterior 170592. La carta radial admite además cajas fuera
+del semiplano anterior. Sigue abierto el signo global.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-CUSPIDE-RELATIVA.md).
+
 ## SU9 estrella: mayorantes elípticos y malla firmada CCAA
 
 Los recintos de Carlson aprovechan la magnitud de los factores

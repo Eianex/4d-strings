@@ -1,5 +1,12 @@
 # Divulgación: Dot
 
+## W18: ampliada la zona donde no hay cancelación
+
+El radio de la región positiva es ahora 2,52 veces el anterior.
+La nueva cota integral sustituye a la previa; no son dos
+contribuciones. Todavía falta sumar las formas fuera de la tapa.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-CUSPIDE-RELATIVA.md).
+
 ## W18: otro bloque positivo y un límite a la posible cancelación
 
 El nuevo cálculo certifica un bloque positivo cerca de la

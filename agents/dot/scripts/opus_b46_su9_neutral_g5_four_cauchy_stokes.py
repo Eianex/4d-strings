@@ -15,7 +15,7 @@ from opus_b46_su9_neutral_g5_four_cauchy_balls import (
     powers_bound,
     series,
 )
-from opus_b46_su9_neutral_g5_four_cauchy_compact import bounded_a_periods, rf_rd, weights
+from opus_b46_su9_neutral_g5_four_cauchy_compact import bounded_a_periods, rf_rd, slit_ok, weights
 from opus_b46_su9_neutral_g5_four_cauchy_radial import radial_periods
 from scipy.special import elliprd, elliprf, roots_legendre
 
@@ -224,8 +224,12 @@ def certified_gauss(f, bound, n):
     return panel(arb(1) / 2, arb(1) / 2, 0)
 
 
-def boundary_ball(t, radius, n, radial_order=22, *, fixed=False, jumps=False, arc_jumps=False):
+def boundary_ball(
+    t, radius, n, radial_order=22, *, fixed=False, jumps=False, arc_jumps=False, relative=False
+):
     """Certified Stokes using geometric analytic-disk bounds."""
+    if relative and not (fixed and jumps and arc_jumps):
+        raise ValueError("relative chart requires a fixed contour and both jumps")
     g, moment = bounded_a_periods(t)
     branches = [acb(0), acb(1), t]
     totals = (
@@ -245,7 +249,16 @@ def boundary_ball(t, radius, n, radial_order=22, *, fixed=False, jumps=False, ar
         d, e = (c - b for c in other)
         d0, e0 = (c - b0 for c in rest)
         reach = radius + abs(b0)
-        if fixed:
+        if relative:
+            if not drift < min(abs(d0).lower(), abs(e0).lower()) / 4:
+                raise ValueError("relative chart anchor separation")
+            if not all(
+                (2 * abs(b - b0) + abs(dd - dd0)) / abs(dd) < arb(1) / 4
+                for dd, dd0 in ((d, d0), (e, e0))
+            ):
+                raise ValueError("relative radial drift too large")
+            kappa = arb(1) / 2  # unused by the jump-only relative majorant
+        elif fixed:
             if not drift < min(abs(d0).lower(), abs(e0).lower(), (radius - abs(b0)).lower()) / 2:
                 raise ValueError("the reference cell does not isolate a moving branch")
             shift = abs(b - b0)
@@ -343,18 +356,18 @@ def boundary_ball(t, radius, n, radial_order=22, *, fixed=False, jumps=False, ar
                 near = max(floor.lower(), abs(z - b0).lower()) - drift
                 growth = (abs(step) * R).exp() if kind == "arc" else arb(1)
                 move = abs(dz) * R * growth
-                if not move < near / 4:
+                if not move < near / (8 if relative else 4):
                     return None
                 # For 0<=x<=1, |1-x*u0/d|/x >= |1-u0/d| and
                 # |d-u0|>=|u0| on this cell. Each normalized radial factor
                 # therefore changes by <1/4 in relative modulus on the disk.
-                lam = 3 * gap / 4
+                lam = arb(1) / 4 if relative else 3 * gap / 4
                 cap = abs(mid) + move
                 bot = near - move
                 qgap = (
-                    max((abs(d) * lam).lower(), (near - move).lower())
+                    max((abs(d) * lam).lower(), (near / 4 if relative else near - move).lower())
                     / abs(d)
-                    * max((abs(e) * lam).lower(), (near - move).lower())
+                    * max((abs(e) * lam).lower(), (near / 4 if relative else near - move).lower())
                     / abs(e)
                 )
                 weight = (arb(1).union(abs(b) + cap)).upper()
@@ -362,8 +375,8 @@ def boundary_ball(t, radius, n, radial_order=22, *, fixed=False, jumps=False, ar
                 # two square roots in the radial L_j integral. At the real
                 # center the Carlson integral with Re(v),Re(w)>=1/2
                 # bounds L0 by 2 sqrt(2), L1 by (2/3) 2^(3/2).
-                l0 = arb(8) / (3 * gap.sqrt())
-                l1 = l0 / (3 * gap)
+                l0 = 2 / lam if relative else arb(8) / (3 * gap.sqrt())
+                l1 = l0 / 3 if relative else l0 / (3 * gap)
                 h = (abs(moment - b * g) * l0 + abs(g) * cap * l1) / 2
                 t0 = 6 * weight / lam ** (10 * sixth)
                 t1 = 3 * l0 * weight / (2 * lam ** (10 * sixth))
@@ -443,7 +456,7 @@ def native(z, b, d, e, normal, g, moment, order=None):
     s0 = d * e
     mid = s0.mid()
     uu = u / normal
-    if not (uu.real > 0 and (s0 / mid).real > 0 and v.real > 0 and w.real > 0):
+    if not (uu.real > 0 and (s0 / mid).real > 0 and slit_ok(v) and slit_ok(w)):
         raise ValueError("interface crosses a logarithm chart")
     lu = normal.log() + uu.log()
     ll = mid.log() + (s0 / mid).log()

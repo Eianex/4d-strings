@@ -8,11 +8,22 @@ from flint import acb, arb, ctx, fmpq
 from opus_b46_su9_neutral_g5_four_cauchy_balls import disk, exterior, inflate
 
 
+def slit_ok(z):
+    """The ball avoids the nonpositive real axis, including its endpoint."""
+    return z.real > 0 or z.imag > 0 or z.imag < 0
+
+
 def rf_rd(v, w):
     """Enclose via point values and integral derivative bounds."""
     lam = min(v.real.lower(), w.real.lower(), arb(1))
+    sector = arb(1)
     if not lam > 0:
-        raise ValueError("outside the right half-plane chart")
+        if not (slit_ok(v) and slit_ok(w)):
+            raise ValueError("Carlson factor reaches the principal cut")
+        sector = min((z.arg() / 2).cos().lower() for z in (v, w))
+        lam = min(abs(v).lower(), abs(w).lower(), arb(1))
+        if not (sector > 0 and lam > 0):
+            raise ValueError("outside the Carlson sector chart")
     a, b = v.mid(), w.mid()
     rv, rw = abs(v - a).upper(), abs(w - b).upper()
 
@@ -45,8 +56,8 @@ def rf_rd(v, w):
     fx, dx = derivative_bounds(v, w)
     fy, dy = derivative_bounds(w, v)
     return (
-        inflate(acb.elliptic_rf(a, b, acb(1)), rv * fx + rw * fy),
-        inflate(acb.elliptic_rd(a, b, acb(1)), rv * dx + rw * dy),
+        inflate(acb.elliptic_rf(a, b, acb(1)), (rv * fx + rw * fy) / sector ** fmpq(5, 2)),
+        inflate(acb.elliptic_rd(a, b, acb(1)), (rv * dx + rw * dy) / sector ** fmpq(7, 2)),
     )
 
 

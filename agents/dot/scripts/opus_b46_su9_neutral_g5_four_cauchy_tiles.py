@@ -12,6 +12,8 @@ from opus_b46_su9_neutral_g5_four_cauchy_stokes import boundary_ball
 
 SCALE = 10**12
 ZERO = fmpq(0)
+# Keep the original cap for reproducibility and for independent overlap checks.
+# Do not add these tile sums on regions covered by a sharper analytic cap.
 CAP2 = fmpq(1, 2000) ** 2
 CENTRE = (
     fmpq(1, 3) - fmpq(3, 125),
@@ -35,7 +37,7 @@ def chart(rect):
     return "edge"
 
 
-def cert(rect, depth, negative_floor):
+def cert(rect, depth, negative_floor, chart_options):
     if chart(rect) == "outside":
         return "outside", 0
     a, b, c, d = rect
@@ -51,7 +53,10 @@ def cert(rect, depth, negative_floor):
         t = acb(arb(arb((a + b) / 2), arb((b - a) / 2)), arb(arb((c + d) / 2), arb((d - c) / 2)))
         try:
             ii, q = weights(t)
-            v = boundary_ball(t, arb(5) / 2, 9, 16, fixed=True, jumps=True, arc_jumps=True)
+            n, order, relative = chart_options
+            v = boundary_ball(
+                t, arb(5) / 2, n, order, fixed=True, jumps=True, arc_jumps=True, relative=relative
+            )
             density = (2 * ii / 9 + sum(x * y for x, y in zip(q, v, strict=True)).real / 6) * abs(
                 t * (1 - t)
             ) ** fmpq(-5, 3)
@@ -73,12 +78,12 @@ def cert(rect, depth, negative_floor):
 
 def worker(task):
     ctx.prec = 96
-    rect, depth, negative_floor = task
+    rect, depth, negative_floor, chart_options = task
     stats = {}
     holes = []
 
     def visit(r, left):
-        result = cert(r, left, negative_floor)
+        result = cert(r, left, negative_floor, chart_options)
         a, b, c, d = r
         if result is not None:
             key, lower = result
@@ -106,6 +111,8 @@ def main():
     p.add_argument("rect", nargs=4, type=fmpq, metavar=("X0", "X1", "Y0", "Y1"))
     p.add_argument("--grid", nargs=2, type=int, default=(16, 16))
     p.add_argument("--depth", type=int, default=3)
+    p.add_argument("--relative", action="store_true")
+    p.add_argument("--orders", nargs=2, type=int, metavar=("GAUSS", "RADIAL"))
     p.add_argument(
         "--negative-floor",
         type=int,
@@ -121,6 +128,10 @@ def main():
     p.add_argument("--workers", type=int, default=8)
     args = p.parse_args()
     a, b, c, d = args.rect
+    n_gauss, n_radial = args.orders or ((12, 24) if args.relative else (9, 16))
+    if min(n_gauss, n_radial) < 1:
+        p.error("quadrature orders must be positive")
+    chart_options = n_gauss, n_radial, args.relative
     n, m = args.grid
     if not (
         0 <= a < b <= fmpq(1, 2)
@@ -142,12 +153,12 @@ def main():
 
     xs, ys = cuts(a, b, n, CENTRE[:2]), cuts(c, d, m, CENTRE[2:])
     grid = [
-        ((u, v, s, t), args.depth, args.negative_floor)
+        ((u, v, s, t), args.depth, args.negative_floor, chart_options)
         for (u, v), (s, t) in product(zip(xs, xs[1:], strict=False), zip(ys, ys[1:], strict=False))
     ]
     totals = {}
     with ProcessPoolExecutor(max_workers=args.workers) as pool:
-        for (root, _, _), (stats, holes) in zip(
+        for (root, _, _, _), (stats, holes) in zip(
             grid, pool.map(worker, grid, chunksize=1), strict=True
         ):
             if args.ledger:
@@ -173,6 +184,8 @@ def main():
                 "depth": args.depth,
                 "scale": SCALE,
                 "negative_floor": args.negative_floor,
+                "orders": [n_gauss, n_radial],
+                "relative": args.relative,
                 "totals": serialized(totals),
             },
             sort_keys=True,

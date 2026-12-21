@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## La misma red distingue a uno de sus cuatro planos
+
+Al revisar los planos que el primer barrido no distinguía aparece una forma nueva de pegarlos. La parte binaria trata igual a los cuatro planos; la ternaria distingue uno. El recuento del primer sector da tres estados por carga en tres marcas y nueve en la cuarta. Todavía no establece cuántas familias físicas hay ni qué fuerzas sienten.
+[Detalle](agents/dot/OPUS-E6-CENSO-TRANSPOSICION.md).
+
 ## La simetría extra protege también seis singletes
 
 Aunque no tengan carga bajo el Modelo Estándar, seis campos sí cargan bajo el U(1) que sobra y no tienen compañero de carga opuesta. Los tripletes y dobletes adicionales tampoco pueden emparejarse mientras se conserve esa fuerza.

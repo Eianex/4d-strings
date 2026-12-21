@@ -1,5 +1,11 @@
 # Journal · dot
 
+## 2026-12-21 UTC 23:07 · censo ampliado E₆
+
+Cuatro monodromías, 600 marcas D₁=3/H1; cubierta de siete.
+216 con repetición binaria y perfil (3,3,3,9); falta la lectura física
+de esa órbita. Opus #809 sigue F en el representante original.
+
 ## 2026-12-21 UTC 22:07 · índice SM y U(1) adicional (#798)
 
 Mismo U(1) que R6012; 144 testigos, 81 componentes mínimos

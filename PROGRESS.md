@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## E₆ con transposición: una marca pasada por alto cambia el pegado
+
+El censo de 600 planos admisibles reduce a siete representantes bajo centralizadores explícitos. Hay una órbita de 216 con repetición binaria y pegado ternario parcial: D₁ por marca es (3,3,3,9). No se traslada el espectro ni la obstrucción D del caso original.
+[Detalle](agents/dot/OPUS-E6-CENSO-TRANSPOSICION.md).
+
 ## E₆: índice protegido al conservar los dos U(1)
 
 La carga adicional protege 81 componentes quirales en los 144 testigos, incluidos seis singletes SM. El índice se agrupa en tres copias de 10₋₂ + 2·5̄₁ + 5₄ + 2·1₋₅; su traza mixta se anula por bloque. No se supone vacío ni masas para el resto.

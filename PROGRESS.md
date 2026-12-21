@@ -37,10 +37,14 @@ la red (N(E₆⁴), como A29) y a la vez 3 familias en los puntos fijos.
 está cargada bajo una fuerza no abeliana, lo que el frente B necesitaba para tener quarks. Y aparece
 justo al combinar los dos primos: pegado en 3 en la red, familias en los puntos fijos.
 
-**Siguiente.** Identificar ese grupo gauge (32 bosones), ver si contiene un SU(3) de color con las
-familias como tripletes y aplicar el candado de trialidad (R5016) a este modelo.
+- **R5031.** La fuerza es, al menos en parte, **tres copias de SU(3) a nivel 3** (el grupo del color, tres
+  veces). Cada copia mueve 3 de los 9 grupos de familias como tripletes: 27 = 3 × 3 × 3. Cada carga siente
+  exactamente una de las tres copias. *Comprobado con el motor exacto.*
 
-**Registro:** R5027–R5030.
+**Siguiente.** Completar el grupo (faltan 8 de sus 32 bosones), ver si una de las tres copias puede ser el
+color del Modelo Estándar y aplicar el candado de trialidad (R5016) a sus antitripletes.
+
+**Registro:** R5027–R5031.
 
 ## 21 de diciembre de 2026 (primera entrada) · Frentes A y B: los cuatro planos y el modelo A29 son las mitades «2» y «3» de un mismo esqueleto
 

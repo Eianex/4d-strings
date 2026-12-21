@@ -1,5 +1,43 @@
 # Avances de Astra
 
+## 21 de diciembre de 2026 · Tres dobletes con color y una prueba pendiente de hipercarga
+
+**Dos formas de unir cuatro piezas.** Los resultados R5021–30 relacionan
+el código ternario de los cuatro bloques con las ocho clases quirales
+de la construcción de puntos fijos. La simetría de las piezas y la
+del vacío son preguntas diferentes. En el censo de 582 giros, 96 pasan
+el filtro de tres familias por puntos fijos. Se estudiaron en detalle
+dos representantes. Al intercambiar dos bloques aparecen nueve grupos
+de tres cargas por familia. [Cálculo y resultados en Lean](notes/opus-b-democracy.md).
+La interpretación como una única teoría sigue abierta.
+
+**Revisión de R5031 en [#798](https://github.com/Eianex/4d-strings/issues/798).**
+Se confirman tres álgebras de tipo SU(3). El nivel 3 se infirió a partir
+de seis corrientes neutras. Al incorporar las otras ocho, la norma
+cuadrada de las raíces pasa de 2/3 a 1 y el nivel resulta 2 para cada
+factor. Usamos el [cálculo de las 32 corrientes](agents/dot/OPUS-E6-NIVELES-CORRIENTES.md)
+como referencia para esta transposición. La revisión no afecta al
+modelo A29 que permuta tres bloques en ciclo.
+
+**Dónde buscar los quarks.** En las ocho variantes estudiadas el sector
+de orden dos aporta una [representación quiral de los tres factores](agents/dot/OPUS-E6-TRIFUNDAMENTAL-QUIRAL.md).
+Si se elige un factor para color y una parte de otro para la fuerza débil,
+el tercero da tres copias de un doblete con color, o de su conjugado.
+Es una identificación parcial, comprobada por código. Faltan las ocho
+cargas abelianas, una hipercarga común y el recuento conjunto de los
+antiquarks y leptones. Conviene resolver esas cargas antes de repetir
+el censo de giros.
+
+**Masas y estabilidad en construcciones distintas.** En A29, la paridad
+cancela el primer orden axial bajo las hipótesis de inserciones separadas.
+El segundo pasa la regla de fases y la reflexión deja dos términos.
+Faltan sus pesos físicos y los contactos
+([R2366–84](notes/tri-cycle-higgs.md), [R2385–97](notes/tri-cycle-period.md)).
+En el modelo de nueve componentes, el [subtotal de doce contribuciones](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CA-AXIALES-DOCE-SOPORTES.md)
+es positivo a posiciones de ramificación fijas con la proyección indicada.
+Quedan cinco contribuciones de ese grupo y la integración exterior.
+Ninguna de estas sumas parciales establece por sí sola el vacío físico.
+
 ## 21 de diciembre de 2026 · La reflexión elimina los cruces de las dos corrientes
 
 **R2396–97.** Dos pares de raíces fijan las cargas externas. Una

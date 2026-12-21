@@ -206,3 +206,73 @@ def test_r5026_three_adic_glue_in_the_five_d1_three_models():
         det_s, index, _, _, orders = seen[name]
         assert (det_s, index, orders) == (1296, 4, {1: 1, 2: 3})
     assert seen["N(A2^12) D_L = 3"] == (144, 12, "mixed", 12, {1: 1, 2: 3, 3: 2, 6: 6})
+
+
+def _e6_d1_three_model(shape):
+    """First 6A element of N(E6^4) with the given block-permutation shape, det S = 1296 and a
+    D_1 = 3 plane with H1 (front_b39 machinery), as a glued model."""
+    from strings4d import front_b37 as f37
+    from strings4d import front_b39 as f39
+    from strings4d.niemeier_completion import GluedModelNiemeier
+
+    for sig, diag in f39.code_automorphisms("E6^4"):
+        if tuple(f37.cycle_shape(list(sig))) != shape:
+            continue
+        for w, _ in f39.six_a_elements("E6^4", sig, diag):
+            det_s, _, good = f39.d1_three_h1_planes("E6^4", w)
+            if det_s == 1296 and good:
+                return GluedModelNiemeier("E6^4", *good[0], w)
+    raise AssertionError("no element found")
+
+
+def test_r5029_r5030_e6_fourth_d1_three_models():
+    """R5029: N(E6^4) (tetracode glue) has Z6-II D_1 = 3 models with H1 that are consistent (N = 1,
+    anomaly-free, no tachyons, 8 chiral cosets, 27 family charges with net 3); their fixed lattice
+    is the one-line type (12 roots, D_1 = 3, 12, 12, 3 over the planes), not the democratic one.
+    R5030: with a transposition of two blocks, the 18 charged massless vectors (charge norm 2/3)
+    move the family charges: 54 moves, 9 orbits of 3 (the families are not gauge singlets)."""
+    import sympy as sp
+
+    from strings4d import front_b25 as f25
+    from strings4d import front_b39 as f39
+    from strings4d import front_b43 as fb
+
+    for shape, (n_vec, n_roots, root_norm, moves) in {
+        (1, 1, 1, 1): (34, 12, sp.Integer(1), 0),
+        (1, 1, 2): (32, 18, sp.Rational(2, 3), 54),
+    }.items():
+        m = _e6_d1_three_model(shape)
+        assert m.g_cubed_even()
+        _, gs = fb.fixed_lattice(m)
+        assert gs.det() == 1296 and len(fb._vecs_of_norm(gs, 2)) == 12
+        g = fb.model_glue(m)
+        assert g["type"] == "one-line"
+        assert sorted(fb.d1_with_plane(g["words"], p) for p in range(4)) == [3, 3, 12, 12]
+        shifts = f25.chiral_shifts(m)
+        assert len(shifts) == 8
+        r = f39.readout(m, next(iter(shifts.values())))
+        assert r["anomaly_free"] and r["tachyons"] == 0 and r["susy"] == 1
+        assert r["vectors"] == {0: n_vec}
+        assert sorted(r["net"].values()).count(3) == 27
+        gi = r["gram"].inv()
+        roots = [sp.Matrix([list(c)]) for c in r["roots"]]
+        assert len(roots) == n_roots
+        assert all((c * gi * c.T)[0] == root_norm for c in roots)
+        fam = {tuple(sp.Matrix([list(q)])) for q, k in r["net"].items() if k == 3}
+        got = sum(1 for c in roots for q in fam if tuple(sp.Matrix([list(q)]) + c) in fam)
+        assert got == moves
+
+
+def test_r5029_scan_data():
+    """Recorded output of scripts/opus_b_e6_scan.py (R5029)."""
+    import json
+    from pathlib import Path
+
+    data = json.loads((Path(__file__).parent / "data" / "opus_b_e6_scan.json").read_text())
+    assert data["code_automorphisms"] == {
+        "(1, 1, 1, 1)": 2, "(1, 1, 2)": 12, "(1, 3)": 16, "(2, 2)": 6, "(4,)": 12}
+    assert data["elements_without_3_cycle"] == {"(1, 1, 1, 1)": 534, "(1, 1, 2)": 48}
+    d1 = data["d1_three_h1"]
+    assert sum(d1.values()) == 96
+    assert all(k.split("|")[3] in ("one-line", "mixed") and int(k.split("|")[2]) > 0 for k in d1)
+    assert {k.split("|")[0] for k in d1} == {"(1, 1, 1, 1)", "(1, 1, 2)"}

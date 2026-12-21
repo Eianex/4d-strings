@@ -15413,3 +15413,47 @@ date = "2026-12-21"
 depends_on = ["R1490", "R2083", "R2085", "R5023", "R5024"]
 assumptions = ["det S = 1296/D_L^2 and D_L in {1, 3} (R1490, paper + code)"]
 evidence = ["lean:FourDStrings.TwoCodes.partial_three_glue", "tests/test_opus_b_two_codes.py::test_r5026_three_adic_glue_in_the_five_d1_three_models", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5027"
+title = "The family shifts of front B are tetracode words (Lean + exhaustive code): the 3-adic part of the four planes K, L1, L2, L3 (= that of A2(2)^4, since S/A2(2)^4 is a 2-group) is F3^4 with value 4/3 per non-zero coordinate; a line class t in F3^3 is level-matched and non-zero (sum t_i^2 = 0, R5014) iff (0, t) is a non-zero isotropic vector (weight 3), iff it lies in a tetracode, and then in exactly two of the eight. So the 8 chiral shift classes (+-1, +-1, +-1) of R2081 are exactly the K-avoiding non-zero words of the eight tetracodes (each tetracode has one +- pair avoiding K): front B carries the 3-adic half of R5024 in the order-3 shift, not in the lattice (consistent with R5026)"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5014", "R5021", "R2081", "R5026"]
+evidence = ["lean:FourDStrings.TwoCodes.shifts_are_tetracode_words", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5028"
+title = "R2080 step 2 -> 3, matrix form (Lean): if G = P diag(d) Q with every d_k even (as for the invariant factors (2,2,2,6,6,6) of R5018), every entry of G is even, so I = I'(2) with I' integral"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "formal"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5018"]
+evidence = ["lean:FourDStrings.FamilyPattern.even_gram_of_even_factors", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5029"
+title = "Z6-II models with D_1 = 3 on N(E6^4) exist, and none is democratic (exact code): over the 32 code automorphisms of N(E6^4) that are not 3-cycles (identity 2, transpositions 12, double transpositions 6, 4-cycles 12) times the W-classes giving the 6A frame shape (582 elements: 534 componentwise, 48 with a transposition; double transpositions and 4-cycles admit no 6A element), 96 elements have rootless A2(2) planes with D_1 = 3 and H1 (identity and transpositions only); their fixed lattices are one-line (det 1296, 12 roots; det 144, 30 roots) or mixed (det 144, 12 roots), never the rootless repetition type. The models checked with the exact engine (identity and transposition, det S = 1296) are N = 1, anomaly-free, tachyon-free, with 8 chiral cosets and 27 family charges of net index 3 (D_1 = 3, 12, 12, 3 over the four planes). Extends R1982 (3-cycles: no D_1 = 3) and front-a-15 (27 E6^4 elements) and supports R5024: with the tetracode in the lattice, three families at the fixed points survive but the four-plane democracy does not"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R1982", "R1541", "R5021", "R5024", "R1802"]
+evidence = ["scripts/opus_b_e6_scan.py", "tests/test_opus_b_two_codes.py::test_r5029_scan_data", "tests/test_opus_b_two_codes.py::test_r5029_r5030_e6_fourth_d1_three_models", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R5030"
+title = "Families that feel a non-abelian force in a D_1 = 3 model (exact engine): in the N(E6^4) Z6-II D_1 = 3 model with a transposition of two E6 blocks (det S = 1296), the 18 charged massless vectors (U(1)^6 charge norm 2/3) move the 27 family charges among themselves (54 moves) into 9 orbits of 3, in each of the 8 chiral cosets; 32 massless vectors in all, 14 neutral. In the N(D4^6) model the family charges are singlets (R1803, R2302) and in the componentwise E6^4 model the 12 charged vectors (norm 1) do not move them. Identification of the non-abelian group (part of its Cartan lies outside U(1)^6) and the SM reading are open"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5029", "R1803"]
+evidence = ["tests/test_opus_b_two_codes.py::test_r5029_r5030_e6_fourth_d1_three_models", "notes/opus-b-democracy.md"]

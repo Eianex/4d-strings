@@ -78,22 +78,30 @@ El rectángulo central, separado en la cobertura,
 aporta más de \(150/\sqrt3>86,60\).
 Por tanto basta certificar que la suma de las otras
 cajas es mayor que **−160720,81**. La malla de
-estas cajas se calcula por separado; esos tres
-subtotales no prueban el signo global.
+estas cajas cierra ese presupuesto firmado.
 
-El [registro parcial](data/opus_b46_su9_ccaa_rational_ledger.jsonl.gz)
-contiene **5380 de 7423** raíces sin duplicar, con
-0 raíces que tienen alguna hoja sin resolver.
-El archivo permite continuar sin recalcular esas
-raíces. No se asigna cota al complemento pendiente.
+El [registro completo](data/opus_b46_su9_ccaa_rational_ledger.jsonl.gz)
+contiene **7423 raíces reevaluadas**, sin hojas sin
+resolver ni áreas duplicadas. Las tres franjas se
+reponderan aparte a partir de sus 288 raíces
+archivadas. El verificador reconstruye la cobertura de
+117 celdas que pueden cortar el dominio fuera del disco.
+El total inferior de las 7423 raíces es −147571,715832880218.
+Después de sumar el disco, las franjas y el centro,
+la media carta da estrictamente **más de 13149,10193413**.
+Por reflexión, \(K_{\rm rat}>26298,20\) en la carta
+reducida completa, antes del plegado y de los
+factores exteriores comunes.
 
 ## Consecuencia en las ramas exteriores del testigo
 
 Una vez ponderada la forma, escribimos
 \(K_{\rm rat}=2I_{\rm rat}/9+J_{{\rm CCAA},\rm rat}/6\)
 en la convención CCAA. El primer término es
-estrictamente positivo por el Gram; la positividad de
-\(K_{\rm rat}\) queda condicionada al saldo restante.
+estrictamente positivo por el Gram y \(K_{\rm rat}>0\)
+por la malla ponderada. Los dos extremos permiten
+la misma prueba convexa cuando \(q/p\) es real en
+\([0,1/6]\) y \(p\ne0\).
 El resultado de
 [los seis ordinarios](OPUS-B46-SU9-ESTRELLA-F19-CCAA-SEIS-ORDINARIOS.md)
 con ramas exteriores fijas da \(p=6q\) y \(r=3u\)
@@ -111,10 +119,11 @@ El peso real de reflexión conserva la realidad de
 antes elimina este término impar exactamente:
 \(\Re(\overline{U_o} Z_{\rm rat})
    =K_{\rm rat}\Re(\overline{U_o}E_{\rm ax})\).
-Si se cierra el presupuesto, esta proyección verificará
-la no anulación de CCAA tras los seis ordinarios y la
-forma, **en el regulador común del defecto lineal**
-para las nueve ramas exteriores del testigo. Para \(c=0\) y las ramas
+La proyección verifica la no anulación de CCAA
+tras los seis ordinarios y la forma, **en el
+regulador común del defecto lineal** para las nueve
+ramas exteriores del testigo. Esto no evalúa los
+demás soportes, la integral exterior de CCAA ni W18. Para \(c=0\) y las ramas
 \(3,7,11,19,29,37,43,47,53\), se tiene
 \(E=192857075745625740890792/254457333517411216821321>0\).
 Esto no evalúa el resto
@@ -123,7 +132,7 @@ ni \(W18\).
 
 ~~~sh
 f=agents/dot/scripts/opus_b46_su9_neutral_g5_four_cauchy_rational_norm.py
-gzip -cd agents/dot/data/opus_b46_su9_ccaa_rational_ledger.jsonl.gz > ccaa-rational.jsonl
-OPENBLAS_NUM_THREADS=1 python "$f" ccaa-rational.jsonl
-OPENBLAS_NUM_THREADS=1 python "$f" ccaa-rational.jsonl --verify
+OPENBLAS_NUM_THREADS=1 python "$f" agents/dot/data/opus_b46_su9_ccaa_rational_ledger.jsonl.gz --verify
+# Reproducir nuevamente todas las cajas en un archivo sin registro previo:
+OPENBLAS_NUM_THREADS=1 python "$f" ccaa-rational.jsonl --workers 9
 ~~~

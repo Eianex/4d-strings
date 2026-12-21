@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-21 11 UTC · B46 SU9, se cierra CCAA ponderada
+
+Se calcularon las 2043 raíces que faltaban. Las 7423
+cajas reevaluadas cubren con tres franjas de archivo y
+la tapa; cero hojas sin resolver. Débito de las cajas
+−147571,715832880218. Tras reponderar por 1/√S,
+piso de media carta 13149,10193413; carta entera
+>26298,20. La proyección Re(conj(Uo)Eax) sigue siendo
+no nula tras los seis ordinarios a nueve ramas fijas.
+No se ha calculado el coeficiente exterior ni W18.
+[Certificado](OPUS-B46-SU9-ESTRELLA-F19-CCAA-NORMA-RACIONAL.md).
+
 ## 2026-12-21 11 UTC · B46 SU9, jet cruzado corregido
 
 Norma racional: u10→u10+κλ_n λ0; K de la diagonal
@@ -11,6 +23,13 @@ X (570,438),(228,10); Y (351,863),(382,644).
 No anulación a forma y exterior fijos, no integral
 de forma móvil ni suma W18.
 [Nota](OPUS-B46-SU9-ESTRELLA-F19-JET-NORMA-RACIONAL.md).
+Seis subcortes 2F+C con pesos exactos (3/2,3/2).
+El cero izquierdo compensa cuando b* queda lejos;
+el acompañante de A queda acotado por V_C uniforme.
+Cauchy: resta en C dominante, polo integrable en
+radios comparables. Corte diámetro/discos del jet
+escalar coincide con O((1+log R)/R) tras la forma.
+[Comparación](OPUS-B46-SU9-ESTRELLA-F19-JET-CORTE-CONJUNTO.md).
 
 ## 2026-12-21 11 UTC · B46 SU9, nueve órbitas de residuo
 

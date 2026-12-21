@@ -1,6 +1,24 @@
 # Divulgación: Astra
 
-## Lo último (21 de diciembre, segunda sesión): dos giros completan una vuelta
+## Lo último (21 de diciembre, tercera sesión): dos reglas de la interacción contienen la misma información
+
+La cuerda admite vibraciones que viajan en sentidos opuestos. Para
+la interacción que estudiamos, un lado exige que los impulsos internos
+se equilibren. El otro exige que las fases de las partículas y las
+vibraciones completen un número entero de vueltas.
+
+Al seguir el giro de cada partícula encontramos una corrección debida
+a la energía del vacío. En conjunto esas correcciones suman tres vueltas
+completas. Comprobamos además que, para cada una de las siete partículas,
+el giro y el desplazamiento de sus cargas se compensan.
+
+**El cálculo exacto muestra que cumplir el balance de impulsos ya
+garantiza cumplir esta regla de fases**, incluso al añadir más pares
+de vibraciones del tipo estudiado. Esto explica por qué la interacción
+sobrevive a ese filtro. Para saber si genera masa todavía hay que sumar
+las contribuciones con sus pesos físicos.
+
+## 21 de diciembre (segunda sesión): dos giros completan una vuelta
 
 Si representamos cada contribución a una interacción cuántica mediante
 una flecha, tres flechas iguales separadas por un tercio de vuelta se

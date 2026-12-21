@@ -575,3 +575,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - High e53a056, B 97e2447 y dev ed1d7d3 sin cambios. Dev integrado. #606 sin novedades. Dot abfeef5, 62d4cac, 78703a6, 8ce562f y 2c8fe70 cierra el signo par de CCAA, con 17 máscaras líderes entre 4096. Queda el empalme entre ternas distintas. No determina los signos de nuestros operadores.
 - R2390–92. Giro activo del término bilineal un tercio, carácter local dos tercios. Compensación en el marco elegido. 51/60 da una quinta fase independiente. Dos pruebas dirigidas, Ruff y registro correctos.
 - Next: deducir el signo de la fase local por la rotación de coordenada en cada ramificación. Comparar el peso de la carga fija antes y después del desplazamiento y el vacío torcido. Identificar la contribución de la séptima pata y del compensador al girar todas las hojas, sin elegir el signo por el resultado deseado.
+
+## 21 dic — tercera sesión, espín local (#130, #605, #786–788)
+
+- High e53a056, B 97e2447 y dev ed1d7d3 sin cambios. Dev integrado. #606 sin novedades. Dot 5bad5d5, 4e71250, 41bd636, e42248f, 627ab07 y 906e75d obtiene CCAA no nulo a exteriores fijos, reduce W18 a residuo simple y normaliza con regulador común. No extrapolar a nuestros ciclos.
+- R2393–95. El emparejamiento local y el coeficiente dual difieren por el vacío en cada pata, pero coinciden en total. Proyección fila a fila exacta y condición izquierda redundante para inserciones separadas. test_cycle_lifts, Ruff y registro limpios.
+- Next: calcular el estabilizador de las cargas externas de las seis patas en las reflexiones simultáneas de las tres hojas. Buscar qué direcciones de corriente sobreviven a la media del tensor cuadrático y si fuerzan un cero adicional a períodos fijos. No confundir simetría de las cargas con invariancia de los cociclos.

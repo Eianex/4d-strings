@@ -16542,3 +16542,39 @@ depends_on = ["R2386", "R2391"]
 claim_issue = 784
 assumptions = ["Reduced ordered pure transports, no assumption of uniform physical weights"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2393"
+title = "Local vacuum offsets cancel globally and the dual spin agrees with the oriented axial pairing"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2391", "R2334", "R2385"]
+claim_issue = 786
+assumptions = ["Positive spin convention, order-three sheet rotation, sign-free fixed lift"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2394"
+title = "Shifted lattice and fermion phases cancel the pure state spin on each of the seven axial legs"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2393", "R2318"]
+claim_issue = 787
+assumptions = ["Symmetric shift polarization and conjugate right trace convention"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2395"
+title = "Left sheet neutrality follows from the second-plane imbalance at every separated axial order"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2393", "R2374", "R2367"]
+claim_issue = 788
+assumptions = ["Separated axial currents only, no claim of nonvanishing"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]

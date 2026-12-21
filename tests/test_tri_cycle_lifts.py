@@ -165,7 +165,9 @@ def test_cycle_lifts():
     assert (kernel*signs-kernel*g*diffs.T) % 2 == sp.zeros(12, 3)
     assert all(any(v % 2 for v in row) for row in diffs.tolist())
     check_integral_gluing(kernel, g, f, roots, signs, diffs)
-    check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights, g)
+    toral = h-shift[:, 10:]*right.T*g.inv()/6
+    assert toral*f == shift and toral*rot == toral
+    check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights, g, toral)
     neutral, = lifts(49)
     assert (neutral*fourth)[0] % 3 == 0
     triples = list(zip(*(lifts(j) for j in (101, 61, 105)), strict=True))
@@ -1134,7 +1136,7 @@ def test_mixed_colour_ladders():
             assert sorted(neighbours(i)) == sorted(base[j] for j in triple if i != j)
 
 
-def check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights, g):
+def check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights, g, toral):
     """R2385–86. Ordered cuts, with row 80 in the fixed subspace."""
     identity = sp.eye(28)
     average = (identity+rot+rot**2)/3
@@ -1217,6 +1219,7 @@ def check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights, g):
         assert origin % 3 == sp.zeros(28, 1)
         assert exponents == ([0, 1, 1, 1, 1, 1] if label == 0 else [2, 0, 0, 2, 2, 2])
         assert sum(exponents) % 3 == 2
+        check_axial_spin(rows+[fixed], average, toral, g, exponents)
         phases = deck*residue*character[6:, :] % 3
         assert phases == sp.Matrix([0, 0, 1, 1, 2, 2])
         assert sum(phases) % 3 == 0
@@ -1279,3 +1282,58 @@ def test_axial_cover_cochains():
     d, _, _ = smith_normal_decomp(basis, domain=sp.ZZ)
     assert all(abs(t) == 1 for t in d.diagonal())
     assert basis.rank() == 18-boundary.rank()
+
+
+def check_axial_spin(rows, average, shift, gram, pairing):
+    """R2393–95. Twisted-state spin versus the conjugate coefficient action."""
+    from strings4d.front_a3 import Z6II_V
+    from strings4d.tri_cycle_block import ALPHA
+
+    v = sp.Matrix(Z6II_V[1:])
+    shift_sq = (shift*gram*shift.T)[0]
+    assert shift_sq == sp.Rational(1, 18)
+    length = shift_sq-v.dot(v)
+    assert length == -sp.Rational(1, 3)
+    vacuum = 6*sp.Rational(1, 3)*sp.Rational(2, 3)/2
+    base = load("boost")
+    spins, translation = [], []
+    for y, index in zip(rows, (51, 60, 105, 94, 90, 90, 80), strict=True):
+        k, _, r, *_ = base[index]
+        p = y*average
+        q = p+k*shift
+        bare = (p*gram*p.T)[0]/2
+        shifted = (q*gram*q.T)[0]/2
+        assert shifted == {2: sp.Rational(1, 9), 4: sp.Rational(1, 9),
+                           5: sp.Rational(1, 36), 3: sp.Rational(3, 4)}[k]
+        assert shifted-bare == k*(p*gram*shift.T)[0]+k**2*shift_sq/2
+        if k % 3:
+            inverse = k % 3
+            spin = (inverse*(bare+vacuum)) % 1
+            assert (k*spin-bare-vacuum).is_Integer
+        else:
+            assert p == y and bare == 2
+            spin = sp.S.Zero  # sign-free sheet lift on the fixed row
+        # Right theta has -b*v before conjugation. Its label is already shifted.
+        right = sp.Matrix(r)/6
+        assert all(t.is_Integer for t in right+k*v-sp.ones(3, 1)/2)
+        phase = (q*gram*shift.T)[0]+right.dot(v)-k*length/2
+        assert (phase+spin).is_Integer
+        spins.append(spin)
+        translation.append(phase)
+    offsets = [(-3*t-e) % 3 for t, e in zip(spins, pairing+[0], strict=True)]
+    assert offsets == [2, 2, 2, 1, 1, 1, 0]
+    assert sum(spins) % 1 == sp.Rational(1, 3)
+    assert sum(translation) % 1 == sp.Rational(2, 3)
+    # The first-plane picture roots cancel the remaining right charge.
+    first_shift = sp.Matrix([0, 1, 2, 3])/6
+    roots = sp.Matrix([[0, 0, 1, -1], [0, 1, -1, 0]])
+    assert roots*first_shift == sp.ones(2, 1)/(-6)
+    assert (sp.ones(1, 2)*roots).T == sp.Matrix([0, 1, 0, -1])
+    second_shift = sp.Matrix([1, 0, -1])/3
+    assert (sp.Matrix(ALPHA)*second_shift) % 1 == sp.ones(3, 1)/3
+    assert (24*shift).applyfunc(lambda x: x % 1) == sp.zeros(1, 28)
+    # A full set of residues suffices for arbitrary nonnegative orders.
+    for positive in range(3):
+        for negative in range(3):
+            neutral = (sum(spins)+sp.Rational(positive-negative, 3)).is_Integer
+            assert neutral == ((2+negative-positive) % 3 == 0)

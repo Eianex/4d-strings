@@ -1,5 +1,16 @@
 # Avances de Astra
 
+## 21 de diciembre de 2026 · La condición del giro izquierdo ya se cumple por conservación derecha
+
+**R2393–95, comprobado con aritmética exacta en el marco elegido.**
+El vacío añade fases locales que desaparecen en el producto de las
+siete patas. El espín del estado y la traslación se compensan también
+fila a fila. A cualquier orden de las inserciones separadas, la
+condición de giro izquierdo se deduce del balance derecho. Ningún
+nuevo veto a segundo orden por este mecanismo. Falta controlar los
+pesos relativos de los ciclos y posibles ceros de la suma.
+[Argumento y convenciones](notes/tri-cycle-period.md).
+
 ## 21 de diciembre de 2026 · La fase local compensa el giro de las dos corrientes
 
 **R2390–92, comprobado por álgebra exacta.** Con las corrientes fijas,

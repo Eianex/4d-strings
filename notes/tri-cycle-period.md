@@ -1640,3 +1640,77 @@ combinaciones se reparte en tres valores igualmente frecuentes del
 emparejamiento, con 3⁴ = 81 residuos por valor dentro de una órbita.
 La igualdad de recuentos en estos recorridos no implica igualdad de
 pesos a períodos fijos, como muestra R2387.
+
+## R2393 · Del giro de coordenada a la fase de estado
+
+**Cálculo exacto con hipótesis de rotación local.** Usamos el marco
+ampliado de R2318 y el levantamiento de R2334. Medimos fases en vueltas.
+Para una fila entera y llamamos P a su promedio en tres hojas y b a
+P²/2, con la métrica izquierda menos derecha. El giro puro R actúa
+solo en la izquierda. Los seis pares de direcciones móviles aportan al
+vacío 6 × (1/3) × (2/3) / 2 = 2/3. Para el sector k, de resto a no nulo
+módulo tres, una vuelta positiva de la coordenada base actúa por Rᵃ.
+En la coordenada cúbica local el giro R da a inverso tercios de vuelta.
+Como a es su propio inverso módulo tres, el carácter de estado s que
+satisface k s = b + 2/3 módulo uno y 3s entero es
+
+    s = a (b + 2/3) módulo uno.
+
+Es la convención de espín conforme positivo a la izquierda. Estamos
+separando el giro puro de la traslación. La fila 80 tiene k=3, promedio
+entero de peso b=2 y carácter cero en el levantamiento fijo elegido.
+También son fijos el compensador entero promediado de R2385 y el
+desplazamiento total de 24 unidades. No asignamos a esos objetos una
+nueva fase de vacío.
+
+La fila completa tiene norma par. Así, la fórmula de R2391 para la
+parte móvil implica c = −3ab módulo tres. Para el coeficiente dual
+de estado el exponente es −3s = c − 2a módulo tres. Los desfases son
+(2,2,2,1,1,1,0) en las siete patas. Suman nueve tercios, invisibles
+en conjunto. Las fases de estado suman un tercio para cada etiqueta.
+El coeficiente dual suma dos tercios, tal como pedía R2390.
+
+## R2394 · Comprobación con las cargas desplazadas
+
+**Aritmética exacta en la convención de la traza.** Llamamos h al
+desplazamiento toral completo, v al giro de fermiones (1,2,−3)/6 y
+r a la etiqueta derecha exportada en sextos. h² vale 1/18 y v² vale
+7/18. El momento desplazado Q = P + k h tiene peso firmado Q²/2
+igual a 1/9 en sectores 2 y 4, 1/36 en 5 y 3/4 en 3. No se puede
+sustituir b por ese peso conservando sin cambios el resto del cálculo.
+
+En la traza de [front_a3](../src/strings4d/front_a3.py) la característica
+temporal de los fermiones lleva menos v antes de conjugar. Por eso
+la fase de inserción tiene más r·v. Cada r + k v es semientero en
+las tres entradas. Al escribir el cambio de espín cuadrático en
+función de las cargas finales, la fase por unidad de desplazamiento es
+
+    t = Q·h + r·v − k(h²−v²)/2.
+
+En efecto, la diferencia entre el espín final (Q²−r²)/2 y el inicial
+(P²−(r+kv)²)/2 es k t. La polarización simétrica fija aquí la elección
+de t, sin dividir una congruencia por k. Se verifica s+t entero en
+cada fila y en las tres etiquetas, incluida 80. La suma de t da dos
+tercios módulo uno. Es una comprobación de la descomposición del
+proyector con las cargas exportadas. No se multiplica de nuevo por
+esta fase en R2391. No determina por sí sola el levantamiento de
+todos los operadores de interacción.
+
+## R2395 · La condición izquierda ya está en la derecha
+
+**Simbólico para las inserciones separadas de R2367.** Las dos raíces
+del primer plano suman (0,1,0,−1), que cancela el resto derecho de
+R2385. No llevan carácter del giro puro de hojas. En el segundo plano
+cada raíz positiva tiene producto un tercio módulo uno con el
+desplazamiento (1,0,−1)/3. Por el signo derecho aporta menos un tercio.
+La corriente izquierda de R2374 aporta más un tercio, y la conjugada
+invierte ambos signos.
+
+Con p inserciones positivas y m negativas, la neutralidad izquierda de
+los estados pide que 1+p−m sea múltiplo de tres. La conservación derecha
+de R2367 exige que 2+m−p sea múltiplo de tres. Las dos expresiones suman
+tres. Por tanto el giro izquierdo no añade ninguna exclusión en esta
+familia de términos, a cualquier orden. En particular p=2, m=0 pasa.
+La condición completa de momento derecho es más fuerte. Siguen siendo
+posibles cancelaciones como la de paridad de R2367, términos de
+contacto y ceros de la suma sobre ciclos.

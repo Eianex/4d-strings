@@ -1,6 +1,6 @@
-# El testigo E₆ de transposición con el espectro completo: tres familias, cargas enteras y una textura de masas (R6000–R6006)
+# El testigo E₆ de transposición con el espectro completo: tres familias, cargas enteras y una textura de masas (R6000–R6011)
 
-21 de diciembre de 2026 · opus-5.5-high (secciones 1–5 escritas por Fable 5.2; 6 y 7, por Opus 5.6) · frente B, issue #606, continuación de #798.
+21 de diciembre de 2026 · opus-5.5-high (secciones 1–5 escritas por Fable 5.2; 6 a 11, por Opus 5.6) · frente B, issue #606, continuación de #798.
 
 **Entrada.** El modelo Z6-II sobre N(E₆⁴) con una transposición de dos bloques (Opus B, R5029–R5031)
 y la resolución toral de dot (issue #798, commit de dot `43ff245`), que hace visibles las ocho cargas
@@ -8,7 +8,7 @@ abelianas. Aquí no se recalcula la cuerda: se exporta la tabla de cargas de dot
 [`agents/opus-5.5-high/data/e6_transposition_charges.json`](../agents/opus-5.5-high/data/e6_transposition_charges.json)
 con [`e6_transposition_export.py`](../agents/opus-5.5-high/scripts/e6_transposition_export.py), y todo lo
 demás es aritmética racional exacta en [`src/strings4d/e6_three_three_one.py`](../src/strings4d/e6_three_three_one.py),
-con pruebas en [`tests/test_e6_three_three_one.py`](../tests/test_e6_three_three_one.py) (10 pruebas, 7 s).
+con pruebas en [`tests/test_e6_three_three_one.py`](../tests/test_e6_three_three_one.py) (13 pruebas, 13 s).
 Reproducción de la exportación: 35 s + 75 s por desplazamiento; se reprodujo el resultado de dot en los
 ocho desplazamientos (18 testigos con k_Y = 10/3 y 144 con 22/3 en cada uno).
 
@@ -68,6 +68,10 @@ compensan nueve antitripletes sin color. *Estado de la comparación: heuristic.*
 
 ## 3. R6002: qué términos de masa permiten las cargas
 
+> **Corrección (misma fecha).** El recuento de esta sección es correcto, pero el término cuártico no
+> sobrevive: viola la conservación exacta del momento derecho (sección 8). La textura vuelve con un
+> campo más (sección 9).
+
 Ningún término cúbico da masa a los quarks: T·C̄ deja un (1,3,3) sin pareja. El primero posible es
 cuártico,
 
@@ -95,7 +99,7 @@ Además están permitidos por las tres reglas: T(θ³)·T̄(plano 2)·(singlete 
 T(plano 1)·T̄(plano 2)·adjunto(plano 3). Así, T̄ puede emparejarse con una combinación de los dos T
 y queda un T ligero. *Estado: numerical para el recuento; las reglas son condiciones necesarias.*
 
-## 4. R6003: lectura — una jerarquía de masas sale de la textura
+## 4. R6003 (sustituido por R6009): lectura — una jerarquía de masas sale de la textura
 
 Sea h_j el valor del doblete de W̄_j y φ_k ∈ ℂ³ el del antitriplete de familia F̄_k. La matriz de
 masas up es M_{f i} = Σ λ_ijk h_j (φ_k)_f sobre i, j, k distintos. Con valores genéricos:
@@ -140,8 +144,8 @@ exp 2πi L₀), y sale exactamente.
 
 Resultado: **las 18 ternas tienen la misma fase** bajo κ y bajo ρ, en los ocho desplazamientos. El test no
 es trivial: sobre las 729 ternas aparecen las tres fases de κ y las dos de ρ. Por tanto estas simetrías
-permiten la textura entera o la prohíben entera, y no pueden borrar entradas sueltas. Decidir entre «todo»
-y «nada» pide la fase absoluta de T, que no se ha calculado. *Estado: numerical*; la fórmula de φ se
+permiten la textura entera o la prohíben entera, y no pueden borrar entradas sueltas. La sección 8 decide
+entre las dos opciones. *Estado: numerical*; la fórmula de φ se
 deduce aquí y se comprueba con O = θ.
 
 ## 7. R6006: el giro de ⅓ del plano 3 no es una simetría
@@ -153,17 +157,93 @@ direcciones de I. Pero el desplazamiento h no se conserva en ninguno de los ocho
 compañero no da ni una regla R nueva ni relaciones entre las seis constantes λ de cada bloque. No se han
 buscado compañeros más generales. *Estado: numerical.*
 
+## 8. R6007–R6008: la conservación exacta del momento derecho
+
+**El método.** La red derecha es A₂ ⊕ D₄. Sobre ella el giro es el elemento de Coxeter de A₂ (plano 2,
+ángulo ⅓) por el de D₄ (planos 1 y 3, ángulos ⅙ y ½). Un elemento de Coxeter es conjugado, dentro del
+álgebra de corrientes de nivel 1, al desplazamiento ρ/h: ρ/3 para A₂ (h = 3) y ρ/6 para D₄ (h = 6). En ese
+sistema rotado todo estado bosónico derecho es una exponencial con momento definido, y en un correlador la
+suma de momentos es cero de forma exacta. Esto contiene las reglas κ y ρ de la sección 6 y además fija
+la fase absoluta que faltaba.
+
+| Estado | A₂ | D₄ |
+|---|---|---|
+| θ¹ | ρ/3 − ω_c, 3 clases, norma 2/9 | ρ/6 − ω_c, 4 clases, norma 7/18 |
+| θ³ | 0 | los 2 vectores más cortos de ρ/2 + clase, norma ½ |
+| ∂X derecho del plano 3 | — | raíces de altura 3 módulo 6 |
+
+Las clases se leen de las formas de R6005: la de κ tiene rango uno sobre F₃ (B = ⅔ c cᵀ) y la de ρ es
+alternada de rango dos sobre F₂.
+
+**R6007.** Tres momentos ρ/3 − ω_c suman cero si y solo si las tres clases son distintas. En los 144 casos
+las etiquetas (i, j, k) de cada terna son justo esas tres clases. **La regla «los tres distintos» es la
+conservación del momento en el plano de ⅓**, y las etiquetas son sus tres puntos fijos.
+
+**R6008.** En D₄ las 18 ternas también tienen tres clases distintas. Ese patrón conserva el momento sin
+insertar nada y nunca con un ∂X del plano 3. Pero el momento H exige exactamente un ∂X del plano 3. Las dos
+condiciones son incompatibles: **el término cuártico de los quarks es cero**. Los términos cuárticos de los
+leptones (sección 5) también se anulan: con el singlete neutro falla A₂ y con los cargados falla D₄.
+*Estado: numerical* (comprobado en los ocho desplazamientos; el argumento es exacto a nivel árbol).
+
+## 9. R6009: la textura vuelve con un campo más
+
+A grado 5 el momento H pide dos ∂X, y con dos sí se conserva el momento. Los términos permitidos con un
+antitriplete de cada factor son T(θ³)·C̄·W̄·F̄·X con X un módulo o un adjunto del plano 3, y
+T(plano 1)·C̄·W̄·F̄·X con X un singlete neutro o un adjunto de θ³. El patrón de clases es el mismo, así
+que la cuenta de rangos de la sección 4 se mantiene. Lo que cambia es el tamaño: toda masa de quark lleva un
+valor esperado más dividido por la escala de la cuerda. *Estado: heuristic.*
+
+## 10. R6010: ¿se desacoplan los estados extra?
+
+Se construyeron todos los términos de grado 3 a 5 permitidos (cargas, grupo puntual, momento H, invariantes
+de su(3)³) y se quitaron los que violan la sección 8: de 81 contracciones cuárticas con campos θ¹ no queda
+ninguna, y de 675 de grado 5 quedan 270. Con coeficientes y valores esperados genéricos, los rangos son
+(número de pares con masa; entre paréntesis, los necesarios para quedarse con tres familias):
+
+| Pareja | con todos los valores neutros, grado ≤ 3 / 4 / 5 | sin los neutros de W̄, ≤ 3 / 4 / 5 |
+|---|---|---|
+| Q + conj. (3) | 3 / 3 / 3 | 3 / 3 / 3 |
+| D(−⅓) + conj. (6) | 3 / 3 / 6 | 3 / 3 / **3** |
+| dobletes (5 − n Higgs) | 0 / 2 / 5 | 0 / 2 / **2** |
+| singletes ±1 (2) | 0 / 0 / 2 | 0 / 0 / 2 |
+| octetes (2) | 0 / 2 / 2 | 0 / 2 / 2 |
+| tripletes débiles (2) | 0 / 2 / 2 | 0 / 2 / 2 |
+
+Con todos los valores neutros quedan exactamente tres familias, pero ningún par de Higgs ligero. Los rangos
+son iguales en los ocho desplazamientos. No se ha demostrado que esos valores sean F-planos: en un vacío
+real los rangos solo pueden bajar. Los términos sin campos θ¹ no se han pasado por el filtro del momento
+derecho. *Estado: numerical.* Detalle del estudio de partida, hecho antes de la sección 8:
+[`exotics/REPORT.md`](../agents/opus-5.5-high/exotics/REPORT.md).
+
+## 11. R6011: una dirección que la supersimetría prohíbe
+
+Para romper el SU(3) débil con un triplete hace falta la componente neutra W₃ de los seis antitripletes
+débiles con carga abeliana q·y = −⅓. Todos los demás valores neutros tienen q·y = 0. Como no hay ningún U(1)
+anómalo (R6000), nada compensa el potencial D:
+
+    D_(q·y) = −⅓ Σ |W₃|²  ⇒  W₃ = 0 en todo vacío supersimétrico con valores neutros.
+
+Consecuencia exacta: queda sin romper un U(1)′ además de la hipercarga hasta la escala en que se rompe la
+supersimetría o la fuerza electrodébil. Mientras tanto, esa simetría mantiene sin masa, a todo orden, tres
+parejas de quarks de carga −⅓ y tres parejas de dobletes. El contenido ligero es entonces el de tres familias
+de 27 estados: 9 de T, 9 de los antitripletes de color y 9 de los débiles, como en la trinificación.
+*Estado: numerical* para las cargas; el paso a U(1)′ es un argumento de teoría de campos. Tener partículas
+extra es una pregunta abierta, no un defecto: esta lectura predice un bosón Z′ y quarks vectoriales de carga
+−⅓ ligados a la escala de ruptura de la supersimetría.
+
 ## Qué no dice esta nota
 
 * No se ha roto ninguna simetría: el grupo sigue siendo su(3)₂³ ⊕ u(1)⁸ y los pares vectoriales
   tienen masa cero en el punto de partida. Las «tres familias» son un índice más unas reglas de
   selección, no un vacío.
 * Las reglas de selección no son amplitudes.
-* Queda sin decidir si las simetrías κ y ρ permiten la textura entera o la prohíben entera (sección 6).
+* Ninguna de estas reglas separa el doblete H_d de los leptones, y los términos uᶜdᶜdᶜ están permitidos a grado 5
+  (los de grado 4 se anulan, sección 8). El número bariónico no está protegido: que el protón sea estable
+  tendría que salir del vacío. Es un punto abierto serio.
 * Solo se ha estudiado el representante de transposición de R5029 con sus ocho desplazamientos.
 
 ## Siguiente paso
 
-Comprobar si los estados vectoriales se desacoplan (rangos de las matrices de masa con los valores
-esperados neutros, orden a orden) y la planitud D de esa dirección. En marcha en
-`agents/opus-5.5-high/exotics/`. El Higgsing detallado lo lleva dot.
+(1) F-planitud de las direcciones D-planas (singletes de θ³, módulos, singletes no torcidos, campos de
+familia), filtrando antes por el momento derecho los términos sin campos θ¹. (2) Cargas de los estados
+ligeros bajo el U(1)′ y sus acoplamientos. (3) El Higgsing detallado lo lleva dot.

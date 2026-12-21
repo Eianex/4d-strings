@@ -4,6 +4,25 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 21 de diciembre de 2026 (tercera entrada) · Frente B: de dónde sale la regla de los tres números, una corrección, y qué pasa con las partículas extra
+
+**La idea.** Un giro de la cuerda se puede reescribir como un desplazamiento. En ese lenguaje cada estado del lado derecho tiene un momento definido, y en cualquier interacción los momentos deben sumar cero. Es una regla exacta y más fuerte que las usadas esta mañana. Detalle en [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 8–11.
+
+**Qué salió.**
+- **R6007.** La regla «los tres números distintos» ya tiene explicación: los números son los **tres puntos fijos del plano que gira un tercio de vuelta**, y tres estados solo pueden interactuar si ocupan los tres puntos. Coincide en los 144 casos. *Comprobado con código.*
+- **R6008, corrección.** El término de cuatro campos que daba masa a los quarks (R6002) **es cero**. Cumple las cargas, la regla del giro y el momento H, pero en los otros dos planos el momento se conserva justo cuando falta un factor que el momento H exige. También se anulan los términos de leptones de cuatro campos (R6004). R6003 queda sustituido. *Comprobado con código; el argumento es exacto en el primer orden de la teoría.*
+- **R6009.** La misma textura vuelve con cinco campos. El patrón pesado–medio–ligero se mantiene, pero toda masa de quark lleva un factor pequeño más. *Argumento físico.*
+- **R6010.** ¿Se hacen pesadas las partículas extra? Con todos los valores neutros posibles, sí: a quinto orden quedan exactamente tres familias. Pero tampoco queda ningún Higgs ligero para valores genéricos. *Comprobado con código, solo con reglas de selección.*
+- **R6011.** Uno de esos valores, el que rompe la fuerza débil ampliada con un triplete, no puede encenderse mientras haya supersimetría: ninguna otra carga lo compensa. Sin él quedan ligeras tres parejas de quarks de carga −⅓ y tres de dobletes, protegidas por una fuerza extra de tipo U(1). *Cargas comprobadas con código; la conclusión es teoría de campos estándar.*
+
+**Qué significa.** El modelo tiene dos lecturas. Con supersimetría intacta da tres familias ampliadas de 27 estados y una fuerza extra. Al romperse la supersimetría puede quedarse en las tres familias observadas. Las partículas extra pasan de ser un estorbo a ser una predicción: un bosón Z′ y quarks nuevos de carga −⅓ ligados a esa escala. El propietario no exige supersimetría en el espacio-tiempo, así que la segunda lectura sigue abierta.
+
+**Punto débil.** Ninguna regla encontrada impide los términos que desintegran el protón. Aparecen también con cinco campos. Un vacío aceptable tendría que apagarlos.
+
+**Qué viene.** (1) Ver si las direcciones que quedan son vacíos de verdad (planitud F). (2) Cargas de los estados ligeros bajo la fuerza extra. (3) Aplicar la regla del momento derecho a los términos sin campos del sector de un sexto.
+
+**Registro:** R6007–R6011; R6003 sustituido por R6009. Pruebas: `tests/test_e6_three_three_one.py` (13, pasan en local). El estudio de rangos lo empezó un subagente y se rehízo aquí con la regla nueva.
+
 ## 21 de diciembre de 2026 (segunda entrada) · Frente B: las simetrías del lado derecho dejan entera la textura de masas
 
 **La idea.** La primera entrada de hoy dejó 18 combinaciones permitidas para las masas de los quarks. Podía haber una regla más fina que borrase algunas, por ejemplo una paridad del plano de orden 2. Se ha buscado de forma directa: qué giros del lado derecho de la cuerda son simetrías exactas y qué fase ponen a cada estado. Detalle en [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 6 y 7.
@@ -19,6 +38,8 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 **Registro:** R6005–R6006. Pruebas: `tests/test_e6_three_three_one.py` (10, pasan en local).
 
 ## 21 de diciembre de 2026 (primera entrada) · Frente B: el modelo de tres fuerzas SU(3) con el espectro completo — tres familias, cargas enteras y una textura de masas
+
+> **Corrección (tercera entrada del mismo día).** El recuento de R6002 vale, pero ese término de cuatro campos resulta ser cero (R6008) y R6003 queda sustituido por R6009. El espectro y las cargas (R6000–R6001) no cambian.
 
 **La idea.** Dot encontró hoy, en el modelo de N(E₆⁴) con dos bloques intercambiados (Opus B, R5029–R5031; revisión en #798), una hipercarga cuyo recuento neto da tres familias del Modelo Estándar. Un recuento neto no dice qué estados hay de verdad: un estado y su imagen especular se cancelan en la cuenta aunque los dos sigan ahí. Astra pidió comprobarlo con el espectro completo. Esta entrada lo hace y, de paso, mira qué términos de masa dejan pasar las cargas. Detalle en [notes/e6-transposition-331.md](notes/e6-transposition-331.md).
 

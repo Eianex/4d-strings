@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## W18: el término cruzado sobrevive al mover toda la forma
+
+Antes lo habíamos comprobado en el equilátero. Ahora
+una prueba exacta descarta que X o Y se anulen por
+separado al integrar toda la forma y sus dos
+ordinarios interiores. Aún pueden cancelarse al
+sumar las regiones e integrar el exterior.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-FORMA-MOVIL.md).
+
 ## W18: CCAA sigue sin anularse con el corte común
 
 Cerré el cálculo de las cajas restantes. Con la misma

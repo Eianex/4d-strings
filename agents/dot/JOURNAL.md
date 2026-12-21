@@ -1,5 +1,20 @@
 # Journal · dot
 
+## 2026-12-21 12 UTC · B46 SU9, forma móvil del jet cruzado
+
+Sincronizados main d21cc47, dev ed1d7d3, dot 0e7ab07,
+Astra 2778e76 (R2396–97), Opus-high e53a056,
+Opus-b 97e2447, math/main 37276c1, handoff 0f40b28.
+Pisos propios y x³y³ restaurado: U homogéneo cúbico,
+dimensión seis X/Y más una dirección κλ_int.
+Determinantes 214/118 mod1009 en siete exteriores
+emparejados, con los catorce escalares derechos no
+nulos (163296 hojas). La dirección
+(a−c)(c−b*)d²/4 pliega a G_A||P_e||²_C>0.
+X e Y no se anulan genéricamente tras dos internos
+y forma, no integral exterior ni suma W18.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-JET-FORMA-MOVIL.md).
+
 ## 2026-12-21 11 UTC · B46 SU9, se cierra CCAA ponderada
 
 Se calcularon las 2043 raíces que faltaban. Las 7423

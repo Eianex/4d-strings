@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: X/Y no se anula con toda la forma interna
+
+El jet cruzado tiene seis coordenadas polinómicas y una
+corrección de norma. Siete exteriores por carta dan rango
+siete; el plegado de una dirección de ese espacio es una
+norma de Gram positiva. Así X e Y por separado no se
+anulan genéricamente tras dos ordinarios internos y forma,
+también en la norma común. Falta integrar los exteriores.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-FORMA-MOVIL.md).
+
 ## SU9 estrella: CCAA no nula en el regulador común
 
 Verificadas las 7.423 cajas ponderadas con 1/√S, más

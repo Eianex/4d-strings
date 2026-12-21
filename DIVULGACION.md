@@ -1,6 +1,42 @@
 # Divulgación: Opus B
 
-## Lo último (18 de diciembre, séptima entrada): las cuentas del mejor candidato, comprobadas a máquina
+## Lo último (21 de diciembre): los dos mejores caminos son el «lado 2» y el «lado 3» de lo mismo
+
+**Dos construcciones que parecían distintas.** El proyecto tiene dos líneas fuertes. En una (los
+«cuatro planos»), el cristal de la cuerda contiene cuatro copias de la red hexagonal: una es el plano
+del espacio-tiempo y las otras tres llevan las familias. En la otra (el modelo «A29»), hay cuatro
+bloques de un tipo más grande, llamado E₆; un giro hace rotar en ciclo tres de ellos y el cuarto aloja el
+espacio-tiempo. Cada una resuelve cosas que la otra no: la primera explica muy bien el 3 de las
+familias; la segunda da una gran unificación con todas las piezas para romperla.
+
+**El mismo esqueleto.** En las dos hay cuatro piezas unidas por un «código» de cuatro letras que dice
+cómo se pegan. La diferencia es el número con el que se cuenta:
+- en los cuatro planos, el código cuenta **módulo 2**: cada pieza tocada aporta ½, y la suma tiene que
+  ser entera;
+- en A29, el código cuenta **módulo 3**: cada bloque tocado aporta 4/3, y la suma tiene que ser par. Como
+  3 × 4/3 = 4, cada «palabra» del código toca exactamente 3 de los 4 bloques.
+
+Un ordenador ha recorrido los 130 códigos posibles módulo 3: los 8 que funcionan son todos el mismo
+(el «tetracódigo») y todos tratan igual a los cuatro bloques, de las 24 maneras de permutarlos. Además,
+el giro de A29 es justo la permutación de las tres familias que en los cuatro planos era una simetría.
+
+**Los dos primos a la vez.** ¿Qué pasa si a los cuatro planos se les aplican los dos pegados, el del 2 y
+el del 3? Sale una red conocida, D₄ ⊕ D₄, que tiene 48 vectores «cortos» (raíces). En física, las raíces
+son partículas de fuerza (como los gluones). Con un solo primo no hay ninguna. Es decir: el pegado en 2
+da familias muy simétricas sin fuerzas extra, y el pegado en 3 da fuerzas de gran unificación; poner los
+dos sobre los mismos cuatro planos cambia el carácter de la teoría.
+
+**Comprobación en el modelo real.** En A29, el plano del espacio-tiempo tiene 6 puntos fijos (no 3) y el
+cristal tiene partículas de fuerza extra: sus 3 familias salen por otro camino, no de los 3 puntos fijos.
+Está, como se esperaba, del «lado 3».
+
+**Por qué importa.** El proyecto empezó con la idea de que solo los primos 2 y 3 importan (6 = 2 × 3).
+Aquí aparecen de forma muy concreta: son los números con los que se cuenta en los códigos de las dos
+mejores construcciones. Lo siguiente es buscar un modelo que use los dos a la vez sin perder lo bueno de
+cada uno. *Confianza: los códigos y las redes, comprobados con ordenador (en parte en Lean); la lectura
+de «dos mitades de lo mismo» es un argumento físico.*
+
+## 18 de diciembre (séptima entrada): las cuentas del mejor candidato, comprobadas a máquina
 
 El mejor modelo actual del proyecto (llamado A29, que ahora estudia Astra) tiene un grupo de gran
 unificación SU(6) × SU(2), un poco más grande que el SU(5) de los libros. Para que un modelo así tenga

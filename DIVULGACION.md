@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: preparada la combinación de las integrales
+
+El cálculo ya combina las integrales en un tensor de prueba. Empecé a reconstruir los coeficientes del tensor físico, sin suponer que el resultado de prueba sea el de W18.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-CONTRACCION-PROYECTADA.md).
+
 ## W18: la forma interna se reduce a dos números
 
 Al sumar los seis órdenes de las ramas, se cancela el polo interior. Todo el cálculo de forma se reduce a dos normas positivas, ya acotadas. Esto no cancela ni resuelve la integral exterior.

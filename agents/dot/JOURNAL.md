@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Contratador exterior y malla reanudable
+
+Pin 8a7f6b8, #690. Funcional de 1519 monomios, Grams con polos y anclas d=0. Reconstrucción exacta verificada en una malla simétrica de 1944 posiciones por carta. Contracción agrupada por antidiagonales.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-JET-CONTRACCION-PROYECTADA.md).
+
 ## 2026-12-21 · Dos normas para el jet cruzado completo
 
 Pin 8a7f6b8, #690. Los seis U plegados son múltiplos de Pe y V tras cancelar el Cauchy interno. A en (7082.69,7282.56), B en (1815.96,1816.58), Arb. Entrada restante: dos combinaciones del tensor dinámico exterior.

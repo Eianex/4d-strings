@@ -92,7 +92,7 @@ def primitive_at_node(degree):
     return vals
 
 
-def moments():
+def moments(*, verbose=True):
     z = sp.Symbol("z")
     Q = sp.prod(z - b for b in NODES[1:])
     g = Q / Q.subs(z, 0)
@@ -118,18 +118,33 @@ def moments():
     assert all(a.overlaps(b) for a, b in zip(row, direct, strict=True))
     checkA, checkC = reference_grams(np.array(NODES, float))
     assert all(gram[m][k].overlaps(checkC[m][k]) for m in range(7) for k in range(7))
-    print("G00", gram[0][0])
+    if verbose:
+        print("G00", gram[0][0])
     for k, v in enumerate(row):
-        print("axial node", k, v, "/G00", v / gram[0][0], flush=True)
+        if verbose:
+            print("axial node", k, v, "/G00", v / gram[0][0], flush=True)
         assert not v.contains(0)
-    return checkA[0][0]
+    return checkA[0][0], row
+
+
+def both_rows(*, verbose=True):
+    global ALPHA
+    ga00, crow = moments(verbose=verbose)
+    saved = ALPHA
+    try:
+        ALPHA = (F(1, 2),) * len(NODES)
+        period.cache_clear()
+        ctx.dps = 60
+        arow = primitive_at_node(3)
+    finally:
+        ALPHA = saved
+        period.cache_clear()
+    for k, v in enumerate(arow):
+        if verbose:
+            print("A node", k, v, "/G00", v / ga00, flush=True)
+        assert not v.contains(0)
+    return arow, crow
 
 
 if __name__ == "__main__":
-    ga00 = moments()
-    ALPHA = (F(1, 2),) * len(NODES)
-    period.cache_clear()
-    ctx.dps = 60
-    for k, v in enumerate(primitive_at_node(3)):
-        print("A node", k, v, "/G00", v / ga00, flush=True)
-        assert not v.contains(0)
+    both_rows()

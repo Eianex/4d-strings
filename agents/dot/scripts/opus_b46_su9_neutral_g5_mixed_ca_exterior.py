@@ -6,8 +6,9 @@ import json
 import subprocess
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
+from dataclasses import dataclass
 from fractions import Fraction as F
-from functools import cache
+from functools import cache, partial
 from itertools import combinations, product
 from math import prod
 from pathlib import Path
@@ -31,7 +32,7 @@ from opus_b46_su9_neutral_g5_double_c import A as AC
 from opus_b46_su9_neutral_g5_double_c import B as BA
 from opus_b46_su9_neutral_g5_double_c import X, Y
 from opus_b46_su9_neutral_g5_double_c_exterior import create_config, precise
-from opus_b46_su9_neutral_g5_mixed_ca import PAIRS, WEIGHT, S, folded_projection, shape_matrix
+from opus_b46_su9_neutral_g5_mixed_ca import folded_projection, shape_matrix
 
 LB = (
     AC * (Y - AC) * (X - Y),
@@ -39,34 +40,78 @@ LB = (
     X * (Y - AC) * (X - BA),
 )
 RB = (AC * Y * (X - Y), Y * Y * (X - AC), AC * (X - Y) * (X + Y), Y * (X * X - AC * Y))
-SCALAR = ((1, 1), (-4, 2), (-1, -1), (5, -1))
 UNIT = 7996018508417728512
-
-
-ORD = (7, 11, 15, 17)
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parent / "data" / "w18-ca-exterior"
 ENGINE = EXACT = None
 DEG = 4
 LEAVES = 163296
 SHAPES = ((4, 17, 23), (4, 19, 23), (7, 17, 23), (7, 19, 23))
-M = sp.Matrix(
-    [
-        [p.subs(dict(zip(sp.symbols("x y a b"), (9, t, a, b), strict=True))) for p in RB]
-        for t, a, b in SHAPES
-    ]
-).inv()
-PROJ = tuple(tuple(map(F, M[h, :])) for h in range(4))
-STATE = None
+STATE = {}
 
 
-def normalization(z, R):
+@dataclass(frozen=True)
+class Fibre:
+    c: int
+    a: int
+    lb: tuple
+    rb: tuple
+    scalar: tuple
+
+    @property
+    def support(self):
+        return tuple(sorted((0, 2, 5, self.c, self.a)))
+
+    @property
+    def pairs(self):
+        return tuple(combinations(self.support, 2))
+
+    @property
+    def exterior(self):
+        return tuple(sorted({3, 7, 11, 15, 16, 17} - {self.c, self.a}))
+
+    @property
+    def weight(self):
+        return {
+            p: F(0) if p == (self.c, self.a) else F(1, 2) if self.a in p else F(5, 6)
+            for p in self.pairs
+        }
+
+    @property
+    def directory(self):
+        return DATA if self.c == 3 else DATA.with_name("w18-ca-partner-exterior")
+
+
+_SWAP = {X: X - Y, Y: -Y, AC: AC - Y, BA: BA - Y}
+PRIMARY = Fibre(3, 16, LB, RB, ((1, 1), (-4, 2), (-1, -1), (5, -1)))
+PARTNER = Fibre(
+    7,
+    17,
+    tuple(p.subs(_SWAP, simultaneous=True) for p in LB),
+    tuple(p.subs(_SWAP, simultaneous=True) for p in RB),
+    ((1, 1), (5, -1), (-1, -1), (-4, 2)),
+)
+
+
+@cache
+def right_interpolator(fibre):
+    return sp.Matrix(
+        [
+            [p.subs(dict(zip((X, Y, AC, BA), (9, t, a, b), strict=True))) for p in fibre.rb]
+            for t, a, b in SHAPES
+        ]
+    ).inv()
+
+
+def normalization(z, R, fibre=PRIMARY):
+    PAIRS, WEIGHT = fibre.pairs, fibre.weight
     exps = [F(R[i, j]) + WEIGHT[i, j] for i, j in PAIRS]
     assert all(v.denominator == 1 for v in exps)
     return prod(F(z[i] - z[j]) ** int(e) for (i, j), e in zip(PAIRS, exps, strict=True))
 
 
-def exterior_norm(B, xyz, branches):
+def exterior_norm(B, xyz, branches, fibre=PRIMARY):
+    S, ORD = fibre.support, fibre.exterior
     factor = F(1)
     for i in ORD:
         w = F(1, 2)
@@ -84,25 +129,25 @@ def exterior_norm(B, xyz, branches):
     return factor
 
 
-def fixture(outer, t=4, a=17, b=23):
+def fixture(outer, t=4, a=17, b=23, fibre=PRIMARY):
     q = list(POINT)
-    q[0], q[2], q[5], q[3], q[16] = 0, 9, t, a, b
-    for i, v in zip(ORD, outer, strict=True):
+    q[0], q[2], q[5], q[fibre.c], q[fibre.a] = 0, 9, t, a, b
+    for i, v in zip(fibre.exterior, outer, strict=True):
         q[i] = v
     return q
 
 
-def init():
-    global STATE
-    if STATE is not None:
+def init(fibre=PRIMARY):
+    if fibre in STATE:
         return
+    S, ORD, PAIRS = fibre.support, fibre.exterior, fibre.pairs
     q = create_config(S)
     R = tuple(tuple(map(F, r)) for r in q["R"])
     assert DEG == -F(7, 2) - sum(R[i][j] for i, j in PAIRS)
     br = set(q["branches"])
-    xyzs = [fixture((65, 13, 23, 61), t=t, a=a, b=b) for t, a, b in SHAPES]
+    xyzs = [fixture((65, 13, 23, 61), t=t, a=a, b=b, fibre=fibre) for t, a, b in SHAPES]
     mat = sp.Matrix(R)
-    norm = [F(normalization(z, mat)) for z in xyzs]
+    norm = [F(normalization(z, mat, fibre)) for z in xyzs]
     fixed = []
     fresh = []
     den = [q["denom"]] * 4
@@ -128,7 +173,7 @@ def init():
                 for (_, e), val in zip(P, zip(*cols, strict=True), strict=True)
             )
         )
-    STATE = (
+    STATE[fibre] = (
         q["prefix"],
         R,
         br,
@@ -141,10 +186,11 @@ def init():
     print("CA exterior configuration", len(fresh), "variable edges", flush=True)
 
 
-def right_sample(point, check=False):
-    prefix, R, br, den, norm, fixed, fresh, inside = STATE
+def right_sample(point, check=False, fibre=PRIMARY):
+    S = fibre.support
+    prefix, R, br, den, norm, fixed, fresh, inside = STATE[fibre]
     cur = list(fixed)
-    xyz = fixture(point)
+    xyz = fixture(point, fibre=fibre)
     den2 = 1
     for ix, i, j, shift, P in fresh:
         d = (0 if i in S else xyz[i]) - (0 if j in S else xyz[j])
@@ -192,13 +238,16 @@ def right_sample(point, check=False):
             )
             assert old == r[1 + 2 * t : 3 + 2 * t], (point, t, old, r)
         print("Original exact PCO evaluator agrees for all four shapes", flush=True)
-    scale = exterior_norm(R, xyz, br)
+    scale = exterior_norm(R, xyz, br, fibre)
     out = [
         [F(r[1 + 2 * t + h], den[t] * den2) * norm[t] * scale for t in range(4)] for h in range(2)
     ]
-    packed = [sum(a * b for a, b in zip(row, co, strict=True)) for row in PROJ for co in out]
+    M = right_interpolator(fibre)
+    packed = [
+        sum(F(a) * b for a, b in zip(row, co, strict=True)) for row in M.tolist() for co in out
+    ]
     scalar = divide_first(*packed[:2])
-    expected = [v for a, b in SCALAR for v in mul(*scalar, a, b)]
+    expected = [v for a, b in fibre.scalar for v in mul(*scalar, a, b)]
     assert packed == expected
     return point, tuple(map(str, scalar))
 
@@ -231,24 +280,36 @@ def grid(order):
 
 
 @cache
-def left_plan():
+def left_plan(fibre=PRIMARY):
+    S, ORD, PAIRS, LB = fibre.support, fibre.exterior, fibre.pairs, fibre.lb
     ref.init(True)
     _, branches, L, _ = ref.STATE
     labels, _ = clusters()
     ss = {i for i, j in enumerate(labels) if j in S}
     var = {labels.index(i) for i in ORD}
-    qs = [fixture((65, 13, 23, 61), a=a, b=b) for a, b in ((17, 23), (19, 23), (17, 25), (19, 25))]
+    qs = [
+        fixture((65, 13, 23, 61), a=a, b=b, fibre=fibre)
+        for a, b in ((17, 23), (19, 23), (17, 25), (19, 25))
+    ]
     base = {(i, j): L[i][j] for i, j in PAIRS}
     A0 = [
         [
-            fq(F(p.subs(dict(zip(sp.symbols("x y a b"), (9, 4, q[3], q[16]), strict=True)))))
+            fq(
+                F(
+                    p.subs(
+                        dict(
+                            zip(sp.symbols("x y a b"), (9, 4, q[fibre.c], q[fibre.a]), strict=True)
+                        )
+                    )
+                )
+            )
             for p in LB
         ]
         for q in qs
     ]
     inv = fmpq_mat(A0[:3]).inv()
     data = [tuple(q[i] for i in labels) for q in qs]
-    norms = [fq(normalization(q, base)) for q in qs]
+    norms = [fq(normalization(q, base, fibre)) for q in qs]
     xx = data[0]
     target = F(3, 2) - len(S) - sum(L[i][j] for i, j in combinations(S, 2))
     assert target == -8
@@ -298,9 +359,9 @@ def left_plan():
     return out, labels, branches, L
 
 
-def left_sample(outer):
-    terms, labels, branches, L = left_plan()
-    q = fixture(outer)
+def left_sample(outer, fibre=PRIMARY):
+    terms, labels, branches, L = left_plan(fibre)
+    q = fixture(outer, fibre=fibre)
     xx = [q[j] for j in labels]
     acc = [fmpq(0)] * 3
     P = {}
@@ -313,7 +374,7 @@ def left_sample(outer):
             w *= P[index]
         for i in range(3):
             acc[i] += w * v[i]
-    n = fq(exterior_norm(L, q, branches))
+    n = fq(exterior_norm(L, q, branches, fibre))
     return tuple(n * v for v in acc)
 
 
@@ -365,15 +426,17 @@ def tensors(mode, directory):
     return out
 
 
-def projection():
+def projection(fibre=PRIMARY):
     """Exact normalization of the two shape moments by the crossed norms A,B."""
-    P = folded_projection((LB, RB))
-    for real in zip(*SCALAR, strict=True):
+    P = folded_projection((fibre.lb, fibre.rb))
+    for real in zip(*fibre.scalar, strict=True):
         for j in range(3):
-            fibre = sp.Matrix([u * v for u, v in product((int(i == j) for i in range(3)), real)])
-            r = P * fibre
+            chart_vector = sp.Matrix(
+                [u * v for u, v in product((int(i == j) for i in range(3)), real)]
+            )
+            r = P * chart_vector
             assert r[2] == -r[1] and r[3] == 0
-    M = shape_matrix((LB, RB))
+    M = shape_matrix((fibre.lb, fibre.rb))
     t, u, g, h, j, k, v, w, W = sp.symbols("t u g h j k v w W")
     mirror = {t: u, u: t, h: j, j: h, w: W}
 
@@ -389,10 +452,12 @@ def projection():
     return P
 
 
-def integrate(directory=DATA):
+def integrate(directory=None, fibre=PRIMARY):
+    directory = fibre.directory if directory is None else directory
     L, R = tensors("left", directory), tensors("right", directory)
     print("CA tensor sizes", tuple(map(len, L)), tuple(map(len, R)), flush=True)
-    assert tuple(map(len, L)) == (965, 820, 965)
+    if fibre == PRIMARY:
+        assert tuple(map(len, L)) == (965, 820, 965)
     assert tuple(map(len, R)) == (784, 784)
     assert all(not (m == n == -1) for T in L for m, n, _, _ in T)
     ga = precise(3, (F(1, 2),) * len(ax.NODES))
@@ -419,17 +484,21 @@ def integrate(directory=DATA):
                 rat(z) * (1 if i == j else 2) * gc[m, p] * ga[n, q] * M[i, j]
                 for (m, n, i, j), z in terms.items()
             )
-    P = projection()
-    pairs = [u * acb(a, -D * b) for u, (a, b) in product(contracted, SCALAR)]
+    P = projection(fibre)
+    pairs = [u * acb(a, -D * b) for u, (a, b) in product(contracted, fibre.scalar)]
     V = [sum(rat(c) * x for c, x in zip(T, pairs, strict=True)) for T in P.tolist()]
     assert (V[1] + V[2]).contains(0) and V[3].contains(0)
     det = (V[0].conjugate() * V[1]).imag
-    assert arb("-3.6268e71") < det < arb("-3.6266e71")
+    if fibre == PRIMARY:
+        assert arb("-3.6268e71") < det < arb("-3.6266e71")
+    else:
+        assert arb("-1.6528e71") < det < arb("-1.6525e71")
     print("CA integrated shape coefficients", *V[:2], "det", det, flush=True)
     return tuple(V[:2])
 
 
-def check_cuts():
+def check_cuts(fibre=PRIMARY):
+    S, ORD, LB, RB = fibre.support, fibre.exterior, fibre.lb, fibre.rb
     """Adapted-picture lower bounds certify pole and degree assumptions."""
     from opus_b46_su9_neutral_g5_angular_jet import context
     from opus_b46_su9_neutral_g5_mixed_ca import bases
@@ -440,7 +509,7 @@ def check_cuts():
     inner = {q for k in range(2, 6) for q in combinations(S, k)}
     pairs = {q for q in combinations(sorted(set(range(18)) - set(S)), 2) if set(ORD) & set(q)}
     node = {i: tuple(sorted((*S, i))) for i in ORD}
-    joint = tuple(sorted((*S, 7, 17)))
+    joint = tuple(sorted((*S, ORD[0], ORD[3])))
     floors = run(
         saved,
         None,
@@ -452,14 +521,24 @@ def check_cuts():
     )
     assert floors[S] == (F(3, 2), F(3, 2))
     assert min(sum(floors[q]) for q in inner - {S}) == F(7, 3)
-    predicted = bases({q: floors[q] for q in inner})
+    predicted = bases(
+        {q: floors[q] for q in inner},
+        support=S,
+        positions={2: X, 5: Y, fibre.c: AC, fibre.a: BA},
+        weights=fibre.weight,
+    )
     for a, b in zip(predicted, (LB, RB), strict=True):
-        assert len(a) == len(b) and all(sp.expand(x - y) == 0 for x, y in zip(a, b, strict=True))
+        aa, bb = [tuple(sp.Poly(z, X, Y, AC, BA) for z in v) for v in (a, b)]
+        keys = sorted(set().union(*(s.monoms() for s in (*aa, *bb))))
+        ma, mb = (
+            sp.Matrix([[q.coeff_monomial(k) for k in keys] for q in v]).rref()[0] for v in (aa, bb)
+        )
+        assert len(aa) == len(bb) and ma == mb
     for q in pairs:
         i, j = q
         if set(q) & branches:
             k = j if i in branches else i
-            w = F(1, 2) if k == 17 else F(5, 6)
+            w = F(1, 2) if k == ORD[3] else F(5, 6)
         else:
             w = F(0)
         assert all(h >= 2 - w for h in floors[q]), (q, floors[q])
@@ -468,19 +547,20 @@ def check_cuts():
     print("CA adapted exterior and internal degrees certified", len(floors), flush=True)
 
 
-def check_left(directory):
+def check_left(directory, fibre=PRIMARY):
+    S, PAIRS, LB = fibre.support, fibre.pairs, fibre.lb
     from opus_b46_su9_neutral_g5_algebraic import run
     from opus_b46_su9_neutral_g5_local_pair import LROOTS, OROOTS
     from opus_b46_su9_neutral_g5_outer_axial import FastSeries
 
-    left_plan()
+    left_plan(fibre)
     info, bset, L, _ = ref.STATE
     base = {(i, j): L[i][j] for i, j in PAIRS}
     archive = read("left", directory)
     for p, (x, t, a, b) in zip(OFF[:2], ((11, 5, 21, 26), (8, 3, 23, 18)), strict=True):
-        elt = tuple(map(F, left_record(p)[1]))
+        elt = tuple(map(F, left_record(p, fibre)[1]))
         assert elt == archive[p]
-        z = fixture(p, t, a, b)
+        z = fixture(p, t, a, b, fibre=fibre)
         z[2] = x
         G = FastSeries(11)
         Z = [G.monomial(v, int(i in S)) for i, v in enumerate(z)]
@@ -496,7 +576,9 @@ def check_left(directory):
         )
         assert precision > -8 and h >= -8
         direct = (
-            F(str(c[-8 - h] if h <= -8 else 0)) * normalization(z, base) * exterior_norm(L, z, bset)
+            F(str(c[-8 - h] if h <= -8 else 0))
+            * normalization(z, base, fibre)
+            * exterior_norm(L, z, bset, fibre)
         )
         predicted = sum(
             v * F(p0.subs({X: x, Y: t, AC: a, BA: b})) for v, p0 in zip(elt, LB, strict=True)
@@ -508,10 +590,11 @@ def check_left(directory):
     )
 
 
-def check_formal():
+def check_formal(fibre=PRIMARY):
+    S = fibre.support
     q = create_config(S)
     pref = q["prefix"]
-    zs = [fixture((65, 13, 23, 61), t=t, a=a, b=b) for t, a, b in SHAPES]
+    zs = [fixture((65, 13, 23, 61), t=t, a=a, b=b, fibre=fibre) for t, a, b in SHAPES]
     matrix = sp.Matrix(q["R"])
     den = [q["denom"]] * 4
     boxes = []
@@ -551,18 +634,19 @@ def check_formal():
         )
     )
     raw = [
-        [F(out[2 * j + k], den[j]) * F(normalization(z, matrix)) for j, z in enumerate(zs)]
+        [F(out[2 * j + k], den[j]) * F(normalization(z, matrix, fibre)) for j, z in enumerate(zs)]
         for k in range(2)
     ]
+    M = right_interpolator(fibre)
     r = [tuple(map(F, M * sp.Matrix(row))) for row in raw]
     assert [[UNIT * v for v in row] for row in r] == [
-        list(row) for row in zip(*SCALAR, strict=True)
+        list(row) for row in zip(*fibre.scalar, strict=True)
     ]
     print("CA single formal shell profile", r, flush=True)
 
 
-def left_record(q):
-    return q, tuple(map(str, left_sample(q)))
+def left_record(q, fibre=PRIMARY):
+    return q, tuple(map(str, left_sample(q, fibre)))
 
 
 def main():
@@ -572,24 +656,27 @@ def main():
     parser.add_argument("--check-left", action="store_true")
     parser.add_argument("--archive-left", type=Path)
     parser.add_argument("--archive-right", type=Path)
-    parser.add_argument("--directory", type=Path, default=DATA)
+    parser.add_argument("--directory", type=Path)
+    parser.add_argument("--partner", action="store_true")
     opt = parser.parse_args()
+    fibre = PARTNER if opt.partner else PRIMARY
+    directory = fibre.directory if opt.directory is None else opt.directory
     if not (
         opt.check_shell or opt.check_cuts or opt.check_left or opt.archive_left or opt.archive_right
     ):
-        integrate(opt.directory)
+        integrate(directory, fibre)
         return
     if opt.check_cuts:
-        check_cuts()
+        check_cuts(fibre)
     if opt.check_left:
-        check_left(opt.directory)
+        check_left(directory, fibre)
     if opt.archive_left:
-        left_plan()
+        left_plan(fibre)
         with (
             ProcessPoolExecutor(max_workers=5) as pool,
             opt.archive_left.open("x") as f,
         ):
-            for row in pool.map(left_record, grid(5)):
+            for row in pool.map(partial(left_record, fibre=fibre), grid(5)):
                 f.write(json.dumps(row) + "\n")
     if not (opt.check_shell or opt.archive_right):
         return
@@ -619,20 +706,20 @@ def main():
                 ],
                 check=True,
             )
-        init()
+        init(fibre)
         if opt.check_shell:
             control = (60, 13, 23, 57)
             assert (
-                tuple(map(F, right_sample(control, check=True)[1]))
-                == read("right", opt.directory)[control]
+                tuple(map(F, right_sample(control, check=True, fibre=fibre)[1]))
+                == read("right", directory)[control]
             )
-            check_formal()
+            check_formal(fibre)
         if opt.archive_right:
             with (
-                ProcessPoolExecutor(max_workers=5, initializer=init) as pool,
+                ProcessPoolExecutor(max_workers=5, initializer=partial(init, fibre=fibre)) as pool,
                 opt.archive_right.open("x") as f,
             ):
-                for row in pool.map(right_sample, grid(4)):
+                for row in pool.map(partial(right_sample, fibre=fibre), grid(4)):
                     f.write(json.dumps(row) + "\n")
 
 

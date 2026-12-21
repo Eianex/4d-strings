@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Pareja CA, siete soportes a ramas fijas
+
+Pin 8a7f6b8, #690. CA(7,17): base relabelada, perfil derecho con r1/r3 intercambiados, 73 cortes, mallas 1120+4/784+4. Proyección (8.6,9.2)×10^90; subtotal de seis sin CCAA superior a 2.88×10^92, antes de CCAA. Norma racional de la terna desnuda ≈12.737816440533, no se suma aún.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-CA-PAREJA-SIETE-SOPORTES.md).
+
 ## 2026-12-21 · CA(3,16), sexto soporte a ramas fijas
 
 Pin 8a7f6b8, #690. CA: 163296 hojas en un grupo derecho formal; r2=−r0, r1+r2+r3=0. Mallas 1120+4 y 784+4, dos Grams de nodo con polos no simultáneos. I0=2A/3+B/2 e I1=4A/3−B. Proyección CA en (−1.9,−1.8)×10^91; subtotal X+Y+AA+CC+CA superior a 2.80×10^92, antes de CCAA.

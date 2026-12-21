@@ -23,13 +23,13 @@ from opus_b46_su9_neutral_g5_double_a_exterior_left import fixture as aa_fixture
 from opus_b46_su9_neutral_g5_double_a_exterior_left import inside_norm
 from opus_b46_su9_neutral_g5_double_c import CC as C_PAIR
 from opus_b46_su9_neutral_g5_double_c import S as CC_SUPPORT
-from opus_b46_su9_neutral_g5_mixed_ca import WEIGHT as CA_WEIGHT
-from opus_b46_su9_neutral_g5_mixed_ca import S as CA_SUPPORT
+from opus_b46_su9_neutral_g5_mixed_ca_exterior import PARTNER, PRIMARY
 from opus_b46_su9_neutral_g5_outer_full import tensors
 
 A_SLOTS = (16, 17)
 U_SLOTS = {3, 7, 11, 15, 16, 17}
-SUPPORT = (*CASES, fo.S, AA, CC_SUPPORT, CA_SUPPORT)
+MIXED = (PRIMARY, PARTNER)
+SUPPORT = (*CASES, fo.S, AA, CC_SUPPORT, *(fibre.support for fibre in MIXED))
 
 
 def weight(i):
@@ -96,9 +96,10 @@ def restoration(k, coordinates=POINT):
             right(i, j, R[i][j] + fo.WEIGHT[i, j][1])
         for a, c in ((17, 3), (16, 7)):
             add_factor(a, c, 1, 1)  # divide out the kernel 1/(a-c)
-    elif k == 5:
+    elif k in (5, 6):
+        weights = MIXED[k - 5].weight
         for i, j in combinations(sorted(S), 2):
-            w = CA_WEIGHT[i, j]
+            w = weights[i, j]
             left(i, j, L[i][j] + w)
             right(i, j, R[i][j] + w)
     elif k == 4:
@@ -168,14 +169,18 @@ def numeric_restoration(k, variant):
             for i, j in combinations(sorted(S), 2)
         )
         poles = (u[17] - u[3]) * (u[16] - u[7])
-    elif k == 5:
+    elif k in (5, 6):
         import opus_b46_su9_neutral_g5_mixed_ca_exterior as ca_fibre
 
-        u = ca_fibre.fixture(
-            *(((65, 13, 23, 61), 4, 17, 23), ((89, 103, 109, 113), 7, 25, 31))[variant]
+        fibre = MIXED[k - 5]
+        args = (((65, 13, 23, 61), 4, 17, 23), ((89, 103, 109, 113), 7, 25, 31))[variant]
+        u = ca_fibre.fixture(*args, fibre=fibre)
+        ml = ca_fibre.normalization(u, sp.Matrix(L), fibre) * ca_fibre.exterior_norm(
+            L, u, branch, fibre
         )
-        ml = ca_fibre.normalization(u, sp.Matrix(L)) * ca_fibre.exterior_norm(L, u, branch)
-        mr = ca_fibre.normalization(u, sp.Matrix(R)) * ca_fibre.exterior_norm(R, u, branch)
+        mr = ca_fibre.normalization(u, sp.Matrix(R), fibre) * ca_fibre.exterior_norm(
+            R, u, branch, fibre
+        )
         poles = 1
     elif k == 4:
         import opus_b46_su9_neutral_g5_double_c_exterior as cc_fibre
@@ -216,7 +221,7 @@ def numeric_restoration(k, variant):
         ml *= a_factor(L, branch, S, oa, u, True, u[oc]) * c_factor(L, branch, S, oc, u)
         mr *= a_factor(R, branch, S, oa, u, False, u[oc]) * c_factor(R, branch, S, oc, u)
         poles = (a - c) * (u[oa] - u[oc])
-    if k not in (3, 4, 5):
+    if k not in (3, 4, 5, 6):
         ml *= axial_weight(L, branch, S, u)
         mr *= axial_weight(R, branch, S, u)
     ans = rat(F(poles, 1) / ml / mr)
@@ -273,7 +278,9 @@ def main():
     parser.add_argument("--recompute-aa-shape", action="store_true")
     parser.add_argument("--verify-cc", action="store_true")
     parser.add_argument("--verify-ca", action="store_true")
+    parser.add_argument("--verify-ca-partner", action="store_true")
     opt = parser.parse_args()
+    opt.verify_ca = opt.verify_ca or opt.verify_ca_partner
     opt.verify_cc = opt.verify_cc or opt.verify_ca
     opt.verify_aa = opt.verify_aa or opt.verify_cc
     assert not opt.recompute_aa_shape or opt.verify_aa
@@ -281,7 +288,17 @@ def main():
     ctx.dps = 100
     norms = []
     ledgers = []
-    for k in range(6 if opt.verify_ca else 5 if opt.verify_cc else 4 if opt.verify_aa else 3):
+    for k in range(
+        7
+        if opt.verify_ca_partner
+        else 6
+        if opt.verify_ca
+        else 5
+        if opt.verify_cc
+        else 4
+        if opt.verify_aa
+        else 3
+    ):
         q, M, P = restoration(k)
         norms.append(q)
         ledgers.append((M, P))
@@ -384,16 +401,25 @@ def main():
     if opt.verify_ca:
         from opus_b46_su9_neutral_g5_mixed_ca_exterior import integrate
 
-        assert norms[5].overlaps(norms[0])
-        v0, v1 = integrate()
-        ratio = norms[5] / abs(norms[2])
-        # Exact projection I0=(2/3)P+Q/2, I1=(4/3)P-Q.
-        # Contract the original two shared Arb norms only after projecting.
-        Uc = U.conjugate()
-        ca = ratio * ((Uc * (2 * v0 + 4 * v1)).real * P / 3 + (Uc * (v0 / 2 - v1)).real * Q)
+        def ca_project(k):
+            assert norms[k].overlaps(norms[0] if k == 5 else -norms[0])
+            v0, v1 = integrate(fibre=MIXED[k - 5])
+            ratio = norms[k] / abs(norms[2])
+            # I0=(2/3)P+Q/2, I1=(4/3)P-Q. Combine coefficients before evaluating P,Q.
+            Uc = U.conjugate()
+            return ratio * ((Uc * (2 * v0 + 4 * v1)).real * P / 3 + (Uc * (v0 / 2 - v1)).real * Q)
+
+        ca = ca_project(5)
         assert arb("-1.9e91") < ca < arb("-1.8e91")
-        assert b + aa + 6264 * cc_coeff + ca > arb("2.80e92")
+        subtotal = b + aa + 6264 * cc_coeff + ca
+        assert subtotal > arb("2.80e92")
         print("CA in the common functional", ca, "six-support lower bound > 2.80e92", flush=True)
+        if opt.verify_ca_partner:
+            partner = ca_project(6)
+            print("Partner CA projection", partner, flush=True)
+            assert arb("8.6e90") < partner < arb("9.2e90")
+            assert subtotal + partner > arb("2.88e92")
+            print("Seven-support lower bound > 2.88e92", flush=True)
 
 
 def aa_projection(U, ratio, recompute):

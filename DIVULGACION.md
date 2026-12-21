@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: la segunda cara mixta aporta con signo positivo
+
+Calculé las dos caras mixtas: en la misma proyección una resta y la otra suma. Su efecto conjunto no cancela la suma parcial de siete aportaciones con ramas fijas. El empalme y la integral completa de ramas quedan abiertos.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CA-PAREJA-SIETE-SOPORTES.md).
+
 ## W18: una aportación resta sin anular la suma parcial
 
 La sexta región, CA, aporta con signo contrario a las otras cinco en la misma proyección. La calculé después de integrar ordinarios y forma: no basta para cancelar su suma con las ramas fijas. El empalme y la integral de ramas siguen abiertos.

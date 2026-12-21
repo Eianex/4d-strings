@@ -45,7 +45,7 @@ def initialize():
     STATE = info, L, data, h, rb
 
 
-def bases(h):
+def bases(h, *, support=S, positions=POS, weights=WEIGHT):
     p, c = sp.symbols("p c")
     spaces = []
     for side in range(2):
@@ -56,11 +56,11 @@ def bases(h):
         ]
         rows = []
         for q, v in h.items():
-            w = v[side] - len(q) + sum(WEIGHT[i] for i in combinations(q, 2))
+            w = v[side] - len(q) + sum(weights[i] for i in combinations(q, 2))
             assert w.denominator == 1
-            if w <= 0 or q == S:
+            if w <= 0 or q == support:
                 continue
-            sub = {POS[i]: (0 if 0 in q else c) + p * POS[i] for i in q if i}
+            sub = {positions[i]: (0 if 0 in q else c) + p * positions[i] for i in q if i}
             polys = [
                 sp.Poly(z.subs(sub, simultaneous=True), p, c, X, Y, A, B).as_dict() for z in mons
             ]

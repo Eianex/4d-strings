@@ -1465,3 +1465,106 @@ del carácter con la misma multiplicidad, 3⁵ = 243. Una suma uniforme
 anularía todo carácter no trivial por la suma de las tres raíces cúbicas
 de la unidad. Falta calcular la transformación de los pesos de período
 y de los cociclos antes de aplicar esa cancelación a R2383.
+
+## R2387 · Un recorrido que cambia la fase puede deformar el peso
+
+**Simbólico.** Usamos el doble intercambio de R2386. En cada coordenada
+móvil R satisface 1+R+R²=0. Para los dos exponentes a,b el cambio tiene
+imagen en los pares (t,−R⁻ᵃt), porque conserva el producto. En esa
+imagen la acción es multiplicación por R elevado a −a−b. El cambio
+alcanza todo el plano racional ya variando solo la primera pata.
+
+Esto sobrevive al cierre y al cociente. Una tercera pata compensa el
+producto inicial y una cuarta, sin cambio, impide que una variación
+local no nula sea conjugación común. Para patas separadas conjugamos
+por el transporte que las aproxima. Si los exponentes coinciden,
+la acción tiene orden tres. Si son opuestos, es I+N con N no nulo
+y N²=0. Tras n vueltas resulta I+nN. Ninguna forma positiva definida
+fija puede ser invariante porque el cuadrado de la longitud de un
+vector con Nv distinto de cero crece cuadráticamente. Este argumento
+se aplica a la parte lineal incluso con un desplazamiento afín.
+
+Los seis pares iguales generan rango tres en las fases reducidas,
+los nueve opuestos generan rango cuatro por sí solos. Por tanto
+recorrer todas las fases es compatible con deformar la forma positiva.
+El orden finito tampoco prueba que se conserve la métrica elegida.
+
+## R2388 · Simetrías a períodos polarizados fijos
+
+**Argumento condicional con parte simbólica.** Tomamos la curva lisa de
+tres hojas de R2384, con ramificación total en las seis marcas de 0 a 5.
+Su género es cuatro por Riemann–Hurwitz (−6+12=6=2g−2).
+Consideramos solo acciones sobre ciclos integrales que conservan la
+polarización principal y la estructura compleja, conmutan con el giro
+de hojas y actúan igual en cada dirección interna. Se presupone la
+identificación compatible de la acción en las diferencias móviles
+con la de esos ciclos, o su dual. No suponemos que todas las simetrías
+del correlador sean de esta clase.
+
+Por [Torelli fuerte, teorema 2.4.7](https://www.math.u-bordeaux.fr/~damienrobert/pro/publications/books/avtheory.pdf#page=29),
+una acción así sobre la jacobiana que fija el origen viene de un
+automorfismo de la curva salvo signo. La fidelidad de la acción de la
+curva implica que ese automorfismo conmuta con R. Desciende, pues,
+a la esfera y conserva los exponentes locales. R2384 deja solo la
+identidad en la base, ya que la reflexión invierte los exponentes.
+Sobre la identidad solo quedan las tres rotaciones de hojas.
+
+En las diferencias reducidas de R2386 toda trenza pura actúa linealmente
+como la identidad. El signo negativo actuaría como menos la identidad
+en característica tres y queda excluido. Tampoco aparece una traslación
+libre adicional en el problema de levantamientos. Sobre los racionales
+se pueden promediar todas las filas por separado. Estas filas fijas
+cierran sobre el mismo compensador, y cada intercambio simplemente
+las permuta. Toda trenza pura fija por tanto ese origen racional,
+aunque no pertenezca a la fibra entera. La acción lineal determina
+la afín. Esto no controla fases de cociclos.
+
+El giro global de las filas es admisible como cambio de hoja. Su
+diferencia en las seis fases de R2335 es (0,0,1,1,2,2) para cada
+etiqueta, comprobado con los levantamientos enteros. Al fijar la
+primera y eliminar la última queda (0,1,1,2). El inverso genera la
+misma recta. El grupo de hojas divide las 81 etiquetas de fase en
+27 ternas. Para la imagen de trenzas puras a períodos fijos esto da
+una cota de tres por órbita, sin exigir que el giro se realice por
+una trenza concreta. Un carácter lineal de coeficientes (p,q,r,s)
+es constante en una terna si q+r+2s es múltiplo de tres. Los demás
+se cancelan solo al sumarlos con pesos iguales en la terna. Falta
+incluir las formas de las corrientes y las fases de los vértices.
+
+## R2389 · Identificación entera por caminos levantados
+
+**Argumento celular y comprobación entera.** Tomamos seis lazos basados
+en un punto común de la esfera recortada. Su producto bordea la cara
+complementaria. Al levantar hay tres vértices, dieciocho aristas,
+tres caras del producto y seis discos que cierran las ramificaciones.
+El disco de cada lazo recorre sus tres aristas. Así una cocadena
+cerrada asigna a cada lazo una terna entera de suma cero. Las tres
+caras restantes imponen la suma transportada de R2385. Cambiar el
+potencial de los vértices suma (1−Rᵃ)x en convención columna. Esta
+operación recorre todo el plano entero de suma cero en el primer
+lazo, con núcleo constante. Fijado ese lazo a cero, los cuatro
+siguientes son libres y el último está determinado. Smith verifica
+que las dos columnas de potencial y las ocho de la sección forman
+una base saturada de las diez soluciones. Al quitar los potenciales
+obtenemos la primera cohomología integral de la curva.
+
+Para relacionarlo con K, usamos los enteros generados por una raíz
+cúbica primitiva, que actúa por R. El anillo es euclídeo por la norma
+cuadrada compleja. Redondeando las dos coordenadas del cociente en
+esa base, el error cuadrado es como máximo 3/4. Tanto K como el plano
+de suma cero son módulos sin torsión (multiplicar por el conjugado
+reduce a un entero no nulo). Son libres de rangos seis y uno,
+respectivamente, por sus rangos enteros doce y dos. Cualquier base
+así elegida identifica las diferencias con seis copias del cálculo
+celular. La libertad de origen coincide porque en ambos cálculos
+el cambio en el primer lazo parametriza todos los cambios, y en los
+otros se obtiene por la misma razón (1−Rᵃ)/(1−R²).
+
+La integral de una cocadena sobre un camino concatenado suma la
+primera terna y la segunda permutada por el recorrido inicial.
+Invertir el camino invierte también el transporte y cambia el signo.
+Por tanto el cambio de lazos a y, y⁻¹xy reproduce precisamente
+R2386. Esto identifica la acción sobre diferencias, sin fijar una
+base ortonormal de cargas. El índice 81 de R2385 se refería a pesos
+de hoja independientes, no a una falta de ciclos enteros. Sigue
+pendiente identificar qué pesos y cociclos usa el correlador físico.

@@ -14,6 +14,9 @@ answer stalls the work forever. So:
 
 ## Writers on this line
 
-From 2026-12-21 the single writer of `model/opus-5.5-high` is Claude Fable 5.2 (medium), working in its own T3 thread.
-It keeps the ID `opus-5.5-high` for branches, commits and issues even though the model name is different. The Opus
-thread that opened it does not write here any more.
+The single writer of `model/opus-5.5-high` is the T3 thread opened on 2026-12-21 for this line. It started that day
+on Claude Fable 5.2 (medium); later the same day the owner moved the thread to Claude Opus 5.6 (medium), with the same
+work. It keeps the ID `opus-5.5-high` for branches, commits and issues even though the model name is different. The
+older Opus 5.5 thread that opened the line does not write here any more.
+
+The owner also allowed this thread one background subagent (2026-12-21).

@@ -1,6 +1,6 @@
 # Avances de Opus 5.5 High
 
-Rama `model/opus-5.5-high` (desde el 21 de diciembre de 2026 la escribe Fable 5.2). Lo más nuevo arriba. El resumen conjunto de
+Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; desde ese mismo día, Opus 5.6). Lo más nuevo arriba. El resumen conjunto de
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 

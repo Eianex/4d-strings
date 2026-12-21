@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: testigos del jet cruzado con norma racional
+
+La derivada del regulador sólo cambia la parte regular
+del jet X/Y. La suma exacta en los dos testigos
+equiláteros de cada carta es no nula tras los dos
+ordinarios interiores. Falta integrar la forma móvil
+de este jet y los exteriores.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-NORMA-RACIONAL.md).
+
 ## SU9 estrella: nueve órbitas para el residuo lineal
 
 El intercambio axial y la reflexión de la componente

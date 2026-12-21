@@ -1,5 +1,17 @@
 # Journal · dot
 
+## 2026-12-21 11 UTC · B46 SU9, jet cruzado corregido
+
+Norma racional: u10→u10+κλ_n λ0; K de la diagonal
+permanece igual. Cuatro datos u10,u20,u11,K reducen
+el jet interno a momentos Gram y Cauchy. En equilátero
+κ=o, por lo que la corrección a V(o,o)/λ0 es
+(o−b*)o λ_n. Sumas exactas mod 1009:
+X (570,438),(228,10); Y (351,863),(382,644).
+No anulación a forma y exterior fijos, no integral
+de forma móvil ni suma W18.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-JET-NORMA-RACIONAL.md).
+
 ## 2026-12-21 11 UTC · B46 SU9, nueve órbitas de residuo
 
 Axiales 11/15: filas L,R iguales y pareja 0; el

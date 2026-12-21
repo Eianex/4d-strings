@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## W18: la corrección del corte no anula el término cruzado en los testigos
+
+Incluí el término que aporta la medida de corte común.
+En ambas configuraciones equiláteras verificadas de
+cada carta, la contribución cruzada sigue siendo no
+nula tras integrar los dos ordinarios interiores.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-NORMA-RACIONAL.md).
+
 ## W18: de diecisiete contribuciones a nueve grupos
 
 Las simetrías permiten calcular nueve representantes

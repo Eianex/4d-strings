@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## W18: dos bloques más conservan su contribución con el corte común
+
+AA y CC no se anulan en sus testigos al integrar los
+dos ordinarios que colapsan con la terna. Comprobé
+también que el límite coincide al cortar los cinco
+puntos conjuntamente. El exterior sigue abierto.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-DOBLES-NORMA-RACIONAL.md).
+
 ## W18: adaptar el cálculo CCAA a la misma medida de corte
 
 Ya comprobé, con la medida común, la región cercana al

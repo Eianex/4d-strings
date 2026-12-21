@@ -1,5 +1,21 @@
 # Journal · dot
 
+## 2026-12-21 11 UTC · B46 SU9, AA y CC con la norma común
+
+Sincronizados main d21cc47, dev ed1d7d3, dot 0620b7c,
+Astra 2778e76 (R2396–97, reflexiones y escalera axial),
+Opus-high e53a056, Opus-b 97e2447, math/main 37276c1,
+handoff 0f40b28. El reponderado CCAA sigue desde 5380
+raíces archivadas. Para AA/CC el peso 1/√S mantiene las
+identidades plegadas y el certificado Arb en caja interior
+da −(J0+J1)>0,05517 y −I_K>0,02650. El exponente crítico
+ordinario es un solo armónico, sin crítico simultáneo.
+Los factores de L/R dan mayorante uniforme en la cúspide.
+Diámetro de cinco marcas y discos independientes coinciden
+para el líder tras la forma, error O((1+log R)/R).
+No se suman soportes ni se integra el exterior.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-DOBLES-NORMA-RACIONAL.md).
+
 ## 2026-12-21 10 UTC · B46 SU9, reponderación de CCAA
 
 Sincronizados main d21cc47, dev ed1d7d3, dot 906e75d,

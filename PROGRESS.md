@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: AA y CC en el mismo corte racional
+
+El plegado mantiene las identidades de signo de AA y CC
+con el peso 1/√S. Los testigos no se anulan tras sus
+dos ordinarios interiores y la forma; el corte por
+diámetro conjunto conserva el mismo líder, con error
+O((1+log R)/R). No se integran sus cuatro ordinarios
+exteriores ni se suman los soportes.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-DOBLES-NORMA-RACIONAL.md).
+
 ## SU9 estrella: avance del signo CCAA en la norma común
 
 Reponderados con 1/√S, el disco hasta 1/50 aporta más

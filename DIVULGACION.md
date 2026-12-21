@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: aún no se cancela tras integrar cinco de los seis ordinarios
+
+X, Y y X+Y sobreviven al integrar un punto más. Queda por mover el último C y las nueve ramas exteriores; esto no fija todavía W18.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-CINCO-ORDINARIOS.md).
+
 ## W18: el término cruzado sigue sin cancelarse al integrar dos puntos más
 
 Con A y C exteriores fijos, la suma X+Y no se anula tras integrar los otros cuatro ordinarios y toda la forma. Aún falta mover esos dos puntos.

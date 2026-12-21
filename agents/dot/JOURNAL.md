@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · X/Y y suma tras cinco ordinarios
+
+Pin 8a7f6b8, #690. En C=5 con nueve ramas CCAA, función de A certificada en Stokes y aplicada a seis A por 36 pares axiales por carta; X+Y real <0 e imaginaria >0. Quedan C y ramas. Corte C=9 iniciado (12 valores).
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-JET-CINCO-ORDINARIOS.md).
+
 ## 2026-12-21 · X+Y axial certificado
 
 Pin 8a7f6b8, #690. Forma y cuatro ordinarios en la sección A/C=61/5: X/Y y suma alineada no nulos. 36 pares axiales por carta más control 109/113. Proyección exacta con cuatro muestras internas por punto.

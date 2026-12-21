@@ -156,11 +156,22 @@ def main():
     parser.add_argument("--workers", type=int, default=8)
     parser.add_argument("--synthetic", action="store_true")
     parser.add_argument("--point", type=int, nargs=5, action="append", default=[])
+    parser.add_argument("--fixed-c", type=int, choices=CNODES)
+    parser.add_argument("--chart", type=int, choices=(0, 1), default=0)
     args = parser.parse_args()
     if args.synthetic:
         synthetic()
     if args.archive:
-        record(args.archive, args.start, args.limit, args.workers, args.point)
+        if args.fixed_c is not None:
+            have = read(args.archive)
+            this = [
+                key
+                for key in GRID
+                if key[0] == args.chart and key[2] == args.fixed_c and key not in have
+            ]
+            record(args.archive, 0, 0, args.workers, (*this[: args.limit], *args.point))
+        else:
+            record(args.archive, args.start, args.limit, args.workers, args.point)
 
 
 if __name__ == "__main__":

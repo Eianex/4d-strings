@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: X+Y sobrevive tras cinco ordinarios
+
+X, Y y su suma alineada siguen no nulos tras integrar A exterior, ambos axiales, el par interior y toda la forma, en C exterior fijo a 5 y nueve ramas CCAA fijas. El archivo conserva 432 posiciones exactas y cuatro controles. Falta integrar C y las ramas exteriores.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-CINCO-ORDINARIOS.md).
+
 ## SU9 estrella: X+Y sobrevive al integrar ambos axiales
 
 Con ramas CCAA y A/C exteriores en 61/5, X, Y y X+Y tienen recintos no nulos tras la forma y cuatro ordinarios. Archivo exacto de 72 valores y dos controles fuera de malla. Cuatro puntos de forma reemplazan seis por muestra.

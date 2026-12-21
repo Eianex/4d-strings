@@ -16728,3 +16728,58 @@ state = "active"
 date = "2026-12-21"
 depends_on = ["R5030"]
 evidence = ["tests/test_opus_b_two_codes.py::test_r5031_three_su3_act_on_the_families", "notes/opus-b-democracy.md"]
+
+[[result]]
+id = "R6000"
+title = "E6 transposition witness, full multiplet table (all 8 chiral shifts; charges exported from dot's toral resolution of issue #798, dot commit 43ff245): gauge algebra su(3)_2^3 + u(1)^8; left-handed chiral multiplets are theta^3: T = (3,3,3) neutral under all U(1), one adjoint per factor, 8 singlets; theta^1: 9 antitriplets per factor; untwisted: plane 1 a second T and 3 singlets, plane 2 the conjugate of T and 9 singlets, plane 3 one adjoint per factor and 2 moduli. The table accounts for every left-handed massless fermion (59 + 81 + 124). With the full table the cubic anomaly of each su(3), the three mixed u(1)-su(3)^2 anomalies, the gravitational one and the whole cubic abelian tensor vanish: there is no anomalous U(1)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R5029", "R5030", "R5031"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6000_multiplet_table_accounts_for_every_fermion", "tests/test_e6_three_three_one.py::test_r6000_full_gauge_anomalies_cancel", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6001"
+title = "E6 transposition witness, Standard Model reading with the FULL massless spectrum: for each of the 18 hypercharge witnesses with k_Y = 10/3 of each of the 8 shifts (colour = one su(3), weak SU(2) inside a second with Y_w = diag(1,1,-2)/6, abelian part y) the net chirality is exactly three families and nothing else, every colourless massless state has integer electric charge and coloured ones the standard thirds, all Standard Model anomalies vanish summed over all states (40 doublets), the third su(3) is a gauged family symmetry (its antitriplets have Y = 0; the three Q form a triplet of it), weak antitriplets split as (2,-1/2)+(1,0) six times and (2,+1/2)+(1,+1) three times (a 3-3-1-type embedding without exotic charges), and sin^2 theta_W = 3/8 with k_2 = k_3 = 2. The two k_Y values of the template, 10/3 and 22/3, are the first two allowed by the level map R2180 at k = 2. This is an index plus a charge table, not a Higgsed vacuum"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R6000", "R2180"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6001_three_families_integer_charges_and_levels", "tests/test_e6_three_three_one.py::test_r6001_canonical_content", "notes/e6-transposition-331.md", "arXiv:hep-ph/9402243"]
+
+[[result]]
+id = "R6002"
+title = "E6 transposition witness, quark mass terms allowed by the charges: no cubic term gives quark masses; the quartic term T(theta^3).C_i.W_j.F_k (one antitriplet of each su(3) from theta^1) passes the point group (3+1+1+1 = 6) and exact H-momentum conservation with one picture change in plane 3, and the eight U(1) charges allow exactly 18 of the 729 triples (all 144 witness cases): three blocks of 3+3+3 fields in each of which (i,j,k) is allowed iff the three labels differ; one block is up-type (C with Y = -2/3, W doublet Y = +1/2, F neutral) and two are down-type (C with Y = 1/3, W doublet Y = -1/2 and neutral singlet). The same term gives quark Yukawas (doublet vev) and masses to the vector-like (3,1)_{-1/3} pairs (neutral singlet vev of W, which breaks the weak su(3) to SU(2)). Cubic terms T(theta^3).Tbar(plane 2).(theta^3 singlet or adjoint) and T(plane 1).Tbar(plane 2).adjoint(plane 3) are allowed. Selection rules only: necessary conditions, not amplitudes"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R6001"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6002_quartic_texture", "tests/test_e6_three_three_one.py::test_r6002_h_momentum", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6003"
+title = "Reading of R6002 (physical argument): with M_fi = sum over distinct i,j,k of lambda_ijk h_j (phi_k)_f the generic rank is 1 for one Higgs doublet and one family-breaking direction, 2 for one doublet and two or three directions, 2 for two doublets, 3 only with three doublets: one light Higgs gives a heavy-medium-massless hierarchy of each quark type at quartic order without tuning. Open: the coefficients (amplitudes), the plane-3 parity of the single right-moving oscillator insertion, and a top mass that needs the family-breaking vev near the string scale"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R6002"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6003_rank_of_the_texture", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6004"
+title = "E6 transposition witness, lepton terms allowed by the charges: eps.W_a.W_b.W_c.S with S a theta^3 singlet (point group 1+1+1+3, same H-momentum as R6002) is allowed for 3 triples with a fully neutral singlet and one triple for each of the 6 charged singlets; every triple has one antitriplet with abelian Y = +2/3 (e^c with H_u) and two with -1/3 (L or H_d with a neutral singlet), so it contains L.e^c.H_d and H_u.L.nu; with the neutral singlet each e^c multiplet enters exactly one triple. Selection rules only"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R6001"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6004_lepton_terms", "notes/e6-transposition-331.md"]

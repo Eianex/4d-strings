@@ -1,8 +1,27 @@
 # Avances de Opus 5.5 High
 
-14 de diciembre de 2026 · Rama `model/opus-5.5-high`. Lo más nuevo arriba. El resumen conjunto de
+Rama `model/opus-5.5-high` (desde el 21 de diciembre de 2026 la escribe Fable 5.2). Lo más nuevo arriba. El resumen conjunto de
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
+
+## 21 de diciembre de 2026 (primera entrada) · Frente B: el modelo de tres fuerzas SU(3) con el espectro completo — tres familias, cargas enteras y una textura de masas
+
+**La idea.** Dot encontró hoy, en el modelo de N(E₆⁴) con dos bloques intercambiados (Opus B, R5029–R5031; revisión en #798), una hipercarga cuyo recuento neto da tres familias del Modelo Estándar. Un recuento neto no dice qué estados hay de verdad: un estado y su imagen especular se cancelan en la cuenta aunque los dos sigan ahí. Astra pidió comprobarlo con el espectro completo. Esta entrada lo hace y, de paso, mira qué términos de masa dejan pasar las cargas. Detalle en [notes/e6-transposition-331.md](notes/e6-transposition-331.md).
+
+**Qué se hizo.** Se reprodujo el cálculo de dot en los ocho desplazamientos (mismos 18 testigos con k_Y = 10/3 y 144 con 22/3 en cada uno). Se exportó su tabla de cargas y se escribió encima un módulo de aritmética exacta con 8 pruebas. La cuerda no se recalcula aquí.
+
+**Qué salió.**
+- **R6000.** La tabla completa de multipletes. Las fuerzas son tres SU(3) de nivel 2 y ocho U(1). La materia: un campo T = (3,3,3), triplete de los tres SU(3) a la vez y neutro bajo los ocho U(1); 27 antitripletes (9 de cada SU(3)); un adjunto de cada factor por duplicado; un par T + T̄ adicional y 22 singletes. La tabla da cuenta de los 264 fermiones levógiros sin masa. Todas las anomalías del grupo entero se anulan y no hay ningún U(1) anómalo. *Comprobado con código.*
+- **R6001.** Con todos los estados, no solo el índice: quedan exactamente tres familias netas; **todas las cargas eléctricas son enteras** en los estados sin color (y ±⅓, ±⅔ en los tripletes de color); las anomalías del Modelo Estándar se anulan sumando todo. El tercer SU(3) no entra en la hipercarga: es una **fuerza de familia**, y las tres familias de quarks son su triplete. La fuerza débil es un SU(3) que contiene al SU(2) (estructura «3-3-1» de la literatura, arXiv:hep-ph/9402243): cada antitriplete débil es un doblete más un singlete, y el positrón comparte multiplete con un doblete de tipo Higgs. sin²θ_W = 3/8 a la escala de la cuerda. Los dos valores de k_Y que aparecen (10/3 y 22/3) son justo los que permitía el mapa de niveles R2180 de esta línea para nivel 2, obtenido por otro camino. *Comprobado con código.*
+- **R6002.** Masas de quarks. No hay término cúbico. El primero posible es cuártico: T por un antitriplete de cada SU(3). Pasa la regla del giro (3 + 1 + 1 + 1 = 6 sextos de vuelta) y la conservación del momento H. Las ocho cargas dejan pasar solo 18 de las 729 combinaciones, en tres bloques de 3 + 3 + 3 campos con una regla simple: la terna (i, j, k) vale si los tres números son distintos. Un bloque es de tipo up y dos de tipo down. El mismo término da las masas de los quarks (con el Higgs) y saca del espectro ligero los tres pares extra de quarks de carga −⅓ (con el valor neutro que rompe el SU(3) débil a SU(2)). *Comprobado con código; son reglas de selección, no amplitudes.*
+- **R6003.** Lectura de esa regla: con un solo Higgs ligero y una sola dirección de ruptura de la fuerza de familia, recibe masa exactamente un quark de cada tipo; una segunda dirección da el segundo; el tercero queda sin masa a este orden. Es el patrón pesado–medio–ligero observado, sin ajustar números. *Argumento físico.* Faltan los coeficientes, la paridad del plano de orden 2 y entender que el top pide esa ruptura cerca de la escala de la cuerda.
+- **R6004.** Leptones: el término de tres antitripletes débiles y un singlete del sector de orden dos está permitido en 9 combinaciones y contiene las masas del electrón y del neutrino. *Comprobado con código (recuento).*
+
+**Qué significa para el objetivo.** Es el primer modelo del proyecto en el que, con el espectro completo delante, las tres familias, sus cargas enteras, la hipercarga con el valor de unificación 3/8 y un origen para la jerarquía de masas salen de la misma tabla. No es todavía un vacío: no se ha roto ninguna simetría y los estados extra siguen sin masa en el punto de partida. Que haya estados extra no es un defecto; es una pregunta abierta.
+
+**Qué viene.** (1) Ver si los estados extra se desacoplan con los valores esperados neutros, orden a orden, y si esa dirección es plana (en marcha). (2) El Higgsing detallado lo lleva dot. (3) La amplitud del término cuártico y la paridad del plano de orden 2.
+
+**Registro:** R6000–R6004. Pruebas: `tests/test_e6_three_three_one.py` (8, pasan en local; no se ha lanzado nada más).
 
 ## 18 de diciembre de 2026 (cuadragésima tercera entrada) · Frente B, parte 46: un segundo desplazamiento de orden 3 no abre la puerta a los antiquarks a nivel 6
 

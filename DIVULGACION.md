@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## W18: de unas pocas formas a una región completa
+
+El nuevo cálculo certifica una región de formas más de mil
+veces mayor que la caja interior anterior. Cada trozo de
+esa región aporta con signo positivo; todavía no está
+resuelto qué ocurre fuera de ella y del borde.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-SALTOS.md).
+
 ## W18: un cálculo verificable más rápido
 
 El mismo control se puede repetir en menos tiempo y ya

@@ -1,12 +1,20 @@
 """Cellwise Stokes reduction of CCAA, with numerical boundary quadrature."""
 
 import argparse
+from concurrent.futures import ProcessPoolExecutor
 from functools import cache
 
 import numpy as np
-from flint import acb, arb, ctx
+from flint import acb, arb, ctx, fmpq
 from opus_b46_su9_neutral_g5_four_cauchy import a_moments, b_moments, densities
-from opus_b46_su9_neutral_g5_four_cauchy_balls import a_periods, exterior, inflate
+from opus_b46_su9_neutral_g5_four_cauchy_balls import (
+    a_periods,
+    exterior,
+    inflate,
+    mul,
+    powers_bound,
+    series,
+)
 from opus_b46_su9_neutral_g5_four_cauchy_compact import bounded_a_periods, rf_rd, weights
 from opus_b46_su9_neutral_g5_four_cauchy_radial import radial_periods
 from scipy.special import elliprd, elliprf, roots_legendre
@@ -118,7 +126,7 @@ def boundary_moments(t, n, radius=2.5):
     return integral + out
 
 
-def geometry_ball(b, others, radius):
+def geometry_ball(b, others, radius, *, neighbor=False):
     """Validated branch decisions for nondegenerate real contour geometry."""
     pi = arb.pi()
     whole = 2 * pi
@@ -144,7 +152,7 @@ def geometry_ball(b, others, radius):
             raise ValueError("angle straddles the chart seam")
         return theta
 
-    for d, e in zip(diffs, diffs[::-1], strict=True):
+    for ordinal, (d, e) in enumerate(zip(diffs, diffs[::-1], strict=True)):
         normal = d / abs(d)
         height = proj(normal, b) + abs(d) / 2
         if abs(height) > radius:
@@ -170,7 +178,8 @@ def geometry_ball(b, others, radius):
         else:
             raise ValueError("split at collinear chart")
         if has_line and hi > lo:
-            yield ("line", foot + lo * tangent, foot + hi * tangent, (hi - lo) * tangent)
+            piece = ("line", foot + lo * tangent, foot + hi * tangent, (hi - lo) * tangent)
+            yield (*piece, ordinal) if neighbor else piece
         elif has_line and not (hi < lo or hi == lo):
             raise ValueError("unresolved line length")
         angle = normal.arg()
@@ -183,7 +192,8 @@ def geometry_ball(b, others, radius):
         z = radius * acb(0, (lo + hi) / 2).exp()
         diff = [proj(d, z - b) - abs(d) ** 2 / 2 for d in diffs]
         if all(x < 0 for x in diff):
-            yield ("arc", lo, hi, hi - lo)
+            piece = ("arc", lo, hi, hi - lo)
+            yield (*piece, -1) if neighbor else piece
         elif not any(x > 0 for x in diff):
             raise ValueError("arc side unresolved")
 
@@ -214,21 +224,67 @@ def certified_gauss(f, bound, n):
     return panel(arb(1) / 2, arb(1) / 2, 0)
 
 
-def boundary_ball(t, radius, n, radial_order=22):
+def boundary_ball(t, radius, n, radial_order=22, *, fixed=False, jumps=False, arc_jumps=False):
     """Certified Stokes using geometric analytic-disk bounds."""
     g, moment = bounded_a_periods(t)
     branches = [acb(0), acb(1), t]
-    totals = [exterior(branches, g, moment, 1 / radius, arb("0.8"), m) for m in (0, 1)]
+    totals = (
+        [acb(0), acb(0)]
+        if arc_jumps
+        else [exterior(branches, g, moment, 1 / radius, arb("0.8"), m) for m in (0, 1)]
+    )
     jj = acb(0, 1)
     sixth = arb(1) / 6
 
+    refs = [acb(0), acb(1), t.mid()] if fixed else branches
+    drift = abs(t - t.mid()).upper() if fixed else arb(0)
     for k, b in enumerate(branches):
-        d, e = (c - b for j, c in enumerate(branches) if j != k)
+        b0 = refs[k]
+        other = [c for j, c in enumerate(branches) if j != k]
+        rest = [c for j, c in enumerate(refs) if j != k]
+        d, e = (c - b for c in other)
+        d0, e0 = (c - b0 for c in rest)
+        reach = radius + abs(b0)
+        if fixed:
+            if not drift < min(abs(d0).lower(), abs(e0).lower(), (radius - abs(b0)).lower()) / 2:
+                raise ValueError("the reference cell does not isolate a moving branch")
+            shift = abs(b - b0)
+            kappa = max(
+                (
+                    arb(1) / 2 + shift / abs(dd) + reach * abs(dd - dd0) / (abs(dd) * abs(dd0))
+                ).upper()
+                for dd, dd0 in ((d, d0), (e, e0))
+            )
+        else:
+            kappa = arb(1) / 2
+        if not kappa < 1:
+            raise ValueError("radial path outside the right half-plane chart")
+        gap = 1 - kappa
         s0 = d * e
         eta0 = s0 / abs(s0)
         cb, cd, ce = b.conjugate(), d.conjugate(), e.conjugate()
-        for kind, start, end, step in geometry_ball(b, (d + b, e + b), radius):
-            # The callbacks below run synchronously in this segment.
+        ids = [j for j in range(3) if j != k]
+        outline = []
+        for kind, start, end, step, ordinal in geometry_ball(b0, rest, radius, neighbor=True):
+            if arc_jumps and kind == "arc":
+                parts = 1 + int(float(abs(step).upper()))
+                for i in range(parts):
+                    outline.append(
+                        (
+                            kind,
+                            start + i * step / parts,
+                            start + (i + 1) * step / parts,
+                            step / parts,
+                            ordinal,
+                        )
+                    )
+            else:
+                outline.append((kind, start, end, step, ordinal))
+        for kind, start, end, step, ordinal in outline:
+            use_jump = (jumps and kind == "line") or (arc_jumps and kind == "arc")
+            if use_jump and kind == "line" and k > ids[ordinal]:
+                continue
+
             def args(s, kind=kind, start=start, end=end, step=step):
                 if kind == "arc":
                     theta = (1 - s) * start + s * end
@@ -236,15 +292,55 @@ def boundary_ball(t, radius, n, radial_order=22):
                     return z, jj * step * z
                 return (1 - s) * start + s * end, step
 
-            def bounds(c, R, args=args, b=b, d=d, e=e, s0=s0, kind=kind, step=step):
+            if use_jump and kind == "line":
+                j = ids[ordinal]
+                normal = rest[ordinal] - b0
+                normal /= abs(normal)
+                pz, _ = args(arb(1) / 2)
+                jjumps, der, hmid, kabs = make_jump(
+                    pz, branches, k, j, normal, g, moment, radial_order
+                )
+            elif use_jump:
+                pz, _ = args(arb(1) / 2)
+                normal = (pz - b0).mid()
+                normal /= abs(normal)
+                if not ((pz - b) / normal).real > radius * abs(step) / 2:
+                    raise ValueError("arc cannot be kept on one logarithm chart")
+                inner = native(pz, b, d, e, normal, g, moment, radial_order)
+                outer = exterior_native(pz, branches, g, moment)
+                jjumps, der, hmid, kabs = match_native(inner, outer)
+            else:
+                jjumps, der, hmid, kabs = None, None, None, None
+
+            def bounds(
+                c,
+                R,
+                args=args,
+                b=b,
+                d=d,
+                e=e,
+                s0=s0,
+                kind=kind,
+                step=step,
+                b0=b0,
+                d0=d0,
+                e0=e0,
+                gap=gap,
+                jjumps=jjumps,
+                der=der,
+                hmid=hmid,
+                kabs=kabs,
+            ):
                 z, dz = args(c)
                 mid = z - b
                 # For every real contour center the cell conditions hold.
                 # This lower bound does not lose the correlated t geometry.
                 floor = (
-                    min(abs(d).lower(), abs(e).lower()) / 2 if kind == "line" else radius - abs(b)
+                    min(abs(d0).lower(), abs(e0).lower()) / 2
+                    if kind == "line"
+                    else radius - abs(b0)
                 )
-                near = max(floor.lower(), abs(mid).lower())
+                near = max(floor.lower(), abs(z - b0).lower()) - drift
                 growth = (abs(step) * R).exp() if kind == "arc" else arb(1)
                 move = abs(dz) * R * growth
                 if not move < near / 4:
@@ -252,7 +348,7 @@ def boundary_ball(t, radius, n, radial_order=22):
                 # For 0<=x<=1, |1-x*u0/d|/x >= |1-u0/d| and
                 # |d-u0|>=|u0| on this cell. Each normalized radial factor
                 # therefore changes by <1/4 in relative modulus on the disk.
-                lam = arb(3) / 8
+                lam = 3 * gap / 4
                 cap = abs(mid) + move
                 bot = near - move
                 qgap = (
@@ -266,12 +362,17 @@ def boundary_ball(t, radius, n, radial_order=22):
                 # two square roots in the radial L_j integral. At the real
                 # center the Carlson integral with Re(v),Re(w)>=1/2
                 # bounds L0 by 2 sqrt(2), L1 by (2/3) 2^(3/2).
-                root = arb(2).sqrt()
-                l0 = 8 * root / 3
-                l1 = 16 * root / 9
+                l0 = arb(8) / (3 * gap.sqrt())
+                l1 = l0 / (3 * gap)
                 h = (abs(moment - b * g) * l0 + abs(g) * cap * l1) / 2
                 t0 = 6 * weight / lam ** (10 * sixth)
                 t1 = 3 * l0 * weight / (2 * lam ** (10 * sixth))
+                if jjumps is not None:
+                    jump = max(abs(x).upper() for x in jjumps)
+                    change = max(abs(x).upper() for x in der)
+                    km = (bot * abs(s0) * qgap) ** (-2 * sixth) / abs(kabs)
+                    hm = (cap / abs(s0)).sqrt() * h
+                    return abs(dz) * growth / 2 * km * (jump + change * (hm + abs(hmid)))
                 return (
                     abs(dz)
                     * growth
@@ -282,10 +383,12 @@ def boundary_ball(t, radius, n, radial_order=22):
                     * (h * t0 + arb.pi() * cap / bot * t1)
                 )
 
-            def values(s, args=args, b=b, d=d, e=e, s0=s0, eta0=eta0, cb=cb, cd=cd, ce=ce):
+            def values(
+                s, args=args, b=b, d=d, e=e, s0=s0, eta0=eta0, cb=cb, cd=cd, ce=ce, kappa=kappa
+            ):
                 z, dz = args(s)
                 u = z - b
-                aa, bb = cell_ratio(u, d), cell_ratio(u, e)
+                aa, bb = cell_ratio(u, d, kappa), cell_ratio(u, e, kappa)
                 cu = u.conjugate()
                 yn, yp = radial_periods(
                     cu, cb, cd, ce, radial_order, slopes=(aa.conjugate(), bb.conjugate())
@@ -304,14 +407,133 @@ def boundary_ball(t, radius, n, radial_order=22):
                 )
                 return tuple(pref * (ll * y0 + lr * y1) for y0, y1 in zip(yn, yp, strict=True))
 
-            pair = certified_gauss(values, bounds, n)
+            if use_jump:
+
+                def jump_value(
+                    s,
+                    args=args,
+                    b=b,
+                    d=d,
+                    e=e,
+                    normal=normal,
+                    jjumps=jjumps,
+                    der=der,
+                    hmid=hmid,
+                    kabs=kabs,
+                ):
+                    z, dz = args(s)
+                    kk, hh, _ = native(z, b, d, e, normal, g, moment)
+                    return tuple(
+                        dz / (2 * jj) * kk / kabs * (x + y * (hh - hmid))
+                        for x, y in zip(jjumps, der, strict=True)
+                    )
+
+                pair = certified_gauss(jump_value, bounds, n)
+            else:
+                pair = certified_gauss(values, bounds, n)
             totals = [x + y for x, y in zip(totals, pair, strict=True)]
     return totals
 
 
-def cell_ratio(u, d):
+def native(z, b, d, e, normal, g, moment, order=None):
+    """Common analytic powers on the half-plane normal to a fixed interface."""
+    u = z - b
+    a, e1 = u / d, u / e
+    v, w = 1 - a, 1 - e1
+    s0 = d * e
+    mid = s0.mid()
+    uu = u / normal
+    if not (uu.real > 0 and (s0 / mid).real > 0 and v.real > 0 and w.real > 0):
+        raise ValueError("interface crosses a logarithm chart")
+    lu = normal.log() + uu.log()
+    ll = mid.log() + (s0 / mid).log()
+    lp = lu + ll + v.log() + w.log()
+    k = (-lp / 3).exp()
+    root = (lp / 2).exp()
+    f, rd = rf_rd(v, w)
+    h = ((lu - ll) / 2).exp() * ((moment - b * g) * f - g * u * rd / 3)
+    if order is None:
+        return k, h, root
+    t0, t1 = radial_periods(u, b, d, e, order, slopes=(a, e1))
+    vv = [x * (lu / 6 - 5 * ll / 6).exp() for x in t0]
+    ww = [x * (2 * lu / 3 - 4 * ll / 3).exp() for x in t1]
+    psi = [k * (h * x.conjugate() - arb.pi() * y.conjugate()) for x, y in zip(vv, ww, strict=True)]
+    return k, h, root, vv, psi
+
+
+def make_jump(z, branches, i, j, normal, g, moment, order):
+    b, c = branches[i], branches[j]
+    d, e = (x - b for k, x in enumerate(branches) if k != i)
+    f, h = (x - c for k, x in enumerate(branches) if k != j)
+    return match_native(
+        native(z, b, d, e, normal, g, moment, order), native(z, c, f, h, -normal, g, moment, order)
+    )
+
+
+def match_native(inner, outer):
+    kb, hb, rb, vb, pb = inner
+    kc, _, rc, vc, pc = outer
+    initial = [x - y for x, y in zip(pb, pc, strict=True)]
+    deriv = [kb * x.conjugate() - kc * rb / rc * y.conjugate() for x, y in zip(vb, vc, strict=True)]
+    return initial, deriv, hb, kb
+
+
+def exterior_native(z, branches, g, moment, n=32):
+    """Primitives on the exterior, V,W chosen to vanish at infinity."""
+    w = 1 / z
+    W = arb("0.8")
+    q = abs(w) / W
+    if not q < 1:
+        raise ValueError("outside the exterior analytic chart")
+    low = arb(1)
+    derivative = arb(0)
+    for b in branches:
+        margin = 1 - abs(b) * W
+        if not margin > 0:
+            raise ValueError("branch outside exterior expansion")
+        low *= margin
+        derivative += abs(b) / margin
+    mh, _, mc = powers_bound(low)
+    mu = abs(g) + W * mh * (abs(g) * derivative / 2 + abs(moment))
+    small, c0, c = series([-b for b in branches], acb(1), n)
+    ell = [2 * x / (2 * j + 1) for j, x in enumerate(small)]
+    u = [
+        (g * x - moment * y) / (2 * j - 1)
+        for j, (x, y) in enumerate(zip(small, [acb(0)] + small[:-1], strict=True))
+    ]
+    cl = mul(c, ell)
+
+    def evaluate(coeff, sup, pole=None):
+        out = acb(0)
+        for j in reversed(range(n)):
+            out = out * w + (coeff[j] if pole is None else coeff[j] / (j + pole))
+        er = sup * q**n / (1 - q) / (1 if pole is None else n + pole)
+        return inflate(out, er)
+
+    # The branch choices below are coherent on this one arc midpoint.
+    L = acb(0)
+    for b in branches:
+        v = 1 - b * w
+        if not v.real > 0:
+            raise ValueError("outside the exterior branch chart")
+        L += v.log()
+    mid = w.mid()
+    logw = mid.log() + (w / mid).log()
+    root = ((L - 3 * logw) / 2).exp()
+    k = (logw - L / 3).exp()
+    h = (-logw / 2).exp() * evaluate(u, mu)
+    vv, ww = [], []
+    for m in (0, 1):
+        p = arb(3) / 2 - m
+        vv.append(-(p * logw).exp() * evaluate(c, mc, p))
+        ww.append(((2 - m) * logw).exp() * evaluate(cl, 2 * mc * mh, 2 - m))
+    psi = [k * (h * x.conjugate() - arb.pi() * y.conjugate()) for x, y in zip(vv, ww, strict=True)]
+    return k, h, root, vv, psi
+
+
+def cell_ratio(u, d, kappa):
     v = u / d
-    hi = min(v.real.upper(), arb(1) / 2)
+    hi = min(v.real.upper(), kappa)
     lo = v.real.lower()
     return acb(lo.union(hi), v.imag)
 
@@ -340,6 +562,65 @@ def scan():
     )
 
 
+def tile_worker(task):
+    """Integer rounded-down certificate for one exact rational shape tile."""
+    ctx.prec = 96
+    ix, iy, segments, span_text = task
+    span = fmpq(span_text)
+    width = span / segments
+    x = fmpq(1, 3) - span + (2 * ix + 1) * width
+    y = fmpq(1, 4) - span + (2 * iy + 1) * width
+
+    def floor_scaled(a):
+        return int((a.lower() * 10**12).lower().floor().unique_fmpz())
+
+    def prove(x, y, width, depth):
+        t = acb(arb(arb(x), arb(width)), arb(arb(y), arb(width)))
+        if not (abs(1 - t) < 1 and abs(t) < abs(1 - t) and t.imag > 0):
+            raise ValueError("outside the stated reduced chart")
+        try:
+            ii, q = weights(t)
+            b = boundary_ball(t, arb(5) / 2, 9, 16, fixed=True, jumps=True, arc_jumps=True)
+            jj = sum(a * c for a, c in zip(q, b, strict=True)).real
+            even = 2 * ii / 9 + jj / 6
+            if even > 0:
+                weight = abs(t * (1 - t)).upper() ** fmpq(-5, 3)
+                return (
+                    floor_scaled(even),
+                    floor_scaled(even.lower() * weight * 4 * arb(width) ** 2),
+                    1,
+                )
+        except (ValueError, ArithmeticError):
+            if depth == 2:
+                raise
+        if depth == 2:
+            raise ValueError("shape tile sign unresolved")
+        w = width / 2
+        a = [prove(x + u, y + v, w, depth + 1) for u in (-w, w) for v in (-w, w)]
+        return min(row[0] for row in a), sum(row[1] for row in a), sum(row[2] for row in a)
+
+    return prove(x, y, width, 0)
+
+
+def cover(workers, size, span):
+    grid = [(i, j, size, span) for i in range(size) for j in range(size)]
+    if workers == 1:
+        rows = list(map(tile_worker, grid))
+    else:
+        with ProcessPoolExecutor(max_workers=workers) as pool:
+            rows = list(pool.map(tile_worker, grid, chunksize=8))
+    print(
+        "tiles",
+        sum(r[2] for r in rows),
+        "density lower",
+        arb(min(r[0] for r in rows)) / 10**12,
+        "integral lower",
+        arb(sum(r[1] for r in rows)) / 10**12,
+        flush=True,
+    )
+    assert min(r[0] for r in rows) > 0 and sum(r[1] for r in rows) > 0
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
@@ -348,7 +629,23 @@ def main():
     parser.add_argument("--certify-real", action="store_true")
     parser.add_argument("--certify-near", action="store_true")
     parser.add_argument("--scan", action="store_true")
+    parser.add_argument("--cover", type=int, metavar="WORKERS")
+    parser.add_argument("--certify-jumps", action="store_true")
+    parser.add_argument("--cover-span", default="3/250")
+    parser.add_argument("--cover-size", type=int, default=32)
     args = parser.parse_args()
+    if args.cover:
+        cover(args.cover, args.cover_size, args.cover_span)
+        return
+    if args.certify_jumps:
+        ctx.prec = 96
+        t = acb(arb(1) / 3, arb(1) / 4)
+        moments = boundary_ball(t, arb(5) / 2, 9, 16, fixed=True, jumps=True, arc_jumps=True)
+        i, q = weights(t)
+        ratio = sum(x * y for x, y in zip(moments, q, strict=True)).real / i
+        print("jump J/I endpoints", ratio.lower(), ratio.upper(), flush=True)
+        assert arb("0.117") < ratio < arb("0.121")
+        return
     if args.scan:
         scan()
         return

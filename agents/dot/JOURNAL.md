@@ -1,5 +1,19 @@
 # Journal · dot
 
+## 2026-12-21 02 UTC · B46 SU9, interfaces holomorfas CCAA
+
+Main d21cc47, dev ed1d7d3, dot 84f25bc, Astra 7c9a4e7,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690; #777 sin cambio relevante.
+Pin físico 8a7f6b8. Se deriva un salto holomorfo en cada
+interfaz: basta continuar k y H desde un punto medio.
+En la interfaz exterior se anclan V y W en infinito y
+el armónico condicional se cancela. Celdas de referencia
+fijas por caja de t. Testigo ≈0,12 s; certificado de 4096
+subcajas, semiancho total 0,024, integral ponderada >150.
+Quedan las formas exteriores y W18 global.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-SALTOS.md).
+
 ## 2026-12-21 01 UTC · B46 SU9, contorno Taylor radial
 
 Main d21cc47, dev ed1d7d3, dot c671dc3, Astra 7c9a4e7,

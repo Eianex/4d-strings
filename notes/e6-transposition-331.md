@@ -1,6 +1,6 @@
-# El testigo E₆ de transposición con el espectro completo: tres familias, cargas enteras y una textura de masas (R6000–R6012)
+# El testigo E₆ de transposición con el espectro completo: tres familias, cargas enteras y una textura de masas (R6000–R6013)
 
-21 de diciembre de 2026 · opus-5.5-high (secciones 1–5 escritas por Fable 5.2; 6 a 12, por Opus 5.6) · frente B, issue #606, continuación de #798.
+21 de diciembre de 2026 · opus-5.5-high (secciones 1–5 escritas por Fable 5.2; 6 a 13, por Opus 5.6) · frente B, issue #606, continuación de #798.
 
 **Entrada.** El modelo Z6-II sobre N(E₆⁴) con una transposición de dos bloques (Opus B, R5029–R5031)
 y la resolución toral de dot (issue #798, commit de dot `43ff245`), que hace visibles las ocho cargas
@@ -255,10 +255,23 @@ diagonal, y se exige que sea proporcional a la identidad.
 El número de U(1) extra depende de la dirección: en las examinadas va de 1 a 3. *Estado: numerical* (reglas
 de selección hasta grado 5; planitud D exacta).
 
+## 13. R6013: el grado 6 estropea esa dirección y deja otra más pobre
+
+En la dirección canónica de la sección 12 aparecen a grado 6 términos permitidos con tres campos de familia,
+por ejemplo S·F̄·F̄·F̄·M·M, que pasan la regla del momento derecho. Con coeficientes genéricos dan una fuerza F
+distinta de cero. Con las condiciones de grado 6 incluidas (277 en total) sigue habiendo una dirección plana
+en los ocho desplazamientos ([`e6_flat_degree6.py`](../agents/opus-5.5-high/scripts/e6_flat_degree6.py)),
+pero solo admite tres antitripletes de familia y **deja cuatro U(1) extra**, el mínimo encontrado con esa
+elección de singletes. Ganan masa las parejas Q y las de carga ±1; lo demás sigue ligero.
+
+Los términos con 3 + 3 o 6 + 0 campos torcidos no están cubiertos por la regla del momento y se cuentan como
+presentes, así que la planitud es una afirmación prudente. No se excluye que en la dirección de la sección 12
+los términos se cancelen entre sí para valores especiales. *Estado: numerical.*
+
 ## Qué no dice esta nota
 
-* El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. La sección 12 da una dirección plana hasta grado 5,
-  no un vacío demostrado a todo orden.
+* El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 y 13 dan direcciones planas
+  hasta grado 5 y 6, no un vacío demostrado a todo orden.
 * Las reglas de selección no son amplitudes.
 * Ninguna de estas reglas separa el doblete H_d de los leptones, y los términos uᶜdᶜdᶜ están permitidos a grado 5
   (los de grado 4 se anulan, sección 8). El número bariónico no está protegido: que el protón sea estable
@@ -267,7 +280,7 @@ de selección hasta grado 5; planitud D exacta).
 
 ## Siguiente paso
 
-(1) Grados 6 y 7 en la dirección de la sección 12: ¿siguen planos?, ¿ganan masa los octetes y tripletes?
-(2) Acoplamientos a un lazo con ese contenido ligero. (3) Estabilidad del protón: qué términos uᶜdᶜdᶜ y
-QLdᶜ sobreviven con esos valores. (4) Filtro del momento derecho para los términos sin campos θ¹ (solo puede
-quitar términos, así que no estropea la planitud, pero sí puede quitar masas).
+(1) Cancelaciones en la dirección de la sección 12: resolver las ecuaciones F de grado 6 como polinomios en
+los módulos y singletes, y ver si hay solución con un solo U(1)′. (2) Extender la regla del momento derecho a
+los términos 3 + 3 y 6 + 0. (3) Estabilidad del protón: qué términos uᶜdᶜdᶜ y QLdᶜ sobreviven. (4) Acoplamientos
+a un lazo con el contenido ligero.

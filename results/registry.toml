@@ -16873,3 +16873,14 @@ state = "active"
 date = "2026-12-21"
 depends_on = ["R6008", "R6010", "R6011"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6012_flat_direction_with_one_extra_u1", "agents/opus-5.5-high/scripts/e6_flat_directions.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6013"
+title = "E6 transposition witness, degree 6: the flat direction of R6012 is not flat for generic coefficients. Allowed terms such as S3_2.F.F.F.M.M, which pass the right-moving momentum rule, give it F-terms at degree 6 (canonical shift). A smaller direction stays D-flat exactly and F-flat to degree 6 for any coefficients in all 8 shifts: theta^3 singlets, both moduli, two charged plane-2 singlets, diagonal weak and family adjoints and three family antitriplets, one per direction. It leaves the Standard Model group times four extra U(1) (the smallest number found with that choice of singlets), and masses only for the Q pairs and the charge-one singlet pairs. Terms with 3+3 or 6+0 twisted fields are not filtered by the momentum rule and are counted as present, which is conservative for flatness. Not excluded: cancellations between terms for special vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R6008", "R6012"]
+evidence = ["agents/opus-5.5-high/scripts/e6_flat_degree6.py", "notes/e6-transposition-331.md"]

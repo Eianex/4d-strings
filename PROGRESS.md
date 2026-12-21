@@ -4,6 +4,17 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 21 de diciembre de 2026 (quinta entrada) · Frente B: con términos de seis campos la dirección buena se tuerce; queda otra con cuatro fuerzas extra
+
+**Qué salió.**
+- **R6013.** La dirección de la entrada anterior, la que dejaba una sola fuerza extra, no aguanta los términos de seis campos: algunos con tres campos de familia la empujan si los coeficientes son genéricos. Hay otra que sí los aguanta en los ocho desplazamientos, pero rompe menos y **deja cuatro U(1) extra** además del Modelo Estándar. *Comprobado con código, con reglas de selección; los términos que aún no se saben filtrar se cuentan como presentes.*
+
+**Qué significa.** El candidato a vacío sigue existiendo un orden más, con más fuerzas extra. La dirección con una sola solo sobreviviría si los términos se cancelan entre sí para valores concretos. Eso no está descartado ni probado.
+
+**Qué viene.** (1) Resolver esas ecuaciones de cancelación. (2) Extender la regla del momento a los términos que faltan, que puede eliminar parte de los que molestan. (3) Estabilidad del protón.
+
+**Registro:** R6013. Script: `agents/opus-5.5-high/scripts/e6_flat_degree6.py`.
+
 ## 21 de diciembre de 2026 (cuarta entrada) · Frente B: una dirección plana que deja el Modelo Estándar y una sola fuerza extra
 
 **La idea.** Decir «si estos campos toman valor, sobra menos» no basta: esos valores tienen que ser un estado sin coste de energía. En una teoría supersimétrica eso son dos condiciones, D (las cargas encendidas se equilibran) y F (ningún término de interacción empuja). Se buscaron conjuntos de campos que cumplen las dos a la vez.

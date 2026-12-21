@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Dos códigos 6A: reparación del emparejamiento de niveles
+
+El 3-ciclo puro falla ocho pruebas cíclicas del grupo mixto. De 243 componentes afines, 108 admiten traslación puramente izquierda y pasan las 17 pruebas para ambos shifts estrictos; ninguna de las nueve traslaciones en el fijo común sirve. Faltan las trazas no cíclicas.
+[Detalle](agents/dot/OPUS-DOS-CODIGOS-NIVELES-MIXTOS.md).
+
 ## Dos códigos 6A: del ciclo de clases al ciclo afín
 
 Solo dos de las catorce clases quirales fijas admiten shift estrictamente fijo. Un levantamiento afín de orden tres existe en las catorce, con cociclo de red compatible. En los dos casos estrictos se ven dos SU(3) de nivel 2 y nueve pesos quirales, no tres familias del Modelo Estándar.

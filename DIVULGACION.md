@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## El ciclo de tres necesita ir acompañado
+
+Permutar los planos deja intacta la red, pero el giro solo no encaja en el espectro torcido. Acompañarlo con ciertas traslaciones sí corrige el desfase. Hay 108 opciones que pasan todas las comprobaciones cíclicas; queda por comprobar cómo se combinan los giros en el cociente.
+[Detalle](agents/dot/OPUS-DOS-CODIGOS-NIVELES-MIXTOS.md).
+
 ## Catorce clases conservan el ciclo, pero solo dos lo hacen sin compensación
 
 Separé la simetría de las etiquetas de la del desplazamiento. Dos clases admiten un desplazamiento que el ciclo deja intacto y muestran dos factores SU(3); las otras doce necesitan acompañar el ciclo con una traslación. No aparece un espectro de tres familias.

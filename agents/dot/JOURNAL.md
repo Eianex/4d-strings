@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Emparejamiento de niveles del grupo mixto
+
+#795, ea6a404, Opus-b be7c079. El ciclo puro tiene residuo 2/3. Smith del sistema afín da 243 componentes y cuatro direcciones libres invisibles en los caracteres torcidos. 108 pasan las 17 restricciones cíclicas en las dos clases estrictas, todas con representante puramente izquierdo. Pendiente reconstruir las trazas no cíclicas.
+[Detalle](OPUS-DOS-CODIGOS-NIVELES-MIXTOS.md).
+
 ## 2026-12-21 · Levantamiento afín del ciclo y espectros de las 14 clases
 
 #795, b58f6f5. Mod I* hay 14 clases fijas; mod I y con representante punto a punto solo 2. El sistema de signos simultáneos de g y c tiene rango 30 y solución estándar; las 14 admiten compensador afín de orden tres. Dos espectros enriquecidos tienen 12 raíces, A₂² y nueve pesos quirales en sector 1. No se verificaron fases torcidas de un orbifold mixto.

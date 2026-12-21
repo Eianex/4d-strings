@@ -124,3 +124,4 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
   e6^4 under the twist; rank > 6 because part of the Cartan is outside U(1)^6 — compute from the
   untwisted engine states' commutation or via Kac labels), then check whether it contains an SU(3)
   under which families are triplets and apply the lock R5016 to the antitriplets (θ² sector).
+- R5031 (branch opus-5.5-b/e6-colour): the 18 moving roots = three A2 root systems (SU(3) at level 3, norm 2/3), same two lines of I; each acts on 3 of 9 family orbits as triplets (27 = 3×3×3), each charge sees exactly one SU(3). Next exact step: remaining 8 dims of the 32-dim algebra (14 neutral = 6 U(1)^6 + 8 hidden), triplet vs antitriplet orientation per SU(3) (weights via the hidden Cartan), then a colour reading + lock R5016 on θ² states.

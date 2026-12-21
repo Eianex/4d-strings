@@ -285,6 +285,13 @@ bloques permutados de A29 (frente A).
   componentes no se mueven. Es el primer modelo con D₁ = 3 cuyas familias de puntos fijos sienten una
   fuerza no abeliana. Falta identificar el grupo (parte de su Cartan está fuera de U(1)⁶) y ver si se
   puede leer como color.
+* **R5031 (motor exacto).** Esas 18 raíces son **tres SU(3)**: tres grupos de 6, cada uno un sistema de
+  raíces A₂ (norma 2/3, productos ±1/3 y ±2/3, es decir, ángulos de 60°, 120° y 180°; norma 2/k con k = 3,
+  nivel 3 como en A29), todos apoyados en las mismas dos rectas de I. Cada SU(3) mueve 3 de las 9 órbitas
+  como tripletes: 27 = 3 SU(3) × 3 tripletes × 3. Cada carga de familia siente exactamente uno de los tres
+  SU(3) (no es el patrón de la trinificación, donde cada estado siente dos). Quedan por identificar las 8
+  dimensiones restantes del álgebra de 32 y la orientación triplete/antitriplete. *Idea por comprobar:*
+  leer un SU(3) como color, con 9 cargas triplete por clase quiral.
 
 ## Qué significa
 

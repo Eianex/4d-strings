@@ -276,3 +276,52 @@ def test_r5029_scan_data():
     assert sum(d1.values()) == 96
     assert all(k.split("|")[3] in ("one-line", "mixed") and int(k.split("|")[2]) > 0 for k in d1)
     assert {k.split("|")[0] for k in d1} == {"(1, 1, 1, 1)", "(1, 1, 2)"}
+
+
+def test_r5031_three_su3_act_on_the_families():
+    """R5031: in the N(E6^4) transposition model the 18 family-moving roots split into three sets of
+    six, each an A2 root system (norm 2/3, mutual products +-1/3, +-2/3: angles 60/120/180 degrees,
+    level 3), all supported on the same two lines of I; each SU(3) acts on three of the nine family
+    orbits as triplets: 27 = 3 SU(3) x 3 triplets x 3 charges."""
+    from collections import Counter, defaultdict
+
+    import sympy as sp
+
+    from strings4d import front_b25 as f25
+    from strings4d import front_b39 as f39
+
+    m = _e6_d1_three_model((1, 1, 2))
+    r = f39.readout(m, next(iter(f25.chiral_shifts(m).values())))
+    gi = r["gram"].inv()
+    roots = [sp.Matrix([list(c)]) for c in r["roots"]]
+    fam = [tuple(sp.Matrix([list(q)])) for q, k in r["net"].items() if k == 3]
+    famset = set(fam)
+    orbit_of, orbits = {}, []
+    for q in fam:
+        if q in orbit_of:
+            continue
+        orb, stack = {q}, [q]
+        while stack:
+            x = stack.pop()
+            for c in roots:
+                y = tuple(sp.Matrix([list(x)]) + c)
+                if y in famset and y not in orb:
+                    orb.add(y)
+                    stack.append(y)
+        for y in orb:
+            orbit_of[y] = len(orbits)
+        orbits.append(orb)
+    acting = defaultdict(set)
+    for i, c in enumerate(roots):
+        for q in fam:
+            if tuple(sp.Matrix([list(q)]) + c) in famset:
+                acting[orbit_of[q]].add(i)
+    assert len(orbits) == 9 and all(len(o) == 3 for o in orbits)
+    sets = Counter(frozenset(v) for v in acting.values())
+    assert sorted(len(k) for k in sets) == [6, 6, 6] and sorted(sets.values()) == [3, 3, 3]
+    for k in sets:
+        sub = [roots[i] for i in k]
+        prods = Counter((a * gi * b.T)[0] for a in sub for b in sub)
+        assert prods == Counter({sp.Rational(2, 3): 6, sp.Rational(-2, 3): 6,
+                                 sp.Rational(1, 3): 12, sp.Rational(-1, 3): 12})
+        assert sp.Matrix.vstack(*sub).rank() == 2

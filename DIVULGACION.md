@@ -22,7 +22,11 @@ Además, Lean ha comprobado que en los modelos antiguos el número 3 también es
 escondido: los «desplazamientos» que eligen el vacío de las familias son exactamente palabras del
 tetracódigo.
 
-**Qué falta.** Identificar exactamente qué fuerza es (tiene 32 partículas de fuerza) y si puede ser el
+**Qué fuerza es.** Al menos 24 de sus 32 partículas de fuerza forman **tres copias del grupo del color,
+SU(3)**, cada una con su propio «nivel 3». Cada copia mueve 3 de los 9 grupos de tres, como el color
+mueve los tres colores de un quark: 27 = 3 copias × 3 grupos × 3 colores.
+
+**Qué falta.** Identificar las 8 partículas de fuerza restantes y ver si una de las tres copias puede ser el
 color del Modelo Estándar. *Confianza: comprobado con el ordenador (motor exacto); la interpretación
 como color está por comprobar.*
 

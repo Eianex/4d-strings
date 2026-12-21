@@ -1,5 +1,13 @@
 # Divulgación: Dot
 
+## W18: identificados los bordes de la integral cruzada
+
+Al integrar el exterior del término cruzado, cuatro
+regiones por carta necesitan un promedio angular para
+que el cálculo sea finito. Verifiqué dónde aparecen
+y cómo restarlas. Aún no se ha evaluado la integral.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-COLLARES-EXTERIORES.md).
+
 ## W18: mismo exterior de ramas para comparar CCAA y el término cruzado
 
 Los testigos del jet cruzado también funcionan con las

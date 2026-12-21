@@ -43,9 +43,9 @@ def matrix(data, right, prime):
     return lines, order
 
 
-def case(engine, right, header, order, info, S, prime):
+def case(engine, right, header, order, info, S, prime, *, inner=T, outer_h=F(3, 2)):
     opts, _, K = right
-    segment = tuple(0 if i in T else 1 if i in S else 2 for i in range(18))
+    segment = tuple(0 if i in inner else 1 if i in S else 2 for i in range(18))
     lines = list(header)
     # Independent Laurent powers of q1 (T) and q2 (S), packed without aliasing.
     low1 = high1 = 0
@@ -65,9 +65,9 @@ def case(engine, right, header, order, info, S, prime):
             high1 += max(degrees)
     assert high1 - low1 < STRIDE
     exact = []
-    for A in (T, S):
+    for A, h in ((inner, F(3, 2)), (S, outer_h)):
         base = sum(F(info["right_base"][i][j]) for i, j in combinations(sorted(A), 2))
-        d = F(3, 2) - len(A) - base
+        d = h - len(A) - base
         assert d.denominator == 1
         exact.append(int(d))
     assert low1 <= exact[0] <= high1

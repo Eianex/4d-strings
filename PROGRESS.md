@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: parte finita exterior del jet cruzado
+
+A ramas exteriores fijas sólo quedan cuatro collares
+tangenciales marginales por carta, uno por ordinario
+que llega al nodo. Los ocho modos de espín −1 son
+efectivos antes de integrar la forma y los interiores.
+La corrección de norma no contribuye a esos modos.
+Una resta angular por collar permite plantear la
+integral exterior, aún sin calcular su valor.
+[Prescripción](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-COLLARES-EXTERIORES.md).
+
 ## SU9 estrella: la corrección de norma del jet se separa
 
 Con las nueve ramas del testigo CCAA fijas, variar sólo

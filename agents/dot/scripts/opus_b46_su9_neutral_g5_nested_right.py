@@ -42,6 +42,7 @@ def verify_profile():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--verify-profile", action="store_true")
+    parser.add_argument("--tangential", action="store_true")
     args = parser.parse_args()
     data, _ = inputs()
     _, legs, momenta, gram, _ = data
@@ -101,7 +102,7 @@ def main():
 
     all_marks = frozenset(range(18))
 
-    def joint(inner, outer, drop):
+    def joint(inner, outer, drop, outer_degree=108):
         assert inner <= outer
         A = distributions(types(inner, drop))
         B = distributions(types(outer - inner, drop))
@@ -117,7 +118,7 @@ def main():
                     continue
                 w1, w2 = h_inner(a), h_outer(k)
                 mf[0], mf[1] = min(mf[0], w1), min(mf[1], w2)
-                if w2 == 108:
+                if w2 == outer_degree:
                     outer_count += n
                     if w1 == 108:
                         both_count += n
@@ -130,6 +131,19 @@ def main():
             key = next(i for i, p in enumerate(partition) if j in p), typ[j]
             keys.setdefault(key, j)
         return tuple(keys.values())
+
+    if args.tangential:
+        for X in ({3, 17}, {7, 16}):
+            S = T | X
+            for j in sorted(set(ORDINARY) - X):
+                U = S | {j}
+                ps = [3] + [d for d in drops((S, U - S, all_marks - U)) if d != 3]
+                rows = [joint(S, U, d, 144) for d in ps]
+                want = (501768, 95256) if j in (16, 17) else (408240, 163296)
+                assert rows[0] == ((F(3, 2), F(2)), *want)
+                assert all(nest for _, _, nest in rows)
+                print(sorted(X), j, list(zip(ps, rows, strict=True)), flush=True)
+        return
 
     excluded = set()
     for pair in combinations(ORDINARY, 2):

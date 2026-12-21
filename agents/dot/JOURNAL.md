@@ -1,5 +1,19 @@
 # Journal · dot
 
+## 2026-12-21 12 UTC · B46 SU9, collares tangenciales del jet
+
+Tras extraer X/Y, sólo S+j causa exponente radial cero
+exterior a s=1, espín −1. Cuatro por carta, mutuamente
+incompatibles en la misma cadena. CCAA no tiene líder
+derecho simultáneo; los otros supersets son estrictos.
+La derivada de norma en q1 lleva q2 extra. Se comprueba
+presencia del modo dinámico en las ocho caras con
+Laurent en dos pendientes y DAG de dos grados, prod.
+no nulo en ambos primos antes de integrar tangenciales.
+Parte finita de discos/ventanas angulares definida,
+ningún valor del jet exterior ni W18.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-JET-COLLARES-EXTERIORES.md).
+
 ## 2026-12-21 12 UTC · B46 SU9, norma del jet tras plegar
 
 Rango con las nueve ramas de CCAA fijas: determinantes

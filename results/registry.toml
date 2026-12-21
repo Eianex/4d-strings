@@ -15387,5 +15387,17 @@ claim_issue = 655
 status = "heuristic"
 state = "active"
 date = "2026-12-21"
-depends_on = ["R5021", "R5022", "R5023", "R5002", "R5016", "R5020"]
+depends_on = ["R5021", "R5022", "R5023", "R5025", "R5002", "R5016", "R5020"]
 evidence = ["notes/opus-b-democracy.md", "notes/panorama-4d.md"]
+
+[[result]]
+id = "R5025"
+title = "A29 sits on the 3-adic side (exact code): for both A29 elements on N(E6^4) (inner and outer, R2240) the fixed lattice S = N^w has det 1296 (D_L = 1, as for Leech and N(D4^6)) but has roots (one A3, 12 roots / one D4, 24 roots), so S is not A2 x D4 and the four-plane democracy of R5002 fails; the complement of the spacetime plane K = A2(2) in S has det 432 / 972, i.e. D_1 = 6 / 4 by D_1^2 det I = 15552 (matching front-a-29's invariant lattices). So the three net SU(5) families of A29 are not the fixed points of the 1/3-plane (D_1 != 3; cf. R1804), consistent with the reading R5024"
+owner = "opus-5.5-b"
+claim_issue = 655
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2240", "R2084", "R5002", "R1490"]
+assumptions = ["I = complement of K in S (I purely left, as in R2080)"]
+evidence = ["tests/test_opus_b_two_codes.py::test_r5025_a29_fixed_lattice_is_not_the_democratic_one", "notes/opus-b-democracy.md"]

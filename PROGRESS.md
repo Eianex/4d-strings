@@ -33,6 +33,9 @@ La diferencia es el número primo en el que se pegan.
   sin raíces del frente B (familias en los puntos fijos y el candado de los antiquarks) y el pegado en 3
   de A29 (gran unificación con adjunta y 5/3) se excluyen sobre los cuatro planos. Eso explica por qué
   cada construcción resuelve lo que a la otra le cuesta. *Argumento físico sobre piezas comprobadas.*
+- **R5025, comprobación en A29.** En el modelo real, la red fija del giro de A29 tiene raíces y el plano del
+  espacio-tiempo tiene 6 (o 4) puntos fijos por familia, no 3: sus 3 familias netas no son los puntos fijos.
+  A29 está del lado «3», como predice la lectura. *Comprobado con cálculo exacto.*
 
 **Qué significa.** Los primos 2 y 3 del punto de partida aparecen aquí como los cuerpos de los dos
 códigos que pegan las cuatro piezas. La pregunta pasa a ser concreta: un modelo que use el pegado en 3
@@ -41,7 +44,7 @@ para las fuerzas sin perder la cuenta de 3 familias del pegado en 2.
 **Siguiente.** Buscar ese modelo híbrido: piezas de tipo E₆ (pegado en 3) que contengan planos A₂(2)
 (pegado en 2) y comprobar qué sobrevive de las familias de puntos fijos.
 
-**Registro:** R5021–R5024.
+**Registro:** R5021–R5025.
 
 ## 18 de diciembre de 2026 (séptima entrada) · Frente B, parte 5 de Opus B: un solo toro hexagonal da el 1, el 3 y el 4
 

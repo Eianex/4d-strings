@@ -154,3 +154,35 @@ def test_r5023_two_primes_glue_the_four_planes():
         seen |= c
         comp.append(len(c))
     assert sorted(comp) == [24, 24]
+
+
+def test_r5025_a29_fixed_lattice_is_not_the_democratic_one():
+    """For both A29 elements (inner, outer) S = N^w has det 1296 like Leech / N(D4^6), but it has
+    roots (A3: 12, D4: 24), so S is not A2 x D4 (R2084) and the four-plane democracy fails: the
+    spacetime plane K = A2(2) has a complement of det 432 / 972, i.e. D1 = 6 / 4, not 3."""
+    import numpy as np
+    import sympy as sp
+
+    from strings4d import front_a29 as fa29
+    from strings4d import front_b43 as fb
+    from strings4d.leech import _int_row_reduce
+    from strings4d.niemeier_completion import GluedModelNiemeier
+
+    expected = {"inner": (12, 432, 6), "outer": (24, 972, 4)}
+    for case, (n_roots, det_c, d1) in expected.items():
+        elem, ku, kw, _ = fa29.cycle_element(case)
+        m = GluedModelNiemeier("E6^4", ku, kw, elem)
+        s, gs = fb.fixed_lattice(m)
+        _, f, _ = fb.ambient(m)
+        assert gs.det() == 1296
+        assert len(fb._vecs_of_norm(gs, 2)) == n_roots
+        k = sp.Matrix.vstack(m.ku, m.kw)
+        assert k * f * k.T == sp.Matrix([[4, -2], [-2, 4]])
+        a = s * f * k.T
+        den = sp.ilcm(*[sp.Rational(x).q for x in a])
+        mm = np.array([[int(x * den) for x in a.row(i)] for i in range(a.rows)], dtype=object)
+        _, u, rk = _int_row_reduce(mm)
+        comp = sp.Matrix(u[rk:]) * s
+        gc = comp * f * comp.T
+        assert gc.det() == det_c
+        assert sp.sqrt(sp.Rational(15552, det_c)) == d1

@@ -26,6 +26,10 @@ son partículas de fuerza (como los gluones). Con un solo primo no hay ninguna. 
 da familias muy simétricas sin fuerzas extra, y el pegado en 3 da fuerzas de gran unificación; poner los
 dos sobre los mismos cuatro planos cambia el carácter de la teoría.
 
+**Comprobación en el modelo real.** En A29, el plano del espacio-tiempo tiene 6 puntos fijos (no 3) y el
+cristal tiene partículas de fuerza extra: sus 3 familias salen por otro camino, no de los 3 puntos fijos.
+Está, como se esperaba, del «lado 3».
+
 **Por qué importa.** El proyecto empezó con la idea de que solo los primos 2 y 3 importan (6 = 2 × 3).
 Aquí aparecen de forma muy concreta: son los números con los que se cuenta en los códigos de las dos
 mejores construcciones. Lo siguiente es buscar un modelo que use los dos a la vez sin perder lo bueno de

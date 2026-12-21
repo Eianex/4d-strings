@@ -112,3 +112,4 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
   E6 ⊃ A2³), i.e. look at N(E6⁴) planes F = A2(2) and ask whether the 2-adic repetition structure of
   front B appears inside the 6A fixed lattice of the A29 element (compute S = N^w for the A29 element,
   its four A2(2) planes and glue type with front_b43.model_glue-like code).
+- R5025 (same PR #793): A29 inner/outer: S det 1296 but roots A3/D4; K-complement det 432/972 → D1 = 6/4. A29's 3 families are not fixed points; it lives on the 3-adic side (supports R5024). Test 17 s. Next: hybrid search — can an E6-type 3-adic glue coexist with a rootless S? (R5023 says not on the same four planes; look for the 3-glue between S and S-perp instead.)

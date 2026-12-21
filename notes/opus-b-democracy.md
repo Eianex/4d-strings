@@ -258,6 +258,7 @@ bloques permutados de A29 (frente A).
   nivel 3, gran unificación con adjunta) se excluyen sobre los cuatro planos: pegar en los dos primos
   crea raíces. Eso explica por qué cada construcción resuelve lo que a la otra le cuesta. No hay todavía
   un modelo con las dos mitades a la vez.
+* **R5025 (comprobación en el modelo real).** Para los dos elementos de A29 (interno y externo), la red fija S = N^w tiene det 1296, como en Leech y N(D₄⁶), pero **tiene raíces** (un A₃, 12 raíces; un D₄, 24). Así que no es A₂ ⊗ D₄ y la democracia de los cuatro planos no se da: el complemento del plano del espacio-tiempo tiene det 432 / 972, es decir D₁ = 6 / 4, no 3. Las 3 familias netas de A29 no son los puntos fijos del plano de ⅓: A29 vive en el lado 3-ádico, como dice R5024. *Cálculo exacto.*
 
 ## Qué significa
 

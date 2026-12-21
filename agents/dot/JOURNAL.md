@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-21 06 UTC · B46 SU9, máscaras y solapamiento X/Y
+
+Sobre dot 8ce562f y pin 8a7f6b8: 4096 pisos verificados,
+todas las ternas coloridas y todos los subconjuntos de
+ordinarios. Exponentes mínimos de espín cero (1, 2, 3, 4, 5, 6, 9)
+con (17, 26, 10, 2, 4, 4, 1) máscaras respectivas por terna.
+Sólo CCAA con cuatro al primer orden. En una misma terna
+D_R ⊂ E_X∩E_Y ⊂ B_R, y el límite líder de la
+intersección coincide con el de CCAA por la cota absoluta
+en la diferencia. No cubre costuras con ternas distintas,
+sublíderes o exterior de W18.
+[Censo](OPUS-B46-SU9-ESTRELLA-F19-CENSO-RADIAL-ORDINARIOS.md).
+
 ## 2026-12-21 06 UTC · B46 SU9, signo global CCAA y corte común
 
 Main d21cc47, dev ed1d7d3, dot 78703a6, Astra 5f94f4b,

@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## W18: qué contribuciones pueden competir al mismo orden
+
+Se comprobaron las 64 formas de elegir ordinarios en cada
+una de las 64 ternas. Sólo 17 por terna pueden aportar al
+primer orden sin giro neto; CCAA es la única con cuatro
+ordinarios. Los demás aportes de ese orden todavía pueden
+compensarla al sumar W18.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CENSO-RADIAL-ORDINARIOS.md).
+
 ## W18: una de las contribuciones no se cancela
 
 Ya se calcularon las franjas que faltaban. Después de sumar

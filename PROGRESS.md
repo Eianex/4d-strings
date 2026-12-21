@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: censo completo de máscaras en las ternas
+
+En 4096 cortes se comprueba que sólo 17 máscaras por terna
+entran en el primer orden radial con espín cero: vacía, los
+15 pares y CCAA. Los dos pares cruzados llegan mediante
+su primera corrección normal. Para una misma terna, su
+intersección por diámetros tiene el límite líder CCAA.
+No se resuelve el empalme entre ternas distintas ni W18.
+[Censo](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CENSO-RADIAL-ORDINARIOS.md).
+
 ## SU9 estrella: parte par CCAA positiva tras integrar toda la forma
 
 Las tres franjas finales tienen cotas firmadas sin huecos. La

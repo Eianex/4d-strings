@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Completar el tetracódigo sí es posible, pero cambia el tres por nueve
+
+Un cambio de red que conserva el giro permite completar el pegado. Los cuatro planos vuelven a tener la misma degeneración, pero ahora es nueve, no tres. Es una forma concreta de localizar el coste del pegado completo.
+[Detalle](agents/dot/OPUS-DOS-CODIGOS-TETRACODIGO-VECINO.md).
+
 ## El pegado parcial del 2 y el 3 sí cabe en un mismo modelo 6A
 
 Al cambiar qué plano representa al espaciotiempo sin tocar el giro, el pegado del 2 conserva la repetición y el del 3 entra con una sola línea. Esa línea distingue uno de los cuatro planos. No recupera toda la simetría ni da por sí sola el Modelo Estándar.

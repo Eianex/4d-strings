@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Tetracódigo completo por dos vecinos de índice 3
+
+#795, Opus-b be7c079, testigo b8cf13d. Ambos vecinos conservan w y K, tienen raíces E₆⁴ con w interno a cada bloque, fijo D₄² y Narain I′=E₆(2), H1, (D₁²,D₂²,D₃²)=(81,81,4). 80 cosets; un espectro por vecino, no SM. El límite R5026 con D₁=3 queda intacto.
+[Detalle](OPUS-DOS-CODIGOS-TETRACODIGO-VECINO.md).
+
 ## 2026-12-21 · Repetición binaria y línea ternaria realizadas
 
 Opus-b be7c079, PR #793–794. Clasifiqué los 39 patrones de alcance; 554 planos primitivos en S de N(A₂¹²), D_L=3, 384 con complemento A₂(2)³: 216 repetición, 162 mixto, 6 una línea. Testigo par unimodular y H1, (D₁²,D₂²,D₃²)=(9,9,4), D₁ marcado (3,3,3,9). Chequeo de espectro en un coset, no SM. Refuerza el límite del tetracódigo con una realización parcial y una obstrucción al 3-ciclo interno.

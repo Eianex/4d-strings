@@ -200,7 +200,7 @@ python "$f" 1/160 1/25 3/100 3/50 --grid 27 24 --depth 3 --negative-floor 230000
 ```
 
 
-## Qué queda sin certificar
+## Reducción a tres franjas
 
 Para comprobar la cobertura se toma el producto de todos los
 cortes racionales de la tabla y los bordes de la carta. Una
@@ -209,7 +209,7 @@ $(1-x_{\max})^2+y_{\min}^2≥1$. Las celdas que no pasan
 esa prueba se asignan a un bloque a lo sumo una vez; el
 disco $r≤0,02$ se contabiliza aparte con el puente firmado.
 
-En la mitad superior quedan sin contabilizar, fuera de ese disco, las franjas
+Fuera del disco quedan tres franjas en la mitad superior:
 
 - `[3/200,1/40] × [0,3/100]`.
 - `[1/25,1/20] × [0,3/100]`.
@@ -222,3 +222,61 @@ bastaría certificar en esas franjas el piso ponderado
 **−46910**. Esto es un criterio restante, no una cota que se
 haya supuesto al sumar los bloques. Tampoco se concluye
 el valor de W18.
+
+
+## Certificado de signo en toda la forma
+
+Las tres franjas se han calculado y sumado, sin presuponer
+un piso puntual ni usar una extrapolación de la cuadratura.
+
+| Franja | Raíces | Hojas con cota finita | Hojas en disco previo | Integral inferior |
+|---|---:|---:|---:|---:|
+| 1 | 192 | 6876 | 123 | −6891,204636685407 |
+| 2 | 48 | 465 | 0 | −7100,749028050128 |
+| 3 | 48 | 354 | 0 | −7763,666665048822 |
+
+En la primera franja, 430 hojas bajan del piso objetivo
+de la malla, pero tienen una cota firmada finita. Se suma
+esa cota, no el piso objetivo. No hay hojas sin resolver.
+El verificador contrasta área y coordenadas racionales
+de toda raíz, confirma que no se cuentan dos veces y
+encuentra 117 celdas elementales que pueden cortar la
+carta fuera del disco, todas cubiertas exactamente una vez.
+Aporta así
+\[
+  \int_{D_0\cap\{\Im t\ge0\}} |t(1-t)|^{-5/3}
+      \left(\frac29 i(t)+\frac16 j(t)\right)d^2t
+  > 25154.379670215643.
+\]
+El valor del lado derecho es un racional exacto en
+la [auditoría de suma](scripts/opus_b46_su9_neutral_g5_four_cauchy_cover.py).
+Por reflexión, la carta reducida entera supera
+**50308**, en la misma normalización, antes del factor
+de plegado y de los escalares exteriores. Esto certifica
+que la parte par no se cancela al integrar las formas
+y, en los dos exteriores exactos reconstruidos,
+que el coeficiente líder CCAA no es nulo. La parte
+impar no puede cancelar esa parte real.
+El [control por diámetro](OPUS-B46-SU9-ESTRELLA-F19-CCAA-CORTE-CONJUNTO.md)
+prueba también la independencia del límite respecto a
+ese corte conjunto para el coeficiente líder. No es
+el emparejamiento global ni la suma W18.
+
+Reproducción desde las tres franjas:
+
+~~~sh
+cd agents/dot/scripts
+f=opus_b46_su9_neutral_g5_four_cauchy_tiles.py
+flags="--depth 3 --negative-floor 50000000 --orders 7 14 --relative --sector-periods --carlson-balls --accounted-radius 1/50"
+python "$f" 3/200 1/40 0 3/100 --grid 8 24 $flags --ledger R1.jsonl
+python "$f" 1/25 1/20 0 3/100 --grid 4 12 $flags --ledger R2.jsonl
+python "$f" 1/25 1/20 3/100 3/50 --grid 4 12 $flags --ledger R3.jsonl
+python opus_b46_su9_neutral_g5_four_cauchy_cover.py R1.jsonl R2.jsonl R3.jsonl
+~~~
+
+Sin argumentos, el verificador usa las tres franjas
+archivadas. La primera se ejecutó en dos mitades con
+el mismo tamaño de raíz, uniendo sus registros; el
+resultado no depende del orden de las raíces ni del
+reparto entre trabajadores. El código de los períodos
+revalida la tapa hasta \(1/50\) por separado.

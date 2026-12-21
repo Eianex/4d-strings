@@ -234,6 +234,20 @@ def moment_reduce(z):
     return sp.expand(ans)
 
 
+def check_even_diameter(E, p):
+    """Raw regular numerator in the uncentred branch-diameter chart."""
+    t = sp.Symbol("t")
+    raw = E.xreplace({c: c - (1 + t) / 3, d: d - (1 + t) / 3}).subs({x: 1, y: t})
+    dt = t**2 - t + 1
+    expected = p * (
+        -dt * c * d * (c + d) / 6
+        + t * (1 + t) * (c**2 + d**2) / 12
+        + (1 + t) * (2 * t**2 - 3 * t + 2) * c * d / 6
+        - t * dt * (c + d) / 6
+    )
+    assert sp.expand(raw - expected) == 0
+
+
 def check_projection(lb, rr):
     """Prove the two-even-moment reduction for the exact witness family."""
     assert sp.expand(centered(rr) - RE - s * RI) == 0
@@ -251,6 +265,7 @@ def check_projection(lb, rr):
     cyclic, anti = average(z, EVEN), average(z, ODD)
     E, P1, P2, double = split((cyclic + anti) / 2)
     assert not double and not ({a, b} & E.free_symbols)
+    check_even_diameter(E, 3 * U + Z)
     assert sp.expand(moment_reduce(E) - sp.Rational(2, 9) * (3 * U + Z) * RE) == 0
     q = -(U - 2 * W + Z) / 6
     assert sp.expand(P1 - q * RP(c)) == sp.expand(P2 - q * RP(d)) == 0

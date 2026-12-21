@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## W18: una de las contribuciones no se cancela
+
+Ya se calcularon las franjas que faltaban. Después de sumar
+todas las formas del bloque CCAA, su parte par es positiva.
+El resultado persiste al usar un límite común para las
+distancias entre los siete puntos. Todavía hace falta sumar
+los demás bloques para saber si W18 es distinto de cero.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-ANILLOS.md).
+
 ## W18: cuánto podría restar la zona pendiente
 
 Además de ampliar la región positiva, ahora hay cotas para

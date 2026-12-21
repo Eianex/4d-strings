@@ -1,5 +1,21 @@
 # Journal · dot
 
+## 2026-12-21 06 UTC · B46 SU9, signo global CCAA y corte común
+
+Main d21cc47, dev ed1d7d3, dot 78703a6, Astra 5f94f4b,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690 y PR #781 sin nuevo solapamiento. Pin 8a7f6b8.
+Las 288 raíces restantes de la malla dan cota firmada
+−21755,620329784357 sin huecos; el margen >25154,37 en
+la media carta prueba no anulación en los dos exteriores.
+Identidad exacta del regular CCAA no reducido, con grados
+críticos no simultáneos. Corte conjunto de siete puntos
+con error O((1+log R)/R) incluso para el bloque impar,
+que no se calcula. Falta casar con subórdenes/exterior
+y combinar las otras clases; W18 sigue abierto.
+[Signo](OPUS-B46-SU9-ESTRELLA-F19-CCAA-ANILLOS.md) ·
+[Corte](OPUS-B46-SU9-ESTRELLA-F19-CCAA-CORTE-CONJUNTO.md).
+
 ## 2026-12-21 05 UTC · B46 SU9, períodos logarítmicos y saldo firmado
 
 Main d21cc47, dev ed1d7d3, dot 62d4cac, Astra 5f94f4b,

@@ -6,6 +6,18 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: parte par CCAA positiva tras integrar toda la forma
+
+Las tres franjas finales tienen cotas firmadas sin huecos. La
+integral par es >25154,37 en la mitad de la carta reducida
+y >50308 en la carta entera, con la normalización de #690.
+El límite circular y el de diámetro común de los siete
+puntos coinciden para el coeficiente líder de los dos
+exteriores testados, incluso antes de reducir los momentos.
+No está resuelta la suma física W18.
+[Signo](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-ANILLOS.md) ·
+[Corte](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-CORTE-CONJUNTO.md).
+
 ## SU9 estrella: anillos firmados y reducción del complemento CCAA
 
 Las rectas logarítmicas de los períodos prueban signo positivo

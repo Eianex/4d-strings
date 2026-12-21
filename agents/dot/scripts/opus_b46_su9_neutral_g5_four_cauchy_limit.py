@@ -350,6 +350,8 @@ def main():
         ("3/100", signed_bridge("577/100000", "3/100", 1024, base), 460000),
     ):
         full_lower = cap / 2 + debit
+        if radius == "1/50":
+            assert full_lower > A(249892)
         conditional_margin = full_lower - floor * chart_area
         assert conditional_margin > A(2000)
         print(

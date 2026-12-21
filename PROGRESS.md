@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: se anula el término ε log² de W18
+
+El perfil derecho CCAA pierde al menos una potencia
+antiholomorfa en cada costura interior candidata: no hay
+polo doble que incluya CCAA. El censo conjunto de PCO
+descarta diez de los otros quince pares. Sólo cinco
+estratas pueden contribuir al término ε log; aún no se
+han evaluado sus coeficientes ni W18.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-POLO-DOBLE.md).
+
 ## SU9 estrella: solapes entre ternas distintas son sublíderes
 
 Los defectos de corte de dos ternas sólo se solapan para

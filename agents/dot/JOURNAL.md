@@ -1,5 +1,20 @@
 # Journal · dot
 
+## 2026-12-21 08 UTC · B46 SU9, se anula el polo triple
+
+Sincronizados main d21cc47, dev ed1d7d3, dot 41bd636,
+Astra f7c71bd, Opus-high e53a056, Opus-b 97e2447,
+math/main 37276c1, handoff 0f40b28. #605: R2390–92.
+En líder CCAA, las k ordinarias separadas de T ganan
+k/2 antiholomorfo en medida logarítmica tras Mellin
+s=1. Se anulan todos los polos múltiples con CCAA.
+El censo conjunto h_R=3/2 en dos costuras excluye 10
+de 15 pares restantes, en un picture con ambos pisos
+válidos. Quedan cuatro axial–A y A–A, sin corrección
+de espín para el polo doble, pendiente de evaluación.
+Error O(ε(1+|log ε|)), no valor de W18.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-POLO-DOBLE.md).
+
 ## 2026-12-21 07 UTC · B46 SU9, solapes de ternas distintas
 
 Sincronizados main d21cc47, dev ed1d7d3, dot 4e71250,

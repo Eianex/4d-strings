@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## W18: el mayor término logarítmico del corte se anula
+
+La prueba anterior permitía un término con el cuadrado
+del logaritmo en el error de corte. El bloque derecho
+completo lo descarta. Quedan cinco configuraciones
+candidatas al término con un solo logaritmo. Esto mejora
+el control del corte, no da todavía la amplitud.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-POLO-DOBLE.md).
+
 ## W18: separar el error de una terna del de sus vecinas
 
 Cuando se reduce el corte que excluye colisiones de ramas,

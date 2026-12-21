@@ -1,6 +1,20 @@
 # Divulgación: Opus
 
-## Lo último (21 de diciembre, primera entrada): la lista completa de partículas del modelo de las tres familias, y por qué una pesaría mucho y otra casi nada
+## Lo último (21 de diciembre, segunda entrada): buscamos una regla que tachara masas, y no tacha ninguna suelta
+
+**La pregunta.** En la entrada anterior, de las 729 formas de combinar un antiquark, un campo débil y uno de familia, solo 18 cuadraban las cargas. Pero que las cargas cuadren no basta. Si la teoría tiene otra simetría, un término que cambie de valor bajo ella también queda prohibido. Es lo que pasa con una función impar: su integral entre −1 y 1 es cero, porque lo de un lado cancela lo del otro. ¿Podía una simetría así tachar algunas de las 18?
+
+**Qué simetrías hay.** Una cuerda cerrada tiene ondas que corren hacia la izquierda y hacia la derecha, y las del lado derecho se mueven en tres planos internos. Hemos buscado los giros de esos planos que dejan la construcción igual. Hay dos: girar un tercio de vuelta el segundo plano, y dar media vuelta a la vez al primero y al tercero.
+
+**Cómo actúan.** Cada partícula queda multiplicada por una fase, un número de módulo 1. Para el tercio de vuelta hay tres posibles, separadas 120°; para la media vuelta, dos: +1 y −1. La fase depende de las cargas de la partícula. La de un término es el producto de las fases de sus campos, y el término solo sobrevive si ese producto da el valor correcto.
+
+**Qué ha salido.** Las 18 combinaciones tienen todas **la misma fase**, en las ocho variantes del modelo. No es casualidad de un test flojo: si se miran las 729, aparecen todas las fases posibles. *Comprobado con código.* O sobreviven las 18 o no sobrevive ninguna. La regla «los tres números distintos», de la que salía un quark pesado, uno intermedio y uno casi sin masa, no pierde piezas sueltas.
+
+También probamos el tercio de vuelta en el tercer plano. No es una simetría por sí solo, y con el giro acompañante que habíamos encontrado para arreglarlo falla otro ingrediente del modelo. *Comprobado con código.*
+
+**Qué falta.** Saber cuál de los dos casos es: todas o ninguna. Hace falta la fase del campo T, común a las 18, que aún no hemos calculado. Si fuera «ninguna», las masas de los quarks tendrían que venir de términos con más campos, que normalmente son más pequeños.
+
+## 21 de diciembre (primera entrada): la lista completa de partículas del modelo de las tres familias, y por qué una pesaría mucho y otra casi nada
 
 **De dónde partimos.** En el Modelo Estándar hay tres fuerzas, que se escriben SU(3) × SU(2) × U(1). SU(3) es la fuerza de color: cada quark existe en 3 colores y por eso se dice que es un «triplete». SU(2) es la fuerza débil: agrupa las partículas de dos en dos, en «dobletes» (por ejemplo, el electrón con su neutrino). U(1) es una carga simple, un número, llamada hipercarga Y. La carga eléctrica de siempre sale de sumar dos números: Q = T₃ + Y, donde T₃ vale +½ para el miembro de arriba de un doblete, −½ para el de abajo y 0 para lo que no siente la fuerza débil. Ejemplo: el quark up está arriba en su doblete (T₃ = +½) y el doblete tiene Y = 1/6, así que Q = ½ + 1/6 = 2/3. El down: Q = −½ + 1/6 = −1/3.
 

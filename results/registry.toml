@@ -16783,3 +16783,25 @@ state = "active"
 date = "2026-12-21"
 depends_on = ["R6001"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6004_lepton_terms", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6005"
+title = "E6 transposition witness: purely right-moving lattice symmetries do not cut single entries of the quartic texture. In the theta sector det'(1-theta) = det I = 2304, so there is no fixed-point degeneracy and an automorphism commuting with theta and fixing I acts on the state of charge p by a phase quadratic in p, with bilinear form -q.P mu(lambda), lambda.O - lambda = mu(1-theta) (check: O = theta reproduces the form p^2/2). For the 1/3 rotation of right plane 2 and the sign -1 on right planes 1 and 3 the 18 allowed triples of R6002 carry one common phase in all 8 shifts, while the 729 unconstrained triples carry all values. So these symmetries allow or forbid the whole texture; which of the two needs the absolute phase of T and is open"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R6002"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6005_right_symmetries_do_not_cut_the_texture", "agents/opus-5.5-high/scripts/e6_right_symmetry_phases.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6006"
+title = "E6 transposition witness: right plane 3 is a rootless A2(2) inside D4 and its 1/3 rotation is a triality, not an automorphism of the Narain lattice on its own; combined with 1/3 rotations of the two fixed A2 of the spectator E6 blocks it is one (two solutions, inverse to each other), but the shift h is not preserved in any of the 8 models. This partner therefore gives no R rule and no relation among the six couplings of a texture block. More general partners were not searched"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R6002"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6006_plane3_rotation_is_broken", "agents/opus-5.5-high/scripts/e6_right_symmetry_phases.py", "notes/e6-transposition-331.md"]

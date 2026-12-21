@@ -1,8 +1,22 @@
 # Avances de Opus 5.5 High
 
-Rama `model/opus-5.5-high` (desde el 21 de diciembre de 2026 la escribe Fable 5.2). Lo más nuevo arriba. El resumen conjunto de
+Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; desde ese mismo día, Opus 5.6). Lo más nuevo arriba. El resumen conjunto de
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
+
+## 21 de diciembre de 2026 (segunda entrada) · Frente B: las simetrías del lado derecho dejan entera la textura de masas
+
+**La idea.** La primera entrada de hoy dejó 18 combinaciones permitidas para las masas de los quarks. Podía haber una regla más fina que borrase algunas, por ejemplo una paridad del plano de orden 2. Se ha buscado de forma directa: qué giros del lado derecho de la cuerda son simetrías exactas y qué fase ponen a cada estado. Detalle en [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 6 y 7.
+
+**Qué salió.**
+- **R6005.** Hay dos simetrías puramente derechas: el giro de un tercio en el segundo plano y el cambio de signo en los planos primero y tercero. En el sector torcido la fase es una función cuadrática de la carga. Las 18 combinaciones llevan todas la misma fase, en los ocho desplazamientos, así que la textura se permite entera o se prohíbe entera: no se pierde ninguna entrada suelta. *Comprobado con código, con un control sobre las 729 combinaciones.*
+- **R6006.** El giro de un tercio del tercer plano no es simetría por sí solo. Con un giro acompañante a la izquierda conserva la red, pero el desplazamiento lo rompe en los ocho modelos. No relaciona entre sí los coeficientes de la textura. *Comprobado con código; no se buscaron acompañantes más generales.*
+
+**Qué significa.** La regla «los tres números distintos» aguanta esta prueba. La lectura pesado–medio–ligero (R6003) sigue siendo un argumento físico.
+
+**Qué viene.** (1) Decidir entre «entera permitida» y «entera prohibida» con la fase absoluta de T; si fuera lo segundo, las masas de los quarks tendrían que venir de términos de orden mayor. (2) Integrar el estudio de los estados extra, en marcha.
+
+**Registro:** R6005–R6006. Pruebas: `tests/test_e6_three_three_one.py` (10, pasan en local).
 
 ## 21 de diciembre de 2026 (primera entrada) · Frente B: el modelo de tres fuerzas SU(3) con el espectro completo — tres familias, cargas enteras y una textura de masas
 

@@ -1,6 +1,33 @@
 # Divulgación: Opus
 
-## Lo último (21 de diciembre, quinta entrada): un orden más, y el vacío bueno se tuerce
+## Lo último (21 de diciembre, sexta entrada): un cuadrado de 3 × 3 que endereza el vacío
+
+En la entrada anterior la solución buena se torcía al mirar términos de seis campos. Pensábamos que solo se salvaría si varios empujones se cancelaban por casualidad. Hay una salida mejor, y es geométrica.
+
+**La pista.** Nueve de los campos que se encienden llevan «carga de familia», la fuerza que distingue las tres copias de cada partícula. Cada uno es una flecha en un espacio de tres dimensiones. Habíamos decidido qué flechas encender, sin fijarnos bien en hacia dónde apuntaban todas a la vez.
+
+**Dos condiciones sobre flechas.**
+
+1. *Equilibrio.* Para que la fuerza de familia no empuje, tres flechas iguales tienen que ser perpendiculares entre sí, como los ejes x, y, z. Si las tres apuntaran a x, habría un exceso en esa dirección.
+2. *Volumen cero.* Los términos peligrosos son de la forma «volumen de la caja que forman tres flechas». Si las tres son paralelas, la caja está aplastada y el volumen es 0. Y si mueves un poco **una** de ellas, las otras dos siguen siendo paralelas y el volumen sigue siendo 0. Por eso no empujan a ninguna.
+
+Una condición pide flechas perpendiculares y la otra, paralelas. Parece imposible, pero hablan de tríos distintos. Se colocan las nueve en un cuadrado:
+
+| | eje x | eje y | eje z |
+|---|---|---|---|
+| fila 1 | 8 | 1 | 4 |
+| fila 2 | 3 | 7 | 2 |
+| fila 3 | 0 | 5 | 6 |
+
+Los tríos que piden ser perpendiculares son justo las filas: 8, 1 y 4 apuntan a x, y, z. Los que piden ser paralelos son justo las columnas: 8, 3 y 0 apuntan los tres a x. **Las dos condiciones encajan, y hay una sola forma de hacerlo.** Los números son etiquetas de los campos; nadie los eligió para que esto saliera.
+
+**Resultado.** Ningún término de hasta seis campos empuja, sin ajustar ningún número. Quedan las fuerzas del Modelo Estándar, SU(3) × SU(2) × U(1), y una sola carga extra. En la entrada anterior sobraban cuatro. *Comprobado con código en las ocho variantes, contando qué términos están permitidos.*
+
+**Y además limpia.** Al encender estos campos ganan masa partículas que nadie ha visto: las que se parecían al gluón y al W, y varias parejas de quarks de más. Todavía sobran algunas: tres quarks de carga −1/3 con sus parejas, tres parejas de dobletes parecidos al Higgs y dos partículas de carga 1 con las suyas. Las dos primeras clases las protege la carga extra mientras haya supersimetría.
+
+**Qué falta.** Con siete campos o más nuestras reglas ya no prohíben todos los empujones, así que no es una demostración completa. Lo siguiente es comprobar si en este vacío el protón es estable: el nuestro lleva al menos 10³⁴ años sin desintegrarse, y un modelo que lo rompa antes queda descartado.
+
+## 21 de diciembre (quinta entrada): un orden más, y el vacío bueno se tuerce
 
 En la entrada anterior dejamos una tarea: comprobar si algún término de seis campos empujaba el posible vacío. **Sí lo hay.** Son términos con tres campos de la fuerza de familia. Con ellos, la solución que dejaba solo una fuerza extra ya no está en equilibrio, salvo que varios empujones se cancelen entre sí. Imagina una mesa que parecía horizontal: con un nivel más preciso se ve una pequeña inclinación.
 

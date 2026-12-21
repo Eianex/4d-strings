@@ -195,3 +195,36 @@ def test_r6012_flat_direction_with_one_extra_u1():
     norms = [sum(x for d, x in vals.values() if d == g) for g in range(3)]
     assert norms[0] == norms[1] == norms[2] > 0     # sum F F^dagger proportional to 1
     assert fd.unbroken(sub) == 1                    # only q.y, which R6011 says cannot break
+
+
+def test_r6014_aligned_direction_is_flat_to_degree_six():
+    """Canonical shift: exact D-flatness, and no monomial of W up to degree 6 with fewer than two
+    components off, so F = 0 whatever the coefficients. Only SM x U(1)' is left."""
+    import sys
+    from pathlib import Path
+
+    import numpy as np
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/scripts"))
+    import e6_aligned_vacuum as av
+    import e6_degree6_vacuum as dv
+    import e6_flat_degree6 as d6
+    import e6_flat_directions as fd
+    model = fd.build()
+    cats = model.vev_categories()
+    names = [x for k, v in cats.items() if k != "W3" for x in v]
+    key = av.ex.CANON
+    sym = m.load_symmetry()
+    six = d6.degree6(model, m.right_classes(sym, model.t, sym["shifts"][key]["h"]), names)
+    model.terms[6] = [t for t, _ in six]
+    neu = dv.Neutral(model, names)
+    neu.expand(1)
+    found = [(f, a) for f in av.frames(model, cats)[1] for a in av.alignments(neu, f)]
+    assert len(found) == 1
+    frame, dirs = found[0]
+    sq = av.add_pair(neu, cats, frame, dirs)
+    assert len(sq) == 14 and set(sq.values()) == {1, 2}
+    comp = av.components(neu, sq, dirs)
+    assert av.f_flat(neu, comp)
+    on = [model.fs[model.name[n]] for n in sq]
+    w = np.array([av.weight(f, (dirs[f.name],) if f.name in dirs else (), model.f) for f in on])
+    assert np.linalg.matrix_rank(w) == 9            # 10 Cartans of u(1)^8 + family, one unbroken

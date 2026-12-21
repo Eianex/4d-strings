@@ -16884,3 +16884,14 @@ state = "active"
 date = "2026-12-21"
 depends_on = ["R6008", "R6012"]
 evidence = ["agents/opus-5.5-high/scripts/e6_flat_degree6.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6014"
+title = "E6 transposition witness: an aligned direction that is flat to degree 6 with only one extra U(1). The nine family antitriplets form a 3x3 square: rows are the three neutral invariants s.eps(FFF) with three theta^3 singlets s, columns the triples of the dangerous degree-6 terms. Rows orthogonal and columns parallel (a unique assignment up to relabelling, in each of the 8 shifts) plus one pair of plane-2 singlets gives exact D-flatness with |vev|^2 in {1,2} and no monomial of W of degree <= 6 with fewer than two components off, so F = 0 for any coefficients, no cancellation needed. Group left: Standard Model x U(1)', the minimum of R6011. Neutral singlets, moduli and adjoints are zero. With random coefficients 43 of the 63 neutral components are massive, 15 eaten, 5 flat; massive at degree 6: 3 Q pairs, 3 D pairs, 2 octets, 2 weak triplets, 2 adjoint doublet pairs (1 octet, 1 triplet, 1 doublet pair if only terms covered by the momentum rule count); light: 3 D pairs, 3 doublet pairs, 2 charge-one pairs. Degree 7 and above open; selection rules only"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R6008", "R6011", "R6013"]
+evidence = ["agents/opus-5.5-high/scripts/e6_aligned_vacuum.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]

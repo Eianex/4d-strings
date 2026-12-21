@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: la terna desnuda no exige calcular una nueva integral de dos puntos
+
+Dos términos singulares de cada par cruzado se combinan exactamente. Queda un producto de integrales ya conocidas. El valor completo de la terna todavía requiere contraer los seis ordinarios.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-TERNA-RESIDUOS-OPUESTOS.md).
+
 ## W18: la segunda cara mixta aporta con signo positivo
 
 Calculé las dos caras mixtas: en la misma proyección una resta y la otra suma. Su efecto conjunto no cancela la suma parcial de siete aportaciones con ramas fijas. El empalme y la integral completa de ramas quedan abiertos.

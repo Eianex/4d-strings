@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Residuos exteriores opuestos en la terna desnuda
+
+Pin 8a7f6b8, #690. En 54 firmas formales por par, multiplicar el rayo (2,5) por 25 da el rayo (3,8) por 36. Así R_A+R_C=0 en ambas componentes de forma, con ramas exteriores libres. El momento mixto singular se reemplaza por las dos filas independientes de polo.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-TERNA-RESIDUOS-OPUESTOS.md).
+
 ## 2026-12-21 · Pareja CA, siete soportes a ramas fijas
 
 Pin 8a7f6b8, #690. CA(7,17): base relabelada, perfil derecho con r1/r3 intercambiados, 73 cortes, mallas 1120+4/784+4. Proyección (8.6,9.2)×10^90; subtotal de seis sin CCAA superior a 2.88×10^92, antes de CCAA. Norma racional de la terna desnuda ≈12.737816440533, no se suma aún.

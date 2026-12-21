@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: se reduce el nodo mixto de la terna desnuda
+
+Los residuos izquierdos de cada par cruzado exterior son opuestos, con las nueve ramas aún libres. Su combinación elimina el núcleo de Cauchy a orden crítico y se reduce al producto de dos partes finitas de un punto. Esto prepara la contracción de ordinarios; aún no añade la terna al subtotal.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-TERNA-RESIDUOS-OPUESTOS.md).
+
 ## SU9 estrella: siete soportes comparados a ramas fijas
 
 La cara CA(7,17) sobrevive a los seis ordinarios y toda la forma. Su prefactor tiene signo opuesto al de CA(3,16), y su proyección es positiva. La suma parcial con coeficientes +1 sigue no nula. Se certificó además la norma de forma de la terna desnuda, sin integrarla en ordinarios.

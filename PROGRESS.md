@@ -4,6 +4,21 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 21 de diciembre de 2026 (sexta entrada) · Frente B: un candidato a vacío que aguanta seis campos sin ajustar nada, con una sola fuerza extra
+
+**La idea.** La entrada anterior dejaba una duda: ¿se cancelan entre sí los términos que estropeaban la dirección buena? No hace falta. La búsqueda miraba qué campos se encienden, pero no **hacia dónde apuntan** en el espacio de familias. Los nueve campos de familia se colocan en un cuadrado de 3 × 3: los de una misma fila apuntan en tres direcciones perpendiculares y los de una misma columna, en la misma. Las filas equilibran las cargas y las columnas anulan los términos que empujaban.
+
+**Qué salió.**
+- **R6014.** Con esa colocación, cada término de hasta seis campos deja de empujar por separado, **valgan lo que valgan los coeficientes**. Queda el grupo **SU(3) × SU(2) × U(1) y una sola U(1) extra**, el mínimo posible con supersimetría. Pasa en los ocho desplazamientos, y en cada uno hay una sola colocación que funciona. *Comprobado con código: las cargas, con números enteros exactos; los empujes, por reglas de selección.*
+- **Partículas extra.** Ganan masa los dos octetes de color, los dos tripletes débiles, las tres parejas de dobletes de quarks y tres parejas de quarks de carga −⅓. De las 63 componentes neutras solo 5 quedan libres. Siguen ligeras tres parejas de quarks de carga −⅓, tres de dobletes y dos de carga ±1. *Comprobado con coeficientes al azar. Contando solo los términos que sabemos filtrar, ganan masa un octete y un triplete en vez de dos.*
+- **Coincidencia con dot.** Su búsqueda independiente de equilibrio de cargas encontró los mismos nueve campos en tres marcos y dos singletes.
+
+**Qué significa.** Mejora las dos entradas anteriores: un orden más que R6012 y tres fuerzas extra menos que R6013. No es un vacío demostrado a todo orden: desde siete campos las cargas ya permitirían algún empuje.
+
+**Qué viene.** (1) Estabilidad del protón en esta dirección. (2) Masas de quarks y leptones en ella. (3) La regla del momento que falta, para subir a siete campos.
+
+**Registro:** R6014. Script: `agents/opus-5.5-high/scripts/e6_aligned_vacuum.py`. Pruebas: `tests/test_e6_three_three_one.py` (15, pasan en local). Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 14.
+
 ## 21 de diciembre de 2026 (quinta entrada) · Frente B: con términos de seis campos la dirección buena se tuerce; queda otra con cuatro fuerzas extra
 
 **Qué salió.**

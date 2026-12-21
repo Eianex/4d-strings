@@ -268,10 +268,52 @@ Los términos con 3 + 3 o 6 + 0 campos torcidos no están cubiertos por la regla
 presentes, así que la planitud es una afirmación prudente. No se excluye que en la dirección de la sección 12
 los términos se cancelen entre sí para valores especiales. *Estado: numerical.*
 
+## 14. R6014: una dirección alineada, plana a grado 6 sin cancelaciones, con un solo U(1)′
+
+El programa entero de las secciones 12 y 13 decide campo a campo y no ve en qué dirección de familia apunta
+cada antitriplete. Con las direcciones aparece algo mejor
+([`e6_aligned_vacuum.py`](../agents/opus-5.5-high/scripts/e6_aligned_vacuum.py)).
+
+En el desplazamiento canónico hay tres invariantes neutros que usan cada uno de los nueve antitripletes F̄_i una
+sola vez,
+
+s₁·ε(F̄₁,F̄₄,F̄₈),  s₂·ε(F̄₂,F̄₃,F̄₇),  s₇·ε(F̄₀,F̄₅,F̄₆),
+
+y los términos peligrosos de grado 6 son s₁s₂s₇·ε de las ternas {0,3,8}, {1,5,7}, {2,4,6}, más los de seis F̄.
+Las dos particiones de los nueve campos son **filas y columnas de un cuadrado 3 × 3**:
+
+| | dirección 1 | dirección 2 | dirección 3 |
+|---|---|---|---|
+| s₁ | F̄₈ | F̄₁ | F̄₄ |
+| s₂ | F̄₃ | F̄₇ | F̄₂ |
+| s₇ | F̄₀ | F̄₅ | F̄₆ |
+
+Si cada fila es un marco ortogonal, las condiciones D de familia se cumplen. Si cada columna es paralela, los
+términos peligrosos se anulan con sus primeras derivadas, porque ε de vectores paralelos es cero dos veces.
+Hay una sola asignación así, salvo renombrar las direcciones.
+
+* **F:** ningún monomio de W hasta grado 6 tiene menos de dos componentes apagadas. F = 0 término a término, para
+  cualquier valor de los coeficientes. Singletes neutros, módulos y adjuntos se quedan en cero.
+* **D:** añadiendo una pareja de singletes del plano 2 (U2₁, U2₆) hay solución exacta con |vev|² ∈ {1, 2}. dot
+  halló de forma independiente el mismo soporte D-plano de nueve antitripletes más dos singletes (7b06344d); aquí
+  se añaden los tres s y la condición F.
+* **Grupo:** queda SU(3) × SU(2) × U(1)_Y × U(1)′, el mínimo de R6011. Sin la pareja queda una U(1) más.
+* **Neutros:** de las 63 componentes neutras, 15 las absorben las fuerzas rotas, 43 ganan masa y quedan 5 planas.
+* **Exóticos con masa a grado 6:** tres parejas Q, tres D, los dos octetes, los dos tripletes débiles y los dos
+  dobletes de los adjuntos. Siguen sin masa tres parejas D y tres de dobletes (protegidas por U(1)′) y las dos de
+  carga ±1. Contando solo los términos cubiertos por la regla del momento ganan masa un octete, un triplete y una
+  pareja de dobletes adjuntos, no dos.
+* Vale en los ocho desplazamientos, con una sola alineación en cada uno.
+
+**Límite.** Los propios invariantes s·ε(F̄F̄F̄), solos o por un módulo, los permiten las cargas; los elimina la regla
+del momento derecho (sección 8). Desde grado 7 no hay regla: cargas, grupo puntual y momento H ya permitirían un
+tirón de U1 o U2 a grado 7, y el cuadrado de los invariantes a grado 8. *Estado: numerical (planitud por reglas de
+selección; masas con coeficientes al azar).*
+
 ## Qué no dice esta nota
 
-* El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 y 13 dan direcciones planas
-  hasta grado 5 y 6, no un vacío demostrado a todo orden.
+* El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 14 dan direcciones planas
+  hasta grado 5 o 6, no un vacío demostrado a todo orden.
 * Las reglas de selección no son amplitudes.
 * Ninguna de estas reglas separa el doblete H_d de los leptones, y los términos uᶜdᶜdᶜ están permitidos a grado 5
   (los de grado 4 se anulan, sección 8). El número bariónico no está protegido: que el protón sea estable
@@ -280,7 +322,6 @@ los términos se cancelen entre sí para valores especiales. *Estado: numerical.
 
 ## Siguiente paso
 
-(1) Cancelaciones en la dirección de la sección 12: resolver las ecuaciones F de grado 6 como polinomios en
-los módulos y singletes, y ver si hay solución con un solo U(1)′. (2) Extender la regla del momento derecho a
-los términos 3 + 3 y 6 + 0. (3) Estabilidad del protón: qué términos uᶜdᶜdᶜ y QLdᶜ sobreviven. (4) Acoplamientos
-a un lazo con el contenido ligero.
+(1) Estabilidad del protón en la dirección de la sección 14: qué términos uᶜdᶜdᶜ y QLdᶜ sobreviven. (2) Yukawas de
+quarks y leptones en ella. (3) Extender la regla del momento derecho a los términos 3 + 3 y 6 + 0, y con ella el
+grado 7. (4) Acoplamientos a un lazo con el contenido ligero.

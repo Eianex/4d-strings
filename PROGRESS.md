@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: el error de corte de W18 es lineal
+
+La cota del borde comparable excluye también las cinco
+cadenas dobles que quedaban de la criba derecha. El
+momento Mellin tiene sólo un polo simple posible: el
+defecto es ε por un coeficiente aún no evaluado, con
+resto O(ε^(1+η)) para 0<η<1. Esto no evalúa W18.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-POLO-SIMPLE.md).
+
 ## SU9 estrella: se anula el término ε log² de W18
 
 El perfil derecho CCAA pierde al menos una potencia

@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## W18: sin amplificación logarítmica del error de corte
+
+Las cinco configuraciones restantes tampoco aportan
+un término logarítmico: en todas falta el mismo
+coeficiente derecho al combinar dos escalas. El error
+queda acotado linealmente en el corte, pero la amplitud
+y el coeficiente lineal aún no están calculados.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-POLO-SIMPLE.md).
+
 ## W18: el mayor término logarítmico del corte se anula
 
 La prueba anterior permitía un término con el cuadrado

@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-21 08 UTC · B46 SU9, se anula también el polo doble
+
+Se conecta la cota del borde comparable con la identidad
+de extracción simultánea del Mellin global: los pesos
+suaves no pueden recuperar la potencia derecha que falta
+en T⊂(T+par). Sin polos múltiples en ningún divisor:
+defecto ε G(1)c1 más O(ε^(1+η)), 0<η<1, con c1 abierto.
+Exactos en dos primos: 93 312 caminos derecha por axial–A
+y 288 360 por AA se anulan todos tras cociclos en cada
+testigo; el líder izquierdo es no nulo para los cinco.
+La prueba de cero derecha es polinómica, no modular.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-POLO-SIMPLE.md).
+
 ## 2026-12-21 08 UTC · B46 SU9, se anula el polo triple
 
 Sincronizados main d21cc47, dev ed1d7d3, dot 41bd636,

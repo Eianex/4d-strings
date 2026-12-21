@@ -9,6 +9,9 @@ de las quince cadenas restantes. Los cinco candidatos
 al término ε log sobreviven únicamente como censo,
 no como coeficientes certificados.
 
+Actualización: el [polo doble también se excluye](OPUS-B46-SU9-ESTRELLA-F19-POLO-SIMPLE.md)
+para los cinco candidatos de esta criba.
+
 ## CCAA sólo puede contribuir al polo simple
 
 Un polo de orden dos o mayor necesita dos exponentes

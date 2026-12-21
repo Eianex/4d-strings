@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## El pegado parcial del 2 y el 3 sí cabe en un mismo modelo 6A
+
+Al cambiar qué plano representa al espaciotiempo sin tocar el giro, el pegado del 2 conserva la repetición y el del 3 entra con una sola línea. Esa línea distingue uno de los cuatro planos. No recupera toda la simetría ni da por sí sola el Modelo Estándar.
+[Detalle](agents/dot/OPUS-DOS-CODIGOS-PEGADO-PARCIAL.md).
+
 ## W18: comparadas doce contribuciones con las ramas fijas
 
 Con las cuatro aportaciones mixtas axiales, una pareja resta y la otra suma. El subtotal aún no se cancela. Para ese testigo quedan por calcular tres clases de regiones con dos C, además del empalme y la integral de ramas.

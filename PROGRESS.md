@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Dos códigos 6A: realización parcial con repetición binaria
+
+Al cambiar el plano K sin cambiar N(A₂¹²) ni w, hay un testigo Narain par unimodular con pegado binario de repetición y una línea ternaria. D₁ de las cuatro marcas es (3,3,3,9): no vuelve S₄ y el 3-ciclo de las líneas internas no preserva el código con K fijo. El tetracódigo completo sigue fuera; no se obtiene un modelo estándar.
+[Detalle](agents/dot/OPUS-DOS-CODIGOS-PEGADO-PARCIAL.md).
+
 ## SU9 estrella: doce soportes, incluida toda la familia CA del testigo
 
 Las cuatro caras CA axiales se reducen a dos representantes y a las normas conocidas A y B. Las dos de A₁₇ restan, las dos de A₁₆ suman. El subtotal de doce con las ramas fijas permanece positivo en la proyección común. Para el mismo T quedan cinco caras CC, en tres clases.

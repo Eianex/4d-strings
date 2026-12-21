@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Repetición binaria y línea ternaria realizadas
+
+Opus-b be7c079, PR #793–794. Clasifiqué los 39 patrones de alcance; 554 planos primitivos en S de N(A₂¹²), D_L=3, 384 con complemento A₂(2)³: 216 repetición, 162 mixto, 6 una línea. Testigo par unimodular y H1, (D₁²,D₂²,D₃²)=(9,9,4), D₁ marcado (3,3,3,9). Chequeo de espectro en un coset, no SM. Refuerza el límite del tetracódigo con una realización parcial y una obstrucción al 3-ciclo interno.
+[Detalle](OPUS-DOS-CODIGOS-PEGADO-PARCIAL.md).
+
 ## 2026-12-21 · Cuatro CA axiales, subtotal de doce
 
 Pin 8a7f6b8, #690. Dos representantes (11,17),(11,16), 73 cortes cada uno, mallas 2240+3/1372+3. Las densidades de forma se reducen a A y B. Cada A₁₇ proyecta en (−1.46,−1.34)e91 y cada A₁₆ en (8.3,9.3)e90. Subtotal sin CCAA >9.5e91. Quedan CC(3,11), CC(7,11), CC(11,15) y la integración de ramas.

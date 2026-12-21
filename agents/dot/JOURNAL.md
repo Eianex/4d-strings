@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-21 06 UTC · B46 SU9, seis ordinarios en CCAA
+
+Sobre dot 5bad5d5 y pin 8a7f6b8. Astra f7c71bd
+(#785, caracteres de hoja R2390–92) sin solapamiento.
+81 muestras izquierdas
+y 53 derechas; tensores bidegrado (6,6), p=6q, r=3u en
+la rebanada axial a ramas exteriores fijas. Los dos
+Grams se encierran en Arb, sin fase exterior constante.
+Re(conj(U_o)E) en (−3,579;−3,577)·10^145 separa las
+direcciones par e impar: CCAA no nula tras seis ordinarios
+y forma. No se calcula la integral de nueve ramas ni W18.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-CCAA-SEIS-ORDINARIOS.md).
+
 ## 2026-12-21 06 UTC · B46 SU9, perfil exterior activo CCAA
 
 Sobre dot 2c8fe70 y pin 8a7f6b8: la base izquierda entera

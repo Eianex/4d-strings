@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## W18: CCAA no se anula tras integrar los seis ordinarios
+
+En una configuración con nueve posiciones de rama fijas,
+se integraron también los dos ordinarios exteriores. El
+cálculo demuestra que la parte impar no puede cancelar
+la par. Falta integrar esas nueve posiciones y combinar
+CCAA con el resto de W18.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-SEIS-ORDINARIOS.md).
+
 ## W18: de los casos de prueba a exteriores genéricos
 
 Para CCAA, el efecto de las posiciones exteriores se reduce

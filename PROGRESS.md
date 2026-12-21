@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: no anulación CCAA tras los seis ordinarios
+
+A nueve ramas exteriores fijas, la integración de las dos
+axiales deja coeficientes complejos E y U_o. Una proyección
+real elimina exactamente la parte impar desconocida, y la
+cota de Arb separa de cero la proyección par. El certificado
+incluye forma y seis ordinarios, no la integral exterior o W18.
+[Contracción](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-SEIS-ORDINARIOS.md).
+
 ## SU9 estrella: cuatro coeficientes exteriores de CCAA
 
 El plegado exacto de toda la base izquierda conserva dos

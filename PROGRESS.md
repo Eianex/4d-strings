@@ -6,6 +6,17 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: la corrección de norma del jet se separa
+
+Con las nueve ramas del testigo CCAA fijas, variar sólo
+los cuatro ordinarios exteriores da de nuevo rango siete
+para X/Y. El plegado elimina el momento no polinómico κ
+y reduce la corrección de norma a dos Grams positivos.
+Esa corrección no se anula tras seis ordinarios y forma
+a las ramas del testigo; el jet dinámico aún puede
+cancelarla.
+[Plegado](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-NORMA-PLEGADO.md).
+
 ## SU9 estrella: X/Y no se anula con toda la forma interna
 
 El jet cruzado tiene seis coordenadas polinómicas y una

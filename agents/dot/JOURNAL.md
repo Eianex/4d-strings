@@ -1,5 +1,19 @@
 # Journal · dot
 
+## 2026-12-21 12 UTC · B46 SU9, norma del jet tras plegar
+
+Rango con las nueve ramas de CCAA fijas: determinantes
+205/671 al variar los cuatro ordinarios, primeros siete
+escalares derechos no nulos, misma capa de 163296.
+Sumas par/impar de (κ−b_i)(b_j−b_i)(c−b_k) y su par Y:
+(2P_e,V) y (0,−2V), independientes de κ. Puede
+sustituirse por el centro geométrico después de plegar.
+Corrección X = 2A−3√−3 B/2, Y = 3√−3 B, A y B
+positivos. Revalidado el banco G4: la corrección por
+separado no se anula tras los seis ordinarios y forma
+a ramas fijas. Jet dinámico y suma aún abiertos.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-JET-NORMA-PLEGADO.md).
+
 ## 2026-12-21 12 UTC · B46 SU9, forma móvil del jet cruzado
 
 Sincronizados main d21cc47, dev ed1d7d3, dot 0e7ab07,

@@ -148,17 +148,30 @@ def engine(task):
     return jet, lead, red(B / (2 * E))
 
 
-def fixture_exteriors():
+def fixture_exteriors(k, fixed=False):
     rng = Random(690012)
-    return tuple(tuple(rng.sample(range(21, 190), 13)) for _ in range(12))
-
-
-def reconstruct(workers=8):
+    if not fixed:
+        return tuple(tuple(rng.sample(range(21, 190), 13)) for _ in range(12))
     import opus_b46_su9_neutral_g5_angular_jet as aj
 
-    exteriors = fixture_exteriors()
+    info = aj.inputs()[1]
+    inds = sorted(set(range(18)) - set(aj.CASES[k]))
+    bran = set(info["branch_indices"])
+    ref = aj.fixture(k, 4, 19, 5, 0)
+    assert tuple(ref[j] for j in inds if j in bran) == (37, 11, 19, 7, 29, 3, 43, 47, 53)
+    out = []
+    for _ in range(12):
+        ordinary = iter(rng.sample(range(70, 190), 4))
+        out.append(tuple(ref[j] if j in bran else next(ordinary) for j in inds))
+    return tuple(out)
+
+
+def reconstruct(workers=8, fixed=False):
+    import opus_b46_su9_neutral_g5_angular_jet as aj
+
     with ProcessPoolExecutor(max_workers=workers) as pool:
         for k in range(2):
+            exteriors = fixture_exteriors(k, fixed)
             rows = []
             points = []
             for t, (a, c) in product((3, 4, 7, 5, -2, 13, 16), aj.GRID):
@@ -189,7 +202,7 @@ def reconstruct(workers=8):
                 found.append([*coeff, ll * n % P])
                 print("XY"[k], e, found[-1], "rank", rank(found), flush=True)
             det = int(sp.Matrix(found[:7]).det()) % P
-            assert det == (214, 118)[k]
+            assert det == ((205, 671) if fixed else (214, 118))[k]
             print(
                 "XY"[k],
                 "rank with cutoff jet",
@@ -200,19 +213,19 @@ def reconstruct(workers=8):
             )
 
 
-def verify_right():
+def verify_right(fixed=False):
     from opus_b46_su9_neutral_g5_right import factors, opt_coeff
     from opus_b46_su9_neutral_g5_right_triple import case, inputs
 
     data, info = inputs()
     _, legs, p, G, roots = data
     eps, coeff = opt_coeff(G)
-    exteriors = fixture_exteriors()
     source = Path(__file__).with_name("opus_b46_su9_neutral_g5_right_triple.cpp")
     with TemporaryDirectory() as tmp:
         exe = Path(tmp) / "right"
         subprocess.run(["g++", "-std=c++20", "-O3", str(source), "-o", str(exe)], check=True)
         for k, (ci, ai) in enumerate(((3, 17), (7, 16))):
+            exteriors = fixture_exteriors(k, fixed)
             S = (*T, ci, ai)
             omit = (11, 15, ci)
             right = factors(legs, p, G, roots, omit, eps, coeff[0])
@@ -254,10 +267,11 @@ def main():
     parser.add_argument("--workers", type=int, default=8)
     parser.add_argument("--skip-floors", action="store_true")
     parser.add_argument("--right-only", action="store_true")
+    parser.add_argument("--fixed-branches", action="store_true")
     args = parser.parse_args()
     check_positive()
     if args.right_only:
-        verify_right()
+        verify_right(args.fixed_branches)
         return
     global STATE
     STATE = aj.context()
@@ -269,7 +283,7 @@ def main():
             bs = space(S, h)
             assert all(sp.expand(a - b) == 0 for a, b in zip(bs, BASE[k], strict=True))
             print("XY"[k], "six-dimensional proper-cut space verified", flush=True)
-    reconstruct(args.workers)
+    reconstruct(args.workers, args.fixed_branches)
 
 
 if __name__ == "__main__":

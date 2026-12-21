@@ -157,6 +157,28 @@ sobre los exteriores conserve signo o sea no
 nulo, ni que se evite una cancelación entre
 las dos cartas u otros soportes.
 
+## Las nueve ramas del testigo CCAA también sirven
+
+Se repite el rango manteniendo los índices de rama
+\(1,4,6,8,9,10,12,13,14\) en
+\(37,11,19,7,29,3,43,47,53\), respectivamente:
+son exactamente las ramas del
+[testigo CCAA](OPUS-B46-SU9-ESTRELLA-F19-CCAA-NORMA-RACIONAL.md).
+Sólo se varían los **cuatro ordinarios exteriores**.
+Las primeras siete filas dan determinantes
+**205 (X) y 671 (Y) módulo 1009**.
+Los siete perfiles derechos son no nulos, con
+reducciones \(657,282,517,473,158,589,115\)
+en ambas cartas alineadas.
+Por el mismo argumento de rango, en esa geometría
+de ramas el jet de X y el de Y, tras los dos
+ordinarios internos y toda la forma, son de
+nuevo funciones no idénticamente nulas de los
+cuatro ordinarios exteriores. **Todavía no se
+han integrado esos cuatro** en el jet completo.
+Para repetir esta subfamilia se añade
+--fixed-branches a cada comando.
+
 ~~~sh
 f=agents/dot/scripts/opus_b46_su9_neutral_g5_crossed_shape_basis.py
 PYTHONPATH=<pin>/src:<pin>/tests OPENBLAS_NUM_THREADS=1 python "$f"

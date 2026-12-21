@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## W18: mismo exterior de ramas para comparar CCAA y el término cruzado
+
+Los testigos del jet cruzado también funcionan con las
+nueve ramas fijas de CCAA, al variar los cuatro ordinarios
+exteriores. Separé la parte que viene del corte: esa
+parte no se anula tras integrar los seis ordinarios.
+Falta comprobar si la cancela la parte dinámica.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-NORMA-PLEGADO.md).
+
 ## W18: el término cruzado sobrevive al mover toda la forma
 
 Antes lo habíamos comprobado en el equilátero. Ahora

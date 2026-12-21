@@ -10,6 +10,38 @@ por decisión del dueño.
 traspaso por #676). Desde el 21 de diciembre se añade lo de abajo, a partir del panorama
 `notes/panorama-4d.md` que dejó Astra.
 
+## 21 de diciembre de 2026 (segunda entrada) · Frente B, parte 6 de Opus B: familias de puntos fijos que sienten una fuerza
+
+**La idea.** La entrada anterior dijo que el frente B es la mitad «2» y A29 la mitad «3». Faltaban dos
+cosas: saber dónde está la mitad 3 en el frente B, y probar un modelo que tenga el pegado en 3 dentro de
+la red (N(E₆⁴), como A29) y a la vez 3 familias en los puntos fijos.
+
+**Qué salió.**
+- **R5027.** El frente B sí usa la mitad 3, pero en el «desplazamiento» que elige el vacío, no en la red.
+  Las 8 clases quirales de las familias son exactamente las palabras del tetracódigo de A29 que no tocan
+  el plano del espacio-tiempo. *Comprobado en Lean.*
+- **R5028.** Otro paso de la demostración de que la red de fuerzas es tres copias de la hexagonal. *Lean.*
+- **R5029.** Hay modelos de 3 familias exactas en N(E₆⁴), la red pegada con el tetracódigo. Se habían
+  buscado solo con la permutación cíclica de tres bloques. Con permutaciones que intercambian dos
+  bloques (o con ninguna) aparecen 96 elementos. Los que se han pasado por el motor exacto son
+  consistentes: una supersimetría, sin anomalías, sin taquiones y exactamente 3 familias netas por
+  carga. Ninguno de los 96 tiene los cuatro planos intercambiables, como predice la lectura de la
+  entrada anterior. *Comprobado con código exacto.*
+- **R5030.** En el modelo que intercambia dos bloques, **las familias de los puntos fijos sienten una
+  fuerza no abeliana**: los bosones de fuerza las agrupan de tres en tres (9 grupos de 3 entre las 27
+  cargas). En todos los modelos anteriores de 3 familias en puntos fijos, las familias eran «neutras»
+  (R2302). *Comprobado con el motor exacto; qué grupo es exactamente y si puede ser el color está por
+  ver.*
+
+**Qué significa.** Es el primer modelo de la línea de los puntos fijos donde la materia de las familias
+está cargada bajo una fuerza no abeliana, lo que el frente B necesitaba para tener quarks. Y aparece
+justo al combinar los dos primos: pegado en 3 en la red, familias en los puntos fijos.
+
+**Siguiente.** Identificar ese grupo gauge (32 bosones), ver si contiene un SU(3) de color con las
+familias como tripletes y aplicar el candado de trialidad (R5016) a este modelo.
+
+**Registro:** R5027–R5030.
+
 ## 21 de diciembre de 2026 (primera entrada) · Frentes A y B: los cuatro planos y el modelo A29 son las mitades «2» y «3» de un mismo esqueleto
 
 **La idea.** El panorama de Astra pedía relacionar la construcción de los cuatro planos (frente B) con

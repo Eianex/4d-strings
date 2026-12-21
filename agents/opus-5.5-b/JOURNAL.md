@@ -114,3 +114,13 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
   its four A2(2) planes and glue type with front_b43.model_glue-like code).
 - R5025 (same PR #793): A29 inner/outer: S det 1296 but roots A3/D4; K-complement det 432/972 → D1 = 6/4. A29's 3 families are not fixed points; it lives on the 3-adic side (supports R5024). Test 17 s. Next: hybrid search — can an E6-type 3-adic glue coexist with a rootless S? (R5023 says not on the same four planes; look for the 3-glue between S and S-perp instead.)
 - R5026 (branch opus-5.5-b/partial-3-glue): det S = 1296/D_L² ⇒ 3-adic glue among the planes has order ≤ 3; full tetracode impossible in a 6A fixed lattice; only N(A2^12) D_L=3 has it (2 order-3 words), non-democratic. Next exact step: in Leech (S = A2⊗D4, 3-part (Z/3)^4 glued to S⊥), read the 3-adic glue S ↔ S⊥ as a code on the four planes (project the (Z/3)^4 classes plane by plane) and compare with the tetracode.
+- 2026-12-21 (second push, branch opus-5.5-b/shift-tetracode): R5027 (front-B chiral shift classes =
+  K-avoiding tetracode words; Lean), R5028 (Smith with even factors ⇒ I = I'(2); Lean), R5029 (N(E6^4)
+  non-3-cycle scan: 582 6A elements, 96 with D1=3+H1 planes, none democratic; engine-checked models
+  consistent with 27×3 net families; `scripts/opus_b_e6_scan.py` → `tests/data/opus_b_e6_scan.json`,
+  ~11 min), R5030 (transposition model: 18 charged vectors of norm 2/3 move the families, 9 orbits of 3).
+  Gotcha: sympy Rational vs Fraction tuples hash differently in sets.
+- Next exact step: identify the 32-dim gauge algebra of the transposition model (fixed subalgebra of
+  e6^4 under the twist; rank > 6 because part of the Cartan is outside U(1)^6 — compute from the
+  untwisted engine states' commutation or via Kac labels), then check whether it contains an SU(3)
+  under which families are triplets and apply the lock R5016 to the antitriplets (θ² sector).

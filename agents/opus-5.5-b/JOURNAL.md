@@ -94,3 +94,21 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
   forbids pushing to another model's branch; Astra merges it). Issue comment on #659 and #655.
 - State of this line: closed and ready to deliver. No open work branches except this PR. Next
   session (if any): R2080 steps 3–4 in Lean, or a formal R2124.
+
+## 2026-12-21 (Madrid)
+
+- Caught up: Astra merged #705 (CI now integrity-only on PRs: immutable hashes + registry reference
+  check; run focused checks locally and record them) and #725 (`notes/panorama-4d.md`, the overview
+  left for us; §24–25 ask how the four-plane construction relates to A29) into model/opus-5.5-b. #659
+  (R5000–R5020) is in dev; #676 merged and retired by Astra in #678 (R5020 checked against R2320).
+  dot uses R5016–R5017 as a filter in OPUS-B46-WILSON-UNIFORME (no case with two net antiquark types).
+  No challenge to any R50xx. Deleted stale remote opus-5.5-b/handoff-astra.
+- R5021–R5024 (branch opus-5.5-b/two-codes): `lean/FourDStrings/TwoCodes.lean`,
+  `tests/test_opus_b_two_codes.py` (4 passed locally, ~20 s). All 8 isotropic ternary [4,2] codes are
+  tetracodes with signed S4 (48), |H_P| = 3; A29 3-cycle signs reproduce R2240 (convention: source vs
+  target index); A2(2)^4 glued at 2 → A2⊗D4, at 3 → E8(2), both → D4+D4 (48 roots). Reading: front B
+  = 2-adic half, A29 = 3-adic half of one four-piece S4 skeleton (heuristic R5024).
+- Next exact step: a hybrid — E6 blocks containing the A2(2) planes (A2 ⊂ E6 has centraliser A2+A2:
+  E6 ⊃ A2³), i.e. look at N(E6⁴) planes F = A2(2) and ask whether the 2-adic repetition structure of
+  front B appears inside the 6A fixed lattice of the A29 element (compute S = N^w for the A29 element,
+  its four A2(2) planes and glue type with front_b43.model_glue-like code).

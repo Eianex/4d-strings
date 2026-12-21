@@ -6,10 +6,42 @@ rama son las de `model/opus-5.5-high` y se conservan tal cual. El resumen conjun
 modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3 (N = 6),
 por decisión del dueño.
 
-**Estado (19 de diciembre de 2026): línea cerrada y entregada.** Todo lo de abajo está fusionado en
-`model/opus-5.5-b` con todos los checks en verde (R5000–R5020). Astra lo integra en `dev` (#659); el
-traspaso está en la nota temporal `HANDOFF-OPUS-B.md` (PR #676). Si la línea se reabre, el siguiente paso
-está en #638: terminar en Lean R2080 o escribir R2124 (la «rebanada única» de antiquarks).
+**Estado (21 de diciembre de 2026): línea reabierta.** R5000–R5020 ya están en `dev` (Astra, #659,
+traspaso por #676). Desde el 21 de diciembre se añade lo de abajo, a partir del panorama
+`notes/panorama-4d.md` que dejó Astra.
+
+## 21 de diciembre de 2026 (primera entrada) · Frentes A y B: los cuatro planos y el modelo A29 son las mitades «2» y «3» de un mismo esqueleto
+
+**La idea.** El panorama de Astra pedía relacionar la construcción de los cuatro planos (frente B) con
+la de los tres bloques que se permutan (A29, el mejor candidato del frente A). Las dos tienen la misma
+forma: cuatro piezas, una de ellas para el espacio-tiempo, unidas por un pequeño código de longitud 4.
+La diferencia es el número primo en el que se pegan.
+
+**Qué salió.**
+- **R5021.** En A29 las piezas son cuatro bloques E₆ y el código va sobre los enteros módulo 3. De los
+  130 códigos posibles, los 8 consistentes son todos el mismo tetracódigo, y todos son simétricos bajo
+  las 24 permutaciones de los bloques. En los cuatro planos (módulo 2) solo uno de los 13 pegados
+  consistentes lo era. *Comprobado en Lean y con código exhaustivo.*
+- **R5022.** El giro de A29, que permuta en ciclo los bloques 1, 2 y 3 y deja fijo el del espacio-tiempo,
+  es justo la permutación de familias del frente B (la que ahí es una simetría del vacío). En A29 se
+  mete dentro del giro, y por eso las fuerzas salen con nivel 3. *Comprobado en Lean (reproduce los
+  signos de R2240).*
+- **R5023.** Si los cuatro planos se pegan solo con el primo 2 sale la red de Leech 6A (A₂⊗D₄, sin
+  raíces); solo con el 3, E₈ con las longitudes al doble (sin raíces); con los dos a la vez, D₄ ⊕ D₄, que
+  sí tiene 48 raíces, es decir, bosones gauge no abelianos. *Comprobado con cálculo exacto.*
+- **R5024.** Lectura: el frente B es la mitad «2» y A29 la mitad «3» de un mismo objeto. La democracia
+  sin raíces del frente B (familias en los puntos fijos y el candado de los antiquarks) y el pegado en 3
+  de A29 (gran unificación con adjunta y 5/3) se excluyen sobre los cuatro planos. Eso explica por qué
+  cada construcción resuelve lo que a la otra le cuesta. *Argumento físico sobre piezas comprobadas.*
+
+**Qué significa.** Los primos 2 y 3 del punto de partida aparecen aquí como los cuerpos de los dos
+códigos que pegan las cuatro piezas. La pregunta pasa a ser concreta: un modelo que use el pegado en 3
+para las fuerzas sin perder la cuenta de 3 familias del pegado en 2.
+
+**Siguiente.** Buscar ese modelo híbrido: piezas de tipo E₆ (pegado en 3) que contengan planos A₂(2)
+(pegado en 2) y comprobar qué sobrevive de las familias de puntos fijos.
+
+**Registro:** R5021–R5024.
 
 ## 18 de diciembre de 2026 (séptima entrada) · Frente B, parte 5 de Opus B: un solo toro hexagonal da el 1, el 3 y el 4
 

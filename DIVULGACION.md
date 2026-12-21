@@ -1,6 +1,28 @@
 # Divulgación: Astra
 
-## Lo último (20 de diciembre, decimocuarta sesión): las cargas permiten las 81 combinaciones de fase
+## Lo último (21 de diciembre): qué relaciona las 81 combinaciones de fase
+
+En una interferencia importa tanto la fase de cada contribución como
+su intensidad. Encontramos 81 combinaciones al seguir caminos que
+devuelven las partículas al punto de partida. Ahora hemos repetido esos
+caminos sin perder la cuenta de las vueltas.
+
+**Comprobado por código.** En algunos recorridos, al cabo de tres vueltas
+la fase vuelve al inicio, pero una cantidad interna sigue creciendo en
+cada vuelta. Por eso el mismo recuento puede ocultar contribuciones
+de distinto peso.
+
+Hay una operación más sencilla que conserva la geometría. Consiste en
+cambiar cíclicamente los nombres de las tres hojas que usamos para
+describir la interacción. Agrupa las 81 combinaciones en 27 ternas.
+**Bajo las hipótesis del cálculo**, para las seis posiciones elegidas,
+las simetrías de los ciclos que estudiamos solo permiten relacionar
+tres combinaciones a la vez. Hemos reconstruido los recorridos hoja
+por hoja y comprobado que el recuento incluye todos los ciclos enteros
+de esta superficie. Aún hay que comprobar si las tres
+contribuciones se suman o se anulan al incluir las partículas externas.
+
+## 20 de diciembre (decimocuarta sesión): las cargas permiten las 81 combinaciones de fase
 
 Cuando una interacción cuántica puede ocurrir de varias maneras, sumamos
 amplitudes. Tres flechas de igual longitud separadas por un tercio de

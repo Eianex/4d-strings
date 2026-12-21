@@ -1,5 +1,22 @@
 # Avances de Astra
 
+## 21 de diciembre de 2026 · Cuándo cambia el peso al recorrer las fases
+
+**R2387, comprobado por álgebra exacta.** Los nueve pares de giros opuestos
+bastan para recorrer las 81 etiquetas. Cada recorrido repetido produce
+un desplazamiento lineal creciente en alguna dirección. Ninguna métrica
+positiva fija lo conserva.
+
+**R2388, argumento condicional.** Para las seis posiciones de referencia,
+si identificamos la acción de ciclos con la de la curva polarizada sin
+mezclar cargas internas, el giro de hojas solo relaciona ternas. Su
+incremento de fase es (0,1,1,2), comprobado por código.
+**R2389, comprobación entera.** Las aristas de las tres hojas dan ocho
+coordenadas de ciclo sin índice residual por dirección de carga. El
+transporte reproduce la acción sobre diferencias. Falta el carácter
+completo de la inserción.
+[Detalles](notes/tri-cycle-period.md).
+
 ## 20 de diciembre de 2026 · Cuatro fases independientes en la interacción axial
 
 **R2385–86, comprobado por álgebra exacta.** Con la séptima fila fija,

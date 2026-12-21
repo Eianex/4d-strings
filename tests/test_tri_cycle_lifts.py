@@ -1192,6 +1192,65 @@ def check_six_glue(lifts, rot, kernel, f, shift, fourth, pair, weights):
                 free = move[1:5, :]
                 moves.append(free.reshape(1, 24))
                 phase_moves.append((free*character[6:, :]).T)
+        # R2388. Global sheet rotation preserves the affine fibre.
+        deck = sp.Matrix.vstack(*rows)*(rot-identity)
+        assert deck*f == sp.zeros(6, 17)
+        assert total*average*rot == total*average
+        phases = deck*residue*character[6:, :] % 3
+        assert phases == sp.Matrix([0, 0, 1, 1, 2, 2])
+        assert sum(phases) % 3 == 0
+        # First entry already vanishes in the gauge used above.
+        assert phases[1:5, :] % 3 == sp.Matrix([0, 1, 1, 2])
         span = sp.Matrix.vstack(*moves).to_DM().convert_to(sp.GF(3))
         assert span.rank() == 9
-        assert sp.Matrix.vstack(*phase_moves).to_DM().convert_to(sp.GF(3)).rank() == 4
+        phases_all = sp.Matrix.vstack(*phase_moves).to_DM().convert_to(sp.GF(3))
+        assert phases_all.rank() == 4
+        pairs = [(a, b) for i, a in enumerate(turns) for b in turns[i+1:]]
+        for same, rank in ((True, 3), (False, 4)):
+            indices = [i for i, (a, b) in enumerate(pairs) if (a == b) == same]
+            assert phases_all.extract(indices, range(4)).rank() == rank
+
+
+def test_axial_double_exchange():
+    """R2387. One moving coordinate over the integral cube-root ring."""
+    r = sp.Matrix([[0, -1], [1, -1]])
+    unit = sp.eye(2)
+    assert r**2+r+unit == sp.zeros(2)
+    for a in (1, 2):
+        for b in (1, 2):
+            # Column convention. Exchange twice, restoring the original order.
+            x, y = sp.eye(4)[:2, :], sp.eye(4)[2:, :]
+            first = r**(-b)*(x+(r**a-unit)*y)
+            second = r**(-a)*(y+(r**b-unit)*first)
+            assert first+r**a*second == x+r**a*y
+            action = first.col_join(second)
+            change = action-sp.eye(4)
+            assert change[:, :2].rank() == change.rank() == 2
+            relative = unit.col_join(-r**(-a))
+            assert action*relative == relative*r**(-a-b)
+            if a == b:
+                assert action**3 == sp.eye(4)
+            else:
+                assert change**2 == sp.zeros(4)
+
+
+def test_axial_cover_cochains():
+    """R2389. Three vertices over a common base point, six lifted loops."""
+    turns = [2, 2, 2, 1, 1, 1]
+    r = sp.eye(3)[[1, 2, 0], :]
+    edges = sp.Matrix.vstack(*(sp.eye(3)-r**a for a in turns))
+    faces = sp.Matrix.hstack(*(r**sum(turns[:i]) for i in range(6)))
+    caps = sp.diag(*([sp.ones(1, 3)]*6))
+    boundary = faces.col_join(caps)
+    assert boundary*edges == sp.zeros(9, 3)
+    assert edges.rank() == 2 and boundary.rank() == 8
+    # Gauge away the first edge, then solve the product for the last.
+    plane = sp.Matrix([[1, 0], [0, 1], [-1, -1]])
+    assert hermite_normal_form(edges[:3, :]) == hermite_normal_form(plane)
+    section = sp.zeros(3, 8).col_join(sp.diag(*([plane]*4)))
+    section = section.col_join(-faces[:, -3:].T*faces[:, :-3]*section)
+    assert boundary*section == sp.zeros(9, 8)
+    basis = edges[:, :2].row_join(section)
+    d, _, _ = smith_normal_decomp(basis, domain=sp.ZZ)
+    assert all(abs(t) == 1 for t in d.diagonal())
+    assert basis.rank() == 18-boundary.rank()

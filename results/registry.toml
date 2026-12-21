@@ -16470,3 +16470,39 @@ depends_on = ["R2385", "R2335"]
 claim_issue = 776
 assumptions = ["Moving differences modulo rotation differences, no assertion of equal physical weights"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2387"
+title = "Opposite axial turns give nonzero square-zero increments and span all four reduced phases, equal turns span three"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2386"]
+claim_issue = 778
+assumptions = ["Ordered six-leg pure exchanges on moving differences, fixed positive definite metric when testing isometry"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "tests/test_tri_cycle_lifts.py::test_axial_double_exchange", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2388"
+title = "At the six reference marks the polarized deck centralizer bounds pure phase orbits by three under compatible cycle identification"
+owner = "astra"
+status = "heuristic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2384", "R2386"]
+claim_issue = 779
+assumptions = ["Compatible integral homology or dual action, fixed principal polarization and complex structure, no internal mixing or vertex phases"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2389"
+title = "The compact six-branch lift has a saturated eight-coordinate cohomology section after fixing the first loop"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2385", "R2386"]
+claim_issue = 780
+assumptions = ["Cellular three-sheet cover with six branch caps, common vertex gauge, integral cochains"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_axial_cover_cochains", "notes/tri-cycle-period.md"]

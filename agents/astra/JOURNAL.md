@@ -563,3 +563,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - High e53a056, B 97e2447 y dev ed1d7d3 sin novedades, dev integrado. #606 sin cambio de dirección. Dot 4801879, a123456, 8213d77 y b2ad463 avanza en la región compacta, los contornos de Voronoi y la cota del borde degenerado de CCAA. Otra integral, sin trasladar su estimación aquí.
 - R2385–86. Cierre para las tres etiquetas, cuatro núcleos libres, rango nueve de las traslaciones reducidas y cuatro de sus caracteres. Test dirigido test_cycle_lifts, Ruff y registro correctos.
 - Next: sobre las cuatro copias enteras calcular la acción lineal antes de reducir. Buscar qué trenzas preservan una forma cuadrática positiva y cambian el carácter. Separar cambio de base de ciclos y simetría a períodos fijos antes de sumar en R2383.
+
+## 21 dic — transporte y períodos fijos (#130, #605, #778–780)
+
+- High e53a056, B 97e2447 y dev ed1d7d3 sin cambios. Dev integrado. #606 sin novedades. Dot c671dc3, 84f25bc y c61a17c acota la cúspide, acelera contornos y certifica 4096 cajas de CCAA, sin cubrir el complemento ni fijar nuestros pesos.
+- R2387–89. Los nueve intercambios opuestos generan todas las fases y son cizallas. Torelli y R2384 limitan el transporte a períodos polarizados fijos a ternas bajo las hipótesis indicadas. Reconstrucción celular integral saturada, tres pruebas dirigidas, Ruff y registro correctos.
+- Next: calcular el carácter del producto de las dos formas η bajo el giro de hojas y el de sus coeficientes de ciclo. Distinguir cambio de hoja pasivo de proyección activa y acotar qué fase de vértice sería necesaria para cancelar cada terna.

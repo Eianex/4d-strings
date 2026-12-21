@@ -6,6 +6,14 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: contorno CCAA más rápido y formas colineales
+
+Las primitivas radiales se propagan con series certificadas,
+y los discos complejos se acotan desde la geometría real.
+El testigo interior pasa de unos 46 s a unos 5 s; también
+hay certificados en t=0,27 y t=0,023+0,013i.
+[Prueba](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-TAYLOR-RADIAL.md).
+
 ## SU9 estrella: signo positivo del casquete CCAA
 
 El límite firmado del resto de Cauchy es una serie exacta.

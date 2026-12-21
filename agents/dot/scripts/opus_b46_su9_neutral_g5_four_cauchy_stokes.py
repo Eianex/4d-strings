@@ -7,7 +7,8 @@ import numpy as np
 from flint import acb, arb, ctx
 from opus_b46_su9_neutral_g5_four_cauchy import a_moments, b_moments, densities
 from opus_b46_su9_neutral_g5_four_cauchy_balls import a_periods, exterior, inflate
-from opus_b46_su9_neutral_g5_four_cauchy_compact import bounded_a_periods, weights
+from opus_b46_su9_neutral_g5_four_cauchy_compact import bounded_a_periods, rf_rd, weights
+from opus_b46_su9_neutral_g5_four_cauchy_radial import radial_periods
 from scipy.special import elliprd, elliprf, roots_legendre
 
 
@@ -156,9 +157,10 @@ def geometry_ball(b, others, radius):
         lo, hi = -span, span
         q = proj(e, tangent)
         offset = proj(e, b - foot) + abs(e) ** 2 / 2
+        has_line = True
         if q.is_zero():
             if offset < 0:
-                lo = hi
+                has_line = False
             elif not offset > 0:
                 raise ValueError("coincident bisectors")
         elif q > 0:
@@ -167,9 +169,9 @@ def geometry_ball(b, others, radius):
             lo = -minimum(-lo, -offset / q)
         else:
             raise ValueError("split at collinear chart")
-        if hi > lo:
-            yield ("line", foot + lo * tangent, (hi - lo) * tangent)
-        elif not (hi < lo or hi == lo):
+        if has_line and hi > lo:
+            yield ("line", foot + lo * tangent, foot + hi * tangent, (hi - lo) * tangent)
+        elif has_line and not (hi < lo or hi == lo):
             raise ValueError("unresolved line length")
         angle = normal.arg()
         cut = (height / radius).acos()
@@ -181,7 +183,7 @@ def geometry_ball(b, others, radius):
         z = radius * acb(0, (lo + hi) / 2).exp()
         diff = [proj(d, z - b) - abs(d) ** 2 / 2 for d in diffs]
         if all(x < 0 for x in diff):
-            yield ("arc", lo, hi - lo)
+            yield ("arc", lo, hi, hi - lo)
         elif not any(x > 0 for x in diff):
             raise ValueError("arc side unresolved")
 
@@ -192,120 +194,126 @@ def ball_nodes(n, precision):
 
 
 def certified_gauss(f, bound, n):
-    """Composite Gauss rule; bound returns sup |f| on a disk or None."""
+    """Composite Gauss rule; bound(c,R) certifies an analytic disk."""
 
     def panel(c, h, depth):
-        z = acb(arb(c, 2 * h), arb(0, 2 * h))
-        size = bound(z)
+        size = bound(c, 2 * h)
         if size is not None and size.is_finite():
-            out = h * sum(w * f(c + h * x) for x, w in ball_nodes(n, ctx.prec))
-            if out.is_finite():
-                return inflate(out, 8 * h * size / 2 ** (2 * n))
+            out = [acb(0), acb(0)]
+            for x, w in ball_nodes(n, ctx.prec):
+                for k, v in enumerate(f(c + h * x)):
+                    out[k] += h * w * v
+            if all(v.is_finite() for v in out):
+                return tuple(inflate(v, 8 * h * size / 2 ** (2 * n)) for v in out)
         if depth >= 22:
             raise ArithmeticError("cannot bound Gauss panel")
-        return panel(c - h / 2, h / 2, depth + 1) + panel(c + h / 2, h / 2, depth + 1)
+        left = panel(c - h / 2, h / 2, depth + 1)
+        right = panel(c + h / 2, h / 2, depth + 1)
+        return tuple(x + y for x, y in zip(left, right, strict=True))
 
     return panel(arb(1) / 2, arb(1) / 2, 0)
 
 
-def boundary_ball(t, radius, n):
-    """Certified Stokes evaluation with an analytic extension of both paths."""
+def boundary_ball(t, radius, n, radial_order=22):
+    """Certified Stokes using geometric analytic-disk bounds."""
     g, moment = bounded_a_periods(t)
     branches = [acb(0), acb(1), t]
-    totals = []
+    totals = [exterior(branches, g, moment, 1 / radius, arb("0.8"), m) for m in (0, 1)]
     jj = acb(0, 1)
     sixth = arb(1) / 6
 
-    def minimum(*xs):
-        return min(x.lower() for x in xs)
+    for k, b in enumerate(branches):
+        d, e = (c - b for j, c in enumerate(branches) if j != k)
+        s0 = d * e
+        eta0 = s0 / abs(s0)
+        cb, cd, ce = b.conjugate(), d.conjugate(), e.conjugate()
+        for kind, start, end, step in geometry_ball(b, (d + b, e + b), radius):
+            # The callbacks below run synchronously in this segment.
+            def args(s, kind=kind, start=start, end=end, step=step):
+                if kind == "arc":
+                    theta = (1 - s) * start + s * end
+                    z = radius * (jj * theta).exp()
+                    return z, jj * step * z
+                return (1 - s) * start + s * end, step
 
-    for m in (0, 1):
-        ans = exterior(branches, g, moment, 1 / radius, arb("0.8"), m)
-        for k, b in enumerate(branches):
-            d, e = (c - b for j, c in enumerate(branches) if j != k)
-            s0 = d * e
-            eta0 = s0 / abs(s0)
-            cb, cd, ce = b.conjugate(), d.conjugate(), e.conjugate()
-
-            # synchronous callbacks, all bound to this exact cell and m
-            def values(
-                z, cz, dz, only_bound, b=b, d=d, e=e, s0=s0, eta0=eta0, cb=cb, cd=cd, ce=ce, m=m
-            ):
-                u, cu = z - b, cz - cb
-                r = u * cu
-                v, w = 1 - u / d, 1 - u / e
-                lam = minimum(arb(1), v.real, w.real)
-                mu = minimum(arb(1), (1 - cu / cd).real, (1 - cu / ce).real)
-                if not (r.real > abs(r.mid()) / 4 and lam > arb(1) / 4 and mu > arb(1) / 4):
-                    return None if only_bound else acb("nan")
-                if only_bound:
-                    n0 = abs(cb) + abs(cu)
-                    t0 = 6 * n0**m / mu ** (10 * sixth)
-                    t1 = 6 * n0**m / mu ** (13 * sixth)
-                    h = abs(moment - b * g) / lam.sqrt() + abs(g) * abs(u) / (
-                        3 * lam ** (3 * sixth)
-                    )
-                    return (
-                        abs(dz)
-                        / 2
-                        * abs(r) ** sixth
-                        / abs(s0) ** (10 * sixth)
-                        / lam ** (4 * sixth)
-                        * (h * t0 + arb.pi() * abs(cu) / r.real.sqrt() * t1)
-                    )
-
-                def vals(x, j):
-                    s = x ** (6 if j == 0 else 3)
-                    a, c = 1 - s * cu / cd, 1 - s * cu / ce
-                    return s, a, c
-
-                def bound(x, j):
-                    s, a, c = vals(x, j)
-                    gap = minimum(arb(1), a.real, c.real)
-                    if not gap > arb(1) / 4:
-                        return None
-                    amp = 6 * abs(cb + s * cu) ** m / gap ** (10 * sixth)
-                    return amp if j == 0 else amp * abs(x) / gap.sqrt()
-
-                def value(x, j):
-                    s, a, c = vals(x, j)
-                    p = 6 * (cb + s * cu) ** m * a ** (-5 * sixth) * c ** (-5 * sixth)
-                    return p if j == 0 else p * x * acb.elliptic_rf(a, c, acb(1))
-
-                y0, y1 = (
-                    certified_gauss(lambda x, j=j: value(x, j), lambda x, j=j: bound(x, j), n)
-                    for j in (0, 1)
+            def bounds(c, R, args=args, b=b, d=d, e=e, s0=s0, kind=kind, step=step):
+                z, dz = args(c)
+                mid = z - b
+                # For every real contour center the cell conditions hold.
+                # This lower bound does not lose the correlated t geometry.
+                floor = (
+                    min(abs(d).lower(), abs(e).lower()) / 2 if kind == "line" else radius - abs(b)
                 )
-                L0 = 2 * acb.elliptic_rf(v, w, acb(1))
-                L1 = 2 * acb.elliptic_rd(v, w, acb(1)) / 3
-                mix = (
-                    (moment - b * g) * L0 - g * u * L1
-                ) * y0 / 2 - arb.pi() * eta0 * cu / r.sqrt() * y1
+                near = max(floor.lower(), abs(mid).lower())
+                growth = (abs(step) * R).exp() if kind == "arc" else arb(1)
+                move = abs(dz) * R * growth
+                if not move < near / 4:
+                    return None
+                # For 0<=x<=1, |1-x*u0/d|/x >= |1-u0/d| and
+                # |d-u0|>=|u0| on this cell. Each normalized radial factor
+                # therefore changes by <1/4 in relative modulus on the disk.
+                lam = arb(3) / 8
+                cap = abs(mid) + move
+                bot = near - move
+                qgap = (
+                    max((abs(d) * lam).lower(), (near - move).lower())
+                    / abs(d)
+                    * max((abs(e) * lam).lower(), (near - move).lower())
+                    / abs(e)
+                )
+                weight = (arb(1).union(abs(b) + cap)).upper()
+                # Relative modulus loss is <=4/3 for the product of the
+                # two square roots in the radial L_j integral. At the real
+                # center the Carlson integral with Re(v),Re(w)>=1/2
+                # bounds L0 by 2 sqrt(2), L1 by (2/3) 2^(3/2).
+                root = arb(2).sqrt()
+                l0 = 8 * root / 3
+                l1 = 16 * root / 9
+                h = (abs(moment - b * g) * l0 + abs(g) * cap * l1) / 2
+                t0 = 6 * weight / lam ** (10 * sixth)
+                t1 = 3 * l0 * weight / (2 * lam ** (10 * sixth))
                 return (
+                    abs(dz)
+                    * growth
+                    / 2
+                    * cap ** (2 * sixth)
+                    / abs(s0) ** (10 * sixth)
+                    / qgap ** (2 * sixth)
+                    * (h * t0 + arb.pi() * cap / bot * t1)
+                )
+
+            def values(s, args=args, b=b, d=d, e=e, s0=s0, eta0=eta0, cb=cb, cd=cd, ce=ce):
+                z, dz = args(s)
+                u = z - b
+                aa, bb = cell_ratio(u, d), cell_ratio(u, e)
+                cu = u.conjugate()
+                yn, yp = radial_periods(
+                    cu, cb, cd, ce, radial_order, slopes=(aa.conjugate(), bb.conjugate())
+                )
+                v, w = 1 - aa, 1 - bb
+                f, rd = rf_rd(v, w)
+                ll = (moment - b * g) * f - g * u * rd / 3
+                lr = -arb.pi() * eta0 * cu / abs(u)
+                pref = (
                     dz
                     / (2 * jj)
-                    * r**sixth
+                    * abs(u) ** (2 * sixth)
                     / abs(s0) ** (10 * sixth)
                     * v ** (-2 * sixth)
                     * w ** (-2 * sixth)
-                    * mix
                 )
+                return tuple(pref * (ll * y0 + lr * y1) for y0, y1 in zip(yn, yp, strict=True))
 
-            for kind, start, step in geometry_ball(b, (d + b, e + b), radius):
-
-                def args(s, kind=kind, start=start, step=step):
-                    if kind == "arc":
-                        theta = start + step * s
-                        z = radius * (jj * theta).exp()
-                        return z, radius * (-jj * theta).exp(), jj * step * z
-                    return start + step * s, start.conjugate() + step.conjugate() * s, step
-
-                # Both callbacks are evaluated synchronously before proceeding.
-                ans += certified_gauss(
-                    lambda s: values(*args(s), False), lambda s: values(*args(s), True), n
-                )
-        totals.append(ans)
+            pair = certified_gauss(values, bounds, n)
+            totals = [x + y for x, y in zip(totals, pair, strict=True)]
     return totals
+
+
+def cell_ratio(u, d):
+    v = u / d
+    hi = min(v.real.upper(), arb(1) / 2)
+    lo = v.real.lower()
+    return acb(lo.union(hi), v.imag)
 
 
 def scan():
@@ -336,20 +344,34 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true")
     parser.add_argument("--certify", action="store_true")
+    parser.add_argument("--certify-box", action="store_true")
+    parser.add_argument("--certify-real", action="store_true")
+    parser.add_argument("--certify-near", action="store_true")
     parser.add_argument("--scan", action="store_true")
     args = parser.parse_args()
     if args.scan:
         scan()
         return
-    if args.certify:
+    if args.certify or args.certify_box or args.certify_real or args.certify_near:
         ctx.prec = 96
-        t = acb(arb(1) / 3, arb(1) / 4)
-        moments = boundary_ball(t, arb(5) / 2, 11)
+        width = arb("0.0003") if args.certify_box else arb(0)
+        if args.certify_real:
+            t = acb(arb("0.27"))
+        elif args.certify_near:
+            t = acb(arb("0.023"), arb("0.013"))
+        else:
+            t = acb(arb(arb(1) / 3, width), arb(arb(1) / 4, width))
+        order = 11 if args.certify else (8 if args.certify_real else 9)
+        radial_order = 22 if args.certify else (20 if args.certify_near else 16)
+        moments = boundary_ball(t, arb(5) / 2, order, radial_order)
         i, q = weights(t)
         j = sum(x * y for x, y in zip(moments, q, strict=True)).real
-        print(moments, "J/I", j / i, flush=True)
-        print("endpoints", (j / i).lower(), (j / i).upper(), flush=True)
-        assert arb("0.115") < j / i < arb("0.124")
+        ratio = j / i
+        print(moments, "J/I endpoints", ratio.lower(), ratio.upper(), flush=True)
+        if args.certify:
+            assert arb("0.115") < ratio < arb("0.124")
+        else:
+            assert ratio > -arb(4) / 3
         return
     for t in (1 / 3 + 1j / 4, 0.5 + 0.3j, 0.32 + 0.77j, 0.27 + 0j, 0.023 + 0.013j):
         u = boundary_moments(t, 30)

@@ -1,5 +1,12 @@
 # Divulgación: Dot
 
+## W18: un cálculo verificable más rápido
+
+El mismo control se puede repetir en menos tiempo y ya
+funciona en formas donde las tres ramas se alinean.
+Eso no sustituye la comprobación de las formas restantes.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CCAA-TAYLOR-RADIAL.md).
+
 ## W18: el borde aporta con signo positivo en toda una región
 
 El límite exacto permite pasar de una afirmación asintótica

@@ -1,5 +1,19 @@
 # Journal · dot
 
+## 2026-12-21 01 UTC · B46 SU9, contorno Taylor radial
+
+Main d21cc47, dev ed1d7d3, dot c671dc3, Astra 7c9a4e7,
+Opus-high e53a056, Opus-b 97e2447, math 37276c1, handoff 0f40b28.
+#130/#605/#606/#690; #777 sin cambio relevante.
+Pin físico 8a7f6b8. Se eliminan cuadraturas interiores
+anidadas por propagación Taylor con restos, y se comparte
+el cálculo m=0,1. Se usa la geometría real para mayorantes
+de los discos de Gauss, incluso con cocientes grandes.
+En el testigo central, 46→5 s; certificados adicionales
+en caja interior, forma alineada y forma cercana al borde.
+Queda la integración en t.
+[Prueba](OPUS-B46-SU9-ESTRELLA-F19-CCAA-TAYLOR-RADIAL.md).
+
 ## 2026-12-21 00 UTC · B46 SU9, límite firmado y casquete positivo
 
 Main d21cc47, dev ed1d7d3, dot b2ad463, Astra 7c9a4e7,

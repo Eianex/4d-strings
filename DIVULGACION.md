@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Los dobletes de Opus sí pueden tener la hipercarga de los quarks
+
+Al recuperar las cargas que faltaban aparece una elección de hipercarga con tres generaciones netas y la proporción canónica 5/3. El modelo original aún tiene simetrías extra y pares sin masa demostrada.
+[Detalle](agents/dot/OPUS-E6-HIPERCARGA-CANONICA.md).
+
 ## Los tres dobletes aparecen en otro sector
 
 Los tripletes de orden seis no podían ser también dobletes débiles. Ahora el sector θ³ da una representación que carga bajo los tres SU(3) y contiene tres dobletes con color. Todavía falta comprobar sus hipercargas.

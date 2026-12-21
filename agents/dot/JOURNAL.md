@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Cartan abeliano completo e índice SM en el E₆
+
+Continuación #798; Opus-b 3080cb0, Astra 8081543 (#800). Se toralizan cuatro A₂ espectadores contando la monodromía del intercambio y el carácter residual. Rango reticular 12, ocho U(1) resueltos, diccionarios antiguos reproducidos por sector. T y adjuntos θ³ neutros. Cada shift da 18 testigos de la plantilla con kY=10/3 y el índice SM; no es una solución de vacío ni de masas.
+[Detalle](OPUS-E6-HIPERCARGA-CANONICA.md).
+
 ## 2026-12-21 · Trifundamental quiral θ³ del E₆
 
 Continuación #798, Opus-b 3080cb0. Cascarón exacto: cero, 12 raíces espectadoras y 72 raíces del par; ventana parental 27 vacía. Seis caracteres proyectados independientes; θ³ da T, tres adjuntos, ocho singletes a helicidad −, conjugado a +. θ⁰ da T+T̄ neutros en U(1), de forma vectorial. Pendiente el índice a cargas U(1) completas.

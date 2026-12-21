@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## E₆: tres generaciones netas con normalización canónica de hipercarga
+
+La conjugación toral recupera los ocho U(1). En los ocho shifts hay testigos con índice quiral SM, k₃=k₂=2, kY=10/3. Falta demostrar Higgsing, masas y selección de vacío.
+[Detalle](agents/dot/OPUS-E6-HIPERCARGA-CANONICA.md).
+
 ## El sector θ³ del E₆ aporta un trifundamental quiral
 
 En los ocho shifts, θ³ contiene un trifundamental de SU(3)₂³ que aporta tres (3,2) con la elección indicada de color y débil. θ⁰ es vectorial en los productos de tripletes. La resolución de U(1) e hipercarga sigue abierta.

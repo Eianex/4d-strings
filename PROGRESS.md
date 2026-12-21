@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: cuatro soportes alineados a ramas fijas
+
+AA aporta en la misma proyección positiva que X, Y y CCAA. Forma certificada: Q en (43513,49011), J1 en (−2411,−2355). X+Y+AA aportan más de 2.87e92 y CCAA añade un término positivo. No es el empalme global.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CUATRO-SOPORTES-UNIDAD-COMUN.md).
+
 ## SU9 estrella: AA integrado y piso izquierdo saturado
 
 AA sigue no nulo al mover los seis ordinarios y la forma como en X/Y y CCAA, con nueve ramas fijas. Los dos vectores exteriores integrados tienen determinante real no nulo. En las 4 096 máscaras de ternas/ordinarios se alcanza el piso del bloque izquierdo; esto no certifica derecha ni W18.

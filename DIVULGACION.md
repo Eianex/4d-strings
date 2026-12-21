@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: cuatro contribuciones en las mismas unidades
+
+Con las ramas fijas, la misma proyección demuestra que AA y las tres contribuciones anteriores suman sin cancelarse. Todavía no sabemos cómo se combinan todos los soportes del residuo completo.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CUATRO-SOPORTES-UNIDAD-COMUN.md).
+
 ## W18: un cuarto soporte no se cancela
 
 AA conserva una contribución distinta de cero después de integrar los seis puntos ordinarios y la forma interna, con las ramas fijas. Además, el cálculo de izquierda comprueba que las 4 096 configuraciones alcanzan su primer término permitido. Falta ver cómo se combinan todos los soportes y mover las ramas.

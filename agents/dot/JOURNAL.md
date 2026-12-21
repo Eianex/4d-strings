@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · Cuatro soportes en unidades comunes
+
+Pin 8a7f6b8, #690. Prefactor AA positivo, razón 5.49727e18 respecto a |CCAA|. Proyección AA en (9.4e91,1.10e92) mediante 47392 celdas Arb y cola logarítmica de J1. X+Y+AA>2.87e92; CCAA de mismo signo. No se asignan signos de empalme.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-CUATRO-SOPORTES-UNIDAD-COMUN.md).
+
 ## 2026-12-21 · AA completo en ordinarios; 4096 pisos izquierdos
 
 Pin 8a7f6b8, #690. Mallas exactas AA 1792+2 (izq.) y 1372+4 (der.). Gram C completo: Im(conj(V0)V1) en (1.4107,1.4108)e52; J0+J1<0. Ramas aún fijas. Censo de 4096 líderes de izquierda sin cancelación, no es un censo de las partes finitas derechas.

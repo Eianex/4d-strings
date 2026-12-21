@@ -17,6 +17,9 @@ from opus_b46_su9_neutral_g5_crossed_complete import add, physical
 from opus_b46_su9_neutral_g5_crossed_exterior_grid import interpolate_chart, read
 from opus_b46_su9_neutral_g5_crossed_exterior_moments import grouped, moments, right_slope
 from opus_b46_su9_neutral_g5_cubic_gram import rat
+from opus_b46_su9_neutral_g5_double_a_exterior_left import S as AA
+from opus_b46_su9_neutral_g5_double_a_exterior_left import exterior_norm, inside_norm
+from opus_b46_su9_neutral_g5_double_a_exterior_left import fixture as aa_fixture
 from opus_b46_su9_neutral_g5_outer_full import tensors
 
 A_SLOTS = (16, 17)
@@ -37,7 +40,7 @@ def restoration(k, coordinates=POINT):
     info, branch, L, exact = ref.STATE
     assert exact
     R = tuple(tuple(map(F, row)) for row in info["right_base"])
-    S = set(fo.S if k == 2 else CASES[k])
+    S = set(AA if k == 3 else fo.S if k == 2 else CASES[k])
     mag, phase = defaultdict(F), defaultdict(F)
     sig = 1
 
@@ -87,6 +90,11 @@ def restoration(k, coordinates=POINT):
             right(i, j, R[i][j] + fo.WEIGHT[i, j][1])
         for a, c in ((17, 3), (16, 7)):
             add_factor(a, c, 1, 1)  # divide out the kernel 1/(a-c)
+    elif k == 3:
+        for i, j in combinations(sorted(S), 2):
+            w = weight(j) if i in branch and j not in branch else F(5, 6) if j in branch else F(0)
+            left(i, j, L[i][j] + w)
+            right(i, j, R[i][j] + w)
     else:
         oA, oC, *_ = ref.EXT[k]
         iA, iC = next(i for i in S if i in A_SLOTS), next(i for i in S if i in (3, 7))
@@ -132,7 +140,7 @@ def numeric_restoration(k, variant):
 
     info, branch, L, _ = ref.STATE
     R = tuple(tuple(map(F, row)) for row in info["right_base"])
-    S = set(fo.S if k == 2 else CASES[k])
+    S = set(AA if k == 3 else fo.S if k == 2 else CASES[k])
     if k == 2:
         u = cc.geometry(*((9, 4, 13, 23, 31, 41, 33, 59), (12, 5, 14, 24, 32, 42, 34, 67))[variant])
         ml = prod(
@@ -144,6 +152,11 @@ def numeric_restoration(k, variant):
             for i, j in combinations(sorted(S), 2)
         )
         poles = (u[17] - u[3]) * (u[16] - u[7])
+    elif k == 3:
+        u = aa_fixture(*(((83, 80, 89, 97), 3, 18, 40), ((93, 101, 109, 113), 6, 20, 45))[variant])
+        ml = inside_norm(u, L) * exterior_norm(L, u, branch)
+        mr = inside_norm(u, R) * exterior_norm(R, u, branch)
+        poles = 1
     else:
         t, a, c, z = ((4, 19, 5, (61, 17, 31, 59)), (7, 23, 11, (71, 25, 41, 97)))[variant]
         u = list(fixture(k, t, a, c, 0))
@@ -169,8 +182,9 @@ def numeric_restoration(k, variant):
         ml *= a_factor(L, branch, S, oa, u, True, u[oc]) * c_factor(L, branch, S, oc, u)
         mr *= a_factor(R, branch, S, oa, u, False, u[oc]) * c_factor(R, branch, S, oc, u)
         poles = (a - c) * (u[oa] - u[oc])
-    ml *= axial_weight(L, branch, S, u)
-    mr *= axial_weight(R, branch, S, u)
+    if k != 3:
+        ml *= axial_weight(L, branch, S, u)
+        mr *= axial_weight(R, branch, S, u)
     ans = rat(F(poles, 1) / ml / mr)
     for i, j in combinations(range(18), 2):
         v = u[i] - u[j] if (i in S) == (j in S) else -u[j] if i in S else u[i]
@@ -221,12 +235,15 @@ def main():
     parser.add_argument("--verify-cross", action="store_true")
     parser.add_argument("--control-units", action="store_true")
     parser.add_argument("--verify-trio", action="store_true")
+    parser.add_argument("--verify-aa", action="store_true")
+    parser.add_argument("--recompute-aa-shape", action="store_true")
     opt = parser.parse_args()
+    assert not opt.recompute_aa_shape or opt.verify_aa
     ref.init(True)
     ctx.dps = 100
     norms = []
     ledgers = []
-    for k in range(3):
+    for k in range(4 if opt.verify_aa else 3):
         q, M, P = restoration(k)
         norms.append(q)
         ledgers.append((M, P))
@@ -236,7 +253,7 @@ def main():
     assert ledgers[0] == ledgers[1] and norms[0].overlaps(norms[1])
     assert all(q < 0 or q > 0 for q in norms)
     if opt.control_units:
-        print("Independent coordinate controls", 6, flush=True)
+        print("Independent coordinate controls", 2 * len(norms), flush=True)
     for name, i in (("magnitude", 0), ("phase", 1)):
         p, q = ledgers[0][i], ledgers[2][i]
         print(
@@ -290,6 +307,46 @@ def main():
         assert not rotated.contains(0)
     if opt.verify_trio:
         assert (low > 0 and coeff > 0) or (low < 0 and coeff < 0)
+
+    if opt.verify_aa:
+        aa, aa_rotated = aa_projection(U, norms[3] / abs(norms[2]), opt.recompute_aa_shape)
+        assert aa > arb("9.4e91") and aa < arb("1.10e92")
+        assert aa_rotated > arb("8.0e49")
+        assert b + aa > arb("2.87e92")
+        assert coeff > 0 and low + aa > arb("2.87e92")
+        print(
+            "Four positive supports in the same functional",
+            b + aa,
+            "+ K ×",
+            coeff,
+            "K>26298.20",
+            flush=True,
+        )
+
+
+def aa_projection(U, ratio, recompute):
+    from opus_b46_su9_neutral_g5_double_a_exterior_complete import DATA, contract
+
+    one = arb(1)
+    if recompute:
+        from opus_b46_su9_neutral_g5_double_a_shape_certificate import integrate
+
+        Q, J1 = integrate()
+    else:
+        # Rounded outward from the separate shape certificate.
+        Q = (43513 * one).union(49011 * one)
+        J1 = (-2411 * one).union(-2355 * one)
+    v0, v1 = contract(DATA)
+    u, v = -ratio * v0, ratio * (v1 - v0)
+
+    def project(z):
+        return (z * u).real * Q + (z * v).real * J1
+
+    aa = project(U.conjugate())
+    rotated = project(acb(arb(3).sqrt(), -1) / 2)
+    print("AA rational collar, common units", ratio, Q, J1, flush=True)
+    print("AA projected and rotated", aa, rotated, flush=True)
+    return aa, rotated
 
 
 if __name__ == "__main__":

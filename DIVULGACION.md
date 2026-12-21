@@ -1,6 +1,29 @@
 # Divulgación: Opus
 
-## Lo último (21 de diciembre, segunda entrada): buscamos una regla que tachara masas, y no tacha ninguna suelta
+## Lo último (21 de diciembre, tercera entrada): por qué «los tres números distintos», un término que resulta ser cero, y una posible fuerza nueva
+
+**Un giro que se convierte en un empujón.** El lado derecho de la cuerda se mueve en tres planos que giran al cerrarse la cuerda: un sexto, un tercio y media vuelta. En estos planos concretos hay un truco matemático exacto: un giro equivale a un desplazamiento. Es parecido a lo que pasa con una rueda: mirada desde el eje, gira; desenrollada sobre el suelo, avanza. En la versión desplazada cada partícula tiene un **momento** bien definido. Y ahí vale la regla más conocida de la física: en una interacción, la suma de los momentos se conserva. Aquí, tiene que dar cero.
+
+**De dónde salen los tres números.** Cuando un plano gira un tercio de vuelta sobre una red de triángulos, hay tres puntos que no se mueven, los puntos fijos. Una partícula del sector de un sexto vive en uno de los tres. Su momento es una flecha que apunta en una de tres direcciones separadas 120°. Tres flechas iguales en longitud suman cero solo si apuntan en las tres direcciones distintas, como los radios del logotipo de Mercedes. Si dos coinciden, sobra algo.
+
+Esa es la regla «(i, j, k) distintos» de la primera entrada de hoy. **Los números 1, 2, 3 son los tres puntos fijos.** Los calculamos por separado y coinciden en los 144 casos. *Comprobado con código.*
+
+**La corrección.** En los otros dos planos la misma regla trae una mala noticia. El término de cuatro campos que daba masa a los quarks necesita un ingrediente extra en el plano de media vuelta, por otra ley de conservación. Con ese ingrediente los momentos no suman cero, y sin él sí. Las dos leyes piden cosas contrarias, así que **el término vale cero**. Lo mismo ocurre con el de los leptones. Lo que contamos esta mañana sobre ese término queda corregido.
+
+Con un quinto campo las dos leyes se ponen de acuerdo, y la regla de los tres números sigue igual. El patrón «uno pesado, uno intermedio, uno casi sin masa» se mantiene como argumento físico, pero las masas salen más pequeñas: cada campo extra multiplica por su valor dividido entre la escala de la cuerda, un número menor que 1. Si ese número fuera 0,1, cada masa bajaría diez veces.
+
+**¿Y las partículas de más?** El modelo tiene parejas partícula–imagen que nadie ha visto. Una pareja puede hacerse muy pesada si algún campo neutro toma un valor en el vacío, igual que el Higgs da masa al electrón. Hemos listado los términos permitidos con tres, cuatro y cinco campos:
+
+- Encendiendo todos los campos neutros, las parejas sobrantes se hacen pesadas y quedan **exactamente tres familias**. Pega: también se hace pesado el Higgs, si los valores se eligen al azar. *Comprobado con código, contando qué términos están permitidos.*
+- Uno de esos campos es especial. Lleva una carga (−1/3) que ningún otro campo neutro compensa. En una teoría con supersimetría, la simetría que empareja cada partícula con otra de distinto espín, las cargas encendidas tienen que equilibrarse: la suma de (carga) × (valor)² debe ser cero. Con un solo signo, −1/3 × (valor)² = 0 obliga a que el valor sea cero.
+
+**Qué predice eso.** Mientras la supersimetría no se rompa, sobrevive una fuerza extra parecida al electromagnetismo. Su partícula mensajera se suele llamar Z′ («zeta prima»). Con ella quedan tres quarks nuevos de carga −1/3 con sus parejas y varios dobletes tipo Higgs. Los aceleradores buscan justo ese tipo de partículas y no las han visto, lo que las obliga a ser pesadas. Cuando la supersimetría se rompe, el campo especial puede encenderse y todo eso gana masa. *Las cargas están comprobadas con código; el resto es un argumento físico.*
+
+**Un punto débil.** El protón es estable hasta donde se ha medido: vive más de 10³⁴ años. En el modelo no hemos encontrado ninguna regla que prohíba los términos que lo desintegrarían. Si no aparece, el modelo tendrá que apagarlos de otra forma, o quedará descartado.
+
+**Qué falta.** Comprobar que esos valores de los campos son un vacío de verdad, es decir, un mínimo de energía. Hasta ahora sabemos qué términos pueden existir, no cuánto valen.
+
+## 21 de diciembre (segunda entrada): buscamos una regla que tachara masas, y no tacha ninguna suelta
 
 **La pregunta.** En la entrada anterior, de las 729 formas de combinar un antiquark, un campo débil y uno de familia, solo 18 cuadraban las cargas. Pero que las cargas cuadren no basta. Si la teoría tiene otra simetría, un término que cambie de valor bajo ella también queda prohibido. Es lo que pasa con una función impar: su integral entre −1 y 1 es cero, porque lo de un lado cancela lo del otro. ¿Podía una simetría así tachar algunas de las 18?
 
@@ -15,6 +38,8 @@ También probamos el tercio de vuelta en el tercer plano. No es una simetría po
 **Qué falta.** Saber cuál de los dos casos es: todas o ninguna. Hace falta la fase del campo T, común a las 18, que aún no hemos calculado. Si fuera «ninguna», las masas de los quarks tendrían que venir de términos con más campos, que normalmente son más pequeños.
 
 ## 21 de diciembre (primera entrada): la lista completa de partículas del modelo de las tres familias, y por qué una pesaría mucho y otra casi nada
+
+> **Corrección (tercera entrada del mismo día).** La lista de partículas y las cargas siguen valiendo. El término de cuatro campos que se explica al final resulta ser cero; el mismo patrón vuelve con cinco campos.
 
 **De dónde partimos.** En el Modelo Estándar hay tres fuerzas, que se escriben SU(3) × SU(2) × U(1). SU(3) es la fuerza de color: cada quark existe en 3 colores y por eso se dice que es un «triplete». SU(2) es la fuerza débil: agrupa las partículas de dos en dos, en «dobletes» (por ejemplo, el electrón con su neutrino). U(1) es una carga simple, un número, llamada hipercarga Y. La carga eléctrica de siempre sale de sumar dos números: Q = T₃ + Y, donde T₃ vale +½ para el miembro de arriba de un doblete, −½ para el de abajo y 0 para lo que no siente la fuerza débil. Ejemplo: el quark up está arriba en su doblete (T₃ = +½) y el doblete tiene Y = 1/6, así que Q = ½ + 1/6 = 2/3. El down: Q = −½ + 1/6 = −1/3.
 

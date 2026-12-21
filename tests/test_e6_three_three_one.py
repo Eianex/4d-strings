@@ -1,4 +1,4 @@
-"""R6000-R6004: full-spectrum reading of the E6 transposition witness (exact arithmetic on the
+"""R6000-R6011: full-spectrum reading of the E6 transposition witness (exact arithmetic on the
 charge table exported from dot's toral resolution, issue #798)."""
 
 from fractions import Fraction as Fr
@@ -122,3 +122,55 @@ def test_r6006_plane3_rotation_is_broken():
     d = m.load_symmetry()
     assert d["plane3_rotation_alone_is_automorphism"] is False and d["plane3_partners"] == 2
     assert not any(any(v["plane3_partner_keeps_shift"]) for v in d["shifts"].values())
+
+
+def _triple_ok(cl, factors, idx, rs):
+    c = [cl[g][i] for g, i in zip(factors, idx, strict=True)]
+    return m.right_momentum_ok(tuple(sorted(x[0] for x in c)), tuple(sorted(x[1] for x in c)),
+                               m.net_steps(rs), len(rs) - 3)
+
+
+def test_r6007_labels_are_the_plane2_classes(tables):
+    sym = m.load_symmetry()
+    for key, t in tables.items():
+        cl = m.right_classes(sym, t, sym["shifts"][key]["h"])
+        for c, w, _ in t["witnesses"]:
+            f = 3 - c - w
+            for i, j, k in m.neutral_triples(t, c, w):
+                x = (cl[c][i], cl[w][j], cl[f][k])
+                assert len({a for a, _ in x}) == 3 and len({d for _, d in x}) == 3
+
+
+def test_r6008_right_momentum_kills_the_quartic_terms(tables):
+    assert all(n == Fr(7, 18) and len(v) == 1 for n, v in m._d4_frame()["theta1"].values())
+    assert all(n == Fr(1, 2) and len(v) == 2 for n, v in m._d4_frame()["theta3"].values())
+    sym = m.load_symmetry()
+    quartic = [m.R_THETA3] + [m.R_THETA1] * 3
+    # D4 alone: three different classes need an even number of plane-3 steps
+    assert m.right_momentum_ok((0, 1, 2), ("0", "s", "v"), (0, 0, 0), 0)
+    assert not m.right_momentum_ok((0, 1, 2), ("0", "s", "v"), (0, 0, 1), 1)
+    for key, t in tables.items():
+        cl = m.right_classes(sym, t, sym["shifts"][key]["h"])
+        for c, w, _ in t["witnesses"][:6]:
+            f = 3 - c - w
+            for tr in m.neutral_triples(t, c, w):
+                assert not _triple_ok(cl, (c, w, f), tr, quartic)
+                # one more neutral field of plane 3 (modulus or adjoint) brings the term back
+                assert _triple_ok(cl, (c, w, f), tr, [*quartic, m.R_PLANE[3]])
+            for trs in m.lepton_triples(t, w).values():
+                assert not any(_triple_ok(cl, (w, w, w), tr, quartic) for tr in trs)
+
+
+def test_r6011_weak_neutral_direction_is_never_d_flat(tables):
+    """Along SM-neutral vevs the abelian charge q.y is zero except on the neutral component of the
+    weak antitriplets, where it is always -1/3."""
+    for t in tables.values():
+        for c, w, y in t["witnesses"]:
+            seen = set()
+            for _, rep, q in m.multiplets(t):
+                if rep[c] in (3, -3):
+                    continue
+                for d2, yw in m._weak_parts(rep[w]):
+                    if d2 == 1 and m.dot(q, y) + yw == 0:
+                        seen.add((abs(rep[w]) == 3, m.dot(q, y)))
+            assert seen == {(False, Fr(0)), (True, Fr(-1, 3))}

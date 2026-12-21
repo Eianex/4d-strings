@@ -1,4 +1,4 @@
-"""Full-spectrum reading of the E6 transposition witness (R6000-R6004).
+"""Full-spectrum reading of the E6 transposition witness (R6000-R6011).
 
 Input: the resolved charges of the Z6-II transposition model on N(E6^4) (Opus B R5029-R5031,
 dot's toral resolution of issue #798), exported to
@@ -24,6 +24,7 @@ from __future__ import annotations
 import json
 from collections import Counter
 from fractions import Fraction as Fr
+from functools import cache
 from itertools import product
 from pathlib import Path
 
@@ -351,3 +352,108 @@ def triple_phases(b, labels, c: int, w: int, triples) -> Counter:
     f = 3 - c - w
     q = [[quadratic(b, n) for n in lab] for lab in labels]
     return Counter((q[c][i] + q[w][j] + q[f][k]) % 1 for i, j, k in triples)
+
+
+# ------------------------------------------------------------------ exact right-moving momentum
+#
+# The right lattice is A2 + D4. On it the twist is the Coxeter element of A2 (plane 2, angle 1/3)
+# times the Coxeter element of D4 (planes 1 and 3, angles 1/6 and 1/2). A Coxeter element is
+# conjugate, inside the level-one current algebra, to the shift rho/h: rho/3 for A2, rho/6 for D4.
+# In that rotated frame every right-moving bosonic state is an exponential with a definite
+# momentum, and the momentum of a correlator adds up to zero exactly:
+#   theta^1 ground states   rho/3 - omega_c (A2, 3 classes) and rho/6 - omega_c (D4, 4 classes);
+#   theta^3 ground states   0 (A2) and the two shortest vectors of rho/2 + class (D4);
+#   right-moving dX of plane i: roots whose height mod h is the exponent of that eigenvalue.
+
+def _dot(a, b):
+    return sum((x * y for x, y in zip(a, b, strict=True)), Fr(0))
+
+
+def _sum(vs):
+    return tuple(sum(z, Fr(0)) for z in zip(*vs, strict=True))
+
+
+@cache
+def _d4_frame() -> dict:
+    rho = (Fr(3), Fr(2), Fr(1), Fr(0))
+    points = {c: [] for c in "0vsc"}
+    for half in (False, True):
+        vals = [Fr(n, 2) for n in range(-6, 7) if (n % 2 == 1) == half]
+        for x in product(vals, repeat=4):
+            even = sum(x) % 2 == 0
+            points[("s" if even else "c") if half else ("0" if even else "v")].append(x)
+
+    def shortest(k):
+        out = {}
+        for c, xs in points.items():
+            vs = [_sum((x, tuple(r / k for r in rho))) for x in xs]
+            n = min(_dot(v, v) for v in vs)
+            out[c] = (n, [v for v in vs if _dot(v, v) == n])
+        return out
+
+    roots = [tuple(map(Fr, r)) for r in product((-1, 0, 1), repeat=4) if _dot(r, r) == 2]
+    return {"theta1": shortest(6), "theta3": shortest(2),
+            "height": {h: [r for r in roots if _dot(r, rho) % 6 == h] for h in range(6)}}
+
+
+@cache
+def _a2_frame() -> dict:
+    # simple-root coordinates; Gram [[2, -1], [-1, 2]]
+    w = ((Fr(0), Fr(0)), (Fr(2, 3), Fr(1, 3)), (Fr(1, 3), Fr(2, 3)))
+    roots = [(1, 0), (0, 1), (1, 1), (-1, 0), (0, -1), (-1, -1)]
+    return {"theta1": [tuple(Fr(1, 3) - x for x in v) for v in w],
+            "height": {h: [tuple(map(Fr, r)) for r in roots if sum(r) % 3 == h] for h in range(3)}}
+
+
+def _reach(targets: set, total: tuple, insertions: list[list[tuple]]) -> bool:
+    """Is there one vector in each insertion list with total + sum + target = 0?"""
+    pts = {total}
+    for ins in insertions:
+        pts = {_sum((p, r)) for p in pts for r in ins}
+    return any(tuple(-x for x in p) in targets for p in pts)
+
+
+@cache
+def right_momentum_ok(a2: tuple, d4: tuple, net: tuple, n_ins: int) -> bool:
+    """Momentum conservation for three theta^1 fields of classes ``a2`` (0..2) and ``d4`` (labels
+    0, v, s, c), one theta^3 field, untwisted fields, and ``n_ins`` picture changes whose net
+    H-steps are ``net``. Necessary condition only."""
+    fd, fa = _d4_frame(), _a2_frame()
+    pd = _sum([fd["theta1"][c][1][0] for c in d4])
+    pa = _sum([fa["theta1"][c] for c in a2])
+    t3 = {v for _, vs in fd["theta3"].values() for v in vs}
+    for steps in product([(i, s) for i in range(3) for s in (1, -1)], repeat=n_ins):
+        if tuple(sum(s for i, s in steps if i == j) for j in range(3)) != net:
+            continue
+        in_d = [fd["height"][3 if i == 2 else s % 6] for i, s in steps if i != 1]
+        in_a = [fa["height"][s % 3] for i, s in steps if i == 1]
+        if _reach(t3, pd, in_d) and _reach({(Fr(0), Fr(0))}, pa, in_a):
+            return True
+    return False
+
+
+def right_classes(sym: dict, t: dict, h) -> list[list[tuple[int, str]]]:
+    """(A2 class, D4 class) of the 27 antitriplets, read from the rank-one form of kappa over F_3
+    and the rank-two alternating form of rho over F_2. Defined up to a common shift of the
+    classes, a sign in A2 and triality in D4, none of which matters for right_momentum_ok."""
+    b3 = [[int(3 * x) % 3 for x in r] for r in sym["bilinear"]["kappa"]]
+    b2 = [tuple(int(2 * x) % 2 for x in r) for r in sym["bilinear"]["rho"]]
+    c = next(r for r in b3 if any(r))
+    assert any(all(b3[i][j] == k * c[i] * c[j] % 3 for i in range(12) for j in range(12))
+               for k in (1, 2))
+    u, v = sorted({r for r in b2 if any(r)})[:2]
+    assert all(b2[i][j] == (u[i] * v[j] + u[j] * v[i]) % 2 for i in range(12) for j in range(12))
+
+    def lin(n, f, p):
+        return int(sum(x * y for x, y in zip(n, f, strict=True))) % p
+
+    names = {(0, 0): "0", (0, 1): "v", (1, 0): "s", (1, 1): "c"}
+    return [[(lin(n, c, 3), names[lin(n, u, 2), lin(n, v, 2)]) for n in lab]
+            for lab in twisted_labels(t, h)]
+
+
+def net_steps(rs) -> tuple[int, int, int]:
+    """Net H-steps the picture changes must supply: minus (sum r + 1) in every plane."""
+    out = tuple(-(sum(r[i] for r in rs) + 1) for i in range(3))
+    assert all(Fr(x).denominator == 1 for x in out)
+    return tuple(int(x) for x in out)

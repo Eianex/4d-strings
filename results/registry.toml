@@ -16768,7 +16768,9 @@ title = "Reading of R6002 (physical argument): with M_fi = sum over distinct i,j
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
-state = "active"
+state = "superseded"
+superseded_by = "R6009"
+reason = "The quartic term of R6002 passes the charge, point-group and H-momentum rules but violates exact right-moving momentum conservation in planes 1 and 3 (R6008), so it vanishes; the same texture returns with one more field (R6009)"
 date = "2026-12-21"
 depends_on = ["R6002"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6003_rank_of_the_texture", "notes/e6-transposition-331.md"]
@@ -16805,3 +16807,58 @@ state = "active"
 date = "2026-12-21"
 depends_on = ["R6002"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6006_plane3_rotation_is_broken", "agents/opus-5.5-high/scripts/e6_right_symmetry_phases.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6007"
+title = "E6 transposition witness: the all-different rule of the quark texture R6002 is right-moving momentum conservation in the 1/3 plane. The right lattice is A2 + D4; rotating the A2 Coxeter twist to the shift rho/3, a theta^1 state has momentum rho/3 - omega_c with a class c in Z_3 (one per fixed point), and three of them add up to zero iff the classes are all different. In all 144 witness cases the three labels of each of the 18 triples are exactly the three classes"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R6002", "R6005"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6007_labels_are_the_plane2_classes", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6008"
+title = "E6 transposition witness: every quartic superpotential term with three theta^1 fields and one theta^3 field that passes charges, point group and H-momentum vanishes at tree level. On the D4 part of the right lattice (planes 1 and 3) the twist is the Coxeter shift rho/6, theta^1 states have momentum rho/6 - omega_c (4 classes), theta^3 states the two shortest vectors of rho/2 + class, and the picture-changing dX of plane 3 is a combination of roots of height 3 mod 6. The 18 quark triples have three different D4 classes, which conserves momentum without that insertion and never with one; H-momentum requires exactly one. The lepton terms of R6004 fail in the D4 or in the A2 part. Checked in all 8 shifts. This settles the all-or-nothing question of R6005"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R6004", "R6007"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6008_right_momentum_kills_the_quartic_terms", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6009"
+title = "Reading (physical argument, replaces R6003): the quark texture of R6002 returns at degree 5, T(theta^3).C.W.F.X with X a modulus or adjoint of plane 3, or T(plane 1).C.W.F.X with X a neutral singlet or adjoint of theta^3, with the same all-different pattern. With one X the rank counting of R6003 is unchanged (one light Higgs and one family-breaking direction: rank 1; two directions: rank 2), but every quark mass now carries one more vev over the string scale. Coefficients are not computed and flatness is not shown"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R6008"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6008_right_momentum_kills_the_quartic_terms", "tests/test_e6_three_three_one.py::test_r6003_rank_of_the_texture", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6010"
+title = "E6 transposition witness, decoupling at the level of selection rules (charges, point group, H-momentum, su(3)^3 invariants, right-moving momentum for terms with theta^1 fields; generic coefficients and vevs, witness 0 of all 8 shifts, degree <= 5). With all SM-neutral vevs, including the neutral components of six weak antitriplets, every state beyond three families becomes massive at degree 5: ranks Q 3, D 6, L 5, E 2, octets 2, weak triplets 2, and no Higgs pair stays light at generic vevs. Without those six components three pairs (3,1)_{-1/3} + conjugate and three pairs of doublets stay massless. Vevs are not shown to be F-flat, so the ranks are upper bounds for a true vacuum"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R6001", "R6008"]
+evidence = ["agents/opus-5.5-high/scripts/e6_exotics_momentum.py", "agents/opus-5.5-high/exotics/exotics.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6011"
+title = "E6 transposition witness: the neutral component of a weak antitriplet can never take a vev in a supersymmetric vacuum with SM-neutral vevs only. The abelian part q.y of the hypercharge vanishes on every SM-neutral component except that one, where it is -1/3 (all 18 witnesses, 8 shifts), and there is no anomalous U(1) (R6000), so D_(q.y) = -(1/3) sum |W_3|^2 has no compensation. Hence U(1)_(q.y) stays unbroken above the supersymmetry-breaking or electroweak scale and, by that exact symmetry, three pairs of charge -1/3 quarks and three pairs of doublets stay massless to all orders until then"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R6000", "R6001"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6011_weak_neutral_direction_is_never_d_flat", "notes/e6-transposition-331.md"]

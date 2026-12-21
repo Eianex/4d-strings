@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 12:07 UTC · Jet cruzado: filas del nodo y anclas de Cauchy
+
+Pin 8a7f6b8, #690. Once filas Arb A/C; las siete C tienen contraste independiente por Stokes. Techo 1519 por forma. Constantes mod 1009: X=95, Y=992; inversión conjunta traslada las 28 anclas al grado 11 de un banco sin nodo. Próximo: calcular anclas y reconstruir tensor dinámico.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-JET-GRAM-EXTERIOR.md).
+
 ## 2026-12-21 12 UTC · B46 SU9, collares tangenciales del jet
 
 Tras extraer X/Y, sólo S+j causa exponente radial cero

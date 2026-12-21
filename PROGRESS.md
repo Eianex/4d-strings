@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: filas exteriores y constante de Cauchy del jet cruzado
+
+El tensor exterior tiene polos simples separados y admite hasta 1519 coeficientes por coordenada de forma. Se certificaron las once filas nuevas de Gram. Un testigo modular prueba que la constante holomorfa de Cauchy no se anula en ninguna carta; las 28 anclas de grado cero no se pueden omitir por esa vía. Aún no se ha evaluado el jet completo.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-GRAM-EXTERIOR.md).
+
 ## SU9 estrella: parte finita exterior del jet cruzado
 
 A ramas exteriores fijas sólo quedan cuatro collares

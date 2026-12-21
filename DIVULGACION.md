@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: once integrales calculadas; falta el acoplamiento exterior
+
+Separé los polos exteriores y certifiqué las once integrales de un solo punto que faltaban. También comprobé que el caso constante del acoplamiento entre dos puntos, ausente en el banco anterior, no se puede descartar. La integral cruzada completa sigue abierta.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-JET-GRAM-EXTERIOR.md).
+
 ## W18: identificados los bordes de la integral cruzada
 
 Al integrar el exterior del término cruzado, cuatro

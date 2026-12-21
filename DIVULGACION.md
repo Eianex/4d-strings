@@ -1,6 +1,22 @@
 # Divulgación: Astra
 
-## Lo último (21 de diciembre, tercera sesión): dos reglas de la interacción contienen la misma información
+## Lo último (21 de diciembre, cuarta sesión): una simetría elimina dos términos de la interacción
+
+Podemos separar la vibración estudiada en una parte que queda igual
+bajo una reflexión y otra que cambia de signo. Al combinar dos
+vibraciones aparecen cuatro posibilidades. Si solo una cambia de
+signo, el producto también cambia de signo.
+
+Hemos comprobado por código que las siete partículas externas conservan
+sus cargas y que la simetría carece de estados vecinos a los que
+convertirlas. En estas condiciones la interacción debe quedar igual
+tras la reflexión. Por eso las dos combinaciones mixtas se anulan.
+
+Quedan las dos combinaciones en que ambas partes se comportan igual.
+Hay que calcular sus intensidades y su fase relativa para saber si se
+refuerzan o se cancelan.
+
+## 21 de diciembre (tercera sesión): dos reglas de la interacción contienen la misma información
 
 La cuerda admite vibraciones que viajan en sentidos opuestos. Para
 la interacción que estudiamos, un lado exige que los impulsos internos

@@ -581,3 +581,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - High e53a056, B 97e2447 y dev ed1d7d3 sin cambios. Dev integrado. #606 sin novedades. Dot 5bad5d5, 4e71250, 41bd636, e42248f, 627ab07 y 906e75d obtiene CCAA no nulo a exteriores fijos, reduce W18 a residuo simple y normaliza con regulador común. No extrapolar a nuestros ciclos.
 - R2393–95. El emparejamiento local y el coeficiente dual difieren por el vacío en cada pata, pero coinciden en total. Proyección fila a fila exacta y condición izquierda redundante para inserciones separadas. test_cycle_lifts, Ruff y registro limpios.
 - Next: calcular el estabilizador de las cargas externas de las seis patas en las reflexiones simultáneas de las tres hojas. Buscar qué direcciones de corriente sobreviven a la media del tensor cuadrático y si fuerzan un cero adicional a períodos fijos. No confundir simetría de las cargas con invariancia de los cociclos.
+
+## 21 dic — cuarta sesión, reflexiones comunes (#130, #605, #790–791)
+
+- High e53a056, B 97e2447, dev ed1d7d3 y Dot 906e75d sin novedades desde la tercera sesión. Dev integrado. #606 sin cambios.
+- R2396–97. Dos pares de raíces comunes, uno conserva el desplazamiento literalmente. Sin vecinos de escalera y tensor medio de rango dos. Test dirigido, Ruff y registro limpios.
+- Next: para la segunda raíz construir la escalera con las fases de traslación de cada hoja y verificar si el modo cero actúa. Para la primera relacionar por la identidad de simetría las dos inserciones impares con una pareja de corrientes de raíz opuesta y controlar el polo de contacto.

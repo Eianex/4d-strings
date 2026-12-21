@@ -1337,3 +1337,55 @@ def check_axial_spin(rows, average, shift, gram, pairing):
         for negative in range(3):
             neutral = (sum(spins)+sp.Rational(positive-negative, 3)).is_Integer
             assert neutral == ((2+negative-positive) % 3 == 0)
+
+
+def test_axial_sheet_stabilizer():
+    """R2396–97. Fix the external charges pointwise, then test the shift."""
+    from strings4d.niemeier_e6 import roots_e6
+
+    raw = load("lattice")
+    g, b, h = (sp.Matrix(raw[k][1])/raw[k][0] for k in ("gram", "fixed", "shift"))
+    m = sp.Matrix(load("coords"))/6
+    x = m[:, :6]
+    legs = (51, 60, 105, 94, 90, 90, 80)
+    base = load("boost")
+    charges = sp.Matrix([base[i][1] for i in legs])*(b*g*b.T).inv()*b/6
+    c = E6_CARTAN
+    assert (charges*x).rank() == 4
+    first = sp.Matrix([[0, 0, 0, 1, 1, 0]])
+    second = sp.Matrix([[1, 1, 1, 2, 1, 1]])
+    roots = roots_e6()
+    assert len(set(roots)) == 72
+    assert {r for r in roots if charges*x*c*sp.Matrix(r) == sp.zeros(7, 1)} == {
+        tuple(r) for r in (first, -first, second, -second)}
+    assert (first*c*second.T)[0] == 0
+    for root, order in ((first, 1), (second, 3)):
+        w = reflect(g, m, root)
+        assert w*g*w.T == g and charges*w == charges
+        assert all(t.is_Integer for t in w)
+        assert sp.ilcm(*(t.q for t in (h*w-h)*g)) == order
+        if order == 1:
+            assert h*w == h
+
+    direction = sp.Matrix([[0, 0, 0, 0, 4, 9, 1, 3, -3, -3]])*b*x
+    assert (direction*c*second.T)[0] == 0
+    odd = (direction*c*first.T)[0]*first/2
+    even = direction-odd
+    assert (even*c*first.T)[0] == 0
+    assert [(u*c*u.T)[0] for u in (even, odd)] == [sp.Rational(51, 2), sp.Rational(25, 2)]
+    reflected = direction*(sp.eye(6)-c*first.T*first)
+    mean = (direction.T*direction+reflected.T*reflected)/2
+    assert mean == even.T*even+odd.T*odd and mean.rank() == 2
+
+    # Sheet root and its diagonal projection have different lengths.
+    root_row = first*c*x.T*g.inv()
+    assert all(t.is_Integer for t in root_row) and (root_row*g*root_row.T)[0] == 2
+    assert root_row*g*h.T == sp.zeros(1, 1)
+    step = 6*b*g*root_row.T
+    projected = step.T*(b*g*b.T).inv()*b/6
+    assert (projected*g*projected.T)[0] == sp.Rational(2, 3)
+    for i in legs:
+        k, q, spin, *_ = base[i]
+        for sign in (-1, 1):
+            target = list(sp.Matrix(q)+sign*step)
+            assert not any(row[:3] == [k, target, spin] for row in base)

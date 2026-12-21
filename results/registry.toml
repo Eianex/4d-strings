@@ -16578,3 +16578,27 @@ depends_on = ["R2393", "R2374", "R2367"]
 claim_issue = 788
 assumptions = ["Separated axial currents only, no claim of nonvanishing"]
 evidence = ["tests/test_tri_cycle_lifts.py::test_cycle_lifts", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2396"
+title = "Two orthogonal root pairs fix all axial charges and the shift-preserving reflection leaves a rank-two current tensor"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2374", "R2330"]
+claim_issue = 790
+assumptions = ["Simultaneous undecorated root reflections, fixed leg labels, real single-sheet tensor"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_axial_sheet_stabilizer", "notes/tri-cycle-period.md"]
+
+[[result]]
+id = "R2397"
+title = "No external axial leg has a diagonal ladder neighbour for the shift-preserving root"
+owner = "astra"
+status = "symbolic"
+state = "active"
+date = "2026-12-21"
+depends_on = ["R2396", "R2334"]
+claim_issue = 791
+assumptions = ["Exported massless spectrum at the enhanced point, fixed right spin and sector"]
+evidence = ["tests/test_tri_cycle_lifts.py::test_axial_sheet_stabilizer", "notes/tri-cycle-period.md"]

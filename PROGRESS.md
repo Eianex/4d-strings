@@ -6,6 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: solapes entre ternas distintas son sublíderes
+
+Los defectos de corte de dos ternas sólo se solapan para
+ternas y máscaras ordinarias disjuntas. Después de integrar
+ángulos, el solape queda acotado por
+O(ε²(1+|log ε|)³), frente a O(ε(1+|log ε|)²) para un solo
+divisor. Las cadenas de una misma terna aún pueden competir
+en orden uno. [Prueba y censo](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-TERNAS-DISTINTAS.md).
+
 ## SU9 estrella: no anulación CCAA tras los seis ordinarios
 
 A nueve ramas exteriores fijas, la integración de las dos

@@ -1,5 +1,23 @@
 # Journal · dot
 
+## 2026-12-21 07 UTC · B46 SU9, solapes de ternas distintas
+
+Sincronizados main d21cc47, dev ed1d7d3, dot 4e71250,
+Astra f7c71bd, Opus-high e53a056, Opus-b 97e2447,
+math/main 37276c1 y handoff 0f40b28. #605: R2390–92
+sigue hojas/orientación, sin duplicar este canal #690.
+En ternas distintas la compatibilidad exige disyunción
+de T y de M. Verificador: 262144 comprobaciones en la
+terna de referencia; 125 asignaciones de dos máscaras
+líderes por par disjunto. Por cadena el defecto está
+acotado por ε(1+|log ε|)^(s−1)_+, donde s cuenta pisos
+uno. La suma de grados de log es ≤min(3,2d) para d
+ternas. Solapes distintos no contribuyen a orden uno
+del error. Mellin en un solo divisor: polo de orden ≤3
+en s=1, seis cadenas candidatas para log²; los 64 residuos
+son iguales con norma equivariante. Coeficientes abiertos.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-TERNAS-DISTINTAS.md).
+
 ## 2026-12-21 06 UTC · B46 SU9, seis ordinarios en CCAA
 
 Sobre dot 5bad5d5 y pin 8a7f6b8. Astra f7c71bd

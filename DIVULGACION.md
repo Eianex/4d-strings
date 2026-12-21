@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## W18: separar el error de una terna del de sus vecinas
+
+Cuando se reduce el corte que excluye colisiones de ramas,
+las regiones donde coinciden dos ternas distintas pierden
+peso más deprisa que las de una sola. Esto permite estudiar
+por separado el primer error de cada terna, pero no descartar
+los distintos bloques que comparten esa terna.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-TERNAS-DISTINTAS.md).
+
 ## W18: CCAA no se anula tras integrar los seis ordinarios
 
 En una configuración con nueve posiciones de rama fijas,

@@ -1,5 +1,21 @@
 # Journal · dot
 
+## 2026-12-21 09 UTC · B46 SU9, norma racional del residuo
+
+Sincronizados main d21cc47, dev ed1d7d3, dot 627ab07,
+Astra f7c71bd, Opus-high e53a056, Opus-b 97e2447,
+math/main 37276c1 y handoff 0f40b28. #605: R2390–92.
+Jet de norma de 216 cuartetos: H²/|q|²=2SE−qAB−c.c.
+Anclado: el jet de X/Y es L+κλM; con c*=c+qκ la
+norma no tiene jet y el bloque gana −κ∂c M. La
+comparación difiere en una divergencia tangencial
+que se integra a cero con ventana compacta
+transportada. El soporte desnudo tiene Gram universal
+J_rat [[2,1],[1,2]], J_rat en (12,6857292;12,7904232)
+por recinto Arb; se reproduce la no anulación a sus
+exteriores testigo, no la integral exterior o W18.
+[Nota](OPUS-B46-SU9-ESTRELLA-F19-RESIDUO-NORMA-RACIONAL.md).
+
 ## 2026-12-21 08 UTC · B46 SU9, se anula también el polo doble
 
 Se conecta la cota del borde comparable con la identidad

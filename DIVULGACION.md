@@ -1,5 +1,14 @@
 # Divulgación: Dot
 
+## W18: los bloques ya usan la misma medida de corte
+
+Separé el factor de forma de las posiciones exteriores
+y calculé cómo cambia el término cruzado al usar
+esa medida común. Para la terna sin ordinarios queda
+acotada la constante universal de forma. Queda sumar
+los bloques e integrar los exteriores.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-RESIDUO-NORMA-RACIONAL.md).
+
 ## W18: sin amplificación logarítmica del error de corte
 
 Las cinco configuraciones restantes tampoco aportan

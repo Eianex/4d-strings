@@ -6,6 +6,16 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: un regulador común para el residuo lineal
+
+La norma racional de ramas separa forma y exterior
+al primer orden: h₀=√(2SE). El jet cruzado correcto es
+L+κλM en carta anclada; al recentrar se traslada a
+una derivada del bloque. En la terna desnuda la matriz
+de forma es [[2,1],[1,2]] por una constante de Arb
+entre 12,6857292 y 12,7904232.
+[Derivación](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-RESIDUO-NORMA-RACIONAL.md).
+
 ## SU9 estrella: el error de corte de W18 es lineal
 
 La cota del borde comparable excluye también las cinco

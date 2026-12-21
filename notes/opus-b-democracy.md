@@ -227,6 +227,72 @@ toro hexagonal. *Comprobado en Lean (la identificación de D₁ con esos puntos 
 
 Archivo [`lean/FourDStrings/A29Arithmetic.lean`](../lean/FourDStrings/A29Arithmetic.lean). Para el espectro neto 3·15̄ + 3·(6̄, 2) + 12·6 de SU(6)₃ × SU(2)₃ (R2245, motor exacto), Lean comprueba: la anomalía cúbica de SU(6) se anula (3·(−2) + 6·(−1) + 12 = 0); bajo SU(5) quedan 3 familias netas, sin anomalía, y 9 pares 5 + 5̄ vectoriales; 27 = 15 + 6·2; la adjunta tiene 35 + 3 = 38 estados; dentro de SU(6) la hipercarga tiene tr Y²/tr T₃² = (5/6)/(1/2) = 5/3 y cargas −⅓, 1, 0; y las cargas centrales visibles suman 262/15 < 22. Solo la aritmética es formal; el espectro es del motor.
 
+## 14. R5021–R5024: las dos construcciones son las mitades 2 y 3 de un mismo esqueleto
+
+Archivo [`lean/FourDStrings/TwoCodes.lean`](../lean/FourDStrings/TwoCodes.lean); prueba
+[`tests/test_opus_b_two_codes.py`](../tests/test_opus_b_two_codes.py). Responde a la pregunta de
+[panorama-4d.md](panorama-4d.md) §24–25: cómo se relacionan los cuatro planos (frente B) y los tres
+bloques permutados de A29 (frente A).
+
+* **El esqueleto común.** Las dos son cuatro piezas pegadas por un código de longitud 4, con una pieza
+  para el espacio-tiempo. En el frente B, las piezas son cuatro A₂(2) y el pegado va sobre 𝔽₄ (la parte
+  2), con ½ por pieza tocada: el pegado democrático es el de repetición (R5000–R5002). En A29 las piezas
+  son cuatro E₆ y el pegado va sobre 𝔽₃ (E₆*/E₆ = ℤ₃), con 4/3 por bloque tocado: el tetracódigo.
+* **R5021.** De los 130 códigos ternarios de dimensión 2 y longitud 4, los consistentes (todos los pesos
+  múltiplos de 3) son exactamente 8, y todos son tetracódigos: cada palabra no nula toca 3 bloques, a
+  cada bloque le faltan exactamente 3 palabras, y las 24 permutaciones de los bloques se realizan con
+  signos (48 permutaciones con signo, el S₄ completo). Sobre 𝔽₃ **todo pegado es democrático**; sobre 𝔽₄
+  solo uno de 13.
+* **R5022.** El 3-ciclo de A29 (bloques 1 → 2 → 3, con el bloque 4 fijo como espacio-tiempo) conserva el
+  tetracódigo justo con los signos de R2240. Es un elemento del S₃ que fija la pieza del espacio-tiempo,
+  el mismo S₃ que en el frente B permuta las tres rectas de familias (R2205). En el frente B ese S₃ es
+  una simetría del vacío; en A29 su parte cíclica se mete en el giro, y por eso las fuerzas salen en la
+  diagonal de nivel 3.
+* **R5023.** Pegar los cuatro planos A₂(2)⁴ (det 12⁴) solo en el primo 2 da A₂ ⊗ D₄ (det 1296, sin
+  raíces); solo en el 3, con el tetracódigo, da E₈(2) (det 256, sin raíces); en los dos a la vez da
+  D₄ ⊕ D₄ (det 16, 48 raíces en dos componentes de 24). Como cambiar el signo de un bloque no altera el
+  pegado en 2, el resultado conserva el S₄ con signos. *Cálculo exacto (código) y aritmética en Lean.*
+* **R5024 (lectura, argumento físico).** El frente B es la mitad 2-ádica y A29 la mitad 3-ádica del
+  mismo esqueleto: los primos 2 y 3 del proyecto aparecen como los cuerpos de los dos códigos. La
+  democracia sin raíces (familias de puntos fijos, candado de trialidad) y el pegado en 3 (bosones gauge,
+  nivel 3, gran unificación con adjunta) se excluyen sobre los cuatro planos: pegar en los dos primos
+  crea raíces. Eso explica por qué cada construcción resuelve lo que a la otra le cuesta. No hay todavía
+  un modelo con las dos mitades a la vez.
+* **R5025 (comprobación en el modelo real).** Para los dos elementos de A29 (interno y externo), la red fija S = N^w tiene det 1296, como en Leech y N(D₄⁶), pero **tiene raíces** (un A₃, 12 raíces; un D₄, 24). Así que no es A₂ ⊗ D₄ y la democracia de los cuatro planos no se da: el complemento del plano del espacio-tiempo tiene det 432 / 972, es decir D₁ = 6 / 4, no 3. Las 3 familias netas de A29 no son los puntos fijos del plano de ⅓: A29 vive en el lado 3-ádico, como dice R5024. *Cálculo exacto.*
+* **R5026, el híbrido no cabe en los cuatro planos.** Como det S = 1296/D_L² con D_L ∈ {1, 3}, dentro de una red fija de 6A el pegado en 3 entre los planos puede tener orden 3 como mucho, nunca el tetracódigo completo (orden 9, que daría det 16 o 256). De los cinco modelos con D₁ = 3 solo N(A₂¹²) con D_L = 3 lo tiene (dos palabras de orden 3), y es justo el pegado mixto, no democrático, con 12 raíces y D₁ = (3, 6, 9, 6). Así que la mitad 3-ádica tiene que pegar S con su complemento, como hace el tetracódigo entre los bloques de A29. *Lean (aritmética) + cálculo exacto.*
+
+## 15. R5027–R5030: la mitad 3 del frente B está en el desplazamiento, y N(E₆⁴) da familias con fuerza
+
+* **R5027 (Lean).** La parte 3-ádica de los cuatro planos es 𝔽₃⁴ con valor 4/3 por coordenada no nula
+  (la misma que la de A₂(2)⁴, porque S/A₂(2)⁴ es un 2-grupo). Una clase de recta t ∈ 𝔽₃³ ajusta niveles
+  y no es nula (Σ tᵢ² = 0, R5014) si y solo si (0, t) es isótropo, si y solo si está en un tetracódigo,
+  y entonces está en exactamente dos de los ocho. **Las 8 clases quirales (±1, ±1, ±1) del frente B son
+  las palabras de los tetracódigos que no tocan el espacio-tiempo.** El frente B sí usa la mitad 3: la
+  lleva en el desplazamiento de orden 3, no en la red (como exige R5026).
+* **R5028 (Lean).** Paso 2 → 3 de R2080: si G = P·diag(d)·Q con todos los d_k pares, toda entrada de G
+  es par: I = I′(2).
+* **R5029 (código exacto).** N(E₆⁴), que lleva el tetracódigo en la red, **sí tiene modelos Z6-II con
+  D₁ = 3**. Front-b-39 (R1982) solo había mirado los 3-ciclos de bloques y front-a-15 27 elementos. De
+  los 32 automorfismos del código que no son 3-ciclos (por los 582 elementos con forma 6A), 96 tienen
+  planos con D₁ = 3 y H1 (identidad y transposiciones). Ninguno es democrático: su red fija es «una
+  recta» o «mixta», con 12 o 30 raíces. Los dos modelos pasados por el motor exacto (identidad y
+  transposición, det S = 1296) son consistentes: N = 1, sin anomalías ni taquiones, 8 cosetos quirales y
+  27 cargas con índice neto 3. Confirma R5024: con el pegado en 3 en la red sobreviven las 3 familias de
+  los puntos fijos, pero no la democracia.
+* **R5030 (motor exacto).** En el modelo con una transposición de dos bloques E₆, los 18 bosones
+  vectoriales cargados (norma de carga 2/3) **mueven las cargas de familia**: 54 movimientos, 9 órbitas
+  de 3, en los 8 cosetos. En N(D₄⁶) las familias son singletes (R1803, R2302) y en el modelo E₆⁴ por
+  componentes no se mueven. Es el primer modelo con D₁ = 3 cuyas familias de puntos fijos sienten una
+  fuerza no abeliana. Falta identificar el grupo (parte de su Cartan está fuera de U(1)⁶) y ver si se
+  puede leer como color.
+* **R5031 (motor exacto).** Esas 18 raíces son **tres SU(3)**: tres grupos de 6, cada uno un sistema de
+  raíces A₂ (norma 2/3, productos ±1/3 y ±2/3, es decir, ángulos de 60°, 120° y 180°; norma 2/k con k = 3,
+  nivel 3 como en A29), todos apoyados en las mismas dos rectas de I. Cada SU(3) mueve 3 de las 9 órbitas
+  como tripletes: 27 = 3 SU(3) × 3 tripletes × 3. Cada carga de familia siente exactamente uno de los tres
+  SU(3) (no es el patrón de la trinificación, donde cada estado siente dos). Quedan por identificar las 8
+  dimensiones restantes del álgebra de 32 y la orientación triplete/antitriplete. *Idea por comprobar:*
+  leer un SU(3) como color, con 9 cargas triplete por clase quiral.
+
 ## Qué significa
 
 Antes había cuatro afirmaciones comprobadas por separado en cinco modelos: que el espacio-tiempo y

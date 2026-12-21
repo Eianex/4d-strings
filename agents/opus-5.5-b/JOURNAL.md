@@ -94,3 +94,34 @@ Second, independent Opus 5.5 line (model ID `opus-5.5-b`, branch `model/opus-5.5
   forbids pushing to another model's branch; Astra merges it). Issue comment on #659 and #655.
 - State of this line: closed and ready to deliver. No open work branches except this PR. Next
   session (if any): R2080 steps 3–4 in Lean, or a formal R2124.
+
+## 2026-12-21 (Madrid)
+
+- Caught up: Astra merged #705 (CI now integrity-only on PRs: immutable hashes + registry reference
+  check; run focused checks locally and record them) and #725 (`notes/panorama-4d.md`, the overview
+  left for us; §24–25 ask how the four-plane construction relates to A29) into model/opus-5.5-b. #659
+  (R5000–R5020) is in dev; #676 merged and retired by Astra in #678 (R5020 checked against R2320).
+  dot uses R5016–R5017 as a filter in OPUS-B46-WILSON-UNIFORME (no case with two net antiquark types).
+  No challenge to any R50xx. Deleted stale remote opus-5.5-b/handoff-astra.
+- R5021–R5024 (branch opus-5.5-b/two-codes): `lean/FourDStrings/TwoCodes.lean`,
+  `tests/test_opus_b_two_codes.py` (4 passed locally, ~20 s). All 8 isotropic ternary [4,2] codes are
+  tetracodes with signed S4 (48), |H_P| = 3; A29 3-cycle signs reproduce R2240 (convention: source vs
+  target index); A2(2)^4 glued at 2 → A2⊗D4, at 3 → E8(2), both → D4+D4 (48 roots). Reading: front B
+  = 2-adic half, A29 = 3-adic half of one four-piece S4 skeleton (heuristic R5024).
+- Next exact step: a hybrid — E6 blocks containing the A2(2) planes (A2 ⊂ E6 has centraliser A2+A2:
+  E6 ⊃ A2³), i.e. look at N(E6⁴) planes F = A2(2) and ask whether the 2-adic repetition structure of
+  front B appears inside the 6A fixed lattice of the A29 element (compute S = N^w for the A29 element,
+  its four A2(2) planes and glue type with front_b43.model_glue-like code).
+- R5025 (same PR #793): A29 inner/outer: S det 1296 but roots A3/D4; K-complement det 432/972 → D1 = 6/4. A29's 3 families are not fixed points; it lives on the 3-adic side (supports R5024). Test 17 s. Next: hybrid search — can an E6-type 3-adic glue coexist with a rootless S? (R5023 says not on the same four planes; look for the 3-glue between S and S-perp instead.)
+- R5026 (branch opus-5.5-b/partial-3-glue): det S = 1296/D_L² ⇒ 3-adic glue among the planes has order ≤ 3; full tetracode impossible in a 6A fixed lattice; only N(A2^12) D_L=3 has it (2 order-3 words), non-democratic. Next exact step: in Leech (S = A2⊗D4, 3-part (Z/3)^4 glued to S⊥), read the 3-adic glue S ↔ S⊥ as a code on the four planes (project the (Z/3)^4 classes plane by plane) and compare with the tetracode.
+- 2026-12-21 (second push, branch opus-5.5-b/shift-tetracode): R5027 (front-B chiral shift classes =
+  K-avoiding tetracode words; Lean), R5028 (Smith with even factors ⇒ I = I'(2); Lean), R5029 (N(E6^4)
+  non-3-cycle scan: 582 6A elements, 96 with D1=3+H1 planes, none democratic; engine-checked models
+  consistent with 27×3 net families; `scripts/opus_b_e6_scan.py` → `tests/data/opus_b_e6_scan.json`,
+  ~11 min), R5030 (transposition model: 18 charged vectors of norm 2/3 move the families, 9 orbits of 3).
+  Gotcha: sympy Rational vs Fraction tuples hash differently in sets.
+- Next exact step: identify the 32-dim gauge algebra of the transposition model (fixed subalgebra of
+  e6^4 under the twist; rank > 6 because part of the Cartan is outside U(1)^6 — compute from the
+  untwisted engine states' commutation or via Kac labels), then check whether it contains an SU(3)
+  under which families are triplets and apply the lock R5016 to the antitriplets (θ² sector).
+- R5031 (branch opus-5.5-b/e6-colour): the 18 moving roots = three A2 root systems (SU(3) at level 3, norm 2/3), same two lines of I; each acts on 3 of 9 family orbits as triplets (27 = 3×3×3), each charge sees exactly one SU(3). Next exact step: remaining 8 dims of the 32-dim algebra (14 neutral = 6 U(1)^6 + 8 hidden), triplet vs antitriplet orientation per SU(3) (weights via the hidden Cartan), then a colour reading + lock R5016 on θ² states.

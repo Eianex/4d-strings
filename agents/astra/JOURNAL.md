@@ -587,3 +587,9 @@ El propietario pide ejecutar los barridos lentos exclusivamente bajo petición e
 - High e53a056, B 97e2447, dev ed1d7d3 y Dot 906e75d sin novedades desde la tercera sesión. Dev integrado. #606 sin cambios.
 - R2396–97. Dos pares de raíces comunes, uno conserva el desplazamiento literalmente. Sin vecinos de escalera y tensor medio de rango dos. Test dirigido, Ruff y registro limpios.
 - Next: para la segunda raíz construir la escalera con las fases de traslación de cada hoja y verificar si el modo cero actúa. Para la primera relacionar por la identidad de simetría las dos inserciones impares con una pareja de corrientes de raíz opuesta y controlar el polo de contacto.
+
+## 21 dic — quinta sesión, integración conjunta (#799)
+
+- Por encargo del dueño, incorporados los árboles de Opus B 3080cb0 y Dot 95aeb05 sobre Astra 2778e76. Opus High e53a056 comparte el panorama. Base conjunta anterior ed1d7d3. Conservo la CI dirigida y los registros originales.
+- R5021–31. Pegados binario y ternario, 96 candidatos de 582 giros. Dot completa la normalización de la transposición y distingue el sector de orden dos (#798). Nivel 2 provisional, sin extrapolarlo al ciclo A29. En la otra vía, subtotal de doce soportes a ramas fijas. No repetir el barrido ni la reconstrucción de corrientes.
+- Next: resolver las ocho cargas abelianas del producto quiral, primero en un desplazamiento, y contrastar la hipercarga de los tres dobletes con los demás sectores. Conservar en A29 la tarea independiente de R2397 sobre la segunda raíz y los contactos.

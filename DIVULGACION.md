@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## La simetría extra protege también seis singletes
+
+Aunque no tengan carga bajo el Modelo Estándar, seis campos sí cargan bajo el U(1) que sobra y no tienen compañero de carga opuesta. Los tripletes y dobletes adicionales tampoco pueden emparejarse mientras se conserve esa fuerza.
+[Detalle](agents/dot/OPUS-E6-INDICE-U1.md).
+
 ## Tres familias netas no bastan para obtener el vacío
 
 Los campos que podrían romper la simetría débil extra empujan todos en el mismo sentido, así que no pueden compensarse manteniendo la supersimetría. Sí se puede romper la simetría de familia en el cálculo D; sigue sobrando un U(1).

@@ -1,5 +1,10 @@
 # Journal · dot
 
+## 2026-12-21 · CA(3,16), sexto soporte a ramas fijas
+
+Pin 8a7f6b8, #690. CA: 163296 hojas en un grupo derecho formal; r2=−r0, r1+r2+r3=0. Mallas 1120+4 y 784+4, dos Grams de nodo con polos no simultáneos. I0=2A/3+B/2 e I1=4A/3−B. Proyección CA en (−1.9,−1.8)×10^91; subtotal X+Y+AA+CC+CA superior a 2.80×10^92, antes de CCAA.
+[Detalle](OPUS-B46-SU9-ESTRELLA-F19-CA-SEIS-SOPORTES.md).
+
 ## 2026-12-21 · CC completo y cinco soportes en unidades comunes
 
 Pin 8a7f6b8, #690. CC: 184437 hojas en un grupo derecho formal, r1=r2; mallas 700+4 y 448+4, Gram A/C completo, −I_K en (6264,6267). Proyección común CC: (2.0626,2.0628)e87 × (−I_K). AA α=β idéntica por claves sin potencias cero. Quedan ramas y empalme.

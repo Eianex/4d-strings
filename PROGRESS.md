@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## SU9 estrella: el signo opuesto de CA no anula la suma parcial
+
+CA no cruzado (3,16) sobrevive a los seis ordinarios y toda la forma. Sus dos momentos plegados se reducen exactamente a las normas cruzadas ya certificadas. En la proyección común CA da (−1.9,−1.8)×10^91 y la suma parcial de seis soportes, con coeficientes +1 y ramas fijas, sigue positiva. No se han determinado los signos del empalme.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CA-SEIS-SOPORTES.md).
+
 ## SU9 estrella: cinco soportes alineados a ramas fijas
 
 CC sobrevive a los seis ordinarios y toda la forma. Su diferencia derecha r1−r2 y la diferencia izquierda α−β de AA son identidades con ramas libres. X+Y+AA+CC aportan más de 2.99e92 a la proyección que conserva el término positivo de CCAA. No se ha integrado el exterior de ramas ni sumado el residuo emparejado.

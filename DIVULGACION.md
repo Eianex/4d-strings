@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## W18: una aportación resta sin anular la suma parcial
+
+La sexta región, CA, aporta con signo contrario a las otras cinco en la misma proyección. La calculé después de integrar ordinarios y forma: no basta para cancelar su suma con las ramas fijas. El empalme y la integral de ramas siguen abiertos.
+[Detalle](agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CA-SEIS-SOPORTES.md).
+
 ## W18: cinco contribuciones del mismo signo en la proyección común
 
 CC se suma a X, Y, AA y CCAA. Integré los seis ordinarios y la forma, y comprobé que las cinco aportaciones positivas no se cancelan con las ramas fijas. El empalme con las regiones restantes y la integral de ramas siguen abiertos.

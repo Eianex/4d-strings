@@ -81,7 +81,7 @@ def fixture(outer, t=4, a=17, b=23):
     return q
 
 
-def create_config():
+def create_config(support=S):
     with gzip.open(SOURCE, "rt") as f:
         raw = json.load(f)
     # The legs occur in tuple-combination order; a ray's first fan determines every other position.
@@ -100,7 +100,7 @@ def create_config():
         sizes[i] = int(next(lines))
         blocks[i] = [str(sizes[i]), *[next(lines) for _ in range(sizes[i])]]
     assert len(set(old)) == 18 and next(lines, None) is None
-    new = sorted(old, key=lambda j: (j not in S, sizes[j], j))
+    new = sorted(old, key=lambda j: (j not in support, sizes[j], j))
     tables = []
     by = {tuple(q[:2]): q for q in edges}
     for i, j in combinations(new, 2):
@@ -109,7 +109,7 @@ def create_config():
         if old.index(i) > old.index(j):
             P = [P[y * sizes[i] + x] for x, y in product(range(sizes[i]), range(sizes[j]))]
         shift = -min(0, min(e for _, e in P))
-        tables.append((lo, hi, lo in S and hi in S, shift, P))
+        tables.append((lo, hi, lo in support and hi in support, shift, P))
     assert len(tables) == 153
     raw["tables"] = tables
     raw["prefix"] = "\n".join([target, *[s for i in new for s in blocks[i]]]) + "\n"

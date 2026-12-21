@@ -1,4 +1,4 @@
-"""Restore physical branch prefactors to the crossed and CCAA residue fibres."""
+"""Restore physical branch prefactors to the separated W18 residue fibres."""
 
 import argparse
 from collections import defaultdict
@@ -23,10 +23,13 @@ from opus_b46_su9_neutral_g5_double_a_exterior_left import fixture as aa_fixture
 from opus_b46_su9_neutral_g5_double_a_exterior_left import inside_norm
 from opus_b46_su9_neutral_g5_double_c import CC as C_PAIR
 from opus_b46_su9_neutral_g5_double_c import S as CC_SUPPORT
+from opus_b46_su9_neutral_g5_mixed_ca import WEIGHT as CA_WEIGHT
+from opus_b46_su9_neutral_g5_mixed_ca import S as CA_SUPPORT
 from opus_b46_su9_neutral_g5_outer_full import tensors
 
 A_SLOTS = (16, 17)
 U_SLOTS = {3, 7, 11, 15, 16, 17}
+SUPPORT = (*CASES, fo.S, AA, CC_SUPPORT, CA_SUPPORT)
 
 
 def weight(i):
@@ -43,7 +46,7 @@ def restoration(k, coordinates=POINT):
     info, branch, L, exact = ref.STATE
     assert exact
     R = tuple(tuple(map(F, row)) for row in info["right_base"])
-    S = set(CC_SUPPORT if k == 4 else AA if k == 3 else fo.S if k == 2 else CASES[k])
+    S = set(SUPPORT[k])
     mag, phase = defaultdict(F), defaultdict(F)
     sig = 1
 
@@ -93,6 +96,11 @@ def restoration(k, coordinates=POINT):
             right(i, j, R[i][j] + fo.WEIGHT[i, j][1])
         for a, c in ((17, 3), (16, 7)):
             add_factor(a, c, 1, 1)  # divide out the kernel 1/(a-c)
+    elif k == 5:
+        for i, j in combinations(sorted(S), 2):
+            w = CA_WEIGHT[i, j]
+            left(i, j, L[i][j] + w)
+            right(i, j, R[i][j] + w)
     elif k == 4:
         for i, j in combinations(sorted(S), 2):
             w = F(0) if (i, j) == C_PAIR else F(5, 6)
@@ -148,7 +156,7 @@ def numeric_restoration(k, variant):
 
     info, branch, L, _ = ref.STATE
     R = tuple(tuple(map(F, row)) for row in info["right_base"])
-    S = set(CC_SUPPORT if k == 4 else AA if k == 3 else fo.S if k == 2 else CASES[k])
+    S = set(SUPPORT[k])
     if k == 2:
         u = cc.geometry(*((9, 4, 13, 23, 31, 41, 33, 59), (12, 5, 14, 24, 32, 42, 34, 67))[variant])
         ml = prod(
@@ -160,6 +168,15 @@ def numeric_restoration(k, variant):
             for i, j in combinations(sorted(S), 2)
         )
         poles = (u[17] - u[3]) * (u[16] - u[7])
+    elif k == 5:
+        import opus_b46_su9_neutral_g5_mixed_ca_exterior as ca_fibre
+
+        u = ca_fibre.fixture(
+            *(((65, 13, 23, 61), 4, 17, 23), ((89, 103, 109, 113), 7, 25, 31))[variant]
+        )
+        ml = ca_fibre.normalization(u, sp.Matrix(L)) * ca_fibre.exterior_norm(L, u, branch)
+        mr = ca_fibre.normalization(u, sp.Matrix(R)) * ca_fibre.exterior_norm(R, u, branch)
+        poles = 1
     elif k == 4:
         import opus_b46_su9_neutral_g5_double_c_exterior as cc_fibre
 
@@ -199,7 +216,7 @@ def numeric_restoration(k, variant):
         ml *= a_factor(L, branch, S, oa, u, True, u[oc]) * c_factor(L, branch, S, oc, u)
         mr *= a_factor(R, branch, S, oa, u, False, u[oc]) * c_factor(R, branch, S, oc, u)
         poles = (a - c) * (u[oa] - u[oc])
-    if k not in (3, 4):
+    if k not in (3, 4, 5):
         ml *= axial_weight(L, branch, S, u)
         mr *= axial_weight(R, branch, S, u)
     ans = rat(F(poles, 1) / ml / mr)
@@ -255,14 +272,16 @@ def main():
     parser.add_argument("--verify-aa", action="store_true")
     parser.add_argument("--recompute-aa-shape", action="store_true")
     parser.add_argument("--verify-cc", action="store_true")
+    parser.add_argument("--verify-ca", action="store_true")
     opt = parser.parse_args()
+    opt.verify_cc = opt.verify_cc or opt.verify_ca
     opt.verify_aa = opt.verify_aa or opt.verify_cc
     assert not opt.recompute_aa_shape or opt.verify_aa
     ref.init(True)
     ctx.dps = 100
     norms = []
     ledgers = []
-    for k in range(5 if opt.verify_cc else 4 if opt.verify_aa else 3):
+    for k in range(6 if opt.verify_ca else 5 if opt.verify_cc else 4 if opt.verify_aa else 3):
         q, M, P = restoration(k)
         norms.append(q)
         ledgers.append((M, P))
@@ -361,6 +380,20 @@ def main():
             cc_coeff,
             flush=True,
         )
+
+    if opt.verify_ca:
+        from opus_b46_su9_neutral_g5_mixed_ca_exterior import integrate
+
+        assert norms[5].overlaps(norms[0])
+        v0, v1 = integrate()
+        ratio = norms[5] / abs(norms[2])
+        # Exact projection I0=(2/3)P+Q/2, I1=(4/3)P-Q.
+        # Contract the original two shared Arb norms only after projecting.
+        Uc = U.conjugate()
+        ca = ratio * ((Uc * (2 * v0 + 4 * v1)).real * P / 3 + (Uc * (v0 / 2 - v1)).real * Q)
+        assert arb("-1.9e91") < ca < arb("-1.8e91")
+        assert b + aa + 6264 * cc_coeff + ca > arb("2.80e92")
+        print("CA in the common functional", ca, "six-support lower bound > 2.80e92", flush=True)
 
 
 def aa_projection(U, ratio, recompute):

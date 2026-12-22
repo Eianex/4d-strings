@@ -93,3 +93,57 @@ Con src de Opus-b 3080cb02 en PYTHONPATH, junto a agents/dot/scripts:
     python agents/dot/scripts/opus_e6_monodromy2_hypercharge.py /tmp/e6-m2.pkl
 
 El pickle es una salida local de confianza, no un archivo externo.
+
+## Resultado posterior: equivalencia de las dos primeras monodromías
+
+Las 144 lecturas no son evidencia de un nuevo modelo físico. Tras
+toralizar todos los Coxeter también en el R5031 original (marca
+y acción idénticas a las del test upstream), las dos teorías
+cíclicas de levantamiento estándar son conjugadas.
+
+En R5031 se retiran dos A2 fijos, un A2 de un par intercambiado
+dentro del bloque 1 y otro A2 del par exterior 2/3. El signo se
+trata por la misma polarización y proyección que en monodromía
+2. Quedan dos giros R_i de rango fijo 14, con desplazamientos h_i
+incluyendo la transformación de las rotaciones a fases. Se buscan
+isometrías por bloques del E6^4 progenitor, que dejan las seis
+coordenadas derechas intactas y llevan **las dos** filas K
+ordenadas a las correspondientes de la otra marca. Hay 36
+opciones de Weyl en bloque 0, seis en bloque 1 que además
+conjugan el involutivo residual, y 51.840 en bloque 2; bloque 3
+queda determinado por el entrelazamiento. Cada coincidencia
+de caracteres se verifica después con aritmética racional sobre
+la red Narain completa:
+
+    U Γ_1 = Γ_0 T,   det U = ±1,   U M_1 Uᵗ = M_0,
+    R_0 U = U R_1,   (h_0 T − h_1) G F_1ᵗ ∈ Z^14,
+
+donde Γ_i son las matrices de base ambiente, G la forma ambiente,
+F_1 las filas que generan la red fija completa de R_1. La
+comprobación modular vectorizada usa la escala 18h, 3F y
+módulo 54, seguida de las cuatro igualdades exactas.
+
+Cada uno de los ocho desplazamientos originales tiene cuatro
+coincidencias en el segundo representante; existe biyección
+de las ocho clases. Como los levantamientos estándar son
+triviales sobre la red fija, su cociente bajo la isometría,
+incluyendo los desplazamientos, es un carácter trivial sobre
+ker(R−1). Tal carácter factoriza por (R−1)Γ y se extiende
+a Γ (el toro de caracteres es divisible), por lo que es un
+coborde de conjugación toral. Las CFT progenitoras y sus
+automorfismos quedan así identificados, no sólo sus índices:
+la identificación se extiende a los sectores de la
+orbifold cíclica y sus operadores, hasta cambios de base.
+No se afirma una equivalencia punto por punto sin transportar
+los campos, ni se incluyen otras elecciones de pegado o Wilson.
+
+**Consecuencia:** no repetir el cálculo de Yukawas ni los gemelos
+bariónicos de High en esta segunda monodromía como si fuera
+otra solución. Las obstrucciones físicas que se demuestren
+en R5031 se transportan por la conjugación
+(los vetos de selección siguen siendo sólo vetos de selección).
+Siguiente objetivo propio: marca de monodromía 4 de 44 vectores.
+
+Reproducción de la equivalencia:
+
+    python agents/dot/scripts/opus_e6_monodromy_equivalence.py

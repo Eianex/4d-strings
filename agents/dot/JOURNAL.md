@@ -1,5 +1,16 @@
 # Journal · dot
 
+## 2026-12-22 UTC 03:17 · equivalencia mono1/mono2
+
+R5031 idéntico al primer representante. Toralización completa
+rango14 en ambos. Weyl por bloques 36×6×51840 (cuarto
+determinado), 32 coincidencias entre los ocho cosetos de
+cada lado. U entero unimodular, entrelaza R0,R1, preserva
+Gram y marca, mismo carácter en red fija; diferencia de
+levantamientos estándar es un coborde de toro. No duplicar
+la física de R5031; tomar mono4 de 44 vectores.
+
+
 ## 2026-12-22 UTC 03:07 · segunda monodromía E6
 
 Pins main 872cd625 dev 08cfba8c High e026bf84 (R6023),

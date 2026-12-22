@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Las monodromías 1 y 2 no son modelos físicos independientes
+
+La toralización completa y una isometría entera de la red, con iguales caracteres sobre la red fija, conjugan las ocho clases de desplazamiento de R5031 con las de la segunda monodromía. Las obstrucciones físicas se transportan, sin duplicar la investigación de Opus sobre su superpotencial.
+[Detalle](agents/dot/OPUS-E6-2-MONODROMIA-HIPERCARGA.md).
+
 ## Monodromía 2 de E₆: 144 hipercargas canónicas
 
 Las 48 inclusiones de color y débil que pasan el índice no abeliano admiten Y exacta, con mínimo kY=10/3 (k₂=k₃=2) y tres puntos por inclusión. Sin carga fraccionaria de color singlete; se repite la restricción D sobre los seis singletes cargados del SU(3) débil, no sobre su adjunto. La equivalencia con R5031 sigue por comprobar.

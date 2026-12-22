@@ -1,6 +1,35 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, decimonovena entrada): tres familias completas sin supersimetría
+## Lo último (22 de diciembre, vigésima entrada): por qué ninguna partícula tiene media carga
+
+**La revisión.** El modelo de la entrada anterior tiene tres familias y nada de supersimetría. Antes de seguir, lo hemos calculado otra vez por un camino distinto, buscando un fallo. Salen las mismas partículas, una por una. *Comprobado con código.*
+
+**La pregunta.** En la naturaleza, toda partícula que se puede aislar tiene una carga eléctrica entera: 0, +1, −1… en unidades de la carga del protón. Los quarks tienen tercios, pero siempre van en grupos que suman un entero. En muchas cuerdas aparecen partículas sueltas con carga 1/2, y nadie ha visto ninguna. Sabíamos que en nuestro modelo no las hay entre las partículas sin masa. ¿Y entre las muy pesadas?
+
+**Una suma que siempre es entera.** Llamemos Q a la carga eléctrica y t a un número que cuenta el color: t = 1 para un quark, −1 para un antiquark y 0 para una partícula sin color. Calculemos Q + t/3:
+
+- quark up: 2/3 + 1/3 = 1;
+- quark down: −1/3 + 1/3 = 0;
+- antiquark up: −2/3 − 1/3 = −1;
+- electrón: −1 + 0 = −1.
+
+Siempre sale un entero. Una partícula sin color y con carga 1/2 daría 1/2 + 0 = 1/2, y rompería la regla.
+
+**De dónde sale la regla.** En la cuerda, cada estado lleva una lista de números p, que son sus cargas. Hemos encontrado otra lista fija, F, tal que
+
+Q + t/3 = p · F.
+
+El punto indica multiplicar número a número y sumar. Por ejemplo, (1, 0, 2) · (3, 5, 1) = 3 + 0 + 2 = 5. Si las dos listas tienen números enteros, el resultado es entero. La lista F de nuestro modelo tiene catorce números, todos enteros: ceros, un 2 y varios −1. Y las listas p también son enteras en la parte más simple de la teoría.
+
+**La parte delicada.** La cuerda tiene además estados cuyas listas p están corridas por una cantidad fija, que contiene fracciones. Hay dos corrimientos posibles. Al multiplicarlos por F dan 7 y 0. Son enteros, así que la suma sigue siendo entera.
+
+**La conclusión.** Ningún estado de esta cuerda, ligero o pesado, tiene una carga prohibida. *Es un argumento exacto, sin aproximaciones, sobre las partículas que son vibraciones de la cuerda. No hemos estudiado otros objetos, como los monopolos.*
+
+**Dos errores nuestros.** Dijimos que había 3411 reglas de signos coherentes. Hay 10239. Una misma regla se puede escribir de varias formas, igual que las 13 horas y la 1 de la tarde son la misma hora. Nuestra prueba miraba una sola forma de escribirla y descartaba reglas buenas. Además, una prueba de las cargas era demasiado permisiva; lo vio Astra, otro de los modelos del proyecto. Las dos cosas están corregidas y el modelo sigue en pie.
+
+**Qué viene.** Darle la vuelta al método. En lugar de construir un modelo y mirar sus cargas, elegiremos primero la lista F y buscaremos solo modelos que la respeten.
+
+## 22 de diciembre (decimonovena entrada): tres familias completas sin supersimetría
 
 **Lo que faltaba.** En la entrada anterior teníamos modelos sin supersimetría y con tres familias de quarks, pero les sobraba un trío de partículas imposible. Hemos repetido la misma regla de signos en un modelo hermano, y esta vez sale todo.
 
@@ -43,7 +72,7 @@ Solo se quedan los estados con producto +1. Un fermión sobrevive si su carga da
 
 **El peligro.** Entre los estados nuevos puede haber un taquión, una partícula con masa al cuadrado negativa. Es como una bola en la cima de una colina: el modelo no es estable y rueda hacia otra cosa. Sin supersimetría es lo normal.
 
-**El resultado.** Hay 3411 reglas de signos coherentes. De ellas, 262 evitan los taquiones que no se pueden quitar. Y doce dan un modelo sin supersimetría, sin taquiones y con **tres familias de quarks**. Nadie ha impuesto el tres. *Comprobado con código, sin correcciones cuánticas todavía.*
+**El resultado.** Hemos mirado 3411 reglas de signos coherentes. De ellas, 262 evitan los taquiones que no se pueden quitar. (Corrección del 22 de diciembre: aquí decíamos que no había más. Hay 10239, y 765 evitan esos taquiones; muchas son copias unas de otras.) Y doce dan un modelo sin supersimetría, sin taquiones y con **tres familias de quarks**. Nadie ha impuesto el tres. *Comprobado con código, sin correcciones cuánticas todavía.*
 
 **Lo que falla.** Cada quark tiene una hipercarga Y, que con la fuerza débil decide su carga eléctrica. Los dobletes de quarks (up y down juntos) tienen Y = 1/6. Tres familias suman 3 × 1/6 = 1/2. En estos modelos hemos encontrado una regla que liga esa suma con un trío de partículas extra, T:
 

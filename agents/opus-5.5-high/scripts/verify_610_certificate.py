@@ -7,7 +7,9 @@ checks, with full Dynkin labels (l1, l2) of colour, lw of weak and ONE sign for 
 
     6 Y + 3 lw + 2 (l1 - l2) = 0 mod 6,
 
-and that the same number is 6 F.q with F an integer vector of I, F^2 = 4.
+and that the same number is 6 F.q with F an integer vector of I, F^2 = 4. `lattice` checks what
+extends this to the massive states and to every sector: F = t/3 + T3 + Y as vectors, F in I,
+F.h_theta and F.delta integers. h6 = 6 x the pairings of h_theta with the basis of I.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts
     python .../verify_610_certificate.py [--write ORB.pkl]
 """
@@ -27,6 +29,7 @@ RHO = [((0, 0), 1), ((2, -1), -1), ((-1, 2), -1), ((3, 0), 1), ((0, 3), 1), ((2,
 def write(orb_file):
     import pickle
 
+    import numpy as np
     import verify_610_hamiltonian as vh
     orb = pickle.loads(Path(orb_file).read_bytes())["orb"]
     model = vh.Model(orb, vh.D610, 1)
@@ -51,8 +54,30 @@ def write(orb_file):
     lines = {"colour": [[int(x) for x in v] for v in raw["simple"][2]],
              "weak_factor": raw["simple"][1], "d": old["d"],
              "ginv6": [[round(6 * x) for x in r] for r in raw["ginv"]],
+             "h6": [round(6 * float(x)) for x in np.array(
+                 [float(x) for x in orb.I.coords(orb.h)]) @ np.array(orb.I.G.tolist(), float)],
              "fermions": [[n, *q] for q, n in sorted(ferm.items())], "scalars": scal}
     DATA.write_text(json.dumps(lines, separators=(",", ":")) + "\n")
+
+
+def lattice():
+    """(F - (t/3 + T3 + Y) as a vector, F^2, k_Y, F.h_theta, F.delta), exact."""
+    import sympy as sp
+    raw = json.loads(DATA.read_text())
+    gi = sp.Matrix(raw["ginv6"]) / 6
+    g = gi.inv()
+    r1, r2 = (sp.Matrix([r]) for r in raw["colour"])
+    f, y, d = sp.Matrix([F]), sp.Matrix([Y6]) / 6, sp.Matrix([raw["d"]]) / 2
+    a, b = (sp.Matrix([r]) for r in raw["weak_factor"])
+    weak = next(r for r in (a, b, a + b) if (r * d.T)[0].is_integer)
+    if (weak * f.T)[0] < 0:
+        weak = -weak
+
+    def co(r):                                         # coroot in the basis of I
+        return 2 * r * gi / (r * gi * r.T)[0]
+    rest = f - (co(r1) + 2 * co(r2)) / 3 - co(weak) / 2 - y
+    return (rest.is_zero_matrix, (f * g * f.T)[0], 2 * (y * g * y.T)[0],
+            (f * sp.Matrix(raw["h6"]))[0] / 6, (f * g * d.T)[0])
 
 
 def check():
@@ -104,6 +129,7 @@ def check():
 if __name__ == "__main__":
     if "--write" in sys.argv:
         write(sys.argv[-1])
+    print("F = t/3 + T3 + Y, F^2, k_Y, F.h, F.delta:", *lattice())
     for name, (total, bad, reps) in check().items():
         print(name, total, "violations with sign +1, -1:", bad)
         for (l1, l2, lw, y), m in reps.items():

@@ -190,4 +190,4 @@ Energía a un lazo de A. El núcleo de `e6_vacuum_moduli.py` ya acepta su red, p
 
 ## Reproducir
 
-[`e6_parent_first.py`](../scripts/e6_parent_first.py) `DIR ORDEN`, con DIR el directorio de `orb0.pkl` a `orb6.pkl`: `parents` (los 14 pares), `scan` (5 min, la tabla), `model` (1 min, los tres puntos), `exact` (motor exacto) y `zeros SEGUNDOS`. Datos: [`e6_parent_first.json`](../data/e6_parent_first.json). La tabla de la sección 2 y los balances neutros se sacaron con código auxiliar que usa las mismas funciones (`boundary`, `Even.net`).
+[`e6_parent_first.py`](../scripts/e6_parent_first.py) `DIR ORDEN`, con DIR el directorio de `orb0.pkl` a `orb6.pkl`: `parents` (criterio y redes Γ′ de las siete órbitas), `scan` (5 min, la tabla; comprueba la guardada), `model` (1 min, los tres puntos), `exact` (motor exacto) y `zeros SEGUNDOS`. Datos: [`e6_parent_first.json`](../data/e6_parent_first.json). La separación en 14 pares, la tabla de la sección 2 y los balances neutros se sacaron con código auxiliar que usa las mismas funciones (`boundary`, `Even.net`).

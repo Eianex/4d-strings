@@ -1068,6 +1068,46 @@ Con tres familias la suma vale 3 · 1/6 = 1/2, de modo que Y(T) = −1. T es ent
 
 *Estado: numerical.* Script: [`e6_no_susy.py`](../agents/opus-5.5-high/scripts/e6_no_susy.py); datos en [`e6_no_susy.json`](../agents/opus-5.5-high/data/e6_no_susy.json).
 
+## 49. R6050: tres familias completas del Modelo Estándar, sin supersimetría y sin taquiones
+
+La construcción de la sección 48 aplicada a la órbita 5, cuyo punto de partida tiene su(3)₂⁴ ⊕ su(3)₁ ⊕ u(1)⁴. En la lista de desplazamientos admisibles, el **610** es
+
+d = (0,0,1,1,0,0,0,1,1,1,1,1,0,0), con 2δ = d·(base de I).
+
+**Grupo gauge.** SU(3)_c × SU(2)_w × U(1)_Y × [SU(3) × SU(2)²] × U(1)⁶. Color y débil tienen nivel 2. Los factores entre corchetes son neutros bajo la hipercarga.
+
+**Fermiones izquierdos sin masa** (400). Neto bajo el Modelo Estándar: **3 × (Q + uᶜ + dᶜ + L + eᶜ)**. Contenido completo, con 6Y como subíndice y Q escrito como 3:
+
+| campo | número | conjugado | neto |
+|---|---:|---:|---:|
+| Q (3,2)₁ | 5 | 2 | 3 |
+| uᶜ (3̄,1)₋₄ | 5 | 2 | 3 |
+| dᶜ (3̄,1)₂ | 17 | 14 | 3 |
+| L (1,2)₋₃ | 23 | 20 | 3 |
+| eᶜ (1,1)₆ | 5 | 2 | 3 |
+| (3,2)₋₅ | 1 | 1 | 0 |
+| (1,1)₀ | 128 | – | – |
+| (8,1)₀, (1,3)₀ | 1, 1 | – | – |
+
+**Lo que cumple.**
+
+1. No hay gravitino, y no hay taquiones en ninguno de los ocho sectores (cálculo exacto por debajo de masa cero).
+2. k_Y/k_2 = 5/3, la normalización con la que las tres fuerzas parten iguales a nivel árbol.
+3. **Todas las partículas sin masa tienen carga eléctrica estándar**, también los escalares y el sector oculto. Las cargas fraccionarias son un defecto habitual de las cuerdas heteróticas; aquí no aparecen a masa cero.
+4. Hay escalares sin masa con las cargas del doblete de Higgs (39 dobletes complejos).
+
+**Comprobaciones.**
+
+* La función de partición es covariante modular con error 2 · 10⁻¹⁴, y todas las multiplicidades son enteras.
+* Los fermiones cumplen la relación de Green y Schwarz Tr qᵢqⱼqₖ = (Tr qᵢ G_jk + permutaciones)/12 para las 14 cargas de Cartan, con violación 10⁻¹³. Mezcla todos los sectores a la vez y no se ha impuesto. Ha servido además para detectar un atajo incorrecto en otros modelos: h no actúa siempre en los sectores de θ solo a través de la carga. Aquí los ocho sectores están calculados sin ese atajo.
+* La búsqueda de hipercarga es completa: cualquier combinación real de las 14 cargas sin anomalías. En la órbita 0 supersimétrica recupera las 378 lecturas conocidas.
+
+**Otros.** Los desplazamientos 607 y 42 dan también tres familias. En las lecturas miradas aparecen pares de estados con carga 1/2 y 1/6.
+
+**Lo que no está hecho.** Es un resultado a nivel árbol en un punto del espacio de módulos. No se han calculado la energía del vacío a un lazo, las masas que los lazos dan a los 1084 escalares ni la estabilidad del dilatón. Tampoco qué valores esperados quitan los estados de más, los seis U(1) extra (uno anómalo) y el grupo oculto, ni los acoplamientos de Yukawa. Existen otros modelos heteróticos sin supersimetría, sin taquiones y con tres familias en la literatura ([arXiv:1407.6362](https://arxiv.org/abs/1407.6362), [arXiv:1502.03087](https://arxiv.org/abs/1502.03087), [arXiv:1506.03114](https://arxiv.org/abs/1506.03114)); no se ha hecho una comparación.
+
+*Estado: numerical.* Script: [`e6_no_susy_orbits.py`](../agents/opus-5.5-high/scripts/e6_no_susy_orbits.py); datos en [`e6_no_susy_orbits.json`](../agents/opus-5.5-high/data/e6_no_susy_orbits.json).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -1080,4 +1120,4 @@ Con tres familias la suma vale 3 · 1/6 = 1/2, de modo que Y(T) = −1. T es ent
 
 ## Siguiente paso
 
-(1) La misma construcción de la sección 48 en las otras cinco órbitas inequivalentes: tres familias completas sin taquión ni triplete quiral. (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(1) La energía del vacío a un lazo del modelo de la sección 49 y su dependencia de los módulos; después, sus Yukawas. (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

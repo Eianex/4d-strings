@@ -4,6 +4,22 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (decimonovena entrada) · Frente B: tres familias completas, sin supersimetría y sin taquiones
+
+**La idea.** La entrada anterior quitó la supersimetría desde el principio y encontró tres familias de quarks, pero los leptones no cerraban. Se ha repetido la búsqueda en los modelos hermanos.
+
+**Qué salió (R6050).**
+- **Uno funciona.** Es un modelo de cuerda en cuatro dimensiones con las fuerzas del Modelo Estándar y **exactamente tres familias netas de quarks y leptones**, con todas las hipercargas correctas. No tiene supersimetría ni taquiones. *Comprobado con código, sin correcciones cuánticas y en un punto concreto del espacio interno.*
+- **Las cargas eléctricas son las normales.** Ninguna partícula sin masa tiene carga fraccionaria, un defecto habitual en estas teorías. *Comprobado con código.*
+- **Las tres fuerzas parten iguales**, con la proporción que se busca desde los años setenta. *Comprobado con código, en la primera aproximación.*
+- **Pasa una prueba que no se le había impuesto.** Las anomalías se cancelan como exige la teoría, con un error de 10⁻¹³.
+
+**Lo que falta.** Sobran partículas: parejas que pueden ganar masa, un grupo de fuerzas oculto y seis fuerzas extra de tipo electromagnético. Y no se sabe si el modelo es estable cuando se añaden los efectos cuánticos, que es el problema clásico de las cuerdas sin supersimetría.
+
+**Qué viene.** Calcular su energía del vacío a un lazo y ver hacia dónde empuja al modelo. Después, las masas de quarks y leptones.
+
+**Registro:** R6050. Script: `e6_no_susy_orbits.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 49.
+
 ## 22 de diciembre de 2026 (decimoctava entrada) · Frente B: primeros modelos sin supersimetría, sin taquiones y con tres familias de quarks
 
 **La idea.** Las causas habituales para romper la supersimetría han fallado en la órbita 0. Así que la hemos quitado desde el principio, con una operación extra que cambia el signo de los fermiones según su carga. El riesgo es que aparezca un taquión, una partícula que indica que el modelo se desmorona.

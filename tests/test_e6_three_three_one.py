@@ -552,3 +552,31 @@ def test_r6048_r6049_no_susy_shifts():
                 assert abs(coef + .5) < 1e-6 and res < 1e-6
                 families.add(key[0])
     assert families == {109, 211, 1342}
+
+
+def test_r6050_three_families_without_supersymmetry():
+    """Shift 610 of orbit 5: anomalies, three families, k_Y = 10/3, no fractional charge."""
+    import json
+    _program()
+    import e6_no_susy_orbits as a
+    raw = json.loads(a.DATA.read_text())
+    m = next(x for x in raw["models"] if x["index"] == 610)
+    gi = a.np.array(raw["ginv"])
+    data = {"gi": gi, "simple": [[a.np.array(x, float) for x in f] for f in raw["simple"]]}
+    q = a.np.array([[float(a.Fr(y)) for y in x.split()] for x, _ in m["weyl"]])
+    n = a.np.array([k for _, k in m["weyl"]])
+    assert m["tachyons"] == 0 and n.sum() == 400 and a.anomaly(q, n, gi)[1] < 1e-9
+    f, x = next((f, x) for c, w, f, x in a.choices(data, m["d"]) if (c, w) == (2, 1))
+    ms = a.multiplets(q, n, gi, f, x)
+    assert a.hypercharge(ms, [*f, x])[-1] == 53
+    k, y = a.level(a.hypercharge.last, gi)
+    assert abs(k - 10 / 3) < 1e-9
+    spec = a.content(ms, y)
+    net = {k: v - spec.get((k[0][::-1], k[1], -k[2] + 0.), 0) for k, v in spec.items()}
+    # colour labels are conjugated: Q is a (0, 1) or a (1, 0) according to the factor chosen
+    net = {k[1:] + (a.ns.DIM[k[0]],): v for k, v in net.items() if v > 0}
+    assert net == {(2, 1., 3): 3, (1, -4., 3): 3, (1, 2., 3): 3, (2, -3., 1): 3, (1, 6., 1): 3}
+    for (r, dim, charge), _ in spec.items():
+        # electric charge + triality/3 is an integer: 6 Y + 3 (dim - 1) - 2 (triality) = 0 mod 6
+        assert min((charge + 3 * (dim - 1) - 2 * t) % 6 for t in
+                   ((r[0] - r[1]), -(r[0] - r[1]))) == 0

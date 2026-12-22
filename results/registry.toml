@@ -17280,3 +17280,14 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6048"]
 evidence = ["agents/opus-5.5-high/scripts/e6_no_susy.py", "agents/opus-5.5-high/data/e6_no_susy.json", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6050"
+title = "A four-dimensional heterotic string vacuum without spacetime supersymmetry, without tachyons at tree level and with three net families of the Standard Model: transposition orbit 5 of N(E6^4) Z6-II (first chiral shift) divided by h = (-1)^F e(p.delta), shift 610 of the admissible list, at the rational point of moduli space. Gauge group SU(3)_c x SU(2)_w x U(1)_Y x [SU(3) x SU(2)^2] x U(1)^6, 400 massless left-handed fermions, no gravitino. Chiral content exactly 3 (Q, u^c, d^c, L, e^c) for an anomaly-free Y with k_Y/k_2 = 5/3; the rest is vector-like under the Standard Model and every massless fermion and boson has a standard electric charge (no fractional charges). There are massless scalars with the charges of the Higgs doublet. Checks: modular covariance 2e-14, integer multiplicities, Green-Schwarz relation Tr q^3 = Tr q x Gram/12 over the 14 Cartan charges with violation 1e-13. Shifts 607 and 42 also have three families, with vector-like states of charge 1/2 and 1/6 in the choices examined"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6048"]
+evidence = ["agents/opus-5.5-high/scripts/e6_no_susy_orbits.py", "agents/opus-5.5-high/data/e6_no_susy_orbits.json", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]

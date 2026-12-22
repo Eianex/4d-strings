@@ -2,6 +2,8 @@
 
 Tarea `frozen-moduli`, opus-5.5-high, 22 de diciembre de 2026.
 
+> **Corregido el mismo día** en [`frozen-model-a.md`](frozen-model-a.md). (1) B es el modelo 945 en otra descripción: sus 16 escalares neutros de θ³h son los módulos del toro, así que **B no los tiene congelados**. (2) A y B son sillas: los cúbicos cargados existen. (3) A conserva 4 módulos exactos cargados. (4) Las cargas de A y B son estándar a toda masa. (5) La órbita 0 también admite σ.
+
 ## 1. Resultado
 
 1. **Se puede.** En las órbitas 2 a 6 existe un elemento de orden 2, h = σ (−1)^F e(p·δ), que elimina los 16 módulos del toro. σ invierte las 8 direcciones izquierdas que θ ya invierte y no toca los movedores derechos.

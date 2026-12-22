@@ -331,6 +331,24 @@ class FrozenModel(Model):
         self.seen[b, al, 1] |= set(np.round(t, 5))
         return (total + odd) / 2 * ((deg + t) / 2 if b == 2 else (deg + 2 * t.real) / 3)
 
+    def gravitini(self):
+        """{(a, al): massless states of helicity +-3/2 (left: spacetime oscillator, p_L = 0)}.
+        `states` does not list them. Any of them means unbroken supersymmetry."""
+        out = {}
+        for b in range(4):                                                 # u^b h: no level 1/2
+            p, l2, r2 = self.momenta_of((0, b), b * self.h, EPS, EPS)
+            p = p[(l2 < EPS) & (r2 < EPS)]
+            assert len(p) <= 1
+            n = 0
+            for m in itertools.product(range(-5, 6), repeat=4) if len(p) else ():
+                r = np.array(m) + .5 + b * self.v
+                if sum(m) % 2 == 1 and abs(r @ r / 2 + self.er[b]) < EPS:
+                    fixed = {c: np.array([True]) for c in (1, 2, 3)}
+                    n += self._project(b, 0, p, r, fixed, np.array([True]), [(1, 1)])[0]
+            assert abs(n - round(np.real(n))) < 1e-5
+            out[b, b % 2] = round(np.real(n)) * (2 if b in (1, 2) else 1)
+        return out
+
     def run(self, below=False):
         """{(a, al): states} in the notation theta^a h^al, and the raw counts."""
         self.seen = defaultdict(set)
@@ -382,7 +400,7 @@ def main():
             except ArithmeticError as err:
                 print(m["d"], "s", s, "not a representation:", err)
                 continue
-            print(m["d"], "s", s, "| order 6:", mod.order_six, "commute:", mod.commute,
+            print(m["d"], "s", s, "| gravitini", mod.gravitini(), "order 6:", mod.order_six, "commute:", mod.commute,
                   "canonical:", mod.canonical, "deg", {k: round(x, 6) for k, x in mod.deg.items()})
             for k in sorted(st):
                 print("  sector", k, "raw", raw[k], "massless", sum(st[k].values()),

@@ -1,5 +1,13 @@
 # Journal · dot
 
+## 2026-12-22 UTC 02:07 · equivalencia e hipercarga de repetición
+
+E6 primitivo, complemento det3, cociclo de C coborde denom6,
+carácter de pegado Z/3 absorbible; clase exterior Kac única.
+60 lecturas pasan índice no abeliano y fallan momentos Y
+(20+20+20, residuos 10,15,2); ninguna asignación real.
+Siguiente: otros representantes del censo de siete.
+
 ## 2026-12-22 UTC 01:07 · Cartan completa candidata
 
 48 diccionarios proyectados coinciden, rango14 y anomalías cero.

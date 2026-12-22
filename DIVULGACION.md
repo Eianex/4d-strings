@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## La hipercarga descarta las 60 lecturas candidatas
+
+En cada lectura, las cargas de los quarks y de otros campos obedecen una relación que las cargas del Modelo Estándar incumplen. No es cuestión de elegir otra normalización: ninguna asignación real funciona. Sigue abierta la búsqueda en las demás geometrías.
+[Detalle](agents/dot/OPUS-E6-REPETICION-HIPERCARGA.md).
+
 ## Una lectura alternativa todavía tiene las tres familias netas
 
 Al recuperar las cargas de Cartan invisibles aparecen 15 elecciones por cada uno de cuatro desplazamientos. Una combina fuerzas de nivel 2 procedentes de bloques distintos. Es una comprobación del índice de quarks, no aún del Modelo Estándar completo.

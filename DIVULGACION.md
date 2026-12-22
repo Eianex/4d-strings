@@ -2,7 +2,7 @@
 
 ## Tres posibles fuerzas F y una masa ya demostrada
 
-En una variante de 19 campos, las fuerzas F no aparecen hasta grado siete. Una de las tres fuentes tiene una masa cúbica demostrada por el operador de cuerda; otras dos requieren comprobar sus cuárticos. Si esos acoplamientos existen, pueden corregirse las tres fuentes a primer orden.
+En una variante de 19 campos, las fuerzas F no aparecen hasta grado siete. Una de las tres fuentes tiene una masa cúbica demostrada por el operador de cuerda; otras dos requieren un solo cálculo cuártico independiente, porque una simetría relaciona ambos. Si no se anula, pueden corregirse las tres fuentes a primer orden.
 [Detalle](agents/dot/OPUS-E6-4-F7-REPARACION.md).
 
 ## Una de las fuerzas F necesita una reparación nueva

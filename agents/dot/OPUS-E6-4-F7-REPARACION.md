@@ -160,3 +160,54 @@ la condición de momento derecho. El último con
 src de Opus-b 3080cb02 para la red toralizada.
 Sin afirmación de vacío seleccionado, masas
 fenomenológicas, proton ni selección de D=4.
+
+## Reducidos los cuárticos pendientes a uno
+
+Las dos cuádruplas (57,74,51,80) y (61,70,51,80)
+no sólo comparten su Gram izquierdo global: comparten
+la Gram por los cuatro bloques E6. Su diferencia
+es una isometría del bloque 0 que permuta las dos
+primeras filas, deja las otras dos fijas y mueve la
+marca. El Weyl izquierdo solo no es isometría del
+pegado Narain. Compensándolo con una rotación de
+60° de A2 derecho y dejando D4 derecho fijo se
+obtiene una isometría exacta T de la red.
+
+La matriz izquierda de bloque 0 (filas = imágenes) es
+
+    [[1,0,0,0,0,0],[-1,-1,-2,-2,-1,0],
+     [0,0,1,1,1,1],[0,0,0,0,0,-1],
+     [0,0,0,0,-1,0],[0,0,0,-1,0,0]]
+
+y la derecha de A2 es [[1,1],[-1,0]].
+En el script se comprueba que U, su matriz en base
+de Γ, es entera unimodular, preserva Gram, conmuta
+con R y que (hU−h)·I es entero para la red fija
+completa I de R. El cociente de levantamientos
+estándar con desplazamiento es un carácter trivial
+en ker(R−1), por tanto un coborde de conjugación
+por el toro, igual que en #818. La rotación derecha
+acompañada en los fermiones preserva la
+supercorriente (y cambia los estados de espín sólo
+por fases). Las cuatro cargas proyectadas se
+transportan exactamente y cada peso/espín/sector
+tiene multiplicidad uno. Así las amplitudes físicas
+de los dos cuárticos están relacionadas por una
+fase no nula; basta determinar **una**.
+
+Además los tres canales de corte sólo pasan por
+θ² o θ⁴ (1+1=2, 1+3=4), cuyos espectros sin masa
+están vacíos. No hay intercambio de estado sin
+masa que sustraer en el correlador de cuatro
+puntos de cero momento. El cálculo de la
+amplitud chiral de la cubierta sigue abierto:
+no se deduce positividad del integrando ni
+no nulidad por la sola ausencia de polos.
+Referencia de método para cuatro twists simétricos:
+[Dixon–Friedan–Martinec–Shenker (1987)](https://doi.org/10.1016/0550-3213(87)90676-6);
+aquí hace falta adaptar la construcción al pegado
+y las fases asimétricas.
+
+    python agents/dot/scripts/opus_e6_monodromy4_quartic_symmetry.py /tmp/e6-m4.pkl
+
+Con src Opus-b 3080cb02 en PYTHONPATH.

@@ -13,7 +13,9 @@ left norma2, q91·α=-1, q91+α=-q100,
 suelo torcido izda/dcha, operador de red
 invertible, espín H2 trasladado y target
 proyectado único. Dos cuárticos Gram tetraedro
-y left twists order2, amplitudes pendientes.
+y left twists order2; simetría izquierda Weyl +
+derecha A2 60° exacta los identifica, una amplitud
+pendiente y sin intercambio sin masa theta2/4.
 Reparación F7 condicional a ellos, no todo orden.
 
 

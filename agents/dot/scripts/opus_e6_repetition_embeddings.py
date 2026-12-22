@@ -44,7 +44,7 @@ def decomp(weights):
     return out
 
 
-def one(job):
+def one(job, expected_roots=24):
     a, spec, gram, F = job
     G = sp.Matrix(gram.tolist()).inv()
     zero = tuple([0] * G.rows)
@@ -52,7 +52,11 @@ def one(job):
     for (q, r, p), n in spec[0].items():
         if r[0] == 1 and not any(r[1:]):
             roots[tuple(map(sp.Rational, q))] += n
-    assert roots.pop(zero) == 14 and sum(roots.values()) == 24 and set(roots.values()) == {1}
+    assert (
+        roots.pop(zero) == 14
+        and sum(roots.values()) == expected_roots
+        and set(roots.values()) == {1}
+    )
     # exact invariant charge space in the fully restored Cartan
     groups = []
     left = set(roots)

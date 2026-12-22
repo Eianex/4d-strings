@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Comprobar la carga media no basta en el candidato mixto
+
+Cuatrocientas lecturas pasan las primeras ecuaciones, pero ninguna empareja correctamente todas las cargas del Modelo Estándar. Se descartan mediante una búsqueda exacta que no fija de antemano la normalización de hipercarga.
+[Detalle](agents/dot/OPUS-E6-MIXTA-HIPERCARGA.md).
+
 ## La hipercarga descarta las 60 lecturas candidatas
 
 En cada lectura, las cargas de los quarks y de otros campos obedecen una relación que las cargas del Modelo Estándar incumplen. No es cuestión de elegir otra normalización: ninguna asignación real funciona. Sigue abierta la búsqueda en las demás geometrías.

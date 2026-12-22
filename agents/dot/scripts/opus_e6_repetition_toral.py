@@ -7,6 +7,7 @@ test alone is not a proof of full VOA/cocycle equivalence.
 
 import argparse
 import itertools
+import os
 import pickle
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
@@ -21,7 +22,7 @@ from strings4d import front_b25 as f
 from strings4d import front_b39 as f39
 from strings4d.leech import short_vectors_exact
 
-m = model()
+m = model(os.environ.get("E6_MARK", "repetition"))
 G = sp.Matrix(m.element)
 G[6:12, 6:12] = sp.Matrix(f39.perm_matrix(f39.diagram_automorphisms("E", 6)[1]).tolist())
 mm = GluedModelNiemeier(m.name, m.ku, m.kw, G)

@@ -5,6 +5,7 @@ Kac's finite-order classification and the rank-one current normalizer
 argument explained in OPUS-E6-REPETICION-HIPERCARGA.md.
 """
 
+import os
 from collections import Counter
 
 import sympy as sp
@@ -18,7 +19,7 @@ from strings4d import front_b39 as f39
 from strings4d import z6ii_chirality as z6
 from strings4d.leech import _int_row_reduce, short_vectors_exact
 
-m = model()
+m = model(os.environ.get("E6_MARK", "repetition"))
 M = m.gram
 G = m.action_in_basis(1)
 I = sp.eye(28)

@@ -20,17 +20,23 @@ from strings4d import front_b43 as f43
 NAME = "E6^4"
 
 
-def model():
+def model(kind="repetition"):
     s, d = f39.code_automorphisms(NAME, lambda p: tuple(p) == (1, 1, 2))[0]
     assert s == (0, 1, 3, 2)
     w, mon = f39.six_a_elements(NAME, s, d)[2]
     assert mon == ((1, (4, 0, 1, 0)), (1, (0, 0, 2, 1)), (2, (4, 4, 1, 1)))
     u = [2, 3, 4, 6, 2, 1, 0, 0, 0, 0, 0, 0, 2, 3, 4, 6, 2, 1, 1, 3, 2, 6, 4, 2]
     v = [-1, -3, -2, -3, -1, -2, 0, 0, 0, 0, 0, 0, -1, -3, -2, -3, -1, -2, -2, -3, -1, -3, -2, -1]
+    if kind == "mixed":
+        v = [-3, -6, -6, -9, -3, -3] + [0] * 18
+    elif kind != "repetition":
+        raise ValueError(kind)
     m = GluedModelNiemeier(NAME, sp.Matrix([u]) / 3, sp.Matrix([v]) / 3, w)
     g = f43.model_glue(m)
-    assert g["type"] == "repetition"
-    assert sorted(f43.d1_with_plane(g["words"], j) for j in range(4)) == [3, 3, 3, 9]
+    assert g["type"] == kind
+    assert sorted(f43.d1_with_plane(g["words"], j) for j in range(4)) == (
+        [3, 3, 3, 9] if kind == "repetition" else [3, 6, 6, 9]
+    )
     return m
 
 

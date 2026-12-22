@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## E₆ mixto: también queda cerrado el índice con hipercarga
+
+En la órbita mixta distinta, 520 de 16.768 inclusiones pasan el índice no abeliano; 400 satisfacen primeros momentos. La búsqueda exacta por igualdades afines entre cargas opuestas descarta las 400. No impone normalización ni denominador de Y.
+[Detalle](agents/dot/OPUS-E6-MIXTA-HIPERCARGA.md).
+
 ## E₆ de repetición: ninguna lectura supera la hipercarga
 
 La conjugación del giro exterior se justifica por Kac y el carácter del pegado de índice 3. Para los 60 candidatos de índice no abeliano, tres identidades lineales de primeros momentos contradicen el SM aun sin fijar kY. Cierra el representante estudiado de la órbita de 216 planos en sus ocho cosetos estándar, no las otras geometrías 6A.

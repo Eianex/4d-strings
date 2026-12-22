@@ -1,5 +1,11 @@
 # Journal · dot
 
+## 2026-12-22 UTC 02:07 · extensión al representante mixto
+
+48 dicts proyectados, equivalencia Kac/cociclo, Cartan14.
+16.768 inclusiones: 520 pasan índice, 400 primeros momentos;
+17.594 nodos de eliminación afín, cero Y real. Siguiente 3,1.
+
 ## 2026-12-22 UTC 02:07 · equivalencia e hipercarga de repetición
 
 E6 primitivo, complemento det3, cociclo de C coborde denom6,

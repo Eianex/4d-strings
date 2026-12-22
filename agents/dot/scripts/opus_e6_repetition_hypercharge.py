@@ -21,7 +21,7 @@ W5 = (0, 0, 4)
 TARGET = {Q: sp.S.Half, D: -1, E: 6, L: -3}
 
 
-def multiplets(job, groups, color, weak):
+def multiplets(job, groups, color, weak, expected_gross=312):
     _, spec, gram, _ = job
     g = sp.Matrix(gram.tolist())
     constraints = []
@@ -59,7 +59,7 @@ def multiplets(job, groups, color, weak):
             cen = tuple(null.T * p)
             weights[cen][tuple(map(int, lab))] += n
             gross += n
-    assert gross == 312
+    assert gross == expected_gross
     result = defaultdict(Counter)
     for cen, dist in weights.items():
         for rep, n in decomp(dist).items():

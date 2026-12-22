@@ -7294,3 +7294,15 @@ X/U/E cero: al menos 19 pares sin masa a esos órdenes.
 399 objetivos ×19 VEV; diferencias de opciones rango8,
 todos externos misma clase. No veto local a todo orden,
 no prueba W de alto grado. F13 y Yukawas pendientes.
+
+## 2026-12-22 UTC 04:57 · F13 residual #819
+
+Censo 21 a t¹², 15 filas. Ward anula 20/24; W3/W4
+físicos reparan 57/61/93/94/100/101. Hessiana completa
+peso≤5: 5/34 sólo col31, 99/98 sólo col94, todas W3.
+Fugas 34/98 físicamente no nulas, fondo sin fuente;
+todo nuevo jet≥7 deja F5/F99 intactas si preserva otras
+ecuaciones. Ward reduce a una condición sobre W9 con
+91, ni veto ni no-veto físico probados. Otras filas
+16/55/59/63/66, Ward una relación; no F13 plana.
+F14 fondo sin reparación 10 W14, seis filas.

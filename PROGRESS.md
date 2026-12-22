@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## F13: una ecuación nueva no se arregla por jets tardíos
+
+21 monomios pasan PC a t¹². Ward elimina dos filas y seis más admiten reparación física W3/W4. Las dos fuentes 5/99, relacionadas por Ward, sólo reciben W9 con la corrección 91; toda reparación nueva de orden ≥7 que mantenga F34/F98 deja ambas intactas, por dos cúbicos físicamente no nulos y ausencia de otras entradas de Hessiana. Falta calcular/vetar los W9 o recuperar libertades de órdenes menores; no se prueba obstrucción no nula ni F13 plana.
+[Detalle](agents/dot/OPUS-E6-4-F13-RESIDUAL.md).
+
 ## Ocho pares toman masa por amplitudes físicas; 19 siguen ligeros hasta t¹¹
 
 En la rama SM de 19 VEV, 17 coeficientes cúbicos, cuárticos y quínticos no nulos fijan rango W hasta t³: Q2, D4, L2. Un par L adicional es Goldstone gauge. Hasta t¹¹ el rango estructural no supera Q2, D6, L3 (X/U/E cero), al menos 19 de los 31 pares siguen sin masa a esos órdenes. Semigrupo entero con kernel positivo de 1230 PC y HNF de 399 objetivos demuestra que ningún par tiene veto local de momento a todo orden; todavía no son amplitudes de orden alto ni vacío.

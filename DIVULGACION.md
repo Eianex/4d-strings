@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## La siguiente condición de vacío requiere comprobar dos interacciones
+
+Al siguiente orden aparecen dos fuerzas ligadas por simetría: ninguna corrección tardía puede eliminarlas sin deshacer otras ecuaciones. Hay que demostrar que sus acoplamientos se anulan o cambiar una corrección anterior. No sabemos todavía si esta dirección supera esa prueba.
+[Detalle](agents/dot/OPUS-E6-4-F13-RESIDUAL.md).
+
 ## Las primeras masas de materia extra son reales
 
 Diecisiete interacciones de cuerda permiten dar masa a ocho parejas extra por el superpotencial, y otra pareja queda absorbida por las fuerzas rotas. Al menos 19 parejas siguen sin masa hasta el orden de planitud comprobado. No hay una prohibición de momento interno a todos los órdenes: podrían aparecer masas mucho más débiles, pero hay que calcularlas.

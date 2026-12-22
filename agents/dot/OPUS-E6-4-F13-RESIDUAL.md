@@ -1,0 +1,137 @@
+# F13: condición necesaria nueva para una reparación tardía
+
+22-XII-2026 · #819. Continúa [F11](OPUS-E6-4-F11.md) y
+[masas visibles](OPUS-E6-4-VISIBLE-MASS.md), misma geometría
+orbit5 de High R6025 a6f82b84 (pin refrescado al cierre),
+distinto soporte de SM exacto. Los demás pins principales
+siguen main 872cd625, dev 08cfba8c, Astra 80815433,
+Opus-b 3080cb02. La notación F13 indica el coeficiente t¹².
+**No se ha demostrado ni F13 plana ni una obstrucción
+física no nula a F13.** Se aísla una nueva condición
+que no se resuelve simplemente añadiendo jets tardíos.
+
+## Censo exacto
+
+Se usa el mismo matching quiral con los vetos locales de PC
+y los mismos cinco jets (74,70 a t⁴, 91 a t⁵, 74,70 a t⁷).
+En t¹² pasan 21 monomios de los grados:
+
+| Grado W | Nº | Filas |
+|---|---:|---|
+| 7 | 4 | 55,57,59,61 |
+| 9 | 2 | 5,99 |
+| 10 | 2 | 57,61 |
+| 13 | 13 | 16,20,24,55,57,59,61,63,66,93,94,100,101 |
+
+Las 15 filas distintas son
+5,16,20,24,55,57,59,61,63,66,93,94,99,100,101.
+Los W7 de las filas55/59 ya se vetaron por la repetición
+de A/B de igual índice en F11. **No se extiende ese
+argumento automáticamente a W13**: ahora hay tres U2
+espectadores y tensor familiar simétrico, además de
+adjuntos, en vez del epsilon familiar de aquel W7.
+
+Por Ward, una raíz lleva sólo 38→20 (producto −1),
+otra 37→20 y 33→24 (−1,−1/2), luego 20,24 son
+nulas. Las otras relaciones de Ward de las filas vivas
+son 18→5 y 104→99 (−1,−1); y 54→66, 38→16,
+51→63 (−1/2,−1,−1/2). Todos los elementos de
+subida son no nulos, por estos pesos negativos.
+Se usa la planitud a órdenes menores al tomar la
+identidad a t¹².
+
+## Seis filas fácilmente reparables
+
+Los primeros elementos de las columnas 74,70 son
+los W4 físicos conocidos de filas57,61 a peso2.
+Se cancelan con partes nuevas a t¹⁰. También hay
+cuatro columnas cúbicas a peso1:
+
+| Columna | Filas a peso1 |
+|---|---|
+| 91 | 100 |
+| 92 | 101 |
+| 97 | 93,101 |
+| 98 | 94 |
+
+Los cuatro W3 necesarios son físicos: (91,100,38),
+(92,101,33), (93,97,38), (94,98,7). El adicional
+(97,101,37) también es físico; con la entrada aislada
+de 92 se elimina su efecto sin suponer cocientes
+genéricos. La asignación toral Q deja un suelo por
+momento θ³ y cada raíz U opera no trivialmente.
+Los Gram izquierdos fijos son, según si la raíz U
+tiene o no momento anti-invariante,
+diag(1,1,1) con productos −1/2 o
+[[1,0,−1],[0,1,−1],[−1,−1,2]].
+El término U es una raíz fija u órbita de dos,
+de fase compatible con la proyección; no se anula
+el correlador de tres puntos.
+
+Así seis filas (57,61,93,94,100,101) se pueden
+reparar sin modificar las otras filas a esta potencia.
+Quedan 5,99 y 16,55,59,63,66, con antecedentes del
+mapa de rango 4 de F9 y una nueva fila66.
+
+## Condición necesaria independiente para todo jet nuevo de orden ≥7
+
+En el fondo actual, la Hessiana completa de materia
+hasta peso cinco (todos los 111 singletes, no sólo
+un conjunto de columnas propuesto) incluye:
+
+| Fila | Columna | peso | VEV |
+|---|---:|---:|---:|
+| 5 | 31 | 1 | 33 |
+| 34 | 31 | 1 | 7 |
+| 99 | 94 | 1 | 33 |
+| 98 | 94 | 1 | 7 |
+
+**No hay ninguna otra entrada permitida en estas
+cuatro filas** hasta peso cinco, ni de los 19 VEV
+originales ni de las tres correcciones t⁴/t⁵
+compatibles con ese rango. Las entradas de fuga
+(31,34,7) y (94,98,7) son físicamente no nulas.
+La primera es totalmente U, con Gram fijo
+[[1,0,−1],[0,1,−1],[−1,−1,2]]: dos raíces de
+la órbita Q y una fija, un único conjunto de
+productos invariantes (dos términos de la órbita).
+La segunda es el mismo Gram con dos θ³ y U fijo,
+cuya acción de suelo es no nula.
+
+Sea δ cualquier vector de nuevos jets con valuación
+mínima siete, permitiendo combinaciones y coeficientes
+arbitrarios. Hasta t¹² contribuye sólo linealmente
+(δ² tiene valuación ≥14). El fondo no tiene ninguna
+fuente candidata en 34 ni 98 a t¹² ni antes.
+Las ecuaciones 34 y 98 obligan, por los cúbicos
+no nulos y la ausencia de otras entradas, que
+δ31 y δ94 sean cero hasta t¹¹. Por tanto **las
+fuentes F5 y F99 del fondo a t¹² no se pueden
+cambiar mediante ningún δ de orden ≥7** que
+mantenga las otras ecuaciones. Ward las relaciona;
+queda una condición física independiente.
+
+Esto no implica que la condición falle. F5 recibe
+el W9 con corrección 91:
+(5,18,42,51,54,76,80,106,91).
+F99 recibe
+(99,42,51,54,76,80,104,106,91).
+Los respectivos coeficientes deben calcularse
+o vetarse por simetría. No aparecen W13 directos
+en 5,99 a esta potencia. Si la fuente física
+no fuera cero, habría que volver a libertades
+de jets anteriores a t⁷. Un cambio anterior
+puede afectar la condición; no se afirma un
+no-go de la dirección, de F13 ni de la geometría.
+
+## Próxima potencia
+
+Sin reparar todavía F13, el fondo de cinco
+correcciones tiene a t¹³ diez monomios W14 de
+filas 9,13,14,45,49,65 que pasan PC. Es sólo
+una criba del fondo sin los jets nuevos, no
+la fuente que quedará después de repararlo.
+
+Reproducir con el mismo pickle toral y src de
+Opus-b: `python agents/dot/scripts/opus_e6_monodromy4_F13.py /tmp/e6-m4.pkl --next`.
+El argumento opcional calcula el censo siguiente.

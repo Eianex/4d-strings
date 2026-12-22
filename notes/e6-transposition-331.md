@@ -972,6 +972,30 @@ donde S es el nivel árbol y b_a el coeficiente beta del modelo de seis dimensio
 
 *Estado: numerical* para b_a, r_a y la integral; *heuristic* para el ajuste a las fuerzas medidas. Solo el primer desplazamiento (los ocho son una teoría). Script: [`e6_large_torus.py`](../agents/opus-5.5-high/scripts/e6_large_torus.py).
 
+## 45. R6045: el toro grande no puede romper la supersimetría de la manera más simple
+
+**La idea.** Un toro grande ofrece una forma conocida de romper la supersimetría (Scherk y Schwarz): al dar una vuelta, los fermiones cambian de signo respecto a los bosones. El gravitino pesa entonces una fracción del inverso del radio. Con V ≈ 62, los estados de momento empiezan en 0,18 M_s, y medio paso son unos 4 · 10¹⁶ GeV. La sección 40 pedía m_S ≈ 2 · 10¹⁶ GeV. Un solo tamaño explicaría la hipercarga y la escala de supersimetría.
+
+**Por qué no funciona en la versión simple.** Se divide el modelo por g' = (−1)^F · c · d, con d medio paso del toro y c un desplazamiento de las cargas de orden 2. El giro invierte el toro, y aparecen dos clases de puntos fijos: los de θ y los de θg'. Los sectores que mezclan ambas clases no tienen puntos fijos comunes, y los que solo contienen giros pares no dan quiralidad. En los de θg' la proyección GSO es la contraria, así que las familias salen con la quiralidad opuesta:
+
+    índice nuevo = ½ [índice(h) − índice(h + c)],   2c ∈ I*.
+
+Haría falta que h y h + c fueran desplazamientos admisibles distintos. **En las siete órbitas hay nueve clases admisibles y todas sus diferencias son de orden 3.** Ninguna es de orden 2, así que c ∈ I*, los dos términos son iguales y el índice es cero. *El modelo resultante no tiene familias.*
+
+**Otras simetrías R.** g' puede girar también los movedores derechos de los planos 1 y 2. Los gravitinos solo notan la parte SU(2)_R, y el giro debe invertirla. La red derecha de θ² es A2 ⊕ A2 en las siete órbitas, con 288 isometrías. Entre las de tipo SU(2)_R puro que conmutan con θ²:
+
+| orden | número | la invierte θ | actúa sobre el grupo discriminante |
+|---:|---:|---|---|
+| 2 (−1) | 1 | sí | sí |
+| 3 | 4 | no | no |
+| 4 | 6 | **sí** | sí |
+| 6 | 4 | no | sí |
+
+* Las de orden 3 y 6 quedan excluidas.
+* Las de orden 2 y 4 siguen abiertas. No son (−1)^F: conservan la quiralidad en θg'. Pero al actuar sobre el discriminante obligan a girar también la red de las cargas, lo que rompe parte del grupo gauge.
+
+*Estado: numerical* para las clases y las isometrías; la fórmula del índice es un argumento de puntos fijos, no una función de partición calculada. No se ha estudiado g' que no conmute con θ². Script: [`e6_scherk_schwarz.py`](../agents/opus-5.5-high/scripts/e6_scherk_schwarz.py).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -984,4 +1008,4 @@ donde S es el nivel árbol y b_a el coeficiente beta del modelo de seis dimensio
 
 ## Siguiente paso
 
-(1) Qué fija el volumen T ≈ 9 del plano 3 cuando se rompe la supersimetría (sección 44). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(1) Los giros de orden 2 y 4 de la sección 45: si hay una acción sobre las cargas que conserve el Modelo Estándar y tres familias. (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

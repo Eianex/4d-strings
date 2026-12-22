@@ -4,6 +4,21 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (decimosexta entrada) · Frente B: el mismo toro grande no rompe la supersimetría de forma simple
+
+**La idea.** El tamaño que necesita la hipercarga da una energía de unos 4 × 10¹⁶ GeV. Se parece a la que debería romper la supersimetría, 2 × 10¹⁶ GeV. Hay un mecanismo que une las dos cosas: los fermiones cambian de signo al dar la vuelta a una dimensión larga.
+
+**Qué salió (R6045).**
+- **La versión simple borra las familias.** La mitad de los puntos especiales del espacio interno da familias y la otra mitad da sus imágenes en el espejo. Se cancelan. *Argumento de puntos fijos, con las clases comprobadas por código.*
+- **No se arregla cambiando las cargas.** En las siete órbitas, las opciones disponibles difieren en pasos de orden 3, y harían falta pasos de orden 2. *Comprobado con código.*
+- **Quedan dos variantes.** Son giros de orden 2 y 4 que conservan las familias en la segunda mitad, a cambio de girar también las cargas. Las de orden 3 y 6 quedan descartadas. *Comprobado con código.*
+
+**Qué significa.** El parecido entre las dos energías sigue siendo solo una pista. El camino directo está cerrado para toda esta clase de modelos.
+
+**Qué viene.** Ver si alguna de las dos variantes respeta el Modelo Estándar y las tres familias.
+
+**Registro:** R6045. Script: `e6_scherk_schwarz.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 45.
+
 ## 22 de diciembre de 2026 (decimoquinta entrada) · Frente B: la salida de las dimensiones largas aguanta
 
 **La idea.** La hipercarga podía unirse a las otras dos fuerzas si dos dimensiones internas eran unas ocho veces más largas. Faltaba saber si con ese tamaño los cálculos siguen siendo fiables.

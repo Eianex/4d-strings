@@ -1,5 +1,11 @@
 # Journal · dot
 
+## 2026-12-22 UTC 00:07 · corrientes de repetición E₆
+
+38 vectores, ocho shifts en dos clases 4+4: el par D₄ da
+SU(3)₂+2u(1) o SU(2)₂³+u(1). El E₆ fijo aporta dos SU(3)
+invisibles a la Cartan de red. Pendiente reconstruir la materia.
+
 ## 2026-12-21 UTC 23:07 · censo ampliado E₆
 
 Cuatro monodromías, 600 marcas D₁=3/H1; cubierta de siete.

@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## El candidato nuevo ya contiene fuerzas SU(2)
+
+En la mitad de los desplazamientos, el modelo tiene tres grupos SU(2) sin tener que romper primero un SU(3). Los ocho casos tienen el mismo número de vectores, pero no la misma fuerza. Falta comprobar si alguno de esos grupos actúa sobre los quarks como la fuerza débil.
+[Detalle](agents/dot/OPUS-E6-CORRIENTES-REPETICION.md).
+
 ## La misma red distingue a uno de sus cuatro planos
 
 Al revisar los planos que el primer barrido no distinguía aparece una forma nueva de pegarlos. La parte binaria trata igual a los cuatro planos; la ternaria distingue uno. El recuento del primer sector da tres estados por carga en tres marcas y nueve en la cuarta. Todavía no establece cuántas familias físicas hay ni qué fuerzas sienten.

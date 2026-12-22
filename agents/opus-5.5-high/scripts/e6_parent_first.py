@@ -683,6 +683,11 @@ def engine(child):
         assert all((b.row(k) * g * (b.row(k) * s.A).T)[0] % 2 == 2 * half[k]
                    for k in range(b.rows))
         orb.lift_z[2] = frac(half)
+        # theta^6 = 1: the lift of theta^2 to the third power against e(6 h.p). Without this the
+        # four pairs without theta are not covariant (found when model P was checked)
+        full = orb.lats[6].basis
+        orb.lift_z[6] = frac([(full.row(k) * g * (full.row(k) * s.A**3).T)[0] % 2 / R(2)
+                              for k in range(28)])
     d = 2 * delta * g * i.T * (i * g * i.T).inv()
     assert whole(d)
     return orb, [int(x) for x in d]

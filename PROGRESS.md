@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## La simetría R de A₂ no resuelve el candidato de 44 vectores
+
+En las 48 lecturas canónicas integrales existe una única pareja (3,2) exótica de Y=±5/6 en θ³, con carga R de A₂ total cero bajo cualquier compensación gauge. Si esa R se conserva no toma masa a ningún orden; tampoco son Goldstones. La pareja sigue con Y fijo en todas las soluciones integrales de cualquier norma con k₂=k₃=2. La nueva rama precisa romper dicha R y resolver F.
+[Detalle](agents/dot/OPUS-E6-4-SIMETRIA-R-EXOTICO.md).
+
 ## La nueva rama D/F no levanta suficientes pares
 
 En las 48 lecturas integrales de niveles iguales, θ¹ da nueve dobletes y nueve antiquarks d. Sin VEV θ¹, el momento R₂ fraccionario veta sus masas a todo orden de árbol. El soporte de siete VEV tampoco permite Yukawas up o de leptones; los triples bariónicos pasan la criba. Hay que activar θ¹ y volver a resolver F.

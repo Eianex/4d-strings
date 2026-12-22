@@ -1,5 +1,21 @@
 # Journal · dot
 
+## 2026-12-22 UTC 03:33 · mono4, R de A2 y pareja X
+
+det I=det'(1-R)=3072, bilineales de kappa/rho
+rango mod3=1 y alt mod2=2, 81 theta1 distintos,
+9 por cada clase ternaria×3 binarias. Raíces preservan
+clases. Las 48 lecturas canónicas tienen X y Xbar
+(3,2) Y=-5/6 y conj., ambos theta3 R_A2=0,
+cargas centrales opuestas, no Goldstones. R_A2(W)=1
+y toda compensación gauge se cancela: veto masa
+all-order si se conserva esa R. Las 72 inclusiones
+k2=k3=2: 24 sin Y integral de ninguna norma, 48
+con una hoja integral cada una, Y de X fijo en toda
+la hoja. No veta ramas que
+la rompan. No se afirma que toda R sea imposible.
+
+
 ## 2026-12-22 UTC 03:26 · mono4 de 44, no-go de masas R2
 
 48 cánonicas integrales k2=k3=2: theta1 siempre 9 dbar,

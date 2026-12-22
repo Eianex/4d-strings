@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## La simetría de Opus también protege un par exótico nuevo
+
+Aunque encender θ¹ podría dar masa a algunos campos, conservar la simetría R de A₂ impide dar masa a una pareja de dobletes coloreados de carga exótica en las 48 lecturas canónicas; aumentar la norma de hipercarga tampoco evita el veto con niveles iguales. Hace falta romper esa simetría sin perder la planitud F.
+[Detalle](agents/dot/OPUS-E6-4-SIMETRIA-R-EXOTICO.md).
+
 ## Una simetría protege demasiados campos ligeros
 
 La nueva dirección D/F conserva un momento fraccionario que impide dar masa a seis parejas extra de dobletes y de antiquarks. También impide los Yukawas up y de leptones. La solución de las ecuaciones D/F no garantiza el espectro observado; la siguiente prueba requiere encender campos de θ¹.

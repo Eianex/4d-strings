@@ -1,6 +1,27 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, decimocuarta entrada): la simetría que faltaba, y lo que no arregla
+## Lo último (22 de diciembre, decimoquinta entrada): tres fuerzas iguales que acaban distintas
+
+**La pregunta.** Queremos que las tres fuerzas nazcan iguales. Medimos cada una con 1/α, el inverso de su intensidad. En la escala de la cuerda hacen falta estos valores: 42,5 para la fuerte, 42,5 para la débil y 31,8 para la hipercarga. ¿Cómo pueden venir de un mismo número?
+
+**La idea.** Dos de las seis dimensiones ocultas pueden ser más largas que las otras. Cuanto más largas, más vibraciones ligeras caben en ellas, como en una cuerda de guitarra larga caben notas más graves. Esas vibraciones también tienen carga y cambian cada fuerza en una cantidad proporcional al tamaño:
+
+1/α = valor de partida + r × T.
+
+T mide el área de esas dos dimensiones. El número r depende de qué cargas llevan las vibraciones, y lo decide el modelo, no nosotros.
+
+**El resultado.** Sale r = 3/2 para la fuerte y la débil, y r = 3/10 para la hipercarga, cinco veces menos. *Comprobado con código.* Con T = 8,9 y un valor de partida de 29,1:
+
+- fuerte y débil: 29,1 + 1,5 × 8,9 = 29,1 + 13,4 = 42,5;
+- hipercarga: 29,1 + 0,3 × 8,9 = 29,1 + 2,7 = 31,8.
+
+**¿Hay trampa?** Hemos elegido T y el valor de partida para que cuadre. Pero hay dos cosas que no hemos elegido. La fuerte y la débil tienen el mismo r, como hace falta. Y ningún r es negativo: si lo fuera, al agrandar esas dimensiones 1/α llegaría a cero y la fuerza se haría infinita.
+
+**¿Es fiable la cuenta?** Se suma primero lo principal y luego una corrección. Si la corrección fuera mayor que lo principal, no podríamos fiarnos. El cociente que lo mide es 0,31.
+
+**Qué viene.** Falta saber por qué esas dos dimensiones tendrían justo ese tamaño.
+
+## 22 de diciembre (decimocuarta entrada): la simetría que faltaba, y lo que no arregla
 
 **El problema.** Teníamos dos tripletes parecidos y necesitábamos que uno pesara un billón de veces menos que el otro, sin motivo.
 

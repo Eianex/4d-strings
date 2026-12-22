@@ -17214,3 +17214,14 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6035", "R6038", "R6042"]
 evidence = ["agents/opus-5.5-high/scripts/e6_adjoint_parity.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6044"
+title = "Transposition orbit 0 with a large plane-3 torus: alpha_a^-1/k_a = S + (T/2) r_a with r = b/(12k) - 1 = 3/2 for colour and weak in all six decompactification limits, and 3/2, 3/10 or 39/10 for the hypercharges with k_Y = 10/3. All r_a are positive, so no gauge coupling diverges at finite volume. The slopes agree with the fitted closed form of R6039. The gap of 10.7 in R6040 needs T = 8.9 (V = 62): tree 29.1 for the three forces, loop 13.4 and 2.7, expansion parameter 0.31. O(1) constants not computed; nothing fixes T"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6039", "R6040"]
+evidence = ["agents/opus-5.5-high/scripts/e6_large_torus.py", "notes/e6-transposition-331.md"]

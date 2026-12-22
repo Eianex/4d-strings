@@ -854,7 +854,7 @@ Con supersimetría rota a 10¹⁵–10¹⁶ GeV, α₁⁻¹ queda por debajo de 
 | −8 | 48 | 0,20 M_s |
 | −12 | 71 | 0,17 M_s |
 
-La forma cerrada en V está ajustada a los números hasta V = 4, no demostrada, y la tabla la extrapola. **Lectura:** la unificación con supersimetría alta es posible en este modelo solo si dos dimensiones internas son entre 5 y 9 veces más largas que las demás, y hoy nada fija ese tamaño. No se ha comprobado que la teoría siga siendo perturbativa ahí. Los valores de los campos encendidos aportan menos de una unidad (*heuristic*).
+La forma cerrada en V está ajustada a los números hasta V = 4 y la tabla la extrapola; la sección 44 confirma su pendiente para V grande por otro camino. **Lectura:** la unificación con supersimetría alta es posible en este modelo solo si dos dimensiones internas son entre 5 y 9 veces más largas que las demás, y hoy nada fija ese tamaño. La sección 44 comprueba que la teoría sigue siendo perturbativa ahí. Los valores de los campos encendidos aportan menos de una unidad (*heuristic*).
 
 *Estado: numerical* para las integrales (error 10⁻⁴), primer desplazamiento, antes de encender campos y de romper la supersimetría. Script: [`e6_thresholds.py`](../agents/opus-5.5-high/scripts/e6_thresholds.py).
 
@@ -946,6 +946,32 @@ El neutrino observado pide 0,05 eV. Triplete natural, unificación por adjuntos 
 
 Script: [`e6_adjoint_parity.py`](../agents/opus-5.5-high/scripts/e6_adjoint_parity.py).
 
+## 44. R6044: con el toro grande la teoría sigue siendo perturbativa
+
+La sección 39 calculaba solo diferencias entre fuerzas. La parte común también crece con V y podía estropear la expansión. Aquí se calcula.
+
+**Método.** Con V → ∞ la teoría pasa a tener seis dimensiones. En la órbita g² solo sobreviven los puntos de la red que caen en el plano isótropo del límite, y cada clase aporta T/τ₂ con T = V/(4√3). Queda una integral modular de peso cero, con la inserción (v·p)²/2 − 1/(8πτ₂). El resultado es
+
+    α_a⁻¹/k_a = S + (T/2) r_a,      r_a = b_a/(12 k_a) − 1,
+
+donde S es el nivel árbol y b_a el coeficiente beta del modelo de seis dimensiones sobre un dos-toro. Es la forma conocida de los umbrales N = 2 (hep-th/9608034). En seis dimensiones, r_a es el cociente entre el término de un lazo y el de árbol, y la cancelación de anomalías lo fija: no hay más lazos en esa función.
+
+| | b_a/2k_a | r_a |
+|---|---:|---:|
+| color y débil, los seis límites | 15 | **3/2** |
+| hipercarga, tres de los seis límites | 15 | 3/2 |
+| hipercarga, los otros tres | 7,8 o 29,4 | **3/10** o 39/10 |
+
+**Controles.** Los b_a salen exactos hasta 10⁻⁶. La integral, calculada aparte, da (π/3)(b_a/2k_a − 6) con error 3 · 10⁻¹⁰. Las pendientes en V, −1,088 y 2,177, son las de la forma cerrada de la sección 39, obtenida con otro cálculo.
+
+**Qué significa.**
+* **Todos los r_a son positivos.** Un r_a negativo haría infinita esa fuerza a un volumen finito. Aquí no hay tal pared: el volumen puede crecer sin que ninguna de las tres se vuelva fuerte por este efecto.
+* **Los números de la sección 40.** Pasar de 42,5 a 31,8 pide T = 8,9 (V ≈ 62). El lazo aporta 13,4 a color y débil y 2,7 a la hipercarga, sobre un árbol de 29,1 común. El parámetro de la expansión es (T/2)/S = **0,31**. No es pequeño, pero es menor que uno, y por encima de un lazo solo quedan correcciones que no crecen con V.
+* **Las tres fuerzas nacen iguales** (29,1 a nivel árbol). La diferencia medida sale de que la hipercarga recibe cinco veces menos corrección que las otras dos: 3/10 frente a 3/2.
+* **Lo que sigue abierto.** Nada fija T ≈ 9 ni elige el límite y la hipercarga con r = 3/10. Las constantes que no crecen con V, de orden uno, no están calculadas. El valor de árbol 29,1 en vez de 42,5 sube la escala de la cuerda un 20 %.
+
+*Estado: numerical* para b_a, r_a y la integral; *heuristic* para el ajuste a las fuerzas medidas. Solo el primer desplazamiento (los ocho son una teoría). Script: [`e6_large_torus.py`](../agents/opus-5.5-high/scripts/e6_large_torus.py).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -958,4 +984,4 @@ Script: [`e6_adjoint_parity.py`](../agents/opus-5.5-high/scripts/e6_adjoint_pari
 
 ## Siguiente paso
 
-(1) Si la teoría sigue siendo perturbativa con V ~ 60 en el plano 3 (sección 39), que es la salida que queda para la hipercarga. (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(1) Qué fija el volumen T ≈ 9 del plano 3 cuando se rompe la supersimetría (sección 44). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

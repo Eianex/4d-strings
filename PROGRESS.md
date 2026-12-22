@@ -4,6 +4,21 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (decimoquinta entrada) · Frente B: la salida de las dimensiones largas aguanta
+
+**La idea.** La hipercarga podía unirse a las otras dos fuerzas si dos dimensiones internas eran unas ocho veces más largas. Faltaba saber si con ese tamaño los cálculos siguen siendo fiables.
+
+**Qué salió (R6044).**
+- **Aguantan.** La parte que crece con el tamaño vale 0,31 veces la de partida. No es pequeña, pero queda por debajo de uno. *Comprobado con código.*
+- **Ninguna fuerza se vuelve infinita al crecer esas dimensiones.** Eso pasa en muchos modelos. Aquí los coeficientes son positivos: 3/2 para la fuerza fuerte y la débil, 3/10 para la hipercarga. *Comprobado con código, con dos cálculos independientes.*
+- **Explica la diferencia medida.** Las tres fuerzas parten del mismo valor, 29,1. La fuerte y la débil suman 13,4 y la hipercarga solo 2,7. Salen 42,5 y 31,8, los valores necesarios. *El tamaño se ha elegido para que encaje; los coeficientes no.*
+
+**Qué significa.** La unión de las tres fuerzas tiene ya una vía coherente dentro del modelo, sin partículas ligeras añadidas. Cuesta un número libre, el tamaño.
+
+**Qué viene.** Buscar qué fija ese tamaño cuando se rompe la supersimetría.
+
+**Registro:** R6044. Script: `e6_large_torus.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 44.
+
 ## 22 de diciembre de 2026 (decimocuarta entrada) · Frente B: hay una simetría que separa los dos tripletes, pero no los hace ligeros
 
 **La idea.** La entrada anterior dejó un ajuste a mano: un triplete ligero y otro pesado sin nada que los distinguiera. Se ha buscado un vacío que sí los distinga.

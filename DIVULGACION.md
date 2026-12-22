@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Un segundo giro sí reproduce las cargas de las tres familias
+
+En la segunda geometría hay 144 asignaciones de hipercarga de nivel mínimo. Todas recuperan el índice de las tres familias y evitan partículas sin color de carga fraccionaria. El obstáculo de Higgs aparece de nuevo: seis posibles valores esperados tienen el mismo signo de carga. El adjunto neutral sigue permitido. Falta saber si es la misma teoría que R5031 con otra descripción.
+[Detalle](agents/dot/OPUS-E6-2-MONODROMIA-HIPERCARGA.md).
+
 ## Tres variantes del giro han pasado la criba completa
 
 En la misma monodromía, tres formas de marcar el plano físico dan 135.000 elecciones de fuerzas. Ninguna reproduce todas las cargas quirales del Modelo Estándar en estos ocho desplazamientos por representante. Otras monodromías siguen abiertas.

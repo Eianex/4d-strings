@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-22 UTC 03:07 · segunda monodromía E6
+
+Pins main 872cd625 dev 08cfba8c High e026bf84 (R6023),
+Astra 80815433, Opus-b 3080cb02, math/main 37276c12.
+High toma última marca mono4 (50 vectores); dot segunda mono2
+(32 vectores) y después mono4 de 44 vectores. 48 distribuciones
+proyectadas coinciden; SU(3)_2³+8 U1, 264 Weyl. 576 etiquetas,
+48 pasan índice, 48 admiten Y, mínimo 10/3, 144 mínimos.
+T8 de singletes SM neutros: 6 mismo signo y 80 cero. No veta
+adjunto neutral. No se presume equivalencia al original R5031.
+Ver OPUS-E6-2-MONODROMIA-HIPERCARGA.md.
+
+
 ## 2026-12-22 UTC 02:07 · tercera marca de monodromía 3
 
 Una recta: Cartan14, 50 vectores, 113.344 inclusiones,

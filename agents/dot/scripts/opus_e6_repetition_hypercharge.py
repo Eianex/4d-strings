@@ -21,7 +21,7 @@ W5 = (0, 0, 4)
 TARGET = {Q: sp.S.Half, D: -1, E: 6, L: -3}
 
 
-def multiplets(job, groups, color, weak, expected_gross=312):
+def multiplets(job, groups, color, weak, expected_gross=312, return_basis=False):
     _, spec, gram, _ = job
     g = sp.Matrix(gram.tolist())
     constraints = []
@@ -71,7 +71,7 @@ def multiplets(job, groups, color, weak, expected_gross=312):
         )
         == gross
     )
-    return null.cols, result
+    return (null, null.T * g * null, result) if return_basis else (null.cols, result)
 
 
 def signed_index(out):

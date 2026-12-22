@@ -29,7 +29,7 @@ def frac(x):
     return F(int(x.p), int(x.q)) if hasattr(x, "q") else F(x)
 
 
-def affine_forms(index, width):
+def affine_forms(index, width, return_map=False):
     """First moments and the three uncancelled Q charges."""
     mom = {
         k: sp.Matrix([sum(z[i] * n for z, n in rs.items()) for i in range(width)])
@@ -66,7 +66,7 @@ def affine_forms(index, width):
         assert sum(r.values()) == 0
         if r:
             result[k] = r
-    return result
+    return (result, v0, d) if return_map else result
 
 
 def substitute(form, eq, j):

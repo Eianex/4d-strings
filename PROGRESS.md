@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Monodromía 2 de E₆: 144 hipercargas canónicas
+
+Las 48 inclusiones de color y débil que pasan el índice no abeliano admiten Y exacta, con mínimo kY=10/3 (k₂=k₃=2) y tres puntos por inclusión. Sin carga fraccionaria de color singlete; se repite la restricción D sobre los seis singletes cargados del SU(3) débil, no sobre su adjunto. La equivalencia con R5031 sigue por comprobar.
+[Detalle](agents/dot/OPUS-E6-2-MONODROMIA-HIPERCARGA.md).
+
 ## Monodromía 3 de transposición E₆: tres representantes sin hipercarga SM
 
 La lectura de una recta de rango 14 añade 113.344 inclusiones; 1.200 pasan primeros momentos, ninguna el índice completo. Sumados los tres representantes, 135.000 etiquetas, cero índices SM con Y real. Restan las otras monodromías.

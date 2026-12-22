@@ -7306,3 +7306,14 @@ ecuaciones. Ward reduce a una condición sobre W9 con
 91, ni veto ni no-veto físico probados. Otras filas
 16/55/59/63/66, Ward una relación; no F13 plana.
 F14 fondo sin reparación 10 W14, seis filas.
+
+## 2026-12-22 UTC 04:59 · veto W9 de F13 #819
+
+5/18 misma especie U1 (3,anti3) del primer SU3/familia,
+99/104 misma especie θ3, ambos pares con igual índice
+familiar (0,1); el tercer 91 fundamental. Las otras
+seis piernas de ambos W9 son singletes del primer grupo.
+Epsilon antisimétrico × campos conmutantes del par
+idéntico: ambos W9 exactamente cero. Nueva condición
+tardía satisfecha sin modificar jets anteriores.
+Quedan cinco filas16/55/59/63/66 ligadas por Ward.

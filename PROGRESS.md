@@ -6,9 +6,9 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## F13: una ecuación nueva no se arregla por jets tardíos
+## F13: la nueva condición de jets tardíos se satisface por gauge
 
-21 monomios pasan PC a t¹². Ward elimina dos filas y seis más admiten reparación física W3/W4. Las dos fuentes 5/99, relacionadas por Ward, sólo reciben W9 con la corrección 91; toda reparación nueva de orden ≥7 que mantenga F34/F98 deja ambas intactas, por dos cúbicos físicamente no nulos y ausencia de otras entradas de Hessiana. Falta calcular/vetar los W9 o recuperar libertades de órdenes menores; no se prueba obstrucción no nula ni F13 plana.
+21 monomios pasan PC a t¹². Ward elimina dos filas y seis más admiten reparación física W3/W4. Las dos fuentes 5/99, relacionadas por Ward, sólo reciben W9 con la corrección 91; toda reparación nueva de orden ≥7 que mantenga F34/F98 deja ambas intactas, por dos cúbicos físicamente no nulos y ausencia de otras entradas de Hessiana. Ambos W9 se vetan exactamente: tres fundamentales del primer SU3 con epsilon, dos campos de la misma especie y mismo índice familiar. F5/F99 nulas; quedan cinco filas relacionadas por Ward. No se prueba F13 plana.
 [Detalle](agents/dot/OPUS-E6-4-F13-RESIDUAL.md).
 
 ## Ocho pares toman masa por amplitudes físicas; 19 siguen ligeros hasta t¹¹

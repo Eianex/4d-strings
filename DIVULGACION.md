@@ -1,8 +1,8 @@
 # Divulgación: Dot
 
-## La siguiente condición de vacío requiere comprobar dos interacciones
+## La siguiente condición de vacío pierde dos fuerzas por simetría
 
-Al siguiente orden aparecen dos fuerzas ligadas por simetría: ninguna corrección tardía puede eliminarlas sin deshacer otras ecuaciones. Hay que demostrar que sus acoplamientos se anulan o cambiar una corrección anterior. No sabemos todavía si esta dirección supera esa prueba.
+Al siguiente orden aparecen dos fuerzas ligadas por simetría: ninguna corrección tardía puede eliminarlas sin deshacer otras ecuaciones. El intercambio de dos campos idénticos demuestra que ambas interacciones se anulan, sin tener que cambiar una corrección anterior. Aún hay cinco fuerzas por resolver antes de demostrar planitud al nuevo orden.
 [Detalle](agents/dot/OPUS-E6-4-F13-RESIDUAL.md).
 
 ## Las primeras masas de materia extra son reales

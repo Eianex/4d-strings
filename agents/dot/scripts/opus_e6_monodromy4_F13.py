@@ -11,7 +11,7 @@ from itertools import product
 import sympy as sp
 
 from opus_e6_monodromy4_F9 import Screen, VEVS, all_right, sm_fields
-from opus_e6_monodromy4_F11 import mitm
+from opus_e6_monodromy4_F11 import mitm, gauge_species
 from opus_e6_monodromy4_quartic_physical import M
 from opus_e6_monodromy4_W7 import cut_table
 
@@ -68,6 +68,28 @@ def prove_cubics(j, fields, Q, K):
         print("physical W3",mon,flush=True)
 
 
+def W9_gauge_veto(j,fields,jets):
+    """Three fundamentals in factor0, two identical species/index family."""
+    rep=gauge_species(j,fields)
+    mons={i:mon for i,mon,why in jets[9,1,True]}
+    assert set(mons)=={5,99}
+    for i,ids in ((5,(5,18,91)),(99,(99,104,91))):
+        aa,bb=map(rep,ids[:2])
+        # Exact same chiral species and same spectator/family weight.
+        # Only the first SU3 index differs.
+        assert aa[0]==bb[0]
+        assert aa[1][2:]==bb[1][2:]
+        assert aa[1][:2]!=bb[1][:2]
+        assert aa[0][3]==(1,0,0,0,0,0,0,0,0,1)
+        # Unique epsilon of three fundamentals in factor0, all other
+        # legs singlets there. The coefficient projected to equal
+        # remaining indices of the identical pair is antisymmetric,
+        # so the polynomial of commuting chiral superfields is zero.
+        assert all(rep(k)[0][3][:2]==((1,0) if k in ids else (0,0))
+                   for k in mons[i])
+        print("W9 repeated-species gauge veto",i,mons[i],flush=True)
+
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("input",help="trusted toral output")
@@ -79,6 +101,7 @@ def main():
     assert {k:len(v) for k,v in jets.items() if k[2]}=={
         (13,0,True):13,(10,1,True):2,(9,1,True):2,(7,1,True):4}
     assert {i for k,v in jets.items() if k[2] for i,*_ in v}==SOURCES
+    W9_gauge_veto(j,fields,jets)
     h=weighted_hessian(sc)
     # Complete rows, not just leading entries of individual columns.
     # Since both collateral cubic coefficients are physically nonzero,

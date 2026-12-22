@@ -6,9 +6,9 @@ orbit5 de High R6025 a6f82b84 (pin refrescado al cierre),
 distinto soporte de SM exacto. Los demás pins principales
 siguen main 872cd625, dev 08cfba8c, Astra 80815433,
 Opus-b 3080cb02. La notación F13 indica el coeficiente t¹².
-**No se ha demostrado ni F13 plana ni una obstrucción
-física no nula a F13.** Se aísla una nueva condición
-que no se resuelve simplemente añadiendo jets tardíos.
+**No se ha demostrado F13 plana.** Se aísla una nueva condición
+que no se resuelve simplemente añadiendo jets tardíos, y
+se demuestra que se cumple por simetría gauge (adenda).
 
 ## Censo exacto
 
@@ -70,8 +70,10 @@ el correlador de tres puntos.
 
 Así seis filas (57,61,93,94,100,101) se pueden
 reparar sin modificar las otras filas a esta potencia.
-Quedan 5,99 y 16,55,59,63,66, con antecedentes del
-mapa de rango 4 de F9 y una nueva fila66.
+Antes del veto W9 siguiente quedaban 5,99 y
+16,55,59,63,66. Después del veto sólo las últimas
+cinco filas, con antecedentes del mapa de rango 4
+de F9 y una nueva fila66.
 
 ## Condición necesaria independiente para todo jet nuevo de orden ≥7
 
@@ -116,13 +118,42 @@ el W9 con corrección 91:
 (5,18,42,51,54,76,80,106,91).
 F99 recibe
 (99,42,51,54,76,80,104,106,91).
-Los respectivos coeficientes deben calcularse
-o vetarse por simetría. No aparecen W13 directos
-en 5,99 a esta potencia. Si la fuente física
-no fuera cero, habría que volver a libertades
-de jets anteriores a t⁷. Un cambio anterior
-puede afectar la condición; no se afirma un
-no-go de la dirección, de F13 ni de la geometría.
+No aparecen W13 directos en 5,99 a esta potencia.
+Si la fuente física no fuera cero, habría que volver
+a libertades de jets anteriores a t⁷. Sin embargo,
+aquí se puede probar su cero exacto.
+
+## Adenda: ambos W9 se vetan por Bose y el primer SU3
+
+La descomposición completa por los cinco SU3 y los
+cuatro Cartans centrales muestra que 5 y18 son
+la **misma** especie U1 de (3,anti3) del primer
+SU3 y el familiar, con idéntico índice familiar
+(0,1) y diferentes índices del primero.
+91 es otro (3,anti3), θ³; las otras seis piernas
+de W9 de fila5 son singletes del primer SU3.
+Sólo hay un tensor invariante en tres fundamentales
+de ese primer grupo: epsilon. Es antisimétrico
+en las dos piernas U1 de igual índice familiar.
+Como los dos campos son componentes de una única
+especie conmutante, la proyección simétrica del
+coeficiente es cero. No depende de cuál tensor
+familiar ni de los adjuntos del otro grupo.
+
+Análogamente, 99 y104 son la **misma** especie θ³
+de (3,anti3), de igual índice familiar (0,1),
+diferentes índices del primer SU3, y 91 es
+la tercera fundamental. Las seis piernas restantes
+son singletes del primer grupo. El mismo epsilon
+veta exactamente el W9 de fila99. Esto no es un
+cero de una opción PC particular, sino un veto
+del polinomio holomorfo gauge invariante.
+
+Por tanto F5=F99=0 a t¹² sin correcciones nuevas.
+La condición necesaria de la sección anterior se
+cumple. Quedan 16,55,59,63,66 con una identidad
+Ward, y las libertades de reparación pendientes.
+No se afirma F13 plana ni un no-go de la geometría.
 
 ## Próxima potencia
 

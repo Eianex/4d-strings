@@ -187,6 +187,7 @@ def gauge_species(j, fields):
     # Group1 epsilon and symmetric family T imply an antisymmetric
     # polynomial in identical E's, identically zero.
     print("repeated-species gauge veto W7 rows55/59 and W11 row65",flush=True)
+    return rep
 
 
 def mitm(screen, weight):

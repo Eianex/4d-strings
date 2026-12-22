@@ -6,6 +6,10 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Un solo candidato N0 entre las 1296 lecturas; tadpole de género uno no nulo
+
+24 glues Golay firmados son isométricos integralmente con g olvidando shift. 96 automorfismos firmados exactos del representante, transitan los seis shifts centrales; con Weyl oculto los 1296 mínimos kY17/3 son **una sola órbita**, no 1296 teorías. Hom_g(R,L)=0 (g_L ±1, g_R sólo ζ3,ζ6), sin boost/Cartan Wilson continuo. Vacío a un lazo: semilla y S/T exactos en 4 cuerpos finitos, NTT/CRT da coeficientes nivelados hasta e2, IR 168, cola desde τ2=3 9,33321046, error alta cola <1,7e−5. Integral modular de traza +21,76652 (Gauss controlado, no error total certificado), tadpole de dilatón no nulo. Variante espectadora −W: 88128 admisibles conservando tres SU3 diagonales y 68040 conservando sólo dos A2 fijos, todos taquiónicos. [Detalle](agents/dot/OPUS-E6-SIGNED-NONSUSY-SM.md#5-equivalencia-exacta-de-las-lecturas-y-rigidez-de-narain).
+
 ## N=0: tres familias SM, cocharacter integral y estabilizador exactamente SM
 
 Vecina firmada Golay con raíces, espectador A2+(-A2), lift no SUSY: 559872 shifts preservan tres SU3₂, 121176 nivelados, 37591 sin taquiones (capa exacta), 135 órbitas Weyl. 54 órbitas dan índice no abeliano 3 familias, 10968 lecturas. En democracia k3=k2=1,2 (408), censo cocharacter perturbativo y kY≤12: 24 lecturas k1 con mínimo kY17/3,54 mínimos cada una (1296), cargas eléctricas también masivas integrales. Testigo N0:324 Weyl, índice SM completo, T=C=0 Cartan, cero taquiones, gauge SU3_1^4×SU3_2^3×SU2_4. Resuelto espectador SU2_4 por energía conforme; matriz explícita de acción sobre 10 VEVs complejos neutros pares (378×59), rango47 mod primo, estabilizador continuo exactamente SM. **No vacío**: padre g² N1, 486 quirales, los seis escalares débiles del a4 comparten T8=−2 o+2 en todos1296; D del padre veta rotura débil plana (CPT no independiente). Potencial noSUSY, estabilidad/masas/unificación pendientes. [Detalle](agents/dot/OPUS-E6-SIGNED-NONSUSY-SM.md).

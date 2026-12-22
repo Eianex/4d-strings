@@ -212,3 +212,200 @@ todos con lift estándar/niveles exactos. Completado
 también el motor modular en los 24 vecinos firmados
 originales, Z3 y Z6, todos con cero taquiones en esas
 lecturas SUSY y el número total de gravitinos correcto.
+
+## 5. Equivalencia exacta de las lecturas y rigidez de Narain
+
+Las 24 completaciones Golay firmadas marcadas se reducen,
+olvidando el shift, a **una misma red lorentziana con su acción
+g**. Para comprobarlo, elegir raíces simples de los cuatro
+A2 fijos, y en cada par usar raíces del primero y su imagen
+por g en el segundo; esto hace que los tres pares sean
+intercambios puros. En las dos A2 derechas se alinea el
+giro de orden3/6 por isometrías de raíces. Se enumera
+permutación de los cuatro fijos, permutación e intercambio
+de los tres pares y los signos independientes que conmutan
+con g, con dos signos derechos adicionales. Los 24
+glues firmados tienen una matriz integral unimodular de
+cambio de base que entrelaza la acción real completa.
+No es identificación de todos los shifts ni de todos los
+lifts fermiónicos; explica por qué las diferencias
+de espectro pueden residir en la fase marcada.
+
+En el representante rootful estudiado, exactamente 96
+automorfismos monomiales firmados de esta familia preservan
+el código y la acción. Se verifica la matriz integral
+en Γ, Gram, y conmutación con g de los 96, no sólo el
+código por F3. La órbita de un shift central de los seis
+admisibles con cocharacter SM contiene los seis (16 mapas
+de cada shift a la referencia), con diferencia en I*;
+los signos derechos son rotaciones de ambas direcciones
+de cada A2, no cambio de quiralidad espacial. La
+equivalencia afín elimina esa diferencia; las elecciones
+de lift estándar de la misma acción difieren por
+carácter conjugante trivial sobre la fija.
+
+Transportar Y, color orientado y SU2 regular a la clase
+de shift de referencia y tomar la cámara Weyl dominante
+de cada factor oculto. Los **1296 mínimos kY=17/3 de
+la sección 2 son una única órbita** bajo estas
+equivalencias. Descriptor canónico (posición de
+color 0, orientación +, débil 1; pairings de Y en los
+cuatro factores fijos y tres diagonales):
+(0,0),(0,−1/2),(0,1),(0,1),(0,2),(0,0),(0,0).
+El número 1296 no multiplica vacíos inequivalentes.
+Hay soluciones de norma mayor (por ejemplo en un
+embedding 54 de nivel17/3 y108 de29/3 hasta nivel12),
+sin resolver la obstrucción D débil.
+
+Para la muestra no-SUSY, espectro real de g_L:
+(x−1)^14(x+1)^8; de g_R: (x²−x+1)^2(x²+x+1).
+No comparten autovalores. Por tanto
+Hom_g(R,L)=0: no hay deformación infinitesimal de
+Narain preservando el giro en esta presentación,
+ni Wilson/boost continuo de Cartan. Concuerda con
+la ausencia de escalares sin masa en el sector no
+torcido. No se excluyen deformaciones de campos
+torcidos ni transiciones discretas.
+
+## 6. Integral modular de género uno no nula
+
+Calculamos la traza de vacío completa no supersimétrica
+para la muestra de tres familias (y, por equivalencia,
+las otras 1295 lecturas mínimas). Convención
+I = ∫_F dτ1 dτ2 τ2^−3 Re(Z_int |η|^−4).
+Se restauran los dos bosones transversales y el
+factor de momento no compacto τ2^−1, aparte del
+área modular τ2^−2. I es adimensional; no se asigna
+signo a la energía física sin fijar el prefactor
+de convención.
+
+Los pares (a,b) con gcd(a,b,6)>1 pertenecen a órbitas
+con suma de espines supersimétrica nula. Quedan los 24
+pares primitivos, todos con la misma red fija positiva
+de rango14 partida en A2^4⊕A2(2)^3, 27 cosets de glue.
+Se factoriza el theta con desplazamientos e inserciones
+en los siete bloques. Cierre numérico de Z/τ2 bajo
+S,T a τ=0.2+1.1i, error <1e−8; la parte no nivelada
+NO se elimina del integrando de la banda curva.
+
+**Coeficientes físicos exactos** en la franja, hasta
+e=L0−1=R0−1/2≤2 (en la traza completa, e=0 sin masa).
+Prefactor de semilla 16√3 antes de la semisuma GSO,
+fases calculadas directamente. Se verifican todas las
+transformaciones exactas S/T de la órbita primitiva
+en cuatro cuerpos finitos que contienen ζ72; se
+comprueba cada clasificación de fase/coefficient
+del motor numérico con la semilla analítica. NTT
+para convoluciones de theta, expansión formal de
+eta y θ/inversas, reconstrucción CRT módulo
+59964126531808604829524026195969. Los coeficientes
+enteros nivelados no nulos:
+
+| e | bosones menos fermiones |
+|---:|---:|
+|0|168|
+|1/3|−4860|
+|1/2|−15600|
+|5/6|159408|
+|1|653040|
+|4/3|−5229360|
+|3/2|−12413664|
+|11/6|83125440|
+|2|196680192|
+
+Todos los otros niveles ≤2 (incluidos taquiónicos)
+son cero. El primer término es 812−648+4=168,
+incluyendo los cuatro estados universales gravitón,
+dilatón y 2-forma. No es una estimación a partir sólo
+del índice sin masa.
+
+Control del CRT y cola: a τ2=1 la suma absoluta de
+coeficientes ponderados por q es menor que
+B = 14·96·192·27·4·100·16^7·2^4/6
+=1.9949538974·10^18. Factores: cada coeficiente del
+theta <14 y a lo sumo 192 clases, 27 glue y 96 trazas
+espinoriales; suma gaussiana de los siete bloques <4
+(min eigenvalor≥1, Poisson mayorante de 1.09^14);
+eta absoluta <100 (15 potencias inversas);
+cada θ inversa <16 por Jacobi con exponente positivo
+mínimo≥1/6 y factor líder módulo≥1;
+cada θ fermiónica <2. El módulo CRT supera
+2B exp(8π), por lo que la reconstrucción es única
+para e≤2. Para τ2≥3, la cola de niveles e>2 queda
+acotada por B exp(−16π)/18 <1.7e−5.
+Los niveles calculados se integran exactamente en la
+variable τ2 en términos de E3, dando cola
+9.333210461586392 (masa cero sola da 9.3333333333).
+
+Cuadratura separada de banda curva y franja 1≤τ2≤3,
+integración de τ1 periódica en franja y Gauss en curva:
+
+| orden x,y | curva | franja | suma con cola |
+|---|---:|---:|---:|
+|8,6|−48.67659526|61.11133603|21.76795123|
+|12,10|−48.67802641|61.11133605|21.76652010|
+|18,14|−48.67802687|61.11133602|21.76651961|
+|20,16|−48.67802687|61.11133601|21.76651960|
+
+**I ≈ +21.76652** en esta convención de traza;
+cola alta acotada, estabilidad numérica de la
+cuadratura (no se afirma una cota certificada
+de todo el error de Gauss). Es claramente no
+nula; sin contribuciones adicionales no hay
+cancelación del tadpole de dilatón de género uno
+ni solución Minkowski estacionaria a dilatón
+finito en ese punto. En 4D el término de género
+uno pasa a marco Einstein multiplicado por e^{4φ};
+la dependencia no es estacionaria por sí sola.
+No hemos calculado el potencial a VEV no cero ni
+la masa radiativa de los escalares débiles; la
+rotura cinemática de la sección 3 no se convierte
+en vacío. Esta es una restricción nueva independiente
+de la obstrucción D heredada en la sección 4.
+
+## 7. Control de la variante espectadora −W
+
+En el mismo núcleo rootful, con el mismo v no-SUSY,
+cambiar la izquierda del espectador a −W. La
+condición de nivel pasa a (6h)²≡4 mod12. La única
+energía taquiónica derecha −1/6 requiere normas²
+de 6p iguales a28,16,4, con 0,1,2 excitaciones
+del único oscilador de frecuencia1/6. D1=1.
+Censo exacto por los tres objetivos (84,48,12
+en unidades 1/3):
+- Preservando los tres SU3 diagonales: 559872 clases,
+  88128 niveladas, **todas** taquiónicas (13634352
+  vectores de capa local,368496 reales).
+- Preservando únicamente **dos A2 fijos** (color y
+  débil de nivel1), sin restringir los tres diagonales:
+  índice de subred1296,314928 clases,68040 niveladas,
+  **todas** taquiónicas (14334120 locales,549756 reales).
+  Las 96 isometrías anteriores proyectan sobre S4
+  en los cuatro A2 fijos, transitivas en los seis
+  pares; la segunda prueba cubre cualquiera de
+  esos pares. No es una exclusión de todos los giros.
+
+Reproducción: `DOT_SIGNED_GOLAY=signed_equiv` verifica
+las 24 equivalencias de red/g; `color_scan` añade
+las equivalencias de lecturas; `color_vac` ejecuta
+el testigo, exactitud de la integral y censos
+de la variante −W.
+
+Para el espectador original −I, relajar igualmente la
+conservación de los tres diagonales, fijando **solamente
+dos A2 de nivel1** (color, factor débil): el cociente
+314928 tiene65610 clases de nivel, 1357 sin taquiones
+(capa taquiónica exacta, 6787572 vectores locales y
+251358 reales). Se reducen por reflexiones a19 órbitas
+(tamaños1×7,9×6,162×4,324×2). Para el color y débil
+elegidos, descomponer los 19 espectros completos da
+13 índices vector-like, cuatro de una sola familia,
+y sólo dos de tres familias (orientaciones conjugadas).
+Las últimas son las clases centrales ya encontradas:
+54 hipercharges mínimo17/3 por caso, misma órbita de
+equivalencia. Así no se gana una nueva CFT de tres
+familias con niveles1 separados relajando esa
+restricción sobre los tres diagonales en esta familia.
+Las otras inclusiones no democráticas, giros reales
+diferentes, nuevos Wilson no cíclicos, vecindades,
+y mecanismos dinámicos siguen abiertos.

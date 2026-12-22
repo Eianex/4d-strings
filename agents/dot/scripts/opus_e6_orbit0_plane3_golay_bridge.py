@@ -228,6 +228,11 @@ def bridge(G,rest,h,J,c,z,Fs,pure):
             types["E6^4"]+=1
         else:
             assert wgt=={0:1,6:264,9:440,12:24}
+            if os.environ.get("DOT_SIGNED_GOLAY")=="signed_equiv":
+                from opus_e6_signed_nonsusy_equiv import signed_neighbour
+                signed_neighbour(G,A,rest,D,unpos,code_basis,row_basis)
+                types["Golay/Leech"]+=1
+                continue
             if os.environ.get("DOT_SIGNED_GOLAY")=="physical6a_all":
                 from opus_e6_orbit0_physical6a import frame_lifts,product_model
                 ct=Counter()
@@ -249,9 +254,16 @@ def bridge(G,rest,h,J,c,z,Fs,pure):
                 from opus_e6_orbit0_signed_golay import signed,modular
                 data=signed(G,A,rest,2*h,D,unpos,code_basis,row_basis)
                 print("  signed",data[0],"shell",data[-1],flush=True)
-                if os.environ.get("DOT_SIGNED_GOLAY") in ("color_nonsusy","color_scan") and data[0]=="chiral":
+                if os.environ.get("DOT_SIGNED_GOLAY") in ("color_nonsusy","color_scan","color_vac") and data[0]=="chiral":
                     from opus_e6_signed_nonsusy_color import witness as color_witness
                     frame0,orb0,spec0,groups0,C0,W0,y0=color_witness(data)
+                    if os.environ.get("DOT_SIGNED_GOLAY")=="color_vac":
+                        from opus_e6_signed_nonsusy_vacuum import run as vacuum
+                        vacuum(frame0,orb0)
+                        from opus_e6_signed_nonsusy_color import alternative
+                        alternative(frame0,True);alternative(frame0,False)
+                        from opus_e6_signed_nonsusy_scan import fixed_two
+                        fixed_two(frame0)
                     if os.environ.get("DOT_SIGNED_GOLAY")=="color_scan":
                         from opus_e6_signed_nonsusy_color import tach_census,orbits
                         from opus_e6_signed_nonsusy_scan import run,hyper

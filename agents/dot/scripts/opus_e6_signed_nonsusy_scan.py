@@ -159,4 +159,42 @@ def hyper(data,results):
             ct[kC,tag]+=1
             if ys:sol.append((idx,C,W,kC,ky,ys))
     print("democratic subgroup outcomes",ct,"cocharacter solutions",len(sol),flush=True)
+    from opus_e6_signed_nonsusy_equiv import verify as equivalence
+    equivalence(data,results,sol)
     return ct,sol
+
+def fixed_two(data):
+    """Complete relaxed level-one colour+weak pair shift screen."""
+    from opus_e6_signed_nonsusy_color import alternative,orbits
+    gl,gr,g,S,fg,F,f,conv,gg=data
+    K,H,free,ad,tach=alternative(data,False,0)
+    reps,prof=orbits(data,(K,H,free,ad,tach),True)
+    GL,GR,A,phL,phR,vv=torus(data)
+    o=fa.Orbifold(6,GL,GR,A,[Fr(0)]*28,phL,phR,vv)
+    SI=S.row_join(sp.zeros(14,4))*(GL-GR)*o.I.basis.T*sp.Matrix(o.I.G.tolist()).inv()
+    groups=[(2,1,SI[6:8,:]),(2,1,SI[4:6,:])]
+    ct=collections.Counter();out=[]
+    for idx,(t,n) in enumerate(reps):
+        h=(sp.Matrix([list(map(int,t))])*K*F/6).row_join(sp.zeros(1,4))
+        o.h=list(map(Fr,h));o._z={}
+        verify_level(o);spec=fa.spectrum(o)
+        M=sp.Matrix.vstack(groups[0][2],groups[1][2][:1,:])
+        WW=collections.Counter()
+        for q,nn in fa.weyl_fermions(spec).items():WW[tuple(map(int,M*sp.Matrix(q)))]+=nn
+        rep=decomp(WW)
+        xx={p:rep[p]-rep[p[1],p[0],p[2]] for p in set(rep)|{(b,a,c) for a,b,c in rep}
+            if p[0]>p[1] and rep[p]!=rep[p[1],p[0],p[2]]}
+        want={(1,0,1):3,(1,0,0):-6}
+        ct[abs(xx.get((1,0,1),0))]+=1
+        if xx==want:C={0:-1}
+        elif xx=={p:-n for p,n in want.items()}:C={0:1}
+        else:continue
+        W={1:1};gross=sum(n for st in spec.values() for (q,r,p),n in st.items() if r[0]==-Fr(1,2))
+        N,L,O=multiplets((idx,spec,o.I.G,o.I.basis),groups,C,W,gross,True);I=signed_index(O)
+        cs,v0,D=affine_forms(I,N.cols,return_map=True)
+        tag,ky,ys=cochar(C,W,groups,N,L,I,v0,D,1,h,o)
+        assert tag=="SM integral" and ky==sp.Rational(17,3) and len(ys)==54
+        out.append((idx,t,ky,ys))
+    assert ct=={0:13,1:4,3:2} and len(out)==2
+    print("relaxed level-one colour/weak pair",ct,"two already known central shift representatives",flush=True)
+    return out

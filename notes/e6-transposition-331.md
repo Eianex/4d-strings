@@ -868,6 +868,12 @@ El tau (sección 36) pedía 10¹⁵–10¹⁶ GeV y el protón un mínimo más b
 
 **α₁ no encaja sola.** En ese punto α₁⁻¹ ≈ 31,8: faltan 10,7 unidades, que pedirían V ~ 60 en la sección 39. Es el coste principal de este escenario. *Estado: heuristic* (un lazo, todos los exóticos a m_S). Script: `breaking_scale` en [`e6_scales.py`](../agents/opus-5.5-high/scripts/e6_scales.py).
 
+**Tres salidas para α₁, ninguna cerrada.**
+
+1. *Otra hipercarga.* No ayuda. El Modelo Estándar solo, llevado hasta la escala de la cuerda, pide k_Y ≈ 2,5 con k₂ = 2. El mínimo de la órbita 0 es 10/3 y las demás son mayores (sección 33).
+2. *El toro grande* de la sección 39. Los dos módulos del plano 3, M_0 y M_1, están encendidos en el vacío de la sección 17 y no reciben potencial a ningún orden mientras la supersimetría aguante. El tamaño es libre: ni prohibido ni explicado. Falta ver si la expansión es fiable con V ~ 60.
+3. *Adjuntos más ligeros.* Dos tripletes débiles y dos octetos de color no tocan b₁ y suben las otras dos. Es la idea de Bachas, Fabre y Yanagida (hep-th/9510094), y el modelo tiene justo dos de cada. Las tres fuerzas se juntan a 4,4 · 10¹⁷ GeV con los tripletes a 1,7 · 10⁹ GeV y los octetos a 4 · 10¹¹ GeV, si solo esos campos están por debajo de la cuerda. La simetría R prohíbe sus masas, así que serían del orden de la ruptura. Pero el tau de la sección 36 pide un adjunto débil pesado. Harían falta masas muy distintas dentro del mismo multiplete o entre las dos copias. No se ha resuelto.
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -880,4 +886,4 @@ El tau (sección 36) pedía 10¹⁵–10¹⁶ GeV y el protón un mínimo más b
 
 ## Siguiente paso
 
-(1) Qué puede fijar los módulos del plano 3 (sección 39), y si el vacío de la sección 17 los deja libres: enciende M_0 y M_1. (2) Las 10,7 unidades que le faltan a α₁ (sección 40): otras hipercargas o exóticos cargados con masa intermedia. (3) Los coeficientes c_ij de la sección 36. (4) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(1) El espectro de los adjuntos débiles y de color cuando la supersimetría se rompe: si una copia puede ser ligera y la otra pesada (sección 40). (2) Si la teoría sigue siendo perturbativa con V ~ 60 en el plano 3. (3) Los coeficientes c_ij de la sección 36. (4) La amplitud de un Yukawa up de grado 5 de la órbita 0.

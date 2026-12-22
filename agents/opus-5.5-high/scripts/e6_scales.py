@@ -59,6 +59,19 @@ def breaking_scale(content=None):
     return m_string * math.exp(-t), m_string, x
 
 
+def light_adjoints(copies=2, fermions_only=False):
+    """Masses of ``copies`` weak triplets and colour octets, above the bare SM, that make the three
+    couplings meet at the string scale with k_Y / k_2 = 5/3; and the k_Y the SM alone would need."""
+    m_string = 4e17
+    for _ in range(50):
+        x = INV - SM / (2 * math.pi) * math.log(m_string / MZ)
+        m_string = 5.27e17 * math.sqrt(8 * math.pi / x[0])
+    unit = (4 / 3, 2.) if fermions_only else (2., 3.)
+    masses = [m_string * math.exp(-2 * math.pi * (x[i + 1] - x[0]) / (copies * unit[i]))
+              for i in (0, 1)]
+    return m_string, masses, 2 * 5 / 3 * x[0] / x[1]
+
+
 def main():
     for name, c in (("couplings 1", 1.), ("tau x bottom, ~1e-2 x 1e-2", 1e-4),
                     ("electron x down, ~3e-6 x 1e-5", 3e-11)):

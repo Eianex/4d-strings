@@ -34,7 +34,9 @@ import e6_orbit_embeddings as em
 import numpy as np
 
 MULT = json.loads(lab.OUT.read_text())["multiplets"]
-TERMS = {"up": "Q u Hu", "down": "Q d L", "lepton": "L e L", "udd": "u d d"}
+TERMS = {"up": "Q u Hu", "down": "Q d L", "lepton": "L e L", "udd": "u d d",
+         "QQQL": "Q Q Q L", "uude": "u u d e", "mu": "Hu L",
+         "QQD": "Q Q dc", "ueD": "u e dc"}
 LABEL = np.array([[int(fl.DEN * Fr(t)) for k in ("u1", "p_A2", "p_D4", "H") for t in x[k]]
                   + [fl.DEN * x["sector"]] for x in MULT], dtype=np.int64)
 
@@ -90,7 +92,7 @@ def terms(name, degree, skip=()):
     raw, hit = 0, []
     for e in sorted(ext):
         need = fl.TARGET[7:] - sum(LABEL[i] for i in e)
-        for c, t in backgrounds(degree - 3).get(need[:4].tobytes(), ()):
+        for c, t in backgrounds(degree - len(words)).get(need[:4].tobytes(), ()):
             q = need[4:] - t
             if q[9] % (6 * fl.DEN) == 0 and tuple(map(int, q[:9])) in fl.pictures(degree - 3):
                 raw += 1

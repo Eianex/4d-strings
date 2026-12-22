@@ -446,3 +446,14 @@ def test_r6030_orbit_5_up_yukawa_from_degree_8_when_f_flat():
             assert matter == () and back.count(6) == 1 and 1 <= len(octets) <= 2
             assert sum(m in (1, 36) for m in back) == 1 and len(back) == 2 + len(octets)
     assert any(set(b) <= set(range(11, 17)) for _, b in y.up_structure(8))
+
+
+def test_r6031_orbit_5_dimension_five_operators():
+    """Lowest degrees in any vacuum: u u d e at 5 (always with the untwisted d), Q Q Q L at 7."""
+    _program()
+    import e6_orbit5_yukawa_degree as y
+    assert [len(y.terms("uude", n)[1]) for n in (4, 5)] == [0, 4]
+    assert all(5 in e for e, _ in y.terms("uude", 5)[1])
+    assert [len(y.terms("QQQL", n)[1]) for n in (4, 5, 6, 7)] == [0, 0, 0, 31]
+    assert [len(y.terms("ueD", n)[1]) for n in (3, 4, 5, 6)] == [0, 0, 0, 4]
+    assert [len(y.terms("QQD", n)[1]) for n in (3, 4, 5, 6, 7)] == [0, 0, 0, 0, 71]

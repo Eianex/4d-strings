@@ -726,6 +726,20 @@ Así que el Yukawa up empieza a grado 8, con (v/M)⁵ como mínimo. Ningún tér
 
 Script: [`e6_orbit5_yukawa_degree.py`](../agents/opus-5.5-high/scripts/e6_orbit5_yukawa_degree.py).
 
+## 31. R6031: operadores de dimensión 5 en la órbita 5
+
+La misma cuenta de la sección 29, para cualquier vacío, con las reglas y los singletes de SU(3)⁵:
+
+| Operador | Primer grado | Valores |
+|---|---:|---|
+| uᶜuᶜdᶜeᶜ | 5 | uno: (−1/2, 1) o (3_A,3_B), ambos de θ³ |
+| Q Q Q L | 7 | tres |
+| uᶜ eᶜ D (triplete pesado) | 6 | tres |
+| Q Q D | 7 | cuatro |
+
+En las direcciones I y II, y contando solo estados de las clases que contienen a los ligeros, uᶜuᶜdᶜeᶜ aparece ya a grado 5 y Q Q Q L a grado 8. La misma lentitud que perjudica al top frena Q Q Q L. El operador uᶜuᶜdᶜeᶜ es el peligro directo que queda: lleva un solo factor v/M.
+Solo entra por el dᶜ de θ⁰, (3_A,3̄_B,3̄_C), así que su tamaño depende de cuánto dᶜ ligero haya en ese estado. Con coeficientes al azar y las masas de los pares dᶜ–D hasta grado 8, la parte de ese estado en los dᶜ ligeros de I y II es de orden (v/M)³ (ajuste de cuatro valores de v/M entre 0,4 y 0,05). El operador efectivo sería entonces de orden (v/M)⁴. *Estado: numerical* para los grados (condiciones necesarias) y *heuristic* para la mezcla.
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.

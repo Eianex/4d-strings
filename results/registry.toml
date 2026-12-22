@@ -17071,3 +17071,14 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6028"]
 evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_yukawa_degree.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6031"
+title = "Transposition orbit 5, any vacuum: lowest degree of the dimension-five baryon-number violating operators allowed by the selection rules and SU(3)^5 invariance: u u d e at degree 5 (one vev, always with the untwisted (3_A,3bar_B,3bar_C) antiquark), Q Q Q L at degree 7; couplings of the heavy triplet: u e D at 6, Q Q D at 7. Necessary conditions, coefficients and the light-state mixing are not computed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6028"]
+evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_yukawa_degree.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]

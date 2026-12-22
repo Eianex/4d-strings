@@ -531,3 +531,24 @@ def test_r6045_no_order_two_shift_and_r_twists():
     assert (det, n) == (9, 288)
     assert {k[0] for k in found if k[2]} == {1, 2, 4}
     assert not any(k[3] for k in found if k[2] and k[0] > 1)
+
+
+def test_r6048_r6049_no_susy_shifts():
+    """Stored spectra: SU(3)^3 anomaly free; three quark doublets force a triplet, |Y| = 1."""
+    _program()
+    import e6_no_susy as a
+    gi, roots, models = a.load()
+    families = set()
+    for key in ((109, 1), (211, 1), (1342, 1), (533, 1), (131, 1), (1605, 1)):
+        q, n = a.fermions(models[key])
+        for c, _, x in a.choices(models[key], roots):
+            mu = a.multiplets(q, n, gi, roots[c], x)
+            net = a.content(mu)
+            cubic = {(1, 0): 1, (2, 0): 7}
+            assert sum(cubic.get(r, 0) * j * v for (r, j), v in net.items()) == 0
+            if abs(net.get(((1, 0), 2), 0)) == 3 and models[key]["tachyons"] == 0 \
+                    and ((2, 0), 1) not in net:
+                coef, res = a.identity(mu)
+                assert abs(coef + .5) < 1e-6 and res < 1e-6
+                families.add(key[0])
+    assert families == {109, 211, 1342}

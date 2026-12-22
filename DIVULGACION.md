@@ -1,6 +1,29 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, decimoséptima entrada): engranajes que no dejan girar
+## Lo último (22 de diciembre, decimoctava entrada): tres familias de quarks sin supersimetría
+
+**El cambio de plan.** La supersimetría empareja cada fermión (como el electrón) con un bosón (como el fotón). Nadie ha visto esas parejas. Llevábamos días buscando qué la rompe. Ahora la hemos quitado desde el principio.
+
+**Cómo se quita.** Usamos una regla de signos. A cada estado de la cuerda le damos un signo que es el producto de dos:
+
+- uno por el tipo: +1 si es bosón, −1 si es fermión;
+- otro por su carga: +1 o −1.
+
+Solo se quedan los estados con producto +1. Un fermión sobrevive si su carga da −1, y un bosón si da +1. Como un fermión y su pareja tienen la misma carga, nunca sobreviven los dos. La cuerda exige después añadir estados nuevos, para que las cuentas sean coherentes.
+
+**El peligro.** Entre los estados nuevos puede haber un taquión, una partícula con masa al cuadrado negativa. Es como una bola en la cima de una colina: el modelo no es estable y rueda hacia otra cosa. Sin supersimetría es lo normal.
+
+**El resultado.** Hay 3411 reglas de signos coherentes. De ellas, 262 evitan los taquiones que no se pueden quitar. Y doce dan un modelo sin supersimetría, sin taquiones y con **tres familias de quarks**. Nadie ha impuesto el tres. *Comprobado con código, sin correcciones cuánticas todavía.*
+
+**Lo que falla.** Cada quark tiene una hipercarga Y, que con la fuerza débil decide su carga eléctrica. Los dobletes de quarks (up y down juntos) tienen Y = 1/6. Tres familias suman 3 × 1/6 = 1/2. En estos modelos hemos encontrado una regla que liga esa suma con un trío de partículas extra, T:
+
+1/2 = −Y(T)/2, y por tanto Y(T) = −1.
+
+La carga eléctrica es la hipercarga más +1, 0 o −1 según el miembro del trío. Salen 0, −1 y −2. Ese trío no tiene compañeros con los que formar una masa grande, así que debería pesar como mucho unos cientos de GeV. Una partícula ligera con el doble de la carga del electrón se habría visto. *La regla vale para cualquier hipercarga posible en estos doce modelos.*
+
+**Qué viene.** El modelo tiene hermanos, construidos con la misma red. Vamos a aplicarles la misma regla de signos y buscar uno sin ese trío.
+
+## 22 de diciembre (decimoséptima entrada): engranajes que no dejan girar
 
 **Lo pendiente.** Quedaban dos formas de romper la supersimetría con dos dimensiones largas: avanzar media vuelta por ellas y, a la vez, girar media vuelta o un cuarto de vuelta las otras cuatro.
 

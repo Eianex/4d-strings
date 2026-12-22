@@ -17258,3 +17258,25 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6040", "R6044"]
 evidence = ["agents/opus-5.5-high/scripts/e6_scales.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6048"
+title = "Transposition orbit 0 without spacetime supersymmetry: exact Z6 x Z2 partition functions with h = (-1)^F e(p.delta), 2 delta in I. Of 16383 shifts 3411 are level matched and 262 of these have no tachyon that is common to the whole moduli space of the torus; 152 of the 262 break all three SU(3). All 19 shifts with at most one broken SU(3) were computed. The 16 with one broken are tachyon free at the rational point; 12 of them have exactly three net families of quarks under SU(3) x SU(2), no chiral colour exotics, and 242 or 266 Weyl fermions. Of the 91 with two broken only class representatives were computed: one net quark doublet. The shifts whose theta sectors alone contain three complete families (e.g. 1605) have a permanent tachyon in theta^2 h"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R5031", "R6047"]
+evidence = ["agents/opus-5.5-high/scripts/e6_no_susy.py", "agents/opus-5.5-high/data/e6_no_susy.json", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6049"
+title = "In the tachyon-free non-supersymmetric models of R6048 with three net families of quark doublets, every anomaly-free U(1) satisfies: sum over net quark doublets of Y = -Y(T)/2, T the only charged net weak triplet. So Y(Q) = 1/6 forces a chiral weak triplet with Y = -1 (electric charges 0, -1, -2), which gets no mass before electroweak breaking. These models are not the Standard Model with vector-like extras for any choice of hypercharge"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6048"]
+evidence = ["agents/opus-5.5-high/scripts/e6_no_susy.py", "agents/opus-5.5-high/data/e6_no_susy.json", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]

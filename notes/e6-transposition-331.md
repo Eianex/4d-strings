@@ -1026,6 +1026,48 @@ Para m_S ~ 10¹⁵ GeV haría falta Λ ~ 2 · 10¹⁷ GeV, es decir α⁻¹ ≈ 
 
 *Estado: heuristic* (un lazo, M_s = 4,4 · 10¹⁷ GeV). Script: `condensate` en [`e6_scales.py`](../agents/opus-5.5-high/scripts/e6_scales.py).
 
+## 48. R6048 y R6049: la órbita 0 sin supersimetría desde el principio
+
+**Construcción.** Se divide el modelo por un segundo elemento de orden 2,
+
+h = (−1)^F e(p·δ), con 2δ en la red I que θ deja fija.
+
+(−1)^F cambia el signo de los fermiones del espacio-tiempo y e(p·δ) = exp(2πi p·δ) es un signo que depende de la carga. El gravitino no tiene carga gauge, así que h siempre lo elimina. La función de partición de Z6 × Z2 se obtiene de forma exacta a partir de la del modelo supersimétrico. La covarianza modular se cumple con error 3 · 10⁻¹³ (desplazamientos 1605 y 1812, las dos torsiones discretas ε = ±1) y todas las multiplicidades salen enteras y no negativas.
+
+**Taquiones.** Hay un estado con masa² negativa que ningún módulo del toro puede quitar cuando su momento en el bloque (2, 2) del plano 3 es cero. Pasa en dos casos: p_L² = 1 sin momento derecho, o p_L² = 5/3 (sector θ²h, o sector h con r² = 2/3).
+
+| condición | número de δ |
+|---|---:|
+| todos | 16383 |
+| δ² entero y 2δ·h_θ entero | 3411 |
+| sin taquión permanente | 262 |
+| y además algún SU(3) sin romper | 110 |
+
+**Contenido** en el punto racional del espacio de módulos (se numera δ en la lista de los 3411; el signo ± del contenido depende de ε y de cuál de los dos SU(3) sea el color):
+
+| δ | SU(3) rotos | taquiones | fermiones de Weyl | dobletes de quarks netos | tripletes de color netos | otros |
+|---|---:|---:|---:|---:|---:|---|
+| 109, 685, 1325, 194, 898, 1091, 258, 408, 429 | 1 | 0 | 266 | 3 | −6 | nada coloreado |
+| 211, 915, 1342 | 1 | 0 | 242 | 3 | −6 | nada coloreado |
+| 131, 1782, 1787, 2528 (ε = +1) | 1 | 0 | 274 | 3 | −13 | un sextete |
+| los mismos (ε = −1) | 1 | 0 | 250 | 1 | 5 | un antisextete |
+| 14, 16, 18 | 0 | 4 | 188 | 3 | 1 | un antisextete |
+| 533, 554, 789, 938 | 2 | 0 | 280 | 1 | −9 | un sextete |
+| 149, 167, 213, 217, 640, 644 | 2 | 4 | 230 | 1 | −2 | nada coloreado |
+| 1605 (con taquión permanente) | 1 | 6 | 218 | 3 | −6 | nada coloreado |
+
+Los doce primeros son modelos de cuerda sin supersimetría, sin taquiones a nivel árbol en ese punto y con **exactamente tres familias netas de quarks** bajo SU(3) × SU(2).
+
+**El obstáculo (R6049).** Ninguna hipercarga completa las familias de leptones. En los doce modelos hay un triplete débil neto con carga abeliana, T. Para cualquier Y sin anomalías se cumple
+
+Σ Y(dobletes de quarks netos) = −Y(T)/2.
+
+Con tres familias la suma vale 3 · 1/6 = 1/2, de modo que Y(T) = −1. T es entonces un triplete quiral con cargas eléctricas 0, −1 y −2. No puede tener masa mientras no se rompa la simetría electrodébil, y no hay nada parecido en los datos. La identidad se ha comprobado como relación lineal entre los vectores de carga: vale para todo U(1) sin anomalías, no solo para los de una lista.
+
+**Alcance.** Se han calculado los 19 δ con cero o un SU(3) roto, con las dos torsiones. De los 91 con dos rotos solo un representante por clase; las clases usan la norma y las paridades de los fermiones de los sectores de θ, y no son una prueba de equivalencia. Las cuentas son a nivel árbol: la energía del vacío a un lazo y la estabilidad de los módulos no se han calculado. No se ha estudiado un SU(2) débil que sea diagonal entre dos SU(3).
+
+*Estado: numerical.* Script: [`e6_no_susy.py`](../agents/opus-5.5-high/scripts/e6_no_susy.py); datos en [`e6_no_susy.json`](../agents/opus-5.5-high/data/e6_no_susy.json).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -1038,4 +1080,4 @@ Para m_S ~ 10¹⁵ GeV haría falta Λ ~ 2 · 10¹⁷ GeV, es decir α⁻¹ ≈ 
 
 ## Siguiente paso
 
-(1) Giros emparentados con la órbita 0 que no conserven supersimetría desde el principio: si hay alguno con tres familias y sin taquiones (secciones 45 a 47). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(1) La misma construcción de la sección 48 en las otras cinco órbitas inequivalentes: tres familias completas sin taquión ni triplete quiral. (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

@@ -4,6 +4,36 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (vigésima cuarta entrada) · Frente B: un modelo de tres familias sin deformaciones que lo hagan caer, y dos falsas alarmas
+
+**La idea.** Hasta ahora los modelos caían porque la forma del espacio interno se podía deformar, y alguna deformación creaba un taquión. Hemos buscado modelos donde esa forma no se puede deformar.
+
+**Qué salió.**
+- **Se puede quitar esa libertad (R6068).** Una operación que cambia el signo de las 16 deformaciones las elimina todas. *Comprobado con código, por dos caminos.*
+- **El primer modelo, A, tiene tres familias pero es un paso de montaña (R6069).** Hay partículas con carga oculta que lo hacen caer. Además sus fuerzas parten con la proporción 11/3, no 5/3. *Cálculo exacto a partir de la lista de partículas.*
+- **El mejor candidato es el modelo E (R6074).** No tiene supersimetría, taquiones ni deformaciones de la forma interna. Tiene tres familias, la proporción 5/3 y cargas eléctricas normales a cualquier masa. El fallo de A no aparece en él. *Comprobado con código, por dos caminos.*
+- **La familia de modelos donde estaba el 610 queda explorada entera con esta operación (R6073).** Ninguno reúne tres familias, 5/3 y la fuerza débil separada desde el principio.
+
+| | A | E |
+|---|---|---|
+| familias netas | 3 | 3 |
+| fermiones ligeros | 326 | 284 |
+| proporción entre fuerzas | 11/3 | 5/3 |
+| escalares sin ninguna carga | 0 | 0 |
+| escalares cargados que se pueden encender gratis (del tipo estudiado) | 4 | 0 |
+| ¿paso de montaña? | sí | sin decidir |
+| energía del vacío | +0,0155 | +0,0264 |
+
+**Dos falsas alarmas (R6070).**
+- **El modelo B no era nuevo.** Es el 945, que ya teníamos, descrito de otra manera. Sus deformaciones seguían ahí, en otro sector.
+- **El modelo D parecía perfecto y era supersimétrico.** Su energía del vacío salió cero, y eso nos hizo sospechar. Tenía un gravitino que nuestras listas no contaban. Ahora lo comprobamos siempre.
+
+**Lo que no sabemos.** Si E es estable. Quedan 156 combinaciones de tres partículas sin calcular; si una sola cuenta, es otro paso de montaña. La fuerza débil de E está dentro de un grupo mayor que hay que romper. Y el dilatón, que fija la intensidad de las fuerzas, sigue moviéndose en todos: *todavía no hay un vacío estático.*
+
+**Qué viene.** Calcular esas 156 combinaciones en E.
+
+**Registro:** R6068 a R6074. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 58 a 60. Informes: [primera búsqueda](agents/opus-5.5-high/reports/frozen-moduli.md) y [revisión, trampas y modelo E](agents/opus-5.5-high/reports/frozen-model-a.md).
+
 ## 22 de diciembre de 2026 (vigésima tercera entrada) · Frente B: un modelo más limpio, con tres familias y deformaciones seguras
 
 **La idea.** Hasta ahora calculábamos un modelo y después mirábamos si sus cargas eléctricas eran normales. Esta vez lo hicimos al revés: primero la condición que garantiza cargas normales, y después solo los modelos que la cumplen.

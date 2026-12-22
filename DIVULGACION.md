@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## El signo del umbral se explica por la teoría de seis dimensiones
+
+Hay dos tipos de límites de gran volumen. Hemos reconstruido sus fuerzas y partículas, y comprobado de forma exacta las anomalías locales: 324 hipers, 80 vectores y un tensor. Sólo uno de los tipos produce el crecimiento de umbral necesario; el cálculo explica las dos pendientes que Opus ajustaba numéricamente. Cuatro direcciones de nuestro modelo tienen el signo correcto y conservan la anulación F de materia. Aparecen también 24 vectores a la mitad de la escala del primer gravitón. No se ha demostrado aún que el gran volumen sea un vacío físico perturbativo.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-PLANE3-BULK.md).
+
 ## El gran volumen abre dos direcciones para la gravedad
 
 El cálculo exacto de la red y de su proyección encuentra una torre de gravitones con dos números enteros de momento. Al subir el volumen del plano que podría arreglar los umbrales, el primer nivel está cerca de 0,177 veces la escala de cuerda (volumen 64) y tiende a cero en el límite. Por tanto esa ruta tiene un límite de descompactificación real, aunque a volumen finito pueda ser efectiva en 4D. Es el espectro del fondo orbital, no todavía el de un vacío completo.

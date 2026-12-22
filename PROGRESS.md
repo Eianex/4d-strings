@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Órbita 0: dos bulks 6D, signo y pendiente exacta del umbral de plano3
+
+12 planos (6 clases mod2), Γ6 par unimodular (20,4), g² fijo de det9. Raíces parent E6³A2, g² deja 60: 6 rayos SU3₁^10, 6 SU3₁^6 SO8₁ U1^4. H=81+243=324,V=80,T=1; 8855 coeficientes prueban S4=|x|²S2/2−6|x|⁴ y factorización local. 24 vectores nuevos a M_s/√(2V), mitad del primer gravitón. Índice BPS 6D normalizado: color y débil 30; Y=30 en A2^10, 78/5 (12 lecturas) o 294/5 (6) en D4. Por densidad KK+área modular pendiente diferencial Δ/V=0,−3π/(5√3),6π/(5√3), reproduciendo −1/2 y 2,17656. Cuatro rayos negativos para Y canónico soportan boost exacto V64 con mismo veto F; el boost anterior era de pendiente cero. No constante ni umbral universal/ruptura calculados.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-PLANE3-BULK.md).
+
 ## Órbita 0: torre gravitatoria física del plano3 de gran volumen
 
 En Γ∩(A⊕R), 36 null mínimos (mayorante8) generan 12 planos sin identificar mod2. Saturación primitiva de todos: Gram derecha A2(2), det12, 6 momentos mínimos p_R²=4/V. Giro −1, shift ortogonal y lift de dos signos +1 dan tres órbitas invariantes de gravitón espín2 en el primer nivel y torre infinita rango2, M_KK/M_s=√(2/V), 0.177 a V64. Límite KK genuino del fondo orbital, no no-go sobre el vacío higgsado ni otros puntos.

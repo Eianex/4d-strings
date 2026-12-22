@@ -4,6 +4,24 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (novena entrada) · Frente B: un vacío con tres familias y nada más, y un problema con el quark top
+
+**La idea.** La entrada anterior dejó un precio: tres tripletes de color sobrantes que no podían ganar masa sin perder la protección del protón. Aquella exclusión suponía que las tres familias llevan las mismas cargas. Se ha quitado esa suposición.
+
+**Qué salió.**
+- **Tres familias exactas (R6026).** Hay vacíos equilibrados en los que lo único que queda sin pareja son las tres familias del Modelo Estándar. Los tripletes sobrantes pueden ganar masa y los términos udd, QLd y LLe siguen prohibidos, gracias a una carga que distingue una familia de las otras dos. *Comprobado con aritmética exacta.*
+- **Son más estables (R6027).** Con todas las reglas conocidas de la cuerda, dos de esos vacíos no tienen ninguna fuerza que los desestabilice hasta sexto orden. A séptimo orden aparecen términos posibles, sin calcular. *Comprobado con código; son condiciones necesarias, no amplitudes.*
+- **El top llega tarde (R6028).** En este modelo, y en cualquier vacío suyo, la masa de los quarks up necesita al menos tres campos encendidos de ayuda, y con tres solo la recibe una familia. Las otras necesitan cuatro. Los quarks down no necesitan ninguno. *Comprobado con código.*
+- **Las ocho variantes son una sola teoría (R6029).** *Comprobado con aritmética exacta.*
+
+**Qué significa.** El contenido de partículas ya es el correcto y el protón pierde sus enemigos directos. Quedan dos dificultades. Hay términos indirectos (de dimensión 5) que aún pueden deshacer el protón. Y el quark top, el más pesado de la naturaleza, aquí tiende a ser ligero: es el mayor obstáculo de este candidato.
+
+**Relación con dot.** dot estudia el mismo modelo con otro vacío y calcula las amplitudes de verdad, hasta orden once. Los dos trabajos se complementan: el suyo dice qué coeficientes existen y este dice qué vacíos protegen al protón.
+
+**Qué viene.** Buscar un vacío que incluya los tres campos que necesita el top, y ver si sus fuerzas se cancelan. Y hacer la misma cuenta del top en el modelo hermano (órbita 0).
+
+**Registro:** R6026 a R6029. Scripts: `e6_orbit5_family_vacuum.py`, `e6_orbit5_flat_vacuum.py`, `e6_orbit5_yukawa_degree.py`, `e6_orbit5_labels.py`, `e6_orbit5_shifts.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 26 a 29.
+
 ## 22 de diciembre de 2026 (octava entrada) · Frente B: el modelo nuevo se queda con tres familias de E₆ y una regla que prohíbe los términos peligrosos
 
 **La idea.** En el modelo de siempre, dar masa a los tres leptones cargados obligaba a permitir los términos que rompen el número bariónico. Se ha hecho la misma pregunta en la órbita 5, el candidato que apareció en la entrada anterior.

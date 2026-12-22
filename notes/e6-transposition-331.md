@@ -1072,6 +1072,8 @@ Con tres familias la suma vale 3 · 1/6 = 1/2, de modo que Y(T) = −1. T es ent
 
 ## 49. R6050: tres familias completas del Modelo Estándar, sin supersimetría y sin taquiones
 
+> **Aviso.** El punto racional de esta sección está en el borde de una región con taquiones (sección 51). La región sin taquiones del mismo modelo está en la sección 54.
+
 La construcción de la sección 48 aplicada a la órbita 5, cuyo punto de partida tiene su(3)₂⁴ ⊕ su(3)₁ ⊕ u(1)⁴. En la lista de `admissible`, que no es completa (véase la corrección al final de la sección), el **610** es
 
 d = (0,0,1,1,0,0,0,1,1,1,1,1,0,0), con 2δ = d·(base de I).
@@ -1144,6 +1146,79 @@ F² = 4 es la suma 4/3 + 1 + 5/3 del color, la fuerza débil y la hipercarga. Di
 
 *Scripts:* [`verify_610_hamiltonian.py`](../agents/opus-5.5-high/scripts/verify_610_hamiltonian.py), [`verify_610_hypercharge.py`](../agents/opus-5.5-high/scripts/verify_610_hypercharge.py), [`verify_610_certificate.py`](../agents/opus-5.5-high/scripts/verify_610_certificate.py), [`verify_610_closure.py`](../agents/opus-5.5-high/scripts/verify_610_closure.py).
 
+## 51. R6053 y R6054: la energía del vacío del modelo 610, y el punto racional está al borde de los taquiones
+
+**Primero, lo malo.** Las secciones 49 y 50 calculan el modelo 610 en el punto racional. En ese punto no hay taquiones, pero **está en el borde de una región que los tiene**. Hay 264 vectores de escalares sin masa en los sectores h y θ²h. Un movimiento ε de los 16 módulos del toro cambia su masa² en proporción a t·ε, con t = p_L ⊗ p_R. Los tensores t, con pesos positivos, suman cero y generan las 16 direcciones. Si ninguna masa² bajase, todas las t·ε serían ≥ 0 con suma cero, luego todas serían cero y ε = 0. *Cualquier movimiento crea un taquión.* Lo mismo pasa en los 40 representantes sin taquiones de la órbita 5 (R6054). R6050 sigue siendo cierto como estaba escrito, pero ese punto no es un vacío estable.
+
+**La energía a un lazo (R6053).** Con V = −(M⁴/2) ∫_F d²τ/τ₂² Z y M = M_s/2π ([arXiv:1502.03087](https://arxiv.org/abs/1502.03087)), en el punto racional
+
+V = −0,0322564 M_s⁴,
+
+con error relativo 2 · 10⁻⁸ al cambiar nodos y corte. La misma convención da −725,967 para la cuerda SO(16) × SO(16) en diez dimensiones; el artículo da 725 con el signo opuesto. Fuera del punto racional la integral diverge.
+
+**El dilatón.** En el marco de Einstein V_E ∝ g⁴ V. Mientras V ≠ 0, el dilatón rueda. *Symbolic para la potencia.*
+
+*Estado: numerical.* Scripts: [`e6_vacuum_energy.py`](../agents/opus-5.5-high/scripts/e6_vacuum_energy.py), [`e6_vacuum_moduli.py`](../agents/opus-5.5-high/scripts/e6_vacuum_moduli.py), [`e6_no_susy_moduli_edge.py`](../agents/opus-5.5-high/scripts/e6_no_susy_moduli_edge.py). Informe: [`vacuum-energy.md`](../agents/opus-5.5-high/reports/vacuum-energy.md).
+
+## 52. R6055: reglas de selección para las masas del modelo 610
+
+Son condiciones necesarias, no amplitudes: un término permitido puede tener coeficiente cero. Todo se refiere al punto racional.
+
+* **Top.** Q uᶜ H existe sin ningún valor esperado extra. En la órbita 5 supersimétrica hacían falta cinco.
+* **Pares sobrantes.** Con un solo valor esperado por término pueden ganar masa los 2 pares de Q, 2 de uᶜ, 14 de dᶜ, 20 de L y 2 de eᶜ, todos los necesarios. Hay conjuntos comunes que además rompen los diez Cartan extra y dejan Y sin masa, también con el axión.
+* **Lo que no gana masa** con uno ni con dos valores: el par (3,2)₋₅ + conjugado, el triplete débil y el octete. Lo impide el momento derecho, no una carga.
+* **Un quark up queda sin masa** hasta dos valores esperados: las 8 entradas cúbicas de la matriz up comparten un Q o un uᶜ, y el rango es 2.
+* **Precio.** Todos los conjuntos encontrados encienden parejas que son fuente de términos cúbicos del potencial. No se ha comprobado que resuelvan las ecuaciones de movimiento.
+* **Protón.** Hay cuatro fermiones que violan el número bariónico sin valores esperados, y 16 de los 41 tripletes escalares de 6Y = −2 pueden mediar la desintegración.
+
+*Estado: numerical* para las reglas; *conjecture* para la existencia del vacío. Informe: [`yukawa-610.md`](../agents/opus-5.5-high/reports/yukawa-610.md).
+
+## 53. R6056: los vecinos del 610
+
+Los 40 representantes sin taquiones de la órbita 5 dan **nueve espectros sin masa distintos**; el del 610 sale 12 veces. Diecisiete mapas enteros explícitos llevan un modelo a otro: conservan la matriz de Gram y h_θ, y llevan δ a δ′. Prueban la igualdad de los espectros sin masa; para la teoría completa es *conjecture*.
+
+Solo el **610 y el 629** tienen a la vez tres familias netas, k_Y/k_2 = 5/3 y ninguna carga fraccionaria sin masa. El 629 no es una copia: su SU(2) débil está dentro de un SU(3) sin romper, con cuatro vectores de |6Y| = 3. En los dos, los pares (3,2) de |6Y| = 5 solo pueden acoplarse a escalares neutros bajo las 14 cargas.
+
+Quedan siete órbitas de Weyl nuevas de la órbita 5 sin espectro, y las demás órbitas de transposición.
+
+*Estado: numerical.* Script: [`e6_no_susy_sweep.py`](../agents/opus-5.5-high/scripts/e6_no_susy_sweep.py). Informe: [`no-susy-sweep.md`](../agents/opus-5.5-high/reports/no-susy-sweep.md).
+
+## 54. R6057, R6058 y R6059: la región sin taquiones rodea un borde supersimétrico
+
+**Notación.** N es la red en la que θ = −1, de signatura (8,2). Cada punto del espacio de módulos parte un vector de N en x (izquierda) e y (derecha), con x² − y² fijo.
+
+**La clase especial.** Entre las 3072 clases de N\*/N hay una sola, c\*, con F_{c+c\*} = −F_c para toda c con c·c\* entero (error 2 · 10⁻¹¹). Sea n un vector nulo de esa clase. n − δ está en la red de Narain, así que n es un momento neutro del sector h. Con el oscilador del espacio-tiempo y el espinor derecho es un **gravitino con α′m² = 2y_n²**. Cuando y_n → 0, los bosones y los fermiones de c y c + c\* se cancelan: la supersimetría vuelve, a distancia infinita. En el punto racional y_n² = 1.
+
+**Cota (R6057).** Un candidato a taquión p del sector h tiene p² = 1. Como p − n está en Γ, que es par, p·n es semientero. Entonces
+
+1/2 ≤ |p·n| ≤ (|x| + |y|)|y_n|,
+
+y un taquión tiene |x| + |y| < 2. En θ²h, |x| + |y| < 1,58, y las 396 clases posibles tienen c·c\* semientero. **Si |y_n| < 1/4, es decir, m₃/₂ < M_s/√8, no hay taquiones.**
+
+**Dos puntos exactos (R6057).** El motor de ocho sectores en dos puntos racionales con y_n² = 0,0513:
+
+| | punto racional | todo el grupo gauge | solo el Modelo Estándar |
+|---|---:|---:|---:|
+| fermiones de Weyl | 400 | 288 | 280 |
+| familias netas | 3 | 3 | 3 |
+| Q, uᶜ, eᶜ (cada uno) | 5 + 2 | 4 + 1 | 4 + 1 |
+| dᶜ | 17 + 14 | 13 + 10 | 13 + 10 |
+| L | 23 + 20 | 13 + 10 | 13 + 10 |
+| (3,2)₋₅ | 1 + 1 | 1 + 1 | 1 + 1 |
+| dobletes de Higgs complejos | 39 | 23 | 23 |
+| U(1) además de Y | 6 | 6 | 8 |
+| N_b − N_f | 352 | 88 | 76 |
+
+No hay taquiones ni candidatos antes de proyectar. El escalar más ligero de las clases peligrosas tiene α′m² ≥ 0,83. Los módulos solo mueven N, y las cargas, F, h_θ y δ son ortogonales a N: **k_Y/k_2 = 5/3 y R6052 valen en todo el espacio de módulos**.
+
+**El muro.** Entre el punto racional y esta región hay taquiones por cualquier camino. En la geodésica la masa² baja hasta −0,60/α′. Hay además un bolsillo aparte, de radio 0,005 a 0,03, donde está el punto con V = +0,0236 M_s⁴ del informe de energía.
+
+**La energía en la región (R6058).** Cerca del borde V ≈ −19,54 N y_n⁴ M_s⁴/(2(2π)⁴), con N = N_b − N_f sin líneas de Wilson; con ellas el coeficiente cambia y puede cambiar de signo. Si V < 0, empuja hacia el muro; si V > 0, hacia el borde supersimétrico. Con las seis direcciones que conservan el grupo gauge, 47 búsquedas dan seis puntos estacionarios, **todos de silla**, con V entre −2,0 · 10⁻⁴ y +2,1 · 10⁻⁵ M_s⁴. En las otras diez el gradiente se anula por simetría. Aunque hubiera un mínimo, V ≠ 0 deja al dilatón sin equilibrio.
+
+**Interpretación (R6059, *heuristic*).** El 610 es un modelo supersimétrico con la supersimetría rota por el tamaño de una dirección interna, como en Scherk y Schwarz. Lo apoya que en los sectores de θ y θ³ los escalares sin masa de un sector h tengan las cargas de los fermiones del otro. Falta identificar el modelo de partida. R6045 excluye que las siete órbitas de transposición den familias por esa vía, así que debe quedar fuera de sus hipótesis. *Es la pregunta abierta más importante.*
+
+*Estado: numerical; la cota en el sector h y la invariancia de F son symbolic.* Script: [`e6_region_610.py`](../agents/opus-5.5-high/scripts/e6_region_610.py). Datos: [`e6_region_610.json`](../agents/opus-5.5-high/data/e6_region_610.json). Informe: [`region-610.md`](../agents/opus-5.5-high/reports/region-610.md).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -1156,4 +1231,4 @@ F² = 4 es la suma 4/3 + 1 + 5/3 del color, la fuerza débil y la hipercarga. Di
 
 ## Siguiente paso
 
-(1) La energía del vacío a un lazo del modelo de la sección 49 y su dependencia de los módulos; después, sus Yukawas. (1b) Buscar modelos partiendo de F: fijar un F de I con F² = 4 y F·h_θ entero, y mirar solo los δ con F·δ entero, en la lista completa. (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(1) El modelo supersimétrico del borde de la sección 54: la red Γ′ = Γ₀ ∪ (Γ₀ + n), con Γ₀ = {p ∈ Γ: p·δ entero}, su red invariante, su giro y su índice. Después, las reglas de masas de la sección 52 con los escalares que quedan en la región sin taquiones. (1b) Buscar modelos partiendo de F: fijar un F de I con F² = 4 y F·h_θ entero, y mirar solo los δ con F·δ entero, en la lista completa. (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

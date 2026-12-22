@@ -621,3 +621,79 @@ def test_r6048_r6050_complete_list_of_shifts():
     label = a.weyl_classes(d, [a.np.array(x, float) for f in simple for x in f], gi)
     assert label.max() + 1 == 255 and len(set(label[kept])) == 237
     assert (~a.np.isin(label, label[kept])).sum() == 92
+
+
+def test_r6053_vacuum_energy_normalisation():
+    """The same convention gives the known energy of SO(16) x SO(16) in ten dimensions."""
+    _program()
+    import e6_vacuum_energy as a
+    tail = 2112 / (5 * 3.**5)
+    assert abs(a.integral(a.so16, {0: 0}, 10, 16, 3.)[0] - tail + 725.967) < 1e-2
+
+
+def test_r6055_yukawa_selection_rules_of_model_610():
+    """Cubic up matrix: 8 entries, all through one Q or one u^c, so rank 2; (3,2)_-5 has none."""
+    _program()
+    import e6_no_susy_yukawa as a
+    m = a.load()[1]
+    assert sum(f["n"] for f in m.F) == 400 and sum(f["n"] for f in m.S) == 1084
+    one, c, cb = (0, 0), (1, 0), (-1, 0)
+    neutral = set(m.pick(m.S, one, 0, 0))
+    up = m.entries(m.pick(m.F, c, 1, 1), m.pick(m.F, cb, 0, -4), set(m.pick(m.S, one, -1, 3)))
+    row, col = Counter(i for i, _ in up), Counter(j for _, j in up)
+    assert len(up) == 8 and any(all(i == r or j == s for i, j in up) for r in row for s in col)
+    assert not m.entries(m.pick(m.F, c, 1, -5), m.pick(m.F, cb, -1, 5), neutral)
+
+
+def test_r6056_maps_between_equivalent_shifts():
+    """Seventeen integral isometries reduce 24 Weyl orbits to nine; 610 and 629 are different."""
+    import json
+    _program()
+    import e6_no_susy_sweep as a
+    raw = json.loads(a.DATA.read_text())
+    gi = a.np.array(json.loads(a.eo.DATA.read_text())["ginv"])
+    d = {int(k): a.np.array(v) for k, v in raw["d"].items()}
+    for i, j, x in raw["maps"]:
+        assert a.same_data(a.np.array(x, float), d[i], d[j], gi, a.np.array(raw["twist6"]) / 6)
+    assert len(raw["maps"]) == 17 and len(raw["classes"]) == 9
+    assert {m["index"]: m["difference"] for m in raw["models"]}[610] == 352
+
+
+def test_r6057_spectrum_and_bound_in_the_region_without_tachyons():
+    """Two exact points: no tachyon, three net families, y_n^2 < 1/16 in exact arithmetic."""
+    import json
+    _program()
+    import e6_region_610 as a
+    points = json.loads(a.DATA.read_text())["points"]
+    gram = [[Fr(x) for x in r] for r in json.loads(a.vm.DATA.read_text())["gram"]]
+
+    def dot(u, v):
+        return sum(Fr(x) * g * Fr(y) for x, r in zip(u, gram, strict=True)
+                   for g, y in zip(r, v, strict=True))
+    n = a.CUSP.tolist()
+    assert dot(n, n) == 0
+    for name, want in (("gauge", (288, 596, 32, 88)), ("sm", (280, 576, 28, 76))):
+        u, v = a.PLANES[name].tolist()
+        p, q, uu, uv, vv = dot(n, u), dot(n, v), -dot(u, u), -dot(u, v), -dot(v, v)
+        det = uu * vv - uv * uv
+        assert uu > 0 and det > 0
+        assert (p * p * vv - 2 * p * q * uv + q * q * uu) / det < Fr(1, 16)
+        rows = points[name]["states6"]
+        assert points[name]["tachyons"] == points[name]["candidates"] == 0
+        assert a.counts(rows) == want and a.partners(rows)
+        t = a.table(rows)
+        assert [x - y for x, y in list(t["fermions"].values())[:6]] == [3, 3, 3, 3, 3, 0]
+
+
+def test_r6058_leading_vacuum_energy_near_the_supersymmetric_boundary():
+    """Sum over the tower with alternating signs against the direct integral over tau_2."""
+    _program()
+    import e6_region_610 as a
+    from scipy.integrate import quad
+    y2 = .01
+
+    def tower(t):  # Poisson form of sum (-1)^j exp(-2 pi t j^2 y2)
+        m = a.np.arange(6) + .5
+        return 2 * a.np.exp(-a.math.pi * m**2 / (2 * t * y2)).sum() / (2 * t * y2) ** .5 / t**3
+    total = sum(quad(tower, lo, hi)[0] for lo, hi in ((1, 100), (100, 1e3), (1e3, 1e5)))
+    assert abs(48 * total / a.lead(48, y2) - 1) < 1e-3

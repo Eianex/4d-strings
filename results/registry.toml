@@ -17290,6 +17290,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-22"
 depends_on = ["R6048"]
+assumptions = ["tree level at the rational point only, which is on the edge of a tachyonic region (R6054)"]
 evidence = ["agents/opus-5.5-high/scripts/e6_no_susy_orbits.py", "agents/opus-5.5-high/data/e6_no_susy_orbits.json", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -17314,3 +17315,87 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6050", "R6051"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6052_electric_charges_with_one_orientation", "agents/opus-5.5-high/scripts/verify_610_certificate.py", "agents/opus-5.5-high/data/verify_610_certificate.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6053"
+title = "One-loop vacuum energy of model 610 at the rational point: V = -(M^4/2) I with I = 100.54617, that is V = -0.0322564 M_s^4 (N_b - N_f = 352), stable to 2e-8 relative when nodes and cut change. Same convention: I = -725.967 for the ten-dimensional SO(16) x SO(16) string, and |Z| = 3e-12 for the supersymmetric orbifold. In the Einstein frame V_E is proportional to g^4 V, so the dilaton runs while V is not zero"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6050"]
+assumptions = ["one string loop", "the coefficient of g^4 uses g^2 = 4 kappa^2/alpha'; other conventions change it by up to 16, not its sign or power"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6053_vacuum_energy_normalisation", "agents/opus-5.5-high/scripts/e6_vacuum_energy.py", "agents/opus-5.5-high/reports/vacuum-energy.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6054"
+title = "The rational point of model 610 is on the edge of a tachyonic region, and so is that of all forty stored tachyon-free representatives of transposition orbit 5: every first-order move of the 16 real torus moduli SO(8,2)/(SO(8) x SO(2)) makes a massless scalar of the sectors h or theta^2 h tachyonic, because the tensors p_L x p_R of these scalars add up to zero with positive weights and span the 16 directions. R6050 holds at that point only"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6050"]
+assumptions = ["tree level, first order in the moduli", "the survival of the vectors under the projections is computed for 610 and checked against the massless scalars of the exact engine for 629, 42, 3099 and 9; for the rest the vectors are taken before the projection"]
+evidence = ["agents/opus-5.5-high/scripts/e6_vacuum_moduli.py", "agents/opus-5.5-high/scripts/e6_no_susy_moduli_edge.py", "agents/opus-5.5-high/scripts/e6_no_susy_sweep.py", "agents/opus-5.5-high/reports/vacuum-energy.md", "agents/opus-5.5-high/reports/no-susy-sweep.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6055"
+title = "Selection rules for masses in model 610 at the rational point: a cubic top Yukawa Q u^c H is allowed without extra vevs; one-vev terms allow masses for all the extra pairs Q, u^c, d^c, L, e^c (ranks 2, 2, 14, 20, 2) in a common background that breaks the ten extra Cartan bosons and leaves Y massless, axion included; the pair (3,2)_-5, the weak triplet and the colour octet get no mass up to two vevs, and the up matrix has rank at most 2 up to two vevs. Every background found switches on sources of cubic scalar terms, and four-fermion baryon-violating terms are allowed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6050", "R6051"]
+assumptions = ["necessary conditions only: no amplitude is computed, an allowed term may vanish", "the backgrounds are not shown to solve the equations of motion", "states of the rational point, which is not stable (R6054); to be redone in the region of R6057"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6055_yukawa_selection_rules_of_model_610", "agents/opus-5.5-high/scripts/e6_no_susy_yukawa.py", "agents/opus-5.5-high/data/e6_no_susy_yukawa.json", "agents/opus-5.5-high/reports/yukawa-610.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6056"
+title = "The forty tachyon-free representatives of transposition orbit 5 without supersymmetry have nine different massless spectra, related by 17 explicit integral maps that preserve the Gram matrix and h_theta and send delta to delta'. Only 610 and 629 combine three net families, k_Y/k_2 = 5/3 and no fractional massless charges; in 629 the weak SU(2) sits in an unbroken SU(3). In both, the exotic (3,2) pairs with |6Y| = 5 can couple only to scalars neutral under the 14 Cartan charges"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6050"]
+assumptions = ["the maps prove equal massless spectra, not equal theories", "representatives of the incomplete list `admissible`: seven more Weyl orbits of orbit 5 have no tachyon candidates and no computed spectrum"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6056_maps_between_equivalent_shifts", "agents/opus-5.5-high/scripts/e6_no_susy_sweep.py", "agents/opus-5.5-high/data/e6_no_susy_sweep.json", "agents/opus-5.5-high/reports/no-susy-sweep.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6057"
+title = "Model 610 has a tachyon-free region in its moduli space, separated from the rational point by tachyons. N*/N (N = lattice with theta = -1) has a unique class c* with F_{c+c*} = -F_c for c.c* integer; a null vector n of that class is a neutral momentum of the sector h (n - delta in the Narain lattice) that carries a gravitino with alpha' m^2 = 2 y_n^2. If m < M_s/sqrt(8) there is no tachyon, and Z tends to zero as y_n -> 0. At two exact points with y_n^2 = 0.0513 there is no tachyon, not even a candidate before the projection, and there are three net families with 288 massless Weyl fermions (whole gauge group) or 280 (Standard Model and hidden SU(3)). k_Y/k_2 = 5/3 and R6052 hold in the whole moduli space, since the moduli do not move the invariant lattice I"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6050", "R6052", "R6054"]
+assumptions = ["the bound is a short argument in the sector h; in theta^2 h it uses the computed list of 396 classes", "F_{c+c*} = -F_c is checked at the quadrature nodes to 2e-11, not proved", "the tachyon-free set is not shown to be connected, and has at least one separate small pocket"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6057_spectrum_and_bound_in_the_region_without_tachyons", "agents/opus-5.5-high/scripts/e6_region_610.py", "agents/opus-5.5-high/data/e6_region_610.json", "agents/opus-5.5-high/reports/region-610.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6058"
+title = "One-loop vacuum energy of model 610 in the tachyon-free region: near the supersymmetric boundary I = 19.54 (N_b - N_f) y_n^4 without Wilson lines, and V takes both signs. In the six moduli that keep the whole gauge group, 47 Newton searches give six stationary points, all saddles, with V between -2.0e-4 and +2.1e-5 M_s^4; no minimum was found. V is not zero at any of them, so the dilaton has a tadpole and none is a static vacuum"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6053", "R6057"]
+assumptions = ["one loop, torus moduli only: charged scalars are not included", "local search from random starts near one boundary; the absence of a minimum is not proved"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6058_leading_vacuum_energy_near_the_supersymmetric_boundary", "agents/opus-5.5-high/scripts/e6_region_610.py", "agents/opus-5.5-high/data/e6_region_610.json", "agents/opus-5.5-high/reports/region-610.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6059"
+title = "Interpretation: model 610 is a supersymmetric Z6-II heterotic orbifold whose supersymmetry is broken by the size of an internal direction of plane 3 (Scherk-Schwarz). Support: the gravitino tower and the cancellation of R6057, and that in the sectors theta and theta^3 the massless scalars of each h sector have the charges of the massless fermions of the other. The supersymmetric parent is not identified; it must lie outside the hypotheses of R6045, which finds no families for this mechanism in the seven transposition orbits"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6057"]
+assumptions = ["the parent model is not constructed"]
+evidence = ["agents/opus-5.5-high/scripts/e6_region_610.py", "agents/opus-5.5-high/reports/region-610.md", "notes/e6-transposition-331.md"]

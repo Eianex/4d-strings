@@ -459,7 +459,8 @@ el paso a todo orden es un argumento; no hay amplitudes).
 **Gemelos.** De los 45 tríos uᶜdᶜdᶜ (tres antitripletes X0) y los 45 L·H·eᶜ (tres X1), 27 de cada clase se corresponden uno a uno con un mapa de índices.
 Coinciden en las doce cargas, la torsión, el momento H, la clase de A₂ y la de D₄. En el canónico el mapa es
 X0_{3,4,5} → X1_{6,7,8}, X0_{6,7,8} → X1_{0,1,2}, X0_{0,1,2} → X1_{3,4,5}. Ninguna regla abeliana distingue a dos gemelos, sea cual sea
-el vacío. Se comprueba en los ocho desplazamientos.
+el vacío. Se comprueba en los ocho desplazamientos. El recuento 27 de 45 es el mismo en las 18 lecturas de hipercarga de cada uno (144 casos); la búsqueda de vacíos de
+abajo se ha hecho solo con la primera lectura.
 
 **Los otros 18.** Un L·H·eᶜ sin gemelo podría estar permitido en un vacío donde todos los uᶜdᶜdᶜ estuvieran prohibidos. Existen simetrías Z₃ᴿ así, si se
 miran solas: 324 de 177147 prohíben los 45 uᶜdᶜdᶜ y permiten nueve L·H·eᶜ. Pero hay que sostenerlas con un vacío. Las 216 que

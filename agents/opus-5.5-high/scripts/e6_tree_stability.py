@@ -17,10 +17,13 @@ theta h and theta^3 h have no momentum in B and no scalar below zero.
              SO(8,2)/SO(8)xSO(2), from a table of the glue classes of B; `run` raises f by linear
              programs (p_R^2 is convex along boosts, so each step is safe for the listed vectors).
 `moved`      the same orbifold at another rational point, for the exact engine.
+`trilinears` cubic scalar couplings of model 610 allowed by e6_no_susy_yukawa.py, by sectors.
+`second`     control of the second-order formula against an exact boost.
 
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python \
-agents/opus-5.5-high/scripts/e6_tree_stability.py CACHE [--region N] [--exact]
+agents/opus-5.5-high/scripts/e6_tree_stability.py CACHE [--region N] [--exact] [--checks]
 CACHE: directory for the orbifolds of orbits 0 and 5 (the first run takes some minutes).
+--checks: only `inner` in the orbits 0, 2, 3, 4, 5, 6, `trilinears` and `second`.
 """
 
 import argparse
@@ -296,14 +299,59 @@ def content(massless, raw):
             "content": dict(sorted(out.items()))}
 
 
+def trilinears():
+    """{sectors (a, al) of the three scalars: number of allowed cubic terms}, rational point."""
+    import e6_no_susy_yukawa as ym
+    m = ym.load()[1]
+    return Counter(tuple(sorted(m.S[i]["k"] for i in t)) for t in m.trilinears())
+
+
+def second(reg, seed=0):
+    """{s: largest error of the second-order p_R^2 / s^3} in one random direction, and the range
+    over 20000 directions of the fastest first-order fall of alpha' m^2 per unit of boost."""
+    x, f = reg.near(reg.start)
+    y = x[abs(f) < 1e-6] @ reg.start
+    a, b, rng = y[:, :8], y[:, 8:], np.random.default_rng(seed)
+    e = rng.normal(size=16)
+    e = (e / np.linalg.norm(e)).reshape(8, 2)
+    out = {}
+    for s in (.02, .01):
+        z = y @ reg.boost(s * e.ravel())
+        want = 2 * s * np.einsum("ni,ij,nj->n", a, e, b) \
+            + s * s * (((a @ e) ** 2).sum(1) + ((b @ e.T) ** 2).sum(1))
+        out[s] = float(abs((z[:, 8:] ** 2).sum(1) - (b ** 2).sum(1) - want).max() / s**3)
+    d = rng.normal(size=(20000, 16))
+    d /= np.linalg.norm(d, axis=1)[:, None]
+    low = 4 * (d @ np.einsum("ni,nj->nij", a, b).reshape(len(a), -1).T).min(1)
+    return out, (float(low.max()), float(low.min()))
+
+
+def checks(path):
+    for i in (0, 2, 3, 4, 5, 6):
+        orb = thresholds.setup(path / "thresholds.pkl")["orb"] if i == 0 else \
+            no.setup(i, path)["orb"]
+        g = Geo(orb)
+        print("orbit", i, "(1, theta_R) is an automorphism:", inner(g), flush=True)
+        if i == 5:
+            print("second order:", second(Region(g, ns.admissible(orb)[610])), flush=True)
+    tri = trilinears()
+    print("trilinears of 610:", sum(tri.values()), dict(tri))
+    print("without a scalar of (0,1), (2,1), (4,1):",
+          sum(n for k, n in tri.items() if not {(0, 1), (2, 1), (4, 1)} & set(k)))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cache")
     ap.add_argument("--region", type=int, default=0)
     ap.add_argument("--exact", action="store_true")
+    ap.add_argument("--checks", action="store_true")
     args = ap.parse_args()
     path = Path(args.cache)
     path.mkdir(exist_ok=True)
+    if args.checks:
+        checks(path)
+        return
     if not (path / "tree5.pkl").exists():
         (path / "tree5.pkl").write_bytes(pickle.dumps(no.setup(5, path)["orb"]))
     geo = {5: Geo(pickle.loads((path / "tree5.pkl").read_bytes())),

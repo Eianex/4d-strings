@@ -17261,7 +17261,7 @@ evidence = ["agents/opus-5.5-high/scripts/e6_scales.py", "notes/e6-transposition
 
 [[result]]
 id = "R6048"
-title = "Transposition orbit 0 without spacetime supersymmetry: exact Z6 x Z2 partition functions with h = (-1)^F e(p.delta), 2 delta in I. Of 16383 shifts 10239 are consistent and 765 of these have no tachyon that is common to the whole moduli space of the torus. [Corrected 2026-12-22: this entry said that 3411 are level matched; that list, `admissible`, tests one representative of delta mod I only. It meets 961 of the 1279 classes under the Weyl group of the gauge group, and 59 of the 81 classes without permanent tachyon; the other 22 were not computed. What follows is about the list.] In the list 262 shifts have no permanent tachyon and 152 of them break all three SU(3). All 19 shifts of the list with at most one broken SU(3) were computed. The 16 with one broken are tachyon free at the rational point; 12 of them have exactly three net families of quarks under SU(3) x SU(2), no chiral colour exotics, and 242 or 266 Weyl fermions. Of the 91 with two broken only class representatives were computed: one net quark doublet. The shifts whose theta sectors alone contain three complete families (e.g. 1605) have a permanent tachyon in theta^2 h"
+title = "Transposition orbit 0 without spacetime supersymmetry: exact Z6 x Z2 partition functions with h = (-1)^F e(p.delta), 2 delta in I. Of 16383 shifts 10239 are consistent and 765 of these have no tachyon that survives all 4 moduli of the (2,2) block [corrected 2026-12-22: it said the whole moduli space; the other 12 moduli were not tested, except for 1605]. [Corrected 2026-12-22: this entry said that 3411 are level matched; that list, `admissible`, tests one representative of delta mod I only. It meets 961 of the 1279 classes under the Weyl group of the gauge group, and 59 of the 81 classes without permanent tachyon; the other 22 were not computed. What follows is about the list.] In the list 262 shifts have no permanent tachyon and 152 of them break all three SU(3). All 19 shifts of the list with at most one broken SU(3) were computed. The 16 with one broken are tachyon free at the rational point; 12 of them have exactly three net families of quarks under SU(3) x SU(2), no chiral colour exotics, and 242 or 266 Weyl fermions. Of the 91 with two broken only class representatives were computed: one net quark doublet. The shifts whose theta sectors alone contain three complete families (e.g. 1605) have a permanent tachyon in theta^2 h"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
@@ -17283,14 +17283,14 @@ evidence = ["agents/opus-5.5-high/scripts/e6_no_susy.py", "agents/opus-5.5-high/
 
 [[result]]
 id = "R6050"
-title = "A four-dimensional heterotic string vacuum without spacetime supersymmetry, without tachyons at tree level and with three net families of the Standard Model: transposition orbit 5 of N(E6^4) Z6-II (first chiral shift) divided by h = (-1)^F e(p.delta), shift 610 of the list `admissible` (incomplete: 3415 of 10239 consistent shifts, 237 of 255 Weyl classes; corrected 2026-12-22), at the rational point of moduli space. Gauge group SU(3)_c x SU(2)_w x U(1)_Y x [SU(3) x SU(2)^2] x U(1)^6, 400 massless left-handed fermions, no gravitino. Chiral content exactly 3 (Q, u^c, d^c, L, e^c) for an anomaly-free Y with k_Y/k_2 = 5/3; the rest is vector-like under the Standard Model and every massless fermion and boson has a standard electric charge (no fractional charges). There are massless scalars with the charges of the Higgs doublet. Checks: modular covariance 2e-14, integer multiplicities, Green-Schwarz relation Tr q^3 = Tr q x Gram/12 over the 14 Cartan charges with violation 1e-13. Shifts 607 and 42 also have three families, with vector-like states of charge 1/2 and 1/6 in the choices examined"
+title = "A four-dimensional heterotic string model at tree level, at one point of moduli space [corrected 2026-12-22: it said vacuum; the point is a saddle, R6061], without spacetime supersymmetry, without tachyons at that point and with three net families of the Standard Model: transposition orbit 5 of N(E6^4) Z6-II (first chiral shift) divided by h = (-1)^F e(p.delta), shift 610 of the list `admissible` (incomplete: 3415 of 10239 consistent shifts, 237 of 255 Weyl classes; corrected 2026-12-22), at the rational point of moduli space. Gauge group SU(3)_c x SU(2)_w x U(1)_Y x [SU(3) x SU(2)^2] x U(1)^6, 400 massless left-handed fermions, no gravitino. Chiral content exactly 3 (Q, u^c, d^c, L, e^c) for an anomaly-free Y with k_Y/k_2 = 5/3; the rest is vector-like under the Standard Model and every massless fermion and boson has a standard electric charge (no fractional charges). There are massless scalars with the charges of the Higgs doublet. Checks: modular covariance 2e-14, integer multiplicities, Green-Schwarz relation Tr q^3 = Tr q x Gram/12 over the 14 Cartan charges with violation 1e-13. Shifts 607 and 42 also have three families, with vector-like states of charge 1/2 and 1/6 in the choices examined"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-22"
 depends_on = ["R6048"]
-assumptions = ["tree level at the rational point only, which is on the edge of a tachyonic region (R6054)"]
+assumptions = ["tree level at the rational point only, which is on the edge of a tachyonic region (R6054) and a saddle of the tree potential (R6061)"]
 evidence = ["agents/opus-5.5-high/scripts/e6_no_susy_orbits.py", "agents/opus-5.5-high/data/e6_no_susy_orbits.json", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -17399,3 +17399,39 @@ date = "2026-12-22"
 depends_on = ["R6057"]
 assumptions = ["the parent model is not constructed"]
 evidence = ["agents/opus-5.5-high/scripts/e6_region_610.py", "agents/opus-5.5-high/reports/region-610.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6060"
+title = "At the rational point of the transposition orbits 0, 2, 3, 4, 5 and 6 the right twist alone, (1, theta_R), is an automorphism of the Narain lattice that commutes with theta. It is -1 on the two right directions moved by the 16 torus moduli and fixes every left vector, so for any h = (-1)^F e(p.delta) the first-order mass shifts t.eps of the scalars of the sectors h and theta^2 h come in pairs t, -t. The directions without a tachyon at first order are exactly those with t.eps = 0 for all t, of dimension 16 - rank(t)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6048"]
+assumptions = ["tree level, first order in the moduli", "h_theta and delta have no right-moving part, as in all these models"]
+evidence = ["agents/opus-5.5-high/scripts/e6_tree_stability.py", "agents/opus-5.5-high/reports/tree-stability.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6061"
+title = "In the 25 non-supersymmetric three-family models checked (13 shifts of transposition orbit 5, 610 included, and 12 of orbit 0) the tensors t of R6060 span all 16 moduli: no safe direction exists at the rational point. The tree potential starts there with a non-zero cubic term that is odd in the moduli, so the point is a saddle and not a minimum, whatever the quartic term"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6050", "R6054", "R6060"]
+assumptions = ["the list of massless vectors is numerical; the rank is exact", "local statement: it does not exclude tachyon-free regions elsewhere (R6057)", "the quartic term and the end of the condensation are not computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6061_r6062_tree_stability", "agents/opus-5.5-high/scripts/e6_tree_stability.py", "agents/opus-5.5-high/data/e6_tree_stability.json", "agents/opus-5.5-high/reports/tree-stability.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6062"
+title = "In the tachyon-free region of model 610 the selection rules allow no cubic coupling among massless scalars at generic points: each of the 9496 trilinears allowed at the rational point contains a scalar of the sectors h or theta^2 h (or its conjugate), and these are all massive in the region"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6055", "R6057"]
+assumptions = ["tree level, selection rules of R6055", "generic points: special points with more massless states are not covered", "says nothing about the quartic terms"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6061_r6062_tree_stability", "agents/opus-5.5-high/scripts/e6_tree_stability.py", "agents/opus-5.5-high/data/e6_region_610.json", "agents/opus-5.5-high/reports/tree-stability.md", "notes/e6-transposition-331.md"]

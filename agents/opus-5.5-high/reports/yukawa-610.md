@@ -2,7 +2,7 @@
 
 ## Resultado
 
-**Primero, el problema.** El punto racional de los modelos 610 y 607 está justo en el borde de una región con taquiones. Cualquier movimiento pequeño de los 16 módulos del toro, en cualquier dirección, crea un taquión. En el 42 pasa en todas las direcciones salvo un subespacio de 4 de las 16. R6050 sigue siendo cierto como estaba escrito (no hay taquiones *en ese punto*), pero el punto es un equilibrio inestable a nivel árbol, no un mínimo.
+**Primero, el problema.** El punto racional de los modelos 610 y 607 está justo en el borde de una región con taquiones. Cualquier movimiento pequeño de los 16 módulos del toro, en cualquier dirección, crea un taquión. En el 42 pasa lo mismo (R6061). *Corrección del 22 de diciembre de 2026: una versión anterior daba en el 42 un subespacio seguro de 4 direcciones, porque no miraba el sector θ²h.* R6050 sigue siendo cierto como estaba escrito (no hay taquiones *en ese punto*), pero el punto es un equilibrio inestable a nivel árbol, no un mínimo.
 
 **Lo bueno.** Las reglas de selección permiten a la vez:
 
@@ -99,7 +99,7 @@ Los conjuntos de 15 y 22 campos tienen 17 y 51 pares fuente. Haría falta que la
 
 ## 5. El borde taquiónico (*numerical*, más un argumento corto)
 
-En el sector h hay 1792 vectores con p_L² = 2 y p_R² = 1, que dan los 290 escalares sin masa de ese sector; su masa² es proporcional a p_R² − 1. Los módulos mezclan 8 direcciones izquierdas con 2 derechas. A primer orden p_R² cambia en 2 p_L·ε·p_R. En el 610 y el 607 los tensores p_L ⊗ p_R **suman cero y generan las 16 direcciones**. Para todo ε ≠ 0 hay entonces algún vector cuya masa² baja de cero. Con un desplazamiento de 0,05, p_R² − 1 = −0,095. Los trilineales módulo × χ × χ′* de las reglas de selección dicen lo mismo por otro camino.
+En el sector h hay 1792 vectores con p_L² = 2 y p_R² = 1, de los que θ² elimina 316; los demás dan los 290 escalares sin masa de ese sector; su masa² es proporcional a p_R² − 1. Los módulos mezclan 8 direcciones izquierdas con 2 derechas. A primer orden p_R² cambia en 2 p_L·ε·p_R. En el 610 y el 607 los tensores p_L ⊗ p_R **suman cero y generan las 16 direcciones**. Para todo ε ≠ 0 hay entonces algún vector cuya masa² baja de cero. Con un desplazamiento de 0,05, p_R² − 1 = −0,095. Los trilineales módulo × χ × χ′* de las reglas de selección dicen lo mismo por otro camino.
 
 No se ha buscado si hay otra región sin taquiones a distancia finita. Tampoco si las masas a un lazo estabilizan el punto.
 

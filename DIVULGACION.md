@@ -1,6 +1,38 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, vigésima primera entrada): el modelo estaba al borde de un precipicio, y hemos encontrado suelo firme
+## Lo último (22 de diciembre, vigésima segunda entrada): un espejo explica por qué el modelo se caía
+
+**En una frase.** El punto donde calculamos primero nuestro modelo se cae siempre, por una simetría de espejo. En la zona nueva no queda ninguna de las piezas que lo hacían caer.
+
+**El balancín.** Cuando deformamos un poco el espacio interno de la cuerda, la masa² de algunas partículas cambia así:
+
+cambio de masa² = 4 · t · ε.
+
+Aquí ε dice cuánto y hacia dónde deformamos, y t es un número propio de cada partícula (en realidad una lista de 16, una por cada deformación posible). Si t · ε es positivo, la partícula se vuelve más pesada, y no pasa nada. Si es negativo y la partícula tenía masa cero, su masa² baja de cero: es un taquión, y el modelo se cae.
+
+**El espejo.** En el punto antiguo el espacio interno es muy simétrico. La cuerda tiene dos clases de ondas, las que viajan hacia la izquierda y las que viajan hacia la derecha. Allí se puede girar solo las segundas y todo encaja otra vez. Ese giro cambia el signo de t. Así que por cada partícula con t = +2 hay otra con t = −2, como los dos asientos de un balancín. Con ε = 0,1:
+
+- la primera cambia en 4 · 2 · 0,1 = +0,8;
+- la segunda cambia en 4 · (−2) · 0,1 = −0,8.
+
+Da igual hacia dónde se empuje: un asiento baja siempre. *Es una demostración exacta para deformaciones pequeñas. Que haya partículas con t distinto de cero en las 16 direcciones lo hemos comprobado con código, en 25 modelos.*
+
+**Un paso de montaña.** La energía de ese punto empieza con un término de tres factores, ε · χ · χ, donde χ mide cuánto se enciende una de esas partículas. Un término así cambia de signo al cambiar el de ε. Con ε = 1 y χ = 2 vale 1 · 2 · 2 = 4, y con ε = −1 vale −4. Por un lado se sube y por el otro se baja. Eso no es el fondo de un valle.
+
+**La buena noticia.** Las reglas de la cuerda permiten 9496 términos de ese tipo en el punto antiguo. En todos participa al menos una partícula de un grupo concreto. En la zona sin taquiones que encontramos en la entrada anterior, las partículas de ese grupo son pesadas. Entre las que siguen sin masa quedan **cero** términos de tres factores. *Comprobado con código, en un punto cualquiera de la zona.*
+
+**Lo que falta.** El término siguiente tiene cuatro factores, como χ · χ · χ · χ. Si es positivo, forma un valle. Si es negativo, el modelo también se caería allí. No lo hemos calculado.
+
+| | estado |
+|---|---|
+| por qué el punto antiguo se cae | demostrado a primer orden |
+| términos de tres factores en la zona nueva | ninguno |
+| términos de cuatro factores | sin calcular |
+| dónde acaba el modelo si se cae | no se sabe |
+
+**Qué viene.** Con menos partículas ligeras, las reglas para dar masa a los quarks y a los electrones cambian. Hay que rehacer esa cuenta en la zona nueva.
+
+## 22 de diciembre (vigésima primera entrada): el modelo estaba al borde de un precipicio, y hemos encontrado suelo firme
 
 **En una frase.** Nuestro modelo de tres familias estaba en un punto inestable, pero existe otra zona sin esa inestabilidad donde las tres familias siguen intactas. Aún no sabemos si allí se quedaría quieto.
 

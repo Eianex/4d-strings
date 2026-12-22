@@ -170,6 +170,6 @@ Hay una segunda razón para los módulos que son adjuntos de un grupo no abelian
 
 ## 11. Reproducir y siguiente paso
 
-[`e6_tree_stability.py`](../scripts/e6_tree_stability.py): `CACHE` hace la prueba local (1 min), `--region N` busca regiones y `--exact` calcula el espectro en el punto de la sección 5. Datos en [`e6_tree_stability.json`](../data/e6_tree_stability.json). El recuento de trilineales por sectores y el control de segundo orden se hicieron con código auxiliar que no está en el repositorio.
+[`e6_tree_stability.py`](../scripts/e6_tree_stability.py): `CACHE` hace la prueba local (1 min), `--region N` busca regiones y `--exact` calcula el espectro en el punto de la sección 5. Datos en [`e6_tree_stability.json`](../data/e6_tree_stability.json). `--checks` repite la simetría en las seis órbitas, el recuento de trilineales por sectores y el control de segundo orden (añadido al integrar; medio minuto). El dato «el menor p_L² es 1» de la sección 4 y la comprobación del 1605 con los 16 módulos se hicieron con código auxiliar que no está en el repositorio.
 
 **Siguiente paso exacto:** el cuártico de árbol de los escalares de (1,1) y (3,1), que son los únicos impares en h sin masa dentro de la región. Si no es negativo en ninguna dirección, la región es estable a nivel árbol salvo direcciones planas.

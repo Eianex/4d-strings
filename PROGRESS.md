@@ -4,6 +4,29 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (vigésima segunda entrada) · Frente B: por qué el punto antiguo es inestable, y por qué ese fallo no se repite en la zona buena
+
+**La idea.** En la entrada anterior vimos que el punto donde habíamos calculado el modelo está al borde de los taquiones, las partículas que avisan de una inestabilidad. Queríamos saber si era mala suerte o si había una razón.
+
+**Qué salió.**
+- **Hay una razón, y es una simetría (R6060).** En ese punto la forma interna es tan simétrica que las partículas vienen en parejas opuestas. Si al deformar el espacio una sube de masa, su pareja baja lo mismo. *Demostrado con aritmética exacta, a primer orden, en seis familias de modelos.*
+- **Por eso no se salva ninguno (R6061).** En los 25 modelos con tres familias que hemos mirado, las 16 deformaciones posibles crean un taquión. El punto es un paso de montaña, no el fondo de un valle. *Comprobado con código.*
+- **En la zona buena falta justo la pieza que causa el problema (R6062).** La inestabilidad viene de 9496 términos que unen tres partículas ligeras. En la zona sin taquiones no queda ninguno en un punto cualquiera, porque en todos entra una partícula que allí es pesada. *Comprobado con código qué permiten las reglas.*
+
+| | punto antiguo | zona sin taquiones |
+|---|---|---|
+| deformaciones seguras | 0 de 16 | todas, si son pequeñas |
+| términos entre tres partículas sin masa | 9496 | 0 |
+| términos entre cuatro | sin calcular | sin calcular |
+
+**Qué significa.** La zona buena ha pasado la siguiente prueba de estabilidad. No es la última: falta el término que une cuatro partículas, que es el que decide. Tampoco sabemos dónde acabaría el modelo si se deja caer desde el punto antiguo.
+
+**Lo que corregimos.** Habíamos dicho que un modelo hermano, el 42, tenía cuatro deformaciones seguras. No las tiene: habíamos olvidado un grupo de partículas.
+
+**Qué viene.** Rehacer en la zona buena la cuenta de las masas de quarks y leptones, y buscar el modelo supersimétrico de partida.
+
+**Registro:** R6060 a R6062; corregidos los textos de R6048 y R6050. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 55. Informe: [estabilidad](agents/opus-5.5-high/reports/tree-stability.md).
+
 ## 22 de diciembre de 2026 (vigésima primera entrada) · Frente B: el modelo de tres familias no estaba en un sitio estable, y hemos encontrado uno sin taquiones
 
 **La idea.** Teníamos un modelo con tres familias completas y sin supersimetría. Faltaba saber si aguanta cuando se mueve la forma del espacio interno y cuando se añaden efectos cuánticos.

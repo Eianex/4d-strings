@@ -1,6 +1,31 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, sexta entrada): seis modelos hermanos, y uno que promete
+## Lo último (22 de diciembre, séptima entrada): de siete modelos quedan dos
+
+En la entrada anterior teníamos siete modelos hermanos. Hoy los hemos pasado por la prueba de la carga eléctrica.
+
+**En qué consiste la prueba.** Cada partícula lleva un número Y, la hipercarga. Junto con T₃, que vale +1/2 o −1/2 para las partículas que sienten la fuerza débil y 0 para las demás, da la carga eléctrica:
+
+Q = T₃ + Y
+
+Por ejemplo, el quark up tiene T₃ = 1/2 e Y = 1/6. Entonces Q = 1/2 + 1/6 = 3/6 + 1/6 = 4/6 = 2/3. El quark down tiene T₃ = −1/2 y la misma Y: Q = −3/6 + 1/6 = −1/3. Son sus cargas reales.
+
+Cada modelo tiene 14 cargas internas, e Y tiene que ser una combinación de ellas. La pregunta es si existe una combinación que dé a la vez las cargas correctas de las tres familias. Son ecuaciones sencillas, pero muchas, y el programa recorre todas las posibilidades.
+
+**El resultado.** Funciona en tres de los siete. Dos de esos tres tienen la misma lista de cargas, así que quedan dos candidatos distintos: el nuestro de siempre y uno nuevo. *Comprobado con aritmética exacta, en una variante de cada modelo.* La rama dot hizo las cuentas de cuatro de ellos por separado y coincide.
+
+**Nos equivocamos de favorito.** En la entrada anterior apostábamos por otro hermano. Parecía que sus partículas sentían tres fuerzas a la vez. Solo veíamos una parte de sus cargas, como quien mira la sombra de un objeto y confunde tres cosas alineadas con una sola. Con todas las cargas a la vista, eran tres grupos distintos, y ese modelo no pasa la prueba.
+
+**Qué tiene de especial el nuevo.** Sus partículas se reparten en dos grupos:
+
+- quarks, antiquarks up y positrones por un lado;
+- antiquarks down y leptones por otro.
+
+Es el mismo reparto que propusieron Georgi y Glashow en 1974 para unir tres fuerzas en una. Aquí no lo hemos puesto a mano: sale de la cuerda. Además, todas las partículas sin color tienen carga entera, como se observa.
+
+**Lo que falta.** El protón. En este modelo, el término que da masa al electrón y el que desharía el protón se distinguen solo en una cosa: el primero contiene el campo de Higgs. Necesitamos un vacío que sepa distinguir al Higgs de un leptón. Es lo siguiente que buscamos.
+
+## 22 de diciembre (sexta entrada): seis modelos hermanos, y uno que promete
 
 Nuestro modelo tiene un defecto de nacimiento: los leptones y los antiquarks salen de piezas gemelas, y eso deja al protón sin protección. La pregunta es si algún modelo parecido nace sin ese defecto.
 
@@ -11,7 +36,7 @@ Nuestro modelo tiene un defecto de nacimiento: los leptones y los antiquarks sal
 **Por qué 27.** Hay un grupo de partículas que sale de los puntos fijos de un giro de 1/6 de vuelta. El número 27 es 3 × 3 × 3, y se puede repartir de varias maneras:
 
 - en nuestro modelo, 27 = 9 + 9 + 9: nueve piezas que sienten la fuerza de color, nueve que sienten la débil y nueve que sienten una tercera. Las dos primeras son las gemelas del problema;
-- en uno de los hermanos, 27 = 3 × 3 × 3 de verdad: cada partícula siente las tres fuerzas a la vez.
+- en uno de los hermanos, 27 = 3 × 3 × 3 de verdad: cada partícula siente las tres fuerzas a la vez. *(Corregido en la séptima entrada: no era así.)*
 
 Un quark es justo eso, una partícula que siente la fuerza de color y la débil. En ese hermano los quarks nacerían en el giro de 1/6, y los antiquarks y leptones tendrían que venir de otros sitios, quizá distintos entre sí.
 

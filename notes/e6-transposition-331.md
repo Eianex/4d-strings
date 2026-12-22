@@ -561,6 +561,8 @@ ven por su proyección sobre los seis ejes de la red I; una misma proyección pu
 | 5 | 1296 | 6 | 44 | dos A₂: (6 de 1/3 + 6 de 4/3) y 6 de 1/3 |
 | 6 | 1296 | 6 | 50 | tres A₂: (6 de 1/3 + 6 de 4/3), 6 de 1/3 y 6 de 4/3 |
 
+> **Corregido en la sección 24.** El patrón (3,3,3) de la órbita 6 es un efecto de la proyección. Lo que sigue se deja como se escribió.
+
 **La órbita 6 es distinta en lo que importa.** Los 27 estados de θ¹ son triplete de los tres conjuntos A₂ a la vez, como un único (3,3,3). En nuestro modelo, θ¹ da los nueve
 antitripletes de cada factor, que son los gemelos de la sección 20. En la órbita 6 los antitripletes que cancelan la anomalía tienen que venir de otro sitio, y no hay motivo para que los de
 color y los débiles lo hagan del mismo modo.
@@ -568,6 +570,46 @@ color y los débiles lo hagan del mismo modo.
 *Límites.* No se conoce el álgebra completa ni sus niveles, ni la hipercarga, ni el contenido de θ², θ³ y θ⁴ bajo todo el grupo. Que la órbita 6 evite a los gemelos es una **idea por comprobar**.
 
 Script: [`e6_orbit_spectra.py`](../agents/opus-5.5-high/scripts/e6_orbit_spectra.py). *Estado: numerical* (motor exacto, un desplazamiento por órbita).
+
+## 24. R6024: todas las cargas de las siete órbitas, y la hipercarga
+
+**Método.** Es la resolución toral de dot. El giro izquierdo se escribe como producto de elementos de Coxeter de pares A₂ ortogonales por un resto que los fija o los intercambia. Cada elemento de
+Coxeter equivale a un desplazamiento, la suma de las dos raíces entre 3 (entre 6 en el par intercambiado). Así se ven las 14 direcciones de Cartan. El espectro proyectado coincide con el original en los
+seis sectores de cada órbita, y las anomalías del Cartan entero se anulan. El color puede ser un su(3) o la diagonal de varios; el débil, un su(2) gauge o un su(2) regular o principal dentro de uno o varios factores; Y es
+cualquier vector real que conmute con ambos. El índice exacto se busca así: los huecos del Modelo Estándar cuentan con signo menos, y en cada representación toda carga con índice positivo debe
+coincidir con una de índice negativo. Cada coincidencia es una ecuación lineal, así que la búsqueda termina y es completa. No quedó ningún caso indeciso.
+
+| Órbita | Álgebra | Inclusiones | Índice no abeliano | Primeros momentos | Tres familias exactas |
+|---|---|---:|---:|---:|---:|
+| 0 (R5031) | SU(3)₂³ × U(1)⁸ | 36 | 6 | 6 | **6** |
+| 1 | SU(3)₂³ × U(1)⁸ | 36 | 6 | 6 | **6** |
+| 2 | SU(3)₁² × SU(3)₂⁴ × U(1)² | 7084 | 225 | 150 | 0 |
+| 3 | SU(3)₁² × SU(3)₂² × SU(2)₂² × U(1)⁴ | 1048 | 65 | 50 | 0 |
+| 4 | SU(3)₁² × SU(3)₂² × U(1)⁶ | 232 | 15 | 0 | 0 |
+| 5 | SU(3)₂⁴ × SU(3)₁ × U(1)⁴ | 1320 | 45 | 39 | **39** |
+| 6 | SU(3)₁² × SU(3)₂⁴ × U(1)² | 7084 | 225 | 150 | 0 |
+
+dot obtuvo por separado los resultados de las órbitas 1 a 4 (commits 251d369b, 370cba39, bf44aa87, 28e24025), con los mismos recuentos en las órbitas 1, 2 y 3. En la 4 coincide la exclusión.
+
+**Corrección de R6023.** En la órbita 6, θ¹ no es un (3,3,3): son tres copias de (3,3)+(3,3)+(3,3). Además no admite hipercarga con tres familias. Se retira la esperanza de la sección 23.
+
+**Las órbitas 0 y 1 tienen la misma tabla de cargas abelianas.** Hay un isomorfismo entre los dos grafos de cargas (vértices: multipletes cargados con su norma y multiplicidad; aristas: productos
+escalares), en [`e6_orbit_same_charges.py`](../agents/opus-5.5-high/scripts/e6_orbit_same_charges.py), con todos los sectores juntos y el primer desplazamiento. No prueba que las dos teorías sean la misma, porque no compara momentos derechos ni acoplamientos.
+
+**La órbita 5.** Factores A, B, C, D de nivel 2 y E de nivel 1. Los campos quirales son:
+
+* θ¹: tres copias de (3_A,3_D) + (3̄_B,3_D) + (3̄_C,3_D), con cargas (1/6,−1/3), (1/6,1/6), (−1/3,1/6) bajo los dos primeros U(1);
+* θ³: (3̄_A,3_B,3_C); dos copias de cada (A,B), (A,C) y (B,C) en versiones con carga; (3̄_D,3̄_E); adjuntos de A, B, C y D; 11 singletes.
+
+Con color C y débil B (las seis elecciones ordenadas entre A, B y C son equivalentes) hay 529 espacios de hipercarga. En los de norma mínima, k_Y toma los valores 10/3, 43/12, 13/3, 67/12, 22/3, 37/3 y 58/3.
+**Solo una deja todas las cargas eléctricas enteras** en los estados sin color, y tiene k_Y = 10/3, es decir sin²θ_W = 3/8. Las demás dan partículas de carga ±1/2 u otras fracciones. Con el débil en D ninguna de las 60 mínimas es entera.
+En las familias con direcciones libres solo se ha mirado el punto de norma mínima.
+
+En esa lectura Q, uᶜ y eᶜ vienen de θ³ y son un triplete de SU(3)_A. Las nueve dᶜ y los nueve L vienen de θ¹ y son tres tripletes de SU(3)_D. Toda carga U(1) es igual dentro de 10 = (Q, uᶜ, eᶜ) y dentro
+de 5̄ = (dᶜ, L), salvo un múltiplo de Y, como en SU(5). Consecuencia: uᶜdᶜdᶜ, Q L dᶜ y L L eᶜ llevan siempre las mismas cargas, y al protón solo lo puede proteger una simetría que distinga H_d de L y de dᶜ.
+
+Scripts: [`e6_orbit_toral.py`](../agents/opus-5.5-high/scripts/e6_orbit_toral.py), [`e6_orbit_embeddings.py`](../agents/opus-5.5-high/scripts/e6_orbit_embeddings.py) y [`e6_orbit5_hypercharge.py`](../agents/opus-5.5-high/scripts/e6_orbit5_hypercharge.py).
+*Estado: numerical* (aritmética exacta sobre el espectro del motor; un desplazamiento por órbita).
 
 ## Qué no dice esta nota
 
@@ -577,9 +619,9 @@ Script: [`e6_orbit_spectra.py`](../agents/opus-5.5-high/scripts/e6_orbit_spectra
 * Ninguna de estas reglas separa el doblete H_d de los leptones. Los uᶜdᶜdᶜ están
   prohibidos a todo orden solo en la dirección de la sección 17 y mientras se conserve la Z₃ᴿ. Al romper la supersimetría pueden
   reaparecer, así que la estabilidad del protón no está demostrada.
-* Salvo la sección 23, solo se ha estudiado el representante de transposición de R5029 con sus ocho desplazamientos.
+* Salvo las secciones 23 y 24, solo se ha estudiado el representante de transposición de R5029 con sus ocho desplazamientos.
 
 ## Siguiente paso
 
-(1) Órbita 6: resolver la Cartan completa con el método toral de dot, leer los antitripletes y ver si hay hipercarga con tres familias. (2) Repetir la pregunta de las secciones 20 y 21 en otros representantes con tres familias: es un filtro rápido que solo usa cargas. (3) Qué masa ganan los octetes y las
-parejas de carga ±1 al romper la simetría R junto con la supersimetría. (4) Acoplamientos a un lazo con el contenido ligero.
+(1) Órbita 5, lectura entera: buscar un vacío con todos los términos D nulos y una simetría que separe H_d de las tres familias de L y dᶜ. (2) Las reglas de selección completas de la órbita 5 (momento derecho, momento H, giro) y los otros siete
+desplazamientos. (3) Planitud F y masas de los estados sobrantes en esa dirección.

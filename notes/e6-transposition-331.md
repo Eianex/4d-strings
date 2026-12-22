@@ -710,6 +710,71 @@ Que una familia vaya por delante es lo que se ve en la naturaleza, pero el top r
 
 Script: [`e6_orbit5_yukawa_degree.py`](../agents/opus-5.5-high/scripts/e6_orbit5_yukawa_degree.py).
 
+## 30. R6030: si además el vacío es F-plano, el top necesita cinco valores
+
+El superpotencial cúbico de los campos que se pueden encender tiene solo dos términos: P T X y P T′ X′, con P = (6̄_D,3_E), T y T′ = (3̄_D,3̄_E) y X, X′ los octetos de D (T, X en θ⁰; T′, X′ en θ³). Son los mismos campos que pide el top. Con índices, P = S_{e,ab}, simétrico en ab, y T = w^e_a.
+Los términos F de X y de T imponen (P T)₈ = 0 y que S_e X sea una matriz simétrica. Igual con primas.
+
+Todo término Q uᶜ H_u de grado 6 o 7 lleva un P, un T (o T′), uno o dos octetos, y nada más con carga de D o E. Entonces:
+
+* con un octeto, el único singlete contiene (P T)₈, que es 0;
+* con dos, 6̄ × 3̄ = 8 + 10̄ y solo queda la parte 10̄: ε^{adc} S_{e,ab} X^b_d w^e_g X′^g_c. Es 0 porque S_e X es simétrica en a, d.
+
+Así que el Yukawa up empieza a grado 8, con (v/M)⁵ como mínimo. Ningún término cuártico contiene estos campos, y las correcciones a sus términos F, de grado 4 en los valores, tampoco dan nada por debajo de grado 8. Las direcciones I y II de la sección 28 tienen su primer término up justo a grado 8.
+
+**Lectura.** Con estos vacíos, la órbita 5 tiene la cuenta correcta de familias pero un top muy ligero, salvo que los valores sean del orden de la escala de la cuerda. *Estado:* lista de términos numerical; la anulación es un argumento corto de índices. Supone que los dos coeficientes cúbicos no son nulos.
+
+Script: [`e6_orbit5_yukawa_degree.py`](../agents/opus-5.5-high/scripts/e6_orbit5_yukawa_degree.py).
+
+## 31. R6031: operadores de dimensión 5 en la órbita 5
+
+La misma cuenta de la sección 29, para cualquier vacío, con las reglas y los singletes de SU(3)⁵:
+
+| Operador | Primer grado | Valores |
+|---|---:|---|
+| uᶜuᶜdᶜeᶜ | 5 | uno: (−1/2, 1) o (3_A,3_B), ambos de θ³ |
+| Q Q Q L | 7 | tres |
+| uᶜ eᶜ D (triplete pesado) | 6 | tres |
+| Q Q D | 7 | cuatro |
+
+En las direcciones I y II, y contando solo estados de las clases que contienen a los ligeros, uᶜuᶜdᶜeᶜ aparece ya a grado 5 y Q Q Q L a grado 8. La misma lentitud que perjudica al top frena Q Q Q L. El operador uᶜuᶜdᶜeᶜ es el peligro directo que queda: lleva un solo factor v/M.
+Solo entra por el dᶜ de θ⁰, (3_A,3̄_B,3̄_C), así que su tamaño depende de cuánto dᶜ ligero haya en ese estado. Con coeficientes al azar y las masas de los pares dᶜ–D hasta grado 8, la parte de ese estado en los dᶜ ligeros de I y II es de orden (v/M)³ (ajuste de cuatro valores de v/M entre 0,4 y 0,05). El operador efectivo sería entonces de orden (v/M)⁴. *Estado: numerical* para los grados (condiciones necesarias) y *heuristic* para la mezcla.
+
+## 32. R6032: los términos F de grado 7, y comparación con el vacío de dot
+
+**Traducción.** Un mapa lineal exacto lleva los 376 estados de la tabla de dot (órbita 5, "monodromía 4") a nuestras etiquetas. Con él se leen sus dos soportes, de 19 y 22 valores. Los D se anulan en ambos.
+
+**Protón.** En los dos soportes de dot solo queda U(1)_Y. Todos los uᶜdᶜdᶜ (18) y Q L dᶜ (27) de los campos ligeros son neutros: ninguna simetría los prohíbe. dot llega a lo mismo con amplitudes (commit e810c99f): uno de los uᶜdᶜdᶜ sobrevive tras las primeras masas. También confirma por su lado que no hay Yukawa up, hasta t¹² en su expansión. Su soporte está lejos de los 486 de la sección 27: habría que quitar al menos 9 campos y añadir 4.
+
+**Términos F en I y II.** Los monomios de grado 7 pasan también la invariancia bajo SU(3)⁵. Contando componentes, y no solo pesos, hay 11 fuentes en I y 15 en II. Se ha preguntado si un pequeño cambio de los valores las compensa: hay que resolver M δ = −F, con M la matriz de masas de los campos neutros hasta grado 5 y coeficientes invariantes al azar. **La respuesta es no** en las dos.
+En I, dos de las fuentes son un único monomio sin ninguna entrada de masa, así que nada las puede cancelar a este orden. **Con coeficientes genéricos, I y II se levantan a grado 7.** Solo se salvarían si la cuerda anula esos coeficientes. El mismo método reproduce la reparación de dot en su soporte de 19 valores.
+
+*Estado: numerical* (reglas de selección, tensores invariantes al azar módulo 2⁶¹ − 1, orden lineal). Script: [`e6_orbit5_repair.py`](../agents/opus-5.5-high/scripts/e6_orbit5_repair.py).
+
+## 33. R6033: el mismo recuento en la órbita 0, para cualquier vacío
+
+Con las seis lecturas de R6024 y todas las hipercargas aisladas de carga entera (63 por lectura):
+
+| k_Y | casos | Q uᶜ H_u | Q dᶜ H_d: cualquier dᶜ / dᶜ de θ¹ | L eᶜ H_d | uᶜdᶜdᶜ |
+|---|---:|---:|---:|---:|---:|
+| 10/3 | 18 | **5** | 3 / 5 | 5 | 5 |
+| 22/3 | 108 | 5 | 3 / 5 | 5 | 5 |
+| 22/3 | 36 | 6 | 3 / 5 | 5 | 5 |
+| 34/3 | 108 | 5 | 3 / 5 | 5 | 5 |
+| 58/3 | 54 + 54 | ninguno hasta 7 | 3 / 5 | 5 o 6 | 5 o 6 |
+
+Con k_Y = 10/3 el Yukawa up lleva (v/M)²: un antitriplete de familia de θ¹ y un campo neutro. Los dos multipletes Q se acoplan a los tres uᶜ. En la órbita 5 el mínimo es (v/M)³, y (v/M)⁵ con F plana (secciones 29 y 30).
+
+**Balance de los dos modelos con tres familias.** La órbita 0 da masa al top antes, pero ninguna simetría de un vacío D-plano da masa a los leptones y protege al protón (R6021). La órbita 5 tiene esa simetría (R6026) y le falta el top. *Estado: numerical* (condiciones necesarias).
+Script: [`e6_orbit0_yukawa_degree.py`](../agents/opus-5.5-high/scripts/e6_orbit0_yukawa_degree.py).
+
+## 34. R6034: las órbitas 0 y 1 son la misma teoría
+
+dot lo demostró en el commit ad69abbe. Aquí se ha rehecho con otros representantes: 32 isometrías exactas de W(E₆)⁴, que son la identidad en la parte derecha, conservan Γ, conjugan los giros en forma toral y emparejan los desplazamientos salvo traslaciones. Añadiendo −1 en Γ, los 16 pares (órbita, desplazamiento) forman una sola clase.
+Los determinantes 1296 y 144 no lo impiden, porque las redes fijas de Γ tienen el mismo rango y el mismo grupo discriminante. Como control independiente, las tablas sin masa con todas las etiquetas son isométricas. La equivalencia es de teorías conformes a nivel árbol, con los levantamientos estándar.
+
+**De las siete órbitas quedan, por tanto, dos teorías distintas con tres familias: la 0 y la 5.** *Estado: numerical* (aritmética exacta). Script: [`e6_orbits_0_1.py`](../agents/opus-5.5-high/scripts/e6_orbits_0_1.py).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -722,5 +787,4 @@ Script: [`e6_orbit5_yukawa_degree.py`](../agents/opus-5.5-high/scripts/e6_orbit5
 
 ## Siguiente paso
 
-(1) Un vacío de la órbita 5 que contenga (6̄_D,3_E), (3̄_D,3̄_E) y 8_D. Sus términos F cúbicos no se pueden evitar, pero quizá se cancelen entre sí: 8_D aparece en (6̄_D,3_E)(3̄_D,3̄_E)8_D y en 8_D³. (2) El mismo grado mínimo del Yukawa up en las órbitas 0 y 1, para comparar.
-(3) Los términos de dimensión 5. (4) La relación entre las órbitas 0 y 1.
+(1) En la órbita 0, la obstrucción de R6021 supone que el leptón toma su masa de un H_d holomorfo. Si la supersimetría se rompe a escala alta, también puede tomarla de H_u conjugado (L eᶜ H_u†), como en el Modelo Estándar. Hay que ver si una simetría lo permite y prohíbe uᶜdᶜdᶜ y Q L dᶜ. (2) En la órbita 5, una dirección con U(1)_x y una simetría R que proteja la planitud F.

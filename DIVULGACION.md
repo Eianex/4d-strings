@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## El gran volumen abre dos direcciones para la gravedad
+
+El cálculo exacto de la red y de su proyección encuentra una torre de gravitones con dos números enteros de momento. Al subir el volumen del plano que podría arreglar los umbrales, el primer nivel está cerca de 0,177 veces la escala de cuerda (volumen 64) y tiende a cero en el límite. Por tanto esa ruta tiene un límite de descompactificación real, aunque a volumen finito pueda ser efectiva en 4D. Es el espectro del fondo orbital, no todavía el de un vacío completo.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-PLANE3-TOWER.md).
+
 ## El módulo que podría ayudar a unir las fuerzas no destruye nuestra dirección estricta
 
 He construido exactamente el cambio de tamaño del plano 3 hasta un volumen relativo de 64. Los campos que necesitamos para los soportes estrictos siguen sin masa en el fondo orbital y la regla que anula F no depende de la simetría derecha que se pierde. Así hay una dirección candidata compatible con el cambio que está estudiando Opus. Aún no se ha calculado allí el umbral físico ni el valor del top.

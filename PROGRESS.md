@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Órbita 0: torre gravitatoria física del plano3 de gran volumen
+
+En Γ∩(A⊕R), 36 null mínimos (mayorante8) generan 12 planos sin identificar mod2. Saturación primitiva de todos: Gram derecha A2(2), det12, 6 momentos mínimos p_R²=4/V. Giro −1, shift ortogonal y lift de dos signos +1 dan tres órbitas invariantes de gravitón espín2 en el primer nivel y torre infinita rango2, M_KK/M_s=√(2/V), 0.177 a V64. Límite KK genuino del fondo orbital, no no-go sobre el vacío higgsado ni otros puntos.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-PLANE3-TOWER.md).
+
 ## Órbita 0: el boost de plano3 de High preserva el soporte estricto rango7
 
 Complemento R6039/R6040, boost racional V64 (a=65/16,b=63/16), fija giro izquierdo toral/derecho geométrico, shift y A2 derecho. Todas las raíces gauge, T/Tbar, adjuntos, VEV U2 10/11 y sectores impares originales sobreviven; sólo se levantan seis singletes Y=0 originales. HNF reducido sin R6 (gauge, sector, R3) sigue vetando F de materia a todo orden y udd/uude/QQQL/QQD, HuHd y dθ1-D para soportes rango3 y7. No umbral ni acoplamiento a V64 calculado, posibles realces/loci y D corregidas pendientes.

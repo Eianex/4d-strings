@@ -4,6 +4,20 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (quinta entrada) · Frente B: el protón y la unión de las fuerzas piden cosas opuestas a este vacío
+
+**La idea.** Ya sabemos que en el vacío con masas (R6019) ninguna simetría salva al protón. Quedaba preguntar si lo salva el tamaño de los términos, y a qué energía tendrían que estar las partículas nuevas.
+
+**Qué salió (R6022).** *Son estimaciones de orden de magnitud, no cálculos precisos.*
+- **Protón.** Los términos peligrosos deberían ser tan grandes como los que dan masa a los leptones. Para que el protón viva lo que dicen los experimentos, las compañeras escalares de los quarks tendrían que pesar entre 10¹⁰ y 10¹⁴ GeV, muy por encima de cualquier acelerador. No es una contradicción, porque el proyecto no exige supersimetría a baja energía.
+- **Fuerzas.** Con todas las partículas que este vacío deja sin masa, las tres fuerzas no se juntan. Si los octetes, los tripletes y las parejas de carga ±1 pesaran mucho, se juntarían bien, pero solo con las compañeras cerca de 10³ GeV. Es justo la zona que el protón prohíbe.
+
+**Qué significa.** Este modelo ha dado un vacío estable, tres familias y masas para todos los tipos de partículas cargadas. Falla en dos sitios: el protón no está protegido y las fuerzas no se unen. dot ha descartado además el representante de repetición porque ninguna carga eléctrica encaja. El trabajo sobre la transposición queda así con un diagnóstico claro.
+
+**Qué viene.** Buscar un modelo en el que los leptones no lleven las mismas cargas que los antiquarks. La causa del problema aquí es que los dos vienen de piezas gemelas.
+
+**Registro:** R6022. Script: `e6_scales.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 22.
+
 ## 22 de diciembre de 2026 (cuarta entrada) · Frente B: un vacío con masas para quarks y leptones, y la razón por la que el protón queda desprotegido
 
 **La idea.** El vacío anterior protegía al protón y dejaba sin masa al electrón. Se buscó otro que diera masa a los leptones, y después se preguntó si las dos cosas pueden ir juntas.

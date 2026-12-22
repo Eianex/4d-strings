@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Dos masas tipo up y tres tipo down ya tienen una textura física
+
+Calculadas las 72 interacciones de cinco campos con dos tipos de adjunto. Encontramos una dirección de once valores que mantiene las fuerzas D canónicas y F de materia nulas, deja tres simetrías U(1) extra además de la hipercarga y admite dos masas up y tres down en el primer orden de Yukawa. También prohíbe varios operadores peligrosos a todo orden perturbativo mientras la supersimetría esté intacta. Aún hay partículas extra y falta la física de su ruptura.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-RANK7-PHYSICAL.md).
+
 ## El acoplamiento temprano sí alcanza un quark ligero
 
 Con un quinto campo en cada soporte, las tres parejas de quarks extra se hacen pesadas por interacciones cúbicas que hemos calculado. El quark restante que entra en la interacción W5 y su Higgs se mantienen ligeros: la contribución en potencia dos es estrictamente no nula. Sigue sin ser una predicción de la masa del top, ni un modelo sin exóticos.

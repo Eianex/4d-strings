@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Órbita 0: 72 Yukawas W5 físicas, soporte estricto rango7 y veto bariónico
+
+Se prueban 72 constantes (6 up + 12 down, 2 adjuntos × 2 Q) por cortes y proyección de corrientes. Once VEV con D canónica exacta, F de materia a todo orden por HNF de carga/sector/R3/R6; SM×U(1)^3. Q y D de la T pesada tienen masas cúbicas físicas; menores con monomio único prueban up≥2 con Hu40 y down3 con mezcla Hd, sobre ligeros. udd,uude,QQQL,QQD,LLe vetados a todo orden holomorfo; ueD/QLd permitidos, exóticos y SUSY rota pendientes.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-RANK7-PHYSICAL.md).
+
 ## Órbita 0: la Yukawa W5 es del Q ligero en dos soportes D/F
 
 Añadiendo adjunto débil Cartan a cada soporte R3, D canónica y F de materia a todo orden se conservan. Cuatro cúbicos físicamente no nulos T Tbar 8_A/B dan matriz líder bI+aE, rango3; el Q testigo W5 de la otra T queda ligero, u sin conjugado y Hu sin masa de materia a todo orden. Su único W5 con dos VEV físicos no se cancela al proyectar, y_u=c t²+O(t³), c≠0. Gauge residual SM×U(1)^7; exóticos no resueltos.

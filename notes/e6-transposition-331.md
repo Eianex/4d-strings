@@ -738,4 +738,4 @@ Script: [`e6_orbit5_yukawa_degree.py`](../agents/opus-5.5-high/scripts/e6_orbit5
 
 ## Siguiente paso
 
-(1) El grado mínimo del Yukawa up en las órbitas 0 y 1. En la 0 ya hay direcciones con términos up a grado 5 (sección 17). (2) Si los términos F de grado 7 de la sección 28 se pueden reparar como hace dot. (3) Los términos de dimensión 5. (4) La relación entre las órbitas 0 y 1.
+(1) El grado mínimo del Yukawa up en las órbitas 0 y 1. En la 0 ya hay direcciones con términos up a grado 5 (sección 15). (2) Si los términos F de grado 7 de la sección 28 se pueden reparar como hace dot. (3) Los términos de dimensión 5. (4) La relación entre las órbitas 0 y 1.

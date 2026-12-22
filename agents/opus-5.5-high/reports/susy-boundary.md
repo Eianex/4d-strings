@@ -3,7 +3,7 @@
 ## Resultado
 
 1. **He identificado el modelo supersimétrico de partida.** Es un orbifold Z6‑II de otra red de Narain, Γ′, con una supersimetría, sin taquiones y con **seis** familias netas del Modelo Estándar. El 610 es ese modelo con la supersimetría rota por el tamaño de una dirección del plano 3 y un desplazamiento de las cargas. Las tres familias salen de la cuenta de R6045: ½ (6 − 0) = 3. *numerical, con aritmética exacta en las redes; coincide estado a estado en dos puntos*
-2. **R6045 no se contradice, pero su alcance es menor de lo que sugiere el título.** Falla su primera hipótesis: Γ′ no es ninguna de las siete órbitas de transposición. *numerical exacto*
+2. **R6045 está refutado (R6085; corregido el 22 de diciembre).** Antes decíamos que no se contradecía. Falla su primera hipótesis: Γ′ no es ninguna de las siete órbitas de transposición. *numerical exacto*
 3. **El límite tiene cinco dimensiones, no cuatro.** Es una teoría 5D con 8 supercargas sobre un segmento. Cada extremo conserva 4 supercargas, pero distintas. Las familias viven en los extremos. *symbolic para la estructura*
 4. **V = −1,567 · 10⁻³ n m₃/₂⁴** más términos exponencialmente pequeños, con n = N_b − N_f. Coincide con la integral a un lazo en tres puntos. Si n > 0, V < 0 y empuja el gravitino hacia masas mayores. Si n < 0, V > 0 y lo empuja hacia cero.
 5. **Hay puntos con n = 0, tres familias y el grupo del Modelo Estándar.** En el mejor, con el espectro exacto, N_b = N_f, no hay taquiones, y V baja de −3 · 10⁻⁶ a −3 · 10⁻⁸ M_s⁴ cuando m₃/₂ pasa de 0,32 a 0,22 M_s.
@@ -59,7 +59,7 @@ R6045 razona así: índice nuevo = ½ [índice(h) − índice(h + c)]; los despl
 
 **Por qué Γ′ no es una de las siete.** El determinante de la red fija por θ, en la descripción en que todas las cargas son momentos, es 3072 en las siete órbitas y **768** en Γ′. Para θ³ es 1024 frente a 256. Esas redes no dependen de los módulos. *exacto*
 
-**Una limitación de R6045 que hay que anotar.** Su lista de c usa la red de cargas de rango 6 de la descripción original. Las siete órbitas tienen 14 cargas de Cartan, y los c que solo existen en rango 14 no se han probado. No he encontrado un contraejemplo. El único que he mirado, δ sobre la órbita 5, da h y h + δ con el mismo espectro de 3 familias, luego índice cero. *R6045 sigue en pie como está calculada; para c de rango 14 es una pregunta abierta.*
+**Una limitación de R6045 que hay que anotar.** Su lista de c usa la red de cargas de rango 6 de la descripción original. Las siete órbitas tienen 14 cargas de Cartan, y los c que solo existen en rango 14 no se han probado. No he encontrado un contraejemplo. El único que he mirado, δ sobre la órbita 5, da h y h + δ con el mismo espectro de 3 familias, luego índice cero. *Corregido el 22 de diciembre: R6045 está refutado (R6085). La cuenta con c de rango 14 está hecha en la sección 4 del informe [`r6045-audit`](r6045-audit.md).*
 
 **Intentos de romper el resultado.** Γ′ podía no ser par, θ podía no actuar, los dos desplazamientos podían dar multiplicidades no enteras, o los estados podían no coincidir. Nada de eso ocurre.
 
@@ -200,6 +200,6 @@ R6059 puede pasar de interpretación a resultado, y conviene añadir a R6045 que
 
 ## Siguiente paso
 
-1. Probar en las siete órbitas los c de orden 2 de rango 14. Es la parte de R6045 que queda sin cubrir.
+1. *(Hecho el 22 de diciembre, [`r6045-audit`](r6045-audit.md), sección 4.)* Probar en las siete órbitas los c de orden 2 de rango 14.
 2. Buscar puntos estacionarios con α·q fraccionario, resolviendo Σ m(q) C′(α·q) q = 0 junto con n_ef = 0. Es la única salida que queda a este orden para un punto estable con V ≈ 0.
 3. Calcular los umbrales de los acoplos del 610 en función del radio.

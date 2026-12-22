@@ -520,7 +520,7 @@ def test_r6044_large_torus_split():
     assert abs(slope + (a.et.closed(60) - a.et.closed(50)) / 20) < 1e-6
 
 
-def test_r6045_no_order_two_shift_and_r_twists():
+def test_lists_of_admissible_shifts_and_r_twists():
     """Admissible shifts differ by order 3 only; theta inverts R-twists of order 2 and 4 only."""
     import json
     _program()
@@ -935,3 +935,40 @@ def test_r6086_r6087_model_e_is_a_saddle():
     good = [m for m in free if m["readings with three families"]]
     assert [(m["fermions"], m["scalars"], len(m["shifts"]), m["twisted cubics allowed"])
             for m in good] == [(284, 432, 9, 156)]
+
+
+def test_r6088_r6096_supersymmetric_models_s5_and_s():
+    """Stored spectra of S5 and S: anomalies; exact U(1)' certificate of S; stored orders."""
+    import json
+    from pathlib import Path
+    data = Path(__file__).resolve().parents[1] / "agents" / "opus-5.5-high" / "data"
+    raw = json.loads((data / "e6_susy_shifts.json").read_text())
+    for numbers, classes, _, _, content in raw["orbit 5"]:
+        # (colour label, weak label, 6Y, copies): tr Y = tr Y^3 = 0 and three net e^c
+        dim = {(0, 0): 1, (1, 0): 3, (0, 1): 3, (1, 1): 8}
+        for k in (1, 3):
+            assert sum(dim[a, b] * (w + 1) * y**k * n for a, b, w, y, n in content) == 0
+        net = {(a, b, w, y): n for a, b, w, y, n in content}
+        assert abs(net.get((0, 0, 0, 6), 0) - net.get((0, 0, 0, -6), 0)) == 3
+        assert numbers[0] in (300, 304, 324) and classes in (9, 18)
+    s = json.loads((data / "e6_model_s.json").read_text())
+    assert s["Weyl by sector"]["S"] == {"P2": 6, "P3": 16, "gaugino": 22, "t1": 81, "t3": 59}
+    assert s["identity"]["witnesses matched"] == s["identity"]["of"] == 18 and s["gravitini"] == 1
+    q = {k: [json.loads(x) for x in v] for k, v in s["charges"].items()}
+
+    def u(x):
+        return sum(a * b for a, b in zip(x, s["u"], strict=True))
+    assert len(q["on"]) == 41 and not any(u(x) for x in q["on"])
+    assert len(q["never"]) == 6 and len({u(x) for x in q["never"]}) == 1 and u(q["never"][0]) > 0
+    n = s["vacua"]["all D-flat fields"]["|vev|^2"]             # the 41 fields can be on together
+    assert min(n) > 0 and all(sum(k * x[i] for k, x in zip(n, q["on"], strict=True)) == 0
+                              for i in range(14))
+    assert {u(x) + u(y) for x in q["D"] for y in q["d"]} == {-u(q["never"][0])}   # needs one N
+    one = s["vacua"]["I (R6017)"]
+    assert set(one["u d d"]) == {"None"} and one["mass D d"] == {} and one["lepton"]["any"] == {}
+    for k, v in s["vacua"].items():
+        if k.startswith("I + N"):
+            assert set(v["u d d"]) == set(v["Q Q D"]) == {"None"} and 3 in v["mass D d"].values()
+    good = [x for x in s["quotients"]["Q and u net 3: all sectors, border, 2 delta"]
+            if len(set(x[0])) == 1]
+    assert good and not any(x[1] for x in good)

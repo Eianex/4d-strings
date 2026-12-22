@@ -9,7 +9,8 @@ R. The condition does not depend on the moduli or on the action on the gauge lat
 x = 1 or t^2 or t^4, x^2 in {t^2, t^4}): number. Those that fail include -1 and all the elements
 that t inverts. Up to t^2 one coset is left whose square is susy-preserving as a rotation:
 x = (1, -1) on the two planes. Its square is a 2 pi rotation, (-1)^F, so g'^2 is the g' of R6045
-and the t sectors give no net family. `phases` shows that t x has no invariant spinor, so the
+(this file said that the t sectors give no net family; that used R6045, refuted: the families of
+this coset are not computed). `phases` shows that t x has no invariant spinor, so the
 other fixed points break supersymmetry locally.
 Run: PYTHONPATH=src python agents/opus-5.5-high/scripts/e6_r_twists.py [--cache FILE]
 """

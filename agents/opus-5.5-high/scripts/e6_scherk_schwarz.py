@@ -7,8 +7,9 @@ a fixed torus and give no chirality. A pure translation has no fixed point, so m
    t g' is the twist with the opposite GSO projection, hence the opposite 4D chirality:
        index = (index(h) - index(h + c)) / 2,   2 c in I*.
    Both h and h + c must be admissible shifts. `torsion`: in the seven orbits the admissible
-   shifts differ by classes of order 1 or 3 in Q I / I*. So c is in I*, the two terms cancel and
-   the theory is not chiral.
+   shifts differ by classes of order 1 or 3 in Q I / I*. So c is in I*. The conclusion drawn
+   from this, that the two terms cancel and the theory is not chiral, is refuted (R6085): half
+   a period does not exchange the fixed points in the seven orbits. The lists are right.
 2. Other g' that commute with t^2 act on the right lattice of t^2 (rank 4, planes 1 and 2) by an
    isometry x. The gravitini feel only the SU(2)_R part, and t x t^-1 = x^-1 is needed. `right`
    lists the isometries with x + x^-1 scalar (pure SU(2)_R, including -1): order, relation with t

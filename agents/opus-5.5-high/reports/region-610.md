@@ -129,7 +129,7 @@ Con líneas de Wilson, N se sustituye por una suma con signos que depende de ell
 
 ## 6. Relación con R6045
 
-R6045 dice que, en las siete órbitas de transposición, romper la supersimetría con el plano 3, (−1)^F y un desplazamiento de las cargas quita las familias. Aquí hay tres. No es una contradicción demostrada ni resuelta: aquella cuenta parte de los siete modelos supersimétricos conocidos. El modelo supersimétrico del borde vive en otra red de Narain, la formada por los p con p·δ entero y esos mismos vectores más n. Su red invariante contiene a δ. **No lo he identificado.** Tiene que estar fuera de las hipótesis de R6045.
+R6045 dice que, en las siete órbitas de transposición, romper la supersimetría con el plano 3, (−1)^F y un desplazamiento de las cargas quita las familias. Aquí hay tres. Sí es una contradicción, y R6045 está refutado (R6085; corregido el 22 de diciembre): aquella cuenta parte de los siete modelos supersimétricos conocidos. El modelo supersimétrico del borde vive en otra red de Narain, la formada por los p con p·δ entero y esos mismos vectores más n. Su red invariante contiene a δ. **No lo he identificado.** Ya está identificado: R6080.
 
 ## Estado y límites
 

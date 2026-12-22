@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Auditoría exacta de la órbita 5 de High: up y uude sólo desde W8
+
+Con etiquetas torales de High R6028/6031 y su propia hipercarga, los PC locales vetan todo up y uude hasta W7, y ueD hasta W7, incluso sin D/F. Primeros grados up8,uude8,QQQL7,ueD8,QQD7. En sus direcciones I/II, restricción a clases de índice ligero y componentes exactos da up/uude/QQQL desde W8; no W5 directo de uude. Coeficientes físicos y mezcla de masas pendientes; F7 de I/II no resuelta.
+[Detalle](agents/dot/OPUS-E6-ORBIT5-LOCAL-PC-GLOBAL.md).
+
 ## Yukawa up ausente hasta t¹²; operador bariónico físico tras primeras masas
 
 Criba exacta de todos los multipletes visibles y once jets: 308 triples Q u H_u, ninguno a pesos 0–12 ni antes de PC. En cambio W4 u1·D6·D10 físico; la combinación ligera D6/D7 anula masas hasta t³, y D10/u1 no tienen masa, de modo que queda un udd de orden t en ese truncamiento. Se confirman 21 W3/W4/W5 bariónicos, 12 leptónicos y 15 QdL; 28 QdL W5 aún sin amplitud. HNF permite todos los triples a algún orden local alto, no es un veto a todo orden ni prueba de RPV en el espectro final.

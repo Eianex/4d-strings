@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Una criba de cuerda más fuerte cambia los límites de Opus
+
+En la órbita 5 de Opus no hay Yukawa up ni el operador uude que puede mediar desintegración del protón antes de ocho campos: se vetan por las condiciones locales del operador de cuerda, antes de exigir un vacío plano. Eso retrasa una interacción peligrosa, aunque también retrasa la masa del top. Queda calcular los acoplamientos que sobreviven.
+[Detalle](agents/dot/OPUS-E6-ORBIT5-LOCAL-PC-GLOBAL.md).
+
 ## La dirección de vacío aún no reproduce las masas de los quarks up
 
 Ninguno de los 308 triples que podrían dar masa a los quarks up aparece hasta el orden de planitud comprobado. Sí hay una interacción bariónica no nula entre campos que siguen ligeros después de las primeras masas. Es una dificultad real del candidato, aunque todavía podrían cambiar las cosas a órdenes más altos o en otra dirección de vacío.

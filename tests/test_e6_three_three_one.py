@@ -480,3 +480,16 @@ def test_r6037_local_picture_changes_orbit_5():
             for k, n in (("up", 6), ("up", 7), ("uude", 5), ("uude", 7), ("QQQL", 7), ("down", 3),
                          ("lepton", 4))}
     assert list(left.values()) == [0, 0, 0, 0, 9, 3, 3]
+
+
+def test_r6042_light_and_heavy_weak_adjoint():
+    """A light weak triplet without a vev leaves the lepton Yukawa alone; with a vev it kills it."""
+    _program()
+    import e6_light_adjoint as a
+    ref = a.yukawa(.1, (1, 0), (.1, .1), 1e-9)
+    assert abs(a.yukawa(.1, (1, 0), (.1, 1e-9), 1e-9) / ref - 1) < 1e-6
+    assert a.yukawa(.1, (1, 1e-3), (.1, 1e-9), 1e-9) < 2e-2 * ref
+    v, mu = (1, .3), (.1, .2)
+    c = .1 / (a.G * sum(x * x / y for x, y in zip(v, mu, strict=True)) - .01 / a.G)
+    assert abs(a.yukawa(.1, v, mu, .01) / (2 ** .5 * a.G * c) - 1) < .02
+    assert 1e3 < a.spectrum(1.5e14, 1)[1] < 2e3

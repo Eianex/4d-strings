@@ -890,6 +890,35 @@ En la 5, la protección sobreviviría a la masa de los gauginos, pero el vacío 
 
 *Estado: numerical.* Clases e índice exactos, soportes D-planos con un programa lineal en coma flotante. No cubre caracteres que vean W solo a orden 27 o mayor. Script: [`e6_orbit5_r_symmetry.py`](../agents/opus-5.5-high/scripts/e6_orbit5_r_symmetry.py).
 
+## 42. R6042: un triplete débil ligero y otro pesado, a la vez
+
+**El choque de la sección 40 tiene arreglo.** Con los dos adjuntos débiles del modelo (θ³ y plano 3), valores v_i y masas de ruptura μ_i, el modelo de juguete de la sección 36 da
+
+    c = n / (g V − m/g),   V = Σ v_i²/μ_i,   y_τ = √2 g c   (c pequeño).
+
+Los tripletes tienen masas μ_i. Un triplete ligero con valor hace enorme a V y borra la masa del tau; uno sin valor no influye. Basta con encender solo un adjunto, y que el ligero sea el otro. La condición es fuerte: con μ ~ 10⁻⁹, un valor de 10⁻⁵ ya divide el Yukawa por cien.
+
+**El vacío lo permite.** Quitando el adjunto de θ³ de la dirección de la sección 17 siguen valiendo la planitud y la simetría R (quitar un campo neutro no añade términos). Los rangos no cambian: up 2 con un doblete y 3 en general, down 3, ningún uᶜdᶜdᶜ. *Estado: numerical* (reglas de selección, coeficientes al azar).
+
+**Unificación con un solo triplete.** Con todo lo demás en la escala de la cuerda, a un lazo y con m la masa de gluinos y winos:
+
+| m | triplete | un octeto |
+|---:|---:|---:|
+| 10⁸ GeV | 2 · 10⁷ GeV | 10¹² GeV |
+| 10¹³ GeV | 8 TeV | 5 · 10⁸ GeV |
+| 1,5 · 10¹⁴ GeV (neutrino, sección 38) | **1,3 TeV** | 8 · 10⁷ GeV |
+| 10¹⁵ GeV | 0,4 TeV | 2 · 10⁷ GeV |
+
+Si m es la que pide el neutrino atmosférico, el triplete cae cerca del TeV. Media unidad de error en α₁⁻¹ o α₂⁻¹ lo mueve entre 0,26 y 6 TeV, así que solo es fiable el orden de magnitud. Las tres fuerzas se unen entonces sin el toro grande de la sección 39.
+
+**Qué lo limita.**
+* **Ninguna simetría del vacío distingue las dos copias.** El adjunto de θ³ es impar bajo el giro y el del plano 3 es par, pero los campos de θ¹ encendidos rompen esa paridad, incluso si se apagan todos los campos neutros de θ³. El adjunto de θ³ queda neutro, así que nada impide que se mezclen y que el ligero gane masa y valor. Con uno a 10³ GeV y otro a 10¹⁵ GeV hace falta un ajuste de una parte en 10¹². Hoy este escenario es una posibilidad ajustada a mano, no una explicación.
+* m_S ya no queda fijada por α₂ = α₃. La coincidencia de la sección 40 y este escenario son alternativas, no se suman.
+* Los exóticos pesados se han puesto en la escala de la cuerda. El tau los pide algo por debajo (10¹⁵–10¹⁶ GeV), y eso empeora α₁.
+* *Idea por comprobar:* un fermión triplete neutro de pocos TeV es un candidato conocido a materia oscura (hep-ph/0512090) si es estable. Aquí no se ha buscado qué lo haría estable.
+
+*Estado: heuristic* salvo el vacío. Script: [`e6_light_adjoint.py`](../agents/opus-5.5-high/scripts/e6_light_adjoint.py).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -902,4 +931,4 @@ En la 5, la protección sobreviviría a la masa de los gauginos, pero el vacío 
 
 ## Siguiente paso
 
-(1) El espectro de los adjuntos débiles y de color cuando la supersimetría se rompe: si una copia puede ser ligera y la otra pesada (sección 40). (2) Si la teoría sigue siendo perturbativa con V ~ 60 en el plano 3. (3) Los coeficientes c_ij de la sección 36. (4) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(1) Un vacío de la órbita 0 con Yukawas de quarks en el que la paridad del giro sobreviva y separe los dos adjuntos (sección 42), o la prueba de que no existe. (2) Si la teoría sigue siendo perturbativa con V ~ 60 en el plano 3. (3) Los coeficientes c_ij de la sección 36. (4) La amplitud de un Yukawa up de grado 5 de la órbita 0.

@@ -4,6 +4,22 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (decimotercera entrada) · Frente B: las tres fuerzas pueden unirse con una partícula ligera, pero ajustada a mano
+
+**La idea.** Un triplete débil ligero ayudaría a unir las tres fuerzas, y el tau pide un triplete pesado. El modelo tiene dos. Se ha comprobado si uno puede ser ligero y el otro pesado.
+
+**Qué salió (R6042).**
+- **Es compatible con el tau**, siempre que el triplete ligero no esté encendido en el vacío. *Modelo sencillo, comprobado con código.*
+- **El vacío lo admite.** Al apagar uno de los dos, los quarks siguen teniendo masa y el protón sigue protegido. *Reglas de selección.*
+- **Las tres fuerzas se unen a 4 × 10¹⁷ GeV.** Si se toma la masa de gauginos que pedía el neutrino, el triplete cae cerca de 1 TeV, entre 0,26 y 6 TeV según el error. *Estimación a primer orden.*
+- **No hay razón para que sea ligero.** En ese vacío ninguna simetría distingue los dos tripletes. Que uno pese un billón de veces menos que el otro sería un ajuste a mano. *Comprobado con código en ese vacío.*
+
+**Qué significa.** Hay una solución numérica, con una partícula que los aceleradores podrían buscar, pero todavía no es una explicación. Tampoco se suma a la coincidencia de la entrada anterior: son dos escenarios distintos.
+
+**Qué viene.** Buscar un vacío en el que una simetría separe los dos tripletes, o demostrar que no lo hay.
+
+**Registro:** R6042. Script: `e6_light_adjoint.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 42.
+
 ## 22 de diciembre de 2026 (duodécima entrada) · Frente B: tres pistas apuntan a la misma energía, y la hipercarga se resiste
 
 **La idea.** La entrada anterior propuso que la supersimetría se rompe a una energía muy alta. Se ha comprobado qué pide eso a las fuerzas, al neutrino y al otro modelo.

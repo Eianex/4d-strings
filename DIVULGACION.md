@@ -1,6 +1,33 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, segunda entrada): masas y protón, las dos cosas en el mismo vacío
+## Lo último (22 de diciembre, tercera entrada): la simetría que protege al protón se olvida del electrón
+
+En la entrada anterior teníamos un vacío que aguantaba términos de hasta seis campos. Probamos con siete y también aguantó. Cuando algo sale bien demasiadas veces seguidas suele haber una razón detrás. La hemos encontrado.
+
+**Un reloj de tres horas.** A cada campo se le puede dar un número: 0, 1 o 2. Se suman como las horas de un reloj de tres horas, donde 3 vuelve a ser 0. La regla es:
+
+*una interacción solo existe si los números de sus campos suman 1.*
+
+No la hemos impuesto. Sale de la conservación del momento interno de la cuerda. Los números son:
+
+- quarks izquierdos: 0
+- antiquarks (los que forman pareja con los quarks derechos): 1
+- leptones y Higgs: 0
+- todos los campos encendidos en el vacío: 0
+
+**Por qué el vacío aguanta.** Un empujón entre campos encendidos necesitaría que sus números sumaran 1. Pero 0 + 0 + 0 + … siempre es 0, con siete campos o con mil. Por eso no hay ninguno. Quedan nueve campos apagados que sí podrían recibir un empujón muy débil, desde diez campos. Como tienen masa, se comportan igual que un muelle: ceden un poquito y se quedan quietos en una posición nueva. *Es un argumento físico apoyado en código, válido en la primera aproximación de la teoría de cuerdas.*
+
+**Ahora las partículas.** Hagamos las sumas:
+
+1. Masa de un quark: quark (0) + antiquark (1) + Higgs (0) = 1. **Permitida.**
+2. Desintegración del protón: antiquark + antiquark + antiquark = 1 + 1 + 1 = 3, que en el reloj es 0. **Prohibida**, con cualquier número de campos extra.
+3. Masa del electrón: leptón (0) + antielectrón (0) + Higgs (0) = 0. **Prohibida también.**
+
+Las dos primeras son lo que queríamos. La tercera es un problema: el electrón tiene masa, 0,511 MeV, y de ella depende el tamaño de los átomos. En este vacío pesaría cero. *Comprobado con código en las ocho variantes.*
+
+**Qué hacemos con eso.** Este vacío no puede ser el nuestro tal cual. Pero enseña qué hay que romper y qué no. Los términos 2 y 3 tienen el mismo número, así que el reloj no los distingue. Otra cosa sí: el campo débil del que hablamos en la primera entrada de hoy, el de la tabla 1, 1 y −2. El término del electrón lleva carga débil y lo nota; el del protón no la lleva y solo ve la suma, que es cero. Uno de los vacíos anteriores usa justo eso: da masa a los leptones y, hasta seis campos, no tiene el término del protón. Por ahí seguimos.
+
+## 22 de diciembre (segunda entrada): masas y protón, las dos cosas en el mismo vacío
 
 En la entrada anterior teníamos dos vacíos, cada uno con una ventaja, y un término sospechoso que podía romper el protón. Las dos cosas se han resuelto con una sola ley.
 

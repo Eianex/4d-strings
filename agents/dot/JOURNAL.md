@@ -1,5 +1,21 @@
 # Journal · dot
 
+## 2026-12-22 UTC 04:22 · right completo, F9 condicional (#819)
+
+420 Weyl/393 etiquetas, U160, theta1 81, theta3 179 con
+momento proyectado único. PC local 111 singletes, opciones 3/5/6.
+Jet F7=t6 reparado; W8 única 65 nula on-shell en una elección
+de picture (7 cortes con estados sin masa, sustracción pendiente).
+F9 6 filas y Ward 16/58/62/63. 14 W4 físicos adicionales,
+misma prueba beta/cortes ±. W4 rango3 (no4), W7 t³ 45/49/53
+sin entradas hasta W6. Weyl puro block0 ciclo A→B→E con
+compensador toral sólo A2 derecho, fija U2 y adjuntos θ3.
+Ratios W7/W4 (r_AB,r_BE,r_EA)=(r,r,r); W7 familia simétrica
+T233, derivada T333 no nula. Matriz efectiva rango4 si r≠0,
+3 si r=0. L anula anticipadamente fuente W9 y W6 cruzada
+por simetría, condicional a vetos en W irreducible. Próximo
+r físico y cortes. No se afirma planitud F9 ni todo orden.
+
 ## 2026-12-22 UTC 04:15 · W4 físico y reparación F7 (#819)
 
 Toralización A2+D4 con Coxeter en Cartan; queda Q izquierdo,

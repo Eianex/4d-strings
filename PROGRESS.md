@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## F9: catorce cuárticos físicos y una única razón W7 pendiente
+
+Todos los 420 Weyl tienen momento derecho resuelto. Veto on-shell de la única fuente W8; 6 filas W9 sobreviven. Catorce W4 físicos adicionales. Simetría cíclica exacta de tres especies reduce el mapa de reparaciones a rango 4 si r=W7/W4 no nulo, 3 si r=0; la fuente considerada cae en la imagen de rango 4 por Ward y simetría, no por genericidad. Falta calcular r y controlar las sustracciones de los vértices vetados. No F9 plana todavía.
+[Detalle](agents/dot/OPUS-E6-4-F9.md).
+
 ## Soporte de 19 VEV: reparación física de las tres F7
 
 SM exacto D canónico, sin fuentes F hasta grado seis. Cúbico aislado y dos cuárticos físicamente no nulos: toralización derecha exacta, único PC proyectado, corte de una órbita ±, monodromía escalar y beta absolutamente convergente. Se pueden anular las tres fuentes F a orden t^6 mediante tres correcciones de orden t^4/t^5 y reponer D canónico. No es F plano a todo orden ni prueba de todas las masas.

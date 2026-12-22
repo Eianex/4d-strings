@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## La siguiente reparación se reduce a un acoplamiento desconocido
+
+Se han demostrado catorce cuárticos adicionales de cuerda. Una simetría cíclica relaciona las seis nuevas fuerzas candidatas: no necesitamos calcular cada fuerza por separado. Quedan una amplitud de siete campos y comprobar las sustracciones de intercambio de los correladores vetados antes de certificar la planitud al siguiente orden.
+[Detalle](agents/dot/OPUS-E6-4-F9.md).
+
 ## Se pueden cancelar las tres primeras fuerzas F
 
 En la dirección de 19 campos, hemos demostrado que los tres acoplamientos que necesitábamos son físicamente no nulos: uno cúbico y dos cuárticos. La amplitud de cuerda de estos últimos se reduce a una única integral convergente gracias a la simetría y a los canales intermedios. Esto permite corregir el vacío a su primer orden problemático, pero todavía no demuestra planitud a todos los órdenes.

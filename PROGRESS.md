@@ -4,6 +4,23 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (decimoctava entrada) · Frente B: primeros modelos sin supersimetría, sin taquiones y con tres familias de quarks
+
+**La idea.** Las causas habituales para romper la supersimetría han fallado en la órbita 0. Así que la hemos quitado desde el principio, con una operación extra que cambia el signo de los fermiones según su carga. El riesgo es que aparezca un taquión, una partícula que indica que el modelo se desmorona.
+
+**Qué salió (R6048).**
+- **Se puede.** Hay 3411 maneras coherentes de hacerlo. Solo 262 evitan un taquión que estaría ahí con cualquier forma del espacio interno. *Comprobado con código; el cálculo es exacto.*
+- **Doce dan tres familias de quarks.** No tienen supersimetría ni taquiones, y tienen el grupo de la fuerza fuerte y el de la débil. *Comprobado con código en un punto concreto del espacio interno, sin correcciones cuánticas.*
+
+**El obstáculo (R6049).**
+- **Los leptones no cierran.** Si los quarks tienen la hipercarga correcta, aparece por fuerza un trío de partículas con cargas 0, −1 y −2 que solo podría tener masa a la escala electrodébil. No se ha visto nada así. *Comprobado con código para cualquier hipercarga posible.*
+
+**Qué significa.** Quitar la supersimetría desde el principio es viable en esta familia de modelos y conserva el número tres. Estos doce no describen nuestro mundo por el trío sobrante.
+
+**Qué viene.** Repetir la búsqueda en los otros modelos hermanos (las demás órbitas).
+
+**Registro:** R6048 y R6049. Script: `e6_no_susy.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 48.
+
 ## 22 de diciembre de 2026 (decimoséptima entrada) · Frente B: cerradas también las dos variantes que quedaban
 
 **La idea.** La entrada anterior dejó dos maneras de romper la supersimetría con el toro grande sin perder las familias. Se ha comprobado si caben en el modelo de siempre (órbita 0).

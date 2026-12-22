@@ -4,6 +4,32 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (vigésima novena entrada) · Frente B: el modelo P, el más limpio hasta ahora, encuentra un valle, pero algo lo sigue empujando
+
+**La idea.** Hasta ahora partíamos de un modelo sin supersimetría y mirábamos si tenía una región tranquila. Esta vez lo hicimos al revés: primero el modelo supersimétrico y después la manera de romperlo. Así salió P, y hemos intentado tumbarlo.
+
+**Qué salió.**
+- **Sabemos qué modelos tienen esa región tranquila (R6097).** Es una condición corta. La cumple el 610 y no el 2532. *Demostrado con un argumento general; la lista de modelos, comprobada con código.*
+- **Hay 23 tipos de modelo con tres familias por este camino (R6098),** y en 19 no aparece el quark raro del 610 en los sectores de las familias. *Comprobado con código.*
+- **P aguanta la revisión (R6099).** Tres familias y cargas normales a cualquier masa. Solo sobran 4 parejas de quarks tipo down, 4 de leptones dobles y 2 de tipo electrón. *Comprobado con código por tres caminos. La revisión encontró un fallo en nuestro programa; está corregido y las partículas no cambian.*
+- **No es un paso de montaña a primera vista (R6100).** El modelo E caía por 156 términos cúbicos. En P las reglas no permiten ninguno en un punto general. *Comprobado con código.*
+- **Tiene un valle (R6101).** Con la masa del gravitino fija, la energía sube en las 15 direcciones de la forma interna, y las fuerzas del Modelo Estándar siguen intactas. *Comprobado con código, a un lazo.*
+- **El valle no es el final.** La energía sigue bajando si crece la masa del gravitino, hasta que aparece un taquión sin color ni carga. Nada fija todavía esa masa. *Comprobado con código.*
+- **Masas sí, protón no (R6102).** Todas las partículas que sobran pueden ganar masa, pero en las 39 maneras de hacerlo que encontramos el protón pierde su protección. *Comprobado con código qué está prohibido; lo permitido puede ser muy pequeño.*
+
+| | 610 | 2532 | P |
+|---|---|---|---|
+| fermiones en un punto general | 280 | 202 | **136** |
+| partículas con carga rara | sí | sí | **ninguna** |
+| valle en la forma interna | no encontrado | no encontrado | **sí, con el gravitino fijo** |
+| masa para todo lo que sobra | sí, con dudas | sí, y se pierde el protón | sí, y se pierde el protón |
+
+**Qué significa.** P es el modelo que más se parece al Modelo Estándar de los que tenemos, y el primero en el que hemos encontrado un valle. Aún no es un vacío estable. Falta saber si los escalares con carga suben o bajan allí: si alguno baja, el valle se pierde.
+
+**Qué viene.** Calcular esa masa, primero la de los dobletes de tipo Higgs y la de los escalares con color. También, repetir la búsqueda del valle en el 610, donde no la hicimos entera.
+
+**Registro:** R6097 a R6102. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 69 y 70. Informes: [de dónde sale P](agents/opus-5.5-high/reports/parent-first.md) y [modelo P](agents/opus-5.5-high/reports/model-p.md).
+
 ## 22 de diciembre de 2026 (vigésima octava entrada) · Frente B: el modelo S pasa la prueba, pero es un viejo conocido y le sobra una fuerza
 
 **La idea.** Una regla nuestra que cerraba el camino supersimétrico era falsa. Al revisarla salieron dos modelos supersimétricos con tres familias, S y S5. S parecía muy limpio: color, fuerza débil y once fuerzas como la del electromagnetismo, sin nada más. Había que comprobarlo y ver qué masas da.

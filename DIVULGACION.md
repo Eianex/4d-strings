@@ -1,6 +1,57 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, vigésima octava entrada): un modelo muy limpio con una fuerza de más
+## Lo último (22 de diciembre, vigésima novena entrada): un modelo más limpio y un valle con una fuga
+
+**En una frase.** El modelo P tiene las tres familias, muy pocas partículas de más y un valle donde la forma del espacio interno se queda quieta, pero una última cantidad sigue rodando.
+
+**Cómo lo encontramos.** La supersimetría empareja cada fermión (como el electrón) con un bosón (como el fotón). Antes buscábamos modelos sin ella y luego mirábamos si eran tranquilos. Esta vez empezamos por un modelo supersimétrico, que es tranquilo por construcción, y lo rompimos un poco. La cantidad que mide cuánto está roto es la masa del gravitino, m. El gravitino es la pareja del gravitón. Si m = 0, la supersimetría es exacta.
+
+**Qué partículas tiene.** El Modelo Estándar pide tres copias de cada tipo. P tiene esas tres y unas parejas de más:
+
+| tipo | copias | anticopias | diferencia |
+|---|---:|---:|---:|
+| quarks dobles (up y down juntos) | 3 | 0 | **3** |
+| antiquarks up | 3 | 0 | **3** |
+| antiquarks down | 7 | 4 | **3** |
+| leptones dobles (neutrino y electrón) | 7 | 4 | **3** |
+| antielectrones | 5 | 2 | **3** |
+
+La última columna es la que cuenta. Una copia y una anticopia pueden unirse y volverse pesadas, y siempre quedan 7 − 4 = 3 y 5 − 2 = 3. Además, todas las cargas eléctricas son las normales. *Comprobado con código por tres caminos distintos.*
+
+**Qué es el valle.** El espacio interno tiene una forma, y esa forma se describe con 15 números, como el largo y el ancho describen una habitación. La energía del vacío, V, depende de ellos. Estar quieto es estar en el fondo de un valle: al cambiar cualquiera de los números, V sube.
+
+En una dimensión se ve con V = x². En x = 0 vale 0; en x = 0,1 vale 0,01, y en x = −0,1 también vale 0,01. Sube por los dos lados porque el número que multiplica a x² es positivo. En P hay 15 números de ese tipo. **Los 15 salen positivos.** *Comprobado con código, con la primera corrección cuántica.*
+
+**La fuga.** Falta un número: m. Esta es la energía en el valle, en unidades de la escala de las cuerdas:
+
+| m | V |
+|---:|---:|
+| 0,300 | −0,0024 |
+| 0,316 | −0,0030 |
+| 0,353 | −0,0047 |
+
+Cuanto mayor es m, más baja es V. Es un valle inclinado, como el cauce de un río: no te vas hacia los lados, pero sigues bajando.
+
+**Por qué baja.** Cerca de la supersimetría vale una regla sencilla: V ≈ −0,00157 · n · m⁴. Aquí n es el número de bosones ligeros menos el de fermiones ligeros. En el valle n = 124. Con m = 0,316, m⁴ = 0,01, y sale V ≈ −0,00157 · 124 · 0,01 ≈ −0,0019. El valor completo es −0,0030, porque también cuentan partículas algo más pesadas. Con n positivo, V se hace más negativa al crecer m.
+
+¿Y si n fuera 0? P tiene un punto así, pero allí la forma interna no está quieta. Además hemos visto que ningún valle de este tipo puede tener n = 0 o menos. *Argumento general, completado con una lista hecha por ordenador.*
+
+**Dónde acaba.** Entre m = 0,400 y m = 0,408 aparece un taquión, una partícula que avisa de que el vacío cambia a otra cosa. Este no tiene color ni carga eléctrica, así que no rompe por sí mismo el electromagnetismo ni la fuerza de los quarks. No sabemos qué hay después.
+
+**Masas y protón.** Las partículas ganan masa cuando se encienden ciertos campos, como el de Higgs. En P las reglas permiten dar masa a las tres familias y a todas las parejas de más. El problema es el protón, que no se ha visto desintegrarse nunca. Sin campos encendidos está protegido; en las 39 combinaciones que dan masa a todo, ya no. *Comprobado con código qué está prohibido. Lo permitido puede ser tan pequeño que no importe; no lo hemos calculado.*
+
+| el modelo P | estado |
+|---|---|
+| tres familias, cargas normales | ✅ comprobado con código |
+| sin partículas de carga rara | ✅ comprobado con código |
+| forma interna en un valle, con m fija | ✅ comprobado con código, a un lazo |
+| m fija por sí sola | ❌ no |
+| masas para todo y protón protegido a la vez | ❌ no lo hemos encontrado |
+| masas de los escalares con carga en el valle | sin calcular |
+
+**Qué viene.** La última fila. Si alguno de esos escalares tiende a encenderse solo, el valle se pierde o cambia. Si el que lo hace es el de tipo Higgs, sería justo lo que necesitamos.
+
+## 22 de diciembre (vigésima octava entrada): un modelo muy limpio con una fuerza de más
 
 **En una frase.** El modelo S tiene las tres familias y nada raro en las cargas, pero mientras sea supersimétrico conserva una fuerza extra que impide dar masa a algunas partículas que sobran.
 

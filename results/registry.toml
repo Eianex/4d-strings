@@ -16983,3 +16983,14 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6019"]
 evidence = ["agents/opus-5.5-high/scripts/e6_scales.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6023"
+title = "First exact reading of the seven orbits of dot's cover of the transposition planes on N(E6^4) (one chiral shift each): all have 27 theta^1 charges with index 3, no tachyons, N = 1 and no anomaly; massless vectors 32, 32, 50, 42, 38, 44, 50. Seen through the projection on the rank-6 lattice I, the theta^1 families are nine triplets in orbit 0 (the R5031 model), and in orbit 6 (det S = 1296, 6 planes) they are charged under three mutually orthogonal A2 root sets at once (three weights with 9 states in each), i.e. a single (3,3,3) pattern; orbit 5 shows two such sets. The full gauge algebra, levels, hypercharge and the other twisted sectors are not resolved"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R5029"]
+evidence = ["agents/opus-5.5-high/scripts/e6_orbit_spectra.py", "agents/opus-5.5-high/data/e6_transposition_orbits.json", "notes/e6-transposition-331.md"]

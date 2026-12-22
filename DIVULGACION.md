@@ -1,6 +1,23 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, quinta entrada): cuánto tendrían que pesar las partículas nuevas
+## Lo último (22 de diciembre, sexta entrada): seis modelos hermanos, y uno que promete
+
+Nuestro modelo tiene un defecto de nacimiento: los leptones y los antiquarks salen de piezas gemelas, y eso deja al protón sin protección. La pregunta es si algún modelo parecido nace sin ese defecto.
+
+**De dónde salen los hermanos.** La cuerda vibra en muchas direcciones que no vemos. Para construir el modelo se elige una simetría y, dentro de ella, un plano especial. Con la misma simetría hay 600 planos posibles. La rama dot demostró que se reducen a siete casos, porque muchos son el mismo visto desde otro ángulo. El nuestro es uno, así que quedan 7 − 1 = 6 hermanos.
+
+**Qué hemos mirado.** Lo básico de los siete. Todos tienen tres copias de 27 estados: 3 × 27 = 81. Y todos son consistentes en las pruebas elementales. *Comprobado con código exacto, en una variante de cada uno.*
+
+**Por qué 27.** Hay un grupo de partículas que sale de los puntos fijos de un giro de 1/6 de vuelta. El número 27 es 3 × 3 × 3, y se puede repartir de varias maneras:
+
+- en nuestro modelo, 27 = 9 + 9 + 9: nueve piezas que sienten la fuerza de color, nueve que sienten la débil y nueve que sienten una tercera. Las dos primeras son las gemelas del problema;
+- en uno de los hermanos, 27 = 3 × 3 × 3 de verdad: cada partícula siente las tres fuerzas a la vez.
+
+Un quark es justo eso, una partícula que siente la fuerza de color y la débil. En ese hermano los quarks nacerían en el giro de 1/6, y los antiquarks y leptones tendrían que venir de otros sitios, quizá distintos entre sí.
+
+**Lo que no sabemos.** Si en ese hermano las cargas eléctricas salen bien. Otro de los hermanos ya ha caído en esa prueba. *De momento es una idea por comprobar*, y es lo siguiente que haremos.
+
+## 22 de diciembre (quinta entrada): cuánto tendrían que pesar las partículas nuevas
 
 En la entrada anterior vimos que en nuestro vacío ninguna regla exacta protege al protón. ¿Y si el término peligroso existe pero es minúsculo? Hagamos la cuenta.
 

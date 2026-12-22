@@ -1,6 +1,7 @@
 """R6000-R6011: full-spectrum reading of the E6 transposition witness (exact arithmetic on the
 charge table exported from dot's toral resolution, issue #798)."""
 
+import json
 from collections import Counter
 from fractions import Fraction as Fr
 
@@ -355,3 +356,27 @@ def test_r6020_udd_and_lepton_twins():
     import e6_udd_lhe_pairing as pr
     f, udd, lhe, tot = pr.pairing(next(iter(m.load())))
     assert f is not None and (udd, lhe, tot) == (27, 27, 45)
+
+
+def test_r6024_hypercharge_in_the_transposition_orbits():
+    """Orbits 0 and 1 have six exact readings, orbit 4 none; orbit 5 has one with k_Y = 10/3."""
+    _program()
+    import e6_orbit5_hypercharge as o5
+    import e6_orbit_embeddings as em
+    data = json.loads(em.DATA.read_text())
+    for orbit, want in ((0, (36, 6, 6, 6, 0)), (1, (36, 6, 6, 6, 0)), (4, (232, 15, 0, 0, 0))):
+        name = f"orbit {orbit}, first shift"
+        assert em.analyse(name, data[name]) == want
+    col, weak = o5.READINGS[0]
+    cont, flip = o5.reading(col, weak)
+    y = tuple(map(Fr, "0 0 1/6 0 0 0 0 -4/3 -2/3 0 0".split()))
+    g = o5.gram(col, weak)
+    assert 2 * sum(a * g[i, j] * b for i, a in enumerate(y) for j, b in enumerate(y)) == Fr(10, 3)
+    assert o5.integral(cont, flip, y)
+    s = o5.spectrum(cont, flip, y)
+    net = {("Q", "1/6"): s[1, 0, 1]["1/6"] - s[0, 1, 1]["-1/6"],
+           ("u", "-2/3"): s[0, 1, 0]["-2/3"] - s[1, 0, 0]["2/3"],
+           ("d", "1/3"): s[0, 1, 0]["1/3"] - s[1, 0, 0]["-1/3"],
+           ("L", "-1/2"): s[0, 0, 1]["-1/2"] - s[0, 0, 1]["1/2"],
+           ("e", "1"): s[0, 0, 0]["1"] - s[0, 0, 0]["-1"]}
+    assert set(net.values()) == {3}

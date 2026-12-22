@@ -16986,7 +16986,7 @@ evidence = ["agents/opus-5.5-high/scripts/e6_scales.py", "notes/e6-transposition
 
 [[result]]
 id = "R6023"
-title = "First exact reading of the seven orbits of dot's cover of the transposition planes on N(E6^4) (one chiral shift each): all have 27 theta^1 charges with index 3, no tachyons, N = 1 and no anomaly; massless vectors 32, 32, 50, 42, 38, 44, 50. Seen through the projection on the rank-6 lattice I, the theta^1 families are nine triplets in orbit 0 (the R5031 model), and in orbit 6 (det S = 1296, 6 planes) they are charged under three mutually orthogonal A2 root sets at once (three weights with 9 states in each), i.e. a single (3,3,3) pattern; orbit 5 shows two such sets. The full gauge algebra, levels, hypercharge and the other twisted sectors are not resolved"
+title = "First exact reading of the seven orbits of dot's cover of the transposition planes on N(E6^4) (one chiral shift each): all have 27 theta^1 charges with index 3, no tachyons, N = 1 and no anomaly; massless vectors 32, 32, 50, 42, 38, 44, 50. CORRECTED by R6024: the (3,3,3) pattern first read in orbit 6 was an artefact of projecting the charges on the rank-6 lattice I; with the full Cartan its theta^1 families are three copies of (3,3)+(3,3)+(3,3). The full gauge algebra, levels and hypercharge are in R6024"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
@@ -16994,3 +16994,14 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R5029"]
 evidence = ["agents/opus-5.5-high/scripts/e6_orbit_spectra.py", "agents/opus-5.5-high/data/e6_transposition_orbits.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6024"
+title = "Full Cartan (rank 14) and Standard Model readings of the seven transposition orbits on N(E6^4), one chiral shift each. Toral resolution reproduces the original spectrum in every sector. Algebras: SU(3)_2^3 x U(1)^8 (orbits 0 and 1), SU(3)_1^2 x SU(3)_2^4 x U(1)^2 (2 and 6), SU(3)_1^2 x SU(3)_2^2 x SU(2)_2^2 x U(1)^4 (3), SU(3)_1^2 x SU(3)_2^2 x U(1)^6 (4), SU(3)_2^4 x SU(3)_1 x U(1)^4 (5). A complete affine search over colour (one su(3) or a diagonal), weak su(2) (gauge su(2), regular or principal) and real Y finds the exact three-family index only in orbits 0, 1 (6 embeddings each) and 5 (39 embeddings); orbits 2, 3, 4, 6 have none, in agreement with dot for 1 to 4. The massless u(1) charge tables of orbits 0 and 1 are isometric. In orbit 5, for each ordered choice of colour and weak among three equivalent SU(3)_2, exactly one of the minimal-norm hypercharges gives integer electric charge to every colour singlet (T3 + Y + triality/3 integer); it has k_Y = 10/3, sin^2 = 3/8. There Q, u^c, e^c form a triplet of one family SU(3) and d^c, L come in triplets of another"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6023"]
+evidence = ["agents/opus-5.5-high/scripts/e6_orbit_toral.py", "agents/opus-5.5-high/scripts/e6_orbit_embeddings.py", "agents/opus-5.5-high/scripts/e6_orbit5_hypercharge.py", "agents/opus-5.5-high/scripts/e6_orbit_same_charges.py", "agents/opus-5.5-high/data/e6_orbit_states.json", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]

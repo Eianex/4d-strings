@@ -4,13 +4,31 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (séptima entrada) · Frente B: de siete modelos hermanos quedan dos, y el nuevo se parece a la gran unificación
+
+**La idea.** La entrada anterior dejó siete modelos consistentes en lo básico y una pregunta: cuáles admiten las cargas eléctricas del Modelo Estándar. Para responderla había que ver las 14 cargas de cada uno, no solo las seis que muestra el motor.
+
+**Qué salió (R6024).**
+- **Tres familias exactas solo en tres de los siete** (órbitas 0, 1 y 5). En los otros cuatro ninguna hipercarga encaja, y la búsqueda es completa para la variante estudiada. *Comprobado con aritmética exacta.* dot llegó por su cuenta a lo mismo en las órbitas 1 a 4.
+- **Dos de los tres parecen el mismo.** Las órbitas 0 y 1 tienen la misma tabla de cargas. *Comprobado con código; falta comparar sus acoplamientos.*
+- **La órbita 5 es un modelo nuevo.** Entre sus hipercargas de norma mínima, solo una da carga entera a todas las partículas sin color, y tiene la misma relación entre fuerzas que la gran unificación (sin²θ_W = 3/8). *Comprobado con código.*
+- **Las familias salen de dos sitios.** Los quarks Q, los antiquarks up y el positrón forman un trío bajo una simetría de familia. Los antiquarks down y los leptones, otro trío bajo otra simetría. Es el reparto 10 + 5̄ del grupo SU(5). *Comprobado con código.*
+
+**Corrección.** En la entrada sexta se puso la esperanza en la órbita 6, porque sus estados parecían sentir tres fuerzas a la vez. Era un efecto de ver solo una parte de las cargas. Con todas a la vista son tres grupos separados, y ese modelo no admite hipercarga.
+
+**Qué significa.** Hay un segundo candidato con tres familias. Los términos que deshacen el protón siguen teniendo las mismas etiquetas que los que dan masa al electrón. Aquí la salida es otra: que el vacío distinga el Higgs de los leptones.
+
+**Qué viene.** Buscar en la órbita 5 un vacío que haga esa distinción. Las primeras pruebas dan una paridad que sirve para los leptones y los antiquarks down, pero deja a una de las tres familias de quarks en el lado equivocado (*en curso, sin conclusión*).
+
+**Registro:** R6024, corrige R6023. Scripts: `e6_orbit_toral.py`, `e6_orbit_embeddings.py`, `e6_orbit5_hypercharge.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 24.
+
 ## 22 de diciembre de 2026 (sexta entrada) · Frente B: seis modelos hermanos, y uno donde los quarks nacen en otro sitio
 
 **La idea.** En el modelo que veníamos estudiando, los leptones y los antiquarks son piezas gemelas, y por eso no se puede proteger al protón. dot había encontrado que ese modelo tiene seis hermanos, construidos con la misma simetría pero con otra elección del plano del espacio-tiempo. Se han leído todos por primera vez.
 
 **Qué salió (R6023).**
 - **Los siete son consistentes en lo básico**: tres copias de 27 estados, sin taquiones, sin anomalías y con una supersimetría. *Comprobado con el motor exacto, en una variante de cada uno.*
-- **Uno es diferente (órbita 6).** En nuestro modelo el sector de un sexto da por separado las piezas de color y las débiles, que son las gemelas. En la órbita 6, los 27 estados de ese sector sienten tres fuerzas SU(3) a la vez, como quarks de una sola pieza. *Comprobado con código, aunque el motor solo ve una parte de cada carga.*
+- **Uno es diferente (órbita 6).** *(Corregido en la séptima entrada: era un efecto de la proyección.)* En nuestro modelo el sector de un sexto da por separado las piezas de color y las débiles, que son las gemelas. En la órbita 6, los 27 estados de ese sector sienten tres fuerzas SU(3) a la vez, como quarks de una sola pieza. *Comprobado con código, aunque el motor solo ve una parte de cada carga.*
 - **El problema de los gemelos no depende de cómo se lea la carga eléctrica** en el modelo actual: aparece igual en las 144 lecturas posibles. *Comprobado con código.*
 
 **Qué significa.** En la órbita 6 los antiquarks y los leptones tendrían que venir de otros sectores, y podrían no ser gemelos. *Es una idea por comprobar*: aún no se sabe si ese modelo admite las cargas eléctricas correctas.

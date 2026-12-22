@@ -7368,3 +7368,16 @@ Cúbicos U3/θ3 no nulos. F2 obliga δ10/19=0;
 F79 δ96 no liquida H23. No basta 16(t8)+jets t12;
 otras columnas t9/t8 o W14 veto pendientes. No F14
 plana ni no-go general.
+
+## 2026-12-22 UTC 05:35 · Yukawa y udd #819
+
+237 etiquetas, pesos SM contratados, 308 up /1568 QdL /
+364 LLe /480 udd. Up criba ponderada 0–12 con once
+jets sin monomios antes de PC. W3–W5 físicos QdL 9/4/2,
+LLe 0/8/4, udd 6/10/5. Otros 28 QdL W5 no probados.
+Mass D6/7 comparten única col7 hasta t3, m6,m7≠0; D10
+y U1 sin masa. W4 u1 D6 D10 físico (VEV54), u1 D7 D10
+ausente; v=m7D6−m6D7 núcleo constante sin mezcla cúbica,
+udd de orden t sobrevive al truncamiento ligero.
+No RPV garantizada tras masas altas. Todos los triples
+HNF original + kernel positivo: no veto local todo orden.

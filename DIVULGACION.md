@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## La dirección de vacío aún no reproduce las masas de los quarks up
+
+Ninguno de los 308 triples que podrían dar masa a los quarks up aparece hasta el orden de planitud comprobado. Sí hay una interacción bariónica no nula entre campos que siguen ligeros después de las primeras masas. Es una dificultad real del candidato, aunque todavía podrían cambiar las cosas a órdenes más altos o en otra dirección de vacío.
+[Detalle](agents/dot/OPUS-E6-4-VISIBLE-YUKAWA.md).
+
 ## El siguiente orden distingue dos fuerzas que parecían una
 
 La nueva criba deja dos fuentes ligadas por simetría. Una corrección sencilla podría cancelarlas, pero genera otra fuerza en dos componentes del grupo familiar. Tratarlas como un solo campo daría una solución falsa. Queda probar otra reparación o el cero de tres interacciones.

@@ -4,6 +4,23 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (duodécima entrada) · Frente B: tres pistas apuntan a la misma energía, y la hipercarga se resiste
+
+**La idea.** La entrada anterior propuso que la supersimetría se rompe a una energía muy alta. Se ha comprobado qué pide eso a las fuerzas, al neutrino y al otro modelo.
+
+**Qué salió.**
+- **La fuerza fuerte y la débil se juntan (R6040).** Lo hacen en la escala de la cuerda si la supersimetría se rompe a unos 2 × 10¹⁶ GeV. El tau pedía entre 10¹⁵ y 10¹⁶ GeV. *Estimación, muy sensible: una unidad de error en 1/α mueve la escala en un factor 30.*
+- **La hipercarga no llega (R6039, R6040).** Se queda a unas 11 unidades de 1/α. Las correcciones de la cuerda en el punto de partida son +0,03, cientos de veces menores y de signo contrario. *Integral comprobada con código.* Bastarían si dos dimensiones internas fueran unas ocho veces más largas. *Extrapolación.*
+- **Un neutrino con masa razonable (R6038).** Con gauginos de unos 10¹⁴ GeV sale una masa como la observada, 0,05 eV. *Estimación, para un solo neutrino.*
+- **El top distingue los modelos sin ambigüedad (R6037).** dot encontró una regla más estricta, que aquí se ha reproducido. En la órbita 5 hacen falta cinco campos encendidos en cualquier vacío. En la órbita 0 siguen bastando dos. *Comprobado con código.*
+- **Los dos modelos protegen al protón de maneras opuestas (R6041).** En la órbita 0 la protección es siempre una simetría que se rompe con la supersimetría. En la 5 no lo es nunca, y por eso sus vacíos no tienen garantía de estabilidad. *Enumeración completa hasta cierto orden de simetría.*
+
+**Qué significa.** La órbita 0 queda como línea principal. El tau, el protón y la unión de dos fuerzas son compatibles con una misma escala, que no se había elegido para eso. La unión de la tercera fuerza es ahora el problema más claro.
+
+**Qué viene.** El modelo tiene dos tripletes débiles y dos octetos de color de más. Si fueran más ligeros, unirían las tres fuerzas, pero el tau necesita un triplete pesado. Se va a estudiar si una copia puede ser ligera y la otra pesada.
+
+**Registro:** R6037 a R6041. Scripts: `e6_local_pictures.py`, `e6_thresholds.py`, `e6_scales.py`, `e6_gaugino_lepton.py`, `e6_orbit5_r_symmetry.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 37 a 41.
+
 ## 22 de diciembre de 2026 (undécima entrada) · Frente B: el tau puede pesar sin poner en peligro al protón
 
 **La idea.** En el modelo de siempre (órbita 0) cada término que da masa a un leptón cargado tiene un gemelo que rompe el número bariónico. Se ha buscado una masa que no venga de esos términos.

@@ -874,6 +874,22 @@ El tau (sección 36) pedía 10¹⁵–10¹⁶ GeV y el protón un mínimo más b
 2. *El toro grande* de la sección 39. Los dos módulos del plano 3, M_0 y M_1, están encendidos en el vacío de la sección 17 y no reciben potencial a ningún orden mientras la supersimetría aguante. El tamaño es libre: ni prohibido ni explicado. Falta ver si la expansión es fiable con V ~ 60.
 3. *Adjuntos más ligeros.* Dos tripletes débiles y dos octetos de color no tocan b₁ y suben las otras dos. Es la idea de Bachas, Fabre y Yanagida (hep-th/9510094), y el modelo tiene justo dos de cada. Las tres fuerzas se juntan a 4,4 · 10¹⁷ GeV con los tripletes a 1,7 · 10⁹ GeV y los octetos a 4 · 10¹¹ GeV, si solo esos campos están por debajo de la cuerda. La simetría R prohíbe sus masas, así que serían del orden de la ruptura. Pero el tau de la sección 36 pide un adjunto débil pesado. Harían falta masas muy distintas dentro del mismo multiplete o entre las dos copias. No se ha resuelto.
 
+## 41. R6041: en la órbita 5 la protección del protón no puede ser de tipo R
+
+Las direcciones I y II se levantan a grado 7 porque W es neutro. Se ha buscado una dirección D-plana de la órbita 5 con tres familias exactas, uᶜdᶜdᶜ ligeros prohibidos y una simetría R que proteja la planitud F.
+
+* La clase de W tiene orden 3 en el grupo de etiquetas (Z¹¹ × Z₂ × Z₆ módulo cambios de *picture*). De los 59 049 caracteres de orden 3 que cargan W, 10 098 dan tres familias, en 375 órbitas de Weyl.
+* En 315 de ellas incluso el mayor soporte D-plano deja campos quirales de más.
+* Las otras 60, combinadas con los demás caracteres compatibles de orden 2, 3 y 6 y con los de orden 9 que cargan W, dan 6791 soportes con tres familias exactas. **Todos permiten algún uᶜdᶜdᶜ ligero** (1 o 2 de 9), y también Q L dᶜ y L L eᶜ.
+
+> Las dos teorías con tres familias son opuestas. En la órbita 0, la simetría que protege al protón y deja masa a los quarks es siempre de tipo R (R6035). En la órbita 5 no lo es nunca, dentro de lo recorrido.
+
+En la 5, la protección sobreviviría a la masa de los gauginos, pero el vacío pierde la razón por la que sería plano a todo orden.
+
+**El top por el otro Higgs.** Q uᶜ H_d† con un solo valor (sin conjugar) es neutro bajo todas las etiquetas. Es el término de orden más bajo, y en I y II el campo necesario ya está encendido. Su tamaño sería (m_S/M)(v/M). Para el top haría falta m_S ~ M, y ningún intercambio de gauginos lo genera. No arregla la dificultad de la sección 37.
+
+*Estado: numerical.* Clases e índice exactos, soportes D-planos con un programa lineal en coma flotante. No cubre caracteres que vean W solo a orden 27 o mayor. Script: [`e6_orbit5_r_symmetry.py`](../agents/opus-5.5-high/scripts/e6_orbit5_r_symmetry.py).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.

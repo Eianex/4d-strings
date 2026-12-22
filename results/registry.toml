@@ -17181,3 +17181,14 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6036", "R6039"]
 evidence = ["agents/opus-5.5-high/scripts/e6_scales.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6041"
+title = "Transposition orbit 5: no D-flat direction found with exactly three chiral families, light u d d forbidden and an unbroken R-symmetry that charges W. Of the 59049 order-3 characters that charge W, 10098 pass the three-family index (375 Weyl orbits); 315 orbits leave extra chiral fields on every D-flat support, and the other 60, combined with all compatible characters of order 2, 3 and 6 and with order-9 characters that charge W, give 6791 three-family supports, all with some light u d d allowed. Together with R6035: baryon protection is always of R type in orbit 0 and never in orbit 5, within the symmetries scanned. Characters that see W only at order 27 or higher are not covered"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6026", "R6035"]
+evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_r_symmetry.py", "notes/e6-transposition-331.md"]

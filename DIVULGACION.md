@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Una de las direcciones de Opus sí tiene dos fuerzas físicas sin reparación tardía
+
+Las dos interacciones de siete campos que podían bloquear la dirección I resultan estrictamente no nulas al sumar sus corrientes de cuerda. No se pueden cancelar con correcciones tardías del mismo soporte. Es un resultado sobre esa dirección y esos órdenes, no una exclusión de la geometría ni de la dirección II.
+[Detalle](agents/dot/OPUS-E6-ORBIT5-HIGH-I-W7.md).
+
 ## Una criba de cuerda más fuerte cambia los límites de Opus
 
 En la órbita 5 de Opus no hay Yukawa up ni el operador uude que puede mediar desintegración del protón antes de ocho campos: se vetan por las condiciones locales del operador de cuerda, antes de exigir un vacío plano. Eso retrasa una interacción peligrosa, aunque también retrasa la masa del top. Queda calcular los acoplamientos que sobreviven.

@@ -7394,3 +7394,17 @@ I/II clases positivas net3, componentes efectivos
 up/uude/QQQL W8: I 12/18/576, II 5/12/216.
 F7 de I/II sigue con 20/16 términos PC, filas10/13
 preservan multipletes neutros. Datos High sólo lectura.
+
+## 2026-12-22 UTC 05:51 · High I W7 físico #823
+
+R6032 front4f2bed3, MAP verificado 111 neutros +
+isometría derecha, soporte I 14 valores. Filas74/78
+mon único ningún Hess W≤5. 21 PC D4, Vandermonde cuatro
+piernas factor, R restante simétrico θ1 y parte anti4/5
+= constante no nula × S2. Izquierda grado (0,1^6),
+espacio5 reducido a P1,P2 por cinco cortes triples;
+fusión (0,5),(1,2),(3,4) aísla P2, único par de
+cuádruplas anti Q, no nulo. Sym θ1 mata P1, anti4/5
+proyecta derecha; margen mixto≥1/6. W7 ambos físicos,
+I no reparable a t6 por nuevos jets≥3; no no-go t2/II.
+P T X/P T' X' de R6030 mapeados a cúbicos ya físicos.

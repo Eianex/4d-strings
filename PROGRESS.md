@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## High I: dos fuentes W7 físicamente no nulas impiden una reparación tardía
+
+Traducción verificada de los 111 singletes a etiquetas de High R6032. Filas74/78 únicas fuentes, sin Hessiana hasta W5. Los 21 PC D4 dan proyección antisimétrica no nula; el bloque izquierdo tiene dos polinomios tras restricciones triples, fusión única aísla el que sobrevive al promedio. Integral convergente positiva salvo constante no nula. I no se repara a t⁶ con jets≥3; quedan jets t² u otros soportes, II no excluida.
+[Detalle](agents/dot/OPUS-E6-ORBIT5-HIGH-I-W7.md).
+
 ## Auditoría exacta de la órbita 5 de High: up y uude sólo desde W8
 
 Con etiquetas torales de High R6028/6031 y su propia hipercarga, los PC locales vetan todo up y uude hasta W7, y ueD hasta W7, incluso sin D/F. Primeros grados up8,uude8,QQQL7,ueD8,QQD7. En sus direcciones I/II, restricción a clases de índice ligero y componentes exactos da up/uude/QQQL desde W8; no W5 directo de uude. Coeficientes físicos y mezcla de masas pendientes; F7 de I/II no resuelta.

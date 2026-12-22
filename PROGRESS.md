@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Órbita 0: clasificación exacta rango≥8 bajo hipótesis estrictas, dos testigos F hasta W9
+
+Con 49 componentes, cinco VEV forzados, U3 y singlete47 apagados, sin pares de pesos raíz, D positiva y ningún F local-PC ≤7: 194 cortes F +89 duales D +13 rango y134 pasos RUP excluyen todo salvo dos soportes rango8 (SM×U(1)^2). Única fuente compatible hasta W9 es W8 con un adjunto débil aislado: gauge traza cero. Primer soporte conserva Yukawas ligeras up/down rango≥2 y veto holomorfo de udd,uude,QQQL,QQD. F W10+ no resuelta; no no-go global rango9.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-RANK8-CERT.md).
+
 ## Órbita 0: 72 Yukawas W5 físicas, soporte estricto rango7 y veto bariónico
 
 Se prueban 72 constantes (6 up + 12 down, 2 adjuntos × 2 Q) por cortes y proyección de corrientes. Once VEV con D canónica exacta, F de materia a todo orden por HNF de carga/sector/R3/R6; SM×U(1)^3. Q y D de la T pesada tienen masas cúbicas físicas; menores con monomio único prueban up≥2 con Hu40 y down3 con mezcla Hd, sobre ligeros. udd,uude,QQQL,QQD,LLe vetados a todo orden holomorfo; ueD/QLd permitidos, exóticos y SUSY rota pendientes.

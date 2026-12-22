@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Dos simetrías extra con una nueva prueba finita
+
+Encontramos dos direcciones que dejan dos U(1) extra y mantienen las fuerzas F de materia nulas hasta nueve campos. Un certificado exacto demuestra que, bajo las hipótesis estrictas de esta búsqueda, son las únicas de rango al menos ocho. No se excluyen otros valores ni una dirección que repare sus fuerzas a órdenes mayores; todavía no son vacíos a todo orden.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-RANK8-CERT.md).
+
 ## Dos masas tipo up y tres tipo down ya tienen una textura física
 
 Calculadas las 72 interacciones de cinco campos con dos tipos de adjunto. Encontramos una dirección de once valores que mantiene las fuerzas D canónicas y F de materia nulas, deja tres simetrías U(1) extra además de la hipercarga y admite dos masas up y tres down en el primer orden de Yukawa. También prohíbe varios operadores peligrosos a todo orden perturbativo mientras la supersimetría esté intacta. Aún hay partículas extra y falta la física de su ruptura.

@@ -1,6 +1,46 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, vigésima segunda entrada): un espejo explica por qué el modelo se caía
+## Lo último (22 de diciembre, vigésima tercera entrada): elegimos primero las cargas y salió un modelo más limpio
+
+**En una frase.** Hemos encontrado otro modelo con tres familias, con menos partículas sobrantes y una zona sin taquiones, aunque tampoco se queda quieto.
+
+**La idea: empezar por las cargas.** En la naturaleza, toda partícula que se puede aislar tiene carga eléctrica entera: el electrón −1, el protón +1, el neutrón 0. Los quarks tienen cargas como +2/3, pero nunca van solos. Muchos modelos de cuerdas fallan aquí y dan partículas sueltas con carga 1/2.
+
+En la cuerda, las cargas de una partícula forman una lista de números, p. La carga eléctrica sale de multiplicar esa lista por otra lista fija, F, y sumar. Un ejemplo inventado con tres números:
+
+F = (1, −2, 1) y p = (3, 1, 0) dan 1·3 + (−2)·1 + 1·0 = 1.
+
+Si las dos listas son de enteros, el resultado es entero siempre. (Para los quarks hay que añadir la parte del color: un tercio por cada color sin compensar.) Así que buscamos primero las listas F buenas, y después solo los modelos compatibles con ellas. *Es un argumento exacto.*
+
+**Lo que salió.** Un modelo con el número de catálogo 2532. La cuenta de familias, en la zona sin taquiones, resta las parejas que se compensan:
+
+| partícula | hay | conjugadas | quedan |
+|---|---:|---:|---:|
+| dobletes de quarks | 4 | 1 | 3 |
+| antiquarks up | 4 | 1 | 3 |
+| antiquarks down | 6 | 3 | 3 |
+| dobletes de leptones | 8 | 5 | 3 |
+| antielectrones | 5 | 2 | 3 |
+
+Nadie ha pedido el tres. Hay 202 fermiones ligeros, frente a 280 en el modelo anterior. *Comprobado con código por dos caminos distintos.*
+
+**Un taquión que no estaba.** Este modelo lo habíamos descartado hace unas horas. Veíamos seis candidatos a taquión que ninguna deformación podía quitar. Pero en la cuerda no todo candidato es una partícula real. El espacio interno tiene una simetría de giro, y solo cuentan los estados que no cambian al girar. Estos seis cambian de signo: giras y obtienes −1 veces el estado. Es como querer que un número sea igual a su opuesto: x = −x solo si x = 0. Los seis desaparecen. *Comprobado de tres maneras.*
+
+**La energía del vacío.** El espacio vacío tiene energía, porque los campos nunca están del todo quietos. Los bosones suman y los fermiones restan. En el modelo anterior salía negativa en su punto más simétrico, −0,032 en unidades de la cuerda. En este sale **positiva**, entre 0,017 y 0,022. La del universo real también es positiva, pero unas 10¹²⁰ veces menor que la escala de la gravedad cuántica. No es una predicción de la energía oscura. *Comprobado con código, con la primera corrección cuántica.*
+
+**Lo que falla.** Imagina la energía como la altura de un terreno. La zona sin taquiones es un recinto cerrado, y el terreno baja hacia sus bordes. Una bola dentro rueda hasta el borde, y allí aparecen los taquiones. Encontramos un punto plano, pero es un paso de montaña: sube en 3 direcciones y baja en 13.
+
+| | estado |
+|---|---|
+| tres familias, cargas y fuerzas | ✅ comprobado con código |
+| zona sin taquiones | ✅ existe, y es pequeña |
+| un sitio donde el modelo se quede quieto | ❌ no encontrado |
+| masas de las partículas que sobran | sin mirar |
+| estabilidad del protón | sin mirar |
+
+**Qué viene.** Ver si las parejas sobrantes pueden ganar masa. Una de ellas es especial: un trío de partículas con cargas 0, −1 y −2 que en doce modelos parecidos era un problema sin salida. Aquí viene con su pareja opuesta, y eso le permite, en principio, hacerse muy pesada.
+
+## 22 de diciembre (vigésima segunda entrada): un espejo explica por qué el modelo se caía
 
 **En una frase.** El punto donde calculamos primero nuestro modelo se cae siempre, por una simetría de espejo. En la zona nueva no queda ninguna de las piezas que lo hacían caer.
 
@@ -148,7 +188,7 @@ Solo se quedan los estados con producto +1. Un fermión sobrevive si su carga da
 
 **El peligro.** Entre los estados nuevos puede haber un taquión, una partícula con masa al cuadrado negativa. Es como una bola en la cima de una colina: el modelo no es estable y rueda hacia otra cosa. Sin supersimetría es lo normal.
 
-**El resultado.** Hemos mirado 3411 reglas de signos coherentes. De ellas, 262 evitan los taquiones que no se pueden quitar. (Corrección del 22 de diciembre: aquí decíamos que no había más. Hay 10239, y 765 evitan esos taquiones; muchas son copias unas de otras.) Y doce dan un modelo sin supersimetría, sin taquiones y con **tres familias de quarks**. Nadie ha impuesto el tres. *Comprobado con código, sin correcciones cuánticas todavía.*
+**El resultado.** Hemos mirado 3411 reglas de signos coherentes. De ellas, 262 evitan los taquiones que no se pueden quitar. (Corrección del 22 de diciembre: aquí decíamos que no había más. Hay 10239, y 765 evitan esos taquiones; muchas son copias unas de otras. Y contábamos candidatos a taquión: después vimos que las propias reglas de la cuerda eliminan algunos, así que descartamos modelos buenos.) Y doce dan un modelo sin supersimetría, sin taquiones y con **tres familias de quarks**. Nadie ha impuesto el tres. *Comprobado con código, sin correcciones cuánticas todavía.*
 
 **Lo que falla.** Cada quark tiene una hipercarga Y, que con la fuerza débil decide su carga eléctrica. Los dobletes de quarks (up y down juntos) tienen Y = 1/6. Tres familias suman 3 × 1/6 = 1/2. En estos modelos hemos encontrado una regla que liga esa suma con un trío de partículas extra, T:
 

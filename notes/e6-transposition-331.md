@@ -845,7 +845,7 @@ Con supersimetría rota a 10¹⁵–10¹⁶ GeV, α₁⁻¹ queda por debajo de 
 
 * **Control.** Las diferencias de b leídas de la función de partición coinciden con las del espectro sin masa: 21 para Y y 15 para cada SU(3).
 * **En el punto racional**, el de partida: la corrección a α₁⁻¹ − α₂⁻¹ es **+0,031**. Unas 200 veces demasiado pequeña y del signo contrario.
-* **Color y débil no se separan nunca** por este efecto (igualdad hasta 10⁻¹⁴). El hueco entre α₂ y α₃, de 1 a 3 unidades, tiene que cerrarse por otra vía.
+* **Color y débil no se separan nunca** por este efecto (igualdad hasta 10⁻¹⁴). El hueco entre α₂ y α₃, de 1 a 3 unidades, se cierra con los exóticos (sección 40).
 * **Hay dos módulos complejos** en el plano 3, vistos solo por el sector θ². Si el dos-toro crece hasta un volumen V veces el inicial, la corrección crece casi en proporción a V. Para dos de las tres hipercargas de cada lectura, el signo es el necesario:
 
 | corrección a α₁⁻¹ − α₂⁻¹ | V | estados de momento desde |
@@ -857,6 +857,16 @@ Con supersimetría rota a 10¹⁵–10¹⁶ GeV, α₁⁻¹ queda por debajo de 
 La forma cerrada en V está ajustada a los números hasta V = 4, no demostrada, y la tabla la extrapola. **Lectura:** la unificación con supersimetría alta es posible en este modelo solo si dos dimensiones internas son entre 5 y 9 veces más largas que las demás, y hoy nada fija ese tamaño. No se ha comprobado que la teoría siga siendo perturbativa ahí. Los valores de los campos encendidos aportan menos de una unidad (*heuristic*).
 
 *Estado: numerical* para las integrales (error 10⁻⁴), primer desplazamiento, antes de encender campos y de romper la supersimetría. Script: [`e6_thresholds.py`](../agents/opus-5.5-high/scripts/e6_thresholds.py).
+
+## 40. R6040: color y débil sí se juntan, y fijan la escala de supersimetría
+
+La cuerda da el mismo umbral a color y débil (sección 39), así que su encuentro en la escala de la cuerda es una condición limpia. Se usa el Modelo Estándar hasta m_S y el contenido completo del modelo por encima (b₂ − b₃ = 2, igual en los vacíos de las secciones 17 y 19). Con M_s = 5,27 · 10¹⁷ g_s GeV (hep-th/9205070) y nivel 2 sale
+
+    M_s ≈ 4 · 10¹⁷ GeV,   α₂⁻¹ = α₃⁻¹ ≈ 42,5,   **m_S ≈ 2 · 10¹⁶ GeV**.
+
+El tau (sección 36) pedía 10¹⁵–10¹⁶ GeV y el protón un mínimo más bajo. Son tres condiciones independientes que caen en la misma zona. No es una predicción firme: una unidad de error en α₂⁻¹ − α₃⁻¹, por ejemplo por dos lazos o por exóticos con masas distintas, cambia m_S en un factor 30. El error de α₃ medida la mueve solo entre 1,6 y 2,7 · 10¹⁶.
+
+**α₁ no encaja sola.** En ese punto α₁⁻¹ ≈ 31,8: faltan 10,7 unidades, que pedirían V ~ 60 en la sección 39. Es el coste principal de este escenario. *Estado: heuristic* (un lazo, todos los exóticos a m_S). Script: `breaking_scale` en [`e6_scales.py`](../agents/opus-5.5-high/scripts/e6_scales.py).
 
 ## Qué no dice esta nota
 
@@ -870,4 +880,4 @@ La forma cerrada en V está ajustada a los números hasta V = 4, no demostrada, 
 
 ## Siguiente paso
 
-(1) Qué puede fijar los módulos del plano 3 (sección 39), y si el vacío de la sección 17 los deja libres: enciende M_0 y M_1. (2) El hueco entre α₂ y α₃: qué exóticos con masa intermedia lo cierran sin tocar el protón. (3) Los coeficientes c_ij de la sección 36. (4) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(1) Qué puede fijar los módulos del plano 3 (sección 39), y si el vacío de la sección 17 los deja libres: enciende M_0 y M_1. (2) Las 10,7 unidades que le faltan a α₁ (sección 40): otras hipercargas o exóticos cargados con masa intermedia. (3) Los coeficientes c_ij de la sección 36. (4) La amplitud de un Yukawa up de grado 5 de la órbita 0.

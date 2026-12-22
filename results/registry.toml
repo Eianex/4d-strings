@@ -17495,3 +17495,87 @@ date = "2026-12-22"
 depends_on = ["R6063", "R6065"]
 assumptions = ["Mahler's compactness criterion is used as a known theorem", "the list of the six candidates is numerical (R6065)", "torus moduli only"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6066_r6067_vacuum_energy_and_region_of_2532", "agents/opus-5.5-high/scripts/e6_vacuum_2532.py", "agents/opus-5.5-high/reports/model-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6068"
+title = "An order-2 element h = sigma (-1)^F e(p.delta), sigma = -1 on the E8(2) of the theta-odd lattice (it exists at the rational point of transposition orbits 0 and 2 to 6), changes the sign of the 16 torus moduli and breaks supersymmetry. Model A (orbit 5, 2 delta = 10111011001111, s = +1): no tachyon, no scalar neutral under the 14 charges, no gravitino, three net Standard Model families, 326 left-handed fermions, 584 real scalars, N_b = N_f, k_Y/k_2 = 11/3, standard electric charges at every mass level (F in I, F^2 = 6). The Hamiltonian enumeration and the modular engine agree state by state in the eight sectors, for A and for model B (2 delta = 10111100011010)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6050", "R6052"]
+assumptions = ["tree level, rational point", "projecting out the moduli in the untwisted sector is not enough: they can come back in another sector (R6070)", "A has an extra SU(2) whose vectors carry Y = +-1"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6068_r6070_frozen_models", "agents/opus-5.5-high/scripts/e6_frozen_moduli.py", "agents/opus-5.5-high/scripts/verify_frozen_hamiltonian.py", "agents/opus-5.5-high/scripts/verify_frozen_charges.py", "agents/opus-5.5-high/data/e6_frozen_moduli.json", "agents/opus-5.5-high/reports/frozen-moduli.md", "agents/opus-5.5-high/reports/frozen-model-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6069"
+title = "With h of R6068 every root of a level-2 SU(3) is either a gauge boson or a charged scalar J x (right plane 3), an exactly marginal operator. So breaking a level-2 SU(3) to SU(2) with delta always leaves charged moduli, 2 r of them: 4 in model A, 2 in model B. A and B have 12 untwisted charged scalars with a non-zero cubic coupling to two scalars of the sector h (56 terms, amplitude of R6060 with a root in place of a Cartan current), so both are saddles of the tree potential; 36 (A) and 56 (B) terms involve only fields neutral under the Standard Model"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6060", "R6068"]
+assumptions = ["the lists of massless states are numerical", "cubics among twisted sectors are not computed", "the end of the condensation is not known"]
+evidence = ["agents/opus-5.5-high/scripts/e6_frozen_cubic.py", "agents/opus-5.5-high/reports/frozen-model-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6070"
+title = "Two traps of the construction of R6068. (1) Model B is model 945 (eps = -1) of R6064 in another description: same states per sector with h and theta^3 h exchanged, same charge norms, same Z(tau) at three points to 12 digits; its 16 neutral scalars in theta^3 h are the torus moduli, so B is not frozen. The number of scalars neutral under the 14 charges does not depend on the description. (2) Supersymmetry can come back from theta^3 h: model D (orbit 0, 2 delta = 00100000000110, s = -1; three families, k_Y/k_2 = 5/3) has a gravitino there, 264 = 232 chiral + 32 vector multiplets and Z = 0. Lists of massless states must count states with a left spacetime oscillator; models A, B and E have no gravitino"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6064", "R6068"]
+assumptions = ["the lattice map between B and 945 was not constructed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6068_r6070_frozen_models", "agents/opus-5.5-high/scripts/verify_frozen_hamiltonian.py", "agents/opus-5.5-high/data/e6_frozen_design.json", "agents/opus-5.5-high/reports/frozen-model-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6071"
+title = "No Z6-II x Z_n right-moving point group (listed orders n up to 24) and no single twist of the listed denominators up to 72, built from the primes 2 and 3, breaks supersymmetry with non-negative right-moving vacuum energy in every sector. So in these cases the right-movers alone never exclude tachyons"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = []
+assumptions = ["complete only within the listed orders", "a twist with a bad right-moving sector may still be free of tachyons through the left-movers"]
+evidence = ["agents/opus-5.5-high/scripts/e6_frozen_moduli.py", "agents/opus-5.5-high/reports/frozen-moduli.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6072"
+title = "One-loop vacuum energies of the models of R6068 and R6074: V = +0.0154870 M_s^4 (A, although N_b = N_f), -0.0344941 (B = 945), +0.0263772 (E), +0.0085821 (C). In the Einstein frame a one-loop V falls as exp(-2 sqrt2 phi/M_P) in the canonical dilaton, |V'|/V = 2 sqrt2/M_P, so none of them is a static vacuum at this order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6053", "R6068", "R6074"]
+assumptions = ["one string loop at the rational point", "the slope is symbolic, with all the other fields fixed"]
+evidence = ["agents/opus-5.5-high/scripts/e6_frozen_moduli.py", "agents/opus-5.5-high/scripts/e6_vacuum_energy.py", "agents/opus-5.5-high/reports/frozen-model-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6073"
+title = "Orbit 5, h = sigma (-1)^F e(p.delta): the 6912 shifts that remove the 16 untwisted moduli without returning them in the sector h form 144 Weyl classes (the group acts on h_theta + delta). Both torsions computed: 72 classes have one tachyon-free torsion, 72 none. Six kinds of spectrum. The only one with three families and k_Y/k_2 = 5/3 is B = 945, with the weak SU(2) inside an unbroken SU(3); none has k_Y/k_2 = 5/3, three families and a separate weak SU(2)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6052", "R6068"]
+assumptions = ["rational point", "colour and weak at level 2, the weak SU(2) on a root, standard charges through F"]
+evidence = ["agents/opus-5.5-high/scripts/e6_frozen_design.py", "agents/opus-5.5-high/scripts/verify_frozen_hamiltonian.py", "agents/opus-5.5-high/reports/frozen-model-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6074"
+title = "Non-supersymmetric model E (transposition orbit 0, h = sigma (-1)^F e(p.delta), 2 delta = 00100001110110, s = -1): no tachyon, no gravitino, no scalar neutral under the 14 charges (so no torus modulus), no charged modulus of the kind of R6069, three net families, k_Y/k_2 = 5/3, standard electric charges at every mass level (F^2 = 4). Gauge group SU(3)^3 x U(1)^8 with the weak SU(2) inside an SU(3), 284 left-handed fermions, 432 real scalars, N_b - N_f = -68, one anomalous U(1). The cubics between untwisted scalars and two scalars of h vanish; 156 label triples of twisted scalars are allowed by the selection rules and undecided"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6052", "R6064", "R6068", "R6069", "R6070"]
+assumptions = ["tree level, rational point", "stability is not shown: twisted cubics, quartics, one-loop masses and the D term of the anomalous U(1) are not computed", "the breaking of the weak SU(3) to SU(2) is not studied", "39 of the 160 classes of orbit 0 without charged moduli were computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6074_model_e", "agents/opus-5.5-high/scripts/e6_frozen_design.py", "agents/opus-5.5-high/scripts/e6_frozen_cubic.py", "agents/opus-5.5-high/scripts/verify_frozen_hamiltonian.py", "agents/opus-5.5-high/data/e6_frozen_design.json", "agents/opus-5.5-high/reports/frozen-model-a.md", "notes/e6-transposition-331.md"]

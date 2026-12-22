@@ -1,6 +1,52 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, vigésima tercera entrada): elegimos primero las cargas y salió un modelo más limpio
+## Lo último (22 de diciembre, vigésima cuarta entrada): un modelo cuya forma interna no se puede doblar
+
+**En una frase.** Hemos encontrado un modelo con tres familias en el que el espacio interno está bloqueado, y por el camino hemos descartado otros dos que parecían buenos.
+
+**El problema.** En la teoría de cuerdas hay dimensiones pequeñas que no vemos. Su forma se puede deformar, como la de un globo. En nuestros modelos había 16 maneras de hacerlo, y alguna terminaba creando un taquión: una partícula con masa² negativa, la señal de que el modelo se cae.
+
+**La idea: que doblar esté prohibido.** Cada deformación es un número, ε. Buscamos una simetría que le cambie el signo: ε → −ε. Si el modelo solo admite lo que no cambia con esa simetría, hace falta ε = −ε. Pasando términos, 2ε = 0, así que ε = 0. No es que doblar cueste energía. Es que ese movimiento ya no existe.
+
+¿Y cómo se cambia el signo de las 16 a la vez? Cada una es un producto de dos piezas: una de las ondas que viajan hacia la izquierda por la cuerda y otra de las que viajan hacia la derecha. Cambiamos el signo solo de la pieza izquierda: (−a) · b = −(a · b). Hay 8 piezas izquierdas y 2 derechas, y 8 · 2 = 16. *Es un argumento exacto; que la red de cargas lo permite está comprobado con código.*
+
+**Lo que salió: el modelo E.**
+
+| partícula | hay | conjugadas | quedan |
+|---|---:|---:|---:|
+| dobletes de quarks | 6 | 3 | 3 |
+| antiquarks up | 3 | 0 | 3 |
+| antiquarks down | 10 | 7 | 3 |
+| dobletes de leptones | 8 | 5 | 3 |
+| antielectrones | 5 | 2 | 3 |
+
+No tiene taquiones, y todas las cargas eléctricas son normales. Las fuerzas parten con la proporción 5/3, la misma que en las teorías que las unifican. Y no queda ninguna partícula de espín 0 sin carga, que es lo que serían las deformaciones. *Comprobado con código por dos caminos distintos.*
+
+**Primera falsa alarma: el mismo modelo con otro nombre.** Uno de los candidatos, el B, tenía 240 fermiones y 720 partículas de espín 0. Otro que ya conocíamos, el 945, tenía exactamente los mismos números. Comparamos la función que resume todas sus partículas, con todas sus masas, y coincide en 12 cifras. Son el mismo modelo. Las 16 deformaciones que creíamos haber quitado estaban en otro cajón de la lista. *Comprobado con código.*
+
+**Segunda falsa alarma: demasiado bueno.** El candidato D no tenía ninguno de los defectos conocidos. Pero al calcular la energía de su vacío salió cero. En esa cuenta los bosones suman y los fermiones restan, y que se cancelen a todas las masas casi siempre significa supersimetría: cada bosón tiene un fermión compañero. La cuenta lo confirma:
+
+- 464 partículas de espín 0, de dos en dos, dan 464 / 2 = 232 fermiones compañeros;
+- 32 partículas de fuerza dan otros 32;
+- 232 + 32 = 264, justo los fermiones que hay.
+
+Faltaba en la lista el gravitino, el compañero de la partícula de la gravedad. Buscábamos modelos sin supersimetría, así que D queda fuera. Ahora miramos si hay gravitino en cada modelo nuevo; en E no lo hay. *Comprobado con código.*
+
+**¿Es estable E?** No lo sabemos. En el modelo A, otro de los candidatos, lo comprobamos y no lo es. La energía empieza con términos de tres factores, como x · y · z. Si cambias el signo de los tres, el término cambia de signo: con 1 · 1 · 1 vale 1 y con (−1) · (−1) · (−1) vale −1. Por un lado sube y por el otro baja: un paso de montaña. En E los términos de ese tipo que tenía A son cero, pero quedan 156 combinaciones de otra clase por calcular.
+
+| el modelo E | estado |
+|---|---|
+| tres familias, cargas y fuerzas | ✅ comprobado con código |
+| sin taquiones ni supersimetría | ✅ comprobado con código |
+| forma interna bloqueada | ✅ comprobado con código |
+| estabilidad completa | sin decidir: 156 términos |
+| la fuerza débil, separada de un grupo mayor | falta romper ese grupo |
+| intensidad de las fuerzas fija | ❌ todavía se mueve |
+| masas de las partículas | sin mirar |
+
+**Qué viene.** Calcular esos 156 términos. Si todos son cero, E habrá pasado una prueba que casi todos los modelos anteriores suspendieron.
+
+## 22 de diciembre (vigésima tercera entrada): elegimos primero las cargas y salió un modelo más limpio
 
 **En una frase.** Hemos encontrado otro modelo con tres familias, con menos partículas sobrantes y una zona sin taquiones, aunque tampoco se queda quieto.
 

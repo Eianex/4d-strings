@@ -400,8 +400,9 @@ def main():
             except ArithmeticError as err:
                 print(m["d"], "s", s, "not a representation:", err)
                 continue
-            print(m["d"], "s", s, "| gravitini", mod.gravitini(), "order 6:", mod.order_six, "commute:", mod.commute,
-                  "canonical:", mod.canonical, "deg", {k: round(x, 6) for k, x in mod.deg.items()})
+            print(m["d"], "s", s, "| gravitini", mod.gravitini(), "order 6:", mod.order_six,
+                  "commute:", mod.commute, "canonical:", mod.canonical,
+                  "deg", {k: round(x, 6) for k, x in mod.deg.items()})
             for k in sorted(st):
                 print("  sector", k, "raw", raw[k], "massless", sum(st[k].values()),
                       "| tachyons raw", traw[k], "projected", sum(ta[k].values()))

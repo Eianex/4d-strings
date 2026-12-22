@@ -757,3 +757,50 @@ def test_r6066_r6067_vacuum_energy_and_region_of_2532():
                for k in ("inner", "plane", "saddle"))
     h = points["saddle"]["hessian of V"]
     assert points["saddle"]["|dV|"] < 1e-5 and sum(x > 0 for x in h) == 3 and len(h) == 16
+
+
+def test_r6068_r6070_frozen_models():
+    """A and B: exact charges and anomalies, F in I for one orientation of colour. D is
+    supersymmetric: N_b - N_f = 4 without the gravitino, 264 = 464/2 + 32."""
+    _program()
+    import verify_frozen_charges as vc
+    models, gi = vc.load()
+    for x, weyl, f2, fh, fdelta in ((models[0], 326, 6, 10, -1), (models[1], 240, 4, -9, 2)):
+        out = vc.check(x, gi)
+        good = [s for s in (1, -1) if all(y == int(y) for y in out["F", s]["F"])]
+        assert len(good) == 1
+        f = out["F", good[0]]
+        assert (f["F^2"], f["F.h"], f["F.delta"]) == (f2, fh, fdelta)
+        assert out["k_Y/k_2"] == f2 - Fr(7, 3)
+        frac = out["fractional charges"]
+        assert not any(frac[good[0], k] for k in ("weyl", "scalars", "vectors"))
+        assert out["Green-Schwarz violation"] == 0 and out["Tr Y, Y^3"] == (0, 0)
+        assert set(out["SU(2) doublets"]) == {0}
+        assert sum(n for _, n in x["weyl"]) == weyl
+    import e6_frozen_design as fd
+    d = fd.json.loads(fd.DATA.read_text())["models"][1]
+    w, sc, ve = (sum(n for _, n in d[k]) for k in ("weyl", "scalars", "vectors"))
+    assert d["d"] == "00100000000110" and sc + ve + 4 - 2 * w == 4 and w == sc // 2 + ve // 2
+
+
+def test_r6074_model_e():
+    """E: exact charges, k_Y/k_2 = 5/3, three families, no neutral scalar."""
+    _program()
+    import e6_frozen_design as fd
+    import numpy as np
+    raw = fd.json.loads(fd.DATA.read_text())
+    m = raw["models"][0]
+    out = fd.charges(m, np.rint(6 * np.array(raw["ginv"])).astype(int), raw["h"])
+    assert (m["orbit"], m["d"], m["s"]) == (0, "00100001110110", -1)
+    f = out["F", 1]
+    assert out["k_Y/k_2"] == Fr(5, 3) and (f["F^2"], f["F.h"], f["F.delta"]) == (4, 2, 0)
+    assert not any(out["fractional charges"][1, k] for k in ("weyl", "scalars", "vectors"))
+    assert out["Green-Schwarz violation"] == 0 and out["Tr Y, Y^3"] == (0, 0)
+    assert set(out["SU(2) doublets"]) == {0}
+    size = [sum(n for _, n in m[k]) for k in ("weyl", "scalars", "vectors")]
+    assert size[:2] == [284, 432] and size[1] + size[2] + 4 - 2 * size[0] == -68
+    assert not any(all(Fr(y) == 0 for y in x.split()) for x, _ in m["scalars"])
+    c = {tuple(k): n for *k, n in m["content"]}
+    net = {k: n - c.get((k[1], k[0], k[2], -k[3]), 0) for k, n in c.items()}
+    assert {k: n for k, n in net.items() if n > 0} == dict.fromkeys(
+        [(1, 0, 1, 1), (0, 1, 0, -4), (0, 1, 0, 2), (0, 0, 1, -3), (0, 0, 0, 6)], 3)

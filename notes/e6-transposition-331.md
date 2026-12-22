@@ -1321,6 +1321,109 @@ Donde no hay taquiones, w_R² ≥ 1/3 para todo vector nulo. Ir a infinito en el
 
 *Scripts:* [`verify_2532.py`](../agents/opus-5.5-high/scripts/verify_2532.py) y [`e6_vacuum_2532.py`](../agents/opus-5.5-high/scripts/e6_vacuum_2532.py). Informe: [`model-2532.md`](../agents/opus-5.5-high/reports/model-2532.md).
 
+## 58. R6068, R6069 y R6070: quitar los módulos del toro, y dos trampas
+
+**La idea.** Los modelos anteriores caen porque una deformación del toro baja la masa² de algún escalar. Aquí se elimina el toro deformable. Los 16 módulos son (8 direcciones izquierdas con θ = −1) × (plano derecho 3). Sea σ = −1 solo en esas 8 direcciones izquierdas. El elemento
+
+h = σ (−1)^F e(p·δ)
+
+cambia el signo de los 16 y ninguno sobrevive. σ es una simetría en las órbitas 0 y 2 a 6: la red K donde θ = −1 se parte en el punto racional como E₈(2) ⊕ A₂(−2). Necesita además que no aparezcan vectores con p_L = 0 y p_R² = 1 en el sector h: serían 16 módulos nuevos.
+
+**Dos modelos de la órbita 5 (R6068).** Ninguno tiene supersimetría ni taquiones a nivel árbol. Los dos tienen tres familias netas.
+
+| | A | B |
+|---|---|---|
+| 2δ en la base de I (s = +1) | 10111011001111 | 10111100011010 |
+| grupo | SU(3)² × SU(2)³ × U(1)⁷ | SU(3)³ × SU(2)² × U(1)⁶ |
+| fermiones, escalares reales | 326, 584 | 240, 720 |
+| N_b − N_f | 0 | 316 |
+| k_Y/k_2 | 11/3 | 5/3 |
+| F², F·h_θ, F·δ | 6, 10, −1 | 4, −9, 2 |
+| Q, uᶜ, dᶜ, L, eᶜ | 4+1, 10+7, 9+6, 11+8, 30+27 | 4+1, 3+0, 9+6, 8+5, 3+0 |
+| escalares neutros bajo las 14 cargas | 0 | 16, en θ³h |
+| falta romper | un SU(2) con vectores de Y = ±1 | el SU(3) que contiene el SU(2) débil |
+
+**La revisión.** Una enumeración directa que no usa el motor modular da el mismo espectro carga a carga. Covarianza modular en los 144 pares: 4 · 10⁻¹³. Con fracciones exactas: Green y Schwarz, Tr Y = Tr Y³ = 0 y ninguna anomalía global de SU(2). F está en I y sus productos con h_θ y δ son enteros, así que las cargas son estándar a toda masa. Hay tres candidatos a taquión en θ²h; con s = +1 la proyección los quita y con s = −1 sobreviven.
+
+**B es el modelo 945 (R6070).** El 945 (ε = −1) de R6064 tiene los mismos números en cada sector, con h y θ³h intercambiados, las mismas normas de carga y la misma Z(τ) en tres puntos con 12 cifras. Sus 16 módulos del toro son los 16 escalares neutros de θ³h de B. **B no tiene el toro congelado.** El número de escalares neutros bajo las 14 cargas no depende de la descripción: en A es 0, y A sí los ha perdido.
+
+**No son mínimos (R6069).** Un escalar sin torcer cargado φ es J_β × (dirección derecha), con J_β una corriente izquierda. Su acoplo con dos escalares χ de h es el de R6060 con una raíz β en lugar de una corriente de Cartan:
+
+V₃ = (4/α′) Σ φ p_R χ\*(p_L + β) T_β χ(p_L) + c.c., con |T_β|² = β²/2.
+
+En A y en B, 12 etiquetas de φ tienen acoplo no nulo, con 56 términos. V₃ es impar y no hay términos de masa, luego el origen es una silla. En A, 36 de los términos solo tienen campos neutros bajo el Modelo Estándar; en B, los 56.
+
+**Módulos cargados.** Una raíz β de un SU(3) de nivel 2 viene de dos corrientes que θ intercambia. h siempre conserva una sola: si es la de θ = +1, β es un bosón de gauge; si es la de θ = −1, es un escalar del plano 3 y un operador exactamente marginal. Quedan 2r módulos cargados, con r el número de esas raíces ortogonales entre sí: 4 en A y 2 en B. **Romper con δ un SU(3) de nivel 2 a SU(2) deja siempre módulos de este tipo.** Al mover uno de ellos, en A y en B, aparecen taquiones en las 24 direcciones probadas.
+
+*Estado: numerical para los espectros; symbolic para los acoplos, dada la lista de estados.* Los cúbicos entre sectores torcidos no están calculados. Scripts: [`e6_frozen_moduli.py`](../agents/opus-5.5-high/scripts/e6_frozen_moduli.py), [`verify_frozen_hamiltonian.py`](../agents/opus-5.5-high/scripts/verify_frozen_hamiltonian.py), [`verify_frozen_charges.py`](../agents/opus-5.5-high/scripts/verify_frozen_charges.py), [`e6_frozen_cubic.py`](../agents/opus-5.5-high/scripts/e6_frozen_cubic.py). Informes: [`frozen-moduli.md`](../agents/opus-5.5-high/reports/frozen-moduli.md) y [`frozen-model-a.md`](../agents/opus-5.5-high/reports/frozen-model-a.md).
+
+## 59. R6071, R6072 y R6073: los límites del método
+
+**Los movedores derechos no bastan (R6071).** Si todos los sectores tuvieran energía derecha ≥ 0 no habría taquiones en ningún punto. No hay ningún caso entre los pares (θ, h) con giros de orden 6 en los planos 1 y 2 y órdenes hasta 24 en el 3, ni entre los giros únicos con denominador hasta 72. *Estado: numerical, solo esos órdenes.*
+
+**La energía a un lazo (R6072).**
+
+| modelo | V/M_s⁴ | N_b − N_f |
+|---|---:|---:|
+| A | +0,0154870 | 0 |
+| B = 945 | −0,0344941 | 316 |
+| E (sección 60) | +0,0263772 | −68 |
+| C (sección 60) | +0,0085821 | 72 |
+| D (sección 60) | 0 (menor que 10⁻⁷) | 0 con el gravitino |
+
+N_b = N_f no hace pequeña la energía de A: solo quita la parte de los estados sin masa. A un lazo, en el marco de Einstein, V ∝ exp(−2√2 φ/M_P) para el dilatón canónico φ. La pendiente es |V′|/V = 2√2/M_P para cualquier modelo con V a un lazo distinta de cero. **Ninguno de los no supersimétricos tiene vacío estático a este orden.**
+
+**La órbita 5 entera (R6073).** Los 6912 desplazamientos congelados son 144 clases, calculadas con las dos torsiones. El grupo de Weyl actúa sobre h_θ + δ, no sobre δ solo.
+
+| SU(3) de nivel 2 sin romper | clases sin taquión | fermiones, escalares | N_b − N_f | r | tres familias con 5/3 |
+|---|---:|---:|---:|---:|---|
+| cuatro | 9 | 360, 488 | −148 | 0 | no |
+| tres (0, 1, 2): B | 9 | 240, 720 | 316 | 1 | sí |
+| tres (otros) | 18 | 270, 644 | 180 | 1 | no |
+| dos, el cuarto roto: A | 18 | 326, 584 | 0 | 2 | no |
+| dos, el cuarto entero | 9 | 326, 592 | 8 | 2 | no |
+| uno de los tres primeros | 9 | 294, 624 | 96 | 3 | no |
+
+En las otras 72 clases hay taquiones con las dos torsiones.
+
+**En la órbita 5 no hay ningún modelo con σ que tenga a la vez 5/3 y el SU(2) débil como factor propio**, con los niveles (2,2) y el débil en una raíz. Con cargas estándar k_Y/k_2 = F² − 7/3 y F² es par, así que los valores posibles son 5/3, 11/3, 17/3…
+
+## 60. R6074: el modelo E, y por qué D no servía
+
+**D, la trampa.** En la órbita 0 el modelo D (δ = 00100000000110/2, s = −1) tiene tres familias, 5/3 y ningún acoplo cúbico permitido. Pero su energía a un lazo sale cero. La razón es un gravitino en θ³h: p_L = p_R = 0 con un oscilador izquierdo del espacio-tiempo. (−1)^F quita el gravitino original y la torsión devuelve otro. Sus 264 fermiones son 232 multipletes quirales (464/2) más 32 gauginos. **D es supersimétrico.** Las listas de estados no incluían los gravitinos; ahora se cuentan aparte, y dan 0 en A, B, C y E (R6070).
+
+**E.** Es δ = 00100001110110/2 con s = −1, también en la órbita 0.
+
+| | E |
+|---|---|
+| grupo | SU(3)³ × U(1)⁸; el SU(2) débil está dentro de un SU(3) |
+| fermiones, escalares reales, N_b − N_f | 284, 432, −68 |
+| Q, uᶜ, dᶜ, L, eᶜ | 6+3, 3+0, 10+7, 8+5, 5+2 |
+| otros fermiones | (3,2) con 6Y = ±5: 1+1; 2 octetes; 2 tripletes débiles; 103 singletes neutros |
+| dobletes complejos tipo Higgs | 9 |
+| k_Y/k_2; F², F·h_θ, F·δ | 5/3; 4, 2, 0 |
+| escalares neutros bajo las 14 cargas | **0** |
+| módulos cargados de la sección 58 | **0** |
+| U(1) anómalo | uno |
+
+**Comprobaciones.** El motor exacto y la enumeración directa coinciden en los ocho sectores. Hay 18 candidatos a taquión en el sector h; θ los quita todos. Cargas y anomalías con fracciones exactas. *Estado: numerical.*
+
+| pregunta sobre E | estado |
+|---|---|
+| ¿tres familias, cargas, sin taquiones, sin supersimetría? | sí, dos métodos |
+| ¿módulos del toro? | ninguno: no hay ningún escalar neutro |
+| ¿acoplos cúbicos de h con los escalares sin torcer? | cero |
+| ¿acoplos cúbicos entre escalares torcidos? | 156 tríos permitidos por las reglas, sin calcular |
+| ¿es estable? | no se sabe |
+| ¿efecto del U(1) anómalo? | sin mirar; puede mover el punto |
+| ¿se puede romper el SU(3) débil hasta SU(2)? | 12 estados escalares tienen la carga adecuada; coste sin calcular |
+| ¿vacío estático? | no a un lazo: V ≠ 0 y el dilatón se mueve |
+| Yukawas, pares sobrantes, protón | sin mirar |
+
+**C**, δ = 00101010000110/2 con s = −1, también cumple 5/3, tres familias y ningún escalar neutro, con 294 fermiones y 600 escalares, pero conserva 2 módulos cargados.
+
+**Alcance.** De las 1280 clases de la órbita 0, 160 tienen r = 0 y de ellas se han calculado 39. *Script:* [`e6_frozen_design.py`](../agents/opus-5.5-high/scripts/e6_frozen_design.py), datos en [`e6_frozen_design.json`](../agents/opus-5.5-high/data/e6_frozen_design.json).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -1333,4 +1436,4 @@ Donde no hay taquiones, w_R² ≥ 1/3 para todo vector nulo. Ir a infinito en el
 
 ## Siguiente paso
 
-(1) El modelo supersimétrico del borde de la sección 54: la red Γ′ = Γ₀ ∪ (Γ₀ + n), con Γ₀ = {p ∈ Γ: p·δ entero}, su red invariante, su giro y su índice. Después, las reglas de masas de la sección 52 con los escalares que quedan en la región sin taquiones, y el término cuártico de los escalares de θh y θ³h. (1b) El modelo 2532: reglas de selección de masas y Yukawas en el punto interior, empezando por las parejas (1,3), (6,1) y Q, y los escalares con color que pueden desintegrar el protón. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(0) El modelo E de la sección 60: los 156 tríos de escalares torcidos que permiten las reglas. Después, el término D del U(1) anómalo y las 121 clases con r = 0 que faltan. (1) El modelo supersimétrico del borde de la sección 54: la red Γ′ = Γ₀ ∪ (Γ₀ + n), con Γ₀ = {p ∈ Γ: p·δ entero}, su red invariante, su giro y su índice. Después, las reglas de masas de la sección 52 con los escalares que quedan en la región sin taquiones, y el término cuártico de los escalares de θh y θ³h. (1b) El modelo 2532: reglas de selección de masas y Yukawas en el punto interior, empezando por las parejas (1,3), (6,1) y Q, y los escalares con color que pueden desintegrar el protón. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

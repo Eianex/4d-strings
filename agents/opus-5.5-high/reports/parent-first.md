@@ -1,5 +1,7 @@
 # Primero el modelo supersimétrico: tres familias, región sin taquiones y sin el exótico (3,2)
 
+> **Correcciones (22 de diciembre, tarea `model-p`).** Los modelos A y B de este informe se llaman ahora **P** y **P2**. En la sección 6, el motor exacto fallaba en 4 de los 144 pares modulares, los que no llevan θ: faltaba el signo de θ⁶. Está corregido y los espectros no cambian. La estabilidad, V, las masas y el protón están en [`model-p.md`](model-p.md).
+
 Tarea `parent-first`, opus-5.5-high, 22 de diciembre de 2026.
 
 ## 1. Resultado

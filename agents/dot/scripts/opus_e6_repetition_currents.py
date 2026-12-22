@@ -29,14 +29,16 @@ def model(kind="repetition"):
     v = [-1, -3, -2, -3, -1, -2, 0, 0, 0, 0, 0, 0, -1, -3, -2, -3, -1, -2, -2, -3, -1, -3, -2, -1]
     if kind == "mixed":
         v = [-3, -6, -6, -9, -3, -3] + [0] * 18
+    elif kind == "one-line":
+        u = [3, 3, 6, 9, 3, 0] + [0] * 18
+        v = [0, 3, 0, 0, 0, 3] + [0] * 18
     elif kind != "repetition":
         raise ValueError(kind)
     m = GluedModelNiemeier(NAME, sp.Matrix([u]) / 3, sp.Matrix([v]) / 3, w)
     g = f43.model_glue(m)
     assert g["type"] == kind
-    assert sorted(f43.d1_with_plane(g["words"], j) for j in range(4)) == (
-        [3, 3, 3, 9] if kind == "repetition" else [3, 6, 6, 9]
-    )
+    profiles = {"repetition": [3, 3, 3, 9], "mixed": [3, 6, 6, 9], "one-line": [3, 9, 12, 12]}
+    assert sorted(f43.d1_with_plane(g["words"], j) for j in range(4)) == profiles[kind]
     return m
 
 

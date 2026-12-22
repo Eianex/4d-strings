@@ -1,6 +1,6 @@
-"""Complete rational-affine matching of the mixed E6 representative.
+"""Complete rational-affine matching of mixed/one-line E6 representatives.
 
-Use the trusted local pickle from the toral script with E6_MARK=mixed.
+Use the trusted local pickle from the toral script with E6_MARK=mixed or one-line.
 The solver works over real Y: matching charges imposes rational affine
 equalities; linear substitution and exact signed-multiset cancellation
 exhaust all possibilities, without a norm or denominator bound.
@@ -11,6 +11,7 @@ import pickle
 from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from fractions import Fraction as F
+from functools import partial
 
 import sympy as sp
 from opus_e6_repetition_embeddings import one
@@ -40,9 +41,12 @@ def affine_forms(index, width):
     if a.rank() != a.row_join(b).rank():
         return None
     q = index[(1, 0, 1)]
-    assert sum(q.values()) == 3 and min(q.values()) > 0
-    a = a.col_join(sp.Matrix(list(q)))
-    b = b.col_join(sp.Matrix([sp.Rational(1, 6)] * len(q)))
+    assert sum(q.values()) == 3
+    if min(q.values()) > 0:
+        a = a.col_join(sp.Matrix(list(q)))
+        b = b.col_join(sp.Matrix([sp.Rational(1, 6)] * len(q)))
+    if a.rank() != a.row_join(b).rank():
+        return None
     v, p = a.gauss_jordan_solve(b)
     v0 = v.subs({t: 0 for t in p})
     d = v.jacobian(p)
@@ -132,13 +136,17 @@ def possible(cs):
     return rec(cs), nodes
 
 
-def audit(job):
-    a, groups, tested, _, best, good = one(job, expected_roots=28)
-    assert tested == 2096 and best == 0 and len(good) == 65
+def audit(job, variant="mixed"):
+    roots, gross, nemb, passing, moment = {
+        "mixed": (28, 320, 2096, 65, 50),
+        "one-line": (36, 336, 14168, 225, 150),
+    }[variant]
+    a, groups, tested, _, best, good = one(job, expected_roots=roots)
+    assert tested == nemb and best == 0 and len(good) == passing
     count = Counter()
     nodes = 0
     for color, weak, _ in good:
-        width, out = multiplets(job, groups, color, weak, expected_gross=320)
+        width, out = multiplets(job, groups, color, weak, expected_gross=gross)
         cs = affine_forms(signed_index(out), width)
         if cs is None:
             count["first moments"] += 1
@@ -147,7 +155,7 @@ def audit(job):
         nodes += n
         assert not found, (a, color, weak)
         count["all charges"] += 1
-    assert count == {"first moments": 15, "all charges": 50}
+    assert count == {"first moments": passing - moment, "all charges": moment}
     print(a, count, "recursive nodes", nodes, flush=True)
     return count, nodes
 
@@ -155,12 +163,17 @@ def audit(job):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("input", help="trusted local pickle generated with E6_MARK=mixed")
+    parser.add_argument("--variant", choices=("mixed", "one-line"), default="mixed")
     args = parser.parse_args()
     with open(args.input, "rb") as f:
         data = pickle.load(f)
     assert len(data) == 8
     with ProcessPoolExecutor(max_workers=8) as pool:
-        results = list(pool.map(audit, data))
+        results = list(pool.map(partial(audit, variant=args.variant), data))
     count = sum((x[0] for x in results), Counter())
-    assert count == {"first moments": 120, "all charges": 400}
+    assert count == (
+        {"first moments": 120, "all charges": 400}
+        if args.variant == "mixed"
+        else {"first moments": 600, "all charges": 1200}
+    )
     print("All embeddings excluded:", count, "nodes", sum(x[1] for x in results), flush=True)

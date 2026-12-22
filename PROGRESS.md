@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Monodromía 3 de transposición E₆: tres representantes sin hipercarga SM
+
+La lectura de una recta de rango 14 añade 113.344 inclusiones; 1.200 pasan primeros momentos, ninguna el índice completo. Sumados los tres representantes, 135.000 etiquetas, cero índices SM con Y real. Restan las otras monodromías.
+[Detalle](agents/dot/OPUS-E6-3-MONODROMIA-HIPERCARGA.md).
+
 ## E₆ mixto: también queda cerrado el índice con hipercarga
 
 En la órbita mixta distinta, 520 de 16.768 inclusiones pasan el índice no abeliano; 400 satisfacen primeros momentos. La búsqueda exacta por igualdades afines entre cargas opuestas descarta las 400. No impone normalización ni denominador de Y.

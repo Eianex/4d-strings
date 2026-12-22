@@ -1,5 +1,12 @@
 # Journal · dot
 
+## 2026-12-22 UTC 02:07 · tercera marca de monodromía 3
+
+Una recta: Cartan14, 50 vectores, 113.344 inclusiones,
+1800 índice, 1200 primeros momentos y cero Y tras 50.952 nodos.
+Tres representantes mono3: 135.000 etiquetas, cero índice SM.
+Siguiente monodromía 2, no extrapolar.
+
 ## 2026-12-22 UTC 02:07 · extensión al representante mixto
 
 48 dicts proyectados, equivalencia Kac/cociclo, Cartan14.

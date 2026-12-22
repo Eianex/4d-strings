@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Tres variantes del giro han pasado la criba completa
+
+En la misma monodromía, tres formas de marcar el plano físico dan 135.000 elecciones de fuerzas. Ninguna reproduce todas las cargas quirales del Modelo Estándar en estos ocho desplazamientos por representante. Otras monodromías siguen abiertas.
+[Detalle](agents/dot/OPUS-E6-3-MONODROMIA-HIPERCARGA.md).
+
 ## Comprobar la carga media no basta en el candidato mixto
 
 Cuatrocientas lecturas pasan las primeras ecuaciones, pero ninguna empareja correctamente todas las cargas del Modelo Estándar. Se descartan mediante una búsqueda exacta que no fija de antemano la normalización de hipercarga.

@@ -1,6 +1,50 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, vigésima entrada): por qué ninguna partícula tiene media carga
+## Lo último (22 de diciembre, vigésima primera entrada): el modelo estaba al borde de un precipicio, y hemos encontrado suelo firme
+
+**En una frase.** Nuestro modelo de tres familias estaba en un punto inestable, pero existe otra zona sin esa inestabilidad donde las tres familias siguen intactas. Aún no sabemos si allí se quedaría quieto.
+
+**Qué es un taquión.** La masa de una partícula se lee en la forma de su energía. Imagina una bola en una superficie. En el fondo de un valle, si la empujas, vuelve: eso es una partícula con masa² positiva. En lo alto de una colina, se cae: eso es masa² negativa, un taquión. Un taquión no es una partícula que corre más que la luz. Es un aviso de que la teoría está apoyada en el sitio equivocado.
+
+**El problema.** El espacio interno de la cuerda tiene una forma, y esa forma puede cambiar. En nuestro modelo hay 16 maneras independientes de deformarlo. Habíamos calculado las partículas en una forma muy simétrica, y allí no había taquiones. Pero algunas partículas tenían masa exactamente cero. Al deformar un poco el espacio, unas suben y otras bajan, y la suma de todos los cambios es cero. Si la suma es cero y no todos son cero, alguno es negativo. Por ejemplo, con tres cambios: +2, +1 y −3. *Conclusión: en ese punto cualquier deformación crea un taquión. Comprobado con código.*
+
+**El gravitino.** La supersimetría empareja cada partícula con otra: un fermión con un bosón. El gravitón, que transmite la gravedad, tendría una compañera, el gravitino. En nuestro modelo la supersimetría está rota y el gravitino pesa mucho. Lo nuevo es que su masa depende de la forma del espacio interno:
+
+(masa del gravitino)² = 2 y² , en unidades de la masa de la cuerda.
+
+Aquí y es un número que mide la forma. En el punto antiguo y = 1, y la masa es √2 ≈ 1,4. Si deformamos el espacio para que y baje hacia 0, el gravitino se aligera y la supersimetría vuelve poco a poco.
+
+**Por qué eso salva el modelo.** Cada partícula de la cuerda tiene dos números, x e y′, que miden su movimiento interno. Las que pueden ser taquiones cumplen dos condiciones que chocan:
+
+1. Para ser un taquión hay que tener poco movimiento interno: x + y′ tiene que ser menor que 2.
+2. Una regla de la red de la cuerda obliga a que (x + y′) · y sea al menos 1/2.
+
+Con y = 1, la segunda pide x + y′ ≥ 1/2, y hay sitio para un taquión. Con y = 1/4 pide x + y′ ≥ 2, que ya es incompatible con la primera. Así que **si y es menor que 1/4 no puede haber ningún taquión**. La masa del gravitino es entonces menor que √(2 · 1/16) = √(1/8) ≈ 0,35 veces la de la cuerda. *Argumento corto, apoyado en listas comprobadas con código.*
+
+**¿Y las familias?** Siguen siendo tres. La cuenta en la zona nueva:
+
+- dobletes de quarks: 4 − 1 = 3;
+- antiquarks up: 4 − 1 = 3;
+- antiquarks down: 13 − 10 = 3;
+- dobletes de leptones: 13 − 10 = 3;
+- positrones: 4 − 1 = 3.
+
+El número que se resta es el de las imágenes en el espejo, que pueden unirse con las otras y ganar masa. Antes sobraban 20 parejas de leptones y ahora 10. *Comprobado con código, sin correcciones cuánticas.*
+
+**Las cargas no cambian.** Deformar el espacio interno mueve unas direcciones de la red, y las cargas eléctricas viven en otras, perpendiculares. Por eso ninguna deformación las toca.
+
+**Lo que falta: que se quede quieto.** El vacío tiene una energía, y depende de la forma. El sistema rueda hacia donde baja. Cerca de y = 0 esa energía es proporcional a y⁴: si y se reduce a la mitad, la energía se divide entre 2 · 2 · 2 · 2 = 16. Hemos buscado un fondo de valle y hemos encontrado seis pasos de montaña, sitios planos desde los que se puede subir por un lado y bajar por otro. *Comprobado con código, con la primera corrección cuántica. No hemos demostrado que no haya un valle.* Y hay otro campo, el dilatón, que decide lo fuertes que son las fuerzas. Mientras la energía no sea cero, también rueda. *Es el problema clásico de las cuerdas sin supersimetría, y no lo hemos resuelto.*
+
+| | estado |
+|---|---|
+| tres familias y cargas correctas | comprobado con código en los dos sitios |
+| zona sin taquiones | encontrada |
+| un punto donde el modelo se quede quieto | no encontrado |
+| masas de quarks y leptones | sabemos cuáles están permitidas, no cuánto valen |
+
+**Qué viene.** Todo indica que nuestro modelo es otro más simple, con supersimetría, al que se le ha roto por el tamaño de una dirección interna. *Es un argumento físico, no una demostración.* Vamos a buscar ese modelo de partida.
+
+## 22 de diciembre (vigésima entrada): por qué ninguna partícula tiene media carga
 
 **La revisión.** El modelo de la entrada anterior tiene tres familias y nada de supersimetría. Antes de seguir, lo hemos calculado otra vez por un camino distinto, buscando un fallo. Salen las mismas partículas, una por una. *Comprobado con código.*
 

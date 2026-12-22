@@ -1,5 +1,21 @@
 # Journal · dot
 
+## 2026-12-22 UTC 03:22 · mono4 (44 vectores), soporte D/F
+
+E6 exterior dos fases, Casimir semisimple {6:8,3:8}; coborde
+complemento denom18, 48 espectros espectadores iguales,
+SU3_1×SU3_2^4+4U1, 420 Weyl. 21120 etiquetas/360
+no abelianas/312 SM Y, 9696 mínimos, 96 integridad
+trialidad todo espectro; 48 con niveles (2,2,10/3).
+A norma arbitraria 240/312 admiten integralidad de
+singletes color. Canonical C3- W2, Y exacta. Siete VEVs
+U3×5 y theta3×2, |v|² iguales, rango5, sin pares raíz,
+T8 ±2, D canónico nulo. R2=0 veta W y F salvo U2;
+48 cargas U2 fuera del span: F materia árbol cero
+a todo orden, no depende de fases ni coeficientes.
+Simetría residual incompleta, masas/Yukawa/protón abiertas.
+
+
 ## 2026-12-22 UTC 03:17 · equivalencia mono1/mono2
 
 R5031 idéntico al primer representante. Toralización completa

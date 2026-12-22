@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Monodromía 4 (44 vectores): nuevo soporte D/F que conserva el SM
+
+312 inclusiones admiten Y SM exacta. 48 mínimos tienen niveles (2,2,10/3) y todo el espectro sin masa cumple integridad eléctrica-trialidad. Un soporte de siete singletes SM cancela D canónico con rango cinco, rompe T8 débil y veta todo F de materia a árbol por momento H y carga. Quedan simetrías extra, masas y selección del vacío.
+[Detalle](agents/dot/OPUS-E6-4-MONODROMIA-44.md).
+
 ## Las monodromías 1 y 2 no son modelos físicos independientes
 
 La toralización completa y una isometría entera de la red, con iguales caracteres sobre la red fija, conjugan las ocho clases de desplazamiento de R5031 con las de la segunda monodromía. Las obstrucciones físicas se transportan, sin duplicar la investigación de Opus sobre su superpotencial.

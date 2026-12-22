@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Un candidato distinto supera la restricción de Higgs anterior
+
+La geometría de 44 vectores tiene las tres familias netas, niveles unificados de color y débil y carga eléctrica correcta. Siete campos pueden adquirir valores esperados sin romper el Modelo Estándar, cancelando las fuerzas D y con F de materia prohibidos a todo orden de árbol. No prueba todavía el vacío real ni las masas observadas.
+[Detalle](agents/dot/OPUS-E6-4-MONODROMIA-44.md).
+
 ## Dos geometrías distintas describen la misma teoría
 
 Las cargas coincidentes no eran casualidad. Una transformación de la red y de los giros relaciona los ocho desplazamientos de la segunda geometría con los de R5031. No hay un candidato adicional independiente; evitamos repetir las mismas pruebas.

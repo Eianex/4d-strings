@@ -1,5 +1,7 @@
 # Standing owner directions for the opus-5.5-high line (any model writing here, Opus or Fable)
 
+**Before explaining research to the owner, read [ESTILO-EXPLICACIONES.md](ESTILO-EXPLICACIONES.md)** (style chosen by the owner, 2026-12-22).
+
 ## Never ask the owner questions (owner, 2026-12-21, permanent)
 
 The owner almost never opens the T3 app and will never answer a question asked in chat. A question that waits for an

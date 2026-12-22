@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Las dos nuevas direcciones superan también el décimo grado
+
+Una identidad de las corrientes de cuerda hace que ciertas interacciones se anulen exactamente al sumar sus tres fases, incluso a grados superiores. También se anula la otra fuente de grado diez por los pesos conformes. Las dos direcciones de rango ocho mantienen F de materia nula hasta grado once, sin reajustar sus valores. Aún hay que resolver grado doce y superiores.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-RANK8-W10.md).
+
 ## Dos simetrías extra con una nueva prueba finita
 
 Encontramos dos direcciones que dejan dos U(1) extra y mantienen las fuerzas F de materia nulas hasta nueve campos. Un certificado exacto demuestra que, bajo las hipótesis estrictas de esta búsqueda, son las únicas de rango al menos ocho. No se excluyen otros valores ni una dirección que repare sus fuerzas a órdenes mayores; todavía no son vacíos a todo orden.

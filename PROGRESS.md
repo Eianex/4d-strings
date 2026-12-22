@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Órbita 0: W10 exactamente cero en ambos soportes rango8
+
+Para la familia de fuentes mi45, los seis estados de PC adjunto forman ±3 ejes; órbita cíclica conserva todo Gram y sus fases son 1,ω,ω² por par. Regla exacta a todo n: W_(4+n)=0 punto a punto si n=0,4 mod6. W8 y W10 vetados. Única fuente W10 adicional mi46 del primer soporte tiene grado del residuo izquierdo −1, bloque cero. Ambos testigos F de materia hasta W11 sin reparación. W12 abierto.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-RANK8-W10.md).
+
 ## Órbita 0: clasificación exacta rango≥8 bajo hipótesis estrictas, dos testigos F hasta W9
 
 Con 49 componentes, cinco VEV forzados, U3 y singlete47 apagados, sin pares de pesos raíz, D positiva y ningún F local-PC ≤7: 194 cortes F +89 duales D +13 rango y134 pasos RUP excluyen todo salvo dos soportes rango8 (SM×U(1)^2). Única fuente compatible hasta W9 es W8 con un adjunto débil aislado: gauge traza cero. Primer soporte conserva Yukawas ligeras up/down rango≥2 y veto holomorfo de udd,uude,QQQL,QQD. F W10+ no resuelta; no no-go global rango9.

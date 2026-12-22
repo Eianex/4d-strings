@@ -4,6 +4,21 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (sexta entrada) · Frente B: seis modelos hermanos, y uno donde los quarks nacen en otro sitio
+
+**La idea.** En el modelo que veníamos estudiando, los leptones y los antiquarks son piezas gemelas, y por eso no se puede proteger al protón. dot había encontrado que ese modelo tiene seis hermanos, construidos con la misma simetría pero con otra elección del plano del espacio-tiempo. Se han leído todos por primera vez.
+
+**Qué salió (R6023).**
+- **Los siete son consistentes en lo básico**: tres copias de 27 estados, sin taquiones, sin anomalías y con una supersimetría. *Comprobado con el motor exacto, en una variante de cada uno.*
+- **Uno es diferente (órbita 6).** En nuestro modelo el sector de un sexto da por separado las piezas de color y las débiles, que son las gemelas. En la órbita 6, los 27 estados de ese sector sienten tres fuerzas SU(3) a la vez, como quarks de una sola pieza. *Comprobado con código, aunque el motor solo ve una parte de cada carga.*
+- **El problema de los gemelos no depende de cómo se lea la carga eléctrica** en el modelo actual: aparece igual en las 144 lecturas posibles. *Comprobado con código.*
+
+**Qué significa.** En la órbita 6 los antiquarks y los leptones tendrían que venir de otros sectores, y podrían no ser gemelos. *Es una idea por comprobar*: aún no se sabe si ese modelo admite las cargas eléctricas correctas.
+
+**Qué viene.** Resolver todas las cargas de la órbita 6 y buscar en ella el Modelo Estándar.
+
+**Registro:** R6023, y R6020 ampliado. Script: `e6_orbit_spectra.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 23.
+
 ## 22 de diciembre de 2026 (quinta entrada) · Frente B: el protón y la unión de las fuerzas piden cosas opuestas a este vacío
 
 **La idea.** Ya sabemos que en el vacío con masas (R6019) ninguna simetría salva al protón. Quedaba preguntar si lo salva el tamaño de los términos, y a qué energía tendrían que estar las partículas nuevas.

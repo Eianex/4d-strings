@@ -16953,7 +16953,7 @@ evidence = ["agents/opus-5.5-high/scripts/e6_lepton_vacuum.py", "tests/test_e6_t
 
 [[result]]
 id = "R6020"
-title = "E6 transposition witness: no symmetry separates charged-lepton masses from u d d. (a) In all 8 shifts, 27 of the 45 u d d and 27 of the 45 L H e triples match one to one under an index map in all u(1)^12 charges, twist, H-momentum, A2 class and D4 class. (b) For each of the 18 L H e triples without twin, a mixed-integer program with cuts finds no D-flat set of vevs whose unbroken symmetry (u(1)^12, family weights, Z3 R-charge, twist) allows it and forbids all u d d in any of the 8 shifts (exponents <= 9, |vev|^2 ratio <= 50, floating-point MILP, not a formal proof). So on a D-flat vacuum a symmetry that allows a charged-lepton mass allows some u d d; only the nonabelian contraction of a weak adjoint, flavour, or lepton number can suppress proton decay. Statement about symmetries, not about degrees or coefficients"
+title = "E6 transposition witness: no symmetry separates charged-lepton masses from u d d. (a) In all 8 shifts and for each of their 18 hypercharge readings, 27 of the 45 u d d and 27 of the 45 L H e triples match one to one (under an explicit index map in the first reading) in all u(1)^12 charges, twist, H-momentum, A2 class and D4 class. (b) In the first reading, for each of the 18 L H e triples without twin, a mixed-integer program with cuts finds no D-flat set of vevs whose unbroken symmetry (u(1)^12, family weights, Z3 R-charge, twist) allows it and forbids all u d d in any of the 8 shifts (exponents <= 9, |vev|^2 ratio <= 50, floating-point MILP, not a formal proof). So on a D-flat vacuum a symmetry that allows a charged-lepton mass allows some u d d; only the nonabelian contraction of a weak adjoint, flavour, or lepton number can suppress proton decay. Statement about symmetries, not about degrees or coefficients"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
@@ -16983,3 +16983,14 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6019"]
 evidence = ["agents/opus-5.5-high/scripts/e6_scales.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6023"
+title = "First exact reading of the seven orbits of dot's cover of the transposition planes on N(E6^4) (one chiral shift each): all have 27 theta^1 charges with index 3, no tachyons, N = 1 and no anomaly; massless vectors 32, 32, 50, 42, 38, 44, 50. Seen through the projection on the rank-6 lattice I, the theta^1 families are nine triplets in orbit 0 (the R5031 model), and in orbit 6 (det S = 1296, 6 planes) they are charged under three mutually orthogonal A2 root sets at once (three weights with 9 states in each), i.e. a single (3,3,3) pattern; orbit 5 shows two such sets. The full gauge algebra, levels, hypercharge and the other twisted sectors are not resolved"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R5029"]
+evidence = ["agents/opus-5.5-high/scripts/e6_orbit_spectra.py", "agents/opus-5.5-high/data/e6_transposition_orbits.json", "notes/e6-transposition-331.md"]

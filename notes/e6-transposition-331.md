@@ -459,7 +459,8 @@ el paso a todo orden es un argumento; no hay amplitudes).
 **Gemelos.** De los 45 tríos uᶜdᶜdᶜ (tres antitripletes X0) y los 45 L·H·eᶜ (tres X1), 27 de cada clase se corresponden uno a uno con un mapa de índices.
 Coinciden en las doce cargas, la torsión, el momento H, la clase de A₂ y la de D₄. En el canónico el mapa es
 X0_{3,4,5} → X1_{6,7,8}, X0_{6,7,8} → X1_{0,1,2}, X0_{0,1,2} → X1_{3,4,5}. Ninguna regla abeliana distingue a dos gemelos, sea cual sea
-el vacío. Se comprueba en los ocho desplazamientos.
+el vacío. Se comprueba en los ocho desplazamientos. El recuento 27 de 45 es el mismo en las 18 lecturas de hipercarga de cada uno (144 casos); la búsqueda de vacíos de
+abajo se ha hecho solo con la primera lectura.
 
 **Los otros 18.** Un L·H·eᶜ sin gemelo podría estar permitido en un vacío donde todos los uᶜdᶜdᶜ estuvieran prohibidos. Existen simetrías Z₃ᴿ así, si se
 miran solas: 324 de 177147 prohíben los 45 uᶜdᶜdᶜ y permiten nueve L·H·eᶜ. Pero hay que sostenerlas con un vacío. Las 216 que
@@ -545,6 +546,29 @@ el protón lo prohíbe. **Las dos exigencias tiran en sentidos opuestos.** Harí
 
 Script: [`e6_scales.py`](../agents/opus-5.5-high/scripts/e6_scales.py). *Estado: heuristic*: órdenes de magnitud, un lazo, sin umbrales, elementos de matriz hadrónicos aproximados.
 
+## 23. R6023: los otros seis representantes de la transposición, primera lectura
+
+dot cubrió los 600 planos marcados con siete órbitas (commit a88fc73e). Aquí se lee el primer desplazamiento quiral de cada una con el motor exacto de Opus B. Las raíces gauge solo se
+ven por su proyección sobre los seis ejes de la red I; una misma proyección puede esconder varias raíces. Las siete tienen 27 cargas de familia con índice 3, ningún taquión, N = 1 y anomalías nulas.
+
+| órbita | det S | planos | vectores | conjuntos de raíces (norma proyectada) que cargan a las familias |
+|---|---:|---:|---:|---|
+| 0 (este modelo) | 1296 | 12 | 32 | 18 de norma 2/3: nueve tripletes |
+| 1 | 144 | 192 | 32 | 6 de 1/3: tres pesos × 9 |
+| 2 | 144 | 6 | 50 | 18 de 2/3, y además 6 de 4/3 |
+| 3 | 144 | 162 | 42 | 10 de 2/3, y además 6 de 4/3 |
+| 4 (excluida por dot) | 144 | 216 | 38 | 6 de 2/3, y además 6 de 4/3 |
+| 5 | 1296 | 6 | 44 | dos A₂: (6 de 1/3 + 6 de 4/3) y 6 de 1/3 |
+| 6 | 1296 | 6 | 50 | tres A₂: (6 de 1/3 + 6 de 4/3), 6 de 1/3 y 6 de 4/3 |
+
+**La órbita 6 es distinta en lo que importa.** Los 27 estados de θ¹ son triplete de los tres conjuntos A₂ a la vez, como un único (3,3,3). En nuestro modelo, θ¹ da los nueve
+antitripletes de cada factor, que son los gemelos de la sección 20. En la órbita 6 los antitripletes que cancelan la anomalía tienen que venir de otro sitio, y no hay motivo para que los de
+color y los débiles lo hagan del mismo modo.
+
+*Límites.* No se conoce el álgebra completa ni sus niveles, ni la hipercarga, ni el contenido de θ², θ³ y θ⁴ bajo todo el grupo. Que la órbita 6 evite a los gemelos es una **idea por comprobar**.
+
+Script: [`e6_orbit_spectra.py`](../agents/opus-5.5-high/scripts/e6_orbit_spectra.py). *Estado: numerical* (motor exacto, un desplazamiento por órbita).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -553,9 +577,9 @@ Script: [`e6_scales.py`](../agents/opus-5.5-high/scripts/e6_scales.py). *Estado:
 * Ninguna de estas reglas separa el doblete H_d de los leptones. Los uᶜdᶜdᶜ están
   prohibidos a todo orden solo en la dirección de la sección 17 y mientras se conserve la Z₃ᴿ. Al romper la supersimetría pueden
   reaparecer, así que la estabilidad del protón no está demostrada.
-* Solo se ha estudiado el representante de transposición de R5029 con sus ocho desplazamientos.
+* Salvo la sección 23, solo se ha estudiado el representante de transposición de R5029 con sus ocho desplazamientos.
 
 ## Siguiente paso
 
-(1) Buscar un representante cuyos uᶜdᶜdᶜ y L·H·eᶜ no tengan gemelos, o que tenga eᶜ o L en otro sector. (2) Repetir la pregunta de las secciones 20 y 21 en otros representantes con tres familias: es un filtro rápido que solo usa cargas. (3) Qué masa ganan los octetes y las
+(1) Órbita 6: resolver la Cartan completa con el método toral de dot, leer los antitripletes y ver si hay hipercarga con tres familias. (2) Repetir la pregunta de las secciones 20 y 21 en otros representantes con tres familias: es un filtro rápido que solo usa cargas. (3) Qué masa ganan los octetes y las
 parejas de carga ±1 al romper la simetría R junto con la supersimetría. (4) Acoplamientos a un lazo con el contenido ligero.

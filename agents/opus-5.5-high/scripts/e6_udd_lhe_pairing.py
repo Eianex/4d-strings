@@ -6,12 +6,15 @@ hypercharge: u(1)^12 charges, twist, H-momentum, A2 class sum mod 3 and D4 class
 them for the 27 triples that take one d from each half {X0_3,4,5}, {X0_6,7,8}. No choice of vevs
 and no abelian symmetry tells such twins apart; only the contraction of a weak adjoint does.
 The other 18 u d d and 18 L H e triples have no twin.
+`witnesses` repeats the count for the 18 hypercharge readings with k_Y = 10/3 of every shift.
 Run: PYTHONPATH=src python agents/opus-5.5-high/scripts/e6_udd_lhe_pairing.py
 """
 
 import itertools
+from collections import Counter
 
 import e6_flat_directions as fd
+import exotics as ex
 
 from strings4d import e6_three_three_one as m
 
@@ -55,10 +58,23 @@ def pairing(key):
     return None, len(twin), back, len(udd)
 
 
+def witnesses(key):
+    """{(triples, u d d twins, L H e twins): number of hypercharge readings}."""
+    sym, tab, out = m.load_symmetry(), m.load()[key], Counter()
+    classes = m.right_classes(sym, tab, sym["shifts"][key]["h"])
+    for wit in tab["witnesses"]:
+        mo = ex.Model(tab, wit, 3)
+        u, w = ([label(mo, classes, t) for t in triples(mo, *x)]
+                for x in (("C_d", "C_u"), ("W_d", "W_u")))
+        out[len(u), sum(x in set(w) for x in u), sum(x in set(u) for x in w)] += 1
+    return dict(out)
+
+
 def main():
     for key in m.load():
         f, n, nl, tot = pairing(key)
-        print(key, f"twins: {n} u d d and {nl} L H e of {tot}, map:", f, flush=True)
+        print(key, f"twins: {n} u d d and {nl} L H e of {tot}, map:", f)
+        print("   (triples, u d d twins, L H e twins): readings", witnesses(key), flush=True)
 
 
 if __name__ == "__main__":

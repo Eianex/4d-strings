@@ -697,3 +697,24 @@ def test_r6058_leading_vacuum_energy_near_the_supersymmetric_boundary():
         return 2 * a.np.exp(-a.math.pi * m**2 / (2 * t * y2)).sum() / (2 * t * y2) ** .5 / t**3
     total = sum(quad(tower, lo, hi)[0] for lo, hi in ((1, 100), (100, 1e3), (1e3, 1e5)))
     assert abs(48 * total / a.lead(48, y2) - 1) < 1e-3
+
+
+def test_r6061_r6062_tree_stability():
+    """Stored ranks of 25 models; no trilinear among the scalar sectors left in the region."""
+    import json
+    _program()
+    import e6_no_susy_yukawa as y
+    data = json.loads(y.DATA.with_name("e6_tree_stability.json").read_text())
+    assert len(data["local"]) == 25 and data["safe point"]["tachyons"] == 0
+    assert all(x["rank"] == 16 and x["t -> -t"] and not x["below"]
+               for x in data["local"].values())
+    region = json.loads(y.DATA.with_name("e6_region_610.json").read_text())["points"]
+    for p in region.values():
+        assert not any(a in (0, 2) and al and r == 0 for a, al, r, *_ in p["states6"])
+    m = y.load()[1]
+    drop = {(0, 1), (2, 1), (4, 1)}
+    m.S = [f for f in m.S if f["k"] not in drop]
+    m.at = y.defaultdict(list)
+    for i, f in enumerate(m.S):
+        m.at[y.key(f["L"], f["a"], f["al"])].append(i)
+    assert sum(f["n"] for f in m.S) == 656 and not m.trilinears()

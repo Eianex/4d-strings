@@ -4,6 +4,31 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (vigésima quinta entrada) · Frente B: una carga que protege al protón, y por qué estorba a las masas
+
+**La idea.** Un modelo con tres familias tiene que dar masa a los quarks, quitar de en medio las partículas que sobran y no destruir el protón. Hemos mirado qué permiten las reglas de la cuerda en los modelos 610 y 2532, lejos del punto inestable. Son reglas de permitido o prohibido: no dicen cuánto pesa nada.
+
+**Qué salió en el 2532.**
+- **El quark top no recibe masa directamente (R6077).** Hace falta que se encienda además otro campo neutro. Con uno, las tres familias pueden tener masa: quarks up, quarks down y electrones. *Reglas comprobadas con código; intensidades sin calcular.*
+- **El protón tiene un guardián (R6079).** Es una carga nueva, W, que se conserva como la eléctrica. Junto con otra, prohíbe las reacciones directas que lo destruirían. *Comprobado con código.*
+- **También aparece la carga B − L**, bariones menos leptones, con tres neutrinos derechos. *Comprobado con código.* El problema es que no hemos encontrado cómo romperla, y dejaría un segundo fotón.
+- **El guardián estorba.** Tres parejas de quarks down y tres de leptones solo ganan masa si W se rompe, y entonces el protón queda sin protección. *Es una cuenta de cargas.*
+
+| vevs del 2532 | masa de las parejas sobrantes | protón |
+|---|---|---|
+| 15 campos, conservan W | faltan 3 + 3 parejas | protegido |
+| los 40 campos posibles | todas permitidas | en peligro |
+
+- **Un término cuántico empuja en la buena dirección (R6078).** Una de las simetrías del modelo está rota por efectos cuánticos y genera una fuerza sobre los escalares. Empuja más a los tres que pueden compensarla. *Esa parte está calculada con código. Falta otra parte del mismo tamaño, así que el signo final sigue abierto.*
+
+**Qué salió en el 610 (R6075, R6076).** Fuera del punto antiguo pierde la masa directa del top, que era una de sus virtudes. Las reglas permiten desintegrar el protón sin encender nada, y no hay forma limpia de dar masa a tres de sus parejas sobrantes. *Comprobado con código.*
+
+**Lo que corregimos.** Las reglas de R6055 valen solo para el punto antiguo del 610. Y en el punto del 2532 que usamos hay 22 términos cúbicos permitidos entre escalares; un informe de esta tarde decía cero.
+
+**Qué viene.** Calcular la parte que falta de la masa de cuatro escalares del 2532. Dirá si el guardián sobrevive.
+
+**Registro:** R6075 a R6079; nota añadida en R6055. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 61 y 62. Informes: [los dos modelos](agents/opus-5.5-high/reports/yukawa-region.md), [vacío y protón del 2532](agents/opus-5.5-high/reports/fi-2532.md).
+
 ## 22 de diciembre de 2026 (vigésima cuarta entrada) · Frente B: un modelo de tres familias sin deformaciones que lo hagan caer, y dos falsas alarmas
 
 **La idea.** Hasta ahora los modelos caían porque la forma del espacio interno se podía deformar, y alguna deformación creaba un taquión. Hemos buscado modelos donde esa forma no se puede deformar.

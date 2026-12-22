@@ -17349,7 +17349,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-22"
 depends_on = ["R6050", "R6051"]
-assumptions = ["necessary conditions only: no amplitude is computed, an allowed term may vanish", "the backgrounds are not shown to solve the equations of motion", "states of the rational point, which is not stable (R6054); to be redone in the region of R6057"]
+assumptions = ["necessary conditions only: no amplitude is computed, an allowed term may vanish", "the backgrounds are not shown to solve the equations of motion", "states of the OLD rational point, which is not stable (R6054). These rules do not hold in the tachyon-free region of R6057: there the cubic top coupling and every one-vev mass are forbidden (R6075)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6055_yukawa_selection_rules_of_model_610", "agents/opus-5.5-high/scripts/e6_no_susy_yukawa.py", "agents/opus-5.5-high/data/e6_no_susy_yukawa.json", "agents/opus-5.5-high/reports/yukawa-610.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -17579,3 +17579,63 @@ date = "2026-12-22"
 depends_on = ["R6052", "R6064", "R6068", "R6069", "R6070"]
 assumptions = ["tree level, rational point", "stability is not shown: twisted cubics, quartics, one-loop masses and the D term of the anomalous U(1) are not computed", "the breaking of the weak SU(3) to SU(2) is not studied", "39 of the 160 classes of orbit 0 without charged moduli were computed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6074_model_e", "agents/opus-5.5-high/scripts/e6_frozen_design.py", "agents/opus-5.5-high/scripts/e6_frozen_cubic.py", "agents/opus-5.5-high/scripts/verify_frozen_hamiltonian.py", "agents/opus-5.5-high/data/e6_frozen_design.json", "agents/opus-5.5-high/reports/frozen-model-a.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6075"
+title = "Selection rules of model 610 at the two stored points of its tachyon-free region (288 and 280 fermions): all charged matter and the 23 Higgs-type doublets are in sectors with an odd power of theta, whose parity is conserved, so every cubic Yukawa and every one-vev mass of the extra pairs is forbidden. With one neutral vev the allowed ranks over all the states are 2, 4, 4 (up, down, lepton); on the three light families of the stored background of 14 vevs they are 2, 3, 3. With two vevs all the extra pairs Q, u, d, L, e are allowed. The pair (3,2)_-5, the weak triplet and the octet have no allowed mass with up to two vevs. Four-fermion contacts that break baryon number are allowed without vevs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6055", "R6057"]
+assumptions = ["necessary conditions only: an allowed term may have zero amplitude, none is computed; ranks are upper bounds", "tree level, massless states of the two stored points", "the report also excludes masses of (3,2)_-5 with three vevs and at every point of the 16 torus moduli; that is not in the fast test"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6075_r6076_model_610_in_the_region", "agents/opus-5.5-high/scripts/e6_region_masses.py", "agents/opus-5.5-high/data/e6_region_masses.json", "agents/opus-5.5-high/reports/yukawa-region.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6076"
+title = "Model 610 in the tachyon-free region: the massless states of the odd sectors form 140 + 120 chiral multiplets of two different supercharges, none left over, with the three families on the first side. No set of neutral vevs, D-flat on each side, without F sources up to degree 5 and without an allowed quartic term that mixes the two sides, gives an allowed mass to the extra Q, u or e pair. One set of 8 vevs allows masses for all the pairs Q, u, d, L, e and has 60 such quartic terms"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6057", "R6075"]
+assumptions = ["necessary conditions only: an allowed term may have zero amplitude, none is computed; ranks are upper bounds", "integer program over the neutral fields of the two sides, weights within a factor 100", "each side treated as an N = 1 theory at tree level by inheritance (heuristic)", "existence of a vacuum is not shown", "the integer program is in the script (--vacua), not in the fast test"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6075_r6076_model_610_in_the_region", "agents/opus-5.5-high/scripts/e6_region_masses.py", "agents/opus-5.5-high/data/e6_region_masses.json", "agents/opus-5.5-high/reports/yukawa-region.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6077"
+title = "Model 2532 at the rational point with 226 fermions: the three scalar charges absent at the old rational point have two states each, one for each H-momentum, with a right-moving momentum fixed by the glue of the Narain lattice (the rule reproduces the 84 known weights of the sector theta^2 h). For the three chiral families Q u^c H, Q d^c H* and L e^c H* are forbidden without vevs and allowed with rank 3 with one vev of the sector theta^3 h; the cubic Q u^c H that exists uses a u^c of the extra pairs. 22 cubic couplings among massless scalars are allowed there, all with one of the new charges; none at a generic point"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6063", "R6065"]
+assumptions = ["necessary conditions only: an allowed term may have zero amplitude, none is computed; ranks are upper bounds", "the general combination of the Higgs-type doublets gives rank 3; a single doublet gives 2 with one vev and 3 at higher order", "tree level"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6077_r6079_model_2532_yukawas_and_proton", "agents/opus-5.5-high/scripts/e6_fi_2532.py", "agents/opus-5.5-high/data/e6_fi_2532.json", "agents/opus-5.5-high/reports/fi-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6078"
+title = "Model 2532: torus one-point functions D_i of the auxiliary fields J_A psi_i psibar_i of the three internal planes, computed with the full tower at four points of the torus moduli. Their sum is -Tr q within numerical precision, as in a supersymmetric model, but D_1 and D_2 depend on the moduli and have components on hypercharge and B-L with opposite signs. The Green-Schwarz coupling B F is fixed by Tr q (T^2 = 864, every family field has T = 6). The scalar masses given by the corresponding poles are most negative, -18.0, -15.4 and -15.4 in units of g^2 M_s^2/(48 pi^2), for the three neutral scalars with T = -24, the ones that can cancel the anomalous D-term"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6066", "R6077"]
+assumptions = ["one string loop", "the part of the scalar two-point function without that pole and the poles of the right-moving torus currents are NOT computed; the torus moduli have masses squared between -45 and +3 in the same units, so the total signs are not decided", "reading the poles as masses and using the usual D-term potential with one chirality per sector is heuristic"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6078_one_loop_d_terms_of_2532", "agents/opus-5.5-high/scripts/e6_fi_2532.py", "agents/opus-5.5-high/data/e6_fi_2532.json", "agents/opus-5.5-high/reports/fi-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6079"
+title = "Model 2532 has a gauged anomaly-free U(1) that is B-L on the three families, with three net right-handed neutrinos, unbroken by every neutral field that can be in a D-flat background; and a second gauged anomaly-free U(1)_W with W(Q, u^c, d^c, L, e^c, nu^c) = 2, -1, -1, 0, -1, -1. W and the anomalous charge T forbid at every order the contacts QQQL, u^c u^c d^c e^c, QQ u^c* e^c* and QL u^c* d^c* of the families. Fifteen fields of theta^3 h cancel the anomalous D-term, keep SU(3) x SU(2) x U(1)_Y, B-L and W and allow family Yukawas of rank 3, but leave at least three d and three L pairs massless: these pairs have T = 24 and |W| = 2. The 40 fields that can be on allow all the masses of the Q, u, d, L, e pairs and break W to a parity, and then the four contacts are allowed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6077"]
+assumptions = ["necessary conditions only: an allowed term may have zero amplitude, none is computed; ranks are upper bounds", "D-flatness with the usual sign of the Fayet-Iliopoulos term and one chirality per sector; the model is not supersymmetric (heuristic)", "neither background is shown to be a vacuum", "the pole part of R6078 switches on a field with W = 6, which allows QQ u^c* e^c*"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6077_r6079_model_2532_yukawas_and_proton", "agents/opus-5.5-high/scripts/e6_fi_2532.py", "agents/opus-5.5-high/data/e6_fi_2532.json", "agents/opus-5.5-high/reports/fi-2532.md", "notes/e6-transposition-331.md"]

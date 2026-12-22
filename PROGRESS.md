@@ -4,6 +4,24 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (undécima entrada) · Frente B: el tau puede pesar sin poner en peligro al protón
+
+**La idea.** En el modelo de siempre (órbita 0) cada término que da masa a un leptón cargado tiene un gemelo que rompe el número bariónico. Se ha buscado una masa que no venga de esos términos.
+
+**Qué salió.**
+- **Hay otra fuente de masa (R6036).** El leptón y su neutrino forman trío bajo una fuerza débil ampliada, que el vacío rompe. Los compañeros supersimétricos de esa fuerza, los gauginos pesados, pueden unir el leptón con el Higgs que ya da masa al top. Ninguna simetría del modelo puede prohibirlo. *Neutralidad exacta; tamaño estimado con un modelo sencillo.*
+- **El tamaño encaja con el tau.** Si la supersimetría se rompe a una décima parte de la escala de esa fuerza, el acoplamiento sale 0,014. El del tau es alrededor de 0,01. *Estimación.*
+- **Solo pesa un leptón a primer orden.** Coincide con que el tau sea mucho más pesado que el muón y el electrón. En el vacío que ya teníamos, las simetrías permiten también la masa de los otros dos, pero su tamaño no está calculado.
+- **La protección del protón es de un tipo concreto (R6035).** Es siempre una simetría que se rompe cuando los gauginos ganan masa. Los términos peligrosos vuelven, reducidos por el cociente entre la escala de supersimetría y la de la cuerda. *Comprobado con un programa entero; no es una prueba formal.*
+
+**Qué significa.** La masa del tau y la estabilidad del protón piden ahora lo mismo: supersimetría rota a unos 10¹⁵ o 10¹⁶ GeV. Antes tiraban en sentidos opuestos. A esa escala también se irían las partículas sobrantes.
+
+**Qué cuesta.** Sin supersimetría ligera las tres fuerzas no se unen por sí solas. Harían falta correcciones grandes cerca de la escala de la cuerda. Tampoco se ha demostrado que la supersimetría se rompa del modo necesario.
+
+**Qué viene.** El muón y el electrón, y cuánto falta para que las fuerzas se unan.
+
+**Registro:** R6035 y R6036. Script: `e6_gaugino_lepton.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 35 y 36.
+
 ## 22 de diciembre de 2026 (décima entrada) · Frente B: quedan dos modelos, y cada uno falla justo en lo que el otro resuelve
 
 **La idea.** La entrada anterior dejó una duda sobre el quark top en el modelo nuevo (órbita 5). Se ha hecho la misma cuenta, válida para cualquier vacío, en los dos modelos.

@@ -1,6 +1,30 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, décima entrada): dos modelos, y cada uno falla donde el otro acierta
+## Lo último (22 de diciembre, undécima entrada): otra manera de dar masa al tau
+
+**El atasco.** En el modelo antiguo, el término que da masa al electrón y el que deshace el protón llevan las mismas etiquetas. Si permites uno, permites el otro. Quedaba buscar una masa que no pasara por ahí.
+
+**La pista.** La fuerza débil agrupa las partículas de dos en dos, como el neutrino y el electrón. En nuestro modelo hay, cerca de la escala de la cuerda, una fuerza mayor que las agrupa de tres en tres. Dos de esos tríos son:
+
+- leptón cargado, neutrino y un neutrino pesado, que llamamos ν;
+- las dos partes del Higgs que da masa al top, y el positrón.
+
+La supersimetría asigna a cada fuerza unas partículas compañeras, los gauginos. Un gaugino puede cambiar una partícula por otra de su mismo trío. Con dos cambios seguidos:
+
+1. el leptón se convierte en ν, que forma parte del fondo;
+2. el positrón se convierte en el Higgs, que también forma parte del fondo.
+
+El resultado une leptón y positrón, y eso es una masa. Como cada partícula solo se cambia por otra de su propio trío, las etiquetas siempre cuadran. Ninguna regla del modelo puede prohibirlo.
+
+**¿Cuánto vale?** Llamemos r al cociente entre la energía a la que se rompe la supersimetría y la energía de la fuerza grande. Hacen falta dos ingredientes que nacen con esa ruptura, así que el resultado es del orden de r × r. Con r = 0,1 sale 0,1 × 0,1 = 0,01, y el cálculo con los factores da 0,014. La masa del tau es ese número por 174 GeV, el valor del Higgs: 0,014 × 174 ≈ 2,4 GeV. La real es 1,78 GeV. *Es una estimación, no una predicción: r lo hemos elegido nosotros.*
+
+A primer orden solo gana masa uno de los tres leptones. La naturaleza se parece a eso: el tau pesa 17 veces más que el muón y 3500 veces más que el electrón.
+
+**¿Y el protón?** Los términos peligrosos vuelven, pero muy débiles, y las partículas que los transmiten pesarían unos 10¹⁵ GeV, cien mil millones de veces más de lo que alcanza el acelerador LHC (unos 10⁴ GeV). El protón viviría bastante. *Argumento físico.*
+
+**Lo que no cuadra todavía.** Con la supersimetría tan arriba, las intensidades de las tres fuerzas no se juntan solas al subir la energía. Y falta explicar el muón, el electrón y por qué se rompe la supersimetría justo ahí.
+
+## 22 de diciembre (décima entrada): dos modelos, y cada uno falla donde el otro acierta
 
 **De siete a dos.** Teníamos siete modelos hermanos. Cuatro no dan las cargas eléctricas correctas. De los otros tres, dos son el mismo escrito de dos maneras, como una figura y su girada. Quedan dos modelos distintos con tres familias. *Comprobado con aritmética exacta.*
 

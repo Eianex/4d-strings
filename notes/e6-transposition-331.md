@@ -1419,8 +1419,8 @@ En las otras 72 clases hay taquiones con las dos torsiones.
 | ¿tres familias, cargas, sin taquiones, sin supersimetría? | sí, dos métodos |
 | ¿módulos del toro? | ninguno: no hay ningún escalar neutro |
 | ¿acoplos cúbicos de h con los escalares sin torcer? | cero |
-| ¿acoplos cúbicos entre escalares torcidos? | 156 tríos permitidos por las reglas, sin calcular |
-| ¿es estable? | no se sabe |
+| ¿acoplos cúbicos entre escalares torcidos? | 156 tríos permitidos por las reglas; ninguno es cero (sección 66) |
+| ¿es estable? | no a nivel árbol: es una silla (sección 66) |
 | ¿efecto del U(1) anómalo? | sin mirar; puede mover el punto |
 | ¿se puede romper el SU(3) débil hasta SU(2)? | 12 estados escalares tienen la carga adecuada; coste sin calcular |
 | ¿vacío estático? | no a un lazo: V ≠ 0 y el dilatón se mueve |
@@ -1580,6 +1580,44 @@ En las siete órbitas no queda nada más: **medio paso del toro equivale siempre
 *Estado: symbolic (rango de una matriz entera módulo 2).* Script: [`e6_order_two_shifts.py`](../agents/opus-5.5-high/scripts/e6_order_two_shifts.py).
 
 
+## 66. R6086 y R6087: el modelo E es una silla, y sus parientes también
+
+**La idea.** El giro u = θh actúa solo sobre los movedores derechos. Los momentos puramente derechos forman la red D₄ ⊕ A₂, y u es allí un elemento de Coxeter. Un giro así equivale a una traslación. Un campo torcido se convierte en una exponencial, y la amplitud de tres exponenciales es distinta de cero si sus momentos suman cero.
+
+|⟨T′| V_p |T⟩| = n^(−p²/2) ∏ₖ |1 − ζᵏ|^((uᵏp)·p/2), ζ = e^(2πi/n), n el orden del giro.
+
+La parte izquierda aporta 2^(−p²), con un √2 al sumar p y −p.
+
+**Resultado (R6086).** V₃ = (4/α′) Σ λ φ₁φ₂φ₃ + c.c.
+
+| sectores | tríos | λ² |
+|---|---:|---:|
+| h, θ³, θ³h | 24 + 24 | 1/6 y 1/12 |
+| h, θ, θ⁵h | 18 | 1/6 |
+| h, θh, θ⁵ | 18 | 1/6 |
+| θ, θ²h, θ³h | 36 | 1/12 |
+| θ³h, θ⁴h, θ⁵ | 36 | 1/12 |
+
+Los 156 son distintos de cero. Los escalares no tienen masa a nivel árbol, y un término cúbico cambia de signo con los campos: V baja en alguna dirección, sea cual sea el cuártico. **E es una silla.**
+
+**El control.** El modelo B es el 945 escrito de otra forma. El método reproduce los acoplos exactos del 945 con sus módulos del toro: 60 cargas, 4/3 en 4 y 1/3 en 56. La clase (h, θ, θ⁵h) usa la misma fórmula, pero este control no la cubre.
+
+**Hacia dónde baja.** Los tres campos de cada término son neutros bajo SU(3)_c × SU(2)_w × U(1)_Y. Solo se rompe grupo oculto. El final no está calculado. Con masas a un lazo m² = c g² M_s²/(16π²) el origen podría ser un mínimo local, pero para que viva la edad del universo haría falta c ≳ 35. *Estado: heuristic.*
+
+**El censo (R6087).** Son las 160 clases de la órbita 0 con σ y sin módulos cargados, con las dos torsiones. En 90 hay taquiones siempre. Las otras 70:
+
+| clases | fermiones, escalares | supersimetría | tres familias con 5/3 | cúbicos |
+|---:|---|---|---|---|
+| 3 | 324, 368 | no | no | no nulos |
+| 27 | 188, 624 | no | no | no nulos |
+| 27 | 284, 560 | no | no | no nulos |
+| 4 (D) | 264, 464 | sí | sí | ninguno |
+| 9 (E) | 284, 432 | no | sí | 156, no nulos |
+
+En las tres primeras filas los acoplos se han calculado en **un representante**. Extenderlos a la fila supone que las clases con los mismos números son el mismo modelo (*conjecture*). En las nueve de tipo E se han calculado en todas.
+
+*Estado: symbolic para los acoplos, dada la lista de estados (numerical); censo, numerical.* Scripts: [`e6_model_e_cubic.py`](../agents/opus-5.5-high/scripts/e6_model_e_cubic.py), [`e6_orbit0_rigid.py`](../agents/opus-5.5-high/scripts/e6_orbit0_rigid.py). Informe: [`model-e.md`](../agents/opus-5.5-high/reports/model-e.md).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -1592,4 +1630,4 @@ En las siete órbitas no queda nada más: **medio paso del toro equivale siempre
 
 ## Siguiente paso
 
-(0) El modelo E de la sección 60: los 156 tríos de escalares torcidos que permiten las reglas. Después, el término D del U(1) anómalo y las 121 clases con r = 0 que faltan. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(0) Los 22 cúbicos del modelo 2532 en el punto con 226 fermiones (sección 62), con las exponenciales de la sección 66; después, si queda algún cúbico no nulo en un punto genérico de su región sin taquiones. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

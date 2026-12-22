@@ -1,6 +1,54 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, vigésima sexta entrada): un vacío con energía casi cero, pero en lo alto de un paso de montaña
+## Lo último (22 de diciembre, vigésima séptima entrada): el modelo E no aguanta, pero hemos aprendido a medir por qué
+
+**En una frase.** Hemos calculado los 156 términos que faltaban en el modelo E, y todos empujan: E está en un paso de montaña, no en un valle.
+
+**Qué buscábamos.** El modelo E tiene tres familias, cargas normales y la forma interna bloqueada. Para ser nuestro universo, además, tiene que quedarse quieto. Un campo de espín 0, como el de Higgs, vale un número en cada punto del espacio. La energía depende de esos valores como la altura de un terreno depende de dónde estás. Quieto significa en el fondo de un valle.
+
+**Por qué basta con un término.** En E, cerca del origen, la energía empieza así:
+
+V = 2 · C · x · y · z.
+
+- x, y, z son los valores de tres campos.
+- C es la intensidad del término, un número que hay que calcular.
+- El 2 aparece porque los campos son complejos y se suman dos mitades iguales.
+
+Prueba con C = 1. Con x = y = z = 0,1 sale V = 2 · 0,001 = +0,002. Con los tres valores en −0,1 sale V = −0,002. Hay una dirección en la que baja. El término siguiente tiene cuatro factores: 0,1⁴ = 0,0001. Cerca del origen es mucho más pequeño y no puede impedirlo.
+
+Solo hay una salida: que C sea cero en todos. **No lo es en ninguno de los 156.**
+
+| cuántos términos | C² (en nuestras unidades) |
+|---:|---:|
+| 60 | 1/6 |
+| 96 | 1/12 |
+
+*Es un cálculo exacto, a partir de una lista de partículas comprobada con código.*
+
+**Cómo se calcula C.** Es la probabilidad cuántica de que tres cuerdas se junten. Lo difícil es que estas cuerdas solo se cierran después de girar el espacio interno. La clave es un truco: en el espacio interno de E, ese giro puede verse como un simple desplazamiento, si se cambian los ejes. Y las cuerdas desplazadas se describen con ondas normales. Tres ondas se acoplan cuando sus momentos suman cero, como en un choque.
+
+**¿Y si el truco fallara?** Lo probamos donde ya sabíamos la respuesta. Hay un modelo que tenemos descrito de dos maneras. En una, las intensidades se calculan con una multiplicación sencilla; en la otra hace falta el truco. Comparamos 60 y salen iguales. *Comprobado con código.*
+
+**La parte buena.** Los campos que caen no tienen color, ni carga débil, ni hipercarga. Al empezar la caída, los quarks, los electrones y las fuerzas conocidas siguen ahí. Lo que cambia es el sector oculto. No sabemos dónde termina.
+
+**¿Hay un hermano mejor?** Miramos las 160 variantes del mismo tipo.
+
+- 90 tienen taquiones, partículas que avisan de una caída inmediata;
+- 4 son supersimétricas;
+- 66 son pasos de montaña: 90 + 4 + 66 = 160.
+
+*Las 160 listas de partículas están calculadas. Las intensidades, en las 9 iguales a E y en un ejemplo de cada uno de los otros tipos.*
+
+| el modelo E | estado |
+|---|---|
+| tres familias, cargas y fuerzas | ✅ comprobado con código |
+| forma interna bloqueada | ✅ comprobado con código |
+| quieto sin contar efectos cuánticos | ❌ no |
+| quieto gracias a los efectos cuánticos | sin calcular; una estimación dice que duraría poco |
+
+**Qué viene.** Usar el mismo truco en el modelo 2532, el que más se parece al mundo real. Allí hay 22 términos permitidos en un punto especial, y puede que ninguno un poco más lejos.
+
+## 22 de diciembre (vigésima sexta entrada): un vacío con energía casi cero, pero en lo alto de un paso de montaña
 
 **En una frase.** Hemos encontrado un sitio donde nuestro modelo 610 tiene tres familias y una energía del vacío pequeñísima, y también la razón de que no pueda quedarse ahí.
 

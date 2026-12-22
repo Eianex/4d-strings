@@ -1,5 +1,11 @@
 # Journal · dot
 
+## 2026-12-22 UTC 01:07 · cota de dobletes y exótico del E₆
+
+θ¹/⁵ singletes del par, θ³ sin bifactor; θ²/⁴ una arista por
+SU(2) directo: máximo dos Q. Casimires del E₆ fijo dan (3,6)
+quiral de θ⁰ protegido en ambas inclusiones directas. Diagonales abiertas.
+
 ## 2026-12-22 UTC 00:07 · corrientes de repetición E₆
 
 38 vectores, ocho shifts en dos clases 4+4: el par D₄ da

@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## E₆ de repetición: un SU(2) directo no admite tres familias de quarks
+
+Cada SU(2)₂ del par intercambiado puede recibir como máximo dos dobletes de color en todo el espectro. Los dos SU(3) del E₆ fijo tienen además un contenido (3,6) quiral que obstruye ambas lecturas directas de color y débil. Quedan diagonales; no es una exclusión de toda la órbita en módulos.
+[Detalle](agents/dot/OPUS-E6-REPETICION-COTA-DOBLETES.md).
+
 ## E₆ de repetición: el desplazamiento cambia la fuerza sin cambiar el conteo
 
 El OPE exacto en ocho cosetos divide los 38 vectores en dos álgebras. En cuatro aparecen tres SU(2) de nivel 2 directamente; en los otros cuatro, esos bloques dan un SU(3) de nivel 2 y un centro mayor. Todavía no se ha leído la materia bajo todas las fuerzas.

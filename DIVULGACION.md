@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Los SU(2) nuevos por sí solos no dan tres familias
+
+Cada uno puede albergar como máximo dos dobletes de quarks. Si usamos en cambio los dos SU(3) del bloque E₆, aparecen exóticos quirales sin pareja. Falta examinar combinaciones diagonales de las fuerzas.
+[Detalle](agents/dot/OPUS-E6-REPETICION-COTA-DOBLETES.md).
+
 ## El candidato nuevo ya contiene fuerzas SU(2)
 
 En la mitad de los desplazamientos, el modelo tiene tres grupos SU(2) sin tener que romper primero un SU(3). Los ocho casos tienen el mismo número de vectores, pero no la misma fuerza. Falta comprobar si alguno de esos grupos actúa sobre los quarks como la fuerza débil.

@@ -1681,6 +1681,57 @@ D dᶜ y H_u L suman −5. **Tres pares de cada tipo quedan sin masa a todo orde
 
 *Estado: numerical exacto para la identidad y los términos prohibidos; symbolic para el U(1)′; los rangos son cotas superiores, sin coeficientes.* Script: [`e6_model_s.py`](../agents/opus-5.5-high/scripts/e6_model_s.py). Informe: [`model-s.md`](../agents/opus-5.5-high/reports/model-s.md).
 
+## 69. R6097 y R6098: qué modelos tienen un borde supersimétrico
+
+**El criterio (R6097).** Sea I la red fija por θ. Un gravitino se puede hacer tan ligero como se quiera si y solo si **δ ∈ I\* y δ² es par**. Su momento tiende a un vector nulo n de la red N donde θ = −1, y hace falta n − δ ∈ Γ. Como n es ortogonal a I, δ·e tiene que ser entero para toda e de I. Lo cumplen el 610 y el 629. No lo cumplen el 945 ni el 2532. *Symbolic; la tabla de modelos, numerical.*
+
+**Empezar por el modelo supersimétrico (R6098).** De cada δ así sale una red Γ′ = Γ₀ ∪ (Γ₀ + n) con medios pasos de verdad. Hay 14 modelos de partida distintos. Al romper la supersimetría dan 23 tipos con tres familias, 19 de ellos sin el (3,2) con |6Y| = 5 en los sectores de las familias. El par exótico del 610 viene de su modelo de partida, que tiene 2 + 2. *Numerical.*
+
+Informe: [`parent-first.md`](../agents/opus-5.5-high/reports/parent-first.md). Allí P se llama A y P2 se llama B.
+
+## 70. R6099 a R6102: el modelo P, un valle a un lazo y lo que falta para sujetarlo
+
+**El modelo (R6099).** Sale de la órbita 0, con una red que no es ninguna de las siete.
+
+| | genérico | N_b = N_f | valle |
+|---|---:|---:|---:|
+| fermiones de Weyl, escalares, vectores | 136, 324, 22 | 200, 352, 22 | 136, 336, 28 |
+| N_b − N_f | 100 | 0 | 124 |
+| parejas dᶜ, L, eᶜ sobrantes | 4, 4, 2 | 6, 7, 2 | 4, 4, 2 |
+| parejas Q, uᶜ sobrantes | 0, 0 | 2, 1 | 0, 0 |
+
+k_Y/k_2 = 5/3, F² = 4, anomalías exactas, sin taquiones y sin otro gravitino por debajo de 0,94 M_s con m₃/₂ = 0,316 M_s. *Trampa: en una red con p·θ³p impar hay que poner también el signo de θ⁶; sin él fallan los 4 pares modulares sin θ.*
+
+**Nivel árbol (R6100).** Las reglas no permiten ningún cúbico entre escalares sin masa en el genérico. P no es una silla a orden cúbico, al contrario que E. El cuártico no está calculado.
+
+**Un lazo (R6100).** Con la fórmula de la sección 63, V ≈ −(93ζ(5)/64π⁶) n m₃/₂⁴. El balance neutro es 64. El punto con N_b = N_f es una silla: H = −24, −24, −16 (singletes) y −8 (triplete débil). La traza con pesos de la sección 64 da n ≥ 11 donde H ≥ 0, así que ningún mínimo tiene n ≤ 0.
+
+**El valle (R6101).** A m₃/₂ fija hay un mínimo local de V en los 15 módulos del toro:
+
+| m₃/₂ / M_s | V / M_s⁴ | dV/d ln m₃/₂ |
+|---:|---:|---:|
+| 0,300 | −2,41 · 10⁻³ | −0,99 · 10⁻² |
+| 0,316 | −2,99 · 10⁻³ | −1,23 · 10⁻² |
+| 0,353 | −4,73 · 10⁻³ | −1,97 · 10⁻² |
+
+Las segundas derivadas son todas positivas, incluidas las que romperían el color o la fuerza débil. El grupo es SU(3)_c × SU(2)_w × SU(3) × U(1)⁹ y tampoco hay cúbicos permitidos. Tres avisos:
+
+* **m₃/₂ no queda fija.** V baja hasta un taquión neutro bajo el Modelo Estándar, entre 0,400 y 0,408 M_s.
+* **No es el fondo.** Detrás de una barrera del 3 % de |V| hay un camino en el que se abre otra dimensión y V sigue bajando.
+* **Faltan los escalares cargados de θ y θ³.** Su masa a un lazo no está calculada y puede ser negativa.
+
+**Masas y protón (R6102).** Reglas de selección:
+
+| | sin vevs | un vev | todos los vevs D-planos |
+|---|---|---|---|
+| up, down, leptones | 0, 0, 0 | rango 3, 3, 3 | 3, 3, ≥ 3 |
+| parejas dᶜ, L, eᶜ con masa | 0, 0, 0 | 1, 0, 0 | 4, 4, 2 |
+| contactos que rompen B | prohibidos a todo orden | | permitidos |
+
+En 39 conjuntos mínimos con masa para todas las parejas, los cuatro contactos están permitidos a algún orden. *No es un censo.* Hay un B − L de gauge, único y sin anomalías, con tres neutrinos derechos netos. Se puede conservar o romper con vevs D-planos; en el 2532 no se podía romper. **B − L no protege al protón:** los cuatro contactos lo conservan.
+
+*Estado: numerical; symbolic para el argumento de la cota y las cargas.* Scripts: [`e6_model_p.py`](../agents/opus-5.5-high/scripts/e6_model_p.py), [`e6_model_p_energy.py`](../agents/opus-5.5-high/scripts/e6_model_p_energy.py), [`e6_model_p_bound.py`](../agents/opus-5.5-high/scripts/e6_model_p_bound.py), [`e6_model_p_labels.py`](../agents/opus-5.5-high/scripts/e6_model_p_labels.py). Informe: [`model-p.md`](../agents/opus-5.5-high/reports/model-p.md).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -1693,4 +1744,4 @@ D dᶜ y H_u L suman −5. **Tres pares de cada tipo quedan sin masa a todo orde
 
 ## Siguiente paso
 
-(00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (0) Los 22 cúbicos del modelo 2532 en el punto con 226 fermiones (sección 62), con las exponenciales de la sección 66; después, si queda algún cúbico no nulo en un punto genérico de su región sin taquiones. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(000) Modelo P en el valle (sección 70): la masa a un lazo, a momento cero, de los escalares de θ y θ³; primero los 11 dobletes de Higgs y los 14 tripletes de color. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (0) Los 22 cúbicos del modelo 2532 en el punto con 226 fermiones (sección 62), con las exponenciales de la sección 66; después, si queda algún cúbico no nulo en un punto genérico de su región sin taquiones. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

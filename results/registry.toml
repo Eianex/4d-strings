@@ -17846,3 +17846,75 @@ date = "2026-12-22"
 depends_on = ["R6063", "R6085", "R6088", "R6093"]
 assumptions = ["net numbers from the sectors theta and theta^3; all sectors only in the 16 cases with |Q| = |u^c| = 3, plus a sample of 13", "that the two good cases are 2532 and 2454 is a conjecture (same numbers)", "tachyons at the point S not computed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6088_r6096_supersymmetric_models_s5_and_s", "agents/opus-5.5-high/scripts/e6_model_s.py", "agents/opus-5.5-high/data/e6_model_s.json", "agents/opus-5.5-high/reports/model-s.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6097"
+title = "Criterion for a supersymmetric boundary: a Z6-II transposition orbifold divided by (-1)^F e(p.delta) has points with an arbitrarily light gravitino if and only if delta is in I* and delta^2 is even (I = lattice fixed by theta). Models 610 and 629 satisfy it; 945 and 2532 do not. Inside the seven orbits no other model with three families satisfies it, except possibly in 5 classes of orbit 1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6057", "R6080"]
+assumptions = ["the existence of the null vector uses that N/2 contains two hyperbolic planes; it was found explicitly in every model built", "the table of models is numerical, 5 of the 57 classes of orbit 1 were not computed"]
+evidence = ["agents/opus-5.5-high/scripts/e6_parent_first.py", "agents/opus-5.5-high/data/e6_parent_first.json", "agents/opus-5.5-high/reports/parent-first.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6098"
+title = "The supersymmetric parents obtained from the seven transposition orbits fall into 14 kinds (lattice with theta-fixed determinant 768, order-3 part of h). With levels (2, 2), k_Y = 10/3 and order-2 shifts they give 23 kinds of non-supersymmetric models with three net families and a supersymmetric boundary, 19 of them without (3,2) with |6Y| = 5 in the sectors theta and theta^3. The exotic pair of 610 comes from its parent"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6080", "R6085", "R6097"]
+assumptions = ["the 14 kinds are separated by invariants and one representative of each was computed", "most of the 23 kinds were not computed in all sectors"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6097_r6102_model_p", "agents/opus-5.5-high/scripts/e6_parent_first.py", "agents/opus-5.5-high/data/e6_parent_first.json", "agents/opus-5.5-high/reports/parent-first.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6099"
+title = "Model P: quotient of a supersymmetric parent obtained from transposition orbit 0 by (-1)^F times an order-2 gauge shift times half a period. Three net Standard Model families, k_Y/k_2 = 5/3, standard electric charges at every mass level (F^2 = 4), supersymmetric boundary, SU(3)_c x SU(2)_w x U(1)^11, 136 Weyl fermions at a generic point whose charged extras are only 4 d^c, 4 L and 2 e^c pairs. No tachyon, no spin 3/2 state below the expected gravitino. It has a point with N_b = N_f and 200 Weyl fermions"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6051", "R6052", "R6057", "R6098"]
+assumptions = ["spectra compared state by state by the Hamiltonian enumeration and the modular engine (144 modular pairs) at two points, and by a third method with the right twist written as a shift at another point; the generic point by the first method", "anomalies and charges are exact, given the list of states"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6097_r6102_model_p", "agents/opus-5.5-high/scripts/e6_model_p.py", "agents/opus-5.5-high/scripts/e6_model_p_labels.py", "agents/opus-5.5-high/scripts/e6_parent_first.py", "agents/opus-5.5-high/data/e6_model_p.json", "agents/opus-5.5-high/reports/model-p.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6100"
+title = "Model P: the selection rules allow no cubic coupling of massless scalars at a generic point, hence in an open set. The point with N_b = N_f is a saddle of the one-loop energy (V = -8.43e-6 M_s^4 at m_3/2 = 0.316 M_s, negative squared masses for three singlets and the weak triplet). At leading order in e^(-pi M/m_3/2) no point with an unbroken Standard Model and non-negative squared masses of the torus moduli has n below 11, so no minimum has n <= 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6081", "R6083", "R6099"]
+assumptions = ["strip formula for V, not compared with the full integral in P", "weighted trace bound over 182 faces and 8225280 positions; one face closed by sampling its free direction", "the cubics at the N_b = N_f point are not decided, seven scalar charges there have no label"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6097_r6102_model_p", "agents/opus-5.5-high/scripts/e6_model_p.py", "agents/opus-5.5-high/scripts/e6_model_p_energy.py", "agents/opus-5.5-high/scripts/e6_model_p_bound.py", "agents/opus-5.5-high/data/e6_model_p.json", "agents/opus-5.5-high/reports/model-p.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6101"
+title = "Model P has a local minimum of the one-loop energy over its 15 torus moduli at fixed gravitino mass: V = -2.99e-3 M_s^4 at m_3/2 = 0.316 M_s, all 15 second derivatives positive, the Standard Model unbroken, a hidden SU(3), three families, 136 Weyl fermions, no tachyon and no cubic scalar coupling allowed. It is not the lowest point: V falls without visible limit towards decompactification limits, behind a barrier. The gravitino mass is not fixed: V falls as it grows, up to a tachyon neutral under the Standard Model between 0.400 and 0.408 M_s"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6081", "R6099", "R6100"]
+assumptions = ["strip formula, one loop; the dilaton is not fixed", "the one-loop masses of the charged scalars of the sectors theta and theta^3 are not computed, so it is a minimum in the torus moduli only", "four directions and two starting points were followed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6097_r6102_model_p", "agents/opus-5.5-high/scripts/e6_model_p.py", "agents/opus-5.5-high/scripts/e6_model_p_energy.py", "agents/opus-5.5-high/data/e6_model_p.json", "agents/opus-5.5-high/reports/model-p.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6102"
+title = "Selection rules of model P at a generic point: no Yukawa without vevs, rank 3 for up, down and charged leptons with one neutral vev; all 48 neutral chiral fields fit in a D-flat direction, which allows masses for all the 4 d^c, 4 L and 2 e^c pairs. A unique gauged anomaly-free B-L with three net right-handed neutrinos, which D-flat vevs can keep or break. Without vevs every four-fermion contact that violates baryon number is forbidden to all orders; the 39 minimal sets of vevs found that give mass to all the pairs allow the four contacts at some order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6076", "R6099"]
+assumptions = ["exact for forbidden terms; allowed terms and ranks are upper bounds, no amplitude is computed", "the 39 sets come from a random search, not a census"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6097_r6102_model_p", "agents/opus-5.5-high/scripts/e6_model_p.py", "agents/opus-5.5-high/scripts/e6_model_p_labels.py", "agents/opus-5.5-high/data/e6_model_p.json", "agents/opus-5.5-high/reports/model-p.md", "notes/e6-transposition-331.md"]

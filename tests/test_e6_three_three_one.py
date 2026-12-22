@@ -972,3 +972,36 @@ def test_r6088_r6096_supersymmetric_models_s5_and_s():
     good = [x for x in s["quotients"]["Q and u net 3: all sectors, border, 2 delta"]
             if len(set(x[0])) == 1]
     assert good and not any(x[1] for x in good)
+
+
+def test_r6097_r6102_model_p():
+    """Stored states of P: anomalies, no cubic scalar coupling at the generic point nor at the
+    valley, gauged B - L, proton contacts without vevs, masses of all the extra pairs with vevs;
+    and the stored kinds of models with a supersymmetric boundary."""
+    import numpy as np
+    _program()
+    import e6_model_p as p
+    m = p.model()
+    assert not m.trilinears() and not p.model("valley").trilinears()
+    n, q, y = (np.array([z[k] for z in m.F]) for k in ("n", "q", "Y"))
+    b = q @ p.BL
+    assert n.sum() == 136
+    for x in (n @ y, n @ y**3, n @ b, n @ b**3, n @ (b * b * y), n @ (b * y * y)):
+        assert abs(x) < 1e-6
+    tr, gram = n @ q, np.linalg.inv(m.gi)                              # Green-Schwarz, 14 charges
+    mixed = np.einsum("i,jk->ijk", tr, gram)
+    assert np.abs(12 * np.einsum("n,ni,nj,nk->ijk", n, q, q, q) - mixed
+                  - mixed.transpose(1, 0, 2) - mixed.transpose(1, 2, 0)).max() < 1e-6
+    assert {k: len(m.f[k]) for k in ("Q", "u", "d", "db", "L", "Lb", "e", "eb")} == {
+        "Q": 3, "u": 3, "d": 7, "db": 4, "L": 7, "Lb": 4, "e": 5, "eb": 2}
+    assert not any(p.em.proton_some_order(m, []).values())
+    assert set(p.yukawas(m).values()) == {0}
+    fields = p.em.Vacuum(m, p.NEED, bulk=True).fields
+    assert len(p.em.flat_fields(m, fields, 0)) == 48
+    assert p.masses(m, p.closed(m, fields)) == p.NEED
+    raw = json.loads((p.DATA / "e6_parent_first.json").read_text())
+    zero, generic = (raw["models"]["A"]["points"][k] for k in ("zero", "generic"))
+    assert (zero["weyl"], zero["net"], zero["candidates"]) == (200, 0, 0)
+    assert (generic["weyl"], generic["net"], generic["candidates"]) == (136, 100, 0)
+    exotic = [any(abs(k[3]) == 5 for k in kind[-1]) for kind in raw["table"]]
+    assert len(exotic) == 23 and exotic.count(False) == 19

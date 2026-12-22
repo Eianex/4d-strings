@@ -295,3 +295,27 @@ def test_r6015_r6017_yukawas_without_baryon_violation():
         higgs = dict(zip(prog.model.kinds()["W_u"], (1., .7, -1.3), strict=True))
         assert np.linalg.matrix_rank(light @ yv.yukawa(prog, cpl, higgs), tol=1e-9) == up
         assert not any("T" in r for r in yv.four_field(prog, vev))
+
+
+def test_r6018_unbroken_r_symmetry():
+    """Canonical shift: the R6017 direction keeps an anomaly-free Z3 R-symmetry (W has 1), so W is
+    zero on it and u d d, L H e and the octet masses are absent to all orders."""
+    _, prog = _program()
+    import e6_all_orders as ao
+    on = [(n, None) for n in ("S3_3", "S3_4", "M_0", "M_1", "U2_1", "U2_6", "A3_1", "A0_1", "A3_2",
+                              "A0_2")] + [(f"X2_{i}", g) for i, g in enumerate(
+                                  (0, 2, 1, 1, 2, 0, 1, 2, 0))]
+    res, dim = ao.congruence(prog, on)
+    assert dim == 4 and not any(res)
+    assert ao.first(prog, on, [], cap=200, family=False) is None
+    r, fs, kinds = ao.r_charges(prog, on), prog.model.fs, prog.model.kinds()
+    assert {r[n] for n in kinds["C_u"] + kinds["C_d"]} == {1} and r["Tb"] == 1
+    assert {r[n] for n in ("T3", "T1", *kinds["W_u"], *kinds["W_d"], *kinds["A_c"])} == {0}
+    assert ao.mixed_anomalies(prog, r) == [0, 0]
+    ones, s = ao.r_one_masses(prog, on, r)
+    assert len(ones) == 9 and (s > 1e-9).sum() == 9
+    for names in (("X0_0", "X0_5", "X0_7"), ("X1_0", "X1_5", "X1_6"), ("A3_0", "A3_0")):
+        assert ao.first(prog, on, [(fs[prog.model.name[n]], ()) for n in names]) is None
+    # R is a symmetry of W: every allowed term up to degree 5 has R = 1 mod 3
+    assert all(sum(r[fs[i].name] for i in t.slots) % 3 == 1
+               for d in (3, 5) for t in prog.model.terms[d])

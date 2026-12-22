@@ -16928,3 +16928,14 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6009", "R6011", "R6016"]
 evidence = ["agents/opus-5.5-high/scripts/e6_yukawa_vacuum.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6018"
+title = "E6 transposition witness: the R6017 direction keeps a Z3 R-symmetry, in all 8 shifts. R = (A2 height) - (H-momentum in plane 2) mod 3 is 1 for theta^1 fields of A2 class 0 and for plane-2 fields and 0 otherwise, W has R = 1, and a u(1)^12 rotation makes every field that is on neutral (exact congruence). Its mixed anomalies with colour and weak SU(3) vanish mod 3. To all orders at tree level: W = 0 and dW = 0 along the fields that are on; the only possible F-terms are those of nine neutral R = 1 fields, not before degree 10, and these fields are massive at degree 6 (rank 9, random coefficients), so for generic coefficients and small vevs an exact supersymmetric vacuum with W = 0 lies nearby (implicit-function argument, not a formal proof); u d d, Q Q D, QQQL and u u d e are forbidden while T.C.W is allowed. Drawback: the charged-lepton Yukawa L H e has the same R as u d d and is forbidden to all orders, as are masses for the octets, weak triplets and charge-one pairs, until the R-symmetry or supersymmetry is broken. Degree 7 checked term by term: no F-term. No amplitudes"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6016", "R6017"]
+evidence = ["agents/opus-5.5-high/scripts/e6_all_orders.py", "agents/opus-5.5-high/scripts/e6_degree7.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]

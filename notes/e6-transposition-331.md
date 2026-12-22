@@ -391,18 +391,59 @@ adjuntos débil y de familia de θ³ y del plano 3, dos singletes neutros de θ�
 Script: [`e6_yukawa_vacuum.py`](../agents/opus-5.5-high/scripts/e6_yukawa_vacuum.py). *Estado: numerical (reglas de
 selección; rangos con coeficientes al azar; no hay amplitudes calculadas).*
 
+## 18. R6018: una simetría R de orden 3 sostiene ese vacío a todo orden, protege al protón y deja sin masa a los leptones cargados
+
+**La simetría.** La regla del momento en A₂ se reduce, módulo 3, a una carga por campo:
+
+    R = (altura en A₂) − (momento H en el plano 2)  mod 3,   R(W) = 1.
+
+Vale 1 para los θ¹ de la clase 0 de A₂ y para los campos del plano 2, y 0 para los demás. En la dirección de la sección 17
+los campos encendidos con R = 1 se compensan con una rotación u(1)¹², así que el vacío conserva una Z₃ de tipo R. La
+condición es una congruencia sobre las soluciones enteras de la neutralidad de carga; se cumple exactamente en los ocho
+desplazamientos. En el canónico, tras la rotación:
+
+| T (θ³, plano 1) | T̄ | C̄ (uᶜ, dᶜ, D̄) | W̄ (L, H, eᶜ) | adjuntos, F̄, M, S₃ neutros | seis S₃ cargados, tres U1 | W |
+|---|---|---|---|---|---|---|
+| 0 | 1 | 1 | 0 | 0 | 1 | **1** |
+
+En cuatro desplazamientos la tabla sale desplazada por la U(1)′ (C̄ y W̄ con R = 2); los operadores invariantes gauge tienen el
+mismo valor. Las anomalías mixtas con el SU(3) de color y el SU(3) débil se anulan módulo 3 en los ocho.
+
+**Consecuencias, a todo orden en los campos (nivel árbol, supersimetría sin romper).**
+
+* *Vacío.* Los campos encendidos tienen R = 0 y W tiene R = 1, así que **W = 0 y dW = 0 a lo largo de ellos a cualquier
+  grado**. Solo podrían recibir fuerza F los nueve neutros con R = 1, y por cargas y direcciones no antes de grado 10. A grado
+  7 se ha comprobado término a término: no hay ninguna. Los nueve tienen masa a grado 6 (rango 9 con coeficientes al azar).
+  Si los valores del vacío son de tamaño ε, la fuerza es ~ε⁹ y la masa ≳ ε⁴; el desplazamiento que la compensa es ~ε⁵ ≪ ε.
+  Por el teorema de la función implícita hay una solución F = 0 cercana, y la D se recupera con una transformación gauge
+  compleja. Resultado: un vacío supersimétrico a todo orden con W = 0, para coeficientes genéricos y ε pequeño.
+* *Protón.* uᶜdᶜdᶜ (R = 3 ≡ 0), Q·Q·D (0), QQQL y uᶜuᶜdᶜeᶜ (0 en el canónico) están prohibidos a todo orden.
+* *Quarks.* T·C̄·W̄ tiene R = 1: los yukawas están permitidos.
+* **Leptones cargados: problema.** L·H_d·eᶜ sale de ε·W̄W̄W̄, con R = 0. Está prohibido a todo orden. En esta dirección el
+  electrón, el muón y el tau no tienen masa mientras la supersimetría no se rompa.
+* *Exóticos.* Octetes, tripletes débiles y parejas de carga ±1 tienen términos de masa con R = 0, prohibidos a todo orden.
+  Necesitan que la simetría se rompa, por ejemplo junto con la supersimetría.
+
+**Por dónde seguir.** Los leptones y uᶜdᶜdᶜ tienen la misma carga R porque W̄ y C̄ son intercambiables en la tabla. Los distingue el
+adjunto débil, que entra como traza en C̄C̄C̄ y no en W̄W̄W̄. En la dirección de la sección 15, donde esta Z₃ está rota por S₃ cargados,
+hay dos L·H·eᶜ a grado 5 y ningún uᶜdᶜdᶜ hasta grado 6.
+
+Script: [`e6_all_orders.py`](../agents/opus-5.5-high/scripts/e6_all_orders.py), [`e6_degree7.py`](../agents/opus-5.5-high/scripts/e6_degree7.py).
+*Estado: numerical* (la congruencia y las cargas son aritmética exacta; el rango usa coeficientes al azar; el paso a todo
+orden es un argumento, no una prueba formal; no se han calculado amplitudes).
+
 ## Qué no dice esta nota
 
-* El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 17 dan direcciones planas
-  hasta grado 5 o 6, no un vacío demostrado a todo orden.
+* El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
+  Solo la de la sección 17 llega a todo orden, a nivel árbol y con coeficientes genéricos (sección 18).
 * Las reglas de selección no son amplitudes.
-* Ninguna de estas reglas separa el doblete H_d de los leptones. Los uᶜdᶜdᶜ se anulan a grado 4 y 6 en las direcciones de
-  las secciones 14, 15 y 17, pero con otros valores del vacío están permitidos a grado 5. Desde grado 7 nada los prohíbe:
-  la estabilidad del protón no está demostrada.
+* Ninguna de estas reglas separa el doblete H_d de los leptones. Los uᶜdᶜdᶜ están
+  prohibidos a todo orden solo en la dirección de la sección 17 y mientras se conserve la Z₃ᴿ. Al romper la supersimetría pueden
+  reaparecer, así que la estabilidad del protón no está demostrada.
 * Solo se ha estudiado el representante de transposición de R5029 con sus ocho desplazamientos.
 
 ## Siguiente paso
 
-(1) Grado 7 en la dirección de la sección 17 con la regla completa: planitud y uᶜdᶜdᶜ. (2) Octetes, tripletes y parejas de
-carga ±1: a qué grado ganan masa allí, y si una mezcla con la dirección de la sección 14 los quita. (3) Acoplamientos a un
-lazo con el contenido ligero de las dos. (4) Usar la herencia N = 4 / N = 2 como regla adicional para los términos sin θ¹.
+(1) Leptones cargados: buscar direcciones con L·H·eᶜ y sin uᶜdᶜdᶜ (la de la sección 15 es el primer caso) y ver qué simetría discreta
+conservan. (2) Qué pasa al romper la Z₃ᴿ poco: tamaño de uᶜdᶜdᶜ frente a la masa del tau y de los octetes. (3) Acoplamientos a un lazo con
+el contenido ligero. (4) Herencia N = 4 / N = 2 como regla adicional para los términos sin θ¹.

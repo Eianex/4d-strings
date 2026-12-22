@@ -4,6 +4,22 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (tercera entrada) · Frente B: una simetría oculta sostiene el vacío a todo orden y protege al protón, pero deja sin masa al electrón
+
+**La idea.** Se comprobó el vacío de la entrada anterior con siete campos y no apareció ningún empuje. Con diez, tampoco había ningún término formado solo por campos encendidos. Tanta ausencia pedía una razón.
+
+**Qué salió (R6018).**
+- **Hay una simetría de orden 3.** Cada campo lleva una carga 0, 1 o 2, y una interacción solo existe si las cargas suman 1 (contando de tres en tres). El vacío la respeta. Se comprobó con aritmética exacta en los ocho desplazamientos, y no tiene anomalías con las fuerzas de color y débil. *Comprobado con código.*
+- **El vacío aguanta a todo orden.** Los campos encendidos tienen carga 0, y por mucho que se multipliquen nunca suman 1. Los únicos nueve campos que podrían recibir un empuje, y no antes de diez campos, tienen masa y lo absorben con un ajuste minúsculo. *Argumento físico apoyado en código: vale en el primer orden de la teoría de cuerdas, con coeficientes genéricos y valores pequeños.*
+- **El protón queda protegido en ese vacío.** Los términos que rompen el número de bariones suman 0 o 2, no 1. Están prohibidos a cualquier orden mientras no se rompa la supersimetría. *Comprobado con código.*
+- **El precio es serio.** El término que da masa al electrón, al muón y al tau también suma 0. **Los leptones cargados no tienen masa** en este vacío. Tampoco la ganan los octetes, los tripletes ni las parejas de carga ±1. *Comprobado con código.*
+
+**Qué significa.** Es el primer vacío de este modelo que no depende de cortar la cuenta en un número de campos. Pero no describe nuestro mundo tal cual, porque el electrón pesa. La simetría que salva al protón trata igual al término peligroso y al de los leptones.
+
+**Qué viene.** El adjunto débil distingue esos dos términos. La dirección de R6015 tiene masas de leptones a cinco campos y ningún uᶜdᶜdᶜ hasta seis. El siguiente paso es ver qué simetría la gobierna y si aguanta más allá.
+
+**Registro:** R6018. Scripts: `e6_all_orders.py`, `e6_degree7.py` en `agents/opus-5.5-high/scripts/`. Pruebas: `tests/test_e6_three_three_one.py` (18). Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 18.
+
 ## 22 de diciembre de 2026 (segunda entrada) · Frente B: un candidato a vacío con el Modelo Estándar, masas para los quarks y sin términos que rompan el protón hasta seis campos
 
 **La idea.** Quedaba un término dudoso para el protón, y dos vacíos con ventajas distintas. La ley que decide el término dudoso es la conservación del momento del lado derecho de la cuerda, que hasta ahora solo aplicábamos a un tipo de interacción. Se ha extendido a todas.

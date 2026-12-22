@@ -611,6 +611,39 @@ de 5̄ = (dᶜ, L), salvo un múltiplo de Y, como en SU(5). Consecuencia: uᶜd�
 Scripts: [`e6_orbit_toral.py`](../agents/opus-5.5-high/scripts/e6_orbit_toral.py), [`e6_orbit_embeddings.py`](../agents/opus-5.5-high/scripts/e6_orbit_embeddings.py) y [`e6_orbit5_hypercharge.py`](../agents/opus-5.5-high/scripts/e6_orbit5_hypercharge.py).
 *Estado: numerical* (aritmética exacta sobre el espectro del motor; un desplazamiento por órbita).
 
+## 25. R6025: en la órbita 5, una dirección plana en D deja tres 27 de E₆
+
+**La dirección.** Lectura de la sección 24 (color C, débil B). Se encienden tres cosas con el mismo |v|²: una copia de (3_A,3_D) de θ¹, con valor v por la matriz unidad; el singlete de θ³ con carga (−1/2, 1); y el
+singlete de θ⁰ que compensa el índice de copia. Todos los términos D se anulan. También los no abelianos, porque un valor proporcional a una matriz unitaria no tiene parte sin traza en ninguno de los dos factores.
+
+**Lo que queda.** Grupo SM × U(1)_χ × U(1)_ψ × SU(3)_F × SU(3)_E, donde SU(3)_F es la diagonal de A y D. El contenido quiral completo es
+
+| Pieza | Copias | χ | ψ | Origen |
+|---|---:|---:|---:|---|
+| 10 = (Q, uᶜ, eᶜ) | 3 | 1 | 1 | θ³ |
+| 5̄_m = (dᶜ, L) | 3 | −3 | 1 | θ¹ |
+| 5̄_h = (D̄, H_d) | 3 | 2 | −2 | θ¹ |
+| 5 = (D, H_u) | 3 | −2 | −2 | θ³ |
+| ν | 3 | 5 | 1 | θ¹ |
+| s | 3 | 0 | 4 | θ¹ |
+
+Es exactamente 3 × 27 de E₆, con las cargas χ y ψ de E₆ ⊃ SU(5) × U(1)². Los demás estados forman parejas conjugadas. El script lo comprueba como igualdad de tablas. *Estado: numerical* (aritmética exacta).
+
+**Reglas gauge.** Permitidos: 10·10·5, 10·5̄_m·5̄_h, 5̄_m·5·ν y 5̄_h·5·s. Prohibido: 10·5̄_m·5̄_m, es decir, uᶜdᶜdᶜ, Q L dᶜ y L L eᶜ. La paridad de materia es (−1)^χ. En la órbita 0 no se podía tener esto con las tres familias (R6021).
+
+**El precio.** Las tres parejas 5̄_h·5 llevan ψ = −4 y quedan sin masa: tres dobletes de Higgs de cada tipo y tres tripletes de color D, D̄. ¿Puede otro vacío darles masa sin perder la protección? Los campos neutros bajo el Modelo
+Estándar solo tienen ocho cargas (χ, ψ) no nulas. De sus subconjuntos, 100 pueden cancelar los dos términos D; 88 de ellos permiten la masa, y **los 88 permiten también 10·5̄_m·5̄_m**. La enumeración es completa para
+simetrías iguales en las tres familias. No cubre las que distinguen familias ni las reglas que no son gauge.
+
+**Consecuencias, como argumento físico.** D y D̄ se acoplan a la vez como diquark (10·10·5) y como leptoquark (10·5̄_m·5̄_h), así que su intercambio puede desintegrar el protón. Mientras χ y ψ sigan intactas, su masa solo puede venir
+de la ruptura de supersimetría, que tendría que ser alta, como en la sección 22. El contenido 3 × 27 con U(1) extra se ha estudiado como modelo de baja energía (E₆SSM, hep-ph/0510419); ahí se añaden una simetría discreta y una pareja de
+dobletes que aquí no se han buscado.
+
+**Abierto.** Planitud F: det(X)·S·U es invariante gauge y tiene giro total entero, y podría levantar la dirección. Los campos de 10·10·5 están en θ³ (Q, uᶜ, H_u), y tres campos de θ³ no cumplen la regla del giro; haría
+falta encender además un singlete o adjunto neutro de θ³. Faltan el momento H y el momento derecho de esta órbita.
+
+Script: [`e6_orbit5_vacuum.py`](../agents/opus-5.5-high/scripts/e6_orbit5_vacuum.py).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -623,5 +656,5 @@ Scripts: [`e6_orbit_toral.py`](../agents/opus-5.5-high/scripts/e6_orbit_toral.py
 
 ## Siguiente paso
 
-(1) Órbita 5, lectura entera: buscar un vacío con todos los términos D nulos y una simetría que separe H_d de las tres familias de L y dᶜ. (2) Las reglas de selección completas de la órbita 5 (momento derecho, momento H, giro) y los otros siete
-desplazamientos. (3) Planitud F y masas de los estados sobrantes en esa dirección.
+(1) Las reglas de selección completas de la órbita 5 (momento derecho, momento H, giro) y con ellas la planitud F de la dirección de la sección 25. (2) Los otros siete desplazamientos. (3) Si una regla no gauge o una
+simetría que distinga familias separa D y D̄ de los quarks. (4) Rango y forma de los Yukawa bajo SU(3)_F.

@@ -380,3 +380,13 @@ def test_r6024_hypercharge_in_the_transposition_orbits():
            ("L", "-1/2"): s[0, 0, 1]["-1/2"] - s[0, 0, 1]["1/2"],
            ("e", "1"): s[0, 0, 0]["1"] - s[0, 0, 0]["-1"]}
     assert set(net.values()) == {3}
+
+
+def test_r6025_orbit_5_vacuum_with_three_27():
+    """D-flat direction of orbit 5: chiral part = three 27; no D-flat charge set gives mass to the
+    extra 5 + 5bar and keeps u d d forbidden."""
+    _program()
+    import e6_orbit5_vacuum as v
+    assert not any(v.d_terms(v.vacuum()))
+    assert v.chiral() == v.three_27()
+    assert v.exclusion() == (100, 88, 0)

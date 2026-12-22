@@ -17005,3 +17005,14 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6023"]
 evidence = ["agents/opus-5.5-high/scripts/e6_orbit_toral.py", "agents/opus-5.5-high/scripts/e6_orbit_embeddings.py", "agents/opus-5.5-high/scripts/e6_orbit5_hypercharge.py", "agents/opus-5.5-high/scripts/e6_orbit_same_charges.py", "agents/opus-5.5-high/data/e6_orbit_states.json", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6025"
+title = "Transposition orbit 5, integral hypercharge of R6024: the theta^1 field (3_A,3_D) of one copy with a vev proportional to the unit matrix, one charged theta^3 singlet and one theta^0 singlet, all with equal |vev|^2, make every D-term vanish. The group left is SM x U(1)_chi x U(1)_psi x SU(3)_family x SU(3)_E, and the chiral massless spectrum is exactly three 27 of E6 (10 + 5bar_m + 5bar_h + 5 + 1 + 1); everything else is in conjugate pairs. chi and psi are the E6 charges: 10 10 5, 10 5bar_m 5bar_h, 5bar_m 5 nu and 5bar_h 5 s are gauge invariant up to the vevs, and 10 5bar_m 5bar_m (u d d, Q L d, L L e) is forbidden. Turning on any other SM-neutral fields: of the 100 sets of (chi, psi) charges that can cancel in the D-terms, 88 allow a mass for the extra 5bar_h 5 pairs and all 88 also allow 10 5bar_m 5bar_m (family-universal symmetries only). F-terms, H-momentum and right-momentum rules are not included, and D-exchange (extra triplets) can still mediate proton decay"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6024"]
+evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_vacuum.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]

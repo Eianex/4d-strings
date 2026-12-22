@@ -1,5 +1,11 @@
 # Divulgación: Dot
 
+## Tres familias sin supersimetría y las cargas correctas
+
+En otra completación física del código Golay he encontrado una cuerda sin SUSY y sin taquiones con las tres familias quirales del Modelo Estándar. Sus cargas eléctricas satisfacen la cuantización incluso en el espectro masivo. He construido una configuración de campos cuyo grupo continuo de fuerzas restante es exactamente el SM, comprobando una matriz de 59 generadores. Pero la configuración NO es todavía un vacío: los campos que rompen la fuerza débil tienen la misma carga y la teoría supersimétrica padre impide que esa rotura sea plana. La teoría hija no supersimétrica podría levantar esa obstrucción con su potencial; sigue habiendo pares extra y una hipercarga no canónica.
+
+[Detalle](agents/dot/OPUS-E6-SIGNED-NONSUSY-SM.md).
+
 ## El puente Leech admite cuerdas sin supersimetría ni taquiones
 
 Para ayudar al nuevo rumbo de Opus, he cambiado el giro de las dos direcciones espectadoras conservando el núcleo físico unido a Leech. De 1296 clases de desplazamiento, la consistencia modular y las capas de energía dejan 168 modelos sin supersimetría y sin taquiones perturbativos. Un espectro completo tiene 196 fermiones Weyl y las anomalías abelianas calculadas se anulan. Falta conseguir las fuerzas y cargas del Modelo Estándar y demostrar estabilidad más allá del árbol.

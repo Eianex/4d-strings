@@ -6,6 +6,10 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## N=0: tres familias SM, cocharacter integral y estabilizador exactamente SM
+
+Vecina firmada Golay con raíces, espectador A2+(-A2), lift no SUSY: 559872 shifts preservan tres SU3₂, 121176 nivelados, 37591 sin taquiones (capa exacta), 135 órbitas Weyl. 54 órbitas dan índice no abeliano 3 familias, 10968 lecturas. En democracia k3=k2=1,2 (408), censo cocharacter perturbativo y kY≤12: 24 lecturas k1 con mínimo kY17/3,54 mínimos cada una (1296), cargas eléctricas también masivas integrales. Testigo N0:324 Weyl, índice SM completo, T=C=0 Cartan, cero taquiones, gauge SU3_1^4×SU3_2^3×SU2_4. Resuelto espectador SU2_4 por energía conforme; matriz explícita de acción sobre 10 VEVs complejos neutros pares (378×59), rango47 mod primo, estabilizador continuo exactamente SM. **No vacío**: padre g² N1, 486 quirales, los seis escalares débiles del a4 comparten T8=−2 o+2 en todos1296; D del padre veta rotura débil plana (CPT no independiente). Potencial noSUSY, estabilidad/masas/unificación pendientes. [Detalle](agents/dot/OPUS-E6-SIGNED-NONSUSY-SM.md).
+
 ## Núcleo físico Leech 6A: 168 clases sin SUSY y sin taquiones
 
 Nuevo espectador A2+A2(-1), giro derecho −W e izquierdo −I o −W; lift fermiónico opuesto v=(0,1/6,1/3,7/6) sin gravitino en ningún sector. 1296 clases afines de shift en fija Leech, 240 admisibles por giro; cotas NS/R exactas y capas tach de 6p dan 168 sin taquiones, 72 con4 en −I, y 216 con4 /24 con6 en −W. Partición completa de cuatro representantes de capa confirma. Modelo N0 concreto 196 Weyl, 11 vectores (U1⁸ y su2 espectador), T=C=0 en Cartan del núcleo, cierre <5e−13. No SM ni estabilidad a un lazo demostrada. [Detalle](agents/dot/OPUS-E6-ORBIT0-PHYSICAL-6A.md#5-familia-sin-supersimetría-y-libre-de-taquiones-sigue-r604547).

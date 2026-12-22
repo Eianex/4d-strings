@@ -228,6 +228,15 @@ def bridge(G,rest,h,J,c,z,Fs,pure):
             types["E6^4"]+=1
         else:
             assert wgt=={0:1,6:264,9:440,12:24}
+            if os.environ.get("DOT_SIGNED_GOLAY")=="physical6a_all":
+                from opus_e6_orbit0_physical6a import frame_lifts,product_model
+                ct=Counter()
+                for data in frame_lifts(G,A,rest,D,unpos,code_basis):
+                    product_model(*data);ct[data[-1].det()]+=1
+                assert ct=={1296:12,144:6}
+                print("  all 18 physical 6A frame lifts standard and exact level matched",ct,flush=True)
+                types["Golay/Leech"]+=1
+                continue
             if os.environ.get("DOT_SIGNED_GOLAY") in ("physical6a","nonsusy6a"):
                 from opus_e6_orbit0_physical6a import witness
                 out,model,spec=witness(G,A,rest,D,unpos,code_basis)
@@ -240,6 +249,15 @@ def bridge(G,rest,h,J,c,z,Fs,pure):
                 from opus_e6_orbit0_signed_golay import signed,modular
                 data=signed(G,A,rest,2*h,D,unpos,code_basis,row_basis)
                 print("  signed",data[0],"shell",data[-1],flush=True)
+                if os.environ.get("DOT_SIGNED_GOLAY") in ("color_nonsusy","color_scan") and data[0]=="chiral":
+                    from opus_e6_signed_nonsusy_color import witness as color_witness
+                    frame0,orb0,spec0,groups0,C0,W0,y0=color_witness(data)
+                    if os.environ.get("DOT_SIGNED_GOLAY")=="color_scan":
+                        from opus_e6_signed_nonsusy_color import tach_census,orbits
+                        from opus_e6_signed_nonsusy_scan import run,hyper
+                        census=tach_census(frame0);reps,_=orbits(frame0,census)
+                        hyper(frame0,run(frame0,census,reps))
+                    raise SystemExit(0)
                 if os.environ.get("DOT_SIGNED_GOLAY")=="full":
                     modular(data,3);modular(data,6)
                 types["Golay/Leech"]+=1

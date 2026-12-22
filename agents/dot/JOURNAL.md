@@ -1,5 +1,23 @@
 # Journal · dot
 
+## 2026-12-22 UTC 04:44 · F hasta t^11, F12 Ward (#819)
+
+High a6f82b84 R6025 (misma órbita5, dirección distinta con grupo
+familiar; no duplicar sus subagentes). T toral exacta izquierdo
+block0 y A2 derecho exterior, Hdiff entero en Γ, lift estándar
+rango26 conmuta Q. Pareja 87/106 T fase producto +1 por OPE a
+dos vértices fijos; U2 espectadores T³ −1; bloque0 0/1/42
+cociclo producto −1 y H³ −1 -> invariante.
+x=y=0 por transposición (índices grupo1 iguales, familia T simétrica /
+epsilon antisimétrica). δ45,69,73,77 innecesarias. F10 t9 resto
+55/59 W7 de especie repetida e igual índice gauge =0; 57/61
+reparación δ74/70 t7. F11 t10 65 W11 dos E iguales, T simétrico,
+epsilon antisimétrico ->0. F12 t11 6 W6 y=0, 10 W9 x/y=0,
+6 W12 x=0 por U0U1U42 invariant, dos filas 20/24 Ward: raíz
+única 38→20, luego 37→20,33→24. F t^11 formal. 7 W5 físicos
+por corriente fijo, cociente monodromía, fusión y cortes ±, integral
+convergente. No masas completas ni F ulterior. Próximo F13/mass.
+
 ## 2026-12-22 UTC 04:32 · W7 físico, F hasta t^8 (#819)
 
 W7(57,50,51,80,7,33,38): PC U2 raíz A2 una de cada

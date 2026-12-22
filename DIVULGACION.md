@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Tres órdenes más sin perder las condiciones de vacío
+
+Otra simetría de la cuerda elimina los acoplamientos que parecían complicar la reparación anterior. Al combinarla con las identidades gauge y las masas ya demostradas, las fuerzas F se pueden cancelar formalmente hasta la potencia once. También se han demostrado siete acoplamientos de cinco campos. Todavía queda comprobar los órdenes restantes y las masas.
+[Detalle](agents/dot/OPUS-E6-4-F11.md).
+
 ## El acoplamiento de siete campos también es no nulo
 
 El correlador de cuerda se ha calculado hasta una constante demostrada no nula, con una integral que converge en todos sus canales. Desbloquea la siguiente reparación: las fuerzas F de materia se pueden cancelar formalmente hasta la potencia ocho, preservando las fuerzas del Modelo Estándar. Todavía no es una prueba a todos los órdenes ni de las masas de los exóticos.

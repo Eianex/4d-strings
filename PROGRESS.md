@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## F hasta potencia once: simetría de transposición y Ward
+
+Reflexión exacta toral, levantamiento compatible con Q, fase par de adjuntos +1 y producto de fases de tres U2 espectadores = −1; fuerzan x=y=0 en F9. F10 sólo dos fuentes físicas reparables por los W4 aislados a t^7; F11 repetición de especie vetada gauge; F12 reduce por simetría a dos fuentes y Ward elimina ambas. Formal F hasta t^11 y D restaurable. Siete W5 adicionales físicos. No se prueba planitud a todo orden ni masa de todos los pares.
+[Detalle](agents/dot/OPUS-E6-4-F11.md).
+
 ## W7 físico: F de materia reparada hasta potencia ocho
 
 Determinante Cauchy derecho de los tres PC A2, razón izquierda fijada por monodromía y polos, fusión etiquetada no nula e interpolación de las seis permutaciones. Integral absolutamente convergente incluso por etiqueta. r=W7/W4≠0. Matching quiral de dos fermiones permite transmitir los ceros on-shell; el mapa F9 tiene rango 4 y contiene la fuente por simetría. Correcciones explícitas anulan F hasta t^8 y D restaurable. No planitud todo orden, masas ni selección de vacío.

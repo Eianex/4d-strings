@@ -9,6 +9,8 @@ de dos fermiones. Es una solución formal hasta ese orden,
 no una dirección F plana a todos los órdenes ni una
 demostración de todas las masas.
 
+**Actualización:** [F11](OPUS-E6-4-F11.md) demuestra por una transposición exacta que x=y=0 en este representante, de modo que no se necesitan las cuatro correcciones adicionales de F9; la prueba no nula de r sigue siendo esencial a F7. La rama se extiende formalmente a t^11.
+
 ## Una amplitud W7 exacta sin calcular una theta de cubierta
 
 El monomio que mide el coeficiente W7 de las especies A,B,C,D

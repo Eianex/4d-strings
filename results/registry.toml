@@ -17082,3 +17082,14 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6028"]
 evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_yukawa_degree.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6032"
+title = "Transposition orbit 5: with generic SU(3)^5-invariant coefficients directions I and II of R6027 are lifted by their degree-7 F-terms, since these are not in the image of the neutral mass matrix up to quintic couplings (linear order). The 19- and 22-field supports of model dot, translated exactly to the same labels, leave only U(1)_Y unbroken, so no symmetry forbids u d d or Q L d of the light fields there; they lie at least 9 fields away from the 486 supports of R6026"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6026", "R6027"]
+evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_repair.py", "notes/e6-transposition-331.md"]

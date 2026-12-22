@@ -740,6 +740,17 @@ La misma cuenta de la sección 29, para cualquier vacío, con las reglas y los s
 En las direcciones I y II, y contando solo estados de las clases que contienen a los ligeros, uᶜuᶜdᶜeᶜ aparece ya a grado 5 y Q Q Q L a grado 8. La misma lentitud que perjudica al top frena Q Q Q L. El operador uᶜuᶜdᶜeᶜ es el peligro directo que queda: lleva un solo factor v/M.
 Solo entra por el dᶜ de θ⁰, (3_A,3̄_B,3̄_C), así que su tamaño depende de cuánto dᶜ ligero haya en ese estado. Con coeficientes al azar y las masas de los pares dᶜ–D hasta grado 8, la parte de ese estado en los dᶜ ligeros de I y II es de orden (v/M)³ (ajuste de cuatro valores de v/M entre 0,4 y 0,05). El operador efectivo sería entonces de orden (v/M)⁴. *Estado: numerical* para los grados (condiciones necesarias) y *heuristic* para la mezcla.
 
+## 32. R6032: los términos F de grado 7, y comparación con el vacío de dot
+
+**Traducción.** Un mapa lineal exacto lleva los 376 estados de la tabla de dot (órbita 5, "monodromía 4") a nuestras etiquetas. Con él se leen sus dos soportes, de 19 y 22 valores. Los D se anulan en ambos.
+
+**Protón.** En los dos soportes de dot solo queda U(1)_Y. Todos los uᶜdᶜdᶜ (18) y Q L dᶜ (27) de los campos ligeros son neutros: ninguna simetría los prohíbe. dot llega a lo mismo con amplitudes (commit e810c99f): uno de los uᶜdᶜdᶜ sobrevive tras las primeras masas. También confirma por su lado que no hay Yukawa up, hasta t¹² en su expansión. Su soporte está lejos de los 486 de la sección 27: habría que quitar al menos 9 campos y añadir 4.
+
+**Términos F en I y II.** Los monomios de grado 7 pasan también la invariancia bajo SU(3)⁵. Contando componentes, y no solo pesos, hay 11 fuentes en I y 15 en II. Se ha preguntado si un pequeño cambio de los valores las compensa: hay que resolver M δ = −F, con M la matriz de masas de los campos neutros hasta grado 5 y coeficientes invariantes al azar. **La respuesta es no** en las dos.
+En I, dos de las fuentes son un único monomio sin ninguna entrada de masa, así que nada las puede cancelar a este orden. **Con coeficientes genéricos, I y II se levantan a grado 7.** Solo se salvarían si la cuerda anula esos coeficientes. El mismo método reproduce la reparación de dot en su soporte de 19 valores.
+
+*Estado: numerical* (reglas de selección, tensores invariantes al azar módulo 2⁶¹ − 1, orden lineal). Script: [`e6_orbit5_repair.py`](../agents/opus-5.5-high/scripts/e6_orbit5_repair.py).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -752,4 +763,4 @@ Solo entra por el dᶜ de θ⁰, (3_A,3̄_B,3̄_C), así que su tamaño depende 
 
 ## Siguiente paso
 
-(1) El grado mínimo del Yukawa up en las órbitas 0 y 1. En la 0 ya hay direcciones con términos up a grado 5 (sección 15). (2) Si los términos F de grado 7 de la sección 28 se pueden reparar como hace dot. (3) Los términos de dimensión 5. (4) La relación entre las órbitas 0 y 1.
+(1) El grado mínimo del Yukawa up en las órbitas 0 y 1. En la 0 ya hay direcciones con términos up a grado 5 (sección 15). (2) Una dirección con U(1)_x que además tenga una simetría R que proteja la planitud F. (3) Los términos de dimensión 5. (4) La relación entre las órbitas 0 y 1.

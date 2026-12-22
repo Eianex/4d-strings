@@ -1,6 +1,38 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, octava entrada): tres paquetes de 27 y una regla que cuida al protón
+## Lo último (22 de diciembre, novena entrada): tres familias justas, y un top que llega tarde
+
+**El problema que quedaba.** En la entrada anterior, cada familia traía un triplete de color de más. No podía hacerse pesado sin quitar la regla que cuida al protón.
+
+**La salida.** Suponíamos que las tres familias llevaban el mismo número nuevo. Pero en la naturaleza las familias no son iguales: el top pesa unas 80 000 veces más que el up. Hemos dejado que el número, que ahora llamamos x, cambie de una familia a otra:
+
+- quarks up y down zurdos, antiquark up y positrón: x = −2 en una familia y x = 3 en las otras dos;
+- antiquark down y leptones: x = −4 en las tres.
+
+La regla es la de siempre: en cada interacción, la suma de x tiene que dar 0. El término peligroso es antiquark up + antiquark down + antiquark down:
+
+- con la primera familia: −2 − 4 − 4 = −10. Prohibido;
+- con las otras: 3 − 4 − 4 = −5. Prohibido.
+
+La masa del electrón necesita leptón + positrón + Higgs. Con las otras dos familias, −4 + 3 = −1, y basta un Higgs con x = 1: −1 + 1 = 0. Permitida.
+
+Ahora los tripletes de más sí pueden hacerse pesados, y lo que queda ligero son las tres familias, ni una partícula más. *Comprobado con aritmética exacta.*
+
+**¿Se cae ese vacío?** Un vacío es como una bola en un paisaje: si el suelo está inclinado, rueda. La inclinación se calcula como una suma de términos con cada vez más campos. Cada campo encendido multiplica por un número menor que 1, así que los términos largos pesan menos. En dos de nuestros vacíos, todos los términos de hasta seis campos están prohibidos. Con siete ya hay algunos posibles. *Comprobado con código; falta calcular cuánto valen.*
+
+**La mala noticia: el quark top.** Una partícula gana masa cuando choca con el Higgs. Si las reglas de la cuerda exigen que en ese choque participen además campos encendidos, la masa se multiplica por ellos. Llamemos v a la intensidad de un campo encendido, medida en la escala de la cuerda. Con tres campos el factor es v × v × v = v³. Si v = 0,3, sale 0,3 × 0,3 × 0,3 = 0,027.
+
+En este modelo:
+
+- quarks down: ningún campo extra, factor 1;
+- electrones: un campo, factor v;
+- quarks up: tres campos para una familia (v³), y cuatro para las otras (v⁴).
+
+Que una familia de quarks up vaya por delante de las demás se parece a la realidad. Pero en la realidad el top es el quark más pesado, y aquí empezaría por detrás del bottom. *Comprobado con código para cualquier vacío de este modelo; faltan los números exactos.*
+
+**Qué viene.** Ver si hay un vacío donde esos tres campos sean intensos y el paisaje siga llano. Y hacer la misma cuenta en el modelo hermano.
+
+## 22 de diciembre (octava entrada): tres paquetes de 27 y una regla que cuida al protón
 
 El modelo nuevo de la entrada anterior ha dado una sorpresa agradable.
 

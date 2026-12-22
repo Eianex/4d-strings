@@ -390,3 +390,45 @@ def test_r6025_orbit_5_vacuum_with_three_27():
     assert not any(v.d_terms(v.vacuum()))
     assert v.chiral() == v.three_27()
     assert v.exclusion() == (100, 88, 0)
+
+
+def test_r6026_orbit_5_three_families_and_nothing_else():
+    """D-flat direction with a family-dependent U(1): exactly three families, u d d forbidden,
+    every Yukawa entry allowed by the gauge charges."""
+    _program()
+    import e6_orbit5_family_vacuum as v
+    res, plus, minus, on = v.vacuum()
+    assert not any(sum(n * w[i] for w, n in v.vevs()) for i in range(11))
+    assert not v.root_pairs(on)
+    net, ops, _ = v.analyse(res, plus, minus)
+    assert all(sorted(c.values()) in ([3], [1, 2]) for c in net.values())
+    assert [ops[k] for k in ("u d d", "Q L d", "L L e")] == [0, 0, 0]
+    assert [ops[k] for k in ("Q u Hu", "Q d Hd", "L e Hd")] == [9, 9, 9]
+
+
+def test_r6027_orbit_5_no_f_terms_up_to_degree_6():
+    """Two D-flat directions with all the selection rules: three families, F-terms from degree 7."""
+    _program()
+    import e6_orbit5_flat_vacuum as f
+    for name, u1 in (("I", 4), ("II", 2)):
+        vac = f.vacuum(name)
+        total, pairs = f.d_terms(vac)
+        assert not any(total) and not pairs
+        assert f.f_degrees(vac, 7) == {None: 104, 7: 7}
+        orders, w, idx = f.index(vac)
+        assert orders == [0] * u1 and not any(w)
+        assert all(x[1:] == (3, 0) for x in idx.values())
+        ops = f.gauge_part(vac)[1]
+        assert [ops[k] for k in ("u d d", "Q L d", "L L e")] == [0, 0, 0]
+
+
+def test_r6028_orbit_5_up_yukawa_starts_at_degree_6():
+    """In any vacuum: up terms from degree 6 (one Q state) or 7 (the rest); down 3, lepton 4."""
+    _program()
+    import e6_orbit5_yukawa_degree as y
+    assert [y.terms("up", n)[0] for n in (3, 4, 5)] == [0, 0, 4]
+    assert [len(y.terms("up", n)[1]) for n in (5, 6)] == [0, 2]
+    assert [len(y.terms("up", n, (34,))[1]) for n in (6, 7)] == [0, 36]
+    for _, c in y.terms("up", 6)[1] + y.terms("up", 7, (34,))[1]:
+        assert 6 in c and {1, 36} & set(c) and {10, 40} & set(c)
+    assert [len(y.terms(*a)[1]) for a in (("down", 3), ("lepton", 3), ("lepton", 4))] == [3, 0, 3]

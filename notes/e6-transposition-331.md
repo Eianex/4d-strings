@@ -644,6 +644,72 @@ falta encender además un singlete o adjunto neutro de θ³. Faltan el momento H
 
 Script: [`e6_orbit5_vacuum.py`](../agents/opus-5.5-high/scripts/e6_orbit5_vacuum.py).
 
+## 26. R6029: los ocho desplazamientos son la misma teoría, y las etiquetas que faltaban
+
+**Desplazamientos.** Los ocho desplazamientos quirales de la órbita 5 se transforman unos en otros con automorfismos de la red de Narain que conmutan con el giro: −1 y elementos de W(E₆) en los bloques izquierdos. Actúan como la
+identidad (o −1) sobre la parte derecha. Por eso dan el mismo orbifold. Como control independiente, las ocho tablas de cargas sin masa son isométricas. Lo dicho para el primero vale para todos.
+
+**Etiquetas.** La red derecha pura es A₂ + D₄ y el giro actúa como elemento de Coxeter en cada bloque, así que también se puede escribir como desplazamiento. Cada uno de los 376 estados de Weyl zurdos (116 en θ⁰, 81 en θ¹, 179 en θ³) tiene
+entonces momento derecho p, momento H r y sector definidos. Los tres campos iguales de θ¹ se distinguen por la clase de p en A₂. Un término de grado n está permitido si las etiquetas suman (r = −1, −1, −1) tras n − 3 cambios de *picture*.
+Lo que estas reglas añaden a las cargas gauge es un grupo Z₂ × Z₆. *Estado: numerical* (aritmética exacta; el script comprueba que la tabla gauge coincide con la de la sección 24).
+
+En la lista de campos de la sección 24 faltaban los de θ⁰: (3̄_A,3_B,3_C) y su conjugado, (6̄_D,3_E), (3̄_D,3̄_E), adjuntos y singletes.
+
+Scripts: [`e6_orbit5_shifts.py`](../agents/opus-5.5-high/scripts/e6_orbit5_shifts.py) y [`e6_orbit5_labels.py`](../agents/opus-5.5-high/scripts/e6_orbit5_labels.py).
+
+## 27. R6026: una simetría que distingue familias quita los tripletes sobrantes
+
+La exclusión de la sección 25 suponía cargas iguales en las tres familias. Sin esa condición hay salida. Se han recorrido los 59 049 caracteres de orden 3 de la red de cargas (módulo Y); 2700 dan tres familias en su propio índice, y 486 tienen un soporte
+D-plano que deja **exactamente tres familias quirales del Modelo Estándar y nada más**. En el ejemplo explícito, once campos con |v|² = 1 (uno con 2) anulan los D de Cartan y los de las raíces. Queda U(1)_Y × U(1)_x (y un U(1) de E que no ven las familias), con
+
+| | 10₁ | 10₂ | 10₃ | 5̄₁, 5̄₂, 5̄₃ |
+|---|---:|---:|---:|---:|
+| x | −2 | 3 | 3 | −4 |
+
+* uᶜdᶜdᶜ, Q L dᶜ y L L eᶜ suman −10 o −5: prohibidos para los campos ligeros, a todo orden mientras x no se rompa.
+* Las nueve entradas de cada matriz de Yukawa están permitidas para *algún* doblete de Higgs: H_d con x = 6 o 1. Con un solo par de dobletes ligeros el rango es 2 como mucho y la primera familia queda sin masa hasta romper x.
+* Q Q Q L y uᶜuᶜdᶜeᶜ (dimensión 5) están permitidos para algunas familias. El protón **no** queda a salvo del todo.
+
+*Estado: numerical*, solo cargas gauge. Script: [`e6_orbit5_family_vacuum.py`](../agents/opus-5.5-high/scripts/e6_orbit5_family_vacuum.py).
+
+## 28. R6027: dos direcciones sin términos F hasta grado 6
+
+El ejemplo de la sección 27 tiene términos F a grado 3 y 4. Con todas las reglas de la sección 26 se buscan subconjuntos D-planos en los que ningún monomio (campo) × (valores)ⁿ esté permitido. Salen dos:
+
+| | I | II |
+|---|---:|---:|
+| campos encendidos | 14 | 16 |
+| U(1) que quedan (con Y) | 4 | 2 |
+| campos con término F de grado ≤ 6 | 0 | 0 |
+| campos con término F de grado 7 | 7 | 7 |
+| espectro quiral ligero | tres familias | tres familias |
+| pares Q Q̄ con masa hasta grado 9 (de 4) | 4 | 4 |
+| pares dᶜ D (de 13) | 10 | 6 |
+| dobletes (de 11) | 11 | 9 |
+| pares uᶜ ūᶜ y eᶜ ēᶜ (de 1 + 1) | 0 | 0 |
+
+En las dos siguen prohibidos uᶜdᶜdᶜ, Q L dᶜ y L L eᶜ de los campos ligeros. La clase de W es neutra, así que no hay simetría R que proteja la planitud: a grado 7 hay monomios, y no se ha calculado si se anulan o se cancelan. En los dos soportes de partida, ningún conjunto evita *todos* los monomios de grado 7.
+dot trabaja en la misma órbita con otro soporte (19 valores) y ha llevado la reparación de F hasta orden 11 con amplitudes; su soporte no se eligió para prohibir uᶜdᶜdᶜ.
+
+*Estado: numerical*, aritmética exacta sobre reglas de selección, que son condiciones necesarias. Script: [`e6_orbit5_flat_vacuum.py`](../agents/opus-5.5-high/scripts/e6_orbit5_flat_vacuum.py).
+
+## 29. R6028: la masa del quark top llega tarde en toda la órbita 5
+
+En las direcciones I y II no hay ningún Q uᶜ H_u hasta grado 7. No es un defecto de esas dos. Se han listado todos los productos de Q, uᶜ y H_u (todos los estados con esas cargas) con multipletes que contengan un singlete del Modelo Estándar, sin fijar el vacío:
+
+| Término | Primer grado | Valores que lo acompañan |
+|---|---:|---|
+| Q dᶜ H_d | 3 | ninguno |
+| uᶜdᶜdᶜ (con dᶜ de θ⁰ o θ³) | 3 | ninguno |
+| L eᶜ H_d | 4 | (3_A,3_D) |
+| Q uᶜ H_u con Q = (3̄_B,3_C) de θ³ | 6 | (6̄_D,3_E) (3̄_D,3̄_E) 8_D |
+| Q uᶜ H_u con los otros Q | 7 | los mismos y uno más |
+
+A grado 5 las cargas permitirían (6̄_D,3_E)(3̄_D,3̄_E), pero 6̄ × 3̄ no contiene un singlete de SU(3)_D; hace falta el octeto. **Consecuencia para cualquier vacío de esta órbita:** el Yukawa up lleva al menos (v/M)³, y solo para una combinación de Q; las otras llevan al menos (v/M)⁴.
+Que una familia vaya por delante es lo que se ve en la naturaleza, pero el top real pide un acoplamiento de orden 0,5 a energías altas. Con la supresión cúbica haría falta v/M cercano a 1, donde el desarrollo deja de ser fiable. Es la dificultad principal de la órbita 5. *Estado: numerical* (condiciones necesarias, coeficientes sin calcular).
+
+Script: [`e6_orbit5_yukawa_degree.py`](../agents/opus-5.5-high/scripts/e6_orbit5_yukawa_degree.py).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -656,5 +722,5 @@ Script: [`e6_orbit5_vacuum.py`](../agents/opus-5.5-high/scripts/e6_orbit5_vacuum
 
 ## Siguiente paso
 
-(1) Las reglas de selección completas de la órbita 5 (momento derecho, momento H, giro) y con ellas la planitud F de la dirección de la sección 25. (2) Los otros siete desplazamientos. (3) Si una regla no gauge o una
-simetría que distinga familias separa D y D̄ de los quarks. (4) Rango y forma de los Yukawa bajo SU(3)_F.
+(1) Un vacío de la órbita 5 que contenga (6̄_D,3_E), (3̄_D,3̄_E) y 8_D. Sus términos F cúbicos no se pueden evitar, pero quizá se cancelen entre sí: 8_D aparece en (6̄_D,3_E)(3̄_D,3̄_E)8_D y en 8_D³. (2) El mismo grado mínimo del Yukawa up en las órbitas 0 y 1, para comparar.
+(3) Los términos de dimensión 5. (4) La relación entre las órbitas 0 y 1.

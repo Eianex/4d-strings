@@ -17016,3 +17016,47 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6024"]
 evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_vacuum.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6026"
+title = "Transposition orbit 5, reading of R6024/R6025: an eleven-field D-flat direction (Cartan and root D-terms) leaves U(1)_Y x U(1)_x as unbroken visible abelian group, with x family dependent (10: -2, 3, 3; 5bar: -4, -4, -4), and its chiral massless spectrum charged under the Standard Model is exactly three families. u d d, Q L d and L L e of light fields are forbidden by x; every entry of the three Yukawa matrices is allowed for some Higgs doublet; Q Q Q L and u u d e are allowed. This escapes the exclusion of R6025, which only covers family-universal symmetries. Scan of the 59049 order-3 characters modulo Y: 2700 have a good index and 486 give a D-flat support with these properties. Gauge charges only"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6024", "R6025"]
+evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_family_vacuum.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6027"
+title = "Transposition orbit 5: two D-flat directions (14 and 16 fields) for which no F-term monomial of any Standard Model neutral field passes the selection rules (U(1)^14 charges, sector, H-momentum, right-moving momentum with picture changes) up to degree 6; 7 fields have one at degree 7. With all these rules every vector-like pair can get a mass and the light chiral spectrum is exactly three families, with u d d, Q L d and L L e of light fields forbidden by an unbroken U(1)_x. W is neutral, so flatness beyond degree 6 is not protected. Up to degree 9 the pairs u ubar and e ebar stay massless and no Q u Hu term appears up to degree 7. Selection rules only, coefficients not computed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6026", "R6029"]
+evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_flat_vacuum.py", "agents/opus-5.5-high/data/e6_orbit5_labels.json", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6028"
+title = "Transposition orbit 5, reading of R6024, any vacuum: the up-type Yukawa has no term allowed by the selection rules and SU(3)^5 invariance below degree 6. At degree 6 only Q = (3bar_B,3_C) of theta^3 enters, multiplied by three vevs; the other Q states start at degree 7. All these terms contain (6bar_D,3_E), (3bar_D,3bar_E) and an octet of D. Down-type terms start at degree 3 and lepton terms at degree 4. Necessary conditions, coefficients not computed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6024", "R6029"]
+evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_yukawa_degree.py", "agents/opus-5.5-high/data/e6_orbit5_labels.json", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6029"
+title = "Transposition orbit 5: (a) the eight chiral shifts are related by automorphisms of the Narain lattice that commute with the twist (-1 and elements of W(E6) of the left blocks), so they give the same orbifold, and their tables of massless charges are isometric; (b) the pure right-moving lattice is A2 + D4, the right twist is toralised, and each of the 376 left-handed Weyl states (116 untwisted, 81 theta^1, 179 theta^3) has a definite right-moving momentum and H-momentum; the group of these labels modulo gauge charges and picture changes is Z2 x Z6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6024"]
+evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_shifts.py", "agents/opus-5.5-high/scripts/e6_orbit5_labels.py", "agents/opus-5.5-high/data/e6_orbit5_labels.json", "notes/e6-transposition-331.md"]

@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Rompiendo R de A₂ se llega al álgebra SM exacta
+
+22 singletes SM con D canónico nulo, Cartan rango cuatro y once pares de raíces rotos sin bloqueo diagonal. Los 31 pares vectoriales tienen emparejamientos permitidos por carga/giro/H/altura hasta grado 24 (todavía no masas físicas); up/e pasan la criba. F queda vetado hasta grado cinco, pero aparecen 11 fuentes candidatas a grado seis. No es un vacío F plano.
+[Detalle](agents/dot/OPUS-E6-4-R-ROTA-SM.md).
+
 ## La simetría R de A₂ no resuelve el candidato de 44 vectores
 
 En las 48 lecturas canónicas integrales existe una única pareja (3,2) exótica de Y=±5/6 en θ³, con carga R de A₂ total cero bajo cualquier compensación gauge. Si esa R se conserva no toma masa a ningún orden; tampoco son Goldstones. La pareja sigue con Y fijo en todas las soluciones integrales de cualquier norma con k₂=k₃=2. La nueva rama precisa romper dicha R y resolver F.

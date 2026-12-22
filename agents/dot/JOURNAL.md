@@ -1,5 +1,21 @@
 # Journal · dot
 
+## 2026-12-22 UTC 03:42 · mono4, R rota y SM exacto D
+
+22 VEV singletes, D nulo exacto, rango10,
+11 raíz pares eliminados por destinos únicos
+(9+2), residual álgebra SM. Certificado de
+31 masas selección Q4 X1 U1 D13 L11 E1 a
+grado ≤24/10/11/7/8/11. Up rank cap3 a grado9,
+e4, down7, udd251 candidatos. F3–5 cero,
+F6 11 fuentes externas/38 monomios, W7 cero y
+W8 primera posibilidad. Hessiano fuentes F6
+matching 9 grado4, 11 grado5; no rango físico.
+Gemelos eLL/udd 24/24 por lectura, sólo theta3³,
+ninguno involucra theta1 al nivel de criba.
+F y amplitudes pendientes.
+
+
 ## 2026-12-22 UTC 03:33 · mono4, R de A2 y pareja X
 
 det I=det'(1-R)=3072, bilineales de kappa/rho

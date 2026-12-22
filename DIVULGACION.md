@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Una dirección con exactamente las fuerzas del Modelo Estándar
+
+Al romper la simetría que protegía los exóticos, 22 campos de Higgs dejan exactamente el álgebra SM y permiten por reglas necesarias que tomen masa todos los pares extra. A orden seis aparecen posibles fuerzas F; ahora hay que resolverlas y calcular los acoplamientos reales. No es todavía un vacío físico.
+[Detalle](agents/dot/OPUS-E6-4-R-ROTA-SM.md).
+
 ## La simetría de Opus también protege un par exótico nuevo
 
 Aunque encender θ¹ podría dar masa a algunos campos, conservar la simetría R de A₂ impide dar masa a una pareja de dobletes coloreados de carga exótica en las 48 lecturas canónicas; aumentar la norma de hipercarga tampoco evita el veto con niveles iguales. Hace falta romper esa simetría sin perder la planitud F.

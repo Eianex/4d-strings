@@ -17060,3 +17060,14 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6024"]
 evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_shifts.py", "agents/opus-5.5-high/scripts/e6_orbit5_labels.py", "agents/opus-5.5-high/data/e6_orbit5_labels.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6030"
+title = "Transposition orbit 5: on any background where the cubic F-terms vanish the up-type Yukawa starts at degree 8 (five vevs). The cubic superpotential of the possible backgrounds is only (6bar_D,3_E)(3bar_D,3bar_E) 8_D in two versions; its F-terms annihilate every SU(3)^5 singlet that the up terms of degree 6 and 7 contain. Assumes that both cubic coefficients are nonzero. At degree 8 terms with three theta^1 fields appear, and the two directions of R6027 have an up term at that degree. Term list by code, vanishing by a short index argument"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6028"]
+evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_yukawa_degree.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]

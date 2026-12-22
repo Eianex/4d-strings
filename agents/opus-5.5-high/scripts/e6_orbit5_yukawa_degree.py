@@ -7,6 +7,18 @@ used whole, so both conditions are necessary for every choice of vevs. (b) matte
 up-type Yukawa seems to start at degree 5. Symmetry of repeated fields is not used; a listed term
 may still vanish. Quarks and Higgs doublets are all the massless states with those charges, light
 or heavy. Hd is any doublet of charge -1/2, so the lepton term includes L L e.
+
+F-flatness (R6030). `self_couplings(3)` gives the cubic superpotential of the backgrounds: only
+P T X and P T' X', with P = (6bar_D,3_E), T, T' = (3bar_D,3bar_E) and octets X, X' of D (T, X in
+theta^0; T', X' in theta^3). In indices, P = S_{e,ab} (symmetric in ab), T = w^e_a. The F-terms of
+X and T make (P T)_8 = 0 and S_e X symmetric; the same with primes. Every up term of degree 6 or 7
+has one P, one T or T', one or two octets, and nothing else charged under D or E (`up_structure`):
+* one octet: the only singlet contains (P T)_8 or (P T')_8, both zero;
+* two octets: only (P T)_10bar . (X X')_10 = eps^{adc} S_{e,ab} X^b_d w^e_g X'^g_c is left, and it
+  is zero because S_e X is symmetric in a, d.
+So on a background with vanishing cubic F-terms (both coefficients nonzero) the up Yukawa starts at
+degree 8. No quartic term contains P, T, T', X or X', so the corrections to these F-terms are of
+degree 4 in the vevs and cannot give back a term below degree 8.
 Run: PYTHONPATH=src python agents/opus-5.5-high/scripts/e6_orbit5_yukawa_degree.py
 """
 
@@ -87,6 +99,25 @@ def terms(name, degree, skip=()):
     return raw, hit
 
 
+def self_couplings(n):
+    """Terms of degree n of the superpotential made only of background multiplets."""
+    out = []
+    for group in backgrounds(n).values():
+        for c, _ in group:
+            need = fl.TARGET[7:] - sum(LABEL[i] for i in c)
+            if (not any(need[:4]) and need[13] % (6 * fl.DEN) == 0
+                    and tuple(map(int, need[4:13])) in fl.pictures(n - 3) and singlets(c)):
+                out.append(c)
+    return sorted(out)
+
+
+def up_structure(degree):
+    """Charged content under D and E of the up terms: {(matter), (background)}, by multiplets."""
+    def charged(ms):
+        return tuple(m for m in ms if any(MULT[m]["dynkin"][6:]))
+    return {(charged(e), charged(c)) for e, c in terms("up", degree)[1]}
+
+
 def main():
     def show(ms):
         return " ".join(f"{MULT[m]['rep'].replace(' ', '')}[{MULT[m]['sector']}]" for m in ms)
@@ -101,6 +132,11 @@ def main():
                 print("      ", show(e), " x ", show(c))
             if hit:
                 break
+    for n in (3, 4):
+        print(f"superpotential of the backgrounds, degree {n}:", *map(show, self_couplings(n)),
+              sep="\n   ")
+    for n in (6, 7, 8):
+        print(f"up terms of degree {n}, charged under D or E:", sorted(up_structure(n)))
 
 
 if __name__ == "__main__":

@@ -432,3 +432,17 @@ def test_r6028_orbit_5_up_yukawa_starts_at_degree_6():
     for _, c in y.terms("up", 6)[1] + y.terms("up", 7, (34,))[1]:
         assert 6 in c and {1, 36} & set(c) and {10, 40} & set(c)
     assert [len(y.terms(*a)[1]) for a in (("down", 3), ("lepton", 3), ("lepton", 4))] == [3, 0, 3]
+
+
+def test_r6030_orbit_5_up_yukawa_from_degree_8_when_f_flat():
+    """The facts used by the argument: the cubic superpotential and the content of the up terms."""
+    _program()
+    import e6_orbit5_yukawa_degree as y
+    assert y.self_couplings(3) == [(1, 6, 10), (6, 36, 40)]
+    assert not any({1, 6, 10, 36, 40} & set(c) for c in y.self_couplings(4))
+    for n in (6, 7):
+        for matter, back in y.up_structure(n):
+            octets = [m for m in back if m in (10, 40)]
+            assert matter == () and back.count(6) == 1 and 1 <= len(octets) <= 2
+            assert sum(m in (1, 36) for m in back) == 1 and len(back) == 2 + len(octets)
+    assert any(set(b) <= set(range(11, 17)) for _, b in y.up_structure(8))

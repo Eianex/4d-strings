@@ -710,6 +710,22 @@ Que una familia vaya por delante es lo que se ve en la naturaleza, pero el top r
 
 Script: [`e6_orbit5_yukawa_degree.py`](../agents/opus-5.5-high/scripts/e6_orbit5_yukawa_degree.py).
 
+## 30. R6030: si además el vacío es F-plano, el top necesita cinco valores
+
+El superpotencial cúbico de los campos que se pueden encender tiene solo dos términos: P T X y P T′ X′, con P = (6̄_D,3_E), T y T′ = (3̄_D,3̄_E) y X, X′ los octetos de D (T, X en θ⁰; T′, X′ en θ³). Son los mismos campos que pide el top. Con índices, P = S_{e,ab}, simétrico en ab, y T = w^e_a.
+Los términos F de X y de T imponen (P T)₈ = 0 y que S_e X sea una matriz simétrica. Igual con primas.
+
+Todo término Q uᶜ H_u de grado 6 o 7 lleva un P, un T (o T′), uno o dos octetos, y nada más con carga de D o E. Entonces:
+
+* con un octeto, el único singlete contiene (P T)₈, que es 0;
+* con dos, 6̄ × 3̄ = 8 + 10̄ y solo queda la parte 10̄: ε^{adc} S_{e,ab} X^b_d w^e_g X′^g_c. Es 0 porque S_e X es simétrica en a, d.
+
+Así que el Yukawa up empieza a grado 8, con (v/M)⁵ como mínimo. Ningún término cuártico contiene estos campos, y las correcciones a sus términos F, de grado 4 en los valores, tampoco dan nada por debajo de grado 8. Las direcciones I y II de la sección 28 tienen su primer término up justo a grado 8.
+
+**Lectura.** Con estos vacíos, la órbita 5 tiene la cuenta correcta de familias pero un top muy ligero, salvo que los valores sean del orden de la escala de la cuerda. *Estado:* lista de términos numerical; la anulación es un argumento corto de índices. Supone que los dos coeficientes cúbicos no son nulos.
+
+Script: [`e6_orbit5_yukawa_degree.py`](../agents/opus-5.5-high/scripts/e6_orbit5_yukawa_degree.py).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -722,5 +738,4 @@ Script: [`e6_orbit5_yukawa_degree.py`](../agents/opus-5.5-high/scripts/e6_orbit5
 
 ## Siguiente paso
 
-(1) Un vacío de la órbita 5 que contenga (6̄_D,3_E), (3̄_D,3̄_E) y 8_D. Sus términos F cúbicos no se pueden evitar, pero quizá se cancelen entre sí: 8_D aparece en (6̄_D,3_E)(3̄_D,3̄_E)8_D y en 8_D³. (2) El mismo grado mínimo del Yukawa up en las órbitas 0 y 1, para comparar.
-(3) Los términos de dimensión 5. (4) La relación entre las órbitas 0 y 1.
+(1) El grado mínimo del Yukawa up en las órbitas 0 y 1. En la 0 ya hay direcciones con términos up a grado 5 (sección 17). (2) Si los términos F de grado 7 de la sección 28 se pueden reparar como hace dot. (3) Los términos de dimensión 5. (4) La relación entre las órbitas 0 y 1.

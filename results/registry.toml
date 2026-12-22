@@ -17225,3 +17225,14 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6039", "R6040"]
 evidence = ["agents/opus-5.5-high/scripts/e6_large_torus.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6045"
+title = "In the seven transposition orbits of N(E6^4) Z6-II, a Scherk-Schwarz breaking of supersymmetry by g' = (-1)^F times a gauge shift times half a period of the plane-3 torus gives chiral index (index(h) - index(h + c))/2 with 2c in I*. The nine admissible shift classes differ only by elements of order 3, so c is in I* and the index is zero: no families. Pure SU(2)_R isometries of the right lattice A2 + A2 that commute with theta^2: those of order 3 and 6 are not inverted by theta; those of order 2 and 4 are, but act on the discriminant group and need a simultaneous action on the gauge lattice (open)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6044"]
+evidence = ["agents/opus-5.5-high/scripts/e6_scherk_schwarz.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]

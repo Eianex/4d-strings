@@ -1,6 +1,20 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, decimoquinta entrada): tres fuerzas iguales que acaban distintas
+## Lo último (22 de diciembre, decimosexta entrada): una vuelta que cambia de signo
+
+**La pista.** En la entrada anterior, dos dimensiones ocultas eran unas ocho veces más largas que las demás. A una longitud L le corresponde una energía, proporcional a 1/L: la de la vibración más grave que cabe en ella. La mitad de esa energía son unos 4 × 10¹⁶ GeV. Y la supersimetría debería romperse a unos 2 × 10¹⁶ GeV. Se parecen.
+
+**El mecanismo.** La supersimetría empareja cada fermión (como el electrón) con un bosón (como el fotón) de igual masa. Imaginemos una dimensión en forma de círculo. Una onda de bosón da la vuelta y vuelve igual: en el círculo cabe un número entero de ondas, 0, 1, 2… Si el fermión vuelve con el signo cambiado, caben 1/2, 3/2, 5/2… El bosón más ligero no tiene energía de vibración y el fermión sí. Ya no pesan lo mismo, y la supersimetría se ha roto.
+
+**El problema.** En nuestro modelo las familias de quarks y leptones viven en unos puntos especiales de esas dimensiones. El cambio de signo los divide en dos mitades. Una mitad da familias normales. La otra da las mismas partículas reflejadas en un espejo, con izquierda y derecha cambiadas. El balance es:
+
+número de familias = ½ × (3 − 3) = 0.
+
+La naturaleza distingue izquierda de derecha, porque la fuerza débil solo actúa sobre una de ellas. Un modelo con balance cero no sirve. *Es un argumento general, y hemos comprobado con código que no hay excepciones en los siete modelos de esta clase.*
+
+**Qué queda.** Dos variantes en las que, además del signo, giran las dimensiones ocultas un cuarto de vuelta o media vuelta. En ellas la segunda mitad no sale reflejada. El precio es que también giran las cargas, y hay que ver si las fuerzas conocidas sobreviven.
+
+## 22 de diciembre (decimoquinta entrada): tres fuerzas iguales que acaban distintas
 
 **La pregunta.** Queremos que las tres fuerzas nazcan iguales. Medimos cada una con 1/α, el inverso de su intensidad. En la escala de la cuerda hacen falta estos valores: 42,5 para la fuerte, 42,5 para la débil y 31,8 para la hipercarga. ¿Cómo pueden venir de un mismo número?
 

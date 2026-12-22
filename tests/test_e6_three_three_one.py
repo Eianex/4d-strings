@@ -518,3 +518,16 @@ def test_r6044_large_torus_split():
     # slope in V from the six-dimensional index against the fitted closed form of R6039
     slope = a.PI / 3 * (7.8 - 15) / a.DET
     assert abs(slope + (a.et.closed(60) - a.et.closed(50)) / 20) < 1e-6
+
+
+def test_r6045_no_order_two_shift_and_r_twists():
+    """Admissible shifts differ by order 3 only; theta inverts R-twists of order 2 and 4 only."""
+    import json
+    _program()
+    import e6_scherk_schwarz as a
+    m = a.es.model(json.loads(a.es.DATA.read_text())[0])
+    assert a.torsion(m) == (9, {3})
+    det, n, found = a.right(m)
+    assert (det, n) == (9, 288)
+    assert {k[0] for k in found if k[2]} == {1, 2, 4}
+    assert not any(k[3] for k in found if k[2] and k[0] > 1)

@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Tres posibles fuerzas F y una masa ya demostrada
+
+En una variante de 19 campos, las fuerzas F no aparecen hasta grado siete. Una de las tres fuentes tiene una masa cúbica demostrada por el operador de cuerda; otras dos requieren comprobar sus cuárticos. Si esos acoplamientos existen, pueden corregirse las tres fuentes a primer orden.
+[Detalle](agents/dot/OPUS-E6-4-F7-REPARACION.md).
+
 ## Una de las fuerzas F necesita una reparación nueva
 
 Tras comprobar los momentos internos de las cuerdas, las masas candidatas arreglarían como máximo nueve direcciones. Las fuentes gauge posibles tienen diez incluso descontando una identidad. No basta el argumento genérico: hay que comprobar las amplitudes físicas o cambiar la dirección.

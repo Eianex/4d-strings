@@ -1,5 +1,22 @@
 # Journal · dot
 
+## 2026-12-22 UTC 03:53 · 19 VEV, F7 y cúbico físico
+
+Rota R, rango10 D, 11 pares raíz eliminados
+en una pasada, SM exacto. 31 masas criba
+grado≤24/18/18/17/17/18. F3–6 vetos,
+F7 3 externas (57,61,100), W≤7 veto.
+Hessiana aislada 74→57 y 70→61 cuárticos
+ambos con 51,80; 91→100 cúbico con 38.
+Cúbico comprobado no nulo: α fijo puro
+left norma2, q91·α=-1, q91+α=-q100,
+suelo torcido izda/dcha, operador de red
+invertible, espín H2 trasladado y target
+proyectado único. Dos cuárticos Gram tetraedro
+y left twists order2, amplitudes pendientes.
+Reparación F7 condicional a ellos, no todo orden.
+
+
 ## 2026-12-22 UTC 03:47 · F6 refinado
 
 38 F6 pasan SU3^5 exacto y momento derecho en

@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Soporte de 19 VEV: tres F7 y primera masa física no nula
+
+SM exacto D canónico, sin fuentes F hasta grado seis, tres F7 con columnas Hessianas aisladas. La masa cúbica de una fuente se prueba no nula por traslación de un peso del módulo torcido mediante raíz fija pura izquierda. Dos cuárticos quedan por calcular; si son no nulos permiten reparar F a ese orden, no a todo orden.
+[Detalle](agents/dot/OPUS-E6-4-F7-REPARACION.md).
+
 ## Las 11 fuentes F6 no se reparan mediante la Hessiana genérica sencilla
 
 Los 38 términos pasan contracción SU3^5 y momentos derechos. Pero el grafo Hessiano baja a rango≤9; Ward elimina una dimensión de fuente y el espacio de tensores gauge de W6 tiene rango10. Hace falta estructura de las amplitudes o un soporte diferente.

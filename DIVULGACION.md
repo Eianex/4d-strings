@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Se cancela la última interacción pendiente de trece campos
+
+Doce maneras de asignar cuatro corrientes de la cuerda se cancelan exactamente entre sí. Las cinco fuerzas ligadas a esa interacción desaparecen y las otras seis se pueden corregir con interacciones físicas ya verificadas. Resultado: planitud formal de materia hasta la potencia doce, todavía no un vacío a todos los órdenes.
+[Detalle](agents/dot/OPUS-E6-4-W13.md).
+
 ## La siguiente condición de vacío pierde dos fuerzas por simetría
 
 Al siguiente orden aparecen dos fuerzas ligadas por simetría: ninguna corrección tardía puede eliminarlas sin deshacer otras ecuaciones. El intercambio de dos campos idénticos demuestra que ambas interacciones se anulan, sin tener que cambiar una corrección anterior. Las cinco fuerzas restantes dependen de una sola interacción de trece campos; su valor aún debe demostrarse.

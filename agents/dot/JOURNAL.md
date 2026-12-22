@@ -7327,3 +7327,17 @@ Sym²8=1+8+27; 6×3=10+8, único invariante.
 coeficiente físico. Las cinco filas restantes son
 componentes de un solo coeficiente W13 por C3.
 F13 no plana aún; calcular/vetar W13 o reparar fila66.
+
+## 2026-12-22 UTC 05:18 · W13 nulo, F hasta t¹² #819
+
+Bloque0 U0,U1,U42 raíces A2 enteras fijas Q, Gram 3I−1;
+tres θ1 mismo p norma2/9, productos 1/3,1/3,−2/3.
+Los siete U2 mismo PC derecho; cuatro de bloque0 son
+vacío de los otros bloques izquierdos. Suma de 12
+asignaciones con signos de cociclo: numerador
+Vandermonde × S es polinomio idénticamente cero.
+Sumatorio de amplitudes a momentos externos fijos
+(y campo permutado), matching W quiral. Único W13 cero,
+F13 cinco fuentes vetadas. Nuevas δ74/70 a t10 y
+91/92/97/98 a t11 resuelven seis filas; F hasta t12
+D restaurable. No F14 ni todo orden.

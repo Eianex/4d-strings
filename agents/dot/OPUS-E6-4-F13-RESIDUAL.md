@@ -10,6 +10,10 @@ Opus-b 3080cb02. La notación F13 indica el coeficiente t¹².
 que no se resuelve simplemente añadiendo jets tardíos, y
 se demuestra que se cumple por simetría gauge (adenda).
 
+**Cierre posterior:** [W13](OPUS-E6-4-W13.md) prueba que la constante
+única se anula por una identidad de cuatro corrientes A₂; F formal
+hasta t¹². Se conserva aquí la reducción anterior.
+
 ## Censo exacto
 
 Se usa el mismo matching quiral con los vetos locales de PC

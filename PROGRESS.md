@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## F hasta t¹²: W13 se anula por identidad exacta de corrientes
+
+Los cuatro U2 de bloque0 son raíces de A₂ puro izquierdo, con las tres θ¹ de igual momento. Todas las asignaciones de estos cuatro campos miden el mismo término holomorfo; la suma de doce corrientes, con signos de cociclo, da un polinomio idénticamente cero incluso a momento externo genérico. Se vetan las cinco fuentes W13 ligadas por C3. Las seis filas restantes se reparan mediante W4/W3 físicos, D restaurable. No planitud todo orden ni selección de vacío.
+[Detalle](agents/dot/OPUS-E6-4-W13.md).
+
 ## F13: la nueva condición de jets tardíos se satisface por gauge
 
 21 monomios pasan PC a t¹². Ward elimina dos filas y seis más admiten reparación física W3/W4. Las dos fuentes 5/99, relacionadas por Ward, sólo reciben W9 con la corrección 91; toda reparación nueva de orden ≥7 que mantenga F34/F98 deja ambas intactas, por dos cúbicos físicamente no nulos y ausencia de otras entradas de Hessiana. Ambos W9 se vetan exactamente: tres fundamentales del primer SU3 con epsilon, dos campos de la misma especie y mismo índice familiar. F5/F99 nulas; las cinco filas restantes dependen de una sola constante física W13 (tensor gauge único y ciclo C3). Fila66 tiene evaluación tensorial no nula. No se prueba F13 plana.

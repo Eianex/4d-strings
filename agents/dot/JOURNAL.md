@@ -7353,3 +7353,18 @@ un único par triple neutro ligado por Q. Fusión no nula,
 margen absoluto >=1/3 todos cortes. Integral positiva tras
 simetrizar 54/76, f100≠0 y δ91 t5≠0 en jet actual.
 F formal hasta t12 sin cambio; F14 cruzada relevante.
+
+## 2026-12-22 UTC 05:29 · F14 Cartan degenerado #819
+
+Censo affine pivote11/libres8 reproduce 10 W14,
+nuevos jets t10/t11 no alteran t13. W14 fila9
+misma identidad A2 cuatro corrientes; fila65 W11
+×U0U1U42 veto gauge. W3 8/12(t12) reparan13/14.
+Ward liga45/49. Col16(t8) induce F79 via δ91(t5)
+no nula, además del W7 físico deseado. Etiquetas
+2/79 contienen Cartan familiar de dimensión2.
+U16,T91→H23, U33,T96/19→H31, U10,T18/104→H12.
+Cúbicos U3/θ3 no nulos. F2 obliga δ10/19=0;
+F79 δ96 no liquida H23. No basta 16(t8)+jets t12;
+otras columnas t9/t8 o W14 veto pendientes. No F14
+plana ni no-go general.

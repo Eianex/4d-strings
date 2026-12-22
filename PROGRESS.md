@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## F14: el Cartan familiar tiene dos componentes, no una fila
+
+Diez W14 tras las reparaciones t¹². La identidad A₂ anula fila9 también a grado14, gauge anula65 y W3 físicos reparan13/14. Queda un par45/49 ligado por Ward. La reparación 16 a t⁸ cruzada con δ91 no nula genera fuente en Cartan familiar de θ³; no la elimina la Hessiana cúbica tardía al resolver también ambos Cartans U3. Necesitamos otra libertad de jets o vetar las tres W14. No F14 plana ni no-go general.
+[Detalle](agents/dot/OPUS-E6-4-F14-RESIDUAL.md).
+
 ## La fuente física F100 de W7 es no nula
 
 Diez bloques PC D₄ con las fases de corriente y cociclo suman el polinomio izquierdo simetrizado; tres cortes pares dan una única órbita anti neutra y la integral es convergente y positiva. Se certifica que la reparación δ91 a t⁵ no es cero, dato que importa al reparar F14. Planitud hasta t¹² sin cambio.

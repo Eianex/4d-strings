@@ -128,7 +128,7 @@ def transposition(j, fields, right, Q, H, K):
     print("adjoint-pair phase +1; spectator U^3 -1; block0 U^3 +1 under T",flush=True)
 
 
-def gauge_species(j, fields):
+def gauge_species(j, fields, complete=False):
     _,groups,*_=one(j,expected_roots=30)
     G=sp.Matrix(j[2].tolist())
     H=sp.Matrix.vstack(*(h for _,_,h in groups))
@@ -187,7 +187,7 @@ def gauge_species(j, fields):
     # Group1 epsilon and symmetric family T imply an antisymmetric
     # polynomial in identical E's, identically zero.
     print("repeated-species gauge veto W7 rows55/59 and W11 row65",flush=True)
-    return rep
+    return (desc,N,H) if complete else rep
 
 
 def mitm(screen, weight):

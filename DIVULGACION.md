@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## El siguiente orden distingue dos fuerzas que parecían una
+
+La nueva criba deja dos fuentes ligadas por simetría. Una corrección sencilla podría cancelarlas, pero genera otra fuerza en dos componentes del grupo familiar. Tratarlas como un solo campo daría una solución falsa. Queda probar otra reparación o el cero de tres interacciones.
+[Detalle](agents/dot/OPUS-E6-4-F14-RESIDUAL.md).
+
 ## Una corrección anterior es físicamente necesaria
 
 Al sumar diez posibilidades con sus fases exactas, otra interacción de siete campos tiene una integral de cuerda finita y estrictamente no nula. La corrección que cancelaba esa fuerza no puede ponerse a cero a voluntad al estudiar los órdenes siguientes.

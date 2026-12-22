@@ -17137,3 +17137,58 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6020", "R6021", "R6035"]
 evidence = ["agents/opus-5.5-high/scripts/e6_gaugino_lepton.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6037"
+title = "Local picture-changing rule of model dot (issue 823, commit f548b7ba), reproduced with separate code and applied to both three-family theories. Orbit 5, any vacuum: Q u Hu and u u d e start at degree 8 and Q Q Q L at 7, which sharpens the lower bounds of R6028 and R6031 without using F-flatness. Orbit 0, one k_Y = 10/3 reading: the degree-5 up-type terms all survive, so the up Yukawa needs two vevs there against five in orbit 5. Necessary conditions only"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6028", "R6031", "R6033"]
+evidence = ["agents/opus-5.5-high/scripts/e6_local_pictures.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6038"
+title = "Transposition orbit 0 with supersymmetry broken at high scale as in R6036: the seesaw with the SU(2) x U(1) gauginos gives one neutrino a mass (g^2 + g_Y^2) v^2 x^2 / (2 m), 0.07 eV x^2 for m = 1e14 GeV and 0.007 eV x^2 for 1e15 GeV, with x the overlap of the light Higgs with the scalar partner of the lepton doublet. Order of magnitude of the atmospheric mass for m near 1.5e14 GeV. One neutrino only, supersymmetry breaking assumed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6036"]
+evidence = ["agents/opus-5.5-high/scripts/e6_gaugino_lepton.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6039"
+title = "Transposition orbit 0, k_Y = 10/3, first shift: one-loop string thresholds (Kaplunovsky formula, exact partition function, full integral over the fundamental domain). At the rational point they shift alpha_1^-1 - alpha_2^-1 by +0.031, against the -5 to -12 that the Standard Model running needs with supersymmetry broken at 1e15 GeV or above; colour and weak SU(3) get equal thresholds. The theta^2 sector depends on two complex moduli of plane 3; for two of the three hypercharges of each reading a two-torus volume 31 to 71 times the initial one would give the needed shift (closed form fitted up to volume 4 and extrapolated). Nothing fixes that volume and perturbativity there is not checked"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6024", "R6036"]
+evidence = ["agents/opus-5.5-high/scripts/e6_thresholds.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6040"
+title = "Transposition orbit 0: with the Standard Model below m_S and the full spectrum of the model above (b2 - b3 = 2), alpha_2 = alpha_3 at the string scale M_s = 4e17 GeV fixes m_S near 2e16 GeV, close to the 1e15 to 1e16 GeV that the tau mass of R6036 needs. One unit of 1/alpha changes m_S by a factor 30. alpha_1^-1 misses by 10.7 units and needs a large threshold. One loop, all extra states at m_S"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6036", "R6039"]
+evidence = ["agents/opus-5.5-high/scripts/e6_scales.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6041"
+title = "Transposition orbit 5: no D-flat direction found with exactly three chiral families, light u d d forbidden and an unbroken R-symmetry that charges W. Of the 59049 order-3 characters that charge W, 10098 pass the three-family index (375 Weyl orbits); 315 orbits leave extra chiral fields on every D-flat support, and the other 60, combined with all compatible characters of order 2, 3 and 6 and with order-9 characters that charge W, give 6791 three-family supports, all with some light u d d allowed. Together with R6035: baryon protection is always of R type in orbit 0 and never in orbit 5, within the symmetries scanned. Characters that see W only at order 27 or higher are not covered"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6026", "R6035"]
+evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_r_symmetry.py", "notes/e6-transposition-331.md"]

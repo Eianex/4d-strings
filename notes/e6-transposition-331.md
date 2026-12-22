@@ -806,6 +806,90 @@ Un coeficiente c_ij que dependa del multiplete, por ejemplo por intercambio de e
 
 *Estado: heuristic.* La neutralidad del operador es exacta. El tamaño es un modelo de juguete con dos dobletes de cada carga. No se ha calculado cómo se rompe la supersimetría ni si ⟨ν⟩ ≠ 0 es estable. En la literatura es conocido que un valor del sneutrino mezcla leptones y gauginos en el MSSM, y que las masas de tipo down pueden venir de H_u conjugado, allí por lazos (Dobrescu y Fox, arXiv:1001.3147). Aquí el gaugino es el pesado del SU(3) débil.
 
+## 37. R6037: la regla local de dot, en las dos órbitas
+
+dot ha afinado las secciones 29 y 31 (commit f548b7ba, issue #823). Cada cambio de *picture* actúa sobre un campo concreto y necesita ahí un polo simple: una raíz α con p·α + rᵢ = −1. No basta con que la suma total cuadre. Con otra implementación se obtienen los mismos primeros grados, y se ha aplicado la regla a la órbita 0:
+
+| Operador, en cualquier vacío | Órbita 5, antes | Órbita 5, regla local | Órbita 0 (k_Y = 10/3), antes | Órbita 0, regla local |
+|---|---:|---:|---:|---:|
+| Q uᶜ H_u | 6 | **8** | 5 | **5** |
+| Q dᶜ H_d | 3 | 3 | 3 | 3 |
+| L eᶜ H_d | 4 | 4 | 5 | 5 |
+| uᶜdᶜdᶜ | 3 | — | 5 | 5 |
+| uᶜuᶜdᶜeᶜ | 5 | **8** | — | — |
+| Q Q Q L | 7 | 7 | — | — |
+
+(— : no recalculado.) En la órbita 5 el top necesita cinco valores en cualquier vacío, sin usar la planitud F de la sección 30. En la órbita 0 bastan dos: pasan la regla los 36 términos de grado 5 de la lectura estudiada. La diferencia entre los dos modelos queda más clara que antes. También cae el operador uᶜuᶜdᶜeᶜ de grado 5 que preocupaba en la sección 31.
+
+dot ha demostrado además (commit 457c5685) que dos de las fuentes de grado 7 de la dirección I tienen coeficiente físico no nulo, y que los dos cúbicos que supone la sección 30 tampoco se anulan. La dirección I queda descartada salvo correcciones de los valores que empiecen a orden dos.
+
+*Estado: numerical* (condiciones necesarias; una lectura de color y débil en la órbita 0). Script: [`e6_local_pictures.py`](../agents/opus-5.5-high/scripts/e6_local_pictures.py).
+
+## 38. R6038: con la misma escala, un neutrino con masa del tamaño observado
+
+En la sección 36 el Higgs ligero puede contener una parte x de los dobletes escalares que acompañan a los leptones, porque nada los distingue una vez rota la supersimetría. Entonces los gauginos ordinarios de SU(2) × U(1), de masa m, dan masa a un neutrino. Es el balancín de gauginos, conocido en el MSSM con sneutrinos encendidos:
+
+    m_ν = (g² + g_Y²) v² x² / (2m),   v = 174 GeV.
+
+| m | m_ν / x² |
+|---|---:|
+| 10¹⁴ GeV | 0,07 eV |
+| 10¹⁵ GeV | 0,007 eV |
+| 10¹⁶ GeV | 0,0007 eV |
+
+La oscilación atmosférica pide al menos un neutrino de unos 0,05 eV, es decir, m ~ 1,5 · 10¹⁴ GeV con x ~ 1. El tau de la sección 36 pide 10¹⁵ a 10¹⁶ GeV para otras dos masas (⟨ν⟩ y la del adjunto). Hay un factor diez o más entre ambas, que tendría que explicar la ruptura de supersimetría. Solo da masa a un neutrino; el segundo que exigen los datos no sale aquí. *Estado: heuristic.*
+
+## 39. R6039: cuánto corrige la cuerda las constantes de acoplo en la órbita 0
+
+Con supersimetría rota a 10¹⁵–10¹⁶ GeV, α₁⁻¹ queda por debajo de α₂⁻¹ (en 5 a 8 unidades a esa escala, y en 12 si el Modelo Estándar sigue solo hasta la escala de la cuerda). Se han calculado las correcciones a un lazo de toda la torre de estados (fórmula de Kaplunovsky, hep-th/9205070 y su errata hep-th/9205068), con la función de partición exacta integrada sobre el dominio fundamental.
+
+* **Control.** Las diferencias de b leídas de la función de partición coinciden con las del espectro sin masa: 21 para Y y 15 para cada SU(3).
+* **En el punto racional**, el de partida: la corrección a α₁⁻¹ − α₂⁻¹ es **+0,031**. Unas 200 veces demasiado pequeña y del signo contrario.
+* **Color y débil no se separan nunca** por este efecto (igualdad hasta 10⁻¹⁴). El hueco entre α₂ y α₃, de 1 a 3 unidades, se cierra con los exóticos (sección 40).
+* **Hay dos módulos complejos** en el plano 3, vistos solo por el sector θ². Si el dos-toro crece hasta un volumen V veces el inicial, la corrección crece casi en proporción a V. Para dos de las tres hipercargas de cada lectura, el signo es el necesario:
+
+| corrección a α₁⁻¹ − α₂⁻¹ | V | estados de momento desde |
+|---:|---:|---|
+| −5 | 31 | 0,26 M_s |
+| −8 | 48 | 0,20 M_s |
+| −12 | 71 | 0,17 M_s |
+
+La forma cerrada en V está ajustada a los números hasta V = 4, no demostrada, y la tabla la extrapola. **Lectura:** la unificación con supersimetría alta es posible en este modelo solo si dos dimensiones internas son entre 5 y 9 veces más largas que las demás, y hoy nada fija ese tamaño. No se ha comprobado que la teoría siga siendo perturbativa ahí. Los valores de los campos encendidos aportan menos de una unidad (*heuristic*).
+
+*Estado: numerical* para las integrales (error 10⁻⁴), primer desplazamiento, antes de encender campos y de romper la supersimetría. Script: [`e6_thresholds.py`](../agents/opus-5.5-high/scripts/e6_thresholds.py).
+
+## 40. R6040: color y débil sí se juntan, y fijan la escala de supersimetría
+
+La cuerda da el mismo umbral a color y débil (sección 39), así que su encuentro en la escala de la cuerda es una condición limpia. Se usa el Modelo Estándar hasta m_S y el contenido completo del modelo por encima (b₂ − b₃ = 2, igual en los vacíos de las secciones 17 y 19). Con M_s = 5,27 · 10¹⁷ g_s GeV (hep-th/9205070) y nivel 2 sale
+
+    M_s ≈ 4 · 10¹⁷ GeV,   α₂⁻¹ = α₃⁻¹ ≈ 42,5,   **m_S ≈ 2 · 10¹⁶ GeV**.
+
+El tau (sección 36) pedía 10¹⁵–10¹⁶ GeV y el protón un mínimo más bajo. Son tres condiciones independientes que caen en la misma zona. No es una predicción firme: una unidad de error en α₂⁻¹ − α₃⁻¹, por ejemplo por dos lazos o por exóticos con masas distintas, cambia m_S en un factor 30. El error de α₃ medida la mueve solo entre 1,6 y 2,7 · 10¹⁶.
+
+**α₁ no encaja sola.** En ese punto α₁⁻¹ ≈ 31,8: faltan 10,7 unidades, que pedirían V ~ 60 en la sección 39. Es el coste principal de este escenario. *Estado: heuristic* (un lazo, todos los exóticos a m_S). Script: `breaking_scale` en [`e6_scales.py`](../agents/opus-5.5-high/scripts/e6_scales.py).
+
+**Tres salidas para α₁, ninguna cerrada.**
+
+1. *Otra hipercarga.* No ayuda. El Modelo Estándar solo, llevado hasta la escala de la cuerda, pide k_Y ≈ 2,5 con k₂ = 2. El mínimo de la órbita 0 es 10/3 y las demás son mayores (sección 33).
+2. *El toro grande* de la sección 39. Los dos módulos del plano 3, M_0 y M_1, están encendidos en el vacío de la sección 17 y no reciben potencial a ningún orden mientras la supersimetría aguante. El tamaño es libre: ni prohibido ni explicado. Falta ver si la expansión es fiable con V ~ 60.
+3. *Adjuntos más ligeros.* Dos tripletes débiles y dos octetos de color no tocan b₁ y suben las otras dos. Es la idea de Bachas, Fabre y Yanagida (hep-th/9510094), y el modelo tiene justo dos de cada. Las tres fuerzas se juntan a 4,4 · 10¹⁷ GeV con los tripletes a 1,7 · 10⁹ GeV y los octetos a 4 · 10¹¹ GeV, si solo esos campos están por debajo de la cuerda. La simetría R prohíbe sus masas, así que serían del orden de la ruptura. Pero el tau de la sección 36 pide un adjunto débil pesado. Harían falta masas muy distintas dentro del mismo multiplete o entre las dos copias. No se ha resuelto.
+
+## 41. R6041: en la órbita 5 la protección del protón no puede ser de tipo R
+
+Las direcciones I y II se levantan a grado 7 porque W es neutro. Se ha buscado una dirección D-plana de la órbita 5 con tres familias exactas, uᶜdᶜdᶜ ligeros prohibidos y una simetría R que proteja la planitud F.
+
+* La clase de W tiene orden 3 en el grupo de etiquetas (Z¹¹ × Z₂ × Z₆ módulo cambios de *picture*). De los 59 049 caracteres de orden 3 que cargan W, 10 098 dan tres familias, en 375 órbitas de Weyl.
+* En 315 de ellas incluso el mayor soporte D-plano deja campos quirales de más.
+* Las otras 60, combinadas con los demás caracteres compatibles de orden 2, 3 y 6 y con los de orden 9 que cargan W, dan 6791 soportes con tres familias exactas. **Todos permiten algún uᶜdᶜdᶜ ligero** (1 o 2 de 9), y también Q L dᶜ y L L eᶜ.
+
+> Las dos teorías con tres familias son opuestas. En la órbita 0, la simetría que protege al protón y deja masa a los quarks es siempre de tipo R (R6035). En la órbita 5 no lo es nunca, dentro de lo recorrido.
+
+En la 5, la protección sobreviviría a la masa de los gauginos, pero el vacío pierde la razón por la que sería plano a todo orden.
+
+**El top por el otro Higgs.** Q uᶜ H_d† con un solo valor (sin conjugar) es neutro bajo todas las etiquetas. Es el término de orden más bajo, y en I y II el campo necesario ya está encendido. Su tamaño sería (m_S/M)(v/M). Para el top haría falta m_S ~ M, y ningún intercambio de gauginos lo genera. No arregla la dificultad de la sección 37.
+
+*Estado: numerical.* Clases e índice exactos, soportes D-planos con un programa lineal en coma flotante. No cubre caracteres que vean W solo a orden 27 o mayor. Script: [`e6_orbit5_r_symmetry.py`](../agents/opus-5.5-high/scripts/e6_orbit5_r_symmetry.py).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -818,4 +902,4 @@ Un coeficiente c_ij que dependa del multiplete, por ejemplo por intercambio de e
 
 ## Siguiente paso
 
-(1) Si los umbrales de la cuerda de este modelo pueden dar 5 a 8 unidades de 1/α, y con qué signo: dependen de los sectores que conservan más supersimetría. (2) Los coeficientes c_ij de la sección 36, que darían el muón y el electrón. (3) Si hay en la literatura o en el modelo una razón para ⟨ν⟩ ≠ 0. (4) En la órbita 5, una dirección con U(1)_x y una simetría R.
+(1) El espectro de los adjuntos débiles y de color cuando la supersimetría se rompe: si una copia puede ser ligera y la otra pesada (sección 40). (2) Si la teoría sigue siendo perturbativa con V ~ 60 en el plano 3. (3) Los coeficientes c_ij de la sección 36. (4) La amplitud de un Yukawa up de grado 5 de la órbita 0.

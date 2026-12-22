@@ -1,6 +1,30 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, undécima entrada): otra manera de dar masa al tau
+## Lo último (22 de diciembre, duodécima entrada): ¿se juntan las tres fuerzas?
+
+**Las fuerzas cambian con la energía.** La intensidad de cada fuerza se mide con un número, α. Es más cómodo usar su inverso, 1/α: cuanto mayor es, más débil es la fuerza. Al subir la energía, los tres valores de 1/α cambian despacio, porque el vacío está lleno de partículas virtuales que apantallan o refuerzan las cargas. Una teoría de cuerdas pide que las tres fuerzas partan del mismo valor en la escala de la cuerda, unos 4 × 10¹⁷ GeV en nuestro modelo.
+
+**El cálculo.** Usamos las partículas conocidas hasta una energía m_S, donde se rompe la supersimetría, y a partir de ahí todas las del modelo. Preguntamos qué m_S hace coincidir la fuerza fuerte y la débil. La respuesta es 2 × 10¹⁶ GeV. En ese caso, en la escala de la cuerda:
+
+- fuerza fuerte: 1/α = 42,5;
+- fuerza débil: 1/α = 42,5;
+- fuerza de la hipercarga (la parte del electromagnetismo que se mezcla con la débil): 1/α = 31,8.
+
+Faltan 42,5 − 31,8 = 10,7 unidades. *Estimación a primer orden.*
+
+**Lo bueno.** La masa del tau, por un camino sin relación con este, pedía entre 10¹⁵ y 10¹⁶ GeV. Que dos preguntas distintas den casi la misma energía es una pista interesante. No es una prueba: un pequeño error en las fuerzas mueve mucho ese número.
+
+**Lo malo.** La tercera fuerza no encaja. La cuerda tiene infinitas vibraciones pesadas, y también corrigen las fuerzas. Las hemos sumado todas: dan 0,03 unidades, cuando faltan casi 11. *Comprobado con código.*
+
+**Una posible salida.** Las seis dimensiones ocultas no tienen por qué ser iguales de largas. Si dos de ellas fueran unas ocho veces más largas que ahora, habría muchas más vibraciones ligeras y la corrección crecería lo suficiente. El modelo lo permite, pero no lo explica.
+
+**Un regalo: el neutrino.** Hay un mecanismo conocido, el balancín, en el que un neutrino pesa poco porque se mezcla con algo muy pesado: cuanto más pesa uno, menos pesa el otro. La cuenta es, más o menos,
+
+masa del neutrino ≈ (174 GeV)² / (2 × masa pesada), por un factor 0,5.
+
+Con una masa pesada de 1,5 × 10¹⁴ GeV: 174² = 30 276; entre 3 × 10¹⁴ da 1,0 × 10⁻¹⁰ GeV; por 0,5, unos 0,05 eV. Es lo que miden los experimentos para la mayor diferencia entre neutrinos. *Estimación: sale para un neutrino, y los datos exigen al menos dos con masa.*
+
+## 22 de diciembre (undécima entrada): otra manera de dar masa al tau
 
 **El atasco.** En el modelo antiguo, el término que da masa al electrón y el que deshace el protón llevan las mismas etiquetas. Si permites uno, permites el otro. Quedaba buscar una masa que no pasara por ahí.
 

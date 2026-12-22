@@ -4,6 +4,62 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (vigésima segunda entrada) · Frente B: por qué el punto antiguo es inestable, y por qué ese fallo no se repite en la zona buena
+
+**La idea.** En la entrada anterior vimos que el punto donde habíamos calculado el modelo está al borde de los taquiones, las partículas que avisan de una inestabilidad. Queríamos saber si era mala suerte o si había una razón.
+
+**Qué salió.**
+- **Hay una razón, y es una simetría (R6060).** En ese punto la forma interna es tan simétrica que las partículas vienen en parejas opuestas. Si al deformar el espacio una sube de masa, su pareja baja lo mismo. *Demostrado con aritmética exacta, a primer orden, en seis familias de modelos.*
+- **Por eso no se salva ninguno (R6061).** En los 25 modelos con tres familias que hemos mirado, las 16 deformaciones posibles crean un taquión. El punto es un paso de montaña, no el fondo de un valle. *Comprobado con código.*
+- **En la zona buena falta justo la pieza que causa el problema (R6062).** La inestabilidad viene de 9496 términos que unen tres partículas ligeras. En la zona sin taquiones no queda ninguno en un punto cualquiera, porque en todos entra una partícula que allí es pesada. *Comprobado con código qué permiten las reglas.*
+
+| | punto antiguo | zona sin taquiones |
+|---|---|---|
+| deformaciones seguras | 0 de 16 | todas, si son pequeñas |
+| términos entre tres partículas sin masa | 9496 | 0 |
+| términos entre cuatro | sin calcular | sin calcular |
+
+**Qué significa.** La zona buena ha pasado la siguiente prueba de estabilidad. No es la última: falta el término que une cuatro partículas, que es el que decide. Tampoco sabemos dónde acabaría el modelo si se deja caer desde el punto antiguo.
+
+**Lo que corregimos.** Habíamos dicho que un modelo hermano, el 42, tenía cuatro deformaciones seguras. No las tiene: habíamos olvidado un grupo de partículas.
+
+**Qué viene.** Rehacer en la zona buena la cuenta de las masas de quarks y leptones, y buscar el modelo supersimétrico de partida.
+
+**Registro:** R6060 a R6062; corregidos los textos de R6048 y R6050. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 55. Informe: [estabilidad](agents/opus-5.5-high/reports/tree-stability.md).
+
+## 22 de diciembre de 2026 (vigésima primera entrada) · Frente B: el modelo de tres familias no estaba en un sitio estable, y hemos encontrado uno sin taquiones
+
+**La idea.** Teníamos un modelo con tres familias completas y sin supersimetría. Faltaba saber si aguanta cuando se mueve la forma del espacio interno y cuando se añaden efectos cuánticos.
+
+**La mala noticia.**
+- **El punto donde lo habíamos calculado está al borde del precipicio (R6054).** Allí no hay taquiones, pero cualquier cambio de forma, por pequeño que sea, crea uno. Les pasa a los 40 modelos de esta familia que habíamos dado por buenos en ese punto. *Comprobado con código, a primer orden.*
+- **Su energía del vacío es negativa (R6053):** −0,0323 en unidades de la cuerda. *Comprobado con código, a un lazo.*
+
+**La buena noticia (R6057).**
+- **Hay otra región sin taquiones, y es grande.** Rodea un límite en el que la supersimetría vuelve. Allí el gravitino, la compañera del gravitón, es ligero. Si pesa menos de 0,35 veces la masa de la cuerda, no puede haber ningún taquión. *Es un argumento corto apoyado en listas comprobadas con código.*
+- **Las tres familias siguen ahí**, con las cargas correctas y la misma proporción 5/3 entre las fuerzas. *Comprobado con código en dos puntos.*
+- **Sobran menos partículas:** 288 o 280 fermiones, en lugar de 400.
+
+| | antes | ahora |
+|---|---:|---:|
+| fermiones sin masa | 400 | 288 |
+| familias netas | 3 | 3 |
+| parejas sobrantes de leptones | 20 | 10 |
+| parejas sobrantes de antiquarks down | 14 | 10 |
+| posibles Higgs | 39 | 23 |
+
+**Lo que no hemos conseguido (R6058).** No hemos encontrado una forma donde el modelo se quede quieto. La energía del vacío tiene puntos planos, pero los seis que hemos visto son como un paso de montaña: estables en unas direcciones e inestables en otras. *Comprobado con código, a un lazo; la búsqueda no es completa.* Además el dilatón, que fija la intensidad de las fuerzas, también se mueve. *Todavía no hay un vacío estable.*
+
+**Masas (R6055).** Las reglas de simetría permiten una masa grande para el quark top y para casi todas las parejas que sobran. Quedan sin resolver un quark up, una pareja exótica de quarks y la estabilidad del protón. *Comprobado con código qué está permitido; no se ha calculado ninguna masa, y la cuenta es del punto antiguo.*
+
+**Los hermanos (R6056).** Los 40 modelos son en realidad nueve. Solo dos tienen todo lo bueno, el 610 y el 629, y el 610 es el más sencillo. *Comprobado con código.*
+
+**Qué significa.** El modelo parece ser uno supersimétrico en el que la supersimetría se rompe por el tamaño de una dirección interna (R6059). *Argumento físico.* Si es así, debería existir un modelo de partida más simple. No sabemos cuál es.
+
+**Qué viene.** Encontrar ese modelo de partida.
+
+**Registro:** R6053 a R6059. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 51 a 54. Informes: [energía](agents/opus-5.5-high/reports/vacuum-energy.md), [masas](agents/opus-5.5-high/reports/yukawa-610.md), [hermanos](agents/opus-5.5-high/reports/no-susy-sweep.md), [región](agents/opus-5.5-high/reports/region-610.md).
+
 ## 22 de diciembre de 2026 (vigésima entrada) · Frente B: el modelo de tres familias resiste la revisión, y sus cargas eléctricas son normales a cualquier masa
 
 **La idea.** Antes de construir más sobre el modelo de la entrada anterior, lo hemos vuelto a calcular por otro camino, intentando romperlo.

@@ -4,6 +4,33 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (vigésima sexta entrada) · Frente B: de dónde sale el modelo 610, y un punto con energía del vacío casi nula que no se queda quieto
+
+**La idea.** El 610 parecía un modelo supersimétrico con la supersimetría rota por el tamaño de una dirección interna. Faltaba encontrar el modelo de partida. Con él se puede preguntar algo mejor: ¿hay algún sitio donde la energía del vacío casi se anule?
+
+**Qué salió.**
+- **Tenemos el modelo de partida (R6080).** Tiene supersimetría y seis familias. Al romperla quedan tres. Las partículas coinciden una por una. *Comprobado con código en dos puntos.*
+- **Hay un punto con tantos bosones como fermiones ligeros (R6082),** con tres familias y sin taquiones. Allí la energía es −1,5 · 10⁻⁸ en unidades de la cuerda, frente a −0,03 en el punto antiguo. *Comprobado con código por dos caminos, a un lazo.*
+- **Ese punto no es estable, y ninguno de su clase lo es (R6083).** Cerca de ese límite, todo mínimo de la energía tiene más bosones que fermiones. *Argumento general, con dos casos cerrados por una búsqueda completa en el ordenador.*
+- **Hay un caso límite interesante.** En un punto con la misma igualdad ninguna masa² es negativa en primera aproximación. Cae igualmente, pero mucho más despacio al principio. *Comprobado con código.*
+- **La proporción 5/3 entre las fuerzas aguanta la parte de la corrección que hemos calculado (R6084).** Falta otra. *Comprobado con código.*
+
+| gravitino (en masas de la cuerda) | energía del vacío |
+|---:|---:|
+| 0,32 | −3,2 · 10⁻⁶ |
+| 0,22 | −1,5 · 10⁻⁸ |
+| 0,16 | −8,6 · 10⁻¹² |
+
+**Qué significa.** El modelo puede tener una energía del vacío muy pequeña sin ajustar nada a mano, pero no se queda en ese sitio. La causa está localizada: las partículas sin carga tienen 44 bosones de más. Un modelo sin ese exceso podría escapar del argumento.
+
+**Lo que corregimos.**
+- **R6045 era falso.** Decía que este mecanismo no podía dar familias en nuestros siete modelos de partida. El 610 es un contraejemplo. El error era suponer un medio paso del espacio interno que en esas redes no existe (R6085). También se recorta R6046.
+- El primer valor de la energía, −3,3 · 10⁻⁸, era error numérico.
+
+**Qué viene.** Calcular la masa que ganan a un lazo el Higgs y los escalares con color. Su signo dice si el Modelo Estándar sobrevive en ese punto.
+
+**Registro:** R6080 a R6085; R6045 refutado, R6046 corregido, R6059 sustituido por R6080. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 63 a 65. Informes: [modelo de partida](agents/opus-5.5-high/reports/susy-boundary.md), [punto y estabilidad](agents/opus-5.5-high/reports/no-scale-points.md).
+
 ## 22 de diciembre de 2026 (vigésima quinta entrada) · Frente B: una carga que protege al protón, y por qué estorba a las masas
 
 **La idea.** Un modelo con tres familias tiene que dar masa a los quarks, quitar de en medio las partículas que sobran y no destruir el protón. Hemos mirado qué permiten las reglas de la cuerda en los modelos 610 y 2532, lejos del punto inestable. Son reglas de permitido o prohibido: no dicen cuánto pesa nada.
@@ -196,6 +223,8 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 **La idea.** La entrada anterior dejó dos maneras de romper la supersimetría con el toro grande sin perder las familias. Se ha comprobado si caben en el modelo de siempre (órbita 0).
 
+*Corrección (vigésima sexta entrada): el caso de la media vuelta en un solo plano vuelve a estar abierto.*
+
 **Qué salió (R6046).**
 - **No caben.** Las dimensiones largas y las cortas no son independientes: están enlazadas de tres en tres. Un giro de las cortas que deje quietas las largas tiene que respetar ese enlace, y ni la media vuelta ni el cuarto de vuelta lo hacen. *Enumeración completa de los 288 giros, con aritmética exacta.*
 - **No depende de detalles.** El resultado vale para cualquier tamaño del toro y cualquier acción sobre las cargas. *Argumento general, con dos hipótesis indicadas en la nota.*
@@ -211,6 +240,8 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 ## 22 de diciembre de 2026 (decimosexta entrada) · Frente B: el mismo toro grande no rompe la supersimetría de forma simple
 
 **La idea.** El tamaño que necesita la hipercarga da una energía de unos 4 × 10¹⁶ GeV. Se parece a la que debería romper la supersimetría, 2 × 10¹⁶ GeV. Hay un mecanismo que une las dos cosas: los fermiones cambian de signo al dar la vuelta a una dimensión larga.
+
+*Corrección (vigésima sexta entrada): R6045 está refutado; el modelo 610 es un contraejemplo.*
 
 **Qué salió (R6045).**
 - **La versión simple borra las familias.** La mitad de los puntos especiales del espacio interno da familias y la otra mitad da sus imágenes en el espejo. Se cancelan. *Argumento de puntos fijos, con las clases comprobadas por código.*

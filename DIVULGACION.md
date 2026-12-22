@@ -1,6 +1,54 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, vigésima quinta entrada): un guardián para el protón
+## Lo último (22 de diciembre, vigésima sexta entrada): un vacío con energía casi cero, pero en lo alto de un paso de montaña
+
+**En una frase.** Hemos encontrado un sitio donde nuestro modelo 610 tiene tres familias y una energía del vacío pequeñísima, y también la razón de que no pueda quedarse ahí.
+
+**De dónde viene el 610.** La supersimetría empareja cada partícula con otra: un fermión (como el electrón) con un bosón (como el fotón). En el 610 está rota. Sospechábamos que era un modelo más simétrico, estropeado por el tamaño de una dirección interna. Ya lo tenemos. El modelo de partida tiene 6 familias y dos sitios donde pueden vivir:
+
+- en uno hay 6 familias;
+- en el otro, 0.
+
+Romper la supersimetría se queda con la mitad de la diferencia: (6 − 0) / 2 = 3. *Comprobado con código, partícula por partícula, en dos puntos.*
+
+**La energía del vacío.** Los campos nunca están del todo quietos, ni en el vacío. Cada tipo de bosón ligero empuja la energía en un sentido y cada tipo de fermión en el contrario. En nuestro modelo, cuando el gravitino es ligero, la cuenta es
+
+V = −0,00157 · n · m⁴.
+
+- V es la energía del vacío.
+- m es la masa del gravitino, la compañera del gravitón, en unidades de la masa de la cuerda.
+- n es el número de bosones ligeros menos el de fermiones ligeros.
+
+Si n = 0, esta parte desaparece. Con m = 0,22 y n = 1 sería −0,00157 · 0,22⁴ ≈ −0,0000037. Con n = 0 solo quedan los efectos de las partículas pesadas, y sale −0,000000015, unas 250 veces menos.
+
+**El punto existe.** Tiene tantos bosones como fermiones ligeros, las tres familias y ningún taquión, es decir, ninguna partícula que avise de una caída inmediata. *Lo hemos calculado por dos caminos independientes, con la primera corrección cuántica.*
+
+**No es la energía oscura.** La del universo real es positiva y muchísimo menor. Esta es negativa y a la escala de la cuerda sigue siendo enorme.
+
+**Por qué no se queda quieto.** Imagina la energía como la altura de un terreno. Para quedarse quieto hace falta el fondo de un valle. Aquí hay un paso de montaña, y se puede ver por qué:
+
+1. Las partículas sin carga tienen 44 bosones de más.
+2. Para llegar a n = 0, las que tienen carga deben tener 44 fermiones de más: 44 − 44 = 0.
+3. Las partículas con carga son también las que notan ciertos campos del espacio interno. Sus bosones curvan el terreno hacia arriba y sus fermiones hacia abajo.
+4. Si ganan los fermiones, en alguna dirección el terreno baja.
+
+Este argumento usa que dos sumas parecidas son casi iguales. Lo hemos completado con una versión más fina y, en dos casos que quedaban, con una búsqueda completa en el ordenador. *Resultado: cerca de ese límite, ningún fondo de valle tiene n = 0.*
+
+**Una sorpresa.** Hay un punto especial donde el terreno es plano en casi todas las direcciones y no baja en la primera aproximación. Se parece a la curva y = −x³ en x = 0: justo ahí es plana, y un poco más allá cae. No sabemos si las partículas pesadas, que aquí no hemos contado, podrían formar un pequeño hueco. *Pregunta abierta.*
+
+| | estado |
+|---|---|
+| el modelo del que sale el 610 | ✅ encontrado |
+| un punto con energía del vacío casi cero | ✅ comprobado a un lazo |
+| que ese punto sea estable | ❌ no lo es |
+| masa del Higgs en ese punto | sin calcular |
+| por qué no vemos compañeras supersimétricas | pesarían cerca de la escala de la cuerda; las de los quarks y electrones, sin calcular |
+
+**Un error nuestro.** Hoy mismo, unas entradas más abajo, dimos por comprobado que este mecanismo no podía dejar familias en nuestros modelos. Era falso, y el 610 es la prueba. Habíamos supuesto que se podía dar medio paso en el espacio interno. En esos modelos, dar medio paso es lo mismo que cambiar las fases de las partículas según su carga.
+
+**Qué viene.** Calcular cuánto pesan allí el Higgs y las partículas con color, y buscar modelos en los que el exceso de 44 no exista.
+
+## 22 de diciembre (vigésima quinta entrada): un guardián para el protón
 
 **En una frase.** Hemos encontrado qué impide que el protón se destruya en uno de nuestros modelos, y la misma regla impide que algunas partículas sobrantes ganen masa.
 

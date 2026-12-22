@@ -871,3 +871,42 @@ def test_r6078_one_loop_d_terms_of_2532():
     mass = {i: a.pole_mass(m, D, i) for i in s["all"]}
     assert sorted(mass, key=mass.get)[:4] == sorted([*s["anti"], *s["odd"]], key=mass.get)
     assert raw["new scalars"]["exceptions"] == 0
+
+
+def test_r6081_r6084_no_scale_point():
+    """Exact charges and anomalies of the point with N_b = N_f; V from the stored 5D levels."""
+    import json
+    _program()
+    import e6_no_scale_points as a
+    states = json.loads((a.DATA.parent / "e6_susy_boundary.json").read_text())["spectra"][a.BEST]
+    assert states["tachyons"] == states["candidates"] == 0
+    out = a.exact_charges(states["states6"])
+    assert out["wrong electric charge with sign +1, -1"][0] == 0
+    assert out["Tr Y"] == out["Tr Y^3"] == out["odd SU(2)"] == 0 and out["roots"] == 14
+    raw = json.loads(a.DATA.read_text())
+    tower = [(e, n, x) for e, x, n in raw["tower"]]
+    light = sum(n * a.math.cos(a.PI * x) for e, n, x in tower if e < .3)
+    assert abs(light) < 1e-9
+    assert a.strip(tower, 1 / 40) == pytest.approx(-1.46409e-8, rel=1e-5)
+    # a neutral massless boson: the constant of the power law
+    assert a.strip([(0, 1, 0)], .01) == pytest.approx(-93 * a.zeta(5) / (64 * a.PI**6) * 4e-4)
+    b = {k: tuple(v[1].values()) for k, v in raw["beta"].items()}
+    assert b[a.BEST] == (0, 0, 0) and b["14567"] == (3, 3, .6)
+    assert sum(any(v) for v in b.values()) == 15 and sum(len(set(v)) > 1 for v in b.values()) == 12
+
+
+def test_r6083_no_minimum_with_equal_numbers():
+    """Trace bound, stored grids, and the point with n = 0 and no negative mass^2."""
+    import json
+    _program()
+    import e6_no_scale_points as a
+    raw = json.loads(a.DATA.read_text())
+    faces = raw["maxima"].values()
+    equal = [f for f in faces if not f[2]]
+    assert (len(faces), len(equal)) == (182, 168)
+    assert a.trace_bound(max(f[1] for f in equal)) > 26
+    assert sum(f[0] - f[6] for f in faces) == 6
+    assert all(rec[0] > 200 for rec, _ in raw["core"].values())
+    n, grad, eig, cubic = a.marginal(raw["core"]["014567"][1])
+    assert abs(n) < 1e-9 and grad < 1e-9 and cubic > 80
+    assert sorted(eig) == [0] * 5 + [32]

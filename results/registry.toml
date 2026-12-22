@@ -16972,3 +16972,14 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6016", "R6020"]
 evidence = ["agents/opus-5.5-high/scripts/e6_lepton_number.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6022"
+title = "E6 transposition witness, scales required by the R6019 vacuum (orders of magnitude): since u d d appears at the same degree as the lepton masses and Q L d is allowed, tau(p -> e+ pi0) > 2.4e34 years needs scalar partners above about 3e10 GeV (couplings of electron x down size) to 6e13 GeV (tau x bottom size). One-loop running with the fields that R6019 leaves massless, b = (12, 8, 6), misses unification by about 6 units of alpha_3^-1 for m_S between 1e3 and 1e11 GeV; without octets, weak triplets and charge-one pairs the content runs like the MSSM and unifies only for m_S near 1 TeV, where the proton bound fails. The two requirements pull in opposite directions; thresholds and split exotic masses are not studied"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6019"]
+evidence = ["agents/opus-5.5-high/scripts/e6_scales.py", "notes/e6-transposition-331.md"]

@@ -1,6 +1,26 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, cuarta entrada): el electrón ya pesa, pero tiene un gemelo peligroso
+## Lo último (22 de diciembre, quinta entrada): cuánto tendrían que pesar las partículas nuevas
+
+En la entrada anterior vimos que en nuestro vacío ninguna regla exacta protege al protón. ¿Y si el término peligroso existe pero es minúsculo? Hagamos la cuenta.
+
+**Por qué una partícula pesada frena la desintegración.** El protón se desharía intercambiando una partícula nueva, muy pesada, de masa m. La probabilidad de prestar energía para crearla un instante baja con la masa. La intensidad del proceso es
+
+intensidad = (acoplamiento 1 × acoplamiento 2) / m²
+
+y el ritmo de desintegración es proporcional al cuadrado de la intensidad, es decir, a 1/m⁴. Si m se multiplica por 10, el protón vive 10⁴ = 10 000 veces más.
+
+**El dato.** El experimento Super-Kamiokande vigila miles de toneladas de agua y no ha visto a ningún protón convertirse en un positrón y un pion. Conclusión: por esa vía vive más de 2,4 × 10³⁴ años. El universo tiene 1,4 × 10¹⁰.
+
+**El resultado.** Con acoplamientos del tamaño de los que dan masa al electrón y al quark down, m tiene que superar unos 3 × 10¹⁰ GeV. Con los del tau y el bottom, unos 6 × 10¹³ GeV. El LHC llega a unos 10⁴ GeV. *Es una estimación de orden de magnitud.*
+
+**La otra pista.** Las intensidades de las tres fuerzas (fuerte, débil y electromagnética) cambian con la energía. En nuestro modelo deberían coincidir a energías altísimas. Para calcularlo se suma el efecto de cada partícula. Con todas las que este vacío deja ligeras, no coinciden. Quitando las más raras, sí coinciden, pero solo si m ronda 10³ GeV.
+
+Ahí está el choque: el protón pide m grande y las fuerzas piden m pequeña. *Estimación a primer orden.*
+
+**Qué hemos aprendido.** El problema nace de que, en este modelo, los leptones y los antiquarks vienen de dos piezas gemelas de la cuerda. Por eso comparten etiquetas. **Lo siguiente** es buscar modelos donde esas piezas no sean gemelas.
+
+## 22 de diciembre (cuarta entrada): el electrón ya pesa, pero tiene un gemelo peligroso
 
 En la entrada anterior el protón estaba a salvo y el electrón no pesaba nada. Ahora tenemos un vacío donde pesan los quarks y también los leptones cargados: electrón, muón y tau. Hay un precio, y hemos entendido por qué.
 

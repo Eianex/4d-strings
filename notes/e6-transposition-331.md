@@ -511,6 +511,40 @@ la vez protege al protón por número bariónico, ni por número leptónico de l
 
 Script: [`e6_lepton_number.py`](../agents/opus-5.5-high/scripts/e6_lepton_number.py). *Estado: numerical*, con los límites de la sección 20; solo el desplazamiento canónico.
 
+## 22. R6022: qué escalas pide el vacío de la sección 19
+
+**Quién aparece en los términos peligrosos.** En R6019 los dᶜ y los W̄ se organizan en dos mitades, X = X0_{3,4,5}, Y = X0_{6,7,8}, A = X1_{0,1,2}, B = X1_{6,7,8}. Los
+términos T3·dᶜ·W̄ son X–B e Y–A a grado 5 (seis de cada), y X–A e Y–B a grado 6 (tres de cada). Los tres uᶜdᶜdᶜ toman siempre un dᶜ de X y otro de Y. Si un
+singlete W3 de A toma valor, da masa a los Y junto con los D; los dᶜ ligeros quedan en X y su masa viene de H ∈ B. A primer orden,
+cada uᶜdᶜdᶜ contiene entonces un Y pesado. No basta: los términos de grado 6 mezclan X con Y, y el Y pesado lleva a la vez uᶜdᶜY y
+Q·L·Y. La supresión es solo un factor del orden del tamaño del vacío ε, o la masa de Y.
+
+**Protón.** Un escalar de masa m_S que une uᶜdᶜdᶜ (λ″) con Q·L·dᶜ (λ′) da un operador λ′λ″/m_S². Con τ(p → e⁺π⁰) > 2,4·10³⁴ años
+([arXiv:2010.16098](https://arxiv.org/abs/2010.16098)):
+
+| λ′ · λ″ | m_S mínima |
+|---|---|
+| 1 | 6·10¹⁵ GeV |
+| 10⁻⁴ (como tau × bottom) | 6·10¹³ GeV |
+| 3·10⁻¹¹ (como electrón × down) | 3·10¹⁰ GeV |
+
+Con m_S = 1 TeV haría falta λ′λ″ < 3·10⁻²⁶. Como los uᶜdᶜdᶜ salen al mismo grado que las masas de los leptones, no hay motivo para un número así. **Este vacío pide que
+los compañeros escalares pesen al menos 10¹⁰–10¹⁴ GeV**, según el sabor.
+
+**Unión de las tres fuerzas.** k₃ = k₂ y k_Y/k₂ = 5/3, así que los tres α⁻¹ deberían coincidir, salvo umbrales. A un lazo, con el contenido que R6019 deja sin masa
+(tres familias, tres 5 + 5̄, una pareja de dobletes del adjunto, dos octetes, dos tripletes débiles, dos parejas de carga ±1), b = (12, 8, 6):
+
+| m_S | contenido de R6019: desajuste de α₃⁻¹ | sin octetes, tripletes ni carga ±1 |
+|---|---:|---:|
+| 10³ GeV | −6,3 (acoplamiento no perturbativo antes) | −0,6, a 10¹⁶ GeV |
+| 10⁷ GeV | −6,0 | −2,6 |
+| 10¹¹ GeV | −5,7 | −4,6 |
+
+El contenido reducido se comporta como el MSSM, porque los tres 5 + 5̄ no cambian las diferencias entre las b. Pero solo une bien las fuerzas con m_S ~ TeV, justo donde
+el protón lo prohíbe. **Las dos exigencias tiran en sentidos opuestos.** Harían falta umbrales grandes o masas muy distintas entre los exóticos.
+
+Script: [`e6_scales.py`](../agents/opus-5.5-high/scripts/e6_scales.py). *Estado: heuristic*: órdenes de magnitud, un lazo, sin umbrales, elementos de matriz hadrónicos aproximados.
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -523,6 +557,5 @@ Script: [`e6_lepton_number.py`](../agents/opus-5.5-high/scripts/e6_lepton_number
 
 ## Siguiente paso
 
-(1) Tamaño y sabor: proyectar uᶜdᶜdᶜ y Q·L·dᶜ sobre los dᶜ y L ligeros en los vacíos de las secciones 15 y 19, y ver qué productos quedan y con qué potencia
-del vacío. (2) Repetir la pregunta de las secciones 20 y 21 en otros representantes con tres familias: es un filtro rápido que solo usa cargas. (3) Qué masa ganan los octetes y las
+(1) Buscar un representante cuyos uᶜdᶜdᶜ y L·H·eᶜ no tengan gemelos, o que tenga eᶜ o L en otro sector. (2) Repetir la pregunta de las secciones 20 y 21 en otros representantes con tres familias: es un filtro rápido que solo usa cargas. (3) Qué masa ganan los octetes y las
 parejas de carga ±1 al romper la simetría R junto con la supersimetría. (4) Acoplamientos a un lazo con el contenido ligero.

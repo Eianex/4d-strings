@@ -72,7 +72,17 @@ def light_adjoints(copies=2, fermions_only=False):
     return m_string, masses, 2 * 5 / 3 * x[0] / x[1]
 
 
+def condensate(inverse, beta, m_string=4.4e17, m_planck=2.4e18):
+    """(scale where a hidden group confines, gravitino mass ~ Lambda^3 / M_P^2), one loop, GeV."""
+    scale = m_string * math.exp(-2 * math.pi * inverse / beta)
+    return scale, scale**3 / m_planck**2
+
+
 def main():
+    for name, inverse, beta in (("third SU(3) without matter", 42.5, 9), ("tree value", 29.1, 9),
+                                ("with the 15 family triplets", 42.5, 1.5)):
+        print(f"condensate, {name}: Lambda, m_3/2 =", *(f"{x:.0e}" for x in
+                                                       condensate(inverse, beta)))
     for name, c in (("couplings 1", 1.), ("tau x bottom, ~1e-2 x 1e-2", 1e-4),
                     ("electron x down, ~3e-6 x 1e-5", 3e-11)):
         print(f"proton: {name}: m_S > {proton_scale(c):.1e} GeV")

@@ -1,6 +1,24 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, decimosexta entrada): una vuelta que cambia de signo
+## Lo último (22 de diciembre, decimoséptima entrada): engranajes que no dejan girar
+
+**Lo pendiente.** Quedaban dos formas de romper la supersimetría con dos dimensiones largas: avanzar media vuelta por ellas y, a la vez, girar media vuelta o un cuarto de vuelta las otras cuatro.
+
+**El obstáculo.** Las seis dimensiones ocultas forman una red de puntos, como un cristal. Un movimiento solo está permitido si lleva cada punto de la red a otro punto de la red. En nuestro modelo las cuatro dimensiones cortas y las dos largas están enganchadas: hay puntos que son la suma de un trozo corto r y un trozo largo b, y ninguno de los dos trozos está en la red por separado.
+
+Hagamos media vuelta solo en las cortas. El punto r + b pasa a −r + b. La diferencia entre los dos es
+
+(r + b) − (−r + b) = 2r.
+
+Para que el movimiento valga, 2r tendría que ser un punto de la red. Pero r es un tercio de un paso de la red, así que 2r son dos tercios de paso, y ahí no hay ningún punto. El movimiento está prohibido. Con el cuarto de vuelta pasa algo parecido. *Hemos comprobado los 288 giros posibles.*
+
+**Qué significa.** Las dimensiones largas sirven para que las tres fuerzas nazcan iguales, pero en este modelo no pueden romper la supersimetría y conservar las familias. Hay que buscar otra causa.
+
+**¿Y una fuerza oculta?** Es la candidata clásica: una fuerza que no notamos y que se vuelve muy intensa a cierta energía. El modelo solo ofrece una, y nace con 1/α = 42,5, muy débil. En el mejor caso se haría intensa a 60 000 GeV. Harían falta unos 200 000 000 000 000 000 GeV. *Estimación, pero le faltan más de doce ceros.*
+
+**Qué viene.** Quizá la supersimetría nunca estuvo ahí a baja energía. Vamos a buscar modelos parecidos que no la tengan desde el principio.
+
+## 22 de diciembre (decimosexta entrada): una vuelta que cambia de signo
 
 **La pista.** En la entrada anterior, dos dimensiones ocultas eran unas ocho veces más largas que las demás. A una longitud L le corresponde una energía, proporcional a 1/L: la de la vibración más grave que cabe en ella. La mitad de esa energía son unos 4 × 10¹⁶ GeV. Y la supersimetría debería romperse a unos 2 × 10¹⁶ GeV. Se parecen.
 

@@ -992,9 +992,39 @@ Haría falta que h y h + c fueran desplazamientos admisibles distintos. **En las
 | 6 | 4 | no | sí |
 
 * Las de orden 3 y 6 quedan excluidas.
-* Las de orden 2 y 4 siguen abiertas. No son (−1)^F: conservan la quiralidad en θg'. Pero al actuar sobre el discriminante obligan a girar también la red de las cargas, lo que rompe parte del grupo gauge.
+* Las de orden 2 y 4 pasan esta prueba (la sección 46 las excluye en la órbita 0). No son (−1)^F: conservan la quiralidad en θg'. Pero al actuar sobre el discriminante obligan a girar también la red de las cargas, lo que rompe parte del grupo gauge.
 
 *Estado: numerical* para las clases y las isometrías; la fórmula del índice es un argumento de puntos fijos, no una función de partición calculada. No se ha estudiado g' que no conmute con θ². Script: [`e6_scherk_schwarz.py`](../agents/opus-5.5-high/scripts/e6_scherk_schwarz.py).
+
+## 46. R6046: en la órbita 0 tampoco valen los giros de orden 2 y 4
+
+**Una condición que no depende de las cargas.** Con el toro grande, g' solo puede trasladarlo, así que actúa como la identidad en todo el bloque B del plano 3. Sea R la red derecha de los planos 1 y 2. La red de Narain contiene vectores r + b con r fuera de R y b fuera de B (pegado de orden 3). Un giro x de R necesita entonces x·r − r ∈ R para esas r. La condición no depende de los módulos ni de cómo actúe x sobre las cargas.
+
+**Resultado**, con las 288 isometrías de R:
+
+* **−1 y todos los elementos de orden 4 fallan.** No hay ningún giro SU(2)_R puro compatible con la traslación.
+* Pasan 18, todos conmutan con θ. Como θ invierte la traslación, el grupo contiene x² sin trasladar. Para que x² no rompa la supersimetría en el punto de partida tiene que ser una potencia de θ². Salvo esas potencias, solo queda una clase: x = (1, −1), media vuelta en uno de los dos planos.
+* En esa clase x² es una vuelta entera, (−1)^F. Entonces g'² es la traslación de la sección 45 y los sectores de θ no dejan ninguna familia neta. En los otros puntos fijos el giro θx no deja ningún espinor invariante: allí la supersimetría está rota a la escala de la cuerda, no a la del radio.
+
+**Conclusión.** En la órbita 0 el toro grande no puede dar a la vez la escala de la supersimetría y las tres familias por el mecanismo de Scherk y Schwarz. La coincidencia entre 1/R y m_S no tiene explicación por esta vía. Tampoco hay condensación de gauginos en el vacío de la sección 17, porque no queda ningún grupo no abeliano oculto. *El origen de la ruptura de la supersimetría queda abierto (sección 47).*
+
+*Estado: numerical* para el pegado y las isometrías (enumeración completa, aritmética exacta); el resto es un argumento de grupos. Se supone que g' conmuta con θ² y que no toca el compañero izquierdo del plano 3. Script: [`e6_r_twists.py`](../agents/opus-5.5-high/scripts/e6_r_twists.py).
+
+## 47. R6047: ninguna fuerza oculta del modelo llega a la escala necesaria
+
+La otra vía conocida es un grupo que confina y cuyos gauginos condensan. El único SU(3) que queda fuera del Modelo Estándar es el de familia, de nivel 2 y con el mismo r = 3/2 que el color. Su acoplo en la escala de la cuerda es α⁻¹ = 42,5, así que confina a Λ = M_s exp(−2π α⁻¹/b):
+
+| caso | b | Λ | gravitino ~ Λ³/M_P² |
+|---|---:|---:|---:|
+| sin materia, lo más favorable | 9 | 6 · 10⁴ GeV | 3 · 10⁻²³ GeV |
+| sin materia y con el valor de árbol, 29,1 | 9 | 7 · 10⁸ GeV | 5 · 10⁻¹¹ GeV |
+| con los 15 tripletes de tres familias | 1,5 | nula en la práctica | – |
+
+Para m_S ~ 10¹⁵ GeV haría falta Λ ~ 2 · 10¹⁷ GeV, es decir α⁻¹ ≈ 1,3 en vez de 42,5. Un subgrupo SU(2) tiene b menor y confina aún más abajo. **La condensación de gauginos no puede dar la escala de la sección 40, en ningún vacío de la órbita 0.**
+
+**Balance.** Con R6045 y R6046 quedan cerradas las dos vías habituales. Una supersimetría rota a 10¹⁵–10¹⁶ GeV tendría que estarlo ya en el punto de partida, a la escala de la cuerda o muy cerca. Eso apunta a construcciones sin supersimetría en el espacio-tiempo desde el principio.
+
+*Estado: heuristic* (un lazo, M_s = 4,4 · 10¹⁷ GeV). Script: `condensate` en [`e6_scales.py`](../agents/opus-5.5-high/scripts/e6_scales.py).
 
 ## Qué no dice esta nota
 
@@ -1008,4 +1038,4 @@ Haría falta que h y h + c fueran desplazamientos admisibles distintos. **En las
 
 ## Siguiente paso
 
-(1) Los giros de orden 2 y 4 de la sección 45: si hay una acción sobre las cargas que conserve el Modelo Estándar y tres familias. (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(1) Giros emparentados con la órbita 0 que no conserven supersimetría desde el principio: si hay alguno con tres familias y sin taquiones (secciones 45 a 47). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

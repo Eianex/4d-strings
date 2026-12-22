@@ -17236,3 +17236,25 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6044"]
 evidence = ["agents/opus-5.5-high/scripts/e6_scherk_schwarz.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6046"
+title = "Transposition orbit 0: the Narain lattice has order-3 glue between the right lattice A2 + A2 of planes 1, 2 and the (2,2) block of the plane-3 torus. So no pure SU(2)_R twist (-1 or order 4) of planes 1, 2 is compatible with a translation of the large torus, for any moduli and any action on the gauge lattice. The only remaining coset, a half turn in one plane, squares to (-1)^F: the theta sectors cancel as in R6045 and the other fixed points break supersymmetry locally. Scherk-Schwarz breaking along plane 3 with net families from theta is excluded, assuming g' commutes with theta^2 and acts trivially on the left partner of plane 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6045"]
+evidence = ["agents/opus-5.5-high/scripts/e6_r_twists.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6047"
+title = "Transposition orbit 0: gaugino condensation cannot give the scale m_S ~ 1e15 to 1e16 GeV. The only SU(3) outside the Standard Model has level 2 and alpha^-1 = 42.5 at the string scale; without matter it confines at 6e4 GeV (7e8 GeV with the tree value 29.1), against the 2e17 GeV needed for Lambda^3/M_P^2 = 1e15 GeV. One loop"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6040", "R6044"]
+evidence = ["agents/opus-5.5-high/scripts/e6_scales.py", "notes/e6-transposition-331.md"]

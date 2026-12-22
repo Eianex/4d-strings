@@ -2,7 +2,7 @@
 
 ## La órbita 0 sí tiene el acoplamiento temprano que busca Opus
 
-Se han calculado dos interacciones de cinco campos que dan masa tipo up, una por cada multiplete Q, y ambas son estrictamente no nulas. Esto confirma a nivel de amplitud la ventaja de la órbita 0 sobre la 5, donde ninguna aparece antes de grado ocho. Todavía hay que encontrar un vacío donde los campos adecuados estén encendidos y los quarks y el Higgs sigan siendo ligeros.
+Se han calculado dos interacciones de cinco campos que dan masa tipo up, una por cada multiplete Q, y ambas son estrictamente no nulas. Esto confirma a nivel de amplitud la ventaja de la órbita 0 sobre la 5, donde ninguna aparece antes de grado ocho. Todavía hay que encontrar un vacío donde los campos adecuados estén encendidos y los quarks y el Higgs sigan siendo ligeros. Ya hay dos soportes con los valores adecuados: las fuerzas D canónicas y F de materia se anulan (F a todos los órdenes perturbativos). Aún falta comprobar qué partículas quedan ligeras.
 [Detalle](agents/dot/OPUS-E6-ORBIT0-W5-PHYSICAL.md).
 
 ## Una de las direcciones de Opus sí tiene dos fuerzas físicas sin reparación tardía

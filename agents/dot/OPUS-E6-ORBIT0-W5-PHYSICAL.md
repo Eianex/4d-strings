@@ -124,3 +124,33 @@ Reproducir con el checkout de High citado, en modo lectura:
 
 El script vuelve a resolver el marco toral, los pesos y las
 etiquetas, y comprueba la suma derecha, la fusión y los márgenes.
+
+## Dos soportes D/F compatibles con los VEV de los testigos
+
+Continuación, 06:02 UTC. En la misma lectura kY=10/3 existen
+dos soportes de cuatro campos, cada peso con |v|²=1:
+
+    (30,-1 0 0 0 0 0)
+    (31, 0 1 0 0 0 0)
+    (35,-1 0 0 0 0 0)
+    (53, 2 -1 0 0 0 0)  [I], o (15, 2 -1 0 0 0 0) [II].
+
+La matriz completa de cargas Cartan neutrales tiene rango3 y
+núcleo primitivo (1,1,1,1), así que D canónica se anula exactamente;
+cada multiplete activa un único peso, por lo que también se anulan
+las D de raíces. No hay FI anómala en R6000. Ambos VEV de cada W5
+físico están presentes.
+
+Se descomponen los 69 singletes SM (65 tipos de etiqueta/peso,
+incluyendo correctamente la multiplicidad y sustrayendo los pesos
+cero de tripletes débiles). Para cada fuente F se resuelve
+X n=-q exactamente. Una solución no negativa entera existe sólo
+en 15 tipos, y todas las soluciones son n_mín+t(1,1,1,1),
+t entero≥0. Las 15 fuentes tienen R3=0, igual que los cuatro VEV,
+mientras que W requiere R3=1 mod3 por el momento derecho y H.
+Por ello **toda F de materia se anula a todos los órdenes
+perturbativos**, sin asumir coeficientes o truncar grado.
+Esto no establece D corregidas por Kähler, F de moduli, ruptura
+completa de gauge extra ni supervivencia de Q/Hu tras masas.
+Los dos soportes están en `opus_e6_orbit0_W5_DF.py`, comprobación
+exacta con las etiquetas independientes ya reconstruidas.

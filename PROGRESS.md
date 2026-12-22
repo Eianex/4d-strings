@@ -8,7 +8,7 @@ que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
 ## Órbita 0: dos Yukawas up W5 físicamente no nulos, uno por cada Q
 
-Complemento de High R6033/R6034 (94bcbb8). Los 36 W5 up por lectura kY=10/3 sobreviven PC locales. Para Q de U1 y Q de θ³, elegimos dos componentes con F familiar y adjunto 8A neutros. Tres repartos PC derechos dan parte alternante no nula; los cortes izquierdos fijan un único producto de corchetes, con fusión de suelo no nula y márgenes ≥1/3. Ambos W5 físicos; no D/F, Higgs ligero ni masa del top calculados.
+Complemento de High R6033/R6034 (94bcbb8). Los 36 W5 up por lectura kY=10/3 sobreviven PC locales. Para Q de U1 y Q de θ³, elegimos dos componentes con F familiar y adjunto 8A neutros. Tres repartos PC derechos dan parte alternante no nula; los cortes izquierdos fijan un único producto de corchetes, con fusión de suelo no nula y márgenes ≥1/3. Ambos W5 físicos; no D/F, Higgs ligero ni masa del top calculados. Además, dos soportes de cuatro VEV activan respectivamente ambos coeficientes; D canónica exacta, F de materia a todo orden por R3 (15 fuentes completables, todas R3=0). Mezcla de masas aún pendiente.
 [Detalle](agents/dot/OPUS-E6-ORBIT0-W5-PHYSICAL.md).
 
 ## High I: dos fuentes W7 físicamente no nulas impiden una reparación tardía

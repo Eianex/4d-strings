@@ -17261,7 +17261,7 @@ evidence = ["agents/opus-5.5-high/scripts/e6_scales.py", "notes/e6-transposition
 
 [[result]]
 id = "R6048"
-title = "Transposition orbit 0 without spacetime supersymmetry: exact Z6 x Z2 partition functions with h = (-1)^F e(p.delta), 2 delta in I. Of 16383 shifts 10239 are consistent and 765 of these have no tachyon that survives all 4 moduli of the (2,2) block [corrected 2026-12-22: it said the whole moduli space; the other 12 moduli were not tested, except for 1605]. [Corrected 2026-12-22: this entry said that 3411 are level matched; that list, `admissible`, tests one representative of delta mod I only. It meets 961 of the 1279 classes under the Weyl group of the gauge group, and 59 of the 81 classes without permanent tachyon; the other 22 were not computed. What follows is about the list.] In the list 262 shifts have no permanent tachyon and 152 of them break all three SU(3). All 19 shifts of the list with at most one broken SU(3) were computed. The 16 with one broken are tachyon free at the rational point; 12 of them have exactly three net families of quarks under SU(3) x SU(2), no chiral colour exotics, and 242 or 266 Weyl fermions. Of the 91 with two broken only class representatives were computed: one net quark doublet. The shifts whose theta sectors alone contain three complete families (e.g. 1605) have a permanent tachyon in theta^2 h"
+title = "Transposition orbit 0 without spacetime supersymmetry: exact Z6 x Z2 partition functions with h = (-1)^F e(p.delta), 2 delta in I. Of 16383 shifts 10239 are consistent and 765 of these have no candidate to a tachyon that survives all 4 moduli of the (2,2) block [corrected 2026-12-22: it said the whole moduli space; the other 12 moduli were not tested, except for 1605. Corrected again 2026-12-22: it said no tachyon; what is counted are lattice vectors before the projection by theta, and theta can remove them. Shift 2532 is among the discarded ones and has no tachyon for eps = -1 (R6063)]. [Corrected 2026-12-22: this entry said that 3411 are level matched; that list, `admissible`, tests one representative of delta mod I only. It meets 961 of the 1279 classes under the Weyl group of the gauge group, and 59 of the 81 classes without such a candidate; the other 22 were computed later (report charge-rule.md): none has three complete families with a vector F as in R6052. What follows is about the list.] In the list 262 shifts have no such candidate and 152 of them break all three SU(3). All 19 shifts of the list with at most one broken SU(3) were computed. The 16 with one broken are tachyon free at the rational point; 12 of them have exactly three net families of quarks under SU(3) x SU(2), no chiral colour exotics, and 242 or 266 Weyl fermions. Of the 91 with two broken only class representatives were computed: one net quark doublet. The shifts whose theta sectors alone contain three complete families (e.g. 1605) have a permanent tachyon in theta^2 h"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
@@ -17435,3 +17435,63 @@ date = "2026-12-22"
 depends_on = ["R6055", "R6057"]
 assumptions = ["tree level, selection rules of R6055", "generic points: special points with more massless states are not covered", "says nothing about the quartic terms"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6061_r6062_tree_stability", "agents/opus-5.5-high/scripts/e6_tree_stability.py", "agents/opus-5.5-high/data/e6_region_610.json", "agents/opus-5.5-high/reports/tree-stability.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6063"
+title = "Non-supersymmetric model 2532 (transposition orbit 0, shift 2532, eps = -1, stored representative d = (1,1,0,0,0,0,1,1,0,0,0,0,0,0) of its Weyl class): no tachyon at the rational point, three net Standard Model families, k_Y/k_2 = 5/3, standard electric charges at every mass level (F in I with F^2 = 4, F.h_theta = 1, F.delta = 0), no (3,2) with |6Y| = 5. Gauge group SU(3)_c x SU(2)_w x SU(3) x U(1)^9, 280 left-handed fermions, 560 real scalars. Four of the 16 torus moduli are safe at first order; along them there is a point with three families, 202 fermions, 296 scalars and no tachyon in a neighbourhood. Extra pairs there: 1 Q, 1 u^c, 3 d^c, 5 L, 2 e^c, one (6,1) with 6Y = -4, one (1,3) with 6Y = 6"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6048", "R6052"]
+assumptions = ["tree level", "no Yukawa coupling, exotic mass or proton decay has been studied"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6063_r6065_model_2532", "agents/opus-5.5-high/scripts/e6_charge_rule.py", "agents/opus-5.5-high/scripts/e6_charge_rule_model.py", "agents/opus-5.5-high/data/e6_charge_rule.json", "agents/opus-5.5-high/reports/charge-rule.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6064"
+title = "A vector F as in R6052 with F^2 = 4 and k_Y/k_2 = 5/3 at levels (2, 2), the weak SU(2) on a root, exists only in the transposition orbits 0, 1 and 5 (complete enumeration of the F). So in orbits 2, 3, 4 and 6 every model of this type has fractional electric charges at some mass level. In orbit 5 all the 223 compatible classes of shifts were computed with both torsions: three spectra have three families and no tachyon at the rational point (610, 629 and the new 945 with eps = -1, 240 fermions), none with a safe torus modulus"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6048", "R6050", "R6052"]
+assumptions = ["a weak SU(2) diagonal between two factors is not covered", "in orbits 0 and 1 only 103 and 60 of the 1119 classes with an F were computed"]
+evidence = ["agents/opus-5.5-high/scripts/e6_charge_rule.py", "agents/opus-5.5-high/data/e6_charge_rule.json", "agents/opus-5.5-high/reports/charge-rule.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6065"
+title = "Check of model 2532 (R6063): the exact engine and the Hamiltonian enumeration give the same massless states in the eight sectors, at the rational point and at a rational point inside the tachyon-free region (226 fermions). Charges, k_Y and the Green-Schwarz relation hold in exact fractions with one sign of the triality; no global SU(2) anomaly. The six tachyon candidates (sector theta^2 h, p_R = 0, alpha' m^2 = -2/3) have theta = -1 for eps = -1 and +1 for eps = +1; the sign follows from the modular transform of the theta sector, and reversing it in one h sector breaks the Green-Schwarz relation or integrality. The model evades R6049 because its three net quark doublets come from theta h and the weak triplet with Y = -1 comes with its exact conjugate under all the charges"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6049", "R6051", "R6063"]
+assumptions = ["made by the same line that proposed the model", "lattice, twist and h_theta are those of R5031", "the sector of the quark doublets in R6049 was recomputed for shifts 109, 211 and 1325 only"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6063_r6065_model_2532", "agents/opus-5.5-high/scripts/verify_2532.py", "agents/opus-5.5-high/scripts/e6_vacuum_2532.py", "agents/opus-5.5-high/reports/model-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6066"
+title = "One-loop vacuum energy of model 2532: V = +0.016748 M_s^4 at the rational point and +0.020553 M_s^4 at the inner point of R6063, positive at every point computed. V grows along the safe directions, so the force pushes back to the edge; ten descents end at the tachyon wall. One stationary point found, V = +0.020286 M_s^4, a saddle (3 directions up, 13 down). The part of Z that does not depend on the torus is not zero, unlike in model 610: its -6 tachyons cancel the +6 of the zero vector"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6053", "R6063", "R6065"]
+assumptions = ["one string loop", "local search, in the ten moduli that keep SU(3)_c x SU(2)_w", "V is not zero, so the dilaton runs to weak coupling: no static vacuum at this order"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6066_r6067_vacuum_energy_and_region_of_2532", "agents/opus-5.5-high/scripts/e6_vacuum_2532.py", "agents/opus-5.5-high/data/e6_vacuum_2532.json", "agents/opus-5.5-high/reports/model-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6067"
+title = "Model 2532 has no supersymmetric boundary in its torus moduli space: a gravitino needs p_L = 0, hence delta in I*, and here delta.I contains 1/2 (in model 610 delta is in I*). Its tachyon-free region has compact closure modulo dualities: for every null vector w != 0 of N = {theta p = -p} the pair p + w, p - w of a projected candidate p keeps one combination with alpha' m^2 = 2 (w_R^2 - 1/3), so w_R^2 >= 1/3 in the whole region, and going to infinity always shortens a null vector (Mahler's criterion)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6063", "R6065"]
+assumptions = ["Mahler's compactness criterion is used as a known theorem", "the list of the six candidates is numerical (R6065)", "torus moduli only"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6066_r6067_vacuum_energy_and_region_of_2532", "agents/opus-5.5-high/scripts/e6_vacuum_2532.py", "agents/opus-5.5-high/reports/model-2532.md", "notes/e6-transposition-331.md"]

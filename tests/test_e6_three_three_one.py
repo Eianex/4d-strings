@@ -718,3 +718,42 @@ def test_r6061_r6062_tree_stability():
     for i, f in enumerate(m.S):
         m.at[y.key(f["L"], f["a"], f["al"])].append(i)
     assert sum(f["n"] for f in m.S) == 656 and not m.trilinears()
+
+
+def test_r6063_r6065_model_2532():
+    """Exact charges, anomalies and content at the two points; the triplet has its conjugate."""
+    _program()
+    import verify_2532 as v
+    family = {(1, 0, 1, 1): 3, (0, 1, 0, -4): 3, (0, 1, 0, 2): 3, (0, 0, 1, -3): 3, (0, 0, 0, 6): 3}
+    for name, weyl, scalars, extra in (("", 280, 560, (4, 1, 6, 5, 2)),
+                                       ("inner_", 202, 296, (1, 1, 3, 5, 2))):
+        out = v.exact(name)
+        assert (out["F^2"], out["F.delta"], out["k_Y"], out["levels"]) == (4, 0, Fr(10, 3), (2, 2))
+        assert out["Green-Schwarz exact"] and out["Y orthogonal to the unbroken roots"]
+        assert out["Tr Y, Tr Y^3"] == (0, 0)
+        assert not any(out["2 T index mod 2 of every SU(2)"])
+        assert (out["fermions"][0], out["scalars"][0]) == (weyl, scalars)
+        for kind in ("fermions", "scalars"):
+            assert out[kind][1]["F"] == out[kind][1][1] == 0 < out[kind][1][-1]
+        spec = out["fermions"][2]
+        assert v.net(spec) == family and (1, 0, 1, -5) not in spec
+        assert tuple(b for _, b in v.summary(spec)[0].values())[:5] == extra
+        _, trip, _, residual = v.triplets(name)
+        assert [y for y, _ in trip] == [-6, 0, 0, 6] and residual > .4
+
+
+def test_r6066_r6067_vacuum_energy_and_region_of_2532():
+    """delta is in I* for 610 and not for 2532; stored points: V > 0, null vectors, one saddle."""
+    _program()
+    import e6_vacuum_2532 as a
+    import verify_610_certificate as v
+    raw = v.json.loads(v.DATA.read_text())
+    inv = a.np.linalg.inv(a.np.array(raw["ginv6"]) / 6) @ a.np.array(raw["d"]) / 2
+    assert abs(inv - a.np.round(inv)).max() < 1e-9
+    assert sorted(a.neutral()) == [0] * 12 + [Fr(1, 2)] * 2
+    points = {p["name"]: p for p in a.load()["points"]}
+    assert all(p["V"] > 0 and abs(p["V"] - a.UNIT * p["I"]) < 1e-6 for p in points.values())
+    assert all(points[k]["null"] > 1 / 3 and points[k]["gap"] > 0
+               for k in ("inner", "plane", "saddle"))
+    h = points["saddle"]["hessian of V"]
+    assert points["saddle"]["|dV|"] < 1e-5 and sum(x > 0 for x in h) == 3 and len(h) == 16

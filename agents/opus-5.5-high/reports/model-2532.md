@@ -25,7 +25,7 @@ Script: [`verify_2532.py`](../scripts/verify_2532.py).
 | Green y Schwarz en las 14 cargas, con fracciones | se cumple en los dos puntos | exacto |
 | Tr Y, Tr Y³ | 0, 0 | exacto |
 | anomalía global de SU(2) en los siete SU(2) de raíces | par en todos | exacto |
-| covarianza modular en los 144 pares | PAIRS | numerical |
+| covarianza modular en los 144 pares | violación máxima 6 · 10⁻¹³ con ε = −1 y con ε = +1 (usa el motor exacto) | numerical |
 
 **El nombre.** «2532» es el índice en la lista antigua `admissible`, d = (1,1,0,0,1,0,0,1,0,…). El d guardado, (1,1,0,0,0,0,1,1,0,…), es otro miembro de la misma clase de Weyl y no está en esa lista. He calculado los dos: mismo espectro, con ε = −1 en ambos.
 

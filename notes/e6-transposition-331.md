@@ -1040,10 +1040,12 @@ h = (−1)^F e(p·δ), con 2δ en la red I que θ deja fija.
 |---|---:|
 | todos | 16383 |
 | δ² entero y 2δ·h_θ entero, con el representante d ∈ {0,1}¹⁴ | 3411 |
-| de estos, sin taquión permanente | 262 |
+| de estos, sin candidato a taquión permanente | 262 |
 | y además algún SU(3) sin romper | 110 |
 
-**Corrección (22 de diciembre de 2026).** La lista de los 3411 no está completa. El operador h depende de δ módulo I, pero 2δ·h_θ no: cambia en múltiplos de 1/3 al sumar a δ un vector de I. Se probaba un solo representante. Los δ coherentes son todos los que tienen δ² entero, **10239**, y 765 no tienen taquión permanente. Bajo el grupo de Weyl del grupo gauge, que relaciona modelos iguales, los 10239 forman 1279 clases y la lista toca 961. De las 81 clases sin taquión permanente toca 59. Las otras 22 tienen un SU(3) roto (16) o ninguno (6) y **no se han calculado**. Donde esta sección dice «los desplazamientos», se refiere a los de la lista. La lista y su numeración no cambian; la función completa es `complete`.
+**Corrección (22 de diciembre de 2026).** La lista de los 3411 no está completa. El operador h depende de δ módulo I, pero 2δ·h_θ no: cambia en múltiplos de 1/3 al sumar a δ un vector de I. Se probaba un solo representante. Los δ coherentes son todos los que tienen δ² entero, **10239**, y 765 no tienen candidato a taquión permanente. Bajo el grupo de Weyl del grupo gauge, que relaciona modelos iguales, los 10239 forman 1279 clases y la lista toca 961. De las 81 clases sin candidato toca 59. Las otras 22 tienen un SU(3) roto (16) o ninguno (6); se han calculado después (sección 56) y ninguna da tres familias completas con un vector F. Donde esta sección dice «los desplazamientos», se refiere a los de la lista. La lista y su numeración no cambian; la función completa es `complete`.
+
+**Corrección (22 de diciembre de 2026, R6063).** Lo que se cuenta aquí son **candidatos**: vectores de la red que podrían dar un taquión. La proyección por θ elimina algunos, y eso depende de ε. Decíamos «sin taquión permanente» y dábamos por perdidos los demás desplazamientos. Era un error: el 2532 estaba entre los descartados y con ε = −1 no tiene ninguno (sección 56).
 
 **Corrección (22 de diciembre de 2026, R6060 y R6061).** Esta prueba solo considera 4 de los 16 módulos del toro. Los otros 12 rompen los su(3) de nivel 2 y podrían dar momento derecho a alguno de esos estados. Con los 16, la lista de descartados podría ser más corta. Solo está comprobado que el taquión del 1605 es permanente.
 
@@ -1064,7 +1066,7 @@ Los doce primeros son modelos de cuerda sin supersimetría, sin taquiones a nive
 
 En los doce, el punto racional está en el borde de una región con taquiones: cualquier movimiento de los 16 módulos crea uno a primer orden (sección 55). «Sin taquiones» se refiere solo a ese punto.
 
-**El obstáculo (R6049).** Ninguna hipercarga completa las familias de leptones. En los doce modelos hay un triplete débil neto con carga abeliana, T. Para cualquier Y sin anomalías se cumple
+**El obstáculo (R6049).** Ninguna hipercarga completa las familias de leptones en estos doce modelos. No vale para toda la órbita 0: el 2532 lo evita (sección 57). En los doce modelos hay un triplete débil neto con carga abeliana, T. Para cualquier Y sin anomalías se cumple
 
 Σ Y(dobletes de quarks netos) = −Y(T)/2.
 
@@ -1229,7 +1231,7 @@ No hay taquiones ni candidatos antes de proyectar. El escalar más ligero de las
 
 De ahí sale una prueba barata. Si t·ε ≥ 0 para todos los t, también −t·ε ≥ 0, y entonces t·ε = 0. Las direcciones seguras a primer orden tienen dimensión 16 − rango(t).
 
-**Los 25 modelos de tres familias (R6061).** Son 13 desplazamientos de la órbita 5 y 12 de la órbita 0. El rango es 16 en todos, así que no queda ninguna dirección segura. El rango es exacto; la lista de vectores es *numerical*.
+**Los 25 modelos de tres familias (R6061).** Son 13 desplazamientos de la órbita 5 y 12 de la órbita 0. El rango es 16 en todos, así que no queda ninguna dirección segura. (El 2532 de la sección 56 no está en esa lista: su rango es 12.) El rango es exacto; la lista de vectores es *numerical*.
 
 **Una silla, no un mínimo.** Todos los escalares tienen masa cero en ese punto, y el primer término del potencial es cúbico:
 
@@ -1248,6 +1250,77 @@ Es distinto de cero y cambia de signo con ε. El potencial baja en alguna direcc
 
 *Script:* [`e6_tree_stability.py`](../agents/opus-5.5-high/scripts/e6_tree_stability.py) (`--checks` repite la simetría en las seis órbitas, el recuento de términos cúbicos y el control de segundo orden en medio minuto). Datos: [`e6_tree_stability.json`](../agents/opus-5.5-high/data/e6_tree_stability.json). Informe: [`tree-stability.md`](../agents/opus-5.5-high/reports/tree-stability.md).
 
+## 56. R6063 y R6064: elegir primero las cargas eléctricas
+
+**El método.** En la sección 50 las cargas eléctricas salen enteras porque un vector F de la red I cumple F·h_θ y F·δ enteros. Aquí se usa al revés: primero se listan los F con F² = 4 (lo que piden los niveles 2, 2 y k_Y = 10/3) y F·h_θ entero, y después se miran solo los δ con F·δ entero. Las cargas ya no hay que comprobarlas.
+
+**Dónde existe F (R6064).** La enumeración es completa. Con k_Y/k_2 = 5/3 y la fuerza débil en una raíz, solo hay F en las órbitas **0, 1 y 5**. En las órbitas 2, 3, 4 y 6 todo modelo de este tipo tiene cargas fraccionarias en algún nivel de masa.
+
+**La órbita 5 entera.** De 446 casos (δ, ε), 111 no tienen taquión en el punto racional, con 15 espectros. Tres tienen tres familias: el 610, el 629 y uno nuevo, el 945 con ε = −1, que solo tiene 240 fermiones. Ninguno tiene dirección segura.
+
+**El modelo 2532 (R6063).** Órbita 0, ε = −1, δ = (1,1,0,0,0,0,1,1,0,…)/2 en la base de I. El número es la posición en `admissible` de otro miembro de su clase de Weyl, (1,1,0,0,1,0,0,1,0,…), con el mismo espectro.
+
+* Grupo SU(3)_c × SU(2)_w × SU(3) × U(1)⁹ en el punto racional; Y es uno de los U(1).
+* 6Y = (0,4,−8,−3,−3,−2,−2,−6,0,…) y F = (0,1,−2,−1,−1,−1,−1,−1,0,…).
+* Tres familias netas, k_Y/k_2 = 5/3 y cargas estándar a toda masa. No tiene el exótico (3,2) con |6Y| = 5.
+* Los tensores t de la sección 55 tienen rango 12. Quedan **4 direcciones seguras** de 16.
+
+Al avanzar por esas direcciones se llega a un punto interior con un entorno abierto sin taquiones, donde quedan 202 fermiones.
+
+| | punto racional | punto interior |
+|---|---:|---:|
+| fermiones de Weyl | 280 | 202 |
+| Q, uᶜ, dᶜ, L, eᶜ | 7+4, 4+1, 9+6, 8+5, 5+2 | 4+1, 4+1, 6+3, 8+5, 5+2 |
+| otras parejas | (6,1) con 6Y = −4; (1,3) con 6Y = 6 | las mismas |
+| octete, tripletes débiles neutros, singletes neutros | 1, 2, 89 | 1, 2, 65 |
+| escalares reales | 560 | 296 |
+| dobletes complejos tipo Higgs | 11 | 11 |
+| N_b − N_f | 60 | −60 |
+
+**Alcance.** En las órbitas 0 y 1 solo se ha mirado una muestra: 103 y 60 clases de las 1119 que admiten F en cada una. *Estado: numerical.* Script: [`e6_charge_rule.py`](../agents/opus-5.5-high/scripts/e6_charge_rule.py). Informe: [`charge-rule.md`](../agents/opus-5.5-high/reports/charge-rule.md).
+
+## 57. R6065, R6066 y R6067: revisión del 2532, su energía y por qué su región es acotada
+
+**La revisión (R6065).** El motor exacto y la enumeración directa de la sección 50 coinciden estado a estado en los ocho sectores, en el punto racional y en un punto racional del interior. La hipercarga, F y la relación de Green y Schwarz se cumplen con fracciones exactas. La covarianza modular se cumple en los 144 pares con error 6 · 10⁻¹³, con las dos torsiones.
+
+**Los taquiones que faltan.** Hay seis candidatos en el sector θ²h, con p_R = 0 y α′m² = −2/3. θ los deja fijos y vale −1 sobre los seis cuando ε = −1. El signo se ha fijado de tres maneras:
+
+1. la traza de θ en los sectores h, θ²h y θ³h es la transformada modular de la traza de h en el sector θ (error menor que 10⁻¹²);
+2. si se cambia ese signo en un solo sector, falla la relación de Green y Schwarz (en h y θ²h) o las multiplicidades dejan de ser enteras (en θ³h);
+3. el motor exacto da cero taquiones con ε = −1. Con ε = +1 quedan los seis.
+
+**Por qué evita R6049.** En los modelos de R6049 recalculados (109, 211 y 1325) los tres dobletes de quarks netos salen de θ³, y hay un solo triplete débil con carga. En el 2532 salen de θh, y el triplete con Y = −1 viene con su conjugado exacto bajo todas las cargas. La identidad de R6049 no se cumple (residuo 0,44).
+
+**La energía a un lazo (R6066).** Es **positiva** en todos los puntos calculados:
+
+| punto | V/M_s⁴ | N_b − N_f |
+|---|---:|---:|
+| racional | +0,016748 | 60 |
+| interior | +0,020553 | −60 |
+| único punto estacionario hallado | +0,020286 | −72 |
+
+* Aquí la parte de Z que no depende del toro no es cero, al contrario que en el 610. Contiene −6 taquiones, que cancelan los +6 del vector nulo. Hay que integrar las dos partes juntas.
+* V sube al entrar en la región por las direcciones seguras. La fuerza devuelve al borde.
+* Los diez descensos acaban en el muro de taquiones. El punto estacionario es una silla: V sube en 3 direcciones y baja en 13.
+* Con V > 0 el dilatón se va hacia acoplamiento débil. **No hay vacío estático a este orden.**
+
+**Sin borde supersimétrico (R6067).** Un gravitino necesita p_L = 0, y eso exige δ ∈ I\*. En el 610 se cumple. En el 2532 dos componentes de δ·I valen 1/2: ninguna forma del toro da un gravitino ligero.
+
+**La región es acotada (R6067).** Sea p uno de los seis candidatos y w ≠ 0 un vector nulo de N, la red donde θ = −1. θ intercambia p + w y p − w, así que siempre sobrevive una combinación de los dos, con
+
+α′m² = 2 (w_R² − 1/3).
+
+Donde no hay taquiones, w_R² ≥ 1/3 para todo vector nulo. Ir a infinito en el espacio de módulos acorta siempre algún vector nulo (criterio de Mahler). Por tanto el cierre de la región es compacto, módulo dualidades. En el 610 la región llega hasta un límite infinito donde V → 0; aquí no hay esa salida. *Estado: symbolic, con el criterio de Mahler como resultado conocido.*
+
+| pregunta sobre el 2532 | estado |
+|---|---|
+| ¿tres familias, cargas y ausencia de taquiones? | sí, dos métodos |
+| ¿es el punto interior un mínimo? | no: V tiene pendiente |
+| ¿hay un mínimo de V dentro? | no encontrado; búsqueda local |
+| Yukawas, exóticos, protón | sin mirar. Quedan escalares con color sin masa |
+
+*Scripts:* [`verify_2532.py`](../agents/opus-5.5-high/scripts/verify_2532.py) y [`e6_vacuum_2532.py`](../agents/opus-5.5-high/scripts/e6_vacuum_2532.py). Informe: [`model-2532.md`](../agents/opus-5.5-high/reports/model-2532.md).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -1260,4 +1333,4 @@ Es distinto de cero y cambia de signo con ε. El potencial baja en alguna direcc
 
 ## Siguiente paso
 
-(1) El modelo supersimétrico del borde de la sección 54: la red Γ′ = Γ₀ ∪ (Γ₀ + n), con Γ₀ = {p ∈ Γ: p·δ entero}, su red invariante, su giro y su índice. Después, las reglas de masas de la sección 52 con los escalares que quedan en la región sin taquiones, y el término cuártico de los escalares de θh y θ³h. (1b) Buscar modelos partiendo de F: fijar un F de I con F² = 4 y F·h_θ entero, y mirar solo los δ con F·δ entero, en la lista completa. (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(1) El modelo supersimétrico del borde de la sección 54: la red Γ′ = Γ₀ ∪ (Γ₀ + n), con Γ₀ = {p ∈ Γ: p·δ entero}, su red invariante, su giro y su índice. Después, las reglas de masas de la sección 52 con los escalares que quedan en la región sin taquiones, y el término cuártico de los escalares de θh y θ³h. (1b) El modelo 2532: reglas de selección de masas y Yukawas en el punto interior, empezando por las parejas (1,3), (6,1) y Q, y los escalares con color que pueden desintegrar el protón. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

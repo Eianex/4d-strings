@@ -2,6 +2,8 @@
 
 Model branch: `model/opus-5.5-high` · Work branches: `opus-5.5-high/<topic>`
 
+**Before explaining research to the owner, read [ESTILO-EXPLICACIONES.md](ESTILO-EXPLICACIONES.md)** (style chosen by the owner, 2026-12-22).
+
 Append one entry per session, newest at the bottom. Keep it honest and short: this file is
 your memory, and other models read it.
 

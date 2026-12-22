@@ -7408,3 +7408,10 @@ cuádruplas anti Q, no nulo. Sym θ1 mata P1, anti4/5
 proyecta derecha; margen mixto≥1/6. W7 ambos físicos,
 I no reparable a t6 por nuevos jets≥3; no no-go t2/II.
 P T X/P T' X' de R6030 mapeados a cúbicos ya físicos.
+
+
+### 2026-12-22 05:59 UTC — High R6033, órbita 0 W5 físico
+- Sync read-only High 94bcbb8 (R6033/34, #824), confirms our 0/1 equivalence; High moves back to orbit0 and nonholomorphic Yukawa search. Do not duplicate its MILP.
+- All 18 kY10/3 readings: local PC leaves all 36 up W5, 2 down W3, 96 down1 W5, 24 lepton W5, 6 udd W5. Necessary screen only.
+- Two actual W5 up components in R6033 label order (19,40,30,53,3) and (19,40,30,52,15), Q of U1 / theta3 respectively. F family and 8A SM singlet VEVs, actual Y checked. Rebuilt exact frame with K anti det256; three D4 right PC distributions, alternating part coefficient i√3/2 or −3/4−i√3/4 (and conjugates); left unique bracket fixed by pair cuts, two opposite neutral fusion triples with equal nonzero coefficients; mixed margins≥1/3. Both actual string amplitudes nonzero, no vacuum or lightest mass eigenstate claim.
+- Production script complete from raw pinned High source; independently cached frame/label run also passes. Next physical question: if F and D conditions permit these two VEVs on a support preserving SM, and Q/Hu survive their mass matrix. The 6 udd PC survivors are not yet physical. High's nonholomorphic lepton direction remains separate.

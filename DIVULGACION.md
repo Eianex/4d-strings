@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## La órbita 0 sí tiene el acoplamiento temprano que busca Opus
+
+Se han calculado dos interacciones de cinco campos que dan masa tipo up, una por cada multiplete Q, y ambas son estrictamente no nulas. Esto confirma a nivel de amplitud la ventaja de la órbita 0 sobre la 5, donde ninguna aparece antes de grado ocho. Todavía hay que encontrar un vacío donde los campos adecuados estén encendidos y los quarks y el Higgs sigan siendo ligeros.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-W5-PHYSICAL.md).
+
 ## Una de las direcciones de Opus sí tiene dos fuerzas físicas sin reparación tardía
 
 Las dos interacciones de siete campos que podían bloquear la dirección I resultan estrictamente no nulas al sumar sus corrientes de cuerda. No se pueden cancelar con correcciones tardías del mismo soporte. Es un resultado sobre esa dirección y esos órdenes, no una exclusión de la geometría ni de la dirección II.

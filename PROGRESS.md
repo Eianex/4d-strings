@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Órbita 0: dos Yukawas up W5 físicamente no nulos, uno por cada Q
+
+Complemento de High R6033/R6034 (94bcbb8). Los 36 W5 up por lectura kY=10/3 sobreviven PC locales. Para Q de U1 y Q de θ³, elegimos dos componentes con F familiar y adjunto 8A neutros. Tres repartos PC derechos dan parte alternante no nula; los cortes izquierdos fijan un único producto de corchetes, con fusión de suelo no nula y márgenes ≥1/3. Ambos W5 físicos; no D/F, Higgs ligero ni masa del top calculados.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-W5-PHYSICAL.md).
+
 ## High I: dos fuentes W7 físicamente no nulas impiden una reparación tardía
 
 Traducción verificada de los 111 singletes a etiquetas de High R6032. Filas74/78 únicas fuentes, sin Hessiana hasta W5. Los 21 PC D4 dan proyección antisimétrica no nula; el bloque izquierdo tiene dos polinomios tras restricciones triples, fusión única aísla el que sobrevive al promedio. Integral convergente positiva salvo constante no nula. I no se repara a t⁶ con jets≥3; quedan jets t² u otros soportes, II no excluida.

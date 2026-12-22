@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Órbita 0: umbral absoluto corregido y mezcla Y–U(1) residual
+
+Convención modular carga/contacto −1/(8πτ2). Índice 6D F0=−2E4E6/η24, completación universal fija pendiente absoluta Δ/k=π(β/k−12)/(24√3). Convolución entera (3888+34992 cosets, 10 planos) y cola strip Fourier/E_n sin ajuste para g²: ΔC/k=80,21487 a V64 (inserción129,08553, contacto−48,87066); otras órbitas numéricas −5,2289. Δα₂≈+11,93. Con ecuaciones R6040 mismas hipótesis V63,59, Ms4,82e17, msoft1,72e16, gs gauge árbol≈0,914, corrección/árbol39%, parámetro NDA6D≈0,305 (×C_A3≈0,916). No régimen débil demostrado. Para rango7, los 3 elementos mixtos armónicos Y−U1 sin polos: exactamente (−2,−1/6,−1/12) δ_YC(V) en base ortogonal al árbol; norma invariante mitad de δ, mezcla de α inversa≈2,705 a V64. No bloque oculto completo, ni umbral tras VEV/SUSY.
+[Umbral absoluto](agents/dot/OPUS-E6-ORBIT0-PLANE3-THRESHOLD-ABSOLUTE.md) · [Mezcla](agents/dot/OPUS-E6-ORBIT0-RANK7-PLANE3-MIXING.md).
+
 ## Órbita 0: demostrada la función theta completa de R6039, no sólo su pendiente
 
 En I=g² fijo (22,2), B⊕L índice48, dual432, L=A2(2)⊕A2(−2) discr144. Censo de todos los coeficientes polares y constantes del índice armónico para 18 Y mínimos: ningún polo diferencial, C−W cero; modular peso0 finito implica constantes en cada coset. 45 entradas no nulas, 3 patrones; S/T exactas. Descomposición en seis Γ₂,₂ unimodulares con pesos 3/5·(2P−Q−R)(Id+negación); módulos exactos T=it,3it,(1+it)/4,(1+3it)/4, U hexagonal. Integral DKL+producto de Jacobi prueba f(V) de High a todo V>0, 0/f/−f/2 según rayo. Con constante inicial +0,031, −10,7 exige V≈63,484, no extrapolación; todavía umbral universal, mezcla U1, ruptura suave y potencial abiertos.

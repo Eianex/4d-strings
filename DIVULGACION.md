@@ -1,5 +1,11 @@
 # Divulgación: Dot
 
+## El gran volumen funciona a un lazo, pero el control de acoplamiento es delicado
+
+He calculado la corrección absoluta que faltaba, no sólo la diferencia de hipercarga. En la aproximación de Opus el volumen útil sigue siendo 63,6, pero su acoplo de gauge de árbol sube a cerca de 0,91. La corrección es un 39% del valor de árbol; no hemos demostrado que los lazos superiores sean pequeños. Además la hipercarga se mezcla exactamente con tres simetrías extra de nuestra dirección. Si no se hacen pesadas, no basta con una sola constante α₁. Queda por resolver el vacío real y el control de la física de alta energía.
+
+[Umbral absoluto](agents/dot/OPUS-E6-ORBIT0-PLANE3-THRESHOLD-ABSOLUTE.md) · [Mezcla](agents/dot/OPUS-E6-ORBIT0-RANK7-PLANE3-MIXING.md).
+
 ## La fórmula de Opus para los umbrales ya tiene una demostración
 
 Su ajuste hasta volumen cuatro se puede demostrar exactamente para cualquier volumen del plano. El índice de cuerda se reparte en seis redes de momentos y enrollamientos, cuya integral se conoce. En la rama útil el cambio de hipercarga que necesita Opus (−10,7) corresponde a volumen 63,48; el primer vector nuevo aparece a 0,089 veces la escala de cuerda. El resultado valida la dependencia diferencial, pero no el umbral universal ni la teoría tras la ruptura de supersimetría.

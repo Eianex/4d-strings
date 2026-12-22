@@ -17573,7 +17573,7 @@ evidence = ["agents/opus-5.5-high/scripts/e6_frozen_design.py", "agents/opus-5.5
 
 [[result]]
 id = "R6074"
-title = "Non-supersymmetric model E (transposition orbit 0, h = sigma (-1)^F e(p.delta), 2 delta = 00100001110110, s = -1): no tachyon, no gravitino, no scalar neutral under the 14 charges (so no torus modulus), no charged modulus of the kind of R6069, three net families, k_Y/k_2 = 5/3, standard electric charges at every mass level (F^2 = 4). Gauge group SU(3)^3 x U(1)^8 with the weak SU(2) inside an SU(3), 284 left-handed fermions, 432 real scalars, N_b - N_f = -68, one anomalous U(1). The cubics between untwisted scalars and two scalars of h vanish; 156 label triples of twisted scalars are allowed by the selection rules and undecided"
+title = "Non-supersymmetric model E (transposition orbit 0, h = sigma (-1)^F e(p.delta), 2 delta = 00100001110110, s = -1): no tachyon, no gravitino, no scalar neutral under the 14 charges (so no torus modulus), no charged modulus of the kind of R6069, three net families, k_Y/k_2 = 5/3, standard electric charges at every mass level (F^2 = 4). Gauge group SU(3)^3 x U(1)^8 with the weak SU(2) inside an SU(3), 284 left-handed fermions, 432 real scalars, N_b - N_f = -68, one anomalous U(1). The cubics between untwisted scalars and two scalars of h vanish; 156 label triples of twisted scalars are allowed by the selection rules; R6086 computes them, all non-zero"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
@@ -17714,3 +17714,27 @@ date = "2026-12-22"
 depends_on = ["R6050", "R6080"]
 assumptions = ["shifts only; twists of the right-movers are not covered"]
 evidence = ["agents/opus-5.5-high/scripts/e6_order_two_shifts.py", "agents/opus-5.5-high/reports/no-scale-points.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6086"
+title = "Model E (R6074) is a saddle of the tree-level potential. All 156 cubic couplings of twisted scalars allowed by the selection rules are non-zero, with lambda^2 = 1/6 (60) or 1/12 (96) in the units of R6060. The three fields of every term are neutral under SU(3)_c x SU(2)_w x U(1)_Y and under the SU(3) that contains the weak SU(2), so the descent keeps the Standard Model at this order. The twist fields of theta h are exponentials: its action on the lattice of purely right-moving momenta D4 + A2 is a Coxeter element, conjugate to a shift. The same method applied to model B reproduces the exact couplings of model 945 with its torus moduli"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6060", "R6070", "R6074"]
+assumptions = ["the list of massless states and their momenta is numerical (R6074)", "tree level, cubic order; quartics, one-loop masses and the D term of the anomalous U(1) are not computed, so a local minimum made by one-loop masses is not excluded", "absolute values of lambda, not phases", "the control with model B covers the sector triples (h, theta^3, theta^3 h) and (theta h, theta^2 h, theta^3), not (h, theta, theta^5 h)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6086_r6087_model_e_is_a_saddle", "agents/opus-5.5-high/scripts/e6_model_e_cubic.py", "agents/opus-5.5-high/reports/model-e.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6087"
+title = "Transposition orbit 0 with h = sigma (-1)^F e(p.delta): all 160 classes of shifts without charged moduli were computed with both torsions. 70 have a tachyon-free torsion: 4 are supersymmetric and 66 are not. They show five spectra, and in one representative of each non-supersymmetric spectrum some twisted cubic coupling is non-zero. The 9 classes with three families, k_Y/k_2 = 5/3 and no supersymmetry have the numbers of model E, and in all 9 the 156 couplings were computed, with the same values"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6069", "R6074", "R6086"]
+assumptions = ["rational point, tree level", "except for the 9 classes of type E, the couplings were computed in ONE representative per spectrum; that classes with equal numbers are the same model is a conjecture", "in the spectrum with 324 fermions only that the couplings are non-zero is known, not their value"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6086_r6087_model_e_is_a_saddle", "agents/opus-5.5-high/scripts/e6_orbit0_rigid.py", "agents/opus-5.5-high/data/e6_orbit0_rigid.json", "agents/opus-5.5-high/reports/model-e.md", "notes/e6-transposition-331.md"]

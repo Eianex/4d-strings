@@ -4,6 +4,30 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (vigésima séptima entrada) · Frente B: el modelo E tampoco es estable, y ya sabemos calcularlo exactamente
+
+**La idea.** El modelo E era nuestro mejor candidato sin deformaciones de la forma interna. Quedaban 156 combinaciones de tres escalares por calcular. Si una sola cuenta, la energía baja por algún lado y E es un paso de montaña, no un valle.
+
+**Qué salió.**
+- **Las 156 cuentan (R6086).** Ninguna es cero, y tenemos su valor exacto. *Cálculo exacto a partir de la lista de partículas, que está comprobada con código.*
+- **El método acierta donde ya sabíamos la respuesta.** Reproduce 60 intensidades del modelo 945 calculadas antes por otro camino. *Comprobado con código.*
+- **La caída no toca el Modelo Estándar.** Los campos que caen no tienen color, ni carga débil, ni hipercarga. Solo se rompen fuerzas ocultas. *Comprobado con código, en este primer paso de la caída.*
+- **No hay un pariente mejor (R6087).** De las 160 variantes de E, 70 no tienen taquiones: 4 son supersimétricas y las otras 66 son del mismo tipo de paso de montaña. *Comprobado con código en un ejemplo de cada tipo; suponemos que los que tienen los mismos números son iguales.*
+
+| variantes | familias correctas | supersimetría | ¿paso de montaña? |
+|---:|---|---|---|
+| 57 | no | no | sí |
+| 4 | sí | sí | no a este orden |
+| 9 (E) | sí | no | sí |
+
+**Qué significa.** Bloquear la forma interna no basta. Dónde acaba la caída no lo sabemos: no puede ser un vacío plano con energía cero. Los efectos cuánticos podrían cerrar un pequeño hueco en lo alto, pero una estimación dice que duraría poco. *Idea física, sin cálculo completo.*
+
+**Lo útil.** Antes solo sabíamos si estos términos estaban permitidos. Ahora podemos calcular cuánto valen.
+
+**Qué viene.** Aplicar el método al 2532, el más parecido al mundo real. Tiene 22 términos permitidos en un punto especial. La pregunta es si lejos de ese punto no queda ninguno.
+
+**Registro:** R6086 y R6087; título de R6074 actualizado. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 66. Informe: [modelo E](agents/opus-5.5-high/reports/model-e.md).
+
 ## 22 de diciembre de 2026 (vigésima sexta entrada) · Frente B: de dónde sale el modelo 610, y un punto con energía del vacío casi nula que no se queda quieto
 
 **La idea.** El 610 parecía un modelo supersimétrico con la supersimetría rota por el tamaño de una dirección interna. Faltaba encontrar el modelo de partida. Con él se puede preguntar algo mejor: ¿hay algún sitio donde la energía del vacío casi se anule?

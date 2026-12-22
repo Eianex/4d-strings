@@ -910,3 +910,28 @@ def test_r6083_no_minimum_with_equal_numbers():
     n, grad, eig, cubic = a.marginal(raw["core"]["014567"][1])
     assert abs(n) < 1e-9 and grad < 1e-9 and cubic > 80
     assert sorted(eig) == [0] * 5 + [32]
+
+
+def test_r6086_r6087_model_e_is_a_saddle():
+    """Twist fields as exponentials: closed formula against explicit so(8) matrices, no zero among
+    the couplings allowed by the twist; and the stored census of the rigid classes of orbit 0."""
+    import json
+    _program()
+    import e6_model_e_cubic as a
+    f = a.frame()
+    for n, value in ((6, 1 / 12), (2, 1 / 4)):
+        assert f["formula u"][n] == pytest.approx(value)
+        assert f["|<eps'_1|p>|^2"][n] == pytest.approx([value] * 2)
+        assert f["formula u^3 (norm of a row)"][n] == pytest.approx(1 / 4)
+    assert a.right_rules() == {"(1, u, u^-1)": (12, 12), "(1, u^3, u^-3)": (48, 48),
+                               "(u, u^2, u^-3)": {(1, 1): (12, 12), (3, 1): (12, 12)}}
+    raw = json.loads((a.DATA.parent / "e6_orbit0_rigid.json").read_text())
+    assert raw["classes"] == raw["computed"] == 160
+    models = raw["models"]
+    assert sum(len(m["shifts"]) for m in models) == 70
+    free = [m for m in models if not m["gravitini"]]
+    assert sum(len(m["shifts"]) for m in free) == 66
+    assert all(m["twisted cubics allowed"] for m in free)
+    good = [m for m in free if m["readings with three families"]]
+    assert [(m["fermions"], m["scalars"], len(m["shifts"]), m["twisted cubics allowed"])
+            for m in good] == [(284, 432, 9, 156)]

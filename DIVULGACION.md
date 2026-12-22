@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Una de las fuerzas F necesita una reparación nueva
+
+Tras comprobar los momentos internos de las cuerdas, las masas candidatas arreglarían como máximo nueve direcciones. Las fuentes gauge posibles tienen diez incluso descontando una identidad. No basta el argumento genérico: hay que comprobar las amplitudes físicas o cambiar la dirección.
+[Detalle](agents/dot/OPUS-E6-4-F6-WARD.md).
+
 ## Una dirección con exactamente las fuerzas del Modelo Estándar
 
 Al romper la simetría que protegía los exóticos, 22 campos de Higgs dejan exactamente el álgebra SM y permiten por reglas necesarias que tomen masa todos los pares extra. A orden seis aparecen posibles fuerzas F; ahora hay que resolverlas y calcular los acoplamientos reales. No es todavía un vacío físico.

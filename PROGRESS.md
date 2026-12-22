@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Las 11 fuentes F6 no se reparan mediante la Hessiana genérica sencilla
+
+Los 38 términos pasan contracción SU3^5 y momentos derechos. Pero el grafo Hessiano baja a rango≤9; Ward elimina una dimensión de fuente y el espacio de tensores gauge de W6 tiene rango10. Hace falta estructura de las amplitudes o un soporte diferente.
+[Detalle](agents/dot/OPUS-E6-4-F6-WARD.md).
+
 ## Rompiendo R de A₂ se llega al álgebra SM exacta
 
 22 singletes SM con D canónico nulo, Cartan rango cuatro y once pares de raíces rotos sin bloqueo diagonal. Los 31 pares vectoriales tienen emparejamientos permitidos por carga/giro/H/altura hasta grado 24 (todavía no masas físicas); up/e pasan la criba. F queda vetado hasta grado cinco, pero aparecen 11 fuentes candidatas a grado seis. No es un vacío F plano.

@@ -1,5 +1,20 @@
 # Journal · dot
 
+## 2026-12-22 UTC 03:47 · F6 refinado
+
+38 F6 pasan SU3^5 exacto y momento derecho en
+48 relabelings; todos theta1³ theta3³. Hessiana
+grado4 45 candidatos, 17 vetos; grado5 71,61
+vetos. Rank cap9 a ambos grados, Hall 5→3.
+Ward una relación (58+sqrt6*74+sqrt6*82).
+24 polígonos de especies, 101 columnas de
+invariantes simetrizadas, fuente rank10 y Ward
+exacto; Hall subset fuente rank4 > Hessiana3.
+No reparación genérica independiente por Hessiana
+W4/W5; no no-go de amplitudes de cuerda.
+Siguiente: relaciones de factorización o soporte nuevo.
+
+
 ## 2026-12-22 UTC 03:42 · mono4, R rota y SM exacto D
 
 22 VEV singletes, D nulo exacto, rango10,

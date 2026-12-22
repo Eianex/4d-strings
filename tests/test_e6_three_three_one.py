@@ -468,3 +468,15 @@ def test_r6036_gaugino_lepton_mass():
     assert g.doublets(.1, 1, .1, 0) < 1e-12 and g.doublets(0, 1, .1, .1) < 1e-12
     classes, _ = g.mixing()
     assert {k: len(v) for k, v in classes.items()} == {"W_d": 1, "W_u": 1}
+
+
+def test_r6037_local_picture_changes_orbit_5():
+    """dot's rule: in orbit 5 the up terms of degree 6 and 7 and u u d e at 5 and 7 all fail."""
+    _program()
+    import e6_local_pictures as lp
+    import e6_orbit5_yukawa_degree as y
+    local = lp.Local(y.MULT)
+    left = {(k, n): sum(local.ok(tuple(sorted(e + c))) for e, c in y.terms(k, n)[1])
+            for k, n in (("up", 6), ("up", 7), ("uude", 5), ("uude", 7), ("QQQL", 7), ("down", 3),
+                         ("lepton", 4))}
+    assert list(left.values()) == [0, 0, 0, 0, 9, 3, 3]

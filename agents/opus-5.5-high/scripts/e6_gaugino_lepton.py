@@ -14,6 +14,10 @@ same antitriplet as L and the adjoint vev v, Majorana mass m of the gaugino, mas
 adjoint. The light doublet has a gaugino component c, and e^c - gaugino - H_u* gives a Yukawa
 coupling sqrt(2) g c with no superpotential term.
 
+`neutrino` is the usual gaugino seesaw of a lepton doublet whose scalar partner has a part of the
+light Higgs vev: m_nu = (g^2 + g_Y^2) v^2 x^2 / (2 m), v = 174 GeV, x the overlap, m the common
+mass of the light SU(2) x U(1) gauginos. Couplings run in the Standard Model up to m.
+
 `mixing` works on the all-order vacuum of R6017/R6018. It gives the class of every weak antitriplet
 in the unbroken symmetry, and the fewest vevs (or conjugates) that turn one into another. Equal
 classes mean that L_i e_j H_k^dagger nu_l^dagger is allowed for all i, j, k, l.
@@ -26,6 +30,7 @@ from collections import Counter
 import e6_degree7 as d7
 import e6_lepton_number as ln
 import e6_proton_lepton_lock as pl
+import e6_scales as sc
 import numpy as np
 from scipy.optimize import Bounds, LinearConstraint, milp
 
@@ -74,6 +79,12 @@ def doublets(nu, v, m, mu, g=.7):
     return np.sqrt(2) * g * abs(np.linalg.svd(mat)[2][-1][1])
 
 
+def neutrino(m, x=1.):
+    """Neutrino mass in eV for gauginos of mass m (GeV)."""
+    a1, a2, _ = sc.INV - sc.SM / (2 * np.pi) * np.log(m / sc.MZ)
+    return 4 * np.pi * (1 / a2 + .6 / a1) * (174 * x) ** 2 / (2 * m) * 1e9
+
+
 def mixing():
     """({kind: set of classes}, {kind: {fewest vevs between two multiplets: pairs}})"""
     lock = pl.Lock()
@@ -103,6 +114,9 @@ def main():
     for args in ((.1, 1, .1, .1), (.1, 1, .1, 0), (.1, .1, .1, .1), (.01, 1, .01, .01),
                  (1, 0, .1, .1)):
         print("nu, v, m, mu =", args, " lepton Yukawa", round(doublets(*args), 5))
+
+    for m in (1e14, 1e15, 1e16):
+        print(f"gaugino mass {m:.0e} GeV: neutrino mass {neutrino(m):.4f} eV x overlap^2")
 
 
 if __name__ == "__main__":

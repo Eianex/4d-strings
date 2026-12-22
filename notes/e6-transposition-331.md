@@ -806,6 +806,39 @@ Un coeficiente c_ij que dependa del multiplete, por ejemplo por intercambio de e
 
 *Estado: heuristic.* La neutralidad del operador es exacta. El tamaño es un modelo de juguete con dos dobletes de cada carga. No se ha calculado cómo se rompe la supersimetría ni si ⟨ν⟩ ≠ 0 es estable. En la literatura es conocido que un valor del sneutrino mezcla leptones y gauginos en el MSSM, y que las masas de tipo down pueden venir de H_u conjugado, allí por lazos (Dobrescu y Fox, arXiv:1001.3147). Aquí el gaugino es el pesado del SU(3) débil.
 
+## 37. R6037: la regla local de dot, en las dos órbitas
+
+dot ha afinado las secciones 29 y 31 (commit f548b7ba, issue #823). Cada cambio de *picture* actúa sobre un campo concreto y necesita ahí un polo simple: una raíz α con p·α + rᵢ = −1. No basta con que la suma total cuadre. Con otra implementación se obtienen los mismos primeros grados, y se ha aplicado la regla a la órbita 0:
+
+| Operador, en cualquier vacío | Órbita 5, antes | Órbita 5, regla local | Órbita 0 (k_Y = 10/3), antes | Órbita 0, regla local |
+|---|---:|---:|---:|---:|
+| Q uᶜ H_u | 6 | **8** | 5 | **5** |
+| Q dᶜ H_d | 3 | 3 | 3 | 3 |
+| L eᶜ H_d | 4 | 4 | 5 | 5 |
+| uᶜdᶜdᶜ | 3 | — | 5 | 5 |
+| uᶜuᶜdᶜeᶜ | 5 | **8** | — | — |
+| Q Q Q L | 7 | 7 | — | — |
+
+(— : no recalculado.) En la órbita 5 el top necesita cinco valores en cualquier vacío, sin usar la planitud F de la sección 30. En la órbita 0 bastan dos: pasan la regla los 36 términos de grado 5 de la lectura estudiada. La diferencia entre los dos modelos queda más clara que antes. También cae el operador uᶜuᶜdᶜeᶜ de grado 5 que preocupaba en la sección 31.
+
+dot ha demostrado además (commit 457c5685) que dos de las fuentes de grado 7 de la dirección I tienen coeficiente físico no nulo, y que los dos cúbicos que supone la sección 30 tampoco se anulan. La dirección I queda descartada salvo correcciones de los valores que empiecen a orden dos.
+
+*Estado: numerical* (condiciones necesarias; una lectura de color y débil en la órbita 0). Script: [`e6_local_pictures.py`](../agents/opus-5.5-high/scripts/e6_local_pictures.py).
+
+## 38. R6038: con la misma escala, un neutrino con masa del tamaño observado
+
+En la sección 36 el Higgs ligero puede contener una parte x de los dobletes escalares que acompañan a los leptones, porque nada los distingue una vez rota la supersimetría. Entonces los gauginos ordinarios de SU(2) × U(1), de masa m, dan masa a un neutrino. Es el balancín de gauginos, conocido en el MSSM con sneutrinos encendidos:
+
+    m_ν = (g² + g_Y²) v² x² / (2m),   v = 174 GeV.
+
+| m | m_ν / x² |
+|---|---:|
+| 10¹⁴ GeV | 0,07 eV |
+| 10¹⁵ GeV | 0,007 eV |
+| 10¹⁶ GeV | 0,0007 eV |
+
+La oscilación atmosférica pide al menos un neutrino de unos 0,05 eV, es decir, m ~ 1,5 · 10¹⁴ GeV con x ~ 1. El tau de la sección 36 pide 10¹⁵ a 10¹⁶ GeV para otras dos masas (⟨ν⟩ y la del adjunto). Hay un factor diez o más entre ambas, que tendría que explicar la ruptura de supersimetría. Solo da masa a un neutrino; el segundo que exigen los datos no sale aquí. *Estado: heuristic.*
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.

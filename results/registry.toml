@@ -17137,3 +17137,25 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6020", "R6021", "R6035"]
 evidence = ["agents/opus-5.5-high/scripts/e6_gaugino_lepton.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6037"
+title = "Local picture-changing rule of model dot (issue 823, commit f548b7ba), reproduced with separate code and applied to both three-family theories. Orbit 5, any vacuum: Q u Hu and u u d e start at degree 8 and Q Q Q L at 7, which sharpens the lower bounds of R6028 and R6031 without using F-flatness. Orbit 0, one k_Y = 10/3 reading: the degree-5 up-type terms all survive, so the up Yukawa needs two vevs there against five in orbit 5. Necessary conditions only"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6028", "R6031", "R6033"]
+evidence = ["agents/opus-5.5-high/scripts/e6_local_pictures.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6038"
+title = "Transposition orbit 0 with supersymmetry broken at high scale as in R6036: the seesaw with the SU(2) x U(1) gauginos gives one neutrino a mass (g^2 + g_Y^2) v^2 x^2 / (2 m), 0.07 eV x^2 for m = 1e14 GeV and 0.007 eV x^2 for 1e15 GeV, with x the overlap of the light Higgs with the scalar partner of the lepton doublet. Order of magnitude of the atmospheric mass for m near 1.5e14 GeV. One neutrino only, supersymmetry breaking assumed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6036"]
+evidence = ["agents/opus-5.5-high/scripts/e6_gaugino_lepton.py", "notes/e6-transposition-331.md"]

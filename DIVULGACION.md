@@ -1,6 +1,36 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, decimoctava entrada): tres familias de quarks sin supersimetría
+## Lo último (22 de diciembre, decimonovena entrada): tres familias completas sin supersimetría
+
+**Lo que faltaba.** En la entrada anterior teníamos modelos sin supersimetría y con tres familias de quarks, pero les sobraba un trío de partículas imposible. Hemos repetido la misma regla de signos en un modelo hermano, y esta vez sale todo.
+
+**Qué es una familia.** Son cinco piezas. Cada una tiene una hipercarga Y, y con ella se calcula la carga eléctrica: Q = T + Y, donde T vale +1/2 o −1/2 para los miembros de un doblete y 0 para una partícula suelta.
+
+- Doblete de quarks, Y = 1/6: cargas 1/2 + 1/6 = 2/3 (up) y −1/2 + 1/6 = −1/3 (down).
+- Antiquark up, Y = −2/3.
+- Antiquark down, Y = 1/3.
+- Doblete de leptones, Y = −1/2: cargas 0 (neutrino) y −1 (electrón).
+- Positrón, Y = 1.
+
+**La cuenta.** El modelo tiene más partículas de cada tipo, y también sus imágenes en el espejo. Una partícula y su imagen pueden unirse y ganar una masa grande. Lo que importa es la diferencia:
+
+- dobletes de quarks: 5 − 2 = 3;
+- antiquarks up: 5 − 2 = 3;
+- antiquarks down: 17 − 14 = 3;
+- dobletes de leptones: 23 − 20 = 3;
+- positrones: 5 − 2 = 3.
+
+**Tres en los cinco casos.** Nadie lo ha impuesto. *Comprobado con código, sin correcciones cuánticas.*
+
+**Dos ventajas más.** En muchas cuerdas aparecen partículas con media carga del electrón, que nadie ha visto. Aquí todas las partículas sin masa tienen cargas normales. Y las tres fuerzas parten con la proporción correcta para nacer iguales.
+
+**Cómo sabemos que la cuenta es buena.** Una teoría con partículas que distinguen izquierda de derecha puede ser incoherente. Para que no lo sea, ciertas sumas de cargas al cubo tienen que valer lo justo. No lo pusimos como condición, y se cumple con trece decimales.
+
+**Lo que falta, y es mucho.** Sin supersimetría, el vacío suele tener energía, y esa energía empuja al modelo a cambiar de forma. No sabemos todavía si este aguanta. También sobran fuerzas y partículas que habría que hacer pesadas. Otros grupos han construido modelos parecidos por otros caminos; no hemos comparado el nuestro con los suyos.
+
+**Qué viene.** Calcular la energía de su vacío.
+
+## 22 de diciembre (decimoctava entrada): tres familias de quarks sin supersimetría
 
 **El cambio de plan.** La supersimetría empareja cada fermión (como el electrón) con un bosón (como el fotón). Nadie ha visto esas parejas. Llevábamos días buscando qué la rompe. Ahora la hemos quitado desde el principio.
 

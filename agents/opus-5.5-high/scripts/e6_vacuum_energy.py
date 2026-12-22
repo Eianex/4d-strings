@@ -1,24 +1,33 @@
 """One-loop vacuum energy of the non-supersymmetric models of e6_no_susy_orbits.py.
 
     V = -(M^4/2) I,   I = int_F d^2 tau/tau_2^2  Z(tau),   Z = tau_2^-1 |eta|^-4 (sum of sectors),
-where M = M_s/(2 pi) with alpha' M_s^2 = 1, and Z = (N_b - N_f)/tau_2 + ... at large tau_2.
+where M = M_s/(2 pi) with alpha' M_s^2 = 1, and Z = (N_b - N_f)/tau_2 + ... at large tau_2: eqs.
+(2.1), (2.2) and (2.8) of arXiv:1502.03087. `so16` integrates the ten-dimensional SO(16) x SO(16)
+string with the same convention: I = -725.967, where that paper quotes Lambda = -I = 725.
+
+Einstein frame: k_a g_a^2 = g^2 = 4 kappa^2 alpha'^-1 with m^2 = 4 h/alpha', so M_s = g M_P/2
+(M_P reduced) and V_E = V (M_P^2 alpha' g^2/4)^2 = v g^4 M_P^4/16 with v = V/M_s^4.
 
 Each Z(theta^a h^al, theta^b h^be) is written as a representative with a = 0 and b | 6 evaluated at
 gamma tau. There the lattice sum has a single term Theta_L[mu, nu] on the lattice L fixed by
 theta^b. At the rational point L contains an orthogonal sum of planar lattices with finite index
-(`planes`), so Theta is a finite sum over glue classes of products of planar theta functions, without
-truncation in q.
+(`planes`), so Theta is a finite sum over glue classes of products of planar theta functions,
+without truncation in q.
+
+Run (3 min for the toral data, kept in DIR, then 10 min):
+PYTHONPATH=src python agents/opus-5.5-high/scripts/e6_vacuum_energy.py [INDEX] [--cache DIR]
 """
 
+import argparse
 import itertools
+import json
 import math
-from fractions import Fraction as Fr
 
 import numpy as np
 import sympy as sp
+from scipy.special import expn
 
 from strings4d import front_a3 as fa
-
 
 # ------------------------------------------------------------------ frames of planar lattices
 
@@ -30,7 +39,7 @@ def kernel(m):
 
 
 def planes(gram, top=12):
-    """Mutually orthogonal pairs (a, b), a^2 = b^2 = -2 a.b, or single vectors, in a definite lattice.
+    """Mutually orthogonal pairs (a, b), a^2 = b^2 = -2 a.b, or single vectors.
 
     Rows in the given basis; greedy by length, so that the index of the frame stays small."""
     n, out = gram.rows, []
@@ -95,20 +104,29 @@ class Frame:
         """sum_p exp(i pi tau p_L^2 - i pi taubar p_R^2 + 2 pi i p.nu), p in L + mu.
 
         mu in coordinates of L, nu in dual coordinates (nu.b_i)."""
-        total = np.ones(len(self.reps), complex)
-        for gram, right, conv, b in self.blocks:
-            c = (self.reps + mu) @ conv
-            c = np.round(c - np.floor(c + 1e-9), 9)
-            key, inv = np.unique(c, axis=0, return_inverse=True)
+        return self.terms(mu, nu, tau).sum()
+
+    def terms(self, mu, nu, tau):
+        """The contribution of each glue class."""
+        total, cache = np.ones(len(self.reps), complex), self.__dict__.setdefault("cache", {})
+        for i, (gram, right, conv, b) in enumerate(self.blocks):
+            if (i, mu.tobytes()) not in cache:
+                c = (self.reps + mu) @ conv
+                c = np.round(c - np.floor(c + 1e-9), 9)
+                key, inv = np.unique(c, axis=0, return_inverse=True)
+                exact = np.round(key * 20736) / 20736               # denominators 2^a 3^b
+                assert abs(exact - key).max() < 1e-8
+                cache[i, mu.tobytes()] = exact, inv
+            key, inv = cache[i, mu.tobytes()]
             s = b @ nu
             t = -np.conj(tau) if right else tau
             low = np.linalg.eigvalsh(gram)[0]
-            m = int(math.sqrt(40 / (math.pi * t.imag * low))) + 2
+            m = int(math.sqrt(90 / (math.pi * t.imag * low))) + 2
             n = np.array(list(itertools.product(range(-m - 1, m + 1), repeat=len(gram))), float)
             x = n[None] + key[:, None]
             quad = np.einsum("kni,ij,knj->kn", x, gram, x)
             total *= np.exp(1j * np.pi * t * quad + 2j * np.pi * (x @ s)).sum(1)[inv.ravel()]
-        return total.sum()
+        return total
 
 
 # ------------------------------------------------------------------ partition function
@@ -176,34 +194,87 @@ class Vacuum:
         return sum(self.value(rep, act(w, tau)) for rep, w in self.table.values()) / 12
 
 
-def integral(vac, massless, nx=8, ny=12, cut=3.):
-    """(I, contribution of tau_2 > cut) with Gauss-Legendre up to cut.
+def gauss(n, a, b):
+    x, w = np.polynomial.legendre.leggauss(n)
+    return (b - a) / 2 * x + (a + b) / 2, (b - a) / 2 * w
 
-    Beyond the cut the massless states give massless/(2 cut^2) and the rest is a single exponential
-    fitted at cut - 0.5 and cut."""
-    def gauss(n, a, b):
-        x, w = np.polynomial.legendre.leggauss(n)
-        return (b - a) / 2 * x + (a + b) / 2, (b - a) / 2 * w
-    total = 0.
+
+def degeneracies(total, ys, top=5, n1=12):
+    """{j: bosons - fermions with alpha' m^2 = 4 j/6}, from the constant mode in tau_1.
+
+    At the rational point p_R^2 is a multiple of 1/3, so all the levels are multiples of 1/6."""
+    ys = np.asarray(ys)
+    g = np.array([np.mean([total(complex((k + .5) / n1, y)).real for k in range(n1)]) * y
+                  for y in ys])
+    j = np.arange(-3, top + 1)
+    err = 1e-13 * np.exp(2 * np.pi * ys) + 1e6 * np.exp(-4 * np.pi * ys * (top + 1) / 6)
+    a = np.exp(-4 * np.pi * np.outer(ys, j / 6)) / err[:, None]
+    scale = a.max(0)
+    f = np.linalg.lstsq(a / scale, g / err, rcond=1e-13)[0] / scale
+    return dict(zip(j.tolist(), f.tolist(), strict=True))
+
+
+def integral(total, deg, nx=8, ny=12, cut=2.5):
+    """(I, tail). Gauss-Legendre up to cut; beyond it sum_j n_j E_3(4 pi cut j/6)/cut^2."""
+    inner = 0.
     for x, wx in zip(*gauss(nx, 0., .5), strict=True):
         for y, wy in zip(*gauss(ny, math.sqrt(1 - x * x), cut), strict=True):
-            total += 2 * wx * wy * vac.total(complex(x, y)).real / y**2      # Z(-taubar) = Z*
+            inner += 2 * wx * wy * total(complex(x, y)).real / y**2          # Z(-taubar) = Z*
+    if any(abs(n) > 1e-3 for j, n in deg.items() if j < 0):
+        raise ValueError("tachyon")
+    tail = sum(n * expn(3, 4 * np.pi * cut * j / 6) for j, n in deg.items() if j >= 0) / cut**2
+    return inner + tail, tail
 
-    def rest(y):
-        return np.mean([vac.total(complex((k + .5) / 16, y)).real for k in range(8)]) * y - massless
-    r1, r0 = rest(cut - .5), rest(cut)
-    tail = massless / (2 * cut**2)
-    if abs(r0) > 1e-9 and r1 / r0 > 1:
-        rate = 2 * math.log(r1 / r0)
-        y = cut + (np.arange(4000) + .5) * .005
-        tail += (r0 * np.exp(-rate * (y - cut)) / y**3).sum() * .005
-    return total + tail, tail
+
+def so16(tau):
+    """Z of the ten-dimensional SO(16) x SO(16) heterotic string."""
+    def chars(n, t):
+        a, b, c = theta1d(0, 0, t) ** n, theta1d(0, .5, t) ** n, theta1d(.5, 0, t) ** n
+        return (a + b) / 2, (a - b) / 2, c / 2
+    big, small = chars(8, tau), [np.conj(x) for x in chars(4, tau)]
+    (o, v, s), (ro, rv, rs) = big, small
+    z = rv * (o * o + s * s) - 2 * rs * o * s + 2 * ro * v * s - rs * (v * v + s * s)
+    return z / eta(tau) ** 24 / np.conj(eta(tau)) ** 12 / tau.imag**4
 
 
 def net_massless(states):
-    """N_b - N_f of all the massless states, with the gravity multiplet, from the eight sectors."""
+    """N_b - N_f from the eight sectors; 4 = graviton (2), dilaton, axion."""
     n = 4
     for (a, _), st in states.items():
         for (_, _, r), m in st.items():
             n += (1 if a in (0, 3) else 2) * m * (1 if r[0].denominator == 1 else -1)
     return n
+
+
+def model(index, cache=None):
+    """Vacuum of a stored model of orbit 5."""
+    import e6_no_susy as ns
+    import e6_no_susy_orbits as no
+    raw = {m["index"]: m for m in json.loads(no.DATA.read_text())["models"]}[index]
+    return Vacuum(ns.Split(no.setup(5, cache)["orb"], raw["d"], raw["eps"]))
+
+
+def report(index, cache=None):
+    ys = np.arange(1.5, 3.3, .2)
+    ten = [integral(so16, {0: 0}, 12, 20, c)[0] - 2112 / (5 * c**5) for c in (3., 4.)]
+    print("SO(16) x SO(16), D = 10: I =", ten)
+    vac = model(index, cache)
+    z = .137 + 1.21j
+    print("without h: |Z| =", abs(sum(vac.value(r, act(w, z)) for p, (r, w) in vac.table.items()
+                                      if p[1] == p[3] == 0) / 6))
+    print("modular invariance:", abs(vac.total(z + 1) - vac.total(z)),
+          abs(vac.total(-1 / z) - vac.total(z)))
+    deg = degeneracies(vac.total, ys)
+    print("N_b - N_f for alpha' m^2 = 4 j/6:", {j: round(n, 4) for j, n in deg.items()})
+    for nx, ny, cut in ((6, 9, 2.), (8, 12, 2.), (8, 12, 2.5), (10, 15, 3.)):
+        val, tail = integral(vac.total, deg, nx, ny, cut)
+        print(f"nodes {nx} x {ny}, cut {cut}: I = {val:.6f} (tail {tail:.6f}), "
+              f"V/M_s^4 = {-val / (2 * (2 * np.pi) ** 4):.7f}", flush=True)
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("index", type=int, nargs="?", default=610)
+    ap.add_argument("--cache", help="directory for the toral data of the orbifold (3 min)")
+    args = ap.parse_args()
+    report(args.index, args.cache)

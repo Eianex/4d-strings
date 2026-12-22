@@ -1,6 +1,57 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, vigésima séptima entrada): el modelo E no aguanta, pero hemos aprendido a medir por qué
+## Lo último (22 de diciembre, vigésima octava entrada): un modelo muy limpio con una fuerza de más
+
+**En una frase.** El modelo S tiene las tres familias y nada raro en las cargas, pero mientras sea supersimétrico conserva una fuerza extra que impide dar masa a algunas partículas que sobran.
+
+**De dónde sale.** En una entrada anterior dijimos que nuestros modelos no podían romper la supersimetría y conservar las familias. Era un error, y lo hemos corregido más abajo. La supersimetría empareja cada fermión (como el electrón) con un bosón (como el fotón). Al revisar el error aparecieron dos modelos supersimétricos con tres familias. El más sencillo es S.
+
+**Qué fuerzas tiene.** El Modelo Estándar usa SU(3) para el color, SU(2) para la fuerza débil y U(1) para la hipercarga Y. S tiene justo esas tres, más diez fuerzas de tipo U(1). Una fuerza U(1) funciona como el electromagnetismo: cada partícula lleva un número, su carga, y en cada choque la suma de cargas no cambia.
+
+**¿Es nuevo?** No. Comparamos sus partículas una por una con las de un modelo que ya conocíamos. Son las mismas. S es ese modelo con sus parámetros internos cambiados, como una guitarra con las cuerdas a otra tensión. *Comprobado con código.*
+
+**La fuerza que sobra.** Una fuerza U(1) deja de notarse cuando se enciende un campo que lleva su carga. Es lo que hace el campo de Higgs con parte de la fuerza débil. En S hay 47 campos neutros que podrían encenderse. La supersimetría pide que sus cargas se compensen: si uno lleva +1, otro debe llevar −1.
+
+Una de las diez fuerzas, que llamamos U′, tiene un problema:
+
+- 41 de esos campos llevan carga U′ = 0;
+- los otros 6, los N, llevan todos +5.
+
+Con +5, +5 y +5 no hay manera de sumar cero. Así que los N se quedan apagados y U′ sobrevive. *Es una demostración exacta.*
+
+**Por qué importa.** Una masa une dos partículas, y su carga total debe ser cero. S tiene quarks extra, D y dᶜ:
+
+- D lleva −4 y dᶜ lleva −1;
+- −4 + (−1) = −5, que no es 0.
+
+Luego D no puede tener masa. Pasa lo mismo con tres pares de dobletes parecidos al Higgs. No los hemos visto en los experimentos, así que deben volverse pesados de algún modo.
+
+**La salida.** Se añade N, que lleva +5: −4 − 1 + 5 = 0. Si N se enciende, los quarks extra se vuelven pesados. Solo puede hacerlo cuando la supersimetría se rompe, y en el mundo real está rota o no existe. *Que N se encienda es una idea por comprobar.*
+
+**Electrones o protón.** Llamamos vacío a cada manera de encender los campos. Las masas cambian de uno a otro:
+
+| | vacío I | vacío III |
+|---|---|---|
+| quarks up con masa | 3 | 1 |
+| quarks down con masa | 3 | 2 |
+| electrones, muones y taus con masa | 0 | 3 |
+| protón protegido | ✅ sí | ❌ no |
+
+El vacío I acierta con los quarks y el protón, y falla con los electrones. El III hace lo contrario. *Comprobado con código qué está prohibido. Lo permitido puede ser más pequeño de lo que parece, porque falta calcular su valor.*
+
+**¿Y si rompemos la supersimetría?** Probamos todas las maneras de un tipo sencillo: 766 casos. Solo 10 conservan las tres familias, y 8 de ellos tienen taquiones, partículas que avisan de una caída inmediata: 10 − 8 = 2. Los dos que quedan tienen los mismos números que el modelo 2532, que ya conocíamos. *Comprobado con código.*
+
+| el modelo S | estado |
+|---|---|
+| tres familias y cargas normales | ✅ comprobado con código |
+| sin fuerzas ocultas intensas | ✅ comprobado con código |
+| solo un par de Higgs ligero | ❌ no, mientras haya supersimetría |
+| electrones con masa y protón estable a la vez | ❌ no lo hemos encontrado |
+| qué enciende los campos | sin respuesta |
+
+**Qué viene.** Calcular si N se enciende por sí solo al romper la supersimetría, y después buscar la masa del electrón.
+
+## 22 de diciembre (vigésima séptima entrada): el modelo E no aguanta, pero hemos aprendido a medir por qué
 
 **En una frase.** Hemos calculado los 156 términos que faltaban en el modelo E, y todos empujan: E está en un paso de montaña, no en un valle.
 
@@ -405,7 +456,7 @@ Hagamos media vuelta solo en las cortas. El punto r + b pasa a −r + b. La dife
 
 Para que el movimiento valga, 2r tendría que ser un punto de la red. Pero r es un tercio de un paso de la red, así que 2r son dos tercios de paso, y ahí no hay ningún punto. El movimiento está prohibido. Con el cuarto de vuelta pasa algo parecido. *Hemos comprobado los 288 giros posibles.*
 
-**Qué significa.** Las dimensiones largas sirven para que las tres fuerzas nazcan iguales, pero en este modelo no pueden romper la supersimetría y conservar las familias. Hay que buscar otra causa.
+**Qué significa.** Las dimensiones largas sirven para que las tres fuerzas nazcan iguales, pero en este modelo quedan prohibidos esos dos movimientos. *Corrección (22 de diciembre): hay un tercero, media vuelta en solo dos de las cuatro dimensiones cortas, que la red sí permite. Falta contar sus familias.*
 
 **¿Y una fuerza oculta?** Es la candidata clásica: una fuerza que no notamos y que se vuelve muy intensa a cierta energía. El modelo solo ofrece una, y nace con 1/α = 42,5, muy débil. En el mejor caso se haría intensa a 60 000 GeV. Harían falta unos 200 000 000 000 000 000 GeV. *Estimación, pero le faltan más de doce ceros.*
 
@@ -421,7 +472,7 @@ Para que el movimiento valga, 2r tendría que ser un punto de la red. Pero r es 
 
 número de familias = ½ × (3 − 3) = 0.
 
-La naturaleza distingue izquierda de derecha, porque la fuerza débil solo actúa sobre una de ellas. Un modelo con balance cero no sirve. *Es un argumento general, y hemos comprobado con código que no hay excepciones en los siete modelos de esta clase.*
+La naturaleza distingue izquierda de derecha, porque la fuerza débil solo actúa sobre una de ellas. Un modelo con balance cero no sirve. *Corrección (22 de diciembre): esta conclusión era falsa. La cuenta ½ × (3 − 3) supone que el medio paso cambia unos puntos especiales por otros, y en estos siete modelos no los cambia. El modelo 610 rompe la supersimetría así y conserva tres familias.*
 
 **Qué queda.** Dos variantes en las que, además del signo, giran las dimensiones ocultas un cuarto de vuelta o media vuelta. En ellas la segunda mitad no sale reflejada. El precio es que también giran las cargas, y hay que ver si las fuerzas conocidas sobreviven.
 

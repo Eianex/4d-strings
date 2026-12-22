@@ -4,6 +4,32 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (vigésima octava entrada) · Frente B: el modelo S pasa la prueba, pero es un viejo conocido y le sobra una fuerza
+
+**La idea.** Una regla nuestra que cerraba el camino supersimétrico era falsa. Al revisarla salieron dos modelos supersimétricos con tres familias, S y S5. S parecía muy limpio: color, fuerza débil y once fuerzas como la del electromagnetismo, sin nada más. Había que comprobarlo y ver qué masas da.
+
+**Qué salió.**
+- **S aguanta (R6090).** Tres familias, cargas normales a cualquier masa y ninguna inconsistencia. *Comprobado con código por dos caminos; las anomalías, en fracciones exactas.*
+- **S no es un modelo nuevo (R6093).** Es el modelo de partida del que ya hablábamos (la órbita 0), con sus parámetros internos movidos a un punto general. *Comprobado con código, campo a campo.*
+- **Mientras haya supersimetría le sobra una fuerza (R6094).** Ningún vacío la rompe, y mantiene sin masa tres pares de quarks extra y tres pares de dobletes de tipo Higgs. *Demostrado con una cuenta exacta.*
+- **Hay que elegir entre leptones y protón (R6095).** En un vacío todos los quarks pueden tener masa y el protón está protegido, pero los electrones no pesan nada. En otro pesan los electrones y nada protege al protón. *Comprobado con código qué términos están prohibidos; los permitidos podrían valer menos.*
+- **Una salida parcial.** Al romperse la supersimetría puede encenderse un campo N, parecido al neutrino derecho. Da masa a los tres pares de quarks extra sin tocar la protección del protón. *Idea física; las reglas están comprobadas con código, pero no que N se encienda.*
+- **Romper la supersimetría con el tamaño del toro no funciona aquí (R6096).** Hemos recorrido los 766 casos de un tipo: 10 conservan tres familias y solo 2 no tienen taquiones. Esos dos parecen nuestro viejo modelo 2532. En los 10 la supersimetría se rompe a la energía más alta, la de las cuerdas. *Comprobado con código.*
+
+| S | estado |
+|---|---|
+| tres familias, cargas y fuerzas | sí |
+| masas para todos los quarks | permitidas |
+| masas para los electrones con protón estable | no |
+| quarks extra pesados | solo sin supersimetría |
+| algo que fije los campos | no a primera vista |
+
+**Qué hemos corregido.** Las frases que decían que el camino supersimétrico estaba cerrado, aquí, en la divulgación y en la nota. Está abierto; no buscarlo era una elección.
+
+**Qué viene.** Calcular si N se enciende al romper la supersimetría y buscar otro vev que dé masa a los electrones sin abrir la puerta al protón. S5 está sin estudiar.
+
+**Registro:** R6088 a R6096. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 67 y 68. Informes: [auditoría](agents/opus-5.5-high/reports/r6045-audit.md) y [modelo S](agents/opus-5.5-high/reports/model-s.md).
+
 ## 22 de diciembre de 2026 (vigésima séptima entrada) · Frente B: el modelo E tampoco es estable, y ya sabemos calcularlo exactamente
 
 **La idea.** El modelo E era nuestro mejor candidato sin deformaciones de la forma interna. Quedaban 156 combinaciones de tres escalares por calcular. Si una sola cuenta, la energía baja por algún lado y E es un paso de montaña, no un valle.
@@ -255,7 +281,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 - **Tampoco sirve una fuerza oculta (R6047).** La única disponible es demasiado débil. En el mejor caso se haría intensa a unos 6 × 10⁴ GeV, y harían falta unos 2 × 10¹⁷ GeV. *Estimación, pero con un margen enorme.*
 
-**Qué significa.** El toro grande sigue sirviendo para la hipercarga, pero no rompe la supersimetría. Las dos causas habituales quedan cerradas en este modelo.
+**Qué significa.** El toro grande sigue sirviendo para la hipercarga, pero en la órbita 0 no rompen la supersimetría los giros de media vuelta en los dos planos ni los de cuarto de vuelta. La media vuelta en un solo plano está abierta. La fuerza oculta de la órbita 0 es demasiado débil. *(Corregido el 22 de diciembre.)*
 
 **Qué viene.** Buscar modelos parecidos sin supersimetría desde el principio, con tres familias y estables.
 
@@ -268,11 +294,11 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 *Corrección (vigésima sexta entrada): R6045 está refutado; el modelo 610 es un contraejemplo.*
 
 **Qué salió (R6045).**
-- **La versión simple borra las familias.** La mitad de los puntos especiales del espacio interno da familias y la otra mitad da sus imágenes en el espejo. Se cancelan. *Argumento de puntos fijos, con las clases comprobadas por código.*
+- **Creíamos que la versión simple borraba las familias. Era falso: ese medio paso no intercambia los puntos especiales.** *(Corregido el 22 de diciembre.)* El argumento era este. La mitad de los puntos especiales del espacio interno da familias y la otra mitad da sus imágenes en el espejo. Se cancelan. *Argumento de puntos fijos, con las clases comprobadas por código.*
 - **No se arregla cambiando las cargas.** En las siete órbitas, las opciones disponibles difieren en pasos de orden 3, y harían falta pasos de orden 2. *Comprobado con código.*
 - **Quedan dos variantes.** Son giros de orden 2 y 4 que conservan las familias en la segunda mitad, a cambio de girar también las cargas. Las de orden 3 y 6 quedan descartadas. *Comprobado con código.*
 
-**Qué significa.** El parecido entre las dos energías sigue siendo solo una pista. El camino directo está cerrado para toda esta clase de modelos.
+**Qué significa.** El parecido entre las dos energías sigue siendo solo una pista. El camino directo no está cerrado: el 610 lo recorre y conserva tres familias. *(Corregido el 22 de diciembre.)*
 
 **Qué viene.** Ver si alguna de las dos variantes respeta el Modelo Estándar y las tres familias.
 

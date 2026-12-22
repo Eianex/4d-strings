@@ -17251,7 +17251,7 @@ evidence = ["agents/opus-5.5-high/scripts/e6_r_twists.py", "notes/e6-transpositi
 
 [[result]]
 id = "R6047"
-title = "Transposition orbit 0: gaugino condensation cannot give the scale m_S ~ 1e15 to 1e16 GeV. The only SU(3) outside the Standard Model has level 2 and alpha^-1 = 42.5 at the string scale; without matter it confines at 6e4 GeV (7e8 GeV with the tree value 29.1), against the 2e17 GeV needed for Lambda^3/M_P^2 = 1e15 GeV. One loop"
+title = "[Scope added 2026-12-22: this is about orbit 0 only; orbit 5 has a hidden SU(3) of level 1.] Transposition orbit 0: gaugino condensation cannot give the scale m_S ~ 1e15 to 1e16 GeV. The only SU(3) outside the Standard Model has level 2 and alpha^-1 = 42.5 at the string scale; without matter it confines at 6e4 GeV (7e8 GeV with the tree value 29.1), against the 2e17 GeV needed for Lambda^3/M_P^2 = 1e15 GeV. One loop"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
@@ -17738,3 +17738,111 @@ date = "2026-12-22"
 depends_on = ["R6069", "R6074", "R6086"]
 assumptions = ["rational point, tree level", "except for the 9 classes of type E, the couplings were computed in ONE representative per spectrum; that classes with equal numbers are the same model is a conjecture", "in the spectrum with 324 fermions only that the couplings are non-zero is known, not their value"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6086_r6087_model_e_is_a_saddle", "agents/opus-5.5-high/scripts/e6_orbit0_rigid.py", "agents/opus-5.5-high/data/e6_orbit0_rigid.json", "agents/opus-5.5-high/reports/model-e.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6088"
+title = "Order-2 gauge shifts of a transposition orbit: for every charge and torsion the net chirality of the quotient by (-1)^F e(delta) is that of the orbit minus that of the supersymmetric quotient by e(delta). Since the orbit has three families, three non-supersymmetric families need a supersymmetric twin with zero, or with six if the chirality is reversed. With delta in I* the supersymmetric index is even"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6050", "R6063", "R6085"]
+assumptions = ["the general statement is an argument (states of theta^a survive in one of the two quotients, states of theta^a e(delta) are the same with opposite chirality); it was compared charge by charge in 610 and 2532 with both torsions", "even index with delta in I*: fixed-point argument and seven computed cases"]
+evidence = ["agents/opus-5.5-high/scripts/e6_susy_shifts.py", "agents/opus-5.5-high/data/e6_susy_shifts.json", "agents/opus-5.5-high/reports/r6045-audit.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6089"
+title = "Orbit 5 divided by a pure gauge shift of order 2: all 168 classes with an F vector and no half period computed with both torsions. 36 of the 336 cases are supersymmetric with three net Standard Model families, k_Y/k_2 = 5/3 and a separate weak SU(2), in three spectra (300, 304, 324 Weyl fermions). Model S5 (300 Weyl fermions, 536 scalars, 32 vectors, SU(3)^2 x SU(2)^3 x U(1)^7, one anomalous U(1)) was checked with the modular engine; standard charges at every mass level"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6050", "R6052"]
+assumptions = ["the 32 classes without half period and without F vector and the 55 with half period were not enumerated"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6088_r6096_supersymmetric_models_s5_and_s", "agents/opus-5.5-high/scripts/e6_susy_shifts.py", "agents/opus-5.5-high/data/e6_susy_shifts.json", "agents/opus-5.5-high/reports/r6045-audit.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6090"
+title = "Model S: orbit 0 with rational Wilson lines on the plane-3 torus. One supersymmetry, gauge group SU(3)_c x SU(2)_w x U(1)^11, 184 Weyl fermions (gauginos included), 324 scalars, 22 vectors, three net families, k_Y/k_2 = 5/3, standard charges at every mass level (F^2 = 4, F.h = 1), no anomalous U(1) and no hidden nonabelian group. Checked by the modular engine and twice by the Hamiltonian enumeration; anomalies and Green-Schwarz relation in exact fractions"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6000", "R6052"]
+assumptions = ["a point of the plane-3 moduli space chosen by hand"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6088_r6096_supersymmetric_models_s5_and_s", "agents/opus-5.5-high/scripts/e6_susy_shifts.py", "agents/opus-5.5-high/data/e6_susy_shifts.json", "agents/opus-5.5-high/reports/r6045-audit.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6091"
+title = "Orbit 0: the half turn in one right plane with a translation of the plane-3 torus is a lattice automorphism that leaves colour and weak untouched. Every such quotient contains (-1)^F times a gauge shift, so it breaks supersymmetry. Its families are not computed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6046"]
+assumptions = ["the level matching of the sector theta x is not solved"]
+evidence = ["agents/opus-5.5-high/scripts/e6_half_turn.py", "agents/opus-5.5-high/reports/r6045-audit.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6092"
+title = "Hidden gauge factors of 610, 2532 and E at one loop: only the level-1 SU(3) of 610 is asymptotically free with its massless matter. A one-loop vacuum energy plus one QCD-like condensate has no minimum in the dilaton"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6050", "R6063", "R6074"]
+assumptions = ["one loop, no string thresholds", "the sign and size of the condensate energy are an estimate; without supersymmetry there is no exact effective potential"]
+evidence = ["agents/opus-5.5-high/scripts/e6_hidden_forces.py", "agents/opus-5.5-high/reports/r6045-audit.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6093"
+title = "Model S is orbit 0 (R6000, R6001) at a generic point of its plane-3 torus: exact isometry of the 45 charged fields (abelian charges, sector, gauge role, hypercharge, right-moving A2 classes) with the table of R6000 for each of its 18 hypercharge readings with k_Y = 10/3. So the 18 readings are equivalent, and R6020, R6021 and R6035, computed for the first one, hold for all of them and for S"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6000", "R6001", "R6090"]
+assumptions = ["equivalence of the charged massless fields and of the selection rules used so far; not a proof for massive states"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6088_r6096_supersymmetric_models_s5_and_s", "agents/opus-5.5-high/scripts/e6_model_s.py", "agents/opus-5.5-high/data/e6_model_s.json", "agents/opus-5.5-high/reports/model-s.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6094"
+title = "Model S: every supersymmetric vacuum keeps U(1)_Y x U(1)'. An integer combination of the 14 charges vanishes on 41 of the 47 neutral charged weights and is positive on the other 6 (the N fields of theta^1), so these never belong to a D-flat set. Q, u^c, e^c have 3U' = 2; d^c, L, H_d -1; D, H_u -4; N 5: three 27 of E6 with equal charges for the two anti-fives. Three D-d^c pairs and three H_u-L pairs stay massless to all orders"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6090", "R6093"]
+assumptions = ["generic point of the plane-3 torus: the plane-3 adjoints have only their Cartan components", "supersymmetric vacua made of massless fields"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6088_r6096_supersymmetric_models_s5_and_s", "agents/opus-5.5-high/scripts/e6_model_s.py", "agents/opus-5.5-high/data/e6_model_s.json", "agents/opus-5.5-high/reports/model-s.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6095"
+title = "Model S, selection rules with the torus moduli on, four D-flat directions: the one of R6017 has no source below order 9, allows mass for all quarks and forbids u^c d^c d^c, L L e^c, QQD, QQQL and u^c u^c d^c e^c, but charged leptons are massless to all orders; that of R6019 has sources of order 3 at generic moduli and is not controlled; two new ones with lepton masses allow u^c d^c d^c with one vev. The top needs one vev. Masses of the octets, weak triplets and adjoint doublets are allowed only if W is allowed on the vevs. With one N on, which needs broken supersymmetry, the three D-d^c pairs get mass in the first direction and the proton operators stay forbidden"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6017", "R6019", "R6020", "R6093", "R6094"]
+assumptions = ["exact for forbidden terms (exponents up to 20); allowed terms and ranks are upper bounds, no coefficient is computed", "the search for directions is not a census", "that N gets a vev is a conjecture"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6088_r6096_supersymmetric_models_s5_and_s", "agents/opus-5.5-high/scripts/e6_model_s.py", "agents/opus-5.5-high/data/e6_model_s.json", "agents/opus-5.5-high/reports/model-s.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6096"
+title = "Quotients of model S by (-1)^F and an order-2 gauge shift that keep F, colour and weak: 383 classes, 766 cases with the torsion. Ten have three complete net families or their mirror, none with delta in I*, so three families and a light gravitino exclude each other in this class. At the rational point eight of the ten have 12 tachyons; the other two have none, 280 Weyl fermions and 560 scalars, the numbers of model 2532"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6063", "R6085", "R6088", "R6093"]
+assumptions = ["net numbers from the sectors theta and theta^3; all sectors only in the 16 cases with |Q| = |u^c| = 3, plus a sample of 13", "that the two good cases are 2532 and 2454 is a conjecture (same numbers)", "tachyons at the point S not computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6088_r6096_supersymmetric_models_s5_and_s", "agents/opus-5.5-high/scripts/e6_model_s.py", "agents/opus-5.5-high/data/e6_model_s.json", "agents/opus-5.5-high/reports/model-s.md", "notes/e6-transposition-331.md"]

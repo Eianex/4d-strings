@@ -9,7 +9,7 @@ e6_charge_rule_model.py and at a more general one next to it.
 `survivors` {(a, al, helicity * 2, 6 q): number} at the point, with the enumeration of
            verify_610_hamiltonian.py. The moduli only remove states: a charge keeps all its states
            or loses them all (asserted), so the labels of the rest are known. A special point can
-           have a few more scalars (`Model.guess`), all of (2, 0): GROUND.
+           have a few more scalars (`Model.new`), all of (2, 0): labels in NEW.
 `Model`    selection rules. The 16 moduli are r_3 = +-1 vertex operators; in picture 0 they carry p
            in the lattice P3 of the picture changes of plane 3. At another point p is conserved
            modulo P3 only. That is the rule here ("strict" keeps the rule of the rational point).
@@ -52,10 +52,13 @@ WEIGHTS = {"Q": ((1, 0), 1, 1), "Qd": ((1, 0), -1, 1), "Qb": ((-1, 0), -1, -1),
            "Tb": ((0, 0), -2, 0), "O": ((2, -1), 0, 0), "Ob": ((-2, 1), 0, 0),
            "S": ((2, 0), 0, 4), "Sb": ((-2, 0), 0, -4), "S'": ((2, 0), 0, -4),
            "S'b": ((-2, 0), 0, 4), "E": ((0, 0), 2, 6), "Eb": ((0, 0), -2, -6)}
-# (r, p) of the right-moving ground states of (2, 0): the two massless weights r and the three p of
-# the fermions of (2, 1), which have the same ground state. Which goes with which q is not known.
-GROUND = [(r, f"{x} 1/3 -2/3 1/3 1/3") for r in ("0 2/3 1/3 0", "0 -1/3 -2/3 0")
-          for x in ("-1/3 -1/3", "2/3 -1/3", "-1/3 2/3")]
+# The three scalar charges (times 6) of sector (2, 0) that are massless at the point "plane" of 2532
+# and not at the rational point, with their momentum p modulo P3. Each has one state for each r of
+# GROUND. Derivation: e6_fi_2532.new_labels.
+GROUND = ("0 2/3 1/3 0", "0 -1/3 -2/3 0")
+NEW = {(4, 0, 2, 2, -2, -4, 2, -2, 0, 4, 4, 4, 0, -8): "-1/3 2/3 -2/3 1/3 1/3 1/3",
+       (4, 0, 2, 2, -2, -4, 2, -2, 6, -2, 4, 4, 0, 4): "2/3 -1/3 -2/3 1/3 1/3 1/3",
+       (4, 0, 2, 2, -2, -4, 2, -2, 0, -2, -2, -2, -6, -2): "-1/3 -1/3 -2/3 1/3 1/3 1/3"}
 PAIRS = ("Q", "u", "d", "L", "e", "X", "S", "S'", "E", "T", "O")
 P3 = [[int(x) for x in t[:6]] for t in ym.STEPS if t[8]]
 _H, _, _r = fa._int_row_reduce(P3)
@@ -128,17 +131,17 @@ class Model:
         self.name, self.gi, self.F, self.S = name, gi, [], []
         self.red = (lambda v: tuple(np.asarray(v).tolist())) if strict else red
         self.steps = {self.red(v) for v in ym.SHIFT}
-        lost, self.guess = Counter(), 0
+        lost, self.new = Counter(), 0
         if alive is not None:       # scalars that are massless here and not at the rational point
             known = {(a, al, int(2 * Fr(r.split()[0])), *(int(6 * Fr(x)) for x in q.split()))
                      for a, al, q, r, p, _ in rows}
             rows = list(rows)
             for k in set(alive) - known:
                 if k[2] == 0:
-                    assert k[:2] == (2, 0)
-                    self.guess += 1
-                    rows += [[*k[:2], " ".join(str(Fr(x, 6)) for x in k[3:]), *t, 0 if c else
-                              alive[k]] for c, t in enumerate(GROUND)]
+                    assert k[:2] == (2, 0) and alive[k] == 2
+                    self.new += 1
+                    rows += [[*k[:2], " ".join(str(Fr(x, 6)) for x in k[3:]), r, NEW[k[3:]], 1]
+                             for r in GROUND]
         for a, al, q, r, p, n in rows:
             q, r, p = ([Fr(x) for x in t.split()] for t in (q, r, p))
             if alive is not None:
@@ -770,7 +773,7 @@ def content(m):
     for f in m.F:
         n[f["k"]] += f["n"]
     return {"Weyl": sum(n.values()), "real scalars": sum(f["n"] for f in m.S),
-            "scalar charges with unknown label": m.guess,
+            "scalar charges absent at the rational point": m.new,
             "Higgs-type doublets": len(m.hu), "fermions by sector": dict(sorted(n.items()))}
 
 

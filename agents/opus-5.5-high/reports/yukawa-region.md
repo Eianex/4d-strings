@@ -1,5 +1,7 @@
 # Masas, Yukawas y protón lejos del punto racional: 610 y 2532
 
+> **Corrección posterior (`fi-2532.md`).** Las tres cargas nuevas del punto 226 ya tienen etiqueta. Ninguna de las seis que se probaron aquí era la correcta. Con ella hay 22 acoplos cúbicos permitidos entre escalares en ese punto, no cero. Los rangos con campos D‑planos y las reglas del protón no cambian. También está calculada la parte de Fayet e Iliopoulos del U(1) anómalo.
+
 ## Resultado
 
 1. **En la región sin taquiones, el 610 pierde la masa del top sin vevs.** El acoplo Q uᶜ H que había en el punto racional usaba un Higgs que allí deja de tener masa cero. Una paridad exacta prohíbe todos los Yukawas cúbicos. Con un vev neutro vuelven, y sobre las tres familias ligeras el rango del up es 2. *numerical, reglas de selección*
@@ -26,7 +28,7 @@
 | dobletes tipo Higgs | 23 | 11 | 11 |
 | rango permitido up, down, leptón, sin vevs | 0, 0, 0 | 1, 1, 2 | 1, 0, 1 |
 | ídem con un vev neutro | 2, 4, 4 | 4, 5, 4 | 4, 4, 4 |
-| trilineales de escalares sin masa | 0 | 0 | 0 |
+| trilineales de escalares sin masa | 0 | 22 (corregido) | 0 |
 | campos neutros que pueden estar en un fondo D‑plano | 90 de 90 | 37 de 43 | 31 de 37 |
 | rango de masas Q, u, d, L, e, hasta dos vevs D‑planos | 1, 1, 10, 10, 1 | 0, 0, 0, 0, 0 | 0, 0, 0, 0, 0 |
 | ídem, a algún orden | 1, 1, 10, 10, 1 | 2, 2\*, **1, 2**, 3\* | 1, 2\*, **0, 0**, 3\* |

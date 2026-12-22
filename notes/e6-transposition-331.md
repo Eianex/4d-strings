@@ -839,6 +839,25 @@ En la sección 36 el Higgs ligero puede contener una parte x de los dobletes esc
 
 La oscilación atmosférica pide al menos un neutrino de unos 0,05 eV, es decir, m ~ 1,5 · 10¹⁴ GeV con x ~ 1. El tau de la sección 36 pide 10¹⁵ a 10¹⁶ GeV para otras dos masas (⟨ν⟩ y la del adjunto). Hay un factor diez o más entre ambas, que tendría que explicar la ruptura de supersimetría. Solo da masa a un neutrino; el segundo que exigen los datos no sale aquí. *Estado: heuristic.*
 
+## 39. R6039: cuánto corrige la cuerda las constantes de acoplo en la órbita 0
+
+Con supersimetría rota a 10¹⁵–10¹⁶ GeV, α₁⁻¹ queda por debajo de α₂⁻¹ (en 5 a 8 unidades a esa escala, y en 12 si el Modelo Estándar sigue solo hasta la escala de la cuerda). Se han calculado las correcciones a un lazo de toda la torre de estados (fórmula de Kaplunovsky, hep-th/9205070 y su errata hep-th/9205068), con la función de partición exacta integrada sobre el dominio fundamental.
+
+* **Control.** Las diferencias de b leídas de la función de partición coinciden con las del espectro sin masa: 21 para Y y 15 para cada SU(3).
+* **En el punto racional**, el de partida: la corrección a α₁⁻¹ − α₂⁻¹ es **+0,031**. Unas 200 veces demasiado pequeña y del signo contrario.
+* **Color y débil no se separan nunca** por este efecto (igualdad hasta 10⁻¹⁴). El hueco entre α₂ y α₃, de 1 a 3 unidades, tiene que cerrarse por otra vía.
+* **Hay dos módulos complejos** en el plano 3, vistos solo por el sector θ². Si el dos-toro crece hasta un volumen V veces el inicial, la corrección crece casi en proporción a V. Para dos de las tres hipercargas de cada lectura, el signo es el necesario:
+
+| corrección a α₁⁻¹ − α₂⁻¹ | V | estados de momento desde |
+|---:|---:|---|
+| −5 | 31 | 0,26 M_s |
+| −8 | 48 | 0,20 M_s |
+| −12 | 71 | 0,17 M_s |
+
+La forma cerrada en V está ajustada a los números hasta V = 4, no demostrada, y la tabla la extrapola. **Lectura:** la unificación con supersimetría alta es posible en este modelo solo si dos dimensiones internas son entre 5 y 9 veces más largas que las demás, y hoy nada fija ese tamaño. No se ha comprobado que la teoría siga siendo perturbativa ahí. Los valores de los campos encendidos aportan menos de una unidad (*heuristic*).
+
+*Estado: numerical* para las integrales (error 10⁻⁴), primer desplazamiento, antes de encender campos y de romper la supersimetría. Script: [`e6_thresholds.py`](../agents/opus-5.5-high/scripts/e6_thresholds.py).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -851,4 +870,4 @@ La oscilación atmosférica pide al menos un neutrino de unos 0,05 eV, es decir,
 
 ## Siguiente paso
 
-(1) Si los umbrales de la cuerda de este modelo pueden dar 5 a 8 unidades de 1/α, y con qué signo: dependen de los sectores que conservan más supersimetría. (2) Los coeficientes c_ij de la sección 36, que darían el muón y el electrón. (3) Si hay en la literatura o en el modelo una razón para ⟨ν⟩ ≠ 0. (4) En la órbita 5, una dirección con U(1)_x y una simetría R.
+(1) Qué puede fijar los módulos del plano 3 (sección 39), y si el vacío de la sección 17 los deja libres: enciende M_0 y M_1. (2) El hueco entre α₂ y α₃: qué exóticos con masa intermedia lo cierran sin tocar el protón. (3) Los coeficientes c_ij de la sección 36. (4) La amplitud de un Yukawa up de grado 5 de la órbita 0.

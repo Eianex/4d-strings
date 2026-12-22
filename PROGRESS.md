@@ -4,6 +4,23 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (octava entrada) · Frente B: el modelo nuevo se queda con tres familias de E₆ y una regla que prohíbe los términos peligrosos
+
+**La idea.** En el modelo de siempre, dar masa a los tres leptones cargados obligaba a permitir los términos que rompen el número bariónico. Se ha hecho la misma pregunta en la órbita 5, el candidato que apareció en la entrada anterior.
+
+**Qué salió (R6025).**
+- **Un vacío muy limpio.** Encendiendo tres tipos de campos con la misma intensidad, lo que queda sin pareja son exactamente tres copias de un mismo paquete de 27 partículas, el de la gran unificación E₆. No sobra ni falta nada. *Comprobado con aritmética exacta.*
+- **La protección existe.** Quedan dos cargas nuevas, χ y ψ, que permiten las masas de quarks y leptones y prohíben udd, QLd y LLe, para las tres familias a la vez. En el modelo anterior era imposible. *Comprobado con código, solo con las cargas gauge.*
+- **Tiene un precio.** Cada paquete trae un triplete de color extra y su antipartícula, que quedan sin masa. Se miraron los 100 conjuntos de cargas que un vacío equilibrado puede encender. En 88 los tripletes pueden ganar masa, y en los 88 se pierde la protección. *Enumeración completa, con una salvedad: no cubre simetrías que distingan unas familias de otras.*
+
+**Qué significa.** Es un avance real sobre el modelo anterior: ya no hay términos bariónicos directos. Pero el triplete extra también puede deshacer el protón si es ligero. Para evitarlo, la supersimetría tendría que romperse a una energía muy alta, lo que el proyecto admite. *Argumento físico.*
+
+**Qué no se sabe.** Si ese vacío es estable (falta la mitad de las condiciones, las llamadas F) y si las demás reglas de la cuerda dejan pasar las masas. En particular, la masa de los quarks up parece pedir un campo encendido más.
+
+**Qué viene.** Esas dos comprobaciones y las otras siete variantes del modelo. Hay dos subagentes trabajando en ello.
+
+**Registro:** R6025. Script: `e6_orbit5_vacuum.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 25.
+
 ## 22 de diciembre de 2026 (séptima entrada) · Frente B: de siete modelos hermanos quedan dos, y el nuevo se parece a la gran unificación
 
 **La idea.** La entrada anterior dejó siete modelos consistentes en lo básico y una pregunta: cuáles admiten las cargas eléctricas del Modelo Estándar. Para responderla había que ver las 14 cargas de cada uno, no solo las seis que muestra el motor.

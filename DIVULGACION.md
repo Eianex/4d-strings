@@ -1,6 +1,38 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, séptima entrada): de siete modelos quedan dos
+## Lo último (22 de diciembre, octava entrada): tres paquetes de 27 y una regla que cuida al protón
+
+El modelo nuevo de la entrada anterior ha dado una sorpresa agradable.
+
+**Qué hemos hecho.** El vacío de la cuerda no está vacío: algunos campos valen algo distinto de cero en todas partes, como el campo de Higgs. Los llamamos campos encendidos. Hemos encendido tres tipos y hemos mirado qué partículas quedan sin masa obligatoriamente, porque no tienen con quién emparejarse.
+
+**Lo que queda.** Tres copias idénticas de un paquete de 27 partículas. Contándolas por piezas:
+
+- 10: el quark up y el down zurdos en tres colores (2 × 3 = 6), el antiquark up (3) y el positrón (1). 6 + 3 + 1 = 10;
+- 5: el antiquark down (3) y la pareja neutrino–electrón (2);
+- otro 5: un triplete de color nuevo (3) y un Higgs (2);
+- otro 5: su compañero con las cargas opuestas (3 + 2);
+- 1 + 1: dos partículas sin carga. Una de ellas sirve de neutrino dextrógiro.
+
+Total: 10 + 5 + 5 + 5 + 1 + 1 = 27. Los físicos conocen este paquete desde los años setenta: es la pieza básica de una teoría de gran unificación llamada E₆. Aquí nadie lo ha puesto a mano. *Comprobado con aritmética exacta.*
+
+**La regla.** Cada partícula lleva además un número nuevo, χ, que se conserva: en cada interacción la suma tiene que dar 0. Los valores son
+
+- quarks, antiquark up y positrón: 1;
+- antiquark down y leptones: −3;
+- el Higgs que da masa al electrón: 2.
+
+Masa del electrón: leptón + positrón + Higgs = −3 + 1 + 2 = 0. Permitida.
+
+Término que deshace el protón: antiquark up + antiquark down + antiquark down = 1 − 3 − 3 = −5. Prohibido.
+
+En el modelo anterior no había forma de separar los dos términos para las tres familias. Aquí sale solo.
+
+**La letra pequeña.** Los tripletes de color nuevos tampoco tienen masa en este vacío, y nadie los ha visto. Además, si fueran ligeros podrían deshacer el protón por otro camino. Hemos repasado todos los conjuntos de campos que se pueden encender en equilibrio, 100 en total. En 88 los tripletes pueden ganar masa, y en esos 88 la regla de χ deja de proteger al protón. Las dos cosas a la vez, no. *Es un recuento completo si las tres familias se tratan por igual.* La salida sería que los tripletes reciban su masa de otra parte, a una energía enorme. *Es una idea por comprobar.*
+
+**Qué falta.** Saber si el vacío es estable y si las otras reglas de la cuerda permiten las masas. Solo hemos usado las cargas.
+
+## 22 de diciembre (séptima entrada): de siete modelos quedan dos
 
 En la entrada anterior teníamos siete modelos hermanos. Hoy los hemos pasado por la prueba de la carga eléctrica.
 

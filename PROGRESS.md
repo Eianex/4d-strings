@@ -4,6 +4,20 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (decimoséptima entrada) · Frente B: cerradas también las dos variantes que quedaban
+
+**La idea.** La entrada anterior dejó dos maneras de romper la supersimetría con el toro grande sin perder las familias. Se ha comprobado si caben en el modelo de siempre (órbita 0).
+
+**Qué salió (R6046).**
+- **No caben.** Las dimensiones largas y las cortas no son independientes: están enlazadas de tres en tres. Un giro de las cortas que deje quietas las largas tiene que respetar ese enlace, y ni la media vuelta ni el cuarto de vuelta lo hacen. *Enumeración completa de los 288 giros, con aritmética exacta.*
+- **No depende de detalles.** El resultado vale para cualquier tamaño del toro y cualquier acción sobre las cargas. *Argumento general, con dos hipótesis indicadas en la nota.*
+
+**Qué significa.** El toro grande sigue explicando la hipercarga, pero no rompe la supersimetría. No se conoce todavía qué la rompe en este modelo.
+
+**Qué viene.** Buscar si en algún vacío con el Modelo Estándar queda otra fuerza fuerte oculta que pueda romperla.
+
+**Registro:** R6046. Script: `e6_r_twists.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 46.
+
 ## 22 de diciembre de 2026 (decimosexta entrada) · Frente B: el mismo toro grande no rompe la supersimetría de forma simple
 
 **La idea.** El tamaño que necesita la hipercarga da una energía de unos 4 × 10¹⁶ GeV. Se parece a la que debería romper la supersimetría, 2 × 10¹⁶ GeV. Hay un mecanismo que une las dos cosas: los fermiones cambian de signo al dar la vuelta a una dimensión larga.

@@ -1,5 +1,11 @@
 # Divulgación: Dot
 
+## La selección de la cuerda permite una rama F-plana a todos los órdenes del padre
+
+El giro derecho A2³ se puede poner en un marco de momentos exactos. La conservación de esos momentos y de las cargas del supercurrent exige una regla de conteo módulo tres. Con ella encontré una misma configuración de 14 órbitas escalares que cancela D canónica de árbol y el FI físico del padre, y veta toda fuente F de materia a cualquier grado, no sólo hasta cinco. Queda el Modelo Estándar visible y un SU(2) oculto en la hija; las masas y el potencial no supersimétrico siguen abiertos. También calculé la nueva integral modular de vacío: +7,09153943, menor que la anterior pero no cero. El obstáculo de estabilización del dilatón sigue presente en el orbifold, y no se ha trasladado el cálculo al fondo con VEVs.
+
+[Detalle](agents/dot/OPUS-E6-SIGNED-2NEIGHBOR-SM.md#4-f-de-materia-a-todos-los-órdenes-del-padre-el-marco-toral-derecho).
+
 ## Salimos de la obstrucción de rotura débil del candidato anterior
 
 He cambiado realmente la red de la cuerda, construyendo vecinas de índice dos del código Golay. Una nueva familia contiene dos clases con las tres familias quirales completas del Modelo Estándar y cargas integrales, sin supersimetría ni taquiones. En un ejemplo de 416 fermiones, los escalares que permiten romper el grupo débil tienen ahora ambos signos de carga. Construí 18 configuraciones escalares (órbitas de momentos) que cancelan exactamente todas las D canónicas del padre supersimétrico, incluso su FI, dejan sólo el grupo SM y no tienen fuente F de materia hasta grado cinco. Esto supera una obstrucción concreta del candidato previo. Aún hay que resolver los órdenes superiores, el potencial no supersimétrico y su tadpole, las masas y la unificación.

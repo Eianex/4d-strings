@@ -6,6 +6,10 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## F de materia a todos los órdenes del padre; integral de vacío nueva no nula
+
+Toralización interior derecha A2³ del nuevo 0110, fase/glue exactos 378 pesos. Conteo `n_ij+m_j=1 mod3` por conservación de Cartan y H de PCO. HNF excluye los 450 campos fuente a cualquier grado. Mismo soporte 14 órbitas: D padre exactamente0/+T (signo FI físico al usar traza de helicidad opuesta), rank16 padre/10 hija, estabilizador SM×SU3 espectador / SM×SU2_4. Otro soporte 15 órbitas signo algebraico−T da SM exacto y F todas órdenes, no FI físico. Tr espectador y Witten pasan, b0 orbifold−194/3; 24 lepton cubics a4 físicas, no up/down a4; masas cúbicas en los soportes 0/+T ausentes para a4-a4. **Tadpole nuevo**: I14 A5²+A1²+A2(2), seis primos NTT/CRT, cola exacta hasta e2, error cola <4.08e−8 desde τ2=2.5, integral numérica +7.091539431. No estática Minkowski en orbifold sin términos adicionales, ni potencia de Kähler/moduli o N0 desplazada calculada. [Detalle](agents/dot/OPUS-E6-SIGNED-2NEIGHBOR-SM.md#4-f-de-materia-a-todos-los-órdenes-del-padre-el-marco-toral-derecho).
+
 ## Vecina física D4+A5³: nuevo candidato N0, 3 familias y rotura D-plana del padre
 
 15 vecinas de índice2 de Golay firmado, 9 sin taquiones; tres nuevas con núcleo D4+A5³. Censo de shifts conservando dos A2 marcadas: 0011/0101 1.259.712 clases,236.196 niveles,28.033 libres,265 órbitas y ninguna 3 familias; 0110 40.543 libres,62 órbitas, dos dan índice SM completo y cocharacter `kY=17/3` (6 mínimos cada una). Testigo nuevo N0=416 Weyl,56 vectores, no tach/gravitini. Padre Z3 N1 de rango22: 378 pesos quirales a2, g-par 185 escalares, singletes débiles de ambos signos. **Tres soportes de 18 órbitas**, D canónica exacta, inclusive ±FI del padre; rango18 en padre/10 en hijo, las 64 raíces noSM se eliminan por destinos únicos, estabilizador SM exacto. Ninguna fuente F de materia W3-W5 del padre; W6 candidatos aún sin amplitud. No vacío noSUSY dinámico. [Detalle](agents/dot/OPUS-E6-SIGNED-2NEIGHBOR-SM.md).

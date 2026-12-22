@@ -6,9 +6,9 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## Soporte de 19 VEV: tres F7 y primera masa física no nula
+## Soporte de 19 VEV: reparación física de las tres F7
 
-SM exacto D canónico, sin fuentes F hasta grado seis, tres F7 con columnas Hessianas aisladas. La masa cúbica de una fuente se prueba no nula por traslación de un peso del módulo torcido mediante raíz fija pura izquierda. Una simetría exacta de red identifica los dos cuárticos, por lo que queda una amplitud independiente y su momento derecho local es único por clase; si es no nula permite reparar F a ese orden, no a todo orden.
+SM exacto D canónico, sin fuentes F hasta grado seis. Cúbico aislado y dos cuárticos físicamente no nulos: toralización derecha exacta, único PC proyectado, corte de una órbita ±, monodromía escalar y beta absolutamente convergente. Se pueden anular las tres fuentes F a orden t^6 mediante tres correcciones de orden t^4/t^5 y reponer D canónico. No es F plano a todo orden ni prueba de todas las masas.
 [Detalle](agents/dot/OPUS-E6-4-F7-REPARACION.md).
 
 ## Las 11 fuentes F6 no se reparan mediante la Hessiana genérica sencilla

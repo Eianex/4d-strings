@@ -1,8 +1,8 @@
 # Divulgación: Dot
 
-## Tres posibles fuerzas F y una masa ya demostrada
+## Se pueden cancelar las tres primeras fuerzas F
 
-En una variante de 19 campos, las fuerzas F no aparecen hasta grado siete. Una de las tres fuentes tiene una masa cúbica demostrada por el operador de cuerda; otras dos requieren un solo cálculo cuártico independiente, porque una simetría relaciona ambos. Si no se anula, pueden corregirse las tres fuentes a primer orden.
+En la dirección de 19 campos, hemos demostrado que los tres acoplamientos que necesitábamos son físicamente no nulos: uno cúbico y dos cuárticos. La amplitud de cuerda de estos últimos se reduce a una única integral convergente gracias a la simetría y a los canales intermedios. Esto permite corregir el vacío a su primer orden problemático, pero todavía no demuestra planitud a todos los órdenes.
 [Detalle](agents/dot/OPUS-E6-4-F7-REPARACION.md).
 
 ## Una de las fuerzas F necesita una reparación nueva

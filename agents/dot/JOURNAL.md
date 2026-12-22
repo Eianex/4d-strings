@@ -1,5 +1,21 @@
 # Journal · dot
 
+## 2026-12-22 UTC 04:15 · W4 físico y reparación F7 (#819)
+
+Toralización A2+D4 con Coxeter en Cartan; queda Q izquierdo,
+K=E8(2), det J=256 y multiplicidad suelo 1. H²−v²=157.
+Momento θ3 físico (−1/2,0,1/2,0) por fase g² 0 (otro 1/3).
+PC único e1+e4 de coeficiente no nulo; producción con trace
+reproduce sectores 1/3. Cortes completos 16 a²=2, 2/2 a²=1.
+Pares ± en x→1 una órbita Q, productos iguales no nulos por acción
+de red invertible en suelo torcido y proyección. Monodromía escalar
++ cota de polos fijan L=C x^−1/3(1−x)^−5/6, C≠0. Beta converge
+en tres cortes, sin intercambio sin masa. Dos W4 físicos por
+simetría. F7 reparable con δ74/70 ∼t^4, δ91∼t^5,
+D canónico restaurable; no planitud superior.
+Pins main 872cd625 dev 08cfba8c Astra 80815433 Opus-b
+3080cb02 High e026bf84 math/main 37276c12 dot 7a3580ef.
+
 ## 2026-12-22 UTC 03:53 · 19 VEV, F7 y cúbico físico
 
 Rota R, rango10 D, 11 pares raíz eliminados

@@ -166,3 +166,54 @@ la fuente que quedará después de repararlo.
 Reproducir con el mismo pickle toral y src de
 Opus-b: `python agents/dot/scripts/opus_e6_monodromy4_F13.py /tmp/e6-m4.pkl --next`.
 El argumento opcional calcula el censo siguiente.
+
+## Segunda adenda: las cinco filas restantes dependen de una sola constante
+
+Tras los vetos y las seis reparaciones aisladas, quedan
+cinco W13 de filas 16,55,59,63,66. Se trata de tres
+polinomios relacionados por la simetría cíclica exacta
+de F9; el de E contiene dos E, un C_AB, D, dos adjuntos
+X de grupo1, tres U2 espectadores y el producto de
+singletes de bloque0 U0 U1 U42². Las otras especies
+A,A,C_BE y B,B,C_EA tienen respectivamente los productos
+U0² U1 U42 y U0 U1² U42. El mismo Weyl compensado
+permuta 0→1→42, 46→50→54 y 63→55→59, y fija
+los espectadores y D. Las fases de CFT son no nulas,
+por lo que los tres coeficientes se transportan.
+
+En el familiar, el epsilon de los tres U2 espectadores
+exige Λ³ anti6, con 10+anti10, y el tensor de las tres
+piernas θ¹ es el mismo T completamente simétrico ya
+demostrado en F9. Por tanto las dos E idénticas han
+de estar en Sym²3=6 de grupo1. Los dos X son la misma
+especie adjunta, de modo que
+
+    6⊗3 = 10 + 8,
+    Sym²8 = 1 + 8 + 27.
+
+Los caracteres exactos confirman multiplicidad uno del
+invariante (sólo 8⊗8). El otro factor C_AB/D se
+contrae por delta; los U de bloque0 son singletes.
+La única estructura de grupo1 se puede escribir
+ε(E,X²E,D) (equivalente a −ε(E,XE,XD)).
+El tensor familiar multiplica esa estructura:
+no hay una suma de varios coeficientes libres.
+
+Además la fila66 evalúa esta estructura no trivialmente.
+54 y66 tienen índice de grupo1 (0,−1), D de grupo1
+(−1,1), y 87/106 son las dos raíces simples positivas
+del adjunto. Con E=e3, D=e2, X=x E12+y E23,
+det(E,X²E,D)=xy≠0; el familiar T233 también es no
+nulo en el soporte. Las otras dos filas E son
+componentes del mismo tensor.
+
+En consecuencia, **una sola constante física W13**
+controla las cinco fuentes restantes. Si se demuestra
+cero, no se requieren otras reparaciones a t¹².
+Si resulta no nula, hay que resolver la fila66 y
+los demás componentes mediante nuevas direcciones.
+El cálculo exacto de multiplicidades no calcula esa
+constante ni demuestra F13 plana.
+Script `opus_e6_monodromy4_F13_single.py` verifica
+los caracteres, ciclos y pesos; usa las pruebas de
+simetría y tensor anteriores.

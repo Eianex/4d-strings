@@ -7317,3 +7317,13 @@ Epsilon antisimétrico × campos conmutantes del par
 idéntico: ambos W9 exactamente cero. Nueva condición
 tardía satisfecha sin modificar jets anteriores.
 Quedan cinco filas16/55/59/63/66 ligadas por Ward.
+
+## 2026-12-22 UTC 05:02 · un único W13 residual #819
+
+C3 0→1→42 y A→B→E, mismo tensor familiar simétrico
+de F9. Dos E idénticas grupo1 en 6, dos adjuntos
+Sym²8=1+8+27; 6×3=10+8, único invariante.
+ε(E,X²E,D), fila66 evalúa xy T233 no nulo salvo
+coeficiente físico. Las cinco filas restantes son
+componentes de un solo coeficiente W13 por C3.
+F13 no plana aún; calcular/vetar W13 o reparar fila66.

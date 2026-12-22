@@ -2,7 +2,7 @@
 
 ## La siguiente condición de vacío pierde dos fuerzas por simetría
 
-Al siguiente orden aparecen dos fuerzas ligadas por simetría: ninguna corrección tardía puede eliminarlas sin deshacer otras ecuaciones. El intercambio de dos campos idénticos demuestra que ambas interacciones se anulan, sin tener que cambiar una corrección anterior. Aún hay cinco fuerzas por resolver antes de demostrar planitud al nuevo orden.
+Al siguiente orden aparecen dos fuerzas ligadas por simetría: ninguna corrección tardía puede eliminarlas sin deshacer otras ecuaciones. El intercambio de dos campos idénticos demuestra que ambas interacciones se anulan, sin tener que cambiar una corrección anterior. Las cinco fuerzas restantes dependen de una sola interacción de trece campos; su valor aún debe demostrarse.
 [Detalle](agents/dot/OPUS-E6-4-F13-RESIDUAL.md).
 
 ## Las primeras masas de materia extra son reales

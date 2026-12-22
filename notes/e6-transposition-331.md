@@ -751,6 +751,30 @@ En I, dos de las fuentes son un único monomio sin ninguna entrada de masa, así
 
 *Estado: numerical* (reglas de selección, tensores invariantes al azar módulo 2⁶¹ − 1, orden lineal). Script: [`e6_orbit5_repair.py`](../agents/opus-5.5-high/scripts/e6_orbit5_repair.py).
 
+## 33. R6033: el mismo recuento en la órbita 0, para cualquier vacío
+
+Con las seis lecturas de R6024 y todas las hipercargas aisladas de carga entera (63 por lectura):
+
+| k_Y | casos | Q uᶜ H_u | Q dᶜ H_d: cualquier dᶜ / dᶜ de θ¹ | L eᶜ H_d | uᶜdᶜdᶜ |
+|---|---:|---:|---:|---:|---:|
+| 10/3 | 18 | **5** | 3 / 5 | 5 | 5 |
+| 22/3 | 108 | 5 | 3 / 5 | 5 | 5 |
+| 22/3 | 36 | 6 | 3 / 5 | 5 | 5 |
+| 34/3 | 108 | 5 | 3 / 5 | 5 | 5 |
+| 58/3 | 54 + 54 | ninguno hasta 7 | 3 / 5 | 5 o 6 | 5 o 6 |
+
+Con k_Y = 10/3 el Yukawa up lleva (v/M)²: un antitriplete de familia de θ¹ y un campo neutro. Los dos multipletes Q se acoplan a los tres uᶜ. En la órbita 5 el mínimo es (v/M)³, y (v/M)⁵ con F plana (secciones 29 y 30).
+
+**Balance de los dos modelos con tres familias.** La órbita 0 da masa al top antes, pero ninguna simetría de un vacío D-plano da masa a los leptones y protege al protón (R6021). La órbita 5 tiene esa simetría (R6026) y le falta el top. *Estado: numerical* (condiciones necesarias).
+Script: [`e6_orbit0_yukawa_degree.py`](../agents/opus-5.5-high/scripts/e6_orbit0_yukawa_degree.py).
+
+## 34. R6034: las órbitas 0 y 1 son la misma teoría
+
+dot lo demostró en el commit ad69abbe. Aquí se ha rehecho con otros representantes: 32 isometrías exactas de W(E₆)⁴, que son la identidad en la parte derecha, conservan Γ, conjugan los giros en forma toral y emparejan los desplazamientos salvo traslaciones. Añadiendo −1 en Γ, los 16 pares (órbita, desplazamiento) forman una sola clase.
+Los determinantes 1296 y 144 no lo impiden, porque las redes fijas de Γ tienen el mismo rango y el mismo grupo discriminante. Como control independiente, las tablas sin masa con todas las etiquetas son isométricas. La equivalencia es de teorías conformes a nivel árbol, con los levantamientos estándar.
+
+**De las siete órbitas quedan, por tanto, dos teorías distintas con tres familias: la 0 y la 5.** *Estado: numerical* (aritmética exacta). Script: [`e6_orbits_0_1.py`](../agents/opus-5.5-high/scripts/e6_orbits_0_1.py).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -763,4 +787,4 @@ En I, dos de las fuentes son un único monomio sin ninguna entrada de masa, así
 
 ## Siguiente paso
 
-(1) El grado mínimo del Yukawa up en las órbitas 0 y 1. En la 0 ya hay direcciones con términos up a grado 5 (sección 15). (2) Una dirección con U(1)_x que además tenga una simetría R que proteja la planitud F. (3) Los términos de dimensión 5. (4) La relación entre las órbitas 0 y 1.
+(1) En la órbita 0, la obstrucción de R6021 supone que el leptón toma su masa de un H_d holomorfo. Si la supersimetría se rompe a escala alta, también puede tomarla de H_u conjugado (L eᶜ H_u†), como en el Modelo Estándar. Hay que ver si una simetría lo permite y prohíbe uᶜdᶜdᶜ y Q L dᶜ. (2) En la órbita 5, una dirección con U(1)_x y una simetría R que proteja la planitud F.

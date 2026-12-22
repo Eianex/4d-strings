@@ -4,6 +4,23 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (décima entrada) · Frente B: quedan dos modelos, y cada uno falla justo en lo que el otro resuelve
+
+**La idea.** La entrada anterior dejó una duda sobre el quark top en el modelo nuevo (órbita 5). Se ha hecho la misma cuenta, válida para cualquier vacío, en los dos modelos.
+
+**Qué salió.**
+- **Los modelos 0 y 1 son el mismo (R6034).** dot lo había demostrado; aquí se ha repetido por otro camino. De siete modelos quedan dos distintos con tres familias. *Comprobado con aritmética exacta.*
+- **En el modelo nuevo el top es aún más débil de lo que parecía (R6030).** Si el vacío es estable en el primer orden, la masa de los quarks up necesita cinco campos encendidos. Los campos que harían falta para tres se anulan entre sí. *Lista de términos comprobada con código; la anulación es un argumento corto que supone dos coeficientes no nulos.*
+- **En el modelo de siempre bastan dos (R6033).** *Comprobado con código.*
+- **Los dos vacíos de la entrada anterior no aguantan el séptimo orden (R6032).** Salvo que la cuerda anule ciertos coeficientes, se desestabilizan. *Comprobado con coeficientes al azar.* El vacío de dot sí se puede reparar hasta donde él ha llegado, pero ninguna simetría protege allí al protón.
+- **Los términos indirectos contra el protón son débiles en el modelo nuevo (R6031).** *Grados comprobados con código; tamaño estimado.*
+
+**Qué significa.** El modelo 0 da masa al top y no protege al protón. El modelo 5 lo protege y no da masa al top.
+
+**Qué viene.** La obstrucción del modelo 0 supone que el electrón recibe su masa del segundo Higgs, el que exige la supersimetría. En el Modelo Estándar la recibe del mismo Higgs que el top, conjugado. Si la supersimetría se rompe a energía muy alta, eso vuelve a ser posible. Se va a comprobar si con ese cambio hay una simetría que lo arregle todo (*idea por comprobar*).
+
+**Registro:** R6030 a R6034. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 30 a 34.
+
 ## 22 de diciembre de 2026 (novena entrada) · Frente B: un vacío con tres familias y nada más, y un problema con el quark top
 
 **La idea.** La entrada anterior dejó un precio: tres tripletes de color sobrantes que no podían ganar masa sin perder la protección del protón. Aquella exclusión suponía que las tres familias llevan las mismas cargas. Se ha quitado esa suposición.

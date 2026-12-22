@@ -1,6 +1,23 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, novena entrada): tres familias justas, y un top que llega tarde
+## Lo último (22 de diciembre, décima entrada): dos modelos, y cada uno falla donde el otro acierta
+
+**De siete a dos.** Teníamos siete modelos hermanos. Cuatro no dan las cargas eléctricas correctas. De los otros tres, dos son el mismo escrito de dos maneras, como una figura y su girada. Quedan dos modelos distintos con tres familias. *Comprobado con aritmética exacta.*
+
+**La prueba del top.** Recordemos la regla: cada campo encendido que la cuerda exige para dar una masa la multiplica por v, un número menor que 1. Con n campos el factor es v multiplicado n veces por sí mismo, vⁿ. Tomemos v = 0,3 como ejemplo:
+
+- modelo antiguo: 2 campos, 0,3 × 0,3 = 0,09;
+- modelo nuevo: 5 campos, 0,3 × 0,3 × 0,3 × 0,3 × 0,3 ≈ 0,0024.
+
+La naturaleza pide un número cercano a 0,5. El modelo antiguo puede acercarse. El nuevo se queda unas doscientas veces corto en este ejemplo. *Los grados están comprobados con código; los números finales dependen de coeficientes que no conocemos.*
+
+¿Por qué cinco, si ayer eran tres? Porque los tres campos que hacían falta aparecen también en la ecuación que mantiene quieto el vacío. Esa ecuación obliga a que cierta combinación de ellos valga 0, y es justo la combinación que daba masa al top.
+
+**La prueba del protón.** Aquí gana el nuevo: tiene un número que se conserva y prohíbe los términos peligrosos. En el antiguo, ese número no existe si los tres leptones cargados tienen que ganar masa.
+
+**Una salida posible.** Los dos modelos nacen con supersimetría, que empareja cada partícula con otra. La supersimetría obliga a tener dos Higgs: uno da masa al top y otro al electrón. En el Modelo Estándar uno solo hace los dos trabajos: da masa al top tal cual y al electrón con las cargas cambiadas de signo. Si la supersimetría se rompe a una energía muy alta, ese segundo camino se abre. Los números que se conservan cambian, y quizá el protón quede protegido. *Es una idea por comprobar.*
+
+## 22 de diciembre (novena entrada): tres familias justas, y un top que llega tarde
 
 **El problema que quedaba.** En la entrada anterior, cada familia traía un triplete de color de más. No podía hacerse pesado sin quitar la regla que cuida al protón.
 

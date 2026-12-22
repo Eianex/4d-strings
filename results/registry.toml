@@ -17093,3 +17093,25 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6026", "R6027"]
 evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_repair.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6033"
+title = "Transposition orbit 0 (model R5031), any vacuum, the 378 isolated integral hypercharges of the six readings of R6024: lowest degree allowed by the selection rules and nonabelian invariance. For k_Y = 10/3: Q u Hu 5, Q d Hd 3 (5 with the theta^1 antiquark), L e Hd 5, u d d 5. The up-type Yukawa of orbit 0 therefore needs two vevs, against three (five if F-flat) in orbit 5. Necessary conditions, coefficients not computed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6024", "R6028"]
+evidence = ["agents/opus-5.5-high/scripts/e6_orbit0_yukawa_degree.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6034"
+title = "Transposition orbits 0 and 1 give the same tree-level orbifold: exact isometries in W(E6)^4 preserve the Narain lattice, conjugate the toral twists and match all the chiral shifts (first proved by model dot, commit ad69abbe; redone with other representatives). With R6024 the seven orbits contain two different three-family theories, orbits 0 and 5"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6024"]
+evidence = ["agents/opus-5.5-high/scripts/e6_orbits_0_1.py", "notes/e6-transposition-331.md"]

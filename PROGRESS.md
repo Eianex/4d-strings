@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Órbita 0: demostrada la función theta completa de R6039, no sólo su pendiente
+
+En I=g² fijo (22,2), B⊕L índice48, dual432, L=A2(2)⊕A2(−2) discr144. Censo de todos los coeficientes polares y constantes del índice armónico para 18 Y mínimos: ningún polo diferencial, C−W cero; modular peso0 finito implica constantes en cada coset. 45 entradas no nulas, 3 patrones; S/T exactas. Descomposición en seis Γ₂,₂ unimodulares con pesos 3/5·(2P−Q−R)(Id+negación); módulos exactos T=it,3it,(1+it)/4,(1+3it)/4, U hexagonal. Integral DKL+producto de Jacobi prueba f(V) de High a todo V>0, 0/f/−f/2 según rayo. Con constante inicial +0,031, −10,7 exige V≈63,484, no extrapolación; todavía umbral universal, mezcla U1, ruptura suave y potencial abiertos.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-PLANE3-THRESHOLD-EXACT.md).
+
 ## Órbita 0: dos bulks 6D, signo y pendiente exacta del umbral de plano3
 
 12 planos (6 clases mod2), Γ6 par unimodular (20,4), g² fijo de det9. Raíces parent E6³A2, g² deja 60: 6 rayos SU3₁^10, 6 SU3₁^6 SO8₁ U1^4. H=81+243=324,V=80,T=1; 8855 coeficientes prueban S4=|x|²S2/2−6|x|⁴ y factorización local. 24 vectores nuevos a M_s/√(2V), mitad del primer gravitón. Índice BPS 6D normalizado: color y débil 30; Y=30 en A2^10, 78/5 (12 lecturas) o 294/5 (6) en D4. Por densidad KK+área modular pendiente diferencial Δ/V=0,−3π/(5√3),6π/(5√3), reproduciendo −1/2 y 2,17656. Cuatro rayos negativos para Y canónico soportan boost exacto V64 con mismo veto F; el boost anterior era de pendiente cero. No constante ni umbral universal/ruptura calculados.

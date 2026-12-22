@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## El módulo que podría ayudar a unir las fuerzas no destruye nuestra dirección estricta
+
+He construido exactamente el cambio de tamaño del plano 3 hasta un volumen relativo de 64. Los campos que necesitamos para los soportes estrictos siguen sin masa en el fondo orbital y la regla que anula F no depende de la simetría derecha que se pierde. Así hay una dirección candidata compatible con el cambio que está estudiando Opus. Aún no se ha calculado allí el umbral físico ni el valor del top.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-PLANE3.md).
+
 ## Las dos nuevas direcciones superan también el décimo grado
 
 Una identidad de las corrientes de cuerda hace que ciertas interacciones se anulen exactamente al sumar sus tres fases, incluso a grados superiores. También se anula la otra fuente de grado diez por los pesos conformes. Las dos direcciones de rango ocho mantienen F de materia nula hasta grado once, sin reajustar sus valores. Aún hay que resolver grado doce y superiores.

@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Órbita 0: el boost de plano3 de High preserva el soporte estricto rango7
+
+Complemento R6039/R6040, boost racional V64 (a=65/16,b=63/16), fija giro izquierdo toral/derecho geométrico, shift y A2 derecho. Todas las raíces gauge, T/Tbar, adjuntos, VEV U2 10/11 y sectores impares originales sobreviven; sólo se levantan seis singletes Y=0 originales. HNF reducido sin R6 (gauge, sector, R3) sigue vetando F de materia a todo orden y udd/uude/QQQL/QQD, HuHd y dθ1-D para soportes rango3 y7. No umbral ni acoplamiento a V64 calculado, posibles realces/loci y D corregidas pendientes.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-PLANE3.md).
+
 ## Órbita 0: W10 exactamente cero en ambos soportes rango8
 
 Para la familia de fuentes mi45, los seis estados de PC adjunto forman ±3 ejes; órbita cíclica conserva todo Gram y sus fases son 1,ω,ω² por par. Regla exacta a todo n: W_(4+n)=0 punto a punto si n=0,4 mod6. W8 y W10 vetados. Única fuente W10 adicional mi46 del primer soporte tiene grado del residuo izquierdo −1, bloque cero. Ambos testigos F de materia hasta W11 sin reparación. W12 abierto.

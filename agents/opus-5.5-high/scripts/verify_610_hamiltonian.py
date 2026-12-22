@@ -10,10 +10,11 @@ for a change of basis.
 Action on a state of the sector (a, al):
   h          s^a e(p.delta - r.w - al (delta^2 - w^2)/2), s = +-1 the discrete torsion (free choice)
   theta^a h^al = e(L0 - L0bar)  (level matching)
-  theta      a = 0: s^al e(p.h - r.v) on fixed p (theta p != p: one combination per orbit)
+  theta      a = 0: s^al e((p - al delta).h - r.v) on fixed p (other p: one combination per orbit)
              a = 1: fixed by the two rules above
-             a = 2, 3: trace s^al K_a G_a(k) e(p.h - r.v) on fixed p = a h + al delta + k, with
-             G_a(k) = sum over I*/I of e(-a g^2/2 + k.g), from the Poisson sum of the theta sector,
+             a = 2, 3: trace s^al K_a G_a(k) e((p - al delta).h - r.v) on fixed p,
+             p = a h + al delta + k, with G_a(k) = sum over I*/I of e(-a g^2/2 + k.g), from the
+             Poisson sum of the theta sector,
              and the constant K_a from Z(a, 1)(tau) = Z(1, 0)(-1/tau - a) at tau = i.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts
     python .../verify_610_hamiltonian.py ORB.pkl FULL.pkl
@@ -212,7 +213,7 @@ class Model:
         q = p @ self.g @ self.ib.T
         sh = a * self.h + al * self.delta
         ph_h = p @ self.g @ self.delta - al * (self.ip(self.delta, self.delta) - 1) / 2
-        ph_t = p @ self.g @ self.h
+        ph_t = (p - al * self.delta) @ self.g @ self.h     # delta.h = 1/2 mod 1 is possible
         gauss = self.gauss(a, p - sh) if a in (2, 3) else None
         for r, er in rs:
             nr = er + r2 / 2

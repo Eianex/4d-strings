@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Las primeras masas de materia extra son reales
+
+Diecisiete interacciones de cuerda permiten dar masa a ocho parejas extra por el superpotencial, y otra pareja queda absorbida por las fuerzas rotas. Al menos 19 parejas siguen sin masa hasta el orden de planitud comprobado. No hay una prohibición de momento interno a todos los órdenes: podrían aparecer masas mucho más débiles, pero hay que calcularlas.
+[Detalle](agents/dot/OPUS-E6-4-VISIBLE-MASS.md).
+
 ## Tres órdenes más sin perder las condiciones de vacío
 
 Otra simetría de la cuerda elimina los acoplamientos que parecían complicar la reparación anterior. Al combinarla con las identidades gauge y las masas ya demostradas, las fuerzas F se pueden cancelar formalmente hasta la potencia once. También se han demostrado siete acoplamientos de cinco campos. Todavía queda comprobar los órdenes restantes y las masas.

@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Ocho pares toman masa por amplitudes físicas; 19 siguen ligeros hasta t¹¹
+
+En la rama SM de 19 VEV, 17 coeficientes cúbicos, cuárticos y quínticos no nulos fijan rango W hasta t³: Q2, D4, L2. Un par L adicional es Goldstone gauge. Hasta t¹¹ el rango estructural no supera Q2, D6, L3 (X/U/E cero), al menos 19 de los 31 pares siguen sin masa a esos órdenes. Semigrupo entero con kernel positivo de 1230 PC y HNF de 399 objetivos demuestra que ningún par tiene veto local de momento a todo orden; todavía no son amplitudes de orden alto ni vacío.
+[Detalle](agents/dot/OPUS-E6-4-VISIBLE-MASS.md).
+
 ## F hasta potencia once: simetría de transposición y Ward
 
 Reflexión exacta toral, levantamiento compatible con Q, fase par de adjuntos +1 y producto de fases de tres U2 espectadores = −1; fuerzan x=y=0 en F9. F10 sólo dos fuentes físicas reparables por los W4 aislados a t^7; F11 repetición de especie vetada gauge; F12 reduce por simetría a dos fuentes y Ward elimina ambas. Formal F hasta t^11 y D restaurable. Siete W5 adicionales físicos. No se prueba planitud a todo orden ni masa de todos los pares.

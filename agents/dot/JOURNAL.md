@@ -7283,3 +7283,14 @@ cuadrados y 15 cruces en dominio físico d2. W8 t2
 lineal todas 6; Q5/Q6 det-proyección nula. W10 líder
 y Q8 ref comprobados. F10 para W7/W9 compatibles
 generales en esta rama, no λ≠0 general.
+
+## 2026-12-22 UTC 04:53 · masas visibles #819
+
+Soporte 19 VEV, F11, Opus-high R6025 orbit5. 31 pares;
+17 W3/W4/W5 físicos, menores únicos Q2 D4 L2,
+más un par L Goldstone. Hasta t¹¹ cota Q2 D6 L3,
+X/U/E cero: al menos 19 pares sin masa a esos órdenes.
+85 PC de soporte: kernel positivo suma 1230 y HNF para
+399 objetivos ×19 VEV; diferencias de opciones rango8,
+todos externos misma clase. No veto local a todo orden,
+no prueba W de alto grado. F13 y Yukawas pendientes.

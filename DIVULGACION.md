@@ -14,7 +14,9 @@ Para que el movimiento valga, 2r tendría que ser un punto de la red. Pero r es 
 
 **Qué significa.** Las dimensiones largas sirven para que las tres fuerzas nazcan iguales, pero en este modelo no pueden romper la supersimetría y conservar las familias. Hay que buscar otra causa.
 
-**Qué viene.** La candidata clásica es una fuerza oculta, que no notamos, y que se vuelve muy intensa a cierta energía. Veremos si algún vacío del modelo la tiene.
+**¿Y una fuerza oculta?** Es la candidata clásica: una fuerza que no notamos y que se vuelve muy intensa a cierta energía. El modelo solo ofrece una, y nace con 1/α = 42,5, muy débil. En el mejor caso se haría intensa a 60 000 GeV. Harían falta unos 200 000 000 000 000 000 GeV. *Estimación, pero le faltan más de doce ceros.*
+
+**Qué viene.** Quizá la supersimetría nunca estuvo ahí a baja energía. Vamos a buscar modelos parecidos que no la tengan desde el principio.
 
 ## 22 de diciembre (decimosexta entrada): una vuelta que cambia de signo
 

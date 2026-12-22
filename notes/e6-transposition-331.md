@@ -1006,9 +1006,25 @@ Haría falta que h y h + c fueran desplazamientos admisibles distintos. **En las
 * Pasan 18, todos conmutan con θ. Como θ invierte la traslación, el grupo contiene x² sin trasladar. Para que x² no rompa la supersimetría en el punto de partida tiene que ser una potencia de θ². Salvo esas potencias, solo queda una clase: x = (1, −1), media vuelta en uno de los dos planos.
 * En esa clase x² es una vuelta entera, (−1)^F. Entonces g'² es la traslación de la sección 45 y los sectores de θ no dejan ninguna familia neta. En los otros puntos fijos el giro θx no deja ningún espinor invariante: allí la supersimetría está rota a la escala de la cuerda, no a la del radio.
 
-**Conclusión.** En la órbita 0 el toro grande no puede dar a la vez la escala de la supersimetría y las tres familias por el mecanismo de Scherk y Schwarz. La coincidencia entre 1/R y m_S no tiene explicación por esta vía. Tampoco hay condensación de gauginos en el vacío de la sección 17, porque no queda ningún grupo no abeliano oculto. *El origen de la ruptura de la supersimetría queda abierto.*
+**Conclusión.** En la órbita 0 el toro grande no puede dar a la vez la escala de la supersimetría y las tres familias por el mecanismo de Scherk y Schwarz. La coincidencia entre 1/R y m_S no tiene explicación por esta vía. Tampoco hay condensación de gauginos en el vacío de la sección 17, porque no queda ningún grupo no abeliano oculto. *El origen de la ruptura de la supersimetría queda abierto (sección 47).*
 
 *Estado: numerical* para el pegado y las isometrías (enumeración completa, aritmética exacta); el resto es un argumento de grupos. Se supone que g' conmuta con θ² y que no toca el compañero izquierdo del plano 3. Script: [`e6_r_twists.py`](../agents/opus-5.5-high/scripts/e6_r_twists.py).
+
+## 47. R6047: ninguna fuerza oculta del modelo llega a la escala necesaria
+
+La otra vía conocida es un grupo que confina y cuyos gauginos condensan. El único SU(3) que queda fuera del Modelo Estándar es el de familia, de nivel 2 y con el mismo r = 3/2 que el color. Su acoplo en la escala de la cuerda es α⁻¹ = 42,5, así que confina a Λ = M_s exp(−2π α⁻¹/b):
+
+| caso | b | Λ | gravitino ~ Λ³/M_P² |
+|---|---:|---:|---:|
+| sin materia, lo más favorable | 9 | 6 · 10⁴ GeV | 3 · 10⁻²³ GeV |
+| sin materia y con el valor de árbol, 29,1 | 9 | 7 · 10⁸ GeV | 5 · 10⁻¹¹ GeV |
+| con los 15 tripletes de tres familias | 1,5 | nula en la práctica | – |
+
+Para m_S ~ 10¹⁵ GeV haría falta Λ ~ 2 · 10¹⁷ GeV, es decir α⁻¹ ≈ 1,3 en vez de 42,5. Un subgrupo SU(2) tiene b menor y confina aún más abajo. **La condensación de gauginos no puede dar la escala de la sección 40, en ningún vacío de la órbita 0.**
+
+**Balance.** Con R6045 y R6046 quedan cerradas las dos vías habituales. Una supersimetría rota a 10¹⁵–10¹⁶ GeV tendría que estarlo ya en el punto de partida, a la escala de la cuerda o muy cerca. Eso apunta a construcciones sin supersimetría en el espacio-tiempo desde el principio.
+
+*Estado: heuristic* (un lazo, M_s = 4,4 · 10¹⁷ GeV). Script: `condensate` en [`e6_scales.py`](../agents/opus-5.5-high/scripts/e6_scales.py).
 
 ## Qué no dice esta nota
 
@@ -1022,4 +1038,4 @@ Haría falta que h y h + c fueran desplazamientos admisibles distintos. **En las
 
 ## Siguiente paso
 
-(1) El origen de la ruptura de la supersimetría en la órbita 0, cerradas las vías de las secciones 45 y 46: qué grupos no abelianos quedan en las direcciones planas con el Modelo Estándar, y si alguno condensa. (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(1) Giros emparentados con la órbita 0 que no conserven supersimetría desde el principio: si hay alguno con tres familias y sin taquiones (secciones 45 a 47). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

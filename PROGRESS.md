@@ -12,11 +12,13 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 - **No caben.** Las dimensiones largas y las cortas no son independientes: están enlazadas de tres en tres. Un giro de las cortas que deje quietas las largas tiene que respetar ese enlace, y ni la media vuelta ni el cuarto de vuelta lo hacen. *Enumeración completa de los 288 giros, con aritmética exacta.*
 - **No depende de detalles.** El resultado vale para cualquier tamaño del toro y cualquier acción sobre las cargas. *Argumento general, con dos hipótesis indicadas en la nota.*
 
-**Qué significa.** El toro grande sigue explicando la hipercarga, pero no rompe la supersimetría. No se conoce todavía qué la rompe en este modelo.
+- **Tampoco sirve una fuerza oculta (R6047).** La única disponible es demasiado débil. En el mejor caso se haría intensa a unos 6 × 10⁴ GeV, y harían falta unos 2 × 10¹⁷ GeV. *Estimación, pero con un margen enorme.*
 
-**Qué viene.** Buscar si en algún vacío con el Modelo Estándar queda otra fuerza fuerte oculta que pueda romperla.
+**Qué significa.** El toro grande sigue sirviendo para la hipercarga, pero no rompe la supersimetría. Las dos causas habituales quedan cerradas en este modelo.
 
-**Registro:** R6046. Script: `e6_r_twists.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 46.
+**Qué viene.** Buscar modelos parecidos sin supersimetría desde el principio, con tres familias y estables.
+
+**Registro:** R6046 y R6047. Scripts: `e6_r_twists.py`, `e6_scales.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 46 y 47.
 
 ## 22 de diciembre de 2026 (decimosexta entrada) · Frente B: el mismo toro grande no rompe la supersimetría de forma simple
 

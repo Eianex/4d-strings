@@ -17247,3 +17247,14 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6045"]
 evidence = ["agents/opus-5.5-high/scripts/e6_r_twists.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6047"
+title = "Transposition orbit 0: gaugino condensation cannot give the scale m_S ~ 1e15 to 1e16 GeV. The only SU(3) outside the Standard Model has level 2 and alpha^-1 = 42.5 at the string scale; without matter it confines at 6e4 GeV (7e8 GeV with the tree value 29.1), against the 2e17 GeV needed for Lambda^3/M_P^2 = 1e15 GeV. One loop"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6040", "R6044"]
+evidence = ["agents/opus-5.5-high/scripts/e6_scales.py", "notes/e6-transposition-331.md"]

@@ -3,7 +3,12 @@
 h acts on the Narain lattice Gamma of e6_thresholds.setup by a sign on spacetime fermions times a
 gauge shift delta = d.(basis of I)/2, d in {0,1}^14, I the lattice fixed by theta. Right movers are
 not shifted. The gravitino has p = 0, so every such h removes it. Conditions: delta^2 integer and
-2 h_theta.delta integer (`admissible`: 3411 of 16383). eps = +-1 is the discrete torsion.
+2 h_theta.delta integer. eps = +-1 is the discrete torsion.
+
+Correction of 2026-12-22: `admissible` (3411 of 16383) tests the second condition on one
+representative of delta mod I only. `complete` gives the 10239 consistent shifts, 765 of them
+without permanent tachyon. In classes under the Weyl group of the gauge group (`weyl_classes`):
+1279, of which 961 meet `admissible`; for the shifts without permanent tachyon 81 and 59.
 
 `Split.Z(a, al, b, be)` is the exact partition function with theta^a h^al along space and
 theta^b h^be along time, built from front_a3.Orbifold. `closure` tests its modular covariance and
@@ -12,7 +17,7 @@ theta^b h^be along time, built from front_a3.Orbifold. `closure` tests its modul
 `survivors`: tachyons that no modulus of the torus can remove. They have no momentum in the (2, 2)
 block B, so p_L lies in the rank 20 lattice orthogonal to B and to the right planes 1, 2:
 p_L^2 = 1, r = 0 or p_L^2 = 5/3, r^2 = 2/3 in the h sector, and p_L^2 = 5/3 in theta^2 h.
-262 of the 3411 shifts have none.
+262 of the 3411 shifts of `admissible` have none.
 
 `content`: chiral content under colour x weak for each choice of the two among the three SU(3).
 `identity`: with three net families of quark doublets there is one net weak triplet T with
@@ -122,11 +127,71 @@ def sector(split, a, al, below=False):
 # ------------------------------------------------------------------ admissible shifts
 
 def admissible(orb):
-    """All d in {0,1}^14, not 0, with delta^2 and 2 h_theta.delta integers."""
+    """The d in {0,1}^14, not 0, with delta^2 and 2 h_theta.delta integers.
+
+    Incomplete: the operator depends on delta mod I and 2 h_theta.delta does not, so shifts whose
+    representative in {0,1}^14 fails are lost (see `complete`). Do not change the order: the shift
+    numbers of the notes and data files are indices of this list."""
     g, h = orb.I.G, np.array([float(x) for x in orb.I.coords(orb.h)])
     d = np.array(list(itertools.product((0, 1), repeat=orb.I.r)))[1:]
     mix = d @ g @ h
     return d[(np.einsum("ni,ij,nj->n", d, g, d) % 4 == 0) & (np.abs(mix - np.round(mix)) < 1e-9)]
+
+
+def complete(orb):
+    """`complete_shifts` for an orbifold."""
+    return complete_shifts(np.array(orb.I.G.tolist(), float),
+                           np.array([float(x) for x in orb.I.coords(orb.h)]))
+
+
+def complete_shifts(g, h):
+    """(all d in {0,1}^r, not 0, that define a consistent h; a representative of each).
+
+    g = Gram matrix of I, h = coordinates of h_theta. delta^2 integer is the only condition on the
+    class of delta mod I. The representative is congruent to d mod 2, has 2 h_theta.delta integer
+    and is the one to give to `Split`."""
+    d = np.array(list(itertools.product((0, 1), repeat=len(g))))[1:]
+    norm = np.einsum("ni,ij,nj->n", d, g, d) / 4
+    d = d[np.abs(norm - np.round(norm)) < 1e-6]
+    rep, step = d.copy(), 2 * g @ h
+
+    def good(x):
+        return np.abs(x - np.round(x)) < 1e-6
+    todo = ~good(d @ g @ h)
+    for j, s in itertools.product(range(len(g)), (1, -1)):
+        now = todo & good(d @ g @ h + s * step[j])
+        rep[now, j] += 2 * s
+        todo &= ~now
+    if todo.any():
+        raise ArithmeticError("no representative with one step")
+    return d, rep
+
+
+def weyl_classes(d, simple, gi):
+    """Labels of the classes of the rows of d (0 or 1) under the Weyl group of the gauge group.
+
+    The reflection in a root r (given by its pairings with the basis of I) is a gauge rotation of
+    the starting model, delta -> delta - (delta.r) coroot, so shifts in one class give the same
+    model up to the sign eps."""
+    from scipy.sparse import coo_matrix
+    from scipy.sparse.csgraph import connected_components
+    r = d.shape[1]
+    weight = 1 << np.arange(r - 1, -1, -1)
+    where = np.full(1 << r, -1)
+    where[d @ weight] = np.arange(len(d))
+    rows, cols = [], []
+    for x in simple:
+        co, y = 2 * (gi @ x) / (x @ gi @ x), np.round(x)
+        if max(np.abs(co - np.round(co)).max(), np.abs(x - y).max()) > 1e-4:
+            raise ArithmeticError("root or coroot not integral")
+        new = (d - np.outer((d @ y).astype(int), np.round(co).astype(int))) % 2
+        rows.append(np.arange(len(d)))
+        cols.append(where[new @ weight])
+    rows, cols = np.concatenate(rows), np.concatenate(cols)
+    if (cols < 0).any():
+        raise ValueError("the list of shifts is not closed under the Weyl group")
+    return connected_components(coo_matrix((np.ones(len(rows)), (rows, cols)),
+                                           shape=(len(d),) * 2), directed=False)[1]
 
 
 def survivors(data, shifts):
@@ -300,6 +365,17 @@ if __name__ == "__main__":
     if args.count:
         print("admissible", len(shifts), "without permanent tachyon",
               int(survivors(data, shifts).sum()))
+        every, rep = complete(data["orb"])
+        old, free = (every == rep).all(1), survivors(data, every)
+        ginv, rts, _ = load()
+        lab = weyl_classes(every, [x for f in rts for x in f], ginv)
+        broken = sum((every @ f.T % 2).any(1).astype(int) for f in rts)
+        print("complete", len(every), "without permanent tachyon", int(free.sum()), "classes",
+              len(set(lab)), len(set(lab[free])), "of them met by `admissible`",
+              len(set(lab[old])), len(set(lab[old & free])))
+        new = free & ~np.isin(lab, lab[old])
+        print("classes not met, by the smallest number of broken SU(3):",
+              Counter(int(broken[lab == c].min()) for c in set(lab[new])))
     if args.run:
         idx, tors = args.run
         split = Split(data["orb"], shifts[idx], tors)

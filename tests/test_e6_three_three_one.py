@@ -576,7 +576,145 @@ def test_r6050_three_families_without_supersymmetry():
     # colour labels are conjugated: Q is a (0, 1) or a (1, 0) according to the factor chosen
     net = {k[1:] + (a.ns.DIM[k[0]],): v for k, v in net.items() if v > 0}
     assert net == {(2, 1., 3): 3, (1, -4., 3): 3, (1, 2., 3): 3, (2, -3., 1): 3, (1, 6., 1): 3}
-    for (r, dim, charge), _ in spec.items():
-        # electric charge + triality/3 is an integer: 6 Y + 3 (dim - 1) - 2 (triality) = 0 mod 6
-        assert min((charge + 3 * (dim - 1) - 2 * t) % 6 for t in
-                   ((r[0] - r[1]), -(r[0] - r[1]))) == 0
+
+
+def test_r6052_electric_charges_with_one_orientation():
+    """Shift 610: Q + triality/3 = p.F is an integer in every sector and at every mass level.
+
+    The former test took the best of the two signs of the triality for each multiplet, so it could
+    accept fractional charges (gap found by Astra). Here: one sign for all the states, full Dynkin
+    labels, and the vector F of the lattice that extends the result to the massive states."""
+    import json
+    _program()
+    import verify_610_certificate as v
+    assert v.lattice() == (True, 4, Fr(10, 3), 7, 0)
+    out = v.check()                                  # asserts 6 (t/3 + T3 + Y) = 6 F.q = 0 mod 6
+    assert out["fermions"][:2] == (400, {1: 0, -1: 168})
+    assert out["scalars"][:2] == (1084, {1: 0, -1: 456})
+    assert out["scalars"][2][0, 0, 1, 3] == out["scalars"][2][0, 0, 1, -3] == 39
+    # net families with labels (l1, l2, lw, 6Y); the conjugate is (l2, l1, lw, -6Y)
+    f = out["fermions"][2]
+    net = {k: m - f.get((k[1], k[0], k[2], -k[3]), 0) for k, m in f.items()}
+    assert {k: m for k, m in net.items() if m > 0} == {
+        (1, 0, 1, 1): 3, (0, 1, 0, -4): 3, (0, 1, 0, 2): 3, (0, 0, 1, -3): 3, (0, 0, 0, 6): 3}
+    # the independent enumeration (R6051) has the fermions registered in R6050
+    old = json.loads(v.DATA.with_name("e6_no_susy_orbits.json").read_text())["models"]
+    old = next(m for m in old if m["index"] == 610)["weyl"]
+    ref = sorted([n, *(int(6 * Fr(x)) for x in q.split())] for q, n in old)
+    assert ref == sorted(json.loads(v.DATA.read_text())["fermions"])
+
+
+def test_r6048_r6050_complete_list_of_shifts():
+    """Orbit 5: 10239 consistent shifts, of which `admissible` keeps 3415; 255 Weyl classes."""
+    import json
+    _program()
+    import e6_no_susy as a
+    import verify_610_certificate as v
+    raw = json.loads(v.DATA.read_text())
+    gi, pair = a.np.array(raw["ginv6"]) / 6, a.np.array(raw["h6"]) / 6
+    g = a.np.linalg.inv(gi)
+    d, rep = a.complete_shifts(g, gi @ pair)
+    assert ((rep - d) % 2 == 0).all() and a.np.allclose(rep @ pair, a.np.round(rep @ pair))
+    kept = (rep == d).all(1)
+    assert (len(d), kept.sum(), d[kept][610].tolist()) == (10239, 3415, raw["d"])
+    simple = json.loads(v.DATA.with_name("e6_no_susy_orbits.json").read_text())["simple"]
+    label = a.weyl_classes(d, [a.np.array(x, float) for f in simple for x in f], gi)
+    assert label.max() + 1 == 255 and len(set(label[kept])) == 237
+    assert (~a.np.isin(label, label[kept])).sum() == 92
+
+
+def test_r6053_vacuum_energy_normalisation():
+    """The same convention gives the known energy of SO(16) x SO(16) in ten dimensions."""
+    _program()
+    import e6_vacuum_energy as a
+    tail = 2112 / (5 * 3.**5)
+    assert abs(a.integral(a.so16, {0: 0}, 10, 16, 3.)[0] - tail + 725.967) < 1e-2
+
+
+def test_r6055_yukawa_selection_rules_of_model_610():
+    """Cubic up matrix: 8 entries, all through one Q or one u^c, so rank 2; (3,2)_-5 has none."""
+    _program()
+    import e6_no_susy_yukawa as a
+    m = a.load()[1]
+    assert sum(f["n"] for f in m.F) == 400 and sum(f["n"] for f in m.S) == 1084
+    one, c, cb = (0, 0), (1, 0), (-1, 0)
+    neutral = set(m.pick(m.S, one, 0, 0))
+    up = m.entries(m.pick(m.F, c, 1, 1), m.pick(m.F, cb, 0, -4), set(m.pick(m.S, one, -1, 3)))
+    row, col = Counter(i for i, _ in up), Counter(j for _, j in up)
+    assert len(up) == 8 and any(all(i == r or j == s for i, j in up) for r in row for s in col)
+    assert not m.entries(m.pick(m.F, c, 1, -5), m.pick(m.F, cb, -1, 5), neutral)
+
+
+def test_r6056_maps_between_equivalent_shifts():
+    """Seventeen integral isometries reduce 24 Weyl orbits to nine; 610 and 629 are different."""
+    import json
+    _program()
+    import e6_no_susy_sweep as a
+    raw = json.loads(a.DATA.read_text())
+    gi = a.np.array(json.loads(a.eo.DATA.read_text())["ginv"])
+    d = {int(k): a.np.array(v) for k, v in raw["d"].items()}
+    for i, j, x in raw["maps"]:
+        assert a.same_data(a.np.array(x, float), d[i], d[j], gi, a.np.array(raw["twist6"]) / 6)
+    assert len(raw["maps"]) == 17 and len(raw["classes"]) == 9
+    assert {m["index"]: m["difference"] for m in raw["models"]}[610] == 352
+
+
+def test_r6057_spectrum_and_bound_in_the_region_without_tachyons():
+    """Two exact points: no tachyon, three net families, y_n^2 < 1/16 in exact arithmetic."""
+    import json
+    _program()
+    import e6_region_610 as a
+    points = json.loads(a.DATA.read_text())["points"]
+    gram = [[Fr(x) for x in r] for r in json.loads(a.vm.DATA.read_text())["gram"]]
+
+    def dot(u, v):
+        return sum(Fr(x) * g * Fr(y) for x, r in zip(u, gram, strict=True)
+                   for g, y in zip(r, v, strict=True))
+    n = a.CUSP.tolist()
+    assert dot(n, n) == 0
+    for name, want in (("gauge", (288, 596, 32, 88)), ("sm", (280, 576, 28, 76))):
+        u, v = a.PLANES[name].tolist()
+        p, q, uu, uv, vv = dot(n, u), dot(n, v), -dot(u, u), -dot(u, v), -dot(v, v)
+        det = uu * vv - uv * uv
+        assert uu > 0 and det > 0
+        assert (p * p * vv - 2 * p * q * uv + q * q * uu) / det < Fr(1, 16)
+        rows = points[name]["states6"]
+        assert points[name]["tachyons"] == points[name]["candidates"] == 0
+        assert a.counts(rows) == want and a.partners(rows)
+        t = a.table(rows)
+        assert [x - y for x, y in list(t["fermions"].values())[:6]] == [3, 3, 3, 3, 3, 0]
+
+
+def test_r6058_leading_vacuum_energy_near_the_supersymmetric_boundary():
+    """Sum over the tower with alternating signs against the direct integral over tau_2."""
+    _program()
+    import e6_region_610 as a
+    from scipy.integrate import quad
+    y2 = .01
+
+    def tower(t):  # Poisson form of sum (-1)^j exp(-2 pi t j^2 y2)
+        m = a.np.arange(6) + .5
+        return 2 * a.np.exp(-a.math.pi * m**2 / (2 * t * y2)).sum() / (2 * t * y2) ** .5 / t**3
+    total = sum(quad(tower, lo, hi)[0] for lo, hi in ((1, 100), (100, 1e3), (1e3, 1e5)))
+    assert abs(48 * total / a.lead(48, y2) - 1) < 1e-3
+
+
+def test_r6061_r6062_tree_stability():
+    """Stored ranks of 25 models; no trilinear among the scalar sectors left in the region."""
+    import json
+    _program()
+    import e6_no_susy_yukawa as y
+    data = json.loads(y.DATA.with_name("e6_tree_stability.json").read_text())
+    assert len(data["local"]) == 25 and data["safe point"]["tachyons"] == 0
+    assert all(x["rank"] == 16 and x["t -> -t"] and not x["below"]
+               for x in data["local"].values())
+    region = json.loads(y.DATA.with_name("e6_region_610.json").read_text())["points"]
+    for p in region.values():
+        assert not any(a in (0, 2) and al and r == 0 for a, al, r, *_ in p["states6"])
+    m = y.load()[1]
+    drop = {(0, 1), (2, 1), (4, 1)}
+    m.S = [f for f in m.S if f["k"] not in drop]
+    m.at = y.defaultdict(list)
+    for i, f in enumerate(m.S):
+        m.at[y.key(f["L"], f["a"], f["al"])].append(i)
+    assert sum(f["n"] for f in m.S) == 656 and not m.trilinears()

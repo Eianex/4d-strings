@@ -1237,7 +1237,7 @@ V₃ = (4/α′) Σ_p (x·ε·y) |χ_p|².
 
 Es distinto de cero y cambia de signo con ε. El potencial baja en alguna dirección, sea cual sea el término cuártico. El descenso va a V < 0, así que no puede acabar en la región sin taquiones, donde V = 0 a nivel árbol y χ = 0. A dónde va no se sabe.
 
-**En la región (R6062).** De los 9496 términos cúbicos entre escalares que permiten las reglas de la sección 52, **ninguno** está libre de los sectores h y θ²h. En la región sin taquiones los escalares de esos sectores tienen masa. En un punto genérico no queda, pues, ningún término cúbico entre escalares sin masa, y la inestabilidad del punto racional no se repite. *Estado: numerical; hereda las reglas de selección.*
+**En la región (R6062).** De los 9496 términos cúbicos entre escalares que permiten las reglas de la sección 52, **ninguno** está libre de los sectores h y θ²h. En la región sin taquiones los escalares de esos sectores tienen masa. En un punto genérico no queda, pues, ningún término cúbico entre escalares sin masa, y la inestabilidad del punto racional no se repite. *Estado: numerical; hereda las reglas de selección.* No cubre los puntos especiales: el que usa el informe para su comprobación exacta tiene 84 escalares sin masa más, en el sector θ².
 
 | pregunta | estado |
 |---|---|

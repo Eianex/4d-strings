@@ -717,4 +717,4 @@ def test_r6061_r6062_tree_stability():
     m.at = y.defaultdict(list)
     for i, f in enumerate(m.S):
         m.at[y.key(f["L"], f["a"], f["al"])].append(i)
-    assert len(m.S) == 656 and not m.trilinears()
+    assert sum(f["n"] for f in m.S) == 656 and not m.trilinears()

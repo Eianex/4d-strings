@@ -100,7 +100,7 @@ He contado por sectores los 9496 trilineales que permiten las reglas de `yukawa-
 
 Dentro de la región todos los escalares de esos tres sectores tienen masa. Los que siguen sin masa en un punto genérico no llevan momento en B, y sus acoplos no cambian con ε. **No queda ningún trilineal entre ellos.** Es *numerical* y hereda las reglas de selección. No dice nada del cuártico de los escalares de θh y θ³h, ni de puntos especiales con más estados sin masa.
 
-**Comprobación independiente** en un punto racional de la región que conserva color y débil: el motor exacto da 0 taquiones en los ocho sectores y 0 escalares en (0,1) y (2,1). Hay 376 fermiones de Weyl, la violación de anomalías es 3 · 10⁻¹⁴ y el contenido neto es 3 × (Q + uᶜ + dᶜ + L + eᶜ). Coincide en lo esencial con R6057–R6059, obtenidos con otro código. El plano está en `data/e6_tree_stability.json`.
+**Comprobación independiente** en un punto racional de la región que conserva color y débil: el motor exacto da 0 taquiones en los ocho sectores y 0 escalares en (0,1) y (2,1). Hay 376 fermiones de Weyl, la violación de anomalías es 3 · 10⁻¹⁴ y el contenido neto es 3 × (Q + uᶜ + dᶜ + L + eᶜ). Las familias, las cargas y la ausencia de taquiones coinciden con R6057, obtenido con otro código. **Aviso añadido al integrar:** este punto es especial, no genérico. Tiene 84 escalares sin masa en el sector (2,0), que exigen y² = 1/3 exacto, y por eso quedan 376 fermiones y no 280 o 288. El recuento de cero trilineales de esta sección no lo cubre. El plano está en `data/e6_tree_stability.json`.
 
 ## 6. La prueba barata
 

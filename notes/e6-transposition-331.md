@@ -1039,9 +1039,11 @@ h = (−1)^F e(p·δ), con 2δ en la red I que θ deja fija.
 | condición | número de δ |
 |---|---:|
 | todos | 16383 |
-| δ² entero y 2δ·h_θ entero | 3411 |
-| sin taquión permanente | 262 |
+| δ² entero y 2δ·h_θ entero, con el representante d ∈ {0,1}¹⁴ | 3411 |
+| de estos, sin taquión permanente | 262 |
 | y además algún SU(3) sin romper | 110 |
+
+**Corrección (22 de diciembre de 2026).** La lista de los 3411 no está completa. El operador h depende de δ módulo I, pero 2δ·h_θ no: cambia en múltiplos de 1/3 al sumar a δ un vector de I. Se probaba un solo representante. Los δ coherentes son todos los que tienen δ² entero, **10239**, y 765 no tienen taquión permanente. Bajo el grupo de Weyl del grupo gauge, que relaciona modelos iguales, los 10239 forman 1279 clases y la lista toca 961. De las 81 clases sin taquión permanente toca 59. Las otras 22 tienen un SU(3) roto (16) o ninguno (6) y **no se han calculado**. Donde esta sección dice «los desplazamientos», se refiere a los de la lista. La lista y su numeración no cambian; la función completa es `complete`.
 
 **Contenido** en el punto racional del espacio de módulos (se numera δ en la lista de los 3411; el signo ± del contenido depende de ε y de cuál de los dos SU(3) sea el color):
 
@@ -1064,13 +1066,13 @@ Los doce primeros son modelos de cuerda sin supersimetría, sin taquiones a nive
 
 Con tres familias la suma vale 3 · 1/6 = 1/2, de modo que Y(T) = −1. T es entonces un triplete quiral con cargas eléctricas 0, −1 y −2. No puede tener masa mientras no se rompa la simetría electrodébil, y no hay nada parecido en los datos. La identidad se ha comprobado como relación lineal entre los vectores de carga: vale para todo U(1) sin anomalías, no solo para los de una lista.
 
-**Alcance.** Se han calculado los 19 δ con cero o un SU(3) roto, con las dos torsiones. De los 91 con dos rotos solo un representante por clase; las clases usan la norma y las paridades de los fermiones de los sectores de θ, y no son una prueba de equivalencia. Las cuentas son a nivel árbol: la energía del vacío a un lazo y la estabilidad de los módulos no se han calculado. No se ha estudiado un SU(2) débil que sea diagonal entre dos SU(3).
+**Alcance.** Se han calculado los 19 δ de la lista con cero o un SU(3) roto, con las dos torsiones. De los 91 con dos rotos solo un representante por clase; las clases usan la norma y las paridades de los fermiones de los sectores de θ, y no son una prueba de equivalencia. Las cuentas son a nivel árbol: la energía del vacío a un lazo y la estabilidad de los módulos no se han calculado. No se ha estudiado un SU(2) débil que sea diagonal entre dos SU(3).
 
 *Estado: numerical.* Script: [`e6_no_susy.py`](../agents/opus-5.5-high/scripts/e6_no_susy.py); datos en [`e6_no_susy.json`](../agents/opus-5.5-high/data/e6_no_susy.json).
 
 ## 49. R6050: tres familias completas del Modelo Estándar, sin supersimetría y sin taquiones
 
-La construcción de la sección 48 aplicada a la órbita 5, cuyo punto de partida tiene su(3)₂⁴ ⊕ su(3)₁ ⊕ u(1)⁴. En la lista de desplazamientos admisibles, el **610** es
+La construcción de la sección 48 aplicada a la órbita 5, cuyo punto de partida tiene su(3)₂⁴ ⊕ su(3)₁ ⊕ u(1)⁴. En la lista de `admissible`, que no es completa (véase la corrección al final de la sección), el **610** es
 
 d = (0,0,1,1,0,0,0,1,1,1,1,1,0,0), con 2δ = d·(base de I).
 
@@ -1104,9 +1106,43 @@ d = (0,0,1,1,0,0,0,1,1,1,1,1,0,0), con 2δ = d·(base de I).
 
 **Otros.** Los desplazamientos 607 y 42 dan también tres familias. En las lecturas miradas aparecen pares de estados con carga 1/2 y 1/6.
 
-**Lo que no está hecho.** Es un resultado a nivel árbol en un punto del espacio de módulos. No se han calculado la energía del vacío a un lazo, las masas que los lazos dan a los 1084 escalares ni la estabilidad del dilatón. Tampoco qué valores esperados quitan los estados de más, los seis U(1) extra (uno anómalo) y el grupo oculto, ni los acoplamientos de Yukawa. Existen otros modelos heteróticos sin supersimetría, sin taquiones y con tres familias en la literatura ([arXiv:1407.6362](https://arxiv.org/abs/1407.6362), [arXiv:1502.03087](https://arxiv.org/abs/1502.03087), [arXiv:1506.03114](https://arxiv.org/abs/1506.03114)); no se ha hecho una comparación.
+**Lo que no está hecho.** Es un resultado a nivel árbol en un punto del espacio de módulos. No se han calculado la energía del vacío a un lazo, las masas que los lazos dan a los 1084 escalares ni la estabilidad del dilatón. Tampoco qué valores esperados quitan los estados de más, los seis U(1) extra (uno anómalo) y el grupo oculto, ni los acoplamientos de Yukawa. Existen otros modelos heteróticos sin supersimetría, sin taquiones y con tres familias en la literatura ([arXiv:1407.6362](https://arxiv.org/abs/1407.6362), [arXiv:1502.03087](https://arxiv.org/abs/1502.03087), [arXiv:1506.03114](https://arxiv.org/abs/1506.03114)); hay una comparación breve en el [informe de la revisión](../agents/opus-5.5-high/reports/verify-610.md).
+
+**Corrección (22 de diciembre de 2026).** (1) La lista de la órbita 5 tiene 3415 desplazamientos y los coherentes son 10239. En clases bajo el grupo de Weyl son 237 de 255: casi todos los que faltaban son copias de otros ya presentes, y solo 92, en 18 clases, son nuevos. El modelo 610 no cambia. (2) La prueba de las cargas eléctricas permitía elegir el signo de la trialidad en cada multiplete. Astra encontró el hueco. La prueba correcta, con un solo signo, está en la sección 50 y 610 la pasa.
 
 *Estado: numerical.* Script: [`e6_no_susy_orbits.py`](../agents/opus-5.5-high/scripts/e6_no_susy_orbits.py); datos en [`e6_no_susy_orbits.json`](../agents/opus-5.5-high/data/e6_no_susy_orbits.json).
+
+## 50. R6051 y R6052: revisión del modelo 610 y cargas eléctricas a toda masa
+
+**El espectro, por otra vía (R6051).** Se han enumerado los estados sector por sector: momentos en la red fija de θᵃ desplazada por a·h_θ + al·δ, momentos derechos, osciladores y puntos fijos, y después la proyección por h y θ. No usa el motor de funciones de partición de la sección 49. Los ocho sectores coinciden estado a estado: carga, momento derecho y multiplicidad. Tampoco hay candidatos a taquión, ni siquiera antes de proyectar.
+
+La hipercarga es, en fracciones exactas,
+
+6Y = (0,0,0,0,−3,−4,1,−2,5,−1,−6,0,0,0) sobre las 14 cargas,
+
+con k_Y = 10/3. Es ortogonal a las 18 raíces sin romper. La relación de Green y Schwarz se cumple de forma exacta. El número de dobletes es par en todos los SU(2).
+
+**Límites de la revisión.**
+
+* Qué helicidad se llama izquierda se fija por comparación: es un signo global, el mismo en los ocho sectores.
+* El signo de la torsión discreta también. Las dos elecciones son coherentes y dan espectros distintos; una de ellas es la de R6050.
+* Las fases de θ en los sectores θ² y θ³ salen de una transformación modular, no de operadores de vértice.
+* La comprobación de los 144 pares de la función de partición (error 6 · 10⁻¹³) usa el mismo motor que R6050.
+* La red, el giro y h_θ se toman del cálculo anterior.
+
+**Las cargas eléctricas (R6052).** Sean t la trialidad de color, l₁ + 2l₂ con las etiquetas de Dynkin, y Q = T₃ + Y la carga eléctrica. Si Q + t/3 es entero, los singletes de color tienen carga entera, los quarks la suya habitual, y ningún hadrón es fraccionario. En 610 esa suma es un producto escalar:
+
+Q + t/3 = p·F, con F = (0,0,0,0,−1,0,−1,−1,2,−1,−1,0,0,0) en la base de I.
+
+1. Las componentes son enteras: F está en I. Un momento p del sector θᵃ sin desplazar está en I_a*, el dual de una red que contiene a I. Luego p·F es entero.
+2. F·h_θ = 7 y F·δ = 0. Los desplazamientos de los sectores torcidos suman enteros.
+3. Los osciladores no llevan estas cargas.
+
+Por tanto **Q + t/3 es entero en todo el espectro perturbativo, en cualquier sector y a cualquier masa**. *Estado: symbolic* (un argumento corto con datos exactos; no está en Lean). Los estados sin masa lo confirman con un único signo de la trialidad: 0 fallos en 400 fermiones y 1084 escalares reales. Con el signo opuesto fallan 168 y 456.
+
+F² = 4 es la suma 4/3 + 1 + 5/3 del color, la fuerza débil y la hipercarga. Dicho con niveles, k₃/3 + k₂/4 + k_Y/4 = 2/3 + 1/2 + 5/6 = 2, un entero, que es la condición conocida ([hep-th/9510223](https://arxiv.org/abs/hep-th/9510223), sección 6). Con niveles (1, 1, 5/3) la suma sería 1 y F² = 2: F sería una raíz y el grupo crecería. El nivel 2 lo evita.
+
+*Scripts:* [`verify_610_hamiltonian.py`](../agents/opus-5.5-high/scripts/verify_610_hamiltonian.py), [`verify_610_hypercharge.py`](../agents/opus-5.5-high/scripts/verify_610_hypercharge.py), [`verify_610_certificate.py`](../agents/opus-5.5-high/scripts/verify_610_certificate.py), [`verify_610_closure.py`](../agents/opus-5.5-high/scripts/verify_610_closure.py).
 
 ## Qué no dice esta nota
 
@@ -1120,4 +1156,4 @@ d = (0,0,1,1,0,0,0,1,1,1,1,1,0,0), con 2δ = d·(base de I).
 
 ## Siguiente paso
 
-(1) La energía del vacío a un lazo del modelo de la sección 49 y su dependencia de los módulos; después, sus Yukawas. (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(1) La energía del vacío a un lazo del modelo de la sección 49 y su dependencia de los módulos; después, sus Yukawas. (1b) Buscar modelos partiendo de F: fijar un F de I con F² = 4 y F·h_θ entero, y mirar solo los δ con F·δ entero, en la lista completa. (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

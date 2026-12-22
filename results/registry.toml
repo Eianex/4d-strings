@@ -17261,7 +17261,7 @@ evidence = ["agents/opus-5.5-high/scripts/e6_scales.py", "notes/e6-transposition
 
 [[result]]
 id = "R6048"
-title = "Transposition orbit 0 without spacetime supersymmetry: exact Z6 x Z2 partition functions with h = (-1)^F e(p.delta), 2 delta in I. Of 16383 shifts 3411 are level matched and 262 of these have no tachyon that is common to the whole moduli space of the torus; 152 of the 262 break all three SU(3). All 19 shifts with at most one broken SU(3) were computed. The 16 with one broken are tachyon free at the rational point; 12 of them have exactly three net families of quarks under SU(3) x SU(2), no chiral colour exotics, and 242 or 266 Weyl fermions. Of the 91 with two broken only class representatives were computed: one net quark doublet. The shifts whose theta sectors alone contain three complete families (e.g. 1605) have a permanent tachyon in theta^2 h"
+title = "Transposition orbit 0 without spacetime supersymmetry: exact Z6 x Z2 partition functions with h = (-1)^F e(p.delta), 2 delta in I. Of 16383 shifts 10239 are consistent and 765 of these have no tachyon that is common to the whole moduli space of the torus. [Corrected 2026-12-22: this entry said that 3411 are level matched; that list, `admissible`, tests one representative of delta mod I only. It meets 961 of the 1279 classes under the Weyl group of the gauge group, and 59 of the 81 classes without permanent tachyon; the other 22 were not computed. What follows is about the list.] In the list 262 shifts have no permanent tachyon and 152 of them break all three SU(3). All 19 shifts of the list with at most one broken SU(3) were computed. The 16 with one broken are tachyon free at the rational point; 12 of them have exactly three net families of quarks under SU(3) x SU(2), no chiral colour exotics, and 242 or 266 Weyl fermions. Of the 91 with two broken only class representatives were computed: one net quark doublet. The shifts whose theta sectors alone contain three complete families (e.g. 1605) have a permanent tachyon in theta^2 h"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
@@ -17272,7 +17272,7 @@ evidence = ["agents/opus-5.5-high/scripts/e6_no_susy.py", "agents/opus-5.5-high/
 
 [[result]]
 id = "R6049"
-title = "In the tachyon-free non-supersymmetric models of R6048 with three net families of quark doublets, every anomaly-free U(1) satisfies: sum over net quark doublets of Y = -Y(T)/2, T the only charged net weak triplet. So Y(Q) = 1/6 forces a chiral weak triplet with Y = -1 (electric charges 0, -1, -2), which gets no mass before electroweak breaking. These models are not the Standard Model with vector-like extras for any choice of hypercharge"
+title = "In the tachyon-free non-supersymmetric models of R6048 (the twelve computed ones, from the incomplete list `admissible`; scope corrected 2026-12-22) with three net families of quark doublets, every anomaly-free U(1) satisfies: sum over net quark doublets of Y = -Y(T)/2, T the only charged net weak triplet. So Y(Q) = 1/6 forces a chiral weak triplet with Y = -1 (electric charges 0, -1, -2), which gets no mass before electroweak breaking. These models are not the Standard Model with vector-like extras for any choice of hypercharge"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
@@ -17283,7 +17283,7 @@ evidence = ["agents/opus-5.5-high/scripts/e6_no_susy.py", "agents/opus-5.5-high/
 
 [[result]]
 id = "R6050"
-title = "A four-dimensional heterotic string vacuum without spacetime supersymmetry, without tachyons at tree level and with three net families of the Standard Model: transposition orbit 5 of N(E6^4) Z6-II (first chiral shift) divided by h = (-1)^F e(p.delta), shift 610 of the admissible list, at the rational point of moduli space. Gauge group SU(3)_c x SU(2)_w x U(1)_Y x [SU(3) x SU(2)^2] x U(1)^6, 400 massless left-handed fermions, no gravitino. Chiral content exactly 3 (Q, u^c, d^c, L, e^c) for an anomaly-free Y with k_Y/k_2 = 5/3; the rest is vector-like under the Standard Model and every massless fermion and boson has a standard electric charge (no fractional charges). There are massless scalars with the charges of the Higgs doublet. Checks: modular covariance 2e-14, integer multiplicities, Green-Schwarz relation Tr q^3 = Tr q x Gram/12 over the 14 Cartan charges with violation 1e-13. Shifts 607 and 42 also have three families, with vector-like states of charge 1/2 and 1/6 in the choices examined"
+title = "A four-dimensional heterotic string vacuum without spacetime supersymmetry, without tachyons at tree level and with three net families of the Standard Model: transposition orbit 5 of N(E6^4) Z6-II (first chiral shift) divided by h = (-1)^F e(p.delta), shift 610 of the list `admissible` (incomplete: 3415 of 10239 consistent shifts, 237 of 255 Weyl classes; corrected 2026-12-22), at the rational point of moduli space. Gauge group SU(3)_c x SU(2)_w x U(1)_Y x [SU(3) x SU(2)^2] x U(1)^6, 400 massless left-handed fermions, no gravitino. Chiral content exactly 3 (Q, u^c, d^c, L, e^c) for an anomaly-free Y with k_Y/k_2 = 5/3; the rest is vector-like under the Standard Model and every massless fermion and boson has a standard electric charge (no fractional charges). There are massless scalars with the charges of the Higgs doublet. Checks: modular covariance 2e-14, integer multiplicities, Green-Schwarz relation Tr q^3 = Tr q x Gram/12 over the 14 Cartan charges with violation 1e-13. Shifts 607 and 42 also have three families, with vector-like states of charge 1/2 and 1/6 in the choices examined"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
@@ -17291,3 +17291,26 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6048"]
 evidence = ["agents/opus-5.5-high/scripts/e6_no_susy_orbits.py", "agents/opus-5.5-high/data/e6_no_susy_orbits.json", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6051"
+title = "Independent verification of the non-supersymmetric model 610 (R6050): a Hamiltonian enumeration of the eight sectors, without the partition function engine, gives the same massless states (charges, right H-momentum, multiplicity) and no level-matched tachyon candidate at the rational point, even before the projections. Exact hypercharge 6Y = (0,0,0,0,-3,-4,1,-2,5,-1,-6,0,0,0) on the 14 Cartan charges: orthogonal to the 18 unbroken roots, k_Y = 10/3, no anomalies; the Green-Schwarz relation holds in exact fractions; no global SU(2) anomaly"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6050"]
+assumptions = ["the global helicity orientation and the sign of the discrete torsion are matched to R6050, not fixed independently", "the action of theta on fixed momenta in the theta^2 and theta^3 sectors comes from the modular transformation of the theta sector", "the check of the 144 pairs of the partition function (6e-13) uses the engine of R6050", "the lattice, the twist and h_theta are those of R6050"]
+evidence = ["agents/opus-5.5-high/scripts/verify_610_hamiltonian.py", "agents/opus-5.5-high/scripts/verify_610_hypercharge.py", "agents/opus-5.5-high/scripts/verify_610_closure.py", "agents/opus-5.5-high/reports/verify-610.md", "tests/test_e6_three_three_one.py::test_r6052_electric_charges_with_one_orientation", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6052"
+title = "Model 610 (R6050) has no fractional electric charges at any mass level: Q_em + triality/3 = p.F with F = (0,0,0,0,-1,0,-1,-1,2,-1,-1,0,0,0) in the invariant lattice I, F.h_theta = 7 and F.delta = 0, so it is an integer for every perturbative string state in every sector. F^2 = 4, that is k_3/3 + k_2/4 + k_Y/4 = 2 at levels (2, 2, 10/3). On the massless states it is confirmed with one sign of the triality for all: 0 violations in 400 fermions and 1084 real scalars"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6050", "R6051"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6052_electric_charges_with_one_orientation", "agents/opus-5.5-high/scripts/verify_610_certificate.py", "agents/opus-5.5-high/data/verify_610_certificate.json", "notes/e6-transposition-331.md"]

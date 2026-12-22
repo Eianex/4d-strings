@@ -4,6 +4,22 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (vigésima entrada) · Frente B: el modelo de tres familias resiste la revisión, y sus cargas eléctricas son normales a cualquier masa
+
+**La idea.** Antes de construir más sobre el modelo de la entrada anterior, lo hemos vuelto a calcular por otro camino, intentando romperlo.
+
+**Qué salió.**
+- **El modelo aguanta (R6051).** Una cuenta distinta, estado por estado, da las mismas partículas sin masa y ningún taquión. *Comprobado con código, en un punto del espacio interno. Dos signos se han fijado por comparación con el cálculo anterior.*
+- **No hay cargas fraccionarias sueltas a ninguna masa (R6052).** Antes lo sabíamos solo para las partículas sin masa. Ahora hay una razón: la carga eléctrica más un tercio de la carga de color es un producto de dos vectores que siempre da un número entero. *Argumento exacto y corto; no está en Lean.*
+
+**Lo que hemos corregido.**
+- **Nuestra lista de modelos no estaba completa.** Decíamos «3411 maneras coherentes». Son 10239. La prueba miraba una sola forma de escribir cada modelo. Muchos de los que faltaban son copias de otros. En este modelo hermano solo 92 son nuevos; en el de la entrada decimoctava quedan 22 clases sin taquión permanente por calcular. El modelo de tres familias no cambia.
+- **Una prueba de cargas era demasiado blanda.** Podía aceptar un modelo con cargas fraccionarias. Lo encontró Astra. La prueba nueva es estricta y el modelo la pasa.
+
+**Qué viene.** Usar la regla al revés: elegir primero el vector que garantiza cargas normales y buscar solo los modelos compatibles con él.
+
+**Registro:** R6051 y R6052; corregidos R6048, R6049 y R6050. Informe: [verify-610.md](agents/opus-5.5-high/reports/verify-610.md). Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 50.
+
 ## 22 de diciembre de 2026 (decimonovena entrada) · Frente B: tres familias completas, sin supersimetría y sin taquiones
 
 **La idea.** La entrada anterior quitó la supersimetría desde el principio y encontró tres familias de quarks, pero los leptones no cerraban. Se ha repetido la búsqueda en los modelos hermanos.
@@ -25,7 +41,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 **La idea.** Las causas habituales para romper la supersimetría han fallado en la órbita 0. Así que la hemos quitado desde el principio, con una operación extra que cambia el signo de los fermiones según su carga. El riesgo es que aparezca un taquión, una partícula que indica que el modelo se desmorona.
 
 **Qué salió (R6048).**
-- **Se puede.** Hay 3411 maneras coherentes de hacerlo. Solo 262 evitan un taquión que estaría ahí con cualquier forma del espacio interno. *Comprobado con código; el cálculo es exacto.*
+- **Se puede.** Hemos mirado 3411 maneras coherentes de hacerlo. Solo 262 evitan un taquión que estaría ahí con cualquier forma del espacio interno. *Comprobado con código; el cálculo es exacto.* **Corrección (22 de diciembre):** aquí decía que hay 3411 en total. Hay 10239, y 765 evitan ese taquión; muchas son copias unas de otras.
 - **Doce dan tres familias de quarks.** No tienen supersimetría ni taquiones, y tienen el grupo de la fuerza fuerte y el de la débil. *Comprobado con código en un punto concreto del espacio interno, sin correcciones cuánticas.*
 
 **El obstáculo (R6049).**

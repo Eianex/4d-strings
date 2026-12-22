@@ -576,7 +576,48 @@ def test_r6050_three_families_without_supersymmetry():
     # colour labels are conjugated: Q is a (0, 1) or a (1, 0) according to the factor chosen
     net = {k[1:] + (a.ns.DIM[k[0]],): v for k, v in net.items() if v > 0}
     assert net == {(2, 1., 3): 3, (1, -4., 3): 3, (1, 2., 3): 3, (2, -3., 1): 3, (1, 6., 1): 3}
-    for (r, dim, charge), _ in spec.items():
-        # electric charge + triality/3 is an integer: 6 Y + 3 (dim - 1) - 2 (triality) = 0 mod 6
-        assert min((charge + 3 * (dim - 1) - 2 * t) % 6 for t in
-                   ((r[0] - r[1]), -(r[0] - r[1]))) == 0
+
+
+def test_r6052_electric_charges_with_one_orientation():
+    """Shift 610: Q + triality/3 = p.F is an integer in every sector and at every mass level.
+
+    The former test took the best of the two signs of the triality for each multiplet, so it could
+    accept fractional charges (gap found by Astra). Here: one sign for all the states, full Dynkin
+    labels, and the vector F of the lattice that extends the result to the massive states."""
+    import json
+    _program()
+    import verify_610_certificate as v
+    assert v.lattice() == (True, 4, Fr(10, 3), 7, 0)
+    out = v.check()                                  # asserts 6 (t/3 + T3 + Y) = 6 F.q = 0 mod 6
+    assert out["fermions"][:2] == (400, {1: 0, -1: 168})
+    assert out["scalars"][:2] == (1084, {1: 0, -1: 456})
+    assert out["scalars"][2][0, 0, 1, 3] == out["scalars"][2][0, 0, 1, -3] == 39
+    # net families with labels (l1, l2, lw, 6Y); the conjugate is (l2, l1, lw, -6Y)
+    f = out["fermions"][2]
+    net = {k: m - f.get((k[1], k[0], k[2], -k[3]), 0) for k, m in f.items()}
+    assert {k: m for k, m in net.items() if m > 0} == {
+        (1, 0, 1, 1): 3, (0, 1, 0, -4): 3, (0, 1, 0, 2): 3, (0, 0, 1, -3): 3, (0, 0, 0, 6): 3}
+    # the independent enumeration (R6051) has the fermions registered in R6050
+    old = json.loads(v.DATA.with_name("e6_no_susy_orbits.json").read_text())["models"]
+    old = next(m for m in old if m["index"] == 610)["weyl"]
+    ref = sorted([n, *(int(6 * Fr(x)) for x in q.split())] for q, n in old)
+    assert ref == sorted(json.loads(v.DATA.read_text())["fermions"])
+
+
+def test_r6048_r6050_complete_list_of_shifts():
+    """Orbit 5: 10239 consistent shifts, of which `admissible` keeps 3415; 255 Weyl classes."""
+    import json
+    _program()
+    import e6_no_susy as a
+    import verify_610_certificate as v
+    raw = json.loads(v.DATA.read_text())
+    gi, pair = a.np.array(raw["ginv6"]) / 6, a.np.array(raw["h6"]) / 6
+    g = a.np.linalg.inv(gi)
+    d, rep = a.complete_shifts(g, gi @ pair)
+    assert ((rep - d) % 2 == 0).all() and a.np.allclose(rep @ pair, a.np.round(rep @ pair))
+    kept = (rep == d).all(1)
+    assert (len(d), kept.sum(), d[kept][610].tolist()) == (10239, 3415, raw["d"])
+    simple = json.loads(v.DATA.with_name("e6_no_susy_orbits.json").read_text())["simple"]
+    label = a.weyl_classes(d, [a.np.array(x, float) for f in simple for x in f], gi)
+    assert label.max() + 1 == 255 and len(set(label[kept])) == 237
+    assert (~a.np.isin(label, label[kept])).sum() == 92

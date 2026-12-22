@@ -7341,3 +7341,15 @@ Sumatorio de amplitudes a momentos externos fijos
 F13 cinco fuentes vetadas. Nuevas δ74/70 a t10 y
 91/92/97/98 a t11 resuelven seis filas; F hasta t12
 D restaurable. No F14 ni todo orden.
+
+## 2026-12-22 UTC 05:27 · fuente F100 física #819
+
+W7 (54,76,51,80,100,106,42): diez PC D4, coeficientes
+de vector SO8 Coxeter+Klein con fases relativas, polinomio
+derecho = constante no nula × (PL+PL^01). Cotas 15 cortes
+fijan PL izquierdo salvo constante; tres pares
+(54,80),(76,100),(51,106) tienen 2/2/2 anti candidatos,
+un único par triple neutro ligado por Q. Fusión no nula,
+margen absoluto >=1/3 todos cortes. Integral positiva tras
+simetrizar 54/76, f100≠0 y δ91 t5≠0 en jet actual.
+F formal hasta t12 sin cambio; F14 cruzada relevante.

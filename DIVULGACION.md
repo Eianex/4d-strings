@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Una corrección anterior es físicamente necesaria
+
+Al sumar diez posibilidades con sus fases exactas, otra interacción de siete campos tiene una integral de cuerda finita y estrictamente no nula. La corrección que cancelaba esa fuerza no puede ponerse a cero a voluntad al estudiar los órdenes siguientes.
+[Detalle](agents/dot/OPUS-E6-4-W7-F100.md).
+
 ## Se cancela la última interacción pendiente de trece campos
 
 Doce maneras de asignar cuatro corrientes de la cuerda se cancelan exactamente entre sí. Las cinco fuerzas ligadas a esa interacción desaparecen y las otras seis se pueden corregir con interacciones físicas ya verificadas. Resultado: planitud formal de materia hasta la potencia doce, todavía no un vacío a todos los órdenes.

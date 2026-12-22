@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## La fuente física F100 de W7 es no nula
+
+Diez bloques PC D₄ con las fases de corriente y cociclo suman el polinomio izquierdo simetrizado; tres cortes pares dan una única órbita anti neutra y la integral es convergente y positiva. Se certifica que la reparación δ91 a t⁵ no es cero, dato que importa al reparar F14. Planitud hasta t¹² sin cambio.
+[Detalle](agents/dot/OPUS-E6-4-W7-F100.md).
+
 ## F hasta t¹²: W13 se anula por identidad exacta de corrientes
 
 Los cuatro U2 de bloque0 son raíces de A₂ puro izquierdo, con las tres θ¹ de igual momento. Todas las asignaciones de estos cuatro campos miden el mismo término holomorfo; la suma de doce corrientes, con signos de cociclo, da un polinomio idénticamente cero incluso a momento externo genérico. Se vetan las cinco fuentes W13 ligadas por C3. Las seis filas restantes se reparan mediante W4/W3 físicos, D restaurable. No planitud todo orden ni selección de vacío.

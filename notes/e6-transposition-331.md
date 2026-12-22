@@ -974,6 +974,8 @@ donde S es el nivel árbol y b_a el coeficiente beta del modelo de seis dimensio
 
 ## 45. R6045: el toro grande no puede romper la supersimetría de la manera más simple
 
+> **Corrección (22 de diciembre, sección 65).** R6045 está refutado. La fórmula del índice supone que el medio paso d intercambia los puntos fijos de θ, y en las siete órbitas no lo hace. El modelo 610 es de este tipo y tiene tres familias.
+
 **La idea.** Un toro grande ofrece una forma conocida de romper la supersimetría (Scherk y Schwarz): al dar una vuelta, los fermiones cambian de signo respecto a los bosones. El gravitino pesa entonces una fracción del inverso del radio. Con V ≈ 62, los estados de momento empiezan en 0,18 M_s, y medio paso son unos 4 · 10¹⁶ GeV. La sección 40 pedía m_S ≈ 2 · 10¹⁶ GeV. Un solo tamaño explicaría la hipercarga y la escala de supersimetría.
 
 **Por qué no funciona en la versión simple.** Se divide el modelo por g' = (−1)^F · c · d, con d medio paso del toro y c un desplazamiento de las cargas de orden 2. El giro invierte el toro, y aparecen dos clases de puntos fijos: los de θ y los de θg'. Los sectores que mezclan ambas clases no tienen puntos fijos comunes, y los que solo contienen giros pares no dan quiralidad. En los de θg' la proyección GSO es la contraria, así que las familias salen con la quiralidad opuesta:
@@ -997,6 +999,8 @@ Haría falta que h y h + c fueran desplazamientos admisibles distintos. **En las
 *Estado: numerical* para las clases y las isometrías; la fórmula del índice es un argumento de puntos fijos, no una función de partición calculada. No se ha estudiado g' que no conmute con θ². Script: [`e6_scherk_schwarz.py`](../agents/opus-5.5-high/scripts/e6_scherk_schwarz.py).
 
 ## 46. R6046: en la órbita 0 tampoco valen los giros de orden 2 y 4
+
+> **Corrección (22 de diciembre, sección 65).** La parte sobre los giros −1 y de orden 4 sigue en pie. La exclusión del caso x = (1, −1) usaba la sección 45 y ya no vale, así que la conclusión general queda abierta.
 
 **Una condición que no depende de las cargas.** Con el toro grande, g' solo puede trasladarlo, así que actúa como la identidad en todo el bloque B del plano 3. Sea R la red derecha de los planos 1 y 2. La red de Narain contiene vectores r + b con r fuera de R y b fuera de B (pegado de orden 3). Un giro x de R necesita entonces x·r − r ∈ R para esas r. La condición no depende de los módulos ni de cómo actúe x sobre las cargas.
 
@@ -1022,7 +1026,7 @@ La otra vía conocida es un grupo que confina y cuyos gauginos condensan. El ún
 
 Para m_S ~ 10¹⁵ GeV haría falta Λ ~ 2 · 10¹⁷ GeV, es decir α⁻¹ ≈ 1,3 en vez de 42,5. Un subgrupo SU(2) tiene b menor y confina aún más abajo. **La condensación de gauginos no puede dar la escala de la sección 40, en ningún vacío de la órbita 0.**
 
-**Balance.** Con R6045 y R6046 quedan cerradas las dos vías habituales. Una supersimetría rota a 10¹⁵–10¹⁶ GeV tendría que estarlo ya en el punto de partida, a la escala de la cuerda o muy cerca. Eso apunta a construcciones sin supersimetría en el espacio-tiempo desde el principio.
+**Balance** *(corregido: la vía del toro grande no está cerrada, sección 65)***.** Con R6045 y R6046 parecían cerradas las dos vías habituales. Una supersimetría rota a 10¹⁵–10¹⁶ GeV tendría que estarlo ya en el punto de partida, a la escala de la cuerda o muy cerca. Eso apunta a construcciones sin supersimetría en el espacio-tiempo desde el principio.
 
 *Estado: heuristic* (un lazo, M_s = 4,4 · 10¹⁷ GeV). Script: `condensate` en [`e6_scales.py`](../agents/opus-5.5-high/scripts/e6_scales.py).
 
@@ -1223,7 +1227,7 @@ No hay taquiones ni candidatos antes de proyectar. El escalar más ligero de las
 
 **La energía en la región (R6058).** Cerca del borde V ≈ −19,54 N y_n⁴ M_s⁴/(2(2π)⁴), con N = N_b − N_f sin líneas de Wilson; con ellas el coeficiente cambia y puede cambiar de signo. Si V < 0, empuja hacia el muro; si V > 0, hacia el borde supersimétrico. Con las seis direcciones que conservan el grupo gauge, 47 búsquedas dan seis puntos estacionarios, **todos de silla**, con V entre −2,0 · 10⁻⁴ y +2,1 · 10⁻⁵ M_s⁴. En las otras diez el gradiente se anula por simetría. Aunque hubiera un mínimo, V ≠ 0 deja al dilatón sin equilibrio.
 
-**Interpretación (R6059, *heuristic*).** El 610 es un modelo supersimétrico con la supersimetría rota por el tamaño de una dirección interna, como en Scherk y Schwarz. Lo apoya que en los sectores de θ y θ³ los escalares sin masa de un sector h tengan las cargas de los fermiones del otro. Falta identificar el modelo de partida. R6045 excluye que las siete órbitas de transposición den familias por esa vía, así que debe quedar fuera de sus hipótesis. *Es la pregunta abierta más importante.*
+**Interpretación (R6059, *heuristic*).** El 610 es un modelo supersimétrico con la supersimetría rota por el tamaño de una dirección interna, como en Scherk y Schwarz. Lo apoya que en los sectores de θ y θ³ los escalares sin masa de un sector h tengan las cargas de los fermiones del otro. Falta identificar el modelo de partida. R6045 excluye que las siete órbitas de transposición den familias por esa vía, así que debe quedar fuera de sus hipótesis. *Era la pregunta abierta más importante; la responde la sección 63.*
 
 *Estado: numerical; la cota en el sector h y la invariancia de F son symbolic.* Script: [`e6_region_610.py`](../agents/opus-5.5-high/scripts/e6_region_610.py). Datos: [`e6_region_610.json`](../agents/opus-5.5-high/data/e6_region_610.json). Informe: [`region-610.md`](../agents/opus-5.5-high/reports/region-610.md).
 
@@ -1495,6 +1499,87 @@ Las parejas dᶜ y L que faltan llevan T = 24 y W = ∓2. Solo los campos de θ�
 
 *Estado: numerical* las reglas, las cargas y D_i; *heuristic* las masas y los vacíos. Script: [`e6_fi_2532.py`](../agents/opus-5.5-high/scripts/e6_fi_2532.py). Informe: [`fi-2532.md`](../agents/opus-5.5-high/reports/fi-2532.md).
 
+## 63. R6080 y R6081: el modelo supersimétrico del que sale el 610
+
+**El modelo de partida (R6080).** Sean Γ₀ los p de Γ con p·δ entero y n el vector nulo de la sección 54, con n − δ ∈ Γ. Entonces
+
+Γ′ = Γ₀ ∪ (Γ₀ + n)
+
+es par, unimodular y estable bajo θ. Su orbifold Z6‑II tiene una supersimetría, ningún taquión y **seis** familias netas. El 610 es su cociente por
+
+g′ = (−1)^F · c · s,
+
+con c un desplazamiento de cargas de orden 2 y s medio paso del toro en la dirección de n. Hay dos clases de reflexiones: θ, con índice 6, y θg′, con índice 0. Queda ½ (6 − 0) = 3. La lista sin masa coincide estado a estado en dos puntos.
+
+Γ′ no es ninguna de las siete órbitas: el determinante de su red fija por θ es 768, y en ellas es 3072.
+
+**El borde.** Al hacer y_n → 0 crece una sola dirección. N′ = U ⊕ K(2), con K = U ⊕ E₆. El límite es una teoría 5D con 8 supercargas sobre un segmento. Cada extremo conserva una mitad distinta, y las tres familias netas están en uno de ellos. Encaja con los dos grupos de 140 y 120 multipletes de la sección 61.
+
+**La energía (R6081).** Con m la masa del gravitino y α las líneas de Wilson,
+
+V = −(93 ζ(5)/64π⁶) n m⁴, n = 44 + Σ_q m(q) C(α·q), C(a) ∝ Σ_(k impar) cos(πka)/k⁵, C(0) = 1.
+
+44 es el balance de los estados sin carga y m(q) el de cada carga sin masa en 5D. Cada nivel 5D de masa M y número neto N añade
+
+−(N M² m²/2π⁴) Σ_(k impar) cos(πka) f(πkM/m)/k³, f(z) = (1 + 3/z + 3/z²) e^(−z).
+
+La relación F_(c+c\*) = −F_c de la sección 54 sale de la identidad de Jacobi. *Estado: numerical; redes y constante, symbolic.*
+
+*Script:* [`e6_susy_boundary.py`](../agents/opus-5.5-high/scripts/e6_susy_boundary.py). Informe: [`susy-boundary.md`](../agents/opus-5.5-high/reports/susy-boundary.md).
+
+## 64. R6082, R6083 y R6084: tantos bosones como fermiones, y por qué no basta
+
+**El punto (R6082).** En la cara 0124567 n = 0, con tres familias netas, el grupo del Modelo Estándar y ningún candidato a taquión. Dos cálculos independientes dan los mismos 386 fermiones de Weyl, 712 escalares reales y 28 vectores.
+
+| m₃/₂ / M_s | V por la fórmula | V por el dominio fundamental |
+|---:|---:|---:|
+| 0,316 | −3,187 · 10⁻⁶ | −3,191 · 10⁻⁶ |
+| 0,224 | −1,464 · 10⁻⁸ | −1,463 · 10⁻⁸ |
+| 0,158 | −8,6 · 10⁻¹² | por debajo del error |
+
+V ≈ −(408/2π⁴) M² m² e^(−πM/m), con α′M² = 4/3. (Un primer valor, −3,3 · 10⁻⁸, era error numérico de los niveles con masa. Ahora las multiplicidades son enteros exactos.)
+
+**La silla.** Las masas² de α y de los módulos 5D son proporcionales a
+
+H = Σ_q m(q) S(α·q) q ⊗ q, S(a) ∝ Σ_(k impar) cos(πka)/k³.
+
+En ese punto H tiene valores −40, −40, −32, −8, −8, +8 y +40. La más inestable tiene |m| ≈ 0,4 g m₃/₂. Los dos −8 son un octete de color.
+
+**No hay mínimos con n ≤ 0 (R6083).** Un mínimo de V pide H ≥ 0, y entonces Tr(WH) ≥ 0 para toda W ≥ 0. Con x = q·W·q,
+
+n ≥ 44 − Σ_q |m(q)| máx_a |C(a) − x S(a)|.
+
+Con W proporcional a la identidad basta cuando todas las cargas tienen q² = 2: n ≥ 26,1. En las otras caras se optimiza W. Quedan sin cota dos tipos, con 2 y 3 líneas de Wilson libres, y una rejilla completa da n ≥ 252,9 y 393,0 en sus mínimos. La causa es el balance positivo, 44, de los estados neutros.
+
+**Pero n = 0 no obliga a tener masa² negativa.** En la cara 014567 hay un punto con α·q en {0, ½, 1}, n = 0, gradiente nulo y H = (0, 0, 0, 0, 0, 32). Solo es inestable a tercer orden, y V baja por direcciones que conservan el Modelo Estándar. No se ha calculado si las exponenciales dan masa a sus direcciones planas.
+
+**Acoplos (R6084).** En el punto 0124567 los multipletes 5D sin masa tienen b = 0 para color, débil e hipercarga: no dan umbrales que crezcan con el radio y respetan el 5/3. En las otras quince caras con n = 0, b no es cero, y en doce es distinto para las tres fuerzas. Falta la parte de los niveles con masa.
+
+| pregunta | respuesta |
+|---|---|
+| ¿V pequeña con tres familias y sin taquiones? | sí, a un lazo |
+| ¿es estable? | no, y a este orden no puede serlo |
+| ¿quedan fijos m₃/₂ y el dilatón? | no |
+| masas de squarks y del Higgs | sin calcular |
+
+*Estado: numerical; el argumento de la traza, symbolic.* Script: [`e6_no_scale_points.py`](../agents/opus-5.5-high/scripts/e6_no_scale_points.py). Informe: [`no-scale-points.md`](../agents/opus-5.5-high/reports/no-scale-points.md).
+
+## 65. R6085: en las siete órbitas no existe el medio paso, y R6045 cae
+
+Un desplazamiento de orden 2 es un v con 2v ∈ Γ, módulo Γ. Conmuta con θ si 2v es fijo en Γ/2Γ. Los de cargas, 2v ∈ I, llenan ahí un espacio de dimensión 14.
+
+| red | dimensión de los fijos de θ en Γ/2Γ |
+|---|---:|
+| cada una de las siete órbitas | 14 |
+| Γ′, el modelo de partida del 610 | 16 |
+
+En las siete órbitas no queda nada más: **medio paso del toro equivale siempre a un desplazamiento de cargas**, y no actúa sobre los momentos neutros. Por eso no puede dar masa ligera a un gravitino, ni intercambia los puntos fijos.
+
+**Consecuencia.** La fórmula ½ [índice(h) − índice(h + c)] de la sección 45 no se aplica allí. El 610 es la órbita 5 dividida por (−1)^F y medio paso n; la fórmula daría 0 familias y tiene 3. **R6045 queda refutado.** La fórmula sí vale en Γ′, donde da 3. De R6046 cae la exclusión de la media vuelta en un solo plano.
+
+*Estado: symbolic (rango de una matriz entera módulo 2).* Script: [`e6_order_two_shifts.py`](../agents/opus-5.5-high/scripts/e6_order_two_shifts.py).
+
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -1507,4 +1592,4 @@ Las parejas dᶜ y L que faltan llevan T = 24 y W = ∓2. Solo los campos de θ�
 
 ## Siguiente paso
 
-(0) El modelo E de la sección 60: los 156 tríos de escalares torcidos que permiten las reglas. Después, el término D del U(1) anómalo y las 121 clases con r = 0 que faltan. (1) El modelo supersimétrico del borde de la sección 54: la red Γ′ = Γ₀ ∪ (Γ₀ + n), con Γ₀ = {p ∈ Γ: p·δ entero}, su red invariante, su giro y su índice. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(0) El modelo E de la sección 60: los 156 tríos de escalares torcidos que permiten las reglas. Después, el término D del U(1) anómalo y las 121 clases con r = 0 que faltan. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

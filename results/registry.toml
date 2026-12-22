@@ -17232,20 +17232,21 @@ title = "In the seven transposition orbits of N(E6^4) Z6-II, a Scherk-Schwarz br
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
-state = "active"
+state = "refuted"
 date = "2026-12-22"
 depends_on = ["R6044"]
 evidence = ["agents/opus-5.5-high/scripts/e6_scherk_schwarz.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+reason = "The index formula assumes that half a period of the plane-3 torus exchanges the fixed points of theta. In the seven orbits that half period is equivalent to a gauge shift and does not (R6085). Model 610 is orbit 5 divided by (-1)^F times such a half period and has three net families, where the formula gives zero. The formula holds for the parent of 610 (R6080). The lists of admissible shifts (rank 6) and of isometries of the right lattice are still right"
 
 [[result]]
 id = "R6046"
-title = "Transposition orbit 0: the Narain lattice has order-3 glue between the right lattice A2 + A2 of planes 1, 2 and the (2,2) block of the plane-3 torus. So no pure SU(2)_R twist (-1 or order 4) of planes 1, 2 is compatible with a translation of the large torus, for any moduli and any action on the gauge lattice. The only remaining coset, a half turn in one plane, squares to (-1)^F: the theta sectors cancel as in R6045 and the other fixed points break supersymmetry locally. Scherk-Schwarz breaking along plane 3 with net families from theta is excluded, assuming g' commutes with theta^2 and acts trivially on the left partner of plane 3"
+title = "Transposition orbit 0: the Narain lattice has order-3 glue between the right lattice A2 + A2 of planes 1, 2 and the (2,2) block of the plane-3 torus. So no pure SU(2)_R twist (-1 or order 4) of planes 1, 2 is compatible with a translation of the large torus, for any moduli and any action on the gauge lattice. The only remaining coset is a half turn in one plane, which squares to (-1)^F times a translation. [Corrected 2026-12-22: this entry also excluded that coset, and with it all Scherk-Schwarz breaking along plane 3 with net families, using R6045, now refuted. That case is open again.] Assumes that g' commutes with theta^2 and acts trivially on the left partner of plane 3"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-22"
-depends_on = ["R6045"]
+depends_on = ["R6044"]
 evidence = ["agents/opus-5.5-high/scripts/e6_r_twists.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -17394,11 +17395,13 @@ title = "Interpretation: model 610 is a supersymmetric Z6-II heterotic orbifold 
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
-state = "active"
+state = "superseded"
 date = "2026-12-22"
 depends_on = ["R6057"]
 assumptions = ["the parent model is not constructed"]
 evidence = ["agents/opus-5.5-high/scripts/e6_region_610.py", "agents/opus-5.5-high/reports/region-610.md", "notes/e6-transposition-331.md"]
+superseded_by = "R6080"
+reason = "The parent model has been constructed (R6080); it is indeed outside the seven transposition orbits"
 
 [[result]]
 id = "R6060"
@@ -17639,3 +17642,75 @@ date = "2026-12-22"
 depends_on = ["R6077"]
 assumptions = ["necessary conditions only: an allowed term may have zero amplitude, none is computed; ranks are upper bounds", "D-flatness with the usual sign of the Fayet-Iliopoulos term and one chirality per sector; the model is not supersymmetric (heuristic)", "neither background is shown to be a vacuum", "the pole part of R6078 switches on a field with W = 6, which allows QQ u^c* e^c*"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6077_r6079_model_2532_yukawas_and_proton", "agents/opus-5.5-high/scripts/e6_fi_2532.py", "agents/opus-5.5-high/data/e6_fi_2532.json", "agents/opus-5.5-high/reports/fi-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6080"
+title = "The supersymmetric parent of model 610 is the Z6-II orbifold of the even unimodular lattice Gamma' = Gamma_0 + (Gamma_0 + n), Gamma_0 = {p.delta integer}, n null with n - delta in Gamma: one supersymmetry, no tachyon, six net Standard Model families. Model 610 is its quotient by (-1)^F times an order-2 gauge shift c times half a period, with index (6 - 0)/2 = 3, and the massless states match state by state at two points. Gamma' is none of the seven transposition orbits: its theta-fixed lattice has determinant 768, not 3072. The boundary is a 5D theory with 8 supercharges on a segment whose two ends keep different halves; the three net families are at one end"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6050", "R6057"]
+assumptions = ["massless states compared at two points only", "the lattices and the order of c are exact; the reading as a segment is a geometric argument"]
+evidence = ["agents/opus-5.5-high/scripts/e6_susy_boundary.py", "agents/opus-5.5-high/data/e6_susy_boundary.json", "agents/opus-5.5-high/reports/susy-boundary.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6081"
+title = "One-loop vacuum energy of model 610 near its 5D boundary: V = -(93 zeta(5)/(64 pi^6)) n m_3/2^4 up to exponentially small terms, n = 44 + sum m(q) C(alpha.q) over the charged vectors q of K*, K = U + E6, with q^2 = 2 or 4/3 that are massless in 5D; m(q) is the Bose-Fermi balance, alpha the Wilson lines, C(a) = sum_(k odd) cos(pi k a)/k^5 normalised. A 5D level of mass M and net number N adds -(N M^2 m^2/2 pi^4) sum_(k odd) cos(pi k a) f(pi k M/m)/k^3, f(z) = (1 + 3/z + 3/z^2) e^-z, m = m_3/2. The relation F_(c+c*) = -F_c behind it follows from the Jacobi identity"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6057", "R6058", "R6080"]
+assumptions = ["one string loop", "the multiplicities m(q) are exact Fourier coefficients of the partition function of R6053"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6081_r6084_no_scale_point", "agents/opus-5.5-high/scripts/e6_susy_boundary.py", "agents/opus-5.5-high/scripts/e6_no_scale_points.py", "agents/opus-5.5-high/data/e6_no_scale_points.json", "agents/opus-5.5-high/reports/no-scale-points.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6082"
+title = "Super no-scale point of model 610 (face 0124567): N_b = N_f with three net families, SU(3)_c x SU(2)_w unbroken and no tachyon candidate before any projection; 386 Weyl fermions, 712 real scalars, 28 vectors. The Hamiltonian enumeration gives the same states as the exact engine; hypercharge, anomalies, Green-Schwarz relation and integral electric charges hold in exact arithmetic with one colour orientation. V = -1.4641e-8 M_s^4 at m_3/2 = 0.2236 M_s, and -1.4628e-8 from the fundamental domain with three different node sets; asymptotically V = -(408/2 pi^4) M^2 m_3/2^2 exp(-pi M/m_3/2) with alpha' M^2 = 4/3. It is a saddle: ten directions of the torus moduli have negative mass^2, up to |m| = 0.4 g m_3/2, one colour octet among them"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6051", "R6052", "R6081"]
+assumptions = ["one string loop", "the first value quoted in susy-boundary.md, -3.3e-8, was numerical error of the massive levels"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6081_r6084_no_scale_point", "agents/opus-5.5-high/scripts/e6_no_scale_points.py", "agents/opus-5.5-high/data/e6_no_scale_points.json", "agents/opus-5.5-high/reports/no-scale-points.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6083"
+title = "Near the 5D boundary of model 610, at leading order, no minimum of V has N_b <= N_f, for any real Wilson lines that keep SU(3)_c x SU(2)_w. A minimum needs H = sum m(q) S(alpha.q) q q >= 0, and Tr(W H) >= 0 for a positive W gives n > 0 because the neutral states have balance 44; this covers all types in the 182 faces except two, which were scanned on complete grids of the free Wilson lines (lowest n at a minimum 252.9 and 393.0). But n = 0 does not imply a negative mass^2: a point of the face 014567 with alpha.q in {0, 1/2, 1} has n = 0, zero gradient and H = (0, 0, 0, 0, 0, 32), and is unstable only at cubic order, along directions that keep the Standard Model"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6081"]
+assumptions = ["one string loop, leading order in exp(-pi M/m_3/2), torus moduli only", "types of a face are separated by invariants of |m|, not by a proof of equivalence", "the choice of W and the grids are numerical"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6083_no_minimum_with_equal_numbers", "agents/opus-5.5-high/scripts/e6_no_scale_points.py", "agents/opus-5.5-high/data/e6_no_scale_points.json", "agents/opus-5.5-high/reports/no-scale-points.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6084"
+title = "N = 2 beta coefficients b/k of the massless 5D multiplets of model 610 for colour, weak SU(2) and hypercharge: (0, 0, 0) at the point of R6082, so these states give no threshold that grows with the radius there and leave k_Y/k_2 = 5/3; in the other fifteen kinds of face with n = 0 they are not zero, and differ among the three couplings in twelve (for example 3, 3, 0.6 in the face 14567)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6080", "R6082"]
+assumptions = ["the contribution of the massive 5D levels to the thresholds is not computed", "one loop"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6081_r6084_no_scale_point", "agents/opus-5.5-high/scripts/e6_no_scale_points.py", "agents/opus-5.5-high/data/e6_no_scale_points.json", "agents/opus-5.5-high/reports/no-scale-points.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6085"
+title = "In the seven transposition orbits every order-2 shift of the Narain lattice that commutes with theta is a pure gauge shift: the theta-fixed subspace of Gamma/2 Gamma has dimension 14, the rank of the invariant lattice I. So half a period of the plane-3 torus is always equivalent to a gauge shift and acts trivially on the neutral momenta, and none of the seven orbits is the supersymmetric limit of an order-2 Scherk-Schwarz breaking. In the parent of model 610 the dimension is 16"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6050", "R6080"]
+assumptions = ["shifts only; twists of the right-movers are not covered"]
+evidence = ["agents/opus-5.5-high/scripts/e6_order_two_shifts.py", "agents/opus-5.5-high/reports/no-scale-points.md", "notes/e6-transposition-331.md"]

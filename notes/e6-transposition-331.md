@@ -912,12 +912,39 @@ Los tripletes tienen masas μ_i. Un triplete ligero con valor hace enorme a V y 
 Si m es la que pide el neutrino atmosférico, el triplete cae cerca del TeV. Media unidad de error en α₁⁻¹ o α₂⁻¹ lo mueve entre 0,26 y 6 TeV, así que solo es fiable el orden de magnitud. Las tres fuerzas se unen entonces sin el toro grande de la sección 39.
 
 **Qué lo limita.**
-* **Ninguna simetría del vacío distingue las dos copias.** El adjunto de θ³ es impar bajo el giro y el del plano 3 es par, pero los campos de θ¹ encendidos rompen esa paridad, incluso si se apagan todos los campos neutros de θ³. El adjunto de θ³ queda neutro, así que nada impide que se mezclen y que el ligero gane masa y valor. Con uno a 10³ GeV y otro a 10¹⁵ GeV hace falta un ajuste de una parte en 10¹². Hoy este escenario es una posibilidad ajustada a mano, no una explicación.
+* **Ninguna simetría de este vacío distingue las dos copias** (la sección 43 da otro en el que sí). El adjunto de θ³ es impar bajo el giro y el del plano 3 es par, pero los campos de θ¹ encendidos rompen esa paridad, incluso si se apagan todos los campos neutros de θ³. El adjunto de θ³ queda neutro, así que nada impide que se mezclen y que el ligero gane masa y valor. Con uno a 10³ GeV y otro a 10¹⁵ GeV hace falta un ajuste de una parte en 10¹². Hoy este escenario es una posibilidad ajustada a mano, no una explicación.
 * m_S ya no queda fijada por α₂ = α₃. La coincidencia de la sección 40 y este escenario son alternativas, no se suman.
 * Los exóticos pesados se han puesto en la escala de la cuerda. El tau los pide algo por debajo (10¹⁵–10¹⁶ GeV), y eso empeora α₁.
 * *Idea por comprobar:* un fermión triplete neutro de pocos TeV es un candidato conocido a materia oscura (hep-ph/0512090) si es estable. Aquí no se ha buscado qué lo haría estable.
 
 *Estado: heuristic* salvo el vacío. Script: [`e6_light_adjoint.py`](../agents/opus-5.5-high/scripts/e6_light_adjoint.py).
+
+## 43. R6043: una paridad que separa los dos tripletes, y por qué no basta
+
+**El vacío existe.** Es el mismo programa entero de la sección 35, con una condición más: el vector de cargas del adjunto de θ³ (solo giro 3) no puede ser combinación entera de los valores. Tras 16 rondas y 66 cortes sale
+
+    X2_1, X2_5 (dirección 2);  X2_2, X2_7 (dirección 1);  X2_4, X2_6 (dirección 0),   todos con |v|² = 1.
+
+A eso se añaden todos los campos neutros: M_0, M_1, A0_1, A0_2 y A3_2.
+
+* **Paridad.** El adjunto de θ³ es impar bajo una Z₂ y el del plano 3 es par. La simetría prohíbe a la vez la mezcla y el valor del primero. Lo que en la sección 42 se ponía a mano aquí es natural.
+* **Planitud a todo orden.** W tiene clase no nula (orden 3) y ningún campo neutro la comparte, así que no hay términos F a ningún orden, a nivel árbol. No hacen falta coeficientes genéricos. *Estado: numerical (aritmética entera).*
+* **Quarks y protón.** Tres Q ligeros, ningún uᶜdᶜdᶜ a ningún orden mientras viva la Z₃ᴿ. Rango up: 1, 1 y 2 con cada doblete, 3 con la mezcla general. Down: hasta 2 con un doblete, 3 en general. Coeficientes al azar, grado 6.
+* **Lo que empeora.** Quedan cinco U(1) sin romper y muchos pares vectoriales sin masa hasta grado 6. Es más pequeño que el vacío de la sección 17.
+
+**La masa del triplete no queda protegida.** La paridad actúa como A → −A, y tr A² es par. Con la Z₃ᴿ exacta su masa holomorfa está prohibida, pero también la de los gauginos. Si los gauginos ganan masa por F_X/M con X neutro, el término de Kähler X† tr A²/M está permitido por las mismas simetrías y da al triplete fermiónico una masa F_X*/M, del mismo orden. El giro θ³ solo admite una paridad de orden 2, así que ninguna simetría de giro lo evita. *Estado: heuristic* (el coeficiente podría anularse por una razón propia de la cuerda; no se ha calculado).
+
+**Consecuencia para la unificación.** Lo natural es triplete ~ gaugino, no 10¹¹ veces menos. La sección 42 da entonces, con un octeto:
+
+| triplete / m | m | masa del neutrino de la sección 38 (x = 1) |
+|---:|---:|---:|
+| 1 | 3 · 10⁷ GeV | 2 · 10⁵ eV |
+| 10⁻² | 5 · 10⁸ GeV | 10⁴ eV |
+| 10⁻⁴ | 9 · 10⁹ GeV | 9 · 10² eV |
+
+El neutrino observado pide 0,05 eV. Triplete natural, unificación por adjuntos y neutrino de gauginos no caben juntos, salvo que x sea del orden de 10⁻³ o menos. **El triplete ligero queda como posibilidad ajustada, no como explicación.** Para la hipercarga sigue en pie el plano 3 grande de la sección 39.
+
+Script: [`e6_adjoint_parity.py`](../agents/opus-5.5-high/scripts/e6_adjoint_parity.py).
 
 ## Qué no dice esta nota
 
@@ -931,4 +958,4 @@ Si m es la que pide el neutrino atmosférico, el triplete cae cerca del TeV. Med
 
 ## Siguiente paso
 
-(1) Un vacío de la órbita 0 con Yukawas de quarks en el que la paridad del giro sobreviva y separe los dos adjuntos (sección 42), o la prueba de que no existe. (2) Si la teoría sigue siendo perturbativa con V ~ 60 en el plano 3. (3) Los coeficientes c_ij de la sección 36. (4) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(1) Si la teoría sigue siendo perturbativa con V ~ 60 en el plano 3 (sección 39), que es la salida que queda para la hipercarga. (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

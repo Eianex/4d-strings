@@ -17203,3 +17203,14 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6017", "R6036", "R6038", "R6040"]
 evidence = ["agents/opus-5.5-high/scripts/e6_light_adjoint.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6043"
+title = "Transposition orbit 0: a D-flat direction (six X2 components with equal vevs, plus all neutral fields) has a Z2 under which the theta^3 weak adjoint is odd and the plane-3 one even, quark Yukawas compatible with the unbroken symmetry, three light Q, no u d d at any order while the Z3 R-symmetry holds, and no neutral field in the class of W, so no F-term at any order at tree level. Five extra U(1) and many vector-like pairs stay. The Z2 forbids mixing and a tadpole but not the mass of the triplet, since tr A^2 is even: a neutral source of gaugino masses also gives the triplet a mass of the same order (heuristic). Then one-loop unification with one octet needs m near 3e7 GeV, where the gaugino seesaw of R6038 gives 2e5 eV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6035", "R6038", "R6042"]
+evidence = ["agents/opus-5.5-high/scripts/e6_adjoint_parity.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]

@@ -1,6 +1,22 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, decimotercera entrada): una partícula que uniría las tres fuerzas
+## Lo último (22 de diciembre, decimocuarta entrada): la simetría que faltaba, y lo que no arregla
+
+**El problema.** Teníamos dos tripletes parecidos y necesitábamos que uno pesara un billón de veces menos que el otro, sin motivo.
+
+**Lo encontrado.** Hemos hallado otro fondo del modelo con una simetría de espejo. Llamemos A y B a los dos tripletes. La simetría cambia A por −A y deja B igual. Un término que los mezclara sería A × B, y el espejo lo convierte en −A × B. Como la teoría no puede cambiar, ese término está prohibido. Así los dos dejan de confundirse. *Comprobado con aritmética exacta.*
+
+**Lo que no arregla.** La masa de A viene de un término A × A. El espejo da (−A) × (−A) = A × A: no cambia, así que está permitido. Y lo mismo que da masa a los gauginos, las compañeras de las fuerzas, se la da a A. Lo normal es que ambos pesen parecido. *Argumento físico; no hemos calculado el número exacto.*
+
+**La prueba del neutrino.** Si pesan parecido, las tres fuerzas se unen con gauginos de unos 3 × 10⁷ GeV. Recordemos el balancín: cuanto menos pesa el gaugino, más pesa el neutrino. Para obtener los 0,05 eV medidos hacían falta 1,5 × 10¹⁴ GeV. Con 3 × 10⁷, que es
+
+1,5 × 10¹⁴ ÷ 3 × 10⁷ = 5 × 10⁶,
+
+cinco millones de veces menos, el neutrino saldría unos cinco millones de veces más pesado, cerca de 200 000 eV. La naturaleza no es así.
+
+**Qué viene.** La partícula ligera queda como posibilidad forzada. Volvemos a la otra salida: que dos de las dimensiones ocultas sean más largas.
+
+## 22 de diciembre (decimotercera entrada): una partícula que uniría las tres fuerzas
 
 **El plan.** En la entrada anterior a la hipercarga le faltaban casi 11 unidades para unirse a las otras dos fuerzas. Hay un truco conocido: añadir partículas que sientan la fuerza débil o la fuerte, pero que no tengan hipercarga. Cambian el ritmo de esas dos fuerzas y dejan la tercera como está.
 

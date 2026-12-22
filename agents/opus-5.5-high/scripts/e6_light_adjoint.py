@@ -70,7 +70,7 @@ def vacuum():
 
 
 def same_class(off=("A3_1", "A3_2", "S3_3", "S3_4")):
-    """True if the theta^3 weak adjoint is neutral under the symmetry left by R6017 minus ``off``."""
+    """True if the theta^3 weak adjoint is neutral under the symmetry of R6017 minus ``off``."""
     prog = yv.Program(ex.CANON)
     mo = prog.model
     on = [x for x in d7.r6017(prog) if x[0] not in off and x[0][:2] not in ("A0", "A3", "M_")]

@@ -4,6 +4,34 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (vigésima tercera entrada) · Frente B: un modelo más limpio, con tres familias y deformaciones seguras
+
+**La idea.** Hasta ahora calculábamos un modelo y después mirábamos si sus cargas eléctricas eran normales. Esta vez lo hicimos al revés: primero la condición que garantiza cargas normales, y después solo los modelos que la cumplen.
+
+**Qué salió.**
+- **Un modelo nuevo de tres familias, el 2532 (R6063).** No tiene supersimetría, las tres fuerzas guardan la proporción 5/3 y todas las cargas eléctricas son normales a cualquier masa. No tiene los quarks de carga −4/3 que sobraban en el 610. *Comprobado con código, por dos caminos (R6065).*
+- **Tiene deformaciones seguras.** En su punto más simétrico, 4 de las 16 deformaciones del espacio interno no crean taquiones al empezar. En los 25 modelos anteriores no lo hacía ninguna. Siguiéndolas se llega a una zona sin taquiones con 202 fermiones ligeros. *Comprobado con código.*
+- **La energía del vacío es positiva (R6066):** entre 0,017 y 0,022 en unidades de la cuerda. *Comprobado con código, a un lazo, en los puntos mirados.*
+- **La zona sin taquiones es un recinto cerrado (R6067).** No tiene salida hacia un límite supersimétrico, como sí tenía la del 610. *Demostración corta, que usa un teorema conocido.*
+- **Este método solo funciona en tres de las siete familias de modelos (R6064).** En las otras cuatro siempre aparece alguna carga fraccionaria. *Comprobado con código, para la proporción 5/3 y la fuerza débil más simple.*
+
+| | modelo 610 | modelo 2532 |
+|---|---|---|
+| familias netas | 3 | 3 |
+| fermiones ligeros en la zona sin taquiones | 280 o 288 | 202 |
+| deformaciones seguras en el punto simétrico | 0 de 16 | 4 de 16 |
+| energía del vacío en ese punto | −0,032 | +0,017 |
+| límite supersimétrico | sí | no |
+| ¿vacío estable? | no encontrado | no encontrado |
+
+**La mala noticia.** La zona no atrae. La energía sube al entrar, así que el modelo tiende a volver al borde, donde hay taquiones. El único punto de equilibrio que encontramos es un paso de montaña.
+
+**Lo que corregimos.** En la entrada decimoctava descartamos muchos modelos por tener «un taquión permanente». Contábamos candidatos. Una regla de la cuerda elimina algunos, y el 2532 estaba entre los descartados.
+
+**Qué viene.** Ver si las partículas que sobran pueden ganar masa en el 2532, y si sus partículas con color ponen en peligro al protón. Quedan más de 2000 clases de modelos por mirar en las dos familias menos exploradas.
+
+**Registro:** R6063 a R6067; corregido el texto de R6048. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 56 y 57. Informes: [búsqueda](agents/opus-5.5-high/reports/charge-rule.md), [revisión y energía](agents/opus-5.5-high/reports/model-2532.md).
+
 ## 22 de diciembre de 2026 (vigésima segunda entrada) · Frente B: por qué el punto antiguo es inestable, y por qué ese fallo no se repite en la zona buena
 
 **La idea.** En la entrada anterior vimos que el punto donde habíamos calculado el modelo está al borde de los taquiones, las partículas que avisan de una inestabilidad. Queríamos saber si era mala suerte o si había una razón.
@@ -69,7 +97,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 - **No hay cargas fraccionarias sueltas a ninguna masa (R6052).** Antes lo sabíamos solo para las partículas sin masa. Ahora hay una razón: la carga eléctrica más un tercio de la carga de color es un producto de dos vectores que siempre da un número entero. *Argumento exacto y corto; no está en Lean.*
 
 **Lo que hemos corregido.**
-- **Nuestra lista de modelos no estaba completa.** Decíamos «3411 maneras coherentes». Son 10239. La prueba miraba una sola forma de escribir cada modelo. Muchos de los que faltaban son copias de otros. En este modelo hermano solo 92 son nuevos; en el de la entrada decimoctava quedan 22 clases sin taquión permanente por calcular. El modelo de tres familias no cambia.
+- **Nuestra lista de modelos no estaba completa.** Decíamos «3411 maneras coherentes». Son 10239. La prueba miraba una sola forma de escribir cada modelo. Muchos de los que faltaban son copias de otros. En este modelo hermano solo 92 son nuevos; en el de la entrada decimoctava quedaban 22 clases sin candidato a taquión permanente por calcular (hechas después: ninguna da tres familias con cargas normales). El modelo de tres familias no cambia.
 - **Una prueba de cargas era demasiado blanda.** Podía aceptar un modelo con cargas fraccionarias. Lo encontró Astra. La prueba nueva es estricta y el modelo la pasa.
 
 **Qué viene.** Usar la regla al revés: elegir primero el vector que garantiza cargas normales y buscar solo los modelos compatibles con él.
@@ -97,7 +125,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 **La idea.** Las causas habituales para romper la supersimetría han fallado en la órbita 0. Así que la hemos quitado desde el principio, con una operación extra que cambia el signo de los fermiones según su carga. El riesgo es que aparezca un taquión, una partícula que indica que el modelo se desmorona.
 
 **Qué salió (R6048).**
-- **Se puede.** Hemos mirado 3411 maneras coherentes de hacerlo. Solo 262 evitan un taquión que estaría ahí con cualquier forma del espacio interno. *Comprobado con código; el cálculo es exacto.* **Corrección (22 de diciembre):** aquí decía que hay 3411 en total. Hay 10239, y 765 evitan ese taquión; muchas son copias unas de otras.
+- **Se puede.** Hemos mirado 3411 maneras coherentes de hacerlo. Solo 262 evitan de entrada un taquión que estaría ahí con cualquier forma del espacio interno. *Comprobado con código; el cálculo es exacto.* **Corrección (22 de diciembre):** aquí decía que hay 3411 en total. Hay 10239, y 765 evitan ese taquión; muchas son copias unas de otras. **Segunda corrección (22 de diciembre):** contábamos candidatos a taquión, no taquiones. Una de las reglas de la cuerda elimina algunos, y entre los modelos que dimos por perdidos hay al menos uno bueno, el 2532 (entrada vigésima tercera).
 - **Doce dan tres familias de quarks.** No tienen supersimetría ni taquiones, y tienen el grupo de la fuerza fuerte y el de la débil. *Comprobado con código en un punto concreto del espacio interno, sin correcciones cuánticas.*
 
 **El obstáculo (R6049).**

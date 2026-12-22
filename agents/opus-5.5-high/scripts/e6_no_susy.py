@@ -7,8 +7,8 @@ not shifted. The gravitino has p = 0, so every such h removes it. Conditions: de
 
 Correction of 2026-12-22: `admissible` (3411 of 16383) tests the second condition on one
 representative of delta mod I only. `complete` gives the 10239 consistent shifts, 765 of them
-without permanent tachyon. In classes under the Weyl group of the gauge group (`weyl_classes`):
-1279, of which 961 meet `admissible`; for the shifts without permanent tachyon 81 and 59.
+without a candidate to a permanent tachyon. In classes under the Weyl group of the gauge group
+(`weyl_classes`): 1279, of which 961 meet `admissible`; for the shifts without candidate 81 and 59.
 
 `Split.Z(a, al, b, be)` is the exact partition function with theta^a h^al along space and
 theta^b h^be along time, built from front_a3.Orbifold. `closure` tests its modular covariance and
@@ -17,7 +17,8 @@ theta^b h^be along time, built from front_a3.Orbifold. `closure` tests its modul
 `survivors`: tachyons that no modulus of the torus can remove. They have no momentum in the (2, 2)
 block B, so p_L lies in the rank 20 lattice orthogonal to B and to the right planes 1, 2:
 p_L^2 = 1, r = 0 or p_L^2 = 5/3, r^2 = 2/3 in the h sector, and p_L^2 = 5/3 in theta^2 h.
-262 of the 3411 shifts of `admissible` have none.
+262 of the 3411 shifts of `admissible` have none. These are candidates before the projection by
+theta: a discarded shift can be free of tachyons for one eps (shift 2532, eps = -1, R6063).
 
 `content`: chiral content under colour x weak for each choice of the two among the three SU(3).
 `identity`: with three net families of quark doublets there is one net weak triplet T with
@@ -195,7 +196,9 @@ def weyl_classes(d, simple, gi):
 
 
 def survivors(data, shifts):
-    """Mask of the shifts without a tachyon common to the whole moduli space of the torus."""
+    """Mask of the shifts without candidate to a tachyon common to the whole moduli space.
+
+    Candidates are lattice vectors before the projection by theta: sufficient, not necessary."""
     import e6_thresholds as et
     import sympy as sp
     geo, form, c = et.geometry(data), data["form"], data["coords"]
@@ -363,14 +366,14 @@ if __name__ == "__main__":
     data = thresholds.setup(args.cache)
     shifts = admissible(data["orb"])
     if args.count:
-        print("admissible", len(shifts), "without permanent tachyon",
+        print("admissible", len(shifts), "without candidate to a permanent tachyon",
               int(survivors(data, shifts).sum()))
         every, rep = complete(data["orb"])
         old, free = (every == rep).all(1), survivors(data, every)
         ginv, rts, _ = load()
         lab = weyl_classes(every, [x for f in rts for x in f], ginv)
         broken = sum((every @ f.T % 2).any(1).astype(int) for f in rts)
-        print("complete", len(every), "without permanent tachyon", int(free.sum()), "classes",
+        print("complete", len(every), "without candidate", int(free.sum()), "classes",
               len(set(lab)), len(set(lab[free])), "of them met by `admissible`",
               len(set(lab[old])), len(set(lab[old & free])))
         new = free & ~np.isin(lab, lab[old])

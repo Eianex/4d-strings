@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## La nueva rama D/F no levanta suficientes pares
+
+En las 48 lecturas integrales de niveles iguales, θ¹ da nueve dobletes y nueve antiquarks d. Sin VEV θ¹, el momento R₂ fraccionario veta sus masas a todo orden de árbol. El soporte de siete VEV tampoco permite Yukawas up o de leptones; los triples bariónicos pasan la criba. Hay que activar θ¹ y volver a resolver F.
+[Detalle](agents/dot/OPUS-E6-4-MASAS-R2.md).
+
 ## Monodromía 4 (44 vectores): nuevo soporte D/F que conserva el SM
 
 312 inclusiones admiten Y SM exacta. 48 mínimos tienen niveles (2,2,10/3) y todo el espectro sin masa cumple integridad eléctrica-trialidad. Un soporte de siete singletes SM cancela D canónico con rango cinco, rompe T8 débil y veta todo F de materia a árbol por momento H y carga. Quedan simetrías extra, masas y selección del vacío.

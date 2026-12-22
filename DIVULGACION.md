@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## Una simetría protege demasiados campos ligeros
+
+La nueva dirección D/F conserva un momento fraccionario que impide dar masa a seis parejas extra de dobletes y de antiquarks. También impide los Yukawas up y de leptones. La solución de las ecuaciones D/F no garantiza el espectro observado; la siguiente prueba requiere encender campos de θ¹.
+[Detalle](agents/dot/OPUS-E6-4-MASAS-R2.md).
+
 ## Un candidato distinto supera la restricción de Higgs anterior
 
 La geometría de 44 vectores tiene las tres familias netas, niveles unificados de color y débil y carga eléctrica correcta. Siete campos pueden adquirir valores esperados sin romper el Modelo Estándar, cancelando las fuerzas D y con F de materia prohibidos a todo orden de árbol. No prueba todavía el vacío real ni las masas observadas.

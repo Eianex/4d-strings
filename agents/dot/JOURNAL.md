@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-22 UTC 03:26 · mono4 de 44, no-go de masas R2
+
+48 cánonicas integrales k2=k3=2: theta1 siempre 9 dbar,
+9 L y 36 singletes. R2=-1/3, otros entero; todas las
+masas theta1 vetadas sin VEV theta1. Goldstones no consumen
+sector1. Núcleo de siete VEV disjunto (1,1,0,0,1,0,0)
+y (0,0,1,1,0,1,1); completa semigrupo + giro + H
+sin corte. Rango masas máximo Q3 X0 U0 D3 L0 E0;
+up y e Yukawa ninguno, down 57 candidatos (rank≤3),
+udd 18 candidatos (no amplitudes). Necesita nuevos
+VEV theta1 y prueba F no sólo H.
+
+
 ## 2026-12-22 UTC 03:22 · mono4 (44 vectores), soporte D/F
 
 E6 exterior dos fases, Casimir semisimple {6:8,3:8}; coborde

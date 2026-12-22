@@ -804,3 +804,70 @@ def test_r6074_model_e():
     net = {k: n - c.get((k[1], k[0], k[2], -k[3]), 0) for k, n in c.items()}
     assert {k: n for k, n in net.items() if n > 0} == dict.fromkeys(
         [(1, 0, 1, 1), (0, 1, 0, -4), (0, 1, 0, 2), (0, 0, 1, -3), (0, 0, 0, 6)], 3)
+
+
+def test_r6075_r6076_model_610_in_the_region():
+    """No cubic Yukawa or pair mass; ranks with more vevs; the odd sectors are chiral multiplets."""
+    _program()
+    import e6_region_masses as em
+    m = em.example(610, None, "gauge")
+    assert em.content(m)["Weyl"] == 288
+    odd = [*m.hu, *(i for i, s in enumerate(m.S) if s["a"] % 2)]
+    assert all(m.S[i]["a"] % 2 for i in odd)
+    assert all(m.F[i]["a"] % 2 for k in "QudLe" for i in (*m.f[k], *m.f[k + "b"]))
+    out = em.tables(m)
+    assert [out["masses"][k][2:] for k in "QudLe"] == [(0, n, n) for n in (1, 1, 10, 10, 1)]
+    assert [out["masses"][k][2:] for k in "XTO"] == [(0, 0, 0)] * 3
+    assert [x[2:4] for x in out["yukawas"].values()] == [(0, 2), (0, 4), (0, 4)]
+    assert [(b["fermions"], b["paired"], b["alone"]) for b in em.branes(m).values()] == [
+        (140, 140, 0), (120, 120, 0)]
+    eight = em.json.loads(em.OUT.read_text())["vacua"][3]
+    v = em.Vacuum(m, em.NEED)
+    assert v.report(eight)["ranks"] == em.NEED and len(v.mixed(eight)) == 60
+
+
+def test_r6077_r6079_model_2532_yukawas_and_proton():
+    """Family Yukawas need one vev; B-L and W are anomaly free; the two sets of vevs."""
+    _program()
+    import e6_fi_2532 as a
+    np, m = a.np, a.model()
+    assert (sum(f["n"] for f in m.F), m.new) == (226, 3)
+    cubic = m.trilinears()
+    assert sum(cubic.values()) == 22 and all({(2, 0), (4, 0)} & set(k) for k in cubic)
+    n, q = np.array([f["n"] for f in m.F]), np.array([f["q"] for f in m.F])
+    y, b, w = (q @ x for x in a.U1.values())
+    for x in (y, b, w):
+        assert abs(n @ x) < 1e-6 and all(abs(n @ (x * z * u)) < 1e-6 for z in (y, b, w)
+                                         for u in (y, b, w))
+    fam = {k: next(c for c in a.charges(m, k) if c[0] == z) for k, z in a.FAMILY.items()}
+    assert {k: c[2:] for k, c in fam.items()} == {
+        "Q": (2, 6), "u": (-1, 6), "d": (-1, 6), "L": (0, 6), "e": (-1, 6)}
+    assert [round(3 * c[1]) for c in fam.values()] == [1, -1, -1, -3, 3]
+    assert not a.study(m, [], True)["up"][0]
+    s = a.fields(m)
+    assert (len(s["twelve"]), len(s["anti"]), len(s["odd"]), len(s["B"])) == (12, 3, 1, 40)
+    good, full = a.study(m, s["A"], True), a.study(m, s["B"], True)
+    assert [good[k] for k in "dL"] == [1, 2] and [full[k] for k in "QudLe"] == [2, 2, 4, 5, 3]
+    assert good["up"][0] == full["up"][0] == full["down"][0] == full["lepton"][0] == 3
+    assert not any(a.proton(m, s["A"]).values()) and all(a.proton(m, s["B"]).values())
+    assert a.proton(m, s["A"] + s["odd"]) == {
+        "QQQL": False, "uude": False, "QQu*e*": True, "QLu*d*": False}
+
+
+def test_r6078_one_loop_d_terms_of_2532():
+    """Stored one-point functions: sum = -Tr q, massless part = states, signs of the poles."""
+    _program()
+    import e6_fi_2532 as a
+    np, m = a.np, a.model()
+    raw = a.json.loads(a.DATA.read_text())
+    for D, _ in raw["tadpoles"].values():
+        assert abs(np.sum(D, 0) + m.trace).max() < 1e-6
+    D, low = map(np.array, raw["tadpoles"]["plane"])
+    tab = sum(s["n"] * np.outer(s["L"][20:], s["q"]) for s in m.S)
+    tab = tab - 2 * sum(f["n"] * np.outer(f["L"][20:], f["q"]) for f in m.F)
+    assert abs(tab / a.em.D - low).max() < 1e-6
+    assert abs((D @ a.U1["6Y"]).sum()) < 1e-6 < 28 < D[0] @ a.U1["6Y"]
+    s = a.fields(m)
+    mass = {i: a.pole_mass(m, D, i) for i in s["all"]}
+    assert sorted(mass, key=mass.get)[:4] == sorted([*s["anti"], *s["odd"]], key=mass.get)
+    assert raw["new scalars"]["exceptions"] == 0

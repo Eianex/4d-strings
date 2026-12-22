@@ -1168,6 +1168,8 @@ con error relativo 2 · 10⁻⁸ al cambiar nodos y corte. La misma convención 
 
 ## 52. R6055: reglas de selección para las masas del modelo 610
 
+**Estas reglas son del punto racional antiguo.** En la región sin taquiones cambian: allí no hay Yukawa del top sin vevs ni masas con uno solo (sección 61).
+
 Son condiciones necesarias, no amplitudes: un término permitido puede tener coeficiente cero. Todo se refiere al punto racional, que es una silla del potencial (sección 55). El informe de origen decía que el modelo 42 tenía cuatro direcciones seguras; no las tiene, y está corregido.
 
 * **Top.** Q uᶜ H existe sin ningún valor esperado extra. En la órbita 5 supersimétrica hacían falta cinco.
@@ -1317,7 +1319,7 @@ Donde no hay taquiones, w_R² ≥ 1/3 para todo vector nulo. Ir a infinito en el
 | ¿tres familias, cargas y ausencia de taquiones? | sí, dos métodos |
 | ¿es el punto interior un mínimo? | no: V tiene pendiente |
 | ¿hay un mínimo de V dentro? | no encontrado; búsqueda local |
-| Yukawas, exóticos, protón | sin mirar. Quedan escalares con color sin masa |
+| Yukawas, exóticos, protón | sección 62 |
 
 *Scripts:* [`verify_2532.py`](../agents/opus-5.5-high/scripts/verify_2532.py) y [`e6_vacuum_2532.py`](../agents/opus-5.5-high/scripts/e6_vacuum_2532.py). Informe: [`model-2532.md`](../agents/opus-5.5-high/reports/model-2532.md).
 
@@ -1424,6 +1426,75 @@ En las otras 72 clases hay taquiones con las dos torsiones.
 
 **Alcance.** De las 1280 clases de la órbita 0, 160 tienen r = 0 y de ellas se han calculado 39. *Script:* [`e6_frozen_design.py`](../agents/opus-5.5-high/scripts/e6_frozen_design.py), datos en [`e6_frozen_design.json`](../agents/opus-5.5-high/data/e6_frozen_design.json).
 
+## 61. R6075 y R6076: las masas del 610 lejos del punto racional
+
+Son reglas de selección. Un término permitido puede tener amplitud cero; no se ha calculado ninguna.
+
+**Una paridad lo prohíbe casi todo.** En la región sin taquiones, toda la materia con carga y los 23 dobletes tipo Higgs están en sectores con potencia impar de θ. Esa paridad se conserva, y tres campos impares no se acoplan. **No hay Yukawa cúbico, ni del top, ni masa de pares con un solo vev.** El acoplo del top de la sección 52 usaba un Higgs que aquí ya no es ligero.
+
+| pares extra | Q | uᶜ | dᶜ | L | eᶜ | (3,2)₋₅ | triplete débil | octeto |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| hay | 1 | 1 | 10 | 10 | 1 | 1 | 1 | 1 |
+| con masa permitida, un vev | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| con dos vevs | 1 | 1 | 10 | 10 | 1 | 0 | 0 | 0 |
+
+Con un vev, los Yukawas permitidos sobre las tres familias ligeras tienen rango 2, 3, 3 (up, down, leptón) en el fondo de 14 vevs guardado.
+
+**Los dos lados (R6076).** Los estados impares se agrupan en 140 multipletes quirales de una supercarga y 120 de otra, sin que sobre ninguno. Las tres familias están en el primer grupo. Es otra comprobación del borde supersimétrico de la sección 54.
+
+**No hay un vacío limpio.** Un programa entero muestra que ningún conjunto de vevs neutros da masa al par Q, al uᶜ o al eᶜ sin que las reglas permitan algún término cuártico que mezcla los dos lados. Con 8 vevs se permiten todas las masas de Q, uᶜ, dᶜ, L y eᶜ, y quedan 60 de esos términos. Si sus amplitudes son cero, el camino sigue abierto.
+
+**Protón.** Los contactos de cuatro fermiones que violan el número bariónico están permitidos sin vevs.
+
+*Estado: numerical.* Script: [`e6_region_masses.py`](../agents/opus-5.5-high/scripts/e6_region_masses.py). Informe: [`yukawa-region.md`](../agents/opus-5.5-high/reports/yukawa-region.md).
+
+## 62. R6077, R6078 y R6079: Yukawas, U(1) anómalo y protón del 2532
+
+Todo se refiere al punto racional interior con 226 fermiones.
+
+**Yukawas (R6077).** Q uᶜ H de las tres familias está **prohibido sin vevs** y permitido con uno, con rango 3. Lo mismo vale para dᶜ y para los leptones cargados. Sin vevs existe un Q uᶜ H, pero su uᶜ es de los pares extra. Con un solo doblete de Higgs el rango es 2 con un vev y 3 a orden más alto.
+
+**La etiqueta que faltaba.** En ese punto se vuelven sin masa tres cargas de escalares que antes eran pesadas. Su momento derecho sale de la clase del vector de la red en A2\*/A2 y D4\*/D4. Consecuencia: hay 22 términos cúbicos permitidos entre escalares, todos con alguna de esas cargas. En un punto genérico no hay ninguno.
+
+**El término D a un lazo (R6078).** Se calcula la función a un punto en el toro de los campos auxiliares J_A ψ_i ψ̄_i, uno por plano interno:
+
+D₁ + D₂ + D₃ = −Tr q.
+
+En un modelo supersimétrico cada una vale lo mismo y basta con los estados sin masa. Aquí D₁ y D₂ dependen de toda la torre y del punto, y tienen parte en la hipercarga y en B − L, con signos opuestos. El acoplo B∧F sí queda fijado por Tr q.
+
+El polo de la masa a un lazo es m² = (g²M_s²/48π²) Σ_i r_i (q·D_i). Los valores más negativos son −18,0, −15,4 y −15,4, y corresponden justo a los tres escalares que pueden cancelar el término anómalo. **El resto de la masa no está calculado**, y los módulos del toro tienen valores entre −45 y +3 en las mismas unidades. El signo total queda abierto.
+
+**Dos cargas nuevas (R6079).**
+
+| | Q | uᶜ | dᶜ | L | eᶜ | νᶜ |
+|---|---:|---:|---:|---:|---:|---:|
+| B − L | 1/3 | −1/3 | −1/3 | −1 | 1 | 1 |
+| W | 2 | −1 | −1 | 0 | −1 | −1 |
+| T (anómala) | 6 | 6 | 6 | 6 | 6 | 6 |
+
+B − L y W son U(1) de gauge sin anomalías. Hay tres neutrinos derechos netos. W y T prohíben a todo orden los cuatro contactos que desintegran el protón: QQQL (6, 24), uᶜuᶜdᶜeᶜ (−4, 24), QQūᶜēᶜ (6, 0) y QLūᶜd̄ᶜ (4, 0), con sus cargas (W, T).
+
+**La elección.**
+
+| vevs | cancela T | pares d y L con masa | protón |
+|---|---|---|---|
+| 15 campos de θ³h | sí | 1 de 4 y 2 de 5 | protegido a todo orden |
+| los 40 posibles | sí | todos | los cuatro contactos permitidos |
+
+Las parejas dᶜ y L que faltan llevan T = 24 y W = ∓2. Solo los campos de θ⁵h, con W = −2, las compensan, y entonces W se reduce a una paridad que no protege. **Es el mismo U(1) el que protege al protón y el que impide esas masas.**
+
+**B − L no se rompe** con ningún campo que pueda estar en un fondo D-plano. Quedaría un fotón extra sin masa.
+
+| pregunta sobre el 2532 | estado |
+|---|---|
+| ¿Yukawas de las tres familias? | permitidos con un vev; amplitudes sin calcular |
+| ¿se puede cancelar el U(1) anómalo sin romper el Modelo Estándar? | sí, con el potencial D habitual (*heuristic*) |
+| ¿protón protegido? | sí con 15 vevs; no con todos |
+| ¿todas las masas y el protón a la vez? | no, con campos neutros sin masa en fondos D-planos |
+| ¿es un vacío alguno de los dos? | sin demostrar |
+
+*Estado: numerical* las reglas, las cargas y D_i; *heuristic* las masas y los vacíos. Script: [`e6_fi_2532.py`](../agents/opus-5.5-high/scripts/e6_fi_2532.py). Informe: [`fi-2532.md`](../agents/opus-5.5-high/reports/fi-2532.md).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -1436,4 +1507,4 @@ En las otras 72 clases hay taquiones con las dos torsiones.
 
 ## Siguiente paso
 
-(0) El modelo E de la sección 60: los 156 tríos de escalares torcidos que permiten las reglas. Después, el término D del U(1) anómalo y las 121 clases con r = 0 que faltan. (1) El modelo supersimétrico del borde de la sección 54: la red Γ′ = Γ₀ ∪ (Γ₀ + n), con Γ₀ = {p ∈ Γ: p·δ entero}, su red invariante, su giro y su índice. Después, las reglas de masas de la sección 52 con los escalares que quedan en la región sin taquiones, y el término cuártico de los escalares de θh y θ³h. (1b) El modelo 2532: reglas de selección de masas y Yukawas en el punto interior, empezando por las parejas (1,3), (6,1) y Q, y los escalares con color que pueden desintegrar el protón. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(0) El modelo E de la sección 60: los 156 tríos de escalares torcidos que permiten las reglas. Después, el término D del U(1) anómalo y las 121 clases con r = 0 que faltan. (1) El modelo supersimétrico del borde de la sección 54: la red Γ′ = Γ₀ ∪ (Γ₀ + n), con Γ₀ = {p ∈ Γ: p·δ entero}, su red invariante, su giro y su índice. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

@@ -1,6 +1,59 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, vigésima cuarta entrada): un modelo cuya forma interna no se puede doblar
+## Lo último (22 de diciembre, vigésima quinta entrada): un guardián para el protón
+
+**En una frase.** Hemos encontrado qué impide que el protón se destruya en uno de nuestros modelos, y la misma regla impide que algunas partículas sobrantes ganen masa.
+
+**Por qué importa el protón.** Estamos hechos de protones, y nunca se ha visto desaparecer uno. Los experimentos dicen que vive más de 10³⁴ años, cuando el universo tiene unos 10¹⁰. Muchas teorías que unen las fuerzas permiten reacciones como
+
+protón → positrón + pion.
+
+Un modelo serio necesita una razón para que eso no ocurra, o para que sea rarísimo.
+
+**La razón: una carga nueva.** La carga eléctrica se conserva: la suma antes y después de una reacción es la misma. Nuestro modelo, el 2532, tiene otra carga del mismo tipo, que llamamos W. Estos son sus valores en cada familia:
+
+| partícula | W |
+|---|---:|
+| doblete de quarks, Q | 2 |
+| antiquark up, uᶜ | −1 |
+| antiquark down, dᶜ | −1 |
+| doblete de leptones, L | 0 |
+| antielectrón, eᶜ | −1 |
+
+Una de las reacciones peligrosas junta dos Q con las antipartículas de uᶜ y eᶜ. Una antipartícula tiene la carga opuesta, así que aquí cuentan +1 y +1:
+
+2 + 2 + 1 + 1 = 6.
+
+Para que la reacción exista, la suma tiene que ser 0. Es 6, luego está prohibida. Hay cuatro reacciones directas de este tipo, y las cuatro quedan prohibidas por W y por otra carga que en cada partícula de la familia vale 6. *Comprobado con código, con las reglas de la cuerda. No es una predicción de cuánto vive el protón.*
+
+**Otra carga conocida.** El modelo contiene también B − L, el número de bariones menos el de leptones. Un quark tiene 1/3 y un electrón −1. Muchos físicos la habían propuesto antes por su cuenta. Para que sea coherente hacen falta neutrinos derechos, uno por familia, y en el modelo salen exactamente tres. Nadie los ha puesto a mano.
+
+**La pega.** El modelo tiene parejas de partículas que no vemos en los aceleradores. Tienen que ser muy pesadas. Una partícula gana masa cuando un campo se enciende en el vacío, como hace el Higgs. Pero ese campo también lleva W:
+
+- una de esas parejas tiene W total 0 + (−2) = −2;
+- hace falta un campo que aporte +2, para que la suma sea 0;
+- si ese campo está encendido en todo el espacio, W deja de conservarse, y el guardián desaparece.
+
+Quedan 3 parejas de quarks down y 3 de leptones en esa situación. O tienen masa ellas, o está protegido el protón. Con los campos que hemos mirado, no se pueden tener las dos cosas.
+
+**¿Y las masas normales?** El quark top es el más pesado, y sería bonito que recibiera su masa directamente del Higgs. En este modelo no: hace falta que se encienda además otro campo. Con esa ayuda, las tres familias pueden tener masa. Las reglas dicen qué está permitido, no cuánto pesa cada una.
+
+**Qué hace el vacío por sí solo.** Hemos calculado parte de la fuerza cuántica que decide qué campos se encienden. Empuja sobre todo a tres campos que respetan a W, y es una buena señal. También empuja, con menos fuerza, a uno que la rompe. Falta otra parte del cálculo, que puede ser igual de grande.
+
+| el modelo 2532 | estado |
+|---|---|
+| tres familias y cargas correctas | ✅ comprobado con código |
+| masas de las tres familias | permitidas con ayuda de un campo; sin calcular |
+| protón protegido | ✅ mientras W se conserve |
+| todas las partículas sobrantes pesadas | ❌ no a la vez que lo anterior |
+| B − L rota, como pide la experiencia | ❌ no sabemos cómo |
+| un vacío estable | no encontrado |
+
+**Y el 610.** Lejos del punto inestable pierde la masa directa del top, y no tiene un guardián como W. El 2532 pasa a ser el más interesante de los dos.
+
+**Qué viene.** Calcular la parte que falta de esa fuerza para solo cuatro campos. Es la que decide si el guardián sobrevive.
+
+## 22 de diciembre (vigésima cuarta entrada): un modelo cuya forma interna no se puede doblar
 
 **En una frase.** Hemos encontrado un modelo con tres familias en el que el espacio interno está bloqueado, y por el camino hemos descartado otros dos que parecían buenos.
 

@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Órbita 0: la Yukawa W5 es del Q ligero en dos soportes D/F
+
+Añadiendo adjunto débil Cartan a cada soporte R3, D canónica y F de materia a todo orden se conservan. Cuatro cúbicos físicamente no nulos T Tbar 8_A/B dan matriz líder bI+aE, rango3; el Q testigo W5 de la otra T queda ligero, u sin conjugado y Hu sin masa de materia a todo orden. Su único W5 con dos VEV físicos no se cancela al proyectar, y_u=c t²+O(t³), c≠0. Gauge residual SM×U(1)^7; exóticos no resueltos.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-W5-LIGHT.md).
+
 ## Órbita 0: dos Yukawas up W5 físicamente no nulos, uno por cada Q
 
 Complemento de High R6033/R6034 (94bcbb8). Los 36 W5 up por lectura kY=10/3 sobreviven PC locales. Para Q de U1 y Q de θ³, elegimos dos componentes con F familiar y adjunto 8A neutros. Tres repartos PC derechos dan parte alternante no nula; los cortes izquierdos fijan un único producto de corchetes, con fusión de suelo no nula y márgenes ≥1/3. Ambos W5 físicos; no D/F, Higgs ligero ni masa del top calculados. Además, dos soportes de cuatro VEV activan respectivamente ambos coeficientes; D canónica exacta, F de materia a todo orden por R3 (15 fuentes completables, todas R3=0). Mezcla de masas aún pendiente.

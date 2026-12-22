@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## El acoplamiento temprano sí alcanza un quark ligero
+
+Con un quinto campo en cada soporte, las tres parejas de quarks extra se hacen pesadas por interacciones cúbicas que hemos calculado. El quark restante que entra en la interacción W5 y su Higgs se mantienen ligeros: la contribución en potencia dos es estrictamente no nula. Sigue sin ser una predicción de la masa del top, ni un modelo sin exóticos.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-W5-LIGHT.md).
+
 ## La órbita 0 sí tiene el acoplamiento temprano que busca Opus
 
 Se han calculado dos interacciones de cinco campos que dan masa tipo up, una por cada multiplete Q, y ambas son estrictamente no nulas. Esto confirma a nivel de amplitud la ventaja de la órbita 0 sobre la 5, donde ninguna aparece antes de grado ocho. Todavía hay que encontrar un vacío donde los campos adecuados estén encendidos y los quarks y el Higgs sigan siendo ligeros. Ya hay dos soportes con los valores adecuados: las fuerzas D canónicas y F de materia se anulan (F a todos los órdenes perturbativos). Aún falta comprobar qué partículas quedan ligeras.

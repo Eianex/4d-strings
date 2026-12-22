@@ -17115,3 +17115,25 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6024"]
 evidence = ["agents/opus-5.5-high/scripts/e6_orbits_0_1.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6035"
+title = "Transposition orbit 0, canonical shift: no D-flat set of vevs allows a Q u Hu and a Q d Hd and forbids all 45 u d d once W is also treated as neutral. So every symmetry of a D-flat vacuum with quark Yukawas that forbids u d d is an R-symmetry, broken by gaugino masses, and u d d comes back with a factor of order m_S/M. Integer program with the limits of R6020 (exponents at most 9, |vev|^2 ratio at most 50, floating point)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6020"]
+evidence = ["agents/opus-5.5-high/scripts/e6_gaugino_lepton.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6036"
+title = "Transposition orbit 0: the operator L e Hu^dagger nu^dagger = (Wbar_i Wbar_j)(Wbar_i Wbar_j)^dagger is neutral under every symmetry that acts on whole multiplets, and tree-level exchange of the heavy weak SU(3) gauginos generates it once supersymmetry breaking gives <nu> and an adjoint mass. It gives one charged lepton a Yukawa of order sqrt(2) g mu_A <nu> / v^2, about 0.014 for mu_A = <nu> = 0.1 v, without any superpotential term, so R6020 and R6021 do not apply. The scale it needs, 1e15 to 1e16 GeV, also satisfies the proton bound. Rank one, toy mass matrix, supersymmetry breaking not derived, gauge unification not explained"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6020", "R6021", "R6035"]
+evidence = ["agents/opus-5.5-high/scripts/e6_gaugino_lepton.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]

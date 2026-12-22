@@ -457,3 +457,14 @@ def test_r6031_orbit_5_dimension_five_operators():
     assert [len(y.terms("QQQL", n)[1]) for n in (4, 5, 6, 7)] == [0, 0, 0, 31]
     assert [len(y.terms("ueD", n)[1]) for n in (3, 4, 5, 6)] == [0, 0, 0, 4]
     assert [len(y.terms("QQD", n)[1]) for n in (3, 4, 5, 6, 7)] == [0, 0, 0, 0, 71]
+
+
+def test_r6036_gaugino_lepton_mass():
+    """Toy lepton mass: needs both the nu vev and the adjoint mass; all the weak antitriplets with
+    leptons share one class on the vacuum of R6017."""
+    _program()
+    import e6_gaugino_lepton as g
+    assert abs(g.doublets(.1, 1, .1, .1) - .0144) < 1e-3
+    assert g.doublets(.1, 1, .1, 0) < 1e-12 and g.doublets(0, 1, .1, .1) < 1e-12
+    classes, _ = g.mixing()
+    assert {k: len(v) for k, v in classes.items()} == {"W_d": 1, "W_u": 1}

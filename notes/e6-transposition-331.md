@@ -775,6 +775,37 @@ Los determinantes 1296 y 144 no lo impiden, porque las redes fijas de Γ tienen 
 
 **De las siete órbitas quedan, por tanto, dos teorías distintas con tres familias: la 0 y la 5.** *Estado: numerical* (aritmética exacta). Script: [`e6_orbits_0_1.py`](../agents/opus-5.5-high/scripts/e6_orbits_0_1.py).
 
+## 35. R6035: en la órbita 0, lo que protege al protón es siempre una simetría R
+
+El H_u conjugado que se proponía en el paso anterior no basta por sí solo: L eᶜ H_u† no conserva la carga T8 del SU(3) débil, que ningún vacío D-plano rompe (los seis singletes ν de los W̄ tienen T8 del mismo signo y no hay nada que los compense). Hace falta además un ν, y eso pide romper la supersimetría (sección 36). Entonces importa qué simetrías sobreviven.
+
+La masa de los gauginos lleva la carga de W. Una simetría que la sobreviva tiene que tratar W como neutro. Se ha repetido el programa entero de la sección 20 con esa condición: un conjunto D-plano que permita algún Q uᶜ H_u y algún Q dᶜ H_d y prohíba los 45 uᶜdᶜdᶜ, también módulo W. **No existe** (23 rondas, 210 cortes). Con la carga R exacta sí existe, como control: es la familia de la sección 18.
+
+> En la órbita 0, si un vacío D-plano da masa a los quarks y prohíbe todos los uᶜdᶜdᶜ, la simetría que lo hace es de tipo R. Al dar masa a los gauginos se rompe, y uᶜdᶜdᶜ reaparece con un factor del orden de m_S/M.
+
+*Estado: numerical* (programa entero en coma flotante, exponentes ≤ 9, cociente de |vev|² ≤ 50; desplazamiento canónico). Script: [`e6_gaugino_lepton.py`](../agents/opus-5.5-high/scripts/e6_gaugino_lepton.py).
+
+## 36. R6036: el tau puede tomar su masa de los gauginos
+
+**Mecanismo.** L y ν van juntos en un antitriplete W̄_i del SU(3) débil; H_u y eᶜ van juntos en otro, W̄_j. El producto L eᶜ H_u† ν† es (W̄_i W̄_j)(W̄_i W̄_j)†: es neutro bajo *cualquier* simetría que actúe sobre los multipletes, sin mirar el vacío. Lo genera el intercambio de los gauginos pesados del SU(3) débil a nivel árbol. No usa el superpotencial, así que escapa de R6020 y R6021.
+
+Visto en la matriz de masas: ⟨ν⟩ = n mezcla L con el gaugino doblete. Con v el valor del adjunto débil, m la masa del gaugino y μ_A la del adjunto, el doblete ligero lleva una parte de gaugino
+
+    c ≈ μ_A n / v²   (n, m, μ_A ≪ v),     y_τ ≈ √2 g c.
+
+* Si μ_A = 0 no hay masa: hacen falta las dos cosas, ⟨ν⟩ y la masa del adjunto. Las dos nacen al romper la supersimetría, porque la simetría R prohíbe μ_A y T8 prohíbe ⟨ν⟩.
+* Con μ_A = n = 0,1 v sale y_τ ≈ 0,014, del tamaño del tau real (≈ 0,01).
+* La matriz es de rango uno: solo gana masa un leptón, L en la dirección de ⟨ν⟩ y eᶜ en la de H_u. Los otros dos quedan para efectos menores. Que el tau vaya primero coincide con lo observado; el muón y el electrón no están explicados.
+
+**El protón.** Con uᶜdᶜdᶜ ~ κ m_S/M y Q L dᶜ ~ λ′, el intercambio de squarks da una amplitud λ′κ/(m_S M). Con el límite ~10⁻³² GeV⁻² y M ~ 10¹⁸ GeV hace falta m_S ≳ λ′κ · 10¹⁴ GeV. El tau pide μ_A, n ~ 0,1 v, es decir m_S ~ 10¹⁵–10¹⁶ GeV. **Las dos condiciones van en el mismo sentido**, al contrario que en la sección 22. Los octetos y tripletes sobrantes también quedarían a esa escala.
+
+**Los otros dos leptones.** En el vacío de la sección 17 los seis W̄ con leptones están en la misma clase de la simetría que queda, y los tres W̄ con H_u y eᶜ también. Por tanto Lᵢ eᶜⱼ H_u,k† ν_l† está permitido para *todos* los índices. Pasar de un multiplete a otro cuesta entre 3 y 6 valores. El intercambio de gauginos da coeficientes universales, y de ahí el rango uno.
+Un coeficiente c_ij que dependa del multiplete, por ejemplo por intercambio de estados de cuerda, da rango hasta tres si ⟨ν⟩ y H_u se reparten entre varios multipletes. Su tamaño relativo sería ~(v/M)². Para μ/τ = 1/17 bastaría v/M ~ 0,25. Esto último es una **idea por comprobar**: no se ha calculado ningún c_ij.
+
+**Lo que cuesta.** Sin supersimetría ligera, las tres fuerzas no se juntan. Con el Modelo Estándar solo, las inversas de las constantes son 39, 45 y 42 a 10¹⁵ GeV y 38, 46 y 45 a 10¹⁶ GeV, y el modelo las pide iguales en la escala de la cuerda. El contenido completo por encima de m_S (b = 12, 8, 6) separa aún más las dos primeras. Harían falta correcciones de umbral de 5 a 8 unidades en 1/α. La masa del Higgs tampoco tiene explicación aquí.
+
+*Estado: heuristic.* La neutralidad del operador es exacta. El tamaño es un modelo de juguete con dos dobletes de cada carga. No se ha calculado cómo se rompe la supersimetría ni si ⟨ν⟩ ≠ 0 es estable. En la literatura es conocido que un valor del sneutrino mezcla leptones y gauginos en el MSSM, y que las masas de tipo down pueden venir de H_u conjugado, allí por lazos (Dobrescu y Fox, arXiv:1001.3147). Aquí el gaugino es el pesado del SU(3) débil.
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -787,4 +818,4 @@ Los determinantes 1296 y 144 no lo impiden, porque las redes fijas de Γ tienen 
 
 ## Siguiente paso
 
-(1) En la órbita 0, la obstrucción de R6021 supone que el leptón toma su masa de un H_d holomorfo. Si la supersimetría se rompe a escala alta, también puede tomarla de H_u conjugado (L eᶜ H_u†), como en el Modelo Estándar. Hay que ver si una simetría lo permite y prohíbe uᶜdᶜdᶜ y Q L dᶜ. (2) En la órbita 5, una dirección con U(1)_x y una simetría R que proteja la planitud F.
+(1) Si los umbrales de la cuerda de este modelo pueden dar 5 a 8 unidades de 1/α, y con qué signo: dependen de los sectores que conservan más supersimetría. (2) Los coeficientes c_ij de la sección 36, que darían el muón y el electrón. (3) Si hay en la literatura o en el modelo una razón para ⟨ν⟩ ≠ 0. (4) En la órbita 5, una dirección con U(1)_x y una simetría R.

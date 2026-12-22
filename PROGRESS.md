@@ -6,10 +6,15 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
-## E₆ de repetición: un SU(2) directo no admite tres familias de quarks
+## E₆ de repetición: reconstrucción de rango 14 y criba de diagonales
 
-Cada SU(2)₂ del par intercambiado puede recibir como máximo dos dobletes de color en todo el espectro. Los dos SU(3) del E₆ fijo tienen además un contenido (3,6) quiral que obstruye ambas lecturas directas de color y débil. Quedan diagonales; no es una exclusión de toda la órbita en módulos.
-[Detalle](agents/dot/OPUS-E6-REPETICION-COTA-DOBLETES.md).
+La sustitución toral candidata reproduce los 48 diccionarios proyectados y las anomalías. En el espectro refinado, 60 inclusiones de tipo SU(3) del par pasan el índice no abeliano SM; ninguna de tipo SU(2)³. Hay una lectura con k₃=k₂=2. Falta certificar equivalencia VOA e hipercarga.
+[Detalle](agents/dot/OPUS-E6-REPETICION-CARTAN-COMPLETA.md).
+
+## E₆ de repetición: corrección de la cota de dobletes
+
+La cota global de dos dobletes se retira: θ¹ tiene pasos de raíz después de convertir correctamente entre dos bases de la red fija. Se mantiene la obstrucción del (3,6) quiral en el E₆ fijo y el recuento separado de θ²/θ⁴. La Cartan completa requiere otro cálculo.
+[Detalle corregido](agents/dot/OPUS-E6-REPETICION-COTA-DOBLETES.md).
 
 ## E₆ de repetición: el desplazamiento cambia la fuerza sin cambiar el conteo
 

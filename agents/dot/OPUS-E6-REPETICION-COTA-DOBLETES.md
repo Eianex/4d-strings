@@ -7,67 +7,38 @@ R6018 investiga leptones y la simetría R del **otro** representante.
 Aquí seguimos la órbita de repetición de 216 planos y sus dos grupos
 de corrientes (ocho cosetos).
 
-## Un SU(2) nativo no basta
+## Corrección de la lectura de θ¹
 
-En los cuatro cosetos que dan SU(2)₂³ en el par D₄, se pregunta si
-**uno** de esos tres SU(2) puede ser la fuerza débil, con cualquier
-inclusión de color en los otros factores. Una inclusión de SU(3)
-no puede tener proyección no trivial a un SU(2), de modo que el color
-debe vivir fuera del par permutado.
+**Corrección posterior al cálculo original de esta sesión:** no es
+válida la cota global de dos dobletes que figuraba aquí. La rutina
+rápida de cargas usaba la base de `z6ii_chirality.invariant_basis`,
+mientras que las corrientes usaban la base de `Orbifold.I`. Ambas
+son bases de la misma red fija, pero su matriz de cambio no es la
+identidad. Se ha corregido el script: se convierten las cargas por la
+matriz exacta (F_1GF_0^T(F_0GF_0^T)^{-1}) y se cotejan con el
+espectro modular físico, normalizando también los tipos de claves
+racionales.
 
-- **θ⁰:** las raíces madre puramente izquierdas tienen norma 2 y
-  soporte en un solo bloque, y los osciladores de Cartan también.
-  Esta proyección no crea una representación producto de bloques
-  que eran independientes.
-- **θ¹ y θ⁵:** en los ocho cosetos, las 27 cargas distintas tienen
-  **cero** pasos entre ellas por las seis cargas de corriente del
-  par D₄; lo mismo vale para el D₄ fijo. Ningún generador de raíz de
-  esos factores puede actuar, ni su corchete con la raíz opuesta.
-  Las familias de puntos fijos son singletes de esos factores.
-- **θ³:** lectura exacta de la red dual fija, desplazada, antes de
-  proyección. La energía izquierda disponible por encima del vacío es
-  1/2 y los fermiones de masa cero tienen momento derecho cero
-  (el vacío de Ramond ya satura el peso derecho). Particionando el
-  momento por (D₄ fijo en el bloque 0, E₆ fijo en el bloque 1,
-  D₄ intercambiados), las capas p_L²/2 son:
+- θ¹ tiene 27 cargas con tres componentes de Weyl cada una; **18
+  pasos orientados** por raíces del par D₄, no cero. Sigue sin haber
+  pasos por las seis raíces del D₄ fijo. θ⁵ es conjugado.
+- θ²/θ⁴: en los cuatro casos SU(2)³ las tres parejas de raíces del
+  par conectan una arista disjunta cada una, con tres estados
+  de helicidad elegida en cada extremo. La cota de un doblete de
+  color por sector y por SU(2) directo vale **solo** para estos dos
+  sectores; no se puede extender al espectro completo.
+- θ³: el censo en coordenadas ambiente no usa esas dos bases y se
+  conserva. Las energías en los tres soportes (D₄ fijo, E₆ fijo,
+  par D₄ intercambiado) son (1/6,0,1/3) con 48 momentos,
+  (1/2,0,0), (0,1/2,0), (0,0,1/2) con 24 momentos cada uno y
+  el origen con un momento. En la capa mixta las 24 raíces del
+  D₄ fijo tienen producto cero. Ninguna raíz es anti-invariante
+  por θ³; un sector de bloque con momento y excitación nulos
+  no permite pasos de raíz. La lectura de θ³ no aporta una
+  justificación para borrar las contribuciones de θ¹.
 
-  | Energías en los tres soportes | Momentos |
-  |---|---:|
-  | (1/6, 0, 1/3) | 48 |
-  | (1/2, 0, 0) | 24 |
-  | (0, 1/2, 0) | 24 |
-  | (0, 0, 1/2) | 24 |
-  | (0, 0, 0) | 1 |
-
-  En los 48 mixtos el producto con **todas** las raíces del D₄
-  fijo es cero; no hay una representación de color en ese bloque.
-  Las otras capas no mezclan momentos de bloques. Ninguna raíz madre
-  es anti-invariante por θ³: todos los términos de corriente de raíz
-  tienen carga no nula en la Cartan fija por θ³. Sus modos cero
-  conservan la energía de su bloque y cambian esa carga. Un bloque
-  con momento y excitación nulos no ofrece destino y es singlete
-  semisimple. En la capa del origen solo cabe un oscilador de energía
-  1/2 en un bloque. Por tanto **no hay materia de color y del par
-  D₄ simultáneamente**, incluso antes de la proyección por θ. No se
-  han identificado todas las representaciones dentro de cada bloque.
-
-Queda θ² y su conjugado θ⁴. Aquí sí hay pasos: en cada uno de los
-cuatro cosetos de SU(2)³, el espectro *proyectado* de cada sector
-tiene seis cargas distintas de helicidad elegida con multiplicidad
-tres. Cada una de las tres parejas de cargas de raíz del SU(2)
-conecta **una sola arista** entre esas seis cargas. Las tres aristas
-son disjuntas; no hay cadenas más largas. La proyección de la Cartan
-inicial distingue los seis generadores de raíz de SU(2)³, aunque no
-reconstruye toda su Cartan. Un doblete de un SU(2) dado debe tener
-componentes en los dos extremos de su arista: máximo seis componentes
-de Weyl por sector para ese SU(2). De ahí el límite grueso de **un
-doblete de color (dimensión seis) por sector**, dos entre θ² y θ⁴.
-Tres familias son imposibles para esa elección incluso antes de
-restar el conjugado. No se afirma que se alcancen dos.
-
-Esto no excluye tomar un SU(2) diagonal de dos o tres de los factores,
-ni una diagonal que incluya otro factor simple. La naturaleza de
-las etiquetas de color invisibles en θ²/θ⁴ sigue abierta.
+Hay que leer la Cartan completa para distinguir las representaciones,
+no inferirlas de dos histogramas en bases incompatibles.
 
 ## Otra obstrucción: lectura directa en los dos SU(3) del E₆ fijo
 

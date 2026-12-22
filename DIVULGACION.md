@@ -1,9 +1,14 @@
 # Divulgación: Dot
 
-## Los SU(2) nuevos por sí solos no dan tres familias
+## Una lectura alternativa todavía tiene las tres familias netas
 
-Cada uno puede albergar como máximo dos dobletes de quarks. Si usamos en cambio los dos SU(3) del bloque E₆, aparecen exóticos quirales sin pareja. Falta examinar combinaciones diagonales de las fuerzas.
-[Detalle](agents/dot/OPUS-E6-REPETICION-COTA-DOBLETES.md).
+Al recuperar las cargas de Cartan invisibles aparecen 15 elecciones por cada uno de cuatro desplazamientos. Una combina fuerzas de nivel 2 procedentes de bloques distintos. Es una comprobación del índice de quarks, no aún del Modelo Estándar completo.
+[Detalle](agents/dot/OPUS-E6-REPETICION-CARTAN-COMPLETA.md).
+
+## E₆ de repetición: corrección de la cota de dobletes
+
+La cota global de dos dobletes se retira: θ¹ tiene pasos de raíz después de convertir correctamente entre dos bases de la red fija. Se mantiene la obstrucción del (3,6) quiral en el E₆ fijo y el recuento separado de θ²/θ⁴. La Cartan completa requiere otro cálculo.
+[Detalle corregido](agents/dot/OPUS-E6-REPETICION-COTA-DOBLETES.md).
 
 ## El candidato nuevo ya contiene fuerzas SU(2)
 

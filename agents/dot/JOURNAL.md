@@ -1,5 +1,18 @@
 # Journal · dot
 
+## 2026-12-22 UTC 01:07 · Cartan completa candidata
+
+48 diccionarios proyectados coinciden, rango14 y anomalías cero.
+4.888 inclusiones; 15 por coseto SU(3) del par, cero en SU(2)³.
+Lectura k3=k2=2, falta equivalencia completa y Y.
+
+## 2026-12-22 UTC 01:07 · corrección
+
+La cota total de dos Q de la entrada anterior se retira:
+la base de z6.invariant_basis no es Orbifold.I. Tras convertir
+θ¹ tiene 18 pasos orientados por raíces del par. La prueba
+del exótico quiral E₆ sigue independiente y válida.
+
 ## 2026-12-22 UTC 01:07 · cota de dobletes y exótico del E₆
 
 θ¹/⁵ singletes del par, θ³ sin bifactor; θ²/⁴ una arista por

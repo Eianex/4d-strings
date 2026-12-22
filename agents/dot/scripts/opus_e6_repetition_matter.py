@@ -84,10 +84,22 @@ def check_matter(job):
         assert all(len(weights[q]) == 1 for q in rs)
     # First sector has the exact oscillator-free charge shell;
     # theta^5 is its CPT conjugate for this argument.
-    c = set(z6.g_sector_charges(m, shift))
-    assert len(c) == 27
-    assert any(q % 1 for q in sp.Matrix([shift]) * sp.Matrix(orb.I.G.tolist()) / 6)
-    assert all(not any(edge_counts(c, rs)) for rs in visible)
+    # z6.invariant_basis and Orbifold.I.basis are different bases of
+    # the same ambient fixed lattice. Transform before comparing charges.
+    f0, g0 = z6.invariant_basis(m, 1)
+    f1 = orb.I.basis * m.coords
+    change = f1 * m.form * f0.T * g0.inv()
+    assert change * f0 == f1
+    assert change != sp.eye(6)
+    c = {tuple(change * sp.Matrix(q)) for q in z6.g_sector_charges(m, shift)}
+    left1 = left_weights(orb, 1)
+    assert len(c) == 27 and Counter(left1.values()) == {3: 27}
+    assert set(left1) in (c, {tuple(-x for x in q) for q in c})
+    assert any(q % 1 for q in sp.Matrix([shift]) * g0 / 6)
+    assert not any(edge_counts(left1, visible[0]))
+    counts = [len(e) for e in edge_counts(left1, visible[1])]
+    assert sum(counts) == 18
+    print(shift, 1, counts, flush=True)
 
     rr = sp.Matrix.vstack(*(r[x] for x in groups[0]))
     shells = Counter()

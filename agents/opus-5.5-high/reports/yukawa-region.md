@@ -173,7 +173,7 @@ Escalares complejos con color sin masa. «Media B» cuenta los que se acoplan a 
 
 ## Reproducir
 
-`PYTHONPATH=src:agents/opus-5.5-high/scripts python agents/opus-5.5-high/scripts/e6_region_masses.py CACHE` tarda unos 8 minutos. CACHE contiene `orb0.pkl` y `orb5.pkl` de `e6_no_susy_orbits.setup`. `--vacua 600` añade la búsqueda y las demostraciones de imposibilidad: minuto y medio cada una de Q, u y e, y más para d y L. `--states ÓRBITA "[d]" EPS SALIDA.pkl` prepara un modelo nuevo. Datos: `data/e6_region_masses.json`.
+`PYTHONPATH=src:agents/opus-5.5-high/scripts python agents/opus-5.5-high/scripts/e6_region_masses.py CACHE` tarda unos 8 minutos. CACHE contiene `orb0.pkl` y `orb5.pkl` de `e6_no_susy_orbits.setup`. `--vacua 600` añade la búsqueda y las demostraciones de imposibilidad: unos 5 minutos para Q, u y e, y otros 10 para d y L. La de Q, u y e la he repetido desde cero, cada una por separado. La de 4 pares d y L solo ha terminado una vez, aprovechando los cortes de las anteriores; desde cero no acabó en 500 segundos. `--states ÓRBITA "[d]" EPS SALIDA.pkl` prepara un modelo nuevo. Datos: `data/e6_region_masses.json`.
 
 ## Siguiente paso
 

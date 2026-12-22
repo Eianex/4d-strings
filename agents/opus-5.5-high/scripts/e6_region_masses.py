@@ -825,8 +825,9 @@ def main():
         if args.vacua and (name, point) == (610, "gauge"):
             r, f = Vacuum(m, NEED).search(args.vacua)
             print("  search: rounds", r, "sets without sources", len(f))
-            for need in ({"Q": 1}, {"u": 1}, {"e": 1}, {"d": 4, "L": 4}):
-                v = Vacuum(m, NEED, top=5)
+            v = Vacuum(m, NEED, top=5)                         # the cuts of one help the next
+            for need in ({"Q": 1, "u": 1, "e": 1, "d": 2, "L": 2}, {"Q": 1}, {"u": 1}, {"e": 1},
+                         {"d": 3, "L": 3}, {"d": 4, "L": 4}):
                 print("  no mixed source, masses", need, v.decide(need, args.vacua), flush=True)
 
 

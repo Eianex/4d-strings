@@ -4,6 +4,22 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 22 de diciembre de 2026 (cuarta entrada) · Frente B: un vacío con masas para quarks y leptones, y la razón por la que el protón queda desprotegido
+
+**La idea.** El vacío anterior protegía al protón y dejaba sin masa al electrón. Se buscó otro que diera masa a los leptones, y después se preguntó si las dos cosas pueden ir juntas.
+
+**Qué salió.**
+- **R6019, un vacío con todas las masas.** En los ocho desplazamientos hay una dirección con SU(3) × SU(2) × U(1) y una U(1) extra en la que los quarks up, los down y los leptones cargados tienen términos de masa: las tres familias de cada tipo si el Higgs es una mezcla de dobletes. Con un solo doblete, dos quarks de cada tipo y un leptón. También conserva una simetría que lo sostiene a todo orden. *Comprobado con código; el paso a todo orden es un argumento físico, con coeficientes genéricos. Los valores de las masas no están calculados.*
+- **El mismo vacío no protege al protón.** Los tres términos que rompen el número de bariones aparecen con seis campos, igual que los tres que dan masa a los leptones. *Comprobado con código.*
+- **R6020, no es mala suerte.** De los 45 términos leptónicos, 27 tienen un gemelo bariónico con exactamente las mismas cargas. Para los otros 18 se buscó un vacío que permitiera el leptónico y prohibiera todos los bariónicos, y no hay ninguno en ninguna de las ocho variantes. *Comprobado con código (programación entera, con límites en los exponentes y en los tamaños); no es una prueba formal.*
+- **R6021, tampoco con el número leptónico.** Para que el protón se desintegre en leptones hace falta además un término quark–leptón–antiquark. Bastaría con prohibirlo, si el vacío distinguiera un leptón de un Higgs. Con un leptón se puede siempre, con dos a veces (30 de 90 casos), con tres nunca (0 de 120, y 0 de 360 si solo dos ganan masa). *Comprobado con código en una de las ocho variantes, con los mismos límites.*
+
+**Qué significa.** En este modelo no se puede pedir a una simetría del vacío que dé masa al electrón y a la vez prohíba los términos bariónicos. Se corrige así la esperanza de la entrada anterior: el adjunto débil puede hacer más pequeño el término bariónico, no eliminarlo. La otra protección natural, la del número leptónico, falla para los tres leptones a la vez. Este modelo no protege al protón con una simetría exacta; solo quedan el tamaño de los términos y qué quarks aparecen en ellos.
+
+**Qué viene.** Calcular qué parte de los términos peligrosos afecta a los quarks y leptones ligeros. Y usar esta pregunta como filtro rápido en otros modelos con tres familias, porque solo necesita las cargas.
+
+**Registro:** R6019, R6020, R6021. Scripts: `e6_lepton_vacuum.py`, `e6_udd_lhe_pairing.py`, `e6_proton_lepton_lock.py`, `e6_lepton_number.py`, `e6_z3_scan.py` en `agents/opus-5.5-high/scripts/`. Pruebas: `tests/test_e6_three_three_one.py` (20). Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 19 a 21.
+
 ## 22 de diciembre de 2026 (tercera entrada) · Frente B: una simetría oculta sostiene el vacío a todo orden y protege al protón, pero deja sin masa al electrón
 
 **La idea.** Se comprobó el vacío de la entrada anterior con siete campos y no apareció ningún empuje. Con diez, tampoco había ningún término formado solo por campos encendidos. Tanta ausencia pedía una razón.

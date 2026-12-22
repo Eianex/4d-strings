@@ -319,3 +319,39 @@ def test_r6018_unbroken_r_symmetry():
     # R is a symmetry of W: every allowed term up to degree 5 has R = 1 mod 3
     assert all(sum(r[fs[i].name] for i in t.slots) % 3 == 1
                for d in (3, 5) for t in prog.model.terms[d])
+
+
+def test_r6019_lepton_direction():
+    """Canonical shift: L H e and u d d have the class of W on the direction, masses and mu do not;
+    the six neutral fields in the class of W are massive, so it is flat to all orders."""
+    _, prog = _program()
+    import e6_lepton_vacuum as lv
+    import numpy as np
+    on = [(n, None) for n in ("S3_1", "S3_2", "S3_7", "U2_1", "U2_6", "A0_1")] + [
+        (f"X2_{i}", g) for i, g in enumerate((2, 1, 0, 0, 1, 2, 2, 0, 1))]
+    sq, nu1 = prog.exact(on)
+    q = lv.Discrete(prog, on)
+    assert nu1 == 1 and any(q.w)
+    neutral = list(q.neutral())
+    assert all(c == q.reduce([0] * 16) for n, g, c in neutral if (n, g) in on)
+    ones = {n for n, _, c in neutral if c == q.w}
+    assert ones == {"S3_0", "S3_5", "S3_6", "U1_0", "U1_1", "U1_2"}
+    vev = prog.vevs(on, sq, np.random.default_rng(2))
+    g, size, rank, _ = lv.masses(prog, vev, ones)
+    assert g < 1e-9 and size == rank == 6
+    k, fs = prog.model.kinds(), prog.model.fs
+
+    def ok(*names):
+        return q.add(*[q.reduce(q.vec(fs[prog.model.name[n]])) for n in names]) == q.w
+
+    assert ok("X0_1", "X0_5", "X0_6") and ok("X1_2", "X1_3", "X1_6")
+    assert not any(ok(a, b) for a in k["W_u"] for b in k["W_d"])
+    assert not ok("A3_0", "A3_0")
+
+
+def test_r6020_udd_and_lepton_twins():
+    """27 of the 45 u d d and L H e triples agree in every abelian selection rule."""
+    _program()
+    import e6_udd_lhe_pairing as pr
+    f, udd, lhe, tot = pr.pairing(next(iter(m.load())))
+    assert f is not None and (udd, lhe, tot) == (27, 27, 45)

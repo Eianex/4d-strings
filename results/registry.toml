@@ -16939,3 +16939,36 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6016", "R6017"]
 evidence = ["agents/opus-5.5-high/scripts/e6_all_orders.py", "agents/opus-5.5-high/scripts/e6_degree7.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6019"
+title = "E6 transposition witness: a direction with Yukawas for all charged fermions, flat to all orders, without proton protection, in all 8 shifts. On: nine family antitriplets, three charged theta^3 singlets, the plane-3 weak adjoint and one plane-2 pair; exact D-flatness with |vev|^2 in {1, 2}; group SM x U(1)'. The unbroken discrete group (Smith form) contains an R-symmetry, so W = 0 along the fields on to all orders; the six neutral fields in the class of W get F-terms at degree 7 and are all massive by degree 6 (rank 6 of 6, random coefficients), so for generic coefficients and small vevs an exact supersymmetric vacuum lies nearby (implicit-function argument, not a formal proof). Effective ranks with one doublet / generic doublets: up 2/3, down 2/3, charged leptons 1/3. mu terms, octet, weak-triplet and charge-one masses are forbidden to all orders. Drawback: three u d d terms at degree 6, the same degree as the three L H e. No amplitudes"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6016", "R6018"]
+evidence = ["agents/opus-5.5-high/scripts/e6_lepton_vacuum.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6020"
+title = "E6 transposition witness: no symmetry separates charged-lepton masses from u d d. (a) In all 8 shifts, 27 of the 45 u d d and 27 of the 45 L H e triples match one to one under an index map in all u(1)^12 charges, twist, H-momentum, A2 class and D4 class. (b) For each of the 18 L H e triples without twin, a mixed-integer program with cuts finds no D-flat set of vevs whose unbroken symmetry (u(1)^12, family weights, Z3 R-charge, twist) allows it and forbids all u d d in any of the 8 shifts (exponents <= 9, |vev|^2 ratio <= 50, floating-point MILP, not a formal proof). So on a D-flat vacuum a symmetry that allows a charged-lepton mass allows some u d d; only the nonabelian contraction of a weak adjoint, flavour, or lepton number can suppress proton decay. Statement about symmetries, not about degrees or coefficients"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6016", "R6018"]
+evidence = ["agents/opus-5.5-high/scripts/e6_udd_lhe_pairing.py", "agents/opus-5.5-high/scripts/e6_proton_lepton_lock.py", "agents/opus-5.5-high/scripts/e6_z3_scan.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6021"
+title = "E6 transposition witness, canonical shift: a symmetry of a D-flat vacuum can tell one or two lepton doublets from the Higgs, not three. Demand L_i H e_i (three different e), Q d H and Q u H_u allowed, with H any non-lepton doublet chosen independently in each term, and forbid every Q L_i d and L_i L_j e. The cut-generation program of R6020 finds a D-flat set in 18 of 18 assignments with one lepton, 30 of 90 with two, 0 of 120 with three, and 0 of 360 with three protected and two massive. Same limits as R6020 (exponents <= 9, |vev|^2 ratio <= 50, floating-point MILP). Leptons and Higgs taken in the weak antitriplets, Q in T3, tree level; nothing is said about the size of the couplings"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6016", "R6020"]
+evidence = ["agents/opus-5.5-high/scripts/e6_lepton_number.py", "notes/e6-transposition-331.md"]

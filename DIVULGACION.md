@@ -1,6 +1,45 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, tercera entrada): la simetría que protege al protón se olvida del electrón
+## Lo último (22 de diciembre, cuarta entrada): el electrón ya pesa, pero tiene un gemelo peligroso
+
+En la entrada anterior el protón estaba a salvo y el electrón no pesaba nada. Ahora tenemos un vacío donde pesan los quarks y también los leptones cargados: electrón, muón y tau. Hay un precio, y hemos entendido por qué.
+
+**Qué es dar masa.** Una partícula tiene masa cuando existe una interacción que junta sus dos mitades (izquierda y derecha) con el campo de Higgs. Para el electrón:
+
+leptón + antielectrón + Higgs
+
+En nuestro modelo esa interacción no existe sola. Necesita la ayuda de otros campos encendidos en el vacío. En el vacío nuevo hacen falta tres ayudantes: 3 + 3 = 6 campos en total. *Comprobado con código en las ocho variantes. No sabemos aún cuánto pesaría cada partícula.*
+
+**El término peligroso.** El protón está hecho de quarks. Para que se deshaga hace falta una interacción que cambie el número de quarks menos antiquarks, como esta:
+
+antiquark up + antiquark down + antiquark down
+
+También aparece en el vacío nuevo, y también con tres ayudantes: 3 + 3 = 6.
+
+**¿Casualidad?** Lo hemos comprobado. Hay 45 formas de escribir el término del leptón y 45 de escribir el del protón. Comparamos sus etiquetas: cargas, momentos internos y posición en el espacio oculto. Resulta que 27 de los primeros tienen un gemelo entre los segundos, con todas las etiquetas iguales. Si una regla deja pasar a uno, deja pasar al otro. Es como un portero que solo mira el carné: dos personas con el mismo carné entran las dos.
+
+Quedan 45 − 27 = 18 términos del leptón sin gemelo. Para cada uno buscamos un vacío que lo dejara pasar y cerrara la puerta a los 45 del protón. No hay ninguno en ninguna de las ocho variantes. *Comprobado con un programa de búsqueda exhaustiva, dentro de unos límites de tamaño; no es una demostración matemática.*
+
+**¿Se puede cerrar otra puerta?** Para que el protón se deshaga en un antielectrón y otras partículas ligeras hacen falta dos pasos:
+
+1. la interacción de los tres antiquarks, que cambia el número de quarks;
+2. otra que junte quark + leptón + antiquark, que cambia el número de leptones.
+
+El protón es la partícula más ligera hecha de tres quarks. Si no puede producir leptones, no tiene en qué convertirse. Así que bastaría con cerrar la segunda puerta. Los experimentos dicen que el protón vive más de 10³⁴ años en algunos de esos modos, de modo que la puerta tiene que estar muy bien cerrada.
+
+Para cerrarla, el vacío tiene que distinguir un leptón de un Higgs. En el modelo los dos se parecen mucho: son parejas de partículas con la misma carga débil. Lo hemos buscado:
+
+- distinguir un leptón: se puede en los 18 casos;
+- distinguir dos: en 30 de 90 casos;
+- distinguir los tres, como hace falta: en 0 de 120.
+
+*Comprobado con código en una de las ocho variantes.*
+
+**Qué significa.** En este modelo ninguna regla exacta da masa a los tres leptones y a la vez salva al protón. No lo descarta del todo. Los términos peligrosos podrían ser muy pequeños, o contener solo partículas pesadas que el protón no puede usar. Pero tendría que ser por cuánto valen, no porque estén prohibidos.
+
+**Lo siguiente** es calcular qué partículas aparecen en esos términos. También tenemos una prueba rápida nueva para otros modelos: antes de estudiarlos a fondo, mirar si sus leptones y sus antiquarks llevan el mismo carné.
+
+## 22 de diciembre (tercera entrada): la simetría que protege al protón se olvida del electrón
 
 En la entrada anterior teníamos un vacío que aguantaba términos de hasta seis campos. Probamos con siete y también aguantó. Cuando algo sale bien demasiadas veces seguidas suele haber una razón detrás. La hemos encontrado.
 

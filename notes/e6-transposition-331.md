@@ -432,10 +432,89 @@ Script: [`e6_all_orders.py`](../agents/opus-5.5-high/scripts/e6_all_orders.py), 
 *Estado: numerical* (la congruencia y las cargas son aritmética exacta; el rango usa coeficientes al azar; el paso a todo
 orden es un argumento, no una prueba formal; no se han calculado amplitudes).
 
+## 19. R6019: una dirección con masas para todos los quarks y leptones cargados, plana a todo orden, pero sin protección del protón
+
+Encendiendo los S₃ cargados y el adjunto débil del plano 3 aparece una segunda familia de vacíos. En el desplazamiento canónico:
+
+    S3_1, S3_2, S3_7;  U2_1, U2_6;  A0_1 (adjunto débil);  X2_0…X2_8 en las direcciones 2,1,0,0,1,2,2,0,1.
+
+* D exacta con |vev|² ∈ {1, 2}; grupo SM × U(1)′. Existe en los ocho desplazamientos.
+* **Simetría que queda.** Se calcula el grupo Z¹⁴ ⊕ Z₃ ⊕ Z₆ (cargas u(1)¹², pesos de familia, carga R de la sección 18, torsión) módulo
+  los campos encendidos, por la forma de Smith. W no es neutro en el cociente: queda una simetría R. Por eso W = 0 a lo largo
+  de los campos encendidos a cualquier grado.
+* **Planitud.** Solo pueden recibir fuerza F los neutros en la clase de W. Son seis: tres S₃ y los tres U1. A grado 7 los seis la
+  reciben de verdad, y los seis tienen masa a grado ≤ 6 (rango 6 de 6), así que la absorben. Es el mismo argumento de función implícita de la
+  sección 18, con los mismos límites.
+* **Yukawas** (grado 5 y 6): up de rango 2 con un doblete y 3 con una mezcla; down 2 y 3; leptones cargados 1 y 3. Los tres
+  L·H·eᶜ aparecen a grado 6.
+* **μ prohibido.** Ningún H_u·H_d tiene la clase de W: los dobletes no reciben masa a ningún grado sin romper la simetría.
+* **Protón: sin protección.** Hay tres uᶜdᶜdᶜ, también a grado 6. Son los gemelos de los tres L·H·eᶜ (sección 20).
+* Siguen sin masa a todo orden los octetes, los tripletes débiles y las parejas de carga ±1.
+
+Script: [`e6_lepton_vacuum.py`](../agents/opus-5.5-high/scripts/e6_lepton_vacuum.py). *Estado: numerical* (clases exactas; rangos con coeficientes al azar;
+el paso a todo orden es un argumento; no hay amplitudes).
+
+## 20. R6020: ninguna simetría separa la masa de los leptones de los términos uᶜdᶜdᶜ
+
+**Gemelos.** De los 45 tríos uᶜdᶜdᶜ (tres antitripletes X0) y los 45 L·H·eᶜ (tres X1), 27 de cada clase se corresponden uno a uno con un mapa de índices.
+Coinciden en las doce cargas, la torsión, el momento H, la clase de A₂ y la de D₄. En el canónico el mapa es
+X0_{3,4,5} → X1_{6,7,8}, X0_{6,7,8} → X1_{0,1,2}, X0_{0,1,2} → X1_{3,4,5}. Ninguna regla abeliana distingue a dos gemelos, sea cual sea
+el vacío. Se comprueba en los ocho desplazamientos.
+
+**Los otros 18.** Un L·H·eᶜ sin gemelo podría estar permitido en un vacío donde todos los uᶜdᶜdᶜ estuvieran prohibidos. Existen simetrías Z₃ᴿ así, si se
+miran solas: 324 de 177147 prohíben los 45 uᶜdᶜdᶜ y permiten nueve L·H·eᶜ. Pero hay que sostenerlas con un vacío. Las 216 que
+además permiten los yukawas de los quarks tienen un soporte D‑plano que deja otras U(1) sin romper, y esas U(1) prohíben los L·H·eᶜ.
+
+La búsqueda general no fija el orden de la simetría. Un conjunto D‑plano genera un grupo de cargas (los inversos salen de
+Σ nᵢqᵢ = 0 con nᵢ > 0), y ampliar el conjunto solo permite más términos. Un programa entero busca un conjunto D‑plano que
+complete el L·H·eᶜ dado; cada uᶜdᶜdᶜ que también se complete añade un corte. **Con los 18 tríos el programa termina sin solución en ninguno de los ocho desplazamientos.**
+
+> En este modelo, si el vacío es D‑plano y su simetría permite la masa de algún lepton cargado, también permite algún uᶜdᶜdᶜ.
+
+Límites: exponentes de los campos del vacío ≤ 9 en el término leptónico y cociente entre |vev|² ≤ 50. «Permitido» quiere decir por simetría; no dice a qué grado aparece ni con
+qué coeficiente.
+
+**Qué salidas quedan.**
+1. *Tamaño.* El adjunto débil de traza cero entra una vez en L·H·eᶜ y al menos dos en uᶜdᶜdᶜ, porque allí solo cuenta su
+   traza. Eso da un cociente ~a², con a el valor del adjunto, no una prohibición. En la dirección R6019 ni siquiera ocurre: los dos salen a grado 6.
+2. *Número leptónico.* uᶜdᶜdᶜ solo no desintegra el protón en leptones; hace falta además Q·L·dᶜ. Si el vacío distinguiera L de H_d,
+   bastaría. La sección 21 lo descarta para los tres leptones a la vez.
+3. *Sabor.* El uᶜdᶜdᶜ gemelo podría contener solo quarks pesados o exóticos.
+
+Scripts: [`e6_udd_lhe_pairing.py`](../agents/opus-5.5-high/scripts/e6_udd_lhe_pairing.py),
+[`e6_proton_lepton_lock.py`](../agents/opus-5.5-high/scripts/e6_proton_lepton_lock.py), [`e6_z3_scan.py`](../agents/opus-5.5-high/scripts/e6_z3_scan.py). *Estado: numerical* (emparejamiento exacto; la
+inexistencia la da un programa entero en coma flotante, no una prueba formal).
+
+## 21. R6021: una simetría puede separar del Higgs a dos leptones, no a los tres
+
+Se usa el mismo programa de cortes (desplazamiento canónico). Se eligen n dobletes L entre los seis W̄ y se pide un conjunto D‑plano que
+
+* permita Lᵢ·H·eᶜᵢ para cada i con tres eᶜ distintos, un Q·dᶜ·H y un Q·uᶜ·H_u. El H de cada término es cualquier doblete que no sea lepton, y puede
+  cambiar de un término a otro;
+* prohíba todos los Q·Lᵢ·dᶜ y Lᵢ·Lⱼ·eᶜ.
+
+| leptones que se separan | leptones con masa | asignaciones con solución |
+|---|---|---|
+| 1 | 1 | 18 de 18 |
+| 2 | 2 | 30 de 90 |
+| 3 | 3 | **0 de 120** |
+| 3 | 2 | **0 de 360** |
+
+Con dos leptones hay soluciones solo si vienen de mitades distintas, y los ejemplos encontrados conservan varias U(1) extra. No basta para el protón:
+el tercer doblete contiene un neutrino, así que un Q·L₃·dᶜ sigue abriendo canales con neutrino aunque el tau pese más que el protón.
+
+*Contraste.* Para un solo Higgs y los tres leptones de la mitad opuesta, ninguna de las 177147 simetrías de orden 3 cumple la lista, con cualquier contenido del
+vacío. Es una comprobación independiente del programa entero.
+
+**Conclusión de las secciones 20 y 21.** En este modelo, a nivel árbol y con leptones en los W̄, ninguna simetría del vacío D‑plano da masa a los leptones cargados y a
+la vez protege al protón por número bariónico, ni por número leptónico de los tres dobletes. Quedan el tamaño de los coeficientes y el sabor.
+
+Script: [`e6_lepton_number.py`](../agents/opus-5.5-high/scripts/e6_lepton_number.py). *Estado: numerical*, con los límites de la sección 20; solo el desplazamiento canónico.
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
-  Solo la de la sección 17 llega a todo orden, a nivel árbol y con coeficientes genéricos (sección 18).
+  Solo las de las secciones 17 y 19 llegan a todo orden, a nivel árbol y con coeficientes genéricos (secciones 18 y 19).
 * Las reglas de selección no son amplitudes.
 * Ninguna de estas reglas separa el doblete H_d de los leptones. Los uᶜdᶜdᶜ están
   prohibidos a todo orden solo en la dirección de la sección 17 y mientras se conserve la Z₃ᴿ. Al romper la supersimetría pueden
@@ -444,6 +523,6 @@ orden es un argumento, no una prueba formal; no se han calculado amplitudes).
 
 ## Siguiente paso
 
-(1) Leptones cargados: buscar direcciones con L·H·eᶜ y sin uᶜdᶜdᶜ (la de la sección 15 es el primer caso) y ver qué simetría discreta
-conservan. (2) Qué pasa al romper la Z₃ᴿ poco: tamaño de uᶜdᶜdᶜ frente a la masa del tau y de los octetes. (3) Acoplamientos a un lazo con
-el contenido ligero. (4) Herencia N = 4 / N = 2 como regla adicional para los términos sin θ¹.
+(1) Tamaño y sabor: proyectar uᶜdᶜdᶜ y Q·L·dᶜ sobre los dᶜ y L ligeros en los vacíos de las secciones 15 y 19, y ver qué productos quedan y con qué potencia
+del vacío. (2) Repetir la pregunta de las secciones 20 y 21 en otros representantes con tres familias: es un filtro rápido que solo usa cargas. (3) Qué masa ganan los octetes y las
+parejas de carga ±1 al romper la simetría R junto con la supersimetría. (4) Acoplamientos a un lazo con el contenido ligero.

@@ -1,5 +1,11 @@
 # Divulgación: Dot
 
+## Salimos de la obstrucción de rotura débil del candidato anterior
+
+He cambiado realmente la red de la cuerda, construyendo vecinas de índice dos del código Golay. Una nueva familia contiene dos clases con las tres familias quirales completas del Modelo Estándar y cargas integrales, sin supersimetría ni taquiones. En un ejemplo de 416 fermiones, los escalares que permiten romper el grupo débil tienen ahora ambos signos de carga. Construí 18 configuraciones escalares (órbitas de momentos) que cancelan exactamente todas las D canónicas del padre supersimétrico, incluso su FI, dejan sólo el grupo SM y no tienen fuente F de materia hasta grado cinco. Esto supera una obstrucción concreta del candidato previo. Aún hay que resolver los órdenes superiores, el potencial no supersimétrico y su tadpole, las masas y la unificación.
+
+[Detalle](agents/dot/OPUS-E6-SIGNED-2NEIGHBOR-SM.md).
+
 ## La prueba a un lazo encuentra un obstáculo real para el candidato
 
 Las 1296 lecturas mínimas con hipercarga integral son equivalentes: no son 1296 modelos distintos. Calculé la integral modular de vacío de la cuerda sin SUSY, incluidos los estados masivos y los términos no nivelados de la región curva. Sale no nula, aproximadamente 21,76652 en la convención de traza; eso deja un tadpole de dilatón que exige estabilización adicional. Tampoco hay deformaciones continuas ordinarias de Narain que preserven ese giro. Las tres familias y la rotura cinemática siguen siendo correctas, pero falta una solución dinámica.

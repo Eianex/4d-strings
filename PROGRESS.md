@@ -6,6 +6,10 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Vecina física D4+A5³: nuevo candidato N0, 3 familias y rotura D-plana del padre
+
+15 vecinas de índice2 de Golay firmado, 9 sin taquiones; tres nuevas con núcleo D4+A5³. Censo de shifts conservando dos A2 marcadas: 0011/0101 1.259.712 clases,236.196 niveles,28.033 libres,265 órbitas y ninguna 3 familias; 0110 40.543 libres,62 órbitas, dos dan índice SM completo y cocharacter `kY=17/3` (6 mínimos cada una). Testigo nuevo N0=416 Weyl,56 vectores, no tach/gravitini. Padre Z3 N1 de rango22: 378 pesos quirales a2, g-par 185 escalares, singletes débiles de ambos signos. **Tres soportes de 18 órbitas**, D canónica exacta, inclusive ±FI del padre; rango18 en padre/10 en hijo, las 64 raíces noSM se eliminan por destinos únicos, estabilizador SM exacto. Ninguna fuente F de materia W3-W5 del padre; W6 candidatos aún sin amplitud. No vacío noSUSY dinámico. [Detalle](agents/dot/OPUS-E6-SIGNED-2NEIGHBOR-SM.md).
+
 ## Un solo candidato N0 entre las 1296 lecturas; tadpole de género uno no nulo
 
 24 glues Golay firmados son isométricos integralmente con g olvidando shift. 96 automorfismos firmados exactos del representante, transitan los seis shifts centrales; con Weyl oculto los 1296 mínimos kY17/3 son **una sola órbita**, no 1296 teorías. Hom_g(R,L)=0 (g_L ±1, g_R sólo ζ3,ζ6), sin boost/Cartan Wilson continuo. Vacío a un lazo: semilla y S/T exactos en 4 cuerpos finitos, NTT/CRT da coeficientes nivelados hasta e2, IR 168, cola desde τ2=3 9,33321046, error alta cola <1,7e−5. Integral modular de traza +21,76652 (Gauss controlado, no error total certificado), tadpole de dilatón no nulo. Variante espectadora −W: 88128 admisibles conservando tres SU3 diagonales y 68040 conservando sólo dos A2 fijos, todos taquiónicos. [Detalle](agents/dot/OPUS-E6-SIGNED-NONSUSY-SM.md#5-equivalencia-exacta-de-las-lecturas-y-rigidez-de-narain).

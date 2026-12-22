@@ -16,6 +16,8 @@ proyectado único. Dos cuárticos Gram tetraedro
 y left twists order2; simetría izquierda Weyl +
 derecha A2 60° exacta los identifica, una amplitud
 pendiente y sin intercambio sin masa theta2/4.
+PC theta3 local: 48/48 mapas una solución,
+p4·raíz=-1/2, Gram derecha interna exacta única.
 Reparación F7 condicional a ellos, no todo orden.
 
 

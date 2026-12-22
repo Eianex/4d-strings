@@ -211,3 +211,46 @@ y las fases asimétricas.
     python agents/dot/scripts/opus_e6_monodromy4_quartic_symmetry.py /tmp/e6-m4.pkl
 
 Con src Opus-b 3080cb02 en PYTHONPATH.
+
+## Bloque derecho único para un cambio de picture local
+
+Se puede elegir los operadores 57,74 como fermiones,
+51 como bosón en picture −1 y 80 (θ³) en picture 0.
+Los exponentes H internos son entonces
+(1/3,1/6,0), (1/3,1/6,0), (−1/6,−1/3,−1/2),
+(−1/2,0,+1/2). En el A2 los tres momentos de θ¹
+suman cero. Para D4 se buscan p₄ corto de θ³
+(en cualquiera de las cuatro clases) y una raíz
+α de altura 3 (para subir H de plano3), tales que
+
+    p₁+p₂+p₃+p₄+α=0,    p₄·α=−1/2.
+
+La última igualdad es el término de polo simple
+del picture changing: el exponente H aporta −1/2
+y la raíz aporta −1/2. Sin ella, que la suma de
+momentos fuese correcta no garantiza OPE local.
+En cada una de las 48 elecciones de etiquetas
+relativas A2/D4 hay **exactamente una** solución
+local de esos dos requisitos. La Gram derecha
+interna total, sumando H, A2 y D4 (incluido
+p₄+α), es independiente de la elección:
+
+    [[3/4, 5/12, −1/3, −5/6],
+     [5/12, 3/4, −1/3, −5/6],
+     [−1/3, −1/3, 1, −1/3],
+     [−5/6, −5/6, −1/3, 2]].
+
+Esto no incluye todavía fantasmas ni la
+contracción espinorial externa. La clase física
+D4 de θ³ y sus fases deben asegurarse al
+seleccionar el bloque; no se presume cualquiera
+de los cuatro posibles. La criba cambia el
+problema de una suma de muchos picture changes
+locales a un único momento interno local por
+mapa; **no** calcula la suma de bloques de
+la cubierta izquierda ni la integral.
+
+    python agents/dot/scripts/opus_e6_monodromy4_quartic_right.py /tmp/e6-m4-classes.pkl
+
+Con src de High e026bf84 para construir los marcos
+de momento A2/D4.

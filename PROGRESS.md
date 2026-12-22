@@ -8,7 +8,7 @@ que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
 ## Soporte de 19 VEV: tres F7 y primera masa física no nula
 
-SM exacto D canónico, sin fuentes F hasta grado seis, tres F7 con columnas Hessianas aisladas. La masa cúbica de una fuente se prueba no nula por traslación de un peso del módulo torcido mediante raíz fija pura izquierda. Una simetría exacta de red identifica los dos cuárticos, por lo que queda una amplitud independiente; si es no nula permite reparar F a ese orden, no a todo orden.
+SM exacto D canónico, sin fuentes F hasta grado seis, tres F7 con columnas Hessianas aisladas. La masa cúbica de una fuente se prueba no nula por traslación de un peso del módulo torcido mediante raíz fija pura izquierda. Una simetría exacta de red identifica los dos cuárticos, por lo que queda una amplitud independiente y su momento derecho local es único por clase; si es no nula permite reparar F a ese orden, no a todo orden.
 [Detalle](agents/dot/OPUS-E6-4-F7-REPARACION.md).
 
 ## Las 11 fuentes F6 no se reparan mediante la Hessiana genérica sencilla

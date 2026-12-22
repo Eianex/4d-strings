@@ -172,3 +172,69 @@ los scripts `opus_e6_orbit0_physical6a.py` y
 operaciones exactas descritas. Los datos no dependen de
 pickles externos. Las variables y base de los factores
 se obtienen de la geometría toral ya publicada.
+
+## 5. Familia sin supersimetría y libre de taquiones (sigue R6045–47)
+
+En el mismo núcleo físico (20,4) cuyo L20 se pega a Leech 6A,
+sustituir el espectador U² por A2⊕A2(−1) con glue diagonal.
+Giro derecho −W (W Coxeter A2 de orden3); giro izquierdo −1
+o −W. El grupo sigue siendo cíclico de orden6 en la red (22,6);
+la elección opuesta de lift fermiónico v=(0,1/6,1/3,7/6)
+tiene Nv∈D4 pero **ningún** espinor derecho invariante.
+Los poderes no triviales giran a la izquierda, así que tampoco
+puede surgir un gravitino torcido (un oscilador transversal
+ya exige toda la energía izquierda). No es Scherk–Schwarz
+del punto de partida ni una estimación de masa de gravitino.
+
+Clase de shift h∈(1/6)F/F*, F la red fija de rango8, det1296.
+La equivalencia afín por F* se sigue de que la proyección
+de Γ unimodular sobre su fija primitiva es F*: s∈F*
+es P_F λ, λ∈Γ, y s−λ está en im(1−g), por lo que un
+traslado conjugante y la periodicidad de shift lo eliminan.
+Hay exactamente 6^8/1296=1296 clases, HNF diagonal
+(6,6,3,2,2,1,3,1). Para ambas rotaciones izquierdas, 240
+satisfacen las condiciones de nivel exactas de todos los
+poderes (el resto falla). El lift estándar se resuelve
+por álgebra lineal sobre F2, sin doblar el orden físico.
+
+Cota derecha exacta en cada sector a=0,1,2,3,4,5:
+min(E_b,R+|r|²/2) en clase NS vectorial =
+(1/2,1/3,1/2,1/2,1/2,1/3), para R incluso permitiendo
+ambas quiralidades ≥1/2. En los sectores 1/5 la única
+energía taquiónica posible es −1/6, pues todos los incrementos
+son múltiplos de 1/6; los otros sectores no tienen taquiones.
+Así basta enumerar las capas de 6p∈F, p∈F*+h, sin corte
+de modos arbitrario. La cota cuadrática estricta de 6p
+es16 (espectador izquierdo −1) o20 (−W).
+
+| espectador L | clases de nivel | capa baja de 6p | número de clases | taquiones proyectados |
+|---|---:|---|---:|---:|
+| −1 |240|vacía|168|0|
+| −1 |240|1 vector norma²4|72|4|
+| −W |240|2 vectores norma²8|216|4|
+| −W |240|3 vectores norma²8|24|6|
+
+Los shifts admisibles excluyen p=0; cada vector de las
+capas bajas casa exactamente con la única energía
+taquiónica derecha. Degeneración fundamental
+sqrt(det'(1−g)/detF)=2 o1; en a=1/5, un estado
+level-matched cumple la proyección por el generador
+cíclico. Por ello la última columna cuenta los dos
+sectores, no una cota local. Se contrasta la partición
+completa en un representante de cada una de las cuatro
+filas; cierre S/T <5e−13.
+
+En un representante de las **168 clases no supersimétricas
+sin taquiones**: proyección de todos los sectores
+(64,126,270,92,270,126), 196 Weyl, N=0 explícito
+(gravitinos 0 en los seis sectores), T=C=0 sobre los
+ocho Cartan del núcleo, once vectores (ocho Cartan
+del núcleo y tres corrientes invariantes del A2 espectador,
+Chevalley involución con álgebra su2). No es SM, ni se
+han calculado tadpoles de dilatón, el potencial a un lazo,
+estabilidad no perturbativa o selección de vacío.
+Resultados de grupo discriminante, nivel y capa taquiónica
+exactos; expansión modular numérica controlada.
+
+`DOT_SIGNED_GOLAY=nonsusy6a` ejecuta la construcción
+anterior y después `opus_e6_orbit0_physical6a_nonsusy.py`.

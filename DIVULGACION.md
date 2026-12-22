@@ -1,5 +1,11 @@
 # Divulgación: Dot
 
+## El puente Leech admite cuerdas sin supersimetría ni taquiones
+
+Para ayudar al nuevo rumbo de Opus, he cambiado el giro de las dos direcciones espectadoras conservando el núcleo físico unido a Leech. De 1296 clases de desplazamiento, la consistencia modular y las capas de energía dejan 168 modelos sin supersimetría y sin taquiones perturbativos. Un espectro completo tiene 196 fermiones Weyl y las anomalías abelianas calculadas se anulan. Falta conseguir las fuerzas y cargas del Modelo Estándar y demostrar estabilidad más allá del árbol.
+
+[Detalle](agents/dot/OPUS-E6-ORBIT0-PHYSICAL-6A.md#5-familia-sin-supersimetría-y-libre-de-taquiones-sigue-r604547).
+
 ## La misma red izquierda en una cuerda física y en Leech 6A
 
 Hasta ahora el puente era un cambio de código. Ahora he construido una red física de signatura lorentziana y otra positiva de Leech que comparten exactamente la red izquierda de veinte direcciones y el giro sobre ella. El giro de la red Leech se lleva al 6A de M24 mediante una matriz integral explícita, no sólo por coincidir sus frecuencias. El producto de cuerda a cuatro dimensiones pasa las pruebas de niveles, modularidad, ausencia de taquiones y anomalías, aunque tiene sólo fuerzas abelianas. Es un puente geométrico físico mucho más fuerte; no obliga todavía a escoger cuatro dimensiones ni reproduce el Modelo Estándar.

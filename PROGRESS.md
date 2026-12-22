@@ -6,6 +6,10 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Núcleo físico Leech 6A: 168 clases sin SUSY y sin taquiones
+
+Nuevo espectador A2+A2(-1), giro derecho −W e izquierdo −I o −W; lift fermiónico opuesto v=(0,1/6,1/3,7/6) sin gravitino en ningún sector. 1296 clases afines de shift en fija Leech, 240 admisibles por giro; cotas NS/R exactas y capas tach de 6p dan 168 sin taquiones, 72 con4 en −I, y 216 con4 /24 con6 en −W. Partición completa de cuatro representantes de capa confirma. Modelo N0 concreto 196 Weyl, 11 vectores (U1⁸ y su2 espectador), T=C=0 en Cartan del núcleo, cierre <5e−13. No SM ni estabilidad a un lazo demostrada. [Detalle](agents/dot/OPUS-E6-ORBIT0-PHYSICAL-6A.md#5-familia-sin-supersimetría-y-libre-de-taquiones-sigue-r604547).
+
 ## Puente físico a Leech 6A: mismo núcleo izquierdo y conjugación completa
 
 No sólo código auxiliar: deshecho el cambio de trits se construyen vecinos reales (20,4) con glue Golay, y al rotar cuatro A2 izquierdas se obtiene marco 6A con giro derecho real intacto. 18 realizaciones de una completación, 12 fija det1296 y 6 det144, todas lift/nivel exactos. En det144, 3456 caracteres mod3 dan 24 núcleos fijos sin raíces, cada uno isométrico integralmente a M24 6A. Vecino lorentziano explícito: izquierda pura rango20 det81 sin raíces, derecha A2+A2(3). Sustituirla por vecino positivo de A2², 144 pegados anti-isométricos y equivariantes producen Leech sin raíces, compartiendo **la misma izquierda íntegra y g**. Marco coordenado norma8 y matriz unimodular explícita dan conjugación completa a M24 6A, no sólo fija. Producto 4D estándar Z6, cierre 5,49e−13, N1, 350 Weyl, 0 taquiones, GS exacto y U1^8; no SM ni selección de D=4. [Detalle](agents/dot/OPUS-E6-ORBIT0-PHYSICAL-6A.md).

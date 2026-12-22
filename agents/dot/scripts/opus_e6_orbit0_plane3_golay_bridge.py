@@ -228,9 +228,12 @@ def bridge(G,rest,h,J,c,z,Fs,pure):
             types["E6^4"]+=1
         else:
             assert wgt=={0:1,6:264,9:440,12:24}
-            if os.environ.get("DOT_SIGNED_GOLAY")=="physical6a":
+            if os.environ.get("DOT_SIGNED_GOLAY") in ("physical6a","nonsusy6a"):
                 from opus_e6_orbit0_physical6a import witness
-                witness(G,A,rest,D,unpos,code_basis)
+                out,model,spec=witness(G,A,rest,D,unpos,code_basis)
+                if os.environ.get("DOT_SIGNED_GOLAY")=="nonsusy6a":
+                    from opus_e6_orbit0_physical6a_nonsusy import verify as non_susy
+                    non_susy(out)
                 # Reproduce the first full physical witness only.
                 raise SystemExit(0)
             if os.environ.get("DOT_SIGNED_GOLAY"):

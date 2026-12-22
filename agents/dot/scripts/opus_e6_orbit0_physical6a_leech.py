@@ -138,6 +138,7 @@ def verify(model):
      V,_=lll_gram(fg.tolist());fg=sp.Matrix(V)*fg*sp.Matrix(V).T
      fix_isometry(reference6A(),fg)
      print('ACTUAL Leech completion of common pure-left 20D lattice, g invariant exact',flush=True)
+     conjugate(PG,act)
      return PG,act,L,LG,aL,RR,C,B,P0,mp
 
 def conjugate(PG,act):

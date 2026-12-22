@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## W7 físico: F de materia reparada hasta potencia ocho
+
+Determinante Cauchy derecho de los tres PC A2, razón izquierda fijada por monodromía y polos, fusión etiquetada no nula e interpolación de las seis permutaciones. Integral absolutamente convergente incluso por etiqueta. r=W7/W4≠0. Matching quiral de dos fermiones permite transmitir los ceros on-shell; el mapa F9 tiene rango 4 y contiene la fuente por simetría. Correcciones explícitas anulan F hasta t^8 y D restaurable. No planitud todo orden, masas ni selección de vacío.
+[Detalle](agents/dot/OPUS-E6-4-W7.md).
+
 ## F9: catorce cuárticos físicos y una única razón W7 pendiente
 
 Todos los 420 Weyl tienen momento derecho resuelto. Veto on-shell de la única fuente W8; 6 filas W9 sobreviven. Catorce W4 físicos adicionales. Simetría cíclica exacta de tres especies reduce el mapa de reparaciones a rango 4 si r=W7/W4 no nulo, 3 si r=0; la fuente considerada cae en la imagen de rango 4 por Ward y simetría, no por genericidad. Falta calcular r y controlar las sustracciones de los vértices vetados. No F9 plana todavía.

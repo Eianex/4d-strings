@@ -172,6 +172,10 @@ def local_options(pr, h):
             + sum(x * y for x, y in zip(p[2:], r[2:]))
         )
 
+    # No individual grade-allowed term has a stronger pole that could
+    # feed the simple pole through spacetime-momentum descendants.
+    assert all(dot(p, a) + 6*h[i][k] >= -36
+               for i,p in enumerate(pr) for k in range(3) for a in roots[k])
     opts = []
     for i, p in enumerate(pr):
         opts.append(

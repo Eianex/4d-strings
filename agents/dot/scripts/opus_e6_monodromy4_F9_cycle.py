@@ -131,6 +131,11 @@ def tensor_and_rank():
     F9=sp.Matrix([nu*b*e*d*t,lam*b*c*d*t,mu*a*e*d*t,lam*a*c*d*t,lam*a*b*c*d*t1])*x
     F6=sp.Matrix([nu*b*e*d*t,lam*b*c*d*t,mu*a*e*d*t,lam*a*c*d*t,0])*y*r
     assert (L*(F9+F6)).applyfunc(sp.simplify).is_zero_matrix
+    zz=x+y*r
+    d3=sp.Matrix([a*x/r,0,0])
+    d6=sp.Matrix([a*t*(zz-x),b*t*zz,-2*e*t*zz,0])
+    assert (F9+F6+V*d3+W4*d6).applyfunc(sp.simplify).is_zero_matrix
+
     print("W4 rank 3; combined physical-pattern rank 4 iff r nonzero; missing functional kills baseline/cross source",flush=True)
 
 

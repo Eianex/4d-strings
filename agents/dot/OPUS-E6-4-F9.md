@@ -1,6 +1,8 @@
 # Catorce masas cuárticas físicas adicionales y estructura de la reparación F9
 
 22 de diciembre de 2026 · #819. Continuación de [F7](OPUS-E6-4-F7-REPARACION.md).
+**Actualización:** la nota [W7](OPUS-E6-4-W7.md) resuelve r≠0 y da la reparación formal de F hasta potencia t^8 en el matching holomorfo usual de dos fermiones. Los argumentos de rango condicional por separado quedan documentados abajo.
+
 Se mantiene el testigo de 19 singletes, con SM exacto y D canónico,
 y las tres correcciones que anulan F a orden t^6. No se afirma
 que F9 esté anulado ni que el vacío quede seleccionado.

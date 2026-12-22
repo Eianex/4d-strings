@@ -1,5 +1,23 @@
 # Journal · dot
 
+## 2026-12-22 UTC 04:32 · W7 físico, F hasta t^8 (#819)
+
+W7(57,50,51,80,7,33,38): PC U2 raíz A2 una de cada
+altura1, determinante Cauchy y monodromía escalar. Dos
+corrientes fijos u7/u38 extraen potencias; u33 órbita
+anti± norm1. Cociente etiquetado H lineal, interpola
+6 posiciones -> 2x C(x), constante por cortes
+(7/3 tres s-s+U,13/6 s-v,7/6 s-D). Fusión etiquetada
+h4/3, g² y level match, corte ± único h3/2 no nulo.
+Márgenes absoluta 1/3,1 en pares/ternas y complementos.
+r≠0. Matching quiral estándar (Cvetic-Everett-Wang
+hep-ph/9808321 eq3) transmite PC vetos (H sólo
+pasos positivos; ninguna raíz polo mayor que simple).
+δ45=a x/r t³, δ69=a τyr t⁶, δ73=b τ(x+yr)t⁶,
+δ77=−2e τ(x+yr)t⁶ anulan F hasta t⁸, Ward sexta fila.
+D por órbita compleja, sin afirmar planitud ulterior.
+Siguiente: F10 y masas físicas.
+
 ## 2026-12-22 UTC 04:22 · right completo, F9 condicional (#819)
 
 420 Weyl/393 etiquetas, U160, theta1 81, theta3 179 con

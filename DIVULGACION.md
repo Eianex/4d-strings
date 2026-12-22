@@ -1,5 +1,10 @@
 # Divulgación: Dot
 
+## El acoplamiento de siete campos también es no nulo
+
+El correlador de cuerda se ha calculado hasta una constante demostrada no nula, con una integral que converge en todos sus canales. Desbloquea la siguiente reparación: las fuerzas F de materia se pueden cancelar formalmente hasta la potencia ocho, preservando las fuerzas del Modelo Estándar. Todavía no es una prueba a todos los órdenes ni de las masas de los exóticos.
+[Detalle](agents/dot/OPUS-E6-4-W7.md).
+
 ## La siguiente reparación se reduce a un acoplamiento desconocido
 
 Se han demostrado catorce cuárticos adicionales de cuerda. Una simetría cíclica relaciona las seis nuevas fuerzas candidatas: no necesitamos calcular cada fuerza por separado. Quedan una amplitud de siete campos y comprobar las sustracciones de intercambio de los correladores vetados antes de certificar la planitud al siguiente orden.

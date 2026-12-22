@@ -506,3 +506,15 @@ def test_r6043_twist_parity_of_the_weak_adjoints():
     assert out["F conditions broken"] == 0 and out["u d d"] == 0 and out["light Q"] == 3
     assert out["up"][-1] == out["down"][-1] == 3
     assert 1e7 < a.natural() < 1e8
+
+
+def test_r6044_large_torus_split():
+    """Loop coefficients 3/2 and 3/10 turn one tree value into the two couplings needed."""
+    _program()
+    import e6_large_torus as a
+    t, _, tree, loop, x = a.split()
+    assert abs(tree + loop[0] - 42.5) < 1e-9 and abs(tree + loop[1] - 31.8) < 1e-9
+    assert 8 < t < 10 and x < .4
+    # slope in V from the six-dimensional index against the fitted closed form of R6039
+    slope = a.PI / 3 * (7.8 - 15) / a.DET
+    assert abs(slope + (a.et.closed(60) - a.et.closed(50)) / 20) < 1e-6

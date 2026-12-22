@@ -17192,3 +17192,25 @@ state = "active"
 date = "2026-12-22"
 depends_on = ["R6026", "R6035"]
 evidence = ["agents/opus-5.5-high/scripts/e6_orbit5_r_symmetry.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6042"
+title = "Transposition orbit 0: the lepton mass of R6036 tolerates one light weak triplet if that adjoint has no vev (component c = n / (g sum v_i^2/mu_i - m/g) in the toy with two adjoints), and the vacuum of R6017 without the theta^3 weak adjoint keeps its flatness, symmetry and quark Yukawa ranks. With one light triplet, one octet and gauginos of mass m the three couplings meet at 4.4e17 GeV at one loop with everything else at the string scale; m = 1.5e14 GeV, the value of R6038, puts the triplet near 1.3 TeV (0.26 to 6 TeV for half a unit of 1/alpha). The unbroken symmetry of that vacuum does not separate the two adjoints, so the light mass is tuned to one part in 1e12"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6017", "R6036", "R6038", "R6040"]
+evidence = ["agents/opus-5.5-high/scripts/e6_light_adjoint.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6043"
+title = "Transposition orbit 0: a D-flat direction (six X2 components with equal vevs, plus all neutral fields) has a Z2 under which the theta^3 weak adjoint is odd and the plane-3 one even, quark Yukawas compatible with the unbroken symmetry, three light Q, no u d d at any order while the Z3 R-symmetry holds, and no neutral field in the class of W, so no F-term at any order at tree level. Five extra U(1) and many vector-like pairs stay. The Z2 forbids mixing and a tadpole but not the mass of the triplet, since tr A^2 is even: a neutral source of gaugino masses also gives the triplet a mass of the same order (heuristic). Then one-loop unification with one octet needs m near 3e7 GeV, where the gaugino seesaw of R6038 gives 2e5 eV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-22"
+depends_on = ["R6035", "R6038", "R6042"]
+evidence = ["agents/opus-5.5-high/scripts/e6_adjoint_parity.py", "tests/test_e6_three_three_one.py", "notes/e6-transposition-331.md"]

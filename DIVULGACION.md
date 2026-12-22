@@ -1,6 +1,38 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, duodécima entrada): ¿se juntan las tres fuerzas?
+## Lo último (22 de diciembre, decimocuarta entrada): la simetría que faltaba, y lo que no arregla
+
+**El problema.** Teníamos dos tripletes parecidos y necesitábamos que uno pesara un billón de veces menos que el otro, sin motivo.
+
+**Lo encontrado.** Hemos hallado otro fondo del modelo con una simetría de espejo. Llamemos A y B a los dos tripletes. La simetría cambia A por −A y deja B igual. Un término que los mezclara sería A × B, y el espejo lo convierte en −A × B. Como la teoría no puede cambiar, ese término está prohibido. Así los dos dejan de confundirse. *Comprobado con aritmética exacta.*
+
+**Lo que no arregla.** La masa de A viene de un término A × A. El espejo da (−A) × (−A) = A × A: no cambia, así que está permitido. Y lo mismo que da masa a los gauginos, las compañeras de las fuerzas, se la da a A. Lo normal es que ambos pesen parecido. *Argumento físico; no hemos calculado el número exacto.*
+
+**La prueba del neutrino.** Si pesan parecido, las tres fuerzas se unen con gauginos de unos 3 × 10⁷ GeV. Recordemos el balancín: cuanto menos pesa el gaugino, más pesa el neutrino. Para obtener los 0,05 eV medidos hacían falta 1,5 × 10¹⁴ GeV. Con 3 × 10⁷, que es
+
+1,5 × 10¹⁴ ÷ 3 × 10⁷ = 5 × 10⁶,
+
+cinco millones de veces menos, el neutrino saldría unos cinco millones de veces más pesado, cerca de 200 000 eV. La naturaleza no es así.
+
+**Qué viene.** La partícula ligera queda como posibilidad forzada. Volvemos a la otra salida: que dos de las dimensiones ocultas sean más largas.
+
+## 22 de diciembre (decimotercera entrada): una partícula que uniría las tres fuerzas
+
+**El plan.** En la entrada anterior a la hipercarga le faltaban casi 11 unidades para unirse a las otras dos fuerzas. Hay un truco conocido: añadir partículas que sientan la fuerza débil o la fuerte, pero que no tengan hipercarga. Cambian el ritmo de esas dos fuerzas y dejan la tercera como está.
+
+**Qué ofrece el modelo.** Tiene dos tripletes débiles: grupos de tres partículas con cargas eléctricas +1, 0 y −1. También tiene octetos, parientes de los gluones. Ninguno lleva hipercarga.
+
+**El cálculo.** Las tres fuerzas se juntan si hay un triplete ligero y un octeto intermedio. ¿Cuánto pesa el triplete? Depende de los gauginos, las compañeras de las fuerzas. Con la masa que pedía el neutrino, 1,5 × 10¹⁴ GeV, sale un triplete de unos 1300 GeV. El LHC choca protones a 13 600 GeV, así que sería una partícula al alcance de aceleradores actuales o futuros. *Estimación: con pequeños errores en las fuerzas, entre 260 y 6000 GeV.*
+
+**La pega.** La masa del tau necesita que el otro triplete sea pesadísimo, unos 10¹⁵ GeV. Uno pesaría un billón de veces más que el otro:
+
+10¹⁵ ÷ 10³ = 10¹².
+
+En física, dos cosas parecidas con masas tan distintas piden una razón, normalmente una simetría. Hemos mirado las simetrías de ese vacío, y ninguna distingue los dos tripletes. *Comprobado con código.* Es como un lápiz de pie sobre la punta: posible, pero sospechoso.
+
+**Qué viene.** Buscar un vacío que sí los distinga.
+
+## 22 de diciembre (duodécima entrada): ¿se juntan las tres fuerzas?
 
 **Las fuerzas cambian con la energía.** La intensidad de cada fuerza se mide con un número, α. Es más cómodo usar su inverso, 1/α: cuanto mayor es, más débil es la fuerza. Al subir la energía, los tres valores de 1/α cambian despacio, porque el vacío está lleno de partículas virtuales que apantallan o refuerzan las cargas. Una teoría de cuerdas pide que las tres fuerzas partan del mismo valor en la escala de la cuerda, unos 4 × 10¹⁷ GeV en nuestro modelo.
 

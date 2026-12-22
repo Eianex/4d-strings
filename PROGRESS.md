@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Criba del puente Golay: giro derecho correcto y marco positivo sólo dejan 6A
+
+En los 24 códigos marcados, acción discr g con 4 pares y 4 fijos. r pares y s fijos activos dan marco 1^(8−3s)2^(8−3r)3^s6^r. Si el par derecho convertido conserva espectro 1/6,1/3, quedan 486 rotaciones: (r,s)=(1,4):18,(2,2):108,(3,3):216,(4,1):72,(4,4):72. Sólo (2,2) tiene multiplicidades no negativas: 6A uniforme sin imponer el número de ciclos; 24 muestras verificadas con autovalores derechos y fija Leech isométrica a referencia. Requerir marco de permutación es hipótesis extra; 6A cambia g² en cuatro A2 izquierdas (ocho direcciones), no preserva la acción original ni deriva dimensión física.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-PLANE3-AFFINE-GAUGE.md#7-criba-de-selección-de-marco-el-giro-derecho-y-ciclos-positivos-seleccionan-6a).
+
 ## Órbita 0: AG(2,3) forzado por anomalías y puente a Golay/Leech/6A
 
 Seis bulks A2^10: 12 hipers trifundamentales (3 no torcidos,9 torcidos) sobre 9 SU3; cada pareja 1 línea por GS b+²=3, plano afín AG(2,3), cuatro líneas por punto, SU3 puro aparte. D4: dos triples, 8v/s/c, tres singletes y 27 bifundamentales con cuadrado latino y 9 cargas A2×A2 rank4. Red de caracteres completa: A2 caso pierde índice3 si sólo sin masa (falla cuantización GS); estado masivo físico 3/3bar puro pL²=pR²=2/3 lo restaura, cociente real Z3³, D4 Z3×Z6². Red tensorial impar unimodular, b par integral sobre cocaracteres. Código de discr firmado 12 trits → positivo E6⁴; núcleo del shift real + centro puro dim4, 4 de 8 completaciones invariantes por g son Golay [12,6,6] y diseño Witt. Construcción Leech sin raíces y 216 lifts auxiliares de marco 1²2²3²6² por Golay, 24 representantes con fija integralmente isométrica a M24 6A. Puente algebraico, no dualidad física ni selección de D=4; sólo bulks de pendiente cero. Canal cinético rank7 Y–X0 exactamente δ[[1,−1/2],[-1/2,1/4]]; bloque oculto dependiente V numéricamente positivo a V64.

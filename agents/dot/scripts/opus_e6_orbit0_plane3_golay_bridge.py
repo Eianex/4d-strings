@@ -218,6 +218,7 @@ def bridge(G,rest,h,J,c,z,Fs,pure):
     posG=sp.diag(*([qg]*12))
     x=sp.Symbol("x");expected=sp.Poly((x-1)**2*(x**2-1)**2*(x**3-1)**2*(x**6-1)**2,x)
     types=Counter()
+    checked_profiles=False
     for D in ext.values():
         assert len(D)==729 and all(dot(a,a)==0 for a in D)
         assert all(act(a) in D for a in D)
@@ -227,13 +228,28 @@ def bridge(G,rest,h,J,c,z,Fs,pure):
         else:
             assert wgt=={0:1,6:264,9:440,12:24}
             LL=verify_leech(D)
-            candidates=[]
+            candidates=[];right_active=Counter();right6A=[];profile_sample={}
+            ri,rj=next((i,j) for i,j in pairs if i>=10 and j>=10)
             for word in sorted(D):
                 k=[kk[x] for x in word]
-                if sum(k[i]!=k[j] for i,j in pairs)==2 and sum(k[i]!=0 for i in fixed)==2:
+                r=sum(k[i]!=k[j] for i,j in pairs)
+                s=sum(k[i]!=0 for i in fixed)
+                if (r,s)==(2,2):
                     candidates.append(k)
-            assert len(candidates)==216
-            k=candidates[0];g=sp.zeros(24)
+                if k[ri]!=k[rj]:
+                    right_active[r,s]+=1
+                    profile_sample.setdefault((r,s),k)
+                    if (r,s)==(2,2):right6A.append(k)
+            assert len(candidates)==216 and len(right6A)==108
+            # If the two converted right factors keep the original
+            # right eigenangles (one 1/6 and one 1/3 complex plane),
+            # the swapped right pair must have nontrivial product.
+            # The full frame is 1^(8−3s) 2^(8−3r) 3^s 6^r.
+            # Among the compatible codewords, an honest permutation
+            # frame (nonnegative exponents) is uniquely the 6A frame.
+            assert right_active=={(1,4):18,(2,2):108,(3,3):216,(4,1):72,(4,4):72}
+            assert [rs for rs in right_active if all(8-3*x>=0 for x in rs)]==[(2,2)]
+            k=right6A[0];g=sp.zeros(24)
             for i,j in enumerate(perm):
                 g[2*i:2*i+2,2*j:2*j+2]=(Dg if signs[i]==2 else sp.eye(2))*W**k[j]
             # One explicit representative checked in the actual Leech
@@ -242,6 +258,31 @@ def bridge(G,rest,h,J,c,z,Fs,pure):
             gl=LL*g*LL.inv()
             assert all(a.q==1 for a in gl) and abs(gl.det())==1
             assert g*posG*g.T==posG and g**6==sp.eye(24) and g.charpoly(x).as_poly()==expected
+            assert g[20:,20:].charpoly(x).as_poly()==sp.Poly((x*x-x+1)*(x*x+x+1),x)
+            # Standard sign cocycle on the even Leech lattice. The
+            # order-six lift does not double and can be chosen trivial
+            # over fixed lattices of all powers.
+            from opus_two_codes_ternary_cycle import lifts
+            GL=LL*posG*LL.T
+            assert all(v%2==0 for v in (GL*(gl**3).T).diagonal())
+            lifts(GL,gl,sp.eye(24))
+            if not checked_profiles:
+                # The positivity premise is not oscillator level matching:
+                # all five profiles also satisfy the latter. Verify
+                # explicit compatible standard lifts on one completion.
+                for (r,s),ki in profile_sample.items():
+                    gp=sp.zeros(24)
+                    for i,j in enumerate(perm):
+                        gp[2*i:2*i+2,2*j:2*j+2]=(Dg if signs[i]==2 else sp.eye(2))*W**ki[j]
+                    ap=LL*gp*LL.inv()
+                    assert all(v.q==1 for v in ap) and ap**6==sp.eye(24)
+                    assert all(v%2==0 for v in (GL*(ap**3).T).diagonal())
+                    lifts(GL,ap,sp.eye(24))
+                    h1=sp.S.Half+sp.Rational(r,18)+sp.Rational(s,9)
+                    h2=sp.Rational(2*r+s,9);h3=sp.S.Half
+                    assert all(v.q==1 for v in (6*h1,3*h2,2*h3))
+                checked_profiles=True
+                print("  all five right-compatible frame profiles admit explicit standard lifts and oscillator level matching",flush=True)
             K=kernel(gl-sp.eye(24))*LL;kg=K*posG*K.T
             T,_=lll_gram(kg.tolist());T=sp.Matrix(T);kg=T*kg*T.T
             assert kg.det()==1296
@@ -252,4 +293,5 @@ def bridge(G,rest,h,J,c,z,Fs,pure):
     assert types=={"E6^4":4,"Golay/Leech":4}
     print("BULK CODE: E6^4 signed-to-positive, actual shift kernel dim5, additional pure-center kernel dim4; "
           "four of eight invariant self-dual completions Golay, Witt (5,6,12), explicit Leech neighbours; "
-          "216 auxiliary lifts of 6A frame per Golay",flush=True)
+          "216 auxiliary lifts of 6A frame per Golay (108 preserve right eigenangles); "
+          "6A is the only nonnegative frame among right-compatible lifts",flush=True)

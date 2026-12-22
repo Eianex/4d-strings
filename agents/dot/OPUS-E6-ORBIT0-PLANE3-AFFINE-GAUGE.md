@@ -361,3 +361,115 @@ Se gana un camino algebraico exacto del espectro
 todavía queda demostrar un mecanismo físico
 para seleccionar la forma y derivar la regla
 prima y la dimensión cuatro.
+
+## 7. Criba de selección de marco: el giro derecho y ciclos positivos seleccionan 6A
+
+El levantamiento auxiliar anterior permitía 216 rotaciones
+de forma6A por código Golay. La mitad de ellas tienen
+también los autovalores derechos correctos. Podemos
+hacer una criba más informativa sin fijar de entrada
+la multiplicidad de ningún ciclo:
+
+1. Exigir que las dos coordenadas que procedían de los
+   trits derechos conserven el polinomio característico
+   del giro derecho original en el bulk,
+   (x²−x+1)(x²+x+1): un plano 1/6 y uno 1/3.
+   En el par intercambiado de las dos coordenadas
+   convertidas esto equivale a producto de rotaciones
+   no trivial. No afirma que la similitud positiva
+   preserve los vectores derechos originales, sólo
+   sus autovalores en el auxiliar.
+2. Exigir una forma de marco de permutación ordinaria:
+   multiplicidades de ciclos no negativas. Es condición
+   necesaria para la interpretación de 24 bosones como
+   coordenadas permutadas/ciclos de cuerda, frente a una
+   forma de marco de Conway con denominadores. No se
+   deduce todavía del background heterótico.
+
+La permutación con signos de los trits tiene cuatro
+pares y cuatro fijos. Sea r el número de pares cuyo
+producto de rotaciones es no trivial, y s el número
+de fijos que gira. Sin suponer 6A, la forma del marco
+de la red positiva es exactamente
+
+    1^(8−3s) 2^(8−3r) 3^s 6^r.
+
+Enumeramos todas las 729 palabras de cada una de
+las cuatro completaciones Golay en los seis rayos
+(24 códigos con su marca y su permutación). Con el
+giro derecho impuesto (primer criterio), quedan
+486 palabras por código, con el **mismo** censo
+en todos los casos:
+
+| r,s | número | forma de marco |
+|---|---:|---|
+| 1,4 | 18 | 1^(-4) 2^5 3^4 6 |
+| 2,2 | 108 | 1² 2² 3² 6² |
+| 3,3 | 216 | 1^(-1) 2^(-1) 3³ 6³ |
+| 4,1 | 72 | 1^5 2^(-4) 3 6⁴ |
+| 4,4 | 72 | 1^(-4) 2^(-4) 3⁴ 6⁴ |
+
+Así el segundo criterio deja **únicamente 6A como
+forma de marco**, sin imponer su uniformidad por
+adelantado. No selecciona una de las 108 rotaciones
+concretas ni una de las cuatro completaciones;
+se construye un representante por completación con
+el polinomio derecho verificado en sus cuatro
+direcciones auxiliares, integral en Leech, y con
+red fija isométrica a la referencia M24 6A.
+
+La condición de permutación ordinaria sigue siendo
+un postulado sobre la interpretación de los bosones,
+nada más que una condición necesaria (no una
+demostración de que toda isometría con este marco
+pertenezca a M24 en la misma base). Pero ya no
+necesitamos escoger el número de ciclos como un
+ajuste: la positividad de sus multiplicidades y
+el giro derecho 1/6,1/3 lo fuerzan **dentro de este
+puente algebraico**.
+
+También se aclara la obstrucción a una identificación
+física directa: el giro g² original actúa trivial
+sobre las 20 direcciones izquierdas gauge del bulk,
+mientras la forma6A tiene sólo 12 direcciones fijas
+de g² en las 24 auxiliares. Con el par derecho activo,
+6A requiere un par izquierdo activo y dos A2 fijos
+izquierdos que giren: cuatro factores A2 izquierdos
+(ocho direcciones) adquieren rotación de orden3.
+El mismo giro físico sobre las raíces izquierdas no
+se puede conservar en un levantamiento6A. Hace falta
+una operación física adicional o una justificación
+de por qué la red positiva y la acción auxiliar
+codifican la dinámica relevante; no se ha probado
+una dualidad Lorentziana ni una elección de cuatro
+dimensiones de espacio-tiempo.
+
+En las mismas muestras de Leech comprobamos la fase
+del lift de red: p·g³p es par en la base integral,
+por lo que el lift estándar de orden6 no se dobla.
+El sistema lineal de signos admite un lift trivial
+en las subredes fijas de las potencias 1,2,3,6.
+Las energías de vacío oscilatorias de los giros
+positivos g,g²,g³ son respectivamente 5/6,2/3,1/2
+(por las formas de ciclo, sumando (d−1/d)/24 por
+ciclo), con orden por energía entero en cada caso.
+Es un control de level matching y lift del
+**Leech auxiliar**; no traslada automáticamente esta
+conclusión a una CFT de cuerda Lorentziana nueva.
+
+**Control negativo importante.** La condición de
+level matching por sí sola no selecciona 6A entre
+estos cinco perfiles. Sus energías de vacío son
+
+    h(g)=1/2+r/18+s/9,   h(g²)=(2r+s)/9,   h(g³)=1/2.
+
+En todos los cinco casos, 6h(g),3h(g²),2h(g³) son
+enteros. Construimos además un representante integral
+de cada perfil en una completación Golay de cada uno
+de los seis rayos (30 muestras); el lift estándar de
+signos existe y no dobla orden en todas. Las otras
+formas de marco con exponentes negativos no son
+excluidas por esta prueba de modularidad oscilatoria.
+Así queda identificado con precisión el supuesto
+adicional que hace falta explicar físicamente: la
+interpretación de ciclos de permutación ordinaria.

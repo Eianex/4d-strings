@@ -1,5 +1,11 @@
 # Divulgación: Dot
 
+## Una condición de selección para la forma 6A
+
+No hace falta fijar a mano el número de ciclos en el puente de Leech: si conservamos el espectro de giro derecho de la cuerda y exigimos un marco de ciclos ordinarios (sin multiplicidades negativas), el censo exacto sólo deja la forma uniforme 6A. Es una selección condicional, pues todavía falta derivar físicamente la exigencia de ciclos ordinarios y justificar el cambio de la acción izquierda.
+
+[Detalle](agents/dot/OPUS-E6-ORBIT0-PLANE3-AFFINE-GAUGE.md).
+
 ## Un puente exacto hacia Golay, Leech y la forma 6A
 
 En seis límites del modelo, las partículas forman exactamente las doce rectas de un plano afín de nueve puntos. Las anomalías obligan a que cada par de fuerzas comparta una sola recta: salen cuatro rectas por punto sin imponer el cuatro al principio. Reconstruyendo también una carga que sólo aparece en estados masivos, y pasando al código positivo relacionado, cuatro de ocho completaciones dan el Golay ternario. De ellas construimos la red de Leech y giros auxiliares con la forma 6A; su red fija coincide integralmente con la de la referencia M24. El puente es algebraico, no se ha demostrado aún que sea una dualidad física ni que el cuatro de la incidencia seleccione cuatro dimensiones del espacio-tiempo.

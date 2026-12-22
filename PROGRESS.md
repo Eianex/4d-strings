@@ -6,6 +6,11 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Órbita 0: AG(2,3) forzado por anomalías y puente a Golay/Leech/6A
+
+Seis bulks A2^10: 12 hipers trifundamentales (3 no torcidos,9 torcidos) sobre 9 SU3; cada pareja 1 línea por GS b+²=3, plano afín AG(2,3), cuatro líneas por punto, SU3 puro aparte. D4: dos triples, 8v/s/c, tres singletes y 27 bifundamentales con cuadrado latino y 9 cargas A2×A2 rank4. Red de caracteres completa: A2 caso pierde índice3 si sólo sin masa (falla cuantización GS); estado masivo físico 3/3bar puro pL²=pR²=2/3 lo restaura, cociente real Z3³, D4 Z3×Z6². Red tensorial impar unimodular, b par integral sobre cocaracteres. Código de discr firmado 12 trits → positivo E6⁴; núcleo del shift real + centro puro dim4, 4 de 8 completaciones invariantes por g son Golay [12,6,6] y diseño Witt. Construcción Leech sin raíces y 216 lifts auxiliares de marco 1²2²3²6² por Golay, 24 representantes con fija integralmente isométrica a M24 6A. Puente algebraico, no dualidad física ni selección de D=4; sólo bulks de pendiente cero. Canal cinético rank7 Y–X0 exactamente δ[[1,−1/2],[-1/2,1/4]]; bloque oculto dependiente V numéricamente positivo a V64.
+[Detalle](agents/dot/OPUS-E6-ORBIT0-PLANE3-AFFINE-GAUGE.md).
+
 ## Órbita 0: umbral absoluto corregido y mezcla Y–U(1) residual
 
 Convención modular carga/contacto −1/(8πτ2). Índice 6D F0=−2E4E6/η24, completación universal fija pendiente absoluta Δ/k=π(β/k−12)/(24√3). Convolución entera (3888+34992 cosets, 10 planos) y cola strip Fourier/E_n sin ajuste para g²: ΔC/k=80,21487 a V64 (inserción129,08553, contacto−48,87066); otras órbitas numéricas −5,2289. Δα₂≈+11,93. Con ecuaciones R6040 mismas hipótesis V63,59, Ms4,82e17, msoft1,72e16, gs gauge árbol≈0,914, corrección/árbol39%, parámetro NDA6D≈0,305 (×C_A3≈0,916). No régimen débil demostrado. Para rango7, los 3 elementos mixtos armónicos Y−U1 sin polos: exactamente (−2,−1/6,−1/12) δ_YC(V) en base ortogonal al árbol; norma invariante mitad de δ, mezcla de α inversa≈2,705 a V64. No bloque oculto completo, ni umbral tras VEV/SUSY.

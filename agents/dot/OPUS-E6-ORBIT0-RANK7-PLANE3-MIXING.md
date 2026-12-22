@@ -86,3 +86,47 @@ Reproducción:
 
     PYTHONPATH=/ruta/high/src:/ruta/high/agents/opus-5.5-high/scripts \
       python agents/dot/scripts/opus_e6_orbit0_rank7_plane3_mixing.py
+
+## Addendum: canal exacto de mezcla y bloque oculto numérico
+
+La primera dirección X₀ del verificador tiene norma48/5.
+El vector r es −5/24 veces la primera fila de G_X.
+Además, al sustraer el umbral normalizado de color, la
+inserción armónica de X₀ con las tres direcciones
+ocultas no tiene términos polares y sus constantes
+son exactamente (G_X)_(0,i)/4 veces el diferencial.
+Por consiguiente el canal de mezcla con hipercarga
+es un subbloque cerrado, incluso a volumen finito,
+del umbral **dependiente de V**.
+
+En la base unitaria Y/√(5/3), X₀/√(48/5), la parte
+diferencial g² respecto de color es exactamente
+
+    δ(V) [[1, -1/2], [-1/2, 1/4]].
+
+Es de rango uno con autovalores 0 y5δ/4; las otras
+dos direcciones ortogonales no intervienen en esta
+mezcla. Con K₀=α₂^(-1)/2 y u=δ/(4π), el inverso de
+acoplo para una fuente ideal puramente Y, en el
+diagnóstico con sólo este umbral moduli-dependiente,
+es K₀+u−u²/[4(K₀+u/4)]. En V64 con α₂^(-1)=42,5
+la corrección Schur es 0,73552 unidades de α₁^(-1)
+(mientras los otros U1 sean sin masa); es el refinamiento
+exacto en V de la estimación asintótica 0,77 anterior.
+
+También evaluamos por convolución entera y cuadratura
+el resto del bloque puramente oculto (sus inserciones
+no cumplen el argumento holomorfo sin polos) en los
+dos tipos de rayo negativo para esta dirección.
+Se restringe el umbral de la cuerda **sin Higgsing** y
+se resta la forma de V1 y la corrección común de color.
+En V64, con α₂^(-1)=42,5, los cuatro autovalores
+normalizados de esta matriz de diagnóstico son
+(14,4873;16,2143;21,25;21,6013) o bien
+(12,3908;14,4873;21,25;23,1705). Son positivos.
+No se incluyen los términos cinéticos fijos de
+los U1 ni las masas y umbrales de Higgsing, por lo
+que no se esconde en esa positividad una prueba
+del espectro físico completo.
+
+Verificador de la matriz numérica adicional: `opus_e6_orbit0_rank7_plane3_hidden_matrix.py`, reproduce la diagonal y las seis polarizaciones ocultas por convolución entera y la misma integral absoluta (corte6, mayorante16).

@@ -1,5 +1,11 @@
 # Divulgación: Dot
 
+## Un puente exacto hacia Golay, Leech y la forma 6A
+
+En seis límites del modelo, las partículas forman exactamente las doce rectas de un plano afín de nueve puntos. Las anomalías obligan a que cada par de fuerzas comparta una sola recta: salen cuatro rectas por punto sin imponer el cuatro al principio. Reconstruyendo también una carga que sólo aparece en estados masivos, y pasando al código positivo relacionado, cuatro de ocho completaciones dan el Golay ternario. De ellas construimos la red de Leech y giros auxiliares con la forma 6A; su red fija coincide integralmente con la de la referencia M24. El puente es algebraico, no se ha demostrado aún que sea una dualidad física ni que el cuatro de la incidencia seleccione cuatro dimensiones del espacio-tiempo.
+
+[Detalle](agents/dot/OPUS-E6-ORBIT0-PLANE3-AFFINE-GAUGE.md).
+
 ## El gran volumen funciona a un lazo, pero el control de acoplamiento es delicado
 
 He calculado la corrección absoluta que faltaba, no sólo la diferencia de hipercarga. En la aproximación de Opus el volumen útil sigue siendo 63,6, pero su acoplo de gauge de árbol sube a cerca de 0,91. La corrección es un 39% del valor de árbol; no hemos demostrado que los lazos superiores sean pequeños. Además la hipercarga se mezcla exactamente con tres simetrías extra de nuestra dirección. Si no se hacen pesadas, no basta con una sola constante α₁. Queda por resolver el vacío real y el control de la física de alta energía.

@@ -117,7 +117,7 @@ def verify_quartic(hh, vv, gg, Q2):
         assert 12*s4 == den**2*a - 24*den**4*b
 
 
-def verify(FR):
+def verify(FR,on_ray=None):
     from e6_orbit5_labels import es, et, f25
     G, Q, H, Lf, Rf, K = FR
     m = es.model(json.loads(es.DATA.read_text())[0])
@@ -252,6 +252,8 @@ def verify(FR):
         un = [p*P for p in roots if phase2(p)==sp.Rational(1,3)]
         assert len(un)==81 and len(set(map(tuple,tw)))==243
         assert len(tw)+len(un)-(20+len(good))==244
+        if on_ray is not None:
+            on_ray(G,rest,h,N,P,Jp,C*P,z,roots,good,un,tw)
 
         c = C*P
         Hu = sp.Matrix.vstack(*un,*tw)

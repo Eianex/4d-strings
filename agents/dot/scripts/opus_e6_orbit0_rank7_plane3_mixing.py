@@ -49,18 +49,23 @@ def verify(FR,M):
         for n,A in d.items():
             differential=(y*A*y.T)[0]/yn-(c*A*c.T)[0]/cn
             mixed=y*A*H.T
+            # The first hidden direction is an exact eigenchannel
+            # of the full hidden harmonic relative form.
+            xrow=H.row(0)*A*H.T-(c*A*c.T)[0]*hg.row(0)/cn
             if n<0:
-                assert differential==0 and not any(mixed)
+                assert differential==0 and not any(mixed) and not any(xrow)
                 # Record possible hidden-hidden poles. They are not
                 # needed for this harmonic mixed insertion.
                 if any(H*A*H.T-(c*A*c.T)[0]*hg/cn):
                     polars+=1
             if n==0:
                 assert mixed==differential*ratio
+                assert xrow==differential*hg.row(0)/4
                 C0+=differential!=0
     assert C0==45 and polars==6
     # The same bounded holomorphic modular-vector argument of the
     # exact threshold applies to each of the three mixed functions.
+    assert ratio==-sp.Rational(5,24)*hg.row(0)
     assert (ratio*hg.inv()*ratio.T)[0]/yn==sp.Rational(1,4)
     print("rank7 residual 4 U1: tree orthogonal Y and hidden basis",H)
     print("all polar mixed coefficients vanish; 45 constants ratio",ratio,

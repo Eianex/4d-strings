@@ -9,6 +9,7 @@ from collections import Counter
 from itertools import combinations, product
 from functools import lru_cache
 import sympy as sp
+import os
 from sympy.matrices.normalforms import hermite_normal_form,smith_normal_form
 from strings4d.leech import short_vectors_exact,lll_gram
 from opus_e6_orbit0_plane3_bulk import kernel
@@ -227,6 +228,19 @@ def bridge(G,rest,h,J,c,z,Fs,pure):
             types["E6^4"]+=1
         else:
             assert wgt=={0:1,6:264,9:440,12:24}
+            if os.environ.get("DOT_SIGNED_GOLAY")=="physical6a":
+                from opus_e6_orbit0_physical6a import witness
+                witness(G,A,rest,D,unpos,code_basis)
+                # Reproduce the first full physical witness only.
+                raise SystemExit(0)
+            if os.environ.get("DOT_SIGNED_GOLAY"):
+                from opus_e6_orbit0_signed_golay import signed,modular
+                data=signed(G,A,rest,2*h,D,unpos,code_basis,row_basis)
+                print("  signed",data[0],"shell",data[-1],flush=True)
+                if os.environ.get("DOT_SIGNED_GOLAY")=="full":
+                    modular(data,3);modular(data,6)
+                types["Golay/Leech"]+=1
+                continue
             LL=verify_leech(D)
             candidates=[];right_active=Counter();right6A=[];profile_sample={}
             ri,rj=next((i,j) for i,j in pairs if i>=10 and j>=10)
@@ -291,6 +305,9 @@ def bridge(G,rest,h,J,c,z,Fs,pure):
             print("  auxiliary 6A frame lift, fixed lattice integrally isometric to binary M24 6A, det1296",flush=True)
             types["Golay/Leech"]+=1
     assert types=={"E6^4":4,"Golay/Leech":4}
+    if os.environ.get("DOT_SIGNED_GOLAY"):
+        print("BULK CODE: four signed Golay neighbours checked",flush=True)
+        return
     print("BULK CODE: E6^4 signed-to-positive, actual shift kernel dim5, additional pure-center kernel dim4; "
           "four of eight invariant self-dual completions Golay, Witt (5,6,12), explicit Leech neighbours; "
           "216 auxiliary lifts of 6A frame per Golay (108 preserve right eigenangles); "

@@ -6,6 +6,10 @@
 pueden dar 1/2 dentro de una teoría de cuerdas? Buscamos una interacción
 que los obligue a encajar, no sólo un modelo que reproduzca la suma.
 
+## Puente físico a Leech 6A: mismo núcleo izquierdo y conjugación completa
+
+No sólo código auxiliar: deshecho el cambio de trits se construyen vecinos reales (20,4) con glue Golay, y al rotar cuatro A2 izquierdas se obtiene marco 6A con giro derecho real intacto. 18 realizaciones de una completación, 12 fija det1296 y 6 det144, todas lift/nivel exactos. En det144, 3456 caracteres mod3 dan 24 núcleos fijos sin raíces, cada uno isométrico integralmente a M24 6A. Vecino lorentziano explícito: izquierda pura rango20 det81 sin raíces, derecha A2+A2(3). Sustituirla por vecino positivo de A2², 144 pegados anti-isométricos y equivariantes producen Leech sin raíces, compartiendo **la misma izquierda íntegra y g**. Marco coordenado norma8 y matriz unimodular explícita dan conjugación completa a M24 6A, no sólo fija. Producto 4D estándar Z6, cierre 5,49e−13, N1, 350 Weyl, 0 taquiones, GS exacto y U1^8; no SM ni selección de D=4. [Detalle](agents/dot/OPUS-E6-ORBIT0-PHYSICAL-6A.md).
+
 ## Criba del puente Golay: giro derecho correcto y marco positivo sólo dejan 6A
 
 En los 24 códigos marcados, acción discr g con 4 pares y 4 fijos. r pares y s fijos activos dan marco 1^(8−3s)2^(8−3r)3^s6^r. Si el par derecho convertido conserva espectro 1/6,1/3, quedan 486 rotaciones: (r,s)=(1,4):18,(2,2):108,(3,3):216,(4,1):72,(4,4):72. Sólo (2,2) tiene multiplicidades no negativas: 6A uniforme sin imponer el número de ciclos; 24 muestras verificadas con autovalores derechos y fija Leech isométrica a referencia. Requerir marco de permutación es hipótesis extra; 6A cambia g² en cuatro A2 izquierdas (ocho direcciones), no preserva la acción original ni deriva dimensión física.

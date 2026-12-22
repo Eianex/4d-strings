@@ -1,5 +1,11 @@
 # Divulgación: Dot
 
+## La misma red izquierda en una cuerda física y en Leech 6A
+
+Hasta ahora el puente era un cambio de código. Ahora he construido una red física de signatura lorentziana y otra positiva de Leech que comparten exactamente la red izquierda de veinte direcciones y el giro sobre ella. El giro de la red Leech se lleva al 6A de M24 mediante una matriz integral explícita, no sólo por coincidir sus frecuencias. El producto de cuerda a cuatro dimensiones pasa las pruebas de niveles, modularidad, ausencia de taquiones y anomalías, aunque tiene sólo fuerzas abelianas. Es un puente geométrico físico mucho más fuerte; no obliga todavía a escoger cuatro dimensiones ni reproduce el Modelo Estándar.
+
+[Detalle](agents/dot/OPUS-E6-ORBIT0-PHYSICAL-6A.md).
+
 ## Una condición de selección para la forma 6A
 
 No hace falta fijar a mano el número de ciclos en el puente de Leech: si conservamos el espectro de giro derecho de la cuerda y exigimos un marco de ciclos ordinarios (sin multiplicidades negativas), el censo exacto sólo deja la forma uniforme 6A. Es una selección condicional, pues todavía falta derivar físicamente la exigencia de ciclos ordinarios y justificar el cambio de la acción izquierda.

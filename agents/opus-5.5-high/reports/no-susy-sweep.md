@@ -34,7 +34,7 @@ N_b − N_f incluye los 4 estados de gravedad, dilatón y axión. "Lecturas" son
 * 3099, 607 y 42 sí tienen soluciones con k_Y = 10/3, siempre con estados de carga fraccionaria. El mínimo de fermiones de ese tipo, entre todas las soluciones, es 140, 192 y 152 (lecturas (1,0) y (1,2) del 42).
 * La lectura (1,3) del 42 tiene soluciones sin cargas fraccionarias, pero con k_Y = 58/3.
 * La búsqueda de Y es completa salvo dos avisos: cubre un SU(2) débil por factor (no los diagonales), y en las familias con direcciones libres se ha mirado el punto de menor k_Y.
-* La hipercarga 6Y = (0,0,0,0,−3,−4,1,−2,5,−1,−6,0,0,0) está comprobada en el 610. **En las mismas coordenadas solo vale también para el 622.** En el 624 da una sola familia neta. Las demás copias del 610 llevan la misma hipercarga, pero transformada por el mapa de la sección 4. En el 629 y el 3099 no sirve tal cual; tienen las suyas.
+* La hipercarga 6Y = (0,0,0,0,−3,−4,1,−2,5,−1,−6,0,0,0) está comprobada en el 610. **En las mismas coordenadas solo vale también para el 622**, entre los 26 representantes con espectro propio calculado (los otros 14 se han tratado por su equivalente de Weyl). En el 624 da una sola familia neta. Las demás copias del 610 llevan la misma hipercarga, pero transformada por el mapa de la sección 4. En el 629 y el 3099 no sirve tal cual; tienen las suyas.
 
 ## 3. Qué parejas pueden ganar masa
 

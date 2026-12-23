@@ -1091,3 +1091,113 @@ def test_r6112_r6117_model_s5():
     assert list(norm * on) == [-x for x in raw["S5c"]["higgs"]["certificate"]["6 Tr q"]]
     assert v["W"] is None and v["generic coefficients, v = 0.4"]["u d d"] == 0
     assert v["lowest order"]["Q d L"] == 1 and v["lowest order"]["Q u Hu"] == 2
+
+
+def test_r6118_r6123_quartic_and_top():
+    """Stored quartics of P and 2532; the order-2 top coupling of S5c on a coarse grid; running."""
+    import math
+
+    import numpy as np
+    _program()
+    import e6_top_running as run
+    import e6_top_s5c as top
+    raw = json.loads(top.DATA.with_name("e6_quartic_ec.json").read_text())
+    rows = raw["P [m_3/2 / M_s, lambda + lambda', 2 |mu|]"]
+    total = [a - b for _, a, b in rows]
+    assert max(total) < 0 and total == sorted(total, reverse=True)
+    fit = np.polyfit([1 / m for m, *_ in rows], [math.log(-x) for x in total], 1)
+    assert -2 < fit[0] < -1.4
+    half = next(v for k, v in raw.items() if k.startswith("2532: half sums"))["nu wins"]
+    assert min(half["25"]) < 3 * min(min(half[k]) for k in ("41", "43", "45")) < -12
+    exp, lit = top.z3()
+    assert np.allclose(exp, lit, atol=1e-9)
+    j1, j3 = top.d4()
+    assert abs(sum(c**2 for c in j1.values()) - 1) < 1e-12
+    assert np.allclose([abs(c) ** 2 for c in j3.values()], 1 / 6) and len(j3) == 6
+    data = json.loads(top.DATA.read_text())
+    light = [r for r in data["couplings"] if r["sectors (a, b)"][2] == [2, 1] and "I" in r]
+    assert len(light) == 4 and not any(r["massless exchange"] for r in light)
+    assert [r["fields"] for r in light if all(r["s, s' on in V"])] == [[124, 147, 107, 35, 137]]
+    table = top.unpack(data["tables"][0])
+    assert top.periods(table) < 1e-6 and top.patches(table)[1] < 1e-5
+    value = abs(top.integral(table, (4, 10, 12, 8)))
+    assert abs(value / 78.286 - 1) < .02
+    assert abs(78.286 / 4 / math.pi**2 - run.C5) < 1e-3
+    size = data["alpha' |v|^2 in V"]
+    assert abs(math.sqrt(size[1] * size[7]) - run.VACUA["V"]) < 1e-4
+    mssm = [(1e3, run.MSSM - run.SM)]
+    adj = 2 * run.OCTET + 2 * run.TRIPLET + run.XY
+    a, b = run.unify(lambda ms: mssm), run.unify(lambda ms: [*mssm, (3e12, adj)])
+    assert abs(a["sin^2"] - .2137) < 1e-3 and abs(a["alpha_s"] - .234) < 2e-3
+    assert abs(b["sin^2"] - .2316) < 1e-3 and abs(b["alpha_s"] - .1203) < 2e-3
+    pole = [run.top(run.C5 * g**3 * run.VACUA["V"], [*mssm, *x], ms)[1] for g, ms, x in (
+        (.9949, 5.243e17, []), (1.495, 7.878e17, [(2.218e12, adj - run.TRIPLET),
+                                                 (3.641e12, run.TRIPLET)]))]
+    assert abs(pole[0] - 62) < 1 and abs(pole[1] - 163.4) < 1
+
+
+def test_r6124_r6127_scalar_masses_of_2532():
+    """Masses of the theta^3 scalars from the stored nodes, the D-flat u^c pair, the contacts that
+    any mass for the pairs allows, and the coupling of B-L."""
+    import numpy as np
+    _program()
+    import e6_fi_2532 as fi
+    import e6_proton_masses_2532 as pm
+    import e6_scalar_masses_2532 as sm
+    m = fi.model()
+    mass = sm.masses(m)                                  # half of the units of g_a^2
+    order = sorted(mass, key=lambda i: mass[i]["m2"])
+    assert len(mass) == 28 and order[:3] == [292, 228, 276]
+    assert np.allclose([2 * mass[i]["m2"] for i in order[:3]], [-52.7, -47.4, -44.5], atol=.1)
+    assert max(2 * v["tail error"] for v in mass.values()) < 6
+    flat = sm.vacuum(m, mass, [(i, i) for i in mass])
+    assert flat[0] == -np.inf and flat[1]["D-flat"] == {228: .5, 292: .5}
+    # (T, W): twice L minus d is QQQL, L minus d is QL u* d*
+    d, pair, wt = np.array([24, -2]), np.array([24, 2]), {}
+    for k in "QudL":
+        q = np.array([m.F[i]["q"] for i in m.f[k] if m.F[i]["k"] == fi.FAMILY[k]])
+        wt[k] = np.round(q @ np.array([m.gi @ m.trace, fi.U1["W"]]).T)[0]
+    assert (3 * wt["Q"] + wt["L"] == 2 * pair - d).all()
+    assert (wt["Q"] + wt["L"] - wt["u"] - wt["d"] == pair - d).all()
+    x = pm.x_coupling(m)
+    assert np.allclose([x["k_Y"], x["k_B-L"], x["k_X"]], [10 / 3, 16 / 3, 16 / 5])
+    data = json.loads(pm.DATA.read_text())["sets"]
+    assert data["example 1"]["massless pairs QudLe"] == [0, 0, 1, 1, 1]
+    assert data["example 1"]["contacts of massless fields"] == []
+    assert data["A + (1,0)"]["neutral fermions, massless, massless with nu^c"][2] == 0
+
+
+def test_r6128_r6133_s5c_at_a_high_scale():
+    """Adjoint masses and charm of V; the couplings, Higgs and top with everything at m_S; the
+    top coefficient with the independent integrand on a small sample."""
+    import numpy as np
+    _program()
+    import e6_charm_running as charm
+    import e6_high_scale as hs
+    import e6_top_recheck as rc
+    assert abs(charm.sympy_check()) == 1                                # |m_A| = m_3/2
+    data = json.loads(charm.DATA.with_name("e6_charm_s5c.json").read_text())
+    assert all("W is not" in v for v in list(data["R symmetry"].values())[:3])
+    assert abs(data["(y_c / y_t) / |zeta|, l = 0"] - 1.62) < .01
+    for key in ("charm slope: |conjugate|, |holomorphic|",):
+        assert data[key][0] < 1e-3 * data[key][1]
+    low = hs.standard(173.34, 125.15, .1184)(np.log(1.2209e19))         # 1307.3536, eq. (61)
+    assert np.allclose(low[:4], [.6154, .5055, .4873, .3825], atol=1e-3)
+    assert abs(low[4] + .0143) < 1e-3
+    r = hs.solve(n=8, lo=1e7, hi=1e14)
+    assert 6e8 < r["m_S"] < 9e8 and abs(r["alpha_3 predicted"] - .098) < .001
+    far = hs.run(1e12)
+    assert far["d12"] < -4 and abs(far["d32"]) < .4
+    tan = hs.higgs(r["m_S"])["no mixing"][1]
+    assert abs(tan - 1.466) < .01
+    assert abs(hs.higgs_mass(r["m_S"], tan) - hs.MH) < .01
+    need = hs.run(r["m_S"], tan)
+    assert abs(need["y_t(M_s)"] / hs.C5 / need["g_st"] ** 3 / hs.SS - .80) < .02
+    vac = json.loads(hs.DATA.with_name("e6_high_scale_vacuum.json").read_text())
+    mass, yuk = np.array(vac["Hu L"]), np.array(vac["L Hu N, light Hu"])
+    light = [i for i in range(mass.shape[1]) if (mass[:, i] < 0).all()]
+    assert light == [0, 1] and all((yuk[i] == 0).sum() == 1 for i in light)
+    args, c = rc.setup()
+    assert abs(c - 18**-.5) < 1e-9 and rc.jumps(args) < 1e-6
+    z, err, bad = rc.integrate(args, 30000)
+    assert bad == 0 and abs(abs(z) * c - 78.29) < 4 * err * c < 30

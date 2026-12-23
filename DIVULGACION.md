@@ -1,6 +1,145 @@
 # Divulgación: Opus
 
-## Lo último (23 de diciembre, segunda entrada): tres modelos a los que no les sobra ninguna fuerza
+## Lo último (23 de diciembre, quinta entrada): cinco medidas, cuatro ajustes y una que se resiste
+
+**En una frase.** Si las partículas que faltan pesan unos mil millones de veces más que un protón, en nuestro modelo S5c se pueden ajustar a la vez el top y el Higgs, pero la fuerza fuerte sale un poco floja.
+
+**Por qué pensar en masas tan grandes.** La supersimetría dice que cada partícula tiene una pareja. Se buscaron en el LHC, que llega a unos miles de GeV, y no aparecieron. (Un GeV es más o menos la masa de un protón.) Una salida es que existan, pero pesen muchísimo más. Llamemos m_S a esa masa.
+
+**La pista del Higgs.** El campo de Higgs tiene una energía propia con dos términos. El segundo es λ · φ⁴, donde φ es el valor del campo y λ dice cuánto se resiste a crecer. Con la masa medida del Higgs, 125,2 GeV, λ vale 0,126 a nuestras energías.
+
+Pero λ cambia con la energía, sobre todo por culpa del top, que lo empuja hacia abajo. Con los valores medidos llega a cero cerca de 3·10¹⁰ GeV. Y la supersimetría exige justo eso, un λ pequeño, si las dos copias del Higgs que necesita pesan casi lo mismo. *Es una idea conocida, publicada hacia 2012.* En S5c las dos copias son gemelas de nacimiento, así que encaja de forma natural.
+
+**Las tres fuerzas.** Cada fuerza tiene una intensidad α. Se suele mirar 1/α: cuanto mayor, más floja la fuerza. A la energía de la cuerda las tres deberían coincidir. Con todo lo nuevo a una masa m_S = 7·10⁸ GeV queda así:
+
+| fuerza | 1/α a la energía de la cuerda |
+|---|---:|
+| hipercarga | 8,9 |
+| débil | 8,9 |
+| fuerte | 7,2 |
+
+Son las fuerzas medidas, llevadas hasta allí. Las dos primeras coinciden porque elegimos m_S para eso. La tercera se queda 8,9 − 7,2 = 1,7 por debajo. Visto al revés, si obligamos a que las tres sean iguales arriba y bajamos al laboratorio, el modelo dice α₃ = 0,098 y se mide 0,118.
+
+**La cuenta honesta.** Tenemos cinco medidas: tres fuerzas, el top y el Higgs. Hemos elegido cuatro números para que encajen: m_S, la intensidad de la cuerda, el reparto entre los dos Higgs y el tamaño de unos campos encendidos. Cinco menos cuatro es una. **Solo hay una predicción de verdad, y falla.**
+
+Entonces, ¿por qué nos interesa? Por dos razones:
+
+- el tamaño de campos que pide el top, 0,044, se parece al que ya tenía nuestro candidato V, 0,051. Nadie lo ajustó para eso;
+- el fallo es de los que una corrección de la propia cuerda puede tapar. Esa corrección existe y no la hemos calculado.
+
+**El elefante en la habitación.** En física cuántica, una partícula como el Higgs recoge contribuciones de todo lo pesado que toca. Con m_S = 10⁹ GeV, su masa² recibe algo como 10¹⁸, y tiene que quedar en unos 10⁴. Hay que cancelar 10¹⁸/10⁴ = 10¹⁴: dos números que coinciden en 14 cifras. Es como que dos personas digan al azar el mismo número de 14 cifras. Este modelo no lo explica.
+
+**Qué más sabemos.**
+
+| pregunta | estado |
+|---|---|
+| ¿es correcto el 1,983 de la entrada del top? | ✅ rehecho desde cero: 1,976 ± 0,009 |
+| ¿encajan el top y el Higgs a la vez? | ✅ sí, ajustando dos números |
+| ¿encajan las tres fuerzas? | ❌ no, por poco |
+| ¿sale bien el quark charm en V? | ❌ trae quarks extra que estropean las fuerzas |
+| ¿y los neutrinos? | ❌ salen cientos de veces demasiado pesados en V |
+| ¿está a salvo el protón? | más que antes, pero depende de un término que falta calcular |
+| ¿y la materia oscura? | se pierde el candidato clásico |
+
+*Las fuerzas y el 1,983 están comprobados con código. El top, el Higgs, los neutrinos y el protón son argumentos físicos con números.*
+
+**Qué viene.** Calcular la corrección de la cuerda para cada fuerza. Necesitamos que baje el 1/α de la fuerte entre 1,2 y 1,8 sin separar las otras dos. Si va al revés, esta versión del modelo se acaba.
+
+**Para leer más.** arXiv:1206.2655 (Ibáñez y otros) y 1108.6077 (Giudice y Strumia), sobre el Higgs y la supersimetría a gran escala.
+
+## 23 de diciembre (cuarta entrada): cómo saber si un universo se cae, y por qué apartamos el 2532
+
+**En una frase.** Hemos aprendido a calcular enteras las masas de unos campos que deciden si un modelo es estable. Al probarlo con el 2532, el color no aguanta.
+
+**Qué es una masa² negativa.** Imagina una canica en el centro de una superficie. La altura es la energía, V, y la distancia al centro es el valor φ de un campo. Cerca del centro,
+
+V = m² · φ²
+
+- Si m² es positiva, la superficie es un cuenco y la canica se queda en φ = 0.
+- Si m² es negativa, es la cima de una colina. La canica rueda y el campo se enciende en todo el espacio.
+
+Rodar no siempre es malo. El Higgs hace justo eso, y gracias a ello el electrón tiene masa. Lo que importa es **qué carga lleva el campo que rueda**. Si lleva carga eléctrica, el fotón gana masa. Si lleva color, los gluones ganan masa y la fuerza que une los protones deja de ser la que conocemos.
+
+**Qué hemos calculado.** En estos modelos, muchas masas son cero en la primera cuenta. El valor sale de las correcciones cuánticas: un campo emite y reabsorbe otras partículas, y eso cambia su masa. En una cuerda hay infinitas vibraciones posibles. Hemos conseguido sumarlas todas para 28 tipos de campo.
+
+| campo del 2532 | masa² | si rueda |
+|---|---:|---|
+| dos parecidos al quark up | **−53 y −47** | se rompe el color |
+| uno neutro | −45 | nada grave |
+| dos parecidos al electrón | −40 | el fotón gana masa |
+| uno parecido al Higgs | −38 | se rompe la fuerza débil, a una energía demasiado alta |
+
+Las unidades son las del cálculo; importan el signo y el orden. El error es de unas 5 unidades.
+
+**Por qué los dos primeros no se frenan.** Encender un campo con carga cuesta energía. Pero estos dos tienen cargas opuestas, y encendidos a la vez se compensan: +q − q = 0. Es una cuesta abajo sin freno. *Comprobado con código en la primera aproximación cuántica y en una forma concreta del espacio interno.*
+
+**Una fuerza que habríamos notado.** El 2532 tiene además una fuerza que siente B − L, el número de bariones menos el de leptones. Un neutrón tiene B − L = 1 − 0 = 1. Un protón con su electrón tiene 1 − 1 = 0. Por eso dos materiales con distinta proporción de neutrones caerían de manera distinta.
+
+El satélite MICROSCOPE comparó la caída de titanio y platino, y no vio diferencia. De ahí sale un límite: esa fuerza tiene que tener una carga menor que 0,9 · 10⁻²⁴ veces la del electrón. En el modelo sale mayor que la del electrón. No es un desacuerdo pequeño: sobran 24 ceros. Para salvarlo hay que apagar la fuerza, y en el 2532 no hemos encontrado la forma de hacerlo sin gastar energía.
+
+**Entonces, ¿se acabó el 2532?**
+
+| pregunta | estado |
+|---|---|
+| ¿es estable en su punto de partida? | ❌ no, a un lazo y en el punto calculado |
+| ¿sabemos dónde termina la caída? | no |
+| ¿tiene tres familias con cargas correctas? | ✅ sí, eso no cambia |
+| ¿merece ser nuestro candidato principal? | no; lo dejamos aparte |
+
+**Qué viene.** P2, un modelo emparentado con P. Una fórmula aproximada dice que en él solo rueda un campo neutro, que es lo que queremos. Vamos a comprobarlo con la cuenta entera.
+
+**Referencia.** P. Fayet, *MICROSCOPE limits on the strength of a new force*, [arXiv:1809.04991](https://arxiv.org/abs/1809.04991).
+
+## 23 de diciembre (tercera entrada): el primer número para la masa del top
+
+**En una frase.** Hemos calculado por primera vez cuánto pesa el quark top en uno de nuestros modelos: entre 50 y 165 GeV, según dónde estén unas partículas de más. El real pesa 172,6 GeV.
+
+**De qué depende la masa de un quark.** El campo de Higgs vale v = 174 GeV en todo el espacio. Cada quark lo siente con una fuerza distinta, un número y. Su masa es el producto:
+
+m = y · v
+
+Para el top, y es casi 1. Para el electrón es unas 300.000 veces menor. El Modelo Estándar no explica esos números: los mide y los apunta. En una teoría de cuerdas deberían salir de la geometría.
+
+**Qué hemos calculado.** En S5c el top no toca al Higgs directamente. Necesita la ayuda de otros dos campos que están encendidos en todo el espacio, s y s′. Se juntan cinco cosas en un punto: las dos mitades del top (izquierda y derecha), el Higgs, s y s′. La cuenta da
+
+y = 1,983 · g³ · s · s′
+
+- g es la intensidad de la cuerda, un número cercano a 1;
+- s y s′ son los tamaños de esos dos campos, medidos en unidades de la cuerda;
+- 1,983 es lo nuevo: sale de sumar todas las maneras en que cinco cuerdas pueden unirse.
+
+En nuestro mejor candidato, el vacío V, s y s′ valen 0,225 cada uno. Su producto es 0,225 · 0,225 = 0,0506. Si g = 0,995, entonces y = 1,983 · 0,985 · 0,0506 = 0,099.
+
+*El 1,983 está comprobado con código: el resultado no cambia al hacer la cuenta desde cuatro puntos distintos. También probamos el método con un caso publicado, y coincide.*
+
+**De la cuerda al laboratorio.** Ese 0,099 vale a la energía de la cuerda, unas 10¹⁵ veces mayor que la del LHC. Al bajar, la fuerza de color hace crecer y. Llega a unos 0,34 y la masa sale de unos 60 GeV. Es un tercio de la real.
+
+**La pista.** Hay otro problema que parecía no tener relación. Las tres fuerzas, fuerte, débil e hipercarga, deberían tener una intensidad común a la energía de la cuerda. Si bajamos desde ahí con todas las partículas de más muy pesadas, la fuerte sale el doble de lo medido.
+
+Pero V deja sin masa unas cuantas partículas: parientes del gluón y de los bosones W, y una pareja rara de quarks. Les dimos a todas la misma masa y buscamos cuál haría encajar las fuerzas:
+
+| | sobrantes muy pesados | sobrantes a 3·10¹² GeV | medido |
+|---|---:|---:|---:|
+| intensidad de la fuerza fuerte | 0,23 | **0,120** | 0,118 |
+| ángulo que mezcla la débil y la hipercarga | 0,214 | **0,2316** | 0,2312 |
+
+Elegimos un número y encajaron dos. Y pasó algo más. Con esas partículas ligeras, g sube de 1,0 a 1,5. Como y crece con g³, y 1,5³ = 3,4, el acoplo del top se multiplica por más de tres. La masa del top pasa a **148–165 GeV**.
+
+**Qué tomarse en serio y qué no.**
+
+| pregunta | estado |
+|---|---|
+| ¿sabemos calcular el acoplo del top? | ✅ sí, en un punto especial del espacio interno |
+| ¿las fuerzas y el top mejoran con el mismo cambio? | ✅ sí |
+| ¿es una predicción de la masa del top? | ❌ no: el error es de unos 30 GeV y V no está demostrado |
+| ¿por qué pesarían 3·10¹² GeV esas partículas? | sin calcular |
+| ¿y el quark charm? | sin calcular; en V es más ligero que el top porque necesita ayuda extra |
+
+**Mientras tanto, en los otros modelos.** El modelo P tiene una bajada en su energía, y ahora sabemos que se apaga muy deprisa cuando la supersimetría está poco rota. Sigue vivo. El 2532 va peor: cae, y al caer se enciende también algo con carga eléctrica. Eso daría masa al fotón, y la luz no viajaría como la conocemos. *Comprobado con código en la primera aproximación.*
+
+**Qué viene.** El charm. Su masa en V depende de cuánto se aparta el espacio interno de su forma más simétrica, y ahora tenemos la herramienta para calcularlo.
+
+## 23 de diciembre (segunda entrada): tres modelos a los que no les sobra ninguna fuerza
 
 **En una frase.** En el modelo S había una fuerza de más imposible de quitar. En tres modelos nuevos sí se puede quitar, y uno de ellos, S5c, se acerca bastante a lo que buscamos.
 

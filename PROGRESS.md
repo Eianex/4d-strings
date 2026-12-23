@@ -4,6 +4,81 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 23 de diciembre de 2026 (quinta entrada) · Frente B: el top y el Higgs encajan a la vez en S5c, y la fuerza fuerte se queda a un paso
+
+**La idea.** Nadie ha visto superpartículas. Quizá pesan muchísimo más de lo que alcanza el LHC. En S5c hay además unas partículas sobrantes que deberían pesar más o menos lo mismo que ellas. Hemos puesto todo a una sola masa, m_S, con el Modelo Estándar solo por debajo. Y hemos preguntado si salen a la vez las tres fuerzas, la masa del top y la del Higgs.
+
+**Qué salió.**
+- **No hay solución completa, pero falta una sola cosa (R6131).** Dos de las fuerzas se encuentran si m_S ronda 10⁹ GeV. La tercera, la fuerte, sale 0,10 y se mide 0,118. *Comprobado con código, sin las correcciones propias de la cuerda.*
+- **El top y el Higgs sí encajan a esa misma masa (R6132).** Los campos encendidos que hacen falta se parecen a los del candidato V: 0,044 frente a 0,051. *Argumento físico con números.*
+- **La masa de 10¹² GeV era un ajuste (R6128).** Una simetría de V prohíbe la masa de esas partículas mientras no se rompa la supersimetría. *Deducido con cuentas exactas; el tamaño es un argumento físico.*
+- **V choca con el quark charm (R6130).** Si el charm pesa lo que debe, aparecen quarks extra que estropean la unión de las fuerzas. *Comprobado con código, con las superpartículas en el TeV.*
+- **Los neutrinos salen demasiado pesados en V (R6133).** Unos 200 eV en un caso típico, cuando el límite está por debajo de 1 eV. *Estimación.*
+- **El 1,983 del top aguanta.** Otra cuenta, escrita desde cero, da 1,976 ± 0,009. *Comprobado con código.*
+
+| con todo a m_S | sale | medido | ¿ajustado? |
+|---|---:|---:|---|
+| dos fuerzas iguales | m_S = 0,4–1,3·10⁹ GeV | – | sí: m_S y la intensidad de la cuerda |
+| masa del Higgs | 125,2 GeV | 125,2 | sí: con tan β, el reparto entre los dos Higgs |
+| masa del top | 172,6 GeV | 172,6 | sí: con el tamaño de los campos encendidos |
+| **fuerza fuerte, α₃** | **0,097–0,103** | **0,118** | **no: falla** |
+
+**Qué significa.** Cinco datos y cuatro números ajustados: queda una predicción, y falla por un 13–21 % a la escala de la cuerda. Las correcciones de la cuerda podrían taparlo, pero no están calculadas. Lo interesante es que las fuerzas, el Higgs y una estimación de la fuerza oculta señalan la misma zona, entre 10⁹ y 10¹⁰ GeV.
+
+**El precio.** Un Higgs tan ligero al lado de partículas de 10⁹ GeV exige que dos números enormes se cancelen con 14 cifras. Este escenario no explica por qué.
+
+**Qué viene.** Calcular esas correcciones de la cuerda en S5c. Si no van en la dirección correcta, esta versión de S5c queda descartada.
+
+**Registro:** R6128 a R6133; notas en R6116, R6121 y R6122. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 78 y 79. Informes: [masa intermedia, top y charm](agents/opus-5.5-high/reports/charm-s5c.md) y [superpartículas a gran escala](agents/opus-5.5-high/reports/high-scale-susy.md).
+
+## 23 de diciembre de 2026 (cuarta entrada) · Frente B: masas exactas en el 2532; el modelo queda apartado
+
+**La idea.** Un vacío es estable si ningún campo quiere encenderse solo, es decir, si ninguna masa² es negativa. Hasta ahora estimábamos esas masas con fórmulas parciales. Ahora sabemos calcularlas enteras, con todas las vibraciones de la cuerda, para uno de los grupos de escalares del modelo.
+
+**Qué salió.**
+- **El 2532 rompe el color (R6124).** De 28 tipos de escalar calculados, los dos con masa² más negativa tienen carga de color, como un quark up. Sus cargas son opuestas y se compensan, así que nada los frena. *Comprobado con código, a primera aproximación cuántica y en un punto del espacio interno.*
+- **El signo que faltaba (R6125).** Una carga que no suma cero empuja a unos campos hacia arriba y a otros hacia abajo. El sentido es el habitual de los libros. *Deducido a mano, con la pieza clave comprobada por código.*
+- **Una fuerza que no puede existir (R6127).** Si el 2532 no rompe B − L (bariones menos leptones), queda una fuerza de largo alcance más intensa que la eléctrica. Los experimentos la limitan a 10⁻²⁴ veces la eléctrica. *Acoplo calculado con código; límite publicado, arXiv:1809.04991.*
+- **Protón o partículas sobrantes (R6126).** Con las dos cargas principales no se puede proteger el protón y a la vez dar masa a lo que sobra. Con todas las reglas hay casos intermedios, pero ninguno de los hallados está equilibrado. *Comprobado con código; la búsqueda no es completa.*
+
+| escalar del 2532 | masa² (unidades del cálculo) | si se enciende |
+|---|---:|---|
+| dos tipo quark up | **−53 y −47** | rompe el color |
+| neutro | −45 | nada grave |
+| dos tipo electrón | −40 | el fotón gana masa |
+| tipo Higgs | −38 | rompe la fuerza débil a una escala enorme |
+
+**Qué significa.** Apartamos el 2532 como vacío estable cerca de su punto de partida. No está demostrado que caiga a un sitio malo: no sabemos dónde acaba. Lo que gana la investigación es el método, que sirve para otros modelos.
+
+**Lo que corregimos.** En R6078 comparábamos dos masas en unidades distintas, con un factor 2 entre ellas. La conclusión de entonces, que faltaba calcular el resto, sigue bien.
+
+**Qué viene.** Usar el método en P2, un pariente del modelo P en el que, según una fórmula aproximada, solo se enciende un campo neutro.
+
+**Registro:** R6124 a R6127; corregido R6078. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 77. Informe: [masas de los escalares del 2532](agents/opus-5.5-high/reports/scalar-masses-2532.md).
+
+## 23 de diciembre de 2026 (tercera entrada) · Frente B: primer tamaño calculado para la masa del top, y una pista que une dos problemas
+
+**La idea.** Hasta ahora sabíamos qué masas permite cada modelo, pero no cuánto valen. En S5c hemos calculado por primera vez un número: la fuerza con la que el quark top siente al Higgs. Luego la hemos llevado hasta las energías que medimos.
+
+**Qué salió.**
+- **El acoplo del top (R6121).** Intervienen cinco campos a la vez: dos trozos del top, el Higgs y dos campos encendidos. Vale 1,983 · g³ por el tamaño de esos dos campos, con g la intensidad de la cuerda. *Comprobado con código por varios caminos, en un punto especial del espacio interno.*
+- **La masa del top (R6122).** Con los campos del candidato V sale entre 50 y 62 GeV si todas las partículas sobrantes pesan lo máximo. Si algunas son más ligeras, entre 148 y 165 GeV. La medida es 172,6 GeV. *Argumento físico con números: V no está demostrado.*
+- **Las tres fuerzas (R6123).** Si todo lo sobrante pesa lo máximo, no encajan: la fuerza fuerte sale el doble de intensa de lo medido. Con las partículas que V deja ligeras, puestas a 3·10¹² GeV, encajan las tres. *Comprobado con código a primera aproximación; esa masa la hemos ajustado, no deducido.*
+- **El modelo P aguanta mejor (R6118).** Su bajada es algo mayor de lo que dijimos, pero se apaga muy deprisa al reducir la rotura de supersimetría. *Comprobado con código.*
+- **El 2532, peor (R6119, R6120).** Aunque caiga primero por los campos neutros, después quieren encenderse dos con carga eléctrica y dos con color. El fotón no está a salvo. *Comprobado con código a cuarto orden.*
+
+| en S5c con V | sobrantes muy pesados | sobrantes a unos 10¹² GeV | medido |
+|---|---:|---:|---:|
+| masa del top (GeV) | 50–62 | **148–165** | 172,6 |
+| fuerza fuerte, α₃ | 0,23 | **0,120** | 0,118 |
+| ángulo débil, sen²θ | 0,214 | **0,2316** | 0,2312 |
+
+**Qué significa.** Las mismas partículas que hacen encajar las tres fuerzas acercan también el top a su masa real. Son dos problemas distintos con un remedio común. Con un solo ajuste no es una predicción, y el margen de error es de unos 30 GeV.
+
+**Qué viene.** Calcular la masa del charm en V, que depende de la forma del espacio interno. Y encontrar qué fija la masa de las partículas sobrantes.
+
+**Registro:** R6118 a R6123; corregido R6108; notas en R6114 y R6116. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 75 y 76. Informes: [top de S5c](agents/opus-5.5-high/reports/top-s5c.md) y [cuártico de P y del 2532](agents/opus-5.5-high/reports/quartic-ec.md).
+
 ## 23 de diciembre de 2026 (segunda entrada) · Frente B: tres modelos nuevos sin fuerza sobrante obligada, y S5c con un candidato a vacío
 
 **La idea.** El modelo S se quedaba atascado: una fuerza de más, U(1)′, sobrevivía siempre y dejaba quarks y leptones sobrantes sin masa. Hemos mirado si les pasa lo mismo a S5, S5b y S5c, los otros tres modelos con tres familias. Los tres son supersimétricos.

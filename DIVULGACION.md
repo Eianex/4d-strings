@@ -50,9 +50,120 @@ Las unidades son las del cálculo; importa el signo. *Es un argumento físico co
 | ¿están solo las fuerzas conocidas? | ❌ | ❌ |
 | ¿está a salvo el protón? | solo si los quarks no tienen masa | igual |
 
-**¿Ha servido de algo?** Sí. Hemos encontrado una causa que afecta a toda esta clase de modelos y una condición que se puede comprobar deprisa: que los campos del pasillo pesen lo suficiente. @@SCAND@@
+**¿Ha servido de algo?** Sí. Hemos encontrado una causa que afecta a toda esta clase de modelos y una condición que se puede comprobar deprisa: que los campos del pasillo pesen lo suficiente. Hemos probado doce formas internas de P2 y P3 y ninguna la cumple, pero quedan muchas más.
 
 **Qué viene.** Repetir la cuenta del pasillo con la cuerda entera, en P2. Mientras tanto, el modelo S5c, el del top y el Higgs, va por delante.
+
+## 23 de diciembre (séptima entrada): un espejo escondido y un sitio donde quedarse
+
+**En una frase.** Nuestro mejor candidato a vacío se ha caído, pero ha caído justo encima de uno que sí funciona, y ahí el top, el bottom y el tau tienen masa.
+
+**Qué es un vacío.** El espacio vacío no está del todo vacío: algunos campos valen algo distinto de cero en todas partes. El de Higgs es el ejemplo conocido. En nuestro modelo S5c hay 52 campos así, sin carga eléctrica ni de color, que se pueden encender o apagar. Un vacío es una combinación en la que nada empuja, como una canica quieta en el fondo de un cuenco.
+
+La energía es una suma de cuadrados, una ecuación por campo:
+
+V = |F₁|² + |F₂|² + …
+
+Un cuadrado nunca es negativo. Si todas las F valen cero, V = 0 y no se puede bajar más. Ese es el vacío que buscamos.
+
+**El candidato.** Se llama V21 porque tiene 21 campos encendidos. Una de sus ecuaciones se parece a esto, con φ₂ el valor del campo número 2 y φ₄₅ el del 45:
+
+F = c · φ₂ · φ₄₅ + c₁ · A + c₂ · B
+
+A y B son otros productos de campos. Pensábamos que los tres trozos se podían compensar. Pero para eso c₁ y c₂ tendrían que ser números sin relación entre sí.
+
+**El espejo.** Y sí tienen relación. S5c esconde una simetría: si reflejas una de sus dimensiones internas y a la vez una de las direcciones de las cargas, todo queda igual. Cada campo tiene un gemelo, y los números de los gemelos coinciden. Lo comprobamos calculando 18 de esos números de forma exacta: 7,882 en un gemelo y 7,882 en el otro.
+
+Con números iguales, los trozos A y B se anulan entre ellos: c₁ · A + c₂ · B = 0. Solo queda c · φ₂ · φ₄₅ = 0. El campo 45 no se puede apagar, porque otra ecuación lo necesita. Así que se apaga el 2.
+
+**La sorpresa.** Al quitar el campo 2 quedan 20, y con esos 20 **todas** las ecuaciones se cumplen. No es suerte: el espejo empareja cada término con otro igual y de signo contrario, 5 − 5 = 0, por complicado que sea. Es la primera vez que tenemos eso en S5c.
+
+**Y las masas.** Las partículas ganan masa al rozar con los campos encendidos. El espejo decide cuáles pueden rozar:
+
+| partículas | con 20 campos | apagando dos más (V18) |
+|---|---|---|
+| up, charm, top | ✅ | ✅ |
+| bottom, tau | ❌ | ✅ |
+| strange, down, muon, electrón | ❌ | ❌ |
+
+Mira la última columna. Las del mismo tipo que el bottom y el tau, pero de familias ligeras, salen con masa cero a primera aproximación. En la naturaleza el strange pesa unas 50 veces menos que el bottom, y el electrón, unas 3500 veces menos que el tau. **Que la tercera familia vaya aparte es justo lo que se ve.** Que las otras den exactamente cero es demasiado: algo tiene que darles un poquito.
+
+**El protón.** La materia que nos forma no se desintegra, o tarda más de 10³³ años. El modelo tiene una regla de sí o no, la *paridad de materia*, que prohíbe las desintegraciones rápidas. Es como exigir un número par de piezas en cada jugada. En V18 queda abierta una vía más lenta, a través de partículas emparentadas con el tau. Es inofensiva si las superpartículas pesan 10¹¹ GeV o más. (Un GeV es más o menos la masa de un protón.)
+
+**La parte mala.** El espejo también prohíbe la masa de muchas partículas que nadie ha visto. Se quedan más ligeras de lo que queríamos, y su presencia desafina las fuerzas. A la energía de la cuerda las tres 1/α deberían coincidir. Si esas partículas pesan 10¹¹ GeV, en el caso de 20 campos sale:
+
+| fuerza | 1/α |
+|---|---:|
+| hipercarga | 7,1 |
+| débil | 10,6 |
+| fuerte | 9,6 |
+
+La débil y la fuerte casi coinciden. La hipercarga se queda 10,6 − 7,1 = 3,5 por debajo.
+
+| pregunta | estado |
+|---|---|
+| ¿era V21 un vacío? | ❌ no |
+| ¿tiene S5c un vacío con todas las ecuaciones resueltas? | ✅ sí, con parte de los números elegidos al azar |
+| ¿pesan el top, el bottom y el tau? | ✅ en V18; falta calcular cuánto |
+| ¿pesan las otras partículas de tipo down y los otros leptones? | ❌ todavía no |
+| ¿está a salvo el protón? | ✅ si las superpartículas pesan bastante |
+| ¿encajan las tres fuerzas? | ❌ falla la hipercarga |
+| ¿está fijado el tamaño de las dimensiones escondidas? | ❌ no |
+
+*El espejo y las reglas de quién puede pesar son exactos. El vacío está comprobado con código. Las fuerzas son una primera aproximación.*
+
+**Qué viene.** El espejo tiene que romperse un poco, como la supersimetría. Hay una fuerza oculta que podría hacerlo. Queremos saber cuánta masa reciben entonces las partículas sobrantes. Eso decide si la hipercarga tiene arreglo.
+
+## 23 de diciembre (sexta entrada): un solo tamaño para dos misterios
+
+**En una frase.** Si agrandamos una de las dimensiones escondidas hasta que la fuerza fuerte salga bien, el quark charm sale con la masa correcta sin tocar nada más. Es una pista muy bonita, pero todavía puede ser casualidad.
+
+**De dónde venimos.** En nuestro modelo S5c la fuerza fuerte salía 0,098 y se mide 0,118. Dijimos que una corrección de la propia cuerda podía tapar el hueco, y que no la habíamos calculado. Ya está.
+
+**Qué es esa corrección.** Una cuerda puede vibrar de infinitas maneras. Cada vibración es una partícula, casi todas pesadísimas. No las vemos, pero todas empujan un poquito el valor de cada fuerza. Hay que sumar todos los empujones.
+
+Se trabaja con 1/α, que es mayor cuanto más floja es la fuerza. Necesitábamos bajar el de la fuerte entre 1,2 y 1,8. Salió 0,095. Es decir, 1,2/0,095 ≈ 13 veces menos de lo mínimo. **El sentido es bueno y el tamaño no.**
+
+**El tamaño de una dimensión escondida.** En la cuerda hay dimensiones enrolladas. Dos de ellas forman un toro, la superficie de un dónut. Llamemos A a su área, con A = 1 para el toro más simétrico. Si el dónut crece, aparecen más estados ligeros que empujan, y la corrección crece en proporción a A. Se puede entonces elegir A para que la fuerza fuerte valga 0,118.
+
+Eso solo es ajustar un número. Lo interesante viene ahora.
+
+**El mismo dónut decide las masas de los quarks.** Los quarks viven en puntos concretos de ese dónut. Para que un quark tenga masa, tres campos tienen que tocarse. Si están en puntos distintos, la cuerda se tiene que estirar entre ellos, y eso cuesta. El precio es una exponencial:
+
+masa ∝ e^(−c · A)
+
+donde c depende de lo lejos que estén los puntos. En nuestro caso c ≈ 0,2. Mira qué rápido cae: con A = 5, e^(−1) = 0,37. Con A = 25, e^(−5) = 0,007. Por eso un número normalito como 25 puede dar quarks cientos de veces más ligeros que otros. *Es una idea conocida desde los años ochenta.*
+
+**La prueba.** Elegimos A mirando solo la fuerza fuerte. Después miramos el charm, el segundo quark de su tipo. Debe tener 0,0028 veces la fuerza con la que el top se une al Higgs, o sea, 1/0,0028 ≈ 360 veces menos.
+
+| manera de agrandar el dónut | A que pide la fuerza fuerte | charm / top | ¿bien? |
+|---|---:|---:|---|
+| la que esperábamos | 5 | 0,37 | ❌ 130 veces de más |
+| **otra** | **25** | **0,003** | ✅ |
+| lo medido | | 0,0028 | |
+
+**La cuenta honesta.** Seis medidas: tres fuerzas, el top, el Higgs y el charm. Cinco números elegidos. Seis menos cinco es una: el charm. La vez anterior la única predicción fallaba. Esta vez acierta.
+
+Pero hay tres peros:
+
+- **Miramos seis tipos de dónut y nos quedamos con el que funcionaba.** Si tiras un dado seis veces, no es raro que salga algún seis.
+- **El resultado no es fino.** Según cómo repartamos otras masas, A va de 23 a 30 y el charm, de 0,005 a 0,0012.
+- **El dónut es muy grande.** Con ese tamaño, los efectos que hemos dejado fuera pueden ser tan grandes como los que hemos contado.
+
+| pregunta | estado |
+|---|---|
+| ¿basta la corrección de la cuerda sin agrandar nada? | ❌ no, es unas 13–19 veces pequeña |
+| ¿se arregla la fuerza fuerte agrandando el dónut? | ✅ sí, ajustando un número |
+| ¿sale el charm con ese mismo número? | ✅ en una dirección, por ahora como pista |
+| ¿molestan los quarks extra? | ✅ ya no: pesan muchísimo |
+| ¿sabemos por qué el dónut tendría ese tamaño? | ❌ no |
+| ¿y el quark fondo, el tau y el muon? | falta calcularlos |
+
+*La corrección y los acoplos están calculados con código. Que eso describa las masas reales es un argumento físico.*
+
+**Qué viene.** Repetir la prueba con el fondo, el tau y el muon, sin cambiar A. Si uno de ellos falla mucho, se acabó. Si salen los tres, ya no se podrá llamar suerte.
+
+**Para leer más.** arXiv:hep-th/9205070 (Kaplunovsky), sobre la corrección de la cuerda, y hep-th/9110060 (Bailin y otros), sobre las masas de los quarks y la distancia.
 
 ## 23 de diciembre (quinta entrada): cinco medidas, cuatro ajustes y una que se resiste
 

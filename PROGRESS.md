@@ -23,11 +23,61 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 | ¿están solo las fuerzas conocidas? | no, y no tiene arreglo sencillo | no |
 | ¿está fijada la masa del gravitino? | no | no |
 
-**Qué significa.** El fallo no es de un modelo concreto. El empujón se reparte entre los dos bordes: lo que se compensa para los campos de un borde no se compensa para los de en medio. @@SCANP@@
+**Qué significa.** El fallo no es de un modelo concreto. El empujón se reparte entre los dos bordes: lo que se compensa para los campos de un borde no se compensa para los de en medio. Hemos mirado doce puntos de P2 y P3, uno de ellos ya conocido, y en todos pasa lo mismo. No los hemos mirado todos.
 
 **Qué viene.** Confirmar ese empujón con la cuenta completa de la cuerda en P2. Si se confirma, buscar formas internas donde los campos de en medio pesen lo bastante. Por ahora S5c va por delante.
 
 **Registro:** R6148 a R6153; notas en R6099, R6101, R6102 y R6109. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 84 y 85. Informes: [el signo y los parientes de P](agents/opus-5.5-high/reports/fi-sign-p.md) y [P2 y P3](agents/opus-5.5-high/reports/models-p2-p3.md).
+
+## 23 de diciembre de 2026 (séptima entrada) · Frente B: el primer vacío de S5c con todas sus ecuaciones resueltas y masa para el top, el bottom y el tau
+
+**La idea.** Un vacío es una elección de campos encendidos en la que nada empuja. Hasta ahora teníamos en S5c candidatos que cumplían parte de las ecuaciones. Esta vez hemos empezado por la simetría que protege al protón y hemos comprobado el mejor candidato, V21, con un programa escrito desde cero.
+
+**Qué salió.**
+- **La protección existe (R6140).** S5c admite la paridad de materia, una simetría de sí o no que prohíbe las desintegraciones rápidas del protón. *Deducido con cuentas exactas.*
+- **V21 no es un vacío (R6143).** Habíamos supuesto que los números del modelo no guardan relación entre sí. Sí la guardan: hay una simetría espejo que los iguala por parejas. Con ella, uno de los 21 campos se apaga solo. *El espejo es exacto; la caída, comprobada con código.*
+- **Al apagarse, el sistema llega a un vacío de verdad (R6144).** Todas las ecuaciones se cumplen, no solo a primera aproximación. *Comprobado con código, con parte de los coeficientes al azar.*
+- **En un extremo de ese vacío pesan el top, el bottom y el tau (R6146).** Lo llamamos V18. También pesan el charm y el up. El strange, el down, el muon y el electrón quedan a cero. *Las reglas son exactas; los tamaños, no.*
+- **El precio (R6145).** El mismo espejo deja ligeras muchas partículas sobrantes, y con ellas la hipercarga no se une a las otras fuerzas. *Comprobado con código, a primera aproximación.*
+
+| | V21 | V20 | V18 |
+|---|---|---|---|
+| ¿es un vacío? | no | sí | sí |
+| top | sí | sí | sí |
+| bottom y tau | sí | no | **sí** |
+| strange, down, muon, electrón | sí | no | no |
+| protón | protegido en parte | protegido | casi: queda una vía a través del tau |
+| fuerzas | – | falla la hipercarga | falla la hipercarga |
+
+**Qué significa.** Es un avance claro y no es el final. Por primera vez el modelo tiene un sitio donde quedarse, y ahí la tercera familia pesa y las otras dos casi no. Eso se parece a la naturaleza. Pero nada fija aún el tamaño de las dimensiones escondidas, y sobran partículas.
+
+**Qué viene.** Ver qué masa reciben las partículas sobrantes cuando la fuerza oculta rompe el espejo. Si con esa masa la hipercarga sigue fallando, V18 queda descartado.
+
+**Registro:** R6140 a R6147. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 82 y 83. Informes: [la búsqueda con paridad](agents/opus-5.5-high/reports/s5-vacua.md) y [V21, V20 y V18](agents/opus-5.5-high/reports/vacuum-v21.md).
+
+## 23 de diciembre de 2026 (sexta entrada) · Frente B: una sola área da la fuerza fuerte y el quark charm en S5c
+
+**La idea.** En S5c la fuerza fuerte salía floja: 0,10 frente a 0,118. Faltaba la corrección de la propia cuerda, el efecto de todos sus estados pesados. Ahora está calculada. Depende del tamaño de un pequeño toro interno. Y ese mismo tamaño decide también cuánto pesan los quarks: si dos campos están lejos, se tocan menos. Así que un solo número tiene que explicar dos cosas distintas. Es una prueba de verdad.
+
+**Qué salió.**
+- **Sin tocar el toro no basta (R6134, R6135).** La corrección tiene el signo bueno, pero es unas quince veces pequeña. La fuerza fuerte sale 0,099–0,105. *Comprobado con código, contra dos casos conocidos.*
+- **Agrandando el toro se arregla la fuerza fuerte (R6136).** Hay tres direcciones que sirven. El área está ajustada. *Comprobado con código.*
+- **La dirección que parecía mejor falla (R6137).** Con el área que pide la fuerza fuerte, el charm pesaría unas 100 veces más de lo que debe. No lo salva ningún reparto de los campos encendidos. *Comprobado con código, a primera aproximación.*
+- **Otra dirección acierta (R6138).** Con el área que da 0,118, el charm sale 0,003 veces el top. Se mide 0,0028. Y los quarks extra que estropeaban el modelo quedan muy pesados. *Argumento físico con números.*
+- **Nada fija el área (R6139).** La fuerza oculta la llevaría a una zona cercana, pero otros módulos la sacan de ahí. *Argumento físico.*
+
+| | dirección esperada | la otra | medido |
+|---|---:|---:|---:|
+| área que da α₃ = 0,118 | 4,6–5,5 | 22,6–29,5 | – |
+| charm / top a esa área | 0,43–0,29 | **0,005–0,0012** | **0,0028** |
+
+**La cuenta.** Seis datos: tres fuerzas, el top, el Higgs y el charm. Cinco números ajustados. Queda una predicción, el charm, y acierta dentro de un factor 2,4.
+
+**Por qué no lo celebramos todavía.** Miramos seis tipos de toro y elegimos el bueno después de verlos. Que uno acertara por azar no sería raro. Además, el toro es tan grande que los cálculos a primera aproximación dejan de ser fiables.
+
+**Qué viene.** El fondo, el tau y el muon con la misma área. Si salen, el azar deja de ser una explicación. Si no, la dirección se descarta.
+
+**Registro:** R6134 a R6139; notas en R6130 y R6131. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 80 y 81. Informes: [correcciones de la cuerda](agents/opus-5.5-high/reports/thresholds-s5c.md) y [toro grande](agents/opus-5.5-high/reports/large-torus-s5c.md).
 
 ## 23 de diciembre de 2026 (quinta entrada) · Frente B: el top y el Higgs encajan a la vez en S5c, y la fuerza fuerte se queda a un paso
 
@@ -635,7 +685,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 **Registro:** R6024, corrige R6023. Scripts: `e6_orbit_toral.py`, `e6_orbit_embeddings.py`, `e6_orbit5_hypercharge.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 24.
 
-## 22 de diciembre de 2026 (octava entrada) · Frente B: seis modelos hermanos, y uno donde los quarks nacen en otro sitio
+## 22 de diciembre de 2026 (sexta entrada) · Frente B: seis modelos hermanos, y uno donde los quarks nacen en otro sitio
 
 **La idea.** En el modelo que veníamos estudiando, los leptones y los antiquarks son piezas gemelas, y por eso no se puede proteger al protón. dot había encontrado que ese modelo tiene seis hermanos, construidos con la misma simetría pero con otra elección del plano del espacio-tiempo. Se han leído todos por primera vez.
 
@@ -730,7 +780,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 **Registro:** R6015. Script: `agents/opus-5.5-high/scripts/e6_yukawa_vacuum.py`. Pruebas: `tests/test_e6_three_three_one.py` (16). Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 15.
 
-## 21 de diciembre de 2026 (octava entrada) · Frente B: un candidato a vacío que aguanta seis campos sin ajustar nada, con una sola fuerza extra
+## 21 de diciembre de 2026 (sexta entrada) · Frente B: un candidato a vacío que aguanta seis campos sin ajustar nada, con una sola fuerza extra
 
 > **Corregido el 22 de diciembre (R6016):** valen las 36 orientaciones relativas, no una sola. Los octetes y tripletes ganan masa con términos ya comprobados.
 
@@ -1305,7 +1355,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 **Registro:** R1510–R1515.
 
-## 18 de diciembre de 2026 (octava entrada) · Frente A, parte 10: Yukawa down a orden bajo en el mejor vacío; la regla R pasa la prueba en los sectores 0 y 3; k_Y = 3 solo encaja con supersimetría y los quarks protegidos por R muy pesados
+## 18 de diciembre de 2026 (sexta entrada) · Frente A, parte 10: Yukawa down a orden bajo en el mejor vacío; la regla R pasa la prueba en los sectores 0 y 3; k_Y = 3 solo encaja con supersimetría y los quarks protegidos por R muy pesados
 
 **Qué salió.**
 - **R1170, corrección.** Los vacíos B y C de front-a-8 no son D-planos, así que R1163 queda sustituido. El vacío A sí es válido. *Comprobado con código.*
@@ -2296,7 +2346,7 @@ Antes buscamos cargas discretas residuales con el método de Dot, pero en V16 no
 - **Siguiente.** Ruptura geométrica del su(6)₁ (línea de Wilson o punto vecino de moduli) conservando tres familias y Y = 5/3; las 47
   clases Z6-II que faltan.
 
-## 17 de diciembre de 2026 (octava entrada) · Línea de Astra, parte 23: los umbrales de cuerda son iguales para las tres fuerzas; los acoplos encajan si su(6) se rompe a ~1,5·10¹⁶ GeV
+## 17 de diciembre de 2026 (sexta entrada) · Línea de Astra, parte 23: los umbrales de cuerda son iguales para las tres fuerzas; los acoplos encajan si su(6) se rompe a ~1,5·10¹⁶ GeV
 
 - **R690–R691** (*comprobado por código, exacto*). Coeficientes N=2 (fórmula de trazas de core-26, extendida) para color, SU(2)_L e
   Y/√k_Y en D4 + E7 + E8 con su(6)₁: **los tres iguales** (b = 12 en el plano B2, −12 en el B3). La hipercarga 5/3 vive entera en
@@ -3146,7 +3196,7 @@ que sea genuinamente 4D.
 **Siguiente.** Proyección de θ², θ³, θ⁴ en R188; si su bloque invariante tiene dos planos hiperbólicos, subir a 6D y comprobar
 n_H − n_V = 244.
 
-## 16 de diciembre de 2026 (octava entrada) · Núcleo de Astra, parte 5: la quiralidad no cierra D = 6
+## 16 de diciembre de 2026 (sexta entrada) · Núcleo de Astra, parte 5: la quiralidad no cierra D = 6
 
 **Resultados** (`notes/intrinsic-core-d6-orbifold.md`, `src/strings4d/intrinsic_core_d6_orbifold.py`; claims #296–#299; *comprobado
 por código*).

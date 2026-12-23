@@ -1203,6 +1203,84 @@ def test_r6128_r6133_s5c_at_a_high_scale():
     assert bad == 0 and abs(abs(z) * c - 78.29) < 4 * err * c < 30
 
 
+def test_r6134_r6139_s5c_thresholds_and_large_torus():
+    """Torus integral against the closed form, the couplings with thresholds, the lattice listing
+    of the large torus against its unboosted cut, and the stored numbers of both limits."""
+    import numpy as np
+    _program()
+    import e6_large_torus_s5c as lt
+    import e6_thresholds_s5c as th
+    got, want = th.torus_check(.2 + 2.1j, .3 + 1.2j)
+    assert abs(got - want) < 1e-6
+    data = json.loads(lt.DATA.with_name("e6_thresholds_s5c.json").read_text())
+    c, w, y = data["Delta_a/k_a, rational point (colour, weak, Y)"]
+    shift = (y - w) / 2 / np.pi, (c - w) / 2 / np.pi
+    assert np.allclose(shift, (-.143, -.095), atol=1e-3)
+    assert np.allclose(*data["b_a/k_a: partition function, spectrum"][:1], data[
+        "b_a/k_a: partition function, spectrum"][1]["rational"], atol=1e-3)
+    r = th.compare(*shift, th.CASES[:1])[th.CASES[0]]
+    assert abs(r["alpha_3(M_Z)"] - .0995) < 5e-4
+    data = json.loads(lt.DATA.read_text())
+    r = th.compare(*data["(-0.4x, -x), points with l = 0"][1]["delta"], th.CASES[1:])
+    assert abs(r[th.CASES[1]]["alpha_3(M_Z)"] - .118) < 5e-4
+    good = {x["A"]: x["six entries"] for x in data["(-0.4x, -x), points with l = 0"]}
+    s = [lt.ratios(good[a], (1, 0, 0))[1] for a in (22.6, 25., 29.5)]
+    assert np.allclose(s, (.0050, .0030, .0012), atol=1e-4)
+    rng = np.random.default_rng(0)
+    vevs = np.exp(rng.uniform(-4, 0, (2000, 3)))
+    bad = data["(0, -3x), l = 0: A, |l|, six entries"]
+    assert all(x[1] < 2e-3 for x in bad)
+    assert min(lt.ratios(bad[0][2], v)[1] for v in vevs) > .2
+    assert lt.ratios(bad[1][2], (1, 0, 0))[1] > .28
+    # vectors of a shifted lattice by boosted length: same sum as with the unboosted cut
+    b = lt.boost(np.vstack([[[.3, .1], [-.2, .25]], np.zeros((6, 2))]))
+    assert np.allclose(b @ np.diag([1] * 8 + [-1] * 2) @ b.T, np.diag([1] * 8 + [-1] * 2))
+    g = b @ b.T
+    c = np.r_[.5, np.zeros(9)]
+    n, m = th.short(g, c, 3.) + c, th.short(np.eye(10), c, 6.1) + c
+    assert len(n) == (np.einsum("ni,ij,nj->n", m, g, m) <= 3 + 1e-9).sum()
+
+
+def test_r6140_r6147_s5c_mirror_symmetry_and_vacuum():
+    """S5c: V21 obeys the rules, the mirror P is exact, V20 keeps sigma, and V18 solves F = D = 0
+    with one massive down quark and one massive charged lepton."""
+    from fractions import Fraction
+
+    import numpy as np
+    _program()
+    import e6_v21 as v
+    import e6_v21_v18 as end
+    import e6_v21_vacuum as vac
+    t = v.Table()
+    s = t.sing
+    n = v.dflat(t, [s[i] for i in v.V21])
+    assert min(n) > 0 and len(t.hyper([s[i] for i in v.V21])) == 1
+    part, k, null = v.mirror(t)
+    assert null and (part[part] == np.arange(len(part))).all() and len(part) == 206
+    w = v.Vevs(t, [s[i] for i in v.V21], 3)
+    assert [len(w.terms((), d)) for d in range(3, 7)] == [0, 0, 0, 8]
+    # the F-term of field 38 holds 2*45 and then only mirror pairs, so the vev 2 must vanish
+    assert tuple(sorted((s[2], s[45]))) in w.terms((s[38],), 2)
+    phase, phases = vac.sigma(t, part, k)
+    half = Fraction(1, 2)
+    assert phase == half
+    m = {a: list(dict.fromkeys(b)) for a, b in vac.roles(t, [s[i] for i in v.V21]).items()}
+    q, u, hu, hd = (phases(i)[0] for i in (m["Q"][0], m["u"][0], 107, 204))
+    assert (q + u + hu) % 1 == half                            # the up quarks are allowed
+    light = Fraction(5, 12)                                    # the light odd d^c of V20
+    assert (q + light + hd) % 1 != half and (q + light + half + hd) % 1 == half
+    res = v.Residual(t, [s[i] for i in vac.V20])
+    assert res.type == [2, 6, 0]
+    for a, b, top in (("D", "d", 3), ("H", "L", 4), ("O", "Ob", 0), ("T", "Tb", 0), ("X", "Xb", 0)):
+        assert vac.bound(t, part, phases, res, m[a], m[b]) == top
+    r = end.spectrum(t, part, k, m, 1)
+    assert r["V"] < 1e-20 and r["massive even neutral fields"] >= 22
+    assert [sum(x > 0 for x in r[key]) for key in (
+        "D d", "H L", "up", "down, light d", "charged leptons, light L")] == [2, 2, 3, 1, 1]
+    four = json.loads((v.ROOT / "e6_v21.json").read_text())["quartics"]
+    assert len(four) == 18 and {round(x["size"]) for x in four} == {8, 34, 38}
+
+
 def test_r6148_r6153_p2_and_p3():
     """Selection rules from the stored labels, the vevs that could break the weak SU(3), the
     valley against g^2 and the Fayet-Iliopoulos masses of the 5D scalars."""

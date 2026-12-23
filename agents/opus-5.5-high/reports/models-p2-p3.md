@@ -15,7 +15,7 @@ Tarea `models-p2-p3`, opus-5.5-high, 23 de diciembre de 2026. Continúa [`fi-sig
 5. **El condensado no cambia el signo de dV/dm₃/₂.** V sigue bajando cuando m₃/₂ crece. No aparece ningún punto estacionario en el intervalo calculado.
 6. **El protón:** con φ solo, los cuatro contactos peligrosos están prohibidos, pero tampoco hay masas de quarks ni leptones. Con los vevs que dan esas masas, en P3 los cuatro quedan permitidos y en P2 tres.
 
-@@SCAN@@
+7. **Otros valles, igual de mal.** Busqué más con 13 arranques en P3 y 6 en P2. Salen 12 puntos, entre valles y sillas, uno de ellos ya conocido, y **en todos baja algún escalar del interior**. En P2 hay uno con el grupo del Modelo Estándar por un SU(2) oculto, sin SU(3) débil, pero ahí el color baja aún más (−12). No es un censo.
 
 ## 1. Espectros
 
@@ -81,7 +81,7 @@ Si φ cancela la suma, ρ₀ + ρ₁ = 0, la resta vale 2ρ₀ y no se anula. *E
 |---|---|---|
 | P | 144, 144, −120 | 26,7, 26,7, −2,7 |
 | P2 | 144, 144, −72 | 48, 48, 24 |
-| P3 | 144, 192, −96 | @@WRONG3@@ |
+| P3 | 144, 192, −96 | 42,7, 58,7, 21,3 |
 
 **En un punto general del toro no pasa nada malo.** Todos los escalares del interior sin masa tienen q·(T₀ − T₁) ≥ 0 en los tres modelos. El problema lo traen los valles: allí hay hipermultipletes completos que se quedan sin masa, con las dos cargas, q y −q. Una de las dos siempre baja.
 
@@ -94,6 +94,22 @@ Si φ cancela la suma, ρ₀ + ρ₁ = 0, la resta vale 2ρ₀ y no se anula. *E
 *numerical, dado el potencial de arriba.* Con m₃/₂ = 0,39 M_s las tres neutras siguen por debajo de −10.
 
 Un hipermultiplete así es estable solo si pesa bastante: M² > g²|q·(ρ₀ − ρ₁)|/(48π²), unos 0,1 a 0,16 M_s con g² = 0,5.
+
+**Otros valles.** V₁ minimizado desde 19 arranques, con el condensado en el extremo 0, que es donde está φ en los dos modelos, y g² = 0,5:
+
+| Modelo | V₁ (10⁻³ M_s⁴) | Factores no abelianos | Peor neutro | Peor con color |
+|---|---:|---|---:|---:|
+| P3 (el conocido) | −2,980 | SU(3)² × SU(2) | −19,0 | −5,2 |
+| P3 | −2,938 | SU(3)² × SU(2) | −19,0 | −3,1 |
+| P3 | −2,903 | SU(3)² × SU(2) | −19,0 | +5,7 |
+| P3 | −2,729 | SU(3)² | −21,8 | −6,3 |
+| P3 | −2,656 | sin determinar | −22,4 | −6,5 |
+| P3 | −2,625 | SU(3)² | −7,0 | +0,4 |
+| P2 | −2,726 | SU(3)² × SU(2) | −11,0 | −1,2 |
+| P2 | −2,557 | SU(3) × SU(2)² | −18,5 | −12,2 |
+| P2, casi plano | −2,699 | SU(3) × SU(2)² | −16,0 | −14,6 |
+
+Los otros tres son sillas de V₁: dos en P3 (−2,840 y −2,964) y una en P2 (−2,704). El valle conocido de P2 no salió en esta búsqueda. Los números son una cota rápida: φ cancela el FI exactamente y el lazo solo cuenta la parte abeliana; por eso no coinciden con los de la tabla anterior. En siete puntos de P3 y dos de P2 minimicé además todos los escalares ligeros a la vez, con 60 arranques en cada uno y sin F-términos: siempre se escapan. *numerical, con el potencial de arriba.*
 
 **¿Adónde caen?** Seguí solo los campos neutros, con los módulos fijos:
 
@@ -176,7 +192,7 @@ El dilatón tampoco queda fijo: V₁ es negativo y el condensado positivo, y no 
 
 ## 10. Siguiente paso exacto
 
-@@NEXT@@
+Calcular el cuártico de esfera entre el escalar neutro de θ² que baja en P2 (carga con q·(T₀ − T₁) = −18) y un escalar neutro de cada extremo, con los bloques de `e6_mixed_quartic.py`. La predicción es +q·q con el extremo 0 y −q·q con el 1. Si se cumple, buscar valles en los que todo hipermultiplete del interior pese más de 0,16 M_s; si no, los valles de la sección 2 vuelven a estar abiertos.
 
 ## Archivos
 

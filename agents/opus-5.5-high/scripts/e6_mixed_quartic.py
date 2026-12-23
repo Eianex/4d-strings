@@ -52,45 +52,43 @@ def cyc_t(x, al):
     return fa * fb, 1 - al * x - 2 * (1 - al) * (mean - x / 2)
 
 
-def a2_theta(x, al):
-    """[(sum, sum with p^2)] of c_A(p) c_B(p)^* w^(p^2/2) over the momenta p of plane 1, for the two
-    kinds of exchanged momenta of the t channel: left^2 - right^2 - 2 a = 1 and -1/3 mod 2.
+def a2_shells(top=16, sig=1):
+    """{(glue, p^2): sum of c_A(p) c_B(p)^*} over the purely right-moving momenta p of plane 1.
 
-    Purely right-moving momenta of plane 1: A2, glued to N by A2*/A2 = Z3. There B is a doublet
-    of Pauli matrices (sigma = -1 on A2) and A a phase: for p = m r_0 + n r_2 the product is
-    i^(mn) sigma_a^m sigma_b^n, on the eigenvector of theta with mean value 1/sqrt 3; for the
-    glue classes the value at 3 p. The first kind must be (1-x)^(2/3) (integer powers) and the
-    second one integer powers at x = 1, or the amplitude is not single-valued: `tests`."""
-    lw = lnw(x, al)
-    z = np.zeros((2, 2, *np.shape(x)), complex)               # (A2, both glue classes)
-    for m in range(-30, 31):
-        for n in range(-30, 31):
-            p2 = 2 * (m * m + n * n - m * n) / 9
-            if (m + n) % 3 or p2 > 40:
-                continue
-            glue = m % 3 != 0
-            a, b = (m, n) if glue else (m // 3, n // 3)
-            c = 1 if a * b % 4 in (0, 1) else -1
-            if a % 2 or b % 2:
-                c = c / 3**.5
-            w = c * np.exp(lw * p2 / 2)
-            z[int(glue), 0] += w
-            z[int(glue), 1] += p2 * w
-    return z[0] + z[1], z[0] - z[1] / 2
-
-
-def a2_shells(top=16):
-    """{(glue, p^2): sum of c_A(p) c_B(p)^*} of `a2_theta`."""
+    They are A2, glued to N by A2*/A2 = Z3. There B is a doublet of Pauli matrices (sigma = -1 on
+    A2) and A a phase: for p = m r_0 + n r_2 the product is i^(mn) sigma_a^m sigma_b^n, on the
+    eigenvector of theta with mean value 1/sqrt 3; for the glue classes the value at 3 p.
+    sig = -1 (Abar in the place of A) changes the sign of the vectors outside 2 A2, as the map
+    x -> x/(x-1), w -> -w asks for. Without it the amplitude is not single-valued on x > 1."""
     out = {}
-    for m, n in itertools.product(range(-20, 21), repeat=2):
+    for m, n in itertools.product(range(-30, 31), repeat=2):
         p2 = Fraction(2 * (m * m + n * n - m * n), 9)
         if (m + n) % 3 == 0 and p2 <= top:
             glue = m % 3 != 0
             a, b = (m, n) if glue else (m // 3, n // 3)
-            c = (1 if a * b % 4 in (0, 1) else -1) / (3**.5 if a % 2 or b % 2 else 1)
+            c = 1 if a * b % 4 in (0, 1) else -1
+            if a % 2 or b % 2:
+                c = sig * c / 3**.5
             k = int(glue), float(p2)
             out[k] = out.get(k, 0) + c
     return {k: c for k, c in out.items() if abs(c) > 1e-12}
+
+
+SHELLS = {sig: [np.array(sorted((p, c) for (g, p), c in a2_shells(40, sig).items() if g == k)).T
+                for k in (0, 1)] for sig in (1, -1)}
+
+
+def a2_theta(x, al, sig=1):
+    """[(sum, sum with p^2)] of c_A(p) c_B(p)^* w^(p^2/2) over the momenta p of plane 1, for the two
+    kinds of exchanged momenta of the t channel: left^2 - right^2 - 2 a = 1 and -1/3 mod 2.
+
+    For sig = 1 the first kind must be (1-x)^(2/3) (integer powers) and the second one integer
+    powers at x = 1, or the amplitude is not single-valued: `tests`."""
+    lw, z = lnw(np.asarray(x, complex), al), []
+    for p, c in SHELLS[sig]:
+        e = np.exp(np.multiply.outer(lw, p) / 2) * c
+        z.append(np.array([e.sum(-1), e @ p]))
+    return z[0] + z[1], z[0] - z[1] / 2
 
 
 def right(x, al, e1, e3, cyc):
@@ -116,6 +114,8 @@ class Mixed:
         self.e1, self.e3 = -r @ (b * [-1, 1]), -r @ (b * [1, -1])
         v, n = np.unique(np.round(hs, 7), axis=0, return_counts=True)
         self.hs, self.n = v, n
+        d = np.round(v[:, 0] - v[:, 1], 5)
+        self.groups = [(z, v[d == z, 1], n[d == z]) for z in np.unique(d)]
         ns = np.asarray(ns, float)
         v, inv = np.unique(np.round(ns[:, :3], 7), axis=0, return_inverse=True)
         self.ns, self.c = v, np.bincount(inv.ravel(), ns[:, 3])
@@ -128,12 +128,15 @@ class Mixed:
         """s channel: the momenta ns of N and those of the lattice A2 of plane 1."""
         x = np.asarray(x, complex)
         lw = -np.pi * hyp2f1(.5, .5, 1, 1 - x) / hyp2f1(.5, .5, 1, x)      # -> x/16
-        r, th = right(x, self.al, self.e1, self.e3, cyc_s), a2_theta(x, self.al)
+        r, th = right(x, self.al, self.e1, self.e3, cyc_s), a2_theta(x, self.al, self.sig)
         th = (th[0] + 2 * th[1]) / 3, (th[0] - th[1]) / 3                  # each glue class
+        l2, r2, g = self.ns.T
+        e = np.exp(np.multiply.outer(lw, l2 / 2) + np.multiply.outer(np.conj(lw), r2 / 2)) * self.c
         out = 0
-        for (l2, r2, g), c in zip(self.ns, self.c, strict=True):
-            z, (t0, t1) = c * np.exp(lw * l2 / 2 + np.conj(lw) * r2 / 2), th[int(g)]
-            out = out + z * np.conj((r[0] + r[2] + r[3] * r2) * t0 + r[1] * t1)
+        for k, (t0, t1) in enumerate(th):
+            on = g == k
+            out = out + e[..., on].sum(-1) * np.conj((r[0] + r[2]) * t0 + r[1] * t1)
+            out = out + (e[..., on] @ r2[on]) * np.conj(r[3] * t0)
         return self.left(x, cyc_s) * out
 
     def disc(self, eps, top=8., m=64, rad=.3):
@@ -168,16 +171,15 @@ class Mixed:
                 out += 2 * np.pi * (co[~pole] * eps**e[~pole] / e[~pole]).sum()
         return out, log
 
-    def t(self, x, top=None):
+    def t(self, x):
         x = np.asarray(x, complex)
         lw = -np.pi * hyp2f1(.5, .5, 1, x) / hyp2f1(.5, .5, 1, 1 - x)      # -> (1-x)/16
-        r, th = right(x, self.al, self.e1, self.e3, cyc_t), a2_theta(x, self.al)
+        r, th = right(x, self.al, self.e1, self.e3, cyc_t), a2_theta(x, self.al, self.sig)
         s = np.zeros((2, 2, *x.shape), complex)
-        for (l2, r2), n in zip(self.hs, self.n, strict=True):
-            if top is None or l2 + r2 <= top:
-                k = round((l2 - r2 - 2 * self.a) * 3) % 6                   # 3 or 5
-                z = n * np.exp(lw * l2 / 2 + np.conj(lw) * r2 / 2)
-                s[(k - 3) // 2] += [z, z * r2]
+        for d, r2, n in self.groups:                                        # d = left^2 - right^2
+            k = round((d - 2 * self.a) * 3) % 6                             # 3 or 5
+            e, z = np.exp(np.multiply.outer(lw.real, r2)) * n, np.exp(lw * d / 2)
+            s[(k - 3) // 2] += [z * e.sum(-1), z * (e @ r2)]
         out = 0
         for (s0, s1), (t0, t1) in zip(s, th, strict=True):
             out = out + np.conj((r[0] + r[2]) * t0 + r[1] * t1) * s0 + np.conj(r[3] * t0) * s1
@@ -185,12 +187,16 @@ class Mixed:
 
     def light(self):
         """[(alpha' m^2, sum of lambda_3^2)] of the lightest exchanged scalars; coefficients of
-        V_3 as in e6_model_e_cubic: lambda_3^2 = 4^(1/3)/4 y^2 4^(-x^2-y^2) per momentum."""
+        V_3 as in e6_model_e_cubic: lambda_3^2 = 4^(1/3)/4 y^2 4^(-x^2-y^2) per momentum for Abar B
+        (sig = 1, the picture change is in plane 3) and 4^(1/3)/12 4^(-x^2-y^2) for A B (sig = -1,
+        plane 1). Both are 1/12 at the wall y^2 = 1/3, x^2 = 0. The second one is read from the
+        amplitude (e6_endpoint_check.integral gives both residues)."""
         out = {}
         for (l2, r2), n in zip(self.hs, self.n, strict=True):
             if abs(l2 - r2 - 2 * self.a + 1 / 3) < 1e-5:
                 k = round(2 * r2 - 2 / 3, 5)
-                out[k] = out.get(k, 0) + n * 4**(1 / 3) / 4 * r2 * 4.**(-l2 - r2)
+                out[k] = out.get(k, 0) + n * 4**(1 / 3) / 4 * 4.**(-l2 - r2) * (
+                    r2 if self.sig > 0 else 1 / 3)
         return sorted(out.items())
 
 
@@ -203,8 +209,8 @@ def half(m, eps, mapped, n=24):
     """Integral of the amplitude (s for |x| < 0.3, t/sqrt 3 beyond) over |1-x| < 1 without
     |x| < eps (or |x/(x-1)| < eps if mapped).
 
-    1/sqrt 3 normalises the identity of the s channel. If B has H-momentum (1/2, 0, -1/2) (not
-    mapped) the light scalars give lambda_3^2 |1-x|^(alpha' m^2/2 - 2) near x = 1."""
+    1/sqrt 3 normalises the identity of the s channel. The light scalars give
+    lambda_3^2 |1-x|^(alpha' m^2/2 - 2) near x = 1, in both cases."""
     tot = 0.
     def low(ph):                                              # |x| = eps or eps |x - 1|
         c = np.cos(ph)
@@ -231,9 +237,8 @@ def half(m, eps, mapped, n=24):
             out += w * rho**2 * (wp * m.t(1 - rho * np.exp(-1j * ph)).real).sum() / 3**.5
         return out
     tot += ring(.5, 1.) + ring(.05, .5) + ring(1e-4, .05)
-    inner = 0.
-    if not mapped:                                                # |1-x| < 1e-4: lambda_3^2 pole
-        inner = sum(2 * np.pi * l3 * 1e-4**(m2 / 2) / (m2 / 2) for m2, l3 in m.light()[:3])
+    # |1-x| < 1e-4: the pole of the light scalars
+    inner = sum(2 * np.pi * l3 * 1e-4**(m2 / 2) / (m2 / 2) for m2, l3 in m.light()[:3])
     return 2 * tot + inner
 
 

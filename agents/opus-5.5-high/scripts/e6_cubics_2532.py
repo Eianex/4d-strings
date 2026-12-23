@@ -191,7 +191,7 @@ class Quartic:
         ex = [self.exchange(qa - z * qb) for z in (1, -1)]
         if any(z is None for z in ex):
             return None
-        light = mq.Mixed(dot, ex[0][0], 1).light()[:3]
+        light = [mq.Mixed(z * dot, e[0], z).light()[:3] for z, e in zip((1, -1), ex, strict=True)]
         return dot, light, float(mq.quartic(dot, *ex, eps, n))
 
     def estimate(self):

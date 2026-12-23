@@ -15,6 +15,7 @@ T = Tr q over the left-handed fermions. I has weight 0 and no pole, so it must b
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python .../e6_fi_sign.py DIR COMMAND
 """
 
+import functools
 import itertools
 import pickle
 import sys
@@ -29,8 +30,11 @@ from scipy.optimize import linprog
 def oscillators(odd, level):
     """[(number, theta eigenvalue)] of the 24 transverse left oscillators at N = level <= 2."""
     n = int(round(2 * level))
-    if abs(2 * level - n) > 1e-6 or n < 0:
-        return []
+    return [] if abs(2 * level - n) > 1e-6 or n < 0 else partition(odd, n)
+
+
+@functools.cache
+def partition(odd, n):
     out = Counter({(0, 1): 1})                                    # (2 N, sign) -> number
     for step, count, sign in ((2, 16, 1), (4, 16, 1), *(((1, 8, -1), (3, 8, -1)) if odd else
                                                        ((2, 8, -1), (4, 8, -1)))):

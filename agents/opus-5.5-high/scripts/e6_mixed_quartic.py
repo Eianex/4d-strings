@@ -70,14 +70,14 @@ def cyc_t(x, al):
     return fa * fb, 1 - al * x - 2 * (1 - al) * (mean - x / 2)
 
 
-def a2_shells(top=16, sig=1):
+def a2_shells(top=16, eta=1):
     """{(glue, p^2): sum of c_A(p) c_B(p)^*} over the purely right-moving momenta p of plane 1.
 
     They are A2, glued to N by A2*/A2 = Z3. There B is a doublet of Pauli matrices (sigma = -1 on
     A2) and A a phase: for p = m r_0 + n r_2 the product is i^(mn) sigma_a^m sigma_b^n, on the
-    eigenvector of theta with mean value 1/sqrt 3; for the glue classes the value at 3 p.
-    sig = -1 (Abar in the place of A) changes the sign of the vectors outside 2 A2, as the map
-    x -> x/(x-1), w -> -w asks for. Without it the amplitude is not single-valued on x > 1."""
+    eigenvector of theta with mean value eta/sqrt 3; for the glue classes the value at 3 p.
+    The map x -> x/(x-1), w -> -w (Abar in the place of A) changes eta. Without this change the
+    amplitude is not single-valued on x > 1. Which of the two channels has eta = 1: `Mixed`."""
     out = {}
     for m, n in itertools.product(range(-30, 31), repeat=2):
         p2 = Fraction(2 * (m * m + n * n - m * n), 9)
@@ -86,24 +86,25 @@ def a2_shells(top=16, sig=1):
             a, b = (m, n) if glue else (m // 3, n // 3)
             c = 1 if a * b % 4 in (0, 1) else -1
             if a % 2 or b % 2:
-                c = sig * c / 3**.5
+                c = eta * c / 3**.5
             k = int(glue), float(p2)
             out[k] = out.get(k, 0) + c
     return {k: c for k, c in out.items() if abs(c) > 1e-12}
 
 
-SHELLS = {sig: [np.array(sorted((p, c) for (g, p), c in a2_shells(40, sig).items() if g == k)).T
-                for k in (0, 1)] for sig in (1, -1)}
+SHELLS = {eta: [np.array(sorted((p, c) for (g, p), c in a2_shells(40, eta).items() if g == k)).T
+                for k in (0, 1)] for eta in (1, -1)}
 
 
-def a2_theta(x, al, sig=1):
+def a2_theta(x, al, eta=1):
     """[(sum, sum with p^2)] of c_A(p) c_B(p)^* w^(p^2/2) over the momenta p of plane 1, for the two
-    kinds of exchanged momenta of the t channel: left^2 - right^2 - 2 a = 1 and -1/3 mod 2.
+    kinds of exchanged momenta of the t channel: left^2 - right^2 - 2 a = `Mixed.first`/3 mod 2
+    and the other one.
 
-    For sig = 1 the first kind must be (1-x)^(2/3) (integer powers) and the second one integer
+    For eta = 1 the first kind must be (1-x)^(2/3) (integer powers) and the second one integer
     powers at x = 1, or the amplitude is not single-valued: `tests`."""
     lw, z = lnw(np.asarray(x, complex), al), []
-    for p, c in SHELLS[sig]:
+    for p, c in SHELLS[eta]:
         e = np.exp(np.multiply.outer(lw, p) / 2) * c
         z.append(np.array([e.sum(-1), e @ p]))
     return z[0] + z[1], z[0] - z[1] / 2
@@ -125,10 +126,12 @@ class Mixed:
     of the momenta of N in the s channel; a = q_A.q_B; al, e1, e3 as fixed by the H-momenta."""
 
     rb = .5, -.5               # planes 1 and 3 of B
-    first = 3                  # 3 (left^2 - right^2 - 2 a) mod 6 of the first kind of momenta
+    kinds = 3, 5, 1            # 3 (left^2 - right^2 - 2 a) mod 6 of the first kind of momenta:
+    #                            eta = sig, (eta, sig) = (-1, 1) and (1, -1)
 
-    def __init__(self, a, hs, sig, al=1 / 6, ns=((0, 0, 0, 1),)):
-        self.a, self.sig = a, sig
+    def __init__(self, a, hs, sig, al=1 / 6, ns=((0, 0, 0, 1),), eta=None):
+        self.a, self.sig, self.eta = a, sig, sig if eta is None else eta
+        self.first = self.kinds[0 if self.eta == sig else 1 if sig > 0 else 2]
         r = np.array([al, .5])                                    # planes 1 and 3 of A
         b = sig * np.array(self.rb)
         self.al = al if sig > 0 else 1 - al
@@ -149,7 +152,7 @@ class Mixed:
         """s channel: the momenta ns of N and those of the lattice A2 of plane 1."""
         x = np.asarray(x, complex)
         lw = -np.pi * hyp2f1(.5, .5, 1, 1 - x) / hyp2f1(.5, .5, 1, x)      # -> x/16
-        r, th = right(x, self.al, self.e1, self.e3, cyc_s), a2_theta(x, self.al, self.sig)
+        r, th = right(x, self.al, self.e1, self.e3, cyc_s), a2_theta(x, self.al, self.eta)
         th = (th[0] + 2 * th[1]) / 3, (th[0] - th[1]) / 3                  # each glue class
         l2, r2, g = self.ns.T
         e = np.exp(np.multiply.outer(lw, l2 / 2) + np.multiply.outer(np.conj(lw), r2 / 2)) * self.c
@@ -174,7 +177,7 @@ class Mixed:
         n = np.arange(m // 2)
         def taylor(f):
             return (np.exp(-1j * np.outer(n, np.angle(x))) @ (f * x**2) / m).real / rad**n
-        shells, out, log, fin = a2_shells(), 0., 0., 0.
+        shells, out, log, fin = a2_shells(eta=self.eta), 0., 0., 0.
         k_psi = spectator(x, self.al, self.al * self.rb[0] + self.rb[1] / 2)
         for (l2, r2, g), c in zip(self.ns, self.c, strict=True):
             for (gl, p2), cp in shells.items():
@@ -200,7 +203,7 @@ class Mixed:
     def t(self, x):
         x = np.asarray(x, complex)
         lw = -np.pi * hyp2f1(.5, .5, 1, x) / hyp2f1(.5, .5, 1, 1 - x)      # -> (1-x)/16
-        r, th = right(x, self.al, self.e1, self.e3, cyc_t), a2_theta(x, self.al, self.sig)
+        r, th = right(x, self.al, self.e1, self.e3, cyc_t), a2_theta(x, self.al, self.eta)
         s = np.zeros((2, 2, *x.shape), complex)
         for d, r2, n in self.groups:                                        # d = left^2 - right^2
             k = (round((d - 2 * self.a) * 3) - self.first) % 6 // 2         # 0 or 1
@@ -211,19 +214,15 @@ class Mixed:
             out = out + np.conj((r[0] + r[2]) * t0 + r[1] * t1) * s0 + np.conj(r[3] * t0) * s1
         return self.left(x, cyc_t) * out
 
-    def light(self):
-        """[(alpha' m^2, sum of lambda_3^2)] of the lightest exchanged scalars; coefficients of
-        V_3 as in e6_model_e_cubic: lambda_3^2 = 4^(1/3)/4 y^2 4^(-x^2-y^2) per momentum for Abar B
-        (sig = 1, the picture change is in plane 3) and 4^(1/3)/12 4^(-x^2-y^2) for A B (sig = -1,
-        plane 1). Both are 1/12 at the wall y^2 = 1/3, x^2 = 0. The second one is read from the
-        amplitude (e6_endpoint_check.integral gives both residues)."""
-        out = {}
-        for (l2, r2), n in zip(self.hs, self.n, strict=True):
-            if abs(l2 - r2 - 2 * self.a + 1 / 3) < 1e-5:
-                k = round(2 * r2 - 2 / 3, 5)
-                out[k] = out.get(k, 0) + n * 4**(1 / 3) / 4 * 4.**(-l2 - r2) * (
-                    r2 if self.sig > 0 else 1 / 3)
-        return sorted(out.items())
+    def pole(self):
+        """(e, c): the amplitude is c |1-x|^(e-2) near x = 1; e = alpha' m^2/2 of the lightest
+        exchanged scalar and c = lambda_3^2, its cubic coupling as in e6_model_e_cubic."""
+        ph = np.exp(1j * np.pi * (np.arange(32) + .5) / 32)
+        g = [self.t(1 - r * ph).real.mean() / 3**.5 for r in (1e-5, 1e-4)]
+        if min(g) < 1e-3:
+            return 2., 0.
+        e = np.log(g[1] / g[0]) / np.log(10) + 2
+        return float(e), float(g[0] / 1e-5**(e - 2))
 
 
 def gauss(n, a, b):
@@ -263,19 +262,17 @@ def half(m, eps, mapped, n=24):
             out += w * rho**2 * (wp * m.t(1 - rho * np.exp(-1j * ph)).real).sum() / 3**.5
         return out
     tot += ring(.5, 1.) + ring(.05, .5) + ring(1e-4, .05)
-    # |1-x| < 1e-4: the pole of the light scalars
-    inner = sum(2 * np.pi * l3 * 1e-4**(m2 / 2) / (m2 / 2) for m2, l3 in m.light()[:3])
+    e, c = m.pole()                                               # |1-x| < 1e-4
+    inner = 2 * np.pi * c * 1e-4**e / e
     return 2 * tot + inner
 
 
-def quartic(a, minus, plus, eps=.2, n=24, al=1 / 6):
-    """lambda of g^2 |A|^2 |B|^2; minus, plus = (hs, ns) of `Mixed` for the exchanged
-    charges q_B - q_A and -(q_B + q_A); a = q_A.q_B with B of H-momentum (1/2, 0, -1/2)."""
-    out, log, fin = Mixed(a, minus[0], 1, al, minus[1]).disc(eps)
+def quartic(minus, plus, eps=.2, n=24):
+    """lambda of g^2 |A|^2 |B|^2; minus, plus: `Mixed` of the exchanged charges q_B - q_A (sig = 1)
+    and -(q_B + q_A) (sig = -1); a = q_A.q_B with B of H-momentum (1/2, 0, -1/2)."""
+    out, log, fin = minus.disc(eps)
     assert abs(log) < 1e-4
-    for sig, (hs, ns) in ((1, minus), (-1, plus)):
-        m = Mixed(sig * a, hs, sig, al, ns)
-        out += half(m, eps, sig < 0, n)
+    out += half(minus, eps, False, n) + half(plus, eps, True, n)
     return -2 * (out / np.pi - fin)
 
 

@@ -157,9 +157,10 @@ class Quartic:
         y = vh.short(gram, c - np.round(c), bound) @ k
         return y, np.array([np.einsum("ni,ij,nj->n", y, g, y) for g in (self.m.gl, self.m.gr)]).T
 
-    def exchange(self, q6, bound=12., s_bound=8., al=1):
+    def exchange(self, q6, bound=12., s_bound=8., al=1, first=3):
         """(hs, ns) of e6_mixed_quartic.Mixed for the charge q6 (times 6) of theta^2 h. With al = 0,
-        of theta^2: exchanges inside a supersymmetric half (e6_endpoint_check.Susy)."""
+        of theta^2: exchanges inside a supersymmetric half (e6_endpoint_check.Susy). first: which
+        momentum fixes the origin of the phases, `Mixed.kinds`."""
         m = self.m
         off = 2 * m.h + al * m.delta
         t = np.array(q6) - 6 * off @ m.g @ m.ib.T
@@ -176,24 +177,30 @@ class Quartic:
             return None
         y, hs = self.short(self.ker, (v + off) @ self.minus, bound)
         two_a = 2 - np.array(q6) @ self.states.gi @ np.array(q6) / 36       # 2 q_A.q_B
-        first = np.flatnonzero(abs((hs[:, 0] - hs[:, 1] - two_a - al + 1e-4) % 2) < 1e-3)
-        if not len(first):              # another combination of fixed points: not covered here
-            return None
-        first = y[first[0]]
+        kind = np.round((hs[:, 0] - hs[:, 1] - two_a) * 3).astype(int) % 6
+        first = y[np.flatnonzero(kind == (first + 3 * (al == 0)) % 6)[0]]
         n, nn = self.short(self.proj, np.zeros(28), s_bound)
         glue = abs((nn[:, 0] - nn[:, 1] + .5) % 1 - .5) > 1e-4
         return hs, np.c_[nn, glue, np.cos(np.pi * (n @ m.g @ first))]
 
-    def pair(self, i, j, eps=.2, n=14):
-        """(q_A.q_B, light exchanged [alpha' m^2, lambda_3^2], lambda), or None."""
+    def channels(self, i, j, kind=mq.Mixed, bound=12., s_bound=8.):
+        """The two `Mixed` of the scalars i and j. Two combinations of the fixed points of A and B:
+        eta = 1 in the channel q_A - q_B if 2 q_A.q_B is an integer, in the other one if not."""
         a, b = self.states.S[i], self.states.S[j]
         qa, qb = (np.round(6 * s["q"]).astype(int) for s in (a, b))
         dot = float(a["q"] @ self.states.gi @ b["q"])
-        ex = [self.exchange(qa - z * qb) for z in (1, -1)]
-        if any(z is None for z in ex):
-            return None
-        light = [mq.Mixed(z * dot, e[0], z).light()[:3] for z, e in zip((1, -1), ex, strict=True)]
-        return dot, light, float(mq.quartic(dot, *ex, eps, n))
+        eta = 1 if abs(2 * dot - round(2 * dot)) < 1e-6 else -1
+        out = []
+        for z in (1, -1):
+            hs, ns = self.exchange(qa - z * qb, bound, s_bound, int(kind is mq.Mixed),
+                                   3 if eta > 0 else 5 if z > 0 else 1)
+            out.append(kind(z * dot, hs, z, 1 / 6, ns, z * eta))
+        return out
+
+    def pair(self, i, j, eps=.2, n=14):
+        """(q_A.q_B, [(alpha' m^2/2, lambda_3^2)] of the two channels, lambda)."""
+        m = self.channels(i, j)
+        return m[0].a, [z.pole() for z in m], float(mq.quartic(*m, eps, n))
 
     def estimate(self):
         """[(-8 sum lambda_3^2/(alpha' m^2), i, j, lightest alpha' m^2, q_A.q_B, both neutral)]."""

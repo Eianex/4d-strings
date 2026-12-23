@@ -23,7 +23,7 @@ P = -.7
 class Susy(mq.Mixed):
     """B with H-momentum (1/2, 0, 1/2): W = A B X gives |dW|^2, otherwise only the D-term."""
 
-    rb, first = (.5, .5), 0
+    rb, kinds = (.5, .5), (0, 2, 4)
 
 
 def series(m, top=2.6, size=64, rad=.3):
@@ -38,7 +38,7 @@ def series(m, top=2.6, size=64, rad=.3):
         return (np.exp(-1j * np.outer(n, np.angle(x))) @ (f * x**2) / size).real / rad**n
     out = {}
     for (l2, r2, g), c in zip(m.ns, m.c, strict=True):
-        for (gl, p2), cp in mq.a2_shells().items():
+        for (gl, p2), cp in mq.a2_shells(eta=m.eta).items():
             if gl != int(g) or (l2 + r2 + p2) / 2 >= top:
                 continue
             a = taylor(le * np.exp(l3 * l2 / 2))
@@ -136,17 +136,6 @@ def crossing(minus, plus):
             abs(plus.t(y / (y - 1)) / 3**.5 * abs(1 - y)**-4 / minus.s(y) - 1).max())
 
 
-def channels(q, i, j, kind=mq.Mixed, bound=12., s_bound=10.):
-    """The two Mixed (or Susy) of the scalars i, j of e6_cubics_2532.Quartic, or None."""
-    a, b = q.states.S[i], q.states.S[j]
-    qa, qb = (np.round(6 * s["q"]).astype(int) for s in (a, b))
-    dot = float(a["q"] @ q.states.gi @ b["q"])
-    ex = [q.exchange(qa - z * qb, bound, s_bound, int(kind is mq.Mixed)) for z in (1, -1)]
-    if any(e is None for e in ex):
-        return None
-    return [kind(z * dot, e[0], z, 1 / 6, e[1]) for z, e in zip((1, -1), ex, strict=True)]
-
-
 def main():
     """Six minutes. CACHE as in e6_cubics_2532.py."""
     import sys
@@ -156,13 +145,14 @@ def main():
     q.at(c.vc.model()["inner_eps"])
     s = q.states.S
     print("mixed pairs: q_A.q_B, crossing, [exponent, residue] at 1 and oo, lambda, second method")
-    for i, j in ((23, 227), (25, 239), (27, 228)):
-        m = channels(q, i, j)
+    for i, j in ((23, 227), (25, 239), (23, 226), (23, 213)):
+        m = q.channels(i, j)
         out, res, _ = value(*m)
-        print((i, j), round(m[0].a, 3), crossing(*m), res, out, q.pair(i, j)[1:], flush=True)
+        print((i, j), round(m[0].a, 3), crossing(*m), res, out, q.pair(i, j), flush=True)
     print("supersymmetric pairs: crossing, lambda - q_A.q_B")
-    for i, j in ((23, 168), (23, 184), (29, 168), (83, 207), (83, 228), (83, 204)):
-        m = channels(q, i, j, Susy)
+    for i, j in ((23, 168), (23, 184), (29, 168), (23, 162), (29, 162), (83, 207), (83, 228),
+                 (83, 204), (83, 211), (83, 213)):
+        m = q.channels(i, j, Susy)
         print(s[i]["k"], s[j]["k"], (i, j), "q_A.q_B =", round(m[0].a, 3), crossing(*m),
               value(*m)[0] - m[0].a, flush=True)
 

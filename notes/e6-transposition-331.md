@@ -1807,6 +1807,40 @@ Con m₃/₂ → 0 sale −q_A·q_B = −0,75, el valor supersimétrico: es otro
 
 Scripts: `e6_valley_p_quartic.py`, `e6_valley_p_masses.py`, `e6_valley_p_proton.py`. Informe: [`valley-p.md`](../agents/opus-5.5-high/reports/valley-p.md).
 
+## 74. R6112 a R6117: S5, S5b y S5c no obligan a conservar ningún U(1), y S5c tiene un candidato a vacío
+
+**Son modelos nuevos (R6112).** Son la órbita 5 dividida por un desplazamiento de orden 2 (R6089), con tres familias. Los tres tienen un U(1) anómalo; las siete órbitas no tienen ninguno, y mover el toro no cambia Tr q.
+
+| | Weyl racional / general | \|Tr q\|² | oculto en un punto general | primer Yukawa up |
+|---|---:|---:|---|---:|
+| S5 | 300 / 244 | 864 | SU(2)₁ | 4 vevs |
+| S5b | 304 / 232 | 528 | SU(2)₁ | 5 vevs |
+| S5c | 324 / 244 | 432 | SU(3)₁ | **2 vevs** |
+
+**Ningún U(1) forzado (R6113).** Un vacío supersimétrico pide Σ nᵢqᵢ = −c·Tr q con nᵢ ≥ 0 y c > 0. Hay soluciones enteras exactas con todos los campos neutros cargados encendidos (69, 67 y 57), y sus cargas tienen rango 10 = 14 − 4. Solo queda Y. En S esto fallaba (R6094). Las soluciones están en `data/e6_model_s5.json` y el test las comprueba con enteros. *symbolic, dada la lista de cargas.* Con todo encendido también está permitido W: no es un vacío, solo dice que no hay obstrucción de cargas.
+
+**Masas permitidas (R6114).** Todos los pares D–dᶜ y H_u–L, los octetes, los tripletes débiles y el (3,2) exótico. No hay Q uᶜ H_u cúbico. *numerical; los órdenes son cotas.*
+
+**Un par de Higgs sin triplete (R6115).** Sale de θ²e(δ) y θ⁴e(δ), con cargas opuestas. No tiene masa en 4 de las 8 direcciones complejas del toro, y su término de masa es un módulo. Nada fija aún ese módulo.
+
+**El candidato V de S5c (R6116).** Ocho vevs con cargas independientes: ningún producto es neutro y W = 0 sobre ellos a todo orden.
+
+| | en V |
+|---|---|
+| pares D–dᶜ | 7 de 7 con masa |
+| dobletes | 7 de 8 con masa; queda el par de R6115 |
+| familias con masa | 2 de cada tipo |
+| uᶜdᶜdᶜ ligero | ninguno |
+| Q L dᶜ, L L eᶜ | con un vev: **no hay paridad de materia** |
+| QQQL, uᶜuᶜdᶜeᶜ | orden 6 |
+| sin masa | 2 octetes, 2 tripletes débiles, un par (3,2) con \|6Y\| = 5, un par 3 + 3̄ oculto |
+
+**V no está demostrado.** Una fuente F de orden 3 tiene que anularse moviendo un módulo del toro, ℓ(M)·φφφ·χ con ℓ = 0, y ℓ no está calculada. Los vevs, 0,37 y 0,52 en unidades de la cuerda, no son pequeños. *heuristic.*
+
+**La fuerza oculta (R6117).** SU(3) con un sabor sin masa: W = 2(Λ⁸/q̄q)^{1/2}, compatible con el U(1) anómalo y sin mínimo. No fija el dilatón. *heuristic.*
+
+Scripts: `e6_model_s5.py`, `e6_model_s5_search.py`. Informe: [`model-s5.md`](../agents/opus-5.5-high/reports/model-s5.md).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -1819,4 +1853,4 @@ Scripts: `e6_valley_p_quartic.py`, `e6_valley_p_masses.py`, `e6_valley_p_proton.
 
 ## Siguiente paso
 
-(000) El signo del término de Fayet–Iliopoulos en P (sección 73) y la masa² del eᶜ de (1,0) y del doblete de (3,1) con la integral completa del toro. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(0000) En S5, S5b y S5c (sección 74): elegir primero la simetría que protege el protón y buscar después vevs que la respeten; en V, el coeficiente ℓ(M) de la tercera fuente F. (000) El signo del término de Fayet–Iliopoulos en P (sección 73) y la masa² del eᶜ de (1,0) y del doblete de (3,1) con la integral completa del toro. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

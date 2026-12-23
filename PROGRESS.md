@@ -4,6 +4,32 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 23 de diciembre de 2026 (segunda entrada) · Frente B: tres modelos nuevos sin fuerza sobrante obligada, y S5c con un candidato a vacío
+
+**La idea.** El modelo S se quedaba atascado: una fuerza de más, U(1)′, sobrevivía siempre y dejaba quarks y leptones sobrantes sin masa. Hemos mirado si les pasa lo mismo a S5, S5b y S5c, los otros tres modelos con tres familias. Los tres son supersimétricos.
+
+**Qué salió.**
+- **Son modelos nuevos (R6112).** Tienen un tipo de fuerza que ninguna de nuestras siete órbitas tiene: un U(1) cuyas cargas no suman cero. *Comprobado con código.*
+- **No les sobra ninguna fuerza por obligación (R6113).** Todos los campos neutros pueden encenderse a la vez, y entonces solo queda la hipercarga. *Demostrado con números enteros exactos, dada la lista de partículas.*
+- **Todo lo que sobra puede tener masa (R6114).** El quark top aparece antes en S5c que en los otros dos. *Comprobado con código qué está prohibido; lo permitido puede ser muy pequeño.*
+- **Un Higgs sin compañero de color (R6115).** En un lugar especial del espacio interno, el par de Higgs queda ligero y el triplete que suele acompañarlo no existe. *Comprobado con código. Nada obliga aún a estar en ese lugar.*
+- **Un candidato a vacío, V (R6116).** Está en S5c. Los quarks down sobrantes pesan, queda un solo par de Higgs y dos familias tienen masa. *Argumento físico: falta un coeficiente que decide si V existe.*
+- **La fuerza oculta no sujeta el modelo (R6117).** Empuja sin llegar a un mínimo. *Argumento físico.*
+
+| | S | S5c con V |
+|---|---|---|
+| fuerza de más obligada | sí, U(1)′ | **no** |
+| parejas de quarks down sobrantes con masa | falta masa para 3 | **7 de 7** |
+| familias con masa | 3 de 3, pero entonces cae el protón | 2 de 3 |
+| protón | protegido solo si los leptones no pesan | **a medias**: falta una protección contra el número leptónico |
+| partículas que siguen sin masa | octetes, tripletes | octetes, tripletes y una pareja exótica |
+
+**Qué significa.** El obstáculo de S no es general. Pero V no sirve todavía como mundo real: rompe mucho el número leptónico y deja partículas con color sin masa.
+
+**Qué viene.** Darle la vuelta a la búsqueda: elegir primero la simetría que protege el protón, y encender solo lo que la respeta.
+
+**Registro:** R6112 a R6117. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 74. Informe: [modelos S5](agents/opus-5.5-high/reports/model-s5.md).
+
 ## 23 de diciembre de 2026 (primera entrada) · Frente B: el 2532 cae, y en una dirección que da casi el Modelo Estándar; el valle de P tampoco es el fondo
 
 **La idea.** Un modelo sin supersimetría puede estar en un paso de montaña y no en un valle. En el 2532 faltaba mirar los términos cúbicos y cuárticos entre sus escalares. Un primer cálculo decía que caía a cuarto orden. Lo hemos comprobado por otros caminos, y luego hemos seguido la caída.

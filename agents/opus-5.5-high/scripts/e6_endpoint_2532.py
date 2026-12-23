@@ -15,8 +15,11 @@ region (e6_mixed_quartic.py, checked by e6_endpoint_check.py).
 `physics`    Selection rules at the point with 226 fermions with A on: unbroken U(1)s, masses of the
              extra pairs, Yukawas, neutrinos, proton. X = B-L + W and T + 6 W are blind to A.
 
+`charged`    One weight of each Standard Model multiplet of A against the same neutral B.
+
 Run (2 min): PYTHONPATH=src:agents/opus-5.5-high/scripts python .../e6_endpoint_2532.py
-Rebuild the table (one hour, one process): --table CACHE, cache of e6_cubics_2532.py.
+Rebuild the tables (half an hour, one process): --table CACHE, --charged CACHE,
+with the cache of e6_cubics_2532.py.
 """
 
 import argparse
@@ -62,12 +65,34 @@ def table(cache, extra=()):
     return out
 
 
-def flat(raw, name):
+def charged(cache):
+    """Same rows with one weight of each Standard Model multiplet: A charged and B neutral, then
+    A neutral and B charged. Points "inner" and "generic"."""
+    import e6_cubics_2532 as c
+    q, x = c.Quartic(cache), c.vc.model()
+    move = json.loads(em.OUT.read_text())["states"]["2532"]["move"]
+    s, neutral = q.states.S, q.states.neutral
+    a, b = ([i for i, z in enumerate(s) if z["k"] == k and (k == (5, 0) or z["L"][20] > 0)
+             and z["col"] in ((0, 0), (0, -1), (0, 1)) and z["t3"] >= 0] for k in ((5, 0), (3, 1)))
+    pairs = [(i, j) for i in a for j in b if (i in neutral) != (j in neutral)]
+    out = {"fields": {i: [*s[i]["col"], s[i]["t3"], s[i]["Y"]] for i in a + b if i not in neutral},
+           "points": {}}
+    for name, moves in (("inner", [x["inner_eps"]]), ("generic", [x["inner_eps"], move])):
+        q.at(*moves)
+        rows = out["points"][name] = []
+        for i, j in pairs:
+            dot, _, lam = q.pair(i, j)
+            rows.append([i, j, round(dot, 4), round(lam, 3)])
+            print(name, rows[-1], flush=True)
+    return out
+
+
+def flat(raw, name, rows=None):
     """{A: (smallest sum_B lambda |B|^2 over D-flat |B|^2 with sum 1, the B that are on)}."""
     q = np.array([raw["6 q"][str(j)] for j in raw["B"]]) / 6
-    out = {}
-    for i in raw["A"]:
-        lam = {r[1]: r[3] for r in raw["points"][name] if r[0] == i}
+    out, rows = {}, rows or raw["points"][name]
+    for i in sorted({r[0] for r in rows if r[1] in raw["B"]}):
+        lam = {r[1]: r[3] for r in rows if r[0] == i}
         r = linprog([lam[j] for j in raw["B"]], A_eq=np.vstack([q.T, np.ones(len(q))]),
                     b_eq=[0] * 14 + [1], bounds=(0, None), method="highs")
         out[i] = float(r.fun), [j for j, w in zip(raw["B"], r.x, strict=True) if w > 1e-6]
@@ -148,12 +173,18 @@ def physics():
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--table", metavar="CACHE")
+    ap.add_argument("--charged", metavar="CACHE")
     args = ap.parse_args()
     if args.table:
         raw = json.loads(json.dumps(table(args.table)))
     else:
         raw = json.loads(DATA.read_text())
+    if args.charged:
+        raw["charged"] = json.loads(json.dumps(charged(args.charged)))
     raw["flat"], raw["truncated"] = {}, {}
+    if "charged" in raw:
+        raw["charged flat"] = {k: flat(raw, k, v) for k, v in raw["charged"]["points"].items()}
+        print(raw["charged flat"], flush=True)
     for name in raw["points"]:
         z = raw["flat"][name] = flat(raw, name)
         print(name, z, flush=True)

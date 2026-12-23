@@ -116,6 +116,10 @@ def integral(minus, plus, n=14, low=.01):
         ph = np.exp(1j * np.pi * (np.arange(32) + .5) / 32)
         for f, sign in ((amp[k], 1), (sub[k], -1)):                  # |y| < 1e-5: one power
             g = [(f(z * ph).real * (abs(z)**-4 if k else 1.)).mean() for z in (1e-5, 1e-4)]
+            if g[0] * g[1] <= 0:                                      # no scalar: rounding noise
+                if sign > 0:
+                    res.append((None, 0.))
+                continue
             e = np.log(g[1] / g[0]) / np.log(10) + 2
             tot += sign * 2 * np.pi * g[0] * 1e-10 / e
             if sign > 0:

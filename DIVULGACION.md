@@ -1,6 +1,53 @@
 # Divulgación: Opus
 
-## Lo último (23 de diciembre, cuarta entrada): cómo saber si un universo se cae, y por qué apartamos el 2532
+## Lo último (23 de diciembre, quinta entrada): cinco medidas, cuatro ajustes y una que se resiste
+
+**En una frase.** Si las partículas que faltan pesan unos mil millones de veces más que un protón, nuestro modelo S5c acierta a la vez el top y el Higgs, pero la fuerza fuerte le sale un poco floja.
+
+**Por qué pensar en masas tan grandes.** La supersimetría dice que cada partícula tiene una pareja. Se buscaron en el LHC, que llega a unos miles de GeV, y no aparecieron. (Un GeV es más o menos la masa de un protón.) Una salida es que existan, pero pesen muchísimo más. Llamemos m_S a esa masa.
+
+**La pista del Higgs.** El campo de Higgs tiene una energía propia con dos términos. El segundo es λ · φ⁴, donde φ es el valor del campo y λ dice cuánto se resiste a crecer. Con la masa medida del Higgs, 125,2 GeV, λ vale 0,126 a nuestras energías.
+
+Pero λ cambia con la energía, sobre todo por culpa del top, que lo empuja hacia abajo. Con los valores medidos llega a cero cerca de 3·10¹⁰ GeV. Y la supersimetría exige justo eso, un λ pequeño, si las dos copias del Higgs que necesita pesan casi lo mismo. *Es una idea conocida, publicada hacia 2012.* En S5c las dos copias son gemelas de nacimiento, así que encaja de forma natural.
+
+**Las tres fuerzas.** Cada fuerza tiene una intensidad α. Se suele mirar 1/α: cuanto mayor, más floja la fuerza. A la energía de la cuerda las tres deberían coincidir. Con todo lo nuevo a una masa m_S = 7·10⁸ GeV queda así:
+
+| fuerza | 1/α a la energía de la cuerda |
+|---|---:|
+| hipercarga | 8,9 |
+| débil | 8,9 |
+| fuerte | 7,2 |
+
+Son las fuerzas medidas, llevadas hasta allí. Las dos primeras coinciden porque elegimos m_S para eso. La tercera se queda 8,9 − 7,2 = 1,7 por debajo. Visto al revés, si obligamos a que las tres sean iguales arriba y bajamos al laboratorio, el modelo dice α₃ = 0,098 y se mide 0,118.
+
+**La cuenta honesta.** Tenemos cinco medidas: tres fuerzas, el top y el Higgs. Hemos elegido cuatro números para que encajen: m_S, la intensidad de la cuerda, el reparto entre los dos Higgs y el tamaño de unos campos encendidos. Cinco menos cuatro es una. **Solo hay una predicción de verdad, y falla.**
+
+Entonces, ¿por qué nos interesa? Por dos razones:
+
+- el tamaño de campos que pide el top, 0,044, se parece al que ya tenía nuestro candidato V, 0,051. Nadie lo ajustó para eso;
+- el fallo es de los que una corrección de la propia cuerda puede tapar. Esa corrección existe y no la hemos calculado.
+
+**El elefante en la habitación.** En física cuántica, una partícula como el Higgs recoge contribuciones de todo lo pesado que toca. Con m_S = 10⁹ GeV, su masa² recibe algo como 10¹⁸, y tiene que quedar en unos 10⁴. Hay que cancelar 10¹⁸/10⁴ = 10¹⁴: dos números que coinciden en 14 cifras. Es como que dos personas digan al azar el mismo número de 14 cifras. Este modelo no lo explica.
+
+**Qué más sabemos.**
+
+| pregunta | estado |
+|---|---|
+| ¿es correcto el 1,983 de la entrada del top? | ✅ rehecho desde cero: 1,976 ± 0,009 |
+| ¿encajan el top y el Higgs a la vez? | ✅ sí, ajustando dos números |
+| ¿encajan las tres fuerzas? | ❌ no, por poco |
+| ¿sale bien el quark charm en V? | ❌ trae quarks extra que estropean las fuerzas |
+| ¿y los neutrinos? | ❌ salen cientos de veces demasiado pesados en V |
+| ¿está a salvo el protón? | más que antes, pero depende de un término que falta calcular |
+| ¿y la materia oscura? | se pierde el candidato clásico |
+
+*Las fuerzas y el 1,983 están comprobados con código. El top, el Higgs, los neutrinos y el protón son argumentos físicos con números.*
+
+**Qué viene.** Calcular la corrección de la cuerda para cada fuerza. Necesitamos que baje el 1/α de la fuerte entre 1,2 y 1,8 sin separar las otras dos. Si va al revés, esta versión del modelo se acaba.
+
+**Para leer más.** arXiv:1206.2655 (Ibáñez y otros) y 1108.6077 (Giudice y Strumia), sobre el Higgs y la supersimetría a gran escala.
+
+## 23 de diciembre (cuarta entrada): cómo saber si un universo se cae, y por qué apartamos el 2532
 
 **En una frase.** Hemos aprendido a calcular enteras las masas de unos campos que deciden si un modelo es estable. Al probarlo con el 2532, el color no aguanta.
 

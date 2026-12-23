@@ -8,7 +8,7 @@ m_S es la masa común de las superpartículas y de los sobrantes de S5c (dos oct
 
 1. **No hay solución común sin ayuda, pero falta una sola cosa.** Con todo a la misma escala, α₁ y α₂ se encuentran si m_S ≈ 0,4–1,3·10⁹ GeV y g_st ≈ 1,65. Entonces α₃(M_Z) sale **0,097–0,103**, y se mide 0,118. A la escala de la cuerda, el color falla un 13–21 %.
 2. **m_h y m_t sí encajan en esa misma escala.** m_h pide tan β = 1,41–1,53. El modelo da un argumento para tan β = 1,2–1,6 (hasta 2,3 con gauginos pesados). El top pide α′|s s′| = 0,039–0,046, y V tiene 0,051.
-3. **La cuenta de números.** Hay cinco datos: tres acoplos, m_t y m_h. Ajusto cuatro: m_S, g_st, tan β y |s s′|. Queda una predicción, α₃, y **falla**. Con un quinto número, por ejemplo un umbral de la cuerda de 1,2 a 1,8 unidades en 1/α₃, encaja todo, pero ya no se predice nada.
+3. **La cuenta de números.** Hay cinco datos: tres acoplos, m_t y m_h. Ajusto cuatro: m_S, g_st, tan β y |s s′|. Queda una predicción, α₃, y **falla**. Con un quinto número, por ejemplo un umbral de la cuerda que baje 1/α₃ de 1,2 a 1,8 unidades, encaja todo, pero ya no se predice nada.
 4. **10¹² GeV no funciona.** Ahí el fallo pasa a α₁: 4,4 unidades de 24, un 19 %. Además el Higgs pediría un cuártico negativo con los valores centrales.
 5. **Separar las masas ayuda poco.** Con factores libres de 1/3 a 3 en cada masa, aciertan α₃ al ±0,002 **2 de 300** sorteos. Los dos llevan los tripletes ligeros y los octetes y el par pesados.
 6. **R6121 se confirma** con otro cálculo: 1,976 ± 0,009 frente a 1,983.
@@ -180,4 +180,4 @@ Datos: [`e6_high_scale.json`](../data/e6_high_scale.json), [`e6_high_scale_vacuu
 
 Literatura abierta: 1307.3536 (valores en M_t y en la masa de Planck), 1108.6077 (condición para λ, mezcla de stops, cota de split), 0910.2235 (Higgs con supersimetría a 10¹⁴ GeV), 1206.2655 y 1301.5167 (escala intermedia, tan β ≈ 1 de un hipermultiplete), 1204.2551 (simetría de desplazamiento), hep-ph/0406039 (cotas de λ′λ″), hep-ph/0601023 (vida del protón).
 
-**Siguiente paso exacto:** calcular los umbrales de la cuerda de S5c en 1/α₁, 1/α₂ y 1/α₃ con los sectores N = 2 (θ² y θ³) en función de los módulos T y U del plano 3. Hace falta 1/α₃ − 1/α₂ entre +1,2 y +1,8 con 1/α₁ − 1/α₂ ≈ 0. Si la proporción de los coeficientes b de esos sectores no lo permite, S5c con una sola escala queda descartado.
+**Siguiente paso exacto:** calcular los umbrales de la cuerda de S5c en 1/α₁, 1/α₂ y 1/α₃ con los sectores N = 2 (θ² y θ³) en función de los módulos T y U del plano 3. Hace falta que bajen 1/α₃ respecto de 1/α₂ entre 1,2 y 1,8 unidades sin mover 1/α₁ − 1/α₂. Si la proporción de los coeficientes b de esos sectores no lo permite, S5c con una sola escala queda descartado.

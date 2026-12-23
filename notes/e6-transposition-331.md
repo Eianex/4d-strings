@@ -1921,6 +1921,46 @@ El margen llega a 6 unidades y viene de τ₂ > 3. Los dos uᶜ forman una direc
 
 Scripts: `e6_scalar_masses_2532.py`, `e6_proton_masses_2532.py`. Informe: [`scalar-masses-2532.md`](../agents/opus-5.5-high/reports/scalar-masses-2532.md).
 
+## 78. R6128 a R6130: en V la masa intermedia es un ajuste, y el charm choca con la unificación
+
+**Las masas de los adjuntos (R6128).** En V, W no es invariante bajo la R discreta y el producto A·A de cada octete, triplete y par (3,2) sí. Su masa está prohibida a todo orden. Con uno cualquiera de otros 44 campos neutros encendido aparece al mismo orden que W. *symbolic.* La escala natural es entonces la del gravitino. Para un adjunto sin torcer y W constante, |m_A| = m₃/₂ exactamente. *Para los de θ³, heuristic.* Los 10¹²–10¹³ GeV de la sección 76 son un ajuste.
+
+**El top con módulos (R6129).** Mover el toro es un cambio de Lorentz de la red (8, 2), y el acoplo sigue siendo una suma exacta. Hasta |z| = 0,3 cambia entre −14 y +9 % en doce direcciones. La tercera fuente F de V es una forma lineal ℓ(z), con pendiente 38,45. Se anula en un hiperplano, y allí no vuelve ningún estado del punto racional. Así V pasa la prueba que faltaba en la sección 74, a orden lineal.
+
+**El charm (R6130).** Con ℓ·z = 0 queda una sola dirección ζ que lo enciende:
+
+y_c/y_t = 1,62 |ζ|, y a la vez M(dos pares Q + Q̄) = 0,82 |ζ|/√α′.
+
+El charm medido pide |ζ| = 0,0017. Entonces esos pares pesan 2·10¹⁵ GeV y los tres acoplos ya no se encuentran. **V no es un vacío realista tal como está.** *numerical.*
+
+Scripts: `e6_charm_s5c.py`, `e6_charm_running.py`. Informe: [`charm-s5c.md`](../agents/opus-5.5-high/reports/charm-s5c.md).
+
+## 79. R6131 a R6133: superpartículas y sobrantes a la misma escala alta
+
+**La pregunta.** Si los adjuntos pesan como el gravitino, las superpartículas también deberían. Por debajo de esa escala, m_S, queda solo el Modelo Estándar. ¿Encajan a la vez las tres fuerzas, m_t y m_h?
+
+**Las fuerzas (R6131).** Lo que falta en M_s, en unidades de 1/α, a dos lazos:
+
+| m_S (GeV) | g_st | 1/α₁ − 1/α₂ | 1/α₃ − 1/α₂ |
+|---|---:|---:|---:|
+| 10⁹ | 1,62 | −0,2 | −1,6 |
+| 10¹⁰ | 1,32 | −1,6 | −1,1 |
+| 10¹² | 1,03 | −4,4 | −0,3 |
+
+α₁ = α₂ pide m_S = 0,4–1,3·10⁹ GeV y entonces α₃(M_Z) = 0,097–0,103. Medido: 0,118. Con diez factores independientes entre 1/3 y 3, aciertan 2 de 300 sorteos. *numerical, sin umbrales de la cuerda.*
+
+**El Higgs y el top (R6132).** λ(m_S) = (g₂² + 3/5 g₁²)/8 · cos²2β, con V = λ|H|⁴. A esa escala m_h pide tan β = 1,41–1,53, y m_t pide α′|s s′| = 0,039–0,046; V tiene 0,051. El par de Higgs de R6115 es un hipermultiplete N = 2, y eso favorece tan β cerca de 1, como en 1206.2655. Con masas blandas iguales en M_s sale m_h = 123–131 GeV. *heuristic.*
+
+**La cuenta.** Cinco datos: tres acoplos, m_t y m_h. Cuatro números ajustados: m_S, g_st, tan β y |s s′|. La única predicción es α₃ y falla en un 13–21 % a la escala de la cuerda. Un umbral de la cuerda que bajara 1/α₃ de 1,2 a 1,8 unidades lo arreglaría; no está calculado.
+
+**Una coincidencia.** El condensado del SU(3) oculto con su par sin masa cumple m₃/₂ = m_S en 2–8·10⁹ GeV, la misma década. *heuristic: ese potencial no tiene mínimo.*
+
+**Consecuencias (R6133).** El Higgs ligero pide un ajuste fino de (100 GeV/m_S)² = 10⁻¹⁴. QLdᶜ deja de estar excluido por el protón mientras uᶜdᶜdᶜ no supere 10⁻¹². En V dos dobletes ligeros tienen un acoplo L H_u N sin vevs con un N sin masa supersimétrica: con N a 10⁹ GeV y acoplo 0,1 salen neutrinos de 200 eV. Es demasiado.
+
+**R6121, otra vez.** Un Monte Carlo sobre los planos enteros de x y w, con las sumas de E₈ escritas como productos de funciones theta, da 1,976 ± 0,009. Antes: 1,983.
+
+Scripts: `e6_high_scale.py`, `e6_high_scale_vacuum.py`, `e6_top_recheck.py`. Informe: [`high-scale-susy.md`](../agents/opus-5.5-high/reports/high-scale-susy.md).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -1933,4 +1973,4 @@ Scripts: `e6_scalar_masses_2532.py`, `e6_proton_masses_2532.py`. Informe: [`scal
 
 ## Siguiente paso
 
-(000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (00000) El charm de V (sección 76): la misma amplitud de cinco campos con un módulo del plano 3 insertado, para Q195 u159 s₃₅ s′; después, la métrica de Kähler de los campos de θ y θ³ a orden α′|v|². (0000) En S5, S5b y S5c (sección 74): elegir primero la simetría que protege el protón y buscar después vevs que la respeten; en V, el coeficiente ℓ(M) de la tercera fuente F. (000) El signo del término de Fayet–Iliopoulos en P (sección 73) y la masa² del eᶜ de (1,0) y del doblete de (3,1) con la integral completa del toro. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (00000) Los umbrales de la cuerda de S5c en los tres 1/α (sección 79), con los sectores N = 2 de θ² y θ³ en función de T y U del plano 3: hace falta que bajen 1/α₃ respecto de 1/α₂ entre 1,2 y 1,8 sin mover 1/α₁ − 1/α₂. Después, un vacío donde los dos pares Q + Q̄ de θ⁰ pesen por los vevs (sección 78). (0000) En S5, S5b y S5c (sección 74): elegir primero la simetría que protege el protón y buscar después vevs que la respeten. (000) El signo del término de Fayet–Iliopoulos en P (sección 73) y la masa² del eᶜ de (1,0) y del doblete de (3,1) con la integral completa del toro. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

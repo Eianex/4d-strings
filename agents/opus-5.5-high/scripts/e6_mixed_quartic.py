@@ -214,15 +214,20 @@ class Mixed:
             out = out + np.conj((r[0] + r[2]) * t0 + r[1] * t1) * s0 + np.conj(r[3] * t0) * s1
         return self.left(x, cyc_t) * out
 
-    def pole(self):
-        """(e, c): the amplitude is c |1-x|^(e-2) near x = 1; e = alpha' m^2/2 of the lightest
-        exchanged scalar and c = lambda_3^2, its cubic coupling as in e6_model_e_cubic."""
+    def poles(self, top=1.5):
+        """[(e, c)]: near x = 1 the amplitude is the sum of c |1-x|^(e-2). e = alpha' m^2/2 =
+        right^2 - 1/3 of the exchanged scalars (left^2 - right^2 = 2 a - 1/3), up to three below
+        top; c = sum of lambda_3^2, the cubic couplings as in e6_model_e_cubic, fitted."""
+        e = self.hs[abs(self.hs[:, 0] - self.hs[:, 1] - 2 * self.a + 1 / 3) < 1e-4, 1] - 1 / 3
+        e = np.sort(e[(e > 1e-4) & (e < top)])
+        if not len(e):
+            return []
+        e = e[np.r_[True, np.diff(e) > 1e-4]][:3]
         ph = np.exp(1j * np.pi * (np.arange(32) + .5) / 32)
-        g = [self.t(1 - r * ph).real.mean() / 3**.5 for r in (1e-5, 1e-4)]
-        if min(g) < 1e-3:
-            return 2., 0.
-        e = np.log(g[1] / g[0]) / np.log(10) + 2
-        return float(e), float(g[0] / 1e-5**(e - 2))
+        rho = np.array([1e-6, 1e-5, 1e-4, 1e-3])
+        g = np.array([self.t(1 - r * ph).real.mean() / 3**.5 for r in rho])
+        c = np.linalg.lstsq(rho[:, None]**(e - e[0]), g * rho**(2 - e[0]), rcond=None)[0]
+        return [(float(x), float(y)) for x, y in zip(e, c, strict=True)]
 
 
 def gauss(n, a, b):
@@ -262,8 +267,7 @@ def half(m, eps, mapped, n=24):
             out += w * rho**2 * (wp * m.t(1 - rho * np.exp(-1j * ph)).real).sum() / 3**.5
         return out
     tot += ring(.5, 1.) + ring(.05, .5) + ring(1e-4, .05)
-    e, c = m.pole()                                               # |1-x| < 1e-4
-    inner = 2 * np.pi * c * 1e-4**e / e
+    inner = sum(2 * np.pi * c * 1e-4**e / e for e, c in m.poles())           # |1-x| < 1e-4
     return 2 * tot + inner
 
 

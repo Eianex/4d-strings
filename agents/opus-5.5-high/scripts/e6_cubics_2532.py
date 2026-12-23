@@ -12,11 +12,12 @@ and has no momentum in it. Control: at the rational point the same rule kills no
 allowed couplings, all with fields H, and those of R6060 among them are known to be non-zero.
 
 Quartics. E and A alone, or E and B alone: supersymmetric, V_4 = |dW|^2 + D^2/2 >= 0. The only mixed
-ones are A A* B B*: `mixed` (e6_mixed_quartic.py). Units g^2, g of a level-2 group.
+ones are A A* B B*: `Quartic` gives the exchanged momenta to e6_mixed_quartic.py; results in
+e6_endpoint_2532.py. Units g^2, g of a level-2 group.
 
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python .../e6_cubics_2532.py CACHE [--quartic]
-(CACHE/orb0.pkl of e6_no_susy_orbits.setup; --quartic needs CACHE/energy2532.pkl of e6_vacuum_2532
-and takes about fifteen minutes. Results in data/e6_cubics_2532.json.)
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python .../e6_cubics_2532.py CACHE
+(CACHE/orb0.pkl of e6_no_susy_orbits.setup; `Quartic` also needs CACHE/energy2532.pkl of
+e6_vacuum_2532. Results in data/e6_cubics_2532.json; "frames" are two points of the region.)
 """
 
 import argparse
@@ -200,7 +201,7 @@ class Quartic:
     def pair(self, i, j, eps=.2, n=14):
         """(q_A.q_B, [(alpha' m^2/2, lambda_3^2)] of the two channels, lambda)."""
         m = self.channels(i, j)
-        return m[0].a, [z.pole() for z in m], float(mq.quartic(*m, eps, n))
+        return m[0].a, [z.poles() for z in m], float(mq.quartic(*m, eps, n))
 
     def estimate(self):
         """[(-8 sum lambda_3^2/(alpha' m^2), i, j, lightest alpha' m^2, q_A.q_B, both neutral)]."""
@@ -224,51 +225,14 @@ class Quartic:
         return sorted(out)
 
 
-def quartics(cache, frames, only=()):
-    x, raw = vc.model(), json.loads(em.OUT.read_text())["states"]["2532"]
-    import e6_vacuum_moduli as vm
-    q, out = Quartic(cache), {}
-    pot = vc.energy(cache)
-    points = {p["name"]: {"frames": vm.point_from(pot.mod, p["y"])}
-              for p in vc.load()["points"] if p["name"] in ("plane", "saddle")}
-    points = {"inner": {"moves": [x["inner_eps"]]},
-              "generic": {"moves": [x["inner_eps"], raw["move"]]}, **points}
-    points |= {k: {"frames": tuple(map(np.array, z))} for k, z in frames.items()}
-    for name, p in points.items():
-        if only and name not in only:
-            continue
-        q.at(*p.get("moves", ()), frames=p.get("frames"))
-        tab, seen, skipped = q.estimate(), {}, []
-        for e, i, j, m2, _, neutral in tab:
-            key = round(e, 4), neutral
-            if neutral and e < -1 and key not in seen and len(seen) < 4:
-                z = q.pair(i, j)
-                if z is None:
-                    skipped.append(float(round(e, 4)))
-                else:
-                    seen[key] = i, j, m2, z
-        out[name] = [{"A, B": z[:2], "alpha' m^2 of H": round(z[2], 5), "q_A.q_B": round(
-            z[3][0], 4) + 0., "exchange of the lightest H": k[0], "lambda": round(z[3][2], 2)}
-            for k, z in seen.items()]
-        print(name, len(tab), "pairs with a light H; not covered:", sorted(set(skipped)),
-              json.dumps(out[name]), flush=True)
-    return out
-
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cache")
-    ap.add_argument("--quartic", action="store_true")
-    ap.add_argument("--points", nargs="*", default=(), help="only these points")
     args = ap.parse_args()
     out = json.loads(OUT.read_text()) if OUT.exists() else {}
     print("gravitini of <theta>, <theta h>, and common", len(gravitini(0)), len(gravitini(1)),
           len(set(gravitini(0)) & set(gravitini(1))))
-    if args.quartic:
-        out.setdefault("mixed quartic", {}).update(
-            quartics(args.cache, out.get("frames", {}), args.points))
-    else:
-        out["cubics"] = cubics(args.cache)
+    out["cubics"] = cubics(args.cache)
     frames = out.pop("frames", {})
     text = json.dumps(out, indent=1)[:-2]
     OUT.write_text(text + ',\n "frames": ' + json.dumps(frames) + "\n}\n")

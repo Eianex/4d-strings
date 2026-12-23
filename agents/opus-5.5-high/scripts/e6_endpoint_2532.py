@@ -57,7 +57,7 @@ def table(cache, extra=()):
             for j in b:
                 dot, poles, lam = q.pair(i, j)
                 rows.append([i, j, round(dot, 4), round(lam, 3),
-                             [[round(float(t), 5) for t in z] for z in poles]])
+                             [[[round(t, 5) for t in e] for e in z] for z in poles]])
                 print(name, rows[-1], flush=True)
     return out
 
@@ -82,9 +82,10 @@ def truncated(raw, name, i, j, k, kappa, sign=1, single=False):
     r, t, gi = rows[i, j], rows[i, k], np.array(raw["ginv"])
     qa, qb = (np.array(raw["6 q"][str(n)]) / 6 for n in (i, j))
     assert np.abs(qb + np.array(raw["6 q"][str(k)]) / 6).max() < 1e-9
-    m2 = [2 * z[0] for z in r[4]]                                 # charges q_A - q_B, q_A + q_B
-    y = [[(8 * z[1])**.5 for z in u[4]] for u in (r, t)]
-    con = [u[3] + sum(4 * z[1] / z[0] for z in u[4]) for u in (r, t)]
+    low = [[z[0] for z in u[4]] for u in (r, t)]                  # lightest of each channel
+    m2 = [2 * z[0] for z in low[0]]                               # charges q_A - q_B, q_A + q_B
+    y = [[(8 * z[1])**.5 for z in u] for u in low]
+    con = [x[3] + sum(4 * z[1] / z[0] for z in u) for x, u in zip((r, t), low, strict=True)]
     c1, c2 = qa - qb, qa + qb
 
     def v(f):

@@ -17628,7 +17628,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-22"
 depends_on = ["R6066", "R6077"]
-assumptions = ["one string loop", "the part of the scalar two-point function without that pole and the poles of the right-moving torus currents are NOT computed; the torus moduli have masses squared between -45 and +3 in the same units, so the total signs are not decided", "reading the poles as masses and using the usual D-term potential with one chirality per sector is heuristic"]
+assumptions = ["one string loop", "the part of the scalar two-point function without that pole is not computed here; R6124 computes it for the sectors theta^3 and theta^3 h", "corrected on 2026-12-23: g is the gauge coupling g_a, while the vacuum energy uses g^2 = 2 g_a^2, so the torus moduli have masses squared between -90 and +6 in these units, not between -45 and +3", "reading the poles as masses and using the usual D-term potential with one chirality per sector is heuristic"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6078_one_loop_d_terms_of_2532", "agents/opus-5.5-high/scripts/e6_fi_2532.py", "agents/opus-5.5-high/data/e6_fi_2532.json", "agents/opus-5.5-high/reports/fi-2532.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -17981,14 +17981,14 @@ evidence = ["tests/test_e6_three_three_one.py::test_r6103_r6107_model_2532_quart
 
 [[result]]
 id = "R6108"
-title = "Model P along the valley of R6101: the most negative tree-level quartic lambda of g^2 |A|^2 |B|^2 found between scalars of theta and theta^3 at opposite ends is -0.894 at m_3/2 = 0.316 M_s and crosses -1 at m_3/2 = 0.339 M_s. On D-flat pairs B, B' of theta^3 with opposite charges the sum lambda + lambda' is negative at every mass computed: m_A^2 = -0.144 g^2 (|B|^2 + |B'|^2) at the valley, and it vanishes with m_3/2. So the valley is not the lowest point of the tree-level plus one-loop potential"
+title = "Model P along the valley of R6101: the most negative tree-level quartic lambda of g^2 |A|^2 |B|^2 found between scalars of theta and theta^3 at opposite ends is -0.894 at m_3/2 = 0.316 M_s and crosses -1 at m_3/2 = 0.339 M_s. On D-flat pairs B, B' of theta^3 with opposite charges with the term |A|^2 B B' included, m_A^2 is negative at every mass computed: -0.211 g^2 (|B|^2 + |B'|^2) at the valley (-0.144 without that term), and it vanishes exponentially, not as m_3/2^2 (R6118). So the valley is not the lowest point of the tree-level plus one-loop potential"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-23"
 depends_on = ["R6101", "R6104"]
-assumptions = ["the pairs are chosen by an estimate (charges plus light poles), three per mass", "pairs of theta with theta h and theta^3 with theta^3 h are not computed", "D-flat directions chosen by a linear program on estimated couplings, then computed exactly; no untwisted field has the charges to give them an F-term", "a positive one-loop mass hides the fall near the origin; barrier and end point are not computed"]
+assumptions = ["the pairs are chosen by an estimate (charges plus light poles), three per mass", "[corrected 2026-12-23: the first version left out the term |A|^2 B B' and gave -0.144]", "pairs of theta with theta h (estimate only) and theta^3 with theta^3 h (one sign open) are discussed in quartic-ec.md", "D-flat directions chosen by a linear program on estimated couplings, then computed exactly; no untwisted field has the charges to give them an F-term", "a positive one-loop mass hides the fall near the origin; barrier and end point are not computed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6108_r6111_valley_of_model_p", "agents/opus-5.5-high/scripts/e6_valley_p_quartic.py", "agents/opus-5.5-high/scripts/e6_mixed_quartic.py", "agents/opus-5.5-high/data/e6_valley_p.json", "agents/opus-5.5-high/reports/valley-p.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18060,7 +18060,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-23"
 depends_on = ["R6112", "R6113"]
-assumptions = ["exact for forbidden terms; allowed terms, ranks and orders are bounds, no coefficient is computed", "the torus moduli are not counted as vevs"]
+assumptions = ["exact for forbidden terms; allowed terms, ranks and orders are bounds, no coefficient is computed here", "[added 2026-12-23: the coefficient of the order-2 up couplings of S5c is computed in R6121]", "the torus moduli are not counted as vevs"]
 evidence = ["agents/opus-5.5-high/scripts/e6_model_s5.py", "agents/opus-5.5-high/data/e6_model_s5.json", "agents/opus-5.5-high/reports/model-s5.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18084,7 +18084,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-23"
 depends_on = ["R6113", "R6114", "R6115"]
-assumptions = ["OPEN: one F-term source of order 3 has to be absorbed by a torus modulus; the coefficient is not computed, so V is not shown to exist", "masses and operators are selection rules (numerical); the absence of light u^c d^c d^c is an integer program with up to 30 vevs of each field", "the vevs are 0.37 and 0.52 in string units, not small", "found by sampling with 8 or 9 fields neutral under the hidden group: it does not exclude better vacua"]
+assumptions = ["OPEN: one F-term source of order 3 has to be absorbed by a torus modulus; the coefficient is not computed, so V is not shown to exist; [added 2026-12-23: computed in R6129, it vanishes on a hyperplane of the moduli; V then clashes with the measured charm, R6130]", "masses and operators are selection rules (numerical); the absence of light u^c d^c d^c is an integer program with up to 30 vevs of each field", "the vevs are 0.37 and 0.52 in units of 5.27e17 GeV g_st, which is 0.16 and 0.23 in units of 1/sqrt(alpha') [unit clarified 2026-12-23, R6121]", "[added 2026-12-23: without torus moduli only one up entry of order 2 is on in V, the top; the second needs a modulus, R6121]", "found by sampling with 8 or 9 fields neutral under the hidden group: it does not exclude better vacua"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6112_r6117_model_s5", "agents/opus-5.5-high/scripts/e6_model_s5.py", "agents/opus-5.5-high/data/e6_model_s5.json", "agents/opus-5.5-high/reports/model-s5.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18098,3 +18098,195 @@ date = "2026-12-23"
 depends_on = ["R6112", "R6116"]
 assumptions = ["one loop, one condensate, alpha = 1/25 at 5.3e17 GeV"]
 evidence = ["agents/opus-5.5-high/scripts/e6_model_s5.py", "agents/opus-5.5-high/data/e6_model_s5.json", "agents/opus-5.5-high/reports/model-s5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6118"
+title = "Model P: along a D-flat pair |B| = |B'| = b the tree-level mass of A is g^2 b^2 (lambda + lambda' - 2 |mu|), with the term mu |A|^2 B B' included. It is negative at every gravitino mass computed between 0.16 and 0.37 M_s (-0.42 at the valley) and falls about as exp(-1.7 M_s/m_3/2), so one-loop masses, of order m_3/2^2, win at small m_3/2"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6104", "R6108"]
+assumptions = ["one trio of fields, the worst of R6108; the two channels agree to 2e-3 or better, only to 8 % at 0.158", "the exponential law is a fit in that range (physical argument: exchange across a segment)", "the practical bound m_3/2 = 0.16 M_s and the lifetime 1200/g^2 of the origin at the valley are heuristic"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6118_r6123_quartic_and_top", "agents/opus-5.5-high/scripts/e6_quartic_ec.py", "agents/opus-5.5-high/scripts/e6_pair_quartic.py", "agents/opus-5.5-high/scripts/e6_theta3_quartic.py", "agents/opus-5.5-high/data/e6_quartic_ec.json", "agents/opus-5.5-high/reports/quartic-ec.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6119"
+title = "Model 2532: the equal quartics of nu^c and e^c come from identical classes of exchanged momenta, so they hold in the whole region for those pairs of fields; other classes differ and break the tie. At one point nu^c falls four times faster than the best e^c (-17.0 against -4.3), but one e^c, one u^c and one d^c are still unstable there. No point with d^c, L and e^c all stable was found"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6104", "R6105"]
+assumptions = ["local search of points", "an isometry of the 14 charges exchanges nu^c with e^c and u^c with d^c on the list of massless states; that it extends to the theory is a conjecture"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6118_r6123_quartic_and_top", "agents/opus-5.5-high/scripts/e6_quartic_ec.py", "agents/opus-5.5-high/data/e6_quartic_ec.json", "agents/opus-5.5-high/reports/quartic-ec.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6120"
+title = "Model 2532 with the neutral A = 23 and B = 227, 248 on: at quartic order two e^c, one u^c and one d^c have negative mass squared (-4.7 g^2 R^2 for the worst e^c, R^2 the sum of the |phi|^2 that are on). No massless field of theta^2 exists there to give an F-term. So the photon is not safe at this order"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6106", "R6107", "R6119"]
+assumptions = ["points with 202 and 194 fermions", "next order, with the exchanged scalars as fields and an assumed contact, is heuristic: the worst e^c stays negative in the three cases tried", "the contacts |chi|^2 |A|^2 and |chi|^2 |B|^2 are not computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6118_r6123_quartic_and_top", "agents/opus-5.5-high/scripts/e6_quartic_ec.py", "agents/opus-5.5-high/data/e6_quartic_ec.json", "agents/opus-5.5-high/reports/quartic-ec.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6121"
+title = "S5c, rational point of the torus: the top coupling Q u^c H_u s s' of order 2 is a contact term computed from the five-point sphere amplitude, y_t = 1.983 g_st^3 alpha' |s s'| at the string scale (g_st^2 = 2 g^2), the same modulus for the four couplings of the Higgs of theta^2. No channel has a massless exchange, so it is not a mixing effect. Without moduli the ratio of the two up masses is |s_86| / sqrt(|s_35|^2 + |s_36|^2 + |s_86|^2), zero in V"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6112", "R6114", "R6115"]
+assumptions = ["value at the rational point; the dependence on the torus moduli is in R6129", "[added 2026-12-23: recomputed from scratch by Monte Carlo over the whole x and w planes, 1.976 +- 0.009 (e6_top_recheck.py); the charges and momenta of the fields are shared by both]", "normalisation: one BPS mass; the twist fields are checked against the Z3 cubics of hep-th/9110060, the integral by single-valuedness, six patches and four choices of the point at infinity", "Kahler metric equal to 1"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6118_r6123_quartic_and_top", "agents/opus-5.5-high/scripts/e6_top_s5c.py", "agents/opus-5.5-high/data/e6_top_s5c.json", "agents/opus-5.5-high/reports/top-s5c.md", "notes/e6-transposition-331.md", "agents/opus-5.5-high/scripts/e6_top_recheck.py", "agents/opus-5.5-high/data/e6_top_recheck.json"]
+
+[[result]]
+id = "R6122"
+title = "S5c with the vevs of V, one-loop running: the pole mass of the top is 50-62 GeV with all the extra matter at the string scale and 148-165 GeV with the two octets, two triplets and (3,2) pair of V at the masses (2-4)e12 GeV where the gauge couplings meet, against 172.6 GeV measured. The rise comes from g_st = 1.0 -> 1.5, because y_t grows as g_st^3. With y_t changed by 30 % the ranges are 35-79 and 125-180 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6116", "R6121", "R6123"]
+assumptions = ["V is not shown to exist", "superpartners at 1 or 10 TeV, tan beta = 2, 10, 50; coefficient of the rational point; Kahler corrections estimated, not computed", "the mass of the adjoints is fixed by asking unification, not derived: V forbids it while W = 0 (R6128)", "[added 2026-12-23: with two loops and the torus moduli of R6129 the range for tan beta = 10 is 136-173 GeV; superpartners at 1 TeV do not fit adjoints at the gravitino mass, see R6131]", "one light 5 + 5bar at 1e15 GeV moves the central value from 163 to 173 GeV"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6118_r6123_quartic_and_top", "agents/opus-5.5-high/scripts/e6_top_running.py", "agents/opus-5.5-high/data/e6_top_running.json", "agents/opus-5.5-high/reports/top-s5c.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6123"
+title = "Levels (2, 2, 10/3) at the heterotic scale M_s = 5.27e17 GeV g_st, one loop: with the MSSM from 1 TeV, sin^2(theta_W) = 0.214 and alpha_3(M_Z) = 0.23, against 0.2312 and 0.118; alpha_1 and alpha_2 meet 53 times below M_s. Complete 5 + 5bar pairs do not help. With the two octets, two triplets and the (3,2) pair of V at one mass, 3e12 GeV: 0.2316 and 0.120"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6092", "R6112"]
+assumptions = ["one loop, no string threshold corrections, one supersymmetry scale", "one mass fits two numbers; nothing in the model fixes it yet"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6118_r6123_quartic_and_top", "agents/opus-5.5-high/scripts/e6_top_running.py", "agents/opus-5.5-high/data/e6_top_running.json", "agents/opus-5.5-high/reports/top-s5c.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6124"
+title = "Model 2532 at the point with 226 fermions: full one-loop masses of the 28 massless scalar multiplets of the theta^3 and theta^3 h sectors, from the exact torus two-point function of Z2 twist fields. The most negative are two u^c-like triplets with opposite charges, -52.7 and -47.4 in units of g_a^2 M_s^2/(48 pi^2), a D-flat pair, so the origin breaks colour. A neutral (-44.5), two e^c (-39.9) and a doublet (-37.8) follow"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6066", "R6077", "R6078"]
+assumptions = ["one string loop at one point of the torus moduli, taken as stationary; other points are not computed", "the part tau_2 > 3 of the integral is extrapolated with alpha' m^2 between 1/12 and 1/3 for the lightest twisted scalar: the error is up to 6 units, and one pair of neutral fields has no decided sign", "the sectors theta, theta^2 and the untwisted one are not computed", "with R6103-R6105 and R6120 this sets 2532 aside as a stable vacuum near the origin; where the descent ends is unknown, and a stable point elsewhere is not excluded"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6124_r6127_scalar_masses_of_2532", "agents/opus-5.5-high/scripts/e6_scalar_masses_2532.py", "agents/opus-5.5-high/data/e6_scalar_masses_2532.json", "agents/opus-5.5-high/reports/scalar-masses-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6125"
+title = "The momentum pole of the same two-point function fixes the one-loop D-term mass, m^2 = +g_a^2 M_s^2/(48 pi^2) sum_i r_i q.D_i. For D_i = -Tr q it is the standard Fayet-Iliopoulos sign and size, m^2 = +g_a^2 M_s^2/(48 pi^2) q.Tr q: scalars with a charge opposite to the trace have negative mass squared"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6078", "R6124"]
+assumptions = ["derived by hand; the term 4 pi^2 <(q.p)(r.n)> is checked by code against the one-point function, -519.0 against -520.7 and 61.8 against 62.3", "the overall sign and scale come from two derivatives of the vacuum energy with respect to the torus moduli"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6124_r6127_scalar_masses_of_2532", "agents/opus-5.5-high/scripts/e6_scalar_masses_2532.py", "agents/opus-5.5-high/data/e6_scalar_masses_2532.json", "agents/opus-5.5-high/reports/scalar-masses-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6126"
+title = "Model 2532: no Z_N of the anomalous charge T and W gives mass to both the extra d pairs, (T, W) = (24, -2), and the extra L pairs, (24, 2), and forbids QQQL and QL u^c* d^c*. With all the selection rules, Z^11 x Z_12, there are sets of vevs that forbid the four contacts among the massless fermions and leave one d, one L and one e^c pair, but none of those found is D-flat"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6077", "R6079"]
+assumptions = ["the statement about T and W alone is exact arithmetic of the charges", "selection rules only: an allowed term may have zero amplitude, ranks are upper bounds", "the search is not exhaustive: 958 minimal D-flat sets, 4000 unions and one annealing run per pool"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6124_r6127_scalar_masses_of_2532", "agents/opus-5.5-high/scripts/e6_proton_masses_2532.py", "agents/opus-5.5-high/data/e6_proton_masses_2532.json", "agents/opus-5.5-high/reports/scalar-masses-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6127"
+title = "Model 2532: B-L is unbroken by every D-flat set of neutral vevs, and its massless vector would couple with g_X = 0.79 g_a, 0.40 for g_a = 0.5, larger than e. A long-range force of type B-L must have a coupling below 0.9e-24 e (arXiv:1809.04991), so an unbroken B-L is excluded by 24 orders of magnitude. Only the three (1,0) scalars, all with B-L = +1, break it without breaking the Standard Model group; with the D-flat set A they allow Majorana masses for the three right-handed neutrinos"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6077", "R6079", "R6126"]
+assumptions = ["the coupling is computed at tree level with levels k_Y = 10/3, k_(B-L) = 16/3; the bound is literature", "the vevs of the (1,0) scalars leave a D-term; the sign of their mass squared is not computed", "selection rules only for the neutrino masses"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6124_r6127_scalar_masses_of_2532", "agents/opus-5.5-high/scripts/e6_proton_masses_2532.py", "agents/opus-5.5-high/data/e6_proton_masses_2532.json", "agents/opus-5.5-high/reports/scalar-masses-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6128"
+title = "S5c, vacuum V: the discrete R symmetry forbids the masses of the octets, weak triplets and the (3,2) pair to all orders in the vevs and moduli. With any one of 44 more neutral fields on, they appear at the order of W itself, so their natural size is the gravitino mass; for an untwisted adjoint and constant W it is exactly m_3/2. The 1e12-1e13 GeV of R6122 and R6123 is a fit, not a prediction"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6116"]
+assumptions = ["V is not shown to exist", "an anomaly of the discrete R symmetry is not studied", "the size for the theta^3 fields and the identification with the gravitino mass are heuristic"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6128_r6133_s5c_at_a_high_scale", "agents/opus-5.5-high/scripts/e6_charm_running.py", "agents/opus-5.5-high/data/e6_charm_running.json", "agents/opus-5.5-high/reports/charm-s5c.md", "agents/opus-5.5-high/scripts/e6_charm_s5c.py", "agents/opus-5.5-high/data/e6_charm_s5c.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6129"
+title = "S5c: the order-2 top coupling at any plane-3 modulus z of the light-Higgs locus, as a boosted (8,2) lattice sum: it changes by -14 to +9 per cent up to |z| = 0.3 in twelve random directions. The third F-term source of V is a computed linear form l(z), zero at the rational point, and vanishes on a hyperplane where no state of the rational point comes back at a generic place"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6116", "R6121"]
+assumptions = ["l computed at linear order in z", "twelve directions are a sample, not a bound", "the Kahler metric with the vevs on is estimated at 20 per cent, not computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6128_r6133_s5c_at_a_high_scale", "agents/opus-5.5-high/scripts/e6_charm_s5c.py", "agents/opus-5.5-high/data/e6_charm_s5c.json", "agents/opus-5.5-high/reports/charm-s5c.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6130"
+title = "S5c, vacuum V: y_c / y_t = 1.62 |zeta| with zeta one modulus, and the same modulus gives two Q pairs the mass 0.82 |zeta| / sqrt(alpha'). The measured charm asks for |zeta| = 0.0017 and puts those pairs near 2e15 GeV, where the gauge couplings no longer meet with superpartners at 1 or 10 TeV. V is not a realistic vacuum as it stands"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6123", "R6129"]
+assumptions = ["linear order in zeta", "adjoints at one common mass, no string thresholds", "not repeated with superpartners at a high scale"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6128_r6133_s5c_at_a_high_scale", "agents/opus-5.5-high/scripts/e6_charm_s5c.py", "agents/opus-5.5-high/data/e6_charm_s5c.json", "agents/opus-5.5-high/reports/charm-s5c.md", "agents/opus-5.5-high/scripts/e6_charm_running.py", "agents/opus-5.5-high/data/e6_charm_running.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6131"
+title = "S5c with superpartners, octets, triplets and the (3,2) pair at one scale m_S and only the Standard Model below; two loops, levels (2, 2, 10/3) at the heterotic scale: alpha_1 = alpha_2 needs m_S = (0.4-1.3)e9 GeV, and then alpha_3(M_Z) = 0.097-0.103 against 0.118. At 1e12 GeV hypercharge fails by 19 per cent instead. With ten independent mass factors between 1/3 and 3, 2 of 300 draws give alpha_3 within 0.002"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6123", "R6128"]
+assumptions = ["one-loop logarithms for the thresholds near m_S; no string thresholds, which could change the conclusion (they would have to lower 1/alpha_3 by 1.2 to 1.8 units)", "the D-d^c and H_u-L pairs of V, with random coefficients, move the three couplings together and do not help", "at one loop alpha_3 is 0.006 larger"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6128_r6133_s5c_at_a_high_scale", "agents/opus-5.5-high/scripts/e6_high_scale.py", "agents/opus-5.5-high/data/e6_high_scale.json", "agents/opus-5.5-high/reports/high-scale-susy.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6132"
+title = "S5c in the scenario of R6131: the measured Higgs mass needs tan beta = 1.4-1.5 and the measured top mass needs alpha'|s s'| = 0.039-0.046 (0.051 in V), so m_t and m_h have a common solution at m_S near 1e9 GeV. The light Higgs pair is an N = 2 hypermultiplet of plane 3, which suggests tan beta near 1 and gives m_h = 123-131 GeV. Count: m_S, g_st, tan beta and |s s'| are fitted to five data, and the fifth, alpha_3, fails"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6115", "R6121", "R6131"]
+assumptions = ["equal soft masses of H_u and H_d at the string scale are assumed; a D-term of the anomalous U(1) would split them", "no finite thresholds at m_S, no cubic couplings of the Higgs pair to singlets or triplets", "with the D-d^c and H_u-L pairs of V the vevs of V give m_t = 195-199 GeV instead of 180-187", "V is not shown to exist; the light Higgs is a fine tuning of (100 GeV / m_S)^2 = 1e-14; tan beta near 1 needs y_b and y_tau near 0.01, not obtained"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6128_r6133_s5c_at_a_high_scale", "agents/opus-5.5-high/scripts/e6_high_scale.py", "agents/opus-5.5-high/data/e6_high_scale.json", "agents/opus-5.5-high/reports/high-scale-susy.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6133"
+title = "S5c, vacuum V: two of the four light lepton-like doublets have an L H_u N coupling without vevs, with a singlet N that is massless at the supersymmetric level. With N at 1e9 GeV and y = 0.1 the light neutrino weighs 200 eV. With superpartners at 1e9 GeV, Q L d^c alone is no longer excluded by the proton (it needs u^c d^c d^c below about 1e-12), and Q Q Q L is allowed up to about 3e-3 / sqrt(alpha')"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6116", "R6131"]
+assumptions = ["the orders are selection rules (numerical); the coefficients are random numbers of order 1", "the masses of the singlets after supersymmetry breaking are assumed equal to m_S", "proton limits are orders of magnitude, scaled from hep-ph/0601023 and hep-ph/0406039"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6128_r6133_s5c_at_a_high_scale", "agents/opus-5.5-high/scripts/e6_high_scale_vacuum.py", "agents/opus-5.5-high/data/e6_high_scale_vacuum.json", "agents/opus-5.5-high/reports/high-scale-susy.md", "agents/opus-5.5-high/scripts/e6_high_scale.py", "agents/opus-5.5-high/data/e6_high_scale.json", "notes/e6-transposition-331.md"]

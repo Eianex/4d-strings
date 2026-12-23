@@ -11,8 +11,8 @@ fields keep different supersymmetries; the exchanged fields are the winding scal
 import sys
 from collections import defaultdict
 
+import e6_mixed_quartic as mq
 import e6_model_p as mp
-import e6_valley_p_blocks as vb
 import numpy as np
 import sympy as sp
 import verify_610_hamiltonian as vh
@@ -100,12 +100,9 @@ class Exchange:
         dot = float(a["q"] @ self.states.gi @ b["q"])
         half = round((2 * dot) % 1, 3) == .5
         kinds = ((1, 3, 1), (-1, 3, -1)) if half else ((1, 5, -1), (-1, 1, 1))
-        blocks = [vb.Mixed(s * dot, hs, s, al, ns, eta, zero) for s, zero, eta in kinds
+        blocks = [mq.Mixed(s * dot, hs, s, al, ns, eta) for s, zero, eta in kinds
                   for hs, ns in (self.exchange(qa - s * qb, zero, bound, s_bound),)]
-        out, log = blocks[0].disc(eps)
-        assert abs(log) < 1e-4
-        out += sum(vb.half(z, eps, k == 1, n) for k, z in enumerate(blocks))
-        return float(-2 * (out / np.pi + dot * (3 / 4 - al / 2))), dot
+        return float(mq.quartic(*blocks, eps, n)), dot
 
     def winding(self, top=1.6):
         """{six times the charge: [(alpha' m^2, x^2, y^2)]} of the scalars of theta^2 h."""

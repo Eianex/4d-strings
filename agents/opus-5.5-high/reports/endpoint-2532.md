@@ -7,8 +7,9 @@ Tarea `endpoint-2532`, opus-5.5-high (Opus 5.6), 23 de diciembre de 2026. Contin
 1. **La inestabilidad cuártica sobrevive a la comprobación y sale más fuerte.** El primer cálculo tenía fallos. En el punto con 202 fermiones, λ no es −10,9: es **−19,48**. Dos métodos de integración dan lo mismo a 0,01 y el caso supersimétrico conocido sale a 10⁻³ o mejor.
 2. **El criterio λ > −1 no basta.** Los B pueden encenderse sin coste a orden cuártico (direcciones D-planas). Entonces m²(A) = g² Σ λ |B|², y basta con que esa suma sea negativa. Lo es en los seis puntos, para los tres A.
 3. **El final de la caída está fuera de control.** Con los términos conocidos, V está acotado por debajo, pero el mínimo se va a |B| → ∞. Lo que lo pararía es un término cuártico de los escalares χ de θ²h que no está calculado.
-4. **La física con A y B encendidos es buena en varias cosas a la vez.** El fotón de B − L gana masa, los tres neutrinos derechos pueden tener masa de Majorana, los cinco pares L ganan masa y el protón sigue protegido a todo orden perturbativo.
-5. **Queda un problema, y es el mismo de antes con otra forma.** Sobrevive un U(1), X = (B − L) + W. Es el que protege al protón y el que deja sin masa a tres pares d. Además el Higgs lleva carga X, y daría un fotón pesado Z′ a la escala electrodébil, acoplado a quarks.
+4. **Si los A que se encienden son los neutros, la física es buena en varias cosas a la vez.** El fotón de B − L gana masa, los tres neutrinos derechos pueden tener masa de Majorana, los cinco pares L ganan masa y el protón sigue protegido a todo orden perturbativo.
+5. **La caída no elige sola a los campos buenos.** Tres escalares con la carga del positrón (eᶜ) caen exactamente igual de deprisa que los tres A neutros. Si se encienden ellos, el fotón gana masa. Los escalares con color caen unas cuatro veces menos, y los dobletes L no caen.
+6. **Queda además el problema de antes con otra forma.** Sobrevive un U(1), X = (B − L) + W. Es el que protege al protón y el que deja sin masa a tres pares d. Además el Higgs lleva carga X, y daría un fotón pesado Z′ a la escala electrodébil, acoplado a quarks.
 
 ## 2. Comprobación de λ
 
@@ -30,7 +31,7 @@ El primero se ve así: G(x) calculada en un canal y en el otro difería en un 1 
 
 | prueba | resultado |
 |---|---|
-| otro método: tres regiones y resta con integral exacta, sin corte | −19,475 frente a −19,479; −5,19 frente a −5,20 |
+| otro método: tres regiones y resta con integral exacta, sin corte | −19,472 frente a −19,478; −5,19 frente a −5,20; 0,740 frente a 0,738; −0,114 frente a −0,115 |
 | los tres canales, uno contra otro | 10⁻⁵ con cortes altos |
 | residuo medido en x = 1 frente al cúbico exacto | 0,16661 y 0,16660 |
 | parejas dentro de ⟨θ⟩ o de ⟨θh⟩: debe salir λ = q_A·q_B | desviación entre 10⁻⁵ y 1,5·10⁻³ en diez parejas |
@@ -55,6 +56,21 @@ Sobre ella, m²(A) = g² Σ_B λ_AB |B|². El origen solo es estable a cuarto or
 | intercambio más débil hallado | −0,63 | −1,17 | −0,60 | 229, 235, 239, 240 |
 
 **La inestabilidad no necesita ganar al término D.** Basta el signo.
+
+**Los A con carga del Modelo Estándar.** El mismo programa lineal, con los 16 B neutros y un A de cada multiplete (hay tres copias de cada uno):
+
+| A de θ⁻¹ | interior, 202 | genérico, 194 |
+|---|---|---|
+| neutros, νᶜ | −19,48; −17,23; −9,35 | −20,82; −20,71; −10,71 |
+| **eᶜ** | **−19,48; −17,23; −9,35** | **−20,82; −20,71; −10,71** |
+| uᶜ | −4,70; −4,13; −2,18 | −5,02; −5,00; −2,51 |
+| dᶜ | −4,70; −4,13; −2,18 | −5,48; −5,08; −2,83 |
+| L | +0,15; +0,10; +0,09 | +0,14; +0,10; +0,10 |
+
+* **Empate entre νᶜ y eᶜ.** Los tres valores coinciden en todas las cifras. Son las dos mitades de lo que en un modelo izquierda-derecha sería un doblete de SU(2)_R.
+* Cada uno pide un par D-plano de B distinto: con (227, 248) cae más deprisa un νᶜ, y con (228, 239) un eᶜ. **Este cálculo no decide si se conserva el electromagnetismo.**
+* **El color aguanta a primer orden**, porque uᶜ y dᶜ caen cuatro veces menos. No es una prueba: tras la caída de un neutro habría que rehacer sus masas.
+* Un A neutro con un B cargado da como mucho −5,2 y −6,2 en estos dos puntos.
 
 ## 4. ¿Hay un punto de la región donde desaparezca?
 
@@ -90,7 +106,7 @@ Campos: A, un par D-plano B, B′ y los dos χ ligeros. Entran sus masas, los cu
 
 ## 6. Qué física queda
 
-Reglas de selección en el punto con 226 fermiones. No dependen de dónde acabe la caída, mientras solo se enciendan A, B y los χ que son productos suyos.
+Se supone que caen los A neutros, no los eᶜ. Reglas de selección en el punto con 226 fermiones. No dependen de dónde acabe la caída, mientras solo se enciendan A, B y los χ que son productos suyos.
 
 **Cargas.** A lleva B − L = −1, W = 1, T = −6: es el conjugado de un neutrino derecho. Quedan intactas las combinaciones
 
@@ -127,18 +143,19 @@ Color, fuerza débil e hipercarga quedan intactos en todas las columnas. Los ran
 | afirmación | estado |
 |---|---|
 | λ de los 48 pares en seis puntos | numerical, árbol, momento cero |
+| empate entre νᶜ y eᶜ; color cuatro veces más lento; L estables | numerical, en dos puntos |
 | caída en los seis puntos por direcciones D-planas | numerical |
 | caída en toda la región | conjecture; junto al muro, symbolic |
 | potencial truncado, mínimo fuera de control | heuristic: faltan los contactos de χ |
 | U(1) que quedan y protección del protón | numerical, cargas exactas; perturbativo |
 | Z′ ligero | heuristic |
 
-* No he calculado los pares con carga del Modelo Estándar con los tres fallos corregidos. En algunos puntos tienen χ más ligeros. Si dominan, la caída rompería color o hipercarga. **Es el límite más importante.**
+* **El empate entre νᶜ y eᶜ es el límite más importante.** La física de la sección 6 supone que se encienden los neutros. Los pares con los dos campos cargados no están calculados.
 * Los cuárticos |A|² B B′ + c.c. están permitidos y no los he calculado. Solo pueden bajar V.
 * Un lazo: lo calcula `scalar-masses-2532`.
 
 ## 8. Reproducir y siguiente paso
 
-`e6_endpoint_check.py CACHE` (cinco minutos), `e6_endpoint_2532.py` (un minuto) y `--table CACHE` (media hora). Datos: [`e6_endpoint_2532.json`](../data/e6_endpoint_2532.json).
+`e6_endpoint_check.py CACHE` (cinco minutos), `e6_endpoint_2532.py` (un minuto), `--table CACHE` y `--charged CACHE` (media hora cada uno). Datos: [`e6_endpoint_2532.json`](../data/e6_endpoint_2532.json).
 
-**Siguiente paso exacto:** con `Quartic.pair`, los pares A de (1,0) con carga, uᶜ, dᶜ, L y eᶜ, contra los B de (3,1), en los puntos «inner» y «generic»; comparar el mínimo D-plano con −19,5. Decide si la caída respeta el color. Después, el contacto |χ|²|A|² con dos campos de θ²h, que decide si hay mínimo.
+**Siguiente paso exacto:** el contacto |χ|²|A|² con dos campos de θ²h, con los mismos bloques. Decide si hay mínimo. Después, en ese potencial, la masa de los eᶜ con un A neutro y su par (227, 248) ya encendidos: decide si el fotón sigue sin masa.

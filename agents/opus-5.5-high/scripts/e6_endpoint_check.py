@@ -23,13 +23,10 @@ P = -.7
 class Susy(mq.Mixed):
     """B with H-momentum (1/2, 0, 1/2): W = A B X gives |dW|^2, otherwise only the D-term."""
 
-    def __init__(self, a, hs, sig, al=1 / 6, ns=((0, 0, 0, 1),)):
-        super().__init__(a, hs, sig, al, ns)
-        r, b = np.array([al, .5]), sig * np.array([.5, .5])
-        self.e1, self.e3 = -r @ (b * [-1, 1]), -r @ (b * [1, -1])
+    rb, first = (.5, .5), 0
 
 
-def series(m, top=3.4, size=64, rad=.3):
+def series(m, top=2.6, size=64, rad=.3):
     """{(u, v): c} of the terms c x^(u-2) conj(x)^(v-2) with u + v < top at x = 0."""
     x = rad * np.exp(2j * np.pi * (np.arange(size) + .5) / size)
     lg, n = np.log(x), np.arange(6)
@@ -54,7 +51,7 @@ def series(m, top=3.4, size=64, rad=.3):
     return {k: c for k, c in out.items() if abs(c) > 1e-13}
 
 
-def comparison(m, top=3.4):
+def comparison(m, top=2.6):
     """[(u, v, c)] with G - sum c x^(u-2) xbar^(v-2) |1-x|^(2P) = O(|x|^(top-4))."""
     left, out = series(m, top), []
     while left:
@@ -85,7 +82,7 @@ def plane(u, v):
     return np.pi * top * gamma(1 + P) * gamma(1 - v - P) * rg(2 - v) * rg(-P) * rg(u + P)
 
 
-def integral(minus, plus, n=20, low=.01):
+def integral(minus, plus, n=14, low=.01):
     """Integral of the amplitude over the plane; minus, plus: Mixed or Susy of the two channels.
     Returns (value, [(exponent, measured residue)] at 1 and at oo, contribution of |x| < low)."""
     comp = comparison(minus)
@@ -96,8 +93,8 @@ def integral(minus, plus, n=20, low=.01):
     def polar(f, a, b, centre):
         """Region nearest to 0: |x| < 1, Re x < 1/2; upper half plane, doubled."""
         out = 0.
-        for lr, w in zip(*mq.gauss(n, np.log(a), np.log(b)), strict=True):
-            r = np.exp(lr)
+        for t, w in zip(*mq.gauss(n, 0., 1.), strict=True):            # square root at |x| = 1/2
+            r, w = a * (b / a)**(t * t), w * 2 * t * np.log(b / a)
             ph, wp = mq.gauss(n, 0. if r < .5 else np.arccos(.5 / r), np.pi)
             y = r * np.exp(1j * ph)
             jac = 1. if centre < 2 else abs(y)**-4
@@ -106,11 +103,8 @@ def integral(minus, plus, n=20, low=.01):
     tot = sum(c * plane(u, v) for u, v, c in comp)
     cuts = [low, .05, .15, .3, .5, 1.]
     for a, b in itertools.pairwise(cuts):
-        tot += polar(lambda x: (minus.s if abs(x[0]) < .4 else lambda z: minus.t(z) / 3**.5)(x)
-                     - s(x), a, b, 0)
-    d = polar(lambda x: minus.s(x) - s(x), low, 2 * low, 0)
-    p = np.log(polar(lambda x: minus.s(x) - s(x), 2 * low, 4 * low, 0) / d) / np.log(2)
-    tail = d / (2**p - 1)
+        tot += polar(lambda x: minus.s(x) - s(x), a, b, 0)
+    tail = polar(lambda x: minus.s(x) - s(x), low / 10, low, 0)         # below 1e-3: ~ 1e-5
     res, one = [], [1e-5, 1e-3, .03, .15, .5, 1.]
     # x = 1 - y, and x = 1/y; near oo G(x) = G_plus(x/(x-1)) |1-x|^-4
     amp = (lambda y: minus.t(1 - y) / 3**.5,
@@ -129,10 +123,10 @@ def integral(minus, plus, n=20, low=.01):
     return tot + tail, res, tail
 
 
-def value(minus, plus, rr, **k):
-    """lambda from `integral`; rr = r_A.r_B."""
+def value(minus, plus, **k):
+    """lambda from `integral`."""
     out, res, tail = integral(minus, plus, **k)
-    return -2 * (out / np.pi + minus.a * (.5 - rr)), res, tail
+    return -2 * (out / np.pi - minus.disc(.1)[2]), res, tail
 
 
 def crossing(minus, plus):
@@ -140,3 +134,38 @@ def crossing(minus, plus):
     x, y = np.array([.35 + .3j, .5 + .1j, .4 + .5j]), np.array([-.4 + .3j, -.7 + .1j, -.3 + .6j])
     return (abs(minus.t(x) / 3**.5 / minus.s(x) - 1).max(),
             abs(plus.t(y / (y - 1)) / 3**.5 * abs(1 - y)**-4 / minus.s(y) - 1).max())
+
+
+def channels(q, i, j, kind=mq.Mixed, bound=12., s_bound=10.):
+    """The two Mixed (or Susy) of the scalars i, j of e6_cubics_2532.Quartic, or None."""
+    a, b = q.states.S[i], q.states.S[j]
+    qa, qb = (np.round(6 * s["q"]).astype(int) for s in (a, b))
+    dot = float(a["q"] @ q.states.gi @ b["q"])
+    ex = [q.exchange(qa - z * qb, bound, s_bound, int(kind is mq.Mixed)) for z in (1, -1)]
+    if any(e is None for e in ex):
+        return None
+    return [kind(z * dot, e[0], z, 1 / 6, e[1]) for z, e in zip((1, -1), ex, strict=True)]
+
+
+def main():
+    """Six minutes. CACHE as in e6_cubics_2532.py."""
+    import sys
+
+    import e6_cubics_2532 as c
+    q = c.Quartic(sys.argv[1])
+    q.at(c.vc.model()["inner_eps"])
+    s = q.states.S
+    print("mixed pairs: q_A.q_B, crossing, [exponent, residue] at 1 and oo, lambda, second method")
+    for i, j in ((23, 227), (25, 239), (27, 228)):
+        m = channels(q, i, j)
+        out, res, _ = value(*m)
+        print((i, j), round(m[0].a, 3), crossing(*m), res, out, q.pair(i, j)[1:], flush=True)
+    print("supersymmetric pairs: crossing, lambda - q_A.q_B")
+    for i, j in ((23, 168), (23, 184), (29, 168), (83, 207), (83, 228), (83, 204)):
+        m = channels(q, i, j, Susy)
+        print(s[i]["k"], s[j]["k"], (i, j), "q_A.q_B =", round(m[0].a, 3), crossing(*m),
+              value(*m)[0] - m[0].a, flush=True)
+
+
+if __name__ == "__main__":
+    main()

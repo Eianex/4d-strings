@@ -25,7 +25,18 @@ from fractions import Fraction
 
 import numpy as np
 from scipy.optimize import brentq
-from scipy.special import gamma, hyp2f1
+from scipy.special import gamma
+from scipy.special import hyp2f1 as _hyp2f1
+
+
+def hyp2f1(a, b, c, x):
+    """scipy's 2F1(1/2, 1/2; 1; x) is wrong by 5 % near x = exp(+-i pi/3): 1/agm(1, sqrt(1-x))."""
+    if (a, b, c) != (.5, .5, 1):
+        return _hyp2f1(a, b, c, x)
+    u, v = np.ones_like(x), np.sqrt(1 - x)
+    for _ in range(9):
+        u, v = (u + v) / 2, u * np.sqrt(v / u)
+    return 1 / u
 
 
 def lnw(x, al):
@@ -35,6 +46,13 @@ def lnw(x, al):
         c = gamma(.5) * gamma(a) / gamma(.5 + a)
         out = out - c * hyp2f1(.5, a, .5 + a, 1 - x) / hyp2f1(.5, a, 1, x) / 2
     return out
+
+
+def spectator(x, al, rr):
+    """Right-moving factor / (sum over momenta) of the terms with k.psi, up to k_B.k_Bbar: no
+    excited pair. rr = r_A.r_B. Their pole 1/k^2 at x = 0 leaves a finite term."""
+    return x**-1.5 * (x * (1 - x))**-.5 * (cyc_s(x, al)[0] * cyc_s(x, .5)[0])**-.5 * (1 - x)**(
+        .5 - rr)
 
 
 def cyc_s(x, al):
@@ -106,10 +124,13 @@ class Mixed:
     (plane 3 and the 8 left directions); ns = array of (left^2, right^2, glue class 0 or 1, phase)
     of the momenta of N in the s channel; a = q_A.q_B; al, e1, e3 as fixed by the H-momenta."""
 
+    rb = .5, -.5               # planes 1 and 3 of B
+    first = 3                  # 3 (left^2 - right^2 - 2 a) mod 6 of the first kind of momenta
+
     def __init__(self, a, hs, sig, al=1 / 6, ns=((0, 0, 0, 1),)):
         self.a, self.sig = a, sig
         r = np.array([al, .5])                                    # planes 1 and 3 of A
-        b = sig * np.array([.5, -.5])
+        b = sig * np.array(self.rb)
         self.al = al if sig > 0 else 1 - al
         self.e1, self.e3 = -r @ (b * [-1, 1]), -r @ (b * [1, -1])
         v, n = np.unique(np.round(hs, 7), axis=0, return_counts=True)
@@ -143,7 +164,8 @@ class Mixed:
         """Integral of the s channel over |x| < eps, continued analytically: every term
         c x^(u-2) conj(x)^(v-2) with u = v gives 2 pi c eps^(2u-2)/(2u-2). Without the terms of
         short momenta of N the cut-off dependence is a power eps^(p^2-2). Second result: the
-        coefficient of 1/|x|^2, which must vanish (a derivative has no 1/x term)."""
+        coefficient of 1/|x|^2, which must vanish (a derivative has no 1/x term). Third: the
+        same coefficient of the terms with k.psi (`spectator`), where it is a finite amplitude."""
         x = rad * np.exp(2j * np.pi * (np.arange(m) + .5) / m)
         lg = np.log(x)
         l3 = -np.pi * hyp2f1(.5, .5, 1, 1 - x) / hyp2f1(.5, .5, 1, x) - lg
@@ -152,7 +174,8 @@ class Mixed:
         n = np.arange(m // 2)
         def taylor(f):
             return (np.exp(-1j * np.outer(n, np.angle(x))) @ (f * x**2) / m).real / rad**n
-        shells, out, log = a2_shells(), 0., 0.
+        shells, out, log, fin = a2_shells(), 0., 0., 0.
+        k_psi = spectator(x, self.al, self.al * self.rb[0] + self.rb[1] / 2)
         for (l2, r2, g), c in zip(self.ns, self.c, strict=True):
             for (gl, p2), cp in shells.items():
                 if gl != int(g) or (l2 + r2 + p2) / 2 >= top:
@@ -168,8 +191,11 @@ class Mixed:
                 e = l2 + 2 * i - 2
                 pole = abs(e) < 1e-6
                 log += co[pole].sum()
+                if pole.any():
+                    b = taylor(k_psi * np.exp(l3 * r2 / 2 + l1 * p2 / 2))
+                    fin += (c * cp / (1 + gl) * a[i] * b[i - k])[pole].sum()
                 out += 2 * np.pi * (co[~pole] * eps**e[~pole] / e[~pole]).sum()
-        return out, log
+        return out, log, fin
 
     def t(self, x):
         x = np.asarray(x, complex)
@@ -177,9 +203,9 @@ class Mixed:
         r, th = right(x, self.al, self.e1, self.e3, cyc_t), a2_theta(x, self.al, self.sig)
         s = np.zeros((2, 2, *x.shape), complex)
         for d, r2, n in self.groups:                                        # d = left^2 - right^2
-            k = round((d - 2 * self.a) * 3) % 6                             # 3 or 5
+            k = (round((d - 2 * self.a) * 3) - self.first) % 6 // 2         # 0 or 1
             e, z = np.exp(np.multiply.outer(lw.real, r2)) * n, np.exp(lw * d / 2)
-            s[(k - 3) // 2] += [z * e.sum(-1), z * (e @ r2)]
+            s[k] += [z * e.sum(-1), z * (e @ r2)]
         out = 0
         for (s0, s1), (t0, t1) in zip(s, th, strict=True):
             out = out + np.conj((r[0] + r[2]) * t0 + r[1] * t1) * s0 + np.conj(r[3] * t0) * s1
@@ -245,13 +271,12 @@ def half(m, eps, mapped, n=24):
 def quartic(a, minus, plus, eps=.2, n=24, al=1 / 6):
     """lambda of g^2 |A|^2 |B|^2; minus, plus = (hs, ns) of `Mixed` for the exchanged
     charges q_B - q_A and -(q_B + q_A); a = q_A.q_B with B of H-momentum (1/2, 0, -1/2)."""
-    out, log = Mixed(a, minus[0], 1, al, minus[1]).disc(eps)
+    out, log, fin = Mixed(a, minus[0], 1, al, minus[1]).disc(eps)
     assert abs(log) < 1e-4
     for sig, (hs, ns) in ((1, minus), (-1, plus)):
         m = Mixed(sig * a, hs, sig, al, ns)
         out += half(m, eps, sig < 0, n)
-    rr = al / 2 - 1 / 4                                          # r_A.r_B
-    return -2 * (out / np.pi + a * (.5 - rr))
+    return -2 * (out / np.pi - fin)
 
 
 def known_answers():

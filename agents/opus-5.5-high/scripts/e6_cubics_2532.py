@@ -129,7 +129,6 @@ class Quartic:
         h, _, r = self.reduce(np.round(p).astype(int))
         assert abs(p - np.round(p)).max() < 1e-6
         self.proj = h[:r] / 3
-        self.off = 2 * m.h + m.delta
 
     @staticmethod
     def reduce(x):
@@ -158,10 +157,12 @@ class Quartic:
         y = vh.short(gram, c - np.round(c), bound) @ k
         return y, np.array([np.einsum("ni,ij,nj->n", y, g, y) for g in (self.m.gl, self.m.gr)]).T
 
-    def exchange(self, q6, bound=12., s_bound=8.):
-        """(hs, ns) of e6_mixed_quartic.Mixed for the charge q6 (times 6) of theta^2 h."""
+    def exchange(self, q6, bound=12., s_bound=8., al=1):
+        """(hs, ns) of e6_mixed_quartic.Mixed for the charge q6 (times 6) of theta^2 h. With al = 0,
+        of theta^2: exchanges inside a supersymmetric half (e6_endpoint_check.Susy)."""
         m = self.m
-        t = np.array(q6) - 6 * self.off @ m.g @ m.ib.T
+        off = 2 * m.h + al * m.delta
+        t = np.array(q6) - 6 * off @ m.g @ m.ib.T
         t, v = np.round(t).astype(int), np.zeros(28)
         for row, c in zip(self.h, self.u, strict=False):
             if not row.any():
@@ -173,9 +174,9 @@ class Quartic:
             t, v = t - k * row, v + k * (c @ self.dual)
         if t.any():
             return None
-        y, hs = self.short(self.ker, (v + self.off) @ self.minus, bound)
+        y, hs = self.short(self.ker, (v + off) @ self.minus, bound)
         two_a = 2 - np.array(q6) @ self.states.gi @ np.array(q6) / 36       # 2 q_A.q_B
-        first = np.flatnonzero(abs((hs[:, 0] - hs[:, 1] - two_a - 1 + 1e-4) % 2) < 1e-3)
+        first = np.flatnonzero(abs((hs[:, 0] - hs[:, 1] - two_a - al + 1e-4) % 2) < 1e-3)
         if not len(first):              # another combination of fixed points: not covered here
             return None
         first = y[first[0]]

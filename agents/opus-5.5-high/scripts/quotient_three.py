@@ -131,7 +131,10 @@ class Parent:
         self.d2 = d2
         sp = sc.space(case)
         self.lat = sc.Lattice(sp, np.round(2 * d2 @ sp.co).astype(int), 2)
-        self.b, self.g = self.lat.b, self.lat.g
+        from strings4d.front_a3 import _lll
+        self.b = np.array(_lll(self.lat.g).tolist(), float) @ self.lat.b
+        self.g = self.b @ sc.G24 @ self.b.T
+        self.eb = np.array([self.e(x) for x in self.b])
         self.roots = sc.unbroken(self.lat, self.h)
         amb, eu = self.lat.f_vectors()
         t = amb @ sc.G24 @ self.h
@@ -162,32 +165,34 @@ class Parent:
             out.append((3, k, q, np.array([zi.C3.get(int(t), 0) for t in f], float) / 2))
         return [(a, k, sc.euclid(q), n) for a, k, q, n in out if len(q)]
 
-    def order3(self, rng, fr, want=1):
-        """Random s in I/3, s not in I*, s^2 even, integer on colour, weak and F of the frame."""
-        sc = self.sc
-        amb = np.linalg.pinv(np.array([self.e(x) for x in self.b]).T)
-        c4 = np.round(3 * np.array([[np.dot(x, self.e(y)) / 3 for y in self.b] for x in fr])
+    def order3(self, rng, fr):
+        """Random s in I/3, s not in I*, s^2 even, integer on colour, weak and F of the frame, and
+        6 h.s integer (without it theta has order 18 on the states of the new sectors)."""
+        c4 = np.round(3 * np.array([[np.dot(x, self.e(y)) / 3 for y in self.b]
+                               for x in [*fr, 6 * self.e(self.h)]])
                       ).astype(int)                            # 3 x (x . b_i / 3)
-        assert amb.shape[0] == 14
         g = np.round(self.g).astype(int)
         for _ in range(100000):
             c = rng.integers(0, 3, 14)
             if (c4 @ c % 3).any() or not (c @ g % 3).any() or (c @ g @ c) % 6:
                 continue
-            for _ in range(500):                               # another vector of s + I, even norm
-                x = c + 3 * rng.integers(-1, 2, 14)
-                if (x @ g @ x) % 18 == 0:
-                    yield x @ self.b / 3
-                    break
-        assert sc and want
+            x = c + 3 * rng.integers(-1, 2, (500, 14))         # the shortest of 500 vectors of s + I
+            n2 = np.einsum("ni,ij,nj->n", x, g, x)
+            y = x @ self.b @ self.lat.sp.co                    # 3 s in Gamma, not in Gamma + delta
+            ok = np.flatnonzero((n2 % 18 == 0) & (np.abs(y - np.round(y)).max(1) < EPS))
+            if len(ok):                                        # s^2 even; s is short on purpose: the
+                yield x[ok[np.argmin(n2[ok])]] @ self.b / 3    # imported scan rounds at 1e-7
 
 
-def tally(parts):
+def tally(par, parts):
+    """Net number by charge; key = 72 p.b_i, integers (b_i: basis of the invariant lattice)."""
     c = Counter()
     for q, n in parts:
-        for x, k in zip(np.round(q, 5) + 0., n.tolist(), strict=True):
-            c[tuple(x)] += k
-            c[tuple(-x + 0.)] -= k
+        y = 72 * q @ par.eb.T
+        assert np.abs(y - np.round(y)).max() < 1e-3
+        for x, k in zip(np.round(y).astype(int), n.tolist(), strict=True):
+            c[tuple(x.tolist())] += k
+            c[tuple((-x).tolist())] -= k
     return Counter({x: k for x, k in c.items() if abs(k) > EPS})
 
 
@@ -197,22 +202,30 @@ def split(par, s):
     m2 = 2 if par.d2.any() else 1
     base, chi = [], []
     for a, k, q, n in par.pieces(par.d2, m2):
-        ph = q @ se - (a * he + k * par.e(par.d2)) @ se
+        ph = (q - a * he) @ se                                 # p.s, p in Gamma
         assert np.abs(3 * ph - np.round(3 * ph)).max() < 1e-4
         base.append((q, n))
         chi.append((q, n * np.cos(2 * np.pi * ph)))           # q and -q together: real part
     m, d = (6, 3 * par.d2 + s) if m2 == 2 else (3, s)
     new = [(q, n) for a, k, q, n in par.pieces(d, m) if k % 3]
     zero = [(q, n) for a, k, q, n in par.pieces(d, m) if k % 3 == 0]
-    return tally(base), tally(chi), tally(new), tally(zero)
+    return tuple(tally(par, x) for x in (base, chi, new, zero))
 
 
-def count(net, fr):
+def gs_defect(par, net):
+    """sum n (q.v)^3 = v^2 sum n (q.v) / 4 along a random v (relative defect)."""
+    q = np.array(list(net)) / 72 @ np.linalg.pinv(par.eb).T
+    v = np.random.default_rng(3).normal(size=14) @ par.eb
+    y, n = q @ v / np.linalg.norm(v), np.array(list(net.values()))
+    return abs(n @ y**3 - n @ y / 4) / max(1, np.abs(n).sum())
+
+
+def count(par, net, fr):
     """Net multiplets {(l1, l2, 2T, 6Y): signed number} of the frame."""
     import e6_z6i_scan as sc
     if not net:
         return {}
-    q = np.array(list(net))
+    q = np.array(list(net)) / 72 @ np.linalg.pinv(par.eb).T
     n = np.array(list(net.values()))
     keep = n > EPS
     if not keep.any():
@@ -246,13 +259,14 @@ def predict():
             p, chi, new, zero = split(par, s)
             for k in {*p, *chi, *zero}:                        # projection = average of characters
                 assert abs(zero[k] - (p[k] + 2 * chi[k]) / 3) < 1e-4
-            fp, fc, fn = (family(count(x, fr))[0] for x in (p, chi, new))
+            fp, fc, fn = (family(count(par, x, fr))[0] for x in (p, chi, new))
             for name, a, b, c in zip(SM, fp, fc, fn, strict=True):
                 if a:
                     kind = ("free: chi = 0 and no new" if not b and not c else
                             "third by cancellation" if abs(2 * b / 3 + c) < EPS else "not a third")
                     stat[kind] += 1
                     total[kind] += 1
+            assert gs_defect(par, {k: zero[k] + new[k] for k in {*zero, *new}}) < 1e-6
             quo = [round(a / 3 + 2 * b / 3 + c, 4) for a, b, c in zip(fp, fc, fn, strict=True)]
             out.append({"row": i, "216 s": np.round(216 * s).astype(int).tolist(), "parent": fp,
                         "chi": fc, "new": fn, "quotient": quo,
@@ -353,11 +367,13 @@ def engine():
             for (ch, h, _), n in st.items():
                 if abs(h[0]) == nc.HALF and any(ch):
                     y = np.array([float(t) for t in ch]) @ gi @ base
-                    got[tuple(np.round(sc.euclid(sc.proj(y))[0], 5) + 0.)] += n if h[0] < 0 else -n
+                    y = 72 * par.eb @ sc.euclid(sc.proj(y))[0]
+                    assert np.abs(y - np.round(y)).max() < 1e-3
+                    got[tuple(np.round(y).astype(int).tolist())] += n if h[0] < 0 else -n
         diff = {k: got[k] - want.get(k, 0) for k in {*got, *want}}
         diff = sum(abs(v) for v in diff.values() if abs(v) > 1e-4)
         fr = [np.array(z) for z in x["frame"]]
-        v, ex = family(count(Counter({k: n for k, n in got.items() if n}), fr))
+        v, ex = family(count(par, Counter({k: n for k, n in got.items() if n}), fr))
         gs = green_schwarz(orb, spec)
         row = {"parent": [r["case"], r["group"]], "216 s": x["216 s"], "parent net": x["parent"],
                "chi": x["chi"], "new sectors": x["new"], "predicted": x["quotient"], "engine": v,

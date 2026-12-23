@@ -1,0 +1,372 @@
+r"""Order-3 quotients of the models with two exchanged E6 blocks (task quotient-three).
+
+Gamma: even unimodular lattice of signature (22, 6); theta: order-6 twist; I = Gamma^theta,
+N = I^perp. An order-3 shift T_s, 3 s in Gamma, commutes with theta iff (1 - theta) s is in Gamma.
+
+`geometry`  H1 = N / (1 - theta) Gamma = torsion of Gamma / (theta - 1) Gamma, order D_1^2. Its
+            3-torsion is the obstruction to moving s into I/3 (a pure gauge shift). Exact integers.
+`parents`   every shift class of cases A and B without extra shift: net numbers (Q, u, d, L, e) on all
+            readings; which ones have equal numbers and which are multiples of 3.
+`predict`   index of the quotient by s, by charge, from the parent:
+                index' = [index + 2 Re chi] / 3 + index_1 + index_2,
+            chi = trace of T_s on the net chiral states, index_a = net states of the new sectors.
+            Prints how often each family member is divided by exactly 3.
+`engine`    selected quotients against the exact modular engine, charge by charge.
+Needs e6_next_class.py, e6_z6i_index.py, e6_z6i_scan.py, e6_z6i_models.py, verify_z6i_hamiltonian.py
+and e6_next_class.json of origin/opus-5.5-high/z6i-class (ec10fb81), in the directory EXTRA.
+Run: PYTHONPATH="EXTRA;src;agents/opus-5.5-high/scripts" python FILE MODE [EXTRA]
+"""
+
+import json
+import sys
+import time
+from collections import Counter
+from pathlib import Path
+
+import numpy as np
+import sympy as sy
+from sympy.matrices.normalforms import smith_normal_form
+
+EPS = 1e-6
+OUT = Path(__file__).parents[1] / "data/quotient_three.json"
+
+
+def save(key, val):
+    d = json.loads(OUT.read_text()) if OUT.exists() else {}
+    d[key] = val
+    OUT.write_text(json.dumps(d, indent=1) + "\n", encoding="utf8")
+
+
+# ------------------------------------------------------------------ geometry
+
+def rank3(m):
+    m, r = np.array(m, int) % 3, 0
+    for c in range(m.shape[1]):
+        p = next((i for i in range(r, len(m)) if m[i, c]), None)
+        if p is None:
+            continue
+        m[[r, p]] = m[[p, r]]
+        m[r] = m[r] * m[r, c] % 3
+        for i in range(len(m)):
+            if i != r:
+                m[i] = (m[i] - m[i, c] * m[r]) % 3
+        r += 1
+    return r
+
+
+def geometry_of(act, gram):
+    """For theta, theta^2, theta^3: invariant factors > 1 of H1, D_k, and the two counts of the
+    3-torsion of H1 (Smith form; invariant classes of Gamma/3 that do not lift)."""
+    one, row = sy.eye(act.rows), {}
+    for k in (1, 2, 3):
+        m = act**k - one
+        s = smith_normal_form(m, domain=sy.ZZ)
+        f = [abs(int(s[i, i])) for i in range(m.rows)]
+        fixed = f.count(0)
+        f = sorted(x for x in f if x > 1)
+        b = sy.Matrix.vstack(*[v.T * sy.ilcm(*[x.q for x in v]) for v in m.T.nullspace()])
+        b = saturate(b)
+        det = abs((b * gram * b.T).det())                      # det I_k = det N_k
+        moving = np.linalg.eigvals(np.array(act.tolist(), float))**k
+        full = round(np.prod([abs(1 - x) for x in moving if abs(1 - x) > EPS]))
+        order = int(np.prod(f)) if f else 1
+        assert order * det == full, (order, det, full)
+        lost = act.rows - rank3(m.tolist()) - fixed
+        assert lost == sum(x % 3 == 0 for x in f)
+        row[f"theta^{k}"] = {"D^2": order, "det(1-theta) on N": full, "det N": int(det),
+                             "invariant factors": f, "3-rank of H1": lost}
+    return row
+
+
+def saturate(b):
+    from sympy.matrices.normalforms import smith_normal_decomp
+    _, _, v = smith_normal_decomp(b, domain=sy.ZZ)
+    return sy.Matrix(v.inv()[:b.rows, :])
+
+
+def geometry():
+    import e6_next_class as nc
+
+    from strings4d import front_a3 as fa
+    from strings4d import front_b25 as fb
+    out = {}
+
+    def show(name, act, gram):
+        assert act * gram * act.T == gram
+        out[name] = geometry_of(act, gram)
+        print(name, json.dumps(out[name]), flush=True)
+    for case in "AB":
+        for kind in ("Z6-I", "Z6-II"):
+            m = nc.model(case, kind)
+            show(f"{case} {kind}", m.action_in_basis(1), m.gram)
+    for r in rows():
+        if "18 delta" in r and r["case"] + " D" not in out:
+            q = nc.Quotient(nc.model(r["case"]), np.array(r["18 delta"]) / 18)
+            show(f"{r['case']} Z6-I, order-2 quotient {r['group']}", q.action_in_basis(1), q.gram)
+    for kind in ("Z3", "Z6-II"):                              # positive controls: symmetric tori
+        o = fa.symmetric_model(kind)
+        show(f"control: symmetric torus {kind}", o.A, o.gram_l - o.gram_r)
+    o = fb.d4_6_model()                                        # 6A-shaped left twist
+    show("control: 6A twist on N(D4^6)", o.action_in_basis(1), o.gram)
+    save("geometry", out)
+
+
+# ------------------------------------------------------------------ models and quotients
+
+def rows():
+    d = json.loads((Path(sys.argv[2]) / "e6_next_class.json").read_text())
+    return [r for r in d["direct"] + d["order-2 quotients"] if r["twist"] == "Z6-I"]
+
+
+SM = ("Q", "u", "d", "L", "e")
+
+
+class Parent:
+    def __init__(self, case, h, delta=None):
+        import e6_z6i_index as zi
+        import e6_z6i_scan as sc
+        self.zi, self.sc, self.case = zi, sc, case
+        self.h = np.array(h, float)
+        d2 = np.zeros(24) if delta is None else np.array(delta, float)
+        self.d2 = d2
+        sp = sc.space(case)
+        self.lat = sc.Lattice(sp, np.round(2 * d2 @ sp.co).astype(int), 2)
+        self.b, self.g = self.lat.b, self.lat.g
+        self.roots = sc.unbroken(self.lat, self.h)
+        amb, eu = self.lat.f_vectors()
+        t = amb @ sc.G24 @ self.h
+        self.frames = sc.frames(self.roots, eu[np.abs(t - np.round(t)) < EPS])
+
+    def e(self, x):
+        return self.sc.euclid(self.sc.proj(x))[0]
+
+    def pieces(self, delta, m):
+        """[(sector of theta, k, charges, net numbers)] of the model with extra shift delta."""
+        zi, sc = self.zi, self.sc
+        mod, out = zi.Model(self.case, self.h, delta, m), []
+        for k in range(m):
+            q, hh, fx = mod.sector(0, k)
+            third = np.abs(zi.frac(2 * hh) - (zi.TAU / 3) % 1) < 1e-4
+            sg = np.where(np.abs(zi.frac(hh) - (zi.TAU / 6) % 1) < 1e-4, .5, -.5)
+            out.append((0, k, q[third], (1.5 + np.where(fx, sg, 0))[third]))
+            q, hh, fx = mod.sector(2, k)
+            out.append((2, k, q, 1.5 + np.where(fx, zi.C2 * np.cos(6 * np.pi * hh) / 2, 0)))
+            q, hh, _ = mod.sector(1, k)
+            out.append((1, k, q, np.ones(len(q))))
+            q, hh, _ = mod.sector(3, k)
+            x = np.zeros((len(q), 4, 6))
+            x[:, 0] = x[:, 1] = q[:, :6] / 2
+            x[:, 2], x[:, 3] = q[:, 6:12], q[:, 12:]
+            x -= 3 * mod.h
+            f = mod.phase3(hh, np.einsum("nbi,ij,nbj->n", x, zi.C, x))
+            out.append((3, k, q, np.array([zi.C3.get(int(t), 0) for t in f], float) / 2))
+        return [(a, k, sc.euclid(q), n) for a, k, q, n in out if len(q)]
+
+    def order3(self, rng, fr, want=1):
+        """Random s in I/3, s not in I*, s^2 even, integer on colour, weak and F of the frame."""
+        sc = self.sc
+        amb = np.linalg.pinv(np.array([self.e(x) for x in self.b]).T)
+        c4 = np.round(3 * np.array([[np.dot(x, self.e(y)) / 3 for y in self.b] for x in fr])
+                      ).astype(int)                            # 3 x (x . b_i / 3)
+        assert amb.shape[0] == 14
+        g = np.round(self.g).astype(int)
+        for _ in range(100000):
+            c = rng.integers(0, 3, 14)
+            if (c4 @ c % 3).any() or not (c @ g % 3).any() or (c @ g @ c) % 6:
+                continue
+            for _ in range(500):                               # another vector of s + I, even norm
+                x = c + 3 * rng.integers(-1, 2, 14)
+                if (x @ g @ x) % 18 == 0:
+                    yield x @ self.b / 3
+                    break
+        assert sc and want
+
+
+def tally(parts):
+    c = Counter()
+    for q, n in parts:
+        for x, k in zip(np.round(q, 5) + 0., n.tolist(), strict=True):
+            c[tuple(x)] += k
+            c[tuple(-x + 0.)] -= k
+    return Counter({x: k for x, k in c.items() if abs(k) > EPS})
+
+
+def split(par, s):
+    """(parent index, chi = trace of T_s, new sectors a = 1, 2) as net numbers by charge."""
+    se, he = par.e(s), par.e(par.h)
+    m2 = 2 if par.d2.any() else 1
+    base, chi = [], []
+    for a, k, q, n in par.pieces(par.d2, m2):
+        ph = q @ se - (a * he + k * par.e(par.d2)) @ se
+        assert np.abs(3 * ph - np.round(3 * ph)).max() < 1e-4
+        base.append((q, n))
+        chi.append((q, n * np.cos(2 * np.pi * ph)))           # q and -q together: real part
+    m, d = (6, 3 * par.d2 + s) if m2 == 2 else (3, s)
+    new = [(q, n) for a, k, q, n in par.pieces(d, m) if k % 3]
+    zero = [(q, n) for a, k, q, n in par.pieces(d, m) if k % 3 == 0]
+    return tally(base), tally(chi), tally(new), tally(zero)
+
+
+def count(net, fr):
+    """Net multiplets {(l1, l2, 2T, 6Y): signed number} of the frame."""
+    import e6_z6i_scan as sc
+    if not net:
+        return {}
+    q = np.array(list(net))
+    n = np.array(list(net.values()))
+    keep = n > EPS
+    if not keep.any():
+        return {}
+    d = sc.reading(q[keep], n[keep], fr)
+    for k, v in list(d.items()):
+        b = (k[1], k[0], k[2], -k[3] + 0)
+        d[b] = -v
+    return d
+
+
+def family(d):
+    import e6_z6i_scan as sc
+    v = [round(d.get(k, 0), 4) + 0 for k in sc.FAM]
+    ex = {str(k): x for k, x in d.items() if x > EPS and k not in sc.FAM
+          and (k[1], k[0], k[2], -k[3] + 0) not in sc.FAM}
+    return v, ex
+
+
+def predict():
+    rng, out = np.random.default_rng(3), []
+    total = Counter()
+    for i, r in enumerate(rows()):
+        par = Parent(r["case"], np.array(r["18 h"]) / 18, np.array(r.get("18 delta", [0] * 24)) / 18)
+        if not par.frames:
+            continue
+        t0, stat = time.time(), Counter()
+        for n, s in enumerate(par.order3(rng, fr := par.frames[rng.integers(len(par.frames))])):
+            if n == 40:
+                break
+            p, chi, new, zero = split(par, s)
+            for k in {*p, *chi, *zero}:                        # projection = average of characters
+                assert abs(zero[k] - (p[k] + 2 * chi[k]) / 3) < 1e-4
+            fp, fc, fn = (family(count(x, fr))[0] for x in (p, chi, new))
+            for name, a, b, c in zip(SM, fp, fc, fn, strict=True):
+                if a:
+                    kind = ("free: chi = 0 and no new" if not b and not c else
+                            "third by cancellation" if abs(2 * b / 3 + c) < EPS else "not a third")
+                    stat[kind] += 1
+                    total[kind] += 1
+            quo = [round(a / 3 + 2 * b / 3 + c, 4) for a, b, c in zip(fp, fc, fn, strict=True)]
+            out.append({"row": i, "216 s": np.round(216 * s).astype(int).tolist(), "parent": fp,
+                        "chi": fc, "new": fn, "quotient": quo,
+                        "frame": [np.round(x, 6).tolist() for x in fr]})
+        print(i, r["case"], r["group"], fp, dict(stat), round(time.time() - t0), "s", flush=True)
+    print(dict(total))
+    save("predict", {"species counted": dict(total), "shifts": len(out)})
+    (Path(sys.argv[2]) / "predict.json").write_text(json.dumps(out))
+
+
+def parents():
+    import e6_z6i_index as zi
+    import e6_z6i_scan as sc
+    out = {}
+    for case in "AB":
+        sp = sc.space(case)
+        lat = sc.Lattice(sp, np.zeros(14, int), 2)
+        famb, feu = lat.f_vectors()
+        h3 = [-2 * x @ sp.b / 3 for x, _ in sc.three_parts(sp, sp.gens)]
+        stat, eq, three = Counter(), Counter(), Counter()
+        for x in h3:
+            for y in lat.two_parts():
+                h = x + y
+                stat["classes"] += 1
+                t = famb @ sc.G24 @ h
+                good = np.abs(t - np.round(t)) < EPS
+                fr = sc.frames(sc.unbroken(lat, h), feu[good]) if good.any() else []
+                if not fr:
+                    continue
+                stat["with a reading"] += 1
+                stat["readings"] += len(fr)
+                q, n = sc.net_index(zi.Model(case, h))
+                assert sc.gs_defect(q, n, sp.b) < 1e-6 * max(1, n.sum())
+                seen_e, seen_t = set(), set()
+                for f in fr:
+                    d = sc.reading(q, n, f)
+                    d.update({(k[1], k[0], k[2], -k[3] + 0): -v for k, v in d.items()})
+                    v, ex = family(d)
+                    v = tuple(int(z) for z in (np.array(v) * (1 if v[0] >= 0 else -1)))
+                    if len(set(v)) == 1 and not ex:
+                        seen_e.add(v[0])
+                    if any(v) and all(z % 3 == 0 for z in v):
+                        seen_t.add((v, tuple(sorted(ex.items()))))
+                eq.update(seen_e)
+                three.update(seen_t)
+        out[case] = {**stat, "classes with n exact families": {str(k): v for k, v in sorted(
+            eq.items())}, "all five multiples of 3 (Q, u, d, L, e; other net content)":
+            [[list(k[0]), dict(k[1]), v] for k, v in sorted(three.items(), key=str)]}
+        print(case, json.dumps(out[case]), flush=True)
+    save("parents", out)
+
+
+# ------------------------------------------------------------------ exact engine
+
+def engine():
+    import e6_next_class as nc
+    import e6_z6i_models as zm
+    import e6_z6i_scan as sc
+
+    from strings4d import front_a3 as fa
+    from strings4d.front_b25 import green_schwarz
+    todo, rs, out = json.loads((Path(sys.argv[2]) / "predict.json").read_text()), rows(), []
+    pick, used = [], Counter()
+
+    def kind(x):
+        c = Counter()
+        for a, b, n in zip(x["parent"], x["chi"], x["new"], strict=True):
+            c["free" if a and not b and not n else "other" if a else "zero"] += 1
+        return c
+    # per parent: the shift with most species divided freely, and one with the fewest
+    for i in sorted({x["row"] for x in todo}):
+        mine = [x for x in todo if x["row"] == i]
+        pick.append(max(mine, key=lambda x: kind(x)["free"]))
+        pick.append(min(mine, key=lambda x: (kind(x)["free"], -sum(map(abs, x["new"])))))
+    pick.sort(key=lambda x: -kind(x)["free"])
+    chosen = []
+    for x in pick:                                             # at most two per parent
+        if used[x["row"]] < 2 and any(x["parent"]):
+            used[x["row"]] += 1
+            chosen.append(x)
+    chosen = chosen[:5] + chosen[-5:]
+    for x in chosen:
+        t0, r = time.time(), rs[x["row"]]
+        s = np.array(x["216 s"]) / 216
+        par = Parent(r["case"], np.array(r["18 h"]) / 18, np.array(r.get("18 delta", [0] * 24)) / 18)
+        p, chi, new, _ = split(par, s)
+        want = {k: p[k] / 3 + 2 * chi[k] / 3 + new[k] for k in {*p, *chi, *new}}
+        m = nc.model(r["case"])
+        if par.d2.any():
+            m = zm.Quotient(m, np.round(216 * par.d2).astype(int).tolist(), 2)
+            m.action = m.m.action
+        m = zm.Quotient(m, x["216 s"], 3)
+        orb = nc.orbifold(m, [sy.Rational(round(18 * y), 18) for y in par.h])
+        spec = fa.spectrum(orb)
+        base = np.array(orb.base.tolist(), float)[:, :24]
+        gi, got = np.linalg.inv(np.array(orb.I.G.tolist(), float)), Counter()
+        for st in spec.values():
+            for (ch, h, _), n in st.items():
+                if abs(h[0]) == nc.HALF and any(ch):
+                    y = np.array([float(t) for t in ch]) @ gi @ base
+                    got[tuple(np.round(sc.euclid(sc.proj(y))[0], 5) + 0.)] += n if h[0] < 0 else -n
+        diff = {k: got[k] - want.get(k, 0) for k in {*got, *want}}
+        diff = sum(abs(v) for v in diff.values() if abs(v) > 1e-4)
+        fr = [np.array(z) for z in x["frame"]]
+        v, ex = family(count(Counter({k: n for k, n in got.items() if n}), fr))
+        gs = green_schwarz(orb, spec)
+        row = {"parent": [r["case"], r["group"]], "216 s": x["216 s"], "parent net": x["parent"],
+               "chi": x["chi"], "new sectors": x["new"], "predicted": x["quotient"], "engine": v,
+               "other net content (engine)": ex, "sum of |differences| over all charges": diff,
+               "N": str(fa.supersymmetries(orb, spec)), "Green-Schwarz": [str(z) for z in gs]}
+        out.append(row)
+        print(json.dumps(row), round(time.time() - t0), "s", flush=True)
+        save("engine", out)
+
+
+if __name__ == "__main__":
+    {"geometry": geometry, "parents": parents, "predict": predict, "engine": engine}[sys.argv[1]]()

@@ -1,0 +1,610 @@
+{
+ "geometry": {
+  "A Z6-I": {
+   "theta^1": {
+    "D^2": 1,
+    "det(1-theta) on N": 768,
+    "det N": 768,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 27,
+    "det N": 3,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "A Z6-II": {
+   "theta^1": {
+    "D^2": 4,
+    "det(1-theta) on N": 3072,
+    "det N": 768,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 1,
+    "det(1-theta) on N": 9,
+    "det N": 9,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "B Z6-I": {
+   "theta^1": {
+    "D^2": 1,
+    "det(1-theta) on N": 768,
+    "det N": 768,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 27,
+    "det N": 3,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "B Z6-II": {
+   "theta^1": {
+    "D^2": 4,
+    "det(1-theta) on N": 3072,
+    "det N": 768,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 1,
+    "det(1-theta) on N": 9,
+    "det N": 9,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "A Z6-I, order-2 quotient A1_1 x A1_1 x A1_2 x A1_2 x A1_2 x A2_2 x B/C2_1": {
+   "theta^1": {
+    "D^2": 1,
+    "det(1-theta) on N": 768,
+    "det N": 768,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 27,
+    "det N": 3,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "A Z6-I, order-2 quotient A1_2 x A2_2 x A2_2 x A3_1": {
+   "theta^1": {
+    "D^2": 1,
+    "det(1-theta) on N": 768,
+    "det N": 768,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 27,
+    "det N": 3,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "A Z6-I, order-2 quotient A1_2 x A1_2 x A1_2 x A2_2 x B/C2_1 x A3_1": {
+   "theta^1": {
+    "D^2": 1,
+    "det(1-theta) on N": 768,
+    "det N": 768,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 27,
+    "det N": 3,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "A Z6-I, order-2 quotient A1_1 x A1_1 x A1_2 x A1_2 x A2_1 x A2_2 x A2_2": {
+   "theta^1": {
+    "D^2": 1,
+    "det(1-theta) on N": 768,
+    "det N": 768,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 27,
+    "det N": 3,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "A Z6-I, order-2 quotient A1_1 x A1_2 x A1_2 x A3_2 x A4_1": {
+   "theta^1": {
+    "D^2": 1,
+    "det(1-theta) on N": 768,
+    "det N": 768,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 27,
+    "det N": 3,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "A Z6-I, order-2 quotient A1_1 x A2_2 x A2_2 x A2_2 x B/C3_1": {
+   "theta^1": {
+    "D^2": 1,
+    "det(1-theta) on N": 768,
+    "det N": 768,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 27,
+    "det N": 3,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "A Z6-I, order-2 quotient A1_2 x A1_2 x A1_2 x A2_1 x B/C2_1 x A3_2": {
+   "theta^1": {
+    "D^2": 1,
+    "det(1-theta) on N": 768,
+    "det N": 768,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 27,
+    "det N": 3,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "A Z6-I, order-2 quotient A1_1 x A1_1 x A1_1 x A1_2 x A1_2 x A2_2 x A2_2": {
+   "theta^1": {
+    "D^2": 1,
+    "det(1-theta) on N": 768,
+    "det N": 768,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 27,
+    "det N": 3,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "A Z6-I, order-2 quotient A1_2 x B/C3_1 x A5_2": {
+   "theta^1": {
+    "D^2": 1,
+    "det(1-theta) on N": 768,
+    "det N": 768,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 27,
+    "det N": 3,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "A Z6-I, order-2 quotient A1_1 x A1_2 x A1_2 x A1_2 x B/C2_1 x A3_2": {
+   "theta^1": {
+    "D^2": 1,
+    "det(1-theta) on N": 768,
+    "det N": 768,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 27,
+    "det N": 3,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "A Z6-I, order-2 quotient A1_1 x A1_2 x A1_2 x A1_2 x A1_2 x A1_2 x A3_2": {
+   "theta^1": {
+    "D^2": 1,
+    "det(1-theta) on N": 768,
+    "det N": 768,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 27,
+    "det N": 3,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "B Z6-I, order-2 quotient A1_2 x A2_2 x A3_1 x A3_2": {
+   "theta^1": {
+    "D^2": 1,
+    "det(1-theta) on N": 768,
+    "det N": 768,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 27,
+    "det N": 3,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "B Z6-I, order-2 quotient A1_1 x A1_2 x A2_2 x A3_2 x B/C3_1": {
+   "theta^1": {
+    "D^2": 1,
+    "det(1-theta) on N": 768,
+    "det N": 768,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 27,
+    "det N": 3,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 4,
+    "det(1-theta) on N": 4096,
+    "det N": 1024,
+    "invariant factors": [
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "control: symmetric torus Z3": {
+   "theta^1": {
+    "D^2": 729,
+    "det(1-theta) on N": 729,
+    "det N": 1,
+    "invariant factors": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "3-rank of H1": 6
+   },
+   "theta^2": {
+    "D^2": 729,
+    "det(1-theta) on N": 729,
+    "det N": 1,
+    "invariant factors": [
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "3-rank of H1": 6
+   },
+   "theta^3": {
+    "D^2": 1,
+    "det(1-theta) on N": 1,
+    "det N": 1,
+    "invariant factors": [],
+    "3-rank of H1": 0
+   }
+  },
+  "control: symmetric torus Z6-II": {
+   "theta^1": {
+    "D^2": 144,
+    "det(1-theta) on N": 144,
+    "det N": 1,
+    "invariant factors": [
+     2,
+     2,
+     6,
+     6
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 81,
+    "det N": 9,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 256,
+    "det(1-theta) on N": 256,
+    "det N": 1,
+    "invariant factors": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  },
+  "control: 6A twist on N(D4^6)": {
+   "theta^1": {
+    "D^2": 9,
+    "det(1-theta) on N": 15552,
+    "det N": 1728,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^2": {
+    "D^2": 9,
+    "det(1-theta) on N": 6561,
+    "det N": 729,
+    "invariant factors": [
+     3,
+     3
+    ],
+    "3-rank of H1": 2
+   },
+   "theta^3": {
+    "D^2": 64,
+    "det(1-theta) on N": 4096,
+    "det N": 64,
+    "invariant factors": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "3-rank of H1": 0
+   }
+  }
+ }
+}

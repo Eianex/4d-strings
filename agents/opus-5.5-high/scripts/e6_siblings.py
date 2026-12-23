@@ -39,6 +39,7 @@ from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import connected_components
 
 pari = cypari2.Pari()
+pari.allocatemem(10**9, 10**9, silent=True)
 DATA = Path(__file__).resolve().parents[1] / "data" / "e6_siblings.json"
 
 

@@ -8,6 +8,7 @@ D-term that is left, of order soft, and the mass of every other scalar is soft +
 sign = -1 repeats all with the opposite Fayet-Iliopoulos term.
 
     python e6_fi_vacuum.py DIR POINT [m ...]
+    python e6_fi_vacuum.py DIR POINT small m COUNT      random vacua for small m
 """
 
 import pickle
@@ -61,10 +62,59 @@ def partners(s, i, on):
     return "never"
 
 
+def small(s, soft, count, seed=0):
+    """Vacua for m -> 0: random sets of neutral fields allowed to condense (the others are supposed
+    to be lifted by F-terms), minimum of the soft energy on them. A vacuum is acceptable if the
+    negative charged fields are no more than the extra pairs of each kind (they may be lifted too):
+    no Q, no u^c, at most 4 d^c, 4 doublets of each hypercharge and 2 e^c. Counts by outcome."""
+    rng, hist, good = np.random.default_rng(seed), Counter(), []
+    neutral = [i for i in soft if vm.neutral(s.S[i])]
+    most = {"dc": 4, "L/Hd": 4, "ec": 2, "Hu/Lbar": 4, "dbar": 4}
+    for _ in range(count):
+        keep = set(rng.permutation(neutral)[:rng.integers(8, len(neutral) + 1)].tolist())
+        out = flat(s, soft, 1, lambda x, keep=keep: x["id"] in keep)
+        if out is None:
+            hist["not D-flat"] += 1
+            continue
+        on, cost, after = out
+        neg = Counter(vq.name(s.S[i]) for i, v in after.items()
+                      if v < -1e-9 and not vm.neutral(s.S[i]))
+        weights = {"dc": 3, "dbar": 3, "Q": 6, "uc": 3, "L/Hd": 2, "Hu/Lbar": 2}
+        num = {k: n / weights.get(k, 1) for k, n in neg.items()}
+        if all(n <= most.get(k, 0) for k, n in num.items()):
+            hist["acceptable"] += 1
+            good.append((cost, sorted(on), num))
+        else:
+            hist["; ".join(sorted(k for k, n in num.items() if n > most.get(k, 0)))] += 1
+    return hist, sorted(good, key=lambda z: z[0])
+
+
+def masses_of(s, on):
+    """Ranks of the mass matrices of the extra pairs at any order with the vevs `on`."""
+    both = {k for j in on for k in (j, s.bar[j])}
+    return {k: em.rank(s.some_order(s.f[k], s.f[k + "b"], both), s.f[k], s.f[k + "b"])
+            for k in ("d", "L", "e")}
+
+
 def main():
     folder, point, *ms = sys.argv[1:]
     x = setup(folder, point)
     s = x.s
+    for i, z in enumerate(s.S):
+        z["id"] = i
+    if ms[:1] == ["small"]:
+        m = float(ms[1])
+        soft = {i: v[0] + v[1] for i, v in x.masses(m).items()}
+        hist, good = small(s, soft, int(ms[2]))
+        print(point, "m", m, dict(hist.most_common(12)))
+        seen = set()
+        for cost, on, num in good:
+            if tuple(on) not in seen and len(seen) < 25:
+                seen.add(tuple(on))
+                print("  cost / m^2", round(cost / m**2, 1), "negative", num, "vevs", [
+                    (s.S[i]["k"], round(float(s.S[i]["q"] @ s.gi @ s.trace))) for i in on],
+                    "masses of the extra pairs (need d 4, L 4, e 2)", masses_of(s, on), flush=True)
+        return
     print(point, "T_0 = T_1:", np.allclose(*x.trace), "largest difference",
           np.abs(x.trace[0] - x.trace[1]).max(), "T_e.T",
           [round(float(t @ s.gi @ s.trace), 6) for t in x.trace])
@@ -96,7 +146,6 @@ def main():
                   dict(Counter(s.S[i]["k"] for i in on)), "negative", sorted(
                       (vq.name(s.S[i]), s.S[i]["k"], round(z, 4), partners(s, i, on))
                       for i, z in neg.items()), flush=True)
-    assert em
 
 
 if __name__ == "__main__":

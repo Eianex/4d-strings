@@ -21,6 +21,7 @@ import e6_parent_first as pf
 import e6_valley_p_masses as vm
 import numpy as np
 import sympy as sp
+import verify_610_hamiltonian as vh
 from scipy.optimize import minimize
 
 NAMES = {(-4, 0): "uc", (4, 0): "ubar", (2, 0): "dc", (-2, 0): "dbar", (1, 1): "Q", (-1, 1): "Qbar"}
@@ -57,6 +58,8 @@ def light_states(c, m):
                         out.F.append(f)
                     else:
                         out.S.append(f)
+    out.neutral = {i for i, f in enumerate(out.S) if name(f) == "N"
+                   and (f["a"] or np.abs(f["q"]).max() > 1e-9)}
     out.trace = sum(f["n"] * f["q"] for f in out.F)
     return out
 
@@ -66,19 +69,65 @@ def name(x):
     return d.get((x["Y"], abs(x["t3"])), f"{x['col']}{x['t3']}({x['Y']})")
 
 
-def lowest(e, p, y2, tries=6):
-    for _ in range(tries):
-        r = minimize(e.free, p, args=(y2,), jac=True, method="L-BFGS-B",
-                     options={"maxiter": 60, "gtol": 1e-6, "ftol": 1e-15})
-        t, n, _ = e.split(r.x)
+def lowest(e, p, y2, seconds=70, floor=-.012):
+    """Descent of V with a time limit; None if V falls below floor (runaway to a cusp)."""
+    end = time.time() + seconds
+
+    def f(q):
+        v, g = e.free(q, y2)
+        if v < 1e4 * floor or time.time() > end:
+            raise StopIteration
+        return v, g
+    last = [p]
+    for _ in range(6):
+        try:
+            r = minimize(f, p, jac=True, method="L-BFGS-B", callback=lambda q: last.append(q.copy()),
+                         options={"maxiter": 60, "gtol": 1e-6, "ftol": 1e-15})
+        except StopIteration:
+            return last[-1], False
+        n = e.split(r.x)[1]
         moved, p = abs(r.x - p).max(), r.x.copy()
         p[:5] /= math.sqrt(-n)
         if moved < 1e-5:
             break
-    return p
+    return p, True
 
 
-def plane(c, e, t, al, y2, d=30):
+def height(e, t):
+    """Smallest |x.t| over the null vectors x of the 5D charge lattice orthogonal to the roots of
+    the Standard Model: small near a cusp, where another dimension opens."""
+    maj = e.K + 2 * np.outer(e.K @ t, e.K @ t)
+    u = np.round(pf.num(pf.fa._lll(maj)))
+    x = np.round(vh.short(u @ maj @ u.T, np.zeros(8), 14.) @ u)
+    x = x[(np.abs(np.einsum("ni,ij,nj->n", x, e.K, x)) < 1e-6) & x.any(1)]
+    return np.abs(x @ e.K @ t).min() if len(x) else 3.
+
+
+def starts_at(e, y2, count, seed=0):
+    """Points far from the cusps with the Standard Model group, the lowest V first."""
+    rng, out = np.random.default_rng(seed), []
+    t0, al0 = e.point("zero")
+    p0 = np.r_[e.fr @ t0, e.fr @ (al0 - e.a0)]
+    for _ in range(count):
+        p, h = p0.copy(), 0.
+        for k in range(150):
+            q = p.copy()
+            q[:5] += rng.normal(size=5) * (.5 if k < 60 else .12) * np.abs(p[:5]).mean()
+            n = e.split(q)[1]
+            if n > -1e-3:
+                continue
+            q[:5] /= math.sqrt(-n)
+            new = height(e, e.split(q)[0])
+            if new > h - .01:
+                p, h = q, new
+        for _ in range(6):
+            q = np.r_[p[:5], p[5:] + rng.normal(size=5) * (1 if _ else 0)]
+            t, _n, al = e.split(q)
+            out.append((e.V(t, al, y2, .2, False), h, q))
+    return sorted(out, key=lambda z: z[0])
+
+
+def plane(c, e, t, al, y2, d=120):
     """Rational plane near (t, al) with the same massless 5D fields."""
     _, _, x = e.tower(t, .05)
     zero = [r for r in x.tolist() if any(r) and abs(np.array(r) @ t) < 1e-5]
@@ -148,16 +197,16 @@ def run(folder, key, pair, m=.3162):
     mp.get = old
     print(tag, "bulk ready", round(time.time() - t0), "s; neutral balance", e.b.neutral, flush=True)
     y2, best = m * m / 2, None
-    t, al = e.point("zero")
-    p0 = np.r_[e.fr @ t, e.fr @ (al - e.a0)]
-    for seed in range(3):
-        p = p0 + (.15 * seed) * np.random.default_rng(seed).normal(size=10)
-        if e.split(p)[1] > -.05:
-            continue
-        p = e.descend(p, y2, 60)[-1]
-        p = lowest(e, p, y2, 3)
+    todo = starts_at(e, y2, 12)
+    print("  heights", [round(z[1], 2) for z in todo[::6]], f"{time.time() - t0:.0f} s", flush=True)
+    for seed, (_, _, p) in enumerate([z for z in todo if z[1] > .5][:6]):
+        p, done = lowest(e, p, y2)
         t, n, al = e.split(p)
         t = t / math.sqrt(-n)
+        if not done:
+            print("  start", seed, "stopped at", e.report(t, al, y2, .2),
+                  f"{time.time() - t0:.0f} s", flush=True)
+            continue
         v, grad = e.V(t, al, y2, .4, False), abs(e.full(t, al, y2)).max()
         h = e.hessian(t, al, y2)
         print("  start", seed, e.report(t, al, y2), "gradient", f"{grad:.0e}", "Hessian/1e-4",
@@ -181,15 +230,23 @@ def run(folder, key, pair, m=.3162):
     rows = []
     for k, r in sorted(table(s, mass, after).items()):
         for z, n in sorted(r.items()):
-            rows.append([k[0], *k[1], k[2], *z, n])
+            rows.append([k[0], *k[1], k[2], *map(float, z), n])
+    quart = {}
+    for ka, kb in (((5, 0), (3, 1)), ((5, 1), (3, 0))):
+        for only in (True, False):
+            z = x.x.flat(ka, kb, only)
+            quart[str((ka, kb, "neutral B" if only else "any B"))] = [
+                [round(float(z[0][0]), 4), name(s.S[z[0][1]])] if z else None, len(z)]
+    print("  tree-level quartic, smallest sum of lambda |B|^2 on D-flat B (estimate)", quart)
     neg = [r for r in rows if r[0] != "N" and (r[5] < -1e-3 or r[6] < -1e-3)]
+    print("  neutral [as below]", [r for r in rows if r[0] == "N"])
     print("  charged and negative [field, sector, q.T, soft, origin, with neutral vevs, number]")
     for r in neg:
         print("    ", r)
     (sub / "result.json").write_text(json.dumps(
         {"parent": key, "pair": pair, "m": m, "V": v, "hessian_min": float(np.sort(h)[1]),
          "plane": [[str(z) for z in r] for r in (w * c.nb.T * (c.nb * c.nb.T).inv()).tolist()],
-         "T2": float(s.trace @ s.gi @ s.trace), "masses": rows, "negative": neg}))
+         "T2": float(s.trace @ s.gi @ s.trace), "quartic": quart, "masses": rows, "negative": neg}))
     print("  time", round(time.time() - t0), "s", flush=True)
     return neg
 

@@ -1,10 +1,11 @@
-"""P2 (relative 0 165 4 6 0 of e6_fi_search.py): one neutral scalar phi of (3, 0) has charge
-q = -Tr q/12 and norm 1, so it cancels the Fayet-Iliopoulos term alone.
+"""P2 (relative 0_165_4_6_0 of e6_fi_search.py) and P3 (0_165_4_3_35): one neutral scalar phi of
+one end has charge q = -Tr q/12 and norm 1, so it cancels the Fayet-Iliopoulos term alone.
 
-`quartic`: exact tree-level lambda between phi and each kind of scalar of (5, 1), with exchange of
+`quartic`: exact tree-level lambda between phi, of theta^3 (theta), and each kind of scalar of
+theta^-1 h (theta^3 h) at the other end, with exchange of
 the whole tower, against the D-term value q_A.q_B, and the mass^2 it leaves in the condensate.
 `valleys`: every start of the search, not only the first that ends in a valley.
-    python e6_fi_p2.py DIR quartic|valleys|rules [m]        needs DIR/0_165_4_6_0 of e6_fi_search.py
+    python e6_fi_p2.py DIR TAG quartic|valleys|rules [m]        needs DIR/TAG of e6_fi_search.py
 """
 
 import itertools
@@ -23,26 +24,27 @@ import e6_valley_p_quartic as vq
 import numpy as np
 from scipy.optimize import minimize
 
-TAG = "0_165_4_6_0"
 OUT = Path(__file__).resolve().parents[1] / "data" / "e6_fi_p2_quartic.json"
 
 
-def quartic(folder, m):
-    c, mod, x = fr.load(folder, TAG)
-    r = json.loads((Path(folder) / TAG / "result.json").read_text())
+def quartic(folder, tag, m):
+    c, mod, x = fr.load(folder, tag)
+    r = json.loads((Path(folder) / tag / "result.json").read_text())
     w = fr.sp.Matrix([[fr.sp.Rational(z) for z in y] for y in r["plane"]]) * c.nb
     old = mp.get, mp.model
     mp.get, mp.model = (lambda _: (c, {"here": w})), (lambda _: x.s)
     try:
-        e = vq.Exchange(Path(folder) / TAG, "here")
+        e = vq.Exchange(Path(folder) / tag, "here")
     finally:
         mp.get, mp.model = old
     e.at(str(fr.sp.Rational(1, 20)) if abs(m - .3162) < 1e-9 else str(fr.sp.Rational(m * m / 2)))
     con = fr.Condensate(x, fr.gauge_roots(c, mod), m)
     v, f, _, mass = con.solve(10)
     on = np.flatnonzero(f)
-    assert len(on) == 1
+    on = on[np.argsort(-np.abs(f[on]))]
     phi, w = con.id[on[0]], f[on[0]]**2
+    theta3 = x.s.S[phi]["k"] == (3, 0)
+    assert theta3 or x.s.S[phi]["k"] == (1, 0)
     assert np.allclose(con.q[on[0]], -con.t / 12)
     print("phi", x.s.S[phi]["k"], "|phi|^2", round(w, 3), "V", round(v, 3), flush=True)
     # the quartic code takes theta^-1 first and the component with right-moving charge > 0
@@ -52,21 +54,20 @@ def quartic(folder, m):
     def pick(i):
         s = x.s.S[i]
         q = np.round(6 * s["q"]).astype(int)
-        k = (-s["k"][0] % 6, s["k"][1])
-        return at.get((s["k"], *q)) if (s["k"], *q) in at else at[(k, *-q)]
+        k, bar = s["k"], (-s["k"][0] % 6, s["k"][1])
+        return at[(k, *q)] if k[0] != 1 and (k, *q) in at else at[(bar, *-q)]
     seen, rows, phi2, extra = {}, [], pick(phi), np.zeros(len(con.id))
     print("same component:", phi2 == phi, flush=True)
     for n, i in enumerate(con.id):
         s = x.s.S[i]
-        if s["k"] != (5, 1):
+        if s["k"] != ((5, 1) if theta3 else (3, 1)):
             continue
         # fields of one multiplet of the gauge group at the valley have the same lambda and soft
         key = fs.name(s), round(float(s["q"] @ c.gi @ x.s.S[phi]["q"]), 3), round(con.soft[n], 3)
         if key in seen:
             extra[n] = seen[key]
             continue
-        assert x.s.S[pick(i)]["k"] == (5, 1)
-        lam, dot = e.quartic(pick(i), phi2)
+        lam, dot = e.quartic(*((pick(i), phi2) if theta3 else (phi2, pick(i))))
         same = float(s["q"] @ c.gi @ con.q[on[0]])
         seen[key] = extra[n] = lam - same
         rows.append([*map(str, key[:1]), *map(float, key[1:]), round(dot, 4), round(lam, 5),
@@ -82,18 +83,19 @@ def quartic(folder, m):
     low = {k: round(float(min(a for a, b in zip(after, names, strict=True) if b == k)), 3)
            for k in sorted(set(names))}
     print("minimum with these lambda: V", round(v, 3), vevs, "lowest mass^2", low, flush=True)
-    OUT.write_text(json.dumps({"columns": ["field", "q.q_phi", "soft", "dot", "lambda",
+    old = json.loads(OUT.read_text()) if OUT.exists() else {}
+    OUT.write_text(json.dumps(old | {tag: {"columns": ["field", "q.q_phi", "soft", "dot", "lambda",
                                            "mass^2 with D-terms", "mass^2 with lambda"],
                                "|phi|^2": w, "minimum with lambda": {
                                    "V": v, "vevs": vevs, "lowest mass^2": low},
-                               "rows": rows}, indent=1) + "\n")
+                               "rows": rows}}, indent=1) + "\n")
     print("lowest", min(z[-1] for z in rows))
 
 
-def rules(folder, _):
+def rules(folder, tag, _):
     """Gauge charges alone (necessary conditions): which operators, Yukawas and vector-like masses
     are neutral up to a power n of phi, |n| < 7. String rules beyond charges are not used."""
-    c, _, x = fr.load(folder, TAG)
+    c, _, x = fr.load(folder, tag)
     step = np.round(6 * x.s.trace / 12).astype(int)
     for f in x.s.F:     # the net families are left-handed antiquark doublets: conjugate the names
         f["q"], f["Y"], f["t3"] = -f["q"], -f["Y"], -f["t3"]
@@ -156,8 +158,8 @@ def again(con, on, extra):
     return float(best.fun), f, mass
 
 
-def valleys(folder, m):
-    sub, y2 = Path(folder) / TAG, m * m / 2
+def valleys(folder, tag, m):
+    sub, y2 = Path(folder) / tag, m * m / 2
     c, w = pickle.loads((sub / "child.pkl").read_bytes())
     old, mp.get = mp.get, lambda _: (c, {"zero": w})
     e = en.Energy(sub)
@@ -172,5 +174,5 @@ def valleys(folder, m):
 
 
 if __name__ == "__main__":
-    {"quartic": quartic, "valleys": valleys, "rules": rules}[sys.argv[2]](
-        sys.argv[1], float(sys.argv[3]) if len(sys.argv) > 3 else .3162)
+    {"quartic": quartic, "valleys": valleys, "rules": rules}[sys.argv[3]](
+        *sys.argv[1:3], float(sys.argv[4]) if len(sys.argv) > 4 else .3162)

@@ -18341,14 +18341,14 @@ evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_s5c_thresholds_a
 
 [[result]]
 id = "R6138"
-title = "S5c, limit (-0.4x, -x): one area A gives alpha_3 = 0.118 and y_c/y_t = 0.0050-0.0012 for A = 22.6-29.5 (0.003 at A = 25; needed 0.0028), at points with l = 0 where the extra Q and triplet pairs weigh more than 0.8/sqrt(alpha'). The couplings fall as exp(-area) between separate fixed points. Six data, five fitted numbers and a choice of plane made after seeing six kinds of planes: an indication, not a proof"
+title = "S5c, limit (-0.4x, -x): one area A gives alpha_3 = 0.118 and y_c/y_t = 0.0050-0.0012 for A = 22.6-29.5 (0.003 at A = 25; needed 0.0028), at points with l = 0 where the extra Q and triplet pairs weigh more than 0.8/sqrt(alpha'). The couplings fall as exp(-area) between separate fixed points. Six data, five fitted numbers and a choice of plane made after seeing six kinds of planes: not evidence (R6163) and not under control (R6162)"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "heuristic"
 state = "active"
 date = "2026-12-23"
 depends_on = ["R6121", "R6131", "R6136"]
-assumptions = ["corrected by R6154: the light content is that of V, which is not a vacuum. With the 4, 5 or 6 pairs that stay light in the supersymmetric vacua V20, V18 and V12 there is no fit with this area, so the agreement of the charm has no basis until a vacuum with the content of V exists", "A is fitted to alpha_3; l = 0 fixes one of the other three complex moduli and the nearest point is taken", "the lightest neutral state weighs 0.15/sqrt(alpha') and g_st times the vevs of V is 0.31: the expansion in vevs is not controlled", "m_t = 189-190 GeV with the vevs of V; m_b, m_tau, m_mu are not computable yet"]
+assumptions = ["corrected by R6154: the light content is that of V, which is not a vacuum. With the 4, 5 or 6 pairs that stay light in the supersymmetric vacua V20, V18 and V12 there is no fit with this area, so the agreement of the charm has no basis until a vacuum with the content of V exists", "A is fitted to alpha_3; l = 0 fixes one of the other three complex moduli and the nearest point is taken", "corrected by R6162: the lightest state of 0.15/sqrt(alpha') is coloured (charges of Q + s), not neutral, and the expansion in vevs fails; by R6163 a chance hit has probability about 0.7, so the charm agreement is not evidence", "g_st times the vevs of V is 0.31: the expansion in vevs is not controlled", "m_t = 189-190 GeV with the vevs of V; the blind test of m_b, m_tau, m_s and m_mu fails (R6160)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_s5c_thresholds_and_large_torus", "agents/opus-5.5-high/scripts/e6_large_torus_s5c.py", "agents/opus-5.5-high/data/e6_large_torus_s5c.json", "agents/opus-5.5-high/reports/large-torus-s5c.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18602,3 +18602,51 @@ date = "2026-12-23"
 depends_on = ["R6140", "R6146"]
 assumptions = ["orders are exact (integer programs); the size of the meson and the proton rate are heuristic", "one massless hidden flavour"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6154_r6159_s5c_light_content_and_v12", "agents/opus-5.5-high/scripts/e6_v18_family.py", "agents/opus-5.5-high/data/e6_v18_family.json", "agents/opus-5.5-high/reports/vacuum-v18.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6160"
+title = "S5c, blind test in the vacuum V, input frozen before computing: with the theta^4 Higgs, Q d^c H_d and L e^c H_d start at order four in the vevs, so bottom, tau, strange and muon vanish at the computed order two. The test fails in the four masses"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6116", "R6138"]
+assumptions = ["orders are exact selection rules, amplitudes of order four are not computed", "the light H_d may contain other doublets (fields 16, 24, 26); that angle would be one more fitted number", "V is not shown to be a vacuum"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6160_r6163_s5c_blind_test", "agents/opus-5.5-high/scripts/e6_down_leptons_s5c.py", "agents/opus-5.5-high/data/e6_down_leptons_s5c.json", "agents/opus-5.5-high/scripts/e6_down_frozen.py", "agents/opus-5.5-high/reports/down-leptons-s5c-frozen.md", "agents/opus-5.5-high/reports/down-leptons-s5c.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6161"
+title = "S5c at area A = 22.6-29.5 with the theta^4 H_d: 38 five-field integrals; the order-two bottom and tau over top come out 26 to 44 times too large (medians) in V21 and V18, and strange and muon vanish at order two in V18. The integrals of the bottom and the tau are as large as that of the top"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6138", "R6144", "R6146", "R6154"]
+assumptions = ["lowest order in the vevs, which is not controlled there (R6162)", "V21 is not a vacuum and V18 was added after the integrals were seen: comparisons, not predictions", "random vevs of V21 with the frozen rule; plain D-flat draws of V18 give 16 to 25 times too large", "the muon of V21 lies within a factor 3 but with a spread that has no predictive power"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6160_r6163_s5c_blind_test", "agents/opus-5.5-high/scripts/e6_down_leptons_s5c.py", "agents/opus-5.5-high/data/e6_down_leptons_s5c.json", "agents/opus-5.5-high/scripts/e6_down_frozen.py", "agents/opus-5.5-high/reports/down-leptons-s5c-frozen.md", "agents/opus-5.5-high/reports/down-leptons-s5c.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6162"
+title = "S5c at A = 22.6-29.5: a coloured tower state with the charges of Q + s, of mass 0.14-0.16/sqrt(alpha'), accounts for the whole top amplitude (1.1 of it) and is absent from the charm amplitude. Coupling times vev over mass is 1.3-2, so the expansion in vevs fails and the ratio y_c/y_t of R6138 is not under control"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6121", "R6138"]
+assumptions = ["mass and share of the integral are numerical; the coupling of that state is estimated from ten four-field amplitudes, not isolated", "resumming this exchange alone halves the top and doubles y_c/y_t"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6160_r6163_s5c_blind_test", "agents/opus-5.5-high/scripts/e6_down_leptons_s5c.py", "agents/opus-5.5-high/data/e6_down_leptons_s5c.json", "agents/opus-5.5-high/scripts/e6_down_frozen.py", "agents/opus-5.5-high/reports/down-leptons-s5c-frozen.md", "agents/opus-5.5-high/reports/down-leptons-s5c.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6163"
+title = "S5c: of the six allowed kinds of large-torus planes one reproduces m_c/m_t within the frozen window. With ratios spread evenly in logarithm between 1e-4 and 1 the probability of at least one chance hit in six is 0.72, so the charm agreement of R6138 is not evidence"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6138"]
+assumptions = ["the prior between 1e-4 and 1 is a choice: eight decades instead of four give 0.45", "grid of eight areas per kind, a crossing could be missed; the ratio 0.99 of the sixth kind comes from R6138"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6160_r6163_s5c_blind_test", "agents/opus-5.5-high/scripts/e6_down_leptons_s5c.py", "agents/opus-5.5-high/data/e6_down_leptons_s5c.json", "agents/opus-5.5-high/scripts/e6_down_frozen.py", "agents/opus-5.5-high/reports/down-leptons-s5c-frozen.md", "agents/opus-5.5-high/reports/down-leptons-s5c.md", "notes/e6-transposition-331.md"]

@@ -1343,3 +1343,32 @@ def test_r6148_r6153_p2_and_p3():
     assert {t: z[1][0] for t, z in low.items()} == {"P": "N", "P2": "Q", "P3": "Q"}
     assert low["P2"][1][3] < -8 and low["P3"][1][3] < -1
     assert all(z["both"] == 0 for z in data["weak_su3"]["P2"])
+
+
+def test_r6160_r6163_s5c_blind_test():
+    """The stored blind test: checks of the integrals, the four verdicts, the light coloured state
+    and the count of planes with its chance probability."""
+    import math
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1] / "agents/opus-5.5-high/data"
+    d = json.loads((root / "e6_down_leptons_s5c.json").read_text())
+    frozen = json.loads((root / "e6_down_frozen.json").read_text())["A = 25.0"]
+    error = d["largest error: phases of the four products, closure of the orderings"]
+    assert error["phases"] < 1e-9 and max(error.values()) < .01
+    assert d["V: lowest order of Q d H_d and L e H_d with the theta^4 Higgs"] == [4, 4]
+    five = d["|I|, five fields, A = 22.6, 25, 29.5"]
+    assert len(five) == 38 and five["195 53 204 28 178"][1] > .9 * five["195 159 107 35 137"][1]
+    for name, zero in (("V21, A = 25.0", False), ("V18, six stored solutions, A = 25.0", True)):
+        x = {k: d[name][k]["5, 50, 95 %"] for k in ("b/t", "tau/t", "s/b", "mu/tau")}
+        assert all(25 < x[k][1] / frozen[k] < 45 for k in ("b/t", "tau/t"))
+        assert (x["s/b"][2] < 1e-9 and x["mu/tau"][2] < 1e-9) == zero
+    top, charm = (v for k, v in d["lightest exchange: mass, share, side"].items()
+                  if k[:9] in ("(195, 159", "(124, 147"))
+    assert all(.14 < z["mass"] < .163 and z["share"] > 1 for z in top) and charm == [None] * 3
+    ratio = "|I| Q124 u147, Q195 u159, ratio"
+    kinds = [z[ratio][0][2] for c in d["chance: planes of the nine limits"]
+             if c["A"] and not c["massless extras"] for z in c["kinds"]]
+    low, high = frozen["c/t"] / 2.4, .0028 * 2.4                   # window of the frozen report
+    assert sum(low < z < high for z in kinds) == 1 and len(kinds) == 5
+    hit = math.log10(2.4 ** 2) / 4                                 # log-uniform between 1e-4 and 1
+    assert abs(1 - (1 - hit) ** (len(kinds) + 1) - .72) < .01      # the sixth is in R6138

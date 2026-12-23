@@ -5,16 +5,19 @@ Same two-point function as e6_scalar_masses_2532.py, with four changes:
 - `Exact` contracts the frozen sublattices first (one vector over the classes of I*/I for each z),
   so any number of points of the torus moduli costs the same;
 - the lift of theta^2 has the sign e(p.delta) here (`odd`);
-- near the supersymmetric boundary the winding vectors 2kn are null and short, p^2 = 4 k^2 y_n^2:
-  in the channel z -> 0 the twist fields exchange them with a known coefficient,
-  R (1 - p^2/2) (mu |z|)^(p^2) / |z|^4, mu = |pi theta_j(0)^2/8|, and only in the parts with an
-  odd power of theta (`Part`); the disc |z| < start is integrated with these powers;
-- the tail tau_2 > cut is a sum over odd windings of the light circle (`tail`).
+- the points are symmetric under reflections (`points`), which cancels the unphysical levels;
+- near the supersymmetric boundary the vectors 2kn of the light circle are null and short,
+  p^2 = 4 k^2 y_n^2. At z -> 0 they are exchanged with coefficient proportional to p^2, but their
+  integral is finite when y_n -> 0: it is the Fayet-Iliopoulos term of the other end (`assemble`);
+- the tail, tau_2 > 2.36, uses the leading formula with the range of `report` as its error.
 
-Commands (DIR/TAG of e6_fi_search.py):
-    check DIR TAG CACHE          periodicity, modular covariance, multiplets, powers at z = 0
-    build DIR TAG CACHE          one file per tau node, about 10 min each
-    report DIR TAG CACHE         masses against the leading formula
+Result: data/e6_scalar_masses_p2.json, report reports/exact-masses-p2.md.
+Commands (DIR/TAG of e6_fi_search.py; CACHE a folder; the first three write there):
+    model DIR TAG CACHE      the lattice data at the four gravitino masses (5 min)
+    tadpole DIR TAG CACHE    the one-point functions D (30 min to 1 h)
+    build DIR TAG CACHE      one file per tau node, 5 to 15 min each
+    tower DIR TAG CACHE      the Fayet-Iliopoulos term of the other end at small |z| (5 min)
+    report DIR TAG CACHE     masses against the leading formula, 5D scalars; writes the data (3 min)
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python .../e6_scalar_masses_p2.py ...
 """
 
@@ -40,6 +43,7 @@ import sympy as sp
 from strings4d import front_a3 as fa
 
 PI = math.pi
+OUT = Path(__file__).resolve().parents[1] / "data" / "e6_scalar_masses_p2.json"
 # y_n^2 = m_3/2^2/(2 M_s^2); the tachyon of h appears at 1/16
 Y2 = ("1/50", "1/32", "1/20", "61/1000")
 IDS = {"0_165_4_6_0": [248, 251, 256, 259, 263, 264, 314, 316, 318, 323, 275, 329]}
@@ -377,7 +381,7 @@ def integral(x, tau, start=.13, rad=RAD, nc=8, cache=None):
     data = tau, zs, ws, r, ph, start, out[0], np.array(out[1:])
     if cache:
         cache.write_bytes(pickle.dumps(data))
-    return assemble(x, *data)[0]
+    return assemble(x, *data)[0]            # without `other`: only to follow the run
 
 
 def tower(kr, y2, n=80):
@@ -527,7 +531,8 @@ CUT = 4.
 
 
 def nodes():
-    """Quadrature of d^2tau/tau_2^2 on the fundamental domain with tau_2 < CUT, and x -> -x."""
+    """Quadrature of d^2tau/tau_2^2 on the fundamental domain with tau_2 < CUT, and x -> -x. The
+    nodes at tau_2 = 3.5 are lost to rounding (cancellation of 1e10): `report` leaves them out."""
     out = []
     for x, wx in zip(*ve.gauss(4, 0., .5), strict=True):
         for y, wy in zip(*ve.gauss(1, math.sqrt(1 - x * x), 1.), strict=True):
@@ -536,3 +541,162 @@ def nodes():
         xs = (1 / 12, 3 / 12, 5 / 12) if u > .75 else (1 / 8, 3 / 8)
         out += [(x, 1 / u, wu / len(xs)) for x in xs]
     return out[::-1]
+
+
+class Leading:
+    """The leading formula, scalar by scalar, for a scalar or its conjugate."""
+
+    def __init__(self, folder, tag, ids):
+        _, _, self.s = fr.load(folder, tag)
+        S, gi, terms = self.s.s.S, self.s.s.gi, self.s.terms
+        self.T0, self.T1, self.chirals = local(self.s)
+        self.at = []
+        for i in ids:
+            self.at.append(i if i in terms[0] or i in terms[1] else next(
+                k for e in (0, 1) for k in terms[e] if S[k]["a"] == 3
+                and S[k]["al"] == S[i]["al"] and np.allclose(S[k]["q"], -S[i]["q"])))
+        self.c = [np.array(terms[k in terms[1]][k]) for k in self.at]
+        q = np.array([S[k]["q"] for k in self.at]) @ gi
+        near = np.array([k in terms[0] for k in self.at])
+        self.own = np.where(near, q @ self.T0, q @ self.T1)
+        self.other = np.where(near, q @ self.T1, q @ self.T0)
+
+    def masses(self, m):
+        """(q, 3): gauge and Yukawa part, D-term tadpole, Fayet-Iliopoulos."""
+        x = self.s.masses(m)
+        return np.array([x[k] for k in self.at])
+
+    @staticmethod
+    def kernel(m, t, shift=0., phase=0.):
+        """u int d tau_2/tau_2^2 kernel = u I(0, phase) of e6_valley_p_masses."""
+        w = np.arange(1, 30, 2)
+        x = np.cos(PI * w * np.asarray(phase)[..., None]) * np.exp(-PI * w**2 / (4 * m**2
+                                                                                 * (t + shift)))
+        return 48 * PI**2 * x.sum(-1) * (t + shift)**-.5 / (8 * PI**3 * m)
+
+    def loops(self, m, t, shift=0.):
+        """The gauge and Yukawa part at fixed tau_2: massless and massive 5D fields. `shift` =
+        ln 4/pi is the form factor 16^(-h) of the twist fields for the momentum on the circle."""
+        return np.array([4 * (c[:, 0] * self.kernel(m, t, shift, c[:, 2])
+                              * np.exp(-PI * c[:, 1]**2 * t)).sum() for c in self.c])
+
+
+# (name, shift, free amplitude of the leading loops)
+TAILS = (("shift ln4/pi", math.log(4) / PI, False), ("no shift", 0., False),
+         ("shift .2", .2, False), ("shift ln4/pi, free amplitude", math.log(4) / PI, True),
+         ("no shift, free amplitude", 0., True))
+
+
+def total(lead, m, own_pole, ys, av, tails=TAILS):
+    """(tails, q): m^2 from tau_2 > 1 without the constant of the other end. av (tau_2, q) are the
+    averages over tau_1 in units of m^2. Model: leading loops + what is left of the leading D-term
+    tadpole after the exact one-point function + the scalar that turns tachyonic at y_n^2 = 1/16,
+    exp(-2 pi tau_2 (1/(16 y_n^2) - 1)); the misfit is integrated with a polynomial in 1/tau_2."""
+    y2, u, (v, w) = m * m / 2, 1 / ys, ve.gauss(60, 0., 1.)
+    rest = lead.masses(m)[:, 1] - own_pole
+    unit = sum(b * Leading.kernel(m, 1 / a) for a, b in zip(v, w, strict=True))
+
+    def heavy(t):
+        return np.exp(-2 * PI * t * (1 / (16 * y2) - 1))
+    base = av - np.array([rest * Leading.kernel(m, t) / unit for t in ys])
+    out = []
+    for _, shift, free in tails:
+        L = np.array([lead.loops(m, t, shift) for t in ys])
+        hi = np.array([lead.loops(m, 1 / a, shift) for a in v])
+        H, val = heavy(ys), []
+        for q in range(av.shape[1]):
+            if free:
+                a, lam = np.linalg.lstsq(np.c_[H, L[:, q]], base[:, q], rcond=None)[0]
+            else:
+                a, lam = H @ (base[:, q] - L[:, q]) / (H @ H), 1.
+            r = base[:, q] - a * H - lam * L[:, q]
+            P = np.polyfit(np.r_[u, 0], np.r_[r, 0], len(u))
+            val.append(w @ (lam * hi[:, q] + a * heavy(1 / v) + np.polyval(P, v)) + rest[q])
+        out.append(val)
+    return np.array(out)
+
+
+def report(folder, tag, cache):
+    x = pickle.loads((cache / "model.pkl").read_bytes())
+    D = pickle.loads((cache / "tadpole.pkl").read_bytes())
+    lead, S = Leading(folder, tag, x.ids), x.states.S
+    Gi, F = np.linalg.inv(x.L.Ib @ x.L.gf @ x.L.Ib.T), 2 * sm.FACTOR
+    H = np.array([S[i]["L"][20:] / 36 for i in x.ids])
+    flat = 3 * lead.other / (F * PI)                       # G of the other end, constant in tau
+    low, rows, save = 0, {}, []
+    for a, b, w in nodes():
+        if b > 3:
+            continue
+        data = pickle.loads((cache / "nodes" / f"{a:.6f}_{b:.6f}.pkl").read_bytes())
+        g = assemble(x, *data, other=lead.other)[0].real - flat
+        save.append([round(a, 6), round(b, 6), w, g.round(1).tolist()])
+        if b > 1.01:
+            rows.setdefault(b, []).append(g)
+        else:
+            low = low + w * F * g
+    ys = np.array(sorted(rows))
+    av = F * np.array([np.mean(rows[y], 0) for y in ys])
+    out = {"ids": x.ids, "names": [fs.name(S[k]) for k in lead.at], "y2": list(x.y2s),
+           "tails": [z[0] for z in TAILS], "nodes (x, y, weight, G - FI)": save, "masses": {}}
+    for M, y in enumerate(x.y2s):
+        m = math.sqrt(2 * float(sp.Rational(y)))
+        pole = np.einsum("qp,pA,AB,qB->q", H, D[y], Gi, x.q)
+        full = pole + lead.other + low[M] + total(lead, m, pole - lead.own, ys, av[:, M])
+        L = lead.masses(m)
+        out["masses"][y] = {"leading": L.round(3).tolist(), "pole": pole.round(3).tolist(),
+                            "exact, by tail": full.round(2).tolist()}
+        print(f"m_3/2 = {m:.4f}   leading (loops, D-tadpole, FI); exact: tails with the leading "
+              "amplitude; range over the five tails")
+        for q, i in enumerate(x.ids):
+            print(f"  {i} {out['names'][q]:14s} {L[q].sum():7.2f} ({L[q, 0]:5.2f} {L[q, 1]:5.2f} "
+                  f"{L[q, 2]:4.0f})  {full[:3, q].mean():7.2f}  [{full[:, q].min():.2f}, "
+                  f"{full[:, q].max():.2f}]")
+    gi, back = lead.s.s.gi, pickle.loads((cache / "back.pkl").read_bytes())
+    out["bulk"] = {}
+    for y in x.y2s:
+        seen = {}
+        for b in lead.chirals:
+            v = float(b["L"][20:] / 36 @ D[y] @ Gi @ (b["q"] @ back.T))
+            t = float(b["q"] @ gi @ (lead.T0 - lead.T1)), float(b["q"] @ gi @ (lead.T0 + lead.T1))
+            key = fs.name(b), *(round(z, 2) + 0. for z in t)
+            seen.setdefault(key, []).append(round(v, 2) + 0.)
+        out["bulk"][y] = [[*k, min(v), max(v), len(v)] for k, v in sorted(seen.items())]
+        print("5D scalars, y_n^2 =", y, "[name, q.(T_0-T_1), q.(T_0+T_1), string (min, "
+              "max), number]")
+        for z in out["bulk"][y]:
+            print("   ", z)
+    OUT.write_text(json.dumps(out) + "\n")
+
+
+def main():
+    what, folder, tag, cache = sys.argv[1:]
+    cache = Path(cache)
+    if what == "model":
+        x = Exact(folder, tag)
+        z = np.array([.3 + .2j])
+        for (al, be), b in itertools.product(((0, 1), (1, 0)), (0, 2)):
+            x.value(x.prepare(z, 1.21j), al, b, be)                # fills the memory
+        x.split = None
+        (cache / "model.pkl").write_bytes(pickle.dumps(x, protocol=4))
+        (cache / "back.pkl").write_bytes(pickle.dumps(x.back))
+    elif what == "tadpole":
+        (cache / "tadpole.pkl").write_bytes(pickle.dumps(tadpoles(folder, tag)))
+    elif what == "report":
+        report(folder, tag, cache)
+    else:
+        x = pickle.loads((cache / "model.pkl").read_bytes())
+        if what == "tower":
+            x.other = Leading(folder, tag, x.ids).other
+            print(fit_tower(x, .25 + 1.2j, np.geomspace(1.5e-3, .3, 10)))
+            return
+        (cache / "nodes").mkdir(exist_ok=True)
+        for a, b, _ in nodes():
+            f = cache / "nodes" / f"{a:.6f}_{b:.6f}.pkl"
+            if not f.exists() and b < 3:
+                integral(x, complex(a, b), cache=f)
+                print(a, b, flush=True)
+
+
+if __name__ == "__main__":
+    assert len(sys.argv) == 5, __doc__
+    main()

@@ -10,10 +10,12 @@ The vertex in the ghost picture 0 at zero momentum is sum_i sqrt(k_i) (excited t
 i): weights k = 1/6, 1/3, 1/2, sum 1 (1/2, 1/2 for theta^3).
 
 theta has one fixed point per charge: 2^8 2^2 1 3/|I*/I| = 1. The 36 pairs (theta^a, theta^b) are
-the images of the pair without theta under z -> z + m + n tau, m, n mod 6: only one block is needed, for
-z on the cover. Each point of the cover is reached from a frame (c tau + d) where it lies close to
-the real axis (`Frame.choose`), and Pi, A are carried back by the modular group.
+the images of the pair without theta under z -> z + m + n tau, m, n mod 6: only one block is
+needed, for z on the cover. Each point of the cover is reached from a frame (c tau + d) where it
+lies close to the real axis (`Frame.choose`), and Pi, A are carried back by the modular group.
 `Theta` has order 6 (sectors theta) or 2 (sectors theta^3, only to compare with `Exact`).
+The integral over tau was not run: `assemble` needs the tower of `e6_scalar_masses_p2` checked for
+these sectors first.
 """
 
 import itertools
@@ -90,8 +92,8 @@ def cut(T, z, k):
 
 
 def bperiod(T, z, k, h):
-    """int w1 from the a contour (height h) to its image: at the right of 0, over 1, 2, ... and under
-    z - 1, z - 2, ..., at the right of z. This is the continuation from small z."""
+    """int w1 from the a contour (height h) to its image: at the right of 0, over 1, 2, ... and
+    under z - 1, z - 2, ..., at the right of z. This is the continuation from small z."""
     a, b, j = z.imag, z.real, np.arange(-6, 7)
     way = [.5 + 1j * h, .5 + .5j * a, b + .5 + .5j * a, b + .5 + 1j * (h + T.tau.imag),
            .5 + 1j * h + T.tau]
@@ -142,7 +144,7 @@ class Frame:
         self.tori = {}
 
     def choose(self, Z):
-        """(c, d, Z'' ) with the best contour: large (1 - |a|) Im tau'', Z'' as short as possible."""
+        """(c, d, Z'' ) with the best contour: large (1 - |a|) Im tau'', short Z''."""
         t, n, best = self.tau, self.order, None
         for c, d in self.cd:
             y = t.imag / abs(c * t + d)**2

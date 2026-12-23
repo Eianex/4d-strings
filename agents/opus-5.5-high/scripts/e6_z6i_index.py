@@ -101,10 +101,6 @@ FP_LAT = Coset(hnf_basis(PK @ HF, 18))
 FQ_LAT = Coset(hnf_basis(Q_LAT.b @ HF, 18))
 
 
-def rnd(x):
-    return tuple(np.round(x * 72).astype(int) % 5184)
-
-
 class Block:
     """Point sets of a spectator block: kind = sector type, class c, shift s, cached."""
 
@@ -113,7 +109,7 @@ class Block:
         self.cache = {}
 
     def pts(self, kind, c, s, bound):
-        key = (kind, c, tuple(np.round(s * 72).astype(int)), bound)
+        key = (kind, c, tuple(np.round(s * 1e6).astype(int)), bound)
         if key not in self.cache:
             self.cache[key] = self._pts(kind, c, s, bound)
         return self.cache[key]
@@ -161,7 +157,7 @@ class Model:
     """Case, shift h, optional shift delta of order m; vectors in 24 ambient coordinates."""
 
     def __init__(self, case, h, delta=None, m=1):
-        self.case, self.m = case, m
+        self.case, self.m, self.dd = case, m, None
         self.h = np.array(h, float).reshape(4, 6)
         self.d = np.zeros((4, 6)) if delta is None else np.array(delta, float).reshape(4, 6)
 
@@ -178,7 +174,7 @@ class Model:
             y = b2.pts(kind, w[2], s[2], target)
             if a % 2:
                 z = np.vstack([b3.pts(kind, c, s[3], target) for c in range(3)])
-                z = np.unique(np.round(z, 9), axis=0)
+                z = np.unique(np.round(z, 7) + 0., axis=0)
             else:
                 z = b3.pts(kind, w[3], s[3], target)
             ny, nz = (np.einsum("ni,ij,nj->n", t, C, t) for t in (y, z))
@@ -203,6 +199,8 @@ class Model:
 
     def d1(self):
         """D_1 = sqrt(3 * 2^8 / det I')."""
+        if self.dd:
+            return self.dd
         det = 768.
         if self.m > 1:                                     # index of {x.delta integer} in I
             det = det * self.index_i()**2 / self.m**2
@@ -231,12 +229,43 @@ class Model:
             ch.append(q)
             n.append(np.full(len(q), self.d1()))
         q, hh, k2 = self.theta3()
-        hq = np.einsum("bi,ij,bj->", self.h, C, self.h)
-        f = np.round(12 * frac(1.5 * k2 + hh - 1.5 * hq)).astype(int) % 12
+        f = self.phase3(hh, k2)
         self.f3 = Counter(f.tolist())
         ch.append(q)
-        n.append(np.array([C3.get(int(t), 0) for t in f], float) / 2)
+        n.append(np.array([C3.get(int(t), 0) for t in f], float) * self.d1() / 2)
         return np.vstack(ch), np.concatenate(n)
+
+    def chiral(self):
+        """All left-handed charged fermions without gauginos: [(charges, multiplicity)] by sector
+        (U, T1, T2, T3). In T3 the state is present for the phases 1/2 and 5/6 (times D_1)."""
+        out = {}
+        for name in ("U", "T1", "T2", "T3"):
+            out[name] = ([], [])
+        for k in range(self.m):
+            q, hh, fx = self.sector(0, k)
+            for i, c in ((1, 2), (4, 1)):                  # e(1/6) twice, e(-1/3) once
+                t = np.abs(frac(hh) - i / 6) < 1e-4
+                u = ~fx & (np.abs(frac(hh + .5) - i / 6) < 1e-4)
+                out["U"][0].append(q[t | u])
+                out["U"][1].append(np.full((t | u).sum(), c, float) / np.where(fx, 1, 2)[t | u])
+                both = t & u
+                assert not both.any()
+            q, hh, fx = self.sector(2, k)
+            out["T2"][0].append(q)
+            out["T2"][1].append(1.5 + np.where(fx, C2 * np.cos(6 * np.pi * hh) / 2, 0))
+            q, hh, _ = self.sector(1, k)
+            out["T1"][0].append(q)
+            out["T1"][1].append(np.full(len(q), self.d1()))
+        q, hh, k2 = self.theta3()
+        f = self.phase3(hh, k2)
+        ok = np.isin(f, (6, 10))
+        out["T3"][0].append(q[ok])
+        out["T3"][1].append(np.full(ok.sum(), self.d1()))
+        return {k: (np.vstack(a), np.concatenate(b)) for k, (a, b) in out.items()}
+
+    def phase3(self, hh, k2):
+        hq = np.einsum("bi,ij,bj->", self.h, C, self.h)
+        return np.round(12 * frac(1.5 * k2 + hh - 1.5 * hq)).astype(int) % 12
 
     def theta3(self):
         out = []

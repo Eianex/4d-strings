@@ -9,7 +9,7 @@ and the stabiliser of delta in it (random Schreier generators: at worst some orb
 For each class: roots, F with F^2 = 4 and F.h integer, readings (colour a, b; weak r; F), net index
 from e6_z6i_index and the Green-Schwarz identity
     sum n (q.v)^3 = v^2 sum n (q.v) / 4   for a random v.
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CASE LOG [index of delta class ...]
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CASE P LOG [index of delta class ...]
 """
 
 import json
@@ -21,6 +21,8 @@ from functools import lru_cache
 import e6_next_class as nc
 import e6_z6i_index as zi
 import numpy as np
+from scipy.sparse import coo_matrix
+from scipy.sparse.csgraph import connected_components
 
 C = zi.C
 CH = np.linalg.cholesky(C)
@@ -102,62 +104,72 @@ class Space:
 
 def orbits(elems, index, gens, p):
     """Labels of the orbits of vectors mod p (rows elems) under gens; index: rows -> position."""
-    lab = np.arange(len(elems))
-    perms = [index((elems @ g) % p) for g in gens]
-    while True:
-        old = lab
-        for q in perms:
-            lab = np.minimum(lab, lab[q])
-            new = lab.copy()
-            np.minimum.at(new, q, lab)
-            lab = new
-        if (lab == old).all():
-            return lab
+    n = len(elems)
+    lab = np.arange(n, dtype=np.int32)
+    for g in gens:                                             # join the components with each step
+        q = np.concatenate([index((elems[i:i + 200000] @ g.astype(np.int32)) % p)
+                            for i in range(0, n, 200000)])
+        m = coo_matrix((np.ones(n, np.int8), (lab, lab[q])), shape=(n, n))
+        lab = connected_components(m, directed=False)[1][lab]
+        first = np.full(n, n, np.int32)
+        np.minimum.at(first, lab, np.arange(n, dtype=np.int32))
+        lab = first[lab]
+    return lab
 
 
-def delta_classes(sp):
-    """Orbits of delta = c . b / 2, delta^2 even: [(c, orbit size, generators of the stabiliser)]."""
-    e = sp.digits(2).astype(np.int32)
-    w = 2 ** np.arange(14)
-    lab = orbits(e, lambda x: x @ w, sp.gens, 2)
-    norm = np.round(np.einsum("ni,ij,nj->n", e, sp.g, e)).astype(int) % 8
-    out = []
+def stabiliser(sp, r, e, w, p):
+    """Generators (Schreier, 400 random words) of the stabiliser of the vector e[r] mod p."""
     rng = np.random.default_rng(5)
+    word, todo = {int(r): np.eye(14, dtype=int)}, [int(r)]
+    while todo:
+        i = todo.pop()
+        for g in sp.gens:
+            j = int(((e[i] @ g) % p) @ w)
+            if j not in word:
+                word[j] = word[i] @ g
+                todo.append(j)
+    keys, st = list(word), {}
+    for _ in range(400):
+        i, g = keys[rng.integers(len(keys))], sp.gens[rng.integers(len(sp.gens))]
+        j = int(((e[i] @ g) % p) @ w)
+        s = word[i] @ g @ np.round(np.linalg.inv(word[j])).astype(int)
+        st[s.tobytes()] = s
+    gens = list(st.values())[:60]
+    assert all(((e[r] @ s - e[r]) % p == 0).all() for s in gens)
+    return gens
+
+
+def delta_classes(sp, p=2):
+    """Orbits of delta = c . b / p, delta^2 even: [(c, orbit size, generators of the stabiliser)]."""
+    e = sp.digits(p).astype(np.int32)
+    w = p ** np.arange(14)
+    lab = orbits(e, lambda x: x @ w, sp.gens, p)
+    g = np.round(sp.g).astype(int)
+    out = []
     for r, size in zip(*np.unique(lab, return_counts=True), strict=True):
-        if norm[r] % 4:
+        c = e[r].astype(int)
+        if (c @ g @ c) % (2 * p):
             continue
-        even = e[r] * 1
-        if norm[r]:                                        # another representative mod 2, if any
-            cg = np.round(sp.g @ e[r]).astype(int) % 2
-            if not cg.any():
+        if (c @ g @ c) % (2 * p * p):                      # another representative mod p, if any
+            c = next((x for i in range(14) for t in range(1, p) if not
+                      ((x := c + p * t * np.eye(14, dtype=int)[i]) @ g @ x) % (2 * p * p)), None)
+            if c is None:
                 continue
-            even[np.flatnonzero(cg)[0]] += 2
-            assert np.round(even @ sp.g @ even) % 8 == 0
-        # Schreier generators from random walks
-        rep, word, todo = e[r], {int(r): np.eye(14, dtype=int)}, [int(r)]
-        while todo:
-            i = todo.pop()
-            for g in sp.gens:
-                j = int(((e[i] @ g) % 2) @ w)
-                if j not in word:
-                    word[j] = word[i] @ g
-                    todo.append(j)
-        st = {}
-        for _ in range(400):
-            i = list(word)[rng.integers(len(word))]
-            g = sp.gens[rng.integers(len(sp.gens))]
-            j = int(((e[i] @ g) % 2) @ w)
-            s = word[i] @ g @ np.round(np.linalg.inv(word[j])).astype(int)
-            st[s.tobytes()] = s
-        gens = list(st.values())[:60]
-        assert all(((rep @ s - rep) % 2 == 0).all() for s in gens)
-        out.append((even, int(size), gens))
+        out.append((c, int(size), stabiliser(sp, r, e, w, p)))
     return out
 
 
-def three_parts(sp, gens):
-    """Orbit representatives of h3 = c . b / 3 modulo I*, with 3 h3^2 integer: [(c, size)]."""
-    inv = np.linalg.inv(sp.g)
+def three_parts(sp, gens, b=None, gram=None):
+    """Orbit representatives of h3 = c . b / 3 modulo I*, with 3 h3^2 integer: [(c, size)]. With
+    b, gram: the lattice I' of an order-3 delta, and gens its stabiliser (matrices on I)."""
+    if b is None:
+        b, gram = sp.b, sp.g
+    else:                                                      # generators in the basis of I'
+        to, back = b @ sp.co, sp.b @ G24 @ b.T @ np.linalg.inv(gram)
+        new = [to @ g @ back for g in gens]
+        gens = [np.round(g).astype(int) for g in new]
+        assert max(np.abs(g - h).max() for g, h in zip(new, gens, strict=True)) < 1e-6
+    inv = np.linalg.inv(gram)
     rad = next(np.round(3 * x).astype(int) % 3 for x in inv * 256 if np.abs(3 * x - np.round(3 * x)
                ).max() < 1e-4 and (np.round(3 * x) % 3).any())
     piv = int(np.flatnonzero(rad)[0])
@@ -172,7 +184,7 @@ def three_parts(sp, gens):
     def index(x):
         return ((x - x[:, piv:piv + 1] * rad) % 3) @ w
     lab = orbits(e, index, gens, 3)
-    g = np.round(sp.g).astype(int)
+    g = np.round(gram).astype(int)
     out = []
     for r, size in zip(*np.unique(lab, return_counts=True), strict=True):
         if (e[r] @ g @ e[r]) % 3 == 0:
@@ -183,18 +195,19 @@ def three_parts(sp, gens):
 class Lattice:
     """I', L' for a delta: 2-parts of h, F vectors, untwisted roots."""
 
-    def __init__(self, sp, c):
-        self.sp = sp
-        self.delta = c @ sp.b / 2
-        self.m = 2 if c.any() else 1
+    def __init__(self, sp, c, p=2):
+        self.sp, c = sp, np.array(c)
+        self.delta = c @ sp.b / p
+        self.m = p if c.any() else 1
         b = sp.b
-        if self.m == 2:
-            odd = np.round(2 * b @ G24 @ self.delta).astype(int) % 2
-            if odd.any():
-                k = int(np.flatnonzero(odd)[0])
-                b = np.array([x + b[k] * (o and i != k) for i, (x, o) in
-                              enumerate(zip(b, odd, strict=True))])
-                b[k] = 2 * sp.b[k]
+        if c.any():
+            v = np.round(p * b @ G24 @ self.delta).astype(int) % p
+            if v.any():
+                k = int(np.flatnonzero(v)[0])
+                inv = pow(int(v[k]), -1, p)
+                b = np.array([x - b[k] * (o * inv % p) * (i != k) for i, (x, o) in
+                              enumerate(zip(b, v, strict=True))])
+                b[k] = p * sp.b[k]
             b = zi.hnf_basis(np.vstack([b, self.delta]), 18)
         self.b = b
         self.g = b @ G24 @ b.T
@@ -250,9 +263,16 @@ class Lattice:
 
 def unbroken(lat, h):
     """Charges (orthonormal) of the massless gauge bosons."""
-    ph = lat.qx_h @ h if hasattr(lat, "qx_h") else phase(lat.qx, h)
+    ph = phase(lat.qx, h)
     ok = np.where(lat.fixed, np.abs(ph - np.round(ph)), np.abs(2 * ph - np.round(2 * ph)) / 2) < EPS
     return np.unique(np.round(lat.x[ok], 7), axis=0)
+
+
+def unbroken_all(row):
+    """Gauge bosons of a scan row, with multiplicity (a charge can be both a pair and a root)."""
+    sp_, p = space(row["case"]), row["p"]
+    lat = Lattice(sp_, np.round(p * np.array(row["216 delta"]) / 216 @ sp_.co).astype(int), p)
+    return unbroken(lat, np.array(row["216 h"]) / 216)
 
 
 def phase(q, h):
@@ -362,69 +382,117 @@ def space(case):
     return Space(case)
 
 
-def scan(case, log, only=None):
-    sp = space(case)
-    t0 = time.time()
-    dcl = delta_classes(sp)
-    print(case, len(sp.gens), "generators;", len(dcl), "classes of delta, sizes",
-          [s for _, s, _ in dcl], round(time.time() - t0), "s", flush=True)
-    for i, (c, size, stab) in enumerate(dcl):
-        if only and i not in only:
+def left_handed(m):
+    """{sector: Counter(rounded orthonormal charge: multiplicity)} without gauginos."""
+    out = {}
+    for s, (q, n) in m.chiral().items():
+        c = Counter()
+        for x, k in zip(np.round(euclid(q), 5) + 0., n, strict=True):
+            c[tuple(x)] += k
+        assert all(abs(k - round(k)) < EPS for k in c.values())
+        out[s] = Counter({x: round(k) for x, k in c.items() if round(k) and any(x)})
+    return out
+
+
+def roots_in_span(r, fr):
+    """Roots in the span of the Standard Model charges: SM singlets never give them a mass."""
+    a, b, w, f = fr
+    u = np.linalg.qr(np.array([a, b, w, f]).T)[0]
+    return int((np.abs(np.einsum("ni,ni->n", r @ u, r @ u) - np.einsum("ni,ni->n", r, r))
+                < 1e-5).sum())
+
+
+def r_hidden(r, fr):
+    """Roots orthogonal to colour, weak and Y: neutral under the Standard Model."""
+    a, b, w, f = fr
+    return int((np.abs(r @ np.array([a, b, w, f]).T).max(1) < 1e-4).sum())
+
+
+def breaking(lh, r, fr):
+    """(SM singlet charges, roots of the non-SM group that survive all singlet vevs, rank left)."""
+    a, b, w, f = fr
+    y = f - (4 * a + 2 * b) / 3 - w
+    sm = np.array([a, b, w, y])
+    q = np.unique(np.array([x for c in lh.values() for x in c]), axis=0)
+    s = q[np.abs(q @ sm.T).max(1) < 1e-4]
+    if not len(s):
+        return 0, len(r), 18
+    # unbroken torus = orthogonal complement of the singlets; a root survives if orthogonal to all
+    left = int((np.abs(r @ s.T).max(1) < 1e-4).sum())
+    return len(s), left, int(14 - np.linalg.matrix_rank(s, tol=1e-4))
+
+
+def models(sp, p, only=None):
+    """(head, lattice, h) for every class of an order-p delta (p = 2 or 3; class 0: no delta)."""
+    for i, (c, size, stab) in enumerate(delta_classes(sp, p)):
+        if (only and i not in only) or (p == 3 and not c.any()):
             continue
-        lat = Lattice(sp, c)
+        lat = Lattice(sp, c, p)
         h2 = lat.two_parts()
-        h3 = three_parts(sp, stab)
+        if p == 2:                                         # -2 c in place of c: 3 h3 is in 2 I
+            h3 = [-2 * x @ sp.b / 3 for x, _ in three_parts(sp, stab)]
+        else:
+            h3 = [x @ lat.b / 3 for x, _ in three_parts(sp, stab, lat.b, lat.g)]
+        head = {"case": sp.case, "p": p, "delta class": i, "18 delta": np.round(18 * lat.delta
+                ).astype(int).tolist(), "orbit": size, "det I": lat.det, "D1": lat.d1,
+                "h2": len(h2), "h3 orbits": len(h3), "classes": len(h2) * len(h3)}
+        yield head, lat, (x + y for y in h3 for x in h2)
+
+
+def is_exact(d):
+    """(net numbers of Q, u, d, L, e; True if there is nothing else)."""
+    sm = [d.get(k, 0) - bar(d).get(k, 0) for k in FAM]
+    return sm, set(d) <= {*FAM, *bar(FAM)}
+
+
+def scan(case, p, log, only=None):
+    sp, t0 = space(case), time.time()
+    for head, lat, hs in models(sp, p, only):
         famb, feu = lat.f_vectors()
-        stat = Counter()
-        head = {"case": case, "delta class": i, "18 delta": np.round(18 * lat.delta).astype(int
-                ).tolist(), "orbit": size, "det I": lat.det, "D1": lat.d1, "h2": len(h2),
-                "h3 orbits": len(h3), "F": len(famb), "classes": len(h2) * len(h3)}
-        print(json.dumps(head), round(time.time() - t0), "s", flush=True)
-        seen = Counter()
-        for c3, n3 in h3:
-            for x2 in h2:
-                h = x2 + c3 @ sp.b / 3
-                r = unbroken(lat, h)
-                fh = famb @ G24 @ h
-                good = np.abs(fh - np.round(fh)) < EPS
-                stat["F"] += bool(good.any())
-                fr = frames(r, feu[good]) if good.any() else []
-                if not fr:
+        print(json.dumps(head), len(famb), "F", round(time.time() - t0), "s", flush=True)
+        stat, seen = Counter(), set()
+        for h in hs:
+            stat["models"] += 1
+            fh = famb @ G24 @ h
+            good = np.abs(fh - np.round(fh)) < EPS
+            r = unbroken(lat, h)
+            fr = frames(r, feu[good]) if good.any() else []
+            if not fr:
+                continue
+            stat["with a frame"] += 1
+            fr = [w for w in fr if roots_in_span(r, w) == 8]   # else SU(5) can never be broken
+            if not fr:
+                continue
+            stat["breakable frame"] += 1
+            m = zi.Model(case, h, lat.delta, lat.m)
+            m.dd = lat.d1
+            q, n = net_index(m)
+            assert gs_defect(q, n, sp.b) < 1e-6 * max(1, n.sum()), ("Green-Schwarz", h.tolist())
+            comp = components(r)
+            name = " x ".join(f"{label(*t[:2])}_{t[2]}" for t in comp)
+            for w in fr:
+                kind = tuple(next(label(*t[:2]) for t in comp
+                                  if np.abs(t[3] - z).max(1).min() < 1e-5) for z in (w[0], w[2]))
+                con = canon(reading(q, n, w))
+                if (kind, con, name) in seen:
                     continue
-                stat["SM frame"] += 1
-                m = zi.Model(case, h, lat.delta, lat.m)
-                m.d1 = lambda: lat.d1
-                q, n = net_index(m)
-                if gs_defect(q, n, sp.b) > 1e-6 * max(1, n.sum()):
-                    stat["GS fails"] += 1
-                    continue
-                comp = components(r)
-                name = " x ".join(f"{label(*t[:2])}_{t[2]}" for t in comp)
-                rows = {}
-                for w in fr:
-                    kind = tuple(next(label(*t[:2]) for t in comp
-                                      if np.abs(t[3] - z).max(1).min() < 1e-5) for z in (w[0], w[2]))
-                    key = (kind, canon(reading(q, n, w)))
-                    rows.setdefault(key, w)
-                for (kind, con), _ in rows.items():
-                    d = dict(con)
-                    sm = [d.get(k, 0) - bar(d).get(k, 0) for k in FAM]
-                    exact = set(abs(x) for x in sm) == {3.} and set(d) <= {*FAM, *bar(FAM)}
-                    stat["readings"] += 1
-                    stat["exact 3"] += exact
-                    stat[f"Q {int(abs(sm[0]))}"] += 1
-                    if (kind, con, name) in seen:
-                        continue
-                    seen[kind, con, name] += 1
-                    with open(log, "a") as fo:
-                        fo.write(json.dumps({"case": case, "delta": i, "18 h": np.round(18 * h * 2
-                                 ).astype(int).tolist(), "18 delta": head["18 delta"],
-                                 "group": name, "kind": kind, "net": [[list(k), v] for k, v in con],
-                                 "3 families": exact, "D1": lat.d1}) + "\n")
-                    if exact:
-                        print("  THREE", kind, name, flush=True)
-        print("  ", dict(stat), "distinct", len(seen), round(time.time() - t0), "s", flush=True)
+                seen.add((kind, con, name))
+                sm, only_sm = is_exact(dict(con))
+                three = only_sm and {abs(x) for x in sm} == {3.} and len(set(sm)) == 1
+                stat["exact 3"] += three
+                left = breaking(left_handed(m), r, w)[1:] if three else None
+                stat["exact 3, breaks to the SM"] += three and left[0] - r_hidden(r, w) == 8
+                with open(log, "a") as fo:
+                    fo.write(json.dumps({"case": case, "p": p, "delta": head["delta class"],
+                             "216 h": np.round(216 * h).astype(int).tolist(),
+                             "216 delta": np.round(216 * lat.delta).astype(int).tolist(),
+                             "group": name, "kind": kind, "net": [[list(k), v] for k, v in con],
+                             "3 families": three, "left": left, "D1": lat.d1}) + "\n")
+                if three:
+                    print("  THREE", kind, name, left, flush=True)
+        print("  ", dict(stat), "distinct readings", len(seen), round(time.time() - t0), "s",
+              flush=True)
 
 
 if __name__ == "__main__":
-    scan(sys.argv[1], sys.argv[2], [int(x) for x in sys.argv[3:]])
+    scan(sys.argv[1], int(sys.argv[2]), sys.argv[3], [int(x) for x in sys.argv[4:]])

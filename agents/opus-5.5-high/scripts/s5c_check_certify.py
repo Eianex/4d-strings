@@ -12,7 +12,7 @@ from collections import Counter
 from fractions import Fraction as F
 
 import numpy as np
-from s5c_check_exact import OUT, subset, table, maximal
+from s5c_check_exact import OUT, maximal, subset, table
 from s5c_check_rules import E24, FIELDS, SING, Rules, allowed
 from scipy.optimize import linprog
 
@@ -50,13 +50,14 @@ def dual(a, b, pos, fixed):
     c = np.r_[np.zeros(m), -np.ones(n)]
     s = linprog(c, A_ub=np.c_[-a[:, pos].T, np.eye(n)], b_ub=np.zeros(n),
                 A_eq=np.r_[np.c_[a[:, free].T, np.zeros((int(free.sum()), n))],
-                           np.r_[b, np.zeros(n)][None]], b_eq=np.r_[np.zeros(int(free.sum())), fixed],
+                           np.r_[b, np.zeros(n)][None]],
+                b_eq=np.r_[np.zeros(int(free.sum())), fixed],
                 bounds=[(-50, 50)] * m + [(0, 1)] * n)
     if s.status:
         return None
     for den in (720, 5040, 10**5, 10**7):
         y = [F(float(t)).limit_denominator(den) for t in s.x[:m]]
-        v = [sum(p * int(q) for p, q in zip(y, a[:, j], strict=True) if q) for j in range(a.shape[1])]
+        v = [sum(p * int(q) for p, q in zip(y, c, strict=True) if q) for c in a.T]
         if sum(p * int(q) for p, q in zip(y, b, strict=True)) == fixed and all(
                 x >= 0 if k else x == 0 for x, k in zip(v, pos, strict=True)):
             return v

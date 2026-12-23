@@ -1,7 +1,8 @@
 """Matter content of S5c from the charges, matter parities, and the pairs that the maximal subsets
 without W can make heavy at any order (second code, rules of s5c_check_rules.py).
 
-Run: python FILE [--save]
+With "strict" every zero needs an exact proof; a zero without one is counted as a mass, so the
+numbers of heavy pairs are upper bounds. Run: python FILE [--save]
 """
 
 import itertools
@@ -13,7 +14,7 @@ import numpy as np
 import sympy as sp
 from s5c_check_certify import in_lattice, proof
 from s5c_check_exact import OUT, subset
-from s5c_check_rules import B1, B2, B3, D, DATA, E24, FIELDS, SING, TRACE, K, P, Q, R, Rules
+from s5c_check_rules import B1, B2, B3, DATA, E24, FIELDS, SING, TRACE, D, K, P, Q, R, Rules
 from scipy.optimize import linprog
 from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import maximum_bipartite_matching
@@ -63,7 +64,7 @@ def fields_of(y6, w3):
 
 
 def vectors():
-    """Labels of the fields, of W and of everything that is free (picture changes, moduli, roots)."""
+    """Labels of the fields, of W and of what is free (picture changes, moduli, roots)."""
     f = np.c_[Q, K, R[:, 0], R[:, 1], P]
     z = np.zeros(23, int)
 
@@ -177,7 +178,8 @@ def heavy(on, blocks, strict, n2, exact=False):
             r = Rules([SING[t] for t in on], strict, n2)
             m[i, j] = r.solve((x, y)) is not None
             if exact and not m[i, j]:
-                how[str(proof(r, (x, y)))] += 1
+                how[why := str(proof(r, (x, y)))] += 1
+                m[i, j] = why == "None"                 # undecided: counted as heavy (upper bound)
         out.append(int((maximum_bipartite_matching(csr_matrix(m)) >= 0).sum()))
     return tuple(out), how
 

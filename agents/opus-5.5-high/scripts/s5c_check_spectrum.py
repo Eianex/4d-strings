@@ -11,9 +11,7 @@ Nothing is imported from the repository. Run: python FILE [--save]
 """
 
 import json
-import sys
-from collections import Counter, defaultdict
-from fractions import Fraction as F
+from collections import Counter
 from itertools import product
 from pathlib import Path
 
@@ -224,6 +222,24 @@ def compare(model, stored):
     return best
 
 
+def locus(model, d):
+    """Fields left when the plane-3 moduli keep colour, weak, hidden SU(3) and the light H_u: those
+    whose N momentum lies in the span of the N momenta of what is kept. (Weyl, chiral, stored)"""
+    f = [(a, n) for a, n in model.all().items() if a[2][0] == -3]
+    keep = {tuple(s * t for t in q) for x in ("colour roots", "weak root", "hidden roots")
+            for q in np.array(d[x]).reshape(-1, 14).tolist() for s in (1, -1)}
+    hu = {tuple(s * t for t in x[3]) for x in d["fields"] if x[0] in (2, 4) for s in (1, -1)}
+    span = [a[4] for a, _ in f if a[1] in keep and a[0] == 0]
+    r0 = np.linalg.matrix_rank(np.array(span), tol=1e-3)
+    span += [a[4] for a, _ in f if a[1] in hu and a[0] in (2, 4)]
+    m = np.array(span)
+    r1 = np.linalg.matrix_rank(m, tol=1e-3)
+    left = [(a, n) for a, n in f if np.linalg.matrix_rank(np.r_[m, [a[4]]], tol=1e-3) == r1]
+    gauge = sum(n for a, n in left if a[0] == 0 and abs(sum(a[2][1:])) == 9)
+    total = sum(n for _, n in left)
+    return int(r0), int(r1), total, gauge, total - gauge, sum(x[2] for x in d["fields"])
+
+
 def main():
     d = json.loads((DATA / "s5c_check_definition.json").read_text())
     out = {}
@@ -237,7 +253,10 @@ def main():
             out[f"{name or 'orbit 5'}, torsion {tors}"] = left.total()
             print(name, tors, "det N", m.disc, "degeneracy", m.deg, "sigma^2 = 1:",
                   not any(m.lift_square), "Weyl", left.total(), dict(sorted(left.items())))
-    old = json.loads((DATA / "e6_v21_fields.json").read_text())["fields, rational point"]
+    d21 = json.loads((DATA / "e6_v21_fields.json").read_text())
+    old = d21["fields, rational point"]
+    print("light-Higgs locus: N directions kept without and with H_u, Weyl, gauginos, chiral, "
+          "chiral stored:", locus(Spectrum(d, "S5c"), d21))
     print("S5c against the stored table (differences, signs, sizes):",
           compare(Spectrum(d, "S5c"), old))
 

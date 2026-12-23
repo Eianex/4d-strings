@@ -15,7 +15,7 @@ from collections import Counter
 import numpy as np
 from s5c_check_exact import OUT, subset, table
 from s5c_check_pairs import fields_of, flat, orient
-from s5c_check_rules import DATA, E24, SING, D4, K, P, Q, R, allowed
+from s5c_check_rules import D4, DATA, E24, SING, K, P, Q, R, allowed
 
 E = np.array([SING[i] for i in E24])
 PRIME = 2**31 - 1

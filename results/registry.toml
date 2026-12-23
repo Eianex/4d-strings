@@ -18324,7 +18324,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-23"
 depends_on = ["R6134", "R6135"]
-assumptions = ["the limits come from a list of short null vectors, not shown to be complete", "nothing fixes the area"]
+assumptions = ["corrected by R6154: the light content is that of V, which is not a vacuum. With the 4, 5 or 6 pairs that stay light in the supersymmetric vacua V20, V18 and V12 the area found here does not make the three forces meet", "the limits come from a list of short null vectors, not shown to be complete", "nothing fixes the area"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_s5c_thresholds_and_large_torus", "agents/opus-5.5-high/scripts/e6_thresholds_s5c.py", "agents/opus-5.5-high/data/e6_thresholds_s5c.json", "agents/opus-5.5-high/reports/thresholds-s5c.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18336,7 +18336,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-23"
 depends_on = ["R6121", "R6129", "R6136"]
-assumptions = ["lowest order in the vevs", "20000 random draws of the vevs with real relative signs and one imaginary phase; planes of the short list only"]
+assumptions = ["corrected by R6154: the light content is that of V, which is not a vacuum. With the 4, 5 or 6 pairs that stay light in the supersymmetric vacua V20, V18 and V12 the area used here has no fit; the ratio of the up masses at a given area is not affected", "lowest order in the vevs", "20000 random draws of the vevs with real relative signs and one imaginary phase; planes of the short list only"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_s5c_thresholds_and_large_torus", "agents/opus-5.5-high/scripts/e6_large_torus_s5c.py", "agents/opus-5.5-high/data/e6_large_torus_s5c.json", "agents/opus-5.5-high/reports/large-torus-s5c.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18348,7 +18348,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-23"
 depends_on = ["R6121", "R6131", "R6136"]
-assumptions = ["A is fitted to alpha_3; l = 0 fixes one of the other three complex moduli and the nearest point is taken", "the lightest neutral state weighs 0.15/sqrt(alpha') and g_st times the vevs of V is 0.31: the expansion in vevs is not controlled", "m_t = 189-190 GeV with the vevs of V; m_b, m_tau, m_mu are not computable yet"]
+assumptions = ["corrected by R6154: the light content is that of V, which is not a vacuum. With the 4, 5 or 6 pairs that stay light in the supersymmetric vacua V20, V18 and V12 there is no fit with this area, so the agreement of the charm has no basis until a vacuum with the content of V exists", "A is fitted to alpha_3; l = 0 fixes one of the other three complex moduli and the nearest point is taken", "the lightest neutral state weighs 0.15/sqrt(alpha') and g_st times the vevs of V is 0.31: the expansion in vevs is not controlled", "m_t = 189-190 GeV with the vevs of V; m_b, m_tau, m_mu are not computable yet"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_s5c_thresholds_and_large_torus", "agents/opus-5.5-high/scripts/e6_large_torus_s5c.py", "agents/opus-5.5-high/data/e6_large_torus_s5c.json", "agents/opus-5.5-high/reports/large-torus-s5c.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18360,7 +18360,7 @@ status = "heuristic"
 state = "active"
 date = "2026-12-23"
 depends_on = ["R6117", "R6134", "R6136"]
-assumptions = ["|W|^2 e^K proportional to exp(-Delta_h/3), one condensate", "with a free dilaton there is no minimum"]
+assumptions = ["corrected by R6154: the light content is that of V, which is not a vacuum. With the 4, 5 or 6 pairs that stay light in the supersymmetric vacua V20, V18 and V12 the area is not selected by the forces either; with the dilaton of the condensate the minimum disappears (R6155)", "|W|^2 e^K proportional to exp(-Delta_h/3), one condensate", "with a free dilaton there is no minimum"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_s5c_thresholds_and_large_torus", "agents/opus-5.5-high/scripts/e6_large_torus_s5c.py", "agents/opus-5.5-high/data/e6_large_torus_s5c.json", "agents/opus-5.5-high/reports/large-torus-s5c.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18437,14 +18437,14 @@ evidence = ["tests/test_e6_three_three_one.py::test_r6140_r6147_s5c_mirror_symme
 
 [[result]]
 id = "R6146"
-title = "S5c, V18: on the flat direction of V20 where the vevs 36 and 46 vanish, F = D = W = 0 still holds, one more D-d^c and one more H_u-L pair lose their mass up to order 11, and the bottom and the tau get a Yukawa coupling at order 2 next to three up quarks; strange, down, muon and electron stay at zero. QQQL returns at order 3 with the lepton of the tau only"
+title = "S5c, V18: on the flat direction of V20 where the vevs 36 and 46 vanish, F = D = W = 0 still holds, one more D-d^c and one more H_u-L pair lose their mass up to order 11, and the bottom and the tau get a Yukawa coupling at order 2 next to three up quarks; strange, down, muon and electron stay at zero. QQQL returns at order 4 (corrected from 3) with the lepton of the tau only"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-23"
 depends_on = ["R6144", "R6145"]
-assumptions = ["random coefficients: y_b, y_tau = 0.06-0.26, where tan beta = 1.45 needs 0.01", "the third D-d^c pair weighs 1e10-1e12 GeV (order 12): the bottom needs it below or near m_S", "light neutrinos stay massless to order 7; small vevs 36 and 46 bring back one of 0.01-0.1 eV", "the leftover matter and the moduli are as in R6145"]
+assumptions = ["corrected 2026-12-23: with one coefficient per monomial of W the neutral masses have rank 22, not 24; V18 still solves F = D = W = 0 (R6157)", "random coefficients: y_b, y_tau = 0.06-0.26, where tan beta = 1.45 needs 0.01", "the third D-d^c pair weighs 1e10-1e12 GeV (order 12): the bottom needs it below or near m_S", "light neutrinos stay massless to order 7; small vevs 36 and 46 bring back one of 0.01-0.1 eV", "the leftover matter and the moduli are as in R6145"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6140_r6147_s5c_mirror_symmetry_and_vacuum", "agents/opus-5.5-high/scripts/e6_v21_v18.py", "agents/opus-5.5-high/data/e6_v21.json", "agents/opus-5.5-high/reports/vacuum-v21.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18530,3 +18530,75 @@ date = "2026-12-23"
 depends_on = ["R6102", "R6111", "R6127", "R6149"]
 assumptions = ["exact for forbidden terms; allowed terms and ranks are upper bounds, no amplitude is computed", "characters of order 4 and 6 not scanned"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6148_r6153_p2_and_p3", "agents/opus-5.5-high/reports/models-p2-p3.md", "agents/opus-5.5-high/scripts/e6_models_p23_rules.py", "agents/opus-5.5-high/data/e6_models_p23.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6154"
+title = "S5c with the light content of its supersymmetric vacua: 4, 5 and 6 pairs D-d^c plus H_u-L stay at m_S in V20, V18 and V12, and the couplings become strong below the string scale unless m_S > 4e10, 1.3e11 and 3.8e11 GeV. The fit of the three forces with a torus area of 22.6-29.5, found with the content of V (R6138), has no solution with any of the three"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6136", "R6138", "R6144", "R6146"]
+assumptions = ["two loops, Standard Model below m_S, strong means 1/alpha < 1.5 below the string scale", "60 draws of the exotic masses within a factor 3 do not save any case at A = 25", "four of the nine torus classes only computed to A = 16; another direction, (-1.2x, 0) with A > 50, can fit with m_S > 1e14 GeV"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6154_r6159_s5c_light_content_and_v12", "agents/opus-5.5-high/scripts/e6_v18_forces.py", "agents/opus-5.5-high/data/e6_v18_forces.json", "agents/opus-5.5-high/reports/vacuum-v18.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6155"
+title = "S5c, V18 at A = 25 with m_S equal to the gravitino mass of the hidden SU(3) condensate: m_3/2 = 4e11-8e11 GeV, and 1/alpha_1 misses by 3.1 and 1/alpha_3 by 0.7. V18 is set aside in that direction of the torus. With its own dilaton F term the condensate has no minimum in the area"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6117", "R6139", "R6154"]
+assumptions = ["one-loop Lambda, canonical metric of the hidden quarks, the dilaton runs away", "order of magnitude for the gravitino"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6154_r6159_s5c_light_content_and_v12", "agents/opus-5.5-high/scripts/e6_v18_forces.py", "agents/opus-5.5-high/data/e6_v18_forces.json", "agents/opus-5.5-high/reports/vacuum-v18.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6156"
+title = "S5c: the mirror P reflects one direction of the SU(3) left over from the fourth E6 block together with plane 2. It does not exchange the transposed blocks nor touch colour, weak or hidden force, and no modulus breaks it. The 11 sigma-odd neutral combinations left after the Higgs mechanism are massive in V18 and V20, so sigma cannot be broken a little: the tilt is 1e-4 or less at m_3/2 = 1e12 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6143", "R6144"]
+assumptions = ["the size of the tilt is heuristic; the count of 11 uses random coefficients"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6154_r6159_s5c_light_content_and_v12", "agents/opus-5.5-high/scripts/e6_v18_family.py", "agents/opus-5.5-high/data/e6_v18_family.json", "agents/opus-5.5-high/reports/vacuum-v18.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6157"
+title = "S5c, V12: twelve vevs (10, 11, 15, 16, 18, 20, 28, 34, 35, 40, 43, 45), D-flat, only hypercharge and matter parity (and one more Z2) left, W = 0 to every order and no F term below order 10. Two families of up quarks, down quarks and charged leptons have couplings at order 2; the third up quark starts at order 20 and the light down quark and electron stay at zero"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6144", "R6146"]
+assumptions = ["F terms of order 10 and 13 are not solved", "second / first = 0.26 (down) and 0.30 (leptons) with random coefficients, 5 to 13 times too large (heuristic)", "six D-d^c and six H_u-L pairs, one of them the Higgs, stay light"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6154_r6159_s5c_light_content_and_v12", "agents/opus-5.5-high/scripts/e6_v18_family.py", "agents/opus-5.5-high/data/e6_v18_family.json", "agents/opus-5.5-high/reports/vacuum-v18.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6158"
+title = "S5c: none of the 2^28 supports of sigma-even vevs gives three massive families of down quarks and charged leptons, or two together with three massive up quarks. Each massive down family costs one more light pair"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6143", "R6157"]
+assumptions = ["complete enumeration, pair masses to order 5 and Yukawa couplings to order 4", "only neutral vevs even under the matter parity of the 40 fields and aligned with sigma"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6154_r6159_s5c_light_content_and_v12", "agents/opus-5.5-high/scripts/e6_v18_family.py", "agents/opus-5.5-high/data/e6_v18_family.json", "agents/opus-5.5-high/reports/vacuum-v18.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6159"
+title = "S5c: the hidden meson 3 3bar is odd under the matter parity of the 40 fields, so it has no mass term at any order and its condensate breaks matter parity. In V18 the terms u d d M, Q L d M and L H_u M start at order 6: with the meson near the string scale the Higgs becomes heavy and proton decay exceeds its limit by 10 to 100. In V12 they start at order 14-18"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6140", "R6146"]
+assumptions = ["orders are exact (integer programs); the size of the meson and the proton rate are heuristic", "one massless hidden flavour"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6154_r6159_s5c_light_content_and_v12", "agents/opus-5.5-high/scripts/e6_v18_family.py", "agents/opus-5.5-high/data/e6_v18_family.json", "agents/opus-5.5-high/reports/vacuum-v18.md", "notes/e6-transposition-331.md"]

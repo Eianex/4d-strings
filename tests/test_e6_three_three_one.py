@@ -1281,6 +1281,32 @@ def test_r6140_r6147_s5c_mirror_symmetry_and_vacuum():
     assert len(four) == 18 and {round(x["size"]) for x in four} == {8, 34, 38}
 
 
+def test_r6154_r6159_s5c_light_content_and_v12():
+    """The stored forces with the content of V20, V18 and V12; V12 has no F term to order 5; the
+    hidden meson is odd; V18 has 22 massive neutral fields and QQQL starts at order 4."""
+    import numpy as np
+    _program()
+    import e6_v18_family as f
+    data = json.loads((f.ROOT / "e6_v18_forces.json").read_text())
+    for name, scale in (("V (0 pairs)", 1.3e8), ("V20 (4 pairs)", 4.1e10), ("V18 (5 pairs)",
+                        1.3e11), ("V12 (6 pairs)", 3.8e11)):
+        x = data[name]
+        assert abs(x["edge of weak coupling"]["m_S"] / scale - 1) < .06
+        fit = x["fit of R6137-R6139 (A, one mass / exotics equal at M_s)"]
+        assert all((y[1] is None) == (name[:3] != "V (") for y in fit)
+    v12, v18 = f.Model(f.units(f.V12), 0), f.Model(f.units(f.V18), 1)
+    assert len(v12.on) == 12 and not f.sources(v12) and f.sources(v18)
+    size, broken, _ = f.flat(f.units(f.V12))
+    assert size > 0 and broken == 8                            # D-flat, only hypercharge left
+    assert f.low(f.MESON, v18.on) is None and f.low(f.MESON * 2, v18.on) == 27
+    assert v18.solve() < 1e-20
+    even = [f.S[i] for i in f.EVEN]
+    assert int((np.linalg.svd(v18.matrix(even, even, top=4))[1] > 1e-8).sum()) == 22
+    qqql = json.loads((f.ROOT / "e6_v18_family.json").read_text())["meson, V18"][
+        "Q Q Q L: {L: {order: number of Q triples}}"]
+    assert min(int(k) for x in qqql.values() for k in x) == 4
+
+
 def test_r6148_r6153_p2_and_p3():
     """Selection rules from the stored labels, the vevs that could break the weak SU(3), the
     valley against g^2 and the Fayet-Iliopoulos masses of the 5D scalars."""

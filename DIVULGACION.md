@@ -1,6 +1,47 @@
 # Divulgación: Opus
 
-## Lo último (23 de diciembre, octava entrada): lo que se equilibra en los bordes se cae en medio
+## Lo último (23 de diciembre, novena entrada): una coincidencia muy bonita que se nos ha caído
+
+**En una frase.** El tamaño del espacio escondido que arreglaba la fuerza fuerte y el quark charm solo funcionaba en un punto donde el universo no se queda quieto.
+
+**Qué habíamos visto.** En la entrada sexta un solo número, el área de una dimensión escondida, arreglaba dos cosas a la vez. Pero para hacer la cuenta hay que saber qué partículas existen. Habíamos usado la lista de un candidato llamado V. Después descubrimos que V no es un vacío: hay campos que ruedan. Los vacíos de verdad, V20, V18 y V12, tienen otra lista, más larga.
+
+**Por qué importan las partículas de más.** La intensidad de una fuerza se mide con un número, α. Es cómodo usar su inverso, 1/α: cuanto más pequeño, más intensa es la fuerza. Al subir la energía E, ese inverso cambia así:
+
+1/α(E) = 1/α(m) − (b / 2π) × ln(E / m)
+
+Aquí m es la masa a la que aparecen las partículas nuevas, ln es el logaritmo natural y b cuenta cuántas sienten esa fuerza. Más partículas, b más grande, y 1/α baja más deprisa.
+
+Un ejemplo con la fuerza fuerte y m = 10¹⁰ GeV. Allí 1/α vale unos 29. La cuerda está hacia 10¹⁸ GeV, así que E/m = 10⁸ y ln(10⁸) = 18,4. Dividido entre 2π, que es 6,28, da 2,9.
+
+| lista de partículas | b | 1/α en la cuerda |
+|---|---:|---:|
+| la de V | 5 | 29 − 5 × 2,9 = 14,5 |
+| la de V18, con cinco parejas más | 10 | 29 − 10 × 2,9 = 0 |
+
+Si el inverso llega a cero, la fuerza se ha hecho infinita, y la cuenta deja de valer antes. La única salida es que esas partículas pesen más, para que empiecen a contar más tarde. Pero entonces las otras dos fuerzas dejan de coincidir. *Comprobado con una cuenta más fina que esta, a dos lazos.*
+
+**Lo que perdemos.** El charm salía bien con esa área. Si el área ya no sale de las fuerzas, el acierto se queda sin apoyo. No es que esté mal calculado: es que no sabemos si ese tamaño tiene algo que ver con nuestro universo.
+
+**Lo que ganamos.** Hay un vacío nuevo, V12, en el que pesan dos familias: el strange junto al bottom y el muon junto al tau.
+
+| | V20 | V18 | V12 |
+|---|---|---|---|
+| ¿se queda quieto? | sí | sí | sí, hasta donde hemos mirado |
+| ¿pesa el bottom y el tau? | no | sí | sí |
+| ¿pesan el strange y el muon? | no | no | **sí** |
+| parejas de partículas de más | 4 | 5 | 6 |
+| ¿encajan las fuerzas? | no | no | no |
+
+La última fila es el precio. Hay un número fijo de sitios: si un quark conocido recibe masa, una partícula de más se queda sin ella. Es como una cama con una manta corta. Si tapas los hombros, destapas los pies.
+
+**La raíz del problema.** Un vacío se queda quieto gracias a una simetría, el espejo de la entrada séptima. Y ese mismo espejo prohíbe que pesen las partículas de más. Lo bueno y lo malo vienen de la misma regla.
+
+**Y el protón.** En esos vacíos hay una fuerza oculta que une a dos quarks ocultos. Esa pareja cambia de signo bajo la simetría que protegía al protón. Al formarse, la rompe. Con una estimación sencilla, el protón de V18 se desintegraría entre 10 y 100 veces por encima de lo que permiten los experimentos. *Argumento físico, no una cuenta completa.*
+
+**Qué viene.** Una pregunta de sí o no. ¿Existe en S5c un vacío quieto, con el protón a salvo, el top pesado y sin partículas de más? El número de combinaciones es finito, así que se puede responder. Si no existe, dejaremos S5c a un lado.
+
+## 23 de diciembre (octava entrada): lo que se equilibra en los bordes se cae en medio
 
 **En una frase.** Dos modelos muy prometedores, P2 y P3, tienen las partículas correctas, pero su espacio interno no se queda quieto: habíamos olvidado mirar unos campos que viven en el medio.
 
@@ -115,6 +156,8 @@ La débil y la fuerte casi coinciden. La hipercarga se queda 10,6 − 7,1 = 3,5 
 **Qué viene.** El espejo tiene que romperse un poco, como la supersimetría. Hay una fuerza oculta que podría hacerlo. Queremos saber cuánta masa reciben entonces las partículas sobrantes. Eso decide si la hipercarga tiene arreglo.
 
 ## 23 de diciembre (sexta entrada): un solo tamaño para dos misterios
+
+**Aviso.** Este acierto ya no se sostiene: ver la entrada novena.
 
 **En una frase.** Si agrandamos una de las dimensiones escondidas hasta que la fuerza fuerte salga bien, el quark charm sale con la masa correcta sin tocar nada más. Es una pista muy bonita, pero todavía puede ser casualidad.
 

@@ -1982,6 +1982,8 @@ Script: `e6_thresholds_s5c.py`. Informe: [`thresholds-s5c.md`](../agents/opus-5.
 
 ## 81. R6137 a R6139: una sola área para la fuerza fuerte y el charm
 
+> **Corregido en la sección 86.** Este ajuste usa el contenido ligero de V. Con el de los vacíos supersimétricos V20, V18 o V12 no hay solución. El acierto del charm se queda sin base mientras no haya un vacío con aquel contenido.
+
 **La prueba.** A sale de α₃. Con esa misma A se calculan ℓ (la fuente F de V) y los dos acoplos up de V, con la suma de red exacta en ese punto del toro.
 
 | | (0, −3x) | (−0,4x, −x) |
@@ -2032,7 +2034,7 @@ Informe: [`s5-vacua.md`](../agents/opus-5.5-high/reports/s5-vacua.md).
 | D–dᶜ con masa a orden bajo | 3 de 7 | 2 de 7; el tercero a orden 12 |
 | H_u–L con masa a orden bajo | 3 de 8 | 2 de 8 |
 | octetes, tripletes, (3,2) | sin masa (R6145) | sin masa |
-| QQQL con los campos ligeros | prohibido | orden 3, solo con el L del tau |
+| QQQL con los campos ligeros | prohibido | orden 4, solo con el L del tau (corregido en la sección 86; decía 3) |
 | Higgs ligero | primer término a orden 12 | orden 12 |
 
 **El problema.** σ también prohíbe las masas de los restos, que quedan a la escala de las superpartículas. Entonces 1/α₁ queda entre 2 y 6 unidades por debajo de 1/α₂ en 5·10¹⁷ GeV, a un lazo, y m_S = 10⁹ GeV ya no sirve: los acoplos se hacen fuertes. La tabla de la sección 79 suponía menos restos.
@@ -2093,6 +2095,32 @@ Ningún carácter de orden 2 o 3 protege al protón con esas masas. En P3 queda 
 
 Scripts: `e6_models_p23.py`, `e6_joint_valley.py`, `e6_bulk_scalars.py`, `e6_weak_su3.py`, `e6_models_p23_rules.py`, `e6_fi_*.py`. Informes: [`fi-sign-p.md`](../agents/opus-5.5-high/reports/fi-sign-p.md) y [`models-p2-p3.md`](../agents/opus-5.5-high/reports/models-p2-p3.md).
 
+## 86. R6154 a R6159: el ajuste de las fuerzas no sobrevive en los vacíos; V12 da masa a dos familias
+
+**Lo principal.** Las secciones 80 y 81 encajaban las tres fuerzas con un área A ≈ 25, y con esa misma área salía el charm. La cuenta usaba el contenido ligero de V, que no es un vacío. Los vacíos V20, V18 y V12 dejan a la escala m_S 4, 5 y 6 pares «D–dᶜ más H_u–L».
+
+| | V | V20 | V18 | V12 |
+|---|---:|---:|---:|---:|
+| pares ligeros | 0 | 4 | 5 | 6 |
+| m_S mínima sin acoplo fuerte (GeV) | 1,3·10⁸ | 4,1·10¹⁰ | 1,3·10¹¹ | 3,8·10¹¹ |
+| ¿encaja con A = 22,6; 25; 29,5? | sí | **no** | **no** | **no** |
+
+* **R6154.** Un par no cambia las diferencias a un lazo, pero aumenta los acoplos y obliga a subir m_S. Entonces α₁ y α₂ dejan de encontrarse. *numerical, dos lazos.*
+* **R6155.** Con m_S igual al gravitino, 4–8·10¹¹ GeV, V18 falla 3,1 unidades en 1/α₁ y 0,7 en 1/α₃. Queda descartado en esa dirección del toro. *heuristic.*
+* **Consecuencia.** El acierto del charm de R6138 pierde su base hasta que exista un vacío con el contenido de V.
+
+**El espejo (R6156).** P refleja una dirección del cuarto bloque E₆ y otra del plano 2. No toca el color, la fuerza débil ni la oculta, y ningún módulo la rompe. No se puede romper un poco: los 11 campos impares pesan.
+
+**V12 (R6157).** Es el extremo de V18 con los vevs 3, 4, 5, 6, 19 y 29 a cero. W = 0 a todo orden y no hay términos F por debajo de orden 10. Dos familias down y de leptones tienen masa a orden 2. El electrón y el down quedan a cero.
+
+**Nunca tres (R6158).** De los 2²⁸ conjuntos de vevs que respetan σ, ninguno da tres familias down y de leptones, ni dos junto con tres up. Cada down que pesa cuesta un par ligero.
+
+**El mesón oculto rompe la paridad (R6159).** 3·3̄ es impar bajo la paridad de los 40 campos, así que no pesa a ningún orden. El condensado lo empuja hasta la escala de la cuerda. En V18 eso abre uᶜdᶜdᶜ, Q L dᶜ y L H_u a orden 6. *Reglas symbolic; tamaños heuristic.*
+
+**Correcciones a R6146.** Los campos neutros con masa en V18 son 22, no 24. Q Q Q L empieza a orden 4, no a 3.
+
+Scripts: `e6_v18_family.py`, `e6_v18_forces.py`. Informe: [`vacuum-v18.md`](../agents/opus-5.5-high/reports/vacuum-v18.md).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -2105,4 +2133,4 @@ Scripts: `e6_models_p23.py`, `e6_joint_valley.py`, `e6_bulk_scalars.py`, `e6_wea
 
 ## Siguiente paso
 
-(P2) El cuártico de cuerda entre un escalar neutro de θ² y uno de cada extremo, en P2: ¿sale +q·q con uno y −q·q con el otro (sección 85)? Si sale, buscar valles sin hipermultipletes ligeros. (000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (00000) S5c en la dirección (−0,4x, −x) con A = 25 (sección 81): los acoplos Q dᶜ H_d s s′ y L eᶜ H_d s s′ de orden 2 con el H_d de θ⁴e(δ). ¿Salen m_b, m_τ y m_μ con la misma área? (0000) En V18 (sección 83): el condensado del SU(3) oculto con |z| = 0,35–0,60. ¿Caen m₃/₂ y la masa del tercer par D–dᶜ cerca de 10¹¹ GeV? Después, las tres fuerzas a dos lazos con esas masas. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(S5c) ¿Hay un vacío supersimétrico con todos los pares pesados menos el Higgs, una paridad de materia en la que 3·3̄ sea par, el top a orden 2 y dos familias en los tres sectores (sección 86)? Clasificar las simetrías de tipo R que dejan los vevs y qué pares permite cada una. (P2) El cuártico de cuerda entre un escalar neutro de θ² y uno de cada extremo, en P2: ¿sale +q·q con uno y −q·q con el otro (sección 85)? Si sale, buscar valles sin hipermultipletes ligeros. (000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (00000) S5c en la dirección (−0,4x, −x) con A = 25 (sección 81): los acoplos Q dᶜ H_d s s′ y L eᶜ H_d s s′ de orden 2 con el H_d de θ⁴e(δ). ¿Salen m_b, m_τ y m_μ con la misma área? (0000) En V18 (sección 83): el condensado del SU(3) oculto con |z| = 0,35–0,60. ¿Caen m₃/₂ y la masa del tercer par D–dᶜ cerca de 10¹¹ GeV? Después, las tres fuerzas a dos lazos con esas masas. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

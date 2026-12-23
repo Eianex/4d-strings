@@ -4,6 +4,8 @@
            terms of the counts are mapped to themselves (only those can vanish by P).
 `supports` the list of 384 against the stored one; conditions on the couplings that the F equations
            leave (Bernstein: |J| equations need |J| independent directions of the vevs).
+`quartics` the nine terms of order 4 (stored coefficients) all on: F = 0, moduli included, asks for
+           (a + t b) w = 0 with w1 - w2 + w3 = 0; smallest singular value over t / largest one.
 `orders`   the same no-go if the terms of W of order 18, or 18 and 20, had coefficient zero.
 Run: PYTHONPATH=agents/opus-5.5-high/scripts python FILE [stored e6_s5c_decision.json]
 """
@@ -18,6 +20,7 @@ from s5c_check_census import E, matrix, rank, supports, terms
 from s5c_check_exact import OUT, maximal, subset, table
 from s5c_check_pairs import flat
 from s5c_check_rules import DATA, E24, FIELDS, D, K, P, Q, R
+from scipy.optimize import minimize
 
 GI = np.array(D["gi"])
 
@@ -33,7 +36,22 @@ def mirror():
         K, q, R, p, strict=True)]
 
 
+def quartics():
+    d = json.loads((DATA / "e6_v21.json").read_text())["quartics"]
+    v = {tuple(sorted(x["fields"])): np.array([complex(*y) for y in x["value"]]) for x in d}
+    a, b = (np.array([v[tuple(sorted((*x, *y)))] for y in ((27, 40), (29, 38), (28, 39))]).T
+            for x in ((5, 11), (6, 10)))
+    line = np.array([[1, 0], [1, 1], [0, 1.]])
+
+    def f(x):
+        s = np.linalg.svd((a + (x[0] + 1j * x[1]) * b) @ line)[1]
+        return s[-1] / s[0]
+    return min(minimize(f, np.random.default_rng(i).normal(size=2) * 2, method="Nelder-Mead").fun
+               for i in range(40))
+
+
 def main(path):
+    print("quartics:", quartics())
     part = mirror()
     assert all(part[part[i]] == i for i in range(len(FIELDS)))
     fixed = {j for j in range(24) if part[E[j]] == E[j]}

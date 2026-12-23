@@ -1,10 +1,11 @@
 """Second count of the subsets of the 24 even fields that work through order 16 (claimed: 384).
 
-Filters, in order: no term of W to order 12; the top at order 2; all the pairs heavy (terms to order
-8, generic ranks); two families of down quarks and leptons (order <= 6); D-flat with every vev on and
+Filters, in order: no term of W to order 12; top at order 2; all pairs heavy (terms to order 8,
+generic ranks); two families of down quarks and leptons (order <= 6); D-flat with every vev on and
 only hypercharge left; no F equation (order <= 9) with a single term; W of order 18.
 Ranks are computed modulo a prime with random coefficients (the first code uses real numbers).
-Rules: s5c_check_rules.allowed, "strict" or "classes". Run: python FILE [--save]
+Rules: s5c_check_rules.allowed, "strict" or "classes".
+Run: python FILE [--save | no-n2]   (no-n2: strict, without the N = 2 rule)
 """
 
 import itertools
@@ -21,6 +22,7 @@ E = np.array([SING[i] for i in E24])
 PRIME = 2**31 - 1
 W61 = np.random.default_rng(11).integers(-2**60, 2**60, 14)
 HQ = (Q.astype(np.int64) * W61).sum(1)                              # linear modulo 2^64
+N2 = "no-n2" not in sys.argv
 HALVES = []
 for _k in range(6):
     _c = np.array(list(itertools.combinations_with_replacement(range(24), _k)),
@@ -39,7 +41,7 @@ def terms(off, d, strict):
     for i in np.flatnonzero(hi > lo):
         for j in range(lo[i], hi[i]):
             out.add(tuple(sorted([*c1[i].tolist(), *c2[j].tolist()])))
-    return [x for x in sorted(out) if allowed([*off, *(int(E[j]) for j in x)], strict)]
+    return [x for x in sorted(out) if allowed([*off, *(int(E[j]) for j in x)], strict, N2)]
 
 
 def moduli(f):
@@ -209,7 +211,7 @@ def census(strict):
 
 def main(save):
     old, res = json.loads(OUT.read_text()), {}
-    for strict in (True, False):
+    for strict in (True, False) if N2 else (True,):
         steps, out = census(strict)
         t = [(sum(1 << E24.index(i) for i in set(x)), len(x)) for x in old[
             "strict, N=2 rule" if strict else "classes, N=2 rule"]["terms"]]

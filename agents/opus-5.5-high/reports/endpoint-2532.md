@@ -45,7 +45,14 @@ Hay 16 campos B neutros de (3,1). Entre ellos el potencial es el de un modelo N 
 
 Sobre ella, m²(A) = g² Σ_B λ_AB |B|². El origen solo es estable a cuarto orden si la suma es ≥ 0 para todos los A y todas las elecciones D-planas. Es un programa lineal; esta tabla da su mínimo con Σ|B|² = 1.
 
-@@FLAT@@
+| punto | A = 23 | A = 25 | A = 27 | B encendidos con A = 23 |
+|---|---:|---:|---:|---|
+| interior, 202 fermiones | −19,48 | −9,35 | −17,23 | 227, 248 |
+| genérico, 194 | −20,82 | −10,71 | −20,71 | 227, 248 |
+| racional, 226 | −28,52 | −28,52 | −6,94 | 227, 248 |
+| silla de la energía a un lazo | −14,22 | −14,22 | −14,22 | 227, 248 |
+| mayor masa de χ hallada | −0,73 | −2,03 | −0,70 | 226, 229, 235, 240, 243, 249 |
+| intercambio más débil hallado | −0,63 | −1,17 | −0,60 | 229, 235, 239, 240 |
 
 **La inestabilidad no necesita ganar al término D.** Basta el signo.
 
@@ -65,7 +72,13 @@ En la tabla el signo cambia entre m² ≈ 1,7 y 2. Para q_A·q_B = ½ basta algo
 
 Campos: A, un par D-plano B, B′ y los dos χ ligeros. Entran sus masas, los cuatro cúbicos, los términos D y el contacto |A|²|B|². Las unidades son g|φ|√α′ para los campos y 1/(g²α′²) para V. Los contactos |χ|²|A|² y |χ|²|B|² no están calculados; κ es su valor supuesto. Punto con 202 fermiones, A = 23, B = 227, B′ = 248:
 
-@@TRUNC@@
+| caso | V·g²α′² | \|A\|, \|B\|, \|B′\|, \|χ\|, \|χ′\| | α′m² en el mínimo |
+|---|---:|---|---|
+| κ = 0 | → −3,29 | sin mínimo: \|B\| crece sin parar | — |
+| κ = 1 | −0,23 | 0,49; 0,57; 0,57; 0,40; 0,40 | 0,72 a 3,12 |
+| κ = 3 | −0,04 | 0,34; 0,33; 0,33; 0,19; 0,19 | 0,44 a 1,64 |
+| κ = 1, otro signo relativo de los cúbicos | −0,05 | 0,34; 0,31; 0,48; 0,06; 0,37 | 0,23 a 1,85 |
+| κ = 1, con B′ = 0 | −0,03 | 0,34; 0,41; 0,00; 0,30; 0,20 | 0,00 a 1,24 |
 
 * **κ = 0, solo lo conocido:** V está acotado, pero no hay mínimo a distancia finita.
 * **κ ~ 1:** hay un mínimo con campos de 0,3 a 0,6. Las masas allí son α′m² ~ 0,4 a 3, como los siguientes estados masivos (α′m² ≈ 2). No es una separación de escalas.

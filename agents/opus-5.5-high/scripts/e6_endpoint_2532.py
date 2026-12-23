@@ -150,7 +150,7 @@ def main():
     ap.add_argument("--table", metavar="CACHE")
     args = ap.parse_args()
     if args.table:
-        raw = table(args.table)
+        raw = json.loads(json.dumps(table(args.table)))
     else:
         raw = json.loads(DATA.read_text())
     raw["flat"], raw["truncated"] = {}, {}

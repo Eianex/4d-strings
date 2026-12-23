@@ -27,7 +27,7 @@ from scipy.optimize import linear_sum_assignment, linprog
 DATA = Path(__file__).resolve().parents[1] / "data" / "e6_siblings_vacua.json"
 K = 6                                  # degree in the neutral fields used by the search
 SM, SUSY = np.array([41 / 10, -19 / 6, -7]), np.array([33 / 5, 1, -3])
-ADJOINTS, TRIPLETS, DOUBLETS = np.array([0, 2, 3]), np.array([2 / 5, 0, 1]), np.array([3 / 5, 1, 0])
+ADJOINTS, TRIPLETS, X = np.array([0, 2, 3]), np.array([2 / 5, 0, 1]), np.array([5, 3, 2])
 
 
 def bits(t):
@@ -125,18 +125,68 @@ class Walk:
         return best
 
 
-def check(point, model, on, hu, hd):
-    """All-order rules on one set."""
+def check(point, model, on, hs, ls):
+    """All-order rules on one set. hs, ls: the doublets H and L with the parity of the Higgs."""
     o, a, m = sv.Oracle(model), frozenset(on), model.m
     g, _ = s5.matter(point)
     (q, d, y1), (lp, e, y2) = g["Q d L"], g["L e L"]
     neq, rk, bad = sv.solvable(model, a, K)
     out = {"on": sorted(a), "rank": int(np.linalg.matrix_rank(model.q[sorted(a)])),
            "W, U(1)_R broken": sv.breaking(o, a), "F equations": neq, "their rank": rk,
-           "circuit": bad, "mu": o.order((m["H"][hu], model.flip["H", "L"][hd]), a)}
+           "circuit": bad, "Higgs parity": [hs, ls]}
     out |= {f"{s} {t}": o.matrix(m[s], ys, a) for (s, t), ys in model.flip.items()}
-    return out | {"up": o.matrix(m["Q"], m["u"], a, model.lower[hu]),
-                  "down": o.matrix(q, d, a, y1[hd]), "lepton": o.matrix(lp, e, a, y2[hd])}
+    return s5.plain(out | {"up": [o.matrix(m["Q"], m["u"], a, model.lower[i]) for i in hs],
+                           "down": [o.matrix(q, d, a, y1[j]) for j in ls],
+                           "lepton": [o.matrix(lp, e, a, y2[j]) for j in ls]})
+
+
+def effective(rec, size=.3, draws=25):
+    """Light pairs, masses of the pairs and Yukawas of the light fields.
+
+    `rec` = output of `check`. Every vev = `size`, coefficients normal with unit variance; medians
+    over `draws`. The heavy combinations of d, L and H are taken out, so a family that shares its
+    row with D or H gets no mass. With several light Higgs pairs: the one of highest rank."""
+    def draw(z, rng):
+        z = np.array(z)
+        return np.where(z >= 0, rng.normal(size=z.shape) * size ** np.maximum(z, 0), 0)
+
+    def split(m):
+        u, s, v = np.linalg.svd(m)
+        r = int((s > 1e-12).sum())
+        return u[:, r:].T, v[r:], s[:r]
+
+    def best(ys):
+        return max((np.linalg.svd(y, compute_uv=False) for y in ys),
+                   key=lambda s: ((s > 1e-12).sum(), s[0]))
+    hs, ls = rec["Higgs parity"]
+    out = {k: [] for k in ("D d", "H L", "up", "down", "lepton")}
+    for seed in range(draws):
+        rng = np.random.default_rng(seed)
+        dd, d, sd = split(draw(rec["D d"], rng))
+        hl = draw(rec["H L"], rng)
+        eh = [i for i in range(len(hl)) if i not in hs]
+        el = [j for j in range(hl.shape[1]) if j not in ls]
+        h1, l1, s1 = split(hl[np.ix_(hs, ls)])
+        h0, l0, s0 = split(hl[np.ix_(eh, el)]) if eh else ([], np.eye(len(el)), [])
+        out["D d"].append(sd)
+        out["H L"].append(np.sort(np.r_[s1, s0])[::-1])
+        if len(h1):
+            out["up"].append(best(np.tensordot(h1, draw(rec["up"], rng), 1)))
+            out["down"].append(best(np.tensordot(l1, draw(rec["down"], rng), 1) @ d.T))
+            z = np.tensordot(l1, draw(rec["lepton"], rng), 1)[:, el]
+            out["lepton"].append(best(np.einsum("ab,cbe->cae", l0, z)))
+    return {"light pairs: D d, H L of the other parity, Higgs": [len(dd), len(h0), len(h1)]} | {
+        k: np.median(v, 0).round(6).tolist() for k, v in out.items() if v}
+
+
+def hidden_parity(point, odd):
+    """{(sector, parity)} of the matter charged under the hidden non-abelian group."""
+    gi, st = point.st.gi, point.st
+    vis = [*map(np.array, st.roots[0]), point.rule[3], -point.rule[3]]
+    roots = [r for r in (np.array(q) / 6 for q in point.gauginos if any(q))
+             if min(np.abs(r - v).max() for v in vis) > 1e-6]
+    return sorted({(x.a, odd(x)) for x in point.fields
+                   if any(abs(np.array(x.q) / 6 @ gi @ r) > 1e-6 for r in roots)})
 
 
 def couplings(m_s, top, light=ADJOINTS):
@@ -145,41 +195,55 @@ def couplings(m_s, top, light=ADJOINTS):
     return a - (SUSY + light) * np.log(top / m_s) / 2 / np.pi
 
 
+def search(s, seconds):
+    """Best sets of each point, matter parity and D-flat support of a Sibling."""
+    import e6_siblings_model as sm
+    key = "light pairs: D d, H L of the other parity, Higgs"
+    pts = [("generic", s.w.generic())] + [(str(q), s.w.with_doublet(q))
+                                          for q in sm.doublets(s.point())]
+    for name, h in pts:
+        try:
+            p = h and s.point(h)
+        except AssertionError:                         # a field without label at this point
+            continue
+        if not p:
+            continue
+        model = sv.Model(p, name)
+        for on, (x, info) in model.characters(2)[1].items():
+            if len(on) < model.need + 1:
+                continue
+
+            def odd(y, x=x, model=model):
+                return int(np.array(model.g.cls(sv.int_vec(y)), dtype=np.int64) @ np.array(x) % 2)
+            pu, pd = info[0]["H_u, H_d"]
+            hs = [i for i, y in enumerate(model.m["H"]) if odd(y) == pu]
+            ls = [j for j, y in enumerate(model.flip["H", "L"]) if odd(y) == pd]
+            walk, found, recs = Walk(p, model, on, hs[0], ls[0]), {}, []
+            for seed in range(3):
+                found |= walk.anneal(seconds, seed)
+            for a in sorted(found, key=lambda a: sum(found[a]["light pairs"].values()))[:60]:
+                rec = check(p, model, a, hs, ls)
+                if not rec["circuit"]:
+                    recs.append(rec | effective(rec))
+            recs = sorted((r for r in recs if r[key][2] == 1), key=lambda r: (
+                sum(r[key]), -sum(x > 1e-9 for k in ("up", "down", "lepton") for x in r[k])))
+            yield s5.plain({"point": name, "parity keeps": len(on), "sets met": len(found),
+                            "hidden matter (sector, parity)": hidden_parity(p, odd),
+                            "best sets with one Higgs pair": recs[:2]})
+
+
 def main():
     if len(sys.argv) > 2:
         import e6_siblings_model as sm
-        key, sec = tuple(map(int, sys.argv[2].split(","))), float((sys.argv[3:] or [60])[0])
-        s, out = dict(sm.load(sys.argv[1], [key]))[key], []
-        pts = [("generic", s.w.generic())] + [
-            (str(q), s.w.with_doublet(q)) for q in sm.doublets(s.point())]
-        for name, h in pts:
-            try:
-                p = h and s.point(h)
-            except AssertionError:                     # a field without label at this point
-                continue
-            if not p:
-                continue
-            model = sv.Model(p, name)
-            for on, (x, info) in model.characters(2)[1].items():
-                x = np.array(x)
-
-                def odd(ys, t, x=x, model=model):
-                    return [i for i, y in enumerate(ys) if int(np.array(
-                        model.g.cls(sv.int_vec(y)), dtype=np.int64) @ x % 2) == t]
-                pu, pd = info[0]["H_u, H_d"]
-                hs, ls = odd(model.m["H"], pu), odd(model.flip["H", "L"], pd)
-                if len(hs) > 1 or len(on) < model.need + 2:
-                    continue
-                found = Walk(p, model, on, hs[0], ls[0]).anneal(sec)
-                print(name, len(on), "sets", len(found), flush=True)
-                for a, v in sorted(found.items(), key=lambda t: sum(
-                        t[1]["light pairs"].values()))[:2]:
-                    rec = {"point": name, "parity keeps": len(on), "H_u, H_d": [hs[0], ls[0]],
-                           "solvable sets met": len(found)} | v | check(p, model, a, hs[0], ls[0])
-                    out.append(s5.plain(rec))
-                    print(json.dumps(out[-1]), flush=True)
-        DATA.write_text(json.dumps({sys.argv[2]: out}) + "\n")
-    for text, light in (("octet, triplet", ADJOINTS), ("and one D, d", ADJOINTS + TRIPLETS)):
+        out = json.loads(DATA.read_text()) if DATA.exists() else {}
+        key, sec = tuple(map(int, sys.argv[2].split(","))), float((sys.argv[3:] or [30])[0])
+        out[sys.argv[2]] = []
+        for rec in search(dict(sm.load(sys.argv[1], [key]))[key], sec):
+            print(json.dumps(rec), flush=True)
+            out[sys.argv[2]].append(rec)
+            DATA.write_text(json.dumps(out, separators=(",", ":")) + "\n")
+    for text, light in (("one octet, one triplet", ADJOINTS), (
+            "two octets, two triplets, (3, 2) pair, one D, d", 2 * ADJOINTS + X + TRIPLETS)):
         for m_s in (1e8, 1e9, 1e10, 1e11):
             a = couplings(m_s, 5e17, light)
             print(f"{text}: m_S {m_s:.0e} GeV, 1/alpha(5e17)", np.round(a, 1),

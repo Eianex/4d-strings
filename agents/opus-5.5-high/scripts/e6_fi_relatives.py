@@ -56,7 +56,8 @@ def main():
             name, qt = np.array(kinds(q, e)), np.round(q @ gi @ t, 3)
             neutral = fs.is_neutral(q, e)
             flat = tuple(bool(fs.flat(q[neutral], s * t)) for s in (-1, 1))
-            low = {str(n): float(qt[name == n].min()) + 0. for n in sorted(set(name)) if n != "1(0)"}
+            low = {str(n): float(qt[name == n].min()) + 0. for n in sorted(set(name))
+                   if n != "1(0)"}
             rows[key, c].append((round(float(t @ gi @ t), 3), round(float(t0 @ gi @ t), 3),
                                  round(float(t1 @ gi @ t), 3), flat, tuple(low.items()),
                                  (i, j, k)))

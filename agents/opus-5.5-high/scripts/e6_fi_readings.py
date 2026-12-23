@@ -11,7 +11,6 @@ of the charged scalars in the condensate.
     python e6_fi_readings.py DIR TAG [m]        TAG = folder made by e6_fi_search.py
 """
 
-import itertools
 import json
 import pickle
 import sys
@@ -119,18 +118,49 @@ class Condensate:
         d = self.gi @ (f * f @ self.q + self.t)
         return best.fun, f, max(off, default=0.), self.q @ d + self.soft
 
+    def generators(self):
+        """Hermitian matrices of the unbroken group on the scalars: 14 Cartan, two per root."""
+        n, half = len(self.id), np.linalg.cholesky(self.gi)
+        out = [(np.diag(x).astype(complex), t) for x, t in zip((self.q @ half).T, self.t @ half,
+                                                                strict=True)]
+        for p in self.pairs:
+            e = np.zeros((n, n))
+            e[p[:, 0], p[:, 1]] = p[:, 2]
+            out += [((e + e.T) / 2 + 0j, 0.), ((e - e.T) / 2j, 0.)]
+        return out
+
+    def full(self, starts=30, seed=1):
+        """The same minimum with complex vevs and every D-term, and all the mass^2 from the exact
+        Hessian: V, phi, eigenvalues, eigenvectors (real, twice as many as fields), group rank."""
+        gen, n, rng, best = self.generators(), len(self.id), np.random.default_rng(seed), None
+        mats = np.array([np.block([[g.real, -g.imag], [g.imag, g.real]]) for g, _ in gen])
+        t, soft = np.array([t for _, t in gen]), np.r_[self.soft, self.soft]
+
+        def fun(x):
+            mx = mats @ x
+            d = mx @ x + t
+            return d @ d / 2 + soft @ x**2, 2 * (d @ mx + soft * x)
+        for _ in range(starts):
+            r = minimize(fun, rng.normal(size=2 * n) * rng.choice([.3, 1]), jac=True,
+                         method="L-BFGS-B", options={"maxiter": 9000, "maxfun": 20000,
+                                                     "ftol": 1e-16, "gtol": 1e-9})
+            if best is None or r.fun < best.fun - 1e-9:
+                best = r
+        x = best.x
+        mx = mats @ x
+        d = mx @ x + t
+        hess = np.tensordot(d, mats, 1) + np.diag(soft) + 2 * mx.T @ mx
+        ev, vec = np.linalg.eigh(hess)
+        return best.fun, x[:n] + 1j * x[n:], ev, vec, np.linalg.matrix_rank(mx, 1e-4)
+
 
 def readings(c, m, st, roots):
-    big = c.model.__self__.i if False else c.i
-    gram = np.round(pf.num(big * c.par.form * big.T)).astype(int)
-    h, d = (pf.num(x * c.par.form * big.T)[0] for x in (c.h, c.delta))
+    gram = np.round(pf.num(c.i * c.par.form * c.i.T)).astype(int)
+    h, d = (pf.num(x * c.par.form * c.i.T)[0] for x in (c.h, c.delta))
     f = pf.of_norm(gram.astype(float), 4)
-    f = f[(np.abs(f @ np.linalg.inv(gram) @ h * 0) < 1)]
-    inv = np.linalg.inv(gram)
-    # F.h with F = sum f_i e_i: pairing of the coordinates with (h.e_i)
     ok = (np.abs(f @ h - np.round(f @ h)) < EPS) & (np.abs(f @ d - np.round(f @ d)) < EPS)
     f = f[ok]
-    assert np.allclose(inv, c.gi)
+    assert np.allclose(np.linalg.inv(gram), c.gi)
     net = Counter()
     for x in st.F:
         q = tuple(np.round(6 * x["q"]).astype(int).tolist())
@@ -201,7 +231,6 @@ def main():
         print("  ", n, "colour = factor", r[0], "weak in factor", r[1], "with", r[2], "roots;",
               "sign", r[3], r[4], "| charged vevs", dict(r[5]), "| lowest charged mass^2", r[6],
               flush=True)
-    assert itertools
 
 
 if __name__ == "__main__":

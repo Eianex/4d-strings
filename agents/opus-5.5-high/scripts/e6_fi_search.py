@@ -1,4 +1,4 @@
-"""Cheap tests for a relative of model P: valley of V in the 15 torus moduli at fixed gravitino mass,
+"""Cheap tests for a relative of model P: valley of V in the 15 torus moduli at fixed m_{3/2},
 then the one-loop masses of its brane scalars there with the Fayet-Iliopoulos term.
 
 A model is (parent, embedding i, shifts j, k) of e6_fi_relatives.py. Everything is built from the
@@ -81,7 +81,8 @@ def lowest(e, p, y2, seconds=70, floor=-.012):
     last = [p]
     for _ in range(6):
         try:
-            r = minimize(f, p, jac=True, method="L-BFGS-B", callback=lambda q: last.append(q.copy()),
+            r = minimize(f, p, jac=True, method="L-BFGS-B",
+                         callback=lambda q: last.append(q.copy()),
                          options={"maxiter": 60, "gtol": 1e-6, "ftol": 1e-15})
         except StopIteration:
             return last[-1], False

@@ -1,10 +1,11 @@
 """Right-moving twists for the 6A classes with exchanged E6 blocks and K = A2 (task sixa-exchange).
 
 With K = A2 the right lattice is E6 and the twist is an element of W(E6) (it must act trivially on
-E6*/E6). For the 25 classes: angles a_i in [0, 1/2], order, right NS vacuum energy -1/2 + sum a_i / 2,
-gravitini kept without and with an extra (-1)^F, number of planes at rest, and whether the shift
-condition 3 H^2 integer of Z6-I is unchanged. Only a twist that rotates the three planes can give
-net chirality in four dimensions.
+E6*/E6).
+For the 25 classes: angles a_i in [0, 1/2], order, right NS vacuum energy -1/2 + sum a_i / 2,
+largest N over the spin lifts (sign of one angle, extra (-1)^F), planes at rest, and 6 (E_R + 1/2):
+integer means the same shift condition as Z6-I, 3 H^2 integer. Only a twist that rotates the three
+planes can give net chirality in four dimensions.
 Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE
 """
 

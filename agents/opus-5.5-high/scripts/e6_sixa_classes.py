@@ -1,13 +1,14 @@
 """All automorphisms of N(E6^4) with the 6A frame shape 1^2 2^2 3^2 6^2 (task sixa-exchange, #606).
 
-O(N(E6^4)) = W(E6)^4 . G, G = automorphisms (permutation times signs) of the tetracode, order 48; a sign
--1 on a block is -1 = (diagram automorphism) x (Weyl element). An element is a permutation with signs
+O(N(E6^4)) = W(E6)^4 . G, G = automorphisms (permutation times signs) of the tetracode, order 48;
+-1 on a block is (diagram automorphism) x (Weyl element). An element is a permutation with signs
 and Weyl parts; W(E6)^4 conjugation moves the Weyl parts of a cycle onto one block, so a class is
 (class of the element of G, one W-class of the monodromy per cycle), up to the centraliser in G.
 The characteristic polynomial of a cycle of length l is P(x^l), P that of its monodromy.
-For Z6-I the spacetime plane K is an A2 of roots fixed by w (R1441), so it lies in one block of cycle
-length one; K is taken up to the centraliser of the block element in W(E6).
-D_1^2 = 3888 / det I, I = N^w ∩ K^perp. `h1`: n.w^3 n even on L = N ∩ K^perp (no doubling of the order);
+For Z6-I the spacetime plane K is an A2 of roots fixed by w (R1441), so it lies in one block of
+cycle length one; K is taken up to the centraliser of the block element in W(E6).
+D_1^2 = 3888 / det I, I = N^w ∩ K^perp. `H1`: n.w^3 n even on L = N ∩ K^perp
+(the order is not doubled);
 `matched`: 3 q^2 integer on I* (level matching without a shift).
 Run: PYTHONPATH=src python FILE [json]
 """
@@ -27,7 +28,8 @@ ROOTS = np.array(ne.roots_e6(), int)
 C24 = np.kron(np.eye(4, dtype=int), C)
 FRAME = (8, 4, 4, 2)                                          # Phi1, Phi2, Phi3, Phi6
 PHI = {1: (1, -1), 2: (1, 1), 3: (1, 1, 1), 6: (1, -1, 1), 4: (1, 0, 1), 5: (1, 1, 1, 1, 1),
-       9: (1, 0, 0, 1, 0, 0, 1), 12: (1, 0, -1, 0, 1), 8: (1, 0, 0, 0, 1), 18: (1, 0, 0, -1, 0, 0, 1), 10: (1, -1, 1, -1, 1)}
+       18: (1, 0, 0, -1, 0, 0, 1), 9: (1, 0, 0, 1, 0, 0, 1), 12: (1, 0, -1, 0, 1),
+       8: (1, 0, 0, 0, 1), 10: (1, -1, 1, -1, 1)}
 
 
 def reflections():
@@ -146,17 +148,17 @@ def cycles(p):
 
 
 def at_power(e, ln):
-    """Exponents of P(x^ln) for P = prod Phi_n^e_n; None if some factor is not of order 1, 2, 3, 6."""
+    """Exponents of P(x^ln) for P = prod Phi_n^e_n; None if another factor occurs."""
     out = Counter()
     for n, k in e.items():
-        for d in range(1, n * ln + 1):                        # Phi_n(x^l) = prod Phi_d, d/(d, l) = n
+        for d in range(1, n * ln + 1):                     # Phi_n(x^l) = prod Phi_d, d/(d,l) = n
             if d // np.gcd(d, ln) == n:
                 out[d] += k
     return None if set(out) - {1, 2, 3, 6} else tuple(out[n] for n in (1, 2, 3, 6))
 
 
 def elements(classes):
-    """[(perm, signs, size of the code class, cycles, choice of (matrix, exponents) per cycle)]."""
+    """[(code element, size of its class, cycles, choice of (id, matrix, exponents) per cycle)]."""
     group = code_group()
     out = []
     for x, size in group_classes(group):
@@ -188,7 +190,7 @@ def matrix(x, cyc, ch):
         sg = int(np.prod([x[1][i] for i in c]))
         for t, i in enumerate(c):
             j = x[0][i]
-            w[6 * i:6 * i + 6, 6 * j:6 * j + 6] = x[1][i] * (sg * m if t == 0 else np.eye(6, dtype=int))
+            w[6 * i:6 * i + 6, 6 * j:6 * j + 6] = x[1][i] * (np.eye(6, dtype=int) if t else sg * m)
     return w
 
 
@@ -250,8 +252,7 @@ def d1_data(w, k):
     q = np.r_[np.diag(gi), (2 * gi).ravel()]
     d = det(g)
     return {"det I": d, "D1": round(float(np.sqrt(3888 / d)), 6), "H1": h1,
-            "matched": bool(np.abs(q - np.round(q)).max() < 1e-6),
-            "short vectors": None}
+            "matched": bool(np.abs(q - np.round(q)).max() < 1e-6)}
 
 
 def name(e):
@@ -263,7 +264,7 @@ def main(path=None):
     cls = weyl_classes(w_all)
     print("W(E6):", len(w_all), "elements,", len(cls), "classes")
     rows, tally = [], defaultdict(Counter)
-    for x, size, cyc, ch in elements(cls):
+    for x, _, cyc, ch in elements(cls):
         w = matrix(x, cyc, ch)
         tot = np.linalg.matrix_power(w, 6)
         assert (tot == np.eye(24, dtype=int)).all() and (w @ C24 @ w.T == C24).all()

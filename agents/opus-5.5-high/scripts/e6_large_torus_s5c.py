@@ -345,6 +345,18 @@ def potential(torus, z, areas, power=1 / 3):
         "Delta_h rises with A": bool((np.diff(d) > 0).all())}
 
 
+def slopes(torus, z, area, power=1 / 3, h=.02):
+    """Sum of |F|^2 / (|W|^2 e^K) over the plane-3 moduli, and the part of the area. V is
+    proportional to the first minus 3; only the area part enters in `potential`."""
+    m, b = torus.cusp(z, area), th.cusp(z, area) @ torus.turn.T
+    f = [[(torus.thresholds(m @ boost(cc.boost(h * k * v)))[3] - torus.thresholds(
+        m @ boost(cc.boost(-h * k * v)))[3]) / 2 / h for k in (1, 1j)] for v in torus.free]
+    f = np.array(f) @ [1, 1j]
+    w = torus.free @ (b[:, 0] - 1j * b[:, 1])
+    along = (w.conj() @ f).real / np.linalg.norm(w)
+    return power**2 / 4 * np.linalg.norm(f) ** 2, power**2 / 4 * along**2
+
+
 def main(args):
     save = "--save" in args
     t = Torus(args)
@@ -416,7 +428,9 @@ def main(args):
     note("(0, -3x), hidden condensate", potential(t, z, np.geomspace(1.05, 14, 12)))
     # class (-0.4x, -x)
     z = planes["(-0.4x, -x)"][0][1]
-    note("(-0.4x, -x), hidden condensate", potential(t, z, np.geomspace(1.05, 40, 14)))
+    note("(-0.4x, -x), hidden condensate", potential(t, z, np.geomspace(9, 42, 19)))
+    note("(-0.4x, -x), slopes of ln |W|^2 e^K at A = 18: squared, all moduli and the area alone",
+         slopes(t, z, 18.))
     rows = []
     for a in (22.6, 25., 29.5):
         m, path = on_shell(t, source, z, a)

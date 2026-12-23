@@ -16,8 +16,14 @@ right-moving factor is minus the derivative of x^(-1/2) (1-x)^s (blocks), s = 2/
 (theta^3), and the integral is the D-term, lambda = q_A.q_B: `known_answers`.
 In the t channel the exchanged states are the scalars of theta^4 h with charge q_B - q_A: all
 their coefficients are |C|^2 > 0 and only the momenta (left^2, right^2) are needed.
-Checks: `known_answers` (derivative, D-term), s = t for each pair, single-valuedness, and the pole
-at x = 1 has the residue lambda_3^2 of the cubic couplings of e6_model_e_cubic.
+Checks: `known_answers` (derivative, D-term), s = t for each pair, single-valuedness.
+
+This is e6_mixed_quartic.py of the 2532 work with one correction. The doublet of the twist field
+of B on the A2 momenta is the eigenvector of theta or of theta^-1 (`eta` = +1 or -1, mean value
+eta/sqrt 3). Single-valuedness at x = 1 fixes it: eta = +1 when the exchanged class `zero` is 3, and
+eta = -1 when it is 5 or 1. The channel B -> Bbar takes the other sign; the first version used +1 in
+both. s = t does not see the error, but the integral then depends on the cut-off by 0.1 to 0.2; with
+the right sign it is stable to 1e-9.
 """
 
 import itertools
@@ -235,18 +241,6 @@ def half(m, eps, mapped, n=24):
     if not mapped:                                                # |1-x| < 1e-4: lambda_3^2 pole
         inner = sum(2 * np.pi * l3 * 1e-4**(m2 / 2) / (m2 / 2) for m2, l3 in m.light()[:3])
     return 2 * tot + inner
-
-
-def quartic(a, minus, plus, eps=.2, n=24, al=1 / 6):
-    """lambda of g^2 |A|^2 |B|^2; minus, plus = (hs, ns) of `Mixed` for the exchanged
-    charges q_B - q_A and -(q_B + q_A); a = q_A.q_B with B of H-momentum (1/2, 0, -1/2)."""
-    out, log = Mixed(a, minus[0], 1, al, minus[1]).disc(eps)
-    assert abs(log) < 1e-4
-    for sig, (hs, ns) in ((1, minus), (-1, plus)):
-        m = Mixed(sig * a, hs, sig, al, ns)
-        out += half(m, eps, sig < 0, n)
-    rr = al / 2 - 1 / 4                                          # r_A.r_B
-    return -2 * (out / np.pi + a * (.5 - rr))
 
 
 def known_answers():

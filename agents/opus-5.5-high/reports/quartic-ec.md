@@ -156,7 +156,7 @@ La parte izquierda es sencilla: χ no tiene torsión allí. Me detengo aquí, co
 ## 8. Para el registro (en inglés)
 
 1. *Model P: along the D-flat pair the tree-level mass of A is g^2 b^2 (lambda + lambda' - 2|mu|), with the |A|^2 B B' term included. It is negative at every gravitino mass computed between 0.16 and 0.37 M_s (-0.42 at the valley) and vanishes exponentially, about exp(-1.7 M_s/m_3/2), not as m_3/2^2.* `numerical`
-2. *Model 2532: the equal quartic of nu^c and e^c comes from identical classes of exchanged momenta and holds in the whole region for those pairs; the classes that differ break it, and there are a point where nu^c falls four times faster, with one e^c, one u^c and one d^c still unstable.* `numerical`
+2. *Model 2532: the equal quartic of nu^c and e^c comes from identical classes of exchanged momenta and holds in the whole region for those pairs; the classes that differ break it, and there is a point where nu^c falls four times faster, with one e^c, one u^c and one d^c still unstable.* `numerical`
 3. *Model 2532: with A = 23 and B = 227, 248 on, two e^c, one u^c and one d^c have negative mass squared at quartic order; no massless field of theta^2 exists there to give an F-term.* `numerical`
 
 R6108 debe corregirse: −0,144 pasa a −0,211 con el término |A|²BB′.

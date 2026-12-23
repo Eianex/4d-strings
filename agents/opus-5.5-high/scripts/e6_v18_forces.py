@@ -261,7 +261,7 @@ def main(write):
 
 
 if __name__ == "__main__":
-    if sys.argv[1] in ("table", "plane"):
+    if sys.argv[1:] and sys.argv[1] in ("table", "plane"):
         {"table": table, "plane": good_plane}[sys.argv[1]](sys.argv[2])
     else:
         main("--save" in sys.argv)

@@ -71,12 +71,12 @@ def name(x):
 
 
 def lowest(e, p, y2, seconds=70, floor=-.012):
-    """Descent of V with a time limit; None if V falls below floor (runaway to a cusp)."""
-    end = time.time() + seconds
+    """Descent of V with a limit of processor time; None if V falls below floor (a cusp)."""
+    end = time.process_time() + seconds
 
     def f(q):
         v, g = e.free(q, y2)
-        if v < 1e4 * floor or time.time() > end:
+        if v < 1e4 * floor or time.process_time() > end:
             raise StopIteration
         return v, g
     last = [p]

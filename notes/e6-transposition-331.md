@@ -1718,7 +1718,7 @@ Las segundas derivadas son todas positivas, incluidas las que romperían el colo
 
 * **m₃/₂ no queda fija.** V baja hasta un taquión neutro bajo el Modelo Estándar, entre 0,400 y 0,408 M_s.
 * **No es el fondo.** Detrás de una barrera del 3 % de |V| hay un camino en el que se abre otra dimensión y V sigue bajando.
-* **Los escalares cargados de θ y θ³.** Su masa a un lazo está en la sección 73. Con el signo habitual del término FI, un eᶜ y un doblete salen negativos; ese signo es el correcto (sección 80), y un escalar del interior baja en cualquier lectura (sección 81).
+* **Los escalares cargados de θ y θ³.** Su masa a un lazo está en la sección 73. Con el signo habitual del término FI, un eᶜ y un doblete salen negativos; ese signo es el correcto (sección 84), y un escalar del interior baja en cualquier lectura (sección 85).
 
 **Masas y protón (R6102).** Reglas de selección:
 
@@ -1799,7 +1799,7 @@ Los Yukawas de quarks y leptones cargados llegan a rango 3 en todos los casos. M
 
 *Corrección del 23 de diciembre: con el término |A|²BB′, que faltaba, la última columna es −0,211 en el valle y −1,40 en 0,374 (sección 75).* Con m₃/₂ → 0 sale −q_A·q_B = −0,75, el valor supersimétrico: es otro control de R6104. **Par a par el valle pasa; con el criterio de R6105, no.** Dos B neutros de θ³ con cargas q y −q cancelan el contacto y dejan solo el intercambio, que es negativo. La bajada es débil: una masa² a un lazo de c · g²M_s²/48π² la tapa hasta |B| ≈ 0,09 √c M_s. El valle puede ser un mínimo local cerca del origen, no el fondo.
 
-**Masas a un lazo (R6109).** A orden dominante en m₃/₂, cada escalar cargado recibe un trozo positivo ∝ m₃/₂² y el del término de Fayet–Iliopoulos (FI), (g²M_s²/48π²) q·T, que no depende de m₃/₂. Con el **signo habitual** del término FI, en el valle quedan negativos un eᶜ (−1,32) y un doblete con número leptónico (−2,84), en unidades de g²M_s²/48π², aunque se enciendan los neutros. El valle no sería un mínimo. Con el signo contrario los neutros lo cancelan y no queda ninguno. **Resuelto: el signo es el habitual (sección 80), así que P con esta lectura queda excluido.** Ningún squark es negativo con m₃/₂ = 0,316 M_s.
+**Masas a un lazo (R6109).** A orden dominante en m₃/₂, cada escalar cargado recibe un trozo positivo ∝ m₃/₂² y el del término de Fayet–Iliopoulos (FI), (g²M_s²/48π²) q·T, que no depende de m₃/₂. Con el **signo habitual** del término FI, en el valle quedan negativos un eᶜ (−1,32) y un doblete con número leptónico (−2,84), en unidades de g²M_s²/48π², aunque se enciendan los neutros. El valle no sería un mínimo. Con el signo contrario los neutros lo cancelan y no queda ninguno. **Resuelto: el signo es el habitual (sección 84), así que P con esta lectura queda excluido.** Ningún squark es negativo con m₃/₂ = 0,316 M_s.
 
 **El taquión neutro (R6110).** Empieza en 0,404 M_s y no da un punto estacionario cerca del umbral: las dos fuerzas empujan en el mismo sentido. *Heuristic.*
 
@@ -1961,15 +1961,15 @@ Scripts: `e6_charm_s5c.py`, `e6_charm_running.py`. Informe: [`charm-s5c.md`](../
 
 Scripts: `e6_high_scale.py`, `e6_high_scale_vacuum.py`, `e6_top_recheck.py`. Informe: [`high-scale-susy.md`](../agents/opus-5.5-high/reports/high-scale-susy.md).
 
-## 80. R6134 a R6136: el signo del término FI en P, y sus parientes P2 y P3
+## 84. R6148 a R6150: el signo del término FI en P, y sus parientes P2 y P3
 
-**El signo (R6134).** Un escalar de un extremo recibe m² = + (g²M_s²/48π²) q·Tr q, la suma de los dos extremos. Es el signo habitual (literatura, Green–Schwarz y cuártico entre extremos). Eso cierra la duda de la sección 73:
+**El signo (R6148).** Un escalar de un extremo recibe m² = + (g²M_s²/48π²) q·Tr q, la suma de los dos extremos. Es el signo habitual (literatura, Green–Schwarz y cuártico entre extremos). Eso cierra la duda de la sección 73:
 
 * **P, con la fuerza débil en el SU(2) suelto, queda excluido.** En su valle se encienden un eᶜ y dobletes, de 0,05 a 0,35 M_s.
 * **El mismo punto tiene otras 18 lecturas con el SU(2) débil dentro de un SU(3).** Ahí lo encendido en los extremos es neutro.
 * De 556 parientes con tres familias, ninguno tiene Tr q = 0.
 
-**P2 = (0,165; 4,6,0) y P3 = (0,165; 4,3,35) (R6135).** Un solo campo neutro φ con carga −Tr q/12 cancela el término en los extremos.
+**P2 = (0,165; 4,6,0) y P3 = (0,165; 4,3,35) (R6149).** Un solo campo neutro φ con carga −Tr q/12 cancela el término en los extremos.
 
 | en el valle | P2 | P3 |
 |---|---:|---:|
@@ -1979,11 +1979,11 @@ Scripts: `e6_high_scale.py`, `e6_high_scale_vacuum.py`, `e6_top_recheck.py`. Inf
 
 **El grupo es SU(3)_c × SU(3)_w × SU(2) × U(1)⁹. No es el Modelo Estándar.**
 
-**Toro y condensado juntos (R6136).** φ entra a todos los órdenes en su vev: G = senh(2Lk)/[k(cosh 2Lk ∓ cos πα)], L = π/2m₃/₂. Solo con los escalares de los extremos, el valle aguanta con g² ≤ 1 para m₃/₂ = 0,25–0,39 M_s en P3 y 0,2–0,25 M_s en P2. A 0,316 M_s P2 lo pierde entre g² = 0,25 y 0,3. dV/d ln m₃/₂ sigue negativa: −0,0121 → −0,0120 M_s⁴ en P3.
+**Toro y condensado juntos (R6150).** φ entra a todos los órdenes en su vev: G = senh(2Lk)/[k(cosh 2Lk ∓ cos πα)], L = π/2m₃/₂. Solo con los escalares de los extremos, el valle aguanta con g² ≤ 1 para m₃/₂ = 0,25–0,39 M_s en P3 y 0,2–0,25 M_s en P2. A 0,316 M_s P2 lo pierde entre g² = 0,25 y 0,3. dV/d ln m₃/₂ sigue negativa: −0,0121 → −0,0120 M_s⁴ en P3.
 
-## 81. R6137 a R6139: los escalares del interior rompen los valles
+## 85. R6151 a R6153: los escalares del interior rompen los valles
 
-**La resta (R6137).** Los dos extremos conservan supersimetrías distintas. El compañero quiral de un hipermultiplete del interior es h en uno y h̃, con carga opuesta, en el otro. Con ρ_e = T_e + Σ w q,
+**La resta (R6151).** Los dos extremos conservan supersimetrías distintas. El compañero quiral de un hipermultiplete del interior es h en uno y h̃, con carga opuesta, en el otro. Con ρ_e = T_e + Σ w q,
 
 V = ½|ρ₀ + ρ₁|² + ρ_h·(ρ₀ − ρ₁) + ½|ρ_h|².
 
@@ -1999,9 +1999,9 @@ En un punto general del toro ninguna es negativa. En los valles hay hipermultipl
 
 @@SCAN@@
 
-**El SU(3) débil (R6138).** Los campos que lo romperían tienen masa² positiva. En P2, además, ninguno cabe en una dirección D-plana. En P3 caben cinco de ocho, en 12 de 18 lecturas.
+**El SU(3) débil (R6152).** Los campos que lo romperían tienen masa² positiva. En P2, además, ninguno cabe en una dirección D-plana. En P3 caben cinco de ocho, en 12 de 18 lecturas.
 
-**Reglas de selección (R6139).**
+**Reglas de selección (R6153).**
 
 | | φ solo | P2, vevs D-planos | P3, vevs D-planos |
 |---|---|---|---|
@@ -2025,4 +2025,4 @@ Scripts: `e6_models_p23.py`, `e6_joint_valley.py`, `e6_bulk_scalars.py`, `e6_wea
 
 ## Siguiente paso
 
-(0000000) El cuártico de cuerda entre un escalar neutro de θ² y uno de cada extremo, en P2: ¿sale +q·q con uno y −q·q con el otro (sección 81)? Si sale, buscar valles sin hipermultipletes ligeros. (000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (00000) Los umbrales de la cuerda de S5c en los tres 1/α (sección 79), con los sectores N = 2 de θ² y θ³ en función de T y U del plano 3: hace falta que bajen 1/α₃ respecto de 1/α₂ entre 1,2 y 1,8 sin mover 1/α₁ − 1/α₂. Después, un vacío donde los dos pares Q + Q̄ de θ⁰ pesen por los vevs (sección 78). (0000) En S5, S5b y S5c (sección 74): elegir primero la simetría que protege el protón y buscar después vevs que la respeten. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(0000000) El cuártico de cuerda entre un escalar neutro de θ² y uno de cada extremo, en P2: ¿sale +q·q con uno y −q·q con el otro (sección 85)? Si sale, buscar valles sin hipermultipletes ligeros. (000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (00000) Los umbrales de la cuerda de S5c en los tres 1/α (sección 79), con los sectores N = 2 de θ² y θ³ en función de T y U del plano 3: hace falta que bajen 1/α₃ respecto de 1/α₂ entre 1,2 y 1,8 sin mover 1/α₁ − 1/α₂. Después, un vacío donde los dos pares Q + Q̄ de θ⁰ pesen por los vevs (sección 78). (0000) En S5, S5b y S5c (sección 74): elegir primero la simetría que protege el protón y buscar después vevs que la respeten. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

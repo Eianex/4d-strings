@@ -259,7 +259,7 @@ def scan(folder, tag, count, first=0, seed=2, m=.3162):
     todo = [z for z in fs.starts_at(e, y2, 56, seed) if z[1] > .4]
     rng = np.random.default_rng(seed)
     for k in rng.permutation(len(todo))[first:first + count]:
-        p, done = fs.lowest(e, todo[k][2], y2, 300)
+        p, done = fs.lowest(e, todo[k][2], y2, 100)
         t, n, al = e.split(p)
         t = t / math.sqrt(-n)
         v = e.V(t, al, y2, .4, False)
@@ -295,6 +295,8 @@ def deep(folder, tag, m=.3162, g2s=(.1, .25, .5), starts=60):
     e = en.Energy(Path(folder) / p23.TAGS.get(tag, tag))
     mp.get = keep
     for n, row in enumerate(json.loads(OUT.read_text())[tag + " scan"]):
+        if 6 not in row["roots by simple factor"]:      # no colour: the rational plane is wrong
+            continue
         t, al = np.array(row["t"]), np.array(row["alpha"])
         pl = place(c, e, t, al)
         st = fs.light_states(c, c.model(pl))

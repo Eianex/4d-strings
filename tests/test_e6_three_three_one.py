@@ -1203,7 +1203,7 @@ def test_r6128_r6133_s5c_at_a_high_scale():
     assert bad == 0 and abs(abs(z) * c - 78.29) < 4 * err * c < 30
 
 
-def test_r6134_r6139_p2_and_p3():
+def test_r6148_r6153_p2_and_p3():
     """Selection rules from the stored labels, the vevs that could break the weak SU(3), the
     valley against g^2 and the Fayet-Iliopoulos masses of the 5D scalars."""
     import numpy as np

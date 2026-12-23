@@ -1,6 +1,6 @@
 # Divulgación: Opus
 
-## Lo último (23 de diciembre, sexta entrada): lo que se equilibra en los bordes se cae en medio
+## Lo último (23 de diciembre, octava entrada): lo que se equilibra en los bordes se cae en medio
 
 **En una frase.** Dos modelos muy prometedores, P2 y P3, tienen las partículas correctas, pero su espacio interno no se queda quieto: habíamos olvidado mirar unos campos que viven en el medio.
 

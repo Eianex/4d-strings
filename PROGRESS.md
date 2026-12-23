@@ -4,20 +4,20 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
-## 23 de diciembre de 2026 (sexta entrada) · Frente B: el modelo P y sus dos parientes no se sostienen, y ya sabemos por qué
+## 23 de diciembre de 2026 (octava entrada) · Frente B: el modelo P y sus dos parientes no se sostienen, y ya sabemos por qué
 
 **La idea.** El modelo P tenía un valle, pero quedaba por saber el signo de un empujón que reciben los campos con carga. Lo hemos fijado y hemos buscado parientes de P que lo aguanten. Dos parecían hacerlo, P2 y P3. Los hemos revisado con todos los campos y con la forma interna libre para moverse.
 
 **Qué salió.**
-- **El signo es el malo para P (R6134).** Se enciende un campo con carga eléctrica y el fotón gana masa. P, tal como lo leíamos, queda descartado. *Comprobado con código, con el signo apoyado en la literatura.*
-- **P2 y P3 son cuerdas correctas (R6135).** Tres familias, cargas normales y ninguna inconsistencia. *Comprobado con código por tres métodos.*
-- **Su grupo no es el del Modelo Estándar.** La fuerza débil queda como parte de una mayor, de ocho bosones, y ningún campo la rompe por sí solo. En P2 no puede romperla ninguna combinación equilibrada de campos neutros (R6138). *Comprobado con código.*
-- **Sus valles no son mínimos (R6137).** Faltaba mirar los campos que viven entre los dos bordes del espacio interno. Uno neutro cae en los tres modelos, y uno con color cae en P2 y en P3. *Argumento físico con números.*
-- **El protón (R6139).** Está a salvo mientras no se encienden los campos que dan masa a los quarks. Al encenderlos, deja de estarlo. *Deducido con reglas exactas; lo permitido es solo un máximo.*
+- **El signo es el malo para P (R6148).** Se enciende un campo con carga eléctrica y el fotón gana masa. P, tal como lo leíamos, queda descartado. *Comprobado con código, con el signo apoyado en la literatura.*
+- **P2 y P3 son cuerdas correctas (R6149).** Tres familias, cargas normales y ninguna inconsistencia. *Comprobado con código por tres métodos.*
+- **Su grupo no es el del Modelo Estándar.** La fuerza débil queda como parte de una mayor, de ocho bosones, y ningún campo la rompe por sí solo. En P2 no puede romperla ninguna combinación equilibrada de campos neutros (R6152). *Comprobado con código.*
+- **Sus valles no son mínimos (R6151).** Faltaba mirar los campos que viven entre los dos bordes del espacio interno. Uno neutro cae en los tres modelos, y uno con color cae en P2 y en P3. *Argumento físico con números.*
+- **El protón (R6153).** Está a salvo mientras no se encienden los campos que dan masa a los quarks. Al encenderlos, deja de estarlo. *Deducido con reglas exactas; lo permitido es solo un máximo.*
 
 | | P2 | P3 |
 |---|---|---|
-| ¿aguanta la forma interna? (R6136) | sí, si el gravitino no pesa demasiado | sí |
+| ¿aguanta la forma interna? (R6150) | sí, si el gravitino no pesa demasiado | sí |
 | ¿aguantan los campos de los bordes? | sí | sí |
 | **¿aguantan los del interior?** | **no** | **no** |
 | ¿están solo las fuerzas conocidas? | no, y no tiene arreglo sencillo | no |
@@ -27,7 +27,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 **Qué viene.** Confirmar ese empujón con la cuenta completa de la cuerda en P2. Si se confirma, buscar formas internas donde los campos de en medio pesen lo bastante. Por ahora S5c va por delante.
 
-**Registro:** R6134 a R6139; notas en R6099, R6101, R6102 y R6109. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 80 y 81. Informes: [el signo y los parientes de P](agents/opus-5.5-high/reports/fi-sign-p.md) y [P2 y P3](agents/opus-5.5-high/reports/models-p2-p3.md).
+**Registro:** R6148 a R6153; notas en R6099, R6101, R6102 y R6109. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 84 y 85. Informes: [el signo y los parientes de P](agents/opus-5.5-high/reports/fi-sign-p.md) y [P2 y P3](agents/opus-5.5-high/reports/models-p2-p3.md).
 
 ## 23 de diciembre de 2026 (quinta entrada) · Frente B: el top y el Higgs encajan a la vez en S5c, y la fuerza fuerte se queda a un paso
 
@@ -635,7 +635,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 **Registro:** R6024, corrige R6023. Scripts: `e6_orbit_toral.py`, `e6_orbit_embeddings.py`, `e6_orbit5_hypercharge.py`. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 24.
 
-## 22 de diciembre de 2026 (sexta entrada) · Frente B: seis modelos hermanos, y uno donde los quarks nacen en otro sitio
+## 22 de diciembre de 2026 (octava entrada) · Frente B: seis modelos hermanos, y uno donde los quarks nacen en otro sitio
 
 **La idea.** En el modelo que veníamos estudiando, los leptones y los antiquarks son piezas gemelas, y por eso no se puede proteger al protón. dot había encontrado que ese modelo tiene seis hermanos, construidos con la misma simetría pero con otra elección del plano del espacio-tiempo. Se han leído todos por primera vez.
 
@@ -730,7 +730,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 **Registro:** R6015. Script: `agents/opus-5.5-high/scripts/e6_yukawa_vacuum.py`. Pruebas: `tests/test_e6_three_three_one.py` (16). Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 15.
 
-## 21 de diciembre de 2026 (sexta entrada) · Frente B: un candidato a vacío que aguanta seis campos sin ajustar nada, con una sola fuerza extra
+## 21 de diciembre de 2026 (octava entrada) · Frente B: un candidato a vacío que aguanta seis campos sin ajustar nada, con una sola fuerza extra
 
 > **Corregido el 22 de diciembre (R6016):** valen las 36 orientaciones relativas, no una sola. Los octetes y tripletes ganan masa con términos ya comprobados.
 
@@ -1305,7 +1305,7 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 
 **Registro:** R1510–R1515.
 
-## 18 de diciembre de 2026 (sexta entrada) · Frente A, parte 10: Yukawa down a orden bajo en el mejor vacío; la regla R pasa la prueba en los sectores 0 y 3; k_Y = 3 solo encaja con supersimetría y los quarks protegidos por R muy pesados
+## 18 de diciembre de 2026 (octava entrada) · Frente A, parte 10: Yukawa down a orden bajo en el mejor vacío; la regla R pasa la prueba en los sectores 0 y 3; k_Y = 3 solo encaja con supersimetría y los quarks protegidos por R muy pesados
 
 **Qué salió.**
 - **R1170, corrección.** Los vacíos B y C de front-a-8 no son D-planos, así que R1163 queda sustituido. El vacío A sí es válido. *Comprobado con código.*
@@ -2296,7 +2296,7 @@ Antes buscamos cargas discretas residuales con el método de Dot, pero en V16 no
 - **Siguiente.** Ruptura geométrica del su(6)₁ (línea de Wilson o punto vecino de moduli) conservando tres familias y Y = 5/3; las 47
   clases Z6-II que faltan.
 
-## 17 de diciembre de 2026 (sexta entrada) · Línea de Astra, parte 23: los umbrales de cuerda son iguales para las tres fuerzas; los acoplos encajan si su(6) se rompe a ~1,5·10¹⁶ GeV
+## 17 de diciembre de 2026 (octava entrada) · Línea de Astra, parte 23: los umbrales de cuerda son iguales para las tres fuerzas; los acoplos encajan si su(6) se rompe a ~1,5·10¹⁶ GeV
 
 - **R690–R691** (*comprobado por código, exacto*). Coeficientes N=2 (fórmula de trazas de core-26, extendida) para color, SU(2)_L e
   Y/√k_Y en D4 + E7 + E8 con su(6)₁: **los tres iguales** (b = 12 en el plano B2, −12 en el B3). La hipercarga 5/3 vive entera en
@@ -3146,7 +3146,7 @@ que sea genuinamente 4D.
 **Siguiente.** Proyección de θ², θ³, θ⁴ en R188; si su bloque invariante tiene dos planos hiperbólicos, subir a 6D y comprobar
 n_H − n_V = 244.
 
-## 16 de diciembre de 2026 (sexta entrada) · Núcleo de Astra, parte 5: la quiralidad no cierra D = 6
+## 16 de diciembre de 2026 (octava entrada) · Núcleo de Astra, parte 5: la quiralidad no cierra D = 6
 
 **Resultados** (`notes/intrinsic-core-d6-orbifold.md`, `src/strings4d/intrinsic_core_d6_orbifold.py`; claims #296–#299; *comprobado
 por código*).

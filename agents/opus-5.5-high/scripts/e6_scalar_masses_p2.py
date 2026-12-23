@@ -237,7 +237,7 @@ class Exact(sm.Corr):
         """(M, z, labels) sums S0, S1, S3 over the right-moving classes and N."""
         if (al, b, state) in d["W"]:
             return d["W"][al, b, state]
-        L, z, tau = self.L, d["z"], d["tau"]
+        L, tau = self.L, d["tau"]
         t, lab, _ = self.cells(al, b, order)
         c1, c2 = self.classes1[t[:, 1]], self.classes2[t[:, 2]]
         if b:
@@ -347,10 +347,21 @@ def exponents(x, y2, top=5.5, order=2):
     return np.array([np.mean(p) for p in out])
 
 
+def points(tau, start=.13, nb=6):
+    """Points symmetric under z -> -z and z -> conj z: f(tau, z) + f(tau, -z) is the conjugate of
+    the same at -conj(tau), conj(z), so the coefficients of exp(2 pi i k tau_1) are real and the
+    unphysical ones (size exp(2 pi tau_2)) cancel in the average over tau_1. With the points of
+    sm.points they leave an error larger than G for tau_2 > 1.5."""
+    zs, ws = sm.points(tau, start, 6, 4, nb)
+    up = np.abs(zs.imag) > .5 + 1e-9
+    zs[up] += .13 / nb
+    return zs, ws
+
+
 def integral(x, tau, start=.13, rad=(.06, .08, .105, .13, .16, .2, .24), nc=8, cache=None):
     """tau_2 int d^2z of the two-point function: (M, q), and the pieces."""
-    zs, ws = sm.points(tau, start, 6, 4, 6)
-    r, ph = np.array(rad), np.exp(2j * PI * (np.arange(nc) + .3) / nc)
+    zs, ws = points(tau, start)
+    r, ph = np.array(rad), np.exp(2j * PI * (np.arange(nc) + .5) / nc)
     z = sm.reduce(np.r_[zs, (r[:, None] * ph).ravel()], tau)
     even = odd = 0
     for p in parts(tau):
@@ -365,7 +376,7 @@ def assemble(x, tau, zs, ws, r, ph, start, even, odd, powers=3):
     """Outside the disc by quadrature after subtracting the poles with wp (sm.disc); inside with
     the powers of |z|: 0, 2, 4 for the parts without theta, p^2 - 4 for those with it."""
     n, out = len(zs), []
-    for M, y2 in enumerate(x.y2s):
+    for M in range(len(x.y2s)):
         a, b = even[M], odd[M]
         ca, cb = (v[n:].reshape(len(r), len(ph), -1) for v in (a, b))
 
@@ -373,7 +384,8 @@ def assemble(x, tau, zs, ws, r, ph, start, even, odd, powers=3):
             return np.einsum("rkq,k->rq", c, ph**-k) / len(ph)
         # near 0 the even part is R/|z|^4 + ...
         w4 = r[:, None]**4
-        R = np.linalg.lstsq(r[:, None]**np.array([0, 4., 6]), harmonic(ca, 0) * w4, rcond=None)[0][0]
+        R = np.linalg.lstsq(r[:, None]**np.array([0, 4., 6]), harmonic(ca, 0) * w4,
+                            rcond=None)[0][0]
         g = np.linalg.pinv(r[:, None]**np.array([-2., 0, 2]))
         c0 = sm.wp(1e-2 * np.exp(1j * PI * np.arange(8) / 4), tau).mean()
         um = (g @ harmonic(ca, -2))[0] - R * np.conj(c0)

@@ -9,8 +9,8 @@ rho = (theta1'/theta1(z))^(k(1-k))/A, A = a period of w1 = a period of w2 (`Fram
 The vertex in the ghost picture 0 at zero momentum is sum_i sqrt(k_i) (excited twist field of plane
 i): weights k = 1/6, 1/3, 1/2, sum 1 (1/2, 1/2 for theta^3).
 
-theta has one fixed point per charge: 2^8 2^2 1 3/|I*/I| = 1. The 36 pairs (theta^a, theta^b) are the
-images of the pair without theta under z -> z + m + n tau, m, n mod 6: only one block is needed, for
+theta has one fixed point per charge: 2^8 2^2 1 3/|I*/I| = 1. The 36 pairs (theta^a, theta^b) are
+the images of the pair without theta under z -> z + m + n tau, m, n mod 6: only one block is needed, for
 z on the cover. Each point of the cover is reached from a frame (c tau + d) where it lies close to
 the real axis (`Frame.choose`), and Pi, A are carried back by the modular group.
 `Theta` has order 6 (sectors theta) or 2 (sectors theta^3, only to compare with `Exact`).
@@ -68,7 +68,7 @@ class Torus:
 def cut(T, z, k):
     """(A, Pi, c): a period of w1, period ratio, constant of g(w, w') = g_s + c w1 w2, for one z
     with 0 < |Im z| < Im tau, reached from 0 at constant sign of Im z."""
-    t, y = T.tau, T.tau.imag
+    y = T.tau.imag
     sg = 1 if z.imag > 0 else -1
     al = abs(z.imag) / y
     h = -sg * (1 - al) / 2 * y
@@ -263,10 +263,10 @@ class Theta(p2.Exact):
 
 def integral(x, tau, start=.13, rad=(.06, .08, .105, .13, .16, .2, .24), nc=8, cache=None):
     """`e6_scalar_masses_p2.integral`; f(-z) = f(z) halves the points."""
-    zs, ws = sm.points(tau, start, 6, 4, 6)
+    zs, ws = p2.points(tau, start)
     s = min(.5, tau.imag / 2)                      # box |Im z| < s, then a rectangle above it
     box = np.abs(zs.imag) < s
-    r, ph = np.array(rad), np.exp(2j * PI * (np.arange(nc) + .3) / nc)
+    r, ph = np.array(rad), np.exp(2j * PI * (np.arange(nc) + .5) / nc)
     up = box & (zs.imag > 0)
     v = np.r_[zs[up], zs[~box], (r[:, None] * ph[:nc // 2]).ravel()]
     even, odd = x.split(v, tau)

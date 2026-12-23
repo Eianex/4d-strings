@@ -6,7 +6,7 @@ from e6_no_susy_yukawa import SHIFT
 import e6_no_susy_yukawa as ym
 D=em.D
 m=mp.model("generic")
-rel=[[*s,0,0,1] for s in ym.SHIFT]+[[0]*14+[D*x for x in v]+[0]*9 for v in em.P3]
+rel=[[*s,0,0,1] for s in ym.SHIFT]+[[0]*14+[D*x for x in v]+[0]*6 for v in em.P3]
 rel+=[[0]*23+x for x in ([6,0,0],[0,2,0],[0,0,2])]
 def lab(f): return [int(t) for t in f["L"]]+[int(f["a"]),int(f["al"])]
 F=[np.array(lab(f)) for f in m.F]

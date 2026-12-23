@@ -4,6 +4,30 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 23 de diciembre de 2026 (sexta entrada) · Frente B: una sola área da la fuerza fuerte y el quark charm en S5c
+
+**La idea.** En S5c la fuerza fuerte salía floja: 0,10 frente a 0,118. Faltaba la corrección de la propia cuerda, el efecto de todos sus estados pesados. Ahora está calculada. Depende del tamaño de un pequeño toro interno. Y ese mismo tamaño decide también cuánto pesan los quarks: si dos campos están lejos, se tocan menos. Así que un solo número tiene que explicar dos cosas distintas. Es una prueba de verdad.
+
+**Qué salió.**
+- **Sin tocar el toro no basta (R6134, R6135).** La corrección tiene el signo bueno, pero es unas quince veces pequeña. La fuerza fuerte sale 0,099–0,105. *Comprobado con código, contra dos casos conocidos.*
+- **Agrandando el toro se arregla la fuerza fuerte (R6136).** Hay tres direcciones que sirven. El área está ajustada. *Comprobado con código.*
+- **La dirección que parecía mejor falla (R6137).** Con el área que pide la fuerza fuerte, el charm pesaría unas 100 veces más de lo que debe. No lo salva ningún reparto de los campos encendidos. *Comprobado con código, a primera aproximación.*
+- **Otra dirección acierta (R6138).** Con el área que da 0,118, el charm sale 0,003 veces el top. Se mide 0,0028. Y los quarks extra que estropeaban el modelo quedan muy pesados. *Argumento físico con números.*
+- **Nada fija el área (R6139).** La fuerza oculta la llevaría a una zona cercana, pero otros módulos la sacan de ahí. *Argumento físico.*
+
+| | dirección esperada | la otra | medido |
+|---|---:|---:|---:|
+| área que da α₃ = 0,118 | 4,6–5,5 | 22,6–29,5 | – |
+| charm / top a esa área | 0,43–0,29 | **0,005–0,0012** | **0,0028** |
+
+**La cuenta.** Seis datos: tres fuerzas, el top, el Higgs y el charm. Cinco números ajustados. Queda una predicción, el charm, y acierta dentro de un factor 2,4.
+
+**Por qué no lo celebramos todavía.** Miramos seis tipos de toro y elegimos el bueno después de verlos. Que uno acertara por azar no sería raro. Además, el toro es tan grande que los cálculos a primera aproximación dejan de ser fiables.
+
+**Qué viene.** El fondo, el tau y el muon con la misma área. Si salen, el azar deja de ser una explicación. Si no, la dirección se descarta.
+
+**Registro:** R6134 a R6139; notas en R6130 y R6131. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 80 y 81. Informes: [correcciones de la cuerda](agents/opus-5.5-high/reports/thresholds-s5c.md) y [toro grande](agents/opus-5.5-high/reports/large-torus-s5c.md).
+
 ## 23 de diciembre de 2026 (quinta entrada) · Frente B: el top y el Higgs encajan a la vez en S5c, y la fuerza fuerte se queda a un paso
 
 **La idea.** Nadie ha visto superpartículas. Quizá pesan muchísimo más de lo que alcanza el LHC. En S5c hay además unas partículas sobrantes que deberían pesar más o menos lo mismo que ellas. Hemos puesto todo a una sola masa, m_S, con el Modelo Estándar solo por debajo. Y hemos preguntado si salen a la vez las tres fuerzas, la masa del top y la del Higgs.

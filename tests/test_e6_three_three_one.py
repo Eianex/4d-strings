@@ -1201,3 +1201,41 @@ def test_r6128_r6133_s5c_at_a_high_scale():
     assert abs(c - 18**-.5) < 1e-9 and rc.jumps(args) < 1e-6
     z, err, bad = rc.integrate(args, 30000)
     assert bad == 0 and abs(abs(z) * c - 78.29) < 4 * err * c < 30
+
+
+def test_r6134_r6139_s5c_thresholds_and_large_torus():
+    """Torus integral against the closed form, the couplings with thresholds, the lattice listing
+    of the large torus against its unboosted cut, and the stored numbers of both limits."""
+    import numpy as np
+    _program()
+    import e6_large_torus_s5c as lt
+    import e6_thresholds_s5c as th
+    got, want = th.torus_check(.2 + 2.1j, .3 + 1.2j)
+    assert abs(got - want) < 1e-6
+    data = json.loads(lt.DATA.with_name("e6_thresholds_s5c.json").read_text())
+    c, w, y = data["Delta_a/k_a, rational point (colour, weak, Y)"]
+    shift = (y - w) / 2 / np.pi, (c - w) / 2 / np.pi
+    assert np.allclose(shift, (-.143, -.095), atol=1e-3)
+    assert np.allclose(*data["b_a/k_a: partition function, spectrum"][:1], data[
+        "b_a/k_a: partition function, spectrum"][1]["rational"], atol=1e-3)
+    r = th.compare(*shift, th.CASES[:1])[th.CASES[0]]
+    assert abs(r["alpha_3(M_Z)"] - .0995) < 5e-4
+    data = json.loads(lt.DATA.read_text())
+    r = th.compare(*data["(-0.4x, -x), points with l = 0"][1]["delta"], th.CASES[1:])
+    assert abs(r[th.CASES[1]]["alpha_3(M_Z)"] - .118) < 5e-4
+    good = {x["A"]: x["six entries"] for x in data["(-0.4x, -x), points with l = 0"]}
+    s = [lt.ratios(good[a], (1, 0, 0))[1] for a in (22.6, 25., 29.5)]
+    assert np.allclose(s, (.0050, .0030, .0012), atol=1e-4)
+    rng = np.random.default_rng(0)
+    vevs = np.exp(rng.uniform(-4, 0, (2000, 3)))
+    bad = data["(0, -3x), l = 0: A, |l|, six entries"]
+    assert all(x[1] < 2e-3 for x in bad)
+    assert min(lt.ratios(bad[0][2], v)[1] for v in vevs) > .2
+    assert lt.ratios(bad[1][2], (1, 0, 0))[1] > .28
+    # vectors of a shifted lattice by boosted length: same sum as with the unboosted cut
+    b = lt.boost(np.vstack([[[.3, .1], [-.2, .25]], np.zeros((6, 2))]))
+    assert np.allclose(b @ np.diag([1] * 8 + [-1] * 2) @ b.T, np.diag([1] * 8 + [-1] * 2))
+    g = b @ b.T
+    c = np.r_[.5, np.zeros(9)]
+    n, m = th.short(g, c, 3.) + c, th.short(np.eye(10), c, 6.1) + c
+    assert len(n) == (np.einsum("ni,ij,nj->n", m, g, m) <= 3 + 1e-9).sum()

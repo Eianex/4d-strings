@@ -112,6 +112,17 @@ def frame(c, e):
     assert np.allclose(e.b.tw.prim, e.b.unit * kn)
 
 
+def arrays(x):
+    """The couplings as arrays, for `soft`."""
+    x.id = [i for t in x.terms for i in t]
+    row = [(n, *z[:5]) for n, i in enumerate(x.id) for z in (x.terms[0] | x.terms[1])[i]]
+    x.at, x.k, x.x2, x.j = (np.array([r[k] for r in row]) for k in (0, 1, 2, 4))
+    x.x, x.at = np.array([r[3] for r in row]), x.at.astype(int)
+    q = np.array([x.s.S[i]["q"] for i in x.id]) @ x.s.gi
+    src = np.array([x.src[0 if i in x.terms[0] else 1] for i in x.id])
+    x.tad = (q * src).sum(1)
+
+
 def coupled(folder, tag):
     """(child, Energy, Coupled stripped to data) at the rational valley; cached."""
     sub = Path(folder) / p23.TAGS.get(tag, tag)
@@ -130,13 +141,7 @@ def coupled(folder, tag):
     mp.get, mp.model = keep
     x = vm.Soft.__new__(vm.Soft)
     x.s, x.trace, x.terms, x.src = pickle.loads(f.read_bytes())
-    x.id = [i for t in x.terms for i in t]
-    row = [(n, *z[:5]) for n, i in enumerate(x.id) for z in (x.terms[0] | x.terms[1])[i]]
-    x.at, x.k, x.x2, x.j = (np.array([r[k] for r in row]) for k in (0, 1, 2, 4))
-    x.x, x.at = np.array([r[3] for r in row]), x.at.astype(int)
-    q = np.array([x.s.S[i]["q"] for i in x.id]) @ x.s.gi
-    src = np.array([x.src[0 if i in x.terms[0] else 1] for i in x.id])
-    x.tad = (q * src).sum(1)
+    arrays(x)
     x.plane = w["valley"]
     return c, e, x
 
@@ -357,9 +362,11 @@ class Joint:
         e, sc = self.e, math.sqrt(self.scale)
         if p is None:
             p = np.r_[e.fr @ self.t0, e.fr @ (self.a0 - e.a0)]
-        h, old = None, None
+        h, old, first, size = None, None, e.split(p), 1.
         for k in range(rounds):
             t, n, al = e.split(p)
+            if -(t @ e.K @ first[0]) / math.sqrt(n * first[1]) > 1.5:        # a cusp: lost
+                break
             p = p.copy()
             p[:5] /= math.sqrt(-n)
             self.v1 = Frozen(e, t / math.sqrt(-n))
@@ -438,7 +445,7 @@ def sweep(folder, tag, *ms):
         if size > 1e-5:
             print(tag, "m", m, "valley of V_1 lost", flush=True)
             continue
-        start = p if start is None else start
+        start = p
         h0 = 1e4 * j.hessian(t0, a0, m, con, np.zeros(len(x.id)))[0]
         row = {"m": m, "V_1": v0, "dV_1/dln m": dm, "Hessian/1e-4": h0[1:4].round(2).tolist(),
                "condensate": []}
@@ -466,8 +473,8 @@ def sweep(folder, tag, *ms):
                  "moved": np.round(far, 3).tolist()}
             row["condensate"].append(z)
             print("  ", json.dumps(z), flush=True)
-    data = json.loads(OUT.read_text()) if OUT.exists() else {}
-    OUT.write_text(json.dumps(data | {tag: out}, indent=1) + "\n")
+        data = json.loads(OUT.read_text()) if OUT.exists() else {}
+        OUT.write_text(json.dumps(data | {tag: out}, indent=1) + "\n")
 
 
 if __name__ == "__main__":

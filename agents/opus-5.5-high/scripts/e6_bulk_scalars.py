@@ -12,6 +12,9 @@ if it is light one of the two is tachyonic whenever q.(r_0 - r_1) != 0.
 
     python e6_bulk_scalars.py DIR traces              parents, generic point and valley
     python e6_bulk_scalars.py DIR valley TAG          masses next to the condensate, at the valley
+    python e6_bulk_scalars.py DIR flow TAG            neutral fields rolling down from there
+    python e6_bulk_scalars.py DIR scan TAG N [FIRST]  other valleys of V_1: group, hypermultiplets
+    python e6_bulk_scalars.py DIR deep TAG            vevs of all the light scalars at each of them
 """
 
 import json
@@ -32,6 +35,7 @@ import e6_valley_p_masses as vm
 import e6_valley_p_quartic as vq
 import numpy as np
 import sympy as sp
+from scipy.optimize import minimize
 
 OUT = Path(__file__).resolve().parents[1] / "data" / "e6_bulk_scalars.json"
 UNIT = vm.UNIT
@@ -179,22 +183,45 @@ def flow(folder, tag, m=.3162, top=1e4):
     save(**{tag + " flow": rows})
 
 
-def hypers(c, e, w):
-    """[(6 q, x, j)] of the 5D hypermultiplets with x != 0 next to the plane w."""
-    st, keep = fs.light_states(c, c.model(w)), (mp.get, mp.model)
+def build(c, e, w, st, light=False):
+    """The couplings (or only the 5D charges, if light) next to the plane w."""
+    keep = mp.get, mp.model
     mp.get, mp.model = (lambda _: (c, {"here": w})), (lambda _: st)
     vq.Exchange.short = fs.short
     try:
         jv.frame(c, e)
         x = jv.Coupled.__new__(jv.Coupled)
-        x.sources = x.couplings = lambda *_: None
+        if light:
+            x.sources = x.couplings = lambda *_: None
         vm.Soft.__init__(x, None, "here")
     finally:
         mp.get, mp.model = keep
+    return x
+
+
+def hypers(c, e, w):
+    """[(6 q, x, j)] of the 5D hypermultiplets with x != 0 next to the plane w."""
+    st = fs.light_states(c, c.model(w))
+    x = build(c, e, w, st, True)
     out = [(q, z[0], z[1]) for q, r in x.u.items() for z in r
            if abs(z[4] - 1 / 3) < .01 or abs(z[4] - 2 / 3) < .01]
     out += [(q, z[0], z[1]) for q, r in x.t.items() for z in r]
     return [z for z in out if any(z[1])], st
+
+
+def place(c, e, t, al):
+    """fs.plane, with every 5D hypermultiplet that is massless at (t, al): the list fs.plane uses
+    leaves out those whose bosons and fermions cancel in V_1."""
+    y2, tower = sp.Rational(1, 20), e.tower
+    w = fs.plane(c, e, t, al, y2)[0]
+    more = [z[1] for z in hypers(c, e, w)[0] if abs(np.dot(z[1], t)) < 1e-5]
+    more = np.unique(np.round(more).astype(int), axis=0).reshape(-1, 8)
+    more = more[abs((more @ al + .5) % 1 - .5) < 1e-4]
+    try:
+        e.tower = lambda *z: (*(r := tower(*z))[:2], np.vstack([r[2], more]))
+        return fs.plane(c, e, t, al, y2)[0]
+    finally:
+        del e.tower
 
 
 def test(c, e, w, t, al, m, g2=.5):
@@ -221,16 +248,18 @@ def test(c, e, w, t, al, m, g2=.5):
     return names
 
 
-def scan(folder, tag, count, seed=2, m=.3162):
+def scan(folder, tag, count, first=0, seed=2, m=.3162):
     c, w = p23.get(folder, tag)
     keep, mp.get = mp.get, lambda _: (c, w)
     e = en.Energy(Path(folder) / p23.TAGS.get(tag, tag))
     mp.get = keep
-    y2, seen, bad, out = m * m / 2, set(), Counter(), []
-    todo = [z for z in fs.starts_at(e, y2, 4 * count, seed) if z[1] > .4]
+    y2, bad = m * m / 2, Counter()
+    out = json.loads(OUT.read_text()).get(tag + " scan", []) if first else []
+    seen = {round(1e7 * z["V"]) for z in out}
+    todo = [z for z in fs.starts_at(e, y2, 56, seed) if z[1] > .4]
     rng = np.random.default_rng(seed)
-    for k in rng.permutation(len(todo))[:count]:
-        p, done = fs.lowest(e, todo[k][2], y2, 90)
+    for k in rng.permutation(len(todo))[first:first + count]:
+        p, done = fs.lowest(e, todo[k][2], y2, 1500)
         t, n, al = e.split(p)
         t = t / math.sqrt(-n)
         v = e.V(t, al, y2, .4, False)
@@ -243,16 +272,81 @@ def scan(folder, tag, count, seed=2, m=.3162):
             continue
         seen.add(round(1e7 * v))
         hs, grad = e.hessian(t, al, y2), abs(e.full(t, al, y2)).max()
-        pl = fs.plane(c, e, t, al, sp.Rational(1, 20))[0]
-        row = {"V": v, "gradient": float(grad), "Hessian/1e-4": (1e4 * hs[:4]).round(2).tolist(),
+        pl = place(c, e, t, al)
+        row = {"t": t.tolist(), "alpha": al.tolist(), "V": v,
+               "gradient": float(grad), "Hessian/1e-4": (1e4 * hs[:4]).round(2).tolist(),
                "roots by simple factor": sorted(len(z) for z in fr.factors(
                    fr.gauge_roots(c, c.model(pl)), c.gi)),
                "hypers [lowest mass^2, M, |FI|]": {f"{a}, {b}": z for (a, b), z in sorted(
                    test(c, e, pl, t, al, m).items())}}
         out.append(row)
-        print("  ", json.dumps(row), flush=True)
+        print("  ", json.dumps({k: z for k, z in row.items() if k not in ("t", "alpha")}),
+              flush=True)
+        save(**{tag + " scan": out})
     print(tag, "valleys or saddles", len(out), dict(bad))
-    save(**{tag + " scan": out})
+
+
+def deep(folder, tag, m=.3162, g2s=(.1, .25, .5), starts=60):
+    """The scalars of the brane and of every light hypermultiplet together, at each valley of the
+    scan: local minima from small random vevs, signs of all the masses there. Cartan D-terms and
+    one-loop masses, no F-terms, moduli fixed."""
+    c, w = p23.get(folder, tag)
+    keep, mp.get = mp.get, lambda _: (c, w)
+    e = en.Energy(Path(folder) / p23.TAGS.get(tag, tag))
+    mp.get = keep
+    for n, row in enumerate(json.loads(OUT.read_text())[tag + " scan"]):
+        t, al = np.array(row["t"]), np.array(row["alpha"])
+        pl = place(c, e, t, al)
+        st = fs.light_states(c, c.model(pl))
+        x, gi, roots = build(c, e, pl, st), st.gi, fr.gauge_roots(c, c.model(pl))
+        jv.arrays(x)
+        a, b = local(st)
+        brane = [(st.S[i], 0 if i in x.terms[0] else 1) for i in x.id]
+        n0, q = len(brane), [z["q"] for z, _ in brane]
+        end, mass = [k for _, k in brane], [0.] * n0
+        name = [fs.name(z) for z, _ in brane]
+        for z in chirals(st):
+            q, end, mass, name = [*q, z["q"]], [*end, 2], [*mass, 0.], [*name, fs.name(z)]
+        near = {}
+        for p, v, h in hypers(c, e, pl)[0]:
+            ph = (np.dot(v, al) + h + 1) % 2 - 1
+            m2 = float(np.dot(v, t)**2 + (ph * m)**2)
+            if 1e-9 < m2 < .3:
+                near[p, round(m2, 6)] = m2
+        known = {vm.key(z["q"]): fs.name(z) for z in st.S}
+        for (p, _), m2 in near.items():
+            q, end, mass = [*q, np.array(p) / 6], [*end, 2], [*mass, m2]
+            name.append(known.get(p, "?"))
+        q, end, mass, name = (np.array(z) for z in (q, end, mass, name))
+        s0, s1, sb = ((end == k).astype(float) for k in range(3))
+        A = (q @ gi @ q.T) * (np.outer(s0 + s1, s0 + s1) + np.outer(sb, s0 - s1)
+                              + np.outer(s0 - s1, sb) + np.outer(sb, sb))
+        lin = np.where(end == 2, q @ gi @ (a - b), q @ gi @ (a + b))
+        lin[:n0] += jv.soft(x, t, al, m)
+        lin[n0:] += [4 * UNIT * vm.loop(0, 0, m) * casimir(z, gi, roots) for z in q[n0:]]
+        row["with 5D scalars"] = {}
+        for g2 in g2s:
+            li, rng, found = lin + mass * UNIT / g2, np.random.default_rng(0), {}
+            for _ in range(starts):
+                f = rng.normal(size=len(q)) * rng.choice([.03, .3, 1.])
+                r = minimize(lambda f, li=li, A=A: ((f * f) @ A @ (f * f) / 2 + li @ (f * f),
+                                               2 * f * (A @ (f * f) + li)), f, jac=True,
+                             method="L-BFGS-B", options={"maxiter": 3000})
+                v = r.x**2
+                if v.max() > 200 or not np.isfinite(r.fun):
+                    found["runaway"] = found.get("runaway", 0) + 1
+                    continue
+                on = v > 1e-3
+                k = round(float(r.fun), 1), " ".join(sorted(set(name[on]) - {"N"})) or "neutral"
+                found[str(k)] = [found.get(str(k), [0])[0] + 1, round(float((A @ v + li)[
+                    ~on].min()), 2), [[int(z), str(y), round(float(u), 2)] for z, y, u in zip(
+                        end[on], name[on], v[on], strict=True)][:8]]
+            row["with 5D scalars"][str(g2)] = found
+            print(tag, n, f"V {row['V']:.3e} g2 {g2} origin {li.min():.2f}", json.dumps(found),
+                  flush=True)
+        old = json.loads(OUT.read_text())
+        old[tag + " scan"][n] = row
+        save(**old)
 
 
 if __name__ == "__main__":
@@ -263,5 +357,7 @@ if __name__ == "__main__":
         valley(folder, rest[0])
     if what == "flow":
         flow(folder, rest[0])
+    if what == "deep":
+        deep(folder, rest[0])
     if what == "scan":
         scan(folder, rest[0], *map(int, rest[1:]))

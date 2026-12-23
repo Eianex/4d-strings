@@ -612,7 +612,8 @@ def vacuum(m, mass, rows):
                  options={"maxiter": 20000, "ftol": 1e-14, "gtol": 1e-8})
     U = np.array([m.gi @ m.trace, fi.U1["W"], fi.U1["B-L"], fi.U1["6Y"]]).T
     return r.fun, {"vevs": {rows[k][0]: round(float(w), 2) for k, w in enumerate(r.x) if w > .01},
-                   "V": round(float(r.fun), 1), "left on T, W, B-L, 6Y": (r.x @ q @ U).round(2).tolist()}
+                   "V": round(float(r.fun), 1),
+                   "left on T, W, B-L, 6Y": (r.x @ q @ U).round(2).tolist()}
 
 
 def deepest(m, mass, tries=12, seed=0):
@@ -639,13 +640,14 @@ def deepest(m, mass, tries=12, seed=0):
 def report():
     m = fi.model()
     mass, groups = masses(m), multiplets(m)
-    print("units g_a^2 M_s^2/(48 pi^2), g_a = coupling of SU(3): twice the numbers in units of g^2")
+    print("units g_a^2 M_s^2/(48 pi^2), g_a the coupling of SU(3): twice those in units of g^2")
     print("scalar  sector weights 6Y    T   W  B-L    pole  smooth  (y>3)    m^2")
     for i, v in sorted(mass.items(), key=lambda t: t[1]["m2"]):
         s = m.S[i]
         print(f"{i:5d} {s['k']!s:8s} {len(groups[i]):2d}x {s['Y']:3d} "
               f"{s['q'] @ m.gi @ m.trace:5.0f} {s['q'] @ fi.U1['W']:4.0f} "
-              f"{s['q'] @ fi.U1['B-L']:5.2f} {2 * v['pole']:7.1f} {2 * v['smooth']:7.1f} "
+              f"{s['q'] @ fi.U1['B-L']:5.2f} "
+              f"{2 * v['pole']:7.1f} {2 * v['smooth']:7.1f} "
               f"{2 * v['tail']:6.1f}+-{2 * v['tail error']:.1f} {2 * v['m2']:7.1f}")
     neutral = [(i, i) for i in mass if i in m.neutral]
     print("neutral only:", vacuum(m, mass, neutral)[1])

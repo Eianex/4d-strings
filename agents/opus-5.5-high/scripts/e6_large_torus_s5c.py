@@ -384,20 +384,24 @@ def main(args):
             kinds.setdefault(sign, []).append(i)
         for (c, light, _, _), ids in kinds.items():
             z = ps[ids[0]][1]
+            if light != "[]":                        # extra charged matter on the whole line: out
+                rows.append({"class": name, "covolume": c, "planes": len(ids), "first": ids[0],
+                             "charged states massless on the line": light})
+                print(rows[-1], flush=True)
+                continue
 
             def gap(x, z=z):
                 r = th.compare(*t.thresholds(t.cusp(z, math.exp(x)))[0], th.CASES[1:])
                 r = r[th.CASES[1]]
                 return (r["alpha_3(M_Z)"] if r else .2) - .118
-            key = name, c, light != "[]"
+            key = name, c
             if key not in start:
                 start[key] = math.exp(brentq(gap, math.log(.3 * c), math.log(3 * c), xtol=.02))
             area = start[key]
             m = t.cusp(z, area)
             y = entries(m, (2, 5))
             rows.append({"class": name, "covolume": c, "planes": len(ids), "first": ids[0], "A":
-                         area, "charged states massless on the line": light, "|l|":
-                         abs(source.value(m)), "I of Q124 u147, Q195 u159": y,
+                         area, "|l|": abs(source.value(m)), "I of Q124 u147, Q195 u159": y,
                          "ratio": min(y) / max(y)})
             print(rows[-1], flush=True)
     note("planes, A fitted to alpha_3 = 0.118 (exotics equal at M_s)", rows)

@@ -460,7 +460,7 @@ def fit_tower(x, tau, r, nc=8):
     f = sum(evaluate(x, p, z)[0] for p in parts(tau) if p.m or p.n)
     f = f.reshape(len(r), nc, -1).mean(1).real * r[:, None]**2
     ext, out = r[:, None]**np.r_[x.powers[0][[0, 2]] - 2, 2., 4.], []
-    for j in np.flatnonzero(x.other):
+    for j in np.flatnonzero(abs(x.other) > 1e-6):
         fits = []
         for m in np.arange(.1, 1.6, .02):
             A = np.c_[tower(m * r, x.y2s[0])[1], ext]

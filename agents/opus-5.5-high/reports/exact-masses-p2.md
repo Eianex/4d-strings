@@ -78,7 +78,7 @@ Si el FI es T₀ + T₁, debe salir Σⱼ Cⱼ = −3 q·T_otro/(2F π² τ₂).
 
 | | 248 | 251 | 256 | 264 | 314 | Esperado |
 |---|---:|---:|---:|---:|---:|---:|
-| \|Σ C / q·T_otro\| | 396 | 397 | 387 | 398 | 400 | 395 |
+| \|Σ C / q·T_otro\| | 396 | 398 | 393 | 398 | 399 | 395 |
 
 Los cuatro escalares con q·T_otro = 0 no tienen torre. **Es la primera comprobación con una amplitud de un lazo de que un escalar de un extremo siente T₀ + T₁.** *numerical*
 
@@ -112,7 +112,7 @@ La función de dos puntos en el toro **sí es factible** con resultados conocido
 ## 7. Títulos propuestos para el registro
 
 1. *In model P2 the exact one-loop string one-point functions give the massless 5D scalars the pole mass q.(T_0 − T_1) up to corrections that vanish with m_3/2: −16.80 (neutral) and −4.42 (coloured) at m_3/2 = 0.316 M_s, in units g² M_s²/(48 pi²).*
-2. *The torus two-point function of a theta³ scalar of P2 contains the Fayet-Iliopoulos term of the opposite end, through the tower of the light circle at z → 0, with the coefficient of T_0 + T_1 within 2 %.*
+2. *The torus two-point function of a theta³ scalar of P2 contains the Fayet-Iliopoulos term of the opposite end, through the tower of the light circle at z → 0, with the coefficient of T_0 + T_1 within 1.2 %.*
 3. *Theta³ scalars of P2: the leading formula in m_3/2 agrees with the torus integral within 0.5 for charged and 2 for neutral scalars up to m_3/2 = 0.349 M_s; tail beyond tau_2 = 2.36 modelled.*
 
 ## 8. Siguiente paso exacto

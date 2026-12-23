@@ -26,6 +26,8 @@ import sys
 from pathlib import Path
 from types import SimpleNamespace
 
+import e6_fi_2532 as fi
+import e6_fi_readings as fr
 import e6_fi_search as fs
 import e6_no_susy as ns
 import e6_parent_first as pf
@@ -358,55 +360,168 @@ def points(tau, start=.13, nb=6):
     return zs, ws
 
 
-def integral(x, tau, start=.13, rad=(.06, .08, .105, .13, .16, .2, .24), nc=8, cache=None):
-    """tau_2 int d^2z of the two-point function: (M, q), and the pieces."""
+RAD = (.008, .02, .04, .06, .08, .105, .13, .16, .2, .24)
+
+
+def integral(x, tau, start=.13, rad=RAD, nc=8, cache=None):
+    """tau_2 int d^2z of the two-point function: (M, q). The parts with an odd power of theta are
+    kept apart by the 2-torsion point 1/2, tau/2, (1 + tau)/2 (theta_2, theta_4, theta_3)."""
     zs, ws = points(tau, start)
     r, ph = np.array(rad), np.exp(2j * PI * (np.arange(nc) + .5) / nc)
     z = sm.reduce(np.r_[zs, (r[:, None] * ph).ravel()], tau)
-    even = odd = 0
+    out = [0, 0, 0, 0]
     for p in parts(tau):
-        v = evaluate(x, p, z)
-        even, odd = (even, odd + v) if p.m or p.n else (even + v, odd)
+        # shift of z in units of 1 and tau, modulo 2
+        j = (p.m, p.n) if p.w == 1 else ((p.m * round((p.w - tau).real) - p.n) % 2, p.m)
+        out[j[0] + 2 * j[1]] += evaluate(x, p, z)
+    data = tau, zs, ws, r, ph, start, out[0], np.array(out[1:])
     if cache:
-        cache.write_bytes(pickle.dumps((tau, zs, ws, r, ph, start, even, odd)))
-    return assemble(x, tau, zs, ws, r, ph, start, even, odd)
+        cache.write_bytes(pickle.dumps(data))
+    return assemble(x, *data)[0]
 
 
-def assemble(x, tau, zs, ws, r, ph, start, even, odd, powers=3):
+def tower(kr, y2, n=80):
+    """sum_k (-1)^k (kr)^(4 k^2 y2), k >= 1, and r d/dr of it."""
+    k = np.arange(1, n)
+    e = 4 * k**2 * float(sp.Rational(y2))
+    a = (-1.)**k * np.asarray(kr)[..., None]**e
+    return a.sum(-1), (a * e).sum(-1)
+
+
+def assemble(x, tau, zs, ws, r, ph, start, even, odd, other=None, powers=8, rmax=.14, ridge=1e-5):
     """Outside the disc by quadrature after subtracting the poles with wp (sm.disc); inside with
-    the powers of |z|: 0, 2, 4 for the parts without theta, p^2 - 4 for those with it."""
-    n, out = len(zs), []
-    for M in range(len(x.y2s)):
-        a, b = even[M], odd[M]
-        ca, cb = (v[n:].reshape(len(r), len(ph), -1) for v in (a, b))
+    the powers of |z|. Even part: 0, 2, 4. Odd parts: p^2 - 4 of the massive null vectors and
+    0, 2, 4, and the tower of the light circle
+        sum_j C_j sum_k (-1)^k e_k (mu_j r)^(e_k) / r^2, e_k = 4 k^2 y_n^2, mu_j = pi |theta_j|^2/8,
+    with C_j the same for all y_n. It carries the Fayet-Iliopoulos term of the other end, `other`
+    = the m^2 it gives, +-q.T_other: sum_j C_j = -3 other/(2 FACTOR pi^2 tau_2), because the sum
+    over k tends to -1/2. `fit_tower` checks this sum with
+    small |z|; here it is imposed, because the three terms are almost degenerate.
+    Returns the integral (M, q), its tower part and the largest misfit of r^2 f."""
+    n, ny, big = len(zs), len(x.y2s), r > .05
+    other = np.zeros(even.shape[-1]) if other is None else other
+    mu = [PI * abs(sm.th(a, b, 0, tau))**2 / 8 for a, b in ((.5, 0), (0, .5), (0, 0))]
+    on, k = r < rmax, powers + 3
+    nr, K = on.sum(), -3 * other / (2 * sm.FACTOR * PI**2 * tau.imag)
+    mean = odd.sum(0)[:, n:].reshape(ny, len(r), len(ph), -1).mean(2) * (r**2)[None, :, None]
+    mean = mean[:, on].reshape(ny * nr, -1)
+    T = np.array([np.concatenate([tower(m * r[on], y)[1] for y in x.y2s]) for m in mu])
+    A = np.zeros((ny * nr, 2 + ny * k))
+    A[:, 0], A[:, 1] = T[0] - T[2], T[1] - T[2]
+    ex = [np.r_[x.powers[M][:powers] - 2, 2., 4., 6.] for M in range(ny)]
+    for M in range(ny):
+        A[M * nr:(M + 1) * nr, 2 + M * k:2 + (M + 1) * k] = r[on][:, None]**ex[M]
+    rhs = mean - T.mean(0)[:, None] * K
+    sc = abs(A).max(0)
+    c = np.linalg.lstsq(A / sc, rhs, rcond=ridge)[0] / sc[:, None]
+    err = abs(A @ c - rhs).max()
+    C = K / 3 + np.array([c[0], c[1], -c[0] - c[1]])
+    light = np.array([2 * PI * sum(tower(m * start, y)[0] * z for m, z in zip(mu, C, strict=True))
+                      for y in x.y2s])
+    inside = np.array([2 * PI * (start**ex[M] / ex[M]) @ c[2 + M * k:2 + (M + 1) * k]
+                       for M in range(ny)])
+    out = []
+    for M in range(ny):
+        a, b = even[M], odd[:, M].sum(0)
+        ca = a[n:].reshape(len(r), len(ph), -1)
 
-        def harmonic(c, k):
-            return np.einsum("rkq,k->rq", c, ph**-k) / len(ph)
+        def harmonic(k, ca=ca):
+            return np.einsum("rkq,k->rq", ca, ph**-k) / len(ph)
         # near 0 the even part is R/|z|^4 + ...
         w4 = r[:, None]**4
-        R = np.linalg.lstsq(r[:, None]**np.array([0, 4., 6]), harmonic(ca, 0) * w4,
-                            rcond=None)[0][0]
-        g = np.linalg.pinv(r[:, None]**np.array([-2., 0, 2]))
+        R = np.linalg.lstsq(r[:, None]**np.array([0, 4., 6]), harmonic(0) * w4, rcond=None)[0][0]
+        w2 = r[:, None]**2
+        g = np.linalg.pinv(w2 * r[:, None]**np.array([-2., 0, 2]))
         c0 = sm.wp(1e-2 * np.exp(1j * PI * np.arange(8) / 4), tau).mean()
-        um = (g @ harmonic(ca, -2))[0] - R * np.conj(c0)
-        up = (g @ harmonic(ca, 2))[0] - R * c0
+        um = (g @ (harmonic(-2) * w2))[0] - R * np.conj(c0)
+        up = (g @ (harmonic(2) * w2))[0] - R * c0
 
         def singular(z, R=R, um=um, up=up):
             p = sm.wp(z, tau)[..., None]
             return abs(p)**2 * R + p * um + np.conj(p) * up
         pe = np.array([0., 2, 4])
-        ke = np.linalg.lstsq(r[:, None]**pe, (ca - singular(r[:, None] * ph)).mean(1),
+        ke = np.linalg.lstsq(r[big, None]**pe, (ca - singular(r[:, None] * ph)).mean(1)[big],
                              rcond=None)[0]
-        po = np.r_[x.powers[M][:powers] - 4, 0., 2.]
-        w = r[:, None]**1.5
-        ko = np.linalg.lstsq(r[:, None]**po * w, harmonic(cb, 0) * w, rcond=1e-9)[0]
+        out.append(ws @ (a[:n] + b[:n] - singular(zs)) - R * PI**2 / tau.imag
+                   + 2 * PI * (start**(pe + 2) / (pe + 2)) @ ke)
+    y = tau.imag
+    return y * (np.array(out) + inside + light), y * light, err
 
-        def inside(p, k):
-            return 2 * PI * (start**(p + 2) / (p + 2)) @ k
-        out.append(tau.imag * (ws @ (a[:n] + b[:n] - singular(zs)) - R * PI**2 / tau.imag
-                               + inside(pe, ke) + inside(po, ko)))
-    return np.array(out)
 
+def fit_tower(x, tau, r, nc=8):
+    """Sum of C_j over q.T_other measured at small |z| at the smallest y_n, with one effective mu,
+    for the scalars `x.other`; the expected value is -3/(2 FACTOR pi^2 tau_2)."""
+    ph = np.exp(2j * PI * (np.arange(nc) + .5) / nc)
+    z = (r[:, None] * ph).ravel()
+    f = sum(evaluate(x, p, z)[0] for p in parts(tau) if p.m or p.n)
+    f = f.reshape(len(r), nc, -1).mean(1).real * r[:, None]**2
+    ext, out = r[:, None]**np.r_[x.powers[0][[0, 2]] - 2, 2., 4.], []
+    for j in np.flatnonzero(x.other):
+        fits = []
+        for m in np.arange(.1, 1.6, .02):
+            A = np.c_[tower(m * r, x.y2s[0])[1], ext]
+            c = np.linalg.lstsq(A, f[:, j], rcond=None)[0]
+            fits.append((abs(A @ c - f[:, j]).max(), c[0] / x.other[j]))
+        out.append((x.ids[j], round(min(fits)[1], 1)))
+    return out, -3 / (2 * sm.FACTOR * PI**2 * tau.imag)
+
+
+# ------------------------------------------------------------------ one-point functions
+
+class _Lazy(dict):
+    """Frames of the lattices without moduli only: the others have no rational frame here."""
+
+    def __missing__(self, k):
+        self[k] = ve.Frame(self.lat[k])
+        return self[k]
+
+
+class _Vacuum(ve.Vacuum):
+    def __init__(self, split):
+        keep, ve.Frame = ve.Frame, lambda lat: None
+        try:
+            super().__init__(split)
+        finally:
+            ve.Frame = keep
+        self.frame_of = _Lazy()
+        self.frame_of.lat = {id(z): z for z in split.orb.lats.values()}
+
+
+class _Insertion(fi.Insertion):
+    def constant(self, tau, susy=False):
+        """Without the orbit of (0, 0, 2, 0): N = 2 supersymmetric, two fermion zero modes."""
+        out, skip = 0, set(self.mod.moving)
+        for p, (rep, word) in self.vac.table.items():
+            if p not in skip and rep != (0, 0, 2, 0):
+                out = out + self.blind(rep, ve.act(word, tau))
+        return out / 12
+
+
+def tadpoles(folder, tag):
+    """{y_n^2: (3, 14) matrix D}: (3/pi) int <J_A psi_i psibar_i>, planes 1, 2, 3, basis of I."""
+    c, w = child(folder, tag)
+    c.model(w)
+    ins, out = _Insertion(_Vacuum(ns.Split(*pf.engine(c)))), {}
+    tad = fi.Tadpole(ins, 5, 8)
+    for y in Y2:
+        c.model(at(c, w, y))
+        out[y] = tad(Glue.point(ins.mod, c.space))[0]
+    return out
+
+
+def local(s):
+    """(T_0, T_1): local traces of the ends and the massless chiral 5D scalars, as in
+    e6_bulk_scalars.py; s = e6_valley_p_masses.Soft."""
+    x = s.s
+    chi = [b for b in x.S if b["a"] % 2 == 0 and abs(b["L"][22]) < 1e-9
+           and b["L"][20:].sum() < 0]
+    z = sum(b["q"] * b["n"] for b in chi)
+    f = sum(b["q"] * b["n"] for b in x.F if b["a"] % 2 == 0)
+    e = [sum(x.S[i]["q"] * x.S[i]["n"] for i in s.terms[k]) for k in (0, 1)]
+    return e[0] + (z + f) / 2, e[1] + (f - z) / 2, chi
+
+
+# ------------------------------------------------------------------ fundamental domain
 
 CUT = 4.
 

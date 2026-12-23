@@ -15,8 +15,8 @@ a class with more fields than bars keeps light fields with a component along eac
 search: a node is (A, K), the largest D-flat set still open and the fields kept. If a light contact
 is in span(A), one of the fields of a set C with the contact in span(K + C) must go: one branch per
 field of C, plus one with C kept. A field without which no flat set in A has the kept fields and all
-the masses is kept too. Cut if some pair stays massless in A, or if the contact is in
-span(K) and its light leg cannot be paired in any subset. AN = 0 or 1 (anomalous D-term).
+the masses is kept too. Cut if some pair stays massless in A, or if the contacts in
+span(K) cannot all lose a leg to the pairs. AN = 0 or 1 (anomalous D-term).
 """
 
 import itertools
@@ -154,8 +154,8 @@ class Labels:
         raise AssertionError
 
     def flat(self, sub, an=0):
-        """The largest D-flat subset (indices in `fields`) of sub. The supports of the solutions found
-        so far are kept: only the fields that they leave uncovered need a linear program."""
+        """The largest D-flat subset (indices in `fields`) of sub. The supports of the solutions
+        found so far are kept: only the fields that they leave uncovered need a linear program."""
         sub = tuple(int(k) for k in sub)
         pool, a = self.pool.setdefault(an, set()), sum(1 << k for k in sub)
         on = 0
@@ -208,47 +208,70 @@ def light(g, sp):
     return out
 
 
-def characters(g, order, chunk=100000):
-    """Characters of the given order that allow all the masses and forbid the contacts, and for
-    each: do the D-flat vevs neutral under it give all the masses?"""
+def tables(g, order, chunk=100000):
+    """Yields the characters of a given order that allow all the masses, as rows of values on the
+    generators, with the residues of the light fields. Order 6 is built from orders 2 and 3."""
     n, at = order, {k: np.array(v) for k, v in g.at.items()}
-    val = [[x for x in range(n) if x * d % n == 0] if d else range(n) for d in g.mod]
-    total, count, seen, result = int(np.prod([len(v) for v in val])), Counter(), set(), Counter()
-    vev = np.array([at["s", i] for i in g.fields])
 
     def table(chi, k):
         v = (np.array([at[k, i] for i in g.m.f[k]]) @ chi.T).T % n
         return (v[:, :, None] == np.arange(n)).sum(1)
-    for start in range(0, total, chunk):
-        k, cols = np.arange(start, min(total, start + chunk)), []
-        for v in val:
-            cols.append(np.array(v)[k % len(v)])
-            k = k // len(v)
-        chi = np.stack(cols, 1)
-        a = {k: table(chi, k) for k in LIGHT}
-        b = {k: table(chi, k + "b") for k in PAIRS}
-        ok = np.all([(b[k] <= a[k]).all(1) for k in PAIRS], 0)
-        on = {k: a[k] > b.get(k, 0) for k in LIGHT}
-        count["masses allowed"] += int(ok.sum())
-        some, every, r = np.zeros(len(chi), bool), ok.copy(), np.arange(len(chi))
+
+    def source():
+        if order == 6:
+            two, three = (np.vstack([c for c, _ in tables(g, k)]) for k in (2, 3))
+            total = len(two) * len(three)
+            for start in range(0, total, chunk):
+                k = np.arange(start, min(total, start + chunk))
+                yield (3 * two[k // len(three)] + 4 * three[k % len(three)]) % 6
+            return
+        val = [[x for x in range(n) if x * d % n == 0] if d else range(n) for d in g.mod]
+        total = int(np.prod([len(v) for v in val]))
+        for start in range(0, total, chunk):
+            k, cols = np.arange(start, min(total, start + chunk)), []
+            for v in val:
+                cols.append(np.array(v)[k % len(v)])
+                k = k // len(v)
+            yield np.stack(cols, 1)
+    for chi in source():
+        a, b = {}, {}
+        for k in ("e", "d", "L"):                          # drop the bad ones as soon as possible
+            a[k], b[k] = table(chi, k), table(chi, k + "b")
+            ok = (b[k] <= a[k]).all(1)
+            chi = chi[ok]
+            a, b = ({x: y[ok] for x, y in z.items()} for z in (a, b))
+        a |= {k: table(chi, k) for k in ("Q", "u")}
+        yield chi, {k: a[k] > b.get(k, 0) for k in LIGHT}
+
+
+def characters(g, order):
+    """Characters of the given order that allow all the masses and forbid the contacts, and for
+    each: do the D-flat vevs neutral under it give all the masses?"""
+    n, at = order, {k: np.array(v) for k, v in g.at.items()}
+    count, seen, result, t0 = Counter(), set(), Counter(), time.time()
+    vev = np.array([at["s", i] for i in g.fields])
+    for chi, on in tables(g, order):
+        count["masses allowed"] += len(chi)
+        some, every, r = np.zeros(len(chi), bool), np.ones(len(chi), bool), np.arange(len(chi))
         for op, (ks, sg) in g.ops.items():
             cur = np.zeros((len(chi), n), bool)
             cur[r, (chi @ at["op", op]) % n] = True
             for k, z in zip(ks, sg, strict=True):
                 cur = np.any([on[k][:, [v]] & np.roll(cur, z * v, axis=1) for v in range(n)], 0)
-            free = ok & ~(cur[:, 0] | cur[r, -(chi @ at["n"]) % n])
-            count["masses, no " + op] += int(free.sum())
+            free = ~(cur[:, 0] | cur[r, -(chi @ at["n"]) % n])
+            count["no " + op] += int(free.sum())
             some, every = some | free, every & free
-        count["masses, none of the four"] += int(every.sum())
-        for c in chi[some]:
-            seen.add(tuple(np.flatnonzero((vev @ c) % n == 0).tolist()))
+        count["none of the four"] += int(every.sum())
+        neutral = (vev @ chi[some].T).T % n == 0
+        seen |= {x.tobytes() for x in np.unique(np.packbits(neutral, axis=1), axis=0)}
     for s in seen:
+        s = np.flatnonzero(np.unpackbits(np.frombuffer(s, np.uint8))[:len(g.fields)])
         for an in (0, 1):
             fl = g.flat(s, an)
             result[f"AN = {an}: " + ("not flat" if not fl else "flat, no masses" if light(
                 g, Span(g, fl)) is None else "FLAT WITH MASSES")] += 1
-    print("order", n, "characters", total, dict(count), "| distinct neutral sets of the characters "
-          "that forbid some contact", len(seen), dict(result), flush=True)
+    print("order", n, dict(count), "| distinct neutral sets of the characters that forbid some "
+          "contact", len(seen), dict(result), round(time.time() - t0), "s", flush=True)
 
 
 def search(g, op, an, seconds):
@@ -282,6 +305,24 @@ def search(g, op, an, seconds):
             masses[b] = light(g, span(b)) is not None
         return masses[b]
 
+    def fits(info, k, heavy):
+        """Can all the fields `heavy` of kind k be paired inside their classes?"""
+        c = Counter(info[k][i][0] for i in heavy)
+        bars = {z[0]: z[2] for z in info[k].values()}
+        return all(y <= bars[x] for x, y in c.items())
+
+    def avoidable(info, danger):
+        """Can pairs make heavy at least one leg of every contact of `danger`?"""
+        if len(legs) == 1:
+            return fits(info, legs[0], {z[0] for z in danger})
+        first = sorted({z[0] for z in danger})
+        for n in range(len(first) + 1):
+            for heavy in itertools.combinations(first, n):
+                if fits(info, legs[0], heavy) and fits(
+                        info, legs[1], {z[1] for z in danger if z[0] not in heavy}):
+                    return True
+        return False
+
     def missing(a, x, kept):
         c = [k for k in a if k not in kept]
         step = max(1, len(c) // 2)
@@ -296,18 +337,20 @@ def search(g, op, an, seconds):
             if step == 1:
                 return c
             step //= 2
-    stack, seen = [(flat(tuple(range(len(g.fields)))), ())], set()
+    stack, seen = [(flat(tuple(range(len(g.fields)))), (), 1.)], set()
+    share = 0.
     while stack:
         if time.time() - t0 > seconds:
             print(op, "AN", an, "OPEN after", stat["nodes"], "nodes", dict(stat))
             return None
-        a, kept = stack.pop()
+        a, kept, part = stack.pop()
+        share += part                                   # share of the tree closed, for information
         if (a, kept) in seen or not a:
             continue
         seen.add((a, kept))
         stat["nodes"] += 1
         if stat["nodes"] % 1000 == 0:
-            print("  ", dict(stat), len(stack), round(time.time() - t0), flush=True)
+            print("  ", dict(stat), len(stack), f"{share:.2e}", round(time.time() - t0), flush=True)
         sa, sk = span(a), span(kept)
         info = light(g, sa)
         if info is None:
@@ -318,7 +361,7 @@ def search(g, op, an, seconds):
         if forced:
             kept = tuple(sorted((*kept, *forced)))
             sk = span(kept)
-        free, fixed, dead, danger = [], [], False, set()
+        free, fixed, danger = [], [], set()
         for x, sets in contact.items():
             on = [z for z in sets if all(info[k][i][1] > info[k][i][2]
                                          for k, i in zip(legs, z, strict=True))]
@@ -326,15 +369,10 @@ def search(g, op, an, seconds):
                 continue
             if sk.has(x):
                 fixed.append(x)
-                dead |= any(all(info[k][i][2] == 0 for k, i in zip(legs, z, strict=True))
-                            for z in on)
-                danger |= {z[0] for z in on if len(legs) == 1}
+                danger |= set(on)
             else:
                 free.append(x)
-        if danger:                   # all these legs must be paired, inside their classes of A
-            c = Counter(info[legs[0]][i][0] for i in danger)
-            bars = {z[0]: z[2] for z in info[legs[0]].values()}
-            dead |= any(y > bars[x] for x, y in c.items())
+        dead = danger and not avoidable(info, danger)
         if dead:
             stat["contact unavoidable"] += 1
             continue
@@ -349,12 +387,15 @@ def search(g, op, an, seconds):
         else:
             stat["contact at a leaf"] += 1
             continue
+        share -= part
+        new = []
         for k in cut:
             b = tuple(x for x in a if x != k)
             if possible(b, kept):
-                stack.append((flat(b), kept))
+                new.append((flat(b), kept))
             kept = tuple(sorted((*kept, k)))
-        stack.append((a, kept))
+        new.append((a, kept))
+        stack += [(*x, part / len(new)) for x in new]
     print(op, "AN", an, "NO SUCH SET (complete):", dict(stat), round(time.time() - t0), "s")
     return False
 

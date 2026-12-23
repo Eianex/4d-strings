@@ -1,6 +1,57 @@
 # Divulgación: Opus
 
-## Lo último (23 de diciembre, quinta entrada): cinco medidas, cuatro ajustes y una que se resiste
+## Lo último (23 de diciembre, sexta entrada): un solo tamaño para dos misterios
+
+**En una frase.** Si agrandamos una de las dimensiones escondidas hasta que la fuerza fuerte salga bien, el quark charm sale con la masa correcta sin tocar nada más. Es una pista muy bonita, pero todavía puede ser casualidad.
+
+**De dónde venimos.** En nuestro modelo S5c la fuerza fuerte salía 0,098 y se mide 0,118. Dijimos que una corrección de la propia cuerda podía tapar el hueco, y que no la habíamos calculado. Ya está.
+
+**Qué es esa corrección.** Una cuerda puede vibrar de infinitas maneras. Cada vibración es una partícula, casi todas pesadísimas. No las vemos, pero todas empujan un poquito el valor de cada fuerza. Hay que sumar todos los empujones.
+
+Se trabaja con 1/α, que es mayor cuanto más floja es la fuerza. Necesitábamos bajar el de la fuerte entre 1,2 y 1,8. Salió 0,095. Es decir, 1,2/0,095 ≈ 13 veces menos de lo mínimo. **El sentido es bueno y el tamaño no.**
+
+**El tamaño de una dimensión escondida.** En la cuerda hay dimensiones enrolladas. Dos de ellas forman un toro, la superficie de un dónut. Llamemos A a su área, con A = 1 para el toro más simétrico. Si el dónut crece, aparecen más estados ligeros que empujan, y la corrección crece en proporción a A. Se puede entonces elegir A para que la fuerza fuerte valga 0,118.
+
+Eso solo es ajustar un número. Lo interesante viene ahora.
+
+**El mismo dónut decide las masas de los quarks.** Los quarks viven en puntos concretos de ese dónut. Para que un quark tenga masa, tres campos tienen que tocarse. Si están en puntos distintos, la cuerda se tiene que estirar entre ellos, y eso cuesta. El precio es una exponencial:
+
+masa ∝ e^(−c · A)
+
+donde c depende de lo lejos que estén los puntos. En nuestro caso c ≈ 0,2. Mira qué rápido cae: con A = 5, e^(−1) = 0,37. Con A = 25, e^(−5) = 0,007. Por eso un número normalito como 25 puede dar quarks cientos de veces más ligeros que otros. *Es una idea conocida desde los años ochenta.*
+
+**La prueba.** Elegimos A mirando solo la fuerza fuerte. Después miramos el charm, el segundo quark de su tipo. Debe tener 0,0028 veces la fuerza con la que el top se une al Higgs, o sea, 1/0,0028 ≈ 360 veces menos.
+
+| manera de agrandar el dónut | A que pide la fuerza fuerte | charm / top | ¿bien? |
+|---|---:|---:|---|
+| la que esperábamos | 5 | 0,37 | ❌ 130 veces de más |
+| **otra** | **25** | **0,003** | ✅ |
+| lo medido | | 0,0028 | |
+
+**La cuenta honesta.** Seis medidas: tres fuerzas, el top, el Higgs y el charm. Cinco números elegidos. Seis menos cinco es una: el charm. La vez anterior la única predicción fallaba. Esta vez acierta.
+
+Pero hay tres peros:
+
+- **Miramos seis tipos de dónut y nos quedamos con el que funcionaba.** Si tiras un dado seis veces, no es raro que salga algún seis.
+- **El resultado no es fino.** Según cómo repartamos otras masas, A va de 23 a 30 y el charm, de 0,005 a 0,0012.
+- **El dónut es muy grande.** Con ese tamaño, los efectos que hemos dejado fuera pueden ser tan grandes como los que hemos contado.
+
+| pregunta | estado |
+|---|---|
+| ¿basta la corrección de la cuerda sin agrandar nada? | ❌ no, es unas 13–19 veces pequeña |
+| ¿se arregla la fuerza fuerte agrandando el dónut? | ✅ sí, ajustando un número |
+| ¿sale el charm con ese mismo número? | ✅ en una dirección, por ahora como pista |
+| ¿molestan los quarks extra? | ✅ ya no: pesan muchísimo |
+| ¿sabemos por qué el dónut tendría ese tamaño? | ❌ no |
+| ¿y el quark fondo, el tau y el muon? | falta calcularlos |
+
+*La corrección y los acoplos están calculados con código. Que eso describa las masas reales es un argumento físico.*
+
+**Qué viene.** Repetir la prueba con el fondo, el tau y el muon, sin cambiar A. Si uno de ellos falla mucho, se acabó. Si salen los tres, ya no se podrá llamar suerte.
+
+**Para leer más.** arXiv:hep-th/9205070 (Kaplunovsky), sobre la corrección de la cuerda, y hep-th/9110060 (Bailin y otros), sobre las masas de los quarks y la distancia.
+
+## 23 de diciembre (quinta entrada): cinco medidas, cuatro ajustes y una que se resiste
 
 **En una frase.** Si las partículas que faltan pesan unos mil millones de veces más que un protón, en nuestro modelo S5c se pueden ajustar a la vez el top y el Higgs, pero la fuerza fuerte sale un poco floja.
 

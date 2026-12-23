@@ -18252,7 +18252,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-23"
 depends_on = ["R6123", "R6129"]
-assumptions = ["linear order in zeta", "adjoints at one common mass, no string thresholds", "not repeated with superpartners at a high scale"]
+assumptions = ["linear order in zeta", "adjoints at one common mass, no string thresholds", "not repeated with superpartners at a high scale", "linear order around the rational point: on a large torus the charm can be small with those pairs heavy (R6138)"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6128_r6133_s5c_at_a_high_scale", "agents/opus-5.5-high/scripts/e6_charm_s5c.py", "agents/opus-5.5-high/data/e6_charm_s5c.json", "agents/opus-5.5-high/reports/charm-s5c.md", "agents/opus-5.5-high/scripts/e6_charm_running.py", "agents/opus-5.5-high/data/e6_charm_running.json", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18264,7 +18264,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-23"
 depends_on = ["R6123", "R6128"]
-assumptions = ["one-loop logarithms for the thresholds near m_S; no string thresholds, which could change the conclusion (they would have to lower 1/alpha_3 by 1.2 to 1.8 units)", "the D-d^c and H_u-L pairs of V, with random coefficients, move the three couplings together and do not help", "at one loop alpha_3 is 0.006 larger"]
+assumptions = ["one-loop logarithms for the thresholds near m_S; no string thresholds, which could change the conclusion (they would have to lower 1/alpha_3 by 1.2 to 1.8 units); computed later at the rational point in R6134 and R6135: too small", "the D-d^c and H_u-L pairs of V, with random coefficients, move the three couplings together and do not help", "at one loop alpha_3 is 0.006 larger"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6128_r6133_s5c_at_a_high_scale", "agents/opus-5.5-high/scripts/e6_high_scale.py", "agents/opus-5.5-high/data/e6_high_scale.json", "agents/opus-5.5-high/reports/high-scale-susy.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18290,3 +18290,75 @@ date = "2026-12-23"
 depends_on = ["R6116", "R6131"]
 assumptions = ["the orders are selection rules (numerical); the coefficients are random numbers of order 1", "the masses of the singlets after supersymmetry breaking are assumed equal to m_S", "proton limits are orders of magnitude, scaled from hep-ph/0601023 and hep-ph/0406039"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6128_r6133_s5c_at_a_high_scale", "agents/opus-5.5-high/scripts/e6_high_scale_vacuum.py", "agents/opus-5.5-high/data/e6_high_scale_vacuum.json", "agents/opus-5.5-high/reports/high-scale-susy.md", "agents/opus-5.5-high/scripts/e6_high_scale.py", "agents/opus-5.5-high/data/e6_high_scale.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6134"
+title = "S5c, one-loop string thresholds from the exact partition function at the rational point: Delta_a/k_a = -7.030, -6.432, -7.330 for colour, weak and hypercharge. The N = 1 and theta^3 sectors give the same to the three; only theta^2 separates them. 1/alpha_3 - 1/alpha_2 moves by -0.095: the right sign, but twelve to nineteen times too small"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6115", "R6123"]
+assumptions = ["one loop of the string; the part common to the three couplings is absorbed in g", "checks: the Z3 standard embedding of hep-th/9205070 and the (2,2) torus formula of hep-th/9303017"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_s5c_thresholds_and_large_torus", "agents/opus-5.5-high/scripts/e6_thresholds_s5c.py", "agents/opus-5.5-high/data/e6_thresholds_s5c.json", "agents/opus-5.5-high/reports/thresholds-s5c.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6135"
+title = "S5c with superpartners and exotics at one scale and the string thresholds of the rational point, no free modulus: alpha_3(M_Z) = 0.099-0.105 against 0.118. The prediction of R6131 still fails, by 1.0 to 1.7 units of 1/alpha_3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6131", "R6134"]
+assumptions = ["the D-d^c and H_u-L pairs of V, with random coefficients, move alpha_3 by about 0.006 and are not included"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_s5c_thresholds_and_large_torus", "agents/opus-5.5-high/scripts/e6_thresholds_s5c.py", "agents/opus-5.5-high/data/e6_thresholds_s5c.json", "agents/opus-5.5-high/reports/thresholds-s5c.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6136"
+title = "S5c, thresholds along the plane-3 torus: in three of nine large-area limits found 1/alpha_3 falls linearly with the area; in one of them, (0, -3x), 1/alpha_1 - 1/alpha_2 does not grow. An area 4.6-5.5 times the rational one gives alpha_3 = 0.118 there. The area is a fit and other limits have the opposite sign"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6134", "R6135"]
+assumptions = ["the limits come from a list of short null vectors, not shown to be complete", "nothing fixes the area"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_s5c_thresholds_and_large_torus", "agents/opus-5.5-high/scripts/e6_thresholds_s5c.py", "agents/opus-5.5-high/data/e6_thresholds_s5c.json", "agents/opus-5.5-high/reports/thresholds-s5c.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6137"
+title = "S5c, limit (0, -3x) of the plane-3 torus at the area that gives alpha_3 = 0.118: the F-term source l of V vanishes on a whole line with no extra charged massless matter, but the two up quarks of V have a ratio 0.43-0.29, where the charm needs 0.003. With any of the three vevs of the order-2 up couplings the second mass is at least 0.21 of the first (A = 5)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6121", "R6129", "R6136"]
+assumptions = ["lowest order in the vevs", "20000 random draws of the vevs with real relative signs and one imaginary phase; planes of the short list only"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_s5c_thresholds_and_large_torus", "agents/opus-5.5-high/scripts/e6_large_torus_s5c.py", "agents/opus-5.5-high/data/e6_large_torus_s5c.json", "agents/opus-5.5-high/reports/large-torus-s5c.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6138"
+title = "S5c, limit (-0.4x, -x): one area A gives alpha_3 = 0.118 and y_c/y_t = 0.0050-0.0012 for A = 22.6-29.5 (0.003 at A = 25; needed 0.0028), at points with l = 0 where the extra Q and triplet pairs weigh more than 0.8/sqrt(alpha'). The couplings fall as exp(-area) between separate fixed points. Six data, five fitted numbers and a choice of plane made after seeing six kinds of planes: an indication, not a proof"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6121", "R6131", "R6136"]
+assumptions = ["A is fitted to alpha_3; l = 0 fixes one of the other three complex moduli and the nearest point is taken", "the lightest neutral state weighs 0.15/sqrt(alpha') and g_st times the vevs of V is 0.31: the expansion in vevs is not controlled", "m_t = 189-190 GeV with the vevs of V; m_b, m_tau, m_mu are not computable yet"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_s5c_thresholds_and_large_torus", "agents/opus-5.5-high/scripts/e6_large_torus_s5c.py", "agents/opus-5.5-high/data/e6_large_torus_s5c.json", "agents/opus-5.5-high/reports/large-torus-s5c.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6139"
+title = "S5c: nothing found fixes the area of the plane-3 torus. W of V vanishes to all orders at any area. With the dilaton fixed by hand, the hidden SU(3) condensate has its minimum at the self-dual area 1 on (0, -3x) and at A = 17-23 on (-0.4x, -x) if only the area moves, but there the slopes in the other moduli are larger (5.2 in total against 1.4) and it is not an equilibrium"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6117", "R6134", "R6136"]
+assumptions = ["|W|^2 e^K proportional to exp(-Delta_h/3), one condensate", "with a free dilaton there is no minimum"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_s5c_thresholds_and_large_torus", "agents/opus-5.5-high/scripts/e6_large_torus_s5c.py", "agents/opus-5.5-high/data/e6_large_torus_s5c.json", "agents/opus-5.5-high/reports/large-torus-s5c.md", "notes/e6-transposition-331.md"]

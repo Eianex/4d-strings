@@ -1961,6 +1961,47 @@ Scripts: `e6_charm_s5c.py`, `e6_charm_running.py`. Informe: [`charm-s5c.md`](../
 
 Scripts: `e6_high_scale.py`, `e6_high_scale_vacuum.py`, `e6_top_recheck.py`. Informe: [`high-scale-susy.md`](../agents/opus-5.5-high/reports/high-scale-susy.md).
 
+## 80. R6134 a R6136: los umbrales de la cuerda de S5c
+
+**La pregunta.** La sección 79 necesita que la torre de estados pesados baje 1/α₃ respecto de 1/α₂ entre 1,2 y 1,8. ¿Lo hace?
+
+**En el punto racional, muy poco (R6134, R6135).** Con la función de partición exacta y la fórmula de Kaplunovsky (hep-th/9205070, errata hep-th/9205068):
+
+| sectores | Δ/k (color, débil, Y) |
+|---|---|
+| N = 1 | −3,254 las tres |
+| θ³ | −3,638 las tres |
+| θ² | −0,138; +0,460; −0,439 |
+| total | −7,030; −6,432; −7,330 |
+
+1/α₃ − 1/α₂ cambia −0,095. El signo es bueno y el tamaño, de 12 a 19 veces pequeño. α₃(M_Z) = 0,099–0,105 frente a 0,118. *numerical; el modelo Z₃ de referencia da b₃ − b₈ = 162 y Δ₃ − Δ₈ = 11,02, como el artículo.*
+
+**Con el toro grande (R6136).** Solo θ² depende de los módulos. Al crecer el área A, las diferencias crecen en proporción. De nueve direcciones halladas, tres suben α₃. Con x = A/6,93 o A/13,86, (δ₁ − δ₂, δ₃ − δ₂) crece como (0, −3x), (−0,4x, −x) y (+1,6x, −2x). En la primera, A = 4,6–5,5 da α₃ = 0,118. **El área está ajustada.**
+
+Script: `e6_thresholds_s5c.py`. Informe: [`thresholds-s5c.md`](../agents/opus-5.5-high/reports/thresholds-s5c.md).
+
+## 81. R6137 a R6139: una sola área para la fuerza fuerte y el charm
+
+**La prueba.** A sale de α₃. Con esa misma A se calculan ℓ (la fuente F de V) y los dos acoplos up de V, con la suma de red exacta en ese punto del toro.
+
+| | (0, −3x) | (−0,4x, −x) |
+|---|---|---|
+| A con α₃ = 0,118 | 4,6–5,5 | 22,6–29,5 |
+| ℓ = 0 | en toda la línea | a \|z\| ≈ 0,26 de la línea |
+| segundo up / primero | 0,43–0,29 | **0,0050–0,0012** |
+| medido, y_c/y_t | 0,0028 | 0,0028 |
+
+* **(0, −3x) queda descartada (R6137).** Con A = 5, ningún reparto de los tres vevs que acompañan a los acoplos up baja el segundo quark de 0,21 veces el primero. *numerical, 20 000 sorteos.*
+* **(−0,4x, −x) acierta (R6138).** El charm cae como exp(−0,2 A), porque sus campos están en puntos fijos separados. Los pares extra Q + Q̄ pesan más de 0,8/√α′, así que el choque de R6130 no aparece allí.
+* **La cuenta.** Seis datos: tres acoplos, m_t, m_h y m_c. Cinco números: m_S, g_st, tan β, |s s′| y A. Queda una predicción, m_c, y acierta. **Pero elegí el tipo de plano entre seis después de verlos.** *heuristic.*
+* **El punto débil.** El estado neutro más ligero pesa 0,15/√α′ y g_st por los vevs de V vale 0,31. Los órdenes siguientes pueden pesar lo mismo que el primero.
+* **Nada fija A (R6139).** Con el dilatón fijado a mano, el condensado oculto da un mínimo en A = 17–23 si solo se mueve A. Los otros módulos tienen más pendiente y lo deshacen. *heuristic.*
+* **Con V21**, el candidato de la rama `s5-vacua`, entran los seis acoplos up. En A = 25 y con vevs al azar el segundo quark va de 0,004 a 0,027 veces el top.
+
+*Corrección de marco:* los marcos derechos de `e6_thresholds_s5c.py` y `e6_charm_s5c.py` difieren en una reflexión. Las filas «ℓ·z = 0» del informe de umbrales usan z conjugado; el efecto allí es del 1–3 %.
+
+Script: `e6_large_torus_s5c.py`. Informe: [`large-torus-s5c.md`](../agents/opus-5.5-high/reports/large-torus-s5c.md).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -1973,4 +2014,4 @@ Scripts: `e6_high_scale.py`, `e6_high_scale_vacuum.py`, `e6_top_recheck.py`. Inf
 
 ## Siguiente paso
 
-(000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (00000) Los umbrales de la cuerda de S5c en los tres 1/α (sección 79), con los sectores N = 2 de θ² y θ³ en función de T y U del plano 3: hace falta que bajen 1/α₃ respecto de 1/α₂ entre 1,2 y 1,8 sin mover 1/α₁ − 1/α₂. Después, un vacío donde los dos pares Q + Q̄ de θ⁰ pesen por los vevs (sección 78). (0000) En S5, S5b y S5c (sección 74): elegir primero la simetría que protege el protón y buscar después vevs que la respeten. (000) El signo del término de Fayet–Iliopoulos en P (sección 73) y la masa² del eᶜ de (1,0) y del doblete de (3,1) con la integral completa del toro. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (00000) S5c en la dirección (−0,4x, −x) con A = 25 (sección 81): los acoplos Q dᶜ H_d s s′ y L eᶜ H_d s s′ de orden 2 con el H_d de θ⁴e(δ). ¿Salen m_b, m_τ y m_μ con la misma área? (0000) En S5, S5b y S5c (sección 74): elegir primero la simetría que protege el protón y buscar después vevs que la respeten. (000) El signo del término de Fayet–Iliopoulos en P (sección 73) y la masa² del eᶜ de (1,0) y del doblete de (3,1) con la integral completa del toro. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

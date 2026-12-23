@@ -174,6 +174,8 @@ def num(m):
 
 # ------------------------------------------------------------------ five fields
 class Five(cc.Config):
+    patch = cc.Patch
+
     def __init__(self, torus, ids, kind):
         self.t, self.f = None, [torus.f[i] for i in ids]
         super().__init__(torus.lat, torus.e, self.f, kind, 8.1, 12.)
@@ -211,7 +213,7 @@ class Five(cc.Config):
         w = np.outer(wu, wv / 2)
         total, last = 0, np.zeros(2, complex)
         for perm, phase in self.phase.items():
-            patch = cc.Patch(self, perm)
+            patch = self.patch(self, perm)
             for a, wa in zip(xr, wr, strict=True):
                 def line(y, a=a, wa=wa, patch=patch, phase=phase):
                     tau = a + 1j * (math.sqrt(1 - a * a) + y)

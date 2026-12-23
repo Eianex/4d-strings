@@ -8,10 +8,11 @@
              u d d together with Q L d, L L e, L H_u. Then D-flatness with only hypercharge left.
 `Oracle`     lowest-order monomial of vevs that completes a product of fields.
 `breaking`   lowest order at which the W monomials of the vevs admit no accidental U(1)_R.
-`no_product` MILP: vevs without any neutral product (W = 0 to all orders, the special Higgs pair
-             massless), D-flat, every other pair heavy through explicit monomials of order <= K.
+`flat_set`   integer program: vevs, D-flat, without W monomials up to order kw, with F-terms that
+             have a generic solution up to order ``flat``, every extra pair heavy through explicit
+             monomials of order <= 6, one light Higgs pair and an up matrix of the rank asked.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts:agents/opus-5.5-high/exotics python FILE \\
-     ORB5.pkl FIELDS.pkl LOCUS.pkl symmetry|table|milp [CASE]
+     ORB5.pkl FIELDS.pkl LOCUS.pkl symmetry|table|flat [CASE]
 ORB5, FIELDS: see e6_model_s5.py. LOCUS: {(case, ...): (Weyl, spectrum_at(..., [higgs(point)]))},
 written if it does not exist.
 """
@@ -370,116 +371,259 @@ def breaking(o, a):
         last = max(last, int(row[-1].sum()))
 
 
-# ------------------------------------------------------------------ step 3: no neutral product
+# ------------------------------------------------------------------ step 3: integer programs
 
 R6MOD = np.array([6, 2, 3, 2, 2, 3, 3])                                   # R6 with the moduli on
 
 
-def supports(fields, on, off, kmax=6, cache={}):                          # noqa: B006
-    """Minimal supports of the monomials of order <= kmax that complete ``off``."""
+def monomials(fields, on, off, kmax=6, cache={}):                         # noqa: B006
+    """All monomials (sorted tuples) with <= kmax vevs of ``on`` that complete ``off``."""
     on = tuple(on)
     v = np.array([s5.Rules.vector(fields[i]) for i in on])
-    if (id(fields), on) not in cache:
+    if cache.get("key") != (id(fields), on):
         cache.clear()
-        cache[id(fields), on] = h = {}
-        for k in range(4):
-            h[k] = defaultdict(list)
+        cache.update(key=(id(fields), on), h={k: defaultdict(list) for k in range(4)})
+        for k, h in cache["h"].items():
             for t in itertools.combinations_with_replacement(range(len(on)), k):
-                h[k][tuple(int(z) for z in v[list(t), :14].sum(0))].append(t)
-    h, base = cache[id(fields), on], np.sum([s5.Rules.vector(x) for x in off], 0)
-    out = set()
+                h[tuple(int(z) for z in v[list(t), :14].sum(0))].append(t)
+    h, base = cache["h"], np.sum([np.zeros(23)] + [s5.Rules.vector(x) for x in off], 0)
+    out, n3 = set(), 3 - len(off)
     for k in range(max(0, 2 - len(off)), kmax + 1):
         one = (k + 1) // 2
         for c, l1 in h[one].items():
             for y in h[k - one].get(tuple(int(z) for z in -base[:14] - np.array(c)), ()):
                 for x in l1:
-                    t = list(x + y)
+                    t = sorted(x + y)
+                    key = tuple(on[i] for i in t)
+                    if key in out:
+                        continue
                     tot = base + v[t].sum(0)
                     s = -1 - tot[14:16] / 6
-                    kinds = {fields[on[i]].a for i in t} | {x.a for x in off}
+                    kinds = {fields[i].a for i in key} | {x.a for x in off}
                     if (s.min() > -1e-9 and np.abs(s - np.round(s)).max() < 1e-9
                             and not ((tot[16:] - [0, 0, 0, 0, 0, 1, 1]) % R6MOD).any()
-                            and (1 in kinds or (kinds & {2, 4} and 3 in kinds))):
-                        out.add(frozenset(on[i] for i in t))
+                            and (1 in kinds or (kinds & {2, 4} and 3 in kinds))
+                            or k == n3 and s5.any_cubic([*off, *(fields[i] for i in key)])):
+                        out.add(key)
+    return out
+
+
+def least(sets):
     keep = []
-    for t in sorted(out, key=len):
+    for t in sorted({frozenset(t) for t in sets}, key=lambda t: (len(t), sorted(t))):
         if not any(z <= t for z in keep):
             keep.append(t)
     return keep
 
 
-def no_product(model, on, up, kmax=6, seconds=200, size=30.):
-    """"infeasible", "open" or the set of vevs. ``size`` bounds u, with u.q >= 1 on the vevs."""
-    f, m = model.n, model.m
-    on = sorted(i for i in on if not f[i].zero)
-    pos, n, q = {i: k for k, i in enumerate(on)}, len(on), model.q[on]
-    big, tr = 25 * size, np.array(model.p.T, float) / 6
-    lb = [-size] * 14 + [0.] * (2 * n) + [1.]
-    ub = [size] * 14 + [1.] * n + [1000.] * (n + 1)
-    kind, rows, cols, vals, lo, hi = [0] * 14 + [1] * n + [0] * (n + 1), [], [], [], [], []
+def supports(fields, on, off, kmax=6):
+    return least(monomials(fields, on, off, kmax))
 
-    def add(terms, low, high):
+
+class Program:
+    """Binary x_i (vev on), n_i (D-terms) with sum n q = -c Tr q, c > 0; more rows are added."""
+
+    def __init__(self, model, on, kmax=6):
+        self.f, self.m, self.model, self.kmax = model.n, model.m, model, kmax
+        self.on = [i for i in sorted(on) if not self.f[i].zero]
+        n = self.size = len(self.on)
+        self.x = {i: k for k, i in enumerate(self.on)}
+        self.lb, self.ub = [0.] * (2 * n) + [1.], [1.] * n + [1000.] * (n + 1)
+        self.kind = [1] * n + [0] * (n + 1)
+        self.rows, self.cols, self.vals, self.lo, self.hi = [], [], [], [], []
+        self.made, self.terms, q = {}, {}, model.q[self.on]
+        for i in range(n):
+            self.add([(n + i, 1), (i, -1000)], -np.inf, 0)
+            self.add([(n + i, 1), (i, -.01)], 0, np.inf)
+        for k in range(14):
+            self.add([(n + i, q[i][k]) for i in range(n)] + [(2 * n, model.p.T[k] / 6)], 0, 0)
+
+    def add(self, terms, low, high):
         for i, v in terms:
             if v:
-                rows.append(len(lo))
-                cols.append(i)
-                vals.append(float(v))
-        lo.append(low)
-        hi.append(high)
+                self.rows.append(len(self.lo))
+                self.cols.append(i)
+                self.vals.append(float(v))
+        self.lo.append(low)
+        self.hi.append(high)
 
-    def new(integer):
-        lb.append(0.)
-        ub.append(1.)
-        kind.append(integer)
-        return len(ub) - 1
-    for i in range(n):
-        add([(k, q[i][k]) for k in range(14)] + [(14 + i, -big)], 1 - big, np.inf)
-        add([(14 + n + i, 1), (14 + i, -1000)], -np.inf, 0)
-        add([(14 + n + i, 1), (14 + i, -.01)], 0, np.inf)
-    for k in range(14):
-        add([(14 + n + i, q[i][k]) for i in range(n)] + [(14 + 2 * n, tr[k])], 0, 0)
-    made, terms = {}, {}
+    def new(self, integer, low=0., high=1.):
+        self.lb.append(low)
+        self.ub.append(high)
+        self.kind.append(integer)
+        return len(self.ub) - 1
 
-    def monomial(t):
-        if t not in made:
-            made[t] = new(0)
+    def present(self, t):
+        """Variable <= every vev of the monomial t."""
+        if t not in self.made:
+            self.made[t] = self.new(0)
             for i in t:
-                add([(made[t], 1), (14 + pos[i], -1)], -np.inf, 0)
-        return made[t]
+                self.add([(self.made[t], 1), (self.x[i], -1)], -np.inf, 0)
+        return self.made[t]
 
-    def match(xs, ys, number, *more):
+    def absent(self, t, *relax):
+        """Not all the vevs of t are on, unless one of the binaries ``relax`` is on."""
+        self.add([(self.x[i], 1) for i in t] + [(j, -1) for j in relax], -np.inf, len(t) - 1)
+
+    def supports(self, off):
+        key = tuple(sorted(str(t.key) for t in off))
+        if key not in self.terms:
+            self.terms[key] = supports(self.f, self.on, off, self.kmax)
+        return self.terms[key]
+
+    def assign(self, z, number):
+        """z = {(row, column): binary}: a matching with ``number`` entries."""
+        for side in (0, 1):
+            for a in {k[side] for k in z}:
+                self.add([(j, 1) for k, j in z.items() if k[side] == a], 0, 1)
+        self.add([(j, 1) for j in z.values()], number, np.inf)
+
+    def match(self, xs, ys, number, *more):
         z = {}
         for (a, x), (b, y) in itertools.product(enumerate(xs), enumerate(ys)):
-            off = (x, y, *more)
-            key = tuple(sorted(str(t.key) for t in off))
-            if key not in terms:
-                terms[key] = supports(f, on, off, kmax)
-            if terms[key]:
-                j = z[a, b] = new(1)
-                add([(j, 1)] + [(monomial(t), -1) for t in terms[key]], -np.inf, 0)
-                w = np.sum([t.q for t in off], 0)
-                add([(k, w[k]) for k in range(14)] + [(j, big)], -np.inf, big - 1)
-        for side, size_ in ((0, len(xs)), (1, len(ys))):
-            for a in range(size_):
-                add([(j, 1) for k, j in z.items() if k[side] == a], 0, 1)
-        add([(j, 1) for j in z.values()], number, np.inf)
-    r, c = special_rows(model)
-    for (a, _), ys in model.flip.items():
-        if a in ("X", "O", "T"):
-            continue                                  # neutral pairs stay massless
-        xs = m[a] if a != "H" else [h for i, h in enumerate(m["H"]) if i not in r]
-        ys = ys if a != "H" else [y for j, y in enumerate(ys) if j not in c]
-        match(xs, ys, len(xs))
+            if s := self.supports((x, y, *more)):
+                j = z[a, b] = self.new(1)
+                self.add([(j, 1)] + [(self.present(t), -1) for t in s], -np.inf, 0)
+        self.assign(z, number)
+
+    def pairs(self):
+        """Every extra pair except the special Higgs pair is heavy (neutral ones are not asked)."""
+        r, c = special_rows(self.model)
+        for (a, _), ys in self.model.flip.items():
+            if a not in ("X", "O", "T"):
+                xs = self.m[a] if a != "H" else [h for i, h in enumerate(self.m["H"]) if i not in r]
+                ys = ys if a != "H" else [y for j, y in enumerate(ys) if j not in c]
+                self.match(xs, ys, len(xs))
+
+    def run(self, seconds):
+        """"infeasible", "open" or the set of vevs (as many as possible)."""
+        cost = np.zeros(len(self.ub))
+        cost[:self.size] = -1
+        a = ssp.csr_matrix((self.vals, (self.rows, self.cols)), (len(self.lo), len(self.ub)))
+        z = milp(cost, constraints=LinearConstraint(a, self.lo, self.hi), integrality=self.kind,
+                 bounds=Bounds(self.lb, self.ub),
+                 options={"time_limit": seconds, "mip_rel_gap": .5})
+        if z.x is None:
+            return "infeasible" if z.status == 2 else "open"
+        return frozenset(i for i in self.on if z.x[self.x[i]] > .5)
+
+
+def top_pairs(model, a):
+    """Pairs of vevs of the order-2 couplings Q u H_u with the special H_u."""
+    h = model.lower[min(special_rows(model)[0])]
+    return sorted({t for x in model.m["Q"] for y in model.m["u"]
+                   for t in monomials(model.n, sorted(a), (x, y, h), 2) if len(t) == 2})
+
+
+def vev_bound(model, a, i):
+    """Largest alpha' |s_i|^2 allowed by the D-terms with the vevs a, or inf (None: not D-flat).
+    sum q |s|^2 = -Tr q / (48 pi^2 alpha'): g^2 M_P^2 Tr q / (192 pi^2), M_P^2 = 4 / (g^2 alpha').
+    """
+    a = sorted(a)
+    z = linprog(-np.eye(len(a))[a.index(i)], A_eq=model.q[a].T, bounds=[(0, None)] * len(a),
+                b_eq=-np.array(model.p.T, float) / (48 * np.pi ** 2))
+    return None if z.status == 2 else np.inf if z.status in (3, 4) else -z.fun
+
+
+def flat_set(model, on, up, kw=6, flat=5, triples=(), light=True, seconds=300, kmax=6,
+             rounds=60, free=False):
+    """No W monomial up to order kw; not more F-term equations up to order ``flat`` from the
+    fields that are off than free directions (None: not asked); every extra pair heavy;
+    light: one Higgs pair without mass up to order kw; triples: exact cubics (Qbar, Q, vev) of
+    the pairs that the moduli would lift, at the rational point. Sets whose F-terms have no
+    generic solution with all the vevs nonzero are cut one by one (``rounds``). free: the two
+    vevs of one order-2 up coupling can grow together along a D-flat direction."""
+    g = Program(model, on, kmax)
+    f, m = g.f, g.m
+    for t in least(monomials(f, g.on, (), kw)):
+        g.absent(t)
+    if flat:
+        eq = []
+        for i in range(len(f)):
+            if s := least(monomials(f, g.on, (f[i],), flat)):
+                eq.append(g.new(1))
+                for t in s:
+                    if i not in t:
+                        g.absent(t, eq[-1], *([g.x[i]] if i in g.x else []))
+        g.add([(j, 1) for j in eq] + [(k, -1) for k in range(g.size)], -np.inf, -model.need)
+    g.pairs()
+    hs, ls = m["H"], model.flip["H", "L"]
+    if light:
+        a, b = [g.new(1) for _ in hs], [g.new(1) for _ in ls]
+        g.add([(j, 1) for j in a + b], 0, len(hs) - 1)
+        for (i, x), (j, y) in itertools.product(enumerate(hs), enumerate(ls)):
+            for t in least(monomials(f, g.on, (x, y), kw)):
+                g.absent(t, a[i], b[j])
     if up:
-        match(m["Q"], m["u"], up, model.lower[min(r)])
-    cost = np.zeros(len(ub))
-    cost[14:14 + n] = 1
-    a = ssp.csr_matrix((vals, (rows, cols)), (len(lo), len(ub)))
-    z = milp(cost, constraints=LinearConstraint(a, lo, hi), integrality=kind, bounds=Bounds(lb, ub),
-             options={"time_limit": seconds, "mip_rel_gap": .9})
-    if z.x is None:
-        return "infeasible" if z.status == 2 else "open"
-    return frozenset(on[i] for i in range(n) if z.x[14 + i] > .5)
+        g.match(m["Q"], m["u"], up, model.lower[min(special_rows(model)[0])])
+    if triples:
+        z = defaultdict(list)
+        for i, j, k in triples:
+            if k in g.x:
+                z[i, j].append(k)
+        y = {k: g.new(1) for k in z}
+        for k, j in y.items():
+            g.add([(j, 1)] + [(g.x[i], -1) for i in z[k]], -np.inf, 0)
+        g.assign(y, len({i for i, _, _ in triples}))
+    if free:
+        k = [g.new(0, 0, 1000) for _ in g.on]
+        for i, j in enumerate(k):
+            g.add([(j, 1), (i, -1000)], -np.inf, 0)
+        for c in range(14):
+            g.add([(j, model.q[i][c]) for i, j in zip(g.on, k, strict=True)], 0, 0)
+        y = []
+        for t in top_pairs(model, g.on):
+            y.append(g.new(1))
+            for i in t:
+                g.add([(k[g.x[i]], 1), (y[-1], -1)], 0, np.inf)
+        g.add([(j, 1) for j in y], 1, np.inf)
+    everything = {}
+    for _ in range(rounds):
+        a = g.run(seconds)
+        if isinstance(a, str) or not flat:
+            return a
+        bad = solvable(model, a, flat)[2]
+        if not bad:
+            return a
+        for i in range(len(f)):
+            if i not in everything:
+                everything[i] = monomials(f, g.on, (f[i],), flat)
+        single = [[i] for i, s in everything.items()
+                  if i not in a and sum(set(t) <= a for t in s) == 1]
+        for js in single or [bad]:                     # these equations need another monomial
+            used, other = set(), set()
+            for i in js:
+                for t in everything[i]:
+                    if set(t) <= a:
+                        used |= set(t)
+                    elif i not in t:
+                        other.add(frozenset(t))
+            g.add([(g.x[i], -1) for i in used] + [(g.present(t), 1) for t in other]
+                  + [(g.x[i], 1) for i in js if i in g.x], 1 - len(used), np.inf)
+    return "open"
+
+
+def solvable(model, a, flat):
+    """(F-term equations up to order ``flat``, rank of their Newton polytopes, a smallest set of
+    equations with more members than dimensions). With generic coefficients there is a solution
+    with all the vevs nonzero iff no such set exists (Bernstein)."""
+    a, rng, eq = sorted(a), np.random.default_rng(0), {}
+    for i in set(range(len(model.n))) - set(a):
+        s = sorted(monomials(model.n, a, (model.n[i],), flat))
+        if s:
+            e = np.array([[t.count(j) for j in a] for t in s], float)
+            eq[i] = rng.normal(size=len(s) - 1) @ (e[1:] - e[0]) if len(s) > 1 else 0 * e[0]
+
+    def r(js):
+        return int(np.linalg.matrix_rank(np.array([eq[j] for j in js]))) if js else 0
+    bad = sorted(eq)
+    full = r(bad)
+    if full == len(bad):
+        return len(eq), full, []
+    for j in sorted(eq):                               # shrink to a circuit
+        if r([i for i in bad if i != j]) < len(bad) - 1:
+            bad.remove(j)
+    return len(eq), full, bad
 
 
 # ------------------------------------------------------------------ tables
@@ -555,10 +699,16 @@ def main(orb, fld, locus, mode, case=None):
             for on, (x, info) in good.items():
                 if mode == "table":
                     rows.append(table(model, Oracle(model), on, x, info[0]))
-                else:
-                    ups = (len(model.m["Q"]), 1, 0)
-                    rows.append([len(on)] + [[u, z if isinstance(z := no_product(
-                        model, on, u), str) else sorted(z)] for u in ups])
+                else:                       # the weakest version: W from order 5, F to order 3
+                    z = flat_set(model, on, 3 if name == "S5c" else 0, 4, 3)
+                    rows.append({"fields": len(on), "vevs": z if isinstance(z, str) else sorted(z)})
+                    if not isinstance(z, str):
+                        a = sorted(z)
+                        rows[-1] |= table(model, Oracle(model), a, x, info[0]) | {
+                            "F-terms, rank": solvable(model, a, 3)[:2],
+                            "bounds on alpha' |s|^2 of the top vevs": {
+                                str(t): [str(round(float(vev_bound(model, a, i)), 4)) for i in t]
+                                for t in top_pairs(model, a)}}
                 print(name, json.dumps(s5.plain(rows[-1])), flush=True)
             res[mode] = rows
         DATA.write_text(json.dumps(s5.plain(out)) + "\n")

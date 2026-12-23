@@ -12,6 +12,8 @@ Rama `opus-5.5-high/valley-p`. Unidades: M_s² = 1/α'; m₃/₂ es la masa del 
 
 > **Corrección del 23 de diciembre, al integrar.** El programa del cuártico tenía otros dos fallos, comunes con el del 2532: faltaba un trozo finito, q_A·q_B/12, y una función de `scipy` falla cerca de x = e^{±iπ/3}. Los λ de la sección 2 están recalculados: −0,894 en vez de −0,955 en el valle. Además, λ > −1 no basta: con pares D-planos la suma sale negativa. El punto 3 lleva ya las dos cosas.
 
+> **Segunda corrección del 23 de diciembre.** Faltaba el término |A|²BB′ sobre el par D-plano. En el valle la suma pasa de −0,144 a **−0,211**, y al bajar m₃/₂ se apaga como una exponencial. Además, θ con θh también intercambia el H ligero de θ²h, no solo estados de h. Detalle: [`quartic-ec.md`](quartic-ec.md).
+
 ## 2. Cuártico a nivel árbol
 
 Los escalares de θ y θ³ viven en los dos extremos de un segmento. Los de un extremo conservan una supersimetría y los del otro, otra distinta. Para un par A, B de extremos opuestos el potencial es

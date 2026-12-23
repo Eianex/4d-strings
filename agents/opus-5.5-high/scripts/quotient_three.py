@@ -319,6 +319,60 @@ def parents():
     save("parents", out)
 
 
+def thirds():
+    """n = 3 m + t on a sample: 3 m = net number of the sectors 1 and theta^2, t = that of theta and
+    theta^3. Every class of `parents` divided by random order-3 shifts, SM readings outside SU(5)."""
+    import e6_z6i_scan as sc
+    rng, limit, out = np.random.default_rng(11), float(sys.argv[3]), {}
+    for case in "AB":
+        sp, t0, stat = sc.space(case), time.time(), Counter()
+        lat = sc.Lattice(sp, np.zeros(14, int), 2)
+        h3 = [-2 * x @ sp.b / 3 for x, _ in sc.three_parts(sp, sp.gens)]
+        hs = [x + y for x in h3 for y in lat.two_parts()]
+        while time.time() - t0 < limit:
+            par = Parent(case, hs[rng.integers(len(hs))])
+            if not par.frames:
+                continue
+            f0 = par.frames[rng.integers(len(par.frames))]
+            s = next(par.order3(rng, f0), None)
+            if s is None:
+                continue
+            stat["models"] += 1
+            pcs = par.pieces(s, 3)
+            even = tally(par, [(q, n) for a, _, q, n in pcs if a % 2 == 0])
+            odd = tally(par, [(q, n) for a, _, q, n in pcs if a % 2])
+            se = par.e(s)
+            cos = sc.Lattice(sp, np.round(3 * s @ sp.co).astype(int), 3)
+            roots = sc.unbroken(cos, par.h)
+            fr = [f for f in par.frames if all(abs(x @ se - round(x @ se)) < 1e-5 for x in f)]
+            if not fr:
+                continue
+            free = sc.roots_in_span(roots, fr) == 8
+            seen, back = set(), np.linalg.pinv(par.eb).T / 72
+
+            def weights(net):                                  # states with the highest weights
+                if not net:
+                    return np.zeros((len(fr), 5), int)
+                q, n = np.array(list(net)), np.array(list(net.values()))
+                return sc.weight_counts(q[n > 0] @ back, n[n > 0], fr)
+            for f, ok, e, o in zip(fr, free, weights(even), weights(odd), strict=True):
+                assert not (e[:4] % 3).any(), e                # Q, u, d, L of the even sectors
+                n = e + o
+                if len(set(n.tolist())) > 1:
+                    continue
+                full = count(par, Counter({k: even[k] + odd[k] for k in {*even, *odd}}), f)
+                if not family(full)[1]:
+                    g = 1 if n[0] >= 0 else -1
+                    seen.add((bool(ok), int(g * n[0]), int(g * e[0]), int(g * o[0])))
+            for z in seen:
+                stat["outside SU(5)" if z[0] else "inside SU(5)", *z[1:]] += 1
+        out[case] = {"models": stat.pop("models"), "exact families: [n, 3 m, t, models]": {
+            w: sorted([*k[1:], v] for k, v in stat.items() if k[0] == w)
+            for w in ("outside SU(5)", "inside SU(5)")}}
+        print(case, json.dumps(out[case]), flush=True)
+    save("thirds", out)
+
+
 # ------------------------------------------------------------------ exact engine
 
 def engine():
@@ -385,4 +439,5 @@ def engine():
 
 
 if __name__ == "__main__":
-    {"geometry": geometry, "parents": parents, "predict": predict, "engine": engine}[sys.argv[1]]()
+    {"geometry": geometry, "parents": parents, "predict": predict, "thirds": thirds,
+     "engine": engine}[sys.argv[1]]()

@@ -5,13 +5,17 @@
 `table`      multiplets of SU(3) x SU(2) x U(1)_Y: net numbers and pairs, by sector.
 `breaking`   which roots outside the Standard Model survive when every SM singlet scalar that is
              charged takes a vev (necessary condition only: D and F terms not imposed).
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE LOG [row numbers ...]
+`stored`     the 31 models of data/e6_next_class.json (exact engine) against the lattice count, with
+             the roots of all the sectors of delta, as in the scan.
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE LOG [row numbers ...] | FILE stored
 """
 
+import ast
 import json
 import sys
 import time
 from collections import Counter
+from pathlib import Path
 
 import e6_next_class as nc
 import e6_z6i_index as zi
@@ -122,6 +126,29 @@ def table(lh, fr):
     return tot, by
 
 
+def stored():
+    d = json.loads((Path(__file__).parents[1] / "data/e6_next_class.json").read_text())
+    for r in d["direct"] + d["order-2 quotients"]:
+        if r["twist"] != "Z6-I":
+            continue
+        s, h = sc.space(r["case"]), np.array(r["18 h"]) / 18
+        d2 = np.array(r.get("18 delta", [0] * 24)) / 18
+        lat = sc.Lattice(s, np.round(2 * d2 @ s.co).astype(int), 2)
+        m = zi.Model(r["case"], h, d2, 2 if d2.any() else 1)
+        q, n = sc.net_index(m)
+        amb, eu = lat.f_vectors()
+        t = amb @ sc.G24 @ h
+        roots = sc.unbroken(lat, h)
+        mine = {sc.canon(sc.reading(q, n, f)) for f in
+                sc.frames(roots, eu[np.abs(t - np.round(t)) < EPS])}
+        ref = {sc.canon({ast.literal_eval(k): v for k, v in x["net"].items()})
+               for x in r["readings"]}
+        group = " x ".join(f"{nc.name(*t[:2])}_{t[2]}" for t in sc.components(roots))
+        print(r["case"], r["group"], "same group" if group == r["group"] else group,
+              len(ref), "stored readings,", len(ref - mine), "not reproduced, Green-Schwarz defect",
+              f"{sc.gs_defect(q, n, s.b):.0e}", flush=True)
+
+
 def main(log, todo):
     rows = [json.loads(x) for x in open(log)]
     rows = [r for r in rows if r["3 families"]]
@@ -141,4 +168,7 @@ def main(log, todo):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], [int(x) for x in sys.argv[2:]])
+    if sys.argv[1] == "stored":
+        stored()
+    else:
+        main(sys.argv[1], [int(x) for x in sys.argv[2:]])

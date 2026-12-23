@@ -12,17 +12,12 @@ shift delta of order m (delta^2 even): N -> N' = {n.delta integer} + Z delta.
     T3   x in P_I(L') + 3h, x^2 = 1:           0 or +-1, from 3 (x - 3h)^2 / 2 + x.h mod 1
 A sigma pair in U or T2 counts 3, a fixed vector 1 or 2 (1 + the sign +): that is 3/2 per vector
 plus +-1/2 for fixed ones. The constants are fixed once, on one model of the exact engine; all the
-other models of data/e6_next_class.json are then predictions (`check`).
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE        (compares with that file)
+other models of data/e6_next_class.json are then predictions (e6_z6i_models.py stored).
 """
 
-import itertools
-import json
-import sys
 from collections import Counter, defaultdict
 from fractions import Fraction as Fr
 from functools import lru_cache
-from pathlib import Path
 
 import e6_next_class as nc
 import numpy as np
@@ -30,7 +25,6 @@ from verify_610_hamiltonian import short
 
 from strings4d import niemeier_e6 as ne
 
-DATA = Path(__file__).parents[1] / "data/e6_next_class.json"
 C = np.array(ne.E6_CARTAN.tolist(), float)
 OM = np.array([float(x) for x in ne.OMEGA1])
 FLIP = np.array(nc.flip().tolist(), float)
@@ -278,13 +272,6 @@ class Model:
             out.append((q, hh, np.einsum("nbi,ij,nbj->n", x, C, x)))
         return tuple(np.concatenate(t) for t in zip(*out, strict=True))
 
-    def roots(self):
-        """Roots of the exchanged blocks that survive (level 2 currents)."""
-        r = nc.ROOTS
-        ok = np.abs((t := 2 * dot(r, self.h[0])) - np.round(t)) < EPS
-        ok &= np.abs((t := dot(r, self.d[0])) - np.round(t)) < EPS
-        return r[ok]
-
 
 @lru_cache
 def invariant_basis(case):
@@ -323,83 +310,3 @@ def content(lab, y, n):
                     for x, yy, t in lower[c]:
                         w[(x, yy, zz, s)] -= k * t
     return out
-
-
-# ------------------------------------------------------------------ comparison with the engine
-
-def stored_models():
-    d = json.loads(DATA.read_text())
-    for r in d["direct"] + d["order-2 quotients"]:
-        if r["twist"] == "Z6-I":
-            yield r
-
-
-def frames(m, fs):
-    """[(rank of the weak factor, a, b, r, F)] with colour a full A2 of level 2."""
-    out = []
-    roots = m.roots()
-    x24 = [t.ravel() for t in (m.h, m.d)]
-    g = np.kron(np.eye(4), C)
-    good = [f for f in fs if all(abs((t := f @ g @ x) - round(t)) < EPS for x in x24)]
-    left, comp = set(range(len(roots))), []
-    ip = roots @ C @ roots.T
-    while left:
-        grp = [left.pop()]
-        for i in grp:
-            near = {j for j in left if abs(ip[i, j]) > .5}
-            left -= near
-            grp += near
-        comp.append(roots[grp])
-    for c in comp:
-        if len(c) != 6:
-            continue
-        for (a, b), w in itertools.product([(p, q) for p in c for q in c if dot(p, q) == -1], comp):
-            if w is c or len(w) not in (2, 6):
-                continue
-            for r in w:
-                for f in good:
-                    v = f[:6]
-                    if [round(dot(v, t)) for t in (a, b, r)] == [1, 0, 1]:
-                        out.append((1 if len(w) == 2 else 2, a, b, r, f))
-    return out
-
-
-def readings(m, fs):
-    q, n = m.net()
-    out = {}
-    for rank, a, b, r, f in frames(m, fs):
-        lab, y = labels(q, a, b, r, f)
-        key = (f"A{rank}", tuple(sorted(content(lab, y, n).items())))
-        out[key] = out.get(key, 0) + 1
-    return out
-
-
-def from_row(r):
-    h = np.array([x / 18 for x in r["18 h"]])
-    if "18 delta" in r:
-        return Model(r["case"], h, [x / 18 for x in r["18 delta"]], 2)
-    return Model(r["case"], h)
-
-
-def canon(key):
-    cj = tuple(sorted(((a[1], a[0], a[2], -a[3] + 0), c) for a, c in key[1]))
-    return key[0], min(tuple(sorted(key[1])), cj)
-
-
-def check():
-    fs = {c: nc.f_vectors(nc.model(c)) for c in "AB"}
-    for r in stored_models():
-        m = from_row(r)
-        mine = {k: v for k, v in readings(m, fs[r["case"]]).items()}
-        ref = {(x["weak"], tuple(sorted((eval(a), float(c)) for a, c in x["net"].items()))): x["times"]
-               for x in r["readings"]}
-        mine = {(k[0], tuple((a, float(c)) for a, c in k[1])): v for k, v in mine.items()}
-        # the stored rows used one ordered pair (a, b) of colour roots: a subset of the readings
-        lost = {canon(x) for x in ref} - {canon(x) for x in mine}
-        print(r["case"], r["group"], "D_1", m.d1(), "theta^3 phases", dict(m.f3),
-              f"{len({canon(x) for x in ref})} stored readings, {len(lost)} not reproduced", lost or "",
-              flush=True)
-
-
-if __name__ == "__main__":
-    check()

@@ -1091,3 +1091,46 @@ def test_r6112_r6117_model_s5():
     assert list(norm * on) == [-x for x in raw["S5c"]["higgs"]["certificate"]["6 Tr q"]]
     assert v["W"] is None and v["generic coefficients, v = 0.4"]["u d d"] == 0
     assert v["lowest order"]["Q d L"] == 1 and v["lowest order"]["Q u Hu"] == 2
+
+
+def test_r6118_r6123_quartic_and_top():
+    """Stored quartics of P and 2532; the order-2 top coupling of S5c on a coarse grid; running."""
+    import math
+
+    import numpy as np
+    _program()
+    import e6_top_running as run
+    import e6_top_s5c as top
+    raw = json.loads(top.DATA.with_name("e6_quartic_ec.json").read_text())
+    rows = raw["P [m_3/2 / M_s, lambda + lambda', 2 |mu|]"]
+    total = [a - b for _, a, b in rows]
+    assert max(total) < 0 and total == sorted(total, reverse=True)
+    fit = np.polyfit([1 / m for m, *_ in rows], [math.log(-x) for x in total], 1)
+    assert -2 < fit[0] < -1.4
+    half = next(v for k, v in raw.items() if k.startswith("2532: half sums"))["nu wins"]
+    assert min(half["25"]) < 3 * min(min(half[k]) for k in ("41", "43", "45")) < -12
+    exp, lit = top.z3()
+    assert np.allclose(exp, lit, atol=1e-9)
+    j1, j3 = top.d4()
+    assert abs(sum(c**2 for c in j1.values()) - 1) < 1e-12
+    assert np.allclose([abs(c) ** 2 for c in j3.values()], 1 / 6) and len(j3) == 6
+    data = json.loads(top.DATA.read_text())
+    light = [r for r in data["couplings"] if r["sectors (a, b)"][2] == [2, 1] and "I" in r]
+    assert len(light) == 4 and not any(r["massless exchange"] for r in light)
+    assert [r["fields"] for r in light if all(r["s, s' on in V"])] == [[124, 147, 107, 35, 137]]
+    table = top.unpack(data["tables"][0])
+    assert top.periods(table) < 1e-6 and top.patches(table)[1] < 1e-5
+    value = abs(top.integral(table, (4, 10, 12, 8)))
+    assert abs(value / 78.286 - 1) < .02
+    assert abs(78.286 / 4 / math.pi**2 - run.C5) < 1e-3
+    size = data["alpha' |v|^2 in V"]
+    assert abs(math.sqrt(size[1] * size[7]) - run.VACUA["V"]) < 1e-4
+    mssm = [(1e3, run.MSSM - run.SM)]
+    adj = 2 * run.OCTET + 2 * run.TRIPLET + run.XY
+    a, b = run.unify(lambda ms: mssm), run.unify(lambda ms: [*mssm, (3e12, adj)])
+    assert abs(a["sin^2"] - .2137) < 1e-3 and abs(a["alpha_s"] - .234) < 2e-3
+    assert abs(b["sin^2"] - .2316) < 1e-3 and abs(b["alpha_s"] - .1203) < 2e-3
+    pole = [run.top(run.C5 * g**3 * run.VACUA["V"], [*mssm, *x], ms)[1] for g, ms, x in (
+        (.9949, 5.243e17, []), (1.495, 7.878e17, [(2.218e12, adj - run.TRIPLET),
+                                                 (3.641e12, run.TRIPLET)]))]
+    assert abs(pole[0] - 62) < 1 and abs(pole[1] - 163.4) < 1

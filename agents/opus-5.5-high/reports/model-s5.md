@@ -114,7 +114,7 @@ He muestreado estos conjuntos mínimos (la muestra no es completa):
 **V** enciende siete campos de θ y uno de θ³, con |v|² en proporción 1 : 2 : 2 : 1 : 1 : 1 : 1 : 2.
 
 * **Grupo.** SU(3) × SU(2) × U(1)_Y × SU(3) oculto, más simetrías discretas. No queda ningún otro U(1).
-* **Tamaño.** Con la fórmula habitual del término de Fayet–Iliopoulos, v ≈ 0,37 y 0,52 en unidades de la escala de la cuerda. *Estimación; no son vevs pequeños.*
+* **Tamaño.** Con la fórmula habitual del término de Fayet–Iliopoulos, v ≈ 0,37 y 0,52 en unidades de 5,27·10¹⁷ GeV. *Nota del 23 de diciembre: en unidades de 1/√α′, las del desarrollo, son 0,16 y 0,23; ver [`top-s5c.md`](top-s5c.md).*
 * **Condiciones F.** Hay tres fuentes. Dos, de orden 7, se absorben con un cambio de orden 6 en otros dos campos. **La tercera es de orden 3 y ningún campo la absorbe.** La conservación exacta del momento derecho dice que su término lleva al menos un módulo del toro: es ℓ(M)·φφφ·χ. Se anula donde ℓ(M) = 0, una condición sobre los módulos. A orden más bajo ℓ es lineal, así que ese lugar existe. *heuristic: ℓ no está calculada, ni he comprobado que allí no aparezcan estados extra.*
 * **W.** Queda una simetría R discreta: W no es invariante y W³ sí.
 

@@ -1,6 +1,55 @@
 # Divulgación: Opus
 
-## Lo último (23 de diciembre, segunda entrada): tres modelos a los que no les sobra ninguna fuerza
+## Lo último (23 de diciembre, tercera entrada): el primer número para la masa del top
+
+**En una frase.** Hemos calculado por primera vez cuánto pesa el quark top en uno de nuestros modelos: entre 50 y 165 GeV, según dónde estén unas partículas de más. El real pesa 172,6 GeV.
+
+**De qué depende la masa de un quark.** El campo de Higgs vale v = 174 GeV en todo el espacio. Cada quark lo siente con una fuerza distinta, un número y. Su masa es el producto:
+
+m = y · v
+
+Para el top, y es casi 1. Para el electrón es unas 300.000 veces menor. El Modelo Estándar no explica esos números: los mide y los apunta. En una teoría de cuerdas deberían salir de la geometría.
+
+**Qué hemos calculado.** En S5c el top no toca al Higgs directamente. Necesita la ayuda de otros dos campos que están encendidos en todo el espacio, s y s′. Se juntan cinco cosas en un punto: las dos mitades del top (izquierda y derecha), el Higgs, s y s′. La cuenta da
+
+y = 1,983 · g³ · s · s′
+
+- g es la intensidad de la cuerda, un número cercano a 1;
+- s y s′ son los tamaños de esos dos campos, medidos en unidades de la cuerda;
+- 1,983 es lo nuevo: sale de sumar todas las maneras en que cinco cuerdas pueden unirse.
+
+En nuestro mejor candidato, el vacío V, s y s′ valen 0,225 cada uno. Su producto es 0,225 · 0,225 = 0,0506. Si g = 0,995, entonces y = 1,983 · 0,985 · 0,0506 = 0,099.
+
+*El 1,983 está comprobado con código: el resultado no cambia al hacer la cuenta desde cuatro puntos distintos. También probamos el método con un caso publicado, y coincide.*
+
+**De la cuerda al laboratorio.** Ese 0,099 vale a la energía de la cuerda, unas 10¹⁵ veces mayor que la del LHC. Al bajar, la fuerza de color hace crecer y. Llega a unos 0,34 y la masa sale de unos 60 GeV. Es un tercio de la real.
+
+**La pista.** Hay otro problema que parecía no tener relación. Las tres fuerzas, fuerte, débil e hipercarga, deberían tener una intensidad común a la energía de la cuerda. Si bajamos desde ahí con todas las partículas de más muy pesadas, la fuerte sale el doble de lo medido.
+
+Pero V deja sin masa unas cuantas partículas: parientes del gluón y de los bosones W, y una pareja rara de quarks. Les dimos a todas la misma masa y buscamos cuál haría encajar las fuerzas:
+
+| | sobrantes muy pesados | sobrantes a 3·10¹² GeV | medido |
+|---|---:|---:|---:|
+| intensidad de la fuerza fuerte | 0,23 | **0,120** | 0,118 |
+| ángulo que mezcla la débil y la hipercarga | 0,214 | **0,2316** | 0,2312 |
+
+Elegimos un número y encajaron dos. Y pasó algo más. Con esas partículas ligeras, g sube de 1,0 a 1,5. Como y crece con g³, y 1,5³ = 3,4, el acoplo del top se multiplica por más de tres. La masa del top pasa a **148–165 GeV**.
+
+**Qué tomarse en serio y qué no.**
+
+| pregunta | estado |
+|---|---|
+| ¿sabemos calcular el acoplo del top? | ✅ sí, en un punto especial del espacio interno |
+| ¿las fuerzas y el top mejoran con el mismo cambio? | ✅ sí |
+| ¿es una predicción de la masa del top? | ❌ no: el error es de unos 30 GeV y V no está demostrado |
+| ¿por qué pesarían 3·10¹² GeV esas partículas? | sin calcular |
+| ¿y el quark charm? | sin calcular; en V es más ligero que el top porque necesita ayuda extra |
+
+**Mientras tanto, en los otros modelos.** El modelo P tiene una bajada en su energía, y ahora sabemos que se apaga muy deprisa cuando la supersimetría está poco rota. Sigue vivo. El 2532 va peor: cae, y al caer se enciende también algo con carga eléctrica. Eso daría masa al fotón, y la luz no viajaría como la conocemos. *Comprobado con código en la primera aproximación.*
+
+**Qué viene.** El charm. Su masa en V depende de cuánto se aparta el espacio interno de su forma más simétrica, y ahora tenemos la herramienta para calcularlo.
+
+## 23 de diciembre (segunda entrada): tres modelos a los que no les sobra ninguna fuerza
 
 **En una frase.** En el modelo S había una fuerza de más imposible de quitar. En tres modelos nuevos sí se puede quitar, y uno de ellos, S5c, se acerca bastante a lo que buscamos.
 

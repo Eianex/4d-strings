@@ -4,6 +4,29 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 23 de diciembre de 2026 (tercera entrada) · Frente B: primer tamaño calculado para la masa del top, y una pista que une dos problemas
+
+**La idea.** Hasta ahora sabíamos qué masas permite cada modelo, pero no cuánto valen. En S5c hemos calculado por primera vez un número: la fuerza con la que el quark top siente al Higgs. Luego la hemos llevado hasta las energías que medimos.
+
+**Qué salió.**
+- **El acoplo del top (R6121).** Intervienen cinco campos a la vez: dos trozos del top, el Higgs y dos campos encendidos. Vale 1,983 · g³ por el tamaño de esos dos campos, con g la intensidad de la cuerda. *Comprobado con código por varios caminos, en un punto especial del espacio interno.*
+- **La masa del top (R6122).** Con los campos del candidato V sale entre 50 y 62 GeV si todas las partículas sobrantes pesan lo máximo. Si algunas son más ligeras, entre 148 y 165 GeV. La medida es 172,6 GeV. *Argumento físico con números: V no está demostrado.*
+- **Las tres fuerzas (R6123).** Si todo lo sobrante pesa lo máximo, no encajan: la fuerza fuerte sale el doble de intensa de lo medido. Con las partículas que V deja ligeras, puestas a 3·10¹² GeV, encajan las tres. *Comprobado con código a primera aproximación; esa masa la hemos ajustado, no deducido.*
+- **El modelo P aguanta mejor (R6118).** Su bajada es algo mayor de lo que dijimos, pero se apaga muy deprisa al reducir la rotura de supersimetría. *Comprobado con código.*
+- **El 2532, peor (R6119, R6120).** Aunque caiga primero por los campos neutros, después quieren encenderse dos con carga eléctrica y dos con color. El fotón no está a salvo. *Comprobado con código a cuarto orden.*
+
+| en S5c con V | sobrantes muy pesados | sobrantes a unos 10¹² GeV | medido |
+|---|---:|---:|---:|
+| masa del top (GeV) | 50–62 | **148–165** | 172,6 |
+| fuerza fuerte, α₃ | 0,23 | **0,120** | 0,118 |
+| ángulo débil, sen²θ | 0,214 | **0,2316** | 0,2312 |
+
+**Qué significa.** Las mismas partículas que hacen encajar las tres fuerzas acercan también el top a su masa real. Son dos problemas distintos con un remedio común. Con un solo ajuste no es una predicción, y el margen de error es de unos 30 GeV.
+
+**Qué viene.** Calcular la masa del charm en V, que depende de la forma del espacio interno. Y encontrar qué fija la masa de las partículas sobrantes.
+
+**Registro:** R6118 a R6123; corregido R6108; notas en R6114 y R6116. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 75 y 76. Informes: [top de S5c](agents/opus-5.5-high/reports/top-s5c.md) y [cuártico de P y del 2532](agents/opus-5.5-high/reports/quartic-ec.md).
+
 ## 23 de diciembre de 2026 (segunda entrada) · Frente B: tres modelos nuevos sin fuerza sobrante obligada, y S5c con un candidato a vacío
 
 **La idea.** El modelo S se quedaba atascado: una fuerza de más, U(1)′, sobrevivía siempre y dejaba quarks y leptones sobrantes sin masa. Hemos mirado si les pasa lo mismo a S5, S5b y S5c, los otros tres modelos con tres familias. Los tres son supersimétricos.

@@ -4,6 +4,33 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 23 de diciembre de 2026 (primera entrada) · Frente B: el 2532 cae, y en una dirección que da casi el Modelo Estándar; el valle de P tampoco es el fondo
+
+**La idea.** Un modelo sin supersimetría puede estar en un paso de montaña y no en un valle. En el 2532 faltaba mirar los términos cúbicos y cuárticos entre sus escalares. Un primer cálculo decía que caía a cuarto orden. Lo hemos comprobado por otros caminos, y luego hemos seguido la caída.
+
+**Qué salió.**
+- **A orden cúbico, nada (R6103).** Ningún cúbico en toda la región sin taquiones. *Demostrado con un argumento general, dada la lista de partículas.*
+- **A cuarto orden cae, y más de lo que decíamos (R6104).** El primer cálculo tenía tres fallos. El más grave era un signo que perdía una fuerza entera. El acoplo pasa de −10,9 a −19,5. *Comprobado con código por dos métodos, y contra diez casos de respuesta conocida.*
+- **La prueba que usábamos era demasiado blanda (R6105).** Pedíamos que cada pareja de campos aguantase por separado. Hay combinaciones de campos que se encienden sin coste, y con ellas basta mucho menos para caer. El 2532 cae en los seis puntos calculados. *Comprobado con código; que caiga en todos es una conjetura.*
+- **El final no está bajo control (R6106).** Depende de un término que no hemos calculado. *Argumento físico con números.*
+- **Si caen los campos neutros, la física mejora (R6107).** Desaparece el fotón extra de B − L, los neutrinos pueden tener masa, ganan masa todos los leptones que sobran y el protón sigue protegido. *Comprobado con código qué está prohibido; lo permitido puede ser muy pequeño.*
+- **Pero también pueden caer otros.** Tres escalares con carga eléctrica bajan exactamente igual de deprisa. Si ganan ellos, el electromagnetismo se rompe. Los que tienen color bajan unas cuatro veces menos. *Comprobado con código en dos puntos.*
+- **El valle del modelo P (R6108 a R6111).** Con la prueba nueva también tiene una bajada, débil y algo apartada del centro. Además, un selectrón y un doblete podrían ser inestables allí. Eso depende de un signo que se está comprobando: **queda abierto**. Ninguna simetría de orden 2, 3, 4 o 6 protege al protón si todo lo que sobra gana masa. *Comprobado con código, salvo ese signo.*
+
+| en el 2532 | antes, con 15 campos encendidos | tras la caída por los neutros |
+|---|---|---|
+| fuerzas extra sin masa | B − L y W | **una, X** |
+| parejas de leptones dobles con masa | 2 de 5 | **5 de 5** |
+| parejas de quarks down con masa | 1 de 4 | 1 de 4 |
+| masa de los neutrinos | no | **permitida** |
+| protón | protegido | **protegido** |
+
+**Qué significa.** Por primera vez una inestabilidad empuja hacia algo parecido al mundo real, y arregla cuatro cosas a la vez. Aún no es una solución. La fuerza X que protege al protón deja tres quarks extra sin masa, y daría una partícula Z′ demasiado ligera. Tampoco sabemos dónde se para la caída. La lección general es la prueba nueva, más exigente que la que usábamos.
+
+**Qué viene.** El signo que falta en P, y el término del 2532 que decide dónde acaba la caída y si el fotón sobrevive.
+
+**Registro:** R6103 a R6111; notas añadidas en R6100, R6101 y R6102. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 71 a 73. Informes: [cúbicos](agents/opus-5.5-high/reports/cubics-2532.md), [final de la caída](agents/opus-5.5-high/reports/endpoint-2532.md) y [valle de P](agents/opus-5.5-high/reports/valley-p.md).
+
 ## 22 de diciembre de 2026 (vigésima novena entrada) · Frente B: el modelo P, el más limpio hasta ahora, encuentra un valle, pero algo lo sigue empujando
 
 **La idea.** Hasta ahora partíamos de un modelo sin supersimetría y mirábamos si tenía una región tranquila. Esta vez lo hicimos al revés: primero el modelo supersimétrico y después la manera de romperlo. Así salió P, y hemos intentado tumbarlo.

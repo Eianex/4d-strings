@@ -1005,3 +1005,57 @@ def test_r6097_r6102_model_p():
     assert (generic["weyl"], generic["net"], generic["candidates"]) == (136, 100, 0)
     exotic = [any(abs(k[3]) == 5 for k in kind[-1]) for kind in raw["table"]]
     assert len(exotic) == 23 and exotic.count(False) == 19
+
+
+def test_r6103_r6107_model_2532_quartic():
+    """Cubics of 2532 inside the region; blocks of the mixed quartic;
+    negative D-flat sums at the six points; selection rules with A and B on."""
+    import mpmath
+    import numpy as np
+    _program()
+    import e6_cubics_2532 as c
+    import e6_endpoint_2532 as e
+    import e6_mixed_quartic as mq
+    # the two groups of sectors are supersymmetric with different gravitini
+    assert c.gravitini(0) and c.gravitini(1) and not set(c.gravitini(0)) & set(c.gravitini(1))
+    key = "allowed cubics [sectors, supersymmetric subgroup, zero by the second reason, number]"
+    cub = json.loads(c.OUT.read_text())["cubics"]
+    assert {k: sum(t[-1] for t in cub[k][key]) for k in ("plane", "inner", "generic")} == {
+        "plane": 22, "inner": 0, "generic": 0}
+    assert all(t[-3] in ("theta", "theta h") and t[-2] for t in cub["plane"][key])
+    x = np.exp(1j * np.pi / 3) * np.array([1, 1.02])               # scipy fails here
+    exact = [complex(mpmath.hyp2f1(.5, .5, 1, z)) for z in x]
+    assert np.abs(mq.hyp2f1(.5, .5, 1, x) - exact).max() < 1e-12
+    known, power = mq.known_answers()
+    assert max(known) < 1e-6 and abs(power - 2 / 3) < .01
+    raw = json.loads(e.DATA.read_text())
+    assert len(raw["points"]) == 6 and {len(v) for v in raw["points"].values()} == {48}
+    for name in raw["points"]:
+        assert max(v for v, _ in e.flat(raw, name).values()) < -.5
+    assert abs(e.flat(raw, "inner")[23][0] + 19.48) < .01
+    ph = json.loads(json.dumps(e.physics()))
+    assert ph == raw["physics"] and ph["X"]["nu"] == 0 == ph["A"]["X"][0]
+    good = ph["sets"]["A + 15"]
+    assert good["unbroken"] == ["6Y", "X"] and good["Majorana"] == good["Dirac"] == 3
+    assert not any(good["proton"].values())
+    assert good["masses"] == {"Q": 2, "u": 2, "d": 1, "L": 5, "e": 2}
+
+
+def test_r6108_r6111_valley_of_model_p(capsys):
+    """Stored quartics and one-loop masses at the valley of P; the scan of its Z2 characters."""
+    _program()
+    import e6_model_p as p
+    import e6_valley_p_proton as v
+    raw = json.loads((p.DATA / "e6_valley_p.json").read_text())
+    lam = dict(raw["most_negative_quartic"])
+    assert lam[.3162] > -1 > lam[.3391] > lam[.3742]
+    assert abs(lam[.1581] + .75) < 1e-3                            # supersymmetric limit
+    assert all(z[3] < 0 for z in raw["flat_pair"]["[m, lambda_AB, lambda_AB', half sum]"])
+    rows = raw["scalar_masses"]["valley m=0.3162"]
+    for z in rows:
+        assert abs(z["soft"] + z["qT"] - z["origin"]) < .02
+    negative = {(z["field"], z["qT"]) for z in rows if z["neutral_vacuum"] < -1}
+    assert negative == {("ec", -2), ("L/Hd", -3)}
+    v.characters(v.Labels(), 2)
+    out = capsys.readouterr().out
+    assert "'masses allowed': 1296" in out and "'no QQQL': 0, 'no uude': 0" in out

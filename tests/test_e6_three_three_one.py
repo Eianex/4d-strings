@@ -1090,4 +1090,4 @@ def test_r6112_r6117_model_s5():
     assert on.rank() == 8 and min(norm) > 0
     assert list(norm * on) == [-x for x in raw["S5c"]["higgs"]["certificate"]["6 Tr q"]]
     assert v["W"] is None and v["generic coefficients, v = 0.4"]["u d d"] == 0
-    assert v["lowest order"]["Q L d"] == 1 and v["lowest order"]["Q u Hu"] == 2
+    assert v["lowest order"]["Q d L"] == 1 and v["lowest order"]["Q u Hu"] == 2

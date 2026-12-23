@@ -252,8 +252,8 @@ def consequences(ms, unit=1.65):
 
 
 def condensate(factors, shift=0.):
-    """m_S equal to the gravitino mass of the hidden SU(3) with its massless pair, for sqrt(qq) = 0.2
-    and 1 / sqrt(alpha'): m_S, g_st, d12, d32."""
+    """m_S equal to the gravitino mass of the hidden SU(3) with its massless pair, for sqrt(qq) =
+    0.2 and 1 / sqrt(alpha'): m_S, g_st, d12, d32, tan(beta) for m_h, m_t with the vevs of V."""
     out = []
     for i in (0, 1):
         def gap(x, i=i):
@@ -261,7 +261,9 @@ def condensate(factors, shift=0.):
             return 30. if r is None else np.log(hidden(r["g_st"], r["M_s"])[
                 "m_3/2, massless pair with sqrt(qq) = 0.2 and 1 / sqrt(alpha')"][i]) - x
         r = run(np.exp(brentq(gap, np.log(1e8), np.log(1e15))), 1.4, factors, shift=shift)
-        out.append([r[k] for k in ("m_S", "g_st", "d12", "d32")])
+        tb = higgs(r["m_S"])["no mixing"][1]
+        out.append([*(r[k] for k in ("m_S", "g_st", "d12", "d32")), tb,
+                    top_mass(r["m_S"], tb, SS, factors, shift)])
     return out
 
 
@@ -320,7 +322,8 @@ def main(save):
             "median shift of 1/alpha (1, 2, 3), m_S, g_st, alpha_3, m_t with V":
             np.nanmedian(np.array(rows), 0).tolist(), "spread of alpha_3 (16, 84 %)":
             np.nanquantile(np.array(rows)[:, 5], (.16, .84)).tolist()}
-    out["m_S = gravitino mass of the condensate (m_S, g_st, d12, d32), no pairs; pairs of V"] = [
+    out["m_S = gravitino mass of the condensate: m_S, g_st, d12, d32, tan beta, m_t; "
+        "without and with the pairs of V"] = [
         condensate(rg), condensate(rg, -2.2)]
     out["consequences"] = {f"{m:.0e}": consequences(m) for m in (1e9, 1e10, 1e12)}
     rows = scan()

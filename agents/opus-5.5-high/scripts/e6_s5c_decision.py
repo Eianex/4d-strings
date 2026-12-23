@@ -443,15 +443,16 @@ def forces(sols, pairs=0):
             x = (lo + hi) / 2
             lo, hi = (x, hi) if run(x) is None else (lo, x)
         edge, row = hi, {"seed, kappa": s["seed, kappa"], "lowest m_S": math.exp(hi)}
-        for area in (22.6, 25., 29.5):
-            d = table(math.log(area))
+        rational = np.array([-.1433, -.0952, -.1383 - .89694, -.1383 + .59814])   # R6134
+        for name, d in [("rational point", rational)] + [
+                (f"A = {x:g}", table(math.log(x))) for x in (22.6, 25., 29.5)]:
 
             def one(x, d=d):
                 return run(x)["d12"] - d[0]
             if one(edge) > 0:
                 r = run(brentq(one, edge, math.log(1e16), xtol=1e-3))
                 g, inv = gravitino(r, d)
-                row[f"A = {area:g}"] = {
+                row[name] = {
                     "m_S": r["m_S"], "g_st": r["g_st"], "alpha_3(M_Z)": 1 / (
                         1 / .118 - r["d32"] + d[1]), "m_3/2": g, "1/alpha_h": inv,
                     "m_3/2 from W of order 18, coefficients of size 1": s[
@@ -462,7 +463,7 @@ def forces(sols, pairs=0):
                 return math.log(gravitino(r, d)[0]) - x
             if two(edge) > 0:
                 r = run(brentq(two, edge, math.log(1e15), xtol=1e-3))
-                row[f"A = {area:g}, m_S = m_3/2"] = {
+                row[f"{name}, m_S = m_3/2"] = {
                     "m_S": r["m_S"], "g_st": r["g_st"], "miss of 1/alpha_1, 1/alpha_3": [
                         r["d12"] - d[0], r["d32"] - d[1]]}
         out.append(row)

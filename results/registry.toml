@@ -17628,7 +17628,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-22"
 depends_on = ["R6066", "R6077"]
-assumptions = ["one string loop", "the part of the scalar two-point function without that pole and the poles of the right-moving torus currents are NOT computed; the torus moduli have masses squared between -45 and +3 in the same units, so the total signs are not decided", "reading the poles as masses and using the usual D-term potential with one chirality per sector is heuristic"]
+assumptions = ["one string loop", "the part of the scalar two-point function without that pole is not computed here; R6124 computes it for the sectors theta^3 and theta^3 h", "corrected on 2026-12-23: g is the gauge coupling g_a, while the vacuum energy uses g^2 = 2 g_a^2, so the torus moduli have masses squared between -90 and +6 in these units, not between -45 and +3", "reading the poles as masses and using the usual D-term potential with one chirality per sector is heuristic"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6078_one_loop_d_terms_of_2532", "agents/opus-5.5-high/scripts/e6_fi_2532.py", "agents/opus-5.5-high/data/e6_fi_2532.json", "agents/opus-5.5-high/reports/fi-2532.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18170,3 +18170,51 @@ date = "2026-12-23"
 depends_on = ["R6092", "R6112"]
 assumptions = ["one loop, no string threshold corrections, one supersymmetry scale", "one mass fits two numbers; nothing in the model fixes it yet"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6118_r6123_quartic_and_top", "agents/opus-5.5-high/scripts/e6_top_running.py", "agents/opus-5.5-high/data/e6_top_running.json", "agents/opus-5.5-high/reports/top-s5c.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6124"
+title = "Model 2532 at the point with 226 fermions: full one-loop masses of the 28 massless scalar multiplets of the theta^3 and theta^3 h sectors, from the exact torus two-point function of Z2 twist fields. The most negative are two u^c-like triplets with opposite charges, -52.7 and -47.4 in units of g_a^2 M_s^2/(48 pi^2), a D-flat pair, so the origin breaks colour. A neutral (-44.5), two e^c (-39.9) and a doublet (-37.8) follow"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6066", "R6077", "R6078"]
+assumptions = ["one string loop at one point of the torus moduli, taken as stationary; other points are not computed", "the part tau_2 > 3 of the integral is extrapolated with alpha' m^2 between 1/12 and 1/3 for the lightest twisted scalar: the error is up to 6 units, and one pair of neutral fields has no decided sign", "the sectors theta, theta^2 and the untwisted one are not computed", "with R6103-R6105 and R6120 this sets 2532 aside as a stable vacuum near the origin; where the descent ends is unknown, and a stable point elsewhere is not excluded"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6124_r6127_scalar_masses_of_2532", "agents/opus-5.5-high/scripts/e6_scalar_masses_2532.py", "agents/opus-5.5-high/data/e6_scalar_masses_2532.json", "agents/opus-5.5-high/reports/scalar-masses-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6125"
+title = "The momentum pole of the same two-point function fixes the one-loop D-term mass, m^2 = +g_a^2 M_s^2/(48 pi^2) sum_i r_i q.D_i. For D_i = -Tr q it is the standard Fayet-Iliopoulos sign and size, m^2 = +g_a^2 M_s^2/(48 pi^2) q.Tr q: scalars with a charge opposite to the trace have negative mass squared"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6078", "R6124"]
+assumptions = ["derived by hand; the term 4 pi^2 <(q.p)(r.n)> is checked by code against the one-point function, -519.0 against -520.7 and 61.8 against 62.3", "the overall sign and scale come from two derivatives of the vacuum energy with respect to the torus moduli"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6124_r6127_scalar_masses_of_2532", "agents/opus-5.5-high/scripts/e6_scalar_masses_2532.py", "agents/opus-5.5-high/data/e6_scalar_masses_2532.json", "agents/opus-5.5-high/reports/scalar-masses-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6126"
+title = "Model 2532: no Z_N of the anomalous charge T and W gives mass to both the extra d pairs, (T, W) = (24, -2), and the extra L pairs, (24, 2), and forbids QQQL and QL u^c* d^c*. With all the selection rules, Z^11 x Z_12, there are sets of vevs that forbid the four contacts among the massless fermions and leave one d, one L and one e^c pair, but none of those found is D-flat"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6077", "R6079"]
+assumptions = ["the statement about T and W alone is exact arithmetic of the charges", "selection rules only: an allowed term may have zero amplitude, ranks are upper bounds", "the search is not exhaustive: 958 minimal D-flat sets, 4000 unions and one annealing run per pool"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6124_r6127_scalar_masses_of_2532", "agents/opus-5.5-high/scripts/e6_proton_masses_2532.py", "agents/opus-5.5-high/data/e6_proton_masses_2532.json", "agents/opus-5.5-high/reports/scalar-masses-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6127"
+title = "Model 2532: B-L is unbroken by every D-flat set of neutral vevs, and its massless vector would couple with g_X = 0.79 g_a, 0.40 for g_a = 0.5, larger than e. A long-range force of type B-L must have a coupling below 0.9e-24 e (arXiv:1809.04991), so an unbroken B-L is excluded by 24 orders of magnitude. Only the three (1,0) scalars, all with B-L = +1, break it without breaking the Standard Model group; with the D-flat set A they allow Majorana masses for the three right-handed neutrinos"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6077", "R6079", "R6126"]
+assumptions = ["the coupling is computed at tree level with levels k_Y = 10/3, k_(B-L) = 16/3; the bound is literature", "the vevs of the (1,0) scalars leave a D-term; the sign of their mass squared is not computed", "selection rules only for the neutrino masses"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6124_r6127_scalar_masses_of_2532", "agents/opus-5.5-high/scripts/e6_proton_masses_2532.py", "agents/opus-5.5-high/data/e6_proton_masses_2532.json", "agents/opus-5.5-high/reports/scalar-masses-2532.md", "notes/e6-transposition-331.md"]

@@ -1134,3 +1134,34 @@ def test_r6118_r6123_quartic_and_top():
         (.9949, 5.243e17, []), (1.495, 7.878e17, [(2.218e12, adj - run.TRIPLET),
                                                  (3.641e12, run.TRIPLET)]))]
     assert abs(pole[0] - 62) < 1 and abs(pole[1] - 163.4) < 1
+
+
+def test_r6124_r6127_scalar_masses_of_2532():
+    """Masses of the theta^3 scalars from the stored nodes, the D-flat u^c pair, the contacts that
+    any mass for the pairs allows, and the coupling of B-L."""
+    import numpy as np
+    _program()
+    import e6_fi_2532 as fi
+    import e6_proton_masses_2532 as pm
+    import e6_scalar_masses_2532 as sm
+    m = fi.model()
+    mass = sm.masses(m)                                  # half of the units of g_a^2
+    order = sorted(mass, key=lambda i: mass[i]["m2"])
+    assert len(mass) == 28 and order[:3] == [292, 228, 276]
+    assert np.allclose([2 * mass[i]["m2"] for i in order[:3]], [-52.7, -47.4, -44.5], atol=.1)
+    assert max(2 * v["tail error"] for v in mass.values()) < 6
+    flat = sm.vacuum(m, mass, [(i, i) for i in mass])
+    assert flat[0] == -np.inf and flat[1]["D-flat"] == {228: .5, 292: .5}
+    # (T, W): twice L minus d is QQQL, L minus d is QL u* d*
+    d, pair, wt = np.array([24, -2]), np.array([24, 2]), {}
+    for k in "QudL":
+        q = np.array([m.F[i]["q"] for i in m.f[k] if m.F[i]["k"] == fi.FAMILY[k]])
+        wt[k] = np.round(q @ np.array([m.gi @ m.trace, fi.U1["W"]]).T)[0]
+    assert (3 * wt["Q"] + wt["L"] == 2 * pair - d).all()
+    assert (wt["Q"] + wt["L"] - wt["u"] - wt["d"] == pair - d).all()
+    x = pm.x_coupling(m)
+    assert np.allclose([x["k_Y"], x["k_B-L"], x["k_X"]], [10 / 3, 16 / 3, 16 / 5])
+    data = json.loads(pm.DATA.read_text())["sets"]
+    assert data["example 1"]["massless pairs QudLe"] == [0, 0, 1, 1, 1]
+    assert data["example 1"]["contacts of massless fields"] == []
+    assert data["A + (1,0)"]["neutral fermions, massless, massless with nu^c"][2] == 0

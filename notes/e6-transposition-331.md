@@ -1895,6 +1895,32 @@ Una masa ajusta dos números. No está derivada.
 
 Scripts: `e6_top_s5c.py`, `e6_top_running.py`. Informe: [`top-s5c.md`](../agents/opus-5.5-high/reports/top-s5c.md).
 
+## 77. R6124 a R6127: masas exactas a un lazo en el 2532, el signo del término FI y B − L
+
+**El método.** Un escalar de θ³ lleva un campo de giro Z₂ en 8 direcciones izquierdas y 4 derechas. Su función a dos puntos en el toro se calcula exacta: el peso de un momento p pasa de e^{iπτp²} a e^{iπΠ(z)p²}, y se suma la red entera, 248.832 clases. La escala y el signo salen de la segunda derivada de la energía del vacío respecto a los módulos del toro. No queda ninguna constante libre. Control: en el orbifold supersimétrico la parte sin polo da cero (10⁻¹⁴).
+
+**Las masas (R6124)**, en g_a² M_s²/48π², en el punto con 226 fermiones:
+
+| campo | polo (término D) | resto | m² |
+|---|---:|---:|---:|
+| **uᶜ y otro de cargas opuestas** | ∓2,4 | −50 | **−52,7 y −47,4** |
+| neutro con T = −24 | −18,0 | −26,5 | −44,5 |
+| dos eᶜ de cargas opuestas | 0 | −39,9 | −39,9 |
+| doblete tipo Higgs (T = 18) | −4,0 | −33,7 | −37,8 |
+| dᶜ | +5 a +8 | −12 a −15 | −7 |
+| neutro con W = 6 | −7,8 | +3,8 | −4,0 |
+| el resto de Q y neutros | −1 a +2 | −18 a +25 | −18 a +25 |
+
+El margen llega a 6 unidades y viene de τ₂ > 3. Los dos uᶜ forman una dirección D-plana: nada los frena a este orden. **El origen rompe color.** *numerical.* Junto con las secciones 71, 72 y 75, el 2532 queda apartado como vacío estable cerca del origen. Se supone un lazo, un punto del toro y que ese punto es estacionario. Dónde acaba la caída no se sabe.
+
+**El signo FI (R6125).** Con momento k, el vértice añade una pieza de peso √(α′k²/2); la integral en z da −2π/(α′k²) y k se cancela. Queda m² = + g_a² (M_s²/48π²) q·Tr q, el signo estándar. *symbolic, con el término comprobado por código.* **Corrige R6078:** allí g es el acoplo gauge g_a y la energía del vacío usa g² = 2g_a². En las unidades de R6078 los módulos del toro van de −90 a +6, no de −45 a +3.
+
+**Protón contra pares (R6126).** Dar masa a los pares extra pide vevs con (T, W) = (24, −2) para d y (24, 2) para L. Su diferencia, (0, 4), es la carga de QLūᶜd̄ᶜ; 2L − d da (24, 6), la de QQQL. Ningún Z_N de T y W sirve. Con todas las etiquetas, Z¹¹ × Z₁₂, hay ocho vevs que prohíben los cuatro contactos y dejan un par d, uno L y uno eᶜ, pero no son D-planos. *numerical, reglas de selección, búsqueda no exhaustiva.*
+
+**B − L (R6127).** La combinación ortogonal a Y es X = B − L − (4/5)Y, con k_X = 16/5 y g_X = g_a√(2/k_X) = 0,40 para g_a = 0,5. El límite para una fuerza de largo alcance de tipo B − L es 0,9·10⁻²⁴ e (arXiv:1809.04991): **24 órdenes de magnitud por debajo.** Ningún conjunto D-plano neutro la rompe. Solo la rompen los tres escalares (1,0), con un término D sin compensar y masa² de signo desconocido.
+
+Scripts: `e6_scalar_masses_2532.py`, `e6_proton_masses_2532.py`. Informe: [`scalar-masses-2532.md`](../agents/opus-5.5-high/reports/scalar-masses-2532.md).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -1907,4 +1933,4 @@ Scripts: `e6_top_s5c.py`, `e6_top_running.py`. Informe: [`top-s5c.md`](../agents
 
 ## Siguiente paso
 
-(00000) El charm de V (sección 76): la misma amplitud de cinco campos con un módulo del plano 3 insertado, para Q195 u159 s₃₅ s′; después, la métrica de Kähler de los campos de θ y θ³ a orden α′|v|². (0000) En S5, S5b y S5c (sección 74): elegir primero la simetría que protege el protón y buscar después vevs que la respeten; en V, el coeficiente ℓ(M) de la tercera fuente F. (000) El signo del término de Fayet–Iliopoulos en P (sección 73) y la masa² del eᶜ de (1,0) y del doblete de (3,1) con la integral completa del toro. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (00000) El charm de V (sección 76): la misma amplitud de cinco campos con un módulo del plano 3 insertado, para Q195 u159 s₃₅ s′; después, la métrica de Kähler de los campos de θ y θ³ a orden α′|v|². (0000) En S5, S5b y S5c (sección 74): elegir primero la simetría que protege el protón y buscar después vevs que la respeten; en V, el coeficiente ℓ(M) de la tercera fuente F. (000) El signo del término de Fayet–Iliopoulos en P (sección 73) y la masa² del eᶜ de (1,0) y del doblete de (3,1) con la integral completa del toro. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

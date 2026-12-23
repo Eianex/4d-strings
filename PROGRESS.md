@@ -4,6 +4,31 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 23 de diciembre de 2026 (cuarta entrada) · Frente B: masas exactas en el 2532; el modelo queda apartado
+
+**La idea.** Un vacío es estable si ningún campo quiere encenderse solo, es decir, si ninguna masa² es negativa. Hasta ahora estimábamos esas masas con fórmulas parciales. Ahora sabemos calcularlas enteras, con todas las vibraciones de la cuerda, para uno de los grupos de escalares del modelo.
+
+**Qué salió.**
+- **El 2532 rompe el color (R6124).** De 28 tipos de escalar calculados, los dos con masa² más negativa tienen carga de color, como un quark up. Sus cargas son opuestas y se compensan, así que nada los frena. *Comprobado con código, a primera aproximación cuántica y en un punto del espacio interno.*
+- **El signo que faltaba (R6125).** Una carga que no suma cero empuja a unos campos hacia arriba y a otros hacia abajo. El sentido es el habitual de los libros. *Deducido a mano, con la pieza clave comprobada por código.*
+- **Una fuerza que no puede existir (R6127).** Si el 2532 no rompe B − L (bariones menos leptones), queda una fuerza de largo alcance más intensa que la eléctrica. Los experimentos la limitan a 10⁻²⁴ veces la eléctrica. *Acoplo calculado con código; límite publicado, arXiv:1809.04991.*
+- **Protón o partículas sobrantes (R6126).** Con las dos cargas principales no se puede proteger el protón y a la vez dar masa a lo que sobra. Con todas las reglas hay casos intermedios, pero ninguno de los hallados está equilibrado. *Comprobado con código; la búsqueda no es completa.*
+
+| escalar del 2532 | masa² (unidades del cálculo) | si se enciende |
+|---|---:|---|
+| dos tipo quark up | **−53 y −47** | rompe el color |
+| neutro | −45 | nada grave |
+| dos tipo electrón | −40 | el fotón gana masa |
+| tipo Higgs | −38 | rompe la fuerza débil a una escala enorme |
+
+**Qué significa.** Apartamos el 2532 como vacío estable cerca de su punto de partida. No está demostrado que caiga a un sitio malo: no sabemos dónde acaba. Lo que gana la investigación es el método, que sirve para otros modelos.
+
+**Lo que corregimos.** En R6078 comparábamos dos masas en unidades distintas, con un factor 2 entre ellas. La conclusión de entonces, que faltaba calcular el resto, sigue bien.
+
+**Qué viene.** Usar el método en P2, un pariente del modelo P en el que, según una fórmula aproximada, solo se enciende un campo neutro.
+
+**Registro:** R6124 a R6127; corregido R6078. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 77. Informe: [masas de los escalares del 2532](agents/opus-5.5-high/reports/scalar-masses-2532.md).
+
 ## 23 de diciembre de 2026 (tercera entrada) · Frente B: primer tamaño calculado para la masa del top, y una pista que une dos problemas
 
 **La idea.** Hasta ahora sabíamos qué masas permite cada modelo, pero no cuánto valen. En S5c hemos calculado por primera vez un número: la fuerza con la que el quark top siente al Higgs. Luego la hemos llevado hasta las energías que medimos.

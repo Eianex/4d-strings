@@ -1,6 +1,6 @@
-"""Models P2 (0,165; 4,6,0) and P3 (0,165; 4,3,35) of e6_fi_search.py, independent checks and labels.
+"""P2 (0,165; 4,6,0) and P3 (0,165; 4,3,35) of e6_fi_search.py: independent checks and labels.
 
-    check     as e6_model_p.py: Hamiltonian enumeration at the generic point and at the valley, exact
+    check     as e6_model_p.py: Hamiltonian enumeration, generic point and valley, exact
               charges, Green-Schwarz, SU(2) anomaly, charge rule at all masses, lightest gravitino
     exact     the exact modular engine at the valley, state by state, and the 144 modular pairs
     labels    right-moving labels of every state (e6_model_p_labels.py), stored in DIR/TAG

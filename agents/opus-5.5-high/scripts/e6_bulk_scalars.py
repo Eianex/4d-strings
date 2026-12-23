@@ -7,12 +7,11 @@ in the units of e6_valley_p_masses, with r_h = sum of q w over the bulk chiral f
 the first end. Then m_h^2 = q_h.(r_0 - r_1) + (one-loop part of order m_3/2^2). The first term does
 not vanish when the condensate cancels r_0 + r_1. T_0 = T(h_1)/2 and T_1 = -T(h_2)/2 with h_1, h_2
 the two supersymmetric parents; `traces` checks it, and with it the sign.
-A hypermultiplet with charge x != 0 under the torus has scalars of both signs, q and -q, and mass
-|x.t| (+ phase): if it is light one of the two is tachyonic whenever q.(r_0 - r_1) != 0.
+A hypermultiplet with charge x != 0 under the torus has scalars q and -q, and mass |x.t| (+ phase):
+if it is light one of the two is tachyonic whenever q.(r_0 - r_1) != 0.
 
     python e6_bulk_scalars.py DIR traces              parents, generic point and valley
     python e6_bulk_scalars.py DIR valley TAG          masses next to the condensate, at the valley
-    python e6_bulk_scalars.py DIR scan TAG N [SEED]   other valleys of V_1: group and hypermultiplets
 """
 
 import json
@@ -35,6 +34,7 @@ import numpy as np
 import sympy as sp
 
 OUT = Path(__file__).resolve().parents[1] / "data" / "e6_bulk_scalars.json"
+UNIT = vm.UNIT
 PAIRS = {"P": (4, 31, 0), "P2": (4, 6, 0), "P3": (4, 3, 35)}
 
 
@@ -96,7 +96,7 @@ def casimir(q, gi, roots):
 
 def valley(folder, tag, m=.3162):
     """Bulk masses in the condensate of the brane fields; the one-loop part keeps the massless
-    vectors only: 7 zeta(3) C m^2/(4 pi^4) g^2, as for a brane scalar (docs in the report)."""
+    vectors only: 7 zeta(3) C m^2/(4 pi^4) g^2, as for a brane scalar (derivation in the report)."""
     j = jv.Joint(folder, tag)
     s, gi, x = j.x.s, j.x.s.gi, j.x
     a, b = local(s)
@@ -118,10 +118,70 @@ def valley(folder, tag, m=.3162):
     save(**{tag + " valley": out})
 
 
+def quartic(j):
+    """V = 1/2 w.A w + lin.w over all brane and bulk scalars at the valley, with w >= 0. The
+    F-terms |phi phi'|^2, |phi h|^2 of the brane Yukawas with a massless bulk field are all added
+    with a positive sign and full size, so they can only make V too high."""
+    x, s, chi = j.x, j.x.s, chirals(j.x.s)
+    a, b = local(s)
+    brane = [(s.S[i], e, i) for e in (0, 1) for i in x.terms[e]]
+    n0 = len(brane)
+    field = [z[0] for z in brane] + chi
+    q = np.array([z["q"] for z in field])
+    end = np.array([z[1] for z in brane] + [2] * len(chi))
+    s0, s1, sb = ((end == k).astype(float) for k in range(3))
+    m = (q @ s.gi @ q.T) * (np.outer(s0 + s1, s0 + s1) + np.outer(sb, s0 - s1)
+                            + np.outer(s0 - s1, sb) + np.outer(sb, sb))
+    fi = np.where(end == 2, q @ s.gi @ (a - b), q @ s.gi @ (a + b))
+    at, by = {z[2]: n for n, z in enumerate(brane)}, {}
+    for k, z in enumerate(chi):
+        by.setdefault(vm.key(z["q"]), []).append(n0 + k)
+    for e in (0, 1):
+        for i, c in x.terms[e].items():
+            for k, x2, v, h, _, p, n in c:
+                y, ph = np.dot(v, j.t0), (np.dot(v, j.a0) + h + 1) % 2 - 1
+                if p is None or abs(y) > .02 or abs(ph) > .03:
+                    continue
+                w = 2 * k * 4.**-(x2 + y * y / 2)
+                tot = (s.S[i]["q"] + s.S[n]["q"]) * (-1, 1)[e]
+                for g in by.get(vm.key(tot), ()):
+                    m[at[i], at[n]] += w / len(by[vm.key(tot)])
+                    m[at[i], g] += 2 * w / len(by[vm.key(tot)])
+                    m[g, at[i]] += 2 * w / len(by[vm.key(tot)])
+    return field, end, m, fi, n0
+
+
+def flow(folder, tag, m=.3162, top=1e4):
+    """Neutral scalars only, dw/dtau = -w dV/dw, from the condensate of the brane fields."""
+    j = jv.Joint(folder, tag)
+    field, end, a, fi, n0 = quartic(j)
+    lin = fi.copy()
+    lin[:n0] += jv.soft(j.x, j.t0, j.a0, m)
+    lin[n0:] += [4 * vm.UNIT * vm.loop(0, 0, m) * casimir(z["q"], j.x.s.gi, j.roots)
+                 for z in field[n0:]]
+    _, (_, f, _, _) = j.condensate(j.t0, j.a0, m)
+    nm = np.array([fs.name(z) for z in field])
+    on, w = nm == "N", np.zeros(len(nm))
+    w[:n0] = f * f
+    w, rows = np.where(on, np.maximum(w, 1e-3), 0), []
+    for k in range(6001):
+        m2 = a @ w + lin
+        if k % 1000 == 0 or w.max() > top:
+            rows.append({"V": round(float(w @ a @ w / 2 + lin @ w), 1), "largest": [
+                [("end 0", "end 1", "bulk")[end[i]], round(float(w[i]), 1)]
+                for i in np.argsort(-w)[:6] if w[i] > .05], "lowest charged": {
+                    str(z): round(float(m2[nm == z].min()), 1) for z in sorted(set(nm))
+                    if z != "N" and m2[nm == z].min() < 0}})
+            print("  ", tag, json.dumps(rows[-1]), flush=True)
+            if w.max() > top:
+                break
+        w = np.where(on, np.maximum(w * np.exp(-m2 * min(.02, .2 / abs(m2[on]).max())), 1e-6), 0)
+    save(**{tag + " flow": rows})
+
+
 def hypers(c, e, w):
     """[(6 q, x, j)] of the 5D hypermultiplets with x != 0 next to the plane w."""
-    m = c.model(w)
-    st, g, keep = fs.light_states(c, m), c.par.form, (mp.get, mp.model)
+    st, keep = fs.light_states(c, c.model(w)), (mp.get, mp.model)
     mp.get, mp.model = (lambda _: (c, {"here": w})), (lambda _: st)
     vq.Exchange.short = fs.short
     try:
@@ -131,7 +191,6 @@ def hypers(c, e, w):
         vm.Soft.__init__(x, None, "here")
     finally:
         mp.get, mp.model = keep
-    assert g is not None
     out = [(q, z[0], z[1]) for q, r in x.u.items() for z in r
            if abs(z[4] - 1 / 3) < .01 or abs(z[4] - 2 / 3) < .01]
     out += [(q, z[0], z[1]) for q, r in x.t.items() for z in r]
@@ -160,9 +219,6 @@ def test(c, e, w, t, al, m, g2=.5):
                 names[k] = round(v, 2), round(math.sqrt(mass2), 3), round(abs(float(
                     q @ gi @ d)), 2)
     return names
-
-
-UNIT = vm.UNIT
 
 
 def scan(folder, tag, count, seed=2, m=.3162):
@@ -205,5 +261,7 @@ if __name__ == "__main__":
         traces(folder)
     if what == "valley":
         valley(folder, rest[0])
+    if what == "flow":
+        flow(folder, rest[0])
     if what == "scan":
         scan(folder, rest[0], *map(int, rest[1:]))

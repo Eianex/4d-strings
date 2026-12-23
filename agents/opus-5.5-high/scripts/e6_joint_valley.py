@@ -10,11 +10,9 @@ not small: `Bend` sums all orders in mu,
 `Coupled` keeps the integer charges x of every coupling, so the soft masses are smooth functions of
 (t, alpha): M_5 = |x.t|, phase = x.alpha + j.
 
-    python e6_joint_valley.py DIR TAG joint [m ...]     needs DIR/TAG of e6_fi_search.py
-    python e6_joint_valley.py DIR TAG scan N [m]        N starts: every valley and its gauge group
+    python e6_joint_valley.py DIR TAG m [m ...]     needs DIR/TAG of e6_fi_search.py
 """
 
-import itertools
 import json
 import math
 import pickle
@@ -35,6 +33,8 @@ import sympy as sp
 import verify_610_hamiltonian as vh
 from scipy.optimize import minimize
 
+OUT = Path(__file__).resolve().parents[1] / "data" / "e6_joint_valley.json"
+G2 = .05, .1, .2, .25, .3, .4, .5, .8, 1.
 UNIT = vm.UNIT
 TOP = 1.
 
@@ -306,7 +306,7 @@ class Joint:
             self.con = fr.Condensate(x, self.roots, m)
         con, rng, best = self.con, np.random.default_rng(seed), None
         con.soft, n = so, x.phi
-        for k in range(starts if f is None else 1):
+        for _ in range(starts if f is None else 1):
             z = (rng.normal(size=len(x.id)) * rng.choice([.3, 1, 2]) if f is None else
                  f + 1e-2 * rng.normal(size=len(x.id)))
             r = minimize(self.potential, z, args=(t, al, m), jac=True, method="L-BFGS-B",
@@ -424,90 +424,51 @@ class Joint:
                 np.linalg.eigvalsh((q + q.T)[np.ix_(keep, keep)] / 2))
 
 
-def group(c, w):
-    """Simple factors of the gauge group (number of roots) and ranks at the plane w."""
-    return sorted(len(z) for z in fr.factors(fr.gauge_roots(c, c.model(w)), c.gi))
-
-
-def joint(folder, tag, *ms):
-    j = Joint(folder, tag)
-    x = j.x
+def sweep(folder, tag, *ms):
+    """The valley with the condensate against g^2 at each m, starting from the first m."""
+    j, start, out = Joint(folder, tag), None, []
+    x, e = j.x, j.e
     so = soft(x, j.t0, j.a0, .3162)
     old = fr.load(folder, p23.TAGS.get(tag, tag))[2].masses(.3162)
     print(tag, "largest difference with the soft masses of e6_valley_p_masses",
           max(abs(sum(old[i][:2]) - v) for i, v in zip(x.id, so, strict=True)), flush=True)
-    p, f, out = None, None, []
-    for m in map(float, ms or (.3162, .35, .37, .39, .3, .25, .2, .15, .1, .07, .05)):
-        if m == .3:
-            p, f = p0.copy(), f0
-        v0 = j.minimum(m, p, f, cond=False)
-        p, t, al, con, v, f, mass, step = j.minimum(m, p, f)
-        if len(out) == 0:
-            p0, f0 = p.copy(), f
-        on = np.flatnonzero(f)
-        v1, g1, dm = j.v1(t, al, m)
-        z = j.e.V(t, al, m * m / 2, .42)
-        check = abs(z[0] - v1), abs(z[2] + (z[2] @ t) * (j.e.K @ t) - g1[:8]).max()
-        assert max(check) < 1e-9, check
-        full, mod = j.hessian(t, al, m, con, f)
-        dist = np.arccosh(max(1., -(t @ j.e.K @ v0[1])))
-        phi = on[np.argmax(f[on]**2)]
-        i = con.id[phi]
-        b = Bend(x, i)
-        w = f[phi]**2
-        lin, bent = b.energy(1e-6 * w, t, al, m, j.g2) * 1e6, b.energy(w, t, al, m, j.g2)
-        light = sorted({round(float(z), 3) for z in 2 * np.sqrt(np.maximum(
-            j.e.tower(t, .2)[0], 0))})[:4]
-        off = mass[f == 0]
-        row = {"m": m, "V_1": v1, "V_cond/unit": v, "V_cond": v * j.scale, "dV_1/dln m": dm,
-               "vevs": [[*map(int, con.end[k]), round(float(con.q[k] @ con.gi @ con.t), 2),
-                         round(float(f[k]**2), 3), round(float(con.soft[k]), 3)] for k in on],
-               "lowest mass^2 of the rest": round(float(off.min()), 3),
-               "moduli moved": [round(float(dist), 4), round(float(abs(al - v0[2]).max()), 4)],
-               "lowest Hessian": (1e4 * full[:4]).round(3).tolist(), "negative":
-               int((full < -1e-9).sum()), "light": light, "step": float(step),
-               "soft energy linear, all orders": [round(float(lin), 3), round(float(bent), 3)],
-               "p": p.tolist()}
+    for m in map(float, ms):
+        p, t0, a0, con, *_, size = j.minimum(m, start, cond=False)
+        v0, _, dm = j.v1(t0, a0, m)
+        if size > 1e-5:
+            print(tag, "m", m, "valley of V_1 lost", flush=True)
+            continue
+        start = p if start is None else start
+        h0 = 1e4 * j.hessian(t0, a0, m, con, np.zeros(len(x.id)))[0]
+        row = {"m": m, "V_1": v0, "dV_1/dln m": dm, "Hessian/1e-4": h0[1:4].round(2).tolist(),
+               "condensate": []}
+        print(tag, json.dumps(row), flush=True)
         out.append(row)
-        print(json.dumps({k: z for k, z in row.items() if k != "p"}), flush=True)
-    sub = Path(folder) / p23.TAGS.get(tag, tag)
-    (sub / "joint.json").write_text(json.dumps(out))
-
-
-def scan(folder, tag, count, m=.3162, seed=2):
-    c, w = p23.get(folder, tag)
-    keep, mp.get = mp.get, lambda _: (c, w)
-    e = en.Energy(Path(folder) / p23.TAGS.get(tag, tag))
-    mp.get = keep
-    y2, seen = m * m / 2, {}
-    todo = [z for z in fs.starts_at(e, y2, 6 * int(count), seed) if z[1] > .4]
-    rng = np.random.default_rng(seed)
-    todo = [todo[k] for k in rng.permutation(len(todo))[:int(count)]]
-    for _, h, p in todo:
-        p, done = fs.lowest(e, p, y2, 60)
-        t, n, al = e.split(p)
-        t = t / math.sqrt(-n)
-        v = e.V(t, al, y2, .3, False)
-        if not done:
-            print("  runaway or stopped", f"{v:.4e}", flush=True)
-            continue
-        k = round(1e6 * v)
-        if k in seen:
-            continue
-        hs, grad = e.hessian(t, al, y2), abs(e.full(t, al, y2)).max()
-        q = fs.plane(c, e, t, al, sp.Rational(1, 20))[0]
-        seen[k] = p, hs
-        print(f"  V {v:.4e} gradient {grad:.0e} Hessian/1e-4", (1e4 * hs[:4]).round(2).tolist(),
-              "simple factors (roots)", group(c, q), "neutral light",
-              e.report(t, al, y2).split("n ")[1], flush=True)
-    return seen
-
-
-def main():
-    folder, tag, what, *rest = sys.argv[1:]
-    {"joint": joint, "scan": scan}[what](folder, tag, *(float(z) for z in rest))
+        f = None
+        for g2 in G2:
+            j.g2, j.scale = g2, g2 / UNIT**2
+            if j.bend:
+                j.bend.g2 = g2
+            q, t, al, con, v, f1, mass, size = j.minimum(m, p, f, rounds=25)
+            far = float(np.arccosh(max(1., -(t @ e.K @ t0)))), float(abs(al - a0).max())
+            if size > 1e-5 or far[0] > 1:
+                row["condensate"].append({"g2": g2, "lost": True})
+                print("   g2", g2, "lost", flush=True)
+                break
+            p, f, h = q, f1, 1e-3
+            slope = (j.value(p, m * math.exp(h), f, True)
+                     - j.value(p, m * math.exp(-h), f, True)) / 2 / h
+            z = {"g2": g2, "V_c": round(v, 2), "V": float(j.v1(t, al, m)[0] + j.scale * v),
+                 "dV/dln m": float(slope), "vevs [end, M^2 of the end, w]":
+                 [[*map(int, con.end[k]), round(float(f[k]**2), 2)] for k in np.flatnonzero(f)],
+                 "lowest mass^2 of the other brane scalars": round(float(mass[f == 0].min()), 3),
+                 "Hessian/1e-4": (1e4 * j.hessian(t, al, m, con, f)[0][1:4]).round(2).tolist(),
+                 "moved": np.round(far, 3).tolist()}
+            row["condensate"].append(z)
+            print("  ", json.dumps(z), flush=True)
+    data = json.loads(OUT.read_text()) if OUT.exists() else {}
+    OUT.write_text(json.dumps(data | {tag: out}, indent=1) + "\n")
 
 
 if __name__ == "__main__":
-    assert len(list(itertools.islice(sys.argv, 4))) == 4, __doc__
-    main()
+    sweep(*sys.argv[1:])

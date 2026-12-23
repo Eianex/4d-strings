@@ -4,7 +4,7 @@ Tarea `endpoint-2532`, opus-5.5-high (Opus 5.6), 23 de diciembre de 2026. Contin
 
 ## 1. Resultado
 
-1. **La inestabilidad cuártica sobrevive a la comprobación y sale más fuerte.** El primer cálculo tenía fallos. En el punto con 202 fermiones, λ no es −10,9: es **−19,48**. Dos métodos de integración dan lo mismo a 0,01 y el caso supersimétrico conocido sale a 10⁻³ o mejor.
+1. **La inestabilidad cuártica sobrevive a la comprobación y sale más fuerte.** El primer cálculo tenía fallos. En el punto con 202 fermiones, λ no es −10,9: es **−19,48**. Dos métodos de integración dan lo mismo a 0,01 y el caso supersimétrico conocido sale a 4·10⁻⁴ o mejor.
 2. **El criterio λ > −1 no basta.** Los B pueden encenderse sin coste a orden cuártico (direcciones D-planas). Entonces m²(A) = g² Σ λ |B|², y basta con que esa suma sea negativa. Lo es en los seis puntos, para los tres A.
 3. **El final de la caída está fuera de control.** Con los términos conocidos, V está acotado por debajo, pero el mínimo se va a |B| → ∞. Lo que lo pararía es un término cuártico de los escalares χ de θ²h que no está calculado.
 4. **Si los A que se encienden son los neutros, la física es buena en varias cosas a la vez.** El fotón de B − L gana masa, los tres neutrinos derechos pueden tener masa de Majorana, los cinco pares L ganan masa y el protón sigue protegido a todo orden perturbativo.
@@ -34,7 +34,7 @@ El primero se ve así: G(x) calculada en un canal y en el otro difería en un 1 
 | otro método: tres regiones y resta con integral exacta, sin corte | −19,472 frente a −19,478; −5,19 frente a −5,20; 0,740 frente a 0,738; −0,114 frente a −0,115 |
 | los tres canales, uno contra otro | 10⁻⁵ con cortes altos |
 | residuo medido en x = 1 frente al cúbico exacto | 0,16661 y 0,16660 |
-| parejas dentro de ⟨θ⟩ o de ⟨θh⟩: debe salir λ = q_A·q_B | desviación entre 10⁻⁵ y 1,5·10⁻³ en diez parejas |
+| parejas dentro de ⟨θ⟩ o de ⟨θh⟩: debe salir λ = q_A·q_B | desviación de 4·10⁻⁴ o menos en diez parejas |
 
 El último es la prueba más fuerte: usa la misma red, los mismos bloques y el mismo integrador, con la respuesta conocida del término D.
 

@@ -1039,3 +1039,23 @@ def test_r6103_r6107_model_2532_quartic():
     assert good["unbroken"] == ["6Y", "X"] and good["Majorana"] == good["Dirac"] == 3
     assert not any(good["proton"].values())
     assert good["masses"] == {"Q": 2, "u": 2, "d": 1, "L": 5, "e": 2}
+
+
+def test_r6108_r6111_valley_of_model_p(capsys):
+    """Stored quartics and one-loop masses at the valley of P; the scan of its Z2 characters."""
+    _program()
+    import e6_model_p as p
+    import e6_valley_p_proton as v
+    raw = json.loads((p.DATA / "e6_valley_p.json").read_text())
+    lam = dict(raw["most_negative_quartic"])
+    assert lam[.3162] > -1 > lam[.3391] > lam[.3742]
+    assert abs(lam[.1581] + .75) < 1e-3                            # supersymmetric limit
+    assert all(z[3] < 0 for z in raw["flat_pair"]["[m, lambda_AB, lambda_AB', half sum]"])
+    rows = raw["scalar_masses"]["valley m=0.3162"]
+    for z in rows:
+        assert abs(z["soft"] + z["qT"] - z["origin"]) < .02
+    negative = {(z["field"], z["qT"]) for z in rows if z["neutral_vacuum"] < -1}
+    assert negative == {("ec", -2), ("L/Hd", -3)}
+    v.characters(v.Labels(), 2)
+    out = capsys.readouterr().out
+    assert "'masses allowed': 1296" in out and "'no QQQL': 0, 'no uude': 0" in out

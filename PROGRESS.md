@@ -4,6 +4,33 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 23 de diciembre de 2026 (quinta entrada) · Frente B: el top y el Higgs encajan a la vez en S5c, y la fuerza fuerte se queda a un paso
+
+**La idea.** Nadie ha visto superpartículas. Quizá pesan muchísimo más de lo que alcanza el LHC. En S5c hay además unas partículas sobrantes que deberían pesar más o menos lo mismo que ellas. Hemos puesto todo a una sola masa, m_S, con el Modelo Estándar solo por debajo. Y hemos preguntado si salen a la vez las tres fuerzas, la masa del top y la del Higgs.
+
+**Qué salió.**
+- **No hay solución completa, pero falta una sola cosa (R6131).** Dos de las fuerzas se encuentran si m_S ronda 10⁹ GeV. La tercera, la fuerte, sale 0,10 y se mide 0,118. *Comprobado con código, sin las correcciones propias de la cuerda.*
+- **El top y el Higgs sí encajan a esa misma masa (R6132).** Los campos encendidos que hacen falta se parecen a los del candidato V: 0,044 frente a 0,051. *Argumento físico con números.*
+- **La masa de 10¹² GeV era un ajuste (R6128).** Una simetría de V prohíbe la masa de esas partículas mientras no se rompa la supersimetría. *Deducido con cuentas exactas; el tamaño es un argumento físico.*
+- **V choca con el quark charm (R6130).** Si el charm pesa lo que debe, aparecen quarks extra que estropean la unión de las fuerzas. *Comprobado con código, con las superpartículas en el TeV.*
+- **Los neutrinos salen demasiado pesados en V (R6133).** Unos 200 eV en un caso típico, cuando el límite está por debajo de 1 eV. *Estimación.*
+- **El 1,983 del top aguanta.** Otra cuenta, escrita desde cero, da 1,976 ± 0,009. *Comprobado con código.*
+
+| con todo a m_S | sale | medido | ¿ajustado? |
+|---|---:|---:|---|
+| dos fuerzas iguales | m_S = 0,4–1,3·10⁹ GeV | – | sí: m_S y la intensidad de la cuerda |
+| masa del Higgs | 125,2 GeV | 125,2 | sí: con tan β, el reparto entre los dos Higgs |
+| masa del top | 172,6 GeV | 172,6 | sí: con el tamaño de los campos encendidos |
+| **fuerza fuerte, α₃** | **0,097–0,103** | **0,118** | **no: falla** |
+
+**Qué significa.** Cinco datos y cuatro números ajustados: queda una predicción, y falla por un 13–21 % a la escala de la cuerda. Las correcciones de la cuerda podrían taparlo, pero no están calculadas. Lo interesante es que las fuerzas, el Higgs y una estimación de la fuerza oculta señalan la misma zona, entre 10⁹ y 10¹⁰ GeV.
+
+**El precio.** Un Higgs tan ligero al lado de partículas de 10⁹ GeV exige que dos números enormes se cancelen con 14 cifras. Este escenario no explica por qué.
+
+**Qué viene.** Calcular esas correcciones de la cuerda en S5c. Si no van en la dirección correcta, esta versión de S5c queda descartada.
+
+**Registro:** R6128 a R6133; notas en R6116, R6121 y R6122. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 78 y 79. Informes: [masa intermedia, top y charm](agents/opus-5.5-high/reports/charm-s5c.md) y [superpartículas a gran escala](agents/opus-5.5-high/reports/high-scale-susy.md).
+
 ## 23 de diciembre de 2026 (cuarta entrada) · Frente B: masas exactas en el 2532; el modelo queda apartado
 
 **La idea.** Un vacío es estable si ningún campo quiere encenderse solo, es decir, si ninguna masa² es negativa. Hasta ahora estimábamos esas masas con fórmulas parciales. Ahora sabemos calcularlas enteras, con todas las vibraciones de la cuerda, para uno de los grupos de escalares del modelo.

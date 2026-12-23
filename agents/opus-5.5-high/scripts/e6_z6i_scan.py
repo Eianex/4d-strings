@@ -118,23 +118,35 @@ def orbits(elems, index, gens, p):
 
 
 def stabiliser(sp, r, e, w, p):
-    """Generators (Schreier, 400 random words) of the stabiliser of the vector e[r] mod p."""
+    """Generators (Schreier, 300 random words) of the stabiliser of the vector e[r] mod p."""
     rng = np.random.default_rng(5)
-    word, todo = {int(r): np.eye(14, dtype=int)}, [int(r)]
-    while todo:
-        i = todo.pop()
-        for g in sp.gens:
-            j = int(((e[i] @ g) % p) @ w)
-            if j not in word:
-                word[j] = word[i] @ g
-                todo.append(j)
-    keys, st = list(word), {}
-    for _ in range(400):
-        i, g = keys[rng.integers(len(keys))], sp.gens[rng.integers(len(sp.gens))]
-        j = int(((e[i] @ g) % p) @ w)
-        s = word[i] @ g @ np.round(np.linalg.inv(word[j])).astype(int)
+    parent, step = np.full(len(e), -1, np.int32), np.zeros(len(e), np.int8)
+    parent[r], front, orbit = r, np.array([r]), [np.array([r])]
+    while len(front):
+        new = []
+        for i, g in enumerate(sp.gens):
+            j = ((e[front] @ g) % p) @ w
+            ok = parent[j] < 0
+            parent[j[ok]], step[j[ok]] = front[ok], i
+            new.append(np.unique(j[ok]))
+        front = np.concatenate(new)
+        orbit.append(front)
+    orbit = np.concatenate(orbit)
+    inverse = [np.round(np.linalg.inv(g)).astype(int) for g in sp.gens]
+
+    def word(j):                                           # (g, g^-1) with e[r] g = e[j]
+        g = gi = np.eye(14, dtype=int)
+        while j != r:
+            k = step[j]
+            g, gi, j = sp.gens[k] @ g, gi @ inverse[k], parent[j]
+        return g, gi
+    st = {}
+    for _ in range(300):
+        i, k = orbit[rng.integers(len(orbit))], rng.integers(len(sp.gens))
+        j = int(((e[i] @ sp.gens[k]) % p) @ w)
+        s = word(i)[0] @ sp.gens[k] @ word(j)[1]
         st[s.tobytes()] = s
-    gens = list(st.values())[:60]
+    gens = list(st.values())[:25]
     assert all(((e[r] @ s - e[r]) % p == 0).all() for s in gens)
     return gens
 
@@ -421,23 +433,26 @@ def weight_counts(q, n, fr):
     return (out[::2] + out[1::2]).T
 
 
-def r_hidden(r, fr):
-    """Roots orthogonal to colour, weak and Y: neutral under the Standard Model."""
-    a, b, w, f = fr
-    return int((np.abs(r @ np.array([a, b, w, f]).T).max(1) < 1e-4).sum())
+def x_charged(m, fr):
+    """Left-handed multiplets with the charge of the X boson, F / 2: an adjoint of SU(5)."""
+    x = fr[3] / 2
+    sm = np.array(fr)
+    return int(sum(n[np.abs((euclid(q) - x) @ sm.T).max(1) < 1e-4].sum()
+                   for q, n in m.chiral().values()))
 
 
 def breaking(lh, r, fr):
-    """(SM singlet charges, roots of the non-SM group that survive all singlet vevs, rank left)."""
+    """(SM singlet charges, roots with SM charge that survive all singlet vevs: 8 for the Standard
+    Model, 20 for SU(5); rank left)."""
     a, b, w, f = fr
     y = f - (4 * a + 2 * b) / 3 - w
     sm = np.array([a, b, w, y])
     q = np.unique(np.array([x for c in lh.values() for x in c]), axis=0)
     s = q[np.abs(q @ sm.T).max(1) < 1e-4]
     if not len(s):
-        return 0, len(r), 18
+        return 0, len(r), 14
     # unbroken torus = orthogonal complement of the singlets; a root survives if orthogonal to all
-    left = int((np.abs(r @ s.T).max(1) < 1e-4).sum())
+    left = int(((np.abs(r @ s.T).max(1) < 1e-4) & (np.abs(r @ sm.T).max(1) > 1e-4)).sum())
     return len(s), left, int(14 - np.linalg.matrix_rank(s, tol=1e-4))
 
 
@@ -469,7 +484,8 @@ def scan(case, p, log, only=None):
     for head, lat, hs in models(sp, p, only):
         famb, feu = lat.f_vectors()
         print(json.dumps(head), len(famb), "F", round(time.time() - t0), "s", flush=True)
-        stat, net, fam, seen = Counter(), Counter(), Counter(), set()
+        stat, seen = Counter(), set()
+        net, fam = ({t: Counter() for t in (True, False)} for _ in range(2))
         for h in hs:
             stat["models"] += 1
             fh = famb @ G24 @ h
@@ -479,22 +495,20 @@ def scan(case, p, log, only=None):
             if not fr:
                 continue
             stat["with a frame"] += 1
-            fr = [w for w, k in zip(fr, roots_in_span(r, fr), strict=True) if k == 8]
-            if not fr:
-                continue
-            stat["breakable frame"] += 1
+            free = roots_in_span(r, fr) == 8                  # False: an SU(5) with its X bosons
+            stat["with a frame outside SU(5)"] += bool(free.any())
             m = zi.Model(case, h, lat.delta, lat.m)
             m.dd = lat.d1
             q, n = net_index(m)
             assert gs_defect(q, n, sp.b) < 1e-6 * max(1, n.sum()), ("Green-Schwarz", h.tolist())
             wc = weight_counts(q, n, fr)
-            for k in np.unique(np.abs(wc[:, 0])):
-                net[int(k)] += 1
-            same = np.unique(np.abs(wc[(wc == wc[:, :1]).all(1), 0]))
-            for k in same:
-                fam[int(k)] += 1
-            fr = [w for w, x in zip(fr, wc, strict=True) if (np.abs(x) == 3).all()
-                  and len(set(x)) == 1]
+            same = (wc == wc[:, :1]).all(1)
+            for t in (True, False):
+                for k in np.unique(np.abs(wc[free == t, 0])):
+                    net[t][int(k)] += 1
+                for k in np.unique(np.abs(wc[same & (free == t), 0])):
+                    fam[t][int(k)] += 1
+            fr = [w for w, x in zip(fr, same & (np.abs(wc[:, 0]) == 3), strict=True) if x]
             if not fr:
                 continue
             comp = components(r)
@@ -509,18 +523,21 @@ def scan(case, p, log, only=None):
                 sm, only_sm = is_exact(dict(con))
                 three = only_sm and {abs(x) for x in sm} == {3.} and len(set(sm)) == 1
                 stat["exact 3"] += three
-                left = breaking(left_handed(m), r, w)[1:] if three else None
-                stat["exact 3, breaks to the SM"] += three and left[0] - r_hidden(r, w) == 8
+                left = [breaking(left_handed(m), r, w)[1], x_charged(m, w)]
+                stat["exact 3, breaks to the SM"] += three and left[0] == 8
+                stat["exact 3, with an adjoint"] += three and left[1] > 0
                 with open(log, "a") as fo:
                     fo.write(json.dumps({"case": case, "p": p, "delta": head["delta class"],
                              "216 h": np.round(216 * h).astype(int).tolist(),
                              "216 delta": np.round(216 * lat.delta).astype(int).tolist(),
                              "group": name, "kind": kind, "net": [[list(k), v] for k, v in con],
-                             "3 families": three, "left": left, "D1": lat.d1}) + "\n")
+                             "3 families": three, "roots left": left[0], "adjoint": left[1], "D1": lat.d1}) + "\n")
                 if three:
                     print("  THREE", kind, name, left, flush=True)
-        print("   models with a reading of net weight count Q:", dict(sorted(net.items())),
-              "and with Q = u = d = L = e:", dict(sorted(fam.items())))
+        for t in (True, False):
+            print("  ", "outside SU(5):" if t else "inside SU(5):", "models by net weight count Q",
+                  dict(sorted(net[t].items())), "and with Q = u = d = L = e",
+                  dict(sorted(fam[t].items())))
         print("  ", dict(stat), "distinct readings", len(seen), round(time.time() - t0), "s",
               flush=True)
 

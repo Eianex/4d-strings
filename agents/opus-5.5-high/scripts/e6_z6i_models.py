@@ -3,7 +3,7 @@
 `engine`     the model of a scan row in the exact modular engine (any order of delta); compares the
              left-handed fermions with the lattice count of e6_z6i_index.Model.chiral.
 `table`      multiplets of SU(3) x SU(2) x U(1)_Y: net numbers and pairs, by sector.
-`breaking`   which roots outside the Standard Model survive when every SM singlet scalar that is
+`breaking`   (in e6_z6i_scan) roots with SM charge that survive when every SM singlet scalar that is
              charged takes a vev (necessary condition only: D and F terms not imposed).
 `stored`     the 31 models of data/e6_next_class.json (exact engine) against the lattice count, with
              the roots of all the sectors of delta, as in the scan.

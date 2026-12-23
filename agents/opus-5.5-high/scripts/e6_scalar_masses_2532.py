@@ -12,7 +12,8 @@ plane 3). Ingredients:
 `integral`: G(tau) = tau_2 int d^2z of the sum, with |z|^-4 defined by analytic continuation.
 Then m^2 = pole part + smooth part, in units of g^2 M_s^2/(48 pi^2):
     smooth = -(3/(8 pi^2)) (1/12) (1/pi^2) int_F d^2tau/tau_2^2 Re G,
-    pole   = (1/2) sum_i r_i (q.D_i)     (half of e6_fi_2532.pole_mass, see the report).
+    pole   = (1/2) sum_i r_i (q.D_i)     (half of e6_fi_2532.pole_mass: there g is the gauge
+             coupling g_a, here g^2 = 2 g_a^2, because the gauge currents have level 2).
 The combinations theta^b without h or (-1)^F h phases (al, be) = (0, 0) vanish identically: the
 smooth part is zero in the supersymmetric orbifold and only the Fayet-Iliopoulos mass is left.
 
@@ -35,6 +36,8 @@ import e6_vacuum_energy as ve
 import e6_vacuum_moduli as vm
 import numpy as np
 import sympy as sp
+from scipy.optimize import linprog, minimize
+from scipy.special import expn
 
 from strings4d import front_a3 as fa
 
@@ -44,6 +47,8 @@ SUM = np.arange(-14, 15)
 # three with T = -24, the one with W = 6, four of the twelve, u^c triplet, two d triplets, the
 # Higgs-like doublet and two Q-like fields
 IDS = [276, 237, 280, 274, 250, 259, 251, 255, 292, 285, 275, 192, 222, 206]
+# one weight of every other multiplet of the two sectors
+MORE = [198, 208, 228, 231, 261, 252, 253, 263, 264, 265, 267, 272, 273, 289]
 FACTOR = -3 / (8 * PI**2) / 12 / PI**2
 
 
@@ -337,7 +342,7 @@ class Corr:
             d["u"][u] = P, rho, self.excited(z, tau, u, *plane(z, tau, u))
         return d["u"][u]
 
-    def value(self, d, al, b, be):
+    def value(self, d, al, b, be, weight=(1, 1)):
         """Correlator (points z, scalars) with the projection theta^b h^be in the h^al sector."""
         L, z, tau = self.L, d["z"], d["tau"]
         e, sel, nu = ve.eta(tau), self.some if b else self.every, b * L.h + be * L.dl
@@ -384,7 +389,7 @@ class Corr:
                         f3 = f3 * th(float(a), float(c), (0, .5, 0, -sg / 2)[i] * z, tau)
                 t1 = np.conj(f1 * E1[0])[:, None] * S0 + np.conj(f1 * E1[1])[:, None] * S1
                 t3 = np.conj(f3 * E3[0])[:, None] * S0 + np.conj(f3 * E3[1])[:, None] * S3
-                out = out + x * .5 * (t1 + t3) * (self.sign3 == sg)
+                out = out + x * .5 * (weight[0] * t1 + weight[1] * t3) * (self.sign3 == sg)
         return out * (left * np.conj(right))[:, None] / abs(e)**4 / tau.imag
 
     def shifts(self, z, tau, b, batch=8):
@@ -420,44 +425,59 @@ def reduce(z, tau):
     return ((a + 1) % 2 - 1) * tau + (c + 1) % 2 - 1
 
 
-def integral(corr, tau, nr=5, na=4, nc=12, nb=5, rad=(.13, .18, .24)):
-    """tau_2 int d^2z. Near 0 the function is R/|z|^4 + b/z^2 + b'/zbar^2 + ...: the singular part
-    is removed with wp, whose square has integral -pi^2/tau_2 by analytic continuation. Points: polar
-    in |Re z| < 1/2, |Im z| < s; trapezoid rule in Re z above. They do not depend on tau_1, so that
-    the terms with unequal levels cancel point by point in the average over tau_1."""
-    zs, ws, r, s = [], [], np.array(rad), min(.5, tau.imag / 2)
+# Exponents a of |z|^a near z = 0 besides -4: the exchange of e^(ikX) with k_L^2 = k_R^2 = p^2 gives
+# a = p^2 - 4 with weight 1 - p^2/2. At this point the shortest such vectors have p^2 = 3/2, 8/3, 3.
+POWERS = np.array([-2.5, -1., 0., 2., 4.])
+
+
+def points(tau, start, nr=5, na=4, nb=5):
+    """Points and weights of the torus outside the disc |z| < start: polar in |Re z| < 1/2,
+    |Im z| < s; trapezoid rule in Re z above. They do not depend on tau_1, so that the terms with
+    unequal levels cancel point by point in the average over tau_1."""
+    zs, ws, s = [], [], min(.5, tau.imag / 2)
     corners = [.5 + 1j * s, -.5 + 1j * s, -.5 - 1j * s, .5 - 1j * s, .5 + 1j * s]
     for p, q in itertools.pairwise(corners):
         a, b = np.angle(p), np.angle(q)
         for t, wt in zip(*ve.gauss(na, a, b + 2 * PI * (b < a)), strict=True):
             e, n = np.exp(1j * t), 1j * (q - p)
             top = (p * np.conj(n)).real / (e * np.conj(n)).real
-            for x, wr in zip(*ve.gauss(nr, rad[0], top), strict=True):
+            for x, wr in zip(*ve.gauss(nr, start, top), strict=True):
                 zs.append(x * e)
                 ws.append(wt * wr * x)
     if (rest := tau.imag - 2 * s) > 1e-9:
         for h, wh in zip(*ve.gauss(max(2, math.ceil(2.6 * rest)), s, s + rest), strict=True):
             zs += [(k + .37) / nb - .5 + 1j * h for k in range(nb)]
             ws += [wh / nb] * nb
-    ph = np.exp(2j * PI * (np.arange(nc) + .3) / nc)
-    circ = r[:, None] * ph
-    v = corr.full(reduce(np.r_[zs, circ.ravel()], tau), tau)
-    o, ci = v[:len(zs)], v[len(zs):].reshape(len(rad), nc, -1)
+    return np.array(zs), np.array(ws)
 
+
+def disc(ci, r, ph, tau, zs, ws, start):
+    """The disc and the subtraction. Near 0 the function is R/|z|^4 + b/z^2 + b'/zbar^2 + ...:
+    these terms are removed with wp, whose square has integral -pi^2/tau_2 by analytic
+    continuation; the other powers are integrated in the disc, also by analytic continuation."""
     def harmonic(n):
-        return np.einsum("rkq,k->rq", ci, ph**-n) / nc
-    R = np.linalg.solve(np.c_[r**-4, r**0, r**2], harmonic(0))[0]
-    g = np.linalg.inv(np.c_[r**-2, r**0, r**2])
+        return np.einsum("rkq,k->rq", ci, ph**-n) / len(ph)
+    R = np.linalg.solve(r[:, None]**np.r_[-4, POWERS[:-1]], harmonic(0))[0]
+    g = np.linalg.pinv(r[:, None]**np.array([-2., 0, 2]))
     c0 = wp(1e-2 * np.exp(1j * PI * np.arange(8) / 4), tau).mean()
-    um, up = (g @ harmonic(-2))[0] - R * np.conj(c0), (g @ harmonic(2))[0] - R * c0
+    um = (g @ harmonic(-2))[0] - R * np.conj(c0)
+    up = (g @ harmonic(2))[0] - R * c0
 
     def singular(x):
         p = wp(x, tau)[..., None]
         return abs(p)**2 * R + p * um + np.conj(p) * up
-    k = np.linalg.solve(np.c_[r**0, r**2, r**4], (ci - singular(circ)).mean(1))
-    inside = PI * (k[0] * r[0]**2 + k[1] * r[0]**4 / 2 + k[2] * r[0]**6 / 3)
-    return tau.imag * (np.array(ws) @ (o - singular(np.array(zs))) + inside
-                       - R * PI**2 / tau.imag)
+    k = np.linalg.solve(r[:, None]**POWERS, (ci - singular(r[:, None] * ph)).mean(1))
+    return (2 * PI * (start**(POWERS + 2) / (POWERS + 2)) @ k - ws @ singular(zs)
+            - R * PI**2 / tau.imag)
+
+
+def integral(corr, tau, nc=8, rad=(.08, .105, .13, .18, .24), start=.13):
+    """tau_2 int d^2z of the two-point function."""
+    (zs, ws), r = points(tau, start), np.array(rad)
+    ph = np.exp(2j * PI * (np.arange(nc) + .3) / nc)
+    v = corr.full(reduce(np.r_[zs, (r[:, None] * ph).ravel()], tau), tau)
+    ci = v[len(zs):].reshape(len(r), nc, -1)
+    return tau.imag * (ws @ v[:len(zs)] + disc(ci, r, ph, tau, zs, ws, start))
 
 
 def nodes():
@@ -473,17 +493,37 @@ def nodes():
 
 
 def build(cache):
-    """Values of G at the nodes; kept in CACHE/scalar_masses.pkl after each node."""
-    corr, kept = Corr(cache), Path(cache) / "scalar_masses.pkl"
-    done = pickle.loads(kept.read_bytes()) if kept.exists() else {}
-    for k, (x, y, w) in enumerate(nodes()):
-        if k not in done:
-            g = integral(corr, complex(x, y))
-            done[k] = x, y, w, g
-            kept.write_bytes(pickle.dumps(done))
-            print(k, x, y, g.real.round(1).tolist(), flush=True)
-    DATA.write_text(json.dumps({"scalars": IDS, "nodes": [
-        [*done[k][:3], done[k][3].real.round(4).tolist()] for k in sorted(done)]}) + "\n")
+    """Values of G at the nodes, kept in CACHE after each node."""
+    out = {"nodes": [n[:3] for n in nodes()], "G": {}}
+    for name, ids in (("", IDS), ("_more", MORE)):
+        kept, corr = Path(cache) / f"scalar_masses{name}.pkl", None
+        done = pickle.loads(kept.read_bytes()) if kept.exists() else {}
+        for k, (x, y, w) in enumerate(nodes()):
+            if k not in done:
+                corr = corr or Corr(cache, ids=ids)
+                done[k] = x, y, w, integral(corr, complex(x, y))
+                kept.write_bytes(pickle.dumps(done))
+                print(k, x, y, done[k][3].real.round(1).tolist(), flush=True)
+        for j, i in enumerate(ids):
+            out["G"][str(i)] = [round(float(done[k][3][j].real), 3) for k in sorted(done)]
+    DATA.write_text(json.dumps(out) + "\n")
+
+
+def smooth(values, where):
+    """Smooth part of m^2, the share of tau_2 > 3 in it and half the difference between its two
+    estimates. For large tau_2 a loop with a massless scalar and one H of mass m grows as
+    A + c (1 - exp(-kappa tau_2))/kappa, kappa = pi alpha' m^2; A and c come from the last two
+    averages over tau_1, with alpha' m^2 = 1/12 and 1/3 (the lightest H at this point)."""
+    rows = {}
+    for (_, y, w), g in zip(where, values, strict=True):
+        rows.setdefault(round(y, 9), []).append((w, g))
+    body, (y0, y1), tail = sum(w * g for r in rows.values() for w, g in r), sorted(rows)[-2:], []
+    g0, g1 = (np.mean([g for _, g in rows[y]]) for y in (y0, y1))
+    for k in (PI / 12, PI / 3):
+        c = (g1 - g0) * k / (math.exp(-k * y0) - math.exp(-k * y1))
+        top = g1 + c * math.exp(-k * y1) / k
+        tail.append(FACTOR * (top - c / k * expn(2, 3 * k)) / 3)
+    return FACTOR * body + np.mean(tail), np.mean(tail), abs(tail[0] - tail[1]) / 2
 
 
 def check(cache):
@@ -511,6 +551,17 @@ def check(cache):
     d = corr.prepare(z, tau)
     zero = [abs(corr.value(d, 0, b, 0)).max() / abs(corr.value(d, 1, b, 0)).max() for b in (0, 2)]
     print("projections (0, theta^b, 0) over (1, theta^b, 0)", zero)
+    # sign and size of the pole part: with k != 0 the vertex adds sqrt(alpha' k^2/2) times the
+    # unexcited operator exp(i q.Y + i r.H), whose two-point function has the term
+    # 4 pi^2 <(q.p)(r.n)>/|z|^2; the plane-1 excited part alone has the same with (-1/2, sg/2)
+    rad, ph = np.array([.05, .08, .12, .17]), np.exp(2j * PI * (np.arange(6) + .3) / 6)
+    d1 = corr.prepare((rad[:, None] * ph).ravel(), tau)
+    v = corr.value(d1, 0, 2, 1, (1, 0)).reshape(4, 6, -1).mean(1)
+    v = np.linalg.solve(rad[:, None]**np.array([-4., -2, 0, 2]), v)[1]
+    J = fi.Insertion(ve.Vacuum(corr.split)).seed((0, 0, 2, 1), tau) @ corr.L.nth(tau)[0]
+    r1 = np.array([[0, -.5, 0, sg / 2] for sg in corr.sign3])
+    print("two-point function against one-point function of J_A J_R", v.real, 2 * PI**2 / tau.imag
+          * np.einsum("ki,iA,AB,kB->k", r1, J, m.gi, corr.q).real)
     v = corr.shifts(z, tau, 0)
     print("theta^0: T", abs(corr.shifts(z, tau + 1, 0) / v - 1).max(), "S",
           abs(corr.shifts(z / tau, -1 / tau, 0) / abs(tau)**4 / v - 1).max())
@@ -520,6 +571,99 @@ def check(cache):
         print("multiplet of", k, i, "spread", abs(v[:, c] / v[:, c[:1]] - 1).max())
 
 
+def multiplets(m):
+    """Representative -> weights of the same SU(3) x SU(2) multiplet and right momentum."""
+    roots = np.array([*json.loads(fi.DATA.read_text())["colour"], vc.model()["weak_root"]], float)
+    drop = np.linalg.pinv(roots) @ roots
+    out = {}
+    for i, s in enumerate(m.S):
+        if s["a"] == 3 and s["L"][20] > 0:
+            v = s["q"] - s["q"] @ drop
+            out.setdefault((s["k"], *np.round(v, 5) + 0., *s["L"][20:]), []).append(i)
+    return {next(i for i in v if i in IDS + MORE): v for v in out.values()}
+
+
+def masses(m):
+    raw, D = json.loads(DATA.read_text()), np.array(
+        json.loads(fi.DATA.read_text())["tadpoles"]["plane"][0])
+    out = {}
+    for i, g in raw["G"].items():
+        s, tail, err = smooth(g, raw["nodes"])
+        out[int(i)] = {"pole": fi.pole_mass(m, D, int(i)) / 2, "smooth": s, "tail": tail,
+                       "tail error": err}
+        out[int(i)]["m2"] = out[int(i)]["pole"] + s
+    return out
+
+
+def vacuum(m, mass, rows):
+    """Minimum of sum 2 m_i^2 w_i + |sum w q|^2/2 with w = |phi|^2 >= 0 over the weights `rows`
+    (units M_s^2/(48 pi^2); potential over the gauge coupling g_a^2 = g^2/2), or a D-flat
+    direction with negative slope. `rows` must have at most one weight of each multiplet: then the
+    D-terms of the roots vanish and the ones of the Cartan generators are enough."""
+    q, c = np.array([m.S[i]["q"] for i, _ in rows]), np.array([2 * mass[r]["m2"] for _, r in rows])
+    flat = linprog(c, A_eq=np.vstack([q.T, np.ones(len(rows))]), b_eq=[0] * q.shape[1] + [1],
+                   bounds=(0, None), method="highs")
+    if flat.status == 0 and flat.fun < -1e-6:
+        return -math.inf, {"D-flat": {rows[k][0]: round(float(w), 4) for k, w in enumerate(flat.x)
+                                      if w > 1e-6}, "slope": round(flat.fun / 2, 3)}
+    A = (q @ np.linalg.cholesky(m.gi)).T
+    r = minimize(lambda w: (c @ w + (A @ w) @ (A @ w) / 2, c + A.T @ (A @ w)), np.ones(len(c)),
+                 jac=True, bounds=[(0, None)] * len(c), method="L-BFGS-B",
+                 options={"maxiter": 20000, "ftol": 1e-14, "gtol": 1e-8})
+    U = np.array([m.gi @ m.trace, fi.U1["W"], fi.U1["B-L"], fi.U1["6Y"]]).T
+    return r.fun, {"vevs": {rows[k][0]: round(float(w), 2) for k, w in enumerate(r.x) if w > .01},
+                   "V": round(r.fun, 1), "left on T, W, B-L, 6Y": (r.x @ q @ U).round(2).tolist()}
+
+
+def deepest(m, mass, tries=12, seed=0):
+    """Local search over the choice of one weight in each charged multiplet."""
+    groups = {r: v for r, v in multiplets(m).items() if r in mass}
+    rng, best = np.random.default_rng(seed), (math.inf, None)
+    for _ in range(tries):
+        pick = {r: int(rng.choice(v)) for r, v in groups.items()}
+        now, better = vacuum(m, mass, [(i, r) for r, i in pick.items()]), True
+        while better and now[0] > -math.inf:
+            better = False
+            for r, v in groups.items():
+                for i in v:
+                    new = {**pick, r: i}
+                    val = vacuum(m, mass, [(j, k) for k, j in new.items()])
+                    if val[0] < now[0] - 1e-3:
+                        pick, now, better = new, val, True
+        best = min(best, now, key=lambda t: t[0])
+        if best[0] == -math.inf:
+            break
+    return best[1]
+
+
+def report():
+    m = fi.model()
+    mass, groups = masses(m), multiplets(m)
+    print("scalar  sector  colour t3 6Y    T   W  B-L    pole  smooth  (y>3)    m^2")
+    for i, v in sorted(mass.items(), key=lambda t: t[1]["m2"]):
+        s = m.S[i]
+        print(f"{i:5d} {s['k']!s:8s} {len(groups[i]):2d}x {s['Y']:3d} "
+              f"{s['q'] @ m.gi @ m.trace:5.0f} {s['q'] @ fi.U1['W']:4.0f} "
+              f"{s['q'] @ fi.U1['B-L']:5.2f} {v['pole']:7.2f} {v['smooth']:7.2f} "
+              f"{v['tail']:6.2f}+-{v['tail error']:.2f} {v['m2']:7.2f}")
+    neutral = [(i, i) for i in mass if i in m.neutral]
+    print("neutral only:", vacuum(m, mass, neutral)[1])
+    for i in sorted(mass, key=lambda i: mass[i]["m2"])[:4]:
+        print("only", i, vacuum(m, mass, [(i, i)])[1])
+    print("one weight of every multiplet:", deepest(m, mass))
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    p.add_argument("--build", metavar="CACHE")
+    p.add_argument("--check", metavar="CACHE")
+    a = p.parse_args()
+    if a.check:
+        return check(a.check)
+    if a.build:
+        build(a.build)
+    report()
+
+
 if __name__ == "__main__":
-    import sys
-    {"--build": build, "--check": check}[sys.argv[1]](sys.argv[2])
+    main()

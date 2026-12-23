@@ -51,7 +51,8 @@ def hnf(rows):
 
 def smith(rows, n):
     """Diagonal d and unimodular V with rows V = diagonal, up to row operations."""
-    A, V, k, ds = [list(r) for r in rows], [[int(i == j) for j in range(n)] for i in range(n)], 0, []
+    A, k, ds = [list(r) for r in rows], 0, []
+    V = [[int(i == j) for j in range(n)] for i in range(n)]
     while True:
         nz = [(abs(A[i][j]), i, j) for i in range(k, len(A)) for j in range(k, n) if A[i][j]]
         if not nz:
@@ -241,6 +242,17 @@ def x_coupling(m):
     return {"k_Y": 2 * y @ G @ y, "k_B-L": 2 * b @ G @ b, "c": c, "k_X": 2 * x @ G @ x}
 
 
+def u_prime(m):
+    """3U' of model S (reports/model-s.md) written with T, W, B-L and Y: 2 for Q, u, e, -1 for d,
+    L, 5 for nu^c. W does not enter."""
+    t = 5 / 24 * m.gi @ m.trace - fi.U1["6Y"] / 2 + 15 / 4 * fi.U1["B-L"]
+    want = {"Q": 2, "u": 2, "d": -1, "L": -1, "e": 2}
+    for k, v in want.items():
+        got = [m.F[i]["q"] @ t for i in m.f[k] if m.F[i]["k"] == fi.FAMILY[k]]
+        assert len(got) == 3 and np.abs(np.array(got) - v).max() < 1e-6
+    return t
+
+
 def describe(q, m, vevs):
     pairs, bad = q.state(vevs)
     U = np.array([m.S[i]["q"] for i in vevs]) @ np.array(
@@ -263,7 +275,12 @@ def report(seconds):
     out["X"] = x_coupling(m)
     out["sets"] = {"A": describe(q, m, keep), "A + (1,0)": describe(q, m, keep + one),
                    "A + one (1,0)": describe(q, m, keep + one[:1]),
-                   "all D-flat fields": describe(q, m, [q.conj[i] for i in f["B"]])}
+                   "all D-flat fields": describe(q, m, [q.conj[i] for i in f["B"]]),
+                   "example 1": describe(q, m, [14, 48, 50, 136, 140, 146, 237, 241]),
+                   "example 2": describe(q, m, [17, 46, 50, 142, 158, 162, 237, 294])}
+    t = u_prime(m)
+    out["3U' of the neutral scalars"] = [[list(k), u, c] for (k, u), c in sorted(Counter(
+        (m.S[i]["k"], round(float(m.S[i]["q"] @ t), 3) + 0.) for i in (*f["all"], *one)).items())]
     sets = [(v, a) for a in (1, 0) for v in vertices(m, f, a)]
     five = [(v, a) for v, a in sets if any(m.S[i]["k"] == (5, 1) for i in v)]
     plain = [v for v, a in sets if a and (v, a) not in five]
@@ -275,6 +292,13 @@ def report(seconds):
         "T cancelled without (5,1)": [[*k, c] for k, c in Counter(
             q.state(v) for v in plain).most_common(4)]}
     rng, best = random.Random(0), Counter()
+    free = [v for v, a in sets if not a]
+    for _ in range(3000):
+        v = set().union(*rng.sample(free, rng.randint(1, 4)), rng.sample(one, rng.randint(1, 3)))
+        best[q.state(v)[0][2:4]] += 1
+    out["D-flat vertices without T, plus (1,0) vevs"] = [
+        ["massless pairs d, L", *k, "sets", c] for k, c in best.items()]
+    best = Counter()
     for _ in range(4000):
         v = set(rng.choice(plain)).union(*(x for x, _ in rng.sample(five, rng.randint(1, 3))))
         best[q.state(v)] += 1

@@ -18362,3 +18362,99 @@ date = "2026-12-23"
 depends_on = ["R6117", "R6134", "R6136"]
 assumptions = ["|W|^2 e^K proportional to exp(-Delta_h/3), one condensate", "with a free dilaton there is no minimum"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_s5c_thresholds_and_large_torus", "agents/opus-5.5-high/scripts/e6_large_torus_s5c.py", "agents/opus-5.5-high/data/e6_large_torus_s5c.json", "agents/opus-5.5-high/reports/large-torus-s5c.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6140"
+title = "S5, S5b and S5c: matter parity is an unbroken discrete gauge symmetry (Z_2) on 1, 9 and 6 D-flat sets of neutral fields with only hypercharge left. It forbids u^c d^c d^c, Q L d^c, L L e^c and L H_u to all orders. No Z_3, Z_4 or Z_6 with W invariant that lets the extra pairs weigh also forbids QQQL"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6112", "R6113", "R6114"]
+assumptions = ["complete list of the characters of the selection rules, only fields neutral under the hidden group", "a Z_4 or Z_6 R symmetry is not covered: see sigma in R6145"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6140_r6147_s5c_mirror_symmetry_and_vacuum", "agents/opus-5.5-high/scripts/e6_s5_vacua.py", "agents/opus-5.5-high/data/e6_s5_vacua.json", "agents/opus-5.5-high/reports/s5-vacua.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6141"
+title = "S5, S5b and S5c with generic coefficients: W keeps an accidental U(1)_R below order b (8 to 16 in S5c), so F = 0 forces every term of W below b to vanish one by one, and with them every mass term with the charges of W, such as the (3,2) pair"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6114", "R6128"]
+assumptions = ["generic coefficients (Bertini). In S5c they are not generic: the mirror symmetry of R6143 cancels the terms in pairs, so this is not an obstruction there"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6140_r6147_s5c_mirror_symmetry_and_vacuum", "agents/opus-5.5-high/scripts/e6_s5_vacua.py", "agents/opus-5.5-high/data/e6_s5_vacua.json", "agents/opus-5.5-high/reports/s5-vacua.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6142"
+title = "S5: no D-flat set of vevs with matter parity has W absent up to order 4, F solvable to order 3, all extra pairs heavy by order 6 and one light Higgs pair. S5b: the same plus three up masses with the special H_u by order 6 is infeasible for its nine parities"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6140", "R6141"]
+assumptions = ["integer program (HiGHS), no separate certificate", "generic coefficients: a mirror symmetry like that of R6143 was not looked for in S5 and S5b and could open a way out", "only fields neutral under the hidden group"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6140_r6147_s5c_mirror_symmetry_and_vacuum", "agents/opus-5.5-high/scripts/e6_s5_vacua.py", "agents/opus-5.5-high/data/e6_s5_vacua.json", "agents/opus-5.5-high/reports/s5-vacua.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6143"
+title = "S5c: a reflection of the momentum of plane 2 with a reflection of the gauge lattice is an exact symmetry P of the 206 fields and ties the coefficients of mirror terms. The candidate V21 (21 vevs, D-flat, only hypercharge and matter parity left) is therefore not a vacuum: sum |F|^2 + D^2 with W to order 6 always runs to F = 0 with the vev 2 at zero, and no minimum with F nonzero appears in 40 runs"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6125", "R6140"]
+assumptions = ["P is symbolic; the runs use random coefficients of modulus 0.6-1.4 times 1.3 per order, canonical metric, no supergravity", "forty runs are not a proof that no metastable minimum exists", "a tree-level F energy of order 5 grows as g_st^12, so the dilaton would run away (heuristic)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6140_r6147_s5c_mirror_symmetry_and_vacuum", "agents/opus-5.5-high/scripts/e6_v21.py", "agents/opus-5.5-high/scripts/e6_v21_vacuum.py", "agents/opus-5.5-high/data/e6_v21.json", "agents/opus-5.5-high/reports/vacuum-v21.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6144"
+title = "S5c, V20 (V21 without the field 2): twenty vevs with D = 0, F = 0 and W = 0 to every order in the vevs, only hypercharge and matter parity unbroken. P times a phase, sigma, keeps the vevs and sends W to -W, which removes half of the F equations; the other 11 are independent and have 28 unknowns"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6143"]
+assumptions = ["sigma is symbolic; the independence of the 11 equations is numerical, with random coefficients", "tree level and perturbative in alpha': the hidden condensate can break sigma", "17 flat directions, the moduli and the dilaton are not fixed; the plane-3 moduli needed are |z| = 0.1-0.6", "another branch without the top at order 2 was seen and not followed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6140_r6147_s5c_mirror_symmetry_and_vacuum", "agents/opus-5.5-high/scripts/e6_v21.py", "agents/opus-5.5-high/scripts/e6_v21_vacuum.py", "agents/opus-5.5-high/data/e6_v21.json", "agents/opus-5.5-high/reports/vacuum-v21.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6145"
+title = "S5c, V20: sigma forbids to all orders QQQL and u^c u^c d^c e^c on the light fields, and also every Yukawa coupling of the light d^c and of the light charged leptons, and the masses of 4 of 7 D-d^c pairs, 4 extra H_u-L pairs, the octets, the weak triplets and the (3,2) pair. With these at m_S, alpha_1 misses alpha_2 by 2 to 6 units of 1/alpha at 5e17 GeV"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6144", "R6131"]
+assumptions = ["the zeros are selection rules (symbolic); the forces are one-loop, without string thresholds", "sigma is broken with supersymmetry: the couplings return with a factor of about m_S/M (heuristic)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6140_r6147_s5c_mirror_symmetry_and_vacuum", "agents/opus-5.5-high/scripts/e6_v21.py", "agents/opus-5.5-high/scripts/e6_v21_vacuum.py", "agents/opus-5.5-high/data/e6_v21.json", "agents/opus-5.5-high/reports/vacuum-v21.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6146"
+title = "S5c, V18: on the flat direction of V20 where the vevs 36 and 46 vanish, F = D = W = 0 still holds, one more D-d^c and one more H_u-L pair lose their mass up to order 11, and the bottom and the tau get a Yukawa coupling at order 2 next to three up quarks; strange, down, muon and electron stay at zero. QQQL returns at order 3 with the lepton of the tau only"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6144", "R6145"]
+assumptions = ["random coefficients: y_b, y_tau = 0.06-0.26, where tan beta = 1.45 needs 0.01", "the third D-d^c pair weighs 1e10-1e12 GeV (order 12): the bottom needs it below or near m_S", "light neutrinos stay massless to order 7; small vevs 36 and 46 bring back one of 0.01-0.1 eV", "the leftover matter and the moduli are as in R6145"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6140_r6147_s5c_mirror_symmetry_and_vacuum", "agents/opus-5.5-high/scripts/e6_v21_v18.py", "agents/opus-5.5-high/data/e6_v21.json", "agents/opus-5.5-high/reports/vacuum-v21.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6147"
+title = "S5c: the 18 terms of order 4 of W among the 40 even neutral fields, exact with the method of R6121. Six have |I| = 7.882, W = 1.255 g_st^2 sqrt(alpha') times the fields; twelve vanish at the rational point and grow with the plane-3 moduli with slopes 38.45 and 33.91. Mirror pairs agree to 2e-4. The order-6 terms are six-point functions on a genus-two cover and are not computed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6121", "R6143"]
+assumptions = ["linear order in the moduli for the twelve"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6140_r6147_s5c_mirror_symmetry_and_vacuum", "agents/opus-5.5-high/scripts/e6_v21_quartics.py", "agents/opus-5.5-high/data/e6_v21.json", "agents/opus-5.5-high/reports/vacuum-v21.md", "notes/e6-transposition-331.md"]

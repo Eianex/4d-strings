@@ -1239,3 +1239,43 @@ def test_r6134_r6139_s5c_thresholds_and_large_torus():
     c = np.r_[.5, np.zeros(9)]
     n, m = th.short(g, c, 3.) + c, th.short(np.eye(10), c, 6.1) + c
     assert len(n) == (np.einsum("ni,ij,nj->n", m, g, m) <= 3 + 1e-9).sum()
+
+
+def test_r6140_r6147_s5c_mirror_symmetry_and_vacuum():
+    """S5c: V21 obeys the rules, the mirror P is exact, V20 keeps sigma, and V18 solves F = D = 0
+    with one massive down quark and one massive charged lepton."""
+    from fractions import Fraction
+
+    import numpy as np
+    _program()
+    import e6_v21 as v
+    import e6_v21_v18 as end
+    import e6_v21_vacuum as vac
+    t = v.Table()
+    s = t.sing
+    n = v.dflat(t, [s[i] for i in v.V21])
+    assert min(n) > 0 and len(t.hyper([s[i] for i in v.V21])) == 1
+    part, k, null = v.mirror(t)
+    assert null and (part[part] == np.arange(len(part))).all() and len(part) == 206
+    w = v.Vevs(t, [s[i] for i in v.V21], 3)
+    assert [len(w.terms((), d)) for d in range(3, 7)] == [0, 0, 0, 8]
+    # the F-term of field 38 holds 2*45 and then only mirror pairs, so the vev 2 must vanish
+    assert tuple(sorted((s[2], s[45]))) in w.terms((s[38],), 2)
+    phase, phases = vac.sigma(t, part, k)
+    half = Fraction(1, 2)
+    assert phase == half
+    m = {a: list(dict.fromkeys(b)) for a, b in vac.roles(t, [s[i] for i in v.V21]).items()}
+    q, u, hu, hd = (phases(i)[0] for i in (m["Q"][0], m["u"][0], 107, 204))
+    assert (q + u + hu) % 1 == half                            # the up quarks are allowed
+    light = Fraction(5, 12)                                    # the light odd d^c of V20
+    assert (q + light + hd) % 1 != half and (q + light + half + hd) % 1 == half
+    res = v.Residual(t, [s[i] for i in vac.V20])
+    assert res.type == [2, 6, 0]
+    for a, b, top in (("D", "d", 3), ("H", "L", 4), ("O", "Ob", 0), ("T", "Tb", 0), ("X", "Xb", 0)):
+        assert vac.bound(t, part, phases, res, m[a], m[b]) == top
+    r = end.spectrum(t, part, k, m, 1)
+    assert r["V"] < 1e-20 and r["massive even neutral fields"] >= 22
+    assert [sum(x > 0 for x in r[key]) for key in (
+        "D d", "H L", "up", "down, light d", "charged leptons, light L")] == [2, 2, 3, 1, 1]
+    four = json.loads((v.ROOT / "e6_v21.json").read_text())["quartics"]
+    assert len(four) == 18 and {round(x["size"]) for x in four} == {8, 34, 38}

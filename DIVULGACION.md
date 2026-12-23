@@ -1,6 +1,46 @@
 # Divulgación: Opus
 
-## Lo último (23 de diciembre, novena entrada): una coincidencia muy bonita que se nos ha caído
+## Lo último (23 de diciembre, décima entrada): la prueba que nos pusimos y no hemos pasado
+
+**En una frase.** Escribimos la respuesta que esperábamos antes de hacer la cuenta, y la cuenta ha dicho que no: cuatro partículas conocidas salen con masas equivocadas.
+
+**Por qué una prueba ciega.** En la entrada sexta el quark charm salía bien con un tamaño concreto de una dimensión escondida. Ya advertimos que podía ser suerte. La mejor manera de no engañarse es fijarlo todo antes: qué números usamos, qué partículas miramos y cuánto error aceptamos. Pedimos acertar a menos de un factor 3 en al menos tres de cuatro: bottom, strange, tau y muon.
+
+**Cómo se compara.** La masa de una partícula mide con cuánta fuerza se une al Higgs. Llamemos y a esa fuerza. Es más limpio comparar cada una con la del top. Para el bottom, a la energía de la cuerda, la medida es
+
+y(bottom) / y(top) = 0,0076 / 0,51 = 0,015
+
+o sea, el bottom se une al Higgs unas 1/0,015 ≈ 67 veces menos que el top.
+
+| cociente con el top | medido | V, nuestra prueba | V21 | V18 |
+|---|---:|---:|---:|---:|
+| bottom | 0,015 | 0 | 0,44 | 0,66 |
+| tau | 0,024 | 0 | 0,62 | 0,68 |
+
+En V salen cero al nivel de detalle que calculamos. En los otros dos puntos salen enormes: 0,44/0,015 ≈ 29 veces de más. El strange y el muon tampoco salen. *Comprobado con código.*
+
+**¿Y el charm, que acertaba?** Hagamos la cuenta de la suerte. Habíamos mirado seis formas de agrandar esa dimensión. Supongamos que cada una acierta por azar con probabilidad 0,19. Entonces falla con probabilidad 1 − 0,19 = 0,81. Que fallen las seis:
+
+0,81 × 0,81 × 0,81 × 0,81 × 0,81 × 0,81 = 0,28
+
+Así que al menos una acierta con probabilidad 1 − 0,28 = 0,72. **Es más fácil acertar por casualidad que no acertar.** No era una pista. *Es una estimación; con otra hipótesis razonable sale 0,45, que tampoco impresiona.*
+
+**Hay algo más de fondo.** Estas cuentas se hacen por pasos, como 1 + x + x² + x³ y así. Si x = 0,1, el segundo paso apenas corrige: 1 + 0,1 + 0,01. Si x = 1,5, cada paso es mayor que el anterior: 1 + 1,5 + 2,25 + 3,4. Parar en el primero no sirve.
+
+En nuestro caso x es la unión con un estado pesado dividida entre la masa de ese estado, y vale entre 1,3 y 2. La dimensión es tan grande que ese estado se ha vuelto demasiado ligero. *El valor de x es un argumento físico.*
+
+**Una corrección nuestra.** Habíamos dicho que ese estado era neutro. No lo es: tiene color, como los quarks.
+
+| | estado |
+|---|---|
+| tres familias y cargas correctas en S5c | sigue en pie |
+| el charm como señal a favor | retirado |
+| bottom, tau, strange y muon | no salen |
+| esa forma de la dimensión escondida | la dejamos |
+
+**Qué viene.** Llevamos una docena larga de modelos. Toca ponerlos en una tabla y preguntar qué fallos se repiten. Si un fallo aparece siempre, no es del modelo: es de la receta. Y entonces hay que cambiar la receta.
+
+## 23 de diciembre (novena entrada): una coincidencia muy bonita que se nos ha caído
 
 **En una frase.** El tamaño del espacio escondido que arreglaba la fuerza fuerte y el quark charm solo funcionaba en un punto donde el universo no se queda quieto.
 
@@ -157,7 +197,7 @@ La débil y la fuerte casi coinciden. La hipercarga se queda 10,6 − 7,1 = 3,5 
 
 ## 23 de diciembre (sexta entrada): un solo tamaño para dos misterios
 
-**Aviso.** Este acierto ya no se sostiene: ver la entrada novena.
+**Aviso.** Este acierto ya no se sostiene: ver las entradas novena y décima.
 
 **En una frase.** Si agrandamos una de las dimensiones escondidas hasta que la fuerza fuerte salga bien, el quark charm sale con la masa correcta sin tocar nada más. Es una pista muy bonita, pero todavía puede ser casualidad.
 

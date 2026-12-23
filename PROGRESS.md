@@ -4,6 +4,28 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 23 de diciembre de 2026 (décima entrada) · Frente B: la prueba ciega de S5c falla en las cuatro masas
+
+**La idea.** El tamaño del espacio interno que arreglaba la fuerza fuerte también daba bien el charm. Dijimos que faltaba una prueba de verdad: bottom, tau, strange y muon con ese mismo tamaño. Esta vez escribimos los números y el criterio de acierto antes de calcular.
+
+**Qué salió.**
+- **Fallan los cuatro (R6160).** En el candidato V, el bottom, el tau, el strange y el muon no reciben masa al orden calculado. *Deducido con reglas exactas.*
+- **En los otros dos puntos, V21 y V18, tampoco sale (R6161).** El bottom y el tau pesan entre 26 y 44 veces de más. *Comprobado con código. Son comparaciones: V21 no es un vacío y V18 se añadió después.*
+- **La aproximación tampoco vale ahí (R6162).** Hay un estado pesado, pero no lo bastante. Los términos que dejamos fuera cuentan tanto como los que sumamos. *La masa de ese estado está comprobada con código; el tamaño del efecto es un argumento físico.*
+- **Un error nuestro.** Dijimos que ese estado era neutro. Tiene color, como un quark.
+- **El charm no era una pista (R6163).** Habíamos mirado seis formas de agrandar el espacio. La probabilidad de que alguna acertara por azar es de alrededor de 0,7. *Estimación sencilla.*
+
+| | medido (sobre el top) | V | V21 | V18 |
+|---|---:|---:|---:|---:|
+| bottom | 0,015 | 0 | 0,44 | 0,66 |
+| tau | 0,024 | 0 | 0,62 | 0,68 |
+
+**Qué significa.** Retiramos el acierto del charm como señal a favor de S5c. El modelo sigue teniendo tres familias y las cargas correctas. Lo que se cae es esa forma de su espacio interno.
+
+**Qué viene.** Un balance de todos los candidatos: qué fallos son de cada modelo y cuáles vienen de la manera de construirlos. Con eso, elegir la siguiente clase.
+
+**Registro:** R6160 a R6163; corregido R6138. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), sección 87. Informe: [la prueba ciega](agents/opus-5.5-high/reports/down-leptons-s5c.md).
+
 ## 23 de diciembre de 2026 (novena entrada) · Frente B: el ajuste de las fuerzas de S5c no sobrevive, y con él se queda en el aire el acierto del charm
 
 **La idea.** En la sexta entrada un solo tamaño del espacio interno arreglaba la fuerza fuerte y daba bien el quark charm. Aquella cuenta usaba las partículas ligeras de V, un punto de partida que no es un vacío. Ahora tenemos vacíos de verdad. Hemos repetido la cuenta con las partículas que dejan ellos.

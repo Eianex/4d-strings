@@ -291,6 +291,60 @@
  "0_165_4_6_0": {
   "condensate": [
    {
+    "m": 0.1,
+    "V": 2.4243,
+    "broken generators": 1,
+    "zero modes": 1,
+    "lowest massive": 0.051,
+    "readings": [
+     {
+      "kind": "weak inside SU(3)",
+      "|phi|^2 charged": 0.0,
+      "coloured": 0.0,
+      "e^c type": 0.0,
+      "lowest charged mass^2": 0.222,
+      "charged zero modes": 0,
+      "number": 18
+     }
+    ]
+   },
+   {
+    "m": 0.2,
+    "V": 8.7878,
+    "broken generators": 1,
+    "zero modes": 1,
+    "lowest massive": 0.188,
+    "readings": [
+     {
+      "kind": "weak inside SU(3)",
+      "|phi|^2 charged": 0.0,
+      "coloured": 0.0,
+      "e^c type": 0.0,
+      "lowest charged mass^2": 0.891,
+      "charged zero modes": 0,
+      "number": 18
+     }
+    ]
+   },
+   {
+    "m": 0.25,
+    "V": 12.7453,
+    "broken generators": 1,
+    "zero modes": 1,
+    "lowest massive": 0.302,
+    "readings": [
+     {
+      "kind": "weak inside SU(3)",
+      "|phi|^2 charged": 0.0,
+      "coloured": 0.0,
+      "e^c type": 0.0,
+      "lowest charged mass^2": 1.387,
+      "charged zero modes": 0,
+      "number": 18
+     }
+    ]
+   },
+   {
     "m": 0.3162,
     "V": 18.4338,
     "broken generators": 1,
@@ -307,8 +361,317 @@
       "number": 18
      }
     ]
+   },
+   {
+    "m": 0.35,
+    "V": 21.4961,
+    "broken generators": 1,
+    "zero modes": 1,
+    "lowest massive": 0.453,
+    "readings": [
+     {
+      "kind": "weak inside SU(3)",
+      "|phi|^2 charged": 0.0,
+      "coloured": 0.0,
+      "e^c type": 0.0,
+      "lowest charged mass^2": 2.603,
+      "charged zero modes": 0,
+      "number": 18
+     }
+    ]
    }
   ],
   "selection rules": []
+ },
+ "P": {
+  "condensate": [
+   {
+    "m": 0.2,
+    "V": 9.4494,
+    "broken generators": 8,
+    "zero modes": 8,
+    "lowest massive": 0.044,
+    "readings": [
+     {
+      "kind": "weak SU(2) alone",
+      "|phi|^2 charged": 20.781,
+      "coloured": 0.0,
+      "e^c type": 6.913,
+      "lowest charged mass^2": 0.044,
+      "charged zero modes": 6,
+      "number": 2
+     },
+     {
+      "kind": "weak SU(2) alone",
+      "|phi|^2 charged": 21.182,
+      "coloured": 0.0,
+      "e^c type": 7.314,
+      "lowest charged mass^2": 0.044,
+      "charged zero modes": 6,
+      "number": 2
+     },
+     {
+      "kind": "weak inside SU(3)",
+      "|phi|^2 charged": 0.0,
+      "coloured": 0.0,
+      "e^c type": 0.0,
+      "lowest charged mass^2": 0.239,
+      "charged zero modes": 0,
+      "number": 18
+     }
+    ]
+   },
+   {
+    "m": 0.25,
+    "V": 12.5051,
+    "broken generators": 8,
+    "zero modes": 8,
+    "lowest massive": 0.091,
+    "readings": [
+     {
+      "kind": "weak SU(2) alone",
+      "|phi|^2 charged": 10.39,
+      "coloured": 0.0,
+      "e^c type": 3.427,
+      "lowest charged mass^2": 0.091,
+      "charged zero modes": 5,
+      "number": 2
+     },
+     {
+      "kind": "weak SU(2) alone",
+      "|phi|^2 charged": 11.104,
+      "coloured": 0.0,
+      "e^c type": 4.142,
+      "lowest charged mass^2": 0.091,
+      "charged zero modes": 5,
+      "number": 2
+     },
+     {
+      "kind": "weak inside SU(3)",
+      "|phi|^2 charged": 0.0,
+      "coloured": 0.0,
+      "e^c type": 0.0,
+      "lowest charged mass^2": 0.26,
+      "charged zero modes": 0,
+      "number": 18
+     }
+    ]
+   },
+   {
+    "m": 0.3162,
+    "V": 14.8959,
+    "broken generators": 8,
+    "zero modes": 8,
+    "lowest massive": 0.104,
+    "readings": [
+     {
+      "kind": "weak SU(2) alone",
+      "|phi|^2 charged": 8.156,
+      "coloured": 0.0,
+      "e^c type": 2.347,
+      "lowest charged mass^2": 0.247,
+      "charged zero modes": 6,
+      "number": 2
+     },
+     {
+      "kind": "weak SU(2) alone",
+      "|phi|^2 charged": 9.477,
+      "coloured": 0.0,
+      "e^c type": 3.668,
+      "lowest charged mass^2": 0.247,
+      "charged zero modes": 6,
+      "number": 2
+     },
+     {
+      "kind": "weak inside SU(3)",
+      "|phi|^2 charged": 0.0,
+      "coloured": 0.0,
+      "e^c type": 0.0,
+      "lowest charged mass^2": 0.614,
+      "charged zero modes": 0,
+      "number": 18
+     }
+    ]
+   },
+   {
+    "m": 0.35,
+    "V": 15.391,
+    "broken generators": 8,
+    "zero modes": 8,
+    "lowest massive": 0.233,
+    "readings": [
+     {
+      "kind": "weak SU(2) alone",
+      "|phi|^2 charged": 7.511,
+      "coloured": 0.0,
+      "e^c type": 1.74,
+      "lowest charged mass^2": 0.261,
+      "charged zero modes": 5,
+      "number": 2
+     },
+     {
+      "kind": "weak SU(2) alone",
+      "|phi|^2 charged": 9.497,
+      "coloured": 0.0,
+      "e^c type": 3.725,
+      "lowest charged mass^2": 0.261,
+      "charged zero modes": 5,
+      "number": 2
+     },
+     {
+      "kind": "weak inside SU(3)",
+      "|phi|^2 charged": 0.0,
+      "coloured": 0.0,
+      "e^c type": 0.0,
+      "lowest charged mass^2": 0.78,
+      "charged zero modes": 0,
+      "number": 18
+     }
+    ]
+   }
+  ],
+  "selection rules": [
+   {
+    "readings": 6,
+    "all neutral": {
+     "Yukawa ranks": {
+      "down": 3,
+      "lepton": 6,
+      "up": 3
+     },
+     "proton": {
+      "QLu*d*": true,
+      "QQQL": true,
+      "QQu*e*": true,
+      "uude": true
+     },
+     "vector-like ranks": {
+      "L": 4,
+      "d": 3,
+      "e": 3
+     }
+    },
+    "condensate": {
+     "Yukawa ranks": {
+      "down": 3,
+      "lepton": 4,
+      "up": 3
+     },
+     "proton": {
+      "QLu*d*": true,
+      "QQQL": false,
+      "QQu*e*": true,
+      "uude": true
+     },
+     "vector-like ranks": {
+      "L": 1,
+      "d": 0,
+      "e": 1
+     }
+    },
+    "condensing labels": 10,
+    "fields": {
+     "L": 7,
+     "Lb": 4,
+     "Q": 3,
+     "Qd": 3,
+     "d": 6,
+     "db": 3,
+     "e": 6,
+     "eb": 3,
+     "u": 4,
+     "ub": 1
+    },
+    "neutral scalars": 114,
+    "none": {
+     "Yukawa ranks": {
+      "down": 0,
+      "lepton": 0,
+      "up": 0
+     },
+     "proton": {
+      "QLu*d*": false,
+      "QQQL": false,
+      "QQu*e*": false,
+      "uude": false
+     },
+     "vector-like ranks": {
+      "L": 0,
+      "d": 0,
+      "e": 0
+     }
+    }
+   },
+   {
+    "readings": 12,
+    "all neutral": {
+     "Yukawa ranks": {
+      "down": 3,
+      "lepton": 5,
+      "up": 3
+     },
+     "proton": {
+      "QLu*d*": true,
+      "QQQL": true,
+      "QQu*e*": true,
+      "uude": true
+     },
+     "vector-like ranks": {
+      "L": 4,
+      "d": 4,
+      "e": 2
+     }
+    },
+    "condensate": {
+     "Yukawa ranks": {
+      "down": 3,
+      "lepton": 3,
+      "up": 2
+     },
+     "proton": {
+      "QLu*d*": true,
+      "QQQL": false,
+      "QQu*e*": true,
+      "uude": true
+     },
+     "vector-like ranks": {
+      "L": 1,
+      "d": 1,
+      "e": 0
+     }
+    },
+    "condensing labels": 10,
+    "fields": {
+     "L": 7,
+     "Lb": 4,
+     "Q": 3,
+     "Qd": 3,
+     "d": 7,
+     "db": 4,
+     "e": 5,
+     "eb": 2,
+     "u": 3
+    },
+    "neutral scalars": 118,
+    "none": {
+     "Yukawa ranks": {
+      "down": 0,
+      "lepton": 0,
+      "up": 0
+     },
+     "proton": {
+      "QLu*d*": false,
+      "QQQL": false,
+      "QQu*e*": false,
+      "uude": false
+     },
+     "vector-like ranks": {
+      "L": 0,
+      "d": 0,
+      "e": 0
+     }
+    }
+   }
+  ]
  }
 }

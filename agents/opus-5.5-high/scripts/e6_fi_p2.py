@@ -4,18 +4,21 @@ q = -Tr q/12 and norm 1, so it cancels the Fayet-Iliopoulos term alone.
 `quartic`: exact tree-level lambda between phi and each kind of scalar of (5, 1), with exchange of
 the whole tower, against the D-term value q_A.q_B, and the mass^2 it leaves in the condensate.
 `valleys`: every start of the search, not only the first that ends in a valley.
-    python e6_fi_p2.py DIR quartic|valleys [m]        needs DIR/0_165_4_6_0 of e6_fi_search.py
+    python e6_fi_p2.py DIR quartic|valleys|rules [m]        needs DIR/0_165_4_6_0 of e6_fi_search.py
 """
 
+import itertools
 import json
 import pickle
 import sys
+from collections import Counter
 from pathlib import Path
 
 import e6_fi_readings as fr
 import e6_fi_search as fs
 import e6_model_p as mp
 import e6_model_p_energy as en
+import e6_region_masses as em
 import e6_valley_p_quartic as vq
 import numpy as np
 from scipy.optimize import minimize
@@ -66,22 +69,70 @@ def quartic(folder, m):
         lam, dot = e.quartic(pick(i), phi2)
         same = float(s["q"] @ c.gi @ con.q[on[0]])
         seen[key] = extra[n] = lam - same
-        rows.append([*map(str, key[:1]), *map(float, key[1:]), round(dot, 4), round(lam, 5), round(float(mass[n]), 3),
-                     round(float(mass[n] + (lam - same) * w), 3)])
+        rows.append([*map(str, key[:1]), *map(float, key[1:]), round(dot, 4), round(lam, 5),
+                     round(float(mass[n]), 3), round(float(mass[n] + (lam - same) * w), 3)])
         print("  ", rows[-1], flush=True)
     v, g, after = again(con, on[0], extra)
     names = [fs.name(x.s.S[i]) for i in con.id]
     roots = fr.gauge_roots(c, mod)
-    vevs = [[names[n], *map(int, con.end[n]), round(float(g[n]**2), 3), "charged under a root:",
-             bool(np.abs(roots @ c.gi @ con.q[n]).max() > fr.EPS)] for n in np.flatnonzero(g)]
+    vevs = [[names[n], *map(int, con.end[n]), round(float(g[n]**2), 3), "under:",
+             [len(z) for z in fr.factors(roots, c.gi)
+              if np.abs(z @ c.gi @ con.q[n]).max() > fr.EPS]] for n in np.flatnonzero(g)]
+    # with two components of one doublet on, `after` lacks the root D-terms: neutral fields only
     low = {k: round(float(min(a for a, b in zip(after, names, strict=True) if b == k)), 3)
            for k in sorted(set(names))}
     print("minimum with these lambda: V", round(v, 3), vevs, "lowest mass^2", low, flush=True)
     OUT.write_text(json.dumps({"columns": ["field", "q.q_phi", "soft", "dot", "lambda",
                                            "mass^2 with D-terms", "mass^2 with lambda"],
                                "|phi|^2": w, "minimum with lambda": {
-                                   "V": v, "vevs": vevs, "lowest mass^2": low}, "rows": rows}, indent=1) + "\n")
+                                   "V": v, "vevs": vevs, "lowest mass^2": low},
+                               "rows": rows}, indent=1) + "\n")
     print("lowest", min(z[-1] for z in rows))
+
+
+def rules(folder, _):
+    """Gauge charges alone (necessary conditions): which operators, Yukawas and vector-like masses
+    are neutral up to a power n of phi, |n| < 7. String rules beyond charges are not used."""
+    c, _, x = fr.load(folder, TAG)
+    step = np.round(6 * x.s.trace / 12).astype(int)
+    for f in x.s.F:     # the net families are left-handed antiquark doublets: conjugate the names
+        f["q"], f["Y"], f["t3"] = -f["q"], -f["Y"], -f["t3"]
+        f["col"] = tuple(-z for z in f["col"])
+    fer = {k: [np.round(6 * f["q"]).astype(int) for f in x.s.F
+               if (f["col"], f["t3"], f["Y"]) == w] for k, w in em.WEIGHTS.items()}
+    ok = {tuple((n * step).tolist()): n for n in range(-6, 7)}
+
+    def hits(*parts):
+        out = Counter()
+        for z in itertools.product(*parts):
+            n = ok.get(tuple((-sum(z)).tolist()))
+            if n is not None:
+                out[n] += 1
+        return dict(out)
+    print("fermions", {k: len(v) for k, v in fer.items() if v})
+    comp = components(x.s)
+    for name, (a, b, d, e, s) in em.OPERATORS.items():
+        print("  ", name, hits(comp[a], comp[b], [s * -1 * q for q in comp[d]],
+                               [s * -1 * q for q in comp[e]]))
+    everyh = components(x.s, True)
+    print("   up", hits(comp["Q"], comp["u"], everyh["Hu"]), "down",
+          hits(comp["Q"], comp["d"], everyh["Hd"]), "lepton",
+          hits(comp["L"], comp["e"], everyh["Hd"]))
+    for k in ("Q", "d", "L", "e"):
+        print("   mass", k, hits(fer[k], fer[k + "b"]))
+
+
+def components(s, scalars=False):
+    """Charges (times 6) of every colour and weak component of the light-type fields."""
+    kinds = {"Hu": (0, 3), "Hd": (0, -3)} if scalars else {
+        "Q": (1, 1), "u": (-1, -4), "d": (-1, 2), "L": (0, -3), "e": (0, 6)}
+    out = {}
+    for k, (c, y) in kinds.items():
+        w = [(0, 0)] if c == 0 else [(c, 0), (-c, c), (0, -c)]
+        out[k] = [np.array(q) for q in sorted({
+            tuple(np.round(6 * f["q"]).astype(int).tolist()) for f in (s.S if scalars else s.F)
+            if f["col"] in w and f["Y"] == y and abs(f["t3"]) == (k not in "ude")})]
+    return out
 
 
 def again(con, on, extra):
@@ -121,5 +172,5 @@ def valleys(folder, m):
 
 
 if __name__ == "__main__":
-    {"quartic": quartic, "valleys": valleys}[sys.argv[2]](
+    {"quartic": quartic, "valleys": valleys, "rules": rules}[sys.argv[2]](
         sys.argv[1], float(sys.argv[3]) if len(sys.argv) > 3 else .3162)

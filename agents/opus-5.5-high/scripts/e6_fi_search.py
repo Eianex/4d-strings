@@ -19,6 +19,7 @@ import e6_model_p as mp
 import e6_model_p_energy as en
 import e6_parent_first as pf
 import e6_valley_p_masses as vm
+import e6_valley_p_quartic as vq
 import numpy as np
 import sympy as sp
 import verify_610_hamiltonian as vh
@@ -161,8 +162,20 @@ def plane(c, e, t, al, y2, d=120):
     return sp.Matrix.vstack(w1, w2) * nb, tf / math.sqrt(-tf @ e.K @ tf), af
 
 
+def short(self, basis, p0, bound):
+    """vq.Exchange.short with the coordinates of p0 by least squares: the inverse of the majorant
+    loses too many digits at some rational planes."""
+    maj = self.m.gl + self.m.gr
+    k = np.array(vh._lll(basis @ maj @ basis.T).tolist(), float) @ basis
+    c = np.linalg.lstsq(k.T, p0, rcond=None)[0]
+    assert abs(c @ k - p0).max() < 1e-8, abs(c @ k - p0).max()
+    y = vh.short(k @ maj @ k.T, c - np.round(c), bound) @ k
+    return y, np.array([np.einsum("ni,ij,nj->n", y, g, y) for g in (self.m.gl, self.m.gr)]).T
+
+
 def soft(c, w, folder):
     """vm.Soft of the child at the plane w."""
+    vq.Exchange.short = short
     old = mp.get, mp.model
     m = c.model(w)
     st = light_states(c, m)

@@ -4,7 +4,7 @@ A model is a pair (h1, h2) of supersymmetric models: one end of the segment keep
 h1, the other the conjugates of those of h2, so T = Tr q = (T(h1) - T(h2))/2 and T_0 = T(h1)/2,
 T_1 = -T(h2)/2. For each kind (net content of theta and theta^3): T^2, T_0.T, T_1.T, the values of
 q.T of the charged fields of each kind, and whether neutral fields can cancel the term exactly
-(D-flat, sum w q = -T).
+(D-flat, sum w q = -T), all together or one of them alone.
     python e6_fi_relatives.py DIR            (uses DIR/susy_states.pkl and DIR/scan.pkl)
 """
 
@@ -56,6 +56,9 @@ def main():
             name, qt = np.array(kinds(q, e)), np.round(q @ gi @ t, 3)
             neutral = fs.is_neutral(q, e)
             flat = tuple(bool(fs.flat(q[neutral], s * t)) for s in (-1, 1))
+            r = -(q @ gi @ t) / float(t @ gi @ t)       # one field alone: q = -r T with r > 0
+            one = neutral & (r > 1e-6) & (np.abs(q + r[:, None] * t).max(1) < 1e-6)
+            flat += (bool(one.any()),)
             low = {str(n): float(qt[name == n].min()) + 0. for n in sorted(set(name))
                    if n != "1(0)"}
             rows[key, c].append((round(float(t @ gi @ t), 3), round(float(t0 @ gi @ t), 3),
@@ -69,9 +72,11 @@ def main():
             table.append({"parent": key, "content": pf.show(dict(c)), "pairs": n, "T2": t2,
                           "ends": [a, b], "flat": flat, "lowest": dict(low),
                           "example": next(y[5] for y in r if y[:5] == x)})
-            print("  ", n, "T^2", t2, "ends", (a, b), "neutral D-flat (right, wrong sign)", flat,
+            print("  ", n, "T^2", t2, "ends", (a, b), "D-flat (right, wrong sign, one alone)", flat,
                   "worst", min(v for _, v in low),
                   {k: v for k, v in low if v < 0}, table[-1]["example"])
+    print("one neutral field cancels the term alone:", sum(x["pairs"] for x in table
+                                                           if x["flat"][2]))
     print("pairs with T = 0:", sum(x["pairs"] for x in table if not x["T2"]), "of",
           sum(x["pairs"] for x in table))
     DATA.write_text(json.dumps(table, separators=(",", ":")).replace('},{', '},\n{') + "\n")

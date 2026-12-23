@@ -17,24 +17,28 @@
     3,
     0,
     10.349,
-    "charged under a root:",
-    false
+    "under:",
+    []
    ],
    [
     "N",
     5,
     1,
     0.079,
-    "charged under a root:",
-    true
+    "under:",
+    [
+     2
+    ]
    ],
    [
     "N",
     5,
     1,
     0.269,
-    "charged under a root:",
-    true
+    "under:",
+    [
+     2
+    ]
    ]
   ],
   "lowest mass^2": {

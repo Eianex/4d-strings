@@ -8,9 +8,10 @@ string thresholds must give the same numbers, delta_12 and delta_32 (e6_threshol
 `crossing`   m_S and area where the two curves (d12, d32)(m_S) and (delta_12, delta_32)(A) meet.
 `gravitino`  hidden SU(3), one massless flavour: W = 2 (Lambda^8 / q qbar)^(1/2), level 1,
              1/alpha_h = 1/(2 alpha_2) + (Delta_h - Delta_w/2)/4 pi; m_3/2 = W / M_P^2.
-Run: python FILE table TORUS.pkl     thresholds along the eleven classes of large tori (30 minutes);
+Run: python FILE table TORUS.pkl     thresholds along the eleven classes of large tori (an hour);
              TORUS.pkl is the object Torus of e6_large_torus_s5c.py with model = lat.vh = None
-     python FILE [--save]            the rest, from data/e6_v18_forces.json (5 minutes)
+     python FILE plane TORUS.pkl     the same along the plane of R6139 (5 minutes)
+     python FILE all [--save]        the rest, from data/e6_v18_forces.json (5 minutes)
 """
 
 import json
@@ -27,6 +28,7 @@ from scipy.optimize import brentq
 DATA = Path(__file__).resolve().parents[1] / "data" / "e6_v18_forces.json"
 D_PAIR, L_PAIR = [(1, -2, 1, 3), (1, 2, 1, 3)], [(1, 3, 2, 1), (1, -3, 2, 1)]
 MP = 2.435e18
+PLANE = "the plane (-0.4x, -x) with the light charm: A, delta_12, delta_32, Delta_h, Delta_w"
 KEY = "classes of large tori: A, delta_12, delta_32, Delta_h, Delta_w"
 EX = ["octet 1", "octet 2", "triplet 1", "triplet 2", "(3,2) pair"]
 NAMES = {0: "V (0 pairs)", 4: "V20 (4 pairs)", 5: "V18 (5 pairs)", 6: "V12 (6 pairs)"}
@@ -120,6 +122,21 @@ def balance(dh, dw, ratio=1., quark=1., fac=None):
     return gravitino(brentq(f, a, b, xtol=1e-3), dh, dw, quark, fac)
 
 
+def area(rows, power=.5, dilaton=(0., 700.)):
+    """V ~ |W|^2 e^K (C + (d ln |W|^2 e^K / d ln A)^2 - 3) with |W|^2 e^K ~ exp(-power Delta_h):
+    turning points in A for C = 0 (dilaton held by something else) and for the F term of the
+    dilaton that the condensate itself gives, C = (1 + 2 pi/alpha_h)^2."""
+    a = np.array(rows)
+    f, x = CubicSpline(np.log(a[:, 0]), a[:, 1]), np.linspace(*np.log(a[[0, -1], 0]), 800)
+    out = {}
+    for c in dilaton:
+        v = np.exp(-power * f(x)) * (c + (power * f(x, 1))**2 - 3)
+        d = np.diff(v)
+        out[f"C = {c:g}"] = {"turning points": np.exp(x[1:-1][d[1:] * d[:-1] < 0]).tolist(),
+                             "V falls towards": "large A" if d[-1] < 0 else "small A"}
+    return out
+
+
 def draw(rng, n, ms=3e11):
     """Masses in units of m_S: gauginos, scalars, Higgsino, octets, triplets and the (3,2) pair
     1/3 to 3; one D and one L pair with a Kahler term without vevs, the rest with two vevs. The
@@ -151,14 +168,37 @@ def table(path):
             d, _, x, h = t.thresholds(t.cusp(z, a))
             rows.append([a, *map(float, d), float(h), float(h - x[-1] + x[1])])
         print(k, rows, flush=True)
-        old = json.loads(DATA.read_text()) if DATA.exists() else {}
-        DATA.write_text(json.dumps(old | {
-            KEY: out}, indent=1) + "\n")
+        save({KEY: out})
 
 
-def main(save):
+def good_plane(path):
+    """The same along the plane (-0.4x, -x) with the light charm (R6139)."""
+    import pickle
+
+    t = pickle.loads(Path(path).read_bytes())
+    z = next(z for b, c, z in t.planes if np.allclose(b[1:3], (6, 3.6)))
+    rows = []
+    for a in (10, 14, 18, 25, 32, 40):
+        d, _, x, h = t.thresholds(t.cusp(z, a))
+        rows.append([a, *map(float, d), float(h), float(h - x[-1] + x[1])])
+        print(rows[-1], flush=True)
+    save({PLANE: rows})
+
+
+def save(new):
+    old = json.loads(DATA.read_text()) if DATA.exists() else {}
+    DATA.write_text(json.dumps(old | new, indent=1) + "\n")
+
+
+def main(write):
     tab = json.loads(DATA.read_text())[KEY]
+    for r in json.loads((DATA.parent / "e6_thresholds_s5c.json").read_text())["large torus"]:
+        key = f"{r['6D coefficients (weak, Y, hidden) - colour']}, {round(r['covolume'], 2)}"
+        if len(tab.get(key, [0] * 5)) < 6:                               # areas 2 to 16 only
+            tab.setdefault(key, []).append([r["V"], *r["delta_1 - delta_2, delta_3 - delta_2"]])
     out = {}
+    a = np.array(json.loads(DATA.read_text())[PLANE])
+    tab["the plane of the light charm"] = a.tolist()
     good = json.loads((DATA.parent / "e6_large_torus_s5c.json").read_text())[
         "(-0.4x, -x), points with l = 0"]
     grow = dict(zip(EX, hs.running_masses(1e10)[[0, 0, 1, 1, 2]], strict=True))
@@ -175,19 +215,20 @@ def main(save):
         row["per class: A, closest 1/alpha_3 miss"] = miss
         row["d12, d32 at m_S"] = {f"{m:.0e}": (lambda r: r and [r["d12"], r["d32"], r["g_st"]])(
             hs.run(m, 1.3)) for m in (1e9, 1e10, 1e11, 3e11, 1e12, 1e13)}
-    key = next(k for k in tab if k.startswith("[6.0, 3.6"))
-    a = np.array(tab[key])
     s = CubicSpline(np.log(a[:, 0]), a[:, 1:])
     d25 = s(math.log(25.))
     out["(-0.4x, -x) at A = 25: delta_12, delta_32, Delta_h, Delta_w"] = d25.tolist()
     for n in (0, 4, 5, 6):
         content(n)
         rows = out[NAMES[n]]["m_S = ratio x m_3/2 at A = 25: ratio, <q> sqrt(alpha')"] = []
-        for ratio, q in ((1, 1), (1, .3), (.1, 1), (10, 1)):
+        for ratio, q in ((1, 1), (1, .3), (.1, 1), (30, 1)):
             g = balance(d25[2], d25[3], ratio, q)
             rows.append([ratio, q, g and g | {"miss of 1/alpha_1, 1/alpha_3": [
                 g["d12"] - d25[0], g["d32"] - d25[1]]}])
         out[NAMES[n]]["same at the rational point"] = balance(-.1383 - .89694, -.1383 + .59814)
+    torus = json.loads((DATA.parent / "e6_large_torus_s5c.json").read_text())
+    out["area: turning points of V, one massless flavour"] = {
+        k: area(v["A, Delta_h"]) for k, v in torus.items() if k.endswith("hidden condensate")}
     # masses of the leftovers
     rng = np.random.default_rng(3)
     for n in (4, 5, 6):
@@ -204,7 +245,8 @@ def main(save):
         out[NAMES[n]]["60 draws of the masses"] = {
             "edge m_S, d12, d32: 16, 50, 84 %": np.quantile(a[:, :3], (.16, .5, .84), 0).tolist(),
             "draws where A = 25 keeps weak coupling": int(a[:, 3].sum()),
-            "draws where some class and area fit": count,
+            "draws where some class and area fit": count, "with m_S < 2e12": sum(
+                len(x) > 4 and x[6] < 2e12 for x in rows),
             "those": [x[4:] for x in rows if len(x) > 4]}
     # how heavy must the pairs be for the fit of A = 25
     content(5)
@@ -214,12 +256,12 @@ def main(save):
         for f in (1, 10, 100, 1e3, 1e4, 1e5)]
     out = json.loads(json.dumps(out, default=float), parse_float=lambda x: float(f"{float(x):.4g}"))
     print(json.dumps(out, indent=1))
-    if save:
-        DATA.write_text(json.dumps(json.loads(DATA.read_text()) | out, indent=1) + "\n")
+    if write:
+        save(out)
 
 
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["table"]:
-        table(sys.argv[2])
+    if sys.argv[1] in ("table", "plane"):
+        {"table": table, "plane": good_plane}[sys.argv[1]](sys.argv[2])
     else:
         main("--save" in sys.argv)

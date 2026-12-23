@@ -118,9 +118,9 @@ class Model:
             return np.r_[r.real, r.imag, (self.q.T @ abs(f)**2 + self.xi) / 6]
         for k in range(tries):
             rng = np.random.default_rng([self.seed, k])
-            s = linprog(-rng.exponential(size=n), A_eq=(abs(self.map).T @ self.q).T, b_eq=-self.xi,
-                        bounds=[(low, high)] * n)
-            f = np.sqrt(s.x) * np.exp(2j * np.pi * rng.random(n))
+            ends = [linprog(-c, A_eq=(abs(self.map).T @ self.q).T, b_eq=-self.xi, bounds=[
+                (low, high)] * n).x for c in rng.exponential(size=(2, n)) * [[1], [-1]]]
+            f = np.sqrt(rng.dirichlet([1, 1]) @ ends) * np.exp(2j * np.pi * rng.random(n))
             s = least_squares(res, np.r_[f.real, f.imag, .15 * rng.normal(size=8)], xtol=1e-15,
                               ftol=1e-15, gtol=1e-15, max_nfev=300)
             if best is None or s.cost < best.cost:

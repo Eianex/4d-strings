@@ -3,8 +3,10 @@
 As e6_mixed_quartic with alpha = 1/2 in plane 1. The momenta of plane 1 now meet two doublets, so
 the coefficient is eta/3 on the momenta that are not in 2 A2 (eta = +-1: equal or opposite vectors
 of the two doublets), and the exchanged states are winding scalars of h, untwisted, with momentum
-in planes 1 and 3 and in the 8 left directions. eta is the sign for which the s and t channels
-agree; the other one fails by a factor.
+in planes 1 and 3 and in the 8 left directions. The s and t channels agree for both
+values of eta (the other sign of `minus` and `plus` needs -eta), so eta is not fixed here: quote
+both. In the supersymmetric control 4 of 6 combinations are right to 3e-3 and 2 give one unit too
+much; the rule of `doublet` selects one of those 2, so it is not a way to fix eta.
 """
 
 import e6_mixed_quartic as mq

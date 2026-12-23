@@ -57,6 +57,7 @@ def sigma(t, part, k):
             return [f % 1]
         g = (f + chi(vector(t, part[i])) + ks[part[i]] / 2) % 1 / 2
         return [g, (g + Fr(1, 2)) % 1]
+    phases.turn = lambda i: (chi(vector(t, i)) + ks[i] / 2) % 1         # sigma |i> = e^(..) |P i>
     return (chi(W_VECTOR) + Fr(1, 6)) % 1, phases
 
 

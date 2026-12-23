@@ -1,6 +1,6 @@
 """Classification of the Z6-I models with two exchanged E6 blocks (task z6i-class).
 
-A model is (case, delta, h2, h3): case A or B (plane K in block 2 or 3), an extra order-2 shift delta
+A model is (case, delta, h2, h3): case A or B (plane K in block 2 or 3), an order-2 extra shift
 in I/2 (or none), and h = h2 + h3 with h2 in I'/2 and h3 in I/3, I' = invariant lattice after delta.
 Two shifts h that differ by v in I'* with 2 v in L'* give the same twist. The 3-part h3 lives in
 F_3^14 modulo one direction and the 2-parts in finite sets, so orbits are found by exact label
@@ -152,7 +152,7 @@ def stabiliser(sp, r, e, w, p):
 
 
 def delta_classes(sp, p=2):
-    """Orbits of delta = c . b / p, delta^2 even: [(c, orbit size, generators of the stabiliser)]."""
+    """Orbits of delta = c . b / p, delta^2 even: [(c, orbit size, stabiliser)]."""
     e = sp.digits(p).astype(np.int32)
     w = p ** np.arange(14)
     lab = orbits(e, lambda x: x @ w, sp.gens, p)
@@ -358,7 +358,7 @@ def net_index(m):
     w = np.zeros(len(u))
     np.add.at(w, inv.ravel(), np.concatenate([n, -n]))
     keep = w > 1e-6
-    assert np.abs(w - np.round(w)).max() < 1e-6, "index not integer"
+    assert not len(w) or np.abs(w - np.round(w)).max() < 1e-6, "index not integer"
     return u[keep], w[keep]
 
 
@@ -411,7 +411,7 @@ def roots_in_span(r, fr):
     that span, so they never give those roots a mass: 8 or SU(5) stays unbroken."""
     a, b, w, f = (np.array(x) for x in zip(*fr, strict=True))
     y = f - (4 * a + 2 * b) / 3 - w
-    ra, rb = r @ a.T, r @ b.T                              # colour projection: 4/3 (a a + a b + b b)
+    ra, rb = r @ a.T, r @ b.T                              # colour: 4/3 (a a + a b + b b)
     size = 4 / 3 * (ra**2 + ra * rb + rb**2) + (r @ w.T)**2
     size += (r @ y.T)**2 / np.einsum("ni,ni->n", y, y)
     return (np.abs(size - np.einsum("ni,ni->n", r, r)[:, None]) < 1e-5).sum(0)
@@ -531,7 +531,8 @@ def scan(case, p, log, only=None):
                              "216 h": np.round(216 * h).astype(int).tolist(),
                              "216 delta": np.round(216 * lat.delta).astype(int).tolist(),
                              "group": name, "kind": kind, "net": [[list(k), v] for k, v in con],
-                             "3 families": three, "roots left": left[0], "adjoint": left[1], "D1": lat.d1}) + "\n")
+                             "3 families": three, "roots left": left[0], "adjoint": left[1],
+                             "D1": lat.d1}) + "\n")
                 if three:
                     print("  THREE", kind, name, left, flush=True)
         for t in (True, False):

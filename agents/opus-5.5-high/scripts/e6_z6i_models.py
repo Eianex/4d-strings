@@ -161,7 +161,8 @@ def main(log, todo):
         print(i, row["case"], row["p"], row["delta"], row["group"], row["kind"], len(frs), "frames")
         tot, _ = table(lh, frs[0])
         print("   total", dict(sorted(tot.items())))
-        print("   breaking (singlets, surviving roots of all, rank left)", sc.breaking(lh, r, frs[0]))
+        print("   breaking (singlets, surviving roots of all, rank left)",
+              sc.breaking(lh, r, frs[0]))
         if todo:
             print("   engine minus lattice count", engine(row), round(time.time() - t0), "s",
                   flush=True)

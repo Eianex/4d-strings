@@ -1,9 +1,9 @@
 """Fast net index for the right twist Z6-I with two exchanged E6 blocks (task z6i-class).
 
 No partition functions: the net number of left-handed fermions of a charge is a sum over short
-lattice vectors. Ambient left coordinates: four E6 blocks in simple-root coordinates, blocks 0 and 1
-exchanged by sigma, block 3 turned by the diagram automorphism. K = the A2 of the glue with the right
-side, in block 2 (case A) or 3 (case B). L = N ∩ K^perp, I = L^sigma, shift h in I'/6, optional extra
+lattice vectors. Ambient left coordinates: four E6 blocks in simple-root coordinates, blocks 0, 1
+exchanged by sigma, block 3 turned by the diagram automorphism. K = the A2 of the glue with the
+right side, in block 2 (case A) or 3 (case B). L = N ∩ K^perp, I = L^sigma, shift h in I'/6, extra
 shift delta of order m (delta^2 even): N -> N' = {n.delta integer} + Z delta.
 
     U    x in L', x^2 = 2, x.h = tau_i mod 1:  one multiplet per plane i and state
@@ -118,7 +118,8 @@ class Block:
 
 
 WORDS = [(a, b, (a + b) % 3, (a + 2 * b) % 3) for a in range(3) for b in range(3)]
-BLOCKS = {"A": (Block(True, False), Block(False, True)), "B": (Block(False, False), Block(True, True))}
+BLOCKS = {"A": (Block(True, False), Block(False, True)),
+          "B": (Block(False, False), Block(True, True))}
 TAU, C2, C3 = 1, -1, {2: -1, 10: 1}                      # constants, fixed on the first models
 
 

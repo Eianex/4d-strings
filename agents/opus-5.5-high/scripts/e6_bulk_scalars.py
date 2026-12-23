@@ -259,7 +259,7 @@ def scan(folder, tag, count, first=0, seed=2, m=.3162):
     todo = [z for z in fs.starts_at(e, y2, 56, seed) if z[1] > .4]
     rng = np.random.default_rng(seed)
     for k in rng.permutation(len(todo))[first:first + count]:
-        p, done = fs.lowest(e, todo[k][2], y2, 1500)
+        p, done = fs.lowest(e, todo[k][2], y2, 300)
         t, n, al = e.split(p)
         t = t / math.sqrt(-n)
         v = e.V(t, al, y2, .4, False)

@@ -17880,7 +17880,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-22"
 depends_on = ["R6051", "R6052", "R6057", "R6098"]
-assumptions = ["spectra compared state by state by the Hamiltonian enumeration and the modular engine (144 modular pairs) at two points, and by a third method with the right twist written as a shift at another point; the generic point by the first method", "anomalies and charges are exact, given the list of states"]
+assumptions = ["[added 2026-12-23: with the weak force read as the lone SU(2) this model breaks electromagnetism at its valley, R6134]", "spectra compared state by state by the Hamiltonian enumeration and the modular engine (144 modular pairs) at two points, and by a third method with the right twist written as a shift at another point; the generic point by the first method", "anomalies and charges are exact, given the list of states"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6097_r6102_model_p", "agents/opus-5.5-high/scripts/e6_model_p.py", "agents/opus-5.5-high/scripts/e6_model_p_labels.py", "agents/opus-5.5-high/scripts/e6_parent_first.py", "agents/opus-5.5-high/data/e6_model_p.json", "agents/opus-5.5-high/reports/model-p.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -17904,7 +17904,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-22"
 depends_on = ["R6081", "R6099", "R6100"]
-assumptions = ["[added 2026-12-23: the tree-level quartic falls away from the origin, R6108; with the standard sign of the Fayet-Iliopoulos term an e^c and a lepton-like doublet are tachyonic at this point, R6109; that sign is open]", "strip formula, one loop; the dilaton is not fixed", "the one-loop masses of the charged scalars of the sectors theta and theta^3 are not computed, so it is a minimum in the torus moduli only", "four directions and two starting points were followed"]
+assumptions = ["[added 2026-12-23: the tree-level quartic falls away from the origin, R6108; with the standard sign of the Fayet-Iliopoulos term an e^c and a lepton-like doublet are tachyonic at this point, R6109; the sign is the standard one, R6134, so the first reading of P is excluded]", "[added 2026-12-23: a neutral 5D scalar is tachyonic at the valley in every reading, R6137]", "strip formula, one loop; the dilaton is not fixed", "the one-loop masses of the charged scalars of the sectors theta and theta^3 are not computed, so it is a minimum in the torus moduli only", "four directions and two starting points were followed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6097_r6102_model_p", "agents/opus-5.5-high/scripts/e6_model_p.py", "agents/opus-5.5-high/scripts/e6_model_p_energy.py", "agents/opus-5.5-high/data/e6_model_p.json", "agents/opus-5.5-high/reports/model-p.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -17916,7 +17916,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-22"
 depends_on = ["R6076", "R6099"]
-assumptions = ["[added 2026-12-23: R6111 excludes Z_2, Z_3, Z_4 and Z_6 protection of the proton; whether the vevs condense depends on the open sign of R6109]", "exact for forbidden terms; allowed terms and ranks are upper bounds, no amplitude is computed", "the 39 sets come from a random search, not a census"]
+assumptions = ["[added 2026-12-23: R6111 excludes Z_2, Z_3, Z_4 and Z_6 protection of the proton; with the reading used here an e^c condenses, R6134; another reading of the same string point avoids it]", "exact for forbidden terms; allowed terms and ranks are upper bounds, no amplitude is computed", "the 39 sets come from a random search, not a census"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6097_r6102_model_p", "agents/opus-5.5-high/scripts/e6_model_p.py", "agents/opus-5.5-high/scripts/e6_model_p_labels.py", "agents/opus-5.5-high/data/e6_model_p.json", "agents/opus-5.5-high/reports/model-p.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18000,7 +18000,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-23"
 depends_on = ["R6101"]
-assumptions = ["OPEN: the sign of the Fayet-Iliopoulos term relative to the charges is assumed, not derived; it decides whether the valley is a minimum", "five-dimensional fields only, no F-terms beyond selection rules"]
+assumptions = ["[resolved 2026-12-23: the sign is the standard one, R6125 and R6134, so the reading of P used here is excluded]", "five-dimensional fields only, no F-terms beyond selection rules"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6108_r6111_valley_of_model_p", "agents/opus-5.5-high/scripts/e6_valley_p_masses.py", "agents/opus-5.5-high/data/e6_valley_p.json", "agents/opus-5.5-high/reports/valley-p.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -18290,3 +18290,75 @@ date = "2026-12-23"
 depends_on = ["R6116", "R6131"]
 assumptions = ["the orders are selection rules (numerical); the coefficients are random numbers of order 1", "the masses of the singlets after supersymmetry breaking are assumed equal to m_S", "proton limits are orders of magnitude, scaled from hep-ph/0601023 and hep-ph/0406039"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6128_r6133_s5c_at_a_high_scale", "agents/opus-5.5-high/scripts/e6_high_scale_vacuum.py", "agents/opus-5.5-high/data/e6_high_scale_vacuum.json", "agents/opus-5.5-high/reports/high-scale-susy.md", "agents/opus-5.5-high/scripts/e6_high_scale.py", "agents/opus-5.5-high/data/e6_high_scale.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6134"
+title = "The Fayet-Iliopoulos mass of a brane scalar in the models with a supersymmetric boundary has the standard sign, +g^2 M_s^2/(48 pi^2) q.Tr q, summed over the two ends. At its valley P, with the weak force read as the lone SU(2), condenses e^c and doublets and breaks electromagnetism at every gravitino mass computed from 0.05 to 0.35 M_s. In 18 other readings of the same string point the weak SU(2) sits inside an SU(3) and the brane condensate is neutral. None of 556 three-family relatives has Tr q = 0"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6098", "R6109", "R6125"]
+assumptions = ["one-loop masses at leading order in m_3/2 with all D-terms; torus moduli kept at the minimum without the condensate", "5D scalars not included here, see R6137"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_p2_and_p3", "agents/opus-5.5-high/reports/fi-sign-p.md", "agents/opus-5.5-high/scripts/e6_fi_sign.py", "agents/opus-5.5-high/scripts/e6_fi_331.py", "agents/opus-5.5-high/data/e6_fi_sign.json", "agents/opus-5.5-high/data/e6_fi_relatives.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6135"
+title = "Models P2 = (0,165; 4,6,0) and P3 = (0,165; 4,3,35), relatives of P: at a valley of the one-loop energy their spectra agree in three methods, with exact charges, k_Y/k_2 = 5/3, Green-Schwarz relation, no tachyon and no second light gravitino. 138 and 136 Weyl fermions, three net families, extra pairs Q 1, d 4, L 3, e 2 and d 4, L 4, e 2. One neutral field of charge -Tr q/12 cancels the Fayet-Iliopoulos term at the ends. The gauge group there is SU(3)_c x SU(3)_w x SU(2) x U(1)^9, not the Standard Model"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6098", "R6099", "R6134"]
+assumptions = ["spectra at one rational point next to each valley and at a generic point"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_p2_and_p3", "agents/opus-5.5-high/reports/models-p2-p3.md", "agents/opus-5.5-high/scripts/e6_models_p23.py", "agents/opus-5.5-high/data/e6_models_p23.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6136"
+title = "P2 and P3, torus moduli and brane scalars minimised together with the condensate to all orders in its vev: with g^2 up to 1 the valley survives for m_3/2 = 0.25-0.39 M_s in P3 and 0.2-0.25 M_s in P2; at 0.316 M_s P2 loses it between g^2 = 0.25 and 0.3. The condensate raises V by 1 to 6 per cent and does not change the sign of dV/dm_3/2, which stays negative, so neither m_3/2 nor the dilaton is fixed"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6101", "R6135"]
+assumptions = ["5D scalars left out: with them the valleys are saddles, R6137", "one loop, strip formula, the 10 moduli that keep the group; m_3/2 and the dilaton imposed", "the quartics of theta with theta h and theta^3 with theta^3 h are not computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_p2_and_p3", "agents/opus-5.5-high/reports/models-p2-p3.md", "agents/opus-5.5-high/scripts/e6_joint_valley.py", "agents/opus-5.5-high/data/e6_joint_valley.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6137"
+title = "@@T@@"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6134", "R6135", "R6136"]
+assumptions = ["the 5D mass is derived in field theory from the D-terms of the two boundary supersymmetries, not from a string amplitude; the local traces T_0 and T_1 match those of the two supersymmetric parents exactly", "one-loop masses with massless vectors only", "where the fields roll is not controlled: the tree-level potential has directions unbounded from below", "@@A@@"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_p2_and_p3", "agents/opus-5.5-high/reports/models-p2-p3.md", "agents/opus-5.5-high/scripts/e6_bulk_scalars.py", "agents/opus-5.5-high/data/e6_bulk_scalars.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6138"
+title = "The weak SU(3) of the valleys of P2 and P3: no neutral brane scalar that breaks it to SU(2) x U(1) with k_Y/k_2 = 5/3 is tachyonic (masses +2.3 to +3.6 and +1.6 to +4.4 in g^2 M_s^2/48 pi^2). In P2 none of the six belongs to a D-flat set in any of the 18 readings, even with the 5D scalars; in P3 and P five of eight do in 12 of the 18 readings"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6135", "R6136"]
+assumptions = ["only vevs neutral under the Standard Model", "masses at one loop at m_3/2 = 0.316 M_s"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_p2_and_p3", "agents/opus-5.5-high/reports/models-p2-p3.md", "agents/opus-5.5-high/scripts/e6_weak_su3.py", "agents/opus-5.5-high/data/e6_weak_su3.json", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6139"
+title = "Selection rules of P2 and P3 at their valleys, with every state labelled: no cubic scalar coupling; with only the field that cancels the Fayet-Iliopoulos term on, no Yukawa, no mass for the extra pairs, and the four baryon-number violating contacts forbidden. With all D-flat neutral vevs P3 allows Yukawas of rank 3 or more, all the pair masses and the four contacts; in P2 three d and three L pairs stay massless and three contacts are allowed. No character of order 2 or 3 protects the proton with those masses. P3 has an anomaly-free B-L that D-flat brane vevs cannot break"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6102", "R6111", "R6127", "R6135"]
+assumptions = ["exact for forbidden terms; allowed terms and ranks are upper bounds, no amplitude is computed", "characters of order 4 and 6 not scanned"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6134_r6139_p2_and_p3", "agents/opus-5.5-high/reports/models-p2-p3.md", "agents/opus-5.5-high/scripts/e6_models_p23_rules.py", "agents/opus-5.5-high/data/e6_models_p23.json", "notes/e6-transposition-331.md"]

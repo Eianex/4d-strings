@@ -4,6 +4,31 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 23 de diciembre de 2026 (sexta entrada) · Frente B: el modelo P y sus dos parientes no se sostienen, y ya sabemos por qué
+
+**La idea.** El modelo P tenía un valle, pero quedaba por saber el signo de un empujón que reciben los campos con carga. Lo hemos fijado y hemos buscado parientes de P que lo aguanten. Dos parecían hacerlo, P2 y P3. Los hemos revisado con todos los campos y con la forma interna libre para moverse.
+
+**Qué salió.**
+- **El signo es el malo para P (R6134).** Se enciende un campo con carga eléctrica y el fotón gana masa. P, tal como lo leíamos, queda descartado. *Comprobado con código, con el signo apoyado en la literatura.*
+- **P2 y P3 son cuerdas correctas (R6135).** Tres familias, cargas normales y ninguna inconsistencia. *Comprobado con código por tres métodos.*
+- **Su grupo no es el del Modelo Estándar.** La fuerza débil queda como parte de una mayor, de ocho bosones, y ningún campo la rompe por sí solo. En P2 no puede romperla ninguna combinación equilibrada de campos neutros (R6138). *Comprobado con código.*
+- **Sus valles no son mínimos (R6137).** Faltaba mirar los campos que viven entre los dos bordes del espacio interno. Uno neutro cae en los tres modelos, y uno con color cae en P2 y en P3. *Argumento físico con números.*
+- **El protón (R6139).** Está a salvo mientras no se encienden los campos que dan masa a los quarks. Al encenderlos, deja de estarlo. *Deducido con reglas exactas; lo permitido es solo un máximo.*
+
+| | P2 | P3 |
+|---|---|---|
+| ¿aguanta la forma interna? (R6136) | sí, si el gravitino no pesa demasiado | sí |
+| ¿aguantan los campos de los bordes? | sí | sí |
+| **¿aguantan los del interior?** | **no** | **no** |
+| ¿están solo las fuerzas conocidas? | no, y no tiene arreglo sencillo | no |
+| ¿está fijada la masa del gravitino? | no | no |
+
+**Qué significa.** El fallo no es de un modelo concreto. El empujón se reparte entre los dos bordes: lo que se compensa para los campos de un borde no se compensa para los de en medio. @@SCANP@@
+
+**Qué viene.** Confirmar ese empujón con la cuenta completa de la cuerda en P2. Si se confirma, buscar formas internas donde los campos de en medio pesen lo bastante. Por ahora S5c va por delante.
+
+**Registro:** R6134 a R6139; notas en R6099, R6101, R6102 y R6109. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 80 y 81. Informes: [el signo y los parientes de P](agents/opus-5.5-high/reports/fi-sign-p.md) y [P2 y P3](agents/opus-5.5-high/reports/models-p2-p3.md).
+
 ## 23 de diciembre de 2026 (quinta entrada) · Frente B: el top y el Higgs encajan a la vez en S5c, y la fuerza fuerte se queda a un paso
 
 **La idea.** Nadie ha visto superpartículas. Quizá pesan muchísimo más de lo que alcanza el LHC. En S5c hay además unas partículas sobrantes que deberían pesar más o menos lo mismo que ellas. Hemos puesto todo a una sola masa, m_S, con el Modelo Estándar solo por debajo. Y hemos preguntado si salen a la vez las tres fuerzas, la masa del top y la del Higgs.

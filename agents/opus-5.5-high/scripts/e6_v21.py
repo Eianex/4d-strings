@@ -14,8 +14,6 @@ Run: python agents/opus-5.5-high/scripts/e6_v21.py [--save]          (no caches,
 
 import itertools
 import json
-import sys
-from collections import Counter
 from fractions import Fraction as Fr
 from pathlib import Path
 
@@ -45,10 +43,14 @@ class Table:
             x = 2 * self.q @ self.gi @ root / (root @ self.gi @ root)
             assert np.abs(x - np.round(x)).max() < 1e-6
             return np.round(x).astype(int)
-        s = next((x, y) for x, y in itertools.permutations(c, 2) if x @ self.gi @ y < -1e-6)
+
+        def simple(z):
+            return next((x, y) for x, y in itertools.permutations(z, 2)
+                        if (x + y).any() and x @ self.gi @ y < -1e-6)
+        s = simple(c)
         self.col = np.array([dynkin(x) for x in s]).T
         self.t3 = dynkin(w[0])
-        s = next((x, y) for x, y in itertools.permutations(h, 2) if x @ self.gi @ y < -1e-6)
+        s = simple(h)
         self.hid = np.array([dynkin(x) for x in s]).T
         rng = np.random.default_rng(5)
         self.hash = rng.integers(-2**62, 2**62, 14)
@@ -102,13 +104,29 @@ class Vevs:
         (h1, c1), (h2, c2) = self.half[k1], self.half[k - k1]
         need = -h1 - (t.hq[list(off)].sum() if len(off) else 0)
         lo, hi = np.searchsorted(h2, need, "left"), np.searchsorted(h2, need, "right")
-        for i in np.flatnonzero(hi > lo):
-            for j in range(lo[i], hi[i]):
-                m = tuple(sorted(int(x) for x in self.on[np.r_[c1[i], c2[j]].astype(int)]))
-                if m not in out:
-                    s = t.steps([*off, *m])
-                    if s:
-                        out[m] = s
+        num = hi - lo
+        if not num.any():
+            return out
+        i = np.repeat(np.arange(len(num)), num)
+        j = np.arange(len(i)) - np.repeat(np.cumsum(num) - num, num) + lo[i]
+        c = np.unique(np.sort(np.c_[c1[i], c2[j]].astype(int), 1), axis=0)
+        m, off = self.on[c], list(off)
+        idx = np.c_[np.tile(np.array(off, int), (len(m), 1)), m]
+        r = -6 - t.r[idx, :2].sum(1)
+        lab = t.disc[idx].sum(1) - GOAL
+        a = t.a[idx]
+        kind = (a == 1).any(1) | (((a == 2) | (a == 4)).any(1) & (a == 3).any(1))
+        good = (~t.q[idx].sum(1).any(1) & (r >= 0).all(1) & ~(r % 6).any(1)
+                & ~(lab[:, :6] % MOD[:6]).any(1) & (lab[:, 6] % 3 == 0) & kind)
+        half = lab[:, 6] % 6 != 0
+        if idx.shape[1] < 3:
+            good &= half
+        for x in np.flatnonzero(good):
+            out[tuple(sorted(m[x].tolist()))] = 2 if half[x] else 1
+        if idx.shape[1] == 3:
+            for x in np.flatnonzero(~good):
+                if s := t.steps(idx[x]):
+                    out[tuple(sorted(m[x].tolist()))] = s
         return out
 
     def order(self, off, top=7, start=0):

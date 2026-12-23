@@ -2,13 +2,15 @@
 
 Tarea `cubics-2532`, opus-5.5-high (Opus 5.6), 22 de diciembre de 2026.
 
+> **Corrección del 23 de diciembre.** Los valores de λ de la primera versión estaban mal: un signo en el canal A·B dejaba fuera un intercambio entero. En el punto con 202 fermiones λ(23, 227) es −19,48, no −10,93. La tabla de la sección 3 lleva ya los valores corregidos, y el criterio λ < −1 se queda corto. Los cúbicos no cambian. Detalle y comprobaciones: [`endpoint-2532.md`](endpoint-2532.md).
+
 ## 1. Resultado
 
 1. **Los 22 acoplos cúbicos del punto con 226 fermiones son todos cero.** Las reglas de selección los permiten, pero dos argumentos independientes los anulan.
 2. **No hay ningún cúbico entre escalares sin masa en toda la región sin taquiones**, tampoco en puntos especiales. Es la propiedad que se buscaba: un abierto sin supersimetría, con el contenido del Modelo Estándar y sin caída a orden cúbico.
 3. **A cuarto orden sí es una silla, en los seis puntos calculados.** Hay un término −|A|²|B|² que gana a los términos D. A y B son neutros bajo SU(3) × SU(2) × U(1)_Y; A lleva B − L.
 4. **La causa es local.** Lo produce el intercambio de los escalares de θ²h, que son los que dan los taquiones al otro lado del muro. Junto al muro el término crece sin límite.
-5. **En las direcciones D-planas neutras bajo el Modelo Estándar no hay cuártico negativo.** La caída usa direcciones que no son D-planas.
+5. **Las direcciones D-planas de los B solos son planas a cuarto orden.** Al añadir A, la energía baja.
 
 | pregunta | respuesta |
 |---|---|
@@ -68,57 +70,43 @@ V ⊃ −g² (8λ₃²/α′m_H²) |A|²|B|².
 
 **Cálculo completo.** He calculado la amplitud de cuatro puntos entera, con toda la torre de estados, para A en (5,0) y B en (3,1). Script: [`e6_mixed_quartic.py`](../scripts/e6_mixed_quartic.py). Con |A| = |B| = φ y cargas de longitud 1,
 
-V₄ = g² (1 + λ) φ⁴. **Es negativo si λ < −1.**
+V₄ = g² (1 + λ) φ⁴. Con dos campos solos es negativo si λ < −1. Con pares D-planos de B basta menos ([`endpoint-2532.md`](endpoint-2532.md), sección 3).
 
-| punto | A, B | α′m² del H más ligero | q_A·q_B | intercambio de H | **λ** |
-|---|---|---:|---:|---:|---:|
-| interior, 202 fermiones | 23, 227 | 0,116 | 0,0 | −11,51 | **−10,93** |
-| interior, 202 fermiones | 27, 228 | 0,128 | 0,0 | −10,38 | **−9,72** |
-| interior, 202 fermiones | 25, 231 | 0,207 | 0,0 | −6,34 | **−5,38** |
-| interior, 202 fermiones | 25, 239 | 0,116 | 0,5 | −6,07 | **−5,39** |
-| genérico, 194 | 23, 227 | 0,109 | 0,0 | −12,21 | **−11,56** |
-| genérico, 194 | 27, 228 | 0,110 | 0,0 | −12,16 | **−11,48** |
-| genérico, 194 | 25, 239 | 0,066 | 0,5 | −7,54 | **−6,84** |
-| genérico, 194 | 25, 241 | 0,186 | 0,0 | −7,07 | **−6,09** |
-| racional, 226 | 25, 241 | 0,083 | 0,0 | −16,18 | **−15,74** |
-| racional, 226 | 27, 248 | 0,083 | 0,5 | −8,53 | **−7,72** |
-| racional, 226 | 27, 228 | 0,333 | 0,0 | −3,78 | **−2,34** |
-| racional, 226 | 23, 241 | 0,333 | 0,5 | −2,50 | **−1,37** |
-| silla de la energía a un lazo | 25, 241 | 0,150 | 0,0 | −8,84 | **−8,11** |
-| silla de la energía a un lazo | 23, 241 | 0,081 | 0,5 | −5,88 | **−5,04** |
-| mayor masa de H hallada | 25, 239 | 0,365 | 0,5 | −4,34 | **−3,02** |
-| intercambio más débil hallado | 25, 239 | 0,430 | 0,5 | −3,02 | **−2,03** |
-| intercambio más débil hallado | 27, 248 | 0,348 | 0,5 | −1,62 | **−1,24** |
-| intercambio más débil hallado | 23, 241 | 0,605 | 0,5 | −1,40 | **−0,90** |
+| punto | A, B | α′m² del H más ligero de cada canal | q_A·q_B | **λ** |
+|---|---|---:|---:|---:|
+| interior, 202 fermiones | 23, 227 | 0,116 y 0,116 | 0,0 | **−19,48** |
+| interior, 202 fermiones | 27, 228 | 0,128 y 0,128 | 0,0 | **−17,23** |
+| interior, 202 fermiones | 25, 231 | 0,207 y 0,207 | 0,0 | **−9,35** |
+| interior, 202 fermiones | 25, 239 | 0,116 y ninguno ligero | 0,5 | **−5,20** |
+| genérico, 194 | 23, 227 | 0,109 y 0,109 | 0,0 | **−20,82** |
+| genérico, 194 | 27, 228 | 0,110 y 0,110 | 0,0 | **−20,71** |
+| genérico, 194 | 25, 239 | 0,066 y ninguno ligero | 0,5 | **−6,67** |
+| genérico, 194 | 25, 241 | 0,186 y 0,186 | 0,0 | **−10,71** |
+| racional, 226 | 25, 241 | 0,083 y 0,083 | 0,0 | **−28,52** |
+| racional, 226 | 27, 248 | 0,083 y ninguno ligero | 0,5 | **−7,44** |
+| racional, 226 | 27, 228 | 0,333 y 0,333 | 0,0 | **−4,46** |
+| racional, 226 | 23, 241 | 0,333 y ninguno ligero | 0,5 | **−1,46** |
+| silla de la energía a un lazo | 25, 241 | 0,150 y 0,150 | 0,0 | **−14,22** |
+| silla de la energía a un lazo | 23, 241 | 0,081 y ninguno ligero | 0,5 | **−4,93** |
+| mayor masa de H hallada | 25, 239 | 0,365 y ninguno ligero | 0,5 | **−2,54** |
+| intercambio más débil hallado | 25, 239 | 0,430 y ninguno ligero | 0,5 | **−1,67** |
+| intercambio más débil hallado | 27, 248 | 0,348 y ninguno ligero | 0,5 | **−1,10** |
+| intercambio más débil hallado | 23, 241 | 0,605 y ninguno ligero | 0,5 | **−0,81** |
 
-Todos los pares de la tabla son neutros bajo el Modelo Estándar. El error numérico de λ es de 0,1 a 0,2. La primera fila de cada punto es la del intercambio más fuerte entre los pares neutros.
+Los controles, incluidos los que descubrieron el error, están en `endpoint-2532.md`, sección 2. Uno de los de la primera versión, comparar s con t dentro de cada canal, se cumple también con el signo equivocado.
 
-**Controles del cálculo**
+**¿Hay un sitio lo bastante lejos del muro?** Hubo dos búsquedas locales, guiadas por la estimación con un solo canal.
 
-| prueba | resultado |
-|---|---|
-| bloques con giro ½ frente a funciones theta | 2 · 10⁻¹⁶ |
-| el factor derecho supersimétrico es una derivada total; de ahí sale el término D conocido, λ = q_A·q_B | 10⁻⁸ |
-| las dos expansiones de la misma amplitud (canales s y t), con una sola constante √3 | coinciden a 10⁻⁴ en x = 0,2, 0,3 y 0,5 |
-| el polo del H ligero frente a λ₃² de R6086 | 0,1666 y 0,16660 |
-| λ con cortes 0,1, 0,2 y 0,25 | interior: −10,98, −10,92, −10,90; mayor masa: −3,18, −3,01 |
+* **Mayor masa del H más ligero.** De 24 arranques, 14 acaban en α′m² = 1/3 y uno llega a 0,365.
+* **Intercambio más débil.** Desde ese punto, con pasos al azar.
 
-**Error corregido por el camino.** La primera versión solo continuaba analíticamente el término de la identidad en x = 0. Faltaban los momentos neutros cortos, que también divergen allí. En el punto de mayor masa daba λ = −32, un valor absurdo frente a un intercambio de −4,3. Con todos los términos da −3,0 y ya no depende del corte. Recalculé toda la tabla: las filas con H ligero cambian menos de 0,3; las otras, hasta 0,6.
-
-El cuarto control une dos cálculos distintos: el cúbico exacto y la amplitud de cuatro puntos.
-
-**¿Hay un sitio lo bastante lejos del muro?** He hecho dos búsquedas locales.
-
-* **Mayor masa del H más ligero.** De 24 arranques, 14 acaban en α′m² = 1/3 y uno llega a 0,365. Allí λ = −3,02.
-* **Intercambio más débil.** Bajo el máximo |intercambio| entre pares neutros, desde ese punto y con pasos al azar. Se estanca en −3,02. Allí λ = −2,03.
-
-Ninguna sale de la zona inestable. Además, la segunda solo mira pares neutros: en ese mismo punto un par con carga del Modelo Estándar tiene un H con α′m² = 0,062 y un intercambio de −5,98 (estimado, sin λ exacta). Las dos búsquedas son locales y no excluyen un abierto con λ > −1 en todos los pares. Sus guiones no están en el repositorio; los dos puntos sí, en los datos (`frames`).
+Ninguna sale de la zona inestable. Sus guiones no están en el repositorio; los dos puntos sí, en los datos (`frames`).
 
 **Cerca del muro** no hace falta el cálculo completo: el intercambio diverge y lo demás es finito. *Estado: symbolic, dado que λ₃ ≠ 0.*
 
 **Qué rompe.** A lleva B − L = ±1, W = ∓1 y T = ±6. B no lleva ninguna de las tres. Al encenderse se rompen B − L y varios U(1) ocultos. Color, fuerza débil e hipercarga quedan intactos.
 
-**Vida del origen.** Si el lazo diera masas positivas a A y a B, el origen sería un mínimo local. La acción del rebote con este cuártico es S ≈ 32π²/(3g²|1 + λ|) ≈ 105/(g²|1 + λ|). Para la edad del universo hace falta S ≈ 400. En el punto interior, con λ ≈ −11, pide g² ≲ 0,026. *Estado: heuristic.*
+**Vida del origen.** Recalculada en `endpoint-2532.md`, sección 5: S ≈ 5,5/g², muy lejos de los 400 que hacen falta. *Estado: heuristic.*
 
 ## 4. Clasificación y lista para las masas a un lazo
 
@@ -142,7 +130,7 @@ En la columna de cargas no distingo un campo de su conjugado.
 2. B = 227, 228, 231, 239, 241, 248: los neutros de (3,1) que forman los pares de la tabla.
 3. Las combinaciones D-planas de los B neutros. Allí el árbol no da nada a cuarto orden, y decide el signo del lazo.
 
-Si m² < 0 para A o para uno de esos B, el origen cae a segundo orden. Si todas son positivas, hay que comparar con |1 + λ| de la tabla.
+Si m² < 0 para A o para uno de esos B, el origen cae a segundo orden. Si todas son positivas, hay que comparar con las sumas D-planas de `endpoint-2532.md`.
 
 ## 5. Estado y límites
 
@@ -156,7 +144,7 @@ Si m² < 0 para A o para uno de esos B, el origen cae a segundo orden. Si todas 
 | vida del origen | heuristic |
 
 * No he calculado los pares mixtos (3,0)(3,1), (3,0)(1,1) ni (1,0)(1,1).
-* Con q_A·q_B = 1/6 la fórmula no se aplica (otra combinación de puntos fijos). Los pares que quedan fuera son más débiles que los de la tabla: intercambio de −2,7 como mucho en los dos últimos puntos.
+* Los pares con q_A·q_B = 1/6 piden otra combinación de puntos fijos; ya están en la tabla completa de los datos.
 * No he minimizado V₄ con muchos campos a la vez. Eso solo puede hallar valores más bajos.
 * Los coeficientes de la red del plano 1 los fijo con una fase de operador; la coincidencia de los dos canales y la univaluación la comprueban.
 * Todo es a nivel árbol. No incluyo el término D del U(1) anómalo ni las masas a un lazo.
@@ -165,12 +153,12 @@ Si m² < 0 para A o para uno de esos B, el origen cae a segundo orden. Si todas 
 
 > *Model 2532 has no cubic coupling among massless scalars anywhere inside its tachyon-free region. Without the scalars of h and theta^2 h, massive there, every cubic lives in the orbifold by <theta> or by <theta h>, both supersymmetric with different gravitini. The 22 cubics allowed by the selection rules at the point with 226 fermions vanish, also by a direct picture-changing argument.* — symbolic given the numerical list of states.
 
-> *Model 2532 is a saddle at quartic order at the points computed: the term g^2 lambda |A|^2 |B|^2 between a Standard-Model-neutral scalar of theta with B-L = +-1 and one of theta^3 h, from the full four-point sphere amplitude, has lambda < -1, where the D-terms give +1. It comes from the exchange of the scalars of theta^2 h. Quartics within each supersymmetric half are non-negative.* — numerical; near the wall symbolic.
+> *Model 2532 is a saddle at quartic order at the points computed: the term g^2 lambda |A|^2 |B|^2 between a Standard-Model-neutral scalar of theta with B-L = +-1 and one of theta^3 h, from the full four-point sphere amplitude (corrected on 23 December), is negative along D-flat directions of the second kind. It comes from the exchange of the scalars of theta^2 h. Quartics within each supersymmetric half are non-negative.* — numerical; near the wall symbolic.
 
 R6062 dice lo mismo para el 610 solo con reglas y en puntos genéricos. El primer argumento de la sección 2 lo extiende a toda su región si ⟨θh⟩ es también supersimétrico allí; el giro es el mismo. *Conviene comprobarlo.*
 
 ## 7. Reproducir y siguiente paso
 
-`e6_cubics_2532.py CACHE` (un minuto) y `--quartic` (unos diez minutos). `CACHE` necesita `orb0.pkl` y `energy2532.pkl`. Datos: [`e6_cubics_2532.json`](../data/e6_cubics_2532.json).
+`e6_cubics_2532.py CACHE` (un minuto). `CACHE` necesita `orb0.pkl` y `energy2532.pkl`. Datos: [`e6_cubics_2532.json`](../data/e6_cubics_2532.json). Los λ: `e6_endpoint_2532.py`.
 
-**Siguiente paso exacto:** con `Quartic` y `e6_mixed_quartic.quartic`, repetir la búsqueda del intercambio más débil con λ exacta y desde muchos arranques. Decide si existe un abierto con λ > −1. Falta también la fórmula para q_A·q_B = 1/6. Después, combinar con las masas a un lazo de la rama `scalar-masses-2532`.
+**Siguiente paso:** el de `endpoint-2532.md`.

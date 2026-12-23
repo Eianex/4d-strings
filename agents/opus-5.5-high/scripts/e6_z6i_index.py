@@ -8,7 +8,7 @@ shift delta of order m (delta^2 even): N -> N' = {n.delta integer} + Z delta.
 
     U    x in L', x^2 = 2, x.h = tau_i mod 1:  one multiplet per plane i and state
     T2   x in L'* + 2h, x^2 = 2:               three fixed points, theta = +1, +1, -1 up to a sign
-    T1   x in I'* + h, x^2 = 1:                D_1 copies
+    T1   x in I'* + h, x^2 = 1:                D_1 copies (if D_1 = 2 every x appears for k = 0, 1)
     T3   x in P_I(L') + 3h, x^2 = 1:           0 or +-1, from 3 (x - 3h)^2 / 2 + x.h mod 1
 A sigma pair in U or T2 counts 3, a fixed vector 1 or 2 (1 + the sign +): that is 3/2 per vector
 plus +-1/2 for fixed ones. The constants are fixed once, on one model of the exact engine; all the
@@ -52,11 +52,15 @@ class Coset:
         self.b = u @ b
         self.g = self.b @ C @ self.b.T
         self.co = C @ self.b.T @ np.linalg.inv(self.g)
+        self.cache = {}
 
     def pts(self, s, bound):
         c = s @ self.co
-        x = short(self.g, c - np.floor(c), bound)
-        return x @ self.b
+        c = c - np.floor(c + 1e-7)
+        key = (np.round(c * 1e5).astype(int).tobytes(), bound)     # the set depends on s mod b
+        if key not in self.cache:
+            self.cache[key] = short(self.g, c, bound) @ self.b
+        return self.cache[key]
 
 
 ROOT = np.eye(6)
@@ -96,19 +100,12 @@ FQ_LAT = Coset(hnf_basis(Q_LAT.b @ HF, 18))
 
 
 class Block:
-    """Point sets of a spectator block: kind = sector type, class c, shift s, cached."""
+    """Point sets of a spectator block: kind = sector type, class c, shift s."""
 
     def __init__(self, has_k, flip):
         self.k, self.f = has_k, flip
-        self.cache = {}
 
     def pts(self, kind, c, s, bound):
-        key = (kind, c, tuple(np.round(s * 1e6).astype(int)), bound)
-        if key not in self.cache:
-            self.cache[key] = self._pts(kind, c, s, bound)
-        return self.cache[key]
-
-    def _pts(self, kind, c, s, bound):
         if kind in ("U", "3"):                             # vectors of L
             lat, rep = (Q_LAT, REP[c]) if self.k else (E_STAR, c * OM)
             if kind == "3" and self.f:
@@ -134,7 +131,19 @@ def frac(x):
     return np.where(np.abs(x) < 2 * EPS, 0., x)
 
 
+EXCHANGE = {}
+
+
 def exchange_pts(kind, w, s, bound):
+    c = s @ E_STAR.co
+    c = c - np.floor(c + 1e-7) if kind in ("U", "2") else 2 * c - np.floor(2 * c + 1e-7)
+    key = (kind in ("U", "2"), w[:2], np.round(c * 1e5).astype(int).tobytes(), bound)
+    if key not in EXCHANGE:
+        EXCHANGE[key] = exchange_new(kind, w, s, bound)
+    return EXCHANGE[key]
+
+
+def exchange_new(kind, w, s, bound):
     """(charges y1 + y2 of the exchanged pair, norm, fixed) for the class word w, shift s each."""
     if kind in ("1", "3"):                                 # (y, y), y in (E6 + c)/2 + s
         c = (w[0] + w[1]) % 3
@@ -221,17 +230,17 @@ class Model:
             n.append(1.5 + np.where(fx, sg, 0))
             q, hh, _ = self.sector(1, k)
             ch.append(q)
-            n.append(np.full(len(q), self.d1()))
+            n.append(np.ones(len(q)))
         q, hh, k2 = self.theta3()
         f = self.phase3(hh, k2)
         self.f3 = Counter(f.tolist())
         ch.append(q)
-        n.append(np.array([C3.get(int(t), 0) for t in f], float) * self.d1() / 2)
+        n.append(np.array([C3.get(int(t), 0) for t in f], float) / 2)
         return np.vstack(ch), np.concatenate(n)
 
     def chiral(self):
         """All left-handed charged fermions without gauginos: [(charges, multiplicity)] by sector
-        (U, T1, T2, T3). In T3 the state is present for the phases 1/2 and 5/6 (times D_1)."""
+        (U, T1, T2, T3)."""
         out = {}
         for name in ("U", "T1", "T2", "T3"):
             out[name] = ([], [])
@@ -249,12 +258,12 @@ class Model:
             out["T2"][1].append(1.5 + np.where(fx, C2 * np.cos(6 * np.pi * hh) / 2, 0))
             q, hh, _ = self.sector(1, k)
             out["T1"][0].append(q)
-            out["T1"][1].append(np.full(len(q), self.d1()))
+            out["T1"][1].append(np.ones(len(q)))
         q, hh, k2 = self.theta3()
         f = self.phase3(hh, k2)
         ok = np.isin(f, (6, 10))
         out["T3"][0].append(q[ok])
-        out["T3"][1].append(np.full(ok.sum(), self.d1()))
+        out["T3"][1].append(np.ones(ok.sum()))
         return {k: (np.vstack(a), np.concatenate(b)) for k, (a, b) in out.items()}
 
     def phase3(self, hh, k2):

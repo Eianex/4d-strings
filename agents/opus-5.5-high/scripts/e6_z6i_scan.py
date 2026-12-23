@@ -221,7 +221,7 @@ class Lattice:
 
     def two_parts(self):
         """h2 in I'/2 modulo {v in I'*: 2 v in L'*}, with 3 p^2 integer on I'* + h2."""
-        out, seen = [], []
+        out = []
         g = np.round(self.g).astype(int)
         # v in I'* and v in I'/2: 2 v is in I', a sublattice of L'*. So the quotient is by I'* only.
         dual2 = np.linalg.inv(self.g) * 3                          # 2-part of I'* in basis b
@@ -395,11 +395,30 @@ def left_handed(m):
 
 
 def roots_in_span(r, fr):
-    """Roots in the span of the Standard Model charges: SM singlets never give them a mass."""
-    a, b, w, f = fr
-    u = np.linalg.qr(np.array([a, b, w, f]).T)[0]
-    return int((np.abs(np.einsum("ni,ni->n", r @ u, r @ u) - np.einsum("ni,ni->n", r, r))
-                < 1e-5).sum())
+    """Per frame: roots in the span of the Standard Model charges. SM singlets are orthogonal to
+    that span, so they never give those roots a mass: 8 or SU(5) stays unbroken."""
+    a, b, w, f = (np.array(x) for x in zip(*fr, strict=True))
+    y = f - (4 * a + 2 * b) / 3 - w
+    ra, rb = r @ a.T, r @ b.T                              # colour projection: 4/3 (a a + a b + b b)
+    size = 4 / 3 * (ra**2 + ra * rb + rb**2) + (r @ w.T)**2
+    size += (r @ y.T)**2 / np.einsum("ni,ni->n", y, y)
+    return (np.abs(size - np.einsum("ni,ni->n", r, r)[:, None]) < 1e-5).sum(0)
+
+
+def weight_counts(q, n, fr):
+    """Net number of the highest weight of Q, u, d, L, e per frame (equal to the net number of
+    multiplets when there is nothing exotic): array frames x 5."""
+    a, b, w, f = (np.array(x) for x in zip(*fr, strict=True))
+    la, lb, lw = 2 * q @ a.T, 2 * q @ b.T, 2 * q @ w.T
+    y = 6 * q @ f.T - 4 * la - 2 * lb - 3 * lw
+    out = []
+    for t in FAM:
+        for s in (1, -1):
+            hit = (np.abs(la - s * t[0]) + np.abs(lb - s * t[1]) + np.abs(lw - s * t[2])
+                   + np.abs(y - s * t[3])) < 1e-3
+            out.append(s * (n @ hit))
+    out = np.round(np.array(out)).astype(int)
+    return (out[::2] + out[1::2]).T
 
 
 def r_hidden(r, fr):
@@ -450,7 +469,7 @@ def scan(case, p, log, only=None):
     for head, lat, hs in models(sp, p, only):
         famb, feu = lat.f_vectors()
         print(json.dumps(head), len(famb), "F", round(time.time() - t0), "s", flush=True)
-        stat, seen = Counter(), set()
+        stat, net, fam, seen = Counter(), Counter(), Counter(), set()
         for h in hs:
             stat["models"] += 1
             fh = famb @ G24 @ h
@@ -460,7 +479,7 @@ def scan(case, p, log, only=None):
             if not fr:
                 continue
             stat["with a frame"] += 1
-            fr = [w for w in fr if roots_in_span(r, w) == 8]   # else SU(5) can never be broken
+            fr = [w for w, k in zip(fr, roots_in_span(r, fr), strict=True) if k == 8]
             if not fr:
                 continue
             stat["breakable frame"] += 1
@@ -468,6 +487,16 @@ def scan(case, p, log, only=None):
             m.dd = lat.d1
             q, n = net_index(m)
             assert gs_defect(q, n, sp.b) < 1e-6 * max(1, n.sum()), ("Green-Schwarz", h.tolist())
+            wc = weight_counts(q, n, fr)
+            for k in np.unique(np.abs(wc[:, 0])):
+                net[int(k)] += 1
+            same = np.unique(np.abs(wc[(wc == wc[:, :1]).all(1), 0]))
+            for k in same:
+                fam[int(k)] += 1
+            fr = [w for w, x in zip(fr, wc, strict=True) if (np.abs(x) == 3).all()
+                  and len(set(x)) == 1]
+            if not fr:
+                continue
             comp = components(r)
             name = " x ".join(f"{label(*t[:2])}_{t[2]}" for t in comp)
             for w in fr:
@@ -490,6 +519,8 @@ def scan(case, p, log, only=None):
                              "3 families": three, "left": left, "D1": lat.d1}) + "\n")
                 if three:
                     print("  THREE", kind, name, left, flush=True)
+        print("   models with a reading of net weight count Q:", dict(sorted(net.items())),
+              "and with Q = u = d = L = e:", dict(sorted(fam.items())))
         print("  ", dict(stat), "distinct readings", len(seen), round(time.time() - t0), "s",
               flush=True)
 

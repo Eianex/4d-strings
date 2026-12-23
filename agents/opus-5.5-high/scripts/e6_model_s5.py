@@ -207,8 +207,10 @@ class Rules:
 
     MOD = (6, 2, 3, 2, 2, 3, 6)
 
-    def __init__(self, on, cap=12, moduli=True):
+    def __init__(self, on, cap=12, moduli=True, cost=None):
+        """cost: {field key: order of its vev}, 1 by default."""
         self.on = list({x.key: x for x in on}.values())
+        self.cost = np.array([(cost or {}).get(x.key, 1) for x in self.on], float)
         self.cap, self.moduli, self.memo = cap, moduli, {}
         self.n = n = len(self.on)
         k = len(self.MOD)
@@ -231,21 +233,26 @@ class Rules:
         return [*x.q, int(6 * x.r[0]), int(6 * x.r[1]), x.a, x.b, *x.d]
 
     def cubic(self, off):
+        """Smallest cost of the vevs that complete ``off`` to an exact cubic term, or None."""
         if len(off) == 3:
-            return any_cubic(off)
+            return 0 if any_cubic(off) else None
         if len(off) == 2:
             q = tuple(-a - b for a, b in zip(off[0].q, off[1].q, strict=True))
-            return any(any_cubic([*off, x]) for x in self.by.get(q, ()))
-        if len(off) == 1:
-            return any(self.cubic([*off, x]) for x in self.on)
-        return any(self.cubic([x]) for x in self.on)
+            got = [self.price(x) for x in self.by.get(q, ()) if any_cubic([*off, x])]
+        else:
+            got = [self.price(x) + c for x in self.on if (c := self.cubic([*off, x])) is not None]
+        return min(got, default=None)
+
+    def price(self, x):
+        return self.cost[next(i for i, y in enumerate(self.on) if y is x)]
 
     def order(self, *off):
         key = tuple(sorted(str(x.key) for x in off))
         if key in self.memo:
             return self.memo[key]
         self.last = None
-        out = 3 - len(off) if len(off) <= 3 and self.cubic(list(off)) else None
+        out = self.cubic(list(off)) if len(off) <= 3 else None
+        out = None if out is None else round(out)
         base = np.zeros(self.a.shape[0])
         for x in off:
             base += self.vector(x)
@@ -264,7 +271,7 @@ class Rules:
             for i in need:
                 cons.append(LinearConstraint(np.r_[self.kinds[:, i], np.zeros(k + 3)][None], 1,
                                              np.inf))
-            s = milp(np.r_[np.ones(n), np.zeros(k + 3)], constraints=cons,
+            s = milp(np.r_[self.cost, np.zeros(k + 3)], constraints=cons,
                      integrality=np.ones(n + k + 3), bounds=Bounds(
                          np.r_[np.zeros(n + 2), np.full(k, -99), 0],
                          np.r_[np.full(n, self.cap), 99, 99, np.full(k, 99), int(self.moduli)]))

@@ -1,10 +1,19 @@
-"""Model S5 and its two companions (orbit 5 with a gauge shift, R6089): fields with all labels.
+"""Model S5 and its two companions S5b, S5c (orbit 5 with a gauge shift, R6089).
 
-`fields`  left-handed chiral fields of the quotient of orbit 5 by e(p.delta), as the orbifold of the
-          neighbour lattice Gamma_delta by theta alone, with the twist written as a shift on the
-          right as well (e6_orbit5_labels). Every state gets its 14 charges, its sector
-          theta^a e(delta)^b, H-momentum r and right-moving momentum p (A2 + D4). The charges must equal those of the
-          Hamiltonian enumeration of e6_susy_shifts.
+`fields`      left-handed fields of the quotient of orbit 5 by e(p.delta), as the orbifold of the
+              neighbour lattice Gamma_delta by theta alone, with the twist written as a shift on
+              the right as well (e6_orbit5_labels): 14 charges, sector theta^a e(delta)^b,
+              H-momentum r, right-moving momentum p (A2 + D4). The charges must equal those of the
+              Hamiltonian enumeration of e6_susy_shifts.
+`spectrum_at` the same at generic plane-3 moduli that keep colour and weak, or also a doublet pair
+              of theta^2 e(delta), theta^4 e(delta), which has no coloured partner.
+`certificate` exact D-flat solution, anomalous U(1) included, with every neutral field on.
+`Rules`       selection rules (necessary conditions) as a mixed-integer program.
+`Vacuum`      F-terms, masses and proton operators of a vacuum. The one stored in the data file
+              (vacuum V of S5c) was found by e6_model_s5_search.py.
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts:agents/opus-5.5-high/exotics python FILE ...
+     --fields ORB5.pkl FIELDS.pkl    (8 min; ORB5: setup(5) of e6_no_susy_orbits)
+     ORB5.pkl FIELDS.pkl [--save]    (8 min)
 """
 
 import itertools
@@ -386,6 +395,44 @@ def hidden_roots(point):
 NO = (0, 0)
 
 
+def matter(point):
+    """({operator: lists of the fields, one weight each}, antitriplet colour weight)."""
+    f, st = point.fields, point.st
+    one = next(x.colour for x in f if x.y == 1 and x.t3 == 1)
+    bar = tuple(-a for a in one)
+    w3 = sorted({x.colour for x in f if x.y == -4})
+    up3 = [tuple(-a for a in c) for c in w3]
+    ab = {}
+
+    def pick(y, t3, colour):
+        return [x for x in f if (x.y, x.t3, x.colour) == (y, t3, colour) for _ in range(x.n)]
+
+    def twin(x, c):
+        """The same multiplet with another colour weight."""
+        def nc(z):
+            gi = st.gi
+            s = np.array(st.simple[point.rule[1]])
+            q = np.array(z.q) / 6
+            return tuple(np.round(q - (q @ gi @ s.T) @ np.linalg.inv(s @ gi @ s.T) @ s, 4) + 0.)
+        if not ab:
+            ab.update({(z.a, z.r, z.d, z.y, z.t3, z.colour, nc(z)): z for z in f})
+        return ab[x.a, x.r, x.d, x.y, x.t3, c, nc(x)]
+    q, u, d = pick(1, 1, one), pick(-4, 0, bar), pick(2, 0, bar)
+    dd, lep, lp = pick(-2, 0, one), pick(-3, -1, NO), pick(-3, 1, NO)
+    hu, hm, e = pick(3, 1, NO), pick(3, -1, NO), pick(6, 0, NO)
+    groups = {"D d": (dd, d), "Hu L": (hu, lep), "Q u Hu": (q, u, hm), "Q d L": (q, d, lep),
+              "L e L": (lp, e, lep), "u d d": ([twin(x, w3[0]) for x in u], *(
+                  [twin(x, c) for x in d] for c in w3[1:])),
+              "Q Q D": ([twin(x, up3[0]) for x in q], pick(1, -1, up3[1]),
+                        [twin(x, up3[2]) for x in dd]),
+              "u e D": ([twin(x, w3[0]) for x in u], e, [twin(x, up3[0]) for x in dd]),
+              "Q Q Q L": ([twin(x, up3[0]) for x in q], pick(1, -1, up3[1]),
+                          [twin(x, up3[2]) for x in q], lep),
+              "u u d e": ([twin(x, w3[0]) for x in u], [twin(x, w3[1]) for x in u],
+                          [twin(x, w3[2]) for x in d], e)}
+    return groups, bar
+
+
 class Vacuum:
     """Independent charges: the D-terms fix every |v|, and no product of vevs is neutral.
 
@@ -451,42 +498,10 @@ class Vacuum:
             t = [a - k * b for a, b in zip(t, row, strict=True)]
         return not any(t)
 
-    # ---------------------------------------------- matter
-    def pick(self, y, t3, colour):
-        return [x for x in self.p.fields if (x.y, x.t3, x.colour) == (y, t3, colour)
-                for _ in range(x.n)]
-
     def analyse(self, eps=(.4, .3, .2)):
-        f, r = self.p.fields, self.rules
-        one = next(x.colour for x in f if x.y == 1 and x.t3 == 1)
-        bar = tuple(-a for a in one)
-        w3 = sorted({x.colour for x in f if x.y == -4})
-        up3 = [tuple(-a for a in c) for c in w3]
-        ab = {}
-
-        def twin(x, c):
-            """The same multiplet with another colour weight."""
-            def nc(z):
-                gi = self.p.st.gi
-                s = np.array(self.p.st.simple[self.p.rule[1]])
-                q = np.array(z.q) / 6
-                return tuple(np.round(q - (q @ gi @ s.T) @ np.linalg.inv(s @ gi @ s.T) @ s, 4) + 0.)
-            if not ab:
-                ab.update({(z.a, z.r, z.d, z.y, z.t3, z.colour, nc(z)): z for z in f})
-            return ab[x.a, x.r, x.d, x.y, x.t3, c, nc(x)]
-        q, u, d = self.pick(1, 1, one), self.pick(-4, 0, bar), self.pick(2, 0, bar)
-        dd, lep, lp = self.pick(-2, 0, one), self.pick(-3, -1, NO), self.pick(-3, 1, NO)
-        hu, hm, e = self.pick(3, 1, NO), self.pick(3, -1, NO), self.pick(6, 0, NO)
-        groups = {"D d": (dd, d), "Hu L": (hu, lep), "Q u Hu": (q, u, hm), "Q d L": (q, d, lep),
-                  "L e L": (lp, e, lep), "u d d": ([twin(x, w3[0]) for x in u], *(
-                      [twin(x, c) for x in d] for c in w3[1:])),
-                  "Q Q D": ([twin(x, up3[0]) for x in q], self.pick(1, -1, up3[1]),
-                            [twin(x, up3[2]) for x in dd]),
-                  "u e D": ([twin(x, w3[0]) for x in u], e, [twin(x, up3[0]) for x in dd]),
-                  "Q Q Q L": ([twin(x, up3[0]) for x in q], self.pick(1, -1, up3[1]),
-                              [twin(x, up3[2]) for x in q], lep),
-                  "u u d e": ([twin(x, w3[0]) for x in u], [twin(x, w3[1]) for x in u],
-                              [twin(x, w3[2]) for x in d], e)}
+        r = self.rules
+        groups, _ = matter(self.p)
+        hu, lep = groups["Hu L"]
         o = {k: np.array([-1 if (z := r.order(*x)) is None else z for x in itertools.product(*g)])
              .reshape([len(x) for x in g]) for k, g in groups.items()}
         out = {"|v|^2, sum n q = -Tr q": self.norms, "W": r.order(),

@@ -1,6 +1,66 @@
 # Divulgación: Opus
 
-## Lo último (23 de diciembre, sexta entrada): un solo tamaño para dos misterios
+## Lo último (23 de diciembre, séptima entrada): un espejo escondido y un sitio donde quedarse
+
+**En una frase.** Nuestro mejor candidato a vacío se ha caído, pero ha caído justo encima de uno que sí funciona, y ahí el top, el bottom y el tau tienen masa.
+
+**Qué es un vacío.** El espacio vacío no está del todo vacío: algunos campos valen algo distinto de cero en todas partes. El de Higgs es el ejemplo conocido. En nuestro modelo S5c hay 52 campos así, sin carga eléctrica ni de color, que se pueden encender o apagar. Un vacío es una combinación en la que nada empuja, como una canica quieta en el fondo de un cuenco.
+
+La energía es una suma de cuadrados, una ecuación por campo:
+
+V = |F₁|² + |F₂|² + …
+
+Un cuadrado nunca es negativo. Si todas las F valen cero, V = 0 y no se puede bajar más. Ese es el vacío que buscamos.
+
+**El candidato.** Se llama V21 porque tiene 21 campos encendidos. Una de sus ecuaciones se parece a esto, con φ₂ el valor del campo número 2 y φ₄₅ el del 45:
+
+F = c · φ₂ · φ₄₅ + c₁ · A + c₂ · B
+
+A y B son otros productos de campos. Pensábamos que los tres trozos se podían compensar. Pero para eso c₁ y c₂ tendrían que ser números sin relación entre sí.
+
+**El espejo.** Y sí tienen relación. S5c esconde una simetría: si reflejas una de sus dimensiones internas y a la vez una de las direcciones de las cargas, todo queda igual. Cada campo tiene un gemelo, y los números de los gemelos coinciden. Lo comprobamos calculando 18 de esos números de forma exacta: 7,882 en un gemelo y 7,882 en el otro.
+
+Con números iguales, los trozos A y B se anulan entre ellos: c₁ · A + c₂ · B = 0. Solo queda c · φ₂ · φ₄₅ = 0. El campo 45 no se puede apagar, porque otra ecuación lo necesita. Así que se apaga el 2.
+
+**La sorpresa.** Al quitar el campo 2 quedan 20, y con esos 20 **todas** las ecuaciones se cumplen. No es suerte: el espejo empareja cada término con otro igual y de signo contrario, 5 − 5 = 0, por complicado que sea. Es la primera vez que tenemos eso en S5c.
+
+**Y las masas.** Las partículas ganan masa al rozar con los campos encendidos. El espejo decide cuáles pueden rozar:
+
+| partículas | con 20 campos | apagando dos más (V18) |
+|---|---|---|
+| up, charm, top | ✅ | ✅ |
+| bottom, tau | ❌ | ✅ |
+| strange, down, muon, electrón | ❌ | ❌ |
+
+Mira la última columna. Las del mismo tipo que el bottom y el tau, pero de familias ligeras, salen con masa cero a primera aproximación. En la naturaleza el strange pesa unas 50 veces menos que el bottom, y el electrón, unas 3500 veces menos que el tau. **Que la tercera familia vaya aparte es justo lo que se ve.** Que las otras den exactamente cero es demasiado: algo tiene que darles un poquito.
+
+**El protón.** La materia que nos forma no se desintegra, o tarda más de 10³³ años. El modelo tiene una regla de sí o no, la *paridad de materia*, que prohíbe las desintegraciones rápidas. Es como exigir un número par de piezas en cada jugada. En V18 queda abierta una vía más lenta, a través de partículas emparentadas con el tau. Es inofensiva si las superpartículas pesan 10¹¹ GeV o más. (Un GeV es más o menos la masa de un protón.)
+
+**La parte mala.** El espejo también prohíbe la masa de muchas partículas que nadie ha visto. Se quedan más ligeras de lo que queríamos, y su presencia desafina las fuerzas. A la energía de la cuerda las tres 1/α deberían coincidir. Si esas partículas pesan 10¹¹ GeV, en el caso de 20 campos sale:
+
+| fuerza | 1/α |
+|---|---:|
+| hipercarga | 7,1 |
+| débil | 10,6 |
+| fuerte | 9,6 |
+
+La débil y la fuerte casi coinciden. La hipercarga se queda 10,6 − 7,1 = 3,5 por debajo.
+
+| pregunta | estado |
+|---|---|
+| ¿era V21 un vacío? | ❌ no |
+| ¿tiene S5c un vacío con todas las ecuaciones resueltas? | ✅ sí, con parte de los números elegidos al azar |
+| ¿pesan el top, el bottom y el tau? | ✅ en V18; falta calcular cuánto |
+| ¿pesan las otras partículas de tipo down y los otros leptones? | ❌ todavía no |
+| ¿está a salvo el protón? | ✅ si las superpartículas pesan bastante |
+| ¿encajan las tres fuerzas? | ❌ falla la hipercarga |
+| ¿está fijado el tamaño de las dimensiones escondidas? | ❌ no |
+
+*El espejo y las reglas de quién puede pesar son exactos. El vacío está comprobado con código. Las fuerzas son una primera aproximación.*
+
+**Qué viene.** El espejo tiene que romperse un poco, como la supersimetría. Hay una fuerza oculta que podría hacerlo. Queremos saber cuánta masa reciben entonces las partículas sobrantes. Eso decide si la hipercarga tiene arreglo.
+
+## 23 de diciembre (sexta entrada): un solo tamaño para dos misterios
 
 **En una frase.** Si agrandamos una de las dimensiones escondidas hasta que la fuerza fuerte salga bien, el quark charm sale con la masa correcta sin tocar nada más. Es una pista muy bonita, pero todavía puede ser casualidad.
 

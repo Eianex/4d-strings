@@ -12,7 +12,10 @@ exchanged blocks are the alpha with 2 alpha.u integer, h = (u, u; ...): they dep
 `f_vectors`   F in I, F^2 = 4, F = (w, w; a; 0) with w a weight of the 27 and a^2 = 4/3: the vectors
               that give k_Y/k_2 = 5/3 at levels (2, 2, 10/3) and standard charges if F.h is integer.
 `readings`    net SU(3) x SU(2) x U(1)_Y content for each (colour, weak, F).
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CASE N_SHIFTS SEED [--save]
+`search`      the same after an order-2 gauge shift that cuts one SU(3)_2 to SU(2)_2 x U(1).
+Samples, not a classification. Data: data/e6_next_class.json (rows printed by both modes).
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CASE N_SHIFTS SEED KIND
+     PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE quotient CASE N SEED KIND LOG
 """
 
 import itertools
@@ -32,7 +35,6 @@ from strings4d.front_b19 import GeneralGluedModel
 from strings4d.front_b25 import TWISTS, anomaly_free
 from strings4d.leech import _int_row_reduce
 
-OUT = Path(__file__).resolve().parents[1] / "data" / "e6_next_class.json"
 C = ne.E6_CARTAN
 ROOTS = np.array(ne.roots_e6(), int)
 RIGHT = {"Z6-I": "C3C6C6", "Z6-II": "A5xA1"}
@@ -186,37 +188,42 @@ def cubic(rd):
     return abs(np.array(list(rd.all.values())) @ q**3) / max(np.abs(q).max() ** 3, 1e-9)
 
 
-def readings(rd, fs, h, form):
-    """[(weak kind, chiral content, vector-like pairs)] over colour, weak SU(2) and F; without
-    repetition. Content: {(Dynkin labels of colour, 2 T, 6 Y): number of multiplets}, net."""
+def frames(rd, fs, h, form):
+    """(number of good F, [(rank of the weak factor, colour roots a, b, weak root, F)])."""
     good = [y for f in fs if abs(f @ form @ h - round(f @ form @ h)) < 1e-9
             and np.abs((y := rd.base @ form @ f) @ rd.gi @ rd.base - f).max() < 1e-6
             and np.abs((c := rd.gi @ y) - np.round(c)).max() < 1e-6]             # F in I
-    comp = [c for c in rd.components() if c[2] == 2]
-    q = np.array([[float(x) for x in c] for c in rd.all])
-    n = np.array([rd.all[c] for c in rd.all])
-    out = {}
+    comp, out = [c for c in rd.components() if c[2] == 2], []
     for c, w in itertools.permutations(comp, 2):
         if c[:2] != (2, 6) or w[:2] not in ((1, 2), (2, 6)):
             continue
         a, b = simple_pair(c[3], rd.dot)
-        for r in w[3]:
-            for f in good:
-                if [round(rd.dot(f, s), 6) for s in (a, b, r)] != [1, 0, 1]:
-                    continue
-                ax = np.array([a, b, r])
-                y = f - np.linalg.solve(ax @ rd.gi @ ax.T, ax @ rd.gi @ f) @ ax
-                assert abs(rd.dot(y, y) - 5 / 3) < 1e-6
-                lab = np.round(2 * q @ rd.gi @ ax.T).astype(int)
-                six = np.round(6 * q @ rd.gi @ y, 4)
-                num = multiplets(lab, six, n)
-                net = {k: v - num.get(bar(k), 0) for k, v in num.items()}
-                chi = {k: v for k, v in net.items() if v > 0}
-                vec = {k: min(v, num.get(bar(k), 0)) // (2 if k == bar(k) else 1)
-                       for k, v in num.items() if k >= bar(k)}
-                key = (f"A{w[0]}", tuple(sorted(chi.items())))
-                out.setdefault(key, [0, {str(k): v for k, v in sorted(vec.items()) if v}])[0] += 1
+        out += [(w[0], a, b, r, f) for r in w[3] for f in good
+                if [round(rd.dot(f, s), 6) for s in (a, b, r)] == [1, 0, 1]]
     return len(good), out
+
+
+def readings(rd, fs, h, form):
+    """[(weak kind, chiral content, vector-like pairs)] over colour, weak SU(2) and F; without
+    repetition. Content: {(Dynkin labels of colour, 2 T, 6 Y): number of multiplets}, net."""
+    good, todo = frames(rd, fs, h, form)
+    q = np.array([[float(x) for x in c] for c in rd.all])
+    n = np.array([rd.all[c] for c in rd.all])
+    out = {}
+    for rank, a, b, r, f in todo:
+        ax = np.array([a, b, r])
+        y = f - np.linalg.solve(ax @ rd.gi @ ax.T, ax @ rd.gi @ f) @ ax
+        assert abs(rd.dot(y, y) - 5 / 3) < 1e-6
+        lab = np.round(2 * q @ rd.gi @ ax.T).astype(int)
+        six = np.round(6 * q @ rd.gi @ y, 4)
+        num = multiplets(lab, six, n)
+        net = {k: v - num.get(bar(k), 0) for k, v in num.items()}
+        chi = {k: v for k, v in net.items() if v > 0}
+        vec = {k: min(v, num.get(bar(k), 0)) // (2 if k == bar(k) else 1)
+               for k, v in num.items() if k >= bar(k)}
+        key = (f"A{rank}", tuple(sorted(chi.items())))
+        out.setdefault(key, [0, {str(k): v for k, v in sorted(vec.items()) if v}])[0] += 1
+    return good, out
 
 
 def bar(k):
@@ -345,15 +352,16 @@ def quotients(m, b, g, fs, form, rng, kind):
                 break
 
 
-def run(m, x, kind, fs, form):
+def run(m, x, kind, fs, form, weak=None):
     h = [sp.Rational(round(18 * y), 18) for y in x]
     o = orbifold(m, h, kind)
+    if weak and weak not in [y[0] for y in frames(Reading(o, {0: o.sector(0)}), fs, x, form)[1]]:
+        return None                                      # the untwisted gauge group is enough
     spec = fa.spectrum(o)
     rd = Reading(o, spec)
     good, rs = readings(rd, fs, x, form)
     zero = (Fr(0),) * o.I.r
     return {"twist": kind, "18 h": [round(18 * y) for y in x], "group": summary(rd),
-            "det I": int(o.I.G.det()) if hasattr(o.I.G, "det") else None,
             "N": str(fa.supersymmetries(o, spec)),
             "vectors in twisted sectors": rd.twisted_vectors, "Weyl": sum(rd.all.values()),
             "nonabelian cubic anomaly": bool(cubic(rd) > 1e-6),
@@ -373,17 +381,19 @@ def search(args):
     form = np.array(m.form[:24, :24].tolist(), float)
     fs = f_vectors(m)
     gen = quotients(m, b, g, fs, form, np.random.default_rng(seed), kind)
-    for q, z, x in itertools.islice(gen, count):
+    done = tried = 0
+    while done < count:
         t = time.time()
-        try:
-            row = run(q, x, kind, fs, form)
-        except AssertionError as e:
-            row = {"inconsistent": str(e)[:80]}
-        row = {"case": case, "18 delta": [round(18 * y) for y in z], **row}
+        q, z, x = next(gen)
+        row, tried = run(q, x, kind, fs, form, 1), tried + 1
+        if row is None:
+            continue
+        done += 1
+        row = {"case": case, "18 delta": [round(18 * y) for y in z], "tried": tried, **row}
         with log.open("a") as f:
             f.write(json.dumps(row) + "\n")
-        print(row.get("group"), row.get("Weyl"), [(r["weak"], r["SM"], r["net"]) for r in
-                                                  row.get("readings", [])],
+        print(tried, row["group"], row["Weyl"], [(r["weak"], r["SM"], r["net"])
+                                                 for r in row["readings"]],
               round(time.time() - t), "s", flush=True)
 
 
@@ -400,34 +410,15 @@ def main(args):
     def pick(x):
         y = fs @ form @ x
         return (np.abs(y - np.round(y)) < 1e-9).any()
-    out, gen = [], shifts(b, g, np.random.default_rng(seed), pick)
+    gen = shifts(b, g, np.random.default_rng(seed), pick)
     for _ in range(count):
-        t, x = time.time(), next(gen)
-        h = [sp.Rational(round(18 * y), 18) for y in x]
-        o = orbifold(m, h, kind)
+        t = time.time()
         try:
-            spec = fa.spectrum(o)
+            row = {"case": case, **run(m, next(gen), kind, fs, form)}
         except AssertionError as e:
             print("inconsistent", str(e)[:80], flush=True)
             continue
-        rd = Reading(o, spec)
-        good, rs = readings(rd, fs, x, form)
-        row = {"case": case, "twist": kind, "18 h": [round(18 * y) for y in x],
-               "group": summary(rd), "N": str(fa.supersymmetries(o, spec)),
-               "vectors in twisted sectors": rd.twisted_vectors, "Weyl": sum(rd.all.values()),
-               "nonabelian cubic anomaly": bool(cubic(rd) > 1e-6), "U(1) anomaly": bool(
-                   not anomaly_free(spec)),
-               "neutral untwisted chiral multiplets":
-               rd.left[(Fr(0),) * len(b)][0] - len(b), "adjoints by sector": adjoints(rd),
-               "F": good, "readings": [
-                   {"weak": k[0], "times": v[0], "net": {str(a): c for a, c in k[1]},
-                    "pairs": v[1], "SM": dict(k[1]) == {a: 3 for a in FAMILY}}
-                   for k, v in rs.items()]}
-        out.append(row)
         print(json.dumps(row), round(time.time() - t), "s", flush=True)
-    if "--save" in args:
-        old = json.loads(OUT.read_text()) if OUT.exists() else []
-        OUT.write_text(json.dumps(old + out, indent=1) + "\n")
 
 
 if __name__ == "__main__":

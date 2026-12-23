@@ -78,7 +78,7 @@ Con m² < 0 en cuatro de los seis, **el origen cae ya a segundo orden** en este 
 | las dos componentes de un doblete y las tres de un triplete | iguales a 2 · 10⁻⁹ |
 | parte del término D, función a dos puntos frente a la de un punto | −519,0 y −520,7; 61,8 y 62,3 |
 | seis pares de campos equivalentes, calculados en dos tandas | iguales, a la precisión de la tabla |
-| más puntos en z (DENSE) | DENSERES |
+| el doble de puntos en z, un nodo de τ, cuatro campos | cambia menos del 0,5 %, unas 0,1 unidades de masa |
 
 **Qué hace falta en P2, P3 y S5.** El código sirve tal cual si el escalar viene de un sector con giro Z₂ y el modelo es de esta familia: cambia la red, las fases y la lista de momentos cortos. Con giros de orden 3 o 6 el esquema es el mismo, pero los periodos del corte son otros y hay más de un término en la integral de Π. *conjecture hasta hacerlo.* Coste: de 5 a 10 minutos por punto τ, 14 puntos, un proceso y menos de 1 GB para 14 campos.
 

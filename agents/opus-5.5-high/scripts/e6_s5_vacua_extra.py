@@ -6,7 +6,8 @@
              the neutral fields with b = 0 or even b can break with D = 0.
 `mu_blocks`  section 3.2: r rows of H_u and c columns of L (r + c = one more than the block of the
              Higgs parity) without a mass term to all orders. By duality that needs a functional
-             u >= 0 on the vevs with u > 0 on the block; W must keep a term (order <= 6).
+             u >= 0 on the vevs with u > 0 on the block; W must keep a term (order <= 6) and
+             every triplet D must find its own d^c with u <= 0 (a possible mass).
 `rational`   table 2: orders of the masses of Q + Qbar and of the triplets D at the rational point
              of the torus, without moduli.
 Run: python agents/opus-5.5-high/scripts/e6_s5_vacua_extra.py bl|mu|rational      (minutes)
@@ -179,6 +180,17 @@ def mu_blocks(t, m, on, seconds=60, big=30.):
                     g.add([(f + i, t.q[idx[i], k]) for i in range(n)] + [(c, t.trace[k] / 6)], 0, 0)
                 for i, j in itertools.product(x, y):
                     g.add(dot(t.q[i] + t.q[j]), 1, np.inf)
+                z = g.var(len(m["D"]) * len(m["d"]))
+                for i, tri in enumerate(m["D"]):
+                    g.add([(z + i * len(m["d"]) + j, 1) for j in range(len(m["d"]))], 1, 1)
+                    for j, bar in enumerate(m["d"]):
+                        k = z + i * len(m["d"]) + j
+                        if any((e + h_) % res.type[o] for e, h_, o in zip(par(tri), par(bar), two,
+                                                                          strict=True)):
+                            g.ub[k] = 0
+                        g.add(dot(t.q[tri] + t.q[bar]) + [(k, scale)], -np.inf, scale)
+                for j in range(len(m["d"])):
+                    g.add([(z + i * len(m["d"]) + j, 1) for i in range(len(m["D"]))], 0, 1)
                 g.add([(w + k, 1) for k in range(len(terms))], 1, np.inf)
                 for i in range(n):
                     for k, s in enumerate(terms):

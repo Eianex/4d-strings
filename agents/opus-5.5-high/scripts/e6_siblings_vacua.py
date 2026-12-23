@@ -201,6 +201,7 @@ def search(s, seconds):
     key = "light pairs: D d, H L of the other parity, Higgs"
     pts = [("generic", s.w.generic())] + [(str(q), s.w.with_doublet(q))
                                           for q in sm.doublets(s.point())]
+    seen = set()                                       # one support of each kind
     for name, h in pts:
         try:
             p = h and s.point(h)
@@ -218,6 +219,10 @@ def search(s, seconds):
             pu, pd = info[0]["H_u, H_d"]
             hs = [i for i, y in enumerate(model.m["H"]) if odd(y) == pu]
             ls = [j for j, y in enumerate(model.flip["H", "L"]) if odd(y) == pd]
+            kind = tuple(sorted(p.content().items())), len(on), len(hs)
+            if kind in seen:
+                continue
+            seen.add(kind)
             walk, found, recs = Walk(p, model, on, hs[0], ls[0]), {}, []
             for seed in range(3):
                 found |= walk.anneal(seconds, seed)

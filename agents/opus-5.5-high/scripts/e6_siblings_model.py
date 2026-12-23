@@ -288,6 +288,8 @@ class Plane(ss.Wilson):
 
     def with_doublet(self, q):
         """States where the theta^2 doublet of charge q/6 stays massless; None if impossible."""
+        self.m.gr = np.array(self.orb.gram_r.tolist(), float)          # back to the rational point
+        self.m.gl = np.array(self.orb.gram_l.tolist(), float)
         p, *_ = self.m.momenta(2, 0, -2 * self.m.el[2], 0.)
         z = np.round(6 * p @ self.m.g @ self.m.ib.T)
         p = p[(z == np.array(q)).all(1) | (z == -np.array(q)).all(1)]

@@ -5,17 +5,19 @@ V_4 = g^2/2 (|A|^4 + |B|^4) + g^2 lambda |A|^2 |B|^2 is unbounded below if lambd
 fields keep different supersymmetries; the exchanged fields are the winding scalars of theta^2 h.
 
     python e6_valley_p_quartic.py DIR scan [y2 ...]     (DIR contains orb0.pkl; writes nothing)
+    python e6_valley_p_quartic.py DIR flat [y2 ...]     sums over D-flat directions
     python e6_valley_p_quartic.py DIR heavy [y2 ...]    lightest exchanged scalars of theta^2 h
 """
 
 import sys
 from collections import defaultdict
 
+import e6_mixed_quartic as mq
 import e6_model_p as mp
-import e6_valley_p_blocks as vb
 import numpy as np
 import sympy as sp
 import verify_610_hamiltonian as vh
+from scipy.optimize import linprog
 
 from strings4d import front_a3 as fa
 
@@ -100,12 +102,9 @@ class Exchange:
         dot = float(a["q"] @ self.states.gi @ b["q"])
         half = round((2 * dot) % 1, 3) == .5
         kinds = ((1, 3, 1), (-1, 3, -1)) if half else ((1, 5, -1), (-1, 1, 1))
-        blocks = [vb.Mixed(s * dot, hs, s, al, ns, eta, zero) for s, zero, eta in kinds
+        blocks = [mq.Mixed(s * dot, hs, s, al, ns, eta) for s, zero, eta in kinds
                   for hs, ns in (self.exchange(qa - s * qb, zero, bound, s_bound),)]
-        out, log = blocks[0].disc(eps)
-        assert abs(log) < 1e-4
-        out += sum(vb.half(z, eps, k == 1, n) for k, z in enumerate(blocks))
-        return float(-2 * (out / np.pi + dot * (3 / 4 - al / 2))), dot
+        return float(mq.quartic(*blocks, eps, n)), dot
 
     def winding(self, top=1.6):
         """{six times the charge: [(alpha' m^2, x^2, y^2)]} of the scalars of theta^2 h."""
@@ -117,6 +116,30 @@ class Exchange:
         for c, x, y in zip(q.tolist(), x2, y2, strict=True):
             out[tuple(c)].append((2 * y - 2 / 3, x, y))
         return out
+
+    def flat(self, ka, kb, neutral):
+        """[(smallest sum_B lambda_AB |B|^2, A, [(B, |B|^2)])] over the D-flat |B|^2 with sum 1 of
+        the sector kb, for each A of ka; lambda estimated as in `dangerous`, with both channels.
+        On such a direction the B have no quartic of their own and m_A^2 = g^2 sum lambda |B|^2."""
+        s, w, out = self.states, self.winding(), []
+        a, b = ([i for i, x in enumerate(s.S) if x["k"] == k and x["L"][20] > 0] for k in (ka, kb))
+        b = [j for j in b if not neutral or j in s.neutral]
+        q = np.array([s.S[j]["q"] for j in b])
+        for i in a:
+            lam = []
+            for j in b:
+                qa, qb = s.S[i]["q"], s.S[j]["q"]
+                dot = float(qa @ s.gi @ qb)
+                k = 4**(1 / 3) / 2 if round((2 * dot) % 1, 3) == .5 else 1.
+                lam.append(-dot - 4 * k * sum(
+                    y * 4**(-x - y) / m2 for z in (1, -1)
+                    for m2, x, y in w.get(tuple(np.round(6 * (qa - z * qb)).astype(int)), ())
+                    if abs((x - y - 2 * z * dot + 4 / 3) % 2 - 1) < 1e-3))
+            r = linprog(lam, A_eq=np.vstack([q.T, np.ones(len(b))]), bounds=(0, None),
+                        b_eq=[0] * q.shape[1] + [1], method="highs")
+            if r.status == 0:
+                out.append((r.fun, i, [(j, x) for j, x in zip(b, r.x, strict=True) if x > 1e-6]))
+        return sorted(out, key=lambda z: z[0])
 
     def dangerous(self, keep):
         """The pairs with the most negative estimate -q_A.q_B - 8 sum lambda_3^2/(alpha' m^2)."""
@@ -163,6 +186,15 @@ def main():
                 q = np.array(q) / 6
                 print("  ", round(m2, 4), "q.T", round(float(q @ s.gi @ s.trace), 2),
                       "B-L", round(float(q @ mp.BL), 2), np.round(6 * q).astype(int).tolist())
+            continue
+        if what == "flat":
+            for ka, kb, neutral in (((5, 1), (3, 0), True), ((5, 1), (3, 0), False),
+                                    ((5, 0), (3, 1), False)):
+                est, i, on = e.flat(ka, kb, neutral)[0]
+                lam = [e.quartic(i, j)[0] for j, _ in on]
+                print("  ", ka, kb, "B neutral" if neutral else "all B", i, on, "estimate",
+                      round(est, 4), "lambda", np.round(lam, 4), "sum",
+                      round(sum(z * x for z, (_, x) in zip(lam, on, strict=True)), 4), flush=True)
             continue
         for i, j, dot, pole in e.dangerous(3):
             lam, _ = e.quartic(i, j)

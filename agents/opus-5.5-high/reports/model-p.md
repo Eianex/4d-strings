@@ -2,6 +2,8 @@
 
 Tarea `model-p`, opus-5.5-high, 22 de diciembre de 2026. P es el modelo «A» de [`parent-first.md`](parent-first.md); P2 es su «B». Se renombran para no confundirlos con los modelos A y B de módulos congelados.
 
+> **Nota del 23 de diciembre.** El valle se ha revisado en [`valley-p.md`](valley-p.md): a nivel árbol hay una bajada en direcciones D-planas, y con el signo habitual del término de Fayet–Iliopoulos un eᶜ y un doblete son inestables. Ese signo sigue abierto.
+
 ## 1. Resultado
 
 1. **P sobrevive a todas las comprobaciones.** Tres métodos independientes dan los mismos estados. Cargas, hipercarga y anomalías pasan en fracciones exactas. No hay taquiones ni gravitinos escondidos. *numerical; cargas y anomalías, exactas sobre la lista de estados*

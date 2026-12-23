@@ -4,13 +4,13 @@ Rama `opus-5.5-high/valley-p`. Unidades: M_s² = 1/α'; m₃/₂ es la masa del 
 
 ## 1. Resultado
 
-1. **El valle no es un mínimo del potencial completo.** Sigue siendo un mínimo en los 15 módulos del toro, y el cuártico a nivel árbol no lo rompe. Pero hay escalares cargados con masa² negativa: un eᶜ (selectrón derecho) y un doblete con número leptónico. *numerical, orden dominante en m₃/₂*
-2. **La causa es el término de Fayet–Iliopoulos del U(1) anómalo.** Da masas² de orden g² M_s²/48π² que no dependen de m₃/₂. La rotura de supersimetría empuja en sentido contrario, pero solo con g² m₃/₂². Encender escalares neutros no lo arregla en el valle.
-3. **El cuártico pasa por poco.** El peor par da λ = −0,955 con m₃/₂ = 0,316 M_s. El límite es −1 y se cruza en **m₃/₂ ≈ 0,328 M_s**. Con m₃/₂ pequeña, λ se acerca a −0,75 y no hay peligro. *numerical*
+1. **El valle no es el fondo del potencial completo.** Sigue siendo un mínimo en los 15 módulos del toro, y se conserva el Modelo Estándar. Pero el cuártico a nivel árbol tiene direcciones de bajada lejos del origen y, si el término FI tiene el signo habitual, hay escalares cargados con masa² negativa: un eᶜ (selectrón derecho) y un doblete con número leptónico. *numerical, orden dominante en m₃/₂*
+2. **La causa de esas masas es el término de Fayet–Iliopoulos (FI) del U(1) anómalo. Su signo está sin comprobar y decide este punto.** Da masas² de orden g² M_s²/48π² que no dependen de m₃/₂. La rotura de supersimetría empuja en sentido contrario, pero solo con g² m₃/₂². Encender escalares neutros no lo arregla en el valle.
+3. **El cuártico falla en direcciones D-planas.** Par a par, el peor valor es λ = −0,894 en el valle, y cruza el límite de −1 en m₃/₂ ≈ 0,339 M_s. Pero con dos B de cargas opuestas encendidos por igual, la masa² de A es negativa a nivel árbol: −0,144 g² (|B|² + |B′|²) en el valle. Es pequeña y se anula cuando m₃/₂ → 0. *numerical*
 4. **El taquión neutro empieza en m₃/₂ ≈ 0,404 M_s y no fija la masa del gravitino.** Conserva el Modelo Estándar y B − L. Cerca del umbral no hay punto estacionario: las dos fuerzas empujan en el mismo sentido. *heuristic, con números calculados*
 5. **Protón: ninguna simetría Z₂, Z₃, Z₄ o Z₆ lo protege si todas las parejas sobrantes ganan masa.** Es un barrido completo de esas simetrías, con vevs neutros D-planos. No es una demostración para cualquier orden. *numerical*
 
-Hay además un error propio que corregir en el trabajo del 2532 (sección 6).
+> **Corrección del 23 de diciembre, al integrar.** El programa del cuártico tenía otros dos fallos, comunes con el del 2532: faltaba un trozo finito, q_A·q_B/12, y una función de `scipy` falla cerca de x = e^{±iπ/3}. Los λ de la sección 2 están recalculados: −0,894 en vez de −0,955 en el valle. Además, λ > −1 no basta: con pares D-planos la suma sale negativa. El punto 3 lleva ya las dos cosas.
 
 ## 2. Cuártico a nivel árbol
 
@@ -22,21 +22,28 @@ Si λ < −1, V₄ baja sin límite cuando crecen los dos a la vez.
 
 λ tiene dos partes. La primera viene de las cargas y vale −q_A·q_B. La segunda viene de intercambiar escalares H de θ²h, que se enrollan en la dirección ligera. Siempre es negativa, y crece al bajar la masa de H.
 
-| m₃/₂ / M_s | λ más negativo | α' m² del H más ligero |
-|---:|---:|---:|
-| 0,158 | −0,813 | |
-| 0,224 | −0,824 | |
-| 0,300 | −0,910 | |
-| **0,316** | **−0,955** | 0,890 |
-| 0,332 | −1,020 | 0,675 |
-| 0,346 | −1,114 | 0,497 |
-| 0,354 | −1,180 | 0,420 |
-| 0,374 | −1,539 | 0,224 |
-| 0,400 | −7,56 | 0,025 |
+| m₃/₂ / M_s | λ más negativo | con un par D-plano, (λ + λ′)/2 | α′ m² del H más ligero |
+|---:|---:|---:|---:|
+| 0,158 | −0,750 | −0,0004 | |
+| 0,224 | −0,761 | −0,010 | |
+| 0,300 | −0,848 | −0,098 | |
+| **0,316** | **−0,894** | **−0,144** | 0,890 |
+| 0,332 | −0,958 | −0,208 | 0,675 |
+| 0,339 | −1,001 | −0,251 | |
+| 0,346 | −1,053 | −0,303 | 0,497 |
+| 0,354 | −1,118 | | 0,420 |
+| 0,374 | −1,478 | −0,728 | 0,224 |
+| 0,400 | −7,50 | | 0,025 |
 
-* La interpolación da λ = −1 en y_n² = 0,0537, es decir, m₃/₂ = 0,328 M_s. **La zona segura acaba ahí, antes del taquión.**
+* **Un control nuevo:** con m₃/₂ pequeña λ tiende a −q_A·q_B = −0,75, el valor supersimétrico, con error 5 · 10⁻⁴. La primera versión daba −0,813.
+* Par a par, λ = −1 en m₃/₂ = 0,339 M_s.
 * El par peor tiene q_A·q_B = 0,75. Aparece igual con dos neutros, (5,1) y (3,0), y con dos dobletes.
 * Los pares se eligen con una estimación (cargas más polo de H) y se calculan exactos los tres primeros de cada masa. No he calculado los 1.000 y pico pares.
+
+**Las direcciones D-planas.** Un B y un B′ de θ³, neutros bajo el Modelo Estándar y con cargas q y −q, encendidos por igual, no cuestan energía a cuarto orden. Ningún campo de θ⁰ tiene las cargas para acoplarse a ellos, así que tampoco hay término F de ese tipo. Sobre esa dirección las cargas se cancelan, q_A·q − q_A·q = 0, y queda solo el intercambio, que es negativo: **la suma siempre sale negativa.** Hay tres pares neutros así, (215, 223), (216, 222) y (217, 219), y también con campos con carga en los dos extremos. El valor es −0,144 en todos.
+
+**Qué significa.** m²(A) = −0,288 g² b², con |B| = |B′| = b. Si un lazo da a A una masa² de c · g²M_s²/48π², la bajada empieza en b ≈ 0,09 √c M_s. El valle puede ser un mínimo local cerca del origen, pero hay caída detrás de una barrera baja. *No he calculado ni la barrera ni el final.*
+
 * **Falta:** los pares θ con θh y θ³ con θ³h. Sus H, de θ⁰h, son más pesados cerca del umbral (0,71 frente a 0,02 con m₃/₂ = 0,400), así que espero menos peligro. *conjecture*
 
 Comprobaciones: los dos canales coinciden a 10⁻⁵; el resultado no depende del corte a 10⁻⁹; cambiar la cota de momentos de 12 a 16 mueve λ en 0,002.
@@ -99,7 +106,7 @@ Para un solo vector sin masa, el primer trozo es 7ζ(3) g² C/(16π⁴) · (1/R)
 
   El primer término es −1,2 · 10⁻² M_s⁴ en el valle, y V también baja en los demás puntos calculados hasta el umbral. El segundo es negativo: d(α' m_H²)/d ln m₃/₂ pasa de −4,2 a −3,2 entre 0,316 y 0,400. **Suman, no compensan.** El signo del cuártico de H no importa.
 * **Qué pasa después.** H y m₃/₂ crecen juntos. Con el cuártico de los términos D, V = −m_H⁴/g² (en M_s⁴): enseguida gana al lazo y es de nivel árbol. Ahí la expansión deja de valer.
-* **En la práctica se cruza antes el límite del cuártico (0,328 M_s).**
+* **En la práctica el cuártico falla antes: par a par en 0,339 M_s, y en direcciones D-planas a cualquier m₃/₂.**
 
 No excluyo un punto estacionario lejos del umbral o en otra región donde V₁ suba con m₃/₂.
 
@@ -122,14 +129,9 @@ No excluyo un punto estacionario lejos del umbral o en otra región donde V₁ s
 * Las etiquetas y rangos coinciden con el programa anterior en 15 conjuntos al azar.
 * «Permitido» es una regla de selección. El coeficiente puede ser muy pequeño.
 
-## 6. Error en el trabajo del 2532
+## 6. El fallo de signo del 2532
 
-El programa `e6_mixed_quartic.py` (rama `opus-5.5-high/cubics-2532`) usaba el mismo signo del campo de torsión de θ³ en los dos canales. Debe ser opuesto en uno. Lo exige que la amplitud no cambie al dar una vuelta a x = 1.
-
-* Comparar los dos canales no lo detecta. Lo delata que λ dependía del corte en 0,1–0,2.
-* λ cambia entre 0,02 y 0,1 en los pares que he repetido.
-* La conclusión del 2532 (valores entre −2 y −15) no cambia. **Los que estaban cerca de −1 (−1,24; −0,90; −1,37) hay que recalcularlos.** No lo he hecho.
-* La versión corregida es [`e6_valley_p_blocks.py`](../scripts/e6_valley_p_blocks.py). También cubre pares que antes se saltaban.
+Este trabajo y `endpoint-2532` encontraron por separado el mismo fallo: el campo de torsión de θ³ lleva signo opuesto en los dos canales. En el 2532 el efecto es grande, porque faltaba un intercambio entero: −10,9 pasa a −19,5. Todos los valores están recalculados en [`endpoint-2532.md`](endpoint-2532.md). Los dos trabajos usan ahora un solo programa, [`e6_mixed_quartic.py`](../scripts/e6_mixed_quartic.py).
 
 ## 7. Límites
 
@@ -143,7 +145,8 @@ El programa `e6_mixed_quartic.py` (rama `opus-5.5-high/cubics-2532`) usaba el mi
 
 | afirmación | estado |
 |---|---|
-| λ(m₃/₂) para los pares calculados; cruce en 0,328 | numerical |
+| λ(m₃/₂) para los pares calculados; cruce en 0,339 | numerical |
+| bajada a nivel árbol en direcciones D-planas | numerical |
 | no hay pares peores | heuristic (estimación) |
 | masas a un lazo y negativos en el valle | numerical, orden dominante; FI estándar |
 | los neutros no lo arreglan | numerical (convexo), sin términos F más allá de un vev |
@@ -155,17 +158,16 @@ El programa `e6_mixed_quartic.py` (rama `opus-5.5-high/cubics-2532`) usaba el mi
 
 ## 9. Propuesta de registro (en inglés)
 
-1. *Model P, valley: the most negative mixed tree-level quartic found is −0.955 at m_3/2 = 0.316 M_s and crosses −1 at 0.328 M_s.* `numerical`
+1. *Model P, valley: the most negative mixed tree-level quartic found is −0.894 at m_3/2 = 0.316 M_s and crosses −1 at 0.339 M_s.* `numerical`
 2. *Model P, valley: at leading order in m_3/2 the Fayet–Iliopoulos term makes one e^c and one lepton-like doublet tachyonic; neutral vevs do not cure it, so the valley is not a minimum of the full potential.* `numerical`
 3. *Model P: the neutral tachyon starts at m_3/2 = 0.404 M_s, preserves the Standard Model and B − L, and gives no stationary point near threshold.* `heuristic`
 4. *Model P: no unbroken Z_2, Z_3, Z_4 or Z_6 of D-flat neutral vevs that give mass to the ten extra pairs forbids any of the four baryon-number violating contacts.* `numerical`
-5. *Correction to the mixed quartic of model 2532: sign of the theta^3 twist field in the second channel.* `numerical`
 
 ## 10. Reproducir y siguiente paso
 
 DIR es la carpeta con `orb0.pkl`.
 
-* [`e6_valley_p_quartic.py`](../scripts/e6_valley_p_quartic.py) `DIR scan | heavy [y² ...]` (cerca de 1 min por par)
+* [`e6_valley_p_quartic.py`](../scripts/e6_valley_p_quartic.py) `DIR scan | flat | heavy [y² ...]` (cerca de 1 min por par)
 * [`e6_valley_p_masses.py`](../scripts/e6_valley_p_masses.py) `DIR [m ...]` (1 min por punto)
 * [`e6_valley_p_proton.py`](../scripts/e6_valley_p_proton.py) `check N | chars N | search OP AN SEG` (Z₆: 5 min)
 * Datos: [`e6_valley_p.json`](../data/e6_valley_p.json)

@@ -16,14 +16,8 @@ right-moving factor is minus the derivative of x^(-1/2) (1-x)^s (blocks), s = 2/
 (theta^3), and the integral is the D-term, lambda = q_A.q_B: `known_answers`.
 In the t channel the exchanged states are the scalars of theta^4 h with charge q_B - q_A: all
 their coefficients are |C|^2 > 0 and only the momenta (left^2, right^2) are needed.
-Checks: `known_answers` (derivative, D-term), s = t for each pair, single-valuedness.
-
-This is e6_mixed_quartic.py of the 2532 work with one correction. The doublet of the twist field
-of B on the A2 momenta is the eigenvector of theta or of theta^-1 (`eta` = +1 or -1, mean value
-eta/sqrt 3). Single-valuedness at x = 1 fixes it: eta = +1 when the exchanged class `zero` is 3, and
-eta = -1 when it is 5 or 1. The channel B -> Bbar takes the other sign; the first version used +1 in
-both. s = t does not see the error, but the integral then depends on the cut-off by 0.1 to 0.2; with
-the right sign it is stable to 1e-9.
+Checks: `known_answers` (derivative, D-term), s = t for each pair, single-valuedness, and the pole
+at x = 1 has the residue lambda_3^2 of the cubic couplings of e6_model_e_cubic.
 """
 
 import itertools
@@ -31,7 +25,18 @@ from fractions import Fraction
 
 import numpy as np
 from scipy.optimize import brentq
-from scipy.special import gamma, hyp2f1
+from scipy.special import gamma
+from scipy.special import hyp2f1 as _hyp2f1
+
+
+def hyp2f1(a, b, c, x):
+    """scipy's 2F1(1/2, 1/2; 1; x) is wrong by 5 % near x = exp(+-i pi/3): 1/agm(1, sqrt(1-x))."""
+    if (a, b, c) != (.5, .5, 1):
+        return _hyp2f1(a, b, c, x)
+    u, v = np.ones_like(x), np.sqrt(1 - x)
+    for _ in range(9):
+        u, v = (u + v) / 2, u * np.sqrt(v / u)
+    return 1 / u
 
 
 def lnw(x, al):
@@ -41,6 +46,13 @@ def lnw(x, al):
         c = gamma(.5) * gamma(a) / gamma(.5 + a)
         out = out - c * hyp2f1(.5, a, .5 + a, 1 - x) / hyp2f1(.5, a, 1, x) / 2
     return out
+
+
+def spectator(x, al, rr):
+    """Right-moving factor / (sum over momenta) of the terms with k.psi, up to k_B.k_Bbar: no
+    excited pair. rr = r_A.r_B. Their pole 1/k^2 at x = 0 leaves a finite term."""
+    return x**-1.5 * (x * (1 - x))**-.5 * (cyc_s(x, al)[0] * cyc_s(x, .5)[0])**-.5 * (1 - x)**(
+        .5 - rr)
 
 
 def cyc_s(x, al):
@@ -58,45 +70,44 @@ def cyc_t(x, al):
     return fa * fb, 1 - al * x - 2 * (1 - al) * (mean - x / 2)
 
 
-def a2_theta(x, al, eta=1):
-    """[(sum, sum with p^2)] of c_A(p) c_B(p)^* w^(p^2/2) over the momenta p of plane 1, for the two
-    kinds of exchanged momenta of the t channel: left^2 - right^2 - 2 a = 1 and -1/3 mod 2.
-
-    Purely right-moving momenta of plane 1: A2, glued to N by A2*/A2 = Z3. There B is a doublet
-    of Pauli matrices (sigma = -1 on A2) and A a phase: for p = m r_0 + n r_2 the product is
-    i^(mn) sigma_a^m sigma_b^n, on the eigenvector of theta with mean value 1/sqrt 3; for the
-    glue classes the value at 3 p. The first kind must be (1-x)^(2/3) (integer powers) and the
-    second one integer powers at x = 1, or the amplitude is not single-valued: `tests`."""
-    lw = lnw(x, al)
-    z = np.zeros((2, 2, *np.shape(x)), complex)               # (A2, both glue classes)
-    for m in range(-30, 31):
-        for n in range(-30, 31):
-            p2 = 2 * (m * m + n * n - m * n) / 9
-            if (m + n) % 3 or p2 > 40:
-                continue
-            glue = m % 3 != 0
-            a, b = (m, n) if glue else (m // 3, n // 3)
-            c = 1 if a * b % 4 in (0, 1) else -1
-            if a % 2 or b % 2:
-                c = c * eta / 3**.5
-            w = c * np.exp(lw * p2 / 2)
-            z[int(glue), 0] += w
-            z[int(glue), 1] += p2 * w
-    return z[0] + z[1], z[0] - z[1] / 2
-
-
 def a2_shells(top=16, eta=1):
-    """{(glue, p^2): sum of c_A(p) c_B(p)^*} of `a2_theta`."""
+    """{(glue, p^2): sum of c_A(p) c_B(p)^*} over the purely right-moving momenta p of plane 1.
+
+    They are A2, glued to N by A2*/A2 = Z3. There B is a doublet of Pauli matrices (sigma = -1 on
+    A2) and A a phase: for p = m r_0 + n r_2 the product is i^(mn) sigma_a^m sigma_b^n, on the
+    eigenvector of theta with mean value eta/sqrt 3; for the glue classes the value at 3 p.
+    The map x -> x/(x-1), w -> -w (Abar in the place of A) changes eta. Without this change the
+    amplitude is not single-valued on x > 1. Which of the two channels has eta = 1: `Mixed`."""
     out = {}
-    for m, n in itertools.product(range(-20, 21), repeat=2):
+    for m, n in itertools.product(range(-30, 31), repeat=2):
         p2 = Fraction(2 * (m * m + n * n - m * n), 9)
         if (m + n) % 3 == 0 and p2 <= top:
             glue = m % 3 != 0
             a, b = (m, n) if glue else (m // 3, n // 3)
-            c = (1 if a * b % 4 in (0, 1) else -1) * (eta / 3**.5 if a % 2 or b % 2 else 1)
+            c = 1 if a * b % 4 in (0, 1) else -1
+            if a % 2 or b % 2:
+                c = eta * c / 3**.5
             k = int(glue), float(p2)
             out[k] = out.get(k, 0) + c
     return {k: c for k, c in out.items() if abs(c) > 1e-12}
+
+
+SHELLS = {eta: [np.array(sorted((p, c) for (g, p), c in a2_shells(40, eta).items() if g == k)).T
+                for k in (0, 1)] for eta in (1, -1)}
+
+
+def a2_theta(x, al, eta=1):
+    """[(sum, sum with p^2)] of c_A(p) c_B(p)^* w^(p^2/2) over the momenta p of plane 1, for the two
+    kinds of exchanged momenta of the t channel: left^2 - right^2 - 2 a = `Mixed.first`/3 mod 2
+    and the other one.
+
+    For eta = 1 the first kind must be (1-x)^(2/3) (integer powers) and the second one integer
+    powers at x = 1, or the amplitude is not single-valued: `tests`."""
+    lw, z = lnw(np.asarray(x, complex), al), []
+    for p, c in SHELLS[eta]:
+        e = np.exp(np.multiply.outer(lw, p) / 2) * c
+        z.append(np.array([e.sum(-1), e @ p]))
+    return z[0] + z[1], z[0] - z[1] / 2
 
 
 def right(x, al, e1, e3, cyc):
@@ -114,14 +125,21 @@ class Mixed:
     (plane 3 and the 8 left directions); ns = array of (left^2, right^2, glue class 0 or 1, phase)
     of the momenta of N in the s channel; a = q_A.q_B; al, e1, e3 as fixed by the H-momenta."""
 
-    def __init__(self, a, hs, sig, al=1 / 6, ns=((0, 0, 0, 1),), eta=1, zero=3):
-        self.a, self.sig, self.eta, self.zero = a, sig, eta, zero
+    rb = .5, -.5               # planes 1 and 3 of B
+    kinds = 3, 5, 1            # 3 (left^2 - right^2 - 2 a) mod 6 of the first kind of momenta:
+    #                            eta = sig, (eta, sig) = (-1, 1) and (1, -1)
+
+    def __init__(self, a, hs, sig, al=1 / 6, ns=((0, 0, 0, 1),), eta=None):
+        self.a, self.sig, self.eta = a, sig, sig if eta is None else eta
+        self.first = self.kinds[0 if self.eta == sig else 1 if sig > 0 else 2]
         r = np.array([al, .5])                                    # planes 1 and 3 of A
-        b = sig * np.array([.5, -.5])
+        b = sig * np.array(self.rb)
         self.al = al if sig > 0 else 1 - al
         self.e1, self.e3 = -r @ (b * [-1, 1]), -r @ (b * [1, -1])
         v, n = np.unique(np.round(hs, 7), axis=0, return_counts=True)
         self.hs, self.n = v, n
+        d = np.round(v[:, 0] - v[:, 1], 5)
+        self.groups = [(z, v[d == z, 1], n[d == z]) for z in np.unique(d)]
         ns = np.asarray(ns, float)
         v, inv = np.unique(np.round(ns[:, :3], 7), axis=0, return_inverse=True)
         self.ns, self.c = v, np.bincount(inv.ravel(), ns[:, 3])
@@ -136,17 +154,21 @@ class Mixed:
         lw = -np.pi * hyp2f1(.5, .5, 1, 1 - x) / hyp2f1(.5, .5, 1, x)      # -> x/16
         r, th = right(x, self.al, self.e1, self.e3, cyc_s), a2_theta(x, self.al, self.eta)
         th = (th[0] + 2 * th[1]) / 3, (th[0] - th[1]) / 3                  # each glue class
+        l2, r2, g = self.ns.T
+        e = np.exp(np.multiply.outer(lw, l2 / 2) + np.multiply.outer(np.conj(lw), r2 / 2)) * self.c
         out = 0
-        for (l2, r2, g), c in zip(self.ns, self.c, strict=True):
-            z, (t0, t1) = c * np.exp(lw * l2 / 2 + np.conj(lw) * r2 / 2), th[int(g)]
-            out = out + z * np.conj((r[0] + r[2] + r[3] * r2) * t0 + r[1] * t1)
+        for k, (t0, t1) in enumerate(th):
+            on = g == k
+            out = out + e[..., on].sum(-1) * np.conj((r[0] + r[2]) * t0 + r[1] * t1)
+            out = out + (e[..., on] @ r2[on]) * np.conj(r[3] * t0)
         return self.left(x, cyc_s) * out
 
     def disc(self, eps, top=8., m=64, rad=.3):
         """Integral of the s channel over |x| < eps, continued analytically: every term
         c x^(u-2) conj(x)^(v-2) with u = v gives 2 pi c eps^(2u-2)/(2u-2). Without the terms of
         short momenta of N the cut-off dependence is a power eps^(p^2-2). Second result: the
-        coefficient of 1/|x|^2, which must vanish (a derivative has no 1/x term)."""
+        coefficient of 1/|x|^2, which must vanish (a derivative has no 1/x term). Third: the
+        same coefficient of the terms with k.psi (`spectator`), where it is a finite amplitude."""
         x = rad * np.exp(2j * np.pi * (np.arange(m) + .5) / m)
         lg = np.log(x)
         l3 = -np.pi * hyp2f1(.5, .5, 1, 1 - x) / hyp2f1(.5, .5, 1, x) - lg
@@ -155,7 +177,8 @@ class Mixed:
         n = np.arange(m // 2)
         def taylor(f):
             return (np.exp(-1j * np.outer(n, np.angle(x))) @ (f * x**2) / m).real / rad**n
-        shells, out, log = a2_shells(eta=self.eta), 0., 0.
+        shells, out, log, fin = a2_shells(eta=self.eta), 0., 0., 0.
+        k_psi = spectator(x, self.al, self.al * self.rb[0] + self.rb[1] / 2)
         for (l2, r2, g), c in zip(self.ns, self.c, strict=True):
             for (gl, p2), cp in shells.items():
                 if gl != int(g) or (l2 + r2 + p2) / 2 >= top:
@@ -171,33 +194,40 @@ class Mixed:
                 e = l2 + 2 * i - 2
                 pole = abs(e) < 1e-6
                 log += co[pole].sum()
+                if pole.any():
+                    b = taylor(k_psi * np.exp(l3 * r2 / 2 + l1 * p2 / 2))
+                    fin += (c * cp / (1 + gl) * a[i] * b[i - k])[pole].sum()
                 out += 2 * np.pi * (co[~pole] * eps**e[~pole] / e[~pole]).sum()
-        return out, log
+        return out, log, fin
 
-    def t(self, x, top=None):
+    def t(self, x):
         x = np.asarray(x, complex)
         lw = -np.pi * hyp2f1(.5, .5, 1, x) / hyp2f1(.5, .5, 1, 1 - x)      # -> (1-x)/16
         r, th = right(x, self.al, self.e1, self.e3, cyc_t), a2_theta(x, self.al, self.eta)
         s = np.zeros((2, 2, *x.shape), complex)
-        for (l2, r2), n in zip(self.hs, self.n, strict=True):
-            if top is None or l2 + r2 <= top:
-                k = int(round((l2 - r2 - 2 * self.a) * 3) % 6 != self.zero)
-                z = n * np.exp(lw * l2 / 2 + np.conj(lw) * r2 / 2)
-                s[k] += [z, z * r2]
+        for d, r2, n in self.groups:                                        # d = left^2 - right^2
+            k = (round((d - 2 * self.a) * 3) - self.first) % 6 // 2         # 0 or 1
+            e, z = np.exp(np.multiply.outer(lw.real, r2)) * n, np.exp(lw * d / 2)
+            s[k] += [z * e.sum(-1), z * (e @ r2)]
         out = 0
         for (s0, s1), (t0, t1) in zip(s, th, strict=True):
             out = out + np.conj((r[0] + r[2]) * t0 + r[1] * t1) * s0 + np.conj(r[3] * t0) * s1
         return self.left(x, cyc_t) * out
 
-    def light(self):
-        """[(alpha' m^2, sum of lambda_3^2)] of the lightest exchanged scalars; coefficients of
-        V_3 as in e6_model_e_cubic: lambda_3^2 = 4^(1/3)/4 y^2 4^(-x^2-y^2) per momentum."""
-        out = {}
-        for (l2, r2), n in zip(self.hs, self.n, strict=True):
-            if abs(l2 - r2 - 2 * self.a + 1 / 3) < 1e-5:
-                k = round(2 * r2 - 2 / 3, 5)
-                out[k] = out.get(k, 0) + n * 4**(1 / 3) / 4 * r2 * 4.**(-l2 - r2)
-        return sorted(out.items())
+    def poles(self, top=1.5):
+        """[(e, c)]: near x = 1 the amplitude is the sum of c |1-x|^(e-2). e = alpha' m^2/2 =
+        right^2 - 1/3 of the exchanged scalars (left^2 - right^2 = 2 a - 1/3), up to three below
+        top; c = sum of lambda_3^2, the cubic couplings as in e6_model_e_cubic, fitted."""
+        e = self.hs[abs(self.hs[:, 0] - self.hs[:, 1] - 2 * self.a + 1 / 3) < 1e-4, 1] - 1 / 3
+        e = np.sort(e[(e > 1e-4) & (e < top)])
+        if not len(e):
+            return []
+        e = e[np.r_[True, np.diff(e) > 1e-4]][:3]
+        ph = np.exp(1j * np.pi * (np.arange(32) + .5) / 32)
+        rho = np.array([1e-6, 1e-5, 1e-4, 1e-3])
+        g = np.array([self.t(1 - r * ph).real.mean() / 3**.5 for r in rho])
+        c = np.linalg.lstsq(rho[:, None]**(e - e[0]), g * rho**(2 - e[0]), rcond=None)[0]
+        return [(float(x), float(y)) for x, y in zip(e, c, strict=True)]
 
 
 def gauss(n, a, b):
@@ -209,8 +239,8 @@ def half(m, eps, mapped, n=24):
     """Integral of the amplitude (s for |x| < 0.3, t/sqrt 3 beyond) over |1-x| < 1 without
     |x| < eps (or |x/(x-1)| < eps if mapped).
 
-    1/sqrt 3 normalises the identity of the s channel. If B has H-momentum (1/2, 0, -1/2) (not
-    mapped) the light scalars give lambda_3^2 |1-x|^(alpha' m^2/2 - 2) near x = 1."""
+    1/sqrt 3 normalises the identity of the s channel. The light scalars give
+    lambda_3^2 |1-x|^(alpha' m^2/2 - 2) near x = 1, in both cases."""
     tot = 0.
     def low(ph):                                              # |x| = eps or eps |x - 1|
         c = np.cos(ph)
@@ -237,10 +267,17 @@ def half(m, eps, mapped, n=24):
             out += w * rho**2 * (wp * m.t(1 - rho * np.exp(-1j * ph)).real).sum() / 3**.5
         return out
     tot += ring(.5, 1.) + ring(.05, .5) + ring(1e-4, .05)
-    inner = 0.
-    if not mapped:                                                # |1-x| < 1e-4: lambda_3^2 pole
-        inner = sum(2 * np.pi * l3 * 1e-4**(m2 / 2) / (m2 / 2) for m2, l3 in m.light()[:3])
+    inner = sum(2 * np.pi * c * 1e-4**e / e for e, c in m.poles())           # |1-x| < 1e-4
     return 2 * tot + inner
+
+
+def quartic(minus, plus, eps=.2, n=24):
+    """lambda of g^2 |A|^2 |B|^2; minus, plus: `Mixed` of the exchanged charges q_B - q_A (sig = 1)
+    and -(q_B + q_A) (sig = -1); a = q_A.q_B with B of H-momentum (1/2, 0, -1/2)."""
+    out, log, fin = minus.disc(eps)
+    assert abs(log) < 1e-4
+    out += half(minus, eps, False, n) + half(plus, eps, True, n)
+    return -2 * (out / np.pi - fin)
 
 
 def known_answers():

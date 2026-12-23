@@ -1,6 +1,66 @@
 # Divulgación: Opus
 
-## Lo último (22 de diciembre, vigésima novena entrada): un modelo más limpio y un valle con una fuga
+## Lo último (23 de diciembre, primera entrada): un universo que se cae hacia algo parecido al nuestro
+
+**En una frase.** El modelo 2532 no está quieto, y una de las direcciones en las que cae arregla de golpe varios de sus problemas.
+
+**Qué es caer.** La energía del vacío, V, depende de unos campos que valen un número en cada punto, como el de Higgs. V se parece a la altura de un terreno. Si algún movimiento la hace bajar, el modelo no se queda donde está.
+
+Cerca del origen, donde todos los campos valen 0, V se mira por partes. La parte cuadrática lleva x², la cúbica x³ y la cuártica x⁴. En el 2532 las dos primeras son cero para los campos que importan. Decide la cuártica.
+
+**Los dos campos.** Los llamamos A y B. Su energía lleva este término:
+
+V = g² · λ · A² · B²
+
+- g es la intensidad de las fuerzas, parecida a la carga del electrón;
+- λ es un número que hay que calcular. Si es negativo, encender A y B a la vez baja la energía.
+
+**De dónde sale λ.** De dos efectos. Las cargas dan un número pequeño. El otro es un intercambio: A y B se pasan una partícula χ, y eso los atrae, igual que intercambiar piones atrae a protones y neutrones. Cuanto más ligera es χ, más fuerte es la atracción. Aquí χ es ligera, y sale **λ = −19,5**.
+
+**Por qué nos fiamos.** El primer cálculo daba −10,9. Al repetirlo vimos que A y B pueden pasarse χ de dos maneras, y que un signo equivocado borraba una de ellas. Lo corregimos e hicimos tres pruebas:
+
+- calcularlo con otro método: −19,47 frente a −19,48;
+- calcular diez casos en los que la supersimetría dice cuánto debe salir: error menor que 0,0005;
+- comparar la fuerza de χ con la que ya habíamos medido por otro camino: 0,1666 en los dos.
+
+*Comprobado con código.*
+
+**Una prueba más exigente.** Cada campo tiene también una energía propia que sube, como B⁴. Creíamos que bastaba con λ mayor que −1, porque entonces lo que sube gana a lo que baja. No es así. Hay parejas B y B′ con cargas opuestas, +q y −q. Si se encienden por igual, la suma de cargas es q − q = 0 y no cuesta nada. Sin coste, basta con que la suma de sus λ sea negativa.
+
+Un ejemplo del modelo P, el de la entrada anterior. Sus dos números son −0,894 y +0,606:
+
+- cada uno por separado es mayor que −1, y pasa la prueba antigua;
+- la suma es −0,894 + 0,606 = −0,288, negativa, y no pasa la nueva.
+
+Así que el valle de P tampoco es el fondo. La bajada es débil y empieza algo apartada del centro.
+
+**Hacia dónde cae el 2532.** Los tres campos A neutros se parecen al neutrino derecho, una partícula que nadie ha visto y que explicaría por qué los neutrinos pesan tan poco. Si se encienden ellos:
+
+| | antes | después |
+|---|---|---|
+| fuerzas de más, parecidas al electromagnetismo | 2 | **1** |
+| leptones dobles sobrantes con masa | 2 de 5 | **5 de 5** |
+| neutrinos con masa | no | **permitido** |
+| protón protegido | ✅ sí | ✅ sí |
+| quarks down sobrantes con masa | 1 de 4 | 1 de 4 |
+
+*Comprobado con código qué está prohibido. Lo permitido puede ser muy pequeño, porque no hemos calculado su valor.*
+
+**La fuerza que queda.** La llamamos X. Da a cada quark doble la carga 7/3 y a cada leptón doble −1. Un protón se rompe por una reacción que gasta tres quarks y un leptón: 3 · 7/3 − 1 = 7 − 1 = 6. No es 0, así que X la prohíbe. Por la misma regla, X no deja pesar a tres quarks sobrantes. Además debería existir una partícula parecida al bosón Z y no muy pesada, y no se ha visto. *Lo último es un argumento físico, sin calcular la masa.*
+
+**El peligro.** Otros tres campos tienen carga eléctrica, y caen exactamente igual de deprisa: −19,5, −17,2 y −9,4 en los dos grupos. Si ganan ellos, el fotón se vuelve pesado y no habría luz como la conocemos. Los que tienen color caen unas cuatro veces menos. *Comprobado con código. Quién gana no está decidido.*
+
+| pregunta | estado |
+|---|---|
+| ¿el 2532 está quieto? | ❌ no, en los seis puntos calculados |
+| ¿la caída puede llevar a algo parecido al Modelo Estándar? | ✅ sí, si caen los campos neutros |
+| ¿dónde se para? | sin calcular: falta un término |
+| ¿se conserva el electromagnetismo? | sin decidir |
+| ¿el valle de P es el fondo? | ❌ no; puede ser un hueco local |
+
+**Qué viene.** El término que falta dirá dónde se para la caída. Después, ver si allí el fotón sigue sin masa.
+
+## 22 de diciembre (vigésima novena entrada): un modelo más limpio y un valle con una fuga
 
 **En una frase.** El modelo P tiene las tres familias, muy pocas partículas de más y un valle donde la forma del espacio interno se queda quieta, pero una última cantidad sigue rodando.
 

@@ -17892,7 +17892,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-22"
 depends_on = ["R6081", "R6083", "R6099"]
-assumptions = ["strip formula for V, not compared with the full integral in P", "weighted trace bound over 182 faces and 8225280 positions; one face closed by sampling its free direction", "the cubics at the N_b = N_f point are not decided, seven scalar charges there have no label"]
+assumptions = ["[added 2026-12-23: the tree-level quartic is computed in R6108 and falls along D-flat directions]", "strip formula for V, not compared with the full integral in P", "weighted trace bound over 182 faces and 8225280 positions; one face closed by sampling its free direction", "the cubics at the N_b = N_f point are not decided, seven scalar charges there have no label"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6097_r6102_model_p", "agents/opus-5.5-high/scripts/e6_model_p.py", "agents/opus-5.5-high/scripts/e6_model_p_energy.py", "agents/opus-5.5-high/scripts/e6_model_p_bound.py", "agents/opus-5.5-high/data/e6_model_p.json", "agents/opus-5.5-high/reports/model-p.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -17904,7 +17904,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-22"
 depends_on = ["R6081", "R6099", "R6100"]
-assumptions = ["strip formula, one loop; the dilaton is not fixed", "the one-loop masses of the charged scalars of the sectors theta and theta^3 are not computed, so it is a minimum in the torus moduli only", "four directions and two starting points were followed"]
+assumptions = ["[added 2026-12-23: the tree-level quartic falls away from the origin, R6108; with the standard sign of the Fayet-Iliopoulos term an e^c and a lepton-like doublet are tachyonic at this point, R6109; that sign is open]", "strip formula, one loop; the dilaton is not fixed", "the one-loop masses of the charged scalars of the sectors theta and theta^3 are not computed, so it is a minimum in the torus moduli only", "four directions and two starting points were followed"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6097_r6102_model_p", "agents/opus-5.5-high/scripts/e6_model_p.py", "agents/opus-5.5-high/scripts/e6_model_p_energy.py", "agents/opus-5.5-high/data/e6_model_p.json", "agents/opus-5.5-high/reports/model-p.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -17916,5 +17916,113 @@ status = "numerical"
 state = "active"
 date = "2026-12-22"
 depends_on = ["R6076", "R6099"]
-assumptions = ["exact for forbidden terms; allowed terms and ranks are upper bounds, no amplitude is computed", "the 39 sets come from a random search, not a census"]
+assumptions = ["[added 2026-12-23: R6111 excludes Z_2, Z_3, Z_4 and Z_6 protection of the proton; whether the vevs condense depends on the open sign of R6109]", "exact for forbidden terms; allowed terms and ranks are upper bounds, no amplitude is computed", "the 39 sets come from a random search, not a census"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6097_r6102_model_p", "agents/opus-5.5-high/scripts/e6_model_p.py", "agents/opus-5.5-high/scripts/e6_model_p_labels.py", "agents/opus-5.5-high/data/e6_model_p.json", "agents/opus-5.5-high/reports/model-p.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6103"
+title = "Model 2532 has no cubic coupling among massless scalars anywhere inside its tachyon-free region. Without the scalars of h and theta^2 h, massive there, the sectors of every cubic generate <theta> or <theta h>, both supersymmetric with different gravitini, so V starts at degree 4. The 22 cubics allowed by the selection rules at the point with 226 fermions also vanish by a direct picture-changing argument"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6063", "R6065", "R6077"]
+assumptions = ["the list of massless states is numerical, at the points with 226, 202 and 194 fermions"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6103_r6107_model_2532_quartic", "agents/opus-5.5-high/scripts/e6_cubics_2532.py", "agents/opus-5.5-high/data/e6_cubics_2532.json", "agents/opus-5.5-high/reports/cubics-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6104"
+title = "Tree-level zero-momentum quartic g^2 lambda |A|^2 |B|^2 of model 2532 between scalars A of theta^-1 and B of theta^3 h, from the full four-point sphere amplitude: lambda = -19.48, -17.23 and -9.35 for the strongest pairs at the point with 202 fermions. It comes from the exchange of the massive scalars of theta^2 h in two channels. The twist field of theta^3 takes opposite signs in the two channels; with one sign the amplitude is not single-valued and one exchange is lost"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6086", "R6103"]
+assumptions = ["tree level, zero momentum, D-term normalised for a level-2 group", "controls: lambda = q_A.q_B to 4e-4 in ten pairs inside each supersymmetric half; three channels against each other; a second integration method to 0.01 on four pairs"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6103_r6107_model_2532_quartic", "agents/opus-5.5-high/scripts/e6_mixed_quartic.py", "agents/opus-5.5-high/scripts/e6_endpoint_check.py", "agents/opus-5.5-high/data/e6_endpoint_2532.json", "agents/opus-5.5-high/reports/endpoint-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6105"
+title = "Quartic stability of the origin of model 2532 needs sum_B lambda_AB |B|^2 >= 0 on every D-flat direction of the B, not lambda > -1 for each pair. The minimum of this sum (with sum |B|^2 = 1) is negative for the three neutral A at the six points computed, from -28.5 to -0.6, so the origin is a saddle there. At the points with 202 and 194 fermions the three e^c of theta^-1 give the same values as the three neutral A, u^c and d^c go down to -5.5 only, and L is positive"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6104"]
+assumptions = ["six points, not the whole region: that it is a saddle everywhere is a conjecture, certain only next to the tachyon wall", "one-loop masses are not included", "pairs with A and B both charged are not computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6103_r6107_model_2532_quartic", "agents/opus-5.5-high/scripts/e6_endpoint_2532.py", "agents/opus-5.5-high/data/e6_endpoint_2532.json", "agents/opus-5.5-high/reports/endpoint-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6106"
+title = "The end point of the quartic instability of model 2532 is not under control. With A, a D-flat pair of B and the two light scalars of theta^2 h kept as fields, the known terms bound V from below but |B| runs away; an assumed positive contact of the theta^2 h scalars of order g^2 gives a minimum with g |phi| sqrt(alpha') between 0.2 and 0.6 and masses at the string scale"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6105"]
+assumptions = ["the contacts |chi|^2 |A|^2 and |chi|^2 |B|^2 and the terms |A|^2 B B' are not computed", "tree level"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6103_r6107_model_2532_quartic", "agents/opus-5.5-high/scripts/e6_endpoint_2532.py", "agents/opus-5.5-high/data/e6_endpoint_2532.json", "agents/opus-5.5-high/reports/endpoint-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6107"
+title = "Selection rules of model 2532 with the three neutral A of theta^-1 on (they have the charges of a conjugate right-handed neutrino) together with the 15 fields of R6079: SU(3) x SU(2) x U(1)_Y unbroken, the B-L photon massive, a single extra U(1), X = (B-L) + W, unbroken; Majorana and Dirac neutrino masses of rank 3, family Yukawas of rank 3, masses for all the L pairs, and the four proton-decay contacts forbidden to all orders. Three d pairs stay massless with X = -+2, and the Higgs doublets have X = +-1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6077", "R6079", "R6105"]
+assumptions = ["exact for forbidden terms; allowed terms and ranks are upper bounds", "assumes that the neutral A condense and not the e^c with the same instability", "not shown to be a vacuum"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6103_r6107_model_2532_quartic", "agents/opus-5.5-high/scripts/e6_endpoint_2532.py", "agents/opus-5.5-high/data/e6_endpoint_2532.json", "agents/opus-5.5-high/reports/endpoint-2532.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6108"
+title = "Model P along the valley of R6101: the most negative tree-level quartic lambda of g^2 |A|^2 |B|^2 found between scalars of theta and theta^3 at opposite ends is -0.894 at m_3/2 = 0.316 M_s and crosses -1 at m_3/2 = 0.339 M_s. On D-flat pairs B, B' of theta^3 with opposite charges the sum lambda + lambda' is negative at every mass computed: m_A^2 = -0.144 g^2 (|B|^2 + |B'|^2) at the valley, and it vanishes with m_3/2. So the valley is not the lowest point of the tree-level plus one-loop potential"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6101", "R6104"]
+assumptions = ["the pairs are chosen by an estimate (charges plus light poles), three per mass", "pairs of theta with theta h and theta^3 with theta^3 h are not computed", "D-flat directions chosen by a linear program on estimated couplings, then computed exactly; no untwisted field has the charges to give them an F-term", "a positive one-loop mass hides the fall near the origin; barrier and end point are not computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6108_r6111_valley_of_model_p", "agents/opus-5.5-high/scripts/e6_valley_p_quartic.py", "agents/opus-5.5-high/scripts/e6_mixed_quartic.py", "agents/opus-5.5-high/data/e6_valley_p.json", "agents/opus-5.5-high/reports/valley-p.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6109"
+title = "Model P at the valley, one-loop squared masses of the charged scalars at leading order in m_3/2, for the standard sign of the Fayet-Iliopoulos term: one e^c (-1.32) and one lepton-like doublet (-2.84, in g^2 M_s^2/48 pi^2) are tachyonic also after the neutral scalars condense, and no squark is. With the opposite sign the neutral vevs cancel the term and no charged scalar is negative"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6101"]
+assumptions = ["OPEN: the sign of the Fayet-Iliopoulos term relative to the charges is assumed, not derived; it decides whether the valley is a minimum", "five-dimensional fields only, no F-terms beyond selection rules"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6108_r6111_valley_of_model_p", "agents/opus-5.5-high/scripts/e6_valley_p_masses.py", "agents/opus-5.5-high/data/e6_valley_p.json", "agents/opus-5.5-high/reports/valley-p.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6110"
+title = "Model P: the neutral tachyon of R6101 starts at m_3/2 = 0.404 M_s, keeps the Standard Model and B-L, and gives no stationary point near threshold, because the one-loop force and the force of its vev push m_3/2 the same way"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6101"]
+assumptions = ["stationary points far from the threshold are not excluded"]
+evidence = ["agents/opus-5.5-high/scripts/e6_valley_p_quartic.py", "agents/opus-5.5-high/reports/valley-p.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6111"
+title = "Model P: no Z_2, Z_3, Z_4 or Z_6 symmetry kept by D-flat neutral vevs that give mass to the ten extra pairs forbids any of the four baryon-number violating contacts. The scan of these characters is complete"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6102"]
+assumptions = ["other orders and combinations are open: an exact search closed about 20 % of its tree", "an allowed term may have a small or zero coefficient"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6108_r6111_valley_of_model_p", "agents/opus-5.5-high/scripts/e6_valley_p_proton.py", "agents/opus-5.5-high/reports/valley-p.md", "notes/e6-transposition-331.md"]

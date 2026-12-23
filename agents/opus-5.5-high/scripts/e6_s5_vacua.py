@@ -1,8 +1,8 @@
 """Vacua of S5, S5b, S5c with the discrete symmetry chosen first.
 
-`Classes`    the group G = (lattice of all field vectors) / (relations of the rules, roots of colour, weak
-             and, optionally, hidden groups, first Q). A character of G is a symmetry of the rules,
-             up to a hypercharge rotation; vevs keep it iff they are in its kernel.
+`Classes`    the group G = (lattice of all field vectors) / (relations of the rules, roots of colour
+             and weak and, optionally, of the hidden group, first Q). A character of G is a symmetry
+             of the rules, up to a hypercharge rotation; vevs keep it iff they are in its kernel.
 `characters` all the characters of order n under which W is invariant, and the first test they fail:
              masses for all the extra pairs, one Higgs pair, three Yukawa matrices of rank 3, no
              u d d together with Q L d, L L e, L H_u. Then D-flatness with only hypercharge left.
@@ -251,6 +251,26 @@ class Model:
         return dict(cnt), out
 
 
+def order_six(model):
+    """Numbers of the products (matter parity) x (Z3 that allows masses and Yukawas) by outcome."""
+    opts = [[t for t in range(3) if t * m % 3 == 0] if m else range(3) for m in model.g.mod]
+    x = np.array(list(itertools.product(*opts)), dtype=np.int64)
+    x = x[(x @ np.array(model.g.cls(model.g.w))) % 3 == 0]
+    three, cnt = [], Counter()
+    for y in x[x.any(1)]:
+        s, _ = test({k: [int(z) for z in v @ y % 3] for k, v in model.c.items()}, 3)
+        ker = (model.k @ y) % 3 == 0
+        if s in ("proton", "ok") and np.linalg.matrix_rank(model.q[ker]) == model.need:
+            three.append(y)
+    for par, _ in model.characters(2)[1].values():
+        for y in three:
+            z = (3 * np.array(par) + 2 * y) % 6
+            s, _ = test({k: [int(t) for t in v @ z % 6] for k, v in model.c.items()}, 6)
+            cnt[("passes" if model.flat(z, 6)[0] else "U(1) left or not D-flat")
+                if s == "ok" else s] += 1
+    return dict(cnt)
+
+
 # ------------------------------------------------------------------ step 2: monomials
 
 def special_rows(model):
@@ -311,7 +331,7 @@ class Oracle:
         if key not in self.memo:
             c = self.cubic(list(off), a) if len(off) <= 3 else []
             x = self.solve(off, a, 3)
-            got = [3 - len(off)] * bool(c) + [int(x.sum())] * (x is not None)
+            got = [3 - len(off)] * bool(c) + ([] if x is None else [int(x.sum())])
             self.memo[key] = min(got, default=None)
         return self.memo[key]
 
@@ -491,13 +511,15 @@ def table(model, o, on, x, info):
         lp, e, _ = groups["L e L"]
         z = o.matrix(lp, e, a, hd[0])
         out["lepton, special H_d"] = short(z)
-    lep, dq, h = info["matter"]["L"][0], info["matter"]["d"][0], info["H_u, H_d"][1]
-    want = {"Q d L": (None, dq, lep), "L e L": (lep, None, lep), "u d d": (None, dq, dq),
-            "Q Q Q L": (None, None, None, lep), "u u d e": (None, None, dq, None)}
+    one = {k: v[0] for k, v in info["matter"].items() if len(set(v)) == 1}
+    assert len(one) == 5  # the three families have equal parities
+    h = info["H_u, H_d"][1]
+    want = {k: [one[z] for z in k.split()] for k in ("Q d L", "L e L", "u d d", "Q Q Q L",
+                                                     "u u d e")}
     for k, w in want.items():
         t0, best = time.time(), None
         for z in itertools.product(*groups[k]):
-            if all(b is None or par(y) == b for y, b in zip(z, w, strict=True)):
+            if all(par(y) == b for y, b in zip(z, w, strict=True)):
                 v = o.order(z, a)
                 best = v if best is None or (v is not None and v < best) else best
             if time.time() - t0 > 60:
@@ -524,6 +546,7 @@ def main(orb, fld, locus, mode, case=None):
                     res[f"Z{n}, hidden group {'kept' if hidden else 'free'}"] = cnt | {
                         "supports": sorted(map(len, good))}
                     print(name, hidden, n, cnt, sorted(map(len, good)), flush=True)
+            res["Z6"] = order_six(model)
             res["all neutral fields: first W monomial, no U(1)_R from"] = breaking(
                 Oracle(model), range(len(model.n)))
         else:

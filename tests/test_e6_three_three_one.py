@@ -1059,3 +1059,35 @@ def test_r6108_r6111_valley_of_model_p(capsys):
     v.characters(v.Labels(), 2)
     out = capsys.readouterr().out
     assert "'masses allowed': 1296" in out and "'no QQQL': 0, 'no uude': 0" in out
+
+
+def test_r6112_r6117_model_s5():
+    """Exact D-flat certificates of S5, S5b and S5c, and the stored vacuum V of S5c."""
+    from fractions import Fraction
+    from pathlib import Path
+
+    import sympy as sp
+    path = Path(__file__).parents[1] / "agents/opus-5.5-high/data/e6_model_s5.json"
+    raw = json.loads(path.read_text())
+    assert [raw[k]["rational"]["Weyl"] for k in ("S5", "S5b", "S5c")] == [300, 304, 324]
+    assert [raw[k]["generic"]["|Tr q|^2"] for k in ("S5", "S5b", "S5c")] == [864, 528, 432]
+    assert raw["orbit 0, |Tr q|^2"] == raw["orbit 5, |Tr q|^2"] == 0
+    for name in ("S5", "S5b", "S5c"):
+        here, there = (raw[name][k]["left-handed (3, 3b, weak, 6Y)"] for k in ("generic", "higgs"))
+        extra = {k: there[k] - here.get(k, 0) for k in there if there[k] != here.get(k, 0)}
+        assert extra == {"(0, 0, 1, -3)": 1, "(0, 0, 1, 3)": 1}      # doublets, no triplet
+        c = raw[name]["higgs"]["certificate"]
+        q, tr = c["6 q"], c["6 Tr q"]
+        for key, positive in (("with FI term", True), ("without FI term", False)):
+            n, x = c[key]["n"], Fraction(c[key]["c"])
+            assert len(n) == len(q) and min(n) >= 1 and (x > 0) == positive
+            assert all(sum(a * v[j] for a, v in zip(n, q, strict=True)) + x * tr[j] == 0
+                       for j in range(14))
+        assert sp.Matrix(q).rank() == 10
+    v = raw["S5c"]["vacuum V"]
+    on = sp.Matrix([y[1] for y in raw["vevs"]["on"]])
+    norm = sp.Matrix([[sp.Rational(x) for x in v["|v|^2, sum n q = -Tr q"]]])
+    assert on.rank() == 8 and min(norm) > 0
+    assert list(norm * on) == [-x for x in raw["S5c"]["higgs"]["certificate"]["6 Tr q"]]
+    assert v["W"] is None and v["generic coefficients, v = 0.4"]["u d d"] == 0
+    assert v["lowest order"]["Q d L"] == 1 and v["lowest order"]["Q u Hu"] == 2

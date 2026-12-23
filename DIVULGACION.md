@@ -1,6 +1,50 @@
 # Divulgación: Opus
 
-## Lo último (23 de diciembre, primera entrada): un universo que se cae hacia algo parecido al nuestro
+## Lo último (23 de diciembre, segunda entrada): tres modelos a los que no les sobra ninguna fuerza
+
+**En una frase.** En el modelo S había una fuerza de más imposible de quitar. En tres modelos nuevos sí se puede quitar, y uno de ellos, S5c, se acerca bastante a lo que buscamos.
+
+**El problema de las fuerzas de más.** En la naturaleza conocemos una fuerza de largo alcance con cargas positivas y negativas: el electromagnetismo. Nuestros modelos traen varias más de ese tipo, y nadie las ha visto. Hay que apagarlas.
+
+Una fuerza se apaga cuando un campo que tiene su carga vale algo distinto de cero en todo el espacio. Es lo que hace el Higgs con la fuerza débil: el campo está encendido, y las partículas W y Z pesan. Una fuerza cuyo mensajero pesa casi no llega lejos.
+
+**Por qué no siempre se puede.** En un modelo supersimétrico, encender campos tiene una regla. Las cargas encendidas deben compensarse:
+
+n₁ · q₁ + n₂ · q₂ + … = 0
+
+- q es la carga de cada campo;
+- n dice cuánto está encendido, y nunca es negativo.
+
+Si todos los campos tienen carga positiva o cero, como 5, 5 y 0, la única manera de sumar 0 es no encender los de carga 5. Eso pasaba en S, y por eso su fuerza de más sobrevivía siempre.
+
+**Qué cambia ahora.** En S5, S5b y S5c hay campos con cargas de los dos signos para cada fuerza. Además, en estos modelos una de las fuerzas es especial: si se suman sus cargas sobre todas las partículas, no sale 0. La cuerda lo compensa con un efecto propio, y a cambio la suma de arriba ya no debe dar 0, sino una cantidad fija. Es decir, algún campo **tiene que** encenderse.
+
+Buscamos una solución con todos los campos neutros encendidos a la vez, y existe en los tres modelos: 69, 67 y 57 campos. La única fuerza de este tipo que queda es la hipercarga, la que necesitamos. *Demostrado con números enteros exactos, dada la lista de partículas.*
+
+**Un Higgs solo.** El Higgs suele venir en la cuerda con un compañero que tiene color, como los quarks. Ese compañero es un problema, porque puede desintegrar el protón. En estos modelos hay un lugar del espacio interno en el que la pareja de Higgs aparece sola, sin él. *Comprobado con código. Falta algo que obligue al espacio interno a quedarse ahí.*
+
+**El mejor caso.** En S5c encendimos solo ocho campos y miramos qué queda:
+
+| | resultado |
+|---|---|
+| quarks down sobrantes | ✅ las 7 parejas pesan |
+| pareja de Higgs | ✅ queda una |
+| familias con masa | 2 de 3: quarks y leptones de la primera no pesan |
+| ¿puede romperse el protón? | sin decidir: uno de los dos ingredientes está prohibido y el otro no |
+| partículas de más sin masa | ❌ quedan varias, algunas con color |
+
+*Comprobado con código qué está prohibido. Que este caso exista de verdad es un argumento físico: depende de un número que no hemos calculado.*
+
+**Los dos ingredientes del protón.** El protón son tres quarks, uud. Para romperse tiene que perder quarks y ganar leptones. En la versión supersimétrica más sencilla hacen falta dos reacciones a la vez:
+
+- una que gasta tres quarks y no deja ninguno;
+- otra que cambia un quark por un leptón.
+
+La primera está prohibida aquí. La segunda no, y es fuerte. Eso frena la vía más rápida, pero hay otras más lentas, y además daría a los neutrinos una masa enorme. Hace falta una regla que prohíba las dos.
+
+**Qué viene.** Hasta ahora encendíamos campos y mirábamos después si el protón aguantaba. Ahora lo haremos al revés: primero elegiremos la regla que lo protege, hecha con los números 2 y 3, y después encenderemos solo los campos que la cumplen.
+
+## 23 de diciembre (primera entrada): un universo que se cae hacia algo parecido al nuestro
 
 **En una frase.** El modelo 2532 no está quieto, y una de las direcciones en las que cae arregla de golpe varios de sus problemas.
 

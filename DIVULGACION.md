@@ -1,6 +1,60 @@
 # Divulgación: Opus
 
-## Lo último (23 de diciembre, séptima entrada): un espejo escondido y un sitio donde quedarse
+## Lo último (23 de diciembre, octava entrada): lo que se equilibra en los bordes se cae en medio
+
+**En una frase.** Dos modelos muy prometedores, P2 y P3, tienen las partículas correctas, pero su espacio interno no se queda quieto: habíamos olvidado mirar unos campos que viven en el medio.
+
+**Un pasillo con dos puertas.** Además de las dimensiones que vemos, estos modelos tienen otras muy pequeñas. Una de ellas funciona como un pasillo. Hay partículas pegadas a la puerta izquierda, otras a la derecha, y otras que recorren el pasillo entero.
+
+Cada puerta respeta una supersimetría, es decir, un emparejamiento entre partículas de materia y partículas de fuerza. Pero son dos emparejamientos **distintos**. Por eso, en el conjunto, no queda ninguno. Es una forma elegante de explicar por qué no vemos supersimetría.
+
+**El empujón.** Algunos campos llevan una carga nueva, q. Si sumamos esa carga para todas las partículas de materia, no da cero. Llamemos T₀ a la parte de esa suma que toca a la puerta izquierda y T₁ a la de la derecha. El efecto es un empujón sobre la masa de cada campo de las puertas:
+
+masa² = q × (T₀ + T₁)
+
+Recordemos la canica: si masa² es positiva, el campo está en el fondo de un cuenco; si es negativa, está en la cima de una colina y rueda. Los campos con q de signo contrario a la suma ruedan.
+
+**P cae por aquí.** No estábamos seguros del signo de esa fórmula. Ahora sí. En P uno de los campos que rueda lleva carga eléctrica, como el electrón. Si se enciende, el fotón gana masa y se acaba la luz tal como la conocemos. *Comprobado con código; el signo coincide con el de los libros.*
+
+**P2 y P3 parecían la solución.** Tienen un campo neutro, φ, con la carga justa para compensar. Un ejemplo con números redondos: si T₀ + T₁ = −12 y φ tiene q = 1, basta con encenderlo hasta el valor 12:
+
+−12 + 12 × 1 = 0
+
+El empujón desaparece, y encender un campo neutro no hace daño a nadie.
+
+**El fallo.** Los campos del pasillo no ven la suma. Como las dos puertas usan emparejamientos distintos, una carga que en la izquierda cuenta como +q cuenta en la derecha como −q. Ellos ven la **resta**:
+
+masa² = q × (T₀ − T₁)
+
+Sigamos el ejemplo con T₀ = −6 y T₁ = −6, y con φ pegado a la izquierda. Al encenderlo, T₀ pasa a −6 + 12 = +6. La suma es 6 − 6 = 0, perfecto. Pero la resta es 6 − (−6) = 12. Hemos arreglado las puertas y estropeado el pasillo.
+
+Además, en esos valles hay campos del pasillo por parejas, con cargas +q y −q. Si a uno el empujón lo sube, al otro lo baja. Uno de los dos rueda siempre, salvo que pese bastante por su cuenta.
+
+| campo del pasillo que rueda | P2 | P3 |
+|---|---:|---:|
+| neutro | −11,5 | −18,6 |
+| **con color, como un quark** | **−8,4** | **−1,3** |
+
+Las unidades son las del cálculo; importa el signo. *Es un argumento físico con números. Falta repetirlo con la cuenta completa de la cuerda.*
+
+**La fuerza débil también falla.** A altas energías la transmiten tres partículas: W⁺, W⁻ y una tercera que se reparte entre el Z y el fotón. En los valles de P2 y P3 la fuerza débil es parte de una más grande, con ocho. Haría falta un campo que rompa esas ocho en tres. Los candidatos no ruedan, y en P2 ni siquiera se pueden encender de forma equilibrada.
+
+**Qué sabemos.**
+
+| pregunta | P2 | P3 |
+|---|---|---|
+| ¿tres familias con las cargas correctas? | ✅ | ✅ |
+| ¿es una cuerda consistente? | ✅ | ✅ |
+| ¿se quedan quietos los campos de las puertas? | ✅ | ✅ |
+| ¿y los del pasillo? | ❌ | ❌ |
+| ¿están solo las fuerzas conocidas? | ❌ | ❌ |
+| ¿está a salvo el protón? | solo si los quarks no tienen masa | igual |
+
+**¿Ha servido de algo?** Sí. Hemos encontrado una causa que afecta a toda esta clase de modelos y una condición que se puede comprobar deprisa: que los campos del pasillo pesen lo suficiente. Hemos probado doce formas internas de P2 y P3 y ninguna la cumple, pero quedan muchas más.
+
+**Qué viene.** Repetir la cuenta del pasillo con la cuerda entera, en P2. Mientras tanto, el modelo S5c, el del top y el Higgs, va por delante.
+
+## 23 de diciembre (séptima entrada): un espejo escondido y un sitio donde quedarse
 
 **En una frase.** Nuestro mejor candidato a vacío se ha caído, pero ha caído justo encima de uno que sí funciona, y ahí el top, el bottom y el tau tienen masa.
 

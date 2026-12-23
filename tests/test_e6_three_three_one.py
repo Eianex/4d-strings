@@ -1279,3 +1279,41 @@ def test_r6140_r6147_s5c_mirror_symmetry_and_vacuum():
         "D d", "H L", "up", "down, light d", "charged leptons, light L")] == [2, 2, 3, 1, 1]
     four = json.loads((v.ROOT / "e6_v21.json").read_text())["quartics"]
     assert len(four) == 18 and {round(x["size"]) for x in four} == {8, 34, 38}
+
+
+def test_r6148_r6153_p2_and_p3():
+    """Selection rules from the stored labels, the vevs that could break the weak SU(3), the
+    valley against g^2 and the Fayet-Iliopoulos masses of the 5D scalars."""
+    import numpy as np
+    _program()
+    import e6_joint_valley as jv
+    import e6_model_p as mp
+    import e6_models_p23_rules as r
+    import e6_region_masses as em
+    data = {k: json.loads(jv.OUT.with_name(f"e6_{k}.json").read_text())
+            for k in ("fi_sign", "joint_valley", "bulk_scalars", "weak_su3")}
+    for tag, pairs, broken, contacts in (("P2", [1, 1, 0, 2], False, [0, 1, 1, 1]),
+                                         ("P3", [4, 4, 2], True, [1, 1, 1, 1])):
+        m = r.model(tag)
+        v = em.Vacuum(m, r.need(m), bulk=True)
+        flat, brk = em.flat_fields(m, v.fields, 1), r.triplet(m)[1]
+        assert bool(set(flat) & brk) == broken and not m.trilinears()
+        for on, rank, bad in ((r.phi(m), [0] * len(pairs), [0] * 4), (flat, pairs, contacts)):
+            on = mp.closed(m, on)
+            assert [em.rank(m.some_order(m.f[k], m.f[k + "b"], on), m.f[k], m.f[k + "b"])
+                    for k in r.need(m)] == rank
+            assert [int(z) for z in em.proton_some_order(m, on).values()] == bad
+    # P: the weak SU(2) that stands alone fails, the one inside an SU(3) does not
+    for z in data["fi_sign"]["condensate"]:
+        for y in z["readings"]:
+            assert (y["|phi|^2 charged"] > 0) == (y["kind"] == "weak SU(2) alone")
+    joint = {(t, z["m"]): z for t, y in data["joint_valley"].items() for z in y}
+    assert joint["P2", .3162]["condensate"][-1] == {"g2": .3, "lost": True}
+    assert all(z["Hessian/1e-4"][0] > 0 and z["dV/dln m"] < 0 for y in joint.values()
+               for z in y["condensate"] if "V" in z)
+    # the first 5D scalar of the list is negative, with the condensate on, in the three valleys
+    low = {t: data["bulk_scalars"][t + " valley"]["0.3162"] for t in ("P", "P2", "P3")}
+    assert np.allclose([low[t][0][3] for t in low], [-11.5, -11.55, -18.59], atol=.02)
+    assert {t: z[1][0] for t, z in low.items()} == {"P": "N", "P2": "Q", "P3": "Q"}
+    assert low["P2"][1][3] < -8 and low["P3"][1][3] < -1
+    assert all(z["both"] == 0 for z in data["weak_su3"]["P2"])

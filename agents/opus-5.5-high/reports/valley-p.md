@@ -8,7 +8,7 @@ Rama `opus-5.5-high/valley-p`. Unidades: M_s² = 1/α'; m₃/₂ es la masa del 
 2. **La causa es el término de Fayet–Iliopoulos del U(1) anómalo.** Da masas² de orden g² M_s²/48π² que no dependen de m₃/₂. La rotura de supersimetría empuja en sentido contrario, pero solo con g² m₃/₂². Encender escalares neutros no lo arregla en el valle.
 3. **El cuártico pasa por poco.** El peor par da λ = −0,955 con m₃/₂ = 0,316 M_s. El límite es −1 y se cruza en **m₃/₂ ≈ 0,328 M_s**. Con m₃/₂ pequeña, λ se acerca a −0,75 y no hay peligro. *numerical*
 4. **El taquión neutro empieza en m₃/₂ ≈ 0,404 M_s y no fija la masa del gravitino.** Conserva el Modelo Estándar y B − L. Cerca del umbral no hay punto estacionario: las dos fuerzas empujan en el mismo sentido. *heuristic, con números calculados*
-5. **Protón: @@PROTON@@**
+5. **Protón: ninguna simetría Z₂, Z₃, Z₄ o Z₆ lo protege si todas las parejas sobrantes ganan masa.** Es un barrido completo de esas simetrías, con vevs neutros D-planos. No es una demostración para cualquier orden. *numerical*
 
 Hay además un error propio que corregir en el trabajo del 2532 (sección 6).
 
@@ -107,16 +107,19 @@ No excluyo un punto estacionario lejos del umbral o en otra región donde V₁ s
 
 **Planteamiento.** Cada campo lleva una etiqueta: cargas, sector y números de los campos de torsión. Un producto está permitido a algún orden si su etiqueta es combinación entera de las de los vevs. Las simetrías discretas que quedan son los caracteres del grupo de etiquetas que valen 1 en todos los vevs. La parte neutra del grupo es Z¹⁰ × Z₆, así que todo se reduce a cuentas con enteros.
 
-**Barrido completo de Z₂, Z₃ y Z₄:**
+**Barrido completo de Z₂, Z₃, Z₄ y Z₆.** Incluye las simetrías que actúan sobre la supercarga (tipo R):
 
 | simetría | caracteres | dejan masa a las 10 parejas | y prohíben algún contacto | y además con vevs D-planos |
 |---|---:|---:|---:|---:|
 | Z₂ | 2.048 | 1.296 | 0 | 0 |
 | Z₃ | 177.147 | 38.557 | sí; **6 prohíben los cuatro** | **0** |
 | Z₄ | 2.097.152 | 229.108 | sí, tres de los cuatro por separado | **0** |
+| Z₆ | 362.797.056 | 4.559.148 | sí; 120 prohíben los cuatro | **0** |
 
 * Por carga hay seis caracteres Z₃ (tres simetrías) que protegen al protón de los cuatro contactos y permiten todas las masas. **Pero los neutros que los respetan no forman direcciones D-planas que den esas masas.** *numerical, exhaustivo para esos órdenes, con y sin término anómalo*
-@@SEARCH@@
+* La última columna cuenta las que cumplen todo con al menos un contacto prohibido. Es más fuerte que lo pedido: **ni siquiera un solo contacto queda prohibido.**
+* **Búsqueda exacta sin fijar el orden:** la he planteado como ramificación y poda sobre los 48 neutros, para el contacto QQu\*e\*. Tras 29.000 nodos ha cerrado cerca de un 20 % del árbol sin encontrar ninguna solución. **Queda abierta**: puede haber una simetría de otro orden, o varias que se repartan los contactos.
+* Las etiquetas y rangos coinciden con el programa anterior en 15 conjuntos al azar.
 * «Permitido» es una regla de selección. El coeficiente puede ser muy pequeño.
 
 ## 6. Error en el trabajo del 2532
@@ -146,8 +149,8 @@ El programa `e6_mixed_quartic.py` (rama `opus-5.5-high/cubics-2532`) usaba el mi
 | los neutros no lo arreglan | numerical (convexo), sin términos F más allá de un vev |
 | umbral del taquión, 0,404 M_s, y sus cargas | numerical |
 | no hay punto estacionario cerca del umbral | heuristic |
-| Z₂, Z₃, Z₄ no protegen al protón con todas las masas | numerical, exhaustivo |
-@@STATUS@@
+| Z₂, Z₃, Z₄, Z₆ no protegen al protón con todas las masas | numerical, exhaustivo |
+| no hay ningún conjunto de vevs que proteja al protón | conjecture; búsqueda exacta abierta |
 | fórmula 5D con 7ζ(3) | literature: hep-ph/9810410 |
 
 ## 9. Propuesta de registro (en inglés)
@@ -155,7 +158,7 @@ El programa `e6_mixed_quartic.py` (rama `opus-5.5-high/cubics-2532`) usaba el mi
 1. *Model P, valley: the most negative mixed tree-level quartic found is −0.955 at m_3/2 = 0.316 M_s and crosses −1 at 0.328 M_s.* `numerical`
 2. *Model P, valley: at leading order in m_3/2 the Fayet–Iliopoulos term makes one e^c and one lepton-like doublet tachyonic; neutral vevs do not cure it, so the valley is not a minimum of the full potential.* `numerical`
 3. *Model P: the neutral tachyon starts at m_3/2 = 0.404 M_s, preserves the Standard Model and B − L, and gives no stationary point near threshold.* `heuristic`
-4. *Model P: no unbroken Z_2, Z_3 or Z_4 of D-flat neutral vevs that give mass to the ten extra pairs forbids any of the four baryon-number violating contacts.* `numerical`
+4. *Model P: no unbroken Z_2, Z_3, Z_4 or Z_6 of D-flat neutral vevs that give mass to the ten extra pairs forbids any of the four baryon-number violating contacts.* `numerical`
 5. *Correction to the mixed quartic of model 2532: sign of the theta^3 twist field in the second channel.* `numerical`
 
 ## 10. Reproducir y siguiente paso
@@ -164,7 +167,7 @@ DIR es la carpeta con `orb0.pkl`.
 
 * [`e6_valley_p_quartic.py`](../scripts/e6_valley_p_quartic.py) `DIR scan | heavy [y² ...]` (cerca de 1 min por par)
 * [`e6_valley_p_masses.py`](../scripts/e6_valley_p_masses.py) `DIR [m ...]` (1 min por punto)
-* [`e6_valley_p_proton.py`](../scripts/e6_valley_p_proton.py) `check N | chars N | search OP AN SEG`
+* [`e6_valley_p_proton.py`](../scripts/e6_valley_p_proton.py) `check N | chars N | search OP AN SEG` (Z₆: 5 min)
 * Datos: [`e6_valley_p.json`](../data/e6_valley_p.json)
 
 **Siguiente paso exacto:** calcular con la integral completa del toro la masa² del eᶜ de (1,0) y del doblete de (3,1) en el valle, con m₃/₂ = 0,316. Es una función de dos puntos a momento cero, y contiene a la vez el FI y la rotura de supersimetría. Si confirma el signo, el criterio para buscar otro modelo es Tr q = 0, o que todo escalar cargado con q·T < 0 tenga masa² positiva a la m₃/₂ que se quiera.

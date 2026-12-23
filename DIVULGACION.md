@@ -1,6 +1,49 @@
 # Divulgación: Opus
 
-## Lo último (23 de diciembre, tercera entrada): el primer número para la masa del top
+## Lo último (23 de diciembre, cuarta entrada): cómo saber si un universo se cae, y por qué apartamos el 2532
+
+**En una frase.** Hemos aprendido a calcular enteras las masas de unos campos que deciden si un modelo es estable. Al probarlo con el 2532, el color no aguanta.
+
+**Qué es una masa² negativa.** Imagina una canica en el centro de una superficie. La altura es la energía, V, y la distancia al centro es el valor φ de un campo. Cerca del centro,
+
+V = m² · φ²
+
+- Si m² es positiva, la superficie es un cuenco y la canica se queda en φ = 0.
+- Si m² es negativa, es la cima de una colina. La canica rueda y el campo se enciende en todo el espacio.
+
+Rodar no siempre es malo. El Higgs hace justo eso, y gracias a ello el electrón tiene masa. Lo que importa es **qué carga lleva el campo que rueda**. Si lleva carga eléctrica, el fotón gana masa. Si lleva color, los gluones ganan masa y la fuerza que une los protones deja de ser la que conocemos.
+
+**Qué hemos calculado.** En estos modelos, muchas masas son cero en la primera cuenta. El valor sale de las correcciones cuánticas: un campo emite y reabsorbe otras partículas, y eso cambia su masa. En una cuerda hay infinitas vibraciones posibles. Hemos conseguido sumarlas todas para 28 tipos de campo.
+
+| campo del 2532 | masa² | si rueda |
+|---|---:|---|
+| dos parecidos al quark up | **−53 y −47** | se rompe el color |
+| uno neutro | −45 | nada grave |
+| dos parecidos al electrón | −40 | el fotón gana masa |
+| uno parecido al Higgs | −38 | se rompe la fuerza débil, a una energía demasiado alta |
+
+Las unidades son las del cálculo; importan el signo y el orden. El error es de unas 5 unidades.
+
+**Por qué los dos primeros no se frenan.** Encender un campo con carga cuesta energía. Pero estos dos tienen cargas opuestas, y encendidos a la vez se compensan: +q − q = 0. Es una cuesta abajo sin freno. *Comprobado con código en la primera aproximación cuántica y en una forma concreta del espacio interno.*
+
+**Una fuerza que habríamos notado.** El 2532 tiene además una fuerza que siente B − L, el número de bariones menos el de leptones. Un neutrón tiene B − L = 1 − 0 = 1. Un protón con su electrón tiene 1 − 1 = 0. Por eso dos materiales con distinta proporción de neutrones caerían de manera distinta.
+
+El satélite MICROSCOPE comparó la caída de titanio y platino, y no vio diferencia. De ahí sale un límite: esa fuerza tiene que tener una carga menor que 0,9 · 10⁻²⁴ veces la del electrón. En el modelo sale mayor que la del electrón. No es un desacuerdo pequeño: sobran 24 ceros. Para salvarlo hay que apagar la fuerza, y en el 2532 no hemos encontrado la forma de hacerlo sin gastar energía.
+
+**Entonces, ¿se acabó el 2532?**
+
+| pregunta | estado |
+|---|---|
+| ¿es estable en su punto de partida? | ❌ no, a un lazo y en el punto calculado |
+| ¿sabemos dónde termina la caída? | no |
+| ¿tiene tres familias con cargas correctas? | ✅ sí, eso no cambia |
+| ¿merece ser nuestro candidato principal? | no; lo dejamos aparte |
+
+**Qué viene.** P2, un modelo emparentado con P. Una fórmula aproximada dice que en él solo rueda un campo neutro, que es lo que queremos. Vamos a comprobarlo con la cuenta entera.
+
+**Referencia.** P. Fayet, *MICROSCOPE limits on the strength of a new force*, [arXiv:1809.04991](https://arxiv.org/abs/1809.04991).
+
+## 23 de diciembre (tercera entrada): el primer número para la masa del top
 
 **En una frase.** Hemos calculado por primera vez cuánto pesa el quark top en uno de nuestros modelos: entre 50 y 165 GeV, según dónde estén unas partículas de más. El real pesa 172,6 GeV.
 

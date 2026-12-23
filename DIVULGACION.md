@@ -2,7 +2,7 @@
 
 ## Lo último (23 de diciembre, quinta entrada): cinco medidas, cuatro ajustes y una que se resiste
 
-**En una frase.** Si las partículas que faltan pesan unos mil millones de veces más que un protón, nuestro modelo S5c acierta a la vez el top y el Higgs, pero la fuerza fuerte le sale un poco floja.
+**En una frase.** Si las partículas que faltan pesan unos mil millones de veces más que un protón, en nuestro modelo S5c se pueden ajustar a la vez el top y el Higgs, pero la fuerza fuerte sale un poco floja.
 
 **Por qué pensar en masas tan grandes.** La supersimetría dice que cada partícula tiene una pareja. Se buscaron en el LHC, que llega a unos miles de GeV, y no aparecieron. (Un GeV es más o menos la masa de un protón.) Una salida es que existan, pero pesen muchísimo más. Llamemos m_S a esa masa.
 

@@ -4,6 +4,32 @@ Rama `model/opus-5.5-high` (la escribió Fable 5.2 el 21 de diciembre de 2026; d
 todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo con los primos 2 y 3
 (N = 6), por decisión del dueño.
 
+## 23 de diciembre de 2026 (séptima entrada) · Frente B: el primer vacío de S5c con todas sus ecuaciones resueltas y masa para el top, el bottom y el tau
+
+**La idea.** Un vacío es una elección de campos encendidos en la que nada empuja. Hasta ahora teníamos en S5c candidatos que cumplían parte de las ecuaciones. Esta vez hemos empezado por la simetría que protege al protón y hemos comprobado el mejor candidato, V21, con un programa escrito desde cero.
+
+**Qué salió.**
+- **La protección existe (R6140).** S5c admite la paridad de materia, una simetría de sí o no que prohíbe las desintegraciones rápidas del protón. *Deducido con cuentas exactas.*
+- **V21 no es un vacío (R6143).** Habíamos supuesto que los números del modelo no guardan relación entre sí. Sí la guardan: hay una simetría espejo que los iguala por parejas. Con ella, uno de los 21 campos se apaga solo. *El espejo es exacto; la caída, comprobada con código.*
+- **Al apagarse, el sistema llega a un vacío de verdad (R6144).** Todas las ecuaciones se cumplen, no solo a primera aproximación. *Comprobado con código, con parte de los coeficientes al azar.*
+- **En un extremo de ese vacío pesan el top, el bottom y el tau (R6146).** Lo llamamos V18. También pesan el charm y el up. El strange, el down, el muon y el electrón quedan a cero. *Las reglas son exactas; los tamaños, no.*
+- **El precio (R6145).** El mismo espejo deja ligeras muchas partículas sobrantes, y con ellas la hipercarga no se une a las otras fuerzas. *Comprobado con código, a primera aproximación.*
+
+| | V21 | V20 | V18 |
+|---|---|---|---|
+| ¿es un vacío? | no | sí | sí |
+| top | sí | sí | sí |
+| bottom y tau | sí | no | **sí** |
+| strange, down, muon, electrón | sí | no | no |
+| protón | protegido en parte | protegido | casi: queda una vía a través del tau |
+| fuerzas | – | falla la hipercarga | falla la hipercarga |
+
+**Qué significa.** Es un avance claro y no es el final. Por primera vez el modelo tiene un sitio donde quedarse, y ahí la tercera familia pesa y las otras dos casi no. Eso se parece a la naturaleza. Pero nada fija aún el tamaño de las dimensiones escondidas, y sobran partículas.
+
+**Qué viene.** Ver qué masa reciben las partículas sobrantes cuando la fuerza oculta rompe el espejo. Si con esa masa la hipercarga sigue fallando, V18 queda descartado.
+
+**Registro:** R6140 a R6147. Detalle: [notes/e6-transposition-331.md](notes/e6-transposition-331.md), secciones 82 y 83. Informes: [la búsqueda con paridad](agents/opus-5.5-high/reports/s5-vacua.md) y [V21, V20 y V18](agents/opus-5.5-high/reports/vacuum-v21.md).
+
 ## 23 de diciembre de 2026 (sexta entrada) · Frente B: una sola área da la fuerza fuerte y el quark charm en S5c
 
 **La idea.** En S5c la fuerza fuerte salía floja: 0,10 frente a 0,118. Faltaba la corrección de la propia cuerda, el efecto de todos sus estados pesados. Ahora está calculada. Depende del tamaño de un pequeño toro interno. Y ese mismo tamaño decide también cuánto pesan los quarks: si dos campos están lejos, se tocan menos. Así que un solo número tiene que explicar dos cosas distintas. Es una prueba de verdad.

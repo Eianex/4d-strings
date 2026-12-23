@@ -4,6 +4,8 @@ Tarea `s5-vacua`, opus-5.5-high (Opus 5.6), 23 de diciembre de 2026. Continúa [
 
 «Vev» es el valor de un campo en el vacío. «Orden n» quiere decir un término con n vevs; un orden alto es una masa pequeña. «Prohibido» quiere decir a todo orden. Los vevs v van en unidades de 1/√α′.
 
+> **Corregido por [`vacuum-v21.md`](vacuum-v21.md):** los coeficientes de S5c no son genéricos. Una simetría espejo exacta los iguala por parejas. El candidato de 21 vevs no es un vacío, pero hay uno supersimétrico a su lado, y la obstrucción de la sección 3.3 no se aplica allí.
+
 ## 1. Resultado
 
 **No hay todavía un vacío completo.** En S5c sí hay un punto que lo tiene casi todo a la vez: protón protegido salvo Q Q Q L, extras visibles pesados, top a orden 2 y un par de Higgs ligero. Cumple los términos D y, a orden 4, los términos F. **El equilibrio se rompe a orden 5.**

@@ -2002,6 +2002,45 @@ Script: `e6_thresholds_s5c.py`. Informe: [`thresholds-s5c.md`](../agents/opus-5.
 
 Script: `e6_large_torus_s5c.py`. Informe: [`large-torus-s5c.md`](../agents/opus-5.5-high/reports/large-torus-s5c.md).
 
+## 82. R6140 a R6142: la paridad de materia en S5, S5b y S5c
+
+**La idea.** En vez de encender campos y mirar qué queda, se elige primero la simetría que protege el protón y después se buscan vevs que la respeten.
+
+* **Existe (R6140).** Un Z₂ que prohíbe uᶜdᶜdᶜ, Q L dᶜ, L L eᶜ y L H_u a todo orden y deja solo la hipercarga: 1 forma en S5, 9 en S5b y 6 en S5c. Ningún Z₃, Z₄ o Z₆ que respete W y deje pesar a los extras quita además QQQL. *symbolic.*
+* **La obstrucción genérica (R6141).** Con coeficientes genéricos, W conserva una R accidental por debajo de un orden b, y F = 0 obliga a que cada término de W se anule por separado. *symbolic, con esa hipótesis.*
+* **S5 y S5b (R6142).** Sin solución dentro de esas condiciones. *numerical; falta mirar si tienen una simetría espejo como la de la sección 83.*
+
+En S5c quedó un candidato, V21: 21 vevs con D = 0, los extras pesados y el top a orden 2.
+
+Informe: [`s5-vacua.md`](../agents/opus-5.5-high/reports/s5-vacua.md).
+
+## 83. R6143 a R6147: V21 cae, y a su lado hay vacíos supersimétricos
+
+**El espejo P (R6143).** Reflejar una dirección del plano 2 y otra del retículo gauge a la vez es una simetría exacta de S5c. En los 206 campos las dos componentes son opuestas, así que P es X → −X de un bosón. Iguala los coeficientes por parejas y deshace la hipótesis genérica. *symbolic.* Los 18 términos de orden 4 de W, calculados exactos, lo confirman a 2·10⁻⁴ (R6147).
+
+**V21 no es un vacío.** Dos ecuaciones contienen el vev 2 multiplicado por otro que no puede ser cero. Σ|F|² + D² baja siempre a cero con el vev 2 nulo. No apareció ningún mínimo con F ≠ 0 en 40 cálculos.
+
+**V20, V21 sin el campo 2 (R6144).** σ = P por una fase deja fijos los 20 vevs y cambia W en −W. Por eso W = 0 y la mitad de las F se anulan a todo orden. Las otras 11 ecuaciones son independientes y tienen 28 incógnitas.
+
+| | V20 | V18 (V20 con los vevs 36 y 46 a cero) |
+|---|---|---|
+| D = F = W = 0 | sí | sí |
+| simetría que queda | hipercarga, paridad, σ | lo mismo |
+| up, charm, top | orden 2 | orden 2 |
+| bottom, tau | **cero** | **orden 2** (R6146) |
+| strange, down, muon, electrón | cero | cero |
+| D–dᶜ con masa a orden bajo | 3 de 7 | 2 de 7; el tercero a orden 12 |
+| H_u–L con masa a orden bajo | 3 de 8 | 2 de 8 |
+| octetes, tripletes, (3,2) | sin masa (R6145) | sin masa |
+| QQQL con los campos ligeros | prohibido | orden 3, solo con el L del tau |
+| Higgs ligero | primer término a orden 12 | orden 12 |
+
+**El problema.** σ también prohíbe las masas de los restos, que quedan a la escala de las superpartículas. Entonces 1/α₁ queda entre 2 y 6 unidades por debajo de 1/α₂ en 5·10¹⁷ GeV, a un lazo, y m_S = 10⁹ GeV ya no sirve: los acoplos se hacen fuertes. La tabla de la sección 79 suponía menos restos.
+
+**Lo que no dice.** Los tamaños usan coeficientes al azar. Quedan 17 direcciones planas y los módulos. Es un resultado perturbativo: el condensado oculto puede romper σ.
+
+Scripts: `e6_v21.py`, `e6_v21_vacuum.py`, `e6_v21_v18.py`, `e6_v21_quartics.py`, `e6_s5_vacua_extra.py`. Informe: [`vacuum-v21.md`](../agents/opus-5.5-high/reports/vacuum-v21.md).
+
 ## Qué no dice esta nota
 
 * El punto de partida de la cuerda conserva su(3)₂³ ⊕ u(1)⁸. Las secciones 12 a 15 dan direcciones planas hasta grado 5 o 6.
@@ -2014,4 +2053,4 @@ Script: `e6_large_torus_s5c.py`. Informe: [`large-torus-s5c.md`](../agents/opus-
 
 ## Siguiente paso
 
-(000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (00000) S5c en la dirección (−0,4x, −x) con A = 25 (sección 81): los acoplos Q dᶜ H_d s s′ y L eᶜ H_d s s′ de orden 2 con el H_d de θ⁴e(δ). ¿Salen m_b, m_τ y m_μ con la misma área? (0000) En S5, S5b y S5c (sección 74): elegir primero la simetría que protege el protón y buscar después vevs que la respeten. (000) El signo del término de Fayet–Iliopoulos en P (sección 73) y la masa² del eᶜ de (1,0) y del doblete de (3,1) con la integral completa del toro. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.
+(000000) Las masas exactas de θ³ (sección 77) en P2 = (0,165; 4,6,0), en un punto racional cercano a su valle: ¿siguen positivos todos los escalares con carga? (00000) S5c en la dirección (−0,4x, −x) con A = 25 (sección 81): los acoplos Q dᶜ H_d s s′ y L eᶜ H_d s s′ de orden 2 con el H_d de θ⁴e(δ). ¿Salen m_b, m_τ y m_μ con la misma área? (0000) En V18 (sección 83): el condensado del SU(3) oculto con |z| = 0,35–0,60. ¿Caen m₃/₂ y la masa del tercer par D–dᶜ cerca de 10¹¹ GeV? Después, las tres fuerzas a dos lazos con esas masas. (000) El signo del término de Fayet–Iliopoulos en P (sección 73) y la masa² del eᶜ de (1,0) y del doblete de (3,1) con la integral completa del toro. (000b) El contacto |χ|²|A|² del 2532 (sección 72), con dos campos de θ²h; después, la masa de los eᶜ con un A neutro y su par (227, 248) encendidos. (00) Vacío I de S con un N encendido (sección 68): qué campo fuera de las condiciones D abre L L_H eᶜ sin abrir uᶜdᶜdᶜ; después, el signo de la masa blanda de N. (1) Las masas a un lazo de los escalares de los extremos del 610 (sección 64): Higgs, squarks y tripletes (3,1), y las direcciones planas del punto fraccionario con n = 0. Después, el término cuártico que mezcla los dos lados del 610, para el conjunto de 3 vevs de la sección 61. (1b) El modelo 2532: la parte sin polo de la masa a un lazo de los tres escalares de θ³h con T = −24 y del que tiene W = 6 (sección 62), con la función a dos puntos de los campos de torsión Z₂ en el toro. Decide si W se rompe. (1c) Las clases con F de las órbitas 0 y 1 que faltan (1016 y 1059). (2) Los coeficientes c_ij de la sección 36. (3) La amplitud de un Yukawa up de grado 5 de la órbita 0.

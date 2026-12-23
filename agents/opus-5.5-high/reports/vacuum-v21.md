@@ -173,7 +173,7 @@ Con los restos a m_S, a un lazo y sin umbrales de la cuerda, los coeficientes po
 
 ## 9. Títulos propuestos
 
-* *S5c: a reflection of the plane-2 momentum combined with a gauge reflection is an exact symmetry P of all 206 fields; it ties the coefficients of mirror terms, so the genericity assumed for the 21-vev configuration of R6xxx fails.* (`symbolic`)
+* *S5c: a reflection of the plane-2 momentum combined with a gauge reflection is an exact symmetry P of all 206 fields; it ties the coefficients of mirror terms, so the genericity assumed for the 21-vev configuration of R6143 fails.* (`symbolic`)
 * *S5c: the 21-vev configuration is not a vacuum: sum |F|^2 + D^2 with W to order 6 always runs to F = 0 with the vev of field 2 at zero; no minimum with F nonzero in 40 runs.* (`numerical`)
 * *S5c, V20: 20 vevs, D-flat, only hypercharge and matter parity left, with F = 0 and W = 0 to every order in the vevs because of an exact discrete R symmetry sigma.* (`numerical`)
 * *S5c, V20: sigma forbids QQQL and uude on the light fields, and also every down-quark and charged-lepton Yukawa coupling; 4 of 7 D-d^c pairs, 5 of 8 H_u-L pairs, the octets, triplets and the (3,2) pair have no supersymmetric mass.* (`symbolic`)

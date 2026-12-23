@@ -18026,3 +18026,75 @@ date = "2026-12-23"
 depends_on = ["R6102"]
 assumptions = ["other orders and combinations are open: an exact search closed about 20 % of its tree", "an allowed term may have a small or zero coefficient"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6108_r6111_valley_of_model_p", "agents/opus-5.5-high/scripts/e6_valley_p_proton.py", "agents/opus-5.5-high/reports/valley-p.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6112"
+title = "Orbit 5 divided by an order-2 gauge shift: the three spectra with three families, S5, S5b and S5c (300, 304 and 324 Weyl fermions at the rational point), have an anomalous U(1) with |Tr q|^2 = 864, 528 and 432, while the seven transposition orbits have none, so they are new models. At a generic point 244, 232 and 244 Weyl fermions, with a hidden SU(2), SU(2) and SU(3) at level 1"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6034", "R6089"]
+assumptions = ["spectra: two methods at the rational point, one at the generic points", "one representative of each spectrum (the census has 9, 9 and 18 classes)", "a connection with another orbit through twisted vevs is not excluded"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6112_r6117_model_s5", "agents/opus-5.5-high/scripts/e6_model_s5.py", "agents/opus-5.5-high/data/e6_model_s5.json", "agents/opus-5.5-high/reports/model-s5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6113"
+title = "S5, S5b and S5c: with the Fayet-Iliopoulos term of the right sign, every charged field neutral under the Standard Model can be on in one D-flat direction (exact positive integers), and their charges have rank 10, so no U(1) besides hypercharge is forced to survive, unlike the U(1)' of model S (R6094)"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6094", "R6112"]
+assumptions = ["the list of neutral charges is numerical (R6112)", "the sign of the Fayet-Iliopoulos term is the standard one, proportional to +Tr q", "the D condition is necessary for a vacuum, not sufficient: with all these fields on W is allowed too"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6112_r6117_model_s5", "agents/opus-5.5-high/scripts/e6_model_s5.py", "agents/opus-5.5-high/data/e6_model_s5.json", "agents/opus-5.5-high/reports/model-s5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6114"
+title = "S5, S5b and S5c, selection rules at a generic point with all neutral fields on: masses are allowed for every D-d^c and H_u-L pair (by order 4, 3, 3), octets, weak triplets and the exotic (3,2) of S5c. The first Yukawa of the up type needs 4, 5 and 2 vevs; there is no cubic Q u^c H_u at the rational point"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6112", "R6113"]
+assumptions = ["exact for forbidden terms; allowed terms, ranks and orders are bounds, no coefficient is computed", "the torus moduli are not counted as vevs"]
+evidence = ["agents/opus-5.5-high/scripts/e6_model_s5.py", "agents/opus-5.5-high/data/e6_model_s5.json", "agents/opus-5.5-high/reports/model-s5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6115"
+title = "S5, S5b and S5c: a pair of Higgs doublets from theta^2 e(delta) and theta^4 e(delta), with opposite charges and no colour partner in the same place, is massless on a subspace of the torus moduli (4 of 8 complex directions). Its mass term is a modulus"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6112"]
+assumptions = ["generic points of the subspace, one method", "nothing fixes the modulus yet, so nothing forces mu to be small (heuristic reading)"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6112_r6117_model_s5", "agents/opus-5.5-high/scripts/e6_model_s5.py", "agents/opus-5.5-high/data/e6_model_s5.json", "agents/opus-5.5-high/reports/model-s5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6116"
+title = "S5c, vacuum V: eight vevs with independent charges, so W = 0 on them to all orders. All seven D-d^c pairs heavy, one light Higgs pair, two massive families of each type and no u^c d^c d^c among the light states, but Q L d^c with one vev, so there is no matter parity. Two octets, two weak triplets, a (3,2) pair with |6Y| = 5 and a hidden 3 + 3bar stay massless"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6113", "R6114", "R6115"]
+assumptions = ["OPEN: one F-term source of order 3 has to be absorbed by a torus modulus; the coefficient is not computed, so V is not shown to exist", "masses and operators are selection rules (numerical); the absence of light u^c d^c d^c is an integer program with up to 30 vevs of each field", "the vevs are 0.37 and 0.52 in string units, not small", "found by sampling with 8 or 9 fields neutral under the hidden group: it does not exclude better vacua"]
+evidence = ["tests/test_e6_three_three_one.py::test_r6112_r6117_model_s5", "agents/opus-5.5-high/scripts/e6_model_s5.py", "agents/opus-5.5-high/data/e6_model_s5.json", "agents/opus-5.5-high/reports/model-s5.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R6117"
+title = "S5c with V: the hidden force is SU(3) at level 1 with one massless flavour. Its superpotential 2 (Lambda^8 / qbar q)^(1/2) respects the anomalous U(1), because qbar q has charge Tr q / 12, and it has no minimum, so it does not fix the dilaton. The gravitino estimate changes by nine orders of magnitude with the thresholds and predicts nothing"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "heuristic"
+state = "active"
+date = "2026-12-23"
+depends_on = ["R6112", "R6116"]
+assumptions = ["one loop, one condensate, alpha = 1/25 at 5.3e17 GeV"]
+evidence = ["agents/opus-5.5-high/scripts/e6_model_s5.py", "agents/opus-5.5-high/data/e6_model_s5.json", "agents/opus-5.5-high/reports/model-s5.md", "notes/e6-transposition-331.md"]

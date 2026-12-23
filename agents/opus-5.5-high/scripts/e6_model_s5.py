@@ -348,9 +348,10 @@ def certificate(point):
     those orthogonal to all the charges (rank 10 = 14 - 4 means only Y)."""
     x = list({y.q: y for y in point.fields if y.neutral and not y.zero}.values())
     a, n = np.array([y.q for y in x], float).T, len(x)
-    out = {"charged neutral fields": n, "rank": int(np.linalg.matrix_rank(a))}
+    out = {"charged neutral fields": n, "rank": int(np.linalg.matrix_rank(a)),
+           "6 Tr q": list(point.T), "6 q": [list(y.q) for y in x]}
     for name, c0 in (("with FI term", 1), ("without FI term", 0)):
-        g = np.gcd.reduce([t for t in point.T if t] or [1])
+        g = int(np.gcd.reduce([t for t in point.T if t] or [1]))
         t = np.array(point.T) // g
         s = milp(np.ones(n + 1), constraints=LinearConstraint(np.c_[a, t], 0, 0),
                  integrality=np.ones(n + 1), bounds=Bounds(np.r_[np.ones(n), c0],
@@ -359,7 +360,7 @@ def certificate(point):
         k = [int(round(v)) for v in s.x]
         assert all(sum(k[i] * x[i].q[j] for i in range(n)) + k[n] * int(t[j]) == 0
                    for j in range(14)) and min(k[:n]) >= 1 and k[n] >= c0
-        out[name] = {"largest n": max(k[:n]), "c": k[n], "all on": True}
+        out[name] = {"largest n": max(k[:n]), "c": Fr(k[n], g), "all on": True, "n": k[:n]}
     return out
 
 

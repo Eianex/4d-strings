@@ -1,4 +1,4 @@
-"""Model S5c: order-2 up couplings Q u^c H_u s s' at any plane-3 modulus of the light-Higgs locus.
+r"""Model S5c: order-2 up couplings Q u^c H_u s s' at any plane-3 modulus of the light-Higgs locus.
 
 e6_top_s5c.py has the amplitude at the rational point. Its right part is a product of exponentials,
 which hides the plane-3 momentum. Here that momentum is put back.
@@ -14,7 +14,14 @@ is already in y(M).
 `Config`  lattice data of one coupling: kind "J" (one plane-3 current allowed at the rational point:
           the top) or "0" (allowed without it, so that y = 0 there: the charm of vacuum V).
 `Patch`   the integrand for one ordering of the twist fields. `integral` y / g_st^3 alpha' x 4 pi^2.
-`slope`   d y / d M at the rational point, for the modulus and for its conjugate (must be 0).
+`Slope`   d y / d M at the rational point, for the modulus and for its conjugate (must be 0).
+`four`    the same for four twisted fields: masses, down and lepton couplings, the source of V.
+`main`    the numbers of reports/charm-s5c.md, saved in data/e6_charm_s5c.json (10 minutes).
+Checks: the six orderings of the twist fields fit (T, S) with and without moduli; the rational point
+gives back the integral of e6_top_s5c.py; the conjugate slopes vanish; finite boosts and slopes
+agree; four-field terms do not depend on which boson carries the current.
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts:agents/opus-5.5-high/exotics python FILE ...
+     ORB5.pkl FIELDS.pkl HAM.pkl [--save]        (the caches of e6_top_s5c.py)
 """
 
 import itertools
@@ -83,7 +90,6 @@ class Config(dict):
         odd = [0, 1, 3, 4]
         assert f[e].a == 2 and all(f[i].a % 2 for i in odd)
         lam = {i: weight(f[i]) for i in range(5)}
-        assert not flat(lam[e]).any() or abs(flat(lam[e])).max() < 1e-9 or True
         if kind == "J":
             t = t5.tables(lat, f, last=())
             left, right, coef = t["left"], t["right"], t["coefficient"]
@@ -110,9 +116,8 @@ class Config(dict):
                           "right": right, "theta": {k: [(0., 0., 1.)] for k in self.terms}})
         self.boost(np.zeros((8, 2)))
 
-    def boost(self, b, weights=None):
-        """Lattice sums at the modulus b (8 x 2, orthonormal frames of N and plane 3).
-        weights(n, p): replaces the inserted momentum (used by `slope`)."""
+    def boost(self, b):
+        """Lattice sums at the modulus b (8 x 2, orthonormal frames of N and plane 3)."""
         out = expm(np.block([[np.zeros((8, 8)), b], [b.T, np.zeros((2, 2))]]))
         self.sums = {}
         for perm, (n, s, k, p, chi) in self.terms.items():
@@ -331,3 +336,139 @@ def four(lat, frame, f, n=(12, 24), cut=12.1, pcut=16., at=3):
                 size = abs(PI * np.exp(x + x1 + 4 * l3)) ** 2
                 total = total + phase[z] * wa * wb * 3 / (1 - s) * size * got
     return kind, total, err
+
+
+# ------------------------------------------------------------------ vacuum V
+FOUR = {"source of V": (99, 35, 58, 137), "Hu142 L31": (142, 31, 63, 74),
+        "Hu203 L31": (203, 31, 28, 63), "Hu83 L40": (83, 40, 58, 137),
+        "D18 d67": (18, 67, 58, 137), "Q124 d81 L33": (124, 81, 33, 74),
+        "Q195 d81 L33": (195, 81, 33, 28), "L17 e193 L33": (17, 193, 33, 28),
+        "L17 e201 L33": (17, 201, 33, 74)}
+TOP, CHARM = (124, 147, 107, 35, 137), (195, 159, 107, 35, 137)
+
+
+def frame_of(lat, st, point):
+    """Orthonormal frame of N, and basis (4 x 8) of the moduli that keep colour, weak and Higgs."""
+    e = np.linalg.inv(np.linalg.cholesky(lat.gn)) @ lat.n
+
+    def vec(a, q, p):
+        size = 2 - np.array(q) @ lat.gi @ np.array(q) / 36
+        v = next(y for y in lat.coset(lat.lift(a, q, p), size + 1e-3)
+                 if abs(y @ lat.gram @ y - size) < 1e-6)
+        return v @ lat.gram @ e.T
+    roots = [*st.roots[point.rule[1]], point.rule[3]]
+    zero = [t5.Fr(0)] * 6
+    keep = [vec(0, tuple(round(6 * x) for x in np.array(r)), zero) for r in roots]
+    h = point.fields[TOP[2]]
+    keep.append(vec(h.a, h.q, h.p))
+    return e, np.linalg.svd(np.array(keep))[2][4:], vec
+
+
+def boost(z):
+    """Real boost of the holomorphic modulus z (its canonical field is sqrt(2) z / (g_st
+    sqrt(alpha')); a state with N momentum n gets the mass 2 |n.z| / sqrt(alpha'))."""
+    return np.stack([z.real, -z.imag], 1) * np.sqrt(2)
+
+
+def kernel(free, *forms):
+    return np.linalg.svd(np.array([free @ x for x in forms]))[2][len(forms):].conj() @ free
+
+
+def r_orders(s5, point, on, vac):
+    """Fewest vevs of a term W and of the mass terms of the exotics, with one more neutral field."""
+    f, out = point.fields, {}
+    pairs = {"octets, triplets of theta^0": (0, 7), "of theta^3": (182, 186), "(3, 2)": (110, 165)}
+    for k, (i, j) in pairs.items():
+        assert vac.symmetric(f[i], f[j], times=0) and not vac.symmetric()
+        out[k] = "invariant; W is not"
+    keys, got = {x.key for x in on}, {}
+    for x in vac.neutral:
+        if x.key not in keys:
+            r = s5.Rules([*on, x], 16)
+            o = [r.order(), *(r.order(f[i], f[j]) for i, j in pairs.values())]
+            assert len(set(o)) == 1                            # the masses go with W, always
+            got[str(o[0])] = got.get(str(o[0]), 0) + 1
+    out["order of W and of the three masses with one more field: number of fields"] = got
+    return out
+
+
+def main(args):
+    import pickle
+
+    import e6_model_s5 as s5
+    import e6_susy_shifts as ss
+    st = ss.Start(args[0])
+    data = pickle.loads(Path(args[1]).read_bytes())["S5c"]
+    ham = next(v[1] for k, v in pickle.loads(Path(args[2]).read_bytes()).items() if k[0] == "S5c")
+    point = s5.Point(st, "S5c", data, ham)
+    f = point.fields
+    find = {(x.a, tuple(x.q), x.d): x for x in f}
+    on, mod = ([find[a, tuple(q), tuple(d)] for a, q, d in s5.VEVS[k]] for k in ("on", "modulus"))
+    lat = t5.Lattice(st)
+    lat.gi = np.array(st.gi, float)
+    e, free, vec = frame_of(lat, st, point)
+    out = {"R symmetry": r_orders(s5, point, on, s5.Vacuum(point, on, mod))}
+    print(out, flush=True)
+
+    def pick(ids):
+        return [f[i] for i in ids]
+    top, charm = (Config(lat, e, pick(i), k, 8.1, 8.) for i, k in ((TOP, "J"), (CHARM, "0")))
+    fine = Config(lat, e, pick(TOP), "J", 12.1, 14.)
+    out["top, rational point: I, closure of the patches"] = [
+        abs(integral(fine, (6, 24, 24, 16))), t5.patches(fine)[1]]
+    big = Config(lat, e, pick(CHARM), "0", 12.1, 16.)
+    big.probe = (free[0], np.eye(2)[1])
+    s = free.T @ (free @ integral(big, (6, 14, 14, 10), kind=Slope))
+    c0 = s[:, 1]
+    out["charm slope: |conjugate|, |holomorphic|"] = np.linalg.norm(s, axis=0).tolist()
+    forms = {}
+    for k, ids in FOUR.items():
+        got = four(lat, e, pick(ids)) or four(lat, e, pick(ids), at=2)
+        if got[0] == "J":
+            out[k] = {"I": abs(got[1]), "closure": got[2]}
+        else:
+            v = free.T @ (free @ got[1])
+            forms[k] = v[:, 1]
+            out[k] = {"slope: |conjugate|, |holomorphic|": np.linalg.norm(v, axis=0).tolist(),
+                      "closure": got[2]}
+        print(k, out[k], flush=True)
+    ell, i0 = forms["source of V"], 78.2861
+    flat_, plane = kernel(free, ell), kernel(free, ell, c0)
+    w = max((x - x @ plane.conj().T @ plane for x in flat_), key=np.linalg.norm)
+    w = w / np.linalg.norm(w)                        # the only direction with l = 0 and charm != 0
+    out["(y_c / y_t) / |zeta|, l = 0"] = abs(c0 @ w) / i0
+    rat, have, mass = s5.Point(st, "S5c", data), {(x.a, x.q) for x in f}, {}
+    for x in rat.fields:
+        if (x.a, x.q) not in have and x.a % 2 == 0:
+            n = vec(x.a, x.q, x.p)
+            k = (f"theta^{x.a}, colour {x.colour != (0, 0)}, 2 T3 {abs(x.t3)}, 6 Y {abs(x.y)}, "
+                 f"mass / |zeta| {2 * abs(n @ w):.2f}, "
+                 f"on the plane {np.linalg.norm(plane @ n):.2f}")
+            mass[k] = mass.get(k, 0) + 1
+    out["states of the rational point that zeta lifts (units 1 / sqrt(alpha'))"] = mass
+    rng, rows, q = np.random.default_rng(3), {}, (4, 10, 10, 8)
+    base = abs(integral(top, q))
+    for tag, basis in (("l = 0", flat_), ("l = 0 and charm = 0", plane)):
+        for _ in range(6):
+            u = (rng.normal(size=len(basis)) + 1j * rng.normal(size=len(basis))) @ basis
+            u /= np.linalg.norm(u)
+            for r in (.1, .2, .3):
+                b = boost(r * u)
+                rows.setdefault(f"{tag}, |z| = {r}", []).append([
+                    abs(integral(top.boost(b), q)) / base, abs(integral(charm.boost(b), q)) / base,
+                    r * abs(c0 @ u) / i0])
+        print(tag, rows, flush=True)
+    out["[y_t / y_t(0), y_c / y_t(0), linear formula]"] = rows
+    z = plane[0]
+    out["(y_b / y_tau) / |z| on the plane, exchange part"] = float(np.sqrt(sum(
+        abs(forms[k] @ z) ** 2 for k in ("Q124 d81 L33", "Q195 d81 L33"))) / out["L17 e193 L33"][
+            "I"])
+    out = json.loads(json.dumps(out, default=float), parse_float=lambda x: float(f"{float(x):.4g}"))
+    print(json.dumps(out, indent=1))
+    if "--save" in args:
+        DATA.write_text(json.dumps(out, indent=1) + "\n")
+
+
+DATA = Path(__file__).resolve().parents[1] / "data" / "e6_charm_s5c.json"
+if __name__ == "__main__":
+    main(sys.argv[1:])

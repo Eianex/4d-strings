@@ -1,0 +1,128 @@
+{
+ "P": [
+  {
+   "weak factor": "SU(2)",
+   "fields": "brane",
+   "neutral": 45,
+   "D-flat": 42,
+   "break the factor": 0,
+   "both": 0,
+   "U(1) left with Y": 2,
+   "readings": 4
+  },
+  {
+   "weak factor": "SU(2)",
+   "fields": "brane and bulk",
+   "neutral": 77,
+   "D-flat": 77,
+   "break the factor": 0,
+   "both": 0,
+   "U(1) left with Y": 1,
+   "readings": 4
+  },
+  {
+   "weak factor": "SU(3)",
+   "fields": "brane",
+   "neutral": 43,
+   "D-flat": 37,
+   "break the factor": 6,
+   "both": 0,
+   "U(1) left with Y": 3,
+   "readings": 6
+  },
+  {
+   "weak factor": "SU(3)",
+   "fields": "brane",
+   "neutral": 45,
+   "D-flat": 42,
+   "break the factor": 8,
+   "both": 5,
+   "U(1) left with Y": 2,
+   "readings": 12
+  },
+  {
+   "weak factor": "SU(3)",
+   "fields": "brane and bulk",
+   "neutral": 71,
+   "D-flat": 65,
+   "break the factor": 6,
+   "both": 0,
+   "U(1) left with Y": 2,
+   "readings": 6
+  },
+  {
+   "weak factor": "SU(3)",
+   "fields": "brane and bulk",
+   "neutral": 73,
+   "D-flat": 73,
+   "break the factor": 8,
+   "both": 8,
+   "U(1) left with Y": 1,
+   "readings": 12
+  }
+ ],
+ "P2": [
+  {
+   "weak factor": "SU(3)",
+   "fields": "brane",
+   "neutral": 39,
+   "D-flat": 33,
+   "break the factor": 6,
+   "both": 0,
+   "U(1) left with Y": 3,
+   "readings": 18
+  },
+  {
+   "weak factor": "SU(3)",
+   "fields": "brane and bulk",
+   "neutral": 67,
+   "D-flat": 61,
+   "break the factor": 6,
+   "both": 0,
+   "U(1) left with Y": 2,
+   "readings": 18
+  }
+ ],
+ "P3": [
+  {
+   "weak factor": "SU(3)",
+   "fields": "brane",
+   "neutral": 43,
+   "D-flat": 37,
+   "break the factor": 6,
+   "both": 0,
+   "U(1) left with Y": 3,
+   "readings": 6
+  },
+  {
+   "weak factor": "SU(3)",
+   "fields": "brane",
+   "neutral": 45,
+   "D-flat": 42,
+   "break the factor": 8,
+   "both": 5,
+   "U(1) left with Y": 2,
+   "readings": 12
+  },
+  {
+   "weak factor": "SU(3)",
+   "fields": "brane and bulk",
+   "neutral": 71,
+   "D-flat": 65,
+   "break the factor": 6,
+   "both": 0,
+   "U(1) left with Y": 2,
+   "readings": 6
+  },
+  {
+   "weak factor": "SU(3)",
+   "fields": "brane and bulk",
+   "neutral": 73,
+   "D-flat": 73,
+   "break the factor": 8,
+   "both": 8,
+   "U(1) left with Y": 1,
+   "readings": 12
+  }
+ ]
+}

@@ -108,10 +108,9 @@ class Soft:
 
     def sources(self):
         s, z, f = self.s, 0, 0
-        for x in s.S:
+        for x in s.S:                           # chiral at the first end: r_2 + r_3 < 0, r_4 = 0
             r = x["L"][20:] / 36
-            untwisted = x["a"] == 0 and np.abs(r).sum() == 1 and r[2] == 0 and r.sum() < 0
-            if untwisted or x["k"] == (4, 0):
+            if x["a"] % 2 == 0 and abs(r[2]) < 1e-9 and r.sum() < 0:
                 z = z + x["q"]
         for x in s.F:
             if x["a"] % 2 == 0:

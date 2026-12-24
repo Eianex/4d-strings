@@ -6,7 +6,8 @@ directions only). Mixed-integer program of z3xz6_vacua.py: D = 0 with the Fayet-
 one light Higgs pair (zero block), masses by matching (upper bounds). Condition on F, up to degree KW of W:
   strict  no term of W or dW made of vevs;
   R       no term of W; every F equation has no or at least two terms of nearly equal degree;
-  weak    only the second half of R.
+  RC      R and not more F equations than D-flat moduli;
+  weak    only the second half of R;   none    no condition on F.
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE MODE KW KM LIMIT [NEED] [TOTAL]
      NEED like "D d=10;E e=7"
 """
@@ -106,14 +107,16 @@ def main(mode="strict", kw=6, km=5, limit=100, need="", total=0, deep=0):
     print("even", len(e.ids), "W by degree", count, "minimal clauses", len(bad), "full", e.full, round(time.time() - t0),
           "s", flush=True)
     p = vc.Program(mo, bad if mode == "strict" else [], e.tab, {})
-    if mode == "R":
+    if mode in ("R", "RC"):
         full = set()
         for k in range(3, kw + 1):
             full.update(frozenset(r) for r in mo.find((), k).tolist())
         for x in vc.least(full):
             p.add({i: 1 for i in x}, -np.inf, len(x) - 1)
-    if mode in ("R", "weak"):
-        p.cancel(der)
+    if mode in ("R", "RC", "weak"):
+        p.cancel(der, mode == "RC")
+    if mode == "RC":                    # equations off the set <= D-flat moduli = |A| - 11
+        p.add({y: 1 for y in p.eqs} | {i: -1 for i in range(p.n)}, -np.inf, -11)
     p.light_higgs(e.tab["H H"])
     p.add({v: 1 for v in p.of["H H"]}, len(e.hu) - 1, len(e.hu) - 1)
     if 121 in [e.m.sets()["Hu-"][i] for i in e.hu]:                    # the cubic H_u is part of the light one

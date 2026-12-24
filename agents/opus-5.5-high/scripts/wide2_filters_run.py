@@ -3,8 +3,10 @@
 
 `list TREE WIDE2.json`   adds the models of wide2.json (key, case, 432 h, 432 s, frame, order, torsion: nothing else is used) to TREE/data/a2cubed_wide.json,
                          where TREE is an extracted copy of agents/opus-5.5-high of a2cubed-filters-91 @ 34390695.
-`run TREE MODULE ARGS`   runs TREE/scripts/MODULE.py main(*ARGS); the process stops itself above 200 MB.
+`run TREE MODULE ARGS`   runs TREE/scripts/MODULE.py main(*ARGS), or MODULE:FUNCTION; the process stops itself above 200 MB.
 `same A.json B.json KEYS` control: entry by entry equality with the published table, computing time apart.
+                         Before it, replace TREE/scripts/a2cubed_51_neutrinos_scan.py by that of local-other-torsions @ cb8b516c (which of Q and its conjugate is Q, by net number);
+                         a2cubed_alist_ceiling.py @ a6fda64d must also be in TREE/scripts for the ceiling. PYTHONPATH: TREE/scripts, src and this directory.
 `twins NEW.json OLD.json` entries with the same signature (fine label, cubic couplings, characters), as count() of a2cubed_filters_all.py.
 """
 
@@ -53,7 +55,8 @@ def make(tree, wide2):
 def run(tree, module, *args):
     sys.path.insert(0, str(Path(tree) / "scripts"))
     guard()
-    importlib.import_module(module).main(*args)
+    name, _, fun = module.partition(":")
+    getattr(importlib.import_module(name), fun or "main")(*args)
     import a2cubed_check_models as cm
 
     print(f"{cm.memory():.0f} MB at the end")

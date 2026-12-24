@@ -8,20 +8,20 @@ cubic top                                     {'all': 23, '78': 0, '91': 23, 'di
 Z3 with D = 0                                 {'all': 3, '78': 0, '91': 3, 'distinct': 3}
 Z3 with D = 0 and top                         {'all': 3, '78': 0, '91': 3, 'distinct': 3}
 Z3 with D = 0 and forces                      {'all': 3, '78': 0, '91': 3, 'distinct': 3}
-parity with D = 0                             {'all': 21, '78': 0, '91': 21, 'distinct': 21}
-parity with D = 0 and top                     {'all': 19, '78': 0, '91': 19, 'distinct': 19}
-parity with D = 0 and forces                  {'all': 21, '78': 0, '91': 21, 'distinct': 21}
+parity with D = 0                             {'all': 25, '78': 0, '91': 25, 'distinct': 25}
+parity with D = 0 and top                     {'all': 22, '78': 0, '91': 22, 'distinct': 22}
+parity with D = 0 and forces                  {'all': 25, '78': 0, '91': 25, 'distinct': 25}
 (a)                                           {'all': 3, '78': 0, '91': 3, 'distinct': 3}
 (a) without light vector                      {'all': 3, '78': 0, '91': 3, 'distinct': 3}
-(b)                                           {'all': 16, '78': 0, '91': 16, 'distinct': 16}
-(b) without light vector                      {'all': 16, '78': 0, '91': 16, 'distinct': 16}
+(b)                                           {'all': 19, '78': 0, '91': 19, 'distinct': 19}
+(b) without light vector                      {'all': 19, '78': 0, '91': 19, 'distinct': 19}
 (b) 4 chosen or fewer, no light vector        {'all': 10, '78': 0, '91': 10, 'distinct': 10}
 (b) 4 chosen or fewer                         {'all': 10, '78': 0, '91': 10, 'distinct': 10}
 a chosen masses: [((2, ''), 3)]
    E62FC0CF2572 [2, False, 1000000000000.0] pairs 12 [('B+L-2Y', 3, 36, [1.26], 0)]
    F7127FEAD9A5 [2, False, 1000000000000.0] pairs 14 [('B+L-2Y', 21, 8, [1.26], 0), ('B+L-2Y', 3, 4, [1.26], 0)]
    5FFD60EB0115 [2, False, 100000000000000.0] pairs 20 [('baryon triality', 27, 2, [1.122], 2)]
-b chosen masses: [((2, ''), 10), ((6, ''), 6)]
+b chosen masses: [((2, ''), 10), ((6, ''), 9)]
    0EF54B38C4FD [2, False, 100000000000000.0] pairs 13 [('matter parity', 0, 18, [1.122], 18)]
    F73D172E8E3C [2, False, 100000000000000.0] pairs 13 [('matter parity', 0, 27, [1.122], 27)]
    28873897220C [2, False, 100000000000000.0] pairs 15 [('matter parity', 0, 17, [1.122], 0)]
@@ -32,8 +32,11 @@ b chosen masses: [((2, ''), 10), ((6, ''), 6)]
    w409327232926 [2, False, 100000000000000.0] pairs 20 [('matter parity', 0, 53, [1.122], 8)]
    20C9CC39830A [2, False, 100000000000000.0] pairs 20 [('matter parity', 0, 26, [1.0], 18)]
    5408EEF5DD3F [2, False, 100000000000000.0] pairs 25 [('matter parity', 0, 96, [1.26], 0)]
+   8B472DC2E2D0 [6, False, 10000000000.0] pairs 13 [('matter parity', 0, 8, [1.122], 0)]
    0E4A9E438578 [6, False, 1000000000000.0] pairs 14 [('matter parity', 0, 19, [1.26], 17)]
    2E482585A07C [6, False, 1000000000000.0] pairs 14 [('matter parity', 0, 32, [1.26], 12)]
+   3F54F075AE7B [6, False, 100000000000000.0] pairs 15 [('matter parity', 0, 30, [1.122], 0)]
+   E905E3E2F977 [6, False, 100000000000000.0] pairs 16 [('matter parity', 0, 24, [1.26], 24)]
    673A66BDD724 [6, False, 1000000000000.0] pairs 18 [('matter parity', 0, 45, [1.0], 0)]
    A2875013B181 [6, False, 10000000000.0] pairs 18 [('matter parity', 0, 31, [1.122], 31)]
    2A7FED02C057 [6, False, 1000000000000.0] pairs 19 [('matter parity', 0, 96, [1.26], 72)]

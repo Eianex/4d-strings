@@ -130,14 +130,17 @@ def check(point, model, on, hs, ls):
     o, a, m = sv.Oracle(model), frozenset(on), model.m
     g, _ = s5.matter(point)
     (q, d, y1), (lp, e, y2) = g["Q d L"], g["L e L"]
+
+    def orders(*x):
+        return np.asarray(o.matrix(*x)).tolist()
     neq, rk, bad = sv.solvable(model, a, K)
     out = {"on": sorted(a), "rank": int(np.linalg.matrix_rank(model.q[sorted(a)])),
            "W, U(1)_R broken": sv.breaking(o, a), "F equations": neq, "their rank": rk,
            "circuit": bad, "Higgs parity": [hs, ls]}
-    out |= {f"{s} {t}": o.matrix(m[s], ys, a) for (s, t), ys in model.flip.items()}
-    return s5.plain(out | {"up": [o.matrix(m["Q"], m["u"], a, model.lower[i]) for i in hs],
-                           "down": [o.matrix(q, d, a, y1[j]) for j in ls],
-                           "lepton": [o.matrix(lp, e, a, y2[j]) for j in ls]})
+    out |= {f"{s} {t}": orders(m[s], ys, a) for (s, t), ys in model.flip.items()}
+    return s5.plain(out | {"up": [orders(m["Q"], m["u"], a, model.lower[i]) for i in hs],
+                           "down": [orders(q, d, a, y1[j]) for j in ls],
+                           "lepton": [orders(lp, e, a, y2[j]) for j in ls]})
 
 
 def effective(rec, size=.3, draws=25):
@@ -176,7 +179,7 @@ def effective(rec, size=.3, draws=25):
             z = np.tensordot(l1, draw(rec["lepton"], rng), 1)[:, el]
             out["lepton"].append(best(np.einsum("ab,cbe->cae", l0, z)))
     return {"light pairs: D d, H L of the other parity, Higgs": [len(dd), len(h0), len(h1)]} | {
-        k: np.median(v, 0).round(6).tolist() for k, v in out.items() if v}
+        f"size {k}": np.median(v, 0).round(6).tolist() for k, v in out.items() if v}
 
 
 def hidden_parity(point, odd):
@@ -231,7 +234,8 @@ def search(s, seconds):
                 if not rec["circuit"]:
                     recs.append(rec | effective(rec))
             recs = sorted((r for r in recs if r[key][2] == 1), key=lambda r: (
-                sum(r[key]), -sum(x > 1e-9 for k in ("up", "down", "lepton") for x in r[k])))
+                sum(r[key]), -sum(x > 1e-9 for k in ("up", "down", "lepton")
+                                 for x in r[f"size {k}"])))
             yield s5.plain({"point": name, "parity keeps": len(on), "sets met": len(found),
                             "hidden matter (sector, parity)": hidden_parity(p, odd),
                             "best sets with one Higgs pair": recs[:2]})

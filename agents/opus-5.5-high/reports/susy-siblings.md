@@ -1,6 +1,6 @@
 # Hermanos supersimétricos de S5c: hay dos mejores en lo que falla S5c, y ninguno es mejor en todo
 
-Tarea `susy-siblings`, opus-5.5-high (Opus 5.6), 23 de diciembre de 2026.
+Tarea `susy-siblings`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026.
 
 «Vev» es el valor de un campo en el vacío. «Orden n» es un término con n vevs; orden 0 es un acoplo cúbico. W es el superpotencial. F = 0 y D = 0 son las condiciones para que el vacío no rompa la supersimetría. Un «par» es un D–dᶜ o un H_u–L de sobra. X es el par exótico (3,2) con |6Y| = 5. m_S es la masa común de las superpartículas. Los hermanos se citan como (red, modelo), con los números de `data/e6_siblings.json`. S5c pertenece a la clase (6, 0).
 
@@ -33,7 +33,7 @@ Tarea `susy-siblings`, opus-5.5-high (Opus 5.6), 23 de diciembre de 2026.
 | familias down y de leptones con masa | hasta 3 | 1 | **3** |
 | 1/α a 5·10¹⁷ GeV con los ligeros a 10¹⁰ GeV, un lazo | ver `s5c-decision` | **28,3; 30,5; 29,1** | 13,1; 16,4; 12,2 |
 
-(1, 0) está medido en el punto del toro donde un doblete de Higgs de θ⁴ pierde su triplete. Allí hay dos H–L más, y también pesan. En el punto genérico no queda ningún Higgs ligero en los vacíos encontrados.
+(1, 0) está medido en el punto del toro donde un doblete de Higgs de θ⁴ pierde su triplete. Allí hay dos H–L más, y también pesan. En el punto genérico los vacíos encontrados, o no tienen Higgs ligero, o dejan el bottom sin masa y dos D–dᶜ ligeros. Ahí el top sale a orden 2.
 
 ## 3. El censo
 
@@ -74,16 +74,16 @@ He construido la red completa y el espectro de (1, 0), (3, 7), (3, 8), (4, 1), (
 
 ### (1, 0)
 
-Vacío {1, 7, 13, 14, 16, 17, 19, 20, 22, 23, 27, 28, 31–35}, uno de seis iguales en calidad:
+Vacío {0, 5, 7, 11, 14, 16, 18, 22, 24, 26, 27, 30, 31, 32, 34, 35, 37}. Con otro etiquetado encontré seis de la misma calidad:
 
 | con vevs 0,3 y coeficientes al azar | valor |
 |---|---|
 | ecuaciones F; campos libres | 8; 8 |
 | W; simetría R | cero; exacta a todos los órdenes |
-| pares D–dᶜ | 10⁻³ y 4·10⁻⁵ |
-| pares H–L | 0,2; 3·10⁻³; 7·10⁻⁵ |
-| up | 0,012; 0,006; 0 |
-| down; leptones | 0,66; 0; 0 y 0,93; 0; 0 |
+| pares D–dᶜ | 10⁻³ y 5·10⁻⁵ |
+| pares H–L | 0,2; 4·10⁻³; 6·10⁻⁵ |
+| up | 0,014; 0,007; 0 |
+| down; leptones | 0,76; 0; 0 y 0,71; 0; 0 |
 | masa del Higgs por W | prohibida a todos los órdenes |
 
 * **El top.** Con vevs de 0,45 llega a 0,06. Hace falta alrededor de 0,5.
@@ -93,17 +93,17 @@ Vacío {1, 7, 13, 14, 16, 17, 19, 20, 22, 23, 27, 28, 31–35}, uno de seis igua
 
 ### (3, 0)
 
-Mejor vacío, {1, 7, 10, 13, 16, 20, 24, 27, 30, 32, 35, 41, 42, 43}:
+Uno de los dos mejores vacíos del punto genérico, {2, 9, 10, 12, 14, 21, 23, 27, 28, 29, 31, 32, 42, 43}:
 
 | con vevs 0,3 y coeficientes al azar | valor |
 |---|---|
 | ecuaciones F; campos libres | 4; 5 |
-| up | 0,51; 0,28; 0 |
-| down | 0,35; 0,06; 2·10⁻⁴ |
-| leptones | 0,23; 0,016; 5·10⁻⁴ |
-| pares pesados D–dᶜ | 0,07; 7·10⁻⁴; queda uno ligero |
+| up | 0,45; 0,24; 0 |
+| down | 0,30; 0,04; 3·10⁻⁴ |
+| leptones | 0,33; 0,026; 4·10⁻⁴ |
+| pares pesados D–dᶜ | 0,06; 8·10⁻⁴; queda uno ligero |
 
-* **Hay vacíos sin ninguna ecuación F.** Por ejemplo {3, 13, 20, 24, 27, 30, 32, 35, 41, 42, 43}. Basta con D = 0. Tienen masa dos familias down.
+* **Hay vacíos sin ninguna ecuación F.** Por ejemplo {6, 10, 12, 14, 18, 19, 21, 23, 35, 38, 40}, en un punto con un doblete más. Basta con D = 0. Tienen masa dos familias down.
 * **El charm es demasiado pesado** frente al top: 0,5 en vez de 0,003. El quark up queda sin masa.
 * **También pueden pesar todos los pares** en otros vacíos, pero entonces pesa también el Higgs. De 75 vacíos, ninguno tiene los tres D–dᶜ pesados y un Higgs ligero.
 * **El par oculto es impar** en las cuatro paridades. Su condensado rompe la paridad de materia, igual que en V18.
@@ -112,10 +112,20 @@ Mejor vacío, {1, 7, 10, 13, 16, 20, 24, 27, 30, 32, 35, 41, 42, 43}:
 
 En la clase (6, 0) sale un vacío exacto con **solo un D–dᶜ, un H–L y X ligeros**, 13 ecuaciones F y 13 campos libres sin circuitos. V20, V18 y V12 dejaban de 4 a 6 pares. Concuerda con los 96 conjuntos de `s5c-decision`. *Symbolic.* No he revisado aquí las condiciones del espejo, que pueden atar coeficientes y quitarle soluciones.
 
-@@REST@@
+## 6. Otros hermanos mirados y lo que falta
+
+| modelo | extras en el punto genérico | resultado |
+|---|---|---|
+| (3, 16) | 3 D–dᶜ, 3 H–L, un Q, un u y un e de más; un octeto | al menos 2 D–dᶜ ligeros y 2 Higgs, en 2 puntos |
+| (3, 1), (3, 2) | 4 y 4; un octeto y un triplete; sin exóticos | al menos 2 D–dᶜ ligeros y 2 Higgs, solo en el punto genérico |
+| (3, 11), (3, 12) | 3 y 4, o 4 y 4, y dos e de más | ninguna paridad de materia deja solo la hipercarga con D = 0 |
+
+Con la clase de S5c son **11 modelos con espectro completo** de 71. En (3, 7), (3, 8) y (4, 1) conozco las reglas a cada orden; vacíos solo he buscado en (3, 7). Los otros 60 tienen solo el contenido de θ y θ³ y la simetría de cargas. (2, 1) y (10, 1) tienen el mismo contenido de familias y pares que (3, 0), y son los siguientes candidatos naturales. Cada modelo cuesta entre 5 y 60 minutos, así que los 60 pasan del límite de 2 horas y no los he lanzado.
+
 
 ## 7. Límites
 
+* **Repetición.** Los vacíos se han buscado dos veces, con puntos racionales y etiquetas distintos y con otra versión del código. Las dos dan los mismos pares ligeros y los mismos órdenes. Los números de campo valen solo para `data/e6_siblings_vacua.json`.
 * **Coeficientes genéricos.** No he calculado ninguna amplitud. Los rangos son máximos. En estos modelos no hay simetría de cargas que ate coeficientes, pero no excluyo otras relaciones.
 * **La búsqueda de vacíos no es exhaustiva.** Es un recorrido al azar. En (1, 0) dos semillas dan las mismas dos familias de diez vacíos cada una. «Imposible» solo está probado en S5c.
 * **No he resuelto las ecuaciones F** con números, ni he fijado los módulos.

@@ -361,7 +361,10 @@ def load(folder, keys=()):
     every = {(k, i): m for k, c in enumerate(census) for i, m in enumerate(c["three families"])}
     least = min(map(extra, every.values()))
     for k in keys or [k for k, m in every.items() if extra(m) == least]:
-        yield k, Sibling(orb5, ls[k[0]], census[k[0]], every[k])
+        file = folder / f"sibling_{k[0]}_{k[1]}.pkl"
+        if not file.exists():
+            file.write_bytes(pickle.dumps(Sibling(orb5, ls[k[0]], census[k[0]], every[k])))
+        yield k, pickle.loads(file.read_bytes())
 
 
 def main():

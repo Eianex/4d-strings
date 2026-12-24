@@ -164,14 +164,14 @@ class Anneal:
             ent, sup = [], []
             for (i, x), (j, y) in itertools.product(enumerate(rows), enumerate(cols)):
                 a, b = i < na, j < nb
-                for n, l in enumerate(hds if a and b and name != "up" else [None]):
-                    g = f(x, y, a, b, l)
+                for n, hd in enumerate(hds if a and b and name != "up" else [None]):
+                    g = f(x, y, a, b, hd)
                     if g is None:
                         continue
                     for _, m in terms(*g):
                         z = np.zeros(nv, bool)
                         z[list(m)] = True
-                        ent.append((i, j, n if l is not None else -1))
+                        ent.append((i, j, n if hd is not None else -1))
                         sup.append(z)
             size = len(cols) - st.eaten[t]
             self.yuk.append((name, len(rows), len(cols), size, np.array(ent, int).reshape(-1, 3), np.array(sup, bool).reshape(-1, nv)))
@@ -256,7 +256,7 @@ class Anneal:
                 continue
             c2, od2, f2 = self.cost(new)
             if c2 <= c or self.rng.random() < np.exp((c - c2) / T):
-                now, c, od, f = new, c2, od2, f2
+                now, c, od = new, c2, od2
                 key = str(sorted((rt.name(t), k) for t, k in od.items()))
                 if c < 0.5 and key not in self.best:
                     self.best[key] = c, now, od

@@ -313,7 +313,7 @@ def main(defs, out, seconds, seeds, *models):
         st = rt.Study(rf.load(defs, row, o, tor))
         st.content()
         up = st.up()
-        cov, seen, stat = Cover(st), {}, Counter()
+        cov, seen = Cover(st), {}
         rec = {"model": m, "H_u": {}}
         rng = np.random.default_rng(7)
         a = cov.solve(None, light=False, seconds=float(seconds))

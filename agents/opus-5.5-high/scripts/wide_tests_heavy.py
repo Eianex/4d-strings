@@ -20,7 +20,7 @@ UNIT = 1.4e18  # GeV
 TYPE = {v: k for k, v in rt.NAME.items()} | {"6": (2, 0, 0, -2)}
 
 
-def miss(orders, chosen, ms_susy, emin=0.05, cells=np.arange(6.0, 25, 2.0), low=(), unit=UNIT):
+def miss(orders, chosen, ms_susy, emin=0.05, cells=tuple(range(6, 25, 2)), low=(), unit=UNIT):
     """(least miss, point). orders: natural copies {type: [k]}; chosen: tuple of types; ms_susy: a number or several to choose from."""
     if not np.isscalar(ms_susy):
         return min((miss(orders, chosen, m, emin, cells, low, unit) for m in ms_susy), key=lambda b: b[0])

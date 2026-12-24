@@ -38,3 +38,20 @@ Con tres o cuatro copias: «alternativa», no mejor. Los que sobrevivan se compa
 (a) QQQL y uude también por intercambio de tripletes, A M⁻¹ B, no solo como término directo; (b) H_u protegido a todo orden junto con matrices up, down y de leptones de rango 3 en el mismo conjunto;
 (c) el bottom por debajo del top por orden de las reglas; (d) solo para supervivientes, F = 0 con la prueba de independencia de `a2cubed_anneal.py`.
 También se añaden los 18 contenidos nuevos de la lista final de a2cubed-wide (294ba129), detrás de los 37, primero los de menos pares. Las cinco pruebas y la P no cambian.
+
+## Criterio para revisar el vacío andado de 551D40AD725A (escrito antes de calcular)
+
+Encargo posterior: revisar con mis programas el punto de `a2cubed-filters-91` @ 38d23f96 (`a2cubed_filters_walks.json`, parcial). Antes de escribir esto he leído los números que da su autor, pero no he calculado nada con ese punto.
+Unidades 1/√α′ = 1,4·10¹⁸ GeV. «Orden» es el grado de W o el número de vevs. Los coeficientes de W son los de su semilla; los míos solo entran en grados más altos, masas y Yukawas.
+
+| prueba | pasa si |
+|---|---|
+| C1. F = 0 | la lista de términos de W hasta grado 6 coincide con la de mi buscador, y |F| < 10⁻⁹ en **todos** los campos neutros, también los apagados. Aparte: al añadir el grado 7, resolviendo desde el mismo punto y sin andar, V < 10⁻¹⁸ con vevs que se mueven menos de 0,02 y C3 a C5 sin cambiar |
+| C2. D = 0 | |D| < 10⁻⁹ en la parte de Cartan y en todas las raíces ocultas |
+| C3. H_u del top | (a) hay un vector y como en la prueba P para los vevs mayores que 10⁻⁸; (b) si no lo hay, μ ≤ 10⁻⁸ (10¹⁰ GeV), con peso ≥ 0,3 del H_u cúbico en el doblete ligero |
+| C4. Yukawas | los tres rangos son 3 (menor valor > 10⁻¹⁰) y, aparte, top ≥ 0,3 |
+| C5. Pares | ninguna copia por debajo de 10⁻¹⁰; aparte, tripletes ≥ 10¹⁶ GeV |
+| C6. Protón | QQQL y uude por intercambio de tripletes ausentes; si no, se da el mayor coeficiente y se compara con 10⁻⁷ en unidades de 1/M_s |
+| C7. Fuerzas | fallo ≤ 0,5 con dos masas elegidas o menos, y las demás en el valor que da el punto; se dice qué eps permite D = 0 |
+
+El punto **es un vacío** si pasan C1 y C2. **Rescata** a 551D40AD725A como alternativa al 28 si pasan todas. Se usan seis tiradas de coeficientes y vale la mediana. No se andan más vacíos: los que yo tenía a medias quedan guardados y se comparan.

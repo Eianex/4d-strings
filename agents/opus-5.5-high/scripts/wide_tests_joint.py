@@ -38,7 +38,7 @@ def main(defs, out, seconds, *models):
             h = st.H[i]
             r = {}
 
-            def ask(need, h=h, **kw):
+            def ask(need, h=h, cov=cov, **kw):
                 a, on, _ = cov.solve(h, 0, float(seconds), first=True, masses=bool(need), need=need, **kw)
                 return "yes" if on else ANS.get(a, "time")
 

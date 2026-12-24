@@ -111,8 +111,8 @@ def solve(st, cov, h, seconds, terms=None, want=("up", "down", "lepton"), delta=
         add([*y, s[k]], [*col[k], -m], -m, np.inf)
         add([x[k], s[k]], [1, -1], 0, np.inf)
         add([x[k], s[k]], [1, -big], -np.inf, 0)
-    for l in st.comps(L):
-        add(y, at[h] + at[l], delta, np.inf)
+    for lep in st.comps(L):
+        add(y, at[h] + at[lep], delta, np.inf)
     for c in range(r):
         add([*x, *z], [*col[:, c], float(cov.t[c] / cov.scale[c])], 0, 0)
     by = {}
@@ -193,8 +193,8 @@ def solve(st, cov, h, seconds, terms=None, want=("up", "down", "lepton"), delta=
             a, b = i < na, j < nb
             if a and b and name != "up":
                 out = []
-                for n, l in enumerate(hds):
-                    p = f(rows[i], cols[j], a, b, l)
+                for n, lep in enumerate(hds):
+                    p = f(rows[i], cols[j], a, b, lep)
                     if p is not None and len(p) == 3 and (v := allowed(p)) is not None:
                         out.append((v, hd[n]))
                 return out

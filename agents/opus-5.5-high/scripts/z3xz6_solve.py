@@ -201,6 +201,50 @@ def analyse(e, on, kw=8, km=8, draws=3, tries=8, seed=1):
         print("   Yukawas in units of g_st, <= 6 vevs", {k: x.round(8).tolist() for k, x in yuk.items()})
 
 
+def deep(key, which, on, km=12):
+    """Only the fields of `on` have vevs: W and dW made of them by degree, and the rank of every mass
+    matrix by number of vevs, up to km (matching; the hidden SU(2) enters through vc.present)."""
+    import networkx as nx
+
+    t0, on, km = time.time(), json.loads(on), int(km)
+    c, par = vc.parities(key)
+    e = vc.Even(c, par[int(which)], 3, 1)
+    ids, g = [e.ids[i] for i in on], e.m.sets()
+    mo = vc.Monomials(e.m, (km + 1) // 2, ids)
+
+    def exists(f, k):
+        return any(vc.present(mo, f, r) for r in mo.find(f, k).tolist())
+
+    print(key, "W by degree", {k: 1 for k in range(3, km + 1) if exists((), k)})
+    low = {}
+    for i, f in enumerate(e.ids):
+        if i not in on:
+            low[i] = [k for k in range(2, km) if exists((f,), k)]
+    print("dW of the fields without vev, number of vevs", low, round(time.time() - t0), "s", flush=True)
+    odd = [x for i, x in enumerate(g["Hu+"]) if i not in e.hu], [
+        x for j, x in enumerate(g["L-"]) if j not in e.hd]
+    pairs = {"H H": ([g["Hu+"][i] for i in e.hu], [g["L-"][j] for j in e.hd]), "h l": odd,
+             "D d": (g["D"], g["d"]), "E e": (g["E"], g["e"]), **vc.fractional(e.m)}
+    for t, (a, b) in pairs.items():
+        h, col, need, out = nx.Graph(), {}, min(len(a), len(b)), {}
+        if t == "D0":                                     # antisymmetric in the copies of the doublet
+            for q in zo.lowering(e.m.f):
+                col.update({j: i for i, j in q.items() if i in a and j in b})
+                col.update({i: j for i, j in q.items() if j in a and i in b})
+            need //= 2
+        for k in range(1, km + 1):
+            for x, y in itertools.product(a, b):
+                u, w = ("r", x), ("r", col[y]) if col else ("c", y)
+                if u != w and not h.has_edge(u, w) and exists((x, y), k):
+                    h.add_edge(u, w)
+            n = len(nx.max_weight_matching(h, maxcardinality=True))
+            if n > max(out.values(), default=0):
+                out[k] = n
+            if n == need:
+                break
+        print("  ", t, "of", need, "rank by order", out, round(time.time() - t0), "s", flush=True)
+
+
 def main(key, which, on, kw=8, km=8, draws=3, tries=8):
     c, par = vc.parities(key)
     e = vc.Even(c, par[int(which)], int(kw), 1)
@@ -209,4 +253,7 @@ def main(key, which, on, kw=8, km=8, draws=3, tries=8):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:])
+    if sys.argv[1] == "deep":
+        deep(*sys.argv[2:])
+    else:
+        main(*sys.argv[1:])

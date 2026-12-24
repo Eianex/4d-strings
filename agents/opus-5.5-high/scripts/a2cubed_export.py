@@ -67,14 +67,14 @@ def main(name, on, kmax=8):
                 k = mo.lowest((i, j), kmax)
                 if k:
                     low[f"{nm[i]} {nm[j]}"] = k[0]
-        u, s, w = np.linalg.svd(so.matrix(e, mo, r, c, v, np.random.default_rng(1), min(kmax, 5)))
+        u, s, w = np.linalg.svd(so.matrix(e, mo, r, c, v, np.random.default_rng(1), min(kmax, 7)))
         rec["masses"][t] = {"rows": [nm[i] for i in r], "columns": [nm[j] for j in c], "lowest order": low,
-                            "singular values / M_s, orders <= 5": [float(f"{z:.2g}") for z in s]}
+                            "singular values / M_s, orders <= 7": [float(f"{z:.2g}") for z in s]}
         if t == "H H":
             rec["light H_u"] = {nm[i]: round(float(abs(z)), 3) for i, z in zip(r, u[:, -1], strict=True)}
             rec["light H_d"] = {nm[j]: round(float(abs(z)), 3) for j, z in zip(c, w[-1], strict=True)}
             rec["H_u of the cubic top"] = nm[m.sets()["Hu+"][m.sets()["Hu-"].index(121)]]
-        print(t, rec["masses"][t]["singular values / M_s, orders <= 5"])
+        print(t, rec["masses"][t]["singular values / M_s, orders <= 7"])
     print({k: rec[k] for k in ("light H_u", "light H_d", "H_u of the cubic top", "vevs")}, x.round(3))
     d["sets"][name] = rec
     p.write_text(json.dumps(d, indent=0) + "\n")

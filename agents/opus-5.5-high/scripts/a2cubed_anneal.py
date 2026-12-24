@@ -27,7 +27,7 @@ GAIN = {"D d": 1.0, "E e": 1.0, "six": -0.4, "W3": -0.4, "H H": 3.0, "h l": 1.0,
         "lep": 0.1}
 
 
-KH = 7                                              # no mass term for H_u(121) up to this number of vevs
+KH = 6                                              # no mass term for H_u(121) up to this number of vevs
 MU = 0.0                                            # price of each H_d that H_u(121) may pair with
 
 

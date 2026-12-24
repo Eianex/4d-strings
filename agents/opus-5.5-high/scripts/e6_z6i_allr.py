@@ -1,6 +1,6 @@
 """Steepest free neutral direction with fields of any r (k = 0): exact D-term part + smooth part
 (task z6i-stability). Smooth part: computed (K files of e6_z6i_quick) or, if missing, the estimate
-of e6_z6i_filter from the count of massless states. A copy of a charge takes the lowest computed
+of e6_z6i_filter from the count of massless states. A copy of a charge takes the lowest
 value; a cubic term between any copies of two charges forbids using both.
 The slope is given with the masses, with every mass raised by its error (0.6 computed, RMS
 estimated), and for the fields of one r. D_i from pole{ROW}.pkl or the supertrace over the massless
@@ -71,7 +71,7 @@ def main(row, short=False):
         j = np.flatnonzero((c.r0 == 0) & (full["a"] == s["a"][i]) & (full["k"] == 0) & (
             np.abs(full["q"] - s["q"][i]).max(1) < 1e-4) & (
             np.abs(full["r"] - s["r"][i]).max(1) < 1e-3))
-        x = np.mean([c(y) for y in j]) + 2 * s["q"][i] @ s["q"][i] - 1.36
+        x = min(c(y) for y in j) + 2 * s["q"][i] @ s["q"][i] - 1.36
         x = fi.FIT[a][0] * x + fi.FIT[a][1]
         return pole + x, x, fi.RMS[a]
 

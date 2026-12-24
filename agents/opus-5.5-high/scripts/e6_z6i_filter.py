@@ -19,8 +19,8 @@ import e6_z6i_rank as rk
 import e6_z6i_su4 as su
 import numpy as np
 
-FIT = [(.823, 4.057), (1.236, 2.208), (1.581, -3.236), (1.574, 2.309)]
-RMS = [5.3, 3.3, 7.3, 2.9]
+FIT = [(.823, 4.057), (1.137, 1.709), (1.45, 1.173), (1.574, 2.309)]
+RMS = [5.3, 3.6, 5.8, 2.9]
 
 
 def study(row):
@@ -32,13 +32,13 @@ def study(row):
     memo, out, known = {}, [], set()
 
     def value(i):
-        """(A, estimate), mean over the states with this charge, sector and r."""
+        """(A, estimate), lowest of the states with this charge, sector and r."""
         key = tuple(np.round(np.r_[s["q"][i], s["r"][i], s["a"][i]], 3) + 0.)
         if key not in memo:
             j = np.flatnonzero((c.r0 == 0) & (full["a"] == s["a"][i]) & (full["k"] == 0) & (
                 np.abs(full["q"] - s["q"][i]).max(1) < 1e-4) & (
                 np.abs(full["r"] - s["r"][i]).max(1) < 1e-3))
-            a = np.mean([c(x) for x in j]) + 2 * s["q"][i] @ s["q"][i] - 1.36
+            a = min(c(x) for x in j) + 2 * s["q"][i] @ s["q"][i] - 1.36
             u, v = FIT[min(s["a"][i], 6 - s["a"][i])]
             memo[key] = float(a), float(u * a + v)
         return memo[key]

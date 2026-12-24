@@ -8,7 +8,7 @@ SL(2, Z) orbits of Z(x, eta^3) and Z(x, eta): twisted left bosons, right oscilla
 over (Gamma^x)* + d fixed by eta^j, times one number lambda_j. eta^2 on the sector x is known from
 the cyclic pair, so eta is known up to a sign: the discrete torsion.
 `compare`: massless states of every sector, by charge and helicity, against the index program.
-Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE JSON [row ...]
+Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE JSON [row ...] [notach]
 """
 
 import json
@@ -30,10 +30,57 @@ from strings4d import front_a3 as fa
 HALF = Fr(1, 2)
 VT = (Fr(0), Fr(1, 6), Fr(1, 3), Fr(-1, 2))
 SECTORS = [(b, a) for a in range(2) for b in range(6)]
+SHOWN = [g for g in SECTORS if g[0] < 4]  # eta^4, eta^5 are the CPT images of eta^2, eta
 
 
-def paired(g):
-    return -g[0] % 6, g[1]
+def light_s(self):
+    """LatVec.S in blocks: same formula, bounded memory (after rank12_order2.py)."""
+    lat, dd = self.lat, self.D
+    ph0 = np.exp(2j * np.pi * np.mod((self.MU * self.NU).sum(1), dd * dd) / (dd * dd))
+    w0 = self.C * ph0 / np.sqrt(lat.det)
+    nnu = -(self.MU @ lat.G)
+    nnu_c = np.mod(nnu, dd)
+    kfl, groups, out = (nnu - nnu_c) // dd, {}, ([], [], [])
+    for j in range(len(self.C)):
+        groups.setdefault((self.NU[j].tobytes(), nnu_c[j].tobytes()), []).append(j)
+    for js in groups.values():
+        num = (self.NU[js[0]][None] + dd * lat.reps) @ lat.adj
+        assert not np.mod(num, lat.det).any()
+        y, k = num // lat.det, kfl[js].T
+        out[0].append(y)
+        out[1].append(np.repeat(nnu_c[js[0]][None], len(y), axis=0))
+        out[2].append(np.concatenate([
+            np.exp(2j * np.pi * np.mod(y[a : a + 128] @ k, dd) / dd) @ w0[js]
+            for a in range(0, len(y), 128)]))
+    return fa.LatVec(lat, dd, np.vstack(out[0]), np.vstack(out[1]), np.concatenate(out[2])).canon()
+
+
+def fast_short(q, c, bound, most=20000):
+    """front_a3._short_shifted with arrays: all integer n with (n + c) q (n + c)^T <= bound."""
+    n, low = len(q), np.linalg.cholesky(q)
+    out, stack = [], [(n - 1, np.zeros((1, n)), np.zeros(1))]
+    while stack:
+        j, x, used = stack.pop()
+        rest = (x[:, j + 1 :] + c[j + 1 :]) @ low[j + 1 :, j]
+        rad = np.sqrt(np.maximum(bound - used, 0)) / low[j, j] + 1e-9
+        mid = -rest / low[j, j] - c[j]
+        lo = np.ceil(mid - rad).astype(int)
+        m = np.maximum(np.floor(mid + rad).astype(int) - lo + 1, 0)
+        k = np.repeat(np.arange(len(x)), m)
+        step = np.arange(len(k)) - np.repeat(np.cumsum(m) - m, m)
+        x = x[k]
+        x[:, j] = lo[k] + step
+        used = used[k] + ((x[:, j] + c[j]) * low[j, j] + rest[k]) ** 2
+        ok = used <= bound + 1e-9
+        x, used = x[ok], used[ok]
+        if j == 0:
+            out += [tuple(t) for t in x.astype(int).tolist()]
+            continue
+        stack += [(j - 1, x[i : i + most], used[i : i + most]) for i in range(0, len(x), most)]
+    return out
+
+
+fa.LatVec.S, fa._short_shifted = light_s, fast_short
 
 
 class Model:
@@ -71,17 +118,17 @@ class Model:
         self.h, self.d = shift(h), shift(d)
         self.gram_l = coords * sp.diag(form[:24, :24], sp.zeros(6)) * coords.T
         self.gram_r = coords * sp.diag(sp.zeros(24), -form[24:, 24:]) * coords.T
-        self.cyc, self.cache, self.single, self.seeds, self.lam = {}, {}, {}, {}, None
+        self.cyc, self.cache, self.seeds, self.lam = {}, {}, {}, None
         self.common = self.engine((1, 1)).I
         self.base = np.array((self.common.basis * coords).tolist(), float)[:, :24]
-        self.choice = 0
 
     def engine(self, u):
         if u not in self.cyc:
             v = [u[0] * t for t in VT]
             hs = [u[0] * a + u[1] * b for a, b in zip(self.h, self.d, strict=True)]
-            self.cyc[u] = fa.Orbifold(6, self.gram_l, self.gram_r, self.eta ** u[0] * self.x ** u[1],
-                                      hs, [HALF] * 4 if u[1] else [], [t % 1 for t in v[1:]], v)
+            self.cyc[u] = fa.Orbifold(6, self.gram_l, self.gram_r,
+                                      self.eta ** u[0] * self.x ** u[1], hs,
+                                      [HALF] * 4 if u[1] else [], [t % 1 for t in v[1:]], v)
         return self.cyc[u]
 
     @staticmethod
@@ -171,15 +218,11 @@ class Model:
         return z
 
     def expand(self, g, k, below=False):
-        if (g, k) in self.single and not below:
-            x, j = self.single[g, k]
-        else:
-            z, j = (self.pair_z(g, k), None) if self.cyclic(g, k) else self.raw(g, k)
-            x = Labelled(self, z).expand(0, 0, below=below)
-            if not below:
-                self.single[g, k] = x, j
-        lam = 1 if j is None else self.numbers()[self.choice][j]
-        return {y: lam * c for y, c in x.items()}
+        """(coefficients without lambda, j or None); nothing is cached."""
+        z, j = (self.pair_z(g, k), None) if self.cyclic(g, k) else self.raw(g, k)
+        out = Labelled(self, z).expand(0, 0, below=below)
+        self.cache.clear()
+        return out, j
 
     def numbers(self):
         """The two sets {j: lambda_j}, from up to 60 states of the sector x that must all agree."""
@@ -203,21 +246,27 @@ class Model:
         return self.lam
 
     def sector(self, g, below=False):
-        acc = defaultdict(complex)
+        """[states for torsion 0, states for torsion 1]: {(charge, r, p_L^2/2): number}."""
+        acc = [defaultdict(complex), defaultdict(complex)]
         for k in SECTORS:
-            for key, c in self.expand(g, k, below).items():
+            x, j = self.expand(g, k, below)
+            for key, c in x.items():
                 if not below:
                     ch, pl2, r = key
                     key = ch, r, pl2
                     c = -c if r[0].denominator == 2 else c
-                acc[key] += c / 12
-        out = {}
-        for k, c in acc.items():
-            n = round(abs(c.real)) if below else round(c.real)
-            assert abs((abs(c) if below else c) - n) < 1e-5 and n >= 0, (g, k, c)
-            if n:
-                out[k] = n
-        return out
+                for t in (0, 1):
+                    acc[t][key] += c / 12 * (1 if j is None else self.numbers()[t][j])
+        res = []
+        for ac in acc:
+            out = {}
+            for k, c in ac.items():
+                n = round(abs(c.real)) if below else round(c.real)
+                assert abs((abs(c) if below else c) - n) < 1e-5 and n >= 0, (g, k, c)
+                if n:
+                    out[k] = n
+            res.append(out)
+        return res
 
     def closure(self):
         worst = 0.0
@@ -242,7 +291,7 @@ def key(q):
 
 def compare(m, spec, model):
     """{sector: (states in the engine, sum of |differences|)} for charged states, helicity 1/2,
-    -1/2 and 1."""
+    -1/2 and 1. Left and right are named oppositely in the two programs."""
     out = {}
     for g, st in spec.items():
         eng, idx = Counter(), Counter()
@@ -255,7 +304,7 @@ def compare(m, spec, model):
             q, n = model.states(g[1], g[0], s)
             for x, y in zip(sc.euclid(q), n, strict=True):
                 if y and np.abs(x).max() > 1e-6:
-                    idx[key(x), s] += y
+                    idx[key(x), s if s == 1 else -s] += y
         out[g] = sum(eng.values()), sum(abs(eng[k] - idx[k]) for k in {*eng, *idx})
     return out
 
@@ -263,37 +312,37 @@ def compare(m, spec, model):
 def report(row, tach=True):
     d, h = (np.array(row[k]) / 216 for k in ("216 d", "216 h"))
     dl = None if not row.get("216 delta") else np.array(row["216 delta"]) / 216
-    t0, m, res = time.time(), Model(row["case"], d, h, dl), []
-    print("built", round(time.time() - t0), "s", flush=True)
-    for ch in (0, 1):
-        m.choice = ch
-        spec = {g: m.sector(g) for g in SECTORS}
-        diff = [compare(m, spec, zr.Model(row["case"], d, h, k, dl)) for k in (0, 1)]
-        zero = (Fr(0),) * m.common.r
-        ne = Counter()
-        for g, st in spec.items():
+    t0, m = time.time(), Model(row["case"], d, h, dl)
+    mine = [zr.Model(row["case"], d, h, k, dl) for k in (0, 1)]
+    zero = (Fr(0),) * m.common.r
+    ne, size, diff = [Counter(), Counter()], [{}, {}], {}
+    tac = [0, 0]
+    for g in SHOWN:
+        for t, st in enumerate(m.sector(g)):
+            for k in (0, 1):
+                size[t][str(g)], diff[t, k, g] = compare(m, {g: st}, mine[k])[g]
             for (c, r, p2), n in st.items():
                 if c == zero and r[0] == 1:
-                    ne[str(g), "vector"] += n
-                if c == zero and r[0] == HALF and sum(
-                        a * b for a, b in zip(r, VT, strict=True)).denominator == 1 and p2 == 0:
-                    ne[str(g), "fermion with r.v integer"] += n
-        out = {"torsion of the engine": ch,
-               "sum |engine - index| for k = 0, 1": [sum(x[1] for x in d_.values()) for d_ in diff],
-               "charged states, helicity 1, 1/2, -1/2, by sector": {
-                   str(g): x[0] for g, x in diff[0].items()},
-               "neutral": {" ".join(k): v for k, v in ne.items()},
-               "closure": m.closure() if ch == 0 else None}
+                    ne[t][f"{g} vector"] += n
+                if c == zero and r[0] == HALF and p2 == 0 and sum(
+                        a * b for a, b in zip(r, VT, strict=True)).denominator == 1:
+                    ne[t][f"{g} fermion, r.v integer"] += n
         if tach:
-            out["tachyons"] = sum(sum(m.sector(g, True).values()) for g in SECTORS)
-        out["seconds"] = round(time.time() - t0)
-        res.append(out)
-        print(json.dumps(out), flush=True)
-    return res
+            for t, st in enumerate(m.sector(g, True)):
+                tac[t] += sum(st.values())
+        print("  sector", g, round(time.time() - t0), "s", flush=True)
+    out = {"states with helicity 1, 1/2, -1/2 by sector, torsion 0, 1": size,
+           "sum |engine t - index k|": {
+               f"{t} {k}": [diff[t, k, g] for g in SHOWN] for t in (0, 1) for k in (0, 1)},
+           "neutral": ne, "tachyons": tac if tach else None, "closure": m.closure(),
+           "seconds": round(time.time() - t0)}
+    print(json.dumps(out), flush=True)
+    return out
 
 
 if __name__ == "__main__":
     rows = json.load(open(sys.argv[1], encoding="utf8"))
-    for i in map(int, sys.argv[2:] or range(len(rows))):
+    pick = [a for a in sys.argv[2:] if a != "notach"]
+    for i in map(int, pick or range(len(rows))):
         print("row", i, rows[i]["case"], flush=True)
-        report(rows[i])
+        report(rows[i], "notach" not in sys.argv)

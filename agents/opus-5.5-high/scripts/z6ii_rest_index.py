@@ -16,8 +16,10 @@ Doubly twisted signs: torsion t with 2 t = d.h mod 1 (two values, k = 0, 1).
 The lattice points come from e6_z6i_index.py. Check: z6ii_rest_engine.py (modular engine).
 """
 
+import json
 from collections import Counter
 from functools import lru_cache
+from pathlib import Path
 
 import e6_z6i_index as zi
 import e6_z6i_scan as sc
@@ -26,6 +28,7 @@ import z3xz6_check_spectrum as cs
 import z3xz6_index as zx
 
 EPS = 1e-6
+DATA = Path(__file__).parents[1] / "data/z6ii_rest_right.json"
 DEN = 72 * 72  # phases of the right states are multiples of 1/DEN
 
 
@@ -41,6 +44,11 @@ def right():
 
 @lru_cache(None)
 def table(b):
+    """Stored result of `compute_table` (80 seconds): data/z6ii_rest_right.json."""
+    return [tuple(x) for x in json.loads(DATA.read_text())[b]]
+
+
+def compute_table(b):
     """[(class, phase in [0, 1), helicity, number)] of the massless right states of eta^b."""
     m = right()
     v, r = m.vr[0], m.r[0]
@@ -140,5 +148,4 @@ class Model:
 
 
 if __name__ == "__main__":
-    for b in range(6):
-        print(b, table(b))
+    DATA.write_text(json.dumps([compute_table(b) for b in range(6)]) + "\n")

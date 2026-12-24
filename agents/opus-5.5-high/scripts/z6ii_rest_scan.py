@@ -1,7 +1,7 @@
 """Families of the Z2 x Z6-II orbifolds of z6ii_rest_index.py: a seeded random sample.
 
 Rule, fixed before counting. Lattice: case A or B, without or with a random order-2 neighbour
-delta. d: uniform in I/2 with d^2 integer and left rank 14 (`rank_kept`). A frame (colour roots
+delta that keeps det I = 768 (with 192 the exchange is inner and the rank 22). d: uniform in I/2 with d^2 integer and left rank 14 (`rank_kept`). A frame (colour roots
 a, b; weak root w; F in I with F^2 = 4 and F.d integer; levels 2, 2) uniform among those of the
 quotient by x at h = 0. h: uniform in I/6 modulo I among the vectors that keep the frame
 (h.a = 0 for roots of untwisted pairs, the phase of the sector x otherwise; h.F integer) and are
@@ -65,7 +65,7 @@ def frames_of(r, fam, feu, shifts):
     return sc.frames(r, feu[ok]) if ok.any() else []
 
 
-def theories(sp, rng, neighbour):
+def theories(sp, rng, neighbour, stat):
     """Endless (Lattice, delta, c2, d, vectors of I with F^2 = 4)."""
     g0 = np.round(sp.g).astype(int)
     plain, fplain = sc.Lattice(sp, np.zeros(14, int), 2), None
@@ -76,6 +76,9 @@ def theories(sp, rng, neighbour):
             if (c @ g0 @ c) % 8 or not c.any():
                 continue
             lat = sc.Lattice(sp, c, 2)
+            if lat.det != 768:  # there the exchange is inner: rank 22, level 1
+                stat["neighbours with det 192, not used"] += 1
+                continue
             delta = lat.delta
             fv = lat.f_vectors()
         else:
@@ -92,7 +95,7 @@ def theories(sp, rng, neighbour):
 
 
 def models(sp, rng, neighbour, stat):
-    for lat, delta, c2, d, fv in theories(sp, rng, neighbour):
+    for lat, delta, c2, d, fv in theories(sp, rng, neighbour, stat):
         stat["quotients by x"] += 1
         m = zr.Model(sp.case, d, np.zeros(24), 0, delta)
         r, tw = twisted_roots(m)
@@ -198,11 +201,11 @@ def main(case, count, seed, log, *more):
                        "frame": [np.round(y, 7).tolist() for y in f]}
                 with open(log, "a", encoding="utf8") as fo:
                     fo.write(json.dumps(row) + "\n")
-                if free:
+                if free and abs(w[0]) == 3:
                     print("HIT", row["families"], row["group"], neutral, flush=True)
         for x in got:
             fam[x[0]][x[1]] += 1
-        if stat["models"] % 200 == 0:
+        if stat["models"] % 2000 == 0:
             show(stat, fam, qnet, t0)
     show(stat, fam, qnet, t0)
 

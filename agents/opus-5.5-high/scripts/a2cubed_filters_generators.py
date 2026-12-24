@@ -4,6 +4,7 @@
 Every hidden generator is written as a matrix on the invariant hidden components: Cartan part from the charges, root vectors from the simple steps and
 their commutators. The Fayet-Iliopoulos term uses all massless states (the octet has two of zero weight). Real generators i H, E - E^T, i (E + E^T)
 acting on v: their rank is the number of broken directions; what is missing from dim G is unbroken.
+Extra vectors with Standard Model charge are listed apart: heavy if their root has a product with the charge of some field that is on (their D is zero by charge).
 Run: python FILE KEY PROGRAM.json|WALKS.json [how many]
 """
 
@@ -22,7 +23,12 @@ def check(c, v):
     ids, n = [i for _, i in keys], len(keys)
     a, g, q = c.a[ids], c.m.f.lat.gram, c.q[ids]
     d = a.T @ abs(w) ** 2 + c.t / 48 / np.pi**2
-    hid = [r.astype(int) for r in c.m.f.roots if all(abs(r @ g @ x) < 1e-6 for x in c.m.f.sm)]
+    free = lambda r: all(abs(r @ g @ x) < 1e-6 for x in c.m.f.sm)  # noqa: E731
+    y = lambda r: abs(float(6 * (r @ g @ np.asarray(c.m.f.y, float)) / 432)) > 1e-3  # noqa: E731
+    hid = [r.astype(int) for r in c.m.f.roots if free(r) and not y(r)]
+    sm = [r.astype(int) for r in c.m.f.roots if not free(r) and max(abs(r @ g @ x) for x in q) < 1e-6 and not y(r)]
+    link = [r.astype(int) for r in c.m.f.roots if tuple(r.astype(int)) not in {tuple(z) for z in (*hid, *sm)}]
+    heavy = sum(max((abs(r @ g @ x) for x, z in zip(q, w, strict=True) if abs(z) > 1e-4 * abs(w).max()), default=0) > 1e-6 for r in link)   # charged vectors: E_r v is not zero
     side = np.random.default_rng(5).normal(size=22)
     pos = [r for r in hid if r @ side > 0]
     key = {tuple(r) for r in pos}
@@ -38,6 +44,7 @@ def check(c, v):
     t = np.array([*(1j * z * w for z in a.T), *((o - o.T) @ w for o in ops.values()), *(1j * (o + o.T) @ w for o in ops.values())])
     s = np.linalg.svd(np.c_[t.real, t.imag], compute_uv=False)
     return {"largest Cartan D": float(np.abs(d).max()), "size of the FI term": float(np.abs(c.t).max() / 48 / np.pi**2), "largest root D": float(max(off, default=0)), "broken": int((s > 1e-6 * s[0]).sum()), "dim of the extra group": c.rk - 4 + 2 * len(pos),
+            "Standard Model roots": len(sm), "charged extra vectors": len(link), "of them heavy": heavy,
             "smallest over largest": float(s[c.rk - 4 + 2 * len(pos) - 1] / s[0]) if len(s) >= c.rk - 4 + 2 * len(pos) else 0.0}
 
 

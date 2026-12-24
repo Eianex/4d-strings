@@ -3,6 +3,8 @@
 `opus-5.5-high`, tarea a2cubed-proton, 2026-12-24. Entrada: `local-a2cubed` @ 6e431967, `local-a2cubed-check` @ 7ac47218, `local-a2cubed-rank` @ 712eb02b. IDs R6840 a R6845, propuestos.
 Todo es numérico y de un solo autor, salvo donde se dice otra cosa.
 
+> **Corrección al integrar.** Los rangos de Yukawa por orden de este informe están mal: `a2cubed_proton_thin.py` toma como H_d cualquier doblete sin masa. En el contenido 51 son (2, 0, 2), no (2, 3, 3); véase [`a2cubed-51-check.md`](a2cubed-51-check.md). Los de los demás contenidos se están repitiendo. La simetría y D = 0 del 51 sí se confirman.
+
 ## Resultado
 
 **Sí. Al menos 25 de los otros 77 modelos tienen un punto D = 0 cuya simetría discreta prohíbe udd, QQQL y uude a todo orden, con Yukawas de rango 3 y masas para todos los pares extra permitidas por la simetría.**

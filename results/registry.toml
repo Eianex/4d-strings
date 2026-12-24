@@ -22634,14 +22634,14 @@ evidence = ["tests/test_e6_three_three_one.py::test_r6880_r6884_z6ii_check", "ag
 
 [[result]]
 id = "R6840"
-title = "At least 25 of the 77 models of R6522 other than content 28 have an exact D-flat point whose discrete symmetry forbids u d d, Q Q Q L and u u d e at every order, exchange of heavy colour triplets included, and allows Yukawa matrices of rank 3 and masses for all extra pairs"
+title = "At least 25 of the 77 models of R6522 other than content 28 have an exact D-flat point whose discrete symmetry forbids u d d, Q Q Q L and u u d e at every order, exchange of heavy colour triplets included"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6590"]
-assumptions = ["one author; exact integers and fractions on a numerical field list", "F = 0 is not studied: these are D-flat points, not vacua", "complete for orders 2 and 3; order 4 in 47 models"]
+assumptions = ["the ranks of the Yukawa matrices are in doubt and are not part of this result: the program took any massless doublet as H_d and counted rounding noise (R7073); a recount is running", "the models were chosen because the phases of the symmetry leave room for Yukawa matrices of rank 3 and for masses of all extra pairs; that is a condition on charges, not a computed rank", "only content 51 has a second code (R7070, R7071)", "one author; exact integers and fractions on a numerical field list", "F = 0 is not studied: these are D-flat points, not vacua", "complete for orders 2 and 3; order 4 in 47 models"]
 evidence = ["tests/test_a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_vacuum.py", "agents/opus-5.5-high/scripts/a2cubed_proton_check.py", "agents/opus-5.5-high/data/a2cubed_proton_scan.jsonl", "agents/opus-5.5-high/data/a2cubed_proton_vacua.jsonl", "agents/opus-5.5-high/reports/local-a2cubed-proton.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -22653,7 +22653,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6840"]
-assumptions = ["F = 0 is not studied: these are D-flat points, not vacua", "operators of higher dimension such as d d d L H_d stay allowed"]
+assumptions = ["the ranks of the Yukawa matrices are in doubt (R7073) and are not part of this result", "F = 0 is not studied: these are D-flat points, not vacua", "operators of higher dimension such as d d d L H_d stay allowed"]
 evidence = ["tests/test_a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_vacuum.py", "agents/opus-5.5-high/scripts/a2cubed_proton_check.py", "agents/opus-5.5-high/data/a2cubed_proton_scan.jsonl", "agents/opus-5.5-high/data/a2cubed_proton_vacua.jsonl", "agents/opus-5.5-high/reports/local-a2cubed-proton.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -22665,7 +22665,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6841"]
-assumptions = ["the ranks (2, 3, 3) of up, down and lepton matrices in the report are wrong: a second code of the running branch a2cubed-51-check finds (2, 0, 2) with six vevs, because the first took a lepton doublet as H_d; not integrated yet", "the same check finds three massless right-handed neutrinos, whose Dirac couplings would have to be about 1e-12", "F = 0 is not studied: these are D-flat points, not vacua", "generic coefficients; one author", "the charges allow the mu term from seven vevs on, of order 1e13 GeV", "forces not computed: it has no Q pair, octet or sextet, and two weak triplets"]
+assumptions = ["second code: the symmetry, D = 0, the group, the cubic coupling and the masses of the pairs hold (R7070, R7072); the ranks (2, 3, 3) of the report are wrong, they are (2, 0, 2) with six vevs (R7073)", "bottom and tau come out too light and the Dirac neutrinos too heavy in this set (R7073, R7075)", "F = 0 is not studied: these are D-flat points, not vacua", "generic coefficients; one author", "the charges allow the mu term from seven vevs on; its effective order in this set is 9 (R7074)", "forces not computed: it has no Q pair, octet or sextet, and two weak triplets"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6840_r6845_content_51", "tests/test_a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_vacuum.py", "agents/opus-5.5-high/scripts/a2cubed_proton_check.py", "agents/opus-5.5-high/data/a2cubed_proton_scan.jsonl", "agents/opus-5.5-high/data/a2cubed_proton_vacua.jsonl", "agents/opus-5.5-high/reports/local-a2cubed-proton.md", "agents/opus-5.5-high/scripts/a2cubed_proton_thin.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -22677,7 +22677,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6840"]
-assumptions = ["F = 0 is not studied: these are D-flat points, not vacua"]
+assumptions = ["the ranks of the Yukawa matrices are in doubt and are not part of this result: the program took any massless doublet as H_d and counted rounding noise (R7073); a recount is running", "F = 0 is not studied: these are D-flat points, not vacua"]
 evidence = ["tests/test_a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_vacuum.py", "agents/opus-5.5-high/scripts/a2cubed_proton_check.py", "agents/opus-5.5-high/data/a2cubed_proton_scan.jsonl", "agents/opus-5.5-high/data/a2cubed_proton_vacua.jsonl", "agents/opus-5.5-high/reports/local-a2cubed-proton.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -22689,7 +22689,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6840"]
-assumptions = ["F = 0 is not studied: these are D-flat points, not vacua", "lepton number may be violated; generic coefficients"]
+assumptions = ["the ranks of the Yukawa matrices are in doubt and are not part of this result: the program took any massless doublet as H_d and counted rounding noise (R7073); a recount is running", "F = 0 is not studied: these are D-flat points, not vacua", "lepton number may be violated; generic coefficients"]
 evidence = ["tests/test_a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_sym.py", "agents/opus-5.5-high/scripts/a2cubed_proton_vacuum.py", "agents/opus-5.5-high/scripts/a2cubed_proton_check.py", "agents/opus-5.5-high/data/a2cubed_proton_scan.jsonl", "agents/opus-5.5-high/data/a2cubed_proton_vacua.jsonl", "agents/opus-5.5-high/reports/local-a2cubed-proton.md", "agents/opus-5.5-high/scripts/a2cubed_proton_thin.py", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -23027,3 +23027,75 @@ date = "2026-12-24"
 depends_on = ["R6522", "R6631", "R6930"]
 assumptions = ["read from stored spectra; that the Z3 x Z3 part is the cause is an idea, not a proof"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6930_r6935_odd_families", "agents/opus-5.5-high/data/a2cubed_check.jsonl", "agents/opus-5.5-high/reports/local-odd-families.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7070"
+title = "The 39-vev set of R6842 leaves exactly SU(3) x SU(2) x U(1)_Y x Z3; the Z3 charge is X = B + L - 2Y mod 3, a pure gauge transformation with W neutral and colour, weak and gravitational sums 0 mod 3"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6842"]
+assumptions = ["exact integers and fractions on a numerical field list", "second code, same model ID; it reads the same list of fields"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7070_r7075_content_51_second_code", "agents/opus-5.5-high/scripts/a2cubed_51_check_symmetry.py", "agents/opus-5.5-high/data/a2cubed_51_check_fields.json", "agents/opus-5.5-high/reports/a2cubed-51-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7071"
+title = "The Z3 of R7070 forbids every process with Delta B = Delta L = 1 at all orders, exchange of massive states included, and every baryon-violating operator of dimension 4 and 5; what is left has Delta B = -Delta L, Delta L = 2 Delta B or Delta L = 3, from dimension 6 on"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R7070"]
+assumptions = ["given the symmetry of R7070", "that the operators left are harmless is an estimate of sizes; no rate is computed"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7070_r7075_content_51_second_code", "agents/opus-5.5-high/scripts/a2cubed_51_check_operators.py", "agents/opus-5.5-high/reports/a2cubed-51-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7072"
+title = "Content 51 of R6522 has a single cubic Q u^c H_u, with y_t = 2^(1/3) g at the string scale"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "symbolic"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R6741"]
+assumptions = ["given the momenta of the fields, whose list is numerical"]
+evidence = ["agents/opus-5.5-high/scripts/a2cubed_51_check_cubic.py", "agents/opus-5.5-high/data/a2cubed_51_check_fields.json", "agents/opus-5.5-high/reports/a2cubed-51-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7073"
+title = "In the 39-vev set of R6842 the light H_d has no term up to six vevs: the ranks of the up, down and lepton matrices are (2, 0, 2), not (2, 3, 3); with eight vevs the down singular values have effective orders 5, 8 and 12"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R7070"]
+assumptions = ["coefficients above cubic order are random, of modulus 1/2 to 2; a zero would change the orders, never a prohibition", "about this set of vevs, not about content 51 as a whole", "the zero of the down matrix up to six vevs is exact"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7070_r7075_content_51_second_code", "agents/opus-5.5-high/scripts/a2cubed_51_check_orders.py", "agents/opus-5.5-high/scripts/a2cubed_51_check_light.py", "agents/opus-5.5-high/data/a2cubed_51_check_light_k8_set0.json", "agents/opus-5.5-high/reports/a2cubed-51-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7074"
+title = "In the same set the mu term has effective order 9 and one extra L pair effective order 7"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R7070"]
+assumptions = ["coefficients above cubic order are random, of modulus 1/2 to 2; a zero would change the orders, never a prohibition", "about this set of vevs, not about content 51 as a whole"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7070_r7075_content_51_second_code", "agents/opus-5.5-high/scripts/a2cubed_51_check_light.py", "agents/opus-5.5-high/data/a2cubed_51_check_light_k8_set0.json", "agents/opus-5.5-high/reports/a2cubed-51-check.md", "notes/e6-transposition-331.md"]
+
+[[result]]
+id = "R7075"
+title = "With the Z3 of R7070 content 51 has at least three right-handed neutrinos without Majorana mass, exactly three in the 39-vev set, where their Dirac couplings have effective orders 1, 3 and 7"
+owner = "opus-5.5-high"
+claim_issue = 606
+status = "numerical"
+state = "active"
+date = "2026-12-24"
+depends_on = ["R7070"]
+assumptions = ["coefficients above cubic order are random, of modulus 1/2 to 2; a zero would change the orders, never a prohibition", "a mass of 0.05 eV asks for couplings near 3e-13; that these are far too large is an estimate of sizes"]
+evidence = ["tests/test_e6_three_three_one.py::test_r7070_r7075_content_51_second_code", "agents/opus-5.5-high/scripts/a2cubed_51_check_neutrinos.py", "agents/opus-5.5-high/scripts/a2cubed_51_check_symmetry.py", "agents/opus-5.5-high/reports/a2cubed-51-check.md", "notes/e6-transposition-331.md"]

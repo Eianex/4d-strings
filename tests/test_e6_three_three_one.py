@@ -2418,3 +2418,22 @@ def test_r6930_r6935_odd_families():
     rows = [json.loads(x) for x in (data / "a2cubed_check.jsonl").read_text().splitlines()]
     with_pair = {r["row"] for r in rows for y in r["models"] if pair & set(y["content"])}
     assert (len(rows), with_pair) == (78, {57, 59})
+
+
+def test_r7070_r7075_content_51_second_code():
+    """X = B + L - 2Y mod 3 on the operators, its anomaly, the neutrino count and stored orders."""
+    import pathlib
+
+    x = {"Q": 0, "u": 1, "d": 2, "L": 2, "e": 0, "Hu": 2, "Hd": 1}
+    # (3 B, L, 6 Y) of the left-handed fields
+    q = {"Q": (1, 0, 1), "u": (-1, 0, -4), "d": (-1, 0, 2), "L": (0, 1, -3), "e": (0, -1, 6),
+         "Hu": (0, 0, 3), "Hd": (0, 0, -3)}
+    assert all((b + 3 * k - y - 3 * x[f]) % 9 == 0 for f, (b, k, y) in q.items())
+    ok = ("Q u Hu", "Q d Hd", "L e Hd", "Hu Hd", "u d d L Hu", "u u u e e")
+    no = ("u d d", "Q L d", "L L e", "L Hu", "Q Q Q L", "u u d e", "L L Hu Hu")
+    total = {w: sum(x[f] for f in w.split()) % 3 for w in ok + no}
+    assert not any(total[w] for w in ok) and all(total[w] for w in no)
+    data = pathlib.Path(__file__).parents[1] / "agents/opus-5.5-high/data"
+    light = json.loads((data / "a2cubed_51_check_light_k8_set0.json").read_text())
+    assert (light["up"], light["down"], light["lepton"]) == ([0, 4, 11], [5, 8, 12], [6, 7, 12])
+    assert light["Hd"][-1] == 9

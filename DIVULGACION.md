@@ -2,7 +2,7 @@
 
 ## Lo último (24 de diciembre, octava entrada): qué puede matar al protón, y un modelo donde una simetría lo protege
 
-**En una frase.** Hemos encontrado un estado de equilibrio aproximado del modelo 28, y el protón lo descarta. Buscando la causa han aparecido modelos hermanos donde una cuenta de cargas prohíbe de golpe las desintegraciones que más preocupan.
+**En una frase.** Hemos encontrado un estado de equilibrio aproximado del modelo 28, y el protón lo descarta. Buscando la causa ha aparecido un modelo hermano donde una cuenta de cargas prohíbe de golpe las desintegraciones que más preocupan.
 
 ### 1. Un equilibrio que aguanta hasta cierto punto
 
@@ -77,13 +77,15 @@ Las dos últimas son justo las que el signo del 28 dejaba pasar.
 
 ¿Y el puente de tripletes? Tampoco. Todos los campos encendidos llevan carga 0, así que las masas que crean respetan la regla. Un puente que empieza y acaba en partículas normales no puede sumar 1 ni 5. *La prohibición es exacta; que el modelo tenga esa simetría está comprobado con código y, en el 51, con fracciones exactas.*
 
-De los otros 77 modelos de la clase, al menos **25** admiten una protección así. No es un escudo total: quedan reacciones con más partículas a la vez, mucho más frenadas, que la regla permite y no hemos calculado.
+Dos programas distintos coinciden en el 51. No es un escudo total: quedan reacciones raras con más partículas a la vez, mucho más frenadas, que la regla permite y cuyo ritmo no hemos calculado.
+
+La primera búsqueda encontró protecciones parecidas en 25 de los otros 77 modelos. **Ese número va con reserva:** una parte de la búsqueda, la que contaba las masas de los quarks, tenía un error y se está repitiendo.
 
 ### 5. Lo que cuesta
 
-- **Los neutrinos.** Una forma popular de darles masa usa L + L + Higgs + Higgs = 1 + 1 + 1 + 1 = 4. Prohibido. En el 51 tendrían que tener masa como el resto de partículas. No contradice ningún experimento: nadie sabe todavía de qué tipo es. Pero entonces su unión con el Higgs tendría que ser de 0,000 000 000 001, y el modelo aún no explica un número tan pequeño. Dos modelos hermanos, el 16 y el 18, sí dejan la forma popular.
-- **El Higgs.** La simetría permite que el Higgs gane una masa enorme: los dos Higgs suman 1 + 2 = 3. Aparece con 7 campos encendidos y serían unos 10¹³ GeV. Hay que buscar otro reparto que lo evite.
-- **El bottom.** Una segunda cuenta, todavía en marcha, dice que en este reparto de campos sale demasiado ligero.
+- **Los neutrinos.** Una forma popular de darles masa usa L + L + Higgs + Higgs = 1 + 1 + 1 + 1 = 4. Prohibido. En el 51 tendrían que tener masa como el resto de partículas. No contradice ningún experimento: nadie sabe todavía de qué tipo es. Pero entonces su unión con el Higgs tendría que ser menor que 0,000 000 000 001. En el reparto que tenemos sale muchísimo mayor. Dos modelos hermanos, el 16 y el 18, sí dejan la forma popular.
+- **El Higgs.** La simetría permite que el Higgs gane una masa enorme: los dos Higgs suman 1 + 2 = 3. Aparece con 9 campos encendidos y serían unos 2·10⁹ GeV, cuando debería rondar los cientos. Hay que buscar otro reparto que lo evite.
+- **El bottom y el tau.** En este reparto de campos salen demasiado ligeros. La primera cuenta no lo vio porque confundía un leptón con el Higgs.
 - **Lo que no hemos mirado.** Si las tres fuerzas cuadran y si hay equilibrio completo. Cualquiera de las dos cosas puede tumbarlo.
 
 ### 6. Una búsqueda terminada y un favorito que cae
@@ -98,7 +100,7 @@ Si los campos encendidos compensan el lado izquierdo, compensan también el dere
 
 ### 7. Qué viene
 
-En el 51, lo primero son las tres fuerzas. Es lo más rápido de calcular y puede descartarlo. Si pasa, buscaremos su equilibrio. En el 28 la búsqueda seguirá con la prueba del protón metida dentro, para no volver a encontrar un vacío bonito que no lo deje vivir.
+En el 51, lo primero son los neutrinos: ver si las cargas permiten que tres de ellos queden casi sin masa. Es rápido, y si la respuesta es no, esa simetría queda descartada en el 51. Después vendrán el bottom, las tres fuerzas y el equilibrio. En el 28 la búsqueda seguirá con la prueba del protón metida dentro, para no volver a encontrar un vacío bonito que no lo deje vivir.
 
 ## 24 de diciembre (séptima entrada): el modelo 28 pasa a ser el favorito, y el protón le pide algo muy difícil
 

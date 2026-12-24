@@ -112,6 +112,7 @@ class Terms(pv.Vacuum):
             return {"missing": miss}
         Y = {k: lt[ps.Q].T @ np.tensordot(self.build("up", on, k), hu, (2, 0)) @ lt[ps.U] for k in (0, self.k)}
         sv = np.linalg.svd(Y[0], compute_uv=False)
+        # WRONG H_d: null[0] is any massless doublet, leptons included, so the ranks below count noise (R7073).
         down = lt[ps.Q].T @ np.tensordot(self.build("down", on, self.k), null[0], (2, 0)) @ lt[ps.D]
         lep = null[1:] @ np.tensordot(null[0], self.build("lepton", on, self.k), (0, 0)) @ lt[ps.E]
         return {"missing": miss, "mu / largest doublet mass": 0.0 if rk < u.shape[0] else float(s[-1] / s[0]),

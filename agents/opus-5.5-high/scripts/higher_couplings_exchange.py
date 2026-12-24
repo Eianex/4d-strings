@@ -2,7 +2,7 @@
 r"""Factorisation control: <psi_i psibar_i phi_j phibar_j> of two N-even fields, same constant K as the contact terms.
 
 phibar_j is in picture 0, only its k.psi part contributes. Near k = 0 the integral must be
-  I = pi [ Q_i.Q_j / s - sum_X C_ijX^2 / u + 0 / t ],  s, t, u the shifts of the exponents,
+  I = pi [ Q_i.Q_j / s - sum_X C_ijX^2 / u + G_ij^2 / t ], G_ij = 0 unless a root links i and j (gaugino),  s, t, u the shifts of the exponents,
 Q the N-even charges (the minus sign: ubar (k1 + k3) u = - ubar k4 u). Then K (alpha'/2)^(1/2) 2^(-1/2) 4 pi / alpha' = g_st^2, K = g_st^2 sqrt(alpha') / (2 pi), for the
 gauge boson, and the same K gives y = g_st C for the exchanged fermion.
 Run: PYTHONPATH=agents/opus-5.5-high/scripts python FILE FIELDS.pkl [number of pairs]
@@ -14,6 +14,7 @@ import sys
 from collections import defaultdict
 
 import higher_couplings_amplitude as h
+import higher_couplings_run as hr
 import mpmath as mp
 import numpy as np
 from higher_couplings_algebra import DIM, S
@@ -77,19 +78,23 @@ def main(path, n=40):
     rng = np.random.default_rng(2)
     todo = [p for p in y2 if p[0] != p[1]][: int(n) // 2]
     todo += [tuple(int(v) for v in sorted(rng.choice(ev, 2, replace=False))) for _ in range(int(n) // 2)]
+    gen = hr.Ward(A, d["vec"]).gen
+    for g in gen:
+        todo += [tuple(sorted(k)) for k in list(g) if not al.tw[k[0]]][:2]
     worst = [0, 0, 0]
     used = 0
     for i, j in todo:
         qi, qj = al.e(al.vec(i)), al.e(al.vec(j))
         r = residues(A, i, j)
         want = [al.ip(qi, qj, al.metl), -y2.get((i, j), 0.0), 0.0]
+        want[2] = sum(abs(g.get((i, j), 0)) ** 2 for g in gen)
         sg = 1
         if max(map(abs, want)) > 1e-6:
             k = int(np.argmax(np.abs(want)))
             sg = np.sign(r[k].real * want[k])                    # one overall sign of the conjugate states
         worst = [max(w, abs(sg * a - b)) for w, a, b in zip(worst, r, want, strict=True)]
         used += 1
-    print(used, "pairs; largest error of the three residues (gauge charge, sum of C^2, none):", worst)
+    print(used, "pairs; largest error of the three residues (gauge boson, fermion, gaugino):", worst)
 
 
 if __name__ == "__main__":

@@ -64,12 +64,12 @@ class Five:
 
     def _int(self, x, eps):
         # Mandelstam directions: generic small shifts, the same on both sides
-        e = [mp.mpf(k) * eps for k in ("1", "0.6180339", "-0.3819", "0.7548776", "0.5698")]
+        e = [mp.mpf(k) * mp.mpf(eps) for k in ("1", "0.6180339", "-0.3819", "0.7548776", "0.5698")]
         left = [mp.mpf(v[0].numerator) / v[0].denominator + d for v, d in zip(x, e, strict=True)]
         right = [mp.mpf(v[1].numerator) / v[1].denominator + d for v, d in zip(x, e, strict=True)]
         return plane2(left, right)
 
-    def amplitude(self, ids, pics=(0, 0, -1), eps=mp.mpf("1e-6")):
+    def amplitude(self, ids, pics=(0, 0, -1), eps=1e-6):
         """(I, pieces); ids at (oo, 1, y, x, 0); pics of the last three."""
         A, al = self.amp, self.amp.al
         assert not any(al.tw[i] for i in ids)

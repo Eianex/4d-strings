@@ -141,35 +141,38 @@ def amplitude(A, ids, samples=400000, seed=1, blocks=20):
     return v.mean(), abs(v.std() / np.sqrt(blocks - 1)), len(acc), low
 
 
+def pair_sum(e, i, j, s):
+    return e.get((i, j, s), e.get((j, i, s), 0.0))
+
+
 def margin(acc, n, tw):
     """Worst power-counting margin over all collisions of integrated points (positive: convergent)."""
     worst = 9.0
     pts = range(1, n + 1)
     for k in acc:
         e = {nm: a + b for nm, a, b in k}
-        g = lambda i, j, s: e.get((i, j, s), e.get((j, i, s), 0.0))  # noqa: E731
         for m in range(1, n + 1):
             for sub in itertools.combinations(pts, m):
-                inner = [g(i, j, "-") for i, j in itertools.combinations(sub, 2)]
+                inner = [pair_sum(e, i, j, "-") for i, j in itertools.combinations(sub, 2)]
                 same = sum(inner)
                 rest = [j for j in range(n + (1 if tw else 2)) if j not in sub]
                 if tw:                                           # images: relative signs of the colliding points
-                    both = same + sum(g(i, j, "+") for i, j in itertools.combinations(sub, 2))
+                    both = same + sum(pair_sum(e, i, j, "+") for i, j in itertools.combinations(sub, 2))
                     zero = both + sum(e[i, "0"] for i in sub)
                     worst = min(worst, zero + 2 * m)
-                    out = zero + sum(g(i, j, s) for i in sub for j in rest for s in "-+")
+                    out = zero + sum(pair_sum(e, i, j, s) for i in sub for j in rest for s in "-+")
                     worst = min(worst, -out - 2 * m)
                     for sg in itertools.product("-+", repeat=m):
-                        x = sum(g(i, j, "-" if a == b else "+") for (i, a), (j, b) in itertools.combinations(zip(sub, sg, strict=True), 2))
+                        x = sum(pair_sum(e, i, j, "-" if a == b else "+") for (i, a), (j, b) in itertools.combinations(zip(sub, sg, strict=True), 2))
                         if m > 1:
                             worst = min(worst, x + 2 * (m - 1))
-                        worst = min(worst, *(x + sum(g(i, j, a) for i, a in zip(sub, sg, strict=True)) + 2 * m for j in rest if j == 0))
+                        worst = min(worst, *(x + sum(pair_sum(e, i, j, a) for i, a in zip(sub, sg, strict=True)) + 2 * m for j in rest if j == 0))
                 else:
                     if m > 1:
                         worst = min(worst, same + 2 * (m - 1))
                     for j in (0, n + 1):
-                        worst = min(worst, same + sum(g(i, j, "-") for i in sub) + 2 * m)
-                    out = same + sum(g(i, j, "-") for i in sub for j in rest)
+                        worst = min(worst, same + sum(pair_sum(e, i, j, "-") for i in sub) + 2 * m)
+                    out = same + sum(pair_sum(e, i, j, "-") for i in sub for j in rest)
                     worst = min(worst, -out - 2 * m)
     return worst
 

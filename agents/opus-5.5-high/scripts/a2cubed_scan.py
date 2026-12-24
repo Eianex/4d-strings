@@ -1,12 +1,18 @@
 """Families of the Z6-I x Z3 orbifolds with right part A2^3 (task a2cubed): a seeded random sample.
 
-Rule, fixed before counting. For each case of a2cubed_lattices.py with frames outside SU(5), the same
-number of models: a frame (a, b, w, F) uniform among those of the unshifted lattice (levels 2, 2; F in I,
-F^2 = 4, F/2 not a root, so electric charges are integers and k_Y / k_2 = 5/3); h and s uniform among the
-level-matched shifts that keep the frame (random_shifts); torsion kappa uniform. Models with an element
-that is trivial on the left are skipped (possible extra gravitini). With `delta`: also a random extra
+Rule, fixed before counting. For each case of a2cubed_lattices.py with frames outside SU(5), the
+same
+number of models: a frame (a, b, w, F) uniform among those of the unshifted lattice (levels 2, 2;
+F in I,
+F^2 = 4, F/2 not a root, so electric charges are integers and k_Y / k_2 = 5/3); h and s uniform
+among the
+level-matched shifts that keep the frame (random_shifts); torsion kappa uniform. Models with an
+element
+that is trivial on the left are skipped (possible extra gravitini). With `delta`: also a random
+extra
 order-2 shift that keeps F integral, i.e. another left lattice with the same right part.
-Counted per model: the drawn frame only. Complete: net (Q, u, d, L, e) = N (1, 1, 1, 1, 1) and nothing else.
+Counted per model: the drawn frame only. Complete: net (Q, u, d, L, e) = N (1, 1, 1, 1, 1) and
+nothing else.
 Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE MODELS_PER_CASE SEED LOG [delta]
 """
 

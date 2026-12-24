@@ -1,14 +1,20 @@
 r"""Net index of the Z6-I x Z3 orbifolds on lattices with right part A2^3 (task a2cubed).
 
-theta = (nu, shift h | 1/6, 1/6, -1/3), phi = (1, shift s | 1/3, -1/3, 0). Elements w^j phi^k n^e with
-w = theta^4 (shift W = 4 h + 2 chi), n = theta^3 (nu, shift V = 3 h + chi; nu^2 = e(p.chi)), S = 4 s. All
+theta = (nu, shift h | 1/6, 1/6, -1/3), phi = (1, shift s | 1/3, -1/3, 0). Elements w^j phi^k n^e
+with
+w = theta^4 (shift W = 4 h + 2 chi), n = theta^3 (nu, shift V = 3 h + chi; nu^2 = e(p.chi)), S = 4
+s. All
 right-moving massless fermions enter the index through constants:
   e = e' = 0:  sum_c R_c(g, k) sum_{p in L_c + a_g} e(p.a_k - a_g.a_k/2),  c in L*/L = Z3^3
-  otherwise :  sum_c3 X_c3(g, k) times the sum over vectors fixed by nu (e = 0) or P_I(L*) + a_g (e = 1).
-Seeds: product of 2i sin(pi angle) for g = 1; for (phi, w) the product over planes of the constants of
+  otherwise :  sum_c3 X_c3(g, k) times the sum over vectors fixed by nu (e = 0) or P_I(L*) + a_g
+  (e = 1).
+Seeds: product of 2i sin(pi angle) for g = 1; for (phi, w) the product over planes of the
+constants of
 one A2 plane, times e(kappa/3) (discrete torsion); (phi, w n) is the same on fixed states times
--e(s.chi). That phase is not derived: of +-e(j s.chi) only this one gives real integers (all cases of
-a2cubed_lattices.py). Everything else follows from S and T; the closure is asserted, and that all net
+-e(s.chi). That phase is not derived: of +-e(j s.chi) only this one gives real integers (all cases
+of
+a2cubed_lattices.py). Everything else follows from S and T; the closure is asserted, and that all
+net
 numbers are integers. a2cubed_engine.py checks it.
 """
 
@@ -88,7 +94,6 @@ class Index:
         self.v2 = 6 * self.h + 3 * lat.chi  # 2 V + chi
         self.A = np.array([4 * self.h + 2 * lat.chi, 4 * self.s, 3 * self.h + lat.chi])
         self.check()
-        self.g = lat.ip(self.A, self.A)
         self.K = 2 ** (lat.n / 2) / lat.detI**0.5
         self.solve(-e(float(lat.ip(self.s, lat.chi))))
 
@@ -102,7 +107,7 @@ class Index:
         assert np.abs(c - np.round(c)).max() < 1e-5, ("level matching", c)
 
     def solve(self, sign):
-        lat, g, tab, todo = self.lat, self.g, {}, []
+        lat, tab, todo = self.lat, {}, []
         n16, xi = lat.n / 16, lat.chi
         ax = lat.ip(self.A, xi)
         w3, s3, v2 = 3 * self.A[0], 3 * self.A[1], self.v2
@@ -237,7 +242,8 @@ class Index:
         return q[keep], n[keep]
 
     def roots(self):
-        """Charges of the massless gauge bosons (twisted sectors have none: the right vacuum moves)."""
+        """Charges of the massless gauge bosons (twisted sectors have none: the right vacuum
+        moves)."""
         lat = self.lat
         r = static_roots(lat)
         fx = np.abs(r @ lat.nu - r).max(1) < EPS
@@ -279,7 +285,8 @@ def gs(lat, q, n):
 
 
 def merged(lat, q, n):
-    """{integer charge (72 q . basis of I), first nonzero entry > 0: net number}; neutral left out."""
+    """{integer charge (72 q . basis of I), first nonzero entry > 0: net number}; neutral left
+    out."""
     y = np.round(72 * lat.ip(q, lat.I))
     assert np.abs(72 * lat.ip(q, lat.I) - y).max(initial=0) < 1e-2
     d = defaultdict(float)

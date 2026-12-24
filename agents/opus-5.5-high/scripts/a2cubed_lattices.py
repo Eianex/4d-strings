@@ -1,14 +1,20 @@
-r"""Left lattices for a true Z6-I twist with an extra rotation (1/3, -1/3, 0): short list (task a2cubed).
+r"""Left lattices for a Z6-I twist with an extra rotation (1/3, -1/3, 0) (task a2cubed).
 
-Gamma(22, 6) has right part A2^3, so the left part L is even, of rank 22, with L*/L = Z3^3 and the form
-of A2^3.  Rule of the list: the roots of L have rank 22 and only components A2, E6, E8. Then L is the
+Gamma(22, 6) has right part A2^3, so the left part L is even, of rank 22, with L*/L = Z3^3 and the
+form
+of A2^3.  Rule of the list: the roots of L have rank 22 and only components A2, E6, E8. Then L is
+the
 root lattice with a ternary glue code C (coordinates: E6 blocks, weight 4/3; A2 blocks, weight 2/3).
-theta acts on the left as nu times a shift, nu a permutation of the simple roots of order 2: swaps of
-equal blocks, possibly with a diagram automorphism, and diagram automorphisms of single blocks. On L*/L
+theta acts on the left as nu times a shift, nu a permutation of the simple roots of order 2: swaps
+of
+equal blocks, possibly with a diagram automorphism, and diagram automorphisms of single blocks. On
+L*/L
 it must be (-1, -1, 1) on classes r1, r2, r3 of norm 2/3 mod 2, orthogonal mod 1.
 
-`Lat`     blocks, code, nu, optional extra order-2 shift; short vectors of L* + a and of P_I(L*) + a.
-`cases`   the list.   `frames`: colour, weak of level 2 and F in I, F^2 = 4; `outside`: F/2 not a root.
+`Lat`     blocks, code, nu, optional extra order-2 shift; short vectors of L* + a and of P_I(L*) +
+a.
+`cases`   the list.   `frames`: colour, weak of level 2 and F in I, F^2 = 4; `outside`: F/2 not a
+root.
 Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE
 """
 
@@ -178,7 +184,8 @@ def lattice_basis(rows):
 
 
 class Lat:
-    """kinds: string of '8', '6', '2'; code: rows over F3 on the '6' and '2' blocks; perm, sign: nu maps
+    """kinds: string of '8', '6', '2'; code: rows over F3 on the '6' and '2' blocks; perm, sign:
+    nu maps
     block i to block perm[i], glue class x to sign[i] x (the '8' blocks have sign 1)."""
 
     def __init__(self, kinds, code, perm, sign, delta=None):
@@ -535,7 +542,8 @@ def codes(k6, k2, dim, rng, tries=60):
 
 
 def involutions(kinds, code):
-    """(perm, sign) of order 2 that preserve the code; sign = -1 is a diagram automorphism. Swaps may
+    """(perm, sign) of order 2 that preserve the code; sign = -1 is a diagram automorphism. Swaps
+    may
     carry signs."""
     n = len(kinds)
     words = {tuple(x) for x in span3(code).tolist()} if len(code) else {(0,) * n}

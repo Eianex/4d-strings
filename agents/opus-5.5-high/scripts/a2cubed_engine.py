@@ -1,13 +1,19 @@
 """Exact spectrum of the Z6-I x Z3 orbifolds with right part A2^3 (task a2cubed): second method.
 
-The engine with two commuting rotations of z3xz6_engine.py (branch local-z3xz6), moved to the lattices of
-a2cubed_lattices.py: theta now rotates the right planes by (1/6, 1/6, -1/3), phi by (1/3, -1/3, 0), and the
-square of the lift of nu may be e(p.chi). Cyclic pairs come from front_a3.Orbifold, the other pairs from
-seeds Z(phi, theta^j) times numbers lambda_j fixed by the operator algebra up to the discrete torsion.
-Only the lattice and the shifts are shared with a2cubed_index.py. n (reversed left signs) must be even.
+The engine with two commuting rotations of z3xz6_engine.py (branch local-z3xz6), moved to the
+lattices of
+a2cubed_lattices.py: theta now rotates the right planes by (1/6, 1/6, -1/3), phi by (1/3, -1/3,
+0), and the
+square of the lift of nu may be e(p.chi). Cyclic pairs come from front_a3.Orbifold, the other
+pairs from
+seeds Z(phi, theta^j) times numbers lambda_j fixed by the operator algebra up to the discrete
+torsion.
+Only the lattice and the shifts are shared with a2cubed_index.py. n (reversed left signs) must be
+even.
 Run: PYTHONPATH=src;agents/opus-5.5-high/scripts python FILE CASE_NUMBER SEED
 """
 
+import gc
 import json
 import math
 import sys
@@ -108,6 +114,7 @@ class Model:
         self.common = self.engine((1, 0)).I
         self.base = np.array((self.common.basis * coords).tolist(), float)[:, :22]
         self.choice, self.seeds, self.lam = choice, {}, None
+        self.lean = False  # True: keep no expansions, and few lists of vectors
 
     # ------------------------------------------------------------ cyclic pairs
     def power(self, g):
@@ -198,10 +205,10 @@ class Model:
                 coef *= 2 * math.sin(math.pi * float(pk))
             bos.append(("R", "B", 0, a1, b1))
         out = {}
-        for (al, be), sgn in (((0, 0), 1), ((0, HALF), -1), ((HALF, 0), -1), ((HALF, HALF), -1)):
+        for (aa, bb), sgn in (((0, 0), 1), ((0, HALF), -1), ((HALF, 0), -1), ((HALF, HALF), -1)):
             c, fac = coef * 0.5 * sgn, []
             for i in range(4):
-                a1, b1, ph = fa._canon_theta(Fr(al) - vg[i], Fr(be) - vk[i], False)
+                a1, b1, ph = fa._canon_theta(Fr(aa) - vg[i], Fr(bb) - vk[i], False)
                 c *= fa.e2pi(-ph)
                 fac.append(("R", "F", i, a1, b1))
             key = (left - lat.r, 3 - 4, tuple(sorted(bos)) + tuple(fac))
@@ -248,8 +255,17 @@ class Model:
                 o._z.clear()
             else:
                 z, j = self.raw(g, k)
-            self.single[g, k, below] = Labelled(self, z).expand(0, 0, below=below), j
-        x, j = self.single[g, k, below]
+            x = Labelled(self, z).expand(0, 0, below=below), j
+            if self.lean:
+                if al.memory() > 180:
+                    self.cache.clear()
+                    gc.collect()
+                al.guard(300)
+            else:
+                self.single[g, k, below] = x
+        else:
+            x = self.single[g, k, below]
+        x, j = x
         lam = 1 if j is None else self.numbers()[self.choice][j]
         return {y: lam * c for y, c in x.items()}
 
@@ -331,14 +347,42 @@ SECTORS = [(a, b) for a in range(6) for b in range(3)]
 PAIRED = {g: (-g[0] % 6, -g[1] % 3) for g in SECTORS}
 
 
-def spectrum(m, below=False):
-    """Sectors of one of each pair g, g^-1 (CPT gives the other)."""
-    out = {}
+def spectrum(m, below=False, stream=False):
+    """Sectors of one of each pair g, g^-1 (CPT gives the other). `stream`: forget the expansions
+    of a
+    sector when it is done, and the lists of vectors when memory grows."""
+    out, m.lean = {}, stream
     for g in SECTORS:
         if PAIRED[g] in out and PAIRED[g] != g:
             continue
         out[g] = m.sector(g, below)
+    m.lean = False
     return out
+
+
+def torsion(m, lat, h, s, kappa):
+    """The engine's torsion choice that agrees with kappa of the index in the sector phi."""
+    q, n = ai.Index(lat, h, s, kappa).sector((0, 1), 0)
+    mine = signed(lat, q, n)
+    good = []
+    for m.choice in range(3):
+        c = Counter()
+        for (ch, r, _), k in m.sector((0, 1)).items():
+            if abs(r[0]) == HALF:
+                c[ch] += k * (1 if r[0] < 0 else -1)
+        e = signed(lat, charges(m, list(c)), list(c.values()))
+        if any(all(e.get(k, 0) == x * mine.get(k, 0) for k in {*e, *mine}) for x in (1, -1)):
+            good.append(m.choice)
+    m.single.clear()
+    return good
+
+
+def signed(lat, q, n):
+    y = np.round(72 * lat.ip(q, lat.I)).astype(int)
+    c = Counter()
+    for x, k in zip(y.tolist(), n, strict=True):
+        c[tuple(x)] += k
+    return {x: round(k) for x, k in c.items() if round(k) and any(x)}
 
 
 def fermions(spec):
@@ -361,15 +405,15 @@ def charges(m, chs):
     return np.array([[float(t) for t in c] for c in chs]) @ gi @ m.base
 
 
-def compare(lat, h, s, choice=None, tach=False, closure=True):
+def compare(lat, h, s, choice=None, tach=False, closure=True, m=None):
     """Engine against index for the three torsions; one dictionary for each."""
     t0 = time.time()
-    m = Model(lat, h, s)
+    m = m or Model(lat, h, s)
     index = [ai.merged(lat, *ai.Index(lat, h, s, k).net()) for k in range(3)]
     out = []
     for ch in range(3) if choice is None else (choice,):
         m.choice = ch
-        spec = spectrum(m)
+        spec = spectrum(m, stream=choice is not None)
         weyl, _ = fermions(spec)
         q = charges(m, list(weyl))
         net = ai.merged(lat, q, np.array(list(weyl.values()), float))
@@ -417,7 +461,7 @@ def compare(lat, h, s, choice=None, tach=False, closure=True):
         res["seconds"], res["MB"] = round(time.time() - t0), round(al.memory())
         out.append((res, spec, weyl, m))
         print(json.dumps(res), flush=True)
-        al.guard()
+        al.guard(300)
     return out
 
 

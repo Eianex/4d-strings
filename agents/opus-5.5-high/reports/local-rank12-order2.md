@@ -22,6 +22,17 @@ enteras. «Fuera de SU(5)» es que las raíces dentro del espacio de a, b, w, F 
 
 Memoria: un proceso, 200 MB como mucho.
 
+**Ampliación (24 de diciembre, tras reanudar; escrita y subida antes de calcularla).** `index-audit` ha visto que en det 192 un negativo cayó porque color y débil
+solo se buscaban en raíces de nivel 2. También valen como diagonal de dos factores de nivel 1 (toda inmersión de índice 2 de SU(3) o SU(2) en un grupo de
+nivel 1 es así). El punto 1 tiene ese mismo hueco. Se añade:
+
+6. *Rango verdadero*: ningún bosón de gauge neutro bajo el Cartan de rango dim I.
+7. *Lecturas diagonales*: todos los h de las redes de rango 12 y 10, con color, débil o los dos como diagonal, una por órbita de Weyl. Cada mitad conmuta con
+   la hipercarga; F ∈ I, F² = 4, F·h entero.
+8. *Redes de rango 18 que salen con δ*: ahí solo cabe la diagonal. Los h no caben en una lista: si se cuentan, será una muestra y se dirá su tamaño.
+9. *Acierto*: tres familias netas exactas, ningún exótico neto, un campo sin masa neutro bajo el Modelo Estándar que une las mitades, motor exacto igual a la
+   cuenta y D = 0 (todas las D, con el término de Fayet–Iliopoulos) con solo 12 generadores sin romper. F = 0 no se mira.
+
 ## Estado parcial (EN PAUSA, 24 de diciembre, 12:55). Aún no hay respuesta sobre las tres familias
 
 * **El filtro de R6443 no se aplica**: pide rango 14 y det 768, y estas redes tienen rango 12 o 10. La cuenta es barata, así que se contará todo sin filtro.

@@ -3,7 +3,7 @@ r"""Search for the best vacuum pattern of a content by annealing over sets of ve
 
 State: a set S of vevs, one component of each multiplet, always D-flat (linear program) and protected: a covector y with y.q >= 0 on S and
 y.(H_u + L) > 0 for all L (linear program). Moves: one to three vevs on or off. Cost: pairs without mass; larger group left; least miss of the
-three forces with at most N chosen copies, every other copy at M_s eps^k with its true least order k (minimum assignment over the allowed terms).
+three forces with at most N chosen copies, every other copy at 1.4e18 GeV x eps^k with its true least order k (minimum assignment over the allowed terms).
 Every good set is measured again with the functions of a2cubed_rank_tests.py (712eb02b) and exact certificates. A sample: "not found" is no proof.
 Run: python FILE DEFINITIONS.json OUT.jsonl KMAX N SECONDS SEEDS [only=LLQ ...] ROW:TORSION:ORDER ...
 """
@@ -18,10 +18,12 @@ import a2cubed_check_models as cm
 import a2cubed_rank_fields as rf
 import a2cubed_rank_tests as rt
 import numpy as np
+import wide_tests_heavy as wh
 import wide_tests_protect as wp
 from scipy.optimize import linear_sum_assignment, linprog
 
 L0 = log(5.27e17 * sqrt(4 * pi / 12) / rt.MZ)
+DE = log(wh.UNIT / (5.27e17 * sqrt(4 * pi / 12)))  # vevs are in units of 1/sqrt(alpha') = 1.4e18 GeV
 NONE = 99
 TYPE = {v: k for k, v in rt.NAME.items()}
 
@@ -33,20 +35,31 @@ class Forces:
         self.memo, self.lp = {}, {}
         self.only = [tuple(sorted(TYPE[x] for x in o)) for o in only]  # the types of the chosen copies, e.g. LLQ; empty: every choice
 
-    def one(self, sums, chosen, light, tops):
-        key = tuple(sorted(sums.items())), chosen, light, tops
-        if key in self.lp:
-            return self.lp[key]
+    def one(self, sums, num, chosen, light, tops):
+        """sums: total order of the natural copies of each type; num: (copies, copies of order 1) of each type; tops: floors."""
+        key = tuple(sorted(sums.items())), tuple(sorted(num.items())), chosen, light, tops
+        if key not in self.lp:
+            self.lp[key] = min(self.half(sums, num, chosen, light, tops, small) for small in (False, True))
+        return self.lp[key]
+
+    def half(self, sums, num, chosen, light, tops, small):
+        """small: E = log 1/eps below DE, where a copy of order 1 sits above M_s and does not count."""
         free = [(t, 0) for t in chosen] + [(t, 5) for t in light]
         n = len(free)
         a = np.zeros((3, n + 4))  # free masses, E, su, x, miss
+        const = np.zeros(3)
         for i, (t, _) in enumerate(free):
             a[:, i] = rt.db(t) / 2 / pi
-        for t, k in sums.items():
-            a[:, n] += rt.db(t) * k / 2 / pi
+        for t, k in sums.items():  # log(M_s / M) = k E - DE - (x - 12) / 24
+            m1 = num[t][1] if small else 0
+            d = rt.db(t) / 2 / pi
+            a[:, n] += d * (k - m1)
+            a[:, n + 2] -= d * (num[t][0] - m1) / 24
+            const -= d * (num[t][0] - m1) * (DE - 0.5)
         sb, b = rt.SUSY / 2 / pi, rt.SM / 2 / pi
-        a[:, n + 1], a[:, n + 2] = -sb, rt.K - (sb + b) / 24
-        const = sb * (L0 + log(rt.MZ / 1e3) + 0.5) + b * (L0 + 0.5) - rt.INV
+        a[:, n + 1] = -sb
+        a[:, n + 2] += rt.K - (sb + b) / 24
+        const = const + sb * (L0 + log(rt.MZ / 1e3) + 0.5) + b * (L0 + 0.5) - rt.INV
         m = np.zeros((3, n + 4))
         m[:, -1] = 1
         ub, rhs = [*(a - m), *(-a - m)], [*(-const), *const]
@@ -55,14 +68,16 @@ class Forces:
                 w = np.zeros(n + 4)
                 w[n], w[i] = k, -1
                 ub.append(w)
-                rhs.append(0)
-        cap = min((L0 + log(rt.MZ / rt.floor(t, False)) - 0.05) / k for t, k in tops)  # no natural copy below its floor
+                rhs.append(DE)
+        cap = min((L0 + log(rt.MZ / rt.floor(t, False)) + DE - 0.05) / k for t, k in tops)  # no natural copy below its floor
+        lo, up = (log(2), min(DE, cap)) if small else (DE, min(cap, log(20)))
+        if up < lo:
+            return 99.0
         top = [(0, L0 + log(rt.MZ / rt.floor(t, False))) for t, _ in free]
         c = np.zeros(n + 4)
         c[-1] = 1
-        r = linprog(c, A_ub=np.array(ub), b_ub=rhs, bounds=[*top, (log(2), max(log(2), min(cap, log(20)))), (0, log(10)), (5, 25), (0, None)], method="highs")
-        self.lp[key] = float(r.x[-1]) if r.status == 0 else 99.0
-        return self.lp[key]
+        r = linprog(c, A_ub=np.array(ub), b_ub=rhs, bounds=[*top, (lo, up), (0, log(10)), (5, 25), (0, None)], method="highs")
+        return float(r.x[-1]) if r.status == 0 else 99.0
 
     def choices(self, orders, light, m):
         """The copies of the given types with the highest or the lowest orders."""
@@ -92,8 +107,12 @@ class Forces:
                 if any(orders[t].count(k) < c.count((t, k)) for t, k in c):
                     continue
                 sums = {t: sum(k for k in ks if k != NONE) for t, ks in orders.items()}
+                num = {t: [len(ks) - ks.count(NONE), ks.count(1)] for t, ks in orders.items()}
                 for t, k in c:
                     sums[t] -= k
+                    num[t][0] -= 1
+                    num[t][1] -= k == 1
+                num = {t: tuple(v) for t, v in num.items()}
                 tops = []
                 for t, ks in sorted(orders.items()):
                     rest = [k for k in ks if k != NONE]
@@ -102,7 +121,7 @@ class Forces:
                             rest.remove(k)
                     if rest and t in ((1, 0, 0, 2), (1, 0, 0, -4)):
                         tops.append((t, max(rest)))
-                best = min(best, self.one(sums, tuple(t for t, _ in c), light, tuple(tops or [((0, 0, 0, 6), 1)])))
+                best = min(best, self.one(sums, num, tuple(t for t, _ in c), light, tuple(tops or [((0, 0, 0, 6), 1)])))
         self.memo[key] = best
         return best
 
@@ -205,7 +224,7 @@ def start(st, cov, h, seed):
     return (a if not seed else 1), None, None
 
 
-def measure(st, cov, h, on):
+def measure(st, cov, h, on, n=4):
     """Tests 3, 4, P, 5 of the set with random coefficients and exact fractions."""
     v = [cov.vev[k] for k in on]
     st.set_vevs(v)
@@ -213,10 +232,13 @@ def measure(st, cov, h, on):
     st.mass_terms()
     rk, _ = st.ranks(s, x)
     od, ex = st.orders(rk), st.exact(s, x)
-    c, f = wp.tuned(od)
+    light = sum(k is None for ks in od.values() for k in ks)
+    f = wh.least(od, (1e3, 3e3, 1e4), max(n, light))
+    c = max(f) if f[max(f)][0] <= 0.5 else 99
+    c = c, c - light if c < 99 else 99, light
     out = {"H_u": h, "vevs": [v[i] for i in s], "left (Cartan, roots)": st.left(s), "colour pairs without mass": wp.colour_missing(st, rk), "light up": st.light_top(h, s, x),
            "orders": {rt.name(t): k for t, k in od.items()}, "exact |v|^2": [str(e) for e in ex] if ex else None, "covector": cov.certificate(h, [on[i] for i in s]),
-           "copies (all, chosen, light)": c, "forces": f.get("least number")}  # fmt: skip
+           "copies (all, chosen, light)": c, "forces": f}  # fmt: skip
     sv = out["light up"]
     out["passes 3, 4, P"] = bool(ex and out["covector"] and out["left (Cartan, roots)"] == (4, 0) and not out["colour pairs without mass"] and sv[0] >= 0.3 and (len(sv) == 1 or sv[1] < 1e-6))
     st.set_vevs(cov.vev)
@@ -249,9 +271,11 @@ def main(defs, out, kmax, n, seconds, seeds, *models):
                 moves, c, od = an.run([int(k) for k in st.flat(on)[0]], float(seconds))
                 run = {"H_u": h, "seed": seed, "moves": moves, "last cost": round(c, 2), "sets": len(an.best), "orders": {rt.name(t): k for t, k in od.items()}}
                 got = []
-                for _, on2, _ in sorted(an.best.values(), key=lambda b: b[0])[:4]:
-                    r = measure(st, cov, h, on2)
+                for _, on2, _ in sorted(an.best.values(), key=lambda b: b[0])[:6]:
+                    r = measure(st, cov, h, on2, int(n))
                     got.append((r["passes 3, 4, P"], r["copies (all, chosen, light)"], r["light up"]))
+                    if r["passes 3, 4, P"]:
+                        rec.setdefault("sets", []).append(r)
                     if r["passes 3, 4, P"] and (best is None or r["copies (all, chosen, light)"] < best["copies (all, chosen, light)"]):
                         best = r
                 run["measured"] = got

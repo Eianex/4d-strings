@@ -3,18 +3,10 @@
 `opus-5.5-high`, tarea wide-tests, 2026-12-24. En curso. Entrada: `local-a2cubed-wide` @ 34a293e3 (37 contenidos con todos los filtros), `local-a2cubed-rank` @ 712eb02b (pruebas),
 `local-a2cubed-flat` @ 36ff1d13 y `local-a2cubed-check` @ 7ac47218 (ya en la rama modelo). IDs R6890 a R6899, propuestos.
 
-## Veredicto parcial de los tres primeros (24 de diciembre)
+## Aviso: el veredicto parcial de ec06ef1a queda retirado
 
-**Ninguno de los tres es mejor que el 28.** Los tres espectros son los de la lista. Los tres pasan las pruebas 1 a 4. Caen en las fuerzas, a un lazo y sin umbrales de cuerda:
-
-| contenido | pares | copias que hay que elegir, cota inferior sobre cualquier vacío con masas de 1 a 4 vevs | lo mejor visto |
-|---|---:|---:|---:|
-| B5D572C08D8E | 17 | 3 | 9 |
-| DEE022226ED3 | 17 | 5 o más | no casa con el primer conjunto |
-| D6119D648693 | 13 | 4 | 7 |
-| 28 (referencia) | 26 | 1 | 2 |
-
-La cota no mira el vacío: deja que cada copia tenga cualquier orden entre 1 y 4 y ε entre 0,05 y 0,5. Con órdenes hasta 8 baja a 1, 5 o más, y 3.
+Decía que B5D572C08D8E, DEE022226ED3 y D6119D648693 necesitan al menos 3, 5 y 4 masas elegidas en cualquier vacío. Ese cálculo pasaba los productos de vevs a GeV con M_s = 5,27·10¹⁷ g_st, como `a2cubed-rank`.
+Lo correcto es 1/√α′ = 1,4·10¹⁸ GeV (corrección de `a2cubed-28-qqql` @ 1b8f1657). Con esa unidad las cotas bajan a **1, 5 o más, y 1**: solo DEE022226ED3 sigue cerrado con masas de hasta cuatro vevs. Los otros dos vuelven a estar abiertos y se buscan sus vacíos.
 
 # Criterio de aceptación, escrito antes de calcular
 

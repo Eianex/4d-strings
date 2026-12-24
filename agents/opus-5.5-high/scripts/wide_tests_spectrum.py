@@ -2,7 +2,7 @@
 """Exact spectra of the best contents of a2cubed-wide against its list (task wide-tests, test 0).
 
 Writes the selected models in the format of a2cubed_check_models.load, then compares. The three asked for come first, the rest by rank.
-Run: python FILE a2cubed_wide.json DEFINITIONS_OUT.json OUT.jsonl [KEY ...]
+Run: python FILE a2cubed_wide.json DEFINITIONS_OUT.json OUT.jsonl [skip=OLD_DEFINITIONS.json] [KEY ...]
 """
 
 import json
@@ -15,11 +15,17 @@ import a2cubed_check_models as cm
 FIRST = ["B5D572C08D8E", "DEE022226ED3", "D6119D648693"]
 
 
-def select(wide):
+def select(wide, skip=None):
+    """The models that pass the filters and the force rule; with skip (an earlier DEFINITIONS file), the earlier ones, then the new ones by number of pairs."""
     with open(wide, encoding="utf8") as fo:
         d = json.load(fo)
     ok = [m for m in d["models"] if all(m["passes [P<=18, F3, F4, F5]"]) and m["force rule leaves it open"]]
     ok.sort(key=lambda m: (FIRST.index(m["key"]) if m["key"] in FIRST else 9, m["rank"]))
+    if skip:
+        with open(skip, encoding="utf8") as fo:
+            first = json.load(fo)["models"]
+        old = {m["key"] for m in first}
+        ok = first + sorted((m for m in ok if m["key"] not in old), key=lambda m: (m["P"], m["rank"]))
     cases = {k: v | {"432 chi": [0] * 22} for k, v in d["cases"].items()}  # chi is not used by the engine
     return {"cases": cases, "models": ok}
 
@@ -38,12 +44,15 @@ def pairs(cont):
 
 
 def main(wide, defs, out, *keys):
-    d = select(wide)
+    skip = next((k[5:] for k in keys if k.startswith("skip=")), None)
+    keys = [k for k in keys if "=" not in k]
+    d = select(wide, skip)
     with open(defs, "w", encoding="utf8") as fo:
         json.dump(d, fo)
     print(len(d["models"]), "models")
+    known = len(json.load(open(skip, encoding="utf8"))["models"]) if skip else 0
     for row, m in enumerate(d["models"]):
-        if keys and m["key"] not in keys:
+        if row < known or (keys and m["key"] not in keys):
             continue
         t0 = time.time()
         o, tor = m["engine (order of planes, torsion)"]

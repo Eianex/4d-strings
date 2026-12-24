@@ -1,7 +1,7 @@
 # ruff: noqa: E501
 """Least number of single masses that must be chosen in ANY vacuum of a given content (task wide-tests).
 
-Test 5 of a2cubed_rank_tests.py (712eb02b) lets a copy weigh M_s eps^k with one 0.05 <= eps <= 0.5, or be chosen (or left light), down to its floor.
+Test 5 of a2cubed_rank_tests.py (712eb02b) lets a copy weigh M_0 eps^k with one 0.05 <= eps <= 0.5 (M_0 = 1/sqrt(alpha') = 1.4e18 GeV here; unit=None: M_s, as there), or be chosen (or left light), down to its floor.
 k = 0 is impossible: a mass term needs at least one vev (rule R: sum m_i = n - 3 >= 0 for n fields). Here k is relaxed to any real number between 1 and
 KMAX for each copy, so the count is a lower bound over all sets of vevs and all mass orders up to KMAX.
 One loop, k = (2, 2, 10/3), miss <= 0.5 in 1/alpha, superpartners between 1 and 10 TeV, 1/alpha_st between 5 and 25. No string thresholds.
@@ -30,12 +30,15 @@ def compositions(sizes, total):
             yield (n, *rest)
 
 
-def miss(pairs, chosen, kmax, strict=False, shift=rt.NO_THRESHOLD, heavy=None):
+def miss(pairs, chosen, kmax, strict=False, shift=rt.NO_THRESHOLD, heavy=None, unit=1.4e18):
     """Least miss over eps, orders in [1, kmax], chosen masses, superpartners and 1/alpha_st (cells of width 1, M_s fixed inside)."""
     ts, best = list(pairs), (99.0, None)
     n = len(ts)
-    for x0 in np.arange(5.5, 25, 1.0):
+    for x0, small in itertools.product(np.arange(5.5, 25, 1.0), (False, True)):
         ms = 5.27e17 * sqrt(4 * pi / x0)
+        de = log((unit or ms) / ms)  # log(M_s / M) = k E - de for a natural copy, or 0 above M_s (small: E < de, order 1 above M_s)
+        if small and de <= log(2):
+            continue
         r = rt.INV - rt.SM * log(ms / rt.MZ) / 2 / pi - shift
         a = np.zeros((3, 2 * n + 4))  # L natural and L chosen of each type, superpartners, E = log 1/eps, x, miss
         for i, t in enumerate(ts):
@@ -48,14 +51,18 @@ def miss(pairs, chosen, kmax, strict=False, shift=rt.NO_THRESHOLD, heavy=None):
         for i, (t, c) in enumerate(zip(ts, chosen, strict=True)):
             k, low = pairs[t] - c, log(ms / rt.floor(t, strict))
             if k:
-                for s, v in ((-1, k), (1, -k * kmax)):
+                for s, v, w0 in ((-1, 0 if small else k, 0 if small else k * de), (1, -k * kmax, -k * de)):
                     w = np.zeros(2 * n + 4)
                     w[i], w[2 * n + 1] = s, v
                     ub.append(w)
-                    rhs.append(0)
+                    rhs.append(w0)
             up[i], up[n + i] = k * low, c * low
         lo[2 * n : 2 * n + 3] = (log(ms / 1e4), log(2), x0 - 0.5) if heavy is None else (log(ms / heavy), log(2), x0 - 0.5)
         up[2 * n : 2 * n + 3] = (log(ms / 1e3), log(20), x0 + 0.5) if heavy is None else (log(ms / heavy), log(20), x0 + 0.5)
+        if small:
+            up[2 * n + 1] = de
+        elif unit:
+            lo[2 * n + 1] = max(log(2), de)
         c = np.zeros(2 * n + 4)
         c[-1] = 1
         s = linprog(c, A_ub=np.array(ub), b_ub=rhs, bounds=list(zip(lo, up, strict=True)), method="highs")

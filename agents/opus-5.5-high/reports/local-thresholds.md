@@ -27,3 +27,7 @@ Entre 10⁻⁵ y 10⁻³ en la tercera fila: sin veredicto hasta afinar la malla
 Un cambio que toque a las tres fuerzas por igual se cuenta aparte: se absorbe en g y no afecta a R6135.
 
 **Reglas.** El código sale de la definición del modelo (red, giro, desplazamiento) guardada en `data/s5c_check_definition.json`. No importo `e6_thresholds_s5c.py`, y no lo abro hasta guardar mis números. Ya he leído `reports/thresholds-s5c.md`, así que conozco los valores que busco: la comprobación es independiente en el código, no a ciegas.
+
+## Números propios (guardados antes de abrir el código de R6134)
+
+Δ/k por familia (N = 1, θ², θ³): color −3,23567424; −0,13815693; −3,63760973, total −7,01144089. Débil −3,23567424; +0,45994363; −3,63760973, total −6,41334033. Hipercarga: en cálculo.

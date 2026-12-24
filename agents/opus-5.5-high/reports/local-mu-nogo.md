@@ -45,3 +45,12 @@ Aquí SU(5) se cambia por tres niveles y dos matrices de Yukawa de rango 3.
 - **Tamaño de μ.** Se da m_{3/2} vᵏ (Kähler) con k mínimo leído del conjunto, y f con 1/α₃ = 2/α_st. Vevs en 1/√α′ = 1,22·10¹⁸ GeV g_st. «Alcanzable» = 10³ GeV, o 10⁹–10¹¹ GeV, con v entre 0,1 y 0,3 sin elegir coeficientes.
 
 **Lo que no promete.** No explica por sí solo los fallos de 5 (solo up, L y Q) ni de det 192 28:684 (sin Yukawas down). «Permitido por cargas» no es «presente en W».
+
+# Segunda predicción, escrita antes de leer los datos de `a2cubed-filters` @ e195485e
+
+El encargo cuenta tres hechos de esa rama: en B8CDD4279DA2 y 551D40AD725A un H_u protegido y una up de rango 3 aparecen juntos, siempre con dos o más pares sin masa; en 2AD64AE1B09D proteger H_u deja un U(1). No he abierto sus datos ni sus comentarios.
+
+- **El teorema no predice los pares sin masa de los dos primeros, ni un mínimo.** Con cargas solas el mínimo es 0: mi programa ya tenía en 551D conjuntos con D = 0, H_u protegido y todo «no prohibido por ese vector». Decir ahora que los predecía sería falso.
+- **Lo que sí añado:** «no prohibido por un vector» es más débil que «hay un producto». En esos conjuntos los productos reales, con la regla del momento H (mᵢ ≥ 0), dan menos rango. La causa que propongo es esa regla, no las cargas.
+  Prueba: programa con cortes exactos (cada entrada sin producto trae un vector que la prohíbe, y ese corte vale para todos los conjuntos). Si termina en «imposible» con los nᵢ y es posible sin ellos, la propuesta se confirma. Si hay conjunto completo, las búsquedas se quedaron cortas.
+- **2AD64AE1B09D:** si el U(1) que queda es X y X(H_u) + X(H_d) ≠ 0, el teorema A obliga a que falle al menos un determinante: un par sin masa, o rango < 3 en down o leptones. Uno como mínimo; no predice más.

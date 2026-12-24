@@ -1,9 +1,11 @@
 # ruff: noqa: E501
 """One-loop forces with the spectrum of a vacuum of a2cubed_28_rsym_vacua.json: pairs with a mass in the vacuum keep it,
 pairs that the R symmetry keeps massless sit at M = r m_S (their mass comes from supersymmetry breaking), r common.
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE [NAME ...]
+With "table" instead of names: every number of light pairs, all at one common mass m_S, the others at M_s.
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE [NAME ... | table]
 """
 
+import itertools
 import json
 import sys
 from math import log, pi
@@ -41,7 +43,27 @@ def miss(sp, ratio=1.0, tiny=1e-13):
     return best
 
 
+def table():
+    """Best miss for every (sextet, W3, d, e, L) kept light at the common superpartner mass."""
+    ys, xs = np.linspace(3, 17, 141), np.arange(3, 30, 0.25)
+    t = np.array([[fo.target(x, min(10**y, f.ms(x))) for y in ys] for x in xs])
+    run = np.array([[max(log(f.ms(x) / 10**y), 0) / 2 / pi for y in ys] for x in xs])
+    res = []
+    for n in itertools.product((0, 1), (0, 1), range(10), range(8), range(9)):
+        six, w3, nd, ne, nl = n
+        b = np.array([nd + 5 * six, nl + 2 * w3, 2 / 3 * nd + 2 * ne + nl + 4 / 3 * six])
+        r = np.abs(t - run[..., None] * b).max(-1)
+        i, j = np.unravel_index(r.argmin(), r.shape)
+        res.append((round(float(r[i, j]), 2), *n, round(float(ys[j]), 1), float(xs[i])))
+    print("columns: miss, sextet, W3, d, e, L, log10 m_S, x; no extras:", next(r for r in res if not any(r[1:6])))
+    for lo, hi in ((8, 10), (10, 12), (12, 14)):
+        print(f"best with {lo} <= log10 m_S < {hi}:", sorted(r for r in res if lo <= r[6] < hi)[:8])
+    print("best with a light e pair:", sorted(r for r in res if r[4] and 8 <= r[6] < 12)[:4])
+
+
 def main(*names):
+    if names == ("table",):
+        return table()
     d = json.loads((ru.DATA / "a2cubed_28_rsym_vacua.json").read_text())
     for n in names or d:
         for rec in d[n]["draws"]:

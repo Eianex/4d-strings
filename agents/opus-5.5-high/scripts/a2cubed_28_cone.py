@@ -76,6 +76,7 @@ def content(path, parity=True):
 
 class Cone:
     def __init__(self, c, flat=True, eps=0.02, big_v=300.0, sup=None):
+        self.terms = []  # (binary, fields) of every entry of a matching
         self.sup, self.op = sup, {}  # sup: {(kind, fields): minimal supports}, else charges only
         self.c, self.rows, self.lb, self.ub, self.int = c, [], [], [], []
         self.q = c.q / UNIT
@@ -121,6 +122,7 @@ class Cone:
         by, z = {}, {}
         for r, k, x, g in terms:
             v = self.new(1, 0, 1, 1)[0]
+            self.terms.append((v, x))
             self.add(self.dot(x) | {v: self.big}, -np.inf, self.big)
             if self.sup is not None:
                 self.add({v: 1} | {self.support(m): -1 for m in self.sup.get(x, ())}, -np.inf, 0)
@@ -801,6 +803,119 @@ def anneal(path, kmax=6, seconds=120, seeds=4, start="parity_light_higgs_31"):
             break
 
 
+def always(path, parts="d,up", limit=600, first=0, last=99, margin=1e-3, seed=0, need_up=3, fix=()):
+    """`finite` at all orders. A term X used by a solution but impossible at any order in the closed set
+    b = {y . q >= 0} needs a field outside every closed set where X is impossible: an exact cut, added
+    when it is needed. A program without solution proves that no set exists (tolerance of HiGHS)."""
+    c, t0, margin = content(path), time.time(), float(margin)
+    h, ev, od, q, parts = c.top[0], c.even, c.odds, c.q / UNIT, parts.split(",")
+    s, rng, out, sets = AnyOrder(c, seeds=1, clash=False), np.random.default_rng(int(seed)), Counter(), []
+    names = {"d": ["d even", "d odd"], "e": ["e", "L odd"]}
+    names = [n for k in parts for n in names.get(k, [k])]
+    key = {k: n for n, k in enumerate(s.key)}
+
+    def number(charge):
+        k = tuple(np.rint(np.array(charge) * UNIT).astype(int).tolist())
+        if k not in key:
+            key[k] = len(s.key)
+            s.key.append(k)
+            s.yes.append(np.zeros((0, len(c.s)), bool))
+            s.no.append(np.zeros((0, len(c.s)), bool))
+        return key[k]
+
+    def closed(k, b):
+        """A large closed set that contains b and where term k is impossible, or None."""
+        x = np.array(s.key[k]) / UNIT
+        w = rng.random(len(b)) * ~b  # push y towards the fields that are out
+        m = s.q[b]
+        r = linprog(-x, A_ub=-m, b_ub=np.zeros(len(m)), bounds=(-1, 1), method="highs")
+        if -r.fun < 1e-7:
+            return None
+        y = r.x
+        for i in np.argsort(-w)[: int((~b).sum())]:
+            if s.q[i] @ y > -1e-9:
+                continue
+            m = np.vstack([s.q[s.q @ y > -1e-9], s.q[i]])
+            r = linprog(-x, A_ub=-m, b_ub=np.zeros(len(m)), bounds=(-1, 1), method="highs")
+            if -r.fun > 1e-7:
+                y = r.x
+        return s.q @ y > -1e-9
+
+    others = q[[i for i in ev["H"] if i != h]].sum(0)
+    free = [-6 * c.f.t / UNIT]
+    if "d" in parts:
+        free.append(-q[ev["d"] + ev["dc"]].sum(0))
+    if "e" in parts and len(od["H"]) == len(od["L"]):
+        free.append(-q[od["H"] + od["L"]].sum(0))
+    need_up = int(need_up)
+    ups = [[(i, j, h) for i, j in zip(a, x, strict=True)] for a in itertools.combinations(
+           c.of["Q"], need_up) for x in itertools.permutations(c.of["u"], need_up)]  # fmt: skip
+    cuts = {}  # term: closed sets, kept from case to case
+    for n, (x, j) in list(enumerate((x, j) for x in ups for j in ev["L"]))[int(first) : int(last)]:
+        t1, step = time.time(), 0
+        p = program(c, h, [k for k in parts if k != "up"], loose=True)
+        p.rows = [(r, margin if lo == 1e-2 else lo, hi) for r, lo, hi in p.rows]
+        p.lb[p.gates[j]] = 1
+        more = [-q[list(v)].sum(0) for v in x] + [-others - q[[k for k in ev["L"] if k != j]].sum(0)]
+        for v in free + more:
+            p.add({p.y[k]: a for k, a in enumerate(v) if a}, 0, np.inf)
+        var = {number(-v): [None] for v in free + more if np.abs(v).max() > 1e-9}
+        for v, fields in p.terms:
+            k = number(q[list(fields)].sum(0))
+            if any(s.key[k]):
+                var.setdefault(k, []).append(v)
+
+        def cut(k, z, p=p, var=var):
+            row = {p.on[c.s[i]]: 1 for i in np.flatnonzero(~z)}
+            for v in var[k]:
+                p.add(row if v is None else row | {v: -1}, 1 if v is None else 0, np.inf)
+
+        for i in c.s if fix else ():  # control: a given set
+            p.lb[p.on[i]] = p.ub[p.on[i]] = int(i in fix)
+        word = "impossible" if tighten(p, free + more, margin) is None else "open"
+        for k in var if word == "open" else ():
+            for z in cuts.get(k, ()):
+                cut(k, z)
+        while word == "open" and (left := float(limit) - time.time() + t1) > 1:
+            step += 1
+            on = p.solve(left, 1.0, float(rng.choice([-1, 0])))
+            if on is None:
+                word = "impossible" if p.status == 2 else "open"
+                break
+            b = np.isin(c.s, on)
+            if not fix:
+                b |= s.q @ np.array(p.x)[list(p.y)] > -1e-7
+            got = s.present(b)
+            lack = s.lack(b, got)
+            lack["up"] = max(0, lack["up"] - 3 + need_up)
+            if not any(lack[k] for k in ["Higgs pairs", *names]) and s.reach(b):
+                word = "possible"
+                sets.append([c.s[i] for i in np.flatnonzero(b)])
+                print("   set", sets[-1])
+                break
+            new = 0
+            for k, vs in var.items():
+                if got[k]:
+                    continue
+                used = vs == [None] or any(p.x[v] > 0.5 for v in vs)
+                for _ in range(3 if used else 1):
+                    z = closed(k, b)
+                    if z is not None and not any((z == w).all() for w in cuts.get(k, ())):
+                        cuts.setdefault(k, []).append(z)
+                        cut(k, z)
+                        new += 1
+            if step % 10 == 0:
+                print("   step", step, "cuts", sum(map(len, cuts.values())), "lack",
+                      {k: v for k, v in lack.items() if v}, round(time.time() - t1), "s",
+                      flush=True)  # fmt: skip
+            assert new, "no cut"
+        out[word] += 1
+        print("case", n, x, "L", j, "|", word, "| steps", step, "cuts", sum(map(len, cuts.values())),
+              round(time.time() - t0), "s", flush=True)  # fmt: skip
+    print("always", parts, "up", need_up, "|", dict(out), flush=True)
+    return dict(out), sets, s, cuts
+
+
 class Clauses(Cone):
     """The same conditions, exactly and at all orders, by clauses made when they are needed.
 
@@ -1375,6 +1490,7 @@ if __name__ == "__main__":
         "stored": stored,
         "explicit": explicit,
         "finite": finite,
+        "always": always,
         "anneal": anneal,
         "clauses": clauses,
         "halls": halls,

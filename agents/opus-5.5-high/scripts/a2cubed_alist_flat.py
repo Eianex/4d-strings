@@ -2,10 +2,11 @@
 """Can F = 0 and D = 0 hold together inside a symmetry? Integer programme on the supports of the vevs (a2cubed-alist-walk).
 
 Unknown: which invariant fields are on and their |v|^2. D = 0 with the Fayet-Iliopoulos term for the Cartan charges. An F equation with exactly one term on cannot
-vanish, so every term that is on needs a second one in the same equation, among all terms of W up to degree K. Off-diagonal hidden D terms are ignored and several
-components of one multiplet may be on, so `infeasible` is a proof for W cut at any degree up to K ... with that cut; `feasible` is only a start.
+vanish, so every term that is on needs a second one in the same equation, among all terms of W up to degree K. Several components of one multiplet may be on
+if every off-diagonal hidden D term has no pair or at least two pairs on, so `infeasible` is a proof for W cut at any degree up to K ... with that cut; `feasible` is only a start.
 `strict`: no equation has any term on (F = 0 term by term) up to degree K, one component per multiplet.
-`starts`: supports with random weights, for the walk. Every U(1) must be broken. Table: a2cubed_alist_walk.py table. Run: python FILE TABLE.pkl [SECONDS]
+`masses`: the pairs left without a mass term of at most that many vevs are minimised, with the H_u of the top left out; the lower bound is a proof for these conditions.
+Supports with random weights serve as starts of the walk. Every U(1) must be broken. Table: a2cubed_alist_walk.py table. Run: python FILE TABLE.pkl [SECONDS]
 """
 
 import pickle
@@ -28,7 +29,7 @@ def equations(d, k):
     return out
 
 
-def solve(d, k, strict=False, seconds=60, rng=None, big=4.0, low=1e-4, terms=0.0, single=True, cuts=()):
+def solve(d, k, strict=False, seconds=60, rng=None, big=4.0, low=1e-4, terms=0.0, single=True, cuts=(), masses=0, weights=None):
     """(status, fields on, |v|^2). big: largest |v|^2; status 2 = infeasible."""
     n, s = d["n"], np.abs(d["xi"]).max()
     r, c, v, lo, hi = [], [], [], [], []
@@ -73,16 +74,70 @@ def solve(d, k, strict=False, seconds=60, rng=None, big=4.0, low=1e-4, terms=0.0
                 add([(z[b], 1)] + [(z[o], -1) for o in t if o is not b], -np.inf, sum(o == b for o in t) - 1.0)
     for b in cuts:
         add([(i, 1) for i in b], 1, np.inf)
+    if not single:                                                       # an off-diagonal hidden D term with one pair on cannot vanish either
+        for o, _ in d["ops"]:
+            y = []
+            for j, i in zip(*np.nonzero(o), strict=True):
+                y.append(nv)
+                add([(int(i), 1), (int(j), 1), (nv, -1)], -np.inf, 1)
+                add([(nv, 1), (int(i), -1)], -np.inf, 0)
+                add([(nv, 1), (int(j), -1)], -np.inf, 0)
+                nv += 1
+            for x in y:
+                add([(x, 1)] + [(q, -1) for q in y if q != x], -np.inf, 0)
+    nw, slack = nv, {}
+    if masses:                                                           # a matching of the pairs whose entries have a term on with at most `masses` vevs
+        zz, dg = {}, (d["pos"] < n).sum(1)
+        for t in d["kinds"]:
+            nr, nc = d["shape"]["M" + t]
+            sup = {}
+            for q in np.flatnonzero((d["ten"] == d["names"].index("M" + t)) & (dg <= masses)):
+                e = divmod(int(d["ent"][q]), nc)
+                sup.setdefault(e, set()).add(frozenset(a for a in d["pos"][q].tolist() if a < n))
+            if t == "L":                                                 # the H_u of the top stays light
+                rows = np.flatnonzero(np.array(d["rows"]["L"]) == d["phase"]["Hu"])
+                sup = {e: b for e, b in sup.items() if e[0] != rows[d["cubic"][0]]}
+            need = min(nr, nc) - (t == "L") - (len(d["vec"]) if t == "e" else 0)
+            line, xs = {}, []
+            for e, b in sup.items():
+                b = [o for o in b if not any(q < o for q in b)]
+                x = nv
+                nv += 1
+                xs.append(x)
+                ch = []
+                for o in b:
+                    if len(o) == 1:
+                        ch.append(next(iter(o)))
+                        continue
+                    if o not in zz:
+                        zz[o] = nv
+                        nv += 1
+                        for i in o:
+                            add([(zz[o], 1), (i, -1)], -np.inf, 0)
+                    ch.append(zz[o])
+                add([(x, -1)] + [(y, 1) for y in ch], 0, np.inf)
+                line.setdefault(("r", e[0]), []).append(x)
+                line.setdefault(("c", e[1]), []).append(x)
+            for q in line.values():
+                add([(x, 1) for x in q], 0, 1)
+            slack[t] = nv
+            nv += 1
+            add([(slack[t], 1)] + [(x, 1) for x in xs], need, np.inf)
     a = coo_matrix((v, (r, c)), shape=(len(lo), nv)).tocsr()
     w = np.zeros(nv)
     w[2 * n] = 1 if rng is None else rng.choice([0.1, 0.3, 1])
     if rng is not None:
         w[:n] = (rng.random(n) - rng.random()) * rng.choice([0.1, 0.3, 1])
-        w[2 * n + 1:] = terms
+        w[2 * n + 1:nw] = terms
+    for t, x in slack.items():
+        w[x] = (weights or {}).get(t, 10)
     up = np.r_[np.ones(n), np.full(n + 1, big / s), np.ones(nv - 2 * n - 1)]
-    o = milp(w, integrality=np.r_[np.ones(n), np.zeros(n + 1), np.zeros(nv - 2 * n - 1)], bounds=Bounds(np.zeros(nv), up), constraints=LinearConstraint(a, lo, hi), options={"time_limit": seconds, "mip_rel_gap": 0.02})
+    up[list(slack.values())] = 20
+    o = milp(w, integrality=np.r_[np.ones(n), np.zeros(nv - n)], bounds=Bounds(np.zeros(nv), up), constraints=LinearConstraint(a, lo, hi), options={"time_limit": seconds, "mip_rel_gap": 0.02})
     if o.x is None:
         return o.status, None, None
+    if slack:
+        d["last"] = {t: round(float(o.x[x]), 2) for t, x in slack.items()}, round(float(o.mip_dual_bound), 2), round(float(o.fun), 2)
     return o.status, [i for i in range(n) if o.x[i] > 0.5], np.maximum(o.x[n: 2 * n], 0) * s
 
 

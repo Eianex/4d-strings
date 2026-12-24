@@ -33,6 +33,7 @@ import networkx as nx
 import numpy as np
 
 MS, VH, U = bw.MS, bw.VH, 432
+TINY = 1e-9                                                         # a U(1) broken by 1e-9 is broken at 1e9 GeV
 wk.GOOD = 1e-26                                                     # small vevs hide F terms of 1e-10: V < 1e-20 is not enough here
 TYPE = {"Q": "Q", "u": "u", "d": "d", "e": "e", "L": "L", "W3": "T", "octet": "8", "six": "6"}
 
@@ -234,7 +235,8 @@ class Pot(bw.Pot):
     def broken(self, v):
         """(independent directions T v, generators) of the neutral hidden group that act on the invariant fields."""
         t = np.array([*(self.Q.T * v), *(m @ v for m in self.op), *(m.T @ v for m in self.op)])
-        return int(np.linalg.matrix_rank(np.where(np.abs(t) > 1e-7, t, 0), 1e-7)), len(t)
+        t = t / np.maximum(np.abs(t).max(0), 1e-30) * (np.abs(t).max(0) > TINY)   # each field in units of its own vev
+        return int(np.linalg.matrix_rank(t, 1e-7)), len(t)
 
 
 def perp(cols, n, r):
@@ -389,10 +391,10 @@ def judge(r):
 
 
 def snap(m, v, k, steps=12, cut=wk.CUT, goal=wk.GOOD / 100, plain=wk.project):
-    """a2cubed_28_joint_walk.project; vevs below 1e-6 are noise of the solver if F = D = 0 holds without them, and are set to zero."""
+    """a2cubed_28_joint_walk.project; vevs below TINY are noise of the solver if F = D = 0 holds without them, and are set to zero."""
     v, V = plain(m, v, k, steps + 4, cut, 1e-29)
     if V < wk.GOOD:
-        x = np.where(np.abs(v) > 1e-6, v, 0)
+        x = np.where(np.abs(v) > TINY, v, 0)
         w = float((m.residual(wk.real(x), k)[0] ** 2).sum())
         if w < wk.GOOD:
             return x, w
@@ -402,49 +404,94 @@ def snap(m, v, k, steps=12, cut=wk.CUT, goal=wk.GOOD / 100, plain=wk.project):
 def cost(p, v, seeds, plain=bw.cost):
     """As in a2cubed_b8_walk.py, plus 4 for every direction of the neutral hidden group left unbroken."""
     c, num = plain(p, v, seeds)
-    a, b = p.m.broken(np.where(np.abs(v) > 1e-6, v, 0))
+    a, b = p.m.broken(np.where(np.abs(v) > TINY, v, 0))
     return c + 4 * (b - a), num
 
 
-def scan(m, p, rng, seconds):
-    """Vacua from random D-flat points and from the supports of a2cubed_alist_flat.py; how many hidden generators each breaks. Sorted by cost."""
-    t0, out, n, tab, cuts = time.time(), [], 0, Counter(), []
+def scan(m, p, rng, seconds, masses=6):
+    """Vacua near supports with F = 0 term by term and every pair massive (a2cubed_alist_flat.py), some from random D-flat points; the hidden generators each
+    breaks. Every support is solved on its own fields first and then with all of them. Sorted by cost."""
+    t0, out, n, tab, cuts, k = time.time(), [], 0, Counter(), [], min(m.k, 6)
+    left = Counter()
     while time.time() - t0 < seconds:
         n += 1
-        if n % 3 == 0:                                                   # F = 0 term by term, every U(1) broken, off-diagonal D terms left to the solver
-            s, _, y, cuts = fl.whole(p.d, m.k, True, 15, cuts=cuts, rng=rng, big=0.12, low=1e-3, single=False)
-            if s == 2:
-                tab["no support with F = 0 term by term"] += 1
+        if n % 5:
+            s, on, y, cuts = fl.whole(p.d, k, True, 60, cuts=cuts, rng=rng, big=0.12, low=1e-3, single=False, masses=masses)
             if y is None:
+                tab[f"no support with F = 0 term by term to degree {k}" if s == 2 else "programme stopped by time"] += 1
+                if s == 2 and k > 4:
+                    k -= 1
                 continue
-        elif n % 3 == 1:
-            y = bw.flat_point(m.Q, m.xi, 0.01 * np.exp(rng.choice([1, 2, 3]) * rng.normal(size=m.n)))
+            left[str({t: round(z) for t, z in p.d["last"][0].items() if z > 0.5})] += 1
+        else:
+            on, y = None, bw.flat_point(m.Q, m.xi, 0.01 * np.exp(rng.choice([1, 2, 3]) * rng.normal(size=m.n)))
             if y is None or y.max() > 0.25:
                 continue
-        else:
-            y = fl.solve(p.d, m.k, False, 10, rng, big=0.12, low=1e-3)[2]
-            if y is None:
+        for only in ((on, None, on, None) if on else (None,)):
+            try:
+                v = m.solve(np.sqrt(y) * np.exp(2j * pi * rng.random(m.n)), m.k, only, 200)[0]
+                v, V = wk.project(m, np.where(np.abs(v) > 1e-7, v, 0) if only else v, m.k, 40, wk.CUT / 100)
+            except np.linalg.LinAlgError:
                 continue
-        try:
-            v = m.solve(np.sqrt(y) * np.exp(2j * pi * rng.random(m.n)), m.k, None, 200)[0]
-            v, V = wk.project(m, v, m.k, 40, wk.CUT / 100, 1e-28)
-        except np.linalg.LinAlgError:
-            continue
-        if V > wk.GOOD or np.abs(v).max() > 0.6:
-            tab["F or D not zero"] += 1
-            continue
-        a, b = m.broken(np.where(np.abs(v) > 1e-6, v, 0))
-        rank = int(np.linalg.matrix_rank(m.Q[np.abs(v) > 1e-6], 1e-6))
-        tab[f"{a} of {b} generators, U(1) rank {rank}"] += 1
-        if rank == m.Q.shape[1]:
-            c, r = cost(p, v, (0,))
-            out.append((c, v, r[0]))
+            if V > wk.GOOD or np.abs(v).max() > 0.6:
+                tab["F or D not zero"] += 1
+                continue
+            a, b = m.broken(np.where(np.abs(v) > TINY, v, 0))
+            rank = int(np.linalg.matrix_rank(m.Q[np.abs(v) > TINY], 1e-6))
+            tab[f"{a} of {b} generators, U(1) rank {rank}"] += 1
+            if rank == m.Q.shape[1]:
+                c, r = cost(p, v, (0,))
+                out.append((c, v, r[0]))
     out.sort(key=lambda z: z[0])
     count = lambda f: {str(k): z for k, z in Counter(f(r) for _, _, r in out).most_common(6)}  # noqa: E731
-    stat = {"starts": n, "outcomes": dict(tab.most_common()), "with every U(1) broken": len(out), "massless by type": count(lambda r: str({k: int((r[k] < 1e-12).sum()) for k in p.kinds if (r[k] < 1e-12).any()})),
+    stat = {"starts": n, "outcomes": dict(tab.most_common()), "pairs that the supports leave": dict(left), "degree of F = 0 term by term": k, "with every U(1) broken": len(out),
+            "massless by type": count(lambda r: str({k: int((r[k] < 1e-12).sum()) for k in p.kinds if (r[k] < 1e-12).any()})),
             "all pairs massive": sum(all((r[k] > 1e-12).all() for k in p.kinds) for _, _, r in out), "least miss of the forces": min((float(np.min(r["forces"])) for _, _, r in out), default=None)}
     print("  scan", stat, flush=True)
     return out, stat
+
+
+def walk(m, p, v, seconds, rng, seeds=(0, 1), show=True, hot=0.7):
+    """a2cubed_b8_walk.walk with step lengths over three decades (some vevs are tiny and fix the scale of the steps near them)."""
+    t0, n, ok, k = time.time(), 0, 0, m.k
+    last, bad = t0, Counter()
+    c, num = cost(p, v, seeds)
+    best, step, base = (c, v, num), 0.05, wk.flat(m, v, k)
+    print("  start cost", round(c, 2), "flat directions", len(base), points(num[0]), flush=True)
+    while (t := time.time() - t0) < seconds:
+        temp = hot * (1 - t / seconds) ** 2 + 0.02
+        n += 1
+        if c > best[0] + 4:
+            v, c, step = best[1], best[0], 0.05
+            base = wk.flat(m, v, k)
+        far, s = rng.random() < 0.05, step * 10 ** rng.uniform(-1.5, 0.5)
+        if far:
+            x = bw.jump(m, v, rng)
+            if x is None:
+                bad["jump"] += 1
+                continue
+        else:
+            r = rng.normal(size=2 * m.n) if rng.random() < 0.7 else rng.normal(size=2 * m.n) * np.tile(rng.random(m.n) < 0.15, 2)
+            z = wk.real(v) + s * (base.T @ (base @ (np.tile(np.abs(v) + 1e-3, 2) * r)))
+            x, V = wk.project(m, z[: m.n] + 1j * z[m.n:], k)
+            if V > wk.GOOD or np.abs(x).max() > 0.6 or np.linalg.matrix_rank(m.Q[np.abs(x) > TINY], 1e-6) < m.Q.shape[1]:
+                bad["F or D" if V > wk.GOOD else "U(1)"] += 1
+                step = max(step * 0.97, 1e-3)
+                continue
+        cx, nx = cost(p, x, seeds)
+        if cx < c - temp * np.log(rng.random() + 1e-300):
+            v, c, ok = x, cx, ok + 1
+            step = step if far else min(max(step, 2 * s) * 1.05, 0.5)
+            base = wk.flat(m, v, k)
+            if c < best[0]:
+                best = c, v, nx
+        elif not far:
+            bad["cost"] += 1
+            step = max(step * 0.99, 1e-3)
+        if show and time.time() - last > 60:
+            last = time.time()
+            print("  ", round(t), "s", n, ok, dict(bad), "step", round(step, 4), "cost", round(c, 2), "best", round(best[0], 2), points(best[2][0]), brief(best[2][0]), "|v|", round(np.abs(best[1]).max(), 2), flush=True)
+    return best
 
 
 def one_top(d):
@@ -480,7 +527,7 @@ def finish(d, m, p, c, v, out, name, more):
     a = np.abs(v)
     deg = m.x[(m.x @ (a <= 1e-9)) == 0].sum(1)
     rec = {"key": d["key"], "symmetry": d["symmetry"], "net N": d["net N"], "chi": d["chi"], "degree of W": m.k, "V": float((m.residual(wk.real(v), m.k)[0] ** 2).sum()), "cost": c, "largest vev": float(a.max()), "median vev": float(np.median(a[a > 1e-3])),
-           "fields on": np.flatnonzero(a > 1e-9).tolist(), "invariant": d["n"], "rank": int(np.linalg.matrix_rank(m.Q[a > 1e-6], 1e-6)), "of rank": m.Q.shape[1], "broken generators": m.broken(v), "terms of W made of the vevs": len(deg),
+           "fields on": np.flatnonzero(a > 1e-9).tolist(), "invariant": d["n"], "rank": int(np.linalg.matrix_rank(m.Q[a > TINY], 1e-6)), "of rank": m.Q.shape[1], "broken generators": m.broken(v), "terms of W made of the vevs": len(deg),
            "first degree": int(deg.min()) if len(deg) else None, "v": [[float(z.real), float(z.imag)] for z in v], "draws of masses": bw.record(p, v, range(100, 112)), **more}
     f = Path(out)
     old = json.loads(f.read_text()) if f.exists() else {}
@@ -499,8 +546,8 @@ def run(path, seed, seconds, out, k=0, starts=0):
     name = f"{d['key']} {d['line']}, seed {seed}, degree {m.k}"
     print(name, "best starts", [round(z[0], 1) for z in vac[:5]], flush=True)
     if vac:
-        ends = [bw.walk(m, p, z[1], seconds / 6, rng) for z in vac[:3]]
-        c, v, _ = bw.walk(m, p, min(ends, key=lambda z: z[0])[1], seconds / 2, rng)
+        ends = [walk(m, p, z[1], seconds / 6, rng) for z in vac[:3]]
+        c, v, _ = walk(m, p, min(ends, key=lambda z: z[0])[1], seconds / 2, rng)
         finish(d, m, p, c, v, out, name, {"seed": int(seed), "scan": stat})
 
 

@@ -31,16 +31,16 @@ Un Higgs protegido, masa para las tres familias y masa alta para todo lo que sob
 En varios contenidos un programa de optimización lo declara imposible hasta un número dado de campos, sin certificado exacto. No hay demostración general. Se ven dos salidas por comprobar: que el Higgs ligero sea una mezcla de varios dobletes, que casi todos los programas dejan fuera, o aceptar un número ajustado.
 
 @c169|a2c|class|V|C|La cuenta completa de A₂³|169 entradas; 157 contenidos distintos|24 dic|agents/opus-5.5-high/reports/a2cubed-filters-91.md; R7200-R7203; agents/opus-5.5-high/reports/local-wide-check-all.md; R7170
-Los 78 contenidos y los 91 de la búsqueda ancha, por los mismos filtros: 17 protegen al protón del todo y 61 en parte.
+Los 78 contenidos y los 91 de la búsqueda ancha, por los mismos filtros: 17 protegen al protón del todo y 61 en parte (cifra provisional).
 Doce parejas tienen la misma firma, así que quedan 157 distintos. Los filtros son un quark top con acoplo directo, las tres fuerzas a un lazo, equilibrio de cargas y una simetría que cuide del protón. Es una sola torsión por entrada y un solo programa. Pasar los filtros no es tener un vacío: hoy no se conoce ninguno bueno en ningún contenido.
 
 @c17|c169|class|V|C|17 con protección exacta del protón|17 distintos: 7 de los 78 y 10 de los 91|24 dic|agents/opus-5.5-high/reports/a2cubed-filters-91.md; R7200
 Una simetría de orden 3 prohíbe a todo orden que el protón se desintegre, y además pasan top, fuerzas y equilibrio de cargas.
 Once necesitan dos masas elegidas, cinco necesitan tres y uno, dos y además un bosón de fuerza ligero. Los diez de la búsqueda ancha traen de 14 a 18 pares extra; los siete antiguos, de 26 a 36. Son 27, 37, 40, 47, 51, 55, 65, C14C91, B8CDD4, 36ABA3, 9096D4, EE9FA3, C4FEBE, 7F5B67, FC476E, 1D9796 y 847A0A.
 
-@c61|c169|class|O|C|61 con protección parcial del protón|65 entradas; 61 distintos|24 dic|agents/opus-5.5-high/reports/a2cubed-filters-91.md; R7201; R7202
-Solo la paridad de materia cuida del protón: cierra las vías rápidas y deja abiertas dos lentas.
-En ocho bastan dos masas elegidas: 28, 66, B565D9, 0D0A9B, 1DA63C, CAE4CE, BA989B y 551D40. Otros 25 piden tres y un bosón de fuerza ligero, y 32 piden seis. Los que se conforman con dos tienen siempre un octete o un sextete de color de más.
+@c61|c169|class|O|C|61 con protección parcial del protón (provisional)|65 entradas; 61 distintos, cifra provisional|24 dic|agents/opus-5.5-high/reports/a2cubed-filters-91.md; R7201; R7202
+Solo la paridad de materia cuida del protón y deja abiertas dos vías lentas. La cifra es provisional: hay que repetir la cuenta.
+La tabla no veía la paridad del contenido 5 ni la de C1440B por un error de orientación. En ocho bastan dos masas elegidas: 28, 66, B565D9, 0D0A9B, 1DA63C, CAE4CE, BA989B y 551D40. Otros 25 piden tres y un bosón de fuerza ligero, y 32 piden seis. Los que se conforman con dos tienen siempre un octete o un sextete de color de más.
 
 @a2cont|a2c|class|V|M|Los 78 contenidos de la primera muestra|78 modelos; 71 contenidos distintos; 7 pasan juntos los tres filtros|24 dic|agents/opus-5.5-high/reports/local-a2cubed-rank.md; agents/opus-5.5-high/reports/local-a2cubed-proton.md; agents/opus-5.5-high/reports/a2cubed-filters.md; R7098-R7102; R6522; R6800-R6805; agents/opus-5.5-high/reports/local-wide-proton.md; R6978
 Contenido es la lista de partículas de un modelo. Cada uno pasa por tres filtros: fuerzas, top y protón.
@@ -116,7 +116,7 @@ Una anomalía es una inconsistencia cuántica que debe cancelarse. Con tres fami
 
 @c5|a2cont|model|R|M|Contenido 5|18 pares extra; 2 masas elegidas|24 dic|agents/opus-5.5-high/reports/local-a2cubed-5.md; R6870-R6875; agents/opus-5.5-high/reports/local-a2cubed-rank.md; agents/opus-5.5-high/reports/local-units-rerun.md; R6962; R6803
 En reserva: Higgs protegido a todo orden con todos los pares pesados, pero solo un quark de tipo up gana masa.
-Le sobran 9 pares d, 5 L, 3 Q y un e. Con 15 campos encendidos las fuerzas fallan solo por 0,48 si las supercompañeras son ligeras. No tiene paridad de materia, y el protón pediría supercompañeras de 3·10¹¹ GeV; a esa escala las fuerzas fallan más de 3. Ninguno de los conjuntos protegidos cumple todas las condiciones de equilibrio. Un cuarto Higgs posible permite las tres familias por cargas; sin decidir.
+Le sobran 9 pares d, 5 L, 3 Q y un e. Con 15 campos encendidos las fuerzas fallan solo por 0,48 si las supercompañeras son ligeras. Ninguna simetría de orden 2 o 3 cierra las vías lentas del protón, que pediría supercompañeras de 3·10¹¹ GeV; a esa escala las fuerzas fallan más de 3. Ninguno de los conjuntos protegidos cumple todas las condiciones de equilibrio. Un cuarto Higgs posible permite las tres familias por cargas; sin decidir.
 
 @c16|a2cont|model|X|C|Contenido 16|24 pares extra; fallo 2,7|24 dic|agents/opus-5.5-high/reports/a2cubed-16-18.md; R7090; R7093-R7095; R7097; issue #857; R6843; R6801
 Cae por las fuerzas: fallan al menos en 2,7 unidades con cualquier masa. Deducido a mano a un lazo.

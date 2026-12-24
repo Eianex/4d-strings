@@ -13,7 +13,7 @@ A todos les hacemos las mismas preguntas: si las tres fuerzas pueden partir de u
 - **Protección exacta.** Cada partícula lleva una carga que es un número de tercios de vuelta. Un proceso solo ocurre si las cargas suman una vuelta entera. En la desintegración del protón no la suman, y queda prohibida.
 - **Protección parcial.** Solo hay un signo, + o −. Los productos tienen que dar +. Eso cierra la vía más rápida y deja abiertas dos más lentas.
 
-Con la primera pasan **17** modelos y con la segunda **61**. *Comprobado con código, en la primera aproximación.*
+Con la primera pasan **17** modelos y con la segunda **61**. *Comprobado con código, en la primera aproximación.* El 61 es provisional: en dos modelos nuestro programa confundió una partícula con su antipartícula al buscar ese signo, y hay que repetir la cuenta. Los otros números no cambian.
 
 ### 2. El mejor equilibrio del modelo 28
 

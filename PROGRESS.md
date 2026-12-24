@@ -14,7 +14,9 @@ todos los modelos está en el `PROGRESS.md` de `dev`. El proyecto trabaja solo c
 |---|---:|---:|
 | todos | 169 | 157 |
 | **protección exacta del protón**, top directo, fuerzas y equilibrio de cargas | 17 | **17** |
-| lo mismo, con una protección **parcial** (paridad de materia) | 65 | **61** |
+| lo mismo, con una protección **parcial** (paridad de materia); *cifra provisional* | 65 | **61** |
+
+**El 61 es provisional.** Hemos encontrado un error de orientación en dos modelos, el 5 y C1440B41A0A5: la tabla no veía sus paridades. Hay que rehacer esa columna. El 157 y el 17 no cambian.
 
 De los 17, siete son viejos conocidos y diez vienen de la búsqueda ancha, con solo 14 a 18 parejas sobrantes en vez de 26 a 36. Un segundo motor ha confirmado los 91 espectros, estado a estado (R7150, R7170).
 
@@ -42,14 +44,14 @@ De los 17, siete son viejos conocidos y diez vienen de la búsqueda ancha, con s
 **Más resultados.**
 - **La protección perfecta no está.** La hexalidad, que prohíbe todas las desintegraciones peligrosas y permite neutrinos normales, no aparece en ninguno de los 78 (R6981).
 - **Las fuerzas no distinguen a B8CDD4279DA2.** Con las masas libres encajan, y también encajan 880 de cada 1000 modelos inventados (R7138). No cuenta como señal.
-- **El 5 mejora al 28 en fuerzas**, pero no tiene paridad que proteja al protón (R6873, R6874).
+- **El 5 mejora al 28 en fuerzas**, pero ninguna simetría de las miradas cierra las vías lentas de desintegración del protón (R6873, R6874).
 
 **Correcciones nuestras.**
 - **47 de los 91 puntos publicados no eran equilibrios completos.** Cumplían solo la parte diagonal de la condición de cargas. Los hemos etiquetado, y hay puntos nuevos completos en 90 de los 91 (R7171, R7172). Prueban que existe solución; no son vacíos.
 - **Once modelos anchos pierden su top directo** al exigir una regla que faltaba (R7173). Ninguno estaba entre los 17 ni los 61.
 - **Las familias, recontadas (R6978).** Siete modelos (16, 18, 22, 27, 32, 37 y 51) dan masa a las tres familias y a todas las parejas; solo el 37 lo hace sin afinar el Higgs. Corrige los avisos de R6840 a R6844.
 
-**Un desacuerdo abierto.** Para 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 y FC476E787E1E un estudio dice que las fuerzas fallan y otro que encajan. Los dos programas dan el mismo número con las mismas hipótesis. La diferencia es si se permiten partículas de color ligeras cuando una simetría ya protege al protón. Falta ver si algún vacío les da esas masas.
+**Un desacuerdo abierto.** Para 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 y FC476E787E1E un estudio dice que las fuerzas fallan y otro que encajan. Los dos programas dan el mismo número con las mismas hipótesis. Una diferencia es si se permiten partículas de color ligeras cuando una simetría ya protege al protón. Otra, que el primero solo mira supercompañeras de 1 a 10 TeV. **Queda abierto**: ni excluidos ni aprobados.
 
 **Qué viene.** Imponer el equilibrio completo en el conjunto del 37. Repetir B8CDD4279DA2 con el Higgs como mezcla. Seguir con los candidatos nuevos. En marcha y sin conclusiones aquí: el cono del 28, los paseos por B8CDD4279DA2 y por la lista de los 17, la lista `wide-2` y los modelos con una fuerza derecha ligera.
 

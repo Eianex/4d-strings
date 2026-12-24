@@ -284,8 +284,8 @@ def contents():
 
 # ---- the 91 contents of the wide search ------------------------------------------------------------------------------
 
-DISPUTE = ("En disputa: las fuerzas encajan solo si se admiten partículas de color ligeras, que esa simetría hace inofensivas para el protón. "
-           "Un estudio las exige por encima de 10¹⁶ GeV y entonces fallan por {}. Falta ver si algún vacío les da esas masas. ")  # fmt: skip
+DISPUTE = ("Sin cerrar: las fuerzas encajan solo si se admiten partículas de color ligeras, que esa simetría hace inofensivas para el protón. "
+           "Un estudio las exige por encima de 10¹⁶ GeV, con supercompañeras de 1 a 10 TeV, y entonces fallan por {}. Falta ver si algún vacío les da esas masas. ")  # fmt: skip
 WIDE = {
     "C14C91A0588D": ("K", "Candidato: 16 pares extra, simetría que protege al protón del todo y dos masas elegidas. Sin vacío mirado.",
                      "Es el primero de la lista de los 17. Uno de sus dos Higgs daría masa a dos familias a la vez y no sirve. ", ["local-wide-check.md", "R7152"]),
@@ -326,6 +326,7 @@ WIDE = {
     "4EB7EC91AF36": ("A", "Apartado: si se conserva la simetría del protón, queda al menos un par d sin masa hasta seis campos.", "", ["local-wide-proton.md", "R6973"]),
     "116F192282FE": ("O", "Solo encaja las fuerzas con un bosón de fuerza ligero; está en estudio con ese mecanismo.", "",
                      ["informe sin integrar: local-light-vector.md"]),
+    "C1440B41A0A5": ("O", "Abierto: su paridad de materia no se había visto por un error de orientación; hay que repetir sus filtros.", "", ["R7201"]),
     "DEE022226ED3": ("A", "Necesita al menos cinco masas elegidas con cualquier vacío de hasta cuatro campos por masa.", "", []),
     "B5D572C08D8E": ("O", "Puede bastar con una masa elegida; un veredicto anterior en contra se retiró al corregir la unidad de masas.", "", ["local-wide-tests.md"]),
     "D6119D648693": ("O", "Puede bastar con una masa elegida; un veredicto anterior en contra se retiró al corregir la unidad de masas.", "", ["local-wide-tests.md"]),

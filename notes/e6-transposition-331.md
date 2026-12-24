@@ -3045,10 +3045,11 @@ Los 78 contenidos y los 91 de la búsqueda ancha suman 169 entradas y 157 conten
 | | entradas | distintos | copias elegidas |
 |---|---:|---:|---|
 | (a) Z₃ exacta que protege al protón, top cúbico, fuerzas y D = 0 | 17 | **17** | 11 con dos, 5 con tres, 1 con dos y un vector ligero |
-| (b) solo paridad de materia, con lo demás igual | 65 | **61** | 8 con dos, 25 con tres y un vector ligero, 32 con seis |
+| (b) solo paridad de materia, con lo demás igual (**provisional**) | 65 | **61** | 8 con dos, 25 con tres y un vector ligero, 32 con seis |
 
+* **La fila (b) es provisional.** `a2cubed_51_neutrinos_scan.Case` orienta mal Q en el contenido 5 y en C1440B41A0A5, que tienen 2 y 8 paridades de materia donde la tabla dice ninguna (`local-wide-hexality`, sin integrar). Falta repetir la cuenta. Ninguno gana una Z₃ protectora: 157 y la fila (a) se mantienen.
 * Por filtro: top cúbico, 123; Z₃ protectora con D = 0, 28; las dos en el mismo carácter, 18. Los (a) de la lista ancha llevan de 14 a 18 pares extra; los siete antiguos, de 26 a 36.
-* **Regla del octete (R7202).** Con d y u por encima de 10¹⁶ GeV, cuatro copias elegidas o menos y sin vector ligero encajan 12 de 169, todos con octete o sextete. Contar bien los dos pesos cero del octete no cambia 157, 17 ni 61 (R7203).
+* **Regla del octete (R7202).** Con d y u por encima de 10¹⁶ GeV, cuatro copias elegidas o menos y sin vector ligero encajan 12 de 169, todos con octete o sextete. Contar bien los dos pesos cero del octete no cambia ningún total (R7203).
 * **Techo.** Se encienden a la vez todos los campos invariantes: lo que no tiene masa ahí no la tiene en ningún vacío de ese carácter, hasta ese orden. El **65** deja al menos seis pares sin masa a seis vevs en sus 12 caracteres (R7204): cae. El 40 no tiene conjunto con F = 0 término a término y top (R7205) y andando lo pierde: apartado. El 55 sigue abierto.
 * **BA989B046878** tiene F = 0 término a término hasta grado 6 y D = 0 con todos los generadores, con solo el Modelo Estándar y cuatro pares sin masa (R7206). La matriz up no pasa de rango 2 a seis vevs (R7207) y al down, al up y al charm les falta la masa. Apartado.
 * **B565D9970A05** tiene un techo sin pares sin masa, pero en los siete caracteres andados quedan tres o más d ligeros (R7208). Abierto.
@@ -3078,7 +3079,7 @@ El «no» vale si todos los pares extra pueden pesar. Informe: [`local-hexality.
 
 | contenido | lo mejor hallado | por qué no basta | estado |
 |---|---|---|---|
-| **5** | 15 vevs, μ prohibido a todo orden y todos los pares con masa (R6870) | up de rango 1; sin paridad de materia (R6874); 14 ecuaciones F con un solo término (R6875) | en reserva |
+| **5** | 15 vevs, μ prohibido a todo orden y todos los pares con masa (R6870) | up de rango 1; ninguna simetría de orden 2 o 3 prohíbe QQQL y uude (R6874); 14 ecuaciones F con un solo término (R6875) | en reserva |
 | **51** | 36 vevs, lo mismo, con B + L − 2Y exacta (R6952) | falta el tercer Yukawa up; las fuerzas piden cinco masas elegidas o más, además de ε (R6951) | apartado |
 | **27** | 26 vevs, todos los pares con masa, Yukawas completos, μ desde orden 11 (R6953) | las fuerzas quieren ε de 0,35 a 0,5 y ahí μ ≥ 10¹³ GeV; con un solo ε, cinco masas o más (R6955) | vivo |
 
@@ -3132,7 +3133,7 @@ El motor `lr_check_engine.py` y `wide2.json` están en ramas sin integrar. Infor
 
 **El choque.** En ningún contenido se han visto juntos, con F = D = 0, un H_u del top ligero por protección, tres familias con masa y masa alta para todos los pares extra. **No hay todavía ningún vacío bueno.** Varios casos son imposibles hasta un orden dado (R6975, R6994, R7051); no hay demostración general. Dos salidas, *conjecture*: que el Higgs ligero sea una mezcla de varios dobletes, que casi todos los programas dejan fuera, o aceptar un número ajustado para μ.
 
-**Desacuerdo sobre las fuerzas.** R6891 deja fuera 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 y FC476E787E1E; R7200 los pasa. Con las mismas hipótesis los dos códigos dan el mismo fallo (2,52; 2,06; 0,58; 2,28). La diferencia es el suelo de masa: R6891 pide d y u ≥ 10¹⁶ GeV y R7200 admite tripletes desde 2,5 TeV porque la Z₃ protege al protón. No es el vector ligero. 7F5B, 1D97 y FC476 encajan así solo hasta m_S ≈ 10⁶ GeV. Queda en disputa si un vacío da esas masas.
+**Desacuerdo sobre las fuerzas.** R6891 deja fuera 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 y FC476E787E1E; R7200 los pasa. Con las mismas hipótesis los dos códigos dan el mismo fallo (2,52; 2,06; 0,58; 2,28). Una diferencia clara es el suelo de masa: R6891 pide d y u ≥ 10¹⁶ GeV y R7200 admite tripletes desde 2,5 TeV porque la Z₃ protege al protón. No es el vector ligero. 7F5B, 1D97 y FC476 encajan así solo hasta m_S ≈ 10⁶ GeV. Además, R6891 solo recorre supercompañeras de 1 a 10 TeV y R7200 admite cualquier m_S ≥ 1 TeV. **Queda abierto**: los cuatro no están ni excluidos ni aprobados.
 
 **Correcciones a resultados anteriores.**
 

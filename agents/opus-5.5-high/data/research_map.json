@@ -3232,7 +3232,7 @@
     "agents/opus-5.5-high/reports/local-wide-check-all.md",
     "R7170"
    ],
-   "reason": "Los 78 contenidos y los 91 de la búsqueda ancha, por los mismos filtros: 17 protegen al protón del todo y 61 en parte.",
+   "reason": "Los 78 contenidos y los 91 de la búsqueda ancha, por los mismos filtros: 17 protegen al protón del todo y 61 en parte (cifra provisional).",
    "text": "Doce parejas tienen la misma firma, así que quedan 157 distintos. Los filtros son un quark top con acoplo directo, las tres fuerzas a un lazo, equilibrio de cargas y una simetría que cuide del protón. Es una sola torsión por entrada y un solo programa. Pasar los filtros no es tener un vacío: hoy no se conoce ninguno bueno en ningún contenido."
   },
   {
@@ -3257,16 +3257,16 @@
    "type": "class",
    "state": "abierto",
    "certainty": "calculado con código",
-   "name": "61 con protección parcial del protón",
-   "cases": "65 entradas; 61 distintos",
+   "name": "61 con protección parcial del protón (provisional)",
+   "cases": "65 entradas; 61 distintos, cifra provisional",
    "dates": "24 dic",
    "sources": [
     "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
     "R7201",
     "R7202"
    ],
-   "reason": "Solo la paridad de materia cuida del protón: cierra las vías rápidas y deja abiertas dos lentas.",
-   "text": "En ocho bastan dos masas elegidas: 28, 66, B565D9, 0D0A9B, 1DA63C, CAE4CE, BA989B y 551D40. Otros 25 piden tres y un bosón de fuerza ligero, y 32 piden seis. Los que se conforman con dos tienen siempre un octete o un sextete de color de más."
+   "reason": "Solo la paridad de materia cuida del protón y deja abiertas dos vías lentas. La cifra es provisional: hay que repetir la cuenta.",
+   "text": "La tabla no veía la paridad del contenido 5 ni la de C1440B por un error de orientación. En ocho bastan dos masas elegidas: 28, 66, B565D9, 0D0A9B, 1DA63C, CAE4CE, BA989B y 551D40. Otros 25 piden tres y un bosón de fuerza ligero, y 32 piden seis. Los que se conforman con dos tienen siempre un octete o un sextete de color de más."
   },
   {
    "id": "a2cont",
@@ -3624,7 +3624,7 @@
     "R6803"
    ],
    "reason": "En reserva: Higgs protegido a todo orden con todos los pares pesados, pero solo un quark de tipo up gana masa.",
-   "text": "Le sobran 9 pares d, 5 L, 3 Q y un e. Con 15 campos encendidos las fuerzas fallan solo por 0,48 si las supercompañeras son ligeras. No tiene paridad de materia, y el protón pediría supercompañeras de 3·10¹¹ GeV; a esa escala las fuerzas fallan más de 3. Ninguno de los conjuntos protegidos cumple todas las condiciones de equilibrio. Un cuarto Higgs posible permite las tres familias por cargas; sin decidir."
+   "text": "Le sobran 9 pares d, 5 L, 3 Q y un e. Con 15 campos encendidos las fuerzas fallan solo por 0,48 si las supercompañeras son ligeras. Ninguna simetría de orden 2 o 3 cierra las vías lentas del protón, que pediría supercompañeras de 3·10¹¹ GeV; a esa escala las fuerzas fallan más de 3. Ninguno de los conjuntos protegidos cumple todas las condiciones de equilibrio. Un cuarto Higgs posible permite las tres familias por cargas; sin decidir."
   },
   {
    "id": "c16",
@@ -7202,9 +7202,10 @@
     "agents/opus-5.5-high/reports/local-a2cubed-wide.md",
     "R6665",
     "agents/opus-5.5-high/reports/a2cubed-filters-91.md",
-    "R7200"
+    "R7200",
+    "R7201"
    ],
-   "reason": "La regla de las fuerzas no lo cierra. Por estudiar.",
+   "reason": "Abierto: su paridad de materia no se había visto por un error de orientación; hay que repetir sus filtros.",
    "text": "Partículas de más: 4 Q, 3 d, 3 L, 2 e, 3 tripletes débiles. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 26 de la lista. Un segundo programa confirma su espectro."
   },
   {
@@ -7435,7 +7436,7 @@
     "R6975"
    ],
    "reason": "En reserva, con las fuerzas en disputa. Proteger el Higgs y dar masa a todos los pares no cabe hasta seis campos.",
-   "text": "Partículas de más: 4 d, 4 L, 8 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 38 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. En disputa: las fuerzas encajan solo si se admiten partículas de color ligeras, que esa simetría hace inofensivas para el protón. Un estudio las exige por encima de 10¹⁶ GeV y entonces fallan por 2,52. Falta ver si algún vacío les da esas masas."
+   "text": "Partículas de más: 4 d, 4 L, 8 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 38 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Sin cerrar: las fuerzas encajan solo si se admiten partículas de color ligeras, que esa simetría hace inofensivas para el protón. Un estudio las exige por encima de 10¹⁶ GeV, con supercompañeras de 1 a 10 TeV, y entonces fallan por 2,52. Falta ver si algún vacío les da esas masas."
   },
   {
    "id": "x81E8F5",
@@ -7595,7 +7596,7 @@
     "R6973"
    ],
    "reason": "En reserva, con las fuerzas en disputa. Además siempre le queda algún par sin masa hasta seis campos.",
-   "text": "Partículas de más: 6 d, 5 L, 6 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 46 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. En disputa: las fuerzas encajan solo si se admiten partículas de color ligeras, que esa simetría hace inofensivas para el protón. Un estudio las exige por encima de 10¹⁶ GeV y entonces fallan por 2,06. Falta ver si algún vacío les da esas masas."
+   "text": "Partículas de más: 6 d, 5 L, 6 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 46 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Sin cerrar: las fuerzas encajan solo si se admiten partículas de color ligeras, que esa simetría hace inofensivas para el protón. Un estudio las exige por encima de 10¹⁶ GeV, con supercompañeras de 1 a 10 TeV, y entonces fallan por 2,06. Falta ver si algún vacío les da esas masas."
   },
   {
    "id": "x1FF319",
@@ -8004,7 +8005,7 @@
     "R6891"
    ],
    "reason": "En reserva, con las fuerzas en disputa: encajan o fallan por poco según qué masas se admitan.",
-   "text": "Partículas de más: 1 Q, 4 d, 4 L, 8 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 68 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. En disputa: las fuerzas encajan solo si se admiten partículas de color ligeras, que esa simetría hace inofensivas para el protón. Un estudio las exige por encima de 10¹⁶ GeV y entonces fallan por 0,58. Falta ver si algún vacío les da esas masas."
+   "text": "Partículas de más: 1 Q, 4 d, 4 L, 8 e, 1 triplete débil. El Modelo Estándar está dentro de un grupo mayor. Tiene 1 fuerza oculta que podría fijar el dilatón. Es el número 68 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Sin cerrar: las fuerzas encajan solo si se admiten partículas de color ligeras, que esa simetría hace inofensivas para el protón. Un estudio las exige por encima de 10¹⁶ GeV, con supercompañeras de 1 a 10 TeV, y entonces fallan por 0,58. Falta ver si algún vacío les da esas masas."
   },
   {
    "id": "xD6119D",
@@ -8297,7 +8298,7 @@
     "R6891"
    ],
    "reason": "En reserva, con las fuerzas en disputa.",
-   "text": "Partículas de más: 1 u, 5 d, 4 L, 6 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 84 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. En disputa: las fuerzas encajan solo si se admiten partículas de color ligeras, que esa simetría hace inofensivas para el protón. Un estudio las exige por encima de 10¹⁶ GeV y entonces fallan por 2,28. Falta ver si algún vacío les da esas masas."
+   "text": "Partículas de más: 1 u, 5 d, 4 L, 6 e, 1 triplete débil. El Modelo Estándar es una fuerza aparte. Su grupo oculto deja materia sin pareja. Es el número 84 de la lista. Un segundo programa confirma su espectro. En equilibrio puede conservar la paridad de materia y el top directo a la vez. Sin cerrar: las fuerzas encajan solo si se admiten partículas de color ligeras, que esa simetría hace inofensivas para el protón. Un estudio las exige por encima de 10¹⁶ GeV, con supercompañeras de 1 a 10 TeV, y entonces fallan por 2,28. Falta ver si algún vacío les da esas masas."
   },
   {
    "id": "x08F085",

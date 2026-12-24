@@ -23903,14 +23903,14 @@ evidence = ["tests/test_e6_three_three_one.py::test_r6870_r6875_contents_5_27_an
 
 [[result]]
 id = "R6874"
-title = "Content 5 has no matter parity of order 2 or 3; triplet exchange gives QQQL of order one and asks for superpartners near 3e11 GeV in the best set"
+title = "In content 5 no symmetry of order 2 or 3 forbids QQQL and uude; triplet exchange gives QQQL of order one and asks for superpartners near 3e11 GeV in the best set"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6870"]
-assumptions = ["order 4 not looked at", "coefficients above cubic order are generic or random; a zero or a relation among them would change the ranks and sizes", "one code, one author"]
+assumptions = ["order 4 not looked at", "title corrected at integration: an order-2 parity that forbids only udd does exist, but with it no set gives mass to every pair with up to five vevs; local-wide-hexality (not integrated) finds two matter parities", "coefficients above cubic order are generic or random; a zero or a relation among them would change the ranks and sizes", "one code, one author"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6870_r6875_contents_5_27_and_51", "agents/opus-5.5-high/scripts/a2cubed_5_evaluate.py", "agents/opus-5.5-high/scripts/a2cubed_5_cone.py", "agents/opus-5.5-high/scripts/a2cubed_5_forces.py", "agents/opus-5.5-high/scripts/a2cubed_5_drawn.py", "agents/opus-5.5-high/scripts/a2cubed_5_proton.py", "agents/opus-5.5-high/scripts/a2cubed_5_parity.py", "agents/opus-5.5-high/data/a2cubed_5_sets.json", "agents/opus-5.5-high/data/a2cubed_5_forces.json", "agents/opus-5.5-high/reports/local-a2cubed-5.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -23946,7 +23946,7 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R6890", "R6801"]
-assumptions = ["one loop, no thresholds; those at 0.58 could change with thresholds", "2026-12-24: with an exact Z3 that protects the proton d and u may be lighter, and 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 and FC476E787E1E then fit (R7200, R6970): the rule is not a proof against them", "one code, one author"]
+assumptions = ["one loop, no thresholds; those at 0.58 could change with thresholds", "2026-12-24: with an exact Z3 that protects the proton d and u may be lighter, and 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 and FC476E787E1E then fit (R7200, R6970): the rule is not a proof against them. OPEN; this rule was also run only for superpartners at 1 to 10 TeV", "one code, one author"]
 evidence = ["tests/test_e6_three_three_one.py::test_r6890_r6979_wide_tests_and_proton", "agents/opus-5.5-high/scripts/wide_tests_spectrum.py", "agents/opus-5.5-high/scripts/wide_tests_bound.py", "agents/opus-5.5-high/scripts/wide_tests_protect.py", "agents/opus-5.5-high/scripts/wide_tests_filters.py", "agents/opus-5.5-high/scripts/wide_tests_point.py", "agents/opus-5.5-high/data/wide_tests.json", "agents/opus-5.5-high/reports/local-wide-tests.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -24774,19 +24774,19 @@ status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R7098", "R6665", "R6801"]
-assumptions = ["filters, not vacua: F = 0 and the masses of the pairs are not part of them", "157 is a lower bound: equal signatures may be different models; the 71 contents of R6522 count lists of particles only, a coarser label", "one loop, no string thresholds; with the exact Z3 colour triplets are allowed down to 2.5 TeV; 11 need two chosen masses, 5 three, one two and a light vector", "2026-12-24: 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 and FC476E787E1E pass only with that floor; with d and u above 1e16 GeV and no light vector they miss by 2.52, 2.06, 0.58 and 2.28, as in R6891, and three of them fit only up to m_S = 1e6 GeV. The disagreement is recorded, not settled", "2026-12-24: content 65 (R7204) is out and content 40 set aside (R7205); no complete vacuum is known for any of the 17", "one code, one author"]
+assumptions = ["filters, not vacua: F = 0 and the masses of the pairs are not part of them", "157 is a lower bound: equal signatures may be different models; the 71 contents of R6522 count lists of particles only, a coarser label", "one loop, no string thresholds; with the exact Z3 colour triplets are allowed down to 2.5 TeV; 11 need two chosen masses, 5 three, one two and a light vector", "2026-12-24: 7F5B675CA9CA, 1D979620E344, EE9FA312E5A0 and FC476E787E1E pass only with that floor; with d and u above 1e16 GeV and no light vector they miss by 2.52, 2.06, 0.58 and 2.28, as in R6891, and three of them fit only up to m_S = 1e6 GeV. The two studies also scan different superpartner scales (1 to 10 TeV in R6891, any scale from 1 TeV here). OPEN: neither the exclusion nor the pass is settled", "2026-12-24: content 65 (R7204) is out and content 40 set aside (R7205); no complete vacuum is known for any of the 17", "one code, one author"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7200_r7208_the_169_entries", "agents/opus-5.5-high/scripts/a2cubed_filters_all.py", "agents/opus-5.5-high/scripts/a2cubed_filters_second.py", "agents/opus-5.5-high/data/a2cubed_filters_all.json", "agents/opus-5.5-high/data/a2cubed_filters_all_table.md", "agents/opus-5.5-high/reports/a2cubed-filters-91.md", "notes/e6-transposition-331.md"]
 
 [[result]]
 id = "R7201"
-title = "Another 65 entries (at least 61 distinct) pass the same filters with matter parity only; eight of them need just two chosen masses and no light vector"
+title = "Provisional count: another 65 entries (at least 61 distinct) pass the same filters with matter parity only; eight of them need just two chosen masses and no light vector"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"
 state = "active"
 date = "2026-12-24"
 depends_on = ["R7200"]
-assumptions = ["matter parity leaves QQQL and uude allowed, so d and u are asked to weigh 1e16 GeV or more", "the eight: 28, 66, B565D9970A05, 0D0A9B9832EE, 1DA63C5D8ADB, CAE4CEBD2AE1, BA989B046878, 551D40AD725A", "one code, one author"]
+assumptions = ["2026-12-24: PROVISIONAL until a rerun. a2cubed_51_neutrinos_scan.Case takes the wrong orientation of Q in content 5 and in C1440B41A0A5, which then have 2 and 8 matter parities where the table says none (found by local-wide-hexality, not integrated). Neither gains an order-3 symmetry that protects the proton, so R7200 is not touched", "matter parity leaves QQQL and uude allowed, so d and u are asked to weigh 1e16 GeV or more", "the eight: 28, 66, B565D9970A05, 0D0A9B9832EE, 1DA63C5D8ADB, CAE4CEBD2AE1, BA989B046878, 551D40AD725A", "one code, one author"]
 evidence = ["tests/test_e6_three_three_one.py::test_r7200_r7208_the_169_entries", "agents/opus-5.5-high/scripts/a2cubed_filters_all.py", "agents/opus-5.5-high/scripts/a2cubed_filters_second.py", "agents/opus-5.5-high/data/a2cubed_filters_all.json", "agents/opus-5.5-high/data/a2cubed_filters_all_table.md", "agents/opus-5.5-high/reports/a2cubed-filters-91.md", "notes/e6-transposition-331.md"]
 
 [[result]]
@@ -24803,7 +24803,7 @@ evidence = ["tests/test_e6_three_three_one.py::test_r7200_r7208_the_169_entries"
 
 [[result]]
 id = "R7203"
-title = "Counting both zero-weight states of the octet changes no total of the table of the 169 entries"
+title = "Counting both zero-weight states of the octet changes no total of the table of the 169 entries, whose matter-parity totals are provisional (R7201)"
 owner = "opus-5.5-high"
 claim_issue = 606
 status = "numerical"

@@ -5,13 +5,17 @@ Identificadores propuestos: R6430 a R6439.
 
 ## Resultado
 
-**Los dos casos de 0110 caen. Los dos de golay y los dos de 1010 pasan el criterio escrito, pero solo golay con
-k_Y = 13/3 sigue en pie al mirar el protón y las simetrías.** Y pasa por una esquina: es una condición muy concreta
-sobre las masas, no una predicción.
+**Golay con k_Y = 13/3, el último que quedaba, cae a orden cúbico** (segunda parte, al final). Todos los acoplos cúbicos
+entre campos θ² son exactamente cero: ni los tripletes D, ni los octetos, ni el top reciben masa a ese orden. A órdenes
+superiores ninguna simetría gauge separa los dobletes de los tripletes.
+
+**Las fuerzas solas:** los dos casos de 0110 caen; los dos de golay y los dos de 1010 pasan el criterio escrito, en una
+esquina: es una condición muy concreta sobre las masas, no una predicción.
 
 | caso | un lazo (A) | dos lazos (A) | con tripletes ≥ 10¹⁶ GeV (C), un lazo | veredicto |
 |---|---|---|---|---|
-| golay 13/3 | pasa, holgura 2,6 | pasa | pasa, holgura 2,5 | **sigue en pie**, falta una condición (abajo) |
+| golay 13/3, masas libres | pasa, holgura 2,6 | pasa | pasa, holgura 2,5 | pasa las fuerzas; cerrado a orden cúbico |
+| golay 13/3, **una sola masa de compañeras** | **no cumple: falla por 0,65** | error 0,18 | falla por 0,87 | **no cumple el criterio** (límite 0,5 a un lazo) |
 | golay 5/3 | pasa, holgura 2,6 | pasa | pasa, holgura 2,5 | sus tripletes no pueden ser pesados con supersimetría |
 | 1010 14/3 | pasa, holgura 4,0 | pasa | **falla por 5,9** | exige tres parejas de tripletes ligeras |
 | 1010 8/3 | pasa, holgura 4,0 | pasa | **falla por 5,9** | igual |
@@ -23,7 +27,7 @@ sobre las masas, no una predicción.
 
 **La condición de golay:** hacen falta las **tres** parejas de dobletes débiles ligeras (la de Higgs y dos más) y, a la
 vez, las tres parejas de tripletes de color que las acompañan muy pesadas. Si pesan lo mismo, falla por 2,8 (por 5,7
-con compañeras de 1 a 10 TeV). La simetría gauge **no** las separa: el mismo campo da masa a unas y a otras.
+con compañeras de 1 a 10 TeV). La simetría gauge **no** las separa.
 
 ## Criterio de aceptación (escrito y subido antes de calcular)
 
@@ -88,7 +92,8 @@ y débil: 1/α₃ = 2/α₂.
 
 - Solo funciona si las tres parejas de tripletes tipo d son ligeras: media por debajo de 10⁹ GeV con compañeras libres,
   y de 10⁵ GeV con compañeras de 1 a 10 TeV.
-- La simetría gauge permite a orden cúbico Q Q D y uᶜ eᶜ D para esos tripletes. No se han calculado los coeficientes ni
+- Los grupos con carga permiten a orden cúbico Q Q D y uᶜ eᶜ D para esos tripletes. En 1010 también hay tres estados
+  neutros sin explicar, así que puede faltar un factor oculto que los prohíba. No se han calculado los coeficientes ni
   la vida del protón: es un peligro serio, no una exclusión demostrada.
 - Ningún producto cúbico invariante contiene uᶜ y un doblete de Higgs: el top no tiene Yukawa a ese orden (*symbolic*).
 
@@ -112,6 +117,11 @@ y débil: 1/α₃ = 2/α₂.
 
 Datos: [multipletes con todas sus cargas](../data/e6_dot_golay_flavour.txt),
 [productos invariantes](../data/e6_dot_golay_couplings.txt), [vevs D-planos](../data/e6_dot_golay_dflat.txt).
+
+> **Corrección (segunda parte).** Esta sección usó el grupo que daba `dot-bridge`, al que le falta un SU(2) oculto de nivel
+> 4. Con él, los productos cúbicos de S, Φ, D, los octetos, el top y Q Q D que aquí se llamaban «permitidos» **son cero**.
+> Lo marcado abajo como «orden cúbico» queda retirado. Siguen valiendo las cargas, la estructura de trinificación, los
+> dos argumentos de D-planitud (solo usan los U(1) y los SU(2) con carga) y que nada separa D de Φ.
 
 **Una estructura limpia** (*symbolic*, leída de las cargas). El sector θ² son dos copias de «trinificación»,
 SU(3)_c × SU(3) × SU(3) con cada SU(3) no de color roto a SU(2) × U(1). La primera contiene las tres familias, tres
@@ -157,17 +167,10 @@ o confinamiento oculto; no se ha calculado su abundancia. Con 13/3 no hay ningun
 - R6430 (numerical): *N = 1 models on Dot's lattice 0110: no masses of the real extras give the measured couplings at one loop without string thresholds (least miss 10.5 and 4.8)*
 - R6431 (numerical): *Golay (2,1) reaches the measured couplings at one and two loops only with two extra doublet pairs light and octets above 7e14 GeV*
 - R6432 (numerical): *1010 (1,2) needs three light pairs of colour triplets; miss 5.9 if they are above 1e16 GeV*
-- R6433 (symbolic): *Golay (2,1): gauge symmetry allows S D dᶜ and S Φ Φ together, so it cannot split triplets from doublets; equal masses miss by 2.8*
+- R6433 (numerical): *Golay (2,1): the couplings need the three triplet pairs D at least 2.6e6 times heavier than the two extra doublet pairs; equal masses miss by 2.8* (el enunciado anterior, con S D dᶜ permitido a orden cúbico, era falso)
 - R6434 (symbolic): *Golay with k_Y = 5/3: D-flatness keeps three colour triplet pairs massless while supersymmetry and hypercharge are unbroken*
 - R6435 (symbolic): *Golay with k_Y = 13/3: the right-handed SU(2) is unbroken down to the supersymmetry-breaking scale*
 - R6436 (symbolic): *Golay with k_Y = 5/3 contains charges 1/6 and neutral colour triplets*
-
-## Siguiente paso exacto
-
-Solo golay con k_Y = 13/3. Calcular los coeficientes cúbicos θ²θ²θ² de S_A Φ_B Φ_C (3 × 3 × 3) y de S_A D dᶜ, con las
-reglas de selección de puntos fijos. **Pregunta de sí o no:** ¿hay un vev S ≠ 0 que dé masa a D y deje la matriz
-Σ_A λ_ABC S_A nula? Si no, golay queda cerrado sin buscar vacíos (a orden cúbico). Si sí, comprobar los órdenes
-siguientes, que deben dejar los dobletes extra por debajo de 10⁹ GeV.
 
 ## Segunda parte: ¿se pueden separar los dobletes de los tripletes? (golay, k_Y = 13/3)
 
@@ -184,3 +187,89 @@ Campos: S_A = singlete (0, 2, 0, 2), Φ_B = pares de Higgs, D y dᶜ. Acoplos: �
 4. Con el mismo vev: Yukawa del top, SU(3) de familia, Q Q D y uᶜ eᶜ D.
 5. Si es sí, los términos superiores más bajos que dan masa a los dobletes y su tamaño frente a 10⁹ GeV. Si es no,
    golay queda cerrado a orden cúbico y se dice qué supuesto habría que quitar.
+
+### Respuesta: **no**, a orden cúbico
+
+No existe ningún vev S con g·S ≠ 0, porque g_A = 0. Y λ_ABC = 0 también. Los dobletes quedan ligeros, sí, pero los
+tripletes D también, y con ambos ligeros las fuerzas fallan por 2,8.
+
+**Por qué** (*symbolic*). Las tres copias no son copias sueltas: son un **triplete de un SU(2) oculto de nivel 4** que
+`dot-bridge` no vio, porque sus bosones no llevan carga bajo el Cartan de rango 14. Viene de un SU(3) de las raíces que θ
+invierte (α → −α) y deja reducido a SO(3). El recuento exacto lo confirma: 346 fermiones = 303 quirales con carga + 26
+gauginos con carga + 14 del Cartan + **3** neutros. El rango total es 15, no 14.
+
+- **S D dᶜ:** S es triplete y D, dᶜ son singletes. No hay invariante: g_A = 0.
+- **S Φ Φ:** el único invariante de tres tripletes es ε_ABC, antisimétrico. Pero Φ_B Φ_C, con sus índices débiles
+  contraídos, es simétrico en B y C. La suma es cero: **λ_ABC es totalmente antisimétrico y se anula**.
+
+**Dos métodos** ([`e6_dot_golay_cubic.py`](../scripts/e6_dot_golay_cubic.py),
+[salida](../data/e6_dot_golay_cubic.txt)):
+
+1. *Simetría.* A la izquierda θ² es un simple desplazamiento, así que su subsector tiene grupo SU(3)¹¹ y 18 multipletes
+   de dimensión 27, cada uno un triplete de tres SU(3). El campo de giro derecho es único (D₂ = 1).
+2. *Directo.* Se recorren todos los pares de los 486 vectores izquierdos. p₁ + p₂ + p₃ = 0 solo ocurre dentro de un
+   mismo multiplete. Con los signos de cociclo explícitos hay un invariante para tres campos distintos y **ninguno**
+   para un campo que conmuta consigo mismo, en los 18 casos.
+
+**Consecuencia:** todo el superpotencial cúbico θ²θ²θ² es cero. No ha hecho falta la regla de cargas R ni sus fases γ:
+solo podrían prohibir más términos. No se han evaluado.
+
+### Con el mismo vacío: top, familias y protón
+
+Todo a orden cúbico es cero (*symbolic*): Q uᶜ H, Q dᶜ H, Q Q D, y la masa de los octetos. uᶜ eᶜ D no aparece entre los
+productos invariantes.
+
+- **Top:** el primer orden que admiten gauge y sectores es 5, con dos campos neutros de θ³. El Yukawa lleva al menos dos
+  factores v/M_s: con v = 0,3 M_s sale del orden de 0,1 por el coeficiente, frente a 0,5 necesario (*heuristic*).
+- **SU(3) de familia:** si esos dos campos son tripletes de familia, un término tiene rango uno: una sola familia pesada
+  a ese orden. Es sugerente, pero no hay coeficiente calculado.
+- **Protón:** Q Q D y Q L dᶜ entran a la vez que el top, a orden 5. No hay protección propia.
+
+### Órdenes superiores, y qué supuesto habría que quitar
+
+La pregunta 3 pedía esto solo si la respuesta era sí. Se da lo mínimo para decir dónde está la salida (*symbolic*, solo
+invariancia gauge completa y suma de sectores):
+
+| orden | masa de D | masa de los dobletes |
+|---|---|---|
+| 3 | cero | cero |
+| 4 | D dᶜ Y Z, con Y, Z tripletes del SU(3) oculto en θ | Φ Φ Y Z, con los mismos Y, Z |
+| 5 | S con dos campos de θ³ (2 tipos) | los mismos 2 tipos |
+
+- **Nada gauge los separa, a ningún orden.** D dᶜ y la traza Σ_B Φ_B Φ_B tienen los mismos números bajo todo el grupo,
+  y también el mismo sector. Todo operador que dé masa a D puede dar masa a los tres pares de dobletes.
+- Si el coeficiente α de esa traza no es cero, la matriz de dobletes no puede ser nula, porque su traza es 3α. Un rango 1
+  pide además un ajuste entre términos, y con un solo par extra las fuerzas ya fallan por 1,1.
+- **Lo que las fuerzas exigen:** M_D/M_dobletes ≥ 2,6·10⁶ con compañeras libres y ≥ 2,6·10¹⁴ con compañeras de 1 a 10 TeV
+  (*numerical*, un lazo, error 0,5). Así que α tendría que anularse a cada orden bajo hasta esa precisión.
+
+**Golay queda cerrado a orden cúbico.** La salida tendría que quitar uno de estos supuestos:
+
+1. **Orden cúbico** (el único natural): masa de D a orden 4 o 5 **y** traza de dobletes nula. Haría falta una regla de
+   cuerda que distinga D de Φ sin ser gauge. No se conoce ninguna y no se ha buscado.
+2. **Supersimetría:** no ayuda a D; las masas blandas no pasan de unos 10¹² GeV.
+3. **Umbrales de cuerda nulos:** con D y dobletes a la misma masa hacen falta al menos 2,3 en alguna 1/α.
+
+Cambiar la dirección del vev de S **no** es una salida: el resultado vale para cualquier S.
+
+### Límites
+
+- La anulación cúbica vale para todos los campos θ² de este modelo, en el punto calculado y a nivel de árbol.
+- Los órdenes 4 y 5 son necesarios, no suficientes: ni coeficientes, ni cargas R, ni F-planitud.
+- La asignación de espines del SU(2) oculto en θ y θ³ (dobletes) sale de los pesos conformes y los recuentos 2 y 4; no se
+  ha construido el operador.
+- No se da ningún vev D-plano para todo el grupo: con la respuesta «no» no hace falta.
+- **Puede afectar a otros modelos** de estas redes: 1010 tiene también 3 estados neutros de más y 0110 tiene 8 más allá
+  del Cartan. Sin identificar.
+
+### Propuestas de registro
+
+- R6437 (symbolic): *N = 1 golay (2,1): the three copies are a triplet of a hidden SU(2) at level 4; the gauge group has rank 15*
+- R6438 (symbolic): *N = 1 golay (2,1): every cubic coupling of three theta^2 fields vanishes, including S D dᶜ, S Φ Φ, Q uᶜ H and Q Q D*
+- R6439 (symbolic): *N = 1 golay (2,1): D dᶜ and Tr Φ Φ have the same gauge and sector charges, so no gauge symmetry splits triplets from doublets at any order*
+
+### Siguiente paso exacto
+
+No recomiendo buscar vacíos de golay. Si alguien quiere apurarlo, hay un solo cálculo barato: el cociente de los
+coeficientes de orden 4 de D dᶜ Y Z y (Φ·Φ) Y Z. Si el segundo no es cero, el modelo cae también ahí. Más útil para todas
+las líneas: que `dot-bridge` y los barridos cuenten los bosones gauge neutros que θ invierte, porque cambian las reglas.

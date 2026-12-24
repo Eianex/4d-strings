@@ -64,7 +64,7 @@ Unidad: g_a² M_s²/(48π²), con g_a² = g²/2. Cada masa² tiene dos partes:
 
 «d» indica la carga (3, 1) de tipo d, no que el campo sea un quark ligero. La tabla completa está en [e6_z6i_su4.json](../data/e6_z6i_su4.json).
 
-- **Los taquiones con color no son un artefacto.** Están a 5 o más errores de cero.
+- **Los taquiones con color no son un artefacto.** Están a entre 4,8 y 28 errores de cero.
 - **Los 4 de SU(4) llevan dentro un neutro con la misma masa.** Un vev de un solo 4 puede girarse hasta el neutro. El taquión con color de un solo 4 no obliga, por sí mismo, a romper el color.
 - **El singlete con Q = ±1 y −73,4 sí es un problema directo**: ningún neutro comparte su multiplete.
 

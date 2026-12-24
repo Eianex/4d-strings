@@ -13,6 +13,7 @@ Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE count OUT.pkl
      ... python FILE scan OUT.pkl LOG [type ...] [/STEP] [sSECONDS]
 """
 
+import copy
 import json
 import pickle
 import sys
@@ -125,10 +126,22 @@ class Model(ns.NoSusy):
     def __init__(self, case, h, delta, eps, even=None, m=1):
         super().__init__(case, h, delta, eps)
         self.even = np.zeros((4, 6)) if even is None else np.array(even, float).reshape(4, 6)
-        self.order = m
+        self.order, self.memo = m, {}
+
+    def flipped(self):
+        """The same model with the other sign of the discrete torsion (shares the points)."""
+        out = copy.copy(self)
+        out.eps = 1 - self.eps
+        return out
 
     def points(self, a, k, target=None):
         """As in NoSusy; `self.j` = copies of the even shift in each point."""
+        if (a, k, target) not in self.memo:
+            self.memo[a, k, target] = self.raw(a, k, target)
+        (q, hh, *rest), self.j, self.norm = self.memo[a, k, target]
+        return q, hh + k * self.eps / 2, *rest
+
+    def raw(self, a, k, target):
         kind, norm = {0: ("U", 2.), 1: ("1", 1.), 2: ("2", 2.), 3: ("3", 1.)}[a]
         self.norm = target or norm
         base, out, n = a * self.h + k * self.f, [], []
@@ -141,11 +154,10 @@ class Model(ns.NoSusy):
                 t = np.einsum("nbi,ij,bj->n", s - base, zi.C, self.even)
                 ok = np.abs(t - np.round(t)) < 1e-5
                 q, hh, fx, s = q[ok], hh[ok], fx[ok], s[ok]
-            out.append((q, hh - k * self.hd + k * self.eps / 2, fx,
+            out.append((q, hh - k * self.hd, fx,
                         np.einsum("nbi,ij,bj->n", s, zi.C, self.f), s))
             n.append(np.full(len(q), j))
-        self.j = np.concatenate(n)
-        return tuple(np.concatenate(x) for x in zip(*out, strict=True))
+        return tuple(np.concatenate(x) for x in zip(*out, strict=True)), np.concatenate(n), self.norm
 
 
 class Frames:
@@ -207,8 +219,9 @@ def scan(path, log, only=(), step=1, limit=1e9):
                 if not fr:
                     continue
                 stat["with a frame"] += 1
+                m = Model(case, h, delta, 1, lat.delta, lat.m)
                 for eps in (0, 1):
-                    m = Model(case, h, delta, eps, lat.delta, lat.m)
+                    m = m.flipped()
                     q, n = sc.net_index(m)
                     if not len(q):
                         continue

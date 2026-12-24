@@ -91,7 +91,12 @@ class Model:
         self.row = row
         h, d = (np.array(row[x]) / 216 for x in ("216 h", "216 delta"))
         self.h, self.delta = h, d
-        self.net = ns.NoSusy(row["case"], h, d, row["eps"])
+        self.even = np.array(row.get("216 even", [0] * 24)) / 216    # extra even shift, order m
+        if self.even.any():
+            from e6_z6i_odd import Model as Net
+            self.net = Net(row["case"], h, d, row["eps"], self.even, row["m"])
+        else:
+            self.net = ns.NoSusy(row["case"], h, d, row["eps"])
         self.hh, self.hd = h @ sc.G24 @ h, h @ sc.G24 @ d
         self.ff = d @ sc.G24 @ d
         self.g = glue(row["case"])
@@ -105,15 +110,18 @@ class Model:
         q18, _, fx, xd, s = self.net.points(a, k, target)
         x = s.reshape(-1, 24)                                  # invariant part
         hh = x @ sc.G24 @ self.h
-        c = 3 * (x - a * self.h - k * self.delta) @ sc.G24 @ self.g
+        x0 = x - a * self.h - k * self.delta
+        if self.even.any():                                    # the class is that of the old L*
+            x0 = x0 - self.net.j[:, None] * self.even
+        c = 3 * x0 @ sc.G24 @ self.g
         assert near(c).all()
         q = np.round(sc.euclid(q18), 7) + 0.
         return q, hh, xd, fx, np.round(c).astype(int) % 3
 
-    def sector(self, a, k):
+    def sector(self, a, k, norm=1.):
         R, eps = right(), self.row["eps"]
-        q, hh, xd, fx, cl = self.left(a, k)
-        r, P, cr = right_states(a, k)
+        q, hh, xd, fx, cl = self.left(a, k, norm if a % 2 else 1 + norm)
+        r, P, cr = right_states(a, k, norm)
         out = []
         for c in range(3):
             i, j = np.flatnonzero(cl == c), np.flatnonzero(cr == c)
@@ -137,6 +145,37 @@ class Model:
         if a in (0, 2):
             _, on = np.unique(np.round(np.hstack([q, P, r]), 4), axis=0, return_index=True)
             q, P, r = q[on], P[on], r[on]
-        on = np.abs(q).max(1) > EPS
-        q, P, r = q[on], P[on], r[on]
+        if norm == 1:
+            on = np.abs(q).max(1) > EPS
+            q, P, r = q[on], P[on], r[on]
         return {"a": np.full(len(q), a), "k": np.full(len(q), k), "q": q, "P": P, "r": r}
+
+    def tachyons(self):
+        """{(a, k, r^2 + P^2): states} below the massless level, all sectors (a = 4, 5 are
+        conjugate to 2, 1)."""
+        out = {}
+        for a in range(4):
+            for k in (0, 1):
+                for x in low_norms(a, k):
+                    n = len(self.sector(a, k, x)["a"])
+                    if n:
+                        out[a, k, round(x, 4)] = n
+        return out
+
+
+def low_norms(a, k):
+    """Values of r^2 + P^2 < 1 on the right side of the sector (a, k)."""
+    if ("low", a, k) not in _CACHE:
+        from verify_610_hamiltonian import short
+        R = right()
+        box = np.array(list(itertools.product(range(-2, 3), repeat=4)), float)
+        half = box - .5
+        r = np.vstack([box[box.sum(1) % 2 == 1], half[half.sum(1) % 2 == 0]]) + a * V + k * W
+        n = (r**2).sum(1)
+        x = (np.arange(3)[:, None] * rr.omega(R) + a * R.v) @ np.linalg.inv(R.simple)
+        g = R.simple @ R.simple.T
+        p = np.concatenate([(((short(g, y, 1.) @ R.simple))**2).sum(1) for y in x])
+        t = np.unique(np.round(np.add.outer(np.unique(np.round(n[n < 1], 7)), np.unique(
+            np.round(p, 7))), 6))
+        _CACHE["low", a, k] = [float(y) for y in t if y < 1 - EPS]
+    return _CACHE["low", a, k]

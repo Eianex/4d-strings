@@ -14,7 +14,7 @@ Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE A.pkl [B.pkl ...]  
 import json
 import pickle
 import sys
-from dataclasses import dataclass, replace
+from dataclasses import dataclass
 from itertools import permutations
 from pathlib import Path
 
@@ -276,13 +276,15 @@ CASES = {
     "dimension 6 scalars, model": Setup(parts=("six",)),
     "dimension 6 scalars, measured": Setup("seen", parts=("six",)),
     "dimension 6 scalars with b = m_S, measured": Setup("seen", parts=("six",), b_term=1.0),
-    "all, model": Setup(),
-    "all, measured": Setup("seen"),
-    "all, measured, no direct term": Setup("seen", direct=False),
-    "all, measured, M_2 = 0.1 m_S": Setup("seen", wino=.1),
-    "all, measured, M_2 and mu = 0.01 m_S": Setup("seen", wino=.01, mu=.01),
-    "all, measured, hadrons -25 %": Setup("seen", hadron=.75),
-    "all, measured, unit 5e17 GeV": Setup("seen", m_unit=5e17),
+    "both, model": Setup(),
+    "both, measured": Setup("seen"),
+    "dimension 5, measured, M_2 = 0.1 m_S": Setup("seen", parts=("wino", "higgsino"), wino=0.1),
+    "dimension 5, measured, M_2 and mu = 0.01 m_S": Setup("seen", parts=("wino", "higgsino"), wino=0.01, mu=0.01),
+    "dimension 5, measured, hadrons -25 %": Setup("seen", parts=("wino", "higgsino"), hadron=0.75),
+    "dimension 5, measured, hadrons +25 %": Setup("seen", parts=("wino", "higgsino"), hadron=1.25),
+    "dimension 5, measured, unit 5e17 GeV": Setup("seen", parts=("wino", "higgsino"), m_unit=5e17),
+    "dimension 5, measured, tan beta = 0.4": Setup("seen", parts=("wino", "higgsino"), tanb=0.4),
+    "dimension 5, measured, tan beta = 1.1": Setup("seen", parts=("wino", "higgsino"), tanb=1.1),
 }
 
 
@@ -302,8 +304,8 @@ def main(*paths):
             r[k] = {"log10 least m_S: 10, 16, 50, 84, 90 %": summary([y[0] for y in x]), "decided by": who,
                     "share <= 1e10, 4e10, 2e11": [round(float(np.mean([y[0] <= b for y in x])), 3) for b in (1e10, 4e10, 2e11)]}
             print(f"  {k:45s}", *r[k].values(), flush=True)
-        r["Hyper-K, all, measured"] = summary([least(z, CASES["all, measured"], True)[0] for z in zs])
-        print("   Hyper-K", r["Hyper-K, all, measured"])
+        r["Hyper-K, dimension 5, measured"] = summary([least(z, CASES["dimension 5, measured flavour"], True)[0] for z in zs])
+        print("   Hyper-K", r["Hyper-K, dimension 5, measured"])
     p = Path(__file__).resolve().parents[1] / "data" / "a2cubed_28_qqql.json"
     p.write_text(json.dumps(out, separators=(",", ":")) + "\n")
 

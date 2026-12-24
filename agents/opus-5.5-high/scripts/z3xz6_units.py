@@ -23,8 +23,8 @@ import z3xz6_vacua as vc
 from scipy.optimize import Bounds, LinearConstraint, milp
 
 class Units:
-    def __init__(self, e, kw, km, mode="weak", higgs=True, clash_big=300.0, eps=0.02):
-        self.e, self.mode = e, mode
+    def __init__(self, e, kw, km, mode="weak", higgs=True, kh=99, clash_big=300.0, eps=0.02):
+        self.e, self.mode, self.kh = e, mode, kh        # H H masses: only terms with <= kh vevs count
         n = len(e.ids)
         pos = {i: k for k, i in enumerate(e.ids)}
         self.unit, self.doub = {}, []
@@ -181,14 +181,14 @@ class Units:
         pairs = {n: (g[a], g[b]) for n, (a, b) in vc.TYPES.items()} | vc.fractional(e.m)
         by, lits = defaultdict(list), {}
         for t, (rows, cols) in pairs.items():
-            low = {}
+            low, early = {}, {}
             if t == "D0":
                 up = {}
                 for m in zo.lowering(f):
                     up.update({j: rows.index(i) for i, j in m.items() if i in rows and j in cols})
                     up.update({i: rows.index(j) for i, j in m.items() if j in rows and i in cols})
             for (i, a), (j, b) in itertools.product(enumerate(rows), enumerate(cols)):
-                sup = set()
+                sup, soon = set(), set()
                 for k in range(1, km + 1):
                     for r in e.mo.find((a, b), k).tolist():
                         lit = {v[self.unit[p]] for p in r}
@@ -202,7 +202,11 @@ class Units:
                         if any(x <= lit for x in sup) or not vc.present(e.mo, (a, b), r):
                             continue
                         sup.add(lit)
+                        if k <= self.kh:
+                            soon.add(lit)
                 if sup:
+                    if t == "Hu L" and i in e.hu:
+                        early[i, j] = soon
                     if t == "D0":
                         c = up[b]
                         if c == i:
@@ -219,7 +223,7 @@ class Units:
                     self.entry[i, j] = vc.least(sup)
                 z = self.new(("z", t, i, j), 1)
                 row = [(z, 1)]
-                for x in vc.least(sup):
+                for x in vc.least(early.get((i, j), sup)):
                     if x not in lits:
                         lits[x] = self.new(("p", x), 0, 1.0)
                         for y in x:

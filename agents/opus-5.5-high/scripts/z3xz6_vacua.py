@@ -159,7 +159,7 @@ class Program:
         self.op = 2 * n
         self.oz = self.op + len(self.sup)
         self.size = self.oz + len(self.z)
-        self.rows = []
+        self.rows, self.sup_f = [], {}
         for b in bad:
             self.add({i: 1 for i in b}, -np.inf, len(b) - 1)
         pos = {f: i for i, f in enumerate(mo.ids.tolist())}
@@ -214,6 +214,36 @@ class Program:
         on = [i for i in range(self.n) if r.x[i] > 0.5]
         return r.message, on, -r.fun, -r.mip_dual_bound if r.mip_dual_bound is not None else None
 
+    def light_higgs(self, tab):
+        """Exactly one massless pair in the even H_u H_d block: a zero block u x v, |u| + |v| = n + 1,
+        for every support in `tab`, and rank n - 1."""
+        (n, k), ent = tab
+        assert n == k
+        u = self.size
+        self.size += 2 * n
+        self.add({u + i: 1 for i in range(2 * n)}, n + 1, n + 1)
+        for (i, j), sup in ent.items():
+            for x in sup:
+                self.add({a: 1 for a in x} | {u + i: 1, u + n + j: 1}, -np.inf, len(x) + 1)
+        self.need_h = u
+
+    def cancel(self, terms):
+        """terms: {neutral field: [supports of the monomials of dW/dfield]}, W has no other terms.
+        No F equation with exactly one term."""
+        for sup in terms.values():
+            w = []
+            for x in sup:
+                if x not in self.sup_f:
+                    self.sup_f[x] = self.size
+                    self.size += 1
+                    v = self.sup_f[x]
+                    for a in x:
+                        self.add({v: 1, a: -1}, -np.inf, 0)
+                    self.add({v: 1} | {a: -1 for a in x}, 1 - len(x), np.inf)
+                w.append(self.sup_f[x])
+            for v in w:
+                self.add({v: 1} | {k: -1 for k in w if k != v}, -np.inf, 0)
+
     def ranks(self, on):
         import networkx as nx
 
@@ -242,6 +272,150 @@ def doublet_table(mo, tab):
             new[min(i, col[j]), max(i, col[j])] |= set(s)
     tab["D0"] = (sh[0] // 2, sh[0] // 2), {k: least(v) for k, v in new.items()}
     return tab
+
+
+def parities(key):
+    """[(character of order 2 as Z_4 record, positions of its even neutral fields)]: no u d d, Q L d,
+    L L e between light fields, D-flat, only hypercharge left, all pairs massive."""
+    c, res = characters(key, "2")
+    return c, [r for r in res[2] if not (r["udd"] or r["Q L d"] or r["L L e"])]
+
+
+class Even:
+    """One matter parity: even neutral fields, Higgs doublets and the mass tables among them."""
+
+    def __init__(self, c, rec, kw, km):
+        m = c.mo.m
+        self.m, self.rec = m, rec
+        x, _ = c.values(np.array(rec["chi"]), rec["n"])
+        n, g = rec["n"], m.sets()
+        self.phase = x
+        self.ids = [int(c.mo.ids[i]) for i in rec["even"]]
+        self.mo = Monomials(m, (max(kw, km) + 1) // 2, self.ids)
+        q, u = rec["Q"][0], rec["u"][0]
+        self.hu = [i for i, f in enumerate(g["Hu+"]) if (q + u + x[f]) % n == 0]
+        ph = {int(x[g["Hu+"][i]]) for i in self.hu}
+        self.hd = [j for j, f in enumerate(g["L-"]) if -x[f] % n in ph]
+        self.bad, self.count = flat_clauses(self.mo, kw)
+        tab = doublet_table(self.mo, mass_tables(self.mo, km))
+        sh, ent = tab.pop("Hu L")
+        odd = [i for i in range(sh[0]) if i not in self.hu], [
+            j for j in range(sh[1]) if j not in self.hd]
+        assert not any((i in self.hu) != (j in self.hd) for i, j in ent)
+        self.tab = {"H H": ((len(self.hu), len(self.hd)), {
+            (self.hu.index(i), self.hd.index(j)): v for (i, j), v in ent.items() if i in self.hu}),
+            "h l": ((len(odd[0]), len(odd[1])), {
+                (odd[0].index(i), odd[1].index(j)): v for (i, j), v in ent.items()
+                if i not in self.hu})} | tab
+        self.full = {t: min(s) for t, (s, _) in self.tab.items()}
+
+
+def derivatives(mo, kmax):
+    """{position i: supports of the monomials of dW/dphi_i, degree of W <= kmax} (one entry for each
+    monomial; two monomials with the same support stay two)."""
+    out = defaultdict(list)
+    for k in range(3, kmax + 1):
+        for r in mo.find((), k).tolist():
+            c = Counter(r)
+            for i in c:
+                x = list(r)
+                x.remove(i)
+                out[i].append(frozenset(x))
+    return out
+
+
+def higgs(key, which=0, kw=9, km=8, mode="strict", limit=200, want=""):
+    """Largest number of massive pairs with one light Higgs pair, D = 0, only hypercharge left and
+    F = W = 0 (mode strict) or no F equation with one term (mode weak), W up to degree kw."""
+    t0, (c, par) = time.time(), parities(key)
+    e = Even(c, par[int(which)], int(kw), int(km))
+    print(key, "even", len(e.ids), "clauses", len(e.bad), {t: len(v[1]) for t, v in e.tab.items()},
+          e.full, round(time.time() - t0), "s", flush=True)
+    strict = mode == "strict"
+    p = Program(e.mo, e.bad if strict else [], e.tab, {})
+    if not strict:
+        p.cancel(derivatives(e.mo, int(kw)))
+    p.light_higgs(e.tab["H H"])
+    p.add({v: 1 for v in p.of["H H"]}, 6, 6)
+    for x in filter(None, want.split(";")):
+        t, n = x.split("=")
+        p.add({v: 1 for v in p.of[t]}, int(n), np.inf)
+    print("  supports", len(p.sup), "variables", p.size, "rows", len(p.rows), flush=True)
+    while True:
+        msg, on, v, bound = p.solve({v: 1 for t in e.tab for v in p.of[t]}, float(limit))
+        print("  ", msg[-60:], "value", v and round(v), "bound", bound and round(bound, 2), "of",
+              sum(e.full.values()) - 1, "|A|", on and len(on), on and p.ranks(on), on,
+              round(time.time() - t0), "s", flush=True)
+        if not on:
+            return e, p, None
+        q = e.mo.lab.free[e.mo.ids]
+        if np.linalg.matrix_rank(q[on]) == 10:
+            return e, p, on
+        # a force besides hypercharge is left: some field charged under it has to be on
+        _, s, vt = np.linalg.svd(q[on].astype(float))
+        null = vt[int((s > 1e-8).sum()):]
+        off = [i for i in range(len(q)) if np.abs(null @ q[i]).max() > 1e-6]
+        p.add({i: 1 for i in off}, 1, np.inf)
+
+
+def allon(key, km=9):
+    """Rank of every mass matrix by order when all even neutral fields have a vev; W by degree."""
+    t0, (c, par) = time.time(), parities(key)
+    for r in par:
+        e = Even(c, r, 10, 1)
+        g = e.m.sets()
+        print(key, "even", len(e.ids), "Hu", e.hu, "Hd", e.hd, "W by degree", e.count,
+              round(time.time() - t0), "s")
+        for d in (3, 4, 5, 6):
+            for m in e.mo.find((), d).tolist():
+                print("   W", d, m, present(e.mo, (), m))
+        import networkx as nx
+        pairs = {n: (g[a], g[b]) for n, (a, b) in TYPES.items()} | fractional(e.m)
+        for t, (a, b) in pairs.items():
+            low = {}
+            col = list(range(len(b)))
+            if t == "D0":
+                of = {}
+                for q in zo.lowering(e.m.f):
+                    of.update({i: j for i, j in q.items() if i in b and j in a})
+                    of.update({j: i for i, j in q.items() if j in b and i in a})
+                col = [a.index(of[j]) for j in b]
+            for (i, u), (j, v) in itertools.product(enumerate(a), enumerate(b)):
+                if t == "D0" and i == col[j]:
+                    continue
+                for k in range(1, int(km) + 1):
+                    rows = e.mo.find((u, v), k)
+                    if any(present(e.mo, (u, v), x) for x in rows.tolist()):
+                        low[i, j] = k
+                        break
+            out = {}
+            for k in range(1, int(km) + 1):
+                h = nx.Graph()
+                h.add_edges_from((("r", i), ("r" if t == "D0" else "c", col[j]))
+                                 for (i, j), o in low.items() if o <= k)
+                out[k] = len(nx.max_weight_matching(h, maxcardinality=True))
+            print("  ", t, len(a), len(b), "rank by order", out, "entries", Counter(low.values()),
+                  round(time.time() - t0), "s", flush=True)
+
+
+def look(key, kw=8, km=5, limit=60):
+    """Inside each matter parity: how many pairs can be massive with F = W = 0 up to degree kw."""
+    t0, (c, par) = time.time(), parities(key)
+    for r in par:
+        e = Even(c, r, int(kw), int(km))
+        print(key, "even", len(e.ids), "Hu", e.hu, "Hd", e.hd, "W by degree", e.count, "clauses",
+              len(e.bad), "full", e.full, {t: len(v[1]) for t, v in e.tab.items()},
+              round(time.time() - t0), "s", flush=True)
+        p = Program(e.mo, e.bad, e.tab, {})
+        print("  supports", len(p.sup))
+        for name, goal in (("size", {i: 1 for i in range(p.n)}),
+                           *((t, {v: 1 for v in p.of[t]}) for t in e.tab),
+                           ("sum", {v: 1 for t in e.tab for v in p.of[t]})):
+            msg, on, v, bound = p.solve(goal, float(limit))
+            print("  ", name, msg[-28:], "value", v and round(v), "bound", bound and round(bound, 2),
+                  "|A|", on and len(on), on and p.ranks(on),
+                  on and int(np.linalg.matrix_rank(e.mo.lab.free[e.mo.ids[on]])), on,
+                  round(time.time() - t0), "s", flush=True)
 
 
 def first(key, kw=7, km=3, limit=100):
@@ -351,13 +525,13 @@ class Characters:
 
     def test(self, chi, n):
         """None, or the numbers of a character that leaves a D-flat set and allows the masses."""
-        on = self.even(chi, n)
-        f = self.flat(on)
-        if f is None or f[1] < 10:
-            return None
         light, x, w = self.light(chi, n)
         lack = {t: sum(a.values()) for t, (a, _) in light.items()}
         if lack["Hu L"] > 1 or any(lack[t] for t in ("D d", "E e", "T3", "D0", "S1")):
+            return None
+        on = self.even(chi, n)
+        f = self.flat(on)
+        if f is None or f[1] < 10:
             return None
         g = self.g
         d, le, e = (list(light[t][1]) for t in ("D d", "Hu L", "E e"))
@@ -426,12 +600,17 @@ def straighten(c, chi, p, torus):
     values in Z_(p p). None if there is none."""
     n = p * p
     x = p * chi
-    want = -(c.roots @ x) % n
-    for t in itertools.product(range(n), repeat=len(torus)):
-        y = np.array(t) @ torus
-        if ((c.roots @ y - want) % n == 0).all():
-            return (x + y) % np.array([n if d == 0 else 10**9 for d in c.div]), n
-    return None
+    if not hasattr(c, "fix"):
+        c.fix = {}
+    if n not in c.fix:
+        t = np.array(list(itertools.product(range(n), repeat=len(torus)))) @ torus
+        c.fix[n] = {}
+        for k, y in zip(map(tuple, (t @ c.roots.T % n).tolist()), t, strict=True):
+            c.fix[n].setdefault(k, y)
+    y = c.fix[n].get(tuple((-(c.roots @ x) % n).tolist()))
+    if y is None:
+        return None
+    return (x + y) % np.array([n if d == 0 else 10**9 for d in c.div]), n
 
 
 def characters(key, primes="2,3"):
@@ -442,18 +621,16 @@ def characters(key, primes="2,3"):
     torus, res = sm_torus(c), {}
     for p in map(int, primes.split(",")):
         seen = even_sets(c, p)
-        ok = [s for s in seen if (f := c.flat(s[0])) and f[1] == 10]
-        print("order", p, "even sets with >= 10 fields, (set, phase of W)", len(seen),
-              "| D-flat with only hypercharge left", len(ok), Counter(s[1] for s in ok),
-              round(time.time() - t0), "s", flush=True)
         good = []
-        for s in ok:
+        print("order", p, "even sets with >= 10 fields, (set, phase of W)", len(seen),
+              Counter(s[1] for s in seen), round(time.time() - t0), "s", flush=True)
+        for s in seen:
             for chi in seen[s]:
                 y, n = straighten(c, chi, p, torus)
                 r = c.test(y, n)
                 if r:
                     good.append(r | {"chi": y.tolist()})
-        print("  masses allowed for all pairs but at most one H L", len(good), "| no udd", sum(
+        print("  D-flat, only hypercharge left, masses allowed for all pairs but at most one H L", len(good), "| no udd", sum(
             not r["udd"] for r in good), "| no QLd, LLe", sum(
             not (r["Q L d"] or r["L L e"]) for r in good), round(time.time() - t0), "s")
         for r in good:
@@ -476,4 +653,4 @@ def count(key, kmax=7):
 
 
 if __name__ == "__main__":
-    {"count": count, "first": first, "characters": characters}[sys.argv[1]](*sys.argv[2:])
+    {"count": count, "first": first, "look": look, "higgs": higgs, "allon": allon, "characters": characters}[sys.argv[1]](*sys.argv[2:])

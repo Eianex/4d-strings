@@ -16,10 +16,12 @@ The signs are fixed by the engine on the first classes; the others are predictio
 Readings: colour A2 and weak A1 of level 2 (norm 1), F in I, F^2 = 4, F.(a, b, w) = (1, 0, 1).
 Needs the files named in quotient_three_flux.py and quotient_three.py.
 
-`types`: the quotients of E4B have five more lattices of rank 12, order-3 gauge quotients of this
-one, with det 576 and D_1, D_2 = 1, 3 (all numbers of T1 and T2 above divided by 3). For the six:
+`types`: all the lattices of rank 12 (frame E4B) and 10 (frame E4A) with room for colour, weak and
+F. E4B: the one above and five order-3 gauge quotients of it, det 576, D_1, D_2 = 1, 3 (T1 and T2
+divided by 3). E4A: a third E6 is turned too, I = D4 (level 1) + E6 (level 2) with glue. For each:
 every h in I / 6 modulo I* and the Weyl group at h = 0, with the count, and some with the engine.
-Run: python FILE [LOG], or python FILE types
+Memory: up to 1.1 GB (engine on det 6912; labels of the 5 million shifts of det 64).
+Run: python FILE [LOG], or python FILE types [frame]
 """
 
 import itertools
@@ -47,15 +49,21 @@ FAM = [(0, 1, 1, 1), (1, 0, 0, -4), (1, 0, 0, 2), (0, 0, 1, -3), (0, 0, 0, 6)]  
 EPS = 1e-6
 
 
+HALF, THIRD = Fr(1, 2), Fr(1, 3)
+# det(1 - theta) on N, left angles, and for T1 and T2 the (9 x^2, states, their trace of theta) per
+# fixed point: left oscillators included, theta^2 = 1 on every massless state
+FRAMES = {"E4B": (576, [HALF] * 3 + [THIRD, Fr(1, 6)], ((8, 1), (5, 1), (2, 2)),
+                  ((14, 1, 1), (8, 2, 0), (2, 5, 1))),
+          "E4A": (6912, [HALF] * 4 + [THIRD] * 2, ((5, 1),), ((14, 1, 1), (8, 2, 2), (2, 5, 5)))}
+
+
 class Lattice:
-    def __init__(self, shift=((18, 1), (20, 2), (24, 1))):
-        """Gamma' for the order-3 shift c.b/3 of the frame E4B, c given by its entries."""
-        m = vf.six_a_model("E4B")
+    def __init__(self, frame="E4B", shift="0000000000000000001020001000"):
+        """Gamma' for the order-3 shift c.b/3 of the 6A frame, c given by its 28 digits."""
+        full, self.angles, self.t1, self.t2 = FRAMES[frame]
+        m = vf.six_a_model(frame)
         act, g = np.array(m.action_in_basis(1).tolist(), int), np.array(m.gram.tolist(), int)
-        c = np.zeros(28, int)
-        for i, v in shift:
-            c[i] = v
-        b = quotient(c, g)
+        b = quotient(np.array([int(x) for x in shift]), g)
         right = np.round(18 * np.array(m.coords.tolist(), float)[:, 24:]).astype(int)
         left = reduce(kernel(b @ right) @ b, g)
         x = short((left @ g @ left.T) / 9., np.zeros(22), 2.0) @ left / 3
@@ -77,11 +85,11 @@ class Lattice:
         self.gi = self.i @ self.g @ self.i.T
         self.gin = np.linalg.inv(self.gi.astype(float))
         self.det = round(np.linalg.det(self.gi))
-        f = np.round(short(self.gi.astype(float), np.zeros(12), 4.0)).astype(int)
+        f = np.round(short(self.gi.astype(float), np.zeros(len(self.i)), 4.0)).astype(int)
         self.f4 = f[norm(f, self.gi) == 4]
         self.cosets = {d: self.dual(d) for d in (1, 2, 3)}
         # fixed points D_1, D_2 and |trace of theta on those of theta^2| (Heisenberg group H_2)
-        self.d1 = round(np.sqrt(576 / self.det))
+        self.d1 = round(np.sqrt(full / self.det))
         f2 = kernel(self.a @ self.a - ONE)
         self.d2 = round(np.sqrt(243 / np.linalg.det((f2 @ self.g @ f2.T).astype(float))))
         self.tr = self.d1                                      # H_2^theta = 3-part of H_1
@@ -160,11 +168,10 @@ class Lattice:
         return dict(sorted(out.items()))
 
     def orbifold(self, h6):
-        h = [sum(Fr(int(h6[i]), 6) * int(self.i[i, j]) for i in range(12)) for j in range(28)]
+        h = [sum(Fr(int(h6[i]), 6) * int(self.i[i, j]) for i in range(len(self.i)))
+             for j in range(28)]
         ang, v = nc.TWISTS["Z6-I"]
-        half = Fr(1, 2)
-        return fa.Orbifold(6, self.gl, self.gr, sy.Matrix(self.a.tolist()), h,
-                           [half] * 3 + [Fr(1, 3), Fr(1, 6)], ang, v)
+        return fa.Orbifold(6, self.gl, self.gr, sy.Matrix(self.a.tolist()), h, self.angles, ang, v)
 
     def engine(self, orb, spec):
         """{sector: left-handed fermions by charge 72 x.b_i}; theta^k and theta^-k added."""
@@ -196,16 +203,16 @@ class Lattice:
         fx = (x @ self.a == x).all(1)
         ok = (x @ self.a @ self.a == x).all(1) & (np.abs((2 * hh) % 1 - 1 / 3) < 1e-5)
         put(0, x[ok], (1.5 + np.where(fx, np.where(np.abs(hh % 1 - 1 / 6) < 1e-5, .5, -.5), 0))[ok])
-        x, n, _ = self.points(1, h, 8 / 9)
-        for v, k in ((8, 1), (5, 1), (2, 2)):
+        x, n, _ = self.points(1, h, self.t1[0][0] / 9)
+        for v, k in self.t1:
             s = np.abs(n - v / 9) < EPS
             put(1, x[s], np.full(s.sum(), k * self.d1))
         x, n, fx = self.points(2, 2 * h, 14 / 9)
         sg = np.round(np.sin(6 * np.pi * (x @ self.g @ h) - np.pi / 6), 6)  # 3 x.h = 1/3: +1
-        for v, k, t in ((14, .5, .5), (8, 1, 0), (2, 2.5, .5)):
+        for v, k, t in self.t2:
             s = np.abs(n - v / 9) < EPS
             assert np.isin(np.abs(sg[s & fx]), 1).all() or not t
-            put(2, x[s], (k * self.d2 - t * self.tr * np.where(fx, sg, 0))[s])
+            put(2, x[s], (k * self.d2 - t * self.tr * np.where(fx, sg, 0))[s] / 2)
         x, n, fx = self.points(3, 3 * h, 1.)
         x = x[fx & (np.abs(n - 1) < EPS)]
         f = 1.5 * norm(x - 3 * h, self.g) + x @ self.g @ h - 1.5 * norm(h[None], self.g)[0]
@@ -257,7 +264,7 @@ def roots_at(lat, h6):
 
 
 def simple_roots(rt, n, gi):
-    v = np.random.default_rng(1).normal(size=12) @ gi
+    v = np.random.default_rng(1).normal(size=len(gi)) @ gi
     pos = rt[rt @ v > 0]
     if not len(pos):
         return pos
@@ -280,9 +287,9 @@ def orbits(lat):
     n2 = norm(3 * y2, g)
     cross = 24 * (y3 @ g @ y2.T)
     good = ((n3[:, None] + n2[None] + cross) % 12 == 8).ravel()
-    rt, n = roots_at(lat, np.zeros(12, int))
-    gens = [np.eye(12) - 2 * np.outer(g @ a, a) / (a @ g @ a) for a in simple_roots(rt, n, g)]
-    gens.append(-np.eye(12))
+    rt, n = roots_at(lat, np.zeros(len(g), int))
+    gens = [np.eye(len(g)) - 2 * np.outer(g @ a, a) / (a @ g @ a) for a in simple_roots(rt, n, g)]
+    gens.append(-np.eye(len(g)))
     lab = np.where(good, np.arange(size[0] * size[1]), -1).astype(np.int32)
     perms = []
     for m in gens:
@@ -364,22 +371,33 @@ def exact(lat, h6):
             "engine minus count, by sector": diff}
 
 
-TYPES = {                                                      # c of the shift c.b/3 of E4B
-    "64: 216 roots, 72 fixed": "0000000000000000002010101000",
-    "576: 216 roots, 72 fixed": "0000000000002010211020100000",
-    "576: 162 roots, 18 fixed": "0000000000001020001020001000",
-    "576: 108 roots, 72 fixed": "0000210000210000002010101000",
-    "576: 90 roots, 30 fixed": "0200210200210100211020001000",
-    "576: 54 roots, 18 fixed": "0000120000120000122010101000",
+# (frame, det I, roots, roots fixed by theta): digits of c, shift c.b/3
+TYPES = {
+    ("E4B", 64, 216, 72): "0000000000000000002010101000",
+    ("E4B", 576, 216, 72): "0000000000002010211020100000",
+    ("E4B", 576, 162, 18): "0000000000001020001020001000",
+    ("E4B", 576, 108, 72): "0000210000210000002010101000",
+    ("E4B", 576, 90, 30): "0200210200210100211020001000",
+    ("E4B", 576, 54, 18): "0000120000120000122010101000",
+    ("E4A", 768, 216, 24): "0000000000000011000000101000",
+    ("E4A", 6912, 162, 6): "0000000000001001010200100000",
+    ("E4A", 6912, 108, 24): "0000120000121001000000001000",
+    ("E4A", 6912, 90, 6): "0200120200120022020000001000",
+    ("E4A", 6912, 54, 6): "0000210000210022010200001000",
 }
 
 
 def types():
-    """All the shifts of the six lattices of rank 12 (count of vectors), three of each with the
+    """All the shifts of the lattices of rank 12 and 10 (count of vectors), three of each with the
     engine. A class is (Q, u, d, L, e) complete if the five numbers agree, nothing else is net."""
-    out, t0 = {}, time.time()
-    for name, c in TYPES.items():
-        lat = Lattice([(i, int(v)) for i, v in enumerate(c)])
+    path, t0 = OUT.with_name("quotient_three_low_rank.json"), time.time()
+    out = json.loads(path.read_text()) if path.exists() else {}
+    for kind, c in TYPES.items():
+        if sys.argv[2:] and kind[0] not in sys.argv[2:]:
+            continue
+        lat, name = Lattice(kind[0], c), "{}: det {}, {} roots, {} fixed".format(*kind)
+        fixed = int((lat.x @ lat.a == lat.x).all(1).sum())
+        assert (lat.det, len(lat.x), fixed) == kind[1:]
         hs, total, gens = orbits(lat)
         stat, best, spread = Counter(), {}, set()
         print(name, "level-matched shifts", total, "orbits", len(hs), "simple roots", gens,
@@ -395,10 +413,11 @@ def types():
                     best.setdefault((free, n), h6)
             spread |= {r[0] for r in read if r[6] == 8}
         rng = np.random.default_rng(6)
-        test = [hs[i] for i in rng.permutation(len(hs))[:3]]
+        few = 3 if lat.det < 6912 else 1                      # the engine is slow for det 6912
+        test = [hs[i] for i in rng.permutation(len(hs))[:few]]
         test += [best[k] for k in ((True, 3), (False, 3)) if k in best]
         rows = [{"6 h": h6, **exact(lat, h6)} for h6 in test]
-        out[name] = {"c": c, "det I": lat.det, "D_1, D_2": [lat.d1, lat.d2],
+        out[name] = {"c": c, "rank": len(lat.i), "D_1, D_2": [lat.d1, lat.d2],
                      "level-matched shifts": total, "orbits": len(hs),
                      "with a reading": stat["with a reading"],
                      **{w: sorted([k[1], v] for k, v in stat.items() if k[0] == w)
@@ -407,7 +426,7 @@ def types():
                      "examples of 6 h [outside SU(5), families, 6 h]":
                      [[*k, h] for k, h in sorted(best.items())], "engine": rows}
         print(json.dumps(out[name])[:1500], round(time.time() - t0), "s", flush=True)
-        OUT.with_name("quotient_three_rank12_types.json").write_text(
+        path.write_text(
             "{\n" + ",\n".join(f"{json.dumps(k)}: {json.dumps(v)}" for k, v in out.items())
             + "\n}\n", encoding="utf8", newline="\n")
 
@@ -436,4 +455,4 @@ def main():
 
 
 if __name__ == "__main__":
-    types() if sys.argv[1:] == ["types"] else main()
+    types() if sys.argv[1:2] == ["types"] else main()

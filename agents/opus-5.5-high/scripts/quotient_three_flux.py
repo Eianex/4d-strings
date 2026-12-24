@@ -13,7 +13,7 @@ differ by a shift, and I'' = fixed lattice of theta' carries the full maximal to
 The test does not use the shift h of theta nor the phases: it is a necessary condition for all h.
 Needs verify_sixa_frames.py, e6_sixa_shifts.py, e6_sixa_classes.py of local-sixa-exchange (3027b75a)
 and the z6i-class files named in quotient_three.py.
-Run: python FILE [class names]
+Run: python FILE [class names; NAME:N for N random shifts]
 """
 
 import itertools
@@ -119,7 +119,7 @@ def frame(one, f, g):
     return False
 
 
-def scan(name):
+def scan(name, size=0):
     t0, m = time.time(), vf.six_a_model(name)
     act, g = np.array(m.action_in_basis(1).tolist(), int), np.array(m.gram.tolist(), int)
     right = np.round(18 * np.array(m.coords.tolist(), float)[:, 24:]).astype(int)
@@ -132,11 +132,16 @@ def scan(name):
     mean = sum(np.linalg.matrix_power(act, i) for i in range(6)) / 6
     stat = Counter()
     det0 = round(abs(np.linalg.det((fix @ g @ fix.T).astype(float))))
-    for cl in itertools.product(range(3), repeat=len(extra)):
-        if next((x for x in cl if x), 2) == 2:                  # class 0, or minus another one
-            continue
+    cls = [cl for cl in itertools.product(range(3), repeat=len(extra))
+           if next((x for x in cl if x), 2) == 1]                # one of each pair s, -s
+    rng = np.random.default_rng(8)
+    if size:                                                    # random sample of shifts
+        todo = [(cls[rng.integers(len(cls))], [rng.integers(0, 3, len(fix))]) for _ in range(size)]
+    else:
+        todo = [(cl, itertools.product(range(3), repeat=len(fix))) for cl in cls]
+    for cl, ys in todo:
         c0 = sum(x * b for x, b in zip(cl, extra, strict=True))
-        for y in itertools.product(range(3), repeat=len(fix)):
+        for y in ys:
             c = (c0 + np.array(y) @ free) % 3
             stat["shifts"] += 1
             if (c @ g @ c) % 3:
@@ -167,6 +172,8 @@ def scan(name):
                 stat[f"example, rank {len(inv)}"] = c.tolist()
             stat["with F^2 = 4"] += bool(len(f))
             stat["with an A2 of level 2"] += bool((np.abs(one @ g @ one.T + .5) < 1e-5).any())
+    if size:
+        stat["random sample"] = size
     row = {"rank I": len(fix), "det I": det0, "3-rank of H1": len(extra), **stat}
     print(name, json.dumps(row), round(time.time() - t0), "s", flush=True)
     return row
@@ -175,5 +182,6 @@ def scan(name):
 if __name__ == "__main__":
     for nm in sys.argv[1:] or [x for x in sh.CLASSES if x != "E3A"]:
         d = json.loads(OUT.read_text()) if OUT.exists() else {}
-        d[nm] = scan(nm)
+        nm, _, size = nm.partition(":")
+        d[nm] = scan(nm, int(size or 0))
         OUT.write_text(json.dumps(d, indent=1) + "\n", encoding="utf8", newline="\n")

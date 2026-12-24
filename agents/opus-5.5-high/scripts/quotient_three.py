@@ -291,6 +291,7 @@ def parents():
         sp = sc.space(case)
         lat = sc.Lattice(sp, np.zeros(14, int), 2)
         famb, feu = lat.f_vectors()
+        eb = np.vstack([sc.euclid(sc.proj(x)) for x in sp.b])
         h3 = [-2 * x @ sp.b / 3 for x, _ in sc.three_parts(sp, sp.gens)]
         stat, eq, three = Counter(), Counter(), Counter()
         rng, known, extra = np.random.default_rng(4), set(), 400
@@ -321,7 +322,12 @@ def parents():
                     seen_e.add(v[0])
                 if any(v) and all(z % 3 == 0 for z in v):
                     seen_t.add((v, tuple(sorted(ex.items()))))
-            mark = len(roots), int(n.sum()), frozenset(every)
+            # net_index rounds the charges at 1e-6 and can split one in two: merge with integers
+            key = np.round(72 * np.vstack([q, -q]) @ eb.T).astype(int)
+            u, inv = np.unique(key, axis=0, return_inverse=True)
+            net = np.zeros(len(u))
+            np.add.at(net, inv.ravel(), np.concatenate([n, -n]))
+            mark = len(roots), int(round(np.abs(net).sum())), frozenset(every)
             if listed:
                 known.add(mark)
                 stat["with a reading"] += bool(fr)

@@ -12,10 +12,11 @@ como rotación más desplazamiento.
 1. **Con dos bloques E₆ intercambiados, ningún desplazamiento de orden 3 mueve los puntos fijos.** Vale para Z6-I y para
    Z6-II, y para cualquier red par autodual, no solo las nuestras. El número de puntos fijos de θ es siempre una potencia
    de 2. Un cociente así solo separa cargas; no identifica familias. *Symbolic.*
-2. **Hay cocientes de orden 3 que sí mueven puntos fijos, y abren una clase nueva.** En ese marco rotan un A₂ en vez de
-   trasladar. La mayoría devuelve la clase de rango 14 que ya tiene `z6i-class`. El marco E4B da además **seis redes de rango
-   12**, una de ellas con tres puntos fijos de verdad (D₁ = 3). Tienen sitio para color, débil y F² = 4. He recorrido todos
-   sus desplazamientos, 685 clases: **fuera de SU(5) salen 0, 2, 4 u 8 familias, nunca tres**. *Numerical, dos métodos.*
+2. **Hay cocientes de orden 3 que sí mueven puntos fijos, y abren clases nuevas.** En ese marco rotan un A₂ en vez de
+   trasladar. Muchos devuelven la clase de rango 14 que ya tiene `z6i-class`. Los marcos E4B y E4A dan además **seis redes de
+   rango 12 y cinco de rango 10**, dos de ellas con tres puntos fijos de verdad (D₁ = 3). Tienen sitio para color, débil y
+   F² = 4. He recorrido todos sus desplazamientos, 723 clases: **fuera de SU(5) salen 0, 2, 4 u 8 familias, nunca tres**.
+   *Numerical: cuenta de vectores en las 723; motor exacto en 60 de ellas, con diferencia cero.*
 3. **Sí hay una multiplicidad 3 exacta, solo en Z6-I**: el sector sin torcer y θ² dan los Q, uᶜ, dᶜ y L siempre de
    tres en tres, con la misma carga. En cada caso los tres se reparten 2 + 1 bajo θ, no como un triplete. *Symbolic.*
 4. **Hay un modelo explícito con tres familias netas que salen así, sin exóticos netos.** Pero el grupo es SU(5) entero y
@@ -110,18 +111,30 @@ conmutan dentro de un toro común. Las he recorrido (sección 5).
 Para las clases de `sixa-exchange` recorro todos los s de orden 3 con clase distinta de cero en H, módulo Γ y signo. Pido lo
 mínimo: A₂ de nivel 2, SU(2) de nivel 2 ortogonal y F de la red con F² = 4 en la posición buena. No depende de h.
 
-@TABLA@
+| marco | desplazamientos válidos | rango 14 | otro rango | ¿cabe color, débil y F² = 4? |
+|---|---:|---:|---|---|
+| E1 | 972 | 243 | 8: 729 | rango 8: nunca |
+| E2 | 972 | 972 | | sí |
+| E3B | 972 | 270 | 6: 702 | rango 6: nunca |
+| E4A | 972 | 243 | **10**: 729 | rango 10: en 675 |
+| E4B | 972 | 243 | **12**: 729 | rango 12: en los 729 |
+| E3A | **no cubierto** | | | sin calcular |
 
-* **Rango 14 y det 768**: es otra vez el intercambio puro. Está dentro de la clase (I′, h) de `z6i-class`.
-* **Rango 12**: es nuevo. No está entre las 25 redes de `z6i-class`, que tienen rango 14. Hay seis tipos de red.
-* **No cubre** desplazamientos extra de orden 2 además del de orden 3, ni elementos que roten planos de la derecha.
+* **Rango 14, siempre con det 768**: es otra vez el intercambio puro. Está dentro de la clase (I′, h) de `z6i-class`, que
+  recorrió 81 974 desplazamientos sin encontrar tres familias fuera de SU(5).
+* **Rangos 12 y 10**: son nuevos. No están entre las redes de `z6i-class`, que tienen rango 14.
+* Donde det I pasa de 432 a 3888, D₁ pasa de 3 a 1. Es el criterio (c) en acción.
+* **No cubre el marco E3A**: tiene muchos más desplazamientos y lo dejé fuera por tiempo. Tampoco cubre desplazamientos extra de
+  orden 2 además del de orden 3, ni elementos que roten planos de la derecha.
 
-### La clase de rango 12
+### Las clases de rango 12 y 10
 
-En la red principal las raíces de la izquierda son E₆³. θ intercambia dos E₆ y gira por 1/6 y 1/3 cuatro direcciones **sin
-raíces**. Por eso ese giro no se puede cambiar por un desplazamiento, y D₁ = 3 no es un efecto del marco. La red fija es
+En la red principal de rango 12 las raíces de la izquierda son E₆³. θ intercambia dos E₆ y gira por 1/6 y 1/3 cuatro
+direcciones **sin raíces**. Por eso ese giro no se puede cambiar por un desplazamiento, y D₁ = 3 no es un efecto del marco. La red fija es
 E₆ de nivel 1 más E₆ de nivel 2, con det 64. D₁, D₂ y D₃ valen 3, 9 y 2. Las otras cinco redes son cocientes gauge de orden 3 de
 esta: det 576, y D₁, D₂ = 1, 3.
+
+La de rango 10 es parecida, con un tercer E₆ girado: deja fijo un D₄ de nivel 1 y un E₆ de nivel 2.
 
 | red (det I, raíces, raíces fijas) | clases de h | familias completas fuera de SU(5) | dentro de SU(5) |
 |---|---:|---|---|
@@ -131,6 +144,8 @@ esta: det 576, y D₁, D₂ = 1, 3.
 | 576, 108, 72 | 51 | 0 | ninguna lectura |
 | 576, 90, 30 | 137 | 0 | 0, 1, 2, **3** (8 clases), 4, 5 |
 | 576, 54, 18 | 354 | 0, 2, 4 | ninguna lectura |
+| rango 10: 768, 216, 24 (D₁ = 3) | 5 | ninguna lectura | 0 |
+| rango 10: las cuatro de det 6912 | 33 | ninguna lectura | 0 |
 
 * **Tres familias salen otra vez solo con SU(5) entero.**
 * **Tres Q netos** sí salen fuera de SU(5), pero sin los demás. En la red con D₁ = 3 son (Q, uᶜ, dᶜ, L, eᶜ) =
@@ -138,12 +153,13 @@ esta: det 576, y D₁, D₂ = 1, 3.
 * El 3 de los puntos fijos está ahí: θ aporta 3 o 6 estados por carga y θ² aporta 9 por pareja, o 6 y 3. Pero cada especie
   recoge varias cargas y θ³ suma o resta estados sueltos.
 
-**Comprobación.** La cuenta de vectores y el motor exacto dan lo mismo, carga a carga y sector a sector, en las 37 clases de la
-primera red y en 16 de las otras cinco. En todos esos casos N = 1, sin taquiones y Green–Schwarz exacto. Las otras 632 clases
-solo tienen la cuenta. La lista de 37 sale igual por dos vías: etiquetas de Kac y órbitas del grupo de Weyl.
+**Comprobación.** La cuenta de vectores y el motor exacto dan lo mismo, carga a carga y sector a sector, en 60 clases:
+las 37 de la primera red y una muestra de cada una de las otras. En todas ellas N = 1, sin taquiones y Green–Schwarz exacto.
+Las demás solo tienen la cuenta. Tres signos de la cuenta se fijaron con el motor en las primeras clases. La lista de 37 sale
+igual por dos vías: etiquetas de Kac y órbitas del grupo de Weyl.
 
-*«Todos» quiere decir: todo h con 6h en la red fija y nivel ajustado, para esas seis redes. Las seis son las que da E4B con un
-solo desplazamiento de orden 3; dos redes con los mismos invariantes se toman por iguales.*
+*«Todos» quiere decir: todo h con 6h en la red fija y nivel ajustado, para esas once redes. Las once son las que dan E4B y E4A
+con un solo desplazamiento de orden 3. Dos redes con los mismos invariantes se toman por iguales.*
 
 ## 6. De dónde pueden salir tres iguales
 
@@ -223,13 +239,13 @@ modelo de B. **Ninguno de los 31 tiene nueve familias.**
 
 De las 756 + 616 clases sin desplazamiento extra (casos A y B), con todas las lecturas, los números de familias completas
 son 0, 1, 2, 4, 5, 6, 7, 8, 10, 12, 14, 16 y 20. **Nunca 3 ni 9.** *Numerical: la lista de clases viene del código de
-`z6i-class` y @RANDOM@. No cubre los modelos con un desplazamiento extra de orden 2.*
+`z6i-class`; 800 desplazamientos al azar caen todos en ella. No cubre los modelos con un desplazamiento extra de orden 2.*
 
 ## 8. Las tres preguntas
 
 1. **¿Cuándo divide por 3?** Criterio de la sección 3. Con una traslación en el marco del intercambio, solo por reparto de
    cargas, nunca por geometría. Con un A₂ rotado, también por geometría (sección 5), pero no sale tres.
-2. **¿Cuándo hay degeneración 3?** En Z6-I con D₂ = 3 y en el sector sin torcer, repartida 2 + 1. En la clase de rango 12,
+2. **¿Cuándo hay degeneración 3?** En Z6-I con D₂ = 3 y en el sector sin torcer, repartida 2 + 1. En las clases de rango 12 y 10,
    también en los tres puntos de θ, sin repartir.
 3. **¿Qué queda en cada giro?** En Z6-II, ninguna de las dos. En Z6-I, la segunda. Conserva F² = 4, 5/3 y cargas enteras
    si F·s y F·h son enteros, pero en lo visto solo da tres con SU(5) sin romper.
@@ -237,10 +253,15 @@ son 0, 1, 2, 4, 5, 6, 7, 8, 10, 12, 14, 16 y 20. **Nunca 3 ni 9.** *Numerical: l
 ## 9. Límites
 
 * La cuenta de red usa `e6_z6i_index.py` y `e6_z6i_scan.py` de la rama `z6i-class` (ec10fb81). El motor exacto es
-  independiente de ellas, pero solo lo he pasado en 10 cocientes, en el modelo y en 53 clases de rango 12.
+  independiente de ellas, pero solo lo he pasado en 10 cocientes, en el modelo y en 60 clases de rango 12 y 10.
 * «Fuera de SU(5) no salen tres» es una muestra al azar con semilla fija.
+* El marco E3A no está cubierto. Podría dar otras redes nuevas, como E4A y E4B.
 * No he estudiado cocientes por una rotación de orden 3 a la derecha (un orbifold Z₃ × Z₆). Es la hipótesis que más
   margen deja: esa rotación mezcla los dos planos de 1/6 y los puntos de θ², justo donde está el 2 + 1.
+* Las filas de rango 12 de la tabla de la sección 5 son de una pasada anterior a la última limpieza del programa. Repetí con la
+  versión final 17 de las 37 clases de la primera red y las cinco redes de rango 10, no las otras cinco de rango 12.
+* Aviso para quien use `net_index` de `z6i-class`: redondea las cargas a 10⁻⁶ y a veces parte una en dos. El total de estados
+  netos puede salir mal; las lecturas no cambian, porque suman por etiquetas enteras.
 * Nada de vacíos, masas ni fuerzas.
 * Ningún resultado contradice un R-ID. La regla de R2184 (Q solo en θ, uᶜ en θ²) no se aplica aquí: en estos modelos Q sale
   también de θ² y del sector sin torcer.
@@ -256,10 +277,10 @@ son 0, 1, 2, 4, 5, 6, 7, 8, 10, 12, 14, 16 y 20. **Nunca 3 ni 9.** *Numerical: l
 * **R6362** *(symbolic; numerical against the exact engine in 10 quotients)* Index of an order-3 quotient:
   index' = [index + 2 Re chi]/3 + n_1 + n_2 by representation; exactly a third iff 2 Re chi/3 + n_1 + n_2 = 0. The mixed
   condition 6 h.s integer is needed.
-* **R6363** *(numerical; engine and lattice count agree in 53 of 685 classes, every charge)* Order-3 quotients of the 6A frame E4B by
-  shifts that move fixed points give Z6-I models of rank 12 on six invariant lattices, one with det 64 and (D_1, D_2, D_3) =
-  (3, 9, 2), five with det 576 and D_1 = 1. Their 685 classes of order-6 shifts, read with level-2 colour and weak factors and
-  F^2 = 4, have 0, 2, 4 or 8 complete net families outside SU(5), never 3; three occur only with SU(5) unbroken.
+* **R6363** *(numerical; engine and lattice count agree on every charge in the 60 classes tested)* Order-3 quotients of the 6A frames
+  E4B and E4A by shifts that move fixed points give Z6-I models on six invariant lattices of rank 12 (one with det 64, D_1 = 3)
+  and five of rank 10 (one with det 768, D_1 = 3). Their 723 classes of order-6 shifts, read with level-2 colour and weak
+  factors and F^2 = 4, have 0, 2, 4 or 8 complete net families outside SU(5), never 3; three occur only with SU(5) unbroken.
 * **R6364** *(symbolic; checked on 8000 quotients)* Z6-I with exchanged E6 blocks and D_2 = 3: the net numbers of Q, u, d, L states
   are 3m + t, 3m from the untwisted and theta^2 sectors, t from theta and theta^3; each three splits as 2 + 1.
 * **R6365** *(numerical, two methods)* Z6-I quotient with exactly three net families, no net exotics, N = 1, Green-Schwarz satisfied:
@@ -269,16 +290,16 @@ son 0, 1, 2, 4, 5, 6, 7, 8, 10, 12, 14, 16 y 20. **Nunca 3 ni 9.** *Numerical: l
 
 ## 11. Siguiente paso
 
-0. **Desplazamientos extra de orden 2 sobre la clase de rango 12.** Es el paso más barato y no lo ha mirado nadie: cambian la
+0. **Desplazamientos extra de orden 2 sobre las redes de rango 12 y 10.** Es el paso más barato y no lo ha mirado nadie: cambian la
    red fija por sus vecinas, como hizo `z6i-class` con las de rango 14. El programa de cuenta ya sirve.
 1. **Cociente Z₃ × Z₆ con rotación a la derecha.** Buscar en W(E₆) los elementos de orden 3 que conmutan con el giro Z6-I y
    conservan una supersimetría, tipo (1/3, −1/3, 0), y calcular su traza sobre las ternas de la sección 6. Si es cero, un
    modelo de nueve pasa a tres sin tocar SU(3) × SU(2). Es un cálculo de minutos antes de cualquier espectro.
-2. En el registro de `z6i-class` con desplazamiento de orden 2, filtrar los modelos con **nueve** familias fuera de SU(5).
-   Son los únicos de partida posibles para «un tercio exacto».
+2. **Marco E3A**: pasar `quotient_three_flux.py E3A:3000` (muestra) y ver si salen redes nuevas con sitio para color, débil y F.
 
 ## Reproducir
 
 [quotient_three.py](../scripts/quotient_three.py): `geometry`, `parents`, `predict`, `engine`, `thirds`, `model`.
 [quotient_three_flux.py](../scripts/quotient_three_flux.py) y
-[quotient_three_rank12.py](../scripts/quotient_three_rank12.py): sección 5. Datos en `data/quotient_three*.json`. Las cabeceras dicen qué archivos de otras ramas hacen falta.
+[quotient_three_rank12.py](../scripts/quotient_three_rank12.py): sección 5. Datos en `data/quotient_three*.json`.
+Las cabeceras dicen qué archivos de otras ramas hacen falta. `types` llega a 1,1 GB de memoria.

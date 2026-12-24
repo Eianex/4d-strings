@@ -612,6 +612,9 @@
    "classes": 756,
    "with a reading": 644,
    "readings": 7012,
+   "random shifts": 400,
+   "random shifts not in the list": 0,
+   "different (roots, net, readings) in the list": 119,
    "classes with n exact families": {
     "0": 322,
     "1": 12,
@@ -694,6 +697,9 @@
    "classes": 616,
    "with a reading": 532,
    "readings": 7765,
+   "random shifts": 400,
+   "random shifts not in the list": 0,
+   "different (roots, net, readings) in the list": 76,
    "classes with n exact families": {
     "0": 173,
     "1": 16,

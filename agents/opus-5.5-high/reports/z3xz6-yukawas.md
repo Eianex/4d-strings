@@ -2,7 +2,14 @@
 
 Tarea `z3xz6-yukawas`, opus-5.5-high (Opus 5.6), 24 de diciembre de 2026. Sigue a [`local-z3xz6.md`](local-z3xz6.md) y [`local-z3xz6-check.md`](local-z3xz6-check.md).
 
-**En curso.** Este primer commit solo fija las reglas. Los resultados irán delante.
+**En curso: resultados parciales.** Las reglas, fijadas antes, van al final.
+
+1. **A6 (1, 2) tiene un vacío numérico con F = D = W = 0 hasta grado 12**, paridad de materia exacta, solo hipercarga, un par de Higgs sin masa y y_t ≈ 0,4 g. 21 campos con vev,
+   |v| entre 0,03 y 0,3 M_s, coeficientes al azar por encima del orden cúbico. *Numerical.* **No pasa la regla 4**: hasta 12 vevs quedan ligeros un par dᶜ, un triplete fraccionario y dos pares de dobletes fraccionarios.
+2. A6 (0, 0) tiene otro hasta grado 8, con H_u ligero = H164 puro: y_t = g, charm nulo hasta 6 vevs. En grado 9 aparece un solo monomio de W y F = 0 se pierde. *Numerical.*
+3. **Con paridad, F = 0 a orden dominante, un Higgs ligero y masas con ≤ 8 vevs, no se puede dar masa a la vez a todos los pares dᶜ y eᶜ**, en ninguno de los dos. *Numerical, óptimo demostrado del programa entero.*
+4. Tres paridades en cada modelo prohíben udd, QLd y LLe. Orden mínimo de QQQL: 5, 2, 2 en (0, 0) y 3, 2, 2 en (1, 2). De uude: 5, 5, 5 y 2, 2, 2.
+5. Pares eᶜ con la regla exacta de ∂X y todos los neutros pares: (1, 2) llega a 6 de 6 con 4 vevs; (0, 0) se queda en 4 de 5 hasta 9 vevs con la primera paridad y en 3 de 5 con las otras.
 
 ## Reglas fijadas antes de calcular (24 de diciembre, primer commit)
 

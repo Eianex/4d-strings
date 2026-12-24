@@ -1,4 +1,4 @@
-# ruff: noqa: E501
+# ruff: noqa: E501, B023
 """Real products behind the sets of mu_nogo_program.py: which entries have a product of vevs, at which least order, and the rank
 of every matrix. A product passes the charges (all U(1)s), the torsion of the label group (sectors, right momentum) and the H-momentum
 rule m_i >= 0. Not used: the reversed parts (rule N) and the invariants of the hidden groups.
@@ -77,6 +77,7 @@ def kaehler(m, g, v, ids):
 def main(defs, check, name, prog, out):
     m, _, g = model(defs, check, name)
     at = {m.name(i): i for i in range(len(g.comp))}
+    full = int(np.linalg.matrix_rank(m.qf[m.vev], tol=1e-8))  # one less than the columns: hypercharge
     st = lambda t: co.sets(m, t)  # noqa: E731
     a3 = sum((mi.INDEX3[t[:2]][1] * (t[2] + 1)) * m.qf[i] for i, t in enumerate(g.type))
     for line in open(prog, encoding="utf8"):
@@ -88,13 +89,13 @@ def main(defs, check, name, prog, out):
         rank = int(np.linalg.matrix_rank(m.qf[on], tol=1e-8))
         used = {g.comp[i][0] for i in on}
         v = list(on)
-        if rank == m.qf.shape[1]:
+        if rank == full:
             for i in m.vev:
                 if g.comp[i][0] not in used and m.qf[i] @ y[:-3] + m.rf[i] @ y[-3:] >= -1e-9:
                     v.append(i)
                     used.add(g.comp[i][0])
         p, h, hd = Products(m, g, v), at[r["H_u"]], at[r["H_d"]]
-        res = {"content": name, "H_u": r["H_u"], "H_d": r["H_d"], "vevs": len(on), "enlarged": len(v), "rank": [rank, m.qf.shape[1]], "names": [m.name(i) for i in v]}
+        res = {"content": name, "H_u": r["H_u"], "H_d": r["H_d"], "vevs": len(on), "enlarged": len(v), "rank": [rank, full], "names": [m.name(i) for i in v]}
         res["mu orders"] = sorted({str(p.least((h, j))) for j in st(co.L)})
         hus, ls = [x for x in st(co.HU) if x != h], [x for x in st(co.L) if x != hd]
         for t in m.set:

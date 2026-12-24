@@ -7,6 +7,7 @@ projection, minus the same sum on the shifted cosets. Check: the Green-Schwarz i
 Tachyons at tree level: k = 1, a = 0 with x^2 = 1, or a = 1 with x^2 = 2/3 (no other sector).
 Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CASE LOG STEP [classes]
      (every STEP-th model)
+     ... python FILE verify LOG I ...   (I-th row without tachyon candidate in the exact engine)
 """
 
 import json
@@ -123,6 +124,81 @@ def odd_classes(sp):
         yield 3 * c, int(size), sc.stabiliser(sp, r, e, w, 2)
 
 
+def frames_of(case, h, delta):
+    """(roots, frames outside SU(5)) of a model."""
+    lat = sc.Lattice(sc.space(case), np.zeros(14, int))
+    amb, eu = lat.f_vectors()
+    good = np.ones(len(amb), bool)
+    keep = np.ones(len(lat.qx), bool)
+    for v, order in ((h, 2), (delta, 1)):
+        t, ph = amb @ sc.G24 @ v, sc.phase(lat.qx, v)
+        good &= np.abs(t - np.round(t)) < EPS
+        keep &= np.where(lat.fixed, np.abs(ph - np.round(ph)),
+                         np.abs(order * ph - np.round(order * ph)) / order) < EPS
+    r = np.unique(np.round(lat.x[keep], 7), axis=0)
+    fr = sc.frames(r, eu[good])
+    return r, [w for w, k in zip(fr, sc.roots_in_span(r, fr), strict=True) if k == 8]
+
+
+def verify(row):
+    """The model of a log row in the exact engine (e6_no_susy.Split), all twelve sectors: tachyons,
+    bosons minus fermions, net index against this file, multiplets of the Standard Model."""
+    import e6_no_susy as en
+    import e6_z6i_models as mo
+    h, delta = (np.array(row[k]) / 216 for k in ("216 h", "216 delta"))
+    orb = mo.orbifold({**row, "p": 1, "216 delta": [0] * 24})
+    base = np.array(orb.base.tolist(), float)[:, :24]
+    gi = np.linalg.inv(np.array(orb.I.G.tolist(), float))
+    d = np.round(2 * delta @ sc.G24 @ base.T @ gi, 6)
+    assert np.abs(d - np.round(d)).max() < EPS
+    split = en.Split(orb, d.astype(int), 1 - 2 * row["eps"])
+    ch, num, bos, bn, tach = [], [], [], [], []
+    count = Counter()
+    for a in range(6):
+        for k in (0, 1):
+            for (c, _, r), v in en.sector(split, a, k).items():
+                x = sc.euclid(sc.proj(np.array([float(t) for t in c]) @ gi @ base))[0]
+                fermion = abs(r[0]) == en.Fr(1, 2)
+                count["fermions" if fermion else "bosons"] += v
+                if fermion and r[0] < 0:
+                    ch.append(x)
+                    num.append(v)
+                elif not fermion and r[0] == 0:
+                    bos.append(x)
+                    bn.append(v)
+            if sum(en.sector(split, a, k, below=True).values()):
+                tach.append((a, k))
+    ch, num, bos, bn = (np.array(x, float) for x in (ch, num, bos, bn))
+    q, n = sc.net_index(NoSusy(row["case"], h, delta, row["eps"]))
+    e = np.zeros(len(q))
+    lost = 0
+    for x, v in zip(ch, num, strict=True):
+        for y, s in ((x, v), (-x, -v)):
+            t = np.abs(q - y).max(1)
+            if t.min() < 1e-4:
+                e[t.argmin()] += s
+    for x in ch:                                           # charges with no net number in the index
+        if min(np.abs(q - x).max(1).min(), np.abs(q + x).max(1).min()) > 1e-4:
+            m = [num[np.abs(ch - s * x).max(1) < 1e-4].sum() for s in (1, -1)]
+            lost += m[0] - m[1]
+    print("group", row["group"], "tachyonic sectors", tach, dict(count))
+    print("net fermions: engine minus index", np.abs(e - n).sum(), "of", n.sum(), "others", lost)
+    r, frs = frames_of(row["case"], h, delta)
+    comp = sc.components(r)
+    for w in frs:
+        net = sc.is_exact(sc.reading(q, n, w))
+        if not (net[1] and len(set(net[0])) == 1 and net[0][0] in (3, -3)):
+            continue
+        kind = [next(sc.label(*y[:2]) for y in comp if np.abs(y[3] - z).max(1).min() < 1e-5)
+                for z in (w[0], w[2])]
+        print("frame: colour and weak in", kind, "net", net[0])
+        for name, x, m in (("left-handed fermions", ch, num), ("real scalars", bos, bn)):
+            c = Counter()
+            for y, k in zip(np.round(x, 5) + 0., m, strict=True):
+                c[tuple(y)] += k
+            print("  ", name, "(l1, l2, 2T, 6Y):", dict(sorted(mo.table({"all": c}, w)[0].items())))
+
+
 def main(case, log, step, only=()):
     sp, t0 = sc.space(case), time.time()
     base = sc.Lattice(sp, np.zeros(14, int))
@@ -188,4 +264,10 @@ def main(case, log, step, only=()):
 
 
 if __name__ == "__main__":
+    if sys.argv[1] == "verify":
+        todo = [json.loads(x) for x in open(sys.argv[2])]
+        todo = [x for x in todo if not any(x["tachyons"])]
+        for i in sys.argv[3:]:
+            verify(todo[int(i)])
+        sys.exit()
     main(sys.argv[1], sys.argv[2], int(sys.argv[3]), [int(x) for x in sys.argv[4:]])

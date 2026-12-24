@@ -9,9 +9,11 @@ and the stabiliser of delta in it (random Schreier generators: at worst some orb
 For each class: roots, F with F^2 = 4 and F.h integer, readings (colour a, b; weak r; F), net index
 from e6_z6i_index and the Green-Schwarz identity
     sum n (q.v)^3 = v^2 sum n (q.v) / 4   for a random v.
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CASE P LOG [index of delta class ...]
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE CASE P LOG [index of delta class ...] [/STEP]
+(every STEP-th model)
 """
 
+import itertools
 import json
 import sys
 import time
@@ -479,14 +481,14 @@ def is_exact(d):
     return sm, set(d) <= {*FAM, *bar(FAM)}
 
 
-def scan(case, p, log, only=None):
+def scan(case, p, log, only=None, step=1):
     sp, t0 = space(case), time.time()
     for head, lat, hs in models(sp, p, only):
         famb, feu = lat.f_vectors()
         print(json.dumps(head), len(famb), "F", round(time.time() - t0), "s", flush=True)
         stat, seen = Counter(), set()
         net, fam = ({t: Counter() for t in (True, False)} for _ in range(2))
-        for h in hs:
+        for h in itertools.islice(hs, 0, None, step):
             stat["models"] += 1
             fh = famb @ G24 @ h
             good = np.abs(fh - np.round(fh)) < EPS
@@ -544,4 +546,5 @@ def scan(case, p, log, only=None):
 
 
 if __name__ == "__main__":
-    scan(sys.argv[1], int(sys.argv[2]), sys.argv[3], [int(x) for x in sys.argv[4:]])
+    scan(sys.argv[1], int(sys.argv[2]), sys.argv[3], [int(x) for x in sys.argv[4:] if x[0] != "/"],
+         next((int(x[1:]) for x in sys.argv[4:] if x[0] == "/"), 1))

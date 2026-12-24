@@ -16,7 +16,6 @@ Checks: `check` against the exact engine (states of e6_z6i_su4.py) and against e
 import itertools
 
 import e6_next_class as nc
-import e6_z6i_index as zi
 import e6_z6i_nosusy as ns
 import e6_z6i_right as rr
 import e6_z6i_scan as sc

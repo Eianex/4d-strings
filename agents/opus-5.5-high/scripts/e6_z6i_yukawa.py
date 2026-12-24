@@ -1,15 +1,16 @@
 """Lowest orders of the Yukawas and of the masses of the extra pairs in the Z6-I models without
 supersymmetry (task z6i-yukawa-orders). States and labels: e6_z6i_states.py.
 
-Tree amplitude f f' (H) s_1 ... s_n with N scalars (H included): pictures -1/2, -1/2, -1, 0, ... , so
-N - 1 picture changes, each adds a term of the internal supercurrent
+Tree amplitude f f' (H) s_1 ... s_n with N scalars (H included): pictures -1/2, -1/2, -1, 0, ...,
+so N - 1 picture changes, each adds a term of the internal supercurrent
     psi^(+-i) d X^(-+i) = sum over roots alpha of E6 of c^i_alpha exp(+-i e_i.H) exp(i alpha.X').
 Exact selection rules (all abelian):
     * 14 charges q, sector a mod 6 and k mod 2 add to zero;
     * (P, r) of the fields plus N - 1 steps (alpha, +-e_i) add to zero, with a simple pole
       step.(P, r) = -1 on the field that carries it, for every choice of the scalar left at -1;
-    * (contact) two scalars with k.psi instead of a step: N - 3 steps, no pole condition. Such a term
-      needs a massless exchange to survive at zero momentum; it is kept to have a true lower bound.
+    * (contact) two scalars with k.psi instead of a step: N - 3 steps, no pole condition. Such a
+      term needs a massless exchange to survive at zero momentum;
+      it is kept to have a true lower bound.
 Nothing else is imposed and no coefficient is computed: every order is a LOWER bound.
 `span` says if any order allows a term (integer span of the labels of the vevs and the steps).
 """
@@ -21,9 +22,9 @@ import e6_z6i_states as st
 import numpy as np
 
 EPS = 1e-3
-FERMIONS = {"Q": ((0, 1, 1), 1), "Qb": ((0, -1, -1), -1), "u": ((0, -1, 0), -4), "ub": ((0, 1, 0), 4),
-            "d": ((0, -1, 0), 2), "db": ((0, 1, 0), -2), "L": ((0, 0, 1), -3), "Lb": ((0, 0, -1), 3),
-            "e": ((0, 0, 0), 6), "eb": ((0, 0, 0), -6), "N": ((0, 0, 0), 0),
+FERMIONS = {"Q": ((0, 1, 1), 1), "Qb": ((0, -1, -1), -1), "u": ((0, -1, 0), -4),
+            "ub": ((0, 1, 0), 4), "d": ((0, -1, 0), 2), "db": ((0, 1, 0), -2), "L": ((0, 0, 1), -3),
+            "Lb": ((0, 0, -1), 3), "e": ((0, 0, 0), 6), "eb": ((0, 0, 0), -6), "N": ((0, 0, 0), 0),
             "T": ((0, 0, 2), 0), "Tb": ((0, 0, -2), 0), "O": ((1, 1, 0), 0), "Ob": ((-1, -1, 0), 0),
             "X": ((0, 1, 1), -5), "Xb": ((0, -1, -1), 5)}
 SCALARS = {"Hu": ((0, 0, -1), 3), "Hd": ((0, 0, -1), -3), "S": ((0, 0, 0), 0),
@@ -215,7 +216,7 @@ def match(m, free):
 
 
 def square(yuk, mass_l, mass_r):
-    """[[yuk, mass_l], [mass_r, none]]: rows left fermions + anti-right, columns right + anti-left."""
+    """[[yuk, mass_l], [mass_r, none]]: rows left + anti-right, columns right + anti-left."""
     return np.block([[yuk + BIG, mass_l], [mass_r, np.full((len(mass_r), mass_l.shape[1]), NO)]])
 
 

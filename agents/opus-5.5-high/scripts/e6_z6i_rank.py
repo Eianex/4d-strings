@@ -164,14 +164,15 @@ def main(log, out, top=2, kind=1):
         x = seen[sig] = {"rows": [i], **study(r, top, kind), "row": r}
         assert x["frames"] and x["tachyons"] == 0
         for f in x["frames"]:
-            print(i, x["group"], "pairs", f["pairs"], f["other"], "Y", f["Y in hidden, own factors"],
-                  "breaks", f["breaks"], f["breaking"], f["with the axion"],
+            print(i, x["group"], "pairs", f["pairs"], f["other"], "Y",
+                  f["Y in hidden, own factors"], "breaks", f["breaks"],
+                  f["breaking"], f["with the axion"],
                   "PASS" if f.get("pass") else "", round(time.time() - t0), "s", flush=True)
             for d in f.get("doublets", []):
                 if d["passes"]:
-                    print("     ", *(f"{k} {[float(z) for z in v] if k in ('up', 'down', 'lepton')
-                                             else v}" for k, v in d.items()
-                                     if k not in ("tests", "passes", "V_tb", "t, b by Q")))
+                    print("     ", *(f"{k} {list(map(float, d[k]))}" for k in
+                                     ("up", "down", "lepton")), d["number"], "x, multiplet",
+                          d["multiplet"], "coloured partners", d["coloured partners"])
         with open(out, "w") as fo:
             json.dump(list(seen.values()), fo, default=float)
     print(len(rows), "rows,", len(seen), "signatures")

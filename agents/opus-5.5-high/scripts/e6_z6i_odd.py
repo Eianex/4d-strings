@@ -115,9 +115,11 @@ def count(path, only=()):
             rows.append((h, r))
             for y in r:
                 n[par[int(lab[y])]] += 1
-        out[t["type"]] = {"case": x, "rows": rows, "partner": par, "lab": lab, "count": n, "part": part}
-        print(t["type"], t["roots"], "h", len(hs), "times", part, "odd delta", ok.sum(), "in I'*", dual.sum(),
-              "classes", sum(n.values()), "by partner", dict(sorted(n.items())),
+        out[t["type"]] = {"case": x, "rows": rows, "partner": par, "lab": lab, "count": n,
+                          "part": part}
+        print(t["type"], t["roots"], "h", len(hs), "times", part, "odd delta", ok.sum(),
+              "in I'*", dual.sum(), "classes", sum(n.values()),
+              "by partner", dict(sorted(n.items())),
               round(time.time() - t0), "s", flush=True)
         with open(path, "wb") as f:
             pickle.dump(out, f)
@@ -160,7 +162,8 @@ class Model(ns.NoSusy):
             out.append((q, hh - k * self.hd, fx,
                         np.einsum("nbi,ij,bj->n", s, zi.C, self.f), s))
             n.append(np.full(len(q), j))
-        return tuple(np.concatenate(x) for x in zip(*out, strict=True)), np.concatenate(n), self.norm
+        return (tuple(np.concatenate(x) for x in zip(*out, strict=True)), np.concatenate(n),
+                self.norm)
 
 
 class Frames:
@@ -252,7 +255,8 @@ def scan(path, log, only=(), step=1, limit=1e9):
             if time.time() - t0 > limit:
                 stat["stopped"] = 1
                 break
-        print(t, "of", total[t], "with 1 of", d.get("part", 1), "h,", "step", step, dict(stat), "Q=u=d=L=e:", dict(sorted(fam.items())),
+        print(t, "of", total[t], "with 1 of", d.get("part", 1), "h,", "step", step, dict(stat),
+              "Q=u=d=L=e:", dict(sorted(fam.items())),
               round(time.time() - t0), "s", flush=True)
         if time.time() - t0 > limit:
             break

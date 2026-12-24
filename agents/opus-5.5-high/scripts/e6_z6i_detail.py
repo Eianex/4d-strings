@@ -1,6 +1,7 @@
 """Extra pairs, multiplets of the colour group, breaking and proton decay in one Z6-I model without
 supersymmetry (task z6i-yukawa-orders). Selection rules only (e6_z6i_yukawa.py).
-Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE LOG ROW   (LOG = `stored` or JSON lines)
+Run: PYTHONPATH=src:agents/opus-5.5-high/scripts python FILE LOG ROW  (LOG: `stored` or JSON lines)
+     ... python FILE merge OUT RANK_OUTPUT ...
 """
 
 import itertools
@@ -10,7 +11,6 @@ from collections import Counter, defaultdict
 
 import e6_z6i_odd as od
 import e6_z6i_rank as rk
-import e6_z6i_scan as sc
 import e6_z6i_states as st
 import e6_z6i_yukawa as yk
 import numpy as np
@@ -129,37 +129,61 @@ def triplets(o, sign, top=1):
     return out
 
 
-def main(log, i):
-    if log == "stored":
-        row = json.loads(od.DATA.read_text())["(-1)^F e(p.delta), three families without tachyon"][i]
-    else:
-        row = [json.loads(x) for x in open(log)][i]
+def facts(row, want=None):
+    """Everything above for the first frame whose numbers of extra pairs are `want`."""
     m = st.Model(row)
     roots = rk.roots_of(m)
-    w, sign = rk.frames(m, roots)[0]
-    o = yk.Orders(m, w, sign)
-    if len(o.f["Q"]) - len(o.f["Qb"]) != 3:
-        sign = -sign
+    for w, sign in rk.frames(m, roots):
         o = yk.Orders(m, w, sign)
+        if len(o.f["Q"]) - len(o.f["Qb"]) != 3:
+            sign = -sign
+            o = yk.Orders(m, w, sign)
+        if want is None or all(len(o.f[k + "b"]) == v for k, v in want.items()):
+            break
+    else:
+        raise ValueError("no such frame")
     o.type, o.frame = 1, w
-    has = o.span()
-    print(" x ".join(f"{sc.label(*y[:2])}_{y[2]}" for y in sc.components(roots)))
+    has, out = o.span(), {"ranks": {}}
     for p in ("Q", "u", "d", "L", "e", "T", "X", "O"):
         if len(o.f[p]) and len(o.f[p + "b"]):
-            r, want, mat = ranks(o, has, p)
-            print("  pairs", p, "rank with orders <= 1, 2, 3, any:", r, "wanted", want,
-                  "(Majorana)" if p in "TO" else "", dict(Counter(mat.ravel().tolist())))
-    print("  gauge bosons with colour and hypercharge connect:", gauge_exchange(o, sign, roots))
-    for op in (("Q", "Q", "Q", "L"), ("u", "u", "d", "e")):
-        print("  four fermions", "".join(op), "lowest order, products:", four(o, sign, op))
+            r, n, _ = ranks(o, has, p)
+            out["ranks"][p] = [*r, n]
+    out["gauge exchange"] = gauge_exchange(o, sign, roots)
+    out["QQQL"], out["uude"] = (four(o, sign, x) for x in ("QQQL", "uude"))
     t = Counter()
-    for sec, r in triplets(o, sign):
+    for _, r in triplets(o, sign):
         bad = [max(r[a], r[b]) for a in ("QQ", "ud") for b in ("QL", "ue")
                if r[a] is not None and r[b] is not None]
-        t[sec, tuple(r.items()), min(bad, default=None)] += 1
-    for k, v in sorted(t.items(), key=str):
-        print("  triplet scalar", v, "x", k)
+        t[str(min(bad, default="> 1"))] += 1
+    out["triplet scalars by order of both B-violating couplings"] = dict(t)
+    return out
+
+
+def merge(out, *files):
+    """One entry per signature that passes in the outputs of e6_z6i_rank.py, with `facts`."""
+    seen = {}
+    for f in files:
+        for x in json.loads(open(f).read()):
+            seen.setdefault(rk.signature(st.Model(x["row"])), x)
+    good = []
+    for x in seen.values():
+        for f in x["frames"]:
+            if f.get("pass"):
+                f["detail"] = facts(x["row"], f["pairs"])
+                d = f["detail"]
+                print(x["group"], sum(f["pairs"].values()), f["pairs"], d["ranks"],
+                      "QQQL", d["QQQL"], "uude", d["uude"], *list(d.values())[-1:], flush=True)
+        good.append(x)
+        with open(out, "w") as fo:
+            json.dump(good, fo, default=float)
+    print(len(seen), "signatures")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], int(sys.argv[2]))
+    if sys.argv[1] == "merge":
+        merge(*sys.argv[2:])
+    else:
+        rows = (json.loads(od.DATA.read_text())["(-1)^F e(p.delta), three families without tachyon"]
+                if sys.argv[1] == "stored" else [json.loads(x) for x in open(sys.argv[1])])
+        for k, v in facts(rows[int(sys.argv[2])]).items():
+            print(k, v)

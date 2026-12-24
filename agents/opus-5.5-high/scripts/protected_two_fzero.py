@@ -190,7 +190,7 @@ def main(defs, wide, scan, out, kmass, kyuk, deg, mu, seconds, what, *which):
                 k = Counter() if on is None else Counter((a, o) for e, a, o, _ in p.every if p.sol[e] > 0.5)
                 orders = {a: sorted(o for (b, o), c in k.items() if b == a for _ in range(c)) for a in dict.fromkeys(a for a, _ in k)}
                 print(tag, "size", len(p.lo), len(p.l), z, None if on is None else (len(on), "vevs"), orders, round(time.time() - t0), "s", round(cm.memory()), "MB", flush=True)
-                if on is None or not {"all", "down*"} & wh or len(wh) < 6:
+                if on is None or not {"all", "down", "down*"} & wh or len(wh) < 6:
                     continue
                 report(m, t, w, eqc, h, on, max(kmass, kyuk, *more.values()), mode, out, {"key": key, "point": int(point), "H_u": hu, "H_d asked": m.name(hd), "mode": mu, "F degree": deg, "orders in the programme": orders})
 

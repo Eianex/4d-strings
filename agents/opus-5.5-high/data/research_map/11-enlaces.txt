@@ -1,0 +1,27 @@
+~a2suma|c16|misma regla de las fuerzas
+~a2suma|cx|misma regla de las fuerzas
+~a2suma|anchoa|filtro que se aplicó aquí
+~hga|a8z|mismo fallo: top y charm iguales
+~hga|s10|mismo fallo: top y charm iguales
+~trialidad|b46|misma obstrucción
+~trialidad|leechcolor|misma obstrucción
+~reglaky1|a21m|ejemplo de la regla
+~reglaky1|census|limita sus hipercargas
+~nivel53|p2|explica su 5/3
+~padre10|chl|por qué hace falta un padre en 10 dimensiones
+~puntosfijos|leechquiral|origen de las tres familias
+~puntosfijos|gemelo|la misma cuenta con geometría
+~veinticuatro|cyz|el mismo 24
+~d1tres|trans|fue la semilla
+~a29t|nivel3|el mismo modelo, dos análisis
+~puenteleech|leech|red física común
+~golay|orb0|misma mitad izquierda de partida
+~dilaton|c28oculto|mismo problema
+~dilaton|a2dil|mismo problema
+~dilaton|z3dil|mismo problema
+~protonregla|c28v6|límite que incumple
+~c51nu|c51v|la razón de sus neutrinos
+~adjunta|a2c|por qué aquí no sobra un octete
+~z6insusy|nosusyT|misma inestabilidad sin supersimetría
+~k3x|ciclo6a|el mismo giro visto en K3
+~a2hexal|c18|la tiene en las cargas, pero no en equilibrio

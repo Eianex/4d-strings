@@ -1,0 +1,143 @@
+@otros|raiz|family|A|M|Otros modelos del equipo||4–22 dic|origin/dot: PROGRESS.md; origin/model/astra: PROGRESS.md; origin/model/opus-5.5-b: PROGRESS.md
+Otros modelos de inteligencia artificial exploraron el mismo problema por su cuenta; hoy ninguna de sus líneas compite con las vivas.
+Trabajan en ramas separadas y se revisan entre ellos. Varias de sus piezas pasaron a la línea principal y tienen su nodo allí; aquí están las que son propias. Muchas son cálculos muy finos de una sola interacción.
+
+@dot|otros|family|A|M|Línea de Dot: cómo se combinan el 2 y el 3||4–22 dic|origin/dot: PROGRESS.md; origin/dot: agents/dot/JOURNAL.md
+Empezó por una interacción entre vibraciones de 1/6, 1/3 y 1/2 y acabó buscando modelos en redes hechas con códigos.
+Encontró que esa interacción existe de verdad en varios fondos. También hizo de revisor: descartó soportes y corrigió afirmaciones de las otras líneas.
+
+@d632|dot|construction|S|C|La interacción 1/6 + 1/3 + 1/2 existe||4–13 dic|origin/dot: PROGRESS.md; origin/dot: agents/dot/MIXED-SIX-A24-ONE-CYCLE-YUKAWA.md; notes/cubic-orbifold-couplings.md
+Hay modelos donde tres partículas sin masa, cada una con una de esas vibraciones, se acoplan entre sí.
+Era la pregunta del dueño llevada a una cuenta concreta: que los tres tipos de vibración se encuentren en una sola interacción. Funciona en una variante de la red A₂₄ y en un modelo de Gepner. No basta para obtener el Modelo Estándar.
+
+@da24|d632|model|A|C|A₂₄ con un solo lazo de seis|210 y 183 partículas quirales como mínimo|12–14 dic|origin/dot: PROGRESS.md; origin/dot: agents/dot/MIXED-SIX-A24-ONE-CYCLE-FI.md; origin/dot: agents/dot/MIXED-SIX-A24-PHI6-ELLIPTIC-YUKAWA.md
+Sus tres patas del acoplo tienen vibraciones 1/6, 1/3 y 1/2 y sobrevive en un vacío a bajo orden, pero su materia no es la nuestra.
+Se encontraron dos familias de candidatos y no infinitas. En el vacío reajustado queda una fuerza oculta fuerte cuyo efecto no se pudo resolver. No contiene el Modelo Estándar.
+
+@dgep|d632|model|A|C|Modelo de Gepner de nueve piezas|quince acciones protegidas|8–12 dic|origin/dot: PROGRESS.md; origin/dot: agents/dot/MIXED-SIX-GEPNER-NINE.md; origin/dot: agents/dot/MIXED-SIX-GEPNER-SINGLET-YUKAWA.md
+El acoplo existe y se siguió hasta su versión geométrica de tres toros; el fondo no da nuestras partículas.
+Se comprobó su espejo, un espacio distinto con la misma física. En el acoplo de materia la vibración 1/6 no aparece; entre partículas neutras sí.
+
+@dk3|d632|construction|A|M|La interacción dentro de una K3||7–8 dic|origin/dot: PROGRESS.md; origin/dot: agents/dot/MIXED-SIX-K3-GEOMETRY.md; origin/dot: agents/dot/MIXED-SIX-K3-SADDLE.md
+Los giros caben en la superficie curva y la interacción tiene solución clásica, pero no se calculó su intensidad.
+En una superficie curva los tres giros no tienen un punto común. Aun así la cuerda puede unirlos recorriendo superficie. Los seis primeros tipos de recorrido quedan excluidos.
+
+@div4|dot|model|A|C|E₆⁴ con el giro IV y su cúbico de orden 6, 3 y 2|bloque de masas de rango 45|10–11 dic|origin/dot: PROGRESS.md; origin/dot: agents/dot/MIXED-SIX-E6-IV-FULL-CUBIC.md; origin/dot: agents/dot/MIXED-SIX-E6-IV-LOCAL-VACUUM.md
+Sin desplazamiento extra da masa a 45 parejas en un vacío local; no se obtuvo de él un modelo realista.
+De todos los desplazamientos posibles solo el trivial conserva ese acoplo. El vacío es local y a primer orden.
+
+@golay|dot|class|A|M|Redes firmadas hechas con el código de Golay|24 completaciones; 16 redes revisadas|21–24 dic|origin/dot: agents/dot/OPUS-E6-SIGNED-NONSUSY-SM.md; agents/opus-5.5-high/reports/local-dot-bridge.md; R6340-R6350; R6430-R6439
+Dan tres familias con cargas normales solo si color y fuerza débil tienen niveles distintos, y ahí las fuerzas o el top fallan.
+El código de Golay es una lista de palabras corregible muy simétrica, emparentada con la red de Leech. Con niveles 2 y 2 el número de familias sale siempre par. A niveles desiguales hay tres, con y sin supersimetría.
+
+@gol13|golay|model|A|C|Golay con proporción 13/3||24 dic|agents/opus-5.5-high/reports/local-dot-three-vacua.md; R6430-R6439
+Cerrado a primer orden: una fuerza oculta de nivel 4 anula todos los acoplos directos, también el del top.
+Las fuerzas encajaban dejando libres todas las masas, pero no con una sola masa para las compañeras supersimétricas. A orden mayor ninguna simetría separa los dobletes del Higgs de los tripletes de color.
+
+@gol53|golay|model|A|C|Golay con proporción 5/3||24 dic|agents/opus-5.5-high/reports/local-dot-three-vacua.md; agents/opus-5.5-high/reports/local-dot-bridge.md; R6430-R6439
+Las fuerzas encajan, pero sus tripletes de color no pueden ser pesados con supersimetría.
+Tiene además partículas con carga eléctrica 1/6 y 1/2. Un informe anterior solo citaba las de 1/2; quedó corregido.
+
+@gol1010|golay|model|A|C|Red 1010, proporciones 14/3 y 8/3||24 dic|agents/opus-5.5-high/reports/local-dot-three-vacua.md; R6430-R6439
+Solo encaja las fuerzas si tres parejas de tripletes de color son ligeras, lo que pone en peligro al protón.
+Con todos los tripletes pesados las fuerzas fallan por 5,9 unidades, cuando el margen es 0,5.
+
+@gol0110|golay|model|X|C|Red 0110 con supersimetría, proporciones 17/3 y 8/3|dos casos|24 dic|agents/opus-5.5-high/reports/local-dot-three-vacua.md; R6430
+Las fuerzas fallan por 10,5 y por 4,8 unidades aun con todas las masas libres. Descartado por cálculo.
+El límite es 0,5. Vale para los dos valores posibles de la hipercarga y sin la corrección que añade la cuerda a esas intensidades. La versión sin supersimetría de esta misma red es otro modelo y tiene su propio nodo.
+
+@golveci|golay|model|O|M|Red D₄ + A₅³ sin supersimetría|327 órbitas de giros; 2 con tres familias|22 dic|origin/dot: agents/dot/OPUS-E6-SIGNED-2NEIGHBOR-SM.md; origin/dot: PROGRESS.md
+Tres familias, sin taquiones, y se rompe hasta el Modelo Estándar en su teoría madre. No se sabe si es estable.
+Es la red 0110 con otro giro derecho. Color y fuerza débil tienen nivel 1 y la proporción de la hipercarga es 17/3. En la teoría madre, que sí tiene supersimetría, hay un conjunto de catorce campos en equilibrio a todos los órdenes. Al quitar la supersimetría la energía deja de ser cero y su dibujo completo no está hecho.
+
+@golnosusy|golay|model|A|C|Golay sin supersimetría|1296 lecturas, todas equivalentes; energía de vacío 21,77|22 dic|origin/dot: agents/dot/OPUS-E6-SIGNED-NONSUSY-SM.md; origin/dot: PROGRESS.md
+Tres familias, cargas normales y sin taquiones, pero no es un vacío: la energía empuja el dilatón.
+El punto que rompe la fuerza débil no está en equilibrio y la energía a un lazo es distinta de cero. Las 1296 maneras de leer la hipercarga resultaron ser la misma. La proporción es 17/3.
+
+@puenteleech|dot|construction|R|C|Puente físico entre las redes de Golay y la de Leech|24 núcleos sin raíces; 168 clases sin supersimetría ni taquiones|22 dic|origin/dot: agents/dot/OPUS-E6-ORBIT0-PHYSICAL-6A.md; origin/dot: PROGRESS.md
+Une con una red física la línea de los bloques E₆ y la de Leech con 6A; da solo fuerzas eléctricas.
+La mitad izquierda de los dos mundos es la misma red de veinte direcciones con el mismo giro. No reproduce el Modelo Estándar ni obliga a cuatro dimensiones, pero es la conexión más sólida entre las dos ideas.
+
+@doscod|dot|class|A|C|Dos códigos pegados sobre la forma 6A|80 clases quirales; 14 fijas; 2 estrictas|19–20 dic|origin/dot: PROGRESS.md; origin/dot: agents/dot/OPUS-DOS-CODIGOS-CICLO-AFIN.md
+Juntar a la vez un pegado por 2 y otro por 3 da nueve cargas quirales, no tres familias.
+La idea era unir las dos mitades del esqueleto de cuatro planos. El pegado completo por 3 cambia el número de copias de 3 a 9 y no se obtiene el Modelo Estándar.
+
+@e6mon|dot|class|X|C|Otras tres formas de intercambiar dos bloques E₆|135 000 lecturas en una; 16 768 en otra|20 dic|origin/dot: agents/dot/OPUS-E6-3-MONODROMIA-HIPERCARGA.md; origin/dot: agents/dot/OPUS-E6-MIXTA-HIPERCARGA.md; origin/dot: agents/dot/OPUS-E6-REPETICION-HIPERCARGA.md
+La tercera variante, la mixta y la de repetición no admiten ninguna hipercarga del Modelo Estándar.
+Se recorrieron todas las maneras de colocar color y fuerza débil. Las que pasaban el recuento de familias fallan al buscar la hipercarga. Vale para los representantes estudiados. Las variantes 1 y 2 resultaron ser el mismo modelo.
+
+@e6m4|dot|model|A|C|Variante 4 del intercambio, con 44 fuerzas|48 lecturas; vacío de 19 campos; 31 pares, 19 siguen ligeros|20–22 dic|origin/dot: PROGRESS.md; origin/dot: agents/dot/OPUS-E6-4-R-ROTA-SM.md; origin/dot: agents/dot/OPUS-E6-4-MASAS-R2.md
+Deja solo el Modelo Estándar y está en equilibrio hasta once campos, pero el top no aparece y el protón peligra.
+Se calcularon a mano muchas interacciones para comprobar el equilibrio. Al menos 19 de los 31 pares sobrantes siguen sin masa a esos órdenes. No hay acoplo para el top hasta doce campos, y sí un término que rompe el número de quarks.
+
+@su9|dot|model|A|M|SU(9): E₈ × E₈ intercambiadas|84 pares con masa calculada|18–19 dic|origin/dot: PROGRESS.md; origin/dot: agents/dot/OPUS-B46-SU9-ESTRELLA-F19-CA-AXIALES-DOCE-SOPORTES.md
+Da tres familias de tipo SU(5) y rompe bien, pero la corrección cuántica del vacío no se anula en lo calculado.
+Sale al plegar de otra manera la red del modelo B46. Es una gran unificación de nivel 2 con tres familias. Se estudió con enorme detalle un vacío con forma de estrella: sumando sus piezas queda un resto que desplaza el vacío. Se dejó sin cerrar.
+
+@b46|dot|class|X|C|B46: arreglar los antiquarks con líneas de Wilson|29 millones de etiquetas en un solo paso|18 dic|origin/dot: PROGRESS.md; origin/dot: agents/dot/OPUS-B46-WILSON-MULTIPLES.md; R2120-R2127
+Ningún conjunto de líneas de Wilson que conmuten entre sí da los antiquarks que faltan. Cierre con hipótesis declaradas.
+En los modelos donde las familias son puntos fijos, los antiquarks salen con la orientación equivocada. Se probaron giros extra de cualquier orden hecho con 2 y 3 y ninguno lo corrige. Con giros que no conmutan sale otra cosa: el modelo SU(9).
+
+@a23w|dot|model|A|C|A23, línea de Wilson B|272 campos; 14 encendidos|18 dic|origin/dot: PROGRESS.md
+En equilibrio a todos los órdenes, pero sobran dos fuerzas y 31 pares de partículas sin masa.
+Es uno de los pocos vacíos con equilibrio garantizado por las cargas. Eso mismo prohíbe muchas masas.
+
+@a21m|dot|model|X|C|MODEL_A del frente A21: cargas enteras a nivel 1|mínimo 17/3|18 dic|origin/dot: PROGRESS.md; R2061; R1902
+Con color y débil de nivel 1 y cargas enteras, la proporción de la hipercarga no baja de 17/3, muy lejos de 5/3.
+Se comprobó con un recuento completo en sus tres variantes. Es el ejemplo concreto de una regla general.
+
+@b37m|dot|model|A|C|B37: dos SU(3) de nivel 6|100 fuerzas; 9 familias de tipo (3, 3)|18 dic|origin/dot: PROGRESS.md
+Primer ejemplo donde las familias de los puntos fijos sienten dos SU(3); el número de copias no es el correcto.
+Demuestra que las familias localizadas pueden tener fuerza no abeliana. También se dedujo que la red de cargas de estos modelos es siempre la misma.
+
+@rat|dot|condition|X|M|Los modelos A18: gran unificación «flipped»||18 dic|origin/dot: PROGRESS.md; R1829
+Las direcciones que romperían la gran unificación están siempre bloqueadas cerca del origen.
+En la versión «flipped» de SU(6) la hipercarga se reparte de otra manera. Un par de campos tiene masa invertible a todo orden y prohíbe la rotura. Vale cerca del punto de partida.
+
+@astra|otros|family|A|M|Línea de Astra y GPT||4–21 dic|origin/model/astra: PROGRESS.md; origin/model/astra: agents/astra/JOURNAL.md; agents/gpt-6.2-high/JOURNAL.md
+Trabajó la red A₈³, los espejos geométricos y, al final, tres bloques E₆ en ciclo. No tiene ningún modelo completo.
+Es la línea con más análisis de interacciones concretas. Sus resultados sobre A₈³ y sobre dejar un E₆ intacto tienen nodo propio en la rama de las redes de Niemeier.
+
+@a29t|astra|model|R|M|A29 desde el lado de Astra: triángulo de familias|605 soportes; 64 de grado siete|18–21 dic|notes/tri-cycle-family.md; notes/tri-cycle-vacua.md; R2307-R2326; R2397
+Las tres familias existen y el top aparece con siete campos; no se sabe aún qué masas da ni si el Higgs queda ligero.
+Parte del modelo SU(6) × SU(2) de nivel 3 con tres bloques E₆ en ciclo. Se rompe hasta el Modelo Estándar en equilibrio y las matrices de masa pueden llenarse en general. El cálculo se quedó en una sola interacción, con noventa resultados parciales. Es parte de una vía en reserva.
+
+@mirror|astra|model|A|M|Espejo geométrico no abeliano|8 familias trinificadas; vacío de 6 campos|8–13 dic|notes/nonabelian-heterotic-six-a.md; notes/nonabelian-mirror-wilson.md; notes/nonabelian-mirror-hypercharge.md
+Un espacio ordinario con giros de orden 2 y 3 que no conmutan; da ocho familias, no tres.
+Contiene a la vez materia quiral y una vibración de 1/6 en su acoplo. Trinificada quiere decir con tres SU(3), que contienen al Modelo Estándar. Tiene hipercarga estándar y un equilibrio a tercer orden; a cuarto orden los términos peligrosos se anulan. No se fijó el vacío.
+
+@a2typeii|astra|construction|A|M|Tres planos hexagonales en cuerdas de tipo II|rango 6|4–12 dic|notes/mixed-order-type-ii.md; notes/asymmetric-a2-cubic.md; notes/cubic-chiral-ring.md
+El acoplo entre órdenes 6, 3 y 2 es completo ahí, pero estas cuerdas no dan bien las fuerzas del Modelo Estándar en esta forma.
+La cuerda de tipo II tiene supersimetría en los dos lados. Se usó como banco de pruebas de la interacción. No se intentaron las D-branas, que es la manera habitual de obtener partículas en tipo II.
+
+@a5yuk|astra|model|A|C|A₅⁴D₄ en el plano diagonal: seis radios grandes|3 bloques de 3 fuerzas; 20 parámetros|8–12 dic|notes/niemeier-a5d4-yukawa.md; notes/niemeier-a5d4-yukawa-limit.md
+La vibración de 1/6 participa en un acoplo con color, pero al agrandar el espacio las filas de masa se apagan.
+Fue el doble control de color y energía. Se encontraron caminos con cuatro, cinco y seis radios grandes que conservan materia quiral. No se llegó a tres familias.
+
+@parent6|astra|model|A|M|Red mínima para el trío 1/6, 1/3 y 1/2|rango 3; luego 6 y 9|14–15 dic|notes/restored-lattice.md; notes/orbit-lattice.md; R039-R067
+El trío se realiza en redes muy pequeñas y sus corrientes reconstruyen D₄ y E₆; no llega a tener materia realista.
+Buscaba el objeto más pequeño que obliga a usar esas tres fracciones. Aparecen dos octetos de D₄ y las 27 cargas mínimas de E₆. Un índice con signo sale igual a tres. Después se vio que ese tres se pierde al completar el lado izquierdo en algunos casos.
+
+@opusb|otros|family|S|M|Línea de Opus B: teoremas en Lean||18–24 dic|notes/opus-b-democracy.md; R5000-R5031
+Demuestra con un verificador de pruebas varias reglas que las demás líneas usan; no propone un modelo propio.
+Lean es un programa que comprueba demostraciones paso a paso.
+
+@democracia|opusb|condition|S|L|Teorema de la democracia de los cuatro planos||18 dic|notes/opus-b-democracy.md; R5000-R5005
+Los cuatro planos de la red fija son equivalentes justo cuando cada uno da tres copias. Demostrado en Lean.
+La red que queda fija con 6A se parte en cuatro planos: uno haría de espacio-tiempo y tres de líneas de familia. Las tres condiciones, que haya simetría completa, que cada plano dé tres y que el pegado sea por repetición, son la misma.
+
+@nivel53|opusb|condition|S|M|El 5/3 como igualdad de niveles||18–24 dic|notes/opus-b-democracy.md; R5007; R5008; R5012
+Si los tres SU(3) de una trinificación tienen el mismo nivel, la proporción 5/3 sale sola, sin SU(5).
+Explica por qué los modelos con niveles 2 y 2 llegan a 10/3, que es 2 veces 5/3. La parte aritmética está en Lean. Se corrigió una versión anterior que daba a entender que hacía falta SU(5).
+
+@triangulo|opusb|condition|S|L|1/6, 1/3 y 1/2 es el único giro que fija un plano en cada potencia||18 dic|notes/opus-b-democracy.md; R5009; R5013
+Demostrado en Lean: de los giros de orden 6 en tres planos, solo ese reparto lo cumple.
+Las potencias propias del giro dejan quieto cada vez un plano distinto. Es la versión precisa de la observación inicial 1/2 + 1/3 + 1/6 = 1. Que un vacío prefiera ese giro no está demostrado.
+
+@trialidad|opusb|condition|S|L|El candado de trialidad del color||18 dic|notes/opus-b-democracy.md; R5015-R5017; R2121; R2126
+El mismo Z3 que da tres familias prohíbe los antiquarks en los modelos de puntos fijos. Hay una sola salida posible.
+La trialidad es la carga de color módulo 3. Si las familias son los puntos fijos, los antiquarks aparecen con la quiralidad contraria. Explica muchos fracasos a la vez. La parte aritmética está en Lean.
+
+@d1tres|opusb|model|A|C|Transposición de E₆⁴ con tres copias por punto fijo|18 fuerzas; tres SU(3)|21 dic|notes/opus-b-democracy.md; R5029-R5031
+Las familias de los puntos fijos sienten una fuerza no abeliana; los niveles anunciados al principio estaban mal.
+Se había dicho que los tres SU(3) tenían nivel 3; otro modelo del equipo calculó que es 2. Con esa corrección fue la semilla de la rama de dos bloques intercambiados.

@@ -50,13 +50,17 @@ necesaria, no suficiente).
 4. **Es una muestra**: 200 h al azar en cada una de las 16 clases de red de rango 18 (por det y número de raíces). Hay 1467 lecturas con tres familias netas; estudié 42.
    Cinco llegan al Modelo Estándar; 23 se quedan en un grupo mayor con todos los singletes; 14 tienen raíces de nivel 3, y mi programa de rotura no las trata.
 
-5. **Término cúbico Q uᶜ H_u por cargas** (*numerical*, condición necesaria): en el modelo del punto 3 lo permite la lectura 12 (los tres campos en el sector sin
-   torcer) y no lo permiten las lecturas 0, 4 y 8. La repetición de la muestra con esta prueba va por 15 lecturas.
+5. **Comprobado con otro código** (`rank12-check`, 0f6abb10): el modelo aguanta en las cinco lecturas. El término cúbico Q uᶜ H_u existe en las lecturas 5 y 12. Mi primera
+   prueba no pedía el momento H y solo había mirado cuatro lecturas; ya está corregida. En un punto D-plano cualquiera la rotura se come casi todo ese uᶜ; hay
+   otro punto que lo conserva.
+6. **Fuerzas de las lecturas 5 y 12** (*numerical*, un bucle, sin umbrales de cuerda; [datos](../data/rank12_order2_copies.json)). Extras: 2 Q, 1 u, 6 d, 21 L, 1 e, un octete y dos tripletes débiles.
+   Con todos en M_s el fallo es 3.6 en 1/α. Encajan con **dos copias ajustadas**: el octete y un triplete hacia 2·10¹² GeV. Si las demás pueden estar entre M_s/30 y M_s con
+   masas elegidas, basta con una, y sin ninguna el fallo mínimo es 0.27. Con masas al azar en esa franja el fallo típico es 4.6 y nunca baja de 1 en 20000 tiradas:
+   **es posible, no predicho**.
 
-**No mirado:** F = 0, fuerzas, masas de las parejas, código independiente del mío. El motor y la cuenta comparten la red y las tres constantes ajustadas en un modelo.
+**No mirado:** F = 0, masas de las parejas, protón.
 
-**Siguiente paso exacto:** seguir `rank12_break.py` (reanuda solo) sobre `data/rank12_order2_hits.jsonl`; después `rank12_forces.py`, `rank12_order2.py closure`,
-`one ... again` y `e3a`.
+**Siguiente paso exacto:** resto de la muestra de roturas, fuerzas de esos aciertos, cierre bajo orden 2, repetición de las redes repetidas y marco E3A.
 
 Datos: [rank12_order2.json](../data/rank12_order2.json) («hits studied»: h en unidades de 1/6 sobre la base de I′, F, raíces) y
 [rank12_order2_hits.jsonl](../data/rank12_order2_hits.jsonl). La base la reconstruye `rank12_high.High(q3.Lattice("E4B", dígitos), c)`.

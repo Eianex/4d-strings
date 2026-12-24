@@ -32,14 +32,15 @@ CONST = [0, 3, 1]                                             # C2, C3, S3
 
 
 class High(r2.Neighbour):
-    def __init__(self, par, c):
+    def __init__(self, par, c, vectors=True):
         super().__init__(par, c)
         assert len(self.i) == 18 and self.full == 27 and not self.odd
         ev = np.angle(np.linalg.eigvals(self.a.astype(float))) * 6 / 2 / np.pi
         assert Counter(np.abs(np.round(ev)).astype(int).tolist()) == {0: 18, 1: 4, 2: 6}
         self.angles = [Fr(1, 3)] * 2
-        f = np.round(short(self.gi.astype(float), np.zeros(18), 4.0)).astype(np.int16)
-        self.f4 = f[np.einsum("ni,ij,nj->n", f, self.gi, f, dtype=float) == 4]
+        if vectors:
+            f = np.round(short(self.gi.astype(float), np.zeros(18), 4.0)).astype(np.int16)
+            self.f4 = f[np.einsum("ni,ij,nj->n", f, self.gi, f, dtype=float) == 4]
         self.cosets = {d: self.dual(d) for d in (1, 2, 3)}
         self.d1 = round(np.sqrt(27 / self.det))
         f2 = kernel(self.a @ self.a - ONE)

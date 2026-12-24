@@ -13,6 +13,7 @@ F = 0 is not looked at.
 Run: python FILE HITS.jsonl OUT.jsonl SHIFTS FRAMES
 """
 
+import gc
 import json
 import sys
 import time
@@ -23,8 +24,6 @@ import numpy as np
 import quotient_three_rank12 as q3
 import rank12_high as rh
 import rank12_order2 as r2
-from scipy.optimize import minimize
-from scipy.sparse import coo_matrix
 
 from strings4d.front_b25 import green_schwarz
 
@@ -58,6 +57,9 @@ class Model:
         eng[0].subtract(Counter(tuple(r) for r in rows.tolist()))
         eng[0].subtract({(0,) * len(lat.gi): len(lat.gi)})
         assert min(eng[0].values()) >= 0
+        del orb, spec, cnt, gb
+        gc.collect()
+        from scipy.sparse import coo_matrix  # late: 40 MB
         self.chol = np.linalg.cholesky(lat.gi.astype(float))
         self.keys, self.sec, self.copy = [], [], []
         for k in range(4):
@@ -141,6 +143,7 @@ class Model:
         return k, float(s[-k - 1] / s[0]) if k < len(s) else 0.
 
     def flat(self, b, tries=8):
+        from scipy.optimize import minimize
         rng, best = np.random.default_rng(0), (9., None)
         size = np.linalg.norm(self.trace)
         t = -self.trace / size if size > EPS else self.trace * 0
@@ -255,7 +258,7 @@ def main(src, path, shifts, frames):
             js = [j for j in dict.fromkeys(js) if json.dumps([row["id"], j]) not in done]
             if not js:
                 continue
-            lat = lat or rh.High(q3.Lattice(kind[0], q3.TYPES[kind]), row["c"])
+            lat = lat or rh.High(q3.Lattice(kind[0], q3.TYPES[kind]), row["c"], False)
             m = Model(lat, h6)
             for j in js:
                 t0, hit = time.time(), row["hits"][j]

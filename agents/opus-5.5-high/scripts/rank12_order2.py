@@ -142,6 +142,19 @@ def light_s(self):
 
 
 q3.fa.LatVec.S = light_s
+full_expand = q3.fa.Orbifold.expand
+
+
+def light_expand(self, a, *args, **kw):
+    """Orbifold.expand that keeps the partition functions and vectors of one sector only."""
+    if self.__dict__.get("_now") != a:
+        self._z.clear()
+        self.__dict__.get("_vec_cache", {}).clear()
+        self._now = a
+    return full_expand(self, a, *args, **kw)
+
+
+q3.fa.Orbifold.expand = light_expand
 
 
 def shifts2(lat):

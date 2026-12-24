@@ -472,10 +472,38 @@ def every_torus(s, top=2, cap=None, log=print):
             "tori with more vectors": vec, "doublets H": len(hs), "need": model.need, "E": out}
 
 
+class Short:
+    """`e6_s5_vacua.monomials` up to order 3 with one lookup per product."""
+
+    def __init__(self, fields, on):
+        self.f, self.on = fields, tuple(on)
+        self.v = np.array([s5.Rules.vector(fields[i]) for i in self.on])
+        self.h = [defaultdict(list) for _ in range(4)]
+        for k, h in enumerate(self.h):
+            for t in itertools.combinations_with_replacement(range(len(self.on)), k):
+                h[tuple(int(z) for z in self.v[list(t), :14].sum(0))].append(t)
+
+    def __call__(self, off, kmax):
+        base, out = np.sum([s5.Rules.vector(x) for x in off], 0), set()
+        need = tuple(int(z) for z in -base[:14])
+        for k in range(max(0, 2 - len(off)), kmax + 1):
+            for t in self.h[k].get(need, ()):
+                key, tot = tuple(self.on[i] for i in t), base + self.v[list(t)].sum(0)
+                s = -1 - tot[14:16] / 6
+                kinds = {self.f[i].a for i in key} | {x.a for x in off}
+                if (s.min() > -1e-9 and np.abs(s - np.round(s)).max() < 1e-9
+                        and not ((tot[16:] - [0, 0, 0, 0, 0, 1, 1]) % sv.R6MOD).any()
+                        and (1 in kinds or (kinds & {2, 4} and 3 in kinds))
+                        or k == 3 - len(off) and s5.any_cubic([*off, *(self.f[i] for i in key)])):
+                    out.add(key)
+        return out
+
+
 def by_parity(s, seconds=300):
     """For each set E of vevs allowed by a matter parity on some torus, with the doublets H_u, H_d
     of its parities on all those tori: lowest orders inside E of the top (monomials of one family),
-    of the bottom with the same Q and of the tau; heavy D d pairs with all of E on, to order 6."""
+    of the bottom with the same Q and of the tau; heavy D d pairs with all of E on, to order 3 (a
+    pair that this calls light can be heavy at a higher order)."""
     ls, sets, first, t0 = loci(s), {}, Counter(), time.time()
     for n, (name, p) in enumerate(ls):
         m = sv.Model(p, name)
@@ -494,27 +522,27 @@ def by_parity(s, seconds=300):
             break
     out = []
     for (e, c), z in sets.items():
-        m, on = z["model"], z["on"]
+        m = z["model"]
+        mono = Short(m.n, z["on"])
         g, _ = s5.matter(m.p)
         (q, d, _), (lp, el, _) = g["Q d L"], g["L e L"]
         ups, downs = Counter(), []
         for h in z["H"].values():
             at = defaultdict(set)
             for (i, x), (j, y) in itertools.product(enumerate(m.m["Q"]), enumerate(m.m["u"])):
-                for t in sv.monomials(m.n, on, (x, y, h), 2):
+                for t in mono((x, y, h), 2):
                     at[t].add((i, j))
             for t, ij in at.items():
                 one = len({i for i, _ in ij}) == 1 or len({j for _, j in ij}) == 1
                 for i in {i for i, _ in ij}:
                     ups[i, len(t), one] += 1
         for h in z["L"].values():
-            row = [sorted({len(t) for y in d for t in sv.monomials(m.n, on, (x, y, h), 3)})
+            row = [sorted({len(t) for y in d for t in mono((x, y, h), 3)})
                    for x in q]
-            tau = sorted({len(t) for x in lp for y in el for t in sv.monomials(m.n, on, (x, y, h),
-                                                                              3)})
+            tau = sorted({len(t) for x in lp for y in el for t in mono((x, y, h), 3)})
             downs.append((row, tau))
         names = [m.m["Q"].index(x) for x in q]
-        rank = generic_rank([[0 if sv.monomials(m.n, on, (x, y), 6) else -1
+        rank = generic_rank([[0 if mono((x, y), 3) else -1
                               for y in m.flip["D", "d"]] for x in m.m["D"]])
         best = min(((k, r[names.index(i)][0], tau[0]) for (i, k, one), _ in ups.items() if one and k
                     for r, tau in downs if i in names and r[names.index(i)] and tau), default=None,
@@ -522,7 +550,8 @@ def by_parity(s, seconds=300):
         out.append({"vevs": len(e), "tori": z["tori"], "H_u, H_d": c, "up monomials (order, one "
                     "family)": {str(k): n for k, n in sorted(Counter((k, one) for _, k, one in
                                                                     ups.elements()).items())},
-                    "orders of top, bottom, tau": best, "D d light at least": len(m.m["D"]) - rank})
+                    "orders of top, bottom, tau": best,
+                    "D d light to order 3": len(m.m["D"]) - rank})
     return {"tori": len(ls), "first test passed on each torus": dict(first), "sets": out}
 
 
